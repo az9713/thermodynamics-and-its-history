@@ -24,6 +24,14 @@ Fig. 17.1 shows the dated events of the chapter in time order.
 
 Carnot proved in 1824 that the work from heat depends only on the temperatures of the two bodies. His proof assumes that the working body gives out the same quantity of heat that it takes in.[^170-1] Joule's experiments of 1843 to 1850 made a fixed ratio of heat to work probable.[^170-2] In 1850 Clausius wrote: "Ich weiß indessen nicht, daß es experimentell hinlänglich feststeht, daß bei der Erzeugung von Arbeit nie ein Verlust von Wärme stattfinde" (translation by this book: "I do not know, however, that it is sufficiently established by experiment that in the production of work there is never a loss of heat").[^170-3] He then kept Carnot's "eigentliche Grundprincip" (translation by this book: "actual basic principle") and dropped only the "Zusatz, *daß keine Wärme verloren gehe*" (translation by this book: "addition, *that no heat is lost*").[^170-4] In 1851 Thomson wrote: "It must, then, be admitted that Carnot's original demonstration utterly fails, but we cannot infer that the proposition concluded is false."[^170-5] In the same paper he gave the merit of the first correct proof to Clausius.[^170-6] Rankine came to the steam results of the chapter from a third start, a hypothesis on molecules, in a paper read on 4 February 1850.[^170-7] The chapter follows the three answers and one object that all three treat: saturated steam that expands and does work.
 
+Fig. 17.2 shows Carnot, and Clapeyron, through whose paper of 1834 Clausius knew Carnot's theorem.
+
+<figure id="fig-carnot-clapeyron" class="fig gallery">
+<img src="img/carnot-1813.jpg" alt="Sadi Carnot as a young man in the uniform of the Ecole Polytechnique" style="flex:0.742"><img src="img/clapeyron.jpg" alt="Emile Clapeyron, seated, reading a sheet" style="flex:0.822">
+<figcaption><strong>Fig. 17.2.</strong> Left: Sadi Carnot at 17, in the uniform of the École polytechnique; an engraving of 1878 after the painting by L.-L. Boilly of 1813 (<a href="https://commons.wikimedia.org/wiki/File:Sadi_Carnot_Boilly_1813.jpg">Wikimedia Commons</a>, public domain). Right: Émile Clapeyron, who put Carnot's theory into equations and graphs in 1834; a photograph by an unknown maker, date not known, after 1839 (<a href="https://commons.wikimedia.org/wiki/File:Clapeyron-reading.jpg">Wikimedia Commons</a>, public domain; the file is small).</figcaption>
+</figure>
+
+
 <!-- word count of the question section: see Part 3.3 -->
 
 ### Results that the chapter takes from earlier chapters
@@ -88,6 +96,14 @@ A measured finding is not in this chapter.
 <!-- code: code/ch17/ep171_check_file.py (tags, notes, words; prints PASS) -->
 
 ## 17.1 Edinburgh, 4 February 1850. Rankine: heat from a model of atoms, and steam that turns to water
+
+Fig. 17.3 shows Rankine, a view of Edinburgh, and the plate of his paper of July 1849.
+
+<figure id="fig-rankine" class="fig gallery">
+<img src="img/rankine-annan.jpg" alt="W. J. M. Rankine, seated, in an academic gown" style="flex:0.76"><img src="img/edinburgh-royal-institution-1829.jpg" alt="The Royal Institution building on the Mound, Edinburgh, engraving" style="flex:1.379"><img src="img/rankine-1849-plate1.jpg" alt="Plate I: curves of vapour pressure against temperature for four liquids" style="flex:1.654">
+<figcaption><strong>Fig. 17.3.</strong> Left: W. J. M. Rankine; photograph by Thomas Annan, date not known, 1872 or earlier (<a href="https://commons.wikimedia.org/wiki/File:William_John_Macquorn_Rankine_by_Thomas_Annan.jpg">Wikimedia Commons</a>, public domain). Centre: the Royal Institution on the Mound, Edinburgh; engraving after T. H. Shepherd, 1829 (<a href="https://commons.wikimedia.org/wiki/File:MA(1829)_p.148_-_Royal_Institution,_or_School_of_Arts,_Edinburgh_-_Thomas_Hosmer_Shepherd.jpg">Wikimedia Commons</a>, public domain). Right: Plate I of Rankine's paper in the <em>Edinburgh New Philosophical Journal</em> XLVII (July 1849): his formula for the pressure of the vapours of alcohol, ether, turpentine and petroleum against Ure's experiments (<a href="https://archive.org/details/sim_the-edinburgh-new-philosophical-journal_april-1849-october-1849_47">Internet Archive</a>, leaf 45).</figcaption>
+</figure>
+
 
 ### Situation
 
@@ -462,6 +478,14 @@ Fourteen days after the reading in Edinburgh, a second answer reached a learned 
 
 ## 17.2 Berlin, 18 February 1850. Clausius: the first principle and the function U
 
+Fig. 17.4 shows Clausius, Berlin, and the first page of his paper.
+
+<figure id="fig-clausius" class="fig gallery">
+<img src="img/clausius-1865.jpg" alt="Rudolf Clausius, standing, one hand on a book" style="flex:0.75"><img src="img/berlin-unter-den-linden-1845.jpg" alt="Painting of the Opera House and the street Unter den Linden in Berlin" style="flex:1.862"><img src="img/clausius-1850-p368.jpg" alt="Printed page 368 with the title of Clausius's paper" style="flex:0.612">
+<figcaption><strong>Fig. 17.4.</strong> Left: Rudolf Clausius, about 1865; photograph by J. Keller, ETH-Bibliothek Zürich (<a href="https://commons.wikimedia.org/wiki/File:ETH-BIB-Clausius,_Rudolf_Immanuel_(1822-1888)-Portrait-Portr_08873.png">Wikimedia Commons</a>, public domain). Centre: the Royal Opera House and Unter den Linden, Berlin; painting by Eduard Gaertner, 1845 (<a href="https://commons.wikimedia.org/wiki/File:Eduard_Gaertner_-_Ansicht_der_K%C3%B6niglichen_Oper_und_Unter_den_Linden,_Berlin_(1845).jpg">Wikimedia Commons</a>, public domain). Right: the first page of the paper, <em>Annalen der Physik und Chemie</em> 79 (1850), p. 368 (<a href="https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/368">Internet Archive</a>).</figcaption>
+</figure>
+
+
 ### Situation
 
 On 18 February 1850, 14 days after the Royal Society of Edinburgh heard Rankine's paper "On the Mechanical Action of Heat, especially in Gases and Vapours" (§17.1),[^172-1] <!-- code: code/ch17/ep172_numbers.py --> the physikalisch-mathematische Klasse of the Academy of Sciences in Berlin met (the date is that of the heading of p. 36 of the *Monatsbericht*; that the entry of p. 42 belongs to that sitting is an inference, note 172-2). The Monatsbericht of the Academy prints: "Hr. Poggendorff gab einen Bericht von einer Arbeit des Hrn. Clausius über die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärme selbst ableiten lassen" (translation by this book: "Mr Poggendorff gave a report on a work of Mr Clausius on the moving force of heat and the laws that can be derived from it for heat itself").[^172-2] This document and the record of the reading in Edinburgh are the two documents of §17.1; neither names the other man. The two papers have the same object, saturated steam that expands and does work, and the two shared results that §17.1 named: a first law, Rankine's (17.5) and (17.6) and Clausius's (17.25) below; and an equation for the heat $h$ that keeps saturated steam saturated, this book's (17.15) and Clausius's (III.), here (17.28). The episode shows that (17.28) and (17.15) are one equation. Whether the two men had one result, and who printed it first, is the question of §17.5.
@@ -501,11 +525,11 @@ On p. 373 to 376 Clausius drew a first consequence in words only: the "Gesammtw�
 
 Thus the volumes at $\mathrm a$, $\mathrm b$, $\mathrm d$, $\mathrm c$ are $v$, $v + dv$, $v + \delta v$, $v + \delta v + d'v = v + dv + \delta' v$. For changes that are infinitely small Clausius replaced the four curves by straight lines (Fig. 2, p. 381) and stated that the error of this is of the third order, while the area is of the second order (the record gives this statement in other words; it is not quoted here).[^172-22] The area $\mathrm{abcd}$ is then a parallelogram with base $\mathrm{ef} = dv$ and height $\mathrm{bk}$, the increase of pressure at the constant volume $v + dv$ from $t - dt$ to $t$. Clausius's (I.) at the constant volume $v + dv$ gives exactly $\mathrm{bk} = \frac{R\,dt}{v + dv} = \frac{R\,dt}{v} - \frac{R\,dv\,dt}{v\,(v+dv)}$, that is $\mathrm{bk} = \frac{R\,dt}{v} + O(dv\,dt)$. Multiplied by the base $dv$, the second term gives $-\frac{R\,dv^2\,dt}{v\,(v+dv)}$, a term of the third order; so the area is $\frac{R\,dv\,dt}{v}$ up to terms of the third order. <!-- code: code/ch17/ep172_sympy.py; code/ch17/fix_checks.py, item 2 --> Clausius's (1.), p. 382, *die erzeugte Arbeit* $= \frac{R\,dv\,dt}{v}$, is in chapter form
 
-Fig. 17.2 shows the four steps for a cycle of finite size.
+Fig. 17.5 shows the four steps for a cycle of finite size.
 
 <figure id="fig-cycle" class="fig">
 <img src="img/fig-cycle.svg" alt="Pressure against volume: isotherm ab, adiabat bc, isotherm cd, adiabat da; the enclosed area is the work">
-<figcaption><strong>Fig. 17.2.</strong> The cycle $\mathrm a \to \mathrm b \to \mathrm c \to \mathrm d \to \mathrm a$ of a gas in the plane of $v$ and $p$, drawn for a finite cycle: the isotherms are at $t_1$ and $t_2$; in Clausius's small cycle of (c) they are at $t$ and $t - dt$. The area inside the curve is the work $W$. Shape only (air, $k = 1{,}421$, D11.2); the axes carry no scale. Clausius's own figure is his Fig. 1, p. 379. Drawn by this book.</figcaption>
+<figcaption><strong>Fig. 17.5.</strong> The cycle $\mathrm a \to \mathrm b \to \mathrm c \to \mathrm d \to \mathrm a$ of a gas in the plane of $v$ and $p$, drawn for a finite cycle: the isotherms are at $t_1$ and $t_2$; in Clausius's small cycle of (c) they are at $t$ and $t - dt$. The area inside the curve is the work $W$. Shape only (air, $k = 1{,}421$, D11.2); the axes carry no scale. Clausius's own figure is his Fig. 1, p. 379. Drawn by this book.</figcaption>
 </figure>
 
 
@@ -794,11 +818,11 @@ $$
 [historical claim]
 
 
-Fig. 17.3 draws the two parts of (17.40).
+Fig. 17.6 draws the two parts of (17.40).
 
 <figure id="fig-carnot-clausius" class="fig">
 <img src="img/fig-carnot-clausius.svg" alt="Two diagrams: Carnot, heat Q1 in equals heat Q2 out; Clausius, Q2 equals Q1 minus A W">
-<figcaption><strong>Fig. 17.3.</strong> The two parts of Carnot's assumption, (17.40). Left: Carnot's body gives out the heat that it takes in, $Q_2 = Q_1$. Right: Clausius keeps the transfer of heat from $\mathcal S$ to $\mathcal R$ and rejects the conservation; the heat consumed is $A\,W = Q_1 - Q_2$, by the principle (17.20). Drawn by this book.</figcaption>
+<figcaption><strong>Fig. 17.6.</strong> The two parts of Carnot's assumption, (17.40). Left: Carnot's body gives out the heat that it takes in, $Q_2 = Q_1$. Right: Clausius keeps the transfer of heat from $\mathcal S$ to $\mathcal R$ and rejects the conservation; the heat consumed is $A\,W = Q_1 - Q_2$, by the principle (17.20). Drawn by this book.</figcaption>
 </figure>
 
 On p. 501 Clausius compared the two quantities in the small cycles of §17.2. In the gas cycle the heat that goes from $\mathcal S$ to $\mathcal R$ is $l_v\,dv$, of the first order; the heat consumed is (17.22), of the second order. He then added a restriction: heat also passes from a warm body to a cold one by conduction, with no work. Thus, "wenn man für den Uebergang einer bestimmten Wärmemenge zwischen zwei Körpern von bestimmten Temperaturen $t$ und $\tau$ das Maximum der Arbeit erlangen will, der Vorgang so geleitet werden, wie es in den obigen Fällen geschehen ist, daß nie zwei Körper von verschiedener Temperatur in Berührung kommen" (translation by this book: "if one wants to get the maximum of work for the transfer of a definite quantity of heat between two bodies of definite temperatures $t$ and $\tau$, the process must be conducted, as was done in the cases above, so that two bodies of different temperature never come into contact").[^173-4] (Clausius's $\tau$ is the temperature of $\mathcal R$; the chapter writes $t_2$, or $t - dt$ for a small cycle.) He wrote that there is ground "mit Carnot anzunehmen, daß es nur von Menge der übergeführten Wärme und von den Temperaturen $t$ und $\tau$ der beiden Körper $A$ und $B$, nicht aber von der Natur des vermittelnden Stoffes abhänge" (translation by this book: "to assume with Carnot that it [the maximum] depends only on the quantity of heat transferred and on the temperatures $t$ and $\tau$ of the two bodies $A$ and $B$, and not on the nature of the substance that acts between them").[^173-4] The print has "von Menge" with no article.
@@ -973,6 +997,14 @@ The four paragraphs above follow the record after the paper, from 25 September 1
 <!-- code: code/ch17/ep174_numbers.py (77 checks, PASS); code/ch17/ep174_sympy.py (22 checks, PASS); code/ch17/ep174_check.py (block, notes, words: PASS) -->
 
 ## 17.4 The same paper, pages 504 to 524. Vapours: the equation of Clapeyron and Clausius, wet steam, and the equivalent from steam
+
+Fig. 17.7 shows Regnault, whose measurements on steam the chapter uses.
+
+<figure id="fig-regnault" class="fig gallery">
+<img src="img/regnault-1861-65.jpg" alt="Henri Victor Regnault, seated at a table with books" style="flex:0.605">
+<figcaption><strong>Fig. 17.7.</strong> Henri Victor Regnault; carte-de-visite photograph by Léon Crémière, 1861 to 1865, Metropolitan Museum of Art (<a href="https://commons.wikimedia.org/wiki/File:Henri_Victor_Regnault_carte_de_visite.jpg">Wikimedia Commons</a>, public domain).</figcaption>
+</figure>
+
 
 ### Situation
 
@@ -1233,11 +1265,11 @@ $$
 $$
 **(17.75)** [historical claim: the numbers and the conclusion as printed on p. 522 to 524].
 
-Fig. 17.4 puts these values next to the values of Rankine and Thomson from §17.1, §17.5 and §17.6.
+Fig. 17.8 puts these values next to the values of Rankine and Thomson from §17.1, §17.5 and §17.6.
 
 <figure id="fig-values-J" class="fig">
 <img src="img/fig-values-J.svg" alt="Dot chart of nine values of J between 370 and 460 kilogram-metres per heat unit">
-<figcaption><strong>Fig. 17.4.</strong> Values of $J = 1/A$ in kg·m per heat unit, as this chapter prints them: (17.11), (17.74), (17.75), (17.82), (17.117). Joule's three values are in the form that Clausius reduced to French measures. Drawn by this book.</figcaption>
+<figcaption><strong>Fig. 17.8.</strong> Values of $J = 1/A$ in kg·m per heat unit, as this chapter prints them: (17.11), (17.74), (17.75), (17.82), (17.117). Joule's three values are in the form that Clausius reduced to French measures. Drawn by this book.</figcaption>
 </figure>
 
 
@@ -1308,6 +1340,14 @@ On 14 September 1850, 30 days after the notebook entry of 15 August 1850, Rankin
 <!-- New symbols of this episode, not in CH17-FRAME 2.2: Theta = (T/p) dp/dt (17.81); J* (17.88); C1 to C4 (conditions of 17.80). R here is the gas constant of 1 kg of steam. -->
 
 ## 17.5 Glasgow, 14 September 1850. Rankine writes to Poggendorff; two men, one result on steam
+
+Fig. 17.9 shows the editor to whom Rankine wrote, and the old College of Glasgow.
+
+<figure id="fig-poggendorff" class="fig gallery">
+<img src="img/poggendorff-1856.jpg" alt="J. C. Poggendorff, lithograph, half length" style="flex:0.761"><img src="img/glasgow-college-1870.jpg" alt="The old University of Glasgow buildings on the High Street" style="flex:0.782">
+<figcaption><strong>Fig. 17.9.</strong> Left: J. C. Poggendorff, editor of the <em>Annalen der Physik und Chemie</em>; lithograph by Rudolf Hoffmann, 1856, after a photograph by Halffter (<a href="https://commons.wikimedia.org/wiki/File:Poggendorff_Litho.jpg">Wikimedia Commons</a>, public domain). Right: the old College of the University of Glasgow on the High Street; photograph by T. and R. Annan, about 1870 (<a href="https://commons.wikimedia.org/wiki/File:Front_of_The_University_of_Glasgow_1870.png">Wikimedia Commons</a>, public domain).</figcaption>
+</figure>
+
 
 ### Situation
 
@@ -1519,11 +1559,11 @@ The values of $h$ at five temperatures, in heat units per kg and degree: <!-- co
 
 Rankine printed no value of $K_S$; the two Rankine columns are this book's.[^175-25] Clausius's printed values at 0° and 200° are the computed values cut, not rounded, to three decimals.[^175-23] All columns have $h < 0$ at the five rows of the table, 0° to 200°, the sign (17.13) and (17.70). The difference of the two authors at 100° falls from $0{\cdot}197$ to $0{\cdot}040$ when Rankine takes Joule's equivalent.<!-- code: code/ch17/ep175_numbers.py, section 8 --> The rest, $0{\cdot}040$, is the 2·8 per cent by which $A\,R\,\Theta$ exceeds $r/T$: the failure of (C1) and (C4) together for these data.
 
-Fig. 17.5 draws the four columns of the table.
+Fig. 17.10 draws the four columns of the table.
 
 <figure id="fig-h-steam" class="fig">
 <img src="img/fig-h-steam.svg" alt="Line chart of h against temperature from 0 to 200 degrees; all values are negative">
-<figcaption><strong>Fig. 17.5.</strong> The heat $h$ that saturated steam must receive per kg and degree, 0° to 200°: Clausius's (33.), (17.70), as a line; his printed Table VI as dots; Rankine's (17.81) with two sets of constants. Every value is below zero (17.13). Drawn by this book from the table above.</figcaption>
+<figcaption><strong>Fig. 17.10.</strong> The heat $h$ that saturated steam must receive per kg and degree, 0° to 200°: Clausius's (33.), (17.70), as a line; his printed Table VI as dots; Rankine's (17.81) with two sets of constants. Every value is below zero (17.13). Drawn by this book from the table above.</figcaption>
 </figure>
 
 
@@ -1560,6 +1600,14 @@ At the end of 1850 the record holds three documents on one result on steam: Rank
 <!-- Equation block of this episode: (17.100) to (17.129). Used: (17.100) to (17.118), (17.120) to (17.124). Unused: (17.119), (17.125) to (17.129). -->
 
 ## 17.6 Edinburgh, 17 March 1851. Thomson: two propositions and an axiom
+
+Fig. 17.11 shows Thomson, Joule, and the first page of Thomson's paper.
+
+<figure id="fig-thomson" class="fig gallery">
+<img src="img/thomson-1860s.jpg" alt="William Thomson, seated, in a gown, with a paper" style="flex:0.77"><img src="img/joule-1860.jpg" alt="James Prescott Joule, head and shoulders" style="flex:0.8"><img src="img/thomson-1851-p261.jpg" alt="Printed page 261 with the title of Thomson's paper" style="flex:0.694">
+<figcaption><strong>Fig. 17.11.</strong> Left: William Thomson, professor at Glasgow; photograph of the 1860s, maker not known (<a href="https://commons.wikimedia.org/wiki/File:Lord_Kelvin.jpg">Wikimedia Commons</a>, public domain). Centre: James Prescott Joule, about 1860, maker not known, ETH-Bibliothek Zürich (<a href="https://commons.wikimedia.org/wiki/File:ETH-BIB-Joule,_James_Prescott_(1818-1889)-Portrait-Portr_08162.tif">Wikimedia Commons</a>, public domain). Right: the first page of Thomson's paper, <em>Trans. RSE</em> XX, p. 261, read 17 March 1851 (<a href="https://archive.org/details/transactionsofro20royal/page/261">Internet Archive</a>).</figcaption>
+</figure>
+
 
 ### Situation
 

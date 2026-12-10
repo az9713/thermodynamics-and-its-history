@@ -3,6 +3,7 @@ Usage: python code/ch17/add_figures.py   (idempotent: a figure whose id is in th
 Each entry: (id, anchor text that starts or is inside the line after which the block goes, lead sentence, file, alt, caption).
 """
 import pathlib, re
+from PIL import Image
 P = pathlib.Path(__file__).resolve().parents[2] / "ch17" / "chapter17.md"
 FIGS = [
  ("fig-timeline", "Can Carnot's theorem stay true if heat is not conserved?",
@@ -30,12 +31,51 @@ FIGS = [
   "img/fig-h-steam.svg",
   "Line chart of h against temperature from 0 to 200 degrees; all values are negative",
   "**Fig. 17.{n}.** The heat $h$ that saturated steam must receive per kg and degree, 0° to 200°: Clausius's (33.), (17.70), as a line; his printed Table VI as dots; Rankine's (17.81) with two sets of constants. Every value is below zero (17.13). Drawn by this book from the table above."),
+ ("fig-carnot-clapeyron", "Carnot proved in 1824 that the work from heat depends only on the temperatures",
+  "Fig. 17.{n} shows Carnot, and Clapeyron, through whose paper of 1834 Clausius knew Carnot's theorem.",
+  ["img/carnot-1813.jpg", "img/clapeyron.jpg"],
+  ["Sadi Carnot as a young man in the uniform of the Ecole Polytechnique", "Emile Clapeyron, seated, reading a sheet"],
+  "**Fig. 17.{n}.** Left: Sadi Carnot at 17, in the uniform of the École polytechnique; an engraving of 1878 after the painting by L.-L. Boilly of 1813 ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sadi_Carnot_Boilly_1813.jpg), public domain). Right: Émile Clapeyron, who put Carnot's theory into equations and graphs in 1834; a photograph by an unknown maker, date not known, after 1839 ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Clapeyron-reading.jpg), public domain; the file is small)."),
+ ("fig-rankine", "## 17.1 Edinburgh, 4 February 1850.",
+  "Fig. 17.{n} shows Rankine, a view of Edinburgh, and the plate of his paper of July 1849.",
+  ["img/rankine-annan.jpg", "img/edinburgh-royal-institution-1829.jpg", "img/rankine-1849-plate1.jpg"],
+  ["W. J. M. Rankine, seated, in an academic gown", "The Royal Institution building on the Mound, Edinburgh, engraving", "Plate I: curves of vapour pressure against temperature for four liquids"],
+  "**Fig. 17.{n}.** Left: W. J. M. Rankine; photograph by Thomas Annan, date not known, 1872 or earlier ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:William_John_Macquorn_Rankine_by_Thomas_Annan.jpg), public domain). Centre: the Royal Institution on the Mound, Edinburgh; engraving after T. H. Shepherd, 1829 ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MA(1829)_p.148_-_Royal_Institution,_or_School_of_Arts,_Edinburgh_-_Thomas_Hosmer_Shepherd.jpg), public domain). Right: Plate I of Rankine's paper in the *Edinburgh New Philosophical Journal* XLVII (July 1849): his formula for the pressure of the vapours of alcohol, ether, turpentine and petroleum against Ure's experiments ([Internet Archive](https://archive.org/details/sim_the-edinburgh-new-philosophical-journal_april-1849-october-1849_47), leaf 45)."),
+ ("fig-clausius", "## 17.2 Berlin, 18 February 1850.",
+  "Fig. 17.{n} shows Clausius, Berlin, and the first page of his paper.",
+  ["img/clausius-1865.jpg", "img/berlin-unter-den-linden-1845.jpg", "img/clausius-1850-p368.jpg"],
+  ["Rudolf Clausius, standing, one hand on a book", "Painting of the Opera House and the street Unter den Linden in Berlin", "Printed page 368 with the title of Clausius's paper"],
+  "**Fig. 17.{n}.** Left: Rudolf Clausius, about 1865; photograph by J. Keller, ETH-Bibliothek Zürich ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ETH-BIB-Clausius,_Rudolf_Immanuel_(1822-1888)-Portrait-Portr_08873.png), public domain). Centre: the Royal Opera House and Unter den Linden, Berlin; painting by Eduard Gaertner, 1845 ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eduard_Gaertner_-_Ansicht_der_K%C3%B6niglichen_Oper_und_Unter_den_Linden,_Berlin_(1845).jpg), public domain). Right: the first page of the paper, *Annalen der Physik und Chemie* 79 (1850), p. 368 ([Internet Archive](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/368))."),
+ ("fig-regnault", "## 17.4 The same paper, pages 504 to 524.",
+  "Fig. 17.{n} shows Regnault, whose measurements on steam the chapter uses.",
+  ["img/regnault-1861-65.jpg"],
+  ["Henri Victor Regnault, seated at a table with books"],
+  "**Fig. 17.{n}.** Henri Victor Regnault; carte-de-visite photograph by Léon Crémière, 1861 to 1865, Metropolitan Museum of Art ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Henri_Victor_Regnault_carte_de_visite.jpg), public domain)."),
+ ("fig-poggendorff", "## 17.5 Glasgow, 14 September 1850.",
+  "Fig. 17.{n} shows the editor to whom Rankine wrote, and the old College of Glasgow.",
+  ["img/poggendorff-1856.jpg", "img/glasgow-college-1870.jpg"],
+  ["J. C. Poggendorff, lithograph, half length", "The old University of Glasgow buildings on the High Street"],
+  "**Fig. 17.{n}.** Left: J. C. Poggendorff, editor of the *Annalen der Physik und Chemie*; lithograph by Rudolf Hoffmann, 1856, after a photograph by Halffter ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Poggendorff_Litho.jpg), public domain). Right: the old College of the University of Glasgow on the High Street; photograph by T. and R. Annan, about 1870 ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Front_of_The_University_of_Glasgow_1870.png), public domain)."),
+ ("fig-thomson", "## 17.6 Edinburgh, 17 March 1851.",
+  "Fig. 17.{n} shows Thomson, Joule, and the first page of Thomson's paper.",
+  ["img/thomson-1860s.jpg", "img/joule-1860.jpg", "img/thomson-1851-p261.jpg"],
+  ["William Thomson, seated, in a gown, with a paper", "James Prescott Joule, head and shoulders", "Printed page 261 with the title of Thomson's paper"],
+  "**Fig. 17.{n}.** Left: William Thomson, professor at Glasgow; photograph of the 1860s, maker not known ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lord_Kelvin.jpg), public domain). Centre: James Prescott Joule, about 1860, maker not known, ETH-Bibliothek Zürich ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ETH-BIB-Joule,_James_Prescott_(1818-1889)-Portrait-Portr_08162.tif), public domain). Right: the first page of Thomson's paper, *Trans. RSE* XX, p. 261, read 17 March 1851 ([Internet Archive](https://archive.org/details/transactionsofro20royal/page/261))."),
 ]
 
 def block(fid, src, alt, cap):
-    cap = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", cap)   # a raw HTML block gets no Markdown
+    srcs, alts = (src, alt) if isinstance(src, list) else ([src], [alt])
+    def flex(x):   # flex-grow = width/height, so the images of one row get one height
+        if not x.endswith(".jpg"):
+            return ""
+        w, h = Image.open(P.parent / x).size
+        return f' style="flex:{round(w / h, 3)}"'
+    imgs = "".join(f'<img src="{x}" alt="{a}"{flex(x)}>' for x, a in zip(srcs, alts))   # one line: numbering needs it
+    cap = re.sub(r"\[([^\]]+)\]\((https?://[^ ]+?\.(?:jpg|png|tif)|https?://[^ )]+)\)", r'<a href="\2">\1</a>', cap)
+    cap = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", cap))
     cap = re.sub(r"`(.+?)`", r"<code>\1</code>", cap)
-    return (f'<figure id="{fid}" class="fig">\n<img src="{src}" alt="{alt}">\n'
+    cls = "fig gallery" if srcs[0].endswith(".jpg") else "fig"   # photographs and scans sit in one row
+    return (f'<figure id="{fid}" class="{cls}">\n{imgs}\n'
             f'<figcaption>{cap}</figcaption>\n</figure>')
 
 def main():
