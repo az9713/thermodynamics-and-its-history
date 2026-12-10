@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Heat, steam and atoms, 1660 to 1911: who knew whom</title>
+<meta name="claude:search" content="An interactive network diagram of 54 scientists, engineers and chemists who worked on heat, steam engines and atoms between 1660 and 1911, in five period columns. Point at a line to read the relation in brief text. Select a person to see the contribution and each documented relation: joint work, teaching, quarrel, meeting, or idea only. One button shows only the links between the five periods. Dark page with a relationship map, a legend and a detail panel.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<style>
+  :root {
+    --bg: #0f172a; --card: #1e293b; --text: #e2e8f0; --text2: #cbd5e1; --muted: #94a3b8; --line: #334155;
+    --heat: #fb923c; --atom: #2dd4bf; --other: #94a3b8;
+    --col: #86efac; --tea: #60a5fa; --riv: #f472b6; --met: #fde047; --cit: #94a3b8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1560px; margin: 0 auto; padding: 28px 20px 56px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 6px; text-wrap: balance; }
+  h2 { font-size: 1.1rem; margin: 28px 0 8px; }
+  p { margin: 0 0 10px; color: var(--text2); max-width: 78ch; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 6px; align-items: center; }
+  .keys { display: flex; flex-wrap: wrap; gap: 14px; margin: 4px 0 14px; color: var(--muted); font-size: .9rem; }
+  .keys span { display: inline-flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+  button { font: inherit; font-size: .9rem; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+  button:hover { border-color: var(--muted); }
+  button:focus-visible, g.node:focus-visible { outline: 2px solid var(--atom); outline-offset: 2px; }
+  #legend button[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
+  button.main { border-color: var(--heat); }
+  button.main[aria-pressed="true"] { background: var(--heat); color: #0f172a; font-weight: 600; }
+  .sw { width: 22px; height: 0; border-top: 3px solid; display: inline-block; }
+  .sw.dash { border-top-style: dashed; }
+  figure { margin: 0; }
+  .scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: #0b1220; }
+  svg { display: block; width: 100%; min-width: 1300px; height: auto; }
+  figcaption { color: var(--muted); font-size: .9rem; margin-top: 8px; max-width: 90ch; }
+  .band-title { fill: var(--text); font-size: 19px; font-weight: 600; }
+  .band-sub { fill: var(--muted); font-size: 15px; }
+  .edge { stroke-width: 2.4; transition: opacity .15s; }
+  .edge.riv { stroke-width: 3; }
+  .edge.cit { stroke-dasharray: 7 6; }
+  .hit { stroke: transparent; stroke-width: 14; cursor: pointer; }
+  .edge.hot { stroke-width: 5; opacity: 1; }
+  #tip { position: fixed; z-index: 10; max-width: 340px; pointer-events: none; background: #020617; color: var(--text); border: 1px solid var(--muted); border-radius: 8px; padding: 8px 10px; font-size: .88rem; line-height: 1.4; box-shadow: 0 6px 20px rgba(0,0,0,.5); }
+  #tip b { display: block; }
+  #tip i { display: block; font-style: normal; color: var(--muted); font-size: .8rem; margin-bottom: 2px; }
+  g.node { cursor: pointer; transition: opacity .15s; }
+  g.node text { fill: var(--text); font-size: 17px; text-anchor: middle; paint-order: stroke; stroke: #0b1220; stroke-width: 5px; stroke-linejoin: round; }
+  g.node.sel circle.c { stroke: #fff; stroke-width: 3; }
+  .dim { opacity: .1; }
+  .gone { display: none; }
+  #panel { margin-top: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; min-height: 120px; }
+  #panel h2 { margin: 0 0 4px; font-size: 1.2rem; }
+  #panel .meta { color: var(--muted); font-size: .9rem; margin-bottom: 8px; }
+  #panel ul, #all ul, .limits { margin: 8px 0 0; padding-left: 20px; color: var(--text2); }
+  #panel li, #all li, .limits li { margin: 4px 0; max-width: 90ch; }
+  .tag { font-size: .78rem; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; margin-left: 6px; white-space: nowrap; }
+  .who { color: var(--text); font-weight: 600; }
+  details { margin-top: 18px; }
+  summary { cursor: pointer; color: var(--text); font-weight: 600; }
+  @media (prefers-reduced-motion: reduce) { .edge, g.node { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Heat, steam and atoms, 1660 to 1911: who knew whom</h1>
+  <p>The map shows 54 people in five periods and 60 relations between them. Point at a line to read the relation in brief. Select a person or a line to read the evidence. A solid line is a personal relation. A dashed line is an idea or data link with no personal contact found.</p>
+
+  <div class="controls" id="legend" aria-label="Show or hide relation types"></div>
+  <div class="controls">
+    <button class="main" id="cross" aria-pressed="false">Show only the links between the five periods</button>
+    <button id="clear">Clear selection</button>
+  </div>
+  <div class="keys" aria-label="Colour of each person">
+    <span><i class="dot" style="background:var(--heat)"></i>heat and steam</span>
+    <span><i class="dot" style="background:var(--atom)"></i>atoms and chemistry</span>
+    <span><i class="dot" style="background:linear-gradient(90deg,var(--heat) 50%,var(--atom) 50%)"></i>worked in both</span>
+    <span><i class="dot" style="background:var(--other)"></i>other field or patron</span>
+  </div>
+
+  <figure>
+    <div class="scroll"><svg id="map" viewBox="0 0 1820 900" role="img" aria-label="Network of 54 people who worked on heat, steam and atoms from 1660 to 1911, in five period columns. The heat people and the chemists are joined by personal relations in the second, third and fifth periods. Only four personal relations join one period to the next."></svg></div>
+    <figcaption>The heat people and the chemists share teachers, patrons and quarrels inside three periods. Between the periods, only four personal relations were found. The first period has no personal link to the second.</figcaption>
+  </figure>
+
+  <div id="panel" aria-live="polite"></div>
+
+  <h2>Limits of the evidence</h2>
+  <ul class="limits">
+    <li>The relations come from two source checks that read search extracts of the cited pages, not the full pages.</li>
+    <li>The contribution of each person is general knowledge. It was not checked against sources.</li>
+    <li>No scientist is tied to Newcomen. Savery showed a model to the Royal Society in 1699, with no named scientist.</li>
+    <li>Between 1850 and 1880 no personal link was found from Clausius or Maxwell to Cannizzaro or Mendeleev.</li>
+    <li>Carnot's 1824 book also names Savery and Newcomen. The map does not draw those two idea links.</li>
+  </ul>
+
+  <details id="all"><summary>All 60 relations as a list</summary><ul></ul></details>
+</main>
+
+<div id="tip" role="tooltip" hidden></div>
+
+<script>
+const PERIODS = [
+  [0, 250, "1660–1712", "Forerunners"],
+  [250, 700, "1760–1810", "Britain and France"],
+  [700, 1130, "1803–1865", "Atoms and the laws of heat"],
+  [1130, 1490, "1858–1895", "Periodic table, size of atoms"],
+  [1490, 1820, "1876–1911", "Heat inside chemistry"]
+];
+const FIELD = { h: "heat and steam", a: "atoms and chemistry", b: "worked in both", o: "other field or patron" };
+const TYPES = {
+  col: ["Worked together or friends", "col"],
+  tea: ["Teacher, employer or backer", "tea"],
+  riv: ["Quarrel, priority dispute or lawsuit", "riv"],
+  met: ["Met, wrote, or family tie", "met"],
+  cit: ["Idea or data only, no contact found", "cit"]
+};
+const EV = { D: "document of the time", R: "later recollection", H: "historian's argument", S: "catalogue record only" };
+// id, name, period, field, x, y, contribution
+const N = [
+  ["huygens", "Huygens", 1, "o", 80, 170, "Wave theory of light; pendulum clock."],
+  ["boyle", "Boyle", 1, "b", 200, 170, "Gas pressure and volume law (1662)."],
+  ["papin", "Papin", 1, "b", 140, 300, "Pressure cooker with safety valve (1679); piston steam engine proposal (1690)."],
+  ["savery", "Savery", 1, "h", 140, 500, "Steam pump patent (1698). He showed a model to the Royal Society in 1699. No tie to a named scientist was found."],
+  ["newcomen", "Newcomen", 1, "h", 140, 680, "First working piston steam engine (1712). No documented tie to any scientist. The story that Hooke advised him rests on one claim from 1797."],
+  ["black", "Black", 2, "b", 330, 150, "Latent heat; carbon dioxide."],
+  ["priestley", "Priestley", 2, "a", 470, 130, "Isolated oxygen (1774)."],
+  ["cavendish", "Cavendish", 2, "a", 600, 190, "Hydrogen; composition of water."],
+  ["watt", "Watt", 2, "b", 400, 270, "Separate condenser for the steam engine (patent 1769)."],
+  ["lavoisier", "Lavoisier", 2, "b", 545, 340, "Oxygen theory of burning; first modern list of elements (1789)."],
+  ["laplace", "Laplace", 2, "o", 660, 300, "Mathematician: celestial mechanics and probability."],
+  ["berthollet", "Berthollet", 2, "a", 300, 390, "Chlorine bleaching."],
+  ["rumford", "Rumford", 2, "h", 620, 470, "Showed that heat from cannon boring is motion, not a fluid (1798). Founded the Royal Institution."],
+  ["hornblower", "Hornblower", 2, "h", 300, 560, "Two-cylinder engine. Sources differ on which Hornblower brother was sued."],
+  ["davy", "Davy", 2, "a", 560, 640, "Isolated potassium and sodium by electric current (1807)."],
+  ["giddy", "Giddy", 2, "o", 380, 720, "Davies Giddy, later Gilbert: Cornish patron and calculator."],
+  ["trevithick", "Trevithick", 2, "h", 480, 810, "High-pressure engine; first rail locomotive (1804)."],
+  ["avogadro", "Avogadro", 3, "a", 740, 110, "Equal gas volumes hold equal numbers of molecules (1811)."],
+  ["berzelius", "Berzelius", 3, "a", 900, 200, "Accurate atomic weights; chemical symbols. He also attacked Dumas in 1838."],
+  ["wohler", "Wöhler", 3, "a", 1040, 180, "Organic chemistry; joint work with Liebig."],
+  ["gaylussac", "Gay-Lussac", 3, "a", 850, 310, "Gases combine in simple volume ratios (1808)."],
+  ["dulong", "Dulong & Petit", 3, "b", 968, 322, "Heat capacity gives atomic weight (1819)."],
+  ["liebig", "Liebig", 3, "a", 1070, 290, "Methods of organic chemistry; laboratory teaching."],
+  ["dalton", "Dalton", 3, "a", 750, 330, "Atomic theory with atomic weights (1808). Thomas Thomson printed it first, in 1807."],
+  ["regnault", "Regnault", 3, "b", 930, 400, "Precise steam and gas measurements for the French government."],
+  ["mayer", "Mayer", 3, "h", 1070, 410, "Heat and work are equivalent (1842)."],
+  ["rankine", "Rankine", 3, "h", 1060, 540, "Engineer; theory of the steam engine."],
+  ["joule", "Joule", 3, "b", 800, 540, "Measured the mechanical equivalent of heat."],
+  ["clement", "Clément", 3, "b", 740, 630, "Chemist; steam memoir (1819)."],
+  ["thomson", "Thomson (Kelvin)", 3, "h", 950, 640, "William Thomson, Lord Kelvin: absolute temperature scale (1848)."],
+  ["clausius", "Clausius", 3, "h", 1070, 730, "Two laws of heat (1850); entropy (1865). He quarrelled with Tait."],
+  ["carnot", "Carnot", 3, "h", 740, 740, "Limit on engine efficiency (1824). His book names Savery, Newcomen, Watt and Trevithick."],
+  ["clapeyron", "Clapeyron", 3, "h", 850, 790, "Put Carnot's theory into equations and graphs (1834)."],
+  ["cannizzaro", "Cannizzaro", 4, "a", 1230, 120, "Revived Avogadro; consistent atomic weights (1858)."],
+  ["newlands", "Newlands", 4, "a", 1420, 130, "Every eighth element is similar (1865). The Chemical Society mocked the paper in 1866."],
+  ["mendeleev", "Mendeleev", 4, "a", 1320, 230, "Periodic table with predictions (1869)."],
+  ["lecoq", "Lecoq", 4, "a", 1440, 250, "Lecoq de Boisbaudran: found gallium (1875)."],
+  ["meyer", "L. Meyer", 4, "a", 1200, 290, "Lothar Meyer: periodic table (1870)."],
+  ["winkler", "Winkler", 4, "a", 1440, 350, "Found germanium (1886)."],
+  ["kekule", "Kekulé", 4, "a", 1350, 440, "Carbon forms four bonds and chains (1858)."],
+  ["couper", "Couper", 4, "a", 1440, 480, "Carbon forms four bonds and chains (1858)."],
+  ["ramsay", "Ramsay", 4, "b", 1250, 580, "Found argon and the other noble gases."],
+  ["rayleigh", "Rayleigh", 4, "a", 1380, 620, "Found argon with Ramsay (1894)."],
+  ["loschmidt", "Loschmidt", 4, "b", 1200, 690, "First size of a molecule (1865)."],
+  ["boltzmann", "Boltzmann", 4, "h", 1430, 700, "Statistical theory of gases and of entropy."],
+  ["maxwell", "Maxwell", 4, "h", 1310, 840, "Statistical theory of gases."],
+  ["gibbs", "Gibbs", 5, "b", 1560, 200, "Heat theory of chemical reactions (1876 to 1878)."],
+  ["arrhenius", "Arrhenius", 5, "b", 1690, 290, "Salts split into ions in water (1884)."],
+  ["ostwald", "Ostwald", 5, "b", 1560, 380, "Founded physical chemistry. He accepted atoms in 1908."],
+  ["vanthoff", "van 't Hoff", 5, "b", 1710, 420, "Carbon bonds point to four corners (1874). Kolbe attacked him in print in 1877."],
+  ["nernst", "Nernst", 5, "b", 1690, 540, "Third law of heat (1906). Organised the 1911 Solvay conference."],
+  ["haber", "Haber", 5, "b", 1765, 640, "Ammonia from air."],
+  ["einstein", "Einstein", 5, "h", 1700, 740, "Quantum theory of heat capacity (1907)."],
+  ["planck", "Planck", 5, "b", 1600, 800, "Radiation law (1900). The quantum story starts here."]
+];
+// a, b, type, text, evidence
+const E = [
+  ["huygens", "papin", "tea", "Papin was Huygens's assistant in Paris, from 1671.", "H"],
+  ["boyle", "papin", "tea", "Papin worked with Boyle on the air pump, 1676 to 1679.", "H"],
+  ["black", "watt", "col", "Friends from about 1763. Black explained latent heat to Watt in 1764. Watt wrote in 1814 that it did not suggest his condenser.", "R"],
+  ["watt", "priestley", "col", "Both were in the Birmingham Lunar Society. Priestley passed on Watt's letter about water.", "R"],
+  ["watt", "cavendish", "riv", "Both claimed the composition of water, 1783 to 1784.", "D"],
+  ["watt", "lavoisier", "riv", "Rival claim on water. Indirect only: Blagden told Lavoisier of Watt's work. No direct document was found.", "D"],
+  ["priestley", "lavoisier", "met", "They met in Paris in October 1774. Priestley told Lavoisier about the new air.", "D"],
+  ["black", "lavoisier", "met", "Letters, 1789 to 1790.", "S"],
+  ["lavoisier", "laplace", "col", "Joint memoir on heat with the ice calorimeter, 1783.", "D"],
+  ["watt", "berthollet", "col", "They met in Paris in 1786. Watt scaled up Berthollet's chlorine bleaching.", "H"],
+  ["rumford", "lavoisier", "met", "Rumford's 1798 paper tested Lavoisier's heat fluid. He married Lavoisier's widow in 1805.", "D"],
+  ["rumford", "davy", "tea", "Rumford engaged Davy for the Royal Institution in 1801.", "H"],
+  ["giddy", "davy", "tea", "Giddy backed the young Davy and showed him a laboratory at Hayle.", "R"],
+  ["giddy", "trevithick", "tea", "Trevithick came to Giddy for advice on strong steam.", "R"],
+  ["giddy", "hornblower", "tea", "Giddy advised Hornblower and was a witness in the 1796 patent trial.", "H"],
+  ["watt", "hornblower", "riv", "Boulton and Watt won a patent suit against Hornblower and Maberly, 1796 to 1799.", "H"],
+  ["watt", "davy", "tea", "Watt built gas apparatus for Beddoes. Watt's son Gregory recommended Davy to Beddoes.", "H"],
+  ["davy", "dalton", "met", "They dined together on 26 December 1809. Dalton refused Davy's 1810 offer to propose him for the Royal Society.", "D"],
+  ["carnot", "watt", "cit", "Carnot's 1824 book names Watt's engines. No personal contact was found.", "D"],
+  ["carnot", "trevithick", "cit", "Carnot's 1824 book names Trevithick's engines. No personal contact was found.", "D"],
+  ["dalton", "gaylussac", "riv", "Dalton rejected Gay-Lussac's law of volumes in print in 1810. Gay-Lussac called on him in Paris in 1822.", "D"],
+  ["dalton", "berzelius", "riv", "Berzelius criticised Dalton's method in print, 1813 to 1815. No meeting was found.", "D"],
+  ["dalton", "joule", "tea", "Joule had lessons from Dalton, 1834 to 1837.", "H"],
+  ["avogadro", "dalton", "cit", "Avogadro's 1811 paper names Dalton's ideas. No letter or meeting was found.", "H"],
+  ["avogadro", "cannizzaro", "cit", "Cannizzaro revived Avogadro's idea in 1858. Avogadro died in 1856.", "H"],
+  ["gaylussac", "regnault", "tea", "Regnault was Gay-Lussac's assistant and successor.", "H"],
+  ["berzelius", "dulong", "col", "Dulong measured the composition of water with Berzelius in 1819. Dulong and Petit used his atomic weights.", "D"],
+  ["berzelius", "wohler", "tea", "Wöhler was Berzelius's pupil and translator.", "H"],
+  ["liebig", "wohler", "col", "Friends from 1825. Joint work on the benzoyl radical, 1832.", "H"],
+  ["liebig", "mayer", "tea", "Liebig's journal printed Mayer's 1842 paper after another journal did not.", "H"],
+  ["clement", "carnot", "tea", "Carnot attended Clément's lectures and cites his unpublished memoir.", "D"],
+  ["carnot", "clapeyron", "cit", "Clapeyron put Carnot's theory into equations in 1834. No personal contact was found.", "H"],
+  ["clapeyron", "thomson", "cit", "Thomson knew Carnot's work only through Clapeyron's paper until 1848.", "H"],
+  ["regnault", "thomson", "tea", "Thomson worked in Regnault's Paris laboratory in 1845.", "H"],
+  ["regnault", "rankine", "cit", "Rankine used Regnault's steam data from 1849.", "H"],
+  ["joule", "thomson", "col", "They met at Oxford in 1847, published jointly in 1853, and stayed friends.", "R"],
+  ["mayer", "joule", "riv", "Priority dispute over the equivalence of heat and work, 1842 to 1868. Tyndall and Tait fought it in print.", "D"],
+  ["thomson", "ramsay", "tea", "Ramsay worked six months in Thomson's laboratory.", "H"],
+  ["clausius", "loschmidt", "cit", "Loschmidt's 1865 molecule size used Clausius's gas theory.", "H"],
+  ["maxwell", "loschmidt", "cit", "Loschmidt's 1865 molecule size used Maxwell's gas theory.", "H"],
+  ["meyer", "loschmidt", "cit", "Loschmidt used gas data of O. E. Meyer, the physicist brother of Lothar Meyer.", "H"],
+  ["cannizzaro", "mendeleev", "met", "Mendeleev heard Cannizzaro speak at Karlsruhe in September 1860.", "R"],
+  ["cannizzaro", "meyer", "met", "Meyer read Cannizzaro's Karlsruhe pamphlet. He wrote in 1891 that the scales fell from his eyes.", "R"],
+  ["mendeleev", "meyer", "riv", "Priority dispute in print, 1869 to 1872. They shared the Davy Medal in 1882 and were respectful friends later.", "H"],
+  ["mendeleev", "newlands", "cit", "Mendeleev named Newlands as a forerunner in 1889. No personal contact was found.", "H"],
+  ["mendeleev", "lecoq", "met", "Exchange in print, 1875 to 1877. Mendeleev's predicted density of gallium, 5.9, proved correct.", "D"],
+  ["mendeleev", "winkler", "col", "Letters from 1886, after Winkler found germanium. A friendship by letter followed.", "H"],
+  ["mendeleev", "ramsay", "met", "Letters and public disagreement about argon, 1895 to 1903.", "D"],
+  ["kekule", "couper", "riv", "Priority dispute over carbon chains, 1858.", "H"],
+  ["rayleigh", "ramsay", "col", "Joint discovery of argon. Letters of August 1894 agreed joint publication.", "D"],
+  ["boltzmann", "ostwald", "riv", "Public quarrel about atoms at Lübeck in 1895. They stayed friends. Ostwald tried to bring Boltzmann to Leipzig in 1902.", "H"],
+  ["boltzmann", "arrhenius", "tea", "Arrhenius worked with Boltzmann in Graz in 1887.", "H"],
+  ["gibbs", "ostwald", "col", "Ostwald asked Gibbs for a German edition in 1887 and printed it in 1892.", "D"],
+  ["ostwald", "arrhenius", "tea", "Ostwald travelled to Uppsala to meet Arrhenius and backed his 1884 thesis.", "H"],
+  ["arrhenius", "vanthoff", "col", "Arrhenius worked with van 't Hoff in 1888.", "H"],
+  ["ostwald", "vanthoff", "col", "Friends and collaborators from the 1880s.", "H"],
+  ["ostwald", "planck", "riv", "Planck opposed Ostwald's energy theory in 1895.", "H"],
+  ["planck", "clausius", "cit", "Planck defended Clausius's form of the second law. This is an idea link.", "H"],
+  ["nernst", "haber", "riv", "Nernst called Haber's ammonia figures highly inaccurate at a public meeting in May 1907.", "D"],
+  ["nernst", "einstein", "tea", "Nernst tested Einstein's 1907 formula, visited him in 1910, and brought him to the 1911 Solvay conference.", "D"]
+];
+//--render--
+const NS = "http://www.w3.org/2000/svg";
+const svg = document.getElementById("map");
+const panel = document.getElementById("panel");
+const byId = Object.fromEntries(N.map(n => [n[0], n]));
+const mk = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); (parent || svg).appendChild(e); return e; };
+const css = v => "var(--" + v + ")";
+const isCross = e => byId[e[0]][2] !== byId[e[1]][2];
+const state = { node: null, edge: null, cross: false, off: new Set() };
+const tip = document.getElementById("tip");
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+
+const defs = mk("defs", {});
+const grad = mk("linearGradient", { id: "both", x1: 0, y1: 0, x2: 1, y2: 0 }, defs);
+mk("stop", { offset: "50%", "stop-color": "#fb923c" }, grad);
+mk("stop", { offset: "50%", "stop-color": "#2dd4bf" }, grad);
+
+PERIODS.forEach((p, i) => {
+  mk("rect", { x: p[0], y: 0, width: p[1] - p[0], height: 900, fill: i % 2 ? "#0f172a" : "#0b1220" });
+  const t = mk("text", { x: p[0] + 16, y: 34, class: "band-title" }); t.textContent = p[2];
+  const s = mk("text", { x: p[0] + 16, y: 56, class: "band-sub" }); s.textContent = p[3];
+});
+
+const edgeEls = E.map((e, i) => {
+  const a = byId[e[0]], b = byId[e[1]];
+  const pos = { x1: a[4], y1: a[5], x2: b[4], y2: b[5] };
+  const line = mk("line", Object.assign({ class: "edge " + e[2], stroke: css(e[2]) }, pos));
+  const hit = mk("line", Object.assign({ class: "hit" }, pos));
+  const show = ev => {
+    tip.innerHTML = "<b>" + esc(a[1] + " and " + b[1]) + "</b><i>" + TYPES[e[2]][0] + "</i>" + esc(e[3]);
+    tip.hidden = false;
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(ev.clientX + 14, window.innerWidth - w - 8)) + "px";
+    tip.style.top = (ev.clientY + 18 + h > window.innerHeight ? ev.clientY - h - 12 : ev.clientY + 18) + "px";
+    line.classList.add("hot");
+  };
+  hit.addEventListener("mouseenter", show);
+  hit.addEventListener("mousemove", show);
+  hit.addEventListener("mouseleave", () => { tip.hidden = true; line.classList.remove("hot"); });
+  hit.addEventListener("click", ev => { ev.stopPropagation(); state.edge = i; state.node = null; update(); });
+  return [line, hit];
+});
+
+const fill = f => f === "h" ? css("heat") : f === "a" ? css("atom") : f === "b" ? "url(#both)" : css("other");
+const nodeEls = N.map(n => {
+  const g = mk("g", { class: "node", tabindex: 0, role: "button", "aria-label": n[1] + ", " + PERIODS[n[2] - 1][2] + ", " + FIELD[n[3]] });
+  mk("circle", { cx: n[4], cy: n[5], r: 18, fill: "transparent" }, g);
+  mk("circle", { class: "c", cx: n[4], cy: n[5], r: 11, fill: fill(n[3]), stroke: "#0b1220", "stroke-width": 2 }, g);
+  if (n[0] === "newcomen" || n[0] === "savery") mk("circle", { cx: n[4], cy: n[5], r: 17, fill: "none", stroke: css("muted"), "stroke-dasharray": "3 4" }, g);
+  const t = mk("text", { x: n[4], y: n[5] + 30 }, g); t.textContent = n[1];
+  const pick = ev => { ev.stopPropagation(); state.node = n[0]; state.edge = null; update(); };
+  g.addEventListener("click", pick);
+  g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); pick(ev); } });
+  return g;
+});
+svg.addEventListener("click", () => { state.node = null; state.edge = null; update(); });
+
+const legend = document.getElementById("legend");
+Object.keys(TYPES).forEach(k => {
+  const b = document.createElement("button");
+  b.setAttribute("aria-pressed", "true");
+  b.innerHTML = '<i class="sw' + (k === "cit" ? " dash" : "") + '" style="border-color:' + css(k) + '"></i>' + TYPES[k][0];
+  b.addEventListener("click", () => { state.off.has(k) ? state.off.delete(k) : state.off.add(k); b.setAttribute("aria-pressed", String(!state.off.has(k))); update(); });
+  legend.appendChild(b);
+});
+const crossBtn = document.getElementById("cross");
+crossBtn.addEventListener("click", () => { state.cross = !state.cross; state.node = null; state.edge = null; crossBtn.setAttribute("aria-pressed", String(state.cross)); update(); });
+document.getElementById("clear").addEventListener("click", () => { state.node = null; state.edge = null; state.cross = false; crossBtn.setAttribute("aria-pressed", "false"); update(); });
+
+const rel = (e, other) => '<li><span class="who">' + esc(other) + ".</span> " + esc(e[3]) + ' <span class="tag">' + TYPES[e[2]][0].toLowerCase() + '</span><span class="tag">' + EV[e[4]] + "</span></li>";
+const pair = e => byId[e[0]][1] + " and " + byId[e[1]][1];
+
+function update() {
+  const live = new Set();
+  E.forEach((e, i) => {
+    const hidden = state.off.has(e[2]);
+    let on = !hidden;
+    if (state.node) on = on && (e[0] === state.node || e[1] === state.node);
+    else if (state.edge !== null) on = on && i === state.edge;
+    else if (state.cross) on = on && isCross(e);
+    edgeEls[i][0].classList.toggle("gone", hidden);
+    edgeEls[i][1].classList.toggle("gone", hidden);
+    edgeEls[i][0].classList.toggle("dim", !hidden && !on);
+    if (on) { live.add(e[0]); live.add(e[1]); }
+  });
+  const filtering = state.node || state.edge !== null || state.cross;
+  N.forEach((n, i) => {
+    nodeEls[i].classList.toggle("sel", n[0] === state.node);
+    nodeEls[i].classList.toggle("dim", !!filtering && !live.has(n[0]) && n[0] !== state.node);
+  });
+  if (state.node) {
+    const n = byId[state.node];
+    const mine = E.filter(e => e[0] === n[0] || e[1] === n[0]);
+    panel.innerHTML = "<h2>" + esc(n[1]) + '</h2><div class="meta">' + PERIODS[n[2] - 1][2] + " · " + PERIODS[n[2] - 1][3] + " · " + FIELD[n[3]] + "</div><p>" + esc(n[6]) + "</p>" +
+      (mine.length ? "<ul>" + mine.map(e => rel(e, byId[e[0] === n[0] ? e[1] : e[0]][1])).join("") + "</ul>" : "<p>No documented relation to another person on this map.</p>");
+  } else if (state.edge !== null) {
+    const e = E[state.edge];
+    panel.innerHTML = "<h2>" + esc(pair(e)) + "</h2><ul>" + rel(e, TYPES[e[2]][0]) + "</ul>";
+  } else if (state.cross) {
+    const xs = E.filter(isCross);
+    const personal = xs.filter(e => e[2] !== "cit");
+    panel.innerHTML = "<h2>Links between the five periods</h2><p>" + xs.length + " relations join one period to another. " + personal.length + " are personal and " + (xs.length - personal.length) + " are idea links only. The first period has no personal link to the second.</p><ul>" +
+      xs.map(e => rel(e, pair(e) + " (" + PERIODS[byId[e[0]][2] - 1][2] + " to " + PERIODS[byId[e[1]][2] - 1][2] + ")")).join("") + "</ul>";
+  } else {
+    panel.innerHTML = "<h2>Select a person or a line</h2><p>The panel shows the contribution of the person, each documented relation, and the kind of evidence for it.</p>";
+  }
+}
+document.querySelector("#all ul").innerHTML = E.map(e => rel(e, pair(e))).join("");
+update();
+</script>
+</body>
+</html>
