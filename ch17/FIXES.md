@@ -62,3 +62,88 @@ Check script: `code/ch17/fix_checks.py` (PASS, 141 checks). For each item it ass
 - Letters that still have more than one use, and why they were left: $\omega$ (§17.6) against $\omega_1$, $\omega_2$ (§17.3), and $\Phi$ (§17.6) against $\Phi_1$, $\Phi_2$ (§17.2) are different written symbols; $D$ is "a domain of states" in §17.2, §17.4 and §17.6 (one meaning); $P$ (§17.6) clashes only with Rankine's $P$ inside his copies (N1 rule 1); $\varepsilon_D$ (§17.4) and $\epsilon$ (base of logarithms) are different glyphs. The labels (H1), (A1), and so on name different assumptions in different proofs; N5 now says that each set is defined at the head of its proof. A systematic search for clashes beyond the N2/N5 letters (for example $q$, $u$, $\Delta$) was not made.
 - `ep17*` check scripts still test the episode drafts, not the chapter (CHECKS.md says so).
 - The chapter needs a second review; passing scripts do not prove that no printed error remains.
+
+## Final repair pass (REVIEW-2A, REVIEW-2B, REVIEW-2-PARTIAL), 2026-12-10
+
+Each item was verified before the edit: by derivation, by a computation in `code/ch17/fix_checks.py`, or by a grep of LEDGER.md and EVIDENCE.md lines 5080 to 9477. Line numbers are lines of `chapter17.md` after this pass. "fc" = `fix_checks.py`, block "final repair pass", with the item label; "scan" = `code/ch17/symbol_scan.py` (new). `assemble.py` was not run.
+
+### REVIEW-2A, blocking
+
+| Item | Verdict | Change | Line | Check |
+|---|---|---|---|---|
+| B1 $\lambda$ as scale factor | Accepted | (Sc) and the proof of (17.103) write $\Lambda$; N5 row of $\Lambda$ names both uses (§17.6 engine size, §17.7 mass) | 1546, 1556, N5 | fc 2A-B1; scan ($\lambda$ in §17.6 only on lines that name Thomson) |
+| B2 $\tau$ with three meanings | Accepted | Lemma of §17.4: $\tau \to t'$, $\tau^* \to t^*$ (46 places); restatement in §17.6: $I(t')\,dt'$; proof of (17.155): body $\mathfrak M$, times $\vartheta_0$, $\vartheta_1$; N2 note on $\tau$ rewritten (copies, quotes, Gap (vi)); N5 rows updated | 1181–1193, 1660, 2223, 2381, N5 | fc 2A-B2, item 5 string updated; scan ($\tau$ has no own meaning; none in §17.4, §17.8) |
+| B3 grid result as interval result | Accepted | Row 388 labelled "from Regnault's differences (row 2)"; 399: fit bound $J \ge 451.6/0.305 = 1480.7$ on the whole interval (3.2 times 460), grid minimum 1508 at 200° (3103 at 0°); Regnault's differences 1512 at the points of the table, 3.29 times 460 | 388, 399 | fc 2A-B3 (computes 1508.13, 3102.86, 1480.66 from the printed bracket and 1480.6 from the unrounded one; the five row values from the printed $h$ within the rounding of $h$) |
+| B4 (17.153) five rows as interval | Accepted | Display states the five rows; next sentence: third column is Clausius's (17.70), so $-h>0$ on $[-20°, 230°]$ by (17.71); no claim between rows for the second column. 1438 (2A-N14) limited the same way | 2179, 2183, 1438 | fc 2A-B4 (parses the five rows; column 3 equals (17.70) within 0.001) |
+| B5 wrong reason "by (Sc)" | Accepted | The reason is now the second part of (17.103) (same ratio for every reversible engine between the two reservoirs, whatever its substance and size); the duplicate clause was merged | 1662 | fc 2A-B5 |
+| B6 "only when" | Accepted | "coincide under (C1) to (C4) ...; with the data of 1850 their second terms are equal only if $J = J^*$, (17.88), with $\sigma$ neglected" | 1458 | fc 2A-B6 |
+| B7 $X$ with two meanings | Accepted | §17.1 writes $\Theta(T)$ (8 places) with the flag "($\Theta$ is defined in §17.5, (17.81))"; N5 row of $\Theta$ names §17.1 | 392, N5 | fc 2A-B7; scan ($X$ only in §17.6) |
+
+### REVIEW-2A, non-blocking
+
+| Item | Verdict | Change | Line | Check |
+|---|---|---|---|---|
+| N1 pressure on a section | Accepted | (A2): the force on a section is the pressure of the state; normal viscous stress neglected | 2208 | fc 2A-N1 |
+| N2 wording of Case II | Accepted (derived: $\int h\,dt - A\int p\,ds = \Delta U$ along saturation by (17.6)) | The outer work is $p_2(s_2-s_1)$; $\int p\,ds$ enters through the change of $U$ | 2132 | fc 2A-N2 |
+| N3 which pair is 0.26 % | Accepted | 436.6 against 435.5 is 0.26 %; printed 437 against 435.5 is 0.34 % | 1158 | fc 2A-N3 |
+| N4 $B$ and $\Delta$ in the proof of (17.155) | Accepted | Done with B2 ($\mathfrak M$, $\vartheta_0$, $\vartheta_1$); N5 row added | 2223, N5 | fc 2A-B2 |
+| N5 $\oint c_{\rm r}\,dT = 0$ | Accepted | N1 rule 3 states the condition "$c_{\rm r}$ depends on $T$ only" | 2327 | fc 2A-N5 |
+| N6 letter $m$ | Accepted | Lemma 2 writes $m_0$; N5 row; N2 row $x$ now gives Rankine's $m$ (weight still vapour) in his column | 1988–1990, N2, N5 | fc 2A-N6; scan ($m$ only in copies of Clausius and Rankine) |
+| N7 index $k$ | Accepted | Index $j$ in the proof of (17.112); the step is $\Delta_n$; N5 row (it named "(17.115)"; the proof is of (17.112)) | 1694–1709, N5 | scan (no $k$ in that proof); fc 2A-N7 |
+| N8 time order 898–910 | No change | The reviewer accepts the stated return to May 1850; FIXES.md (first pass) gives the reason | — | — |
+| N9 "December 1850" not re-read | Accepted | Note 178-2 says the date is read in EVIDENCE.md (batch 15d) only, and quotes LEDGER E11 "a different note on p. 474, not re-read". Leaf 496 was not re-read in this pass | 3146 | fc 2A-N9 |
+| N10 Not found list | No change | The reviewer found no defect | — | — |
+| N11 `ep17*` scripts test drafts | No change | True; `fix_checks.py` and `symbol_scan.py` test the chapter text | — | CHECKS.md |
+| N12 sum of the $O(y^2)$ remainders | Accepted | One clause: $y_j = O(\Delta_n)$ uniformly, each remainder $o(\Delta_n)$, the $n$ remainders inside $n\,o(\Delta_n)$ | 1709 | fc 2A-N12 |
+| N13 wrong citation (17.86) | Accepted (derived: (C2) gives $U = c_v t + $ const, (C1) gives $Apv = AR(a+t)$) | Cites (C1), (C2) and (17.33) of §17.2, with the three steps | 2255 | fc 2A-N13 |
+| N14 line 1438 | Accepted | Done with B4 | 1438 | fc 2A-N14 |
+| N15 $Y$ not in N5 | Accepted | N5 row of §17.6 adds $Y$ and the closed path $\Gamma$ | N5 | scan ($Y$ only in §17.6) |
+
+### REVIEW-2B, blocking
+
+| Item | Verdict | Change | Line | Check |
+|---|---|---|---|---|
+| B1 Joule's account of Oxford 1847 | Accepted; found in the record | EVIDENCE.md 9272 (Thompson, *Life*, vol. 1, p. 264, IMG; Joule 1885; type R) and 9273 (p. 264–265, Thomson 1882, type R). The text gives Joule's words first, then Thomson's with the restored sentence "So instead of rising ... I waited till it was over ...", then: both type R, 38 and 35 years after (code comment to fix_checks.py), this book does not decide. Note 176-8 gives both sources and types | 1480, note 176-8 | fc 2B-B1 (both quotes word for word in EVIDENCE.md and in the chapter) |
+| B2 "autumn of 1851" | Accepted | 2099 and 2305: "a later number of volume 2 (the month was not read)"; note 178-24 keeps the ledger phrase only as a quote with "month of the second note not read" | 2099, 2305, 3190 | fc 2B-B2 ("autumn" only in note 178-24) |
+| B3 dated claims with no note | Accepted | 2074: [^177-29] after the Old Ford numbers, [^177-37][^177-36] after (17.146); 2313: the claim "the start of the measurement" (no document) replaced by what note 178-25 supports, with the note; 2315: "took up the question with experiments" (no document of their object) replaced by "Chapter 18 takes up this question" and the dated experiments with [^178-25]; Not found item 60 added for the object of the experiments of 1852 | 2074, 2313, 2315, 2536 | fc 2B-B3 |
+| B4 $\lambda$ | Accepted | = 2A-B1 | 1546, 1556 | fc 2A-B1 |
+| B5 $X$ three meanings | Accepted | = 2A-B7, and the bracket of (17.22) in §17.4 is $\Xi$ (N5 row, local) | 392, 942, 944, N5 | fc 2A-B7, 2B-B5 (SymPy: ratio $= R\,dt/(v\,l_v) + O(dt^2)$) |
+| B6 $g$ for $g_U$ | Accepted | $\partial g_U/\partial t$ | 595 | fc 2B-B6; scan ($g$ only in §17.1, §17.8) |
+| B7 corner labels | Accepted | All point labels of §17.2 upright ($\mathrm a$ to $\mathrm d$, $\mathrm{ab}$, $\mathrm{bk}$, $\mathrm{ef}$, $\mathrm{og} = \mathrm{oe} + \dots$; 21 patterns); N5 row. The chapter prints no figures (no image in the file), so no figure letters to match | 467–641, N5 | fc item 2 string and 2B-B7; scan (no italic corner label) |
+| B8 15 notes without D/R/H | Accepted | Letter added to each, after checking the cited source: H for the 9 absence or classification notes; D (page map) for 171-37, 175-12, 175-25, 176-31; D (OCR only) for 176-17, 178-3. Also 175-5 ("only H") now ends "Type H" | notes | fc 2B-B8 (all 308 notes match "Type D/R/H") |
+| B9 $\tau$ | Accepted | = 2A-B2 | — | fc 2A-B2 |
+| B10 $F$ and $P$ | Accepted | 357: $F_{\rm sat}$; Solution 17.7: the polynomial is $f_7$ (as $f_4$ of Problem 17.5), N5 row | 357, 2580, N5 | fc 2B-B10, "sol 17.7" string updated |
+
+### REVIEW-2B, non-blocking
+
+| Item | Verdict | Change | Line | Check |
+|---|---|---|---|---|
+| N-1 garbled last sentence of 17.5 | Accepted | Rewritten with Thomson's paper as subject | 1462 | fc 2B-N1 |
+| N-2 return link of 17.7 | Accepted; document found | Rankine's footnote of 7 June 1851 (Phil. Mag. ser. 4, vol. 2, p. 65; EVIDENCE.md 8181), quoted: it prints $(\tau_1-\tau_0)/(\tau_1-\kappa)$, (17.137), and cites "vol. xx. part 2" for it and for the comparison with the Old Ford engine; note 178-20 | 2074 | fc 2B-N2 (quotes word for word) |
+| N-3 time order | No change | Reviewer accepts | — | — |
+| N-4 date of 18 Feb 1850 | Accepted | Caveat in the text: heading of p. 36, inference for p. 42, note 172-2 | 439 | fc 2B-N4 |
+| N-5 small letters | Accepted | $e$ removed (counterexample written with $\eta$); "$\Delta = 80°$" removed; $\Delta$ of (17.112) is $\Delta_n$; $M \to M_{\log}$ in both places (N5); $\Gamma$ in N5; forward use of (17.118) flagged "(defined in §17.6, below)"; index $k \to j$; the bare $G$ of Green's theorem in §17.2 (a region; $G$ is the coefficient of $dt$ in §17.6) is now $G_\nu$ | 1668, 1061, 1709, 1041, 1065, 1581, 619, N5 | fc 2B-N5, item 6 string updated; scan ($G$ only in §17.6) |
+| N-6 0.98671 | Rejected (the only rejection) | With the exact inputs, $(1-\epsilon^{-10/373})/(10/373) = 0.986714$, which rounds to the printed 0.98671; the reviewer's 0.986727 uses the rounded 0.026810 in the exponent | — | fc 2B-N6; problems.py P4 |
+| N-7 note 178-27 | Accepted | Lists the notes of the events and of the absences | 3196 | fc 2B-N7 |
+| N-8 "No personal contact" four times | Accepted | Kept in §17.1 (429) and §17.8 (2309); 1223 and 1250 now refer to §17.1 | 1223, 1250 | fc 2B-N8 |
+| N-9 partial review items | Accepted | = 2A-B5, 2A-B6, 2A-N12 | — | — |
+| 4.2 plain $c$ for $c_{\rm liq}$ | Accepted | 1803 and 2140 write $c_{\rm liq}$. The scan found more: the chapter-form equations of Thomson's steam in §17.6, (17.121) to (17.124) and the lines between, printed Thomson's $c$; now $c_{\rm liq}$ in 6 places. Copies of Clausius and Thomson keep $c$ (N2, row $c_{\rm liq}$) | 1765, 1772, 1785, 1789, 1791, 1798, 1803, 2140 | fc "c_liq"; scan ($c$ has no own meaning; only in copies) |
+
+### REVIEW-2-PARTIAL
+
+| Item | Verdict | Where |
+|---|---|---|
+| 1709 remainders | Accepted | 2A-N12 |
+| 1662 reason | Accepted | 2A-B5 |
+| 1458 "only" | Accepted | 2A-B6 |
+
+### Symbol scan (step 1 of the task)
+
+`code/ch17/symbol_scan.py` lists 261 symbols (letter, alphabet, subscript) with their sections (`--list`), and checks: (a) 17 letters ($\lambda$, $\Lambda$, $\tau$, $X$, $Y$, $\Theta$, $\Xi$, $g$, $F$, $P$, $e$, $B$, $m$, $\Delta$, $G$, $c$, $k$) have their one meaning in the allowed sections, other uses only in copies or mentions of an author's letter (copy sections and line markers set by reading each place); (b) every symbol in the first column of an N5 row is used outside quotes only in the sections that its N5 rows name (37 rows, read mechanically from the rows; the sections of all rows that contain the symbol are merged, and a letter that N2 declares in any column is left to N2 and to rule (a)); (c) every bare letter outside quotes in §17.1 to §17.8, Problems and Solutions is declared, as an exact symbol, in N2/N5 (any column) or is an operator letter ($d$, $O$, $o$, $\pi$); (d) every symbol with a word or letter as subscript is declared in N2/N5 or defined in the text at first use (21 such, listed in the script with the place); (e) no italic corner label; (f) no index $k$ in the proof of (17.112). What it found and what was fixed in the text: $G$ as a region in §17.2 (619); $M$ for $M_{\log}$ left at 1065; Thomson's $c$ in the chapter-form equations of §17.6; $\xi$ (§17.2) and $\varpi$ (Thomson's copy, §17.7) not declared (N5 rows); Rankine's $m$ not in N2 (row $x$); $E_{\rm x}$ in Problem 17.6, $I(t')$ in §17.6, Rankine's $\nu$, $\alpha$, $\beta$ in §17.1 missing from their N5 rows (added). Read by hand because rule (b) passes them through the merge or the N2 exemption: $u$ is Rankine's radius fraction in §17.1 and Thomson's volume in his copies in §17.7 (N5 rows of $u$ and of $v_{\rm in}$); $D$ is a domain of states in §17.2, §17.4 and §17.6 (two N5 rows, one meaning) and Rankine's $D$ in his copy in §17.1; $\alpha$ of §17.1 is Rankine's; $K_\mu$ at line 68 is in the summary table of the head. The bare $c$ of §17.2 (641 to 715) is in Clausius's (6.), (III.), (IIb.) and (13), labelled as his, with "$c$ is $c_{\rm liq}$" at 655: no change. The $\lambda$ rule of §17.6 first accepted any line that names Thomson, so $\lambda$ in (Sc) at 1546 passed; it now accepts only lines that also print Thomson's $\gamma$ (1490, 1758, 1765, 1774, 1789). Mutations of the chapter, run on a copy: unchanged PASS; $\tau^*$ in §17.4, $\lambda$ at 1546, $\lambda$ at 1556, italic $bk$, $\iint_G$ at 619, $c$ in (17.124): each FAIL.
+
+### Left open
+
+- Leaf 496 (Thomson's footnote "December 1850") was not re-read; note 178-2 says so (2A-N9).
+- The month of Thomson's second note (Phil. Mag. ser. 4, vol. 2, p. 273) is not in the record; the text says so.
+- The letters that N2 declares for the whole chapter ($R$, $H$, $I$, $T$, $C$, $A$, $n$, $\sigma$, $\gamma$, $\mu$ and the others) are listed with their sections and checked for declaration, but not for one meaning: the scan does not decide, from the text, whether two uses in one section are the same meaning. Copies of an author's equation are recognised by section and by line markers set by reading each place, not by a parser of the copies.
+- `ep17*` check scripts still test the episode drafts.

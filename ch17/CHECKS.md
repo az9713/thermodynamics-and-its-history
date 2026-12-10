@@ -1,5 +1,18 @@
 # Checks of chapter 17 (step 8, assembly, and the repairs after REVIEW-CODEX.md), 2026-12-10
 
+**Run after the final repair pass (FIXES.md, section "Final repair pass"), 2026-12-10.** From ROOT, with `python -B` (`PYTHONUTF8=1`, `PYTHONDONTWRITEBYTECODE=1`), on the final `chapter17.md`; each exited 0.
+
+| Script | Result | Last line printed |
+|---|---|---|
+| `code/ch17/fix_checks.py` | PASS | PASS (254 checks): 141 of the first repairs (strings of items 2, 5, 6 and Solution 17.7 updated to the new text) and 113 of the final pass |
+| `code/ch17/xref_check.py` | PASS | tags 124, cited numbers 108, flags 59, note definitions 308, note uses 475; PASS |
+| `code/ch17/problems.py` | PASS | PASS (52 checks) |
+| `code/ch17/units.py` | PASS | 34 of 34 checks pass; PASS |
+| `code/ch17/symbol_scan.py` (new) | PASS | symbols 261; declared in N2/N5 180; checked for one meaning 17; N5 rows checked against their sections 37; PASS. `--list` prints each symbol with its sections |
+| `code/ch17/build_html.py` | PASS | wrote ch17/chapter17.html (593212 bytes, 3757 math items) PASS |
+
+The `ep17*` scripts were not run again in this pass: they read the episode drafts, which did not change. `symbol_scan.py` was tested on copies of the chapter: unchanged, PASS; with one mutation each ($\tau^*$ in §17.4, $\lambda$ at 1546 and at 1556, italic $bk$, $\iint_G$ at 619, $c$ in (17.124)), FAIL in all six.
+
 **Run after the repairs (FIXES.md), 2026-12-10.** All 26 scripts below were run again from ROOT with `python -B` (`PYTHONUTF8=1`, `PYTHONDONTWRITEBYTECODE=1`) on the repaired `chapter17.md`; each exited 0 and printed PASS. New script: `code/ch17/fix_checks.py`, PASS (141 checks). `xref_check.py` now reports 124 tags, 108 cited numbers, 55 section flags, 308 notes, 467 note uses, and the same three skipped hits inside quotes. `build_html.py` wrote `ch17/chapter17.html` (584004 bytes, 3682 math items).
 
 What tests the chapter text: only `fix_checks.py` and `xref_check.py` read `ch17/chapter17.md`. The `ep17*` check scripts still read the episode drafts `ch17/ep17k.md`, which are superseded and were not changed; their PASS shows that the algebra and numbers inside the scripts hold, not that the printed chapter agrees with them. `fix_checks.py` closes this gap for the repaired statements: for each it asserts that the old printed text is absent, that the new printed text is present, and that the printed expression or number is right.

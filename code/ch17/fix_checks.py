@@ -54,7 +54,7 @@ ok(sp.simplify(dT - (T / s_) * ds / printed) == 0, "item 1: delta T from the pri
 # ---------------------------------------------------------------- item 2
 v, dv, dt = sp.symbols("v dv dt", positive=True)
 absent(r"Clausius's (I.) at constant $v$ gives $bk = R\,dt/v$ exactly", 2)
-present(r"$bk = \frac{R\,dt}{v + dv} = \frac{R\,dt}{v} - \frac{R\,dv\,dt}{v\,(v+dv)}$", 2)
+present(r"$\mathrm{bk} = \frac{R\,dt}{v + dv} = \frac{R\,dt}{v} - \frac{R\,dv\,dt}{v\,(v+dv)}$", 2)
 bk = R * (dt) / (v + dv)                      # p = R(a+t)/v at v+dv, rise over dt
 ok(sp.simplify(bk - (R * dt / v - R * dv * dt / (v * (v + dv)))) == 0, "item 2: exact height")
 ok(sp.simplify(bk * dv - R * dv * dt / v + R * dv**2 * dt / (v * (v + dv))) == 0, "item 2: area")
@@ -85,7 +85,7 @@ ok(sp.limit((expr - m * e) / e**2, e, 0, dir="+") == sp.oo, "item 4: remainder n
 absent(r"Green's theorem for a clockwise boundary gives $\oint p\,dv", 5)
 absent(r"a curve $v = \varphi(t)$ with $\varphi$ continuous", 5)
 present(r"a curve $v = v_{\rm ad}(t)$ with $v_{\rm ad}$ continuously differentiable", 5)
-present(r"W = \int_{t-dt}^{t} I(\tau)\,d\tau .", 5)
+present(r"W = \int_{t-dt}^{t} I(t')\,dt' .", 5)
 tau, vv = sp.symbols("tau vv", real=True)
 pf = sp.exp(tau) / vv + tau**2 * vv + sp.sin(vv * tau)      # a smooth non-polynomial p(v, tau)
 a1 = 1 + tau**2 / 3                                          # two C^1 adiabats
@@ -109,7 +109,7 @@ ok(abs(legs - area) < mp.mpf(10) ** -20 and abs(area) > mp.mpf(10) ** -3, "item 
 absent(r"no term in $\eta^3/dv$", 6)
 absent(r"because the slope is continuous in the state, $\beta - \alpha = O(dv)$", 6)
 present(r"So the limit $\mu(t) := \lim_{\eta \to 0} F(t, t-\eta)/\eta$ exists (gap 4 closed).", 6)
-present(r"the cycle between $0$ and $-\eta$ with $dv = \eta = e$ has the remainder $J e^{5/2}$", 6)
+present(r"the cycle between $0$ and $-\eta$ with $dv = \eta$ has the remainder $J \eta^{5/2}$", 6)
 tt, p0, JJ = sp.symbols("t p0 J", positive=True)
 # counterexample for t <= 0: |t| = -t
 pc = p0 + JJ * (tt - tt * sp.sqrt(-tt))
@@ -306,9 +306,176 @@ ok(sp.expand(sp.diff(Pp, tp) - (1 + sp.Rational(4, 100000) * tp + sp.Rational(9,
 roots = [complex(x) for x in sp.Poly(Pp, tp).nroots()]
 pos = [x.real for x in roots if abs(x.imag) < 1e-9 and x.real > 0]
 ok(len(pos) == 1 and f"{pos[0]:.2f}" == "484.44", "sol 17.7: one positive root 484.44")
-present(r"P'(t) = 0{,}305 + 0{,}695 + 0{,}00004\,t + 0{,}0000009\,t^2 = 1 + 0{,}00004\,t + 0{,}0000009\,t^2", "sol 17.7")
+present(r"f_7'(t) = 0{,}305 + 0{,}695 + 0{,}00004\,t + 0{,}0000009\,t^2 = 1 + 0{,}00004\,t + 0{,}0000009\,t^2", "sol 17.7")
 
 # ---------------------------------------------------------------- non-blocking: checks count comment
 present(r"<!-- code: code/ch17/problems.py (52 checks; prints PASS) -->", "nb 2532")
+
+
+# ================================================================ final repair pass (REVIEW-2A, REVIEW-2B)
+EVID = open("EVIDENCE.md", encoding="utf-8").read()
+NOTES = [l for l in TEXT.split("\n") if l.startswith("[^")]
+BODY = "\n".join(l for l in TEXT.split("\n") if not l.startswith("[^"))
+
+# 2A-B1, 2B-B4: lambda is total heat only; the scale factor of (Sc) is Lambda
+absent(r"for each $\lambda > 0$ there is an engine", "2A-B1")
+absent(r"by $\lambda = Q_1'/Q_1$", "2A-B1")
+present(r"for each $\Lambda > 0$ there is an engine with $\Lambda Q_1$, $\Lambda Q_2$, $\Lambda W$ and the same ratio", "2A-B1")
+present(r"By (Sc) we scale $\mathcal E$ by $\Lambda = Q_1'/Q_1$", "2A-B1")
+Q1_, Q1p, W_ = sp.symbols("Q1 Q1p W", positive=True)
+Lam = Q1p / Q1_
+ok(sp.simplify(Lam * Q1_ - Q1p) == 0 and sp.simplify(Lam * W_ - Q1p * W_ / Q1_) == 0, "2A-B1: scaled engine takes Q1' and does Q1' W/Q1")
+
+# 2A-B2, 2B-B9: tau is not a letter of the chapter's own proofs
+for old in [r"I(\tau)", r"I_p(\tau)", r"\tau^*", r"\tau_0 + \Delta", r"at the time $\tau_0$"]:
+    absent(old, "2A-B2")
+present(r"$W/dt = I(t^*)$ for some $t^* \in [t - dt, t]$", "2A-B2")
+present(r"the work as $\int_{t-\eta}^{t} I(t')\,dt'$", "2A-B2")
+present(r"Let $\mathfrak M$ be the steam that at the time $\vartheta_0$", "2A-B2, 2A-N4")
+present(r"The chapter uses $\tau$ only in copies of equations of Rankine and Clausius, in quotes of Rankine, Clausius and Thomson, and in Gap (vi) of §17.3", "2A-B2")
+
+# 2A-B3: J at which h = 0, fit (29.) against Regnault's differences
+J0 = lambda Tk: (RS * Xf(Tk) - SIG * pf_(Tk) * Xf(Tk) / Tk) / 0.305     # (17.17) with the fit, s = RT/p
+grid = [J0(Tk) for Tk in Tgrid]
+jmin = min(grid)
+ok(grid.index(jmin) == len(grid) - 1, "2A-B3: minimum at 200 deg")
+ok(round(jmin) == 1508 and round(grid[0]) == 3103, "2A-B3: 1508 at 200 deg, 3103 at 0 deg")
+jb = 451.6 / 0.305                     # bound from the printed bracket of item 11
+ok(f"{jb:.1f}" == "1480.7" and jmin >= jb, "2A-B3: bound 1480.7 below the grid minimum")
+ok(f"{brack / 0.305:.1f}" == "1480.6" and brack / 0.305 < jmin, "2A-B3: the unrounded bracket gives 1480.6, also below the minimum")
+ok(f"{jb / 460:.1f}" == "3.2" and f"{1512 / 460:.2f}" == "3.29", "2A-B3: ratios 3.2 and 3.29")
+for hval, jpr in ((-2.029, 3241), (-1.524, 2541), (-1.186, 2071), (-0.961, 1759), (-0.784, 1512)):
+    # h is printed to 3 decimals: an error of 0.0005 in h moves J by 0.0005 * 423.55 / 0.305 = 0.69
+    ok(abs((0.305 - hval) * 423.55 / 0.305 - jpr) <= 0.0005 * 423.55 / 0.305 + 0.5, f"2A-B3: row of Regnault's differences gives {jpr}")
+present(r"| $J$ at which $h$ would be 0, from Regnault's differences (row 2) (kg·m) | 3241 | 2541 | 2071 | 1759 | 1512 |", "2A-B3")
+present(r"not smaller than $451.6/0{\cdot}305 = 1480.7$ kg·m, that is 3.2 times the largest value of the record, 460; the computed minimum on a grid of 0.1° is 1508 kg·m, at 200° (3103 kg·m at 0°)", "2A-B3")
+absent(r"From 0° to 200° the smallest value of this $J$ is 1512 kg·m", "2A-B3")
+
+# 2A-B4, 2A-N14: (17.153) is a statement at five rows
+absent(r"\text{from 0° to 200° in both columns of the table of §58}", "2A-B4")
+present(r"-h > 0\ \text{at}\ t = 0°, 50°, 100°, 150°, 200°\ \text{in both columns of the table of §58}", "2A-B4")
+present(r"$-h > 0$ holds on the whole of $[-20°, 230°]$ by (17.71) of §17.4", "2A-B4")
+present(r"h(t) < 0 \quad\text{for } -20^\circ \le t \le 230^\circ", "2A-B4: (17.71) states the interval")
+i153 = TEXT.index(r"\tag{17.153}")
+rows = re.findall(r"\| (0|50|100|150|200) \| ([0-9]·[0-9]+) \| ([0-9]·[0-9]+) \|", TEXT[i153 - 800:i153])
+ok(len(rows) == 5, "2A-B4: five rows of the table of §58")
+for tdeg, c2, c3 in rows:
+    tt_ = int(tdeg)
+    h70 = 0.305 - (606.5 - 0.695 * tt_ - 0.00002 * tt_**2 - 0.0000003 * tt_**3) / (273 + tt_)
+    ok(float(c2.replace("·", ".")) > 0 and float(c3.replace("·", ".")) > 0, f"2A-B4: -h > 0 at {tdeg}")
+    ok(abs(-h70 - float(c3.replace("·", "."))) < 0.001, f"2A-B4: column 3 is (17.70) at {tdeg}")
+absent(r"All columns have $h < 0$ from 0° to 200°", "2A-N14")
+present(r"All columns have $h < 0$ at the five rows of the table, 0° to 200°", "2A-N14")
+
+# 2A-B5: the reason at line 1662
+absent(r"and by (Sc) it does not depend on the size of the cycle", "2A-B5")
+present(r"By the second part of (17.103) its ratio is $F(t, t - \eta)$, the same for every reversible engine between these two reservoirs, whatever its substance and whatever its size (gap 2 closed); so it does not depend on $dv$.", "2A-B5")
+
+# 2A-B6: sufficiency, not "only when"
+absent(r"coincide only when the gas law (C1) and the equivalence (C4) are added", "2A-B6")
+present(r"coincide under (C1) to (C4), among them the gas law (C1) and the equivalence (C4); with the data of 1850 their second terms are equal only if $J = J^*$, (17.88)", "2A-B6")
+
+# 2A-B7, 2B-B5: X is a machine only; Theta in 17.1, Xi in 17.4
+for old in [r"R\,X(T)", r"X(474{\cdot}6)", r"X(274{\cdot}6)", r"l_v\,dv - X\,dv\,dt", r"with $X$ the bracket"]:
+    absent(old, "2A-B7")
+present(r"s\,\frac{dp}{dt} = R\,\Theta(T)$ with $\Theta(T) = \frac{T}{p}\frac{dp}{dT}", "2A-B7")
+present(r"($\Theta$ is defined in §17.5, (17.81))", "2A-B7")
+present(r"with $\Xi$ the bracket of (17.22),", "2B-B5")
+dd, Xi_, lv_ = sp.symbols("dd Xi l_v", positive=True)        # the ratio of Step 3 with dv = dt = dd
+ratio = (R * dd * dd / v) / (lv_ * dd - Xi_ * dd * dd)
+ok(sp.limit((ratio - R / (v * lv_) * dd) / dd**2, dd, 0) == R * Xi_ / (v * lv_**2), "2B-B5: ratio = R dt/(v l_v) + O(dt^2)")
+
+# 2B-B6: g_U, not g
+absent(r"\frac{\partial g}{\partial t}(v', t)", "2B-B6")
+present(r"\int_{v_0}^{v} \frac{\partial g_U}{\partial t}(v', t)\,dv'", "2B-B6")
+
+# 2B-B7: corner labels upright (the symbol scan tests every place)
+for old in [r"$a \to b$", r"$abcd$", r"$bk = \frac{dp}{dt}dt$", r"$og = oe"]:
+    absent(old, "2B-B7")
+present(r"The area $\mathrm{abcd}$ is then a parallelogram with base $\mathrm{ef} = dv$ and height $\mathrm{bk}$", "2B-B7")
+
+# 2B-B10: F_sat; f_7 for the polynomial
+absent(r"By (A4) $F$ is continuously differentiable", "2B-B10")
+present(r"By (A4) $F_{\rm sat}$ is continuously differentiable", "2B-B10")
+absent(r"$P(t) := 0{,}305", "2B-B10")
+present(r"$f_7(t) := 0{,}305\,(273 + t)", "2B-B10")
+present(r"$f_7(0) = 83{,}265 - 606{,}5 = -523{,}235 < 0$", "2B-B10")
+ok(abs(0.305 * 273 - 606.5 - (-523.235)) < 1e-9, "2B-B10: f_7(0)")
+
+# 2B-B1: both accounts of the Oxford meeting, word for word from EVIDENCE.md (Thompson p. 264, p. 265)
+qj = "would have passed without comment if a young man had not risen in the section, and by his intelligent observations created a lively interest in the new theory. The young man was William Thomson"
+qt = "So instead of rising with my objection to the meeting, I waited till it was over, and said my say to Joule himself at the end of the meeting. This made my first introduction to him."
+for q in (qj, qt):
+    ok(q in EVID and q in TEXT, "2B-B1: quote in EVIDENCE.md and in the chapter: " + q[:40])
+present("Both are later recollections (type R), written 38 and 35 years after the meeting; this book does not decide between them.", "2B-B1")
+ok(1885 - 1847 == 38 and 1882 - 1847 == 35, "2B-B1: 38 and 35 years")
+
+present("60. The object of the experiments of Joule and Thomson at Manchester in May 1852", "2B-B3: Not found item")
+
+# 2B-B2: no "autumn" outside the quoted ledger phrase of note 178-24
+ok("autumn" not in BODY, "2B-B2: 'autumn' in the text")
+ok(sum("autumn" in l for l in NOTES) == 1 and any(l.startswith("[^178-24]") and "autumn" in l for l in NOTES), "2B-B2: only note 178-24 quotes the ledger")
+present("Thomson in a later number of volume 2 (the month was not read), are tie event E11", "2B-B2")
+
+# 2B-B3: notes adjacent to dated claims
+present("gave 0·1185 by observation against 0·2567 by Carnot's law.[^177-29]", "2B-B3")
+present("the flow through an orifice, (17.146).[^177-37][^177-36]", "2B-B3")
+present("the letter that records them does not say what they measured.[^178-25]", "2B-B3")
+present("to May 1852 and does not give their object.[^178-25]", "2B-B3")
+absent("are the start of the measurement", "2B-B3")
+
+# 2B-B8: every note shows its type letter
+untyped = [l[:12] for l in NOTES if not re.search(r"\b[Tt]ype [DRH]\b", l)]
+ok(not untyped, f"2B-B8: notes without a type letter: {untyped}")
+
+# 2B-N2: return link of 17.7, word for word from EVIDENCE.md (Phil. Mag. ser. 4, vol. 2, p. 65)
+for q in ["κ being a constant, which is the same for all substances in nature",
+          "A comparison of the results of those formulæ and tables with Mr. Wicksteed's experiments on the Cornish engine at Old Ford"]:
+    ok(q in EVID and q in TEXT, "2B-N2: quote of 7 June 1851: " + q[:40])
+i_c7 = TEXT.index("## 17.7")
+i_c8 = TEXT.index("## 17.8")
+ok("A document of June 1851 cites the results of this episode" in TEXT[i_c7:i_c8], "2B-N2: in the Consequence of 17.7")
+
+# 2A-N1, 2A-N2, 2A-N5, 2A-N6, 2A-N9, 2A-N12, 2A-N13
+present("The force on a section is the pressure $p$ of that state; a normal stress of viscosity at a section is neglected.", "2A-N1")
+absent(r"in its expansion and the work $p_2(s_2 - s_1)$ against the constant outer pressure", "2A-N2")
+present(r"$\int_{t_1}^{t_2} h\,dt - A\int_{s_1}^{s_2} p\,ds$ is that change", "2A-N2")
+present(r"If $c_{\rm r}$ depends on $T$ only (as in §17.7), then over a complete cycle $\oint c_{\rm r}\,dT = 0$", "2A-N5")
+present(r"If $m_0$ kg of the body in the cycle give $(Q_1, Q_2, W)$", "2A-N6")
+present("LEDGER.md E11 calls it \"a different note on p. 474, not re-read\"", "2A-N9")
+ok("a different note on p. 474, not re-read" in LEDGER, "2A-N9: ledger phrase")
+present(r"each remainder $O(y_j^2) = O(\Delta_n^2)$ is $o(\Delta_n)$ uniformly in $j$, so the $n$ remainders are inside $n\,o(\Delta_n)$", "2A-N12")
+dn = sp.symbols("dn", positive=True)
+Lr = sp.symbols("Lr", positive=True)                          # t_1 - t_2, so n = Lr / Delta_n
+ok(sp.limit((Lr / dn) * dn**2, dn, 0) == 0, "2A-N12: n O(Delta_n^2) = O(Delta_n) -> 0")
+absent(r"then by (17.86) of §17.5 the heat content", "2A-N13")
+cvv, aa, tq2 = sp.symbols("c_v a tq2", positive=True)
+ok(sp.diff(cvv * tq2 + A * R * (aa + tq2), tq2) == cvv + A * R, "2A-N13: d(U + A p v)/dt = c_v + A R = c_p")
+
+# 2A-N3: the pair of the 0.26 per cent
+s_d2 = 0.7733 / 0.6235 * 373 / 273
+ok(f"{100 * (257 * 1.699 / (257 * s_d2) - 1):.2f}" == "0.26", "2A-N3: 436.6 against 435.5")
+ok(f"{100 * (437 / (257 * s_d2) - 1):.2f}" == "0.34", "2A-N3: 437 against 435.5")
+present("the difference of the printed 437 and 435.5 is 0.34 per cent", "2A-N3")
+
+# 2A-N7: the index of (17.112) is j
+present(r"\log\frac{Q_2}{Q_1} = \sum_{j=1}^n \log\Bigl(1 - \frac{F(u_j, u_{j-1})}{J}\Bigr)", "2A-N7")
+
+# 2B-N1, 2B-N4, 2B-N5, 2B-N7, 2B-N8; c for c_liq
+absent("is the work of Thomson's paper read in Edinburgh on 17 March 1851, §17.6.", "2B-N1")
+present("that the entry of p. 42 belongs to that sitting is an inference, note 172-2", "2B-N4")
+present("the Fowey Consols engine of (17.118) (defined in §17.6, below)", "2B-N5")
+present("$M_{\\log} = \\mathrm{Log}\\,\\epsilon = 0.43429$", "2B-N5")
+ok(abs(math.log10(math.e) - 0.43429) < 5e-6, "2B-N5: Log e")
+absent("equal steps $\\Delta = 80°$", "2B-N5")
+present("The documents of the events are in the notes 172-2 (E8), 174-23 (E6), 175-3 (E7)", "2B-N7")
+ok(BODY.count("No personal contact between Clausius and Rankine was found") <= 1
+   and BODY.count("no personal contact between them was found") == 1, "2B-N8: said once in 17.1 and once in 17.8")
+present(r"(17.124) is $\frac{dr}{dt} + c_{\rm liq} - h = \frac{r}{a+t}$", "c_liq")
+present(r"under the integral is $\frac{dr}{dt} + c_{\rm liq}$ by (III.)", "c_liq")
+
+# Solution 17.4: the printed ratio 0.98671 is right with the exact inputs (2B-N6 rejected)
+th = (1390 / 373) * 10 / 1390
+ok(f"{(1 - math.exp(-th)) / (10 / 373):.5f}" == "0.98671", "2B-N6: ratio 0.98671 with exact inputs")
 
 print(f"PASS ({N} checks)")
