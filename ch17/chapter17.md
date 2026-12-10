@@ -14,6 +14,14 @@
 
 Can Carnot's theorem stay true if heat is not conserved?
 
+Fig. 17.1 shows the dated events of the chapter in time order.
+
+<figure id="fig-timeline" class="fig">
+<img src="img/fig-timeline.svg" alt="Timeline from February 1850 to August 1851 with ten dated events of Rankine, Clausius and Thomson">
+<figcaption><strong>Fig. 17.1.</strong> The events of the chapter, February 1850 to August 1851. Each date is from the section named in brackets. Colour: Rankine orange, Clausius teal, Thomson violet. Drawn by this book (<code>code/ch17/figures.py</code>).</figcaption>
+</figure>
+
+
 Carnot proved in 1824 that the work from heat depends only on the temperatures of the two bodies. His proof assumes that the working body gives out the same quantity of heat that it takes in.[^170-1] Joule's experiments of 1843 to 1850 made a fixed ratio of heat to work probable.[^170-2] In 1850 Clausius wrote: "Ich weiß indessen nicht, daß es experimentell hinlänglich feststeht, daß bei der Erzeugung von Arbeit nie ein Verlust von Wärme stattfinde" (translation by this book: "I do not know, however, that it is sufficiently established by experiment that in the production of work there is never a loss of heat").[^170-3] He then kept Carnot's "eigentliche Grundprincip" (translation by this book: "actual basic principle") and dropped only the "Zusatz, *daß keine Wärme verloren gehe*" (translation by this book: "addition, *that no heat is lost*").[^170-4] In 1851 Thomson wrote: "It must, then, be admitted that Carnot's original demonstration utterly fails, but we cannot infer that the proposition concluded is false."[^170-5] In the same paper he gave the merit of the first correct proof to Clausius.[^170-6] Rankine came to the steam results of the chapter from a third start, a hypothesis on molecules, in a paper read on 4 February 1850.[^170-7] The chapter follows the three answers and one object that all three treat: saturated steam that expands and does work.
 
 <!-- word count of the question section: see Part 3.3 -->
@@ -201,8 +209,10 @@ $$
 Gap: the sum of the four legs has terms of the third order in $(\delta T,\delta v)$, which are not zero in general; Rankine dropped them without a statement. <!-- code: code/ch17/ep171_sympy.py, block 4 --> The step is exact by Green's theorem. By (17.4) the heat received is $J\,\delta Q = \big[c_{\rm r} - (T-\kappa)R\,\partial_T\mathcal U\big]\,dT + (T-\kappa)R\,\big(\tfrac1v - \partial_v\mathcal U\big)\,dv$. Assume $\mathcal U$ and $p$ twice continuously differentiable on the rectangle $[T,T+\delta T]\times[v,v+\delta v]$ of the $(T,v)$ plane. For its boundary traversed in Rankine's order (counterclockwise with $T$ on the horizontal axis), Green's theorem gives
 
 $$
-\oint J\,\delta Q = \iint\left\{\frac{\partial}{\partial T}\Big[(T-\kappa)R\Big(\frac1v - \frac{\partial\mathcal U}{\partial v}\Big)\Big] - \frac{\partial}{\partial v}\Big[c_{\rm r} - (T-\kappa)R\,\frac{\partial\mathcal U}{\partial T}\Big]\right\}dT\,dv
-= \iint R\left(\frac1v - \frac{\partial\mathcal U}{\partial v}\right)dT\,dv ,
+\begin{aligned}
+\oint J\,\delta Q &= \iint\left\{\frac{\partial}{\partial T}\Big[(T-\kappa)R\Big(\frac1v - \frac{\partial\mathcal U}{\partial v}\Big)\Big] - \frac{\partial}{\partial v}\Big[c_{\rm r} - (T-\kappa)R\,\frac{\partial\mathcal U}{\partial T}\Big]\right\}dT\,dv \\
+&= \iint R\left(\frac1v - \frac{\partial\mathcal U}{\partial v}\right)dT\,dv ,
+\end{aligned}
 $$
 
 because the first derivative is $R(1/v - \partial_v\mathcal U) - (T-\kappa)R\,\partial_T\partial_v\mathcal U$, the second is $-(T-\kappa)R\,\partial_v\partial_T\mathcal U$ (here $c_{\rm r}$ does not depend on $v$), and the mixed derivatives are equal. Likewise $\oint p\,dv = \iint\partial_T p\,dT\,dv$. By (17.5) the two integrals are equal for every rectangle; since both integrands are continuous, they are equal at each point, which is (17.7). $\square$
@@ -218,9 +228,11 @@ The heat received per degree along a path with a given $dv/dT$ is, by (17.4), $c
 **Rankine (20.), p. 166.** [derivation inside the model; $\kappa/T$ neglected]
 
 $$
+\begin{gathered}
 K = \mathfrak k + P\frac{dV}{d\tau},\quad K_V = \mathfrak k,\quad K_P = \mathfrak k(1+N)
-\qquad\Longrightarrow\qquad
+ \\ \Longrightarrow\quad 
 \left(\frac{J\,\delta Q}{dT}\right)_{\rm path} = c_{\rm r} + p\,\frac{dv}{dT},\quad J c_v = c_{\rm r},\quad J c_p = c_{\rm r}(1+N).
+\end{gathered}
 \tag{17.8}
 $$
 
@@ -240,9 +252,11 @@ where in Rankine's (23.) $a$ is the speed of sound, $E$ the coefficient of expan
 **Rankine (27.), p. 169.** [derivation with data of other persons; the input 7990 m has no printed source]
 
 $$
+\begin{gathered}
 \mathfrak k = \frac{1}{CnMN} = 72{\cdot}74\ \text{mètres}
-\qquad\Longrightarrow\qquad
+ \\ \Longrightarrow\quad 
 c_{\rm r}(\text{air}) = \frac{R\ (\text{air})}{N} = \frac{7990\ \text{m}}{274{\cdot}6\times 0{\cdot}4} = 72{\cdot}74\ \text{m per °C}.
+\end{gathered}
 \tag{17.10}
 $$
 
@@ -251,9 +265,11 @@ The input $1/(n_R M_R) = 7990$ m ($= 26214$ ft) is "the height of an imaginary c
 **Rankine (28.), p. 170.** [derivation with data of other persons]
 
 $$
+\begin{gathered}
 K_W = \frac{\mathfrak k\ (\text{at. air})}{\cdot 1906} = 381{\cdot}64\ \text{mètres}
-\qquad\Longrightarrow\qquad
+ \\ \Longrightarrow\quad 
 J = 381{\cdot}64\ \text{m} = 1252\ \text{ft per °C} = 695{\cdot}6\ \text{ft per °F}.
+\end{gathered}
 \tag{17.11}
 $$
 
@@ -270,8 +286,10 @@ K_S = \mathfrak k + P\frac{dV}{d\tau} = \mathfrak k\left(1 + N\cdot\frac{\tau}{V
 $$
 
 $$
+\begin{aligned}
 \Longrightarrow\qquad
-J\,h = c_{\rm r} + p\frac{ds}{dT} = c_{\rm r}\left(1 + N\frac{T}{s}\frac{ds}{dT}\right) = c_{\rm r}\Big\{1 + N\Big(1 - \frac{T}{p}\frac{dp}{dT}\Big)\Big\} = R\left(\frac1N + 1 - \frac{\beta'}{T} - \frac{2\gamma'}{T^2}\right),
+J\,h &= c_{\rm r} + p\frac{ds}{dT} = c_{\rm r}\left(1 + N\frac{T}{s}\frac{ds}{dT}\right) \\ &= c_{\rm r}\Big\{1 + N\Big(1 - \frac{T}{p}\frac{dp}{dT}\Big)\Big\} = R\left(\frac1N + 1 - \frac{\beta'}{T} - \frac{2\gamma'}{T^2}\right),
+\end{aligned}
 \tag{17.12}
 $$
 
@@ -280,8 +298,10 @@ with $s$ the volume of 1 kg of saturated vapour and all derivatives taken along 
 The numbers of $c_{\rm r}$ and $N$ for steam come from a later article of the paper (p. 172–177). Rankine ran a cycle of unit weight: the liquid is warmed from $\tau_0$ to $\tau_1$, evaporated at $\tau_1$, expanded as saturated vapour back to $\tau_0$, and condensed (p. 173). With (17.5) he got
 
 $$
-L_1 - L_0 + K_L(\tau_1-\tau_0) - \int_{\tau_0}^{\tau_1}d\tau\,K_S = P_1(V_1-v_1) - P_0(V_0-v_0) + \int_{v_0}^{v_1}dv\,P + \int_{V_1}^{V_0}dV\,P
+\begin{aligned}
+L_1 - L_0 + K_L(\tau_1-\tau_0) - \int_{\tau_0}^{\tau_1}d\tau\,K_S &= P_1(V_1-v_1) - P_0(V_0-v_0) \\ &\quad + \int_{v_0}^{v_1}dv\,P + \int_{V_1}^{V_0}dV\,P
 \quad\text{(31.), p. 173,}
+\end{aligned}
 $$
 
 with $L$ the latent heat, $K_L$ the mean specific heat of the liquid, $v$ (here) the volume of the liquid, all in Rankine's measure. Rankine's steps to (32.) and (33.), p. 173–174, in the chapter's symbols, with $J r$ for $L$ and $J c_{\rm liq}$ for $K_L$: by the first form of (17.12), $\int_{T_0}^{T_1}J h\,dT = c_{\rm r}(T_1 - T_0) + \int_{s_0}^{s_1}p\,ds$ along saturation, so the integral over the vapour volume cancels against the last term of (31.); by (17.2), $p_1s_1 - p_0s_0 = R\,(T_1 - T_0) = c_{\rm r}N\,(T_1-T_0)$; and $-p_1\sigma_1 + p_0\sigma_0 + \int_{\sigma_0}^{\sigma_1}p\,d\sigma = -\int_{p_0}^{p_1}\sigma\,dp$ by parts. This gives (32.), $J(r_1 - r_0) + \{J c_{\rm liq} - c_{\rm r}(1+N)\}(T_1 - T_0) = -\int_{p_0}^{p_1}\sigma\,dp$. With $\sigma \ll s$ Rankine dropped the right side, (33.): $J r_1 + J c_{\rm liq}(T_1-T_0) = J r_0 + c_{\rm r}(1+N)(T_1-T_0)$. In his words, "the total heat of evaporation … increases sensibly at an uniform rate with the temperature of evaporation", at the rate $J c_p = c_{\rm r}(1+N)$ of the steam (p. 174).<!-- code: code/ch17/ep171_sympy.py, block 9 --> Regnault's slope of the total heat, $0{\cdot}305$ (D14.2, proved in chapter 14), then gives $c_p = 0{\cdot}305$ for steam, $J c_p = 0{\cdot}305\,K_W = 382$ ft per °C; with $R = 1/(CnM) = 153$ ft for steam, $c_{\rm r} = 229$ ft per °C and $N = 153/229 = \frac23$ (p. 175).[^171-29] Page 175 prints no source for 153 ft. On p. 176 Rankine computed the coefficient of $PV$ for steam from Regnault's densities of oxygen and hydrogen, with steam taken as a perfect gas, and wrote that it "is the same with the coefficient $\frac{1}{CnM}$ already referred to": 153·35 ft, eq. (40.), and $46{\cdot}78$ m $= 153{\cdot}48$ ft per °C for French measures, eq. (41.). Rankine tested the perfect-gas law for steam only at 100° and one atmosphere (1695·72 volumes of water, p. 176).[^171-30] This book computes 153.355 ft, 46.783 m and $153/229 = 0.668$.<!-- code: code/ch17/ep171_numbers.py, section 4 -->
@@ -309,17 +329,21 @@ With $N = 153/229$, $1 + 1/N = 2.497$; $\frac{\beta'}{T} + \frac{2\gamma'}{T^2}$
 Rankine's (43.) and (44.), with $m$ the weight still in the state of vapour, $S = mV$ its volume, and $\sigma$ (his) an exponent:
 
 $$
-\frac{\delta m}{m} = -\frac{\mathfrak k\tau}{L}\left(N - \frac{1}{\frac{\beta'}{\tau} + \frac{2\gamma'}{\tau^2} - 1}\right)\frac{\delta V}{V};\qquad
-\frac{d\log m}{d\log V} = -\nu;\qquad
+\begin{gathered}
+\frac{\delta m}{m} = -\frac{\mathfrak k\tau}{L}\left(N - \frac{1}{\frac{\beta'}{\tau} + \frac{2\gamma'}{\tau^2} - 1}\right)\frac{\delta V}{V}; \\ 
+\frac{d\log m}{d\log V} = -\nu; \\ 
 \frac{d\log S}{d\log P} = -(1-\nu)\left(1 - \frac{1}{\frac{\beta'}{\tau} + \frac{2\gamma'}{\tau^2}}\right) = -\sigma .
+\end{gathered}
 $$
 
 In the chapter's symbols, with $x$ the fraction of 1 kg that is still vapour (Rankine's $m$), $s$ the volume of 1 kg of saturated vapour, $r$ the latent heat in heat units, and $\chi$ for Rankine's exponent $\sigma$:
 
 $$
-\frac{\delta x}{x} = -\frac{c_{\rm r}T}{J r}\left(N - \frac{1}{\frac{\beta'}{T} + \frac{2\gamma'}{T^2} - 1}\right)\frac{\delta s}{s},\qquad
-\chi = -\frac{d\log (x s)}{d\log p} = \left[1 + \frac{d\log x}{d\log s}\right]\left(1 - \frac{1}{\frac{\beta'}{T} + \frac{2\gamma'}{T^2}}\right),\qquad
+\begin{gathered}
+\frac{\delta x}{x} = -\frac{c_{\rm r}T}{J r}\left(N - \frac{1}{\frac{\beta'}{T} + \frac{2\gamma'}{T^2} - 1}\right)\frac{\delta s}{s}, \\ 
+\chi = -\frac{d\log (x s)}{d\log p} = \left[1 + \frac{d\log x}{d\log s}\right]\left(1 - \frac{1}{\frac{\beta'}{T} + \frac{2\gamma'}{T^2}}\right), \\ 
 1 - x \approx {\cdot}14\ \text{and}\ {\cdot}148 .
+\end{gathered}
 \tag{17.14}
 $$
 
@@ -375,7 +399,9 @@ The same equation, in Clausius's symbols and from Clausius's axiom, is his (III.
 **The sign with Regnault's data.** [comparison by this book]
 
 $$
-h < 0\ \text{for every}\ t\ \text{in}\ [0^\circ, 200^\circ]\ \text{with}\ \frac{dp}{dt}\ \text{from the fit (29.)};\quad h < 0\ \text{at}\ t = 0^\circ, 10^\circ, \dots, 200^\circ\ \text{with Regnault's differences};\quad \frac{d\lambda}{dt} = 0{\cdot}305,\ \ s = \frac{R\,(a+t)}{p},\ \ R = 46{\cdot}78\ \text{m per °C (steam)}.
+\begin{gathered}
+h < 0\ \text{for every}\ t\ \text{in}\ [0^\circ, 200^\circ]\ \text{with}\ \frac{dp}{dt}\ \text{from the fit (29.)}; \\ h < 0\ \text{at}\ t = 0^\circ, 10^\circ, \dots, 200^\circ\ \text{with Regnault's differences}; \\ \frac{d\lambda}{dt} = 0{\cdot}305,\ \ s = \frac{R\,(a+t)}{p},\ \ R = 46{\cdot}78\ \text{m per °C (steam)}.
+\end{gathered}
 \tag{17.16}
 $$
 
@@ -416,7 +442,9 @@ The page image shows 127·4: a slip of 0.18 ft in the paper.[^171-34]
 **Proof 9, part.** [comparison by this book] For pressures in pounds avoirdupois on the square inch, the 1850 paper prints $\beta_0 = 6{\cdot}117662$ (p. 156); the 1849 paper printed $6{\cdot}117817$ (p. 34).
 
 $$
-6{\cdot}117817 - 6{\cdot}117662 = 0.000155,\qquad 8{\cdot}276025 - \log_{10}144 = 6.117663,\qquad 7{\cdot}831247 - \log_{10}\frac{760}{14{\cdot}7} = 6.117751 .
+\begin{gathered}
+6{\cdot}117817 - 6{\cdot}117662 = 0.000155, \\ 8{\cdot}276025 - \log_{10}144 = 6.117663, \\ 7{\cdot}831247 - \log_{10}\frac{760}{14{\cdot}7} = 6.117751 .
+\end{gathered}
 \tag{17.19}
 $$
 
@@ -472,6 +500,14 @@ On p. 373 to 376 Clausius drew a first consequence in words only: the "Gesammtw�
 4. $\mathrm d \to \mathrm a$: compression with no heat in or out, by $\delta v$, chosen so that the temperature rises to $t$. The curve ends at $\mathrm a$, because $p$ is a function of $v$ and $t$ (p. 381).
 
 Thus the volumes at $\mathrm a$, $\mathrm b$, $\mathrm d$, $\mathrm c$ are $v$, $v + dv$, $v + \delta v$, $v + \delta v + d'v = v + dv + \delta' v$. For changes that are infinitely small Clausius replaced the four curves by straight lines (Fig. 2, p. 381) and stated that the error of this is of the third order, while the area is of the second order (the record gives this statement in other words; it is not quoted here).[^172-22] The area $\mathrm{abcd}$ is then a parallelogram with base $\mathrm{ef} = dv$ and height $\mathrm{bk}$, the increase of pressure at the constant volume $v + dv$ from $t - dt$ to $t$. Clausius's (I.) at the constant volume $v + dv$ gives exactly $\mathrm{bk} = \frac{R\,dt}{v + dv} = \frac{R\,dt}{v} - \frac{R\,dv\,dt}{v\,(v+dv)}$, that is $\mathrm{bk} = \frac{R\,dt}{v} + O(dv\,dt)$. Multiplied by the base $dv$, the second term gives $-\frac{R\,dv^2\,dt}{v\,(v+dv)}$, a term of the third order; so the area is $\frac{R\,dv\,dt}{v}$ up to terms of the third order. <!-- code: code/ch17/ep172_sympy.py; code/ch17/fix_checks.py, item 2 --> Clausius's (1.), p. 382, *die erzeugte Arbeit* $= \frac{R\,dv\,dt}{v}$, is in chapter form
+
+Fig. 17.2 shows the four steps for a cycle of finite size.
+
+<figure id="fig-cycle" class="fig">
+<img src="img/fig-cycle.svg" alt="Pressure against volume: isotherm ab, adiabat bc, isotherm cd, adiabat da; the enclosed area is the work">
+<figcaption><strong>Fig. 17.2.</strong> The cycle $\mathrm a \to \mathrm b \to \mathrm c \to \mathrm d \to \mathrm a$ of a gas in the plane of $v$ and $p$, drawn for a finite cycle: the isotherms are at $t_1$ and $t_2$; in Clausius's small cycle of (c) they are at $t$ and $t - dt$. The area inside the curve is the work $W$. Shape only (air, $k = 1{,}421$, D11.2); the axes carry no scale. Clausius's own figure is his Fig. 1, p. 379. Drawn by this book.</figcaption>
+</figure>
+
 
 $$
 W \;=\; \frac{R\,dv\,dt}{v}. \tag{17.21}
@@ -749,10 +785,21 @@ No. 4 of vol. 79 of the *Annalen der Physik und Chemie* was closed on 3 May 1850
 Clausius began by dividing Carnot's assumption into two parts (p. 500–501). Clausius knew it only through Clapeyron and Thomson (§17.2). "Carnot hat, wie schon oben erwähnt wurde, angenommen, *daß der Erzeugung von Arbeit als Aequivalent ein bloßer Uebergang von Wärme aus einem warmen in einen kalten Körper entspreche, ohne daß die Quantität der Wärme dabei verringert werde.* Der letzte Theil dieser Annahme, nämlich daß die Quantität der Wärme unverringert bleibe, widerspricht unserem früheren Grundsatze, und muß daher, wenn wir diesen festhalten wollen, verworfen werden. Der erste Theil dagegen kann seinem Hauptinhalte nach fortbestehen" (translation by this book: "Carnot assumed, as was already mentioned above, *that to the production of work there corresponds, as its equivalent, a mere transfer of heat from a warm body into a cold body, with no decrease of the quantity of heat.* The last part of this assumption, namely that the quantity of heat stays undiminished, contradicts our earlier principle, and must thus be rejected if we want to keep that principle. The first part, however, can stay in its main content").[^173-3] The transfer, he went on, can occur "*gleichzeitig* mit dem Verbrauche" (translation by this book: "*at the same time* as the consumption") and stand in a definite relation to the work; the task is to examine whether this has "eine hinlängliche Wahrscheinlichkeit" (translation by this book: "a sufficient probability").[^173-3]
 
 $$
-\text{Carnot's assumption} \;=\; \underbrace{\text{work corresponds to a transfer of heat from warm to cold}}_{\text{kept for test}} \;+\; \underbrace{\text{the quantity of heat is not diminished}}_{\text{rejected: contradicts (17.20)}} \tag{17.40}
+\begin{aligned}
+\text{Carnot's assumption} &\;=\; \underbrace{\text{work corresponds to a transfer of heat from warm to cold}}_{\text{kept for test}} \\ &\;+\; \underbrace{\text{the quantity of heat is not diminished}}_{\text{rejected: contradicts (17.20)}}
+\end{aligned}
+\tag{17.40}
 $$
 
 [historical claim]
+
+
+Fig. 17.3 draws the two parts of (17.40).
+
+<figure id="fig-carnot-clausius" class="fig">
+<img src="img/fig-carnot-clausius.svg" alt="Two diagrams: Carnot, heat Q1 in equals heat Q2 out; Clausius, Q2 equals Q1 minus A W">
+<figcaption><strong>Fig. 17.3.</strong> The two parts of Carnot's assumption, (17.40). Left: Carnot's body gives out the heat that it takes in, $Q_2 = Q_1$. Right: Clausius keeps the transfer of heat from $\mathcal S$ to $\mathcal R$ and rejects the conservation; the heat consumed is $A\,W = Q_1 - Q_2$, by the principle (17.20). Drawn by this book.</figcaption>
+</figure>
 
 On p. 501 Clausius compared the two quantities in the small cycles of §17.2. In the gas cycle the heat that goes from $\mathcal S$ to $\mathcal R$ is $l_v\,dv$, of the first order; the heat consumed is (17.22), of the second order. He then added a restriction: heat also passes from a warm body to a cold one by conduction, with no work. Thus, "wenn man für den Uebergang einer bestimmten Wärmemenge zwischen zwei Körpern von bestimmten Temperaturen $t$ und $\tau$ das Maximum der Arbeit erlangen will, der Vorgang so geleitet werden, wie es in den obigen Fällen geschehen ist, daß nie zwei Körper von verschiedener Temperatur in Berührung kommen" (translation by this book: "if one wants to get the maximum of work for the transfer of a definite quantity of heat between two bodies of definite temperatures $t$ and $\tau$, the process must be conducted, as was done in the cases above, so that two bodies of different temperature never come into contact").[^173-4] (Clausius's $\tau$ is the temperature of $\mathcal R$; the chapter writes $t_2$, or $t - dt$ for a small cycle.) He wrote that there is ground "mit Carnot anzunehmen, daß es nur von Menge der übergeführten Wärme und von den Temperaturen $t$ und $\tau$ der beiden Körper $A$ und $B$, nicht aber von der Natur des vermittelnden Stoffes abhänge" (translation by this book: "to assume with Carnot that it [the maximum] depends only on the quantity of heat transferred and on the temperatures $t$ and $\tau$ of the two bodies $A$ and $B$, and not on the nature of the substance that acts between them").[^173-4] The print has "von Menge" with no article.
 
@@ -769,7 +816,10 @@ On p. 501 Clausius compared the two quantities in the small cycles of §17.2. In
 The step that closes the argument is the last sentence of the passage. The chapter writes it as follows:
 
 $$
-\text{With no expenditure of work and no other change, heat cannot be brought from a colder body into a warmer body.} \tag{17.41}
+\begin{gathered}
+\text{With no expenditure of work and no other change,} \\ \text{heat cannot be brought from a colder body into a warmer body.}
+\end{gathered}
+\tag{17.41}
 $$
 
 [axiom] In the paper this is not a stated law. It is a clause in one sentence, an appeal to "dem sonstigen Verhalten der Wärme" (translation by this book: "the usual behaviour of heat"). It is not set apart, and it is not called a "Grundsatz"; only the four words *kalten*, *warmen*, *wärmeren*, *kälteren* are in italics.[^173-6] On the page images of p. 368–372 and p. 500–504 no second statement of it was found.[^173-7]
@@ -785,7 +835,10 @@ $$
 *Step 3, the conclusion (p. 503).* "Demnach scheint es *theoretisch* gerechtfertigt zu seyn, den ersten und eigentlich wesentlichen Theil der Carnot'schen Annahme beizubehalten, und als zweiten Grundsatz neben dem früher aufgestellten anzuwenden; und die Richtigkeit dieses Verfahrens wird, wie wir gleich sehen werden, auch durch den *Erfolg* schon mehrfach bestätigt" (translation by this book: "Thus it seems to be justified *theoretically* to keep the first and really essential part of Carnot's assumption, and to apply it as a second principle beside the one set up earlier; and the correctness of this procedure is, as we shall see at once, also already confirmed in several ways by the *result*").[^173-8] What the paper calls the "zweiter Grundsatz" is thus Carnot's assumption, the kept part of (17.40); (17.41) is its ground. In chapter form:
 
 $$
-\text{The largest work per unit of heat carried from a body at } t \text{ to a body at } t - dt \text{ is the same for all substances.} \tag{17.42}
+\begin{gathered}
+\text{The largest work per unit of heat carried from a body at } t \text{ to a body at } t - dt  \\ \text{is the same for all substances.}
+\end{gathered}
+\tag{17.42}
 $$
 
 [exact theorem with its conditions: the axiom]
@@ -814,7 +867,10 @@ $$
 *The axiom.*
 
 $$
-\text{No process has as its only result that a positive quantity of heat leaves a colder body and enters a warmer body.} \tag{17.45}
+\begin{gathered}
+\text{No process has as its only result that a positive quantity of heat} \\ \text{leaves a colder body and enters a warmer body.}
+\end{gathered}
+\tag{17.45}
 $$
 
 [axiom] "Only result" means that at the end every other body (working substances, weights, auxiliary bodies) is in its first state. (17.45) is (17.41) with the words "no other change" made exact.
@@ -830,7 +886,10 @@ $$
 (H3) and (H4) replace the scaling of a cycle (Gap (i)): we do not need a cycle of any real size, only repetitions.
 
 $$
-\text{For a reversible } \mathcal E \text{ with } Q_1>0,\ W>0 \text{ and any } \mathcal E' \text{ with } Q_1'>0 \text{ between } \mathcal S \text{ and } \mathcal R:\quad \frac{W'}{Q_1'} \le \frac{W}{Q_1};\quad \frac{W}{Q_1} = F(t_1, t_2) \text{ for every reversible engine with } Q_1>0,\ W>0. \tag{17.46}
+\begin{gathered}
+\text{For a reversible } \mathcal E \text{ with } Q_1>0,\ W>0 \text{ and any } \mathcal E' \text{ with } Q_1'>0 \text{ between } \mathcal S \text{ and } \mathcal R: \\ \frac{W'}{Q_1'} \le \frac{W}{Q_1}; \\ \frac{W}{Q_1} = F(t_1, t_2) \text{ for every reversible engine with } Q_1>0,\ W>0.
+\end{gathered}
+\tag{17.46}
 $$
 
 [exact theorem with its conditions] Conditions: (17.45), (H1) to (H5).
@@ -1056,7 +1115,10 @@ Clausius: "Man sieht in dieser Tabelle sogleich, daß $A\,p\,(s-\sigma)\frac{a}{
 
 **The fit (26.) (p. 514).** Clausius represents the column by
 $$
-A\,p\,(s-\sigma)\,\frac{a}{a+t} = m_{26} - n_{26}\,\epsilon^{k_{26}t},\qquad m_{26} = 31{,}549,\quad n_{26} = 1{,}0486,\quad k_{26} = 0{,}007138 . \tag{17.67}
+\begin{gathered}
+A\,p\,(s-\sigma)\,\frac{a}{a+t} = m_{26} - n_{26}\,\epsilon^{k_{26}t}, \\ m_{26} = 31{,}549,\quad n_{26} = 1{,}0486,\quad k_{26} = 0{,}007138 .
+\end{gathered}
+\tag{17.67}
 $$
 He prints (26.) with $m$, $n$, $k$, $e$; those letters have other meanings in the chapter (Notation N2).[^174-16] **(17.67)** [approximation with its range: −15° to 225°; an empirical fit, not derived]. The constants come from the values at 45°, 125° and 205° of a curve that Clausius drew through Table III, "wenn man eine graphische Darstellung ausführt" (translation by this book: "if one makes a graphical representation").[^174-16] For three points at equal steps of 80°, with $y_1, y_2, y_3$ the values of the left side:
 $$
@@ -1152,7 +1214,10 @@ Clausius prints (35.), $\frac1A = 257\cdot(s-\sigma)$.[^174-21] This book: $m_{2
 
 The two numbers do not agree. With $d = 0{,}6235$, $s = 1.6946$ and $257\,s = 435.5$. With $d = 0{,}622$, the value of p. 518, $s = 1.6986$; and $257 \times 1{,}699 = 436.6$, which rounds to the printed 437. So the printed $s$ and 437 follow from $d = 0{,}622$, not from the 0,6235 that the sentence names:
 $$
-\frac1A = 437 \;\;(\text{printed; } s = 1{,}699,\ \text{fits } d = 0{,}622) \qquad\text{against}\qquad \frac1A = 435.5 \;\;(d = 0{,}6235,\ s = 1.6946). \tag{17.74}
+\begin{gathered}
+\frac1A = 437 \;\;(\text{printed; } s = 1{,}699,\ \text{fits } d = 0{,}622) \\ \text{against}\quad \frac1A = 435.5 \;\;(d = 0{,}6235,\ s = 1.6946).
+\end{gathered}
+\tag{17.74}
 $$
 <!-- code: code/ch17/ep174_numbers.py, section 8 -->
 **(17.74)** [comparison by this book]. The difference of $257 \times 1{,}699 = 436.6$ and 435.5 is 0.26 per cent; the difference of the printed 437 and 435.5 is 0.34 per cent.<!-- code: code/ch17/fix_checks.py, final pass, 2A-N3 --> The cause, a slip in the computation or the name 0,6235 written for the value 0,622, is not stated in any document found. [open or not found]. The neglect of $\sigma$ is not the cause. For water, $\sigma$ is near 0.001 m³ per kg, and $257 \times 0.001 = 0.257$. With the rounded coefficient 257 that Clausius prints, $257\,(1{,}699 - 0.001) = 436.39$, which rounds to 436, not to the printed 437; with the unrounded coefficient 257.17 of this book, $257.17 \times 1.698 = 436.67$, which rounds to 437. So the term in $\sigma$ (0.26) crosses the rounding boundary of 436.5 with the rounded coefficient, but it is too small to explain the difference of 1.1 between 436.6 and 435.5 that comes from the stated density.<!-- code: code/ch17/ep174_numbers.py, section 8; code/ch17/fix_checks.py, item 12 -->
@@ -1167,6 +1232,14 @@ $$
 \frac1A:\quad 370\ (\text{air}),\quad 437,\ 421\ (\text{steam});\quad \text{"etwas über 400"};\quad \text{Joule: } 460,\ 438,\ 425 . \tag{17.75}
 $$
 **(17.75)** [historical claim: the numbers and the conclusion as printed on p. 522 to 524].
+
+Fig. 17.4 puts these values next to the values of Rankine and Thomson from §17.1, §17.5 and §17.6.
+
+<figure id="fig-values-J" class="fig">
+<img src="img/fig-values-J.svg" alt="Dot chart of nine values of J between 370 and 460 kilogram-metres per heat unit">
+<figcaption><strong>Fig. 17.4.</strong> Values of $J = 1/A$ in kg·m per heat unit, as this chapter prints them: (17.11), (17.74), (17.75), (17.82), (17.117). Joule's three values are in the form that Clausius reduced to French measures. Drawn by this book.</figcaption>
+</figure>
+
 
 #### 6. Layer 2: the relation of Clapeyron and Clausius as a limit
 
@@ -1201,7 +1274,10 @@ $$
 
 **Corollaries.**
 $$
-\text{gas, } p = \frac{R(a+t)}{v}:\ \ l_v = \frac{RC}{v};\qquad \text{liquid and vapour: } l_v = \frac{r}{s-\sigma},\ \left(\frac{\partial p}{\partial t}\right)_v = \frac{dp}{dt}:\ \ r = C(s-\sigma)\frac{dp}{dt}. \tag{17.78}
+\begin{gathered}
+\text{gas, } p = \frac{R(a+t)}{v}:\ \ l_v = \frac{RC}{v}; \\ \text{liquid and vapour: } l_v = \frac{r}{s-\sigma},\ \left(\frac{\partial p}{\partial t}\right)_v = \frac{dp}{dt}:\ \ r = C(s-\sigma)\frac{dp}{dt}.
+\end{gathered}
+\tag{17.78}
 $$
 **(17.78)** [exact theorem with its conditions]. For the gas, $\left(\frac{\partial p}{\partial t}\right)_v = \frac{R}{v}$, which gives (17.60). For 1 kg of liquid and vapour with the fraction $x$ of vapour, $0 < x < 1$, the volume is $v = \sigma + x(s - \sigma)$ and $p = p(t)$. At constant $t$, $dv = (s - \sigma)\,dx$ and the heat received is $r\,dx$, so $l_v = r/(s - \sigma)$; at constant $v$, $\left(\frac{\partial p}{\partial t}\right)_v = \frac{dp}{dt}$. (17.77) then gives (17.62). The condition $0 < x < 1$ during the whole cycle is the condition of Clausius's set-up, that liquid and vapour are present at each instant.
 <!-- code: code/ch17/ep174_sympy.py, check 17 -->
@@ -1328,14 +1404,18 @@ Step 3 multiplied by $J$ is Rankine's first member, $K_S = 𝔨 + P\,dV/d\tau$, 
 The supplement read on 2 December 1850 prints the same numbers, with the value "772 feet per degree of Fahrenheit".[^175-19] In chapter units:
 
 $$
-J = K_W = 772 \times 1{\cdot}8 = 1389{\cdot}6\ \text{ft per °C} = 423{\cdot}55\ \text{m per °C (Rankine prints } 423{\cdot}54)\qquad\text{[derivation with data of other persons]}.
+\begin{gathered}
+J = K_W = 772 \times 1{\cdot}8 = 1389{\cdot}6\ \text{ft per °C} \\ = 423{\cdot}55\ \text{m per °C (Rankine prints } 423{\cdot}54) \\ \text{[derivation with data of other persons]}.
+\end{gathered}
 \tag{17.82}
 $$
 
 <!-- code: code/ch17/ep175_numbers.py, section 2 --> The denominator "1388,6" of the letter is a misprint of the *Annalen*: the line above it has 1389,6, and $238{\cdot}66/1389{\cdot}6 = 0{\cdot}17175$, which rounds to the printed 0,1717; $238{\cdot}66/1388{\cdot}6 = 0{\cdot}17187$ does not.[^175-18] <!-- code: code/ch17/ep175_numbers.py, section 2 -->
 
 $$
-\frac{K_P}{K_W}\ (\text{air}) = 0{\cdot}1717 \times 1{\cdot}4 = 0{\cdot}2404,\quad\text{against } 0{\cdot}2669\ \text{(De la Roche and Bérard)}\qquad\text{[derivation with data of other persons]}.
+\begin{gathered}
+\frac{K_P}{K_W}\ (\text{air}) = 0{\cdot}1717 \times 1{\cdot}4 = 0{\cdot}2404, \\ \text{against } 0{\cdot}2669\ \text{(De la Roche and Bérard)} \\ \text{[derivation with data of other persons]}.
+\end{gathered}
 \tag{17.84}
 $$
 
@@ -1344,7 +1424,9 @@ The difference is $0{\cdot}0265$, which is $0{\cdot}110$ of $0{\cdot}2404$; the 
 **The amount of steam liquefied, with Joule's equivalent.** In February 1850 Rankine computed the fraction $1 - m$ of steam liquefied when 1 lb of saturated steam expands with no heat from outside: "·14 nearly" from 4 atmospheres to half an atmosphere (144°·1 to 81°·7), and "·148 nearly" from 8 atmospheres to 1 atmosphere (170°·9 to 100°), (17.14) of §17.1.[^175-21] His rule is the balance $-L\,\delta m = m\,K_S\,\delta\tau$ (p. 177), with $L = K_W\,(606{\cdot}5 - 0{\cdot}695\,t)$ from Regnault, with $t$ the Celsius temperature. Integration from $\tau_1$ to $\tau_2$ gives $\log m = \int_{\tau_2}^{\tau_1} \frac{K_S}{L}\,d\tau$. This book's script reproduces the printed values with Rankine's 1850 constants ($𝔨 = 229$, $R = 153$, $K_W = 1252$ feet): $1 - m = 0{\cdot}1388$ and $0{\cdot}1477$.<!-- code: code/ch17/ep175_numbers.py, section 7 --> With the constants of the letter and the supplement ($𝔨 = 270{\cdot}35$, $R = 153{\cdot}48$, $K_W = 1389{\cdot}6$ feet), the same integration gives
 
 $$
-1 - m = 0{\cdot}123\ \ (144{\cdot}1° \to 81{\cdot}7°),\qquad 1 - m = 0{\cdot}131\ \ (170{\cdot}9° \to 100°)\qquad\text{[derivation inside the model; the values are this book's]}.
+\begin{gathered}
+1 - m = 0{\cdot}123\ \ (144{\cdot}1° \to 81{\cdot}7°), \\ 1 - m = 0{\cdot}131\ \ (170{\cdot}9° \to 100°) \\ \text{[derivation inside the model; the values are this book's]}.
+\end{gathered}
 \tag{17.83}
 $$
 
@@ -1437,6 +1519,14 @@ The values of $h$ at five temperatures, in heat units per kg and degree: <!-- co
 
 Rankine printed no value of $K_S$; the two Rankine columns are this book's.[^175-25] Clausius's printed values at 0° and 200° are the computed values cut, not rounded, to three decimals.[^175-23] All columns have $h < 0$ at the five rows of the table, 0° to 200°, the sign (17.13) and (17.70). The difference of the two authors at 100° falls from $0{\cdot}197$ to $0{\cdot}040$ when Rankine takes Joule's equivalent.<!-- code: code/ch17/ep175_numbers.py, section 8 --> The rest, $0{\cdot}040$, is the 2·8 per cent by which $A\,R\,\Theta$ exceeds $r/T$: the failure of (C1) and (C4) together for these data.
 
+Fig. 17.5 draws the four columns of the table.
+
+<figure id="fig-h-steam" class="fig">
+<img src="img/fig-h-steam.svg" alt="Line chart of h against temperature from 0 to 200 degrees; all values are negative">
+<figcaption><strong>Fig. 17.5.</strong> The heat $h$ that saturated steam must receive per kg and degree, 0° to 200°: Clausius's (33.), (17.70), as a line; his printed Table VI as dots; Rankine's (17.81) with two sets of constants. Every value is below zero (17.13). Drawn by this book from the table above.</figcaption>
+</figure>
+
+
 *Step 7. One author rejects a condition.* Clausius does not accept (C1) at saturation. He writes that the density of steam at the maximum of its density is "wahrscheinlich etwas zu klein" (translation by this book: "probably somewhat too small") when it is taken from the gas law (p. 523), and his Table V gives the specific gravity of saturated steam as 0,622 at 0° and 0,645 at 100° (p. 520); $0{,}645/0{,}622 = 1{\cdot}037$.[^175-26] <!-- code: code/ch17/ep175_numbers.py, section 5 --> His (33.) does not use (C1), so his numbers do not depend on it. Rankine's numbers do. The identity (17.80) is therefore an identity of two formulas under conditions that Rankine adopts and Clausius, for steam at saturation, rejects. Two routes give the sign of $h$, and only the second is free of (C1). The first is (17.15) and (17.16) of §17.1: the first law and Regnault's data, with $s$ taken from the gas law for saturated steam, so it uses (C1). The second is (17.85): the two laws with $C = A\,(a+t)$, (17.63), and the latent heat $r$ measured by Regnault in place of $s$, so it needs no gas law for saturated steam.
 
 ### Consequence
@@ -1516,7 +1606,9 @@ $$
 **The axiom (§12).** "The demonstration of the second proposition is founded on the following axiom:— *It is impossible, by means of inanimate material agency, to derive mechanical effect from any portion of matter by cooling it below the temperature of the coldest of the surrounding objects.*" In short form:
 
 $$
-\text{No work from cooling a body below the coldest of the bodies around it (Thomson, §12).}
+\begin{gathered}
+\text{No work from cooling a body below the coldest of the bodies around it} \\ \text{(Thomson, §12).}
+\end{gathered}
 \tag{17.102}
 $$
 
@@ -1566,7 +1658,9 @@ By (17.103) the ratio of a reversible engine depends only on $\mathcal S$ and $\
 **Carnot, Clausius and the second axiom (§14).** Thomson then wrote the history of the proposition. Carnot had proved it with the assumption that "in 'a complete cycle of operations,' the medium parts with exactly the same quantity of heat as it receives", and "It must, then, be admitted that Carnot's original demonstration utterly fails, but we cannot infer that the proposition concluded is false." He gave the priority to Clausius: "It is with no wish to claim priority that I make these statements, as the merit of first establishing the proposition upon correct principles is entirely due to Clausius, who published his demonstration of it in the month of May last year, in the second part of his paper on the Motive Power of Heat. I may be allowed to add, that I have given the demonstration exactly as it occurred to me before I knew that Clausius had either enunciated or demonstrated the proposition. The following is the axiom on which Clausius' demonstration is founded:— *It is impossible for a self-acting machine, unaided by any external agency, to convey heat from one body to another at a higher temperature.*"[^176-25] In short form:
 
 $$
-\text{No self-acting machine carries heat from a body to a hotter body with no other change (Clausius, in Thomson's words, §14).}
+\begin{gathered}
+\text{No self-acting machine carries heat from a body to a hotter body} \\ \text{with no other change} \\ \text{(Clausius, in Thomson's words, §14).}
+\end{gathered}
 \tag{17.104}
 $$
 
@@ -1734,7 +1828,9 @@ $$
 **The value of J (§29).** "The mechanical equivalent of a thermal unit Fahrenheit, or the quantity of heat necessary to raise the temperature of a pound of water from 32° to 33° Fahr., has been determined by Joule in foot-pounds at Manchester, and the value which he gives as his best determination is 772·69. Mr Rankine takes, as the result of Joule's determination, 772, which he estimates must be within $\frac{1}{300}$ of its own amount, of the truth. If we take $772\frac{2}{9}$ as the number, we find, by multiplying it by $\frac{9}{5}$, 1390 as the equivalent of the thermal unit centigrade, which is taken as the value of J in the numerical applications contained in the present paper."[^176-38]
 
 $$
-J = 772\tfrac29 \times \tfrac95 = 1390 \ \text{ft per thermal unit centigrade} = 423.67 \ \text{kg·m per unit of heat}.
+\begin{gathered}
+J = 772\tfrac29 \times \tfrac95 = 1390 \ \text{ft per thermal unit centigrade} \\ = 423.67 \ \text{kg·m per unit of heat}.
+\end{gathered}
 \tag{17.117}
 $$
 
@@ -2030,7 +2126,10 @@ $$
 Rankine's example (art. 44., p. 208): "let the machine work between the temperatures 140° and 30° centigrade: then $\tau_1 = 414°\cdot6$, $\tau_0 = 304°\cdot6$, and $\frac{\Pi}{H_1} = 0\cdot2653$. Professor THOMSON has informed me, that for the same temperatures he finds this ratio to be 0·2713."[^177-26] This book recomputes both. Rankine: $110/414.6 = 0.26532$, printed 0·2653. Thomson: his supplementary table, §39, p. 279, gives for the range 140° to 30° the integral $\int\mu\,dt = 439{\cdot}9$, from his Table II of 1849 (D16.1), which takes $\mu$ from Regnault's steam data with the steam density of the gas laws (D14.5).[^177-27] By (17.115) with $J = 1390$, $1 - \epsilon^{-439.9/1390} = 0.27129$; the table prints ·271 and Rankine prints 0·2713. <!-- code: code/ch17/ep177_numbers.py, sections 1, 2 -->
 
 $$
-\frac{W}{JQ_1}\Big|_{140°,\,30°}:\quad 0{\cdot}2653\ \text{(Rankine, (17.137), }\kappa = 0) \quad\text{against}\quad 0{\cdot}2713\ \text{(Thomson, (17.115), }\mu\text{ from steam)}. \tag{17.141}
+\begin{gathered}
+\frac{W}{JQ_1}\Big|_{140°,\,30°}:\quad 0{\cdot}2653\ \text{(Rankine, (17.137), }\kappa = 0) \\ \text{against}\quad 0{\cdot}2713\ \text{(Thomson, (17.115), }\mu\text{ from steam)}.
+\end{gathered}
+\tag{17.141}
 $$
 
 [derivation with data of other persons] The ratio of the two is 1.0226; the difference is 0.0060. The difference has two parts. Thomson's own (12), (17.131), with $1/E = 273.22$, gives $110/413.22 = 0.26620$. So 0.0009 of the difference comes from the value of $a$ (274·6 against 273.22), and 0.0051 from $\mu$ of the steam table against $\mu = J/(a+t)$. <!-- code: code/ch17/ep177_numbers.py, section 3 --> Rankine wrote that (66.) "although very different in appearance from that arrived at by Professor THOMSON, gives nearly the same numerical results".[^177-26] The two numbers rest on different data: Thomson's on the steam density of D14.5, Rankine's on (17.140). If one asks which $\kappa$ would make (17.137) give 0·2713, the answer is $\kappa = 414.6 - 110/0.2713 = 9.14$°. This is a comparison by this book, not a determination of $\kappa$: the 0·2713 depends on the steam density that Thomson himself called uncertain in art. XVI, §7.[^177-6] <!-- code: code/ch17/ep177_numbers.py, section 4 -->
@@ -2123,7 +2222,9 @@ In the article of February 1851 (*Annalen* Bd. 82, No. 2, closed 17 February 185
 **Case I** (p. 265 to 266). "Auf diesen Fall bezieht sich der von Hrn. Rankine und mir ausgesprochene Satz" (translation by this book: "To this case refers the proposition stated by Mr Rankine and me"). The heat per degree is the quantity that he "habe ... in meinem früheren Aufsatze mit *hdt* bezeichnet, wo *h* eine negative Größe ist" (translation by this book: "denoted in my earlier paper by $h\,dt$, where $h$ is a negative quantity").[^178-10] He repeats (33.) of 1850, $h = 0{,}305 - \frac{606{,}5 - 0{,}695\,t - 0{,}00002\,t^2 - 0{,}0000003\,t^3}{273+t}$, which is (17.70) with (17.66). His (1.), in his symbols $Q_1 = \int_{t_1}^{t_2} h\,dt$, is in chapter symbols:
 
 $$
-Q_{\rm I} = \int_{t_1}^{t_2} h\,dt = 52{,}1 \ \ (5\ \text{atm}),\qquad 74{,}9\ \ (10\ \text{atm})\quad\text{(printed)}\qquad\text{[derivation with data of other persons]}.
+\begin{gathered}
+Q_{\rm I} = \int_{t_1}^{t_2} h\,dt = 52{,}1 \ \ (5\ \text{atm}),\qquad 74{,}9\ \ (10\ \text{atm})\quad\text{(printed)} \\ \text{[derivation with data of other persons]}.
+\end{gathered}
 \tag{17.150}
 $$
 
@@ -2140,7 +2241,9 @@ $\int_{s_1}^{s_2} p\,ds = p_2(s_2-\sigma) - p_1(s_1-\sigma) - \int_{t_1}^{t_2}(s
 Gap: the step needs $\sigma$ constant, which is not stated.<!-- code: code/ch17/ep178_sympy.py, section 1 --> The terms outside the integral then combine to $A\,p_1(s_1-\sigma)\left(1 - \frac{p_2}{p_1}\right)$, his (3.), p. 269.<!-- code: code/ch17/ep178_sympy.py, section 2 --> The bracket $h + A(s-\sigma)\frac{dp}{dt}$ under the integral is $\frac{dr}{dt} + c_{\rm liq}$ by (III.), (17.28), and that is 0,305 by Regnault, D14.2. His (4.), in chapter symbols:
 
 $$
-Q_{\rm II} = -0{,}305\,(t_1 - t_2) + A\,p_1(s_1 - \sigma)\left(1 - \frac{p_2}{p_1}\right) = 19{,}5\ \ (5\ \text{atm}),\qquad 17{,}0\ \ (10\ \text{atm})\qquad\text{[derivation with data of other persons]}.
+\begin{gathered}
+Q_{\rm II} = -0{,}305\,(t_1 - t_2) + A\,p_1(s_1 - \sigma)\left(1 - \frac{p_2}{p_1}\right) \\ = 19{,}5\ \ (5\ \text{atm}),\qquad 17{,}0\ \ (10\ \text{atm}) \\ \text{[derivation with data of other persons]}.
+\end{gathered}
 \tag{17.151}
 $$
 
@@ -2155,7 +2258,9 @@ $$
 With the integration by parts of case II, the terms outside the integral leave $A\,(p_2 s_2 - p_1 s_1) - A\,[p_2(s_2-\sigma) - p_1(s_1-\sigma)] = A\,\sigma\,(p_2 - p_1)$.<!-- code: code/ch17/ep178_sympy.py, section 3 --> Gap: Clausius drops this term with no statement. With $\sigma = 0{,}001$ m³ per kg [assumption] and $1/A = 421$, it is $-0{\cdot}098$ (5 atm) and $-0{\cdot}221$ (10 atm) heat units.<!-- code: code/ch17/ep178_numbers.py, section 3 --> His (6.), p. 273, in chapter symbols:
 
 $$
-Q_{\rm III} = -0{,}305\,(t_1 - t_2) = -15{,}9\ \ (5\ \text{atm}),\qquad -24{,}5\ \ (10\ \text{atm})\qquad\text{[approximation with its range: } A\sigma(p_2 - p_1) \text{ dropped]}.
+\begin{gathered}
+Q_{\rm III} = -0{,}305\,(t_1 - t_2) = -15{,}9\ \ (5\ \text{atm}),\qquad -24{,}5\ \ (10\ \text{atm}) \\ \text{[approximation with its range: } A\sigma(p_2 - p_1) \text{ dropped]}.
+\end{gathered}
 \tag{17.152}
 $$
 
@@ -2176,7 +2281,9 @@ In §58 (p. 286 to 287) Thomson computes $h$ from his (34), here (17.124) of §1
 | 200 | 0·780 | 0·676 |
 
 $$
--h > 0\ \text{at}\ t = 0°, 50°, 100°, 150°, 200°\ \text{in both columns of the table of §58}\qquad\text{[derivation with data of other persons]}.
+\begin{gathered}
+-h > 0\ \text{at}\ t = 0°, 50°, 100°, 150°, 200°\ \text{in both columns of the table of §58} \\ \text{[derivation with data of other persons]}.
+\end{gathered}
 \tag{17.153}
 $$
 
@@ -2189,7 +2296,9 @@ The statement is for the five rows only. For the third column, whose values are 
 "60. It might appear at first sight, that the well-known fact, that steam rushing from a high-pressure boiler through a small orifice into the open air, does not scald a hand exposed to it, is inconsistent with the proposition, that steam expanding from a state of saturation must have heat given to it to prevent any part from becoming condensed; since the steam would scald the hand unless it were dry, and consequently above the boiling point in temperature. The explanation of this apparent difficulty, given in a letter which I wrote to Mr Joule last October, and which has since been published in the Philosophical Magazine,* is, that the steam in rushing through the orifice produces mechanical effect which is immediately wasted in fluid friction, and, consequently reconverted into heat, so that the issuing steam at the atmospheric pressure would have to part with as much heat to convert it into water at the temperature 100° as it would have had to part with to have been condensed at the high pressure and then cooled down to 100°, which, for a pound of steam, initially saturated at the temperature *t*, is, by Regnault's modification of Watt's law, ·305 (*t* − 100°) more heat than a pound of saturated steam at 100° would have to part with to reduce it to the same state; and the issuing steam must, therefore, be above 100° in temperature, and dry."[^178-16]
 
 $$
-\text{The issuing steam at the pressure of the atmosphere has } {\cdot}305\,(t_1 - 100°) \text{ more heat than saturated steam at } 100°, \text{ and is dry}\qquad\text{[derivation inside the model]}.
+\begin{gathered}
+\text{The issuing steam at the pressure of the atmosphere has } {\cdot}305\,(t_1 - 100°)  \\ \text{more heat than saturated steam at } 100°, \text{ and is dry} \\ \text{[derivation inside the model]}.
+\end{gathered}
 \tag{17.154}
 $$
 
@@ -2272,7 +2381,9 @@ $$
 **Which man is right on which point** (17.157) [comparison by this book].
 
 $$
-\text{End state: both right. Friction term in the end balance: Clausius right. Dry state at rest needs the vis viva of the jet turned into heat: Thomson right.}
+\begin{gathered}
+\text{End state: both right.} \\ \text{Friction term in the end balance: Clausius right.} \\ \text{Dry state at rest needs the vis viva of the jet turned into heat: Thomson right.}
+\end{gathered}
 \tag{17.157}
 $$
 
@@ -2581,617 +2692,617 @@ because the factor $a + t_3 > 0$ cancels. This is the case $n = 2$ of the divisi
 
 <!-- Notes of the chapter: head [^170-n], then episodes [^17k-n] -->
 
-[^170-1]: S. Carnot, *Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance* (Paris: Bachelier, 1824), p. 38 (the theorem) and the footnote before p. 38 (the body "se trouve contenir la même quantité de chaleur"). Type D. Inventory C:Carnot:R1 (EVIDENCE.md, REPORT 4.6). Clausius knew the book only through Clapeyron and Thomson: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 368, footnote 1. Type D. Ledger L-C3.
+[^170-1]: S. Carnot, [*Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance*](https://archive.org/details/bub_gb_QX9iIWF3yOMC) (Paris: Bachelier, 1824), p. 38 (the theorem) and the footnote before p. 38 (the body "se trouve contenir la même quantité de chaleur"). Type D. Inventory C:Carnot:R1 (EVIDENCE.md, REPORT 4.6). Clausius knew the book only through Clapeyron and Thomson: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/368), No. 3, p. 368, footnote 1. Type D. Ledger L-C3.
 
-[^170-2]: Joule, *Phil. Mag.* ser. 3, vol. 23 (1843), p. 441 (838 ft·lb) and p. 442 ("about 770 lbs."); *Phil. Trans.* 140 (1850), p. 61–82 (772 ft·lb). Type D. Inventory C:Joule:R2, R3, R7. The words "fast zur Gewißheit" (translation by this book: "almost to certainty") are Clausius's judgement of Joule's experiments: *Annalen* 79 (1850), p. 369, quote [Q369-a] of REPORT 5.1. Type D.
+[^170-2]: Joule, [*Phil. Mag.* ser. 3, vol. 23](https://archive.org/details/londonedinburghp23lond/page/441) (1843), p. 441 (838 ft·lb) and p. 442 ("about 770 lbs."); [*Phil. Trans.* 140 (1850)](https://doi.org/10.1098/rstl.1850.0004), p. 61–82 (772 ft·lb). Type D. Inventory C:Joule:R2, R3, R7. The words "fast zur Gewißheit" (translation by this book: "almost to certainty") are Clausius's judgement of Joule's experiments: [*Annalen* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/369), p. 369, quote [Q369-a] of REPORT 5.1. Type D.
 
-[^170-3]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 369 (IMG). Type D. REPORT 5.1, quote [Q369-a]. No ledger row; the quote id is the record.
+[^170-3]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/369), No. 3, p. 369 (IMG). Type D. REPORT 5.1, quote [Q369-a]. No ledger row; the quote id is the record.
 
-[^170-4]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 372 (IMG). Type D. REPORT 5.1, quote [Q372-a]. No ledger row; the quote id is the record.
+[^170-4]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/372), No. 3, p. 372 (IMG). Type D. REPORT 5.1, quote [Q372-a]. No ledger row; the quote id is the record.
 
-[^170-5]: W. Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", *Transactions of the Royal Society of Edinburgh* XX, Part II, art. XV, §14, p. 266 (IMG); read 17 March 1851 (ledger L-T1). Type D. REPORT 5.2, quote §14.
+[^170-5]: W. Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", [*Transactions of the Royal Society of Edinburgh* XX](https://archive.org/details/transactionsofro20royal/page/266), Part II, art. XV, §14, p. 266 (IMG); read 17 March 1851 (ledger L-T1). Type D. REPORT 5.2, quote §14.
 
-[^170-6]: Thomson, *Trans. RSE* XX, art. XV, §14, p. 266–267 (IMG): "the merit of first establishing the proposition upon correct principles is entirely due to Clausius, who published his demonstration of it in the month of May last year". Type D. Ledger L-T11. This is a judgement in print, not a tie: no letter of Clausius and Thomson before 1851 was found; their tie is the dispute of 1851 (event E11).
+[^170-6]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/266), art. XV, §14, p. 266–267 (IMG): "the merit of first establishing the proposition upon correct principles is entirely due to Clausius, who published his demonstration of it in the month of May last year". Type D. Ledger L-T11. This is a judgement in print, not a tie: no letter of Clausius and Thomson before 1851 was found; their tie is the dispute of 1851 (event E11).
 
-[^170-7]: W. J. M. Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, Part I, art. VII, p. 147–190; read 4 February 1850 (Proc. RSE 2, p. 275–276). Type D. Ledger L-R1. The hypothesis: REPORT 5.3, eq. (XII.). No personal contact between Rankine and Clausius was found (LEDGER.md, "no tie found").
+[^170-7]: W. J. M. Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/147), Part I, art. VII, p. 147–190; read 4 February 1850 (Proc. RSE 2, p. 275–276). Type D. Ledger L-R1. The hypothesis: REPORT 5.3, eq. (XII.). No personal contact between Rankine and Clausius was found (LEDGER.md, "no tie found").
 
 [^170-8]: Life dates: EVIDENCE.md, REPORT 4.6, headings of the inventory (type H; not compared with a document). Levels: CHAPTER-LIST.md, chapter 17. Holtzmann's and Poggendorff's life dates are not in the record: not given. Regnault is not a person of this chapter in CHAPTER-LIST.md; he enters only through D14.1 to D14.4.
 
-[^170-9]: Albbruch: Holtzmann, *Annalen der Physik und Chemie* 82 (1851), No. 3, p. 445–452, dated at the end "Albbruch, den 15. Januar 1851." (p. 452, IMG). Type D. Ledger L-C11; event E12. Paris: Thomson to Joule, 15 October 1850 (E5). London: Thomson, *Phil. Mag.* ser. 4, vol. 1, p. 474, "London, May 10, 1851" (E11).
+[^170-9]: Albbruch: Holtzmann, [*Annalen der Physik und Chemie* 82 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_82_3/page/445), No. 3, p. 445–452, dated at the end "Albbruch, den 15. Januar 1851." (p. 452, IMG). Type D. Ledger L-C11; event E12. Paris: Thomson to Joule, 15 October 1850 (E5). London: Thomson, [*Phil. Mag.* ser. 4, vol. 1](https://archive.org/details/londonedinburghp01maga/page/474), p. 474, "London, May 10, 1851" (E11).
 
-[^170-10]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 377, eq. (I.). Type D. The proof is the task of chapter 1 (not written). No ledger row.
+[^170-10]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/377), No. 3, p. 377, eq. (I.). Type D. The proof is the task of chapter 1 (not written). No ledger row.
 
-[^170-11]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 378. Type D. Chapter 9 not written. No ledger row.
+[^170-11]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/378), No. 3, p. 378. Type D. Chapter 9 not written. No ledger row.
 
-[^170-12]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 377, eq. (I.); Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, Part I (read 4 February 1850), p. 151–152. Type D. REPORT 5.1 and 5.3 symbol lists. No ledger row.
+[^170-12]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/377), No. 3, p. 377, eq. (I.); Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/151), Part I (read 4 February 1850), p. 151–152. Type D. REPORT 5.1 and 5.3 symbol lists. No ledger row.
 
-[^170-13]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, Part I (read 4 February 1850), p. 167, eq. (23.) (REPORT 5.3). Type D. Rankine's (23.) is not copied in the reports in full: open. The form in words is this book's. No ledger row.
+[^170-13]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/167), Part I (read 4 February 1850), p. 167, eq. (23.) (REPORT 5.3). Type D. Rankine's (23.) is not copied in the reports in full: open. The form in words is this book's. No ledger row.
 
-[^170-14]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 522, quote [Q522-a] of REPORT 5.1; Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, Part I (read 4 February 1850), p. 167. Type D. No ledger row.
+[^170-14]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/522), No. 4, p. 522, quote [Q522-a] of REPORT 5.1; Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/167), Part I (read 4 February 1850), p. 167. Type D. No ledger row.
 
-[^170-15]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 522, quote [Q522-a]; Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, Part I (read 4 February 1850), p. 169. Type D. No ledger row.
+[^170-15]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/522), No. 4, p. 522, quote [Q522-a]; Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/169), Part I (read 4 February 1850), p. 169. Type D. No ledger row.
 
-[^170-16]: S. Carnot, *Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance* (Paris: Bachelier, 1824), p. 38. Type D. Inventory C:Carnot:R1.
+[^170-16]: S. Carnot, [*Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance*](https://archive.org/details/bub_gb_QX9iIWF3yOMC) (Paris: Bachelier, 1824), p. 38. Type D. Inventory C:Carnot:R1.
 
-[^170-17]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 504–505, eq. (IV.), (V.); É. Clapeyron, "Mémoire sur la puissance motrice de la chaleur", *Journal de l'École Royale Polytechnique*, XXIIIe cahier, t. XIV (1834), p. 167, 173. Type D. Inventory C:Clapeyron:R3, R4; ledger L-C4.
+[^170-17]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/504), No. 4, p. 504–505, eq. (IV.), (V.); É. Clapeyron, "Mémoire sur la puissance motrice de la chaleur", [*Journal de l'École Royale Polytechnique*](https://academicweb.nd.edu/~powers/ame.20231/clapeyron1834.pdf), XXIIIe cahier, t. XIV (1834), p. 167, 173. Type D. Inventory C:Clapeyron:R3, R4; ledger L-C4.
 
-[^170-18]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 507, Table I; Clapeyron 1834, p. 185. Type D. Inventory C:Clapeyron:R5 (flag on the fourth value).
+[^170-18]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/507), No. 4, p. 507, Table I; Clapeyron 1834, p. 185. Type D. Inventory C:Clapeyron:R5 (flag on the fourth value).
 
-[^170-19]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 378; Regnault, "Relation des expériences … pour déterminer les principales lois et les données numériques qui entrent dans le calcul des machines à vapeur", *Mémoires de l'Académie royale des sciences de l'Institut de France* XXI (1847), Mém. I, p. 73. Type D. Inventory C:Regnault:R1.
+[^170-19]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/378), No. 3, p. 378; Regnault, "Relation des expériences … pour déterminer les principales lois et les données numériques qui entrent dans le calcul des machines à vapeur", [*Mémoires de l'Académie royale des sciences de l'Institut de France* XXI](https://archive.org/details/mmoiresdelacad21memo/page/73) (1847), Mém. I, p. 73. Type D. Inventory C:Regnault:R1.
 
-[^170-20]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 510, eq. (23.); Regnault, "Relation des expériences … pour déterminer les principales lois et les données numériques qui entrent dans le calcul des machines à vapeur", *Mémoires de l'Académie royale des sciences de l'Institut de France* XXI (1847), Mém. IX, p. 726. Type D. Inventory C:Regnault:R9.
+[^170-20]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/510), No. 4, p. 510, eq. (23.); Regnault, "Relation des expériences … pour déterminer les principales lois et les données numériques qui entrent dans le calcul des machines à vapeur", [*Mémoires de l'Académie royale des sciences de l'Institut de France* XXI](https://archive.org/details/mmoiresdelacad21memo/page/726) (1847), Mém. IX, p. 726. Type D. Inventory C:Regnault:R9.
 
-[^170-21]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 510, eq. (23b.); Regnault 1847, Mém. X, p. 746 (REPORT 5.1, Regnault check). Type D. Inventory C:Regnault:R10.
+[^170-21]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/510), No. 4, p. 510, eq. (23b.); Regnault 1847, Mém. X, p. 746 (REPORT 5.1, Regnault check). Type D. Inventory C:Regnault:R10.
 
-[^170-22]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 512–519, Tables II to V; Regnault 1847, Mém. VIII, p. 603, 612. Type D. Inventory C:Regnault:R8.
+[^170-22]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/512), No. 4, p. 512–519, Tables II to V; Regnault 1847, Mém. VIII, p. 603, 612. Type D. Inventory C:Regnault:R8.
 
-[^170-23]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 518 and p. 522, quote [Q522/523-a]; Thomson, "On a Method of discovering experimentally the Relation between the Mechanical Work spent, and the Heat produced by the Compression of a Gaseous Fluid", *Trans. RSE* XX, Part II, art. XVI, §7, p. 291. Type D. No ledger row.
+[^170-23]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/518), No. 4, p. 518 and p. 522, quote [Q522/523-a]; Thomson, "On a Method of discovering experimentally the Relation between the Mechanical Work spent, and the Heat produced by the Compression of a Gaseous Fluid", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/291), Part II, art. XVI, §7, p. 291. Type D. No ledger row.
 
-[^170-24]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 522; J. R. Mayer, *Die organische Bewegung in ihrem Zusammenhange mit dem Stoffwechsel* (Heilbronn, 1845), reprint 1893, p. 55–56 (first edition not found). Type D. Inventory C:Mayer:R2.
+[^170-24]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/522), No. 4, p. 522; J. R. Mayer, *Die organische Bewegung in ihrem Zusammenhange mit dem Stoffwechsel* (Heilbronn, 1845), reprint 1893, p. 55–56 (first edition not found). Type D. Inventory C:Mayer:R2.
 
-[^170-25]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 370, and No. 4, p. 522; C. Holtzmann, *Ueber die Wärme und Elasticität der Gase und Dämpfe* (Mannheim, 1845), p. 12–13. Type D. Ledger L-C14.
+[^170-25]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/370), No. 3, p. 370, and No. 4, p. 522; C. Holtzmann, *Ueber die Wärme und Elasticität der Gase und Dämpfe* (Mannheim, 1845), p. 12–13. Type D. Ledger L-C14.
 
-[^170-26]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 523–524; Joule, "On the Calorific Effects of Magneto-Electricity, and on the Mechanical Value of Heat", *Phil. Mag.* ser. 3, vol. 23 (1843), p. 441–442. Type D. Inventory C:Joule:R2, R3, R4; ledger L-C15. Phil. Mag. XXVI p. 381 and XXXV p. 534 were not opened.
+[^170-26]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/523), No. 4, p. 523–524; Joule, "On the Calorific Effects of Magneto-Electricity, and on the Mechanical Value of Heat", [*Phil. Mag.* ser. 3, vol. 23](https://archive.org/details/londonedinburghp23lond/page/441) (1843), p. 441–442. Type D. Inventory C:Joule:R2, R3, R4; ledger L-C15. Phil. Mag. XXVI p. 381 and XXXV p. 534 were not opened.
 
-[^170-27]: Joule, "On the Mechanical Equivalent of Heat", *Phil. Trans.* 140 (1850), p. 61–82 (reprint read); Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", *Trans. RSE* XX, Part II, art. XV (read 17 March 1851), §29, p. 274. Type D. Inventory C:Joule:R7.
+[^170-27]: Joule, "On the Mechanical Equivalent of Heat", [*Phil. Trans.* 140 (1850)](https://doi.org/10.1098/rstl.1850.0004), p. 61–82 (reprint read); Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/274), Part II, art. XV (read 17 March 1851), §29, p. 274. Type D. Inventory C:Joule:R7.
 
-[^170-28]: Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", *Trans. RSE* XX, Part II, art. XV (read 17 March 1851), §15–§18, p. 267–269. Type D. Inventory C:Joule:R1 (type R in the inventory).
+[^170-28]: Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/267), Part II, art. XV (read 17 March 1851), §15–§18, p. 267–269. Type D. Inventory C:Joule:R1 (type R in the inventory).
 
-[^170-29]: Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", *Trans. RSE* XX, Part II, art. XV (read 17 March 1851), §9, p. 264. Type D. Inventory C:Joule:R2 to R7; C:Thomson:R3.
+[^170-29]: Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/264), Part II, art. XV (read 17 March 1851), §9, p. 264. Type D. Inventory C:Joule:R2 to R7; C:Thomson:R3.
 
-[^170-30]: Thomson, "An Account of Carnot's Theory of the Motive Power of Heat; with Numerical Results deduced from Regnault's Experiments on Steam", *Trans. RSE* XVI (1849), p. 541–574; Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 507. Type D. Inventory C:Thomson:R2; ledger L-C5.
+[^170-30]: Thomson, "An Account of Carnot's Theory of the Motive Power of Heat; with Numerical Results deduced from Regnault's Experiments on Steam", [*Trans. RSE* XVI](https://archive.org/details/transactionsofro16roy/page/541) (1849), p. 541–574; Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/507), No. 4, p. 507. Type D. Inventory C:Thomson:R2; ledger L-C5.
 
-[^170-31]: Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", *Trans. RSE* XX, Part II, art. XV (read 17 March 1851), p. 279. Type D. No ledger row.
+[^170-31]: Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/279), Part II, art. XV (read 17 March 1851), p. 279. Type D. No ledger row.
 
-[^170-32]: Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", *Trans. RSE* XX, Part II, art. XV (read 17 March 1851), p. 286; Clausius, "Notiz über den Einfluß des Druckes auf das Gefrieren der Flüssigkeiten", *Annalen der Physik und Chemie* 81 (1850), No. 9, p. 168. Type D. Ledger L-T18, L-C8.
+[^170-32]: Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/286), Part II, art. XV (read 17 March 1851), p. 286; Clausius, "Notiz über den Einfluß des Druckes auf das Gefrieren der Flüssigkeiten", [*Annalen der Physik und Chemie* 81 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_81_9/page/168), No. 9, p. 168. Type D. Ledger L-T18, L-C8.
 
-[^170-33]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, Part I (read 4 February 1850), p. 180–183; fifth section, *Trans. RSE* XX, Part II, art. X (read 21 April 1851), p. 198–209. Type D. Ledger L-R20. Pambour's own work: not opened.
+[^170-33]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/180), Part I (read 4 February 1850), p. 180–183; fifth section, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/198), Part II, art. X (read 21 April 1851), p. 198–209. Type D. Ledger L-R20. Pambour's own work: not opened.
 
-[^171-1]: Birth: P. G. Tait, "Memoir", in W. J. M. Rankine, *Miscellaneous Scientific Papers*, ed. W. J. Millar (London: Griffin, 1881), p. xx (IMG); also Proc. R. S. 21 (1873), p. i (OCR only). Type R. Father: Tait p. xx: "His father, David Rankine, was in youth Lieutenant in the 21st Regiment (Rifle Brigade)", "employed in later life in constructing railways". Type R. EVIDENCE.md REPORT 5.4, Batch 5; LIVES.md, life sheet of Rankine. No ledger row.
+[^171-1]: Birth: P. G. Tait, "Memoir", in W. J. M. Rankine, [*Miscellaneous Scientific Papers*](https://archive.org/details/miscellaneoussci00rank), ed. W. J. Millar (London: Griffin, 1881), p. xx (IMG); also Proc. R. S. 21 (1873), p. i (OCR only). Type R. Father: Tait p. xx: "His father, David Rankine, was in youth Lieutenant in the 21st Regiment (Rifle Brigade)", "employed in later life in constructing railways". Type R. EVIDENCE.md REPORT 5.4, Batch 5; LIVES.md, life sheet of Rankine. No ledger row.
 
-[^171-2]: Tait, "Memoir", in Rankine, *Miscellaneous Scientific Papers* (1881), p. xx (IMG), quoting Rankine's private journal. Type R (Tait's memoir), with a document of the time inside it that was not seen. REPORT 5.4, Batch 5. No ledger row.
+[^171-2]: Tait, "Memoir", in Rankine, [*Miscellaneous Scientific Papers*](https://archive.org/details/miscellaneoussci00rank) (1881), p. xx (IMG), quoting Rankine's private journal. Type R (Tait's memoir), with a document of the time inside it that was not seen. REPORT 5.4, Batch 5. No ledger row.
 
-[^171-3]: Tait, "Memoir" (1881), p. xxi (IMG). Type R. REPORT 5.4, Batch 5. No ledger row. The record states no degree.
+[^171-3]: [Tait, "Memoir" (1881)](https://archive.org/details/miscellaneoussci00rank), p. xxi (IMG). Type R. REPORT 5.4, Batch 5. No ledger row. The record states no degree.
 
-[^171-4]: L. Gordon, obituary of Rankine, *Proceedings of the Royal Society of Edinburgh* 8 (1873–74), p. 297 (IMG). Type R. Tie event E14 (teacher Forbes). LIVES.md, life sheet of Rankine.
+[^171-4]: L. Gordon, obituary of Rankine, [*Proceedings of the Royal Society of Edinburgh* 8](https://archive.org/details/per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-socie_1873-1874_8_88) (1873–74), p. 297 (IMG). Type R. Tie event E14 (teacher Forbes). LIVES.md, life sheet of Rankine.
 
-[^171-5]: Gordon, *Proc. RSE* 8, p. 297 (IMG), type R, tie event E14 (master M'Neil); Tait, "Memoir" (1881), p. xxi (IMG), type R. Competing account: *Proceedings of the Royal Society* 21 (1873), p. i, "employed from 1839 to 1841" (OCR only), type R. LIVES.md.
+[^171-5]: Gordon, [*Proc. RSE* 8](https://archive.org/details/per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-socie_1873-1874_8_88), p. 297 (IMG), type R, tie event E14 (master M'Neil); [Tait, "Memoir" (1881)](https://archive.org/details/miscellaneoussci00rank), p. xxi (IMG), type R. Competing account: [*Proceedings of the Royal Society* 21](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proce_november-21-1872-november-27-1873_21_139) (1873), p. i, "employed from 1839 to 1841" (OCR only), type R. LIVES.md.
 
-[^171-6]: Tait, "Memoir" (1881), p. xxii (IMG). Type R. Tie event E15 (employment, Locke and Errington). LIVES.md (setback: the water works).
+[^171-6]: [Tait, "Memoir" (1881)](https://archive.org/details/miscellaneoussci00rank), p. xxii (IMG). Type R. Tie event E15 (employment, Locke and Errington). LIVES.md (setback: the water works).
 
-[^171-7]: W. J. M. Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Transactions of the Royal Society of Edinburgh* XX, Part I, art. VII, p. 147 (IMG; first printing). Type R (the author's statement of 1850 about 1842 to 1849). Ledger L-R4.
+[^171-7]: W. J. M. Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Transactions of the Royal Society of Edinburgh* XX](https://archive.org/details/transactionsofro20royal/page/147), Part I, art. VII, p. 147 (IMG; first printing). Type R (the author's statement of 1850 about 1842 to 1849). Ledger L-R4.
 
-[^171-8]: Tait, "Memoir" (1881), p. xxii (IMG): "About 1848 he seems to have commenced that extensive series of researches on molecular physics". Type R. LIVES.md. No document of 1842 was seen (ledger L-R4, note).
+[^171-8]: [Tait, "Memoir" (1881)](https://archive.org/details/miscellaneoussci00rank), p. xxii (IMG): "About 1848 he seems to have commenced that extensive series of researches on molecular physics". Type R. LIVES.md. No document of 1842 was seen (ledger L-R4, note).
 
-[^171-9]: Rankine, "On an Equation between the Temperature and the Maximum Elasticity of Steam and other Vapours", *Edinburgh New Philosophical Journal* XLVII, No. XCIII (July 1849), p. 28 (IMG; first printing). Type D. Ledger L-R5. The words "molecular vortices" are not on the 15 pages (REPORT 5.3, flag 1).
+[^171-9]: Rankine, "On an Equation between the Temperature and the Maximum Elasticity of Steam and other Vapours", [*Edinburgh New Philosophical Journal* XLVII](https://archive.org/details/sim_the-edinburgh-new-philosophical-journal_april-1849-october-1849_47), No. XCIII (July 1849), p. 28 (IMG; first printing). Type D. Ledger L-R5. The words "molecular vortices" are not on the 15 pages (REPORT 5.3, flag 1).
 
-[^171-10]: Rankine, *Edinburgh New Philosophical Journal* XLVII (July 1849), p. 28–32 (IMG): eq. (1.), the three data p. 29, the constants p. 30, Table I p. 31, the quote p. 32. Type D. REPORT 5.3, section 4.5; check C14 of the step 6 agent. No ledger row. The derivation of the form is not printed in 1849 (REPORT 5.3, p. 42 block) nor in 1850 (p. 154: "The integration of a differential equation … indicates the *form*").
+[^171-10]: Rankine, [*Edinburgh New Philosophical Journal* XLVII](https://archive.org/details/sim_the-edinburgh-new-philosophical-journal_april-1849-october-1849_47) (July 1849), p. 28–32 (IMG): eq. (1.), the three data p. 29, the constants p. 30, Table I p. 31, the quote p. 32. Type D. REPORT 5.3, section 4.5; check C14 of the step 6 agent. No ledger row. The derivation of the form is not printed in 1849 (REPORT 5.3, p. 42 block) nor in 1850 (p. 154: "The integration of a differential equation … indicates the *form*").
 
-[^171-11]: Rankine to Poggendorff, Glasgow, 14 September 1850, *Annalen der Physik und Chemie* 81 (1850), No. 9, p. 172 (IMG): "im October 1849 übergebenen" (translation by this book: "handed in in October 1849"). Type D (a letter of 11 months later; it is the document of §17.5). Ledger L-R2. Competing accounts: Tait, "Memoir" (1881), p. xxii, "at the end of that year" (IMG, type R); S. P. Thompson, *The Life of William Thomson, Baron Kelvin of Largs* (1910), vol. 1, p. 277, "in December 1849" (OCR only, type H). The Transactions print no date of receipt.
+[^171-11]: Rankine to Poggendorff, Glasgow, 14 September 1850, [*Annalen der Physik und Chemie* 81 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_81_9/page/172), No. 9, p. 172 (IMG): "im October 1849 übergebenen" (translation by this book: "handed in in October 1849"). Type D (a letter of 11 months later; it is the document of §17.5). Ledger L-R2. Competing accounts: [Tait, "Memoir" (1881)](https://archive.org/details/miscellaneoussci00rank), p. xxii, "at the end of that year" (IMG, type R); S. P. Thompson, [*The Life of William Thomson, Baron Kelvin of Largs*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/277) (1910), vol. 1, p. 277, "in December 1849" (OCR only, type H). The Transactions print no date of receipt.
 
-[^171-12]: *Proceedings of the Royal Society of Edinburgh* 2, No. 35, p. 258 (meeting of Monday 7 January 1850) and p. 261 (IMG; first printing). Type D. Ledger L-V3. Competing accounts: *Dictionary of National Biography* 47, p. 291 (OCR, type H); *Proc. R. S.* 21, p. iv (OCR, type R): 1849.
+[^171-12]: [*Proceedings of the Royal Society of Edinburgh* 2, No. 35](https://archive.org/details/per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-socie_1849-1850_2_35), p. 258 (meeting of Monday 7 January 1850) and p. 261 (IMG; first printing). Type D. Ledger L-V3. Competing accounts: *Dictionary of National Biography* 47, p. 291 (OCR, type H); *Proc. R. S.* 21, p. iv (OCR, type R): 1849.
 
-[^171-13]: *Proceedings of the Royal Society of Edinburgh* 2, No. 37, p. 275–276 (IMG; first printing). Type D. Ledger L-V6 (title line); ledger L-R1 for the date of reading ("(Read 4th February 1850.)", Trans. RSE XX, p. 147, IMG). REPORT 5.4, item 15b.
+[^171-13]: [*Proceedings of the Royal Society of Edinburgh* 2, No. 37](https://archive.org/details/per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-society-of_1850_2_37), p. 275–276 (IMG; first printing). Type D. Ledger L-V6 (title line); ledger L-R1 for the date of reading ("(Read 4th February 1850.)", Trans. RSE XX, p. 147, IMG). REPORT 5.4, item 15b.
 
 [^171-14]: LIVES.md, life sheet of Rankine, note on 1849–51: not found in a document or recollection with a date. Ledger L-V6, note. Tait (p. xxii, IMG) gives the railway work "till 1848" and the Loch Katrine scheme "In 1852". Type H (the record of this book's search; no document states the absence); Tait's memoir is type R.
 
-[^171-15]: Rankine, "On the Centrifugal Theory of Elasticity, as applied to Gases and Vapours", *Philosophical Magazine* ser. 4, vol. 2, No. 14 (Supplement, 1851), p. 509, footnote ("having been read to the Royal Society of Edinburgh, February 4, 1850") and art. (1.) (IMG; first printing). Type D. REPORT 5.3, section 4.6. No ledger row.
+[^171-15]: Rankine, "On the Centrifugal Theory of Elasticity, as applied to Gases and Vapours", [*Philosophical Magazine* ser. 4, vol. 2](https://archive.org/details/londonedinburghd02lond/page/509), No. 14 (Supplement, 1851), p. 509, footnote ("having been read to the Royal Society of Edinburgh, February 4, 1850") and art. (1.) (IMG; first printing). Type D. REPORT 5.3, section 4.6. No ledger row.
 
-[^171-16]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, Part I, art. VII, p. 147–190; read 4 February 1850 (IMG; first printing; archive.org `transactionsofro20royal`). Type D. Ledger L-R1. All page numbers in the Work block without another source are of this paper; the page map is REPORT 5.3, section 4.1.
+[^171-16]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/147), Part I, art. VII, p. 147–190; read 4 February 1850 (IMG; first printing; archive.org `transactionsofro20royal`). Type D. Ledger L-R1. All page numbers in the Work block without another source are of this paper; the page map is REPORT 5.3, section 4.1.
 
-[^171-17]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 147 (first supposition) and p. 148 (second) (IMG). Type D. REPORT 5.3, section 4.1. On p. 148 Rankine gives the supposition to Davy and says it "has since been supported by Mr JOULE": ledger L-R6 (judgement in print).
+[^171-17]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/147), p. 147 (first supposition) and p. 148 (second) (IMG). Type D. REPORT 5.3, section 4.1. On p. 148 Rankine gives the supposition to Davy and says it "has since been supported by Mr JOULE": ledger L-R6 (judgement in print).
 
-[^171-18]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 152 (IMG). Type D. REPORT 5.3, section 4.1; the letter κ first appears on p. 160.
+[^171-18]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/152), p. 152 (IMG). Type D. REPORT 5.3, section 4.1; the letter κ first appears on p. 160.
 
-[^171-19]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 156, art. (1.) (IMG). Type D. REPORT 5.3, section 5.3. No ledger row.
+[^171-19]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/156), p. 156, art. (1.) (IMG). Type D. REPORT 5.3, section 5.3. No ledger row.
 
-[^171-20]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 162 (IMG). Type D. REPORT 5.3, section 4.1 and section 5.3. No ledger row.
+[^171-20]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/162), p. 162 (IMG). Type D. REPORT 5.3, section 4.1 and section 5.3. No ledger row.
 
-[^171-21]: Rankine, "On the Economy of Heat in Expansive Machines", *Trans. RSE* XX, Part II, art. X, p. 206, eq. (63.) (IMG); read 21 April 1851 (ledger L-R14). Type D. REPORT 5.3, section 4.1, agent note on p. 163.
+[^171-21]: Rankine, "On the Economy of Heat in Expansive Machines", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/206), Part II, art. X, p. 206, eq. (63.) (IMG); read 21 April 1851 (ledger L-R14). Type D. REPORT 5.3, section 4.1, agent note on p. 163.
 
-[^171-22]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 164, art. (8.) (IMG; the page prints "CARNÔT"). Type D. REPORT 5.3, flag 5. No ledger row. Carnot is named on p. 164, 170 and 172 only; no edition of Carnot is cited.
+[^171-22]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/164), p. 164, art. (8.) (IMG; the page prints "CARNÔT"). Type D. REPORT 5.3, flag 5. No ledger row. Carnot is named on p. 164, 170 and 172 only; no edition of Carnot is cited.
 
-[^171-23]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 165–166 (IMG). Type D. REPORT 5.3, section 5.1, steps 11 to 13.
+[^171-23]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/165), p. 165–166 (IMG). Type D. REPORT 5.3, section 5.1, steps 11 to 13.
 
-[^171-24]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 167 (IMG): Poisson, *Traité de Mécanique*, vol. 2, for (22.); the inputs E, m, Δ "taken from the experiments of M. REGNAULT"; Dulong's 1·410. Type D. REPORT 5.3, check C3. No ledger row. The cited works were not opened.
+[^171-24]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/167), p. 167 (IMG): Poisson, *Traité de Mécanique*, vol. 2, for (22.); the inputs E, m, Δ "taken from the experiments of M. REGNAULT"; Dulong's 1·410. Type D. REPORT 5.3, check C3. No ledger row. The cited works were not opened.
 
-[^171-25]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 156–157, art. (2.), and p. 169–170 (IMG). Type D. Ledger L-R7 (the judgement); ledger L-R3 does not apply. REPORT 5.3, section 5.4 (chain of 381·64 m).
+[^171-25]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/156), p. 156–157, art. (2.), and p. 169–170 (IMG). Type D. Ledger L-R7 (the judgement); ledger L-R3 does not apply. REPORT 5.3, section 5.4 (chain of 381·64 m).
 
 [^171-26]: CH17-PLAN.md section 4, list "No tie found" (Rankine and Joule before 1852); ledger L-R9, note ("no letter between Rankine and Joule is reported"). Type H (the record of this book's search).
 
-[^171-27]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 170, art. (15.) (IMG). Type D. REPORT 5.3, section 4.1. No ledger row.
+[^171-27]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/170), p. 170, art. (15.) (IMG). Type D. REPORT 5.3, section 4.1. No ledger row.
 
-[^171-28]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 170–171, eq. (29.), (30.) (IMG; eq. (30.) compared again on the page image by the second step 6 agent, item E1). Type D. Inventory row R2; REPORT 5.3, flag 8 (the misprint "(21.)").
+[^171-28]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/170), p. 170–171, eq. (29.), (30.) (IMG; eq. (30.) compared again on the page image by the second step 6 agent, item E1). Type D. Inventory row R2; REPORT 5.3, flag 8 (the misprint "(21.)").
 
-[^171-29]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 172–175, eq. (31.) to (36.) (IMG). Type D. REPORT 5.3, section 5.1, step 16a; check C7. No ledger row.
+[^171-29]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/172), p. 172–175, eq. (31.) to (36.) (IMG). Type D. REPORT 5.3, section 5.1, step 16a; check C7. No ledger row.
 
-[^171-30]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 176–177, eq. (38.) to (41.) (IMG). Type D. REPORT 5.3, check C8. No ledger row.
+[^171-30]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/176), p. 176–177, eq. (38.) to (41.) (IMG). Type D. REPORT 5.3, check C8. No ledger row.
 
-[^171-31]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 171, art. (16.) (IMG). Type D. Inventory row R2 (the page prints "the kind of apparent specific heat", REPORT 5.3, flag 2). No ledger row.
+[^171-31]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/171), p. 171, art. (16.) (IMG). Type D. Inventory row R2 (the page prints "the kind of apparent specific heat", REPORT 5.3, flag 2). No ledger row.
 
-[^171-32]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 177–178 (eq. (43.), (44.) compared again on the page image) and p. 184–186 (IMG). Type D. REPORT 5.3, section 5.1, steps 19 to 21; checks C9, C11. No ledger row.
+[^171-32]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/177), p. 177–178 (eq. (43.), (44.) compared again on the page image) and p. 184–186 (IMG). Type D. REPORT 5.3, section 5.1, steps 19 to 21; checks C9, C11. No ledger row.
 
-[^171-33]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 180, eq. (50.) (IMG). Type D. Ledger L-R20 (use of work). Pambour's own works: not opened (frame D4/13.1).
+[^171-33]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/180), p. 180, eq. (50.) (IMG). Type D. Ledger L-R20 (use of work). Pambour's own works: not opened (frame D4/13.1).
 
-[^171-34]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 175 (IMG; "127·4" confirmed on leaf 205 by the second step 6 agent). Type D. REPORT 5.3, flag 8 and check C7. No ledger row.
+[^171-34]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/175), p. 175 (IMG; "127·4" confirmed on leaf 205 by the second step 6 agent). Type D. REPORT 5.3, flag 8 and check C7. No ledger row.
 
-[^171-35]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 156 (IMG, leaf 186); Rankine, *Edinburgh New Philosophical Journal* XLVII (July 1849), p. 34 (IMG, leaf 43). Type D. REPORT 5.3, p. 156 block and check C2. No ledger row.
+[^171-35]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/156), p. 156 (IMG, leaf 186); Rankine, [*Edinburgh New Philosophical Journal* XLVII](https://archive.org/details/sim_the-edinburgh-new-philosophical-journal_april-1849-october-1849_47) (July 1849), p. 34 (IMG, leaf 43). Type D. REPORT 5.3, p. 156 block and check C2. No ledger row.
 
-[^171-36]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, p. 171, p. 166 and p. 169 (IMG). Type D. REPORT 5.3, section 9 and section 5.4. No ledger row.
+[^171-36]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/171), p. 171, p. 166 and p. 169 (IMG). Type D. REPORT 5.3, section 9 and section 5.4. No ledger row.
 
 [^171-37]: REPORT 5.3, section 2, paper 1: "The month of issue of Part I is not printed on the pages read: not found." CH17-PLAN.md section 7. Ledger L-R3 (an upper limit from a document of September 1850, §17.5). Type D (content of the printed pages, page map).
 
-[^171-38]: *Monatsberichte der Königl. Preuß. Akademie der Wissenschaften zu Berlin*, Februar 1850, p. 36 (heading "18. Febr. Sitzung der physikalisch-mathematischen Klasse.") and p. 42 (IMG; first printing). Type D. Ledger L-C1. The link of the heading on p. 36 to the entry on p. 42 is an inference from the OCR (ledger L-C1, note).
+[^171-38]: [*Monatsberichte der Königl. Preuß. Akademie der Wissenschaften zu Berlin*](https://archive.org/details/berichtberdiez50berl), Februar 1850, p. 36 (heading "18. Febr. Sitzung der physikalisch-mathematischen Klasse.") and p. 42 (IMG; first printing). Type D. Ledger L-C1. The link of the heading on p. 36 to the entry on p. 42 is an inference from the OCR (ledger L-C1, note).
 
 [^171-39]: LEDGER.md, list of classes: "Clausius and Rankine, 1850 to 1851: **not a tie**", "no letter or meeting was found". CH17-FRAME.md Part 5, join 17.1→17.2. Type H (the record of this book's search).
 
-[^172-1]: W. J. M. Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Transactions of the Royal Society of Edinburgh* XX, Part I, art. VII, p. 147, "(Read 4th February 1850.)"; *Proceedings of the Royal Society of Edinburgh* 2, no. 37, p. 275–276. Type D. Ledger L-R1.
+[^172-1]: W. J. M. Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Transactions of the Royal Society of Edinburgh* XX](https://archive.org/details/transactionsofro20royal/page/147), Part I, art. VII, p. 147, "(Read 4th February 1850.)"; [*Proceedings of the Royal Society of Edinburgh* 2, no. 37](https://archive.org/details/per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-society-of_1850_2_37), p. 275–276. Type D. Ledger L-R1.
 
-[^172-2]: *Bericht über die zur Bekanntmachung geeigneten Verhandlungen der Königl. Preuss. Akademie der Wissenschaften zu Berlin, aus dem Jahre 1850* (Monatsberichte), Februar 1850, p. 36 (heading "18. Febr. Sitzung der physikalisch-mathematischen Klasse.") and p. 42 (the quote); abstract p. 42 to about p. 54 (machine-read text only). Type D. Ledger L-C1; tie event E8. The link of the heading of p. 36 to the entry of p. 42 is an inference of the step 6 agent from the machine-read text (no other date heading between the two pages).
+[^172-2]: [*Bericht über die zur Bekanntmachung geeigneten Verhandlungen der Königl. Preuss. Akademie der Wissenschaften zu Berlin, aus dem Jahre 1850*](https://archive.org/details/berichtberdiez50berl) (Monatsberichte), Februar 1850, p. 36 (heading "18. Febr. Sitzung der physikalisch-mathematischen Klasse.") and p. 42 (the quote); abstract p. 42 to about p. 54 (machine-read text only). Type D. Ledger L-C1; tie event E8. The link of the heading of p. 36 to the entry of p. 42 is an inference of the step 6 agent from the machine-read text (no other date heading between the two pages).
 
-[^172-4]: R. Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 368, footnote 1 (first printing, page image). Type D. Ledger L-C3; REPORT 5.1, quote [Q368-b].
+[^172-4]: R. Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/368), No. 3, p. 368, footnote 1 (first printing, page image). Type D. Ledger L-C3; REPORT 5.1, quote [Q368-b].
 
-[^172-5]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 371, and footnote 1 there: "*Transact. of the Royal Soc. of Edinb. V. XVI.*" (no page, no year). Type D. Ledger L-C5; REPORT 5.1, quote [Q371-a]. Chapter 16 is not written yet.
+[^172-5]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/371), No. 3, p. 371, and footnote 1 there: "*Transact. of the Royal Soc. of Edinb. V. XVI.*" (no page, no year). Type D. Ledger L-C5; REPORT 5.1, quote [Q371-a]. Chapter 16 is not written yet.
 
 [^172-6]: CH17-FRAME.md, note [^170-6]; LEDGER.md: the tie of Clausius and Thomson is the dispute of 1851 (event E11). No letter of the two before 1851 was found. Type H (the record of this book's search).
 
-[^172-7]: E. Riecke, "Rudolf Clausius. Rede gehalten am 1. December 1888", *Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35 (1889), p. 3; F. Folie, "R. Clausius. Sa vie, ses travaux et leur portée métaphysique", *Revue des questions scientifiques* 27 (1890), p. 421; [G. F. FitzGerald], "Obituary Notices of Fellows Deceased: Rudolf Julius Emmanuel Clausius", *Proceedings of the Royal Society of London* 48 (1890), p. i. All type R. LIVES.md, Clausius, row 2 Jan 1822; REPORT 5.4, Batches 2, 4 and 15.
+[^172-7]: E. Riecke, "Rudolf Clausius. Rede gehalten am 1. December 1888", [*Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35](https://archive.org/details/per_abhandlungen-der-koniglichen-gesellschaft-der_1889_35) (1889), p. 3; F. Folie, "R. Clausius. Sa vie, ses travaux et leur portée métaphysique", [*Revue des questions scientifiques* 27](https://archive.org/details/revuedesquestion00soci_25) (1890), p. 421; [G. F. FitzGerald], "Obituary Notices of Fellows Deceased: Rudolf Julius Emmanuel Clausius", [*Proceedings of the Royal Society of London* 48 (1890)](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-of-the-roy_may-1-december-1-1890_48), p. i. All type R. LIVES.md, Clausius, row 2 Jan 1822; REPORT 5.4, Batches 2, 4 and 15.
 
-[^172-8]: Riecke, "Rudolf Clausius. Rede gehalten am 1. December 1888", *Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35 (1889), p. 3–4: "besuchte er die Privatschule desselben, darauf die beiden obersten Classen des Gymnasiums zu Stettin". Type R. LIVES.md, row 1833.
+[^172-8]: Riecke, "Rudolf Clausius. Rede gehalten am 1. December 1888", [*Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35](https://archive.org/details/per_abhandlungen-der-koniglichen-gesellschaft-der_1889_35) (1889), p. 3–4: "besuchte er die Privatschule desselben, darauf die beiden obersten Classen des Gymnasiums zu Stettin". Type R. LIVES.md, row 1833.
 
-[^172-9]: Riecke, "Rudolf Clausius. Rede gehalten am 1. December 1888", *Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35 (1889), p. 4. Type R. LIVES.md, row 1840; tie event E13. Magnus as a patron of Clausius in 1850: not found.
+[^172-9]: Riecke, "Rudolf Clausius. Rede gehalten am 1. December 1888", [*Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35](https://archive.org/details/per_abhandlungen-der-koniglichen-gesellschaft-der_1889_35) (1889), p. 4. Type R. LIVES.md, row 1840; tie event E13. Magnus as a patron of Clausius in 1850: not found.
 
-[^172-10]: Riecke, "Rudolf Clausius. Rede gehalten am 1. December 1888", *Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35 (1889), p. 4. Type R. Folie, *Revue des questions scientifiques* 27 (1890), p. 421, gives the same act: "afin de n'être pas plus longtemps à charge à sa famille". Type R. LIVES.md, row 1843.
+[^172-10]: Riecke, "Rudolf Clausius. Rede gehalten am 1. December 1888", [*Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35](https://archive.org/details/per_abhandlungen-der-koniglichen-gesellschaft-der_1889_35) (1889), p. 4. Type R. Folie, [*Revue des questions scientifiques* 27](https://archive.org/details/revuedesquestion00soci_25) (1890), p. 421, gives the same act: "afin de n'être pas plus longtemps à charge à sa famille". Type R. LIVES.md, row 1843.
 
-[^172-11]: *Chronik der Rheinischen Friedrich-Wilhelms-Universität zu Bonn für das Rechnungsjahr 1888/89*, Jg. 14 (1889), p. 6: "machte er im Sommer 1844 das wissenschaftliche Staatsexamen"; [FitzGerald], *Proceedings of the Royal Society of London* 48 (1890), p. i: "In the Easter of 1844 he passed his examination 'pro facultate docendi'". Both type R. LIVES.md, row 1844.
+[^172-11]: *Chronik der Rheinischen Friedrich-Wilhelms-Universität zu Bonn für das Rechnungsjahr 1888/89*, Jg. 14 (1889), p. 6: "machte er im Sommer 1844 das wissenschaftliche Staatsexamen"; [FitzGerald], [*Proceedings of the Royal Society of London* 48 (1890)](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-of-the-roy_may-1-december-1-1890_48), p. i: "In the Easter of 1844 he passed his examination 'pro facultate docendi'". Both type R. LIVES.md, row 1844.
 
-[^172-12]: Riecke, "Rudolf Clausius. Rede gehalten am 1. December 1888", *Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35 (1889), p. 4: "von 1844—50 wirkte er als Lehrer an dem Friedrich-Werderschen Gymnasium in Berlin"; *Chronik … Bonn* 1888/89, p. 6: "bis 1850". Type R. LIVES.md, row 1844–1850.
+[^172-12]: Riecke, "Rudolf Clausius. Rede gehalten am 1. December 1888", [*Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35](https://archive.org/details/per_abhandlungen-der-koniglichen-gesellschaft-der_1889_35) (1889), p. 4: "von 1844—50 wirkte er als Lehrer an dem Friedrich-Werderschen Gymnasium in Berlin"; *Chronik … Bonn* 1888/89, p. 6: "bis 1850". Type R. LIVES.md, row 1844–1850.
 
-[^172-13]: *Chronik der Rheinischen Friedrich-Wilhelms-Universität zu Bonn für das Rechnungsjahr 1888/89*, Jg. 14 (1889), p. 6 (15 July 1847); [FitzGerald], *Proceedings of the Royal Society of London* 48 (1890), p. i (15 July 1848); Riecke, *Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35 (1889), p. 4 ("1848 promovirte er in Halle"); Folie, *Revue des questions scientifiques* 27 (1890), p. 421 ("en 1848"). All type R. LIVES.md, row "15 Jul 1847 or 15 Jul 1848": NOT DECIDED. The title page of the dissertation was not found.
+[^172-13]: *Chronik der Rheinischen Friedrich-Wilhelms-Universität zu Bonn für das Rechnungsjahr 1888/89*, Jg. 14 (1889), p. 6 (15 July 1847); [FitzGerald], [*Proceedings of the Royal Society of London* 48 (1890)](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-of-the-roy_may-1-december-1-1890_48), p. i (15 July 1848); Riecke, [*Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35](https://archive.org/details/per_abhandlungen-der-koniglichen-gesellschaft-der_1889_35) (1889), p. 4 ("1848 promovirte er in Halle"); Folie, [*Revue des questions scientifiques* 27](https://archive.org/details/revuedesquestion00soci_25) (1890), p. 421 ("en 1848"). All type R. LIVES.md, row "15 Jul 1847 or 15 Jul 1848": NOT DECIDED. The title page of the dissertation was not found.
 
-[^172-14]: Riecke, *Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35 (1889), about p. 9; [FitzGerald], *Proceedings of the Royal Society of London* 48 (1890), p. iv. Type R; machine-read text only (REPORT 5.4, event E8, "Competing"). Not compared with the page image, so not quoted.
+[^172-14]: Riecke, [*Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35](https://archive.org/details/per_abhandlungen-der-koniglichen-gesellschaft-der_1889_35) (1889), about p. 9; [FitzGerald], [*Proceedings of the Royal Society of London* 48 (1890)](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-of-the-roy_may-1-december-1-1890_48), p. iv. Type R; machine-read text only (REPORT 5.4, event E8, "Competing"). Not compared with the page image, so not quoted.
 
-[^172-15]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 368, and No. 4, p. 500 and p. 524 (page images). Type D. REPORT 5.1, section 2.1.
+[^172-15]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/368), No. 3, p. 368, and No. 4, p. 500 and p. 524 (page images). Type D. REPORT 5.1, section 2.1.
 
-[^172-16]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 372. Type D. REPORT 5.1, quote [Q372-a]; CH17-FRAME.md, note [^170-4].
+[^172-16]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/372), No. 3, p. 372. Type D. REPORT 5.1, quote [Q372-a]; CH17-FRAME.md, note [^170-4].
 
-[^172-17]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 372–373 (italics of the print). Type D. REPORT 5.1, quote [Q372/373-a]. No ledger row.
+[^172-17]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/372), No. 3, p. 372–373 (italics of the print). Type D. REPORT 5.1, quote [Q372/373-a]. No ledger row.
 
-[^172-18]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 379. Type D. REPORT 5.1, quote [Q379-a].
+[^172-18]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/379), No. 3, p. 379. Type D. REPORT 5.1, quote [Q379-a].
 
-[^172-19]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 383–384, eq. (4.): "worin *$A$ eine Constante ist, welche das Wärmeaequivalent für die Einheit der Arbeit bedeutet*". Type D. REPORT 5.1, page map p. 383.
+[^172-19]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/383), No. 3, p. 383–384, eq. (4.): "worin *$A$ eine Constante ist, welche das Wärmeaequivalent für die Einheit der Arbeit bedeutet*". Type D. REPORT 5.1, page map p. 383.
 
-[^172-20]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 373–376. Type D. REPORT 5.1, quotes [Q373-a], [Q375-a], [Q375-b], [Q376-a], [Q376-c]. The print of p. 374, line 6, lacks the word "nicht"; the errata note on p. 500 corrects it (printed there as "S. 274").
+[^172-20]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/373), No. 3, p. 373–376. Type D. REPORT 5.1, quotes [Q373-a], [Q375-a], [Q375-b], [Q376-a], [Q376-c]. The print of p. 374, line 6, lacks the word "nicht"; the errata note on p. 500 corrects it (printed there as "S. 274").
 
-[^172-21]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 377 (eq. (I.) and the ideal limit state) and p. 378 (0,003665; $a = 273$). Type D. REPORT 5.1, page map p. 377–378; CH17-FRAME.md, D9.2, D14.1.
+[^172-21]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/377), No. 3, p. 377 (eq. (I.) and the ideal limit state) and p. 378 (0,003665; $a = 273$). Type D. REPORT 5.1, page map p. 377–378; CH17-FRAME.md, D9.2, D14.1.
 
-[^172-22]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 379–381, Fig. 1 and 2. Type D. REPORT 5.1, page map p. 379–381.
+[^172-22]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/379), No. 3, p. 379–381, Fig. 1 and 2. Type D. REPORT 5.1, page map p. 379–381.
 
-[^172-23]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 382, definition of $Q$, eq. (1.), [p382-a] to [p382-c]. Type D. REPORT 5.1, page map p. 382.
+[^172-23]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/382), No. 3, p. 382, definition of $Q$, eq. (1.), [p382-a] to [p382-c]. Type D. REPORT 5.1, page map p. 382.
 
-[^172-24]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 383, eq. (2.), [p383-a] to [p383-c], (3.). Type D. REPORT 5.1, page map p. 383 (the words on the dropped terms are quoted there).
+[^172-24]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/383), No. 3, p. 383, eq. (2.), [p383-a] to [p383-c], (3.). Type D. REPORT 5.1, page map p. 383 (the words on the dropped terms are quoted there).
 
-[^172-25]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 383. Type D. REPORT 5.1, quote [Q383-a].
+[^172-25]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/383), No. 3, p. 383. Type D. REPORT 5.1, quote [Q383-a].
 
-[^172-26]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 384, eq. (II.). Type D. REPORT 5.1, quote [Q384-a].
+[^172-26]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/384), No. 3, p. 384, eq. (II.). Type D. REPORT 5.1, quote [Q384-a].
 
-[^172-27]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 384, eq. (IIa.). Type D. REPORT 5.1, quote [Q384-b].
+[^172-27]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/384), No. 3, p. 384, eq. (IIa.). Type D. REPORT 5.1, quote [Q384-b].
 
-[^172-28]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 384–385. Type D. REPORT 5.1, quote [Q384/385-a] and its flag (no name for $U$; "Energie" 0 times on the 55 page images, and 0 hits in the machine-read text).
+[^172-28]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/384), No. 3, p. 384–385. Type D. REPORT 5.1, quote [Q384/385-a] and its flag (no name for $U$; "Energie" 0 times on the 55 page images, and 0 hits in the machine-read text).
 
-[^172-29]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 385. Type D. REPORT 5.1, quote [Q385-a].
+[^172-29]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/385), No. 3, p. 385. Type D. REPORT 5.1, quote [Q385-a].
 
-[^172-30]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 388. Type D. REPORT 5.1, quote [Q388-a].
+[^172-30]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/388), No. 3, p. 388. Type D. REPORT 5.1, quote [Q388-a].
 
-[^172-31]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 386–389, eq. (5.), (6.), [p389-a] to [p389-c], (7.). Type D. REPORT 5.1, page map p. 386–389.
+[^172-31]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/386), No. 3, p. 386–389, eq. (5.), (6.), [p389-a] to [p389-c], (7.). Type D. REPORT 5.1, page map p. 386–389.
 
-[^172-32]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 389, eq. (III.). Type D. REPORT 5.1, page map p. 389.
+[^172-32]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/389), No. 3, p. 389, eq. (III.). Type D. REPORT 5.1, page map p. 389.
 
-[^172-33]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 390, eq. (8.), [p390-a], [p390-b], and footnote 1: "*Mém. de l'Acad. T. XXI,* das 9te und 10te Mémoire." Type D. REPORT 5.1, page map p. 390; CH17-FRAME.md, D14.2.
+[^172-33]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/390), No. 3, p. 390, eq. (8.), [p390-a], [p390-b], and footnote 1: "*Mém. de l'Acad. T. XXI,* das 9te und 10te Mémoire." Type D. REPORT 5.1, page map p. 390; CH17-FRAME.md, D14.2.
 
-[^172-34]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 390–391. Type D. REPORT 5.1, quote [Q390/391-a]; the "schon oben" of p. 521 refers to this page (REPORT 5.1, flag R5).
+[^172-34]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/390), No. 3, p. 390–391. Type D. REPORT 5.1, quote [Q390/391-a]; the "schon oben" of p. 521 refers to this page (REPORT 5.1, flag R5).
 
-[^172-35]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 391–392, and footnote 1 of p. 391: "*Traité des locomotives IIe édition* und *Théorie des machines à vapeur IIe éd.*" (no page). Type D. REPORT 5.1, quote [Q391-a]. Pambour's own books were not opened (CH17-FRAME.md, D4/13.1).
+[^172-35]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/391), No. 3, p. 391–392, and footnote 1 of p. 391: "*Traité des locomotives IIe édition* und *Théorie des machines à vapeur IIe éd.*" (no page). Type D. REPORT 5.1, quote [Q391-a]. Pambour's own books were not opened (CH17-FRAME.md, D4/13.1).
 
-[^172-36]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 392, eq. (9.). Type D. REPORT 5.1, quote [Q392-a] and assumption A5 (stated by Clausius as a "Nebenannahme"; no experiment cited on the page).
+[^172-36]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/392), No. 3, p. 392, eq. (9.). Type D. REPORT 5.1, quote [Q392-a] and assumption A5 (stated by Clausius as a "Nebenannahme"; no experiment cited on the page).
 
-[^172-37]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 393, eq. (IIb.), (10.), (10a.). Type D. REPORT 5.1, quotes [Q392/393-a], [Q393-a].
+[^172-37]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/393), No. 3, p. 393, eq. (IIb.), (10.), (10a.). Type D. REPORT 5.1, quotes [Q392/393-a], [Q393-a].
 
-[^172-38]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 394. Type D. REPORT 5.1, quote [Q394-a].
+[^172-38]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/394), No. 3, p. 394. Type D. REPORT 5.1, quote [Q394-a].
 
-[^172-39]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 395–396, eq. (13), (14.) to (16.), and footnote 1 of p. 396: "*Traité de méc. II, p.* 647." Type D. REPORT 5.1, quote [Q396-a].
+[^172-39]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/395), No. 3, p. 395–396, eq. (13), (14.) to (16.), and footnote 1 of p. 396: "*Traité de méc. II, p.* 647." Type D. REPORT 5.1, quote [Q396-a].
 
-[^172-40]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 396–397, eq. (17.) to (19.), and the last line of p. 397. Type D. REPORT 5.1, quotes [Q396/397-a], [Q397-a].
+[^172-40]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/396), No. 3, p. 396–397, eq. (17.) to (19.), and the last line of p. 397. Type D. REPORT 5.1, quotes [Q396/397-a], [Q397-a].
 
-[^172-41]: *Annalen der Physik und Chemie* 79 (1850), Inhalt, p. VIII: "(Geschlossen am 12. April 1850.)"; p. IX: "(Geschlossen am 3. Mai 1850.)"; head of p. 500: "(Schluß von S. 397.)". Type D. Ledger L-C2; REPORT 5.1, section 2.1 (day of issue not printed in what was opened; the reprint of 1864 not opened).
+[^172-41]: [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_index), Inhalt, p. VIII: "(Geschlossen am 12. April 1850.)"; p. IX: "(Geschlossen am 3. Mai 1850.)"; head of p. 500: "(Schluß von S. 397.)". Type D. Ledger L-C2; REPORT 5.1, section 2.1 (day of issue not printed in what was opened; the reprint of 1864 not opened).
 
-[^173-1]: *Annalen der Physik und Chemie* 79 (1850), Inhalt, p. IX: "(Geschlossen am 3. Mai 1850.)"; p. VIII for No. 3 (12 April 1850). Type D. Ledger L-C2. Closing dates, not days of issue; the day of issue was not found.
+[^173-1]: [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_index), Inhalt, p. IX: "(Geschlossen am 3. Mai 1850.)"; p. VIII for No. 3 (12 April 1850). Type D. Ledger L-C2. Closing dates, not days of issue; the day of issue was not found.
 
-[^173-2]: R. Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 500 (head with "(Schluß von S. 397.)", errata footnote, heading of part II; first printing, page image). Type D. REPORT 5.1, page map p. 500.
+[^173-2]: R. Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/500), No. 4, p. 500 (head with "(Schluß von S. 397.)", errata footnote, heading of part II; first printing, page image). Type D. REPORT 5.1, page map p. 500.
 
-[^173-3]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 500–501 (italics of the print). Type D. REPORT 5.1, quote [Q500-a]. No ledger row.
+[^173-3]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/500), No. 4, p. 500–501 (italics of the print). Type D. REPORT 5.1, quote [Q500-a]. No ledger row.
 
-[^173-4]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 501–502. Type D. REPORT 5.1, quote [Q501-a] and assumption A7; "von Menge" as printed (p. 502, line 3).
+[^173-4]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/501), No. 4, p. 501–502. Type D. REPORT 5.1, quote [Q501-a] and assumption A7; "von Menge" as printed (p. 502, line 3).
 
-[^173-5]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 502. Type D. REPORT 5.1, quote [Q502-a] (the print has "stattfidet" [sic] in the same passage).
+[^173-5]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/502), No. 4, p. 502. Type D. REPORT 5.1, quote [Q502-a] (the print has "stattfidet" [sic] in the same passage).
 
-[^173-6]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 502–503 (italics of the print). Type D. REPORT 5.1, quote [Q502-b] and the test of inventory row R2 on p. 503 (compared with the image twice: REPORT 5.1, check item 4).
+[^173-6]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/502), No. 4, p. 502–503 (italics of the print). Type D. REPORT 5.1, quote [Q502-b] and the test of inventory row R2 on p. 503 (compared with the image twice: REPORT 5.1, check item 4).
 
 [^173-7]: REPORT 5.1, page map p. 503 ("test of inventory row R2"; "gap (for a modern proof)", items (i) to (v)) and section 5.2. Gap (vi) is this book's. Type D for the pages; the gaps are the analysis of the step 6 agent and of this book.
 
-[^173-8]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 503. Type D. REPORT 5.1, quote [Q503-a]. The words "zweiten Grundsatz" occur once in the paper (REPORT 5.1, flags).
+[^173-8]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/503), No. 4, p. 503. Type D. REPORT 5.1, quote [Q503-a]. The words "zweiten Grundsatz" occur once in the paper (REPORT 5.1, flags).
 
-[^173-9]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 503, [p503-a]. Type D. REPORT 5.1, quote [Q503-b].
+[^173-9]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/503), No. 4, p. 503, [p503-a]. Type D. REPORT 5.1, quote [Q503-b].
 
-[^173-10]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 372–373. Type D. REPORT 5.1, quote [Q372/373-a].
+[^173-10]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/372), No. 3, p. 372–373. Type D. REPORT 5.1, quote [Q372/373-a].
 
-[^173-11]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 504–524. Type D. REPORT 5.1, page map 4.2.
+[^173-11]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/504), No. 4, p. 504–524. Type D. REPORT 5.1, page map 4.2.
 
-[^173-12]: [G. F. FitzGerald], "Obituary Notices of Fellows Deceased: Rudolf Julius Emmanuel Clausius", *Proceedings of the Royal Society of London* 48 (1890), p. i; E. Riecke, "Rudolf Clausius. Rede gehalten am 1. December 1888", *Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35 (1889), p. 4. Both type R. LIVES.md, Clausius, row 25 Sep 1850. Poggendorff's *Biographisch-literarisches Handwörterbuch* (1863), col. 454, names the post (type D, machine-read text only).
+[^173-12]: [G. F. FitzGerald], "Obituary Notices of Fellows Deceased: Rudolf Julius Emmanuel Clausius", [*Proceedings of the Royal Society of London* 48 (1890)](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-of-the-roy_may-1-december-1-1890_48), p. i; E. Riecke, "Rudolf Clausius. Rede gehalten am 1. December 1888", [*Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 35](https://archive.org/details/per_abhandlungen-der-koniglichen-gesellschaft-der_1889_35) (1889), p. 4. Both type R. LIVES.md, Clausius, row 25 Sep 1850. Poggendorff's *Biographisch-literarisches Handwörterbuch* (1863), col. 454, names the post (type D, machine-read text only).
 
-[^173-13]: *Chronik der Rheinischen Friedrich-Wilhelms-Universität zu Bonn für das Rechnungsjahr 1888/89*, Jg. 14 (1889), p. 6; [FitzGerald], *Proceedings of the Royal Society of London* 48 (1890), p. i; obituary in *Minutes of Proceedings of the Institution of Civil Engineers* 96 (1889), p. 308 (machine-read text only). All type R. LIVES.md, row Dec 1850 (flag 18 / 27 / 28 Dec.).
+[^173-13]: *Chronik der Rheinischen Friedrich-Wilhelms-Universität zu Bonn für das Rechnungsjahr 1888/89*, Jg. 14 (1889), p. 6; [FitzGerald], [*Proceedings of the Royal Society of London* 48 (1890)](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-of-the-roy_may-1-december-1-1890_48), p. i; obituary in *Minutes of Proceedings of the Institution of Civil Engineers* 96 (1889), p. 308 (machine-read text only). All type R. LIVES.md, row Dec 1850 (flag 18 / 27 / 28 Dec.).
 
-[^173-14]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* 79 (1850), No. 3, p. 370–371; C. Holtzmann, *Ueber die Wärme und Elasticität der Gase und Dämpfe* (Mannheim: Loeffler, 1845). Type D. Ledger L-C6; REPORT 5.1, quote [Q370-b].
+[^173-14]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/370), No. 3, p. 370–371; C. Holtzmann, *Ueber die Wärme und Elasticität der Gase und Dämpfe* (Mannheim: Loeffler, 1845). Type D. Ledger L-C6; REPORT 5.1, quote [Q370-b].
 
-[^173-15]: C. Holtzmann, "Ueber die bewegende Kraft der Wärme", *Annalen der Physik und Chemie* 82 (1851), No. 3, p. 445 (first quote) and p. 452 (second quote and the date; page images; p. 446–451 machine-read only). No. 3 closed 18 March 1851 (machine-read text of the index). Type D. Ledger L-C11; tie event E12. The first quote is cut at "…" where the sentence goes on.
+[^173-15]: C. Holtzmann, "Ueber die bewegende Kraft der Wärme", [*Annalen der Physik und Chemie* 82 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_82_3/page/445), No. 3, p. 445 (first quote) and p. 452 (second quote and the date; page images; p. 446–451 machine-read only). No. 3 closed 18 March 1851 (machine-read text of the index). Type D. Ledger L-C11; tie event E12. The first quote is cut at "…" where the sentence goes on.
 
-[^173-16]: W. Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", *Transactions of the Royal Society of Edinburgh* XX, Part II, art. XV, §14, p. 266–267; read 17 March 1851. Type D. Ledger L-T1, L-T11; CH17-FRAME.md, note [^170-6].
+[^173-16]: W. Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", [*Transactions of the Royal Society of Edinburgh* XX](https://archive.org/details/transactionsofro20royal/page/266), Part II, art. XV, §14, p. 266–267; read 17 March 1851. Type D. Ledger L-T1, L-T11; CH17-FRAME.md, note [^170-6].
 
-[^173-17]: R. Clausius, "Erwiederung auf die im März-Hefte d. Ann. enthaltenen Bemerkungen des Hrn. C. Holtzmann", *Annalen der Physik und Chemie* 83 (1851), No. 5, p. 118 (page image); footnote there: "Diese Ann. Bd. 79, S. 368 und 500." No. 5 closed 6 June 1851 (machine-read text of the index). Type D. Ledger L-C12; tie event E12.
+[^173-17]: R. Clausius, "Erwiederung auf die im März-Hefte d. Ann. enthaltenen Bemerkungen des Hrn. C. Holtzmann", [*Annalen der Physik und Chemie* 83 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_83_5/page/118), No. 5, p. 118 (page image); footnote there: "Diese Ann. Bd. 79, S. 368 und 500." No. 5 closed 6 June 1851 (machine-read text of the index). Type D. Ledger L-C12; tie event E12.
 
-[^173-18]: Clausius, "Erwiederung auf die im März-Hefte d. Ann. enthaltenen Bemerkungen des Hrn. C. Holtzmann", *Annalen der Physik und Chemie* 83 (1851), No. 5, p. 125 (page image). Type D. Ledger L-C13. The quote is part of a longer sentence.
+[^173-18]: Clausius, "Erwiederung auf die im März-Hefte d. Ann. enthaltenen Bemerkungen des Hrn. C. Holtzmann", [*Annalen der Physik und Chemie* 83 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_83_5/page/125), No. 5, p. 125 (page image). Type D. Ledger L-C13. The quote is part of a longer sentence.
 
-[^173-19]: Clausius, "Erwiederung auf die im März-Hefte d. Ann. enthaltenen Bemerkungen des Hrn. C. Holtzmann", *Annalen der Physik und Chemie* 83 (1851), No. 5, p. 119–120 and p. 124: machine-read text only (REPORT 5.1, section 4.4; LIVES.md, Clausius, row 1851). Type D. Not compared with the page images, so not quoted.
+[^173-19]: Clausius, "Erwiederung auf die im März-Hefte d. Ann. enthaltenen Bemerkungen des Hrn. C. Holtzmann", [*Annalen der Physik und Chemie* 83 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_83_5/page/119), No. 5, p. 119–120 and p. 124: machine-read text only (REPORT 5.1, section 4.4; LIVES.md, Clausius, row 1851). Type D. Not compared with the page images, so not quoted.
 
 [^173-20]: LEDGER.md, event E12 ("A second answer of Holtzmann: NOT FOUND (searched to Bd. 83 Heft 5)"); CH17-FRAME.md, Part 7, item 8 (March, May and June in the files; the closing dates). Type H (the record of this book's search).
 
-[^174-1]: R. Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen" (Schluß von S. 397), *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 503, quote [Q503-b] and eq. [p503-a]; p. 504 (IMG). Type D. REPORT 5.1, page map p. 503 to 504. Closing date of No. 4, "(Geschlossen am 3. Mai 1850.)": index of Bd. 79, p. IX (IMG); ledger L-C2. The fixed numbers (17.21), (17.22), (17.27), (17.42), (17.43) are those of the frame, proved in 17.2 and 17.3.
+[^174-1]: R. Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen" (Schluß von S. 397), [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/503), No. 4, p. 503, quote [Q503-b] and eq. [p503-a]; p. 504 (IMG). Type D. REPORT 5.1, page map p. 503 to 504. Closing date of No. 4, "(Geschlossen am 3. Mai 1850.)": index of Bd. 79, p. IX (IMG); ledger L-C2. The fixed numbers (17.21), (17.22), (17.27), (17.42), (17.43) are those of the frame, proved in 17.2 and 17.3.
 
-[^174-2]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 505, quote [Q505-a] (IMG). Type D. Ledger L-C4 (use of work and judgement in print; not a tie). É. Clapeyron, "Mémoire sur la puissance motrice de la chaleur", *Journal de l'École Royale Polytechnique*, XXIIIe cahier, t. XIV (1834), p. 167, 173. Type D. Inventory C:Clapeyron:R3, R4.
+[^174-2]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/505), No. 4, p. 505, quote [Q505-a] (IMG). Type D. Ledger L-C4 (use of work and judgement in print; not a tie). É. Clapeyron, "Mémoire sur la puissance motrice de la chaleur", [*Journal de l'École Royale Polytechnique*](https://academicweb.nd.edu/~powers/ame.20231/clapeyron1834.pdf), XXIIIe cahier, t. XIV (1834), p. 167, 173. Type D. Inventory C:Clapeyron:R3, R4.
 
-[^174-3]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 510, footnotes 1 to 3, and p. 511, footnote 1 (IMG): "*Mém. de l'Acad. de l'Inst. de France T. XXI.* (1847)"; "*Mém. IX* auch Pogg. Ann. Bd. 78"; "*Mém. X.*"; "*Mém. VIII.*" Type D. H. V. Regnault, "Relation des expériences … pour déterminer les principales lois et les données numériques qui entrent dans le calcul des machines à vapeur", *Mémoires de l'Académie royale des sciences de l'Institut de France* XXI (1847). Type D. Inventory C:Regnault:R8, R9, R10. REPORT 5.1 compared the values of Clausius with Regnault's p. 603, 612, 726, 746 (IMG): all agree.
+[^174-3]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/510), No. 4, p. 510, footnotes 1 to 3, and p. 511, footnote 1 (IMG): "*Mém. de l'Acad. de l'Inst. de France T. XXI.* (1847)"; "*Mém. IX* auch Pogg. Ann. Bd. 78"; "*Mém. X.*"; "*Mém. VIII.*" Type D. H. V. Regnault, "Relation des expériences … pour déterminer les principales lois et les données numériques qui entrent dans le calcul des machines à vapeur", [*Mémoires de l'Académie royale des sciences de l'Institut de France* XXI](https://archive.org/details/mmoiresdelacad21memo) (1847). Type D. Inventory C:Regnault:R8, R9, R10. REPORT 5.1 compared the values of Clausius with Regnault's p. 603, 612, 726, 746 (IMG): all agree.
 
-[^174-4]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 506 to 507, quote [Q506-a] (IMG): Thomson's assumption for $s$ was one "die er selbst nur als annähernd richtig und als eine vorläufige Aushülfe bis zur Ermittelung genauerer Data betrachtete" (translation by this book: "that he himself regarded only as approximately correct and as a provisional aid until more exact data are found"). Type D. W. Thomson, "An Account of Carnot's Theory of the Motive Power of Heat; with Numerical Results deduced from Regnault's Experiments on Steam", *Trans. RSE* XVI (1849), p. 541–574. Type D. Ledger L-C5; inventory C:Thomson:R2.
+[^174-4]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/506), No. 4, p. 506 to 507, quote [Q506-a] (IMG): Thomson's assumption for $s$ was one "die er selbst nur als annähernd richtig und als eine vorläufige Aushülfe bis zur Ermittelung genauerer Data betrachtete" (translation by this book: "that he himself regarded only as approximately correct and as a provisional aid until more exact data are found"). Type D. W. Thomson, "An Account of Carnot's Theory of the Motive Power of Heat; with Numerical Results deduced from Regnault's Experiments on Steam", [*Trans. RSE* XVI](https://archive.org/details/transactionsofro16roy/page/541) (1849), p. 541–574. Type D. Ledger L-C5; inventory C:Thomson:R2.
 
 [^174-5]: CH17-PLAN.md §4, "No tie found: Clausius and Rankine; Clausius and Joule; Clausius and Regnault"; LEDGER.md, decisions of the main agent. For Clausius and Thomson: CH17-FRAME.md, note [^170-6] ("no letter of Clausius and Thomson before 1851 was found"). Type H (the record of this book's search; no document states the absence).
 
-[^174-6]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 504 (IMG): eq. [p504-a], [p504-b], the sentence on the term of the second order, [p504-c], (IV.), [p504-d]. Type D. REPORT 5.1, page map p. 504; the second-order steps were checked there and in step 6 script `code/ch17/step6-checks/clausius/check5.py`. No ledger row.
+[^174-6]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/504), No. 4, p. 504 (IMG): eq. [p504-a], [p504-b], the sentence on the term of the second order, [p504-c], (IV.), [p504-d]. Type D. REPORT 5.1, page map p. 504; the second-order steps were checked there and in step 6 script `code/ch17/step6-checks/clausius/check5.py`. No ledger row.
 
-[^174-7]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 505 (IMG): [p505-a], (V.), quote [Q505-b], (IIc.). Type D. Ledger L-C4; inventory C:Clausius:R3.
+[^174-7]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/505), No. 4, p. 505 (IMG): [p505-a], (V.), quote [Q505-b], (IIc.). Type D. Ledger L-C4; inventory C:Clausius:R3.
 
-[^174-8]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 505 to 506, quote [Q505/506-a] (IMG); the Nebenannahme: No. 3, p. 392, quote [Q392-a], eq. (9.). Type D. Line 8 of p. 506 prints $\frac{dQ}{dv}$ with no brackets; the errata note on p. 500 corrects it to $\left(\frac{dQ}{dv}\right)$ (REPORT 5.1). Inventory C:Clausius:R3.
+[^174-8]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/505), No. 4, p. 505 to 506, quote [Q505/506-a] (IMG); the Nebenannahme: No. 3, p. 392, quote [Q392-a], eq. (9.). Type D. Line 8 of p. 506 prints $\frac{dQ}{dv}$ with no brackets; the errata note on p. 500 corrects it to $\left(\frac{dQ}{dv}\right)$ (REPORT 5.1). Inventory C:Clausius:R3.
 
-[^174-9]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 508, quote [Q508-a] and eq. (Va.) (IMG; the body of (Va.) is not legible in the OCR and was read on the image). Type D. Inventory C:Clausius:R3.
+[^174-9]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/508), No. 4, p. 508, quote [Q508-a] and eq. (Va.) (IMG; the body of (Va.) is not legible in the OCR and was read on the image). Type D. Inventory C:Clausius:R3.
 
-[^174-10]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 506–507, quote [Q506-a] (the inputs of Clapeyron and of Thomson; EVIDENCE.md, REPORT 5.1, p. 506–507), and p. 507, Table I and the ratios, quote [Q507-a]; p. 523, quote [Q523-a] (IMG). Type D. Clapeyron 1834, p. 185 (inventory C:Clapeyron:R5, with the flag on the fourth value: 1,106 on the image of Clapeyron against the 1,115 that Clausius's ratios fit; frame Part 7, item 13). Thomson 1849, Table I (D16.1). The paper gives no page for either source.
+[^174-10]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/506), No. 4, p. 506–507, quote [Q506-a] (the inputs of Clapeyron and of Thomson; EVIDENCE.md, REPORT 5.1, p. 506–507), and p. 507, Table I and the ratios, quote [Q507-a]; p. 523, quote [Q523-a] (IMG). Type D. Clapeyron 1834, p. 185 (inventory C:Clapeyron:R5, with the flag on the fourth value: 1,106 on the image of Clapeyron against the 1,115 that Clausius's ratios fit; frame Part 7, item 13). Thomson 1849, Table I (D16.1). The paper gives no page for either source.
 
-[^174-11]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 508 to 509, eq. (20.), [p508-a], [p508-b], (21.), quote [Q508/509-a] (IMG). Type D. REPORT 5.1, p. 509: "no person is named for 'von einigen Seiten'. Rankine is not named on this page or on any page of the paper."
+[^174-11]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/508), No. 4, p. 508 to 509, eq. (20.), [p508-a], [p508-b], (21.), quote [Q508/509-a] (IMG). Type D. REPORT 5.1, p. 509: "no person is named for 'von einigen Seiten'. Rankine is not named on this page or on any page of the paper."
 
-[^174-12]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 509, quote [Q509-a], eq. (22.), [p509-a] (IMG). Type D.
+[^174-12]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/509), No. 4, p. 509, quote [Q509-a], eq. (22.), [p509-a] (IMG). Type D.
 
-[^174-13]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 510, eq. (23.), (23a.), (23b.), (24.), footnote 4, quote [Q510-a] (IMG). Type D. Regnault 1847, Mém. IX, p. 726 (606,5 and 0,305) and Mém. X, p. 746 (the formula for $c_{\rm liq}$) (REPORT 5.1, Regnault check, IMG). Inventory C:Regnault:R9, R10.
+[^174-13]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/510), No. 4, p. 510, eq. (23.), (23a.), (23b.), (24.), footnote 4, quote [Q510-a] (IMG). Type D. Regnault 1847, Mém. IX, p. 726 (606,5 and 0,305) and Mém. X, p. 746 (the formula for $c_{\rm liq}$) (REPORT 5.1, Regnault check, IMG). Inventory C:Regnault:R9, R10.
 
-[^174-14]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 511, quote [Q511-a] and Table II (IMG, enlarged crop). Type D. Regnault 1847, Mém. VIII, p. 603 ("17390,00" at 220° in the column "d'après la courbe graphique") and p. 612 (−10° in place of the printed "− 20") (REPORT 5.1, IMG). Inventory C:Regnault:R8.
+[^174-14]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/511), No. 4, p. 511, quote [Q511-a] and Table II (IMG, enlarged crop). Type D. Regnault 1847, Mém. VIII, p. 603 ("17390,00" at 220° in the column "d'après la courbe graphique") and p. 612 (−10° in place of the printed "− 20") (REPORT 5.1, IMG). Inventory C:Regnault:R8.
 
-[^174-15]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 512, eq. (25.); p. 513, Table III and quote [Q513-a] (IMG, enlarged crop). Type D. Step 6 check: `code/ch17/step6-checks/clausius/check1.py`.
+[^174-15]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/512), No. 4, p. 512, eq. (25.); p. 513, Table III and quote [Q513-a] (IMG, enlarged crop). Type D. Step 6 check: `code/ch17/step6-checks/clausius/check1.py`.
 
-[^174-16]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 514, eq. (26.), (26a.), (27.) (IMG). Type D. REPORT 5.1, p. 514: the three points 45°, 125°, 205° are read from a curve drawn through Table III ("wenn man eine graphische Darstellung ausführt").
+[^174-16]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/514), No. 4, p. 514, eq. (26.), (26a.), (27.) (IMG). Type D. REPORT 5.1, p. 514: the three points 45°, 125°, 205° are read from a curve drawn through Table III ("wenn man eine graphische Darstellung ausführt").
 
-[^174-17]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 515, eq. (28.), (29.), Table IV; p. 516 to 517, the comparison with carbonic acid, quote [Q517-a] (IMG). Type D. Regnault 1847, Mém. I and Mém. VI as Clausius cites them; Regnault's 0,003846 and 0,99146 compared on Regnault's p. 116 and p. 425 (IMG); 0,003710 is OCR only (REPORT 5.1).
+[^174-17]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/515), No. 4, p. 515, eq. (28.), (29.), Table IV; p. 516 to 517, the comparison with carbonic acid, quote [Q517-a] (IMG). Type D. Regnault 1847, Mém. I and Mém. VI as Clausius cites them; Regnault's 0,003846 and 0,99146 compared on Regnault's p. 116 and p. 425 (IMG); 0,003710 is OCR only (REPORT 5.1).
 
-[^174-18]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 518, quote [Q518-a] and the value 0,622; p. 519, eq. (30.); p. 520, Table V, eq. (31.), quote [Q520-a], which ends on p. 521 (IMG). Type D. Gay-Lussac's 0,6235: p. 518 and p. 523 (use of work). Regnault on the density of steam: *Ann. de chim. et de phys.* IIIe sér., t. XV, p. 148, as Clausius cites it on p. 519 (not opened).
+[^174-18]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/518), No. 4, p. 518, quote [Q518-a] and the value 0,622; p. 519, eq. (30.); p. 520, Table V, eq. (31.), quote [Q520-a], which ends on p. 521 (IMG). Type D. Gay-Lussac's 0,6235: p. 518 and p. 523 (use of work). Regnault on the density of steam: *Ann. de chim. et de phys.* IIIe sér., t. XV, p. 148, as Clausius cites it on p. 519 (not opened).
 
-[^174-19]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 521, quotes [Q521-a], [Q521-b], [Q521-c], eq. (32.), (33.), Table VI (IMG). Type D. "Schon oben" points to No. 3, p. 391, quote [Q390/391-a] (IMG), where $h < 0{,}305$ is shown and $h < 0$ is announced; REPORT 5.1, inventory row C:Clausius:R5.
+[^174-19]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/521), No. 4, p. 521, quotes [Q521-a], [Q521-b], [Q521-c], eq. (32.), (33.), Table VI (IMG). Type D. "Schon oben" points to No. 3, p. 391, quote [Q390/391-a] (IMG), where $h < 0{,}305$ is shown and $h < 0$ is announced; REPORT 5.1, inventory row C:Clausius:R5.
 
-[^174-20]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 521, quote [Q521-d]; p. 522, eq. [p522-a], (34.), quote [Q522-a], [p522-b], [p522-c], quote [Q522-b] (IMG). Type D. Holtzmann's limits 343 and 429: C. Holtzmann, *Ueber die Wärme und Elasticität der Gase und Dämpfe* (Mannheim, 1845), p. 13 (IMG); ledger L-C14. Mayer and Holtzmann on p. 521: use of work and judgement in print, not a tie (REPORT 5.1).
+[^174-20]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/521), No. 4, p. 521, quote [Q521-d]; p. 522, eq. [p522-a], (34.), quote [Q522-a], [p522-b], [p522-c], quote [Q522-b] (IMG). Type D. Holtzmann's limits 343 and 429: C. Holtzmann, *Ueber die Wärme und Elasticität der Gase und Dämpfe* (Mannheim, 1845), p. 13 (IMG); ledger L-C14. Mayer and Holtzmann on p. 521: use of work and judgement in print, not a tie (REPORT 5.1).
 
-[^174-21]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 522, eq. (35.); p. 523, quotes [Q522/523-a], [Q523-b], [Q523-c], eq. [p523-a], [p523-b] (IMG). Type D. Inventory C:Clausius:R4 (REPORT 5.1: "confirmed with a correction: printed $s$ = 1,699 (437) fits density 0,622, not the stated 0,6235 (gives 435.5)").
+[^174-21]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/522), No. 4, p. 522, eq. (35.); p. 523, quotes [Q522/523-a], [Q523-b], [Q523-c], eq. [p523-a], [p523-b] (IMG). Type D. Inventory C:Clausius:R4 (REPORT 5.1: "confirmed with a correction: printed $s$ = 1,699 (437) fits density 0,622, not the stated 0,6235 (gives 435.5)").
 
-[^174-22]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 523, quote [Q523-d], eq. [p523-c], footnote "*Phil. Mag. XXIII p.* 441. Die in englischen Maaßen gegebene Zahl ist auf französische Maaße reducirt."; p. 524, quotes [Q524-a], [Q524-b], [Q524-c], footnotes "A. a. O. XXVI. p. 381", "A. a. O. XXXV. p. 534" (IMG). Type D. Ledger L-C15. The paper ends on p. 524 with no date, no place and no note of a reading; the next article, by W. Heintz, starts on the same page (REPORT 5.1). Joule's *Phil. Mag.* XXVI p. 381 and XXXV p. 534 were not opened (frame Part 7, item 18).
+[^174-22]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/523), No. 4, p. 523, quote [Q523-d], eq. [p523-c], footnote "*Phil. Mag. XXIII p.* 441. Die in englischen Maaßen gegebene Zahl ist auf französische Maaße reducirt."; p. 524, quotes [Q524-a], [Q524-b], [Q524-c], footnotes "A. a. O. XXVI. p. 381", "A. a. O. XXXV. p. 534" (IMG). Type D. Ledger L-C15. The paper ends on p. 524 with no date, no place and no note of a reading; the next article, by W. Heintz, starts on the same page (REPORT 5.1). Joule's *Phil. Mag.* XXVI p. 381 and XXXV p. 534 were not opened (frame Part 7, item 18).
 
-[^174-23]: S. P. Thompson, *The Life of William Thomson, Baron Kelvin of Largs*, vol. 1 (London, 1910), p. 223 (notebook entry; IMG, item `lifeofwilliamtho01thomuoft`, leaf 257); the entry before it, p. 222, "Wed. Aug. 14, 1850". Type D (a notebook of 1850 printed in a biography of 1910). Ledger L-V4; tie event E6. The letter to Rankine: not found. Hutchison (1981) cites a letter of Rankine to Thomson of 19 August 1850 (Cambridge University Library, MS Add. 7342); the article is closed to this book, label REC only (LEDGER.md, E6).
+[^174-23]: S. P. Thompson, [*The Life of William Thomson, Baron Kelvin of Largs*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/223), vol. 1 (London, 1910), p. 223 (notebook entry; IMG, item `lifeofwilliamtho01thomuoft`, leaf 257); the entry before it, p. 222, "Wed. Aug. 14, 1850". Type D (a notebook of 1850 printed in a biography of 1910). Ledger L-V4; tie event E6. The letter to Rankine: not found. Hutchison (1981) cites a letter of Rankine to Thomson of 19 August 1850 (Cambridge University Library, MS Add. 7342); the article is closed to this book, label REC only (LEDGER.md, E6).
 
-[^174-24]: W. J. M. Rankine, letter to Poggendorff, Glasgow, 14 September 1850, *Annalen der Physik und Chemie* 81 (1850), p. 172–176 (p. 172 IMG). Type D. Tie event E7 (Rankine and the editor). Rankine's reading of 4 February 1850: *Trans. RSE* XX, Part I, art. VII, p. 147–190; *Proc. RSE* 2, p. 275–276; ledger L-R1. That the notebook entry of 15 August caused the letter of 14 September: no document (ledger L-V4, note). No personal contact between Clausius and Rankine was found (LEDGER.md, decisions of the main agent; CH17-PLAN §4). Type H for the absence (the record of the search).
+[^174-24]: W. J. M. Rankine, letter to Poggendorff, Glasgow, 14 September 1850, [*Annalen der Physik und Chemie* 81 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_81_9/page/172), p. 172–176 (p. 172 IMG). Type D. Tie event E7 (Rankine and the editor). Rankine's reading of 4 February 1850: [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/147), Part I, art. VII, p. 147–190; *Proc. RSE* 2, p. 275–276; ledger L-R1. That the notebook entry of 15 August caused the letter of 14 September: no document (ledger L-V4, note). No personal contact between Clausius and Rankine was found (LEDGER.md, decisions of the main agent; CH17-PLAN §4). Type H for the absence (the record of the search).
 
-[^175-1]: S. P. Thompson, *The Life of William Thomson, Baron Kelvin of Largs*, vol. 1 (London 1910), p. 223 (notebook entry; the year from the entry before it, p. 222, "Wed. Aug. 14, 1850"). Type D (notebook printed in 1910). Ledger L-V4; tie event E6. Place of the entry before it: Row, Gareloch (E6). The weekday is computed by this book. The ledger states: "That this letter caused Rankine's letter to Poggendorff (14 Sep. 1850): no document."
+[^175-1]: S. P. Thompson, [*The Life of William Thomson, Baron Kelvin of Largs*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/223), vol. 1 (London 1910), p. 223 (notebook entry; the year from the entry before it, p. 222, "Wed. Aug. 14, 1850"). Type D (notebook printed in 1910). Ledger L-V4; tie event E6. Place of the entry before it: Row, Gareloch (E6). The weekday is computed by this book. The ledger states: "That this letter caused Rankine's letter to Poggendorff (14 Sep. 1850): no document."
 
 [^175-2]: The letter of Thomson to Rankine of 15 August 1850: not found (LEDGER.md, E6; CH17-PLAN §7). The letter of Rankine to Thomson of 19 August 1850: cited by P. Hutchison, *British Journal for the History of Science* (1981), with the location Cambridge University Library, MS Add. 7342; the article was closed to this project; record only (catalogue record, REC). Type H for the citation. Not used as an event.
 
-[^175-3]: W. J. M. Rankine, "Ueber die mechanische Theorie der Wärme; von Hrn. W. G. Macquorn Rankine in Glasgow. (Ein Schreiben Desselben an den Herausgeber.)", *Annalen der Physik und Chemie* Bd. 81 (1850), No. 9, p. 172–176; quote p. 172; date line p. 176, "Glasgow, den 14. Sept. 1850." First printing, IMG (REPORT 5.3, paper 4). Type D. Tie event E7; ledger L-R2. Rankine's own English of 1851 has "rivalry" for "Eifersucht" (*Phil. Mag.* ser. 4, vol. 2, p. 61, IMG); this book translates the German word.
+[^175-3]: W. J. M. Rankine, "Ueber die mechanische Theorie der Wärme; von Hrn. W. G. Macquorn Rankine in Glasgow. (Ein Schreiben Desselben an den Herausgeber.)", [*Annalen der Physik und Chemie* Bd. 81 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_81_9/page/172), No. 9, p. 172–176; quote p. 172; date line p. 176, "Glasgow, den 14. Sept. 1850." First printing, IMG (REPORT 5.3, paper 4). Type D. Tie event E7; ledger L-R2. Rankine's own English of 1851 has "rivalry" for "Eifersucht" ([*Phil. Mag.* ser. 4, vol. 2](https://archive.org/details/londonedinburghd02lond/page/61), p. 61, IMG); this book translates the German word.
 
-[^175-4]: *Proceedings of the Royal Society of Edinburgh* vol. 2, No. 37, p. 275–276 (meeting of 4 February 1850; title line "William John Macquorn Rankine, Civil Engineer, F.R.S.E., F.R.S.S.A., &c."); vol. 2, No. 35, p. 261 (election, 7 January 1850). Type D. Ledger L-V3.
+[^175-4]: [*Proceedings of the Royal Society of Edinburgh* vol. 2, No. 37](https://archive.org/details/per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-society-of_1850_2_37), p. 275–276 (meeting of 4 February 1850; title line "William John Macquorn Rankine, Civil Engineer, F.R.S.E., F.R.S.S.A., &c."); vol. 2, No. 35, p. 261 (election, 7 January 1850). Type D. Ledger L-V3.
 
 [^175-5]: Not found. EVIDENCE.md, lives report, batch 15i: "Employer of Rankine in 1849–51: NOT FOUND in a document (D) or recollection (R) of the time; only H." CH17-PLAN §7. Type H (the record of this book's search).
 
-[^175-6]: Rankine, *Annalen* Bd. 81, p. 172 (as note 3). Type D. Ledger L-R2: "the Transactions do not print a date of receipt (p. 147)."
+[^175-6]: Rankine, [*Annalen* Bd. 81](https://archive.org/details/sim_annalen-der-physik_1850_81_9/page/172), p. 172 (as note 3). Type D. Ledger L-R2: "the Transactions do not print a date of receipt (p. 147)."
 
-[^175-7]: Rankine, *Annalen* Bd. 81, p. 172–173; the editor's footnote on p. 173 (leaf 176, IMG). Type D. Event E7.
+[^175-7]: Rankine, [*Annalen* Bd. 81](https://archive.org/details/sim_annalen-der-physik_1850_81_9/page/172), p. 172–173; the editor's footnote on p. 173 (leaf 176, IMG). Type D. Event E7.
 
 [^175-8]: LEDGER.md, "No tie found (searched)": "Clausius – Rankine: no letter, no meeting found". The frame of the chapter, Part 5, join 17.1→17.2. Type H (the record of this book's search).
 
-[^175-9]: R. Clausius, "Notiz über den Einfluß des Druckes auf das Gefrieren der Flüssigkeiten", *Annalen der Physik und Chemie* Bd. 81 (1850), No. 9 (closed 29 September 1850), p. 168–172. Type D. Ledger L-C8. Pages 169–172 of the note were read in OCR only.
+[^175-9]: R. Clausius, "Notiz über den Einfluß des Druckes auf das Gefrieren der Flüssigkeiten", [*Annalen der Physik und Chemie* Bd. 81 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_81_9/page/168), No. 9 (closed 29 September 1850), p. 168–172. Type D. Ledger L-C8. Pages 169–172 of the note were read in OCR only.
 
-[^175-10]: Rankine, *Annalen* Bd. 81, p. 174–175 (IMG). Type D. REPORT 5.3, page map of paper 4. The three terms: Rankine, *Trans. RSE* XX, Part I, p. 161, eq. (6.).
+[^175-10]: Rankine, [*Annalen* Bd. 81](https://archive.org/details/sim_annalen-der-physik_1850_81_9/page/174), p. 174–175 (IMG). Type D. REPORT 5.3, page map of paper 4. The three terms: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/161), Part I, p. 161, eq. (6.).
 
-[^175-11]: Rankine, *Annalen* Bd. 81, p. 176 (IMG). Type D.
+[^175-11]: Rankine, [*Annalen* Bd. 81](https://archive.org/details/sim_annalen-der-physik_1850_81_9/page/176), p. 176 (IMG). Type D.
 
 [^175-12]: REPORT 5.3, page map of paper 4, p. 174: "NOT in the letter: a statement that the paper has, or has not, the second principle of Clausius ... The words Carnot, Thomson, Holtzmann, Mayer are not in the letter." Type D (content of the letter, page map).
 
-[^175-13]: W. J. M. Rankine, "On the Mechanical Theory of Heat", *Philosophical Magazine* ser. 4, vol. 2, No. 8 (July 1851), p. 61–65; footnote on p. 65, signed "W. J. M. R. London, June 7, 1851." First printing of the English text, IMG. Type D.
+[^175-13]: W. J. M. Rankine, "On the Mechanical Theory of Heat", [*Philosophical Magazine* ser. 4, vol. 2](https://archive.org/details/londonedinburghd02lond/page/61), No. 8 (July 1851), p. 61–65; footnote on p. 65, signed "W. J. M. R. London, June 7, 1851." First printing of the English text, IMG. Type D.
 
-[^175-14]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", *Annalen der Physik und Chemie* Bd. 79 (1850), No. 3, p. 391, and No. 4, p. 521. Type D. REPORT 5.1, page 521 block: "'schon oben gesagt' on p. 521 points back to p. 391". The inference that Rankine's "gefolgert" points to p. 391 is this book's, from Rankine's footnote of 7 June 1851.
+[^175-14]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* Bd. 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_3/page/391), No. 3, p. 391, and No. 4, p. 521. Type D. REPORT 5.1, page 521 block: "'schon oben gesagt' on p. 521 points back to p. 391". The inference that Rankine's "gefolgert" points to p. 391 is this book's, from Rankine's footnote of 7 June 1851.
 
-[^175-15]: W. J. M. Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Transactions of the Royal Society of Edinburgh* XX, Part I, art. VII (read 4 February 1850), p. 170 (definition of art. (15.); the assumption; "(21.)" for (20.)) and p. 171 (eq. (30.); art. (16.)). First printing, IMG. Type D. Ledger L-R1.
+[^175-15]: W. J. M. Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Transactions of the Royal Society of Edinburgh* XX](https://archive.org/details/transactionsofro20royal/page/170), Part I, art. VII (read 4 February 1850), p. 170 (definition of art. (15.); the assumption; "(21.)" for (20.)) and p. 171 (eq. (30.); art. (16.)). First printing, IMG. Type D. Ledger L-R1.
 
-[^175-16]: Rankine, *Trans. RSE* XX, Part I, p. 166 (IMG). Type D.
+[^175-16]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/166), Part I, p. 166 (IMG). Type D.
 
-[^175-17]: Rankine, *Trans. RSE* XX, Part I, p. 165 (eq. (14.), $N$, $𝔨$), p. 174–175 (eq. (34.), (36.)), p. 176–177 (eq. (38.) to (41.): $1/CnM = 46{\cdot}78$ m $= 153{\cdot}48$ ft). Type D. Chapter symbols: CH17-FRAME, table 2.2.
+[^175-17]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/165), Part I, p. 165 (eq. (14.), $N$, $𝔨$), p. 174–175 (eq. (34.), (36.)), p. 176–177 (eq. (38.) to (41.): $1/CnM = 46{\cdot}78$ m $= 153{\cdot}48$ ft). Type D. Chapter symbols: CH17-FRAME, table 2.2.
 
-[^175-18]: Rankine, *Annalen* Bd. 81, p. 175 (IMG; the third digit of "1388,6" confirmed on a crop). Type D. REPORT 5.3, check C12.
+[^175-18]: Rankine, [*Annalen* Bd. 81](https://archive.org/details/sim_annalen-der-physik_1850_81_9/page/175), p. 175 (IMG; the third digit of "1388,6" confirmed on a crop). Type D. REPORT 5.3, check C12.
 
-[^175-19]: W. J. M. Rankine, "Note as to the Dynamical Equivalent of Temperature in Liquid Water, and the Specific Heat of Atmospheric Air and Steam, being a Supplement to a Paper On the Mechanical Action of Heat", *Trans. RSE* XX, Part II, art. VIII (read 2 December 1850), p. 191–193. First printing, IMG. Type D. REPORT 5.3, page map of paper 2, and the flag on p. 193 ("1389·6 × 0·305 = 423·83, not 422·83").
+[^175-19]: W. J. M. Rankine, "Note as to the Dynamical Equivalent of Temperature in Liquid Water, and the Specific Heat of Atmospheric Air and Steam, being a Supplement to a Paper On the Mechanical Action of Heat", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/191), Part II, art. VIII (read 2 December 1850), p. 191–193. First printing, IMG. Type D. REPORT 5.3, page map of paper 2, and the flag on p. 193 ("1389·6 × 0·305 = 423·83, not 422·83").
 
-[^175-20]: Rankine, *Annalen* Bd. 81, p. 176 (IMG). Type D.
+[^175-20]: Rankine, [*Annalen* Bd. 81](https://archive.org/details/sim_annalen-der-physik_1850_81_9/page/176), p. 176 (IMG). Type D.
 
-[^175-21]: Rankine, *Trans. RSE* XX, Part I, p. 177–178 (rule [p177-a]; (43.), (44.)) and p. 185 (the two examples). Type D. REPORT 5.3, chain 5.1, step 21.
+[^175-21]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/177), Part I, p. 177–178 (rule [p177-a]; (43.), (44.)) and p. 185 (the two examples). Type D. REPORT 5.3, chain 5.1, step 21.
 
-[^175-22]: Rankine, *Trans. RSE* XX, Part II, p. 193 (IMG). Type D. REPORT 5.3, line "The supplement does not give a new value of 1 − m." The exponents $\sigma$: *Trans. RSE* XX, Part I, p. 178, art. (23.).
+[^175-22]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/193), Part II, p. 193 (IMG). Type D. REPORT 5.3, line "The supplement does not give a new value of 1 − m." The exponents $\sigma$: [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/178), Part I, p. 178, art. (23.).
 
-[^175-23]: Clausius, *Annalen* Bd. 79 (1850), No. 4, p. 521, quotes [Q521-a], [Q521-b]; eq. (32.), (33.), Table VI. First printing, IMG. Type D. REPORT 5.1, page 521 block (recomputation of Table VI).
+[^175-23]: Clausius, [*Annalen* Bd. 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/521), No. 4, p. 521, quotes [Q521-a], [Q521-b]; eq. (32.), (33.), Table VI. First printing, IMG. Type D. REPORT 5.1, page 521 block (recomputation of Table VI).
 
-[^175-24]: Rankine, *Trans. RSE* XX, Part I, p. 173 (eq. (31.) to (33.), IMG). Type D.
+[^175-24]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/173), Part I, p. 173 (eq. (31.) to (33.), IMG). Type D.
 
 [^175-25]: REPORT 5.3, chain 5.1, check C6: "The paper prints no value of $K_S$." Type D (content of the paper, page map).
 
-[^175-26]: Clausius, *Annalen* Bd. 79 (1850), No. 4, p. 518–520 (Table V) and p. 523, quote [Q523-b]. First printing, IMG. Type D.
+[^175-26]: Clausius, [*Annalen* Bd. 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/518), No. 4, p. 518–520 (Table V) and p. 523, quote [Q523-b]. First printing, IMG. Type D.
 
-[^175-27]: W. Thomson to J. P. Joule, Paris, 15 October 1850, "On a remarkable property of Steam connected with the Theory of the Steam-Engine", *Philosophical Magazine* ser. 3, vol. 37, No. 251 (November 1850), art. L, p. 386–389, with Joule's covering letter on p. 386 (first printing, IMG: page images of the archive.org item `londonedinburg3371850lond`, image index n399 to n402, read by this book on 10 December 2026). The month: the signature line on p. 385 reads "Phil. Mag. S. 3. Vol. 37. No. 251. Nov. 1850." and p. 387 carries the signature "2 C 2" of the same sheet. Type D. Tie event E5. Reprint: *Mathematical and Physical Papers* vol. 1 (Cambridge 1882), p. 170. The machine-read text of the item has errors (for example "resultisannounced", "Zths"); the quotes of this book follow the page images. LEDGER.md E5 records the first printing as not opened; that entry is older than this reading.
+[^175-27]: W. Thomson to J. P. Joule, Paris, 15 October 1850, "On a remarkable property of Steam connected with the Theory of the Steam-Engine", [*Philosophical Magazine* ser. 3, vol. 37](https://archive.org/details/londonedinburg3371850lond/page/386), No. 251 (November 1850), art. L, p. 386–389, with Joule's covering letter on p. 386 (first printing, IMG: page images of the archive.org item `londonedinburg3371850lond`, image index n399 to n402, read by this book on 10 December 2026). The month: the signature line on p. 385 reads "Phil. Mag. S. 3. Vol. 37. No. 251. Nov. 1850." and p. 387 carries the signature "2 C 2" of the same sheet. Type D. Tie event E5. Reprint: [*Mathematical and Physical Papers* vol. 1](https://archive.org/details/india.history.resource.92752) (Cambridge 1882), p. 170. The machine-read text of the item has errors (for example "resultisannounced", "Zths"); the quotes of this book follow the page images. LEDGER.md E5 records the first printing as not opened; that entry is older than this reading.
 
-[^175-28]: Thomson, *Phil. Mag.* ser. 3, vol. 37 (November 1850), p. 387, with its footnote (IMG, as in note 175-27). The double quotation marks that the first printing sets around Rankine's sentence inside Thomson's text are printed here as single quotation marks. Type D. Ledger L-R19. German translation: W. Thomson, "Ueber eine merkwürdige Eigenschaft des Dampfes und ihre Beziehung zur Theorie der Dampfmaschine", *Annalen der Physik und Chemie* Bd. 81 (1850), No. 11 (closed 30 November 1850), p. 477–480 (IMG for p. 477 and 480; p. 478–479 in OCR only), and the footnote of the *Annalen* to Rankine's paper.
+[^175-28]: Thomson, [*Phil. Mag.* ser. 3, vol. 37](https://archive.org/details/londonedinburg3371850lond/page/387) (November 1850), p. 387, with its footnote (IMG, as in note 175-27). The double quotation marks that the first printing sets around Rankine's sentence inside Thomson's text are printed here as single quotation marks. Type D. Ledger L-R19. German translation: W. Thomson, "Ueber eine merkwürdige Eigenschaft des Dampfes und ihre Beziehung zur Theorie der Dampfmaschine", [*Annalen der Physik und Chemie* Bd. 81 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_81_11/page/477), No. 11 (closed 30 November 1850), p. 477–480 (IMG for p. 477 and 480; p. 478–479 in OCR only), and the footnote of the *Annalen* to Rankine's paper.
 
-[^175-29]: Thomson, *Phil. Mag.* ser. 3, vol. 37 (November 1850), p. 389 (IMG, as in note 175-27). Type D. Ledger L-R19. German translation: *Annalen* Bd. 81, p. 480 (IMG).
+[^175-29]: Thomson, [*Phil. Mag.* ser. 3, vol. 37](https://archive.org/details/londonedinburg3371850lond/page/389) (November 1850), p. 389 (IMG, as in note 175-27). Type D. Ledger L-R19. German translation: [*Annalen* Bd. 81](https://archive.org/details/sim_annalen-der-physik_1850_81_11/page/480), p. 480 (IMG).
 
-[^175-30]: Thomson, *Phil. Mag.* ser. 3, vol. 37 (November 1850), p. 389, with the editor's footnote (IMG, as in note 175-27). Type D. Ledger L-C7 (class "cross-over"; judgement in print, not a tie). German translation: *Annalen* Bd. 81, p. 480 (IMG).
+[^175-30]: Thomson, [*Phil. Mag.* ser. 3, vol. 37](https://archive.org/details/londonedinburg3371850lond/page/389) (November 1850), p. 389, with the editor's footnote (IMG, as in note 175-27). Type D. Ledger L-C7 (class "cross-over"; judgement in print, not a tie). German translation: [*Annalen* Bd. 81](https://archive.org/details/sim_annalen-der-physik_1850_81_11/page/480), p. 480 (IMG).
 
-[^175-31]: R. Clausius, "Ueber das Verhalten des Dampfes bei der Ausdehnung unter verschiedenen Umständen", *Annalen der Physik und Chemie* Bd. 82 (1851), No. 2 (closed 17 February 1851), p. 263. First printing, IMG. Type D. Ledger L-C9.
+[^175-31]: R. Clausius, "Ueber das Verhalten des Dampfes bei der Ausdehnung unter verschiedenen Umständen", [*Annalen der Physik und Chemie* Bd. 82 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_82_2/page/263), No. 2 (closed 17 February 1851), p. 263. First printing, IMG. Type D. Ledger L-C9.
 
-[^176-1]: The date line (Paris, 15 October 1850) and Joule's covering letter, by which Joule sent the letter to the *Philosophical Magazine* with Thomson's permission: first printing, *Phil. Mag.* ser. 3, vol. 37, No. 251 (November 1850), p. 386–387 (IMG, note 175-27). Type D. Reprint: W. Thomson, *Mathematical and Physical Papers*, vol. 1 (Cambridge 1882), p. 170. Tie event E5. The result: (17.12), (17.70), (17.80) of this chapter.
+[^176-1]: The date line (Paris, 15 October 1850) and Joule's covering letter, by which Joule sent the letter to the *Philosophical Magazine* with Thomson's permission: first printing, [*Phil. Mag.* ser. 3, vol. 37](https://archive.org/details/londonedinburg3371850lond/page/386), No. 251 (November 1850), p. 386–387 (IMG, note 175-27). Type D. Reprint: W. Thomson, [*Mathematical and Physical Papers*](https://archive.org/details/india.history.resource.92752), vol. 1 (Cambridge 1882), p. 170. Tie event E5. The result: (17.12), (17.70), (17.80) of this chapter.
 
-[^176-2]: W. Thomson, "Ueber eine merkwürdige Eigenschaft des Dampfes und ihre Beziehung zur Theorie der Dampfmaschine", *Annalen der Physik und Chemie* 81 (1850), No. 11, p. 477–480 (German translation of the letter of 15 October 1850; No. 11 closed 30 November 1850, CH17-FRAME, Part 5). Type D. Ledger L-R19, L-C7; event E5. The English first printing, *Phil. Mag.* ser. 3, vol. 37, No. 251 (November 1850), p. 386–389, is quoted in §17.5 from its page images (note 175-27).
+[^176-2]: W. Thomson, "Ueber eine merkwürdige Eigenschaft des Dampfes und ihre Beziehung zur Theorie der Dampfmaschine", [*Annalen der Physik und Chemie* 81 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_81_11/page/477), No. 11, p. 477–480 (German translation of the letter of 15 October 1850; No. 11 closed 30 November 1850, CH17-FRAME, Part 5). Type D. Ledger L-R19, L-C7; event E5. The English first printing, [*Phil. Mag.* ser. 3, vol. 37](https://archive.org/details/londonedinburg3371850lond/page/386), No. 251 (November 1850), p. 386–389, is quoted in §17.5 from its page images (note 175-27).
 
-[^176-4]: Thomson, *Phil. Mag.* ser. 3, vol. 37 (November 1850), p. 389 (IMG, note 175-27); German translation *Annalen der Physik und Chemie* 81 (1850), No. 11, p. 480 (IMG). Type D. Ledger L-C7.
+[^176-4]: Thomson, [*Phil. Mag.* ser. 3, vol. 37](https://archive.org/details/londonedinburg3371850lond/page/389) (November 1850), p. 389 (IMG, note 175-27); German translation [*Annalen der Physik und Chemie* 81 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_81_11/page/480), No. 11, p. 480 (IMG). Type D. Ledger L-C7.
 
-[^176-5]: S. P. Thompson, *The Life of William Thomson, Baron Kelvin of Largs*, vol. 1 (London 1910), p. 1 (OCR). Type H. LIVES.md, life sheet of Thomson.
+[^176-5]: S. P. Thompson, [*The Life of William Thomson, Baron Kelvin of Largs*](https://archive.org/details/lifeofwilliamtho01thomuoft), vol. 1 (London 1910), p. 1 (OCR). Type H. LIVES.md, life sheet of Thomson.
 
-[^176-6]: Thompson, *Life*, vol. 1, p. 134 (IMG): Thomson's letter "I have been elected Foundation Fellow this morning" (28 June 1845; type D) and Thompson's sentence "The Fellowship was worth about £200 per annum with rooms in College" (type H). The chair: election 11 September 1846, admission 13 October 1846, Thompson p. 183–185 (minute; OCR only, not compared with the image). LIVES.md.
+[^176-6]: [Thompson, *Life*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/134), vol. 1, p. 134 (IMG): Thomson's letter "I have been elected Foundation Fellow this morning" (28 June 1845; type D) and Thompson's sentence "The Fellowship was worth about £200 per annum with rooms in College" (type H). The chair: election 11 September 1846, admission 13 October 1846, Thompson p. 183–185 (minute; OCR only, not compared with the image). LIVES.md.
 
-[^176-7]: W. Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", *Transactions of the Royal Society of Edinburgh* XX, Part II, art. XV, p. 261 (IMG). Type D. The same title line is in *Proc. RSE* 3, no. 41, p. 48 (IMG).
+[^176-7]: W. Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", [*Transactions of the Royal Society of Edinburgh* XX](https://archive.org/details/transactionsofro20royal/page/261), Part II, art. XV, p. 261 (IMG). Type D. The same title line is in [*Proc. RSE* 3, no. 41](https://archive.org/details/per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-socie_1850-1851_3_41), p. 48 (IMG).
 
-[^176-8]: Thomson, *Nature* 1882, as printed in Thompson, *Life*, vol. 1, p. 265 (IMG of the first agent). Type R (written in 1882). Tie event E2. Competing account: Joule, written 1885, as printed in Thompson, *Life*, vol. 1, p. 264 (IMG; Thompson cites Joule's *Scientific Papers*, vol. ii, p. 215), type R; EVIDENCE.md REPORT 5.4, Thompson p. 263–264. Against it Thomson 1882: "instead of rising with my objection to the meeting, I waited till it was over" (p. 265). The dates 23–29 June 1847 are from Thomson's letters (Thompson p. 202–203, OCR); Thompson p. 205 (OCR) says "In July 1847".
+[^176-8]: Thomson, *Nature* 1882, as printed in [Thompson, *Life*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/265), vol. 1, p. 265 (IMG of the first agent). Type R (written in 1882). Tie event E2. Competing account: Joule, written 1885, as printed in [Thompson, *Life*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/264), vol. 1, p. 264 (IMG; Thompson cites Joule's *Scientific Papers*, vol. ii, p. 215), type R; EVIDENCE.md REPORT 5.4, Thompson p. 263–264. Against it Thomson 1882: "instead of rising with my objection to the meeting, I waited till it was over" (p. 265). The dates 23–29 June 1847 are from Thomson's letters (Thompson p. 202–203, OCR); Thompson p. 205 (OCR) says "In July 1847".
 
-[^176-9]: Thomson to James Thomson, 1847 (no printed date), in Thompson, *Life*, vol. 1, p. 266 (IMG, compared by the main agent): "I enclose Joule's papers, which will astonish you"; "I think at present that some great flaws must be found." Type D. Ledger L-V5; event E2.
+[^176-9]: Thomson to James Thomson, 1847 (no printed date), in [Thompson, *Life*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/266), vol. 1, p. 266 (IMG, compared by the main agent): "I enclose Joule's papers, which will astonish you"; "I think at present that some great flaws must be found." Type D. Ledger L-V5; event E2.
 
-[^176-10]: Thomson, *Trans. RSE* XX, art. XV, footnote ‡ to §16–§17, p. 267–268 (IMG; compared by the main agent). Type D. Ledger L-T8.
+[^176-10]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/267), art. XV, footnote ‡ to §16–§17, p. 267–268 (IMG; compared by the main agent). Type D. Ledger L-T8.
 
-[^176-11]: Thomson, *Trans. RSE* XX, art. XV, §14, p. 266 (IMG). Type D. Ledger L-T11, L-T12. The two inferred dates (about March 1850; start of 1851) are the step 6 agent's inferences from the date of reading (REPORT 5.2, p. 266 block).
+[^176-11]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/266), art. XV, §14, p. 266 (IMG). Type D. Ledger L-T11, L-T12. The two inferred dates (about March 1850; start of 1851) are the step 6 agent's inferences from the date of reading (REPORT 5.2, p. 266 block).
 
-[^176-12]: Thompson, *Life*, vol. 1, p. 209 (IMG). Type D (letter printed in the biography). LIVES.md.
+[^176-12]: [Thompson, *Life*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/209), vol. 1, p. 209 (IMG). Type D (letter printed in the biography). LIVES.md.
 
-[^176-13]: Thompson, *Life*, vol. 1, p. 226 (IMG). Type H. LIVES.md.
+[^176-13]: [Thompson, *Life*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/226), vol. 1, p. 226 (IMG). Type H. LIVES.md.
 
-[^176-14]: *Proceedings of the Royal Society of Edinburgh* 3, no. 41 (1850–51), p. 45 (heading "Monday, 17th March 1851.") and p. 48 (title and author line) (IMG). Type D. Ledger L-T1 gives the same date from *Trans. RSE* XX p. 261.
+[^176-14]: [*Proceedings of the Royal Society of Edinburgh* 3, no. 41](https://archive.org/details/per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-socie_1850-1851_3_41) (1850–51), p. 45 (heading "Monday, 17th March 1851.") and p. 48 (title and author line) (IMG). Type D. Ledger L-T1 gives the same date from [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/261) p. 261.
 
-[^176-15]: *Proc. RSE* 3, no. 41, p. 50 (IMG; leaf 7 of the scan). Type D. Ledger L-V5. The record (REPORT 5.4; LEDGER L-V5) gives the sentence from "it is therefore adopted"; the start of the sentence was not opened (CH17-PLAN §7: "the full sentence of Proc. RSE 3, p. 50"). L-V5 states its claim as a change "on Carnot's principle"; the book does not take that claim over, because the sentence itself sets "it" against Carnot's principle.
+[^176-15]: [*Proc. RSE* 3, no. 41](https://archive.org/details/per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-socie_1850-1851_3_41), p. 50 (IMG; leaf 7 of the scan). Type D. Ledger L-V5. The record (REPORT 5.4; LEDGER L-V5) gives the sentence from "it is therefore adopted"; the start of the sentence was not opened (CH17-PLAN §7: "the full sentence of Proc. RSE 3, p. 50"). L-V5 states its claim as a change "on Carnot's principle"; the book does not take that claim over, because the sentence itself sets "it" against Carnot's principle.
 
-[^176-16]: Thomson, *Trans. RSE* XX, Part II, art. XV, p. 261–288 (first printing; every page IMG in REPORT 5.2). Type D. Ledger L-T1.
+[^176-16]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/261), Part II, art. XV, p. 261–288 (first printing; every page IMG in REPORT 5.2). Type D. Ledger L-T1.
 
 [^176-17]: REPORT 5.2, section 2 (volume title page "MDCCCLIII", OCR only). Date of issue of Part II: not found (CH17-PLAN §7). Type D (OCR only).
 
-[^176-18]: Thomson, *Trans. RSE* XX, art. XV, §5, p. 262 (IMG). Type D. Ledger L-T15.
+[^176-18]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/262), art. XV, §5, p. 262 (IMG). Type D. Ledger L-T15.
 
-[^176-19]: Thomson, *Trans. RSE* XX, art. XV, §7, p. 263, and §8, p. 264 (IMG). Type D.
+[^176-19]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/263), art. XV, §7, p. 263, and §8, p. 264 (IMG). Type D.
 
-[^176-20]: Thomson, *Trans. RSE* XX, art. XV, §9, p. 264 (IMG). Type D. Inventory C:Thomson:R3.
+[^176-20]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/264), art. XV, §9, p. 264 (IMG). Type D. Inventory C:Thomson:R3.
 
-[^176-21]: Thomson, *Trans. RSE* XX, art. XV, §10–§11, p. 264–265 (IMG). Type D. REPORT 5.2, chain 5a, step A4 and gap G-A2.
+[^176-21]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/264), art. XV, §10–§11, p. 264–265 (IMG). Type D. REPORT 5.2, chain 5a, step A4 and gap G-A2.
 
-[^176-22]: Thomson, *Trans. RSE* XX, art. XV, §12 and its footnote, p. 265 (IMG). Type D.
+[^176-22]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/265), art. XV, §12 and its footnote, p. 265 (IMG). Type D.
 
-[^176-23]: Thomson, *Trans. RSE* XX, art. XV, §13, p. 265 (IMG). Type D.
+[^176-23]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/265), art. XV, §13, p. 265 (IMG). Type D.
 
-[^176-24]: Thomson, *Trans. RSE* XX, art. XV, §13, p. 265–266 (IMG). Type D. REPORT 5.2, chain 5a, steps A6 to A9, gaps G-A1 and G-A4.
+[^176-24]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/265), art. XV, §13, p. 265–266 (IMG). Type D. REPORT 5.2, chain 5a, steps A6 to A9, gaps G-A1 and G-A4.
 
-[^176-25]: Thomson, *Trans. RSE* XX, art. XV, §14, p. 266 (IMG); the footnote ‡ gives "Poggendorff's Annalen, referred to above". Type D. Ledger L-T11. Clausius's paper: *Annalen der Physik und Chemie* 79 (1850), No. 4 (closed 3 May 1850), p. 500–503 (episode 17.3).
+[^176-25]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/266), art. XV, §14, p. 266 (IMG); the footnote ‡ gives "Poggendorff's Annalen, referred to above". Type D. Ledger L-T11. Clausius's paper: [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/500), No. 4 (closed 3 May 1850), p. 500–503 (episode 17.3).
 
-[^176-26]: Thomson, *Trans. RSE* XX, art. XV, §14, p. 266–267 (IMG). Type D. REPORT 5.2 flag: the equivalence is asserted, not proved (gap G-A3).
+[^176-26]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/266), art. XV, §14, p. 266–267 (IMG). Type D. REPORT 5.2 flag: the equivalence is asserted, not proved (gap G-A3).
 
-[^176-27]: *Proc. RSE* 3, no. 41, p. 51 (IMG). Type D. Judgement in print, not a tie (LEDGER.md, "Judgement in print and use of work"). No letter between Clausius and Thomson before 1851 was found (CH17-FRAME, note 170-6).
+[^176-27]: [*Proc. RSE* 3, no. 41](https://archive.org/details/per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-socie_1850-1851_3_41), p. 51 (IMG). Type D. Judgement in print, not a tie (LEDGER.md, "Judgement in print and use of work"). No letter between Clausius and Thomson before 1851 was found (CH17-FRAME, note 170-6).
 
-[^176-28]: Thomson, *Trans. RSE* XX, art. XV, §19, p. 269 (IMG). Type D. Ledger L-T15, L-T13.
+[^176-28]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/269), art. XV, §19, p. 269 (IMG). Type D. Ledger L-T15, L-T13.
 
-[^176-29]: Thomson, *Trans. RSE* XX, art. XV, §20, p. 269, and §47, p. 282 (IMG). Type D. REPORT 5.2, eq. [p269-a] to [p269-e].
+[^176-29]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/269), art. XV, §20, p. 269, and §47, p. 282 (IMG). Type D. REPORT 5.2, eq. [p269-a] to [p269-e].
 
-[^176-30]: Thomson, *Trans. RSE* XX, art. XV, §20, p. 269–270, eq. (1), (2) (IMG). Type D. REPORT 5.2, chain 5b, steps B1 to B3.
+[^176-30]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/269), art. XV, §20, p. 269–270, eq. (1), (2) (IMG). Type D. REPORT 5.2, chain 5b, steps B1 to B3.
 
 [^176-31]: REPORT 5.2, section 9: no function of state and no word "energy" in the first printing. The note on "mechanical energy" at §20 is in the reprint of 1882 only (OCR), with a reference to a paper of 15 December 1851. Type D (content of the paper, page map).
 
-[^176-32]: Thomson, *Trans. RSE* XX, art. XV, §21, p. 270 (IMG). Type D.
+[^176-32]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/270), art. XV, §21, p. 270 (IMG). Type D.
 
-[^176-33]: Thomson, *Trans. RSE* XX, art. XV, §21, p. 270–271, eq. (3), (4) (IMG). Type D. REPORT 5.2, p. 271 block, gaps 1 to 3, and chain 5b, steps B4, B5. The page prints "refrigeration" for "refrigerator".
+[^176-33]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/270), art. XV, §21, p. 270–271, eq. (3), (4) (IMG). Type D. REPORT 5.2, p. 271 block, gaps 1 to 3, and chain 5b, steps B4, B5. The page prints "refrigeration" for "refrigerator".
 
-[^176-34]: Thomson, *Trans. RSE* XX, art. XV, §22, p. 271 (IMG). Type D. Ledger L-T18 (James Thomson's result still holds).
+[^176-34]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/271), art. XV, §22, p. 271 (IMG). Type D. Ledger L-T18 (James Thomson's result still holds).
 
-[^176-35]: Thomson, *Trans. RSE* XX, art. XV, §24–§25, p. 272 (IMG). Type D. REPORT 5.2, chain 5b, steps B6, B7, and gap B8.
+[^176-35]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/272), art. XV, §24–§25, p. 272 (IMG). Type D. REPORT 5.2, chain 5b, steps B6, B7, and gap B8.
 
-[^176-36]: Thomson, *Trans. RSE* XX, art. XV, §25, p. 272, eq. (5) to (7), and p. 273, eq. (8) (IMG). Type D.
+[^176-36]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/272), art. XV, §25, p. 272, eq. (5) to (7), and p. 273, eq. (8) (IMG). Type D.
 
-[^176-37]: Thomson, *Trans. RSE* XX, art. XV, §26–§28, p. 273–274, eq. (9) (IMG). Type D.
+[^176-37]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/273), art. XV, §26–§28, p. 273–274, eq. (9) (IMG). Type D.
 
-[^176-38]: Thomson, *Trans. RSE* XX, art. XV, §29, p. 274 (IMG; the fraction $772\frac29$ confirmed on a full-size crop by the second step 6 agent). Type D. Inventory C:Joule:R7. CH17-PLAN §5, item 9.
+[^176-38]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/274), art. XV, §29, p. 274 (IMG; the fraction $772\frac29$ confirmed on a full-size crop by the second step 6 agent). Type D. Inventory C:Joule:R7. CH17-PLAN §5, item 9.
 
-[^176-39]: J. P. Joule, "On the Mechanical Equivalent of Heat", *Phil. Trans.* 140 (1850), p. 61–82, as reprinted in Joule, *The Scientific Papers*, vol. 1 (London 1884), p. 328 (IMG). Type D (reprint; the first printing in the *Phil. Trans.* was not opened). Inventory C:Joule:R7. D15.4.
+[^176-39]: J. P. Joule, "On the Mechanical Equivalent of Heat", [*Phil. Trans.* 140 (1850)](https://doi.org/10.1098/rstl.1850.0004), p. 61–82, as reprinted in Joule, [*The Scientific Papers*, vol. 1 (London 1884)](https://archive.org/details/scientificpapers01joul/page/328), p. 328 (IMG). Type D (reprint; the first printing in the *Phil. Trans.* was not opened). Inventory C:Joule:R7. D15.4.
 
-[^176-40]: Thomson, *Trans. RSE* XX, art. XV, footnote † to §35, p. 277 (IMG). Type D.
+[^176-40]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/277), art. XV, footnote † to §35, p. 277 (IMG). Type D.
 
-[^176-41]: Thomson, *Trans. RSE* XX, art. XV, §34, p. 276–277 (IMG). Type D. Inventory C:Thomson:R2 (the paper of 1849, D16.1).
+[^176-41]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/276), art. XV, §34, p. 276–277 (IMG). Type D. Inventory C:Thomson:R2 (the paper of 1849, D16.1).
 
-[^176-42]: Thomson, *Trans. RSE* XX, art. XV, §35–§37, p. 277–278 (IMG). Type D. Thomson, "An Account of Carnot's Theory of the Motive Power of Heat", *Trans. RSE* XVI (1849), Table II: not opened (REPORT 5.2, section 9).
+[^176-42]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/277), art. XV, §35–§37, p. 277–278 (IMG). Type D. Thomson, "An Account of Carnot's Theory of the Motive Power of Heat", [*Trans. RSE* XVI](https://archive.org/details/transactionsofro16roy) (1849), Table II: not opened (REPORT 5.2, section 9).
 
-[^176-43]: Thomson, *Trans. RSE* XX, art. XV, footnote ‡, p. 268 (IMG). Type D.
+[^176-43]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/268), art. XV, footnote ‡, p. 268 (IMG). Type D.
 
-[^176-44]: Thomson, *Trans. RSE* XX, art. XV, §38–§40, p. 278–279 (IMG; tables read on full-size crops). Type D. The misprint "Col. III.": REPORT 5.2, p. 279 block, and the reprint comparison (1882, p. 199). The Fowey Consols engine of 1845: "Appendix to Account of Carnot's Theory, sec. v." (not opened). D16.2.
+[^176-44]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/278), art. XV, §38–§40, p. 278–279 (IMG; tables read on full-size crops). Type D. The misprint "Col. III.": REPORT 5.2, p. 279 block, and the reprint comparison (1882, p. 199). The Fowey Consols engine of 1845: "Appendix to Account of Carnot's Theory, sec. v." (not opened). D16.2.
 
-[^176-45]: Thomson, *Trans. RSE* XX, art. XV, §41, p. 279 (IMG). Type D.
+[^176-45]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/279), art. XV, §41, p. 279 (IMG). Type D.
 
-[^176-46]: Thomson, *Trans. RSE* XX, art. XV, §53–§54, p. 284, eq. (27), [p284-a], [p284-b] (IMG). Type D.
+[^176-46]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/284), art. XV, §53–§54, p. 284, eq. (27), [p284-a], [p284-b] (IMG). Type D.
 
-[^176-47]: Thomson, *Trans. RSE* XX, art. XV, §54–§55, p. 285, eq. (28) to (32) (IMG). Type D. REPORT 5.2, section 9: "Clapeyron: not named." Clausius's credit to Clapeyron: *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 505 (D13.2).
+[^176-47]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/285), art. XV, §54–§55, p. 285, eq. (28) to (32) (IMG). Type D. REPORT 5.2, section 9: "Clapeyron: not named." Clausius's credit to Clapeyron: [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/505), No. 4, p. 505 (D13.2).
 
-[^176-48]: Thomson, *Trans. RSE* XX, art. XV, §56, p. 285, line [p285-c] (IMG; the brace confirmed by the second step 6 agent on leaf 315). Type D.
+[^176-48]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/285), art. XV, §56, p. 285, line [p285-c] (IMG; the brace confirmed by the second step 6 agent on leaf 315). Type D.
 
-[^176-49]: Thomson, *Trans. RSE* XX, art. XV, §56, p. 285, eq. (33), (34) and the sentence after them (IMG). Type D.
+[^176-49]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/285), art. XV, §56, p. 285, eq. (33), (34) and the sentence after them (IMG). Type D.
 
-[^176-50]: Thomson, *Trans. RSE* XX, art. XV, §59, p. 287 (IMG). Type D. Ledger L-T14.
+[^176-50]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/287), art. XV, §59, p. 287 (IMG). Type D. Ledger L-T14.
 
-[^176-51]: Thomson, *Trans. RSE* XX, art. XV, §45, p. 281 (IMG, full-size crop); *Mathematical and Physical Papers*, vol. 1 (1882), p. 201 (IMG). Type D. CH17-PLAN §6, item (4).
+[^176-51]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/281), art. XV, §45, p. 281 (IMG, full-size crop); [*Mathematical and Physical Papers*](https://archive.org/details/india.history.resource.92752), vol. 1 (1882), p. 201 (IMG). Type D. CH17-PLAN §6, item (4).
 
 [^176-52]: CH17-PLAN §7: the letters of Joule (9 December 1848), Thomson (15 August 1850) and Rankine (27 March 1851) were not found; Cambridge University Library, MS Add. 7342, R16 to R18, is named by Hutchison 1981 (article closed; record only). Type H (the record of this book's search).
 
-[^176-53]: Thomson, *Trans. RSE* XX, art. XV, footnote * to §42, p. 280, dated "[*April* 4, 1851.]" (first printing; IMG; seen by the main agent). Type D. Ledger L-T3, L-T4; tie event E10 (which cites the reprint, *Math. and Phys. Papers* vol. 1, p. 199–200). The reprint omits the comma after "essentially" (REPORT 5.2, reprint block A).
+[^176-53]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/280), art. XV, footnote * to §42, p. 280, dated "[*April* 4, 1851.]" (first printing; IMG; seen by the main agent). Type D. Ledger L-T3, L-T4; tie event E10 (which cites the reprint, *Math. and Phys. Papers* vol. 1, p. 199–200). The reprint omits the comma after "essentially" (REPORT 5.2, reprint block A).
 
-[^176-54]: Thomson, *Trans. RSE* XX, art. XV, §42, p. 279–280 (IMG; the word "at" read on a full-size crop). Type D. Ledger L-T5; tie event E4. Reprint of 1882, p. 199: "inversely as" (CH17-PLAN §6, item (1)). The letter itself: not found (E4).
+[^176-54]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/279), art. XV, §42, p. 279–280 (IMG; the word "at" read on a full-size crop). Type D. Ledger L-T5; tie event E4. Reprint of 1882, p. 199: "inversely as" (CH17-PLAN §6, item (1)). The letter itself: not found (E4).
 
-[^176-55]: Thomson, *Trans. RSE* XX, art. XV, §42–§43, p. 280 (IMG). Type D. The misprint "equations (1) and (2)": CH17-PLAN §6.
+[^176-55]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/280), art. XV, §42–§43, p. 280 (IMG). Type D. The misprint "equations (1) and (2)": CH17-PLAN §6.
 
-[^176-56]: Thomson, "On a Method of discovering experimentally the Relation between the Mechanical Work spent, and the Heat produced by the Compression of a Gaseous Fluid", *Trans. RSE* XX, Part II, art. XVI, p. 289, "(Read 21st April 1851.)" (IMG). Type D. Ledger L-T2. The reprint of 1882 (p. 210) prints "April 17, 1851"; the difference is not explained. Rankine's fifth section: *Trans. RSE* XX, Part II, art. X, read 21 April 1851 (CH17-FRAME, note 170-33).
+[^176-56]: Thomson, "On a Method of discovering experimentally the Relation between the Mechanical Work spent, and the Heat produced by the Compression of a Gaseous Fluid", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/289), Part II, art. XVI, p. 289, "(Read 21st April 1851.)" (IMG). Type D. Ledger L-T2. The reprint of 1882 (p. 210) prints "April 17, 1851"; the difference is not explained. Rankine's fifth section: [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal), Part II, art. X, read 21 April 1851 (CH17-FRAME, note 170-33).
 
-[^177-1]: W. Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", *Transactions of the Royal Society of Edinburgh* XX, Part II, art. XV (read 17 March 1851), p. 280, footnote * to §42, first printing (IMG). Type D. Ledger L-T4; event E10 (E10 cites the reprint of 1882, *Math. and Phys. Papers* vol. 1, p. 200; this book quotes the first printing, frame Part 5). Rankine's letter of 27 March 1851 itself: not found (CH17-PLAN §7). Reading of 17 March: ledger L-T1.
+[^177-1]: W. Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", [*Transactions of the Royal Society of Edinburgh* XX](https://archive.org/details/transactionsofro20royal/page/280), Part II, art. XV (read 17 March 1851), p. 280, footnote * to §42, first printing (IMG). Type D. Ledger L-T4; event E10 (E10 cites the reprint of 1882, *Math. and Phys. Papers* vol. 1, p. 200; this book quotes the first printing, frame Part 5). Rankine's letter of 27 March 1851 itself: not found (CH17-PLAN §7). Reading of 17 March: ledger L-T1.
 
-[^177-2]: Thomson, *Trans. RSE* XX, art. XV, p. 280, footnote * to §42, first printing (IMG). Type D. Ledger L-T3. The formula with the exponent $k/J$ outside the bracket is printed the same way in the reprint of 1882, p. 199–200 (REPORT 5.2, reprint block A).
+[^177-2]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/280), art. XV, p. 280, footnote * to §42, first printing (IMG). Type D. Ledger L-T3. The formula with the exponent $k/J$ outside the bracket is printed the same way in the reprint of 1882, p. 199–200 (REPORT 5.2, reprint block A).
 
-[^177-3]: Thomson, *Trans. RSE* XX, art. XV, §42, p. 279–280, first printing (IMG). Type D. Ledger L-T5; event E4. The reprint of 1882 (*Math. and Phys. Papers* vol. 1, p. 199, IMG) prints "inversely as" (REPORT 5.2; CH17-PLAN §6).
+[^177-3]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/279), art. XV, §42, p. 279–280, first printing (IMG). Type D. Ledger L-T5; event E4. The reprint of 1882 (*Math. and Phys. Papers* vol. 1, p. 199, IMG) prints "inversely as" (REPORT 5.2; CH17-PLAN §6).
 
-[^177-4]: Thomson, *Trans. RSE* XX, art. XV, §42 and §43, p. 280, first printing (IMG). Type D. REPORT 5.2, flag on the status of (11).
+[^177-4]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/280), art. XV, §42 and §43, p. 280, first printing (IMG). Type D. REPORT 5.2, flag on the status of (11).
 
-[^177-5]: W. Thomson, "On a Method of Discovering experimentally the Relation between the Mechanical Work spent, and the Heat produced by the Compression of a Gaseous Fluid", *Trans. RSE* XX, Part II, art. XVI (read 21 April 1851), §5, p. 290–291, first printing (IMG). Type D. Ledger L-T6; event E4.
+[^177-5]: W. Thomson, "On a Method of Discovering experimentally the Relation between the Mechanical Work spent, and the Heat produced by the Compression of a Gaseous Fluid", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/290), Part II, art. XVI (read 21 April 1851), §5, p. 290–291, first printing (IMG). Type D. Ledger L-T6; event E4.
 
-[^177-6]: Thomson, *Trans. RSE* XX, art. XVI, §7, p. 292–293, first printing (IMG). Type D (a report in 1851 of an exchange of 1848). Ledger L-T7.
+[^177-6]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/292), art. XVI, §7, p. 292–293, first printing (IMG). Type D (a report in 1851 of an exchange of 1848). Ledger L-T7.
 
 [^177-7]: Event E4 (LEDGER.md): the letter of 9 December 1848 is not printed in S. P. Thompson's life of Thomson; "Thomson's reply is unknown" (Thompson, vol. 1, p. 274, type H). Not found.
 
-[^177-8]: W. J. M. Rankine, "On the Economy of Heat in Expansive Machines, forming the Fifth Section of a Paper On the Mechanical Action of Heat", *Trans. RSE* XX, Part II, art. X, p. 205, head, first printing (IMG). Type D. Ledger L-R14 (same page). The same title line "Civil Engineer, F.R.S.E., F.R.S.S.A., &c." is in *Proc. RSE* 2, no. 37, p. 275–276 for 4 February 1850 (ledger L-V6).
+[^177-8]: W. J. M. Rankine, "On the Economy of Heat in Expansive Machines, forming the Fifth Section of a Paper On the Mechanical Action of Heat", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/205), Part II, art. X, p. 205, head, first printing (IMG). Type D. Ledger L-R14 (same page). The same title line "Civil Engineer, F.R.S.E., F.R.S.S.A., &c." is in [*Proc. RSE* 2, no. 37](https://archive.org/details/per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-society-of_1850_2_37), p. 275–276 for 4 February 1850 (ledger L-V6).
 
-[^177-9]: LIVES.md, Rankine, note on 1849–51: employer between "till 1848" and "1852" (P. G. Tait, memoir in Rankine, *Miscellaneous Scientific Papers*, 1881, p. xxii, type R): not found. Ledger L-V6.
+[^177-9]: LIVES.md, Rankine, note on 1849–51: employer between "till 1848" and "1852" (P. G. Tait, memoir in Rankine, [*Miscellaneous Scientific Papers*](https://archive.org/details/miscellaneoussci00rank), 1881, p. xxii, type R): not found. Ledger L-V6.
 
-[^177-10]: S. P. Thompson, *The Life of William Thomson, Baron Kelvin of Largs* (London 1910), vol. 1, p. 223 (notebook entry, type D; IMG). Event E6. The year 1850 is from the entry before it. The letter to Rankine itself: not found.
+[^177-10]: S. P. Thompson, [*The Life of William Thomson, Baron Kelvin of Largs*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/223) (London 1910), vol. 1, p. 223 (notebook entry, type D; IMG). Event E6. The year 1850 is from the entry before it. The letter to Rankine itself: not found.
 
-[^177-11]: W. J. M. Rankine, "On the Centrifugal Theory of Elasticity, as applied to Gases and Vapours", *Phil. Mag.* ser. 4, vol. 2, Supplement (1851), p. 509, first printing (IMG). Type D. Ledger L-R18; event E9. The text of Thomson's objections: not found.
+[^177-11]: W. J. M. Rankine, "On the Centrifugal Theory of Elasticity, as applied to Gases and Vapours", [*Phil. Mag.* ser. 4, vol. 2](https://archive.org/details/londonedinburghd02lond/page/509), Supplement (1851), p. 509, first printing (IMG). Type D. Ledger L-R18; event E9. The text of Thomson's objections: not found.
 
-[^177-12]: Rankine, *Trans. RSE* XX, art. X, art. (41.), p. 205–206, first printing (IMG). Type D. Ledger L-R15; event E10. "No date of the exchange is printed; the medium (letter or talk) is not stated" (ledger note).
+[^177-12]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/205), art. X, art. (41.), p. 205–206, first printing (IMG). Type D. Ledger L-R15; event E10. "No date of the exchange is printed; the medium (letter or talk) is not stated" (ledger note).
 
-[^177-13]: Rankine, *Trans. RSE* XX, art. X, p. 205: "(Read 21st April 1851.)" (IMG). Type D. Ledger L-R14. Art. IX, "On the Power and Economy of Single-Acting Expansive Steam-Engines, being a Supplement to the Fourth Section of a Paper on the Mechanical Action of Heat", *Trans. RSE* XX, art. IX, p. 195–204, "(Read 21st April 1851.)": OCR of leaf 225 only (REPORT 5.3, note on art. IX). 21 April 1851 was a Monday (computed by this book).
+[^177-13]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/205), art. X, p. 205: "(Read 21st April 1851.)" (IMG). Type D. Ledger L-R14. Art. IX, "On the Power and Economy of Single-Acting Expansive Steam-Engines, being a Supplement to the Fourth Section of a Paper on the Mechanical Action of Heat", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/195), art. IX, p. 195–204, "(Read 21st April 1851.)": OCR of leaf 225 only (REPORT 5.3, note on art. IX). 21 April 1851 was a Monday (computed by this book).
 
-[^177-14]: Thomson, *Trans. RSE* XX, art. XVI, p. 289: "(Read 21st April 1851.)" (IMG). Type D. Ledger L-T2. The reprint of 1882 (p. 210, IMG) heads it "Part IV." and gives "April 17, 1851" in a footnote: not resolved (CH17-PLAN §6).
+[^177-14]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/289), art. XVI, p. 289: "(Read 21st April 1851.)" (IMG). Type D. Ledger L-T2. The reprint of 1882 (p. 210, IMG) heads it "Part IV." and gives "April 17, 1851" in a footnote: not resolved (CH17-PLAN §6).
 
-[^177-15]: Thomson, *Trans. RSE* XX, art. XV, §30, p. 274, eq. (10), first printing (IMG); taken from "(11) of § 49 of my former paper". Type D. REPORT 5.2, p. 274 block (the derivation is the agent's check; this book writes it out). No ledger row.
+[^177-15]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/274), art. XV, §30, p. 274, eq. (10), first printing (IMG); taken from "(11) of § 49 of my former paper". Type D. REPORT 5.2, p. 274 block (the derivation is the agent's check; this book writes it out). No ledger row.
 
-[^177-16]: Thomson, *Trans. RSE* XX, art. XV, §42, p. 280, eq. (11) to (13), first printing (IMG). Type D. REPORT 5.2, flags at p. 280 (misprint "(1) and (2)"; (12) and (13) for $H = 1$). CH17-PLAN §6.
+[^177-16]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/280), art. XV, §42, p. 280, eq. (11) to (13), first printing (IMG). Type D. REPORT 5.2, flags at p. 280 (misprint "(1) and (2)"; (12) and (13) for $H = 1$). CH17-PLAN §6.
 
-[^177-17]: Rankine, *Trans. RSE* XX, art. X, art. (39.), p. 205, first printing (IMG). Type D. REPORT 5.3, paper 3, p. 205 block, with the gap "it is obvious".
+[^177-17]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/205), art. X, art. (39.), p. 205, first printing (IMG). Type D. REPORT 5.3, paper 3, p. 205 block, with the gap "it is obvious".
 
-[^177-18]: Rankine, *Trans. RSE* XX, art. X, art. (42.), p. 206, first printing (IMG). Type D. REPORT 5.3, paper 3, p. 206 block. For $\kappa = Cn\mu b$: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", *Trans. RSE* XX, Part I, art. VII (read 4 February 1850), p. 152 and p. 160.
+[^177-18]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/206), art. X, art. (42.), p. 206, first printing (IMG). Type D. REPORT 5.3, paper 3, p. 206 block. For $\kappa = Cn\mu b$: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/152), Part I, art. VII (read 4 February 1850), p. 152 and p. 160.
 
-[^177-19]: Rankine, *Trans. RSE* XX, art. X, art. (43.), p. 206, and Plate VIII, fig. 2 (leaf 242), first printing (IMG). Type D. REPORT 5.3, paper 3, p. 206 block and plate. The page refers to "Equation (6.) of Section Fourth"; (6.) is in the First Section (p. 161): misprint (REPORT 5.3).
+[^177-19]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/206), art. X, art. (43.), p. 206, and Plate VIII, fig. 2 (leaf 242), first printing (IMG). Type D. REPORT 5.3, paper 3, p. 206 block and plate. The page refers to "Equation (6.) of Section Fourth"; (6.) is in the First Section (p. 161): misprint (REPORT 5.3).
 
-[^177-20]: Rankine, *Trans. RSE* XX, Part I, art. VII (read 4 February 1850), p. 163, eq. (10.), (11.) (IMG; REPORT 5.3, paper 1). Type D. The limits of the integral: REPORT 5.3, step at (10.).
+[^177-20]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/163), Part I, art. VII (read 4 February 1850), p. 163, eq. (10.), (11.) (IMG; REPORT 5.3, paper 1). Type D. The limits of the integral: REPORT 5.3, step at (10.).
 
-[^177-21]: Rankine, *Trans. RSE* XX, art. X, p. 207, eq. (a) to (d), (64.), (65.), first printing (IMG). Type D. REPORT 5.3, paper 3, p. 207 block (assumption on $\mathfrak{k}$; the subscript A of $V$ in the fourth operation is not printed). The paper of 1850 on $\mathfrak{k}$: p. 161–162.
+[^177-21]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/207), art. X, p. 207, eq. (a) to (d), (64.), (65.), first printing (IMG). Type D. REPORT 5.3, paper 3, p. 207 block (assumption on $\mathfrak{k}$; the subscript A of $V$ in the fourth operation is not printed). The paper of 1850 on $\mathfrak{k}$: p. 161–162.
 
-[^177-22]: Rankine, *Trans. RSE* XX, art. X, p. 208, eq. (66.) and text, first printing (IMG). Type D. REPORT 5.3, paper 3, p. 208 block. No ledger row for the formula; inventory row R4 (REPORT 5.3, summary item 4).
+[^177-22]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/208), art. X, p. 208, eq. (66.) and text, first printing (IMG). Type D. REPORT 5.3, paper 3, p. 208 block. No ledger row for the formula; inventory row R4 (REPORT 5.3, summary item 4).
 
-[^177-23]: Rankine, *Trans. RSE* XX, Part I, art. VII (read 4 February 1850), p. 166, after eq. (19.) (IMG). Type D. REPORT 5.3, paper 1.
+[^177-23]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/166), Part I, art. VII (read 4 February 1850), p. 166, after eq. (19.) (IMG). Type D. REPORT 5.3, paper 1.
 
-[^177-24]: Thomson, *Trans. RSE* XX, art. XV, §9, p. 264 (Prop. II, quoted in full) and §13, p. 265–266, first printing (IMG). Type D. REPORT 5.2. Prop. II is (17.101), proved from the axiom (17.102) in §17.6.
+[^177-24]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/264), art. XV, §9, p. 264 (Prop. II, quoted in full) and §13, p. 265–266, first printing (IMG). Type D. REPORT 5.2. Prop. II is (17.101), proved from the axiom (17.102) in §17.6.
 
-[^177-25]: Rankine, *Trans. RSE* XX, art. X, p. 208, footnote *, first printing (IMG; digits and "Prom" read on a crop of the full-size image). Type D. Ledger L-R17. The footnote names no paper of Joule.
+[^177-25]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/208), art. X, p. 208, footnote *, first printing (IMG; digits and "Prom" read on a crop of the full-size image). Type D. Ledger L-R17. The footnote names no paper of Joule.
 
-[^177-26]: Rankine, *Trans. RSE* XX, art. X, art. (44.), p. 208, first printing (IMG). Type D. Ledger L-R16.
+[^177-26]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/208), art. X, art. (44.), p. 208, first printing (IMG). Type D. Ledger L-R16.
 
-[^177-27]: Thomson, *Trans. RSE* XX, art. XV, §39, supplementary table, p. 279, row 140/30: ∫μ dt = 439·9, duty 377, 1 − R = ·271 (IMG). Type D. REPORT 5.2 (script check_tables.py recomputes the table). The inputs come from Table II of Thomson 1849 (D16.1), not opened by the agent.
+[^177-27]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/279), art. XV, §39, supplementary table, p. 279, row 140/30: ∫μ dt = 439·9, duty 377, 1 − R = ·271 (IMG). Type D. REPORT 5.2 (script check_tables.py recomputes the table). The inputs come from Table II of Thomson 1849 (D16.1), not opened by the agent.
 
-[^177-28]: Rankine, *Trans. RSE* XX, Part II, art. IX, art. (36.), p. 198, and table, p. 200 (IMG of leaves 228 and 230; the rest of art. IX is OCR only). Type D. REPORT 5.3, note on art. IX. Ledger L-R20 (Pambour, 1850 paper, p. 180). The publication of Wicksteed of 1841 was not opened (frame D4/13.1).
+[^177-28]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/198), Part II, art. IX, art. (36.), p. 198, and table, p. 200 (IMG of leaves 228 and 230; the rest of art. IX is OCR only). Type D. REPORT 5.3, note on art. IX. Ledger L-R20 (Pambour, 1850 paper, p. 180). The publication of Wicksteed of 1841 was not opened (frame D4/13.1).
 
-[^177-29]: Rankine, *Trans. RSE* XX, art. X, art. (45.), p. 208–209, and the table of p. 209, first printing (IMG). Type D. REPORT 5.3, paper 3, p. 209 block.
+[^177-29]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/208), art. X, art. (45.), p. 208–209, and the table of p. 209, first printing (IMG). Type D. REPORT 5.3, paper 3, p. 209 block.
 
-[^177-30]: Rankine, *Trans. RSE* XX, art. X, p. 209–210, first printing (IMG). Type D. REPORT 5.3, paper 3, p. 210 block (check C13 of the agent).
+[^177-30]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/209), art. X, p. 209–210, first printing (IMG). Type D. REPORT 5.3, paper 3, p. 210 block (check C13 of the agent).
 
-[^177-31]: Thomson, *Trans. RSE* XX, art. XVI, §1, p. 289, first printing (IMG); Joule's paper: *Phil. Mag.* ser. 3, vol. 26 (May 1845), p. 369 (cited by Thomson; not opened). Type D.
+[^177-31]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/289), art. XVI, §1, p. 289, first printing (IMG); Joule's paper: *Phil. Mag.* ser. 3, vol. 26 (May 1845), p. 369 (cited by Thomson; not opened). Type D.
 
-[^177-32]: Thomson, *Trans. RSE* XX, art. XVI, footnote * of p. 290, first printing (IMG). Type D.
+[^177-32]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/290), art. XVI, footnote * of p. 290, first printing (IMG). Type D.
 
-[^177-33]: Thomson, *Trans. RSE* XX, art. XVI, §12–§13, p. 294–295, first printing (IMG). Type D. REPORT 5.2.
+[^177-33]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/294), art. XVI, §12–§13, p. 294–295, first printing (IMG). Type D. REPORT 5.2.
 
-[^177-34]: Thomson, *Trans. RSE* XX, art. XVI, §14, p. 295, eq. (e), first printing (IMG). Type D. REPORT 5.2.
+[^177-34]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/295), art. XVI, §14, p. 295, eq. (e), first printing (IMG). Type D. REPORT 5.2.
 
-[^177-35]: Thomson, *Trans. RSE* XX, art. XVI, p. 296, eq. (f), (5), (6), (III.), first printing (IMG). Type D. REPORT 5.2 (script check_alg.py).
+[^177-35]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/296), art. XVI, p. 296, eq. (f), (5), (6), (III.), first printing (IMG). Type D. REPORT 5.2 (script check_alg.py).
 
-[^177-36]: Thomson, *Trans. RSE* XX, art. XVI, §17, §18, §20, p. 296–298, eq. (7), first printing (IMG). Type D. REPORT 5.2.
+[^177-36]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/296), art. XVI, §17, §18, §20, p. 296–298, eq. (7), first printing (IMG). Type D. REPORT 5.2.
 
-[^177-37]: Thomson, *Trans. RSE* XX, art. XVI, §6, p. 291, first printing (IMG). Type D.
+[^177-37]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/291), art. XVI, §6, p. 291, first printing (IMG). Type D.
 
-[^177-38]: S. P. Thompson, *The Life of William Thomson, Baron Kelvin of Largs* (London 1910), vol. 1, p. 225 (IMG). Type H (the biographer's summary of the notebook). LIVES.md, Thomson timeline. The lives agent flags the date with a check: Thomson's letter to Joule on this subject was printed in November or December 1850 (event E5). Not resolved.
+[^177-38]: S. P. Thompson, [*The Life of William Thomson, Baron Kelvin of Largs*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/225) (London 1910), vol. 1, p. 225 (IMG). Type H (the biographer's summary of the notebook). LIVES.md, Thomson timeline. The lives agent flags the date with a check: Thomson's letter to Joule on this subject was printed in November or December 1850 (event E5). Not resolved.
 
-[^177-39]: W. Thomson, "Note on the Effect of Fluid Friction in drying Steam which issues from a High-pressure Boiler through a small Orifice into the open Air", *Phil. Mag.* ser. 4, vol. 1, No. 6 (June 1851), p. 474, signed "London, May 10, 1851", first printing (IMG). Type D. Event E11; ledger L-V2. The republication of Clausius's article (*Phil. Mag.* ser. 4, vol. 1, p. 398 ff.) is known from OCR only.
+[^177-39]: W. Thomson, "Note on the Effect of Fluid Friction in drying Steam which issues from a High-pressure Boiler through a small Orifice into the open Air", [*Phil. Mag.* ser. 4, vol. 1](https://archive.org/details/londonedinburghp01maga/page/474), No. 6 (June 1851), p. 474, signed "London, May 10, 1851", first printing (IMG). Type D. Event E11; ledger L-V2. The republication of Clausius's article ([*Phil. Mag.* ser. 4, vol. 1](https://archive.org/details/londonedinburghp01maga/page/398), p. 398 ff.) is known from OCR only.
 
-[^178-2]: W. Thomson, "Note on the Effect of Fluid Friction in drying Steam which issues from a High-pressure Boiler through a small Orifice into the open Air", *The London, Edinburgh and Dublin Philosophical Magazine* ser. 4, vol. 1, No. 6 (June 1851), p. 474, signed "London, May 10, 1851." First printing, IMG (lives report, batch 15d; seen by the main agent). Type D. Tie event E11 (direction 2); ledger L-V2. The record marks an omission ("…") between the first passage and the passage on Clausius. The footnote date "December 1850" is read in EVIDENCE.md (REPORT 5.4, batch 15d) only; LEDGER.md E11 calls it "a different note on p. 474, not re-read".
+[^178-2]: W. Thomson, "Note on the Effect of Fluid Friction in drying Steam which issues from a High-pressure Boiler through a small Orifice into the open Air", [*The London, Edinburgh and Dublin Philosophical Magazine* ser. 4, vol. 1](https://archive.org/details/londonedinburghp01maga/page/474), No. 6 (June 1851), p. 474, signed "London, May 10, 1851." First printing, IMG (lives report, batch 15d; seen by the main agent). Type D. Tie event E11 (direction 2); ledger L-V2. The record marks an omission ("…") between the first passage and the passage on Clausius. The footnote date "December 1850" is read in EVIDENCE.md (REPORT 5.4, batch 15d) only; LEDGER.md E11 calls it "a different note on p. 474, not re-read".
 
-[^178-3]: "M. R. Clausius on the Deportment of Vapour during its Expansion", *Phil. Mag.* ser. 4, vol. 1 (May 1851), p. 398 ff. OCR of the table of contents and the running heads only; the page images of p. 398–402 were not opened (lives report, batch 15d; CH17-FRAME Part 7, item 16). Type D (OCR only).
+[^178-3]: "M. R. Clausius on the Deportment of Vapour during its Expansion", [*Phil. Mag.* ser. 4, vol. 1](https://archive.org/details/londonedinburghp01maga/page/398) (May 1851), p. 398 ff. OCR of the table of contents and the running heads only; the page images of p. 398–402 were not opened (lives report, batch 15d; CH17-FRAME Part 7, item 16). Type D (OCR only).
 
-[^178-4]: R. Clausius, "Ueber das Verhalten des Dampfes bei der Ausdehnung unter verschiedenen Umständen", *Annalen der Physik und Chemie* Bd. 82 (1851), No. 2 (closed 17 February 1851, OCR of the index), p. 263–273. First printing, all 11 pages IMG (REPORT 5.1, page map 4.3). Type D. The page range p. 263–274: CH17-PLAN §9 and the lives report (batch 15e); CH17-FRAME Part 7, item 7.
+[^178-4]: R. Clausius, "Ueber das Verhalten des Dampfes bei der Ausdehnung unter verschiedenen Umständen", [*Annalen der Physik und Chemie* Bd. 82 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_82_2/page/263), No. 2 (closed 17 February 1851, OCR of the index), p. 263–273. First printing, all 11 pages IMG (REPORT 5.1, page map 4.3). Type D. The page range p. 263–274: CH17-PLAN §9 and the lives report (batch 15e); CH17-FRAME Part 7, item 7.
 
 [^178-5]: J. C. Poggendorff, *Biographisch-literarisches Handwörterbuch zur Geschichte der exacten Wissenschaften*, Bd. 1 (Leipzig 1863), col. 454–455 (OCR): "vorher Lehrer d. Physik an d. Artillerie-Schule zu Berlin u. Privatdocent an d. Univ. daselbst" (translation by this book: "before that teacher of physics at the Artillery School in Berlin and Privatdocent at the University there"). Type D. The dates of the two posts (25 September 1850; December 1850, in three sources with three days) are in §17.3.
 
-[^178-6]: Clausius, *Annalen* Bd. 82 (1851), p. 263 (IMG), with footnotes 1) and 2). Type D. Ledger L-C9.
+[^178-6]: Clausius, [*Annalen* Bd. 82 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_82_2/page/263), p. 263 (IMG), with footnotes 1) and 2). Type D. Ledger L-C9.
 
 [^178-7]: LEDGER.md, "Judgement in print and use of work (not ties)", entry Clausius → Rankine, 1851, and Rankine → Clausius, 14 September 1850: "the pair is not a tie, because neither writes against the other." Type H (a classification of the ledger).
 
-[^178-8]: Clausius, *Annalen* Bd. 82 (1851), p. 263–264 (IMG). Type D. Tie event E11 (direction 1); ledger L-V2. The clause before "so scheint er doch" is not in the record.
+[^178-8]: Clausius, [*Annalen* Bd. 82 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_82_2/page/263), p. 263–264 (IMG). Type D. Tie event E11 (direction 1); ledger L-V2. The clause before "so scheint er doch" is not in the record.
 
-[^178-9]: Clausius, *Annalen* Bd. 82 (1851), p. 264–265 (IMG). Type D. REPORT 5.1, page map 4.3. The description of the three cases is the agent's summary of p. 264, not a quote.
+[^178-9]: Clausius, [*Annalen* Bd. 82 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_82_2/page/264), p. 264–265 (IMG). Type D. REPORT 5.1, page map 4.3. The description of the three cases is the agent's summary of p. 264, not a quote.
 
-[^178-10]: Clausius, *Annalen* Bd. 82 (1851), p. 265–266 (IMG); (33.) repeated with the footnote "A. a. O. S. 521". Type D. REPORT 5.1, page map 4.3 (the agent's quadrature: 51.97 and 74.70; trapezoid 52.26/75.66; midpoint 51.82/74.22).
+[^178-10]: Clausius, [*Annalen* Bd. 82 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_82_2/page/265), p. 265–266 (IMG); (33.) repeated with the footnote "A. a. O. S. 521". Type D. REPORT 5.1, page map 4.3 (the agent's quadrature: 51.97 and 74.70; trapezoid 52.26/75.66; midpoint 51.82/74.22).
 
-[^178-11]: Clausius, *Annalen* Bd. 82 (1851), p. 266 (Joule cited), p. 268 (eq. (2.), [p268-a]), p. 269 (eq. (3.), (4.); footnote "A. a. O. S. 544", checked on a crop). IMG. Type D. Joule's paper was not opened.
+[^178-11]: Clausius, [*Annalen* Bd. 82 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_82_2/page/266), p. 266 (Joule cited), p. 268 (eq. (2.), [p268-a]), p. 269 (eq. (3.), (4.); footnote "A. a. O. S. 544", checked on a crop). IMG. Type D. Joule's paper was not opened.
 
-[^178-12]: Clausius, *Annalen* Bd. 82 (1851), p. 270–272 (IMG); errata of Bd. 82 (index). Type D. REPORT 5.1, page map 4.3, blocks "p. 270–271" and "p. 272".
+[^178-12]: Clausius, [*Annalen* Bd. 82 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_82_2/page/270), p. 270–272 (IMG); errata of Bd. 82 (index). Type D. REPORT 5.1, page map 4.3, blocks "p. 270–271" and "p. 272".
 
-[^178-13]: Clausius, *Annalen* Bd. 82 (1851), p. 267 and p. 273 (IMG). Type D. Ledger L-C10.
+[^178-13]: Clausius, [*Annalen* Bd. 82 (1851)](https://archive.org/details/sim_annalen-der-physik_1851_82_2/page/267), p. 267 and p. 273 (IMG). Type D. Ledger L-C10.
 
-[^178-14]: W. Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", *Transactions of the Royal Society of Edinburgh* XX, Part II, art. XV (read 17 March 1851), §58, p. 286–287. First printing, IMG. Type D. REPORT 5.2, page map p. 286–287 (the misprint in $L$; check_h.py).
+[^178-14]: W. Thomson, "On the Dynamical Theory of Heat, with numerical results deduced from Mr Joule's equivalent of a Thermal Unit, and M. Regnault's Observations on Steam", [*Transactions of the Royal Society of Edinburgh* XX](https://archive.org/details/transactionsofro20royal/page/286), Part II, art. XV (read 17 March 1851), §58, p. 286–287. First printing, IMG. Type D. REPORT 5.2, page map p. 286–287 (the misprint in $L$; check_h.py).
 
-[^178-15]: Thomson, *Trans. RSE* XX, art. XV, §59, p. 287 (IMG). Type D. Ledger rows of REPORT 5.2 (source line "art. XV, §59, p. 287").
+[^178-15]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/287), art. XV, §59, p. 287 (IMG). Type D. Ledger rows of REPORT 5.2 (source line "art. XV, §59, p. 287").
 
-[^178-16]: Thomson, *Trans. RSE* XX, art. XV, §60, p. 287–288 (IMG). Type D. Ledger L-T9.
+[^178-16]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/287), art. XV, §60, p. 287–288 (IMG). Type D. Ledger L-T9.
 
-[^178-17]: Thomson, *Trans. RSE* XX, art. XV, footnote * to §60, p. 287 (IMG). Type D. Ledger L-T10. The footnote is absent from *Mathematical and Physical Papers* vol. 1 (1882), p. 209 (IMG).
+[^178-17]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/287), art. XV, footnote * to §60, p. 287 (IMG). Type D. Ledger L-T10. The footnote is absent from [*Mathematical and Physical Papers* vol. 1](https://archive.org/details/india.history.resource.92752) (1882), p. 209 (IMG).
 
-[^178-18]: Thomson, *Trans. RSE* XX, art. XV, §33, p. 275–276 (IMG). Type D.
+[^178-18]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/275), art. XV, §33, p. 275–276 (IMG). Type D.
 
-[^178-19]: Thompson, *Life*, vol. 1, p. 226 (IMG). Type H. CH17-PLAN §9, row 6 June 1851.
+[^178-19]: [Thompson, *Life*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/226), vol. 1, p. 226 (IMG). Type H. CH17-PLAN §9, row 6 June 1851.
 
-[^178-20]: W. J. M. Rankine, "On the Mechanical Theory of Heat", *Phil. Mag.* ser. 4, vol. 2, No. 8 (July 1851), p. 61–65 (IMG); covering letter p. 61; footnote p. 65, "W. J. M. R. London, June 7, 1851." First printing of the English text. Type D.
+[^178-20]: W. J. M. Rankine, "On the Mechanical Theory of Heat", [*Phil. Mag.* ser. 4, vol. 2](https://archive.org/details/londonedinburghd02lond/page/61), No. 8 (July 1851), p. 61–65 (IMG); covering letter p. 61; footnote p. 65, "W. J. M. R. London, June 7, 1851." First printing of the English text. Type D.
 
-[^178-21]: Thompson, *Life*, vol. 1, p. 226 (IMG; line ends cut at the gutter). Type H. Tie event E18. Return on 11 August 1851: same page.
+[^178-21]: [Thompson, *Life*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/226), vol. 1, p. 226 (IMG; line ends cut at the gutter). Type H. Tie event E18. Return on 11 August 1851: same page.
 
-[^178-22]: R. Clausius, "Reply to a Note from Mr. W. Thomson on the Effect of Fluid Friction, &c., which appears in the June Number of the Philosophical Magazine", *Phil. Mag.* ser. 4, vol. 2 (August 1851), p. 139 (IMG, leaf 153 of `londonedinburghd02lond`). Type D. Tie event E11 (direction 3). The text is Clausius's English as printed; the record marks an omission ("[…]").
+[^178-22]: R. Clausius, "Reply to a Note from Mr. W. Thomson on the Effect of Fluid Friction, &c., which appears in the June Number of the Philosophical Magazine", [*Phil. Mag.* ser. 4, vol. 2](https://archive.org/details/londonedinburghd02lond/page/139) (August 1851), p. 139 (IMG, leaf 153 of `londonedinburghd02lond`). Type D. Tie event E11 (direction 3). The text is Clausius's English as printed; the record marks an omission ("[…]").
 
-[^178-23]: W. Thomson, "Second Note on the Effect of Fluid Friction in drying Steam which issues from a High-pressure Boiler into the open Air", *Phil. Mag.* ser. 4, vol. 2, p. 273 (IMG, leaf 287). Type D. Tie event E11 (direction 4). The month of the number: not read (CH17-PLAN §9).
+[^178-23]: W. Thomson, "Second Note on the Effect of Fluid Friction in drying Steam which issues from a High-pressure Boiler into the open Air", [*Phil. Mag.* ser. 4, vol. 2](https://archive.org/details/londonedinburghd02lond/page/273), p. 273 (IMG, leaf 287). Type D. Tie event E11 (direction 4). The month of the number: not read (CH17-PLAN §9).
 
-[^178-24]: LEDGER.md, tie event E11 ("four documents in both directions"; the ledger dates the set "May to autumn 1851" and adds "month of the second note not read", so this book gives no month for the fourth document; "the dispute is on steam physics, not on priority") and E17 (*Phil. Mag.* ser. 4, vol. 11 (1856), Clausius p. 389 and Thomson p. 447; the two quotes are those of LEDGER.md E17, status IMG; the ledger gives the dates 20 March to 12 May 1856 for the event and does not say which document carries which date; the place of writing of the two documents is not in the record). Type D. Ledger L-V2.
+[^178-24]: LEDGER.md, tie event E11 ("four documents in both directions"; the ledger dates the set "May to autumn 1851" and adds "month of the second note not read", so this book gives no month for the fourth document; "the dispute is on steam physics, not on priority") and E17 ([*Phil. Mag.* ser. 4, vol. 11](https://archive.org/details/londonedinburghp11maga/page/389) (1856), Clausius p. 389 and Thomson p. 447; the two quotes are those of LEDGER.md E17, status IMG; the ledger gives the dates 20 March to 12 May 1856 for the event and does not say which document carries which date; the place of writing of the two documents is not in the record). Type D. Ledger L-V2.
 
-[^178-25]: Thompson, *Life*, vol. 1, p. 231 (IMG; the date line of the letter, p. 230, OCR). Type D (letter of 7 June 1852 printed in 1910). Tie event E16. The dates 14 to 24 May 1852 are computed in the ledger from the letter.
+[^178-25]: [Thompson, *Life*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/231), vol. 1, p. 231 (IMG; the date line of the letter, p. 230, OCR). Type D (letter of 7 June 1852 printed in 1910). Tie event E16. The dates 14 to 24 May 1852 are computed in the ledger from the letter.
 
-[^178-26]: W. Thomson, *Mathematical and Physical Papers* vol. 1 (Cambridge 1882), p. 209, a note marked as added on 26 June 1852 in the reprint in the *Philosophical Magazine* (IMG of the 1882 reprint; the 1852 printing was not opened). Type D for the reprint. REPORT 5.2, comparison of the reprint with the first printing. CH17-PLAN §6, item (2).
+[^178-26]: W. Thomson, [*Mathematical and Physical Papers* vol. 1](https://archive.org/details/india.history.resource.92752) (Cambridge 1882), p. 209, a note marked as added on 26 June 1852 in the reprint in the *Philosophical Magazine* (IMG of the 1882 reprint; the 1852 printing was not opened). Type D for the reprint. REPORT 5.2, comparison of the reprint with the first printing. CH17-PLAN §6, item (2).
 
 [^178-27]: LEDGER.md, tie events E5 to E12 and "No tie found (searched)"; CH17-PLAN §4. Type D for each event as the ledger gives it. The documents of the events are in the notes 172-2 (E8), 174-23 (E6), 175-3 (E7), 175-27 (E5), 177-12 (E10), 178-2 (E11) and 173-15 (E12); the absences are in the notes 171-39, 174-5 and 175-8, type H.
 
