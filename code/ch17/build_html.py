@@ -1,0 +1,54 @@
+"""Build ch17/chapter17.html (dark, MathJax) from ch17/chapter17.md.
+Usage: python code/ch17/build_html.py
+Math in $$...$$ and $...$ is protected from Markdown, then emitted as \\[...\\] and \\(...\\).
+"""
+import html, re, sys, pathlib
+import markdown
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+src = (ROOT / "ch17" / "chapter17.md").read_text(encoding="utf-8")
+
+store = []
+def keep(tex, display):
+    store.append((tex, display))
+    return f"MATHX{len(store)-1}X"
+
+# ponytail: regex math protection; a literal $ in prose must be written \$ .
+src = src.replace(r"\$", "DOLLARX")
+src = re.sub(r"\$\$(.+?)\$\$", lambda m: keep(m.group(1), True), src, flags=re.S)
+src = re.sub(r"(?<![\\$])\$([^\n$]+?)\$", lambda m: keep(m.group(1), False), src)
+src = re.sub(r"<!--.*?-->", "", src, flags=re.S)
+
+body = markdown.markdown(src, extensions=["footnotes", "tables", "toc", "attr_list"],
+                         extension_configs={"toc": {"toc_depth": "2-2"}})
+def put(m):
+    tex, disp = store[int(m.group(1))]
+    t = html.escape(tex.strip(), quote=False)
+    return f"\\[{t}\\]" if disp else f"\\({t}\\)"
+body = re.sub(r"MATHX(\d+)X", put, body).replace("DOLLARX", "$")
+# A display equation alone in a paragraph: drop the <p> wrapper.
+body = re.sub(r"<p>\s*(\\\[.*?\\\])\s*</p>", r"\1", body, flags=re.S)
+
+page = f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><title>Chapter 17. Two laws</title>
+<style>
+body{{background:#0f172a;color:#e2e8f0;font:17px/1.65 Georgia,'Times New Roman',serif;max-width:52rem;margin:2rem auto;padding:0 1.2rem}}
+h1,h2,h3{{font-family:system-ui,sans-serif;color:#fb923c;line-height:1.25}} h2{{border-top:1px solid #334155;padding-top:1.2rem;margin-top:2.5rem}}
+h3{{color:#2dd4bf}} a{{color:#2dd4bf}} p,li{{color:#cbd5e1}}
+table{{border-collapse:collapse;margin:1rem 0;font-size:.9em;display:block;overflow-x:auto}} th,td{{border:1px solid #334155;padding:.35rem .55rem;vertical-align:top}} th{{background:#1e293b}}
+blockquote{{background:#1e293b;border-left:3px solid #fb923c;margin:1rem 0;padding:.5rem 1rem}}
+.footnote{{font-size:.88em;color:#94a3b8;border-top:1px solid #334155;margin-top:3rem}} code{{color:#fbbf24}}
+mjx-container[display="true"]{{overflow-x:auto;overflow-y:hidden}}
+</style>
+<script>window.MathJax={{tex:{{inlineMath:[['\\\\(','\\\\)']],displayMath:[['\\\\[','\\\\]']],tags:'none'}},svg:{{fontCache:'global'}}}};</script>
+<script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+</head><body>
+{body}
+</body></html>
+"""
+out = ROOT / "ch17" / "chapter17.html"
+out.write_text(page, encoding="utf-8")
+left = len(re.findall(r"MATHX\d+X", page))
+assert left == 0, "unrestored math"
+print(f"wrote {out} ({len(page)} bytes, {len(store)} math items) PASS")
