@@ -1,4 +1,11 @@
-# Checks of chapter 17 (step 8, assembly), 2026-12-10
+# Checks of chapter 17 (step 8, assembly, and the repairs after REVIEW-CODEX.md), 2026-12-10
+
+**Run after the repairs (FIXES.md), 2026-12-10.** All 26 scripts below were run again from ROOT with `python -B` (`PYTHONUTF8=1`, `PYTHONDONTWRITEBYTECODE=1`) on the repaired `chapter17.md`; each exited 0 and printed PASS. New script: `code/ch17/fix_checks.py`, PASS (141 checks). `xref_check.py` now reports 124 tags, 108 cited numbers, 55 section flags, 308 notes, 467 note uses, and the same three skipped hits inside quotes. `build_html.py` wrote `ch17/chapter17.html` (584004 bytes, 3682 math items).
+
+What tests the chapter text: only `fix_checks.py` and `xref_check.py` read `ch17/chapter17.md`. The `ep17*` check scripts still read the episode drafts `ch17/ep17k.md`, which are superseded and were not changed; their PASS shows that the algebra and numbers inside the scripts hold, not that the printed chapter agrees with them. `fix_checks.py` closes this gap for the repaired statements: for each it asserts that the old printed text is absent, that the new printed text is present, and that the printed expression or number is right.
+
+The table below is the run of the assembly (before the repairs); the results after the repairs are the same, except the counts given above.
+
 
 Each script was run from ROOT with `python` (environment `PYTHONUTF8=1`). The `ep17*` check scripts read the episode files `ch17/ep17k.md`, which the assembly did not change; the edits of step 8 are in `ch17/chapter17.md` only. All 22 scripts of the episodes and the frame also printed PASS before the assembly (baseline run).
 
@@ -29,6 +36,7 @@ Each script was run from ROOT with `python` (environment `PYTHONUTF8=1`). The `e
 | `code/ch17/problems.py` | PASS | PASS (52 checks) |
 | `code/ch17/xref_check.py` | PASS | PASS (124 tags, 108 cited numbers, 51 section flags, 308 notes, 464 note uses) |
 | `code/ch17/build_html.py` | PASS | wrote ch17/chapter17.html (567403 bytes, 3506 math items) PASS |
+| `code/ch17/fix_checks.py` (after the repairs) | PASS | PASS (141 checks) |
 
 `code/ch17/assemble.py` built the first draft of `chapter17.md` (PASS); it refuses to overwrite the edited file without `--force`.
 
