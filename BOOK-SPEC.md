@@ -102,7 +102,7 @@ Decision: the default below, plus four points. Third person; no "we" in the hist
 ## 12. Format and method
 
 - Reader surface: dark HTML with MathJax, numbered equations, one file for each chapter, as in the other book. Internal files are Markdown.
-- A reviewer on a different model derives each result first and then compares; it opens the sources of the history claims (design 3.6 rule 10, 3.12). **Not set up yet.**
+- A reviewer on a different model derives each result first and then compares; it opens the sources of the history claims (design 3.6 rule 10, 3.12). Codex CLI, tested in the eighth session (see `HANDOFF.md` gate 7).
 - The acceptance check of design 3.12 applies to each chapter.
 
 ## 13. Order of work

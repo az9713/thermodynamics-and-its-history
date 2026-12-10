@@ -73,7 +73,9 @@ Questions (both answered):
 
 ## Next task
 
-**Step 6 for chapter 17 is done, and the user accepted the plan of 8 episodes on 2026-12-09 ("accept. do not make the 8 episodes read like disjointed."). START HERE: step 8, the text of chapter 17. Before the first text, decide and state the three open points below (prose voice, reviewer, backup); ask at most one question in one turn.** Read `CH17-PLAN.md` first, section 10 above all: it is the design that makes the 8 episodes one story. Explain in plain words.
+**Step 6 for chapter 17 is done, and the user accepted the plan of 8 episodes on 2026-12-09 ("accept. do not make the 8 episodes read like disjointed."). START HERE: step 8, the text of chapter 17. The three open points (prose voice, reviewer, backup) were closed in the eighth session: see gate 7. Ninth session: the agent proposed the sub-steps 8.1 to 8.5 (below) and asked the user to start 8.1.**
+
+Step 8 sub-steps (main agent's plan, ninth session): 8.1 the chapter frame (opening question, one notation table for the three authors, the results of chapters 13 to 16 stated exactly), file `CH17-FRAME.md`; 8.2 the episodes in time order, one opus agent at a time, each reads the end of the episode before it; 8.3 a SymPy check for each derivation, in `code/ch17/`; 8.4 the Codex review (derive first, then compare; the 7-join check of `CH17-PLAN.md` section 10); 8.5 the dark HTML file, then the user reads it. Read `CH17-PLAN.md` first, section 10 above all: it is the design that makes the 8 episodes one story. Explain in plain words.
 
 Step 8 in short: write chapter 17 from the page maps in `EVIDENCE.md` Part 5 (REPORT 5.1 to 5.3; find a page with `grep -n "^p. 503" EVIDENCE.md`) and from `CH17-PLAN.md`, `LEDGER.md`, `LIVES.md`. Read the skills `stem-textbook`, `rigorous-explainer` and `science-editor` first. Section 5 of `CH17-PLAN.md` lists 8 proofs that the text must add and 4 numbers that have two values. Give the long reading to subagents on opus or sonnet; keep the main context small.
 
@@ -101,7 +103,7 @@ Gates that the plan did not name (the agent found them on 2026-12-09):
 5. **DONE, see "Next task" (pass for public-domain sources, fail for editions in copyright).** **Source access test.** Two search tools failed in the second session (archive.org search-inside, Google Books API). It is not known if the agent can open the original papers and letters in full. Test it in step 5 with 3 sources. If it fails, E4 and T fail.
 6. **DONE, see "Plan step 5 result" (`a` = 24 of 32 by map text, 7 of 32 with quotes).** **Early tie search** for the 10 core persons with no tie event (`BOOK-DESIGN.md` 3.8). `a` is 0.53 against a limit of 0.5. Run it with step 5, not after it.
 7. **The reviewer on a different model: Codex CLI works (tested 2026-12-09, eighth session).** codex-cli 0.160.1, logged in with ChatGPT, not on PATH: call `& "$env:APPDATA\npm\codex.cmd" exec --skip-git-repo-check -s read-only "<prompt>"` in PowerShell. A one-word test took more than 180 s but returned "OK", exit code 0. Run it in the background. Prose voice: decided, see `BOOK-SPEC.md` section 10. Backup (gate 8): DONE, local git plus a private GitHub copy (see "Storage").
-8. **Backup.** The folder is not a git repository and has no remote copy. Ask the user before `git init`.
+8. **Backup. DONE (eighth session):** local git plus a private GitHub copy (see "Storage").
 9. **Size and cost.** The Carroll project has 649,406 words in 75 chapters. This book also has 32 full lives. The user decides on the full run after the sample chapter.
 
 **Plan order: ANSWERED 2026-12-09, the user chose A.** Order A: steps 5 and 7 for the whole book; then step 6 and the text one chapter at a time, with the sample chapter first. (Order B was the plan as written: step 6 for the whole book before step 7.)
