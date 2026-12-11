@@ -180,19 +180,21 @@ print("A=4: C - E =", mixed(C_rar - E4), "; printed B 22 5/8; difference", gap4,
 
 # ---------------------------------------------------------------------------
 print("\n== 3b. Bounds of Part 2.5 for Boyle's two tables (worst case, linear) ==")
-# |delta r| <= dh + (V0/V) dp0 + phat (dV0/V0 + dV/V),  r = p - phat, phat = p0 V0 / V
+# |delta r| <= dh + |1 - V0/V| dp0 + phat (dV0/V0 + dV/V),  r = p - phat, phat = p0 V0 / V
+# (assembly 2026-12-11: the coefficient of dp0 is |1 - V0/V|, not V0/V, because p0 enters both p and phat;
+#  see ch01/ASSEMBLY.md, conflict (a))
 # Condensation, method (c): half a quarter-inch division = 1/8 in on h, V, V0 (V in inches).
 #   p0 = 29 2/16 printed in sixteenths: method (d), 1/32 in.
 # Rarefaction, method (c): half an eighth = 1/16 in on h, V, V0.  p0 = 29 3/4 printed in quarters: (d), 1/8 in.
 def bound(ph, V, V0, dh, dV, dp0):
-    return dh + F(V0) / V * dp0 + ph * (dV / V0 + dV / V)
+    return dh + abs(1 - F(V0) / V) * dp0 + ph * (dV / V0 + dV / V)
 inside_c, out_c = [], []
 for AA, A, B, D, E in cond:
     d, ehat, r, eps = res[AA]
     bd = bound(ehat, p(A), 12, F(1, 8), F(1, 8), F(1, 32))
     (inside_c if abs(r) <= bd else out_c).append(AA)
 b12 = bound(res[12][1], F(3), 12, F(1, 8), F(1, 8), F(1, 32))
-check(out_c == [] and abs(float(b12) - 6.32) < 0.005, "condensation: all 25 residuals inside the bound")
+check(out_c == [] and abs(float(b12) - 6.29) < 0.005, "condensation: all 25 residuals inside the bound")
 print("condensation: all %d residuals inside the bound; at AA = 12 the bound is %.2f in against r = 1.0625 in"
       % (len(inside_c), float(b12)))
 inside_r, out_r = [], []
@@ -203,7 +205,7 @@ for A in sorted(rr):
 check(F(1, 16) / 1 == F(1, 16), "rarefaction: dV0/V0 = 1/16 = 6.25 %")
 print("rarefaction: dV0/V0 = 1/16 = 6.25 %%; residual outside the bound at A = %s; inside at A = %s"
       % ([str(a) for a in out_r], [str(a) for a in inside_r]))
-check([int(a) for a in out_r] == [18, 20, 24, 28, 32], "rarefaction rows outside the bound")
+check([int(a) for a in out_r] == [28, 32] and len(inside_r) == 15, "rarefaction rows outside the bound")
 
 # ---------------------------------------------------------------------------
 print("\n== 4. Power 1664, pp. 126-129 ==")
@@ -370,30 +372,31 @@ print("bottle: 1005 x 1/3 = 335 lignes = 27 pouces 11 lignes; 112 : 111 2/3 = 33
 print("\n== 8. Boyle 1673, gains of weight (480 grains to the ounce ASSUMED) ==")
 OZ = GR_PER_OZ
 trials = [  # label, start (grains), gain (grains), sealed, metal
-    ("FF I tin (start inferred)", 8 * OZ, F(18), False, True),
+    ("FF I tin", 8 * OZ, F(18), False, True),   # "eight Ounces (Troy weight)", read on the image (ep16)
     ("FF II tin", 8 * OZ + 18 - 3, F(9), False, True),
     ("FF IV tin", 8 * OZ, F(23), True, True),
     ("FF V tin", 2 * OZ, F(12), True, True),
-    ("FF VI zinc", 1 * OZ, F(5), False, True),
+    ("FF VI zinc", 1 * OZ, F(-5), False, True),  # a LOSS: "five Grains ... wanting of an Ounce" (p. 48, image; ep16)
     ("FF VII lead", 4 * OZ, F(13), True, True),
     ("FF VIII coral", 2 * GR_PER_DRACHM, F(7, 2), True, False),
     ("PG I tin", 2 * OZ, F(9, 2), True, True),
     ("PG I repeat tin", 2 * OZ, F(23, 2), True, True),
-    ("PG II tin", 1 * OZ, F(5), True, True),
+    ("PG II tin", 1 * OZ, F(9, 2), True, True),  # weighed 4 1/2 gr; "about half a grain more" of dust is an estimate (p. 64)
     ("PG III lead", 1 * OZ, F(6), True, True),
 ]
-check(len(trials) == 11, "11 gains")
+check(len(trials) == 11 and sum(1 for x in trials if x[2] > 0) == 10 and sum(1 for x in trials if x[2] < 0) == 1,
+      "11 weighed trials: 10 gains and 1 loss (FF VI)")
 check(8 * OZ + 18 - 3 + 9 == 8 * OZ + 24, "8 oz + 18 - 3 + 9 = 8 oz 24 gr")
 g = {}
 for lab, m0, dm, sealed, metal in trials:
     g[lab] = (dm / m0, sealed, metal)
-    print("  %-26s %5d gr  +%5s gr  %.3f %%  %s" % (lab, m0, mixed(dm), float(dm / m0) * 100, "sealed" if sealed else "open"))
-allm = [v[0] for v in g.values() if v[2]]
+    print("  %-26s %5d gr  %6s gr  %+.3f %%  %s" % (lab, m0, mixed(dm), float(dm / m0) * 100, "sealed" if sealed else "open"))
+allm = [v[0] for v in g.values() if v[2] and v[0] > 0]   # metal trials with a gain
 sealm = [v[0] for v in g.values() if v[2] and v[1]]
 check(abs(float(min(allm)) * 100 - 0.233) < 0.0005 and float(max(allm)) * 100 == 1.25, "all metals 0.233 to 1.25")
 check(abs(float(min(sealm)) * 100 - 0.469) < 0.0005 and float(max(sealm)) * 100 == 1.25, "sealed metals 0.469 to 1.25")
 check(g["FF V tin"][0] == F(1, 80), "FF V = 1/80")
-print("all metal trials: %.3f %% (FF II, open vial) to %.2f %%; sealed metal trials: %.3f %% to %.2f %%"
+print("all metal trials with a gain: %.3f %% (FF II, open vial) to %.2f %%; sealed metal trials: %.3f %% to %.2f %%"
       % (float(min(allm)) * 100, float(max(allm)) * 100, float(min(sealm)) * 100, float(max(sealm)) * 100))
 
 print("\n== 9. Age checks of the life dates (logic of step6-checks/age_check.py) ==")

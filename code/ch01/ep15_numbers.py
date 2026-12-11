@@ -59,8 +59,8 @@ for (h, qh, (w, a, q)), s in zip(T224, S224):
     dh = unit_half(qh if qh > 1 else 1)
     # the printed h values 26 1/4, 26 1/2, 26 3/4 carry quarters and halves; others whole
     dV = unit_half(q)
-    bound_full = dh + (V0 / V) * dP0 + ph * (dV0 / V0 + dV / V)
-    bound_V0exact = dh + (V0 / V) * dP0 + ph * (dV / V)
+    bound_full = dh + abs(1 - V0 / V) * dP0 + ph * (dV0 / V0 + dV / V)
+    bound_V0exact = dh + abs(1 - V0 / V) * dP0 + ph * (dV / V)
     rows224.append((h, V, p, p * V, ph, r, eps, bound_full, bound_V0exact))
     print("  h=%6s V=%7s p=%5s pV=%7.3f phat=%7.3f r=%+7.3f eps=%+6.1f%% bound=%6.3f %s | V0 exact: %6.3f %s"
           % (mixed(h), mixed(V), mixed(p), float(p * V), float(ph), float(r), float(eps) * 100,
@@ -86,7 +86,7 @@ print("phat x dV0/V0 at h = 27: %.3f in" % float(rows224[18][4] / 2))
 out_full = [x[0] for x in rows224 if abs(x[5]) > x[7]]
 out_V0 = [x[0] for x in rows224 if abs(x[5]) > x[8]]
 check(out_full == [], "p.224: all 19 inside the full bound (d)")
-check(out_V0 == [F(105, 4), F(53, 2), F(107, 4), F(27)], "p.224 V0 exact: 4 rows outside")
+check(out_V0 == [F(107, 4), F(27)], "p.224 V0 exact: 2 rows outside")   # |1 - V0/V| dp0 (assembly, conflict (a))
 print("full bound (d): rows outside:", [mixed(x) for x in out_full], "; with V0 exact:", [mixed(x) for x in out_V0])
 # the bound at h = 27 and at h = 0 (V0 term)
 b27 = [x for x in rows224 if x[0] == 27][0]
@@ -94,6 +94,7 @@ print("h = 27: r = %.4f, full bound %.4f, bound with V0 exact %.4f" % (float(b27
 b0 = rows224[0]
 print("h = 0: full bound %.4f (of which phat x dV0/V0 = %.1f)" % (float(b0[7]), float(P0 * dV0)))
 
+check(abs(float(b27[7]) - 1.9667) < 5e-5 and abs(float(b27[8]) - 0.9990) < 5e-5 and b0[7] == F(61, 2), "h = 27 and h = 0 bounds")
 # ---------------------------------------------------------------------------
 print("\n== B. Table p. 226 (second series; compression part and 2 August 1661 part) ==")
 # V, sign, col3 m (row 13 corrected from '24 11/6'), denominator of printed m, col4, col5 printed
@@ -121,8 +122,8 @@ for V, sg, m, qm, c4, c5 in T226:
     r = p - ph
     eps = r / ph
     dm = unit_half(qm)
-    bound = dm + (W0 / V) * dQ0 + ph * (dW0 / W0 + dVc / V)
-    bound_W0exact = dm + (W0 / V) * dQ0 + ph * (dVc / V)
+    bound = dm + abs(1 - W0 / V) * dQ0 + ph * (dW0 / W0 + dVc / V)
+    bound_W0exact = dm + abs(1 - W0 / V) * dQ0 + ph * (dVc / V)
     rows226.append((V, p, ph, p / ph, r, eps, bound, bound_W0exact))
     print("  V=%5d p=%8s phat=%8s ratio=%.4f r=%+.4f eps=%+6.2f%% bound=%.4f %s | W0 exact %.4f %s"
           % (V, mixed(p), mixed(ph), float(p / ph), float(r), float(eps) * 100, float(bound),
@@ -142,8 +143,8 @@ check(all(x[4] < 0 for x in rar), "p.226 rarefaction rows: r < 0 in all 8")
 check(abs(float(min(x[5] for x in comp)) * 100 + 1.76) < 0.01, "compression min eps -1.76 %")
 out226 = [x[0] for x in rows226 if abs(x[4]) > x[6]]
 out226b = [x[0] for x in rows226 if abs(x[4]) > x[7]]
-check(out226 == [192, 960], "p.226 full bound: 192 and 960 outside")
-check(out226b == [96, 192, 960], "p.226 W0 exact: 96, 192, 960 outside")
+check(out226 == [], "p.226 full bound: all 15 rows inside")
+check(out226b == [], "p.226 W0 exact: all 15 rows inside")
 r96 = [x for x in rows226 if x[0] == 96][0]
 print("V = 96: |r| = %s, full bound = %s (margin %s in)" % (mixed(abs(r96[4])), mixed(r96[6]), mixed(r96[6] - abs(r96[4]))))
 print("full bound: outside", out226, "; with W0 exact: outside", out226b)

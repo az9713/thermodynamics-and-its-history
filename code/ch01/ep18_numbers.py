@@ -69,13 +69,14 @@ print("(1.46) condensation: %d of 25 residuals inside the bound of method (c)" %
 # (1.52), (1.53)
 check(abs(float(rr[5][1]) * 100 + 5.46) < 0.005 and abs(float(rr[32][1]) * 100 - 34.45) < 0.005, "(1.52)")
 out_r = [int(a) for a in U["out_r"]]
-check(out_r == [18, 20, 24, 28, 32] and len(U["inside_r"]) == 12, "(1.53)")
+check(out_r == [28, 32] and len(U["inside_r"]) == 15, "(1.53)")   # bound with |1 - V0/V| dp0 (assembly, conflict (a))
 print("(1.52) rarefaction eps %+.2f %% (A = 5) to %+.2f %% (A = 32); (1.53) outside the bound at A = %s, inside at %d rows"
       % (float(rr[5][1]) * 100, float(rr[32][1]) * 100, out_r, len(U["inside_r"])))
-D_rar = {18: 1 + F(7, 8), 32: 1 + F(2, 8)}
+D_rar = {28: 1 + F(3, 8), 32: 1 + F(2, 8)}
 C_rar = 29 + F(3, 4)
-print("       D at A = 18: %s in, p/p0 = %.4f; at A = 32: %s in, p/p0 = %.4f"
-      % (U["mixed"](D_rar[18]), float(D_rar[18] / C_rar), U["mixed"](D_rar[32]), float(D_rar[32] / C_rar)))
+print("       D at A = 28: %s in, p/p0 = %.4f; at A = 32: %s in, p/p0 = %.4f"
+      % (U["mixed"](D_rar[28]), float(D_rar[28] / C_rar), U["mixed"](D_rar[32]), float(D_rar[32] / C_rar)))
+check(D_rar[28] / C_rar == F(11, 238) and abs(float(D_rar[28] / C_rar) - 0.0462) < 5e-5, "11/238")
 check(D_rar[32] / C_rar == F(5, 119), "5/119")
 # (1.15)
 devs = U["devs"]

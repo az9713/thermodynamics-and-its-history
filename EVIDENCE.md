@@ -11444,7 +11444,7 @@ Documents found:
 - note: quote not compared with the image; do not use before the check.
 
 ### L-V16
-- claim: Boyle's Continuation (Latin 1680) says Papin helped him and used Boyle's own pump.
+- claim: Boyle's Continuation (Latin 1680) says Papin helped him and used his own pump ("I gave him the freedom to use his own", English 1682 preface, image; corrected at chapter 1 assembly 2026-12-11; the row first said "used Boyle's own pump").
 - class: tie
 - source: Boyle, A Continuation ... Second Part (English, Davis, Oxford).
 - type: D
