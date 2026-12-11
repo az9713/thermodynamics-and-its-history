@@ -138,5 +138,38 @@ Two scripts test the episode drafts, not the chapter: `ep13_check.py` reads `ch0
 
 ## 10. Open
 
-- The body cites "REPORT 6.x" and some notes cite "frame Part 7, item n". Chapter 17 has the same kind of reference. Not changed.
+- ~~The body cites "REPORT 6.x" and some notes cite "frame Part 7, item n".~~ Done: see section 11.
 - Equation numbers out of order inside episodes (section 4).
+
+## 11. Figures and links
+
+Scripts (each prints PASS; each is idempotent): `code/ch01/figures.py`, `add_figures.py`, `add_links.py`, `break_wide.py`, `render_check.py`. `assemble.py` was not run.
+
+### (a) Internal pointers in the body replaced by reader-facing forms (67 replacements)
+
+64 by a one-off script, 3 by hand (notes [^10-10], [^13-6], [^13-16]). Ledger ids, REPORT sections, LIVES, LEDGER and frame Part 5 stay inside the notes as provenance.
+
+- Tie-event ids E1, E3, E6, E10, E11 removed from the body; the notes keep them ([^18-3] holds E10, [^18-5] E11).
+- Ledger ids in the body: "(ledger L-B21)" removed; "(REPORT 6.1, flag 5; ledger L-B20)" became "(list Not found, item 29)"; "the ledger of this chapter has no row for it" became "no other document of the record names it"; "(ledger L-V15)" removed from Not found item 40.
+- "note 10-9", "note 10-8": the named place plus a repeated footnote marker. Not found item 1 reads "(head, list of persons; §1.8)".
+- "design 3.6, rule 6" and "rule 5": "Notation, N5" and "N6". N5 now starts "Rule of this book:".
+- "REPORT 6.x" in the body: "this book" or "the transcription made for this book". Flags P-F5 to P-F7 and H-F1 to H-F4: removed, or replaced by page ranges or by Not found items 20, 21, 24.
+- The sentence "E = B − h" (§1.5): "Hooke prints no letters for this rule (Notation, N2, notes)." N2 bullet: "Hooke prints no letters for the rule of his column 4. He writes in words:".
+- "step 6 record": "this book's first transcription" or "that transcription"; Not found item 44: "is a reading of this book (§1.5)"; §1.7: "this book did not search".
+- Notes, "frame Part 7, item n" to Not found items: 1→5, 3→41, 4→6, 7→15, 10→24, 11→25, 12→7, 13/13a→21, 16→9, 20→19, 26→42; 25 removed. After the edit: 0 mentions of "Part 7" in the notes.
+- Not found item 47: "This chapter prints no figures." became "The caption of each picture in the chapter names its source and the limit of its identification."
+
+### (b) Figures: 24 blocks, Fig. 1.1 to 1.24, numbered by order
+
+Drawn (8, `figures.py`, 65 asserts against the printed values): timeline 1654 to 1681 (21 events); apparatus (Torricelli tube with the cord, J-tube; schematic, not to scale); Boyle condensation (p against 1/V; residuals with bound (1.46)); Boyle rarefaction (same; A = 28, 32 outside); Power's five runs and the other reading of Exp. 10; Hooke pp. 224 and 226 with both bounds of (1.76); Hooke's slices against $e^{-z/H_0}$; Mariotte's bent tube (cases computed from the rule, not readings).
+
+Photographs and scans: all 35 files of `img/MANIFEST.md`, in 16 blocks (galleries where several belong together). Each caption keeps the manifest caveat: one-record identifications (cork-1630, 2nd Earl of Cork, Lismore, Gresham 1740, Towneley Hall, Pendle Hill, LoC air pump, flea scheme number, Testelin, Sprat), the Vertue 1739 signature against the Commons credit to Houbraken, the stitched seam of the Loggan University College view, the cut left edge of the Eton view. No image is offered as Hooke's face; the Micrographia block says so. `cork-1630.jpg` credits the National Gallery of Ireland. Caption facts kept out: the manifest's "met there in the 1660s" (Gresham); internal file references (LIVES.md lines, EVIDENCE.md items). The brothers' block: the Orrery relation is from the print lettering; the 2nd Earl's relation is stated as not in the record.
+
+### (c) Links in the notes (`add_links.py`)
+
+Scan ids from EVIDENCE.md Part 6 and the notes, each checked with the archive.org metadata API (title, date) on 2026-12-11; Mariotte 1679 by DOI 10.3931/e-rara-15393 (doi.org answers 302 to e-rara). Page links (`/page/nK`) only inside verified page-to-leaf ranges (listed in the script); item links otherwise. Result: 226 links in 180 of 200 notes; 147 open the cited page. 68 page links equal a leaf printed in their note (asserted in the script); the page-file runs without a printed leaf were spot-checked on the page image: Boyle 1660 n426 = p. 399, Birch *Life* n262 = p. 251, Birch *History* vol. 1 n129 = p. 124. The 20 notes without a link cite LEDGER, REPORT, secondary works (DNB, DSB, Roddy, Royal Society records), plans or code; [^18-2] is a calendar note; [^13-22] names three jstor ids in code form, which the script does not link.
+
+### (d) HTML
+
+`break_wide.py` breaks 20 display blocks into lines (layout only: line breaks and moved separators; (1.141) puts the middle column under the first). `render_check.py` (server on 127.0.0.1:8792, started and stopped by its own process handle): 0 wide equations, 0 MathJax errors, 43 of 43 images loaded, 24 figures, PASS. The local server sometimes drops one image request (seen in 2 of about 12 runs, a different file each time); the check loads a failed image a second time and fails only if both tries fail.
+
