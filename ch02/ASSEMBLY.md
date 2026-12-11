@@ -1,0 +1,128 @@
+# Assembly of chapter 2 (step 8), 2026-12-11
+
+Internal note. It lists each change made to assemble `ch02/chapter02.md`, with the location and the reason, and the items that stay open.
+
+## 1. Order of work
+
+1. `code/ch02/assemble.py` (new) reads `ch02/ep21.md` to `ch02/ep29.md` and `ch02/ep210.md`, and three sections of `ch02/CH02-FRAME.md` (Results from outside, Results proved, Units) and its Notation part. It applies 92 single edits. Each edit asserts its count of matches, so a changed draft stops the script. It then asserts that every `\tag` and every note id of the drafts is in the output.
+2. Without `--force` the script does not overwrite `chapter02.md`. With `--force` it keeps the hand-written text between `<!-- HAND-WRITTEN END MATTER START -->` and `<!-- HAND-WRITTEN END MATTER END -->`. A rebuild was tested: the output is the same text (only the line ends, CRLF, differ from a copy edited with `sed`).
+3. The end matter (N5, N6, Not found, Problems, Solutions) was written by hand between the markers.
+4. `code/ch02/problems.py` and `code/ch02/xref_check.py` (new) were written and run.
+5. The episode drafts, the frame, chapter 1 and all files outside `ch02/` and `code/ch02/` were not changed.
+
+## 2. Joins
+
+Rule (CH02-PLAN §10): the last paragraph of section k and the first paragraph of section k+1 share a named person, a dated document or the vessel; a "two dates only" join is stated in the text.
+
+| Join | Shared item | Change at assembly |
+|---|---|---|
+| 2.1 → 2.2 | Papin; Huygens to Oldenburg, 11 Jul. 1675; Birch | "Episode 2.k" became "§2.k" at the end of §2.1. The recap at the start of §2.2 was shortened. |
+| 2.2 → 2.3 | Papin; Birch IV p. 553 (23 Nov. 1687); *Acta Erud.* Sept. 1688 | The Birch p. 553 quote at the start of §2.3 became a pointer to §2.2 (it was quoted twice). |
+| 2.3 → 2.4 | *Acta Erud.* 1688, cited by Papin in 1690; the vessel | The p. 501 quote in §2.3 became a pointer to §2.1. The p. 116 quote in §2.4 became a pointer to §2.1; "prout testari" is kept. |
+| 2.4 → 2.5 | two dates only (1695; 25 Jul. 1698) | No change: §2.5 says "The join between the two episodes is two dates only". |
+| 2.5 → 2.6 | two dates only (14 Jun. 1699 OS; 20 Jun. 1699 NS) | Heading style of §2.5 and §2.6 set (§4). The text says "two dates only". |
+| 2.6 → 2.7 | two dates only (1698, 1705 letters) | The text says "two dates only". The Huygens 1694 quote in §2.7 became a pointer to §2.4. |
+| 2.7 → 2.8 | Savery's patent, named by Papin on 11 Feb. 1708 | No duplicate found. |
+| 2.8 → 2.9 | Desaguliers 1744 p. 533; Newcomen's cylinder | The first paragraph of §2.9 no longer repeats the N.B. and the bargain quotes. "not being either Philosophers" is short in §2.9 and §2.10, with a pointer to §2.8. |
+| 2.9 → 2.10 | the vessel (Blake); York Buildings (Fitz-Gerald) | The York Buildings quote at the start of §2.10 is short. |
+
+In §2.5, "The letters themselves were not read" became a statement that the Register copy RBO/9/82 p. 211 was read on the page image and is quoted in §2.7 (the §2.7 writer read it).
+
+## 3. Internal citations removed from the body
+
+Rule: the body does not cite REPORT, frame, ledger, LIVES, tie events or scripts. Notes cite the original sources; ledger ids stay in notes.
+
+- Generic regex edits: "frame, Units" became "chapter head, Units"; "CH02-FRAME, notation rule k", "frame, Notation, rule k" and "(notation, rule k)" became "Notation, N1, rule k"; "(frame, Uncertainty)" became "(Notation, N4)"; "(frame table)" became "(Notation, N2)"; " (tie event Tn)" was removed.
+- About 50 single edits moved a provenance from the body into a note (`note_add`). Examples: T1 into [^21-6]; T2 and the OCR provenance into [^22-1]; T9 into [^22-4]; T10 into [^22-8]; the 149.62 reading into [^29-20]; "frame printed 14.96" into [^210-29].
+- Notes that cited only internal files were given the original source: [^25-1], [^25-3], [^25-24], [^25-27], [^25-30], [^25-37], [^26-14], [^26-35], [^29-30], [^29-31].
+- The 1914 reprint label was added to [^20-1], [^24-15] and [^26-35] (the §2.7 writer found that "Papin 1707" is the 25 May 1914 reprint).
+- Script pointers stay as HTML comments `<!-- code: ... -->`, as in chapter 1.
+- `xref_check.py` fails on these patterns in the body: REPORT n, CH02-, ledger, LIVES.md, Annex A/B, design 3., BOOK-DESIGN, main agent, this writer, the word frame ("plug-frame" excepted), tie Tn, Tnn, E-line, .py, decision n. The words "tie event" remain as method words (chapter 1 uses them 12 times); "step 6" in §2.6 is a step of Amontons's mill chain, not a project step.
+
+## 4. One heading style and one notation
+
+- Headings: `## 2.k Place, date. Title`, then `####` sub-headings. §2.5 and §2.6 were brought to this form ("## 2.5 London, 1698 to 1702. Savery: water raised by fire without a piston"; "## 2.6 Paris, 20 June 1699. Amontons: a mill moved by fire, counted in horses"), with numbered `####` sub-headings.
+- One Notation section at the end ("## Notation of the chapter"): N1 Rules, N2 Table of symbols (global), N3 Values of p0, N4 Uncertainty (the four items of a measured finding replace the text "Design 3.6 rule 6"), N5 Numbering, N6 Symbols that the sections add.
+- Symbols renamed because they clashed with N2 or with g:
+
+| Section | Draft | Chapter | Reason |
+|---|---|---|---|
+| §2.3 | $g(r)$ | $\kappa(r)$ (12 places) | $g$ is gravity in §2.2, §2.4, §2.5, §2.7, §2.10 |
+| §2.4 | $\delta$ | $\varepsilon$ (8 places) | $\delta$ is the duty of N2 |
+| §2.7 | $A$, $B$ | $Y_1$, $Y_2$ | $A$ is the piston area of N2 |
+| §2.7 | $\alpha$, $\beta$ | $\xi_1$, $\xi_2$ | $\beta$ is the steam ratio of N2 |
+| §2.8 | $l$ | $h$ | N2 has $h$ for the stroke |
+| §2.9 | $c$ (coal rate) | $C$ | $c$ is the pounds in a long hundred in the same section |
+| §2.10 | $W$ (pump load) | $Q$ (also $kW$ → $kQ$) | $W$ is work in N2; N2 has $Q$ for a weight lifted |
+
+- The scripts keep the draft letters; N6 says so.
+- N6 was reconciled with a scan of every letter in the math of each section. Added after the scan: $V$, $V_0$ (§2.6), $x$, $y$ of the jet (§2.7), $V$, $\chi$, $\chi'$, $u$, $P(x)$, $\alpha_1$, $\alpha_2$ (§2.10). One letter has two meanings in one section: $x$ in §2.7 ($V/V_0$, and the jet position in one paragraph); N6 states it.
+- Heading levels: `###` for Situation, Work and Consequence (and the four head sections), `####` numbered sub-headings inside Work, in all ten sections (checked with grep).
+- Local letters used in more than one section with different meanings ($q$, $\mu$, $u$, $F$, $R$, $\alpha$, $\rho$, $c$, $w$, $\theta$, $\lambda$) were not renamed: each has one meaning inside its section, and N6 lists them by section.
+
+## 5. Contradictions resolved
+
+Rule: a writer's reading of a page image wins over the frame; two writers who disagree without an image are both kept.
+
+| Item | Frame | Chapter | Basis |
+|---|---|---|---|
+| Long hundred | 112 lb | 112 lb on (2.181), 120 lb as a competing reading (2.182); Units table cell changed | §2.9 writer: 120 lb also fits "between 11 and 12" and gives 5800 lb on p. 468 exactly; no image settles it |
+| Beighton 7-inch difference 149.62 | a decimal | does not exist (columns are hogsheads and gallons); note [^29-20] | §2.9 writer, image p. 535 |
+| Smeaton virtual head | 14.96 | 14.95 (14.954); note [^210-29] | §2.10 writer, computation |
+| (2.222), (2.233) in "Results proved" | single claims | (2.222) and (2.223a) to (2.223d) with the mass condition and the fixed part of the cycle; (2.233) adds "6 of them also lie beyond the bound of their printed digits" | §2.10 writer |
+| N4 Bélidor | 15 strokes observed | the 15 strokes are a rule ("ordinairement"); only the equal times are "observé" | §2.9 writer, image of art. 1314 |
+| N4 Fitz-Gerald | one change | two different changes (claim and withdrawal) | §2.10 writer |
+| N4 Smeaton | p. 123 OCR | p. 123 read on the image; the bound applies to the departure from the maxims | §2.10 writer, image |
+| (2.3) proof | (M+) | (M−) | §2.1 writer |
+| Papin 1707 | "first printing" | 1914 reprint, in every quote | §2.7 writer, colophon leaf 73 |
+| Savery horse quote (2.90) | OCR, page not identified | *Miner's Friend* pp. 29 to 30, image | §2.5 writer |
+| Papin with Boyle | from 1679 (chapter 1) | from 1676 or earlier, stated in §2.2 as a correction owed to chapter 1, as a document (OC8 p. 172, image); chapter 1 not edited | §2.1/2.2 writer, image |
+| (2.172) | cited, no anchor | bold label "**(2.172)** [open or not found]" | needed for the cross-reference check |
+| (2.184) in §2.10 (steel-yard) | (2.184) | (2.184a), two places | the steel-yard is (2.184a) in §2.9 |
+| Rule 5 of N1 | one number | "(2.69) and (2.70)" | §2.4 writer |
+
+Kept with both readings: Gerland "vorheert" (image, §2.7 writer) against "verheert" (plan and LIVES; no image) — the text uses the image reading; Barney "ye later" (image) against DNB "ye latter"; the boiler 10.01 to 12.22 hogsheads (computed) against the engraved "near 13"; the §2.2 reading of the *Continuation* 1687 pp. 48 to 49 against the §2.4 paraphrase.
+
+One addition to the body: after (2.239), one sentence gives the Griff work with the hundred of 120 lb (368 640 lb·ft a minute, 11.52 horses, 57.60 men), because (2.182) keeps 120 lb as a competing reading. `problems.py` (Problem 2.8) checks it.
+
+## 6. Numbering (task item 4)
+
+Not renumbered. The frame says "A number in this frame is fixed and is not moved", and all 16 draft scripts print the frame numbers; a renumbering would make the text and the scripts disagree. N5 states the blocks and lists the 55 numbers that stand after a larger number, in the order of the text (2.22, 2.24, 2.26, 2.23, 2.25, ..., 2.145, 2.146, 2.184). `xref_check.py` prints the same list.
+
+## 7. Cross-reference check: a departure from the task
+
+The task asks that each cited (2.k) exist as a `\tag`. The drafts number 38 claims with a bold label **(2.k)** only, with no display equation (for example (2.180), (2.182), (2.188), (2.191) to (2.201)). `xref_check.py` therefore accepts two kinds of anchor, `\tag` and the bold label, and reports both: 144 numbers (106 with a `\tag`, 91 with a bold label, 53 with both, 38 with a bold label only). To make every number a `\tag` would need 38 new display equations in the drafts' text; that was not done.
+
+Other output of `xref_check.py`: 334 citations of a number in the text, 120 distinct, all anchored; 257 note definitions, 257 distinct markers used, each defined once; no internal citation in the body; PASS.
+
+## 8. End matter
+
+- N5 and N6 (above).
+- "Not found": 47 items, merged from the writers' reports (AGENT-REPORTS.md), CH02-PLAN §7 and frame Part 4.4, with the duplicates removed; each item names its section.
+- Problems 2.1 to 2.8 with full Solutions: (2.1) the load with Amontons's and Bélidor's values; (2.2) Huygens's sixth against Papin's fifth; (2.3) Newcomen's rule below 8 inches with both hundreds; (2.4) Beighton's ratio, the pint and the fill; (2.5) Blake's gain with a fixed part of the cycle; (2.6) Smeaton's specimen with the modern g; (2.7) Bélidor's rule of 6 to 5; (2.8) Griff in Smeaton's horses with both hundreds and both hogsheads.
+
+## 9. Scripts (`python -X utf8`, from ROOT)
+
+| Script | Result | Tests |
+|---|---|---|
+| `assemble.py --force` | "92 single edits PASS" | builds the chapter |
+| `xref_check.py` | PASS | the chapter |
+| `problems.py` | PASS (568 checks) | recomputes each number of the Solutions; it does not read the Solutions text |
+| `units.py` | PASS (185 checks) | the frame's units (draft-level) |
+| `ep21_numbers.py`, `ep21_sympy.py`, `ep22_numbers.py`, `ep22_sympy.py`, `ep23_fifth.py` (39), `ep24_steam.py` (41), `ep25_numbers.py` (38), `ep26_numbers.py` (109), `ep27_numbers.py` (48), `ep27_sympy.py` (21), `ep28_numbers.py` (29), `ep28_sympy.py` (5), `ep29_numbers.py` (93), `ep29_sympy.py` (24), `ep210_checks.py` (80) | PASS each | the drafts' numbers; they keep the draft letters (N6) and were not changed |
+| `ch02_copy_step6.py` | not run | it writes to `LEDGER.md` and `LIVES.md`, outside `ch02/` and `code/ch02/` |
+
+## 10. Open items
+
+1. Images: the drafts contain no `<figure>`. `ch02/img/` holds 64 files and `MANIFEST.md`; no image was placed in the chapter. The licence doubts of the images report (six JSTOR-marked Phil. Trans. scans; three IA items without a rights field) are for the user.
+2. The long hundred: 112 lb or 120 lb is not settled (Not found 34).
+3. "vorheert" against "verheert": the plan and LIVES were not changed (outside the allowed folders).
+4. Local letters with different meanings in different sections (§4) remain; N6 lists them.
+5. The 38 bold-label-only numbers (§7).
+6. The 55 out-of-order numbers (§6).
+7. The plan and LIVES still say chapter 1 dates Papin's work with Boyle from 1679; chapter 1 was not edited. The user decides the change to chapter 1.
+8. The words "tie event" stay in the body as method words.
+
+## 11. Size
+
+`chapter02.md`: 91 229 words with notes, comments and end matter; 71 103 words of body text without notes and comments (before the Notation section). 257 notes. 106 distinct `\tag` numbers; 144 anchored numbers in all.
