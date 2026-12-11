@@ -8,6 +8,7 @@
 import contextlib
 import io
 import os
+import pathlib
 import runpy
 from datetime import date, timedelta
 from fractions import Fraction as F
@@ -111,6 +112,41 @@ b1 = F(1, 4) + 14 * (F(1, 4) / F(25, 2) + F(1, 4) / 25)
 b2 = F(1, 4) + 21 * (F(1, 4) / 24 + F(1, 4) / 32)
 check(b1 == F(67, 100) and b2 == F(81, 128), "Mariotte bounds")
 print("Mariotte: V/V0 = 2 and 4/3; bounds %.2f and %.4f pouce" % (float(b1), float(b2)))
+
+print("\n== 3. The later lives of Boyle and Hooke (Birch, Life of Boyle, 1744, pp. 250, 251, 285; Waller 1705, pp. xx, xxvi; IMG) ==")
+# These numbers are printed in chapter01.md, section 1.8, Consequence ("The later lives of Boyle and Hooke").
+
+
+def age(born, died):
+    """completed years, months, days, counted on the calendar as printed (years begun on 1 January)"""
+    y, m, d = died.year - born.year, died.month - born.month, died.day - born.day
+    if d < 0:
+        m -= 1
+        prev = date(died.year, died.month, 1) - timedelta(days=1)
+        d += prev.day
+    if m < 0:
+        y -= 1
+        m += 12
+    return y, m, d
+
+
+# Boyle: born 25 January 1626/7 (1627 with the year begun on 1 January); died 30 December 1691
+ab = age(date(1627, 1, 25), date(1691, 12, 30))
+check(ab == (64, 11, 5), "Boyle age")
+print("Boyle: 64 years 11 months 5 days, so 'in the sixty fifth year of his age' (Birch p. 285):", ab)
+# Hooke: born 18 July 1635; died 3 March 1702/3 (1703 with the year begun on 1 January)
+ah = age(date(1635, 7, 18), date(1703, 3, 3))
+check(ah == (67, 7, 13), "Hooke age")
+print("Hooke: 67 years 7 months 13 days, as Waller prints (p. xxvi):", ah)
+# election of 30 November 1680 to the letter of 18 December 1680
+check((date(1680, 12, 18) - date(1680, 11, 30)).days == 18, "18 days")
+print("30 November to 18 December 1680: 18 days")
+# Hooke secretary from 25 October 1677 to the introduction of Papin, 22 May 1679
+check((date(1679, 5, 22) - date(1677, 10, 25)).days == 574, "574 days")
+print("25 October 1677 to 22 May 1679: 574 days")
+ch = pathlib.Path(__file__).resolve().parents[2].joinpath("ch01", "chapter01.md").read_text(encoding="utf-8")
+for sstr in ("64 years, 11 months and 5 days", "67 years, 7 months and 13 days", "18 days after the election", "574 days"):
+    check(sstr in ch, "printed in chapter01.md: " + sstr)
 
 print("\n%d checks" % N)
 print("PASS")

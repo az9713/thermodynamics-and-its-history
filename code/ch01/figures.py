@@ -20,7 +20,7 @@ ORANGE, TEAL, VIOLET, PINK = "#fb923c", "#2dd4bf", "#a78bfa", "#f472b6"
 plt.rcParams.update({"svg.fonttype": "path", "font.family": "serif", "font.serif": ["Georgia", "DejaVu Serif"],
                      "font.size": 12, "text.color": INK, "axes.labelcolor": INK, "xtick.color": MUTED,
                      "ytick.color": MUTED, "axes.edgecolor": GRID, "figure.facecolor": BG, "axes.facecolor": BG,
-                     "mathtext.fontset": "cm"})
+                     "mathtext.fontset": "cm", "svg.hashsalt": "ch01"})   # fixed ids: a rerun with no change of content rewrites no byte
 N_ASSERT = 0
 def check(c, label):
     global N_ASSERT
@@ -29,7 +29,7 @@ def check(c, label):
 def near(a, b, tol, label):
     check(abs(float(a) - float(b)) <= tol, f"{label}: {float(a)} vs {b}")
 def save(fig, name):
-    fig.savefig(OUT / name, format="svg", bbox_inches="tight", facecolor=BG)
+    fig.savefig(OUT / name, format="svg", bbox_inches="tight", facecolor=BG, metadata={"Date": None})
     if os.environ.get("PREVIEW"):
         fig.savefig(pathlib.Path(os.environ["PREVIEW"]) / name.replace(".svg", ".png"), dpi=80, bbox_inches="tight", facecolor=BG)
     plt.close(fig)

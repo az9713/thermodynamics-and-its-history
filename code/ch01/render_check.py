@@ -4,10 +4,11 @@ Starts `python -m http.server 8792` on ROOT, keeps its process handle, and stops
 Prints display equations wider than the text column, MathJax errors, broken images, blocks wider than the page.
 PASS when all are 0.
 """
-import json, pathlib, socket, subprocess, sys, time
+import json, os, pathlib, socket, subprocess, sys, time
 from playwright.sync_api import sync_playwright
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-PORT = 8792
+EXTERNAL = os.environ.get("RENDER_PORT")   # set it to use a server that the caller started (and stops by its PID)
+PORT = int(EXTERNAL or 8792)
 JS = r"""() => {
  const col = document.body.clientWidth - parseFloat(getComputedStyle(document.body).paddingLeft) - parseFloat(getComputedStyle(document.body).paddingRight);
  const out = [];
@@ -27,10 +28,19 @@ def port_open():
     with socket.socket() as s:
         s.settimeout(0.5)
         return s.connect_ex(("127.0.0.1", PORT)) == 0
-if port_open():
+if EXTERNAL:
+    srv = None
+    for _ in range(50):
+        if port_open():
+            break
+        time.sleep(0.1)
+    if not port_open():
+        sys.exit(f"RENDER_PORT={PORT} given, but no server answers")
+elif port_open():
     sys.exit(f"port {PORT} already answers; stop that server first (this script stops only the server it starts)")
-srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORT), "--bind", "127.0.0.1"], cwd=ROOT,
-                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+else:
+  srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORT), "--bind", "127.0.0.1"], cwd=ROOT,
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 try:
     for _ in range(50):
         if port_open():
@@ -49,8 +59,9 @@ try:
         r = pg.evaluate(JS)
         b.close()
 finally:
-    srv.terminate()          # the handle captured above; no kill by name
-    srv.wait(timeout=10)
+    if srv:
+        srv.terminate()          # the handle captured above; no kill by name
+        srv.wait(timeout=10)
 r["retried"] = retried
 print(json.dumps(r, indent=1, ensure_ascii=False))
 ok = not r["overflow"] and r["merror"] == 0 and not r["badimg"] and r["wideblocks"] == 0

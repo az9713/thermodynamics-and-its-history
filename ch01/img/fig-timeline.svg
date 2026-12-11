@@ -6,7 +6,6 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-11T04:55:57.920083</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -32,142 +31,142 @@ z
    <g id="line2d_1">
     <path d="M 25.640067 452.822897 
 L 25.640067 39.316966 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 132.487688 452.822897 
 L 132.487688 59.390069 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
     <path d="M 133.1375 452.822897 
 L 133.1375 79.463172 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
     <path d="M 133.1375 452.822897 
 L 133.1375 99.536276 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
     <path d="M 152.5125 452.822897 
 L 152.5125 119.609379 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_6">
     <path d="M 158.66582 452.822897 
 L 158.66582 139.682483 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_7">
     <path d="M 163.811268 452.822897 
 L 163.811268 159.755586 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_8">
     <path d="M 171.8875 452.822897 
 L 171.8875 179.82869 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_9">
     <path d="M 182.231443 452.822897 
 L 182.231443 199.901793 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_10">
     <path d="M 188.596946 452.822897 
 L 188.596946 219.974897 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_11">
     <path d="M 202.720406 452.822897 
 L 202.720406 240.048 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_12">
     <path d="M 210.6375 452.822897 
 L 210.6375 260.121103 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_13">
     <path d="M 230.0125 452.822897 
 L 230.0125 280.194207 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_14">
     <path d="M 292.964673 452.822897 
 L 292.964673 300.26731 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_15">
     <path d="M 385.0125 452.822897 
 L 385.0125 320.340414 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_16">
     <path d="M 440.631083 452.822897 
 L 440.631083 340.413517 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_17">
     <path d="M 501.2625 452.822897 
 L 501.2625 360.486621 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_18">
     <path d="M 508.741966 452.822897 
 L 508.741966 380.559724 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_19">
     <path d="M 520.6375 452.822897 
 L 520.6375 400.632828 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_20">
     <path d="M 538.779184 452.822897 
 L 538.779184 420.705931 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_21">
     <path d="M 540.0125 452.822897 
 L 540.0125 440.779034 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_22">
     <path d="M 7.2 452.822897 
 L 565.2 452.822897 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_23">
     <path d="M 36.2625 452.822897 
 L 36.2625 455.833862 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-linecap: square"/>
    </g>
    <g id="line2d_24">
     <path d="M 133.1375 452.822897 
 L 133.1375 455.833862 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-linecap: square"/>
    </g>
    <g id="line2d_25">
     <path d="M 230.0125 452.822897 
 L 230.0125 455.833862 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-linecap: square"/>
    </g>
    <g id="line2d_26">
     <path d="M 326.8875 452.822897 
 L 326.8875 455.833862 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-linecap: square"/>
    </g>
    <g id="line2d_27">
     <path d="M 423.7625 452.822897 
 L 423.7625 455.833862 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-linecap: square"/>
    </g>
    <g id="line2d_28">
     <path d="M 520.6375 452.822897 
 L 520.6375 455.833862 
-" clip-path="url(#p1f00bec7e2)" style="fill: none; stroke: #334155; stroke-linecap: square"/>
+" clip-path="url(#p63d60e07bd)" style="fill: none; stroke: #334155; stroke-linecap: square"/>
    </g>
    <g id="patch_2">
     <path d="M 25.640067 43.733048 
@@ -175,7 +174,7 @@ L 27.965067 43.733048
 L 27.965067 34.900883 
 L 25.640067 34.900883 
 z
-" clip-path="url(#p1f00bec7e2)" style="fill: #fb923c; opacity: 0.85"/>
+" clip-path="url(#p63d60e07bd)" style="fill: #fb923c; opacity: 0.85"/>
    </g>
    <g id="text_1">
     <!-- end of June 1654: Boyle goes to reside at Oxford (§1.1) -->
@@ -1243,7 +1242,7 @@ z
    </g>
    <g id="line2d_29">
     <defs>
-     <path id="m97d837f275" d="M 0 3.5 
+     <path id="ma4b32340af" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
 C 3.131218 1.81853 3.5 0.928211 3.5 0 
 C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
@@ -1255,8 +1254,8 @@ C -1.81853 3.131218 -0.928211 3.5 0 3.5
 z
 " style="stroke: #0f172a; stroke-width: 1.5"/>
     </defs>
-    <g clip-path="url(#p1f00bec7e2)">
-     <use xlink:href="#m97d837f275" x="132.487688" y="59.390069" style="fill: #fb923c; stroke: #0f172a; stroke-width: 1.5"/>
+    <g clip-path="url(#p63d60e07bd)">
+     <use xlink:href="#ma4b32340af" x="132.487688" y="59.390069" style="fill: #fb923c; stroke: #0f172a; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_2">
@@ -1548,7 +1547,7 @@ L 152.552284 83.879255
 L 152.552284 75.04709 
 L 133.1375 75.04709 
 z
-" clip-path="url(#p1f00bec7e2)" style="fill: #fb923c; opacity: 0.85"/>
+" clip-path="url(#p63d60e07bd)" style="fill: #fb923c; opacity: 0.85"/>
    </g>
    <g id="text_3">
     <!-- 1660: New Experiments printed at Oxford (§1.1) -->
@@ -1867,7 +1866,7 @@ L 171.874239 103.952359
 L 171.874239 95.120193 
 L 133.1375 95.120193 
 z
-" clip-path="url(#p1f00bec7e2)" style="fill: #a78bfa; opacity: 0.85"/>
+" clip-path="url(#p63d60e07bd)" style="fill: #a78bfa; opacity: 0.85"/>
    </g>
    <g id="text_4">
     <!-- 1660 to 1661: trials at Townley Hall (§1.2) -->
@@ -2015,7 +2014,7 @@ L 171.874239 124.025462
 L 171.874239 115.193297 
 L 152.5125 115.193297 
 z
-" clip-path="url(#p1f00bec7e2)" style="fill: #f472b6; opacity: 0.85"/>
+" clip-path="url(#p63d60e07bd)" style="fill: #f472b6; opacity: 0.85"/>
    </g>
    <g id="text_5">
     <!-- 1661: Linus, Tractatus, printed at London (§1.3) -->
@@ -2188,7 +2187,7 @@ z
    </g>
    <g id="line2d_30">
     <defs>
-     <path id="m31ceb2cad5" d="M 0 3.5 
+     <path id="m1e103057f2" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
 C 3.131218 1.81853 3.5 0.928211 3.5 0 
 C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
@@ -2200,8 +2199,8 @@ C -1.81853 3.131218 -0.928211 3.5 0 3.5
 z
 " style="stroke: #0f172a; stroke-width: 1.5"/>
     </defs>
-    <g clip-path="url(#p1f00bec7e2)">
-     <use xlink:href="#m31ceb2cad5" x="158.66582" y="139.682483" style="fill: #a78bfa; stroke: #0f172a; stroke-width: 1.5"/>
+    <g clip-path="url(#p63d60e07bd)">
+     <use xlink:href="#m1e103057f2" x="158.66582" y="139.682483" style="fill: #a78bfa; stroke: #0f172a; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_6">
@@ -2371,7 +2370,7 @@ z
    </g>
    <g id="line2d_31">
     <defs>
-     <path id="mae6c6ceef2" d="M 0 3.5 
+     <path id="mc0849a4f9a" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
 C 3.131218 1.81853 3.5 0.928211 3.5 0 
 C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
@@ -2383,8 +2382,8 @@ C -1.81853 3.131218 -0.928211 3.5 0 3.5
 z
 " style="stroke: #0f172a; stroke-width: 1.5"/>
     </defs>
-    <g clip-path="url(#p1f00bec7e2)">
-     <use xlink:href="#mae6c6ceef2" x="163.811268" y="159.755586" style="fill: #2dd4bf; stroke: #0f172a; stroke-width: 1.5"/>
+    <g clip-path="url(#p63d60e07bd)">
+     <use xlink:href="#mc0849a4f9a" x="163.811268" y="159.755586" style="fill: #2dd4bf; stroke: #0f172a; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_7">
@@ -2511,7 +2510,7 @@ L 191.249239 184.244772
 L 191.249239 175.412607 
 L 171.8875 175.412607 
 z
-" clip-path="url(#p1f00bec7e2)" style="fill: #fb923c; opacity: 0.85"/>
+" clip-path="url(#p63d60e07bd)" style="fill: #fb923c; opacity: 0.85"/>
    </g>
    <g id="text_8">
     <!-- 1662: Boyle's Defence printed at London (§1.4) -->
@@ -2566,7 +2565,7 @@ z
    </g>
    <g id="line2d_32">
     <defs>
-     <path id="mc6e9e0c44f" d="M 0 3.5 
+     <path id="m94adc154b1" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
 C 3.131218 1.81853 3.5 0.928211 3.5 0 
 C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
@@ -2578,8 +2577,8 @@ C -1.81853 3.131218 -0.928211 3.5 0 3.5
 z
 " style="stroke: #0f172a; stroke-width: 1.5"/>
     </defs>
-    <g clip-path="url(#p1f00bec7e2)">
-     <use xlink:href="#mc6e9e0c44f" x="182.231443" y="199.901793" style="fill: #cbd5e1; stroke: #0f172a; stroke-width: 1.5"/>
+    <g clip-path="url(#p63d60e07bd)">
+     <use xlink:href="#m94adc154b1" x="182.231443" y="199.901793" style="fill: #cbd5e1; stroke: #0f172a; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_9">
@@ -2689,8 +2688,8 @@ z
     </g>
    </g>
    <g id="line2d_33">
-    <g clip-path="url(#p1f00bec7e2)">
-     <use xlink:href="#mae6c6ceef2" x="188.596946" y="219.974897" style="fill: #2dd4bf; stroke: #0f172a; stroke-width: 1.5"/>
+    <g clip-path="url(#p63d60e07bd)">
+     <use xlink:href="#mc0849a4f9a" x="188.596946" y="219.974897" style="fill: #2dd4bf; stroke: #0f172a; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_10">
@@ -2794,8 +2793,8 @@ z
     </g>
    </g>
    <g id="line2d_34">
-    <g clip-path="url(#p1f00bec7e2)">
-     <use xlink:href="#m31ceb2cad5" x="202.720406" y="240.048" style="fill: #a78bfa; stroke: #0f172a; stroke-width: 1.5"/>
+    <g clip-path="url(#p63d60e07bd)">
+     <use xlink:href="#m1e103057f2" x="202.720406" y="240.048" style="fill: #a78bfa; stroke: #0f172a; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_11">
@@ -2891,7 +2890,7 @@ L 230.052284 264.537186
 L 230.052284 255.705021 
 L 210.6375 255.705021 
 z
-" clip-path="url(#p1f00bec7e2)" style="fill: #a78bfa; opacity: 0.85"/>
+" clip-path="url(#p63d60e07bd)" style="fill: #a78bfa; opacity: 0.85"/>
    </g>
    <g id="text_12">
     <!-- 1664: Power's Experimental Philosophy printed (§1.2) -->
@@ -2956,7 +2955,7 @@ L 249.374239 284.61029
 L 249.374239 275.778124 
 L 230.0125 275.778124 
 z
-" clip-path="url(#p1f00bec7e2)" style="fill: #2dd4bf; opacity: 0.85"/>
+" clip-path="url(#p63d60e07bd)" style="fill: #2dd4bf; opacity: 0.85"/>
    </g>
    <g id="text_13">
     <!-- 1665: Hooke's Micrographia printed (§1.5) -->
@@ -3062,7 +3061,7 @@ L 295.289673 304.683393
 L 295.289673 295.851228 
 L 292.964673 295.851228 
 z
-" clip-path="url(#p1f00bec7e2)" style="fill: #fb923c; opacity: 0.85"/>
+" clip-path="url(#p63d60e07bd)" style="fill: #fb923c; opacity: 0.85"/>
    </g>
    <g id="text_14">
     <!-- Apr 1668: Boyle settles in London (§1.6) -->
@@ -3158,7 +3157,7 @@ L 404.374239 324.756497
 L 404.374239 315.924331 
 L 385.0125 315.924331 
 z
-" clip-path="url(#p1f00bec7e2)" style="fill: #fb923c; opacity: 0.85"/>
+" clip-path="url(#p63d60e07bd)" style="fill: #fb923c; opacity: 0.85"/>
    </g>
    <g id="text_15">
     <!-- 1673: Boyle, Fire and Flame, printed (§1.6) -->
@@ -3259,7 +3258,7 @@ L 442.956083 344.8296
 L 442.956083 335.997434 
 L 440.631083 335.997434 
 z
-" clip-path="url(#p1f00bec7e2)" style="fill: #f472b6; opacity: 0.85"/>
+" clip-path="url(#p63d60e07bd)" style="fill: #f472b6; opacity: 0.85"/>
    </g>
    <g id="text_16">
     <!-- Nov 1675: Linus dies at Liège (§1.3) -->
@@ -3358,7 +3357,7 @@ L 520.624239 364.902703
 L 520.624239 356.070538 
 L 501.2625 356.070538 
 z
-" clip-path="url(#p1f00bec7e2)" style="fill: #cbd5e1; opacity: 0.85"/>
+" clip-path="url(#p63d60e07bd)" style="fill: #cbd5e1; opacity: 0.85"/>
    </g>
    <g id="text_17">
     <!-- 1679: Mariotte, De la nature de l'air (§1.7) -->
@@ -3410,8 +3409,8 @@ z
     </g>
    </g>
    <g id="line2d_35">
-    <g clip-path="url(#p1f00bec7e2)">
-     <use xlink:href="#mae6c6ceef2" x="508.741966" y="380.559724" style="fill: #2dd4bf; stroke: #0f172a; stroke-width: 1.5"/>
+    <g clip-path="url(#p63d60e07bd)">
+     <use xlink:href="#mc0849a4f9a" x="508.741966" y="380.559724" style="fill: #2dd4bf; stroke: #0f172a; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_18">
@@ -3467,7 +3466,7 @@ L 540.052284 405.04891
 L 540.052284 396.216745 
 L 520.6375 396.216745 
 z
-" clip-path="url(#p1f00bec7e2)" style="fill: #fb923c; opacity: 0.85"/>
+" clip-path="url(#p63d60e07bd)" style="fill: #fb923c; opacity: 0.85"/>
    </g>
    <g id="text_19">
     <!-- 1680: Boyle's Continuation, Latin (§1.8) -->
@@ -3553,8 +3552,8 @@ z
     </g>
    </g>
    <g id="line2d_36">
-    <g clip-path="url(#p1f00bec7e2)">
-     <use xlink:href="#mc6e9e0c44f" x="538.779184" y="420.705931" style="fill: #cbd5e1; stroke: #0f172a; stroke-width: 1.5"/>
+    <g clip-path="url(#p63d60e07bd)">
+     <use xlink:href="#m94adc154b1" x="538.779184" y="420.705931" style="fill: #cbd5e1; stroke: #0f172a; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_20">
@@ -3619,7 +3618,7 @@ L 559.374239 445.195117
 L 559.374239 436.362952 
 L 540.0125 436.362952 
 z
-" clip-path="url(#p1f00bec7e2)" style="fill: #cbd5e1; opacity: 0.85"/>
+" clip-path="url(#p63d60e07bd)" style="fill: #cbd5e1; opacity: 0.85"/>
    </g>
    <g id="text_21">
     <!-- 1681: Papin's Digester printed (§1.8) -->
@@ -3874,7 +3873,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p1f00bec7e2">
+  <clipPath id="p63d60e07bd">
    <rect x="7.2" y="7.2" width="558" height="465.696"/>
   </clipPath>
  </defs>

@@ -35,6 +35,7 @@ S = {  # key -> (scan id, [(first page, last page, n - page)], roman pages?)
  "life": ("b30523242", [(2, 456, 11)]),
  "waller": ("b30454621_0001", [(4, 26, 11)]),          # roman pages only (p. iv ...)
  "hist1": ("bim_eighteenth-century_the-history-of-the-royal_birch-thomas_1756_1", [(3, 507, 5)]),
+ "hist2": ("bim_eighteenth-century_the-history-of-the-royal_birch-thomas_1756_2", []),   # links written by hand (repair of 2026-12-11)
  "hist3": ("bim_eighteenth-century_the-history-of-the-royal_birch-thomas_1756_3", [(197, 509, 3)]),
  "cont": (EEB + "a-continuation-of-new-ex_boyle-robert_1682", []),
  "papin": (EEB + "a-new-digester-or-engine_papin-denys_1681", [(2, 50, 9)]),
