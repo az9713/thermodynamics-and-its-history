@@ -1388,3 +1388,1440 @@ Copied by script (`code/ch01/ch01_copy_step6.py`), word for word, from section 7
 
 ---
 
+---
+
+# Chapter 2, "Fire and the weight of the atmosphere" (1673 to 1759)
+
+Copied by script (`code/ch02/ch02_copy_step6.py`), word for word, from the four step 6 reports (`EVIDENCE.md` Part 7, REPORT 7.1 to 7.4). The agents wrote them. Row ids repeat prefixes of other chapters (L-P is Power in chapter 1 and Papin here; L-T is Thomson in chapter 17 and the tests report here): cite a row of this chapter as `2:L-P1`.
+
+## Rows from the Papin and Huygens report (prefix L-P)
+
+### L-P1
+- claim: Papin 1690 describes the full steam cycle in one thin tube.
+- class: content of a paper
+- source: Papin, Acta Erud. Aug. 1690, pp. 410-414
+- type: D
+- quote: "tum statim removendus est ignis, & vapores, in tubo ex metallo tenui, frigore in aquam brevi resolvuntur, tubumque aere prorsus vacuum relinquunt"
+- translation: translation by the agent: "then the fire must at once be removed, and the vapours, in the tube of thin metal, are soon turned back into water by the cold, and leave the tube wholly empty of air"
+- edition opened: https://archive.org/details/s1id13206560, leaf 439 (p. 411), IMG, first printing
+- note: boiler, cylinder and condenser are one vessel; no fuel measure.
+
+### L-P2
+- claim: premise: vapour has an elastic force like air; cold removes every trace of it.
+- class: content of a paper
+- source: Papin 1690, p. 411
+- type: D
+- quote: "ut exigua ipsius quantitas vi caloris in vapores conversa vim habeat elasticam instar aeris, superveniente autem frigore in aquam iterum ita resolvatur, ut nullum dictae vis elasticae vestigium remaneat"
+- translation: translation by the agent: "that a small quantity of it turned into vapour by heat has an elastic force like air, but when cold comes it is turned again into water so that no trace of that elastic force remains"
+- edition opened: s1id13206560, leaf 439, IMG
+- note: residual vapour pressure not considered.
+
+### L-P3
+- claim: 2½-digiti tube lifts 60 lb at the speed of descent; tube < 5 unciae; 1 minute of moderate fire.
+- class: content of a paper
+- source: Papin 1690, p. 412
+- type: D
+- quote: "meus autem tubus cujus diameter 2½ digitos non excedit, sexaginta tamen libras in altum evehit eadem velocitate, qua pistillum in tubum deprimitur; & tubus ipse vix quinque uncias aequiponderat"
+- translation: translation by the agent: "my tube, whose diameter does not exceed 2½ digiti, still lifts sixty libras at the same speed with which the piston is pushed into the tube; and the tube itself weighs hardly five unciae"
+- edition opened: s1id13206560, leaf 440, IMG
+- note: 60 lb is not the full load (flag 3).
+
+### L-P4
+- claim: 1 ft → about 2000 lb, 2 ft → about 8000 lb, stated as "triplicata" ratio.
+- class: content of a paper
+- source: Papin 1690, p. 412
+- type: D
+- quote: "& sic in caeteris pressionem augeri in ratione triplicata diametrorum"
+- translation: translation by the agent: "and so in the other cases the pressure grows in the triplicate ratio of the diameters"
+- edition opened: s1id13206560, leaf 440, IMG
+- note: square law gives 8000, cube 16000 (calc_1688_1690.py). See L-P25 for the 1695 correction.
+
+### L-P5
+- claim: projected 40-lb tubes lift 2000 lb 4 feet a stroke; a 2-ft furnace lifts 8000 lb 4 feet a minute.
+- class: content of a paper
+- source: Papin 1690, p. 412
+- type: D
+- quote: "posset sufficere ad 8000 libras singulis minutis elevandas ad altitudinem 4 pedum"
+- translation: translation by the agent: "could suffice to lift 8000 pounds each minute to a height of 4 feet"
+- edition opened: s1id13206560, leaf 440, IMG
+- note: design figure; no fuel quantity.
+
+### L-P6
+- claim: 1690 restates the 1688 loss: 150 lb against 300 lb raised 1 ft.
+- class: content of a paper
+- source: Papin 1690, p. 410
+- type: D
+- quote: "ita ut 150. duntaxat librarum pondus ad altitudinem unius pedis elevari possit, quum alioquin 300 librae debuissent attolli"
+- translation: translation by the agent: "so that only a weight of 150 pounds can be lifted one foot, when otherwise 300 pounds should have been lifted"
+- edition opened: s1id13206560, leaf 436, IMG
+- note: 300 is in 1690 (and the 1695 reprint) only.
+
+### L-P7
+- claim: Papin 1688 exists; 15 grana; 1/5 air left; "subduplum"; 150 lb.
+- class: act
+- source: Papin, Acta Erud. Sept. 1688, pp. 497-501
+- type: D
+- quote: "quintam illam aeris partem sat esse ad efficiendum, ut machina effectum producat solummodo subduplum ejus"
+- translation: translation by the agent: "that this fifth part of air is enough to make the machine give only half its effect"
+- edition opened: https://archive.org/details/s1id13206540, leaves 524-528, IMG, first printing
+- note: refutes T2-P9 R1.
+
+### L-P8
+- claim: Papin lived with Huygens in the royal library, helped him, and made the experiment before Colbert himself.
+- class: tie
+- source: Papin 1688, p. 501
+- type: D
+- quote: "ut in regia Bibliotheca apud Illustrissimum Dominum Hugenium degerem, ipsique ad ejusmodi molimina meam praestarem operam: ipse ego experimentum coram Domino Colberto institui"
+- translation: translation by the agent: "that I lived with the most illustrious Mr Huygens in the royal Library and gave him my help in such works: I myself made the experiment before Mr Colbert"
+- edition opened: s1id13206540, leaf 528, IMG
+- note: with L-P27, the only printed texts found that name Papin's part in Huygens's work.
+
+### L-P9
+- claim: Papin calls Huygens the inventor and claims ten times Huygens's printed effect.
+- class: quote
+- source: Papin 1688, p. 500
+- type: D
+- quote: "quod quidem proportionalitate observata decuplum est ejus, quod ascribitur machinae in supra citatis Novellis memoratae, in qua semuncia pulveris quindecim tantum libras ad altitudinem sedecim pedum evehit"
+- translation: translation by the agent: "which, with the proportion kept, is ten times that ascribed to the machine named in the News cited above, in which half an ounce of powder lifts only fifteen pounds to a height of sixteen feet"
+- edition opened: s1id13206540, leaf 527, IMG
+- note: exactly 10 if 1 semuncia = 240 grana (not printed).
+
+### L-P10
+- claim: the digester's lever valve: 1 lb at M = 12 lb on P; with Boyle's 12 lb on 1 inch, about 2 lb on the 2/5-inch pipe; inside pressure about 8 times the air.
+- class: content of a paper
+- source: Papin, A New Digester, London 1681, pp. 3-4
+- type: D
+- quote: "so that 1 pound weight hanging at M, presseth as much upon the valve P as 12 pounds could do"; "*inward pressure is about eight times stronger than the ordinary pressure of the Air*"
+- translation: none needed
+- edition opened: https://archive.org/details/b30330245, leaves 23-24, IMG, first printing
+- note: 4/25; 48/25 lb; 6 + 2 = 8; exact 25/3 (calc_1681_1707.py).
+
+### L-P11
+- claim: Papin gives the pressure in units of the air and an empirical heat-pressure rule; no thermometer.
+- class: content of a paper
+- source: Papin 1681, pp. 4, 5, 20
+- type: D
+- quote: "*That if we put into it 7/8 of the water it can hold, and make such a heat as to dry away the drop of water in 5 seconds, the inward pressure shall be ten times stronger than the ordinary pressure of the Air*"; "I wish I had been able to make a Thermometer divided as it should be"
+- translation: none needed
+- edition opened: b30330245, leaves 24, 25, 40, IMG
+- note: rule "not demonstrated" (Exp. VIII, OCR).
+
+### L-P12
+- claim: the digester grew from compression experiments made for Boyle; Boyle printed the screwed Balneum Mariae in 1680.
+- class: tie
+- source: Papin 1681, preface
+- type: D
+- quote: "by making some Experiments about Compression for Mr. Boyle"; "printed in the second continuation of the Physico-mechanical Experiments of the Honourable R. Boyle put forth this year 1680"
+- translation: none needed
+- edition opened: b30330245, leaves 16-17, IMG
+- note: "this year 1680" in a 1681 imprint (flag 5).
+
+### L-P13
+- claim: Huygens 1693 print: 1-pied piston pressed as by about 1800 livres if the cylinder were empty; he could not empty it.
+- class: content of a paper
+- source: Divers ouvrages, Paris 1693, p. 321
+- type: D
+- quote: "qui estant d'un pied sera pressé autant que s'il portoit le poids d'environ 1800 livres, supposé que le cylindre fust tout à fait vuide d'air. Mais c'est ce que jusqu'icy je n'ay sçû effectuer"
+- translation: translation by the agent: "which, being one foot, will be pressed as much as if it carried a weight of about 1800 livres, supposing the cylinder were wholly empty of air. But this I have not been able to do until now"
+- edition opened: https://archive.org/details/bub_gb_evu0Wb0tgWQC, leaf 328, IMG, first printing; also bub_gb_KmiYwpSNOL8C leaf 329
+- note: no "40 chevaux"; Papin not named; fractions not legible.
+
+### L-P14
+- claim: "40 chevaux" for a 3-pied cylinder is in the Huygens text dated March 1673, not in the 10 Feb. 1673 manuscript.
+- class: content of a paper
+- source: OC XXII (1950), p. 244ff
+- type: D (manuscript of 1673; opened in the modern edition OC XXII, 1950)
+- quote: "une seule tireroit plus que 40 chevaux, ayant 3 pieds de diametre"
+- translation: translation by the agent: "a single one would pull more than 40 horses, having 3 pieds of diameter"
+- edition opened: https://www.dbnl.org/tekst/huyg003oeuv22_01/huyg003oeuv22_01_0109.php, transcription of the modern edition, not IMG
+- note: against T2-P7 R1.
+
+### L-P15
+- claim: Huygens 10 Feb. 1673: about 1/6 of the air stays, force 5/6; air = 27½ pouces of mercury; 1 livre of powder lifts 3000 livres at least 30 pieds.
+- class: content of a paper
+- source: OC XXII, pp. 240-243
+- type: D (manuscript of 1673; opened in the modern edition OC XXII, 1950)
+- quote: "Mais elle y laisse tousjours e[nviron] ⅙ de l'air. ce qui fait que la force d'abord [n'est] que de ⅚"
+- translation: translation by the agent: "But it always leaves about 1/6 of the air in it, which makes the force at first only 5/6"
+- edition opened: DBNL as L-P14, not IMG
+- note: Papin not named.
+
+### L-P16
+- claim: trials from 1698 by the Landgrave's order; Papin wrote to Leibniz; Leibniz replied 29 July 1698 with "la même pensee".
+- class: date
+- source: Papin, Nouvelle maniere, Cassel 1707, preface pp. 7-8
+- type: D
+- quote: "& Mr. Leibniz dans sa reponse du 29e. Juillet 1698. me marque qu'il a aussi eu la même pense[e]"
+- translation: translation by the agent: "and Mr. Leibniz in his reply of 29 July 1698 tells me that he too had had the same thought"
+- edition opened: https://archive.org/details/nouvellemaniere00papigoog, leaves 13-14, IMG, first printing (French)
+- note: style not known.
+
+### L-P17
+- claim: Leibniz's letter of 6 Jan. 1705 sent Papin the printed figure of Savery's machine; Papin saw the same principle; the Landgrave restarted the work.
+- class: date
+- source: Papin 1707, preface p. 9
+- type: D
+- quote: "Mr. LEIBNIZ, dans une lettre du 6. Janu 1705. me fit l'honneur de me demander ma pensee au sujet de la machine de Mons Thomas Savery dont il m'envoyoit la figure imprimée à LONDRES"
+- translation: translation by the agent: "Mr. LEIBNIZ, in a letter of 6 January 1705, did me the honour to ask my opinion on the machine of Mr Thomas Savery, of which he sent me the figure printed in LONDON"
+- edition opened: nouvellemaniere00papigoog, leaf 15, IMG
+- note: Papin did not have Savery's text ("le discours").
+
+### L-P18
+- claim: Papin grants Savery is the inventor in good faith; the Landgrave was first.
+- class: quote
+- source: Papin 1707, preface p. 8
+- type: D
+- quote: "Je ne doute point que cette pensée ne luy soit venue aussi bien qu'à d'autres sans l'avoir apprise d'ailleurs: mais ce que Je dis est seulement pour faire voir que MONSEIGNEUR le LANDGRAVE est le premier qui a formé un dessein si utile"
+- translation: translation by the agent: "I do not doubt that this thought came to him as well as to others without his having learned it elsewhere: but what I say is only to show that MONSEIGNEUR the LANDGRAVE is the first who formed so useful a design"
+- edition opened: nouvellemaniere00papigoog, leaf 14, IMG
+- note: none.
+
+### L-P19
+- claim: DD 20 pouces × 16-pouce stroke → 200 livres a stroke; hollow floating piston.
+- class: content of a paper
+- source: Papin 1707, ch. II pp. 15-16
+- type: D
+- quote: "Ainsi il est aisé de calculer (1.Dem.) qu'à chaque Operation ce piston peut chasser 200. Livres d'eau hors de la pompe DD"; "Car il doit flotter sur l'eau"
+- translation: translation by the agent: "So it is easy to calculate that at each operation this piston can drive 200 livres of water out of the pump DD"; "for it must float on the water"
+- edition opened: nouvellemaniere00papigoog, leaves 21-22, IMG
+- note: 201.6 livres from Papin's own NN data; 209.4 with Huygens's 72 livres per cubic pied.
+
+### L-P20
+- claim: air vessel NN gives 64 / 16 / 48 pieds; ordinary height 32 pieds; 2 s a stroke; mean 40 pieds; one man = 50.
+- class: content of a paper
+- source: Papin 1707, ch. II pp. 17-22
+- type: D
+- quote: "la hauteur ordinaire qui est de 32. pieds"; "l'operation entiere ne durera pas plus de deux secondes"; "cela revient à la même chose que S'il la poussoit toujours avec une force egale & Suffisante pour monter à 40. pieds"
+- translation: translation by the agent: "the ordinary height, which is 32 pieds"; "the whole operation will not last more than two seconds"; "this comes to the same as if it always pushed it with an equal force sufficient to rise to 40 pieds"
+- edition opened: nouvellemaniere00papigoog, leaves 23, 26-28, 30, IMG
+- note: 64/16/48 exact; 40 = arithmetic mean; isothermal mean 34.54; p. 20 prints "54" (flag 6).
+
+### L-P21
+- claim: Papin compares with Savery on fuel and on height.
+- class: quote
+- source: Papin 1707, ch. IV pp. 25-28
+- type: D
+- quote: "se peut échauffer bien plus promptement & à moins de frais que les deux vaisseaux que M. Savery appelle *boillers*"; "ce n'est qu'apres que l'eau est échauffée qu'on la peut pousser à 20. ou 25. pieds de hauteur"
+- translation: translation by the agent: "can heat much more quickly and at less cost than the two vessels that Mr. Savery calls boilers"; "only after the water is heated can it be pushed to 20 or 25 pieds of height"
+- edition opened: nouvellemaniere00papigoog, leaves 33-36, IMG
+- note: no measured fuel quantity for either machine.
+
+### L-P22
+- claim: Kassel test machine: tube just over 5 pouces, ~70 pieds, ~600 livres of water; ~1 s delay; 3-4 s an opening.
+- class: act
+- source: Papin 1707, ch. VIII pp. 56-58
+- type: D
+- quote: "il se passe environ une seconde de temps avant qu'on voie rien sortir"; "il faut trois ou quatre secondes avant de refermer le robinet E"
+- translation: translation by the agent: "about one second of time passes before anything is seen to come out"; "three or four seconds are needed before closing cock E again"
+- edition opened: nouvellemaniere00papigoog, OCR only (t1707.txt, near line 2170)
+- note: OCR; 661.6 livres recomputed at 5 pouces.
+
+### L-P23
+- claim: with digesters Papin made pressures of eleven times the air.
+- class: content of a paper
+- source: Papin 1707, ch. III p. 23
+- type: D
+- quote: "J'ay fait quelques fois des pressions equivalentes à onze fois la pression de l'air"
+- translation: translation by the agent: "I have sometimes made pressures equal to eleven times the pressure of the air"
+- edition opened: nouvellemaniere00papigoog, OCR only
+- note: 1681 maximum printed: about 10 (IMG).
+
+### L-P24
+- claim: Huygens sent the 1693 piece to de la Hire for the collection.
+- class: act
+- source: Divers ouvrages 1693, preface
+- type: D
+- quote: "il lui envoya ceux qu'on a inserez ici, à sçavoir ... une nouvelle force mouvante par le moyen de la poudre à canon"
+- translation: translation by the agent: "he sent him those that are inserted here, namely ... a new motive force by means of gunpowder"
+- edition opened: bub_gb_evu0Wb0tgWQC, leaves 7-8, IMG
+- note: none.
+
+### L-P25
+- claim: the 1695 Latin reprint of the 1690 text corrects "triplicata" to "duplicata".
+- class: content of a paper
+- source: Papin, Fasciculus dissertationum, 1695, p. 58
+- type: D
+- quote: "& sic in caeteris pressionem augeri in ratione duplicata diametrorum"
+- translation: translation by the agent: "and so in the other cases the pressure grows in the duplicate (square) ratio of the diameters"
+- edition opened: https://www.digitale-sammlungen.de/en/view/bsb10843010, canvas 72, IMG, first printing (REC)
+- note: the reprint runs pp. 53-62 and ends "Hactenus Acta Eruditorum".
+
+### L-P26
+- claim: 1695 adds a wind-driven furnace that empties a tube in 15 seconds against 1 minute in the Acta, and admits daily fuel cost.
+- class: content of a paper
+- source: Fasciculus 1695, pp. 62-63
+- type: D
+- quote: "quum enim, juxta experimentum in Actis Erud. editum, ad tubi evacuationem integrum temporis minutum requireretur; hoc posteriori artificio comprobatum est quod quindecim secunda sufficiunt ad eundem tubum perfectè evacuandum"
+- translation: translation by the agent: "for whereas, by the experiment published in the Acta Erud., a whole minute was needed to empty the tube, with this later device it was proved that fifteen seconds are enough to empty the same tube perfectly"
+- edition opened: bsb10843010, canvas 77, IMG, first printing
+- note: the cost sentence on p. 62 is OCR.
+
+### L-P27
+- claim: under Huygens, Papin compressed air in a glass vessel to 60 times its usual quantity, read by a mercury gauge, until it burst.
+- class: tie
+- source: Fasciculus 1695, p. 116 ("Flamma sub aquis")
+- type: D
+- quote: "prout patet ex experimento quod à me olim institutum est sub *Perillustri Domino Christiano Hugenio*"; "quantitatem aeris in dictum vas vi intrusam sexagies fuisse majorem quam quae in ipso solebat contineri"
+- translation: translation by the agent: "as is clear from an experiment that I once made under the most illustrious Mr Christiaan Huygens"; "the quantity of air forced into the vessel was sixty times greater than it usually held"
+- edition opened: bsb10843010, canvas 130, IMG, first printing
+- note: date of the experiment not printed; the letter is addressed to Du Rosay.
+
+## Rows from the engines report (prefix E)
+
+Format: id | claim | class | source | type | quote | translation | edition opened | note
+
+| id | claim | class | source | type | quote | translation | edition | note |
+|---|---|---|---|---|---|---|---|---|
+| E1 | Savery showed a working model to the Royal Society on 14 June 1699 | Use of work | SAV99 p.228 | IMG | "MR. Savery, *June* 14. 1699. Entertain'd the *Royal Society* with shewing a small Model of his Engine for raising Water by the help of Fire, which he set to Work before them; the Experiment succeeded according to Expectation, and to their Satisfaction." | — | Phil. Trans. 21 first printing | date style not stated (England used OS) |
+| E2 | The 1699 key names nine parts A–I | — | SAV99 p.228 | IMG | "A the Furnace B The Boyler C Two Cocks which Convey the Steam by turns, to the Vessels D …" | — | same | A and B appear only in Fig. II on the plate, while the key says Fig. 1 |
+| E3 | The issue number of the account is 253 | — | SAV99 p.228, plate | IMG | "Philos. Transact. N:253" | — | same | no month printed on the page |
+| E4 | Savery cites the account as Numb. 252 | — | MF A4 footnote | IMG | "* Philosoph. Transact. Numb.252." | — | MF 1702 | FLAG against E3 |
+| E5 | Switzer cites N°. 252 | — | SW p.325 | IMG | "a Recommendation of it from the Royal Society *in Transac.* N°. 252." | — | SW vol. 2 | same error |
+| E6 | Savery showed a model to the King at Hampton Court and had a patent and an Act | Tie | MF A2 | IMG | "an Experiment before you at Hampton-Court of a small Moddle of my Engine … enabled me by your Royal Assent to a Patent and Act of Parliament" | — | MF 1702 | King not named |
+| E7 | Savery worked the model at Gresham College on 14 June 1699 "At the Request of some of your Members" | Tie | MF A4 | IMG | "AT the Request of some of your Members at the Weekly Meeting at *Gresham-Colledge, June* the 14th 1699." | — | MF 1702 | |
+| E8 | Savery trained workmen at great cost | — | MF A4 | IMG | "I have met with great Difficulties and Expence, to instruct Handicraft Artificers to forme my Engine according to my Design" | — | MF 1702 | |
+| E9 | Address to the Adventurers dated 22 Sept 1701 | — | MF p.10 | IMG | "London, Sept.22. 1701." | — | MF 1702 | style not stated |
+| E10 | Savery calls fire "a much Stronger and Cheaper Force" | — | MF p.4 | IMG | "had I not *happily* found out this *new*, but yet a much *Stronger* and *Cheaper Force* or Cause of Motion" | — | MF 1702 | |
+| E11 | Condensation by cold water makes a vacuum and the atmosphere refills the vessel | — | MF pp.19–20 | IMG | "causes by its Coolness the Steam … to Condence, and become a *Vacuum*, or empty Space. So that the *Vessel* P No (1.) is by the *External* Pressure of the *Atmosphere*, or what is vulgarly called *Suction*, immediately *Refilled*" | — | MF 1702 | |
+| E12 | Engine rated against 10–12 horses kept | — | MF pp.29–30 | IMG | see 5e | — | MF 1702 | claim, no test reported |
+| E13 | Grate size; coal "of no account"; quantity not ascertainable | — | MF pp.35–36 | IMG | see 5e | — | MF 1702 | FLAG 7 |
+| E14 | 3¼-inch engine to deliver about 70 ft | — | MF p.48 | IMG | "an *Engine* carrying 3¼ Inch Bore, is to be fixed to deliver *Water* about seventy foot *high*" | — | MF 1702 | fraction checked on crop |
+| E15 | Cornwall: 42 s a day labour for three lifts | — | MF p.64 | IMG | see 5e | — | MF 1702 | recompute 504 d = 42 s |
+| E16 | 8 d against 12 d; £33 6s 8d in £100 | — | MF pp.76–77 | IMG | see 5e | — | MF 1702 | recompute exact |
+| E17 | Force "in a manner Infinite" to 500 or 1000 ft | — | MF p.62 | IMG | "the Force used in my Engine is in a manner Infinite and unlimitted, and will Raise your Water 500 or 1000 foot high, were any Pit so deep" | — | MF 1702 | |
+| E18 | Sorocold praised | Judgement in print | MF p.31 | IMG | "the Ingenious Mr. *George Sorocold*" | — | MF 1702 | |
+| E19 | Worcester's Century of Inventions printed 1663; Savery's engine taken from him | Judgement in print | DES p.465 | IMG | "will easily appear to have been taken from him; tho' Captain *Savery* denied it" | — | DES 1744 | |
+| E20 | Savery bought and burned Worcester's books (hearsay) | Tie | DES p.465 | IMG | "bought up all the Marquis of *Worcester*'s Books that he could purchase in *Pater-Noster-Row*, and elsewhere, and burn'd 'em in the presence of the Gentleman his Friend, who told me this." | — | DES 1744 | second-hand, informant unnamed |
+| E21 | Savery engines served gentlemen's seats, not mines | Judgement in print | DES p.466 | IMG | "did erect several, which rais'd Water very well for Gentlemen's Seats; but could not succeed for Mines" | — | DES 1744 | |
+| E22 | Desaguliers saw Savery make steam 8–10 times stronger than air | Tie | DES pp.466–467 | IMG | "I have known Captain *Savery*, at *York*-Buildings, make Steam eight or ten times stronger than common Air" | — | DES 1744 | first-hand |
+| E23 | Newcomen (ironmonger) and Cawley (glazier) of Dartmouth brought it to its present form | Use of work | DES p.467 | IMG | "till Mr. *Newcomen*, an Iron-monger, and *John Cawley*, a Glazier living at *Dartmouth*, brought it to the present Form in which it is now used, and has been near these 30 Years." | — | DES 1744 | spelling Cawley |
+| E24 | Improvements owed to chance | Judgement in print | DES p.474 | OCR | "since Mr. Newcomen and Mr. Cawley first made it go with a Piston … almost every Improvement has been owing to Chance" | — | DES 1744 | not checked on image |
+| E25 | Newcomen and Calley experimented about 1710; Griff proposal late 1711 | Use of work | DES p.532 | IMG | "*Tho. Newcomen*, Ironmonger, and *John Calley*, Glazier, of *Dartmouth* in the *County* of *Southampton*, (Anabaptists) made then several Experiments in private, and having brought it to work with a Piston, &c. in the latter End of the Year 1711, made Proposals to draw the Water at *Griff* in *Warwickshire*; but their Invention meeting not with Reception, in *March* following," | — | DES 1744 | side note "About the Year 1710."; FLAG county; date style not stated (March 1711/12 by OS reckoning is an inference) |
+| E26 | Through Potter of Bromsgrove they bargained with Back of Wolverhampton | Tie | DES p.533 | IMG | "thro' the Acquaintance of Mr. *Potter* of *Bromsgrove* in *Worcestershire*, they bargain'd to draw Water for Mr. *Back* of *Woolverhampton*, where, after a great many laborious Attempts, they did make the Engine work" | — | DES 1744 | |
+| E27 | They found by accident what theory could not give | Judgement in print | DES p.533 | IMG | "not being either Philosophers to understand the Reasons, or Mathematicians enough, to calculate the Powers, and to proportion the Parts, very luckily by Accident found what they sought for." | — | DES 1744 | |
+| E28 | Birmingham workmen gave pump valves, clacks, buckets (side note 1712) | — | DES p.533 | IMG | "being so near *Birmingham*, and having the Assistance of so many admirable and ingenious Workmen, they soon came to the Method of making the Pump-Valves, Clacks and Buckets" | — | DES 1744 | |
+| E29 | Internal injection found by a hole in the piston | — | DES p.533 | IMG | "they found a Hole in the Piston, which let the cold Water in to condense the Steam in the Inside of the Cylinder, whereas before they had always done it on the Outside." | — | DES 1744 | side note "INJECTION." |
+| E30 | Humphry Potter's "Scoggan" (side note 1713) raised strokes from 6–10 to 15–16 a minute | Use of work | DES p.533 | IMG | "thereby they were capable of only giving six, eight, or ten Strokes in a Minute, 'till a Boy, *Humphry Potter*, who attended the Engine, added (what he call'd *Scoggan*) a Catch that the Beam Q always open'd: and then it would go 15 or 16 Strokes in a Minute." | — | DES 1744 | BAR key 13 also names "Scoggen" (1719) |
+| E31 | Beighton removed the catches in an engine at Newcastle, 1718 | Use of work | DES p.533 | IMG | "Mr. *Henry Beighton*, in an Engine he had built at *Newcastle* on *Tyne* in 1718, took them all away, the Beam itself simply supplying all much better." | — | DES 1744 | |
+| E32 | Desaguliers gave Beighton the steel-yard on the safety valve about 1717 | Tie | DES p.533 | IMG | "N. B. *About the Year* 1717, *I communicated to Mr.* H. Beighton *the Use of the Steel-Yard over the Puppet-Clack, or Safety-Valve, which he applied to some Engines.*" | — | DES 1744 | |
+| E33 | Leathering of the piston found by accident about 1713 | — | DES p.533 | IMG | "a Bridle Rein, or even a soft thick Piece of Rope or Match going round would make the Piston Air and Water-tight." | — | DES 1744 | |
+| E34 | Beighton: 1 cubic inch of water makes 13,338 of steam | Use of work | DES pp.533–534 | IMG | see 5b | — | DES 1744 | FLAG 1 |
+| E35 | Beighton's table published 1717 | Use of work | DES p.534–535 | IMG | see 5c | — | DES 1744 reprint of a 1717 table | 1717 printing not opened |
+| E36 | Ale gallon 282, wine 231; pints 38,2 and 28,87 | — | DES p.536 | IMG | see section 3 | — | DES 1744 | |
+| E37 | Cast-iron cylinders not advised | Judgement in print | DES p.536 | IMG | "I would advise nobody to have them; because tho' there are Workmen that can bore them very smooth, yet none of them can be cast less than an Inch thick" | — | DES 1744 | |
+| E38 | Newcomen's rule for the power | Use of work | DES p.482 | IMG | see 5a | — | DES 1744 | FLAG 6 |
+| E39 | Griff: 48 hundred works 32 hundred | — | DES p.482 | IMG | see 5a | — | DES 1744 | 32/48 = 2/3 |
+| E40 | Griff costs ≤ £150 a year against ≥ £900 for horses | — | DES p.482 | IMG | see 5a | — | DES 1744 | 1/6 |
+| E41 | Griff engine power only 1/100 of the cylinder in 1720s state | — | DES p.470 | IMG | "not above the 100th Part of the Power in this Engine, (being one of the Engines at *Griff* near *Coventry*, as it work'd above 20 Years ago)" | — | DES 1744 | |
+| E42 | Desaguliers' one-receiver Savery engine (1716 with 's Gravesande): one receiver emptied 3 times while two emptied once each | — | DES p.485 | OCR | "This Model soon shew'd us that one Receiver could be emptied three times, whilst two succeeding ones could be emptied but once a-piece. So that by this means an Engine would be so simple, as to be more easily work'd, cost almost half less, and raise a third more Water" | — | DES 1744 | not checked on image |
+| E43 | A boiler burst when a man overloaded the steel-yard | — | DES p.489 | OCR | "burst the Boiler with a great Explosion, and kill'd the poor Man who stood near" | — | DES 1744 | "about three Years ago" |
+| E44 | Desaguliers' Savery engine: a large parlour fire raised 15 tons an hour | — | DES p.489 | OCR | "About as much Fire as a common large Parlour-Fire was sufficient to work this Engine, and raise 15 Tons per Hour." | — | DES 1744 | |
+| E45 | Jones's lever-engine model 1728: 4 tons an hour, cost £300; Desaguliers' Savery engine 10 tons an hour 38 ft, cost £80 | Tie | DES pp.489–490 | OCR | "it rais'd but four Tons per Hour into the same Cistern as mine: It cost him 300 *l*. and mine, having all Copper Pipes, had cost me but 80 Pounds." | — | DES 1744 | |
+| E46 | Papin's 1707 preface: experiments from 1698 for the Landgrave; Leibniz letter 6 January 1705 sent Savery's printed figure | Tie | BEL art.1276–1277 | OCR | see 6 row 23 | translation not yet made for the full passage | BEL 1739 | Bélidor quotes Papin; Papin 1707 not opened |
+| E47 | Bélidor judges Savery's machine far more perfect than Papin's | Judgement in print | BEL art.1278 | OCR | "il s'en faut bien qu'elle soit aussi ingénieuse & aussi achevée que celle de M. Saveri" | "it falls well short of being as ingenious and as finished as Mr Saveri's" (translation by the agent) | BEL 1739 | |
+| E48 | Amontons' fire-mill, Mémoires 1699 | Judgement in print | BEL art.1279–1281 | OCR | "il y propose une roue de moulin extrêmement ingénieuse … qu'il nomme moulin à feu" | "he proposes an extremely ingenious mill wheel … which he calls a fire-mill" (translation by the agent) | BEL 1739 | |
+| E49 | Royal Society letters to Bélidor credit Savery and mention Newcomen | Tie | BEL art.1281 | IMG | see 5d | see 5d | BEL 1739 | letters not opened |
+| E50 | All fire-engines outside Britain built by Englishmen, e.g. Fresnes | Judgement in print | BEL art.1281 | IMG | see 5d | see 5d | BEL 1739 | |
+| E51 | Desaguliers told Bélidor steam force stays within 1/10 of air | Use of work | BEL art.1316 | IMG | see 5d | see 5d | BEL 1739 | |
+| E52 | Fresnes calculation 10828 against 9165 livres | — | BEL art.1318 | IMG | see 5d | — | BEL 1739 | FLAG 2 |
+| E53 | Fresnes 155 muids an hour at 46 toises | — | BEL art.1320 | IMG | see 5d | see 5d | BEL 1739 | |
+| E54 | Fresnes replaced a machine needing 20 men and 50 horses | — | BEL art.1321 | IMG | see 5d | see 5d | BEL 1739 | FLAG 10 |
+| E55 | Fresnes burns 2 muids of coal a day | — | BEL art.1322 | IMG | see 5d | see 5d | BEL 1739 | FLAG 9 |
+| E56 | Switzer knew Savery; Savery's first engine played in a potter's house at Lambeth | Tie | SW p.325 | IMG | "I have heard him say my self, that the very first Time he play'd, it was in a Potter's House at *Lambeth*" | — | SW vol. 2 | |
+| E57 | Savery's hint said to come from a tobacco pipe | — | SW p.325 | IMG | "the first Hint from which it is said he took this Engine, was from a Tobacco Pipe, which he immers'd to wash or cool it" | — | SW vol. 2 | "it is said" |
+| E58 | Small engine costs about £50 and a bushel of coal a day | Tie | SW p.328 | IMG | see 5f | — | SW vol. 2 | FLAG 3 |
+| E59 | Newcomen as early as Savery; joined as partner because of the patent | Judgement in print | SW p.342 | IMG | "I am well inform'd, that Mr. *Newcomen* was as early in his Invention, as Mr. *Savery* was in his, only the latter being nearer the Court, had obtain'd his Patent before the other knew it; on which Account Mr. *Newcomen* was glad to come in as a Partner to it." | — | SW vol. 2 | second-hand ("well inform'd") |
+| E60 | Dudley Castle engine 1712: dimensions | — | BAR | IMG | see 5g | — | original print | |
+| E61 | Triewald: Savery's privilege extended 25 years by Act, plus £2000; Newcomen at Dartmouth without knowledge of Savery | Use of work | TRI p.[1] §1 | IMG | "derstädes har ock allaredan för 36 år sedan en mycket namnkunnig Capitain Thomas Savery benämnd i många års tid winlagdt sig om at igenom Eld kunna opfordra Watn, och då 14 År woro förflutne, samt hans Privilegium expirerat, blef honom ey allenast å nyo 25 års Privilegier igenom en Parlaments-Act förunte, utan ock han sielf med en ansenlig Summa Penningar af 2000 Pund Sterling opmuntrad at fortfara med sin Invention … Samma Tid hade då redan uti Dartmouth, en Mann wid Namn Thomas Newcomen, utan at äga den ringaste Kundskap af Cap. Saverys Speculationer" | "there, already 36 years ago, a very well-known Captain Thomas Savery for many years strove to raise water by fire, and when 14 years had passed and his privilege had expired, he was not only granted a new privilege of 25 years by an Act of Parliament but was also himself encouraged with a considerable sum of money, 2000 pounds sterling, to continue his invention … At the same time there was already at Dartmouth a man named Thomas Newcomen, without the least knowledge of Captain Savery's speculations" (translation by the agent) | TRI 1734 | the 14-year/25-year sentence is Triewald's; no Act text opened; "36 år" from 1734 points to 1698 (inference) |
+| E62 | Triewald: 10 years on the model; accident with cold water through the solder; partnership with Savery | Use of work | TRI pp.2–3 §2, §4 | IMG | "Uti 10 samfälte åhr arbetades på modellen af denna wår Eld-Machin … så nödgades de senare förena sig med Cap. Savery och sluta et Compagnie" | "For 10 consecutive years work went on with the model of this our fire-engine … so the latter were obliged to join with Capt. Savery and form a company" (translation by the agent) | TRI 1734 | §2 says the cold water entered through a fault in the tin solder of the lead casing |
+
+## Rows from the tests report (prefix L-T)
+
+### L-T1
+- claim: Amontons read the moulin-à-feu memoir to the Académie on 20 June 1699.
+- class: date
+- source: Amontons, "Moyen de substituer commodement l'action du feu …", Mém. Acad. roy. sci. 1699, p.112; reprint Paris 1732.
+- type: D
+- quote: "20. Juin 1699." (margin)
+- translation: "20 June 1699." (translation by the agent)
+- edition opened: https://archive.org/details/histoiredelacad99laca leaf 282, IMG; reprint (1732, "Troisiéme Edition")
+- note: Hutchings 2021 (SEC, Exa extract) says the minutes show reading 20 June and completion 24 June 1699, and one data point in the minutes absent from print. Gregorian (France). Style: NS.
+
+### L-T2
+- claim: Amontons says that he did an air-spring experiment with the zimosimetre twelve years earlier, in August.
+- class: act / date
+- source: same, p.116
+- type: D (own recollection in a 1699 document)
+- quote: "Cette expérience étant conforme à une autre que je fis il y a douze ans au mois d'Août, où les chaleurs sont fort grandes, avec le zimosimetre"
+- translation: "This experiment agreeing with another which I made twelve years ago in the month of August, when the heats are very great, with the zimosimetre" (translation by the agent)
+- edition opened: leaf 288, IMG
+- note: year ≈ 1687 is an inference (1699 − 12); not printed.
+
+### L-T3
+- claim: Amontons applied five men, then horses for three months, to a machine; the horses could not stand the work and died.
+- class: act
+- source: same, p.119
+- type: D
+- quote: "On a appliqué cinq hommes au mouvement d'une machine … On a ensuite mis des chevaux pour faire travailler cette machine, ils ont travaillé pendant trois mois; … ils n'ont pût résister à ce travail, & ils y périssoient."
+- translation: "Five men were applied to the motion of a machine … Horses were then put to work this machine; they worked for three months; … they could not stand this work, and died at it." (translation by the agent)
+- edition opened: leaf 291, IMG
+- note: impersonal "On"; the text does not say who ran the machine, where, or when.
+
+### L-T4
+- claim: Amontons rates a horse as a continual power of 60 livres going one lieue per hour, and a man as 12½ livres going ¼ lieue per hour, about 1/6 of a horse.
+- class: content of a paper
+- source: same, pp.120-121
+- type: D
+- quote: see p.120 and p.121 quotes in §4.
+- edition opened: leaves 292-293, IMG
+- note: lieue not defined; the two printed ratings give 1/19.2, not 1/6.
+
+### L-T5
+- claim: Amontons states that friction is proportional to load, not to the area in contact (in the moulin-à-feu memoir).
+- class: content of a paper
+- source: same, p.122
+- type: D
+- quote: "c'est une erreur de croire, que les frotemens dans les machines augmentent ou diminuent à proportion que les parties qui frottent, ont plus ou moins d'étenduë"
+- translation: "it is an error to believe that frictions in machines increase or decrease in proportion as the rubbing parts have more or less extent" (translation by the agent)
+- edition opened: leaf 294, IMG
+- note: Hutchings 2021 (SEC) makes the same priority point against the December 1699 paper.
+
+### L-T6
+- claim: Amontons concludes the moulin à feu would equal at least 39 horses or 234 men.
+- class: content of a paper
+- source: same, p.125; plate p.123 caption; Histoire 1699 p.103
+- type: D
+- quote: "il suit que ce moïen tiendroit encore lieu au moins de 39. chevaux, ou de 234. hommes, par l'expérience sixiéme"
+- translation: "it follows that this means would still be worth at least 39 horses, or 234 men, by the sixth experiment" (translation by the agent)
+- edition opened: leaf 299, IMG
+- note: "ce qui suppose que le degré de chaleur ne soit qu'égal à celui de l'eau boüillante". No machine is reported as built. Histoire 1699 (OCR, not checked on image) says "voici en gros quelle est la machine que Monsieur Amontons construit" — "construit" may mean "constructs" (designs); not evidence of a built machine.
+
+### L-T7
+- claim: After Amontons's statement on friction in his moulin-à-feu discourse, La Hire tested it at once by experiment.
+- class: tie
+- source: [Fontenelle], Histoire de l'Acad. roy. sci. 1699, p.104 ("Sur les frottemens des machines")
+- type: D (Histoire of the year)
+- quote: "Dans le Discours que fit M. Amontons sur son Moulin à feu, il avança seulement en passant, que c'étoit une erreur de croire … Cette nouveauté causa quelque étonnement à l'Académie. M. de la Hire consulta aussi-tôt l'expérience"
+- translation: "In the Discourse that M. Amontons gave on his Moulin à feu, he put forward only in passing that it was an error to believe … This novelty caused some astonishment in the Académie. M. de la Hire at once consulted experiment" (translation by the agent)
+- edition opened: leaf 140 region, OCR (not compared with image); reprint 1732
+- note: tie = La Hire acted on Amontons's claim in the same Académie (works in response). Brief person La Hire is not in the chapter list.
+
+### L-T8
+- claim: In 1702 Amontons corrected his 1699 figure: the boiling-water spring gain is not fixed at 10 pouces of mercury but about one third of the load.
+- class: content of a paper / own earlier view
+- source: Amontons, "Discours sur quelques propriétés de l'Air …", Mém. 1702 p.155; reprint Paris 1743
+- type: D
+- quote: see §4 1702 p.155.
+- edition opened: https://archive.org/details/histoiredelacad02laca leaf 331, IMG; reprint (1743)
+- note: margin "1702. 28. Juin."
+
+### L-T9
+- claim: The 1702 memoir refers back to the tubes of the 1699 memoir.
+- class: cross-over
+- source: same, p.159
+- type: D
+- quote: "*ABCD* est un de ces tubes de verre dont je me suis servi pour les expériences ci-devant rapportées dans les Mémoires de 1699"
+- edition opened: leaf 335, IMG
+- note: the engine is named only in the Histoire 1702 summary (OCR p.3: "pour son Moulin à feu").
+
+### L-T10
+- claim: Blake read his paper on steam-engine cylinder proportions on 23 May 1751.
+- class: date
+- source: Blake, Phil. Trans. 47 (1751), p.197; first printing
+- type: D
+- quote: "Read May 23. 1751."
+- edition opened: jstor-105042 PDF p.2, IMG
+- note: England, Old Style (before Sept 1752).
+
+### L-T11
+- claim: Blake calls the "fire-engine" more properly the "steam-engine".
+- class: quote
+- source: same, p.197
+- type: D
+- quote: "THE fire-engine, or (to term it more properly) the steam-engine, for draining of mines, is a master-piece of machinery"
+- edition opened: PDF p.2, IMG
+- note: "first use in Phil. Trans." (H-P18) not tested.
+
+### L-T12
+- claim: Blake uses Newton's Principia Book I Prop. 39.
+- class: content of a paper (use of work)
+- source: same, p.199
+- type: D
+- quote: "by what Sir Isaac Newton has demonstrated (*Book* 1. *Prop.* 39.) of the descent of bodies"
+- edition opened: PDF p.4, IMG
+- note: use of work, not a tie.
+
+### L-T13
+- claim: Fitz-Gerald took the idea of blowing air through boiler water from Hales's salt-water account.
+- class: cross-over (use of work)
+- source: Fitz-Gerald, Phil. Trans. 50 (1757), p.53; read 17 Feb 1757 (OS)
+- type: D
+- quote: "ON reading Dr. Hales's account of purifying salt water, by blowing showers of air thro', it occurred to me, that something of the kind might be applied with advantage to the steam or fire-engine"
+- edition opened: jstor-105235 PDF p.2, IMG
+- note: use of work.
+
+### L-T14
+- claim: Fitz-Gerald tested the method on the York-buildings water-works engine and reported a coal saving.
+- class: act
+- source: same, pp.54, 57
+- type: D
+- quote: "I then applied a machine of this kind to the engine at the York-buildings water-works, the boiler of which is 15 feet diameter." / "it required half a bushel in the hour less than he generally used, and the engine threw up as much water."
+- edition opened: PDF pp.3, 8, IMG
+- note: "he" = the person who attends the engine (unnamed). Bushel not defined.
+
+### L-T15
+- claim: Fitz-Gerald withdrew the cause given in his first paper (air did not pass through the water).
+- class: content of a paper / own earlier view
+- source: Fitz-Gerald, Phil. Trans. 50, pp.370-373; read 24 Nov 1757
+- type: D
+- quote: "relate the further experiments, that were made, which evidently demonstrate the error of the former" (p.371); "The attempt, tho' it has failed demonstrably in that point, has produced the same effect from another cause, as to saving coals" (p.373)
+- edition opened: jstor-105270 PDF pp.3, 5, IMG
+- note: none.
+
+### L-T16
+- claim: Hales asked Fitz-Gerald to help contrive a machine to work mine ventilators by the fire-engine.
+- class: tie
+- source: Fitz-Gerald, letter to Tho. Birch, Phil. Trans. 50, p.727; read 8 June 1758; dated Poland-Street, 7 June 1758
+- type: D
+- quote: "THE reverend and ingenious Dr. Hales … did me the honour of applying to me for assistance in contriving a machine to work the ventilator, by the help of the fire-engine"
+- edition opened: jstor-105322 PDF p.2, IMG
+- note: tie Hales ↔ Fitz-Gerald (request, joint aim). Letter addressed to Birch (Secretary R.S.).
+
+### L-T17
+- claim: Smeaton made most of the model experiments in 1752 and 1753 and delayed presenting them until tested in practice.
+- class: date / act
+- source: Smeaton, Phil. Trans. 51 (1759), p.101; read 3 and 10 May 1759 (p.100)
+- type: D (own statement)
+- quote: "the models referred to, and the greatest part of the following experiments, were made in the years 1752 and 1753, yet I deferred offering them to the Society, till I had an opportunity of putting the deductions made therefrom in real practice"
+- edition opened: jstor-105363 p.101 OCR ("175-3"); p.100 date IMG
+- note: none.
+
+### L-T18
+- claim: Smeaton defines power as weight raised × height in a given time.
+- class: content of a paper
+- source: same, p.105
+- type: D
+- quote: see §Smeaton definition.
+- edition opened: PDF p.9, IMG
+- note: step-5 inference "p.105" confirmed.
+
+### L-T19
+- claim: Smeaton takes Desaguliers's rating of a man and reckons 5 men to a horse.
+- class: cross-over (use of work)
+- source: same, pp.166, 168
+- type: D
+- quote: "Desaguliers makes the utmost power of a man, when working so as to be able to hold it for some hours, to be equal to that of raising an hogshead of water 10 feet high in a minute." / "equal to the power of 18,3 men, or of 3 2/3 horses; reckoning 5 men to a horse"
+- edition opened: PDF pp.72, 74, IMG
+- note: use of work (Desaguliers), not a tie.
+
+### L-T20
+- claim: Smeaton compared a 30-ft-sail windmill with 2 horses on the same oil-mill runners.
+- class: act
+- source: same, p.168
+- type: D
+- quote: "I observed, that when the sails made 11 turns in a minute … the runners then made 7 turns in a minute: whereas 2 horses, applied to the same 2 runners, scarcely worked them at the rate of 3 1/2 turns in the same time."
+- edition opened: PDF p.74, IMG
+- note: place and date not given.
+
+---
+
+## Rows from the lives report (prefix L-V2)
+
+### L-V2-1
+- claim: Papin was baptised at Blois on 22 Aug 1647.
+- class: date
+- source: Gerland, Biographie, chapter 1, first paragraph, Berlin 1881; reprint (later edition of documents).
+- type: H
+- quote: "Denis Papin (Dionysius Papinus) war am 22. August 1647 in Blois von reformirten Eltern geboren."
+- translation: "Denis Papin was born on 22 August 1647 at Blois, of reformed parents." (translation by the agent)
+- edition opened: archive.org leibnizensundhu00leibgoog, text file, OCR
+- note: Royal Society catalogue (REC) says baptism 22 Aug 1647, birth at Chitenay near Blois. The birth date is not documented apart from the baptism.
+
+### L-V2-2
+- claim: On 2 Apr 1684 OS the Council of the Royal Society made Papin temporary curator at thirty pounds per annum.
+- class: act
+- source: Birch, History of the Royal Society, vol. 4, 1757, p. 277.
+- type: D (reprint of the minute)
+- quote: "thirty pounds per annum" (full line to copy from `img/b4_284.jpg`)
+- edition opened: archive.org bub_gb_q2EVAAAAQAAJ, leaf 284, IMG
+- note: none.
+
+### L-V2-3
+- claim: On 23 Nov 1687 OS the Council paid Papin "22 l. 10 s. in full of all accounts, being three quarters salary" and he went to Marburg.
+- class: act
+- source: Birch IV p. 553.
+- type: D
+- quote: "22 l. 10 s. in full of all accounts, being three quarters salary"
+- edition opened: bub_gb_q2EVAAAAQAAJ, leaf 560, IMG
+- note: 3 x (7 l. 10 s.) = 22 l. 10 s. (computed; one quarter 7 l. 10 s. = a quarter of 30 l.).
+
+### L-V2-4
+- claim: Papin wrote to Huygens on 20 Aug 1690 that steam makes a better vacuum than gunpowder.
+- class: content of a paper | tie
+- source: OC9 p. 465-466, N° 2608, letter, original in the Huygens collection at Leiden; Oeuvres edition 1901.
+- type: D
+- quote: "ell'a encor vn grand avantage en ce qu'elle fait le vuide parfait; au lieu que la flame de la poudre a canon laisse toujours quelque quantite d'air"
+- translation: "it has also a great advantage: it makes the vacuum perfect, whereas the flame of gunpowder always leaves some quantity of air" (translation by the agent)
+- edition opened: archive.org oeuvrescomplte09huyguoft, text, OCR
+- note: Huygens answered on 14 Dec 1690 about optics (N° 2706 Appendix); no opinion on steam found.
+
+### L-V2-5
+- claim: Papin lived with Huygens in 1673 to 1675.
+- class: tie
+- source: OC7 p. 477-478, Huygens to Oldenburg, 11 Jul 1675.
+- type: D
+- quote: "Il y a deux ans qu'il demeure avec moy ..."
+- translation: "It is two years that he lives with me ..." (translation by the agent)
+- edition opened: archive.org oeuvrescomplte07huyg, OCR
+- note: La Saussaye dates Papin at Paris from the end of 1671, "tres-probablement" (H).
+
+### L-V2-6
+- claim: Zeuner wrote to Leibniz on 27 Sep 1707 that the boatmen of Münden had stopped Papin's wheeled vessel.
+- class: act | tie
+- source: Gerland 1881, letter 151, p. 385.
+- type: D
+- quote: see T7.
+- edition opened: leibnizensundhu00leibgoog leaf 400, IMG
+- note: Gerland p. 106 (IMG): confiscation, then the boat "verheert"; the legend of a steam boat is called a "Sage".
+
+### L-V2-7
+- claim: Papin named Savery to the Royal Society on 11 Feb 1708.
+- class: judgement in print (document)
+- source: Gerland 1881, letter 152, p. 386 (from the RS Register vol. IX p. 108 via La Saussaye).
+- type: D
+- quote: see T12.
+- edition opened: leibnizensundhu00leibgoog leaf 401, IMG
+- note: the date and Register page are Gerland's statement.
+
+### L-V2-8
+- claim: Savery showed a model to the Royal Society on 14 Jun 1699.
+- class: act
+- source: Phil. Trans. vol. 21 No. 253 (1699) p. 228; first printing.
+- type: D
+- quote: see section 3.2.
+- edition opened: archive.org jstor-102623, leaf 2, IMG
+- note: Sav02 and Sw29 print "Numb. 252" (wrong).
+
+### L-V2-9
+- claim: Desaguliers knew Savery personally.
+- class: tie
+- source: Desaguliers, Course of Experimental Philosophy, vol. 2, 1744, p. 466; first printing.
+- type: R
+- quote: "I have known Captain Savery, at York-Buildings, make Steam eight or ten times stronger than common Air"
+- edition opened: courseofexperime00john_0, leaf 579, IMG
+- note: Sw29 p. 325 (IMG) says the same of Switzer.
+
+### L-V2-10
+- claim: Desaguliers names Newcomen among the joint inventors of the "Jack in a Box".
+- class: tie
+- source: Phil. Trans. vol. 34 (1726/7) p. 82; first printing.
+- type: D
+- quote: see T17.
+- edition opened: philosophicaltra3417roya, leaf 94, IMG
+- note: identity of the person by name only.
+
+### L-V2-11
+- claim: Newcomen came in as a partner to Savery's patent.
+- class: tie (report)
+- source: Switzer 1729, vol. 2, p. 342; first printing.
+- type: R
+- quote: see T15.
+- edition opened: leaf 96, IMG
+- note: Triewald §4 (SEC) says the same; no document of the agreement.
+
+### L-V2-12
+- claim: Papin's last letter is dated 23 Jan 1712; six of his papers were read between 25 Oct 1711 and 3 Jan 1712.
+- class: date | content
+- source: Gerland 1881, letter 159, p. 397-399 (RS MS P.2.94).
+- type: D
+- quote: "So ther' are at least 6 of my papers that have been read in the meetings of the R. S. and are not mentioned in the Register. Certainly, Sir, I am in a sad case"
+- edition opened: leaf 413, IMG for the list of dates; OCR for "sad case"
+- note: La Saussaye gives 12 Jan 1712 (Gerland's note, OCR).
+
+### L-V2-13
+- claim: A burial "Denys Papin" was entered at St Bride's on 26 Aug 1713.
+- class: date
+- source: London Metropolitan Archives P69/BRI/A/005/MS06540/003, through the Royal Society catalogue NA5721 and Wikipedia.
+- type: D read at second hand
+- quote: not obtained (register page not seen)
+- edition opened: catalogues.royalsociety.org; en.wikipedia.org, REC / SEC
+- note: the match with this Papin is an assumption of the finder.
+
+### L-V2-14
+- claim: Papin wanted to leave Marburg and asked Huygens to help.
+- class: motive
+- source: OC10, N° 2887 [1694].
+- type: D
+- quote: "qui me temoigne par ses lettres, qu'il ne se trouve pas assez bien, ni en repos, dans le poste ou il est et me prie de l'aider a le tirer de la"
+- translation: "who tells me in his letters that he does not feel well or at rest in the post where he is, and asks me to help him leave it" (translation by the agent)
+- edition opened: h10.txt (archive.org oeuvrescomplte10huyguoft), OCR
+- note: the recipient is unnamed in the edition.
+
+---------------------------------------------------------------------
+
+## Rows from the lives report, annex A (prefix L-V2-E)
+
+Edition labels. "IMG" = compared with the page image in this session. "IMG-nr" = compared with the image in the earlier pass of this task, spelling not re-proofed (the one re-proof, p.465, changed two spellings). Translation is "none" when the source is English. Type D/R/H only; where a document of the time was seen only through a later writer, type is D and the note says so.
+Desaguliers = https://archive.org/details/courseofexperime00john_0 (vol 2, 1744). Switzer = https://archive.org/details/bim_eighteenth-century_an-introduction-to-a-gen_switzer-stephen_1729_2. Savery 1702 = https://archive.org/details/bim_eighteenth-century_the-miners-friend-or-a_savery-thomas_1702. PT 21 = https://archive.org/details/jstor-102623. PT 34 = https://archive.org/details/philosophicaltra3417roya.
+
+### L-V2-E1
+- claim: Savery is called "Captain" in print in 1729 and 1744.
+- class: act
+- source: Switzer, Introduction to a General System of Hydrostaticks and Hydraulicks, vol 2, London 1729, p.325; Desaguliers, A Course of Experimental Philosophy, vol 2, London 1744, p.465.
+- type: R
+- quote: "the ingenious Captain Savery, sometime since deceased" (Switzer); "Captain Savery, having read the Marquis of Worcester's Book" (Desaguliers).
+- translation: none
+- edition opened: Switzer URL above, leaf 79, IMG-nr; Desaguliers URL above, leaf 578, IMG.
+- note: Savery's own title pages say "Gent." (1698 EEBO transcription SEC; 1702 title OCR).
+
+### L-V2-E2
+- claim: Savery became a captain in the engineers in 1702.
+- class: act
+- source: DNB 1897 "Savery, Thomas" (Carlyle); Smiles, Lives of Boulton and Watt, ch.3 note 16; Dalton, English Army Lists and Commission Registers, vol 6 (1904) p.46 and vol 5 (1906) p.120 note.
+- type: H
+- quote: DNB "In 1702 Savery became a captain in the engineers". Smiles note 16: pencil memorandum "[Thomas] Savery, Engineer officer, 1702-14". Dalton vol 6: "Thos. Savery* (Acting Engineer)" (Spain list 1707-1712). Dalton vol 5 note: engineers were appointed by Ordnance warrants "and not by Commissions from the Sovereign".
+- translation: none
+- edition opened: https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Savery,_Thomas SEC; https://www.gracesguide.co.uk/Lives_of_Boulton_and_Watt_by_Samuel_Smiles:_Chapter_3 SEC; https://archive.org/details/englisharmylist00daltgoog (vol 6) OCR; https://archive.org/details/englisharmylists05dalt (vol 5) OCR.
+- note: no commission found. My OCR grep of Dalton vol 5 found no Savery. Dalton's own note repeats the DNB.
+
+### L-V2-E3
+- claim: Savery's patent is dated 1698 (No. 356, 14 years).
+- class: date
+- source: DNB "Savery, Thomas"; Farey, A Treatise on the Steam Engine, London 1827, p.99.
+- type: H
+- quote: Farey "This patent bears date the 25th July, 1698, in the tenth year of the reign of William III."
+- translation: none
+- edition opened: https://www.e-rara.ch/zut/content/pagetext/18859823 SEC.
+- note: DNB Newcomen article gives 25 June 1698. Patent text: not found; my OCR search of Miner's Friend 1702 and PT 1699 found none. Style not known (July, not an issue).
+
+### L-V2-E4
+- claim: the Act for Savery's invention received Royal Assent on 4 May 1699 (10 Will. 3 c.31, private).
+- class: date
+- source: Journal of the House of Lords, vol 16 (1696-1701) pp.407-409 (20 March 1699) and pp.463-468 (4 May 1699).
+- type: D
+- quote: "29. An Act for the Encouragement of a new Invention by Thomas Savery, for raising Water, and occasioning Motion to all Sorts of Mill-work, by the impellent Force of Fire." (in the list of Bills passed on 4 May 1699). 20 March: "Hodie 1a vice lecta est Billa".
+- translation: none (Latin "Hodie 1a vice lecta est Billa" = "Today the Bill was read a first time", translation by the agent)
+- edition opened: https://www.british-history.ac.uk/lords-jrnl/vol16/pp463-468 and /pp407-409, SEC.
+- note: the assent formula for item 29 is not settled from my extract (the list has "Le Roy le veult" and "Soit fait come il est desiré" groups). DNB says the Act "passed on 25 April 1699" (conflict; the Lords Journal date I saw is 4 May).
+
+### L-V2-E5
+- claim: Savery worked a model before the Royal Society on 14 June 1699 and it succeeded.
+- class: act
+- source: Philosophical Transactions vol 21 No. 253 (1699) p.228; Savery, The Miner's Friend, London 1702, "To the Royal Society" p.1-2.
+- type: D
+- quote: PT: "Mr. Savery, June 14. 1699. Entertain'd the Royal Society with shewing a small Model of his Engine for raising Water by the help of Fire, which he set to Work before them; the Experiment succeeded according to Expectation, and to their Satisfaction." Savery: "At the Request of some of your Members at the Weekly Meeting at Gresham-Colledge, June the 14th 1699. I had the honour to work a small Moddle of my Engine before you, and you were pleased to approve of it."
+- translation: none
+- edition opened: PT 21 URL above, leaf 2 (= p.228), IMG; Savery 1702 URL above, leaves 6-7, IMG.
+- note: the Journal Book minute (JBO/10) not read; Weld 1848 and Farey 1827 print it in different words (table 1.1-a).
+
+### L-V2-E6
+- claim: Savery showed a model of his engine to the King at Hampton Court.
+- class: act
+- source: Savery, The Miner's Friend, 1702, dedication "To the King".
+- type: D
+- quote: "Your Majesty having been graciously pleased to permit an Experiment before you at Hampton-Court of a small Moddle of my Engine described in the following Treatise".
+- translation: none
+- edition opened: Savery 1702 URL above, leaf 2, IMG.
+- note: no year in the text. Smiles 1865 says 1698 (H, no source).
+
+### L-V2-E7
+- claim: Savery was elected Fellow of the Royal Society in 1706.
+- class: date
+- source: Royal Society catalogue, Fellow record NA2704; bond MS/390/119.
+- type: D
+- quote: "Date of election 13/02/1706"; bond dated 25 March 1706, 52 shillings yearly, signed Thomas Savery (catalogue text).
+- translation: none
+- edition opened: https://catalogues.royalsociety.org/CalmView/Record.aspx?id=NA2704&src=CalmView.Persons REC.
+- note: style not known (Feb 1706 may be 1705 Old Style). Catalogue record only.
+
+### L-V2-E8
+- claim: Savery held an office in the sick and hurt seamen commission.
+- class: act
+- source: Switzer 1729 p.325; RS NA2704; DNB.
+- type: R
+- quote: Switzer "one of the Commissioners of the Sick and Wounded"; RS "treasurer of the commission for sick and wounded seamen (1705)".
+- translation: none
+- edition opened: Switzer URL above, leaf 79, IMG-nr; RS record REC.
+- note: commissioner against treasurer. DNB: appointed in 1705 "through the patronage of Prince George of Denmark".
+
+### L-V2-E9
+- claim: Savery was surveyor of the Hampton Court waterworks.
+- class: date
+- source: RS NA2704 (1713); DNB (1714).
+- type: H
+- quote: quote not obtained (catalogue and DNB text give the year only).
+- translation: none
+- edition opened: RS record REC; DNB SEC.
+- note: conflict 1713 against 1714; no document found.
+
+### L-V2-E10
+- claim: Savery died in May 1715.
+- class: date
+- source: RS NA2704; DNB.
+- type: H
+- quote: RS: burial St Giles Camberwell 22 May 1715 (catalogue text). DNB: will dated 15 May, proved 19 May 1715.
+- translation: none
+- edition opened: RS record REC; DNB SEC.
+- note: no parish register opened.
+
+### L-V2-E11
+- claim: Savery took his engine from the Marquis of Worcester and burned the Marquis's books.
+- class: motive
+- source: Desaguliers 1744, vol 2, pp.465-466.
+- type: R
+- quote: "which being compared with the Marquis of Worcester's Description, will easily appear to have been taken from him; tho' Captain Savery denied it, and the better to conceal the matter, bought up all the Marquis of Worcester's Books that he could purchase in Pater-Noster-Row, and elsewhere, and burn'd 'em in the presence of the Gentleman his Friend, who told me this."
+- translation: none
+- edition opened: Desaguliers URL above, leaf 578 IMG (p.465); leaf 579 IMG-nr (p.466).
+- note: hearsay from an unnamed "Gentleman his Friend" (DNB guesses Beighton; not verified). Switzer 1729 p.325: "others say ... (which Book I have not seen)". Savery 1702 has no "Worcester" (OCR search). Not supported as a fact. Class check: judgement in print.
+
+### L-V2-E12
+- claim: Savery's 1702 book does not name the Marquis of Worcester.
+- class: content of a paper
+- source: Savery, The Miner's Friend, 1702.
+- type: D
+- quote: quote not obtained (absence claim; OCR search for "Worcester" found no hit).
+- translation: none
+- edition opened: Savery 1702 URL above, OCR of whole text.
+- note: OCR search only; OCR uses long s.
+
+### L-V2-E13
+- claim: Desaguliers knew Savery and saw him make steam at York Buildings.
+- class: tie
+- source: Desaguliers 1744, vol 2, p.466.
+- type: R
+- quote: "I have known Captain Savery, at York-Buildings, make Steam eight or ten times stronger than common Air".
+- translation: none
+- edition opened: Desaguliers URL above, leaf 579, IMG-nr.
+- note: one direction, undated, after Savery's death. Class check: tie (claim of presence) by Desaguliers; Savery gives no answer.
+
+### L-V2-E14
+- claim: Switzer knew Savery and heard him tell of the first trial at Lambeth.
+- class: tie
+- source: Switzer 1729, vol 2, p.325 and p.326.
+- type: R
+- quote: "a Gentleman, with whom I had the Honour long since to be well acquainted; I mean, the ingenious Captain Savery"; "I have heard him say my self, that the very first Time he play'd, it was in a Potter's House at Lambeth". p.326: "a small Engine, yet it forc'd its Way thro' the Roof, and struck up the Tiles".
+- translation: none
+- edition opened: Switzer URL above, leaf 79 IMG-nr; leaf 80 IMG.
+- note: undated. Switzer also writes "Transac. No. 252" (true 253).
+
+### L-V2-E15
+- claim: Newcomen came into Savery's patent as a partner.
+- class: tie
+- source: Switzer 1729, vol 2, p.342; Triewald, 1734 book on the fire-engine, section 4 (Newcomen Society 1928 English translation).
+- type: R
+- quote: Switzer: "I am well inform'd, that Mr. Newcomen was as early in his Invention, as Mr. Savery was in his, only the latter being nearer the Court, had obtain'd his Patent before the other knew it; on which Account Mr. Newcomen was glad to come in as a Partner to it." Triewald: "did not see any other way out of the difficulties but to join Captain Savery and form a Company".
+- translation: Triewald: English by A. Waerland (Newcomen Society 1928); Swedish original not opened.
+- edition opened: Switzer URL above, leaf 96, IMG-nr; Triewald http://www.intratext.com/ixt/ENG1218/_P3.HTM SEC.
+- note: sources not named; no contract found. Class check: judgement in print by third parties, not a tie shown by the two men.
+
+### L-V2-E16
+- claim: Newcomen was an ironmonger and Calley a glazier at Dartmouth.
+- class: act
+- source: Desaguliers 1744, vol 2, p.467 and p.532.
+- type: R
+- quote: p.467 "Mr. Newcomen, an Iron-monger, and John Cawley, a Glazier living at Dartmouth"; p.532 "Tho. Newcomen, Ironmonger, and John Calley, Glazier, of Dartmouth in the County of Southampton".
+- translation: none
+- edition opened: Desaguliers URL above, leaf 580 IMG-nr; leaf 675 IMG.
+- note: "Cawley" against "Calley". DNB doubts glazier against grazier (SEC).
+
+### L-V2-E17
+- claim: Newcomen and Calley were Baptists; Newcomen was a Baptist minister.
+- class: act
+- source: Desaguliers 1744, vol 2, p.532; Ford, Transactions of the Baptist Historical Society 2.2 pp.118-120.
+- type: R
+- quote: Desaguliers "(Anabaptists)". Ford quotes the Dartmouth church record: "The very ingenious Mr. Thomas Newcomen (the projector of the engine for raising water by fire) was called out to ye ministry, which he sustained about twenty years."
+- translation: none
+- edition opened: Desaguliers URL above, leaf 675, IMG; Ford: URL not recorded, SEC.
+- note: the author of the passage on p.532 is not named on the page (see 3.4).
+
+### L-V2-E18
+- claim: Newcomen and Calley proposed an engine at Griff late in 1711 without success and made one work at Wolverhampton in 1712.
+- class: act
+- source: Desaguliers 1744, vol 2, pp.532-533.
+- type: R
+- quote: "having brought it to work with a Piston, &c. in the latter End of the Year 1711, made Proposals to draw the Water at Griff in Warwickshire; but their Invention meeting not with Reception, in March following, thro' the Acquaintance of Mr. Potter of Bromsgrove in Worcestershire, they bargain'd to draw Water for Mr. Back of Woolverhampton, where, after a great many laborious Attempts, they did make the Engine work".
+- translation: none
+- edition opened: Desaguliers URL above, leaf 675 and leaf 676, IMG.
+- note: the page break falls after "in March fol-". Marginal date "1712." beside the passage on p.533.
+
+### L-V2-E19
+- claim: an engine near Dudley Castle was erected by Newcomen in 1712.
+- class: date
+- source: Barney print 1719, legend, quoted in DNB "Newcomen, Thomas".
+- type: D
+- quote: "The Steam Engine near Dudley Castle. Invented by Capt. Savery and Mr. Newcomen. Erected by ye latter 1712. Delin. and sculp. by T. Barney, 1719."
+- translation: none
+- edition opened: https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Newcomen,_Thomas SEC.
+- note: print not opened; seen only through DNB. Desaguliers does not name Dudley in the lines I read.
+
+### L-V2-E20
+- claim: Newcomen died in London in August 1729.
+- class: date
+- source: Monthly Chronicle, Aug 1729, p.169 (via DNB); Russell, Baptist Quarterly 15.5 (1954) pp.216-217.
+- type: D
+- quote: "About the same time [7 Aug.] died Mr. Thomas Newcomen, sole inventor of that surprising machine for raising water by fire." Russell: died 5 Aug 1729 at Edward Wallin's house (claim; wording not obtained).
+- translation: none
+- edition opened: DNB Newcomen URL above SEC; Russell: URL not recorded, SEC.
+- note: the Monthly Chronicle page was not opened (seen only through DNB); 5 Aug against 7 Aug. No burial record found.
+
+### L-V2-E21
+- claim: Newcomen wrote to his wife from London on 30 Dec 1727, with Mrs. Wallin present.
+- class: tie
+- source: Russell, Baptist Quarterly 15.5 (Jan 1954) pp.216-217.
+- type: D
+- quote: "My dear Wife ... Yr Affect. Husband Thos Newcomen ... Mrs. Wallin being present, gives her service to you."
+- translation: none
+- edition opened: URL not recorded, SEC.
+- note: tie Newcomen-Wallin (a Baptist minister; not a scientist). Primary not seen.
+
+### L-V2-E22
+- claim: Newcomen and Desaguliers took part in a joint invention, the Jack in a Box.
+- class: tie
+- source: Desaguliers, "An account of several experiments concerning the water in pipes", Philosophical Transactions vol 34 (1726/7) pp.77-82, at p.82.
+- type: D
+- quote: "This Machine, which from its Make, we call'd a Jack in a Box ... the Box is the joint Invention of Mr. Richard Jones, Mr. James King, Mr. Thomas Newcomen, Mr. Joseph Hornblower, his Operator, and my self."
+- translation: none
+- edition opened: PT 34 URL above, leaf 94, IMG.
+- note: RS CLP/18ii/19 (REC) shows the paper read 21 April 1726; the PT title says experiments before the Society on 5 May 1726. Class check: tie (joint work, both named); Newcomen's own word: not found.
+
+### L-V2-E23
+- claim: Desaguliers and Beighton were friends and worked together on the Newcomen engine.
+- class: tie
+- source: Desaguliers 1744, vol 2, p.539 (Beighton's letter), p.533 (note), p.312 (observations); RS NA7336.
+- type: D
+- quote: p.539 "To Dr. DESAGULIERS. Dear Friend, THE Perusal of your Treatise gave me great satisfaction ... Griff, 28 Feb. 1737-8. HENRY BEIGHTON."; p.533 "About the Year 1717, I communicated to Mr. H. Beighton the Use of the Steel-Yard over the Puppet-Clack, or Safety-Valve, which he applied to some Engines."; p.312 (quoted passage) "By a great many Observations made by Mr. Henry Beighton, F. R. S. and myself, upon the Engine to raise Water by Fire, according to Mr. Newcomen's Improvement of it"; RS: "Proposed by John Theophilus Desaguliers".
+- translation: none
+- edition opened: Desaguliers URL above, leaves 682, 676, 390, IMG; RS https://catalogues.royalsociety.org/CalmView/Record.aspx?id=NA7336&src=CalmView.Persons REC.
+- note: the p.312 passage sits inside quotation marks in the margin; the speaker "myself" is not named on the page. The word "Friend" appears in the letter; the Beighton letter's first sentence names no Newcomen.
+
+### L-V2-E24
+- claim: Desaguliers made three thermometers by Newton's direction.
+- class: tie
+- source: Desaguliers 1744, vol 2, p.293, section 34.
+- type: R
+- quote: "But as I mention Sir Isaac Newton's Thermometer, I think it will not be improper to give an account of the manner of making it, as I made three of them once by Sir Isaac's Direction."
+- translation: none
+- edition opened: Desaguliers URL above, leaf 368, IMG.
+- note: no date. DNB: "held in great esteem by Sir Isaac Newton, then president" (H, SEC, no source).
+
+### L-V2-E25
+- claim: Newcomen corresponded with Robert Hooke.
+- class: tie
+- source: Robison, article "Steam", Encyclopaedia Britannica 3rd ed. 1797, vol 17 p.747; Mechanical Philosophy, 1822, vol 2 pp.57-58.
+- type: R
+- quote: quote not obtained (page not opened; claim seen through Musson and Jenkins).
+- translation: none
+- edition opened: e-rara, URL not recorded, SEC.
+- note: no document. Dickinson searched the RS Hooke papers and found nothing; Jenkins 1936: "unworthy of credence" (via Musson, SEC). Hooke died 3 March 1703. Robison also calls Newcomen a quaker and invents a joint 1705 patent. Not supported.
+
+### L-V2-E26
+- claim: Newcomen began from Papin's writings.
+- class: motive
+- source: Stonier Parrott to Liddell, Dec 1725, Tyne and Wear Archives DF.HUG/42/1, printed Hughes, Archaeologia Aeliana 4th ser. 27 (1949) 41-3.
+- type: D
+- quote: "the Engine now used was invented by Monsieur Pappein and others, as I find sufficiently described in their writings from which Mr. Newcomen began to make improvements".
+- translation: none
+- edition opened: seen only through Musson/Dickinson and Harris 1952, SEC; URL not recorded.
+- note: Parrott knew both Savery and Newcomen. Newcomen's own words: quote not obtained. Class check: judgement in print by a third man.
+
+### L-V2-E27
+- claim: Newton said he never got a correct idea of the fire-machine from the inventors.
+- class: tie
+- source: Triewald, 1734 book on the fire-engine (Stockholm), section 9, in the 1928 Newcomen Society English translation.
+- type: R
+- quote: "Even the great Newton testified in the presence of the Commission-Secretary Herr Skutenhielm that such was the case when he admitted that he never had been able to get a correct idea of the fire-machine from the inventors".
+- translation: A. Waerland (Newcomen Society 1928); Swedish original not opened.
+- edition opened: http://www.intratext.com/ixt/ENG1218/_P3.HTM SEC.
+- note: third-hand. No Newton-Savery or Newton-Newcomen document found.
+
+### L-V2-E28
+- claim: Fitz-Gerald used Desaguliers's figure and worked with Hales and Birch.
+- class: tie
+- source: Philosophical Transactions, 1757 (read Nov 24, 1757) pp.370-374, p.374; 1758 (read June 8, 1758) p.727; 1757 (read Feb 17, 1757) pp.53-54.
+- type: D
+- quote: p.374 "Dr. Desaguliers at 14000" (OCR); p.727 title "In a Letter to Tho. Birch, D.D. Secret. R.S. from Keane Fitz-Gerald, Esq; F.R.S." and "Read June 8, 1758" (IMG); text "the reverend and ingenious Dr. Hales ... did me the honour of applying to me for assistance" (OCR).
+- translation: none
+- edition opened: archive.org jstor-105270, jstor-105322 (leaf 1 image), jstor-105235; labels OCR and IMG as stated.
+- note: class check: p.374 is use of work (Desaguliers's 14000 figure); the Birch letter is a tie (letter to a named Secretary); Hales is a tie by Fitz-Gerald's account.
+
+### L-V2-E29
+- claim: Blake 1751 calls the fire-engine "a master-piece of machinery" and names no person in the opening.
+- class: content of a paper
+- source: Blake, "The best Proportions for Steam-Engine Cylinders", Philosophical Transactions 1751, read May 23, 1751.
+- type: D
+- quote: "for draining of mines, is a master-piece of machinery".
+- translation: none
+- edition opened: https://archive.org/details/jstor-105042 OCR.
+- note: OCR; page not checked at image.
+
+### L-V2-E30
+- claim: Savery's letters to Dr John Harris about Papin were read at the Royal Society on 18 May 1709.
+- class: tie
+- source: Royal Society RBO/9/82, RBO/9/83, CLP/6/61.
+- type: D
+- quote: quote not obtained (letter text not read). Catalogue: "Savery describes a model sent to him by the Prince of Hesse-Kassel and his explanation of why it did not work. These improvements, he claims, were then appropriated by Denis Papin".
+- translation: none
+- edition opened: https://catalogues.royalsociety.org/CalmView/Record.aspx?id=RBO%2F9%2F82&src=CalmView.Catalog REC.
+- note: tie with a named Fellow (Harris, FRS); the letter itself not seen.
+
+## Rows from the lives report, annex B (prefix L-V2-F)
+
+Edition keys: HIST05 = Histoire de l'Academie Royale des Sciences, annee 1705 (archive.org `histoiredelacad05laca`; edition not recorded); HIST99 = same series, annee 1699, 3rd edition (`histoiredelacad99laca`); HIST61 = annee 1761, printed 1763 (`histoiredelacad61acad`); BEL39 = Belidor, Architecture hydraulique, tome 2, Jombert, 1739, first printing (`architecturehydr22beli`); REP12 = Reports of the late John Smeaton, 1812, first printing (`reportslatejohn00smeagoog`); PT47 = jstor-105085; DES44 = Desaguliers, Course, vol. 2, 1744. URL base: https://archive.org/details/<id>; leaf numbers as in sections 1-3. RS = Royal Society CalmView catalogue (https://catalogues.royalsociety.org/CalmView/rdf/...).
+
+### L-V2-F1
+- claim: Amontons was born in 1663 (31 Aug, Paris).
+- class: date
+- source: Fontenelle, Eloge de M. Amontons, HIST05, p.153 (age at death); Wikidata Q368121 (31 Aug 1663, Paris); first printing status of HIST05 not recorded.
+- type: D (age); H/SEC (day)
+- quote: "il mourut le 11 Octobre âgé de 42 ans & près de deux mois"
+- translation: "he died on 11 October aged 42 years and nearly two months" (translation by the agent)
+- edition opened: HIST05 leaf 165, IMG; Wikidata REC/SEC
+- note: inference: 11 Oct 1705 minus 42 years and 41 days = 31 Aug 1663 (Python, `checks.py`). The eloge does not print the day or the year of birth in the pages read; "pres de deux mois" against 41 days is as printed.
+
+### L-V2-F2
+- claim: A childhood illness left Amontons with a considerable deafness that cut him off from company; he then turned to machines and first tried perpetual motion.
+- class: act / motive
+- source: Fontenelle, HIST05, p.150
+- type: D
+- quote: "lorsqu'il lui resta d'une maladie une surdité assez considérable, qui le sequestra presque entierement du commerce des Hommes" ... "il commença à songer aux Machines. Il entreprit d'abord la plus difficile de toutes, ou plutôt la seule impossible, je veux dire, le Mouvement perpetuel"
+- translation: "when an illness left him with a rather considerable deafness, which cut him off almost entirely from the company of men" ... "he began to think of machines. He first undertook the most difficult of all, or rather the only impossible one, I mean perpetual motion" (translation by the agent)
+- edition opened: HIST05 leaf 162, IMG
+- note: Fontenelle's motive reading ("livré aux pensées qui sortoient du fond de la nature") is the eloge's account, not a document by Amontons.
+
+### L-V2-F3
+- claim: In 1687, aged 24, Amontons presented a new hygrometer to the Academie.
+- class: act / date
+- source: HIST05, p.151
+- type: D
+- quote: "en 1687. n'ayant encore que 24ans, il présenta à l'Academie des Sciences un nouvel Hygrometre qui en fut fort approuvé"
+- translation: see section 1 (translation by the agent)
+- edition opened: HIST05 leaf 163, IMG
+- note: 1687 minus 24 years is 1663: consistent with F1.
+
+### L-V2-F4
+- claim: The eloge reports a long-distance signal system by posts with telescopes, shown once before Monseigneur and once before Madame; no year or place is printed.
+- class: act
+- source: HIST05, pp.151-152
+- type: D
+- quote: "Cette proposition si paradoxe, & si chimerique en apparence fut executée dans une petite étenduë de Pays, une fois en présence de Monseigneur, & une autre, en présence de Madame"
+- translation: see section 1 (translation by the agent)
+- edition opened: HIST05 leaves 163-164, IMG
+- note: The "Luxembourg, 1690" form is from a c.1870 illustration caption (Commons, Figuier), not from the eloge.
+
+### L-V2-F5
+- claim: Amontons entered the Academie in 1699 at the new Reglement and was named an Eleve under M. le Fevre; the Reglement is dated 26 Jan 1699 and was read to the Assemblee on 4 Feb 1699.
+- class: date
+- source: HIST05 p.152 (eloge); HIST99 p.15 (list of Eleves) and Reglement text
+- type: D
+- quote: "Il entra dans l'Academie en 1699. lorsqu'elle reçut son nouveau Reglement." ; HIST99 p.15 "M. Amontons, sous M. le Fevre" ; OCR "le vingt-sixiéme de Janvier mil six cens quatre-vingt dix-neuf" ; OCR "le 4. Février 1699. M. l'Abbé Bignon étant venu à l'Assemblée"
+- translation: "He entered the Academy in 1699, when it received its new Reglement." ; "M. Amontons, under M. le Fevre" ; "the twenty-sixth of January 1699" ; "on 4 February 1699 Abbe Bignon having come to the Assembly" (translation by the agent)
+- edition opened: HIST05 leaf 164 IMG; HIST99 leaf 45 IMG; Reglement dates OCR only (leaf not recorded)
+- note: an earlier note "28 Jan 1699" is not supported by the text. HIST99 is the 3rd edition.
+
+### L-V2-F6
+- claim: Amontons computed that his fire mill would do at least the work of 39 horses and would pay when the wood burned in 24 hours cost less than 78 livres.
+- class: content of a paper
+- source: HIST99 (3rd edition, not first printing), p.103
+- type: D
+- quote: "M. Amontons trouve que sa machine fera au moins l'effet de 39. chevaux, & que ... chaque cheval ... revient à 40. sols par chaque jour de travail, le profit de cette machine sera d'autant plus grand, que la dépense du bois qu'on y brûlera en 24. heures, sera au-dessous de 78. liv."
+- translation: see section 1 (translation by the agent)
+- edition opened: HIST99 leaf 139, IMG
+- note: Python check: 39 x 40 = 1560 sols = 78 x 20 sols; the page implies, but does not state, 1 livre = 20 sols. The memoir itself (Memoires volume) is not opened. The day of the demonstration is not found (SEC: Delaunay 2018 gives 20 and 24 June 1699, not verified).
+
+### L-V2-F7
+- claim: Amontons stated, in passing, in the fire-mill discourse that friction does not grow with the rubbing surface; La Hire tested it at once.
+- class: cross-over (fire mill to friction)
+- source: HIST99, "Sur les frottemens des machines", p.104
+- type: D
+- quote: "Dans le Discours que fit M. Amontons sur son Moulin à feu, il avança seulement en passant, que c'étoit une erreur de croire ... que le frottement ... soit d'autant plus grand, que les surfaces qui frottent sont plus grandes."
+- translation: see section 1 (translation by the agent)
+- edition opened: HIST99 leaf 140, IMG
+- note: none.
+
+### L-V2-F8
+- claim: Fontenelle describes fire as an element still to be subdued, "like those Indians whom the Spaniards have not yet been able to reduce to working in their Mines".
+- class: quote
+- source: HIST99, p.101
+- type: D (the metaphor is the Histoire's)
+- quote: "Il nous reste encore un Element à subjuguer, c'est le Feu, semblable en quelque sorte à ces Indiens que les Espagnols n'ont pû encore reduire à travailler à leurs Mines."
+- translation: "There remains one more Element to subdue, namely Fire, somewhat like those Indians whom the Spaniards have not yet been able to reduce to working in their Mines." (translation by the agent)
+- edition opened: HIST99 leaf 135, OCR
+- note: the quote is the Histoire's wording; the author of the sentence is the Histoire's (Fontenelle as secretary) and is not named on the line read. Check on the image before the book prints it.
+
+### L-V2-F9
+- claim: Amontons died on 11 Oct 1705 of an inflammation of the bowels with gangrene, leaving a wife and a daughter of 2 months; the eloge was read on 14 Nov 1705.
+- class: act / date
+- source: HIST05, p.153 and its margin note
+- type: D
+- quote: "la gangrene s'y mit en peu de jours, & il mourut le 11 Octobre ... Il étoit marié & n'a laissé qu'une fille âgée de 2 mois." ; margin: "Cela étoit vrai le 14 Novembre 1705 que cet Eloge fut lû dans une Assemblée publique"
+- translation: see section 1 (translation by the agent)
+- edition opened: HIST05 leaf 165, IMG
+- note: none.
+
+### L-V2-F10
+- claim: The eloge says Amontons was almost unable to make a fortune because he sought to be valued by his works alone.
+- class: motive / quote
+- source: HIST05, p.154
+- type: D
+- quote: "une entiere incapacité de se faire valoir autrement que par ses Ouvrages, ni de faire sa cour autrement que par son merite, & par consequent une incapacité presque entiere de faire fortune."
+- translation: see section 1 (translation by the agent)
+- edition opened: HIST05 leaf 166, IMG
+- note: Fontenelle's judgement, not a document by Amontons.
+
+### L-V2-F11
+- claim: Belidor was born in Catalonia in 1697 or 1698, of Jean-Baptiste Forest and Marie Hebert.
+- class: date
+- source: Fouchy, Eloge de M. de Belidor, HIST61, p.167
+- type: D
+- quote: "naquit en Catalogne en 1697 ou 1698, de Jean-Baptiste Forest, Officier au régiment de Dragons de Valencé, & de Marie Hébert."
+- translation: see section 2 (translation by the agent)
+- edition opened: HIST61 leaf 181, IMG
+- note: competing: RS NA7803 header "1693 - 1761" (REC), with the note "DSB gives year of birth as 1697/8".
+
+### L-V2-F12
+- claim: The Fossiebourg family took in the orphan Belidor; M. de Fossiebourg died in 1711.
+- class: act
+- source: HIST61, p.167
+- type: D
+- quote: "M. de Fossiébourg mourut en 1711; sa veuve se retira auprès de M. Cayot de Blanzy son frère, Ingénieur en chef à Montreuil"
+- translation: see section 2 (translation by the agent)
+- edition opened: HIST61 leaf 181 (page by OCR position), OCR
+- note: RS NA7803 (REC) says "orphaned at five months old ... godfather ... de Fossiebourg" and that he "married the daughter or granddaughter of de Fossiebourg"; Fouchy's lines read do not say this.
+
+### L-V2-F13
+- claim: Belidor was elected Fellow of the Royal Society on 3 Nov 1726, proposed by James Jurin; he thanked the Society on 14 Dec 1726.
+- class: date / tie (with the Society and with Jurin)
+- source: RS person record NA7803; RS EL/B2/86
+- type: D (catalogue of the Society's records)
+- quote: "Fellow | 03/11/1726 ... Proposed by James Jurin." ; "Autograph letter thanking the Royal Society for his election to the Fellowship"
+- translation: not needed (English catalogue words)
+- edition opened: catalogues.royalsociety.org CalmView RDF, REC
+- note: the task's "1734" is refuted. Whether the catalogue dates are OS is not stated.
+
+### L-V2-F14
+- claim: Belidor was admitted to the Academie des Sciences on 31 Mar 1756 as Associe-Libre.
+- class: date
+- source: HIST61, p.179
+- type: D
+- quote: "il fut admis en cette qualité parmi nous le 31 Mars 1756."
+- translation: "he was admitted in that capacity among us on 31 March 1756." (translation by the agent)
+- edition opened: HIST61 leaf 193, IMG; "Associé-Libre" two lines above, OCR
+- note: the task's "1731" is refuted. Fouchy p.173 (OCR): he had been a Correspondant of the Academie "depuis long-temps" before.
+
+### L-V2-F15
+- claim: Belidor was Inspecteur de l'Arsenal in 1758, Brigadier and Inspecteur general des Mineurs in 1759, and died on 8 Sep 1761.
+- class: act / date
+- source: HIST61, pp.180-181
+- type: D
+- quote: "il fut nommé en 1758, Inspecteur de l'Arsenal de Paris; & dans le courant de 1759, il fut fait successivement Brigadier des armées du Roi, & Inspecteur général des Mineurs de France." ; "mourut le 8 Septembre 1761, âgé de soixante-trois ou soixante-quatre ans."
+- translation: see section 2 (translation by the agent)
+- edition opened: HIST61 leaves 194 and 195, IMG
+- note: Python: 1761-1698 = 63, 1761-1697 = 64.
+
+### L-V2-F16
+- claim: Belidor's tome 2 of the Architecture hydraulique is dated 1739 and its Avant-propos says the volume was delayed by one year.
+- class: date
+- source: BEL39, title page and Avant-propos (first printing)
+- type: D
+- quote: "M. DCC. XXXIX." ; "N'ayant pu me dispenser de prolonger d'un an le terme auquel devoit paroître ce second Volume"
+- translation: "1739." ; "Having been unable to avoid delaying by one year the date at which this second Volume was to appear" (translation by the agent)
+- edition opened: BEL39 leaves 1-8, OCR
+- note: archive.org metadata field says 1737; the title page says 1739. Confirm on the image before printing.
+
+### L-V2-F17
+- claim: Belidor in 1739 names Papin (in Germany), Savery (in England) and Amontons (in France) as men working to use the action of fire to move machines.
+- class: judgement in print
+- source: BEL39, p.310, section 1279; p.309 section 1278 on Savery's machine
+- type: D
+- quote: "Tandis que M. Papin travailloit en Allemagne, & M. Saveri en Angleterre, aux moyens de faire usage de l'action du feu pour mouvoir les machines, M. Amontons en France étoit aussi occupé du même objet"
+- translation: see section 5, T2 (translation by the agent)
+- edition opened: BEL39 leaf 400, IMG
+- note: a citation is not a relation: no tie between Amontons and Papin (T2).
+
+### L-V2-F18
+- claim: Belidor says he learned from Desaguliers the limits of the steam force in the cylinder.
+- class: tie (claimed by Belidor) / use of work
+- source: BEL39, p.323, section 1316
+- type: D
+- quote: "J'ai appris du célebre Docteur Desaguliers, qui a fait beaucoup d'expériences sur les Machines à feu, que la force de la vapeur dans le cylindre ne surpassoit jamais d'un dixieme la résistance de l'air extérieur"
+- translation: see section 5, T1c (translation by the agent)
+- edition opened: BEL39 leaf 413, IMG
+- note: no letter or meeting is named. Section 1314, p.322 (OCR): Belidor observed the Fresnes machine himself.
+
+### L-V2-F19
+- claim: Belidor says several letters from the gentlemen of the Royal Society attest to the machine, and that one mentions Newcomen.
+- class: tie (with the Society) / judgement in print
+- source: BEL39, p.311
+- type: D
+- quote: "plusieurs Lettres qui m'ont été écrites à cette occasion de la part de Messieurs de la Société Royale, dans une desquelles il est aussi fait mention de M. Newcomen"
+- translation: see section 5, T1d (translation by the agent)
+- edition opened: BEL39 leaf 401, IMG
+- note: the writers are not named; the letters are not in the RS catalogue records that I read (EL/M3/1 mentions Desaguliers and "Mr Gerves", not Newcomen).
+
+### L-V2-F20
+- claim: Belidor describes a machine at Fresnes that replaced a horse-and-men machine needing 20 men and 50 horses; two men run it; it drains in 48 hours the week's spring water.
+- class: content of a book / act
+- source: BEL39, p.324, section 1321 and its margin
+- type: D
+- quote: "Avant que cette machine fût établie à Fresnes, il y en avoit une d'une autre espece, qui agissoit jour & nuit sans discontinuer, & pour laquelle il falloit entretenir 20 hommes & 50 chevaux, au lieu que présentement on épuise en 48 heures toute l'eau que les sources peuvent fournir dans le courant de la semaine, & deux hommes suffisent pour veiller tour à tour au gouvernement de la machine."
+- translation: see section 2 (translation by the agent)
+- edition opened: BEL39 leaf 414, IMG
+- note: the year of setting up is not printed on the lines read. Units and counts as printed.
+
+### L-V2-F21
+- claim: Mortimer wrote to Belidor on 4 Mar 1731 that Desaguliers's account of his fire engine had been obtained for him.
+- class: tie
+- source: RS EL/M3/1
+- type: D (catalogue)
+- quote: "Desaguliers's account of his engine for raising water by fire has been obtained for him"
+- translation: not needed (English catalogue words)
+- edition opened: RS CalmView RDF, REC
+- note: the letter itself is not opened; it names Desaguliers as the author of an account, not as a correspondent of Belidor.
+
+### L-V2-F22
+- claim: Desaguliers in 1744 cites Belidor as the first to take notice of a point and translates from him.
+- class: use of work
+- source: DES44, p.147 (IMG), pp.170 and 455 (OCR)
+- type: D
+- quote: "Monf. Belidor, in his Architecture Hydraulique, was the first who took notice of this"
+- translation: not needed (English)
+- edition opened: DES44, IMG for p.147
+- note: the antecedent of "this" is not copied here.
+
+### L-V2-F23
+- claim: Desaguliers in 1744 says the pendent barometer was invented by Amontons, who published a description of it in 1695.
+- class: judgement in print / date
+- source: DES44, p.269
+- type: D
+- quote: "The pendent Barometer ... was really invented by Mr. Amontons, who publish'd a Description of it in the Year 1695."
+- translation: not needed (English)
+- edition opened: DES44, IMG
+- note: the eloge (HIST05 p.152) dates Amontons's only printed book to 1695: consistent. Amontons's book is not opened.
+
+### L-V2-F24
+- claim: Smeaton was born on 28 May 1724 (OS) at Austhorpe; the RS record and the DNB give 8 June 1724.
+- class: date
+- source: REP12, p.xxv ("Some account of the life"), first printing 1812; RS NA6321; DNB
+- type: R (REP12); D (RS); H/SEC (DNB)
+- quote: "was born the 28th of May, 1724, at Austhorpe, near Leeds"
+- translation: not needed (English)
+- edition opened: REP12 leaf 36, IMG; RS REC; DNB SEC
+- note: inference: 28 May + 11 days = 8 June (Python); the 11-day gap is the usual rule for 1700-1800 and is not on the page. Two calendars may name one day.
+
+### L-V2-F25
+- claim: Smeaton was sent to London in 1742 to study law, left it, and about 1750 became a philosophical instrument maker.
+- class: act / date
+- source: REP12, p.xxvi
+- type: R
+- quote: "He was, therefore, sent up to London in 1742" ; "about the year 1750, he commenced philosophical instrument maker"
+- translation: not needed (English)
+- edition opened: REP12 leaf 37, IMG
+- note: competing: RS NA6321 puts a London workshop at Great Turnstile in 1748 and London studies 1742-1744 (REC).
+
+### L-V2-F26
+- claim: Smeaton described De Moura's engine, an improvement of Savery's, to the Royal Society on 9 Nov 1752.
+- class: content of a paper / date
+- source: Phil. Trans. 47, art. LXXII, p.436 (first printing, in the journal)
+- type: D
+- quote: "An Engine for raising Water by Fire; being an Improvement of Savery's Construction, to render it capable of working itself, invented by Mr. De Moura of Portugal, F. R. S. described by Mr. J. Smeaton. Read Nov. 9, 1752."
+- translation: not needed (English)
+- edition opened: PT47 (jstor-105085) leaf 2, IMG
+- note: p.437 (leaf 4, IMG): "serves the same purpose as the plug-frame, &c. in Newcomen's engine". JSTOR's note says the page numbering of the print volume has skips.
+
+### L-V2-F27
+- claim: Smeaton was elected FRS on 15 Mar 1753 and received the Society's gold medal in 1759.
+- class: date
+- source: RS person record NA6321; REP12 p.xxvi
+- type: D; R
+- quote: "In 1753, he was elected a member of the Royal Society; and in 1759, he was honoured with their gold medal"
+- translation: not needed (English)
+- edition opened: RS REC (day); REP12 leaf 37 IMG (years)
+- note: the day of the Copley award is not confirmed.
+
+### L-V2-F28
+- claim: Smeaton's models and most experiments for the water-wheel paper date from 1752 and 1753; the paper was read on 3 and 10 May 1759.
+- class: date / content of a paper
+- source: Phil. Trans. 51, pp.100-101
+- type: D
+- quote: "Read May 3, & 10, 1759." ; "the models referred to, and the greatest part of the following experiments, were made in the years 1752 and 1753, yet I deferred offering them to the Society"
+- translation: not needed (English)
+- edition opened: PT51 JSTOR scan, leaves 1 and 3, IMG
+- note: setback / delay: Smeaton himself says he deferred the offer.
+
+### L-V2-F29
+- claim: The Eddystone lighthouse burned in Dec 1755 and Lord Macclesfield recommended Smeaton to rebuild it.
+- class: act
+- source: REP12, p.xxvi
+- type: R
+- quote: "In December 1755, the Eddystone Lighthouse was burnt down" ; OCR: "inquired of the Earl of Macclesfield, then President of the Royal Society, who he thought might be the fittest person to rebuild it; when he immediately recommended our Author"
+- translation: not needed (English)
+- edition opened: REP12 leaf 37, IMG (first sentence); OCR (rest)
+- note: REP12 p.xxx (IMG, page by leaf rule): Rudyerd's building "in 1755, was unfortunately consumed by fire". The light first shown 16 Oct 1759: DNB, SEC only.
+
+### L-V2-F30
+- claim: Smeaton uses Desaguliers's figure for the power of a man in his 1759 paper.
+- class: use of work
+- source: Phil. Trans. 51, p.166
+- type: D
+- quote: "Desaguliers makes the utmost power of a man, when working so as to be able to hold it for some hours, to be equal to that of raising an hogshead of water 10 feet high in a minute. Now, an hogshead consisting of 63 ale gallons"
+- translation: not needed (English)
+- edition opened: PT51 leaf 71, IMG
+- note: REP12 p.148 (1765) says 54 ale gallons for Desaguliers's hogshead; both as printed.
+
+### L-V2-F31
+- claim: No tie found between Amontons and Papin.
+- class: tie
+- source: see section 5, T2 (list of what was searched)
+- type: H (absence)
+- quote: none
+- translation: none
+- edition opened: see T2
+- note: Belidor's 1739 sentence (F17) names both; that is a judgement in print by a third person.
+
+## Tie events (lives report, section 7)
+
+Format: T# | date, place, act | class check | source | type | quote | quote status | competing accounts.
+
+T1. Papin-Huygens, 1673 to 1675, Paris: Papin lives with Huygens. Class: tie (employment, same house). Source: OC7 p. 477-478, letter of Huygens to Oldenburg, 11 Jul 1675. Type D. Quote: "Il y a deux ans qu'il demeure avec moy ..." (OCR; sentence to complete at the image). Competing: La Saussaye puts Papin at Paris "depuis la fin de 1671 tres-probablement" (H).
+
+T2. Papin-Huygens, 25 May 1679 OS, London to The Hague: Papin writes to Huygens. Class: tie (letters). OC8 p. 172-173. D. Quote (OCR): "plus de trois annees que j'ay passees chez l'Illustre Mr. Boyll". Competing: ch01 1.8 span 1679-1681 for the Boyle tie.
+
+T3. Papin-Huygens, 20 Aug 1690, Marburg to The Hague, and the replies. Class: tie (letters, both directions: Papin 20 Aug 1690; Huygens 14 Dec 1690 and 2 Nov 1691). OC9 p. 465-466; OC10 p. 175-176. D. Quote (OCR): "c'est par le moien de l'eau qui se rarefie en vapeurs; ... ell'a encor vn grand avantage en ce qu'elle fait le vuide parfait; au lieu que la flame de la poudre a canon laisse toujours quelque quantite d'air ... j'espere Monsieur, que Vous aurez aussi la bonte de m'en dire votre pensee quand votre commodite le permettra." Huygens's replies treat optics and the submarine boat: no Huygens opinion on the steam piston found. OC9 editors' note: Papin "ne cite pas Huygens comme l'inventeur de la machine a poudre" in the Acta article and refers instead to a letter; they say the work with Huygens was "tres probablement" not foreign to Papin's idea.
+
+T4. Huygens-Papin, [1694], recommendation. Class: judgement (Huygens to an unnamed person) plus a tie by letters (Papin's request to Huygens). OC10 N° 2887. D. Quote (OCR): see section 3.1.
+
+T5. Papin-Leibniz, an undated meeting at Paris. Class: tie only if both agree; Leibniz hedges. G81 p. 171-172 (Leibniz to Lucae, 30 Jul 1691, "credo me ipsum jam olim vidisse Parisiis", translation by the agent: "I think I myself saw him long ago at Paris"). Papin's side: G81 p. 186 (13 Jan 1692), quote not taken. Type D. Status: OCR (Leibniz), not obtained (Papin).
+
+T6. Papin-Leibniz, letters 1692 to 1707; 6 Jan 1705 the drawing of Savery's engine. Class: tie (letters, two directions). G81 p. 339-340 (Papin 15 Jan 1705): "Je Vous rens tres humbles graces de la communication qu'il Vous a plu me donner de la figure de la machine pour lever l'eau par la force du feu" and "le Principe en est bon". Gerland note p. 339: Ars nova (Latin, OCR): "Dominus Leibnizius, litteris 6 Jan. 1705 datis, ex me dignatus esset, quaerere quid sentirem de Domini Thomae Savery Machina, cujus figuram Londini excusam mihi simul transmittebat." (translation by the agent: "Mr. Leibniz, in a letter dated 6 Jan 1705, thought fit to ask me what I thought of Mr. Thomas Savery's engine, of which he sent me at the same time a figure printed at London"). Leibniz 5 Nov 1705 (G81 p. 358-359, OCR): "en voulant juger de la proposition de M. Savery on a eu egard non pas au travail des hommes mais a celuy des chevaux". Papin 23 Jul 1705 (G81 p. 347-348): "Je m'etonne qu'il reduise l'utilite de cette invention a ne gagner que le tiers de la depense". D. OCR. Savery's own text of the drawing: not found.
+
+T7. Leibniz-Papin-Zeuner, 27 Sep 1707, Münden: Drost von Zeuner writes to Leibniz that Papin "venant de Cassel passa avant hier par cette Ville" and "a eu le malheur de perdre ici sa petite machine d'un vaisseau a roues" and shows Leibniz's "lettre de recommendation pour Londres". Class: tie (Leibniz recommended Papin; Zeuner met him). G81 p. 385 (letter 151). D. IMG. Quote read at the image: "Ayant apris par le medecin Papin, qui venant de Cassel passa avant hier par cette Ville, que Vous Vous trouvez presentement en cette Cour la, Je me donne l'honneur de Vous advertir Monsieur, que ce pauvre homme de Medecin, qui ma montre Votre lettre de recommendation pour Londres, a eu le malheur de perdre ici sa petite machine d'un vaisseau a roues, que Vous aurez veu, Les Batelliers de cette Ville ci ayant eu l'insolence de l'arreter et de le priver du fruit de ses peines, par les quels il a pense s'introduire auprez de la Reine d'Angleterre." (Printed "avant hier" is spelt "auant hier" and "aduertir"; "veu" with the accent as printed: keep the page spelling when you copy.) Competing: Gerland p. 106 (IMG): the boatmen said they would not allow the boat "durchs Loch" (the mouth of the Fulda into the Weser) unless the local office forbade it; the boat was confiscated; then "verheert". The Drost "liess sich nicht sehen".
+
+T8. Papin-Landgrave Karl, 7 Jul 1707 and after. Class: tie (employment, petition). G81 p. 378-379 (letter 146). D. OCR. Quote: see section 2.
+
+T9. Papin-Royal Society, 2 Apr 1684: Council appoints him temporary curator at 30 pounds per annum. Class: tie (employment). Birch IV p. 277. D (reprint). IMG. Quote: "thirty pounds per annum" (full line in `img/b4_284.jpg`).
+
+T10. Papin-Royal Society, 23 Nov 1687: arrears paid. Birch IV p. 553. IMG. Quote: "22 l. 10 s. in full of all accounts, being three quarters salary".
+
+T11. Papin-Royal Society, 1707 to 1712 (and Sloane as Secretary): letters 153 to 159 (G81 pp. 389-399). Class: tie (letters, Society answers by Sloane's letters of 25 May 1709; Papin quotes it). OCR; p. 398 IMG. Quote: "the Royall Society will not, before hand, advance any money upon matters of the nature of the furnace I had propounded". Who judged: Sloane writes; Papin names "Squire Waller" (an objection) and "Dr. Halley" (a difficulty) in G81 p. 398 (IMG): "The 6th paper containing an answer to an objection of Squire Waller, and to a difficulty of Dr. Halley was read the 3d of Jan 1712" (IMG for "Squire" and "Halley" partly; read the last line at the image once more).
+
+T12. Papin-Savery, 11 Feb 1708 and 18 May 1709. Papin names Savery in print to the Society: "the Parliament of England granted, some years ago, a patent to Esquire Savery, for an Engine he had invented for that purpose; and His Highness Charles, Landgrave of Hesse, has also caused several costly experiments to be made for the same design ... the machine tryed at Cassel differs from the other in several particulars ... I am fully persuaded that Esquire Savery is so well minded for the public good, that he will desire as much as any body that this may be done ... This Engine may be tryed for an hour and more, together with some one made after the Saveryan method." (G81 p. 386, IMG). Savery names Papin in a letter to Dr Harris, read 18 May 1709: "a pretended Invention of Dr Papin FRS" (REC, not read). Class check: Papin names Savery by name in a document; Savery names Papin by name in a document; a reply link is not shown (the two papers were 15 months apart and Savery's letter went to Harris). So: two judgements in documents, no tie of the "dispute in print" kind shown. Savery quote: not obtained.
+
+T13. Papin-Newton (President), 11 Feb 1708. Papin writes "the method advised by the illustrious President: viz. to try to throw bullets by the said" (G81 p. 386-387, IMG). Class: use of advice (Newton is not named; "the illustrious President" in 1708 is Newton: inference from the BRIEF, not from the page). Gerland's note that Newton answered on 17 Mar 1708: not checked.
+
+T14. Savery-Royal Society, 14 Jun 1699. Class: tie with the Society (body), not with a named person. PT21 p. 228 (IMG) and Sav02 (IMG): "At the Request of some of your Members". Weld 1848 (SEC): "He was thanked for shewing the experiment"; Farey 1827 (SEC): "thanked by the V. P." (not named). Journal Book JBO/10 not opened.
+
+T15. Savery-Newcomen: no document of the time that shows a meeting. Sw29 p. 342 (IMG, class: judgement in print, type R): "It is indeed generally said to be an Improvement to Mr. Savory's Engine; but I am well inform'd, that Mr. Newcomen was as early in his Invention, as Mr. Savery was in his, only the latter being nearer the Court, had obtain'd his Patent before the other knew it; on which Account Mr. Newcomen was glad to come in as a Partner to it." Also Triewald §4 (SEC), Barney title (SEC).
+
+T16. Desaguliers-Savery (acquaintance, 1744, R). Des44 p. 466 (IMG): "I have known Captain Savery, at York-Buildings, make Steam eight or ten times stronger than common Air"; "Captain Savery made a great many Experiments to bring this Machine to Perfection, and did erect several, which rais'd Water very well for Gentlemen's Seats; but could not succeed for Mines". p. 465-466 (IMG): "tho' Captain Savery denied it, and the better to conceal the matter, bought up all the Marquis of Worcester's Books that he could purchase in Pater-Noster-Row, and elsewhere, and burn'd 'em in the presence of the Gentleman his Friend, who told me this."
+
+T17. Desaguliers-Newcomen, 21 Apr to 5 May 1726 (paper), printed 1726/7. PT34 p. 82 (IMG): "This Machine, which from its Make, we call'd a Jack in a Box ... the Box is the joint Invention of Mr. Richard Jones, Mr. James King, Mr. Thomas Newcomen, Mr. Joseph Hornblower, his Operator, and my self." Class: tie (joint work, in a document of the time). The identity of "Mr. Thomas Newcomen" with the engine man rests on the name alone (inference). Des44 p. 467 (IMG): "till Mr. Newcomen, an Iron-monger, and John Cawley, a Glazier living at Dartmouth, brought it to the present Form in which it is now used, and has been near these 30 Years."
+
+T18. Newcomen-Calley. Des44 p. 467 (IMG, above) and p. 532 (IMG per Annex A): "Tho. Newcomen, Ironmonger, and John Calley, Glazier, of Dartmouth in the County of Southampton, (Anabaptists) made then several Experiments in private". R (1744).
+
+T19. Desaguliers-Beighton. Des44 p. 533 (IMG per Annex A): "N. B. About the Year 1717, I communicated to Mr. H. Beighton the Use of the Steel-Yard over the Puppet-Clack, or Safety-Valve, which he applied to some Engines."; Beighton's letter to Desaguliers, Griff, 28 Feb 1737-8 ("Dear Friend"), Des44 p. 539 (IMG per Annex A). D and R.
+
+T20. Newcomen-Triewald: Triewald 1734 §3 (SEC): "I-who knew personally the first inventors". SEC only.
+
+NO TIE FOUND (with what was searched):
+- Papin-Desaguliers: text search "desagul" (case-insensitive) in the OCR of G81 (letters and Biographie): 0 hits. Des44 OCR (both volumes of the text file, searched for "papin", "pappin", "papen"): 4 hits (text lines 4059, 21110, 26762, 42587; "Papin's Digester", "Papin's Heffian Bellows", "afterwards Papin, (34) anfwer'd Leidnitz"). Class: use of work and judgement in print; the Newcomen/Savery passages do not name Papin. Status: no tie found. Chronology: Desaguliers FRS July 1714 (SEC), after Papin's last letter (Jan 1712), so no meeting in the Society is likely; this is an inference, not a document.
+- Newcomen-Hooke: see section 10. Hooke died 3 Mar 1703; the "Newcomen" notes come from Robison 1822 (SEC) and Britannica 3rd ed. 1797; Rhys Jenkins 1936 did not find the letters at the Royal Society.
+- Savery-Newcomen in person: no document.
+- Papin-Newton by letter: only T13 and Gerland's mention.
+
+---------------------------------------------------------------------
+
+## Tie events (lives report, annex A, section 3)
+
+Class: tie / judgement in print / use of work.
+
+### 3.1 Desaguliers and Savery
+- Event A. Date not stated, York Buildings, London. Act: Desaguliers says he saw Savery make steam. Class: tie (claim of presence), one-way, undated. Source: Desaguliers 1744 vol 2 p.466 (leaf 579). Type R. Quote status IMG. Quote: "I have known Captain Savery, at York-Buildings, make Steam eight or ten times stronger than common Air". Competing: none found.
+- Event B. 1744. Class: judgement in print. Source: p.465 (leaf 578, IMG), p.466 (leaf 579, IMG). Type R. Quote: "Captain Savery, having read the Marquis of Worcester's Book, was the first who put in practice the raising Water by Fire, which he proposed for the draining of Mines. His Engine is describ'd in Harris's Lexicon, (see the Word Engine) which being compared with the Marquis of Worcester's Description, will easily appear to have been taken from him; tho' Captain Savery denied it, and the better to conceal the matter, bought up all the Marquis of Worcester's Books that he could purchase in Pater-Noster-Row, and elsewhere, and burn'd 'em in the presence of the Gentleman his Friend, who told me this." Also p.466: "Captain Savery made a great many Experiments to bring this Machine to Perfection, and did erect several, which rais'd Water very well for Gentlemen's Seats; but could not succeed for Mines".
+- Competing: Savery 1702 has no "Worcester" word (OCR search). Switzer 1729 p.325 (IMG): "others say, that the learned Marquiss of Worcester in his Century of Inventions (which Book I have not seen) see Page 68. gave the first Hint". Parrott Dec 1725 and Beighton's Ladies' Diary link Worcester No. 68 (SEC, via Musson). DNB suggests Beighton as "the Gentleman" (a guess, not verified).
+- Verdict: a tie claimed by one side, after Savery's death. The burning-of-books source is a third man, unnamed.
+
+### 3.2 Switzer and Savery
+- Event. Before 1715 (date not stated), place not stated. Act: Switzer says he was "well acquainted" with Savery and heard him tell of a first trial in a potter's house at Lambeth. Class: tie (claim of presence).
+- Source: Switzer 1729 vol 2 p.325 (leaf 79) IMG, type R. Quote: "the ingenious Captain Savery, sometime since deceased, but then a most noted Engineer, and one of the Commissioners of the Sick and Wounded"; "a Gentleman, with whom I had the Honour long since to be well acquainted"; "I have heard him say my self, that the very first Time he play'd, it was in a Potter's House at Lambeth". Continuation p.326 (leaf 80, IMG): "a small Engine, yet it forc'd its Way thro' the Roof, and struck up the Tiles in a Manner that surpris'd all the Spectators."
+- Also p.326 (IMG): "ABOUT the Year 1699, he wrote a small Pamphlet or Treatise concerning this Engine" (the book I opened is 1702; a 1699 pamphlet: not found). p.325 (IMG): "a Recommendation of it from the Royal Society in Transac. No. 252" (true number 253; Savery 1702 also says 252).
+
+### 3.3 Savery and Newcomen
+Class: tie claims. All testimony is after Savery's death (1715). No document of a meeting, letter or contract found.
+- Switzer p.342 (leaf 96) IMG, type R: "It is indeed generally said to be an Improvement to Mr. Savory's Engine; but I am well inform'd, that Mr. Newcomen was as early in his Invention, as Mr. Savery was in his, only the latter being nearer the Court, had obtain'd his Patent before the other knew it; on which Account Mr. Newcomen was glad to come in as a Partner to it." Source of the information: not named.
+- Triewald 1734 section 4 (SEC; Swedish not opened): Newcomen and Calley "did not see any other way out of the difficulties but to join Captain Savery and form a Company".
+- Parrott Dec 1725 to Liddell (Tyne and Wear Archives DF.HUG/42/1; printed Hughes, Archaeologia Aeliana 4th ser. 27 (1949) 41-3; via Musson/Dickinson and Harris 1952, SEC), type D: "the Engine now used was invented by Monsieur Pappein and others, as I find sufficiently described in their writings from which Mr. Newcomen began to make improvements"; the engines differ "as a Distil is from a Windmill"; of Savery "to his dying day I could never make him understand how that Engine was wrought".
+- Barney 1719 legend (SEC): "Invented by Capt. Savery and Mr. Newcomen. Erected by ye latter 1712".
+- Desaguliers p.467 (leaf 580) IMG: "These Discouragements stopp'd the Progress and Improvement of this Engine, till Mr. Newcomen, an Iron-monger, and John Cawley, a Glazier living at Dartmouth, brought it to the present Form in which it is now used, and has been near these 30 Years." No partnership on this page.
+- Competing: Switzer and Triewald (partner); Parrott (improved Papin); Robison 1797 (joint 1705 patent; wrong, SEC). Verdict: no agreement between the two men found; third-party statements only.
+
+### 3.4 Newcomen and Calley
+- Event. About 1710-1717, Dartmouth, then Griff and Wolverhampton. Act: joint experiments. Class: tie (partners).
+- Source: Desaguliers 1744 p.532 (leaf 675) IMG; type R. Quote: "Tho. Newcomen, Ironmonger, and John Calley, Glazier, of Dartmouth in the County of Southampton, (Anabaptists) made then several Experiments in private". p.467 prints "Cawley" (IMG-nr).
+- Voice: the author of the "Account of the Inventors" is not named on the page. The text names Beighton in the third person. Only the italic N.B. on p.533 speaks as Desaguliers ("I communicated"). "(Anabaptists)" and "not being either Philosophers" are therefore the text's words, not marked as Desaguliers's own knowledge.
+- Also Triewald 1734 section 4 (SEC); DNB Calley died Dec 1717 (SEC).
+
+### 3.5 Desaguliers and Newcomen
+- Event. 1726; RS CLP/18ii/19 (REC) shows the paper read 21 April 1726; the PT title says experiments before the Society on 5 May 1726. London. Act: Jack in a Box, joint invention. Class: tie (both named).
+- Source: Phil Trans vol 34 p.82 (leaf 94). Type D. IMG (page header "( 82 )" at image). Quote: "This Machine, which from its Make, we call'd a Jack in a Box ... the Box is the joint Invention of Mr. Richard Jones, Mr. James King, Mr. Thomas Newcomen, Mr. Joseph Hornblower, his Operator, and my self." Paper: Desaguliers, "An account of several experiments concerning the water in pipes ...", pp.77-82. Competing: none.
+
+### 3.6 Newcomen and Triewald
+- Event. About 1716-1726, England. Act: Triewald says he knew the first inventors. Source: Triewald 1734 section 3 (1928 translation, intratext.com). Type R. SEC. Quote: "I-who knew personally the first inventors". Swedish original not opened.
+
+### 3.7 Desaguliers and Beighton
+- A. 28 Feb 1737-8, Griff to Desaguliers. Desaguliers p.539 (leaf 682) IMG, type D. Quote: "To Dr. DESAGULIERS. Dear Friend, THE Perusal of your Treatise gave me great satisfaction ... the Observations I have here made, on that Part you collected, I drew out for the Royal Society ... Griff, 28 Feb. 1737-8. HENRY BEIGHTON." Signed "Your very humble Servant", addressed "Reverend SIR".
+- B. About 1717. Desaguliers p.533 (leaf 676) IMG, type R. Quote: "N. B. About the Year 1717, I communicated to Mr. H. Beighton the Use of the Steel-Yard over the Puppet-Clack, or Safety-Valve, which he applied to some Engines."
+- C. Joint observations, Desaguliers 1744 p.312 (leaf 390, IMG): "By a great many Observations made by Mr. Henry Beighton, F. R. S. and myself, upon the Engine to raise Water by Fire, according to Mr. Newcomen's Improvement of it, we found that the Water in boiling is expanded 14000 times". The passage stands inside marginal quotation marks; the speaker "myself" is not named on the page. Use of Newcomen's engine as an instrument; date not stated.
+- D. Beighton FRS 3/11/1720, "Proposed by John Theophilus Desaguliers" (RS NA7336, REC). DNB: "assisted his friend, Dr. Desaguliers" (H, SEC).
+
+### 3.8 Desaguliers and Newton
+- Event. Date not stated. Act: three thermometers made by Newton's direction. Class: tie. Source: Desaguliers 1744 vol 2 p.293 section 34 (leaf 368) IMG. Type R. Quote: "as I made three of them once by Sir Isaac's Direction". DNB: "held in great esteem by Sir Isaac Newton, then president" (H, SEC, no source). Content: thermometer, not the engine.
+
+### 3.9 Savery and the Royal Society, 1699
+- No named person. PT p.228 (IMG): "Entertain'd the Royal Society". Savery 1702 (IMG): "some of your Members". Farey 1827 (SEC) prints "thanked by the V. P." (unnamed) and gives it as the PT No. 253 register, but the PT page I read (IMG) has other words ("the Experiment succeeded according to Expectation, and to their Satisfaction"); the "V. P." words are not on p.228. Weld 1848 (SEC): thanked, no name. Original minute JBO/10 not read. Verdict: a tie with a body, not with a named person.
+- Tie with a named Fellow: Savery to Dr John Harris FRS 1709 (RBO/9/82, REC). Letter text: quote not obtained.
+
+### 3.10 Newcomen named in a letter of a Fellow
+- Not found before 1760. Beighton to Desaguliers 1737-8 (IMG, visible part) does not name Newcomen. RS EL/M3/4 (REC; Cromwell Mortimer to Belidor, 1731) names "Desaguliers's account of his engine for raising water by fire", not Newcomen. Newcomen is named by Desaguliers FRS in a printed book ("Mr. Newcomen's Improvement", OCR) and in PT 34 p.82 (IMG), not in a letter.
+- Searched: RS catalogue web results (Beighton NA7336, JBO/11, EL/M3, RBO), PT 1726-1758 items, Desaguliers 1744, Switzer 1729, Dalton, Exa searches. Not searched: EMLO, full RS Journal Books.
+
+### 3.11 Test of the chapter-plan line "No documented tie joins Savery or Newcomen to a scientist"
+Result: false as worded.
+1. Desaguliers FRS names Newcomen as co-inventor, PT 34 p.82, 1726 (IMG, D).
+2. Savery was elected FRS 13/02/1706 (REC); his 1709 letters to Dr John Harris FRS (REC); the 1699 model at the Society (IMG, D); Desaguliers FRS says he knew Savery (R).
+3. Triewald (called F.R.S. by Desaguliers, OCR) says he knew Newcomen (R, SEC).
+All dates fall after 1698 (Savery) and after 1712 (Newcomen). A tie before the engines: not found. A line that fits what I found: no document of the time shows a meeting between Savery or Newcomen and a named Fellow before 1699 (Savery) or before 1712 (Newcomen). The lead decides the wording. This is a negative result: I searched the sources listed in 3.10.
+- Hooke-Newcomen: no document (section 5).
+- Wallin: Russell 1954 (SEC) places Edward Wallin on the 1726 committee of the exploiters of Savery's patent and at Newcomen's death-bed (H, primary not seen).
+- Newton: Triewald section 9 (SEC): "Even the great Newton testified in the presence of the Commission-Secretary Herr Skutenhielm that such was the case when he admitted that he never had been able to get a correct idea of the fire-machine from the inventors". Third-hand, 1928 English translation; Swedish not opened. No Newton-Newcomen or Newton-Savery document found.
+
+## Tie events (lives report, annex B, section 5)
+
+### T1. Belidor and Desaguliers
+Verdict: use of work in both directions (printed); one documented link through the Royal Society secretary (catalogue only). No letter between the two and no meeting found.
+
+Event | date, place | class | source and page | type | quote | quote status
+---|---|---|---|---|---|---
+T1a | 4 Mar 1731, London to La Fere (year-start style not stated by the catalogue) | tie via the Society's secretary: Mortimer tells Belidor that Desaguliers's account of his fire engine "has been obtained for him" | RS EL/M3/1; answers Belidor's letter of 13 Jan 1731 to Rutty (EL/B2/88), "read to the Society" | D | catalogue words: "Concerning Belidor's letter dated 13 January 1731 sent to William Rutty which was read to the Society; that Desaguliers's account of his engine for raising water by fire has been obtained for him; details of Mr Gerves's invention of raising water which he has improved" | REC (the letter text is not opened; the words are the catalogue's, in English)
+T1b | 1731, La Fere | use of work (Belidor asks the Society for machine drawings) | RS EL/B2/90 (translation of Belidor's letter to Mortimer) | D | catalogue: "Belidor asks for more information about them so that he can use them in his treatise on machines" | REC
+T1c | 1739, Paris | tie claim by Belidor (he says he learned a figure from Desaguliers) and use of work | Belidor 1739, tome 2, p.323, section 1316 (leaf 413) | D | "J'ai appris du célebre Docteur Desaguliers, qui a fait beaucoup d'expériences sur les Machines à feu, que la force de la vapeur dans le cylindre ne surpassoit jamais d'un dixieme la résistance de l'air extérieur, ni n'étoit jamais d'un dixieme plus foible, mais qu'elle se maintenoit entre ces deux proportions" (translation by the agent: "I learned from the famous Doctor Desaguliers, who has made many experiments on fire machines, that the force of the steam in the cylinder never exceeded by one tenth the resistance of the outside air, nor was ever one tenth weaker, but that it stayed between these two proportions") | IMG. Competing reading: "J'ai appris" does not say by letter, by meeting or by a book; no document is named.
+T1d | 1739 | judgement in print (Belidor on the engine and the Royal Society letters) | Belidor 1739, p.311 (leaf 401) | D | "ce qui est attesté par plusieurs Lettres qui m'ont été écrites à cette occasion de la part de Messieurs de la Société Royale, dans une desquelles il est aussi fait mention de M. Newcomen, comme ayant beaucoup contribué à la mettre dans la perfection où elle est à présent" (translation by the agent: "which is attested by several letters written to me on this occasion on behalf of the gentlemen of the Royal Society, in one of which mention is also made of M. Newcomen, as having contributed much to putting it into the perfection in which it is at present") | IMG. The antecedent of "la" (the machine) is on the lines before; not copied. The letters are not named by writer; Desaguliers is not named here.
+T1e | 1744, London | use of work and judgement in print (Desaguliers on Belidor) | Desaguliers, Course, vol. 2 (1744), p.147 (IMG); pp.170 and 455 (OCR) | D | p.147: "Monf. Belidor, in his Architecture Hydraulique, was the first who took notice of this" (the long-s "Monf." is as printed: "Mons."); p.170 (OCR): "I have here translated from Monf. Belidor"; p.455 (OCR): "I have taken this account out of Belidor's Architecture Hydraulique, Page 254, Vol. II. and give it here in his Words." | p.147 IMG; pp.170 and 455 OCR. Vol. II p.254 is not in the fire-machine section (pp.309-325) of the 1739 tome 2; the subject there is not recorded.
+Searched: Belidor 1739 tome 2 sections 1276-1335 (OCR text and the pages above on the image); Fouchy's eloge (no Desaguliers in the OCR grep, including the spelling "Defaguliers"); RS letters EL/B2/86, 88, 90, 91, 93, 96 and EL/M3/1 (catalogue); Desaguliers 1744 vol. 2 (OCR grep for Belidor). Not searched: Belidor tome 1 (1737); Desaguliers's letters; the Royal Society Journal Book 1731.
+
+### T2. Amontons and Papin
+Verdict: no tie found. Neither names the other in any text I read.
+
+Pairing by a third person (class: judgement in print, not a tie): Belidor 1739, tome 2, p.310 (leaf 400), section 1279 (IMG): "Tandis que M. Papin travailloit en Allemagne, & M. Saveri en Angleterre, aux moyens de faire usage de l'action du feu pour mouvoir les machines, M. Amontons en France étoit aussi occupé du même objet" (translation by the agent: "While M. Papin worked in Germany, and M. Savery in England, at the means of making use of the action of fire to move machines, M. Amontons in France was also busy with the same object"). Belidor writes 34 years after Amontons's death and names three men in one sentence; the sentence states a parallel, not an exchange.
+Searched: Fontenelle's eloge of Amontons, Histoire 1705, pp.150-154 (Papin not named; England trip, with unnamed Royal Society members); Histoire 1699 (3rd ed.) whole volume OCR (Papin: no hit; Amontons's fire mill pp.101-104); Papin 1707 text (OCR, 68,587 characters; Amontons: no hit); Desaguliers 1744 vol. 2 (names each separately; Amontons p.269, Papin's digester and bellows; no pairing); Belidor 1739 (the pairing above); Fouchy 1761 (neither). Not searched: Amontons's 1695 book; Papin's letters to Huygens and Leibniz (other agents); Acta Eruditorum; Journal des Savans; the Academie's minutes.
+
+### T3. Smeaton and Desaguliers (and Smeaton with Savery, Newcomen)
+Verdict: use of work (Smeaton cites Desaguliers's figures) and judgement in print. No letter and no meeting found. Smeaton was in London from 1742 (Reports 1812, p.xxvi); no document puts the two together.
+
+Event | date | class | source and page | type | quote | quote status
+---|---|---|---|---|---|---
+T3a | read 3 and 10 May 1759 | use of work | Phil. Trans. 51, p.166 (JSTOR scan, leaf 71) | D | "Desaguliers makes the utmost power of a man, when working so as to be able to hold it for some hours, to be equal to that of raising an hogshead of water 10 feet high in a minute. Now, an hogshead consisting of 63 ale gallons" | IMG
+T3b | 20 Jan 1765 (outside the window) | judgement in print and use of work | Reports 1812, p.148 (leaf 195), the examination of Mr Gascoigne's proposals, with the signature line "London, January 20, 1765. J. SMEATON" (OCR only) | D (Smeaton's own text, printed 1812) | "Desaguliers, in the second volume of his Experimental Philosophy, has taken a good deal of pains in finding out a kind of land-marks to guide us in those kinds of pursuits, and to enable us to value the pretensions of projectors in the art of raising water" and "I have made a variety of machines and many observations of this kind, but never yet found the value of men's strength at a medium equal to what is set down by Desaguliers, unless they are supposed to work in haste, or distress, for a few minutes" | IMG. The same page says "54 ale gallons, as supposed by Desaguliers" (digit read at full size, IMG; the OCR gives "64"). PT 51 p.166 says 63. Both are as printed; they are not reconciled here.
+T3c | 9 Nov 1752 | use of work (Smeaton describes De Moura's improvement of Savery's engine) | Phil. Trans. 47, pp.436-437 | D | "An Engine for raising Water by Fire; being an Improvement of Savery's Construction ... described by Mr. J. Smeaton" and "serves the same purpose as the plug-frame, &c. in Newcomen's engine" | IMG. This ties Smeaton to the engines Savery and Newcomen made, by his description; it names no scientist besides De Moura (F.R.S.). Newcomen engines 1769-72: chapter 4, "no".
+Python check of Smeaton's arithmetic on Reports p.148 (script `checks.py`): 60 x 10 / 22 = 27 3/11 hogsheads (printed 27 3/11); 14 x 7 1/8 = 99 3/4 (printed 99 3/4); 4 x 7 1/8 = 28 1/2 (printed 28 1/2); 86 / 4 x 14 = 301 (printed 301). All four agree. The tons-per-gallon step (27 3/11 hogsheads of 54 gallons = 7 1/8 tons) is not recomputed: the page gives no gallon weight.
+Searched: Reports 1812 life (pp.xxv-xxxii) and writings list (p.xxxi); Reports Gascoigne paper; Phil. Trans. 47 and 51 (OCR, including "Defaguliers"); DNB (Wikisource, SEC); RS record NA6321. Not searched: Smeaton's 1791 Narrative of the Eddystone; his letters; the Royal Society Journal Book.
+
