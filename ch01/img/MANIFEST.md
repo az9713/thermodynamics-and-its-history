@@ -374,7 +374,7 @@ IA rights fields: `chepfl-lipr-AXA74`, `boyleeffluviums`: `licenseurl` = Public 
 ## Problems and limits
 
 1. Identifications that rest on one caption or record only: `cork-1630.jpg`, `boyle-brother-cork-2nd-earl.jpg`, `lismore-wheatley-1783.jpg`, `gresham-college-vertue-1740.jpg`, `towneley-hall.jpg`, `pendle-hill.jpg`, `boyle-airpump-1669-loc.jpg`, `hooke-micrographia-flea.jpg` (the scheme number), `academy-testelin-1667-full.jpg` (title and RMN note), and `sprat-frontispiece-1667.jpg` (who the two seated men are). Every other file carries a name or date on the picture or the page itself.
-2. `cork-1630.jpg`: the Commons page also carries a CC BY 4.0 credit tag for the National Gallery of Ireland. Decide whether to keep it.
+2. `cork-1630.jpg`: the Commons page also carries a CC BY 4.0 credit tag for the National Gallery of Ireland. **Decided by the user on 2026-12-11: keep it** (credit line printed).
 3. The Commons credit for the Boyle engraving (Houbraken, 1734) is wrong; the sheet says Vertue, 1739. The Commons title of the "University College" Loggan files is wrong (they show other colleges).
 4. No image of Hooke's face is included. None exists.
 5. The Loggan view of University College is made of two scans joined by me. The seam is visible.
