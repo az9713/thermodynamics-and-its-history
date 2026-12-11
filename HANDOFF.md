@@ -73,6 +73,8 @@ Questions (both answered):
 
 ## Next task
 
+**Eleventh session (2026-12-10): step 6 for chapter 1 is RUNNING.** The user chose chapter 1. Three background agents: `s6-boyle` (opus; Boyle 1660, 1662, Linus 1661, Boyle 1673), `s6-others` (opus; Power 1664, Hooke 1665, Mariotte 1679), `s6-lives` (sonnet; lives of Boyle, Hooke and others, timeline 1655 to 1680, ties, images). Briefs and reports: `.ignore/step6/ch01/` (git ignores it). When the reports are COMPLETE: copy reports and briefs into `EVIDENCE.md` Part 6, then make `LEDGER.md` rows, `LIVES.md` sheets and `CH01-PLAN.md` (as for chapter 17), then commit. If a report is PARTIAL, start a second agent (opus or sonnet) to finish it, as in chapter 17.
+
 **Chapter 17 is APPROVED by the user (2026-12-10, tenth session): "I approv chapter 17."** START HERE: start the next chapter (recommendation: chapter 1). The user's three new rules of the same day, verbatim:
 1. "Length - 4x the planned 12,000-20,000 words is no problem. Do not limit yourself by number of words. each chapter can be as long as needed." (This replaces the size of `BOOK-SPEC.md`.)
 2. "Images: the more the better. include pictures of the scientists' families, of conferences, of institutions they worked for or their childhood homes etc." (Public-domain only, sources in an `img/MANIFEST.md` per chapter, as in chapter 17.)
