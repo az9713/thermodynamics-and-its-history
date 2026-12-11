@@ -27,7 +27,7 @@ This file is at chapter level. The episodes of a chapter are made in step 6, whe
 - inputs, parallels, tests: Power and Towneley's experiments of 1661 (printed 1664); Hooke's table of 1665; Mariotte's statement of 1679; Boyle's sealed-retort calcination of 1673 (the experiment that Lavoisier repeats in chapter 5).
 - results: A:T2:P1.R1, A:T2:P2.R1-R3, A:T2:P3.R1-R2, A:T2:P5.R1, A:T2:P6.R1-R2, A:Boyle:P1.R1, A:Boyle:P3.R1, A:Boyle:P5.R1
 - depends on: none
-- visitor tie: Papin works with Boyle on the air pump, 1676 to 1679 (map, type H).
+- visitor tie: Papin works for Boyle on compression and uses his own pump, 1679 to 1681 (Boyle, Continuation, Latin 1680; Papin, A New Digester, 1681; type D, OCR). Corrected by step 6 (2026-12-10): the old "1676 to 1679" has no document.
 - gives: the vacuum under a piston, to chapter 2; the gas law, to chapters 3, 9, 11.
 - sources: IMG (Boyle 1662, pp. 64 and 65). OCR for the other rows. "No table in the 1660 edition" and "Mariotte does not name Boyle" come from an OCR search only.
 
@@ -41,7 +41,7 @@ This file is at chapter level. The episodes of a chapter are made in step 6, whe
 - inputs, parallels, tests: test: the performance and the fuel cost of Newcomen's engine from the prints of 1719, 1739 and 1744 [measured finding; the authors are Barney, Bélidor and Desaguliers; Newcomen printed nothing]; Huygens's gunpowder cylinder (written 1673, printed 1693); Savery's rating by horses (1702); Amontons's fire-mill (1699); the rule "of Mr. Newcomen" and Beighton's steam volume in Desaguliers 1744; Bélidor's fuel figure for Fresnes (1739); Smeaton's definition of power (1759).
 - results: A:T2:P7.R1-R2, A:T2:P8.R1, A:T2:P9.R1, A:T2:P10.R1-R2, A:T2:P12.R1, A:T2:P14.R1, A:T2:P15.R1, A:T2:P16.R1, A:T2:P21.R1, A:T2:P24.R1-R3, A:H:P14.R1, A:H:P15.R1, A:H:P16.R1, A:H:P18.R1, A:H:P19.R1, A:H:P20.R1-R2
 - depends on: 1
-- visitor tie: Papin and Boyle, 1676 to 1679 (map, type H). No documented tie joins Savery or Newcomen to a scientist; the chapter says so.
+- visitor tie: Papin and Boyle, 1679 to 1681 (documents of 1680 and 1681; see chapter 1). No documented tie joins Savery or Newcomen to a scientist; the chapter says so.
 - gives: the engine and its fuel cost, to chapter 4; the definition of power, to chapters 4 and 13.
 - sources: OCR (Papin 1690, Savery 1699 and 1702, Bélidor 1739, Desaguliers 1744, Smeaton 1759). NO: Papin 1688 and 1695, Huygens 1693, Amontons 1699, Beighton 1717 and 1721, Barney 1719. Newcomen printed nothing.
 
