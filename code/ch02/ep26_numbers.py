@@ -241,4 +241,18 @@ check(close(F(10, 31) - F(1, 3), -0.0108, 0.0001), "10/31 is 0.011 below 1/3")
 check(F(16, 4) == 4, "Amontons: 16 horses kept for 4 working = 4")
 check(F(10, 2) == 5 and F(12, 2) == 6, "Savery: 5 to 6")
 
+# ---------------------------------------------------------------------------
+print("\n== O. Further numbers of the text ==")
+check(F(11, 14) / F(7, 11) == F(121, 98) and close(F(121, 98) - 1, 0.2347, 0.0001), "(11/14)/(7/11) = 121/98: 23 %")
+check(close(F(1, 75), 0.0133, 0.0001), "1/75 = 1.3 %")
+check(close(2 / math.pi * 76 / 75, 0.6451, 0.0001), "2/pi x 76/75 = 0.645")
+check(PI7 * 10 == 31 + F(3, 7), "circle at the middle of the cells: 31 3/7 pieds")
+check(F(25, 2) * F(1, 4) == 3 + F(1, 8), "12 1/2 x 1/4 = 3 1/8")
+check(1739 - 1699 == 40, "1699 to 1739: 40 years")
+check(F(1, 2) / 1 == F(1, 2), "+-1/2 ligne on a reading of 1 ligne = +-50 %")
+check(4 * 24 == 96 and 16 * 6 == 96, "96 horse-hours = 16 horses x 6 h")
+check(pl(5, 0) == 60 * 12, "5 pieds = 60 pouces")
+h1702 = head_hg.subs({p0: 28, g: sp.Rational(28, 3)})
+check(h1702 == sp.Rational(14, 3), "(2.128) with g = 28/3: 4 2/3 pouces Hg")
+
 print(f"\n{N} checks. PASS")

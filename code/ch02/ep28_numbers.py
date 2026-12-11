@@ -78,4 +78,6 @@ print("boiler", round(vol, 1), "cubic inches:", round(vol / 282 / 63, 2), round(
 print("\n== 5. Desaguliers p. 533: strokes before and after the 'Scoggan' ==")
 check(F(15, 10) == F(3, 2) and F(16, 6) == F(8, 3), "15/10 = 1.5 to 16/6 = 2.67")
 
+check(1729 - 1708 == 21 and 1734 - 1719 == 15, "21 years; 15 years")
+check(5 * 12 + 6 == 66 and 4 * 12 + 4 == 52 and (6 * 12 + 1) - 52 == 21, "66 in, 52 in; 6 ft 1 in - 4 ft 4 in = 1 ft 9 in")
 print("\nPASS (" + str(N) + " checks)")

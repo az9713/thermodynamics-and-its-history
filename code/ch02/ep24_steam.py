@@ -178,4 +178,13 @@ for _ in range(80):
 check(close(lo, 99.97, 0.01), "p_v = p0 at 99.97 C")
 print(f"  p_v = p0 at {lo:.2f} C (no load)")
 
+print("\n== E. Numbers stated in the text of ep24.md ==")
+check(F(75) - 60 == 15, "(2.62) 75 - 60 = 15 libras")
+check(close((2000 / L_huy - 1) * 100, 10.24, 0.005) and close((2000 / L_eng - 1) * 100, 20.02, 0.005),
+      "(2.67) 2000 above the load by 10.24 % to 20.02 %")
+check(close((1 - 0.99396) * 100, 0.604, 0.0005), "(2.70) vapour at 0.01 C takes 0.604 % of the load")
+check(F(2000, 1800) == F(10, 9) and close(2000 / 1800, 1.111, 0.0005), "(2.6) 2000/1800 = 10/9 = 1.111")
+print("(2.62) 75 - 60 = 15 ; (2.67) excess", round((2000 / L_huy - 1) * 100, 2), "% to",
+      round((2000 / L_eng - 1) * 100, 2), "% ; (2.70) 0.604 % ; 2000/1800 = 1.111")
+
 print("\n", N, "checks.  PASS")

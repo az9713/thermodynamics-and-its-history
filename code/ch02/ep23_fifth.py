@@ -152,4 +152,10 @@ print("(2.50) 1 pes = 5 sqrt(2000/300) =", round(D300, 3), "digiti")
 check(close(stroke_max / D300, 1.084, 0.0005), "(2.52) 14 digiti = 1.084 pes at 12.91")
 print("(2.52) 14 digiti at 12.91 digiti a pes =", round(stroke_max / D300, 3), "pes")
 
+print("\n== E. Numbers stated in the text of ep23.md ==")
+check(close(1 - 0.47811, 0.5219, 0.00005), "1 - 0.4781 = 0.5219 of the work lost")
+check(close(abs(log(0.2)) * 0.01, 0.016, 0.0005), "dr = 0.01 changes Wmax/(Lambda h) by 0.016")
+check(close(0.2 - 0.18668, 0.0133, 0.00005), "1/5 - 0.1867 = 0.0133")
+print("1 - 0.4781 = 0.5219 ; 1.6094 x 0.01 = 0.016 ; 0.2 - 0.1867 = 0.0133")
+
 print("\n", N, "checks.  PASS")

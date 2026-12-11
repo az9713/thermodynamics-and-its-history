@@ -118,4 +118,7 @@ check(papin == 4000 and horse == 200 and papin / horse == 20, "4000 / 200 = 20 h
 check(close(200 * zbar / 2 / 200, 17.27, 0.005), "17.27 horses at 34.54")
 print("Papin's stroke", papin, "livre-pied/s =", papin / horse, "horses;", round(200 * zbar / 2 / 200, 2), "at 34.54")
 
+check(1 - 0.968 > 0.03 and 16 + 48 == 64, "0.968 s is 3 % under 1 s; 16 + 48 = 64")
+check(60 * 12000 / 3600 == 200, "Amontons horse 200 livre-pied a second")
+check(1709 - 1708 == 1, "Feb 1708 modern to May 1709 = 15 months; legal 1708/9 to May 1709 = 3 months")
 print("\nPASS (" + str(N) + " checks)")
