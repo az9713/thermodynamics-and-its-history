@@ -142,3 +142,148 @@ Between January 1849 and March 1851 the dated documents are: 12 Jan. 1849 (fathe
 
 ---
 
+---
+
+# Chapter 1 persons (from `EVIDENCE.md` REPORT 6.3, copied by script, word for word)
+
+# Life sheet of Boyle
+
+Columns: date as printed | event | source and page | type | label | quote.
+
+| Date | Event | Source and page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 1626/7, St Paul's conversion day (25 Jan; style not given) | Born at Lismore, 14th child of Richard Boyle, Earl of Cork | Birch, Life 1744, from "Philaretus"; page from the OCR head, p.~2 (not compared) | R | OCR | not obtained |
+| childhood | Mother dies young; he stammers as a child | Birch Life, Philaretus | R | OCR | not obtained |
+| age 8, about four years | Eton under Sir Henry Wotton | Birch Life pp.~23 to 31 | R | OCR | not obtained |
+| after Eton | Stalbridge, tutor Mr Douch; then tutor Marcombes | Birch Life | R | OCR | not obtained |
+| 1641, mid-September | Leaves Geneva (about 21 months there) for Italy; Florence (Galileo), Rome | Birch Life | R | OCR | not obtained |
+| May 1642 | His father writes of the Irish rebellion and sends bills of exchange for 250 pounds; they pass through one Perkins, a citizen of London, who proves unfaithful. Boyle and his tutor are left without money, stay about two years at Geneva, in debt to Marcombes | Birch Life pp.49 to 50 | R (Birch prints Boyle's letter to the steward of Stalbridge and "Papers of Mr. Boyle's life, delivered by him to bishop Burnet") | IMG (p.50) | "we got safe into England towards the middle of the year 1644, where we found things in such confusion, that although the manor of Stalbridge were, by my father's decease, descended unto me, yet it was near four months before I could get thither." |
+| about 15 Sept 1643 | Earl of Cork dies at Youghal; brother Kinalmeaky killed | Birch Life p.~50 to 52 | R | OCR | not obtained |
+| 1644 | Lodges four months and a half with his sister Katharine, Viscountess Ranelagh | Birch Life p.50 | R | IMG | not obtained (see p.50 image) |
+| March 1645-6 to May 1650 | At Stalbridge | Birch Life p.52 | R | OCR | not obtained |
+| 1652 to 1654 (return about Aug 1653; in Ireland again by Jan 1653-4) | Ireland; anatomy with Petty; letter to Mr Mallet at Poynington (Bristol, Sept 1653) on questionable Stalbridge grants by the steward Mawdesley | Birch Life pp.~107 to 108 | R | OCR | not obtained |
+| "latter end of June, 1654" | Goes to reside at Oxford; lodges with Mr Crosse, an apothecary; stays "for the most part till April 1668" | Birch Life pp.110 to 111 (leaf 121 downloaded, not viewed) | R | OCR | "in the latter end of June, 1654, he went to reside at Oxford" (OCR; word for word not compared) |
+| 1658 or 1659 | The air pump "was perfected for him ... by the very ingenious Mr. Robert Hooke, after he had seen a contrivance for that purpose by Mr. Graterix, which was too gross to perform any great matters" | Birch Life p.111 | R (1744) | IMG | "was perfected for him, in 1658 or 1659, by the very ingenious Mr. Robert Hooke, after he had seen a contrivance for that purpose by Mr. Graterix, which was too gross to perform any great matters" |
+| 1658 or 1659 | Hooke "then lived with Mr. Boyle, whom he assisted in chemistry, having been recommended to him by Dr. Willis" | Birch Life p.112 | R | IMG | "Mr. Hooke, who was afterwards professor of geometry in Gresham college, and doctor of phyfic, then lived with Mr. Boyle, whom he assisted in chemistry, having been recommended to him by Dr. Willis the physician, whom he had before served in the same capacity" (footnotes cite Waller's Life of Hooke p.3 and Ward's Lives p.170) |
+| 1659 | Pays a stipend of 50 pounds a year to Dr Robert Sanderson | Birch Life p.122 | R | OCR | not obtained |
+| 1660 | New Experiments Physico-Mechanical, Oxford, H. Hall, written by way of letter to Charles, Lord Viscount Dungarvan; names Hooke as helper in the pump | Boyle 1660 pp.(6) to (7) | D | IMG | see section 7, event E1 |
+| 1660 (Restoration) | Clarendon urges him to take holy orders; he refuses: "that it was their trade, and that they were paid for it" (per Burnet) | Birch Life pp.122 to 123 | R | OCR | "that it was their trade, and that they were paid for it" (OCR) |
+| before July 1662 | Towneley "was pleased to inform me" of his hypothesis on the spring of air; shows Boyle the beginning of a draft | Boyle, Defence 1662, p.63 | D | IMG | see E3 |
+| 15 July 1662 | Named a member of the council in the charter of the Royal Society | Birch, History vol 1, p.88 | D (Birch prints the minutes) | IMG | "ROBERT BOYLE esq;" in the list of the council |
+| 12 Nov 1662 | Receives the thanks of the Society for dispensing with Hooke for their use | Birch History vol 1 p.124; Waller p. ix | D | IMG | see E6 |
+| 1665 | Nominated provost of Eton; declines. Oldenburg to Boyle 29 Aug 1665; Dr Beale to Boyle 7 Sept 1665 | Birch Life pp.149 to 150 | R | OCR | not obtained |
+| April 1668 | Settles in London in the house of his sister Ranelagh in Pall Mall | Birch Life p.110 to 111 | R | OCR | "continued there for the most part till April 1668, when he settled at London in the house of his sister Ranelagh in Pall-Mall" (OCR) |
+| 30 Nov 1680 (St Andrew's day; style not given) | Chosen president at the annual election of the Royal Society | Birch Life p.251 | R | IMG | see E9 |
+| "Pall-Mall, Dec. 18, 1680" | Letter declining the presidency because of the oath | Birch Life p.251 | R | IMG | "Though since I last saw you, I met with a lawyer ... I must humbly beg the Royal Society to proceed to a new election" (the quote is cut by an ellipsis; the full wording is on image `img/life_263.jpg`) |
+| May 1688 | Advertisement on the loss of many of his writings; complaints of plagiarism | Birch Life p.265 | R | OCR | not obtained |
+| 1689 | Decaying health; resigns as governor of the New England Corporation; letter to Le Clerc 30 May 1689 | Birch Life p.271 | R | OCR | not obtained |
+| 1689 to 1691 | Stone of the kidney; visits limited to two days a week; failing eyesight; letter to Dr Turberville 8 Oct 1691 | Birch Life pp.273, 283 | R | OCR | not obtained |
+| 23 Dec 1691 | Sister Ranelagh dies | Birch Life p.~285 | R | OCR | not obtained |
+| Wednesday 30 Dec 1691, three quarters of an hour after twelve at night | Boyle dies, aged 64 | Birch Life p.285 (leaf 297 downloaded, not viewed) | R | OCR | not obtained |
+| (all life) | Never married. Birch: "it does not appear from any of his papers" that he thought of it. Burnet's memorandum: he abstained "at first out of policy, afterwards more philosophically" | Birch Life pp.289 to 291 | R | OCR | words are from OCR; not compared |
+| (late life) | Simple diet for more than thirty years | Birch Life p.289 | R | OCR | not obtained |
+
+Age check (script `age_check.py`): born 25 Jan 1627 (taking "1626-7" as 1627 NS), died 30 Dec 1691: 64 years 11 months 5 days. Birch prints "aged 64". Consistent. If the birth year were 1626 the age would be 65 years 11 months. The printed age 64 supports 1626/7 = 1627 NS.
+
+### Four marks of Boyle, with the rows that fill them
+- whole life: rows 1626/7 to Dec 1691 above.
+- setback: May 1642 to mid-1644 (IMG); 1660 refusal of orders (OCR); May 1688 loss of writings (OCR).
+- change: mid-1644 (father dead, Stalbridge inherited, in debt; IMG) against 1641 (travelling in Italy on his father's money, OCR); Oxford 1654 against London 1668.
+- stakes: 1665 Eton (OCR); 30 Nov and 18 Dec 1680 presidency (IMG); no stake in the priority of the air work found in the pages I opened.
+
+---
+
+# Life sheet of Hooke
+
+Source: Waller, "The Life of Dr. Robert Hooke", in Posthumous Works, 1705 (first printing). Waller is a later recollection (Waller knew Hooke; type R). Hooke's own notes, as Waller quotes them, are type D by Waller's report.
+
+| Date | Event | Source and page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 18 July 1635 (style not given) | Born at Freshwater, Isle of Wight | Waller pp.1 to 2 (the OCR head places it before p. iii) | R | OCR | not obtained |
+| 1653 | To Oxford; servitor of Christ Church "to one Mr. *Goodman*" | Waller p. iii | R | IMG for p. iii (the Goodman line is OCR) | not obtained |
+| about 1655 | Oxford meetings of the experimental group | Waller | R | OCR | "about the Year 1655" (OCR) |
+| 1656 or 57 | Contrives a way to continue the pendulum; applies to Dr Ward | Waller p. iv | R | IMG | "in the Year 1656, or 57, I contriv'd a way to continue the motion of the Pendulum" |
+| 1658, or 9 | Contrives and perfects the air pump for Boyle after seeing Greatorex's | Waller p. iii | R (Hooke's own words, as Waller prints them) | IMG | "in 1658, or 9, I contriv'd and perfected the Air-pump for Mr *Boyle*, having first seen a Contrivance for that purpose made for the same honourable Person by Mr. *Gratorix*, which was too gross to perform any great matter." |
+| about 1658 to 1660 | Sent to London by Boyle for the barrel and other parts | Waller p. iv | R | IMG | "The Draught of this Air-pump and all its parts, as it was after Publish'd by Mr. *Boyle*, I have now by me defign'd by Mr. *Hooke*, and I have heard him say, he was then sent to *London* by Mr. *Boyle* to get the Barrel and other parts for that Engine which could not be made at *Oxford*." (the words are Waller's, not Hooke's) |
+| 1658 to 1660 | Tells friends, "particularly Mr. Boyle", that he has the invention for the longitude by springs and asks their assistance "to my advantage" | Waller p. iv | R (Hooke's note) | IMG | "I acquainted divers of my Friends, and particularly Mr. *Boyle*, that I was possest of such an Invention, and crav'd their Assistance for improving the use of it to my advantage." |
+| "Immediately after his Majesty's Restoration" (1660) | Boyle acquaints Brouncker and Moray; they advise a patent | Waller p. iv to v | R (Hooke's note) | IMG | "Immediately after his *Majesty*'s Restoration, Mr. *Boyle* was pleased to acquaint the Lord *Brouncher* and Sir *Robert Moray* with it, who advis'd me to get a Patent for the Invention, and propoun-ded very probable ways of making considerable advantage by it." |
+| 1660 (after) | Draft agreement between Brouncker, Boyle, Moray and Hooke; profits "not exceeding 6000 l."; Hooke has shares above that sum and is "to be publickly owned the Author and Inventor thereof"; patent warrant drafted by William Morrice for 14 years | Waller p. v | R | IMG | "a Draught of an Agreement between the Lord *Brouncher*, Mr. *Boyle*, and Sir *Robert Moray*, with *Robert Hooke* Master of Arts" (the fractions are printed as small symbols; not transcribed) |
+| 1676 (Heliscopes postscript) | Treaty "had been finally concluded for several Thousand Pounds, had not the inserting of one Clause broke it off"; the clause gave others who improved on his principles the benefit "and not I" | Waller p. v | R (Hooke's own words in print, 1676) | IMG | words as above; the clause quote is from the p. v image |
+| "about 1662, or 1663" | M.A. | Waller p. iii | R | OCR | not obtained |
+| 5 Nov 1662 (style not known) | Moray proposes "a Person that was willing to be entertain'd as a Curator" | Waller p. ix; Birch History vol 1 p.123 | D | IMG | "Sir *Robert Moray* propos'd a Person that was willing to be entertain'd as a Curator by the Society, offering to furnish them every day when they met, with three or four considerable Experiments" |
+| 12 Nov 1662 | Hooke accepted; Boyle thanked; Hooke to come and sit among them | Waller p. ix; Birch vol 1 p.124 | D | IMG | see E6 |
+| 27 June 1664 | Hooke put to the scrutiny | Waller p. xi | R | IMG | not obtained (date line read from image) |
+| 11 Jan "1664" (OS; 1665 NS) | "elected and made Curator by Office for Life, with an additional Salary to Sir John Cutler's Annuity" | Waller p. xi | R | IMG | "elected and made Curator by Office for Life, with an additional Salary to Sir John Cutler's Annuity" |
+| (about 1664) | Cutler lecture, stipend "of fifty Pounds during Life" | Waller p. xi | R | IMG | "of fifty Pounds during Life" |
+| 1665 | Micrographia (title page year 1665 from the Commons record; the book not opened by me) | Commons file "Micrographia title page.gif", National Library of Wales | D | REC | not obtained |
+| 1665 plague | The Society breaks up until 14 March "166½" | Waller p. xi | R | IMG | not obtained |
+| 1666 | Great Fire; City Surveyor | Waller | R | OCR | Waller: "In this Employment he got the most part of that Estate" (OCR) |
+| Oct 1677 | Made Secretary of the Royal Society after Oldenburg | Waller | R | OCR | not obtained |
+| 18 July 1696 | Cutler salary suit determined in Chancery | Waller | R | OCR | not obtained |
+| 3 March 1702/3 | Dies aged 67 years 7 months 13 days; buried St Helen's; no will; iron chest with gold and silver found | Waller pp.xxvi onward | R | OCR | not obtained |
+| (character) | Waller: at first "very communicative", later "close and reserv'd" through "some Accidents" | Waller | R | OCR | not obtained (OCR words) |
+
+Age check (`age_check.py`): 18 July 1635 to 3 March 1703 = 67 years 7 months 13 days. Waller prints the same. The check holds.
+
+### Four marks of Hooke
+- whole life: birth 1635 to death 1702/3; all rows above.
+- setback: the patent treaty broken off by a clause (IMG, p. v); Cutler salary lawsuit (OCR); the 1676 and 1677 election quarrel with Brouncker (SEC from MacTutor: "Lord Brouncker in great passion, raved and went out", 18 Oct 1677, from Hooke's diary; type D by the diary, but the diary is in copyright and I opened only the secondary quote).
+- change: servant and assistant at Oxford to Curator of Experiments (12 Nov 1662 IMG) to Curator for life (Jan "1664" IMG).
+- stakes: patent shares and public credit as author (p. v IMG); curator salary and Cutler fifty pounds (p. xi IMG).
+- who paid Hooke at Oxford: NOT FOUND. Birch says "lived with Mr. Boyle" (IMG). Waller p. iv says Boyle sent him to London. No document states a wage.
+
+---
+
+# Short lives: Towneley, Power, Mariotte, Linus, Brouncker
+
+### Richard Towneley (1629 to 1707)
+| Date | Event | Source | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 1629 | Born at Towneley Hall near Burnley, Lancashire; eldest son of Charles Towneley (killed at Marston Moor, 1644); Catholic family | DSB entry via Encyclopedia.com and Galileo Project | H | SEC | not obtained |
+| 1653 | With Henry Power, repeats Pascal's experiment on Beacon Hill, Halifax | Roddy, Trans. Hist. Soc. Lancs. & Cheshire 172 (secondary) | H | SEC | Power's words as quoted there: "the first hint was given us by those acute and singularly accomplished gentlemen of Towneley Hall" (the same sentence is in Power 1664, OCR) |
+| 1660 to 1661 | Experiments at Towneley Hall with Power and brothers John and Charles and George Kemp | Power 1664 Ch. VIII (OCR) | D | OCR | "Additional Experiments made at Townley-Hall, in the years 1660. and 1661. by the advice and assistance of that Heroick and Worthy Gentleman, RICHARD TOWNLEY, Esq; and those Ingenious Gentlemen Mr. John, and Mr. Charles Townley, and Mr. George Kemp." |
+| before 1662 (date not printed) | Informs Boyle of his hypothesis on the air's spring; shows Boyle the beginning of a draft | Boyle, Defence p.63 | D | IMG | E3 |
+| 15 April 1672 | Letter to Oldenburg on thermometers in a coal pit | Birch History vol 3 (leaf 51) | D | OCR | not obtained |
+| 22 Jan 1707 | Dies at York | DSB via Encyclopedia.com | H | SEC | not obtained |
+Spelling: Boyle prints "Townley" and "Townely"; Power prints "Townley"; DSB prints "Towneley".
+
+### Henry Power (c.1623 to 1668)
+| Date | Event | Source | Type | Label | Quote |
+|---|---|---|---|---|---|
+| c.1623 (JT Hughes: 1626) | Born, probably Annesley, Nottinghamshire (Venn); father William Power of Multore Hall near Halifax | Royal Society Collections record NA6761 (SEC) | H | SEC | not obtained |
+| BA 1644, MA 1648, MD 1655 | Christ's College, Cambridge | same | H | SEC | not obtained |
+| 1 July 1663 | Elected Fellow of the Royal Society; proposer Wilkins | same | H | SEC | not obtained |
+| 24 March 1661 (style not known) | Letter from Halifax read at the Royal Society | Birch History vol 1 p.~81 (leaf 87) | D | OCR | not obtained |
+| 27 April (1661) | Torricellian experiment at Pendle Hill (church porch and beacon on the summit) | Power 1664 Ch. VIII, Exp. 9 | D | OCR | "April 27. (1661.) we tryed the Torricellian-Experiment in the Porch at the new Church in Pendle" |
+| 1 Aug 1661 (style not known) | Preface of Experimental Philosophy dated "From New-Hall, near Hallifax" | Power 1664 | D | OCR | not obtained |
+| 15 Oct 1661 | Weather-glass experiment on Halifax Hill | Power 1664 | D | OCR | not obtained |
+| 14 Sept 1661 | Royal Society registrar writes to Towneley and Power that Boyle liked their experiments | Roddy (secondary) | H | SEC | quoted there: "some of your last experiments have donne Mr. Boyle a kindnesse" (quote from a secondary page, not obtained from the letter) |
+| 1664 | Experimental Philosophy published; moves practice to Wakefield | RS record | H | SEC | not obtained |
+| 23 Dec 1668 | Buried at All Saints, Wakefield; died at New Hall near Elland | RS record | H | SEC | not obtained |
+Power names Boyle as "doubly Honourable" and refutes Linus by name with Boyle's experiments (OCR; class: judgement in print and use of work). The Power-Boyle personal tie (letters) is not found in an open document.
+
+### Edme Mariotte (born about 1620; died Paris 12 May 1684)
+- Facts (SEC, Dictionary of Scientific Biography via Encyclopedia.com; also BnF record, Larousse): birth date and place unknown ("Dijon?, about 1620"); title seigneur de Chazeuil; prior of Saint-Martin-sous-Beaune (BnF); Academy of Sciences member from 1666 or 1668 (sources differ: DSB "shortly after its formation in 1666"; BnF "1668-1684"; Dijon academy "vraisemblablement des 1666"); letter on the blind spot sent from Dijon, 1668; lived in Paris from the 1670s; died 12 May 1684.
+- Works: Traite du mouvement des eaux (1700, posthumous). Discours de la nature de l'air: DSB 1679; Larousse and Universalis give 1676 for the gas-compression law. Flag 3.
+- Tie to Boyle: the DSB says that Mariotte's work "omits the name of the author on whom Mariotte clearly had relied most heavily, in this case Robert Boyle" and "in the essay Mariotte gives no credit to Boyle" (SEC). That is a historian's statement (H), not a document of tie. His work "was known to the Royal Society and was cited by Newton" (SEC).
+- No tie found with Boyle or Hooke. Searched: Birch History vols 1 to 3 text for "Mariot" (nothing); DSB entry (no letter named); my Latin and English Boyle pages did not name him. Not searched: Phil Trans index; Oldenburg correspondence (closed).
+- Opened: `traitdumouvemen01marigoog` (1700, OCR) searched for Boyle, Hooke, Angleterre: no Boyle or Hooke found (Angleterre appears only in a wind passage). This is a reprint-era book and cannot carry a 1660 to 1679 claim.
+
+### Franciscus Linus = Francis Line, alias Hall (1595 to 1675)
+- SEC (Wikipedia, citing the Dictionary of National Biography): born 1595, probably London or Buckinghamshire; Society of Jesus 1623; priest 1628; four vows 20 Aug 1640; professor of Hebrew and mathematics at Liege; English mission about 1656; London district 1659; Lancashire district 1665; the dial in the king's garden at Whitehall set up 24 July 1669; again at Liege 1672; died 15 Nov 1675 (the page also prints 25 Nov NS; the two dates differ: flag).
+- Tractatus de Corporum Inseparabilitate, London, 1661. Opened (`bim_early-english-books-1641-1700_tractatus-de-corporum-in_hall-francis_1661`, 209 leaves; first printing). Leaf 2 (IMG): dedication to "HENRICO, Marchioni DORCESTRIAE, Comiti de KINGSTON, Vice-Comiti NEWARK, Domino PIERREPOINT, &c. REGIAE MAJESTATIS a Consiliis Privatis". Leaf 14 (OCR, table of contents): "XVI. De Machina Boyliana, ejusque Descriptione" and chapter XVIII "De Experimentis Boylianis". Leaf 111 and 120 (OCR): the chapter heads. The text does not use "Boyle" in the pages I could read well; the OCR is poor.
+- Reply: DNB (SEC) lists a reply by Gilbert Clerke, Tractatus de Restitutione Corporum (London, 1662) and Boyle's Defence (1662). Linus's own answer to Boyle: NOT FOUND.
+- Phil Trans vol 10 (26 Sept 1675 per Wikipedia citing DNB): "Some Optical Assertions Concerning the Rain-Bow, Transmitted by the Learned Franciscus Linus from Liege" (archive.org `jstor-101665`, metadata only, REC; the text is not served). Linus transmitted his paper to the Royal Society. Class: tie with the Society (a transmitted paper, printed). No quote.
+- Phil Trans ix p.217 (letter of 6 Oct 1674 on Newton's colour theory): SEC, out of scope.
+- Portrait: none found.
+
+### William Brouncker (about 1620 to 5 April 1684)
+- SEC (MacTutor; Scott and Hartley, Notes and Records 1960; Breathnach 2006): born 1620 (a guess by historians), probably Castlelyons, Cork; Oxford at sixteen; M.D. Oxford 23 Feb 1647 (OS 1646); Gresham meeting 28 Nov 1660 (MacTutor); Chancellor to Queen Catherine 1662; President of the Royal Society 1662 to 1677; Pepys's diary is the main source; elected successor Sir Joseph Williamson, Nov 1677; died 1684.
+- 15 July 1662 (IMG, Birch History vol 1 p.88): "a charter passed on the 15th of July 1662, for the incorporation of the society under the title of the Royal Society, and appointing WILLIAM lord BROUNCKER the first president, and Sir ROBERT MORAY, knt. ROBERT BOYLE esq; ..." Brouncker is named first president; Boyle is a member of the council.
+- Brouncker reports to the Society that the solicitor general Sir Heneage Finch refused his fees for the charter bill (p.88 IMG).
+- 12 Nov 1662 (IMG, p.124): "The lord viscount Brouncker moved, that the experiments concerning the measure of the first velocity of bodies might be prosecuted ... His lordship was desired to be curator of that experiment." and his "solution of Dr. Goddard's third experiment was read" (the Torricelli cane, hung weight).
+- Boyle-Brouncker: Boyle, Defence p.64 (IMG), names "the Lord Brouncker" for trials on the dilatation of air (judgement in print and use of work). Waller p.v (IMG): Boyle acquaints Brouncker with Hooke's invention (tie; see E5). Boyle named with Brouncker in the Hooke patent agreement (E5).
+- Hooke-Brouncker: patent agreement (E5, IMG); falling-out 1675 to 1677 (SEC, MacTutor quoting Hooke's diary; Hooke's diary closed).
+
+---
+

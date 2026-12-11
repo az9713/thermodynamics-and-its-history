@@ -9769,3 +9769,2070 @@ Use the event format: date, place, act; class check (tie, judgement in print, us
 10. Not found. 11. Sites and tools.
 
 
+# PART 6. Step 6 reports for chapter 1 (eleventh session, 2026-12-10)
+
+Three agents, each report copied word for word. Briefs at the end of this part.
+
+## REPORT 6.1 Step 6, chapter 1: Boyle 1660, Defence 1662, Linus 1661, Boyle 1673 (agent s6-boyle (opus); file `ch01-boyle.md`, 40467 bytes)
+
+STATUS: COMPLETE
+# Step 6, chapter 1: Boyle sources (agent s6-boyle)
+Scratch folder: ~/AppData/Local/Temp/claude/s/627376477495/scratchpad/s6/boyle/
+Labels: IMG = compared with page image. OCR = machine text only. REC = catalogue record only. NO = not opened.
+Quotes: word for word, original spelling, modern s, italics as `*...*`.
+
+## 1. Summary (with flags)
+
+Five tasks. Tasks 1, 2, 3 and 5 are done at IMG level for the key pages. Task 4 (Hobbes) is done at OCR level only.
+
+- T1 Defence 1662, chap. V (pp.57-67), first printing, IMG.
+  - Both tables are transcribed in full from the page image: condensation 25 rows, rarefaction 19 rows.
+  - Every row is checked with `fractions.Fraction` (cond_check.py, rar_check.py).
+  - Condensation: D = B + C holds in 23 of 25 rows. Mismatches: AA=17 (1/16 in) and AA=16 (10/16 in; printed B 58 2/16 is likely a misprint for 58 12/16).
+  - Condensation E: AA=42 printed 33 1/7, computed 33 2/7. Six other E cells are rounded (AA 46, 44, 40, 36, 28, 20).
+  - Condensation residual D−E: largest 1.0625 in at AA=12; largest relative +1.234 % at AA=34; all rows positive except AA=15 (−0.1375 in) and AA=48 (0).
+  - Rarefaction: every legible D = C − B and E = C/A. Residual D−E runs from −0.5 in (A=2) to +0.3203 in (A=32); relative from −5.46 % (A=5) to +34.45 % (A=32).
+- FLAG 1: the "Variations ... want of exactness" passage is on p.62 (leaf 75), not p.63 as step 5 said.
+- FLAG 2: Boyle (p.67) says that at four times the extent the column "differ'd not a quarter of an Inch" from theory. His table gives B 22 5/8 against C − E = 22 5/16: a difference of 5/16 in, which is more than 1/4 in.
+- FLAG 3: Boyle states no law in chap. V. He writes "the *Hypothesis*, that supposes the pressures and expansions to be in reciprocal proportion" (p.60), credits it to Towneley ("Mr. *Townley*'s Theory", p.64), and "shall not venture to determine whether or no the intimated Theory will hold universally and precisely" (p.62).
+- FLAG 4: the assistant with agreeing rarefaction observations (p.64) is not named. "Hooke" is the usual reading [R], not printed.
+- T2 1660 first edition, IMG. Letter dated "*Becon's-fi ld* this 20th. of December, 1659" (p.399; style not known, probably OS). Pump: "Mr. *G.*" and "*R. Hook*" were set to contrive it; "the last nam'd Person fitted me with a Pump" (pp.6-7). The name Greatorex is not printed. Experiment 17: mercury fell to "within an Inch"; no reciprocal rule; Boyle could not "reduce them into any *Hypothesis*" (p.114). OCR search of 1660 for "reciproc", "Townl", "Townel", "Brounck": 0 hits.
+- T3 Linus 1661, IMG: title page, index, Cap. VI (funiculus, p.24), Cap. XVI (Machina Boyliana, pp.95-96). Linus names "*Robertus Boylus*" and his "Libro quodam *De Novis Experimentis*". No Linus reply to Boyle after 1662 found.
+- T4 Hobbes: Boyle's reply is a separate part, "EXAMEN Of Mr. T. Hobbes his Dialogus Physicus De Natura Aeris", London 1662, in the second-edition volume (OCR). Hobbes is answered by name in that separate work, not in chap. V. Leaf not found.
+- T5 1673, IMG for title page, Exper. V, VII, VIII; OCR for the rest. Gains recomputed (fire_gain.py) with an assumed 480 grains per ounce. Ratios 0.469 % to 1.25 % for metals.
+- FLAG 5: no trial reports weighing the sealed vessel before opening. Boyle weighs metal and calx after the glass is broken. In Exper. V he hears the outside rush in on opening ("I heard the outward Fire rush in", IMG; "Fire" as printed).
+- FLAG 6: Exper. I tin start weight is OCR-garbled; 8 ounces is inferred from the printed Exper. II total (8 oz + 18 − 3 + 9 = 8 oz 24 gr).
+
+## 2. Head of each paper
+
+### P1. Defence 1662 (first printing), IMG
+- Title (leaf 1, mirror show-through): "A DEFENCE Of the Doctrine touching the Spring and Weight Of the AIR, Propos'd by Mr. R. BOYLE in his New Physico-Mechanical Experiments; Against the Objections of FRANCISCUS LINUS. Wherewith the Objector's FUNICULAR HYPOTHESIS is also examin'd. By the Author of those Experiments. LONDON: Printed by J. G. for Thomas Robinson Bookseller in Oxon. 1662."
+- Scan: archive.org `bim_early-english-books-1641-1700_a-defence-of-the-doctrin_boyle-robert_1662`.
+- Chap. V head (p.57): "CHAP. V. *Two new Experiments touching the measure of the Force of the Spring of Air compress'd and dilated.*"
+- Date of the trials: not printed. Style: not known.
+
+### P2. New Experiments 1660 (first edition), IMG
+- Title (n2): "NEW EXPERIMENTS *Physico-Mechanicall*, Touching The SPRING of the AIR, and its EFFECTS, (Made, for the most part, in a New PNEUMATICAL ENGINE) Written by way of LETTER To the Right Honorable *Charles* Lord Vicount of *Dungarvan*, Eldest Son to the EARL of CORKE. By the Honorable *Robert Boyle* Esq; OXFORD: Printed by *H: Hall*, Printer to the University, for *Tho: Robinson*. 1660."
+- Scan: `bim_early-english-books-1641-1700_new-experiments-physico-_boyle-robert_1660`.
+- Letter end (p.399, n426): "*Becon's-fi ld* this 20th. of December, 1659. His Lordships Most obedient Servant, and Most affectionate Unckle, ROBERT BOYLE." Style not known (probably OS).
+
+### P3. Linus, Tractatus 1661 (first printing), IMG
+- Scan: `bim_early-english-books-1641-1700_tractatus-de-corporum-in_hall-francis_1661` (catalogued under "Hall, Francis").
+- Title (n0): "TRACTATUS De Corporum Inseparabilitate; IN QUO Experimenta de Vacuo, tam *Torricelliana*, quàm *Magdeburgica*, & *Boyliana*, examinantur, verâque eorum causâ detectâ, ostenditur, *Vacuum Naturaliter dari non posse*; Unde & *Aristotelica* de *Rarefactione* Sententia, tam contra Assertores Vacuitatum, quàm Corpusculorum, demonstratur. Accessit solutio difficillimi illius Problematis *Aristotelici* de duabus Rotis; quæ, licèt valde inæquales, æquales tamen Orbitas describunt. *Autore* FRANCISCO LINO. LONDINI, Typis *Thomæ Roycroft*, Impensis *Joan. Martin*, *Ja. Allestrye* & *Tho. Dicas*, ad Insigne Campanæ, in Cœmeterio Divi Pauli, CIↃ IↃ C LXI."
+- Translation by the agent: "Treatise on the inseparability of bodies, in which the experiments on the vacuum, the Torricellian as well as the Magdeburg and the Boylean, are examined, and, their true cause found, it is shown that a vacuum cannot be given naturally; whence also the Aristotelian view of rarefaction is proved, against the asserters of vacua as well as of corpuscles. Added: a solution of the most difficult Aristotelian problem of the two wheels, which, though very unequal, still describe equal orbits. By Franciscus Linus. London, printed by Thomas Roycroft for John Martin, James Allestry and Thomas Dicas, at the sign of the Bell in St Paul's Churchyard, 1661."
+- Date: year 1661 only. No day. Style not known.
+- Dedication (index 2, OCR): to Viscount Newark ("Vice-Comiti NEWARK ... Domino PIERREPOINT").
+
+### P4. Boyle, Examen of Hobbes 1662, OCR only
+- OCR (1662 second-edition volume, text line ~16363): "EXAMEN Of Mr. T. Hobbes his Dialogus Physicus De Natura Aeris, As far as it concerns Mr. R. BOYLE's Book of New Experiments ... With an APPENDIX touching Mr. Hobbes's Doctrine of Fluidity and Firmness. By the Author of those Experiments. LONDON: Printed by J. G. for Tho. Robinson Bookseller in Oxon, 1662."
+- Volume title (OCR): "A Defence ... Against the OBJECTIONS OF FRANCISCUS LINUS, And, THOMAS HOBBES".
+- The Defence preface names "Mr. Hobbes" and "Dr. Wallis" (OCR).
+- Hobbes's own *Dialogus physicus* (1661): NO.
+
+### P5. Boyle, Fire and Flame 1673, IMG title
+- Title (n206): "NEW EXPERIMENTS, To make the PARTS OF FIRE and FLAME Stable & Ponderable. BY The Honorable Robert Boyle. LONDON: Printed by WILLIAM GODBID, for *Moses Pitt*, at the Sign of the White Hart in *Little Britain*. 1673."
+- Scan: archive.org `boyleeffluviums` (Google scan of a bound volume of Boyle tracts). First printing (1673 imprint).
+- Section used: "Additional Experiments ABOUT ARRESTING and WEIGHING OF IGNEOUS CORPUSCLES" (index 252, OCR), pp.37-51.
+- Appendix (n270, OCR): "A DISCOVERY Of the PERVIOUSNESS OF GLASS To PONDERABLE PARTS OF FLAME ... LONDON: Printed by W. G. for M. Pitt ... 1673." pp.57-65. Abbreviated PG below; Fire and Flame is FF.
+- Second scan `b3033777x` downloaded (OCR, hOCR), not used for quotes.
+
+## 3. Symbol table (Defence chap. V)
+
+| Symbol | Boyle's words (IMG) | Unit | Modern |
+|---|---|---|---|
+| AA (cond.) | "The number of equal spaces in the shorter leg, that contained the same parcel of Air diversly extended." | 1/4 in | V in quarter-inches |
+| A (cond.) | second column, = AA/4 | in | V |
+| B (cond.) | "The height of the Mercurial Cylinder in the longer leg, that compress'd the Air into those dimensions." | in, 1/16 | h |
+| C (cond.) | "The height of a Mercurial Cylinder that counterbalanc'd the pressure of the Atmosphere." Printed: "Added to 29⅛ makes" | in | p0 = 29 1/8 |
+| D (cond.) | "The Aggregate of the two last Columns B and C, exhibiting the pressure sustained by the included Air." | in | p = p0 + h |
+| E (cond.) | "What that pressure should be according to the *Hypothesis*, that supposes the pressures and expansions to be in reciprocal proportion." | in | p0·V0/V |
+| A (rar.) | "The number of equal spaces at the top of the Tube, that contained the same parcel of Air." | in | V (V0 = 1) |
+| B (rar.) | "The height of the Mercurial Cylinder, that together with the Spring of the included Air counterbalanced the pressure of the Atmosphere." | in, 1/8 | h |
+| C (rar.) | "The pressure of the Atmosphere." Printed: "Subtracted from 29¾ leaves" | in | p0 = 29 3/4 |
+| D (rar.) | "The Complement of B to C, exhibiting the pressure sustained by the included Air." | in | p = p0 − h |
+| E (rar.) | "What that pressure should be according to the *Hypothesis*." | in | p0·V0/V |
+
+Measurement equations (no law fitted):
+- Condensation, Boyle's variables: D = B + C; E = C × 48 / AA. Modern: p = p0 + h; p_pred = p0·V0/V.
+- Rarefaction, Boyle's variables: D = C − B; E = C / A. Modern: p = p0 − h; p_pred = p0·V0/V.
+
+## 4. Page map
+
+| Work | Page | Image | Content | Label |
+|---|---|---|---|---|
+| Defence | title | leaf 1 | title, imprint (mirror show-through) | IMG |
+| Defence | p.40 | leaf 51 | "ingenious Man, hereafter to be further mentioned" | IMG |
+| Defence | p.55 | leaf 68 | margin notes Croon, Power; Halifax letter | IMG notes, OCR letter |
+| Defence | p.57 | leaf 70 | Chap. V head; "*needless*" | IMG |
+| Defence | p.58 | leaf 71 | first tube; half space; 29 in | IMG |
+| Defence | p.59 | leaf 72 | tube broke; second tube; paper scales | IMG |
+| Defence | p.60 | leaf 73 | condensation table | IMG |
+| Defence | pp.60-61 | leaves 73-74 | particulars; temperature | IMG |
+| Defence | p.62 | leaf 75 | "Variations"; "not venture to determine" | IMG |
+| Defence | p.63 | leaf 76 | Towneley | IMG |
+| Defence | p.64 | leaf 77 | assistant; Brouncker; rarefaction table | IMG |
+| Defence | p.65 | leaf 78 | rarefaction method | IMG |
+| Defence | p.66 | leaf 79 | eighths; 29¾; air bubble | IMG |
+| Defence | p.67 | leaf 80 | "not a quarter of an Inch" | IMG |
+| 1660 | title | n2 | title | IMG |
+| 1660 | pp.5-7 | n38-n40 | Schott, Gericke, Mr. G., Hooke | IMG |
+| 1660 | p.106 | n131 | Experiment 17 head | IMG |
+| 1660 | pp.107-110 | — | tube, bore | OCR |
+| 1660 | pp.111-115 | n136-n140 | witnesses; descent; no hypothesis; 18½, 19½ | IMG |
+| 1660 | pp.116-117 | — | "Learned and Accurate Mathematicians" | OCR |
+| 1660 | p.399 | n426 | date, place | IMG |
+| Linus | title | n0 | title, imprint | IMG |
+| Linus | index | n12 | chapters I-XI | IMG |
+| Linus | p.24 | n39 | Cap. VI funiculus | IMG |
+| Linus | pp.95-96 | n110-n111 | Cap. XVI; "*Robertus Boylus*" | IMG |
+| Linus | — | index 119 | Cap. XVIII "De Experimentis Boylianis" | OCR |
+| FF 1673 | title | n206 | title | IMG |
+| FF 1673 | pp.38-41 | n253-n256 | Exper. I-II | OCR |
+| FF 1673 | pp.42-45 | n257-n260 | Exper. III-IV | OCR |
+| FF 1673 | p.46 | n261 | Exper. V | IMG |
+| FF 1673 | pp.47-48 | n262-n263 | Exper. VI zinc | OCR |
+| FF 1673 | pp.49-50 | n264-n265 | Exper. VII lead, VIII coral | IMG |
+| PG 1673 | pp.58-65 | n273-n280 | Exper. I-III | OCR |
+
+Defence leaf rule: leaf = page + 13 for pp.55-67; leaf = page + 11 at pp.40-42.
+
+## 5. Chain of each main result
+
+### R1. Condensation trial (Defence pp.57-62)
+1. p.57: aim: to show the funiculus "*needless*"; the spring of air alone can hold a 29-inch cylinder.
+2. p.58: first tube, short leg "Hermetically seal'd", divided "into Inches, (each of which was subdivided into eight parts)". Air pressed to "half the space it possess'd (I say, *possess'd*, not *fill'd*) before"; mercury in the long leg "was 29. Inches higher then the other".
+3. p.59: "obtains a Spring twice as strong as formerly". "We were hindered from prosecuting the tryal at that time by the casual breaking of the Tube."
+4. p.59: second tube; short leg "divided into 12. Inches and their quarters"; long leg "divided after the same manner".
+5. p.60: table, 25 rows (see 5e).
+6. pp.60-61: stairs, box, two observers, mercury poured "but by little and little", "a small Looking-glass".
+7. p.61, temperature: "we tryed whether the cold of a Linen Cloth dipp'd in water would then condense it. And it sometimes seemed a little to shrink, but not so manifestly as that we dare build any thing upon it." Candle: "the heat had a more sensible operation then the cold had before".
+8. p.62: "the Variations are not so considerable, but that they may probably enough be ascribed to some such want of exactness as in such nice Experiments is scarce avoidable. But for all that, till further tryal hath more clearly informed me, I shall not venture to determine whether or no the intimated Theory will hold universally and precisely, either in Condensation of Air, or Rarefaction".
+9. p.62: "four times as strong as that of the common Air"; "above an hundred Inches of Quicksilver" held "without the assistance of his *Funiculus*".
+
+### R2. Rarefaction trial (Defence pp.63-67)
+1. p.63: Towneley's "short Discourse" on how dilated air "loses of its Elastical force".
+2. p.64: unnamed assistant's observations "the year before"; Brouncker's trials.
+3. p.65: "a Glass-Tube of about six foot long ... Hermetically sealed at one end"; "a slender Glass-Pipe of about the bigness of a Swans Quill ... divided into Inches and half quarters". "Having thus included a just Inch of Air".
+4. p.66: "observed in Inches and Eighths". Barometer after: "29¾ Inches". Air gained "about half an eighth".
+5. p.64: table, 19 rows (see 5f).
+6. p.67: variation ascribed to "something of inequality in the Cavity of the Pipe, or even in the thickness of the Glass". "I dare determine nothing resolutely till I have further considered the matter".
+
+### R3. 1660 Experiment 17 (pp.106-117)
+1. p.106: "that Experiment, whereof the satisfactory tryal was the principal Fruit I promis'd my self from our Engine"; mercury "about 27 digits".
+2. pp.107-110 (OCR): tube "near three Foot in length"; bore "a quarter of an Inch, wanting a hairs breadth".
+3. pp.111-112: witnesses Wallis, Ward, Wren; mercury "brought within an Inch of the surface of that in the Vessel".
+4. p.113: "at the first suck it descended an Inch and ?/8 [3 or 5 not resolved], and at the second an Inch and 1/8; and when the Vessel was almost empty'd, it would scarce at one exsuction be drawn down above the breadth of a Barly-corn."
+5. p.114: "But though we could not hitherto make observations accurate enough concerning the measures of the Quick-silver's descent, to reduce them into any *Hypothesis*".
+6. p.115: small receiver: "18 Inches and a half", "19 Inches and a half". Aim: "a near guess at the proportion of force betwixt the pressure of the Air (according to its various states, as to Density and Rarefaction) and the gravity of Quick-silver".
+7. pp.116-117 (OCR): calculation left "to some of our Learned and Accurate Mathematicians".
+
+### R4. 1673 sealed-vessel gains
+1. FF Exper. I-II (OCR): tin in a vial with a paper cap, open; +18 gr; 3 gr lost in handling; +9 gr in two hours; total "eight Ounces twenty-four Grains". Not sealed.
+2. FF Exper. III (OCR): "to make the Experiment in Glasses Hermetically seal'd, to prevent all suspition of any accession of Weight accruing to the Metal from any Smoak or Saline Particles getting in at the mouth of the Vessel". 8 oz tin; the retort "suddenly broke in a great multitude of pieces, and with a noise like the Report of a Gun". No weight.
+3. FF Exper. IV (OCR): 8 oz tin, bolt-head with a neck of "about twenty Inches", "Hermetically seal'd", 1¼ h in fusion; "when 'twas grown cold, the seal'd end was broken off"; gain "twenty-three Grains and better"; calx "amounted not to four Scruples or eighty Grains".
+4. FF Exper. V (IMG p.46): "Two Ounces of filings of Tin were carefully weigh'd and put into a little Retort, whose neck was afterwards drawn slenderly out into a very small *Apex*; then the Glass was plac'd on kindled Coals, which drove out fumes at the small orifice of the neck for a pretty while. Afterwards the Glass, being seal'd up at the *Apex*, was kept in the fire above two hours; and then being taken off was broken at the same *Apex*, whereupon I heard the outward Fire rush in, because when the Retort was seal'd the Air within it was highly rarified. Then the body of the Glass being broken, the Tin was taken out ... The whole weigh'd two Ounces twelve Grains, the later part of which weight appear'd to have been gain'd by the Operation of the Fire on the Metal."
+5. FF Exper. VI (OCR): 1 oz zinc filings; neck drawn slender; four hours; smoke out at the "unstopt Apex"; gain "five Grains and somewhat better". Not sealed.
+6. FF Exper. VII (IMG pp.49-50): "having carefully weigh'd out four Ounces of good Lead ... put into a small Retort with a long neck, wherein was afterwards left but an orifice not much bigger than a pins head ... he had kept it over and upon the Coals two hours, or better, and then supposing the danger of breaking the Glass was over, he had sealed it up at the little Orifice newly mention'd, and kept it on the Coals two hours longer. Before the Glass (which I found to be well seal'd) was broken, I perceived the pieces of Lead to have been melted into a Lump ... All this being taken out of the Retort, was weigh'd in the same Ballance, whereon the Lead appear'd to have gain'd by the Operation somewhat above thirteen Grains."
+7. FF Exper. VIII (IMG p.50): coral "Hermetically seal'd up in a thin bubble of Glass, after two Drachms of them had been weigh'd out"; gain "three Grains and about a half".
+8. FF Exper. IX (OCR p.51): "excepting those made on Lead and Tin in seal'd Vessels, there may not be more of the Fire adherent".
+9. PG (OCR): Exper. I tin 2 oz in sulphur flame, sealed at the neck, +4½ gr ("the paper, which should inform us, is now missing"); repeat +"eleven Grains and a half (and somewhat better)"; Exper. II tin 1 oz in spirit flame +4½ gr plus about ½ gr dust: "enough to amount to five grains was arrested, and in good measure fixt"; Exper. III lead 1 oz: "very near, if not full, six grains"; on opening "the external Air rush'd in with a noise, (which shew'd the Vessel to have been very tight)".
+10. PG pp.61-62 (OCR): empty glasses weighed before and after heating; the retort once seemed to gain "above half a grain"; "no likelihood at all" that the gain came "from the Glass it self, and not from the Fire".
+
+Task-5 answers:
+- Metals: tin (FF I-V, PG I-II), zinc (FF VI), lead (FF VII, PG III). Also coral (FF VIII), quicklime (FF IX).
+- Sealed: FF III, IV, V, VII, VIII; PG I-III. Not sealed: FF I, II, VI.
+- When opened: FF IV after cooling; FF V and VII cooling not stated.
+- Weighed sealed before opening: not reported in any trial (FLAG 5).
+- Conclusion (IMG, FF V): gain "by the Operation of the Fire on the Metal"; (OCR, PG II): flame "arrested, and in good measure fixt".
+
+### 5d. 1673 gains (fire_gain.py; ASSUMPTION 1 oz = 480 gr, 1 drachm = 60 gr; Boyle states no system)
+
+| Trial | Start | Gain (printed) | Ratio | Sealed |
+|---|---|---|---|---|
+| FF I tin | 3840 gr (inferred) | 18 gr | 3/640 = 0.469 % | no |
+| FF II tin | 3855 gr | 9 gr | 3/1285 = 0.233 % | no |
+| FF IV tin | 3840 gr | 23 gr "and better" | 23/3840 = 0.599 % | yes |
+| FF V tin | 960 gr | 12 gr | 1/80 = 1.250 % | yes |
+| FF VI zinc | 480 gr | 5 gr "and somewhat better" | 1/96 = 1.042 % | no |
+| FF VII lead | 1920 gr | 13 gr "somewhat above" | 13/1920 = 0.677 % | yes |
+| FF VIII coral | 120 gr | 3½ gr | 7/240 = 2.917 % | yes |
+| PG I tin | 960 gr | 4½ gr | 3/640 = 0.469 % | yes |
+| PG I repeat | 960 gr | 11½ gr | 23/1920 = 1.198 % | yes |
+| PG II tin | 480 gr | 5 gr | 1/96 = 1.042 % | yes |
+| PG III lead | 480 gr | 6 gr | 1/80 = 1.250 % | yes |
+
+Check: 8 oz + 18 − 3 + 9 = 8 oz 24 gr matches the printed total (assert in script).
+
+### 5e. Condensation table (Defence p.60, IMG). C = 29 2/16.
+
+| AA | A | B | D printed | E printed | B+C | E computed | Note |
+|---|---|---|---|---|---|---|---|
+| 48 | 12 | 00 | 29 2/16 | 29 2/16 | ok | 29 1/8 | |
+| 46 | 11½ | 01 7/16 | 30 9/16 | 30 6/16 | ok | 30 9/23 | E rounded |
+| 44 | 11 | 02 13/16 | 31 15/16 | 31 12/16 | ok | 31 17/22 | E rounded |
+| 42 | 10½ | 04 6/16 | 33 8/16 | 33 1/7 | ok | 33 2/7 | E error |
+| 40 | 10 | 06 3/16 | 35 5/16 | 35 | ok | 34 19/20 | E rounded |
+| 38 | 9½ | 07 14/16 | 37 | 36 15/19 | ok | 36 15/19 | |
+| 36 | 9 | 10 2/16 | 39 4/16 | 38 7/8 | ok | 38 5/6 | E rounded |
+| 34 | 8½ | 12 8/16 | 41 10/16 | 41 2/17 | ok | 41 2/17 | |
+| 32 | 8 | 15 1/16 | 44 3/16 | 43 11/16 | ok | 43 11/16 | |
+| 30 | 7½ | 17 15/16 | 47 1/16 | 46 3/5 | ok | 46 3/5 | 3 by arithmetic |
+| 28 | 7 | 21 3/16 | 50 5/16 | 50 | ok | 49 13/14 | E rounded |
+| 26 | 6½ | 25 3/16 | 54 5/16 | 53 10/13 | ok | 53 10/13 | |
+| 24 | 6 | 29 11/16 | 58 13/16 | 58 2/8 | ok | 58 1/4 | |
+| 23 | 5¾ | 32 3/16 | 61 5/16 | 60 18/23 | ok | 60 18/23 | B denominator damaged |
+| 22 | 5½ | 34 15/16 | 64 1/16 | 63 6/11 | ok | 63 6/11 | |
+| 21 | 5¼ | 37 15/16 | 67 1/16 | 66 4/7 | ok | 66 4/7 | |
+| 20 | 5 | 41 9/16 | 70 11/16 | 70 | ok | 69 9/10 | E rounded |
+| 19 | 4¾ | 45 | 74 2/16 | 73 11/19 | ok | 73 11/19 | |
+| 18 | 4½ | 48 12/16 | 77 14/16 | 77 2/3 | ok | 77 2/3 | |
+| 17 | 4¼ | 53 11/16 | 82 12/16 | 82 4/17 | 82 13/16 | 82 4/17 | D off 1/16 |
+| 16 | 4 | 58 2/16 | 87 14/16 | 87 3/8 | 87 4/16 | 87 3/8 | B likely 58 12/16 |
+| 15 | 3¾ | 63 15/16 | 93 1/16 | 93 1/5 | ok | 93 1/5 | |
+| 14 | 3½ | 71 5/16 | 100 7/16 | 99 6/7 | ok | 99 6/7 | B numerator by D − C |
+| 13 | 3¼ | 78 11/16 | 107 13/16 | 107 7/13 | ok | 107 7/13 | |
+| 12 | 3 | 88 7/16 | 117 9/16 | 116 4/8 | ok | 116 1/2 | |
+
+Residual D − E (computed E), inches / %:
+48: 0 / 0 · 46: +0.1712 / +0.563 · 44: +0.1648 / +0.519 · 42: +0.2143 / +0.644 · 40: +0.3625 / +1.037 · 38: +0.2105 / +0.572 · 36: +0.4167 / +1.073 · 34: +0.5074 / +1.234 · 32: +0.5 / +1.144 · 30: +0.4625 / +0.992 · 28: +0.3839 / +0.769 · 26: +0.5433 / +1.010 · 24: +0.5625 / +0.966 · 23: +0.5299 / +0.872 · 22: +0.5170 / +0.814 · 21: +0.4911 / +0.738 · 20: +0.7875 / +1.127 · 19: +0.5461 / +0.742 · 18: +0.2083 / +0.268 · 17: +0.5147 / +0.626 · 16: +0.5000 / +0.572 · 15: −0.1375 / −0.148 · 14: +0.5804 / +0.581 · 13: +0.2740 / +0.255 · 12: +1.0625 / +0.912.
+
+### 5f. Rarefaction table (Defence p.64, IMG). C = 29 3/4. ? = not resolved.
+
+| A | B | D | E printed | E computed |
+|---|---|---|---|---|
+| 1 | 00 0/0 | 29 ¾ | 29 ¾ | 29 3/4 |
+| 1½ | 10 ?/8 | 19 ?/8 | 19 ?/6 | 19 5/6 |
+| 2 | 15 3/8 (by arithmetic) | 14 3/8 | 14 7/8 | 14 7/8 |
+| 3 | 20 2/8 (by arithmetic) | 9 4/8 | 9 11/12 | 9 11/12 |
+| 4 | 22 5/8 | 7 1/8 | 7 7/16 | 7 7/16 |
+| 5 | 24 1/8 | 5 5/8 | 5 19/20 | 5 19/20 |
+| 6 | 24 7/8 | 4 7/8 | 4 23/24 | 4 23/24 |
+| 7 | 25 4/8 | 4 2/8 | 4 1/4 | 4 1/4 |
+| 8 | 26 0/0 | 3 6/8 | 3 23/32 | 3 23/32 |
+| 9 | 26 3/8 | 3 3/8 | 3 11/36 | 3 11/36 |
+| 10 | 26 6/8 | 3 0/0 | 2 ??/40 | 2 39/40 |
+| 12 | 27 1/8 | 2 5/8 | 2 ?1/48 | 2 23/48 |
+| 14 | 27 ?/8 | 2 ?/8 | 2 1/8 | 2 1/8 |
+| 16 | 27 ?/8 | 2 0/0 | 1 ??/64 | 1 55/64 |
+| 18 | 27 7/8 | 1 7/8 | 1 4?/72 | 1 47/72 |
+| 20 | 28 | 1 6/8 | 1 ?9/80 | 1 39/80 |
+| 24 | 28 2/8 | 1 4/8 | 1 2?/96 | 1 23/96 |
+| 28 | 28 3/8 | 1 3/8 | 1 1/16 | 1 1/16 |
+| 32 | 28 4/8 | 1 2/8 | 0 119/128 | 119/128 |
+
+Residual D − E, inches / %:
+2: −0.5 / −3.36 · 3: −0.4167 / −4.20 · 4: −0.3125 / −4.20 · 5: −0.325 / −5.46 · 6: −0.0833 / −1.68 · 7: 0 / 0 · 8: +0.0312 / +0.84 · 9: +0.0694 / +2.10 · 10: +0.025 / +0.84 · 12: +0.1458 / +5.88 · 16: +0.1406 / +7.56 · 18: +0.2222 / +13.45 · 20: +0.2625 / +17.65 · 24: +0.2604 / +21.01 · 28: +0.3125 / +29.41 · 32: +0.3203 / +34.45.
+Rows 1½ and 14: D not resolved, not computed.
+
+### 5g. Uncertainty inputs (from the text)
+- Scale, condensation: "12. Inches and their quarters"; table B in 1/16 in. First tube: inches "subdivided into eight parts".
+- Scale, rarefaction: "Inches and half quarters"; "observed in Inches and Eighths".
+- Tube length: condensation long leg "divers foot"; rarefaction tube "about six foot long", depth "seventy Inches".
+- Reading method: two observers; looking-glass; meniscus: "the true place of the Protuberant *Mercury*'s surface" (p.59).
+- Barometer: 29 1/8 (condensation; day not given); 29 3/4 (rarefaction, "for that particular day and hour").
+- Leak: air gained "about half an eighth" (p.66).
+- Temperature: no thermometer reading. Cold cloth and candle (p.61). Wax-heated air left to cool "to its wonted density" (p.65).
+
+## 6. Inputs from other persons
+
+| Person | Where | Quote | Class |
+|---|---|---|---|
+| Richard Towneley | Defence p.63 | "that ingenious Gentleman Mr. *Richard Townely* was pleased to inform me" | tie |
+| Unnamed assistant (Hooke [R]) | Defence p.64, p.40 | "the same person that I took notice of in the former Chapter" | tie |
+| Lord Brouncker | Defence p.64 | "that Noble *Virtuoso* and eminent Mathematician the Lord *Brouncker*" | judgement in print (report second-hand) |
+| Pascal | Defence p.58 | "Monsieur *Paschall* and our *English* friends Experiments" | use of work |
+| Linus | Defence title, p.62 | "his *Funiculus*" | judgement in print |
+| William Croone | Defence p.55 margin | "Mr. *Croon* one of the learned Professors of *Gresham* Colledge" | tie (letter recipient) |
+| Henry Power | Defence p.55 margin | "Dr. *Hen. Power*" | use of work |
+| Ric. Towneley, F. Ball | Defence chap. IV (OCR) | "Mr. Ric. Townley"; "Mr. F. Ball" | use of work |
+| Gassendi | Defence chap. IV (OCR) | Pascal's Auvergne trial via "Gassendus" | use of work |
+| Schott, Guericke | 1660 p.5 | "the industrious Jesuit *Schottus*"; "*Otto Gericke*, Consul of *Magdeburg*" | use of work |
+| "Mr. G." | 1660 p.6 | "I put both Mr. *G.*" | tie |
+| Robert Hooke | 1660 p.7 | "the last nam'd Person fitted me with a Pump" | tie |
+| Wallis, Ward, Wren | 1660 p.111 | "Dr. *Wallis*, Dr. *Ward*, and Mr. *Wren*" | tie (witnesses) |
+| Wren | 1660 p.132 (OCR) | "that excellent Mathematician Mr. Wren" | tie |
+| Boyle by Linus | Linus p.96 | "*Robertus Boylus*" | judgement in print |
+| Hobbes | Examen 1662 (OCR) | "EXAMEN Of Mr. T. Hobbes his Dialogus Physicus" | judgement in print (Boyle on Hobbes, by name) |
+| Laborant (unnamed) | FF IV, VII | "the Laborant affirm'd" | tie (assistant) |
+
+## 7. Ledger rows
+
+### L-B1
+- claim: Chap. V of the Defence gives two tables, condensation and rarefaction.
+- class: —
+- source: Defence 1662 pp.60, 64
+- type: D
+- quote: "A Table of the Condensation of the Air." / "A Table of the Rarefaction of the Air."
+- translation: —
+- edition opened: 1662 first printing, IMG
+- note: 25 rows and 19 rows.
+
+### L-B2
+- claim: Boyle names the rule as a hypothesis of reciprocal proportion.
+- class: —
+- source: Defence p.60, column E head
+- type: D
+- quote: "What that pressure should be according to the *Hypothesis*, that supposes the pressures and expansions to be in reciprocal proportion."
+- translation: —
+- edition opened: 1662, IMG
+- note: no "law" wording in chap. V.
+
+### L-B3
+- claim: Boyle declines to say the rule holds exactly.
+- class: —
+- source: Defence p.62 (leaf 75)
+- type: D
+- quote: "I shall not venture to determine whether or no the intimated Theory will hold universally and precisely, either in Condensation of Air, or Rarefaction"
+- translation: —
+- edition opened: 1662, IMG
+- note: step 5 put this on p.63; correct page is p.62.
+
+### L-B4
+- claim: Towneley proposed the rule for dilated air after reading the 1660 book.
+- class: tie
+- source: Defence p.63
+- type: D
+- quote: "I had not reduc'd the tryals I had made about measuring the Expansion of the Air to any certain *Hypothesis*, when that ingenious Gentleman Mr. *Richard Townely* was pleased to inform me, that having by the perusal of my *Physico-Mechanical* Experiments been satisfied that the Spring of the Air was the cause of it, he had endeavoured ... to supply what I had omitted"
+- translation: —
+- edition opened: 1662, IMG
+- note: Towneley's discourse not found.
+
+### L-B5
+- claim: An unnamed assistant and Brouncker made agreeing trials.
+- class: tie (assistant); judgement in print (Brouncker)
+- source: Defence p.64
+- type: D
+- quote: "he told me he had the year before (and not long after the publication of my *Pneumatical* Treatise) made Observations to the same purpose, which he acknowledged to agree well enough with Mr. *Townley*'s Theory: And so did (as their Author was pleased to tell me) some Tryals made about the same time by that Noble *Virtuoso* and eminent Mathematician the Lord *Brouncker*"
+- translation: —
+- edition opened: 1662, IMG
+- note: Hooke identification is R.
+
+### L-B6
+- claim: The condensation trial used two observers on a stair and a mirror.
+- class: —
+- source: Defence pp.60-61
+- type: D
+- quote: "we were two to make the observation together" ... "we made use of a small Looking-glass"
+- translation: —
+- edition opened: 1662, IMG
+- note: —
+
+### L-B7
+- claim: Temperature was tested by touch only; no thermometer reading.
+- class: —
+- source: Defence p.61
+- type: D
+- quote: "we tryed whether the cold of a Linen Cloth dipp'd in water would then condense it. And it sometimes seemed a little to shrink, but not so manifestly as that we dare build any thing upon it."
+- translation: —
+- edition opened: 1662, IMG
+- note: —
+
+### L-B8
+- claim: The condensation table has arithmetic faults in three rows.
+- class: —
+- source: Defence p.60; cond_check.py
+- type: H
+- quote: row 42 E "33 1/7"; row 17 D "82 12/16"; row 16 B "58 2/16"
+- translation: —
+- edition opened: 1662, IMG
+- note: computed 33 2/7; B+C 82 13/16; B+C 87 4/16 against D 87 14/16.
+
+### L-B9
+- claim: Boyle's "not a quarter of an Inch" claim does not match his table at A = 4.
+- class: —
+- source: Defence pp.64, 67; rar_check.py
+- type: H
+- quote: "for when the Air swell'd but to four times its first extent, the Mercurial Cylinder, though of near 23. Inches, differ'd not a quarter of an Inch from what it should have been according to Mathematical exactness"
+- translation: —
+- edition opened: 1662, IMG
+- note: B 22 5/8 against C − E = 22 5/16; difference 5/16 in.
+
+### L-B10
+- claim: The 1660 letter is dated 20 December 1659 at Beaconsfield.
+- class: —
+- source: 1660 p.399
+- type: D
+- quote: "*Becon's-fi ld* this 20th. of December, 1659."
+- translation: —
+- edition opened: 1660 first edition, IMG
+- note: style not known (probably OS); imprint 1660.
+
+### L-B11
+- claim: Hooke built the pump; "Mr. G." was also asked.
+- class: tie
+- source: 1660 pp.6-7
+- type: D
+- quote: "I put both Mr. *G.* and *R. Hook* (who hath also the Honor to be known to your Lordship, and was with me when I had these things under consideration) to contrive some Air Pump ... the last nam'd Person fitted me with a Pump, anon to be describ'd."
+- translation: —
+- edition opened: 1660, IMG
+- note: "Greatorex" not printed; identification is R.
+
+### L-B12
+- claim: In 1660 Boyle did not reduce Experiment 17 to a rule.
+- class: —
+- source: 1660 p.114
+- type: D
+- quote: "But though we could not hitherto make observations accurate enough concerning the measures of the Quick-silver's descent, to reduce them into any *Hypothesis*"
+- translation: —
+- edition opened: 1660, IMG
+- note: —
+
+### L-B13
+- claim: Wallis, Ward and Wren saw Experiment 17 repeated.
+- class: tie
+- source: 1660 p.111
+- type: D
+- quote: "This Experiment was a few days after repeated in the presence of those excellent and deservedly Famous Mathematick Professors, Dr. *Wallis*, Dr. *Ward*, and Mr. *Wren*"
+- translation: —
+- edition opened: 1660, IMG
+- note: —
+
+### L-B14
+- claim: Linus's 1661 book examines Boyle's experiments by name.
+- class: judgement in print
+- source: Linus 1661 title page
+- type: D
+- quote: "Experimenta de Vacuo, tam *Torricelliana*, quàm *Magdeburgica*, & *Boyliana*, examinantur"
+- translation: "the experiments on the vacuum, the Torricellian as well as the Magdeburg and the Boylean, are examined" (translation by the agent)
+- edition opened: 1661 first printing, IMG
+- note: —
+
+### L-B15
+- claim: Linus names Boyle and his book and praises the experiments.
+- class: judgement in print
+- source: Linus pp.95-96, Cap. XVI
+- type: D
+- quote: "Machinam illam *Magdeburgicam*, de qua jam egimus Capite præcedente, in meliorem formam reduxit Vir Nobilissimus, deque *Philosophia* hac Experimentali optimè meritus, *Robertus Boylus*; uti in Libro quodam *De Novis Experimentis*, nuper ab eodem divulgato, videre est: ubi plurima sanè, pulcherrimáque Experimenta proponit, eáque coram doctissimis Viris exhibita, & examinata."
+- translation: "That Magdeburg machine, which we treated in the preceding chapter, was brought into a better form by a most noble man, very deserving of this experimental philosophy, Robert Boyle; as can be seen in a certain book *On New Experiments*, lately published by him: where he sets out very many and most beautiful experiments, shown and examined before most learned men." (translation by the agent)
+- edition opened: 1661, IMG
+- note: —
+
+### L-B16
+- claim: Linus's funiculus: a fine substance acts as a cord that holds the mercury.
+- class: —
+- source: Linus p.24, Cap. VI
+- type: D
+- quote: "Subtilis hæc substantia se habet per modum Funiculi, quo Argentum in Tubo suspenditur." ... "nequit enim Argentum descendens sic digitũ deorsum trahere, Tubóque affigere, nisi à tali Funiculo suspendatur"
+- translation: "This subtle substance behaves in the manner of a little cord, by which the mercury is hung in the tube." ... "for the descending mercury cannot so draw the finger down and fix it to the tube unless it is hung from such a cord" (translation by the agent)
+- edition opened: 1661, IMG
+- note: —
+
+### L-B17
+- claim: Linus did not answer Boyle in print after 1662.
+- class: —
+- source: archive.org search; later Linus items jstor-101177, jstor-101688, jstor-101665 (1674-75)
+- type: R
+- quote: not found
+- translation: —
+- edition opened: REC
+- note: later items are letters on Newton's optics. A negative search, not proof.
+
+### L-B18
+- claim: Boyle answered Hobbes by name in a separate Examen, 1662.
+- class: judgement in print
+- source: 1662 second-edition volume
+- type: D
+- quote: "EXAMEN Of Mr. T. Hobbes his Dialogus Physicus De Natura Aeris, As far as it concerns Mr. R. BOYLE's Book of New Experiments"
+- translation: —
+- edition opened: 1662, OCR
+- note: leaf not found; Hobbes *Dialogus* NO.
+
+### L-B19
+- claim: Tin sealed in a retort gained 12 grains in 2 ounces.
+- class: —
+- source: FF 1673 p.46, Exper. V
+- type: D
+- quote: "The whole weigh'd two Ounces twelve Grains, the later part of which weight appear'd to have been gain'd by the Operation of the Fire on the Metal."
+- translation: —
+- edition opened: 1673 first printing, IMG
+- note: ratio 1/80 = 1.25 % (480 gr/oz assumed).
+
+### L-B20
+- claim: On opening, outside matter rushed in; no trial reports weighing the sealed vessel before opening.
+- class: —
+- source: FF 1673 p.46; FF III-VIII; PG I-III
+- type: D (quote); H (the absence)
+- quote: "whereupon I heard the outward Fire rush in, because when the Retort was seal'd the Air within it was highly rarified."
+- translation: —
+- edition opened: 1673, IMG (p.46); OCR (other trials)
+- note: "Fire" as printed.
+
+### L-B21
+- claim: Lead sealed in a retort gained somewhat above 13 grains in 4 ounces.
+- class: tie (laborant ran it)
+- source: FF 1673 pp.49-50, Exper. VII
+- type: D
+- quote: "he had sealed it up at the little Orifice newly mention'd, and kept it on the Coals two hours longer. Before the Glass (which I found to be well seal'd) was broken" ... "the Lead appear'd to have gain'd by the Operation somewhat above thirteen Grains."
+- translation: —
+- edition opened: 1673, IMG
+- note: Boyle was "call'd abroad"; ratio 13/1920 = 0.677 %.
+
+### L-B22
+- claim: Boyle tested and rejected the glass itself as the source of the gain.
+- class: —
+- source: PG 1673 pp.61-62
+- type: D
+- quote: "there was no likelihood at all, that so considerable an increase of weight, as we divers times obtain'd in close vessels, should proceed from the Glass it self, and not from the Fire."
+- translation: —
+- edition opened: 1673, OCR
+- note: —
+
+### L-B23
+- claim: Power's letter reports a trial on 15 October 1661 at Halifax.
+- class: use of work
+- source: Defence p.55
+- type: D
+- quote: "The fifteenth of October 1661. we took a Weather-glass AB, of about two foot in length, and carrying it to the bottom of Hallifax Hill"
+- translation: —
+- edition opened: 1662, OCR (margin notes IMG)
+- note: style not known (probably OS).
+
+## 8. Proposals for episodes
+
+1. The stair and the mirror (Defence pp.58-62). Two observers, a tube on a stair, mercury poured "by little and little", a looking-glass. The first tube breaks. Largest residual 1.0625 in at 117 9/16 in. Boyle still "shall not venture to determine". Use the three table faults (L-B8).
+2. Whose rule (Defence pp.63-64). Boyle had "not reduc'd" his trials to "any certain *Hypothesis*" before Towneley wrote. An unnamed assistant and Brouncker had agreeing trials. Boyle prints "Mr. *Townley*'s Theory".
+3. The cord in the tube (Linus 1661; Defence title). Linus praises Boyle ("optimè meritus") and proposes the funiculus; chap. V shows it "*needless*". No Linus reply found.
+4. The pump and its maker (1660 pp.5-7). Gericke's pump needed "two strong men for divers hours"; "Mr. *G.*" and Hooke set to design a better one; Hooke "fitted me with a Pump".
+5. The sealed retort (FF 1673 Exper. V and VII). Metals gain 0.6 % to 1.25 % in sealed glass. Boyle hears the outside rush in on opening and weighs the contents only after opening.
+
+## 9. Not found / not legible
+
+- Date of the chap. V trials: not printed.
+- Rarefaction rows A = 1½ and 14: B and D fractions not resolved; E numerators not resolved at A = 1½, 10, 12, 16, 18, 20, 24.
+- Chapter number of Defence p.40 (the "former Chapter" referent): not checked.
+- Towneley's "short Discourse": not found.
+- Name behind "Mr. *G.*": not printed.
+- 1660 p.113 first-suck fraction (3/8 or 5/8): not resolved.
+- Hobbes Examen page image and leaf: not found. Hobbes *Dialogus physicus*: NO.
+- Linus Cap. XVIII ("De Experimentis Boylianis", index 119): image downloaded, not read.
+- Linus reply to Boyle after 1662: not found.
+- FF Exper. I start weight: OCR garbled; 8 oz inferred.
+- FF III, IV, VI and PG I-III: OCR only (images n257, n259, n260 downloaded, not compared).
+- 1673 weight system: not stated; 480 gr/oz assumed.
+- A pre-opening weighing of any sealed vessel: not found.
+- Thermometer readings in chap. V: none printed.
+
+## 10. Sites and tools
+
+- archive.org: `ID_djvu.txt`, `ID_hocr_pageindex.json.gz`, `ID_hocr_searchtext.txt.gz`, `page/nN_w1000.jpg`, `page/leafN_w1000.jpg`, full-size `page/nN.jpg`. All worked.
+- archive.org advancedsearch with `creator:(Hall, Francis)`: returned non-JSON (failed). A URL-encoded title search worked.
+- w1000 images (about 1536 px wide) were too small for 1/16 fractions; full-size images with 1.7× to 2.5× crops were used.
+- Defence scan: the small numerals 2, 3 and 5 are not distinguishable; arithmetic decided the digit where marked.
+- Tools: curl, Python 3 (`python -X utf8 -I`), PIL.
+- Scripts in the scratch folder:
+  - dl1.sh, hocr.sh: downloads.
+  - leafof.py: hOCR page index for a pattern.
+  - pagetext.py: OCR text of page indexes.
+  - crop.py: crop and zoom.
+  - cond_check.py: condensation check (Fraction).
+  - rar_check.py: rarefaction check (Fraction).
+  - fire_gain.py: 1673 gains and ratios (Fraction).
+
+## REPORT 6.2 Step 6, chapter 1: Power 1664, Hooke 1665, Mariotte 1679 (agent s6-others (opus); file `ch01-others.md`, 74799 bytes)
+
+STATUS: COMPLETE
+
+# ch01-others: Power 1664, Hooke 1665, Mariotte 1679 (agent s6-others, 2026-12-10)
+
+Scratch folder: `~/AppData/Local/Temp/claude/s/627376477495/scratchpad/s6/others/`
+Scripts: `check_power_hooke.py` (Power and Hooke arithmetic), `check_mariotte.py` (Mariotte arithmetic), `findleaf.py` (OCR offset to leaf), `montage.py` (thumbnails).
+
+Notation in this report: fractions as printed, e.g. `1 1/16` = one and one sixteenth. Power prints decimals with a vertical bar: `28|4` = 28.4 (see Power, flag P-F1).
+
+---
+
+## 1. Summary for the main agent
+
+Power 1664 (first printing, IMG). Licence 5 Aug 1663 ("Ex Æd Sab. Aug. 5. 1663", leaf 10); title 1664; preface "1. Aug. 1661" from New-Hall near Halifax. Chap. VIII (p. 121): experiments "at Townley-Hall, in the years 1660. and 1661." with Richard, John and Charles Townley and George Kemp; Power says Boyle's 1660 book stirred him and "Mr. Townley" to the trials (p. 122). Exp. 9 (p. 126 to 127): 27 April 1661; tube "about 42. inches"; standard 28.4 at New Church in Pendle, 27.4 on the Beacon of Pendle Hill, 28.4 at Barlow. Exp. 10 to 11 (p. 127 to 128): air above mercury dilated at top and bottom of the hill; table p. 129 (6 columns, transcribed). Definitions and "four Proportionals" p. 130. Power never writes which proportion he means and gives no computed check. Linus "confess'd to me himself" (p. 140): a meeting.
+
+Hooke 1665 (first printing, EEBO microfilm, IMG). Obs. LVIII pp. 222 to 228. Rarefaction table p. 224 (19 rows, B = 30, no hypothesis column); second trials "August the second 1661" with the tube used "the year before"; "having lately heard of Mr. Townly's Hypothesis" (p. 225); compression in a siphon (short leg 6 7/8, half volume at 29 in exactly); combined table p. 226 (15 rows, with "What they ought to be according to the Hypothesis" = 29·24/V). "Elater ... reciprocal to its extension, or at least very neer" (p. 227). Atmosphere: 1000 slices of 35 ft; heights 35·1000/(1000 − n); air "indefinitely extended" (p. 227 to 228). Boyle "my particular Patron" (preface).
+
+Mariotte 1679 (first printing, e-rara, IMG). Rule p. 27; two barometer-tube tests with "le Sieur Hubin" (p. 22 to 25): 12 1/2 → 25 at h = 14; 24 → 32 at h = 7; bent tube cases 12 → 8, 6, 4, 3 with loads 42, 56, 84, 112 (pp. 27 to 33); Problems I to III, diving bell, bottle case (pp. 34 to 52): exact law values.
+
+Flags
+- P-F1: Power's numbers are decimals with a bar (28|4 = 28.4).
+- P-F2: Exp. 11 valley run: text 14|2, table 14|02.
+- P-F3: "four Proportionals" stated, terms not stated.
+- P-F4: cross-references "pag. 19", "pag. 45" do not fit this book.
+- P-F5: "end of January, 1661" after "15. Octob. 1661": likely OS = Jan 1662 NS; text later than the preface date.
+- P-F6: data versus reciprocal law: deviations −0.45% to −2.3% in AD (all six runs below prediction); tube-length check inconclusive: if the divisions are of equal length ("equal divisions"), Exp. 10 needs 46.2 in against "about 42" and Exp. 11 ~31.9 in against "about 26"; Power measures air "by the Spaces they fill" (p. 130), so the scale may not map to the stated lengths.
+- P-F7: T2-P3 R1 says "Experiments 9 to 11 ... 3 tubes". Documents: Exp. 9 one tube (barometer), Exp. 10 the same tube, Exp. 11 "another Tube" plus a wooden tube holder: 2 glass tubes. Exp. 10 bottom "the Tubes being fill'd, as above" (plural).
+- H-F1 to H-F4: see p. 225 and 226 (5 2/16 vs 5 3/16; four printing or computing errors in the p. 226 table; discretisation choice).
+- H-F5: the p. 224 table has no "ought to be ... according to the hypothesis" column; that column is in the p. 226 table.
+- M-F1 Hubin/Aubin; M-F2 1717 errors "16", "172"; M-F3 the Mariotte cases are exact law values, not readings; M-F4 no Boyle name found (search limits stated).
+- Privilege of Mariotte 1679 not found; 1676 not found.
+
+---
+
+## 2. Heads of the papers
+
+### Power 1664
+- Title (leaf 11, IMG, first printing): "EXPERIMENTAL PHILOSOPHY, In Three Books: Containing New Experiments Microscopical, Mercurial, Magnetical. With some Deductions, and Probable Hypotheses, raised from them, in Avouchment and Illustration of the now famous Atomical Hypothesis. By HENRY POWER, Dr. of Physick."
+- Imprint (leaf 11, IMG): "LONDON, Printed by T. Roycroft, for John Martin, and James Allestry, at the Bell in S. Pauls Church-yard. 1664."
+- Licence (leaf 10, IMG): "Imprimatur, Geo. Stradling, S. T. P. Rev. in Christo Patr. D. Gilb. Episc. Lond. à Sac. Domestic." Left margin: "Ex Æd Sab. Aug. 5. 1663." (style not printed; England = OS).
+- Preface signed (leaf 32, IMG): "HENRY POWER. From New-Hall, near Hallifax, 1. Aug. 1661." (OS).
+- Part used: Book II "Mercurial Experiments", Chap. VIII (p. 121) to Chap. XI end (p. 142); Chap. IX Exp. 9 to 11 = pp. 126 to 130.
+- Scan: https://archive.org/details/b30331171_0002 (Wellcome copy; bookplate "Sr John Leveson Gower of Trentham", leaf 12).
+- Leaf rule: `leafN` = page_numbers.json value. Tested: p. 125 = leaf 157 (IMG), p. 121 = leaf 153, p. 129 = leaf 161, p. 140 = leaf 172. Note: `nN` = `leaf(N+1)` for this item (n157 is byte-identical to leaf158).
+- Usual statement "printed 1663, dated 1664": the documents show the licence date 5 Aug 1663 and the title-page date 1664. No printing date other than the title page found.
+
+### Hooke 1665
+- Title (leaf 0, IMG): "MICROGRAPHIA: OR SOME Physiological Descriptions OF MINUTE BODIES MADE BY MAGNIFYING GLASSES. WITH OBSERVATIONS and INQUIRIES thereupon. By R. HOOKE, Fellow of the ROYAL SOCIETY." Imprint: "LONDON, Printed for John Martyn, Printer to the ROYAL SOCIETY, and are to be sold at his Shop at the Bell a little without Temple Barr. MDCLXV."
+- Imprimatur leaf: not in this scan (leaf 1 = verso of title; leaf 2 = dedication "TO THE KING"). Not found.
+- Part used: Observ. LVIII ("Of a new Property in the Air, and several other transparent Mediums nam'd Inflection ...", OCR title line), begins p. 217 (leaf 345, IMG of p. 217 head); the pressure-volume trials pp. 222 to 228 (leaves 352 to 358, IMG).
+- Scan: https://archive.org/details/bim_early-english-books-1641-1700_micrographia-or-some-_hooke-robert_1665 (EEBO microfilm, National Library of Ireland copy).
+- Leaf rule: page_numbers.json is empty for this range. `leafN` = hOCR page index N. Tested: p. 222 = leaf 352 (IMG), p. 223 = leaf 353, ..., p. 228 = leaf 358. `n352` is byte-identical to `leaf352`.
+- Usual citation "Observ. LVIII, pp. 222 to 227": confirmed for the trials and the "Elater" sentence (p. 227); the atmosphere argument continues to p. 228.
+
+---
+
+## 3. Symbol tables
+
+### Power (p. 129 to 130)
+| Symbol | Meaning, words of the paper | Unit | Page |
+|---|---|---|---|
+| AB | "the line A B to represent all the Tubes"; "the Tube in which Quicksilver (in case it were totally void of Ayr) would stand" | - | 129 |
+| BC | "The *Mercurial* Standard" (height of a full Torricelli column) | inches, perpendicular height | 130 |
+| BD | "The *Mercury*"; in the table "the Quicksilver" | inches | 129, 130 |
+| CD | "The *Mercurial Complement*" | inches | 130 |
+| AE | "The *Ayr*" ("the Ayr left in them") | "Equal parts of Spaces" (tube divisions) | 129, 130 |
+| ED | "The *Ayr's Dilatation*" | divisions | 130 |
+| AD | "The *Ayr Dilated*" | divisions | 129, 130 |
+- Rule of measure (p. 130, IMG): "the measure of the *Mercurial* Standard, and *Mercurial* Complement, are measured onely by their perpendicular heights, over the Surface of the restagnant Quicksilver in the Vessel: But Ayr, the Ayr's Dilatation, and Ayr Dilated, by the Spaces they fill."
+- Implied identities (my check, not printed): BC = BD + CD; AD = AE + ED.
+
+### Hooke (pp. 223 to 226)
+| Quantity, words of the paper | Unit | Page |
+|---|---|---|
+| "The height of the Cylinder of *Mercury*, that, together with the Elater of the included Air, ballanced the pressure of the Atmosphere" (h) | inches | 224 |
+| "The Expansion of the Air" (V, initial 1) | inches of tube ("the included Air to be exactly an Inch", p. 222) | 224 |
+| "The height of the *Mercury* that counter-ballanc'd the Atmosphere" (B = 30) | inches | 224 |
+| "The strength of the Elater of the expanded Air" (= B − h) | inches of mercury | 224 |
+| "The dimensions of the included Air" (V, 24 at atmospheric pressure) | unit not stated | 226 |
+| "The height of the *Mercurial Cylinder* counterpois'd by the *Atmosphere*" (29) | inches | 226 |
+| "The *Mercurial Cylinder* added, or taken from the former" (m) | inches | 226 |
+| "The sum or difference of these two *Cylinders*" (29 ± m) | inches | 226 |
+| "What they ought to be according to the *Hypothesis*" | inches | 226 |
+| "Elater" = spring of the air; "Extension"/"Expansion" = volume | - | 223, 227 |
+
+---
+
+## 4. Page maps
+
+### Power, Experimental Philosophy, Book II
+
+p. 121 (leaf 153) IMG
+- does: opens Chap. VIII. Heading: "Additional Experiments made at Townley-Hall, in the years 1660. and 1661. by the advice and assistance of that Heroick and Worthy Gentleman, RICHARD TOWNLEY, Esqr. and those Ingenious Gentlemen Mr. JOHN, and Mr. CHARLES TOWNLEY, and Mr. GEORGE KEMP."
+- names: Boyle: "The last year, 1660. came out that excellent Tractate of *Experiments* of Esqr. *Boyle's*, with his Pneumatical Engin, or Ayr-pump, invented, and published by him" (judgement in print). Richard, John, Charles Townley, George Kemp: advice and assistance (tie, joint work).
+- note: "The last year, 1660" places the writing of this chapter in 1661 (inference).
+
+p. 122 (leaf 154) IMG
+- does: praises Boyle's book; Exp. 1 (water on mercury, 14 inches water per inch mercury).
+- quote: "I no sooner read it, but it rubbed up all my old dormant Notions, and gave me a fresh view of all my former, and almost-forgotten, *Mercurial* Experiments. Nay, it had not that effect onely on me, but likewise it excited and stirr'd up the noble Soul of my ever honoured Friend, Mr. *Townley*, together with me, to attempt these following Experiments."
+- names: Boyle (use of work: the book prompted the trials); Townley (tie); "Maximius Gletaldi" (Ghetaldi; use of work: the mercury-water ratio). A manuscript margin note in this copy reads "Marinus" (hand, not print).
+
+pp. 123 to 125 (leaves 155 to 157) OCR, p. 125 IMG
+- does: Exp. 2 (vial: "near 14. times as much Water" as mercury by weight-volume); Exp. 3 (tube left standing "from the 15. March, to the 20. April after"; standard varied "half an inch higher or lower"); Exp. 4 to 8 (siphons, cruets).
+- number (uncertainty input): Exp. 3 day-to-day variation of the standard: up to "half an inch"; "the Quicksilver in the Tube does never precisely observe the same Standard not a day together, nay sometimes not an hour" (p. 123, OCR).
+
+p. 126 (leaf 158) IMG
+- does: Chap. IX, Exp. 9. "APril 27. (1661.) we tryed the *Torricellian*-Experiment in the Porch at the new Church in *Pendle*, (which standeth upon a considerable height) the weather being clear, fair, and moderate, about ten of the clock in the morning, the Tube about 42. inches in length, which we fill'd with very much care and diligence, to make a polite *Mercurial* Cylinder, and there we then found the *Mercurial* Standard to be 28|4 inches."
+- continues: "We tried the same Experiment with the like accurateness, and in the same Tube, at the Beakon upon the very top of *Pendle*-Hill, on the same day betwixt twelve and one a clock, (the Ayr being there much colder then at bottom, or at new Church aforesaid) though the Sky was"
+
+p. 127 (leaf 159) IMG
+- does: Exp. 9 ends; Exp. 10.
+- quote: "was as clear; and there the *Mercurial* Cylinder was lower then before at New-Church, by a just inch, being fallen precisely to 27|4 inches."
+- quote: "About three a clock of the same day, the said trial was made (with all the former circumstances) at *Barlow*, the lowest place (for conveniency) near the said Hill, much lower then the place of the first trial, the Ayr being very much hotter then at the time of the first trial; and there the Cylinder of Quicksilver was equal to that in the first trial (*viz*) 28|4 inches. By which it appears, That (if the Ayr at *Barlow* had remain'd of an equal temperature with that of New-Church) the Quicksilver, in all probability, would have fallen lower then the inch we observed."
+- Exp. 10 quote: "AT the top of the said Hill, we put into the same Tube (which was divided into 102. equal divisions of spaces) as much Quicksilver, as being stop'd and inversed, the Ayr remaining in the top of the Tube, fill'd 50|15, or thereabout, of the forementioned divisions, and the Quicksilver, the remaining part of the Tube. The Tube being thus immers'd, and the finger withdrawn, the internal Ayr dilated so as to fill of the abovementioned parts 84|75. and there remain'd in the Tube a Cylinder of Quicksilver containing in length 11|26 inches. We tried the same Experiment at the bottom of the said Hill, the Tubes being fill'd, as above, and the Ayr 50|15. dilated to 83|8. and the Cylinder was in height 11|78. inches."
+- assumption: barometer values for Exp. 10 not stated in Exp. 10; Exp. 9 gives 27.4 (top) and 28.4 (Barlow) on the same day (inference that they apply).
+- gap: "the Tubes being fill'd, as above" at the bottom: Power does not say whether the bottom run used the same air or new air.
+
+p. 128 (leaf 160) IMG
+- Exp. 11 quote: "VVE took another Tube, containing in length from the Superficies of the external Quicksilver into which we immers'd it (for so we measure all our Lengths) about 26. inches, containing equal divisions of space, 31. and about an half, represented here by A B, which we fill'd so with Quicksilver, that being revers'd and stop'd at B, there remain'd 9. divisions fill'd with Ayr from A to E: then the Quicksilver being left at liberty to fall down into a dish underneath, it fell near to the mark 18 to l. So that the Ayr dilated, fill'd the Space A l, containing of these divisions 17|8, and then the Cylinder l B was in perpendicular height 13|86. inches."
+- quote: "We brought this Tube, with the same Mountain-Ayr in it, by the help of a long Tube of wood, having a dish fastned to the open end of it, and both full of Quicksilver, into which we put our Tube, A B, (which Instrument you have here represented) and at the bottom of the Hill the Quicksilver rose up unto the mark m, under the 17. division. So that the Ayr dilated, fill'd of the equal parts 17|35, and the Quicksilver in B was in height 14|31. inches."
+- quote: "Then we put out this Mountain-Ayr, and let into the Tube the same quantity of Valley-Ayr, which fill'd the part A E, containing also 9. of the equal divisions aforesaid; and then the end of the Tube B opened the Ayr dilated to the mark n. So that it contain'd 17|58. parts, and the Quicksilver in perpendicular height, 14|2."
+- note: no figure on this page in this copy ("represented here"); no plate seen.
+
+p. 129 (leaf 161) IMG: the table (transcribed in full)
+- head: "That you may at one glance behold all the varieties of these Dilatations of Ayr, and height of the *Mercurial* Standard, I have supposed the line A B to represent all the Tubes. A E still represents the Ayr left in them, A D the Ayr dilated, B D the Quicksilver."
+
+"In the long Tube."
+| | *At the top of the Hill.* | *At the bottom of it at* Barlow. | unit (brace, as printed) |
+|---|---|---|---|
+| A E | 50\|15 | 50\|15 | Equal parts of Spaces, |
+| A D | 84\|75 | 83\|8 | (Equal parts of Spaces) |
+| B D | 11\|26 | 11\|78 | Inches. |
+
+"In the lesser Tube."
+| | *At the top of the Hill.* | *At* Barlow *with Ayr.* [MS. "of ye Mountain"] | *At* Barlow *with Valley-Ayr.* |
+|---|---|---|---|
+| A E | 9 | 9 | 9 |
+| A D | 17\|8 | 17\|35 | 17\|58 |
+| B D | 13\|86 | 14\|31 | 14\|02 |
+- note: the words "of ye Mountain" in the middle column head are a handwritten addition in this copy (brown ink), not print.
+- flag P-F2: text p. 128 prints "14|2"; table p. 129 prints "14|02". IMG for both.
+
+p. 130 (leaf 162) IMG
+- does: names the spaces (symbol table above).
+- quote: "So that here is now four Proportionals, and by any three given, you may strike out the fourth, by Conversion, Transposition, and Division of them. So that by these Analogies you may prognosticate the effects, which follow in all *Mercurial* Experiments, and predemonstrate them, by calculation, before the senses give an Experimental thereof."
+- gap: Power does not write which four terms are proportional, nor in which order. He names five spaces (BD, CD, AE, ED, AD) plus BC. The modern reading AD : AE :: BC : CD is not printed (flag P-F3).
+- names: none.
+
+p. 131 to 132 (leaves 163 to 164) OCR
+- does: Exp. 12, Pascal experiment in a tin tube 33 foot at "a Turret at Townley-Hall"; "Doctor Pascal" ~32 foot water (use of work); Lady Bowles's water-work at Heath-Hall near Wakefield.
+
+pp. 132 to 135 (leaves 164 to 167) OCR
+- does: Chap. X hypotheses: Roberval and Pecquet ("Ayr's Elasticity and Gravitation, which we have formerly embrac'd"); "Valerianus and Hobbs"; vacuists "Gassendi, Doctor Ward, Doctor Charleton"; "Linus, alias Hall" and his six principles; "he undertakes all difficulties, and engages with three great Experimental-Philosophers, Torricellius, Schotus, and Boyle".
+
+pp. 137 to 139 (leaves 169 to 171) IMG
+- does: objections to Linus citing "the third of *Boyle's* Experiments, *pag*. 44.", "his fourth Experiment, *pag*. 47.", "the 19. *Experiment* in *Boyle*" (p. 139; use of work; these page numbers refer to Boyle's book).
+- p. 138, Object. 1: "IF you fill a Tube of 45. inches in length (as we have shewed you in *Experiment* 11.) except 15. inches (which let the Ayr supply)" and "its ordinary Standard of 28. inches". Exp. 11 as printed on p. 128 uses "another Tube" of "about 26. inches": the reference does not fit (part of flag P-F4).
+- p. 131 (leaf 163) IMG: Experiment 12, "a Tin-Tube of 33. foot long" at "a Turret at *Townley-Hall*"; "the proportion given by Doctor *Pascal*; *viz*. that a Cylinder of water stood in a Tube about 32. foot high".
+- p. 132 (leaf 164) IMG: "The first is of *Roberval* and *Pecquet*, of the Ayr's Elasticity and Gravitation, which we have formerly embrac'd".
+- p. 144 (leaf 176) IMG: "yet we could never get it to arise to the height of 5. inches (as Mr. *Boyle* mentions)".
+- Other Boyle places (OCR only, not opened): hOCR index 30 (preface, "Mr Boyle"); index 221 ("the Noble Boyle's Pneumatick Engine", OCR line 9559).
+
+p. 140 (leaf 172) IMG
+- quote: "*Object*. 5. According to *Linus* his Principles, the *Mercurial* Standard should be the same at the top of any eminent Hill, that it is at the bottom, especially if the Temperature of the Ayr be in both places alike; but this is contrary to the Experiments we tried at *Hallifax* and *Pendle-Hill* (as you may see in *Experiment* 7. *pag*. 19. also *Experiment* 11. *pag*. 45.) where the coldness of the Ayr was a disadvantage to our Experiments; and yet, for all that, you see how considerably the *Mercurial* Standard did vary. Which Objection *Linus* has ingeniously confess'd to me himself (when once I had the happiness to see him) that he cannot as yet answer."
+- flag P-F4: the cross-references "pag. 19" and "pag. 45" do not match this book (Exp. 7 of 6 May 1653 is on p. 104 = leaf 136, IMG; Exp. 11 is on p. 128; see also p. 138, "Tube of 45. inches ... *Experiment* 11."). The page numbers look like those of an earlier manuscript or draft (inference; no document seen).
+- names: Linus: meeting in person (tie: a visit; date not given).
+
+p. 141 (leaf 173) IMG
+- quote: "*Object*. 8. We took an ordinary Weather-Glass (this 15. *Octob*. 1661.) A B, of about two foot in Length, and carrying it to the bottom of *Hallifax-Hill*, the water stood in the shank at C, (*viz*.) 13. inches above the surface of the water in the vessel B, thence carrying it thus fitted, immediately to the top of the said Hill, the water fell down to the point D (*viz*.) 1 1/4 inch lower than it was at the bottom of the said Hill: which incomparably proves the natural Elasticity of the Ayr."
+- note: "Linus ... pag. 74" (his "Answer", use of work).
+
+p. 142 (leaf 174) IMG
+- quote: "Torricellian-Experiment; which being carried to the top of the same Hill (differ'd 1/2 an inch) did eminently prove the gravitation of the Ayr."
+- quote: "Also about the end of *January*, 1661. we went again to the top of *Hallifax-Hill*, with divers Weather-Glasses of several Bores, Heads, and Shapes; and found in them all a proportional descent of the Water ..."
+- date flag P-F5: "end of January, 1661" after "15. Octob. 1661" in the same objection: if OS legal year, = end of January 1662 NS (inference from order). Then the text was written after the preface date 1 Aug 1661.
+
+p. 147 (leaf 179) OCR
+- "My Worthy and ever Honoured Friend, Mr. Charles Townley, upon confidence of these Experiments, thought he had discovered ... A Perpetual Motion" (tie; content outside chapter 1).
+
+Earlier pages (context, OCR only)
+- p. 104 (leaf 136) IMG (1000 px): "Experiment 7. THe 6. of May, 1653. I took two Tubes, one of 45. inches, the other 35½ in length ... at the Bottom of Hallifax-Hill ... at the top ... more then half an inch lower"; Pecquet reports Pascal's mountain trial "500 perches high".
+- p. 107 (leaf 139) IMG: "the first hint was given us, by those acute and singularly accomplished Gentlemen of Townley-Hall in Lancashire, who were as Judicious as Honourable Spectators of these our Hydrargyral Experiments" (tie).
+- Preface (hOCR page index 23; leaf not opened; OCR, raw): as Des-Cartes happily fuppofed, and M*" Boyle has more happily: demonjtrated (OCR text; not a checked quotation); long quote of "Mr Boyle" (judgement in print / use of work).
+
+### Hooke, Micrographia, Observ. LVIII
+
+p. 217 (leaf 345) IMG (head only)
+- names: "the ingenious, Doctor *Power*, among his *Microscopical* Observations" (judgement in print; on vinegar eels, not on air).
+
+p. 222 (leaf 352) IMG
+- does: states purpose: "a means, which some whiles since I thought of, and us'd, for the finding by what degrees the Air passes from such a degree of Density to such a degree of Rarity. And another, for the finding what pressure was requisite to make it pass from such a degree of Rarefaction to a determinate Density".
+- apparatus quote: "I took then a small Glass-pipe A B, about the bigness of a Swans quill, and about four foot long, which was very equally drawn, so that, as far as I could perceive, no one part was bigger then another: This Tube (being open at both ends) I fitted into another small Tube D E, that had a small bore just big enough to contain the small Pipe, and this was seal'd up at one, and open at the other, end; about which open end I fastned a small wooden box C with cement, so that filling the bigger Tube, and part of the box, with Quicksilver, I could thrust the smaller Tube into it, till it were all covered with the Quicksilver: Having thus done, I fastned my bigger Tube against the side of a wall, that it might stand the steadier, and plunging the small Tube cleer under the *Mercury* in the box, I stopt the upper end of it very fast with cement, then lifting up the small Tube, I drew it up by a small pully, and a string that I had fastned to the top of the Room, and found the height of the *Mercurial Cylinder* to be about twenty nine inches."
+- quote: "Then letting down the Tube again, I opened the top, and then thrust down the small Tube, till I perceived the Quicksilver to rise within it to a mark that I had plac'd just an inch from the top; and immediately clapping on a small peice of cement that I had kept warm, I with a hot Iron seal'd up the top very fast, then letting it cool (that both the cement might grow hard, and more especially, that the Air might come to its temper, natural for the Day I try'd the Experiment in) I observ'd diligently, and found the included Air to be exactly an Inch."
+- margin: "Fig. 3."
+
+p. 223 (leaf 353) IMG
+- does: capillary correction; first readings; rule for column 4.
+- quote: "the Quicksilver (as I have elsewhere prov'd) being more heterogeneous to the Glass then the Air, will not naturally rise up so high within the small Pipe, as the superficies of the *Mercury* in the box; and therefore you are to observe, how much below the outward superficies of the *Mercury* in the box, that of the same in the Tube does stand, when the top being open, free ingress is admitted to the outward Air."
+- quote: "till I found the surface of the Quicksilver in the Pipe to be two inches above that in the box, and found the Air to have expanded it self but one sixteenth part of an inch; then drawing up the small pipe, till I found the height of the Quicksilver within to be four inches above that without, I observed the Air to be expanded only 1/7 of an inch more then it was at first, and to take up the room of 1 1/7 inch: then I raised the Tube till the Cylinder was six inches high, and found the Air to take up 1 2/9 inches of room in the Pipe; then to 8, 10, 12. &c."
+- measurement equation (Hooke's words): "the third, the pressure of the *Atmosphere*, or the highest *Cylinder* of *Mercury*, which was then neer thirty inches: The last signifies the force of the Air so expanded, which is found by substracting the first row of numbers out of the third ... look whatever of that height is wanting must be attributed to the Elater of the Air depressing."
+- eq. [p223-a]: $E = B - h$, with $B = 30$ in (stated "neer thirty"; used as exactly 30 in the table). E = "strength of the Elater", h = mercury column. step: follows (definition).
+- gap: no correction for the capillary depression in the table (the text tells the reader to observe it; no value given).
+
+p. 224 (leaf 354) IMG: table 1 (rarefaction), full transcription. Column heads word for word: (1) "The height of the Cylinder of *Mercury*, that, together with the Elater of the included Air, ballanced the pressure of the Atmosphere." (2) "The Expansion of the Air." (3) "The height of the *Mercury* that counter-ballanc'd the Atmosphere" (4) "The strength of the Elater of the expanded Air."
+| h (in) | Expansion | B | Strength |
+|---|---|---|---|
+| 00 | 01 | 30 | 30 |
+| 02 | 01 1/16 | 30 | 28 |
+| 04 | 01 1/7 | 30 | 26 |
+| 06 | 01 2/9 | 30 | 24 |
+| 08 | 01 1/3 | 30 | 22 |
+| 10 | 01 1/2 | 30 | 20 |
+| 12 | 01 2/3 | 30 | 18 |
+| 14 | 01 5/6 | 30 | 16 |
+| 16 | 02 2/27 | 30 | 14 |
+| 18 | 02 4/9 | 30 | 12 |
+| 20 | 03 | 30 | 10 |
+| 22 | 03 7/9 | 30 | 8 |
+| 24 | 05 7/18 | 30 | 6 |
+| 25 | 06 2/3 | 30 | 5 |
+| 26 | 08 1/2 | 30 | 4 |
+| 26 1/4 | 09 1/2 | 30 | 3 3/4 |
+| 26 1/2 | 10 3/4 | 30 | 3 1/2 |
+| 26 3/4 | 13 | 30 | 3 1/4 |
+| 27 | 15 1/2 | 30 | 3 |
+- check (script): column 4 = 30 − column 1 in all 19 rows. No "hypothesis" column in this table.
+- number: reciprocal test, product Strength × Expansion (should be 30): 30, 29.75, 29.71, 29.33, 29.33, 30, 30, 29.33, 29.04, 29.33, 30, 30.22, 32.33, 33.33, 34.00, 35.63, 37.63, 42.25, 46.50. Observed / predicted expansion: 1.000 to 0.968 for h ≤ 20; 1.007 at h = 22; then 1.078, 1.111, 1.133, 1.188, 1.254, 1.408, 1.550 for h = 24 to 27. The law fails by more than 5% for strength ≤ 6 inches in this table.
+
+p. 225 (leaf 355) IMG
+- quote (dates): "I had several other Tables of my Observations, and Calculations, which I then made; but it being above a twelve month since I made them; and by that means having forgot many circumstances and particulars, I was resolved to make them over once again, which I did *August* the second 1661. with the very same Tube which I used the year before, when I first made the Experiment (for it being a very good one, I had carefully preserv'd it:) And after having tryed it over and over again; and being not well satisfied of some particulars, I, at last, having put all things in very good order, and being as attentive, and observant, as possibly I could, of every circumstance requisite to be taken notice of, did register my several Observations in this following Table. In the making of which, I did not exactly follow the method that I had used at first; but, having lately heard of Mr. *Townly's Hypothesis*, I shap'd my course in such sort, as would be most convenient for the examination of that *Hypothesis*; the event of which you have in the latter part of the last Table."
+- compression apparatus quote: "The other Experiment was, to find what degrees of force were requisite to compress, or condense, the Air into such or such a bulk. The manner of proceeding therein was this: I took a Tube about five foot long, one of whose ends was sealed up, and bended in the form of a *Syphon*, much like that represented in the fourth Figure of the 37. *Scheme*, one side whereof A D, that was open at A, was about fifty inches long, the other side B C, shut at B, was not much above seven inches long; then placing it exactly perpendicular, I pour'd in a little Quicksilver, and found that the Air B C was 6 7/8 inches, or very near to seven; then pouring in Quicksilver at the longer Tube, I continued filling of it till the Air in the shorter part of it was contracted into half the former dimensions, and found the height exactly nine and twenty inches; and by making several other tryals, in several other degrees of condensation of the Air, I found them exactly answer the former *Hypothesis*."
+- quote: "But having (by reason it was a good while since I first made) forgotten many particulars, and being much unsatisfied in others, I made the Experiment over again, and, from the several tryals, collected the former part of the following Table: Where in the row next the left hand 24. signifies the dimensions of the Air, sustaining only the pressure of the *Atmosphere*, which at that time was equal to a *Cylinder* of *Mercury* of nine and twenty inches; The next Figure above it (20) was the dimensions of the Air induring the first compression, made by a *Cylinder* of *Mercury* 5 2/16 high, to which the pressure of the *Atmosphere* nine and twenty inches being added, the elastick strength of the Air so comprest will be found 34 2/16, &c."
+- flag H-F1: the text gives 5 2/16 and 34 2/16 for V = 20; the table p. 226 prints 5 3/16 and 34 3/16. Checked on full-resolution crops with no downscale (`hooke/z355_5.jpg`, `hooke/z356_20.jpg`): text numerator 2 (34 2/16 clear; 5 2/16 partly blotted), table numerator 3 (both clear). "6 7/8" checked at full resolution (`hooke/z355_6.jpg`).
+- flag H-F2: the text says "this following Table" for the 2 Aug 1661 runs and "the latter part of the last Table" for the Towneley test; the "former part" of the p. 226 table is the compression series. Reading: the rarefaction rows V = 48 to 1152 of the p. 226 table = 2 Aug 1661 runs; the p. 224 table = the first (1660) series (inference from "the year before" and "above a twelve month"; the text does not label the p. 224 table with a date).
+- names: Townley ("Mr. Townly's Hypothesis"; Hooke "heard of" it: use of work, oral, intermediary not named).
+
+p. 226 (leaf 356) IMG: table 2, full transcription. Title: "A Table of the Elastick power of the Air, both Experimentally and Hypothetically calculated, according to its various Dimensions." Heads: (1) "The dimensions of the included Air." (2) "The height of the *Mercurial Cylinder* counterpois'd by the *Atmosphere*." (3) "The *Mercurial Cylinder* added, or taken from the former." (4) "The sum or difference of these two *Cylinders*." (5) "What they ought to be according to the *Hypothesis*."
+| V | (2) | (3) | (4) | (5) |
+|---|---|---|---|---|
+| 12 | 29 + | 29 = | 58 | 58 |
+| 13 | 29 + | 24 11/6 = [sic] | 53 11/16 | 53 7/13 |
+| 14 | 29 + | 20 3/16 = | 49 3/16 | 49 5/7 |
+| 16 | 29 + | 14 = | 43 | 43 1/2 |
+| 18 | 29 + | 9 1/8 = | 38 1/8 | 38 2/3 |
+| 20 | 29 + | 5 3/16 = | 34 3/16 | 34 4/5 |
+| 24 | 29 | 0 = | 29 | 29 |
+| 48 | 29 − | 14 5/8 = | 14 3/8 | 14 1/2 |
+| 96 | 29 − | 22 1/8 = | 6 7/8 | 7 2/8 |
+| 192 | 20 − [sic] | 25 5/8 = | 3 3/8 | 3 5/8 |
+| 384 | 29 − | 27 2/8 = | 1 6/8 | 1 7/16 |
+| 576 | 29 − | 27 7/8 = | 1 1/8 | 1 5/24 |
+| 768 | 29 − | 28 1/8 = | 0 7/8 | 0 (7 1/4)/8 |
+| 960 | 29 − | 28 3/8 = | 0 5/8 | 0 (5 4/5)/8 |
+| 1152 | 29 − | 28 7/16 = | 0 9/16 | 0 10/16 |
+- reading notes: row 768 col. 5 prints a numerator "7" with a small superscript fraction over the bar and "8" below; read as (7 1/4)/8 = 29/32. Row 960 col. 5 likewise read as (5 4/5)/8 = 29/40. Both readings are IMG but the superscripts are 1 to 2 mm type; the readings agree exactly with 29 × 24 / V.
+- eq. [p226-a] (column 5, Hooke's hypothesis): $P_{hyp}(V) = 29 \cdot 24 / V$. Checked with exact fractions: 11 rows read independently agree exactly; rows 768 and 960 agree only with the readings (7 1/4)/8 and (5 4/5)/8, which I chose because they fit the formula (full-resolution crop `hooke/z356_rr.jpg`: stacked superscripts, glyphs not certain); 2 rows are the misprints or rounding listed below.
+- flag H-F3 (printing errors, my check): row 13 col. 3 "24 11/6" must be 24 11/16 (col. 4 = 53 11/16 = 29 + 24 11/16). Row 192 col. 2 "20 −" must be 29 − (col. 4 3 3/8 = 29 − 25 5/8). Row 384 col. 5 "1 7/16": hypothesis gives 29·24/384 = 1 13/16; printed value is 3/8 low (printing error or computing error; cause not determinable). Row 1152 col. 5 "0 10/16" = 0.625; hypothesis gives 29/48 = 0.6042 (rounding to sixteenths gives 10/16 = 0.625 for 9.67/16: a rounding by the author).
+- check: col. 4 = 29 ± col. 3 in all 15 rows (with the two corrections).
+- number: observed/hypothesis: 1.000, 1.003, 0.989, 0.989, 0.986, 0.982, 1.000, 0.991, 0.948, 0.931, 0.966 (against the true 1 13/16), 0.931, 0.966, 0.862, 0.931 (against 29/48).
+- gap: unit of column 1 not stated. Inference only: the compression part uses a short leg 6 7/8 to 7 inches (p. 225), so 24 cannot be inches there; 1152/24 = 48 = four feet if the rarefaction run began with 1 inch of air in the "four foot" pipe (p. 222). Not printed.
+
+p. 227 (leaf 357) IMG
+- quote: "From which Experiments, I think, we may safely conclude, that the Elater of the Air is reciprocal to its extension, or at least very neer."
+- quote (Boyle): "Now because by the most accurate tryals of the most illustrious and incomparable Mr. *Boyle*, published in his deservedly famous Pneumatick Book, the weight of Quicksilver, to that of the Air here below, is found neer about as fourteen thousand to one: If we suppose the parts of the *Cylinder* of the *Atmosphere* to be every where of an equal density, we shall (as he there deduces) find it extended to the height of thirty five thousand feet, or seven miles".
+- number: 30 in × 14000 = 420000 in = 35000 ft (computed: exact). Hooke p. 227 (IMG): "thirty five feet, or seven geometrical paces", so 1 pace = 5 ft; 35000 ft = 7000 paces = 7 miles of 1000 geometrical paces (exact in Hooke's units).
+- quote: "But because by these Experiments we have somewhat confirm'd the hypothesis of the reciprocal proportion of the Elaters to the Extensions we shall find, that by supposing this *Cylinder* of the *Atmosphere* divided into a thousand parts, each of which being equivalent to thirty five feet, or seven geometrical paces, that is, each of these divisions containing as much Air as is suppos'd in a *Cylinder* neer the earth of equal diameter, and thirty five foot high, we shall find the lowermost to press against the surface of the Earth with the whole weight of the above mentioned thousand parts; the pressure of the bottom of the second against the top of the first to be 1000 − 1 = 999. of the third against the second to be 1000 − 2 = 998. of the fourth against the third to be 1000 − 3 = 997. of the uppermost against the 999. or that next below it, to be 1000 − 999 = 1. so that the extension of the lowermost next the Earth, will be to the extension of the next below the uppermost, as 1. to 999."
+- quote: "the first *Cylinder*, whose Base is supposed to lean on the Earth, will be found to be extended 35 35/999 foot; the second equal Division, or *Cylinder*, whose *basis* is supposed to lean on the top of the first, shall have its top extended higher by 35 70/998; the third 35 105/997; the fourth 35 140/996; and so onward, each equal quantity of Air having its dimensions measured by 35. and some additional number exprest alwayes in the manner of a fraction, whose numerator is alway the number of the place multipli'd by 35. and whose denominator is alwayes the pressure of the *Atmosphere* sustain'd by that part".
+- eq. [p227-a]: $h_n = 35 + \dfrac{35n}{1000-n} = \dfrac{35\cdot 1000}{1000-n}$ feet, n = 1, 2, ... Check (script): n = 1 to 4 printed values agree exactly.
+- assumption: constant gravity in a cylinder (the bracket: "I say a *Cylinder*, not a piece of a *Cone*, because ... that *triplicate* proportion of the shels of a Sphere, to their respective diameters, I suppose to be removed in this case by the decrease of the power of Gravity"); surface pressure "a *Cylinder* of *Mercury* of thirty inches"; temperature uniform (not stated).
+- gap H-F4: the text says the lowest part presses with 1000 at its base, but the formula uses the pressure on its top (1000 − n), not the mean or the base pressure (1001 − n). A step-function discretisation; the choice is not argued.
+- names: Boyle (use of work: density ratio 14000:1 and the 35000-foot deduction).
+
+p. 228 (leaf 358) IMG
+- quote: "may extend it self more then as high again, nay, perhaps indefinitely, or beyond the *Moon*; for the Elaters and Expansions being in reciprocal proportions, since we cannot yet find the *plus ultra*, beyond which the Air will not expand it self, we cannot determine the height of the Air: for since, as we have shewn, the proportion will be alway as the pressure sustain'd by any part is to 35. so 1000. to the expansion of that part; the multiplication or product therefore of the pressure, and expansion, that is, of the two extream proportionals, being alwayes equal to the product of the means, or 35000. it follows, since that Rectangle or Product may be made up of the multiplication of infinite diversities of numbers, that the height of the Air is also indefinite".
+- eq. [p228-a]: $p_n \cdot h_n = 35 \cdot 1000 = 35000$. step: follows from [p227-a] with $p_n = 1000-n$.
+- inference: the sum of $h_n$ for n = 1..999 diverges as 1000 approaches the top (the 999th term = 35000 ft): Hooke's "indefinitely extended" claim. Hooke does not sum the series.
+
+Preface (leaf 19, unpaginated) IMG
+- quote: "And to say no more in Aerial Discoveries, there has been a wonderful progress made by the Noble Engine of the most Illustrious Mr. Boyle, whom it becomes me to mention with all honour, not only as my particular Patron, but as the Patron of Philosophy it self; which he every day increases by his Labours, and adorns by his Example."
+- note: Hooke does not write "assistant" here. "my particular Patron" is the tie document (tie: patronage).
+- Brouncker: leaf 175 = p. 116, IMG: "Observations on the Humble and Sensible Plants in Mr Chiffin's Garden in Saint James's Park, made August the 9th 1661. Present, the Lord Brouncker, Sr. Robert Moray, Dr. Wilkins, Mr. Evelin, Dr. Henshaw, and Dr. Clark." Brouncker is not named on pp. 222 to 228 (the pages I read of Observ. LVIII; the OCR also missed "Townly", so OCR absence elsewhere proves nothing).
+
+---
+
+## 2b. Head: Mariotte 1679 (first printing, e-rara)
+- Copy: ETH-Bibliothek Zürich, Rar 1247. Record: https://doi.org/10.3931/e-rara-15393 ; IIIF manifest https://www.e-rara.ch/i3f/v20/4807324/manifest (1308 canvases; images `.../i3f/v20/<id>/full/1000,/0/default.jpg`). Catalogue imprint: "A Paris : Chez Estienne Michallet, 1679-1681", 2 volumes, 16 cm (REC).
+- I read the first printing (IMG). The 1717 Oeuvres (`b30410113_0001`) was used only as an OCR finding aid and for the comparison flags below.
+- General half-title (canvas 8, IMG): "ESSAYS DE PHISIQUE OV Memoires pour servir à la Science des choses naturelles." MS. note in this copy: "Ce Livre m'a esté donné par monsieur Labbé Mariotte" (hand).
+- Second essay title (canvas 194, IMG): "SECOND ESSAY. DE LA NATVRE DE L'AIR, Par Mr. MARIOTTE, de l'Academie Royale des Sciences. A PARIS, Chez ESTIENNE MICHALLET, ruë Saint Jacques, à l'Image Saint Paul. M.DC.LXXIX. Avec Permission."
+- Privilege / achevé d'imprimer: not found. The title pages say "Avec Permission" with no date; the last leaves of the first volume (canvases 505 to 509, IMG) are blank; the e-rara OCR of the whole volume has no "privilege", "achevé" or "registré" (OCR).
+- Date 1676: not found. Every title page seen prints M.DC.LXXIX (first essay canvas 10, second essay canvas 194; third essay OCR line "M.DC. LXXIX. Avec Permission"). Nothing in the pages read refers to 1676.
+- Page rule: canvas label = printed page. Discours page n = canvas 195 + n (tested: p. 27 = canvas 222, p. 194 = canvas 389, IMG).
+- Part used: "Discours de la nature de l'air", pp. 15 to 42 (rule, tests, Problems I and II) and pp. 191 to 194 (Pascal, Cassini). Problem III, diving bell and bottle case pp. 43 to 52 (canvases 238 to 247) IMG.
+
+## 3b. Symbol table, Mariotte
+| Term, words of the paper | Meaning | Unit | Page |
+|---|---|---|---|
+| "le poids entier de l'Atmosphere" = "vingt-huit poulces de mercure" | barometric height assumed | pouces | 22, 26 |
+| "l'étenduë de l'air" | length of the air column in a uniform tube | pouces | 23 to 27 |
+| "l'air dilaté" | air after the experiment | pouces | 24, 26 |
+| "la hauteur où il demeuroit aprés l'experience" | mercury height h in the tube | pouces | 27 |
+| "A" | "l'augmentation de l'étenduë de l'air enfermé" | pouces | 38 |
+| "ressort" | spring of the air | - | 18 to 21 |
+- Units: 1 pouce = 12 lignes; Mariotte p. 193 (IMG): "qu'on divise tout l'air en 336 parties d'égale pesanteur, chaque division pesera une ligne de mercure" with 28 pouces of mercury: 28 × 12 = 336 (consistent).
+
+## 4b. Page map, Mariotte, Discours de la nature de l'air (1679)
+
+pp. 15 to 18 (canvases 210 to 213) IMG
+- does: sponge analogy; sets the question.
+- quote (p. 16 to 17): "La premiere question qu'on peut faire là dessus, est de sçavoir si l'Air se condense precisement selon la proportion des poids dont il est chargé, ou si cette condensation suit d'autres loix & d'autres proportions : Voicy les raisonnemens que j'ay faits pour sçavoir si la condensation de l'Air se fait à proportion des poids dont il est pressé."
+- translation (agent): "The first question one can ask on this is to know whether Air condenses exactly in the proportion of the weights with which it is loaded, or whether this condensation follows other laws and other proportions: Here are the reasonings that I made to know whether the condensation of Air is made in proportion to the weights by which it is pressed."
+- assumption (p. 17 to 18): air near the earth is in equilibrium "par son ressort precisement à tout le poids de l'Air qu'il soûtient".
+
+pp. 19 to 22 (canvases 214 to 217) IMG
+- does: predicts the barometer-tube result.
+- quote (p. 21 to 22): "Or si l'air se doit condenser à proportion des poids dont il est chargé ; il faut necessairement qu'ayant fait une experience en laquelle le mercure demeure dans le tuyau à la hauteur de quatorze poulces, l'air qui est enfermé dans le reste du tuyau, soit alors dilaté deux fois plus qu'il n'estoit avant l'experience ; pourveu que dans le mesme temps les Barometres sans Air élevent leur mercure à vingt-huit poulces precisement."
+- translation (agent): "Now if air must condense in proportion to the weights with which it is loaded, it must necessarily be that, having made an experiment in which the mercury stays in the tube at a height of fourteen inches, the air enclosed in the rest of the tube is then dilated to twice what it was before the experiment, provided that at the same time barometers without air raise their mercury to exactly twenty-eight inches."
+- quote (p. 22): "Pour sçavoir si cette consequence estoit veritable, j'en fis l'experience avec le Sieur Hubin qui est tres-expert à faire des Barometres, & des Thermometres de plusieurs sortes".
+- flag M-F1: the 1679 printing reads "Hubin"; the 1717 reprint (OCR) reads "Aubin".
+
+pp. 22 to 25 (canvases 217 to 220) IMG: barometer-tube tests
+- quote (p. 22 to 24): "nous nous servîmes d'un tuyau de quarante poulces, que je fis emplir de mercure jusqu'à vingt-sept poulces & demy, afin qu'il y eût douze poulces & demy d'air, & qu'estant plongé d'un poulce dans le mercure du vaisseau il y eût trente-neuf poulces de reste, pour contenir quatorze poulces de mercure, & vingt-cinq poulces d'air dilaté au double ; Je ne fus point trompé dans mon attente, car le bout du tuyau renversé estant plongé dans le mercure du vaisseau, celuy du tuyau décendit, & aprés quelques balancemens, il s'arresta à quatorze poulces de hauteur, & par consequent l'air enfermé qui occupoit alors vingt-cinq poulces, estoit dilaté au double de celuy qu'on y avoit enfermé qui n'occupoit que douze poulces & demy."
+- translation (agent): "we used a tube of forty inches, which I had filled with mercury up to twenty-seven and a half inches, so that there would be twelve and a half inches of air, and that, being plunged one inch into the mercury of the vessel, there would remain thirty-nine inches, to hold fourteen inches of mercury and twenty-five inches of air dilated to double. I was not deceived in my expectation: for the end of the inverted tube being plunged into the mercury of the vessel, that of the tube descended, and after some oscillations it stopped at fourteen inches of height, and consequently the enclosed air, which then occupied twenty-five inches, was dilated to double that which had been enclosed, which occupied only twelve and a half inches."
+- quote (p. 24 to 25): "Je luy fis faire encore une autre experience où il laissa vingt-quatre poulces d'Air au dessus du mercure, & il descendit jusques à sept poulces, conformement à cette hypothese ; car sept poulces de mercure, faisant equilibre au quart du poids de toute l'Atmosphere, les trois quarts qui restoient estoient soûtenus par le ressort de l'air enfermé, dont l'étenduë estant alors de trente-deux poulces, elle avoit mesme raison à la premiere étenduë de vingt-quatre poulces, que le poids entier de l'air aux trois quarts du mesme poids."
+- translation (agent): "I had him make yet another experiment in which he left twenty-four inches of air above the mercury, and it descended to seven inches, in conformity with this hypothesis; for seven inches of mercury balancing a quarter of the weight of the whole atmosphere, the three quarters that remained were supported by the spring of the enclosed air, whose extent being then thirty-two inches, it had the same ratio to the first extent of twenty-four inches as the whole weight of the air to three quarters of the same weight."
+- number (script): test 1: 12 1/2 × 28 / (28 − 14) = 25 (printed 25; exact). Test 2: 24 × 28 / 21 = 32 (printed 32; exact). Test 2: tube length not stated; 32 + 7 + 1 = 40 is consistent with the same 40-pouce tube immersed 1 pouce (inference).
+- gap: the barometer reading on the days of the tests is not given; 28 pouces is assumed ("pourveu que ... precisement", p. 22). No temperature. No repeated run figures. No scale division stated.
+
+pp. 25 to 27 (canvases 220 to 222) IMG: the rule
+- quote: "Je fis faire encore quelques autres experiences semblables, laissant plus ou moins d'air dans le mesme tuyau, ou dans d'autres plus ou moins grands, & je trouvay toûjours qu'aprés l'experience faite, la proportion de l'étenduë de l'air dilaté, à l'étenduë de celuy qu'on avoit laissé au haut du mercure avant l'experience, estoit la mesme que celle de vingt-huit poulces de mercure, qui est le poids entier de l'Atmosphere, à l'excés de vingt-huit poulces par dessus la hauteur où il demeuroit aprés l'experience ; ce qui fait connoistre suffisamment qu'on peut prendre pour une regle certaine ou loy de la nature, que l'air se condense à proportion des poids dont il est chargé."
+- translation (agent): "I had yet some other similar experiments made, leaving more or less air in the same tube, or in others larger or smaller, and I always found that after the experiment the ratio of the extent of the dilated air to the extent of the air left at the top of the mercury before the experiment was the same as that of twenty-eight inches of mercury, which is the whole weight of the atmosphere, to the excess of twenty-eight inches over the height at which the mercury stayed after the experiment; which shows sufficiently that one can take for a certain rule or law of nature that air condenses in proportion to the weights with which it is loaded."
+- note: the step-5 wording "règle certaine ou loi de la nature, que l'air se condense à proportion des poids" is the 1717 spelling; the 1679 spelling is "regle certaine ou loy de la nature, que l'air se condense à proportion des poids dont il est chargé" (IMG p. 27).
+- eq. [M27-a] (Mariotte's words, rarefaction): $\dfrac{V_{dil}}{V_0} = \dfrac{28}{28 - h}$ (pouces). Modern: $p_0V_0 = pV$ with $p_0 = 28$, $p = 28 - h$.
+
+pp. 27 to 33 (canvases 222 to 228) IMG: bent tube (compression)
+- apparatus quote (p. 27 to 28): "Que si l'on en veut faire des experiences plus sensibles, il faut avoir un tuyau recourbé, dont les deux branches soient parallelles, & dont l'une soit d'environ huit pieds de hauteur, & l'autre de douze poulces, la grande doit estre ouverte au haut, & l'autre seellée exactement."
+- quote (p. 29 to 30): "& on verra comme je l'ay veu plusieurs fois, que lorsque le mercure sera élevé à quatre poulces dans la petite branche, le mercure sera dans l'autre, quatorze poulces plus haut, c'est à dire dix-huit poulces au dessus du tuyau de communication ; ce qui doit arriver si l'air se condense à proportion des poids dont il est chargé ; puisque l'air enfermé est alors chargé du poids de l'Atmosphere qui est égal au poids de vingt-huit poulces de mercure, & encore de celuy de quatorze poulces, dont la somme 42 poulces est à 28 poulces premier poids qui tenoit l'air à douze poulces dans la petite branche, reciproquement, comme cette étenduë de douze poulces est à l'étenduë restante de huit poulces."
+- translation (agent, key clause): "and one will see, as I have seen it several times, that when the mercury has risen four inches in the small branch, the mercury will be fourteen inches higher in the other ... the sum 42 inches is to 28 inches, the first weight that held the air at twelve inches in the small branch, reciprocally as this extent of twelve inches is to the remaining extent of eight inches."
+- further cases (pp. 30 to 33, IMG): mercury "monté à 6. poulces dans la petite branche", 6 pouces of air left, mercury "plus haut de 28. poulces"; 28 + 28 = 56 "double de 28" as 12 is double of 6. Then "il sera dans la petite à 8. poulces de hauteur, il y aura 56 poulces de mercure au dessus" (4 pouces of air; 84 = 3 × 28). Then air "reduit à 3. poulces", mercury "élevé à 84. poulces plus haut, lesquels avec les 28. du poids de l'Atmosphere font 112. nombre quadruple de 28, de mesme que la premiere étenduë de 12. poulces est quadruple de la derniere de 3. poulces."
+- flag M-F2: 1717 reprint OCR reads "monté 16 pouces" and "font 172"; the 1679 page images read "monté à 6. poulces" and "112". The 1679 readings are arithmetically correct; the 1717 OCR readings are OCR or reprint errors (not distinguished: 1717 images not opened).
+- condition (p. 33): "il faut que la petite branche soit d'une largeur uniforme par tout, car pour la grande, il n'est pas necessaire que sa largeur soit precisement égale en toute sa longueur."
+- number (script): 42/28 = 12/8 = 3/2; 56/28 = 12/6 = 2; 84/28 = 12/4 = 3; 112/28 = 12/3 = 4. All exact. The cases are stated in the future tense ("on verra"), with "comme je l'ay veu plusieurs fois" for the first only: they are the law's predictions, not tabulated readings (flag M-F3).
+
+pp. 34 to 37 (canvases 229 to 232) IMG: I. Probleme
+- statement: "Estant donnée la hauteur où l'on veut que le mercure demeure dans un tuyau de grandeur donnée, trouver la quantité de l'air qu'il y faut laisser avant l'experience."
+- case 1: tube 37, immersed 1, 36 left; mercury 4; dilated air 32; "comme 28. poulces ... est à 24. difference de 4. grandeur donnée, & de 28, ainsi 32. est à 27 3/7 donc 27 poulces 3/7 est l'étenduë de l'air qu'il faut laisser". Script: 32 × 24/28 = 27 3/7. Exact.
+- case 2: tube 24, immersed 1, 23 left; mercury 7; 16 for air; "28. est à 21. difference de 7. & de 28. comme 16 est à 12." Exact.
+
+pp. 37 to 42 (canvases 232 to 237) IMG: II. Probleme
+- statement: "Estant donnée la quantité d'air qu'on veut laisser au dessus du mercure dans un tuyau de grandeur donnée, trouver à quelle hauteur le mercure se mettra aprés l'experience."
+- eq. [M39-a] (p. 39): "9 + A sera à A, comme 28. à 15 − A" (by "conversion de raison").
+- eq. [M40-a] (p. 40): "le produit des extremes 9 + A & 15 − A, sera égal à celuy de 28. par A ... 135 + 6 A − A² sera égal à 28 A ... A² + 22 A & 135 ... si on joint le quarré de 11 moitié de 22 à 135, la somme sera 256, dont la racine quarrée est 16, duquel nombre ostant les 11 cy-dessus, le reste 5 sera la valeur de l'étenduë qu'on a appellée A, & par consequent 15 − A vaudra 10 poulces".
+- step: follows. Script: A = 5, mercury 10; check (9 + 5)·10 = 140 = 28·5.
+
+pp. 43 to 47 (canvases 238 to 242) IMG: III. Probleme
+- statement (p. 43): "Estant donnée la hauteur d'un tuyau plein d'air, trouver à quelle profondeur il faudra plonger le bout ouvert dans le mercure du vaisseau, afin qu'il monte dans ce tuyau situé perpendiculairement à une hauteur donnée possible."
+- case (p. 43 to 45): "Soit le tuyau de 10 poulces uniformement large, & soit un poulce la hauteur donnée ; donc l'air du tuyau se doit reduire à 9 poulces, puisque le mercure y doit entrer d'un poulce, & suivant les raisonnemens cy-dessus, comme 9 est à 10, ainsi reciproquement 28 poulces de mercure, à 31 poulces 1/9 ce qui fera connoistre qu'il faudra que la surface du mercure du vaisseau soit 3 poulces 1/9 au dessus du mercure qui sera monté dans le tuyau, & par consequent qu'il faudra que le bout ouvert soit enfoncé de 4 poulces 1/9 dans le mercure du vaisseau".
+- number (script): 28 × 10/9 = 31 1/9; excess 3 1/9; immersion 4 1/9. Exact.
+- diving bell (p. 45 to 47): water rises in a tube "prenant pour le poids de l'atmosphere, 32 pieds d'eau douce, ou 30 d'eau sallée, au lieu de 28 poulces de mercure. De là on jugera que si on descend un homme dans la mer sous une cloche pleine d'air, lors qu'elle sera à 30 pieds de profondeur, l'air se reduira à la moitié de l'espace qu'il occupoit ; ce qui n'a pas esté remarqué par quelques-uns qui ont parlé de cette experience."
+
+pp. 47 to 52 (canvases 242 to 247) IMG: bottle under the air pump (figure p. 48)
+- p. 47 to 49: bottle ABCD "haute de 123 lignes 2/3 & d'une telle largeur que sa base interieure soit à un cercle d'une ligne de diametre, comme 1005 est à l'unité", mercury "jusques à la hauteur d'un poulce, afin qu'il reste 111 lignes 2/3 d'air"; tube "de 29 ou 30 poulces de hauteur, & d'une ligne de largeur interieure", dipping "d'environ 4 lignes" in the mercury (fractions checked on full-resolution crops `mariotte/crop242.jpg`, `mariotte/crop244.jpg`).
+- p. 50 to 52: in the pump the mercury in the bottle falls to NO "si NE est d'un tiers de ligne", and rises in the tube "jusques à la hauteur de 27 poulces 11. lignes au dessus de la surface NO"; "la hauteur de 27 poulces 11 lignes, c'est à dire 335 lignes, est à un tiers de ligne, comme 1005 est à l'unité ; mais l'étenduë de l'air AN de 112 lignes est à l'étenduë AE de 111 lignes 2/3 reciproquement, comme le poids de 28 poulces de mercure, c'est à dire 336 lignes est à celuy de 335 lignes".
+- number (script): 111 2/3 + 1/3 = 112; 112 : 111 2/3 = 336 : 335; 1005 × 1/3 = 335 lignes = 27 pouces 11 lignes. Exact. A prediction ("Je dis que"), not a reported reading.
+
+pp. 179 to 194 (canvases 374 to 389) OCR, pp. 191 to 194 IMG
+- does: height of the atmosphere from the rule.
+- quote (p. 191 to 192): "Pour confirmer la bonté de ce calcul de la hauteur de l'air, je l'appliqueray à deux celebres observations, dont l'une est rapportée dans le Livre de Monsieur Paschal de l'Equilibre des liqueurs ; & l'autre a esté faite depuis quelques années par Monsieur Cassini."
+- Cassini (p. 192 to 193): mountain of Provence by the sea, "1070 pieds", barometer "à 28 poulces au plus bas lieu ; & au sommet de la Montagne il se trouva décendu de 16 lignes & un tiers."
+- p. 193: "Or si l'on suppose 63 pieds pour une ligne, comme on l'a observé deux fois dans l'observatoire, & que l'air pesast 28 poulces de mercure ... & qu'on divise tout l'air en 336 parties d'égale pesanteur, chaque division pesera une ligne de mercure".
+- p. 180 (OCR, raw, not a checked quotation): Mr. Toinard m’a qu’il a trouvé à Orle^ 5 5 lignes de difference fii f zoo pieds de hauteU r: Monsieur Rohaut don 1 ^ ; lignes de differen^ pour une hauteur de pieds (page not opened; the verb, the place and the numbers are not legible in the OCR).
+- names: Pascal (use of work: a printed observation); Cassini (use of work); Toinard (relation not classed: p. 180 not opened on the image); Rohault (use of work); "le Sieur Hubin" (tie: joint work, p. 22).
+
+Name search, Mariotte (flag M-F4)
+- "Boyle", "Boyl", "Boile", "Anglois", "Angleterre", "Pecquet", "Torricelli": not found in the e-rara OCR of the 1679 volume (OCR quality poor; "angl" hits are geometrical "angle") and not found in the 1717 OCR of the air essay (lines 8852 to 10850). On the images that I read (pp. 15 to 42, 191 to 194), no such name. "Pascal" appears as "Monsieur Paschal" p. 192 (IMG). The 1679 OCR is not a full proof of absence: I did not read all 232 pages on the images.
+
+---
+
+---
+
+## 5. Chains of the main results
+
+Power: reciprocal proportion (implicit)
+1. Definitions BC, BD, CD, AE, ED, AD (p. 130).
+2. Data AE, AD, BD (pp. 127 to 129); BC from Exp. 9 (p. 126 to 127).
+3. "four Proportionals" (p. 130). Gap: which four, which order; no computation printed; temperature differences noted (p. 127) but not corrected.
+- Complete at PhD level: no. A modern account must state the proportion AD : AE = BC : CD (or p V = const), say that the sealed air starts at the barometric pressure of the place of sealing, and compute each row.
+
+Hooke: reciprocal law, measured finding
+1. Apparatus, 1 inch of air at B ≈ 29 to 30 in (p. 222).
+2. [p223-a] E = B − h (p. 223).
+3. Table p. 224; table p. 226 with [p226-a] hypothesis column.
+4. Conclusion "reciprocal ... or at least very neer" (p. 227). Gap: no criterion for "very neer"; rows with strength ≤ 6 in (p. 224) deviate by 8% to 55% without comment; capillary depression not entered; temperature only "temper, natural for the Day".
+5. Atmosphere: [p227-a], [p228-a]. Gap H-F4 (discretisation); constant gravity assumed; isothermal assumed (not stated).
+- Complete at PhD level: no for the law (inductive, with uncommented misfits); the atmosphere argument is a correct finite-difference model under stated assumptions; a modern proof needs the hydrostatic equation dp = −ρ g dz with ρ ∝ p, giving the exponential profile, and must show the divergence of the discrete sum.
+
+Mariotte: rule
+1. Premise: air in equilibrium by its spring with the weight above (p. 17 to 18).
+2. Prediction for h = 14 (p. 21 to 22).
+3. Test with Hubin (p. 22 to 24); second test (p. 24 to 25); "quelques autres" (p. 26), no figures.
+4. Rule (p. 27). Gap: barometer assumed 28 precisely; no measured deviations printed.
+5. Bent tube cases (p. 29 to 33): predictions with one "je l'ay veu plusieurs fois".
+6. Problems I, II (p. 34 to 42): algebra follows.
+- Complete at PhD level: algebra yes; the empirical step is a claim of agreement with no data spread.
+
+---
+
+## 6. Inputs from other persons
+
+| Author | Input | From whom | Citation as printed | Page | Confirmed |
+|---|---|---|---|---|---|
+| Power | spur and method | Boyle | "that excellent Tractate of *Experiments* of Esqr. *Boyle's*" (1660) | 121 | no (not opened) |
+| Power | Boyle's experiments 3, 4, 19 | Boyle | "Boyle's Experiments, pag. 44", "pag. 47", "the 19. Experiment" | 137 to 139 (OCR) | no |
+| Power | Linus's principles and answer | Linus | "pag. 74" | 141 | no |
+| Power | water/mercury ratio | Ghetaldi | "upon trust from *Maximius Gletaldi*" | 122 | no |
+| Power | water column 32 ft | Pascal | "the proportion given by Doctor *Pascal*" | 131 (OCR) | no |
+| Hooke | density ratio 14000:1; 35000 ft | Boyle | "his deservedly famous Pneumatick Book" | 227 | no |
+| Hooke | the hypothesis tested | Towneley | "Mr. *Townly's Hypothesis*" (heard of) | 225 | n/a (oral) |
+| Mariotte | barometers, test 1 and 2 | Hubin | "le Sieur Hubin" | 22 | n/a |
+| Mariotte | mountain observation | Pascal | "le Livre de Monsieur Paschal de l'Equilibre des liqueurs" | 192 | no |
+| Mariotte | Provence mountain | Cassini | "Monsieur Cassini" | 192 to 193 | no |
+
+---
+
+## 7. Ledger rows
+
+### L-P1
+- claim: Power's Book II Chap. VIII experiments were made at Townley Hall in 1660 and 1661 with Richard, John and Charles Townley and George Kemp.
+- class: tie
+- source: Henry Power, Experimental Philosophy, London 1664, p. 121; first printing.
+- type: D
+- quote: "Additional Experiments made at Townley-Hall, in the years 1660. and 1661. by the advice and assistance of that Heroick and Worthy Gentleman, RICHARD TOWNLEY, Esqr. and those Ingenious Gentlemen Mr. JOHN, and Mr. CHARLES TOWNLEY, and Mr. GEORGE KEMP."
+- edition opened: archive.org b30331171_0002, leaf 153, IMG
+- note: none.
+
+### L-P2
+- claim: Power says Boyle's 1660 book prompted him and Mr. Townley to make the experiments.
+- class: motive
+- source: Power 1664, p. 121 to 122; first printing.
+- type: D
+- quote: "The last year, 1660. came out that excellent Tractate of *Experiments* of Esqr. *Boyle's* ... it excited and stirr'd up the noble Soul of my ever honoured Friend, Mr. *Townley*, together with me, to attempt these following Experiments."
+- edition opened: leaves 153 to 154, IMG
+- note: "The last year, 1660" dates the writing of this passage to 1661 (inference). Boyle relation: use of work, not tie.
+
+### L-P3
+- claim: Torricelli trials at New Church in Pendle, on Pendle Hill, and at Barlow on 27 April 1661.
+- class: date
+- source: Power 1664, p. 126 to 127.
+- type: D
+- quote: "APril 27. (1661.) we tryed the *Torricellian*-Experiment in the Porch at the new Church in *Pendle*"
+- edition opened: leaves 158 to 159, IMG
+- note: date printed "(1661.)"; OS (England). 27 April is outside the 1 Jan to 24 Mar ambiguity window.
+
+### L-P4
+- claim: Power's preface is dated 1 August 1661 at New Hall near Halifax.
+- class: date
+- source: Power 1664, Preface, last page (unpaginated).
+- type: D
+- quote: "HENRY POWER. From New-Hall, near Hallifax, 1. Aug. 1661."
+- edition opened: leaf 32, IMG
+- note: the book prints later events: "this 15. Octob. 1661" (p. 141) and "about the end of January, 1661" (p. 142).
+
+### L-P5
+- claim: The licence of Power's book is dated 5 August 1663.
+- class: date
+- source: Power 1664, imprimatur leaf.
+- type: D
+- quote: "Imprimatur, Geo. Stradling, S. T. P. Rev. in Christo Patr. D. Gilb. Episc. Lond. à Sac. Domestic." / "Ex Æd Sab. Aug. 5. 1663."
+- edition opened: leaf 10, IMG
+- note: title page 1664 (leaf 11). The usual "printed 1663" is not shown by these leaves; only the licence is 1663.
+
+### L-P6
+- claim: Power met Linus in person and Linus admitted he could not answer the hill objection.
+- class: tie
+- source: Power 1664, p. 140.
+- type: D
+- quote: "Which Objection *Linus* has ingeniously confess'd to me himself (when once I had the happiness to see him) that he cannot as yet answer."
+- edition opened: leaf 172, IMG
+- note: date of the meeting not given; place not given.
+
+### L-P7
+- claim: Power states the "four Proportionals" rule for the Torricelli tube with air.
+- class: content of a paper
+- source: Power 1664, p. 130.
+- type: D
+- quote: "So that here is now four Proportionals, and by any three given, you may strike out the fourth, by Conversion, Transposition, and Division of them."
+- edition opened: leaf 162, IMG
+- note: terms of the proportion not printed (P-F3).
+
+### L-P8
+- claim: Charles Townley proposed a perpetual motion from these experiments.
+- class: act
+- source: Power 1664, p. 147.
+- type: D
+- quote: "My Worthy and ever Honoured Friend, Mr. Charles Townley, upon confidence of these Experiments, thought he had discovered that great, and long sought-for Rarity amongst the Mechanicks (viz.) A Perpetual Motion"
+- edition opened: leaf 179, OCR
+- note: none.
+
+### L-P9
+- claim: Hooke repeated his air trials on 2 August 1661 with the tube used the year before, and shaped them to test Towneley's hypothesis, which he had lately heard of.
+- class: date / content of a paper (use of work, oral; intermediary not named)
+- source: Robert Hooke, Micrographia, London 1665, p. 225; first printing.
+- type: D
+- quote: "which I did *August* the second 1661. with the very same Tube which I used the year before, when I first made the Experiment ... having lately heard of Mr. *Townly's Hypothesis*, I shap'd my course in such sort, as would be most convenient for the examination of that *Hypothesis*"
+- edition opened: archive.org bim_early-english-books-1641-1700_micrographia-or-some-_hooke-robert_1665, leaf 355, IMG
+- note: Hooke-Towneley: use of work (oral), the intermediary is not named. "the year before" = 1660 (inference).
+
+### L-P10
+- claim: Hooke calls Boyle his particular patron.
+- class: tie
+- source: Hooke 1665, Preface (unpaginated).
+- type: D
+- quote: "the Noble Engine of the most Illustrious Mr. Boyle, whom it becomes me to mention with all honour, not only as my particular Patron, but as the Patron of Philosophy it self"
+- edition opened: leaf 19, IMG
+- note: "assistant" not found in this passage.
+
+### L-P11
+- claim: Hooke concludes the reciprocal law.
+- class: content of a paper
+- source: Hooke 1665, p. 227.
+- type: D
+- quote: "From which Experiments, I think, we may safely conclude, that the Elater of the Air is reciprocal to its extension, or at least very neer."
+- edition opened: leaf 357, IMG
+- note: none.
+
+### L-P12
+- claim: Hooke takes the mercury-to-air weight ratio 14000:1 and the 35000-foot uniform atmosphere from Boyle.
+- class: content of a paper (use of work)
+- source: Hooke 1665, p. 227.
+- type: D
+- quote: "by the most accurate tryals of the most illustrious and incomparable Mr. *Boyle*, published in his deservedly famous Pneumatick Book, the weight of Quicksilver, to that of the Air here below, is found neer about as fourteen thousand to one"
+- edition opened: leaf 357, IMG
+- note: none.
+
+### L-P13
+- claim: Hooke names Power on vinegar eels.
+- class: content of a paper (judgement in print)
+- source: Hooke 1665, p. 217.
+- type: D
+- quote: "many excellent ones already publish'd by the ingenious, Doctor *Power*, among his *Microscopical* Observations"
+- edition opened: leaf 345, IMG
+- note: not about air.
+
+### L-P14
+- claim: Mariotte made the barometer-tube test with the instrument maker Hubin.
+- class: tie
+- source: Edme Mariotte, Essays de phisique, Second essay, De la nature de l'air, Paris 1679, p. 22; first printing.
+- type: D
+- quote: "j'en fis l'experience avec le Sieur Hubin qui est tres-expert à faire des Barometres, & des Thermometres de plusieurs sortes"
+- translation: "I made the experiment of it with Sieur Hubin, who is very expert in making barometers and thermometers of several kinds" (translation by the agent)
+- edition opened: e-rara-15393, canvas 217, IMG
+- note: 1717 reprint (OCR) prints "Aubin". No date of the test.
+
+### L-P15
+- claim: Mariotte states the rule of condensation as a "law of nature".
+- class: content of a paper
+- source: Mariotte 1679, p. 27.
+- type: D
+- quote: "qu'on peut prendre pour une regle certaine ou loy de la nature, que l'air se condense à proportion des poids dont il est chargé."
+- translation: "that one can take for a certain rule or law of nature that air condenses in proportion to the weights with which it is loaded." (translation by the agent)
+- edition opened: canvas 222, IMG
+- note: no name of Boyle, Towneley, Power or Hooke in pp. 15 to 42.
+
+### L-P16
+- claim: Mariotte's air essay was printed in 1679 "Avec Permission"; no earlier edition seen.
+- class: date
+- source: Mariotte 1679, second essay title page.
+- type: D
+- quote: "A PARIS, Chez ESTIENNE MICHALLET ... M.DC.LXXIX. Avec Permission."
+- edition opened: canvas 194, IMG
+- note: 1676 not found in any page or record opened.
+
+### L-P17
+- claim: Mariotte uses observations from Pascal's book and from Cassini.
+- class: content of a paper (use of work)
+- source: Mariotte 1679, p. 191 to 192.
+- type: D
+- quote: "deux celebres observations, dont l'une est rapportée dans le Livre de Monsieur Paschal de l'Equilibre des liqueurs ; & l'autre a esté faite depuis quelques années par Monsieur Cassini."
+- translation: "two famous observations, of which one is reported in the book of Monsieur Pascal on the equilibrium of liquids, and the other was made some years ago by Monsieur Cassini." (translation by the agent)
+- edition opened: canvases 386 to 387, IMG
+- note: none.
+
+---
+
+## 8. Proposals for episodes
+
+1. Pendle Hill, 27 April 1661. Situation: Power reads Boyle's 1660 book; trials at Townley Hall "in the years 1660. and 1661." (p. 121 to 122). Work: Exp. 9 to 11, table p. 129, "four Proportionals" p. 130. Consequence: Hooke, 2 Aug 1661, "having lately heard of Mr. Townly's Hypothesis", reshapes his trials (Micrographia p. 225).
+2. Hooke's two series. Situation: first tube trials 1660 ("the year before", p. 225). Work: tables pp. 224, 226; law p. 227. Consequence: application to the height of the atmosphere, pp. 227 to 228 (printed 1665).
+3. Mariotte and Hubin. Situation: the question p. 16 to 17. Work: tests pp. 22 to 25, rule p. 27. Consequence: Problems I to III pp. 34 to 43 and the height of the air pp. 179 to 196 with Pascal's and Cassini's observations (p. 192).
+
+---
+
+## 9. Not found, not legible
+- Power: which four terms are "Proportionals" (not printed). A date of printing other than 1664 and the licence 5 Aug 1663: not found. Figures for Exp. 6 and 11 ("represented here"): not in this copy's text pages; no plate seen.
+- Power: barometer readings for Exp. 10 to 11 are not printed in those experiments (taken from Exp. 9 by inference). No temperature in degrees; only "much colder", "very much hotter".
+- Power, scale: division length not stated; "102. equal divisions" (Exp. 10); "31. and about an half" divisions in "about 26. inches" (Exp. 11). Readings given to 0.01 division and 0.01 inch.
+- Hooke: imprimatur leaf not in the scan. Unit of column 1, p. 226: not stated. Date of the compression series: not stated. Brouncker: not on pp. 222 to 228 (other pages of Observ. LVIII not read on the images).
+- Hooke p. 226 rows 768 and 960, column 5: small superscripts; reading (7 1/4)/8 and (5 4/5)/8 agrees with the formula but the glyphs are at the limit of the image.
+- Mariotte: privilege, achevé d'imprimer: not found. 1676 edition: not found. Date of the Hubin tests: not printed. Full IMG check of all 232 pages for "Boyle": not done.
+- Towneley's own print on the hypothesis: not searched by me (task T2-P4 is outside the three sources).
+
+## 10. Sites and tools
+- archive.org (curl): djvu.txt, page_numbers.json, hOCR page index and search text, page images (`leafN_w1000`, full-size `leafN`): all opened. Power `nN` = `leaf(N+1)`; Hooke `nN` = `leafN`.
+- e-rara (curl): record page, IIIF manifest, IIIF images (1000 px) and the plain-text OCR pack `https://www.e-rara.ch/zut/download/ftpack/plain/4807324` (606 kB, poor OCR): all opened, HTTP 200.
+- Python with fractions, PIL: worked. No site refused.
+- Scripts (scratch folder): `findleaf.py` (OCR pattern to hOCR page index), `montage.py` (page images side by side), `check_power_hooke.py` (Power and Hooke checks), `check_mariotte.py` (all Mariotte cases), `fix_report.py` (report edits).
+
+## Measured-finding items (four per source)
+
+Power
+- equation (implicit, not printed): $AE \cdot BC_{seal} = AD \cdot (BC_{read} - BD)$; modern $p_0V_0 = pV$.
+- data: table p. 129 (above).
+- inference (author): "four Proportionals ... predemonstrate them, by calculation" (p. 130).
+- uncertainty inputs: readings to 0.01 division / 0.01 inch; standard varied up to "half an inch" over days (p. 123); temperature not measured; one run per condition; division length not stated.
+- computed (check_power_hooke.py): predicted AD with B = 27.4 top, 28.4 Barlow: Exp. 10 top 85.14 vs 84.75 (−0.45%); Exp. 10 Barlow 85.70 vs 83.8 (−2.21%); Exp. 11 top 18.21 vs 17.8 (−2.27%); Exp. 11 mountain air at Barlow (sealed at 27.4, read at 28.4) 17.50 vs 17.35 (−0.87%); valley air 17.78 vs 17.58 with BD = 14.02 (−1.10%), 18.00 vs 17.58 with BD = 14.2 (−2.33%). Implied barometer B = AD·BD/(AD − AE) if sealing and reading at the same place: 27.58 (top, long), 29.34 (Barlow, long), 28.04 (top, lesser), 28.73 (valley, 14.02).
+
+Hooke
+- equation: E = B − h; hypothesis E·V = const (p. 226 col. 5 = 29·24/V).
+- data: tables pp. 224, 226.
+- inference: "reciprocal ... or at least very neer" (p. 227).
+- uncertainty inputs: B "neer thirty" (p. 223) and "nine and twenty" (p. 225); fractions to 1/16 to 1/27 inch; capillary depression noted, not entered; temperature "temper, natural for the Day"; repeated trials "over and over again" (p. 225) but one number per row.
+- computed: p. 224, product strength × expansion 29.04 to 30.22 for h ≤ 22; 32.33 to 46.50 for h = 24 to 27. p. 226, observed/hypothesis 0.862 to 1.003.
+
+Mariotte
+- equation: $V_{dil}/V_0 = 28/(28-h)$; compression $(28+m)/28 = V_0/V$.
+- data: 12 1/2 → 25 at 14; 24 → 32 at 7; bent tube 12 → 8, 6, 4, 3 at 14, 28, 56, 84.
+- inference: "regle certaine ou loy de la nature" (p. 27).
+- uncertainty inputs: none printed; barometer assumed 28 "precisement"; "aprés quelques balancemens"; no temperature; no divisions.
+- computed: every case exact (check_mariotte.py).
+
+## REPORT 6.3 Step 6, chapter 1: lives, timeline 1655 to 1680, ties, images (agent s6-lives (sonnet); file `ch01-lives.md`, 67081 bytes)
+
+STATUS: COMPLETE
+
+# ch01-lives: lives, timeline, ties, images (agent s6-lives)
+
+Scratch folder: `~/AppData/Local/Temp/claude/s/627376477495/scratchpad/s6/lives/`
+Labels: IMG = compared with page image; OCR = machine text only; REC = record only; NO = not opened; SEC = extract of a secondary page (search tool), not IMG and not OCR (BRIEF rule 6).
+Dates are as printed. OS = Old Style (Julian, year from 25 March). "style not known" where the source gives no style.
+
+Page-leaf rules found by test (each tested on a known page):
+- Birch, Life of Boyle 1744 (Wellcome `b30523242`): printed page = image leaf - 12. Tested: leaf 123 = p.111, leaf 124 = p.112, leaf 62 = p.50, leaf 263 = p.251.
+- Waller 1705 (`b30454621_0001`): leaf 15 = p. iii, 16 = iv, 17 = v, 21 = ix, 23 = xi.
+- Birch, History of the Royal Society vol 1 (`bim_eighteenth-century_the-history-of-the-royal_birch-thomas_1756_1`): image leaf = printed page + 5. Tested: leaf 93 = p.88, 94 = p.89, 128 = p.123, 129 = p.124.
+- Birch, History vol 3 (`..._1756_3`): image leaf = printed page + 3. Tested: leaf 489 = p.486, 490 = p.487.
+- Boyle 1660 (`bim_early-english-books-1641-1700_new-experiments-physico-_boyle-robert_1660`): leaf 39 = p.(6), 40 = p.(7).
+- Boyle 1662 Defence (`bim_early-english-books-1641-1700_a-defence-of-the-doctrin_boyle-robert_1662`, own pagination): leaf 76 = p.63, 77 = p.64, 78 = p.65.
+- The Wellcome OCR gives text labels that are one leaf too high. Always confirm on the image.
+
+Printings: Boyle 1660 = first printing (Oxford, H. Hall). Defence 1662 = first printing (inside the second edition of New Experiments, 4to, London for Thomas Robinson, Oxford, 1662 per the catalogue text). Waller 1705 = first printing of the Posthumous Works (no earlier printing). Birch Life 1744 = first printing of the Life (a reprint later in the Works, 1772). Birch History 1756 to 1757 = first printing. Power 1664 = printing not identified (title page not viewed). Papin New Digester 1681 = first printing (Wellcome scan; title page year read as 1681 from the catalogue). Boyle Continuation Second Part, English = translation and reprint of the Latin of 1680 (English edition, Davis, Oxford, listed by archive.org as 1682).
+
+---
+
+## 1. Summary for the main agent
+
+Four marks per person. "Doc" = a document of the time states it.
+
+**Boyle**
+- whole life: FILLED. Early life (Philaretus via Birch, 1626/7 to 1644), working life (Stalbridge 1646 to 1650; Ireland 1652 to 1654; Oxford June 1654 to April 1668; London from April 1668), late life (1680 presidency refused; 1688 loss of papers; 1689 failing health; 1691 death). Most early-life pages are OCR; pp.50, 111, 112, 251 of Birch's Life are IMG.
+- setback: FILLED. (a) 1642 bills of exchange lost to Perkins, debt and two years at Geneva, home mid-1644 (Birch p.50, IMG). (b) Refuses holy orders 1660 (Birch pp.122 to 123, OCR). (c) 1688 loss of writings (OCR).
+- change: FILLED. Before 1642 he is a travelling son with a rich father; by mid-1644 the father is dead, Stalbridge has come to him and he is in debt (p.50 IMG). Oxford 1654 to London 1668 is a second change of place.
+- stakes: PARTLY. Documents state: the offer of Eton provost 1665 declined (OCR); the presidency of the Royal Society offered 30 Nov 1680 and declined because of the oath (p.251 IMG); the Clarendon advice to take orders refused (OCR). No document yet found that states a stake in the priority of the spring-of-air work. Not found.
+
+**Hooke**
+- whole life: FILLED for birth, school, Oxford, curator, Cutler lecture, City Surveyor, Secretary 1677, death 1702/3. Source Waller 1705 (pp. iii, v, ix, xi IMG; the rest OCR).
+- setback: FILLED. The watch patent talks broken off by one clause (Waller p.v, IMG); the Cutler salary lawsuit (OCR).
+- change: FILLED. 1655 to 1662 servant and assistant at Oxford, by Birch "lived with Mr. Boyle" (p.112 IMG); 12 Nov 1662 Curator of Experiments of the Royal Society (IMG); 11 Jan "1664" curator by office for life with Cutler salary (IMG).
+- stakes: FILLED. Share of patent profits above a sum and "to be publickly owned the Author and Inventor" (Waller p.v IMG); salary of the curator and fifty pounds a year of the Cutler lecture (IMG).
+- who paid Hooke at Oxford, and from when: NOT FOUND in an open document.
+
+**Towneley, Power, Mariotte, Linus, Brouncker:** short lives; marks not asked. Facts and flags in section 4.
+
+**Tie events with a quote (count: 9; section 7, E1, E2, E3, E5, E6, E7, E9, E10, E11).** With IMG quote: 7 (E1 Boyle-Hooke pump 1660; E2 Birch 1744 on Boyle-Hooke; E3 Boyle-Towneley; E5 Boyle-Hooke-Brouncker-Moray patent; E6 Moray-Boyle-Hooke curator; E9 Boyle-Hooke letter 1680, addressee to confirm; E10 Hooke-Papin). With OCR quote only: 2 (E7 Power-Towneley; E11 Boyle-Papin). E4 and E8 are not ties (judgement in print; dispute in one direction proved, two directions not complete).
+Judgement in print with a quote: Boyle on Brouncker (Defence p.64 IMG).
+Two-direction dispute Boyle-Linus: Linus 1661 names Boyle's machine and experiments (chapter titles, OCR); Boyle 1662 names Linus (title and text, SEC from the TCP text, and Defence OCR). Complete two-direction ties need Linus's own answer after 1662: NOT FOUND (the reply that the catalogue lists is by Gilbert Clerke, a different person).
+No tie found: Boyle-Mariotte, Hooke-Mariotte, Boyle-Linus personally, Hooke-Linus, Towneley-Linus.
+
+**Flags**
+1. Defence p.64: "he" who observed "the year before" is not named on the page. Do not say it is Hooke.
+2. "Linus" is the alias of the Jesuit Francis Line, who also used the alias Hall. The 1661 Tractatus is catalogued under "Hall, Francis" (archive.org).
+3. Mariotte's date for the law differs: Larousse and Universalis say 1676; the Dictionary of Scientific Biography says the Nature de l'air is 1679. Not opened by me. The chapter agent must check.
+4. Papin dates: documents give 1679 (Hooke introduces Papin, 22 May, IMG), 1680 (Latin edition) and 1681 (Papin's book). The brief's "1676 to 1679" window is not confirmed by any document I opened. Type H only.
+5. Hooke portrait: no authenticated portrait. The Commons "Portrait of a Mathematician" (Mary Beale) is disputed.
+6. Boyle's 1660 text puts the contrivance of the pump to Greatorex and Hooke together. Do not write "Hooke alone built it".
+7. Birch Life says Willis. The OCR says "Wilks". Use Willis (IMG).
+8. Waller's printed dates "11 Jan 1664" are OS; NS is 1665.
+9. Not opened by me, closed or in copyright: Hooke diary (1935), Hunter, Maddison, Hunter-Davis Works and Correspondence of Boyle.
+
+---
+
+## 2. Life sheet of Boyle
+
+Columns: date as printed | event | source and page | type | label | quote.
+
+| Date | Event | Source and page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 1626/7, St Paul's conversion day (25 Jan; style not given) | Born at Lismore, 14th child of Richard Boyle, Earl of Cork | Birch, Life 1744, from "Philaretus"; page from the OCR head, p.~2 (not compared) | R | OCR | not obtained |
+| childhood | Mother dies young; he stammers as a child | Birch Life, Philaretus | R | OCR | not obtained |
+| age 8, about four years | Eton under Sir Henry Wotton | Birch Life pp.~23 to 31 | R | OCR | not obtained |
+| after Eton | Stalbridge, tutor Mr Douch; then tutor Marcombes | Birch Life | R | OCR | not obtained |
+| 1641, mid-September | Leaves Geneva (about 21 months there) for Italy; Florence (Galileo), Rome | Birch Life | R | OCR | not obtained |
+| May 1642 | His father writes of the Irish rebellion and sends bills of exchange for 250 pounds; they pass through one Perkins, a citizen of London, who proves unfaithful. Boyle and his tutor are left without money, stay about two years at Geneva, in debt to Marcombes | Birch Life pp.49 to 50 | R (Birch prints Boyle's letter to the steward of Stalbridge and "Papers of Mr. Boyle's life, delivered by him to bishop Burnet") | IMG (p.50) | "we got safe into England towards the middle of the year 1644, where we found things in such confusion, that although the manor of Stalbridge were, by my father's decease, descended unto me, yet it was near four months before I could get thither." |
+| about 15 Sept 1643 | Earl of Cork dies at Youghal; brother Kinalmeaky killed | Birch Life p.~50 to 52 | R | OCR | not obtained |
+| 1644 | Lodges four months and a half with his sister Katharine, Viscountess Ranelagh | Birch Life p.50 | R | IMG | not obtained (see p.50 image) |
+| March 1645-6 to May 1650 | At Stalbridge | Birch Life p.52 | R | OCR | not obtained |
+| 1652 to 1654 (return about Aug 1653; in Ireland again by Jan 1653-4) | Ireland; anatomy with Petty; letter to Mr Mallet at Poynington (Bristol, Sept 1653) on questionable Stalbridge grants by the steward Mawdesley | Birch Life pp.~107 to 108 | R | OCR | not obtained |
+| "latter end of June, 1654" | Goes to reside at Oxford; lodges with Mr Crosse, an apothecary; stays "for the most part till April 1668" | Birch Life pp.110 to 111 (leaf 121 downloaded, not viewed) | R | OCR | "in the latter end of June, 1654, he went to reside at Oxford" (OCR; word for word not compared) |
+| 1658 or 1659 | The air pump "was perfected for him ... by the very ingenious Mr. Robert Hooke, after he had seen a contrivance for that purpose by Mr. Graterix, which was too gross to perform any great matters" | Birch Life p.111 | R (1744) | IMG | "was perfected for him, in 1658 or 1659, by the very ingenious Mr. Robert Hooke, after he had seen a contrivance for that purpose by Mr. Graterix, which was too gross to perform any great matters" |
+| 1658 or 1659 | Hooke "then lived with Mr. Boyle, whom he assisted in chemistry, having been recommended to him by Dr. Willis" | Birch Life p.112 | R | IMG | "Mr. Hooke, who was afterwards professor of geometry in Gresham college, and doctor of phyfic, then lived with Mr. Boyle, whom he assisted in chemistry, having been recommended to him by Dr. Willis the physician, whom he had before served in the same capacity" (footnotes cite Waller's Life of Hooke p.3 and Ward's Lives p.170) |
+| 1659 | Pays a stipend of 50 pounds a year to Dr Robert Sanderson | Birch Life p.122 | R | OCR | not obtained |
+| 1660 | New Experiments Physico-Mechanical, Oxford, H. Hall, written by way of letter to Charles, Lord Viscount Dungarvan; names Hooke as helper in the pump | Boyle 1660 pp.(6) to (7) | D | IMG | see section 7, event E1 |
+| 1660 (Restoration) | Clarendon urges him to take holy orders; he refuses: "that it was their trade, and that they were paid for it" (per Burnet) | Birch Life pp.122 to 123 | R | OCR | "that it was their trade, and that they were paid for it" (OCR) |
+| before July 1662 | Towneley "was pleased to inform me" of his hypothesis on the spring of air; shows Boyle the beginning of a draft | Boyle, Defence 1662, p.63 | D | IMG | see E3 |
+| 15 July 1662 | Named a member of the council in the charter of the Royal Society | Birch, History vol 1, p.88 | D (Birch prints the minutes) | IMG | "ROBERT BOYLE esq;" in the list of the council |
+| 12 Nov 1662 | Receives the thanks of the Society for dispensing with Hooke for their use | Birch History vol 1 p.124; Waller p. ix | D | IMG | see E6 |
+| 1665 | Nominated provost of Eton; declines. Oldenburg to Boyle 29 Aug 1665; Dr Beale to Boyle 7 Sept 1665 | Birch Life pp.149 to 150 | R | OCR | not obtained |
+| April 1668 | Settles in London in the house of his sister Ranelagh in Pall Mall | Birch Life p.110 to 111 | R | OCR | "continued there for the most part till April 1668, when he settled at London in the house of his sister Ranelagh in Pall-Mall" (OCR) |
+| 30 Nov 1680 (St Andrew's day; style not given) | Chosen president at the annual election of the Royal Society | Birch Life p.251 | R | IMG | see E9 |
+| "Pall-Mall, Dec. 18, 1680" | Letter declining the presidency because of the oath | Birch Life p.251 | R | IMG | "Though since I last saw you, I met with a lawyer ... I must humbly beg the Royal Society to proceed to a new election" (the quote is cut by an ellipsis; the full wording is on image `img/life_263.jpg`) |
+| May 1688 | Advertisement on the loss of many of his writings; complaints of plagiarism | Birch Life p.265 | R | OCR | not obtained |
+| 1689 | Decaying health; resigns as governor of the New England Corporation; letter to Le Clerc 30 May 1689 | Birch Life p.271 | R | OCR | not obtained |
+| 1689 to 1691 | Stone of the kidney; visits limited to two days a week; failing eyesight; letter to Dr Turberville 8 Oct 1691 | Birch Life pp.273, 283 | R | OCR | not obtained |
+| 23 Dec 1691 | Sister Ranelagh dies | Birch Life p.~285 | R | OCR | not obtained |
+| Wednesday 30 Dec 1691, three quarters of an hour after twelve at night | Boyle dies, aged 64 | Birch Life p.285 (leaf 297 downloaded, not viewed) | R | OCR | not obtained |
+| (all life) | Never married. Birch: "it does not appear from any of his papers" that he thought of it. Burnet's memorandum: he abstained "at first out of policy, afterwards more philosophically" | Birch Life pp.289 to 291 | R | OCR | words are from OCR; not compared |
+| (late life) | Simple diet for more than thirty years | Birch Life p.289 | R | OCR | not obtained |
+
+Age check (script `age_check.py`): born 25 Jan 1627 (taking "1626-7" as 1627 NS), died 30 Dec 1691: 64 years 11 months 5 days. Birch prints "aged 64". Consistent. If the birth year were 1626 the age would be 65 years 11 months. The printed age 64 supports 1626/7 = 1627 NS.
+
+### Four marks of Boyle, with the rows that fill them
+- whole life: rows 1626/7 to Dec 1691 above.
+- setback: May 1642 to mid-1644 (IMG); 1660 refusal of orders (OCR); May 1688 loss of writings (OCR).
+- change: mid-1644 (father dead, Stalbridge inherited, in debt; IMG) against 1641 (travelling in Italy on his father's money, OCR); Oxford 1654 against London 1668.
+- stakes: 1665 Eton (OCR); 30 Nov and 18 Dec 1680 presidency (IMG); no stake in the priority of the air work found in the pages I opened.
+
+---
+
+## 3. Life sheet of Hooke
+
+Source: Waller, "The Life of Dr. Robert Hooke", in Posthumous Works, 1705 (first printing). Waller is a later recollection (Waller knew Hooke; type R). Hooke's own notes, as Waller quotes them, are type D by Waller's report.
+
+| Date | Event | Source and page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 18 July 1635 (style not given) | Born at Freshwater, Isle of Wight | Waller pp.1 to 2 (the OCR head places it before p. iii) | R | OCR | not obtained |
+| 1653 | To Oxford; servitor of Christ Church "to one Mr. *Goodman*" | Waller p. iii | R | IMG for p. iii (the Goodman line is OCR) | not obtained |
+| about 1655 | Oxford meetings of the experimental group | Waller | R | OCR | "about the Year 1655" (OCR) |
+| 1656 or 57 | Contrives a way to continue the pendulum; applies to Dr Ward | Waller p. iv | R | IMG | "in the Year 1656, or 57, I contriv'd a way to continue the motion of the Pendulum" |
+| 1658, or 9 | Contrives and perfects the air pump for Boyle after seeing Greatorex's | Waller p. iii | R (Hooke's own words, as Waller prints them) | IMG | "in 1658, or 9, I contriv'd and perfected the Air-pump for Mr *Boyle*, having first seen a Contrivance for that purpose made for the same honourable Person by Mr. *Gratorix*, which was too gross to perform any great matter." |
+| about 1658 to 1660 | Sent to London by Boyle for the barrel and other parts | Waller p. iv | R | IMG | "The Draught of this Air-pump and all its parts, as it was after Publish'd by Mr. *Boyle*, I have now by me defign'd by Mr. *Hooke*, and I have heard him say, he was then sent to *London* by Mr. *Boyle* to get the Barrel and other parts for that Engine which could not be made at *Oxford*." (the words are Waller's, not Hooke's) |
+| 1658 to 1660 | Tells friends, "particularly Mr. Boyle", that he has the invention for the longitude by springs and asks their assistance "to my advantage" | Waller p. iv | R (Hooke's note) | IMG | "I acquainted divers of my Friends, and particularly Mr. *Boyle*, that I was possest of such an Invention, and crav'd their Assistance for improving the use of it to my advantage." |
+| "Immediately after his Majesty's Restoration" (1660) | Boyle acquaints Brouncker and Moray; they advise a patent | Waller p. iv to v | R (Hooke's note) | IMG | "Immediately after his *Majesty*'s Restoration, Mr. *Boyle* was pleased to acquaint the Lord *Brouncher* and Sir *Robert Moray* with it, who advis'd me to get a Patent for the Invention, and propoun-ded very probable ways of making considerable advantage by it." |
+| 1660 (after) | Draft agreement between Brouncker, Boyle, Moray and Hooke; profits "not exceeding 6000 l."; Hooke has shares above that sum and is "to be publickly owned the Author and Inventor thereof"; patent warrant drafted by William Morrice for 14 years | Waller p. v | R | IMG | "a Draught of an Agreement between the Lord *Brouncher*, Mr. *Boyle*, and Sir *Robert Moray*, with *Robert Hooke* Master of Arts" (the fractions are printed as small symbols; not transcribed) |
+| 1676 (Heliscopes postscript) | Treaty "had been finally concluded for several Thousand Pounds, had not the inserting of one Clause broke it off"; the clause gave others who improved on his principles the benefit "and not I" | Waller p. v | R (Hooke's own words in print, 1676) | IMG | words as above; the clause quote is from the p. v image |
+| "about 1662, or 1663" | M.A. | Waller p. iii | R | OCR | not obtained |
+| 5 Nov 1662 (style not known) | Moray proposes "a Person that was willing to be entertain'd as a Curator" | Waller p. ix; Birch History vol 1 p.123 | D | IMG | "Sir *Robert Moray* propos'd a Person that was willing to be entertain'd as a Curator by the Society, offering to furnish them every day when they met, with three or four considerable Experiments" |
+| 12 Nov 1662 | Hooke accepted; Boyle thanked; Hooke to come and sit among them | Waller p. ix; Birch vol 1 p.124 | D | IMG | see E6 |
+| 27 June 1664 | Hooke put to the scrutiny | Waller p. xi | R | IMG | not obtained (date line read from image) |
+| 11 Jan "1664" (OS; 1665 NS) | "elected and made Curator by Office for Life, with an additional Salary to Sir John Cutler's Annuity" | Waller p. xi | R | IMG | "elected and made Curator by Office for Life, with an additional Salary to Sir John Cutler's Annuity" |
+| (about 1664) | Cutler lecture, stipend "of fifty Pounds during Life" | Waller p. xi | R | IMG | "of fifty Pounds during Life" |
+| 1665 | Micrographia (title page year 1665 from the Commons record; the book not opened by me) | Commons file "Micrographia title page.gif", National Library of Wales | D | REC | not obtained |
+| 1665 plague | The Society breaks up until 14 March "166½" | Waller p. xi | R | IMG | not obtained |
+| 1666 | Great Fire; City Surveyor | Waller | R | OCR | Waller: "In this Employment he got the most part of that Estate" (OCR) |
+| Oct 1677 | Made Secretary of the Royal Society after Oldenburg | Waller | R | OCR | not obtained |
+| 18 July 1696 | Cutler salary suit determined in Chancery | Waller | R | OCR | not obtained |
+| 3 March 1702/3 | Dies aged 67 years 7 months 13 days; buried St Helen's; no will; iron chest with gold and silver found | Waller pp.xxvi onward | R | OCR | not obtained |
+| (character) | Waller: at first "very communicative", later "close and reserv'd" through "some Accidents" | Waller | R | OCR | not obtained (OCR words) |
+
+Age check (`age_check.py`): 18 July 1635 to 3 March 1703 = 67 years 7 months 13 days. Waller prints the same. The check holds.
+
+### Four marks of Hooke
+- whole life: birth 1635 to death 1702/3; all rows above.
+- setback: the patent treaty broken off by a clause (IMG, p. v); Cutler salary lawsuit (OCR); the 1676 and 1677 election quarrel with Brouncker (SEC from MacTutor: "Lord Brouncker in great passion, raved and went out", 18 Oct 1677, from Hooke's diary; type D by the diary, but the diary is in copyright and I opened only the secondary quote).
+- change: servant and assistant at Oxford to Curator of Experiments (12 Nov 1662 IMG) to Curator for life (Jan "1664" IMG).
+- stakes: patent shares and public credit as author (p. v IMG); curator salary and Cutler fifty pounds (p. xi IMG).
+- who paid Hooke at Oxford: NOT FOUND. Birch says "lived with Mr. Boyle" (IMG). Waller p. iv says Boyle sent him to London. No document states a wage.
+
+---
+
+## 4. Short lives
+
+### Richard Towneley (1629 to 1707)
+| Date | Event | Source | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 1629 | Born at Towneley Hall near Burnley, Lancashire; eldest son of Charles Towneley (killed at Marston Moor, 1644); Catholic family | DSB entry via Encyclopedia.com and Galileo Project | H | SEC | not obtained |
+| 1653 | With Henry Power, repeats Pascal's experiment on Beacon Hill, Halifax | Roddy, Trans. Hist. Soc. Lancs. & Cheshire 172 (secondary) | H | SEC | Power's words as quoted there: "the first hint was given us by those acute and singularly accomplished gentlemen of Towneley Hall" (the same sentence is in Power 1664, OCR) |
+| 1660 to 1661 | Experiments at Towneley Hall with Power and brothers John and Charles and George Kemp | Power 1664 Ch. VIII (OCR) | D | OCR | "Additional Experiments made at Townley-Hall, in the years 1660. and 1661. by the advice and assistance of that Heroick and Worthy Gentleman, RICHARD TOWNLEY, Esq; and those Ingenious Gentlemen Mr. John, and Mr. Charles Townley, and Mr. George Kemp." |
+| before 1662 (date not printed) | Informs Boyle of his hypothesis on the air's spring; shows Boyle the beginning of a draft | Boyle, Defence p.63 | D | IMG | E3 |
+| 15 April 1672 | Letter to Oldenburg on thermometers in a coal pit | Birch History vol 3 (leaf 51) | D | OCR | not obtained |
+| 22 Jan 1707 | Dies at York | DSB via Encyclopedia.com | H | SEC | not obtained |
+Spelling: Boyle prints "Townley" and "Townely"; Power prints "Townley"; DSB prints "Towneley".
+
+### Henry Power (c.1623 to 1668)
+| Date | Event | Source | Type | Label | Quote |
+|---|---|---|---|---|---|
+| c.1623 (JT Hughes: 1626) | Born, probably Annesley, Nottinghamshire (Venn); father William Power of Multore Hall near Halifax | Royal Society Collections record NA6761 (SEC) | H | SEC | not obtained |
+| BA 1644, MA 1648, MD 1655 | Christ's College, Cambridge | same | H | SEC | not obtained |
+| 1 July 1663 | Elected Fellow of the Royal Society; proposer Wilkins | same | H | SEC | not obtained |
+| 24 March 1661 (style not known) | Letter from Halifax read at the Royal Society | Birch History vol 1 p.~81 (leaf 87) | D | OCR | not obtained |
+| 27 April (1661) | Torricellian experiment at Pendle Hill (church porch and beacon on the summit) | Power 1664 Ch. VIII, Exp. 9 | D | OCR | "April 27. (1661.) we tryed the Torricellian-Experiment in the Porch at the new Church in Pendle" |
+| 1 Aug 1661 (style not known) | Preface of Experimental Philosophy dated "From New-Hall, near Hallifax" | Power 1664 | D | OCR | not obtained |
+| 15 Oct 1661 | Weather-glass experiment on Halifax Hill | Power 1664 | D | OCR | not obtained |
+| 14 Sept 1661 | Royal Society registrar writes to Towneley and Power that Boyle liked their experiments | Roddy (secondary) | H | SEC | quoted there: "some of your last experiments have donne Mr. Boyle a kindnesse" (quote from a secondary page, not obtained from the letter) |
+| 1664 | Experimental Philosophy published; moves practice to Wakefield | RS record | H | SEC | not obtained |
+| 23 Dec 1668 | Buried at All Saints, Wakefield; died at New Hall near Elland | RS record | H | SEC | not obtained |
+Power names Boyle as "doubly Honourable" and refutes Linus by name with Boyle's experiments (OCR; class: judgement in print and use of work). The Power-Boyle personal tie (letters) is not found in an open document.
+
+### Edme Mariotte (born about 1620; died Paris 12 May 1684)
+- Facts (SEC, Dictionary of Scientific Biography via Encyclopedia.com; also BnF record, Larousse): birth date and place unknown ("Dijon?, about 1620"); title seigneur de Chazeuil; prior of Saint-Martin-sous-Beaune (BnF); Academy of Sciences member from 1666 or 1668 (sources differ: DSB "shortly after its formation in 1666"; BnF "1668-1684"; Dijon academy "vraisemblablement des 1666"); letter on the blind spot sent from Dijon, 1668; lived in Paris from the 1670s; died 12 May 1684.
+- Works: Traite du mouvement des eaux (1700, posthumous). Discours de la nature de l'air: DSB 1679; Larousse and Universalis give 1676 for the gas-compression law. Flag 3.
+- Tie to Boyle: the DSB says that Mariotte's work "omits the name of the author on whom Mariotte clearly had relied most heavily, in this case Robert Boyle" and "in the essay Mariotte gives no credit to Boyle" (SEC). That is a historian's statement (H), not a document of tie. His work "was known to the Royal Society and was cited by Newton" (SEC).
+- No tie found with Boyle or Hooke. Searched: Birch History vols 1 to 3 text for "Mariot" (nothing); DSB entry (no letter named); my Latin and English Boyle pages did not name him. Not searched: Phil Trans index; Oldenburg correspondence (closed).
+- Opened: `traitdumouvemen01marigoog` (1700, OCR) searched for Boyle, Hooke, Angleterre: no Boyle or Hooke found (Angleterre appears only in a wind passage). This is a reprint-era book and cannot carry a 1660 to 1679 claim.
+
+### Franciscus Linus = Francis Line, alias Hall (1595 to 1675)
+- SEC (Wikipedia, citing the Dictionary of National Biography): born 1595, probably London or Buckinghamshire; Society of Jesus 1623; priest 1628; four vows 20 Aug 1640; professor of Hebrew and mathematics at Liege; English mission about 1656; London district 1659; Lancashire district 1665; the dial in the king's garden at Whitehall set up 24 July 1669; again at Liege 1672; died 15 Nov 1675 (the page also prints 25 Nov NS; the two dates differ: flag).
+- Tractatus de Corporum Inseparabilitate, London, 1661. Opened (`bim_early-english-books-1641-1700_tractatus-de-corporum-in_hall-francis_1661`, 209 leaves; first printing). Leaf 2 (IMG): dedication to "HENRICO, Marchioni DORCESTRIAE, Comiti de KINGSTON, Vice-Comiti NEWARK, Domino PIERREPOINT, &c. REGIAE MAJESTATIS a Consiliis Privatis". Leaf 14 (OCR, table of contents): "XVI. De Machina Boyliana, ejusque Descriptione" and chapter XVIII "De Experimentis Boylianis". Leaf 111 and 120 (OCR): the chapter heads. The text does not use "Boyle" in the pages I could read well; the OCR is poor.
+- Reply: DNB (SEC) lists a reply by Gilbert Clerke, Tractatus de Restitutione Corporum (London, 1662) and Boyle's Defence (1662). Linus's own answer to Boyle: NOT FOUND.
+- Phil Trans vol 10 (26 Sept 1675 per Wikipedia citing DNB): "Some Optical Assertions Concerning the Rain-Bow, Transmitted by the Learned Franciscus Linus from Liege" (archive.org `jstor-101665`, metadata only, REC; the text is not served). Linus transmitted his paper to the Royal Society. Class: tie with the Society (a transmitted paper, printed). No quote.
+- Phil Trans ix p.217 (letter of 6 Oct 1674 on Newton's colour theory): SEC, out of scope.
+- Portrait: none found.
+
+### William Brouncker (about 1620 to 5 April 1684)
+- SEC (MacTutor; Scott and Hartley, Notes and Records 1960; Breathnach 2006): born 1620 (a guess by historians), probably Castlelyons, Cork; Oxford at sixteen; M.D. Oxford 23 Feb 1647 (OS 1646); Gresham meeting 28 Nov 1660 (MacTutor); Chancellor to Queen Catherine 1662; President of the Royal Society 1662 to 1677; Pepys's diary is the main source; elected successor Sir Joseph Williamson, Nov 1677; died 1684.
+- 15 July 1662 (IMG, Birch History vol 1 p.88): "a charter passed on the 15th of July 1662, for the incorporation of the society under the title of the Royal Society, and appointing WILLIAM lord BROUNCKER the first president, and Sir ROBERT MORAY, knt. ROBERT BOYLE esq; ..." Brouncker is named first president; Boyle is a member of the council.
+- Brouncker reports to the Society that the solicitor general Sir Heneage Finch refused his fees for the charter bill (p.88 IMG).
+- 12 Nov 1662 (IMG, p.124): "The lord viscount Brouncker moved, that the experiments concerning the measure of the first velocity of bodies might be prosecuted ... His lordship was desired to be curator of that experiment." and his "solution of Dr. Goddard's third experiment was read" (the Torricelli cane, hung weight).
+- Boyle-Brouncker: Boyle, Defence p.64 (IMG), names "the Lord Brouncker" for trials on the dilatation of air (judgement in print and use of work). Waller p.v (IMG): Boyle acquaints Brouncker with Hooke's invention (tie; see E5). Boyle named with Brouncker in the Hooke patent agreement (E5).
+- Hooke-Brouncker: patent agreement (E5, IMG); falling-out 1675 to 1677 (SEC, MacTutor quoting Hooke's diary; Hooke's diary closed).
+
+---
+
+## 5. Papin (tie with Boyle only)
+
+Documents found:
+- Boyle, "A Continuation of New Experiments Physico-Mechanical ... The Second Part", English, printed for Richard Davis, Oxford (archive.org `bim_early-english-books-1641-1700_a-continuation-of-new-ex_boyle-robert_1682`; the preface is "The Preface to the Latine Edition"). OCR only, not compared. Reprint or translation of the Latin of 1680.
+  - A French tract on the preservation of fruits "was brought unto me by Monsieur Papin, who had joined his Pains with the eminent Monsieur Christian Hugenius" (OCR).
+  - Papin "came out of France into England but a little before, in hopes to obtain some Place here" and Boyle was inclined "at my cost, to gratifie his Curiosity" (OCR).
+  - Papin had "a Pneumatick-pump of his own"; Boyle let him use it (OCR).
+  - "as some of these later Experiments were propounded for Tryal by Monsieur Papin" (OCR).
+  - Papin wrote the Memorials in French, which were turned into Latin; Boyle "was very willing, that he should use his own method" (OCR).
+- Papin, A New Digester (1681; Wellcome `b30330245`; dedicated to the Royal Society). OCR only:
+  - "Some Experiments of the screwed Balneum Mariae have already been printed in the second continuation of the Physico-mechanical Experiments of the Honourable R. Boyle put forth this year 1680".
+  - "as soon as this came into my mind by making some Experiments about Compression for Mr. Boyle"; "I have heard from Mr. Boyle"; "Mr. Boyle having given me some Copal Gum".
+- Hooke-Papin, Royal Society minutes (Birch History vol 3, IMG): see E10.
+- The dates in the documents: 22 May 1679 (Papin at the Society), 1680 (Latin edition; Papin's book says "this year 1680"), 1681 (Papin's book). The "1676 to 1679" window of the map: NOT confirmed by any document. The tie Boyle-Papin is shown by documents with no day: employment or help, and a pump lent. Type D (Boyle and Papin write of each other). Class: tie (assistance, use of pump), both directions in print.
+- The preface page of the Continuation is OCR only. Compare it to the image before the chapter uses a quote from it.
+
+---
+
+## 6. Chapter timeline, 1655 to 1680
+
+| Date | Act | Source and page | Type | Label |
+|---|---|---|---|---|
+| 1653 | Power and Towneley repeat Pascal on Beacon Hill (Roddy) | Roddy 2020 article | H | SEC |
+| June 1654 | Boyle goes to Oxford | Birch Life pp.110 to 111 | R | OCR |
+| about 1655 | Oxford meetings; Hooke in the group | Waller | R | OCR |
+| 1656 or 57 | Hooke's pendulum | Waller p. iv | R | IMG |
+| 1658 or 9 | Hooke perfects the air pump for Boyle | Waller p. iii; Birch Life p.111 | R | IMG |
+| 1660 | Boyle, New Experiments Physico-Mechanical, Oxford; Hooke named | Boyle 1660 p.(7) | D | IMG |
+| 28 Nov 1660 | Brouncker at the Gresham meeting that founds the Society | MacTutor | H | SEC |
+| 1660 | Patent agreement drafted (Brouncker, Boyle, Moray, Hooke); year after the Restoration, exact date not printed | Waller p. v | R | IMG |
+| 1660 to 1661 | Power and Towneley experiments at Towneley Hall | Power 1664 Ch. VIII | D | OCR |
+| 24 March 1661 | Power's letter read at the Royal Society | Birch vol 1 p.~81 | D | OCR |
+| 27 April 1661 | Power and Towneley at Pendle Hill | Power 1664 | D | OCR |
+| 1 Aug 1661 | Power's preface dated at New Hall | Power 1664 | D | OCR |
+| 14 Sept 1661 | RS registrar writes to Towneley and Power | Roddy | H | SEC |
+| 15 Oct 1661 | Power's weather-glass on Halifax Hill | Power 1664 | D | OCR |
+| 1661 | Linus, Tractatus de Corporum Inseparabilitate | catalogue and leaf 2 | D | IMG (dedication only) |
+| 1662 (before July; not printed) | Towneley informs Boyle; shows Boyle a draft | Defence p.63 | D | IMG |
+| 14 July 1662 NS | Huygens writes to Moray with objections touching Boyle's Defence | Birch vol 1 (leaf 108) | D | OCR |
+| 15 July 1662 | Charter: Brouncker first president; Boyle on council | Birch vol 1 p.88 | D | IMG |
+| 1662 | Boyle, Defence against Linus (and Hobbes), in the second edition, London for Robinson, Oxford | Defence title (TCP text) | D | SEC for the title; IMG for pp.63, 64 |
+| 5 Nov 1662 | Moray proposes a curator | Birch vol 1 p.123; Waller p. ix | D | IMG |
+| 12 Nov 1662 | Hooke accepted, Boyle thanked; Brouncker moves experiment on velocity | Birch vol 1 p.124; Waller p. ix | D | IMG |
+| 27 June 1664 | Hooke put to the scrutiny | Waller p. xi | R | IMG |
+| 1664 | Power, Experimental Philosophy | RS record | H | SEC |
+| 11 Jan "1664" OS | Hooke curator for life | Waller p. xi | R | IMG |
+| 1665 | Hooke, Micrographia | Commons record | D | REC |
+| 1665 | Boyle declines Eton | Birch Life pp.149 to 150 | R | OCR |
+| 1665 | Plague; Society breaks up to 14 March "166½" | Waller p. xi | R | IMG |
+| 1666 | Mariotte enters the Paris Academy (or 1668; sources differ) | DSB; BnF | H | SEC |
+| 1668 | Mariotte's letter from Dijon on the blind spot | DSB | H | SEC |
+| April 1668 | Boyle moves to Pall Mall, London | Birch Life pp.110 to 111 | R | OCR |
+| 15 April 1672 | Towneley to Oldenburg on thermometers | Birch vol 3 (leaf 51) | D | OCR |
+| 6 Oct 1674 | Linus letter on Newton's colours (Phil Trans ix p.217) | Wikipedia citing DNB | H | SEC |
+| 1675 | Linus, rainbow paper, Phil Trans x (26 Sept per DNB) | archive.org metadata | D | REC |
+| 15 Nov 1675 | Linus dies at Liege | DNB via Wikipedia | H | SEC |
+| 1676 | Hooke's Heliscopes postscript on the patent treaty | Waller p. v | R | IMG |
+| 1676 or 1679 | Mariotte's air essay (sources differ) | Larousse; DSB | H | SEC |
+| 18 Oct 1677 | Hooke records Brouncker "in great passion" at the Society | MacTutor quoting Hooke's diary | D (diary) | SEC |
+| Oct and Nov 1677 | Hooke Secretary; Williamson succeeds Brouncker as president | Waller; MacTutor | R/H | OCR/SEC |
+| 22 May 1679 | Hooke introduces Papin to the Society | Birch vol 3 p.486 (minutes of 22 May read on p.487) | D | IMG |
+| 29 May 1679 | Papin shows softened calves' feet and liquors | Birch vol 3 pp.486 to 487 | D | IMG |
+| 1679 (later) | Council pays Papin 18 pence per letter; Hooke offers 20 pounds a year and lodging at Gresham College | Birch vol 3 (leaves 495, 508) | D | OCR |
+| 1680 | Boyle, Continuation, Second Part (Latin); Papin helper | Boyle Continuation preface | D | OCR |
+| 30 Nov 1680 | Boyle chosen president | Birch Life p.251 | R | IMG |
+| 18 Dec 1680 | Boyle's letter declining, to Hooke | Birch Life p.251 | R | IMG |
+| 1681 | Papin, A New Digester | Papin | D | OCR |
+
+---
+
+## 7. Tie events
+
+### E1. Boyle - Hooke: the pump, 1660 (class: tie, employment or assistance)
+- date, place: before 1660 printing; Oxford (Boyle's rooms; Hooke "was with me when I had these things under consideration").
+- act: Boyle puts two men, Mr G. (Greatorex) and Hooke, to contrive an air pump that need not be kept under water.
+- source: Boyle, New Experiments Physico-Mechanical, Oxford, H. Hall, 1660, pp.(6) to (7). Type D. First printing. Label IMG.
+- quote (page (6) ends, (7) begins): "Wherefore to remedy these Inconveniences, I put both Mr. *G.* and *R. Hook* (who hath also the Honor to be known to your Lordship, and was with me when I had these things under consideration) to contrive some Air Pump, that might not, like the other, need to be kept under water (which on divers occasions is inconvenient) & might be more easily manag'd: And after an unsuccessful tryall or two of ways propos'd by others, the last nam'd Person fitted me with a Pump, anon to be describ'd." (the page 6 ends at "both Mr. *G.* and"; italics as in the image)
+- competing accounts: Hooke (Waller p. iii) says he "contriv'd and perfected" it after seeing Greatorex's too-gross design; Birch 1744 p.111 says "perfected for him, in 1658 or 1659". The three agree that Greatorex's came first and Hooke's was the working one. Boyle's text says he set the task and was present.
+
+### E2. Boyle - Hooke: assistance in chemistry and the pump (Birch 1744) (tie, employment)
+- source: Birch Life p.111 to 112. Type R. Label IMG. Quote in section 2.
+- Birch cites Waller's Life of Hooke p.3 and Ward's Lives p.170; so the account is built from Waller. The footnotes tell the reader that it is a secondary account.
+
+### E3. Boyle - Towneley (tie; information to Boyle and showing of a draft)
+- date: not printed. Before the 1662 Defence. Place: not printed ("by reason of the great distance betwixt our places of residence").
+- source: Boyle, Defence 1662, own pagination p.63, first printing. Type D. Label IMG (leaf 76).
+- quote: "that ingenious Gentleman Mr. *Richard Townely* was pleased to inform me, that having by the perusal of my *Physico-Mechanical* Experiments been satisfied that the Spring of the Air was the cause of it, he had endeavoured (and I wish in such attempts other ingenious men would follow his example) to supply what I had omitted concerning the reducing to a precise estimate how much Air dilated of it self loses of its Elastical force, according to the measures of its Dilatation. He added, that he had begun to set down what occurred to him to this purpose in a short Discourse, whereof he afterwards did me the favour to shew me the beginning, which gives me a just Curiosity to see it perfected." The quote starts in the middle of a sentence. The printed sentence begins "I had not reduc'd the tryals I had made about measuring the Expansion of the Air to any certain *Hypothesis*, when that ingenious Gentleman Mr. *Richard Townely* was pleased to inform me". Boyle says here that his own trials were not yet reduced to a hypothesis when Towneley informed him (IMG, p.63).
+- is it a meeting or a letter: NOT STATED on p.63. "was pleased to inform me", "did me the favour to shew me the beginning". The words "by reason of the great distance betwixt our places of residence" show that Boyle and Towneley did not live near each other.
+- competing accounts: Roddy (SEC) says that Power's letters and the Society's registrar passed Towneley's work to Boyle; that route is not in Boyle's words.
+
+### E4. Boyle - Brouncker (class: judgement in print and use of work)
+- source: Boyle, Defence p.64 (leaf 77), IMG.
+- quote: "...And so did (as their Author was pleased to tell me) some Tryals made about the same time by that Noble *Virtuoso* and eminent Mathematician the Lord *Brouncker*, from whose further Enquiries into this matter, if his occasions will allow him to make them, the Curious may well hope for something very accurate."
+- "their Author" is an unnamed person; "he told me he had the year before ... made Observations to the same purpose ... in agreement with Mr. Townley's Theory". Identity: NOT NAMED on the page. Not to be called Hooke.
+- class: judgement in print of Brouncker's trials and a report of them to Boyle by a third person. Not a tie.
+
+### E5. Boyle - Brouncker - Moray - Hooke: the watch patent (tie, joint agreement)
+- source: Waller, Life of Hooke, p. iv to v, 1705. Type R (Waller prints Hooke's notes; Waller reports that he found the draft among Hooke's papers). Label IMG. Quotes in section 3.
+- "Waller found 'a Draught of an Agreement between the Lord *Brouncher*, Mr. *Boyle*, and Sir *Robert Moray*, with *Robert Hooke* Master of Arts'." The draft is not seen by me.
+- outcome: the treaty did not close; Hooke's Heliscopes postscript (1676) says one clause broke it off.
+- competing accounts: none opened. The sums ("not exceeding 6000 l." and the fraction above it) are printed with symbols: not transcribed; no Fraction recomputation possible.
+
+### E6. Moray - Boyle - Hooke - Royal Society: the curator (tie, employment)
+- date: 5 Nov 1662 proposal; 12 Nov 1662 acceptance (style not known).
+- source: Birch, History of the Royal Society vol 1, 1756, pp.123 to 124 (first printing, IMG); Waller 1705 p. ix (IMG).
+- quotes (p.123): "Sir ROBERT MORAY proposed a person willing to be employed as a curator by the society, and offering to furnish them every day, on which they met, with three or four considerable experiments, and expecting no recompence till the society should get a stock enabling them to give it." / "The proposition was received unanimously, Mr. ROBERT HOOKE being named to be the person." / "*November* 12." (p.123 is the page that precedes the heading November 12; the 5 Nov date is from Waller p. ix, not read on p.123.)
+- quote (p.124): "Sir ROBERT MORAY proposed Mr. HOOKE as a curator of experiments to the society; who being unanimously accepted of, it was ordered, that Mr. BOYLE should have the thanks of the society for dispensing with him for their use; and that Mr. HOOKE should come and sit amongst them, and both bring in every day of the meeting three or four experiments of his own, and take care of such others, as should be mentioned to him by the society."
+- who paid Hooke: the Society expected no recompense "till the society should get a stock enabling them to give it"; Boyle had Hooke's service before; "dispensing with him" implies Boyle released him. A wage by Boyle: NOT STATED.
+
+### E7. Power - Towneley: joint experiments (tie, joint work)
+- source: Power, Experimental Philosophy, 1664, Ch. VIII; Type D. Label OCR. First or later printing not yet decided.
+- quote (OCR): "Additional Experiments made at Townley-Hall, in the years 1660. and 1661. by the advice and assistance of that Heroick and Worthy Gentleman, RICHARD TOWNLEY, Esq; and those Ingenious Gentlemen Mr. John, and Mr. Charles Townley, and Mr. George Kemp." Exp. 9: "April 27. (1661.) we tryed the Torricellian-Experiment in the Porch at the new Church in Pendle". Also: "the first hint was given us, by those acute and singularly accomplished Gentlemen of Townley-Hall in Lancashire".
+- competing accounts: Roddy and the DSB (SEC) date the first joint work to 1653 and say Power was the family physician. Power's text I opened does not give 1653 in the part I read.
+
+### E8. Boyle - Linus (a dispute in print; two directions not complete)
+- Linus 1661 names Boyle's machine and experiments in chapter titles: "De Machina Boyliana, ejusque Descriptione", "De Experimentis Boylianis" (OCR of the table of contents, leaf 14). Not compared with image; the OCR is poor.
+- Boyle 1662: the Defence names Linus on the title and in the text: "A Newly published Treatise, De Corporum inseparabilitate, being brought to my Hands, I find several Chapters of it employ'd to oppose the Explications I ventur'd to give of some of my new Experiments touching the Spring of the Air." (SEC: TCP text A28956 at the Oxford Text Archive; not IMG.) The Defence also says of Linus: "to whom I gave no provocation to be so" (TCP text, SEC).
+- two-direction rule: Linus names Boyle (1661, OCR); Boyle names Linus (1662). Linus's reply to Boyle: NOT FOUND. A reply to Linus by Gilbert Clerke (1662) exists in a catalogue (SEC). Result: Boyle and Linus each wrote against the other once in print, in the two directions, by name. Whether Linus knew the Defence: not found. Class: dispute in print with a tie on the book level: apply with care.
+- Birch Life p.124 to 125 (OCR): "attacked by Franciscus Linus and Mr. Thomas Hobbes".
+- Huygens to Moray, 14 July 1662 NS (Birch vol 1 leaf 108, OCR): Huygens's objections to the Defence.
+
+### E9. Boyle - Hooke: letter of 18 Dec 1680 (tie, letter)
+- source: Birch, Life 1744, p.251. Type R (Birch prints it). Label IMG (leaf 263).
+- The image shows "in the following letter to Mr. Hooke" at the top; and the letter dated "Pall-Mall, Dec. 18, 1680". Quote: "Though since I last saw you, I met with a lawyer ... I must humbly beg the Royal Society to proceed to a new election". The addressee line: read by me as Hooke; the last words of the heading of the letter were not separately transcribed. Confirm before use.
+
+### E10. Hooke - Papin (tie, introduction and employment offer)
+- 22 May 1679, Royal Society meeting. Source: Birch vol 3 p.486, IMG. Quote: "Mr. HOOKE then had leave to introduce Monf. PAPIN, a gentleman, who staid in the outer room with an intention to shew an experiment to the Society, which was singular and new." (the printed form "Monf." is the long-s reading of "Mons.")
+- 29 May 1679 (p.486 to 487): "Mons. PAPIN, as he had been desired at the last meeting, produced three glasses of liquors made by his trials upon wheat, barley, and malt, boiled after his new way". p.487: "Mons. PAPIN then produced some calve's feet dressed after the same manner". Meeting chaired by Mr Henshaw, vice-president.
+- later (OCR): council pays Papin 18 pence per letter (leaf 495); Hooke says Papin is suddenly going to Paris; 5 guineas ordered; Hooke to offer 20 pounds a year and a lodging at Gresham (leaf 508). Not compared.
+
+### E11. Boyle - Papin (tie, assistance; both directions in print)
+- Boyle 1680 Latin, English reprint: see section 5 (OCR).
+- Papin 1681: "as soon as this came into my mind by making some Experiments about Compression for Mr. Boyle" (OCR).
+- Dates: 1680 and 1681. Day: not printed.
+
+### No tie found (with what was searched)
+- Boyle - Mariotte; Hooke - Mariotte: searched Birch History vols 1 to 3 (grep "Mariot"); Mariotte, Traite du mouvement des eaux 1700 (grep Boyle, Hooke); DSB biography (secondary); BnF, Larousse. Only a historian's remark (H) that Mariotte used Boyle without naming him. Not searched: Phil Trans volumes 1665 to 1684 indexes; Oldenburg's letters (closed); Journal des scavans.
+- Boyle - Linus (personal): no letter found; the dispute is in print only.
+- Hooke - Linus: not found. Towneley - Linus: not found.
+- Boyle - Power (personal letters): not found in an open document; Power writes of Boyle in his book (judgement in print).
+- Hooke - Towneley: not found. Hooke - Power: not found.
+
+---
+
+## 8. Ledger rows
+
+### L-V1
+- claim: Boyle put Greatorex and Hooke to contrive an air pump, and Hooke fitted him with one.
+- class: tie
+- source: Boyle, New Experiments Physico-Mechanical, Oxford, H. Hall, 1660, pp.(6) to (7); first printing.
+- type: D
+- quote: "Wherefore to remedy these Inconveniences, I put both Mr. *G.* and *R. Hook* ... to contrive some Air Pump ... the last nam'd Person fitted me with a Pump, anon to be describ'd."
+- translation: not needed.
+- edition opened: archive.org `bim_early-english-books-1641-1700_new-experiments-physico-_boyle-robert_1660`, leaves 39 to 40; IMG
+- note: Hooke's own account (L-V2) differs in wording: "contriv'd and perfected".
+
+### L-V2
+- claim: Hooke says he contrived and perfected the air pump for Boyle in 1658 or 1659 after seeing Greatorex's.
+- class: act
+- source: Waller, Posthumous Works, 1705, Life of Hooke p. iii; first printing; Hooke's notes as quoted by Waller.
+- type: R
+- quote: "in 1658, or 9, I contriv'd and perfected the Air-pump for Mr *Boyle*, having first seen a Contrivance for that purpose made for the same honourable Person by Mr. *Gratorix*, which was too gross to perform any great matter."
+- edition opened: archive.org `b30454621_0001`, leaf 15; IMG
+- note: Waller p. iv adds that Hooke "was then sent to London by Mr. Boyle" for parts (L-V3).
+
+### L-V3
+- claim: Boyle sent Hooke to London to get the barrel and other parts of the pump.
+- class: tie
+- source: Waller 1705 p. iv; first printing; the words are Waller's ("I have heard him say").
+- type: R
+- quote: "I have heard him say, he was then sent to *London* by Mr. *Boyle* to get the Barrel and other parts for that Engine which could not be made at *Oxford*."
+- edition opened: `b30454621_0001`, leaf 16; IMG
+- note: a report at second hand by Waller.
+
+### L-V4
+- claim: Birch (1744) says Hooke lived with Boyle and assisted him in chemistry, recommended by Willis.
+- class: tie
+- source: Birch, The Life of the Honourable Robert Boyle, 1744, p.112; first printing of the Life.
+- type: R
+- quote: "Mr. Hooke, who was afterwards professor of geometry in Gresham college, and doctor of phyfic, then lived with Mr. Boyle, whom he assisted in chemistry, having been recommended to him by Dr. Willis the physician, whom he had before served in the same capacity"
+- edition opened: `b30523242`, leaf 124; IMG
+- note: the OCR reads "Wilks".
+
+### L-V5
+- claim: Boyle lost his money in 1642 through Perkins, and came home in mid-1644 to find Stalbridge his.
+- class: act, date
+- source: Birch Life 1744 pp.49 to 50; first printing; Boyle's own papers as printed by Birch.
+- type: R (Boyle's own words, Birch's print)
+- quote: "we got safe into England towards the middle of the year 1644, where we found things in such confusion, that although the manor of Stalbridge were, by my father's decease, descended unto me, yet it was near four months before I could get thither."
+- edition opened: `b30523242`, leaf 62; IMG
+- note: the Perkins sentence is OCR from p.49 to p.50; its wording not compared.
+
+### L-V6
+- claim: Hooke's patent treaty with Brouncker, Boyle and Moray was broken off by one clause.
+- class: tie, stakes
+- source: Waller 1705 pp. iv to v; Hooke's Heliscopes postscript 1676 as quoted.
+- type: R
+- quote: "had been finally concluded for several Thousand Pounds, had not the inserting of one Clause broke it off" (Hooke, 1676, as Waller prints it)
+- edition opened: `b30454621_0001`, leaves 16 to 17; IMG
+- note: draft agreement is described by Waller; no date printed.
+
+### L-V7
+- claim: Moray proposed Hooke as curator; Hooke was accepted unanimously; Boyle was thanked for dispensing with him.
+- class: tie
+- source: Birch, History of the Royal Society, vol 1, 1756, pp.123 to 124; Waller 1705 p. ix.
+- type: D (minutes)
+- quote: see E6.
+- edition opened: IMG for Birch leaves 128, 129; Waller leaf 21 IMG
+- note: Waller gives 5 Nov and 12 Nov 1662; style not stated.
+
+### L-V8
+- claim: Hooke became Curator by Office for Life with an additional salary on 11 Jan "1664" (OS).
+- class: date, stakes
+- source: Waller 1705 p. xi.
+- type: R
+- quote: "elected and made Curator by Office for Life, with an additional Salary to Sir John Cutler's Annuity"
+- edition opened: `b30454621_0001`, leaf 23; IMG
+- note: inference: the year printed "1664" is OS; NS is 1665 (between 1 Jan and 24 Mar).
+
+### L-V9
+- claim: Towneley informed Boyle of his reasoning on the spring of air and showed him the beginning of a draft.
+- class: tie
+- source: Boyle, Defence, 1662, p.63; first printing.
+- type: D
+- quote: see E3
+- edition opened: leaf 76; IMG
+- note: no date; no place; meeting or letter not stated.
+
+### L-V10
+- claim: Boyle names Brouncker's trials on the dilatation of air.
+- class: judgement in print, use of work
+- source: Boyle, Defence, 1662, p.64.
+- type: D
+- quote: see E4
+- edition opened: leaf 77; IMG
+- note: the observer called "he" is unnamed.
+
+### L-V11
+- claim: Power and Towneley made joint experiments at Towneley Hall in 1660 and 1661.
+- class: tie
+- source: Power, Experimental Philosophy, 1664, Ch. VIII.
+- type: D
+- quote: see E7
+- edition opened: `b30331171_0002`; OCR
+- note: printing not identified; compare to the image.
+
+### L-V12
+- claim: The charter of 15 July 1662 names Brouncker first president and Boyle a member of the council.
+- class: act, date
+- source: Birch History vol 1, p.88.
+- type: D (Birch prints the document)
+- quote: "a charter passed on the 15th of July 1662, for the incorporation of the society under the title of the Royal Society, and appointing WILLIAM lord BROUNCKER the first president, and Sir ROBERT MORAY, knt. ROBERT BOYLE esq;"
+- edition opened: `..._birch-thomas_1756_1`, leaf 93; IMG
+- note: MacTutor gives the same date (SEC).
+
+### L-V13
+- claim: Hooke introduced Papin to the Royal Society on 22 May 1679.
+- class: tie
+- source: Birch History vol 3, p.486; the minutes of "May the 22d" read on p.487.
+- type: D
+- quote: see E10
+- edition opened: `..._birch-thomas_1756_3`, leaves 489 and 490; IMG
+- note: the date header of the meeting of the introduction is not on p.486. The date 22 May is from the next meeting's reading of those minutes (p.487).
+
+### L-V14
+- claim: Boyle declined the presidency of the Royal Society in a letter of 18 Dec 1680.
+- class: act, stakes
+- source: Birch Life 1744 p.251.
+- type: R
+- quote: "Though since I last saw you, I met with a lawyer ... I must humbly beg the Royal Society to proceed to a new election"
+- edition opened: `b30523242`, leaf 263; IMG
+- note: addressee Hooke (E9): check on the image.
+
+### L-V15
+- claim: Boyle declined holy orders in 1660 because "it was their trade, and that they were paid for it".
+- class: motive
+- source: Birch Life pp.122 to 123 (Burnet's reason).
+- type: R
+- quote: "that it was their trade, and that they were paid for it"
+- edition opened: `b30523242`; OCR
+- note: quote not compared with the image; do not use before the check.
+
+### L-V16
+- claim: Boyle's Continuation (Latin 1680) says Papin helped him and used Boyle's own pump.
+- class: tie
+- source: Boyle, A Continuation ... Second Part (English, Davis, Oxford).
+- type: D
+- quote: "was brought unto me by Monsieur Papin, who had joined his Pains with the eminent Monsieur Christian Hugenius" (OCR); also "at my cost, to gratifie his Curiosity"
+- edition opened: archive.org `bim_early-english-books-1641-1700_a-continuation-of-new-ex_boyle-robert_1682`; OCR
+- note: translation and reprint; Latin first printing (1680) not opened in a readable form.
+
+### L-V17
+- claim: Linus's 1661 Tractatus names Boyle's machine and experiments.
+- class: judgement in print
+- source: Linus (Francis Line, alias Hall), Tractatus de Corporum Inseparabilitate, London, 1661, table of contents.
+- type: D
+- quote: "De Machina Boyliana, ejusque Descriptione" (OCR); "De Experimentis Boylianis" (OCR)
+- translation: "On the Boylean machine and its description"; "On the Boylean experiments" (translation by the agent)
+- edition opened: `bim_early-english-books-1641-1700_tractatus-de-corporum-in_hall-francis_1661`, leaves 14, 111, 120; OCR
+- note: OCR very poor; image of the table of contents not compared.
+
+### L-V18
+- claim: Boyle wrote the Defence against Linus's Tractatus.
+- class: judgement in print
+- source: Boyle, Defence, 1662, title and p.1.
+- type: D
+- quote: "A Newly published Treatise, De Corporum inseparabilitate, being brought to my Hands, I find several Chapters of it employ'd to oppose the Explications I ventur'd to give of some of my new Experiments touching the Spring of the Air."
+- edition opened: TCP text A28956 (Oxford Text Archive); SEC; the book scan is `..._a-defence-of-the-doctrin_boyle-robert_1662` (OCR)
+- note: compare with the image before use.
+
+### L-V19
+- claim: Boyle was elected president on St Andrew's day 1680.
+- class: date
+- source: Birch Life p.251.
+- type: R
+- quote: not obtained for the election line (the letter is quoted in L-V14).
+- edition opened: leaf 263; IMG (letter), election line OCR
+
+### L-V20
+- claim: Brouncker moved experiments on the first velocity of bodies and was named curator of that experiment (12 Nov 1662).
+- class: act
+- source: Birch History vol 1 p.124.
+- type: D
+- quote: "The lord viscount BROUNCKER moved, that the experiments concerning the measure of the first velocity of bodies might be prosecuted"
+- edition opened: leaf 129; IMG
+
+---
+
+## 9. Images (public domain or open licence)
+
+Each row: identity | date | artist | holder | URL | reuse status as the holder states it | basis of identification.
+All Commons URLs are `https://commons.wikimedia.org/wiki/File:<name>`. Commons "Public domain" is the Commons tag; I did not check the licence of the underlying holder beyond the file page. No file was downloaded except page images for reading.
+
+Boyle and family
+1. Robert Boyle, portrait | c.1689 | Johann Kerseboom | Royal Society (inv. RS.9546; credit Art UK on Commons) | `File:Johann Kerseboom (d.1708) - Robert Boyle (1627–1691) - RS.9546 - Royal Society.jpg` | Public domain (Commons) | Commons title and credit; not checked against the Society's record.
+2. Robert Boyle, "The Shannon Portrait" | 1689 | Johann Kerseboom | Science History Institute (https://digital.sciencehistory.org/works/3r074v879) | `File:The Shannon Portrait of the Hon Robert Boyle.jpg` | Public domain (Commons) | holder record named on the file page.
+3. Robert Boyle, engraving | 1734 (Commons: "1734-1752") | Jacobus Houbraken, in Thomas Birch's Heads of Illustrious Persons of Great Britain | Commons | `File:Jacobus Houbraken Robert Boyle.jpg` | Public domain | Commons description; engraved name not read by me.
+4. Boyle's air pump, drawing | Commons date 1661 (not checked: the first plate is in the 1660 edition) | Robert Boyle | Commons | `File:Boyle air pump.jpg` | Public domain | Commons description; the plate was not compared with my copy of 1660.
+5. New Experiments Physico-Mechanical, title page | 1660 | Robert Boyle | Commons | `File:Robertboyle newexperiments.jpg` | Public domain | Commons caption. A second file `File:New Experiments Physico-Mechanical.jpg` (Smithsonian Libraries imageGalaxy) is captioned "1662": check which edition.
+6. Air pump and glass receptacle with a small animal | 1669 | Boyle (Library of Congress, LCCN2006690483) | Library of Congress | `File:Air pump and glass receptacle demonstrating that a small animal will die in a vacuum LCCN2006690483.tif` | Public domain | LoC title.
+7. Boyle, Royal Society notebooks | not checked | Boyle | Royal Society | `File:Royal Society - Robert Boyle notebook 1.jpg` | licence not read | REC.
+8. Richard Boyle, 1st Earl of Cork | "Contemporary portrait" | not named | source Youghal site (via Commons) | `File:1stEarlOfCork.jpg` | Public domain (Commons) | one caption only. Also `File:Richard Boyle, 1st Earl of Cork .PNG` (1630; Public domain). Also the monument in St Patrick's Cathedral, `File:Boyles Monument St Patrick.jpg` (2019, Mjposner, CC BY-SA 4.0) and the tomb at St Mary's, Youghal (`File:Tomb-1015042, Youghal, Co. Cork, Ireland.jpg`, 2026, CC BY-SA 4.0).
+9. Katherine Jones, Lady Ranelagh: no file found on Commons in my search (the search returned books, not a portrait). NOT FOUND.
+10. Lismore Castle | 1783 | Francis Wheatley | Google Art Project | `File:Francis Wheatley - Lismore Castle, Ireland - Google Art Project.jpg` | Public domain. Also `File:Boyle Birthplace Plate.jpg` (plate at Lismore Castle, 2007, CC BY-SA 4.0).
+11. Plaque to Boyle and Hooke, University College, High Street, Oxford | 2006 | Jonathan Bowen | Commons | `File:Boyle-Hooke plaque, University College, Oxford.JPG` | CC BY-SA 3.0 (not public domain).
+12. Stalbridge; Pall Mall house: not found.
+
+Hooke
+13. Micrographia, title page | 1665 | Robert Hooke | National Library of Wales | `File:Micrographia title page.gif` | Public domain | Commons caption.
+14. No authenticated portrait. The Commons description of Rita Greer's memorial portraits states "As no contemporary portrait of Robert Hooke seems to have survived" (Commons text, SEC). Rita Greer's files are modern reconstructions under the Free Art Licence, not period images. `File:Portrait of a Mathematician 1680c.jpg` (Mary Beale) is disputed as Hooke; do not use as a portrait of Hooke.
+15. Hooke's barometer `File:Barometre HOOKE vers 1660.jpg` (no metadata) and `File:An attempt to prove the motion of the earth Image8.jpg` (1674, Library of Congress, Public domain) as the book object.
+
+Brouncker and the Society
+16. William Brouncker, portrait | 1674 (Commons) | after Peter Lely | Commons | `File:William Brouncker, 2nd Viscount Brouncker by Sir Peter Lely.jpg`, `File:William Brouncker.jpg` | Public domain | Commons title.
+17. Frontispiece, Sprat's History of the Royal Society: Bacon and Brouncker flanking a bust of Charles II in a room of Gresham College | 1667 | engraving by Wenceslaus Hollar after John Evelyn | Wellcome Collection V0006674 | `File:Francis Bacon and William Brouncker flanking a bust of King Wellcome V0006674.jpg` | CC BY 4.0 (the Wellcome licence for the digital image; the engraving is of the 1660s) | Wellcome caption.
+
+Power, Towneley, Linus, Mariotte, Papin
+18. Towneley Hall, Burnley | 2010 | Tony Grist | own files | `File:Towneley Hall, Burnley.jpg` | Public domain (Commons).
+19. Pendle Hill: many photos under CC BY-SA 2.0 on Commons (geograph), for example `File:Cairn at the summit of Pendle - geograph.org.uk - 7269172.jpg` (2022, Stephen Craven). Not public domain.
+20. Power: no portrait found. Title page: archive.org `b30331171_0002` (Power 1664 scan).
+21. Towneley portrait: not found.
+22. Linus: no portrait found. Title page of the Tractatus 1661: archive.org leaf 1 or 2 of `bim_early-english-books-1641-1700_tractatus-de-corporum-in_hall-francis_1661` (microfilm scan marked XUM).
+23. Mariotte: `File:Edme Mariotte.png` (unknown author; source a Brazilian chemistry site; caption only: Public domain tag; weak identification); `File:Edme Mariotte - Oeuvres.jpg` (title page of the 1717 Oeuvres, PD); `File:Detail Acad Sciences1666.jpg` (Henri Testelin painting, Versailles, photo 2009, PD) for the Academy; Traite 1700 on archive.org.
+24. Papin: `File:Denis Papin (cropped).jpg` (Johann Peter Engelhard; the Commons date "1689" is doubtful: another file by the same name stem is "19th century"); `File:Boyle-Papin-Digester.jpg` (PD tag, no metadata).
+25. Dijon in the 17th century: not found.
+26. Title pages open from archive.org: Boyle 1660 (leaf 1 of the 1660 scan), Defence 1662, Power 1664, Boyle Continuation 1682.
+
+---
+
+## 10. Usual stories tested and not supported
+
+1. "Boyle's law was found by Boyle alone." Not supported. Boyle's own Defence p.63 (IMG) says Towneley informed him of the hypothesis about the air's loss of elastical force. Boyle's p.64 (IMG) names Brouncker's trials. Power's book (OCR) records joint trials at Towneley Hall in 1660 to 1661. The 1662 table itself is not read by me.
+2. "Hooke built the air pump." Not supported as stated. Boyle (1660, IMG) put Greatorex and Hooke to the task, was present, and says Hooke "fitted me with a Pump". Hooke (Waller p. iii, IMG) says he "contriv'd and perfected" it after Greatorex's earlier one. Birch 1744 says Hooke "perfected" it. The three agree that Hooke made the working one; the design task and the first, too gross, pump were not Hooke's.
+3. "Boyle never married because ..." Not supported. Birch (OCR) says it "does not appear from any of his papers" that he thought of marriage; Evelyn's letter of 29 March 1696 says he courted the daughter of Cary, Earl of Monmouth (OCR); Burnet's note says "at first out of policy, afterwards more philosophically" (OCR). Dr Wallis's letter of 17 July 1669 offered the Lady Mary Hastings (OCR). Each reason is either a later guess or a document that does not state a reason of his. The page IMG for these is not compared.
+4. "Hooke was Boyle's paid assistant." Not supported by an opened document. Birch says he "lived with Mr. Boyle" (IMG). A wage is not stated.
+5. "Mariotte's law was found independently without Boyle." Not tested by me. The DSB (SEC) says Mariotte used Boyle without giving credit. Not a tie.
+6. "Linus answered Boyle." Not found. The reply in the catalogues is by Gilbert Clerke.
+7. "Hooke is the 'he' of Defence p.64." Not supported. The page does not name him.
+8. "Brouncker was first president because he was the best scientist." Not tested. MacTutor (SEC) gives court favour and independent means as reasons; type H.
+
+---
+
+## 11. Not found
+
+- Who paid Hooke at Oxford, and from when.
+- Lady Ranelagh, Stalbridge, Dijon, Linus, Power, Towneley, Hooke: authenticated portraits or period views.
+- Mariotte - Boyle and Mariotte - Hooke documents.
+- Linus's own reply to Boyle after 1662.
+- A document that gives the dates of the Papin-Boyle meetings, 1676 to 1679.
+- Boyle's own statement of a stake in the priority of the air work.
+- The Latin 1680 first printing of the Continuation in a readable form (archive.org `b33275245_0001` to `_0003` is a Geneva 1682 reprint with poor OCR).
+- Hooke's Micrographia text and dedication (not opened); Hooke's table of 1665 (another agent).
+- Hooke's diary (1935), Hunter 2009, Maddison 1969, Hunter-Davis Works and Correspondence: closed or in copyright.
+- Patent fractions in Waller p. v: not transcribed.
+
+---
+
+## 12. Sites and tools
+
+Worked:
+- archive.org (`_djvu.txt`, `_hocr_searchtext.txt.gz`, `_hocr_pageindex.json.gz`, page images `leafN_w1000.jpg`, metadata) with Python `urllib`. `curl` returned empty without `-L`.
+- Wikimedia Commons API (`commons.wikimedia.org/w/api.php`) with a user agent; HTTP 429 on rapid calls; fixed with a 3 second pause and retries.
+- Exa (web_search_exa): DSB Mariotte and Towneley entries, Wikipedia on Linus, MacTutor on Brouncker, RS record for Power, Oxford Text Archive TCP text of the Defence. All results are SEC.
+Failed or not used: BHL, HathiTrust, Google Books, JSTOR article text (archive.org item `jstor-101665` has metadata only; `_djvu.txt` returned 404), Gallica, royalsocietypublishing.org, EEBO-TCP (quod.lib.umich.edu).
+
+Scripts saved in the scratch folder: `ia.py` (fetch, page mapping, image download), `dump.py`, `g.py` (grep with leaf labels), `pl.py` (print pages), `search.py`, `dl.py`, `commons.py`, `commons2.py` to `commons5.py` (Commons queries), `age_check.py` (age arithmetic for Hooke and Boyle; output: Hooke 67 y 7 m 13 d; Boyle 64 y 11 m 5 d).
+Python `fractions.Fraction`: no number in this report has inputs on a page that I could read from the image, so no Fraction recomputation was made. The patent profit fractions (Waller p. v) are in small symbols; they were not transcribed.
+Downloaded text dumps: `life_pages.txt`, `waller_pages.txt`, `bh1_pages.txt`, `bh2_pages.txt`, `bh3_pages.txt`, `def_pages.txt`, `b1660_pages.txt`, `power_pages.txt`, `cont_pages.txt`, `papin_pages.txt`, `linus_pages.txt`, `traitdumouvemen01marigoog.txt`, `traitdumouvemen00marigoog.txt`.
+Page images saved in `img/` (viewed and compared: life_leaf9, life_leaf20, life_123, life_124, life_62, life_263, waller_15, 16, 17, 21, 23, b1660_39, 40, def_leaf76, 77, 78, bh1_93, 94, 128, 129, bh3_489, 490, linus_2). Not viewed: life_61, 121, 134, 262, 285, 297, 301, waller_24, 38, 39, bh1_130.
+
+## BRIEFS of the step 6 agents of chapter 1 (word for word)
+
+### File BRIEF-common.md
+
+# Common brief for the step 6 agents (chapter 1, "The spring of the air", 1660 to 1679)
+
+## The book
+
+One book on the history and the science of heat, steam and atoms, from 1662 to 1911. It has two threads in the same sections:
+- a documented history of the persons (lives, joint work, letters, quarrels);
+- a post-graduate textbook that proves each result in full, each step, from the original publications. An experimental result is not a proof: it gets the measurement equation, the data, the inference and the uncertainty, with the label "measured finding".
+
+A relation between two persons is shown only when a document shows that the two persons acted on each other. A citation is never a relation.
+
+## The chapter that this step prepares
+
+Chapter 1, "The spring of the air" (1662; also 1660, 1661, 1664, 1665, 1673, 1679). Question: does the pressure of air follow a law of number?
+- Core person: Boyle. Supporting: Hooke, Towneley, Power, Mariotte. Brief: Linus, Brouncker. Visitor: Papin (with Boyle on the air pump, 1676 to 1679; Papin's own chapter is chapter 2).
+- Main result: Boyle's two tables of 1662 (condensation and rarefaction) and the reciprocal proportion of pressure and volume [measured finding].
+- Inputs, parallels, tests: Power and Towneley's experiments of 1660 and 1661 (printed 1664); Hooke's table of 1665; Mariotte's statement of 1679; Boyle's sealed-retort calcination of 1673 (Lavoisier repeats it in chapter 5).
+- The chapter gives: the vacuum under a piston (to chapter 2); the gas law (to chapters 3, 9, 11).
+
+**No chapter text is written in this step.** This step opens the sources in full and makes working records. A later step writes the chapter from your report with no second look at the pages. Thus your report must hold each table, each number and each quote that the chapter can need.
+
+## Labels (one legend for all agents; put one label on each item)
+
+- `IMG` = you compared the item with the page image, word for word or symbol for symbol.
+- `OCR` = you read it in the machine-read text of a scan. Not compared with the image.
+- `REC` = catalogue or bibliography record only.
+- `NO` = not opened. Recollection.
+- Also say which printing you opened: `first printing` or `reprint (year, editor)`. Birch's Works of Boyle (1744, 1772) is a reprint; the Oeuvres of Mariotte (1717) is a reprint. A claim about 1660 to 1679 needs the first printing when it exists.
+
+## Traps of the 1660s
+
+- **Dates.** England used the Julian calendar (Old Style) until 1752, and the legal year started on 25 March. A date between 1 January and 24 March can be printed "1661/2" or "1661". Record each date exactly as printed, and flag it with "OS" or "NS" when you know which, or "style not known".
+- **Long s.** The OCR reads "ſ" as "f" ("fpring" = "spring"). Search the OCR with both forms. Quote with modern "s" but keep the original spelling otherwise ("tryals", "Ayr").
+- **Separate pagination.** The 1662 Defence has its own page numbers inside the second edition. Name the part and the page.
+- **Latin.** Linus wrote in Latin. Quote in Latin and give a translation by the agent.
+
+## Rules
+
+1. **Try to refute.** For each usual statement, test it at the page. "Not found" is an acceptable answer. A wrong entry has a higher cost than an empty entry.
+2. **Invent nothing.** No page number, date, equation, number or quote from a guess. A missing item is written "not found".
+3. **Copy each table and equation from the page image, not from the OCR.** The OCR damages numbers and fractions. Define each symbol on its first use.
+4. **A quote is word for word, in the original language, from the page image.** Join words that a line break divides. Mark italics with `*...*`. A paraphrase is never in quotation marks. Each quote that is not English gets an English translation with the mark "translation by the agent", or with the name of the translator.
+5. **Compute each number again** with Python (exact fractions with `fractions.Fraction`) where the source gives the inputs. Report the printed value, your value, and the inputs with their pages. Save each script in your scratch folder and list it in your report.
+6. A search extract (the snippet of a search engine) is not `IMG` and not `OCR`.
+7. Do not put a name, an e-mail address or a project name of the user into a request to an outside service.
+8. Write your full report to the file named in your task, with the Write tool. Markdown. Rows and short lines, no long prose. Save the file early and save it again as you go (put `STATUS: PARTIAL` at the top until the end, then `STATUS: COMPLETE`). Then verify that the file exists.
+9. Your final message is a summary of 400 words or less: the counts, the flags, the items not found, the sites and tools that failed, and the path and size of the report file. Do not repeat the full report.
+10. Edit no other project file. Put downloads (text files, page images, scripts) in the scratch folder named in your task, not in the project folder.
+
+## Access route (tested on 2026-12-09)
+
+- archive.org opens with `curl`. Text: `https://archive.org/download/ID/ID_djvu.txt`. Page image: `https://archive.org/download/ID/page/leafN_w1000.jpg` (or `/page/nN_w1000.jpg`), then the Read tool on the saved image. `_w1300` gave two truncated images; if an image is truncated, use `_w1000` or no size suffix.
+- Find the leaf of a printed page from `ID_page_numbers.json`, or from `ID_hocr_pageindex.json.gz` and `ID_hocr_searchtext.txt.gz`. For some items the true leaf is the index plus 1. **Test the leaf rule of each item on one known page before you rely on it.** Two earlier agents disagreed on `leafN` against `nN`.
+- Known anchor from step 5 (compared with the image): Boyle 1662, Defence (`bim_early-english-books-1641-1700_a-defence-of-the-doctrin_boyle-robert_1662`), pp. 64 and 65 = leaves 77 and 78.
+- Full-text search of archive.org: `https://archive.org/services/search/beta/page_production/?service_backend=fts&...` worked with `curl` in step 5.
+- Find an item: `https://archive.org/advancedsearch.php?q=title:(...) AND year:YYYY&fl[]=identifier&fl[]=title&fl[]=year&rows=50&output=json`. Check `https://archive.org/metadata/ID`: `access-restricted-item` must not be `true`.
+- e-rara.ch answered HTTP 200 in step 5 (record only). e-rara offers IIIF: find the manifest from the record page and test one page image.
+- Gallica images open with curl on `openapi.bnf.fr` (`https://openapi.bnf.fr/iiif/image/v3/ark:/12148/ARK/fN/full/1000,/0/default.jpg`; manifest `https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/ARK/manifest.json`). Gallica text mode, HathiTrust page text and DBNL open with the Exa fetch tool only (load it with ToolSearch: `select:mcp__claude_ai_Exa__web_fetch_exa,mcp__claude_ai_Exa__web_search_exa`).
+- Refused `curl` in step 5 (HTTP 403): Gallica pages, BHL, HathiTrust, royalsocietypublishing.org, EEBO-TCP (quod.lib.umich.edu), DBNL, Wiley, Google Books. Modern editions in copyright (Hunter and Davis's Works and Correspondence of Boyle, 1999 to 2001) are closed: record "closed" and go on.
+- The Read tool cannot open a PDF page here. PyMuPDF (`import fitz`) renders a PDF page to an image. PIL crops and enlarges an image.
+- Run Python as `python -X utf8 -I`. This machine is Windows with Git Bash; process starts are slow, so make one script for many downloads, not one call for each file.
+
+## Format of a ledger row (one block for each claim about the past)
+
+```
+### L-<your prefix><n>
+- claim: one sentence.
+- class: act | date | tie | motive | quote | content of a paper | cross-over
+- source: author, title in the original language, journal or book, volume, year, page or date of the letter; first printing or reprint.
+- type: D (document of the time) | R (later recollection) | H (historian's argument)
+- quote: "…" (original language, word for word)
+- translation: "…" (translation by the agent | name of the translator)
+- edition opened: URL, leaf, label IMG | OCR | REC | NO
+- note: a competing account, or an inference (example: a year that the entry does not print), or "none".
+```
+
+A tie claim and a motive claim are not valid without the quote. If you have no quote, write the row and put "quote not obtained".
+
+## The three classes that join two persons
+
+| Class | Definition |
+|---|---|
+| Tie | The two persons act on each other: teaching, employment, money, joint work, a visit, letters, a quarrel in person. A dispute in print is a tie only if it goes in the two directions: A writes against B by name, and B answers in a document. |
+| Judgement in print | A writes about the work of B by name. B does not answer, or no answer was found. |
+| Use of work | A uses a paper, a table or a machine of B. |
+
+When a source names a person, say which class the passage is. Do not present a use of work as a tie.
+
+### File BRIEF-paper.md
+
+# Brief for the two paper agents (chapter 1) (read BRIEF-common.md first)
+
+## Task
+
+Open the papers of your task in full. Read each page image of the main paper (not only the OCR). Make a record from which a later step can write the complete derivation, with page numbers, and with no second look at the pages.
+
+## Report, in this order
+
+**1. Summary for the main agent (600 words or less).** The sequence of the argument of each paper in 10 to 20 lines with page ranges. Then the flags: each place where the paper differs from the usual statement, from the inventory rows in your task, or from the chapter plan.
+
+**2. Head of each paper.** Title in the original language; journal, volume, number, pages (first and last, seen on the images); date read and date printed, each with the place where the paper states it; the scan URL; the rule from printed page to leaf, with the page on which you tested it.
+
+**3. Symbol table of each paper.** Symbol, meaning in the words of the paper, unit, page of first use.
+
+**4. Page map.** One block for each page or for each two pages:
+```
+p. 372 (leaf N) IMG
+- does: what the author does on this page, in one or two lines.
+- eq. (n): LaTeX, as printed. Symbols that are new on this page.
+- step: how this equation follows from the earlier ones (your own check of the algebra). Write "follows" or name what is missing.
+- assumption: each assumption that the author states or uses.
+- gap: a step that does not follow, an assumption that is not stated, or a datum with no source.
+- number: the printed value; the inputs with their source and page; your computed value.
+- names: each person named on the page, what the author says, and the class (tie, judgement in print, use of work).
+```
+Leave out a line that is empty for a page. Keep the equation numbers of the paper. If the paper has no number for an equation, give it a label of your own of the form `[p372-a]`.
+
+**5. Chain of each main result.** For each main result in your task: the list of steps from the first assumption to the result, each with its equation label and page. Mark each gap. Say whether the original argument is complete at the level "each step can be checked by a reader with PhD-level mathematics". If it is not, say what a modern proof must add (one or two lines; do not write the modern proof).
+
+**6. Inputs from other persons.** Each result, datum or table that the paper takes from a different author: what, from whom, the citation as the paper prints it, the page. Where your task asks for it, open the cited page and confirm the datum (label it).
+
+**7. Ledger rows** (format in BRIEF-common.md). One row for each claim about the past that the paper itself supports: the date of reading, each credit to a different person, each letter that a footnote reports, each statement of the author about his own earlier view or about the time of his work. Give the quote for each one.
+
+**8. Proposals for episodes (short).** One to three. Each one: situation (a dated act with its source), work (the result and its page range), consequence (the next dated act with its source). Use only acts that you saw in a document. No motive and no cause without a document.
+
+**9. Not found, not legible.** Each item that you searched and did not find; each page or formula that you could not read.
+
+**10. Sites and tools.** What opened, what refused.
+
+## Extra rules for chapter 1 (measured findings)
+
+The main results of chapter 1 are measured findings, not proofs. The book gives four items for each: the measurement equation, the data from the original paper, the inference, the uncertainty. Thus:
+
+- **Transcribe each data table in full from the page image**: every row, every fraction, the column heads word for word. Crop and enlarge the table region (PIL) when `_w1000` does not resolve the fractions; try the full-size image (no suffix) for the table pages.
+- **Verify each transcribed row by its own arithmetic** (example: D = B + C, or D = C − B; E from the reciprocal proportion). Recompute column E with Python, with exact fractions. A row where the printed value and your value differ is a flag: say if it is a printing error, a misreading, or a rounding by the author.
+- **Record what the uncertainty rule needs:** repeated runs (if any), the smallest division of each scale the author describes (inch, quarter, eighth?), the units, the length of the tube, the temperature or weather statements, the method of reading the mercury.
+- Give the measurement equation in the author's own variables (in words and in LaTeX), and the modern form next to it.
+
+### File TASK-boyle.md
+
+# Task of agent `s6-boyle` (read BRIEF-common.md and BRIEF-paper.md first)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch01/ch01-boyle.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/627376477495/scratchpad/s6/boyle/`
+Prefix of your ledger rows: `B`.
+
+## Papers
+
+1. **Main source.** R. Boyle, "A Defence of the Doctrine touching the Spring and Weight of the Air … against the Objections of Franciscus Linus", printed with the second edition of New Experiments Physico-Mechanical (1662). Scan: `bim_early-english-books-1641-1700_a-defence-of-the-doctrin_boyle-robert_1662` (pp. 64 and 65 = leaves 77 and 78, compared by step 5); whole second edition: `bim_early-english-books-1641-1700_new-experiments-physico-_boyle-robert_1662`. Read on the page images: the title page with the imprint, the whole of Part II (the "Funiculus" of Linus and Boyle's answer), chap. V in full (each page), and the place where Boyle describes the J-tube (the length of the tube, the scale of inches and quarters, the "equal spaces", the pouring of the mercury, the breaking of the tube if any). Transcribe the "Table of the Condensation of the Air" and the "Table of the Rarefaction of the Air" in full (extra rules in BRIEF-paper.md). Step 5 saw the condensation table in the OCR only.
+2. **The 1660 first edition**, New Experiments Physico-Mechanicall, Touching the Spring of the Air, and its Effects (Oxford 1660). Scan: `bim_early-english-books-1641-1700_new-experiments-physico-_boyle-robert_1660`. Step 5: no table and no reciprocal proportion in it (OCR search only; test it with long-s spellings and on the table of contents). Read on the images: the title page, the letter to his nephew (date and place), the description of the air pump ("pneumatical engine") and who built it (Hooke? Greatorex? the words of Boyle), Experiment 17 (the Torricellian experiment in the receiver), and each place where Boyle measures the "spring" with a mercury height. Record each number.
+3. **Linus's objection.** Franciscus Linus, "Tractatus de corporum inseparabilitate" (London 1661), the source of the "funiculus" hypothesis that Boyle answers. Find a scan (archive.org, Google Books public domain, e-rara, MDZ). Record the title page, the date, the passage where Linus names Boyle, and the passage on the funiculus, with Latin quotes and a translation. Then: did Linus answer Boyle after 1662 (recollection, not checked: a reply in a later edition or a different book)? A dispute in print is a tie only if it goes in the two directions (BRIEF-common.md). "Not found" is valid.
+4. **Hobbes, if Boyle names him** in the 1662 volume (the "Examen" of Hobbes's Dialogus physicus, printed in the same volume?). Recollection, not checked. Record only the place, the title, and whether Hobbes is named; do not read it in full.
+5. **The 1673 sealed-retort experiment.** R. Boyle, "New Experiments to make Fire and Flame Ponderable" (annexed to "Essays of the Strange Subtilty … of Effluviums", London 1673). Scans named by step 5 (catalogue record only): `boyleeffluviums` and `b3033777x`. Find the experiments with tin and lead (or other metals) in sealed glass retorts. Record for each experiment: the metal, the weights before and after (as printed, in drachms, grains, ounces), whether the retort was sealed when heated, when it was opened, whether Boyle weighed the sealed retort before he opened it, and Boyle's conclusion in his words. Compute each gain in weight and each ratio again. Chapter 5 (Lavoisier 1774) needs these data.
+
+## What step 5 found (inventory rows; each is a claim of one agent; test it)
+
+- T2-P1 R1: the 1660 edition has no pressure-volume table and no reciprocal proportion (OCR search: 0 "Townley/Towneley", 0 "reciprocal", 0 "Table of the Condensation").
+- T2-P2 R1: "A Table of the Condensation of the Air", columns A (equal spaces of the shorter leg), B (mercury height in the longer leg), C (mercury that balances the atmosphere), D = B + C, E ("what that pressure should be according to the Hypothesis, that supposes the pressures and expansions to be in reciprocal proportion"); up to about 4 atmospheres. Boyle "shall not venture to determine whether or no the intimated Theory will hold universally and precisely" (p. 63, OCR). Differences ascribed to "want of exactness".
+- T2-P2 R2 (p. 64, IMG): "A Table of the Rarefaction of the Air": atmosphere = 29¾ inches; 19 rows; air from 1 to 32 spaces; columns A, B, C, D = C − B, E.
+- T2-P2 R3 (pp. 63 to 64): credit to "Mr. Richard Townely"; "Mr. Townley's Theory"; a person who "had the year before … made Observations to the same purpose" (not named; usual reading: Hooke [R]); "the Lord Brouncker" (p. 64, IMG).
+- Boyle P5 R1 (recollection only): tin and lead gain weight in sealed retorts; Boyle weighed only after opening and ascribed the gain to particles of fire through the glass.
+
+## Extra items for your report
+
+- **The main result** (section 5 of the report): the two tables as measured findings. For each table: the measurement equation in Boyle's variables; the full data; your recomputed column E; the residuals (D − E) and the relative residuals; the largest residual; which rows Boyle comments on. Do not fit a law; give the data and the arithmetic.
+- **Temperature.** Every statement of Boyle on heat, cold, the weather or the warmth of the hand during the trials (quote and page). Step 5 said: no temperature control. Test it.
+- **Boyle's words for the law** ("spring", "pressure", "expansion", "reciprocal proportion", "Hypothesis", "Theory") at each place, with quote and page.
+- **Each person named** in chap. V and in the description of the pump: Towneley, Brouncker, Hooke, Linus, Hobbes, Power, Torricelli, Pascal, Guericke (Schott), Wren: page, quote, class.
+- **Dates.** The imprint and year of each source as printed; each dated statement in the text (with the OS/NS flag).
+
+### File TASK-others.md
+
+# Task of agent `s6-others` (read BRIEF-common.md and BRIEF-paper.md first)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch01/ch01-others.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/627376477495/scratchpad/s6/others/`
+Prefix of your ledger rows: `P`.
+
+## Sources
+
+1. **Power 1664.** Henry Power, "Experimental Philosophy, in Three Books: containing New Experiments Microscopical, Mercurial, Magnetical" (London 1664). Scan: `b30331171_0002` on archive.org (step 5 saw the imprint "at the Bell in S. Pauls Church-yard. 1664"). Read on the images: the title page, the preface (any date), Book II (Mercurial Experiments) in full where it treats the air in the Torricelli tube, and the section "Additional Experiments made at Townley-Hall, in the years 1660 and 1661" in full. Transcribe each data table or each data pair; the definitions of "Mercurial Standard", "Mercurial Complement", "Ayr", "Ayr Dilated"; the sentence "So that here is now four Proportionals, and by any three given, you may strike out the fourth" (step 5, OCR). Record the place (Pendle Hill?), each date (27 April 1661?), the persons present, the tube lengths, the units. Test the reciprocal proportion on each data pair with Python. Record each place where Power names Towneley, Boyle or another person: page, quote, class. Is there a date of the licence or of the printing (the usual statement "printed 1663, dated 1664" is recollection)?
+2. **Hooke 1665.** Robert Hooke, "Micrographia" (London 1665). Scan: `bim_early-english-books-1641-1700_micrographia-or-some-_hooke-robert_1665`. Step 5 did not see the page (usual citation: Observ. LVIII, pp. 222 to 227, not checked). Find the pages of the pressure-volume trials on the images. Transcribe the table in full ("ought to be according to the hypothesis"?), the description of the apparatus, the sentence "the Elater of the Air is reciprocal to its extension, or at least very neer" (step 5, OCR), and the use of the law for the density of the atmosphere with height (each equation and number). Record each place where Hooke names Boyle, Towneley or Brouncker: page, quote, class. Also the dedication or preface where Hooke names Boyle (he was Boyle's assistant: quote).
+3. **Mariotte 1679.** Edme Mariotte, "Essays de phisique … Second essay: De la nature de l'air" (Paris: Estienne Michallet, 1679). First printing: e-rara, `https://doi.org/10.3931/e-rara-15393` (step 5: record only; record "A Paris, 1679-1681"). Try the e-rara IIIF images first; the reprint (Oeuvres, Leiden 1717, vol. 1, `b30410113_0001`) is the second choice: say which you read. Read the second essay in full where it treats compression and dilatation. Transcribe each worked case and each number (28 pouces; the bent-tube test; the barometer-tube test); the sentence "on peut prendre pour une règle certaine ou loi de la nature, que l'air se condense à proportion des poids dont il est chargé" (step 5, from the 1717 reprint). Test the proportion on each case with Python. Search the first printing for "Boyle", "Boyl", "Anglois", "Angleterre", "Pecquet", "Torricelli", "Pascal" (on the images where the OCR is poor): does Mariotte name Boyle? Step 5 says no (OCR search of 1717 only). Record the privilege or the achevé d'imprimer (date) if the first printing has one. Test the date 1676 (step 5: catalogue gives 1679 only; one bibliography says no 1676 edition exists).
+
+## What step 5 found (each is a claim of one agent; test it)
+
+- T2-P3 R1: Power, Experiments 9 to 11, 27 April 1661, Pendle Hill: a fixed quantity of air above mercury in a Torricelli tube, at the top and the bottom of the hill; "four Proportionals"; 3 tubes; pressures below 1 atmosphere only.
+- T2-P3 R2: the experiments are dated 1660 and 1661, before Boyle's print of 1662; the book came out after Boyle's Defence.
+- T2-P4: Towneley printed nothing of his own on the hypothesis (not found).
+- T2-P5 R1: Hooke, a table with a column of what the values "ought to be according to the hypothesis"; the "Elater" sentence; then the density of the atmosphere with height.
+- T2-P6 R1 and R2: Mariotte 1679; no data table, single worked cases; no citation of Boyle in the 1717 OCR; the date 1676 not proved.
+
+## Extra items for your report
+
+- **For each of the three sources**, the four items of a measured finding (BRIEF-paper.md extra rules): measurement equation, data, inference (the author's words), what the uncertainty rule needs (scale divisions, units, repeated runs).
+- **Priority facts** as the documents print them: who reports what, of whom, at which date. No choice between the claimants: give the documents.
+- **Units.** English inches; French pouces and lignes (1 pouce = 12 lignes). Give each conversion that you use with its source.
+
+### File TASK-lives.md
+
+# Task of agent `s6-lives` (read BRIEF-common.md first; BRIEF-paper.md is not for you)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch01/ch01-lives.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/627376477495/scratchpad/s6/lives/`
+Prefix of your ledger rows: `V`.
+
+## Task
+
+Make the **life sheets** of the persons below, the **chapter timeline** of 1655 to 1680, the **tie events**, and a **list of public-domain images**. Two other agents read the scientific texts (Boyle 1660, 1662, 1673, Linus 1661; Power 1664, Hooke 1665, Mariotte 1679). Do not read those texts for their science.
+
+## The persons
+
+- **Robert Boyle (1627–1691).** Core. His first chapter in the book is this one, so his whole life is told here, the early life in depth: family (the Earl of Cork, his father; his sister Katherine, Lady Ranelagh), money, Eton, the tour with Marcombes, Stalbridge, Oxford from about 1655, London from 1668, the Royal Society, his health, his death. Sources to search (recollection, not checked): Thomas Birch, "The Life of the Honourable Robert Boyle" (in the Works, 1744; also separate); Boyle's own "An Account of Philaretus during his Minority" (autobiography, printed by Birch); Gilbert Burnet's funeral sermon (1692); old letter editions (Birch prints letters). Modern biographies (Hunter 2009, Maddison 1969) are in copyright: record what an open page shows, with REC, and go on.
+- **Robert Hooke (1635–1703).** Supporting. Give his life in short, and 1655 to 1665 in depth: how he came to Oxford, his work for Boyle (the air pump), the post of Curator of Experiments of the Royal Society (1662), money, Micrographia. Sources: Richard Waller, "The Posthumous Works of Robert Hooke" (1705), with the life; Hooke's diary (printed 1935, in copyright: REC only); Birch's History of the Royal Society (1756 to 1757), which prints the minutes.
+- **Richard Towneley (1629–1707)** and **Henry Power (1623–1668).** Supporting. Short lives: Towneley Hall, Halifax, Pendle Hill; Power a physician. Find what links them (letters? Power's book itself names the place and the persons).
+- **Edme Mariotte (about 1620–1684).** Supporting. Short life: Dijon, the Académie royale des sciences (from 1666). Find whether any document ties him to Boyle or to the Royal Society (letters, a visit, the Philosophical Transactions). "No tie found" is a valid result.
+- **Franciscus Linus (Francis Line, 1595–1675).** Brief. Short life: Jesuit, Liège.
+- **William Brouncker (1620–1684).** Brief. President of the Royal Society from 1662.
+- **Denis Papin (1647–about 1713).** Visitor only: his own chapter is chapter 2. Give only the tie with Boyle, 1676 to 1679 (the map has it as a historian's statement, type H): find the document and a quote. Recollection, not checked: Boyle's "A Continuation of New Experiments Physico-Mechanical … The Second Part" (1680 or 1682) names Papin as his helper; Papin's "A New Digester" (1681) names Boyle.
+
+## The life sheet of each person
+
+A table of dated events. Columns: date (as printed, with OS/NS flag) | event (one line) | source and page | type D, R or H | label IMG, OCR, REC or NO | quote (for an event that the chapter can show as a scene, and for each setback, change and stakes item).
+
+The book judges a life by four marks. For Boyle (and for Hooke where found), say which events fill each mark, or write "not found":
+- **whole life:** dated events in the early life, in the working life and in the late life, apart from the papers;
+- **setback:** a failure, a loss or an exclusion, with its outcome;
+- **change:** the person's situation or view at two dates, and the two are different;
+- **stakes:** what the person could gain or lose by the work (post, income, priority, name), from a document. No motive is invented: a stake needs a document that states it.
+
+## The chapter timeline, 1655 to 1680
+
+One table, in date order, of each dated act of Boyle, Hooke, Towneley, Power, Linus, Brouncker, Mariotte and Papin that a document gives: experiments, printings, letters, meetings of the Royal Society, appointments. Each row: date | act | source and page | type | label.
+
+## Ties: search targets
+
+For each pair, find tie events with a document and a quote, or report "no tie found" with the list of what you searched:
+- Boyle – Hooke (employment: the air pump; who paid Hooke, from when, in Boyle's or Hooke's or Waller's words).
+- Boyle – Towneley (Boyle 1662 says Towneley "was pleased to inform me": a meeting or a letter? when?).
+- Boyle – Linus (a dispute in print: Linus 1661 against Boyle by name, Boyle 1662 against Linus by name; did Linus answer again? Test the two-direction rule).
+- Boyle – Brouncker; Hooke – Brouncker (the Royal Society).
+- Power – Towneley (joint experiments at Townley Hall and Pendle Hill).
+- Boyle – Papin (1676 to 1679; see above).
+- Boyle – Mariotte; Hooke – Mariotte.
+
+Use the event format: date, place, act; class check (tie, judgement in print, use of work); source; type; quote; quote status (IMG, OCR, from a secondary page, not obtained); competing accounts.
+
+## Images (the user wants many)
+
+List public-domain images that the chapter can show: portraits with a date (Boyle by Kerseboom? the 1689 engraving?), Boyle's air pump plate of 1660, the J-tube if drawn, title pages of 1660, 1662, 1664, 1665, 1679, and places: Lismore Castle (birthplace), Stalbridge, the house in the High Street at Oxford, Lady Ranelagh's house in Pall Mall, Gresham College, Towneley Hall, Pendle Hill, the Royal Society, Dijon. Also family portraits (Richard Boyle, 1st Earl of Cork; Katherine Jones, Lady Ranelagh). For each: identity, date of the image, artist, holder, URL (Wikimedia Commons file page or archive.org leaf), and the reuse status as the holder states it. Do not download large files. Say for each portrait on what the identification rests (one caption, a holder record, an engraved name).
+
+## Report, in this order
+
+1. Summary for the main agent (600 words or less): for each person the four marks (filled or not found), the count of tie events with a quote, and the flags.
+2. Life sheet of Boyle. 3. Life sheet of Hooke. 4. Short lives: Towneley, Power, Mariotte, Linus, Brouncker. 5. Papin (tie only).
+6. Chapter timeline, 1655 to 1680.
+7. Tie events (event format), then "no tie found" items.
+8. Ledger rows (format in BRIEF-common.md) for each life claim and tie claim that the chapter can use. An event that is in a life sheet with source, type, label and quote does not need a second copy: refer to its row.
+9. Images.
+10. Usual stories that you tested and could not support (examples to test: "Boyle's law was found by Boyle alone"; "Hooke built the air pump"; "Boyle never married because …").
+11. Not found. 12. Sites and tools.
+

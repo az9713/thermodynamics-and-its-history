@@ -731,3 +731,660 @@ Event format: date, place, act | class | source, type | quote and translation | 
 - Clausius – Tyndall: Folie p. 431 (OCR): "J. Tyndall, qui fut le parrain de l'aîné des fils de Clausius" (type R, OCR; after 1859; not checked against the English edition of 1867).
 - Rankine – Joule before 1852: no letter found. Rankine – Regnault: no meeting found. Rankine – J. R. Napier: patent of 1853 (Tait p. xxii IMG: "along with the late J. R. Napier, he projected and patented a new form of air-engine"); not in 1847–52.
 - Thomson – Rankine at the British Association 1850: probable (both present: Thompson p. 222 IMG, Tait p. xxii IMG) but no document says they met.
+
+---
+
+# Chapter 1, "The spring of the air" (1660 to 1679)
+
+Copied by script (`code/ch01/ch01_copy_step6.py`), word for word, from section 7 of the three step 6 reports and section 7 of the lives report (`EVIDENCE.md` Part 6). The agents wrote them.
+
+## Rows from the Boyle report (prefix L-B)
+
+### L-B1
+- claim: Chap. V of the Defence gives two tables, condensation and rarefaction.
+- class: —
+- source: Defence 1662 pp.60, 64
+- type: D
+- quote: "A Table of the Condensation of the Air." / "A Table of the Rarefaction of the Air."
+- translation: —
+- edition opened: 1662 first printing, IMG
+- note: 25 rows and 19 rows.
+
+### L-B2
+- claim: Boyle names the rule as a hypothesis of reciprocal proportion.
+- class: —
+- source: Defence p.60, column E head
+- type: D
+- quote: "What that pressure should be according to the *Hypothesis*, that supposes the pressures and expansions to be in reciprocal proportion."
+- translation: —
+- edition opened: 1662, IMG
+- note: no "law" wording in chap. V.
+
+### L-B3
+- claim: Boyle declines to say the rule holds exactly.
+- class: —
+- source: Defence p.62 (leaf 75)
+- type: D
+- quote: "I shall not venture to determine whether or no the intimated Theory will hold universally and precisely, either in Condensation of Air, or Rarefaction"
+- translation: —
+- edition opened: 1662, IMG
+- note: step 5 put this on p.63; correct page is p.62.
+
+### L-B4
+- claim: Towneley proposed the rule for dilated air after reading the 1660 book.
+- class: tie
+- source: Defence p.63
+- type: D
+- quote: "I had not reduc'd the tryals I had made about measuring the Expansion of the Air to any certain *Hypothesis*, when that ingenious Gentleman Mr. *Richard Townely* was pleased to inform me, that having by the perusal of my *Physico-Mechanical* Experiments been satisfied that the Spring of the Air was the cause of it, he had endeavoured ... to supply what I had omitted"
+- translation: —
+- edition opened: 1662, IMG
+- note: Towneley's discourse not found.
+
+### L-B5
+- claim: An unnamed assistant and Brouncker made agreeing trials.
+- class: tie (assistant); judgement in print (Brouncker)
+- source: Defence p.64
+- type: D
+- quote: "he told me he had the year before (and not long after the publication of my *Pneumatical* Treatise) made Observations to the same purpose, which he acknowledged to agree well enough with Mr. *Townley*'s Theory: And so did (as their Author was pleased to tell me) some Tryals made about the same time by that Noble *Virtuoso* and eminent Mathematician the Lord *Brouncker*"
+- translation: —
+- edition opened: 1662, IMG
+- note: Hooke identification is R.
+
+### L-B6
+- claim: The condensation trial used two observers on a stair and a mirror.
+- class: —
+- source: Defence pp.60-61
+- type: D
+- quote: "we were two to make the observation together" ... "we made use of a small Looking-glass"
+- translation: —
+- edition opened: 1662, IMG
+- note: —
+
+### L-B7
+- claim: Temperature was tested by touch only; no thermometer reading.
+- class: —
+- source: Defence p.61
+- type: D
+- quote: "we tryed whether the cold of a Linen Cloth dipp'd in water would then condense it. And it sometimes seemed a little to shrink, but not so manifestly as that we dare build any thing upon it."
+- translation: —
+- edition opened: 1662, IMG
+- note: —
+
+### L-B8
+- claim: The condensation table has arithmetic faults in three rows.
+- class: —
+- source: Defence p.60; cond_check.py
+- type: H
+- quote: row 42 E "33 1/7"; row 17 D "82 12/16"; row 16 B "58 2/16"
+- translation: —
+- edition opened: 1662, IMG
+- note: computed 33 2/7; B+C 82 13/16; B+C 87 4/16 against D 87 14/16.
+
+### L-B9
+- claim: Boyle's "not a quarter of an Inch" claim does not match his table at A = 4.
+- class: —
+- source: Defence pp.64, 67; rar_check.py
+- type: H
+- quote: "for when the Air swell'd but to four times its first extent, the Mercurial Cylinder, though of near 23. Inches, differ'd not a quarter of an Inch from what it should have been according to Mathematical exactness"
+- translation: —
+- edition opened: 1662, IMG
+- note: B 22 5/8 against C − E = 22 5/16; difference 5/16 in.
+
+### L-B10
+- claim: The 1660 letter is dated 20 December 1659 at Beaconsfield.
+- class: —
+- source: 1660 p.399
+- type: D
+- quote: "*Becon's-fi ld* this 20th. of December, 1659."
+- translation: —
+- edition opened: 1660 first edition, IMG
+- note: style not known (probably OS); imprint 1660.
+
+### L-B11
+- claim: Hooke built the pump; "Mr. G." was also asked.
+- class: tie
+- source: 1660 pp.6-7
+- type: D
+- quote: "I put both Mr. *G.* and *R. Hook* (who hath also the Honor to be known to your Lordship, and was with me when I had these things under consideration) to contrive some Air Pump ... the last nam'd Person fitted me with a Pump, anon to be describ'd."
+- translation: —
+- edition opened: 1660, IMG
+- note: "Greatorex" not printed; identification is R.
+
+### L-B12
+- claim: In 1660 Boyle did not reduce Experiment 17 to a rule.
+- class: —
+- source: 1660 p.114
+- type: D
+- quote: "But though we could not hitherto make observations accurate enough concerning the measures of the Quick-silver's descent, to reduce them into any *Hypothesis*"
+- translation: —
+- edition opened: 1660, IMG
+- note: —
+
+### L-B13
+- claim: Wallis, Ward and Wren saw Experiment 17 repeated.
+- class: tie
+- source: 1660 p.111
+- type: D
+- quote: "This Experiment was a few days after repeated in the presence of those excellent and deservedly Famous Mathematick Professors, Dr. *Wallis*, Dr. *Ward*, and Mr. *Wren*"
+- translation: —
+- edition opened: 1660, IMG
+- note: —
+
+### L-B14
+- claim: Linus's 1661 book examines Boyle's experiments by name.
+- class: judgement in print
+- source: Linus 1661 title page
+- type: D
+- quote: "Experimenta de Vacuo, tam *Torricelliana*, quàm *Magdeburgica*, & *Boyliana*, examinantur"
+- translation: "the experiments on the vacuum, the Torricellian as well as the Magdeburg and the Boylean, are examined" (translation by the agent)
+- edition opened: 1661 first printing, IMG
+- note: —
+
+### L-B15
+- claim: Linus names Boyle and his book and praises the experiments.
+- class: judgement in print
+- source: Linus pp.95-96, Cap. XVI
+- type: D
+- quote: "Machinam illam *Magdeburgicam*, de qua jam egimus Capite præcedente, in meliorem formam reduxit Vir Nobilissimus, deque *Philosophia* hac Experimentali optimè meritus, *Robertus Boylus*; uti in Libro quodam *De Novis Experimentis*, nuper ab eodem divulgato, videre est: ubi plurima sanè, pulcherrimáque Experimenta proponit, eáque coram doctissimis Viris exhibita, & examinata."
+- translation: "That Magdeburg machine, which we treated in the preceding chapter, was brought into a better form by a most noble man, very deserving of this experimental philosophy, Robert Boyle; as can be seen in a certain book *On New Experiments*, lately published by him: where he sets out very many and most beautiful experiments, shown and examined before most learned men." (translation by the agent)
+- edition opened: 1661, IMG
+- note: —
+
+### L-B16
+- claim: Linus's funiculus: a fine substance acts as a cord that holds the mercury.
+- class: —
+- source: Linus p.24, Cap. VI
+- type: D
+- quote: "Subtilis hæc substantia se habet per modum Funiculi, quo Argentum in Tubo suspenditur." ... "nequit enim Argentum descendens sic digitũ deorsum trahere, Tubóque affigere, nisi à tali Funiculo suspendatur"
+- translation: "This subtle substance behaves in the manner of a little cord, by which the mercury is hung in the tube." ... "for the descending mercury cannot so draw the finger down and fix it to the tube unless it is hung from such a cord" (translation by the agent)
+- edition opened: 1661, IMG
+- note: —
+
+### L-B17
+- claim: Linus did not answer Boyle in print after 1662.
+- class: —
+- source: archive.org search; later Linus items jstor-101177, jstor-101688, jstor-101665 (1674-75)
+- type: R
+- quote: not found
+- translation: —
+- edition opened: REC
+- note: later items are letters on Newton's optics. A negative search, not proof.
+
+### L-B18
+- claim: Boyle answered Hobbes by name in a separate Examen, 1662.
+- class: judgement in print
+- source: 1662 second-edition volume
+- type: D
+- quote: "EXAMEN Of Mr. T. Hobbes his Dialogus Physicus De Natura Aeris, As far as it concerns Mr. R. BOYLE's Book of New Experiments"
+- translation: —
+- edition opened: 1662, OCR
+- note: leaf not found; Hobbes *Dialogus* NO.
+
+### L-B19
+- claim: Tin sealed in a retort gained 12 grains in 2 ounces.
+- class: —
+- source: FF 1673 p.46, Exper. V
+- type: D
+- quote: "The whole weigh'd two Ounces twelve Grains, the later part of which weight appear'd to have been gain'd by the Operation of the Fire on the Metal."
+- translation: —
+- edition opened: 1673 first printing, IMG
+- note: ratio 1/80 = 1.25 % (480 gr/oz assumed).
+
+### L-B20
+- claim: On opening, outside matter rushed in; no trial reports weighing the sealed vessel before opening.
+- class: —
+- source: FF 1673 p.46; FF III-VIII; PG I-III
+- type: D (quote); H (the absence)
+- quote: "whereupon I heard the outward Fire rush in, because when the Retort was seal'd the Air within it was highly rarified."
+- translation: —
+- edition opened: 1673, IMG (p.46); OCR (other trials)
+- note: "Fire" as printed.
+
+### L-B21
+- claim: Lead sealed in a retort gained somewhat above 13 grains in 4 ounces.
+- class: tie (laborant ran it)
+- source: FF 1673 pp.49-50, Exper. VII
+- type: D
+- quote: "he had sealed it up at the little Orifice newly mention'd, and kept it on the Coals two hours longer. Before the Glass (which I found to be well seal'd) was broken" ... "the Lead appear'd to have gain'd by the Operation somewhat above thirteen Grains."
+- translation: —
+- edition opened: 1673, IMG
+- note: Boyle was "call'd abroad"; ratio 13/1920 = 0.677 %.
+
+### L-B22
+- claim: Boyle tested and rejected the glass itself as the source of the gain.
+- class: —
+- source: PG 1673 pp.61-62
+- type: D
+- quote: "there was no likelihood at all, that so considerable an increase of weight, as we divers times obtain'd in close vessels, should proceed from the Glass it self, and not from the Fire."
+- translation: —
+- edition opened: 1673, OCR
+- note: —
+
+### L-B23
+- claim: Power's letter reports a trial on 15 October 1661 at Halifax.
+- class: use of work
+- source: Defence p.55
+- type: D
+- quote: "The fifteenth of October 1661. we took a Weather-glass AB, of about two foot in length, and carrying it to the bottom of Hallifax Hill"
+- translation: —
+- edition opened: 1662, OCR (margin notes IMG)
+- note: style not known (probably OS).
+
+## Rows from the Power, Hooke and Mariotte report (prefix L-P)
+
+### L-P1
+- claim: Power's Book II Chap. VIII experiments were made at Townley Hall in 1660 and 1661 with Richard, John and Charles Townley and George Kemp.
+- class: tie
+- source: Henry Power, Experimental Philosophy, London 1664, p. 121; first printing.
+- type: D
+- quote: "Additional Experiments made at Townley-Hall, in the years 1660. and 1661. by the advice and assistance of that Heroick and Worthy Gentleman, RICHARD TOWNLEY, Esqr. and those Ingenious Gentlemen Mr. JOHN, and Mr. CHARLES TOWNLEY, and Mr. GEORGE KEMP."
+- edition opened: archive.org b30331171_0002, leaf 153, IMG
+- note: none.
+
+### L-P2
+- claim: Power says Boyle's 1660 book prompted him and Mr. Townley to make the experiments.
+- class: motive
+- source: Power 1664, p. 121 to 122; first printing.
+- type: D
+- quote: "The last year, 1660. came out that excellent Tractate of *Experiments* of Esqr. *Boyle's* ... it excited and stirr'd up the noble Soul of my ever honoured Friend, Mr. *Townley*, together with me, to attempt these following Experiments."
+- edition opened: leaves 153 to 154, IMG
+- note: "The last year, 1660" dates the writing of this passage to 1661 (inference). Boyle relation: use of work, not tie.
+
+### L-P3
+- claim: Torricelli trials at New Church in Pendle, on Pendle Hill, and at Barlow on 27 April 1661.
+- class: date
+- source: Power 1664, p. 126 to 127.
+- type: D
+- quote: "APril 27. (1661.) we tryed the *Torricellian*-Experiment in the Porch at the new Church in *Pendle*"
+- edition opened: leaves 158 to 159, IMG
+- note: date printed "(1661.)"; OS (England). 27 April is outside the 1 Jan to 24 Mar ambiguity window.
+
+### L-P4
+- claim: Power's preface is dated 1 August 1661 at New Hall near Halifax.
+- class: date
+- source: Power 1664, Preface, last page (unpaginated).
+- type: D
+- quote: "HENRY POWER. From New-Hall, near Hallifax, 1. Aug. 1661."
+- edition opened: leaf 32, IMG
+- note: the book prints later events: "this 15. Octob. 1661" (p. 141) and "about the end of January, 1661" (p. 142).
+
+### L-P5
+- claim: The licence of Power's book is dated 5 August 1663.
+- class: date
+- source: Power 1664, imprimatur leaf.
+- type: D
+- quote: "Imprimatur, Geo. Stradling, S. T. P. Rev. in Christo Patr. D. Gilb. Episc. Lond. à Sac. Domestic." / "Ex Æd Sab. Aug. 5. 1663."
+- edition opened: leaf 10, IMG
+- note: title page 1664 (leaf 11). The usual "printed 1663" is not shown by these leaves; only the licence is 1663.
+
+### L-P6
+- claim: Power met Linus in person and Linus admitted he could not answer the hill objection.
+- class: tie
+- source: Power 1664, p. 140.
+- type: D
+- quote: "Which Objection *Linus* has ingeniously confess'd to me himself (when once I had the happiness to see him) that he cannot as yet answer."
+- edition opened: leaf 172, IMG
+- note: date of the meeting not given; place not given.
+
+### L-P7
+- claim: Power states the "four Proportionals" rule for the Torricelli tube with air.
+- class: content of a paper
+- source: Power 1664, p. 130.
+- type: D
+- quote: "So that here is now four Proportionals, and by any three given, you may strike out the fourth, by Conversion, Transposition, and Division of them."
+- edition opened: leaf 162, IMG
+- note: terms of the proportion not printed (P-F3).
+
+### L-P8
+- claim: Charles Townley proposed a perpetual motion from these experiments.
+- class: act
+- source: Power 1664, p. 147.
+- type: D
+- quote: "My Worthy and ever Honoured Friend, Mr. Charles Townley, upon confidence of these Experiments, thought he had discovered that great, and long sought-for Rarity amongst the Mechanicks (viz.) A Perpetual Motion"
+- edition opened: leaf 179, OCR
+- note: none.
+
+### L-P9
+- claim: Hooke repeated his air trials on 2 August 1661 with the tube used the year before, and shaped them to test Towneley's hypothesis, which he had lately heard of.
+- class: date / content of a paper (use of work, oral; intermediary not named)
+- source: Robert Hooke, Micrographia, London 1665, p. 225; first printing.
+- type: D
+- quote: "which I did *August* the second 1661. with the very same Tube which I used the year before, when I first made the Experiment ... having lately heard of Mr. *Townly's Hypothesis*, I shap'd my course in such sort, as would be most convenient for the examination of that *Hypothesis*"
+- edition opened: archive.org bim_early-english-books-1641-1700_micrographia-or-some-_hooke-robert_1665, leaf 355, IMG
+- note: Hooke-Towneley: use of work (oral), the intermediary is not named. "the year before" = 1660 (inference).
+
+### L-P10
+- claim: Hooke calls Boyle his particular patron.
+- class: tie
+- source: Hooke 1665, Preface (unpaginated).
+- type: D
+- quote: "the Noble Engine of the most Illustrious Mr. Boyle, whom it becomes me to mention with all honour, not only as my particular Patron, but as the Patron of Philosophy it self"
+- edition opened: leaf 19, IMG
+- note: "assistant" not found in this passage.
+
+### L-P11
+- claim: Hooke concludes the reciprocal law.
+- class: content of a paper
+- source: Hooke 1665, p. 227.
+- type: D
+- quote: "From which Experiments, I think, we may safely conclude, that the Elater of the Air is reciprocal to its extension, or at least very neer."
+- edition opened: leaf 357, IMG
+- note: none.
+
+### L-P12
+- claim: Hooke takes the mercury-to-air weight ratio 14000:1 and the 35000-foot uniform atmosphere from Boyle.
+- class: content of a paper (use of work)
+- source: Hooke 1665, p. 227.
+- type: D
+- quote: "by the most accurate tryals of the most illustrious and incomparable Mr. *Boyle*, published in his deservedly famous Pneumatick Book, the weight of Quicksilver, to that of the Air here below, is found neer about as fourteen thousand to one"
+- edition opened: leaf 357, IMG
+- note: none.
+
+### L-P13
+- claim: Hooke names Power on vinegar eels.
+- class: content of a paper (judgement in print)
+- source: Hooke 1665, p. 217.
+- type: D
+- quote: "many excellent ones already publish'd by the ingenious, Doctor *Power*, among his *Microscopical* Observations"
+- edition opened: leaf 345, IMG
+- note: not about air.
+
+### L-P14
+- claim: Mariotte made the barometer-tube test with the instrument maker Hubin.
+- class: tie
+- source: Edme Mariotte, Essays de phisique, Second essay, De la nature de l'air, Paris 1679, p. 22; first printing.
+- type: D
+- quote: "j'en fis l'experience avec le Sieur Hubin qui est tres-expert à faire des Barometres, & des Thermometres de plusieurs sortes"
+- translation: "I made the experiment of it with Sieur Hubin, who is very expert in making barometers and thermometers of several kinds" (translation by the agent)
+- edition opened: e-rara-15393, canvas 217, IMG
+- note: 1717 reprint (OCR) prints "Aubin". No date of the test.
+
+### L-P15
+- claim: Mariotte states the rule of condensation as a "law of nature".
+- class: content of a paper
+- source: Mariotte 1679, p. 27.
+- type: D
+- quote: "qu'on peut prendre pour une regle certaine ou loy de la nature, que l'air se condense à proportion des poids dont il est chargé."
+- translation: "that one can take for a certain rule or law of nature that air condenses in proportion to the weights with which it is loaded." (translation by the agent)
+- edition opened: canvas 222, IMG
+- note: no name of Boyle, Towneley, Power or Hooke in pp. 15 to 42.
+
+### L-P16
+- claim: Mariotte's air essay was printed in 1679 "Avec Permission"; no earlier edition seen.
+- class: date
+- source: Mariotte 1679, second essay title page.
+- type: D
+- quote: "A PARIS, Chez ESTIENNE MICHALLET ... M.DC.LXXIX. Avec Permission."
+- edition opened: canvas 194, IMG
+- note: 1676 not found in any page or record opened.
+
+### L-P17
+- claim: Mariotte uses observations from Pascal's book and from Cassini.
+- class: content of a paper (use of work)
+- source: Mariotte 1679, p. 191 to 192.
+- type: D
+- quote: "deux celebres observations, dont l'une est rapportée dans le Livre de Monsieur Paschal de l'Equilibre des liqueurs ; & l'autre a esté faite depuis quelques années par Monsieur Cassini."
+- translation: "two famous observations, of which one is reported in the book of Monsieur Pascal on the equilibrium of liquids, and the other was made some years ago by Monsieur Cassini." (translation by the agent)
+- edition opened: canvases 386 to 387, IMG
+- note: none.
+
+---
+
+## Rows from the lives report (prefix L-V, chapter 1)
+
+### L-V1
+- claim: Boyle put Greatorex and Hooke to contrive an air pump, and Hooke fitted him with one.
+- class: tie
+- source: Boyle, New Experiments Physico-Mechanical, Oxford, H. Hall, 1660, pp.(6) to (7); first printing.
+- type: D
+- quote: "Wherefore to remedy these Inconveniences, I put both Mr. *G.* and *R. Hook* ... to contrive some Air Pump ... the last nam'd Person fitted me with a Pump, anon to be describ'd."
+- translation: not needed.
+- edition opened: archive.org `bim_early-english-books-1641-1700_new-experiments-physico-_boyle-robert_1660`, leaves 39 to 40; IMG
+- note: Hooke's own account (L-V2) differs in wording: "contriv'd and perfected".
+
+### L-V2
+- claim: Hooke says he contrived and perfected the air pump for Boyle in 1658 or 1659 after seeing Greatorex's.
+- class: act
+- source: Waller, Posthumous Works, 1705, Life of Hooke p. iii; first printing; Hooke's notes as quoted by Waller.
+- type: R
+- quote: "in 1658, or 9, I contriv'd and perfected the Air-pump for Mr *Boyle*, having first seen a Contrivance for that purpose made for the same honourable Person by Mr. *Gratorix*, which was too gross to perform any great matter."
+- edition opened: archive.org `b30454621_0001`, leaf 15; IMG
+- note: Waller p. iv adds that Hooke "was then sent to London by Mr. Boyle" for parts (L-V3).
+
+### L-V3
+- claim: Boyle sent Hooke to London to get the barrel and other parts of the pump.
+- class: tie
+- source: Waller 1705 p. iv; first printing; the words are Waller's ("I have heard him say").
+- type: R
+- quote: "I have heard him say, he was then sent to *London* by Mr. *Boyle* to get the Barrel and other parts for that Engine which could not be made at *Oxford*."
+- edition opened: `b30454621_0001`, leaf 16; IMG
+- note: a report at second hand by Waller.
+
+### L-V4
+- claim: Birch (1744) says Hooke lived with Boyle and assisted him in chemistry, recommended by Willis.
+- class: tie
+- source: Birch, The Life of the Honourable Robert Boyle, 1744, p.112; first printing of the Life.
+- type: R
+- quote: "Mr. Hooke, who was afterwards professor of geometry in Gresham college, and doctor of phyfic, then lived with Mr. Boyle, whom he assisted in chemistry, having been recommended to him by Dr. Willis the physician, whom he had before served in the same capacity"
+- edition opened: `b30523242`, leaf 124; IMG
+- note: the OCR reads "Wilks".
+
+### L-V5
+- claim: Boyle lost his money in 1642 through Perkins, and came home in mid-1644 to find Stalbridge his.
+- class: act, date
+- source: Birch Life 1744 pp.49 to 50; first printing; Boyle's own papers as printed by Birch.
+- type: R (Boyle's own words, Birch's print)
+- quote: "we got safe into England towards the middle of the year 1644, where we found things in such confusion, that although the manor of Stalbridge were, by my father's decease, descended unto me, yet it was near four months before I could get thither."
+- edition opened: `b30523242`, leaf 62; IMG
+- note: the Perkins sentence is OCR from p.49 to p.50; its wording not compared.
+
+### L-V6
+- claim: Hooke's patent treaty with Brouncker, Boyle and Moray was broken off by one clause.
+- class: tie, stakes
+- source: Waller 1705 pp. iv to v; Hooke's Heliscopes postscript 1676 as quoted.
+- type: R
+- quote: "had been finally concluded for several Thousand Pounds, had not the inserting of one Clause broke it off" (Hooke, 1676, as Waller prints it)
+- edition opened: `b30454621_0001`, leaves 16 to 17; IMG
+- note: draft agreement is described by Waller; no date printed.
+
+### L-V7
+- claim: Moray proposed Hooke as curator; Hooke was accepted unanimously; Boyle was thanked for dispensing with him.
+- class: tie
+- source: Birch, History of the Royal Society, vol 1, 1756, pp.123 to 124; Waller 1705 p. ix.
+- type: D (minutes)
+- quote: see E6.
+- edition opened: IMG for Birch leaves 128, 129; Waller leaf 21 IMG
+- note: Waller gives 5 Nov and 12 Nov 1662; style not stated.
+
+### L-V8
+- claim: Hooke became Curator by Office for Life with an additional salary on 11 Jan "1664" (OS).
+- class: date, stakes
+- source: Waller 1705 p. xi.
+- type: R
+- quote: "elected and made Curator by Office for Life, with an additional Salary to Sir John Cutler's Annuity"
+- edition opened: `b30454621_0001`, leaf 23; IMG
+- note: inference: the year printed "1664" is OS; NS is 1665 (between 1 Jan and 24 Mar).
+
+### L-V9
+- claim: Towneley informed Boyle of his reasoning on the spring of air and showed him the beginning of a draft.
+- class: tie
+- source: Boyle, Defence, 1662, p.63; first printing.
+- type: D
+- quote: see E3
+- edition opened: leaf 76; IMG
+- note: no date; no place; meeting or letter not stated.
+
+### L-V10
+- claim: Boyle names Brouncker's trials on the dilatation of air.
+- class: judgement in print, use of work
+- source: Boyle, Defence, 1662, p.64.
+- type: D
+- quote: see E4
+- edition opened: leaf 77; IMG
+- note: the observer called "he" is unnamed.
+
+### L-V11
+- claim: Power and Towneley made joint experiments at Towneley Hall in 1660 and 1661.
+- class: tie
+- source: Power, Experimental Philosophy, 1664, Ch. VIII.
+- type: D
+- quote: see E7
+- edition opened: `b30331171_0002`; OCR
+- note: printing not identified; compare to the image.
+
+### L-V12
+- claim: The charter of 15 July 1662 names Brouncker first president and Boyle a member of the council.
+- class: act, date
+- source: Birch History vol 1, p.88.
+- type: D (Birch prints the document)
+- quote: "a charter passed on the 15th of July 1662, for the incorporation of the society under the title of the Royal Society, and appointing WILLIAM lord BROUNCKER the first president, and Sir ROBERT MORAY, knt. ROBERT BOYLE esq;"
+- edition opened: `..._birch-thomas_1756_1`, leaf 93; IMG
+- note: MacTutor gives the same date (SEC).
+
+### L-V13
+- claim: Hooke introduced Papin to the Royal Society on 22 May 1679.
+- class: tie
+- source: Birch History vol 3, p.486; the minutes of "May the 22d" read on p.487.
+- type: D
+- quote: see E10
+- edition opened: `..._birch-thomas_1756_3`, leaves 489 and 490; IMG
+- note: the date header of the meeting of the introduction is not on p.486. The date 22 May is from the next meeting's reading of those minutes (p.487).
+
+### L-V14
+- claim: Boyle declined the presidency of the Royal Society in a letter of 18 Dec 1680.
+- class: act, stakes
+- source: Birch Life 1744 p.251.
+- type: R
+- quote: "Though since I last saw you, I met with a lawyer ... I must humbly beg the Royal Society to proceed to a new election"
+- edition opened: `b30523242`, leaf 263; IMG
+- note: addressee Hooke (E9): check on the image.
+
+### L-V15
+- claim: Boyle declined holy orders in 1660 because "it was their trade, and that they were paid for it".
+- class: motive
+- source: Birch Life pp.122 to 123 (Burnet's reason).
+- type: R
+- quote: "that it was their trade, and that they were paid for it"
+- edition opened: `b30523242`; OCR
+- note: quote not compared with the image; do not use before the check.
+
+### L-V16
+- claim: Boyle's Continuation (Latin 1680) says Papin helped him and used Boyle's own pump.
+- class: tie
+- source: Boyle, A Continuation ... Second Part (English, Davis, Oxford).
+- type: D
+- quote: "was brought unto me by Monsieur Papin, who had joined his Pains with the eminent Monsieur Christian Hugenius" (OCR); also "at my cost, to gratifie his Curiosity"
+- edition opened: archive.org `bim_early-english-books-1641-1700_a-continuation-of-new-ex_boyle-robert_1682`; OCR
+- note: translation and reprint; Latin first printing (1680) not opened in a readable form.
+
+### L-V17
+- claim: Linus's 1661 Tractatus names Boyle's machine and experiments.
+- class: judgement in print
+- source: Linus (Francis Line, alias Hall), Tractatus de Corporum Inseparabilitate, London, 1661, table of contents.
+- type: D
+- quote: "De Machina Boyliana, ejusque Descriptione" (OCR); "De Experimentis Boylianis" (OCR)
+- translation: "On the Boylean machine and its description"; "On the Boylean experiments" (translation by the agent)
+- edition opened: `bim_early-english-books-1641-1700_tractatus-de-corporum-in_hall-francis_1661`, leaves 14, 111, 120; OCR
+- note: OCR very poor; image of the table of contents not compared.
+
+### L-V18
+- claim: Boyle wrote the Defence against Linus's Tractatus.
+- class: judgement in print
+- source: Boyle, Defence, 1662, title and p.1.
+- type: D
+- quote: "A Newly published Treatise, De Corporum inseparabilitate, being brought to my Hands, I find several Chapters of it employ'd to oppose the Explications I ventur'd to give of some of my new Experiments touching the Spring of the Air."
+- edition opened: TCP text A28956 (Oxford Text Archive); SEC; the book scan is `..._a-defence-of-the-doctrin_boyle-robert_1662` (OCR)
+- note: compare with the image before use.
+
+### L-V19
+- claim: Boyle was elected president on St Andrew's day 1680.
+- class: date
+- source: Birch Life p.251.
+- type: R
+- quote: not obtained for the election line (the letter is quoted in L-V14).
+- edition opened: leaf 263; IMG (letter), election line OCR
+
+### L-V20
+- claim: Brouncker moved experiments on the first velocity of bodies and was named curator of that experiment (12 Nov 1662).
+- class: act
+- source: Birch History vol 1 p.124.
+- type: D
+- quote: "The lord viscount BROUNCKER moved, that the experiments concerning the measure of the first velocity of bodies might be prosecuted"
+- edition opened: leaf 129; IMG
+
+---
+
+## Tie events (from the lives report, section 7)
+
+### E1. Boyle - Hooke: the pump, 1660 (class: tie, employment or assistance)
+- date, place: before 1660 printing; Oxford (Boyle's rooms; Hooke "was with me when I had these things under consideration").
+- act: Boyle puts two men, Mr G. (Greatorex) and Hooke, to contrive an air pump that need not be kept under water.
+- source: Boyle, New Experiments Physico-Mechanical, Oxford, H. Hall, 1660, pp.(6) to (7). Type D. First printing. Label IMG.
+- quote (page (6) ends, (7) begins): "Wherefore to remedy these Inconveniences, I put both Mr. *G.* and *R. Hook* (who hath also the Honor to be known to your Lordship, and was with me when I had these things under consideration) to contrive some Air Pump, that might not, like the other, need to be kept under water (which on divers occasions is inconvenient) & might be more easily manag'd: And after an unsuccessful tryall or two of ways propos'd by others, the last nam'd Person fitted me with a Pump, anon to be describ'd." (the page 6 ends at "both Mr. *G.* and"; italics as in the image)
+- competing accounts: Hooke (Waller p. iii) says he "contriv'd and perfected" it after seeing Greatorex's too-gross design; Birch 1744 p.111 says "perfected for him, in 1658 or 1659". The three agree that Greatorex's came first and Hooke's was the working one. Boyle's text says he set the task and was present.
+
+### E2. Boyle - Hooke: assistance in chemistry and the pump (Birch 1744) (tie, employment)
+- source: Birch Life p.111 to 112. Type R. Label IMG. Quote in section 2.
+- Birch cites Waller's Life of Hooke p.3 and Ward's Lives p.170; so the account is built from Waller. The footnotes tell the reader that it is a secondary account.
+
+### E3. Boyle - Towneley (tie; information to Boyle and showing of a draft)
+- date: not printed. Before the 1662 Defence. Place: not printed ("by reason of the great distance betwixt our places of residence").
+- source: Boyle, Defence 1662, own pagination p.63, first printing. Type D. Label IMG (leaf 76).
+- quote: "that ingenious Gentleman Mr. *Richard Townely* was pleased to inform me, that having by the perusal of my *Physico-Mechanical* Experiments been satisfied that the Spring of the Air was the cause of it, he had endeavoured (and I wish in such attempts other ingenious men would follow his example) to supply what I had omitted concerning the reducing to a precise estimate how much Air dilated of it self loses of its Elastical force, according to the measures of its Dilatation. He added, that he had begun to set down what occurred to him to this purpose in a short Discourse, whereof he afterwards did me the favour to shew me the beginning, which gives me a just Curiosity to see it perfected." The quote starts in the middle of a sentence. The printed sentence begins "I had not reduc'd the tryals I had made about measuring the Expansion of the Air to any certain *Hypothesis*, when that ingenious Gentleman Mr. *Richard Townely* was pleased to inform me". Boyle says here that his own trials were not yet reduced to a hypothesis when Towneley informed him (IMG, p.63).
+- is it a meeting or a letter: NOT STATED on p.63. "was pleased to inform me", "did me the favour to shew me the beginning". The words "by reason of the great distance betwixt our places of residence" show that Boyle and Towneley did not live near each other.
+- competing accounts: Roddy (SEC) says that Power's letters and the Society's registrar passed Towneley's work to Boyle; that route is not in Boyle's words.
+
+### E4. Boyle - Brouncker (class: judgement in print and use of work)
+- source: Boyle, Defence p.64 (leaf 77), IMG.
+- quote: "...And so did (as their Author was pleased to tell me) some Tryals made about the same time by that Noble *Virtuoso* and eminent Mathematician the Lord *Brouncker*, from whose further Enquiries into this matter, if his occasions will allow him to make them, the Curious may well hope for something very accurate."
+- "their Author" is an unnamed person; "he told me he had the year before ... made Observations to the same purpose ... in agreement with Mr. Townley's Theory". Identity: NOT NAMED on the page. Not to be called Hooke.
+- class: judgement in print of Brouncker's trials and a report of them to Boyle by a third person. Not a tie.
+
+### E5. Boyle - Brouncker - Moray - Hooke: the watch patent (tie, joint agreement)
+- source: Waller, Life of Hooke, p. iv to v, 1705. Type R (Waller prints Hooke's notes; Waller reports that he found the draft among Hooke's papers). Label IMG. Quotes in section 3.
+- "Waller found 'a Draught of an Agreement between the Lord *Brouncher*, Mr. *Boyle*, and Sir *Robert Moray*, with *Robert Hooke* Master of Arts'." The draft is not seen by me.
+- outcome: the treaty did not close; Hooke's Heliscopes postscript (1676) says one clause broke it off.
+- competing accounts: none opened. The sums ("not exceeding 6000 l." and the fraction above it) are printed with symbols: not transcribed; no Fraction recomputation possible.
+
+### E6. Moray - Boyle - Hooke - Royal Society: the curator (tie, employment)
+- date: 5 Nov 1662 proposal; 12 Nov 1662 acceptance (style not known).
+- source: Birch, History of the Royal Society vol 1, 1756, pp.123 to 124 (first printing, IMG); Waller 1705 p. ix (IMG).
+- quotes (p.123): "Sir ROBERT MORAY proposed a person willing to be employed as a curator by the society, and offering to furnish them every day, on which they met, with three or four considerable experiments, and expecting no recompence till the society should get a stock enabling them to give it." / "The proposition was received unanimously, Mr. ROBERT HOOKE being named to be the person." / "*November* 12." (p.123 is the page that precedes the heading November 12; the 5 Nov date is from Waller p. ix, not read on p.123.)
+- quote (p.124): "Sir ROBERT MORAY proposed Mr. HOOKE as a curator of experiments to the society; who being unanimously accepted of, it was ordered, that Mr. BOYLE should have the thanks of the society for dispensing with him for their use; and that Mr. HOOKE should come and sit amongst them, and both bring in every day of the meeting three or four experiments of his own, and take care of such others, as should be mentioned to him by the society."
+- who paid Hooke: the Society expected no recompense "till the society should get a stock enabling them to give it"; Boyle had Hooke's service before; "dispensing with him" implies Boyle released him. A wage by Boyle: NOT STATED.
+
+### E7. Power - Towneley: joint experiments (tie, joint work)
+- source: Power, Experimental Philosophy, 1664, Ch. VIII; Type D. Label OCR. First or later printing not yet decided.
+- quote (OCR): "Additional Experiments made at Townley-Hall, in the years 1660. and 1661. by the advice and assistance of that Heroick and Worthy Gentleman, RICHARD TOWNLEY, Esq; and those Ingenious Gentlemen Mr. John, and Mr. Charles Townley, and Mr. George Kemp." Exp. 9: "April 27. (1661.) we tryed the Torricellian-Experiment in the Porch at the new Church in Pendle". Also: "the first hint was given us, by those acute and singularly accomplished Gentlemen of Townley-Hall in Lancashire".
+- competing accounts: Roddy and the DSB (SEC) date the first joint work to 1653 and say Power was the family physician. Power's text I opened does not give 1653 in the part I read.
+
+### E8. Boyle - Linus (a dispute in print; two directions not complete)
+- Linus 1661 names Boyle's machine and experiments in chapter titles: "De Machina Boyliana, ejusque Descriptione", "De Experimentis Boylianis" (OCR of the table of contents, leaf 14). Not compared with image; the OCR is poor.
+- Boyle 1662: the Defence names Linus on the title and in the text: "A Newly published Treatise, De Corporum inseparabilitate, being brought to my Hands, I find several Chapters of it employ'd to oppose the Explications I ventur'd to give of some of my new Experiments touching the Spring of the Air." (SEC: TCP text A28956 at the Oxford Text Archive; not IMG.) The Defence also says of Linus: "to whom I gave no provocation to be so" (TCP text, SEC).
+- two-direction rule: Linus names Boyle (1661, OCR); Boyle names Linus (1662). Linus's reply to Boyle: NOT FOUND. A reply to Linus by Gilbert Clerke (1662) exists in a catalogue (SEC). Result: Boyle and Linus each wrote against the other once in print, in the two directions, by name. Whether Linus knew the Defence: not found. Class: dispute in print with a tie on the book level: apply with care.
+- Birch Life p.124 to 125 (OCR): "attacked by Franciscus Linus and Mr. Thomas Hobbes".
+- Huygens to Moray, 14 July 1662 NS (Birch vol 1 leaf 108, OCR): Huygens's objections to the Defence.
+
+### E9. Boyle - Hooke: letter of 18 Dec 1680 (tie, letter)
+- source: Birch, Life 1744, p.251. Type R (Birch prints it). Label IMG (leaf 263).
+- The image shows "in the following letter to Mr. Hooke" at the top; and the letter dated "Pall-Mall, Dec. 18, 1680". Quote: "Though since I last saw you, I met with a lawyer ... I must humbly beg the Royal Society to proceed to a new election". The addressee line: read by me as Hooke; the last words of the heading of the letter were not separately transcribed. Confirm before use.
+
+### E10. Hooke - Papin (tie, introduction and employment offer)
+- 22 May 1679, Royal Society meeting. Source: Birch vol 3 p.486, IMG. Quote: "Mr. HOOKE then had leave to introduce Monf. PAPIN, a gentleman, who staid in the outer room with an intention to shew an experiment to the Society, which was singular and new." (the printed form "Monf." is the long-s reading of "Mons.")
+- 29 May 1679 (p.486 to 487): "Mons. PAPIN, as he had been desired at the last meeting, produced three glasses of liquors made by his trials upon wheat, barley, and malt, boiled after his new way". p.487: "Mons. PAPIN then produced some calve's feet dressed after the same manner". Meeting chaired by Mr Henshaw, vice-president.
+- later (OCR): council pays Papin 18 pence per letter (leaf 495); Hooke says Papin is suddenly going to Paris; 5 guineas ordered; Hooke to offer 20 pounds a year and a lodging at Gresham (leaf 508). Not compared.
+
+### E11. Boyle - Papin (tie, assistance; both directions in print)
+- Boyle 1680 Latin, English reprint: see section 5 (OCR).
+- Papin 1681: "as soon as this came into my mind by making some Experiments about Compression for Mr. Boyle" (OCR).
+- Dates: 1680 and 1681. Day: not printed.
+
+### No tie found (with what was searched)
+- Boyle - Mariotte; Hooke - Mariotte: searched Birch History vols 1 to 3 (grep "Mariot"); Mariotte, Traite du mouvement des eaux 1700 (grep Boyle, Hooke); DSB biography (secondary); BnF, Larousse. Only a historian's remark (H) that Mariotte used Boyle without naming him. Not searched: Phil Trans volumes 1665 to 1684 indexes; Oldenburg's letters (closed); Journal des scavans.
+- Boyle - Linus (personal): no letter found; the dispute is in print only.
+- Hooke - Linus: not found. Towneley - Linus: not found.
+- Boyle - Power (personal letters): not found in an open document; Power writes of Boyle in his book (judgement in print).
+- Hooke - Towneley: not found. Hooke - Power: not found.
+
+---
+
