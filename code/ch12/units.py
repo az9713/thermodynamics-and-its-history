@@ -405,8 +405,8 @@ def sec2():
         0: (2.037, {240: (10.69, 10.68), 220: (8.81, 8.89), 200: (7.40, 7.34), 180: (6.10, 6.03), 160: (4.89, 4.87), 140: (3.88, 3.89), 120: (3.02, 3.05), 100: (2.30, 2.33), 80: (1.74, 1.72)}),
         20: (2.374, {240: (12.40, 12.46), 220: (10.41, 10.36), 200: (8.58, 8.56), 180: (7.04, 7.01), 160: (5.67, 5.68), 140: (4.57, 4.54), 120: (3.56, 3.56), 100: (2.74, 2.72), 80: (1.99, 2.00), 60: (1.40, 1.38), 40: (0.86, 0.85), 20: (0.39, 0.39)}),
         40: (2.766, {240: (14.35, 14.44), 220: (11.98, 12.06), 200: (10.01, 9.97), 180: (8.20, 8.17), 160: (6.61, 6.62), 140: (5.32, 5.29), 120: (4.15, 4.14), 100: (3.16, 3.17), 80: (2.30, 2.33), 60: (1.62, 1.61)}),
-        60: (3.222, {200: (11.64, 11.61), 180: (9.55, 9.52), 160: (7.68, 7.72), 140: (6.14, 6.16), 120: (4.84, 4.82), 100: (3.68, 3.69), 80: (2.78, None), 60: (1.88, 1.87)}),
-        80: (3.754, {200: (13.45, 13.52), 180: (11.05, 11.09), 160: (8.95, 8.98), 140: (7.19, 7.15), 120: (5.64, 5.61), 100: (4.29, 4.30), 80: (3.18, 3.16), 60: (2.17, 2.18)}),
+        60: (3.222, {200: (11.64, 11.61), 180: (9.55, 9.52), 160: (7.68, 7.71), 140: (6.14, 6.16), 120: (4.84, 4.82), 100: (3.68, 3.69), 80: (2.73, 2.71), 60: (1.88, 1.87)}),
+        80: (3.754, {200: (13.45, 13.52), 180: (11.05, 11.09), 160: (8.95, 8.98), 140: (7.19, 7.18), 120: (5.64, 5.61), 100: (4.29, 4.30), 80: (3.18, 3.16), 60: (2.17, 2.18)}),
     }
     a = 1.165 ** (1 / 20)
     big = 0
@@ -416,7 +416,7 @@ def sec2():
             if cal is not None and abs(cal - mine) > 0.015:
                 big += 1
     flags[0] += big
-    old_count("tables_1b2.py", S, flags[0], 4)
+    old_count("tables_1b2.py", S, flags[0], 3)     # 3 after the three cells of p. 255 were read on the page image (7.71, 2.73/2.71, 7.18); 4 on the machine text
     old_count("tables_1b2.py rows beyond 0.015", S, big, big)
     # the computed values the frame prints
     chk("a from 1.165^(1/20)", F(a).limit_denominator(10 ** 8), F("1.007665"), F("0.000001"))
@@ -431,9 +431,9 @@ def sec2():
     for t0, t1 in [(0, 20), (20, 40), (40, 60), (60, 80)]:
         rs = [SER[t1][1][t][0] / SER[t0][1][t][0] for t in SER[t0][1] if t in SER[t1][1]]
         rat.append((t0, t1, len(rs), min(rs), max(rs), sum(rs) / len(rs)))
-    truth("enclosure ratios (observed V at the same t, neighbouring enclosures 0-20, 20-40, 40-60, 60-80): counts 9, 10, 8, 8; means 1.1674, 1.1601, 1.1679, 1.1598 (min 1.1437, max 1.2087), against the printed 1.165",
-          [r[2] for r in rat] == [9, 10, 8, 8] and [round(r[5], 4) for r in rat] == [1.1674, 1.1601, 1.1679, 1.1598]
-          and round(min(r[3] for r in rat), 4) == 1.1437 and round(max(r[4] for r in rat), 4) == 1.2087)
+    truth("enclosure ratios (observed V at the same t, neighbouring enclosures 0-20, 20-40, 40-60, 60-80): counts 9, 10, 8, 8; means 1.1674, 1.1601, 1.1652, 1.1624 (min 1.1437, max 1.1913), against the printed 1.165",
+          [r[2] for r in rat] == [9, 10, 8, 8] and [round(r[5], 4) for r in rat] == [1.1674, 1.1601, 1.1652, 1.1624]
+          and round(min(r[3] for r in rat), 4) == 1.1437 and round(max(r[4] for r in rat), 4) == 1.1913)
     # the radiating ratio glass to silver (p. 259)
     prec_all(S, "radiating ratio 2.374/0.416", "5.707", lambda m1, m2: m1 / m2, ["2.374", "0.416"], None)
     # silver slope of the law at small excess: m a^theta ln a (theta = 0): degrees per minute per degree
@@ -696,7 +696,7 @@ def sec6():
           inside == 9 and [n for n, *_ in ROWS if n != "Platine" and GOT["factor %s" % n] == ""] == ["Argent", "Nickel", "Soufre"])
     # products with the Essai weights: spread 3.98; the memoir weights 1.04218
     pe = {n: D(c) * D(ESSAI[n]) / 100 for n, c, w, p in ROWS}
-    chk("max/min of the products with the Essai weights", max(pe.values()) / min(pe.values()), F("3.9812"), F("0.0003"))
+    chk("max/min of the products with the Essai weights", max(pe.values()) / min(pe.values()), F("3.9813"), F("0.00005"))     # 3.9813 from the unrounded products; 3.9812 from the four-decimal products 1.5057 / 0.3782 (ep126)
     truth("max is silver 1.5057, min is sulphur 0.3782", max(pe, key=pe.get) == "Argent" and min(pe, key=pe.get) == "Soufre")
     # the implied number of oxygen atoms (Essai n times the ratio): five rows that are not whole numbers
     nE = {"Soufre": 1, "Bismuth": 2, "Plomb": 2, "Or": 3, "Platine": 1, "Etain": 4, "Argent": 2, "Zinc": 2, "Tellure": 2, "Cuivre": 2,
