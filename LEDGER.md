@@ -7438,3 +7438,937 @@ Watt and Lavoisier (no letter, no meeting dated: only Watt's accusation, 15 May 
 
 (The Saint-Martin row: the day of the Académie's session is not known; no weekday is claimed for it. Rows with no "Status" entry hold what the cited sheet holds.)
 
+---
+
+# Chapter 7, "Heat by the pound of ice" (1777 to 1794)
+
+Copied by script (`code/ch07/ch07_copy_step6.py`), word for word, from the four step 6 reports (`EVIDENCE.md` Part 12). Cite a row of this chapter as `7:L-M7-1`, `7:L-I7-1`, `7:L-C7-1`, `7:L-V7-1`.
+
+## Marks of the S6c agent (chapter 7; written by the integration agent, not by a step 6 agent)
+
+1. **Reading date of the memoir.** The first printing (Mém. Acad. 1780, p. 355, margin: "18 Juin 1783.") was compared on the page image by the S6c agent (IMG). Crawford 1788 p. 332 prints "Lû a l'Académie Royale des Sciences, le 28 Juin, 1783" (IMG, compared by the S6c agent). The two disagree. The book uses 18 June 1783 (type D, the memoir's own print). 28 June is a later citation. No Académie register was opened, so no second document decides the day. Two later editors also print 18 June: Laplace's Oeuvres (1894, note, OCR) and Muirhead 1846 (M46 p. 66, OCR; type H; see line 7350 of this file). Rows L-M7-1, L-M7-19 and L-I7-12 keep both dates.
+2. **Crawford's death (29 July 1795) and Kirwan's death (22 June 1812): RE-READ BEFORE PRINT.** Two sonnet helpers built these life sheets. The lives agent did not re-view their images. The S6c agent did not find a page image in the reports that shows either date. One value of Kirwan's death differs in the reports (22 June against 1 June 1812). Do not print either date in the chapter until a page is opened.
+3. **Grimaux letters of Lavoisier to Black (1774, 1789, 5 July 1790, and 13 Nov. 1790): OCR only.** GRX pp. 56-57, pp. 201-202, p. 391. Black's reply in the Annales de chimie 8 (March 1791) is IMG on pp. 225-226 and OCR on pp. 227-229. The original letters were not found: Grimaux is type H quoting type D.
+4. **Lavoisier and Laplace joint work starts in 1777, not 1782.** Mém. Acad. 1780 p. 335 ("dans un Mémoire lû à l'Académie en 1777") and p. 337 note (c) ("Le Mémoire fait en commun par M.rs Lavoisier & de la Place n'a point été imprimé") were compared on the page images by the S6c agent (IMG). The winter of 1782-83 is the work of the printed memoir. Row L-V7-1.
+5. **Kirwan's "je mets bas les armes" is 1792, not 1799.** GRX p. 124 (IMG, compared by the S6c agent): "en 1792 il écrivait à Berthollet". The "1799" is an OCR error. The letter was not found. Row L-V7-7.
+6. **Laplace's death.** Fourier's Éloge (Mém. Acad. 10, leaf 114, folio "c", IMG, compared by the S6c agent) prints "il a succombé, dans la 78.me année de son âge, le 5 mai 1827, a neuf heures du matin" and "est né le 23 mars 1749". The age fits 5 March 1827. No second document was opened. The book shows both and chooses neither. Row L-V7-10.
+7. **No act of Laplace for or against Lavoisier in 1793 to 1794** is in GRX pp. 257-322. Only the common purge arrete of Dec. 1793 (GRX p. 276, OCR) names them together. Not a tie.
+8. **"calorique" and "Hidrogène" are first printed in de Morveau's memoir in the Méthode de nomenclature chimique (1787), pp. 31 and 33, not in Lavoisier's memoir (pp. 1-25).** p. 31 and p. 33 were compared on the page images by the S6c agent (IMG). "First print" is within this book's sources only. Rows L-C7-25 and L-C7-26.
+9. **Number check.** The table of p. 374 of the memoir (tôle 0,109985; mercury 0,029) was compared on the page image (IMG). Mercury 0,029 is 1/34.5. The 1/33 of p. 362 is an illustrative value.
+10. **Rows that repeat a row of an earlier chapter (reuse that id in the chapter text; the chapter 7 row stays as a second reading).** L-C7-24 (conservation of matter, Traité pp. 140-141) = `6:L-S6-16`. L-V7-6 (Lavoisier to Black, 1789) repeats `3:L-V3-36`. Laplace to De Luc, 28 June 1783 = `6:L-V6-11` and `6:L-W6-12`. Kirwan told Watt that Lavoisier learned Watt's theory from Blagden = `6:L-V6-9` and `6:L-W6-13`. The plates of the Traité engraved by Marie-Anne = `6:L-V6-21` (L-C7-21 adds the signature "Paulze Lavoisier, Sculp." on Planche VI). The execution of 8 May 1794 = `5:L-V5-24` (no chapter 7 row). The Kirwan translation of 1788 = lives tie 8.20 of chapter 6 (use of work; L-V7-8 adds the title page).
+
+
+## Rows from the memoir report (prefix L-M7)
+
+### L-M7-1
+- claim: The memoir was read at the Academy on 18 June 1783.
+- class: date
+- source: Lavoisier and de la Place, "Mémoire sur la chaleur", Histoire de l'Académie royale des sciences, année 1780, Mémoires, Paris 1784, p. 355; first printing.
+- type: D
+- quote: "18 Juin 1783." (in the margin beside the first line; the print has no word "lu")
+- translation: "18 June 1783."
+- edition opened: https://archive.org/details/histoiredelacad80hist, leaf 459, IMG
+- note: The print gives the date without the verb. Laplace, Œuvres X (1894) p. 149 adds "Lu à l'Académie le 18 juin 1783" (OCR); the first print does not say "read". 18 June 1783 was a Wednesday (Python).
+
+### L-M7-2
+- claim: The experiments were made in the winter before the reading, in common by the two authors.
+- class: tie
+- source: same, p. 355.
+- type: D
+- quote: "Ce Mémoire est le résultat des expériences sur la chaleur, que nous avons faites en commun, M. de Lavoisier & moi, pendant l'hiver dernier"
+- translation: "This memoir is the result of the experiments on heat that we made in common, M. de Lavoisier and I, during the last winter."
+- edition opened: leaf 459, IMG
+- note: No month, day or year of the experiments is printed (winter 1782-83 by inference from the reading date). The only dated trial inside the memoir is none: durations are in hours (11, 16, 20) and outside air temperatures "0 & 1 degré" (p. 378).
+
+### L-M7-3
+- claim: The first paragraph is spoken by the author who is not Lavoisier (Laplace), by grammar. The later printings differ.
+- class: quote
+- source: same, p. 355; Œuvres de Lavoisier II (1862) p. 283; Œuvres de Laplace X (1894) p. 149; Ostwald's Klassiker 40 (1892).
+- type: H (inference from the grammar of the print); D for the quote
+- quote: "M. de Lavoisier & moi" (1784); "M. de Laplace et moi" (1862, OCR line 14205 of `bub_gb_PoBojwoQc-oC`); "M. de Lavoisier et moi" (1894, OCR line 8830 of `uvrescompltesde11fragoog`); "(Herr Laplace und ich)" (1892)
+- translation: "M. de Lavoisier and I" ; "M. de Laplace and I".
+- edition opened: leaf 459 IMG; the three later printings OCR
+- note: No signature, no statement of the division of work anywhere in pp. 355-408. The editors of 1862 replaced the name with no note (OCR). The print says only "nous" for the work. The head names Lavoisier first.
+
+### L-M7-4
+- claim: The authors decline to decide between the two hypotheses on the nature of heat.
+- class: content of a paper
+- source: same, p. 358.
+- type: D
+- quote: "Nous ne déciderons point entre les deux hypothèses précédentes; plusieurs phénomènes paroissent favorables à la dernière, tel est, par exemple, celui de la chaleur que produit le frottement de deux corps solides; mais il en est d'autres qui s'expliquent plus simplement dans la première; peut-être ont-elles lieu toutes deux à la fois."
+- translation: "We shall not decide between the two preceding hypotheses; several phenomena seem favourable to the last, such as the heat that the rubbing of two solid bodies produces; but there are others that are explained more simply in the first; perhaps both hold at once." (agent)
+- edition opened: leaf 462, IMG
+- note: The "last" hypothesis is the vis viva of insensible motions; the friction case is named as favourable to it (relevant to the next chapter; Rumford not read).
+
+### L-M7-5
+- claim: The conservation of free heat in simple mixing is stated to hold under both hypotheses.
+- class: content of a paper
+- source: same, pp. 358-359.
+- type: D
+- quote: "La conservation de la chaleur libre, dans le simple mélange des corps, est donc indépendante de toute hypothèse sur la nature de la chaleur; elle a été généralement admise par les Physiciens, & nous l'adopterons dans les recherches suivantes."
+- translation: "The conservation of free heat in the simple mixing of bodies is therefore independent of every hypothesis on the nature of heat; it has been generally admitted by physicists, and we shall adopt it."
+- edition opened: leaf 463, IMG
+- note: The argument is one sentence for each hypothesis: "Cela est évident, si la chaleur est un fluide qui tend à se mettre en équilibre"; for vis viva, "une suite" of its conservation. No experiment is cited at this place.
+
+### L-M7-6
+- claim: The law of reversal (free heat lost in a combination or change of state reappears on return, and the generalisation) is stated as common to both hypotheses.
+- class: content of a paper
+- source: same, pp. 359-360.
+- type: D
+- quote: "Si dans une combinaison ou dans un changement d'état quelconque, il y a une diminution de chaleur libre; cette chaleur reparoîtra toute entière, lorsque les substances reviendront à leur premier état" and "Toutes les variations de chaleur, soit réelles, soit apparentes, qu'éprouve un système de corps, en changeant d'état, se reproduisent dans un ordre inverse, lorsque le système repasse à son premier état."
+- translation: see Part A p. 359 and p. 360.
+- edition opened: leaves 463 and 464, IMG
+- note: Introduced by "on doit admettre le principe suivant, comme étant commun aux deux hypothèses"; "confirmé par l'expérience, & la détonation du nitre nous en fournira dans la suite une preuve sensible" (p. 359). No name is given to the law in the print.
+
+### L-M7-7
+- claim: The authors choose an effect "proportionnel à sa cause" as the measure of heat because the nature of heat is unknown.
+- class: content of a paper
+- source: same, p. 360.
+- type: D
+- quote: "Dans l'ignorance où nous sommes, sur la nature de la chaleur, il ne nous reste qu'à bien observer ses effets ... il faut en choisir un, facile à mesurer, & qui soit proportionnel à sa cause"
+- translation: "In the ignorance in which we are about the nature of heat, there remains only to observe its effects well ... one must choose one, easy to measure, and proportional to its cause." (agent)
+- edition opened: leaf 464, IMG
+- note: The analogy with force "le produit de la masse & de la vîtesse" is the authors' own.
+
+### L-M7-8
+- claim: De Luc's experiments are used for the proportionality of the mercury thermometer, with a judgement.
+- class: use of work (judgement in print)
+- source: same, p. 360.
+- type: D
+- quote: "suivant les expériences intéressantes de M. de Luc, à très-peu-près proportionnelle à la chaleur, dans tout l'intervalle compris entre le degré de la glace & celui de l'eau bouillante"
+- translation: "according to the interesting experiments of M. de Luc, very nearly proportional to heat in the whole interval between the degree of ice and that of boiling water."
+- edition opened: leaf 464, IMG
+- note: No title or year of De Luc's work. Not a tie in this document.
+
+### L-M7-9
+- claim: The authors call their work "very imperfect" and say the mild winter limited the number of experiments.
+- class: quote
+- source: same, p. 355.
+- type: D
+- quote: "le froid peu considérable de cette saison, ne nous a pas permis d'en faire un plus grand nombre" and "quoique très-imparfait"
+- translation: "the slight cold of that season did not allow us to make a greater number" and "although very imperfect".
+- edition opened: leaf 459, IMG
+- note: The memoir gives the link between cold and accuracy on p. 372: outer air at 3 to 4 degrees gives "un quarantième", at 1 or 2 degrees "un soixantième" (leaf 476, IMG).
+
+### L-M7-10
+- claim: The authors say they can answer for their specific heats to one fortieth, or one sixtieth at a colder outside temperature.
+- class: content of a paper
+- source: same, p. 372.
+- type: D
+- quote: "nous pouvons, à cette température, répondre de l'exactitude de nos expériences sur les chaleurs spécifiques des corps, à un quarantième près, & même à un soixantième près, si la température extérieure n'est que d'un ou deux degrés."
+- translation: "we can, at this temperature [3 or 4 degrees], answer for the exactness of our experiments on the specific heats of bodies to one fortieth, and even to one sixtieth if the outer temperature is only one or two degrees."
+- edition opened: leaf 476, IMG
+- note: 1/40 = 2.5 percent, 1/60 = 1.67 percent. The claim is about specific heats, not about the unit 60. No such number for combustion or the guinea pig.
+
+### L-M7-11
+- claim: A footnote added after the reading says that Wilcke had the idea of using melted snow before the authors; the authors claim the outer ice jacket.
+- class: use of work (admission of priority); not a tie
+- source: same, p. 373, footnote (b).
+- type: D
+- quote: "Depuis la lecture de ce Mémoire, nous avons vu dans une Dissertation fort intéressante de M. Vilke, sur la chaleur, qui est imprimée dans les Mémoires de Stockolm pour l'année 1781, que ce savant Physicien avoit eu avant nous l'idée d'employer la fonte de la neige par les corps, pour mesurer leur chaleur" ... "C'est dans cette enveloppe extérieure que consiste le principal avantage de nos machines"
+- translation: Part A p. 373.
+- edition opened: leaf 477, IMG
+- note: Dates the footnote after 18 June 1783. The memoir spells the name "Vilke"; Œuvres de Lavoisier 1862 also "Vilke" (OCR). No answer from Wilcke found.
+
+### L-M7-12
+- claim: The Histoire part says Wilcke thought of the idea first and that the authors had the same idea on their side, and found a means some time after.
+- class: content of a paper (priority statement by a third voice)
+- source: Histoire de l'Académie royale des sciences, année 1780, Histoire part, p. 5 (continuing p. 6), "Sur la Chaleur".
+- type: D
+- quote: "M. Vilke, savant Suédois, imagina de prendre pour mesure la quantité de glace au terme zéro, que pouvoit faire fondre un corps ... M.rs Lavoisier & de la Place, qui avoient eu de leur côté la même idée, quelque temps après, ont trouvé un moyen de faire ces expériences avec précision."
+- translation: Part C.
+- edition opened: leaf 17 (p. 5), IMG; p. 6 OCR
+- note: The Histoire part has no signature in the pages read; authorship is not shown in print. It does not give the date of Wilcke's idea or of the authors' idea.
+
+### L-M7-13
+- claim: The unit of heat is the heat that melts a livre of ice, set at 60 degrees of an 80-degree mercury scale, from a mean of trials.
+- class: content of a paper
+- source: same, pp. 373, 376-377.
+- type: D
+- quote: "par un milieu pris entre plusieurs expériences qui s'accordent à peu-près entr'elles, nous avons trouvé que la chaleur nécessaire pour fondre une livre de glace, pouvoit élever de 60 degrés la température d'une livre d'eau" and "c'est en prenant un milieu entre ces résultats & quelques autres semblables, que nous avons fixé à 60, le nombre des degrés de chaleur que la glace absorbe en se résolvant en eau"
+- translation: Part A pp. 373, 377.
+- edition opened: leaves 477, 481, IMG
+- note: The three printed trials are 58,716, 60 and 60,856 (mean 59.857); the "autres" are not printed; 60 is a rounded figure.
+
+### L-M7-14
+- claim: The authors state that the table of specific heats supposes that ice absorbs 60 degrees of heat in becoming water.
+- class: content of a paper
+- source: same, p. 376.
+- type: D
+- quote: "elle suppose que la glace en se résolvant en eau, absorbe 60 degrés de chaleur"
+- translation: "it supposes that ice, in resolving itself into water, absorbs 60 degrees of heat."
+- edition opened: leaf 480, IMG
+- note: Every specific heat of the table (p. 374) depends on this one number.
+
+### L-M7-15
+- claim: The authors report Crawford's explanation and name the difference with Lavoisier's; they refuse to judge Crawford's 87 for pure air until they have measured it by their method.
+- class: judgement in print (the book's rule: a tie only if Crawford answers by name in a document; this memoir does not show an answer)
+- source: same, p. 394.
+- type: D
+- quote: "M. Craford a présenté une explication à peu-près semblable, dans un Ouvrage sur cet objet, publié à Londres en 1779" ... "il y a cependant une différence essentielle entre leurs opinions" ... "nous nous abstiendrons de prononcer sur leur exactitude"
+- translation: Part B.3.
+- edition opened: leaf 500, IMG
+- note: The text names no title. Crawford's second edition (1788) is read by `ch7-s6b-inputs`.
+
+### L-M7-16
+- claim: The authors use Kirwan's value 0,9 for the specific heat of ice and call him "cet excellent Physicien".
+- class: use of work (judgement in print)
+- source: same, p. 385.
+- type: D
+- quote: "celle que M. Kirven a tirée de la comparaison des chaleurs spécifiques de l'eau & de la glace; suivant cet excellent Physicien, la chaleur spécifique de l'eau étant 1, celle de la glace est 0,9"
+- translation: "that which M. Kirwan drew from the comparison of the specific heats of water and ice; according to this excellent physicist, the specific heat of water being 1, that of ice is 0,9."
+- edition opened: leaf 491, IMG
+- note: Later uses on pp. 387 and 391 (OCR). The first use is p. 385, not p. 390 as step 5 says.
+
+### L-M7-17
+- claim: The memoir does not name Black.
+- class: content of a paper (absence)
+- source: same, pp. 355-408.
+- type: D
+- quote: none (an absence): "chaleur latente" 0 hits, "Black" 0 hits, "calorique" 0 hits; "Irvine", "Magellan", "Cavendish" 0 hits.
+- translation: not applicable
+- edition opened: IMG for pp. 355-378, 380, 385, 393, 394; OCR for the whole range
+- note: The memoir uses the notion without author: "On sait que les corps, en passant de l'état solide à l'état fluide, absorbent de la chaleur" (p. 366).
+
+### L-M7-18
+- claim: The memoir speaks of Lavoisier in the third person in Article IV and credits Lavoisier with priority on pure air and combustion.
+- class: judgement in print (the co-author on the other)
+- source: same, pp. 393-394, 398-399.
+- type: D
+- quote: "M. Lavoisier ayant observé ces phénomènes, soupçonna que la chaleur & la lumière qui s'en dégagent, étoient dûes, au moins en grande partie, aux changemens que l'air pur éprouve" (p. 393, IMG); "le résultat que M. Lavoisier à trouvé le premier (Mémoires de l'Académie, année 1777, page 69)" (p. 398, OCR)
+- translation: "M. Lavoisier, having observed these phenomena, suspected that the heat and light set free were due, at least in great part, to the changes that pure air undergoes"; "the result that M. Lavoisier found first".
+- edition opened: leaf 499 IMG; p. 398 OCR
+- note: The memoir has no statement of who wrote Article IV.
+
+### L-M7-19
+- claim: The volume is for the year 1780 and was printed in 1784; the memoir was read in 1783.
+- class: date
+- source: title page of the volume.
+- type: D
+- quote: "ANNÉE M. DCCLXXX" and "A PARIS, DE L'IMPRIMERIE ROYALE. M. DCCLXXXIV."
+- translation: "Year 1780"; "Paris, Royal Printing House, 1784."
+- edition opened: leaf 5, IMG
+- note: The year of the volume is not the year of the experiments. Ostwald (1892) states that the authors worked 1782 to 1784 (editor's argument, OCR).
+
+### L-M7-20
+- claim: In 1783 a contemporary writer names Black and Wilke as the founders of the theory of "chaleur cachée ou spécifique", and Crawford as having advanced it from Irwine's experiments.
+- class: cross-over (third author; does not name Lavoisier and Laplace here)
+- source: Rozier, Observations et Mémoires sur la Physique, tome 23 (1783), p. 99 (OCR line 6426 of `observationsetm23pari`; the author of the memoir by the contents list: Volta).
+- type: D
+- quote: "la théorie de la chaleur cachée ou spécifique, comme on voudra l'appeller, dont Black & Wilke ont jeté les semences par leurs étonnantes découvertes, & que M. Crawford a si fort avancée en dernier lieu, d'après les expériences du Docteur Irwine"
+- translation: "the theory of hidden or specific heat, as one wishes to call it, of which Black and Wilke have thrown the seeds by their astonishing discoveries, and which M. Crawford has lately so much advanced from the experiments of Doctor Irwine."
+- edition opened: OCR only; author and page to be confirmed on the image
+- note: Shows that the vocabulary "chaleur cachée" existed in print in 1783 beside the memoir's silence on Black. The attribution to Volta is from the contents list, not seen on the page.
+
+### L-M7-21
+- claim: The memoir states that its method makes measurable what was not measurable before, namely the heat of combustion and of respiration.
+- class: quote (priority claim without a name)
+- source: same, pp. 368-369 and 373 footnote (b).
+- type: D
+- quote: "ce qui étoit impossible par les moyens jusqu'ici connus" (pp. 368-369); "avantage qui nous a mis à portée de mesurer des quantités de chaleur qui jusqu'à présent n'avoient pu l'être, telles que la chaleur qui se dégage dans la combustion & dans la respiration" (p. 373 n. b)
+- translation: "which was impossible by the means known up to now"; "an advantage which has put us in a position to measure quantities of heat which until now could not be measured, such as the heat set free in combustion and in respiration."
+- edition opened: leaves 473, 477, IMG
+- note: A statement of the authors about the state of the art. No person is named.
+
+## Rows from the inputs report (prefix L-I7)
+
+### L-I7-1
+- claim: Cavendish concludes that the true freezing point of quicksilver is 38 2/3 degrees, "or in whole numbers 39", below nothing (Fahrenheit's scale; the scale is not named on the page).
+- class: content of a paper (measured finding of Hutchins, reduced by Cavendish)
+- source: Cavendish, Phil. Trans. 73 (1783), p. 321, first printing.
+- type: D
+- quote: "In all the experiments, therefore, tried with the thermometer G, the freezing point came out - 40°. In those tried with F, it came out either - 40°, or about - 40°½; so that as it appears, from Mr. HUTCHINS's table of comparison, that F stood at a medium a quarter of a degree lower than G, the experiments made with that thermometer also shew the freezing point to be - 40° on G; and as it appeared from the examination of this thermometer after it came home, that - 40° thereon answers to - 38 2/3, on a thermometer adjusted in the manner recommended by the Committee of the Royal Society, it follows, that all the experiments agree in shewing that the true point at which quicksilver freezes is 38° 2/3, or in whole numbers 39° below nothing."
+- note on the print: the first fraction (2 over 3) is clear on the 4 times enlargement; the second fraction (after "38°") is small and partly legible; it is the same fraction by the sense of the sentence. The scale is not named on p. 321; the "Committee of the Royal Society" is the report of 1777 (p. 308: "the report of the Committee of the Royal Society, printed in the Philosophical Transactions for the year 1777"), whose scale has 32 at melting ice and 212 at boiling water: **the page does not say "Fahrenheit"; that the scale is Fahrenheit is the step 5 reading, and the pairs 29,9 / 215,3 / 32 on p. 308 fit it** (inference).
+- edition opened: jstor-106496, leaf 20 (p. 321), crop at 4 times. IMG.
+- note: the step 5 row says "38⅔ ... partly legible": confirmed 38 2/3.
+
+### L-I7-2
+- claim: Cavendish explains the constant temperature of freezing water (and by the same rule of freezing quicksilver) by the heat generated when a part freezes.
+- class: content of a paper (model of the time; rule B)
+- source: p. 311 (leaf 10), IMG (chapter 3 read the first half of the passage; the second half is mine).
+- type: D
+- quote: "The cause of the rise of the thermometer, when the water begins to freeze, is the circumstance now pretty well known to philosophers, that all, or almost all, bodies by changing from a fluid to a solid state, or from the state of an elastic to that of an unelastic fluid, generate heat; and that cold is produced by the contrary process. This explains all the circumstances of the phenomenon perfectly well; for as soon as any part of the water freezes, heat will be generated thereby in consequence of the abovementioned law, so that the new formed ice and remaining water will be warmed, and must continue to receive heat by the freezing of fresh portions of water, till it is heated exactly to the freezing point, unless the water could become quite solid before a sufficient quantity of heat was generated to raise it to that point, which is not the case; and it is evident, that it cannot be heated above the freezing point, for as soon as it comes thereto, no more water will freeze, and consequently no more heat will be generated."
+- edition opened: leaf 10 (p. 311). IMG. Verdict on step 5: the sentence "as soon as any part of the water freezes, heat will be generated thereby" is **confirmed IMG at p. 311** (not at pp. 313 to 314).
+- chain (rule B), steps with pages: (1) premise, p. 311: water can be cooled below the freezing point and, when a small part is made to freeze, the ice spreads rapidly (p. 311, first sentence). (2) Law: bodies that change from fluid to solid generate heat; the contrary process produces cold (p. 311; "now pretty well known to philosophers": no name). (3) Consequence: the mixture of new ice and water is warmed by the freezing of fresh portions "till it is heated exactly to the freezing point" (p. 311). (4) Upper bound: it cannot be heated above the freezing point because no more water freezes (p. 311). (5) Why the ice spreads: the water in contact with a small portion of ice is warmed, the water at a distance is still below the point (p. 311). Gap: the quantity of heat generated is not related to a thermometer scale here (only p. 312 gives "somewhat more than 150°" for snow, from his own earlier experiment, and p. 317 "about 150°" for water). Gap: the same law is applied to quicksilver on p. 317 with the unmeasured statement "I do not, indeed, know how much the heat generated by freezing in quickfilver is".
+- Alternative excluded: none named. Alternative not excluded: heat as a substance (named in the footnote p. 312 to 313 and set aside as an "hypothesis", not refuted).
+
+### L-I7-3
+- claim: Cavendish prints that his own earlier experiment gives "about 150°" for the heat generated by freezing water.
+- class: content of a paper
+- source: p. 317, first printing. type: D
+- quote: "I do not, indeed, know how much the heat generated by freezing in quickfilver is, but in water it is about 150°, and the contraction by freezing is at least as much as its expansion by 400°"
+- edition opened: leaf 16 (p. 317). IMG.
+- note: the second place where the 1783 paper gives a value of his own (the first is p. 312, "somewhat more than 150°"). Chapter 3's note that the paper gives only others' values holds for latent heat of others (Black 140, Wilke 130) but not for this value of his own.
+### L-I7-4
+- claim: Cavendish writes that Black "without being acquainted with what I had done" recommended nearly the same method; the paper names Wilke and Black only through reports.
+- class: judgement in print (not a tie)
+- source: p. 310; the same as L-N3-22 (chapter 3, IMG). Not repeated; the page is p. 310 (leaf 9) and the sentence begins at the foot of p. 309.
+### L-I7-5
+- claim: Cavendish uses the heat unit "degrees" and prints a measure of the heat of mixture of spirit of nitre with snow: heat from 28° to 51° on adding snow to the acid (about one-quarter of the weight of the acid).
+- class: content of a paper; source p. 325; type D; quote: "it was not until so much was added as to increase the heat from 28° to 51°, that the addition of more snow began to produce cold; the quantity of snow required for this purpose being pretty exactly one-quarter of the weight of the spirit of nitre, and the heat of the snow and air of the room, as well as of the acid, being 28°." edition: leaf 24 (p. 325), IMG.
+### L-I7-6
+- claim: Cavendish and Hutchins act on each other (instruments sent; extract of a journal given); other persons named: Banks, Blagden, Nairne, Wegg, Maty.
+- class: tie (D). source: pp. 307, 309, 323. quote (p. 309): "they were prevented from being sent till 1781; when Sir Joseph Banks was informed by Mr. Wegg, that there was a gentleman at Hudson's Bay who was willing to undertake any experiments of that kind; and that the Hudson's Bay Company would be at the expence of any instruments necessary for the purpose. Then, as Sir Joseph thought the abovementioned apparatus well adapted to the purpose, I gladly embraced the opportunity of sending it." (OCR; chapter 3 read p. 309 IMG). quote (p. 323): "an extract which Mr. HUTCHINS was so good as to give me from a meteorological journal, kept by him at Albany Fort" (IMG). note: the apparatus was made in 1776 (p. 309). The class belongs to the lives task (Cavendish-Hutchins); recorded here as found.
+
+### L-I7-7
+- claim: Crawford 1779 prints that the absolute heat (capacity) of dephlogisticated air is to that of water as 87 to 1 (per equal quantities of matter), from one mixing experiment.
+- class: content of a paper (measured finding)
+- source: A. Crawford, Experiments and Observations on Animal Heat (London: J. Murray and J. Sewell, 1779), pp. 51 to 53; first edition.
+- type: D
+- quote: "it follows, that the absolute heat of diphlogisticated air is to that of water in the compound ratio of 1363 to 1, and of 3 to 47, or as 87 to 1."
+- edition opened: archive.org `..._crawford-adair-f-r-s_1779`, n60 (p. 53). IMG.
+- note: recomputed 1363,2 x 3/47 = 87,01; the number is wrong by a factor of about 18 against Crawford's own table of 1788 (4,7490; p. 489, IMG). The page says "one third greater in bulk" for 15 oz against 10 oz (one half): note.
+### L-I7-8
+- claim: Crawford 1788 says that his first edition had "considerable mistakes" in the heat of the "permanently elastic fluids" and that the capacity of dephlogisticated air above that of fixed air "was not so great as I had at first imagined".
+- class: content of a paper; source: 1788, Advertisement (leaf n5), second edition; type D.
+- quote: "I had fallen into considerable mistakes in my conclusions respecting the quantities of heat contained in the permanently elastic fluids" (OCR) and "it appeared that the excess of the capacity of dephlogisticated, above that of fixed air, was not so great as I had at first imagined" (IMG n5).
+- edition opened: `..._crawford-adair-frs_1788`, n5. IMG for the second sentence; OCR for the first.
+### L-I7-9
+- claim: Crawford 1788 prints a table of comparative heats with dephlogisticated air 4.7490, atmospherical air 1.7900, fixed air 1.0454, arterial blood 1.0300, venous blood .8928, water 1.0000.
+- class: content of a paper; source: 1788, Appendix pp. 489 to 491; type D; quote: "Table of the comparative heats of different bodies, as determined by the preceding experiments. Inflammable air 21,4000 Dephlogisticated air 4.7490 Atmospherical air 1.7900 ... Water 1.0000 ..."; edition: n506 to n508, IMG.
+### L-I7-10
+- claim: Crawford (1779) attended Irvine's chemical lectures at Glasgow and credits Irvine's solution of Black's discovery of latent heat as the origin of his experiments.
+- class: tie (teaching) and credit; source: 1779, p. 17 footnote; type D; quote: "I was led to the consideration of this subject, in consequence of having attended the chymical Lectures of the learned and ingenious Dr. Irvine of Glasgow. And it is a tribute of justice which I owe to this philosopher, to acknowledge, that the solution which he has given of Dr. Black's celebrated discovery of latent heat ... suggested the views which gave rise to my experiments."; edition: n24, IMG.
+- note: the page does not say that Crawford or Irvine had the doctrine of capacity before or with Black; p. 12 (OCR) says the fact "has, for several years, been taught publickly by Dr. Black and Dr. Irvine".
+### L-I7-11
+- claim: the 1788 advertisement dates the experiments to summer 1777 at Glasgow, communicated in autumn 1777 to Reid, Wilson and Irvine, explained in winter 1777 to 1778 in the Royal Medical Society (Edinburgh).
+- class: date; source: 1788, Advertisement; type D (autobiographical statement of 1788); quote: "were made at Glasgow in the summer of the year 1777. They were communicated, in the autumn of that year, to Dr. Reid, Mr. Wilson, and Dr. Irvine."; edition: OCR (leaf n4 not viewed; the second page n5 IMG shows only the end of the credits).
+### L-I7-12
+- claim: Crawford 1788 cites the memoir of Lavoisier and De la Place by title, with the reading date "28 Juin 1783" (twice), and repeats its experiment on charcoal.
+- class: judgement in print and use of work; with the memoir's text on Crawford (other agents) it is a dispute in print in two directions (tie, D).
+- source: 1788, pp. 147 (footnote), 332 to 333, 338, 372 to 374; quote: "Messrs. Lavoisier and De la Place have endeavoured to show that, in some instances, the quantities of heat evolved, and the changes of capacity, do not correspond with each other; but they admit that the apparent deviations from this law, were not greater than such as might have arisen from unavoidable errors in their experiments." (IMG pp. 373 to 374).
+- note: FLAG D1: the memoir's reading date 18 June 1783 against Crawford's "28 Juin".
+
+### L-I7-13
+- claim: Wilcke 1781 prints "Rön om Eldens specifica myckenhet uti fasta kroppar, och om des afmätande" in the Nya Handlingar, tom. 2, Jan.-Mar. 1781, pp. 49 to 78.
+- class: date and head; source: p. 49 (IMG n52), title page OCR; type D (first printing); edition: archive.org `kungligasvenskav2217kung`. German translation: not found.
+### L-I7-14
+- claim: Wilcke prints and defines "Specifica-värme", by analogy with "Specifica-tyngd", and a second quantity "Relativa-värme" for equal volumes.
+- class: definition (rule C); source: p. 54 § 4 and p. 55 (IMG p. 54; OCR p. 55); type D; quote: "kan kallas kroppens Specifica-varme, som dess tyngd, jämförd med tyngden i en annan kropp af samma volum, får namn af dess Specifica-tyngd" (p. 54, IMG).
+- note: first occurrence in what I read; Wilcke 1772 was not read by me (chapter 3 did): "first printed use of the term" is not claimed.
+### L-I7-15
+- claim: Wilcke 1781 prints a table of the specific heats of 12 solid bodies, water = 1: gold 0.050, lead 0.042, silver 0.082, bismuth 0.043, copper 0.114, brass 0.116, iron 0.126, tin 0.060, zinc 0.102, antimony 0.063, agate 0.195, glass 0.187.
+- class: content of a paper (measured finding); source: p. 70 (IMG); type D; quote: "Specif. tyngd. Specific-värme. ... Gull - 19.040 ... 1/19.712 = 0.050"; five FLAGs on printed arithmetic (W1 to W5 in 3.4).
+### L-I7-16
+- claim: Wilcke's mixture method with ice-cold water replaces the measurement of the weight of melted snow; the snow rule (72 degrees of the Swedish thermometer) fixes the snow weight in column F.
+- class: content of a paper (method); source: pp. 52 to 54, 60 to 61 (IMG pp. 54, 61); type D; quote: "den sista operationen med Snön, var på visst sätt öfverflödig" (p. 54, IMG).
+- note: the memoir's footnote (b), the reasons given by the authors, not read by me.
+### L-I7-17
+- claim: Wilcke names Magellan, Crawford, Black and Kirwan as authors of work on almost the same grounds, on the evidence of Magellan's Essai of 1780.
+- class: judgement in print (use of work: the Essai); source: p. 78 § 21 (IMG n81); type D.
+### L-I7-18
+- claim: Robison's note (1803, p. 507) takes the words "specific heats" and "relative heats" from Wilcke, but its numbers (gold relative 1, specific 0.0526) are not Wilcke's (0.966 and 0.050).
+- class: attribution fact; source: Wilcke p. 70 and 74 (IMG); Robison from `ch03-black.md` line 435; type D against R (Robison 1803).
+
+### L-I7-19
+- claim: Magellan 1780 prints "Table des Raports de la Chaleur Spécifique, ou Feu Élémentaire, contenu en différentes Substances", communicated by Kirwan: 43 rows, water 1,000, ice (eau glacée) 0,900, air déphlogistiqué 87,000, air atmosphérique 18,670, air fixe 0,270.
+- class: content of a paper (measured finding of Kirwan and, for the airs, of Crawford); source: N° 410, p. 177 (IMG n18); type D; quote: "L'eau commune 1,000 / Glace (eau glacée) 0,900 / ... Air déphlogistiqué 87,000 / Air atmosphérique 18,670 / Air fixe 0,270".
+- note: no Kirwan original found; the second printed place of Crawford's "87".
+### L-I7-20
+- claim: Magellan credits "ou plutôt" Wilcke with the discovery that was the germ of Crawford's theory.
+- class: judgement in print (priority); source: N° 379, p. 165 (IMG n6) and the post-scriptum N° 434 III (p. 192, OCR); type D; quote: "Une découverte heureuse du Dr. Black ... (ou plutôt de Mr. Wilcke, Professeur de Physique à Stockholm), fut le germe de la théorie lumineuse, que le Dr. Crawford présenta au Public sur ce sujet."
+### L-I7-21
+- claim: Magellan defines "chaleur spécifique" as the quantity of absolute heat that belongs to each particle of a body in a given state; "chaleur sensible" as the excess accumulated on it.
+- class: definition (rule C); source: N° 384 to 385, p. 167 (OCR); type D; edition: leaf n8 (not viewed).
+### L-I7-22
+- claim: Magellan rejects the name "chaleur latente" ("n'est pas latente").
+- class: judgement in print (words); source: N° 402, p. 173 to 174 (OCR); type D.
+### L-I7-23
+- claim: Magellan reports Wilcke's 130 degrees (72 degrees Swedish = 129.6 F) and Black's 147 for the heat of fusion of ice, and (post-scriptum) Black's 108 degrees on Watt's letter.
+- class: use of work (reports of others); source: N° 400 to 401, 408 A, 434 III; type D; the arithmetic 72 x 1.8 = 129.6, `magellan_checks.py`.
+### L-I7-24
+- claim: Magellan writes the summary of Crawford's book and takes Crawford's pure-air number into Kirwan's table.
+- class: use of work; source: N° 378 to 380, 413 to 420 (pp. 165, 179 to 187; IMG p. 165); type D.
+
+### L-I7-25
+- claim: Kirwan 1787 has no table of specific heats and does not name Crawford, Magellan, Black or Lavoisier in the OCR text of the Estimate.
+- class: negative finding (OCR); source: `bim_eighteenth-century_an-estimate-of-the-tempe_kirwan-richard_1787` (122 leaves); type D (first printing); label OCR (not a page image).
+
+## Rows from the heats report (prefix L-C7)
+
+### L-C7-1
+- claim: The memoir on heat names its apparatus "une de nos machines"; the word "calorimètre" is not printed in pp. 378 to 408.
+- class: content of a paper
+- source: Lavoisier and Laplace, "Mémoire sur la chaleur", Mém. Acad. Sci. 1780 (printed 1784), pp. 378 to 408; first printing.
+- type: D
+- quote: "le cochon d'inde que nous avons mis en expérience dans une de nos machines, pour déterminer sa chaleur animale" (p. 403)
+- translation: "the guinea pig that we put in one of our machines to determine its animal heat" (agent)
+- edition opened: 1780, leaves 482 to 514 (leaf = page + 104 for pp. 378 to 379; page + 106 for pp. 380 to 408), IMG for every page; OCR search of the whole volume text for "calorim": no line in the memoir.
+- note: the first part (pp. 355 to 378) is `ch7-s6b-memoir`'s; I did not search it.
+
+### L-C7-2
+- claim: The memoir says its method of the ice is "indépendante de toute hypothèse".
+- class: quote
+- source: same, p. 407.
+- type: D
+- quote: "La méthode qui vient de nous conduire à ce résultat, est indépendante de toute hypothèse, & c'est-là son principal avantage; soit que la chaleur vienne de l'air pur, soit qu'elle vienne des corps qui se combinent avec lui, on ne peut douter que dans la combinaison de l'air pur avec la base de l'air fixe, il ne se développe une quantité considérable de chaleur"
+- translation: "The method that has just led us to this result is independent of every hypothesis, and that is its main advantage; whether the heat comes from the pure air or from the bodies that combine with it, one cannot doubt that a considerable quantity of heat is developed in the combination of the pure air with the base of fixed air" (agent)
+- edition opened: 1780, leaf 513, IMG.
+- note: "hypothèse" is spelled with the long s on the page. The memoir uses the word "hypothèses" in Article III (p. 387) for the two assumptions on heat.
+
+### L-C7-3
+- claim: The memoir states that respiration is a combustion.
+- class: quote
+- source: same, p. 406.
+- type: D
+- quote: "La respiration est donc une combustion, à la vérité fort lente, mais d'ailleurs parfaitement semblable à celle du charbon; elle se fait dans l'intérieur des poumons, sans dégager de lumière sensible, parce que la matière du feu, devenue libre, est aussitôt absorbée par l'humidité de ces organes"
+- translation: "Respiration is therefore a combustion, truly very slow, but otherwise perfectly like that of charcoal; it takes place inside the lungs, without giving out a visible light, because the matter of fire, having become free, is at once absorbed by the moisture of these organs" (agent)
+- edition opened: 1780, leaf 512, IMG.
+- note: none.
+
+### L-C7-4
+- claim: The memoir sets Lavoisier's opinion (heat "combinée" in pure air) beside Crawford's (heat "libre" in pure air) and does not choose.
+- class: content of a paper (relation class of the passage: judgement in print, neutral; and use of work, the number 87)
+- source: same, p. 394.
+- type: D
+- quote: "M. Craford a présenté une explication à peu-près semblable, dans un Ouvrage sur cet objet, publié à Londres en 1779 ... M. Lavoisier pense que la chaleur dégagée dans ces deux phénomènes, est combinée dans l'air pur ... au lieu que suivant M. Craford, la matière de la chaleur est libre dans l'air pur ... nous nous abstiendrons de prononcer sur leur exactitude"
+- translation: agent (see section 4 page map p. 394)
+- edition opened: 1780, leaf 500, IMG.
+- note: the memoir spells the name "Craford". "combinée" and "libre" are in italics on the page.
+
+### L-C7-5
+- claim: Weights of the airs used in the memoir: pure air to atmospheric air as 187 to 185; 0.47317 grain a pouce cube of pure air at 10 degrees and 28 pouces; fixed air about 7/10 grain; the atmospheric air weight is "déterminé fort exactement par M. de Luc".
+- class: content of a paper
+- source: same, p. 397.
+- type: D
+- quote: "on a observé que l'air pur est un peu plus pesant que l'air atmosphérique, environ dans le rapport de 187 à 185. Le poids de l'air atmosphérique a été déterminé fort exactement par M. de Luc."
+- translation: agent
+- edition opened: 1780, leaf 503, IMG.
+- note: the ratio 187 to 185 has no author in the text. Checks in `heats_art4.py`: ok.
+
+### L-C7-6
+- claim: The charcoal result rests on one trial, and the authors say so.
+- class: content of a paper
+- source: same, p. 398.
+- type: D
+- quote: "Nous n'avons pu faire qu'une expérience sur la chaleur dégagée dans cette combustion"
+- translation: "We could make only one experiment on the heat given out in this combustion" (agent)
+- edition opened: 1780, leaf 504, IMG.
+- note: results from that trial: 29.547 onces of ice per once of pure air changed, 26.692 per once of fixed air formed (my recomputation 29.5474 and 26.6921).
+
+### L-C7-7
+- claim: The animal-heat comparison is 10.38 onces of ice (computed from 224 grains of fixed air in 10 hours) against 13 onces measured, reduced by "deux onces & demie environ" to 10.5.
+- class: content of a paper
+- source: same, pp. 403 to 405.
+- type: D
+- quote: "En diminuant de deux onces & demie environ cette quantité de glace, on aura la quantité fondue par l'effet de la respiration de l'animal sur l'air"
+- translation: "By reducing this quantity of ice by about two and a half onces, one will have the quantity melted by the effect of the animal's respiration on the air" (agent)
+- edition opened: 1780, leaves 509 to 511, IMG.
+- note: FLAG: the 2.5 onces is chosen in the text, not measured. FLAG: the fixed air of the guinea pig run printed as 37.96 pouces is 38.86 by the printed rule of p. 397 (0.90 pouce); `heats_art4.py`.
+
+### L-C7-8
+- claim: The 1780 memoir cites the 1777 volume three times: p. 592 (combustion), p. 597 (the theory of the airs), p. 69 (the phosphorus ratio), and these pages carry what the memoir says.
+- class: cross-over
+- source: same, pp. 394, 398, 399; and Mém. Acad. 1777.
+- type: D
+- quote: "imprimé dans le volume de l'Académie, pour l'année 1777, page 592" (p. 394); "Mémoires de l'Académie pour l'année 1777, page 597, M. Lavoisier a été conduit à un résultat semblable par sa théorie générale de la formation des airs & des vapeurs" (p. 399); "année 1777, page 69" (p. 398)
+- translation: agent
+- edition opened: 1780 leaves 500, 504, 505, IMG; 1777 leaf 798 (p. 592) IMG, p. 597 and p. 69 OCR.
+- note: p. 597 of the 1777 volume carries the statement that pure air and fixed air owe their aeriform state to heat "combinée"; p. 69 is the phosphorus weights. The memoir of p. 420 is not cited by page in pp. 393 to 408 of the 1780 memoir (image reading of every page; the OCR has no "420" there). The OCR misses the "page 592" of p. 394 (italic digits), so OCR counts of page cites in this volume are not complete.
+
+### L-C7-9
+- claim: Lavoisier's 1777 memoir opens by assuming one fluid, "fluide igné, matière du feu, de la chaleur & de la lumière", free or combined.
+- class: content of a paper
+- source: Lavoisier, "De la combinaison de la matière du feu avec les fluides évaporables, et de la formation des fluides élastiques aëriformes", Mém. Acad. Sci. 1777 (printed 1780), p. 420; first printing.
+- type: D
+- quote: "Je supposerai dans ce Mémoire, & dans ceux qui le suivront, que la Planète que nous habitons est environnée de toutes parts d'un fluide très-subtil, qui pénètre, à ce qu'il paroît sans exception, tous les corps qui la composent; que ce fluide, que j'appellerai fluide igné, matière du feu, de la chaleur & de la lumière, tend à se mettre en équilibre dans tous les corps, mais qu'il ne les pénètre pas tous avec une égale facilité; enfin, que ce fluide existe tantôt dans un état de liberté, tantôt sous forme fixe, & combiné avec les corps."
+- translation: "I shall suppose in this memoir, and in those that will follow, that the planet we live on is surrounded on all sides by a very subtle fluid, which penetrates, as it seems without exception, all the bodies that compose it; that this fluid, which I shall call igneous fluid, matter of fire, of heat and of light, tends to come to equilibrium in all bodies, but does not penetrate them all with equal ease; lastly, that this fluid exists sometimes in a state of freedom, sometimes in a fixed form, and combined with bodies." (agent)
+- edition opened: 1777, leaf 608, IMG (the paragraph is compared with the image as to words; the OCR text is the source of the exact spelling).
+- note: first page where the matter of fire is "combiné": p. 420.
+
+### L-C7-10
+- claim: The 1777 memoir has the margin date "5 Septembre 1777" and so has the combustion memoir of p. 592.
+- class: date
+- source: Mém. Acad. 1777, pp. 420 and 592.
+- type: D
+- quote: "5 Septembre 1777" (margin note)
+- translation: same
+- edition opened: 1777, leaves 608 and 798, IMG.
+- note: the footnote of p. 595 says the memoir of p. 420 "a été lu depuis" the combustion memoir was deposited. I do not equate the margin date with the reading date. The "Séance publique de Pâques" named on pp. 425 and 599 has no printed date; Easter Sunday 1777 = 30 March 1777 (computed, `heats_rest.py`).
+
+### L-C7-11
+- claim: The 1777 memoir ends with the claim that every vapour, air or elastic fluid is a combination of fire with a fluid or a volatile solid.
+- class: quote
+- source: Mém. Acad. 1777, p. 432.
+- type: D
+- quote: "toute vapeur, tout air, & en général, tout fluide élastique aëriforme, est un combiné de la matière du feu avec un fluide, où même avec un corps solide volatil quelconque; que la volatilité n'est autre chose que la propriété qu'ont les corps de se dissoudre en quelque façon, de se combiner avec le fluide igné, & de former avec lui des fluides aëriformes"
+- translation: agent
+- edition opened: 1777, leaf 620, IMG.
+- note: none.
+
+### L-C7-12
+- claim: The experiment of the ether in the pump is "extrait d'un travail ... entrepris en commun par M. de la Place & par moi".
+- class: tie
+- source: Mém. Acad. 1777, p. 425.
+- type: D
+- quote: "ce que je vais dire à ce sujet, est extrait d'un travail très-considérable, entrepris en commun par M. de la Place & par moi, & dont l'Académie a déjà connoissance, d'après le Mémoire qui lui a été lu à la Séance publique de Pâques dernier"
+- translation: "what I am going to say on this subject is taken from a very large piece of work, undertaken together by M. de la Place and me, and of which the Academy already knows through the memoir read to it at the public session of last Easter" (agent)
+- edition opened: 1777, leaf 613 (p. 425), OCR (leaf rule p. 420 = leaf 608 tested; p. 425 not opened as an image).
+- note: joint work is stated by Lavoisier; the Traité tome 1 p. 12 says the memoir was read in 1777 "mais qui n'a pas été imprimé".
+
+### L-C7-13
+- claim: The 1777 memoir names Richman, de Mairan, Cullen and Baumé for the cooling by evaporation; footnote (c) prints "le 1.er Mai 1775" for Cullen's paper.
+- class: content of a paper
+- source: Mém. Acad. 1777, p. 424.
+- type: D
+- quote: "je pourrois transcrire tout ce qu'ont écrit sur le refroidissement, occasionné par l'évaporation, M. Richman (a), de Mairan (b), Cullen (c) & Baumé (d)"; footnote (c): "Mémoire lû à la Société d'Édimbourg, le 1.er Mai 1775, & imprimé dans le volume de l'année suivante des Mémoires de la même Société."
+- translation: agent
+- edition opened: 1777, leaf 612, IMG (text and footnotes).
+- note: FLAG: the year 1775 for the Edinburgh memoir of Cullen is probably 1755 (my outside knowledge; not tested here).
+
+### L-C7-14
+- claim: The combustion memoir (p. 592) puts the same model into a theory of combustion: pure air is a combination of the matter of fire as dissolvent with a base.
+- class: content of a paper
+- source: Lavoisier, "Mémoire sur la combustion en général", Mém. Acad. Sci. 1777, pp. 592 to 600, p. 596.
+- type: D
+- quote: "L'air pur d'après cela, celui que M. Priestley nomme air déphlogistiqué, est une combinaison ignée dans laquelle la matière du feu ou de la lumière entre comme dissolvant, & dans laquelle une autre substance entre comme base"
+- translation: agent
+- edition opened: 1777, leaf 802 (p. 596 = page + 206), OCR; p. 592 head IMG (leaf 798).
+- note: names Sthal, Franklin, Boerhaave, Priestley, Macquer (section 6).
+
+### L-C7-15
+- claim: A footnote of the combustion memoir says the memoir of p. 420 was read after, and gives its page.
+- class: cross-over
+- source: Mém. Acad. 1777, p. 595, footnote.
+- type: D
+- quote: "Ce Mémoire a été lu depuis, & il se trouve imprimé page 420 de ce volume"
+- translation: "This memoir has been read since, and it is printed on page 420 of this volume" (agent)
+- edition opened: 1777, leaf 801 (p. 595 = page + 206), IMG (downloaded and read in this pass; the footnote marker "*" follows "Académie" in the line "dépofé au Secrétariat de cette Académie*").
+- note: the footnote goes with the sentence "comme je l'ai fait voir dans un Mémoire déposé au Secrétariat de cette Académie".
+
+### L-C7-16
+- claim: In the Traité of 1789 the cause of heat is named "calorique" ("le fluide éminemment élastique qui la produit"), and Lavoisier connects the name to his 1777 memoir.
+- class: quote
+- source: Lavoisier, Traité élémentaire de chimie, Paris, Cuchet, 1789, tome 1, p. 5; first edition.
+- type: D
+- quote: "Nous avons en conséquence désigné la cause de la chaleur, le fluide éminemment élastique qui la produit, par le nom de calorique."
+- translation: "We have therefore named the cause of heat, the eminently elastic fluid that produces it, by the name of caloric." (agent)
+- edition opened: T1, leaf 55, IMG.
+- note: the sentence before: "C'est ce qui m'avoit déterminé, dans le mémoire que j'ai publié en 1777, (Recueil de l'Académie, page 420,) à la désigner sous le nom de fluide igné & de matière de la chaleur."
+
+### L-C7-17
+- claim: The Traité says caloric need not be a real matter.
+- class: quote
+- source: Traité tome 1, pp. 5 to 6.
+- type: D
+- quote: "nous ne sommes pas même obligés de supposer que le calorique soit une matière réelle: il suffit ... que ce soit une cause répulsive quelconque qui écarte les molécules de la matière"
+- translation: agent
+- edition opened: T1, leaf 55 (p. 5) IMG; p. 6 OCR.
+- note: none.
+
+### L-C7-18
+- claim: The Traité defines free and combined caloric on p. 21.
+- class: quote
+- source: Traité tome 1, p. 21.
+- type: D
+- quote: "Le calorique libre est celui qui n'est engagé dans aucune combinaison." "Le calorique combiné est celui qui est enchaîné dans les corps par la force d'affinité ou d'attraction, & qui constitue une partie de leur substance, même de leur solidité."
+- translation: agent
+- edition opened: T1, leaf 71, OCR (the page is from the leaf rule; not opened).
+- note: the book prints no sentence "le calorique est ..." as a definition; section 4f.
+
+### L-C7-19
+- claim: The Traité cites the 1777 memoir by page twice (p. 420 and "page 426") and the 1780 memoir by page 364 (tome 1 p. 23), page 355 (tome 1 p. 65 and tome 2 p. 65) and, in a footnote, page 335.
+- class: cross-over
+- source: Traité tome 1 pp. 5, 9, 12, 23, 65; tome 2 p. 65.
+- type: D
+- quote: "(Voyez Mém. page 426.)" (tome 1 p. 9); "Mém. Académ. 1780, page 335." (tome 1 p. 12, footnote); "année 1780, page 364" (tome 1 p. 23); "M. de la Place & moi, année 1780, page 355" (tome 1 p. 65, OCR); "année 1780, page 355" (tome 2 p. 65)
+- translation: agent
+- edition opened: T1 leaves 59, 62, 73 IMG; T2 leaf 79 (p. 65) OCR.
+- note: p. 355 is the first page of the memoir on heat; p. 364 is inside it (I did not open p. 364); p. 335 is another memoir (not opened). The ether experiment of 1777 is on pp. 425 to 426 of the 1777 volume: "page 426" is correct; the OCR reads "416", the image reads 426.
+
+### L-C7-20
+- claim: The word "calorimètre" is coined in the Traité, tome 2 p. 68, and the 1789 text gives the first idea of the method to Laplace.
+- class: act
+- source: Traité tome 2, pp. 67 to 68.
+- type: D
+- quote: "la méthode que nous avons employée dans ce genre d'expériences, dont la première idée appartient à M. de la Place ... nous y avons suppléé au moyen de l'appareil suivant, auquel je donnerai le nom de calorimètre."
+- translation: "the method that we have used in this kind of experiment, the first idea of which belongs to M. de la Place ... we have replaced it by the following apparatus, to which I shall give the name of calorimeter." (agent)
+- edition opened: T2, leaves 81 and 82 (pp. 67 and 68 by the leaf rule), OCR.
+- note: the 1789 text calls the apparatus "calorimètre" in the first person; the 1780 pages say "machine". Wilcke's priority is said by third parties on p. 313 and in the 1780 footnote of p. 373 (first part).
+
+### L-C7-21
+- claim: Planche VI of the Traité (the calorimeter) is signed "Paulze Lavoisier, Sculp."
+- class: content of a paper
+- source: Traité, plates volume, Planche VI.
+- type: D
+- quote: "Paulze Lavoisier, Sculp." (lower right of the plate; upper right "Planche VI.")
+- translation: "Paulze Lavoisier, engraved (this)" (agent)
+- edition opened: T3, leaf 287, IMG (3458 by 2460 pixels).
+- note: the form is the abbreviation "Sculp.". I did not read the signatures of the other plates (the furnace plate on leaf 301 shows a partial "Pau...").
+
+### L-C7-22
+- claim: The Tableau des substances simples (tome 1 p. 192) has 33 entries, with Lumière and Calorique first and second.
+- class: content of a paper
+- source: Traité tome 1, p. 192.
+- type: D
+- quote: "Tableau des substances simples" (title; two columns "Noms nouveaux" and "Noms anciens correspondans")
+- translation: agent
+- edition opened: T1, leaf 242, IMG; count 5 + 6 + 17 + 5 = 33 (`heats_rest.py`).
+- note: the old names of the entry "Calorique" are "Chaleur; Principe de la chaleur; Fluide igné; Feu; Matière du feu & de la chaleur".
+
+### L-C7-23
+- claim: Lavoisier qualifies "simple" in the Observations on the Tableau.
+- class: quote
+- source: Traité tome 1, p. 194.
+- type: D
+- quote: "Nous ne pouvons donc pas assurer que ce que nous regardons comme simple aujourd'hui le soit en effet: tout ce que nous pouvons dire, c'est que telle substance est le terme actuel auquel arrive l'analyse chimique, & qu'elle ne peut plus se subdiviser au-delà dans l'état actuel de nos connoissances."
+- translation: "We cannot therefore be sure that what we take as simple today is so in fact: all we can say is that such a substance is the present end point of chemical analysis, and that it cannot be divided further in the present state of our knowledge." (agent)
+- edition opened: T1, leaf 244 (p. 194 by the rule), OCR.
+- note: the Observations are headed "Sur le Tableau des Substances simples, ou du moins de celles que l'état actuel de nos connoissances nous oblige à considérer comme telles" (p. 193, OCR).
+
+### L-C7-24
+- claim: The Traité states conservation of matter in the chapter on vinous fermentation, pp. 140 to 141.
+- class: quote
+- source: Traité tome 1, pp. 140 to 141.
+- type: D
+- quote: "car rien ne se crée, ni dans les opérations de l'art, ni dans celles de la nature, & l'on peut poser en principe que, dans toute opération, il y a une égale quantité de matière avant & après l'opération; que la qualité & la quantité des principes est la même, & qu'il n'y a que des changemens, des modifications."
+- translation: agent
+- edition opened: T1, leaves 190 and 191, IMG.
+- note: the sentence is on the foot of p. 140 and the top of p. 141 (the page break is after "ni dans").
+
+### L-C7-25
+- claim: "Calorique" is first printed in this book at p. 31 of the Méthode, in the memoir of de Morveau read 2 May 1787 (not in Lavoisier's memoir of 18 April, pp. 1 to 25).
+- class: act
+- source: Guyton de Morveau, "Mémoire sur le développement des principes de la Nomenclature méthodique, lu à l'Académie, le 2 Mai 1787", in Méthode de nomenclature chimique, Paris, Cuchet, 1787, p. 31 (the memoir starts p. 26).
+- type: D
+- quote: "nous avons pensé qu'il falloit distinguer la chaleur, qui s'entend ordinairement d'une sensation, du principe matériel qui en est la cause, & nous avons désigné ce dernier par le mot calorique."
+- translation: "we thought that heat, which is usually taken as a sensation, had to be told apart from the material principle that is its cause, and we named this one by the word caloric." (agent)
+- edition opened: Mth, leaf 41, IMG.
+- note: "first print" is within this book only; I did not search earlier prints. The text speaks as "nous" for the joint work; the author of the memoir is de Morveau. The Traité tome 1 p. 5 (L-C7-16) says the four authors chose the word in their common work. Lavoisier's own memoir of 18 April 1787 (pp. 1 to 25) has no "calorique" (OCR search; not every page opened as an image).
+
+### L-C7-26
+- claim: "Hidrogène" (spelled with an i) is first printed at p. 33 of the Méthode, in de Morveau's memoir, with the meaning "engendrant l'eau"; the spelling "hydrogène" is at p. 69, and the entry "hydrogène (case 4)" in Fourcroy's memoir at p. 79.
+- class: act
+- source: Méthode, pp. 33 to 34 (de Morveau), 69 (de Morveau), 79 (Fourcroy, memoir from p. 73).
+- type: D
+- quote: "nous l'avons appellé Hidrogène, c'est-à-dire engendrant l'eau; l'expérience ayant prouvé que l'eau n'est en effet que l'hidrogène oxigèné" (pp. 33 to 34, word split across the page break); "l'hydrogène (case 4), ou la base du fluide élastique appellé gaz inflammable" (p. 79)
+- translation: "we have called it Hidrogène, that is to say 'engendering water'; experiment having proved that water is in fact only oxygenated hydrogen" (agent)
+- edition opened: Mth, leaf 43 (p. 33) IMG; leaf 79 (p. 69) IMG; p. 34 and pp. 79, 83 OCR.
+- note: p. 30 still says "gas inflammable". The first section of this report (an earlier OCR pass with pattern "ydro") gave p. 69 as first; the image of p. 33 shows it was wrong.
+
+### L-C7-27
+- claim: Third parties in 1789 compared Lavoisier's caloric with Black's theory of capacity, and credited Wilcke with the first idea of the calorimeter.
+- class: quote (relation class of the passages: judgement in print, by third parties)
+- source: Traité tome 2, end: report of the Académie (4 Feb. 1789), extract of the Société Royale de Médecine (6 Feb. 1789), p. 313.
+- type: D
+- quote: "On pourroit lui reprocher d'avoir insisté trop peu sur la propriété élastique & compressible du calorique, & de-là résulte une différence entre ses principes & la théorie de M. Black, sur la capacité de chaleur"; "un appareil ingénieux, dont la première idée est due à M. Wilcke, Physicien Anglois, mais qui a été changé & bien perfectionné par M. de la Place"
+- translation: agent
+- edition opened: T2, OCR text lines 17622 to 17627 and 18337 to 18340; not opened as images.
+- note: the two reports are not by Lavoisier; the text calls Wilcke "Physicien Anglois" (Swedish by my outside knowledge).
+
+### L-C7-28
+- claim: The tôle example of the calorimeter chapter has a printed mass in words that agrees with the decimal only for "2 gros", and an ice weight whose words (5 gros) differ from the decimal (6 gros) by 0.0078 livre.
+- class: content of a paper
+- source: Traité tome 2, pp. 78 to 79.
+- type: D
+- quote: "qui pesoient ensemble 7 livres 11 onces 2 gros 36 grains" (decimal 7.7070319); "de 1 livre 1 once 5 gros 4 grains, = 1,109795"
+- translation: agent
+- edition opened: T2, leaf 92 (p. 78) IMG for the mass ("2 gros": the OCR reads 1 gros); leaf 93 (p. 79) IMG for "1 livre 1 once 5 gros 4 grains, = 1,109795", "0,85369" and "0,110770"; image read in this pass.
+- note: FLAG confirmed on the image of p. 79 (5 gros in words; 6 gros would agree with the decimal); `heats_rest.py` (words 1.101997, decimal 1.109795, difference 0.0078 livre = 1 gros).
+
+---
+
+## Rows from the lives report (prefix L-V7)
+
+### L-V7-1
+- claim: Lavoisier and Laplace read a joint memoir at the Académie in 1777; it was never printed.
+- class: tie
+- source: Lavoisier, "Mémoire sur quelques fluides qu'on peut obtenir dans l'état aériforme ...", Mémoires de l'Académie royale des sciences, année 1780 (Paris, 1784), pp. 335 and 337 note (c); first printing.
+- type: D
+- quote: "Nous avons déjà établi, M. de la Place & moi, dans un Mémoire lû à l'Académie en 1777, que l'éther se vaporisoit à une température de 32 à 33 degrés" and "Le Mémoire fait en commun par M.rs Lavoisier & de la Place n'a point été imprimé."
+- translation: "We have already established, M. de la Place and I, in a memoir read at the Académie in 1777, that ether vaporised at a temperature of 32 to 33 degrees" and "The memoir made in common by Messrs Lavoisier and de la Place has not been printed." (translation by the agent)
+- edition opened: https://archive.org/download/histoiredelacad80hist/page/leaf439_w900.jpg and leaf441; IMG
+- note: the day of the reading is not printed. The memoir that carries these lines is by Lavoisier alone.
+
+### L-V7-2
+- claim: The memoir on heat of 18 June 1783 opens in the voice of Laplace.
+- class: cross-over
+- source: Mémoires de l'Académie royale des sciences, année 1780 (Paris, 1784), p. 355; first printing.
+- type: D (the text); the attribution of the voice is H (inference by comparison with p. 335)
+- quote: "Ce Mémoire est le résultat des expériences sur la chaleur, que nous avons faites en commun, M. de Lavoisier & moi, pendant l'hiver dernier"
+- translation: "This memoir is the result of the experiments on heat that we made in common, M. de Lavoisier and I, during the last winter" (translation by the agent)
+- edition opened: `histoiredelacad80hist` leaf 459; IMG
+- note: Lavoisier writes "M. de la Place & moi" in his own memoir of the same volume (p. 335, IMG). The text does not say which author wrote which part.
+
+### L-V7-3
+- claim: Lavoisier and Laplace sat together on the Académie's Hôtel-Dieu commission (Histoire for 1785).
+- class: tie
+- source: Histoire de l'Académie royale des sciences, année 1785, "Examen d'un projet de translation de l'Hôtel-Dieu", the commissioners' report; the page of the list not fixed.
+- type: D
+- quote: "Par M.rs de Lassone, Daubenton, Tenon, Bailly, Lavoisier, la Place, Coulomb, d'Arcet"
+- translation: not needed (names)
+- edition opened: `histoiredelacad85hist` OCR, lines 371 to 378; the volume opens at leaf 13 = p. 1 (IMG)
+- note: OCR only for the list.
+
+### L-V7-4
+- claim: Black wrote to Lavoisier that he taught the new system to his students (letter printed March 1791).
+- class: tie
+- source: Annales de chimie, vol. 8 (March 1791), pp. 225 to 229, "Copie d'une lettre de M. Joseph Black ... à M. Lavoisier".
+- type: D
+- quote: "Vous avez été instruit que je cherchois à faire comprendre dans mes cours à mes élèves, les principes & les explications du nouveau système que vous avez si heureusement inventé, & que je commence à leur recommander comme plus simple, plus uni, mieux soutenu par les faits que l'ancien système."
+- translation: "You were informed that I tried to make my students understand in my courses the principles and the explanations of the new system that you have so happily invented, and that I begin to recommend it to them as simpler, more uniform, better supported by the facts than the old system." (translation by the agent)
+- edition opened: `annalesdechimie01morvgoog` leaf 228 = p. 226; IMG
+- note: the letter has no date in the print. The letter that FER p. 106 quotes ("Il est bien juste ...") is Lavoisier's, not this one; see L-V3-36.
+
+### L-V7-5
+- claim: Black calls himself a former teacher of phlogiston for thirty years and says the new doctrine is better founded.
+- class: quote
+- source: same letter, pp. 227 to 228.
+- type: D
+- quote: "ayant été habitué trente ans à croire & à enseigner la doctrine du phlogistique" and "je suis convaincu que votre doctrine est infiniment mieux fondée que l'ancienne"
+- translation: "having been used for thirty years to believe and to teach the doctrine of phlogiston" and "I am convinced that your doctrine is infinitely better founded than the old one" (translation by the agent)
+- edition opened: leaves 229 to 230; OCR (the spelling of the OCR is damaged; the words are read with the long s as s)
+- note: OCR only; compare the image before print.
+
+### L-V7-6
+- claim: Lavoisier wrote to Black in 1789 with the Traité that Black opened the road.
+- class: tie
+- source: Grimaux, Lavoisier 1743-1794 (1888), the chapter on the Traité (page not fixed; OCR line 9160 area).
+- type: H quoting D
+- quote: "Vous y trouverés une partie des idées dont vous avés jeté les premiers germes ... Ce n'est qu'en tremblant que je soumets la doctrine nouvelle au premier de mes juges, à celui dont j'ambitionne le plus les suffrages."
+- translation: "You will find in it a part of the ideas of which you threw the first seeds ... It is only trembling that I submit the new doctrine to the first of my judges, to him whose votes I most wish for." (translation by the agent)
+- edition opened: `b3377965x`; OCR
+- note: not compared with the image; the date of the letter is not in the lines read.
+
+### L-V7-7
+- claim: Kirwan wrote to Berthollet in 1792 that he abandoned phlogiston.
+- class: quote
+- source: Grimaux, Lavoisier 1743-1794 (1888), p. 124.
+- type: R/H (Grimaux; the original is not found)
+- quote: "en 1792 il écrivait à Berthollet : « Enfin, je mets bas les armes et j'abandonne le phlogistique »"
+- translation: "in 1792 he wrote to Berthollet: 'At last I lay down my arms and I give up phlogiston'" (translation by the agent)
+- edition opened: `b3377965x` leaf 156; IMG (me)
+- note: **the OCR reads 1799; the image reads 1792.** The task text says 1799.
+
+### L-V7-8
+- claim: The Kirwan translation of 1788 was made by Marie-Anne Lavoisier, with notes by six chemists.
+- class: act
+- source: Grimaux (1888), p. 124 and note 1.
+- type: H
+- quote: "La traduction en fut confiée à Mme Lavoisier. Guyton de Morveau, Lavoisier, Laplace, Monge, Berthollet et Fourcroy se chargèrent de la critique du livre de Kirwan"
+- translation: "The translation of it was entrusted to Mme Lavoisier. Guyton de Morveau, Lavoisier, Laplace, Monge, Berthollet and Fourcroy took on the criticism of Kirwan's book" (translation by the agent)
+- edition opened: `b3377965x` leaf 156; IMG (me)
+- note: Laplace's own note was not found by the helper agent in the translation.
+
+### L-V7-9
+- claim: Fourier says Lavoisier and Laplace united their efforts on the measure of heat and on the expansion of solids.
+- class: tie (judgement in print, R)
+- source: Fourier, "Éloge historique de M. le marquis de Laplace", read 15 June 1829; Mémoires de l'Académie royale des sciences de l'Institut de France, vol. 10, leaf 110 (printed folio "cliv").
+- type: R
+- quote: "Ces deux hommes célèbres réunirent leurs efforts. Ils entreprirent et achevèrent des recherches fort étendues pour mesurer l'un des éléments les plus importants de la théorie physique de la chaleur."
+- translation: "These two famous men joined their efforts. They undertook and finished very extensive researches to measure one of the most important elements of the physical theory of heat." (translation by the agent)
+- edition opened: `mmoiresdelacad10memo` leaf 110; IMG
+- note: Fourier gives no date for it.
+
+### L-V7-10
+- claim: Laplace was born on 23 March 1749 in Normandy and died in 1827; the Éloge prints the day of death as "5 mai".
+- class: date
+- source: same Éloge, leaf 114 (printed folio "c").
+- type: R
+- quote: "Il est né le 23 mars 1749; il a succombé, dans la 78.me année de son âge, le 5 mai 1827, à neuf heures du matin."
+- translation: "He was born on 23 March 1749; he died, in the 78th year of his age, on 5 May 1827, at nine in the morning." (translation by the agent)
+- edition opened: leaf 114; IMG
+- note: the age "78th year" fits 5 March 1827 and not 5 May (`dates2.py`).
+
+### L-V7-11
+- claim: Laplace, on arrival in Paris, was not received by d'Alembert until he sent a letter on mechanics; d'Alembert then obtained the post at the École militaire.
+- class: act
+- source: Fourier, same Éloge, folios "lxxxii" to "lxxxiii".
+- type: R (Fourier, from Laplace's account)
+- quote: "Monsieur, vous voyez que je fais assez peu de cas des recommandations; vous n'en aviez pas besoin. Vous vous êtes fait mieux connaître; cela me suffit: mon appui vous est dû."
+- translation: "Sir, you see that I make little of recommendations; you did not need any. You have made yourself better known; that is enough for me: my support is due to you." (translation by the agent)
+- edition opened: OCR of `mmoiresdelacad10memo`; image not viewed
+- note: no year in Fourier's text.
+
+### L-V7-12
+- claim: Fourier did not give Laplace's political offices.
+- class: quote
+- source: same Éloge, leaf 108 (folio "clij").
+- type: R
+- quote: "qu'importe à la postérité, qui aura tant d'autres détails à oublier, d'apprendre ou non que Laplace fut quelques instants ministre d'un grand état?"
+- translation: "what does it matter to posterity, which will have so many other details to forget, to learn or not that Laplace was for a few moments minister of a great state?" (translation by the agent)
+- edition opened: leaf 108; IMG
+- note: the dates 1799, 1806, 1817 are not in the Éloge.
+
+### L-V7-13
+- claim: The saying attributed to Lagrange is Delambre's report of a private talk.
+- class: quote
+- source: Delambre, notice on Lagrange, read 1813, Mémoires de l'Institut 1812 (first printing not found); reprint Oeuvres de Lagrange vol. 1 (1867), p. xl; GRX p. 306.
+- type: R
+- quote: see part 1.
+- translation: see part 1.
+- edition opened: GRX leaf 362 (p. 306) IMG; LAG OCR
+- note: Delambre's sentence does not name Lavoisier. See flag F10 and part 1.
+
+### L-V7-14
+- claim: Crawford's death by his own hand is first in print in 1831.
+- class: motive
+- source: Thomson, History of Chemistry, vol. 2 (1831), pp. 139 to 140.
+- type: R
+- quote: not copied (the helper did not record the words)
+- translation: none
+- edition opened: leaves 157 to 158; IMG (helper)
+- note: no source is cited there; the documents of 1795 that the helper read give no cause.
+
+### L-V7-15
+- claim: Wilcke's snow and ice paper of 1772 is 31 years before Black's own printed text.
+- class: date
+- source: Wilcke, Kongl. Vet. Akad. Handlingar 1772 vol. 33, pp. 97 to 119; Black, Lectures (1803), p. 79.
+- type: D
+- quote: Black: "the valuable experiments of Jo. Carl. Wilcke" (LEC p. 79)
+- translation: none (English)
+- edition opened: H72 leaves 105 to 129 (by the rule leaf = page + 8 near p. 97 and + 10 near p. 118); LEC leaf 161; IMG (helper)
+- note: Black's own teaching date (1757 to 1759) rests on letters of 1780 and 1801 (R).
+
+### L-V7-16
+- claim: Magellan is called "spy" only in twentieth-century summaries.
+- class: motive
+- source: DSB entry (Pierson), SEC. No document of the time uses the word (list in 4.4).
+- type: H
+- quote: none
+- translation: none
+- edition opened: NO
+- note: the documents show paid commissions (BIR p. 156) and one export evasion (BIR pp. 153 to 154, OCR).
+
+### L-V7-17
+- claim: The Académie was suppressed by the decree of 8 Aug. 1793.
+- class: date
+- source: Grimaux (1888), the chapter of 1793 (page not fixed; OCR line 10585 of `grimaux.txt`).
+- type: H
+- quote: "le 8 août 1793, à la suite d'un rapport de Grégoire, présenté au nom du Comité de l'instruction publique, la Convention décrétait la suppression de toutes les Sociétés savantes"
+- translation: "on 8 August 1793, after a report by Grégoire, presented in the name of the Committee of public instruction, the Convention decreed the suppression of all learned societies" (translation by the agent)
+- edition opened: `b3377965x`; OCR
+- note: 8 Aug. 1793 was a Thursday.
+
+The rows of part 1 (arrest, prison, trial, execution, Marie-Anne's aftermath) are in the tables of part 1; each row there carries source, type, label and quote, and is its own ledger entry (rows L-V7-1 to L-V7-17 above are the ones with new quotes or new class decisions).
+
+## Tie events (lives report, part 7)
+
+### 7.1 Tie events with a document (quotes are in the tables above; this list is the count)
+
+1. **Lavoisier and Laplace, 1777:** joint memoir, unprinted; two quotes (MEM80 pp. 335, 337; IMG).
+2. **Lavoisier and Laplace, 18 June 1783:** joint memoir (MEM80 p. 355; IMG). With the events of 24 and 28 June 1783 (ch06): 3 events with a quote.
+3. **Lavoisier and Laplace, 1785:** Hôtel-Dieu commission (H85; OCR).
+4. **Lavoisier and Laplace, 1788:** title page of the Kirwan translation (IMG; use of work; Laplace's note not found).
+5. **Lavoisier and Black:** Lavoisier to Black 1774, 1789, 5 July 1790, 13 Nov. 1790 (GRX, OCR; type H quoting D); Black to Lavoisier 1791 (Annales, IMG); the "disciples" letter (FER, IMG, ch03). **Both directions in documents.**
+6. **Black and Watt, 28 May 1784:** received the memoir (ch06).
+7. **Kirwan and Cavendish:** PT74 (OCR; both ways).
+8. **Kirwan and Lavoisier:** KIR87 and KIRFR (OCR; IMG on the title); GRX p. 124 (IMG me).
+9. **Kirwan and Crawford:** CR88 dedication; KIR87 p. 4 (OCR; both ways).
+10. **Kirwan and Priestley:** letter printed in the Reply (OCR).
+11. **Kirwan and Berthollet:** the letter of 1792 (IMG me, as reported by Grimaux).
+12. **Kirwan and Magellan:** table of specific heats (ch06).
+13. **Magellan and Lavoisier:** letters 1772 to 1777 (list; text not read); GRX pp. 51, 137 (IMG, helper).
+14. **Magellan and Watt:** letters of 1780 and 1783 to 1784 (IMG, helper).
+15. **Magellan and Priestley:** T-13 (ch05).
+16. **Delambre and Lagrange:** a letter and a visit in 1794 (part 1; R).
+17. **Lagrange and Lavoisier:** "le cabinet de Lavoisier" (part 1; R; one line).
+
+Count of tie events that carry a quote in this task: 12 new or newly quoted (items 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 13, 14, with the events of 24 and 28 June 1783 only cross-referenced). Items 6, 12, 15 are reused from earlier chapters. Items 16 and 17 are in part 1.
+
+### 7.2 Judgement in print and use of work (not ties)
+
+Wilcke on Crawford, Black and Kirwan (H81 p. 78); Magellan on Wilcke (ESS pp. 165 to 166); Black on Wilcke (LEC p. 79); Crawford on Lavoisier and Laplace (CR88); Watt on Magellan (MUIR2 pp. 117 to 118); Fourier on Laplace and Lavoisier (R, IMG); Marat's pamphlet naming Monge, Laplace, Baumé, Cassini, Fourcroy, Lavoisier (GRX, OCR); the common treatment of Lavoisier and Laplace in the purge of Dec. 1793.
+
+### 7.3 "No tie found" (with what was searched)
+
+- **Laplace and Black.** Searched: GRX (all hits of "Black" listed in `grx_black.txt`; none names Laplace); the Annales letter of 1791; MUIR2 pages read by the helpers; M46 p. 66 (Black names the memoir, not a letter to Laplace). No letter, meeting or joint act found.
+- **Laplace and Wilcke.** Searched: H72 and H81 (the helper's OCR counts), Fourier's Éloge. No document. The only link is the 1783 memoir's note on Wilcke's memoir of 1781 (ch06 record; not re-opened).
+- **Laplace and Crawford.** Searched: CR88 text (the helper); Fourier. No document names both in a joint act. Crawford's 1788 reply to the 1783 memoir is a judgement in print, one way.
+- **Lavoisier and Crawford.** The memoir of 1783 names Crawford (ch06); CR88 answers it: both directions in print, but **no letter or meeting**. Class: judgement in print both ways; I do not class it as a tie.
+- **Lavoisier and Wilcke; Laplace and Magellan; Cavendish and Crawford, Magellan, Wilcke; Magellan and Cavendish, Wedgwood; Wilcke and Franklin, Volta, Priestley, Wedgwood; Crawford and Priestley, Black, Irvine** (other than Irvine's letter of 27 Jan. 1780 in CR88, OCR): no document found; the helpers searched the works named in 4.1 to 4.4.
+- **Laplace for or against Lavoisier in 1793 to 1794.** No petition, letter or act in GRX pp. 257 to 322.
+- **The plan's line "cross-over: one memoir by a chemist and a mathematician".** The documents show a memoir headed "Par M.rs Lavoisier & de la Place" (MEM80 p. 355, IMG). They do not say who wrote which part, except the voice of the first paragraph ("M. de Lavoisier & moi"), which I attribute to Laplace by comparison (part 1). The word "cross-over" and the idea of a division "chemist writes chemistry, mathematician writes mathematics" are not in any document that I read.
+
+## Timeline 1777 to 1794 (lives report, part 6)
+
+Weekdays by `dates.py` and `dates2.py` (both print PASS). Type D is a document of the time; R a later recollection; H a historian.
+
+| Date | Act | Source and page | Type | Label |
+|---|---|---|---|---|
+| 1777 | Lavoisier's memoir on combustion and the matter of fire | earlier chapters (ch05); **not re-opened** | D | not obtained here |
+| 1777 (day not printed) | Joint memoir of Lavoisier and "de la Place" on the vapour of ether, read at the Académie, never printed | MEM80 pp. 335, 337 | D | IMG |
+| 1779 | Crawford, *Experiments and Observations on Animal Heat*, 1st ed. | title leaf 2 | D | IMG (helper) |
+| 1780 | Magellan, *Essai*; N° 409 to 411 print Kirwan's table of specific heats | ESS; ch06 | D | IMG (title); OCR |
+| 27 Jan. 1780 (Thu.) | Irvine's letter (printed in CR88) | CR88 | D | OCR |
+| Jan. to Mar. 1781 | Wilcke, "Rön, Om Eldens specifica myckenhet" | H81 pp. 49 to 78 | D | IMG (helper) |
+| 30 Nov. 1782 (Sat.) | Kirwan receives the Copley medal | GM Dec. 1782 p. 595 | D | IMG (helper) |
+| Winter 1782 to 1783 | Ice experiments of Lavoisier and Laplace | MEM80 p. 355 | D | IMG |
+| 1 May 1783 (Thu.) | Cavendish's paper read (Hutchins's mercury) | not opened | | **not reached** |
+| 18 June 1783 (Wed.) | Memoir on heat read | MEM80 p. 355 | D | IMG |
+| 24 June 1783 (Tue.) | Experiment on the two airs at the Arsenal | MAC p. 472 (ch06 8.1) | D | IMG |
+| 28 June 1783 (Sat.) | Laplace to De Luc | M46 p. 41 (ch06) | D | OCR |
+| 1784 | The volume 1780 printed ("M.DCC.LXXXIV") | MEM80 title leaf 5 (image agent) | D | IMG |
+| 5 Feb. 1784 (Thu.) | Kirwan's Remarks read at the Royal Society | PT74 | D | OCR |
+| 28 May 1784 (Fri.) | Black to Watt: received "Lavoisier's and De La Place's Memoir" | M46 p. 66 (ch06) | D | OCR |
+| 1785 (Histoire for 1785) | Hôtel-Dieu commission: Lavoisier and la Place both named | H85 | D | OCR |
+| **1785** | **Laplace "pensionnaire"** | **not found in a document that I read** | | **not reached** |
+| 1787 | *Méthode de nomenclature chimique* | GRX p. 123 | H | IMG (ch06) |
+| 1788 | Crawford, 2nd ed. | title leaf 4; dedication leaf 3 | D | IMG; OCR |
+| 1788 | Kirwan's *Essai* in French, with notes | GRX p. 124 n. 1 (IMG me); title leaf 8 | D | IMG |
+| Jan. to Mar. 1789 | *Traité élémentaire de chimie*: printed by Cuchet, 2,000 copies; shown to the king in February; on sale in March | GRX p. 124 note 3 | H | IMG (me) |
+| 1789 to 1790 | Respiration experiments; drawings of Marie-Anne | ch06 | H | OCR |
+| 1790 to 1793 | Commission on weights and measures | GRX pp. 221 to 222 | H | OCR |
+| 5 July 1790 (Mon.) | Lavoisier to Black | GRX pp. 201 to 202 | H quoting D | OCR |
+| 13 Nov. 1790 (Sat.) | Lavoisier to Black on respiration | GRX p. 391 | H | OCR |
+| March 1791 | Black's letter to Lavoisier printed, *Annales de chimie* vol. 8 pp. 225 to 229 | `annalesdechimie01morvgoog` leaves 227 and 228 | D | IMG (me); OCR |
+| 1792 | Kirwan writes to Berthollet "je mets bas les armes" | GRX p. 124 | R/H | IMG (me) |
+| 8 Aug. 1793 (Thu.) | Decree suppressing the learned societies, on Grégoire's report | GRX (OCR, line 10585 of `grimaux.txt`; page not fixed) | H | OCR |
+| 10 to 11 Sept. 1793 | Seals on Lavoisier's papers | GRX pp. 261 to 262 | H | OCR |
+| 4 Nov. 1793 | Lavoisier struck off the Lycée | GRX p. 267 | R | OCR |
+| 24 Nov. 1793 (Sun.) = 4 frimaire an II | Decree of arrest | GRX p. 268 (and the slip "14 novembre" on p. 266, IMG; flag F1) | H | IMG |
+| 28 Nov. 1793 (Thu.) | Lavoisier enters Port-Libre | GRX (part 1) | H | OCR |
+| Dec. 1793 | Purge of the commission (Borda, Lavoisier, Laplace, Coulomb, Brisson, Delambre) | GRX p. 276 | H | OCR |
+| 23 Apr. 1794 (4 floréal) | Bureau de consultation adopts the Hallé report, Lagrange presiding | GRX (part 1) | H | OCR |
+| 5 to 8 May 1794 | Dupin's report (5 May, Mon.); Conciergerie; trial and death 8 May 1794 (Thu.) | GRX pp. 297 to 306 | H | IMG on p. 306 |
+| 9 May 1794 (Fri.) | The day of the saying of Lagrange ("le lendemain", by computation) | Delambre | R | OCR (IMG of GRX p. 306 for the quotation) |
+| 29 July 1795 (Wed.) | Crawford dies | GM Aug. 1795 p. 706 | D | IMG (helper; verify) |
+| 1796 | Wilcke dies (month 4) | DAHL | H | OCR |
+| 26 Nov. 1799 | Black dies (cross-reference) | `ch03-lives.md` (FER p. 117 and ROB p. lxxiv, IMG) | R | IMG |
+| 5 Mar. 1827 | Laplace dies (the Éloge prints "5 mai": flag L1) | FOU leaf 114 | R | IMG |
+
+## Table of dates of the work on specific heat and capacity (inputs report, X1)
+
+| Person | Item | Date | Source | Type |
+|---|---|---|---|---|
+| Black | heats not proportional to the quantity of matter | "anno 1760" | Lectures 1803 p. 79 (`ch03-black.md` 7a) | R |
+| Black | the decisive ice experiment | December 1761 | Robison's preface | R |
+| Black | the Enquiry names Black | 1770 | Enquiry (anonymous), preface | D |
+| Black | letter to Watt | 15 March 1780 | Muirhead 1854 | D (letter, reprint) |
+| Black | printed work of his own | not found: first print found is the Enquiry of 1770 by another (`EVIDENCE.md` case 10) | | |
+| Irvine | the doctrine of capacity; the solution of latent heat | taught "for several years" before 1779 (Crawford 1779 p. 12 footnote: "taught publickly by Dr. Black and Dr. Irvine"); his own print: Essays 1805 | Irvine 1805 (`ch03-black.md` 4f); Crawford 1779 | R (1805); D for Crawford's statement |
+| Crawford | experiments | summer 1777 at Glasgow; communicated autumn 1777; explained winter 1777 to 1778 in the Royal Medical Society | Advertisement 1788 | R (a statement of 1788) |
+| Crawford | first edition | 1779 (London: J. Murray and J. Sewell), price 2s 6d | title page 1779 | D |
+| Crawford | second edition | 1788 (London: J. Johnson) | title page 1788 | D |
+| Wilcke | "Von des Schnees Kälte beym Schmelzen", snow takes a constant heat: 72 degrees | Handl. 1772 (German vol. 34, printed 1776) | `ch03-black.md` | D |
+| Wilcke | "Rön om Eldens specifica myckenhet", tom. 2, Jan.-Mar. | 1781 (volume year; quarter Jan.-Mar.; printing date not found) | this report, Source 3 | D |
+| Wilcke | German translation of the paper | not found | | |
+| Magellan | Essai sur la nouvelle théorie du feu élémentaire | 1780 | title page | D |
+| Kirwan | table of specific heats (communication to Magellan) | before 1780 (printed in Magellan 1780) | Magellan N° 409 | D (printed by another) |
+| Kirwan | Estimate of the temperature of different latitudes | 1787 | title page | D (no heat table) |
+| Gadolin | "Theory of the specific heat of bodies", Åbo | 1784 (Memoirs of Stockholm; Robison note: "Abo. 1784"; Crawford 1788 prints the "1984" of the OCR as "for 1784") | Crawford 1788 Appendix p. 457 (OCR); `ch03-black.md` line 434 | D |
+| Cavendish | manuscript "Experiments on Heat" | before 1764 (from the brief; not read) | BRIEF-common | date not found by me |
+| Cavendish | "Observations on Mr. Hutchins's Experiments", Phil. Trans. 73 | read 1 May 1783 (Thursday); volume of 1783 | Source 1 | D |
+| Lavoisier and Laplace | the memoir on heat | read 18 June 1783 (other agents), in the volume for 1780, printed 1784; Crawford 1788 prints "28 Juin 1783" (FLAG D1) | other agents; Crawford 1788 pp. 147, 332 | D |
+
+## Table of dates (heats report, section 5e)
+
+| date | what | where | label |
+|---|---|---|---|
+| 1777 | Lavoisier and Laplace's joint work on vaporisation "lu à l'Académie en 1777 ... n'a pas été imprimé" | Traité tome 1 p. 12 (OCR) | OCR |
+| Easter Sunday 1777 = 30 March 1777 (computed); the date of the public session of Easter is not printed | "Séance publique de Pâques dernier": the memoir with Laplace (p. 425), the respiration memoir (p. 599) | 1777 vol. | computed in `heats_rest.py` |
+| 5 Septembre 1777 | margin date of the memoir of p. 420 and of p. 592 | 1777 vol. pp. 420, 592 | IMG |
+| 1780 | the volume of 1777 printed (step 5; not tested here) | | NO |
+| 1779 | Crawford's work "publié à Londres en 1779" | 1780 vol. p. 394 | IMG |
+| 18 June 1783 | the memoir on heat read (step 5; not printed in my pages) | | NO |
+| 1784 | the volume of 1780 printed (step 5; not tested here) | | NO |
+| 18 April 1787 | Lavoisier's memoir read at the public assembly | Méthode p. 1 | OCR |
+| 2 May 1787 | de Morveau's memoir read at the Académie (the memoir that prints "calorique" p. 31 and "Hidrogène" p. 33) | Méthode p. 26 | IMG |
+| 1787 | Méthode printed ("M. DCC. LXXXVII") | Méthode title page | OCR |
+| 4 Feb. 1789 | report of the Académie (D'Arcet and Berthollet), certified 7 Feb. 1789 by Condorcet | Traité tome 2 end | OCR |
+| 6 Feb. 1789 | extract of the Société Royale de Médecine | Traité tome 2 end | OCR |
+| 1789 | the Traité (Cuchet) | step 5 title page | NO |
+| after 18 June 1783 in my pages 378 to 408 | none found (section 4d) | | IMG |
+
+---
+
