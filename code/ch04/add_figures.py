@@ -1,0 +1,87 @@
+r"""Insert the figures of ch04/FIGURES.md into ch04/chapter04.md, each after the paragraph that starts with its `after` text
+(adapted from code/ch03/add_figures.py).
+Usage: python -X utf8 code/ch04/add_figures.py [path [FIGURES.md]]   (default path ch04/chapter04.md; idempotent: a figure whose id
+is in the file is skipped; numbers are reset each run)
+FIGURES.md holds one block per figure:  ### id, then the lines  - section / - after / - lead / - files / - alts / - caption .
+`files` and `alts` are lists separated by " ;; ", paths relative to ch04/ (img/NAME.jpg, fig/NAME.svg). `after` must start exactly
+one line of the chapter; `section` (4.1 ... 4.11, or head = before "## 4.1") must be the section that line stands in.
+The block is put after the whole paragraph (up to the next blank line) that starts with `after`.
+Checks: every file exists; every file of ch04/img (not the doubt/ folder) and every ch04/fig/*.svg is used once; numbers run 1..N.
+"""
+import html, pathlib, re, sys
+from PIL import Image
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+P = pathlib.Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT / "ch04" / "chapter04.md"
+F = pathlib.Path(sys.argv[2]).resolve() if len(sys.argv) > 2 else ROOT / "ch04" / "FIGURES.md"
+D4 = ROOT / "ch04"    # img/ and fig/ are referenced from the folder of the HTML file, which is ch04/
+
+def parse(text):
+    figs = []
+    for blk in re.split(r"^### ", text, flags=re.M)[1:]:
+        fid, _, rest = blk.partition("\n")
+        kv = dict(re.findall(r"^- (\w+): (.*)$", rest, flags=re.M))
+        assert set(kv) == {"section", "after", "lead", "files", "alts", "caption"}, (fid, sorted(kv))
+        files, alts = kv["files"].split(" ;; "), kv["alts"].split(" ;; ")
+        assert len(files) == len(alts), fid
+        figs.append((fid.strip(), kv["section"], kv["after"], kv["lead"], files, alts, kv["caption"]))
+    return figs
+
+def block(fid, files, alts, cap):
+    def flex(x):   # flex-grow = width/height, so the images of one row get one height
+        if x.endswith(".svg"):
+            return ""
+        w, h = Image.open(D4 / x).size
+        return f' style="flex:{round(w / h, 3)}"'
+    imgs = "".join(f'<img src="{x}" alt="{html.escape(a, quote=True)}"{flex(x)}>' for x, a in zip(files, alts))   # one line: numbering needs it
+    cap = re.sub(r"\[([^\]]+)\]\((https?://[^ )]+)\)", r'<a href="\2">\1</a>', cap)
+    cap = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", cap))
+    cap = re.sub(r"`(.+?)`", r"<code>\1</code>", cap)
+    cls = "fig" if files[0].endswith(".svg") else "fig gallery"
+    return f'<figure id="{fid}" class="{cls}">\n{imgs}\n<figcaption>{cap}</figcaption>\n</figure>'
+
+def section_of(lines, i):
+    for j in range(i, -1, -1):
+        m = re.match(r"## (4\.\d+)\b", lines[j])
+        if m:
+            return m.group(1)
+    return "head"
+
+def main():
+    FIGS = parse(F.read_text(encoding="utf-8"))
+    assert len({f[0] for f in FIGS}) == len(FIGS), "duplicate figure id"
+    s = P.read_text(encoding="utf-8")
+    lines = s.split("\n")
+    n = 0
+    for fid, sec, anchor, lead, files, alts, cap in FIGS:
+        if f'id="{fid}"' in s:
+            continue
+        hits = [i for i, l in enumerate(lines) if l.startswith(anchor)]
+        assert len(hits) == 1, (fid, len(hits), anchor)
+        i = hits[0]
+        assert section_of(lines, i) == sec, (fid, sec, section_of(lines, i))
+        while i + 1 < len(lines) and lines[i + 1].strip():   # the end of the paragraph
+            i += 1
+        lines[i + 1:i + 1] = ["", lead, "", block(fid, files, alts, cap)]
+        s = "\n".join(lines); n += 1
+    order = re.findall(r'<figure id="([^"]+)"', s)
+    for k, fid in enumerate(order, 1):   # number by order of appearance; the lead sentence is the line 2 above the block
+        s = re.sub(r'(Fig\. 4\.)(\{n\}|\d+)(?=[^\n]*\n\n<figure id="%s")' % re.escape(fid), r'\g<1>%d' % k, s)
+        s = re.sub(r'(<figure id="%s"[^\n]*\n[^\n]*\n<figcaption><strong>Fig\. 4\.)(\{n\}|\d+)' % re.escape(fid), r'\g<1>%d' % k, s)
+    P.write_text(s, encoding="utf-8")
+    srcs = re.findall(r'<img src="([^"]+)"', s)
+    assert "Fig. 4.{n}" not in s, "unnumbered figure"
+    assert len(order) == len(set(order)) == len(FIGS), "figure ids"
+    assert all((D4 / x).exists() for x in srcs), [x for x in srcs if not (D4 / x).exists()]
+    assert not any("doubt" in x for x in srcs), "doubt file used"
+    assert len(srcs) == len(set(srcs)), "a file used twice"
+    imgs = sorted("img/" + p.name for p in (D4 / "img").iterdir() if p.is_file() and p.suffix.lower() in (".jpg", ".png"))
+    figs = sorted("fig/" + p.name for p in (D4 / "fig").glob("*.svg"))
+    unused = sorted(set(imgs + figs) - set(srcs))
+    assert unused == [], unused
+    nums = [int(x) for x in re.findall(r"<figcaption><strong>Fig\. 4\.(\d+)\.", s)]
+    assert nums == list(range(1, len(order) + 1)), nums
+    print(f"inserted {n}; figures {len(order)}; drawn {sum(x.startswith('fig/') for x in srcs)}; photographs and scans {sum(x.startswith('img/') for x in srcs)} of {len(imgs)}")
+    print("PASS")
+
+if __name__ == "__main__":
+    main()

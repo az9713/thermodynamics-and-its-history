@@ -1,6 +1,6 @@
 # Chapter 4 images: manifest
 
-Collected 2026-12-12 from Wikimedia Commons (API extmetadata, licence field, then the 1200 px thumbnail). Source list: `EVIDENCE.md` REPORT 9.4, Part H1 (usable) and Part H2/H3 (refused). Each file was opened with PIL after saving. No file failed. 14 files.
+Collected 2026-12-12 from Wikimedia Commons (API extmetadata, licence field, then the 1200 px thumbnail). Source list: `EVIDENCE.md` REPORT 9.4, Part H1 (usable) and Part H2/H3 (refused). Each file was opened with PIL after saving. No file failed. 14 files, and a 15th added in the figure stage.
 
 Licence rule: public domain only (PD by age or Public Domain Mark). The licence line gives the licence that Commons states for each file. Every file passed the check in the download script (licence starts "PD" or reads "Public domain").
 
@@ -135,6 +135,15 @@ How to read the fields:
 - Licence: Public domain (Commons).
 - Caveat: a statue, not a likeness from life. Use with the caption "statue".
 
+### watt-muirhead-1858-frontispiece.jpg (1249 x 2000)
+- Subject: James Watt, profile of the bust by Sir Francis Chantrey, with Watt's signature.
+- Date: 1858 (the book).
+- Artist: drawn and engraved on steel by Edward Finden (died 1857), from the bust by Sir Francis Chantrey (1781-1841). The attribution is the book's own list of illustrations ("Portrait of James Watt, drawn and engraved by Edward Finden, from the bust by Sir Francis Chantrey ... Frontispiece", leaf 16 of `lifejameswattwi01muirgoog`, p. xv); the plate itself carries no caption on the scan.
+- Holder: Bayerische Staatsbibliothek, Munich, shelfmark Biogr. 1236 i (the copy scanned for archive.org).
+- Source: https://archive.org/details/10067833bsb, leaf 7 (J. P. Muirhead, *The Life of James Watt, with selections from his correspondence*, London, John Murray, 1858). Image URL: https://archive.org/download/10067833bsb/page/leaf7_w1400.jpg
+- Licence: public domain by age (an engraving of 1858 by an engraver who died in 1857; the archive.org record has no rights field).
+- Caveat: a print after a bust, not a likeness from life. The paper is browned in the scan. Two other scans of the same book were looked at and rejected: `india.history.resource.91575` has only the signature leaf (leaf 3; the portrait leaf is missing), and `lifejameswattwi01muirgoog` has a binarised, poor portrait (leaf 9).
+
 ## Refused and not used
 
 Licence is not public domain (from `EVIDENCE.md` REPORT 9.4, Part H2): Newcomen model of the College (CC BY-SA 4.0); Glasgow bust of Watt (CC BY-SA 3.0); Wellcome engraving after von Breda (CC BY 4.0); Wellcome stipple after Chantrey (CC BY 4.0); Boulton, NPG c.1775 (CC BY-SA 4.0); Boulton portrait (CC BY-SA 4.0); Soho House files (CC BY-SA 3.0 and CC BY 2.0); Kinneil House files (CC BY-SA 2.0 and 3.0); Carron Works files (CC BY-SA 2.0 and 3.0); Watt's workshop, Science Museum (CC BY 3.0); Watt's house at Heathfield (CC BY-SA 4.0); Murdoch memorial, Handsworth (CC BY-SA 4.0).
@@ -143,6 +152,6 @@ Not used, identification or holder doubt: Watt's portrait by Beechey at Royal Mu
 
 Not used, not checked: Rijksmuseum wax portrait print of Boulton (CC0, RP-F-2001-7-65B-1). The identification was not read in the report.
 
-Not fetched: Muirhead 1858 frontispiece (Edward Finden after Chantrey's bust). The archive.org leaf 18 of item `india.history.resource.91575` is the first text page, not the frontispiece. The leaf number is not found. Fetch it in a later pass.
+Muirhead 1858 frontispiece (Finden after Chantrey's bust): fetched in the figure stage (2026-12-12), see `watt-muirhead-1858-frontispiece.jpg` above. Leaf 18 of `india.history.resource.91575` is the first text page and that scan lacks the portrait leaf; the portrait is leaf 7 of `10067833bsb`.
 
 Not found on Commons in the report's queries: portraits of Roebuck, Southern, Hornblower and Giddy; Slezer's Glasgow College view; Soho prints of 1798; the Greenock birthplace (statues only).
