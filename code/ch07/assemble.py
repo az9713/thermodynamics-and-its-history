@@ -184,8 +184,6 @@ sub("1", "Magellan and Wilcke, the two other authors of §7.2,", "Magellan and W
 # ---- working names
 sub("7", "Where the record shows no letter and no meeting between two persons, the text says so.",
     "Where the documents read show no letter and no meeting between two persons, the text says so.")
-sub("7", 'and that "a brief account of these Experiments was laid before the public in the first edition of',
-    'and that a short account "of these Experiments was laid before the public in the first edition of')
 sub("9", "do not run in step with the leaves", "do not agree with the numbers of the leaves")
 sub("9", "(OCR; type D; row of the life sheet of Kirwan)", "(OCR; type D)")
 sub("9", "was seen on the image by a helper and not opened again for this episode", "was seen on the page image when the sources were gathered and not opened again for this section")

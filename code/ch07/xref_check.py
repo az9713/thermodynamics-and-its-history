@@ -8,6 +8,8 @@ Usage (from ROOT): python -X utf8 code/ch07/xref_check.py [--list] [--path FILE]
    A section pointer "§c.k" names a section of the chapter c (k in range for chapters 1 to 7).
 3. Every note marker [^id] has exactly one definition, and every definition is used.
 4. The body text (notes and HTML comments removed) names no working file, working label or working step.
+   Text inside double quotation marks and blockquote lines is skipped (ordinary words of the period in a quotation
+   from a source are not working names; PIPELINE.md, stage W3).
 5. A note names no working file or working step (ids such as 7:L-M7-1 and 6:T-8.1 are allowed), and carries
    "Type D", "Type R", "Type H" or "Not a claim about the past".
 6. Prints the equation numbers that stand out of order (Notation N5), the citations (7.1) to (7.9) outside
@@ -101,9 +103,21 @@ COMMON = (r"REPORT \d|\bREPORT\b|\bPART\b|\bPart \d|EVIDENCE|LEDGER|LIVES|CH0\d-
 INTERNAL = re.compile(COMMON + r"|\bT-[A-Z]\d|\bT4-\d|\bL-[A-Z]\d|[0-9]:L-|[0-9]:T-|decision \d|page map|page-map|working list|"
                       r"Where the record|\bthe [A-Z][a-z]+ (?:report|sources)\b|report of the [A-Z][a-z]+ sources|\bsources, IMG|"
                       r"of the report\b|the report of this")
+QUOTE = re.compile(r'"[^"\n]*"|\u201c[^\u201d\n]*\u201d')
+
+
+def unquoted(line):
+    """The line without quoted text. Ordinary words of the period inside a quotation from a source are not working
+    names (PIPELINE.md, stage W3). A blockquote line (starting with '>') is skipped as a whole."""
+    if line.lstrip().startswith(">"):
+        return ""
+    return QUOTE.sub('""', line)
+
+
 for i, line in enumerate(nocom.split("\n"), 1):
     if line.startswith("[^") or line.lstrip().startswith(("<figure", "<img", "<figcaption", "</fig", "<div")):
         continue
+    line = unquoted(line)
     for m in INTERNAL.finditer(line):
         ctx = line[max(0, m.start() - 40):m.end() + 30]
         fails.append(f"working name in body, line {i}: ...{ctx}...")
@@ -118,8 +132,9 @@ for i, line in enumerate(nocom.split("\n"), 1):
     if not m:
         continue
     n_notes += 1
-    for mm in NOTE_INTERNAL.finditer(line):
-        fails.append(f"working name in note {m.group(1)}, line {i}: ...{line[max(0, mm.start() - 40):mm.end() + 30]}...")
+    uq = unquoted(line)
+    for mm in NOTE_INTERNAL.finditer(uq):
+        fails.append(f"working name in note {m.group(1)}, line {i}: ...{uq[max(0, mm.start() - 40):mm.end() + 30]}...")
     if not NOTE_TYPE.search(line):
         fails.append(f"note {m.group(1)} has no type letter D, R or H")
 print(f"notes checked for working names and type letters: {n_notes}")
