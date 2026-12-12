@@ -21746,4 +21746,3178 @@ List public-domain images that the chapter can show. Reuse status as the holder 
 
 1. Summary for the main agent (600 words or less): for each person the four marks (filled or not found), the count of tie events with a quote, and the flags. 2. Life sheet of Watt. 3. Life sheets of Boulton, Roebuck, Smeaton (from 1760), Robison (ties only), Southern, Hornblower (with Bull and Maberly), Giddy, Small (one paragraph). 4. Black (new events only, or "none"). 5. Chapter timeline, 1736 to 1822. 6. Tie events (event format), then "no tie found" items. 7. Ledger rows (format in BRIEF-common.md) for each life claim and tie claim that the chapter can use. An event that is in a life sheet with source, type, label and quote does not need a second copy: refer to its row. 8. Images (usable block; refused block). 9. Usual stories that you tested and could not support (examples to test: "Watt watched the lid of a kettle and invented the engine"; "Watt had the idea of the condenser on a Sunday walk on Glasgow Green in 1765"; "Watt invented the steam engine"; "Black lent Watt money" (documents of Watt only: chapter 3 found none); "Boulton said: I sell here, Sir, what all the world desires to have: power" (Boswell's account, 1776: find the document); "Smeaton called Watt's condenser ..."; "Hornblower lost because he copied the condenser"; "Watt killed himself with ..."). 10. Not found. 11. Sites and tools.
 
+# PART 10. Step 6 reports for chapter 5 (seventeenth session, 2026-12-12)
+
+Copied by `code/ch05/ch05_copy_step6.py`, word for word, from `.ignore/step6/ch05/`. Four agents wrote them (`s6-cavendish`, `s6b-lavoisier`, `s6-oxygen`, `s6b-lives`). The oxygen report has no page-map section and no separate inputs section; they are in its parts A to H (see `CH05-PLAN.md`).
+
+## REPORT 10.1 Cavendish, "Three Papers ... Factitious Air" (Phil. Trans. 56, 1766): densities of inflammable and fixed air, the use of loss of weight; Rey 1630 and Lomonosov 1756 (file `ch05-cavendish.md`)
+
+STATUS: COMPLETE
+# Report s6-cavendish, chapter 5 (Cavendish 1766, "Three Papers ... Factitious Air"). Written in parts.
+
+Labels: IMG = compared with the page image; OCR = machine text only. Printing opened: first printing (Phil. Trans. vol. 56, JSTOR Early Journal Content scan `jstor-105491`).
+Fractions are written "10 3/4" = ten and three quarters as printed (IMG unless marked).
+Scratch: ~/AppData/Local/Temp/claude/s/ch05/cavendish/ . Scripts: code/ch05/step6-checks/cavendish/ .
+
+## 2. HEAD OF THE PAPER
+
+- Title (p. 141, IMG): "XIX. *Three Papers, containing Experiments on factitious Air, by the Hon. Henry Cavendish, F. R. S.*" (long s modernised).
+- Journal: Philosophical Transactions, vol. LVI (title of the volume: "for the year 1766", test on the volume title page not done: the scan has no title page; see section 16). Article XIX. First page 141 (IMG, leaf 3). The paper runs to p. 184 (IMG, leaf 46): the text of Part III ends at the head of p. 184 and article XX ("A farther Account of the Polish Cochineal") starts on the same page. Thus the paper is pp. 141 to 184 (claim of the task confirmed).
+- Date read: line under the title on p. 141 (IMG, leaf 3; and in the 1921 reprint, Thorpe/Scientific Papers vol. 2, p. 77, image checked): "Read May 29, Nov. 6. and Nov. 13, 1766." The print gives three dates for three papers. It does not say which date belongs to which part. The order of the dates and the order of the three parts (Part I inflammable air, Part II fixed air, Part III fermentation and putrefaction) suggests May 29 = Part I, Nov. 6 = Part II, Nov. 13 = Part III: this is an inference from the order, not printed. Type D (a record printed in the journal of 1766 and reprinted in 1921; not the Journal Book itself). Not checked in the Royal Society journal book or minutes (not reached; see section 9).
+- Date received (CORRECTED after the first draft of this report): "Received May 12, 1766." on p. 141 (IMG, leaf 3), under the rule that closes the article by George Carlisle and directly above "XIX. Three Papers" (also in the reprint, Thorpe p. 77: "Received May 12, 1766" above the title). So May 12, 1766 is the date received for the paper XIX. The line "Received May 21, 1766." on p. 184 (IMG, leaf 46) stands under the rule that closes XIX and directly above "XX. A farther Account of the Polish Cochineal" (Dr. Wolfe, communicated by Henry Baker): it belongs to article XX, not to Cavendish. The print gives one date of receipt for three papers: the paper XIX was received 12 May 1766, 17 days before the reading of Part I (29 May); Parts II and III were read in November 1766, six months later than the receipt. The print does not say when Parts II and III were written. Type D (a record printed in the journal of 1766).
+- Date of printing: the title page of the volume (second scan, IMG): "For the Year 1766 ... M.DCC.LXVII": confirmed (volume for 1766, printed 1767).
+- Scan: https://archive.org/details/jstor-105491 ; files `105491_djvu.txt`, `105491.pdf`, page images `https://archive.org/download/jstor-105491/page/leafN_w1000.jpg`. The item is a 47-leaf extract (leaf 0 to 46). It has no plate.
+- Leaf rule (tested on pages 141, 143, 150, 151, 152, 153, 154, 155, 156, 157 and 184 by image): leaf N = printed page minus 138 (p. 141 = leaf 3; p. 184 = leaf 46). `105491_page_numbers.json` is empty (all page numbers blank): do not use it.
+- Weights and measures (p. 143, IMG): "The weights used in the following experiments, are troy weights, 1 ounce containing 480 grains. By an ounce or grain measure, I mean such a measure as contains one ounce or grain Troy of water." So 1 ounce measure = 480 grain measures = volume of 480 grains (Troy) of water. Thermometer degrees: "50 deg" etc; the scale is not named in the paper (the scale is not stated; Fahrenheit is the usual one in England, not printed). Barometer in inches (not stated which inch).
+
+## 1. SUMMARY FOR THE MAIN AGENT
+
+Sequence of the argument (pages of the print, vol. 56, pp. 141-184, three papers read in 1766).
+Part I (pp. 144-159), inflammable air: zinc, iron and tin in dilute vitriolic acid or spirit of salt give an air that burns with common air (pp. 147-150). Per ounce of metal: zinc 356, iron 412, tin 202 ounce measures (pp. 144-145). Density by a bladder: 80 ounce measures weigh 41 grains less than common air; with common air at 1/800 of water the result is 5490 times lighter than water, "near 7" times lighter than common air; at 1/850, 9200 and 10 8/10 (p. 152). Density by the loss of weight of a closed apparatus (Fig. 4): zinc 254 gr, loss 11 3/4 gr, less 1 gr for the air of the empty space, gives 8410 and 10 1/2 (pp. 153-155); other trials 8300, 8910, 9030, 8973, 8918; mean 8760 (p. 156). "It seems likely" that the phlogiston of the metal forms the air (p. 145).
+Part II (pp. 159-175), fixed air (marble, volatile sal ammoniac, pearl ashes): absorption by water and by spirit of wine (Tables 1 and 2, pp. 163-164); density 511 times lighter than water, 1 57/100 times heavier than common air (pp. 165-166); weight of fixed air per weight of substance by the loss in effervescence: marble 407/1000, sal ammoniac 533/1000, pearl ashes 284/1000, crystals 423/1000 (pp. 167-175).
+Part III (pp. 175-184), fermentation and putrefaction: sugar loses 412 gr of 931 gr; the air is fixed air by absorption and density 554 (pp. 176-180); putrefying gravy gives an inflammable air and "some other substance" (pp. 181-183).
+
+Flags (each checked on the page image):
+1. Iron: printed 8973 (p. 155, also in the 1921 reprint) against 9073 from the printed inputs (250 1/2 gr, loss 13 gr, space 1420 gm). The mean 8760 follows only with 8973.
+2. Dates: "Received May 12, 1766" belongs to this paper (p. 141). "Received May 21, 1766" on p. 184 belongs to article XX. Read 29 May, 6 Nov., 13 Nov. 1766; which part on which date is not printed. Volume title page: "For the Year 1766 ... M.DCC.LXVII".
+3. Printed numbers that do not follow: 254 x 356 = 90424 (printed 90427); marble 408.5/1000 (printed 407); dry sugar 718.7 gr (printed 715); Table 3 (p. 179) sugar "whole water" 673, 755 (sums 671, 753), "remaining" 154 (155); marble "whole air" 811, 891 (sums 721, 801). All other tables and about 40 numbers follow.
+4. Density of air: 1/800 at 50 deg, 29 3/4 in is printed (pp. 151-152) with its support (a ball weighed in vacuum, "little more than 50 grains" of air, no ball weights; the Peru rule, 798 at 45 deg). Expansion "about 1/500 part by 1 deg" is printed; the 826 of p. 180 follows from it.
+5. Hydrogen story: "hydrogen" does not occur; four "sorts" of inflammable air; no statement of water. Copley Medal 1766: later writers only; no document of the time reached.
+6. Loss of weight = weight of air: first on p. 154; argued in words on p. 176; on p. 183 the loss of the gravy exceeds its airs. No sealed-system weighing.
+7. Plate Tab. VII (second scan, images n179-n180): six figures; the text has no separate explanation (section 5).
+8. Rey: Gobet's reprint is dated MDCCLXXVII (catalogue says 1787); open vessel, tin 2 livres 6 onces to 2 livres 13 onces. Lomonosov 1756: not found.
+
+## 3. SYMBOL TABLE (quantities as the paper names them) - Part I
+
+| Quantity (words of the paper) | Unit | First page |
+|---|---|---|
+| "ounce measure", "grain measure" (volume of an ounce or grain Troy of water) | volume | 143 |
+| weight of air discharged ("lofs of weight") | grain Troy | 154 |
+| "empty fpace in the bottle and cylinder" | grain measures | 154 |
+| density of an air "N times lefs (lighter) than that of water" | ratio, dimensionless | 151 |
+| heat of the air ("thermometer") | degrees, scale not named | 145 |
+| barometer | inches | 145 |
+| "ounce of zinc produces 356 ounce measures of air" | volume per weight | 144 |
+
+## 4. PAGE MAP (Part I; Part II and III follow in later parts)
+
+p. 141 (leaf 3) IMG
+- does: head, dates; defines factitious air and fixed air.
+- definition (IMG): "By factitious air, I mean in general any kind of air which is contained in other bodies in an unelastic state, and is produced from thence by art." (Not italic.) "By fixed air, I mean that particular species of factitious air, which is separated from alcaline substances by solution in acids or by calcination; and to which Dr. Black has given that name in his treatise on quicklime."
+- "As fixed air makes a considerable part of the subject of the following papers; and as the name might incline one to think, that it signified any sort of air which is contained in other bodies in an unelastic form; I thought it best to give this explanation before I went any farther."
+- names: Dr. Black: the name "fixed air" is given to Black; Cavendish refers to "his treatise on quicklime" (Black's 1756 Experiments upon Magnesia Alba, Quicklime ... : the title is not printed here). Class: use of work (a name, a term) and judgement in print (attributes the name).
+- nothing on Hales on this page; nothing on "factitious" being someone's term: Cavendish does not say he coined it (not stated).
+
+p. 142 (leaf 4) OCR (image not compared line by line; text read in OCR; figures and apparatus described):
+- does: apparatus. Fig. 1 (Tab. VII): A = bottle with the materials, "a bent glass tube C ground into it, in the manner of a stopper"; E = vessel of water; D = bottle to receive the air, filled with water and inverted over the end of the bent tube; F f = the string that hangs the bottle. Volume of air measured with divisions "marked on its sides with a diamond, shewing the weight of water, which it requires to fill the bottle up to those divisions". Fig. 2: transfer of air from one bottle to another by a tin funnel. 
+p. 143 (leaf 5) IMG
+- Fig. 3: transfer into a bladder B tied on a hollow piece of wood Cc, a bent pewter pipe D, wax E; "the air is forced into the bladder."
+- troy weights, 1 ounce = 480 grains; ounce and grain measures (quote above).
+- footnote: lute "composed of almond powder, made into a paste with glue, and beat a good deal with a heavy hammer ... though the air within is compressed by the weight of several inches of water."
+
+p. 144 (leaf 6) IMG (top of the page and the sentences with 356 and 412 compared)
+- does: Part I heading "Containing Experiments on Inflammable Air." "I know of only three metallic substances, namely, zinc, iron and tin, that generate inflammable air by solution in acids; and those only by solution in the diluted vitriolic acid, or spirit of salt."
+- number: "One ounce of zinc produces about 356 ounce measures of air: the quantity seems just the same whichsoever of these acids it is dissolved in." (IMG) "One ounce of iron wire produces about 412 ounce measures of air: the quantity was just the same, whether the oil of vitriol was diluted with 1 1/2 [OCR "ii."], or 7 times its weight of water: so that the quantity of air produced seems not at all to depend on the strength of the acid." (the "1 1/2" is OCR only, not compared)
+- tin in dilute oil of vitriol: "the quantity was not ascertained".
+p. 145 (leaf 7) IMG
+- "One ounce of tinfoil yields 202 ounce measures of inflammable air." "These experiments were made, when the thermometer was at 50 deg and the barometer at 30 inches." (IMG)
+- Nitrous acid: air "not at all inflammable". Undiluted vitriolic acid with heat: vapours smell "of the volatile sulphureous acid, and which are not at all inflammable".
+- the sentence on phlogiston (IMG): "It seems likely from hence, that, when either of the above-mentioned metallic substances are dissolved in spirit of salt, or the diluted vitriolic acid, their phlogiston flies off, without having its nature changed by the acid, and forms the inflammable air; but that, when they are dissolved in the nitrous acid, or united by heat to the vitriolic acid, their phlogiston unites to part of the acid used for their solution, and flies off with it in fumes, the phlogiston losing its inflammable property by the union."
+p. 146 (leaf 8) OCR
+- "As to the inflammable air, produced by dissolving these substances in spirit of salt or the diluted vitriolic acid, there is great reason to think, that it does not contain any of the acid in its composition; not only because it seems to be just the same whichsoever of these acids it is produced by; but also because there is an inflammable air, seemingly much of the same kind as this, produced from animal substances in putrefaction, and from vegetable substances in distillation, as will be shewn hereafter; though there can be no reason to suppose, that this kind of inflammable air owes its production to any acid." (OCR)
+- footnote (OCR): "Sulphur is allowed by chymists, to consist of the plain vitriolic acid united to phlogiston. The volatile sulphureous acid appears to consist of the same acid united to a less proportion of phlogiston than what is required to form sulphur."
+- Inflammable air "is not at all absorbed" by water, fixed or volatile alkalies; kept "several weeks" over water.
+p. 147 to 150 (leaves 9 to 12): flammability trials. p. 150 compared by image (IMG for p. 150 only).
+- does: mixtures of zinc-vitriol inflammable air with common air in a quart bottle, flame at the mouth. Results (OCR, pp. 147-149): 1 part inflammable to 9 of common: no explosion at the mouth, burns in the belly of the bottle, little sound; 2 to 8: "moderately loud noise"; 3 to 7: "very loud noise"; 4 to 6: little louder; equal parts: "much the same"; 6 to 4: not very loud; 7 to 3: "very gentle bounce or rather puff"; 8 to 2: caught fire without noise, burned in the neck. Conclusion (p. 149): this air "like other inflammable substances, cannot burn without the assistance of common air".
+- five sorts of air compared (p. 149-150, OCR + IMG p. 150): proportion 2 inflammable to 7 1/2 of common air: pretty loud noise; 7 of inflammable to 3 1/? of common (p. 150 IMG: "3" with a small fraction, read as 1/2; OCR reads "34."): gentle bounce. No difference perceived.
+- no uncertainty stated beyond "without any difference in the sound that I could be sure of".
+p. 150-152 density by the bladder (IMG pages 150, 151, 152):
+- apparatus: bladder "holding about 100 ounce measures" filled and the air pressed out "as perfectly as possible"; then 80 ounce measures forced in; bladder weighed (cap stopped with lute); the air pressed out; weighed again.
+- data (p. 151, IMG): zinc + vitriolic acid: bladder increased 40 3/4 grains; zinc + spirit of salt: 40 1/2; iron: 41 1/2; tin: 41 grains. "The heat of the air, when this experiment was made, was 50 deg; the barometer stood at 29 3/4 inches."
+- inference (p. 150-151, IMG): "Therefore the air pressed out of the bladder weighs 40 3/4 grains less than an equal quantity of common air: but the quantity of air pressed out of the bladder must be nearly the same as that which was forced into it, i. e. 80 ounce measures: consequently 80 ounce measures of this sort of inflammable air weigh 40 3/4 grains less than an equal bulk of common air."
+- "There seems no reason to imagine, from these experiments, that there is any difference in point of specific gravity between these four sorts of inflammable air; as the small difference observed in these trials is in all probability less than what may arise from the unavoidable errors of the experiment." (uncertainty statement, qualitative; no number printed)
+- "Taking a medium therefore of the different trials, 80 ounce measures of inflammable air weigh 41 grains less than an equal bulk of common air. Therefore, if the density of common air, at the time when this experiment was tried, was 800 times less than that of water, which, I imagine, must be near the truth *, inflammable air must be 5490 times lighter than water, or near 7 times lighter than common air. But if the density of common air was 850 times less than that of water, then would inflammable air be 9200 times lighter than water, or 10 8/10 lighter than common air." (pp. 151-153, IMG)
+- NUMBER CHECK (script part1_check.py): 80 ounce measures = 38400 grain measures of water. Air at 1/800: 48 grains; inflammable 48 - 41 = 7 grains; 38400/7 = 5485.7 (printed 5490, rounded); 48/7 = 6.86 ("near 7"). At 1/850: 45.18 - 41 = 4.18; 38400/4.18 = 9194 (printed 9200); 45.18/4.18 = 10.82 (printed "10 8/10" = 10.8). The printed values follow from the inputs. The mean of the four trials (40.9375) is printed as 41. The step uses "the quantity of air pressed out must be nearly the same as that forced in" (an assumption stated, p. 151).
+- So the printed ratio of the density of common air to water that Cavendish uses is 1/800 (p. 151, and for the later comparison he assumes 800 at 50 deg, 29 3/4 in.). He prints the ratio: "800 times less than that of water" (p. 151). His source for 800: footnote p. 151-152: "Mr. Hawksbee ... makes air to be more than 850 times lighter than water; vid. Hawksbee's experiments, p. 94, or Cotes's Hydrostatics, p. 159. But his method of trying the experiment must in all probability make it appear lighter than it really is." (IMG p. 151) and p. 152 IMG: "It appears, from some experiments that have been made by weighing a ball in air, while exhausted, and also after the air was let in, that air, when the thermometer is at 50 deg, and the barometer at 29 3/4, is about 800 times lighter than water. Though the weight of the air exhausted was little more than 50 grains, no error could well arise near sufficient to make it agree with Hawksbee's experiment. Air seems to expand about 1/500 part by 1 deg of heat, whence its density in any other state of the atmosphere is easily determined. The density here assumed agrees very well with the rule given by the gentlemen, who measured the length of a degree in Peru, for finding the height of mountains barometrically, and which is given in the Connoissance des mouvemens celestes, annee 1762. To make that rule agree accurately with observation, the density of air, whose heat is the same as that of the places where these observations were made, and which I imagine we may estimate at about 45 deg, should be 798 times less than that of water, when the barometer stands at 29 3/4." (IMG). The "experiments" on a ball are his own (not described; no data printed: "not found").
+- Hawksbee footnote argument (IMG p. 152): the bottle weighed under water "must necessarily be compressed" when exhausted, and weighs heavier in water; "Suppose ... that air is really 800 times lighter than water, and that the bottle is compressed 1/12000 part of its bulk" (the denominator is small print: 1/12000 read; check: 800/12000 = 1/15, printed "more than 1/15 of the weight of the air exhausted"); then the difference of weight is "not so much as 14/15" of the air exhausted and the air appears lighter "in the proportion of more than 15 to 14, i. e. more than 857 times lighter than water". My check: 800 x 15/14 = 857.1. Follows.
+  Class of Hawksbee: judgement in print / use of work (a number, and a criticism of his method). Cotes: use of work (a book cited by page). Connoissance des mouvemens celestes 1762 (the Peru academicians' rule): use of work.
+p. 153 (leaf 15) IMG
+- "This method of finding the density of factitious air is very convenient and sufficiently accurate, where the density of the air to be tried is not much less than that of common air, but cannot be much depended on in the present case, both on account of the uncertainty in the density of common air, and because we cannot be certain but what some common air might be mixed with the inflammable air in the bladder, notwithstanding the precautions used to prevent it; both which causes may produce a considerable error, where the density of the air to be tried is many times less than that of common air. For this reason, I made the following experiments." (IMG) This is the author's statement of the error of the bladder method: stated qualitatively, no number.
+- Fig. 4: "A is a bottle filled near full with oil of vitriol diluted with about six times its weight of water: B is a glass tube fitted into its mouth, and secured with lute: C is a glass cylinder fastened on the end of the tube, and secured also with lute. The cylinder has a small hole at its upper end to let the inflammable air escape, and is filled with dry pearl-ashes in coarse powder. The whole apparatus, together with the zinc, which was intended to be put in, and the lute which was to be used in securing the tube to the neck of the bottle, were first weighed carefully; its weight was 11930 grains." (IMG)
+p. 154 (leaf 16) IMG
+- "By this means, the inflammable air was made to pass through the dry pearl-ashes; whereby it must have been pretty effectually deprived of any acid or watery vapours that could have ascended along with it." Tube B "to collect the minute jets of liquor ... and to prevent their touching the pearl-ashes".
+- datum: "When the zinc was dissolved, the whole apparatus was weighed again, and was found to have lost 11 3/4 grains in weight*; which loss is principally owing to the weight of the inflammable air discharged." Footnote (IMG): "As the quantity of lute used was but small, and as this kind of lute does not lose a great deal of its weight by being kept in a moderately dry room, no sensible error could arise from the drying of the lute during the experiment."
+- the buoyancy/air-in-vessel correction (IMG): "But it must be observed, that, before the effervescence, that part of the bottle and cylinder, which was not occupied by other more solid matter, was filled with common air; whereas, after the effervescence, it was filled with inflammable air; so that, upon that account alone, supposing no more inflammable air to be discharged than what was sufficient to fill that space, the weight of the apparatus would have been diminished by the difference of the weight of that quantity of common air and inflammable air. The whole empty space in the bottle and cylinder was about 980 grain measures, there is no need of exactness; and the difference of the weight of that quantity of common and inflammable air is about one grain: therefore the true weight of the inflammable air discharged, is 10 3/4 grains. The quantity of zinc used was 254 grains, and consequently the weight of the air discharged is 1/23 or 1/24 of the weight of the zinc."
+- CHECK: 11 3/4 - 1 = 10 3/4 follows. 980 x (1/800 - 1/8410) = 1.11 grain ("about one grain": follows). 254/10.75 = 23.63, between 23 and 24: follows.
+- This page is where he first relies on "a loss of weight stands for a weight of air that left" (see section on conservation, to be completed).
+p. 155 (leaf 17) IMG
+- "It was before said, that one grain of zinc yielded 356 grain measures of air: therefore 254 grains of zinc yield 90427 grain measures of air; which we have just found to weigh 10 3/4 grains; therefore inflammable air is about 8410 times lighter than water, or 10 1/2 times lighter than common air."
+- CHECK: 254 x 356 = 90424, printed 90427 (printed value is 3 more; so a slip of 3 in 90424, relative 3.3e-5; no effect on the result). 90424 / 10.75 = 8411.5, printed "about 8410": follows (printed value rounded to tens). 8410 / 800 = 10.51, printed "10 1/2": follows with the density 1/800 of common air.
+- "The quantity of moisture condensed in the pearl-ashes was found to be about 1 1/4 grains." "By another experiment, tried exactly in the same way, the density of inflammable air came out 8300 times less than than that of water." (print has "than than")
+- zinc in spirit of salt (IMG): "244 grains of zinc being dissolved in spirit of salt diluted with about four times its weight of water, the loss in effervescence was 10 3/4 grains; the empty space in the bottle and cylinder was 914 grain measures; whence the weight of the inflammable air was 9 3/4 grains, and consequently its density was 8910 times less than that of water. By another experiment, its specific gravity came out 9030 times lighter than water." CHECK: 10 3/4 - 1 = 9 3/4 (the correction 914 x (1/800 - 1/8910) = 1.04 grain); 244 x 356 / 9.75 = 8909.1, printed 8910: follows.
+- iron (IMG, zoomed): "250 1/2 grains of iron being dissolved in oil of vitriol diluted with four times its weight of water, the loss in effervescence was 13 grains, the empty space 1420 grain measures. Therefore the weight of the inflammable air was 11 3/8 grains i. e. about 1/22 of the weight of the iron, and its density was 8973 times less than that of water. The moisture condensed was 1 1/4 grains." CHECK: 13 - 1.617 (correction 1420 x (1/800 - 1/8973)) = 11.38: so 11 3/8 follows from the loss and the empty space. 250.5/11.375 = 22.02: "1/22" follows. DENSITY DOES NOT FOLLOW: 250.5 x 412 / 11.375 = 9072.7 (the density of 8973 has the hundreds digit 9 where the check gives 0: 9073 against 8973, difference exactly 100). A weight of 11 1/2 would give 8974. FLAG: the printed 8973 (IMG) is not reproduced from the printed inputs; the inputs give 9073. The mean 8760 on p. 156 matches the six values with 8973 (mean 8756.8) and not with 9073 (mean 8773.5): so the value 8973 was used by the author in the mean. Cause not known (a slip of Cavendish in the arithmetic or a misprint in the first printing that he did not correct; test in Thorpe's reprint 1921 and in a second copy of the volume: not reached).
+- tin (IMG): "607 grains of tinfoil being dissolved in strong spirit of salt, the loss in effervescence was 14 3/4 grains, the empty space 873 grain measures:" (continues p. 156) "therefore the weight of the inflammable air was 13 3/4 grains i. e. 1/44 of the weight of the tin, and its density 8918 times less than that of water. The quantity of moisture condensed was about three grains." CHECK: 607 x 202 / 13.75 = 8917.4, printed 8918: follows; 607 / 13.75 = 44.1: "1/44" follows; 14.75 - 13.75 = 1: the correction is one grain (873 x (1/800 - 1/8918) = 0.99): follows.
+p. 156 (leaf 18) IMG
+- assumption stated (IMG): "It is evident, that the truth of these determinations depend on a supposition, that none of the inflammable air is absorbed by the pearl-ashes. In order to see whether this was the case or no, I dissolved 86 grains of zinc in diluted acid of vitriol, and received the air in a measuring bottle in the common way. Immediately after, I dissolved the same quantity of zinc in the same kind of acid, and made the air to pass into the same measuring bottle, through a cylinder filled with dry pearl-ashes, in the manner represented in Fig. 5. I could not perceive any difference in their bulks."
+- "It appears from these experiments, that there is but little, if any, difference in point of density between the different sorts of inflammable air. Whether the difference of density observed between the air procured from zinc, by the vitriolic and that by the marine acid is real, or whether it is only owing to the error of the experiment, I cannot pretend to say. By a medium of the experiments, inflammable air comes out 8760 times lighter than water, or eleven times lighter than common air." CHECK: mean of the six printed values (8410, 8300, 8910, 9030, 8973, 8918) = 8756.8 (printed 8760); 8760/800 = 10.95 ("eleven"). Follows only with 8973 (see flag).
+p. 157 (leaf 19) IMG (numbers compared; one smudge after "1", read on the reprint)
+- moisture in the air kept over water: "I forced 192 ounce measures of inflammable air, through a cylinder filled with dry pearl-ashes ... The cylinder was weighed carefully before and after the air was forced through; whereby it was found to have increased 1 [damaged fraction mark] grain in weight. The empty space in the cylinder was 248 grains, the difference of weight of which quantity of common and inflammable air is 1/4 of a grain. Therefore the real quantity of moisture condensed in the pearl-ashes is 1 1/4 grain. The weight of 192 ounce measures of inflammable air deprived of its moisture appears from the former experiments to be 10 1/2 grains; therefore its weight when saturated with moisture would be 11 3/4 grains. Therefore inflammable air, in that state in which it is in, when kept under the inverted bottles, contains near 1/9 its weight of moisture; and its specific gravity in that state is 7840 times less than that of water."
+- CORRECTED (second source): the increase of the cylinder is "1 grain" (the 1921 reprint, Thorpe p. 86, image n110, prints "increased 1 grain in weight"; the 1766 scan shows a smudge after the "1"). My first inference "1 1/2" was WRONG. With a gain of 1 grain and a difference of weight of common and inflammable air of 1/4 grain in the cylinder space, the moisture is 1 + 1/4 = 1 1/4 grain (the cylinder, which at the end holds the lighter air, gained less than the moisture by 1/4); this follows. 10 1/2 + 1 1/4 = 11 3/4 follows.
+- CHECK: 192 x 480 = 92160 grain measures; 92160/8760 = 10.52 ("10 1/2": follows); 10.5 + 1.25 = 11.75 ("11 3/4"); 92160/11.75 = 7843 (printed 7840: follows); 1.25/11.75 = 0.106 = 1/9.4 ("near 1/9": follows loosely).
+- copper in strong spirit of salt (pp. 157-159): no inflammable air; an elastic fluid "which retains its elasticity as long as there is a barrier of common air between it and the water, but which immediately loses its elasticity, as soon as it comes in contact with the water" (p. 158, OCR). Not used for the chapter's question.
+
+(Part II and Part III page maps follow; then sections 5 to 17.)
+
+---
+## PART II OF THE PAPER (pp. 159-175), fixed air. Pages 163, 164, 165, 166, 167, 168, 169, 170, 172, 175 compared with the image (IMG). Other pages OCR for the running text; numbers of OCR-only pages are marked.
+
+p. 159 (leaf 21) OCR: end of copper experiment; heading "PART II. Containing Experiments on Fixed Air, or that Species of Factitious Air, which is produced from Alcaline Substances, by Solution in Acids or by Calcination."
+Experiment I (p. 159, OCR): air from marble in spirit of salt caught in an inverted bottle of water "in the usual manner. In less than a day's time, much the greatest part of the air was found to be absorbed. The water contained in the inverted bottle was found to precipitate the earth from lime-water; a sure sign that it had absorbed fixed air." Footnote (pp. 159-161): "Lime, as Dr. Black has shewn, is no more than a calcarious earth rendered soluble in water by being deprived of its fixed air. Lime water is a solution of lime in water: therefore, on mixing lime water with any liquor containing fixed air, the lime absorbs the air, becomes insoluble in water, and is precipitated. This property of water, of absorbing fixed air, and then making a precipitate with lime water, has been taken notice of by Mr. M'Bride." (IMG for the last part, p. 161; the name is smudged: "M'Bride", as in the text of Part III). Class: Black = use of work (his account of lime and of "fixed air"); M'Bride = judgement in print (credit for an earlier observation).
+Experiment II (p. 160, OCR): a Florence flask filled with fixed air over water, moved into quicksilver and kept "upwards of a week"; another "upwards of a year"; no absorption seen; in soap leys the air "was quickly absorbed". Conclusion: "fixed air has no disposition to lose its elasticity, unless it meets with water or some other substance proper to absorb it, and that its nature is not altered by keeping."
+Experiment III (pp. 161-163): how much fixed air water absorbs. Method (pp. 161-162, OCR + IMG crop): a cylindrical glass with divisions marked with a diamond, filled with quicksilver and inverted in quicksilver; fixed air "forced into this cylindrical glass"; the end of the bent tube was not introduced "till I was well assured that no common air to signify could remain" (the air was first driven into an inverted bottle of water, "at least 10 times as much as would fill the empty space in the bent tube"); the division of the quicksilver surface noted after "a few hours"; boiled rain water ("first well purged of [air] by boiling") let up in portions. Statement of precision (p. 163 IMG): "I imagine that the quantities of water let up and of the air absorbed could be estimated to about three or four 1000th parts of the whole bulk of air introduced." Mean thermometer 55 deg (p. 163 IMG). "This experiment was tried once before. The result agreed pretty nearly with this; but, as it was not tried so carefully, the result is not set down."
+
+TABLE 1 (p. 163, IMG; heading "Bulk of air let up = 1."; columns: "Bulk of water let up each time." | "Bulk of air absorbed each time." | "Whole bulk of water let up." | "Whole bulk of air absorbed." | "Whole bulk of air remaining.")
+| row | water each | air each | whole water | whole air | remaining |
+|---|---|---|---|---|---|
+| 1 | .322 | .374 | .322 | .374 | .626 |
+| 2 | .481 | .485 | .803 | .859 | .141 |
+| 3 | .082 | .048 | .885 | .907 | .093 |
+| 4 | .145 | .079 | 1.030 | .986 | .014 |
+Check (script part2_check.py): all cumulative sums and all "1 minus whole air" values agree with the printed values.
+Inference (p. 163, IMG): "It appears from hence, that the fixed air contained in marble consists of substances of different natures, part of it being more soluble in water than the rest: it appears too, that water, when the thermometer is about 55 deg, will absorb rather more than an equal bulk of the more soluble part of this air." Reading of the table (mine, not in the print): the first portion of water (.322) took .374 of the air (ratio 1.16), the second (.481) took .485 (1.01), the third .048/.082 = 0.59, the fourth .079/.145 = 0.54.
+"It appears, from an experiment which will be mentioned hereafter, that water absorbs more fixed air in cold weather than warm" (p. 163; the experiment is Part III, Exp. III, p. 179).
+Experiment IV (p. 164, IMG): water charged with fixed air, "kept about 1/4 of an hour in boiling water", gave no precipitate with lime water when cold. Experiment V (p. 164): "Water also parts with the fixed air, which it has absorbed by being exposed to the open air": no cloud with lime water after "a few days" in a saucer.
+Experiment VI (pp. 164-165): spirit of wine. TABLE 2 (p. 164, IMG; heading "Bulk of air introduced = 1."; columns "Spirit let up each time." | "Air absorbed each time." | "Whole bulk of spirit let up." | "Whole bulk of air absorbed." | "Bulk of air remaining.")
+| row | spirit each | air each | whole spirit | whole air | remaining |
+|---|---|---|---|---|---|
+| 1 | .207 | .453 | .207 | .453 | .547 |
+| 2 | .146 | .274 | .353 | .727 | .273 |
+| 3 | .074 | .103 | .427 | .830 | .170 |
+| 4 | .046 | .030 | .473 | .860 | .140 |
+Check: all cumulative sums and remainders agree. p. 165 (IMG): "The mean height of the thermometer, during the trial of the experiment, was 46 deg. Therefore spirit of wine, at the heat of 46 deg, absorbs near 2 1/4 times its bulk of the more soluble part of this air." (first portion: .453/.207 = 2.19).
+Experiment VII (p. 165, IMG): olive oil, "equal in bulk to 1/3 part of the fixed air", "absorbed rather more than an equal bulk of air; the thermometer being between 40 and 50. The experiment was not carried any farther. The oil was found to absorb the air very slowly."
+Experiment VIII (pp. 165-166, IMG): density of fixed air. "The specific gravity of fixed air was tried by means of a bladder, in the same manner which was made use of for finding the specific gravity of inflammable air; except that the air, instead of being caught in an inverted bottle of water, and thence transferred into the bladder, was thrown into the bladder immediately from the bottle which contained the marble and spirit of salt, by fastening a glass tube to the wooden cap of the bladder, and luting that to the mouth of the bottle containing the effervescing mixture, in such manner as to be air-tight. The bladder was kept on till it was quite full of fixed air: being then taken off and weighed, it was found to lose 34 grains, by forcing out the air. The bladder was previously found to hold 100 ounce measures. Whence if the outward air, at the time when this experiment was tried, is supposed to have been 800 times lighter than water, fixed air is 511 times lighter than water, or 1 57/100 times heavier than common air. The heat of the air during the trial of this experiment was 45 deg." (the fraction is printed 1 57/100; the OCR "14 1/2" is wrong.) "By another experiment of the same kind, made when the thermometer was at 65 deg, fixed air seemed to be about 563 times lighter than water."
+ CHECK: 100 x 480 = 48000 grain measures; common air 48000/800 = 60 grains; the bladder full of fixed air loses 34 grains on emptying, so the fixed air weighs 60 + 34 = 94 grains; 48000/94 = 510.6 (printed 511); 94/60 = 1.567 (printed 1 57/100). Follows. Here the sign is the reverse of Part I: the filled bladder weighs MORE than the emptied one, so the fixed air is heavier than common air. Assumptions: the bladder holds 100 ounce measures of the gas when "quite full"; the air pressed out is all fixed air (the bladder was filled direct from the flask; the common air of the flask and tube is not discussed). The 563 at 65 deg has no inputs printed: not checkable.
+Experiment IX (pp. 166-167, IMG): "Fixed air has no power of keeping fire alive, as common air has". A small wax candle burnt 80 seconds in a receiver of 190 ounce measures filled with common air only; 51 seconds with 1 part fixed air to 19 of common (1/20); 23 seconds with 3/40; 11 seconds with 1/10; "when the fixed air was 6/55 or 1/9 1/6 of the whole mixture, the candle went out immediately"; "when the air contains near 1/9 its bulk of fixed air, it is unfit for small candles to burn in". Limit stated: "if I had used a larger candle and a larger receiver, it might have burnt in a mixture containing a larger proportion of fixed air". Method (p. 167, IMG): candle in a cistern of water, receiver inverted full of water, the proper quantity of fixed air let up, the rest filled with common air, whelmed over the candle.
+
+Experiments on the Quantity of Fixed Air contained in Alcaline Substances (p. 167).
+Experiment X (pp. 167-168, IMG, zoomed): "The quantity of fixed air contained in marble was found by dissolving some marble in spirit of salt, and finding the loss of weight, which it suffered in effervescence, in the same manner as I found the weight of the inflammable air discharged from metals by solution in acids, except that the cylinder was filled with shreds of filtering paper instead of dry pearl ashes; for pearl ashes would have absorbed the fixed air that passed through them. The weight of the marble dissolved was 311 1/2 grains. The loss of weight in effervescence was 125 1/2 grains. The whole empty space in the bottle and cylinder was about 2700 grain measures: the excess of weight of that quantity of fixed, above an equal quantity of common, air is 1 3/4 grains. Therefore the weight of the fixed air discharged is 127 1/4 grains. The cylinder with the filtering paper was found to have increased 1 3/4 grains in weight during the effervescence. The empty space in the cylinder was about 1160 grain measures: the excess of weight of which quantity of fixed air above an equal bulk of common air is 3/4 grains. Therefore the quantity of moisture condensed in the filtering paper is one grain, or about 1/12? part of the weight of the air discharged." (the denominator is small print, read 1/125 or 1/127; arithmetic gives 1/127.) p. 168 (IMG): "... first, that marble contains 127 1/4 / 311 1/2 = 407/1000 of its weight of fixed air; and secondly, that the quantity of moisture, which flies off along with the fixed air in effervescence, is but trifling". "By another experiment tried much in the same way, marble was found to contain 408/1000 of its weight of fixed air."
+ CHECK: 125 1/2 + 1 3/4 = 127 1/4 follows. 127.25/311.5 = 0.4085, i.e. 408.5/1000; printed 407/1000: DIFFERENCE 1.5 in a thousand (0.37 percent). The mean of 407 and 408 is 407 1/2, the value used on p. 170 (IMG: "One thousand grains of marble were found to contain 407 1/2 grains of air"). The excess of 1 3/4 grains for 2700 grain measures: with fixed air at 1/511 of water (p. 165) and common air at 1/800: 2700 x (1/511 - 1/800) = 1.91 grains; printed 1 3/4 ("about 2700"). The moisture: the cylinder gained 1 3/4 grains, of which 3/4 is the weight difference of the gas in its empty space, so 1 grain of water is left; he does not subtract it from 127 1/4 (he takes it as trifling). Assumption tested by him: "I poured some of the solution into lime water. It made scarce any precipitate; which, as the acid was intirely saturated with marble, it would certainly have done if the solution had contained any fixed air" (all the fixed air left the solution). This is the first place of Part II where a "loss of weight in effervescence" is taken for the weight of "fixed air discharged".
+Experiment XI (pp. 168-170, IMG p. 169): volatile sal ammoniac (modern name not in the paper). Method: three phials weighed together on one scale: the first with weak spirit of salt, the second with volatile sal ammoniac "in moderate sized lumps without powder, corked up to prevent evaporation", the third with a little water and a paper cap; acid and alkali added little by little, "care being taken that the acid should always predominate". "the loss in effervescence was found to be 134 grains. The weight of the volatile salt made use of was 254 grains, and was pretty exactly sufficient to saturate the acid. The solution appeared, by pouring some of it into lime water, to contain scarce any fixed air. Therefore 254 grains of the volatile sal ammoniac contain 134 grains of fixed air, i. e. 528/1000 of their weight. It appeared from the same experiment, that 1680 grains of the volatile salt saturate as much acid as 1000 grains of marble." Second trial: 538/1000 and 1643 grains. "By a medium, the salt contained 533/1000 of its weight of fixed air; and 1661 grains of it saturated as much acid as 1000 grains of marble." p. 170 (IMG): "One thousand grains of marble were found to contain 407 1/2 grains of air, and 1661 grains of volatile sal ammoniac contain 885 grains. Therefore this parcel of volatile sal ammoniac contains more fixed air, in proportion to the quantity of acid that it can saturate, than marble does, in the proportion of 885 to 407 1/2, or of 217 to 100." N.B. (p. 170, OCR): "any one, who was to repeat these experiments, ought not to be surprized if he was to find the result to differ considerably from that here laid down. The same thing may be said of pearl ashes." (a qualitative statement on the variation between parcels).
+ CHECK: 134/254 = 0.5276 (printed 528); (528 + 538)/2 = 533; (1680 + 1643)/2 = 1661.5 (printed 1661); 1661 x .533 = 885.3 (printed 885); 885/407.5 = 2.172 (printed 217). All follow.
+Experiments XII, XIII (pp. 170-172, OCR): the effervescence on mixing volatile sal ammoniac with chalk dissolved in spirit of salt, and the absence of a precipitate with Epsom salt, are explained by the large share of fixed air in the volatile salt. Black (p. 171, OCR): "as it ought to do according to Dr. Black's account of the affinity of magnesia and volatile alcalies to acids". Class: use of work (Black's account is used to predict a result).
+Experiment XIV (p. 172, IMG): "As much of the solution was used as contained 328 1/4 grains of dry pearl ashes. The loss of effervescence was 90 grains. The mixture, which was perfectly neutralized, being then added to a sufficient quantity of lime water, in order to see whether it contained any fixed air, a precipitate was made, which being dried weighed 8 1/2 grains. Therefore, if we suppose this precipitate to contain as much fixed air as an equal weight of marble, which I am well assured cannot differ very considerably from the truth, the fixed air therein is 3 1/2 grains, and consequently the air in 328 1/4 grains of the pearl ashes, is 93 1/2 grains, i. e. 284/1000 of their weight. By another experiment tried in the same way, they appeared to contain 287/1000 of their weight of fixed air. 1558 grains of the pearl ashes were found to saturate as much acid as 1000 grains of marble. Therefore this parcel of pearl ashes contains more air in proportion to the quantity of acid that it can saturate, than marble does, in the proportion of 109 to 100."
+ CHECK: 8.5 x 0.4075 = 3.46 (printed 3 1/2); 90 + 3.5 = 93.5; 93.5/328.25 = 0.2848 (printed 284/1000: truncated, the rounded value is 285); 0.2855 x 1558 / 407.5 = 1.0916 (printed 109 to 100). Follow. Assumption stated: the precipitate carries as much fixed air as an equal weight of marble ("cannot differ very considerably from the truth").
+Experiment XV (pp. 173-175): crystals of fixed alkali with more than the usual share of fixed air, made in the apparatus of Fig. 6 (pearl ashes in solution in a wide-mouthed bottle, a bladder of fixed air from marble and spirit of salt). Credit (p. 173, OCR): "Dr. Black says, that, by exposing a solution of salt of tartar for a long time to the open air, some crystals were formed in it, which seemed to be nothing else than the vegetable alcali united to more than its usual proportion of fixed air. This induced me to try, whether I could not perform the same thing more expeditiously". Class: use of work (Black's observation repeated). Results (p. 174, IMG crop): crystals "contain 423/1000 of their weight of fixed air, and that 2035 grains of them saturate as much acid as 1000 grains of marble. Therefore these crystals contain more air in proportion to the quantity of acid they saturate, than marble does, in the ratio of 211 to 100." (p. 175, IMG). CHECK: .423 x 2035 / 407.5 = 2.112 (printed 211). Follows. Footnote p. 174 (OCR): "Pearl ashes deprived of their fixed air, i.e. soap leys, will absorb the whole of the air discharged from marble; as I know by experience."
+Experiment XVI (p. 175, OCR): the crystals give the same effects as volatile sal ammoniac with Epsom salt and chalk solution.
+
+---
+## PART III OF THE PAPER (pp. 175-184), air from fermentation and putrefaction.
+p. 175 (OCR): heading "PART III. Containing Experiments on the Air, produced by Fermentation and Putrefaction." First sentence: "MR. M'Bride has already shewn, that vegetable and animal substances yield fixed air by fermentation and putrefaction. The following experiments were made chiefly with a view of seeing, whether they yield any other sort of air besides that." Class of M'Bride: judgement in print / use of work (credit for the result: fixed air from fermentation and putrefaction).
+Experiment I (pp. 176-177, IMG p. 176): brown sugar and water, the bottle in water kept by a lamp "constantly at about 80 deg of heat"; "The quantity of sugar put into the bottle was 931 grains: it was dissolved in about 6 1/2 times its weight of water, and mixed with 100 grains of yeast, by way of ferment. The empty space left in the fermenting bottle and tube together measured 1920 grains." (grain measures) "In about ten days, the fermentation seeming almost over, the vessels were separated. The bottle with the fermented liquor was found to weigh 412 grains less than it did, before the fermentation began."
+ THE PASSAGE ON WHICH THE WEIGHT BALANCE RESTS (p. 176, IMG): "As none of the liquor ran over, and as little or no moisture condensed within the bent tube, I think one may be well assured, that the loss of weight was owing intirely to the air forced into the inverted bottle; for the matter discharged, during the fermentation, must have consisted either of air, or of some other substance, changed into vapour: if this last was the case, I think it could hardly have failed, but that great part of those vapours must have condensed in the tube." (continues p. 177, OCR): "The air remaining unabsorbed in the inverted bottle of soap leys was measured, and was found to be exactly equal to the empty space left in the bent tube and fermenting bottle. It appears therefore, that there is not the least air of any kind discharged from the sugar and water by fermentation, but what is absorbed by the soap leys, and which may therefore be reasonably supposed to be fixed air." Also (p. 177, OCR): no part of the common air left in the bottle was changed: a phial with one part of this air and two of inflammable air "went off with a bounce ... with exactly the same appearances ... as when the phial was filled with the same quantities of common and inflammable air."
+ DATA (p. 177, IMG crop): "The sugar used in this experiment was moist, and was found to lose 228/1000 parts of its weight by drying gently before a fire. Therefore the quantity of dry sugar used was 715 grains; and the weight of the air discharged by fermentation appears to be near 412 grains, i. e. near 57/100 parts of the weight of the dry sugar in the mixture." CHECK: 931 x (1 - 0.228) = 718.7, printed 715: DOES NOT FOLLOW from the printed fraction (a loss of 232/1000 gives 715.0; 228 may be a misprint or 715 a slip). 412/715 = 0.576; 412/718.7 = 0.573; "57/100" truncates both. Flag.
+ "The fermented liquor was found to have intirely lost its sweetness; so that the vinous fermentation seemed to be compleated; but it was not grown at all sour." (p. 177, IMG)
+ This is the one place of the paper where a loss of weight is argued in words, with its premises, to be the weight of an air. Premises: (1) no liquor ran over; (2) "little or no moisture condensed within the bent tube"; (3) the discharged matter is air or a vapour, and a vapour would condense in the tube. Not tested by Cavendish: loss of water vapour carried away in the air that the soap leys absorbed; the heat (80 deg) of the bottle; no precision of the balance is printed. See section "Conservation of weight".
+Experiment II (pp. 177-178, IMG p. 178 and crop of p. 177): apple juice, "706[0] grains" mixed with 100 grains of yeast; "evaporated gently to the consistence of a moderately hard extract, was reduced to 1/7 of its weight; so that the quantity of extract, in the 7060 grains of juice employed, was 1009 grains. The liquor fermented much faster than the sugar and water. The loss of weight during the fermentation was 384 grains. The air remaining unabsorbed in the inverted bottle of soap leys was lost by accident, so that it could not be measured". "It appears too, that the fixed air was near 381/1000 of the weight of the extract contained in the apple-juice." (IMG). CHECK: 7060/7 = 1008.6 (printed 1009); 384/1009 = 0.3806 (printed 381). Follows. "The fermented liquor was very sour; so that it had gone beyond the vinous fermentation, and made some progress in the acetous fermentation."
+Experiment III (pp. 178-180): absorption by water of the air from sugar and of the air from marble, "exactly in the same way as the former experiments of this kind".
+TABLE 3 (p. 179, IMG; two blocks; headings "Air from sugar and water let up = 1000." and "Air from marble let up = 1000."; columns: "Bulk of water let up each time." | "Bulk of air absorbed each time." | "Whole bulk of water let up." | "Whole bulk of air absorbed." | "Bulk of air remaining." | "Height of thermometer when observ. was made.")
+Sugar and water: (375, 517, 375, 517, 483, 40); (143, 164, 518, 681, 319, 45); (153, 164, 673, 845, 154, 45); (82, 103, 755, 948, 52, 46).
+Marble: (391, 473, 391, 473, 527, 40); (143, 133, 534, 606, 394, 45); (284, 115, 818, 811, 189, 45); (194, 80, 1.012, 891, 109, 46). (the printed "1.012" has a point for 1012.)
+ CHECK (script part2_check.py): sugar block: cumulative water 375, 518, 671, 753 against printed 375, 518, 673, 755: rows 3 and 4 are 2 higher than the sums; remaining row 3: 1000 - 845 = 155, printed 154. Marble block: the "whole air absorbed" printed 811 and 891 in rows 3 and 4; the sums of the printed "each time" values give 721 and 801, i.e. 90 less; the printed remainders 189 and 109 agree with the printed cumulative values; the "each time" value of row 3 (115) would have to be 205 to agree. FLAG: one misprinted number (115 for 205) or an error in the cumulative columns; the later text uses 109 ("85 parts were remitted" = 194 - 109), so the cumulative values are the ones he used. All other entries agree.
+ Text (p. 179 IMG): "The apparatus used in this experiment was suffered to remain in the same situation till summer, when the thermometer stood at 65 deg. The bulk of the air from sugar, not absorbed by the water, was then found to be 287; so that the matter had remitted 235 parts of air. The bulk of the air from marble not absorbed, was 194; so that 85 parts were remitted; which is therefore a proof, that water absorbs less fixed air in warm weather than cold." CHECK: 287 - 52 = 235, 194 - 109 = 85. Follow.
+ "It appears from this experiment, that the air produced from sugar by fermentation, as well as that discharged from marble by solution in acids, consists of substances of different nature: part being absorbed by water in greater quantity than the rest. But, in general, the air from sugar is absorbed in greater quantity than that from marble." (pp. 179-180). "In forcing the air from sugar into the cylindrical glass, no sensible quantity of moisture was found to condense on the surface of the quicksilver, or sides of the glass; which is a proof that no considerable quantity of any thing except air could fly off from the sugar and water in fermentation." (p. 180, OCR).
+Experiment IV (p. 180, IMG zoom): "The specific gravity of the air produced from sugar was found in the same way as that produced from marble. A bladder holding 102 ounce measures, being filled with this kind of air, lost 29 1/8 grains on forcing out the air, the thermometer standing at 62 deg, and the barometer at 29 1/2 inches. Whence, supposing the outward air during the trial of this experiment to be 826 times lighter than water, as it should be, according to the supposition made use of in the former parts of this paper, the air from sugar should be 554 times lighter than water." (IMG) "Its density therefore appears to be much the same as that of the air contained in marble; as that air appeared to be 511 times lighter than water, by a trial made when the thermometer was at 45 deg; and 563 times lighter, by another trial when the thermometer was at 65 deg." (OCR)
+ CHECK: 102 x 480 = 48960; 48960/826 = 59.27; + 29.125 = 88.40; 48960/88.40 = 553.9 (printed 554). Follows. THE 826 FOLLOWS FROM HIS RULE: density of air proportional to the barometer height and decreasing by 1/500 for 1 deg of heat (the 1/500 is printed on p. 152; proportionality to the barometer is not printed in words): 800 x (29 3/4 / 29 1/2) x (1 + 12/500) = 826.1. So the ratio of the density of common air to that of water that he uses is 1/800 at 50 deg and 29 3/4 inches (printed pp. 151, 152), and he scales it by that rule for other days (printed only here).
+Experiment V (pp. 180-181, OCR): a wax candle burnt 15 seconds in a receiver filled with 1/10 of air from sugar (fraction read in the reprint, Thorpe p. 99, image n123: "1/10"),, the rest common air; with "6/55 or 1/9 1/6" (reprint image; same fractions as the candle trial of fixed air, p. 166)  "the candle went out immediately. When the receiver was filled with common air only, the same candle burnt 72 seconds." (the two fractions are small print and the OCR is garbled: not read.) The air from sugar "was first received in an empty bladder, and thence transferred into the inverted bottles of water ... for the air is produced from the sugar so slowly, that, if it had been received in the inverted bottles immediately, it would have been absorbed almost as fast as it was generated." Conclusion (p. 181, OCR): the air from sugar "is of the same kind as that produced from marble by solution in acids, or at least does not differ more from it than the different parts of that air do from each other, and may therefore justly be called fixed air."
+Experiment VI (pp. 181-183, IMG pp. 182-183; p. 181 OCR): gravy broth, putrefaction. "The quantity of broth used, was 7640 grains, and was found, by evaporating some of the same to the consistence of a dry extract, to contain 163 grains of solid matter. The fermenting bottle was immersed in water kept constantly to the heat of about 96 deg. In about two days the fermentation seemed intirely over. The liquor smelt very putrid, and was found to have lost 11 1/2 grains of its weight. The soap leys had acquired a brownish colour from the putrid vapours, and a musty smell. The air forced into the inverted bottle, and not absorbed by the soap leys, measured 6280 grains: the air left in the bent tube and fermenting bottle was 1100 grains; almost all of which must have been forced into the inverted bottles: so that this unabsorbed air is a mixture of about one part of common air and 4 7/10 of factitious air." (IMG; the words "factitious air" spelt "factitious"; OCR "factious" is a misreading.) "This air was found to be inflammable; for a small phial being filled with 109 grain measures of it, and 301 of common air, which comes to the same thing as 90 grains of pure factitious air, and 320 of common air, it took fire on applying a piece of lighted paper, and went off with a gentle bounce, of much the same degree of loudness as when the phial was filled with the last mentioned quantities of inflammable air from zinc and common air. When the phial was filled with 297 grains of this air, and 113 of common air, i. e. with 245 of pure factitious air, and 165 of common air, it went off with a gentle bounce on applying the lighted paper; but I think not so loud as when the phial was filled with the last-mentioned quantities of air from zinc and common air." "5500 grain measures of this air, i. e. 4540 of pure factitious air, and 960 of common air, were forced into a piece of ox-gut furnished with a small brass cock, which I find more convenient for trying the specific gravity of small quantities of air, than a bladder: the gut increased 4 1/2 grains in weight on forcing out the air. A mixture of 4540 grains of air from zinc and 960 of common air being then forced into the same gut, it increased 4 3/4 grains on forcing out the air. So that this factitious air should seem to be rather heavier than air from zinc; but the quantity tried was too small to afford any great degree of certainty." (IMG, pp. 182-183). "N.B. The weight of 4540 grain measures of inflammable air, is 58/100 grains, and the weight of the same quantity of common air is 5 7/10 grains." (p. 183 IMG crop). "On the whole it seems that this sort of inflammable air is nearly of the same kind as that produced from metals. It should seem, however, either to be not exactly the same, or else to be mixed with some air heavier than it, and which has in some degree the property of extinguishing flame, like fixed air." (OCR). "The weight of the inflammable air discharged from the gravy appears to be about one grain, which is but a small part of the loss of weight which it suffered in putrefaction. Part of the remainder, according to Mr. M'Bride's experiments, must have been fixed air. But the colour and smell, communicated to the soap leys, shew, that it must have discharged some other substance besides fixed and inflammable air." (p. 183 IMG). Class of M'Bride here: use of work.
+ CHECK: 6280 - 1100 = 5180; 5180/1100 = 4.71 (printed 4 7/10): follows. 109 x 4.7/5.7 = 89.9 (printed 90), common part 19 + 301 = 320: follows; 297 x 4.7/5.7 = 244.9 (printed 245), 52 + 113 = 165: follows; 5500 x 4.7/5.7 = 4535 (printed 4540), 960: follows within rounding. N.B.: 4540/7840 = 0.579 (printed 58/100): the weight of the inflammable air is taken at the density 7840 (the moist state, p. 157), not 8760; 4540/800 = 5.675 (printed 5 7/10). The expected increase of the gut for the zinc-air mixture is 5500/800 - (0.58 + 960/800) = 5.10 grains; the printed increase is 4 3/4 (the paper does not compute the expectation). The statement "the weight of the inflammable air discharged from the gravy appears to be about one grain" has no inputs printed (not checkable). The loss of the broth "11 1/2 grains" is small compared with the 7640 grains (0.15 percent); Cavendish says that most of the lost weight was other matter.
+p. 183-184 (IMG + OCR): "Raw meat also yields inflammable air by putrefaction, but not in near so great a quantity, in proportion to the loss of weight which it suffers, as gravy does. Four ounces of raw meat mixed with water, and treated in the same manner as the gravy, lost about 100 grains in putrefaction; but it yielded hardly more inflammable air than the gravy. This air seemed of the same kind as the former; but, as the experiments were not tried so exactly, they are not set down." (four ounces = 1920 grains Troy by p. 143.) "I endeavoured to collect in the same manner the air discharged from bread and water by fermentation but I could not get it to ferment, or yield any sensible quantity of air; though I added a little putrid gravy by way of ferment." (p. 184, IMG). End of paper XIX: the text stops on p. 184 above a rule. Below the rule stands "Received May 21, 1766." (IMG), which is the date received of the next article XX (Polish Cochineal), not of Cavendish.
+
+---
+## 5. THE PLATE (Tab. VII) AND THE EXPLANATION OF THE FIGURES
+
+- Source of the plate (first printing): a second whole-volume scan of Phil. Trans. vol. 56, archive.org item `bim_eighteenth-century_philosophical-transactio_royal-society-great-bri_1767_56` (411 images; the order of images is the order of the OCR objects; printed page p is image n(p + 41) in the text part; the plates are bound before p. 141). The JSTOR extract `jstor-105491` (47 leaves) has no plate. The plate is on two images, n179 (left half) and n180 (right half): caption at the head, IMG: "Philos. Trans. Vol. LVI. TAB. VII. p. 141." Label: IMG of the first printing (the page images are the scan of one copy of the 1767 volume).
+- Contents of the plate (IMG), six figures: left half n179: Fig. 1 (A bottle with the materials, a bent tube C that goes under the inverted bottle D in the vessel of water E, the string F f; letters A, C, D, E, F, f); Fig. 2 (A inverted bottle hung from a string in the vessel DEFG; B tin funnel under its mouth; C the bottle held by a hand, from which bubbles go into the funnel; letters A, B, C, D, E, F, G); Fig. 3 (A inverted bottle, a bladder B tied on the wood piece C c, a bent pipe D that goes under the mouth of A, the vessel F G H K; the right part of Fig. 3 continues on the right half; a small mark of the stopper/wax is at the mouth of A). Right half n180: end of Fig. 3 (letters H, K); Fig. 4 (A bottle, B glass tube, C cylinder drawn dotted with a small hole at its upper end); Fig. 5 (a bottle at left with a bent tube to a horizontal cylinder drawn dotted, from its other end a bent tube down into a trough under an inverted bottle hung by a string; NO letters on Fig. 5); Fig. 6 (A wide-mouthed bottle on a block, B b the ring, C the bladder, D the bent tube, E the bottle with marble and spirit of salt).
+- The six figures agree with the text below (letters and words), figure by figure. The reprint (Thorpe 1921, `scientificpaper00cavegoog`, image n102) shows Figs 5 and 6 only (the rest folded): the same drawings. The Royal Society archive record of the manuscript (L&P/4/334) says "Contains four pages of figures": the drawings of the manuscript were not opened (catalogue page only).
+- There is NO separate "explanation of the plate" in the paper. The explanation of each figure is inside the text. Figures and places (all quotes below are from the 1766 print, p. 141-143 IMG for Figs 1 to 3; Fig. 4 p. 153-154 IMG; Fig. 5 p. 156 IMG; Fig. 6 p. 173 OCR, checked with the reprint OCR):
+  - Fig. 1 (pp. 141-142; OCR; IMG not line by line; the reprint, Thorpe p. 77, IMG, has the same words): "the contrivance represented in Tab. VII. Fig. 1. where A represents the bottle, in which the materials for producing air are placed; having a bent glass tube C ground into it, in the manner of a stopper. E represents a vessel of water. D the bottle to receive the air, which is first filled with water, and then inverted into the vessel of water, over the end of the bent tube. Ff represents the string, by which the bottle is suspended." (letters A, C, D, E, F, f.)
+  - Fig. 2 (pp. 142-143; the reprint p. 77-78 IMG has the same words): "where A is the bottle, into which the air is to be transferred: it is supposed to be filled with water and inverted into the vessel of water DEFG, and suspended there by a string: the line DG is the surface of the water: B represents a tin funnel held under the mouth of the bottle: C represents the inverted bottle, out of which the air is to be transferred; the mouth of which is lifted up till the air runs out of it into the funnel, and from thence into the bottle A." (letters A, B, C, D, E, F, G.)
+  - Fig. 3 (p. 143, IMG): "In order to transfer air out of a bottle into a bladder, the contrivance Fig. 3. is made use of. A is the bottle out of which the air is to be transferred, inverted into the vessel of water FGHK: B is a bladder whose neck is tied fast over the hollow piece of wood Cc, so as to be air-tight. Into the piece of wood is run a bent pewter pipe D, and secured with lute. The air is then pressed out of the bladder as well as possible, and a bit of wax E stuck upon the other end of the pipe, so as to stop up the orifice." (letters A, B, C, c, D, E, F, G, H, K.)
+  - Fig. 4 (pp. 153-154, IMG): "A is a bottle filled near full with oil of vitriol diluted with about six times its weight of water: B is a glass tube fitted into its mouth, and secured with lute: C is a glass cylinder fastened on the end of the tube, and secured also with lute. The cylinder has a small hole at its upper end to let the inflammable air escape, and is filled with dry pearl-ashes in coarse powder." (letters A, B, C.)
+  - Fig. 5 (p. 156): see above.
+  - Fig. 6 (p. 173, OCR; the reprint says the same, with "Bb" printed "Bi" in OCR): "...in the manner represented in Fig. 6: where A represents a wide-mouthed bottle, containing a solution of pearl ashes; Bb represents a round wooden ring fastened over the mouth of the bottle, and secured with luting; C is a bladder bound tight over the wooden ring. This bladder, being first pressed close together, so as to drive out as much of the included air as possible, was filled with fixed air, by means of the bent tube D; one end of which is fixed into the wooden ring, and the other fastened into the mouth of the bottle E, containing marble and spirit of salt."
+- Fig. 2 is also named on p. 147 (flammability trial in a quart bottle, OCR) and Fig. 3 on p. 157 (bladder apparatus used to force 192 ounce measures through the cylinder).
+- Check done: figure numbers 1 to 6 of the text agree with the six figures of the plate (IMG, first printing).
+
+## 6. TABLE OF ALL TRIALS (part, trial, substances, weights as printed, quantity measured, printed result, my result, page)
+
+Weights Troy, grains. "om" = ounce measures; "gm" = grain measures. Labels: IMG unless OCR. "Follows" means the printed result follows from the printed inputs (script `part1_check.py`, `part2_check.py`).
+
+| # | Part | Trial | Substances; weights as printed | Quantity measured | Printed result | My result | Page |
+|---|---|---|---|---|---|---|---|
+| 1 | I | yield of zinc | 1 oz zinc, vitriolic acid or spirit of salt | volume of air | 356 om | none (a round figure "about") | 144 |
+| 2 | I | yield of iron wire | 1 oz iron, oil of vitriol diluted 1 1/2 or 7 times | volume | 412 om (OCR for "1 1/2") | none | 144 (the 412 on IMG leaf 6; the dilution fraction OCR) |
+| 3 | I | yield of tin | 1 oz tinfoil, strong spirit of salt | volume | 202 om | none | 145 |
+| 4 | I | flammability mixtures | zinc air + common air, 1:9 to 8:2 (OCR) | noise | gradation of noise | not numerical | 147-149 |
+| 5 | I | bladder 1 | zinc + vitriolic acid; 80 om of air | bladder gained | 40 3/4 gr | - | 151 |
+| 6 | I | bladder 2 | zinc + spirit of salt | gain | 40 1/2 gr | - | 151 |
+| 7 | I | bladder 3 | iron | gain | 41 1/2 gr | - | 151 |
+| 8 | I | bladder 4 | tin | gain | 41 gr | - | 151 |
+| 9 | I | mean of 5-8 | - | gain | "41" (mean) | 40.94 | 151-152 |
+| 10 | I | density, air at 800 | 38400 gm; air 48 gr | ratio to water, to common air | 5490, "near 7" | 5485.7; 6.86 (follows) | 152 |
+| 11 | I | density, air at 850 | 45.18 gr | same | 9200; "10 8/10" | 9194; 10.82 (follows) | 152 |
+| 12 | I | loss-of-weight, zinc + vitriolic acid | apparatus 11930 gr; zinc 254 gr; loss 11 3/4 gr; empty space 980 gm | weight of air | 10 3/4 gr; 1/23 or 1/24 of the zinc | 10.75; 254/10.75 = 23.6 (follows) | 153-154 |
+| 13 | I | same, density | 254 x 356 = 90427 gm (printed) | ratio | "about 8410"; "10 1/2" | 90424 (printed 90427, a slip of 3); 8411.5; 10.51 (follows) | 155 |
+| 14 | I | moisture in the pearl-ashes (trial 12) | - | gain of cylinder | about 1 1/4 gr | not checkable (no input) | 155 |
+| 15 | I | second trial, zinc + vitriolic acid | "exactly the same way" | density | 8300 | inputs not printed: not checkable | 155 |
+| 16 | I | zinc + spirit of salt | zinc 244 gr; loss 10 3/4 gr; space 914 gm | weight of air | 9 3/4 gr; 8910 | 9.75 (correction 1.04 gr); 244 x 356 / 9.75 = 8909.1 (follows) | 155 |
+| 17 | I | second trial of 16 | - | density | 9030 | not checkable | 155 |
+| 18 | I | iron + diluted oil of vitriol | iron 250 1/2 gr; loss 13 gr; space 1420 gm | weight of air; fraction of iron; density | 11 3/8 gr; 1/22; 8973; moisture 1 1/4 gr | 11.38; 22.02 (both follow); density 9072.7 = 9073 | 155 |
+| 19 | I | tin + strong spirit of salt | tin 607 gr; loss 14 3/4 gr; space 873 gm | same | 13 3/4 gr; 1/44; 8918; moisture "about three grains" | 13.75; 44.1; 8917.4 (all follow) | 155-156 |
+| 20 | I | does pearl-ash absorb the air? | zinc 86 gr, twice, once through pearl-ashes (Fig. 5) | bulk | "I could not perceive any difference" | not numerical | 156 |
+| 21 | I | mean of six densities | 8410, 8300, 8910, 9030, 8973, 8918 | ratio | 8760; "eleven" | 8756.8; 10.95 (follows; with 9073 instead of 8973 the mean is 8773.5) | 156 |
+| 22 | I | moisture in air over water | 192 om air through pearl-ashes; cylinder space 248 gm | gain of cylinder | "1" gr (smudge in the 1766 scan; reprint "1 grain"); real moisture 1 1/4 gr; 10 1/2 gr; 11 3/4 gr; 7840; "near 1/9" | gain 1 gr, moisture 1 + 1/4 = 1 1/4 (follows); 92160/8760 = 10.52; 92160/11.75 = 7843; 1.25/11.75 = 1/9.4 (follow) | 157 |
+| 23 | I | copper in strong spirit of salt | - | no inflammable air | not numerical | - | 157-159 |
+| 24 | II | solubility of fixed air in water | marble + spirit of salt; air let up = 1; boiled rain water; 55 deg | Table 1 (4 rows) | see Table 1 | all 12 sums and 4 remainders follow | 163 |
+| 25 | II | absorption by spirit of wine | 46 deg | Table 2 (4 rows) | "near 2 1/4 times its bulk" | first row .453/.207 = 2.19 (follows); 16 sums follow | 164-165 |
+| 26 | II | olive oil | oil = 1/3 of the air; 40-50 deg | absorption | "rather more than an equal bulk" | not numerical | 165 |
+| 27 | II | density of fixed air, bladder | bladder 100 om; loss 34 gr; common air at 1/800; 45 deg | ratio | 511; 1 57/100 | 48000/94 = 510.6; 94/60 = 1.567 (follow) | 165-166 |
+| 28 | II | same at 65 deg | inputs not printed | ratio | 563 | not checkable | 166 |
+| 29 | II | candle in fixed air | receiver 190 om | burning time | 80 s; 51 s (1/20); 23 s (3/40); 11 s (1/10); out at 6/55 | not numerical | 166-167 |
+| 30 | II | fixed air in marble | marble 311 1/2 gr; loss 125 1/2 gr; space 2700 gm; excess 1 3/4 gr | weight of air | 127 1/4 gr; 407/1000 | 125.5 + 1.75 = 127.25 (follows); 127.25/311.5 = 408.5/1000 (printed 407: differs by 1.5 in 1000) | 167-168 |
+| 31 | II | second trial of 30 | - | fraction | 408/1000 | inputs not printed | 168 |
+| 32 | II | cylinder with filtering paper | gain 1 3/4 gr; space 1160 gm; excess 3/4 gr | moisture | 1 gr, "about 1/12?" of the air | 1.75 - 0.75 = 1.00 (follows); 1/127 by arithmetic | 168 |
+| 33 | II | volatile sal ammoniac | salt 254 gr; loss 134 gr; 1680 gr of the salt saturate as much acid as 1000 gr of marble | fraction | 528/1000 | 0.5276 (follows) | 169 |
+| 34 | II | second trial of 33 | - | fraction; saturation | 538/1000; 1643 gr | inputs not printed | 169 |
+| 35 | II | mean of 33, 34 | - | fraction; saturation | 533/1000; 1661 gr | 533; 1661.5 (follow) | 169 |
+| 36 | II | volatile salt against marble | 1661 gr salt; marble 407 1/2 per 1000 | air per unit of acid | 885 : 407 1/2 = "217 to 100" | 885.3; 2.172 (follows) | 170 |
+| 37 | II | pearl ashes, solution | pearl ashes 328 1/4 gr; loss 90 gr; precipitate 8 1/2 gr | fraction | 3 1/2 gr in the precipitate; 93 1/2 gr; 284/1000 | 3.46; 93.5; 0.2848 (follows; rounds to 285) | 172 |
+| 38 | II | second trial of 37 | - | fraction | 287/1000 | inputs not printed | 172 |
+| 39 | II | pearl ashes against marble | 1558 gr saturate as much acid as 1000 gr marble | air per unit of acid | "109 to 100" | 1.0916 (follows) | 172 |
+| 40 | II | crystals of fixed alkali (Fig. 6) | 2035 gr saturate 1000 gr marble | fraction; ratio | 423/1000; "211 to 100" | 2.112 (follows) | 174-175 |
+| 41 | III | sugar and water, fermentation | sugar 931 gr; 6 1/2 times its weight of water; yeast 100 gr; space 1920 gm; 80 deg; 10 days | loss of weight | 412 gr | - | 176 |
+| 42 | III | dry sugar | loss on drying "228/1000" | dry sugar; ratio | 715 gr; "57/100" | 931 x 0.772 = 718.7 (does NOT follow; 232/1000 gives 715); 412/715 = 0.576 | 177 |
+| 43 | III | apple juice | juice 7060 gr; yeast 100 gr; extract 1/7 | extract; loss; fraction | 1009 gr; 384 gr; 381/1000 | 1008.6; 0.3806 (follow) | 177-178 |
+| 44 | III | absorption of air from sugar and marble | Table 3 (two blocks of four rows) | see Table 3 | see section 4, Part III | sugar block: rows 3, 4 of "whole water" differ by 2 (673, 755 against sums 671, 753) and "remaining" row 3 is 154 against 155; marble block: "whole air" 811, 891 against sums 721, 801 | 179 |
+| 45 | III | summer remittance | 65 deg | air remitted | 235 and 85 parts | 287 - 52 = 235; 194 - 109 = 85 (follow) | 179 |
+| 46 | III | density of air from sugar | bladder 102 om; loss 29 1/8 gr; 62 deg; 29 1/2 in | ratio | 554; (air at 826) | 826.1 from the rule; 553.9 (follows) | 180 |
+| 47 | III | candle | 15 s; out at once; common air 72 s | burning time | 1/10 (15 s); 6/55 or 1/9 1/6 (out at once); read in the reprint image | 6/55 = 1/9.17 follows | 180-181 |
+| 48 | III | gravy broth | broth 7640 gr; solid 163 gr; 96 deg; loss 11 1/2 gr; unabsorbed air 6280 gr; space 1100 gm | mixture | "one part of common air and 4 7/10 of factitious air" | 5180/1100 = 4.71 (follows) | 182 |
+| 49 | III | inflammability of the gravy air | 109 + 301; 297 + 113 | noise | 90 + 320; 245 + 165 | 89.9 + 19.1 + 301; 244.9 + 52.1 + 113 (follow) | 182 |
+| 50 | III | gut weighing | 5500 gm = 4540 + 960; gut gain 4 1/2 gr; zinc air 4540 + 960: gain 4 3/4 gr | weights | "rather heavier"; N.B. 58/100 gr and 5 7/10 gr | 4540/7840 = 0.579; 4540/800 = 5.675 (follow); the expected gain 5.10 gr is not computed in the paper | 182-183 |
+| 51 | III | raw meat | 4 oz (= 1920 gr) | loss | "about 100 grains"; "not set down" | not checkable | 183-184 |
+| 52 | III | bread and water | - | no air | not numerical | - | 184 |
+
+Count: 52 rows (the repeats "second trial" with no input printed are marked "not checkable").
+
+## 7. THE CHAIN OF THE MEASUREMENT OF THE DENSITY OF AN AIR (Cavendish's own steps, with pages)
+
+Quantities: W = water, A = common air, G = the air tried (inflammable, fixed, or from sugar); "gm" = grain measure (the volume of one grain Troy of water, p. 143).
+
+Method 1, the bladder (pp. 150-152 for inflammable air; pp. 165-166 for fixed air; p. 180 for the air from sugar).
+1. Premise P1 (assumption, p. 151-152): common air at 50 deg and 29 3/4 in is 1/800 of the weight of water (footnote with Hawksbee 850; "I imagine, must be near the truth"; the evidence offered on p. 152 (IMG, footnote) is "some experiments that have been made by weighing a ball in air, while exhausted, and also after the air was let in", with one datum: "Though the weight of the air exhausted was little more than 50 grains, no error could well arise near sufficient to make it agree with Hawksbee's experiment". The weights and the volume of the ball are not printed. A second support: the density "agrees very well with the rule given by the gentlemen, who measured the length of a degree in Peru ... Connoissance des mouvemens celestes, année 1762", which for air "whose heat ... we may estimate at about 45 deg, should be 798 times less than that of water, when the barometer stands at 29 3/4" (IMG p. 152). Rule for other states, printed on p. 152 (IMG): "Air seems to expand about 1/500 part by 1 deg of heat, whence its density in any other state of the atmosphere is easily determined.").
+2. Premise P2: the bladder weighed full of G, then emptied, then weighed. The difference of weight is the weight of the air pressed out, relative to common air: "the air pressed out of the bladder weighs 40 3/4 grains less than an equal quantity of common air" (the empty bladder and the full bladder are weighed in the common air, so the buoyancy of the air on the bladder is in the balance as a difference of volume; Cavendish does not state this reason).
+3. Datum D1: bladder holds 80 ounce measures (= 38400 gm); the gain 40 3/4, 40 1/2, 41 1/2, 41 grains; the mean 41 (p. 151).
+4. Assumption A1 (stated, p. 151): "the quantity of air pressed out of the bladder must be nearly the same as that which was forced into it, i. e. 80 ounce measures".
+5. Inference: weight of 80 om of G = weight of 80 om of A - 41 gr = 48 - 41 = 7 gr (with P1), so G is 38400/7 = 5486 times lighter than W, 48/7 = 6.9 times lighter than A.
+6. Error (p. 153, IMG, qualitative): the method "cannot be much depended on in the present case, both on account of the uncertainty in the density of common air, and because we cannot be certain but what some common air might be mixed with the inflammable air in the bladder ... both which causes may produce a considerable error, where the density of the air to be tried is many times less than that of common air." No number is printed. Sensitivity: at 1/800 the result is 5490 and at 1/850 it is 9200 (ratio 1.68 for a change of 6.25 percent in P1).
+
+Method 2, the loss of weight (pp. 153-155).
+1. Premise P3 (stated, p. 154): the loss of weight of the closed apparatus (bottle with acid and zinc, tube, cylinder with dry pearl-ashes), when the zinc has dissolved, "is principally owing to the weight of the inflammable air discharged."
+2. Premise P4 (stated, p. 154): the pearl-ashes remove acid and watery vapour: "it must have been pretty effectually deprived of any acid or watery vapours that could have ascended along with it" (the moisture caught is measured: about 1 1/4 gr, p. 155; the vapour that the air carries is not subtracted: the 11 3/4 gr loss is a loss after the vapour is caught).
+3. Correction C1 (stated, p. 154): before the effervescence the empty space of the vessel (980 gm) held common air (weight a); after it, the same space holds inflammable air (weight g, smaller than a). With P the true weight of the air produced, the apparatus loses L = P + (a - g) (the common air a left; only g of the produced air stayed). So P = L - (a - g). Cavendish: "the difference of the weight of that quantity of common and inflammable air is about one grain: therefore the true weight of the inflammable air discharged, is 10 3/4 grains" = 11 3/4 - 1. Follows in sign and size (script: 980 x (1/800 - 1/8410) = 1.11 gr). The buoyancy of the air on the apparatus (the weighings are in air) is not discussed; no number is printed for it.
+4. Datum D2: zinc 254 gr; the volume of air from 1 gr of zinc is 356 gm (trial 1, a different trial, p. 144), so 254 gr yield 254 x 356 gm (printed 90427; exact 90424).
+5. Inference: density of G = volume / weight = 90424 gm / 10.75 gr = 8411 times lighter than W; with P1 (800), 8411/800 = 10.5 times lighter than A.
+6. Error: "there is no need of exactness" is said of the empty space (980 gm) only. Statement on the airs themselves (p. 153, p. 156): the difference between the zinc-vitriol, zinc-salt, iron and tin results (8300 to 9030) "I cannot pretend to say" if it is real or "owing to the error of the experiment". No number for the balance: "none printed".
+7. Assumption A2 (stated, p. 156): "none of the inflammable air is absorbed by the pearl-ashes"; tested by one comparison of bulks (86 gr of zinc, Fig. 5): "I could not perceive any difference in their bulks."
+8. Assumptions not stated: (a) the volume 356 gm per grain of zinc (trial 1, 50 deg and 30 in) applies to the day of the loss-of-weight trial (the temperature and barometer of the loss trial are not printed; they are stated for trial 1: "50 deg and 30 inches", p. 145, and for the bladder: "50 deg ... 29 3/4 in", p. 151); the volume of air is reduced to the same state as the water only by this implicit equality; (b) that the 356 per ounce of zinc is the same for the zinc used (254 gr); (c) the air is pure inflammable air, not mixed with the common air of the space (the space air is displaced, not tested); (d) the water vapour carried in the discharged air equals the weight caught by the pearl-ashes (tested in a second step on p. 157: 192 om air over water carries about 1/9 of its weight of moisture).
+9. Result consistency: the two methods agree only if P1 = 800 is used for the bladder method (5490 and "near 7") and the loss-of-weight method does not need P1 for the density against water: 8410 against water (independent of P1), and "10 1/2 times lighter than common air" (this uses P1 = 800). So the ratio of the density of common air to water that he uses is 1/800: it is printed (p. 151: "800 times less than that of water"; p. 152: "about 800 times lighter than water" at 50 deg and 29 3/4 in), and the check: 8410/10.5 = 801. Printed. For the other days he scales by the rule (density proportional to the barometer height and decreasing by 1/500 for each degree: 800 x 29 3/4/29 1/2 x (1 + 12/500) = 826.1 for the trial of p. 180; the rule itself is printed only as its result, "826 ... as it should be, according to the supposition made use of in the former parts of this paper"). The expansion "about 1/500 part by 1 deg of heat" is printed (p. 152, IMG footnote). That the density is proportional to the barometer height is not printed in words; it is used here as the usual rule and gives 826.14 against the printed 826 (it is implied by "easily determined" and by the Peru rule, a barometric rule). Check of the printed Peru figure against the 800 rule: 800 at 50 deg moved to 45 deg with 1/500 per degree gives 792 (800/1.01); printed 798, "agrees very well"; the difference is 6 in 800 (0.75 percent).
+
+Method 3, the loss of weight in effervescence for fixed air (pp. 167-170) and the loss in fermentation (p. 176): same premise P3 with the same stated conditions; the correction for the empty space is used on p. 167 (excess of 1 3/4 gr) and not used on p. 176.
+
+## 8. DATES OF THE WORK AND OF THE DOCUMENTS (each with source and type D or R)
+
+| Date | What | Source | Type |
+|---|---|---|---|
+| 12 May 1766 | paper received by the Royal Society | print, p. 141 (IMG): "Received May 12, 1766."; same in the reprint (Thorpe p. 77); J&M repeat it (secondary) | D (printed in the journal of 1766) |
+| 29 May 1766 | read (the first of the three dates) | print, p. 141: "Read May 29, Nov. 6. and Nov. 13, 1766."; Jungnickel & McCormmach 1996 ch. 8 (secondary) cite the Journal Book "29 May 1766, JB, Royal Society 25:876" | D (print); the Journal Book itself NOT opened |
+| 6 Nov 1766 | read (second date) | print p. 141; Royal Society archive record L&P/4/334 (manuscript, "Read 6 November 1766", "Page extent 33 pages", "Contains four pages of figures", "Published in Philosophical Transactions, as 'Three papers, containing experiments on factitious air'") | D for the existence of the manuscript (catalogue of the archive; the catalogue says one reading date, 6 November, for the manuscript; the print gives three dates) |
+| 13 Nov 1766 | read (third date) | print p. 141; J&M: "the second and third papers were read on two successive meetings after the recess, on 6 and 13 November" (secondary) | H |
+| 1766 | Copley Medal | see section 9(c) (not a document of the time) | H |
+| 21 May 1766 | NOT for Cavendish: date received of article XX | print p. 184 (IMG) | D |
+| 1767 | printing of vol. 56 | title page (IMG, image n0 of the item `..._1767_56`): "VOL. LVI. For the Year 1766. LONDON: Printed for L. DAVIS and C. REYMERS, Printers to the ROYAL SOCIETY, against Gray's-Inn Gate, in Holbourn. M.DCC.LXVII." (the OCR text of that item reads "LXVIII": wrong; the image shows LXVII) | D (printed 1767, the volume is "for the year 1766"; the claim of the task is confirmed for the volume; the date of printing of the single paper is the volume's) |
+| 31 Dec 1766 | "Date" of the printed paper in the archive's record of the publication (DOI 10.1098/rstl.1766.0019) | Royal Society "Science in the Making", record L&P/4/334, "Related Publications: XIX. Three papers... Date: 31st December 1766" | H (modern catalogue convention; the real date of printing is NOT tested: the title page of the volume was not seen) |
+| 1756 | Black's treatise on quicklime ("fixed air") | named on p. 141 without a date (the date is from the book's own earlier chapters) | D |
+
+Which part was read on which date: the print does not say; the manuscript catalogue ("Read 6 November 1766") for a manuscript of 33 pages (the print has 44 pages) suggests that the manuscript of L&P/4/334 is not the whole of the three parts: this is an inference, not tested. The date of the work itself (the experiments): not printed in the three parts, except "tried" statements without a date (the first mention of time in the paper: "kept some by me for several weeks" p. 146; "upwards of a week" and "upwards of a year" p. 160; "The apparatus ... was suffered to remain in the same situation till summer" p. 179, i.e. the table of p. 179 spans some months). Thorpe 1921 (editor's note to the withheld Part IV, OCR) writes of Part IV only: "The experiments were probably made not later than 1767"; it gives no date for Parts I to III. Part IV (distillation of vegetable and animal substances) was not printed in 1766 ("There is nothing to show why it was withheld from publication"); it is not part of pp. 141-184.
+
+## 9. THE "DISCOVERY OF HYDROGEN" TESTS (read at the page; "not supported" where the document does not say it)
+
+(a) "Cavendish isolated a new substance and called it by one name": NOT SUPPORTED by the 1766 text.
+- The word "hydrogen" does not occur in the 1766 text (OCR search: 0 hits). The substance is named "inflammable air" as a kind of "factitious air" (p. 141: "any kind of air which is contained in other bodies in an unelastic state, and is produced from thence by art"). The paper names several "sorts" of it: "these four sorts of inflammable air" (zinc in vitriolic acid, zinc in spirit of salt, iron, tin, p. 151-152) and "the different sorts of inflammable air" (p. 156), and the air from putrefaction: "nearly of the same kind ... It should seem, however, either to be not exactly the same, or else to be mixed with some air heavier than it" (p. 183). He leaves open whether the four are one: "Whether the difference of density ... is real, or whether it is only owing to the error of the experiment, I cannot pretend to say" (p. 156). So the paper reports "little, if any, difference in point of density" and does not say that one substance is isolated.
+- Pre-1766 knowledge: the paper says "It has been observed by others, that, when a piece of lighted paper is applied to the mouth of a bottle, containing a mixture of inflammable and common air, the air takes fire, and goes off with an explosion" (p. 147, OCR, and the reprint p. 80 IMG): Cavendish gives no name for the others.
+- Phlogiston (rule B): "It seems likely from hence, that ... their phlogiston flies off, without having its nature changed by the acid, and forms the inflammable air" (p. 145, IMG). Hedge words: "It seems likely". On p. 146: "there is great reason to think, that it does not contain any of the acid in its composition". The word "tentatively" of the usual account is not in the text; the hedge is "seems likely". He does not write "inflammable air is phlogiston"; the sentence says that the phlogiston of the metal forms the inflammable air.
+(b) "He said it was water": NOT SUPPORTED. The 1766 text does not say that inflammable air burns into water or that water is a product; "water" in the text is the liquid of the trough, of the absorption tables and of the moisture trials; the moisture on the pearl-ashes (1 1/4 gr, p. 155) is moisture carried by the air, not a product of burning (the paper does not burn the air in a closed vessel and weigh a product). The word "dew" does not occur. The identification with water is of 1781 to 1784 (chapter 6).
+(c) "The paper was awarded the Copley Medal": SUPPORTED AS A STATEMENT BY LATER WRITERS; NO DOCUMENT OF THE TIME REACHED. Evidence found:
+  - Thorpe 1921, introduction p. 15 (index entry "is awarded a Copley Medal. 15"; text: "The Royal Society showed their appreciation of its merit by awarding its author a Copley Medal"): an editor's statement, no date, no document. Type H.
+  - Jungnickel and McCormmach, Cavendish: The Experimental Life (1996), ch. 10 "Learned Organizations" p. 244-245 (the MPRL open-access edition): "For several years, the Society's Copley Medals for the best research in a given year had not been disposed ... To make up for this, the president proposed that three medals be given that year, one of which went to Cavendish for his first paper", with the note "From a survey of the Minutes of Council, Royal Society"; and ch. 8: "Two others received the Copley Medal that year with him, Brownrigg for his analysis of mineral water and Edward Delaval for his study of the colors of metal films." Type H citing the Minutes of Council (not opened). The Council minutes are the document to open for the date and the words; not reached.
+  - English Wikipedia, "Copley Medal", list of recipients: "1766: William Brownrigg, Edward Delaval and Henry Cavendish ... Cavendish: 'For his Paper communicated this present year, containing his Experiments relating to Fixed Air.'" Type H; the quoted citation is NOT verified in a document (no source in the page for it).
+  - Consequence: if the quoted citation is right, the medal named the work on "Fixed Air", not on inflammable air. Not verified.
+  - A claim in the English Wikipedia article on Cavendish that refers the medal to a paper of 1778 was reported by a search tool: not checked and not used.
+(d) Dates of reading: see section 8.
+
+## 10. PERSONS NAMED, INPUTS FROM OTHERS (class: tie / judgement in print / use of work)
+
+| Person | Place in the 1766 text | What he says | Class |
+|---|---|---|---|
+| Dr. Black | p. 141 | "to which Dr. Black has given that name in his treatise on quicklime" (the name "fixed air") | use of work (a term) and judgement in print (attribution) |
+| Dr. Black | p. 159-161 footnote | "Lime, as Dr. Black has shewn, is no more than a calcarious earth rendered soluble in water by being deprived of its fixed air." | use of work |
+| Dr. Black | p. 171 (OCR) | "according to Dr. Black's account of the affinity of magnesia and volatile alcalies to acids" | use of work |
+| Dr. Black | p. 173 (OCR) | "Dr. Black says, that, by exposing a solution of salt of tartar for a long time to the open air, some crystals were formed in it ... This induced me to try" | use of work (an observation repeated) |
+| Mr. M'Bride (Macbride) | p. 161 (IMG, smudged "M'Bride"), p. 175 (OCR "McBride"), p. 183 (IMG) | water absorbs fixed air and then precipitates lime water, "has been taken notice of by Mr. M'Bride"; vegetable and animal substances yield fixed air by fermentation and putrefaction; "according to Mr. M'Bride's experiments, must have been fixed air" | judgement in print (credit) and use of work |
+| Mr. Hawksbee | p. 151-152 footnote | "whose determination is usually followed as the most exact, makes air to be more than 850 times lighter than water; vid. Hawksbee's experiments, p. 94 ... But his method of trying the experiment must in all probability make it appear lighter than it really is." | judgement in print and use of work (a number and a criticism) |
+| Cotes | p. 151 footnote | "Cotes's Hydrostatics, p. 159" | use of work (a book cited by page) |
+| (the Peru academicians; "Connoissance des mouvemens celestes 1762") | p. 152 (IMG; named for a rule on the density of air with the heat) | cited as a source; not read here | use of work (not read) |
+
+Not named in the paper (text search, OCR): Hales, Boyle, Brownrigg, Stahl, Priestley, Rey, Lomonosov. The later accounts that list "Boyle, Hales, Brownrigg, Cotes" as sources of the paper (Jungnickel and McCormmach, ch. 8) are not matched by this text for Boyle, Hales and Brownrigg (Cotes and Hawksbee: yes). The word "factitious" is not attributed to anyone in the paper; Thorpe's introduction says "It was in this sense that the term was first used by Boyle" (an editor's claim, H, not tested).
+Cited for context (not re-read): Black 1756, Essays and Observations vol. 2, Art. VIII (chapter 3, `EVIDENCE.md` REPORT 8.1); Hales 1727, Vegetable Staticks ch. VI: "fix'd state", not "fixed air" (chapter 3, REPORT 8.3). Cavendish p. 141 takes the NAME "fixed air" from Black: confirmed at the page.
+
+## 11. THE USE OF CONSERVATION OF WEIGHT (the usable pieces)
+
+- First place where a loss of weight stands for a weight of air: p. 154 (zinc in vitriolic acid, Fig. 4 apparatus): "the whole apparatus was weighed again, and was found to have lost 11 3/4 grains in weight; which loss is principally owing to the weight of the inflammable air discharged." He does not state a general principle of conservation. The premise is a closed vessel with a tube, pearl-ashes to catch vapour, and the correction for the common air that the empty space first held (p. 154). He does not say "weight is conserved".
+- The nearest to an explicit argument: Part III, Exp. I (p. 176, IMG): "As none of the liquor ran over, and as little or no moisture condensed within the bent tube, I think one may be well assured, that the loss of weight was owing intirely to the air forced into the inverted bottle; for the matter discharged, during the fermentation, must have consisted either of air, or of some other substance, changed into vapour: if this last was the case, I think it could hardly have failed, but that great part of those vapours must have condensed in the tube." This is an argument by exclusion with a stated premise (the vapour condenses in the tube); the words "I think ... well assured" and "could hardly have failed" give the strength of the claim; no number for the balance.
+- The same step in Part II: p. 167-168 (marble in spirit of salt: the loss in effervescence is the weight of "fixed air discharged", with a test that the solution holds no more fixed air: "scarce any precipitate").
+- A limit stated by him (p. 183): the loss of weight of the putrefying gravy (11 1/2 gr) is more than the weight of the inflammable air ("about one grain") and the fixed air together: "it must have discharged some other substance besides fixed and inflammable air" (inferred from the colour and smell of the soap leys): in this trial the loss of weight is NOT equal to the weight of the two airs; he allows the rest to be a third matter.
+- Not in the paper: any weighing of the whole closed system before and after a reaction (the apparatus is open at the pearl-ash cylinder, so air leaves). So the paper uses "weight lost = weight of what left" in each trial; it does not test conservation on a sealed system.
+- For the book's question "is weight conserved?": the paper gives a method that depends on it for the weight of airs, and no claim about it.
+
+## 12. STEP 5 ROW `A:Cavendish:P1.R1`: VERDICT FOR EACH NUMBER
+
+| Item in the row | Verdict | Where |
+|---|---|---|
+| "254 grains of zinc" | confirmed IMG (p. 154, leaf 16) | 154 |
+| "weights in grains for each trial" | confirmed IMG for trials 12, 16, 18, 19; the second trials (8300, 9030) print no inputs | 154-156 |
+| inflammable air from zinc and vitriolic acid "about 8410 times lighter than water, or 10 1/2 times lighter than common air" | confirmed IMG (p. 155, leaf 17); follows (8411.5 from 90424; 8410 "about") | 155 |
+| a second trial 8300 | confirmed IMG (p. 155: "came out 8300 times less than than that of water"; the print has "than than") | 155 |
+| zinc and spirit of salt 8910 | confirmed IMG; follows | 155 |
+| 9030 (second trial in spirit of salt) | confirmed IMG; inputs not printed | 155 |
+| iron 8973 | confirmed IMG (p. 155 and in the reprint, Thorpe's OCR line 5728); DIFFERS from the printed inputs (9073; see section 6 row 18) | 155 |
+| tin 8918 | confirmed IMG (p. 155-156); follows (8917.4) | 155-156 |
+| "An earlier page gives 5490 and 'near 7 times lighter than common air' by another method (OCR text, p. 152)" | confirmed IMG (p. 152, leaf 14; the page is the second page of the bladder argument; the print reads "5490 times lighter than water, or near 7 times lighter than common air") | 152 |
+| "Fixed air: density and solubility in water" | confirmed IMG: density 511 (1 57/100 of common air), p. 165-166; solubility in Table 1 (p. 163) and Table 2 (p. 164, spirit of wine) | 163-166 |
+| "(the loss of weight of a flask and by a bladder)" | the loss-of-weight apparatus is a bottle with a tube and a cylinder (Fig. 4), not a flask; confirmed IMG | 153-154 |
+| "9200" and "10 8/10" (not in the row; on the same page) | confirmed IMG (p. 152) and follow from 850 | 152 |
+
+## 13. BRIEF ITEMS: JEAN REY 1630 AND THE REPRINT OF 1777; LOMONOSOV 1756 OS
+
+**Jean Rey, Essays (Bazas 1630); reprint by Gobet (Paris 1777).**
+- Edition opened: archive.org item `BIUSante_43133x01` (Bibliothèque interuniversitaire de santé, Paris), 249 images, label IMG for the lower half of the title page ("NOUVELLE EDITION" to "MDCCLXXVII") and OCR for the upper lines and for the text. The archive metadata says date "1787", publisher "Paris, chez Ruault": the title page itself (IMG, image n2) prints "MDCCLXXVII" (1777): the catalogue date is wrong. Title page (IMG): "ESSAYS DE JEAN REY, DOCTEUR EN MEDECINE. Sur la Recherche de la cause pour laquelle l'Estain & le Plomb augmentent de poids quand on les calcine. NOUVELLE EDITION, Revue sur l'Exemplaire original, & augmentée sur les Manuscrits de la Bibliothèque du Roi, & des Minimes de Paris, Avec des Notes, par M. GOBET. A Paris, Chez Ruault, Libraire, rue de la Harpe. MDCCLXXVII. Avec Approbation & Privilège du Roi." The publisher's dedication is dated "Le 26 Juin 1777" and the register entry "9 Mai 1777" (OCR). Class of the reprint: reprint of a document of the time (1630 text), with notes of 1777.
+- The 1630 edition: Gobet's list gives (OCR) "A Bazas, par Guillaume Millanges, Imprimeur ordinaire du Roi, 1630, 142 pages". A scan of the 1630 print itself was NOT opened.
+- The experiment (OCR, Essay XVI, p. 65 of the reprint; the same account in the letter of Mersenne's collection, p. 176-177): "ayant mis deux livres six onces d'estain fin d'Angleterre dans un vase de fer, & icelui pressé sur un fourneau à grand feu ouvert, l'espace de six heures, l'agitant continuellement, sans y adjouter chose aucune, il en a recueilli deux livres treize onces de chaux blanche". The experiment is the apothecary Brun's (of Bergerac), reported to Rey; the vessel is open (an iron vessel on an open fire, stirred); the weights: 2 livres 6 onces = 38 onces (at 16 onces to the livre) become 2 livres 13 onces = 45 onces, a gain of 7 onces (the text says "7 onces d'avantage"), 7/38 = 0.184; for lead: "ayant calciné 6 livres de plomb, il ait trouvé 6 onces de déchet" (a loss, the print says so). (Check by script: part2_check.py.)
+- What Rey says causes the gain (OCR, Essay XVI): "ce surcroît de poids vient de l'air, qui dans le vase a esté espessi, appesanti, & rendu aucunement adhésif, par la véhémente & longuement continuée chaleur du fourneau; lequel air se mesle avec la chaux, (à ce aydant l'agitation fréquente) & s'attache à ses plus menues parties: non autrement que l'eau appesantit le sable que vous jettez & agitez dans icelle".
+- Who named it before 1777, from this edition (Gobet's note and Bayen's letter, OCR; each a statement printed in 1777): "M. Bayen Chymiste célèbre, est le premier qui ait rendu justice à Jean Rey, & il a permis que sa lettre à M. l'Abbé Rozier, se trouvât à la tête de cette édition" (Gobet); Bayen's letter: "Je n'ai, Monsieur, connu le Livre de Jean Rey, qu'après avoir publié par la voie de votre Journal, la seconde partie de mes Expériences sur les chaux mercurielles" and "ce François, qui, par la force de son génie & de ses réflexions, a deviné le premier la cause de l'augmentation de poids ... & que cette cause est précisément la même que celle dont la vérité vient d'être démontrée par les Expériences que M. Lavoisier a lues à la dernière Séance publique de l'Académie des Sciences" (Bayen, undated in the OCR). Gobet also names a thesis "Historia aeris factitii" (J. F. Corvin, under Spielmann, Strasbourg, 4 December 1776) naming Rey, and "M. Sage le cite avec éloge dans sa Minéralogie Docimastique". Class: judgement in print (each of Bayen, Corvin, Sage names Rey); Bayen's connection to Lavoisier is a statement in Bayen's letter, not a tie. The date of Bayen's letter and the date of the Lavoisier session are not printed in the OCR lines read; no claim about 1774 is made here. Lavoisier's Opuscules of 1774 were not searched in this report (the oxygen agent reads Bayen).
+- Cavendish does not cite Rey in 1766 (text search 0 hits).
+
+**Lomonosov 1756 (Julian calendar).**
+- NOT FOUND at a document. No print of the time and no Russian original (Complete Works vol. 2, 1951; in copyright: REC, closed) was opened. Search results in secondary writing: V. Shiltsev (arXiv 1801.00909, English commentary on Lomonosov's "Meditationes de solido et fluido") writes that Lomonosov in 1756 showed "that lead plates in a sealed vessel without access to air do not change their weight after heating and calcination (see his internal report to the President of the St. Petersburg Academy in PSS [2], vol. X, pp. 392)". This is a modern citation (H); the date "5 September 1756 OS" of the task was NOT confirmed, the sentence with the weights before and after was not seen, the earliest print was not found, and the claim of German or Latin forms of 1759 was not tested. No claim that Lavoisier knew it (no document).
+
+## 14. LEDGER ROWS
+
+### L-C5-1
+- claim: The paper XIX of Cavendish was received by the Royal Society on 12 May 1766.
+- class: date
+- source: Cavendish, "Three Papers, containing Experiments on factitious Air", Phil. Trans. 56 (1766), p. 141 (first printing; scan jstor-105491, leaf 3).
+- type: D (record printed in the journal of 1766)
+- quote: "Received May 12, 1766."
+- translation: not needed
+- edition opened: https://archive.org/details/jstor-105491, leaf 3, IMG; also the reprint (Thorpe 1921, p. 77) image n100.
+- note: The line stands under the rule that ends the article by George Carlisle and above the title XIX. An earlier draft of this report assigned May 21 (p. 184) to Cavendish: the May 21 line is the date received of article XX.
+
+### L-C5-2
+- claim: The three papers were read on 29 May, 6 November and 13 November 1766 (the print does not say which part on which date).
+- class: date
+- source: same, p. 141, under the title.
+- type: D
+- quote: "Read May 29, Nov. 6. and Nov. 13, 1766."
+- edition opened: leaf 3, IMG; reprint n100, IMG.
+- note: Archive record L&P/4/334 (Royal Society, "Science in the Making") says "Read 6 November 1766" for the manuscript (33 pages, "Contains four pages of figures"). Jungnickel and McCormmach (secondary) cite "JB, Royal Society 25:876" for 29 May: the Journal Book was not opened.
+
+### L-C5-3
+- claim: Cavendish takes the name "fixed air" from Black and states that his own "factitious air" is any air kept in other bodies in an unelastic state and made by art.
+- class: quote
+- source: same, p. 141.
+- type: D
+- quote: "By fixed air, I mean that particular species of factitious air, which is separated from alcaline substances by solution in acids or by calcination; and to which Dr. Black has given that name in his treatise on quicklime."
+- edition opened: leaf 3, IMG.
+- note: The paper does not say who first used "factitious"; Thorpe 1921 writes that Boyle used it first (H, not tested).
+
+### L-C5-4
+- claim: Cavendish credits M'Bride with the observation that water absorbs fixed air and then precipitates lime water, and that vegetable and animal substances yield fixed air by fermentation and putrefaction.
+- class: quote (judgement in print and use of work; not a tie)
+- source: same, pp. 161 (footnote), 175, 183.
+- type: D
+- quote: "This property of water, of absorbing fixed air, and then making a precipitate with lime water, has been taken notice of by Mr. M'Bride." (p. 161, IMG) and "MR. M'Bride has already shewn, that vegetable and animal substances yield fixed air by fermentation and putrefaction." (p. 175, OCR)
+- edition opened: leaves 23 and 37 (IMG for p. 161 crop; OCR for p. 175).
+- note: none.
+
+### L-C5-5
+- claim: Cavendish names Hawksbee and Cotes for the density of common air and rejects Hawksbee's method.
+- class: quote (judgement in print and use of work)
+- source: same, p. 151 footnote (IMG) and p. 152 (IMG).
+- type: D
+- quote: "Mr. Hawksbee, whose determination is usually followed as the most exact, makes air to be more than 850 times lighter than water; vid. Hawksbee's experiments, p. 94, or Cotes's Hydrostatics, p. 159. But his method of trying the experiment must in all probability make it appear lighter than it really is."
+- edition opened: leaves 13 and 14, IMG.
+- note: the page of the footnote is the page where it begins (p. 151).
+
+### L-C5-6
+- claim: In 1766 Cavendish says it "seems likely" that the phlogiston of a metal forms inflammable air when the metal dissolves in spirit of salt or diluted vitriolic acid.
+- class: quote
+- source: same, p. 145.
+- type: D
+- quote: "It seems likely from hence, that, when either of the above-mentioned metallic substances are dissolved in spirit of salt, or the diluted vitriolic acid, their phlogiston flies off, without having its nature changed by the acid, and forms the inflammable air"
+- edition opened: leaf 7, IMG.
+- note: "tentatively" is not in the text; the hedge is "seems likely". Next sentences on p. 146: "there is great reason to think, that it does not contain any of the acid in its composition".
+
+### L-C5-7
+- claim: Cavendish uses 800 as the ratio of the weight of water to common air at 50 deg and 29 3/4 in, and gives his evidence in a footnote and on p. 152.
+- class: quote
+- source: same, pp. 151-152.
+- type: D
+- quote: "if the density of common air, at the time when this experiment was tried, was 800 times less than that of water, which, I imagine, must be near the truth" (p. 151) and "air, when the thermometer is at 50 deg, and the barometer at 29 3/4, is about 800 times lighter than water." (p. 152)
+- edition opened: leaves 13 and 14, IMG.
+- note: the weighing of a ball "while exhausted" that he cites prints one datum ("little more than 50 grains" of air exhausted) and no ball weights; the printed expansion is "about 1/500 part by 1 deg of heat" (p. 152, IMG).
+
+### L-C5-8
+- claim: Cavendish bases the loss of weight of a fermenting mixture on the absence of liquid loss and of vapour condensed in the tube.
+- class: quote
+- source: same, p. 176.
+- type: D
+- quote: "As none of the liquor ran over, and as little or no moisture condensed within the bent tube, I think one may be well assured, that the loss of weight was owing intirely to the air forced into the inverted bottle"
+- edition opened: leaf 38, IMG.
+- note: this is the only place of the paper where he argues the point in words.
+
+### L-C5-9
+- claim: Cavendish states that the loss of weight of putrefying gravy is not the weight of fixed and inflammable air alone.
+- class: quote
+- source: same, p. 183.
+- type: D
+- quote: "But the colour and smell, communicated to the soap leys, shew, that it must have discharged some other substance besides fixed and inflammable air."
+- edition opened: leaf 45, IMG.
+- note: none.
+
+### L-C5-10
+- claim: The Royal Society gave a Copley Medal to Cavendish in 1766 for this paper (secondary; the document of the time was not reached).
+- class: act
+- source: Jungnickel and McCormmach, Cavendish: The Experimental Life (1996), ch. 10, pp. 244-245, citing the Minutes of Council, Royal Society; also Thorpe 1921, Introduction p. 15.
+- type: H
+- quote: "the president proposed that three medals be given that year, one of which went to Cavendish for his first paper" (J&M, ch. 10)
+- edition opened: https://www.mprl-series.mpg.de/media/studies/7/13/Studies7chap10.pdf (text extract), label REC.
+- note: the date of the Council minute and its words were not seen. The Wikipedia list gives "For his Paper communicated this present year, containing his Experiments relating to Fixed Air" (not verified).
+
+### L-C5-11
+- claim: The Gobet reprint of Jean Rey's Essays is dated 1777 on its title page; the archive catalogue date 1787 is wrong.
+- class: date
+- source: Essays de Jean Rey ... nouvelle édition, avec des notes, par M. Gobet (Paris, Ruault, 1777), title page.
+- type: D (a document of 1777; a reprint of a text of 1630)
+- quote: "MDCCLXXVII."
+- edition opened: https://archive.org/details/BIUSante_43133x01, image n2, IMG.
+- note: first printing of the text: Bazas, Millanges, 1630 (Gobet's list; the 1630 print not seen).
+
+### L-C5-12
+- claim: Rey gives the cause of the gain of weight of a calcined tin as air that thickens and sticks to the calx (open vessel, open fire).
+- class: content of a paper
+- source: Rey, Essays, Essay XVI, p. 65 of the 1777 reprint.
+- type: D (text of 1630 as reprinted in 1777)
+- quote: "Que ce surcroist de poids vient de l'air, qui dans le vase a esté espessi, appesanti, & rendu aucunement adhesif, par la vehemente & longuement continuée chaleur du fourneau; lequel air se mesle auecques la chaux ... & s'attache à ses plus menues parties" (OCR spelling).
+- translation: "That this excess of weight comes from the air, which in the vessel has been thickened, made heavier and made somewhat sticky by the strong and long-continued heat of the furnace; this air mixes with the calx ... and sticks to its smallest parts." (agent's translation)
+- edition opened: BIUSante_43133x01, OCR (djvu text); image not compared.
+- note: the weights are of the apothecary Brun, reported by Rey: 2 livres 6 onces of tin gave 2 livres 13 onces.
+
+### L-C5-13
+- claim: Volume 56 of the Philosophical Transactions, which holds the paper, is "for the year 1766" and was printed in 1767.
+- class: date
+- source: Philosophical Transactions vol. 56, title page.
+- type: D
+- quote: "VOL. LVI. For the Year 1766. ... M.DCC.LXVII."
+- edition opened: https://archive.org/details/bim_eighteenth-century_philosophical-transactio_royal-society-great-bri_1767_56, image n0, IMG.
+- note: the OCR text of the item reads "M. DCC. LXVIII": wrong. The Royal Society archive page gives "Date: 31st December 1766" for the printed paper (a catalogue convention).
+
+## 15. PROPOSALS FOR EPISODES (short)
+
+1. Situation: 12 May 1766 the paper is received at the Royal Society and read on 29 May (p. 141). Work: Part I (pp. 144-159), the weights of airs by the bladder (5490, "near 7") and by the loss of weight (8410, 10 1/2), with the assumption of 800 (p. 151-155). Consequence: the paper is read in two more parts on 6 and 13 November 1766 (p. 141), and the Council gives Cavendish a Copley Medal in 1766 (secondary only: section 9).
+2. Situation: Cavendish says that fixed air is Black's name (p. 141). Work: Part II (pp. 159-175) the first density of fixed air against common air (511; 1 57/100) and the loss of weight in effervescence (marble 407/1000; the arithmetic differs by 1.5 in 1000). Consequence: Part III (pp. 175-184) shows the air from sugar by fermentation is fixed air, with an argument for the loss of weight (p. 176).
+3. Situation: the weight of a calcined metal (tin 2 livres 6 onces to 2 livres 13 onces, Brun, in Rey's book of 1630 at Bazas). Work: Rey's reply (Essay XVI): the air sticks to the calx. Consequence: the reprint of 1777 by Gobet with Bayen's letter. (A tie between Cavendish and Rey: none in 1766; no episode joins them.)
+
+## 16. NOT FOUND, NOT LEGIBLE
+
+- The Royal Society Journal Book (JB 25:876) and the Minutes of Council for the Copley Medal: not opened. The manuscript L&P/4/334 (33 pages, four pages of figures): catalogue only.
+- Which reading date belongs to which part: not printed.
+- The iron value 8973: its source (misprint, slip, or other inputs) not found in the reprint (it prints the same 8973).
+- Small print: p. 150 fraction "3 [1/2]" (the 1766 image and the reprint image both show a small fraction read as 1/2; the OCR of the reprint reads "3J"; not certain between 1/2 and another); p. 168 denominator of the last fraction ("about 1/127" in the reprint image is poorly legible; arithmetic gives 1/127). The fractions of the candle trial p. 180-181 and the gain "1 grain" of p. 157 were read in the reprint images (section 5, label reprint).
+- The 1630 edition of Rey: not scanned; the Lomonosov report: not found.
+- Pages of the paper read in OCR only (no line-by-line image comparison; the numbers that matter on them were compared elsewhere or are not numbers): pp. 142, 146 to 149, 158 to 160, 171, 173, 175 (head), 181. Of these, the reprint images confirm the figure texts of pp. 142-143 and the 1 1/2 of p. 144 ("1 1/2" in the reprint image, p. 79). The rest of this bullet: pages marked OCR in the page map were read in text only; the numbers on those pages that matter (tables and sums) were compared with the images (pp. 163, 164, 165, 166, 167, 168, 169, 170, 172, 174, 175, 176, 177, 178, 179, 180, 182, 183, 184).
+
+## 17. SITES AND TOOLS
+
+- Opened: archive.org (second scan of vol. 56, `bim_eighteenth-century_philosophical-transactio_royal-society-great-bri_1767_56`: title page n0, plate n179-n180; `jstor-105491`: 47 leaves, leaves 0 to 46, the leaf rule printed page minus 138; `scientificpaper00cavegoog` text and page images n100 to n104, with the page "n" index taken from the djvu XML object order; `BIUSante_43133x01` text and title page image); MPRL open-access PDFs of Jungnickel and McCormmach (chapters 7 to 14, text extracted with pypdf); Royal Society "Science in the Making" record L&P/4/334 (opened with curl; the fetch tool refused the certificate); English Wikipedia "Copley Medal" (via the fetch tool, partial); web search (standard).
+- Refused or not reached: Royal Society journal books and Council minutes; royalsocietypublishing.org (not tried: refused in step 5); Gallica (not tried); the Russian Complete Works (closed).
+- Tool problems: curl without -L gave empty files; one download loop longer than 120 s ran in the background; a shell heredoc longer than the tool limit was refused (the file was written with the Write tool instead); the PIL error at leaf 47 showed the scan ends at leaf 46; OCR reads fractions badly (every fraction used was checked on the image, except those listed in section 16).
+- Scripts (`code/ch05/step6-checks/cavendish/`): `part1_check.py` (Part I: bladder, 5490, 9200, 10 8/10, 8410, 8910, 8918, 8973, the mean 8760, moisture), `part2_check.py` (Parts II and III: tables, sums, 511, 407/408.5, 533, 885, 217, 284, 109, 211, sugar 715, 554, 826, gravy 4.71, Rey weights). Both run with `python -X utf8 -I`.
+
+
+## REPORT 10.2 Lavoisier, sealed-vessel calcination of tin (Mem. Acad. 1774, pp. 351-367), the Opuscules of 1774, the sealed note of 1772, Rozier's Journal Dec. 1774 (file `ch05-lavoisier.md`)
+
+STATUS: COMPLETE
+
+# ch05-lavoisier: Lavoisier, sealed-vessel calcination of tin (Mem. Acad. 1774, pp. 351-367); Histoire part pp. 20-22; Opuscules (1774); sealed note of 1772; Oeuvres notes
+
+Agent: s6b-lavoisier (stage S6b). Date of work: 2026-12-11. Ledger prefix `L-S5-`.
+- Script folder: `~/Downloads/my_history_book/code/ch05/step6-checks/lavoisier/` (exact fractions; output also in scratch `recompute_out.txt`).
+- Scratch folder: `~/AppData/Local/Temp/claude/s/ch05/lavoisier/` (`dl/` texts, `img/` page images).
+- Written in parts: sections 2 to 7 (memoir of 1774, Histoire part, ch. 1 comparison, results); sections 8 to 18 (Opuscules, sealed note, Histoire parts 1772 to 1774, Oeuvres notes, Rozier journal, priority stories, chain, inputs, ledger rows, episode proposals, not found).
+
+(Section 1, the summary for the main agent, is written at the end and put at the top.)
+
+## 1. SUMMARY (for the main agent)
+
+**Verdicts.**
+- `A:Lavoisier:P1.R1` ("vingtième" sentence): at Mém. 1774 p. 351, **confirmed IMG**, as Lavoisier's summary of Opuscules chapters V and VI. **Differs in part from the Opuscules.** The vingtième is printed there for lead over mercury only (Part 2 Ch. VI Exp. IV, p. 290, IMG: 3 3/4 pouces cubes absorbed of 75; gain 2 1/2 grains; 2/3 grain per pouce cube; `recompute_opuscules.py` PASS). For tin (Exp. II, p. 285) the Opuscules print an insensible decrease of the air and a gain of about 1/8 grain in 2 gros. They say "proportionnelle" (volume to weight gain); the memoir says "à peu près égale" (two weights). The Exp. IV gain is 25/18 = 1,39 times the weight of the same volume of air (0,48 gr per pouce cube, Mém. p. 364). No sealed retort is in the Opuscules.
+- `A:Lavoisier:P2.R1` (sealed tin): **confirmed IMG, with numbers.** Sealed weight after calcination: -0,27 gr (Exp. 1, p. 357); -1,00 gr hot and +1,62 gr next day (Exp. 2, p. 361). On opening: +3,13 gr and +10,06 gr. Tin plus calx: 3,12 gr; 10,00 gr (9,87 gr in the "Preuve" table): "assez exactement égale". The air absorbed is not weighed alone. `recompute_1774.py` PASS.
+
+**Findings that change the story.**
+1. **Rozier's Journal, Dec. 1774, pp. 448 to 453 (IMG, found in the repair pass)** prints an extract "Lu ... le 12 Novembre 1774". Sealed retorts "n'ont pas présenté la plus légère différence de pesanteur" (no figures); balance "à moins d'un grain" under 3 or 4 livres; Boyle "avoit négligé de peser le vaisseau avant de l'ouvrir". Differences from the Mém. of 1778: section 12.3. It lacks the mercury-calx announcement of Mém. p. 366.
+2. Lavoisier's note of 12 Dec. 1774 (p. 452, IMG): memoir "paraphé par M. de Fouchy dès le 14 Avril" 1774; he then knew only Boyle (sealed glass) and Priestley (limit of calcination in closed vessels).
+3. Opuscules p. 294 (IMG): prediction that in closed vessels without air calcination would take place "sans augmentation de poids"; pp. 294 to 295 announce **Darcet and Rouelle** experiments in closed porcelain vessels (Journal de Médecine, "Janvier dernier", year not printed). The sealed weighing is not in the Opuscules.
+4. Sealed note of 1 Nov. 1772 (Oeuvres II, 1862, p. 103, IMG, inside a text of about 1792, type R frame): sulphur and phosphorus gain weight; litharge reduced "dans des vaisseaux fermés, avec l'appareil de Hales". **No sealed-retort calcination, no weighing.** Opened "à la séance du 5 mai" (year not printed). Editor p. 99 dates the text "1792" ("paraît"). Original and register not found.
+5. Opuscules Nota p. 295 (IMG): Lavoisier did not know Priestley's experiments; Priestley saw the air decrease "avant moi".
+6. Rey: named by Lavoisier only in the 1792 text (Oeuvres II p. 102) and by Hist. 1774 p. 20 ("fin du XVIe siècle", flag); Béraud only in Hist. 1774 p. 21. Lomonosov: not found.
+7. Commissioners' report on the Opuscules: 7 Dec. 1773, certified 8 Dec. 1773 (full-page view; OCR reads 3). It concerns bell jars, not sealed retorts.
+
+**Not read or not found.** The ratio 1 gros = 72 grains is not printed (implied by carries). Opuscules Ch. V (pp. 256 to 281) not viewed on images (Ch. VI viewed in full). Not read: Académie registers, Journal de Médecine, Cigna, Priestley, Rey. Hist. 1773: OCR shows no name Lavoisier; images not checked. The 1792 text dates Boyle's tract 1670 (ch. 1: 1673) and uses "oxydes".
+
+**Ledger rows:** `L-S5-1` to `L-S5-24` (section 16). **Episodes:** section 17.
+
+## 2. HEAD OF THE PAPER (memoir of 1774)
+
+- Title as printed (p. 351, IMG): "MÉMOIRE SUR LA CALCINATION DE L'ÉTAIN DANS LES VAISSEAUX FERMÉS; *Et sur la cause de l'augmentation de poids qu'acquiert ce Métal pendant cette opération.* Par M. LAVOISIER."
+- Journal: Histoire de l'Académie royale des sciences, avec les Mémoires de Mathématique & de Physique ... **Année M. DCCLXXIV**, Paris, de l'Imprimerie royale, **M. DCCLXXVIII** (title page, IMG, leaf 5). So: volume for 1774, printed 1778 (confirmed on the title page).
+- Part: Mémoires (own pagination). First page 351 (IMG leaf 527); last page 367 (the Beccaria letter and the note after it end on p. 367; the next memoir, d'Anville on the Caspian Sea, starts on p. 368; checked on OCR of p. 367 and on the table of contents, leaf 11, which gives "Mémoire sur la calcination de l'Étain ... Par M. Lavoisier .. 351" and "Mémoire sur la Mer Caspienne. Par M. d'Anville .. 368"). Pages read on the image: 351, 352, 353, 354, 356, 359 (tables), 358 (tables), 355 (tables), 357 (tables), 360 to 366. p. 367 and the end of p. 355/357 text from OCR only (label OCR).
+- Edition opened: first printing (the Mémoires of the Académie, volume for 1774, 1778). Scan: https://archive.org/details/histoiredelacad74hist (`access-restricted-item` not true).
+- **Dates printed on the paper (p. 351, margin, IMG):** "Lû à la rentrée publique de la S.^t Martin 1774. Remis le 10 Mai 1777." Two dates. "Lû" = read at the public session of Saint-Martin (the Académie's public session after the Saint-Martin vacation) in 1774; Rozier's Journal dates it 12 Nov. 1774 (section 12). "Remis le 10 Mai 1777" = handed in (for printing) on 10 May 1777. The print therefore is a text handed in 2.5 years after the reading. The Académie volume gives no day. Rozier's Journal (Dec. 1774, p. 448, IMG, section 12) prints "Lu par M. Lavoisier ... à la Séance publique de la même Académie, le 12 Novembre 1774": the reading is dated 12 Nov. 1774 by a document of 1774. The first experiment is dated by Lavoisier from his lab journal: "à l'article du 14 Février de cette année 1774" (p. 356, IMG).
+- Additions after the reading, printed in the paper: p. 366: "Depuis la rédaction de ce Mémoire, & depuis l'extrait détaillé que j'en ai lû à la Séance publique de l'Académie, extrait qui a été imprimé dans le Journal de M. l'Abbé Rosier; j'ai reçu du Pere Beccaria ... la lettre qui suit, datée du 12 Novembre 1774" (IMG). So the printed text contains (a) a letter of 12 Nov. 1774, and (b) a reference to the extract printed in Rozier's Journal. Rozier's Journal (section 12) dates the public reading 12 Nov. 1774, the same day as the date that Beccaria's letter carries ("datée du 12 Novembre 1774"). A letter written at Turin on 12 Nov. cannot have been in Paris on 12 Nov.; the letter, then, was added after the reading, as the sentence says.
+- Leaf rule (Mémoires part): leaf = printed page + 176 (page_numbers.json). Tested on the image: p. 351 = leaf 527; p. 352 = 528; p. 353 = 529; p. 364 = 540; p. 365 = 541; p. 366 = 542 (all IMG). Histoire part: leaf = printed page + 14; tested: p. 20 = leaf 34, p. 21 = leaf 35 (IMG). The same page numbers (20, 21) do not occur in the Mémoires part below p. 351, so give "Hist." and "Mém." with each page.
+- Word "gas": the text of 1777/1778 says "gas méphitique" (p. 352) and "ce gas" (p. 352). The words "oxygen", "oxygène" and "principe oxygine" do not occur in the memoir. The memoir names the absorbed air "une portion de l'air" and "la portion salubre"; the residue "une espèce de mofette" (p. 366). Reason to flag: the brief says "gas" is not in the sources of 1766 to 1775; here it is, in a text handed in 1777, in a list of names of fixed air.
+
+## 3. TABLE OF THE QUANTITIES (the paper has words and weights, no symbols)
+
+Unit as printed: "Onces. Gros. Grains." (poids de marc of Paris). Written "o.g.gr" below. Grains are printed as decimals with a comma (68,87). Pouces cubiques for capacity. "Lignes" for diameters. Time in hours and minutes.
+- **Ratios of the units: not printed in this memoir. Implied by the printed carries (tested in the script):** 1 gros = 72 grains and 1 once = 8 gros (so 1 once = 576 grains). Evidence: p. 355 "26. 3. 65,75" = 13.1.68,75 + 13.1.69,00 requires 137,75 gr = 1 gros + 65,75 gr; p. 362 "41. 5. 51,62" = 20.6.61,50 + 20.6.62,12 requires 123,62 gr = 1 gros + 51,62 gr and 13 gros = 1 once + 5 gros. Source of the ratio in a printed statement of the time: see the Opuscules part (later in this file).
+- Weight of air: "chaque pouce cubique d'air pèse assez exactement 0,48 grains" (p. 364, IMG). Not given with temperature, pressure or the pouce used. Unit of the pouce: Paris pouce (not stated).
+- Names of the quantities: "poids de l'Étain" (8 onces before), "poids de la Cornue", "Total", "Pesanteur moyenne", "pesanteur effective" (half of the sum of the two means), "balance d'essai" (for the calx), "capacité de la cornue" (43 pouces cubiques; about 250 pouces cubiques), "poids de l'air qui avoit été chassé par la chaleur", "augmentation de poids", "absorption".
+
+## 4. PAGE MAP (memoir Mém. 1774)
+
+**p. 351 (leaf 527) IMG**
+- does: opens with the earlier result of the Opuscules; draws the conclusion of 1774; names the effervescence argument.
+- quote (IMG): "Il résulte des expériences dont j'ai rendu compte dans les chapitres V & VI de l'ouvrage que j'ai publié au commencement de cette année, sous le titre d'*Opuscules physiques & chimiques*, que lorsqu'on calcine au verre ardent du plomb ou de l'étain sous une cloche de verre, plongée dans de l'eau ou dans du mercure, le volume de l'air diminue d'un vingtième environ par l'effet de la calcination, & que le poids du métal se trouve augmenté d'une quantité à peu-près égale à celle de l'air détruit ou absorbé."
+- translation (translation by the agent): "It follows from the experiments that I reported in chapters V and VI of the work that I published at the start of this year under the title Opuscules physiques & chimiques, that when lead or tin is calcined with the burning glass under a glass bell plunged in water or in mercury, the volume of the air decreases by about one twentieth by the effect of calcination, and that the weight of the metal is found increased by a quantity about equal to that of the air destroyed or absorbed."
+- Row `A:Lavoisier:P1.R1`: this sentence is the row. The text is a SUMMARY of the Opuscules by the author of 1774 (type D, but of Lavoisier's own reading of his earlier book). It is "à peu-près égale", "d'un vingtième environ". No weights on this page.
+- quote (IMG): "J'ai cru pouvoir conclure de ces expériences, qu'une portion de l'air lui-même ou d'une matière quelconque, contenue dans l'air, & qui y existe dans un état d'élasticité, se combinoit avec les métaux, pendant leur calcination, & que c'étoit à cette cause qu'étoit dûe l'augmentation de poids des chaux métalliques." (Premise stated as his earlier inference: "une portion de l'air lui-même ou d'une matière quelconque, contenue dans l'air".)
+- translation: "I believed I could conclude from these experiments that a portion of the air itself, or of some matter contained in the air and existing there in a state of elasticity, combined with the metals during their calcination, and that to this cause was due the increase of weight of the metallic calxes."
+- gap: the wording keeps open that it is the air itself or "une matière quelconque" in the air. Not "oxygen".
+- names: none on this page. Margin: "Lû à la rentrée publique de la S.^t Martin 1774. Remis le 10 Mai 1777."
+- quote (IMG) effervescence, p. 351-352: "L'effervescence, qui a constamment lieu dans toutes les revivifications de chaux métalliques, c'est-à-dire, toutes les fois qu'une substance métallique passe de l'état de chaux à celui de métal, est venue à l'appui de cette théorie; je crois avoir prouvé que cette effervescence est dûe au dégagement d'un fluide élastique d'une espèce d'air qu'on peut retenir & mesurer, & il a résulté des expériences multipliées auxquelles je ai soumis, que lorsqu'il avoit été séparé des métaux, par l'addition de la poudre de charbon ou d'une matière quelconque, contenant du phlogistique, il ne différoit en rien de la substance à laquelle on a donné le nom d'air fixe, air fixé, gas méphitique, acide méphitique, toutes expressions synonymes, & que ce gas étoit exactement le même, soit qu'il fût dégagé des chaux métalliques, par la poudre de charbon, des végétaux par la fermentation, ou des alkalis salins & terreux par leur dissolution dans les acides." (printed "je ai soumis" for "j'ai soumis", as on the page.)
+- translation: "The effervescence that always occurs in all revivifications of metallic calxes, that is, every time a metallic substance goes from the state of calx to that of metal, came in support of this theory; I believe I have proved that this effervescence is due to the release of an elastic fluid, a species of air that one can retain and measure, and it resulted from the many experiments to which I subjected it that, when it had been separated from the metals by adding charcoal powder or any matter containing phlogiston, it differed in nothing from the substance to which one has given the name fixed air, air fixé, gas méphitique, acide méphitique, all synonymous expressions, and that this gas was exactly the same, whether it was released from metallic calxes by charcoal powder, from vegetables by fermentation, or from saline and earthy alkalis by their dissolution in acids."
+- class: use of work (Black's fixed air, not named): the phrase "air fixe" is Black's term but Black is NOT named in the memoir (I searched the OCR of pp. 351-367: no "Black", "Hales", "Priestley", "Rey" except as in the Histoire part). Not a tie, not even a judgement in print.
+- definition (rule C): "air fixe, air fixé, gas méphitique, acide méphitique, toutes expressions synonymes" (p. 352) is Lavoisier's list of the names that he treats as synonyms. Who first printed each: not shown by this source.
+
+**p. 352 (leaf 528) IMG**
+- does: Boyle's experiment as Lavoisier reports it; the plan to repeat it; the reasoning.
+- quote (IMG): "Quelque décisives que paroissent ces expériences, elles étoient en contradiction avec celles publiées par Boyle, dans son Traité de la pesanteur de la flamme & du feu : ce célèbre Physicien avoit essayé de calciner du plomb & de l'étain dans des vaisseaux de verre, scellés hermétiquement; il étoit parvenu à les y calciner en effet, du moins en partie, & les chaux qu'il avoit obtenues s'étoient trouvées de quelques grains plus pesantes que le métal employé; Boyle en avoit conclu que la matière de la flamme & du feu pénétroit à travers la substance du verre, qu'elle se combinoit avec les métaux, & que c'étoit à cette union qu'étoit dûe la conversion des métaux en chaux, & l'augmentation de poids qu'ils acquéroient."
+- translation: "However decisive these experiments seemed, they were in contradiction with those published by Boyle in his Treatise on the weight of flame and fire: this famous physicist had tried to calcine lead and tin in glass vessels sealed hermetically; he had indeed succeeded in calcining them there, at least in part, and the calxes that he obtained were found to be some grains heavier than the metal used; Boyle concluded that the matter of flame and fire passed through the substance of the glass, that it combined with the metals, and that to this union was due the conversion of metals to calx and the increase of weight that they acquired."
+- names: **Boyle**, "son Traité de la pesanteur de la flamme & du feu". Class: judgement in print (Lavoisier writes about Boyle's work by name; Boyle is dead since 1691; no answer is possible). Lavoisier's account of Boyle's result: calxes "de quelques grains plus pesantes que le métal employé"; Boyle's conclusion: fire matter "pénétroit à travers la substance du verre". Lavoisier does NOT say that Boyle weighed the sealed retort before opening it; he does not report any weighing of the sealed vessel by Boyle (see section 6, comparison with chapter 1).
+- quote (IMG), the plan: "Des expériences aussi précises, faites par un Physicien tel que Boyle, étoient bien capables de me mettre en garde contre ma propre opinion, quelque démontrée qu'elle fût à mes yeux, & je me suis proposé en conséquence, non-seulement de les répéter telles qu'elles ont été faites par Boyle, mais d'y ajouter toutes les circonstances qui me paroîtroient propres à les rendre plus concluantes encore s'il étoit possible."
+- translation: "Experiments so precise, made by a physicist such as Boyle, were well able to put me on guard against my own opinion, however demonstrated it was in my eyes, and I proposed accordingly not only to repeat them as they were made by Boyle but to add to them all the circumstances that seemed to me suited to make them still more conclusive if it were possible."
+- This is the premise: Lavoisier says he repeated Boyle's experiment "telles qu'elles ont été faites par Boyle" and added circumstances. The addition (not in his account of Boyle) is the weighing of the sealed vessel before opening.
+- quote (IMG), the two predictions, pp. 352-353: "Voici d'abord le raisonnement que je me suis fait à moi-même : si l'augmentation de poids des métaux calcinés dans les vaisseaux fermés, est dûe, comme le pensoit Boyle, à l'addition de la matière de la flamme & du feu qui pénètre à travers les pores du verre & qui se combine avec le métal, il s'ensuit que si après avoir introduit une quantité connue de métal dans un vaisseau de verre, & l'avoir scellé hermétiquement, on en détermine exactement le poids, qu'on procède ensuite à la calcination par le feu des charbons, comme l'a fait Boyle: & enfin, qu'on repèse le même vaisseau après la calcination, avant de l'ouvrir, son poids doit se trouver augmenté de toute la quantité de matière du feu qui s'est introduite pendant la calcination." (p. 353) "Si au contraire, me suis-je dit encore, l'augmentation de poids de la chaux métallique n'est point dûe à la combinaison de la matière du feu ni d'aucune matière extérieure, mais à la fixation d'une portion de l'air contenu dans la capacité du vaisseau, le vaisseau ne devra point être plus pesant après la calcination qu'auparavant, il devra seulement se trouver en partie vide d'air, & ce n'est que du moment où la portion d'air manquante sera rentrée, que l'augmentation de poids du vaisseau devra avoir lieu."
+- translation: "Here first is the reasoning I made to myself: if the increase of weight of metals calcined in closed vessels is due, as Boyle thought, to the addition of the matter of flame and fire that passes through the pores of the glass and combines with the metal, it follows that if, after introducing a known quantity of metal into a glass vessel and sealing it hermetically, one determines its weight exactly, then proceeds to calcination by charcoal fire as Boyle did, and finally weighs the same vessel again after calcination, before opening it, its weight must be found increased by the whole quantity of fire matter that entered during calcination. If on the contrary, I said to myself again, the increase of weight of the metallic calx is not due to the combination of fire matter or of any outside matter, but to the fixation of a portion of the air contained in the capacity of the vessel, the vessel will not have to be heavier after calcination than before, it will only have to be found partly empty of air, and it is only from the moment when the missing portion of air has re-entered that the increase of weight of the vessel must take place."
+- **The two predictions (a modern reader needs them in this form):** H_fire: weight of the sealed vessel after > before, by the weight of the fire matter that entered. H_air: weight of the sealed vessel after = before; the gain appears only when air re-enters on opening.
+- assumption stated: the vessel is closed ("scellé hermétiquement"), the weighing is before opening, "du feu des charbons" is the same as Boyle's. Assumptions used and not stated on this page: the buoyancy of the air on the vessel does not change (the glass does not change volume); the glass is not attacked; the vessel is not leaking. The change of buoyancy by the dilatation of the glass is discussed later (p. 362).
+- names: Boyle again (judgement in print). The phrase "comme le pensoit Boyle" attributes the fire-matter view to Boyle.
+
+**p. 353 (leaf 529) IMG**
+- does: preparation: lead and tin "très-pur" cast as rods of 3 to 4 lignes diameter in paper moulds; new retorts of white glass; 8 onces of lead or tin each.
+- quote (IMG): "j'ai introduit dans chacune huit onces de plomb ou d'étain, pesées avec l'exactitude la plus scrupuleuse, après quoi j'ai tiré l'extrémité de leur col à la lampe d'émailleur, de manière qu'il se terminât en un tube capillaire très-fin que j'ai laissé ouvert." (353-354)
+- translation: "I put into each eight onces of lead or tin, weighed with the most scrupulous exactness, after which I drew out the end of their neck at the enameller's lamp so that it ended in a very fine capillary tube which I left open."
+- number: rods "de trois à quatre lignes de diamètre au plus"; paper strips "de six à huit lignes de largeur". Unit: Paris ligne (not defined). 8 onces = 8 x 576 = 4608 grains if the implied ratio holds.
+
+**p. 354 (leaf 530) IMG**
+- does: yield of the experiments and risk; Experiment 1 begins; first weighing; the balance is named at the foot.
+- quote (IMG): "D'un grand nombre de cornues, de capacités différentes, que j'avois ainsi préparées, les trois quarts & demi au moins ont cassé, soit à la lampe d'émailleur, soit pendant la fusion ou le refroidissement du métal" and "je n'ai pu amener que deux expériences à bien pour l'étain, & à peine une pour le plomb".
+- translation: "Of a great number of retorts of different capacities that I had thus prepared, three quarters and a half at least broke, either at the enameller's lamp or during the melting or cooling of the metal" ... "I was able to bring only two experiments to a good end for tin, and barely one for lead". (The phrase "les trois quarts & demi" is printed so; it reads 3.5/4 = 87.5%, or is a slip; read as printed, not interpreted.)
+- safety note (IMG): "on ne doit point opérer sans avoir le visage couvert d'un masque solide, par exemple, de fer-blanc & garni de glaces très-épaisses à l'endroit des yeux."
+- heading: "Calcination de l'ÉTAIN, dans une cornue de verre, de quarante-trois pouces cubiques de capacité."
+- **Table E1-a (IMG, p. 354):** Poids de l'Étain 8. 0. 0,00 ; Poids de la Cornue 5. 2. 2,50 ; TOTAL 13. 2. 2,50 (onces. gros. grains). Check: 8.0.0 + 5.2.2,50 = 13.2.2,50 (script: OK).
+- the balance: "La balance dont je me suis servi pour toutes les expériences contenues dans ce Mémoire, a été construite par M. Chemin," (p. 354-355; maker named as Chemin, "Ajusteur de la Monnoie" on p. 355).
+
+**p. 355 (leaf 531) IMG for the table, OCR for the text above it**
+- quote (OCR; the name and the claim compared on the image only for the table): "La balance dont je me suis servi pour toutes les expériences contenues dans ce Mémoire, a été construite par M. Chemin, Ajusteur de la Monnoie, avec des précautions particulières, elle peut peser jusqu'à huit & dix livres, & j'ai lieu de croire qu'il n'existe aucun instrument de ce genre qui soit plus parfait. J'ai déjà eu occasion de parler de cette même balance dans un Mémoire sur le changement d'eau en terre, qui se trouve dans les Mémoires de cette Académie, année 1772."
+- translation: "The balance that I used for all the experiments contained in this Memoir was constructed by M. Chemin, adjuster of the Mint, with particular precautions; it can weigh up to eight and ten livres, and I have reason to believe that there exists no instrument of this kind that is more perfect. I have already had occasion to speak of this same balance in a Memoir on the change of water into earth, which is found in the Memoirs of this Academy, year 1772."
+- **Precision of the balance:** no number printed in the memoir for the sensitivity of the balance ("none printed" in the Mém.). The extract printed in Rozier's Journal (Dec. 1774, p. 450, IMG) states one: "une balance qui, chargée de trois ou quatre livres, trébuchoit sensiblement à moins d'un grain" (section 12). Printed: capacity "huit & dix livres"; maker M. Chemin, "Ajusteur de la Monnoie"; claim of perfection ("aucun instrument ... plus parfait"). Sensitivity must be inferred from the spread of the printed readings (see section 7 below): the two pans differ by 2 to 3.5 grains in Experiment 1 and 0.5 to 8.5 grains in Experiment 2.
+- method of weighing (p. 355-356, the end of p. 355 and the start of p. 356): the vessel is weighed in "les bassins N.° 1 et N.° 2", that is, in each pan in turn (the vessel and the weights exchange pans) and the mean is taken: p. 356 (IMG): "Quelqu'exactes que soient les balances qu'on emploie, cette manière de peser, en changeant de bassin & en prenant un milieu entre les résultats, est la seule qui puisse conduire à une exactitude rigoureuse." translation: "However exact the balances that one uses, this way of weighing, by changing pan and taking a mean between the results, is the only one that can lead to a rigorous exactness." This is the method of double weighing. A weight "pesanteur effective" is half of the sum of two means (first weighing, repeated weighing "trois jours après" or "le lendemain").
+- the sealing step (OCR p. 355; checked on the p. 355 table image only): heated "sur un feu de charbon" "en la tenant d'une main par le col", slowly; heated "jusqu'à ce que l'étain commençât à fondre"; then, "sans retirer la cornue de dessus le feu", the capillary opening is closed "avec un chalumeau" and the vessel cooled "aussi lentement que je l'avois échauffé". Reason (OCR): "Cette précaution de faire sortir une portion de l'air contenue dans la cornue avant de la fermer hermétiquement, est indispensable, sans quoi on s'exposeroit à des explosions dangereuses, ou bien on seroit obligé d'employer des cornues d'un verre très-épais, & alors leur grande pesanteur rendroit la balance moins sensible, & il en résulteroit une nouvelle source d'incertitude & d'erreur."
+- **Table E1-b (IMG, p. 355), the sealed vessel before calcination:**
+
+| weighing | pan N.° 1 | pan N.° 2 | printed mean (Pesanteur moyenne) | my mean |
+|---|---|---|---|---|
+| first | 13. 1. 67,0 | 13. 1. 70,50 | 13. 1. 68,75 | 13.1.68,75 |
+| three days later | 13. 1. 68,00 | 13. 1. 70,00 | 13. 1. 69,00 | 13.1.69,00 |
+| TOTAL of the two means | | | 26. 3. 65,75 | 26.3.65,75 |
+| half = "pesanteur effective" | | | 13. 1. 68,87 | 13.1.68,875 (printed 68,87) |
+
+  All OK in the script (the printed half 68,87 is the exact 68,875 cut, not rounded up).
+
+**p. 356 (leaf 532) IMG**
+- **Table E1-c (IMG):** Weight before the air left and before sealing: 13. 2. 2,50. It was then 13. 1. 68,87. "Partant, poids de l'air qui avoit été chassé par la chaleur": 0. 0. 5,63 (check: 2,50 + 72 - 68,87 = 5,63; OK).
+- quote (IMG): "Ce poids équivaut à peu-près à douze pouces cubiques; la capacité de la cornue étoit de quarante-trois pouces cubiques environ; d'où il suit que j'avois fait sortir par la chaleur, avant de sceller hermétiquement la cornue, à-peu-pres les 2/7 de la quantité totale d'air contenue dans sa capacité." (The fraction is printed as small figures 2 over 7; read on an enlarged crop.)
+- check: 5,63 grains / (12 x 0,48 = 5,76 gr) agree within 0,13 gr; 12/43 = 0,279; 2/7 = 0,286 (OK "à-peu-pres"). 5,63/(43 x 0,48 = 20,64) = 0,273.
+- the date and the account of the heating (IMG): "ce qui se trouve sur mon Journal d'expérience, à l'article du 14 Février de cette année 1774". "La cornue a été présentée au feu à 10 heures 45 minutes du matin, mais l'étain n'a été mis en fusion complète qu'à 10 heures 52 minutes, c'est-à-dire, au bout de 7 minutes." Observations: surface loses its brightness, a skin, "des espèces de flocons noirs"; a black powder "plus pesante que le métal en fusion" forms "au fond & sous le métal"; "Au bout d'une demi-heure, la quantité de poudre noire a cessé d'augmenter".
+- **FLAG (the heating).** Experiment 1: the vessel was put on the fire at 10 h 45 and "Au bout d'une heure 10 minutes" (p. 357) he let it cool: the heating lasted about 1 h 10 min after the start. The fire: "feu de charbon"; "j'eusse beaucoup ménagé le feu" (p. 357). No temperature.
+
+**p. 357 (leaf 533) IMG for the table, OCR for the text**
+- text (OCR): the black powder "voltigeoit dans son intérieur comme une espèce de suye très-légère"; the vessel's bottom "s'étoit un peu déformé & s'étoit alongé en forme de poire", which, he writes, "sembleroit indiquer qu'il ne s'étoit pas fait, pendant le cours de l'opération, de pression extérieure qui tendît à la faire rentrer sur elle-même, ou au moins, que cette pression avoit été plus que contre-balancée par le poids des huit onces d'étain".
+- **Table E1-d (IMG): "Pesanteur totale avant la rentrée de l'air" (the sealed vessel, after heating, before opening):**
+
+| | pan N.° 1 | pan N.° 2 | mean printed | my mean |
+|---|---|---|---|---|
+| after calcination, sealed | 13. 1. 66,90 | 13. 1. 70,30 | 13. 1. 68,60 | 13.1.68,60 |
+| the same vessel sealed before calcination | | | 13. 1. 68,87 | |
+| "Différence en moins" | | | 0,27 | 0,27 |
+
+- quote (IMG): "Cette différence est si petite, qu'elle peut être regardée comme nulle; on verra d'ailleurs dans la suite, qu'il existe d'autres causes d'incertitude & d'erreur que je ne connoissois pas alors, & qui peuvent occasionner des différences plus considérables."
+- translation: "This difference is so small that it can be regarded as nil; one will see besides in what follows that there exist other causes of uncertainty and error that I did not know then, and which can occasion larger differences."
+- quote (IMG): "D'après cette première observation, on peut déjà regarder comme constant qu'il ne se combine avec les métaux, pendant leur calcination, rien d'extérieur à la cornue; en supposant donc, comme la suite de cette expérience va le faire voir, qu'il y eût augmentation de poids du métal, il falloit en chercher la cause dans l'intérieur même de la cornue."
+- translation: "From this first observation one may already regard as constant that nothing external to the retort combines with the metals during their calcination; supposing then, as the rest of this experiment will show, that there was an increase of weight of the metal, one had to seek the cause inside the retort itself."
+- **Statement on tolerance:** "peut être regardée comme nulle" for 0,27 gr "en moins" (a loss, not a gain); the author gives no allowed error in grains. The statement "d'autres causes d'incertitude & d'erreur que je ne connoissois pas alors" refers forward to the hot-cold buoyancy of p. 362.
+- **The conservation-of-weight sentence of the closed system (the one asked for in the task):** p. 357-358 and p. 358: the sealed vessel "ne présentent aucune différence de pesanteur" (conclusion 3, p. 364-365) and p. 358 (IMG): "On vient de voir que tant que la cornue étoit demeurée scellée hermétiquement, il n'y avoit eu aucune augmentation de poids par l'effet de la calcination". This states that the weight of the sealed vessel is the same before and after; it is the weight of the closed system. It is stated as an observation (within "peut être regardée comme nulle"), not as a general principle of conservation. The word "conservation" does not occur in the memoir. The statement "rien ne se perd" is not in the memoir.
+
+**p. 358 (leaf 534) IMG for the table, OCR for the first text**
+- text (OCR; the manner of opening): he heated the middle of the belly of the retort with a glowing charcoal and wetted the heated place with a little water, "une languette ou fêlure", which he led round with a glowing charcoal and thus divided the retort "en deux portions presque égales", over "une grande feuille de papier blanc, afin de m'assurer qu'il ne s'étoit pas perdu le moindre petit fragment de la cornue".
+- **FLAG (slip in the print):** the sentence reads (IMG): "j'ai repesé de nouveau le tout ensemble; savoir, la cornue, le plomb & la poudre noire ou chaux". The text says "le plomb" (lead) in the account of the TIN experiment. Printing slip or a slip of the author; the heading, the tables and the conclusions call the metal "l'étain". Count only in this place.
+- **Table E1-e (IMG): "Pesanteur totale après la rentrée de l'air":**
+
+| | pan N.° 1 | pan N.° 2 | printed mean | my mean |
+|---|---|---|---|---|
+| after the air entered | 13. 2. 6,75 | 13. 2. 4,50 | 13. 2. 5,63 | 13.2.5,625 |
+| the same retort "pleine d'air" before calcination | | | 13. 2. 2,50 | |
+| "augmentation de poids pendant la calcination" | | | 3,13 | 3,13 |
+
+- quote (IMG): "donc dans cette opération il s'est trouvé plus d'air dans la cornue après qu'avant la calcination, & c'est évidemment à cet excès d'air qu'est dûe l'augmentation du poids : si donc cette même augmentation de poids se retrouve dans le métal, il sera prouvé que l'excès d'air qui est rentré, a servi à remplacer la portion qui s'étoit combinée avec le métal pendant la calcination, & qui en avoit augmenté le poids".
+- translation: "so in this operation there was found to be more air in the retort after than before the calcination, and it is evidently to this excess of air that the increase of weight is due: if then this same increase of weight is found again in the metal, it will be proved that the excess air that re-entered served to replace the portion that had combined with the metal during the calcination and had increased its weight."
+- **Premise of the inference, step by step:** (1) sealed vessel: no change of weight (p. 357: "regardée comme nulle"); (2) after opening: gain 3,13 gr of the whole (p. 358); (3) therefore "il s'est trouvé plus d'air dans la cornue après qu'avant" (more air, by weight, in the vessel); (4) if the metal (with calx) gained the same weight, the air that entered replaced the portion fixed to the metal (p. 358-359). The sentence "si donc cette même augmentation ... se retrouve dans le métal, il sera prouvé" states the test of equality; it states no tolerance.
+- **FLAG:** the claim (3) takes the gain in weight on opening as the weight of the air that re-entered. It is not measured as a weight or a volume: no separate measure of the volume of the air that enters is given (the "sifflement" is noted in Exp. 2 only). The weight of the air that entered is deduced = the gain of the whole vessel on opening.
+
+**p. 359 (leaf 535) IMG (the whole page)**
+- **Table E1-f (IMG), the contents weighed separately (after opening and cleaning):**
+
+| quantity | printed | my check |
+|---|---|---|
+| tin, weighing 1 pan 1 / pan 2 | 7. 6. 37,75 / 7. 6. 37,25 ; mean 7. 6. 37,50 | mean 37,50 OK |
+| tin, weighing 2 pan 1 / pan 2 | 7. 6. 37,50 / 7. 6. 37,00 ; mean 7. 6. 37,25 | mean 37,25 OK |
+| "Somme des deux pesanteurs" | 15. 5. 2,75 | 15.5.2,75 OK |
+| "Moitié ou pesanteur effective" (the tin) | 7. 6. 37,37 | exact 37,375 |
+| "poudre noire ou chaux d'étain à la balance d'essai" | 0. 1. 37,75 | |
+| TOTAL tin + calx | 8. 0. 3,12 | 7.6.37,375 + 0.1.37,75 = 8.0.3,125; printed 3,12 OK |
+| the same tin before | 8. 0. 0 | |
+| "Augmentation" | 3,12 | OK |
+
+- **Proof ("Pour faire ma preuve, j'ai pesé les deux monceaux de ma cornue"), table E1-g (IMG):** retort alone 5. 2. 2,50; tin 7. 6. 37,37; black powder or calx 0. 1. 37,75; total after calcination 13. 2. 5,62; before 13. 2. 2,50; "Augmentation" 3,12. Check: 5.2.2,50 + 7.6.37,37 + 0.1.37,75 = 13.2.5,62 (OK). The retort alone is the same before and after: 5. 2. 2,50 (printed as equal in the proof: the weight "5. 2. 2,50" is the first-table weight, not re-weighed; see below).
+- **FLAG (the proof is partly circular):** in the proof of Experiment 1 the retort weight is printed as 5. 2. 2,50 (the same number as before calcination). The text does not say that the retort was re-weighed alone in Experiment 1 (for Experiment 2 it was, p. 363: 12. 6. 51,62 against 12. 6. 51,75). Read as printed: a re-weighing of the retort pieces in Exp. 1 is not shown. In Experiment 1 the weight "avant la rentrée" and "après la rentrée" are of the whole vessel with contents.
+- **Equality of the gain of the metal and the weight of the air that entered (Exp. 1):** gain of the whole after opening: 3,13 (p. 358); gain of tin plus calx: 3,12 (p. 359). Difference 0,01 grain. The text does not draw the equation in words on this page; the equality is stated as a conclusion on p. 365 (see below).
+- quote (IMG), the air budget: "La quantité d'air contenue dans la cornue étoit de 43 pouces cubiques, c'est-à-dire d'environ 21 grains; on en avoit chassé, comme on l'a vu plus haut, 5 grains 2/3 avant de sceller hermétiquement le vaisseau; la calcination ne s'étoit donc opérée que dans 15 grains 1/3 d'air, & l'absorption avoit été d'un cinquième environ."
+- translation: "The quantity of air contained in the retort was 43 cubic inches, that is about 21 grains; one had driven out, as was seen above, 5 and 2/3 grains before sealing the vessel; the calcination was therefore effected only in 15 and 1/3 grains of air, and the absorption had been about one fifth."
+- **Statement on the volume used (task item, step 5 "one twentieth"):** in the sealed experiments the absorption is "d'un cinquième environ" (Exp. 1, p. 359: 3,12 gr of 15 1/3 gr = 0,203; script) and "entre un huitième & un neuvième" (Exp. 2, p. 364: 10,00 of 85,13 = 0,117). The "vingtième environ" is only the figure of the Opuscules experiments with a burning glass, quoted p. 351. These are different experiments. The two numbers (1/20 on p. 351; 1/5 and 1/8 to 1/9 here) differ by a factor of 4 and 2.4 to 1.7. Lavoisier does not discuss the difference in this memoir. See conclusion 1 and 2 on p. 364.
+- numbers: 43 pouces cubiques x 0,48 grain (p. 364) = 20,64 grains (printed "environ 21"); 21 - 5 2/3 = 15 1/3 (OK, script).
+- conclusion on the tin that is "calcinée": the calx is "à la balance d'essai", a smaller balance; the weighings of the tin: "les deux monceaux".
+
+**p. 360 (leaf 536) IMG**
+- the conclusion of Experiment 1 passes to Experiment 2: "L'expérience suivante ayant été faite dans un vaisseau beaucoup plus grand, présentera une augmentation de poids plus marquée, & donnera par conséquent des résultats plus satisfaisans."
+- heading: "Calcination de l'ÉTAIN dans une Cornue de verre de 250 pouces cubiques de capacité." (the heading is printed with a damaged figure, read from the text "250 pouces cubiques environ de capacité" and from p. 364 "250 pouces cubiques")
+- **Table E2-a (IMG), tin and retort before sealing:**
+
+| | pan N.° 1 | pan N.° 2 | mean | my mean |
+|---|---|---|---|---|
+| tin + retort | 20. 6. 56,00 | 20. 6. 47,50 | 20. 6. 51,75 | 20.6.51,75 |
+| "Ce qui donne pour le poids de la cornue seule" | | | 12. 6. 51,75 | 51,75 - 8.0.0: OK |
+
+- **Table E2-b (IMG), sealed vessel before calcination:** pan 1: 20. 6. 16,50; pan 2: 20. 6. 17,25; mean 20. 6. 16,88 (exact 16,875). "Différence occasionnée par la sortie de l'air": 34,87 (OK: 51,75 - 16,88).
+- timing (IMG): calcination started "à 6 heures 15 minutes"; at 6 h 45 the tin began to melt; "la fusion n'a été complète & l'étain bien coulant qu'à 7 heures 15 minutes"; "la chaleur n'avoit pas été probablement assez forte, & l'étain sembloit conserver la consistance d'un amalgame"; from 7 h 45 the calcination "n'a plus fait aucun progrès sensible"; he left the black powder uncovered by tilting the retort and pushed the heat harder at the end; ended at "8 heures 45 minutes" (OCR p. 361; IMG p. 361 partly). Total heating about 2 h 30 min.
+
+**p. 361 (leaf 537) IMG for the tables, OCR for text**
+- **Table E2-c (IMG): "Pesanteur totale après la calcination, mais avant la rentrée de l'air" (weighed "sur le champ", before the vessel was entirely cold):** pan 1: 20. 6. 16,25; pan 2: 20. 6. 15,50; mean 20. 6. 15,88 (exact 15,875). Before calcination 20. 6. 16,88. "Diminution apparente de pesanteur": 1,00 (OK).
+- **Table E2-d (IMG): the same vessel, unopened, weighed the next day ("le lendemain"):** pan 1: 20. 6. 19,50; pan 2: 20. 6. 17,50; mean 20. 6. 18,50. Before calcination: 20. 6. 16,88. "Augmentation apparente de poids pendant la calcination": 1,62 (OK: 18,50 - 16,88).
+- **Observed sealed-state variation: -1,00 gr hot, +1,62 gr cold, next day: range 2,62 gr.** This sets the scale of the sealed-vessel uncertainty in Experiment 2 and is larger than the 0,27 gr of Exp. 1. The gain on opening (10,06) is 6,2 times the larger sealed variation (1,62) and 3,8 times the whole range 2,62 (script).
+
+**p. 362 (leaf 538) IMG**
+- quote (IMG, partly OCR): "J'ai d'abord été singulièrement étonné de voir que la même cornue chaude pesoit moins que la même cornue froide: j'aurois été moins surpris d'un résultat tout contraire, & malgré les soins que j'avois pris & la grande perfection de l'instrument que j'employois pour peser, j'étois tenté de l'attribuer à un défaut de précision; cependant en réfléchissant plus attentivement sur ce phénomène, je n'ai pas tardé à en apercevoir la cause: la chaleur, comme l'on sait, dilate le verre comme presque tous les corps; d'où il suit que la cornue chaude devoit occuper plus d'espace que la cornue froide, elle devoit donc déplacer un volume d'air plus considérable, & sa pesanteur devoit par conséquent être moindre de tout le poids de l'excès du volume d'air déplacé: cette circonstance suffira pour faire sentir combien les expériences de ce genre sont délicates, & combien les moindres détails sont intéressans à constater."
+- translation: "I was at first singularly astonished to see that the same hot retort weighed less than the same cold retort: I would have been less surprised by a quite opposite result, and in spite of the care I had taken and the great perfection of the instrument I used to weigh, I was tempted to attribute it to a defect of precision; however, reflecting more attentively on this phenomenon, I was not long in seeing its cause: heat, as is known, dilates glass like nearly all bodies; whence it follows that the hot retort had to occupy more space than the cold retort, it had therefore to displace a larger volume of air, and its weight had consequently to be less by the whole weight of the excess volume of air displaced: this circumstance will suffice to show how delicate experiments of this kind are, and how interesting the least details are to establish."
+- **This is the one place where Lavoisier states the buoyancy correction of the air on the vessel (assumption in the measurement equation).** It is stated for the hot vessel after calcination. It is not stated as a general assumption of the method in the plan on pp. 352-353. The correction is not computed (no volume of dilatation of the glass, no weight of air displaced printed).
+- **Opening of the retort, Experiment 2 (IMG):** "j'ai cassé le bout de la soudure hermétique, & j'ai conservé soigneusement le morceau que j'en ai détaché, comme faisant partie du poids de la cornue: aussitôt l'air est rentré avec un sifflement considérable qui a duré 5 à 6", après quoi, ayant pesé la cornue avec l'étain qu'elle contenoit & le petit morceau de verre que j'en avois détaché, j'ai eu". The sound lasted "5 à 6" (5 to 6 seconds; the mark is a double prime; read as seconds by the agent). This is the "avec bruit" answer: yes, "un sifflement considérable" (Experiment 2 only; Experiment 1 text does not mention a sound).
+- **Table E2-e (IMG), after the air entered:**
+
+| | pan N.° 1 | pan N.° 2 | mean printed | my mean |
+|---|---|---|---|---|
+| first weighing | 20. 6. 62,00 | 20. 6. 61,00 | 20. 6. 61,50 | 61,50 |
+| second weighing, next day | 20. 6. 63,00 | 20. 6. 61,25 | 20. 6. 62,12 | 62,125 |
+| "Somme des pesanteurs moyennes" | | | 41. 5. 51,62 | OK (implies 13 gros = 1 once + 5 gros) |
+| "Moitié ou pesanteur effective" | | | 20. 6. 61,81 | OK |
+| the same retort before calcination, "lorsqu'elle avoit encore une libre communication avec l'air" | | | 20. 6. 51,75 | |
+| "Augmentation de poids par l'effet de la calcination" | | | 10,06 | 10,06 OK |
+
+- the **gain of the whole vessel on opening: 10,06 grains** (printed "10,06"; the comma is printed as "10 06" with a loose comma in the image: read "10,06"; the script and the sum 61,81 - 51,75 = 10,06 confirm).
+
+**p. 363 (leaf 539) IMG for the tables**
+- text (OCR): he tried to split the retort as in Exp. 1; the retort "s'est séparée en quatre morceaux au lieu de deux, ce que je ne rapporte ici, au surplus, que pour l'exactitude des faits". He detached "toute la poudre noire qui s'étoit formée & qui occupoit un volume au moins égal à celui de l'étain" and weighed the four pieces and the small end piece.
+- **Table E2-f (IMG): "Poids de la cornue seule":** pan 1: 12. 6. 49,75; pan 2: 12. 6. 53,50; mean 12. 6. 51,62 (exact 51,625). Quote (IMG): "Ce qui revient très-exactement au poids qu'elle avoit avant l'opération." Before: 12. 6. 51,75. Difference 0,13 gr (script). The phrase "très-exactement" covers a 0,13 gr difference; the pans differ by 3,75 gr.
+- text (OCR/IMG): "J'ai ensuite séparé, à peu-près, l'étain de la poudre noire qui s'étoit formée pendant la calcination; je dis à peu-près, parce que quelque soin que j'aie pris, il est nécessairement resté dans la poudre noire ou chaux d'étain beaucoup de portions de grenaille d'étain non-calcinées".
+- **Table E2-g (IMG): "SAVOIR":** Poudre noire 2. 7. 2,75; Étain 5. 1. 7,25; TOTAL du poids après la calcination 8. 0. 10,00; Poids avant la calcination 8. 0. 0; "Augmentation par l'effet de la calcination" 10,00. Check: 2.7.2,75 + 5.1.7,25 = 8.0.10,00 (OK; 8 gros = 1 once).
+  (The order printed on the page is calx first, then tin. The OCR gives garbled figures for this table; the numbers above are from the image.)
+- **FLAG:** the separation of tin and calx is "à peu-près" by the author's own word, since uncalcined tin grains remain in the calx. The weights of the tin and the calx separately are thus not pure; only their sum (10,00 grains of gain) is used.
+
+**p. 364 (leaf 540) IMG**
+- **Table E2-h (IMG), "PREUVE":** fragments of the retort 12. 6. 51,62; tin 5. 1. 7,25; black powder 2. 7. 2,75; TOTAL after calcination 20. 6. 61,62; TOTAL before 20. 6. 51,75; "Augmentation de poids par l'effet de la calcination" 9,87 (OK: 61,62 - 51,75).
+- **FLAG:** two printed gains of the contents in Exp. 2: 10,00 (p. 363: tin + calx against the original 8 onces) and 9,87 (p. 364, "Preuve": all the pieces against the original total). The difference 0,13 gr is the loss of weight of the retort pieces (12.6.51,75 -> 12.6.51,62). The gain on opening of the whole is 10,06. Three numbers 10,06; 10,00; 9,87.
+- quote (IMG), the air budget: "On a vu que la cornue dans laquelle j'avois opéré avoit 250 pouces cubiques de capacité, chaque pouce cubique d'air pèse assez exactement 0,48 grains; d'où il suit que cette cornue devoit contenir 120 grains d'air : mais on a vu, qu'avant de fermer l'ouverture capillaire du col de la cornue, j'en avois fait sortir 34,87 grains par la dilatation : il ne s'est donc réellement trouvé que 85,13 grains d'air dans la cornue pendant le temps de la calcination ; d'où il suit que l'absorption a été entre un huitième & un neuvième."
+- translation: "It was seen that the retort in which I operated had 250 cubic inches of capacity; each cubic inch of air weighs fairly exactly 0,48 grains; whence it follows that this retort had to contain 120 grains of air: but it was seen that before closing the capillary opening of the neck I had driven out 34,87 grains by dilatation: there was thus really found only 85,13 grains of air in the retort during the calcination; whence it follows that the absorption was between an eighth and a ninth."
+- numbers: 250 x 0,48 = 120,00 (OK); 120 - 34,87 = 85,13 (OK); 10,00/85,13 = 0,1175 (between 1/8 = 0,125 and 1/9 = 0,111: OK); 9,87/85,13 = 0,116; 10,06/85,13 = 0,118.
+- **FLAG (units):** 34,87 gr is the weight of the air that left, computed from the weighing of the sealed vessel; "0,48 grain per cubic inch" is a round value given "assez exactement", without temperature or barometer. Exp. 1 gives 5,63 gr for "à peu-près douze pouces cubiques" (0,469 per pouce cube); Exp. 2 uses 0,48. For Exp. 2 the 34,87 gr corresponds to 72,6 cubic inches at 0,48 (not printed), 29% of 250.
+- **The lead experiment:** "J'ai essayé de répéter sur le plomb les mêmes expériences dont je viens de rendre compte sur l'étain, mais comme je l'ai déjà dit, je n'ai pu amener à bien qu'une seule expérience, encore présente-t-elle des résultats extraordinaires & qui me laissent de l'incertitude, c'est ce qui m'a engagé à différer de la donner au Public." No weights are printed for lead in this memoir.
+- **The four conclusions (printed as "Premièrement ... Quatrièmement", pp. 364-365, IMG):**
+  1. "qu'on ne peut calciner qu'une quantité déterminée d'étain dans une quantité donnée d'air." (translation: that one can calcine only a determined quantity of tin in a given quantity of air.)
+  2. "que cette quantité de métal calcinée est plus grande dans une grande cornue que dans une petite, sans qu'on puisse cependant assurer encore que la quantité du métal calcinée soit exactement proportionnelle à la capacité des vaisseaux." (the quantity of metal calcined is larger in a large retort than in a small one, but one cannot yet assert that it is exactly proportional to the capacity.)
+  3. "que les cornues scellées hermétiquement, pesées avant & après la calcination de la portion d'étain qu'elles contiennent, ne présentent aucune différence de pesanteur, ce qui prouve évidemment que l'augmentation de poids, qu'acquiert le métal, ne provient ni de la matière du feu ni d'aucune matière extérieure à la cornue." (p. 364-365; the retorts sealed hermetically, weighed before and after the calcination of the portion of tin they contain, show no difference of weight, which proves evidently that the increase of weight acquired by the metal comes neither from the matter of fire nor from any matter external to the retort.)
+  4. "que dans toute calcination d'étain, l'augmentation de poids du métal est assez exactement égale au poids de la quantité d'air absorbée, ce qui prouve que la portion de l'air qui se combine avec le métal pendant la calcination, est à peu-près de pesanteur spécifique égale à celle de l'air de l'atmosphère." (p. 365; in every calcination of tin the increase of weight of the metal is fairly exactly equal to the weight of the quantity of air absorbed, which proves that the portion of air that combines with the metal during calcination is about of the same specific weight as the air of the atmosphere.)
+- **The equality sentence, as printed: "assez exactement égale au poids de la quantité d'air absorbée"** (not "exactement", not "à peu près" alone). The quantity of air "absorbée" is NOT measured as a weight in the paper: for Exp. 1 it is derived (the gain 3,12 / 3,13 compared with the weight of the air that re-entered, which is the same gain; and 3,12 compared with "15 grains 1/3" gives the fraction of one fifth); for Exp. 2, (10,06 on opening, 10,00 or 9,87 in the contents). So the "equality" is between two weighings (the whole vessel on opening, and the tin with its calx), not between a weighed metal gain and an independent weight of air absorbed. The weight of the air absorbed is the gain of the whole after opening. The independent comparison that is printed in grains is: Exp. 1: 3,13 against 3,12 (difference 0,01); Exp. 2: 10,06 against 10,00 (0,06) or 9,87 (0,19).
+- **Specific weight of the air combined: "à peu-près de pesanteur spécifique égale à celle de l'air de l'atmosphère" is derived from the equality; it needs the volume of the air absorbed**, which the paper does not measure. No such volume is printed.
+
+**p. 365 (leaf 541) IMG, p. 366 (leaf 542) IMG, p. 367 (OCR)**
+- p. 365 (IMG): "Je pourrois ajouter, que d'après des considérations particulières, puisées dans les expériences même que j'ai faites sur la calcination des métaux dans les vaisseaux fermés, considérations qu'il me seroit difficile de faire saisir au lecteur, sans entrer dans un trop long détail, je serois porté à croire que la portion de l'air qui se combine avec les métaux est un peu plus lourde que l'air de l'atmosphère, & que celle qui reste, au contraire, après la calcination, est un peu plus légère. L'air de l'atmosphère, dans cette supposition, formeroit un résultat moyen entre ces deux airs, relativement à la pesanteur spécifique; mais il faut des preuves plus directes que je n'en ai pour pouvoir prononcer sur cet objet, d'autant plus que ces différences sont très-peu considérables."
+  translation: "I could add that, from particular considerations drawn from the very experiments I made on the calcination of metals in closed vessels, considerations that it would be hard for me to make the reader grasp without too long a detail, I would be inclined to believe that the portion of air that combines with the metals is a little heavier than the air of the atmosphere and that which remains after calcination is, on the contrary, a little lighter. The air of the atmosphere, in this supposition, would form a mean result between these two airs, as to specific weight; but more direct proofs than I have are needed to pronounce on this matter, all the more since these differences are very small."
+- p. 365 (IMG): "Le Lecteur s'apercevra aisément, & je ne m'en aperçois que trop moi-même, que malgré tout le soin & l'exactitude que j'ai cherché à apporter dans ces expériences, elles laissent encore beaucoup à désirer." and the wish for experiments "dans des vaisseaux d'un grand nombre de capacités différentes ... dans des vaisseaux très-petits, même dans le vide de la machine pneumatique" (pp. 365-366) not done: "je n'ai pas encore eu le courage de suivre plus loin ce travail".
+- p. 366 (IMG): the new road: "on vient de voir qu'une portion de l'air est susceptible de se combiner avec les substances métalliques pour former des chaux, tandis qu'une autre portion de ce même air se refuse constamment à cette combinaison; cette circonstance m'a fait soupçonner que l'air de l'atmosphère n'est point un être simple, qu'il est composé de substances très-différentes, & le travail que j'ai entrepris sur la calcination & la revivification des chaux de mercure, m'a singulièrement confirmé dans cette opinion. Sans anticiper sur les conséquences qui résultent de ce travail, je crois pouvoir annoncer ici que la totalité de l'air de l'atmosphère n'est pas dans un état respirable, que c'est la portion salubre qui se combine avec les métaux pendant leur calcination, & que ce qui reste après la calcination est une espèce de mofette, incapable d'entretenir la respiration des animaux ni l'inflammation des corps. Non-seulement l'air de l'atmosphère me paroît évidemment composé de deux fluides élastiques de nature très-différente, mais je soupçonne encore que la partie nuisible & méphitique, est elle-même fort composée."
+  translation: "one has just seen that a portion of the air is susceptible of combining with metallic substances to form calxes, whereas another portion of this same air constantly refuses this combination; this circumstance made me suspect that the air of the atmosphere is not a simple being, that it is composed of very different substances, and the work that I have undertaken on the calcination and revivification of the calxes of mercury has singularly confirmed me in this opinion. Without anticipating the consequences that result from that work, I think I can announce here that the whole of the air of the atmosphere is not in a respirable state, that it is the salubrious portion that combines with the metals during their calcination, and that what remains after calcination is a kind of mofette, unable to sustain the respiration of animals or the inflammation of bodies. Not only does the air of the atmosphere seem to me evidently composed of two elastic fluids of very different nature, but I suspect further that the noxious and mephitic part is itself very compound."
+- **The words for the air (rule: no "oxygen"):** "une portion de l'air", "la portion salubre", "la partie nuisible & méphitique", "une espèce de mofette", "deux fluides élastiques de nature très-différente", "gas méphitique", "air fixe". Not "air déphlogistiqué", not "air éminemment respirable", not "air pur", not "air vital": none of these occurs in the memoir (checked on the OCR of pp. 351-367).
+- **FLAG (what the 1777 text announces, and the reading date).** The passage on the mercury calx and the two fluids of the atmosphere (p. 366) is in a text "remis le 10 Mai 1777". The passage "Sans anticiper ... annoncer ici" may be an addition after the reading, because the paper says that it was written after "le travail que j'ai entrepris" on mercury. The Easter 1775 memoir is the one on the principle that combines with metals. Compared with the extract printed in Rozier's Journal in Dec. 1774 (section 12, IMG pp. 448 to 451): the sentence that the air is not "un être simple" stands in the extract; the announcement of the work on the mercury calx and the statement that only the "portion salubre" combines with the metals (Mém. p. 366) are not in the extract.
+- p. 366-367: the Beccaria letter (IMG for p. 366 lead-in; letter text OCR p. 367): date "12 Novembre 1774". Quote (OCR): "Je crois devoir vous indiquer une expérience par laquelle j'ai démontré depuis très-long-temps, l'incalcinabilité des métaux dans les vaisseaux fermés : le Docteur Cigna en a fait mention dans le second volume du Miscellanea de Turin, page 176. Je fonds de la raclure d'étain dans une bouteille de verre très-forte, scellée hermétiquement; il s'y forme une pellicule de chaux très-mince, mais elle n'augmente pas davantage. Si à cette bouteille, je soude hermétiquement des vaisseaux de verre, la portion de chaux qui se forme croît en proportion de leur capacité; la somme totale du poids ( en ayant la précaution d'enlever de la bouteille le léger enduit que forme la flamme de l'esprit-de-vin, dont je me sers pour cette opération ) reste la même, mais les flacons ajoutés, qui avant la calcination se trouvoient en équilibre avec la bouteille sur un certain point, cessent d'y être après l'opération, les flacons se trouvent plus légers & la bouteille l'emporte." Lavoisier's comment (OCR): "Cette expérience très-ingénieuse, dont le Pere Beccaria ne m'a communiqué les détails que depuis la rédaction de ce Mémoire, est une nouvelle démonstration du fait que j'ai établi ; savoir, qu'il se fixe une portion d'air avec le métal pendant sa calcination, & que c'est à cette fixation qu'est dûe l'augmentation de poids qu'il acquiert."
+  translation of the letter (translation by the agent): "I think I must point out to you an experiment by which I demonstrated, a very long time ago, the incalcinability of metals in closed vessels: Doctor Cigna mentioned it in the second volume of the Miscellanea of Turin, page 176. I melt tin filings in a very strong glass bottle sealed hermetically; a very thin skin of calx forms there, but it increases no further. If to this bottle I solder hermetically glass vessels, the portion of calx that forms grows in proportion to their capacity; the total sum of the weight (taking the precaution of removing from the bottle the slight coating that the flame of the spirit lamp that I use for this operation forms) remains the same, but the added flasks, which before the calcination were in equilibrium with the bottle at a certain point, cease to be so after the operation, the flasks are found lighter and the bottle outweighs them."
+  - class: use of work and a tie in print by letter: Beccaria wrote to Lavoisier (letter dated 12 Nov. 1774, printed by Lavoisier). A letter from A to B, printed by B: tie by letter (one direction documented: Beccaria to Lavoisier; Lavoisier answers in print: "cette expérience très-ingénieuse ... nouvelle démonstration"). It is a document of the time (printed 1778 from a letter of 1774; the letter itself is not seen). Beccaria's experiment predates Lavoisier's by his own words "depuis très-long-temps" (no year). Cigna, Miscellanea Taurinensia vol. 2, p. 176: "le Docteur Cigna en a fait mention" (Lavoisier prints the citation; not opened by me).
+  - The letter reports the same result as the thesis of Lavoisier: total weight of the sealed system unchanged; the calx grows in proportion to the added capacity; this answers Lavoisier's conclusion 2 (proportion to capacity: "sans qu'on puisse cependant assurer encore ... exactement proportionnelle").
+- **FLAG (date of the letter and the reading):** the letter is dated 12 Nov. 1774; Rozier's Journal (IMG) dates the reading 12 Nov. 1774. Lavoisier says the letter came "depuis la rédaction ... & depuis l'extrait détaillé que j'en ai lû": therefore the printed memoir cannot be the text read on 12 Nov. 1774 as it stands. The detailed extract was read; the memoir was "remis" 10 May 1777.
+
+## 5. HISTOIRE PART OF THE SAME VOLUME (the account of the memoir; type D)
+
+- Pages: Hist. pp. 20-22 (leaf = page + 14; IMG on pp. 20, 21; p. 22 top lines OCR). Title of the item (IMG, p. 20): under the head "CHIMIE": "SUR L'AUGMENTATION DU POIDS DES MÉTAUX PAR LA CALCINATION." Margin (IMG): "V. les Mém. p. 351." The table of the Histoire part (leaf 7, IMG) lists it as "Sur l'augmentation du poids des Métaux par la Calcination .. 20".
+- Author of the Histoire article: not signed in the scan pages read. Usual attribution to the secretary of the Académie for that year (Condorcet): claim not checked; I did not read the volume's preface or approbation.
+- It is an account, not a report of commissioners; no commissioners are named (OCR of pp. 20-22: no "Commissaires", no "Rapport", no names other than Jean Rey, Boyle, P. Béraud, Lavoisier, Stahl).
+- What the Histoire says (IMG p. 20-21):
+  - quote (IMG p. 20): "On sait depuis long-temps que les Métaux en se calcinant, augmentent réellement de poids; cette augmentation est même si considérable dans quelques métaux, dans le plomb, par exemple, que les Ouvriers qui préparent les différentes chaux de plomb ont pu s'en apercevoir aisément". translation: "It has long been known that metals in calcining really increase in weight; this increase is even so considerable in some metals, in lead for example, that the workmen who prepare the different calxes of lead were able to notice it easily".
+  - **Jean Rey** (class: judgement in print; Rey died c. 1645; the passage names him and attributes the explanation by addition of air): (IMG p. 20) "Jean Rey, Médecin, qui vivoit à la fin du XVI.^e siècle, avoit expliqué ce phénomène, en imaginant que l'air, en s'unissant aux chaux métalliques, étoit la cause de cette augmentation de poids". translation: "Jean Rey, physician, who lived at the end of the 16th century, had explained this phenomenon by imagining that the air, uniting with the metallic calxes, was the cause of this increase of weight". **FLAG:** "à la fin du XVI.^e siècle" is the Histoire's dating of Rey (the Essays of Jean Rey are of 1630 per the usual account; I did not open them: type R for 1630). The Histoire's century is wrong by that account: record as printed, no correction from a document of mine. The Histoire says "il en a été de cette idée comme de beaucoup d'autres ... qu'on ne reconnoît dans leurs premiers Auteurs, que lorsque s'étant présentées de nouveau à d'autres Savans & ayant été plus développées" (priority statement: Rey's idea was neglected).
+  - **Boyle** (IMG p. 20): "Boyle, prouva, par de nouvelles expériences, la vérité de l'augmentation réelle du poids des métaux calcinés" (Boyle proved, by new experiments, the truth of the real increase of weight of calcined metals). The Histoire does NOT mention Boyle's sealed retorts or his fire-matter conclusion; that is in the Mémoire (p. 352).
+  - **P. Béraud, "Correspondant de l'Académie"** (IMG p. 21): "quelques-uns, & entr'autres le P. Béraud, Correspondant de l'Académie, tentèrent de l'expliquer par l'addition de l'air; mais cette idée, qui n'étoit encore qu'une vue ingénieuse, avoit besoin d'être prouvée par des expériences directes, & c'est l'objet du Mémoire de M. Lavoisier." (Some, and among others Father Béraud, Correspondent of the Academy, tried to explain it by the addition of air; but this idea, which was still only an ingenious view, needed to be proved by direct experiments, and that is the object of the Memoir of M. Lavoisier.) Class: judgement in print (Béraud is not named in the memoir itself; pp. 351-367 contain no "Béraud").
+  - The Opuscules (IMG p. 21): "Des expériences rapportées dans ses *Opuscules chimiques & physiques*, & dont il résultoit que des métaux, calcinés sous une cloche avec une lentille, avoient augmenté de poids, tandis que l'air contenu sous cette cloche avoit diminué d'une quantité à peu-près égale en poids, auroient pu paroître une preuve suffisante de cette théorie; mais les Physiciens sont devenus difficiles en preuves, à force d'avoir été obligés de reconnoître les erreurs où ils avoient été entraînés pour s'être rendus trop faciles." (translation: The experiments reported in his Opuscules, from which it resulted that metals calcined under a bell with a lens had increased in weight while the air contained under this bell had decreased by a quantity about equal in weight, could have appeared a sufficient proof of this theory; but physicists have become hard to please in proofs, by force of having been obliged to recognise the errors into which they had been led by having made themselves too easy.)
+  - **The account of the sealed experiment (IMG p. 21):** "M. Lavoisier a donc voulu mettre cette vérité hors de doute: il a calciné de l'étain dans des cornues fermées hermétiquement, après avoir pesé avec exactitude l'étain & la cornue; il a vu, qu'au bout d'un certain temps, la calcination s'arrêtoit, & qu'en continuant le feu il ne pouvoit plus parvenir à calciner aucune partie d'étain, alors il a cessé son opération, & pesant ensuite sa cornue avant de la rouvrir, il a trouvé que le poids total n'avoit pas changé: ouvrant enfin sa cornue, il a pesé l'étain qu'il a trouvé augmenté de quelques grains, la cornue, pesée à part, avoit le même poids qu'avant l'opération: l'augmentation réelle du poids de l'étain s'étoit donc faite absolument aux dépens de l'air renfermé dans la cornue, puisque le poids total ainsi que le poids de la cornue n'avoient point changé."
+    translation: "M. Lavoisier therefore wished to put this truth beyond doubt: he calcined tin in retorts closed hermetically, after having weighed with exactness the tin and the retort; he saw that after a certain time the calcination stopped and that by continuing the fire he could no longer succeed in calcining any part of the tin; then he ceased his operation and, weighing his retort before reopening it, he found that the total weight had not changed: opening his retort at last, he weighed the tin, which he found increased by some grains, the retort, weighed apart, had the same weight as before the operation: the real increase of weight of the tin had therefore been made absolutely at the expense of the air enclosed in the retort, since the total weight as well as the weight of the retort had not changed."
+  - **What the Histoire says beyond the memoir (flag):** "absolument aux dépens de l'air renfermé dans la cornue" (stronger than the memoir's "assez exactement égale"); and it gives no numbers except "quelques grains". It reports the statement "le poids total n'avoit pas changé" (the whole sealed vessel) where the memoir says the difference "peut être regardée comme nulle" (Exp. 1: -0,27 gr).
+  - (IMG p. 21) the conclusion in Stahl's frame: "La calcination des métaux n'est donc pas seulement la séparation de leur phlogistique d'avec leur terre; cette calcination est accompagnée d'une nouvelle combinaison de leur terre avec l'air; l'air regardé long-temps dans cette opération comme un agent nécessaire, mais purement mécanique, y devient nécessaire comme agent chimique, il est l'intermède, qui, en se combinant avec la terre métallique, en dégage le phlogistique : telle est du moins l'explication de ce phénomène, si on veut suivre la théorie de Stall, car cette théorie, long-temps regardée comme certaine, est attaquée maintenant, mais Stall l'avoit fondée sur un si grand nombre de faits, & de faits si bien analysés, qu'il faut craindre de trop se presser de l'abandonner." (pp. 21-22; the last clause on p. 22, OCR).
+    translation: "The calcination of metals is therefore not only the separation of their phlogiston from their earth; this calcination is accompanied by a new combination of their earth with the air; the air, regarded for a long time in this operation as a necessary but purely mechanical agent, becomes necessary there as a chemical agent, it is the intermediary which, by combining with the metallic earth, releases the phlogiston from it: such is at least the explanation of this phenomenon if one wishes to follow the theory of Stahl, for this theory, long regarded as certain, is now attacked, but Stahl had founded it on so great a number of facts, and facts so well analysed, that one must fear to hurry too much to abandon it."
+    **Class and flag:** **Stahl** (judgement in print: names the theory). The Histoire keeps the phlogiston frame and reads the experiment inside it. The memoir itself (pp. 351-367) does not name Stahl and says "phlogistique" only once, in the effervescence passage on p. 352 ("une matière quelconque, contenant du phlogistique"). The Histoire's author puts a theoretical conclusion on Lavoisier's work that Lavoisier does not draw in his memoir.
+  - Date and place: the Histoire article names no date of reading. Nothing about the commissioners' opinion.
+
+## 6. COMPARISON WITH CHAPTER 1 (Boyle 1673)
+
+Opened: `EVIDENCE.md` REPORT 6.1 section R4 (line 9925 onward, the ch. 1 text read in this session) and the ch. 1 ledger rows L-B21 and L-B22. Boyle was not read again.
+- Lavoisier's account of Boyle (Mém. p. 352, IMG): "essayé de calciner du plomb & de l'étain dans des vaisseaux de verre, scellés hermétiquement"; "calciner en effet, du moins en partie"; "chaux ... de quelques grains plus pesantes que le métal employé"; conclusion: fire matter through the glass. He names the source "son Traité de la pesanteur de la flamme & du feu".
+- Ch. 1 on the same trials (R4): sealed trials FF IV, V, VII, VIII and PG I to III; FF IV 8 oz tin, gain "twenty-three Grains and better" (23 gr in 3840 gr = 0,60 %, with the ch. 1 assumption 1 oz = 480 gr); FF V 2 oz tin, 12 gr (1,25 %); FF VII 4 oz lead, "somewhat above" 13 gr (about 0,68 %); the retort is opened after cooling in FF IV (R4 states this for FF IV only; for FF V and VII it does not state it); **no weighing of the sealed vessel before opening in any reported trial (ch. 1 FLAG 5)**; the conclusion is "by the Operation of the Fire on the Metal" (FF V, IMG) and flame "arrested, and in good measure fixt" (PG II, OCR). Boyle's fire was "kindled Coals" in FF V and VII; Lavoisier says "le feu des charbons, comme l'a fait Boyle" (p. 353): the two agree on charcoal.
+- Where Lavoisier and ch. 1 agree: Boyle's gains are reported as a gain of the calx against the metal; Lavoisier reports no weighing of a sealed vessel by Boyle either; the extract in Rozier's Journal says so in words: Boyle "avoit négligé de peser le vaisseau avant de l'ouvrir" (p. 451, IMG; the Mém. pp. 351 to 367 do not contain this sentence, OCR search "négligé": no hit). That statement agrees with ch. 1 FLAG 5. The weighing of the whole sealed vessel before opening is, on both accounts, Lavoisier's addition (Mém. p. 352: "d'y ajouter toutes les circonstances").
+- Where they differ in size: Lavoisier's gains of the tin are 3,12 gr in 4608 gr (0,068 %) and 10,00 gr in 4608 gr (0,217 %) (8 onces of 576 gr, the ratio implied in the memoir; script). Boyle's sealed tin gains in ch. 1 are 0,60 % (FF IV) and 1,25 % (FF V). The units differ (Paris poids de marc against ch. 1's assumed 480 gr to the ounce), and the fractions differ by 2,8 times (0,60 / 0,217) to 18 times (1,25 / 0,068); the memoir does not compare the numbers.
+- Boyle's own tract is not named in the Opuscules (Part 1 names Boyle in Ch. II for the "air artificiel" and for the diminishing of air by burning sulphur, amber, camphor; section 8.5).
+
+## 7. RESULTS: weighings of Mem. 1774 in one table (sums in grains from the implied ratio 72 gr/gros, 576 gr/once; grain values as printed; every row matches in `recompute_1774.py`)
+
+| step | Exp. 1 (43 in3 retort) | Exp. 2 (about 250 in3 retort) |
+|---|---|---|
+| tin before | 8.0.0 | 8.0.0 |
+| retort alone | 5.2.2,50 | 12.6.51,75 |
+| tin + retort, open neck | 13.2.2,50 | 20.6.51,75 |
+| after heat-driven loss of air, sealed | 13.1.68,87 | 20.6.16,88 |
+| weight of air driven out | 5,63 gr (about 12 in3, about 2/7) | 34,87 gr |
+| sealed, after calcination, hot / unopened | 13.1.68,60 (hence -0,27 against sealed before) | 20.6.15,88 hot (-1,00); 20.6.18,50 next day (+1,62) |
+| after opening (air back) | 13.2.5,63 | 20.6.61,81 |
+| gain of whole on opening | 3,13 gr | 10,06 gr |
+| tin + calx separated | 8.0.3,12 (gain 3,12) | 8.0.10,00 (gain 10,00) |
+| proof total of all pieces | 13.2.5,62 (gain 3,12) | 20.6.61,62 (gain 9,87) |
+| air in the vessel | 43 x 0,48 = 20,64 (printed ~21) | 250 x 0,48 = 120 |
+| air in the vessel while heated | 15 1/3 | 85,13 |
+| absorbed fraction | "un cinquième environ" (3,12/15 1/3 = 0,203) | "entre un huitième & un neuvième" (10,00/85,13 = 0,117) |
+| heating | 10 h 45 start, fusion at 10 h 52, stopped after 1 h 10 | 6 h 15 start, fusion complete 7 h 15, stopped 8 h 45 |
+| calcination date | 14 February 1774 (journal) | not stated |
+
+**Precision (rule A, "Uncertainty"):** no printed sensitivity of the balance in the Mém. ("none printed"; only "huit & dix livres" capacity and the maker). Rozier's extract states "à moins d'un grain" under a load of 3 or 4 livres (section 12); the Mém. Exp. 2 sealed readings (-1,00 and +1,62 gr) lie outside "moins d'un grain". Printed statements on error: p. 357 "peut être regardée comme nulle ... d'autres causes d'incertitude & d'erreur"; p. 355 on thick glass: "la balance moins sensible ... une nouvelle source d'incertitude & d'erreur"; p. 365 "elles laissent encore beaucoup à désirer". Pan-to-pan differences of each weighing are printed in the tables of section 4 and checked in `recompute_1774.py` (examples: Exp. 1 p. 355, pans 67,00 and 70,50 differ by 3,50 gr, pans 68,00 and 70,00 by 2,00 gr; p. 359, 37,75 and 37,25 by 0,50 gr; Exp. 2, 16,50 and 17,25 by 0,75 gr, 62,00 and 61,00 by 1,00 gr, 19,50 and 17,50 by 2,00 gr, 49,75 and 53,50 by 3,75 gr); these are my arithmetic on printed values, not Lavoisier's statement. Lavoisier's own sealed variations in Exp. 2: -1,00 / +1,62. The gain of Exp. 1 (3,13) is 11.6 times the sealed -0,27 and the gain of Exp. 2 (10,06) is 6.2 times the sealed 1,62.
+
+## 8. OPUSCULES PHYSIQUES ET CHIMIQUES, tome premier (1774) (scan `b30515518`)
+
+### 8.1 The book as printed
+- Title page (IMG, leaf 7 region; checked earlier): "OPUSCULES PHYSIQUES ET CHIMIQUES. Par M. LAVOISIER ... TOME PREMIER ... A PARIS, Chez Durand, neveu ... M.DCC.LXXIV." Printing: first printing, 1774. Scan: archive.org `b30515518` (OCR text and page images).
+- Leaf rule: leaf = printed page + 40, tested on the images for pp. 16, 25 (leaves 56, 65); pp. 283 to 295 (leaves 323 to 335; all 13 pages viewed; leaves 326, 327, 328, 331, 332 were viewed in full in the repair pass) and for the pages of the commissioners' report pp. 358, 370, 371, 374 to 378 (leaves 398, 410, 411, 414 to 418). The page_numbers.json has no printed numbers after p. 279; the rule +40 holds on every page checked after p. 279, so it is not only an extrapolation.
+- Structure (table of chapters, OCR of the printed table; one page seen on the image): "Première partie. Précis historique sur les émanations élastiques qui se dégagent des corps pendant la combustion, pendant la fermentation, & pendant les effervescences" (Introduction, then chapters I to XIX; Ch. XIX, "Appendix sur l'air fixe, par M. Baumé", begins on p. 176, OCR; Part 1 ends a few pages later, the exact page not read); "Seconde partie" (Nouvelles recherches sur l'existence d'un fluide élastique fixé dans quelques substances, &c.; chapters I to ..., ends at p. 352 "Fin de la seconde Partie"); then "Extrait des registres de l'Académie royale des sciences, du 7 décembre 1773" (the "Rapport", pp. 353 to 376); then the Table des matières (from p. 377).
+- Ch. V of Part 2 (pp. 256 to 281, "calcination" and "réductions") and Ch. VI (pp. 282 to 295) "De la combinaison du fluide élastique avec les substances métalliques, par la calcination" (table of chapters, OCR). I read Ch. VI on the images, all 13 pages 283 to 295. **Ch. V (pp. 256 to 281, reduction of minium and litharge in the Hales apparatus) was not viewed on the page images.** For Ch. V I used only the OCR searches of section 8.3 (no "hermétiquement", no "scellé" in the whole book) and the table of chapters; its content is not reported here and is not used for the verdicts (it is about reduction, not calcination).
+- Printed ratio of the units of weight: not found. A search of the Opuscules OCR for "72 grains", "576", "poids de marc", "gros vaut" finds nothing. The ratio 1 gros = 72 grains stays implied (see section 3).
+- The date of the preface: the Avertissement (read in OCR and on the title leaves earlier) is not dated by me; Hist. 1774 p. 71 says (IMG) "M. Lavoisier a publié au commencement de 1774, un Ouvrage intitulé, Opuscules physiques & chimiques". The Mém. p. 351 says "au commencement de cette année" for the Mém. text read in 1774.
+
+### 8.2 Where the claim of the row `A:Lavoisier:P1.R1` is, tested
+The row: lead or tin calcined with a burning glass under a bell jar over water or mercury; "le volume de l'air diminue d'un vingtième environ ... & que le poids du métal se trouve augmenté d'une quantité à peu près égale à celle de l'air détruit ou absorbé".
+
+- Where it is: **Mém. 1774 p. 351 (IMG)**, as a summary by Lavoisier of "les chapitres V & VI" of the Opuscules. Verdict on the location: **confirmed IMG**. The sentence is not in the Opuscules in these words (OCR search of the Opuscules for "vingti": three hits. One is Exp. IV of Ch. VI, p. 290 (IMG), "précisément d'un vingtième". One is in an earlier chapter, about an increase of the volume of air over water, "environ d'un vingtième" (OCR, context not read, not about calcination). One is "la vingtième partie" in the phosphorus experiments (OCR). The phrase "d'une quantité à peu près égale à celle de l'air" does not occur in the Opuscules text I searched).
+- What the Opuscules print for each metal and each vessel (page images, Ch. VI):
+
+| Exp. | metal, mass | vessel | result as printed | page, label |
+|---|---|---|---|---|
+| I | lead, 3 gros ("de plomb en lames roulées"), burning glass of Tschirnhaus, 33 pouces diameter, plus a second lens | crystal bell jar inverted in water (fig. 8) | air volume decreased "7 pouces cubes environ"; lead lost "près d'un demi-grain de son poids"; "il y auroit eu une augmentation de plusieurs grains" if the vapours (the yellow flowers) were weighed with the lead | pp. 283 to 285 (IMG pp. 283, 284, 285) |
+| II | tin, 2 gros | same apparatus | calcination "plus difficile encore que celle du plomb"; run of 20 minutes; "une diminution insensible dans le volume de l'air"; tin "avoit augmenté d'un huitième de grain environ" | p. 285 (IMG) |
+| III | alloy of equal parts of lead and tin, 2 gros | bell jar "tout au plus" half the capacity of the bell of Exp. I, "5 pouces 1/2 de diamètre"; the oil on the water is mentioned (p. 287) | run of 20 minutes; much white smoke, part on the top of the bell, part on the surface of the oil; "il y avoit même des espèces de végétation à la surface"; decrease "de 5 à 6 pouces cubes" of air; "la cloche contenoit une grande quantité de fleurs"; the button of tin and lead "étoit diminué de 4 grains"; most of the alloy still malleable and metallic | p. 286 (IMG leaf 326) |
+| IV | lead, 3 gros, in a hollowed sandstone | crystal "cucurbite" without beak over **mercury**, 80 livres of mercury in a terrine; one lens only; about 1 pouce from the true focus | exposure 1 h 45 min (about 1 h 15 min of real effect, clouds); the mercury rose "2 lignes & demie"; cucurbite diameter "4 pouces 8/10"; absorbed air "3 pouces 3/4"; lead after: "3 gros 1 grain 3/4"; yellow vapours on the walls "3/4 de grain environ"; total gain of weight "2 grains 1/2 environ, c'est-à-dire de 2/3 de grain par chaque pouce d'air"; "la quantité de l'absorbtion est assez exactement proportionnelle à l'augmentation du poids de la chaux métallique"; volume of the cucurbite "75 pouces cubiques; d'où il suit que l'absorbtion a été précisément d'un vingtième" | pp. 288 to 290 (IMG pp. 288, 289, 290) |
+| V to VII | V: the residual air of Exp. IV, a candle introduced at once; VI: the same air shaken with lime water; VII: 4 onces of iron filings, moistened, under a bell of about 200 pouces cubes (wet way) | | V: the candle burned "assez bien dans le premier instant", then languished and went out in about a minute (p. 291); VI: lime water "un petit coup d'oeil louche presqu'imperceptible", no precipitation (p. 291); VII: absorption 6 or 8 pouces cubes after 8 days, 15 after 15 days, 36 after a month, about 50 after two months, then no further change at seven months (p. 292) | pp. 291 to 292 (IMG leaves 331, 332) |
+
+- Lavoisier's own two worries after Exp. I to III (p. 287, IMG): "1°. Parce que la surface de l'huile renfermée sous la cloche se trouvant exposée à un dégré de chaleur assez considérable, il étoit possible qu'elle produisît de l'air pendant la calcination, ou qu'elle en abforbât. 2°. Parce que la chaleur du foyer étant trop violente, elle volatilisoit le plomb & l'étain, à mesure qu'ils se calcinoient, de sorte que je ne pouvois obtenir aucun résultat fixe sur l'augmentation de pesanteur de ces métaux." Exp. IV was designed to remove both (mercury in place of the water and oil, pp. 287 to 288).
+- Recomputation (`recompute_opuscules.py`, prints PASS): 3 gros = 216 gr; 3 gros 1 3/4 gr = 217,75 gr; plus 3/4 gr of vapour gives a gain of 5/2 gr; 5/2 divided by 15/4 pouces cubes = 2/3 gr per pouce cube (matches the printed "2/3"); 75/20 = 15/4 (matches "précisément d'un vingtième"); the geometry of the printed diameter (4,8 pouces) and rise (2,5 lignes) gives 3,77 pouces cubes against 3,75 printed. Gain of Exp. IV: 5/432 = 1,157 % of the lead; gain of Exp. II tin: 1/1152 = 0,087 % of the tin.
+- **Verdict P1.R1: differs in part.**
+  1. The vingtième is printed in the Opuscules **for lead over mercury (Exp. IV)** and for no other experiment.
+  2. For **tin** (Exp. II) the Opuscules print "une diminution insensible" of the air and a gain of about 1/8 gr in 2 gros (144 gr, 0,087 %). The memoir's "plomb ou étain ... d'un vingtième environ" holds for lead only.
+  3. The Opuscules say the absorption is "assez exactement proportionnelle" (Exp. IV, p. 290, IMG) and "à-peu-près proportionnelle" (conclusion 3, p. 293, IMG) to the increase of weight: a proportion between a volume and a weight. The memoir's "d'une quantité à peu près égale à celle de l'air détruit ou absorbé" is an equality of two weights. In the Opuscules the air absorbed is not weighed. With the weight of air that Lavoisier gives in the memoir (0,48 gr per pouce cube, Mém. p. 364), 3 3/4 pouces cubes of air weigh 1,8 gr; the printed gain is 2 1/2 gr; the ratio is 25/18 = 1,39 (my computation; the weight 0,48 is from 1777/1778, not from the Opuscules). So the Opuscules' own figures give a gain 39 % above the weight of ordinary air of the same volume, which is not "à peu près égale".
+  4. The vessel: burning glass under a glass bell over water (Exp. I to III) and a glass cucurbite over mercury (Exp. IV). No sealed retort.
+
+### 8.3 Is a sealed retort in the Opuscules? No. The prediction is.
+- Not found: no experiment with a sealed vessel of any kind in Part 2 Ch. V or VI (OCR search of the whole book, run again in the repair pass after removing the hyphenation marks and accepting long-s variants: "hermétiq": 0 hits; "scell" and "fcell": 0 hits; "vaisseaux fermés": 3 hits in the text, for the distillation of lime in a stoneware retort in Part 1, for lime "calcinée dans les vaisseaux fermés" in the Part 1 account of de Smeth, and in the index entry "Elles ne peuvent avoir lieu dans des vaisseaux fermés exactement & privés d'air").
+- The conclusions of Ch. VI (IMG, pp. 293 to 294), five items, then two further consequences:
+  - 1° (IMG pp. 292 to 293): "Que la calcination des métaux, lorsqu'ils sont renfermés [p. 293:] dans une portion d'air contenue sous une cloche de verre, ne se fait pas, à beaucoup près, avec autant de facilité qu'à l'air libre." (the words after "renfermés" are on p. 293, IMG).
+  - 2°: "Que cette calcination même a des bornes; c'est-à-dire, que lorsqu'une certaine portion de métal a été réduite en chaux dans une quantité donnée d'air, il n'est plus possible de porter au-delà la calcination dans le même air."
+  - 3°: "Qu'à mesure que la calcination s'opère, il y a une diminution dans le volume de l'air, & que cette diminution est à peu-près proportionnelle à l'augmentation de poids de métal."
+  - 4°: "Qu'en rapprochant ces faits de ceux rapportés dans le Chapitre précédent, il paroît prouvé qu'il se combine avec les métaux pendant leur calcination un fluide élastique qui se fixe, & que c'est à cette fixation qu'est dûe leur augmentation de poids."
+  - 5°: "Que plusieurs circonstances sembleroient porter à croire que tout l'air que nous respirons n'est pas propre à se fixer pour entrer dans la combinaison des chaux métalliques; mais qu'il existe dans l'atmosphère un fluide élastique particulier qui se trouve mêlé avec l'air, & que c'est au moment où la quantité de ce fluide contenue sous la cloche est épuisée, que la calcination ne peut plus avoir lieu." (p. 293 to 294)
+  - Then (p. 294, IMG): "Les Expériences, dont je viens de rendre compte, sembleroient encore conduire aux deux conséquences qui suivent: 1°. que la calcination des métaux ne peut avoir lieu dans des vaisseaux exactement fermés, ou au moins qu'elle ne peut y avoir lieu qu'en raison de la portion d'air fixable qui y est renfermée: 2°. que dans le cas où la calcination pourroit s'opérer dans des vaisseaux exactement fermés & privés d'air, elle devroit alors se faire sans augmentation de poids, & par conséquent avec des circonstances fort différentes de celles qui s'observent dans les calcinations faites dans l'air."
+  - translation (translation by the agent) of the two consequences: "(1) that the calcination of metals cannot take place in exactly closed vessels, or at least can take place there only by reason of the portion of fixable air that is enclosed in them; (2) that in the case where calcination could take place in exactly closed vessels deprived of air, it would then have to take place without increase of weight, and consequently with circumstances very different from those observed in calcinations made in the air."
+  - **What this shows (type D, 1774, first printing):** before the memoir of Nov. 1774 the Opuscules contain a **prediction** about closed vessels: calcination limited by the enclosed fixable air (matches the first conclusion of the memoir, "on ne peut calciner qu'une quantité déterminée d'étain dans une quantité donnée d'air") and, if it were possible with no air, no gain of weight. The prediction speaks of vessels "privés d'air" and does not state the weighing of a sealed vessel before opening. The weighing of the sealed vessel (H_air against H_fire, Mém. pp. 352 to 353) is not in the Opuscules.
+  - The next sentences (p. 294, IMG): "La suite d'Expériences que Messieurs Darcet & Rouelle ont annoncé dans un Mémoire inséré dans le Journal de Médecine du mois de Janvier dernier sur la calcination des métaux dans des vaisseaux de porcelaine exactement fermés, jettera sans doute une grande lumière sur cet objet. Peut-être cette calcination ne sera-t-elle qu'une simple privation de phlogistique dans le sens que Stalh l'entendoit. Quoi qu'il en soit, les Sçavans ne peuvent qu'attendre avec beaucoup d'impatience la publication de ces Expériences, & la réputation que ces deux Chymistes se sont justement acquise, répond suffisamment de l'exactitude qu'on doit en attendre." (pp. 294 to 295).
+  - translation: "The series of experiments that Messrs. Darcet and Rouelle announced in a memoir inserted in the Journal de Médecine of last January on the calcination of metals in exactly closed porcelain vessels will no doubt throw a great light on this subject. Perhaps this calcination will be only a simple privation of phlogiston in the sense in which Stahl understood it. Whatever it may be, the learned can only await with great impatience the publication of these experiments, and the reputation that these two chemists have justly acquired answers sufficiently for the exactness that one must expect of them."
+  - **Class:** Darcet and Rouelle: judgement in print and an input from others (the announcement of experiments on calcination in closed porcelain vessels, in the Journal de Médecine "du mois de Janvier dernier"). The year of that January is not printed. The book is dated 1774, but its chapters may have been written in 1773 (the commissioners' report of 7 Dec. 1773 is already attached to it), so the January may be 1773 or 1774; not decided. Stahl: judgement in print ("dans le sens que Stalh l'entendoit"). Not read: the Journal de Médecine. This is the most important input in the Opuscules for the origin of the sealed-vessel test: a closed-vessel calcination programme by Darcet and Rouelle was announced in print, in an issue of the Journal de Médecine of a January that the sentence does not date, and is mentioned in a book of 1774. Lavoisier's laboratory date of the first sealed experiment is 14 Feb. 1774 (Mém. p. 356). Whether the announcement is earlier than 14 Feb. 1774: not decidable here (the issue year is not printed and the day of publication of the Opuscules was not found).
+  - Note on the sequence: if the Opuscules appeared after 14 Feb. 1774 the prediction on p. 294 and the experiment of 14 Feb. 1774 are both in the same months; the memoir of Nov. 1774 does not name Darcet or Rouelle (OCR of pp. 351 to 367: no hit).
+
+### 8.4 The Nota on Priestley (IMG p. 295)
+- Quote (IMG): "Nota. Je n'avois point de connoissance des Expériences de M. Priestley, lorsque je me suis occupé de celles rapportées dans ce Chapitre. Il a observé comme moi & avant moi, ainsi qu'on l'a vu dans la première Partie de cet Ouvrage, qu'il y avoit une diminution dans le volume de l'air pendant la calcination des métaux: cette diminution, dans quelques Expériences, a été jusques au cinquième, même au quart du volume de l'air qu'il avoit employé. Quoique je me sois servi de la lentille la plus forte connue, je n'ai pu porter cette diminution au-delà d'un seizième par la voie sèche. Cette circonstance me porteroit à soupçonner que le fluide élastique fixable répandu dans l'air y est peut-être plus abondant dans un temps ou dans un lieu que dans un autre, qu'il se trouve mêlé dans une plus grande proportion avec l'air atmosphérique dans les lieux habités, dans nos laboratoires, &c. que dans les plaines, les jardins, & en général dans les endroits où l'air est perpétuellement renouvellé. Au reste, M. Priestley s'est persuadé que la diminution du volume de l'air qu'il a observé venoit d'une surabondance de phlogistique qui lui étoit fourni par la calcination du métal, & il ne paroît pas avoir soupçonné que la calcination elle-même fût une absorbtion, une fixation du fluide élastique."
+- translation (translation by the agent): "I had no knowledge of the experiments of Mr. Priestley when I busied myself with those reported in this chapter. He observed, as I did and before me, as one saw in the first part of this work, that there was a decrease in the volume of the air during the calcination of metals: this decrease, in some experiments, went up to a fifth, even to a quarter of the volume of the air that he had used. Although I used the strongest lens known, I could not carry this decrease beyond a sixteenth by the dry way. This circumstance would lead me to suspect that the fixable elastic fluid spread in the air is perhaps more abundant at one time or one place than at another, that it is found mixed in a greater proportion with atmospheric air in inhabited places, in our laboratories, etc., than in the plains, the gardens, and in general in the places where the air is perpetually renewed. For the rest, Mr. Priestley convinced himself that the decrease of the volume of the air that he observed came from a superabundance of phlogiston supplied to it by the calcination of the metal, and he does not appear to have suspected that calcination itself was an absorption, a fixation of the elastic fluid."
+- Class: judgement in print (Priestley by name), type D, 1774, IMG. This is Lavoisier's own statement on priority and independence, in the book itself. It says "avant moi" for the observation of the decrease of volume, and "Je n'avois point de connoissance" for the experiments; it claims the interpretation (calcination is an absorption) for himself. I did not read Priestley (task rule).
+- The same book's Part 1 describes Priestley's calcination (Ch. XV, Art. VIII, pp. 141 to 143; IMG p. 142; OCR p. 143): "il suspendit des morceaux de plomb & d'étaim dans des volumes donnés d'air, & fit tomber dessus le foyer d'un verre ardent. L'air par cette opération, se trouva diminué d'un quart ... Soit que M. Priestley ait employé le plomb ou l'étaim dans cette expérience, l'air restant lui a toujours paru le même" (IMG p. 142); over mercury "l'air ne diminue que d'un cinquième au lieu de diminuer d'un quart" (OCR p. 143); "M. Priestley explique tous ces phénomènes par l'émanation du phlogistique" (OCR p. 143). So the Opuscules (printed in 1774) contain a description of Priestley's burning-glass calcination of lead and tin in air, with a decrease "d'un quart" over water. Class: use of work (the Précis historique is Lavoisier's summary of Priestley's published results) and judgement in print. Not read: Priestley's own text.
+
+### 8.5 Part 1 (Précis historique): each name, class, quote (all within 1774 first printing)
+| name | page | what Lavoisier says | label | class |
+|---|---|---|---|---|
+| Boyle | Ch. II, pp. 9 to 10 | The chapter is "De l'Air artificiel de Boyle"; it names "Continuatio novorum Experimentorum physico-mechanicorum de gravitate & elatere Aëris" (OCR). "Boyle ... il est des corps, tels que le soufre, l'ambre, le camphre, &c. qui diminuent le volume de l'air, dans lequel on les fait brûler"; "presque toutes les découvertes de ce genre, qu'on a coutume d'attribuer à Boyle, appartiennent à Van Helmont". Boyle's weight-of-fire book is **not named** in the Précis (OCR search "pesanteur de la flamme": no hit). | OCR | judgement in print |
+| Hales | Ch. III, p. 24 (text OCR; the page number from the neighbouring pages p. 23 and p. 25, the last viewed on the image) | "Tous les Physiciens de son temps pensoient que le feu se fixoit, se combinoit avec les métaux, & que c'étoit cette addition qui les réduisoit à l'état de chaux. M. Hales ne s'est point écarté de cette opinion; mais il a de plus avancé que l'air contribuoit à cet effet, & que c'étoit en partie à lui qu'étoit due l'augmentation de poids des chaux métalliques. Il fondoit cette opinion sur ce qu'ayant soumis 1922 grains de plomb à la distillation, il n'en avoit retiré que sept pouces d'air, tandis qu'une égale quantité de minium lui en avoit fourni 34." p. 25 (IMG): Hales ends the chapter saying that air is "le lien universel de la nature". | OCR (p. 24); IMG (p. 25) | judgement in print; use of work |
+| Boerhaave, Stahl | Ch. IV p. 26; Ch. V p. 31 | not read for this task (calcination not searched in these chapters) | not read | — |
+| Black | Ch. VII, pp. 42 to 43 | "M. Black soupçonnoit que l'air fixe contenu dans les alkalis s'unissoit aux métaux par la voie humide dans les précipitations métalliques, & que c'étoit à cette cause qu'on devoit rapporter l'augmentation de poids de ces précipités" | OCR | judgement in print |
+| Cavendish | Ch. X, pp. 57 to 59 | experiments on fixed air in alkalis; "la vapeur du charbon qui brûle occasionnoit une diminution notable dans le volume de l'air" (OCR p. 59); p. 57 read on the image (fixed air in alkalis, 5/12 and 7/12) | IMG p. 57; OCR p. 59 | judgement in print |
+| Meyer | Ch. XI, pp. 59 to 65 (quote pp. 62 to 63) | "la théorie de l'acidum pingue explique de la manière la plus naturelle & la plus simple l'augmentation de poids des chaux métalliques"; "c'est l'acidum pingue qui s'unit aux métaux par la calcination" | OCR | judgement in print |
+| de Smeth | Ch. XIV, pp. 86 to 108 | weights of quicklime and pyrophorus exposed to air; "c'est à l'eau seule qu'elle doit la plus grande partie de l'augmentation de poids" | OCR | judgement in print |
+| Priestley | Ch. XV, pp. 109 to 149; Art. VIII pp. 141 to 143 | lens calcination of lead and tin in air, decrease of a quarter (details in 8.4) | IMG p. 142 | judgement in print; use of work |
+| Macquer | 2 hits in the whole book (OCR): Rapport head p. 353 and the signatures p. 376 | named among the commissioners | OCR; IMG p. 376 | tie (commissioner) |
+| Rey, Béraud, Lomonosov, Bayen, Baumé (as maker) | not found | OCR search of the whole book: "Rey" 0 hits; "Béraud" 0; "Lomono" 0; "Bayen" 0; "Baumé" 5 hits (the author of Ch. XIX, an appendix on fixed air, and index entries; not read for calcination) | OCR | — |
+
+(Rule: a name is "found" only if I saw it. Names with a count of 0 on the OCR may still be present if the OCR damaged the word; the OCR of this book renders "Haies" for "Hales" and "Priefiley" for "Priestley", so the search used those variants. The first search was run on text that still had hyphenation marks and gave "Darcet: 0 hits"; the repair pass removed the marks and accepted OCR variants: "Darcet" appears as "Darcee" in the p. 294 sentence (OCR), and "Rey", "Béraud", "Lomonosov", "Bayen" stay at 0 hits.)
+
+### 8.6 The commissioners' report (Rapport fait à l'Académie, pp. 353 to 376; IMG for pp. 358, 370, 371, 374 to 376)
+- Printed head (OCR p. 353): "EXTRAIT DES REGISTRES DE L'ACADÉMIE ROYALE DES SCIENCES. Du 7 Décembre 1773. Nous avons examiné par ordre de l'Académie, M. de Trudaine, M. Macquer, M. Cadet & moi, le premier Volume d'un Ouvrage de M. Lavoisier, intitulé Opuscules Physiques et Chymiques." Signed (IMG p. 376): "Fait dans l'Académie des Sciences le 7 Décembre 1773. Signés, DE TRUDAINE, MACQUER, LE ROY & CADET." Certified: "Je certifie l'Extrait ci-dessus conforme à son Original & au Jugement de l'Académie. A Paris le **8** Décembre 1773. GRANDJEAN DE FOUCHY, Secrétaire perpétuel de l'Académie Royale des Sciences" (IMG; the OCR reads "3", the image reads 8). The reporter ("moi") is Le Roy (the fourth signature after Trudaine, Macquer, Cadet is Le Roy; so "moi" = Le Roy; inference from the text "M. de Trudaine, M. Macquer, M. Cadet & moi" and the four signatures).
+- On the calcination of metals (IMG pp. 370 to 371): "Les calcinations qu'il a faites du plomb, de l'étain & de l'alliage de ces deux métaux, au foyer du grand verre ardent, sous des récipiens plongés dans de l'eau ou du mercure, & disposés de manière à pouvoir mesurer la quantité d'air absorbé dans ces expériences, lui ont fait connoître qu'il y a, en effet, une diminution d'air sous le récipient, & qu'elle est assez proportionnée à la portion du métal qui a été calciné." and "que la calcination des métaux, sous des récipiens clos, n'a lieu que jusques à un certain point, & s'arrête ensuite sans pouvoir se continuer même à l'aide de la chaleur la plus violente & la plus soutenue" (p. 371 IMG). Also (OCR p. 370, IMG p. 370 head): reduction of the calx of a metal with charcoal in closed vessels, the fluid released "très-considérable & à-peu-près correspondante à la diminution du poids du métal réduit" (IMG p. 370).
+- Class: commissioners' judgement in print on the Opuscules: Trudaine, Macquer, Cadet, Le Roy (the commission names are the persons joined to Lavoisier by this report; class: judgement in print; tie by the Académie, not by correspondence). The report does not say "d'un vingtième" and does not mention a sealed vessel; "récipiens clos" means the bell jar standing in water or mercury.
+- Flag: the same report is reprinted in Rozier's Observations sur la physique (identifier `observationssur00dargoog`, OCR: "Ces expériences portent M. Lavoisier à croire que le fluide élastique se joint aux terres des métaux ..."); I did not read that reprint beyond locating it. The general index of the journal lists "Précis des opuscules physiques & chymiques; par M. Lavoisier, 1774, T. 3, p. 1?4" (OCR digit damaged).
+
+### 8.7 Verdict P2.R1 (the sealed tin; tested on the memoir images, Part A, and the Histoire)
+Row: "Tin sealed in a glass retort, weighed, heated, weighed again sealed (no change), then opened: air enters, and the gain in weight of the whole is equal to the gain in weight of the metal. Conclusion: the gain comes from a part of the air, not from fire through the glass (against Boyle P5)."
+- **Confirmed IMG, with these corrections and numbers** (full tables in sections 4 and 7):
+  1. Sealed vessel, weighed before and after the heating: Exp. 1 difference -0,27 gr ("peut être regardée comme nulle", p. 357); Exp. 2: -1,00 gr hot and +1,62 gr next day (p. 361). The sealed vessel is therefore not equal to the earlier weight in either direction by a fixed amount; the readings scatter over 2,62 gr in Exp. 2.
+  2. Opened: gain of the whole 3,13 gr (Exp. 1) and 10,06 gr (Exp. 2). Gain of tin plus calx: 3,12 gr (Exp. 1); 10,00 gr or 9,87 gr (Exp. 2). The memoir says "assez exactement égale" and this "equal" is between two weighings, not against a measured weight of the air absorbed.
+  3. The conclusion against Boyle is stated by Lavoisier in conclusion 3 (p. 364 to 365): the increase comes "ni de la matière du feu ni d'aucune matière extérieure à la cornue". The memoir does not repeat Boyle's weights or procedure.
+  4. The row says the gain of the metal "equals" the gain of the whole. Exp. 1: 3,12 against 3,13 gr; Exp. 2: 10,00 or 9,87 against 10,06. The row also says "tin sealed": the neck is first drawn to a capillary; the heat drives out a part of the air; the capillary is then sealed. The sealing is after the loss of 5,63 gr (Exp. 1) and 34,87 gr (Exp. 2) of air by heating.
+- The Histoire part (pp. 20 to 22, section 5) states "absolument aux dépens de l'air renfermé dans la cornue" and "le poids total n'avoit pas changé", words stronger than the memoir's.
+- **The extract printed in Rozier's Journal in Dec. 1774 (section 12) states the same result with no numbers and in stronger words than the printed memoir:** sealed vessels, weighed before and after calcination "n'ont pas présenté la plus légère différence de pesanteur"; the gain on opening "toujours ... exactement égale" to the gain of the metal weighed apart. The Mém. printed in 1778 gives -0,27 gr (Exp. 1) and -1,00 / +1,62 gr (Exp. 2) for the sealed vessel and "assez exactement égale" for the equality. So the row P2.R1 ("no change") matches the text of 1774; the figures of the memoir of 1778 show a spread of the sealed readings that is larger than "moins d'un grain" (the balance sensitivity that the extract states).
+
+## 9. THE SEALED NOTE OF 1 NOVEMBER 1772
+
+- Printed text found: **Oeuvres de Lavoisier, tome II (Mémoires de chimie et de physique), Paris, Imprimerie impériale, M DCCC LXII**, pp. 102 to 103 (IMG, leaves 108 and 109 of scan `bub_gb_PoBojwoQc-oC`; leaf = page + 6, tested on pp. 99, 102, 103). Edition: the Oeuvres, first printing of 1862 (not a reprint of the Mémoires). Not a document of 1772: it is a text written about 1792 (the editor's note says "paraît avoir été écrit en 1792", IMG p. 99) in which Lavoisier quotes the note. **Type R for the frame (written about 20 years after); the quoted note is a copy of a document of 1772 by the author (type D by content, not seen in its original).** The original sealed paper is not in any scan I used; the register of the Académie (procès-verbal) is not on archive.org as far as I found.
+- Title of the document, IMG p. 99 (Oeuvres II): "DÉTAILS HISTORIQUES SUR LA CAUSE DE L'AUGMENTATION DE POIDS QU'ACQUIÈRENT LES SUBSTANCES MÉTALLIQUES, LORSQU'ON LES CHAUFFE PENDANT LEUR EXPOSITION À L'AIR", footnote: "Mémoires de Lavoisier, t. II, p. 78" (the work that the footnote cites; its title page and year were not seen; not opened).
+- The framing text (IMG p. 103): "Je crus donc devoir déposer, le 1^er novembre 1772, l'écrit suivant, cacheté, entre les mains du secrétaire de l'Académie. Ce dépôt a été ouvert à la séance du **5 mai** suivant, et mention en a été faite en tête de l'écrit. Il était conçu en ces termes:"
+- The note (IMG p. 103), complete: "Il y a environ huit jours que j'ai découvert que le soufre, en brûlant, loin de perdre de son poids, en acquérait au contraire; c'est-à-dire que d'une livre de soufre on pouvait retirer beaucoup plus d'une livre d'acide vitriolique, abstraction faite de l'humidité de l'air; il en est de même du phosphore: cette augmentation de poids vient d'une quantité prodigieuse d'air qui se fixe pendant la combustion et qui se combine avec les vapeurs. Cette découverte, que j'ai constatée par des expériences que je regarde comme décisives, m'a fait penser que ce qui s'observait dans la combustion du soufre et du phosphore pouvait bien avoir lieu à l'égard de tous les corps qui acquièrent du poids par la combustion et la calcination; et je me suis persuadé que l'augmentation de poids des chaux métalliques tenait à la même cause. L'expérience a complétement confirmé mes conjectures; j'ai fait la réduction de la litharge dans des vaisseaux fermés, avec l'appareil de Hales, et j'ai observé qu'il se dégageait, au moment du passage de la chaux en métal, une quantité considérable d'air, et que cet air formait un volume mille fois plus grand que la quantité de litharge employée. Cette découverte me paraissant une des plus intéressantes de celles qui aient été faites depuis Stahl, j'ai cru devoir m'en assurer la propriété, en faisant le présent dépôt entre les mains du secrétaire de l'Académie, pour demeurer secret jusqu'au moment où je publierai mes expériences. A Paris, ce 1^er novembre 1772. Signé Lavoisier."
+- translation (translation by the agent): "About eight days ago I discovered that sulphur, in burning, far from losing weight, gained weight on the contrary; that is, from one pound of sulphur one could draw much more than one pound of vitriolic acid, setting aside the humidity of the air; the same is true of phosphorus: this increase of weight comes from a prodigious quantity of air which fixes itself during combustion and which combines with the vapours. This discovery, which I established by experiments that I regard as decisive, made me think that what was observed in the combustion of sulphur and phosphorus could well take place in all the bodies that gain weight by combustion and calcination; and I convinced myself that the increase of weight of metallic calxes came from the same cause. Experiment has completely confirmed my conjectures; I made the reduction of litharge in closed vessels, with the apparatus of Hales, and I observed that at the moment of the passage from calx to metal a considerable quantity of air was released, and that this air formed a volume a thousand times greater than the quantity of litharge used. This discovery appearing to me one of the most interesting made since Stahl, I thought I ought to secure the property of it by making the present deposit in the hands of the secretary of the Académie, to remain secret until the moment when I publish my experiments."
+- **What the note contains and does not contain (checked on the image):** sulphur and phosphorus gain weight in burning; the conjecture that the increase of weight of metal calxes has the same cause; the reduction of litharge "dans des vaisseaux fermés, avec l'appareil de Hales" gave a volume of air "mille fois plus grand" than the litharge. **No sealed-vessel calcination of tin or of any metal; no weighing of a sealed vessel; no mention of Boyle, Rey, Priestley.** "Vaisseaux fermés" in the note of 1772 means the closed apparatus for collecting gas in the reduction of litharge, a different operation from the sealed retort of 1774. The note says "conjectures" for the metals. The word "complétement confirmé" refers to the litharge experiment.
+- **Dates:** deposit "le 1er novembre 1772" (the note is dated at its foot "A Paris, ce 1^er novembre 1772", IMG); opened "à la séance du 5 mai suivant" (Lavoisier, about 1792; the year is not printed, the sense is 5 May 1773; the day "5 mai" is read on the image; not checked in the register). Earlier deposit: "celle que j'avais déposée à l'Académie le [20] octobre précédent, sur la combustion du phosphore" (Oeuvres II p. 104, OCR; the OCR reads the day as "ao", taken as 20; not seen on the image). Flag: Lavoisier writes this in the 1790s, with a priority purpose ("m'en assurer la propriété"); the same paragraph says "J'étais jeune ... j'étais avide de gloire", "J'ignorais alors ce que Jean Rey avait écrit en 1630" (IMG p. 102).
+- Flag on the 1792 text, p. 102 (IMG): "Tel était l'état des connaissances, lorsqu'une suite d'expériences, entreprises en 1772, sur les différentes espèces d'air ... me firent connaître d'une manière démonstrative quelle était la cause de l'augmentation de poids qu'acquièrent les métaux lorsqu'on les expose à l'action du feu." The same text names "Guyton-Morveau" and his "Digressions académiques" (IMG p. 102) and, on p. 101 (IMG), writes of "Boyle ... son Traité de la pesanteur de la flamme et du feu, publié en 1670, c'est-à-dire quarante ans environ après la publication de l'ouvrage de Jean Rey", who "soutenait encore, à cette époque, que l'augmentation de poids qu'éprouvaient les métaux en s'oxydant était due à la fixation du feu". **Flags:** (a) the date "1670" is as printed; chapter 1 of this book works from Boyle's tract of 1673 (the date is not checked here); (b) the 1862 print of this text of about 1792 uses "oxydes", "oxydation", "s'oxydant" (IMG pp. 101 to 102), words of the nomenclature after 1787; they are in the Oeuvres text, not in the memoir of 1774 and not in the note of 1772; (c) the same page names Lemery and Charras as earlier explainers (fire corpuscles; acids of wood and charcoal), judgement in print, type R.
+- Searches that found nothing (rule: record "not found"):
+  - Histoire de l'Académie 1772, first part (`histoiredelacad72hist`, OCR): Lavoisier named once, in the account of a voyage (sea-water densities, p. 89 to 90; OCR); no note, no deposit, no sulphur, no phosphorus.
+  - Histoire de l'Académie 1772, second part (`histoiredelacad722hist`, OCR): Lavoisier named 21 times; all hits are about the diamond (Mémoires on the destruction of the diamond by fire), the salts of sea-water and the purification by spirit of wine; no "pli cacheté", no weight gain of sulphur or phosphorus or metals; 0 hits for "augmentation de poids". The diamond account says "en vaisseaux fermés" in the sense of a closed retort for diamonds (OCR), unrelated.
+  - Histoire de l'Académie 1773 (`histoiredelacad73hist`, title page OCR "M DCC LXXVII"; OCR): the name Lavoisier gives 0 hits under every spelling variant I tried; no sealed note; "cacheté" 0 hits; I did not check the images. A zero count is an OCR result and not proof that the name is absent. Repair pass: the earlier search printed "avoif" hits that I did not print; they were printed now: all are the word "lavoit" / "l'avoit", not the name; Hist. 1773: 16 variant hits, 0 the name; Hist. 1772 (1): 9 variant hits, 1 the name (the sea-water article, about pp. 89 to 90). The images of Hist. 1773 were not checked.
+  - The Registres of the Académie (procès-verbaux, 1772 to 1774): not found online in the sources I tried; the dates of the deposit (1 Nov. 1772) and the opening (5 May) rest on Lavoisier's 1792 text only.
+
+## 10. THE HISTOIRE PARTS OF 1772 TO 1774, in brief
+
+| volume | scan | Lavoisier, calcination or air | label |
+|---|---|---|---|
+| Hist. 1772 (1) | `histoiredelacad72hist` | one hit: sea-water density article (pp. 89 to 90); nothing on weights of burning bodies | OCR |
+| Hist. 1772 (2) | `histoiredelacad722hist` | diamond memoirs, salts of sea-water: no calcination, no air weight | OCR |
+| Hist. 1773 | `histoiredelacad73hist` | 0 hits for the name | OCR |
+| Hist. 1774 | `histoiredelacad74hist` | pp. 20 to 22: the account of the memoir (section 5, IMG); pp. 71 to 78: the notice of the Opuscules (leaves 85 to 92; IMG for pp. 71 and 76, OCR for the rest) | IMG pp. 20 to 21, 71 and 76 |
+
+- **Hist. 1774 pp. 71 to 78 (the notice of the Opuscules).** The notice starts in the lower half of p. 71 (IMG, leaf 85) with "M. LAVOISIER a publié au commencement de 1774, un Ouvrage intitulé, Opuscules physiques & chimiques; l'objet de cet Ouvrage étoit d'examiner la nature & les propriétés de ces fluides aëriformes" (IMG p. 71; the year 1774 is legible; the text continues on p. 71 with Black and Macbride on fixed air). p. 76 (IMG): "C'est un fait reconnu depuis long-temps, comme nous l'avons dit ci-dessus en rendant compte d'un Mémoire de M. Lavoisier, que les substances métalliques exposées au feu, acquièrent une augmentation considérable de poids en se convertissant en chaux; & nous avons montré comment M. Lavoisier étoit parvenu à prouver que cette augmentation avoit pour cause l'air qui se combine pendant la calcination avec la terre métallique: ses Opuscules chimiques contiennent ses premières expériences sur cet objet." This sentence states that the Opuscules hold the first experiments on the subject and refers to the account of the memoir at pp. 20 to 22 of the same volume ("ci-dessus"). It gives no weights, no vingtième, no sealed retort; it describes the reduction of minium (6 onces and 6 gros of charcoal, 560 pouces cubes) and the combustion of phosphorus (1 grain for 16 to 18 pouces cubes; 1 grain gives 2 1/2 grains of acid; absorbed one fifth). Class: judgement in print by the Histoire. Author of the Histoire not signed in the pages read.
+- The Histoire part of 1774 does not name Priestley (OCR, 0 hits), Darcet (0), or Lomonosov (0). It names Béraud and Jean Rey once each at pp. 20 to 21 (section 5) and Boyle at p. 20.
+- A hit for Bayen in the same Hist. volume (OCR positions about 164 000): not read (another agent reads Bayen).
+
+## 11. THE EDITORS' NOTES IN THE OEUVRES (type H)
+
+Edition opened: Oeuvres de Lavoisier publiées par les soins de son excellence le Ministre de l'instruction publique et des cultes, **tome II, Mémoires de chimie et de physique, Paris, Imprimerie impériale, 1862** (scan `bub_gb_PoBojwoQc-oC`). The edition is a modern (1862) edition of the printed texts; the editors are not named on the pages I read. Notes found, with page and text:
+1. **p. 89 (OCR; page head "OPUSCULES PHYSIQUES ET CHIMIQUES"), editors' preface to the reproduction of the Histoire notice of the Opuscules:** "Le lecteur remarquerait sans peine une importante lacune dans l'exposé chronologique des travaux de Lavoisier, si l'on ne mentionnait ici la publication faite par lui d'un volume d'opuscules qui, livré aux savants dans une première édition au commencement de [1774], fut imprimé de nouveau dans les derniers moments de sa vie. On trouvera ailleurs cet ouvrage complet; mais il a paru nécessaire d'en donner ici une analyse exacte, et nous avons cru que la meilleure à reproduire était celle qui fait partie de l'Histoire de l'Académie, et qui a tous les caractères d'une appréciation à la fois impartiale et contemporaine." (footnote: "Histoire de l'Académie des sciences, année 177[4], p. 77".) The reproduced text is the Hist. 1774 pp. 72 to 78 notice (Oeuvres II pp. 89 to 98, OCR). The note says the Opuscules had "une première édition" at the start of 1774 and a new printing "dans les derniers moments de sa vie". Not checked: whether the "new printing" exists in the scans; I read only the 1774 printing.
+2. **p. 99 (IMG), "NOTE DE L'ÉDITEUR":** "On trouvera un sérieux intérêt à comparer l'analyse qui précède avec le document suivant, qui, publié après la mort de Lavoisier, jette le plus grand jour sur la situation des esprits à cette date critique où sa théorie lui est apparue pour la première fois. Ce document paraît avoir été écrit en 1792." (translation by the agent: "One will find serious interest in comparing the analysis that precedes with the following document, which, published after Lavoisier's death, throws the greatest light on the state of minds at that critical date when his theory first appeared to him. This document appears to have been written in 1792.") Class: H; it dates the text about the sealed note to 1792 ("paraît"), which is a historian's inference and not a printed date.
+3. **p. 105, head note of the memoir of 1774 (OCR; footnote):** "Mémoire lu à la rentrée publique de la Saint-Martin 1774. Remis le 10 mai 1777. (Mémoires de l'Académie des sciences, année 1774, p. 351.)" The Oeuvres reprint carries the two dates of the margin of the Mém. p. 351 and cites the source printing. The Oeuvres text of the memoir (pp. 105 to 123, OCR) follows the Mém. text: the words "huit onces de plomb ou d'étain" (Oeuvres p. 107, OCR) are in the Mém. at pp. 353 to 354 (IMG) too, and both say that lead and tin were cast in cylinders, although only tin experiments are reported with figures. Not compared line by line.
+4. The editors name the memoir of 1774 and the Opuscules in the order of the "Table" of volume II (Mémoires on the diamond; Opuscules analysis; "Détails historiques"; the memoir on the calcination of tin): the editors put the 1792 text between the analysis of the Opuscules and the memoir of 1774.
+- Not found: an editors' note on the sealed vessel experiment itself (no note on the weighing of the sealed retort), checked on the OCR pages 105 to 123 for the word "Note" (3 hits in the volume, none inside the memoir).
+
+## 12. THE ROZIER JOURNAL EXTRACT (Observations sur la physique, Dec. 1774)
+
+### 12.1 Where it is
+- Source: Rozier, "Observations sur la physique, sur l'histoire naturelle et sur les arts", Tome IV, Part. II, **Décembre 1774** (running head of p. 449 reads "Tome IV, Part. II. Décembre 1774", IMG). Scan: archive.org `observationssur07unkngoog` (a Google scan; page_numbers.json: leaf = printed page + 38; pages 448 to 453 = leaves 486 to 491, all viewed). The general table of the Journal (scan `observationssur04rozigoog`, OCR) lists the memoir and the letter ("T. 4 ... p. 44?" and "p. 451", digits damaged in the OCR).
+- Found in the repair pass. The first search failed because it looked for a lower-case title; the body title is in capitals and the OCR reads "Calcination des métaux dans les vaiffeaux fermés".
+- The pages: p. 448 title and first lines; pp. 449 to 451 text; p. 451 ends with the sentence on the air as a "mixte"; p. 452 Lavoisier's letter and note; pp. 452 to 453 Beccaria's letter; p. 453 begins the Cigna passage.
+- Title (IMG p. 448): "MÉMOIRE Sur la Calcination des Métaux dans les vaisseaux fermés, & sur la cause de l'augmentation de poids qu'ils acquièrent pendant cette opération; Lu par M. LAVOISIER, de l'Académie Royale des Sciences à la Séance publique de la même Académie, le 12 Novembre 1774 (1)." The title says "des Métaux", not "de l'Étain" as in the Mém. 1778.
+- Footnote 1 (IMG p. 448): "Ce Mémoire n'est qu'un extrait très-abrégé d'un Ouvrage beaucoup plus considérable, dont l'Auteur est occupé. Les circonstances l'ayant obligé de se resserrer dans des bornes très-étroites, il s'est vu forcé de supprimer tous les détails, quelqu'essentiels qu'ils fussent. Il se croit en conséquence obligé de prévenir le Public, que les expériences telles qu'elles sont énoncées dans cet Extrait, sont dangereuses, &, à la rigueur, impossibles. L'objet de cette déclaration est 1°. de mettre l'Auteur à l'abri des reproches qu'on pourroit lui faire d'avoir omis des circonstances nécessaires; 2°. de tenir ceux qui voudront répéter ces expériences en garde contre le danger des explosions." translation (translation by the agent): "This memoir is only a very abridged extract of a much more considerable work, with which the author is occupied. The circumstances having obliged him to confine himself within very narrow bounds, he saw himself forced to suppress all the details, however essential they were. He thinks himself in consequence obliged to warn the public that the experiments as stated in this extract are dangerous and, strictly, impossible. The purpose of this declaration is 1st to shelter the author from the reproaches that one could make to him of having omitted necessary circumstances; 2nd to put those who will want to repeat these experiments on their guard against the danger of explosions." Type D, 1774. The note speaks of "l'Auteur" in the third person; whether Lavoisier or Rozier wrote it is not stated.
+- Type of the text: a printed extract of the same year as the reading, 2.5 years before the date "Remis le 10 Mai 1777" of the printed Mém.
+
+### 12.2 What the extract says (IMG pp. 448 to 451)
+1. Opening (IMG p. 449): the same sentence as Mém. p. 351 on the vingtième and on the weight "à peu près égale à celle de l'air détruit ou absorbé"; then the inference that a portion of air "ou d'une matière quelconque contenue dans l'air" combines with the metals; the effervescence of the calxes; Boyle's "Traité de la Pesanteur de la Flamme & du Feu", "des vaisseaux de verre scellés hermétiquement", "de quelques grains plus pesantes".
+2. The two predictions (IMG pp. 449 to 450): the same two as Mém. pp. 352 to 353: "son poids doit se trouver augmenté de toute la quantité de matière du feu", against "le vaisseau ne doit point être plus pesant après la calcination qu'auparavant; il doit seulement se trouver en partie vuide d'air; & ce n'est qu'au moment où la portion d'air manquant sera rentrée, que l'augmentation de poids du vaisseau devra avoir lieu."
+3. Method (IMG p. 450): "j'ai coulé d'une part en petits lingots une quantité suffisante de plomb & d'étain; j'ai préparé de l'autre un certain nombre de cornues de verre blanc de différentes capacités: j'ai introduit dans chacune d'elles huit onces de plomb ou d'étain; puis je les ai scellées hermétiquement à la lampe d'Emailleur, & j'en ai déterminé le poids à l'aide d'une balance qui, chargée de trois ou quatre livres, trébuchoit sensiblement à moins d'un grain." The retorts were set on a charcoal furnace, warmed slowly, kept at a distance from the coals; "j'ai entretenu le plomb & l'étain en parfaite fusion pendant deux heures dans chacune des cornues".
+4. Observations (IMG pp. 450 to 451), "Premièrement" to "Cinquiémement":
+   - 1st: the lead or tin first covered itself with a dull skin; a grey-yellowish powder for tin, ash-coloured for lead, which sank; the powder increased for about one hour, then "la calcination a entièrement cessé d'avoir lieu" and the surface regained almost all its metallic lustre.
+   - 2nd: the quantity of powder "constamment plus considérable dans les grandes cornues que dans les petites, sans que cependant les quantités aient été proportionnelles à la capacité des cornues."
+   - 3rd: "dans toutes les expériences, les cornues pesées avec la plus scrupuleuse attention avant & après la calcination & le refroidissement, mais sans avoir été ouvertes, n'ont pas présenté la plus légère différence de pesanteur."
+   - 4th: on breaking the sealed point "on entendoit un sifflement long, occasionné par la rentrée de l'air extérieur", more rapid, stronger and longer in the large retorts than in the small.
+   - 5th: "ces mêmes cornues repesées après la rentrée de l'air, se sont toujours trouvées augmentées de poids: cette augmentation étoit assez exactement proportionnelle à la capacité de la cornue; & ce qui est très-remarquable, elle a toujours été exactement égale à l'augmentation de poids qu'avoit acquis le métal pesé séparément."
+5. Conclusion (IMG p. 451): "Il résulte bien évidemment de ces expériences, que l'augmentation de poids des métaux calcinés dans les vaisseaux fermés ne provient ni de la matière du feu, ni d'aucune matière extérieure à la cornue; que c'est de l'air seul contenu dans le vaisseau que le métal emprunte la substance qui en augmente le poids, & qui le convertit en chaux; enfin, que ce qui avoit trompé Boyle, c'est que dans toutes ses expériences il avoit négligé de peser le vaisseau avant de l'ouvrir, & il avoit attribué à la matière du feu une augmentation de poids qui venoit réellement de la portion extérieure, rentrée dans le vaisseau."
+6. Last paragraph (IMG p. 451): details reserved "pour nos Séances particulieres"; the experiments on the air that served for the calcination are passed over; "cet air ainsi dépouillé de sa partie fixable (je pourrois presque dire de la partie acide qu'il contenoit) ... est en quelque façon décomposé"; "l'air aussi pur qu'on puisse le supposer, dépouillé de toute humidité & de toute substance étrangère à son existence & à sa composition, loin d'être un être simple, un élément, comme on le pense communément, doit être rangé, au contraire, tout au moins dans la classe des mixtes, & peut-être même dans celle des composés." translation (translation by the agent): "this air thus stripped of its fixable part (I could almost say of the acid part that it contained) ... is in some way decomposed; ... the air as pure as one can suppose it, stripped of all humidity and of every substance foreign to its existence and its composition, far from being a simple being, an element, as one commonly thinks, must be ranked, on the contrary, at the least in the class of the mixts, and perhaps even in that of the compounds."
+
+### 12.3 Differences between the extract (Dec. 1774, IMG) and the memoir printed in 1778 (Mém. pp. 351 to 367, IMG and OCR)
+| point | Rozier extract, Dec. 1774 | Mém. printed 1778 |
+|---|---|---|
+| date given for the reading | "le 12 Novembre 1774" | "Lû à la rentrée publique de la S.t Martin 1774. Remis le 10 Mai 1777." |
+| title | "des Métaux" | "de l'Étain" |
+| metal | "huit onces de plomb ou d'étain"; lead and tin both "en parfaite fusion pendant deux heures" | the preparation says lead or tin; the experiments with figures are tin only (Exp. 1, Exp. 2) |
+| sealing | sealed, then weighed | neck drawn to a capillary, air driven out by heat, then sealed; the air that left is weighed (5,63 gr; 34,87 gr) |
+| balance | "chargée de trois ou quatre livres, trébuchoit sensiblement à moins d'un grain" | capacity "huit & dix livres"; no sensitivity |
+| sealed vessel, weight after calcination | "n'ont pas présenté la plus légère différence de pesanteur" (no figure) | -0,27 gr (Exp. 1); -1,00 gr hot and +1,62 gr next day (Exp. 2); conclusion 3 also says "ne présentent aucune différence de pesanteur" |
+| gain on opening | "exactement égale à l'augmentation de poids ... du métal pesé séparément" | "assez exactement égale" (p. 365); 3,13 against 3,12 gr; 10,06 against 10,00 or 9,87 gr |
+| proportion to the capacity | gain of the vessel "assez exactement proportionnelle à la capacité de la cornue"; quantity of powder not proportional | quantity of calx not asserted proportional (p. 364); gains 3,13 gr in about 43 pouces cubes (0,0728 gr per pouce cube) and 10,06 gr in about 250 pouces cubes (0,0402 gr per pouce cube), ratio 1,81 (my computation from the printed round volumes "environ") |
+| Boyle | "il avoit négligé de peser le vaisseau avant de l'ouvrir" | not in pp. 351 to 367 (OCR search "négligé": no hit) |
+| danger | footnote: experiments "dangereuses, & à la rigueur, impossibles" | the Mém. says sealed vessels are dangerous and a "masque solide" is needed (OCR, p. 355) |
+| air as a mixture | "mixtes ... peut-être même ... composés" | same idea in the Mém. p. 366; then the announcement on the mercury calx and the statement that only the "portion salubre" combines with the metals (OCR); **the extract does not contain the mercury-calx announcement** |
+| Priestley | not in the extract text; named in Lavoisier's note of 12 Dec. 1774 (12.4) | no Priestley in pp. 351 to 367 (OCR) |
+| Beccaria | letter of Turin dated 12 Nov. 1774, printed after the extract (pp. 452 to 453) | letter inside the Mém., pp. 366 to 367, with Lavoisier's comment |
+
+Flag on the proportion: the extract says the gain of the vessel is "assez exactement proportionnelle à la capacité de la cornue". The memoir's figures give 0,0728 and 0,0402 gr per pouce cube, a ratio of 1,81. The proportion in the extract is not shown by the two experiments of the memoir. The extract does not say which experiments it covers ("dans toutes les expériences"); the figures behind it are not printed.
+
+### 12.4 Lavoisier's letter and note of 12 Dec. 1774 (IMG p. 452)
+- Title: "LETTRE Ecrite à l'Auteur de ce Recueil; Par M. LAVOISIER, de l'Académie des Sciences, après lui avoir envoyé le Mémoire qu'on vient de lire." Dated "Paris, le 12 Décembre 1774" (IMG; the second digit of the day is damaged and reads 2; 11 is not excluded).
+- Letter (IMG): he asks to print the note appended to his memoir "sur la Calcination des métaux sur les vaisseaux fermés"; "Il m'importe que le Public soit convaincu, le plutôt possible, que je n'ai point l'intention de m'approprier le travail d'autrui"; "Quoique l'expérience du Pere Beccaria diminue de quelque chose la nouveauté de mes expériences, je vous avouerai cependant que sa Lettre m'a fait un très-grand plaisir, & que j'ai été très-charmé de voir adopter & confirmer par un Physicien célèbre la théorie de l'augmentation de poids des chaux métalliques, que je crois avoir développée le premier, & qui me paroît maintenant aussi solidement établie qu'un fait puisse l'être en Physique & en Chymie." translation (translation by the agent): "It matters to me that the public be convinced, as soon as possible, that I have no intention of appropriating the work of another; ... Although Father Beccaria's experiment diminishes somewhat the novelty of my experiments, I confess nevertheless that his letter gave me very great pleasure, and that I was very charmed to see adopted and confirmed by a celebrated physicist the theory of the increase of weight of metallic calxes, which I believe I developed first, and which now seems to me as solidly established as a fact can be in physics and in chemistry."
+- Note (IMG p. 452): "Le Mémoire dont l'Académie vient d'entendre la lecture, a été rédigé il y a déjà plusieurs mois; & il a été paraphé par M. de Fouchy dès le 14 Avril dernier. Je ne connoissois alors que Boyle qui eût essayé de calciner des métaux dans les vaisseaux de verre scellés hermétiquement, dans la vue de déterminer quelle pouvoit être la cause de l'augmentation de poids qu'ils acquéroient pendant leur calcination; & que M. Priestley qui eût annoncé que la calcination dans les vaisseaux fermés avoit un terme au-delà duquel elle ne pouvoit plus avoir lieu. J'ai appris depuis par une Lettre du Pere Beccaria, qu'il avoit annoncé cette dernière vérité, il y a plus de quinze ans, & qu'il en étoit fait mention dans les Mémoires de l'Académie de Turin. Je m'empresse de rendre à ce Physicien célèbre, la justice qui lui est due; &, pour que le Public puisse apprécier ce qui lui appartient dans cette découverte, je vais transcrire ici, & la Lettre du Pere Beccaria & le Passage rapporté dans le tome II des Mémoires de Turin."
+  translation (translation by the agent): "The memoir that the Academy has just heard read was drafted several months ago, and it was initialled by M. de Fouchy as early as 14 April last. I then knew only Boyle as having tried to calcine metals in sealed glass vessels, with a view to determining what could be the cause of the increase of weight that they acquired during their calcination; and only Mr. Priestley as having announced that calcination in closed vessels had a term beyond which it could no longer take place. I have learned since, by a letter from Father Beccaria, that he had announced this last truth more than fifteen years ago, and that mention of it was made in the Memoirs of the Academy of Turin. I hasten to render to this celebrated physicist the justice that is due to him; and, so that the public can appreciate what belongs to him in this discovery, I shall transcribe here both the letter of Father Beccaria and the passage reported in volume II of the Memoirs of Turin."
+- What this note gives: (a) a date of lodging for the memoir: "paraphé par M. de Fouchy dès le 14 Avril dernier", that is 14 April 1774 (Lavoisier's words, printed in Dec. 1774; the register entry was not seen); (b) Lavoisier names **Boyle** (sealed glass) and **Priestley** (limit of calcination in closed vessels) as the only forerunners that he knew at that date, and **Beccaria** (letter; "plus de quinze ans") as one that he learned of later; (c) a priority claim: "la théorie ... que je crois avoir développée le premier". Class: Boyle and Priestley: judgement in print; Beccaria: tie by letter with a priority admission; Fouchy: tie (Académie). The Mémoires de Turin (Cigna) were not read.
+- The note names Priestley with a statement that is not the one of the Nota in the Opuscules (p. 295: Priestley saw the decrease of the air). Here: Priestley announced a limit of calcination in closed vessels. Priestley was not read; both statements are Lavoisier's account.
+
+### 12.5 Beccaria's letter in Rozier (IMG p. 453)
+- Heading: "Extrait d'une Lettre du Pere BECCARIA, écrite de Turin le 12 Novembre 1774, à M. LAVOISIER, de l'Académie des Sciences de Paris." The text equals the one printed in the Mém. pp. 366 to 367 (OCR): tin raclure in a strong sealed bottle, a thin skin of calx, flasks soldered on make the calx grow in proportion to their capacity, "la somme totale du poids ... reste le même". Then "Passage d'un Mémoire de M. CIGNA, imprimé dans le Recueil des Mémoires de l'Académie de Turin, page 176, tome II" (IMG p. 453, first lines only).
+- The letter carries the same date as the reading (12 Nov. 1774). It reached Paris after the reading and before the issue of Dec. 1774 went to the press.
+
+## 13. THE PRIORITY STORIES, tested only at the documents seen
+
+| story | what the documents seen say | label |
+|---|---|---|
+| "Lavoisier invented the sealed-vessel experiment" | Lavoisier himself attributes the sealed-vessel calcination of lead and tin to Boyle (Mém. p. 352, IMG) and says he repeats it "telles qu'elles ont été faites par Boyle" and adds the weighing; Beccaria's letter (12 Nov. 1774, Mém. p. 367, OCR) reports a sealed-bottle tin experiment "depuis très-long-temps"; Darcet and Rouelle announce closed porcelain vessels in the Journal de Médecine (Opuscules p. 294, IMG). What is new in the memoir by Lavoisier's own account is the weighing of the sealed vessel before opening (Mém. pp. 352 to 353, IMG). Chapter 1 (EVIDENCE.md REPORT 6.1 R4) reports no such weighing in Boyle's trials, and the extract in Rozier's Journal says in words that Boyle "avoit négligé de peser le vaisseau avant de l'ouvrir" (p. 451, IMG). | IMG |
+| "Lavoisier took the idea from Priestley in October 1774" | In the Opuscules of early 1774 Lavoisier prints (Nota, p. 295, IMG) that he did not know Priestley's experiments when he did the work of Ch. VI; his Part 1 (pp. 141 to 143) already summarises Priestley's burning-glass calcination, so Priestley's work was known to him as it was printed in the book of 1774. The memoir of 1774 (pp. 351 to 367) names no Priestley (OCR, 0 hits). The documents of October 1774 (the meeting with Priestley in Paris) were not read here. Statement: no document seen supports "October 1774" for the sealed-vessel idea. The prediction of closed vessels (Opuscules p. 294) is printed in 1774, the memoir was "paraphé" on 14 April 1774 by Lavoisier's own words in Rozier's Journal of Dec. 1774 (p. 452, IMG), and in the same note he names Priestley as a forerunner only for the limit of calcination in closed vessels, not for the sealed weighing. | IMG / OCR |
+| Rey | Lavoisier names Rey only in the text of about 1792 ("J'ignorais alors ce que Jean Rey avait écrit en 1630", Oeuvres II p. 102, IMG) and the Histoire 1774 names him at p. 20 as having explained the gain by air (with the dating "à la fin du XVIe siècle", flag). The Opuscules and the memoir of 1774 do not name Rey (OCR, 0 hits). | IMG |
+| Lomonosov | Not found in any source read (Opuscules OCR, Hist. 1774 OCR, Mém. pp. 351 to 367 OCR, Oeuvres II pp. 89 to 123 OCR search for "Lomono": 0 hits). | OCR |
+| Béraud | named only by the Histoire 1774 (p. 21, IMG). Not in the memoir. Not in the Opuscules (OCR). | IMG / OCR |
+
+## 14. CHAIN OF THE ARGUMENT (numbered; every step with the page)
+
+1. 1 Nov. 1772 (sealed note, Oeuvres II p. 103, IMG, quoted by Lavoisier in about 1792): sulphur and phosphorus gain weight in burning; conjecture that metal calxes gain weight by the same fixation of air; reduction of litharge in closed vessels with Hales's apparatus yields a volume of air about a thousand times that of the litharge.
+2. 7 Dec. 1773 (report, certified 8 Dec. 1773): the commissioners (Trudaine, Macquer, Cadet, Le Roy) report on the Opuscules; they record the proportional decrease of air and the limit of calcination in closed receivers (pp. 370 to 371, IMG).
+3. 1774 (Opuscules, title-page year; Part 2 Ch. VI, pp. 283 to 295, IMG): calcination of lead and tin under a bell with the burning glass; lead over mercury: absorption 1/20 of 75 pouces cubes and gain 2 1/2 gr (2/3 gr per pouce cube); tin: no sensible decrease; conclusion: a fixable elastic fluid combines with the metal and causes the gain; prediction that in closed vessels deprived of air the calcination would be without gain (p. 294). The day of publication is not found.
+4. 14 Feb. 1774 (laboratory date of the first sealed experiment, Mém. p. 356, IMG; the day printed in the memoir) and later in 1774: the sealed-retort tests of tin, 8 onces each, in a retort of about 43 pouces cubes (Exp. 1) and about 250 pouces cubes (Exp. 2); the neck is drawn to a capillary, the air is warmed and part leaves, the neck is sealed, the vessel is weighed (double pan), heated until the calcination stops, weighed again sealed, then opened and weighed (Mém. pp. 353 to 363, IMG). The memoir was "paraphé par M. de Fouchy dès le 14 Avril" 1774 (Lavoisier, Rozier p. 452, IMG; register not seen).
+5. Result of the sealed weighings: -0,27 gr (Exp. 1); -1,00 gr hot and +1,62 gr next day (Exp. 2). Result on opening: +3,13 gr and +10,06 gr; gain of the tin with its calx +3,12 gr and +10,00 gr (9,87 gr by the "Preuve" table).
+6. Conclusions (Mém. pp. 364 to 365, IMG): a fixed quantity of tin per quantity of air; more in a larger retort, proportion not yet asserted; no change of weight of the sealed retort, "ce qui prouve évidemment" that the gain comes "ni de la matière du feu ni d'aucune matière extérieure à la cornue"; the gain of the metal "assez exactement égale" to the air absorbed.
+7. 12 Nov. 1774 (letter of Beccaria, printed at Mém. p. 367, OCR): sealed bottle of tin filings, thin skin of calx, grows in proportion to the added capacity.
+8. 12 Nov. 1774 (reading at the public session; Rozier's Journal, Dec. 1774, p. 448, IMG): Mém. margin "Lû à la rentrée publique de la S.t Martin 1774"; "Remis le 10 Mai 1777"; printed 1778 (title page of the volume, IMG). Rozier's Journal prints the extract (pp. 448 to 451) and Lavoisier's letter of 12 Dec. 1774 with Beccaria's letter (pp. 452 to 453), IMG.
+9. 1777 text, p. 366 (IMG): the air of the atmosphere "n'est point un être simple"; announces the work on the mercury calx. This is the link to the next stage (other agent). The Dec. 1774 extract has the "mixtes ... composés" sentence (p. 451) and does not have the announcement on the mercury calx; that announcement is in the Mém. text only.
+
+## 15. INPUTS FROM OTHERS (summary table for the argument)
+
+| person | input as seen | class | where |
+|---|---|---|---|
+| Boyle (1673) | sealed retorts; gain by fire matter through the glass | judgement in print; use of work | Mém. p. 352 (IMG) |
+| Hales | air fixed in solid bodies; lead against minium distillation | judgement in print; use of work | Opuscules p. 24 (OCR), p. 25 (IMG); the "appareil de Hales" in the sealed note (Oeuvres II p. 103, IMG) |
+| Priestley | decrease of air in burning-glass calcination of lead and tin; explanation by phlogiston | judgement in print; use of work | Opuscules pp. 141 to 143 (IMG p. 142), Nota p. 295 (IMG) |
+| Darcet and Rouelle | announced experiments in closed porcelain vessels (Journal de Médecine) | judgement in print; input | Opuscules pp. 294 to 295 (IMG) |
+| Beccaria | letter 12 Nov. 1774; sealed tin experiment | tie by letter; use of work | Mém. p. 367 (OCR), p. 366 (IMG) |
+| Rey | cause of gain = air (as the Histoire says) | judgement in print | Hist. 1774 p. 20 (IMG); Oeuvres II p. 102 (IMG) |
+| Béraud | "tentèrent de l'expliquer par l'addition de l'air" (Hist.) | judgement in print | Hist. 1774 p. 21 (IMG) |
+| Trudaine, Macquer, Cadet, Le Roy | commissioners on the Opuscules | judgement in print; tie (Académie) | Opuscules pp. 353 to 376 (IMG pp. 370, 371, 376) |
+| Stahl | phlogiston theory | judgement in print | Hist. 1774 pp. 21 to 22; Opuscules p. 294 (IMG) |
+| Priestley (second input) | limit of calcination in closed vessels, as announced by Priestley (Lavoisier's account) | judgement in print | Rozier, Dec. 1774, p. 452 (IMG) |
+| Fouchy (secretary) | initialled the memoir on 14 April 1774 | tie (Académie); date by Lavoisier's words | Rozier p. 452 (IMG) |
+
+## 16. LEDGER ROWS (prefix L-S5-; the sheet order)
+
+### L-S5-1
+- claim: In the Mém. 1774 Lavoisier sums up the Opuscules: lead or tin calcined with the burning glass under a bell in water or mercury: air volume decreases about one twentieth and the metal gains weight "à peu près" the weight of the air absorbed.
+- class: —
+- source: Mém. Acad. 1774, p. 351
+- type: D
+- quote: "que lorsqu'on calcine au verre ardent du plomb ou de l'étain sous une cloche de verre, plongée dans de l'eau ou dans du mercure, le volume de l'air diminue d'un vingtième environ par l'effet de la calcination, & que le poids du métal se trouve augmenté d'une quantité à peu-près égale à celle de l'air détruit ou absorbé"
+- translation: "when lead or tin is calcined with the burning glass under a glass bell plunged in water or in mercury, the volume of the air decreases by about one twentieth by the effect of calcination, and the weight of the metal is found increased by a quantity about equal to that of the air destroyed or absorbed" (translation by the agent)
+- edition opened: first printing (Mémoires 1774, printed 1778), IMG
+- note: the vingtième and the numbers are in the Opuscules only for lead over mercury (L-S5-4).
+
+### L-S5-2
+- claim: Lavoisier describes Boyle's sealed-vessel result: calxes a few grains heavier than the metal; Boyle concluded that fire matter passes through the glass.
+- class: judgement in print
+- source: Mém. Acad. 1774, p. 352
+- type: D
+- quote: "ce célèbre Physicien avoit essayé de calciner du plomb & de l'étain dans des vaisseaux de verre, scellés hermétiquement ... les chaux qu'il avoit obtenues s'étoient trouvées de quelques grains plus pesantes que le métal employé"
+- translation: "this famous physicist had tried to calcine lead and tin in glass vessels sealed hermetically ... the calxes that he obtained were found a few grains heavier than the metal used" (translation by the agent)
+- edition opened: first printing, IMG
+- note: compare chapter 1, L-B21 and the flag 5 of REPORT 6.1: no weighing of a sealed vessel before opening in Boyle's reported trials; Lavoisier does not say Boyle weighed it either.
+
+### L-S5-3
+- claim: Lavoisier states two predictions before the experiment: fire matter gives a heavier sealed vessel after calcination; fixation of air gives an unchanged sealed vessel, a gain only when air enters.
+- class: —
+- source: Mém. Acad. 1774, pp. 352 to 353
+- type: D
+- quote: "si ... on détermine exactement le poids ... on repèse le même vaisseau après la calcination, avant de l'ouvrir, son poids doit se trouver augmenté de toute la quantité de matière du feu" ... "le vaisseau ne devra point être plus pesant après la calcination qu'auparavant ... ce n'est que du moment où la portion d'air manquante sera rentrée que l'augmentation de poids du vaisseau devra avoir lieu"
+- translation: "if the increase of weight of metals calcined in closed vessels is due, as Boyle thought, to the addition of the matter of flame and fire ... then, after the vessel with a known quantity of metal has been sealed hermetically and its weight determined exactly, and after calcination by charcoal fire, as Boyle did, the same vessel is weighed again before opening, its weight must be increased by the whole quantity of fire matter that enters during calcination ... if the increase is due to the fixation of air, the vessel must not be heavier after calcination than before; it must only be partly empty of air, and it is only at the moment when the missing portion of air re-enters that the increase of weight of the vessel will take place" (translation by the agent)
+- edition opened: first printing, IMG
+- note: the quote is shortened with "...", exact words in section 4 page map p. 352 to 353.
+
+### L-S5-4
+- claim: Opuscules Part 2 Ch. VI Exp. IV: lead (3 gros) in a crystal cucurbite over mercury, burning glass: absorption one twentieth of 75 pouces cubes; total gain 2 1/2 grains; 2/3 grain per pouce cube.
+- class: —
+- source: Opuscules 1774, pp. 289 to 290
+- type: D
+- quote: "l'augmentation totale du poids pendant la calcination avoit donc été de 2 grains 1/2 environ, c'est-à-dire de 2/3 de grain par chaque pouce d'air" ... "d'où il suit que l'absorbtion a été précisément d'un vingtiéme"
+- translation: "the total increase of weight during calcination had therefore been about 2 1/2 grains, that is 2/3 grain for each pouce of air ... whence it follows that the absorption was precisely one twentieth" (translation by the agent)
+- edition opened: first printing (1774), IMG
+- note: `recompute_opuscules.py` PASS: 5/2 gr, 2/3, 15/4 = 75/20; 25/18 times the weight of the same volume of air at 0,48 gr (value from Mém. p. 364).
+
+### L-S5-5
+- claim: In the Opuscules tin showed no sensible decrease of air and a gain of about 1/8 grain in 2 gros.
+- class: —
+- source: Opuscules 1774, p. 285, Exp. II
+- type: D
+- quote: "il ne s'est trouvé qu'une diminution insensible dans le volume de l'air; l'étain, ayant été repesé, avoit augmenté d'un huitiéme de grain environ"
+- translation: "only an insensible decrease in the volume of the air was found; the tin, having been weighed again, had increased by about an eighth of a grain" (translation by the agent)
+- edition opened: first printing (1774), IMG
+- note: 1/8 gr in 144 gr is 1/1152 = 0,087 %.
+
+### L-S5-6
+- claim: The Opuscules predict that calcination in exactly closed vessels deprived of air would happen without increase of weight.
+- class: —
+- source: Opuscules 1774, p. 294
+- type: D
+- quote: "que dans le cas où la calcination pourroit s'opérer dans des vaisseaux exactement fermés & privés d'air, elle devroit alors se faire sans augmentation de poids"
+- translation: "that in the case where calcination could be carried out in exactly closed vessels deprived of air, it would then have to take place without increase of weight" (translation by the agent)
+- edition opened: first printing (1774), IMG
+- note: first print of the prediction; no sealed retort in the Opuscules.
+
+### L-S5-7
+- claim: The Opuscules announce a series of experiments by Darcet and Rouelle on calcination in closed porcelain vessels.
+- class: judgement in print
+- source: Opuscules 1774, pp. 294 to 295
+- type: D
+- quote: "La suite d'Expériences que Messieurs Darcet & Rouelle ont annoncé dans un Mémoire inséré dans le Journal de Médecine du mois de Janvier dernier sur la calcination des métaux dans des vaisseaux de porcelaine exactement fermés, jettera sans doute une grande lumière sur cet objet."
+- translation: "The series of experiments that Messrs. Darcet and Rouelle announced in a memoir inserted in the Journal de Médecine of last January, on the calcination of metals in exactly closed porcelain vessels, will no doubt throw a great light on this subject." (translation by the agent)
+- edition opened: first printing (1774), IMG
+- note: Journal de Médecine not read; the year of the January issue is not printed in this sentence (1773 or 1774, not decided).
+
+### L-S5-8
+- claim: Lavoisier says he did not know Priestley's experiments when he did the work of Ch. VI, and that Priestley saw the decrease of air before him but explained it by phlogiston.
+- class: judgement in print
+- source: Opuscules 1774, p. 295 (Nota)
+- type: D
+- quote: "Je n'avois point de connoissance des Expériences de M. Priestley, lorsque je me suis occupé de celles rapportées dans ce Chapitre. Il a observé comme moi & avant moi ... il ne paroît pas avoir soupçonné que la calcination elle-même fût une absorbtion, une fixation du fluide élastique."
+- translation: "I had no knowledge of the experiments of Mr. Priestley when I busied myself with those reported in this chapter. He observed, as I did and before me, ... [that] there was a decrease in the volume of the air during the calcination of metals ... he does not appear to have suspected that calcination itself was an absorption, a fixation of the elastic fluid." (translation by the agent)
+- edition opened: first printing (1774), IMG
+- note: Priestley was not read.
+
+### L-S5-9
+- claim: The Opuscules summarise Priestley's calcination of lead and tin with a burning glass: air diminished by a quarter.
+- class: use of work
+- source: Opuscules 1774, p. 142 (Part 1 Ch. XV Art. VIII)
+- type: D
+- quote: "il suspendit des morceaux de plomb & d'étaim dans des volumes donnés d'air, & fit tomber dessus le foyer d'un verre ardent. L'air par cette opération, se trouva diminué d'un quart"
+- translation: "he hung pieces of lead and tin in given volumes of air, and let fall on them the focus of a burning glass. The air by this operation was found diminished by a quarter" (translation by the agent)
+- edition opened: first printing (1774), IMG
+- note: this is Lavoisier's account of Priestley, not Priestley's text.
+
+### L-S5-10
+- claim: The commissioners report that in closed receivers the calcination of metals stops at a certain point.
+- class: judgement in print
+- source: Opuscules 1774 (Rapport), pp. 370 to 371
+- type: D
+- quote: "que la calcination des métaux, sous des récipiens clos, n'a lieu que jusques à un certain point, & s'arrête ensuite sans pouvoir se continuer même à l'aide de la chaleur la plus violente & la plus soutenue"
+- translation: "that the calcination of metals under closed receivers takes place only up to a certain point, and then stops without being able to continue even with the aid of the most violent and most sustained heat" (translation by the agent)
+- edition opened: first printing (1774), IMG
+- note: report dated 7 Dec. 1773 (IMG p. 376); certified by Grandjean de Fouchy "le 8 Décembre 1773" (IMG; OCR reads 3).
+
+### L-S5-11
+- claim: Sealed tin retort, Exp. 1: the weight of the sealed vessel after calcination was 0,27 grain less than before.
+- class: —
+- source: Mém. Acad. 1774, p. 357
+- type: D
+- quote: "Cette différence est si petite, qu'elle peut être regardée comme nulle"
+- translation: "This difference is so small that it can be regarded as nil" (translation by the agent)
+- edition opened: first printing, IMG
+- note: the Mém. prints no balance sensitivity (Rozier's extract: "à moins d'un grain" with 3 to 4 livres on the pans); pans differ by 0,50 gr to 3,75 gr in the weighings quoted in section 7.
+
+### L-S5-12
+- claim: Sealed tin retort, Exp. 2: sealed weight after calcination -1,00 gr hot and +1,62 gr the next day; on opening +10,06 gr.
+- class: —
+- source: Mém. Acad. 1774, pp. 361 to 362
+- type: D
+- quote: numbers of the tables, in onces.gros.grains, sealed vessel of Exp. 2: before calcination 20. 6. 16,88 (mean of pans 16,50 and 17,25); weighed at once after calcination, still sealed: lower by 1,00 gr; weighed the next day, still sealed: 20. 6. 18,50 (pans 19,50 and 17,50), higher by 1,62 gr; after the air entered: higher by 10,06 gr; tin plus calx: higher by 10,00 gr (9,87 gr in the "Preuve" table)
+- translation: —
+- edition opened: first printing, IMG
+- note: scatter of the sealed readings 2,62 gr; gain on opening 10,06 gr.
+
+### L-S5-13
+- claim: Lavoisier concludes that the gain of the tin comes neither from the matter of fire nor from any matter outside the retort.
+- class: —
+- source: Mém. Acad. 1774, pp. 364 to 365
+- type: D
+- quote: "ce qui prouve évidemment que l'augmentation de poids, qu'acquiert le métal, ne provient ni de la matière du feu ni d'aucune matière extérieure à la cornue"
+- translation: "which proves evidently that the increase of weight that the metal acquires comes neither from the matter of fire nor from any matter external to the retort" (translation by the agent)
+- edition opened: first printing, IMG
+- note: premise: sealed difference "regardée comme nulle" (L-S5-11).
+
+### L-S5-14
+- claim: The gain of the tin is "assez exactement égale" to the weight of the air absorbed; the air absorbed is not weighed on its own.
+- class: —
+- source: Mém. Acad. 1774, p. 365 (conclusion 4); p. 364 (air budget)
+- type: D
+- quote: "l'augmentation de poids du métal est assez exactement égale au poids de la quantité d'air absorbée"
+- translation: "the increase of weight of the metal is fairly exactly equal to the weight of the quantity of air absorbed" (translation by the agent)
+- edition opened: first printing, IMG
+- note: absorbed fraction 3,12/15 1/3 = 0,203 (Exp. 1), 10,00/85,13 = 0,117 (Exp. 2).
+
+### L-S5-15
+- claim: Histoire 1774: Lavoisier calcined tin in hermetically closed retorts, found the total weight unchanged, and the gain of the tin "aux dépens de l'air renfermé".
+- class: judgement in print
+- source: Hist. Acad. 1774, p. 21
+- type: D
+- quote: "il a trouvé que le poids total n'avoit pas changé ... l'augmentation réelle du poids de l'étain s'étoit donc faite absolument aux dépens de l'air renfermé dans la cornue"
+- translation: "M. Lavoisier therefore wished to put this truth beyond doubt: he calcined tin in retorts closed hermetically, after having weighed with exactness the tin and the retort; ... weighing his retort before reopening it, he found that the total weight had not changed: ... the real increase of weight of the tin had therefore been made absolutely at the expense of the air enclosed in the retort" (translation by the agent)
+- edition opened: first printing (Histoire 1774, printed 1778), IMG
+- note: the Histoire gives no numbers except "quelques grains".
+
+### L-S5-16
+- claim: Histoire 1774 names Jean Rey and P. Béraud as earlier explainers of the gain by air.
+- class: judgement in print
+- source: Hist. Acad. 1774, pp. 20 to 21
+- type: D
+- quote: "Jean Rey, Médecin, qui vivoit à la fin du XVI.e siècle, avoit expliqué ce phénomène, en imaginant que l'air, en s'unissant aux chaux métalliques, étoit la cause de cette augmentation de poids" and "quelques-uns, & entr'autres le P. Béraud, Correspondant de l'Académie, tentèrent de l'expliquer par l'addition de l'air"
+- translation: "Jean Rey, physician, who lived at the end of the 16th century, had explained this phenomenon by imagining that the air, uniting with the metallic calxes, was the cause of this increase of weight" and "some, and among others Father Béraud, Correspondent of the Academy, tried to explain it by the addition of air" (translation by the agent)
+- edition opened: first printing, IMG
+- note: neither is named in the memoir or in the Opuscules (OCR).
+
+### L-S5-17
+- claim: On 1 Nov. 1772 Lavoisier deposited a sealed note: sulphur and phosphorus gain weight in burning; litharge reduced in closed vessels gives air a thousand times its volume; conjecture for the metal calxes.
+- class: —
+- source: Oeuvres de Lavoisier, tome II (1862), p. 103
+- type: R (text of about 1792 that quotes a document of 1772)
+- quote: "j'ai fait la réduction de la litharge dans des vaisseaux fermés, avec l'appareil de Hales, et j'ai observé qu'il se dégageait, au moment du passage de la chaux en métal, une quantité considérable d'air, et que cet air formait un volume mille fois plus grand que la quantité de litharge employée"
+- translation: "I made the reduction of litharge in closed vessels, with the apparatus of Hales, and I observed that at the moment of the passage from calx to metal a considerable quantity of air was released, and that this air formed a volume a thousand times greater than the quantity of litharge used" (translation by the agent)
+- edition opened: Oeuvres II, 1862, IMG
+- note: opened "à la séance du 5 mai suivant"; no sealed-retort calcination in the note; original and register not seen.
+
+### L-S5-18
+- claim: Lavoisier, about 1792, states he did not know what Jean Rey wrote in 1630 and took precautions to secure the property of his discovery.
+- class: —
+- source: Oeuvres II, p. 102 to 103
+- type: R
+- quote: "J'ignorais alors ce que Jean Rey avait écrit en 1630 ... j'étais avide de gloire, et je crus devoir prendre quelques précautions pour m'assurer la propriété de ma découverte."
+- translation: "I did not know then what Jean Rey had written in 1630 ... I was avid for glory, and I thought I should take some precautions to secure the ownership of my discovery." (translation by the agent)
+- edition opened: Oeuvres II, 1862, IMG
+- note: a later recollection with a priority purpose.
+
+### L-S5-19
+- claim: Beccaria's letter dated 12 Nov. 1774, printed in the memoir, describes a sealed tin experiment made long before.
+- class: tie (letter); use of work
+- source: Mém. Acad. 1774, pp. 366 to 367
+- type: D
+- quote: "j'ai démontré depuis très-long-temps, l'incalcinabilité des métaux dans les vaisseaux fermés"
+- translation: "I demonstrated a very long time ago the incalcinability of metals in closed vessels" (translation by the agent)
+- edition opened: first printing; letter text OCR, lead-in IMG
+- note: Rozier's Journal (IMG) dates the reading 12 Nov. 1774, the same date as the letter (written at Turin); the letter was therefore added after the reading.
+
+### L-S5-20
+- claim: The memoir was read at the Saint-Martin session of 1774 and handed in on 10 May 1777; printed 1778.
+- class: —
+- source: Mém. Acad. 1774, p. 351 (margin); title page of the volume
+- type: D
+- quote: "Lû à la rentrée publique de la S.t Martin 1774. Remis le 10 Mai 1777."
+- translation: "Read at the public reopening of Saint-Martin 1774. Handed in on 10 May 1777." (translation by the agent)
+- edition opened: first printing, IMG
+- note: the printed text contains a letter of 12 Nov. 1774 and a reference to the Rozier extract; the day of the reading was not found in a document.
+
+### L-S5-21
+- claim: The extract of the memoir printed in Rozier's Journal, Dec. 1774, says that the sealed retorts, weighed before and after calcination without being opened, showed no difference of weight, and that on opening the gain of the vessel equalled the gain of the metal weighed apart.
+- class: —
+- source: Observations sur la physique, Tome IV Part. II, Décembre 1774, pp. 450 to 451
+- type: D
+- quote: "les cornues pesées avec la plus scrupuleuse attention avant & après la calcination & le refroidissement, mais sans avoir été ouvertes, n'ont pas présenté la plus légère différence de pesanteur" ... "elle a toujours été exactement égale à l'augmentation de poids qu'avoit acquis le métal pesé séparément"
+- translation: "the retorts weighed with the most scrupulous attention before and after the calcination and the cooling, but without having been opened, did not present the slightest difference of weight ... it was always exactly equal to the increase of weight that the metal weighed apart had acquired" (translation by the agent)
+- edition opened: Rozier's Journal, Dec. 1774 issue (Google scan `observationssur07unkngoog`), IMG
+- note: no figures in the extract; the memoir printed in 1778 gives -0,27 gr, -1,00 gr and +1,62 gr for the sealed vessel and "assez exactement égale".
+
+### L-S5-22
+- claim: In the extract Lavoisier states the sensitivity of his balance and says that Boyle did not weigh the vessel before opening.
+- class: judgement in print (Boyle)
+- source: Observations sur la physique, Dec. 1774, pp. 450 and 451
+- type: D
+- quote: "une balance qui, chargée de trois ou quatre livres, trébuchoit sensiblement à moins d'un grain" and "ce qui avoit trompé Boyle, c'est que dans toutes ses expériences il avoit négligé de peser le vaisseau avant de l'ouvrir"
+- translation: "a balance which, loaded with three or four livres, turned sensibly to less than a grain" and "what had misled Boyle is that in all his experiments he had neglected to weigh the vessel before opening it" (translation by the agent)
+- edition opened: Rozier's Journal, Dec. 1774, IMG
+- note: the memoir printed in 1778 has no balance sensitivity and not the sentence on Boyle (OCR); ch. 1 FLAG 5 agrees that no weighing of a sealed vessel before opening is reported for Boyle.
+
+### L-S5-23
+- claim: Lavoisier says in Dec. 1774 that his memoir was initialled by Fouchy on 14 April 1774, and that at that date he knew only Boyle (sealed glass) and Priestley (limit of calcination in closed vessels) as forerunners.
+- class: judgement in print (Boyle, Priestley); tie (Fouchy, Académie)
+- source: Observations sur la physique, Dec. 1774, p. 452 (note after Lavoisier's letter)
+- type: D
+- quote: "Le Mémoire dont l'Académie vient d'entendre la lecture, a été rédigé il y a déjà plusieurs mois; & il a été paraphé par M. de Fouchy dès le 14 Avril dernier. Je ne connoissois alors que Boyle qui eût essayé de calciner des métaux dans les vaisseaux de verre scellés hermétiquement ... & que M. Priestley qui eût annoncé que la calcination dans les vaisseaux fermés avoit un terme au-delà duquel elle ne pouvoit plus avoir lieu."
+- translation: "The memoir ... was drafted several months ago, and it was initialled by M. de Fouchy as early as 14 April last. I then knew only Boyle as having tried to calcine metals in sealed glass vessels ... and only Mr. Priestley as having announced that calcination in closed vessels had a term beyond which it could no longer take place." (translation by the agent)
+- edition opened: Rozier's Journal, Dec. 1774, IMG
+- note: the register entry of 14 April 1774 was not seen; Priestley was not read.
+
+### L-S5-24
+- claim: The extract ends with the statement that the purest air is not a simple being but a mixt or a compound; it does not contain the mercury-calx announcement that the Mém. p. 366 has.
+- class: —
+- source: Observations sur la physique, Dec. 1774, p. 451; compare Mém. Acad. 1774, p. 366
+- type: D
+- quote: "l'air aussi pur qu'on puisse le supposer, dépouillé de toute humidité & de toute substance étrangère à son existence & à sa composition, loin d'être un être simple, un élément, comme on le pense communément, doit être rangé, au contraire, tout au moins dans la classe des mixtes, & peut-être même dans celle des composés"
+- translation: "the air as pure as one can suppose it, stripped of all humidity and of every substance foreign to its existence and its composition, far from being a simple being, an element, as one commonly thinks, must be ranked, on the contrary, at the least in the class of the mixts, and perhaps even in that of the compounds" (translation by the agent)
+- edition opened: Rozier's Journal, Dec. 1774, IMG; Mém. p. 366 OCR
+- note: the Mém. text of 1777/1778 adds that "le travail que j'ai entrepris sur la calcination & la revivification des chaux de mercure" confirmed the opinion and that only the "portion salubre" combines with the metals; this is not in the extract.
+
+## 17. EPISODE PROPOSALS (1 to 3)
+
+1. **"The vessel that did not change"**: the first weighing of a sealed vessel in the dispute on fire matter. Central document: Mém. 1774 pp. 352 to 358, the two predictions and the figure -0,27 gr against a gain of 3,13 gr on opening. Caveats: the sealed-vessel scatter (-1,00 / +1,62 gr in Exp. 2) against the extract of Dec. 1774, which says "pas la plus légère différence" and a balance under one grain; the memoir was "paraphé" on 14 April 1774 and read on 12 Nov. 1774.
+2. **"A note in a sealed envelope"**: the deposit of 1 Nov. 1772 and its limits. Central documents: Oeuvres II p. 103 (sulphur, phosphorus, litharge) and the Opuscules p. 294 (the closed-vessel prediction). Caveat: the original note and register not seen; the text is quoted by Lavoisier about 1792.
+3. **"Who else was sealing glass"**: Boyle (1673), Darcet and Rouelle (announced), Beccaria (letter of 12 Nov. 1774). Central documents: Mém. pp. 352 and 367; Opuscules pp. 294 to 295. Caveat: Journal de Médecine and Cigna not read.
+
+## 18. NOT FOUND, DOUBTS AND SITES
+
+- Not found: the ratio of units (1 gros = 72 grains) in a printed statement of the time; the sensitivity of the balance in the Mém. (it is in the Rozier extract only); the Académie register of the reading; the Beccaria letter in its Turin original; the Académie register for the opening of the sealed note; the Histoire 1773 mention of Lavoisier (OCR 0 hits); any lead experiment with weights in the memoir (Lavoisier says the single lead experiment was "extraordinaire", no figures); an editors' note on the sealed-vessel weighing.
+- Doubts: (a) pages of the Hales passage in Part 1 (p. 24) from OCR with neighbours; (b) the memoir says "plomb ou d'étain" in its preparation (Mém. pp. 353 to 354) and then reports only tin; (c) Ch. V of the Opuscules (pp. 256 to 281) was not viewed on images; Ch. VI (pp. 283 to 295) was viewed in full; (d) leaf rule for the Opuscules after p. 279 tested on 20 pages but not on every page; (e) the year of the Journal de Médecine in the Opuscules sentence; (f) the author of the Histoire 1774 articles not seen signed.
+- Sites: archive.org scan `observationssur07unkngoog` (Rozier, Dec. 1774); archive.org scans `histoiredelacad74hist` (Hist. and Mém. 1774), `b30515518` (Opuscules), `bub_gb_PoBojwoQc-oC` (Oeuvres II), `histoiredelacad72hist`, `histoiredelacad722hist`, `histoiredelacad73hist`, `observationssur04rozigoog` (general table of Rozier's journal), `observationssur00dargoog` (Rozier, reprint of the report).
+- Tools: Python 3 with PIL for crops; `python -X utf8 -I`; scripts: `recompute_1774.py` (PASS), `recompute_opuscules.py` (PASS), in `~/Downloads/my_history_book/code/ch05/step6-checks/lavoisier/`.
+
+
+## REPORT 10.3 the new air of 1774 to 1777: Lavoisier's memoir on the principle that combines with metals (1775, 1778), Priestley, Bayen, Scheele, "air vital" 1777 (file `ch05-oxygen.md`)
+
+STATUS: COMPLETE
+
+# Report of agent `s6-oxygen` (chapter 5, step 6): the new air of 1774 to 1777 and Lavoisier's memoir "sur la nature du principe qui se combine avec les métaux"
+
+Parts: A Lavoisier (three printings), B Priestley, C Bayen, D Scheele, E Lavoisier 1777 and the Histoire, F tables, G verdicts and ledger rows, H proposals, not found, flags, tools. Labels: IMG, OCR, REC, NO, SEC as in BRIEF-common.md. Scripts: `ROOT/code/ch05/step6-checks/oxygen/`. Scratch: `~/AppData/Local/Temp/claude/s/ch05/oxygen/`.
+
+---------------------------------------------------------------------
+## 1. SUMMARY FOR THE MAIN AGENT (about 600 words)
+
+**What was read.** Lavoisier's memoir in three printings (Rozier May 1775; Mém. 1775 printed 1778; Oeuvres II 1862); Priestley (PT 65, 1775; vol. 2 second edition 1776; vol. 3 preface 1777); Bayen (Rozier III 1774, V 1775); Scheele (1777 book; letter of 30 Sep 1774 in Nordenskiöld 1892); the Académie volume of 1777 (printed 1780). Every key quote is marked IMG (page image read) or OCR.
+
+**Verdicts on `A:Lavoisier:P3.R1` (G.1).** Purest part of the air: confirmed IMG, (a) p. 433 and (b) pp. 520 to 521. The name "air éminemment respirable": differs (only in (b), not in (a)). Mercury calx reduced without charcoal gives it: confirmed IMG, (a) p. 432 and (b) p. 524. "No credit to Priestley": differs ((a) names him once, for an opinion on fixed air, p. 433; (b) and (c) delete that paragraph; Hist. 1775 p. 10 names him for the name "air déflogistiqué"). 1775 and 1778 versions differ: confirmed, 14 points (A.4).
+
+**Key dates (F.1).** Priestley: 1 Aug 1774 (vol. 2 p. 34, IMG); told Lavoisier in Paris, Oct 1774 (p. 36, IMG); nitrous test 1 Mar 1775; mouse 8 Mar; 4 1/2 to 3 1/2 on 9 Mar (p. 45, IMG); letter dated 15 Mar 1775, read 25 May 1775 (PT 65 p. 384, IMG); "dephlogisticated air" first appears in the texts searched at PT 65 p. 387 (IMG). Lavoisier: first trials Nov 1774; with Trudaine 28 Feb to 2 Mar 1775; repeated 31 Mar 1775 before named witnesses (p. 429 footnote, IMG); read 26 Apr 1775; printed May 1775; read again 8 Aug 1778. Bayen: Feb 1774, Apr 1774, Feb 1775. Scheele letter 30 Sep 1774 (IMG). Bergman's Vorbericht 13 Jul 1777 (IMG): the book "almost two years" finished.
+
+**Findings that need a decision.**
+1. Bayen (Feb 1775, p. 156, IMG) and Lavoisier (26 Apr 1775, p. 432, IMG) print the same weights: 1 ounce in, 7 gros 18 grains out. Bayen adds a loss of 54 grains. The memoir does not name Bayen. The cause is not found.
+2. Lavoisier's 54 grains / 78 pouces = 9/13 = 0.692; the print says "un peu moins de deux tiers" (0.667). The disagreement is not resolved (F.2).
+3. Priestley (vol. 2 pp. 320 to 321, OCR) says Lavoisier found the air after Priestley left Paris. Lavoisier's footnote gives the first trial as Nov 1774, after Oct 1774. The printed dates are compatible. In 1777 (vol. 3 p. xxix, OCR) Priestley says Lavoisier "candidly acknowledges" that the other facts were Priestley's. The Lavoisier text was not found.
+4. Bayen is not a source for "the fluid is the air the metal took". In 1774 he equates the fluid with fixed air heavier than atmospheric air (p. 284, IMG). In 1775 he says the atmosphere supplies it (citing Rey and Lavoisier) and declines to name its nature (p. 159, IMG). Verdict: differs.
+5. Scheele's letter of 30 Sep 1774 asks Lavoisier to test silver carbonate with a burning glass. It has no Feuerluft result and no date for the mercury experiment. No reply found. The sent copy was found in Lavoisier's papers (Nordenskiöld p. 402, OCR, class SEC). The claim of priority from notes of 1771 to 1772 is Nordenskiöld's inference (class H).
+6. "air vital" first appears in the volume of 1777 in the Histoire, p. 23 (IMG), printed 1780, with Priestley credited for the name "air déphlogistiqué". Lavoisier's own memoirs of 1777 in the same volume use "air éminemment respirable" and "air déphlogistiqué" and name Priestley. "principe oxygine" is absent from that volume.
+7. Priestley weighed red lead, not the calx of mercury. No weighing of the mercury calx found.
+
+**Flags.** First printings of Priestley vol. 1 and vol. 2 not found (second editions used and named). Bergman's "phlogisticirte Luft" for the good air does not match Priestley's usage. `page_numbers.json` is wrong for Rozier tome III (10 leaves) and Mém. 1775 (2 leaves). OCR traps: 50 read as 30; "b)" read as "5)"; 48 read as 68.
+
+**Ledger and proposals.** 31 ledger rows (G.2); 3 episode proposals (H.1). Items not found: H.2.
+
+---------------------------------------------------------------------
+
+## PART A. Lavoisier, "Mémoire sur la nature du principe qui se combine avec les métaux pendant leur calcination, et qui en augmente le poids" (step 5 row `A:Lavoisier:P3.R1`)
+---------------------------------------------------------------------
+
+### A.1 Heads of the three printings
+
+| | (a) Rozier, first printing | (b) Mémoires de l'Académie 1775 | (c) Oeuvres de Lavoisier II |
+|---|---|---|---|
+| Scan | `https://archive.org/details/observationsetm05pari` (Observations et Mémoires sur la Physique ... Tome V, 1775) | `https://archive.org/details/histoiredelacad75hist` | `https://archive.org/details/bub_gb_PoBojwoQc-oC` (Oeuvres, tome II "Mémoires de chimie et de physique", 1862) |
+| Title page seen | IMG leaf 407: "OBSERVATIONS SUR LA PHYSIQUE, SUR L'HISTOIRE NATURELLE ET SUR LES ARTS ... Par M. l'Abbé ROZIER ... TOME CINQUIÈME. MAI 1775. A PARIS, Chez RUAULT, Libraire, rue de la Harpe. M. DCC. LXXV. AVEC PRIVILEGE DU ROI." | IMG leaf 5: "HISTOIRE DE L'ACADÉMIE ROYALE DES SCIENCES. ANNÉE M. DCCLXXV. Avec les Mémoires de Mathématique & de Physique, pour la même Année, Tirés des Registres de cette Académie. A PARIS, DE L'IMPRIMERIE ROYALE. M. DCCLXXVIII." | not opened (title page); OCR of the volume head: "OEUVRES DE LAVOISIER publiées par les soins de son excellence le ministre de l'instruction publique et des cultes, TOME II"; archive.org record date 1862 (REC) |
+| Pages of the memoir | pp. 429 to 433 (Part V = the issue "Mai 1775" of tome V; signature line "Tome V, Part. V. 1775") | Mém. pp. 520 to 526 | pp. 122 to 128 (editor's footnote on p. 122) |
+| Printed date of the reading | p. 429: "Lu à la rentrée de l'Académie le 26 Avril, par M. LAVOISIER." (IMG) | p. 520 margin: "Lû à la rentrée publique de Pâques 1775. Relû le 8 Août 1778." (IMG) | p. 122 footnote 1 (OCR; image not compared): "Mémoire lu à la rentrée publique de [Pâques] 1775, relu le 8 août 1778. (Mémoires de l'Académie des sciences, année 1775, p. 520.)" |
+| Type | D (first printing, within weeks of the reading) | D (printing of 1778; text revised, see A.4) | H/reprint (the editor reprints the text of (b)) |
+| Rule from printed page to leaf | leaf = page + 28 (tested: p. 429 = leaf 457, p. 387 = leaf 415, p. 386 = leaf 414; `page_numbers.json` correct here) | **leaf = page + 108 in the Mém. part** (tested: leaf 626 shows p. 518, leaf 628 shows p. 520; `page_numbers.json` says leaf 626 = p. 520, **wrong by 2 leaves**). Hist. part: leaf = page + 12 (leaf 22 shows p. 10; correct) | leaf = page + 6 (leaf 130 shows p. 124 by the OCR page order; json says leaf 130 = p. 124; correct) |
+
+Notes on the heads:
+- The usual account "May 1775 or later" is confirmed for the first printing: Part V of tome V carries "MAI 1775" on its title page (IMG) and the memoir is on pp. 429 to 433 of that part. The table of articles of Part V (IMG, leaf 408) lists the memoir at p. "429" with the words "lu à la rentrée de l'Académie le 26 Avril".
+- Easter 1775 computed by Python (`easter_and_diff.py`): **Sunday 16 April 1775** (Gregorian computus; computed, not from a source). 26 April 1775 is a **Wednesday, 10 days after Easter** (computed). So the date "26 April" of the first printing is consistent with "rentrée publique de Pâques" (the Académie's public session after Easter). 8 August 1778 is a Saturday, 1210 days after Easter 1775 (computed). The 1778 print never prints "26 Avril"; it prints only "Pâques 1775".
+- No footnote "depuis la lecture" and no editor's sentence "added since the reading" in (b): searched in OCR of pp. 520 to 526 and compared on the images of pp. 520, 523 (part), 524 (part), 525 and 526. Only the margin "Relû le 8 Août 1778" tells that the text was read again.
+- The Académie's Histoire volume of 1775 (printed 1778) prints a summary of the memoir in the "Histoire" part (Hist. pp. 9 to 10, section "Sur le fluide qui se dégage des chaux métalliques pendant leur réduction", the table of the Histoire, IMG leaf 7). See A.5.
+
+### A.2 Content of the memoir (text of the first printing (a), pages as printed; (a) pp. 429 to 433 compared with the page images; for (b) and (c) only the pages named IMG were read on images, the rest is OCR; see H.3 item 8)
+
+p. 429 IMG
+- Title (a): "MÉMOIRE Sur la nature du principe qui se combine avec les Métaux pendant leur calcination, & qui en augmente le poids (1);" and "Lu à la rentrée de l'Académie le 26 Avril, par M. LAVOISIER."
+- Programme sentence: "Existe-t-il différentes espèces d'air ? Suffit-il qu'un corps soit dans un état d'expansibilité (2) durable, pour constituer une espèce d'air ? Enfin les différens airs que la Nature nous offre, ou que nous parvenons à former, sont-ils des substances à part, ou des modifications de l'air de l'atmosphère ?" (long s modernised; the print has "expanfibilité").
+- Claim of the memoir, as printed in (a): "que le principe qui s'unit aux métaux pendant leur calcination, qui en augmente le poids & qui les constitue dans l'état de chaux, n'est ni une des parties constituantes de l'air, ni un acide particulier répandu dans l'atmosphère ; que c'est l'air lui-même en entier, sans altération, sans décomposition, au point même que, si après avoir été engagé dans cette combinaison, on le rend libre, il en sort plus pur, plus respirable, s'il est permis de se servir de cette expression : que l'air de l'atmosphère est plus propre à entretenir l'inflammation & la combustion des corps."
+- Footnote (1), p. 429: "Les premières expériences relatives à ce Mémoire, ont été faites il y a plus d'un an ; celles sur le mercure *précipité per se*, ont d'abord été tentées au verre ardent dans le mois de Novembre 1774, & faites ensuite avec toutes les précautions & les soins nécessaires dans le laboratoire de *Montigny*, conjointement avec M. *de Trudaine*, les 28 Février, 1er & 2 Mars de cette année ; enfin elles ont été répétées de nouveau le 31 Mars dernier, en présence de M. le Duc *de la Rochefoucault*, de M. *de Trudaine*, de M. *de Montigny*, de M. *Macquer* & de M. *Cadet*." (IMG; same words in (b) p. 520 footnote (a) and in (c) p. 122 footnote.) Class: statement of the author about his own experiments (type D). People named: Trudaine (joint work in the laboratory of Montigny: "conjointement avec"), La Rochefoucauld, Montigny, Macquer, Cadet (witnesses of the repetition of 31 March 1775). The text does not say that Priestley was present.
+- Footnote (2), p. 429: "Ce mot est aujourd'hui consacré pour les Physiciens & pour les Chymistes, depuis qu'un Auteur moderne en a fixé le sens dans un article très-étendu, rempli des vues les plus vastes & les plus neuves, & qui porte par-tout l'empreinte du génie. Voyez Encyclopédie, tome VI, pag. 274, au mot Expansibilité." (IMG; the clause "& qui porte par-tout l'empreinte du génie" is only in (a); the author of the article is not named.)
+
+p. 430 IMG
+- Premise 1 (the usual reduction): "La plupart des chaux métalliques ne se réduisent, c'est-à-dire, ne reviennent à l'état de métal, que par le contact immédiat d'une matière charbonneuse ou d'une substance quelconque, qui contienne ce qu'on nomme le phlogistique ; le charbon que l'on emploie se détruit en entier dans cette opération, lorsque la dose en est bien proportionnée : d'où il suit que l'air qui se dégage des réductions métalliques par le charbon, n'est pas un être simple ; qu'il est en quelque façon le résultat de la combinaison du fluide élastique dégagé du métal, & de celui dégagé du charbon : donc, de ce qu'on obtient ce fluide dans l'état d'air fixe, on n'est point en droit d'en conclure qu'il existoit en cet état dans la chaux métallique, avant sa combinaison avec le charbon."
+- Iron calxes: reduced "sous de grandes cloches de verre renversées dans du mercure" with the burning glass ("grands verres ardens, soit de M. le Régent, soit de M. de Trudaine"); the air is mixed with the common air of the bell; "aucune des épreuves ... n'étoit parfaitement concluante"; detail suppressed. Person named: M. le Régent (the burning glass; use of an instrument, no relation shown).
+- Choice of the calx of mercury "précipité per se": "qui n'est autre chose qu'une chaux de mercure, comme l'ont déja avancé quelques Auteurs" (no author named: this sentence is the only place where Lavoisier refers to earlier authors on the calx of mercury; Bayen is not named; see A.6).
+
+p. 431 IMG (the page number is printed "431"; the OCR of this leaf reads "433" by error)
+- Experiment 1 (with charcoal): "J'ai mêlé en conséquence une once de cette chaux avec quarante-huit grains de charbon en poudre, & j'ai introduit le tout dans une petite cornue de verre de deux pouces cubiques au plus de capacité ... Le col de cette cornue avoit environ un pied de longueur, & trois à quatre lignes de diamètre ... sous une cloche de verre suffisamment grande, remplie d'eau, & renversée dans un baquet également rempli d'eau. Cet appareil, tout simple qu'il est, est d'autant plus exact, qu'il n'y a ni soudure, ni lut, ni enfin aucun passage à travers lequel l'air puisse s'introduire ou s'échapper."
+- Common air of the retort: "à peine monter à un pouce cubique" (an upper bound, printed "en évaluant tout au plus haut"). Duration: "l'opération n'a pas duré plus de trois quarts-d'heure". Volume of air given off: "foixante-quatre pouces cubiques, sans compter la portion qui avoit nécessairement dû être absorbée par l'eau en la traversant." (a: "on a trouvé"; b: "j'ai trouvé ... 64 pouces cubiques", figures instead of words.)
+- Start of the tests (a): "Cet air a été soumis sur le champ à un grand nombre d'épreuves, dont je suis obligé de supprimer le détail, & il en résulte ; 1°. qu'il étoit susceptible de se combiner avec l'eau par l'agitation, & de lui communiquer toutes les propriétés des eaux acidules ou aériennes, telles que sont celles de Seltz, de Pougues, de Bussang, de Pyrmont, &c.;"
+
+p. 432 IMG
+- Tests 2 to 5 of the air from the calx with charcoal: "2°. qu'il faisoit périr en quelques secondes les animaux qu'on y plongeoit ; 3°. que les bougies, & généralement tous les corps combustibles, s'y éteignoient à l'instant ; 4°. qu'il précipitoit l'eau de chaux ; 5°. qu'il se combinoit avec une grande facilité avec les alkalis, soit fixes, soit volatils ; qu'il leur ôtoit leur causticité, & leur donnoit la propriété de crystalliser. Toutes ces qualités sont précisément celles de l'espèce d'air connu sous le nom d'air fixe ou méphitique, tel qu'on l'obtient de toutes les chaux métalliques, par l'addition du charbon, tel qu'il se dégage des effervescences des matières en fermentation ; & il étoit donc constant que le mercure *précipité per se*, rentroit dans la classe des chaux métalliques." (Definition of "air fixe ou méphitique" in this memoir by its properties, class C; not a definition of the word.)
+- Experiment 2 (without charcoal): "j'ai mis dans une cornue également de deux pouces cubiques de capacité, une once de mercure *précipité per se*, seule" ... "la réduction s'est faite cette fois un peu plus difficilement que par l'addition du charbon ; elle a exigé plus de chaleur, & il n'y a eu d'effet sensible que lorsque la cornue a commencé légèrement à rougir : alors, l'air s'est dégagé peu-à-peu, a passé dans la cloche, & en soutenant le même degré de feu pendant deux heures & demie, la totalité du mercure a été réduite."
+- The weights and the volume: "L'opération achevée, il s'est trouvé d'une part, tant dans le col de la cornue, que dans un vaisseau de verre que j'avois disposé au-dessous de l'eau sous son bec, 7 gros 18 grains de mercure ; de l'autre, la quantité d'air passée dans la cloche, s'est trouvée de 78 pouces cubiques ; d'où il suit qu'en supposant que toute la perte de poids dût être attribuée à l'air, chaque pouce cubique devoit peser un peu moins de deux tiers de grain, ce qui ne s'écarte pas beaucoup de la pesanteur de l'air commun." (a: "deux tiers de grain"; b p. 524: "deux tiers de grains".) The assumption that turns the loss of weight into the weight of the air is printed: "en supposant que toute la perte de poids dût être attribuée à l'air". The weighing of the calx before and after is not printed as a separate datum: only "une once" in and "7 gros 18 grains" out (the gap between them is the "perte de poids"; the print does not print the difference).
+- Tests of the air without charcoal (begin): "j'ai reconnu avec beaucoup de surprise, 1°. qu'il n'étoit pas susceptible de se combiner avec l'eau par l'agitation ; 2°. qu'il ne précipitoit pas l'eau de chaux ; 3°. qu'il ne contractoit aucune union avec les alkalis fixes ou volatils ; 4°. qu'il ne diminuoit en rien leur qualité caustique ; 5°. qu'il pouvoit servir de nouveau à la calcination des métaux ; 6°. qu'il étoit diminué comme l'air commun, par une addition d'un tiers d'air nitreux ; enfin, qu'il n'avoit aucune des propriétés de l'air fixe. Loin de faire périr"
+
+p. 433 IMG (printed "433")
+- "comme lui les animaux, il sembloit au contraire plus propre à entretenir leur respiration : non-seulement les bougies & les corps embrasés ne s'y éteignoient pas, mais la flamme s'y élargissoit d'une manière très-remarquable ; elle jettoit beaucoup plus de lumière & de clarté que dans l'air commun. Toutes ces circonstances m'ont pleinement convaincu que cet air étoit non-seulement de l'air commun, mais encore qu'il étoit plus respirable, plus combustible, & par conséquent qu'il étoit plus pur même que l'air dans lequel nous vivons."
+- Conclusion: "Il paroît prouvé d'après cela, que le principe qui se combine avec les métaux pendant leur calcination, & qui en augmente le poids, n'est autre chose que la portion la plus pure de l'air même qui nous environne, que nous respirons, & qui passe dans cette opération de l'état d'expansibilité à celui de solidité : si donc on l'obtient dans l'état d'air fixe dans toutes les réductions métalliques où l'on emploie le charbon, c'est au charbon même qu'est dû cet effet ; & il est très-vraisemblable que toutes les chaux métalliques ne donneroient que l'air commun, si l'on pouvoit toutes les réduire sans addition, comme le mercure *précipité per se*."
+- Nitre: "il est très-vraisemblable qu'il s'opère encore dans cette circonstance une conversion de l'air commun en air fixe ; d'où il suivroit que l'air combiné dans le nitre, & qui produit les explosions terribles de la poudre à canon, est de l'air commun, de l'air atmosphérique privé de son expansibilité."
+- **Priestley, the only person named in the argument (class: judgement in print; he does not answer in this document; no tie shown):** "De ce que l'air commun se change en air fixe lorsqu'on le combine avec le charbon, il sembleroit naturel d'en conclure que l'air fixe n'est autre chose qu'une combinaison de l'air commun & du phlogistique. Cette opinion est celle de M. Priestley, & il faut convenir qu'elle n'est pas sans vraisemblance ; cependant, lorsqu'on descend dans le détail des faits, elle se trouve si fréquemment contredite, que je crois devoir inviter les Physiciens & les Chymistes à suspendre encore leur jugement : j'espère être bientôt en état de leur exposer les motifs de mes doutes." (IMG, p. 433, spelling in the print "Prieftley".) What Lavoisier credits to Priestley here is an opinion on the composition of fixed air; he credits Priestley with nothing on the air from the calx of mercury.
+
+### A.3 What the three printings say about the "name" of the principle (class C; no word "oxygène", "oxygen", "déphlogistiqué" or "air vital" in any of the three; searched in OCR of the three texts)
+
+| Name or phrase | (a) Rozier 1775 | (b) Mém. 1775 (printed 1778) | (c) Oeuvres II 1862 |
+|---|---|---|---|
+| "le principe" (that unites with metals) | p. 429 and p. 433 (see A.2) | p. 520 and p. 525 | pp. 122, 123, 127 |
+| "air commun" for the air from the calx | yes: "cet air étoit non-seulement de l'air commun, mais encore ... plus respirable" (p. 433) | **no**: "cet air, loin d'être de l'air fixe, étoit dans un état plus respirable, plus combustible ... plus pur que l'air même dans lequel nous vivons" (p. 525) | as (b) |
+| "air éminemment respirable" | **not in the text** (searched OCR; "plus respirable" only) | yes: p. 521 "il en ressort dans un état éminemment respirable"; p. 525 "que de l'air éminemment respirable"; p. 526 "conversion d'air éminemment respirable en air fixe", "la portion éminemment respirable de l'air" | as (b), pp. 123, 127, 128 |
+| "air pur", "portion la plus pure de l'air" | "la portion la plus pure de l'air même qui nous environne" (p. 433); first claim: "plus pur, plus respirable" | "la portion de l'air la plus salubre & la plus pure" (p. 520-521); "la portion la plus pure de l'air même" (p. 525); "la portion pure de l'air" (p. 525) | as (b) |
+| "air fixe" | "air fixe ou méphitique" (p. 432) | "air fixe" (p. 524) | as (b) |
+| "gaz" | not found | "eaux acidules, gaseuses ou aériennes" (p. 523, IMG) | same (OCR "gazeuses") |
+| "air déphlogistiqué" | not found | not found | not found |
+
+### A.4 Comparison of the printings, point by point (difflib on the OCR texts, `easter_and_diff.py`; quotes of (a) were compared with the page images; quotes of (b) and (c) only where the page is named IMG, otherwise OCR; see H.3 item 8)
+
+Word-level similarity ratio (difflib, OCR texts, includes OCR noise): (a) against (b) 0.761; (b) against (c) 0.642 (the OCR of (c) is poorer).
+
+(i) **Naming of Priestley.**
+- (a) p. 433: "Cette opinion est celle de M. Priestley" (IMG). Priestley is named once.
+- (b) pp. 520 to 526: the name does not occur (OCR search of the whole text of 7 pages; images of pp. 520, 525, 526 and of the parts of pp. 523, 524 read; no Priestley sentence). The whole paragraph from "De ce que l'air commun se change en air fixe" to "les motifs de mes doutes" is **deleted** and replaced by the paragraph "Puisque le charbon disparoît en entier dans la revivification de la chaux de mercure ... on est forcé d'en conclure que le principe auquel on a donné jusqu'ici le nom d'air fixe, est le résultat de la combinaison de la portion éminemment respirable de l'air avec le charbon ; & c'est ce que je me propose de développer d'une manière plus satisfaisante, dans la suite de Mémoires que je donnerai sur cet objet." (p. 526, IMG)
+- (c): as (b). The step 5 gap "no credit to Priestley" is therefore **confirmed for (b) and (c)** (no mention at all) and **differs for (a)**: (a) names Priestley, but for his opinion on fixed air, not for the air from the calx of mercury.
+- Outside the memoir, the Académie names Priestley in print in 1778: Hist. 1775 p. 10 (see A.5).
+
+(ii) **"l'air même de l'atmosphère, sans altération" against "la partie la plus pure de l'air".** (the two forms, one per printing)
+- (a) p. 429, programme: "c'est l'air lui-même en entier, sans altération, sans décomposition". Also (a) p. 429: "n'est ni une des parties constituantes de l'air, ni un acide particulier répandu dans l'atmosphère". Also (a) p. 433: "cet air étoit non-seulement de l'air commun, mais encore ... plus pur" and "il est très-vraisemblable que toutes les chaux métalliques ne donneroient que l'air commun".
+- (b) p. 520-521, programme: "n'est autre chose que la portion de l'air la plus salubre & la plus pure". The phrase "l'air lui-même en entier, sans altération, sans décomposition" and the denial "ni une des parties constituantes de l'air" are **not in (b)**.
+- Both printings keep the concluding sentence on p. 433 (a) and p. 525 (b): "n'est autre chose que la portion la plus pure de l'air même qui nous environne". So the sentence of the conclusion is the same in (a) and (b); the sentence of the programme is different. In (a) the programme says that the principle is "l'air lui-même en entier", the conclusion says "la portion la plus pure de l'air". (a) is thus not consistent with itself at p. 429 against p. 433: this is a flag, copied from the images; no explanation is printed.
+- (c) = (b).
+
+(iii) **The "fixed air" from the calx with charcoal.**
+- (a) p. 433: "si donc on l'obtient dans l'état d'air fixe ... c'est au charbon même qu'est dû cet effet" (the fixed air is the effect of the charcoal; the calx would give common air without addition); and "De ce que l'air commun se change en air fixe lorsqu'on le combine avec le charbon, ... l'air fixe n'est autre chose qu'une combinaison de l'air commun & du phlogistique. Cette opinion est celle de M. Priestley".
+- (b) p. 525: "c'est à la combinaison de ce dernier, avec la portion pure de l'air qu'est dû cet effet" and p. 526: "le principe auquel on a donné jusqu'ici le nom d'air fixe, est le résultat de la combinaison de la portion éminemment respirable de l'air avec le charbon". So in (b) the "air fixe" is stated to be a compound of the respirable part of air with charcoal. In (a) it is common air that is changed into fixed air by charcoal ("conversion de l'air commun en air fixe", p. 433).
+- Class: the inference in (b) is a premise-conclusion step (charcoal disappears entirely; only mercury and fixed air are recovered; hence fixed air = respirable air + charcoal). Gap: the weight of the charcoal (48 grains) and of the fixed air obtained are not compared; the volume of the fixed air in the experiment with charcoal is not printed as a weight; 64 pouces cubiques is printed (see A.2).
+
+(iv) **Each added, deleted or changed passage** (page of (a) / page of (b); quotes from the images unless "OCR")
+1. Margin and head: (a) "Lu à la rentrée de l'Académie le 26 Avril" (p. 429) / (b) "Lû à la rentrée publique de Pâques 1775. Relû le 8 Août 1778." (p. 520). Seen in 1775: the date 26 April; seen only in 1778: the re-reading of 8 August 1778 (not 1775).
+2. Programme: replaced as in (ii). The line "dont je me propose de mettre successivement le développement sous les yeux de l'Académie" (b) against "& que je m'étois proposé de mettre sous les yeux de l'Académie" (a); "aucune de ces questions" (b) against "aucune question" (a).
+3. Footnote (2) on "expansibilité": (a) adds "& qui porte par-tout l'empreinte du génie"; (b) leaves it out. (b) says "Le mot d'expansibilité que j'emploîrai dans ce Mémoire est aujourd'hui consacré".
+4. Iron calxes: (b) adds "sans addition" after "réduite en totalité" (p. 521) and writes "fluide élastique" for "air" (p. 521). (a) p. 430: "une grande quantité d'air".
+5. "personne en effet n'ignore plus aujourd'hui que cette substance est réductible sans addition" (b, p. 522) against "personne, en effet, n'ignore aujourd'hui qu'il est réductible sans addition" (a, p. 430-431).
+6. Apparatus: (b) adds "l'appareil qui est maintenant sous les yeux de l'Académie, suffira pour lui donner une idée de l'opération" (p. 523). (a) has no such sentence.
+7. "avec addition de phlogistique" (b) against "par une addition de phlogistique" (a).
+8. Quantity of air: (a) "soixante-quatre pouces cubiques"; (b) "64 pouces cubiques" (same number). (a) "on a remarqué la hauteur ... on a trouvé" / (b) "j'ai marqué la hauteur ... j'ai trouvé".
+9. Tests of the air from the calx with charcoal (p. 432 (a) / pp. 523-524 (b)): (a) "eaux acidules ou aériennes"; (b) "eaux acidules, gaseuses ou aëriennes". (a) "air fixe ou méphitique, tel qu'on l'obtient de toutes les chaux métalliques, par l'addition du charbon"; (b) "air fixe, tel que je l'ai obtenu de la réduction du minium par la poudre de charbon, tel qu'il se dégage des terres calcaires & des alkalis efflervescens par leur combinaison avec les acides, des matières végétales en fermentation". (b) adds "la même ... classe générale des chaux métalliques" in a longer form: "il étoit donc constant que le mercure précipité per se donnoit les mêmes produits que les autres chaux métalliques, par la réduction avec addition de phlogistique, & qu'il rentroit par conséquent dans la classe générale des chaux métalliques." (a) "rentroit dans la classe des chaux métalliques". Word "minium" (red lead) appears only in (b).
+10. Tests of the air without charcoal: (b) item 2 adds "mais qu'il la troubloit seulement d'une manière presque insensible" (the lime water; p. 525). (a) item 2: "qu'il ne précipitoit pas l'eau de chaux". **The test with nitrous air (a, item 6: "qu'il étoit diminué comme l'air commun, par une addition d'un tiers d'air nitreux") is not in (b).** In (b) the list has six items, the sixth being "qu'il n'avoit aucune des propriétés de l'air fixe". In (b) the candle test is extended: "le charbon y brûloit avec un éclat presque semblable à celui du phosphore, & tous les corps combustibles en général s'y consommoient avec une étonnante rapidité" (p. 525, IMG; not in (a)). (b) also: "cet air, loin d'être de l'air fixe, étoit dans un état plus respirable, plus combustible" against (a) "cet air étoit non-seulement de l'air commun, mais encore qu'il étoit plus respirable, plus combustible".
+11. Weights: same numbers in both: "une once", "quarante-huit grains de charbon" (a p. 431 IMG; b p. 523 OCR; (c) p. 124 IMG: "48 grains"; the OCR of (c) reads "68", an OCR error corrected on the image), "7 gros 18 grains de mercure" (a p. 432 IMG; b p. 524 IMG, "mercure coulant"), "78 pouces cubiques", "un peu moins de deux tiers de grain(s)". (b) adds "coulant" ("de mercure coulant"). 
+12. Conclusion sentences: (a) "c'est au charbon même qu'est dû cet effet"; "ne donneroient que l'air commun"; (b) "c'est à la combinaison de ce dernier, avec la portion pure de l'air qu'est dû cet effet"; "ne donneroient, comme celles de mercure, que de l'air éminemment respirable" (p. 525, IMG).
+13. Nitre: (a) "conversion de l'air commun en air fixe ... est de l'air commun, de l'air atmosphérique privé de son expansibilité" (p. 433, IMG); (b) "conversion d'air éminemment respirable en air fixe ... est la portion respirable de l'air de l'atmosphère privé de son expansibilité, & qui est un des principes constituans de l'acide nitreux" (p. 526, IMG). (a) "il est très-vraisemblable qu'il s'opère"; (b) "on ne peut guère douter qu'il ne s'opère". The statement "un des principes constituans de l'acide nitreux" is only in (b). (a) lists "la propriété de précipiter l'eau de chaux, de s'unir seulement avec la chaux & les alkalis"; (b) "la propriété de s'unir facilement avec la chaux & les alkalis" (the lime-water property is dropped).
+14. Last paragraph: (a) Priestley paragraph, ends "j'espère être bientôt en état de leur exposer les motifs de mes doutes." (b) "Puisque le charbon disparoît ... dans la suite de Mémoires que je donnerai sur cet objet." (see (i)).
+
+**What a reader of 1775 could see (only (a), May 1775 issue) and what only a reader of 1778 could see (only (b), from 1778):**
+- Only (a), 1775: the claim "l'air lui-même en entier, sans altération"; the denial that the principle is "une des parties constituantes de l'air"; the nitrous-air test (the air from the calx "diminué ... par une addition d'un tiers d'air nitreux"); the name of Priestley and the invitation to suspend judgement; "air fixe ou méphitique".
+- Only (b), 1778 or later: "la portion de l'air la plus salubre & la plus pure"; the phrases "éminemment respirable" (as the name of the air); the "éclat presque semblable à celui du phosphore"; "gaseuses"; the principle of nitric acid; the statement that fixed air is the result of the combination of the respirable portion with charcoal; the margin "Relû le 8 Août 1778".
+- No printing says that the changes were made after the reading of 1775. Who changed the text, and when, is **not found** in a document. The only document is the margin "Relû le 8 Août 1778". (Inference of the agent, not in a source: the text of (b) differs from (a) in the places listed; it was printed after 8 August 1778.)
+
+### A.5 The Académie's Histoire, 1775 (printed 1778), Hist. p. 10: a statement of the secretary's part about Priestley, Lavoisier and the air (type D, printing of 1778; not the memoir)
+Hist. 1775, p. 9 (OCR) to p. 10 (IMG leaf 22). Section "Chimie. Sur le fluide qui se dégage des chaux métalliques pendant leur réduction." The text first recalls the memoir of 1774 ("Nous avons rendu compte, dans l'histoire de 1774, d'un Mémoire où M. Lavoisier avoit prouvé que les métaux, en se calcinant, absorboient de l'air") and then says (p. 10, IMG): "Cet air est le même à qui M. Lavoisier a donné le nom d'*air éminemment pur*, que M. Priestlei appelle *air déflogistiqué*, & qui, mêlé avec l'air nitreux, a la propriété de le précipiter sous la forme d'esprit de nitre." (spelling "Priestlei" and "déflogistiqué" as printed). A marginal note (OCR, p. 9): "V. les Mém. p. 520." The Histoire part carries no author's name in the leaves read. Class: judgement in print by the Académie's Histoire (not by Lavoisier); it credits Priestley with the name "air déflogistiqué" and Lavoisier with the name "air éminemment pur". Lavoisier's memoir (b) does not print "air éminemment pur" (it prints "air éminemment respirable"): the two printed names differ; the secretary's name "éminemment pur" is a flag (not found in the memoir).
+
+---------------------------------------------------------------------
+
+## PART B. Priestley: the air from mercurius calcinatus per se (Experiments and Observations vol. 2; Phil. Trans. vol. 65)
+
+### B.1 Heads and printings opened
+
+| Item | Scan | Printing opened | Leaf rule (tested) | Notes |
+|---|---|---|---|---|
+| Phil. Trans. vol. 65 (1775), art. XXXVIII "An Account of further Discoveries in Air. By the Rev. Joseph Priestley, LL.D. F.R.S. in Letters to Sir John Pringle, Bart. P.R.S. and the Rev. Dr. Price, F.R.S.", Letter I, pp. 384 to 394 | `https://archive.org/details/bim_eighteenth-century_philosophical-transactio_royal-society-great-bri_1775_65` | volume title page "PRINTED BY W. BOWYER AND J. NICHOLS FOR LOCKYER DAVIS ... PRINTER TO THE ROYAL SOCIETY. MDCCLXXV." (OCR) | leaf = page + 70 (tested: leaf 454 shows p. 384, leaf 457 p. 387, leaf 458 p. 388, leaf 459 p. 389; found with the hocr page index, because `page_numbers.json` is empty) | OCR of the full text is poor; all quotes below from this item are from the page image (IMG). The scan shows each page with the print of the back of the leaf showing through; the lines quoted were read on the front print. |
+| Experiments and Observations on Different Kinds of Air, vol. 2, "THE SECOND EDITION", London, J. Johnson, MDCCLXXVI (title page, OCR of both scans) | `https://archive.org/details/experimentsobser02prie` (Adams copy) and `https://archive.org/details/b30532401_0004` (Wellcome copy) | **second edition 1776**. The first printing of vol. 2 (1775) was **not found** on archive.org. Both scans carry "THE SECOND EDITION ... MDCCLXXVI"; the archive.org field "date: 1775" of the second item is a catalogue field, not the title page (flag). | leaf = page + 54 (tested: leaf 88 shows p. 34, leaf 90 p. 36, leaf 99 p. 45, leaf 102 p. 48; json correct) | Pages 34, 36 (full), 45 and 48 (partial) are IMG; all other vol. 2 pages cited are OCR (page number from the OCR running head). |
+| vol. 1 | `experimentsobser01prie` (text `pr_v1_obs01.txt`) and a second scan (`pr_v1_1774.txt`) | both scans are later printings ("edition corrected", title page OCR garbled; "second edition corrected" 1775 read in an earlier step); the first printing of 1774 **not found**, although the archive.org field of the first item says "1775" | not used for images | OCR of both vol. 1 texts: **0 hits for "dephlogist"** (so the word is not in vol. 1). |
+| vol. 3 | `experimentsobser03prie` (text `pr_v3_obs03.txt`) and a Wellcome scan (`pr_v3_bim1777.txt`; set record says "Vol. 3, 1st. ed., 1777", REC) | 1777; title page not opened as image | not used for images | Preface pp. vii to viii and xxvii to xxx read in OCR only. |
+
+### B.2 The account of the experiment, in order (vol. 2, second edition 1776, "Of Dephlogisticated Air, and the Constitution of the Atmosphere", pp. 33 ff; Priestley's own later narrative, type D: printed 1775/76, not a laboratory record)
+
+Class for all rows below: date or use of work, except where marked.
+
+1. **Date, apparatus, first result (p. 34, IMG).** "With this apparatus, after a variety of other experiments, an account of which will be found in its proper place, on the 1st of August, 1774, I endeavoured to extract air from mercurius calcinatus per se; and I presently found that, by means of this lens, air was expelled from it very readily. Having got about three or four times as much as the bulk of my materials, I admitted water to it, and found that it was not imbibed by it. But what surprized me more than I can well express, was, that a candle burned in this air with a remarkably vigorous flame, very much like that enlarged flame with which a candle burns in nitrous air, exposed to iron or liver of sulphur; but as I had got nothing like this remarkable appearance from any kind of air besides this particular modification of nitrous air, and I knew no nitrous acid was used in the preparation of mercurius calcinatus, I was utterly at a loss how to account for it." (the printed form is "ift of Auguft"; the long s is read as s.) The apparatus on p. 33 to 34: a burning lens and mercury (or water) trough; the lens diameter is printed in PT 65 p. 386 to 387: "I have now procured one of twelve inches in diameter" (IMG, "twelve" on p. 386, "inches in diameter" on p. 387). Warltire (a lecturer at Calne) supplied "many substances" (p. 34, IMG).
+2. **Same property from red precipitate (p. 35, OCR):** "At the same time that I made the above-mentioned experiment, I extracted a quantity of air, with the very same property, from the common red precipitate ... made me conclude that this peculiar property ... depended upon something being communicated to it by the nitrous acid; and since the mercurius calcinatus is produced by exposing mercury to a certain degree of heat, where common air has access to it, I likewise concluded that this substance had collected something of nitre, in that state of heat, from the atmosphere."
+3. **Genuine mercurius calcinatus (p. 36, IMG):** Warltire gave a sample "which, he told me, he could warrant to be genuine"; with longer heat "I extracted much more air from it than from the other."
+4. **Paris, October 1774 (p. 36, IMG; the one passage on Lavoisier and Paris 1774; one ledger row, L-O5-2):** "being at Paris in the October following, and knowing that there were several very eminent chymists in that place, I did not omit the opportunity, by means of my friend Mr. Magellan, to get an ounce of mercurius calcinatus prepared by Mr. Cadet, of the genuineness of which there could not possibly be any suspicion; and at the same time, I frequently mentioned my surprize at the kind of air which I had got from this preparation to Mr Lavoisier, Mr. le Roy, and several other philosophers, who honoured me with their notice in that city; and who, I dare say, cannot fail to recollect the circumstance." (The name "Lavoisier" is printed without a full stop after "Mr".) Class: tie (Priestley's statement; the Lavoisier side is in Part A, A.5, and in section E).
+5. **Belief at that time (p. 37, OCR):** "I had no suspicion that the air which I had got from the mercurius calcinatus was even wholesome, so far was I from knowing what it was that I had really found". Red lead gave the same kind (p. 37 to 38, OCR); "As I never make the least secret of any thing that I observe, I mentioned this experiment also ... to all my philosophical acquaintance at Paris, and elsewhere; having no idea, at that time, to what these remarkable facts would lead" (p. 38, OCR).
+6. **After return, "Nov. 19" (1774; p. 38 to 39, OCR):** from "about one fourth of an ounce" of the Cadet calx "an ounce-measure of air"; a candle burns "with a vivid flame"; after agitation in water more than ten times as long as would spoil "modified nitrous air", a candle "still burned in it with a strong flame".
+7. **1 March 1775: the nitrous-air test is applied for the first time (p. 40 to 41, OCR):** "Till this 1st of March, 1775, I had so little suspicion of the air from mercurius calcinatus, &c. being wholesome, that I had not even thought of applying to it the test of nitrous air; ... putting one measure of nitrous air to two measures of this air, I found, not only that it was diminished, but that it was diminished quite as much as common air, and that the redness of the mixture was likewise equal to that of a similar mixture of nitrous and common air." He gives up the nitre hypothesis (p. 41, OCR).
+8. **2 March 1775 (p. 42, OCR):** "after the above-mentioned mixture of nitrous air and the air from mercurius calcinatus, had stood all night ... a candle burned in it, and even better than in common air."
+9. **8 March 1775: mouse (p. 43 to 44, OCR):** "On the 8th of this month I procured a mouse ... two ounce-measures of the air from mercurius calcinatus. Had it been common air, a full-grown mouse, as this was, would have lived in it about a quarter of an hour. In this air, however, my mouse lived a full half hour". Own judgement on the test (p. 44, OCR): "so little accuracy is there in this method of ascertaining the goodness of air; and indeed I have never had recourse to it for my own satisfaction, since the discovery of that most ready, accurate, and elegant test that nitrous air furnishes."
+10. **The day after (9 March 1775): numbers (p. 45, IMG for the figures):** "after mixing it with nitrous air, in the usual proportion of two to one, it was diminished in the proportion of 4 1/2 to 3 1/2; that is, the nitrous air had made it two ninths less than before, and this in a very short space of time; whereas I had never found that, in the longest time, any common air was reduced more than one fifth of its bulk by any proportion of nitrous air, nor more than one fourth by any phlogistic process whatever." Next morning another measure of nitrous air: "farther diminished to almost one half of its original quantity"; a third measure: no further diminution (p. 45, IMG; p. 46, OCR). Python check: 1 / (9/2) = 2/9 (equal to the printed "two ninths").
+11. **Measurement of the "degree of purity" (pp. 47 to 48, OCR, p. 48 top IMG):** one measure of nitrous air to two of the air; "A second measure of nitrous air reduced it to two thirds of its original quantity, and a third measure to one half"; then half-measures; "Five measures brought it pretty exactly to its original dimensions." Air from red precipitate: "five measures of nitrous air being received by two measures of this without any increase of dimensions" (p. 48, IMG). Conclusion printed (p. 48, IMG): "Now as common air takes about one half of its bulk of nitrous air ... I conclude that it was between four and five times as good as common air. It will be seen that I have since procured air better than this, even between five and six times as good as the best common air that I have ever met with." Python check: 5 measures per 2 measures = 5/2 per measure; common air 1/2 per measure; ratio 5 (the text says "between four and five", from "more than four half-measures" to "five half-measures").
+12. **Inference printed (p. 48 to 49, OCR):** "being capable of taking more phlogiston from nitrous air, it therefore originally contains less of this principle". Then the lead calces: red lead, massicot, litharge (pp. 49 to 51, OCR); red lead gave "a considerable quantity of dephlogisticated air" (p. 49).
+13. **Weights (section V "Miscellaneous Observations on the Properties of Dephlogisticated Air", pp. 51 to 53, OCR).** Weighings are of red lead, not of the calx of mercury. (i) "two ounces four pennyweights of red lead ... twenty ounce-measures of dephlogisticated air ... the residuum ... weighed 1 oz. 16dwt. 18gr.; so that twenty ounces of air ought to have weighed 7 dwt. 6 gr. which is beyond all proportion" (p. 51). (ii) an ounce of red lead moistened with smoking spirit of nitre, "1 oz. 6 dwt. 12 gr."; half in a gun-barrel gave 22 ounce-measures; the other half "had lost nineteen grains in weight ... which is certainly a great deal too much" (p. 52). (iii) the Cavendish method with a bladder: "fifty-five ounce-measures, or one pennyweight nine grains of common air" (p. 53). Python (`numbers_check.py`): (i) 44 dwt - 36 dwt 18 gr = 174 gr = 7 dwt 6 gr with 24 gr per dwt (equal to the printed value); 174 gr / 20 ounce-measures = 8.7 gr per ounce-measure, against 33 gr / 55 = 0.6 gr (bladder), ratio 14.5; (ii) 19 gr / 22 = 0.864 gr per ounce-measure, ratio 1.44 to the bladder figure. The weighing of the calx of mercury before and after: **not found** in vol. 2 (searched "weigh" in the whole OCR text, 20 hits; none for mercurius calcinatus) and **not found** in PT 65.
+14. **Uncertainty as printed:** no error bars. Printed estimates: "I conclude that it was between four and five times as good as common air" (p. 48); "five or six times better" (PT 65 p. 387); mouse test judged inaccurate by Priestley (p. 44).
+
+### B.3 Phil. Trans. vol. 65 (1775): first use of "dephlogisticated air" found, with numbers (IMG)
+
+- Head (p. 384, IMG): "LETTER I. TO SIR JOHN PRINGLE, BART. P. R. S. DEAR SIR, March 15, 1775." Margin "Redde, May 25, 1775." (printed in the margin of the first page of the letter; "Read" in the form "Redde" is as the scan shows; read on the image).
+- p. 385 (IMG): the airs treated by the lens; "I have now added three more; viz. the vitriolic, the nitrous, and the vegetable" (acid airs).
+- p. 387 (IMG): "But the most remarkable of all the kinds of air that I have produced by this process is, one that is five or six times better than common air, for the purpose of respiration, inflammation, and, I believe, every other use of common atmospherical air. As I think I have sufficiently proved, that the fitness of air for respiration depends upon its capacity to receive the phlogiston exhaled from the lungs, this species may not improperly be called, dephlogisticated air. This species of air I first produced from mercurius calcinatus per se, then from the red precipitate of mercury, and now from red lead. The two former of the substances yield it pure;" and p. 388: "but the red lead I have generally met with yields a greater proportion of fixed air along with it."
+- p. 388 (IMG), the tests with numbers: "That this air is of that exalted nature, I first found by means of nitrous air, which I constantly apply as a test of the fitness of any kind of air for respiration, and which I believe to be a most accurate and infallible test for that purpose. Applying this test, I found, to my great surprize, that a quantity of this air required about five times as much nitrous air to saturate it, as common air requires. Common air is diminished about one-fifth, by a mixture of one-half nitrous air; but one quantity of this air was diminished one-half, and another two-thirds, by the addition of twice as much nitrous air; and three times the quantity, left it little more than it was at the first. A candle burned in this air with an amazing strength of flame; and a bit of red hot wood crackled and burned with a prodigious rapidity ... But to complete the proof of the superior quality of this air, I introduced a mouse into it; and in a quantity in which, had it been in common air, it would have died in about a quarter of an hour, it lived, at two different times, a whole hour, and was taken out quite vigorous; and the remaining air appeared to be still, by the test of nitrous air, as good as common air."
+- p. 389 (IMG): conjecture "that the nitrous acid is the basis of common air, and that nitre is formed by a decomposition of the atmosphere. But it is possible I may think otherwise to-morrow." and "Examining all the degrees of the calcination of lead, I found nothing but fixed air, or a little phlogisticated common air, till I came to masticot".
+- **First use of the word:** this letter (dated 15 March 1775 in the print) is the earliest print of "dephlogisticated air" that I found. Searched: vol. 1 (two scans, OCR, 0 hits). Not searched: any 1774 or earlier Priestley text other than vol. 1 and PT 62 (the tie events of PT 62 are already in the book and were not redone). A claim that it is the first use anywhere is therefore not proved; "first use in the texts searched" is the exact statement.
+- **Difference between the two accounts (flag):** PT 65 p. 388 says one mouse "lived, at two different times, a whole hour"; vol. 2 pp. 44 and 46 says half an hour, then, after the same air was tested, another half hour with a second trial (p. 46 OCR), and three quarters of an hour with a second mouse that "died of cold" (p. 47 OCR). The two accounts are compatible if "a whole hour" is the sum of 2 x 30 minutes. This reading is the agent's; the print does not say it.
+- Table of airs tested: no table in PT 65; the airs are listed in running text (p. 385 to 387: acid airs, inflammable air from metals, fixed air from salts and calces, phlogisticated air, nitrous air forms, the new air). Vol. 2 has a section list (contents, OCR lines 866 ff of `pr_v2_obs02.txt`) and no table of airs found.
+
+### B.4 What Priestley says of others (class: tie, judgement in print, use of work)
+
+- **Preface of vol. 2, pp. vi to vii (OCR):** "Sig. Felice Fontana of Florence, Sig. Landriani of Milan, and Mr. Lavoisier of Paris, have already announced, in their late publications on this subject, that they have much more to follow with respect to it ... Mr. Montigny (when I had the pleasure of meeting him at Mr. Trudaine's, as mentioned in the course of the work) gave me an account of some very curious experiments which he had made on inflammable air ... Mr. Bergman of Upsal, who, as I have said, wrote to me formerly on this subject, has since published a paper on fixed air in the Swedish language, which I cannot read ... we are not without expectations from the oldest living fathers of this philosophy, Dr. Brownrigg and Dr. Black". The preface says of the Paris stay only the Montigny/Trudaine meeting; it does not name Lavoisier as a source of the discovery. Scheele is **not** named in the preface of vol. 2.
+- **Vol. 2 pp. 320 to 322 (OCR, "Misrepresentations of the Author's Sentiments"; found while searching for Cavendish and Black; one extra row, L-O5-6):** "Having mentioned the paper of Mr. Lavoisier's, published in Mr. Rozier's Journal, I would observe, that it appears by it, that, after I left Paris, where I procured the mercurius calcinatus abovementioned, and had spoken of the experiments that I had made, and that I intended to make with it, he began his experiments upon the same substance, and presently found what I have called dephlogisticated air, but without investigating the nature of it; and indeed, without being fully apprised of the degree of its purity. For he had only tried it with one-third of nitrous air, and observed that a candle burned in it with more vigour than in common air". Priestley also writes (p. 313 to 314, OCR) of the sentence of Rozier May 1775 p. 433: "Mr. Lavoisier in Rozier's Journal for May 1775, p. 433, says, 'Since common air is changed into fixed air by a combination with charcoal, it may seem natural to conclude that fixed air is nothing but a combination of common air and phlogiston. This opinion is that of Monsieur Priestley.' ... every thing that is English is not mine." This matches the sentence of Part A (a) p. 433 and is the only place where the (a) text is read by a contemporary; the sentence was deleted in (b) (A.4 (i)).
+- **Cavendish:** weighing method with a bladder, vol. 2 pp. 52 to 53 (OCR): "that which was used by Mr. Cavendish in weighing fixed and inflammable air"; and p. 314 to 315 (OCR): "Indeed, I never made any observation of my own on that subject, having only adopted the conclusion of Mr. Cavendish, whose discovery it was" (fixed air heavier than common air). **Black:** vol. 2 preface p. vii (above); also "Dr. Black" in the list of old fathers. In Scheele's Vorrede the "Blackische Theorie" is named (D.2). Black and Cavendish are not named in PT 65 pp. 384 to 389 (IMG).
+- **Vol. 3, preface, pp. vii to viii and xxvii to xxx (1777, OCR):** names "the Duc de Chaulnes, besides Mr. Lavoisier, and several others, in France". On pp. xxvii to xxx Priestley discusses a memoir of Lavoisier in the "Recueil de Mémoires sur la formation et fabrication du salpêtre" (cited at "p. 602" and "p. 617"): "Mr. Lavoisier candidly acknowledges that, except this one fact, viz. the complete revivification of the mercury from a solution of it in spirit of nitre, all the other facts, from which he reasons in this Memoir, were discovered by myself" (p. xxix, OCR). This is Priestley's report of Lavoisier's text (type D for Priestley; the Lavoisier original was **not found**: no scan of the Recueil was found in one archive.org search). Priestley also reports that he repeated the revivification with "lydwts. 13grs." (OCR; the number is not reliable) of mercury and found a loss of "15dwt." (OCR, not reliable): not used.
+
+---------------------------------------------------------------------
+
+## PART C. Bayen (Rozier, Observations sur la physique, 1774 and 1775)
+
+### C.1 Heads
+
+| Paper | Where | Printing | Dates | Leaf rule |
+|---|---|---|---|---|
+| "Essais chymiques ... Première partie" (precipités de mercure, dans la vue de découvrir leur nature) | Rozier tome III, Part I, "FEVRIER 1774" issue, begins p. 127 (TOC, OCR: "par M. BAYEN, 127"); the Lavoisier passage is on pp. 136 to 137 (OCR; header 136 at OCR line 7536) | `https://archive.org/details/observationsetm03pari` | issue month Feb 1774 by the running head (OCR) and by Bayen's own footnote of Part 2: "La première partie a été imprimée au mois de Février dernier" (p. 278, OCR) | not used for images |
+| "... seconde partie" | tome III, Part I, "1774. AVRIL" (running head "1774. AVRIL. Nn2", OCR), pp. 278 to 2xx | same | April 1774 (also Bayen's own words in Part 3: "au mois d'Avril de l'année dernière") | leaf = page + 22 here (tested: leaf 305 = p. 283, leaf 306 = p. 284; json says p. 284 = leaf 296, **wrong by 10 leaves**) |
+| "Lettre à l'Auteur de ce Recueil" on Jean Rey | tome V, Part I, 1775, pp. 47 to 53 (TOC OCR: "Lettre de M. Bayen ... sur la cause de l'augmentation de la pesanteur ... 47") | `https://archive.org/details/observationsetm05pari` | no month in the OCR running head ("Tome V, Part. I. 1775") | not used |
+| "Essais chymiques ... Troisième partie" | tome V, Part II, 1775, pp. 147 to 166 | same | month Feb 1775 per a note in Rozier tome VI (OCR, line 3538 of `observationsetm06pari_djvu.txt`: "Voyez le Journal de Physique, Février 1775"); the issue month is not on the page read (running head only "Tome V, Part. II. 1775") | **leaf = page + 10** (tested: leaf 166 = p. 156, leaf 169 = p. 159; json correct) |
+| further Bayen paper | tome VI, "Expériences faites sur quelques précipités de mercure ..." p. 487 (TOC OCR, tome VI) | `observationsetm06pari` | not read | not read; flag |
+| "Opuscules chymiques" 1798 | not opened (the brief asks to record only) | no copy looked for | 1798 as named in the brief; no text read | not searched |
+
+### C.2 What Bayen prints (numbers)
+
+- **Part 3, p. 156 (IMG, leaf 166):** "J'ai mis, dans une petite retorte de verre lutée, une once de mercure précipité per se ... La réduction a été complette ... il s'est trouvé, dans la boule du conducteur, sept gros dix-huit grains de mercure revivifié. La diminution qui étoit de cinquante-quatre grains, faisoit à-peu-près le poids du fluide élastique, qui avoit déplacé les quarante-trois onces d'eau (1)." The water level had settled at "quarante-cinq onces" (translation by the agent: I put one ounce of mercury precipitated per se into a small luted glass retort ... the reduction was complete ... in the ball of the conductor were found seven gros eighteen grains of revivified mercury. The loss, which was fifty-four grains, was about the weight of the elastic fluid that had displaced the forty-three ounces of water). Footnote (1) on p. 156 (OCR): "On connoissoit depuis long-tems la réduction du mercure précipité per se sans addition d'aucune matière charbonneuse; M. Déyeux l'avoit faite avant moi, & M. Rouelle dit positivement ... Voyez ses procédés imprimés en 1774, Page 150." So Bayen credits Déyeux and Rouelle for the reduction without charcoal.
+- **Python check:** 1 ounce - 7 gros 18 grains = 54 grains if 1 ounce = 576 grains = 8 gros of 72 grains. The ratio 72 grains per gros is **not printed** on p. 156; the numbers on that page are consistent with it. The print gives "quarante-cinq onces" for the level and "quarante-trois onces" for the displaced water; the difference between 45 and 43 is not explained on the page (flag).
+- **Part 2, p. 284 (IMG, leaf 306), experiment II:** "deux gros soixante-trois grains de la chaux mercurielle ci-dessus ont fourni en se réduisant, un volume de fluide élastique à-peu-près égal à treize onces six gros d'eau. Je n'ai eu que deux gros quarante-quatre grains de mercure revivifié ; ce qui fait une diminution de poids dans la chaux mercurielle de dix neuf grains ; le charbon resté dans la retorte avoit perdu quatre grains de son poids ... la quantité de fluide élastique qui s'est dégagée de notre chaux mercurielle, pesoit au moins quinze grains ... quinze grains de ce fluide n'ayant déplacé qu'environ treize onces six gros d'eau, il faut que le fluide élastique soit beaucoup plus pesant que l'air de l'athmosphère." Python: 207 gr - 188 gr = 19 gr; 19 - 4 = 15 gr (equal to the printed numbers). This experiment used 12 grains of charcoal (p. 284); Bayen calls his early work "dirigées par le préjugé" (p. 283, IMG).
+- **Name of the fluid:** "fluide élastique" in all three papers. Part 2 p. 282 (OCR): "d'après M. Lavoisier, j'adopterai le terme de fluide élastique, & je l'emploierai toutes les fois qu'il faudra nommer l'air fixe des Anglois, l'acidum pingue de M. Meyer, &c." (Bayen thus equates the fluid with fixed air in 1774.) Part 3 p. 159 (IMG): "Des expériences sans nombre démontrent que le corps, qui s'unit aux métaux pendant la calcination, est un fluide élastique ; & quelques-unes prouvent déja que ce fluide est fourni par l'atmosphère ; celles sur-tout que M. Lavoisier vient de publier, sont bien propres à dissiper les doutes qu'il est naturel d'avoir sur un fait aussi intéressant, qui n'avoit pas, à la vérité, échappé aux spéculations chymiques de Jean Rey, mais qui s'étoit dérobé, jusqu'à ces derniers tems, aux recherches de la Chymie expérimentale." Then (p. 159 to 160, IMG for the first lines): "quelle est celle [des substances] qui calcine les métaux ? Est-ce le fluide élastique pur & simple, ou seroit-ce le même fluide déja combiné de manière à former un mixte du genre des acides ? ... j'avoue franchement que les connoissances que j'ai acquises sur cet être, sont trop bornées pour que j'ose prononcer sur sa nature." Footnote (1) on p. 159 (OCR): Hales named the fluid "air", Venel (OCR "Pénel") "the same name for that from mineral waters", "les Physiciens Anglois l'appellent air fixé". Bayen also says that the red-precipitate calx may have taken the fluid from the nitric acid (pp. 160 to 161, OCR). Translation by the agent of the p. 159 text: countless experiments show that the body that unites with metals in calcination is an elastic fluid; and some already prove that this fluid is supplied by the atmosphere; those above all that M. Lavoisier has just published are well fitted to dispel the doubts ... I admit frankly that what I have learned about this being is too limited for me to dare to pronounce on its nature.
+- **Persons named:** Part 1 (Feb 1774, pp. 136 to 137, OCR): "quelques-unes de celles que M. Lavoisier, de l'Académie des Sciences, vient de publier dans un excellent Ouvrage sur l'existence d'un fluide élastique, fixé dans quelques substances" (translation by the agent: some of those that M. Lavoisier ... has just published in an excellent work on the existence of an elastic fluid fixed in some substances; this is a reference to the Opuscules of 1774, an identification by the agent; the Scheele letter, D.4, also calls the book "Opuscules physiques et chimiques, Paris 1774" in Nordenskiöld's heading). Part 2 (April 1774): Lavoisier (p. 282), Hales, Black, Lémery, Charas, Meyer, Van Helmont, Boyle (listed in the OCR text of pp. 281 to 282), Venel and de Morveau in a footnote. Rey letter (1775 Part I, p. 48, OCR): "cette cause est précisément la même que celle dont la vérité vient d'être démontrée par les Expériences que M. Lavoisier a lues à la dernière Séance publique de l'Académie des Sciences". **Priestley and Scheele are not named in any of the Bayen papers read** (OCR search of Part 1 and 2 passages, pp. 127 to 166 of the 1775 text and tome III pp. 127 to 140 and 278 to 290: no hit for "Priestley", "Prieftley", "Scheele"; the hits of "Priestley" in tome III are in other articles).
+- **Test "Bayen found that the fluid is the air that the metal took":** **differs / not confirmed.** In 1774 he equates the fluid with the fixed air of the English and finds it "beaucoup plus pesant que l'air de l'athmosphère" (p. 284). In 1775 he says that the fluid is supplied by the atmosphere (a claim he attributes to Rey and to Lavoisier's experiments) and that he does not know its nature. The sentence that would carry the claim ("the fluid is the air that the metal took") is not in the papers read.
+
+### C.3 Order of dates (types in section F.1)
+
+Bayen Part 1 Feb 1774; Part 2 Apr 1774; Rey letter 1775 Part I; Part 3 1775 Part II (Feb 1775 by the Mongès note). All of these precede the reading of Lavoisier's memoir (26 April 1775) and its printing (May 1775). The weights of Bayen (1 ounce, 7 gros 18 grains out) are the same two numbers that Lavoisier prints in 1775 (p. 432 (a), IMG): see F.2.
+
+---------------------------------------------------------------------
+
+## PART D. Scheele
+
+### D.1 Heads of the book (IMG)
+
+- **Title page (leaf 1-2 of `https://archive.org/details/CarlWilhelmSche00Sche`, Burndy/Evans copy, OCR with the page checked on the scan):** "Carl Wilhelm Scheele's d. Königl. Schwed. Acad. d. Wissenschaft. Mitgliedes, Chemische Abhandlung von der Luft und dem Feuer. Nebst einem Vorbericht von Torbern Bergman, Chem. und Pharm. Prof. und Ritter; verschied. Societ. Mitglied. Upsala und Leipzig. Verlegt von Magn. Swederus, Buchhändler; zu finden bey S. L. Crusius." The year 1777 is printed at the foot of the Bergman Vorbericht (below). A second scan of the 1777 book is `10073708bsb` (BSB; not compared). Ostwald's reprint of 1894: `chemischeabhandl00scheuoft` (not used for quotes).
+- **Leaf rule:** main text p. 1 = leaf 25, so leaf = page + 24 (tested: leaf 36 = p. 12, leaf 62 = p. 38, leaf 66 = p. 42, leaf 67 = p. 43). The Vorrede of Scheele is unpaged (leaves 5 to 8); the Bergman Vorbericht pp. 1 to 16 (leaf 24 = Vorbericht p. 16).
+- **Bergman's Vorbericht, p. 16 (IMG, leaf 24):** signed "T. Bergman. Upsala d. 13 Julii 1777." Quote: "Schließlich muß ich noch erwähnen, daß dieses meisterhafte Werk schon bey nahe zwey Jahre fertig gewesen, ob es gleich wegen mehrere Ursachen, die hier anzuführen überflüßig sind, erst jezt herausgegeben wird. Hiedurch ist es aber geschehen, daß H. Priestley, ohne von des Hr Scheele's Arbeit zu wissen, noch vorher unterschiedliche neue Eigenschaften, die der Luft eigen sind, beschrieben hat." Translation by the agent: Finally I must mention that this masterly work had been finished for almost two years, but is published only now for several reasons that need not be given here. Hence it happened that Mr. Priestley, without knowing Mr. Scheele's work, described before it several new properties that belong to air. Class: judgement in print by Bergman, 13 July 1777: "almost two years" before July 1777 is about mid-1775 (type D for Bergman's statement; the date of the manuscript is not printed in the book).
+
+### D.2 Scheele's own statements
+
+- **Vorrede (unpaged, IMG leaves 5 to 6):** "Ich hatte bereits den Haupt-Theil dieser Versuche ausgearbeitet, wie ich die schönen Erfahrungen des Herrn Priestleys zu Gesichte bekam, und obgleich die Meyersche Theorie nur wenig Beifall findet, so behalten doch seine Versuche allemahl ihren Werth". Translation by the agent: I had already worked out the main part of these experiments when I saw Mr. Priestley's fine experiments, and although Meyer's theory finds little approval, his experiments always keep their value. The book prints no date of the experiments. Scheele names Priestley and does not name Lavoisier; the word "Feuer-Luft" (Feuerluft) is defined in the Vorrede ("deßwegen ich auch solche Luft, die Feuer-Luft genennet habe").
+- **Bergman's naming (Vorbericht p. 4, IMG, leaf 12; leaf = page + 8 in the Vorbericht):** the air is "eine Mischung ... die aus drey verschiedenen Materien, nämlich, aus guter Luft, verderbter Luft und Luftsäure besteht. Die erste nennt Herr Priestley, wo nicht unrecht, doch sehr gezwungen, die phlogisticirte Luft. Herr Scheele aber mit mehrerm Grunde, Feuerluft, indem nur diese allein das Feuer unterhält, die andern beyden es aber auslöschen." Translation by the agent: the first [the good air] Mr. Priestley calls, if not wrongly then very forcedly, phlogisticated air; Mr. Scheele with better reason "Feuerluft", since only this one keeps the fire, the other two put it out. **Flag:** the printed word is "phlogisticirte" and the print is clear; in Priestley's own prints "phlogisticated air" is the air that does not support a candle (vol. 2 p. 389 in PT 65: "a little phlogisticated common air"), and the good air is "dephlogisticated" (PT 65 p. 387). Bergman's sentence in July 1777 therefore does not match Priestley's usage; whether it is Bergman's slip or the translator's is not found.
+- **Experiments with numbers (IMG):** §35 "Vierter Versuch", p. 38: "Ich legte eine Unze gereinigten Salpeter in einer gläsernen Retorte zum Destilliren ein ... In der Blase erhielt ich die reine Feuer Luft, welche den Raum von 50 Unzen Waßer einnahm." (the OCR read "30"/"Jo"; the image shows "50"). §40 "Siebender Versuch", pp. 42 to 43: "a) Ich tröpffelte eine Auflösung des Weinstein Alkali in eine Auflösung des corrosivischen Sublimats, den erhaltenen braunrothen Präcipitat wusch ich ab und trocknete ihn; darauf legte ihn in offenen Feuer, in einer kleinen Retorte welche mit einer Luft leeren Blase versehen war, zur Reduction ein. So bald der Kalck zu glühen anfieng wurde die Blase ausgedehnet und das Quecksilber stieg in dem Halse. Die erhaltene Feuer Luft hatte etwas Luft Säure bey sich. b) Der durch die Säure des Salpeters in Kalck verwandelte Mercurius oder rothe Präcipitat, auf eben die Art behandelt, verhielt sich gleichfalls so; Hier erhielt ich eine reine Feuer Luft ohne Luft Säure in sich zu haben." Translation by the agent: (b) the mercury turned into a calx by the acid of saltpetre, or red precipitate, treated in the same way, behaved likewise; here I obtained a pure fire air without having air-acid in it. (The OCR read the label "b)" as "5)"; the image shows "b)".) The mercury weights and the volume of the Feuerluft from the mercury calx are **not printed** in §40 (searched the section; none). Scheele's experiments are at once the nitre route (§35) and the mercury calx route (§40) and others (manganese, etc., not read).
+- **Scheele's date of experiments:** only the statements above. The laboratory notes dated 1771 and 1772 and "weit früher als im September 1774" are Nordenskiöld's claim (1892, SEC, OCR p. 408; image of pp. 406 to 407 read, p. 408 OCR only): "Hieraus geht unzweideutig hervor, dass ... Scheele weit früher als im September 1774 nicht nur den Sauerstoff isolirt, sondern auch die wichtigsten Eigenschaften desselben festgestellt hatte." Class: H (historian's argument, 1892; the laboratory note itself is printed in Nordenskiöld p. 460, not opened).
+
+### D.3 The letter of Scheele to Lavoisier, Upsala 30 September 1774 (IMG, Nordenskiöld, "Carl Wilhelm Scheele. Nachgelassene Briefe und Aufzeichnungen", Stockholm 1892, pp. 406 to 407, no. 135; scan `https://archive.org/details/nachgelassenebri00scheuoft`; leaf = page + 54, tested: leaf 460 = p. 406, leaf 461 = p. 407)
+
+Copied in full (French as printed; the editor's footnotes marked N.):
+
+"A Upsale le 30. Sept. 1774. Monsieur, J'ai reçu par M. le secrétaire Wargentin un livre qu'il dit que vous avés eu la bonté de me donner. Quoique je n'aye pas l'honneur d'être connu de vous, je prends la liberté de vous remercier très humblement. Je ne désire rien avec tant d'ardeur que de vous pouvoir faire montrer paraître [N. footnote 1, set after "paraître": "Dieses unnöthige Wort fehlt im Concept", that is: this superfluous word is missing in the draft] ma reconnaissance. J'ai longtemps souhaité de pouvoir lire un recueil de toutes les expériences qu'on a faites en Angleterre, en France et en Allemagne, de toutes sortes [N.: Concept: tant de sortes] d'air. Vous n'avés pas seulement satisfait à ce souhait, mais vous avés aussi, par de nouvelles expériences, donné aux savants les plus belles occasions de mieux examiner à l'avenir le feu et la calcination des métaux. J'ai fait, pendant quelques années, des expériences de plusieurs sortes d'air, et j'ai aussi employé beaucoup de soins [N.: Concept: temps] à découvrir les singulières qualités du feu, mais je n'ai jamais pu composer un air ordinaire de l'air fixe. J'ai bien plusieurs fois tâché, selon les avis de Monsieur Priestley, de produire un air ordinaire de l'air fixe par un mélange de limaille de fer, de soufre et d'eau, mais il ne m'a jamais réussi, parce que l'air fixe s'est toujours uni au fer et l'a fait soluble dans l'eau. Peut-être, que vous ne savés non plus aucun moyen de le faire. Parce que je n'ai point de grand verre brûlant, je vous prie de faire un essai avec le vôtre de cette manière. Dissolvés de l'argent dans l'acide nitreux et le précipités par l'alkali de tartre, lavés ce précipité, séchés-le et le réduisés par le verre brûlant dans votre machine fig. 8; mais parce que l'air dans cette cloche [N.: Concept: recipient] de verre est tel que les animaux s'y meurent et une partie de l'air fixe se sépare de l'argent dans cette opération, il faut mettre un peu de chaux vive dans l'eau où l'on a mis la cloche afin que cet air fixe se joigne plus vite avec la chaux. C'est par ce moyen que j'espère que vous verrés combien d'air se produit pendant cette réduction, et si une chandelle allumée pouvait soutenir la flamme et les animaux vivre là-dedans. Je vous serai infiniment obligé, si vous me faites savoir le résultat de cet experiment. J'ai l'honneur d'être toujours avec beaucoup d'estime, Monsieur, Votre très humble serviteur C. W. Scheele."
+
+(The letter is copied from the image sentence by sentence. The print has accents; in my copy I may have set an accent differently from the print in single words ("brûlant", "précipités", "séchés"): the copy is a faithful word copy, not a letter-for-letter copy. The words in square brackets are the editor's footnotes N., summarised by the agent.) Translation by the agent (essentials): He thanks Lavoisier for a book received through the Secretary Wargentin. He has studied several kinds of air for some years and the qualities of fire; he never managed to make ordinary air from fixed air, as Priestley advised. He asks Lavoisier to reduce silver carbonate (silver dissolved in nitric acid and precipitated with potash) with a burning glass, with a little quicklime in the water of the bell, to see how much air is produced and whether a lit candle burns in it and animals live in it. He asks for the result.
+
+- **Nordenskiöld's head note (p. 406, IMG):** "Inhalt. Dankt für ein Buch (Opuscules physiques et chimiques, Paris 1774)." The book is named by the editor, not in the letter.
+- **Manuscript (Nordenskiöld p. 402, OCR):** the draft ("Concept") was found among Scheele's papers in the library of the Swedish Academy; "Da aber auch der Brief selbst unter den von Lavoisier hinterlassenen Papieren wiedergefunden und in der Revue générale des sciences pures et appliquées 1:re année, N:o 1, p. 1, Paris 1890, veröffentlicht worden ist". So the sent letter was found in Lavoisier's papers (SEC, 1892; the 1890 print not opened). Nordenskiöld also says the letter is "wahrscheinlich der einzige, den Scheele an den grossen französischen Forscher geschrieben hat" (p. 402, OCR).
+- **Did Lavoisier answer?** **Not found.** Nordenskiöld prints no answer and says nothing of one (searched all hits of "Lavoisier" in the OCR text: the lines of the preface, the Hising/Lavoisier chapter, the Gahn letters, the remarks of the editor; none says that Lavoisier replied). I did not open the 1890 Revue générale and did not search the Lavoisier correspondence.
+- **Test of the letter.** (a) It is dated 30 Sep 1774 (IMG). (b) It describes the silver carbonate experiment as a request, not as a result: Scheele does not say that he had made it. It does not say "Feuerluft" and does not describe the air from mercury calx. (c) The editor's claims (pp. 407 to 408, OCR) that it proves Scheele isolated oxygen "weit früher" rest on the laboratory notes (p. 460) and on an inference about silver carbonate, class H, 1892; the letter itself says that Scheele had "des expériences de plusieurs sortes d'air" for years, and nothing more precise. (d) The same editor's statement (p. 408) "Priestley isolirte am 1. August 1774 in England Sauerstoffgas durch Glühen rothen Quecksilberoxydes. Im October 1774 theilte er in Paris seine Entdeckung einigen bei Lavoisier versammelten französischen Chemikern mit" is a modern summary of Priestley's text of B.2 items 1 and 4 (it adds "bei Lavoisier versammelten"; Priestley prints only that he told "Mr Lavoisier, Mr. le Roy, and several other philosophers").
+
+---------------------------------------------------------------------
+
+## PART E. Lavoisier in the Académie volume of 1777 (printed 1780): "air vital" and "principe oxygine"
+
+- **Volume:** "HISTOIRE DE L'ACADÉMIE ROYALE DES SCIENCES. ANNÉE M. DCCLXXVII. Avec les Mémoires de Mathématique & de Physique, pour la même Année ... A PARIS, DE L'IMPRIMERIE ROYALE. M. DCCLXXX." (OCR of the title page of `https://archive.org/details/histoiredelacad77hist`). Leaf rule: Histoire part leaf = page + 14 (tested: leaf 37 = p. 23); `page_numbers.json` has two page series; the first series is right for the Histoire part.
+- **First "air vital" in the volume: Hist. 1777, p. 23 (IMG, leaf 37)**, section "Chimie. Sur les fluides aériformes" (pp. 20 to 24; head p. 20, OCR). Quote: "M. Priestley a donné à l'air qui se produit par la réduction du mercure précipité per se sans addition, le nom d'air déphlogistiqué, ce nom est une conséquence du système de ce Physicien célèbre, & d'ailleurs cet air est celui où les corps brûlent plus facilement & dont la présence paroît même nécessaire à la combustion. Mais cet air est aussi celui où les animaux peuvent vivre le plus long-temps, & même sans lequel ils ne peuvent vivre : on lui a donné en conséquence le nom d'air pur, comme si la salubrité d'un air pour les animaux qui le respirent, étoit une preuve de sa pureté ; on l'a aussi appelé air respirable, air éminemment respirable, nom auquel nous avons cru devoir substituer celui d'air vital, parce que l'expérience a prouvé que cet air est nécessaire à la vie". Translation by the agent: M. Priestley gave to the air produced by the reduction of mercury precipitated per se without addition the name "dephlogisticated air"; this name is a consequence of the system of this famous physicist ... the air was also called respirable air, eminently respirable air, a name for which we thought we should substitute "vital air", because experience has proved that this air is necessary to life. The page shows "d'air déphlogistiqué" with the long s read as s.
+- **Who is "nous"?** The section is in the Histoire part (the secretary's text); its text says "Tel est le grand travail que M. Lavoisier s'est imposé, et dont les Mémoires suivans font une partie" (p. 21, OCR) and "la doctrine chimique que M. Lavoisier substitue à celle de Stahl" (p. 21 to 22, OCR). The page does not print an author's name. The sentence is a **printing of 1780** (title page); the date of writing is not printed. It is not a text read in 1777. Class: judgement in print and naming. **Credit to Priestley:** the sentence credits Priestley with the name "air déphlogistiqué" and not with the discovery of the air; the sentence that follows says nothing of the discovery.
+- **In the same volume, Lavoisier's own memoirs do not use "air vital":** memoir on the combustion of Kunckel's phosphorus, read 16 April [1777] (margin "Lû le 16 Avril", OCR), pp. 65 to 67 (OCR): "air déphlogistiqué ou air éminemment respirable, tiré de la chaux de plomb ou de mercure" (no name of Priestley in that sentence); memoir on the respiration of animals (OCR, pp. 185 to 193): "M. Priestley, dans un Écrit qu'il a publié l'année dernière à Londres, a reculé beaucoup plus loin les bornes de nos connoissances" (p. 185 to 186, OCR) and "l'air éminemment respirable" (p. 192 to 193, OCR) and many refutations of Priestley's phlogistication opinion (OCR lines 17940 to 18047 of `h77.txt`, pp. 197 to 200 approx.); memoir on pyrophores (pp. 363 to 364, OCR): "l'air éminemment respirable, l'air déphlogistiqué de M. Priestley, se convertissoit en air fixe ou acide crayeux aëriforme". So in the same volume the secretary prints "air vital" for the air that Lavoisier's own memoirs of 1777 call "air éminemment respirable" or "air déphlogistiqué".
+- **"principe oxygine":** **not found.** OCR search of the whole volume (43 244 lines): 0 hits for "oxyg" and "oxig"; 0 hits for "acidifiant". The name "principe oxygine" is therefore not in the 1777 volume. (The memoir "sur l'union du principe oxygine" is dated 1782 by Nordenskiöld, p. 408 to 409 OCR lines 8741 to 8748 of `nord.txt`; not opened.)
+- **Date:** the year of the volume is 1777; the printing is 1780. The first mention of "air vital" in the three printings of Part A is **absent** (A.3).
+
+---------------------------------------------------------------------
+
+## PART F. Tables
+
+### F.1 Dates (each with source and type; D = document of the time, R = later recollection, H = historian's argument; "IMG/OCR" = how I read it)
+
+| Date | Event | Source and page | Type | Read |
+|---|---|---|---|---|
+| 1771 to 1772 | Scheele laboratory notes on the reduction of silver nitrate precipitate giving "aerem fixum und die Hälfte Vitriolluft" | Nordenskiöld 1892, p. 408 quoting p. 460 | H (1892 argument about a lost laboratory note) | OCR; p. 460 not opened |
+| Feb 1774 | Bayen, Essais chymiques, part 1 (names Lavoisier's book) | Rozier tome III, pp. 127 ff, passage pp. 136 to 137 | D | OCR |
+| Apr 1774 | Bayen, part 2; fluid = fixed air, heavier than atmospheric air | Rozier tome III, pp. 278 ff; p. 284 | D | p. 284 IMG; p. 282 OCR |
+| 1 Aug 1774 | Priestley extracts air from mercurius calcinatus per se with the burning lens | Priestley vol. 2 (2nd ed. 1776), p. 34 | D (printed account written in or before 1775; not a notebook) | IMG |
+| 30 Sep 1774 | Scheele writes to Lavoisier from Upsala | Nordenskiöld 1892, p. 406 | D (letter; printed 1890 and 1892 from the sent copy in Lavoisier's papers, SEC) | IMG |
+| Oct 1774 | Priestley in Paris; tells Lavoisier, Le Roy and others of his surprise; calx prepared by Cadet | Priestley vol. 2, p. 36 | D (Priestley's account); the Lavoisier side R/D in A.5 and E | IMG |
+| Nov 1774 | Lavoisier first tries the calx of mercury "au verre ardent" | Rozier tome V, p. 429, footnote 1 | D (Lavoisier's own footnote) | IMG |
+| 19 Nov 1774 | Priestley: candle in the Cadet air after long agitation in water | vol. 2, p. 39 | D | OCR |
+| Feb 1775 | Bayen, part 3, tome V Part II; month by a note in tome VI | Rozier tome V, pp. 147 ff | D (month: note, OCR) | p. 156, 159 IMG |
+| 28 Feb, 1 and 2 Mar 1775 | Lavoisier and Trudaine in Montigny's laboratory: the calx of mercury | Rozier tome V, p. 429, footnote 1 | D | IMG |
+| 1 Mar 1775 | Priestley applies the nitrous-air test to the air from the calx | vol. 2, p. 40 | D | OCR |
+| 8 and 9 Mar 1775 | Priestley: mouse (half an hour); nitrous test 4 1/2 to 3 1/2 | vol. 2, pp. 43 to 45 | D | p. 45 IMG; rest OCR |
+| 15 Mar 1775 | Priestley dates his letter to Pringle ("dephlogisticated air") | PT 65, p. 384 | D | IMG |
+| 31 Mar 1775 | Lavoisier repeats the experiment before La Rochefoucauld, Trudaine, Montigny, Macquer, Cadet | Rozier tome V, p. 429, footnote 1 | D | IMG |
+| 16 Apr 1775 | Easter (computed; `easter_and_diff.py`) | not a source | computed | - |
+| 26 Apr 1775 | Lavoisier reads the memoir "à la rentrée de l'Académie" | Rozier tome V, p. 429 | D | IMG |
+| May 1775 | Rozier tome V, Part V printed (title page "MAI 1775") | Rozier tome V, leaf 407 | D | IMG |
+| 25 May 1775 | Priestley's letter read at the Royal Society ("Redde, May 25, 1775") | PT 65, p. 384 margin | D | IMG |
+| Nov 1775 | Gahn makes an extract of Scheele's "Chemische Abhandlung über Luft und Feuer" | Nordenskiöld 1892, p. 407 footnote (refers to the extract no. 16, p. 78 of the same book) | D (Gahn's extract, SEC) | IMG for the footnote |
+| about mid-1775 | Scheele's work "schon bey nahe zwey Jahre fertig" | Bergman Vorbericht p. 16, 13 Jul 1777 | D (Bergman's statement, 1777; the date is computed from it) | IMG |
+| 1776 | Priestley vol. 2, second edition (the first printing of 1775 not found) | title page | D | OCR |
+| 16 Apr 1777 | Lavoisier reads the memoir on the combustion of phosphorus | Mém. 1777, margin "Lû le 16 Avril" | D | OCR |
+| 1777 | Priestley vol. 3 (preface cites Lavoisier's memoir in the Recueil sur le salpêtre) | vol. 3, preface xxvii to xxx | D | OCR |
+| 13 Jul 1777 | Bergman signs the Vorbericht; book printed 1777 | Scheele 1777, Vorbericht p. 16 | D | IMG |
+| 8 Aug 1778 | Lavoisier reads the memoir again ("Relû le 8 Août 1778"); Mém. 1775 printed 1778 | Mém. 1775 p. 520 margin; title page | D | IMG |
+| 1780 | Académie volume of 1777 printed; Histoire p. 23 prints "air vital" | title page; p. 23 | D | IMG |
+
+Computed intervals (`numbers_check.py`): 1 Aug 1774 to 26 Apr 1775: 268 days; 30 Sep 1774 to 13 Jul 1777: 1017 days; Priestley 1 Mar 1775 to the letter of 15 Mar 1775: 14 days.
+
+### F.2 Table of tests of the air (the data as printed)
+
+| Test | Priestley (vol. 2 and PT 65) | Lavoisier (Rozier May 1775, p. 432 to 433) | Bayen |
+|---|---|---|---|
+| Absorption by water | not imbibed (vol. 2 p. 34, IMG) | air from the calx without charcoal "n'étoit pas susceptible de se combiner avec l'eau par l'agitation" (p. 432, IMG) | not tested for the 1775 calx on p. 156 |
+| Candle | "a candle burned in this air with a remarkably vigorous flame" (p. 34, IMG); "amazing strength of flame" (PT 65 p. 388, IMG) | "les bougies ... ne s'y éteignoient pas, mais la flamme s'y élargissoit d'une manière très-remarquable" (p. 433, IMG) | none |
+| Animal | mouse, half an hour in 2 ounce-measures, against about a quarter of an hour in common air (vol. 2 pp. 43 to 44, OCR); "a whole hour" (PT 65 p. 388, IMG) | "il sembloit au contraire plus propre à entretenir leur respiration" (p. 433, IMG); no time or number printed | none |
+| Nitrous air | one measure to two of the air: diminution "quite as much as common air" (1 Mar 1775, p. 41, OCR); 4 1/2 to 3 1/2 (two ninths; p. 45, IMG); 5 measures per 2 measures; "between four and five times as good" (p. 48, IMG); PT 65 p. 388 (IMG): "about five times as much nitrous air to saturate it" | "diminué comme l'air commun, par une addition d'un tiers d'air nitreux" (p. 432, IMG); one trial, one proportion (one third), no other number | none |
+| Weight of the air | no weighing of this air from the calx; red lead: 174 gr for 20 ounce-measures, "beyond all proportion" (pp. 51 to 53, OCR) | 7 gros 18 grains from "une once" and 78 pouces cubiques: "un peu moins de deux tiers de grain" per pouce (p. 432, IMG) | 54 gr loss and 43 onces of water displaced (Part 3, p. 156, IMG); 15 gr for 13 onces 6 gros of water (Part 2, p. 284, IMG) |
+
+**Check of the printed Lavoisier number (`numbers_check.py`, Fractions):** loss of weight 54 grains (1 ounce minus 7 gros 18 grains, with 72 grains to the gros and 8 gros to the ounce, not printed in the memoir; Bayen's p. 156 gives the same two numbers and a printed loss of 54 grains, which fixes 576 grains to the ounce if 72 grains is the gros) divided by 78 pouces = 9/13 = 0.6923 grain per pouce. The print says "un peu moins de deux tiers de grain"; 2/3 = 0.6667. The computed value is **above** two thirds by a factor 1.038. **Flag (not resolved):** the printed sentence and the computed value do not agree. The three possible causes are (i) the ratio of Paris units used is not the one assumed, (ii) the loss of weight is not 54 grains (the print gives only "une once" and "7 gros 18 grains"), (iii) "un peu moins" is loose. The sentence is the same in (a) and (b).
+
+**Identity of the numbers:** Lavoisier (a) p. 432: "une once" in, "7 gros 18 grains de mercure" out. Bayen (Rozier tome V Part II, Feb 1775, p. 156): "une once de mercure précipité per se" in, "sept gros dix-huit grains de mercure revivifié" out. The two printed pairs are identical. Lavoisier's memoir does not name Bayen (A.2, "quelques Auteurs"). The print does not say whether one took the number from the other, whether both weighed the same quantity independently, or whether the number comes from a sample prepared by the same person (Bayen says on p. 156 that M. Déyeux took the calx out of the flask in his presence). This is a coincidence found in print; its cause is **not found**.
+
+### F.3 Chain of each main result (premise, experiment, datum, conclusion, pages)
+
+**Priestley, the "dephlogisticated air" (vol. 2, pp. 34 to 49; PT 65 pp. 387 to 388).**
+- Premise 1 (p. 34, 35): "I knew no nitrous acid was used in the preparation of mercurius calcinatus"; the vigorous flame is like that in a modification of nitrous air. Premise 2 (p. 35): the calx collects "something of nitre" from the atmosphere. Premise 3 (p. 44): the mouse test is inaccurate; the nitrous test is "most ready, accurate, and elegant".
+- Experiment A (1 Mar 1775): 1 measure nitrous air + 2 measures air: diminution like common air (p. 41). Conclusion A: the air is "fit for respiration" and "all the other properties of genuine common air"; he gives up the nitre hypothesis (p. 41 to 42).
+- Experiment B (8 Mar 1775): mouse half an hour in 2 ounce-measures (pp. 43 to 44). Experiment C (9 Mar): 2:1 mixture diminished 4 1/2 to 3 1/2 (p. 45, IMG); a further measure: nearly one half; third measure: no further diminution (pp. 45 to 46).
+- Experiment D (p. 47 to 48): 5 measures of nitrous air per 2 measures: "between four and five times as good as common air".
+- Conclusion (p. 48 to 49; PT 65 p. 387): "being capable of taking more phlogiston from nitrous air, it therefore originally contains less of this principle" and "dephlogisticated air". Excluded alternatives printed: "the notion of there being no air better than common air" (p. 41); nitre origin (given up p. 41); "adventitious" property (p. 43). Gap: the weighing of the calx: not found (B.2 item 13).
+
+**Bayen, the weight of the fluid (Rozier tome V p. 156, tome III p. 284).**
+- Premise: calces are reducible without charcoal (p. 156 footnote: Déyeux, Rouelle before him). Experiment: 1 ounce calx, retort, pneumatic apparatus (p. 156). Datum: 7 gros 18 grains of mercury; loss 54 grains; 43 ounces of water displaced. Conclusion (p. 157 to 159): the calx owes its state and increase of weight to the elastic fluid; the atmosphere supplies it (Rey, Lavoisier); nature unknown.
+
+**Lavoisier, the principle that combines with metals (Rozier May 1775, pp. 429 to 433).** Premise: calces reduce with charcoal, giving fixed air, not proof that the air was in the calx (p. 430). Experiment 1: 1 ounce calx + 48 grains charcoal, 64 pouces of fixed air (p. 431). Experiment 2: 1 ounce calx alone, 7 gros 18 grains, 78 pouces, no fixed-air properties, candle and animals better (pp. 432 to 433). Conclusion: the principle is "la portion la plus pure de l'air même qui nous environne" (p. 433); the fixed air of the reductions with charcoal is due to the charcoal; Priestley's opinion on fixed air is doubted (p. 433). Excluded alternatives printed: not a constituent part of air, not a special acid in the atmosphere (p. 429). Gaps in the print: no weighing of the calx before and after (only "une once" in), the 54/78 value above, the single nitrous-air proportion (one third).
+
+**Scheele (1777), Feuerluft from nitre and from the red precipitate.** §35 p. 38: 1 ounce of saltpetre in a retort with a bladder; the Feuerluft "den Raum von 50 Unzen Waßer einnahm". §40 pp. 42 to 43: the red precipitate (made with nitric acid) reduced in a retort with a bladder: "eine reine Feuer Luft ohne Luft Säure". Weights of the mercury and the volume: not printed. The Vorrede says the main part was worked out before he saw Priestley's experiments (no date). The two printed numbers are not tied to a conclusion about calcination in these sections; the conclusion about the composition of fire and air is in other sections (not read).
+
+### F.4 What each author knew and said of the others (print only; "-" = not named)
+
+| Author (printing, year) | Priestley | Lavoisier | Bayen | Scheele | Others named |
+|---|---|---|---|---|---|
+| Priestley vol. 2 (1775/76) | - | named: told of the air in Paris Oct 1774 (p. 36); Lavoisier "presently found what I have called dephlogisticated air" (pp. 320 to 321, OCR); preface vi | not named (searched OCR) | not named in the passages read (two OCR hits of "Scheele" in the section on fluor acid (lines 7959 to 8062 of `pr_v2_obs02.txt`); not about the air) | Magellan, Cadet, Le Roy, Warltire, Montigny, Trudaine, Fontana, Landriani, Bergman, Brownrigg, Black, Cavendish, Hales |
+| Priestley PT 65 (1775) | - | not named (pp. 384 to 389, IMG) | not named | not named | none in pp. 384 to 389 |
+| Priestley vol. 3 (1777) | - | named; "candidly acknowledges that ... all the other facts ... were discovered by myself" (p. xxix, OCR) | not searched | one OCR hit (line 22094 of `pr_v3_bim1777.txt`, on a mineral acid "as Mr. Scheele"); different topic | Chaulnes, Landriani, Fontana, Volta, Achard |
+| Lavoisier, Rozier May 1775 (a) | named once, for an opinion on fixed air (p. 433, IMG) | - | not named | not named | Trudaine, Montigny, La Rochefoucauld, Macquer, Cadet, Le Régent, Rey not named in the text read |
+| Lavoisier, Mém. 1775 (b) printed 1778 | not named in the memoir; named in Hist. p. 10 (A.5) | - | not named | not named | same |
+| Lavoisier, Mém. 1777 (printed 1780) | named many times (E) | - | not searched | not searched | Franklin (witness, p. 363, OCR) |
+| Bayen 1774 | not named | named (Feb 1774, Apr 1774) | - | not named | Hales, Black, Meyer, Venel, de Morveau |
+| Bayen 1775 | not named | named (Rey letter; Part 3 p. 159, IMG) | - | not named | Rey, Déyeux, Rouelle, Hales |
+| Scheele letter 30 Sep 1774 | named ("selon les avis de Monsieur Priestley") | addressee | not named | - | Wargentin |
+| Scheele 1777 | named (Vorrede, IMG) | not named | not named | - | Meyer, Black ("Blackische Theorie"), Bergman |
+| Bergman Vorbericht 1777 | named | not named | not named | - | none |
+| Histoire 1777 p. 23 (printed 1780) | named, for the name "air déphlogistiqué" | named elsewhere in the section | - | - | Boyle, Hales, Van Helmont, Stahl |
+
+### F.5 Quantity table (names as the papers print them)
+
+| Quantity (as named) | Paper | Unit as printed | Page |
+|---|---|---|---|
+| "perte de poids"; weight of "mercure" | Lavoisier (a) | gros, grains | p. 432 |
+| volume of air | Lavoisier (a) | pouces cubiques | pp. 431 to 432 |
+| weight of a pouce of air | Lavoisier (a) | grain ("deux tiers de grain") | p. 432 |
+| "diminution" of the mixture with nitrous air | Priestley | measures; fractions (4 1/2 to 3 1/2; "two ninths") | vol. 2 p. 45 |
+| "times as good as common air" | Priestley | ratio of nitrous air taken | vol. 2 p. 48 |
+| weight of air | Priestley | dwt, gr, "ounce-measure" | vol. 2 pp. 51 to 53 |
+| "diminution" of weight; "fluide élastique" weight | Bayen | gros, grains, "onces d'eau" deplaced | Rozier V p. 156; III p. 284 |
+| volume of Feuerluft | Scheele | "Unzen Waßer" | p. 38 |
+
+---------------------------------------------------------------------
+
+## PART G. Verdicts on the step 5 row and the ledger rows
+
+### G.1 Verdicts on `A:Lavoisier:P3.R1`
+
+Row text: "Usual account: the principle is the purest part of the air ('air éminemment respirable'); mercury calx reduced without charcoal gives it." Gap noted by step 5: "no credit to Priestley; the 1775 journal version and the 1778 version differ".
+
+| Part of the row | Verdict | Where |
+|---|---|---|
+| The principle is the purest part of the air | **confirmed IMG** for both printings: (a) p. 433 "la portion la plus pure de l'air même qui nous environne"; (b) pp. 520 to 521 "la portion de l'air la plus salubre & la plus pure" and p. 525 "la portion la plus pure de l'air même" (p. 520, 525 IMG) | A.3 |
+| The name "air éminemment respirable" | **differs**: not in the text of (a) (OCR search; (a) prints "plus respirable"); in (b) pp. 521, 525, 526. The Histoire 1775 p. 10 prints "air éminemment pur" as Lavoisier's name (A.5), which is in neither memoir text | A.3, A.5 |
+| Mercury calx reduced without charcoal gives it | **confirmed IMG** in (a) p. 432 and (b) p. 524 (the air gives no fixed-air properties; candle and animals better) | A.2 |
+| "No credit to Priestley" in the memoir | **differs**: (a) names Priestley once, for an opinion on fixed air (p. 433, IMG), and credits him with nothing on the air from the calx; (b) and (c) name him nowhere. Outside the memoir the Histoire 1775 p. 10 names Priestley for the name "air déflogistiqué" (A.5), and Lavoisier's own memoirs of 1777 name him many times (E) | A.4 (i), E |
+| "The 1775 journal version and the 1778 version differ" | **confirmed IMG** for the points listed in A.4 (14 differences; "air commun" to "air éminemment respirable"; Priestley paragraph deleted) | A.4 |
+| Date "May 1775" for the first print | **confirmed IMG** (title page "MAI 1775"; p. 429 "Lu à la rentrée de l'Académie le 26 Avril") | A.1 |
+
+### G.2 Ledger rows
+
+Format: claim; class (tie, judgement in print, use of work, date, number); source; type; quote; translation by the agent when not English; edition opened; note. Label IMG or OCR is on the source line. Rows L-O5-1 to L-O5-9 are Priestley; 10 to 14 Bayen; 15 to 21 Scheele; 22 to 26 Lavoisier 1777 and Hist.; 27 to 31 Lavoisier 1775 (details in Part A).
+
+### L-O5-1
+- claim: Priestley dates the first extraction of air from mercurius calcinatus per se to 1 August 1774.
+- class: date
+- source: Priestley, Experiments and Observations vol. 2, p. 34; IMG
+- type: D (printed account, 1775/76)
+- quote: "on the 1st of August, 1774, I endeavoured to extract air from mercurius calcinatus per se; and I presently found that, by means of this lens, air was expelled from it very readily."
+- edition opened: second edition, London 1776 (first printing of 1775 not found)
+- note: the date is Priestley's account; no laboratory note was found.
+
+### L-O5-2
+- claim: Priestley says he told Lavoisier in Paris, in October 1774, of the surprising air from the calx.
+- class: tie
+- source: vol. 2, p. 36; IMG
+- type: D (Priestley's statement; the other side is not in this print)
+- quote: "I frequently mentioned my surprize at the kind of air which I had got from this preparation to Mr Lavoisier, Mr. le Roy, and several other philosophers, who honoured me with their notice in that city; and who, I dare say, cannot fail to recollect the circumstance."
+- edition opened: second edition 1776
+- note: Priestley prints "Mr Lavoisier" without a full stop. The same page says the calx was prepared by Cadet and obtained through Magellan.
+
+### L-O5-3
+- claim: Priestley applied the nitrous-air test to the air from the calx on 1 March 1775, and the first result was that the air was "as good as common air".
+- class: date; number
+- source: vol. 2, pp. 40 to 41; OCR (the p. 45 numbers: IMG)
+- type: D
+- quote: "Till this 1st of March, 1775, I had so little suspicion of the air from mercurius calcinatus, &c. being wholesome, that I had not even thought of applying to it the test of nitrous air".
+- edition opened: second edition 1776
+- note: the numbers of 9 March 1775 (4 1/2 to 3 1/2) are IMG on p. 45; the first test (1 : 2) has no numbers other than the proportion.
+
+### L-O5-4
+- claim: first print found of "dephlogisticated air": Phil. Trans. vol. 65, letter dated 15 March 1775, read 25 May 1775.
+- class: date; use of work
+- source: PT 65 pp. 384 and 387; IMG
+- type: D
+- quote: "this species may not improperly be called, dephlogisticated air. This species of air I first produced from mercurius calcinatus per se, then from the red precipitate of mercury, and now from red lead."
+- edition opened: PT vol. 65, "MDCCLXXV" (volume title page); the date of circulation of the part is not found.
+- note: first use in the texts searched only (B.3).
+
+### L-O5-5
+- claim: numbers of the nitrous-air test and the mouse in Priestley's letter.
+- class: number
+- source: PT 65 p. 388; IMG
+- type: D
+- quote: "a quantity of this air required about five times as much nitrous air to saturate it, as common air requires. Common air is diminished about one-fifth, by a mixture of one-half nitrous air; but one quantity of this air was diminished one-half, and another two-thirds, by the addition of twice as much nitrous air"; the mouse "lived, at two different times, a whole hour".
+- edition opened: PT 65
+- note: the "whole hour" and the vol. 2 times differ (B.3 flag).
+
+### L-O5-6
+- claim: Priestley judges, in print, that Lavoisier found "what I have called dephlogisticated air" after Priestley left Paris, "but without investigating the nature of it".
+- class: judgement in print
+- source: vol. 2, pp. 320 to 321; OCR
+- type: D
+- quote: "after I left Paris, where I procured the mercurius calcinatus abovementioned, and had spoken of the experiments that I had made, and that I intended to make with it, he began his experiments upon the same substance, and presently found what I have called dephlogisticated air, but without investigating the nature of it".
+- edition opened: second edition 1776
+- note: found while looking for Cavendish and Black; the page is from the OCR running head; image not compared.
+
+### L-O5-7
+- claim: Priestley's vol. 2 preface names Lavoisier, Montigny, Trudaine and Bergman, not Scheele.
+- class: tie
+- source: vol. 2, preface pp. vi to vii; OCR
+- type: D
+- quote: "Mr. Lavoisier of Paris, have already announced, in their late publications on this subject, that they have much more to follow ... Mr. Montigny (when I had the pleasure of meeting him at Mr. Trudaine's, as mentioned in the course of the work)".
+- edition opened: second edition 1776
+- note: the "course of the work" passage on Trudaine was not searched.
+
+### L-O5-8
+- claim: Priestley reports in 1777 that Lavoisier acknowledged that the facts he used were Priestley's, except the revivification of mercury from the nitrate.
+- class: judgement in print
+- source: vol. 3, preface p. xxix; OCR
+- type: D for Priestley's report; the Lavoisier text is not found
+- quote: "Mr. Lavoisier candidly acknowledges that, except this one fact, viz. the complete revivification of the mercury from a solution of it in spirit of nitre, all the other facts, from which he reasons in this Memoir, were discovered by myself".
+- edition opened: vol. 3 (title page not opened as an image)
+- note: the Recueil de Mémoires sur la formation et fabrication du salpêtre was not found; the report is not tested.
+
+### L-O5-9
+- claim: Priestley weighed the materials for red lead, not for the calx of mercury.
+- class: number
+- source: vol. 2, pp. 51 to 53; OCR
+- type: D
+- quote: "twenty ounces of air ought to have weighed 7 dwt. 6 gr. which is beyond all proportion; so that this method must be very uncertain".
+- edition opened: second edition 1776
+- note: Python check 174 gr = 7 dwt 6 gr; ratio 14.5 to the bladder figure.
+
+### L-O5-10
+- claim: Bayen names Lavoisier in February 1774 (part 1) as publisher of experiments on a fixed elastic fluid.
+- class: use of work
+- source: Rozier tome III, pp. 136 to 137; OCR
+- type: D
+- quote: "avec quelques-unes de celles que M. Lavoisier, de l'Académie des Sciences, vient de publier dans un excellent Ouvrage sur l'existence d'un fluide élastique, fixé dans quelques substances".
+- translation: with some of those that M. Lavoisier of the Académie has just published in an excellent work on the existence of an elastic fluid fixed in some substances.
+- edition opened: tome III, Paris 1774 (first printing)
+- note: the work is the Opuscules, by the agent's identification, not named on the page.
+
+### L-O5-11
+- claim: Bayen in April 1774 takes the term "fluide élastique" from Lavoisier and finds the fluid heavier than atmospheric air.
+- class: use of work; number
+- source: tome III, p. 282 (OCR) and p. 284 (IMG)
+- type: D
+- quote: "d'après M. Lavoisier, j'adopterai le terme de fluide élastique" (p. 282); "il faut que le fluide élastique soit beaucoup plus pesant que l'air de l'athmosphère" (p. 284).
+- translation: following M. Lavoisier I shall adopt the term "elastic fluid"; the elastic fluid must be much heavier than the air of the atmosphere.
+- edition opened: tome III, 1774
+- note: 15 grains against 13 onces 6 gros of water.
+
+### L-O5-12
+- claim: Bayen reduces 1 ounce of calx per se; mercury 7 gros 18 grains, loss 54 grains, 43 onces of water.
+- class: number
+- source: tome V Part II, p. 156; IMG
+- type: D
+- quote: "sept gros dix-huit grains de mercure revivifié. La diminution qui étoit de cinquante-quatre grains, faisoit à-peu-près le poids du fluide élastique, qui avoit déplacé les quarante-trois onces d'eau".
+- translation: seven gros eighteen grains of revivified mercury; the loss, fifty-four grains, was about the weight of the elastic fluid that had displaced the forty-three ounces of water.
+- edition opened: tome V, Part II, 1775
+- note: identical to the Lavoisier numbers of 26 April 1775 (F.2).
+
+### L-O5-13
+- claim: Bayen (Feb 1775) says the elastic fluid is supplied by the atmosphere, names Lavoisier's experiments, and does not know the nature of the fluid.
+- class: judgement in print
+- source: tome V Part II, p. 159; IMG
+- type: D
+- quote: "quelques-unes prouvent déja que ce fluide est fourni par l'atmosphère ; celles sur-tout que M. Lavoisier vient de publier ... j'avoue franchement que les connoissances que j'ai acquises sur cet être, sont trop bornées pour que j'ose prononcer sur sa nature."
+- translation: see C.2.
+- edition opened: tome V, 1775
+- note: Bayen does not name Priestley.
+
+### L-O5-14
+- claim: Bayen's letter on Jean Rey names Lavoisier's experiments read at the last public session of the Académie.
+- class: tie
+- source: tome V Part I, p. 48; OCR
+- type: D
+- quote: "celle dont la vérité vient d'être démontrée par les Expériences que M. Lavoisier a lues à la dernière Séance publique de l'Académie des Sciences".
+- translation: the one whose truth has just been shown by the experiments that M. Lavoisier read at the last public session of the Académie des Sciences.
+- edition opened: tome V, 1775
+- note: which session is meant is not stated on the page; the issue is before the Easter reading of 26 April 1775.
+
+### L-O5-15
+- claim: Scheele's Vorrede says he had worked out the main part of his experiments before he saw Priestley's.
+- class: judgement in print
+- source: Scheele 1777, Vorrede (unpaged, leaves 5 to 6); IMG
+- type: D (1777)
+- quote: "Ich hatte bereits den Haupt-Theil dieser Versuche ausgearbeitet, wie ich die schönen Erfahrungen des Herrn Priestleys zu Gesichte bekam".
+- translation: see D.2.
+- edition opened: first printing, Upsala and Leipzig 1777 (Burndy copy)
+- note: no date is printed; the statement is Scheele's.
+
+### L-O5-16
+- claim: Bergman, 13 July 1777: the work was almost two years finished; Priestley described properties of air before it appeared without knowing it.
+- class: judgement in print; date
+- source: Scheele 1777, Vorbericht p. 16; IMG
+- type: D (Bergman, 1777)
+- quote: "dieses meisterhafte Werk schon bey nahe zwey Jahre fertig gewesen ... daß H. Priestley, ohne von des Hr Scheele's Arbeit zu wissen, noch vorher unterschiedliche neue Eigenschaften, die der Luft eigen sind, beschrieben hat."
+- translation: see D.1.
+- edition opened: first printing 1777
+- note: "almost two years" is a statement; the manuscript date is not printed.
+
+### L-O5-17
+- claim: Bergman, Vorbericht p. 4, says Priestley calls the good air "phlogisticirte Luft" and Scheele "Feuerluft".
+- class: judgement in print
+- source: Scheele 1777, Vorbericht p. 4; IMG
+- type: D
+- quote: "Die erste nennt Herr Priestley, wo nicht unrecht, doch sehr gezwungen, die phlogisticirte Luft. Herr Scheele aber mit mehrerm Grunde, Feuerluft".
+- translation: see D.2.
+- edition opened: first printing 1777
+- note: flag; does not match Priestley's own use (D.2).
+
+### L-O5-18
+- claim: Scheele obtains "Feuerluft" from saltpetre: 1 ounce gives the space of 50 ounces of water.
+- class: number
+- source: Scheele 1777, §35, p. 38; IMG
+- type: D
+- quote: "Ich legte eine Unze gereinigten Salpeter in einer gläsernen Retorte zum Destilliren ein ... die reine Feuer Luft, welche den Raum von 50 Unzen Waßer einnahm."
+- translation: I put one ounce of purified saltpetre into a glass retort for distillation ... the pure fire air, which took the space of 50 ounces of water.
+- edition opened: first printing 1777
+- note: the OCR reads "30"; the image shows "50".
+
+### L-O5-19
+- claim: Scheele gets "reine Feuer Luft" from the red precipitate of mercury by heating, without addition.
+- class: use of work
+- source: Scheele 1777, §40 b, p. 43; IMG
+- type: D
+- quote: "Der durch die Säure des Salpeters in Kalck verwandelte Mercurius oder rothe Präcipitat, auf eben die Art behandelt, verhielt sich gleichfalls so; Hier erhielt ich eine reine Feuer Luft ohne Luft Säure in sich zu haben."
+- translation: see D.2.
+- edition opened: first printing 1777
+- note: no weights or volume printed; no date.
+
+### L-O5-20
+- claim: letter of Scheele to Lavoisier, Upsala, 30 September 1774, asking for a burning-glass test of silver carbonate.
+- class: tie
+- source: Nordenskiöld 1892, pp. 406 to 407; IMG
+- type: D (letter); the print of 1892 is a reprint of the 1890 Revue générale text (SEC)
+- quote: "Dissolvés de l'argent dans l'acide nitreux et le précipités par l'alkali de tartre, lavés ce précipité, séchés-le et le réduisés par le verre brûlant dans votre machine fig. 8".
+- translation: dissolve silver in nitrous acid and precipitate it with tartar alkali, wash this precipitate, dry it and reduce it with the burning glass in your machine, fig. 8.
+- edition opened: Nordenskiöld, Stockholm 1892 (the 1890 Revue générale not opened)
+- note: the full text is in D.3; no answer found.
+
+### L-O5-21
+- claim: the sent letter was found in Lavoisier's papers; the draft is in the Swedish Academy.
+- class: tie
+- source: Nordenskiöld 1892, p. 402; OCR
+- type: H (editor's statement, 1892)
+- quote: "Da aber auch der Brief selbst unter den von Lavoisier hinterlassenen Papieren wiedergefunden und in der Revue generale des sciences pures et appliquées l:re année, N:o 1, p. 1. Paris 1890, veröffentlicht worden ist".
+- translation: since the letter itself was also found again among the papers left by Lavoisier and published in the Revue générale des sciences pures et appliquées, first year, no. 1, p. 1, Paris 1890.
+- edition opened: Nordenskiöld 1892
+- note: image of p. 402 not read.
+
+### L-O5-22
+- claim: Hist. 1777 p. 23 prints "air vital" and credits Priestley with the name "air déphlogistiqué".
+- class: judgement in print; use of work
+- source: Histoire de l'Académie 1777 (printed 1780), p. 23; IMG
+- type: D (1780 print)
+- quote: "M. Priestley a donné à l'air qui se produit par la réduction du mercure précipité per se sans addition, le nom d'air déphlogistiqué ... nom auquel nous avons cru devoir substituer celui d'air vital".
+- translation: see E.
+- edition opened: volume of 1777, Imprimerie Royale 1780
+- note: the page prints no author; the date of writing is not printed.
+
+### L-O5-23
+- claim: Lavoisier's own memoir of 16 April 1777 uses "air déphlogistiqué ou air éminemment respirable" without naming Priestley.
+- class: use of work
+- source: Mém. 1777, pp. 66 to 67; OCR
+- type: D
+- quote: "air déphlogistiqué ou air éminemment respirable, tiré de la chaux de plomb ou de mercure".
+- translation: dephlogisticated air or eminently respirable air, drawn from the calx of lead or of mercury.
+- edition opened: volume of 1777
+- note: page from the running head; image not compared.
+
+### L-O5-24
+- claim: Lavoisier in 1777 on respiration names Priestley for having "pushed much further the limits of our knowledge".
+- class: judgement in print
+- source: Mém. 1777, pp. 185 to 186; OCR
+- type: D
+- quote: "M. Priestley, dans un Écrit qu'il a publié l'année dernière à Londres, a reculé beaucoup plus loin les bornes de nos connoissances".
+- translation: M. Priestley, in a writing that he published last year in London, has pushed the limits of our knowledge much further.
+- edition opened: volume of 1777
+- note: the "Écrit" is not named on the page; not checked against vol. 3.
+
+### L-O5-25
+- claim: Lavoisier in 1777 names the air "l'air déphlogistiqué de M. Priestley" as the same as his "air éminemment respirable".
+- class: use of work
+- source: Mém. 1777, p. 363; OCR
+- type: D
+- quote: "l'air éminemment respirable, l'air déphlogistiqué de M. Priestley, se convertissoit en air fixe ou acide crayeux aëriforme".
+- translation: the eminently respirable air, M. Priestley's dephlogisticated air, was converted into fixed air or aeriform chalky acid.
+- edition opened: volume of 1777
+- note: Franklin is named as a witness in the same passage.
+
+### L-O5-26
+- claim: the Histoire 1777 section says the doctrine "que M. Lavoisier substitue à celle de Stahl" is Lavoisier's.
+- class: judgement in print
+- source: Hist. 1777, pp. 21 to 22; OCR
+- type: D (1780)
+- quote: "Tel est le grand travail que M. Lavoisier s'est imposé, et dont les Mémoires suivans font une partie."
+- translation: such is the great work that M. Lavoisier has set himself, of which the following memoirs form a part.
+- edition opened: volume of 1777
+- note: no mention of Priestley's or Scheele's part there.
+
+### L-O5-27
+- claim: Lavoisier, first printing: the experiments were begun in November 1774 and repeated 28 Feb to 2 Mar and 31 March 1775 with named persons.
+- class: date; tie
+- source: Rozier tome V, p. 429 footnote 1; IMG
+- type: D
+- quote: "celles sur le mercure précipité per se, ont d'abord été tentées au verre ardent dans le mois de Novembre 1774 ... les 28 Février, 1er & 2 Mars de cette année ; enfin elles ont été répétées de nouveau le 31 Mars dernier, en présence de M. le Duc de la Rochefoucault, de M. de Trudaine, de M. de Montigny, de M. Macquer & de M. Cadet."
+- translation: the experiments on mercury precipitated per se were first tried with the burning glass in November 1774 ... on 28 February, 1 and 2 March of this year; finally they were repeated on 31 March last before the Duke de la Rochefoucauld, M. de Trudaine, M. de Montigny, M. Macquer and M. Cadet.
+- edition opened: Rozier tome V, May 1775 (first printing)
+- note: the footnote does not name Priestley; Cadet is the person named by Priestley as having prepared the calx (L-O5-2).
+
+### L-O5-28
+- claim: Lavoisier, first printing, names Priestley only for an opinion on fixed air.
+- class: judgement in print
+- source: Rozier tome V, p. 433; IMG
+- type: D
+- quote: "Cette opinion est celle de M. Priestley, & il faut convenir qu'elle n'est pas sans vraisemblance".
+- translation: this opinion is that of M. Priestley, and one must grant that it is not without likelihood.
+- edition opened: Rozier tome V, first printing
+- note: the paragraph is deleted in (b) and (c); Priestley answers it in vol. 2 pp. 313 to 314 (L-O5-6 note).
+
+### L-O5-29
+- claim: Lavoisier, first printing: weights "une once" in, "7 gros 18 grains" out; 78 pouces; "un peu moins de deux tiers de grain".
+- class: number
+- source: Rozier tome V, p. 432; IMG
+- type: D
+- quote: "il s'est trouvé d'une part ... 7 gros 18 grains de mercure ; de l'autre, la quantité d'air passée dans la cloche, s'est trouvée de 78 pouces cubiques ; d'où il suit ... chaque pouce cubique devoit peser un peu moins de deux tiers de grain".
+- translation: on one side 7 gros 18 grains of mercury; on the other the quantity of air passed into the bell was 78 cubic inches; from which it follows that each cubic inch must weigh a little less than two thirds of a grain.
+- edition opened: Rozier tome V, first printing
+- note: computed value 9/13 above 2/3 (F.2).
+
+### L-O5-30
+- claim: Lavoisier, printing of 1778, margin: read at Easter 1775 and read again on 8 August 1778.
+- class: date
+- source: Mém. 1775, p. 520 margin; IMG
+- type: D
+- quote: "Lû à la rentrée publique de Pâques 1775. Relû le 8 Août 1778."
+- translation: read at the public session of Easter 1775. Read again on 8 August 1778.
+- edition opened: Mémoires of 1775 (Imprimerie Royale 1778)
+- note: the 1778 text differs from the 1775 text at 14 points (A.4).
+
+### L-O5-31
+- claim: Hist. 1775 p. 10: the Académie names Priestley's "air déflogistiqué" and Lavoisier's "air éminemment pur" as the same air.
+- class: judgement in print
+- source: Hist. 1775, p. 10; IMG
+- type: D (1778 print)
+- quote: "Cet air est le même à qui M. Lavoisier a donné le nom d'air éminemment pur, que M. Priestlei appelle air déflogistiqué".
+- translation: this air is the same that M. Lavoisier named "eminently pure air", that M. Priestley calls "dephlogisticated air".
+- edition opened: Hist. 1775 (printed 1778)
+- note: "air éminemment pur" is not in the text of the memoir (A.5).
+
+---------------------------------------------------------------------
+
+## PART H. Episode proposals, items not found, flags, sites and tools
+
+### H.1 Episode proposals (1 to 3; the agent's proposals; each tied to ledger rows)
+
+1. **"The calx that did not need a name" (Oct 1774 to Apr 1775).** The same grey-red powder in three laboratories: Priestley's lens (1 Aug 1774, L-O5-1), his telling Lavoisier in Paris (L-O5-2), Lavoisier's burning glass in November 1774 and repetitions with named witnesses (L-O5-27), Bayen's retort with the 54 grains (L-O5-12). Tension: identical numbers in print for Bayen and Lavoisier (7 gros 18 grains; F.2) and no name of Bayen or Priestley in the memoir. Risk: the cause of the identical numbers is not found; the episode must say so.
+2. **"Two names for one air" (1775 to 1780).** Priestley's "dephlogisticated air" (L-O5-4, L-O5-5), Lavoisier's "éminemment respirable" appearing in 1778 and not in the first print (A.3), the secretary's "air éminemment pur" (L-O5-31) and "air vital" (L-O5-22) in 1780, Scheele's "Feuerluft" (L-O5-15, L-O5-17). Tension: the changes of the name follow changes in the claim; the 1778 print deletes the Priestley paragraph (L-O5-28) and keeps the word "Priestley" only in the Académie's Histoire.
+3. **"A letter from Upsala" (30 Sep 1774 to 13 Jul 1777).** Scheele's letter to Lavoisier (L-O5-20) with no answer found, the Vorrede statement (L-O5-15), Bergman's "almost two years" and the 1017 days (L-O5-16), Nordenskiöld's later claim about 1771 notes (H, not read). Tension: no document shows that Lavoisier read or answered the letter; the sent copy was found in his papers (L-O5-21).
+
+### H.2 Not found
+
+- Priestley vol. 1 (1774) and vol. 2 (1775) first printings: not on archive.org in the search made; second editions used and named.
+- Priestley, "table of airs tested": no table found in PT 65 or vol. 2; running text only.
+- Priestley weighing of the calx of mercury: not found.
+- Lavoisier's reply to Scheele (30 Sep 1774): not found; the 1890 Revue générale not opened.
+- Lavoisier's memoir in the "Recueil de Mémoires sur la formation et fabrication du salpêtre" (1776 or 1777), which Priestley cites in vol. 3 pp. xxvii to xxx: no scan found in one archive.org search.
+- Bayen's Opuscules (1798): not searched (the brief asks to record only). Bayen tome VI p. 487 paper: not read.
+- The month of issue of Rozier tome V Part II: only by a note in tome VI (Février 1775), not on the page.
+- "principe oxygine" in the volume of 1777: absent.
+- Who changed the 1775 text before the 1778 print and when: no document (A.4).
+- Cause of the identical numbers (7 gros 18 grains) of Bayen and Lavoisier: not found.
+- Date of circulation of PT vol. 65 part: not found.
+- The full Gahn extract of 1775 (Nordenskiöld no. 16): not opened; only the footnote on p. 407 (IMG).
+
+### H.3 Flags
+
+1. Weight per pouce: computed 9/13 = 0.6923 grain, printed "un peu moins de deux tiers de grain" (F.2).
+2. Priestley's two accounts of the mouse time differ in form (B.3).
+3. Bergman's "phlogisticirte Luft" for the good air is not Priestley's usage (L-O5-17).
+4. The archive.org "date" fields of Priestley scans say 1775 where the title page says 1776 (vol. 2) (B.1).
+5. Rozier tome III: `page_numbers.json` is wrong by 10 leaves (Bayen part 2); Mémoires 1775: wrong by 2 leaves (A.1).
+6. OCR traps: "30 Unzen" for "50 Unzen" (Scheele §35); "5)" for "b)" (Scheele §40); "68 grains" for "48 grains" (Oeuvres II); "433" for "431" (Rozier p. 431).
+7. Priestley vol. 2 pages other than 34, 36, 45 and 48 are OCR; Rozier tome III Part 1 and 2 passages (except p. 284) are OCR; Mém. 1777 passages are OCR.
+8. Part A coverage of images: (a) pp. 429 to 433 all read on the images; (b) pp. 520, 525, 526 and parts of pp. 523 and 524 and Hist. 1775 p. 10; (c) the crop of p. 124 only. Quotes from (b) and (c) on other pages are OCR even where Part A does not say so in the heading; the entry-level labels in A.3 and A.4 (IMG for named pages) are the ones to trust.
+9. Nordenskiöld's 1892 claims about Scheele's priority (pp. 407 to 408) are class H and were not tested against the notes of 1771 to 1772.
+
+### H.4 Sites and tools
+
+- archive.org: `download/ID/ID_djvu.txt`, `download/ID/ID_page_numbers.json`, `download/ID/page/leafN_w1000.jpg`, `/metadata/ID`, `advancedsearch.php` (curl -L): all worked. The hocr page index of the PT 65 scan was used for page leaves.
+- Not used or failed: no site failed. No search engine was used. The Revue générale of 1890 and the Recueil sur le salpêtre were not found in one archive search each.
+- Tools: Python (`-X utf8 -I`), difflib, fractions, PIL for crops. Scripts in `ROOT/code/ch05/step6-checks/oxygen/`: `getleaves.py`, `easter_and_diff.py`, `numbers_check.py`.
+
+
+## REPORT 10.4 lives of Cavendish, Lavoisier, Priestley, Bayen, Scheele; timeline 1750 to 1780; ties; images (file `ch05-lives.md`)
+
+STATUS: COMPLETE
+# Chapter 5, S6b: lives, ties, timeline, images (agent s6b-lives)
+
+Agent: `s6b-lives`. Date of the work: 2026-12-11. Task file: `.ignore/step6/ch05/TASK-lives.md`. Scripts: `code/ch05/step6-checks/lives/`.
+
+Abbreviations. Labels: IMG = the quote was compared with the page image; OCR = machine text only; REC = recollection; NO = not obtained; SEC = secondary text. Types: D = document of the time; R = later recollection; H = historian. Editions: WIL = Wilson 1851; THO = Thorpe 1921; GRI = Grimaux 1888; OEUV2 = Oeuvres de Lavoisier vol. 2 (1862); VOL2 = Priestley, Experiments and Observations vol. 2 (2nd ed. 1776); DOC = Priestley 1800; MEM = Priestley Memoirs vol. 1 (1806); NOR = Nordenskiöld 1892 (Scheele letters). Page numbers are from running heads unless a row says leaf. A citation is never a tie: "tie", "judgement in print" and "use of work" follow `BRIEF-common.md`.
+## 1. Summary for the main agent
+
+**Counts.** Life sheets: Cavendish 24 dated rows, Lavoisier 28, Priestley 18. Brief persons: Bayen 7 rows, Scheele 7. Timeline 1750 to 1780: 34 rows. Ties with a quote: 14 tie events, 4 judgement-in-print events, 3 use-of-work items; 8 items with "no tie found" (searches listed). Ledger: 40 rows (`L-V5-1` to `L-V5-40`). Images: 30 public-domain items, 2 items with no image found. Quotes: 9 page images compared (IMG); all other quotes are OCR.
+
+**Four marks.**
+- Cavendish: whole life filled (a "blank" of ten years, 1753-1763, that Wilson states); setback filled (mother's death about 1733; left Cambridge without a degree on 23 Feb. 1753; small allowance until 1783, with conflicting amounts, 500l. against 120l.); change filled (father's house on an allowance, then wealth and two houses after 1783); **stakes not found**. His own words about himself in 1750 to 1780: none found.
+- Lavoisier: whole life filled to 1775 and for 1793-1794 (1778 to 1793 not read); setback filled (Académie list of 18 May 1768: the minister chose Jars, a new adjoint's place was made; mother's death 1748); change filled with numbers (fortunes at the marriage of Dec. 1771; régisseur and Arsenal 1775); stakes filled for money and post, and for priority by the sealed note of 1 Nov. 1772.
+- Priestley: whole life filled (13 Mar. 1733 OS to 6 Feb. 1804); setback filled (riot of 14 July 1791, his own text); change filled (Leeds 100 guineas and a house; Shelburne 250 pounds, a house, security for life; then a 150-pound annuity); stakes filled for post and income, for priority only in his text of 1800.
+
+**The visitor tie, Paris, October 1774.** Priestley 1775 (type D, IMG): he "frequently mentioned" his surprise at the air to Lavoisier, le Roy and others; no dinner, table or day. Priestley 1800 (type R, IMG): "the table of Mr. Lavoisier", most of the philosophical people present, Macquer explained "minium". No document of Lavoisier names the meeting. "Told of oxygen at a dinner" is not supported as stated; "Priestley mentioned the air to Lavoisier in Paris in October 1774" is supported by Priestley (type D).
+
+**Flags.**
+1. Grimaux p. 2: the OCR reads the birth year 1748; the page image reads 1743.
+2. The brief's "11 Nov. 1774" is not in Grimaux: he gives 12 Nov. (a Saturday; 11 Nov. was a Friday). His list also prints a Rozier printing of July 1774 for the same memoir.
+3. Grimaux's dates conflict: Ferme March 1768 against Académie 18 May 1768; Régie March 1775 against naming 30 June 1775.
+4. The Priestley vol. 2 copies found are the second edition (1776); the first edition was not found.
+5. Cooper (1806) gives "June or July, 1774"; Priestley gives 1 Aug. 1774.
+6. Cavendish: the legacy of 1773 is not supported; no will found; the 1,000l. legacies on Wilson p. ~134 are Blagden's.
+7. "La République n'a pas besoin de savants": no eyewitness; first prints Aug. 1796; Grimaux: words probable, delay improbable.
+8. Scheele's letter of 30 Sept. 1774 (image seen): no answer of Lavoisier found.
+9. Copley Medals (Cavendish 1766, Priestley 1772) rest on a secondary list, not the Royal Society record.
+10. Images: no public-domain Alexander watercolour with holder's statement; Wellcome files are CC BY and excluded.
+
+Items not done or not found: section 11. The Paris tie rests on Priestley's own texts only.
+
+## 2. Life sheet of Henry Cavendish (1731–1810)
+
+Editions opened: WIL = George Wilson, *The Life of the Honourable Henry Cavendish*, London: Cavendish Society, 1851 (first printing; archive.org `b28037108`; leaf = page + 24 at pp. 16, 18, 158: tested on leaf 40 = p. 16 and leaf 42 = p. 18). THO = Edward Thorpe, "Introduction" (Personal History, pp. 1–5, and Part on the Factitious Airs), in *The Scientific Papers of the Honourable Henry Cavendish*, vol. 2, Cambridge University Press 1921 (reprint of the matter; Thorpe's own text, type H/R; archive.org `scientificpaper00cavegoog`; OCR only, page numbers from running heads). The Royal Society's obituary notice of 1810, Cuvier's Éloge (1812), Biot's article (1813), Thomson's *History of Chemistry* and Brougham are cited **through Wilson only** (label SEC for each): the originals were not opened.
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 10 Oct. 1731 | Born at Nice, where his mother "had gone for the sake of her health". Wilson states it "on the authority of Lord Burlington"; the Gentleman's Magazine 1812, p. 291, says only that he "was born at Nice" (no day) | WIL 16 and note ‖ | R (sources of 1812 and a later owner of the papers) | IMG (p. 16) | "He was born on the 10th October, 1731, at Nice, whither his mother, Lady Anne Cavendish, had gone for the sake of her health." Calendar: Nice was in the Kingdom of Sardinia (Gregorian); the date is New Style (agent's note, not in the source) |
+| 1731 | Father Lord Charles Cavendish, third son of the second Duke of Devonshire; mother Lady Anne Grey, "fourth daughter of Henry, Duke of Kent" (Wilson: "grandson of a Duke by both parents") | WIL 13–14 (OCR, page by running head), WIL 16; THO 1–2 | R | OCR | "Lord Charles Cavendish married Lady Anne Grey, fourth daughter of Henry, Duke of Kent, and by her had two sons, Henry and Frederick." |
+| about 1733 (setback) | Mother died "when he was some two years old" (Wilson) / "shortly after the birth, in England, of a second son, Frederick" (Thorpe) | WIL 16 (IMG); THO 2 (OCR) | R | IMG / OCR | "His mother died when he was some two years old, and I have been able to learn nothing concerning his earliest years." |
+| 1742 (Wilson) or "eleven years old" (Thorpe) | Pupil at Dr Newcome's school at Hackney with brother Frederick and cousins | WIL 16; THO 2 | R | IMG (WIL) | "The first notice I find concerning him goes back to 1742, when he became a pupil at Dr. Newcome's school at Hackney". Wilson's note: the school's surviving papers (Rev. C. J. Heathcote) hold only admission dates |
+| 24 Nov. 1749 | Admitted at St Peter's College (Peterhouse), Cambridge, "annos habens octodecim" (matriculated 18 Dec. 1749 per Wilson's separate note) | WIL 17 (college books, quoted by Wilson from the Tutor's extract) | D (college book) quoted in R | OCR | "Honorabilis Henricus Cavendish, viri Honoratissimi Domini Caroli Cavendish Filius natu maximus, e schola publica de Hackney, annos habens octodecim ..." Translation by the agent: "The Honourable Henry Cavendish, eldest son of the most honourable Lord Charles Cavendish, from the public school of Hackney, aged eighteen, ... is admitted to the table of the fellows". Wilson gives two dates (24 Nov. in the college book; 18 Dec. 1749 matriculation) |
+| 23 Feb. 1753 (setback) | Left Cambridge "without taking his degree" after residing "the full time or nearly so"; "there must have been some particular reason"; Fuller: "Perhaps he may have objected to the tests, which were then very stringent." Brother Frederick, entered 10 Apr. 1751, left without a degree too | WIL 17 (quote of F. Fuller, Fellow of St Peter's) | R (letter of 1851 reporting college books) | OCR | "resided very regularly and constantly until the 23rd of February, 1753, when he left without taking his degree." This text answers the usual story: left without a degree, supported by a document; the reason is a guess |
+| 1753–1763 | "his personal history is a blank for the next ten years"; Wilson's footnote: Cavendish "visited Paris along with his brother Frederick", date and object not known; Thorpe adds the hotel story at Calais | WIL 18 (IMG) and note; THO 2 | R | IMG (WIL 18) | "After leaving Cambridge, Cavendish probably went to London; but his personal history is a blank for the next ten years" |
+| on leaving the University (1753) | Lived in his father's house in London; "a set of stables were fitted up for his accommodation" (Thomson, as quoted by Thorpe; Wilson p. 159 quotes it too); Thorpe: probably the laboratory and workshop | THO 2; WIL 159 | R (Thomson, who "was acquainted with Cavendish") | OCR | Thomson via Wilson 159: "his apartments were a set of stables, fitted up for his accommodation" |
+| 12 Apr. 1757 | A manuscript of Cavendish: "Table to reduce divisions on nonius of father's thermometer to degrees on new plate" and "Trials of father's th. by father, April 12, 1757" (first work with his father's instruments) | THO 2 (reports the MS, not opened) | D (manuscript) known through H | OCR | "Trials of father's th. by father, April 12, 1757." |
+| 1760 | "He joined the Royal Society in 1760, but did not contribute anything to its transactions till 1766" | WIL 18 | R | IMG | quoted in full: "He joined the Royal Society in 1760, but did not contribute anything to its transactions till 1766, when he published his first paper *On Factitious Airs*." Lord Charles had joined in 1727 and was a Vice-President in 1757 (THO 2, OCR). The election certificate was not opened here (the Royal Society catalogue: not searched in this task) |
+| 1766 | Copley Medal, shared with William Brownrigg and Edward Delaval; for "his Paper communicated this present year, containing his Experiments relating to Fixed Air" | Wikipedia "Copley Medal" (SEC; the Royal Society's own list not opened); THO (Part on the Factitious Airs) says "The Royal Society showed their appreciation of its merit by awarding its author a Copley Medal" (OCR) | H | SEC; OCR | THO: "awarding its author a Copley Medal". The usual account (1766) is supported by two secondary texts; the year in the Royal Society record is not opened. Wilson (1851) does not mention a medal for Henry (grep of the text: no "medal"). Note: the medal for Lord Charles (1757, thermometers) is in THO 2 |
+| 1766 | First paper in Phil. Trans. vol. 56 (three papers; "Experiments on Factitious Air") | WIL 18 (IMG) | R | IMG (the sentence) | see the row of 1760 |
+| about 1779 | Laboratory "over the stables of his father's house in Great Marlborough Street" ("still living with his father at Great Marlborough Street" in 1779) | THO (Part on the Meteorological and other observations) | H | OCR | THO: "At that period Cavendish's laboratory was over the stables of his father's house in Great Marlborough Street" |
+| 1773 (usual: legacy) | Biot: an uncle, "General outremer", returned in 1773 and left him "plus de 300,000 liv. de rente". Cuvier: an uncle from the Indies left him all. Thomson: "an aunt, who died at a later period, bequeathed him a very handsome addition". **Wilson: "I have not been able to discover who the General 'outremer' was; or whether it was an uncle ... or an aunt"; "I am not at all certain, however, from what quarter, or at what period, Cavendish inherited the riches"; his independence "must have been attained not later than 1783" (a 500l. annuity settled on Blagden in 1783, if not 1782). Thorpe: "At some period subsequent to 1780 he became wealthy — how is not exactly known, but probably through bequests from relatives."** | WIL 158–160 (IMG: p. 160 viewed in the scan only as OCR; leaf 184 downloaded, not compared); THO 3 | R / H (no document of a will or a legacy was found) | OCR | Biot via WIL 160: "Un de ses oncles, qui avait été Général outremer, étant revenu de ses courses en 1773, avait trouvé mauvais que la famille eût négligé son neveu, et, pour l'en dédommager, l'avait fait, en mourant, héritier de toute sa fortune, qui se montait à plus de 300,000 liv. de rente." (translation by the agent: "One of his uncles, who had been a general overseas, having come back from his campaigns in 1773, had found it wrong that the family had neglected his nephew and, to make up for it, had made him heir on dying of all his fortune, which amounted to more than 300,000 livres of income."). **Not supported: the story of a large legacy in 1773 rests on Biot (1813), who writes without a source; Wilson and Thorpe both say the source and date are not known.** |
+| 1750s–1783 (stakes; setback) | Kept by his father on a small allowance: Thomson "an annuity of 500l. only"; a gentleman told Tomlinson "120l. a-year until he was forty years of age"; a Fellow of the Royal Society Club: five shillings for the Club dinner. Counter: Robert Brown says Lord Charles "was not a rich man, and ... allowed his son as much as he could afford"; the father "appreciated his son's genius, and never treated him harshly or unkindly" | WIL 159–161 | R (recollections via Wilson; Brown is Wilson's informant) | OCR | WIL 160: "that he was kept by his father on an allowance of only 120l. a-year until he was forty years of age" (Tomlinson's gentleman) and "the five shillings in his pocket to pay for the dinner" (Dryander via a senior Member). These are type R and they conflict (500l. against 120l.) |
+| 1783 | Father Lord Charles died (1783); the son moved to Hampstead and to a town house near the British Museum, "corner of Montague-place and Gower-street"; the library in Dean Street, Soho, open to "all engaged in research", with a signed receipt for each book taken | WIL 163 (OCR), 161; THO 3–4 | R/H | OCR | THO 4: "Lord Charles Cavendish died in 1783, when, or possibly shortly before, his son moved to a house at Hampstead, and to a town-house close to the British Museum, at the corner of Montague Place and Gower St." (The date 1783 of Lord Charles's death is in WIL 160 note and THO 4; the Royal Society's record is not opened.) |
+| later years | Resided on Clapham Common; "The whole of the house at Clapham was occupied as workshops and laboratory"; observatory, forge, wooden stage to a tree | WIL 164 (OCR); THO 4 | R | OCR | WIL 164: "The whole of the house at Clapham was occupied as workshops and laboratory." |
+| about 1785 (habits, usual story: dinner) | "if any one dined with Cavendish he invariably gave them a leg of mutton, and nothing else" (a Fellow); when five were to dine: "'a leg of mutton!' 'Sir, that will not be enough for five.' 'Well, then, get two'". The Royal Society Club: black pudding "a standing dish" at five shillings | WIL 164 and 160 note; THO 4 | R (two anonymous Fellows) | OCR | quoted above. Both texts print the tale; it is **not** a document of the time |
+| (habits, usual story: servants) | Lord Brougham: Cavendish "ordered his dinner daily by a note, which he left at a certain hour on the hall table, where the housekeeper was to take it, for he held no communication with his female domestics from his morbid shyness". Allnutt of Clapham: "Cavendish would never see a female servant, and if an unfortunate maid ever showed herself she was immediately dismissed." Thorpe adds a back staircase built after meeting a maid with a broom | WIL 169–170 (Brougham, Allnutt via Lord Burlington); THO 5 | R (Brougham, 1830s; Allnutt, an old inhabitant of Clapham) | OCR | WIL 170: "ordered his dinner daily by a note, which he left at a certain hour on the hall table, where the housekeeper was to take it". **The notes story has a printed source (Brougham, through Wilson 1851), type R; no document of the time was found.** |
+| (habits, usual story: women, dress) | "He was thus to appearance a misanthrope, and still more a misogynist"; Thorpe: dress "was that of the preceding half-century and was never varied — a faded violet suit, frilled shirt-wrists, high coat collar, knocker tailed periwig and cocked hat" | WIL 169; THO 5 | R | OCR | THO 5: "a faded violet suit, frilled shirt-wrists, high coat collar, knocker tailed periwig and cocked hat" |
+| 1782 | Playfair, in London in 1782 and at the Royal Society Club: "Mr. Cavendish is a member also of this meeting. He is of an awkward appearance ... He speaks likewise with great difficulty and hesitation, and very seldom. But the gleams of genius break" | WIL 165–166 | D (Playfair's note of 1782) printed 1851 | OCR | the sentence continues on p. 166; the sentence is cut here at the end of Wilson's page |
+| 25 Mar. 1803 | Elected one of eight foreign associates of the French Institute | WIL 165 (IMG not compared; OCR) | R | OCR | "the first is the 25th March, 1803, on which he was elected one of the eight foreign associates of the French Institute" (WIL 165, citing Biot) |
+| 24 Feb. 1810 | Died "in his seventy-ninth year" (Wilson); Thorpe: "after a very short illness, on February 24th, 1810. He died unattended"; buried in All Saints, Derby, in the Devonshire vault (Cox and St John Hope's list of plates: died 24 Feb., buried 12 March 1810, per Thorpe's note) | WIL 165, 184–185; THO 4 and footnote | R (Wilson); H/R | OCR | WIL 165: "24th February, 1810, on which he died in his seventy-ninth year". Age check: born 10 Oct. 1731; 24 Feb. 1810 gives 78 years 4 months, i.e. in the 79th year (`dates.py`). The accounts of the death differ: (a) the servant told to leave "till a certain hour" (Barrow? via Wilson) and found him dead after half an hour: "Right. Give me the lavender water. Go."; (b) Sir Everard Home: "at eighty years of age he thought that any prolongation of life would only prolong its miseries" (WIL 184, OCR) |
+| after Feb. 1810 | Will: the text or the date of Cavendish's will was **not found**. Wilson's closing page says only: "His enormous wealth he left to his relatives" and "he, who forgot them in his last testament, forgot also himself" (WIL 190, OCR; page by the number above the running head). The legacies that Wilson lists on p. ~134 (Berthollet, a daughter of Madame Cuvier and a daughter of Rumford 1,000l. each; Thomson 500l.; Laplace 100l. "to purchase a ring") are from the will of **Blagden**, not of Cavendish: do not use them for Cavendish. Thorpe: the estate held "upwards of a million in different public funds" and a freehold estate (digit of the yearly sum damaged in the OCR) — Thorpe: the estate held "upwards of a million in different public funds" and a freehold estate "of £8000 a year" (OCR "^Sooo"; digit not checked) | WIL (heirs); THO 3 | H | OCR | not quoted |
+
+**Four marks (Cavendish).**
+- *Whole life:* filled in the early life (birth 1731, school 1742–49, Cambridge 1749–53, Royal Society 1760) and the late life (1783 move, Clapham, 1803 Institut, death 24 Feb. 1810). The working life from 1753 to 1783 is thin: the biographer states "a blank".
+- *Setback:* filled. (a) Mother's death about 1733 (type R, IMG). (b) Left Cambridge 23 Feb. 1753 without a degree (type R, from the college books quoted by Fuller, OCR). (c) Narrow means until after his father's death (500l. against 120l. a year: type R, conflicting).
+- *Change:* filled. Situation at two dates: 1753–1783 in his father's house on an allowance (WIL 159, THO 2–3), against after 1783 "immensely wealthy" with two houses, a library and Clapham (WIL 16, 163–164). View: none found.
+- *Stakes:* **not found as a document.** No letter or paper of Cavendish states a stake (post, income, priority) in 1766 to 1777. For the later water dispute see `EVIDENCE.md` lines 3283–3312 (step 5).
+
+Cavendish's own words about himself in 1750 to 1780: **none found** in WIL or THO. The one Cavendish text of 1757 is the manuscript note on his father's thermometer (THO 2, type D, OCR).
+
+Ages (`code/ch05/step6-checks/lives/dates.py`): see section 12.
+
+## 3. Life sheet of Antoine-Laurent Lavoisier (1743–1794)
+
+Edition opened: GRI = Édouard Grimaux, *Lavoisier 1743–1794, d'après sa correspondance, ses manuscrits, ses papiers de famille et d'autres documents inédits*, Paris: Félix Alcan, 1888 (first printing, 2nd issue not tested; archive.org `b3377965x`; Grimaux's own book is type H and R, with documents of the family and the archives quoted inside it). Leaf rule: p. 2 = leaf 22; p. 50 = leaf 74; p. 100 = leaf 128; p. 108 = leaf 136: **the offset is not constant** (20 at p. 2, 24 at p. 50, 28 at p. 100); each leaf must be found again. Page numbers below are from the running heads of the OCR text (label OCR) unless the row says IMG. Oeuvres: OEUV2 = *Oeuvres de Lavoisier*, vol. 2, Paris: Imprimerie impériale, 1862 (archive.org `bub_gb_PoBojwoQc-oC`; reprint of the memoirs; page by running head). Documents of the time that Grimaux quotes (letters, registers) are **seen through Grimaux only**: SEC-type for each row below unless the label says OCR of Grimaux's printed text.
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 14 June 1742 | Parents marry: Jean-Antoine Lavoisier (procureur au parlement) and Émilie Punctis | GRI 2, note 2 | R (from the registers) | IMG | "14 juin 1742." |
+| **26 Aug. 1743** | Born at Paris, cul-de-sac Pecquet, baptised the same day at Saint-Merry; godparents his grandmother Mme Punctis and his great-uncle Laurent Waroquier | GRI 2 | R (cites the birth act in the Appendix) | **IMG** | "Le 26 août 1743 naquit celui qui devait immortaliser le nom de Lavoisier; baptisé le même jour, à l'église Saint-Merry". **The OCR text reads "1748" in this sentence; the page image has 1743** (the digit is damaged in the machine text, so any search of the OCR for 1743 fails) |
+| 1745 | Sister Marie-Marguerite-Émilie born ("deux ans" after him) | GRI 2 | R | IMG | — |
+| 1748 (setback) | Mother dies ("en 1748, il perdit sa jeune femme" says Grimaux of the father); the father moves with the two children to the house of his mother-in-law Mme Punctis, rue du Four-Saint-Eustache; her daughter Constance (22) raises the children | GRI 2–3 | R | IMG (p. 2) | "en 1748, il perdit sa jeune femme, et, resté veuf avec deux enfants en bas âge, il abandonna sa maison et vint demeurer avec sa belle-mère" |
+| 1754 | Christophe Frère (a relative on the mother's side; the degree is not stated in the text read) leaves 137,000 livres, divided among three heirs: the family was "riche" | GRI 3 | R | OCR | "laissa en mourant, en 1754, une fortune de 137000 livres, qui fut partagée entre trois héritiers" |
+| to 1760s | Collège Mazarin (day pupil, "externe"); second prize for French oration at the concours général, rhetoric class, 1760; sister dies aged fifteen (about 1760) | GRI 3 | R | OCR | "il obtint, en 1760, le second prix de discours français, au concours général, dans la classe de rhétorique" |
+| 6 Sept. 1763; 26 July 1764 | Bachelor of law, then licentiate ("recevoir avocat au parlement"). **The usual "licence 1763" is not supported: the licence is 26 July 1764; 6 Sept. 1763 is the bachelor's degree** | GRI 4, note 1 (cites "Registres de l'ancienne Faculté de droit") | R | OCR | "Il fut reçu bachelier en droit le 6 septembre 1763 et licencié le 26 juillet 1764." |
+| about 1760–1766 | Teachers: La Caille (mathematics, astronomy; observatory at the Collège Mazarin), Bernard de Jussieu (botany), **Guettard (mineralogy and geology)**, Rouelle (chemistry at the Jardin du roi, in his laboratory) | GRI 4 | R | OCR | "Guettard lui enseignait la minéralogie et la géologie; enfin, il suivait, au Jardin du roi, les cours de Rouelle, et s'exerçait dans son laboratoire aux manipulations chimiques" (text cut after "ma-" on the line: the next word is not read here) |
+| 12 Jan. 1766; 7 Feb. 1766 | His grandmother Mme Punctis dies (12 Jan. 1766); his father has him "émancipé" by an act of 7 Feb. 1766 because the legal majority was 25 years | GRI 11 and notes | R | OCR | "l'acte d'émancipation fut passé le 7 février" |
+| 20 Aug. 1766 | Gold medal "donnée par le roi" from the Académie for his memoir on the lighting of Paris (motto "Signabit viam flammis"); the prize of 2000 livres was shared among three makers; Lavoisier was awarded the medal before his 23rd year | GRI 10 | R | OCR | "Elle lui fut remise dans la séance du 20 août 1766" |
+| 1767 | Goes with Guettard on the official mission to Lorraine and Alsace (Guettard's mineralogical atlas of France, minister Bertin) | GRI 11–12 | R | OCR | "reçut, en 1767, la mission officielle de visiter la Lorraine et l'Alsace" |
+| **March 1768** (Ferme) and **18 May 1768** (Académie) | Entered the Ferme générale as adjoint of the fermier général Baudon, with a third of his interest in the lease of Alaterre; elected to the Académie on **18 May 1768** as adjoint chimiste (a new place created for him; the minister Saint-Florentin chose Jars for the vacancy). **Grimaux gives the Ferme in "mars 1768, peu de jours après sa nomination à l'Académie" and the election on 18 May 1768: the two dates in his own text do not agree (March is before May)** | GRI 23 (OCR, both) | R | OCR | "L'élection eut lieu le 18 mai 1768." and "où il était entré en mars 1768, peu de jours après sa nomination à l'Académie". The Académie's own register (Procès-verbaux) was not opened: not found |
+| 1768 (stakes) | Reason for the Ferme, in Grimaux's words: "Désireux de se consacrer à la science, et sentant qu'une grande fortune lui en faciliterait les moyens et lui assurerait l'indépendance, il cherchait les moyens de faire fructifier par son travail la fortune personnelle qu'il tenait de sa mère." Fontaine's remark: "Tant mieux! les dîners qu'il nous donnera seront meilleurs." | GRI 23 | H (Grimaux's account; the source of the motive is not given on the page) | OCR | quoted in the cell. A motive row: **no document of Lavoisier's own was found for this motive in GRI 23** |
+| 14 July 1772 | Trudaine de Montigny writes to Lavoisier: "Je travaille activement ... à devenir votre confrère chimiste. J'ai un laboratoire dont je ne sors pas, depuis trois jours qu'il est fini." (laboratory at Montigny in the Brie) | GRI 50 | D (letter) quoted in H | OCR | quoted. The letter itself not seen |
+| 4 Dec. 1771 (contract); **16 Dec. 1771** (wedding) | Marriage contract 4 Dec.; wedding **16 Dec. 1771** at the chapel of the hôtel du contrôle général, rue Neuve-des-Petits-Champs, by the curé of Saint-Roch, with Marie-Anne Paulze (daughter of the fermier général Jacques Paulze). Fortunes: Lavoisier had "plus de 170 000 livres" from his mother's side; his father gave 250,000 livres as advance on inheritance; he had borrowed about a million for the Ferme and was "intéressé pour la moitié d'une charge" with 780,000 livres placed; his place as adjoint "devait lui rapporter environ 20 000 livres" a year after the interest | GRI 37 (contract on the page before, p. 36) | R | OCR | "Le mariage fut célébré le 16 décembre 1771 dans la chapelle de l'hôtel du contrôle général des finances, rue Neuve-des-Petits-Champs" |
+| 1 Nov. 1772 | Deposited a sealed note with the secretary of the Académie: the sulphur and phosphorus gain weight in burning ("Il y a environ huit jours que j'ai découvert que le soufre, en brûlant, loin de perdre de son poids, en acquérait au contraire") | GRI 103, note 1, which quotes Lavoisier's later text ("dit-il") | D (sealed note) reprinted later | OCR | "Je crus donc devoir déposer, le 1er novembre 1772, l'écrit suivant, cacheté, entre les mains du secrétaire de l'Académie." (1 Nov. 1772 was a Sunday: `dates.py`. The date is that of Lavoisier's later text; the Académie's register of the opening of the note is not read here. The oxygen agent reads the note) |
+| 1774 | Goes to Montigny and works in Trudaine's laboratory; Trudaine pays for a 4-foot lens; Lavoisier "put, grâce à la générosité de Trudaine qui avait fait les frais d'une lentille de quatre pieds de diamètre, reprendre, en collaboration avec Mac[quer]" the experiments | GRI 50 | R | OCR | cut at the line end: "en collaboration avec Mac-" (rest of the sentence not read) |
+| 1774 | *Opuscules physiques et chimiques* printed (vol. 1) | NOR 406 (Nordenskiöld's summary line of the letter of 30 Sept. 1774: "Opuscules physiques et chimiques, Paris 1774"; the page image of p. 406 was viewed). The title page of the Opuscules itself was not opened | R | OCR | — |
+| Oct. 1774 | Priestley visits the laboratory; at his table (1800) he tells the company about the new air: see section 7 | GRI 45 (Priestley "y était venu au mois d'octobre 1774"); VOL2 36, 121 | H; D | OCR; IMG | see section 7 |
+| 12 Nov. 1774 | Memoir on the calcination of tin in sealed vessels read at the Académie ("lu le 12 novembre 1774 à la séance publique"). **The brief names 11 Nov. 1774: Grimaux says 12 Nov. (a Saturday; 11 Nov. 1774 was a Friday: `dates.py`).** Printed first in Rozier's *Observations sur la physique*, July 1774, t. IV, p. 446 (OCR: "juillet 1774"; page digits damaged) | GRI 340 (bibliography list) | R | OCR | "lu le 12 novembre 1774 à la séance publique de l'Académie des sciences" — **note: Grimaux gives a printing in Rozier of July 1774, which cannot precede a reading of 12 Nov. 1774; either the month or the reading date is wrong in his list (not resolved here)** |
+| 30 Mar. 1775; 30 June 1775 | Turgot sets up the Régie des poudres by an *arrêt du conseil* of 30 March 1775; four régisseurs named **30 June 1775**: Babaut de Glatigny, Le Faucheux, Clouet, Lavoisier. Grimaux p. 42 says "nommé régisseur des poudres au mois de mars 1775" (the date of the arrêt, not of the appointment). Lavoisier lodged at the Arsenal, "qu'il ne quitta qu'en 1792" | GRI 84 (arrêt, naming); 42 (lodging) | R (cites the Archives) | OCR | "Turgot résolut alors de résilier le bail qui avait encore quatre ans à courir, et établit la régie des poudres par un arrêt du conseil du 30 mars 1775. Quatre régisseurs furent nommés le 30 juin" |
+| Easter 1775 = **16 April 1775** (computed with `dateutil.easter`: `dates.py`) | Public session of the Académie at which Lavoisier read the memoir on "la nature du principe qui se combine avec les métaux" ("Lu à la rentrée de Pâques 1775") | GRI 340; OEUV2 424 (Lavoisier himself: "à la séance de Pâques 1775 j'annonçai au public la découverte ...") | D (Lavoisier, printed 1785?) / R | OCR | see section 7 (event 6) |
+| 1775–1778 | Régie, Arsenal laboratory, memoirs of 1776 and 1777 (the oxygen and Lavoisier agents read the texts) | GRI | R | — | — |
+| 1778 to 1793 | Short list only: **not found / not read in this task** (the memoirs of 1776 to 1778 are for the other agents; Marie-Anne's drawings and registers were not opened) | — | — | NO | — |
+| 1793 | Académie suppressed 8 Aug. 1793 (Société royale d'agriculture: decree of 8 Aug. 1793; the Académie des sciences' suppression the same decree) — **the text read states only the decree of 8 Aug. 1793 for the Société royale d'agriculture (GRI, footnote at OCR line 7014); the date of the suppression of the Académie des sciences is not confirmed here: not found** | GRI | R | OCR | — |
+| late Nov. 1793 | Arrest of the fermiers généraux (Grimaux chapter "L'arrestation des fermiers généraux", pp. 257–262; the dates in the text read: 2 Oct. 1793 for one of them, 28 Nov. 1793 imprisonment for one; Lavoisier's day not read) | GRI 257–262 | R | NO (day) | not obtained |
+| **19 floréal an II = 8 May 1794** | The 28 accused fermiers généraux tried at the Revolutionary Tribunal (vice-president Coffinhal), condemned and executed the same day; Lavoisier among them | GRI 298 ("le 19 floréal an II (8 mai 1794)"), 302–303 | R | OCR | "À peine le jour était levé, le 19 floréal an II (8 mai 1794), que tous les prisonniers furent réunis au greffe". Grimaux: "vingt-huit accusés" and four defenders who spoke with them "un quart d'heure" |
+| 8 May 1794 (the sentence) | "La République n'a pas besoin de savants, il faut que la justice suive son cours" — see section 10: Grimaux p. 303: "c'est peut-être alors que Coffinhal prononça ces paroles tristement célèbres"; **Appendix VIII (pp. 376–378): "il n'existe aucun récit d'un témoin présent à l'audience"; first printed forms Fourcroy (15 thermidor an IV = 2 Aug. 1796) and Désaudray's cantata (Aug. 1796); Grimaux judges the words of Coffinhal "probable", the request for a delay "peu probable"** | GRI 303; 376–378 | H (Grimaux) quoting prints of 1796 | OCR | see section 10 |
+
+**Four marks (Lavoisier).**
+- *Whole life:* filled in the early life (1743 to 1768, IMG for the birth), the working life (marriage, Ferme, Régie, Arsenal 1768–1775) and the late life (Revolution, 8 May 1794; Grimaux). The years 1778 to 1793 are not opened here.
+- *Setback:* filled. (a) Mother's death 1748 and sister's death about 1760 (GRI 2–3, IMG/OCR). (b) At the Académie, 18 May 1768: the Académie put him first on its list, but the minister chose Jars; he got a newly created adjoint's place (GRI 23, OCR). Outcome: adjoint chimiste.
+- *Change:* filled, with documents. 1771: the numbers of the marriage (170,000 livres of his mother's side, 250,000 livres from his father, the Ferme share) against 1775: régisseur des poudres and the Arsenal lodging (GRI 37, 42, 84, OCR).
+- *Stakes:* filled for money and post from Grimaux's quoting of documents: the adjoint's income "environ 20 000 livres" a year, 780,000 livres placed in the Ferme (GRI 37). For priority: the sealed note of 1 Nov. 1772 states the reason in his own words: "Je crus devoir prendre quelques précautions pour m'assurer la propriété de ma découverte" (GRI 103, note 1, OCR; Lavoisier's text of later date). No document of the time states a motive about the Priestley meeting.
+
+## 4. Life sheet of Joseph Priestley (1733–1804)
+
+Editions opened: MEM = *Memoirs of Dr. Joseph Priestley, to the year 1795, written by himself: with a continuation, to the time of his decease, by his son, Joseph Priestley: and observations on his writings, by Thomas Cooper ... and the Rev. William Christie*, vol. 1, Northumberland (Pennsylvania): printed by John Binns, 1806 (first printing; archive.org `memoirsofdrjosep01prie`; Priestley's own text is dated "Northumberland, Pennsylvania, May 1st, 1805" in the preface, begun 1787, continued to 1795; Cooper's footnotes are signed "T. C."; page numbers by the running heads of the OCR, label OCR). VOL2 = *Experiments and Observations on Different Kinds of Air*, vol. 2, London: J. Johnson, **second edition, 1776** (title page: "THE SECOND EDITION. ... MDCCLXXVI"; preface "London, Nov. 1775"; archive.org `b30532401_0004`; leaf = page + 40 at pp. 34, 36, 38, 121 and leaf 364 for p. 320; use the page-number map). The first edition of vol. 2 was **not found** on archive.org (searched: five copies, all "second edition"); passages quoted from VOL2 are from the reprint of 1776. DOC = *The Doctrine of Phlogiston established*, Northumberland: printed for the author by A. Kennedy, 1800 (first printing; `b22281824`; p. 88 = leaf 104).
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 13 Mar. 1733 OS | Born at Fieldhead, "about six miles south-west of Leeds in Yorkshire"; eldest of six children of Jonas Priestley, cloth dresser; mother Swift, a farmer's only child, died 1740 | MEM 6 (OCR, line by running head) | R (written 1787) | OCR | "I, the oldest, was born on the thirteenth of March, old style 1733, at Fieldhead about six miles south west of Leeds in Yorkshire." Old Style: the Gregorian date would be 24 March 1733 (Julian-Gregorian difference of 11 days; the year of the new style begins 1 Jan., the 1733 O.S. year began 25 March: the agent's computation, not in the source) |
+| year not read | Daventry academy ("after Doddridge being dead"; the year of Doddridge's death is not in the page read) | MEM 17 | R | OCR | "Doddridge being dead, I was sent to Daventry" |
+| to 1761 | Minister at Needham (Suffolk) and then Nantwich (Cheshire); school at Nantwich (the years of Needham are not in the pages read); "after a residence of just three years at Nantwich" | MEM 38–45 | R | OCR | "My removal to Warrington was in September, 1761, after a residence of just three years at Nantwich." |
+| Sept. 1761 | Tutor at the Warrington Academy; six years there; married a daughter of Isaac Wilkinson in the second year (1762) | MEM 45 | R | OCR | "In this new situation I continued six years, and in the second year I married a daughter of Mr. Isaac Wilkinson" |
+| 1765–1767 (the electricity book) | Visits London; introduced to Price, Canton, Watson and Franklin; proposes to Franklin the history of discoveries in electricity; Franklin "readily undertook" to supply books and "my other friends assisting him"; sends Franklin the plan and a copy in print "before the complete expiration of the year"; "kept up a constant correspondence with Dr. Franklin"; Royal Society "with the recommendation of Dr. Franklin, Dr. Watson, Mr. Canton, and Dr. Price" | MEM 50–51 | R (written 1787; no letter seen) | OCR | MEM 50: "I mentioned to Dr. Franklin an idea that had occurred to me of writing the history of discoveries in Electricity ... This he readily undertook, and my other friends assisting him in it". The book's printing year (1767) and the election date to the Royal Society (1766) are not in these pages: not found here |
+| 1767 | Leaves Warrington for Mill-hill chapel, Leeds ("an invitation to take the charge of the congregation of Mill-hill chapel at Leeds"); six years there; salary "only one hundred guineas per annum, and a house, which was not quite sufficient for the subsistence of my family" | MEM 53, 71 | R | OCR | MEM 71: "whereas at Leeds my salary was only one hundred guineas per annum, and a house" |
+| 1767 onward | Air work at Leeds (a brewery next door: fixed air); the Phil. Trans. paper of 1772; the Copley Medal | MEM, Appendix 1 p. 222, 255 (Cooper); SEC | H | OCR; SEC | **Copley Medal: 1772** (Wikipedia list: "On account of the many curious and useful Experiments contained in his observations on different kinds of Air"; SEC). Cooper: Pringle's discourse "on occasion of presenting Dr. Priestley with the Copley Medal in 1772" (MEM 222, OCR). Pringle's discourse itself (30 Nov. 1773) was not opened: the day on which the medal was handed over is not found here |
+| 1773 (year not printed on pages 71-72; usual date, not tested) (stakes; change) | Goes to Shelburne: "he stipulating to give me 250 l. per annum, a house to live in, and a certainty for life in case of his death, or of my separation from him" (the OCR prints "250 j/^."; the sign for pounds is read by context, not compared with the image); recommended by Dr Price as "a person qualified to be a literary companion"; "My office was nominally that of librarian"; "In fact I was with him as a friend"; family at Calne near Bowood; seven years | MEM 71–72 (OCR) | R | OCR | MEM 72: "My office was nominally that of librarian, but I had little employment as such, besides arranging his books, taking a catalogue of them, and of his manuscripts" |
+| 1774 | Tour with Shelburne: Flanders, Holland, Germany "as far as Strasburgh; and after spending a month at Paris, returned to England. This was in the year 1774." Returned before his Lordship, with Magellan | MEM 72–73 (OCR) | R | OCR | quoted. "I had an opportunity of seeing and conversing with every person of eminence wherever we came; the political characters by his Lordship's connections, and the literary ones by my own" |
+| 1 Aug. 1774 | His own date for the air from mercurius calcinatus | VOL2 34 | D | IMG | see section 7 |
+| Oct. 1774 | Paris: the talks and the table | VOL2 36; DOC 88 | D; R | IMG | see section 7 |
+| 1 Mar. 1775 | Priestley finds that the air is good (nitrous test): the date as Priestley gives it in VOL2 (printed by Gibelin's translation in Grimaux's note 2: "Jusqu'à ce 1er mars 1775, j'avois si peu de soupçon que l'air tiré du mercure calciné fût salubre") | VOL2 (page not located; GRI 107 note 2 in French) | D | SEC (through Grimaux, translation by Gibelin) | not quoted from VOL2: **the English text was not located in the OCR in this task** |
+| 1775 | Vol. 2 of *Experiments and Observations* (preface "London, Nov. 1775"); dedication of vol. 1 to Shelburne (vol. 1 second edition 1775 seen: "TO THE RIGHT HONOURABLE THE EARL OF SHELBURNE, THIS TREATISE IS WITH THE GREATEST GRATITUDE AND RESPECT, INSCRIBED") | VOL2 title; vol. 1 `bim_..._priestley-joseph_1775` leaf 1–3 | D | OCR | quoted |
+| 1780 (the end of the post; setback; change) | Separation from Shelburne: "I would provide for myself" with "an annuity of an hundred and fifty pounds" "when it was formed"; Shelburne "wished our separation to be amicable"; "he declined" Priestley's visits; later sent a messenger to bring him back "when I had been some years settled at Birmingham" and Priestley declined; the insinuation that the annuity was late is denied: "the contrary is true" | MEM 85–86 (OCR) | R | OCR | MEM 86: "His Lordship's enemies have insinuated that he was not punctual in the payment of my annuity; but the contrary is true". The year 1780 is not on these pages: not found here (the Memoirs say "seven years" from 1773) |
+| 1780 on | Birmingham (new meeting); the Lunar Society "dined together every month, calling ourselves the lunar society, because the time of our meeting was near the full moon" | MEM 97 | R | OCR | quoted |
+| 14 July 1791 | The Birmingham riot after a dinner for the anniversary of the French Revolution: a mob "first burned the meeting house in which I preached, then another meeting house in the town, and then my dwelling house, demolishing my library, apparatus, and, as far as they could, every thing belonging to me"; "Being in some personal danger on this occasion, I went to London" | MEM 118–119 (OCR) | R (written 1795) | OCR | quoted. **"Fled because of the burning of his laboratory" is not the order or the cause in this text: the meeting houses went first, the house and the apparatus after; the cause given is the dinner of 14 July (a celebration "with which I had little to do"); the move to London is for "personal danger"** |
+| 1794 | To America; Northumberland, Pennsylvania ("A Continuation of the Memoirs, written at Northumberland in America in the beginning of the year 1795") | MEM 114 | R | OCR | — |
+| 6 Feb. 1804 | Died at Northumberland, Pennsylvania, on "Monday morning, the 6th of February" about "ten minutes" after being moved to a cot (account by his son, from the Continuation); 6 Feb. 1804 was a Monday (`dates.py`); age 70 years 10 months from 24 Mar. 1733 NS (`dates.py`) | MEM 219–220 (OCR) | R (the son, who sat beside him) | OCR | "He died in about ten minutes after we had moved him, but breathed his last so easy, that neither myself or my wife, who were both sitting close to him, perceived it at the time." |
+
+**Four marks (Priestley).**
+- *Whole life:* filled from his own Memoirs (born 1733, schools, Nantwich, Warrington 1761, Leeds 1767, Shelburne 1773, Birmingham, the riot of 1791, America) in type R.
+- *Setback:* filled. The Birmingham riot of 14 July 1791 (MEM 118–119, OCR); outcome: London, then America. The separation from Shelburne (MEM 85–86) is a change of post; Priestley calls it amicable.
+- *Change:* filled with numbers. Leeds: 100 guineas and a house, no provision for his family after his death (MEM 71); Shelburne: 250 (pounds, OCR) a year, a house and "a certainty for life" (MEM 71); after 1780: a 150-pound annuity (MEM 85).
+- *Stakes:* filled for post and income as above. For priority: Priestley prints in 1800 that Lavoisier's claim of equal discovery needed a reply ("The case was this", DOC 88, IMG).
+
+## 5. Brief persons: Pierre Bayen and Carl Wilhelm Scheele
+
+### Pierre Bayen (1725–1798)
+
+No document of the time and no first printing of Bayen was opened in this task (the other agents read Bayen's papers). The rows rest on Grimaux 1888 (H) and one secondary page (SEC).
+
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| 7 Feb. 1725 | Born at Châlons (-en-Champagne) | fr.wikipedia.org "Pierre Bayen" (SEC) | H | SEC |
+| 1756 | Chief pharmacist on the Minorca expedition; later with the army of Germany (Seven Years' War) | same | H | SEC |
+| 1766 | Received as an apothecary (Paris) | same | H | SEC |
+| April 1774 | Bayen heated the "précipité per se" (mercury calx) in a glass retort and obtained an elastic fluid; "il n'alla pas plus loin" | GRI 107 (p. 106–107, OCR): "Bayen, au mois d'avril 1774, chauffa le précipité per se (oxyde de mercure) dans une cornue de verre et en dégagea un fluide élastique; il n'alla pas plus loin." | H (Grimaux) | OCR |
+| 1774 and 1775 | Papers in Rozier's *Observations sur la physique* (title and page not found here); letter to the editor of the *Journal de physique* in 1775 about Jean Rey's book of 1630, "dans une lettre adressée au rédacteur du Journal de physique" ("l'on n'en connaissait que deux exemplaires en 1775", GRI 106 note 3, OCR); Gobet reprinted Rey in 1777 | GRI 106, note 3 | H | OCR |
+| 1781 | *Recherches chimiques sur l'étain*, Paris, P. D. Pierres, 285 pp. | fr.wikipedia (bibliography) | REC | SEC |
+| 15 Feb. 1798 | Died at Paris; inspector general of the Service de santé from 1796 | fr.wikipedia | H | SEC |
+
+Lavoisier–Bayen: Grimaux p. 18 (line 547): Bayen listed among the chemists who were then members "Bucquet, Bayen, Darcet et Lavoisier" in a list from the Académie context (OCR; the sentence is cut). Tie: **no tie found** (no letter or meeting in the pages read).
+
+### Carl Wilhelm Scheele (1742–1786)
+
+Edition: NOR = *Carl Wilhelm Scheele, Nachgelassene Briefe und Aufzeichnungen*, ed. A. E. Nordenskiöld, Stockholm: P. A. Norstedt & Söner, 1892 (first printing of the letters from the papers; archive.org `nachgelassenebri00scheuoft`; leaf = page + 54 at p. 406). Type H for Nordenskiöld's text; type D for the letters printed inside.
+
+| Date | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 9 Dec. 1742 | Born at Stralsund (Swedish Pomerania); father Joachim Christian Scheele, merchant, 1703–1776; eleven children. Nordenskiöld's note: "Nicht am 19., wie Crell und nach ihm mehrere andere Biographen angegeben haben" | NOR introduction (OCR; page by line) | H | OCR | "Carl Wilhelm Scheele war am 9. December 1742 in Stralsund geboren". Calendar of Stralsund in 1742: not checked |
+| apprentice years to 1770 | Apothecary apprentice and assistant at Gothenburg (not read), Malmö, Stockholm, Uppsala (NOR: "der Apothekerlehrling und Laborator in Malmö, Stockholm und Upsala") | NOR introduction | H | OCR | — |
+| 30 Sept. 1774 | Letter, Uppsala, to Lavoisier: see section 7 | NOR 406–407 | D | IMG (p. 406) | see section 7 |
+| 18 Apr. 1775; 10 Oct. 1775 | Last letter from Uppsala; first from Köping. "Die Uebersiedelung nach Köping fand also im Sommer 1775 statt." (the post at Köping: Pharmacy; NOR) | NOR introduction (OCR) | H | OCR | quoted |
+| Nov. 1775 | Gahn makes an extract of Scheele's *Chemische Abhandlung über Luft und Feuer* (NOR no. 16, p. 78), showing the work was written in 1775 | NOR 407–408, 166 | D (Gahn's extract) printed 1892 | OCR | "bestätigen, dass Scheeles epochemachende Abhandlung schon 1775 abgefasst war" (NOR 86, OCR) |
+| 1777 | *Chemische Abhandlung von der Luft und dem Feuer*, Uppsala and Leipzig, 1777 (title page of the copy `11410142bsb`, 1777, not opened in this task) | archive.org record | REC | REC | — |
+| 21 May 1786 | Died at Köping at 43 1/2 years ("wurde schon am 21. Mai 1786 in einem Alter von 43 Va...", OCR) | NOR introduction (line 1215) | H | OCR | — |
+
+Scheele–Lavoisier, Scheele–Priestley: see section 7.
+
+## 6. Chapter timeline, 1750 to 1780
+
+Labels: see sections 2 to 5 for editions. "ST5" = step 5 / earlier reports in `EVIDENCE.md` (not searched again). Dates are as printed; the Gregorian calendar applies to all places except where marked OS.
+
+| Date | Act | Source and page | Type | Label |
+|---|---|---|---|---|
+| 1750 | Cavendish at Peterhouse (24 Nov. 1749 to 23 Feb. 1753) | WIL 17 | R | OCR |
+| 1756 | Black's magnesia and fixed air paper (context only; chapter 3) | `EVIDENCE.md` REPORT 8.1 (ST5, chapter 3) | D | ST5 |
+| 12 Apr. 1757 | Cavendish tests his father's thermometer (MS note) | THO 2 | D (MS) via H | OCR |
+| 1757 | Lord Charles Cavendish, Vice-President of the Royal Society, publishes two thermometers in Phil. Trans. and receives the Copley Medal | THO 2 | H | OCR |
+| 1760 | Cavendish joins the Royal Society | WIL 18 | R | IMG |
+| 1761 Sept. | Priestley moves to Warrington | MEM 45 | R | OCR |
+| 20 Aug. 1766 | Lavoisier receives the king's gold medal at the Académie (lighting of Paris) | GRI 10 | R | OCR |
+| 1766 | Cavendish: Phil. Trans. vol. 56, "Experiments on Factitious Air"; Copley Medal (shared) | WIL 18 (IMG); Copley list (SEC) | R; H | IMG; SEC |
+| 1767 | Priestley to Leeds (Mill-hill); the electricity book (the printing year 1767 is in no page read here) | MEM 53 | R | OCR |
+| 1767 | Lavoisier with Guettard in Lorraine and Alsace | GRI 11–12 | R | OCR |
+| March 1768 / 18 May 1768 | Lavoisier enters the Ferme générale / is elected adjoint chimiste at the Académie (Grimaux's two dates differ) | GRI 23 | R | OCR |
+| 16 Dec. 1771 | Lavoisier marries Marie-Anne Paulze | GRI 37 | R | OCR |
+| spring 1772 | Priestley talks with Cavendish in London about nitrous air; Cavendish sends his account of the experiments on air from hot charcoal | `EVIDENCE.md` lines 3315–3324 (ST5; Phil. Trans. 62, pp. 210, 225) | D | ST5 (IMG there) |
+| 14 July 1772 | Trudaine de Montigny to Lavoisier on his new laboratory | GRI 50 | D via H | OCR |
+| 1772 | Priestley, "Observations on different kinds of air", Phil. Trans. 62, pp. 147–264 (the range from the step 5 text) | `EVIDENCE.md` line 3318 (ST5) | D | ST5 |
+| 1 Nov. 1772 | Lavoisier's sealed note on the weight gain of sulphur and phosphorus. 1 Nov. 1772 was a Sunday (`dates.py`); the day comes from Lavoisier's later text, quoted in Grimaux | GRI 103 note 1 | D (reprinted) | OCR |
+| 1772 (the award) / 1773 | Priestley's Copley Medal (award year 1772 in the list; Pringle's discourse 1773, not opened) | Copley list (SEC); MEM 222 | H | SEC; OCR |
+| 1773 | Priestley to Shelburne: 250 pounds (OCR) a year, house, security for life | MEM 71 | R | OCR |
+| Apr. 1774 | Bayen heats the mercury calx in a retort | GRI 107 | H | OCR |
+| 1 Aug. 1774 | Priestley's date for the air from mercurius calcinatus per se, with the burning lens | VOL2 34 | D | IMG |
+| 30 Sept. 1774 | Scheele at Uppsala writes to Lavoisier and thanks him for the Opuscules | NOR 406–407 | D | IMG (406) |
+| 1774 | *Opuscules physiques et chimiques* printed (vol. 1) | GRI bibliography; NOR 406 ("Paris 1774") | D | OCR |
+| Oct. 1774 | Priestley in Paris: mercurius calcinatus from Cadet via Magellan; talks with Lavoisier and Le Roy; Lavoisier's laboratory (VOL2 1776 reprint); the table (DOC 1800) | VOL2 36, 121; DOC 88 | D; R | IMG |
+| 12 Nov. 1774 | Lavoisier's memoir on the calcination of tin in sealed vessels at the Académie's public session (the brief names 11 Nov.; 11 Nov. 1774 was a Friday, 12 Nov. a Saturday) | GRI 340 | R | OCR |
+| 1 Mar. 1775 | Priestley learns the air is wholesome (nitrous test), as quoted in French from Gibelin | GRI 107 note 2 | D via H | OCR (French) |
+| 30 Mar. 1775 | Turgot's arrêt creates the Régie des poudres | GRI 84 | R | OCR |
+| 16 Apr. 1775 | Easter Sunday 1775 (computed: `dates.py`); Lavoisier's memoir at the Easter session ("séance de Pâques 1775") | OEUV2 424 (Lavoisier's words "à la séance de Pâques 1775"); GRI 340 | D; R | OCR |
+| May 1775 | Lavoisier's paper in Rozier's Journal, p. 433 (Priestley's citation) | VOL2 (OCR, near p. 316) | D (Priestley's reference) | OCR |
+| 30 June 1775 | Four régisseurs of the Régie named; Lavoisier among them; later he lives at the Arsenal | GRI 84, 42 | R | OCR |
+| Summer 1775 | Scheele moves from Uppsala to Köping (last Uppsala letter 18 Apr., first Köping letter 10 Oct. 1775) | NOR introduction | H | OCR |
+| Nov. 1775 | Priestley's preface to vol. 2 ("London, Nov. 1775") | VOL2 (OCR, preface) | D | OCR |
+| 8 May 1777 | Lavoisier reads the memoir on the respiration of animals, in which Priestley is named for the first time as an adversary of the theory ("M. Priestley ... a reculé beaucoup plus loin les bornes de nos connaissances") | OEUV2 174–175 (footnote at the head: "Mémoire lu à l'Académie le 8 mai 1777", OCR) | D | OCR |
+| 1777 | Scheele's *Chemische Abhandlung von der Luft und dem Feuer* (the date of writing: 1775, per Nordenskiöld) | NOR 86, 407–408; archive.org record | H; REC | OCR; REC |
+| 1780 | Priestley's separation from Shelburne (the year not on the pages read) | MEM 85–86 | R | OCR |
+
+## 7. Tie events
+
+### Priestley – Lavoisier, Paris, October 1774 (the visitor tie of the chapter)
+
+**Result: the tie is supported by two documents of the time written by Priestley (1775 and 1800), and by one printed statement of Lavoisier (1782, printed 1785) that does not name the meeting. The claim "Priestley told Lavoisier of the new air at a dinner" is supported in this form only by Priestley's own text of 1800 (a table at which "most of the philosophical people in the city were present") and not by the text of 1775 (which does not say dinner, table or day).**
+
+Events (ledger rows `L-V5-1` to `L-V5-6`):
+
+| # | Event | Date, place | Class | Source and page | Type | Quote status |
+|---|---|---|---|---|---|---|
+| 1 | Priestley, in Paris with Shelburne's tour, "frequently mentioned" to "Mr Lavoisier, Mr. le Roy, and several other philosophers" his surprise at the air from mercurius calcinatus | "the October following" 1 Aug. 1774, i.e. Oct. 1774 (year inferred from the sentence on p. 34 that gives 1 Aug. 1774 and p. 36 "the October following"); Paris | Tie (visit and talk, one direction in this text; the other direction is event 3) | VOL2 p. 36 (first read as OCR; leaf 76 compared with the page image) | D (printed 1775/1776; written Nov. 1775 per the preface) | IMG |
+| 2 | Priestley saw at Lavoisier's laboratory in Paris "the rapid production of, I believe, near two ..." (nitrous air from the solution of vegetable substances in spirit of nitre) | Paris, laboratory of Lavoisier, no day | Tie (visit to a laboratory) | VOL2 p. 121 (Section VII, opening); and p. 122 | D | IMG (p. 121) |
+| 3 | Priestley says Lavoisier's paper in Rozier's Journal shows that "after I left Paris ... he began his experiments upon the same substance" | Rozier's Journal for May 1775, p. 433 (Priestley's own citation, in the OCR of VOL2 a few pages before p. 319; page not located); VOL2 p. 320 | Judgement in print (Priestley about Lavoisier by name) | VOL2 p. 320 | D | IMG (p. 320) |
+| 4 | Priestley says he mentioned the red lead and precipitate experiments "to all my philosophical acquaintance at Paris, and elsewhere" | Paris, Oct. 1774 | Tie (talk; group) | VOL2 p. 38 | D | OCR (leaf 78, not compared) |
+| 5 | Priestley (1800): "I mentioned it at the table of Mr. Lavoisier, when most of the philosophical people in the city were present"; "all the company, and Mr. and Madame Lavoisier as much as any, expressed great surprise"; he said "plomb rouge", "not understood till Mr. Macquer said I must mean minium" | Paris, 1774 (the sentence says "before I was in Paris in 1774"; month not in this text) | Tie (a table, a talk; Lavoisier, Marie-Anne Lavoisier, Macquer present) | DOC p. 88 (first printing, Northumberland 1800) | R (written 26 years after; Priestley's own words; the text is a reply to Lavoisier's claim of equal discovery) | IMG |
+| 6 | Lavoisier, printed: "cet air, que M. Priestley a découvert à peu près dans le même temps que moi, et je crois même avant moi" | memoir printed in Mém. Acad. sci. (year to be tested: the footnote of the Oeuvres reads "année 1782" by a garbled OCR); Oeuvres II p. 424 | Judgement in print (Lavoisier about Priestley by name); not the meeting | OEUV2 p. 424 | D | OCR (leaf not compared) |
+
+Quotes (word for word; long s modernised; original spelling kept):
+
+- VOL2 p. 36 (event 1; IMG): "This experiment might have satisfied any moderate sceptic: but, however, being at Paris in the October following, and knowing that there were several very eminent chymists in that place, I did not omit the opportunity, by means of my friend Mr. Magellan, to get an ounce of mercurius calcinatus prepared by Mr. Cadet, of the genuineness of which there could not possibly be any suspicion; and at the same time, I frequently mentioned my surprize at the kind of air which I had got from this preparation to Mr Lavoisier, Mr. le Roy, and several other philosophers, who honoured me with their notice in that city; and who, I dare say, cannot fail to recollect the circumstance." (The image prints "sceptic" as "fceptic" with long s; "Mr Lavoisier" has no full stop in the image.)
+- VOL2 p. 34 (IMG): "on the 1st of August, 1774, I endeavoured to extract air from *mercurius calcinatus per se*" (his own date for the air from the red calx; type D; the sentence is in the second edition of 1776).
+- VOL2 p. 37 (OCR): "At the same time, I had no suspicion that the air which I had got from the mercurius calcinatus was even wholesome, so far was I from knowing what it was that I had really found".
+- VOL2 p. 121 (IMG): "an experiment which I had the pleasure to see at Paris, in the laboratory of Mr. Lavoisier, my excellent fellow-labourer in these inquiries, and to whom, in a variety of respects, the philosophical part of the world has very great obligations."
+- VOL2 p. 320 (IMG): "Having mentioned the paper of Mr. Lavoisier's, published in Mr. Rozier's Journal, I would observe, that it appears by it, that, after I left Paris, where I procured the *mercurius calcinatus* abovementioned, and had spoken of the experiments that I had made, and that I intended to make with it, he began his experiments upon the same substance, and presently found what I have called *dephlogisticated air*, but without investigating the nature of it, and indeed, without being fully apprised of the degree of its purity."
+- DOC p. 88 (IMG): "Mr. Lavoisier says, (*Elements of Chemistry* English translation, p. 36) "this species of air" (meaning dephlogisticated) "was discovered almost at the same time by Mr. Priestley, Mr. Scheele, and myself." The case was this. Having made the discovery some time before I was in Paris in 1774, I mentioned it at the table of Mr. Lavoisier, when most of the philosophical people in the city were present; saying that it was a kind of air in which a candle burned much better than in common air, but I had not then given it any name. At this all the company, and Mr. and Madame Lavoisier as much as any, expressed great surprise. I told them that I had gotten it from *precipitate per se*, and also form *red lead*. Speaking French very imperfectly, and being little acquainted with the terms of chemistry, I said *plomb rouge*, which was not understood till Mr. Macquer said I must mean *minium*. Mr. Scheele's discovery was certainly independent of mine, tho' I believe not made quite so early." (The image has "form" for "from" and "indepen-dentof mine".)
+- OEUV2 p. 424 (OCR; "pn's" and "difhlogisûqué" are OCR damage; spelling corrected here to the printed words of the edition by reading context, label OCR): "On peut se rappeler qu'à la séance de Pâques 1775 j'annonçai au public la découverte que j'avais faite plusieurs mois auparavant avec M. Trudaine, dans le laboratoire de Montigny, d'une nouvelle espèce d'air, alors entièrement inconnue, et que nous avions obtenue de la réduction du mercure précipité per se : cet air, que M. Priestley a découvert à peu près dans le même temps que moi, et je crois même avant moi, qu'il a principalement retiré de la combinaison du minium et de plusieurs autres substances avec l'acide nitreux, a été nommé par lui air déphlogistiqué". Translation by the agent: "One may recall that at the public session of Easter 1775 I announced to the public the discovery that I had made several months before with M. Trudaine, in the laboratory at Montigny, of a new kind of air, then entirely unknown, which we had obtained from the reduction of mercury precipitated per se: this air, which M. Priestley discovered at about the same time as I, and I even believe before me, which he drew mainly from the combination of minium and several other substances with nitrous acid, was named by him dephlogisticated air."
+
+What each document says about what Lavoisier was told (the new air from the red calx), and what it does not say:
+
+- VOL2 (1775/6, first-hand, 1 year after): Priestley "frequently mentioned" his "surprize at the kind of air" to Lavoisier, le Roy and others; he names the substance (mercurius calcinatus prepared by Cadet, via Magellan). It does not say "dinner", "table", "red calx told with its property that a candle burns better" in the meeting text, nor that he told them the result of 1 Aug. It says he had no suspicion that the air was wholesome ("so far was I from knowing what it was") p. 37 (OCR).
+- DOC (1800, R): the table, the company, the property (a candle burns better), the sources (precipitate per se and red lead), Macquer's help with "minium". It is Priestley alone; no second witness. Marie-Anne Lavoisier is named as present.
+- Lavoisier's side: no document found in which Lavoisier names the meeting or states what Priestley told him. Grimaux 1888 (H; GRI 107, OCR) writes that "Lavoisier, qui connaissait l'expérience de Priestley du mois d'août, la reprit au mois de novembre 1774" and quotes Priestley's 1775 text in a footnote (translation by Gibelin, vol. 2, p. 35 ff.) without the table; Grimaux gives no Lavoisier document for "connaissait". Lavoisier's own printed claim (1782 memoir above) says only that the two discoveries were at about the same time ("à peu près dans le même temps"), "I believe even before me" for Priestley.
+- Third report (type R, not Priestley or Lavoisier): Thomas Cooper in Priestley's *Memoirs* (Northumberland 1806; Appendix No. 1, p. 257; OCR): "This was publicly mentioned by him at the table of Mr. and Madame Lavoisier, at Paris, in October 1774, to whom the phenomena were until then unknown. The experiments ... he made before the scientific chemists at Paris about the same time, at Mr. Trudaine's." This is a later reader's text built on Priestley's account (H/R). "Mr. Trudaine's" is Cooper's, not in Priestley's two texts (the 1775 text does not name Trudaine; not found).
+- The month: "October" is in VOL2 p. 36 (IMG). The day: not found. Priestley's *Memoirs* (written 1787): "after spending a month at Paris, returned to England. This was in the year 1774." (MEM p. 72, OCR). Magellan "accompanied me to London" (MEM p. 73, OCR); "I chose to return before his Lordship" (OCR). So the stay in Paris was about one month, ending with Priestley's return before Shelburne; the exact dates are not found.
+- Priestley's Paris acquaintances named in VOL2 and DOC: Lavoisier, le Roy, Cadet (the preparer of the mercurius calcinatus), Macquer, Magellan (the go-between, English resident; MEM footnote by Cooper). Baumé: "With Mr. Beaume I was a little acquainted. Mr. Macquer introduced me to him in his laboratory in Paris" (DOC p. 41 or near; OCR, page not located).
+
+Tests of the usual stories (details in section 10):
+1. "Lavoisier was told of oxygen at a dinner in Paris": not supported as stated. Priestley (1800, R) says "table" and "company"; Priestley (1775, D) says he mentioned his surprise at the air. Neither says "oxygen" (the word does not exist in 1774) and neither says Priestley knew what the air was (1775 p. 37: he thought it was ordinary or nitrous-like air).
+2. "Priestley dined at Lavoisier's table in October 1774": the 1800 text says "at the table of Mr. Lavoisier"; the month "October" is in the 1775 text; the two are not in the same document. "Dined" is not a word of either text.
+3. "Lavoisier took the idea from Priestley in October 1774": Priestley's own 1775 text says Lavoisier "began his experiments upon the same substance" after Priestley left Paris (p. 320, IMG); no text says that Lavoisier used an idea of Priestley's. Lavoisier's 1775 memoir is read by the other agents. Not supported as a statement of "took the idea"; supported as a statement of "began experiments on the same substance after Priestley's visit" (Priestley's claim; D, one side).
+
+### Other tie events (event format: date, place, act | class | source | type | quote | quote status | competing accounts)
+
+**T-1. Priestley – Shelburne: employment, 1773 to 1780.**
+- 1773, England (Bowood near Calne; London). Act: Priestley enters the household of Shelburne. Class: **tie** (employment, money; the two persons act on each other: offer, pay, tour of 1774, separation).
+- Source: MEM 71–72 and 85–86 (first printing, Northumberland 1806; Priestley's own text of 1787 and 1795). Type R. Quote (OCR): "he stipulating to give me 250 l. per annum, a house to live in, and a certainty for life in case of his death, or of my separation from him" (MEM 71; the pound sign read from context); "I had been recommended to Lord Shelburne by Dr. Price, as a person qualified to be a literary companion to him" (MEM 71); "In fact I was with him as a friend" (MEM 72). Separation: "an annuity of an hundred and fifty pounds" (MEM 85); "His Lordship's enemies have insinuated that he was not punctual in the payment of my annuity; but the contrary is true" (MEM 86). Status: OCR.
+- Document of the time: the dedication of *Experiments and Observations*, vol. 1 (second edition 1775; first edition 1774 `dli.ernet.161840` not opened): "TO THE RIGHT HONOURABLE THE EARL OF SHELBURNE, THIS TREATISE IS WITH THE GREATEST GRATITUDE AND RESPECT, INSCRIBED, BY HIS LORDSHIP's MOST OBLIGED, AND OBEDIENT HUMBLE SERVANT, J. PRIESTLEY." Type D, status OCR (archive.org `bim_eighteenth-century_experiments-and-observat_priestley-joseph_1775`, first leaves). Letters of Priestley and Shelburne: **not found** in this task.
+- Competing accounts: Priestley himself reports the "insinuation" of enemies about the annuity; Shelburne's side: no document found.
+
+**T-2. Priestley – Franklin: the electricity book, 1765 to 1767.**
+- London (visits) and Warrington. Acts: Priestley proposes the history of electricity to Franklin; Franklin provides books ("readily undertook"); letters in both directions ("I kept up a constant correspondence with Dr. Franklin"); Franklin among the four who recommend Priestley to the Royal Society. Class: **tie** (help, letters, recommendation) in the words of Priestley only.
+- Source: MEM 50–51, type R (1787). Quotes (OCR): "I mentioned to Dr. Franklin an idea that had occurred to me of writing the history of discoveries in Electricity, which had been his favourite study. ... This he readily undertook, and my other friends assisting him in it, I set about the work"; "I kept up a constant correspondence with Dr. Franklin, and the rest of my philosophical friends in London"; "with the recommendation of Dr. Franklin, Dr. Watson, Mr. Canton, and Dr. Price" (MEM 50–51).
+- Not found: a letter of Franklin to Priestley or the preface of the *History of Electricity* (1767; not opened). Competing accounts: none read.
+
+**T-3. Priestley – Cavendish.** Reuse the three events of step 5 (`EVIDENCE.md` lines 3315 to 3344: spring 1772 talk, 1781–1783, December 1784). New for 1766 to 1778: **none found**. Whether Priestley cites Cavendish's 1766 paper: not searched.
+
+**T-4. Lavoisier – Scheele: a letter and a book, 1774.**
+- Uppsala, 30 Sept. 1774. Act: Scheele writes to Lavoisier to thank him for the *Opuscules* received "par M. le secrétaire Wargentin", and asks him to try a silver precipitate in his burning glass. Class: **tie** in one direction (a letter; a gift in the other: Lavoisier gave the book, per Scheele "qu'il dit que vous avés eu la bonté de me donner"; the giver's side is Wargentin's word, reported by Scheele). Not a dispute.
+- Source: NOR 406–407 (Nordenskiöld 1892; the text from the original found in Lavoisier's papers, first printed in the *Revue générale des sciences pures et appliquées*, 1re année, no. 1, p. 1, Paris 1890, per NOR 405; the draft in Scheele's papers agrees "bis auf einige unbedeutende Veränderungen"). Type D. Quote (IMG, p. 406): "J'ai reçu par M. le secrétaire Wargentin un livre qu'il dit que vous avés eu la bonté de me donner. Quoique je n'aye pas l'honneur d'être connu de vous, je prends la liberté de vous remercier très humblement." Translation by the agent: "I received through Secretary Wargentin a book that he says you had the kindness to give me. Although I do not have the honour of being known to you, I take the liberty of thanking you very humbly." Quote (OCR, p. 407): "Parce que je n'ai point de grand verre brûlant, je vous prie de faire un essai avec le vôtre de cette manière. Dissolvés de l'argent dans l'acide nitreux et le précipités par l'alkali de tartre, lavés ce précipité, séchés-le et le réduisés par le verre brûlant" (spelling of the OCR: "vous prie ... Dissolves ... precipites"); "Je vous serai infiniment obligé, si vous me faites savoir le résultat de cet experiment." Translation by the agent: "As I have no large burning glass, I beg you to make a test with yours in this way. Dissolve silver in nitrous acid and precipitate it with alkali of tartar, wash this precipitate, dry it and reduce it with the burning glass ... I shall be infinitely obliged if you let me know the result of this experiment."
+- **Did Lavoisier answer? No answer found.** Nordenskiöld (NOR 405): the letter "ist wahrscheinlich der einzige, den Scheele an den grossen französischen Forscher geschrieben hat" (OCR). No reply of Lavoisier is in NOR (grep for "Antwort ... Lavoisier": no hit). The Oeuvres vol. 2 text was searched for "Scheele" with "lettre" and "Upsal": no hit; the letter is not in the texts of vol. 1 to 4 that were searched. Scheele's letter names Priestley: "selon les avis de Monsieur Priestley" (OCR p. 407; use of work of Priestley).
+- Competing accounts: Scheele's own date of the experiment with silver carbonate: NOR 408 (editor's note, OCR) quotes a laboratory note of Uppsala "1771 und 1772" (NOR p. 460) and Gahn's extract of Nov. 1775.
+
+**T-5. Lavoisier – Bayen: no tie found.** Searched: GRI (grep "Bayen": 4 hits), Priestley VOL2, DOC. Result: Bayen is named by Grimaux as a precursor ("Bayen, au mois d'avril 1774, chauffa le précipité per se ... il n'alla pas plus loin", GRI 107, OCR) and as a name in a list at GRI 18. No letter, meeting or joint act found. Class of the Grimaux sentence: judgement in print by a later historian (type H).
+
+**T-6. Lavoisier – Priestley after 1775: prints in two directions, no reply shown.**
+- (a) Priestley about Lavoisier by name, VOL2 p. 319–321 (printed 1775–1776): "Having mentioned the paper of Mr. Lavoisier's, published in Mr. Rozier's Journal ..." (IMG p. 320, full quote in T-PL above). Class: judgement in print. Type D.
+- (b) Lavoisier about Priestley by name, Oeuvres II p. 130–131 (memoir on the existence of air in nitrous acid; Mém. Acad. 1776): "Je commencerai, avant d'entrer en matière, par prévenir le public qu'une partie des expériences contenues dans ce mémoire ne m'appartiennent point en propre; peut-être même, rigoureusement parlant, n'en est-il aucune dont M. Priestley ne puisse réclamer la première idée; mais, comme les mêmes faits nous ont conduits à des conséquences diamétralement opposées" (OCR, page by running head; read from the 1862 reprint). Translation by the agent: "I shall begin, before entering the subject, by warning the public that a part of the experiments in this memoir are not my own; perhaps even, strictly speaking, there is none to which Mr. Priestley cannot claim the first idea; but, since the same facts led us to consequences diametrically opposed". Class: **use of work** and judgement in print. Type D (the memoir read in 1776, printed in 1779: print year not tested).
+- (c) Lavoisier, 8 May 1777 (Oeuvres II p. 174–175, "Mémoire lu à l'Académie le 8 mai 1777" in the footnote, OCR): "depuis, M. Priestley, dans un écrit qu'il a publié l'année dernière à Londres, a reculé beaucoup plus loin les bornes de nos connaissances ... j'avoue que je l'ai trouvée en contradiction avec un si grand nombre de phénomènes, que je me suis cru en droit de la révoquer en doute". Translation by the agent: "since then Mr. Priestley, in a work that he published last year at London, has pushed the limits of our knowledge much farther ... I admit that I found it in contradiction with so great a number of phenomena that I thought I had the right to doubt it". Class: judgement in print (dispute of theory).
+- (d) Lavoisier, memoir on the means of increasing the action of fire, Oeuvres II p. 424 (footnote "Mém. Acad. 1782 p. ?": the year digit is damaged in the OCR): "cet air, que M. Priestley a découvert à peu près dans le même temps que moi, et je crois même avant moi". Class: judgement in print (priority).
+- Class decision: **two directions in print (a against b, c, d) but no document in which one answers the other's named text between 1775 and 1780**: the printed reply of Priestley to Lavoisier's claim is DOC 1800 p. 88 (IMG), too late for the years of the chapter. Not a dispute in the sense of the brief for 1775 to 1780; it is a judgement in print in each direction.
+
+**T-7. Lavoisier – Guettard, Rouelle (teaching, joint work).**
+- Guettard: teacher of mineralogy and geology (GRI 4, OCR: "Guettard lui enseignait la minéralogie et la géologie"), joint official mission in 1767 to Lorraine and Alsace (GRI 11–12: "Guettard ... reçut, en 1767, la mission officielle de visiter la Lorraine et l'Alsace. Il pensa naturellement à se faire accompagner par son jeune collaborateur"). Guettard's papers bequeathed to Lavoisier (GRI 12 note, OCR: "Dans les papiers de Guettard, qu'il avait légués à Lavoisier"). Class: **tie** (teaching, joint field work, bequest). Type R/H (Grimaux; letters quoted in his text). Label OCR.
+- Rouelle: "il suivait, au Jardin du roi, les cours de Rouelle, et s'exerçait dans son laboratoire" (GRI 4, OCR). Class: tie (teaching). Type R.
+
+**T-8. Lavoisier – Macquer, Baumé.** Macquer: collaboration on the burning of the diamond (Macquer and Cadet, 1772: GRI p. ~50, "en commun avec Macquer et Cadet", OCR) and on the lens at Montigny in 1774 (GRI 50, cut at line end "en collaboration avec Mac-"); Macquer present at the Paris table of 1774 and the one who said "minium" (DOC 88, IMG). Class: tie (joint work; a talk). Baumé: Priestley writes "With Mr. Beaume I was a little acquainted. Mr. Macquer introduced me to him in his laboratory in Paris" (DOC, note to the pages before p. 41, OCR; page not located); no tie of Lavoisier and Baumé found in the pages read: **no tie found**.
+
+**T-9. Lavoisier – Trudaine de Montigny: friendship, laboratory, lens, joint discovery.**
+- 14 July 1772 (letter of Trudaine, quoted in GRI 50, OCR): "Je travaille activement ... à devenir votre confrère chimiste. J'ai un laboratoire dont je ne sors pas, depuis trois jours qu'il est fini."; Grimaux: "L'un de ses amis les plus chers fut Trudaine de Montigny". 1774: "grâce à la générosité de Trudaine qui avait fait les frais d'une lentille de quatre pieds de diamètre" (GRI 50, OCR; the memoir of Lavoisier says the lens cost "plus de quinze mille livres": OEUV2 423, OCR). Lavoisier himself (printed 1785?): "la découverte que j'avais faite plusieurs mois auparavant avec M. Trudaine, dans le laboratoire de Montigny, d'une nouvelle espèce d'air" (OEUV2 424). Class: **tie** (friendship, a laboratory, money for a lens, joint experiment). Type D (Lavoisier's memoir) and H (Grimaux). Label OCR.
+
+**T-10. Lavoisier – Paulze, the Ferme générale, Baudon.** Marriage 16 Dec. 1771 to Marie-Anne, daughter of the fermier général Jacques Paulze (GRI 37, OCR); adjoint of the fermier général Baudon from March 1768, with a third of Baudon's interest in the lease of Alaterre (GRI 23, OCR: "à titre d'adjoint du fermier général Baudon, qui lui céda un tiers de son intérêt dans le bail d'Alaterre"). The adviser: "Sur le conseil d'un ami de la famille, M. de La Galaizière, intendant de la Lorraine". Class: **tie** (money, post, marriage). Type R (Grimaux from the family papers).
+
+**T-11. Lavoisier – Turgot: the Régie des poudres.** "Lavoisier rendit compte à Turgot de l'état de la ferme des poudres et lui soumit un plan de régie économique qui devait confier la fabrication de la poudre à des administrateurs agissant pour le compte de l'État. Turgot résolut alors de résilier le bail qui avait encore quatre ans à courir, et établit la régie des poudres par un arrêt du conseil du 30 mars 1775." (GRI 84, OCR). Class: **tie** (a plan given to the minister; an appointment). Type R/H. The order of events is as Grimaux gives it; the plan itself: not seen. The text of the arrêt of 30 March 1775: not opened.
+
+**T-12. Cavendish – Lord Charles Cavendish: instruments and the Royal Society.** THO 2 (OCR): "There is reason to suppose that his first experimental work was in connection with his father's scientific labours. Among his Mss. papers is a quarto sheet in his handwriting, headed 'Table to reduce divisions on nonius of father's thermometer to degrees on new plate'; and this is followed by 'Trials of father's th. by father, April 12, 1757.'" and "Occasional allusions are to be met with in Cavendish's papers to work done in concert with his father, and to instruments which they used in common." (THO 3). Lord Charles: Royal Society 1727, Vice-President in 1757, Copley Medal for thermometers (THO 2). Class: **tie** (joint work on instruments; household). Type D (the MS note) known through H. The Royal Society committees: no document found in this task.
+
+**T-13. Priestley – Magellan, Cadet, Le Roy, Macquer (Paris, 1774).** Magellan: obtained the ounce of mercurius calcinatus from Cadet for Priestley (VOL2 36, IMG); accompanied him to London (MEM 73, OCR). Class: tie (a favour; a journey). Le Roy: a person to whom Priestley "frequently mentioned" his surprise (VOL2 36, IMG). Type D (VOL2); R (MEM).
+
+### Pairs with "no tie found" (what was searched)
+
+- **Cavendish – Hales: no tie found.** Searched WIL (grep "Hales": 9 hits, all on the history of pneumatic chemistry) and THO (grep "Hales": 8 hits). Result: THO says Cavendish adopted vessels "by strings" as "adopted by Hales and Cavendish" and Hales's *Vegetable Staticks* is cited as an earlier work: **use of work**, no meeting or letter. Through Lord Charles: not found.
+- **Cavendish – Blagden: begins after 1782.** WIL 160, note: "Blagden did not become Cavendish's assistant till at least 1782, and probably not till after the death of Lord Charles Cavendish in 1783". Pointer to chapter 6 only.
+- **Cavendish – Black: no tie found** (step 5 result kept; the grep of WIL for "Dr. Black" in the years 1750 to 1780 finds only the subject of the heat papers, not a meeting).
+- **Cavendish – Lavoisier: no tie found 1750 to 1780** (step 5 result kept; WIL has 453 lines that name Lavoisier, almost all in the water priority dispute of 1783 and after; the first lines of the grep are the statement of that dispute, WIL pp. 19, 279 ff.). Lavoisier's own 1775 to 1777 memoirs name Priestley, not Cavendish, in the matches read.
+- **"Fields: chemist; cross-over: none" (line of the chapter plan).** Report: the two core persons (Cavendish, Lavoisier) did not meet in the years of the chapter and no letter between them was found; the chain between them in this chapter goes Cavendish – Priestley (1772) and Priestley – Lavoisier (1774, with Lavoisier's laboratory and a table). This chain rests on Priestley's own texts (VOL2 1775/6 and DOC 1800).
+
+## 8. Ledger rows (prefix L-V5-)
+
+Rows 1 to 6 are the rows named in section 7. Facts that have only a SEC label here are marked in the field 'edition opened'. Quote words are copied from the text read; OCR rows may keep OCR damage in the long s and the digits.
+
+### L-V5-1
+- claim: In Paris in Oct. 1774 Priestley 'frequently mentioned' his surprise at the air from mercurius calcinatus to Lavoisier, le Roy and other philosophers.
+- class: tie
+- source: J. Priestley, Experiments and Observations on Different Kinds of Air, vol. 2, London: J. Johnson, 2nd edition 1776 (preface 'London, Nov. 1775'; the first edition of vol. 2 was not found), p. 36.
+- type: D
+- quote: "being at Paris in the October following, ... I frequently mentioned my surprize at the kind of air which I had got from this preparation to Mr Lavoisier, Mr. le Roy, and several other philosophers, who honoured me with their notice in that city"
+- translation: "translation not needed (English)"
+- edition opened: https://archive.org/details/b30532401_0004, leaf 76 (page image compared), IMG
+- note: The year 1774 is inferred from p. 34 ('1st of August, 1774') and 'the October following'. No day given. The sentence does not say dinner or table.
+
+### L-V5-2
+- claim: Priestley saw a rapid production of nitrous air in Lavoisier's laboratory in Paris.
+- class: tie (visit to a laboratory)
+- source: Priestley, Experiments and Observations, vol. 2, 2nd ed. 1776, p. 121.
+- type: D
+- quote: "an experiment which I had the pleasure to see at Paris, in the laboratory of Mr. Lavoisier, my excellent fellow-labourer in these inquiries"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/b30532401_0004, leaf 161, IMG
+- note: No day. The experiment is on nitrous air, not on the red calx.
+
+### L-V5-3
+- claim: Priestley states that Lavoisier began his experiments on mercurius calcinatus after Priestley left Paris.
+- class: judgement in print (Priestley about Lavoisier by name)
+- source: Priestley, Experiments and Observations, vol. 2, 2nd ed. 1776, p. 320.
+- type: D
+- quote: "after I left Paris, where I procured the mercurius calcinatus abovementioned, and had spoken of the experiments that I had made, and that I intended to make with it, he began his experiments upon the same substance, and presently found what I have called dephlogisticated air"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/b30532401_0004, leaf 364, IMG
+- note: One side only. Lavoisier's answer in a document: not found for 1775-1780.
+
+### L-V5-4
+- claim: Priestley says he told 'all my philosophical acquaintance at Paris' of his red lead and precipitate experiments.
+- class: tie (talk to a group)
+- source: Priestley, Experiments and Observations, vol. 2, 2nd ed. 1776, p. 38.
+- type: D
+- quote: "(OCR text; the sentence is in section 7 of this report: 'all my philosophical acquaintance at Paris')"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/b30532401_0004, leaf 78, OCR (page image not compared)
+- note: Quote not copied word for word from the image.
+
+### L-V5-5
+- claim: Priestley wrote in 1800 that he mentioned the discovery at Lavoisier's table in Paris in 1774 with most of the philosophical people of the city present, and that Macquer explained 'plomb rouge'.
+- class: tie
+- source: J. Priestley, The Doctrine of Phlogiston established, Northumberland (Pa.): A. Kennedy, 1800 (first printing), p. 88.
+- type: R
+- quote: "Having made the discovery some time before I was in Paris in 1774, I mentioned it at the table of Mr. Lavoisier, when most of the philosophical people in the city were present ... At this all the company, and Mr. and Madame Lavoisier as much as any, expressed great surprise ... I said plomb rouge, which was not understood till Mr. Macquer said I must mean minium."
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/b22281824, leaf 104, IMG
+- note: Written 26 years after; Priestley alone; the text replies to Lavoisier's claim of equal discovery. Month not in this text (October is in row 1).
+
+### L-V5-6
+- claim: Lavoisier prints that Priestley discovered the new air at about the same time as he, and he believes before him.
+- class: judgement in print (Lavoisier about Priestley by name)
+- source: Oeuvres de Lavoisier, vol. 2, Paris: Imprimerie impériale, 1862 (reprint of the memoir), p. 424.
+- type: D
+- quote: "à la séance de Pâques 1775 j'annonçai au public la découverte que j'avais faite plusieurs mois auparavant avec M. Trudaine, dans le laboratoire de Montigny ... cet air, que M. Priestley a découvert à peu près dans le même temps que moi, et je crois même avant moi"
+- translation: "At the Easter session of 1775 I announced to the public the discovery that I had made several months before with M. Trudaine in the laboratory at Montigny ... this air, which M. Priestley discovered at about the same time as I, and I even believe before me (translation by the agent)"
+- edition opened: https://archive.org/details/bub_gb_PoBojwoQc-oC, leaf 430, OCR
+- note: The year of the printing of this memoir is not confirmed (the OCR footnote is damaged). The text does not name the meeting of Oct. 1774.
+
+### L-V5-7
+- claim: T. Cooper, in a note of 1806, says Priestley mentioned the discovery at the table of Mr. and Madame Lavoisier at Paris in October 1774, and made experiments before the Paris chemists at Mr. Trudaine's.
+- class: tie
+- source: Memoirs of Dr. Joseph Priestley, vol. 1, Northumberland (Pa.): J. Binns, 1806, Appendix No. 1 (notes by T. Cooper), p. 257.
+- type: R
+- quote: "publicly mentioned by him at the table of Mr. and Madame Lavoisier, at Paris, in October 1774"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/memoirsofdrjosep01prie, leaf 273, OCR
+- note: Cooper is a reader of Priestley, not a witness. 'Mr. Trudaine's' is Cooper's addition.
+
+### L-V5-8
+- claim: Priestley dates his first extraction of air from mercurius calcinatus 1 Aug. 1774.
+- class: date
+- source: Priestley, Experiments and Observations, vol. 2, 2nd ed. 1776, p. 34.
+- type: D
+- quote: "on the 1st of August, 1774, I endeavoured to extract air from mercurius calcinatus per se"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/b30532401_0004, leaf 74, IMG
+- note: 1 Aug. 1774 was a Monday (dates.py). Cooper gives 'June or July, 1774' (MEM App. 1, OCR): conflict.
+
+### L-V5-9
+- claim: Scheele wrote to Lavoisier from Uppsala on 30 Sept. 1774, thanked him for a book received through Secretary Wargentin, and asked him to test a silver precipitate in his burning glass.
+- class: tie (a letter in one direction)
+- source: C. W. Scheele, Nachgelassene Briefe und Aufzeichnungen, ed. A. E. Nordenskiöld, Stockholm 1892, no. 135, pp. 406-407 (text from the original in Lavoisier's papers, first printed Revue générale des sciences pures et appliquées, 1890, no. 1, p. 1).
+- type: D
+- quote: "J'ai reçu par M. le secrétaire Wargentin un livre qu'il dit que vous avés eu la bonté de me donner. Quoique je n'aye pas l'honneur d'être connu de vous, je prends la liberté de vous remercier très humblement."
+- translation: "I received through Secretary Wargentin a book that he says you had the kindness to give me. Although I do not have the honour of being known to you, I take the liberty of thanking you very humbly. (translation by the agent)"
+- edition opened: https://archive.org/details/nachgelassenebri00scheuoft, leaf 460 (p. 406 image compared), IMG; p. 407 OCR
+- note: No answer of Lavoisier found. Nordenskiöld: probably the only letter of Scheele to Lavoisier.
+
+### L-V5-10
+- claim: Priestley entered Shelburne's household in 1773 for 250 pounds a year, a house and a security for life.
+- class: tie (employment, money)
+- source: Memoirs of Dr. Joseph Priestley, vol. 1, 1806, p. 71-72.
+- type: R
+- quote: "he stipulating to give me 250 l. per annum, a house to live in, and a certainty for life in case of his death, or of my separation from him"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/memoirsofdrjosep01prie, leaves 87-88, OCR
+- note: The pound sign is read by context. The year 1773 is not on the quoted lines (the Memoirs say seven years with Shelburne and give the tour as 1774); 1773 is the usual date and the brief's: not tested here. No letter seen.
+
+### L-V5-11
+- claim: On separation Shelburne paid Priestley an annuity of 150 pounds and, Priestley says, paid it punctually.
+- class: tie (money)
+- source: Memoirs of Dr. Joseph Priestley, vol. 1, 1806, pp. 85-86.
+- type: R
+- quote: "His Lordship's enemies have insinuated that he was not punctual in the payment of my annuity; but the contrary is true"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/memoirsofdrjosep01prie, leaves 101-102, OCR
+- note: Year of the separation (1780) not on these pages.
+
+### L-V5-12
+- claim: Priestley dedicated vol. 1 of Experiments and Observations to Shelburne.
+- class: tie (dedication)
+- source: Priestley, Experiments and Observations on Different Kinds of Air, vol. 1, 2nd ed. 1775, dedication.
+- type: D
+- quote: "TO THE RIGHT HONOURABLE THE EARL OF SHELBURNE, THIS TREATISE IS WITH THE GREATEST GRATITUDE AND RESPECT, INSCRIBED"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/bim_eighteenth-century_experiments-and-observat_priestley-joseph_1775, first leaves, OCR
+- note: First edition (1774) not opened.
+
+### L-V5-13
+- claim: Franklin helped Priestley with books for the history of electricity and recommended him to the Royal Society.
+- class: tie (help, letters, recommendation)
+- source: Memoirs of Dr. Joseph Priestley, vol. 1, 1806, pp. 50-51.
+- type: R
+- quote: "I mentioned to Dr. Franklin an idea that had occurred to me of writing the history of discoveries in Electricity ... This he readily undertook, and my other friends assisting him in it, I set about the work"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/memoirsofdrjosep01prie, leaves 66-67, OCR
+- note: No letter of Franklin seen. Printing year of the book (1767) and election year not on these pages.
+
+### L-V5-14
+- claim: Lavoisier prints in 1776 that none of the experiments of a memoir is perhaps without a first idea of Priestley, but that the facts led to opposite conclusions.
+- class: judgement in print / use of work
+- source: Oeuvres de Lavoisier, vol. 2, 1862, pp. 130-131 (memoir on air in nitrous acid, Mém. Acad. 1776).
+- type: D
+- quote: "peut-être même, rigoureusement parlant, n'en est-il aucune dont M. Priestley ne puisse réclamer la première idée; mais, comme les mêmes faits nous ont conduits à des conséquences diamétralement opposées"
+- translation: "perhaps even, strictly speaking, there is none to which Mr. Priestley cannot claim the first idea; but since the same facts led us to diametrically opposite consequences (translation by the agent)"
+- edition opened: https://archive.org/details/bub_gb_PoBojwoQc-oC, leaves 136-137, OCR
+- note: Print year of the memoir not tested. Not an answer to a named text of Priestley.
+
+### L-V5-15
+- claim: Lavoisier, 8 May 1777: Priestley has pushed the limits of knowledge much farther; Lavoisier found the theory in contradiction with many phenomena.
+- class: judgement in print
+- source: Oeuvres de Lavoisier, vol. 2, 1862, pp. 174-175 (memoir read 8 May 1777).
+- type: D
+- quote: "M. Priestley, dans un écrit qu'il a publié l'année dernière à Londres, a reculé beaucoup plus loin les bornes de nos connaissances"
+- translation: "M. Priestley, in a work that he published last year at London, has pushed the limits of our knowledge much farther (translation by the agent)"
+- edition opened: https://archive.org/details/bub_gb_PoBojwoQc-oC, leaves 180-181, OCR
+- note: Date from the footnote 'lu à l'Académie le 8 mai 1777'.
+
+### L-V5-16
+- claim: Lavoisier lodged at the Arsenal, was named a régisseur des poudres on 30 June 1775 after the arrêt of 30 Mar. 1775.
+- class: tie (post, Turgot's plan)
+- source: E. Grimaux, Lavoisier 1743-1794, Paris: Alcan, 1888, pp. 84 and 42.
+- type: R (quotes the archives)
+- quote: "Turgot résolut alors de résilier le bail qui avait encore quatre ans à courir, et établit la régie des poudres par un arrêt du conseil du 30 mars 1775. Quatre régisseurs furent nommés le 30 juin"
+- translation: "Turgot then resolved to end the lease, which had four years to run, and set up the Régie des poudres by an order of the council of 30 March 1775. Four régisseurs were named on 30 June (translation by the agent)"
+- edition opened: https://archive.org/details/b3377965x, leaf 112, OCR
+- note: Grimaux p. 42 says 'au mois de mars 1775' for the appointment: conflict inside his book. The text of the arrêt not opened.
+
+### L-V5-17
+- claim: Lavoisier was born on 26 Aug. 1743 at Paris.
+- class: date
+- source: Grimaux, Lavoisier, 1888, p. 2.
+- type: R (cites the birth act)
+- quote: "Le 26 août 1743 naquit celui qui devait immortaliser le nom de Lavoisier"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/b3377965x, leaf 22, IMG
+- note: The OCR text reads 1748; the image reads 1743. The birth act itself not opened.
+
+### L-V5-18
+- claim: Lavoisier took the licence in law on 26 July 1764, the bachelor's degree on 6 Sept. 1763.
+- class: date
+- source: Grimaux, Lavoisier, 1888, p. 4, note 1.
+- type: R (cites the registers of the Faculty)
+- quote: "Il fut reçu bachelier en droit le 6 septembre 1763 et licencié le 26 juillet 1764."
+- translation: "He was received bachelor of law on 6 September 1763 and licentiate on 26 July 1764 (translation by the agent)"
+- edition opened: https://archive.org/details/b3377965x, leaf 24, OCR
+- note: The usual 'licence 1763' is not supported.
+
+### L-V5-19
+- claim: Lavoisier married Marie-Anne Paulze on 16 Dec. 1771; the fortunes are listed.
+- class: tie (marriage, money)
+- source: Grimaux, Lavoisier, 1888, pp. 36-37.
+- type: R
+- quote: "Le mariage fut célébré le 16 décembre 1771 dans la chapelle de l'hôtel du contrôle général des finances, rue Neuve-des-Petits-Champs"
+- translation: "The marriage was celebrated on 16 December 1771 in the chapel of the hôtel du contrôle général des finances, rue Neuve-des-Petits-Champs (translation by the agent)"
+- edition opened: https://archive.org/details/b3377965x, leaf 57, OCR
+- note: 16 Dec. 1771 was a Monday (dates.py).
+
+### L-V5-20
+- claim: Trudaine de Montigny wrote on 14 July 1772 that he worked to become Lavoisier's colleague in chemistry and had a new laboratory; later he paid for a 4-foot lens.
+- class: tie (friendship, money, laboratory)
+- source: Grimaux, Lavoisier, 1888, p. 50.
+- type: D (letter) inside H
+- quote: "Je travaille activement ... à devenir votre confrère chimiste. J'ai un laboratoire dont je ne sors pas, depuis trois jours qu'il est fini."
+- translation: "I work actively to become your fellow chemist. I have a laboratory that I do not leave, three days since it was finished (translation by the agent)"
+- edition opened: https://archive.org/details/b3377965x, leaf 74, OCR
+- note: Letter not seen. The sentence on the lens is cut at the line end in the OCR.
+
+### L-V5-21
+- claim: Lavoisier entered the Ferme in March 1768 and was elected to the Académie on 18 May 1768.
+- class: date
+- source: Grimaux, Lavoisier, 1888, p. 23.
+- type: R
+- quote: "L'élection eut lieu le 18 mai 1768. / où il était entré en mars 1768, peu de jours après sa nomination à l'Académie"
+- translation: "The election took place on 18 May 1768. / where he had entered in March 1768, a few days after his nomination to the Académie (translation by the agent)"
+- edition opened: https://archive.org/details/b3377965x, leaf 43, OCR
+- note: The two dates conflict inside Grimaux. Académie register not opened.
+
+### L-V5-22
+- claim: Lavoisier deposited a sealed note on 1 Nov. 1772 on the weight gain of sulphur and phosphorus in burning.
+- class: date
+- source: Grimaux, Lavoisier, 1888, p. 103, note 1 (quotes Lavoisier's later text).
+- type: D (sealed note) reprinted
+- quote: "Je crus donc devoir déposer, le 1er novembre 1772, l'écrit suivant, cacheté, entre les mains du secrétaire de l'Académie."
+- translation: "I therefore thought I should deposit on 1 November 1772 the following written note, sealed, with the secretary of the Académie (translation by the agent)"
+- edition opened: https://archive.org/details/b3377965x, leaf 131, OCR
+- note: 1 Nov. 1772 was a Sunday (dates.py). The Académie's register of the opening of the note not read.
+
+### L-V5-23
+- claim: Lavoisier read the memoir on the calcination of tin at the public session of 12 Nov. 1774 (the brief says 11 Nov.).
+- class: date
+- source: Grimaux, Lavoisier, 1888, p. 340 (bibliography).
+- type: R
+- quote: "lu le 12 novembre 1774 à la séance publique de l'Académie des sciences"
+- translation: "read on 12 November 1774 at the public session of the Académie des sciences (translation by the agent)"
+- edition opened: https://archive.org/details/b3377965x, leaf 392, OCR
+- note: 12 Nov. 1774 was a Saturday, 11 Nov. a Friday (dates.py). Grimaux lists a Rozier printing of July 1774 for the same memoir: either the month or the reading date is wrong in his list. Not resolved.
+
+### L-V5-24
+- claim: Lavoisier was executed on 8 May 1794 (19 floréal an II) with the other fermiers généraux.
+- class: date
+- source: Grimaux, Lavoisier, 1888, p. 298.
+- type: R
+- quote: "le 19 floréal an II (8 mai 1794)"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/b3377965x, leaf 350, OCR
+- note: 8 May 1794 was a Thursday (dates.py). Age 50 years 8 months (dates.py).
+
+### L-V5-25
+- claim: The sentence 'La République n'a pas besoin de savants' is not attested by an eyewitness; first prints are Fourcroy (2 Aug. 1796) and Désaudray (Aug. 1796).
+- class: quote
+- source: Grimaux, Lavoisier, 1888, Appendix VIII, pp. 376-378.
+- type: H (Grimaux on prints of 1796)
+- quote: "il n'existe aucun récit d'un témoin présent à l'audience ... Il me semble donc probable que Coffinhal a prononcé les paroles qui lui sont attribuées"
+- translation: "there is no account by a witness present at the hearing ... It seems to me therefore probable that Coffinhal pronounced the words attributed to him (translation by the agent)"
+- edition opened: https://archive.org/details/b3377965x, leaves 428-430, OCR
+- note: Grimaux judges the words probable and the request for a delay improbable (the delay: 'peu probable').
+
+### L-V5-26
+- claim: Cavendish was born on 10 Oct. 1731 at Nice.
+- class: date
+- source: G. Wilson, The Life of the Honourable Henry Cavendish, London: Cavendish Society, 1851, p. 16.
+- type: R (on the authority of Lord Burlington)
+- quote: "He was born on the 10th October, 1731, at Nice, whither his mother, Lady Anne Cavendish, had gone for the sake of her health."
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/b28037108, leaf 40, IMG
+- note: No birth act seen.
+
+### L-V5-27
+- claim: Cavendish was admitted at Peterhouse on 24 Nov. 1749 and left on 23 Feb. 1753 without a degree.
+- class: date
+- source: Wilson, Life of Cavendish, 1851, p. 17 (college books quoted from a letter of F. Fuller).
+- type: R (quotes a college book)
+- quote: "resided very regularly and constantly until the 23rd of February, 1753, when he left without taking his degree"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/b28037108, leaf 41, OCR
+- note: The reason is a guess (the tests).
+
+### L-V5-28
+- claim: Cavendish joined the Royal Society in 1760 and published his first paper in 1766.
+- class: date
+- source: Wilson, Life of Cavendish, 1851, p. 18.
+- type: R
+- quote: "He joined the Royal Society in 1760, but did not contribute anything to its transactions till 1766"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/b28037108, leaf 42, IMG
+- note: Royal Society election record not opened.
+
+### L-V5-29
+- claim: The legacy of 1773 from an uncle is not supported: Wilson could not find from whom or when Cavendish inherited.
+- class: date (usual story)
+- source: Wilson, Life of Cavendish, 1851, pp. 158-160.
+- type: R (Biot, Cuvier, Thomson through Wilson)
+- quote: "I have not been able to discover who the General 'outremer' was"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/b28037108, leaves 182-184, OCR
+- note: Biot 1773 uncle; Thomson an aunt; Thorpe: wealthy after 1780. No document of a will or legacy.
+
+### L-V5-30
+- claim: Cavendish ordered his dinner by notes (Brougham); it is not a document of the time.
+- class: quote (usual story)
+- source: Wilson, Life of Cavendish, 1851, p. 170 (Brougham).
+- type: R
+- quote: "ordered his dinner daily by a note, which he left at a certain hour on the hall table, where the housekeeper was to take it"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/b28037108, leaf 194, OCR
+- note: Brougham's source is not given in the passage read.
+
+### L-V5-31
+- claim: Lord Charles Cavendish gave Henry work on thermometers; a manuscript of 12 Apr. 1757 records trials of the father's thermometer.
+- class: tie (joint work on instruments)
+- source: E. Thorpe, Introduction, in The Scientific Papers of the Honourable Henry Cavendish, vol. 2, Cambridge 1921, p. 2.
+- type: H (reports a manuscript)
+- quote: "Trials of father's th. by father, April 12, 1757."
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/scientificpaper00cavegoog, leaf not located, OCR
+- note: Manuscript not opened.
+
+### L-V5-32
+- claim: Cavendish died on 24 Feb. 1810 in his 79th year.
+- class: date
+- source: Wilson, Life of Cavendish, 1851, p. 165.
+- type: R
+- quote: "24th February, 1810, on which he died in his seventy-ninth year"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/b28037108, leaf 189, OCR
+- note: Age 78 years 4 months from 10 Oct. 1731 (dates.py). Two accounts of the death, WIL 184.
+
+### L-V5-33
+- claim: The mob of the Birmingham riot burned two meeting houses, then Priestley's house and apparatus; Priestley went to London because of personal danger.
+- class: date / act
+- source: Memoirs of Dr. Joseph Priestley, vol. 1, 1806, pp. 118-119.
+- type: R (written 1795)
+- quote: "first burned the meeting house in which I preached, then another meeting house in the town, and then my dwelling house, demolishing my library, apparatus ... Being in some personal danger on this occasion, I went to London"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/memoirsofdrjosep01prie, leaf 134, OCR
+- note: Date 14 July 1791 (a Thursday, dates.py) from the cell of section 4.
+
+### L-V5-34
+- claim: Priestley was born on 13 Mar. 1733 Old Style at Fieldhead near Leeds.
+- class: date
+- source: Memoirs of Dr. Joseph Priestley, vol. 1, 1806, p. 6.
+- type: R (written 1787)
+- quote: "I, the oldest, was born on the thirteenth of March, old style 1733, at Fieldhead about six miles south west of Leeds in Yorkshire."
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/memoirsofdrjosep01prie, leaf not located, OCR
+- note: Gregorian 24 Mar. 1733 is the agent's computation.
+
+### L-V5-35
+- claim: Priestley died on Monday 6 Feb. 1804 at Northumberland, Pennsylvania.
+- class: date
+- source: Memoirs of Dr. Joseph Priestley, vol. 1, 1806, Continuation by his son, pp. 219-220.
+- type: R (his son)
+- quote: "On Monday morning, the 6th of February, ... He died in about ten minutes after we had moved him"
+- translation: "translation not needed"
+- edition opened: https://archive.org/details/memoirsofdrjosep01prie, leaves 235-236, OCR
+- note: The year 1804 is inferred from 'middle of January 1804' on p. 211 and from the weekday (dates.py).
+
+### L-V5-36
+- claim: Priestley's Copley Medal is of 1772 (list); Cavendish's is of 1766 (shared with Brownrigg and Delaval).
+- class: date
+- source: Wikipedia, 'Copley Medal' list (secondary); E. Thorpe (1921) for Cavendish's medal.
+- type: H (secondary)
+- quote: "For Cavendish 1766: 'his Experiments relating to Fixed Air'. For Priestley 1772: 'On account of the many curious and useful Experiments contained in his observations on different kinds of Air'."
+- translation: "translation not needed"
+- edition opened: https://en.wikipedia.org/wiki/Copley_Medal, SEC
+- note: The Royal Society's own record not opened.
+
+### L-V5-37
+- claim: Bayen heated the 'précipité per se' in April 1774 and got an elastic fluid; he went no further.
+- class: act / use of work
+- source: Grimaux, Lavoisier, 1888, pp. 106-107.
+- type: H
+- quote: "Bayen, au mois d'avril 1774, chauffa le précipité per se (oxyde de mercure) dans une cornue de verre et en dégagea un fluide élastique; il n'alla pas plus loin."
+- translation: "In April 1774 Bayen heated the précipité per se (mercury oxide) in a glass retort and drove off an elastic fluid; he went no further (translation by the agent)"
+- edition opened: https://archive.org/details/b3377965x, leaves 134-135, OCR
+- note: Bayen's own paper not opened in this task.
+
+### L-V5-38
+- claim: Scheele was born on 9 Dec. 1742 at Stralsund and died on 21 May 1786.
+- class: date
+- source: Nordenskiöld, Scheele, Nachgelassene Briefe, 1892, introduction.
+- type: H
+- quote: "Carl Wilhelm Scheele war am 9. December 1742 in Stralsund geboren"
+- translation: "Carl Wilhelm Scheele was born on 9 December 1742 at Stralsund (translation by the agent)"
+- edition opened: https://archive.org/details/nachgelassenebri00scheuoft, OCR
+- note: Nordenskiöld corrects 'the 19th' of Crell. Death 21 May 1786 at 43 1/2 years: 43 y 5 m (dates.py).
+
+### L-V5-39
+- claim: Scheele's move from Uppsala to Köping took place in summer 1775.
+- class: date
+- source: Nordenskiöld, Scheele, 1892, introduction.
+- type: H (from the dates of letters)
+- quote: "Scheeles letzter Brief aus Upsala ist vom 18. April 1775, und der erste aus Köping vom 10. October desselben Jahres."
+- translation: "Scheele's last letter from Uppsala is of 18 April 1775, and the first from Köping of 10 October of the same year (translation by the agent)"
+- edition opened: https://archive.org/details/nachgelassenebri00scheuoft, OCR
+- note: none
+
+### L-V5-40
+- claim: Bayen: born 7 Feb. 1725 at Châlons, died 15 Feb. 1798 at Paris; Recherches chimiques sur l'étain, 1781.
+- class: date
+- source: fr.wikipedia.org, 'Pierre Bayen' (secondary).
+- type: H (secondary)
+- quote: "né à Châlons-en-Champagne le 7 février 1725 / mort le 15 février 1798 à Paris"
+- translation: "translation not needed"
+- edition opened: https://fr.wikipedia.org/wiki/Pierre_Bayen, SEC
+- note: No primary source opened.
+
+## 9. Images (public domain only; no CC BY or CC BY-SA)
+
+Method: Wikimedia Commons API (search of titles, then the licence line of each file page, run 2026-12-11) and the Commons category "Henry Cavendish". "Licence line" is the holder's statement on the Commons file page, copied as printed. No image was downloaded for reuse; no file was opened for a visual check except the page images of the scans named in section 12. **Identification** is the basis that the file page or the item gives; it was not tested against a second source unless the row says so. Files with a CC BY or CC BY-SA line (Wellcome Collection scans, photographs by living photographers) are **excluded and listed last**. CC0 files from museums are listed with the flag CC0: CC0 is a dedication, not "public domain" in the holder's words; the user decides.
+
+| # | Subject | Image, date, artist | Holder / host | Licence line | Basis of identification | URL |
+|---|---|---|---|---|---|---|
+| 1 | Cavendish, frontispiece of Wilson's Life (1851) | Engraving after W. Alexander (watercolour of about 1803), "probably by Christian Rosenberg", published 15 June 1851 | Wikimedia Commons | Public domain | Commons gives the date and "probably by Christian Rosenberg"; the same plate is in the book `b28037108` (not viewed). Identification of the sitter: the caption of the book, not tested | https://commons.wikimedia.org/wiki/File:LifeHonHenryCavendishFrntspc.jpg |
+| 2 | Cavendish, portrait | "Cavendish Henry.jpg", author unknown | Wikimedia Commons | Public domain | Title only; source not stated in the search record | https://commons.wikimedia.org/wiki/File:Cavendish_Henry.jpg |
+| 3 | Cavendish, small portrait | "Henry cavendish.JPG", 102x167 px | Wikimedia Commons (upload 23 Oct. 2002) | Public domain | Title only; too small for print | https://commons.wikimedia.org/wiki/File:Henry_cavendish.JPG |
+| 4 | Cavendish's house at Clapham | "Hon. Henry Cavendish and Cavendish House, Clapham.png", 1912 | Wikimedia Commons | Public domain | Title; the print year 1912 is of the book that holds it | https://commons.wikimedia.org/wiki/File:Hon._Henry_Cavendish_and_Cavendish_House,_Clapham.png |
+| 5 | Cavendish's signature (1851 facsimile) | George Wilson 1851 | Wikimedia Commons | Public domain | from Wilson's book | https://commons.wikimedia.org/wiki/File:Cavendish_Henry_signature.jpg |
+| 6 | Cavendish's apparatus for factitious air, Phil. Trans. 1766 (plate) | "Cavendish hydrogen.jpg", 1766 | Wikimedia Commons | Public domain | file title and date; plate of Phil. Trans. vol. 56 not compared | https://commons.wikimedia.org/wiki/File:Cavendish_hydrogen.jpg |
+| 7 | Cavendish's three papers on factitious air (scan of the print of 1766) | PDF, Internet Archive items `jstor-105491` and `paper-doi-10 1098 rstl 1766 0019` | Wikimedia Commons / archive.org | Public domain | file title ("Three Papers, Containing Experiments on Factitious Air, by the Hon. Henry Cavendish, F.R.S.") | https://commons.wikimedia.org/wiki/File:Three_Papers,_Containing_Experiments_on_Factitious_Air,_by_the_Hon._Henry_Cavendish,_F._R._S._(IA_paper-doi-10_1098_rstl_1766_0019).pdf |
+| 8 | "Distinguished Men of Science 1807-8" (a group in which Cavendish is placed) | engraving by Walker after Gilbert, 1862 | Wikimedia Commons | Public domain | title; the key naming each person is in a separate file | https://commons.wikimedia.org/wiki/File:MenOfScience1807ZobelAndWalker.jpg |
+| 9 | Lord Charles Cavendish, Peterhouse, Great Marlborough Street, Devonshire House | Peterhouse: "St. Peter's College Cambridge", R. Ackermann 1815 (PD); Old Court c. 1870 (PD). Devonshire House: Rocque's map 1746 (PD), Vitruvius Britannicus plate (PD). **Lord Charles: no portrait found. Great Marlborough Street of the 18th century: no image found.** | Wikimedia Commons | Public domain | file titles and dates | https://commons.wikimedia.org/wiki/File:St._Peter%27s_College_Cambridge.jpg ; https://commons.wikimedia.org/wiki/File:Devonshire_House_on_John_Rocque%27s_1746_map_of_London.jpg |
+| 10 | Hackney school (Newcome's school at Hackney) | "Hackney School Reeve.jpg", engraving by R. G. Reeve about 1820 | Wikimedia Commons | Public domain | title; it is not shown that this is Newcome's school (Wilson's school, 1742) | https://commons.wikimedia.org/wiki/File:Hackney_School_Reeve.jpg |
+| 11 | Lavoisier and his wife | J.-L. David, 1788, Metropolitan Museum of Art, New York (the picture); Commons master file 4390x5852 px | Wikimedia Commons (from the museum) | Public domain (the Commons file); the museum's own files "MET DP-13140-00n" are CC0 | painter's date 1788; the Met's catalogue title names both sitters. The holder's statement on reuse: Commons licence line copied; the museum page not opened | https://commons.wikimedia.org/wiki/File:David_-_Portrait_of_Monsieur_Lavoisier_and_His_Wife.jpg |
+| 12 | Lavoisier, cropped from David | David 1788 | Wikimedia Commons | Public domain | as row 11 | https://commons.wikimedia.org/wiki/File:Antoine_Lavoisier_by_Jacques-Louis_David_(cropped).jpg |
+| 13 | Marie-Anne Paulze Lavoisier, cropped from David | David 1788 | Wikimedia Commons | Public domain | as row 11 | https://commons.wikimedia.org/wiki/File:David_-_Portrait_of_Monsieur_Lavoisier_and_His_Wife_(cropped).jpg |
+| 14 | Marie-Anne's drawing of a respiration experiment (human) | "Lavoisier-humanexp2.PNG", 18th century, "Madame Lavoisier (1758-1836)" | Wikimedia Commons | Public domain | the Commons author line names Madame Lavoisier; the original drawing's holder (the Cornell collection?) is **not found** here | https://commons.wikimedia.org/wiki/File:Lavoisier-humanexp2.PNG |
+| 15 | Plates of Lavoisier's Traité élémentaire de chimie, 1789 | Pl. VII figs 1, 15, 17 | Wikimedia Commons | Public domain | file titles and "1789" | https://commons.wikimedia.org/wiki/File:Trait%C3%A9_%C3%A9l%C3%A9mentaire_de_chimie_-_Lavoisier_-_Pl._VII_Fig._1.png |
+| 16 | Opuscules physiques et chimiques, vol. 1 (Paris 1774), scans | DjVu "Lavoisier - Opuscules physiques et chimiques" and PDF `b30515518` | Wikimedia Commons | Public domain | file titles | https://commons.wikimedia.org/wiki/File:Lavoisier_-_Opuscules_physiques_et_chimiques.djvu |
+| 17 | Collège Mazarin (Collège des Quatre-Nations) | Elevation and sections, drawings of 1670 (Gallica: btv1b69367533 and others) | Wikimedia Commons | Public domain | file titles; "Vue du collège Mazarin", Janinet about 1787, is **CC0** (Musée Carnavalet) | https://commons.wikimedia.org/wiki/File:Paris,_coll%C3%A8ge_des_Quatre-Nations_-_%C3%A9l%C3%A9vation_du_portail_de_l%27%C3%A9glise_-_dessin_-_btv1b69367533.jpg |
+| 18 | The Arsenal laboratory, the Académie at the Louvre, the Boulevard de la Madeleine hôtel | **none found** in the Commons searches of 2026-12-11 (queries listed in section 12) | | | | |
+| 19 | Priestley, by Ellen Sharples | about 1794-1797; Commons "Priestley.jpg" 905x1099 | Wikimedia Commons | Public domain | the Commons artist line names Ellen Sharples; the holder (Bristol Museum?) is **not stated in the search record** | https://commons.wikimedia.org/wiki/File:Priestley.jpg |
+| 20 | Priestley, by Rembrandt Peale | about 1801 | Wikimedia Commons | Public domain | artist and date as printed | https://commons.wikimedia.org/wiki/File:PriestleyPeale.jpg |
+| 21 | Priestley, after H. Fuseli (painted about 1783), engraved by C. Turner 1836 | Commons "PriestleyFuseli.jpg" | Wikimedia Commons | Public domain | the Commons date line | https://commons.wikimedia.org/wiki/File:PriestleyFuseli.jpg |
+| 22 | Priestley, by T. Holloway 1795 (engraving) | "Portrait of Joseph Priestley L.L.D. F.R.S" | Wikimedia Commons | Public domain | title and date | https://commons.wikimedia.org/wiki/File:Portrait_of_Joseph_Priestley_L.L.D._F.R.S_(4671835).jpg |
+| 23 | Warrington Academy | "Warrington Academy.jpg", James Kendrick, 1757, 342x231 px | Wikimedia Commons | Public domain | title and year | https://commons.wikimedia.org/wiki/File:Warrington_Academy.jpg |
+| 24 | Bowood House (Shelburne) | "Bowood from Morris's County Seats 1880"; "Bowood House 3.jpg" 1905 | Wikimedia Commons | Public domain | file titles | https://commons.wikimedia.org/wiki/File:Bowood_from_Morris%27s_County_Seats_1880.JPG |
+| 25 | Shelburne | J.-L. Mosnier, 1791 (cropped); J. Reynolds (frontispieces of the Life of Shelburne, 1764 and 1787) | Wikimedia Commons | Public domain | file titles | https://commons.wikimedia.org/wiki/File:William_Petty,_2nd_Earl_of_Shelburne_by_JL_Mosnier_crop.jpg |
+| 26 | Priestley's Experiments and Observations (scans), the Phil. Trans. paper of 1772 | PDFs `b30532401_0001`, `experimentsobser01prie`, `experimentsobser02prie`, `b30789679` | Wikimedia Commons / archive.org | Public domain | file titles | https://commons.wikimedia.org/wiki/File:Observations_on_different_kinds_of_air._-_Printed_for_the_Philosophical_Transactions,_1773,_Vol._LXII._(IA_b30789679).pdf |
+| 27 | Franklin, by Duplessis | about 1785 (Google Art Project file; 3249x4000 px) | Wikimedia Commons | Public domain | artist and date as printed | https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg |
+| 28 | Scheele, portrait | "Carl Wilhelm Scheele.jpg", unidentified painter, about 1775; also a print by J. G. Scheffner (1780/1800; licence "PDM-owner") | Wikimedia Commons | Public domain | Commons date line; the painter is "unidentified": the identification of the sitter rests on the Commons description only | https://commons.wikimedia.org/wiki/File:Carl_Wilhelm_Scheele.jpg |
+| 29 | Scheele's Chemische Abhandlung von der Luft und dem Feuer (title page, 1777), scans | PDFs `10073708bsb`, `CarlWilhelmSche00Sche` | Wikimedia Commons / archive.org | Public domain | file titles | https://commons.wikimedia.org/wiki/File:Carl_Wilhelm_Scheele%27s_d._K%C3%B6nigl._Schwed._Acad._d._Wissenschaft_Mitgliedes,_Chemische_Abhandlung_von_der_Luft_und_dem_Feuer_(IA_10073708bsb).pdf |
+| 30 | Bergman | portraits by Ulrika Pasch, Sergel, Krafft the Elder | Wikimedia Commons | Public domain (Pasch, Sergel, Krafft); one file CC0 | artist lines | https://commons.wikimedia.org/wiki/File:Torbern_Olof_Bergman.jpg |
+| 31 | Bayen | "Pierre Bayen2.jpg" (594x800, author unknown, 18th century); "Pierre Bayen.jpg" (133x143) | Wikimedia Commons | Public domain | title; source unknown | https://commons.wikimedia.org/wiki/File:Pierre_Bayen2.jpg |
+| 32 | Lavoisier's balance (Musée des arts et métiers), Priestley's pneumatic trough plate, Calne, Fieldhead, the pharmacy at Köping | **none found** as public-domain files in the searches of 2026-12-11 (the search of the balance returned no file; the Köping search returned photographs under CC BY-SA 3.0 and 4.0) | | | | |
+
+**Excluded (CC BY or CC BY-SA line on the file page):** Wellcome Collection files "Henry Cavendish, Chemist. 1731-1810" (CC BY 4.0), "Henry Cavendish. Aquatint by C. Rosenberg after W. Alexander" (CC BY 4.0), "Apparatus regarding factitious air ... 1766 Wellcome L0002927" (CC BY 4.0), "Title page from Cavendish, Experiments on Air, 1785" (CC BY 4.0), the Wellcome engravings of Lavoisier V0003426EL, V0003428, V0003417 and the Traité plates L0031292-3 (CC BY 4.0); the photograph of the blue plaque for Cavendish (CC BY-SA 4.0); "Carl-Wilhelm-Scheele-Swedish-German-1780.webp" (CC BY-SA 4.0); the photographs of Apoteket Kronan and Skansen (CC BY-SA 3.0/4.0); Pierre Bayen photographs by G. Garitan (CC BY-SA 3.0/4.0); photographs of Bowood House (CC BY-SA 3.0) and of Warrington (CC BY-SA 2.0). The underlying 18th-century works are in the public domain, but the Commons file carries the CC line: the book must not use these files; use the Public domain files of the same works where listed above (rows 1, 6).
+
+**Not found:** the watercolour by William Alexander in the British Museum (the brief's item) was not found as a Commons file with a Public domain line; the British Museum record and the holder's statement were not opened. A portrait of Lord Charles Cavendish was not found.
+
+## 10. Usual stories tested
+
+Each line: the story, the result, the page and its class. "Not supported" means no document found in the sources opened (listed in section 12); it does not mean the story is false.
+
+1. **"Lavoisier was told of oxygen at a dinner in Paris and then repeated Priestley's work."** Not supported as stated. Priestley's text of 1775 (type D, VOL2 p. 36, IMG) says he "frequently mentioned" his surprise at the air to Lavoisier, le Roy and others; it does not say dinner or table and it says he did not know what the air was (p. 37, OCR). The table is only in Priestley's text of 1800 (type R, DOC p. 88, IMG) and in Cooper's note of 1806 (R, MEM p. 257, OCR), which depends on it. The word "oxygen" did not exist in 1774. Priestley's text of 1775 says Lavoisier "began his experiments upon the same substance" after Priestley left Paris (VOL2 p. 320, IMG): a claim of Priestley, one side; Grimaux (H) writes that Lavoisier "reprit" the experiment of August in November 1774 (GRI 107, OCR). No document of Lavoisier says what he was told. Ledger rows L-V5-1 to L-V5-7.
+2. **"Priestley dined at Lavoisier's table in October 1774."** Partly supported by two texts that do not say the same thing: "the October following" (1775, p. 36) and "the table of Mr. Lavoisier" (1800, p. 88). Neither text says "dined" or a day. Cooper (1806) joins them: "at the table of Mr. and Madame Lavoisier, at Paris, in October 1774" (R).
+3. **"Cavendish spoke to his servants by notes."** The notes story has a printed source: Brougham, quoted in Wilson 1851 p. 170 (type R): "ordered his dinner daily by a note, which he left at a certain hour on the hall table". No document of the time. Allnutt of Clapham (R, WIL 169-170): he would never see a female servant. Row L-V5-30.
+4. **"Cavendish never married and left no will until the last year."** Not supported and not refuted. The pages of Wilson read state no marriage and no date of a will. Wilson's last page speaks of "his last testament" and says he left his wealth to his relatives (WIL 190, OCR). The legacies of 1,000l. to Berthollet, to a daughter of Madame Cuvier and to a daughter of Rumford that Wilson lists on p. ~134 belong to the will of **Blagden**; do not use them for Cavendish. The will of Cavendish and its date: not found.
+5. **"Cavendish inherited a fortune in 1773."** Not supported. Biot: an uncle in 1773 (R, through Wilson); Cuvier: an uncle from the Indies; Thomson: an aunt, "at a later period". Wilson: "I have not been able to discover who the General 'outremer' was" and his independence "must have been attained not later than 1783" (a 500l. annuity to Blagden). Thorpe: wealthy "at some period subsequent to 1780" (H). No will or legacy document seen. Row L-V5-29.
+6. **"Lavoisier paid for his laboratory out of the tax farm."** Not supported by a document. Grimaux (p. 23, H) gives the stake as a fortune "pour faire fructifier" the mother's capital, without a document of Lavoisier. The lens of Montigny was paid by Trudaine ("grâce à la générosité de Trudaine", GRI 50; "les frais nécessaires pour l'établir ont monté à plus de quinze mille livres", OEUV2 p. 423, OCR). Who paid for the Arsenal laboratory: not found.
+7. **"La République n'a pas besoin de savants."** No eyewitness. Grimaux App. VIII (pp. 376-378, H): "il n'existe aucun récit d'un témoin présent à l'audience"; the first prints are Fourcroy of 2 Aug. 1796 (the "juge bourreau" said the Republic had no more need of savants) and the cantata of Désaudray (Aug. 1796), which puts the reply in the mouth of Dumas; the version with "il faut que la justice suive son cours" comes later (Desessarts, Quénaud). Grimaux judges the words of Coffinhal "probable" and the request for a delay "peu probable". Row L-V5-25.
+8. **"Lavoisier asked for a delay of a fortnight to finish an experiment."** Not supported. The "sursis" is first printed in the cantata of Désaudray (Aug. 1796); Grimaux: "La première est peu probable, et peut-être vient-elle d'une confusion avec la lettre écrite par Lavoisier le 6 brumaire, au comité de sûreté générale, pour obtenir de rester en liberté provisoire" (GRI pp. 377-378, Appendix VIII, OCR). The length "a fortnight" appears in none of the pages read.
+9. **"Priestley fled Birmingham in 1791 because of the burning of his laboratory."** Not supported in this order. Priestley's own account (MEM 118-119, R, written 1795): the mob burned two meeting houses, then his house, library and apparatus; "Being in some personal danger on this occasion, I went to London". The riot began after a dinner for the anniversary of the French Revolution on 14 July 1791 (a Thursday, `dates.py`).
+10. **"Lavoisier's licence in law is of 1763."** Not supported: the bachelor's degree is 6 Sept. 1763, the licence 26 July 1764 (GRI p. 4 note, OCR; row L-V5-18).
+11. **"Cavendish took no degree at Cambridge."** Supported by the college books quoted by F. Fuller (WIL 17, OCR): "resided very regularly ... until the 23rd of February, 1753, when he left without taking his degree". The reason (the religious tests) is Fuller's guess.
+12. **"Cavendish's Copley Medal is of 1766."** Supported by a secondary list (the Royal Society record not opened); Wilson 1851 does not mention a medal for Henry.
+13. **"The meeting of 11 Nov. 1774."** The brief's date is not supported: Grimaux gives the reading as 12 Nov. 1774 (a Saturday; 11 Nov. was a Friday). His own list also prints a Rozier printing of "juillet 1774" for the same memoir: an internal conflict.
+14. **"Lavoisier's birth year."** The machine text of Grimaux reads 1748; the page image reads 1743. Anyone who searches OCR text for the birth finds the wrong year.
+15. **"Fields: chemist; cross-over: none" (the chapter plan).** Consistent with the documents: the persons of the chapter are chemists; no cross-over to another field was found in the tie events (the Ferme and the Régie are a business and a state post held by a chemist; Priestley is also a minister of religion: type R, MEM).
+
+## 11. Not found
+
+- The Royal Society's obituary of Cavendish (1810); the originals of Cuvier (1812), Biot (1813), Thomson and Brougham: seen only through Wilson (label SEC).
+- The Royal Society's own record of Cavendish's election (1760), of the Copley Medals (1766, 1772) and of Priestley's election; Pringle's discourse of 1773.
+- Any will of Cavendish; any letter of Cavendish about himself before 1783.
+- Lord Charles Cavendish: a portrait; a document of the committees that he and his son sat on.
+- The first edition (1775) of vol. 2 of Priestley's Experiments and Observations and the first edition of vol. 1 (1774): not opened; the 2nd edition of 1776 (vol. 2) and 1775 (vol. 1) were used.
+- The letters of Priestley to Shelburne and of Priestley to Franklin; the preface of the History of Electricity (1767).
+- The English text of Priestley's account of 1 March 1775 (the nitrous-air test): only the French of Gibelin in Grimaux p. 107 note 2.
+- Any document of Lavoisier that names the Paris meeting; any answer of Lavoisier to Scheele's letter of 30 Sept. 1774.
+- The Académie's registers (election of 18 May 1768; opening of the sealed note of 1 Nov. 1772; the reading of Nov. 1774); the text of the arrêt of 30 Mar. 1775.
+- Lavoisier 1778 to 1793 (not read); Marie-Anne Lavoisier's own documents (memoirs, drawings); Oeuvres vol. 6 (correspondence).
+- Bayen's own papers (1774, 1775, 1781) and any tie of Bayen with Lavoisier; Scheele's Chemische Abhandlung (1777) not opened (title page not seen).
+- Images: the Alexander watercolour of Cavendish with the holder's statement; Lord Charles; the Arsenal laboratory; the Académie at the Louvre; Lavoisier's balance; Fieldhead; Calne; the pharmacy at Köping (section 9).
+- Calendar: no calendar of Nice, Stralsund or Old Style dates other than Priestley's 13 Mar. 1733 OS was tested.
+
+## 12. Sites and tools
+
+- archive.org (Internet Archive): full-text (`_djvu.txt`), page-number maps (`_page_numbers.json`) and page images (`/download/ID/page/leafN_w1000.jpg`). Used for: `b28037108` (Wilson 1851), `scientificpaper00cavegoog` (Thorpe 1921), `b3377965x` (Grimaux 1888), `bub_gb_PoBojwoQc-oC` (Oeuvres vol. 2, 1862; vols 1, 3, 4 searched for Scheele), `b30532401_0004` (Priestley vol. 2, 2nd ed. 1776), `b22281824` (Priestley 1800), `memoirsofdrjosep01prie` (Memoirs 1806, vol. 1), `nachgelassenebri00scheuoft` (Scheele letters 1892). Works. Leaf numbers are not page + constant in every book: Grimaux p. 2 = leaf 22, p. 50 = 74, p. 100 = 128; Wilson leaf = page + 24; Priestley vol. 2 p. 320 = leaf 364; use `_page_numbers.json`.
+- Page images viewed (IMG label): Priestley vol. 2 leaves 74, 76, 161, 364; Priestley 1800 leaf 104; Wilson leaves 40, 42; Grimaux leaf 22; Scheele letters leaf 460. Every other quote is OCR.
+- OCR faults found: long s read as "f"; digits damaged (Grimaux p. 2 reads 1748 for 1743; "313" for page 378); word ends cut at line ends.
+- Wikimedia Commons API (`commons.wikimedia.org/w/api.php`): works; answers 429 to rapid queries, so the scripts wait 3 to 8 seconds between calls (first two script versions failed with 429 and were replaced).
+- fr.wikipedia.org (Pierre Bayen), en.wikipedia.org (Copley Medal list) through WebFetch: used as SEC only.
+- Not used or failed: the `kb` and `bookmark-agent` MCP servers failed to connect (CONNECTION_CLOSED) and were not needed; the Exa tools were not loaded; no download of a copyright text; no in-copyright book (Jungnickel and McCormmach 1996) was opened.
+- Scripts in `~/Downloads/my_history_book/code/ch05/step6-checks/lives/`: `fetch_leaf.py`, `pgrep.py` (crashes with OSError on one long Unicode line; non-fatal), `findleaf.py` (useless: the texts have no form feeds), `dates.py` (Easter 1775 = 16 Apr. 1775, Easter 1774 = 3 Apr. 1774; weekdays of 1 Nov. 1772 Sunday, 30 Sept. 1774 Friday, 11 Nov. 1774 Friday, 12 Nov. 1774 Saturday, 14 July 1791 Thursday, 8 May 1794 Thursday, 6 Feb. 1804 Monday; ages: Cavendish 78 y 4 m at death, Lavoisier 50 y 8 m, Priestley 70 y 10 m, Scheele 43 y 5 m, Bayen 73 y 0 m), `commons_search.py`, `commons_search2.py`, `commons_search3.py`, `commons_search4.py` (image searches). No script edits a project file.
+
+
+
+## BRIEFS of the chapter 5 step 6 agents
+
+### BRIEF-common.md
+
+# Common brief for the step 6 agents (chapter 5, "Airs weighed", 1766 to 1777)
+
+## The book
+
+One book on the history and the science of heat, steam and atoms, from 1662 to 1911. It has two threads in the same sections:
+- a documented history of the persons (lives, joint work, letters, quarrels);
+- a post-graduate textbook that proves each result in full, each step, from the original publications. An experimental result is not a proof: it gets the measurement equation, the data, the inference and the uncertainty, with the label "measured finding".
+
+A relation between two persons is shown only when a document shows that the two persons acted on each other. A citation is never a relation.
+
+## The chapter that this step prepares
+
+Chapter 5, "Airs weighed" (order key 1766; also 1772, 1774, 1775, 1777). Question: what goes into a metal when it is calcined, and is weight conserved?
+- Core persons: Henry Cavendish, Antoine-Laurent Lavoisier. Supporting: Joseph Priestley. Brief: Pierre Bayen, Carl Wilhelm Scheele.
+- Main results (from `CHAPTER-LIST.md`): (1) Cavendish's densities of factitious airs, 1766 [measured finding]. (2) Lavoisier's sealed-vessel calcination of tin, read 1774 [measured finding and weight balance].
+- Inputs, parallels, tests: Boyle's retort experiment of 1673 (chapter 1; already read at the page in step 6 of chapter 1: `EVIDENCE.md` REPORT 6.1, section R4, from line 9925, and `LEDGER.md` rows of chapter 1); Black's fixed air, balance of 1756 (chapter 3; `EVIDENCE.md` REPORT 8.1 and 8.3; Hales 1727 in REPORT 8.3: "fix'd state", not "fixed air"); Priestley's new air of 1774; Lavoisier's memoir of 1775 and 1778 on the principle that combines with metals.
+- Step 5 rows (claims of one agent each; test each at the page): `A:Cavendish:P1.R1`, `A:Lavoisier:P1.R1`, `A:Lavoisier:P2.R1`, `A:Lavoisier:P3.R1` (text in `EVIDENCE.md` REPORT 4.8, Cavendish from line 4781, Lavoisier from line 4694). Step 5 read Priestley "not searched".
+- Visitor tie (map, type D): Priestley meets Lavoisier in Paris, October 1774. Test it at a document.
+- Facts already in the book from earlier steps (reuse; do not search again): Cavendish and Priestley, three tie events (`EVIDENCE.md` lines 3315 to 3344; Phil. Trans. 62, 1772, pp. 210 and 225); Cavendish and Lavoisier: "no tie found" (line 3355); Cavendish and Black: "no tie found" (line 3359). Test only what is new.
+- The chapter gives: oxygen and the weight balance, to chapter 6 (water, 1781 to 1789); the airs as separate substances, to chapter 9. The chapter takes from chapter 3: Black's balance and fixed air; from chapter 1: Boyle's sealed retort, the spring of the air.
+
+**No chapter text is written in this step.** This step opens the sources in full and makes working records. A later step writes the chapter from your report with no second look at the pages. Thus your report must hold each table, each number and each quote that the chapter can need.
+
+## Labels (one legend for all agents; put one label on each item)
+
+- `IMG` = you compared the item with the page image, word for word or symbol for symbol.
+- `OCR` = you read it in the machine-read text of a scan. Not compared with the image.
+- `REC` = catalogue or bibliography record only.
+- `NO` = not opened. Recollection.
+- `SEC` = extract of a secondary page (search tool). Not IMG and not OCR.
+- Also say which printing you opened: `first printing` or `reprint (year, editor)`. A claim about 1766 to 1778 needs the first printing when it exists. Later editions of documents of the time (Cavendish, Scientific Papers, ed. Thorpe, 1921; Oeuvres de Lavoisier, Paris 1862 to 1893; Priestley, Works, ed. Rutt, 1817 to 1832; Scheele, Nachgelassene Briefe, ed. Nordenskiöld, 1892) are reprints: name the edition each time. A reprint can change spelling, punctuation, pagination, and the text itself (Lavoisier's own memoirs exist in more than one printing; see the traps).
+
+## Traps of 1766 to 1778 (each can make a number or a date wrong)
+
+- **Words.** The word "gas" is not in the sources of 1766 to 1775 as an English or French term for these substances: they write "air". Names of the time: "fixed air" (Black; carbonic substance), "inflammable air", "factitious air" (Cavendish's term: quote his definition word for word), "mephitic air" or "mofette", "phlogisticated air" and "dephlogisticated air" (Priestley's terms, 1774 and 1775), "nitrous air", "air éminemment respirable", "air pur", "air vital". The word "oxygen" (Lavoisier's "principe oxygine" or "oxygène") does not exist in 1774 or 1775: it comes from later printings. Never put "oxygen", "hydrogen" or "carbon dioxide" inside a quote of the time. Put a modern name in a column that is marked "modern", with the source of the identification, or not at all.
+- **Units.** Record each unit as the source defines it and make no conversion from recollection. Expect: for Cavendish, English units (grains of one pound, ounces, cubic inches, inches of mercury, degrees of Fahrenheit's scale; say which pound the paper means, or "not stated"); for Lavoisier, the Paris "poids de marc" (livre, once, gros, grain), the Paris "pouce" (not the English inch), "pied cube", "pintes", degrees of Réaumur's thermometer, "lignes" of the barometer. Use the internal ratios of the Paris weights (how many grains in an once, and so on) only after you have found them printed in a document of the time or of the editions named above, with the page. Otherwise write "conversion not found" and give the sum in the units as printed.
+- **Calendars.** Britain used the Gregorian calendar from September 1752 (the legal year starts 1 January from 1752): dates of 1766 to 1777 in Britain are New Style. France and Sweden (from 1753) are Gregorian. Russia (Lomonosov, 1756) used the Julian calendar: write "OS" and give the date as printed. "Easter 1775" is not a date: compute the date with Python (`dateutil.easter` or the Gauss algorithm) and say that you computed it.
+- **Volume year against year of reading against year of printing.** The Histoire de l'Académie royale des sciences "année 1774" was printed in 1778 (usual account; test it on the title page). Each volume of the Académie has an "Histoire" part and a "Mémoires" part with two paginations in one scan: write "Hist." or "Mém." with each page. Phil. Trans. volume 56 is the volume "for the year 1766" and its title page carries the year of printing: record both. A memoir "read" on one date can be printed with additions made after the reading: look for a footnote or a phrase that says so ("depuis la lecture de ce Mémoire", "since this paper was read").
+- **Several printings of one Lavoisier text.** The memoir read at Easter 1775 exists at least in: (a) the periodical of Rozier, Observations sur la physique (1775; test the volume and page), and (b) the Mémoires of the Académie for 1775, printed in 1778 (usual account: the 1778 text differs from the 1775 text; claim, not checked). The Oeuvres edition (vol. 2) is a third text. Quote from the first printing and say which printing each quote comes from. Compare the printings on the points that the task names.
+- **Priority stories.** Test each at a document, and report "not supported" when the document does not say it: "Lavoisier invented the sealed-vessel experiment" (Boyle 1673 sealed his retorts; Lomonosov 1756 OS in Russia, and Jean Rey 1630, are named in the usual stories: test); "Lavoisier discovered oxygen"; "Priestley discovered oxygen on 1 August 1774" (his own date: find the printed text and its page); "Scheele found it first"; "Lavoisier took the idea from Priestley in October 1774". "Nothing is lost, nothing is created" is from the Traité of 1789 (chapter 6), not from 1774: state only what the paper of 1774 states.
+- **Dates of Priestley's and Scheele's work** come from their own later prints (Priestley, Experiments and Observations, vol. 2, 1775; Scheele, Chemische Abhandlung, 1777, with a letter of 1774 printed in 1892). Record each date with its source and its type (D or R); do not repeat a date from a modern book as a fact.
+- **Long s.** The OCR reads "ſ" as "f". Search with the two forms. Quote with modern "s" but keep the original spelling otherwise.
+- **Latin, French, German, Swedish.** Quote in the original language and give a translation with the mark "translation by the agent".
+
+## Rules
+
+1. **Try to refute.** For each usual statement, test it at the page. "Not found" is an acceptable answer. A wrong entry has a higher cost than an empty entry.
+2. **Invent nothing.** No page number, date, equation, number or quote from a guess. A missing item is written "not found".
+3. **Copy each table and equation from the page image, not from the OCR.** The OCR damages numbers and fractions. Define each symbol on its first use.
+4. **A quote is word for word, in the original language, from the page image.** Join words that a line break divides. Mark italics with `*...*`. A paraphrase is never in quotation marks. Each quote that is not English gets an English translation with the mark "translation by the agent", or with the name of the translator.
+5. **Compute each number again** with Python (exact fractions with `fractions.Fraction`) where the source gives the inputs. Report the printed value, your value, and the inputs with their pages. Save each script in the script folder named in your task and list it in your report.
+6. A search extract (the snippet of a search engine) is not `IMG` and not `OCR`.
+7. Do not put a name, an e-mail address or a project name of the user into a request to an outside service.
+8. Write your full report to the file named in your task, with the Write tool. Markdown. Rows and short lines, no long prose. Save the file early and save it again as you go (put `STATUS: PARTIAL` at the top until the end, then `STATUS: COMPLETE`; write the report file in parts so that a stop does not lose it). Then verify that the file exists.
+9. Your final message is a summary of 400 words or less: the counts, the flags, the items not found, the sites and tools that failed, and the path and size of the report file. Do not repeat the full report.
+10. Edit no other project file. Put downloads (text files, page images) in the scratch folder named in your task, not in the project folder. Put your scripts in the script folder named in your task (`ROOT/code/ch05/step6-checks/<name>/`; make it). Do not touch any file of `ch04`, `.ignore/step6/ch04`, or `code/ch04`: another agent prepares chapter 4 at the same time.
+11. Do not spawn subagents.
+
+## Access route (tested on 2026-12-09 and 2026-12-11; lessons of chapters 1 to 3)
+
+- archive.org opens with `curl`. Text: `https://archive.org/download/ID/ID_djvu.txt`. Page image: `https://archive.org/download/ID/page/leafN_w1000.jpg` (or `/page/nN_w1000.jpg`), then the Read tool on the saved image. `_w1300` gave two truncated images; if an image is truncated, use `_w1000` or no size suffix.
+- **File names inside an item are not always the item id.** For JSTOR items (`jstor-NNNNNN`) the files are `NNNNNN_djvu.txt`, `NNNNNN.pdf`, `NNNNNN_page_numbers.json`: the form `jstor-NNNNNN_djvu.txt` gave 404. For `india.history.resource.111621` the files are `111621_...`. List the real names with `https://archive.org/metadata/ID` first.
+- Find the leaf of a printed page from `ID_page_numbers.json`, or from `ID_hocr_pageindex.json.gz` and `ID_hocr_searchtext.txt.gz`. `page_numbers.json` was wrong by 2 leaves in one item and empty in another: **test the leaf rule of each item on one known page before you rely on it** (and again in each new section of a volume: an Académie volume has "Histoire" and "Mémoires" with separate numbering). Two earlier agents disagreed on `leafN` against `nN`.
+- Known items (claims from step 5 or from earlier chapters; check the metadata): Phil. Trans. vol. 56 (1766): `jstor-105491`; Phil. Trans. vol. 62 (1772): `bim_eighteenth-century_philosophical-transactio_royal-society-great-bri_1772_62`; Phil. Trans. vol. 73 (1783): `..._1783_73`; Lavoisier, Opuscules physiques et chimiques (Paris 1774): `b30515518`; Histoire de l'Académie royale des sciences, année 1774: `histoiredelacad74hist`; année 1775: `histoiredelacad75hist`; année 1777: `histoiredelacad77hist`; The Scientific Papers of the Honourable Henry Cavendish, vol. 2 (1921): `scientificpaper00cavegoog`; Black, Lectures 1803 vol. 1: `b22014366_0003`; Boyle, 1673: `boyleeffluviums`, `b3033777x`.
+- Find an item: `https://archive.org/advancedsearch.php?q=title:(...) AND year:YYYY&fl[]=identifier&fl[]=title&fl[]=year&rows=50&output=json`. Check `https://archive.org/metadata/ID`: `access-restricted-item` must not be `true`. Full-text search: `https://archive.org/services/search/beta/page_production/?service_backend=fts&...` worked with `curl` in step 5.
+- Gallica images open with curl on `openapi.bnf.fr` (`https://openapi.bnf.fr/iiif/image/v3/ark:/12148/ARK/fN/full/1000,/0/default.jpg`; manifest `https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/ARK/manifest.json`). Gallica text mode, HathiTrust page text and DBNL open with the Exa fetch tool only (load it with ToolSearch: `select:mcp__claude_ai_Exa__web_fetch_exa,mcp__claude_ai_Exa__web_search_exa`).
+- Refused `curl` in step 5 (HTTP 403): Gallica pages, BHL, HathiTrust, royalsocietypublishing.org, EEBO-TCP, DBNL, Wiley, Google Books. e-rara.ch answered HTTP 200 (record only; e-rara offers IIIF: test one page image). Modern editions in copyright are closed: record "closed" and go on.
+- The Read tool cannot open a PDF page here. PyMuPDF (`import fitz`) renders a PDF page to an image. PIL crops and enlarges an image; for a double page, use the full width (a narrow crop cut off text).
+- Run Python as `python -X utf8 -I`. This machine is Windows with Git Bash; process starts are slow, so make one script for many downloads, not one call for each file. Scratch folder of chapter 5: `~/AppData/Local/Temp/claude/s/ch05/<name>/` (make it).
+
+## Format of a ledger row (one block for each claim about the past)
+
+```
+### L-<your prefix><n>
+- claim: one sentence.
+- class: act | date | tie | motive | quote | content of a paper | cross-over
+- source: author, title in the original language, journal or book, volume, year, page or date of the letter; first printing or reprint.
+- type: D (document of the time) | R (later recollection) | H (historian's argument)
+- quote: "…" (original language, word for word)
+- translation: "…" (translation by the agent | name of the translator)
+- edition opened: URL, leaf, label IMG | OCR | REC | NO
+- note: a competing account, or an inference (example: a year that the entry does not print), or "none".
+```
+
+A tie claim and a motive claim are not valid without the quote. If you have no quote, write the row and put "quote not obtained".
+
+## The three classes that join two persons
+
+| Class | Definition |
+|---|---|
+| Tie | The two persons act on each other: teaching, employment, money, joint work, a visit, letters, a quarrel in person. A dispute in print is a tie only if it goes in the two directions: A writes against B by name, and B answers in a document. |
+| Judgement in print | A writes about the work of B by name. B does not answer, or no answer was found. |
+| Use of work | A uses a paper, a table or a machine of B. |
+
+When a source names a person, say which class the passage is. Do not present a use of work as a tie.
+
+
+### BRIEF-paper.md
+
+# Brief for the three paper agents (chapter 5) (read BRIEF-common.md first)
+
+## Task
+
+Open the papers of your task in full. Read each page image of the main paper (not only the OCR). Make a record from which a later step can write the complete derivation, with page numbers, and with no second look at the pages.
+
+## Report, in this order
+
+**1. Summary for the main agent (600 words or less).** The sequence of the argument of each paper in 10 to 20 lines with page ranges. Then the flags: each place where the paper differs from the usual statement, from the inventory rows in your task, or from the chapter plan.
+
+**2. Head of each paper.** Title in the original language; journal, volume, number, pages (first and last, seen on the images); date read and date printed, each with the place where the paper states it; the scan URL; the rule from printed page to leaf, with the page on which you tested it.
+
+**3. Symbol table of each paper.** Symbol, meaning in the words of the paper, unit, page of first use. (For a paper with words and weights and no symbols: the table of the quantities, as the paper names them, with unit and page.)
+
+**4. Page map.** One block for each page or for each two pages:
+```
+p. 372 (leaf N) IMG
+- does: what the author does on this page, in one or two lines.
+- eq. (n): LaTeX, as printed. Symbols that are new on this page.
+- step: how this equation follows from the earlier ones (your own check of the algebra). Write "follows" or name what is missing.
+- assumption: each assumption that the author states or uses.
+- gap: a step that does not follow, an assumption that is not stated, or a datum with no source.
+- number: the printed value; the inputs with their source and page; your computed value.
+- names: each person named on the page, what the author says, and the class (tie, judgement in print, use of work).
+```
+Leave out a line that is empty for a page. Keep the equation numbers of the paper. If the paper has no number for an equation, give it a label of your own of the form `[p372-a]`.
+
+**5. Chain of each main result.** For each main result in your task: the list of steps from the first assumption to the result, each with its equation label and page. Mark each gap. Say whether the original argument is complete at the level "each step can be checked by a reader with PhD-level mathematics". If it is not, say what a modern proof must add (one or two lines; do not write the modern proof).
+
+**6. Inputs from other persons.** Each result, datum or table that the paper takes from a different author: what, from whom, the citation as the paper prints it, the page. Where your task asks for it, open the cited page and confirm the datum (label it).
+
+**7. Ledger rows** (format in BRIEF-common.md). One row for each claim about the past that the paper itself supports: the date of reading, each credit to a different person, each letter that a footnote reports, each statement of the author about his own earlier view or about the time of his work. Give the quote for each one.
+
+**8. Proposals for episodes (short).** One to three. Each one: situation (a dated act with its source), work (the result and its page range), consequence (the next dated act with its source). Use only acts that you saw in a document. No motive and no cause without a document.
+
+**9. Not found, not legible.** Each item that you searched and did not find; each page or formula that you could not read.
+
+**10. Sites and tools.** What opened, what refused.
+
+## Extra rules for chapter 5
+
+Chapter 5 has three kinds of result. Treat each kind by its rule.
+
+**A. A measured finding** (Cavendish 1766: the weight of each air against water and against common air; Lavoisier 1774: the weights of the sealed retort, of the metal and of the air before and after; Priestley's volumes; Bayen's weights). The book gives four items: the measurement equation, the data from the original print, the inference, the uncertainty. Thus:
+- Record each datum as printed (weights, volumes, temperatures, barometer heights), with its unit, and say who measured it and when (single trial, mean, round figure, report of another person).
+- Transcribe each table in full from the page image (every row, the column heads word for word), and verify each row by its own arithmetic: each sum, each difference, each ratio.
+- Give the measurement equation in the author's variables (in words and in LaTeX): for a loss of weight, which assumption turns "the vessel is lighter" into "the air weighs so much" (for example: nothing else leaves the vessel; the buoyancy of the air on the vessel does not change; the water vapour is not counted); for a gain of weight, which assumption turns "the metal is heavier" into "the air that went out weighs so much". Say where the author states the assumption and where he does not.
+- Recompute each derived number with Python, exact fractions. Where the author says "about", "à peu près", "near", record the word and say what error it allows.
+- **Uncertainty.** Record each statement of the author about the precision of the balance, of the volume, of the temperature ("to a grain", "à un grain près"). If there is none, write "none printed". Do not invent an uncertainty.
+
+**B. A model of the time with a derivation or an inference** (Cavendish's identification of the air of his trials; Lavoisier's argument that the gain of weight comes from the air and not from fire through the glass; the 1775 and 1778 argument on "le principe qui se combine"; phlogiston as the cause of calcination in Priestley's and Cavendish's words). The book gives the author's argument step by step, with each gap named, and then a modern proof. Record each premise in the author's words (quote, page), each step, and each assumption that is not stated. Name the alternative explanation that the author excludes (and the experiment that excludes it), and the alternative that he does not exclude.
+
+**C. A definition of the time** ("factitious air", "fixed air", "inflammable air", "dephlogisticated air", "air éminemment respirable", "principe oxygine"). Quote the definition word for word with its page, and say who first printed the word and where, if the source shows it.
+
+
+### TASK-cavendish.md
+
+# Task of agent `s6-cavendish` (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch05/ch05-cavendish.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch05/cavendish/`
+Script folder: `~/Downloads/my_history_book/code/ch05/step6-checks/cavendish/`
+Prefix of your ledger rows: `C5-` (example: `L-C5-1`).
+
+Your sources are Cavendish's paper of 1766 and the earlier weighings of airs and metals that it names or that the usual stories name. Rule A of BRIEF-paper.md for each measurement; rule C for each definition; rule B for the identification of the airs.
+
+## Sources
+
+1. **Cavendish 1766.** "Three Papers, containing Experiments on factitious Air, by the Hon. Henry Cavendish, F.R.S.", Philosophical Transactions vol. 56 (for the year 1766; printed 1767: test), pp. 141 to 184 (claim; confirm the first and last page and the three parts, with the date each part was read). Scan: `jstor-105491` (files `105491_djvu.txt`, `105491.pdf`; list them with the metadata). **Read every page on the image.** Record:
+   - the definition of "factitious air" (quote, page) and what Cavendish says of the source of his term and of Black and Hales (class);
+   - each trial with inflammable air (metal, acid, the weight of the metal, the weight of the vessel and of the acid before and after, the loss, the volume of air collected, the temperature and the barometer if printed, the units): every row in full; the results "8410", "8300", "8910", "9030", "8973", and "5490", and the statement "10½ times lighter than common air" (step 5 saw p. 155 on the image and p. 152 in the OCR only: confirm each on the image);
+   - each trial with fixed air (marble or other substance and acid; the weights; the loss; the volume; the solubility in water and the method: the weight of fixed air that the water takes up; the density against common air and against water), with every number and its page;
+   - the third part (air from fermentation and from putrefaction; the weights and volumes);
+   - the method of weighing the air: the vessels (the flask, the bladder, the inverted bottle over water or mercury), the way the loss of weight stands for the weight of the air that left, the correction for the water vapour and for the buoyancy of the air if he makes one (quote), and the error that he states (step 5: "he discusses the possible error of the weighings in a note"; find the note and copy it);
+   - the identification of inflammable air with phlogiston (does he say it in 1766? quote the sentence and the page; the usual account says he says so "tentatively"; test it);
+   - each person named (Black, Hales, Boyle, Hauksbee, Brownrigg, Macbride, others) with the class.
+   Recompute in exact fractions each density, each loss, each ratio from the printed weights and volumes. Say if the printed value follows from the printed inputs. Check the internal consistency: from "8410 times lighter than water" and "10½ times lighter than common air", what ratio of the density of common air to the density of water does Cavendish use? Does he print that ratio? (Give his source and page if he does, "not printed" if not.) Do not convert to modern densities from recollection: if you give a modern value, give its source in a column marked "modern".
+2. **The plates of the paper** (the plate caption "p. 141" was seen in step 5): describe each figure (the vessels of the apparatus) with its letters, and copy the explanation of the plate word for word.
+3. **Cavendish 1766 against the usual story of "the discovery of hydrogen".** Test the following at the page, and report "not supported" where the document does not say it: that Cavendish "isolated" a new substance and called it by one name; that he said it was "water" (it is not in 1766: that is 1781 to 1784, chapter 6); that his paper was awarded a prize (the Copley Medal of the Royal Society is named in the usual accounts: find a document of the time, such as the minutes or the presentation, and quote it; "not found" is valid). Record the date of reading of each part from the print and from any document of the Royal Society that you reach.
+4. **Inputs on the weighing of airs before 1766** (read only the pages that matter; each at the image if you can):
+   - **Black 1756** (Essays and Observations, vol. 2, Art. VIII): the book already has the pages from chapter 3 (`EVIDENCE.md` REPORT 8.1; the passage p. 176: "for Dr. *Hales* has clearly proved, that alkaline salts contain a large quantity of fixed air"). Do not read Black again. Only open the page of Cavendish that names Black and confirm what he takes from him (the name "fixed air": is it Black's?).
+   - **Hales 1727** (Vegetable Staticks, ch. VI): the book has it from chapter 3 (`EVIDENCE.md` REPORT 8.3, Part D; the term is "fix'd state", not "fixed air"). Do not read it again. Cite it.
+5. **Brief items: two priority stories about the gain of weight of a calcined metal.** One to three pages each; head, the sentence that matters, the date, the page, and the class of any person named. The Lavoisier agent does not read them.
+   - **Jean Rey, "Essays de Jean Rey, docteur en médecine, sur la recherche de la cause pour laquelle l'estain et le plomb augmentent de poids quand on les calcine" (Bazas 1630)**, and its reprint by Gobet (Paris 1777; claim). Find a scan. Record: the title page and date; the experiment (the weights, the metal, the vessel: open or sealed); what Rey says causes the gain (the air that "s'attache"? quote); whether any person of 1766 to 1778 names it before 1777 (look in Lavoisier's Opuscules of 1774 and in Bayen; the oxygen agent reads Bayen: only record what you meet). Class of the reprint of 1777: a reprint of a document of the time.
+   - **Lomonosov 1756 (Julian calendar).** The usual story: a sealed-retort experiment of 5 September 1756 OS, with no change of weight, reported to the Conference of the St Petersburg Academy (the report is in Russian; the German or Latin forms of 1759 are claimed: test). Find what exists at a document: the Russian original (Complete Works, vol. 2, 1951; in copyright, REC) or a print of the time. Record the date as printed with "OS", the sentence that states the weight of the sealed retort before and after, and the earliest print. "Not found" or "closed" is a valid answer. No claim that Lavoisier knew it unless a document says so.
+
+## Step 5 row to test (text in `EVIDENCE.md` REPORT 4.8, from line 4781)
+
+`A:Cavendish:P1.R1`: "Inflammable air from zinc, iron and tin in acids; weighed by the loss of weight of a flask and by a bladder ('254 grains of zinc'; weights in grains for each trial). Results on p. 155: inflammable air from zinc and vitriolic acid 'is about 8410 times lighter than water, or 10½ times lighter than common air'; a second trial 8300; from zinc and spirit of salt 8910 and 9030; from iron 8973. An earlier page gives 5490 and 'near 7 times lighter than common air' by another method (OCR text, p. 152). Fixed air: density and solubility in water." Verdict for each number: confirmed IMG, confirmed OCR, differs, not found.
+
+## Extra items for your report
+
+- A table of all trials of the paper: part, trial number, substances, weights as printed, the quantity measured, the printed result, your result, page.
+- The chain of the measurement of the density of an air as Cavendish gives it: premise, apparatus, datum, inference, with pages; where it needs an assumption (the loss of weight of the vessel is the weight of the air that left; the air is pure; the temperature and the pressure are the same for the air and for the water), name it.
+- The usable pieces for the book's question "is weight conserved?": in what sense do his trials use conservation of weight (a loss of weight stands for a weight of air)? Quote the sentence where he first relies on it, or write "he does not state it".
+- Every date of the work, with its source and type (D or R).
+
+
+### TASK-lavoisier.md
+
+# Task of agent `s6-lavoisier` (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch05/ch05-lavoisier.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch05/lavoisier/`
+Script folder: `~/Downloads/my_history_book/code/ch05/step6-checks/lavoisier/`
+Prefix of your ledger rows: `S5-` (example: `L-S5-1`).
+
+Your sources are Lavoisier's sealed-vessel work of 1772 to 1774. Rule A of BRIEF-paper.md for each weighing; rule B for the inference "the gain of weight comes from the air"; rule C for each definition. Another agent reads the memoir of 1775 and 1778 on the principle that combines with metals (step 5 row P3), Priestley, Bayen and Scheele: do not read those.
+
+## Sources
+
+1. **Lavoisier, "Mémoire sur la calcination de l'étain dans les vaisseaux fermés; et sur la cause de l'augmentation de poids qu'acquiert ce métal pendant cette opération"**, Histoire de l'Académie royale des sciences, année 1774, Mémoires, starting p. 351 (claim; confirm first and last page). Scan: `histoiredelacad74hist` (Histoire and Mémoires have separate paginations: find the leaf rule of the Mémoires part on a known page). Read every page on the image. Date: step 5 says "read 11 Nov. 1774 ('la S. Martin 1774')"; the volume printed 1778 (usual): confirm each with the words of the print and the title page, and find the Histoire part of the same volume, which reports the memoir (page, quote: a document of the time on what was read, and on the opinion of the commissioners if one is named). Record:
+   - the aim and the method as Lavoisier states them: the retort, its size, the quantity of tin (in livres, onces, gros, grains: as printed), the sealing, the heating (the fire, the duration), the way the sealed retort is weighed before and after;
+   - **each weighing** in a table: the weight of the retort and of the tin before the heat; after the heat, sealed; after opening (the air enters: "avec bruit"? quote); the weight of the metal and of the calx separated; the gain; the volume or weight of the air that entered (how measured); each with its unit and page. Transcribe every row from the image;
+   - **the inference**: premise, observation, conclusion, step by step, with the sentence that states the equality of the gain of the metal and the weight of the air that entered ("à peu près"? "exactement"? copy the exact words and the error that he allows); the alternative that he excludes (fire matter through the glass; the part of the air; Boyle's view) and the experiment that excludes it; the alternative that he does not exclude (a loss of the metal; the air of the retort not used up; the glass attacked);
+   - the statement on the volume of the air that is used (step 5: about one twentieth; confirm with the page);
+   - each person named (Boyle, Hales, Black, Priestley, Rey, Bayen, Macquer, Baumé, Lomonosov, Stahl): what Lavoisier says, and the class. **Boyle**: the book has Boyle's sealed-retort experiments of 1673 from chapter 1 (`EVIDENCE.md` REPORT 6.1, section R4 from line 9925; `LEDGER.md` chapter 1). Do not read Boyle again. Compare Lavoisier's account of Boyle's method and result with the rows of chapter 1 (flag 5 of the chapter 1 report: Boyle did not weigh the sealed retort before he opened it in any trial reported). Record each place where Lavoisier reports Boyle's weighing and say if it agrees with chapter 1.
+   Recompute each sum, difference and ratio with exact fractions, in the units as printed. Check the balance: does the sum of the printed parts equal the printed total? If a conversion of the Paris weights is needed, follow the rule in BRIEF-common.md.
+2. **Lavoisier, Opuscules physiques et chimiques, tome premier (Paris 1774)** (scan `b30515518`; check the metadata and the printed date), first printing. Step 5 claims that Lavoisier's own words in the memoir of 1774 name chapters V and VI of this book ("les chapitres V & VI de l'ouvrage que j'ai publié au commencement de cette année"). Read, on the images: the title page and the date; the table of contents (the chapters and their titles); the "Préface"; chapters V and VI in full; the historical part on the airs (the sections on Hales, Black, Boyle, Macquer, Priestley if he is named) with each name and class. Record: the claim of `A:Lavoisier:P1.R1` as it stands on the page ("le volume de l'air diminue d'un vingtième environ … & que le poids du métal se trouve augmenté d'une quantité à peu près égale à celle de l'air détruit ou absorbé"): where is it, which metals (lead or tin), which vessel (burning glass, bell jar over water or mercury), the weights as printed; whether it is in the Opuscules or in the memoir of 1774 (the step 5 agent saw it in the memoir, p. 351, as a summary of the Opuscules). Is a sealed retort in the Opuscules? Quote the passage.
+3. **The sealed note of 1772 (pli cacheté).** The usual story: on 1 November 1772 Lavoisier deposited a sealed note with the secretary of the Académie, stating that sulphur and phosphorus gain weight in burning and that lead calcined (litharge) gains weight, "à cause d'une quantité prodigieuse d'air". Find the text in a print of the time or in the Oeuvres (vol. 2; reprint: name it) and the date of opening of the note (usual: 1773). Record the words and the date as printed, and who says the date (Lavoisier's memoir of 1774 or of 1775? the registers of the Académie? a later edition?). The sealed note is a document of the time only if it is printed from the register: say which it is. "Not found" is valid.
+4. **The account of the work of 1772 to 1774 in the Histoire part and the registers.** In the Histoire part of the volumes for 1772, 1773 and 1774 (`histoiredelacad72hist`? `histoiredelacad73hist`? find with the search; test each id), look for Lavoisier's name and the words "calcination", "vaisseaux fermés", "air". Record each page and quote. "Not found" is valid.
+5. **Oeuvres de Lavoisier (Paris 1862 to 1893), vol. 2**, only the editor's notes on the memoir of 1774 and the Opuscules (the editor's dates for the work; the editor's statement on the weights): name the edition. A reprint: the notes are type H.
+
+## Step 5 rows to test (text in `EVIDENCE.md` REPORT 4.8, from line 4694)
+
+- `A:Lavoisier:P1.R1`: Lead or tin calcined with a burning glass under a bell jar over water or mercury: "le volume de l'air diminue d'un vingtième environ … & que le poids du métal se trouve augmenté d'une quantité à peu près égale à celle de l'air détruit ou absorbé" (the step 5 agent saw it in a summary on p. 351 of the memoir of 1774).
+- `A:Lavoisier:P2.R1`: "Tin sealed in a glass retort, weighed, heated, weighed again sealed (no change), then opened: air enters, and the gain in weight of the whole is equal to the gain in weight of the metal. Conclusion: the gain comes from a part of the air, not from fire through the glass (against Boyle P5)." Step 5 read the title, the date and the first page only; the detail is `[R]`. Test it all.
+Verdict for each: confirmed IMG, confirmed OCR, differs, not found.
+
+## Extra items for your report
+
+- The chain of the argument of the memoir of 1774 in numbered steps with pages, from the first premise to the conclusion; where it uses conservation of weight (the weight of the closed system is the same before and after), name the sentence; where he states it, or does not state it.
+- A table of every weighing with the printed unit, plus your sum in grains if the Paris ratios are printed (with the page where they are printed), else the sum as printed.
+- A table of the dates: the work (his own statement), the sealed note, the reading, the volume, the printing, each with source and type (D or R).
+- The words of Lavoisier on the precision of his balance (the name of the maker: Fortin? Chemin? the book may not say).
+- Every place where the memoir names the "air" that remains and the air that is absorbed, with the words used (no "oxygen").
+
+
+### TASK-oxygen.md
+
+# Task of agent `s6-oxygen` (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch05/ch05-oxygen.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch05/oxygen/`
+Script folder: `~/Downloads/my_history_book/code/ch05/step6-checks/oxygen/`
+Prefix of your ledger rows: `O5-` (example: `L-O5-1`).
+
+Your sources are the "new air" of 1774 to 1777 and the memoir of Lavoisier on the principle that combines with metals. Rule A of BRIEF-paper.md for each measurement; rule B for each inference; rule C for each definition. The sealed-vessel memoir of 1774 and the Opuscules are read by another agent (`s6-lavoisier`); Cavendish 1766 by `s6-cavendish`; do not read those. The tie "Priestley and Lavoisier in Paris, October 1774" is owned by the lives agent: if you meet the passage, copy it word for word with its page (one ledger row) and go on; do not search for it.
+
+## Sources
+
+1. **Lavoisier, "Mémoire sur la nature du principe qui se combine avec les métaux pendant leur calcination, et qui en augmente le poids"** (`A:Lavoisier:P3.R1`). Three printings (claims; find and test each, and name the printing for each quote):
+   - (a) **the printing of 1775**: Rozier, Observations sur la physique, sur l'histoire naturelle et sur les arts (Journal de physique), 1775 (find the volume, the month and the page: the usual account says May 1775 or later: test it). Find the scan on archive.org (several volumes are there; search by title and year).
+   - (b) **the Mémoires of the Académie for 1775** (scan `histoiredelacad75hist`; Mém. part, starting p. 520 by step 5; printed 1778, usual): the text "read at Easter 1775 and again on 8 August 1778" (step 5's date; test the words of the print: the title page, the line under the title, and any footnote "depuis la lecture"). Compute Easter 1775 with Python.
+   - (c) **the Oeuvres de Lavoisier, vol. 2** (Paris 1862): name the text that the editor prints, and what the editor says of the differences (type H).
+   Read each printing on the images. Record in order: the definition of "le principe" and each name that Lavoisier gives it ("air éminemment respirable", "air pur", "air déphlogistiqué", others), with page and printing; each experiment (the mercury calx: made by precipitation "per se" or from "précipité rouge", reduced with and without charcoal; the metal, weights as printed in livres, onces, gros, grains; the volume of the air given off; the tests of the air: a candle, a mouse, nitrous air, with the words used); the inference step by step (what the calx contains; what the charcoal does; what "fixed air" is in this account: the "air fixe" from calx with charcoal); each statement about Priestley (name, words, page) and about any other person (Bayen, Black, Cavendish, Scheele, Hales, Macquer). **Compare the printings** point by point on: (i) the naming of Priestley; (ii) the claim that the air is "l'air même de l'atmosphère, sans altération" or "la partie la plus pure de l'air" (copy each form; note a difference with a quote from each printing); (iii) the statement on the "fixed air" from calx with charcoal; (iv) each added or changed passage (use `difflib` on the text and list each difference with page and quote). Say which differences a reader of 1775 could have seen, and which only a reader of 1778.
+2. **Priestley.** Joseph Priestley, *Experiments and Observations on Different Kinds of Air*, vol. 1 (London: J. Johnson, 1774), vol. 2 (1775) and vol. 3 (1777), first printings (search archive.org by title and year; several scans exist). Also Priestley, "Observations on different kinds of air", Phil. Trans. 62 (1772), pp. 147 to 264 (`bim_eighteenth-century_philosophical-transactio_royal-society-great-bri_1772_62`; step 5 saw pp. 210 and 225: the tie events of Cavendish and Priestley are already in the book, do not redo them), and Priestley, "An Account of further Discoveries in Air", Phil. Trans. 65 (1775), (find the start page; read date and the letter to Sir John Pringle, if the paper is in that form: test). Read, on the images:
+   - the **section of vol. 2 (1775) on the air from mercurius calcinatus per se**: the date as printed (the usual account: 1 August 1774); the apparatus (the burning lens); the experiment on the red precipitate; the test with the candle (copy the words as printed), the mouse, the nitrous air test (the measure of the "goodness" of air: the numbers and the units, as printed); the naming "dephlogisticated air" (first use: the page and the volume); the date of the naming; copy the table of the airs tested with their numbers;
+   - the **preface or the passage** where he states what he knew of the work of others and the date of the experiment relative to his stay in Paris;
+   - any **passage on Lavoisier or on Paris in 1774**: copy it with its page (see above: one row; do not search further);
+   - any passage on **Cavendish's** and **Black's** airs ("fixed air", "inflammable air") that Priestley uses, with the class;
+   - the **weights**: does Priestley weigh a metal or a vessel for the calcination question? List each weighing as printed; if he does not, write "no weighing found" with the sections you read.
+   Priestley is not searched in step 5, so the whole scope is new: first the table of contents of each volume with the pages; then the sections above. Mark each page IMG or OCR.
+3. **Bayen.** Pierre Bayen, "Essai d'expériences chymiques, faites sur quelques précipités de mercure, dans la vue de découvrir leur nature, & leurs différences" and the "Suite" in Rozier's Observations sur la physique, 1774 and 1775 (claim; find volume and pages), and his later "Opuscules chimiques" (Paris, 1798; claim, record only). Read the weights and the volumes that he prints (the mercury calx reduced without charcoal gives an elastic fluid; the loss of weight of the calx); the name that he gives to the fluid; each person named; the date of reading or printing; whether Priestley's work is named (it is claimed that Bayen's paper was printed before Priestley's); whether the paper names Lavoisier. Class of each. Test the claim "Bayen found that the fluid is the air that the metal took" at the page.
+4. **Scheele.** Carl Wilhelm Scheele, *Chemische Abhandlung von der Luft und dem Feuer* (Upsala and Leipzig: Swederus and Crusius, 1777; with a preface by Torbern Bergman, dated 1777: confirm the title page, the date and the printing). Read the sections that describe the "Feuerluft" and the "verdorbene Luft", the experiment (the weights or the volumes as printed: the "Feuerluft" from manganese and from the red precipitate of mercury), and the statement about the date of the experiments (Scheele's own statement of the time of the work: the usual account says 1771 to 1772: test it; quote the sentence and the page). Then the **letter of Scheele to Lavoisier of 30 September 1774** (claim), printed in Nordenskiöld, *Carl Wilhelm Scheele, nachgelassene Briefe und Aufzeichnungen* (Stockholm 1892; public domain: find a scan): copy the letter in full from the image (language, date, place, the passage on "Feuerluft" if there is one); the usual story says that Lavoisier did not answer, and that the manuscript was not found in his papers: test each at a document ("not found" is valid). Scheele's ties belong to the lives agent: record only the letter.
+5. **Lavoisier's side of the new air in 1775 to 1777.** One short item: Lavoisier, "Mémoire sur la combustion en général" or the memoir of 1777 "Sur la respiration des animaux" (Mém. Acad. 1777; `histoiredelacad77hist`): only the first mention of the name "air vital" or "principe oxygine" and its date, and the sentence that credits or does not credit Priestley. Head and the sentence; page. The full memoirs of 1777 belong to chapter 6.
+
+## Step 5 row to test (text in `EVIDENCE.md` REPORT 4.8, line 4703)
+
+`A:Lavoisier:P3.R1`: "Usual account: the principle is the purest part of the air ('air éminemment respirable'); mercury calx reduced without charcoal gives it." Gap noted by step 5: "no credit to Priestley; the 1775 journal version and the 1778 version differ" (claim, `[R]`). Verdict: confirmed IMG, confirmed OCR, differs, not found, for each part.
+
+## Extra items for your report
+
+- A table of dates: Priestley's experiment (his own date, source, type), Bayen's paper, Scheele's experiments (his statement), Lavoisier's reading (Easter 1775), the printings, each with source and type (D or R). No priority is decided: the book states the dates and what each document says.
+- A table of the "tests of the air" with the numbers as printed by Priestley (the nitrous air test), and by Lavoisier (the candle, the animal).
+- The chain of each inference: premise, experiment, datum, conclusion, pages.
+- A table "what each author knew and said of the others" (rows: Priestley, Lavoisier, Bayen, Scheele; columns: names mentioned, with page and class).
+
+
+### TASK-lives.md
+
+# Task of agent `s6-lives` (read BRIEF-common.md first; BRIEF-paper.md is not for you)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch05/ch05-lives.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch05/lives/`
+Script folder: `~/Downloads/my_history_book/code/ch05/step6-checks/lives/`
+Prefix of your ledger rows: `V5-` (example: `L-V5-1`).
+
+## Task
+
+Make the **life sheets** of the persons below, the **chapter timeline** of 1750 to 1780, the **tie events**, and a **list of public-domain images**. Three other agents read the technical texts (Cavendish 1766; Lavoisier 1772 to 1774; Lavoisier 1775 and 1778, Priestley, Bayen, Scheele). Do not read those texts for their science; you may read the prefaces, the lives and the letters of the persons.
+
+## Read first (project files; do not edit them)
+
+- `~/Downloads/my_history_book/ch03/chapter03.md`: the sections on Cavendish's notebook on heat (episodes 3.8 and 3.9) and the last section of the chapter (it ends the story of heat before 1805; chapter 5 picks up with the airs). It is the approved text.
+- `~/Downloads/my_history_book/EVIDENCE.md` REPORT 4.5, section 2 "Henry Cavendish" (lines 3274 to 3362): the Cavendish ties found in step 5 (Watt 1785, Priestley 1772, 1781 to 1783, 1784, Davy about 1807, and "no tie found" with Lavoisier and with Black). **Do not search these again and do not contradict them.** Test only what is new for 1750 to 1780.
+- `~/Downloads/my_history_book/LIVES.md`, for the form of a life sheet (the sheet of Black, line 601 ff.).
+
+## The persons
+
+- **Henry Cavendish (1731–1810).** Core. His home chapter is this one (his later chapters: 6, 7 and 32), so his whole life is told here, in depth: birth at Nice (10 Oct. 1731, usual: test), the family (Lord Charles Cavendish, his father, a Fellow of the Royal Society; the Duke of Devonshire's line; his mother Lady Anne Grey, who died in 1733), school at Newcombe's at Hackney, Peterhouse, Cambridge (1749 to 1753; left without a degree: test), travel in France, life in London (Great Marlborough Street; Hampstead; Clapham; the laboratory and library), the Royal Society (Fellow 1760; the Royal Society Club; the Council), the Copley Medal (the usual account: 1766; test), the legacies (the usual story: a very large estate in 1773 from an uncle: test with a document), the habits (the usual stories: silence with women, the dinner order, the dress: test each for a document of the time), the work in Great Marlborough Street, the Royal Institution, the death on 24 Feb. 1810 (test). Sources (recollection, not checked): George Wilson, *The Life of the Honourable Henry Cavendish* (Cavendish Society, London 1851; public domain; find the scan); Thorpe's introduction in the Scientific Papers (1921, vol. 2; scan `scientificpaper00cavegoog`; and vol. 1 with Maxwell's introduction, 1879); Jungnickel and McCormmach, *Cavendish* (1996; in copyright, REC); the Royal Society's obituary notice of 1810 (find the print). Cavendish's own words about himself are rare: report each one found.
+- **Antoine-Laurent Lavoisier (1743–1794).** Core. Whole life in depth, because this chapter is his first: birth at Paris (26 Aug. 1743: test), the family (a lawyer's family; the mother's death; the legacy of 1760 from his aunt?), the Collège Mazarin, the law (licence 1763), the courses of Guettard, Rouelle and Lacaille (what each document says), the mineralogical survey with Guettard (1767), the Académie des sciences (adjoint 1768; the first memoirs on gypsum; the competition on the lighting of Paris), the Ferme générale (1768; the shares; Jacques Paulze), the marriage with Marie-Anne Paulze (16 Dec. 1771), the work of 1772 to 1774, the Arsenal and the Régie des poudres (1775; the laboratory at the Arsenal), the Académie of 1778 and the next years (a short list only), the Revolution and the trial, the death on 8 May 1794 (the guillotine; test the dates and the usual sentence "La République n'a pas besoin de savants": **test it at a document**). Sources: the Oeuvres de Lavoisier (Paris 1862 to 1893; vol. 6 holds correspondence and notes: find scans); Grimaux, *Lavoisier 1743–1794* (Paris 1888; public domain; find the scan); Marie-Anne's own documents (the memoirs, the drawings); the registers of the Académie (printed Histoire parts). Modern books in copyright: REC only.
+- **Joseph Priestley (1733–1804).** Supporting. Short life for 1733 to 1780 (Fieldhead near Leeds; Daventry Academy; Nantwich and Warrington; the electricity book of 1767 and its tie to Franklin; Leeds from 1767, Mill Hill chapel; the air work from 1767; the Copley Medal of 1773 (test); Shelburne's library keeper from 1773 to 1780: the letters and the money); one line for the later life (Birmingham, the Lunar Society, the riot of 1791, America 1794, death 1804). Sources: Priestley's own *Memoirs* (written 1787, with continuation to 1795; printed 1806; public domain; find the scan); the Autobiography; the letters to Franklin and to Shelburne. The Paris visit of October 1774: see ties.
+- **Pierre Bayen (1725–1798)** and **Carl Wilhelm Scheele (1742–1786).** Brief: dated rows (5 to 10 each): birth, post (Bayen: military pharmacist; Scheele: the pharmacies at Malmö, Stockholm, Uppsala, Köping), the main papers and their years, the death. Test each date.
+- **Others only as they tie these persons** (no life sheet; ties only): Lord Charles Cavendish, Shelburne, Franklin, Trudaine, Paulze, Guettard, Rouelle, Macquer, Turgot, Bergman.
+
+## The life sheet of each person
+
+A table of dated events. Columns: date (as printed, with a calendar flag where needed) | event (one line) | source and page | type D, R or H | label IMG, OCR, REC, SEC or NO | quote (for an event that the chapter can show as a scene, and for each setback, change and stakes item).
+
+The book judges a life by four marks. For Cavendish, Lavoisier and Priestley, say which events fill each mark, or write "not found":
+- **whole life:** dated events in the early life, in the working life and in the late life, apart from the papers;
+- **setback:** a failure, a loss or an exclusion, with its outcome;
+- **change:** the person's situation or view at two dates, and the two are different;
+- **stakes:** what the person could gain or lose by the work (post, income, priority, name), from a document. No motive is invented: a stake needs a document that states it.
+
+## The chapter timeline, 1750 to 1780
+
+One table, in date order, of each dated act of the persons above that a document gives: experiments, printings, letters, readings at the Académie and at the Royal Society, appointments, journeys, meetings. Each row: date | act | source and page | type | label. Include: Black 1756 (from chapter 3, as the context); Cavendish's three papers (1766); Priestley's 1772 paper; Lavoisier's sealed note of 1772 (1 Nov. 1772: test); the Opuscules (1774); Priestley's discovery date as he prints it; the Paris dinner (October 1774); Lavoisier's reading of 11 Nov. 1774; Scheele's letter (30 Sept. 1774); Bayen's papers; the memoir of Easter 1775 (with the computed date); the Régie (1775); Scheele's book (1777).
+
+## Ties: search targets
+
+For each pair, find tie events with a document and a quote, or report "no tie found" with the list of what you searched:
+- **Priestley – Lavoisier, Paris, October 1774** (the visitor tie of the chapter; the map says type D). Find the two sides: Priestley's own account (in his *Experiments and Observations*, vol. 2 (1775), or in the Memoirs; page and quote; who was present, where, on what day, what was said; Priestley tells of a dinner? test) and Lavoisier's account (the memoir of 1775: does it name the meeting? the Oeuvres edition of the memoir and the notes). A tie needs a document of the time; the later Memoirs are type R. State what each document says about *what Lavoisier was told* (the new air from the red calx); do not state more. Test the usual story that Priestley "told Lavoisier of the new air": quote the page that says it and the class.
+- **Priestley – Shelburne** (employment, 1773 to 1780: the offer, the pay, the letters), **Priestley – Franklin** (the electricity book; letters), **Priestley – Cavendish** (reuse the step 5 events; add only what is new for 1766 to 1778).
+- **Lavoisier – Bayen** (any document of a meeting or a letter; the Académie), **Lavoisier – Scheele** (the letter of 30 Sept. 1774: the text is read by the oxygen agent; you give the tie class: a letter in one direction; did Lavoisier answer? Quote or "no answer found"), **Lavoisier – Priestley after 1775** (a dispute in print in the two directions? only dated documents), **Lavoisier – Macquer, Baumé, Guettard, Rouelle** (teaching or the Académie: documents), **Lavoisier – Trudaine / Paulze / the Ferme** (money, post), **Lavoisier – Turgot** (the Régie: the appointment of 1775 and the Arsenal), **Lavoisier – Cavendish** (reuse "no tie found"; test only 1750 to 1780).
+- **Cavendish – Lord Charles Cavendish** (father and son at the Royal Society: committees, instruments: documents), **Cavendish – Hales** (a tie through Lord Charles? test), **Cavendish – Blagden** (begins after 1782: pointer to chapter 6 only), **Cavendish – Black** (reuse "no tie found").
+- **Test the line of the chapter plan: "fields: chemist; cross-over: none".** The chapter has two core persons who did not meet in the years of the chapter and are joined by Priestley's visit. Report what the documents show; "no tie found" is a valid answer for each pair.
+
+Use the event format: date, place, act; class check (tie, judgement in print, use of work); source; type; quote; quote status (IMG, OCR, SEC, not obtained); competing accounts.
+
+## Images (the user wants many: portraits, families, homes, institutions, places)
+
+List public-domain images that the chapter can show: Cavendish (the portrait said to be of him, the watercolour by Alexander of about 1803 in the British Museum? test the identification and the holder's statement), his father Lord Charles, Peterhouse, Great Marlborough Street, Clapham house, Devonshire House; Lavoisier (David's double portrait of 1788 with Marie-Anne: holder, the holder's statement of reuse; other portraits and their identification), Marie-Anne Paulze, the Arsenal (the laboratory; Marie-Anne's drawings of the respiration experiments), the Académie des sciences at the Louvre, the Hôtel at the Boulevard de la Madeleine, the Collège Mazarin; Priestley (portraits: Ellen Sharples 1794, Rembrandt Peale; the engraving of 1783), Fieldhead, Warrington Academy, Bowood House (Shelburne), Calne; Bayen; Scheele (the portrait; the pharmacy at Köping; the chemical laboratory); Bergman; Shelburne; the title pages of Phil. Trans. vol. 56 with the plate of Cavendish's apparatus, the Opuscules physiques et chimiques (1774), Mém. Acad. 1774, Priestley's Experiments and Observations (1774 to 1777: the plates of the pneumatic trough), Scheele's Chemische Abhandlung (1777); Lavoisier's balance (Musée des arts et métiers: holder and licence), the plates of the Traité of 1789 (apparatus). For each: identity, date of the image, artist, holder, URL (Wikimedia Commons file page or archive.org leaf), reuse status as the holder states it, and on what the identification rests (a caption, a holder record, an engraved name). **Public domain only; no CC BY or CC BY-SA.** Do not download large files.
+
+## Report, in this order
+
+1. Summary for the main agent (600 words or less): for each person the four marks (filled or not found), the count of tie events with a quote, and the flags.
+2. Life sheet of Cavendish. 3. Life sheet of Lavoisier. 4. Life sheet of Priestley. 5. Brief persons (Bayen, Scheele).
+6. Chapter timeline, 1750 to 1780.
+7. Tie events (event format), then "no tie found" items.
+8. Ledger rows (format in BRIEF-common.md) for each life claim and tie claim that the chapter can use. An event that is in a life sheet with source, type, label and quote does not need a second copy: refer to its row.
+9. Images.
+10. Usual stories that you tested and could not support (examples to test: "Lavoisier was told of oxygen at a dinner in Paris and then repeated Priestley's work"; "Priestley dined at Lavoisier's table in October 1774"; "Cavendish spoke to his servants by notes"; "Cavendish never married and left no will until the last year"; "Cavendish inherited a fortune in 1773"; "Lavoisier paid for his laboratory out of the tax farm"; "La République n'a pas besoin de savants"; "Lavoisier asked for a delay of a fortnight to finish an experiment"; "Priestley fled Birmingham in 1791 because of the burning of his laboratory").
+11. Not found. 12. Sites and tools.
+
 
