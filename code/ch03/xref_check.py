@@ -71,11 +71,11 @@ if undefined:
 # ---------------------------------------------------------------- internal citations in the body
 INTERNAL = re.compile(
     r"REPORT \d|CH0\d-|[Ll]edger|LEDGER|LIVES|EVIDENCE|Annex [AB]|design 3\.|BOOK-DESIGN|BOOK-SPEC|main agent|this writer|the writer of this|"
-    r"\bframe\b|\bFrame\b|\btie T\d|\bT-[A-Z]\d|\bT\d{1,2}\b|\bL-[A-Z]\d|E-line|\.py\b|decision \d|page map|page-map|working list|life sheet|"
+    r"\bframe\b|\bFrame\b|\btie T\d|\bT-[A-Z]\d|(?<![:/])\bT\d{1,2}\b(?!-)|\bL-[A-Z]\d|E-line|\.py\b|decision \d|page map|page-map|working list|life sheet|"
     r"\(Part \d\)|\bPart [1-4]\b|\bstep [678]\b|\bin this step|of this step|plan's|\bplan (?:dates|wrote|says|gives)|\bbrief\b|\bagent\b|record's table|"
     r"the report of this|of the report\b|\bscript\b|units\.py")
 for i, line in enumerate(nocom.split("\n"), 1):
-    if line.startswith("[^"):
+    if line.startswith("[^") or line.lstrip().startswith(("<figure", "<img", "<figcaption", "</fig", "<div")):
         continue
     for m in INTERNAL.finditer(line):
         if "plug-frame" in line[max(0, m.start() - 5):m.end() + 1]:

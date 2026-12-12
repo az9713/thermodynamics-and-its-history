@@ -208,6 +208,14 @@ check(short == {"III": 2, "IV": 4, "V": F(11, 3), "VI": 2} and exc66 == {"III": 
 rt = [float(short[k] / exc66[k]) for k in short]
 check(round(min(rt), 4) == 0.0588 and round(max(rt), 4) == 0.0714, "shortfall/excess lies between 0.0588 and 0.0714")
 check(sorted(short, key=lambda k: -short[k])[:2] == ["IV", "V"] and sorted(exc66, key=lambda k: -exc66[k])[:2] == ["IV", "V"], "the two largest shortfalls are in the two hottest mixtures (IV, V)")
+# (3.99) each observed degree o moves by its (d) bound 1/2 degree; the ratio (m - o)/(o - 66) has the observed degree in the shortfall and in the excess
+obsd = {k: exc66[k] + AIR for k in short}
+meanR = {k: short[k] + obsd[k] for k in short}
+iv = {k: sorted([(meanR[k] - (obsd[k] + sg)) / ((obsd[k] + sg) - AIR) for sg in (F(-1, 2), F(1, 2))]) for k in short}
+print("(3.99) intervals:", {k: (round(float(v[0]), 4), round(float(v[1]), 4)) for k, v in iv.items()})
+check({k: (round(float(v[0]), 4), round(float(v[1]), 4)) for k, v in iv.items()} == {"III": (0.0435, 0.0746), "IV": (0.0579, 0.0756), "V": (0.0523, 0.0700), "VI": (0.0526, 0.0909)}, "(3.99) the four intervals of (m - o)/(o - 66) for o +- 1/2")
+lo = max(v[0] for v in iv.values()); hi = min(v[1] for v in iv.values())
+check(round(float(lo), 4) == 0.0579 and round(float(hi), 4) == 0.0700 and lo < hi, "(3.99) common part 0.0579 to 0.0700")
 # Richmann p. 172: observed above Krafft's value, in the order IV > V, and V < VI < III
 kv = {nm: F(11 * a * m + 8 * b * n, 11 * a + 8 * b) for nm, a, m, b, n, obs, p1, p2 in exps}
 over = {nm: obs - kv[nm] for nm, a, m, b, n, obs, p1, p2 in exps}
@@ -289,10 +297,6 @@ import math
 kap = math.log(18 / 17) / 5
 print("kappa = ln(18/17)/5 = %.5f per minute; 1/kappa = %.1f min" % (kap, 1 / kap))
 check(round(kap, 5) == 0.01143 and round(1 / kap, 1) == 87.5 and round(math.log(2) / kap, 1) == 60.6, "kappa 0.01143 per minute; 87.5 min; 60.6 min")
-# (3.99) the common part of the four intervals of shortfall / excess when each observed degree moves by 1/2 degree
-lo = max((short[k] - F(1, 2)) / exc66[k] for k in short); hi = min((short[k] + F(1, 2)) / exc66[k] for k in short)
-print("common part of the four ratio intervals: %.4f to %.4f" % (lo, hi))
-check(round(float(lo), 4) == 0.0583 and round(float(hi), 4) == 0.0694 and lo < hi, "common part 0.0583 to 0.0694")
 # Exp. IX: the law with the air column of the row (instead of the constant 20): observed minus law
 rowair = [(r[0], float(r[2]) - (float(exc(r[0])) + float(r[3]))) for r in IX]
 mx = max(rowair, key=lambda d: abs(d[1]))

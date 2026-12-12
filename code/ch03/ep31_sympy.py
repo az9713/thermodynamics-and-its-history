@@ -58,10 +58,10 @@ check(sp.simplify(sp.diff(t_exc - ta, tau) + kappa * (t_exc - ta)) == 0, "(3.3) 
 c = sp.symbols("c", positive=True)
 # loss in an interval proportional to the heat at its start, loss fraction c(h): t_{n+1} = (1 - c) t_n
 c_of_h = 1 - sp.exp(-kappa * h)           # the exact fraction lost in an interval h under (3.11)
-check(sp.simplify(c_of_h.subs(h, 2 * h) - (2 * c_of_h - c_of_h ** 2)) == 0, "(3.12) c(2h) = 2 c(h) - c(h)^2 under (3.11)")
-check(sp.simplify((c_of_h.subs(h, 2 * h) - 2 * c_of_h) + c_of_h ** 2) == 0, "(3.12) c(2h) - 2 c(h) = - c(h)^2: the loss is not proportional to the interval")
-check(sp.series(c_of_h, h, 0, 3).removeO() == kappa * h - kappa ** 2 * h ** 2 / 2, "(3.12) c(h) = kappa h - (kappa h)^2/2 + O(h^3)")
-check(sp.limit(c_of_h / h, h, 0) == kappa, "(3.12) c(h)/h -> kappa as h -> 0")
+check(sp.simplify(c_of_h.subs(h, 2 * h) - (2 * c_of_h - c_of_h ** 2)) == 0, "(3.12) chi(2h) = 2 chi(h) - chi(h)^2 under (3.11)")
+check(sp.simplify((c_of_h.subs(h, 2 * h) - 2 * c_of_h) + c_of_h ** 2) == 0, "(3.12) chi(2h) - 2 chi(h) = - chi(h)^2: the loss is not proportional to the interval")
+check(sp.series(c_of_h, h, 0, 3).removeO() == kappa * h - kappa ** 2 * h ** 2 / 2, "(3.12) chi(h) = kappa h - (kappa h)^2/2 + O(h^3)")
+check(sp.limit(c_of_h / h, h, 0) == kappa, "(3.12) chi(h)/h -> kappa as h -> 0")
 # the three readings of 'the whole heat of the interval': start, end, mean
 rho_start = 1 - c
 rho_end = 1 / (1 + c)

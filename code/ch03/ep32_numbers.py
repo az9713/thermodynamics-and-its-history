@@ -193,6 +193,7 @@ check(close(F(2, 3) / kap_mod, 1.475, 0.01), "Boerhaave's 2/3 is 1.47 times the 
 # 20 against 13.575
 check(close(F(20) / SG, 1.4733, 0.0001), "20/13.575 = 1.473")
 check(close((F(20) - SG) / SG * 100, 47.33, 0.01), "20 is 47.3 percent above 13.575")
+check(close((1 - SG / F(20)) * 100, 32.125, 0.001) and round(float((1 - SG / F(20)) * 100), 1) == 32.1, "13.575 is 32.1 percent below 20 (repair B-B1 of review B)")
 # kappa_c as the ratio of heat capacity per mass: if Boerhaave's 'distribution as bulk' held, kappa_c = 1
 check(close(kap_mod / SG, 0.0333, 0.0002), "modern capacity per mass: mercury/water = 0.0333 (Black's later idea: heat per mass)")
 

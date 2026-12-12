@@ -164,7 +164,7 @@ Licence statements come from the manifest; the JSTOR notice is repeated in each 
 - lead: Fig. 3.{n} draws Richmann's four experiments against his own mean and against Krafft's value.
 - files: fig/fig-richmann-mixtures.svg
 - alts: Left: for Experiments III to VI, bars of the observed degree minus Richmann's mean and minus Krafft's value; right: the shortfall below the mean divided by the excess over the air at 66
-- caption: **Fig. 3.{n}.** Richmann's Experiments III to VI (pp. 170 to 171). Left: the observed degree minus the plain mean of the masses ($-2$, $-4$, $-3\tfrac23$, $-2$), and minus Krafft's value with the weights 11 and 8 (+5.60, +2.63, +2.19, +3.20). Right: the shortfall of the observed degree below the mean, divided by the excess of the observed degree over the air at 66; the values lie between 0.0588 and 0.0714, and the four intervals for a half degree of error in each reading have the common part 0.0583 to 0.0694 (§3.5, (3.99)). Drawn by this book.
+- caption: **Fig. 3.{n}.** Richmann's Experiments III to VI (pp. 170 to 171). Left: the observed degree minus the plain mean of the masses ($-2$, $-4$, $-3\tfrac23$, $-2$), and minus Krafft's value with the weights 11 and 8 (+5.60, +2.63, +2.19, +3.20). Right: the shortfall of the observed degree below the mean, divided by the excess of the observed degree over the air at 66; the values lie between 0.0588 and 0.0714, and the four intervals for a half degree of error in each reading have the common part 0.0579 to 0.0700 (§3.5, (3.99)). Drawn by this book.
 
 ### fig-richmann-exp9
 - section: 3.5
@@ -184,7 +184,7 @@ Licence statements come from the manifest; the JSTOR notice is repeated in each 
 
 ### img-bordeaux
 - section: 3.6
-- after: Black was 25 or 26 years old when his thesis
+- after: Black was 25 or 26 years old in 1754
 - lead: Fig. 3.{n} shows a map of Bordeaux, where Black was born.
 - files: img/bordeaux-sduk-map-1832.jpg
 - alts: Engraved map of Bordeaux, France, with the river and the city in grey and colour

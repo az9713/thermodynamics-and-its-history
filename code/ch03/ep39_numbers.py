@@ -51,6 +51,9 @@ check(close(F(790) / 810 - 1, -0.0247, 0.0001), "A9: 790 is 2.5 percent below 81
 check(5 * 158 == 790 and 158 * 20 // 4 == 790, "A10: reading (i): 20 minutes of boiling after the 4: 158 x 20/4 = 790")
 check(158 * (20 - 4) // 4 == 632 and 790 - 158 == 632, "A10b: reading (ii): 20 minutes from the start, 16 of boiling: 158 x 16/4 = 632 = 790 - 158")
 check(close(F(632) / 810, 0.7802, 0.0001) and close(F(790) / 810, 0.9753, 0.0001), "A10c: 632/810 = 0.780; 790/810 = 0.975")
+# measurement equation (repair A-B6): tau_tot counted from the start; L_s = (212 - t0)(tau_tot - tau_1)/tau_1; heat from the start = (212 - t0) tau_tot/tau_1
+check(158 * (24) // 4 == 948 and 948 - 158 == 790, "A10d: reading (i): tau_2 = 20 from the boil, tau_tot = 24: heat from the start 158 x 24/4 = 948 = 790 + 158")
+check(F(158) * (24 - 4) / 4 == 790 and F(158) * 20 / 4 - F(158) * 16 / 4 == 158, "A10e: L_s = 158 x (tau_tot - tau_1)/tau_1: 790 for tau_tot = 24, 632 for tau_tot = 20")
 
 # ------------------------------------------------------------------------------------------------
 section("B. Wilcke (3.202 to 3.209, 3.215 to 3.217)")
@@ -110,6 +113,16 @@ print("units: mean %.3f  sample sd %.3f  standard error %.3f  min %.3f  max %.3f
 check(close(mean_u, 72.194, 0.001) and close(sd_u, 0.4543, 0.001) and close(se_u, 0.1855, 0.001), "B11: mean 72.194; sd 0.454; standard error 0.185")
 check(min(Dk.values()) == F(143, 2) and max(Dk.values()) == F(291, 4), "B12: smallest 71 1/2 (4:1), largest 72 3/4 (5:1)")
 check(F(5, 4) == max(Dk.values()) - min(Dk.values()), "B13: range 1 1/4")
+# units from the means of the typed columns (repair A-N2): unit = (k+1) x mean of the D column
+Dk_typed = {k_: (k_ + 1) * sum(tables[k_][0]) / len(tables[k_][0]) for k_ in tables}
+print("units from the typed columns:", {k_: round(float(v), 3) for k_, v in Dk_typed.items()})
+mean_t = sum(Dk_typed.values()) / 6
+sd_t = math.sqrt(sum((float(v) - float(mean_t)) ** 2 for v in Dk_typed.values()) / 5)
+se_t = sd_t / math.sqrt(6)
+print("typed units: mean %.3f sd %.3f se %.3f; (mean - 72)/se = %.2f" % (float(mean_t), sd_t, se_t, (float(mean_t) - 72) / se_t))
+check([round(float(Dk_typed[i]), 3) for i in range(1, 7)] == [72.214, 72.125, 71.7, 71.5, 72.875, 74.778], "B10b: units from the typed columns 72.214, 72.125, 71.7, 71.5, 72.875, 74.778")
+check(close(mean_t, 72.532, 0.001) and close(sd_t, 1.199, 0.001) and close(se_t, 0.489, 0.001) and round((float(mean_t) - 72) / se_t, 2) == 1.09, "B10c: typed units: mean 72.532, sd 1.199, se 0.489; 72 lies 1.09 se below")
+check(close(F(7) * sum(tables[6][0]) / 9, 74.778, 0.001), "B10d: 7 x 10.683 = 74.78 (6:1 table)")
 check(mean_u > F(72) + F(1, 6), "B14: mean 72.194 exceeds the printed '72 1/6 +' = 72.167")
 check(close(F(72) + F(1, 6), 72.1667, 0.0001), "B14b: 72 1/6 = 72.167")
 # error carried to the unit (method (a)): dU = (k+1) dx for snow = 1
@@ -150,6 +163,9 @@ mix = lambda mh, th, mc, tc: (mh * th + mc * tc) / (mh + mc)
 check(F("383.8") - F("249.8") == 134, "C1: hot water 134 oz")
 check(close(mix(F(134), F("194.6"), F("249.8") + F("4.5"), F(49)), 99.25, 0.005), "C2: Exp. 1: 99.25")
 check(close(mix(F(134), F("194.6"), F("249.8"), F(49)), 99.84, 0.01), "C3: Exp. 1 without the pan 99.84")
+pan_eff = mix(F(134), F("194.6"), F("249.8"), F(49)) - mix(F(134), F("194.6"), F("249.8") + F("4.5"), F(49))
+print("pan effect on Exp. 1: %.4f degree" % float(pan_eff))
+check(close(pan_eff, 0.6, 0.03) and 3 < F(2) / pan_eff < 3.8, "C3b: the pan moves Exp. 1 by 0.6 degree; Wilcke's 'selten bis 2 Grade' is about 3 times that (3.4)")
 check(close(mix(F("387.2") - F("196.7"), F("190.8"), F("196.7") + F("4.5"), F("48.3")), 117.60, 0.005), "C4: Exp. 2 117.60")
 check(close(mix(F("392.9") - F("131.5"), F("201.8"), F("131.5") + F("4.5"), F("47.9")), 149.13, 0.005), "C5: Exp. 3 149.13")
 mh4 = F("394.5") - 195

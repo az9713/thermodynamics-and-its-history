@@ -2120,10 +2120,10 @@ z
 " clip-path="url(#p801f1976d2)" style="fill: #a78bfa"/>
    </g>
    <g id="patch_20">
-    <path d="M 415.562554 92.493235 
-L 658.17125 92.493235 
-L 658.17125 64.399617 
-L 415.562554 64.399617 
+    <path d="M 415.562554 93.505617 
+L 658.17125 93.505617 
+L 658.17125 62.881043 
+L 415.562554 62.881043 
 z
 " clip-path="url(#p801f1976d2)" style="fill: #2dd4bf; opacity: 0.25"/>
    </g>
@@ -2417,24 +2417,24 @@ z
      <use xlink:href="#Georgia-73" x="1909.619141"/>
      <use xlink:href="#Georgia-2c" x="1952.832031"/>
     </g>
-    <!-- 0.0583 to 0.0694 -->
+    <!-- 0.0579 to 0.0700 -->
     <g style="fill: #2dd4bf" transform="translate(417.137935 42.633391) scale(0.084 -0.084)">
      <use xlink:href="#Georgia-30"/>
      <use xlink:href="#Georgia-2e" x="61.376953"/>
      <use xlink:href="#Georgia-30" x="88.330078"/>
      <use xlink:href="#Georgia-35" x="149.707031"/>
-     <use xlink:href="#Georgia-38" x="202.539062"/>
-     <use xlink:href="#Georgia-33" x="262.158203"/>
-     <use xlink:href="#Georgia-20" x="317.333984"/>
-     <use xlink:href="#Georgia-74" x="341.455078"/>
-     <use xlink:href="#Georgia-6f" x="375.976562"/>
-     <use xlink:href="#Georgia-20" x="429.882812"/>
-     <use xlink:href="#Georgia-30" x="454.003906"/>
-     <use xlink:href="#Georgia-2e" x="515.380859"/>
-     <use xlink:href="#Georgia-30" x="542.333984"/>
-     <use xlink:href="#Georgia-36" x="603.710938"/>
-     <use xlink:href="#Georgia-39" x="660.302734"/>
-     <use xlink:href="#Georgia-34" x="716.894531"/>
+     <use xlink:href="#Georgia-37" x="202.539062"/>
+     <use xlink:href="#Georgia-39" x="252.783203"/>
+     <use xlink:href="#Georgia-20" x="309.375"/>
+     <use xlink:href="#Georgia-74" x="333.496094"/>
+     <use xlink:href="#Georgia-6f" x="368.017578"/>
+     <use xlink:href="#Georgia-20" x="421.923828"/>
+     <use xlink:href="#Georgia-30" x="446.044922"/>
+     <use xlink:href="#Georgia-2e" x="507.421875"/>
+     <use xlink:href="#Georgia-30" x="534.375"/>
+     <use xlink:href="#Georgia-37" x="595.751953"/>
+     <use xlink:href="#Georgia-30" x="645.996094"/>
+     <use xlink:href="#Georgia-30" x="707.373047"/>
     </g>
    </g>
    <g id="text_34">

@@ -24,7 +24,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = ROOT / "ch03" / "fig"
 OUT.mkdir(exist_ok=True)
 EPS = [ROOT / "ch03" / f"ep3{k}.md" for k in range(1, 11)]
-CHAP = re.sub(r"<!--.*?-->", "", "\n".join(p.read_text(encoding="utf-8") for p in EPS), flags=re.S)
+CHAP = re.sub(r"<!--.*?-->", "", "\n".join(p.read_text(encoding="utf-8") for p in EPS) + "\n" + (ROOT / "ch03" / "chapter03.md").read_text(encoding="utf-8"), flags=re.S)
 BG, INK, MUTED, GRID, CARD = "#0f172a", "#cbd5e1", "#94a3b8", "#334155", "#1e293b"
 ORANGE, TEAL, VIOLET, PINK, BLUE = "#fb923c", "#2dd4bf", "#a78bfa", "#f472b6", "#60a5fa"
 plt.rcParams.update({"svg.fonttype": "path", "font.family": "serif", "font.serif": ["Georgia", "DejaVu Serif"],
@@ -272,7 +272,7 @@ save(fig, "fig-amontons-zero.svg")
 # Fig. Richmann Exps. III to VI (§E of ep35_numbers.py): observed degree against the plain mean and Krafft's weighted value.
 e35 = load("ep35_numbers")
 EX = e35.exps
-for v in ("0.0588", "0.0714", "0.0583", "0.0694", "94 2/5", "123 7/19"):
+for v in ("0.0588", "0.0714", "0.0579", "0.0700", "94 2/5", "123 7/19"):
     pass
 rows_ex = []
 for nm, a, m, b, nn, obs, p1, p2 in EX:
@@ -282,7 +282,7 @@ for nm, a, m, b, nn, obs, p1, p2 in EX:
 check([round(r[1], 3) for r in rows_ex] == [-2.0, -4.0, -3.667, -2.0], "obs - mean: -2, -4, -3 2/3, -2")
 near(rows_ex[1][2], 126 - (F(2344, 19)), 1e-9, "Exp IV obs - Krafft: 126 - 123 7/19")
 near(min(r[3] for r in rows_ex), 0.0588, 5e-5, "ratio low"); near(max(r[3] for r in rows_ex), 0.0714, 5e-5, "ratio high")
-printed("0.0588"); printed("0.0714"); printed("0.0583"); printed("0.0694")
+printed("0.0588"); printed("0.0714"); printed("0.0579"); printed("0.0700")
 fig, (a1, a2) = plt.subplots(1, 2, figsize=(11, 4.2), gridspec_kw={"width_ratios": [1.3, 1]})
 x = np.arange(4)
 a1.bar(x - 0.19, [r[1] for r in rows_ex], width=0.36, color=ORANGE, label="observed minus Richmann's mean")
@@ -293,7 +293,7 @@ for k, r in enumerate(rows_ex):
 a1.axhline(0, color=GRID, lw=1); a1.set_xticks(x); a1.set_xticklabels([f"Exp. {r[0]}" for r in rows_ex]); a1.set_ylim(-5, 8.5)
 a1.set_ylabel("degrees"); a1.legend(frameon=False, fontsize=8.6, loc="upper left"); a1.grid(axis="y", color=GRID, lw=0.5); plain(a1)
 a2.bar(x, [r[3] for r in rows_ex], color=VIOLET, width=0.5)
-a2.axhspan(0.0583, 0.0694, color=TEAL, alpha=0.25, lw=0); a2.text(-0.4, 0.078, "teal band: common part of the four intervals,\n0.0583 to 0.0694", fontsize=8.4, color=TEAL)
+a2.axhspan(0.0579, 0.0700, color=TEAL, alpha=0.25, lw=0); a2.text(-0.4, 0.078, "teal band: common part of the four intervals,\n0.0579 to 0.0700", fontsize=8.4, color=TEAL)
 for k, r in enumerate(rows_ex):
     a2.text(k, r[3] + 0.0015, f"{r[3]:.4f}", ha="center", fontsize=8.8, color=VIOLET)
 a2.set_xticks(x); a2.set_xticklabels([f"Exp. {r[0]}" for r in rows_ex]); a2.set_ylim(0, 0.092)
@@ -501,4 +501,4 @@ for s in ("left",):
     ax.spines[s].set_visible(False)
 save(fig, "fig-mixture-rules.svg")
 
-print("figures done; asserts", N_ASSERT)
+print("figures.py PASS; asserts", N_ASSERT)
