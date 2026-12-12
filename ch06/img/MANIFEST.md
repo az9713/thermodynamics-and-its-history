@@ -140,8 +140,139 @@ How to read the fields:
 - `Traité élémentaire de chimie - Lavoisier - Pl. VII Fig. 1.png`: ch05 `lavoisier-traite-1789-plate-vii-fig1.png`.
 - `Lavoisier humanexp.jpg` (drawing of the respiration experiment): ch05 `lavoisier-respiration-drawing.png` (the Commons file `Lavoisier-humanexp2.PNG`). Probably the same drawing; not compared.
 
-## Not done (named in the report, not searched in this pass)
+## Not done (state after stage W4)
 
-- Report 11.4, section 10, "Not searched or answer lost": Meusnier's airship plate; Arcueil; the title page of the *Méthode de nomenclature chimique* (1787); the title page of Muirhead 1846 and 1858; the title page of *Mém. Acad.* 1781; the query "Paulze Lavoisier sculpsit".
-- Report 11.4, "New searches" in the chapter 6 brief (`EVIDENCE.md` line 28353): Blagden (portrait, Wotton-under-Edge, Arcueil); Meusnier (portrait, Mainz 1793); Berthollet house at Arcueil; the Lunar Society; Soho House; title pages of Phil. Trans. vols 73, 74 and 75 (the DjVu first pages of vols 74 and 75 were not usable).
-- No Meusnier, Blagden or Soho House image was found in the section 10 list; the report says so.
+The items of the first list (Meusnier, Arcueil, the Méthode of 1787, Muirhead 1846, the three Phil. Trans. papers of 1783 to 1785, Soho, Blagden) were searched in stage W4: see sections I and J, and the last list of section J for what was not found. Still not found: the title page of Muirhead 1858, the title page of Mém. Acad. 1781, a public-domain portrait of Blagden or of Meusnier, Soho House, a certain image of the Lunar Society, and a plate of 1785 for the apparatus of the synthesis of water. The query "Paulze Lavoisier sculpsit" is answered by the Planche IV of section I, which carries the line "Paulze Lavoisier Sculp." (seen by eye).
+
+## I. Internet Archive scans (added in stage W4, 2026-12-12)
+
+Source: the page images of the Internet Archive item (`https://archive.org/download/ITEM/page/nN_w1200.jpg`, N counted from 0), saved to this folder at 1000 to 1600 px wide. Item records read through `https://archive.org/metadata/ITEM`. Each file was viewed by eye. Licence rule: the work is public domain by age (1783 to 1846); the record statement is given for each.
+
+### cavendish-eudiometer-1783-p106.jpg (1100 x 1601)
+- Subject: first page (p. 106) of "An Account of a New Eudiometer. By Mr. Cavendish, F. R. S.", Philosophical Transactions 73, "Read January 16, 1783" (checked by eye).
+- Date: 1783.
+- Source: https://archive.org/details/jstor-106483 (page image 1; page image 0 is the JSTOR notice page, not used).
+- Licence: public domain by age (the paper is of 1783). The Internet Archive record has no licence field; the scan is the JSTOR Early Journal Content file, whose notice allows redistribution for non-commercial purposes.
+- Caveat: the rights of the JSTOR scan for a commercial publication were not checked.
+
+### cavendish-experiments-on-air-1784-p119.jpg (1100 x 1569)
+- Subject: first page (p. 119) of "Experiments on Air. By Henry Cavendish, Esq. F. R. S. & S. A.", Philosophical Transactions 74, "Read Jan. 15, 1784" (checked by eye).
+- Date: 1784.
+- Source: https://archive.org/details/jstor-106582 (page image 1).
+- Licence: public domain by age; JSTOR Early Journal Content scan (as above).
+- Caveat: as for the file of 1783.
+
+### watt-thoughts-1784-p329.jpg (1100 x 1569)
+- Subject: first page (p. 329) of "Thoughts on the Constituent Parts of Water and of Dephlogisticated Air ..." (Watt to De Luc), Philosophical Transactions 74, "Read April 29, 1784", headed "Birmingham, November 26, 1784" (checked by eye on a crop).
+- Date: 1784.
+- Source: https://archive.org/details/jstor-106594 (page image 1).
+- Licence: public domain by age; JSTOR Early Journal Content scan (as above).
+- Caveat: the printed date "November 26, 1784" is a misdating (chapter §6.6: the letter is of 26 November 1783). The caption says so.
+
+### cavendish-experiments-on-air-1785-p372.jpg (1100 x 1603)
+- Subject: first page (p. 372) of "Experiments on Air. By Henry Cavendish, Esq. F.R.S. and A.S.", Philosophical Transactions 75, "Read June 2, 1785" (checked by eye).
+- Date: 1785.
+- Source: https://archive.org/details/jstor-106766 (page image 1).
+- Licence: public domain by age; JSTOR Early Journal Content scan (as above).
+- Caveat: as for the file of 1783.
+
+### muirhead-1846-title.jpg (1100 x 1601)
+- Subject: title page of Correspondence of the late James Watt on his discovery of the theory of the composition of water, with a letter from his son, edited by James Patrick Muirhead (London: John Murray, 1846) (checked by eye).
+- Date: 1846.
+- Holder: University of California Libraries (scan); the page carries the library stamp "Univ. of California".
+- Source: https://archive.org/details/correspondenceof00wattrich (page image 10).
+- Licence: public domain by age; the Internet Archive record says "NOT_IN_COPYRIGHT" (US).
+- Caveat: the title page of Muirhead 1858 was not found (not searched in this pass).
+
+### methode-nomenclature-1787-title.jpg (1000 x 1669)
+- Subject: title page of Méthode de nomenclature chimique, "Proposée par MM. de Morveau, Lavoisier, Berthollet, & de Fourcroy", with the new characters of Hassenfratz and Adet (Paris: Cuchet, 1787) (checked by eye).
+- Date: 1787.
+- Holder: Royal College of Physicians, London (Internet Archive contributor).
+- Source: https://archive.org/details/b2803806x (page image 8; the page images 3 to 7 are blanks, the cover and a half-title).
+- Licence: public domain by age; the record carries the Public Domain Mark 1.0.
+- Caveat: none beyond the age of the work.
+
+### lavoisier-traite-1789-tome2-pl4.jpg (1600 x 1043)
+- Subject: Planche IV of the Traité élémentaire de chimie (Paris: Cuchet, 1789), the whole plate with seventeen numbered figures of apparatus, signed "Paulze Lavoisier Sculp." in the lower right corner (checked by eye).
+- Date: 1789.
+- Holder: Francis A. Countway Library of Medicine (Internet Archive contributor); volume 2 of the Internet Archive copy.
+- Source: https://archive.org/details/traitlmentairede02lavo (page image 354). The plate numbers were found on the page images 352 to 372 (Planche IV at 354, Planche XI at 368).
+- Licence: public domain by age; the record has no rights field.
+- Caveat: the OCR of tome 1 (`traitlmentairede01lavo`) cites "planche IV, fig. 5" for the balloon of "30 pintes environ" of the experiment "Recomposition de l'eau"; the figure 5 of the plate was seen by eye to be a large balloon on a tripod with a tube through the neck. The chapter's notes say the plates were not read; the chapter has no text on this plate.
+
+## J. Wikimedia Commons, added in stage W4 (2026-12-12)
+
+Method as in the head of this file (API `LicenseShortName` = "Public domain"; thumbnail 1280 px, or the original file where it is smaller; each file viewed by eye).
+
+### meusnier-airship-1784.jpg (450 x 301)
+- Subject: airship designed by Jean-Baptiste Marie Meusnier de La Place (Commons description "French engineer and general", 1754 to 1793): a black and white drawing of a long elliptical balloon with a net, ropes and a small car.
+- Date: 1784 (Commons).
+- Artist: Meusnier (Commons attribution).
+- Holder: not stated.
+- Source: https://commons.wikimedia.org/wiki/File:Airship_designed_by_Jean-Baptiste_Marie_Meusnier_de_La_Place.jpg
+- Licence: Public domain (Commons).
+- Caveat: small file; the printed source of the drawing was not found on the record. The chapter names the balloon of 1784 and does not use it (§6.7).
+
+### meusnier-balloon-plate7-1783.jpg (1280 x 1847)
+- Subject: "Plate 7: Meusnier's observations of the hydrogen balloon, August 27, 1783 (figs. 2-6)": a plate of geometric diagrams (circles, an ellipse, triangles) with letters.
+- Date: 1783 (Commons date).
+- Artist: Faujas de Saint-Fond (Commons attribution, "cit. (Barthélemy), 1741-1819").
+- Holder: Science History Institute, through the Digital Public Library of America (record 8bd1c99caca559cc353c7f315fb93a30).
+- Source: https://commons.wikimedia.org/wiki/File:Plate_7-_Meusnier%E2%80%99s_observations_of_the_hydrogen_balloon,_August_27,_1783_%28figs._2-6%29_-_DPLA_-_8bd1c99caca559cc353c7f315fb93a30.jpg
+- Licence: Public domain (Commons).
+- Caveat: the chapter has no text on the balloon of 27 August 1783. The original is 3440 x 4965 px; this file is the 1280 px thumbnail.
+
+### arcueil-memoires-vol1-1807-title.png (1280 x 2164)
+- Subject: title page of Mémoires de Physique et de Chimie, de la Société d'Arcueil, tome premier (Paris: J. J. Bernard, M.DCCC.VII) (checked by eye).
+- Date: 1807 (on the page).
+- Artist: unknown (Commons).
+- Holder: not stated on the record.
+- Source: https://commons.wikimedia.org/wiki/File:M%C3%A9moires_de_Physique_et_de_Chimie,_de_la_Soci%C3%A9t%C3%A9_d%E2%80%99Arcueil_Titlepage_Volume_1.png
+- Licence: Public domain (Commons).
+- Caveat: the chapter has no text on the Société d'Arcueil.
+
+### arcueil-chateau-laplace-1905.jpg (1187 x 739)
+- Subject: postcard "Arcueil-Cachan. Collège Albert-le-Grand. Ancien Château Colbert de Laplace" with a handwritten message and a stamp (checked by eye).
+- Date: 1905 (Commons title and date).
+- Artist: anonymous (Commons); credit: private postcard collection.
+- Holder: not stated.
+- Source: https://commons.wikimedia.org/wiki/File:Arcueil.Coll%C3%A8ge_Albert-le-Grand.Ancien_ch%C3%A2teau_Colbert_de_Laplace.1905.jpg
+- Licence: Public domain (Commons).
+- Caveat: a view of 1905; it shows the building the card calls the former château of Laplace. No image of the house of Berthollet at Arcueil was found.
+
+### soho-eginton-1773.jpg (750 x 467)
+- Subject: "Vue des Magazins & appartenants a la Manufacture de Boulton & Fothergill Située a Soho prés de Birmingham en Angleterre", aquatint over etching, 224 x 355 mm (Commons description) (checked by eye).
+- Date: 1773.
+- Artist: Francis Eginton.
+- Holder: British Museum (Commons credit).
+- Source: https://commons.wikimedia.org/wiki/File:View_of_the_manufactory_of_Boulton_%26_Fothergill_in_Birmingham_by_Francis_Eginton_1773.jpg
+- Licence: Public domain (Commons).
+- Caveat: none beyond the age of the view (about 12 years before the visit of 1785).
+
+### soho-manufactory-1787.jpg (712 x 540)
+- Subject: "View of the Soho Manufactory near Birmingham", watercolour, exterior of the manufactory established by Matthew Boulton in Handsworth parish (Commons description) (checked by eye).
+- Date: 1787 (Commons date).
+- Artist: unknown (Commons).
+- Holder: British Library (Commons credit).
+- Source: https://commons.wikimedia.org/wiki/File:View_of_the_Soho_Manufactory_near_Birmingham.jpg
+- Licence: Public domain (Commons).
+- Caveat: the date is the Commons date and was not checked against the holder record. This is not Soho House.
+
+### blagden-royal-society-collection-4.jpg (1280 x 853)
+- Subject: open pages of handwritten manuscript of the Blagden collection at the Royal Society (Commons description: the Society holds Blagden's correspondence, papers and an 8-volume diary of 1771 to 1820).
+- Date: photographed 19 June 2014 (Commons).
+- Artist: Mike Peel, for WikiProject Royal Society, "with the kind permission of the Royal Society Library" (Commons).
+- Holder: Royal Society Library.
+- Source: https://commons.wikimedia.org/wiki/File:Royal_Society_-_Charles_Blagden_collection_4.jpg
+- Licence: Public domain (Commons licence field; the file page was not read for the licence template).
+- Caveat: the page and the date of the entry shown are not stated; the file is not shown to carry the entry of 28 November 1782. The rights of the photograph for a commercial book are not certain; remove the file if the licence template does not hold. The original is 5184 x 3456 px.
+
+## Found, checked and refused or not used (stage W4)
+
+- `File:Birmingham lunar society.png` (643 x 448): Commons licence field "Public domain", but the date is "18th century" (a template guess for about 1750) and the description comes from a film website; the engraving shows a group of men round a table in a library, and nothing on the record shows that it is the Lunar Society. Downloaded, viewed, not copied into this folder.
+- Wellcome portraits of William Withering (CC BY 4.0) and of the Lunar Society members: refused (licence). Withering is not a person of the chapter.
+- Portraits of Blagden: none found in the public domain. The Royal Society photographs of his papers are used above.
+- Soho House (Handsworth): the Commons files found are CC BY or CC BY-SA photographs; not used.
+- `File:Traité élémentaire de chimie - Lavoisier - Tom. I Pl. IV Fig. 1.jpg`: not needed; Planche IV whole is in section I.
+- The 1785 apparatus plate for the synthesis of water: no such plate was found. The nearest are Planche IV (fig. 5, the balloon of the "Recomposition de l'eau") in section I, and Planche XI of the same volume (page image 368 of `traitlmentairede02lavo`), which the OCR text ties to the combustion of alcohol ("planche XI") and was not used.
+- Title pages of Muirhead 1858 and of Mém. Acad. 1781: not found in this pass. Title pages of Phil. Trans. vols 73 to 75: the first pages of the three papers are used instead (section I).
