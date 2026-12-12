@@ -1725,6 +1725,14 @@ L 471.556862 116.9712
 z
 " clip-path="url(#pfbf32fa36b)" style="fill: #2dd4bf; opacity: 0.3"/>
    </g>
+   <g id="patch_15">
+    <path d="M 462.889423 206.784 
+L 484.350962 206.784 
+L 484.350962 7.2 
+L 462.889423 7.2 
+z
+" clip-path="url(#pfbf32fa36b)" style="fill: #94a3b8; opacity: 0.18"/>
+   </g>
    <g id="matplotlib.axis_3">
     <g id="xtick_8">
      <g id="line2d_17">
@@ -1961,7 +1969,7 @@ z
 L 473.620192 7.2 
 " clip-path="url(#pfbf32fa36b)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #94a3b8"/>
    </g>
-   <g id="patch_15">
+   <g id="patch_16">
     <path d="M 430.697115 206.784 
 L 645.3125 206.784 
 " style="fill: none; stroke: #334155; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>

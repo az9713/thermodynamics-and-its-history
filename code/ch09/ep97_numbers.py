@@ -273,6 +273,14 @@ def secE():
           sorted(n for n, v in r13.items() if v[0] != 0) == ["nitrous gas", "nitrous oxide"])
     out13 = sorted(n for n, v in r13.items() if not (v[1] <= 0 <= v[2]))
     truth("E 13-set: zero is outside the box of nitrous gas only", out13 == ["nitrous gas"])
+    # review A B3: the second set leaves out alcohol (3 carbone + hydrogen, no sulphur, difference -1.2 as in the first set)
+    alc = [c for c in COMP08 if c[0] == "alcohol"]
+    chk("E the second set has 13 entries and no alcohol (12 + 2 phosphuretted hydrogen and sulphureous acid, minus alcohol)", (len(COMP13), "alcohol" in [n for n, _ in COMP13]), (13, False))
+    r14 = test(COMP13 + alc)
+    chk("E with alcohol put back: 14 entries, 11 equal their sum", (len(r14), sorted(n for n, v in r14.items() if v[0] == 0).__len__()), (14, 11))
+    truth("E with alcohol: the 3 that differ are nitrous gas (+0.4), nitrous oxide (+0.2) and alcohol (-1.2)",
+          {n: float(v[0]) for n, v in r14.items() if v[0] != 0} == {"nitrous gas": 0.4, "nitrous oxide": 0.2, "alcohol": -1.2})
+    truth("E alcohol differs by the same -1.2 in the 12-set and in the 14-set", r12["alcohol"][0] == r14["alcohol"][0] == F("-1.2"))
     # the same sum for the matched entries, written with the bounds of the printed inputs
     chk("E the 21 entries are 6 simple, 12 matched and 3 unmatched", 6 + 12 + 3, 21)
     unmatched = sorted(set(n for n, _ in T1805) - set(n for n, _ in COMP08)

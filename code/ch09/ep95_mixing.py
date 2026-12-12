@@ -223,6 +223,10 @@ def sec_e():
         say(f"  height 3 miles, K = {K} miles: oxygen {res[K]:.2f} in 100 (printed 'nearly as 20 to 80')")
     assert tuple(round(res[K], 2) for K in (5.0, 5.2, 5.5)) == (19.44, 19.5, 19.58)
     say(f"  largest distance from 20 over the three: {20 - min(res.values()):.2f}; a sensitivity to K, which is not in the print")
+    # source of the trial values of K (modern premise): H = R T / (M g), dry air M = 0.02897 kg/mol, g = 9.807 m/s^2, R = 8.314 J/(mol K), 1 mile = 1609.344 m
+    Hmile = lambda T: 8.314 * T / (0.02897 * 9.807) / 1609.344
+    assert tuple(round(Hmile(T), 1) for T in (275, 286, 302)) == (5.0, 5.2, 5.5), [Hmile(T) for T in (275, 286, 302)]
+    say("  K = R T / (M g) = 5.0, 5.2, 5.5 miles for T = 275, 286, 302 K (modern values, an assumption of this book)")
     assert round(20 - min(res.values()), 2) == 0.56
     # SymPy: the formula of the ratio
     h, K, a, b = sp.symbols("h K a b", positive=True)

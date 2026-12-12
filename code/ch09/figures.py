@@ -119,7 +119,7 @@ check(50 * F(7, 2) == 175, "tau = 50 x 3 1/2 = 175")
 printed("$\\tau = 50 \\times 3\\tfrac12 = 175$ seconds, which is 2 minutes 55 seconds")
 def x_of(s):
     return DT * (1 - math.exp(-s / TAU))
-near(x_of(3.5), 0.990, 5e-4, "0.990"); printed("$50\\,(1 - e^{-1/50}) = 0.990$ degree")
+near(x_of(3.5), 0.990, 5e-4, "0.990"); printed("$50\\,(1 - \\mathrm{e}^{-1/50}) = 0.990$ degree")
 near(x_of(5), 1.41, 5e-3, "1.41"); printed("1.41 degrees")
 S_A = TAU * math.log(F(500, 479))
 near(S_A, 7.51, 5e-3, "7.51"); printed("7.51 seconds is 2.15 times"); near(7.51 / 3.5, 2.15, 5e-3, "2.15 times 3 1/2")
@@ -213,7 +213,8 @@ lo1, hi1 = share_bounds(F("7.8"), F("0.05"), F("21.2"), F("0.05")); lo5, hi5 = s
 near(lo1, 0.2672, 5e-5, "0.2672"); near(hi1, 0.2707, 5e-5, "0.2707"); near(lo5, 0.2090, 5e-5, "0.2090"); near(hi5, 0.2094, 5e-5, "0.2094")
 printed("the share lies between 0.2672 and 0.2707"); printed("the share lies between 0.2090 and 0.2094")
 printed("The 21 per cent of oxygen by volume that the 1805 paper gives")
-near(0.21 - hi5, 0.0006, 5e-5, "above the 1805 range by 0.0006"); printed("it is above the 1805 range by 0.0006")
+check(0.205 <= lo5 and hi5 <= 0.215, "the box 0.205 to 0.215 of the printed 21 per cent contains the 1805 bound"); near(lo1 - 0.215, 0.0522, 5e-5, "the box lies below the 1801 bound by 0.0522")
+printed("This box contains the whole 1805 range, and it lies below the 1801 range by 0.0522")
 near(lo1 - hi5, 0.058, 5e-4, "gap 0.058"); printed("the gap between them is 0.058")
 fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.0, 3.6), gridspec_kw={"width_ratios": [1.6, 1]})
 for y, idx, lab in ((2, 1, "1801 (pp. 546 to 547)"), (1, 2, "1805 (Table I, p. 256)")):
@@ -234,6 +235,7 @@ for s in ("left", "top", "right"):
 ax.grid(axis="x", color=GRID, lw=0.5)
 ax2.axvspan(lo1, hi1, ymin=0.55, ymax=0.95, color=ORANGE, alpha=0.30, lw=0); ax2.axvspan(lo5, hi5, ymin=0.05, ymax=0.45, color=TEAL, alpha=0.30, lw=0)
 ax2.plot([float(sh01)], [2], "o", color=ORANGE, ms=8, mec=BG); ax2.plot([float(sh05)], [1], "o", color=TEAL, ms=8, mec=BG)
+ax2.axvspan(0.205, 0.215, color=MUTED, alpha=0.18, lw=0)   # the box of the printed 21 per cent (half unit 0.5 per cent)
 ax2.axvline(0.21, color=MUTED, lw=1.0, ls="--")
 ax2.text(0.2105, 1.5, "21 per cent\nof the 1805 paper", fontsize=8, color=MUTED, ha="left", va="center")
 ax2.text(float(sh01) - 0.003, 2, "1801: 0.269", fontsize=8.6, color=ORANGE, ha="right", va="center")
@@ -294,7 +296,7 @@ Z_exact = 157 / (float(r_exact) - 1) - 23
 Z_round = 157 / (1.1 - 1) - 23
 Z_lin = F(149525, 325)
 near(Z_exact, 1573.43, 5e-3, "1573.43"); near(Z_round, 1547, 1e-9, "1547"); near(float(Z_lin), 460.08, 5e-3, "460.08"); check(Z_lin == F(5981, 13), "5981/13")
-for s in ("| $Z$, exact ratio | 1573.43 | 1555.38 to 1591.63 | 1000, 1321, 4, 55, 212 |", "| $Z$, ratio 1.1 taken as printed | 1547 | 1536.5 to 1557.5 | 55, 212 |",
+for s in ("| $Z$, exact ratio | 1573.43 | 1555.38 to 1591.63 | 1000 (a whole number, so it has a half unit), 1321, 4, 55, 212 |", "| $Z$, ratio 1.1 taken as printed | 1547 | 1536.5 to 1557.5 | 55, 212 |",
           "= \\frac{5981}{13} = 460.08\\ \\text{below freezing}", "The bound of the linear zero from all five printed inputs is 454.06 to 466.15", "1532°"):
     printed(s)
 import itertools

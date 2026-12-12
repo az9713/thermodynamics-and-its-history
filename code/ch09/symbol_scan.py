@@ -1,11 +1,11 @@
-"""Symbol scan of ch09/chapter09.md (adapted from code/ch08/symbol_scan.py).
+r"""Symbol scan of ch09/chapter09.md (adapted from code/ch08/symbol_scan.py).
 
 Run from ROOT: python -X utf8 code/ch09/symbol_scan.py [--inventory] [--declared]
 
 Lists every letter in the math of the sections, the problems and the solutions (HTML comments, figures and
 quotations removed) and checks N1 rule 1: each letter is declared in N2 (whole chapter) or in N6 for the
 section where it is used; a numeral or a word in the subscript names a case of a declared letter; the
-operator letters (pi, d of a differential, Delta, delta, e, i) are allowed; a script letter (mathcal A) is its
+operator letters (pi, d of a differential, Delta, delta, i) are allowed; the italic e is the force of vapour (N2) and fails when it stands as Euler's number (e^x, 1/e), which is the upright \mathrm{e} (N1 rule 8); a script letter (mathcal A) is its
 own letter (calA) and is never read as A. The letter ell is not an operator letter: it is declared in N6. With --inventory it prints,
 for each undeclared letter, the sections where it is used (the draft of N6). Prints the undeclared uses, then
 PASS or FAIL.
@@ -156,7 +156,16 @@ for row in n6.split("\n"):
         for mm in MATH.finditer(cells[1]):
             for k in tokens(mm.group(0)):
                 local[k].update(secs)
-OPS = {"\\pi", "d", "\\Delta", "\\delta", "e", "i"}
+OPS = {"\\pi", "d", "\\Delta", "\\delta", "i"}      # e is NOT an operator letter: the italic e is the force of vapour (N2); Euler's number is the upright \mathrm{e} (N1 rule 8)
+EULER = re.compile(r"(?<![A-Za-z\\])e\s*\^|1\s*/\s*e(?![A-Za-z])")      # an italic e used as Euler's number
+for m in MATH.finditer(text):
+    ln = line_of(m.start())
+    if any(a <= m.start() < b for a, b in qspans) or SEC[ln] in ("notation", "head", "not"):
+        continue
+    if EULER.search(re.sub(r"\\mathrm\s*\{e\}", " ", m.group(0))):
+        print(f"italic e as Euler's number in {SEC[ln]}, line {ln + 1}: {m.group(0)[:90]}")
+        print("FAIL")
+        sys.exit(1)
 PROB = {"problems", "solutions"}
 fails = []
 inv = defaultdict(lambda: defaultdict(int))
