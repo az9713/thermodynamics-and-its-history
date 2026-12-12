@@ -1,0 +1,48 @@
+r"""Link the archive.org item ids that the notes of ch08/chapter08.md print in backticks (adapted from code/ch05/add_links.py).
+Usage: python -X utf8 code/ch08/add_links.py [path]   (default ch08/chapter08.md; idempotent: a second run adds 0)
+
+A note is a line that starts with "[^8". In it, each `id` of the table IDS below becomes [`id`](https://archive.org/details/id),
+and each `https://archive.org/details/id` in backticks becomes a link to itself.
+Item links only. The notes print leaves (leaf = page + offset, with a different offset for each item); the viewer index
+/page/nK of the archive.org viewer is another number, and no K has been proved for these scans, so no page link is made.
+The ids are those that the 150 notes print in backticks (found with a regex over the notes; the list was printed and read, and
+each id was opened once at https://archive.org/metadata/<id>: all 10 answered with a title).
+The run asserts that every archive-like id in a note is in IDS and that no link is nested.
+Not linked on purpose: ledger ids (`6:L-V6-23` and the like), file names (`EVIDENCE.md`, `code/ch08/...`), the continuation `_0002` of
+b28777050_0001 (a suffix, not an item id), the pattern URL with <N> in the note of the page numbers (not a link to one item), and any id
+outside the notes.
+"""
+import re, sys, pathlib
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+P = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "ch08" / "chapter08.md"
+AO = "https://archive.org/details/"
+IDS = """ElementschemicaVol1Davy b22039739 bim_eighteenth-century_contributions-to-physica_1799 jstor-106929 jstor-106970 jstor-107032
+memoirofsirbenja00elli memoirslifesirh00davygoog philosophicaltra1401roya s3id13528420""".split()
+alt = "|".join(re.escape(i) for i in sorted(IDS, key=len, reverse=True))
+TICKED = re.compile(r"(?<!\[)`(" + alt + r")`(?!\]\()")
+URLTICK = re.compile(r"(?<!\[)`(" + re.escape(AO) + "(" + alt + r"))`(?!\]\()")
+def do_note(line, count):
+    def f(m):
+        count[0] += 1
+        return f"[`{m.group(1)}`]({AO}{m.group(1)})"
+    def g(m):
+        count[0] += 1
+        return f"[`{m.group(1)}`]({m.group(1)})"
+    return TICKED.sub(f, URLTICK.sub(g, line))
+src = P.read_text(encoding="utf-8")
+count = [0]
+lines = [do_note(l, count) if l.startswith("[^8") else l for l in src.split("\n")]
+P.write_text("\n".join(lines), encoding="utf-8")
+c2 = [0]
+assert [do_note(l, c2) if l.startswith("[^8") else l for l in lines] == lines and c2[0] == 0, "not idempotent"
+notes = [l for l in lines if l.startswith("[^8")]
+# every archive-like id in backticks in a note is in IDS (an id outside the table would stay unlinked)
+LIKE = re.compile(r"`((?:b\d{7,8}x?(?:_\d{4})?|bim_[a-z0-9_.\-]+|bub_gb_[A-Za-z0-9_\-]+|jstor-\d+|dli\.ernet\.\d+|BIUSante_\w+|histoiredelacad\w+|observationsetm\w+|philosophicaltra\d+roya|s3id\d+|ElementschemicaVol\w+|[A-Za-z]+\d{2}[A-Za-z]{3,}\d*(?:_\d+)?))`")
+SKIP = set()
+unknown = sorted({i for l in notes for i in LIKE.findall(l) if i not in IDS and i not in SKIP and "/" not in i and not i.endswith("md") and not i.endswith("py")})
+assert not unknown, unknown
+urls = re.findall(r"\]\(https://archive\.org/details/([^)/]+)\)", "\n".join(notes))
+assert all(u in IDS for u in urls), [u for u in urls if u not in IDS]
+assert not re.search(r"\[[^\]]*\[[^\]]*\]\(", "\n".join(notes)), "nested link"
+print(f"links added {count[0]}; item links in notes {len(urls)}; notes {len(notes)}; ids in the table {len(IDS)}")
+print("PASS")

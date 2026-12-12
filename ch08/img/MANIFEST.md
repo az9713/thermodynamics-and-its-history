@@ -1,6 +1,6 @@
 # Chapter 8 images: manifest
 
-Collected 2026-12-12 from Wikimedia Commons (API extmetadata, licence field `LicenseShortName`, then the 1280 px thumbnail, or the 1280 px class thumbnail for TIF) and from the Internet Archive (page image of the JSTOR Early Journal Content scan of Phil. Trans. 88, joined from two leaves). Lead list: `.ignore/step6/ch08/ch08-lives.md`, section 9 (images), and `CH08-PLAN.md`. Each saved file was opened with PIL after saving. Each file was viewed by eye.
+Collected 2026-12-12 from Wikimedia Commons (API extmetadata, licence field `LicenseShortName`, then the 1280 px thumbnail, or the 1280 px class thumbnail for TIF) and from the Internet Archive (the two page images of the plate of Phil. Trans. 88 from the item `philtrans03748212`, joined; the first file of this plate, from a `jstor-*` scan, was replaced on 2026-12-12). Lead list: `.ignore/step6/ch08/ch08-lives.md`, section 9 (images), and `CH08-PLAN.md`. Each saved file was opened with PIL after saving. Each file was viewed by eye.
 
 Licence rule: public domain only (PD by age, or "Public domain"). The download script refused any file whose licence field did not start with "PD" or "Public domain". No CC BY, CC BY-SA, CC0 or Wellcome file was used.
 
@@ -79,12 +79,13 @@ How to read the fields:
 
 ## D. The paper of 1798
 
-### rumford-phil-trans-88-tab-iv-1798.jpg (1939 x 1457)
-- Subject: Plate Tab. IV of Philosophical Transactions vol. 88 (1798), to the paper "An Experimental Enquiry concerning the Source of the Heat which is excited by Friction", Figs. 1 to 8 (apparatus: the boring cylinder, the box with the water and the thermometers, the drill bits m and n, and the wax-and-candle box of Fig. 4). The running head reads "Philos. Trans. MDCCXCVIII. Tab. IV. p. 102" (seen by eye). The engraver's signature is at the lower right.
+### rumford-phil-trans-88-tab-iv-1798.jpg (2400 x 1566)
+- Subject: Plate Tab. IV of Philosophical Transactions vol. 88 (1798), to the paper "An Inquiry concerning the Source of the Heat which is excited by Friction" (title of the Internet Archive record), Figs. 1 to 8 (checked by eye on the joined plate): Figs. 1 and 2, a long cylinder with a rounded end, in Fig. 2 held in a frame beside a bar m; Fig. 3, a rectangular box (letters g, h, i, k) round a rounded body, with the bar m entering at the left; Fig. 4, an open box with a slot in one side and a separate slotted piece; Figs. 5 to 8, ends of the bar m with a blunt piece n and a ring p. The running head at the upper right reads "Philos. Trans. MDCCXCVIII. Tab. IV." with a page number (the number is too small to read with certainty). The engraver's signature at the lower right was read as "Basire sc." (cursive; seen by eye, not checked against a record). The lettering of the plate was not compared with the text of the paper.
 - Date: 1798.
-- Source: Internet Archive, JSTOR Early Journal Content scan `jstor-106970`, page images `page/leaf24_w1000.jpg` and `page/leaf25_w1000.jpg`, joined into one plate.
-- Licence: public domain by age (the paper is of 1798). The Internet Archive record has no licence field; the scan is the JSTOR Early Journal Content file, whose notice allows redistribution for non-commercial purposes (as for the chapter 6 Phil. Trans. scans).
-- Caveat: the plate is a fold-out over two scan leaves. The two leaves were joined by a computer match of a 140 px strip (offset 889 px across, 0 px down; mean difference 2.1 grey levels), and the join was checked by eye; a faint seam may show. The rights of the JSTOR scan for a commercial book were not checked.
+- Source: https://archive.org/details/philtrans03748212 (Internet Archive item `philtrans03748212`, page images 23 and 24, the two halves of the fold-out plate; page image 25 is a small whole-plate view that was used only to check the join).
+- Licence: public domain by age (the paper is of 1798); the record carries licenseurl http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark 1.0) and the page images carry no use notice and no JSTOR footer. Item: Royal Society of London, Philosophical Transactions 88: 80 to 102.
+- Replaces: the first file of this name, taken from the JSTOR item `jstor-106970` (leaves 24 and 25), withdrawn 2026-12-12 under the rule that no `jstor-*` scan is used (their notice limits reuse to non-commercial purposes). The item `paper-doi-10_1098_rstl_*` of this paper was not looked at, as its page images carry a JSTOR footer.
+- Caveat: the plate is a fold-out scanned in two halves. The halves were joined at full size (4224 x 6000 px each) by a computer match: offset 3496 px across, 1 px down, a match score of 0.998 on four strips, and the seam was placed at 4050 px in the left half; the join was checked by eye on the whole plate, and a faint seam may show near Fig. 2 (right end) and the frame. The joined plate was cropped to the frame and resized to 2400 px wide (JPEG, quality 85).
 
 ## Refused and not used
 
