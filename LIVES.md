@@ -796,3 +796,5 @@ Ties with the chapter persons: **none found** (none expected). Searched: ROB pre
 
 ---
 
+
+- Correction (main agent, 2026-12-11): the letter of Black to Watt, 15 March 1780, IS found: Muirhead 1854 vol. 2 pp. 118 to 120, p. 119 checked on the page image by the plan agent (CH03-PLAN.md). The lives report line "1780 letter: not found" is wrong.
