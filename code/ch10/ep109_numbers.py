@@ -191,11 +191,11 @@ chk("Avogadro azote 13.238 against 14.007 / 1.0080 (per cent)", float(bound(lamb
 chk("Avogadro azote 13.9733 against 14.007 / 1.0080 (per cent)", float(bound(lambda a, n, h: (a / (n / h) - 1) * 100, ["13.9733", AWN, AWH])[0]), 0.56, 0.005)
 
 # ---- section 2 (§2): counts of the tests (a) to (e) -----------------------------------------------------------------------
-bodies19 = ["carbon", "sulphur", "phosphorus", "fluorium", "boron", "mercury", "iron", "manganese", "silver", "gold", "lead", "copper",
-            "tin", "antimony", "arsenic", "potassium", "sodium", "calcium", "magnesium"]
-chk("bodies of the memoir of 1814 other than oxygen, hydrogen, azote and chlorine", len(bodies19), 19)
-chk("distinct", len(set(bodies19)), 19)
-chk("with those four, bodies that carry a mass in the memoir", len(bodies19) + 4, 23)
+bodies23 = ["carbon", "sulphur", "phosphorus", "fluorium", "boron", "mercury", "iron", "manganese", "silver", "gold", "lead", "copper",
+            "tin", "antimony", "arsenic", "potassium", "sodium", "calcium", "magnesium", "barium", "strontium", "aluminium", "silicium"]
+chk("bodies of the memoir of 1814 other than oxygen, hydrogen, azote and chlorine", len(bodies23), 23)
+chk("distinct", len(set(bodies23)), 23)
+chk("with those four gases, bodies that carry a mass in the memoir (4 + 5 + 10 + 8 of §10.7)", len(bodies23) + 4, 27)
 named = ["Ampere 1814 (footnote p. 47)", "Avogadro 1821 (pp. 11 and 12: Berzelius, Ampere, Mollet)", "Berzelius to Gilbert 8 Oct. 1814"]
 chk("sources that name the hypothesis or its author: three", len(named), 3)
 not_named = ["Berzelius essay 1813-14", "Thomson System 4th and 5th editions", "Annals of Philosophy vols. 2 to 6", "Davy 1812", "Davy 1826", "Wollaston 1814"]

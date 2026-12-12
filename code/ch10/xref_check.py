@@ -117,6 +117,8 @@ def unquote(line):
 
 
 # ---------------------------------------------------------------- working names in the body
+# working-process phrases (repair of review B4): the text says what the record shows, not what the author did in the work
+PROCESS = r"first reading|second reading|\bfirst list\b|not opened again|open the scan again|made for this chapter"
 INTERNAL = re.compile(
     r"REPORT \d|CH\d\d-|[Ll]edger|LEDGER|LIVES|EVIDENCE|Annex [AB]|BOOK-DESIGN|BOOK-SPEC|main agent|this writer|the writer of this|"
     r"\bframe\b|\bFrame\b|\bFRAME\b|\bT-[A-Z]\d|\bT4-\d|\bL-[A-Z]\d|[0-9]:L-|[0-9]:T-|[0-9]:E\d|E-line|\.py\b|decision \d|page map|page-map|working list|life sheet|lives sheet|"
@@ -125,7 +127,8 @@ INTERNAL = re.compile(
     r"\b[Ee]pisodes?\b|earlier reading(?!s)|earlier pass|earlier reader|search result|search tool|re-open|not re-read|re-read|chapter list|list of chapters|"
     r"\.md\b|\bch\d\d-|Where the record|[Tt]his writer|\bthe [A-Z][a-z]+ (?:report|sources)\b|report of the [A-Z][a-z]+ sources|\bsources, IMG|"
     r"\bdesign 3\.\d|\bDesign 3\.\d|main session|\bFIX\b|\bTODO\b|\bSymPy script\b|\bsaved script\b|"
-    r"\bthe worker\b|[Ss]tep 6|S6[abc]|\bI (?:did|do|could|cannot|can|read|use|give|divide|have|found|find|write|take|saw|see|note|call|checked|record|trace|rebuild|set|shall)\b|known to me|\bme\b|\bmy\b|\bmine\b")
+    r"\bthe worker\b|[Ss]tep 6|S6[abc]|\bI (?:did|do|could|cannot|can|read|use|give|divide|have|found|find|write|take|saw|see|note|call|checked|record|trace|rebuild|set|shall)\b|known to me|\bme\b|\bmy\b|\bmine\b|"
+    + PROCESS)
 n_quote_skipped = 0
 for i, line in enumerate(nocom.split("\n"), 1):
     if line.startswith("[^") or line.lstrip().startswith(("<figure", "<img", "<figcaption", "</fig", "<div")):
@@ -140,6 +143,9 @@ for i, line in enumerate(nocom.split("\n"), 1):
     for m in INTERNAL.finditer(u):
         ctx = u[max(0, m.start() - 40):m.end() + 30]
         fails.append(f"internal citation in body [{m.group(0)}], line {i}: ...{ctx}...")
+    uq = QUOTE.sub("Q", line)
+    for m in re.finditer(r"[,;:]\s*\.(?!\d)", uq):
+        fails.append(f"stray punctuation in body [{m.group(0)}], line {i}: ...{uq[max(0, m.start() - 40):m.end() + 30]}...")
 
 # ---------------------------------------------------------------- the notes
 NOTE_INTERNAL = re.compile(
@@ -147,7 +153,8 @@ NOTE_INTERNAL = re.compile(
     r"\bExa\b|\bagents?\b|task file|\bplan wrote|\bplan's|\bthe plan\b|\bThe plan\b|\bPLAN\b|lives report|lives sheet|life sheet|this stage|previous stage|in this session|an earlier session|"
     r"\b[Ee]pisodes?\b|this task|earlier reading|earlier reader|earlier pass|re-opened|re-open|re-read|chapter list|list of chapters|HANDOFF|CHAPTER-LIST|"
     r"\.md\b|\.py\b|\bch\d\d-|\bPART\b|\bPart \d|\bscript\b|(?<![\w:])T-\d+|[0-9]:lives|[Tt]his writer|[A-Z][a-z]+ report of the|the [A-Z][a-z]+ report\b|[A-Z][a-z]+ sources\b|\bsources, IMG|earlier record|"
-    r"earlier work on|main session|\bW2\b|\bthe brief\b|\bthe frame\b|\bFIX\b|\bSymPy script\b|\bsaved script\b|[Ss]tep 6|S6[abc]|\bI (?:did|do|could|cannot|can|read|use|give|divide|have|found|find|write|take|saw|see|note|call|checked|record|trace|rebuild|set|shall)\b|known to me|\bme\b|\bmy\b|\bmine\b")
+    r"earlier work on|main session|\bW2\b|\bthe brief\b|\bthe frame\b|\bFIX\b|\bSymPy script\b|\bsaved script\b|[Ss]tep 6|S6[abc]|\bI (?:did|do|could|cannot|can|read|use|give|divide|have|found|find|write|take|saw|see|note|call|checked|record|trace|rebuild|set|shall)\b|known to me|\bme\b|\bmy\b|\bmine\b|"
+    + PROCESS)
 NOTE_TYPE = re.compile(r"\b[Tt]ypes? [DRH]\b|\b[Tt]ypes?: [DRH]\b|Not a claim about the past")
 n_notes = 0
 for i, line in enumerate(nocom.split("\n"), 1):

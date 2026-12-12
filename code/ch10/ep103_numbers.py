@@ -123,8 +123,9 @@ def sec_c():
     # step 8: 250 hydrogen need 125 oxygen against 120
     chk("C 250 hydrogen need 125 oxygen", F(250, 2), 125)
     chk("C 125 - 120 = 5, 4.0 per cent of 125", (125 - 120, float(F(5, 125) * 100)), (5, 4.0), 1e-9)
-    c, lo, hi = bound(lambda a, b: a - b, ["125", "120"])
-    chk("C the difference 5 with both numbers at their half-unit", (float(lo), float(hi)), (4.0, 6.0))
+    c, lo, hi = bound(lambda h, b: h / 2 - b, ["250", "120"])
+    chk("C the difference 250/2 - 120 with both printed numbers at their half-unit", (float(lo), float(hi)), (4.25, 5.75))
+    chk("C that difference in per cent of 125", (round(float(lo) / 125 * 100, 1), round(float(hi) / 125 * 100, 1)), (3.4, 4.6))
     # step 5: Davy's weights converted by Dalton (112) and by the memoir's densities
     conv = lambda wn, wo, o, n: 100 * (wo / o) / (wn / n)
     c, lo, hi = prec_all("C 112 with Dalton's densities 1.10 and 0.97", "112", conv, ["44.05", "55.95", "1.10", "0.97"], "HD")
