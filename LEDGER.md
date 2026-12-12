@@ -10219,3 +10219,1478 @@ Notes: (1) The 1807 column rests on a transcription (SEC); the 1810 column is IM
 | Compounds | no composition printed; no source printed | composition printed on p. 219 and weights by sum (17 of 17 equal); the analyses: "In the sequel, the facts and experiments from which these conclusions are derived, will be detailed" (p. 216): none printed in Part I | compositions: numbers fit the rule (3.2); sources: only the notebook entry of 22 Dec. 1803 for nitrogen oxides ("Davy's expts") | analyses of water, ammonia and the oxides named as "analysis" without author in the lines read; nitrous gas and air numbers 36 and 72 cited to Dalton and "Phil. Mag. xxiii. 351" |
 So: **in the two printed tables of Dalton (1805, 1808, Part I) no source of data is printed for any number**; the sources are in the notebook of 1803 (as R&H print it: Lavoisier, Austin, Berthollet, Chenevix, Thenard, Fourcroy, Davy 1800) and in Thomson 1807 (the analyses of water and ammonia, anonymous). R&H p. 84 to 85 also say that Dalton "adopted" Gay-Lussac and Humboldt's analysis of water (87.4 : 12.6, 6.93 : 1) at "New System i. 274" (this page is in Part II, 1810: **not read**; class H). 87.4/12.6 = 6.937 (agent's computation).
 
+---
+
+# Chapter 10, "Volumes and molecules" (1805 to 1826)
+
+Copied by script (`code/ch10/ch10_copy_step6.py`), word for word, from the four step 6 reports (`EVIDENCE.md` Part 15). Cite a row of this chapter as `10:L-G10-1`, `10:L-A10-1`, `10:L-R10-1`, `10:L-V10-1`.
+
+## Marks of the S6c agent (chapter 10; written by the integration agent, not by a step 6 agent)
+
+1. **What the S6c agent compared on the page image (5 items; all agree with the reports).** Scratch folder `~/AppData/Local/Temp/claude/s/ch10/s6c/`. (a) A number: Avogadro 1811, p. 59 (IA `bub_gb_MxgTAAAAQAAJ`, leaf 64; leaf = page + 5): "les nombres 1,10359 et 0,07321 ... elle sera à celle-ci comme 15,074 à 1" (L-A10, section 5.2 of the avogadro report). (b) A number that is a misprint: p. 65 (leaf 70): the Journal prints "92,02 d'oxigène sur 100 de soufre ... au lieu de 92 (1)" where the computation gives 95,02 (L-A10-15; the S6c agent did not re-read the "13 + 5" of p. 64). (c) A quote: p. 59: "M. Dalton, à la vérité, a proposé une hypothèse directement contraire à cet égard" (L-A10-4). (d) A date: Arcueil tome 2, p. 207 (IA `bub_gb_Nl87AAAAcAAJ_2`, leaf 216; leaf = page + 9): "Lu à la Société Philomatique, le 31 décembre 1808." (L-G10-1). (e) A tie quote: Berthollet to Berzelius, *Jac. Berzelius Bref* 1:1, p. 9 (Commons `Berzelius_Bref_1.djvu`, page 10 of the file; fetched with `thumb.php?f=...&p=10&w=960`; the `page=` parameter of `Special:Redirect` returned the plate): "les deux premiers volumes des mémoires d'une Société qui se réunit chez moi à Arcueil", and the date line "28 7bre 1810" (E52; "7bre" is September; a Friday). Not re-read: the footnote of p. 47 of Ampère's letter (the Commons PDF of 58 MB was not downloaded), the "13 + 5" of p. 64, the plates of Faraday's journal.
+2. **The reading date of the memoir (decision).** 31 Dec. 1808 is printed in the first printing (image, mark 1d). The lives report (Part D) labels it SEC (from a dictionary of science) and "date only"; the image reading of the volumes report supersedes that label. The place is the Société philomathique, **not the Institut**. Chapter 9 (mark 11 of its ledger) records that the pattern "Institut readings are Mondays" fails for 31 Dec. 1808, a Saturday; the failure is explained by the body: the pattern was never a claim about the Société philomathique. The habit of the Société (sittings on Saturdays) is **not found** in any page read. The abstract in the Nouveau Bulletin (N°. 18, March 1809) prints "31 décembre 1809", a misprint for 1808 in a number dated March 1809 (L-G10-13).
+3. **The modern masses of the avogadro report (decision; the main agent's note).** The report (section 9 (c), flag 8 of its summary, and `numbers6.py`) compared Avogadro's masses with "modern atomic weights" that the agent took from memory (H 1.008, O 15.999, N 14.007). The S6c agent recomputed the comparison from a stated table: the conventional values of the IUPAC abridged table "Atomic Weights of the Elements 2023" (CIAAW; https://iupac.qmul.ac.uk/AtWt/; read on 2026-12-12; H 1.0080(2), N 14.007(1), O 15.999(1), Cl 35.45(1)) in `code/ch10/ch10_modern_masses.py` (prints PASS). Result [comparison by this book]: the seven printed masses of molecules in the unit "one molecule of hydrogen gas = 1" are **3.9 to 5.0 per cent below** the modern molecular masses (oxygen -5.03, azote -4.73, water -4.47, ammonia -3.89, nitrous gas -4.89, oxide of azote -4.84, oxymuriatic gas -4.06 per cent); the report's "4.5 to 5.0" covered three of the seven. The ratios among gases other than hydrogen agree better (O2/N2 -0.31 per cent; O2/H2O -0.59 per cent), which fits one low factor on the hydrogen unit; this is an inference from the pattern, not a measurement, and the modern density of hydrogen against air was **not** recomputed (the report's "about 0.0695" was a recollection and is dropped). The formulae H2, O2, N2, Cl2 are modern knowledge, not Avogadro's. Dalton 1808 (atom ratios): oxygen 7 against 15.872 is -55.9 per cent, azote 5 against 13.896 is -64.0 per cent. Metals (mercury 181, iron 94) are not compared: they rest on assumed numbers of molecules.
+4. **"1819" in the chapter entry (decision; the main agent's note).** The paper that the entry means was read at Turin on Wednesday 14 Feb. 1821 (p. 1, image; L-R10-29). "1819" is not found as a date of that paper (L-R10-35); it fits the Dulong and Petit memoir (read on Monday 12 Apr. 1819; chapter 12), a memoir of Berzelius of May 1819 and the Essai of Berzelius that the paper of 1821 cites, and an Avogadro paper in a journal of Pavia (6th bimestre 1819). The entry is changed by a "Corrected by step 6" line. 14 Feb. 1821 is 674 days after 12 Apr. 1819 (asserted by the copy script).
+5. **Two dates that the reports state in two forms (kept, none chosen silently).** (a) Avogadro's second memoir: Guareschi says January 1814, Avogadro in 1843 says February 1814. The later report read the head of the memoir (image, p. 131): "Communiqué à M. Delamétherie, en janvier 1814", printed in the number "FÉVRIER an 1814"; both statements are true of different acts (sent in January, printed in February). (b) The essay of 1811 is in the number "JUILLET an 1811" (pp. 1 to 80 of tome LXXIII); the OCR "AOUT an 1811" is the head of the next article (p. 81, Davy). No day of the month is printed for either. The lives report also records: appointment at Vercelli 7 Oct. or 7 Nov. 1809; suppression of the chair 23/24 or 31 July 1822 (the decree, image: 24 July; "ieri" is 23 July, a Tuesday); Plana's birth (three values); Gay-Lussac's chair (14 Apr., 11 May 1809 or 1808); Ampère's chair at the Collège de France (1824 or 1826); Botto's notice (1857 p. 475 or 1858 p. 479); Avogadro's birth: baptism act "natus pridie" of 10 Aug. 1776 = 9 Aug. 1776 (a Friday; image), Avogadro's own "9 June" in Poggendorff.
+6. **The tie of Dalton and Gay-Lussac, 1808 to 1810 (lives report E61 "to be taken from the volumes report"; class decision).** Two judgements in print, in two directions, and no act of one man toward the other: Gay-Lussac's memoir names Dalton at pp. 209, 210 and 231 (footnote p. 209: Dalton's researches "n'ont point de rapport avec les miennes"; "ingénieuse" p. 231; "elle n'est pas entièrement exacte" p. 210; volumes report 2.7, names in the memoir; no ledger row of its own); Dalton's Part II (preface Nov. 1810, OCR) calls the 1805 paper of Humboldt and Gay-Lussac "perfectly satisfactory" (pp. 274 to 275, image; L-G10-7) and, in the appendix pp. 555 to 559, names Gay-Lussac and rejects the rule as exact (L-G10-8); 24 places in the OCR name Gay-Lussac, 8 of them on water, densities or volumes (volumes report 5.2). The two men never wrote to each other in the record (chapter 9: the first personal contact found is 8, 14 and 15 July 1822). Between the two prints stands a gift: Berthollet sent the Arcueil volumes to Dalton in autumn 1809 (chapter 9, row D37; Dalton's footnote at Part II p. 353 names the volume and not the giver; L-G10-11). The tie rests on that gift and on Dalton's letter of 11 Dec. 1809 only. The book does not write that Dalton "answered" Gay-Lussac: Part II names the hypothesis of equal measures and Gay-Lussac's numbers (p. 556: "Gay Lussac could not but see (page 188, Part 1. of this work) that a similar hypothesis had been entertained by me", image in the manifest of `ch10/img/`) and cites no page of the memoir.
+7. **Gay-Lussac and Berthollet at Arcueil (the visitor tie of the entry; class decision).** Documents of the time: three printed lists of the Society (1807 and 1809 images, 1817 OCR) with both names; Berthollet's own letter of 28 Sept. 1810 that the Society "se réunit chez moi à Arcueil" (mark 1e); the preface of tome 1 (9 July 1807, signed "Arcueil, 9 juillet 1807"): the Society meets "tous les 15 jours". No letter between the two men was found. "They were friends at Arcueil" is type R only (Arago 1852; Cuvier 1824 on the host). The sentence the book may write: "Gay-Lussac and Berthollet met at Arcueil" (type D). Berthollet's own Introduction to the French Thomson (1809, OCR) says "attention circonspecte" and "examen attentif" of Dalton's hypothesis; the memoir says Berthollet "l'a déjà fortement combattue" (pp. 209 to 210): the memoir describes Berthollet as more hostile than the Introduction is (L-G10-14). The "D36" statement (Thomson to Dalton, 13 Nov. 1809: the memoir is "entirely favourable" and "respect for Berthollet induces him to speak cautiously") is half supported: "très-favorables à cette théorie" p. 231 against "n'est pas entièrement exacte" p. 210; the motive is not in the memoir.
+8. **Equal numbers of particles (decision).** No sentence of the memoir of 1808 or of its abstract says that equal volumes of gases hold equal numbers of molecules or atoms (pp. 207 to 234 read on the images; "atome" is Dalton's word only; no "particule"). Dalton's Part II p. 556 states the inference as a condition ("if it could be proved that all elastic fluids have the same number of atoms in the same volume"). Avogadro's essay of 1811 states it as "l'hypothèse qui se présente la première ... et qui paroît même la seule admissible" (p. 58; image) and never uses the words "atome" or "particule". The book writes "Gay-Lussac did not draw the inference in print" with the sentence "none printed, in the pages read".
+9. **Avogadro's words (decision).** The essay prints no definition of "molécule intégrante", "molécule constituante" or "molécule élémentaire"; the senses are set by use (avogadro report Table B). The editors differ: Ostwald's Klassiker 1889 note 4 equates the "intégrantes" with atoms; the Alembic Club Reprint 1893 equates the "élémentaires" with atoms and the "intégrantes" with molecules, which the sentences of the essay support. The word "partage" (division) is set at pp. 60 to 62, not at p. 76 (one use there). The essay says "notre hypothèse"; the name "Avogadro's hypothesis" is first met in a print as the title of Nernst's book of 1893, second hand through Guareschi (L-A10, section 9 (e)). The book does not write that Avogadro "distinguished the atom from the molecule" in those words: the essay says "molécule" for all of them.
+10. **Priority (decision).** No claim of priority is made between Ampère and Avogadro: Ampère's footnote (Annales de chimie 90, p. 47: "Depuis la rédaction de mon Mémoire, j'ai appris que M. Avogrado avait fait de cette dernière idée la base d'un travail", image by the later agent) says he learned of Avogadro's work after he wrote; Avogadro repeats it in 1821 ("ainsi qu'il le dit, avant de connaître mes mémoires", Memorie 26, p. 12). Both rest on Ampère's word; the date of writing is not printed (the letter is undated; the volume is dated 30 Apr. 1814, a Saturday; Ampère wrote to Pictet on 3 Sept. 1814 that the manuscript was in Berthollet's hands). Ampère's letter prints no weight and no density (the only weights are the potash figures, p. 77), so "Ampère's table" does not exist. Avogadro's memoir of 1814 does not name Ampère (OCR of pp. 131 to 156; images of 6 pages); Avogadro's 1814 numbers and Berzelius's table of May 1814 agree to 0.03 to 3.1 per cent after rescaling (phosphorus 26 per cent: FLAG), and Berzelius names neither Avogadro nor Ampère in the instalments read. Whether Berzelius used Avogadro's numbers is not decided by a document.
+11. **Avogadro's hypothesis was "ignored" (decision).** Not shown by the essay. In what the agents read, the first citation by another person is Ampère's note of 1814; Avogadro cites himself in 1827, 1832 and 1843 (Guareschi, second hand); Guareschi (1911, type H) says later writers cited Ampère in preference; Cuvier's report after 6 Nov. 1822 names Proust, Dalton, Wollaston and Gay-Lussac and not Avogadro (L-V10-18; OCR). Searches for the name in nine OCR volumes of Thomson (4th and 5th editions), in the Annals of Philosophy 1813 to 1815, in Davy 1812 and 1826 and in Bruhns vol. 1 found none. These are searches in OCR text: they find the name, not a description of the hypothesis without it. The book writes "not noticed in the sources read", not "ignored for fifty years".
+12. **Avogadro's chair (decision).** The decree of 24 July 1822 (image) suppresses four chairs (palaeography, archaeology, sublime physics, public economy) and gives no reason; the usual story "he lost the chair because he supported the revolution of 1821" is not supported by any document read (Guareschi 1911, type H: "causa i moti del 1821"; Chiò 1857, type R; no act of Avogadro in the rising is printed). The decree founding the chair of sublime physics at Turin is of 6 Nov. 1820 (a Monday; the lives report, Part D); the rising began on 8 or 10 Mar. 1821 (two values); the pension named in the decree is 600 lire a year against 300 lire in the letter of 18 Sept. 1819 (not reconciled).
+13. **Images.** `ch10/img/` holds 13 files and `ch10/img/MANIFEST.md` (commit 07f0238). The manifest supersedes the lives report Part G in three places: the British Museum file `Gay-Lussac (BM 1954,1103.426.30).jpg` (IM16) is **excluded** (its permission field says CC BY-NC-SA 4.0, though the Commons template says "Public domain"); the DPLA portrait of Avogadro (IM3) is excluded until a date is found; the Delpech lithograph is used from Library of Congress (`Gaylussac_2.jpg`). Google Books scans are allowed (PIPELINE W1b rule of 2026-12-12: the note is a request, not a licence; prefer a non-Google scan when one exists). No Gallica or BnF file is used: the Commons PDF of Annales de chimie 90 is a scan of the Gallica copy and is **not** used as an image (page images of Ampère's letter are for reading only); the Commons file `Berzelius_Bref_1.djvu` is from the BnF copy: do not use its pages as images. No archive.org `jstor-*` page scans.
+14. **Rows that repeat a row of this chapter, or an earlier chapter.** The S6c agent scanned `LEDGER.md` for Avogadro (1 line: the tie E25 of chapter 9, "no contact"), Ampère, Berzelius, Berthollet, Arcueil, Humboldt and 1808. No row of chapters 3 to 9 repeats a row of chapter 10 by claim. Reuse by reference: Gay-Lussac's life to 1808 (`9:L-V9-16` to `9:L-V9-22`; rows G1 to G29 of `ch09-lives.md`); the Humboldt and Gay-Lussac journey of 1805 (G10, G11); Dalton's table and Plate IV (`ch09-table.md`; the rival-sets table of the later report uses them); Thomson to Dalton, 13 Nov. 1809 (D36) and the gift of the Arcueil volumes (D37); Dalton and Gay-Lussac in Paris, July 1822 (`9:` E13, E16); Davy (`ch08-lives.md`); Berthollet (`ch06-lives.md`). Ties of chapter 9 that this chapter now covers: E14 (Dalton and Gay-Lussac, 1808 to 1810: mark 6), E24 (Dalton and Berzelius: still chapter 12), E25 (Dalton and Avogadro: no contact found in the reports of this chapter either), E33 (Gay-Lussac and Ampère: E46 of the lives report). Inside chapter 10: L-A10-3 and L-G10-1 (the memoir of 1808 as the premise of the essay); L-A10-15 and the avogadro table A (misprints); L-R10-10 and the lives row E3 (Ampère's note naming Avogadro); L-R10-35 and mark 4 (the date 1819).
+15. **Not done by the S6c agent.** No page image was read beyond the five items of mark 1. No new search for Gay-Lussac's reply to Dalton, for the Annales de chimie tome 53, for the Berzelius Essai of 1819, for the later letters of Berthollet and Berzelius, for the third volume of Arcueil beyond the reports, or for the civil record of Gay-Lussac. The reports' OCR-only statements are labelled as the agents labelled them. Git Bash refused the first command of this session (the set-up before each command takes up the limit of the shell, as in chapters 8 and 9); PowerShell and Python were used. No result depends on the failure.
+
+
+## Rows from the volumes report (prefix L-G10; lines with bars: no.; item; what the row says; source and page; label)
+
+L-G10-1 | memoir of Gay-Lussac: reading and print | "Lu à la Société Philomatique, le 31 décembre 1808."; Arcueil tome 2 (M. DCCC. IX), pp. 207-234; footnote p. 217 on the water of muriatic gas; list of members dated 7 June 1809 | tome 2 p. 207 and p. 217 | IMG
+L-G10-2 | the statement of the rule | p. 208 "rapports très-simples"; p. 218 "1 à 1, de 1 à 2, ou de 1 à 3"; p. 233 "1 ou 2 ou au plus 3"; 16 pairs of volumes: about 12 printed as whole-number ratios and 6 with a deviation (rows 7, 8, 9, 12, 14, 15; row 12 is counted in both, as admitted and as converted; PART 2 2.3); no temperature, pressure or purity printed | pp. 208, 218, 233; table of PART 2 | IMG
+L-G10-3 | water ratio by volume measured | 100 O : 199.89 H (from 99.6 : 199.1) | J. de physique 60 (Pluviôse an 13 = Jan.-Feb. 1805) p. 147 | IMG
+L-G10-4 | weights of water, corrected for water vapour | 87.41 : 12.59 against 85.662 : 14.338 | same, p. 149 | IMG
+L-G10-5 | reading date of the paper | 1 pluviôse an 13 (21 Jan. 1805), first class of the Institut | same, p. 129 | IMG
+L-G10-6 | Part II 1810 title page, imprint, dedication | A NEW SYSTEM OF CHEMICAL PHILOSOPHY. PART II. Manchester, Russell & Allen, for R. Bickerstaff, London, 1810; dedicated to Davy and Henry | OCR (two copies), IMG not read | preface "Nov. 1810" OCR
+L-G10-7 | Dalton p. 275: use and judgement on the 1805 paper | "Their reasoning appears to me perfectly satisfactory"; 87.4 : 12.6 = "7 to 1 nearly" | Part II p. 274-275 | IMG
+L-G10-8 | Dalton p. 556 to 559: rejection of the rule | "gases do not unite in equal or exact measures in any one instance"; 1.97 H to 1 O; the link to atoms stated as "if it could be proved" | Part II pp. 555-559 | IMG (556, 557, 559), OCR (555, 558)
+L-G10-9 | Dalton p. 557: Gay-Lussac's 108.9 against 112 | 44.05 N : 55.95 O -> 111.54 (memoir densities) or 112.00 (Dalton's densities); 108.9 not reproduced | script `dalton1810_check.py` | IMG
+L-G10-10 | Table 1 and Table 2 (p. 560) | 16 gases + air; 17 compounds; hydrogen 1, oxygen 7, azote 5; atoms per volume H 1000, O 2000; Table 2 prints 4 of 11 exact simple ratios | Part II p. 560 | IMG
+L-G10-11 | Dalton p. 353 footnote: receipt of Arcueil tome 2 | names the volume and Berthollet's paper (p. 53), not the giver | Part II p. 353 | OCR
+L-G10-12 | Alembic No. 4 against the first printing | identical text pp. 555-559; omits 4 page cross-references, the last paragraph and the tables | `alembic_diff.py` | OCR
+L-G10-13 | abstract of the memoir | Bulletin N°. 18, March 1809, pp. 298-301; "(Lu par extrait ..., le 31 décembre 1809.)" misprint; no signer; no Dalton; oxymuriatic acid 2 : 1 against 3 : 1 in the memoir | Nouveau Bulletin tome 1, p. 298 | IMG
+L-G10-14 | Berthollet on Dalton in the French Thomson | "hypothèse ingénieuse de Dalton"; "attention circonspecte"; no statement on volumes; footnote to Statique chimique tome 1 sect. V | Système de chimie tome 1, Introduction pp. ~31-37 | OCR
+L-G10-15 | Berthollet 1803: fixed proportions and contraction | "l'ammoniaque a des proportions constantes ... le gaz nitreux ... faible contraction" | Statique chimique tome 1, p. ~368-369 | OCR
+L-G10-16 | Dalton Part I on numbers of particles | "No two elastic fluids, probably, ... have the same number of particles, either in the same volume or the same weight" (p. 71); "no two species agree in the size of their particles" (p. 188); the date of publication within 1808 is not shown | New System Part I, pp. 71 and 188 | OCR
+
+## Rows from the avogadro report (prefix L-A10)
+
+### L-A10-1
+- claim: The essay was printed in the July 1811 number of the Journal de physique, tome LXXIII, at pp. 58 to 76.
+- class: date
+- source: Delamétherie (ed.), *Journal de physique, de chimie, d'histoire naturelle et des arts*, tome LXXIII, cahier "JUILLET an 1811", Paris, Courcier; table of the cahier p. 80; first printing.
+- type: D
+- quote: "Essai d'une manière de déterminer les masses relatives des molécules élémentaires des corps et les proportions selon lesquelles elles entrent dans ces combinaisons; par A. Avogadro. 58" (table, p. 80); foot signature "Tome LXXIII. JUILLET an 1811." (pp. 65, 73).
+- translation: "Essay on a manner of determining the relative masses of the elementary molecules of bodies and the proportions according to which they enter into these combinations; by A. Avogadro. 58" (translation by the agent)
+- edition opened: IA `bub_gb_MxgTAAAAQAAJ` leaves 63 to 81 and 85; ND PDF; IMG
+- note: no day is printed. The OCR "AOUT an 1811" belongs to the next article (p. 81).
+
+### L-A10-2
+- claim: The essay prints no date of writing, no date of reading, no place and no addressee.
+- class: date
+- source: same, pp. 58 to 76.
+- type: D
+- quote: quote not obtained (absence on all 19 pages: the head p. 58 reads only title and "PAR A. AVOGADRO."; the last page ends with the sentence on Berthollet).
+- translation: n/a
+- edition opened: ND PDF, IA leaves 63 to 81; IMG
+- note: a place (Turin) is an inference from other documents, not from this essay.
+
+### L-A10-3
+- claim: The essay takes its premise from Gay-Lussac's memoir in the Mémoires d'Arcueil, tome II (use of work).
+- class: tie (use of work; not a tie in the sense of acts in two directions)
+- source: Avogadro, *Essai ...*, p. 58.
+- type: D
+- quote: "M. Gay-Lussac a fait voir dans un Mémoire intéressant (Mémoires de la Société d'Arcueil, tome II) que les combinaisons des gaz entre eux se font toujours selon des rapports très-simples en volume"
+- translation: "M. Gay-Lussac showed in an interesting memoir ... that the combinations of gases with one another always take place in very simple ratios by volume" (translation by the agent)
+- edition opened: IA leaf 63; IMG
+- note: no page of the memoir is given. The densities and proportions that the essay uses are at tome II pp. 252 to 253 (section 6.2).
+
+### L-A10-4
+- claim: Avogadro names Dalton's hypothesis on caloric and calls it "directement contraire" to his own, without a citation.
+- class: tie (judgement in print)
+- source: Avogadro, *Essai ...*, p. 59.
+- type: D
+- quote: "M. Dalton, à la vérité, a proposé une hypothèse directement contraire à cet égard, savoir, que la quantité de calorique soit toujours la même pour les molécules d'un corps quelconque à l'état de gaz"
+- translation: "M. Dalton, it is true, has proposed a hypothesis directly contrary in this respect, namely that the quantity of caloric is always the same for the molecules of any body whatever in the state of gas" (translation by the agent)
+- edition opened: IA leaf 64; IMG
+- note: this is the only place where the essay names a hypothesis of Dalton by its content; it settles the flag at `EVIDENCE.md` line 81.
+
+### L-A10-5
+- claim: Avogadro judges at the end of the essay that his hypothesis is "au fond" the system of Dalton with a new means of precision.
+- class: tie (judgement in print)
+- source: Avogadro, *Essai ...*, p. 76 (section VIII).
+- type: D
+- quote: "Cet accord dépose en faveur de notre hypothèse, qui n'est au fond que le système de Dalton, muni d'un nouveau moyen de précision par la liaison que nous y avons trouvée avec le fait général établi par M. Gay-Lussac."
+- translation: "This agreement bears witness in favour of our hypothesis, which is at bottom only the system of Dalton, provided with a new means of precision by the link that we have found between it and the general fact established by M. Gay-Lussac." (translation by the agent)
+- edition opened: IA leaf 81; ND p. 19; IMG
+- note: no answer of Dalton found in this task. The same page claims "beaucoup de points d'accord entre nos résultats particuliers et ceux de Dalton".
+
+### L-A10-6
+- claim: Avogadro uses Dalton's ideas as Thomson set them out, not Dalton's own text.
+- class: tie (use of work)
+- source: Avogadro, *Essai ...*, p. 62, footnote (a).
+- type: D
+- quote: "Dans ce qui suit, je me servirai de l'exposition des idées de Dalton, que Thomson nous a donnée dans son Système de Chimie."
+- translation: "In what follows I shall use the exposition of Dalton's ideas that Thomson has given us in his System of Chemistry." (translation by the agent)
+- edition opened: IA leaf 67; Guareschi OCR (same words); IMG
+- note: the Dalton numbers of the essay (6 for oxygen at p. 62, 7 for water at p. 63) are those of this exposition, not the 1808 table of chapter 9.
+
+### L-A10-7
+- claim: The text of p. 65 was written before Avogadro had seen Davy's memoir on oxymuriatic acid; the footnote was added after he read it.
+- class: date
+- source: Avogadro, *Essai ...*, p. 65, footnote (a); Davy's memoir in the Journal, August 1811, p. 81.
+- type: D
+- quote: "Ceci étoit écrit avant que j'eusse vu le Mémoire de M. Davy sur l'acide oxi-muriatique qui contient aussi de nouvelles expériences sur le soufre et le phosphore."; head of the August number: "Lu à la Société Royale de Londres, le 21 février 1811; Tiré des Transactions Philosophiques; Traduit par le Professeur De la Rive".
+- translation: "This was written before I had seen M. Davy's memoir on oxymuriatic acid, which also contains new experiments on sulphur and phosphorus." (translation by the agent)
+- edition opened: IA leaves 70 and 86; IMG
+- note: inference: the essay was finished after Davy's memoir reached the author; no day printed; the Journal printed the French translation of Davy only in the next number (so Avogadro read it in the English print or another source: not shown).
+
+### L-A10-8
+- claim: The density of hydrogen is attributed to Biot and Arago in the essay, once.
+- class: tie (use of work)
+- source: Avogadro, *Essai ...*, p. 70; Mémoires d'Arcueil, tome II, p. 252.
+- type: D
+- quote: "la densité du gaz hydrogène déterminée par MM. Biot et Arago"
+- translation: "the density of hydrogen gas determined by MM. Biot and Arago" (translation by the agent)
+- edition opened: IA leaf 75 (essay); IA `bub_gb_Nl87AAAAcAAJ_2` leaf 263 (table); IMG
+- note: in the table all four densities 1,10359, 0,96913, 0,07321 and 1,5196 are bracketed "Biot et Arago"; the essay does not name them for oxygen and azote.
+
+### L-A10-9
+- claim: Avogadro cites his own earlier memoir on acidity, neutrality and "oxigénicité" (Journal de physique, tome LXIX), without year or page.
+- class: quote
+- source: Avogadro, *Essai ...*, p. 74.
+- type: D
+- quote: "celle que j'ai exposée dans mon Mémoire sur ce sujet (*Journal de Physique*, tome LXIX)"; "j'exprime par le mot d'*oxigénicité* la propriété par laquelle les corps sont placés plus ou moins haut dans cette échelle"
+- translation: "the one that I set out in my memoir on this subject (Journal de physique, tome LXIX)"; "I express by the word oxigénicité the property by which bodies are placed higher or lower on this scale" (translation by the agent)
+- edition opened: IA leaf 79; IMG
+- note: the year and the page of tome LXIX are not printed and not opened here.
+
+### L-A10-10
+- claim: The essay says that its view of neutrality reconciles Avogadro's earlier theory with ideas of Laplace and Haüy, and that his hypothesis reconciles Berthollet's ideas with fixed proportions.
+- class: tie (judgement in print, two persons and one more)
+- source: Avogadro, *Essai ...*, pp. 75 and 76.
+- type: D
+- quote: "concilie la théorie exposée dans le Mémoire cité avec les idées que M. de Laplace a présentées sur ce point, et que M. Haüy a exposées dans son *Traité de Physique*" (p. 75); "cette distinction peut servir à concilier les idées de M. Berthollet sur les combinaisons, avec la théorie des proportions fixes" (p. 76)
+- translation: "reconciles the theory set out in the memoir cited with the ideas that M. de Laplace has presented on this point, and that M. Haüy has set out in his Treatise of Physics" (p. 75); "this distinction may serve to reconcile the ideas of M. Berthollet on combinations with the theory of fixed proportions" (p. 76) (translation by the agent)
+- edition opened: IA leaves 80 and 81; IMG
+- note: no citation of page for any of the three.
+
+### L-A10-11
+- claim: The essay predicts a density that had not been measured: nitrous acid gas, 4,21267 or half of it.
+- class: content of a paper
+- source: Avogadro, *Essai ...*, p. 64.
+- type: D
+- quote: "il faut attendre que l'on ait déterminé cette densité par l'expérience" (the density figure 4,21267 is printed in the same passage)
+- translation: "one must wait until this density has been determined by experiment" (translation by the agent)
+- edition opened: IA leaf 69; IMG; the Italian reprint (Guareschi) has "bisogna aspettare che si sia determinata questa densità sperimentalmente"
+- note: the German editor of 1889 (note 8) says Gay-Lussac's determination of nitrous acid is false. Whether the essay's number was tested later is not in my sources.
+
+### L-A10-12
+- claim: Ampère says in a note of 1814 that he learned of Avogadro's work after writing his own paper.
+- class: tie (judgement in print by Ampère; direction Ampère to Avogadro only; no answer found in these sources)
+- source: Ampère, letter to Berthollet, *Annales de chimie*, vol. 90, p. 43 (1814), note at p. 47, in the German translation of 1889 (Ostwald's Klassiker) and as reported by Guareschi (1911, p. XIII).
+- type: D (translated); the report of it by Guareschi is H
+- quote: "Nach der Abfassung meiner Abhandlung habe ich erfahren, dass Herr Avogadro dieselbe Idee als Grundlage einer Arbeit über die Verhältnisse der Elemente in chemischen Verbindungen benutzt hat." (OCR "Avogadrn"); Guareschi: "L'Ampère a pag. 47, in nota, fa cenno del primo lavoro di Avogadro, e dice che ha conosciuto il lavoro del fisico italiano dopo la redazione della sua memoria."
+- translation: "After the writing of my paper I learned that M. Avogadro has used the same idea as the basis of a work on the proportions of the elements in chemical combinations." (translation by the agent)
+- edition opened: IA `bub_gb_H3c6AAAAMAAJ` OCR (offset about 56,779); Guareschi OCR; OCR only
+- note: the French original is in task `later`.
+
+### L-A10-13
+- claim: Avogadro cites the essay himself in 1827, 1832 and 1843 (text quoted by Guareschi).
+- class: quote
+- source: Avogadro, note in the Bulletin de Férussac, t. VII, p. 130 (1827); Mem. Soc. Ital., t. XX, p. 453 (1832); Mémoire sur les volumes atomiques (1843); as quoted in Guareschi, *Opere scelte*, 1911, Discorso, pp. XX to XXI.
+- type: R (the author's later statements), reported by H
+- quote: "(principe que j'ai énoncé le premier, et qui paraît aujourd'hui assez généralement reçu)" (1827); "(Journ. de Phys., juillet 1811 et février 1814)" (1843)
+- translation: "(a principle that I stated first, and which appears today rather generally accepted)" (translation by the agent)
+- edition opened: Guareschi OCR (S6a copy); OCR; the sources were not opened
+- note: Guareschi writes "gennaio 1814" for the second memoir in his own words (p. XIII) and prints "février 1814" in the quotation of 1843: two months for one memoir; for task `later`.
+
+### L-A10-14
+- claim: Guareschi (1911) says the law was disregarded for 40 to 50 years and cited under Ampère's name.
+- class: cross-over
+- source: Guareschi, *Opere scelte di Amedeo Avogadro*, Torino 1911, Discorso storico-critico, p. XXXV (running head of the OCR).
+- type: H
+- quote: "La legge di Avogadro non solamente non fu tenuta in considerazione nel tempo in cui fu pubblicata ma nemmeno quaranta o cinquanta anni dopo; e se era accennata o utilizzata da alcuni scrittori lo era sempre sotto il nome di Ampère o di: Ampère ed Avogadro"
+- translation: "Avogadro's law was not taken into consideration at the time when it was published, nor even forty or fifty years afterwards; and if it was mentioned or used by some writers, it was always under the name of Ampère or of Ampère and Avogadro" (translation by the agent)
+- edition opened: IA `dbc.wroc.pl.003875`, OCR offset about 85,690; OCR only
+- note: a historian's argument of 1911; not checked against the sources named.
+
+### L-A10-15
+- claim: The Journal prints "13 + 5" and "92,02" where the arithmetic requires "13 + 3" and "95,02"; later editions correct them.
+- class: content of a paper
+- source: Avogadro, *Essai ...*, p. 64 and p. 65; Alembic Club Reprint 1893; Ostwald's Klassiker 1889; Guareschi 1911.
+- type: D (the misprints); H (the corrections)
+- quote: "[Erroneously 92.02 in the original.]" (Alembic Club Reprint, note); the Journal's numbers read on crops at zoom 9 (IMG)
+- translation: n/a
+- edition opened: ND PDF and IA leaves 69 and 70 (IMG); Alembic and German OCR
+- note: Guareschi corrects "13 + 5" and keeps "92,02" (OCR).
+
+## Rows from the later report (prefix L-R10)
+
+### L-R10-1
+- claim: Avogadro's second memoir was communicated to Delamétherie in January 1814 and printed in the February 1814 number of the Journal de physique, pp. 131-156.
+- class: date
+- source: Journal de physique, de chimie, d'histoire naturelle et des arts, tome 78, 1814, p. 131 (head) and pp. 137, 145, 153 (foot); first printing.
+- type: D
+- quote: "Communiqué à M. DELAMÉTHERIE, en janvier 1814." / "Tome LXXVIII. FÉVRIER an 1814."
+- translation: "Communicated to M. Delamétherie in January 1814." / "Volume 78. February of the year 1814."
+- edition opened: https://archive.org/details/journaldephysiqu78pari, leaf 137 (IMG) and leaf 143 (OCR)
+- note: the exact day of the February number is not printed.
+
+### L-R10-2
+- claim: In this memoir Avogadro restates his hypothesis in the words "volumes égaux de substances gazeuses, à pression et température égales, représentent des nombres égaux de molécules" and says that no other hypothesis has been substituted for it.
+- class: content of a paper
+- source: as L-R10-1, p. 131.
+- type: D
+- quote: see 1.6 p. 131.
+- translation: see 1.6.
+- edition opened: leaf 137, IMG
+- note: the sentence is the first one of the memoir; the word "atome" and "particule" are absent from the memoir.
+
+### L-R10-3
+- claim: Avogadro credits Gay-Lussac with a test of his conjecture on the density of nitrous acid gas.
+- class: act
+- source: as L-R10-1, p. 133 footnote (1).
+- type: D
+- quote: "M. Gay-Lussac a vérifié ma conjecture; il a trouvé (ainsi qu'on l'annonce dans les *Annales de Chimie*, février 1811) qu'il y a en effet redoublement de volume relativement au gaz oxigène dans la formation de ce gaz".
+- translation: "M. Gay-Lussac has verified my conjecture; he found (as announced in the Annales de Chimie, February 1811) that there is indeed doubling of volume relative to oxygen gas in the formation of this gas." (by the agent)
+- edition opened: leaf 139, IMG
+- note: use of work; the date "février 1811" is Avogadro's citation of the Annales; I did not open the Annales of 1811 (task volumes / chapter 11 for Gay-Lussac's papers).
+
+### L-R10-4
+- claim: Avogadro says Berzelius and Davy have adopted about 30 for sulfur "à la manière de Dalton", by weights alone.
+- class: judgement in print
+- source: as L-R10-1, p. 136.
+- type: D
+- quote: "Aussi MM. Berzelius et Davy paroissent-ils actuellement, d'après la considération seule des proportions en poids dans les combinaisons du soufre, avoir adopté environ 30 pour sa molécule, dans les calculs qu'ils font à la manière de Dalton."
+- translation: "Thus MM. Berzelius and Davy now seem, from the consideration of the proportions by weight alone in the combinations of sulfur, to have adopted about 30 for its molecule, in the calculations that they make in Dalton's manner." (by the agent)
+- edition opened: leaf 142, IMG
+- note: the two sets of weights agree here (sulfur about 30); Avogadro's set and the "Dalton-manner" set differ only for some bodies (lime, soda, earths: p. 155).
+
+### L-R10-5
+- claim: Avogadro disagrees with Davy on the constitution of lime, the earths and soda, and says that the falsity of his own opinion on it "ne porteroit d'ailleurs aucune atteinte à la théorie générale".
+- class: content of a paper
+- source: as L-R10-1, pp. 155-156 (Note additionnelle).
+- type: D
+- quote: see 1.7.
+- translation: see 1.7.
+- edition opened: leaves 161, 162, IMG
+- note: Avogadro had not yet seen Davy's Elements of Chemical Philosophy (1812): "je n'ai vu encore qu'un commencement d'extrait dans la Bibliothèque Britannique".
+
+### L-R10-6
+- claim: Avogadro names Dalton as having placed in water the two elements "molécule à molécule" and valued the molecule of oxygen at "7 1/2".
+- class: judgement in print
+- source: as L-R10-1, p. 155.
+- type: D
+- quote: "s'éloigne en cela de l'opinion de Dalton, qui supposoit dans l'eau ces deux élémens unis molécule à molécule, et par conséquent évaluoit à 7 1/2 la molécule de l'oxigène."
+- translation: see 1.7.
+- edition opened: leaf 161, IMG
+- note: differs from the value 7 for 1808 in `ch09-table.md` (not re-opened); 7 1/2 is the print of Avogadro. Dalton's reply to Avogadro: none found.
+
+### L-R10-7
+- claim: The memoir contains no mention of Ampère.
+- class: tie (negative)
+- source: as L-R10-1, pp. 131-156, read in OCR through, IMG on pp. 131, 133, 135, 136, 155, 156.
+- type: D
+- quote: none (absence)
+- translation: none
+- edition opened: leaves 137 to 162; OCR search for "Amp"; the whole text read
+- note: also no mention of Humboldt, Wollaston, Plana, Botto. Names found: Gay-Lussac, Thenard, Dalton, Davy (H. and John), Berzelius, Berthollet (A.), Thomson (the sulfurated liquor), Dulong, Fourcroy, Kirwan, Vauquelin, Proust, Laugier, Bérard, Stromeyer, Marcet, Clément and Désormes, Porret, Wilson, Kirk, Henry, Th. de Saussure, Lampadius, Hisinger, Berthier, Cluzel.
+
+### L-R10-8
+- claim: Ampère's letter to Berthollet, undated and unplaced, is printed in the Annales de chimie, tome 90, pp. 43-86, in the volume dated 30 April 1814.
+- class: date
+- source: Annales de chimie, tome 90, 1814, title page and pp. 43-86; first printing (scan of the Paris copy; Commons PDF).
+- type: D
+- quote: "TOME QUATRE-VINGT-DIX ... 30 Avril 1814" (title page, OCR); "LETTRE De M. AMPÈRE à M. le comte BERTHOLLET" (p. 43, IMG)
+- translation: "Volume ninety ... 30 April 1814"; "Letter from M. Ampère to M. the count Berthollet" (by the agent)
+- edition opened: https://commons.wikimedia.org/wiki/File:Annales_de_chimie,_Tome_90,_1814.pdf, PDF index 42, IMG; title page OCR
+- note: the day "30 Avril" is the date of the volume's first number, not of the letter; bibnum says "tome 94" (wrong).
+
+### L-R10-9
+- claim: Ampère states the equal-number idea as: at equal pressure and temperature the particles of all gases, simple or compound, are at the same distance from one another, so that the number of particles is proportional to the volume.
+- class: content of a paper
+- source: as L-R10-8, pp. 46-47.
+- type: D
+- quote: see 2.6
+- translation: see 2.6
+- edition opened: PDF index 45 and 46, IMG
+- note: stated by Ampère as "une hypothèse"; no document of Ampère from before April 1814 states it (Epsilon letters not searched).
+
+### L-R10-10
+- claim: Ampère says he learned of Avogadro's work after he had written his memoir.
+- class: judgement in print (Ampère names Avogadro; tie only if Avogadro answered)
+- source: as L-R10-8, p. 47, footnote (1).
+- type: D
+- quote: "Depuis la rédaction de mon Mémoire, j'ai appris que M. Avogrado avait fait de cette dernière idée la base d'un travail sur les proportions des élémens dans les combinaisons chimiques."
+- translation: see 2.7
+- edition opened: PDF index 46, IMG
+- note: the print spells "Avogrado"; no date given for the learning.
+
+### L-R10-11
+- claim: Berthollet had asked to know Ampère's memoir and the full manuscript was in his hands by 3 Sept. 1814.
+- class: tie
+- source: Annales 90 p. 44; Ampère to Pictet, 3 Sept. 1814 (Epsilon L890).
+- type: D (letter of the time; the Epsilon page is a modern edition)
+- quote: "je m'empresse de répondre au désir que vous m'avez manifesté de le connaître" (p. 44, OCR) / "Je les ai développés dans un mémoire manuscrit qui est actuellement entre les mains de Monsieur Berthollet" (L890, SEC)
+- translation: "I hasten to answer the wish that you have shown to know it" / "I have developed them in a manuscript memoir which is at present in the hands of M. Berthollet" (by the agent)
+- edition opened: PDF index 43 (OCR); https://epsilon.ac.uk/view/ampere/letters/L890 (SEC through the Exa tool)
+- note: Berthollet's own reply not found.
+
+### L-R10-12
+- claim: Ampère disagrees in print with Davy's analysis of euchlorine and attributes it to a chlorine impurity.
+- class: judgement in print
+- source: as L-R10-8, pp. 83-84.
+- type: D
+- quote: "il me paraît impossible ... sans admettre que le gaz analysé par ce célèbre chimiste, était mêlé d'un peu de chlore"
+- translation: "it seems to me impossible ... without admitting that the gas analysed by this celebrated chemist was mixed with a little chlorine" (by the agent)
+- edition opened: PDF index 82-83, OCR
+- note: Avogadro (1814 p. 133, IMG) takes Davy's value (2 vol Cl + 1 vol O, volume 1 1/4 that of the chlorine) as an exception to the doubling; Ampère removes the exception by an impurity: **the two differ on euchlorine**.
+
+### L-R10-13
+- claim: In Annales 91 (Gay-Lussac, memoir on iodine) Ampère is credited with the idea that fluoric acid is a hydracid of an unknown body, and Ampère and Davy had exchanged letters on it.
+- class: tie (Ampère-Davy; reported by Gay-Lussac)
+- source: Annales de chimie, tome 91 (31 July 1814), Gay-Lussac, "Mémoire sur l'iode", note on p. 118 (OCR).
+- type: D
+- quote: see 2.9
+- translation: see 2.9
+- edition opened: IA `bub_gb_Efms0Fri1CQC`, OCR only, page from the running head
+- note: OCR; not compared to an image.
+
+### L-R10-14
+- claim: Berzelius printed a table of the specific weights of 47 elementary bodies (41 with a number in the first column), with oxygen = 100 (weight of a volume in the form of gas), at the end of the essay on the cause of chemical proportions, Annals of Philosophy vol. 3, May 1814, pp. 362-363.
+- class: content of a paper; date
+- source: Annals of Philosophy, vol. 3 (1814), pp. 362-363 (first printing in English; the essay began in vol. 2, Dec. 1813, p. 443).
+- type: D
+- quote: "Comparative Table of the Specific Weights of Elementary Bodies" ... "Oxygen O 100·00 ... Hydrogen H 6·636 ... Carbon C 75·1 ... Sulphur S 201·00 ... Mercury Hg 2531·6 ... Iron Fe 693·64"
+- edition opened: IA `annalsphilosoph07thomgoog`, leaves 386 and 387, IMG
+- note: the table has no row for azote, chlorine or iodine; it has "nitric radicle" 79.54 and "muriatic radicle" 139.56.
+
+### L-R10-15
+- claim: Berzelius sets the unit of his table: oxygen, whose volume he represents by the number 100.
+- class: content of a paper
+- source: Annals of Philosophy vol. 2 (Dec. 1813), p. 451.
+- type: D
+- quote: "I think, then, that it is at once most convenient, and most agreeable to the scientific views of chemistry, to take oxygen as our unit. I shall represent its volume by the number 100."
+- edition opened: IA `annalsphilosoph14thomgoog`, leaf 482, IMG
+
+### L-R10-16
+- claim: Berzelius says that the theory of atoms and the theory of volumes differ only in the state of the bodies they represent, and that an atom in the one is a volume in the other; he does not adopt the hypothesis of atoms.
+- class: content of a paper; judgement in print (on the atomic hypothesis)
+- source: Annals vol. 2, pp. 450 and 454.
+- type: D
+- quote: see 3.5
+- edition opened: IA `annalsphilosoph14thomgoog`, leaves 481 and 485, IMG
+- note: no statement of equal numbers of particles in equal volumes; Avogadro and Ampère are not named.
+
+### L-R10-17
+- claim: Berzelius, in a letter of 8 Oct. 1814 printed in July 1815, answers "M. Avogrado's remarks upon my electro-chemical theory" and says that Avogadro's remark on his terms "electro-positive" and "electro-negative" is correct.
+- class: tie (two judgements in print in two directions; electro-chemical theory only)
+- source: Annals of Philosophy vol. 6 (July 1815), p. 50.
+- type: D
+- quote: see 3.10
+- edition opened: IA `annalsphilosoph01unkngoog`, leaf 66, IMG
+- note: the paper that Berzelius answers is Avogadro's of Annales de chimie, Sept. 1813 (Avogadro's citation, Journal de physique 78 p. 153); source 7.
+
+### L-R10-18
+- claim: Berzelius writes in 1814 that Davy "has not adopted the atomic theory of Dalton" and has embraced definite proportions.
+- class: judgement in print
+- source: Annals vol. 2 (Dec. 1813), p. 454.
+- type: D
+- quote: see 3.5
+- edition opened: IA `annalsphilosoph14thomgoog`, leaf 485, IMG
+- note: this is a third person's reading of Davy's Elements (1812); source 4 tests it on Davy's own pages.
+
+### L-R10-19
+- claim: Davy's Elements of Chemical Philosophy, Part I vol. I, has the imprint "London: printed for J. Johnson and Co. St. Paul's Church-yard. 1812" (printer W. Bulmer and Co., Cleveland-row); the Advertisement is dated "Berkeley Square, June 1, 1812" (a Monday).
+- class: date
+- source: Elements of Chemical Philosophy, 1812, title page, p. ix.
+- type: D
+- quote: "LONDON: PRINTED FOR J. JOHNSON AND CO. ST. PAUL'S CHURCH-YARD. 1812." and "Berkeley Square, June 1, 1812."
+- edition opened: IA `b33286401_0001`, leaves 7, 8 and 15, IMG
+
+### L-R10-20
+- claim: Davy writes that Gay-Lussac "is the first philosopher who attempted to generalize" the simple ratios of volume, 1 to 1, 1 to 2, 1 to 3, with a simple ratio of condensation, made known "towards the close of 1808".
+- class: judgement in print (Davy on Gay-Lussac)
+- source: Elements, 1812, vol. I, p. 108 (footnote).
+- type: D
+- quote: see 4.2
+- edition opened: IA `b33286401_0001`, leaf 130, IMG
+
+### L-R10-21
+- claim: Davy uses the volume ratios (2 volumes of azote to 1 of oxygen in nitrous oxide; 3 of hydrogen to 1 of azote in ammonia; equal volumes of hydrogen and chlorine in muriatic acid gas) to set his numbers for azote (26), ammonia (6 and 26) and chlorine (33.5 or 67).
+- class: use of work
+- source: Elements, 1812, vol. I, p. 113-114.
+- type: D
+- quote: see 4.2
+- edition opened: IA `b33286401_0001`, leaf 135 (and 136), IMG
+- note: Davy does not state that equal volumes hold equal numbers of particles.
+
+### L-R10-22
+- claim: Davy gives these numbers in vol. I (hydrogen 1, oxygen 15, azote 26, chlorine 67, sulphur nearly 30, phosphorus about 20, carbon about 11.4, iron 103, mercury about 380); he has no table of them in this volume and no iodine.
+- class: content of a book
+- source: Elements, 1812, vol. I, pp. 113, 278, 289, 305, 386, 440.
+- type: D
+- quote: see 4.3
+- edition opened: IA `b33286401_0001`, leaves 135, 300, 311, 327, 408, 462, IMG
+- note: the page of sulphur (278) is computed from the leaf offset 22; the printed number on leaf 300 was not viewed.
+
+### L-R10-23
+- claim: Davy says that Dalton's observation on multiple proportions "led him to adopt the atomic hypothesis of chemical changes, which had been ably defended by Mr. Higgins in 1789", and that whether matter is indivisible corpuscles or "physical points endowed with attraction and repulsion", the conclusions on the quantities of combination remain the same.
+- class: judgement in print (Davy on Dalton and Higgins)
+- source: Elements, 1812, Introduction, p. 56.
+- type: D
+- quote: see 4.4
+- edition opened: IA `b33286401_0001`, leaf 78, IMG
+
+### L-R10-24
+- claim: Davy writes that "in the doctrine of proportions derived from facts, it is not necessary to consider the combining bodies, either as composed of indivisible particles" and that "our numerical expressions ought to relate only to the results of experiments"; he names Higgins (one particle each) and Dalton (an atom of each) for water.
+- class: judgement in print (Davy on the atomic hypothesis)
+- source: Elements, 1812, vol. I, pp. 114-115.
+- type: D
+- quote: see 4.4
+- edition opened: IA `b33286401_0001`, leaves 136 and 137, IMG
+- note: this answers test (d): Davy keeps the atomic hypothesis outside the doctrine of proportions in 1812.
+
+### L-R10-25
+- claim: Thomson, 4th ed. 1810, vol. 5 Appendix, p. 835, reports Gay-Lussac's essay on the combination of gases ("equal bulks, or one part of one, by bulk, with two or with three parts of the other") and says that Gay-Lussac "appears to me to have carried his generalization rather too far, yet ... in a good many of the cases he has made out his point"; he adds a table of the gas proportions by bulk and by weight (p. 836).
+- class: judgement in print (Thomson on Gay-Lussac); content of a book
+- source: Thomson, System of Chemistry, 4th ed. (Edinburgh, 1810), vol. 5, Appendix, Book III, Sect. III, pp. 835-837.
+- type: D
+- quote: see 5.2
+- edition opened: IA `systemofchemistr05thomuoft`, leaves 849 and 850, IMG
+- note: the page reference printed in the heading is "Vol. III. p. 467".
+
+### L-R10-26
+- claim: In the 5th ed. 1817 Thomson uses the Gay-Lussac volumes as data (nitrous gas = 1 volume of oxygen + 1 volume of azote; nitrous acid = 1 volume of azote + 2 volumes of oxygen) and states the same bodies as "1 atom azote and 4 atoms oxygen" with oxygen = 1 and azote = 1.75 by weight.
+- class: use of work
+- source: Thomson, System of Chemistry, 5th ed. (London and Edinburgh, 1817), vol. 1, pp. 211, 214, 215.
+- type: D
+- quote: see 5.3
+- edition opened: IA `b29325717_0001`, leaves 229, 232 and 233, IMG
+
+### L-R10-27
+- claim: Neither edition names Avogadro (0 hits in 9 OCR volumes); the 5th ed. names Ampère 7 times, all on fluorine; the 4th ed. names Ampère 0 times.
+- class: judgement in print (absence); not a tie
+- source: counts of `thomson_scan.py`
+- type: D (OCR search; negative result with the limit "OCR text only")
+- quote: none
+- edition opened: the 9 IA items of 5.1, OCR; images for none (a negative result has no page)
+- note: this supports test (e) for the two books; see the tests section.
+
+### L-R10-28
+- claim: Thomson, Annals of Philosophy vol. 7 (Jan. 1816), p. 19, writes that "M. Ampere has demonstrated that the resistance to external pressure made by any gas is directly as the number of particles of the gas in a given bulk. This is precisely the law of Mariotte."
+- class: judgement in print (Thomson on Ampère)
+- source: Annals of Philosophy, vol. 7 (1816), Thomson, "Improvements in Physical Science during the Year 1815", p. 19.
+- type: D
+- quote: see 5.4
+- edition opened: IA `annalsphilosoph02unkngoog`, leaf 35, IMG
+- note: not the hypothesis of equal numbers of particles in equal volumes of different gases; Avogadro is not named.
+
+### L-R10-29
+- claim: Avogadro's "Nouvelles considérations sur la théorie des proportions déterminées dans les combinaisons, et sur la détermination des masses des molécules des corps" was read at the Academy of Turin on 14 Feb. 1821 (a Wednesday) and printed in the Memorie, vol. 26 (Stamperia Reale, MDCCCXXI), pp. 1 to 162.
+- class: date
+- source: Memorie della Reale Accademia delle Scienze di Torino, t. XXVI, p. 1 (head) and the table of contents.
+- type: D
+- quote: "Lu à la séance du 14 février 1821."
+- edition opened: IA `memoriedellaacca26real`, leaf 43, IMG; Guareschi reprint (1911) IA `dbc.wroc.pl.003875` leaf 276 (p. 123) IMG
+- note: Guareschi says that the paper was written in 1820.
+
+### L-R10-30
+- claim: In 1821 Avogadro states his hypothesis again: all gases at equal pressure and temperature hold in the same volume the same number of "molécules intégrantes", so that the densities give the masses of the molecules and the ratios of volumes in the compounds give the ratios of their numbers.
+- class: content of a paper
+- source: Memorie vol. 26, p. 11 (reprint (1911) p. 131).
+- type: D
+- quote: see 6.4
+- edition opened: IA `memoriedellaacca26real`, leaf 53, IMG; reprint leaf 284, IMG
+
+### L-R10-31
+- claim: Avogadro writes that Dalton "ne paraît faire aucun cas du principe découvert par M. Gay-Lussac", and that Gay-Lussac, Thomson and Davy separate the density and the volume from the supposed mass of the molecule.
+- class: judgement in print
+- source: Memorie vol. 26, p. 6 (reprint p. 127).
+- type: D
+- quote: see 6.5
+- edition opened: reprint leaf 280, IMG; first printing leaf 48, OCR only
+
+### L-R10-32
+- claim: Avogadro quotes Berzelius's "dernier ouvrage, p. 52" for the sentence that every gas of a simple body holds in the same volume, at the same temperature and pressure, an equal number of atoms, and says that Berzelius "paraît enfin disposé à admettre cette hypothèse".
+- class: judgement in print (Avogadro about Berzelius); a quotation of Berzelius at second hand
+- source: Memorie vol. 26, pp. 11-12 (reprint p. 131).
+- type: D
+- quote: see 6.5
+- edition opened: first printing leaves 53 and 54, IMG; reprint leaf 284, IMG
+- note: Berzelius's Essai (Paris 1819) was not read; see source 3 for the Berzelius texts of 1813-14, which do not state equal numbers.
+
+### L-R10-33
+- claim: Avogadro writes that Ampère "a aussi adopté la même hypothèse, et même ainsi qu'il le dit, avant de connaître mes mémoires" (Annales de chimie, avril 1814).
+- class: tie (two judgements in print in two directions: Ampère 1814 p. 47, footnote naming Avogadro; Avogadro 1821 p. 12)
+- source: Memorie vol. 26, p. 12 (reprint p. 132).
+- type: D
+- quote: see 6.5
+- edition opened: reprint leaf 285, IMG; first printing leaf 54, OCR
+
+### L-R10-34
+- claim: In 1821 Avogadro sets the molecule of hydrogen at 0.0624 (oxygen = 1) and oxygen at 16.026 (hydrogen = 1) from the water experiments of Berzelius and Dulong, instead of 15.074 of 1811 and 1814; he sets azote at 13.9733 (about 14), chlorine at 2.2535 (oxygen = 1), carbon at 12.0823 (hydrogen = 1) and 0.75392 (oxygen = 1).
+- class: content of a paper
+- source: Memorie vol. 26, pp. 49, 52-53, 64, 78.
+- type: D
+- quote: "évaluer ainsi la molécule de l'hydrogène, en prenant pour unité celle de l'oxigène à 0,0624, ce qui fait 16,026 pour l'oxigène en prenant pour unité celle de l'hydrogène"
+- edition opened: IA `memoriedellaacca26real`, leaves 91, 94, 95, 106, 120, IMG
+
+### L-R10-35
+- claim: The "1819" of the chapter entry is not the date of the Turin memoir (14 Feb. 1821); in the memoir, 1819 is the date of Dulong and Petit's memoir (Annales, April 1819), of a memoir of Berzelius (Annales, May 1819) and of an Avogadro paper in a journal of Pavia (6th bimestre 1819).
+- class: date
+- source: Memorie vol. 26, pp. 41 (reprint 154), reprint pp. 133 and 207.
+- type: D
+- quote: "MM. Petit et Dulong ont trouvée par leurs expériences entre la chaleur spécifique des corps à l'état solide, et les masses de leurs molécules (Annal. de chimie et de phys., avril 1819)"
+- edition opened: reprint leaves 286 and 307, IMG; first printing leaf 83 and the reprint p. 207, OCR
+- note: not found as a date of an Avogadro paper in Turin; inference in 6.7.
+
+### L-R10-36
+- claim: Avogadro's "Réflexions sur la théorie électro-chimique de M. Berzelius" is dated 30 Sept. 1813 (Thursday), Annales de chimie, tome 88, pp. 286-292; it concerns the electro-chemical theory and has no word on atomic weights or volumes.
+- class: tie (Avogadro 1813 on Berzelius; Berzelius to Gilbert, 8 Oct. 1814, printed July 1815, on Avogadro's remarks: two directions, about the electro-chemical theory only); date
+- source: reprint (1911), IA `dbc.wroc.pl.003875`, pp. 393-396 (note to the title: "Annales de Chimie, 30 septembre 1813, Paris, t. LXXXVIII, pag. 286-292").
+- type: D (reprint; original not opened)
+- quote: "Il y a néanmoins quelques points sur lesquels je ne puis être d'accord avec M. Berzelius, et que je crois devoir relever ici, pour prévenir les applications, fautives à mon avis, qu'on pourrait faire d'un système que je regarde comme m'appartenant dans son origine."
+- edition opened: reprint (1911), leaves 546 and 547, IMG; pp. 395-396 OCR
+
+### L-R10-37
+- claim: In the anniversary discourse of 1826 Davy awards the Royal medal to Dalton for "the theory of definite proportions, usually called the atomic theory", says that Dalton "first laid down clearly and numerically the doctrine of multiples", that Wollaston's table "separates the practical part of the doctrine from the atomic or hypothetical part", and that Gay-Lussac, Berzelius and Prout "added to the evidence in favour of the essential part" of the doctrine.
+- class: judgement in print
+- source: Davy, Six discourses (London, Murray, 1827), pp. 7 to 11.
+- type: D (first printing of the discourses, OCR of e-rara)
+- quote: see 8.2, item 5
+- edition opened: ETH e-rara copy, page text (OCR); images not opened
+- note: day of the meeting (30 Nov. 1826) not printed in the text read.
+
+### L-R10-38
+- claim: Davy's text of 1826 names no one who stated equal numbers of molecules in equal volumes (no Avogadro, no Ampère), and gives no date for Dalton's own first statement.
+- class: absence in a document (first in what I read; the text of pp. 6-13 only)
+- source: Davy, Six discourses, pp. 6 to 13.
+- type: D
+- edition opened: as above (OCR)
+
+### L-R10-39
+- claim: Wollaston read his "Synoptic Scale of Chemical Equivalents" on 4 Nov. 1813 (a Thursday); the scale takes oxygen = 10 and gives hydrogen 1.32, carbon 7.54, sulphur 20.00, phosphorus 17.40, azote 17.54, iron 34.5; he writes "equivalents" and says that he has not warped his numbers "according to an atomic theory".
+- class: content of a paper; date
+- source: Phil. Trans. 104 (1814), pp. 7-8 and 18 (OCR running heads).
+- type: D
+- quote: "I have not been desirous of warping my numbers according to an atomic theory, but have endeavoured to make practical convenience my sole guide"
+- edition opened: royalsocietypublishing.org and jimclifford.ca page text (OCR); images not opened
+
+### L-R10-40
+- claim: Wollaston writes that Bryan Higgins "expressed his persuasion that the number of particles in a given bulk of the different gases is the same".
+- class: judgement in print (Wollaston about Higgins; a report, not Wollaston's own claim)
+- source: Phil. Trans. 104 (1814), before p. 7 (page not identified; OCR).
+- type: D
+- quote: see 9.2
+- edition opened: as above (OCR)
+
+## Rows from the lives report (prefix L-V10; L-V10-22 is the last row in the report)
+
+### L-V10-1
+- claim: Arcueil tome 2 prints a list of ten members, dated at Arcueil on 7 June 1809: Laplace, C.-L. Berthollet, Biot, Gay-Lussac, Humboldt, Thénard, Decandolle, Collet-Descostils, A.-B. Berthollet, Malus.
+- class: date; list of names
+- source: *Mémoires de physique et de chimie de la Société d'Arcueil*, tome 2, Paris, Bernard, 1809, the page after the title page (leaf 8).
+- type: D
+- quote: "Arcueil, 7 juin 1809" (and the ten names)
+- translation: "Arcueil, 7 June 1809"
+- edition opened: IA `bub_gb_Nl87AAAAcAAJ_2` (Google scan), leaf 8, page image (IMG)
+- note: the OCR of this page omits Malus and the date; the image shows both.
+
+### L-V10-2
+- claim: In 1807 the Society of Arcueil meets every fortnight at Arcueil; the preface does not name the person who conceived it.
+- class: content of a preface
+- source: Arcueil tome 1, Paris, 1807, preface pp. ij to iv, signed "Arcueil, 9 juillet 1807".
+- type: D
+- quote: "tous les 15 jours à Arcueil"; "Celui qui a conçu le projet de former cette réunion, y trouve, en voyant approcher la fin de sa carrière, la douce satisfaction de contribuer ... aux progrès des sciences"
+- translation: "every fortnight at Arcueil"; "The one who conceived the plan of forming this gathering finds in it, as he sees the end of his career approaching, the sweet satisfaction of contributing ... to the progress of the sciences"
+- edition opened: IA `bub_gb_EWc7AAAAcAAJ`, leaves 9 to 11, page images (IMG)
+- note: the "..." marks a cut by the agent inside the quote.
+
+### L-V10-3
+- claim: Cuvier names Berthollet as the founder and president of the Society and as the author of the preface.
+- class: judgement in print (recollection of 17 years)
+- source: Cuvier, "Éloge historique de M. le C.te Berthollet, lu le 7 juin 1824", *Recueil des éloges historiques*, tome 3.
+- type: R
+- quote: "M. Berthollet fut le promoteur et le président de cette société. Il y trouvait, dit-il dans sa préface, la douce satisfaction ..."
+- translation: "M. Berthollet was the promoter and the president of this society. He found there, he says in his preface, the sweet satisfaction ..."
+- edition opened: IA `recueildeseloge3cuvi`, OCR only
+- note: the year of the title page was not read; the head of the éloge prints "LU LE 7 JUIN 1824" (OCR).
+
+### L-V10-4
+- claim: Arcueil tome 3 (Paris, Perronneau, 1817) lists twelve members, among them Berthollet and Gay-Lussac, and records the loss of Malus and Descotils.
+- class: list of names
+- source: Arcueil tome 3, avertissement and list.
+- type: D
+- quote: "La Société a fait des pertes douloureuses, celle de Malus et celle de Descotils"
+- translation: "The Society has suffered painful losses, that of Malus and that of Descotils"
+- edition opened: IA `bub_gb_tVc7AAAAcAAJ`, OCR only
+- note: the twelve: Arago, Berard, Berthollet, Biot, Chaptal, Decandolle, Dulong, Gay-Lussac, Humboldt, Laplace, Poisson, Thénard.
+
+### L-V10-5
+- claim: On Tuesday 23 Nov. 1813 Ampère, Clément and Désormes showed iodine to Davy at Paris.
+- class: tie
+- source: Faraday's foreign journal, in Bence Jones, *Life and Letters of Faraday*, vol. 1 (1870), p. 95.
+- type: D
+- quote: "Tuesday, 23rd.--MM. Ampere, Clément, and Desormes came this morning to show Sir H. Davy a new substance, discovered, about two years ago, by M. Courtois, saltpetre manufacturer."
+- translation: not needed (English)
+- edition opened: IA `lifelettersoffar01joneuoft`, leaf 111, page image (IMG)
+- note: the marginal "1813" and "ÆT. 22." are on the page; the weekday agrees with `dates.py`.
+
+### L-V10-6
+- claim: On Wednesday 8th (8 Dec. 1813 by the weekday) Faraday and Davy heard Gay-Lussac lecture to about two hundred pupils at the École polytechnique.
+- class: tie (a visit)
+- source: as L-V10-5, p. 99.
+- type: D
+- quote: "I went to-day with Sir H. Davy to L'Ecole Polytechnique ... It was delivered by M. Gay-Lussac to about two hundred pupils."
+- translation: not needed
+- edition opened: leaf 115, page image (IMG)
+- note: the month is not on the page; it is taken from the weekday and the letter of "Thursday, December 9, 1813" printed next (agent's inference).
+
+### L-V10-7
+- claim: Faraday wrote from Rome that Davy's new compounds contradicted many parts of Gay-Lussac's paper on iodine, "very much vaunted".
+- class: judgement (in a letter)
+- source: as L-V10-5, pp. 197 to 198.
+- type: D
+- quote: "The discovery of these bodies contradicts many parts of Gay-Lussac's paper on iodine, which has been very much vaunted in these parts."
+- translation: not needed
+- edition opened: OCR only
+- note: the recipient and the date line of the letter were not read.
+
+### L-V10-8
+- claim: On 11 Mar. 1814 Ampère wrote to Roux that his talks with Davy had pushed him to chemistry and that a chemical work would not give him a title for a mathematician's seat at the Institut.
+- class: stakes; change
+- source: Valson, *La vie et les travaux d'André-Marie Ampère*, tome 1 (Lyon, 1886), pp. 263 to 266; the letter is in *Correspondance et Souvenirs*, t. 1, p. 84.
+- type: D (a letter, printed in a book of 1886)
+- quote: "Mes conversations avec M. Davy m'avaient donné une impulsion des plus grandes pour la chimie."
+- translation: "My conversations with M. Davy gave me a very great impulse towards chemistry."
+- edition opened: IA `lavieetlestrava01valsgoog`, OCR only
+- note: the date "11 mars 1814" is Valson's printing; no manuscript seen.
+
+### L-V10-9
+- claim: On 3 Sept. 1814 Ampère wrote that Gay-Lussac had finished what Davy had sketched, but that he himself had made it first and had not published it in time.
+- class: stakes; setback (priority), on Ampère's word only
+- source: Valson, tome 1, letter to Ballanche (page not read).
+- type: D (letter, printed 1886)
+- quote: "La voilà faite entièrement par Gay-Lussac, qui termine l'ébauche créée par le génie de Davy, mais que j'eusse infailliblement faite, que j'ai faite réellement le premier; malheureusement, je ne l'ai pas publiée à temps."
+- translation: "There it is, done entirely by Gay-Lussac, who finishes the sketch made by the genius of Davy, but which I should infallibly have done, which I did really do first; unfortunately I did not publish it in time."
+- edition opened: OCR only
+- note: the antecedent of "La" was not checked in the letter.
+
+### L-V10-10
+- claim: Ampère entered the Académie des sciences in Nov. 1814; the day was not found.
+- class: date
+- source: Valson, tome 1 ("vers la fin de l'année 1814", OCR); MacTutor ("November 1814 ... 28 of the 56 votes"); EHESS ("novembre 1814").
+- type: H; SEC
+- quote: "Ce résultat est obtenu vers la fin de l'année 1814" (Valson)
+- translation: "This result is obtained towards the end of the year 1814"
+- edition opened: OCR; SEC through the Exa tool
+- note: no procès-verbal of the Académie was opened.
+
+### L-V10-11
+- claim: Ampère's chair at the Collège de France is dated 1824 by three secondary sources and 1826 by MacTutor; Valson gives both 1824 and 1829.
+- class: date; competing accounts
+- source: CA, EH, Britannica Kids (1824); MT (1826); Valson (OCR; pages not read).
+- type: SEC; H
+- quote: "In 1826 Ampère began to teach at the Collège de France" (MacTutor)
+- translation: not needed
+- edition opened: SEC through the Exa tool; Valson OCR
+- note: not decided; no document of the time.
+
+### L-V10-12
+- claim: On 28 Oct. 1805 Humboldt wrote from Heilbronn that he was accompanied by Gay-Lussac.
+- class: tie
+- source: Bruhns, *Life of Alexander von Humboldt*, English translation (1873), vol. 1, pp. 353 to 354.
+- type: D (letter, in a book of 1873)
+- quote: "as I am accompanied by my friend M. Gay-Lussac, I have been obliged to avoid the Austrian dominions"
+- translation: not needed
+- edition opened: IA `lifeofalexanderv01bruhrich`, OCR only
+- note: the day is as the OCR prints it.
+
+### L-V10-13
+- claim: Arago tells how Humboldt met Gay-Lussac at Arcueil; Bruhns adds that the joint labours date from Humboldt's return from America.
+- class: tie, told in recollection
+- source: Bruhns vol. 1, p. 343, note (quoting Arago, ed. Hankel, vol. iii, p. 14); p. 235.
+- type: R (Arago 1852) in H (1873)
+- quote: "It is he, then, who wrote the severe criticism upon my work on Eudiometry"
+- translation: not needed
+- edition opened: OCR only
+- note: no date of the meeting. The statement "Humboldt brought Gay-Lussac the eudiometer and the law" is not in these passages.
+
+### L-V10-14
+- claim: In 1812 Davy received Berzelius coldly at the Royal Institution and said he had proposed him to the Royal Society, which Berzelius later learned was untrue.
+- class: tie, one party's account
+- source: Berzelius, *Selbstbiographische Aufzeichnungen*, ed. Söderbaum, Kahlbaum (Leipzig, 1903).
+- type: R (notes written about 1840; "Hinzugefügt 1841")
+- quote: "Wie ich später erfuhr, war dies gar nicht der Fall gewesen"
+- translation: "As I learned later, this had not been the case at all"
+- edition opened: IA `jakobberzeliusse00berzuoft`, OCR only
+- note: Davy's side not found; page not read.
+
+### L-V10-15
+- claim: Berzelius was ennobled in 1818 and made baron (Freiherr) in 1835.
+- class: date; competing accounts (the usual "baron in 1835" is half right)
+- source: Svenska Akademien register ("adlades 1818 och blev friherre 1835"); Britannica Kids ("elevated to nobility in 1818").
+- type: SEC
+- quote: "adlades 1818 och blev friherre 1835"
+- translation: "was ennobled in 1818 and became baron in 1835"
+- edition opened: SEC through the Exa tool
+- note: BA (R) gives 18 Dec. 1835 as the day the minister told him of the barony.
+
+### L-V10-16
+- claim: Berzelius met Gay-Lussac in 1813 is not supported: in his notes the first named meeting is in Paris in 1818.
+- class: no tie found
+- source: Berzelius, *Selbstbiographische Aufzeichnungen* (the Paris visit of 1818 names Gay-Lussac among those to whom Berthollet introduced him).
+- type: R
+- quote: "Laplace, Cüvier, Gay-Lussac, Thénard, Chaptal, Dulong, Chevreul, Arago, Biot, Vauquelin, Ampère, Laugier ... Alexander von Humboldt"
+- translation: names only
+- edition opened: OCR only
+- note: the OCR is of the German text; the search was of this book only.
+
+### L-V10-17
+- claim: Gay-Lussac's chair of physics at the Faculté des sciences of Paris is dated 14 Apr. 1809, 11 May 1809 or 1808, by four secondary sources.
+- class: date; competing accounts
+- source: Robert et Cougny (14 Apr. 1809); RHPST (11 May 1809); DSB and France Archives (1808).
+- type: SEC
+- quote: "Professeur de physique à la Sorbonne (14 avril 1809)" (Robert et Cougny)
+- translation: "Professor of physics at the Sorbonne (14 April 1809)"
+- edition opened: SEC through the Exa tool
+- note: no document of the time; GN7.
+
+### L-V10-18
+- claim: Cuvier names Proust, Dalton, Wollaston and Gay-Lussac as the proof of fixed proportions after Berthollet's opposition, and does not name Avogadro.
+- class: judgement in print
+- source: Cuvier, a "Rapport", *Recueil des éloges historiques*, tome 3, p. 494.
+- type: R
+- quote: "M. Dalton, M. Wollaston, portèrent cette vérité jusqu'à la démonstration"; "M. Gay-Lussac a rendu cette loi certaine pour tous les gaz"
+- translation: "M. Dalton and M. Wollaston carried this truth to demonstration"; "M. Gay-Lussac made this law certain for all gases"
+- edition opened: IA `recueildeseloge3cuvi`, OCR only
+- note: the date of the report was not read; it speaks of "feu M. Berthollet", so after 6 Nov. 1822.
+
+### L-V10-19
+- claim: Plana's date of birth is 6 Nov. 1781 (MacTutor), 8 Nov. 1781 (Treccani DBI) or 8 Feb. 1781 (Enciclopedia italiana).
+- class: date; competing accounts
+- source: MacTutor "Giovanni Plana"; Treccani DBI vol. 84 (2015); Enciclopedia italiana (1935).
+- type: SEC
+- quote: "Nacque a Voghera l'8 novembre 1781" (DBI)
+- translation: "He was born at Voghera on 8 November 1781"
+- edition opened: SEC through the Exa tool
+- note: no baptism act found.
+
+### L-V10-20
+- claim: Botto's part in the Piedmont events of 1821 is stated in two opposed ways.
+- class: competing accounts
+- source: it.wikipedia "Giuseppe Domenico Botto" ("partecipò ai moti di Alessandria del 1821"); Sparavigna 2016 (a ministerial inquiry found "la sua non compromissione nei fatti del 1821").
+- type: SEC
+- quote: "la sua non compromissione nei fatti del 1821"
+- translation: "his non-involvement in the events of 1821"
+- edition opened: SEC through the Exa tool
+- note: no document of 1821 to 1828 seen.
+
+### L-V10-21
+- claim: A 2016 article says Avogadro lost his chair in 1822 for "un suo sospetto entusiasmo" for the revolutionary movements of 1821; the decree copied by Guareschi names four suppressed chairs and gives no such reason in the words copied.
+- class: competing accounts; cause of a setback
+- source: Sparavigna 2016 (SEC); Guareschi 1911, p. III note, decree of 24 July 1822 (Part A, A0 point 3).
+- type: SEC; D (the decree as printed by H)
+- quote: "nell'udienza di ieri soppresso le cattedre di Paleografia, Archeologia, Fisica Sublime e di Pubblica Economia" (Guareschi)
+- translation: "in yesterday's audience suppressed the chairs of Palaeography, Archaeology, Sublime Physics and Public Economy"
+- edition opened: Guareschi page image (IMG); Sparavigna through the Exa tool (SEC)
+- note: the quote is the part of the decree that the agent copied; the whole decree was not seen. A chair suppressed together with three others of other subjects does not show a personal cause.
+
+### L-V10-22
+- claim: The Piedmont rising of 1821 began at Alessandria on 8 March (Treccani) or 10 March (it.wikipedia); the king abdicated on 12 March (Treccani); the insurgents were beaten at Novara on 8 April.
+- class: date; competing accounts
+- source: Treccani, "Moti del 1820-21" (Dizionario di storia, 2010); it.wikipedia "Moti del 1820-1821"; Carosotti.
+- type: SEC
+- quote: "Quando l'8 marzo si sollevò la fortezza di Alessandria e il 12 il re Vittorio Emanuele I abdicò" (Treccani)
+- translation: "When on 8 March the fortress of Alessandria rose and on the 12th King Victor Emmanuel I abdicated"
+- edition opened: SEC through the Exa tool
+- note: it.wikipedia adds that the garrisons of Vercelli and Turin followed.
+
+### L-V10-23
+- claim: On 28 Sept. 1810 Berthollet wrote to Berzelius that the Society whose memoirs he would send meets at his house at Arcueil.
+- class: tie; place of the Society
+- source: *Jac. Berzelius Bref*, vol. 1, part 1, letter 3, "Berthollet à Berzelius, 28 septembre 1810", printed pp. 8 to 9 (signed "BERTHOLLET sénateur", "Arcueil près de Paris, ou Paris rue d'Enfer n:o 37, 28 7bre 1810").
+- type: D (letter, printed 1912)
+- quote: "je vais chercher une occasion pour vous faire parvenir les deux premiers volumes des mémoires d'une Société qui se réunit chez moi à Arcueil"
+- translation: "I shall look for an occasion to send you the first two volumes of the memoirs of a Society which meets at my house at Arcueil"
+- edition opened: Commons `Berzelius_Bref_1.djvu` (PD), djvu pages 9 and 10, page images (IMG)
+- note: "7bre" is September (the heading of the letter reads "28 septembre 1810"). Berthollet also writes that he cannot read Swedish.
+
+### L-V10-24
+- claim: In early 1811 Berzelius thanked Berthollet for the Arcueil volumes and wrote that Gay-Lussac's gas determinations helped his own work considerably.
+- class: tie; use of work
+- source: as L-V10-23, letter 7, "Berzelius à Berthollet [Commencement de 1811]", printed pp. 14 to 15.
+- type: D (letter; the date in brackets is the editor's)
+- quote: "les déterminations de plusieurs combinaisons de substances gazeuses faites par M. Gay-Lussac m'ont aidé considérablement dans les recherches qui m'occupent"
+- translation: "the determinations of several combinations of gaseous substances made by M. Gay-Lussac have helped me considerably in the researches which occupy me"
+- edition opened: djvu pages 15 and 16, page images (IMG)
+- note: Berzelius adds that the Arcueil memoirs gave him "une connaissance plus détaillée des travaux de M. Gay-Lussac"; which paper of Gay-Lussac he means is not named on these pages.
+
+### L-V10-25
+- claim: On 26 Feb. 1810 Berthollet wrote to Berzelius that the Annales de chimie society would pay for extracts of Swedish works at the rate paid to its members, and that Böker's translation of Berzelius's work on proportions would soon begin to be printed.
+- class: tie
+- source: as L-V10-23, letter 1, printed p. 6 (the end of the letter; "26 février 1810, Paris rue St. Jacques n:o 37").
+- type: D
+- quote: "c'est à dire 36 francs la feuille des annales"; "La traduction de votre ouvrage sur les proportions par votre ami M. Böker commencera bientôt à être imprimée par parties successives"
+- translation: "that is, 36 francs the sheet of the Annales"; "The translation of your work on the proportions by your friend M. Böker will soon begin to be printed in successive parts"
+- edition opened: djvu page 7, page image (IMG)
+- note: the beginning of the letter is on the previous page, not read.
+
+### L-V10-26
+- claim: In a letter after 3 April (year not on the page, 1812 by position) Berzelius told Berthollet that he could not obtain a passport for France and must put off the journey.
+- class: tie; date uncertain
+- source: as L-V10-23, printed p. 39.
+- type: D
+- quote: "il vous serait impossible de me procurer un passeport"
+- translation: "it would be impossible for you to procure me a passport"
+- edition opened: djvu page 40, page image (IMG)
+- note: the date line is on printed p. 38, not read. Berzelius's notes (BA, R) say he went to London in 1812 and that Berthollet sent an order for the frontier.
+
+## Tie events (lives report, Part E)
+
+Format of each event: date, place, act; class check (**tie** = two persons both act; **judgement in print** = one names the other, no answer; **use of work** = one uses the other's work, no contact); source; type; quote; quote status (IMG, OCR, SEC, not obtained); competing accounts. Pairs already settled by step 5 or by chapter 9 are **reused by number and not searched again**.
+
+## E1. The visitor tie of the chapter entry: Gay-Lussac and Berthollet at Arcueil
+
+**Verdict.** What the documents of the time show: **both men are named as members of a Society that meets every fortnight at Arcueil.** Tome 1 (preface signed "Arcueil, 9 juillet 1807", leaf images read): the Society meets "tous les 15 jours à Arcueil"; the members named are La Place, C.-L. Berthollet, Biot, Gay-Lussac, Humboldt, Thénard, Decandolle, Collet-Descostils, A.-B. Berthollet (IMG). Tome 2 (list dated "Arcueil, 7 juin 1809", IMG): the same nine and Malus (10). Tome 3 (1817, OCR): Berthollet and Gay-Lussac are both on the list of 12. Class: **tie** (co-membership of a named society, three lists of three dates). **Added after the Berzelius letters were opened (E52):** Berthollet himself wrote on 28 Sept. 1810 (a letter to Berzelius, page image read): "les deux premiers volumes des mémoires d'une Société qui se réunit chez moi à Arcueil" ("the first two volumes of the memoirs of a Society which meets at my house at Arcueil"; translation by the agent). That is a document of the time, in the host's own words, that the Society met **at Berthollet's house**. What the documents of the time do **not** show: that the two men were friends, that Gay-Lussac was a guest at the house in a given year, or any letter or minute between them. The Mémoires print no minutes. **No letter of Berthollet or Gay-Lussac of 1807 to 1810 was found** in the éloge of Berthollet (Cuvier, 1824), in Arago (reused from chapter 9), in Berzelius's notes, or in Bruhns. The "friends at Arcueil" statement is **type R only**: Arago 1852 (G13, G22; chapter 9 E26) and Cuvier 1824 on the host's hospitality ("promoteur et président de cette société"). Quote status: lists IMG (1807, 1809), OCR (1817). Competing accounts: none contradicts; the founder of the Society is named only by Cuvier (R) and not in the preface (D). **Class for the book: the sentence "Gay-Lussac and Berthollet met at Arcueil" is supported by three printed lists of the time and by Berthollet's letter of 28 Sept. 1810 (the Society meets at his house); the sentence "they were friends there" is supported only by recollection.** Chapter 9 E26 (patronage: congé, the sword) stands as made.
+
+## E2. Events found
+
+| ID | Persons | Date and place | Act | Class | Source | Type | Quote | Status | Competing accounts |
+|---|---|---|---|---|---|---|---|---|---|
+| E40 | Ampère and Davy | 23 Nov. 1813 (Tuesday), Paris | Ampère, with Clément and Désormes, shows iodine to Davy; Davy tests it | **tie** | FA p. 95 | D | "MM. Ampere, Clément, and Desormes came this morning to show Sir H. Davy a new substance, discovered, about two years ago, by M. Courtois" | IMG | Faraday writes of "the French chemists"; Gay-Lussac is not named on this page |
+| E41 | Ampère and Davy | before 11 Mar. 1814, Paris | Ampère's "conversations" with Davy gave him "une impulsion des plus grandes pour la chimie" | **tie** (acts of both, told by Ampère) | VA pp. 263 to 266 (letter to Roux) | D (printed 1886) | see AM11 | OCR | Davy's side of the conversations: not found |
+| E42 | Ampère and Davy | 1814 | Ampère disagrees in print with Davy's analysis of euchlorine (Davy's gas "mêlé d'un peu de chlore") | **judgement in print** | `ch10-later.md` L-R10-12 (Annales 90, pp. 83 to 84) | D | see their row | OCR | Avogadro (1814) takes Davy's value as an exception: Ampère and Avogadro **differ** on euchlorine (their row) |
+| E43 | Davy and Gay-Lussac | 8 Dec. 1813, Paris, École polytechnique | Davy (with Faraday) sits in Gay-Lussac's lesson to "about two hundred pupils"; they go on to see the voltaic battery | **tie** (a visit to a lecture; Gay-Lussac's address to Davy: not shown) | FA p. 99 | D | "I went to-day with Sir H. Davy to L'Ecole Polytechnique ... It was delivered by M. Gay-Lussac to about two hundred pupils." | IMG | the month: weekday and next item (GN14) |
+| E44 | Faraday on Gay-Lussac | Rome, early 1814 (day not read) | Faraday: Davy's new compounds of iodine and chlorine with oxygen "contradicts many parts of Gay-Lussac's paper on iodine, which has been very much vaunted in these parts"; "The French chemists ... reason theoretically, without demonstrating experimentally, and errors are the result." | **judgement** (in a letter, by Faraday, not Davy, not in print) | FA pp. 197 to 198 | D | the quote of the cell | OCR | Davy's own words on Gay-Lussac: not found. The letter's date line was not read; it precedes the journal entry of 3 Mar. on p. 198 |
+| E45 | Ampère and Berthollet | 1814 | Ampère's letter "à M. le comte Berthollet" answers Berthollet's wish to know the memoir; Ampère writes on 3 Sept. 1814 that the manuscript is "entre les mains de Monsieur Berthollet" | **tie** (two acts: the wish and the answer) | `ch10-later.md` L-R10-11 (Annales 90 p. 44; Epsilon L890) | D | "je m'empresse de répondre au désir que vous m'avez manifesté de le connaître" | OCR (p. 44); SEC (L890) | Berthollet's reply: **not found** |
+| E46 | Ampère and Gay-Lussac | 1814 | Gay-Lussac's memoir on iodine credits Ampère (note, Annales 91, p. 118); Ampère to Ballanche: "La voilà faite entièrement par Gay-Lussac ... mais que j'eusse infailliblement faite, que j'ai faite réellement le premier" | **judgement in print** (both ways) | `ch10-later.md` L-R10-13; VA | D | see AM13 | OCR | the same Institut section: **not so**: Gay-Lussac was elected to the physics section (8 Dec. 1806: RH, DSB), Ampère to the geometry section (MT, CA, EH) |
+| E47 | Ampère and Dalton | 7, 8, 14 July 1822, Paris | Dalton sees Ampère's apparatus | **tie** | reused: `ch09-lives.md` E16 | D | — | reused | — |
+| E48 | Humboldt and Gay-Lussac | 28 Oct. 1805, Heilbronn | Humboldt: "as I am accompanied by my friend M. Gay-Lussac" | **tie** | BR pp. 353 to 354 | D (letter) | the quote of the cell | OCR | reuses G10, G11 for the journey |
+| E49 | Humboldt and Gay-Lussac | after Aug. 1804, Arcueil | The meeting in the drawing-room at Arcueil, and the "severe criticism" of the eudiometry | **tie** (told by Arago) | BR p. 343 note (quoting Arago, Hankel ed. vol. iii, p. 14); BR p. 235 | R (1852) in H (1873) | "It is he, then, who wrote the severe criticism upon my work on Eudiometry" | OCR | date of the meeting: not found; the story that Humboldt brought the eudiometer to Gay-Lussac is **not supported** (Part E3) |
+| E50 | Humboldt and Berthollet | 1807, 1809, 1817 | Both on the three lists of Arcueil | **tie** (co-membership) | AR1807, AR1809, AR1817 | D | see B1 | IMG, IMG, OCR | no letter found |
+| E51 | Humboldt and Biot | 1807, 1809, 1817 | Both on the three lists; BR's chapter IX is headed "Labours with Gay-Lussac and Biot" | **tie** (co-membership); the labours: heading only | AR lists; BR contents | D; H | — | IMG; OCR | the joint labour not read |
+| E52 | Berthollet and Berzelius | 26 Feb. 1810; 1 Aug. 1810; 28 Sept. 1810; early 1811; spring 1812 | The letters, in *Jac. Berzelius Bref* 1:1 ("Brefväxling mellan Berzelius och C. L. Berthollet (1810-1822)", ed. Söderbaum, published 1912; Commons `Berzelius_Bref_1.djvu`, PD-old-X-expired, from the BnF copy; djvu page = printed page + 1). **(a) 26 Feb. 1810**, Berthollet to Berzelius (letter 1, printed p. 6): the Annales de chimie society will pay extracts of Swedish works "36 francs la feuille"; "La traduction de votre ouvrage sur les proportions par votre ami M. Böker commencera bientôt à être imprimée". **(b) 1 Aug. 1810**, Berzelius to Berthollet (letter 2, p. 6): sends "le petit traité ci-inclus" (which treatise: the editor's footnote was not read). **(c) 28 Sept. 1810**, Berthollet to Berzelius (letter 3, pp. 8 to 9): he cannot read Swedish and cannot find a translator; he asks for an extract in French for the *Annales de chimie*; "j'ai ouï dire que vous désiriez faire un voyage à Paris: je désirerais bien que vous vous déterminassiez à le faire et que vous me fissiez le plaisir de venir chez moi ... c'est à Arcueil"; he will send "les deux premiers volumes des mémoires d'une Société qui se réunit chez moi à Arcueil". **(d) [early 1811]** (the date is the editor's, in brackets), Berzelius to Berthollet (letter 7, pp. 14 to 15): thanks for "le cadeau que vous m'avez fait des tomes des Mémoires d'Arcueil", which gave "une connaissance plus détaillée des travaux de M. Gay-Lussac sur les mêmes objets dont je me suis moi-même occupé pendant quelques années"; "les déterminations de plusieurs combinaisons de substances gazeuses faites par M. Gay-Lussac m'ont aidé considérablement dans les recherches qui m'occupent"; he accepts the "aimable offre de venir à Arcueil" and hopes the government will pay the journey; he asks that his treatise be inserted in the *Annales de chimie*. **(e) after 3 April, year not on the page** (printed p. 39; the date line is on the previous page and was not read; the letter stands after that of 23 Sept. 1811 on p. 25 and BA places the journey in 1812, so I take April 1812 as an inference): Berzelius tells Berthollet that travellers back from France say "il vous serait impossible de me procurer un passeport"; he must put off the journey. Then BA (R): 24 Aug. 1818 Berthollet receives him "mit ungemein großer Freundlichkeit". | **tie** (letters: acts of both) | Bref 1:1 pp. 6, 8, 9, 14, 15, 39 | **D** (letters, printed 1912) | "les deux premiers volumes des mémoires d'une Société qui se réunit chez moi à Arcueil" (28 Sept. 1810); "m'ont aidé considérablement dans les recherches qui m'occupent" (early 1811) | **IMG** (djvu pages 7, 9, 10, 15, 16, 26, 40 read) | BA (R, about 1840) says Berthollet sent a ministerial order for the frontier at Hamburg in 1812; the letter of p. 39 shows no passport in April (the two are not opposed: the order may come later; not read). The later letters of 1812 to 1822: **not read** |
+| E52b | Berthollet and Berzelius, and Gay-Lussac | early 1811 | **Use of work, shown by a letter**: Berzelius used Gay-Lussac's measured volumes of gas compounds ("déterminations ... faites par M. Gay-Lussac") in his own work on proportions, and came to Gay-Lussac's work through the Arcueil *Mémoires* that Berthollet gave him. A letter of Berzelius (printed p. 25, the date line not read; before 23 Sept. 1811) says he has asked "M. d'Ohsson" (his function is not stated on the page) for "l'ouvrage nouveau de MM. Thénard et Gay-Lussac" (the *Recherches physico-chimiques*, 1811: inference by the agent); the letters are in order, so it is earlier than the letter of 23 Sept. 1811 (letter 11). The gift to Berzelius **parallels the gift to Dalton in autumn 1809** (D37). | **use of work** | Bref 1:1 pp. 14, 25 | D | "ces mémoires me sont d'autant plus chers qu'outre toutes les choses intéressantes y contenues, elles m'ont procuré une connaissance plus détaillée des travaux de M. Gay-Lussac" | IMG | no letter of Berzelius to Gay-Lussac found |
+| E53 | Berzelius and Davy | 1812, London | Berzelius at the Royal Institution; Davy says he proposed Berzelius to the Royal Society: "Wie ich später erfuhr, war dies gar nicht der Fall gewesen" | **tie** (a visit; one party tells it) | BA | R | the quote of the cell | OCR | Davy's side: not found |
+| E54 | Berzelius and Gay-Lussac | before 1818 | **No meeting and no letter between the two found.** BA names Gay-Lussac first in the Paris visit of 1818; the letters of 1810 to 1811 (E52, E52b) show a **use of work** by Berzelius, through Berthollet | — | BA; SW | R; H | SW pp. 105 to 106 (H): "Gay-Lussac und Thenard ... schlossen sich nach kurzem Widerstand den Anhängern der chloristischen Theorie an" (a judgement by a historian, not by Berzelius) | OCR | — |
+| E55 | Berzelius and Thomson | 1813 | The *Annals of Philosophy*, 1813 to 1814: **date only, read by task `later`** | use of work | `ch10-later.md` | — | — | — | — |
+| E56 | Plana and Avogadro | 1816 | Plana's letter of 29 Oct. 1816 and the printing of Avogadro's work in the *Biblioteca Italiana* (DBI says Plana "promosse la pubblicazione") | **tie** | reused: `EVIDENCE.md` lines 3508 to 3517; DBI | D; SEC | — | reused | DBI is consistent with step 5 (Plana helped to print Avogadro in 1816); DBI cites no document |
+| E57 | Botto and Avogadro | 1838; 1858 | The joint memoir (reused, lines 3529 to 3536); Botto's notice of Avogadro: Guareschi cites 1857 p. 475, step 5 has 1858 p. 479 (**differ**) | **tie**; **judgement in print** (a pupil) | reused; GU | D; R | SP quotes "un'altra espositiva di esperienze, in cui gli fui socio" (inference: from Botto's notice) | reused; SEC | the notice: no scan found |
+| E58 | Thénard and Gay-Lussac | 1808 to 1811 | Joint work; the *Recherches physico-chimiques* title page names both as "Membres de l'Institut" | **tie** | RP1811 title page; reused G16, G19 | D | "Par MM. GAY-LUSSAC et THENARD" | OCR | — |
+| E59 | Delamétherie and Avogadro | July 1811; Jan. to Feb. 1814 | The essay of 1811 is printed in Delamétherie's *Journal de physique* 73, p. 58; the memoir of 1814 is sent to him in January 1814 (**reused from `ch10-later.md`**) | **tie** for 1814 (sent and printed); for 1811 **use of work** only (no covering letter found: the head of the printed essay names no addressee) | `bub_gb_MxgTAAAAQAAJ`; `ch10-later.md` | D | "Essai d'une manière de déterminer les masses relatives des molécules élémentaires des corps ... par A. Avogadro" | OCR | — |
+| E60 | Thomson and Dalton | 13 Nov. 1809 | **Reused**: `ch09-lives.md` D36 (a letter that names Gay-Lussac's memoir) | **tie**; names the memoir | reused | D | see D36 | reused | — |
+| E61 | Dalton and Gay-Lussac | 1808 to 1810 | "Two prints, two directions" only if both name the other. **To be taken from `ch10-volumes.md`** (the memoir names Dalton, read there; Dalton's Part II names the memoir, read there). Not copied. | to be taken from `ch10-volumes.md` | — | — | — | — | — |
+| E62 | Cuvier on Dalton, Wollaston, Proust, Gay-Lussac | after 6 Nov. 1822 | The "Rapport" (Recueil t. 3, p. 494): Proust's fixed proportions, "M. Dalton, M. Wollaston ... jusqu'à la démonstration", "M. Gay-Lussac a rendu cette loi certaine pour tous les gaz". **Avogadro is not named.** | **judgement in print** | CU | R | the quotes of the cell | OCR | date of the report: not read |
+
+## E3. "No tie found" items, with what was searched
+
+- **Avogadro and Gay-Lussac; Avogadro and Dalton ("no contact", `EVIDENCE.md` line 81); Avogadro and Ampère; Avogadro and Berzelius; Avogadro and Berthollet; Avogadro and Humboldt; Avogadro and Davy:** step 5 already found none (`EVIDENCE.md` lines 3502 to 3577; chapter 10 task). **New searches in this pass, all negative for a tie:** the OCR of Bruhns vol. 1 for "Avogadro" (no match; and "Ampère" no match), the OCR of Berzelius's autobiographical notes for "Avogadro" (no match in the notes; the volume binds a German translation of Guareschi's essay after them, which is not Berzelius's text), the OCR of Cuvier's éloge of Berthollet and of the "Rapport" for "Avogadro" (no match; the "Rapport" names Proust, Dalton, Wollaston and Gay-Lussac). **One new judgement in print that names him: Ampère's note of 1814 (`ch10-later.md` L-R10-10): "j'ai appris que M. Avogrado avait fait de cette dernière idée la base d'un travail ..."** Class: judgement in print (Ampère names Avogadro; no answer found).
+- **Humboldt and Ampère:** no match for "Ampère" in the OCR of Bruhns vol. 1. No tie found (vol. 2 not opened; Dalton's journal, E47, names both on different days).
+- **Humboldt and Avogadro:** no match in Bruhns vol. 1.
+- **Berzelius and Dulong, Berzelius and Dalton:** chapter 12.
+- **Wollaston (the scale of 1814), Proust, Cannizzaro:** Wollaston and Proust appear only in the Cuvier passage (E62); the date of Wollaston's scale was **not searched in this pass** (the task asks the date only); Cannizzaro: chapter 21, `EVIDENCE.md` line 3421, no tie found.
+- **Plana at Arcueil; Botto at Arcueil:** not on the three lists. **No tie found.**
+
+## E4. Findings about the usual stories that arise here
+
+1. The members of Arcueil at the three dates are 9, 10 and 12 names; Gay-Lussac is on all three lists, Berthollet on all three, Ampère on none, Avogadro on none, Plana on none, Dulong and Arago only in 1817.
+2. Ampère's "same Institut section" with Gay-Lussac is not supported: physics against geometry (E46).
+
+---
+
+## Timeline 1805 to 1822 (lives report, Part D)
+
+One row for each dated act of the persons above that a document gives. Weekdays by `dates.py` (Python; it prints PASS). The Republican calendar ended on 31 Dec. 1805; no conversion table is needed. A row marked "reused" is not searched again. "Task list" means: the date comes from the task text and chapter notes, **no document was opened in this pass**.
+
+| Date | Weekday | Act | Source and page | Type | Label |
+|---|---|---|---|---|---|
+| 1805 (summer to Nov.) | — | Humboldt and Gay-Lussac: the joint eudiometric work; the journey to Italy and Berlin. Date of the paper: **read by task `volumes`**. | `ch09-lives.md` G10, G11 | — | reused |
+| 17 Sept. 1805 | Tuesday | Humboldt starts from Rome for home with Gay-Lussac. | BR (Part C, HU4) | H | OCR |
+| 28 Oct. 1805 | Monday | Humboldt's letter from Heilbronn: "accompanied by my friend M. Gay-Lussac". | BR pp. 353 to 354 | D | OCR |
+| 8 Dec. 1806 | Monday | Gay-Lussac elected to the first class of the Institut (physics section) in the place of Brisson. | RH; DSB | SEC | SEC |
+| 9 July 1807 | Thursday | Preface of Arcueil tome 1, signed "Arcueil, 9 juillet 1807": the Society meets "tous les 15 jours". | AR1807 p. iv | D | IMG |
+| 7 Mar. 1808 | Monday | Thénard and Gay-Lussac announce potassium and sodium by a chemical method. | DSB | SEC | SEC |
+| 3 June 1808 | Friday | Gay-Lussac burnt by potassium (RC). | RC | SEC | SEC |
+| 31 Dec. 1808 | Saturday | The combining volumes announced at the Société philomathique. **Date only; the memoir is read by task `volumes`.** | DSB; `ch10-volumes.md` | SEC | SEC |
+| 27 Feb. 1809 | Monday | Gay-Lussac and Thénard read their memoir on oxymuriatic acid at the Institut. | TF | SEC | SEC |
+| 7 June 1809 | Wednesday | The members' list of Arcueil tome 2 (10 names), dated "Arcueil, 7 juin 1809". The volume is printed at Paris by Bernard, "M.DCCC.IX". | AR1809 leaf 8 | D | IMG |
+| 14 Apr. or 11 May 1809 | Friday; Thursday | Gay-Lussac's chair of physics at the Faculté des sciences (two values; GN7). | RC; RH | SEC | SEC |
+| autumn 1809 | — | Berthollet's gift of the Arcueil *Mémoires* to Dalton. | `ch09-lives.md` D37 | D | reused |
+| 13 Nov. 1809 | Monday | Thomson writes to Dalton: "The most important paper respecting your atomic theory is by Gay-Lussac." | `ch09-lives.md` D36 | D | reused |
+| 26 Feb. 1810 | Monday | Berthollet to Berzelius: the Annales de chimie will pay for extracts; Böker's translation of Berzelius's work on proportions will soon be printed. | *Bref* 1:1 p. 6 | D | IMG |
+| 28 Sept. 1810 | Friday | Berthollet to Berzelius: he will send the first two volumes of the memoirs of "une Société qui se réunit chez moi à Arcueil". (Berzelius had written on 1 Aug. 1810, a Wednesday.) | *Bref* 1:1 pp. 8 to 9 | D | IMG |
+| 1810 | — | Dalton, *New System*, Part II (the year only; date of the volume: task list). Gay-Lussac succeeds Fourcroy at the École polytechnique (1 Jan. or 17 Feb. 1810; GN11). | task list; RH; DSB | — | SEC |
+| early 1811 (the editor's date) | — | Berzelius to Berthollet: thanks for the Arcueil volumes; Gay-Lussac's gas determinations "m'ont aidé considérablement". | *Bref* 1:1 pp. 14 to 15 | D | IMG |
+| July 1811 | — | Avogadro's essay, *Journal de physique* 73, "JUILLET an 1811", p. 58: "Essai d'une manière de déterminer les masses relatives des molécules élémentaires des corps". No day is printed. | `bub_gb_MxgTAAAAQAAJ`, the contents page and p. 58 head | D | OCR |
+| 1811 | — | Gay-Lussac and Thénard, *Recherches physico-chimiques*, tome 1, Paris, Deterville. | RP1811 | D | OCR |
+| 1812 | — | Davy's *Elements of Chemical Philosophy* (the year only; task list). Berzelius's journey to London (spring to Nov. 1812): BZ6; his passport letter to Berthollet (after 3 April): *Bref* 1:1 p. 39. | task list; BA; *Bref* | — | NO; OCR; IMG |
+| 23 Nov. 1813 | Tuesday | Ampère, Clément and Désormes show iodine to Davy at Paris (Faraday's journal). | FA p. 95 | D | IMG |
+| 8 Dec. 1813 | Wednesday | Faraday with Davy hears Gay-Lussac's lesson at the École polytechnique (the month taken from the weekday: GN14). | FA p. 99 | D | IMG |
+| Oct. 1813 to Mar. 1814 | — | Davy at Paris, with Faraday. | task list; FA | — | NO |
+| 1813 to 1814 | — | Berzelius's tables of weights in the *Annals of Philosophy*: **date only; read by task `later`.** | `ch10-later.md` | — | — |
+| Jan. 1814; Feb. 1814 | — | Avogadro's second memoir sent to Delamétherie (Jan.) and printed in the Feb. 1814 number, p. 131: **reused from `ch10-later.md`**. | `ch10-later.md` | D | their labels |
+| 11 Mar. 1814 | Friday | Ampère's letter to Roux: his work with Davy and the Institut seat. | VA pp. 263 to 266 | D | OCR |
+| 30 Apr. 1814 | Saturday | The volume date of *Annales de chimie* 90, which prints Ampère's letter to Berthollet (pp. 43 to 86; the letter undated). | `ch10-later.md` L-R10-8 | D | their labels |
+| 31 July 1814 | — | *Annales de chimie* 91: Gay-Lussac's memoir on iodine, which names Ampère in a note. | `ch10-later.md` L-R10-13 | D | OCR |
+| 3 Sept. 1814 | Saturday | Ampère to Ballanche and to Pictet: the manuscript is "entre les mains de Monsieur Berthollet". | VA; `ch10-later.md` L-R10-11 | D | OCR; SEC |
+| Nov. 1814 | — | The Académie elects Ampère (the day not found). | VA; MT; EH | H; SEC | OCR; SEC |
+| 29 Oct. 1816 | Tuesday | Plana's letter to Avogadro; Avogadro's letter of 26 Oct. (a Saturday). **Reused from `EVIDENCE.md` lines 3508 to 3517.** | `EVIDENCE.md` | D | reused |
+| 1817 | — | Arcueil tome 3 (Paris, Perronneau, "M.DCCC.XVII"): 12 members; the avertissement says the volume "aurait dû paraître" more than three years before. | AR1817 | D | OCR |
+| 1818 | — | Dalton and Berzelius: **chapter 12, one line, not searched.** Berzelius ennobled (BZ9). Berzelius at Paris from 24 Aug. 1818 (BZ10). | BA; SA | R; SEC | OCR; SEC |
+| 12 Apr. 1819 | Monday | Dulong and Petit: **chapter 12, date only.** | task list | — | NO |
+| 18 Sept. 1819 | Saturday | Avogadro retires from Vercelli, with a pension of lire 300. | GU p. CXXXII | D | IMG |
+| 21 Nov. 1819 | Sunday | Avogadro an effective member of the Academy of Turin (V16 of Part A; GU gives no source). | GU p. II | H | IMG |
+| 22 July 1820 | Saturday | The minister's letter on the chair of sublime physics at Turin. | GU (p02 A1) | D | IMG |
+| 6 Nov. 1820 | Monday | The decree founding the chair of sublime physics (the first Italian chair of physics; usual: tested in Part A). | GU p. III (p02 A1) | D | IMG |
+| 14 Feb. 1821 | Wednesday | Avogadro's memoir read at the Academy of Turin (Part A). | GU | H | OCR |
+| 8 or 10 Mar. 1821 | Thursday; Saturday | The Piedmont rising begins at the citadel of Alessandria (**Treccani "8 marzo"; it.wikipedia "10 marzo"**: differ); the garrisons of Vercelli and Turin follow (it.wikipedia). | Treccani, "Moti del 1820-21"; it.wikipedia "Moti del 1820-1821" | SEC | SEC |
+| 12 Mar. 1821 | Monday | Victor Emmanuel I abdicates (Treccani; the abdication is dated 13 Mar. in other accounts: not searched). | Treccani | SEC | SEC |
+| 8 Apr. 1821 | Sunday | Defeat of the insurgents at Novara. | Treccani; Carosotti | SEC | SEC |
+| 9 Dec. 1821 | Sunday | Avogadro's second memoir of 1821 read (Part A). | GU | H | OCR |
+| 23 and 24 July 1822 | Tuesday; Wednesday | The audience ("ieri") that suppresses four chairs (palaeography, archaeology, sublime physics, public economy) and the decree of 24 July; the body of GU says 31 July (**differs**). | GU p. III, note (IMG) | D | IMG |
+| 7, 8 and 14 July 1822 | Sunday; Monday; Sunday | Dalton at Paris: dinner at Arcueil, Thénard, Gay-Lussac, Ampère, Humboldt. **Reused from `ch09-lives.md` D46.** | reused | D | OCR |
+| 6 Nov. 1822 | Wednesday | Berthollet dies; the sword legacy to Gay-Lussac (G23). | CU; `ch09-lives.md` G23 | R | OCR |
+
+---
+
+## Usual stories tested (lives report, Part H)
+
+| Story | Result | Evidence |
+|---|---|---|
+| "Avogadro was a lawyer who turned to physics at 24" | **Partly supported; the age is not documented.** He took law degrees (1792, 1795, doctor of ecclesiastical law 1796), served as Avvocato dei Poveri and as secretary of the Prefecture of the Eridano (1801). Guareschi (H, no document printed) says he studied mathematics and physics "assiduamente" in 1800 to 1805 (aged 24 to 29). | Part A: V3, V4, V5 |
+| "Avogadro lost his chair in 1822 because he supported the revolution of 1821" | **Not supported by the document.** The decree (24 July 1822, page image) suppresses four chairs (palaeography, archaeology, sublime physics, public economy) and the Azienda and the Collegio delle Provincie, and gives no reason. "Causa i moti del 1821" is Guareschi's (H, 1911); Chiò (R, 1857) says the sad times "after the political movement of 1821" struck the chair; Sparavigna (SEC, 2016) says "un suo sospetto entusiasmo". **No act of Avogadro in the rising is printed anywhere that I read**; the OCR of Guareschi pp. I to CXL has no hit for "carbonar", "rivoluz", "Santarosa" in that sense. | Part A: A0.8, V20; L-V10-21; Part D (dates of the rising) |
+| "Avogadro's hypothesis was ignored for 50 years" | **Not tested as stated** (the task allows only what I meet). Met: Ampère names "Avogrado" in print in 1814 (`ch10-later.md` L-R10-10); Cuvier's report on fixed proportions (after Nov. 1822) names Proust, Dalton, Wollaston and Gay-Lussac and not Avogadro (L-V10-18); Berzelius's autobiographical notes do not name him; Bruhns vol. 1 does not name him. Guareschi's essay in German (bound in IA `jakobberzeliusse00berzuoft`, p. 143 in the OCR; the speaker was not read) quotes a writer who calls the equal-volumes rule "the famous theorem of Ampère and Berzelius" (a misattribution in print, date not read). | E3; E62 |
+| "Ampère and Avogadro were in contact" | **No tie found** (step 5). New: one judgement in print by Ampère (1814, a note naming "Avogrado": he learned of the idea after writing his memoir). No answer by Avogadro found. | E3; `ch10-later.md` L-R10-10 |
+| "Berzelius met Gay-Lussac in 1813" | **Not supported.** BA names the first meeting in Paris in 1818. In letters of 1810 to 1811 Berzelius uses Gay-Lussac's gas determinations and says the Arcueil volumes taught him Gay-Lussac's work: a use of work, not a meeting. | E52b; E54; BZ13 |
+| "Gay-Lussac and Berthollet were friends at Arcueil" | **Half supported.** Documents of the time: both on the lists of 1807, 1809, 1817; Berthollet's own letter of 28 Sept. 1810: the Society "se réunit chez moi à Arcueil". "Friends": type R only (Arago 1852; Cuvier 1824 on the host). | E1; L-V10-1 to L-V10-4, L-V10-23 |
+| "Humboldt brought Gay-Lussac the eudiometer and the law" | **Not supported.** Bruhns (via Arago): the severe criticism of Humboldt's eudiometry came from Gay-Lussac, and the joint work dates from Humboldt's return in 1804. | E49; L-V10-13 |
+| "Berzelius was ennobled as baron in 1835" | **Half right:** ennobled 1818, baron 1835 (SA, BK, SEC). | L-V10-15 |
+| "Ampère and Gay-Lussac sat in the same Institut section" | **Not supported:** Gay-Lussac in physics (elected 8 Dec. 1806), Ampère in geometry (1814). | E46 |
+| "Plana was born on Tuesday 6 Nov. 1781" | **One of three values:** 6 Nov. (MacTutor), 8 Nov. (Treccani DBI), 8 Feb. 1781 (Enciclopedia italiana). | L-V10-19 |
+| "Berthollet wrote the preface of Arcueil tome 1" | **Type R only:** the preface names no one; Cuvier (1824) says so. | L-V10-2, L-V10-3 |
+| "Gay-Lussac's chair of physics: 1809" | **Three values** (14 Apr. 1809, 11 May 1809, 1808) in four secondary sources; no document of the time. | L-V10-17 |
+| "Ampère's chair at the Collège de France: 1824" | **1824 in three secondary sources, 1826 in MacTutor; Valson gives 1824 and 1829.** | L-V10-11 |
+
+---
+
+## The statement of the law, every general sentence (volumes report 2.2)
+
+1. p. 208: programme: "ces substances se combinent entre elles dans des rapports très-simples, et que la contraction de volume qu'elles éprouvent par la combinaison suit aussi une loi régulière".
+2. p. 214: "On pourroit conclure déjà que les gaz se combinent entre eux dans des rapports très-simples; mais je vais en donner encore de nouvelles preuves."
+3. p. 218: "tous les gaz en agissant les uns sur les autres, se combinent toujours dans les rapports les plus simples; ... le rapport de combinaison est de 1 à 1, de 1 à 2, ou de 1 à 3" and "les gaz ... donnent toujours lieu à des composés dont les élémens, en volume, sont des multiples les uns des autres".
+4. p. 233 (conclusion): "se font toujours dans les rapports les plus simples, et tels qu'en représentant l'un des termes par l'unité, l'autre est 1 ou 2 ou au plus 3."
+5. p. 233-234: the contraction has "des rapports simples avec le volume de l'un d'eux".
+Note on the usual statement: the memoir never says "whole numbers" in those words; it says "multiples", "1 ou 2 ou au plus 3", and "à-peu-près exact" for the contraction (p. 227). The first sentence of the programme and the conclusion say "toujours" (always). The memoir **limits** the claim to the gaseous state (pp. 208, 233): "ces rapports de volume ne s'observent point dans les substances solides et liquides, ou lorsqu'on considère les poids".
+
+## Table of every datum of the memoir of 1808 (volumes report 2.3)
+
+Columns: no.; reagents (names as printed); volumes before; volume after / product; contraction; density used; ratio b/a; nearest simple ratio; deviation (script); source of the datum; page; the quantities a modern reader needs (temperature, pressure, water vapour, purity): **none printed anywhere in the memoir** (no temperature, no pressure, no mercury height; the author states for the gases only that ammonia is "gaz alcalin", fluoboric gas is made from pure fluate of lime and vitreous boracic acid (p. 210 note), and CO "provenant de la distillation de l'oxide de zinc et du charbon fortement calciné" (p. 215)).
+| no | reagents | in | out | contraction (author) | densities used | ratio | nearest | dev | source | p. |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | gaz muriatique + gaz ammoniacal | 100 : 100 | neutral salt | -- | -- | 1:1 | 1:1 | 0.00 % | his own ("précisément") | 210 |
+| 2 | gaz fluoborique + gaz ammoniacal | 100 : 100 (neutral); 100 : 200 (excess of base) | salt | -- | -- | 1:1; 1:2 | same | 0.00 % | his own, with Thénard (name of the gas) | 210-211 |
+| 3 | gaz carbonique + gaz ammoniacal | 100 : 200 (sous-carbonate) | salt | -- | -- | 1:2 | 1:2 | 0.00 % | his own; the neutral salt 1:1 only inferred | 211 |
+| 4 | ammoniaque = azote + hydrogène | 100 N : 300 H | -- (product 200 vol by contraction half the total, p. 226) | half of 4 | H 0,07321; N 0,96913 | 1:3 | 1:3 | 0.00 % | A. Berthollet | 214, 226 |
+| 5 | acide sulfurique = gaz sulfureux + oxigène | 100 : 50 | -- | -- | SO2 2,265 (Kirwan) | 2:1 | 2:1 | 0.00 % | his own, tome 1 of Arcueil | 215, 220 |
+| 6 | gaz oxide de carbone + oxigène | 100 : 50 | 100 gaz carbonique | 50 = whole volume of O | CO2 1,5196 | 2:1 | 2:1 | 0.00 % | Berthollet (p. 218 "d'après M. Berthollet") | 215, 218-219 |
+| 7 | azote + oxigène -> gaz oxide d'azote (Davy converted) | 100 : 49,5 | -- | -- | not printed (see script) | 1:0.495 | 1:1/2 | -1.00 % | Davy, by weight, converted by Gay-Lussac | 215-216 |
+| 8 | azote + oxigène -> gaz nitreux (Davy converted) | 100 : 108,9 | -- | -- | not printed | 1:1.089 | 1:1 | +8.90 % | Davy | 215-216 |
+| 9 | azote + oxigène -> acide nitrique (Davy converted) | 100 : 204,7 | -- | -- | not printed | 1:2.047 | 1:2 | +2.35 % | Davy | 215-216 |
+| 10 | gaz nitreux + potassium | 100 NO | 50 N left "exactement" | -- | NO weighed by Bérard "à Arcueil" | NO = 1:1 | 1:1 | 0.00 % | his own, with Bérard's density | 216 |
+| 11 | acide nitrique admitted | 100 N : 200 O | -- | -- | -- | 1:2 | 1:2 | 0.00 % | admitted | 216 |
+| 12 | acide muriatique oxigéné (by weight 22,92 : 77,08 -> volumes) | 300,0 : 103,2 | -- | half of the total | HCl 1,278; O 1,10359 | 3:1 (as admitted 300:100) | 3:1 | +3.20 % | his own and Thénard's; weights "diffèrent très-peu de celles de M. Chenevix" | 216-217 |
+| 13 | eau (Humboldt and Gay-Lussac) | 100 O : 200 H | -- | 50 = whole O | vapour 0,625 | 1:2 | 1:2 | 0.00 % | "rapport exact ... que nous avions déterminé, M. Humboldt et moi" | 210 |
+| 14 | gaz sulfureux + oxigène | -- (cinnabar heated in O: 100 O -> 93 SO2) | 93 | -- | -- | 1:0.93 | 1:1 | -7.00 % | his own, declared not reliable | 222 note |
+| 15 | gaz hydrogène + gaz oxide d'azote | 100 H : 97,5 N2O | 102 N left | -- | -- | 1:0.975 | 1:1 | -2.50 % | Davy ("par des expériences de M. Davy") | 223-224 |
+| 16 | gaz hydrogène phosphuré + gaz oxide d'azote | 100 : 250 | 250 N left "exactement" | -- | -- | 1:2.5 | none (2:1 or 3:1 are 20 % and 17 % off) | -16.67 % from 3 | Davy | 224 |
+| 17 | mercury vapour (hypothesis) | 100 Hg absorb 4,16 O (Fourcroy and Thénard) | -- | -- | -- | -- | -- | -- | analogy, "ne sont fondées que sur des analogies" | 230 |
+Counts: of the 16 pairs of volumes in rows 1 to 16: printed as exact whole-number ratios (100 : 100, 100 : 200, 100 : 300, 100 : 50, ...) in 12 rows (1-6, 10, 11, 12 "as admitted", 13, 4 and 5); printed as measured with a deviation in 6 rows (7, 8, 9, 12 as converted, 14, 15); row 16 (100 : 250 in the output) is not a ratio of the reagents that is 1, 2 or 3. **The author's words on the rounding:** p. 216 "diffèrent peu", "s'écarte un peu", "La différence n'est cependant pas très-grande, et elle est telle qu'on pourroit l'attendre dans de semblables expériences; mais je me suis assuré qu'elle est entièrement nulle"; p. 227 "à-peu-près exact", "de très-petites différences"; p. 221 "d'un cinquantième ... probablement nulle si les données ... étoient plus exactes"; p. 224 "à très-peu-près égal". **FLAG per the rule A (the author says "exactement"/"précisément" where he reports a measured ratio): rows 1 and 3 are stated "précisément"/"exactement" without any data or uncertainty; the two rows that carry numbers (the author's own 93:100 and Davy's 108,9:100) deviate by -7.0 % and +8.9 %, more than 1 %; the author discards both: the 93 as unreliable (p. 222 note) and the 108,9 by his own trial of the potassium (p. 216: "exactement 50").**
+
+## Recomputation of the densities and compositions (volumes report 2.4)
+
+Densities (air = 1) printed at p. 252 (IMG): air 1,00000; O 1,10359; N 0,96913; H 0,07321; CO2 1,5196; NH3 0,59669; HCl 1,278; N2O 1,61414 (Davy) or 1,36293 (Berthollet); NO 1,0788 (digit illegible in the table; p. 224 prints 1,038); SO2 2,265 (Kirwan); CO 0,9569 (Cruickshanks); water vapour 0,6896 (Tralès); oxymuriatic 2,470 (Thénard and Gay-Lussac). "Densités calculées d'après la proportion des élémens et la contraction de volume": NH3 0,59438; N2O 1,52092; NO 1,03636; CO 0,96782; vapour 0,625; oxymuriatic 2,468.
+| item | printed | computed | diff | result |
+|---|---|---|---|---|
+| N2O = (N + O/2)/1 | 1,52092 | 1,520925 | +0.000005 | ok |
+| NO = (N + O)/2 | 1,03636 | 1,036360 | 0 | ok |
+| NH3 = (3H + N)/2 | 0,59438 | 0,594380 | 0 | ok |
+| vapour = H + O/2 | 0,625 | 0,625005 | +0.000005 | ok |
+| oxymuriatic = (3 HCl + O)/2 | 2,468 | 2,468795 | +0.000795 | FLAG (tolerance 0.0005; text p. 226 prints 2,468) |
+| CO = CO2 - O/2 | 0,96782 (table), 0,9678 (text) | 0,967805 | -0.000015 | FLAG (rounding of the 4-decimal input 1,5196) |
+| SO2 chain p. 220: 2x2,265 + 1,10359 | 5,63359 | 5,63359 | 0 | ok; x 138/238 = 3,26653 (ok); -1,10359 = 2,16294 (ok); /2 = 1,08147 (ok); difference 2,00 % ("deux centièmes", "un cinquantième" ok) |
+| SO2 O per 100 S, no contraction | 95,02 | 95,0216 | +0.0016 | ok |
+| SO2 with 138 x 2/3 | 92,0 | 92,0 | 0 | ok; density 2,30314 (ok, 2,303144) |
+| phosphorous acid 114 x 2/3 | 76,0 | 76,0 | 0 | ok |
+Compositions by weight (table p. 253 against the same densities): N2O N 63,72 (ok); NO 46,757 (computed 46,7564, FLAG by 0.0006); HNO3 30,512 (30,5112, FLAG 0.0008); nitrous acid gas 34,507 (34,5077); NH3 81,525 (81,5244); CO2 O 72,624 (ok); CO O 57,01 (57,014, ok); SO3 O 57,984 (57,9832, FLAG 0.0008); SO2 O 47,917 (ok). Those differences (about 0.001 in the third decimal) are rounding of inputs. **Two real FLAGs:** (a) **water by weight 86,733 | 13,267 (table p. 253) does not follow from the densities of p. 252: 100 H + 50 O gives O 88,286 % (O:H = 7,537), the table prints O:H = 6,538; the table's figure is not computed from the memoir's own densities** (it lies between the value of Fourcroy 85,7 and that of Humboldt and Gay-Lussac 87,4 quoted by Dalton, which are not the same as the table's; source not printed); (b) oxymuriatic acid by weight 77,65 | 22,35 (table) is computed with the density 1,278 of muriatic gas **uncorrected for its water** (22,3508); with the 3/4 correction of the footnote p. 213 it would be 27,73 % O. The text of p. 216 prints 77,08 | 22,92 (his own experiments, dry acid). Davy's weights converted to volumes (p. 215): the densities used are not printed; with those of p. 252 the results are 50,91 | 111,54 | 209,87 O per 100 N; the printed 49,5 | 108,9 | 204,7 imply an O/N density ratio of 1,171 | 1,166 | 1,168 against 1,1387 of p. 252: **FLAG: not reproducible from the table.** Oxymuriatic acid p. 216-217: 22,92 : 77,08 with HCl 1,278 gives 103,30 (printed 103,2: FLAG at tolerance 0.1; difference 0.10).
+Sums of the printed pairs by weight: 38,35 + 61,65, 43,98 + 56,02, 28,19 + 71,81, 63,30 + 36,70, 44,05 + 55,95, 29,50 + 70,50, 22,92 + 77,08, 73,34 + 26,66 are each 100 (ok). Weights of ammonium muriate and carbonates: with NH3 0,5964 (value implied by 160,7 on p. 213) 38,356 (printed 38,35: ok); with 0,59669 38,368 (FLAG at 0.01).
+Gas density difference against experiment (relative): Cruickshanks CO 0,9569 against 0,96782: -1,13 %; NO direct 1,038 against 1,036: +0,16 %; NH3 0,59669 against 0,59438: +0,39 %; oxymuriatic 2,470 against 2,468: +0,08 %; Davy N2O 1,61414 against 1,52092: +6,13 % (the author rejects Davy's value: p. 223 "il est aisé de faire voir par des expériences de M. Davy, que la contraction apparente est précisément de tout le volume du gaz oxigène ajouté").
+Steam: Tralès 10:14,5 = 0,68966 (printed 0,6896); 10:16 = 0,625; 1728 = 12^3 ok; 1488/1700,6 = 0,87499 = 14/16 ok (consistent).
+Mercury (p. 230): FLAG, not reproducible (the unit of 8,20 is not defined; (100/8,20)/(4,16/4,10) = 12,02 is near 12,01 but this reading is the agent's guess).
+
+## The tests of the volumes task (volumes report 2.8)
+
+- **(a) Reading date:** supported by the first printing (IMG p. 207): "Lu à la Société Philomatique, le 31 décembre 1808." Weekday Saturday (script). The habit of the Société philomathique (sittings on Saturdays): **not found** in what I read; I opened no document that gives the day of its sittings (the Nouveau Bulletin may; source 2).
+- **(d) No inference to equal numbers of particles in equal volumes:** supported (see 2.6: none printed).
+- **(e) D36 (Thomson to Dalton, 13 Nov. 1809, a Monday; text from Roscoe 1895 p. 157 as chapter 9 records it, not seen here): "It is entirely favourable to it ... though respect for Berthollet induces him to speak cautiously":** half 1 ("entirely favourable"): **partly supported.** The memoir says "très-favorables à cette théorie" (p. 231) and "ingénieuse" (p. 231), but also, at the head, "nous verrons en effet qu'elle n'est pas entièrement exacte" (p. 210) and at p. 209 footnote that Dalton's researches "n'ont point de rapport avec les miennes". The memoir ends with a conciliation of Berthollet and Dalton/Proust (p. 232), not with an adoption of Dalton. Half 2 (motive: respect for Berthollet): **not decided by the memoir**: it prints no motive; it names Berthollet as an authority ("il faut d'abord admettre, avec M. Berthollet", p. 232) and states Berthollet's view before and after Dalton's; Gay-Lussac's disagreement with a number of Berthollet (213) is stated without an honorific beyond "M.". The word "cautiously" matches "il est aisé de les concilier" (p. 232), but that is the agent's reading.
+- **(f) Thénard and Gay-Lussac "since the reading":** the French note is footnote (1) on p. 217 (IMG): it is **in the first printing**; it concerns muriatic gas (a quarter of its weight of water), **not carbonic acid**; it dates a revision of the text between 31 Dec. 1808 and the printing (list of members dated 7 June 1809). The memoir read on 31 Dec. 1808 therefore differs from the printed one at least by this note (the note says so itself).
+- **Where the memoir says "Dalton's researches have no connection with mine":** footnote p. 209 (IMG), word for word in 1.4; the English translation (1893) translates "n'ont point de rapport avec les miennes" as "have no connection with mine": consistent. "Thomson, tom. 6": the print gives only "tom. 6" with no title; the next memoir (p. 244) cites "la Chimie de M. Thomson, 6e vol., pag. 161" for Dalton's paper of Phil. Mag. vol. XXIII, which shows that "Thomson" means the French translation of the System of Chemistry in at least 6 volumes (to confirm: source 5). The memoir cites "New System of chemical philosophy, pag. 213" (the page of Part I 1808 per the chapter 9 record: aim and series of combinations).
+
+## Abstract against memoir (volumes report 3.3)
+
+| point | Nouveau Bulletin (N°. 18, March 1809, pp. 298-301) | memoir (Arcueil tome 2, pp. 207-234) |
+|---|---|---|
+| Dalton, Proust, Berthollet's theory | **not named; 0 occurrences of "Dalton" in tome I (OCR); the discussion of constant and variable proportions is absent**; the closing words say the "considérations" (the pp. 230-234 material) "ne sont pas susceptibles d'extrait" | named pp. 209, 210, 231; reconciliation p. 232 |
+| Humboldt's water figure | "100 parties de gaz oxigène saturent exactement 200 parties de gaz hydrogène", "sur l'analyse de l'air atmosphérique" | p. 210: "rapport exact de 100 de gaz oxigène à 200 de gaz hydrogène que nous avions déterminé, M. Humboldt et moi, pour les proportions de l'eau"; no mention of the air |
+| name of BF3 | "gaz fluorique", footnote on preparation | "gaz fluoborique" (footnote: the name given by Thénard and Gay-Lussac) |
+| oxymuriatic acid | **100 muriatic : 50 oxygen (2:1)**, from Chenevix 77.5/22.5 and Kirwan's density of muriatic gas | **300 muriatic : 100 oxygen (3:1)** from his own 77.08/22.92 and 1,278, 300,0 : 103,2; p. 217 note on the water of the muriatic gas |
+| density of oxymuriatic gas | observed 2,470; calculated 2,480 (muriatic gas + 1/2 oxygen) | observed 2,470; calculated 2,468 ((3 x 1,278 + 1,10359)/2) |
+| range of ratios | "de 1 à 1, de 1 à 2, ou de 2 à 1" with oxygen; "1 à 3" for two combustibles (N and H) | "1 à 1, 1 à 2, ou 1 à 3" (p. 218); "1 à 1, 1 à 2, 1 à 1/2" for combustibles with oxygen (p. 229); "1 ou 2 ou au plus 3" (p. 233) |
+| hedge on the contraction | "toujours en rapport simple" | p. 227: "à-peu-près exact", "de très-petites différences", "probable ... on les verroit disparoître" |
+| CO | 100 O + 200 CO -> 200 CO2 (p. 298); 50 O + 100 CO -> 100 CO2 (p. 300); density "1 : 1,054"; Cruikshanks "1 à 1,045" | 0,9678 against Cruikshanks 0,9569 (1/0,9569 = 1,045, consistent with the Bulletin; **1/0,9678 = 1,033, not 1,054: FLAG, the Bulletin's 1,054 does not follow from the memoir's number**) |
+| the gaseous state | "dépend sans doute de leur état de fluides élastiques" | pp. 208, 233: only the gaseous state shows the laws |
+| NO | no numbers: "précisément la même" | 1,036 calc. and 1,038 direct |
+| the water of muriatic gas | **not in the abstract**; but p. 302 (same number): Thénard and Gay-Lussac, "Le gaz muriatique contient 1/4 [OCR: "+"] de son poids d'eau" (read at the Institut 27 Feb. 1809, OCR) | p. 217 note: "depuis la lecture de ce Mémoire nous avons démontré" |
+| equal volumes of acid and alkali | p. 298, same | pp. 213, 233 |
+| sulfurous acid by weight | 100.0 S : 92 O only | 95,02 and 92,0 |
+**The abstract is not a copy of the memoir:** it is shorter, it omits the whole of the Dalton and Berthollet discussion and the footnotes, and its figure for oxymuriatic acid (2:1, from Chenevix and Kirwan) differs from the printed memoir (3:1, from Gay-Lussac's own weights). It says the abstract was read "par extrait". The reading-copy (31 Dec. 1808) may have had the 2:1 figure and the memoir been revised before printing: that is the agent's inference only; no document says so, except the note p. 217, which states that the water of muriatic gas was shown after the reading.
+Agent's calculation: the Bulletin's 2,480 = Kirwan's muriatic gas density + 0,5518 (half of 1,10359) if Kirwan's density is 1,929 (not printed in the Bulletin; the 1,929 is my inference from 2,480 - 0,5518 = 1,928).
+
+## Humboldt and Gay-Lussac 1805: the water ratio and the weights (volumes report 4.2, 4.3, 4.4)
+
+- p. 146 (IMG): to 100 parts of oxygen gas, 300 of hydrogen; "après les avoir enflammées par l'étincelle électrique, nous avons obtenu dans douze expériences les résidus suivans:" 100.8, 101.4, 100.5, 101.0 | 101.0, 101.7, 102.0, 101.5 | 102.0, 102.0, 101.0, 101.5 [the third column read from the image; the sum of the 12 numbers as I read them is 1216.4, mean 101.37] "dont le terme moyen est de 101.3" (printed 101.3: the computed mean is 101.37, so the print truncates by 0.07; OCR had 101.3 and a wrong 107.7: the image reads 101.7).
+- p. 147 (IMG): "Ainsi 100 d'oxigène supposé très-pur, auroient exigé 98.7 d'hydrogène" [IMG, digit "1" before "98.7" not seen; the value that follows from 300 - 101.3 is 198.7: **FLAG: the print shows 98.7, which looks like 198.7 with the leading 1 missing or not legible**]; "mais en mettant notre gaz oxigène avec du sulfure, nous avons trouvé qu'il avoit été tout absorbé à 0.004 près; il suit donc de là que **99.6 d'oxigène ont absorbé 199.1 d'hydrogène, ou que 100 en ont absorbé 199.89, ou enfin, en nombres ronds, que 100 d'oxigène demandent pour se saturer 200 d'hydrogène**." Check: 199.1 / 0.996 = 199.90 (printed 199.89, difference 0.01, rounding). Deviation of 199.89 from 200: -0.055 %.
+- Second set (p. 147 IMG): 200 oxygen + 200 hydrogen; residues 101.5, 101.3, 102.2, 102.0 | 102.0, 102.0, 101.0, 101.0 | 101.5, 102.3, 102.0, 102.0 (sum 1220.8, mean 101.73; printed "Terme moyen 101.7, Absorption moy. 298.3" = 400 - 101.7). "200 parties d'hydrogène supposé pur en exigeroient donc 98.3 d'oxigène, tandis que d'après la proportion que nous venons d'établir, il leur en faudroit 100. Mais si nous admettons que cette même proportion soit exacte, dans les 298.3 d'absorption, il ne se trouveroit que 198.8 d'hydrogène, ce qui indiqueroit 0.006 d'azote dans ce gaz." Note: the authors explain the 1.7 % gap by 0.006 of nitrogen in their hydrogen; i.e. **they adjust the second set to fit the first set's ratio.**
+- A third check (p. 147, IMG): the residues 101.0 and 101.5 plus 200 of oxygen; "Dans ces deux résidus il doit se trouver 0,008 d'azote ... 201.7 ... devroit absorber 99.1 d'oxigène ... il n'en a disparu que 295.0 ... ce dernier gaz contiendroit 0,008 d'azote" (OCR p. 148 for the end).
+- p. 148 (OCR; the page image of leaf 152 was not viewed): "Ainsi il nous paroît prouvé que 100 parties en volume de gaz oxigène, exigent à très-peu-près 200 parties de gaz hydrogène pour se saturer. D'après l'expérience de MM. Fourcroy, Vauquelin et Séguin, 100 parties du premier en demanderoient 205 du second; mais nous remarquons qu'en adoptant l'une où l'autre proportion, on peut se tromper tout au plus de 0,0035 sur la quantité absolue de l'oxigène de l'air". **Words: "à très-peu-près 200"; the authors give 205 for the earlier measurement (Fourcroy, Vauquelin, Séguin) and 199.89 for their own, and they say that the choice between the two changes the oxygen of air by at most 0.0035** (the 2.5 % gap between 200 and 205 is not claimed to be nil).
+- The authors' own statement on how to state the proportion (OCR p. 148, same page as above): "Il seroit donc plus exact de dire, en supposant que notre proportion par les volumes soit bien établie, que 100 parties d'oxigène en demandent 200 d'hydrogène, que d'énoncer les proportions de l'eau par les poids. ... Ainsi le rapport d'après les volumes, a la propriété de rester constant malgré les changemens de température et d'humidité, tandis que celui d'après les poids est variable dans les mêmes circonstances." **This is a statement about water only (volumes against weights), the first place where the volume ratio is preferred to the weight ratio for a compound; no statement about other gases.**
+
+- Printed: "D'après l'expérience de MM. Fourcroy, Vauquelin et Séguin ... l'eau contient en poids 85.662 d'oxigène, et 14.338 d'hydrogène. Mais l'expérience ayant été faite à la température de 14° environ, et la correction due à l'eau tenue en dissolution par les gaz n'ayant pas été faite, il en résulte qu'en adoptant leur pesanteur spécifique du gaz oxigène et du gaz hydrogène, ainsi que le rapport de leurs volumes dans leur combinaison, et en admettant de plus avec Saussure qu'un pied cube d'air à la température de 14°, contient à très-peu-près 10 grains d'eau en dissolution, le rapport pondéral de l'oxigène à l'hydrogène, au lieu d'être de 85,662 à 14,338, seroit de **87,41 à 12,59**; différence bien remarquable et qui doit avoir surtout une grande influence dans les analyses où il s'agit de déterminer le poids réel de l'hydrogène." The temperature is "14° du thermomètre de Réaumur" (= 17.5 degrees Celsius, the agent's conversion: 14 x 1.25).
+- Arithmetic (script-free, exact): 85.662 + 14.338 = 100.000; 87.41 + 12.59 = 100.00. The O:H weight ratios are 5.974 and 6.943 (O at 87.41 against O at 85.662: +1.75 points, +2.04 %). So the "85.7/14.3" is the Fourcroy-Vauquelin-Séguin figure rounded (85.662 -> 85.7; 14.338 -> 14.3), and the "87.4/12.6" is the Humboldt and Gay-Lussac recalculation (87.41, 12.59) of the same measurement, corrected for the water carried by the gases. **The two are not rival measurements of the authors: the corrected pair is their correction of the earlier pair.** What the 1805 paper does not give: its own weight analysis of water. (The 1808 table p. 253 prints a third pair, 86,733 : 13,267, which is neither: see part 2, 2.4.)
+- The paper adds: the specific lightness of dry hydrogen "15 fois au moins plus forte que celle de l'air" (p. 149 IMG) and that "environ la sixième partie" of the weight of hydrogen at 14 degrees Réaumur is water.
+
+- The 1805 paper contains one volume ratio, 100 : 200 (oxygen : hydrogen), measured, with uncertainties stated (0.004 of impurity, 0.006 nitrogen, 205 against 200). It contains **no statement that other gases combine in simple ratios by volume** (searches in the OCR of pp. 129-168: "rapports simples": 0 hits; "atome": 0; "multiple": 3 hits, all about the eudiometers giving multiples of the quantity to measure, not about combination; "molécule": 4 hits, all in the discussion of why a spark is needed, pp. 143-145: "la force attractive de leurs molécules").
+- Verdict (b): **not supported.** The water ratio 1:2 by volume is in the 1805 paper; the general statement (pp. 208, 218, 233 of the 1808 memoir) is not. The memoir itself (p. 210) gives the reason of its inquiry as the water ratio "que nous avions déterminé, M. Humboldt et moi", and the 1805 text prefers the volume ratio for water (see 4.2), so the memoir's starting point is in the 1805 text; the law is not.
+- The 1808 memoir quotes the ratio as "100 de gaz oxigène à 200 de gaz hydrogène", without the decimal 199.89 and without the journal (p. 210, part 1).
+
+## Every place where Dalton's Part II names Gay-Lussac (volumes report 5.2)
+
+Count in the OCR of `b33286206_0002`: 24 occurrences of "Gay Lussac / Gay-Lussac"; 8 of them concern the water, the densities or the volumes of gases (1 in row 2, 1 in row 5, 6 in row 9 below). Class: **J** = judgement in print; **U** = use of work.
+
+| # | page | words (word for word, spelling as printed) | topic | class |
+|---|---|---|---|---|
+| 1 | ~261 OCR | "This metal has also been produced by Messrs. Gay Lussac and Thenard, by exposing potash to iron turnings in a white heat" | potassium | U |
+| 2 | 274 (IMG leaf 70) and 275 (IMG leaf 71) | "There is an excellent memoir in the 53d vol. of the Annal. de Chémie, 1805, by Humboltd and Gay-Lussac, on the proportion of Oxygen and hydrogen in water. They make it appear, that the quantity of aqueous vapour which elastic fluids usually contain, will so far influence the weight of hydrogen gas, as to change the more accurate result of Fourcroy, &c. of 85.7 oxygen and 14.3 hydrogen, to 87.4 oxygen and 12.6 hydrogen. **Their reasoning appears to me perfectly satisfactory.** The relation of these two numbers is that of 7 to 1 nearly." | water, 1805 paper | U and J (positive) |
+| 3 | ~310 to 312 OCR | "I have seen the Journal de Physique, for January 1809, in which is an abstract of an highly interesting Memoir on the Fluoric and Muriatic acids, by Gay-Lussac and Thenard. Their observations, supported by facts, are remarkably in unison with those I have suggested." (several further sentences on that abstract: gases that fume, water in muriatic gas) | the muriatic memoir (not the volume memoir) | U and J (positive) |
+| 4 | 353 OCR, footnote | "Since writing the above, I have been favoured with the receipt of 'Memoires de Physique et de Chimie de la Société d'Arcueil. Tome 2.' In this there is, amongst other very important and valuable papers, one on the proportion of the elements of some combinations, by Berthollet. The author there determines, page 53, that potash kept for some time in fusion, still retains between 13 and 14 per cent. of water." | **names the volume; names Berthollet's paper; does not name Gay-Lussac; does not name the giver** | U |
+| 5 | ~419 OCR | "Observing in the 2d vol. of the Memoires d'Arcueil, that Biot and Gay Lussac find the specific gravity of muriatic acid gas to be so low as 1.278, and understanding from conversation with Mr. Davy, that he also had found the specific gravity of the gas to be considerably less than I had concluded, I was induced to repeat the [weighing]" (his own result 1.23 follows; OCR) | density (not the volume rule) | U |
+| 6 | ~436 OCR | "In the Memoires d'Arcueil, I observe Berard finds the specific gravity of nitrous gas to be 1.04, instead of 1.10, which last I have made my calculations from": **Table 1 (p. 560, IMG) prints nitrous gas 1.04** | density | U (Bérard, not Gay-Lussac) |
+| 7 | ~484 to 504 OCR (nine sentences) | "a series of essays by Gay Lussac and Thenard, are contained in the 2d vol. of the Memoires d'Arcueil"; "Gay Lussac and Thenard, on the contrary, consider potash as undecompounded"; "Gay Lussac seems to make it 14"; "It exceeds my comprehension how Gay Lussac and Thenard should insist so largely on the opinion that muriatic acid gas contains water"; the sodium process "is the most convenient" | potash, potassium, sodium | U and J |
+| 8 | 548 OCR (plate legend) and ~551 to 553 OCR | "The olive coloured substance obtained by heating potasium in ammoniacal gas, by Gay Lussac and Thenard, Davy, &c."; "Dr. Wollaston, Mr. Davy, and the French chemists Gay Lussac and Thenard, have furnished a number of facts ... yet, Gay Lussac and Thenard have not said one word." | appendix, on the new metals | U and J (negative) |
+| 9 | 555 to 559 (556, 557, 559 IMG; 555, 558 OCR) | the passage in 5.3 | the volume rule | J and U |
+
+## The passage of Dalton, Part II, pp. 555 to 559, with its arithmetic (volumes report 5.3)
+
+**Step 1 (p. 555, OCR).** "Some observations on nitric acid, and the other compounds of azote and oxygen, have been made by Gay Lussac, in the 2d vol. of the Memoires d'Arcueil. He contends that one measure of oxygenous gas unites to two measures of nitrous gas to form nitric acid, and to three measures to form nitrous acid." (Gay-Lussac's numbers: PART 2.)
+**Step 2 (pp. 555-556).** "Now I have shewn, page 328, that 1 measure of oxygen may be combined with 1.3 of nitrous gas, or with 3.5, or with any intermediate quantity whatever, according to circumstances, which he seems to allow; what, then, is the nature of the combinations below 2, and above 3, of nitrous gas? No answer is given to this; but the opinion is founded upon an hypothesis that all elastic fluids combine in equal measures, or in measures that have some simple relation one to another, as 1 to 2, 1 to 3, 2 to 3, &c."
+**Step 3 (p. 556, IMG). The link to atoms is made by Dalton, not by the memoir.** "In fact, his notion of measures is analogous to mine of atoms; and if it could be proved that all elastic fluids have the same number of atoms in the same volume, or numbers that are as 1, 2, 3, &c. the two hypotheses would be the same, except that mine is universal, and his applies only to elastic fluids."
+**Step 4 (p. 556, IMG). Part I.** "Gay Lussac could not but see (page 188, Part 1. of this work) that a similar hypothesis had been entertained by me, and abandoned as untenable; however, as he has revived the notion, I shall make a few observations upon it, though I do not doubt but he will soon see its inadequacy." (Part I p. 188, OCR: "I became convinced that different gases have not their particles of the same size ... no two species agree in the size of their particles"; p. 71 OCR: "No two elastic fluids, probably, therefore, have the same number of particles, either in the same volume or the same weight", from "equal measures of azotic and oxygenous gases ... would form nearly two measures of nitrous gas ... the number of ultimate particles could at most be one half". The title-page year of Part I is 1808; the month of its publication is not shown in these pages, so the order of Part I against the reading of 31 Dec. 1808 is not tested here. These Part I words are OCR; the pages are from the OCR running heads.)
+**Step 5 (pp. 556-557, IMG). The number of nitrous gas.** "Nitrous gas is, according to Gay Lussac, constituted of equal measures of azote and oxygen, which, when combined, occupy the same volume as when free. He quotes Davy, who found 44.05 azote, and 55.95 oxygen by weight, in nitrous gas. He converts these into volumes, and finds them after the rate of 100 azote to 108.9 oxygen. There is, however, a mistake in this; if properly reduced, it gives 100 azote to 112 oxygen, taking the specific gravities according to Biot and Arago. But that Davy has overrated the oxygen 12 per cent. he shews by burning potasium in nitrous gas, when 100 measures afforded just 50 of azote. The degree of purity of the nitrous gas, and the particulars of the experiment, are not mentioned. This one result is to stand against the mean of three experiments of Davy, (see page 318) and may or may not be more correct, as hereafter shall appear."
+**Step 6 (p. 557, IMG). Henry's ammonia.** "Dr. Henry's analysis of ammonia embraces that of nitrous gas also; he finds 100 measures of ammonia require 120 of nitrous gas for their saturation. Now this will apply to Gay Lussac's theory in a very direct manner; for, according to him, ammonia is formed of 1 measure of azote and 3 of hydrogen, condensed into a volume of 2; it follows, then, that 100 ammonia require 75 oxygen to saturate the hydrogen; hence, 120 nitrous gas should contain 75 oxygen, or 100 should contain 62.5, instead of 50. Here either the theory of Gay Lussac, or the experience of Dr. Henry, must give results wide of the truth."
+**Step 7 (p. 558, OCR).** "In regard to ammonia too, it may farther be added, that neither is the rate of azote to hydrogen 1 to 3, nor is the volume of ammonia doubled by decomposition, according to the experiments of Berthollet, Davy, and Henry, made with the most scrupulous attention to accuracy, to which may be added my own. -- There is another point of view in which this theory of Gay Lussac is unfortunate, in regard to ammonia and nitrous gas; 1 measure of azote with 3 of hydrogen, forms 2 of ammonia; and 1 measure of azote with 1 of oxygen, forms 2 of nitrous gas: now, according to a well established principle in chemistry, 1 measure of oxygen ought to combine with 3 of hydrogen, or with one half as much, or twice as much; but no one of these combinations takes place."
+**Step 8 (pp. 558-559, OCR then IMG). Dalton's own numbers.** "If Gay Lussac adopt my conclusions, namely, that 100 measures of azote require about 250 hydrogen to form ammonia (page 433), and that 100 azote require about 120 oxygen to form nitrous gas (page 331), he will perceive that the hydrogen of the former would unite to the oxygen of the latter, and form water, leaving no excess of either, further than the unavoidable errors of experiments might produce; and thus the great chemical law would be preserved."
+**Step 9 (p. 559, IMG).** "The truth is, I believe, that gases do not unite in equal or exact measures in any one instance; when they appear to do so, it is owing to the inaccuracy of our experiments. In no case, perhaps, is there a nearer approach to mathematical exactness, than in that of 1 measure of oxygen to 2 of hydrogen; but here, the most exact experiments I have ever made, gave 1.97 hydrogen to 1 oxygen."
+
+### Arithmetic of the passage (script, labels as in the output)
+- Step 6: 100 NH3 = 50 N + 150 H by Gay-Lussac's volumes; 150 H need 75 O (2 H : 1 O); 100 x 75/120 = **62.5** per 100 nitrous gas: **ok** (Dalton's number reproduced). The 120 comes from Henry, not from Gay-Lussac. The argument assumes (i) nitrous gas = 1 O to 1 N by volume holds in 100 measures, (ii) 2 H per O in water, (iii) Henry's 120.
+- Step 8: 250 H need 125 O; nitrous gas holds 120 O per 100 N; **125 against 120, a difference of 5 (4.0 percent of 125)**: "no excess ... further than the unavoidable errors of experiments".
+- Step 5: Davy's 44.05 N : 55.95 O by weight. With the densities of the memoir (Biot and Arago: O 1,10359; N 0,96913; PART 2) the conversion gives **111.54** oxygen per 100 azote (Dalton prints 112: difference 0.46, 0.4 percent); with Dalton's own Table 1 densities (O 1.10, N 0.97) it gives **112.00**. **Gay-Lussac's 108.9 (memoir p. 215) is not reproduced** (FLAG, as in PART 2): Dalton's "There is, however, a mistake in this" is **supported by this arithmetic**; the cause of the 108.9 is not found.
+- Step 9: 1.97 against 2: **1.5 percent below 2**. For comparison Humboldt and Gay-Lussac 1805 (PART 4): 199.89 H per 100 O = 1.9989, 0.055 percent below 2; **Dalton does not name the 1805 paper at this place** (he names it at p. 274).
+- p. 275 (IMG): 85.7 + 14.3 = 100 and 87.4 + 12.6 = 100 (ok); 87.4/12.6 = 6.94 ("7 to 1 nearly": ok); 2 x 87.4/12.6 = 13.87 ("nearly 14 times": ok); 85/15 = 5.667 = "5 2/3 to 1" and 2 x 85/15 = 11.33 = "11 1/3 times" (**the Alembic/OCR reading "5.5" and "11 1/4" is wrong; the image prints 5 2/3 and 11 1/3**; ok).
+
+## What Dalton rejects, and why (volumes report 5.4)
+
+| what | Dalton's words | verdict |
+|---|---|---|
+| **The rule** (simple ratios by volume) | p. 559: "gases do not unite in equal or exact measures in any one instance; when they appear to do so, it is owing to the inaccuracy of our experiments" | **rejected as exact; accepted as approximate**: "In no case, perhaps, is there a nearer approach to mathematical exactness, than ... 1 measure of oxygen to 2 of hydrogen" (p. 559); on p. 275 he writes "In Volta's eudiometer, two measures of hydrogen require just one of oxygen to saturate them" (IMG) |
+| **The numbers** | nitrous gas 100 : 108.9 (G.-L.) against 112 (Dalton, same data); Davy "overrated the oxygen 12 per cent"; ammonia 1 : 3 against about 1 : 2.5 (250 H per 100 N, p. 433); 1 N : 1 O against 100 N : 120 O (p. 331); nitric acid 1 : 2 and nitrous acid 1 : 3 of oxygen to nitrous gas against "1.3 ... or 3.5, or any intermediate" (p. 328) | rejected, with his own measures |
+| **The reason** | "an hypothesis that all elastic fluids combine in equal measures, or in measures that have some simple relation" (p. 555-556): **a hypothesis, which Dalton says he had held and "abandoned as untenable" (Part I p. 188)** | the reason is the intermediate ratios (1.3 to 3.5) and the ratios of ammonia and nitrous gas, not the weight of an atom |
+| **The inference to equal numbers of atoms** | p. 556: "if it could be proved that all elastic fluids have the same number of atoms in the same volume, or numbers that are as 1, 2, 3, &c. the two hypotheses would be the same, except that mine is universal" | **Dalton states the inference as a condition ("if it could be proved") and does not say Gay-Lussac makes it.** Table 1 (p. 560, IMG) prints "No. of atoms in a given volume": hydrogen 1000, oxygen 2000, azote 2400, ammonia 1330, ... (unequal numbers in equal volumes, ratios not 1 : 2 : 3 in general). Recomputation from his own columns: oxygen 1943 against 2000 ok; ammonia 1240 against 1330 **FLAG**; sulphurous acid 1052 against 1170 **FLAG** (tolerance 6 percent) |
+
+Words (rule E), Part II appendix pp. 555-559: "equal measures" (pp. 556, 559), "same number of atoms in the same volume" (p. 556), "measures" for volume throughout, **"volume" only in "a volume of 2" (the condensed ammonia), "the same volume" and "the volume of ammonia doubled by decomposition"**; "bulk" and "diameter" are not in the passage (**diameter** is a column of Table 1: "Diameter of an atom", hydrogen 1.000, oxygen .794, azote .747, ...; recomputed as (1000/n)^(1/3): all within 0.006 except muriatic acid, 1.12 against 1.1262, a rounding).
+
+**Does Dalton say why Part I is consistent?** He says Part I p. 188 held a similar hypothesis and **abandoned it**; he does not say Part I is consistent with the rule. Part I p. 71 (OCR) already used 1 volume azote + 1 volume oxygen giving about 2 volumes of nitrous gas to conclude that the number of particles is not equal in equal volumes.
+
+## The six usual stories (volumes report 6.2)
+
+**(a) "Gay-Lussac read his memoir on 31 Dec. 1808."** First document that tells it: the first printing, Arcueil tome 2 (1809), p. 207 (IMG): "Lu à la Société Philomatique, le 31 décembre 1808." Second: the Nouveau Bulletin N°. 18, March 1809, p. 298 (IMG): "(Lu par extrait à la Société philomatique, le 31 décembre 1809.)", **"1809" a misprint in a number dated March 1809**. Weekday of 31 Dec. 1808: Saturday (script). The habit of the Société philomathique (sittings on Saturdays): **not found in any page read**. Verdict: **supported** (two prints, one with a visible misprint; place and body: the Société philomathique, not the Institut; "par extrait" in the Bulletin).
+
+**(b) "The law was already in the paper of 1805."** First telling: not located in a document read; the memoir itself (p. 210) names the 1805 water ratio as its starting point. Page: Journal de physique tome 60 pp. 129 to 168 (PART 4). Verdict: **not supported.** The 1805 paper has the one ratio 100 : 199.89 (round: 200) for water, with uncertainties, and prefers volumes to weights for water (p. 148 OCR); it has no sentence that other gases combine in simple ratios (0 hits for "rapports simples"). The Annales de chimie tome 53 cited by Dalton was not reached.
+
+**(c) "Dalton rejected the law of volumes."** First document that tells it: Dalton, Part II, Appendix pp. 555 to 559 (1810; Nov. 1810 preface). Verdict: **partly supported.** He rejects (i) the rule as exact ("gases do not unite in equal or exact measures in any one instance", p. 559), (ii) specific numbers (nitrous gas 100 : 108.9 against 112; ammonia 1 : 3 against about 1 : 2.5; nitric and nitrous acid against "1.3 ... 3.5 ... any intermediate quantity"), (iii) the reason, as he reads it: an "hypothesis that all elastic fluids combine in equal measures, or in measures that have some simple relation" (p. 556). He does not reject the observation that gases combine nearly in simple ratios (water "a nearer approach to mathematical exactness", p. 559; "two measures of hydrogen require just one of oxygen", p. 275), and he does not reject an inference to numbers of atoms, which he **conditions**: "if it could be proved that all elastic fluids have the same number of atoms in the same volume ... the two hypotheses would be the same" (p. 556). Dalton also says that he had held a similar hypothesis and abandoned it (Part I p. 188, OCR). PART 5 has all words.
+
+**(d) "Gay-Lussac did not draw the inference to equal numbers of particles in equal volumes."** First document: the memoir (1809) and the Bulletin abstract (1809). Memoir pp. 207 to 234 (IMG): "atome" only for Dalton (pp. 209, 231), "molécule" for particles of bodies (pp. 208, 227-229, 231, 232), "particule" 0; **no sentence states that equal volumes of gases hold equal numbers of molecules or atoms: none printed.** The Bulletin pp. 298-301 (IMG): "atome", "molécule", "particule": 0. Dalton 1810 p. 556 states the inference as a condition and does not say that Gay-Lussac makes it. Verdict: **supported (none printed, in the pages read).**
+
+**(e) "The memoir was favourable to Dalton's theory and cautious because of Berthollet" (D36, Thomson to Dalton, 13 Nov. 1809, a Monday; text from Roscoe 1895 p. 157 as chapter 9 records, not seen here).** Half 1, "entirely favourable": **partly supported** (memoir p. 231 "très-favorables à cette théorie" and "ingénieuse"; but p. 210 "n'est pas entièrement exacte", p. 209 note "n'ont point de rapport avec les miennes", p. 232 conciliation, not adoption; the Bulletin abstract has no Dalton at all). Half 2, "respect for Berthollet induces him to speak cautiously": **not decided by the memoir** (it prints no motive). New data from this task: (1) the memoir says Berthollet "l'a déjà fortement combattue" (pp. 209-210), but Berthollet's own text of the Introduction is circumspect ("attention circonspecte", "examen attentif", and it grants the hypothesis a place for the stable combinations): the memoir describes Berthollet as more hostile to Dalton than the Introduction is; (2) the memoir disagrees with Berthollet's number 100 : 213 for ammonium muriate (p. 213) without honorific. Verdict (e): **not supported as a statement about the memoir's words; "not decided" as a statement about Gay-Lussac's motive.** D36 is a document of 13 Nov. 1809 (Thomson on Gay-Lussac, one reader's view), not a document of the memoir.
+
+**(f) "Thénard and Gay-Lussac proved the water in the acid after the reading" (1893 translation note).** The French note is footnote (1) on p. 217 of the first printing (IMG; PART 2): it is in the first printing; it concerns **muriatic gas** (a quarter of its weight of water), **not carbonic acid**; the same discovery is in the muriatic memoir "Lu à l'Institut le 27 février 1809" (Bulletin N°. 18, p. 302 OCR; a Monday) and in Dalton's reading (Part II ~p. 310: "an abstract of an highly interesting Memoir on the Fluoric and Muriatic acids ... Journal de Physique, for January 1809"). Verdict: **supported and corrected: the note is in the first printing; the acid is muriatic gas; the revision of the text is dated between 31 Dec. 1808 and 7 June 1809** (the list of members, PART 1). Dalton's "Journal de Physique, for January 1809" is a date earlier than the Institut reading of 27 Feb. 1809 that the Bulletin gives for the muriatic memoir; **if Dalton's abstract and the Bulletin's memoir are the same work, the two dates differ (January 1809 for an abstract, 27 Feb. 1809 for the reading); not settled** (the Bulletin's "27 février" is OCR only; the Journal de physique of January 1809 was not opened; Dalton's abstract may concern an earlier communication).
+
+## The rule of simple ratios in 1805, 1808 and 1810 side by side (volumes report 6.4)
+
+| | Humboldt and Gay-Lussac, 1805 (Journal de physique tome 60) | Gay-Lussac, 1808 (Arcueil tome 2, 1809) | Dalton, 1810 (Part II) |
+|---|---|---|---|
+| general statement | **none** (0 hits "rapports simples"); only: volume ratio for water preferred to weight ratio (p. 148 OCR) | p. 208 "des rapports très-simples"; p. 218 "les rapports les plus simples ... de 1 à 1, de 1 à 2, ou de 1 à 3"; p. 233 "l'un des termes par l'unité, l'autre est 1 ou 2 ou au plus 3" (IMG) | p. 555-556: "an hypothesis that all elastic fluids combine in equal measures, or in measures that have some simple relation ... 1 to 2, 1 to 3, 2 to 3" (his reading of the rule); rejects exactness p. 559 |
+| water | 100 O : 199.89 H measured (from 99.6 : 199.1), "à très-peu-près 200", p. 147-148; 205 by Fourcroy, Vauquelin, Séguin | "100 de gaz oxigène à 200 de gaz hydrogène", "rapport exact ... que nous avions déterminé, M. Humboldt et moi", p. 210 | "two measures of hydrogen require just one of oxygen" p. 275 (IMG); "the most exact experiments I have ever made gave 1.97 hydrogen to 1 oxygen" p. 559 (1.5 percent below 2); Table 2 p. 560: 100 : 200, footnote "197 is nearer the truth" |
+| nitrous gas | -- | azote : oxygen 100 : 108.9 (Davy converted), admitted 1 : 1 (p. 215-216) | 46 : 55 measured (Table 2); 100 : 112 from Davy's weights "properly reduced"; about 100 : 120 (p. 331, as cited p. 558) |
+| ammonia | -- | 100 N : 300 H, A. Berthollet (p. 214, 226) | about 100 N : 250 H (p. 433, as cited p. 558); Table 2: 52 : 133 = 1 : 2.558 (14.7 percent from 1 : 3) |
+| uncertainty or rounding | impurity 0.004, nitrogen 0.006, 0.0035 on the oxygen of air (pp. 147-148) | "à-peu-près exact" p. 227; "exactement"/"précisément" for rows 1 and 3 with no data; no temperature, pressure or purity printed | "owing to the inaccuracy of our experiments" p. 559; "unavoidable errors of experiments" p. 558; 125 against 120 for the hydrogen and oxygen of the two gases |
+| atoms or particles | "molécules" only in the discussion of the spark | "atome" only for Dalton (pp. 209, 231); "molécule" for particles of bodies; no inference to equal numbers | "atoms" throughout; the inference to equal numbers in equal volumes stated as a condition; Table 1: atoms per volume hydrogen 1000, oxygen 2000 |
+| weights of water | 85.662 : 14.338 (FVS), corrected 87.41 : 12.59 (p. 149) | table p. 253: 86,733 : 13,267 (not reproducible from the memoir's densities) | p. 275: 85.7 : 14.3 -> 87.4 : 12.6, "perfectly satisfactory"; "7 to 1 nearly" |
+
+## Dates of the volumes report (6.5)
+
+- 1 Pluviôse an 13 = **21 Jan. 1805, Monday**: reading of Humboldt and Gay-Lussac at the first class of the Institut (Journal de physique tome 60 p. 129, IMG).
+- **31 Dec. 1808, Saturday**: reading of the memoir at the Société philomathique (Arcueil tome 2 p. 207, IMG); the Bulletin prints "31 décembre 1809" (misprint, IMG).
+- **27 Feb. 1809, Monday** (OCR): Thénard and Gay-Lussac on the muriatic acids, read at the Institut (Bulletin N°. 18, p. 302).
+- **March 1809**: Nouveau Bulletin N°. 18, pp. 297 to 301 (abstract pp. 298-301; IMG).
+- **7 June 1809, Wednesday**: date of the list of members of the Society, tome 2 (PART 1), the latest date inside the volume that I read; **title page "M. DCCC. IX" (OCR)**.
+- **Autumn 1809**: Berthollet's gift of Arcueil tome 2 to Dalton (D37, as chapter 9 records); **11 Dec. 1809, Monday**: Dalton to his brother Jonathan (D37 text "very valuable papers"). **13 Nov. 1809, Monday**: Thomson to Dalton (D36). Dalton Part II p. 353 footnote: receipt of Arcueil tome 2 (OCR; no date).
+- **Nov. 1810**: preface of Dalton Part II (OCR); **1810** on the title page (OCR); the appendix with Gay-Lussac pp. 555-559 written before that preface.
+- 1809 for the French Thomson tome 1 with Berthollet's Introduction ("M. DCCC. IX", OCR).
+
+## The chains of the three results of the essay of 1811 (avogadro report 5.1 to 5.3)
+
+Steps (page):
+1. Premise, Gay-Lussac's memoir (p. 58): gases combine "selon des rapports très-simples en volume", and the volume of a gaseous compound is "en rapport très-simple" with that of its components. Source named: "Mémoires de la Société d'Arcueil, tome II"; no page given.
+2. Added premise (p. 58): "les rapports des quantités de substances dans les combinaisons ne paroissent pouvoir dépendre que du nombre relatif des molécules qui se combinent, et de celui des molécules composées qui en résultent". (Modal: "ne paroissent pouvoir".)
+3. Inference (p. 58): "Il faut donc admettre qu'il y a aussi des rapports très-simples entre les volumes des substances gazeuses, et le nombre des molécules simples ou composées qui les forme." (Modal: "il faut".)
+4. Hypothesis (p. 58): "L'hypothèse qui se présente la première à cet égard, et qui paroît même la seule admissible, est de supposer que le nombre des molécules intégrantes dans les gaz quelconques, est toujours le même à volume égal, ou est toujours proportionnel aux volumes."
+5. Support 1 (p. 58): "il ne seroit guère possible de concevoir que la loi qui présideroit à la distance des molécules, pût donner, en tout cas, des rapports aussi simples" if the numbers differed.
+6. Support 2 (p. 58 to 59): "on conçoit très-bien" that gas molecules, at a distance where mutual attraction does not act, hold more or less caloric around each "sans que l'atmosphère formée par ce fluide ait plus d'étendue pour les unes que pour les autres".
+7. Rival named (p. 59): Dalton's "hypothèse directement contraire" (same caloric for every molecule; the distance varies); and "une hypothèse mixte" (distance and caloric both vary "selon des lois inconnues"). Both are set aside only by "cette simplicité de rapport entre les volumes ... qui paroît ne pouvoir être autrement expliquée"; "rien ne nous peut déterminer *à priori*, pour l'une de ces hypothèses plutôt que pour l'autre."
+8. "à pression et température égales" enters at p. 59 (step R2), not in the sentence of step 4.
+Gaps: (a) step 2 assumes each molecule of a given gas has one fixed mass and that "le nombre relatif des molécules" is a whole-number ratio; not stated. (b) Steps 5 and 6 are arguments of simplicity and of a picture of caloric; no measurement is cited; the "loi" of distance is not stated. (c) Step 7 admits that a "mixed" hypothesis would be preferred on other grounds: the hypothesis rests on step 1 only. (d) "molécules intégrantes" is not defined at p. 58 (the senses are set at pp. 60 to 61: Table B, section 8). (e) No condition on the gas (ideal, far from liquefaction) is stated; the essay speaks of "gaz quelconques" and, on p. 76, treats solids and liquids as a different case.
+Level: arithmetic n/a; physical argument not checkable by PhD-level mathematics (it is a plausibility argument). 
+Original argument (for the book): premise (Gay-Lussac), an unstated whole-number step, a choice among three pictures of caloric made by the simplicity of the ratios. Modern proof must add: a model of the gas (kinetic or statistical) from which equal numbers follow for equal pressure and temperature (for ideal gases) and a statement of the limit (low density). Do not write it.
+
+Symbols (agent's symbols, not in the essay): d_X = density of gas X at the same pressure and temperature, air = 1; m_X = mass of one molecule of X in the unit "one molecule of hydrogen = 1"; m_X/m_H = d_X/d_H.
+Steps (page):
+1. p. 59: "les rapports des masses des molécules sont alors les mêmes que ceux des densités des différens gaz, à pression et température égales" (from R1: equal numbers per volume, so mass of a volume = number times mass of a molecule, so the ratio of masses of volumes = the ratio of the masses of the molecules).
+2. p. 59: inputs d_O = 1,10359 and d_H = 0,07321 (air = 1; **no source printed there**); output 15,074 (script: 15.0743).
+3. p. 60: d_N = 0,96913 (no source printed); output 13,238 (13.2377).
+4. Later outputs by the same step: water vapour 0,625/0,0732 = 8,537 (p. 63); nitrous gas 1,03636/0,07321 = 14,156 and oxide of azote 1,52092/0,07321 = 20,775 (p. 63); sulphur 2,323/0,07321 = 31,73 (p. 66); carbon 0,832/0,07321 = 11,36 (p. 69); oxymuriatic 2,470/0,07321 = 33,74 (p. 70); mercury 13,25/0,07321 = 181 (p. 71). Each recomputed: section 6.1.
+Gaps: (a) the sources of the densities are **not printed** in the essay except "Biot et Arago" for hydrogen at p. 70; the table of the cited tome II p. 252 gives the four gas densities with "Biot et Arago" and shows 0,625, 1,03636 and 1,52092 are **calculated** values of Gay-Lussac's table, not measured ones (section 6.2). (b) No uncertainty is stated; the figures have 5 or 6 significant digits (1,10359; 0,07321) with no statement of precision. (c) The step needs one fixed molecule per gas (the essay itself drops this in section II). (d) Standard: hydrogen = 1; there is no table of masses and no "oxygène = 100".
+Level: arithmetic yes (PhD-checkable); data: the printed inputs are copied from a table I read on the image (6.2), so the step 5 remark "the source of the densities was not checked" is now answered: Biot and Arago (tome II p. 252, 1809). Original argument: ratio of densities = ratio of masses, from R1. Modern proof must add: the equal-number law at fixed pressure and temperature, the ideal-gas limit, and a table of measured densities with their uncertainty. (Do not write it.)
+Test of the step 5 text: "azote : hydrogen = 13.238 : 1" is **printed at p. 60** ("13,238"), not at p. 59; "oxygen : hydrogen = 15.074 : 1" is printed at p. 59. Both recompute (script).
+
+Steps (page):
+1. p. 60 (section II): objection. If a molecule of one gas adjoins two or more of another, the compound would have the volume of the first gas, but water vapour has twice the volume of the oxygen (Gay-Lussac).
+2. p. 60: proposal: "les molécules constituantes d'un gaz simple quelconque ... ne sont pas formées d'une seule molécule élémentaire, mais résultent d'un certain nombre de ces molécules réunies en une seule par attraction", and the integrant molecule that results "se partage en deux ou plusieurs parties" (p. 60 to 61).
+3. p. 61: the four examples (water, ammonia, oxide of azote, nitrous gas): "dans tous les cas il doit y avoir partage des molécules en deux; mais il est possible que dans d'autres cas le partage se fasse en quatre, en huit, etc."
+4. p. 61: two supports: "La possibilité de ce partage ... auroit pu être conjecturé, même *à priori*" (without it the compound molecules "deviendroient d'une masse excessive"), and the case of nitrous gas, a true combination without condensation (p. 61 to 62).
+5. pp. 62 to 76: the division is used in each application: "abstraction faite du partage" (p. 66), "partage en deux" for carbon monoxide (p. 70), carbonate (p. 73), the possibility "en quatre, ou même en huit" for carbonic acid (p. 69); last mention p. 76: "malgré le partage des molécules qui est probablement resserré dans d'étroites limites".
+Gaps: (a) the volumes are both the datum that suggests the division and the datum that "confirms" it (no independent test); (b) the number of parts, 2, is what the four examples need; 4 or 8 are admitted for carbonic acid because a computed mass looked too small (p. 69); (c) the division of a simple gas's constituent molecule into two elementary molecules is stated as "un certain nombre", not "deux", in section II; (d) one prediction is printed that a measurement can test: the density of nitrous acid gas, 4,21267 or half (p. 64: "il faut attendre que l'on ait déterminé cette densité par l'expérience"); and a second: an iron oxide with 15,9 of oxygen per 100 of iron (p. 72: "c'est peut-être là l'oxide blanc"). Tests by others: not in my sources (not opened).
+Level: arithmetic yes; the physical claim is a model, not checkable by mathematics alone. Original argument: model with no independent evidence; the essay says "probablement" at p. 76. Modern proof must add: the diatomic constitution of the simple gases (H2, O2, N2, Cl2) from evidence other than combining volumes (heat capacities, vapour densities) and the atom/molecule distinction. Do not write it.
+The step 5 text "for water, the compound molecule divides in two" is a loose paraphrase of p. 61 footnote (1): "la molécule intégrante de l'eau ... sera composée d'une demi-molécule d'oxigène avec une molécule, ou ... deux demi-molécules d'hydrogène". The statement of R3 is on pp. 60 to 62, not on p. 76 (the "p. 76" of step 5 is the one use of the word in section VIII).
+
+## Every number of the essay of 1811 (avogadro report 6.1, table A)
+
+| Printed | Meaning in the essay's words | Unit, standard | Source printed in the essay | Recomputation | Page |
+|---|---|---|---|---|---|
+| 1,10359 | density of oxygen gas | air = 1 | none (tome II p. 252: Biot et Arago, IMG) | same as the table | 59 |
+| 0,07321 | density of hydrogen gas | air = 1 | none at p. 59; "Biot et Arago" for hydrogen at p. 70 | same as p. 252; **0,0732 at p. 63** (shorter) | 59, 63, 70 |
+| 15,074 | mass of the molecule of oxygen | hydrogen = 1 | none | 1,10359/0,07321 = 15.0743, ok | 59 |
+| 0,96913 | density of azote | air = 1 | none (p. 252: Biot et Arago, IMG) | same | 60 |
+| 13,238 | mass of the molecule of azote | hydrogen = 1 | none | 13.2377 ok; also 3 x 81,525/18,475 = 13.2382 (p. 253 weights) | 60 |
+| 0,625 | density of aqueous vapour | air = 1 | "selon Gay-Lussac" (p. 252: the **calculated** column) | 0,625/0,0732 = 8.5383 against printed 8,537: FLAG 0.0013 (rounding of 0,0732); with 0,07321: 8.5371 | 63 |
+| 8,537 | mass of the molecule of water (after division) | hydrogen = 1 | none | (15,074 + 2)/2 = 8.537 exact | 62 to 63 |
+| 1,03636; 14,156 | density of nitrous gas; mass | air = 1; hydrogen = 1 | "selon Gay-Lussac" (p. 252 calculated column "1,03636") | 14.1560 ok | 63 |
+| 1,52092; 20,775 | density of oxide of azote; mass | same | "selon Gay-Lussac" (p. 252 calculated column) | 20.7748 ok | 63 |
+| 8,119 | mass of the molecule of ammonia | hydrogen = 1 | "la densité du gaz ammoniaque" (note 4; p. 252 calculated 0,59438) | 0,59438/0,07321 = 8.1188 ok; (13,238 + 3)/2 = 8.119 | 64 |
+| (13 + 5) | numerator printed in the Journal | | | (13 + 5)/2 = 9, not 8: FLAG, misprint for (13 + 3) | 64 |
+| 57,542; 4,21267 | mass of the molecule of nitrous acid; its density | hydrogen = 1; air = 1 | none (prediction, density not measured) | 15,074 + 3 x 14,156 = 57.542 exact; 57,542 x 0,07321 = 4.21265, printed 4,21267: FLAG 2 units of the 5th decimal | 64 |
+| 2,265; 95,02; 142,53; 138; 92 | density of sulphurous gas; oxygen per 100 sulphur; sulphuric acid; Kirwan's/Gay-Lussac analyses | air = 1; weight | Kirwan (2,265, p. 252, IMG); 138 and 92: p. 253 weights 57,984/42,016 and 47,917/52,083 give 138.005 and 92.001 | 95.0216 ok; 142.53 exact; 2,30314 exact | 65 |
+| **92,02** | oxygen per 100 sulphur printed in the Journal | weight | | 95,02 is the value that fits all later figures; Guareschi's reprint prints "92,02" (OCR); the Alembic Club Reprint (1893) prints 95.02 with a note "Erroneously 92.02 in the original"; the German 1889 prints 95-02 (no note found): FLAG, misprint | 65 |
+| 2,323; 31,73; 30,94 | density of "gaz de soufre" (computed, not measured); mass; mass after division | air = 1; hydrogen = 1 | none | 2.32286; 31.7306; 30.939 ok | 66 |
+| 1,9862 (Guareschi OCR: 1,9869); 27,13 | density of the sulphuric radical by Davy's densities (footnote); mass | | Davy | 1,9862/0,07321 = 27.130 (the Journal's figure); the reprint's OCR "1,9869" would give 27.140: differs (OCR) | 66 (footnote) |
+| 0,832; 11,36 | density of "gaz de carbone" (computed); mass | air = 1; hydrogen = 1 | none printed; the weight proportion is p. 253: carbon 27,376 : oxygen 72,624 | 2 x 1,10359 x 27,376/72,624 = 0.83201 ok; 0,832/0,07321 = 11.3646 ok | 69 |
+| 57,75; 28,87 | carbonate of ammonia | hydrogen = 1 | none | 57.746 ok; half 28.875, printed 28,87: FLAG 0.005 | 73 |
+| 2,470; 33,74; 32,82; 32,9 | density of oxymuriatic gas; mass; second mass by Davy's grains; Davy's own | air = 1 | "Thenard et Gay-Lussac" 2,470 (p. 252, IMG); Davy's 74,5 and 2,27 grains | 33.7386 ok; 32.8194 ok | 70 |
+| 1,272; 1,278 | density of muriatic gas predicted from 2,470; measured value | air = 1 | "MM. Biot et Gay-Lussac" (p. 252: "1,278", "Biot et Gay Lussac", IMG) | (2,470 + 0,07321)/2 = 1.2716 against 1,278: difference 0.006 (the essay's own test) | 71 |
+| 2,483; 33,91; 17,45 | density of oxymuriatic gas if 1,278 is exact; its mass; mass of muriatic acid | air = 1; hydrogen = 1 | the measured 1,278 | 2 x 1,278 - 0,07321 = 2.4828; 33.916; 17.455 = 1,278/0,07321 ok | 71 |
+| 13,25; 181; 26,5; 362 | mercury (minimum oxide: 100 Hg : 4,16 O) | air = 1; hydrogen = 1 | Fourcroy and Thenard (4,16) | 1,10359 x 100/8,32 = 13.264, printed 13,25: FLAG 0.014; 13,25/0,07321 = 180.99 | 71 to 72 |
+| 31,8; 45; 47,7; 48; 15,9; 94 | iron oxides, black and red | weight per 100 Fe | Hassenfratz (31,8 and 45), Proust (48) | 31,8 x 1,5 = 47,7 exact; 15,074 x 100/15,9 = 94.81, printed "94 environ": FLAG 0.8 | 72 |
+| 40,5; 81; 162; 7,5 | potassium (footnote), after Davy | hydrogen = 1; Davy's oxygen 7,5 | Davy | 40,5/7,5 x 15,074 = 81.4 ok | 72 to 73 |
+| 6, 5, 7, 11, 16, 15 | Dalton's numbers as the essay reports them | | "l'exposition ... de Dalton que Thomson nous a donnée" (p. 62 note) | not checked at Dalton's pages (chapter 9 holds his table); 6 and 7 for oxygen differ between the 1807 and 1808 values | 62 to 69 |
+
+"Number lines" were read on crops at zoom 4 to 9 (IMG) for pp. 58 to 72; pp. 73 to 76 read on the page image at zoom 2.2.
+
+## Gay-Lussac's tables of densities and proportions, Arcueil tome 2, pp. 252 and 253 (avogadro report 6.2)
+
+The essay prints no page of the memoir. Per `ch10-volumes.md` (line 29) the memoir "Sur la combinaison des substances gazeuses" ends at p. 234; the pages 235 to 253 are another memoir of Gay-Lussac, and the two tables are at its end (the page itself prints no author name: the tables are unsigned on the leaf). I opened only these two pages.
+**Table of p. 252, "DENSITÉS de diverses substances gazeuses, simples ou composées"** (columns: "Densités déterminées par l'expérience" | "Densités calculées d'après la proportion des élémens et la contraction de volume"), read on the image:
+- air 1,00000; oxygen 1,10359; azote 0,96913; hydrogen 0,07321; carbonic acid 1 5196 [the decimal comma not legible in the scan]: all four gases bracketed "Biot et Arago".
+- ammonia 0,59669 (measured, no author) | 0,59438 (calculated, "en supposant que la contraction des élém. soit de la moitié du volume total").
+- muriatic gas 1,278 ("Biot et Gay Lussac").
+- oxide of azote 1,61414 (Davy) and 1,36293 (Berthollet) | 1,52092 (calculated, "en supposant la contraction des élém. de tout le volume du gaz oxigène").
+- nitrous gas 1,0788 (the third digit damaged; "Bérard, à Arcueil") | 1,03636 (calculated, contraction "de moitié du volume total").
+- sulphurous gas 2,265 (Kirwan).
+- oxide of carbon 0,9569 (Cruickshanks) | 0,96782 (calculated).
+- vapour of water 0,6896 (Tralès) | 0,625 (calculated, "en supposant la contraction des gaz de tout le vol. du gaz oxigène").
+- oxymuriatic gas 2,470 ("Thenard et Gay-Lussac") | 2,468 (calculated).
+**Table of p. 253, "PROPORTIONS de plusieurs composés dont les élémens sont gazeux"** (volumes; weights), read on the image: muriate of ammonia 100 ammonia : 100 muriatic gas; carbonate of ammonia neutral 100 : 100 carbonic gas (weights ammonia 28,19, carbonic acid 71,81); sub-carbonate 100 : 50; fluoborate 100 : 100; water 100 hydrogen : 50 oxygen (weights oxygen 86,733, hydrogen 13,267); oxide of azote 100 azote : 50 oxygen (azote 63,72, oxygen 36,28); nitrous gas 100 : 100 (azote 46,757, oxygen 53,243); nitric acid 100 azote : 200 oxygen (30,512; 69,488); nitrous acid gas 300 nitrous : 100 oxygen (azote 34,507; oxygen 65,493); ammonia 100 azote : 300 hydrogen (azote 81,525; hydrogen 18,475); sulphuric acid 100 sulphurous : 50 oxygen (sulphur 42,016; oxygen 57,984); sulphurous (52,083; 47,917); oxymuriatic 300 muriatic : 100 oxygen (77,65; 22,35); carbonic gas 100 oxide of carbon : 50 oxygen (carbon 27,376; oxygen 72,624); oxide of carbon (42,99; 57,01).
+**Comparison with the essay (script `numbers5.py`):**
+1. The essay's 1,10359, 0,96913, 0,07321: the same, all "Biot et Arago" in the table (the essay names them only for hydrogen at p. 70). Same: 1,278 (Biot and Gay-Lussac), 2,470 (Thenard and Gay-Lussac), 2,265 (Kirwan).
+2. The essay's 0,625, 1,03636, 1,52092 "selon Gay-Lussac": the same numbers; in the table they are **calculated** densities, not measured; for water vapour the measured value in the table is 0,6896 (Tralès). The essay does not say that its figures are calculated.
+3. The volume pairs of the essay (p. 60 and p. 61): ammonia 1 azote : 3 hydrogen (table: 100 : 300, ok), oxide of azote 1 oxygen : 2 azote (table: 100 azote : 50 oxygen, ok), nitrous gas 1 : 1 (ok), nitric acid 1 azote : 2 oxygen (ok), water 2 hydrogen : 1 oxygen (100 : 50, ok), carbonate of ammonia 1 : 1 (ok, p. 73).
+4. The essay's weight data: 92 and 138 (p. 65) = the table's 47,917/52,083 and 57,984/42,016 (92.001; 138.005); the carbon of p. 69 (0,832) = the table's 27,376 : 72,624 (0.83201); ammonia azote 13,238 = 3 x 81,525/18,475 (13.2382).
+5. **FLAG (not in the essay's text; a finding for the volumes task and the main agent):** the table's weight composition of water, oxygen 86,733 : hydrogen 13,267, gives O:H = 6.5375, not the "7 ½" of p. 62 (= 1,10359/(2 x 0,07321) = 7.5372); the same table's densities would give 88.29 per cent of oxygen by weight, not 86,733. Taking the table's weights for the water molecule gives (2 x 6.5375 + 2)/2 = 7.5375, one unit lower than 8,537. The essay's 8,537 uses the densities, not the weights.
+6. Not in the table (no source found here): Fourcroy and Thenard's 4,16 (mercury), Hassenfratz's iron oxides, Proust's 48, Rose, Davy's grains (74,5; 2,27), the Dalton weights.
+Label: the table pages read on the image (IMG); no page of the memoir of 1808 itself (task `volumes`).
+
+## The sentences that set the three kinds of molecule (avogadro report 8.1, table B)
+
+| Word | Page | Sentence |
+|---|---|---|
+| molécules intégrantes (used, not defined) | 58 | "est de supposer que le nombre des molécules intégrantes dans les gaz quelconques, est toujours le même à volume égal, ou est toujours proportionnel aux volumes." |
+| molécule composée; molécules élémentaires | 60 | "Il semble qu'une molécule composée de deux ou plusieurs molécules élémentaires, devroit avoir sa masse égale à la somme des masses de ces molécules" |
+| molécules constituantes | 60 | "c'est de supposer que les molécules constituantes d'un gaz simple quelconque, c'est-à-dire celles qui s'y tiennent à une distance telle à ne pouvoir exercer leur action mutuelle, ne sont pas formées d'une seule molécule élémentaire, mais résultent d'un certain nombre de ces molécules réunies en une seule par attraction" |
+| molécule intégrante | 60 to 61 | "et que lorsque des molécules d'une autre substance doivent se joindre à celles-là pour former des molécules composées, la molécule intégrante qui devroit en résulter se partage en deux ou plusieurs parties ou molécules intégrantes composées de la moitié, du quart, etc. du nombre de molécules élémentaires dont étoit formée la molécule constituante de la première substance" |
+| molécule intégrante | 61, note (1) | "Ainsi la molécule intégrante de l'eau, par exemple, sera composée d'une demi-molécule d'oxigène avec une molécule, ou, ce qui est la même chose, deux demi-molécules d'hydrogène." |
+| molécules intégrantes, élémentaires | 76 | "le rapprochement des molécules dans les corps solides et liquides, ne laissant plus entre les molécules intégrantes que des distances de même ordre que celles des molécules élémentaires" |
+| molécule (unqualified) | 59 | "le moyen de déterminer très-aisément les masses relatives des molécules des corps qu'on peut avoir à l'état gazeux" |
+Reading from these sentences: "molécule élémentaire" = the unit that is joined with others to form a "molécule constituante" of a simple gas (our atom, for the simple gases of the essay: the "atome" is **not** a word of the essay); "molécule constituante" = the molecule of a simple gas as it exists in the gas (our molecule H2, O2, N2); "molécule intégrante" = the molecule of a compound, as it results after the division (our molecule of the compound). The essay never says "the word that is the same in an element and its compound": the unqualified "molécule" plays that role in the hypothesis and in the masses (p. 58 to 59), and the hypothesis counts "molécules intégrantes" at p. 58, which is not the sense of p. 60 to 61 for a simple gas. The essay prints no definition sentence of the form "j'appelle molécule intégrante ..."; the senses are set by use. Flag for the book: the use "molécules intégrantes dans les gaz quelconques" (p. 58) applies to simple and compound gases alike; at p. 60 the simple gas has "molécules constituantes". The two usages are not reconciled in the text. The 1893 and 1889 editors read the words differently (7.2, 7.3).
+
+## Dates of the avogadro report (8.4) and the tests of the five usual stories (9)
+
+- Number of the essay: July 1811 (cahier "JUILLET an 1811", pp. 1 to 80 of tome LXXIII); no day; no date of reading; no date of writing; no place; no addressee. The essay holds a footnote added after the author read Davy's memoir (read to the Royal Society on 21 Feb 1811; printed in French in the August 1811 number, p. 81, "Traduit par le Professeur De la Rive": IMG).
+- Volume: tome LXXIII, "JUILLET AN 1811", Courcier, Paris (title page IMG).
+- Later citations by the author himself (dates only; opening of tome in task `later`): "Journ. de Phys., juillet 1811 et février 1814" (his text of 1843, as quoted by Guareschi); Guareschi himself says "gennaio 1814" for the second memoir: **two months for one memoir (January in Guareschi's words, February in Avogadro's of 1843): flag for task `later`.** Ampère's letter: Annales de chimie, vol. 90, p. 43 (Guareschi: "avril 1814"; the German 1889 volume: Bd. 90, p. 43 to 86, 1814).
+- Reprint: Guareschi, Torino 1911 (centenary).
+
+**(a) "Avogadro's hypothesis was published in 1811."** First document: the Journal de physique, tome 73, p. 58 (IMG). Verdict: **supported for the printing, in the July 1811 number** (not August; the OCR "AOUT an 1811" is the head of the next article at p. 81). Not supported: any day, any reading date, any place, any addressee (none printed). First printing; Guareschi (1911) and the 1889 and 1893 reprints give the same year and number.
+
+**(b) "Avogadro distinguished the molecule from the atom in 1811."** First document in what I read: the Journal p. 60 for the structure; the telling of it in modern terms: Wurtz 1878 (as reported by Guareschi p. XLVI, H; not opened), the German editor's notes of 1889 (7.3) and the Alembic Club note of 1893 (7.2). Verdict: **the essay distinguishes two levels, by adjectives, and never uses "atome" or "particule"** (OCR 0; reading pp. 58 to 76). In modern words, "molécule constituante" of a simple gas is the molecule and "molécule élémentaire" is the atom (Table B), but the essay itself says "molécule" for all of them, and the editors of 1889 and 1893 read the three adjectives differently. The distinction is made in the sentence of p. 60 as a means "d'expliquer les faits de ce genre conformément à notre hypothèse", i.e. to save the hypothesis from the volume of water; it is not announced as a distinction of two kinds of particles.
+
+**(c) "Avogadro gave the first correct relative masses."** The essay prints in its own standard (one molecule of hydrogen = 1): oxygen 15,074 (p. 59), azote 13,238 (p. 60), the molecule of water 8,537 (p. 63), ammonia 8,119 (p. 64), nitrous gas 14,156 (p. 63). No table of masses. Agent's computation (not in the essay; modern atomic weights H 1.008, O 15.999, N 14.007 are my recollection, not read from a file; script `numbers6.py`): O2/H2 = 15.872, essay 15,074 (-5.0 per cent); N2/H2 = 13.896, essay 13,238 (-4.7); H2O/H2 = 8.936, essay 8,537 (-4.5). The offset comes from the inputs: with the table's hydrogen density 0,07321 (p. 252) the ratios are about 5 per cent low (the modern density of hydrogen against air is about 0.0695: recollection). Dalton's 1808 values, oxygen 7 and azote 5 against hydrogen 1 (the task text; `ch09-table.md` not opened here): against the modern atom ratios 15.872 and 13.896 they are -55.9 and -64.0 per cent; the essay's own account of Dalton (6 or 7 for oxygen, p. 62 to 63) is in the same range. Verdict: **the essay's masses are within 5 per cent of the modern ratios for the simple gases and compounds that were measured by density; the figures for solids and metals (mercury 181, iron 94, p. 71 to 72) depend on assumed numbers of molecules and are not the modern ones** (not tested against modern values here). "First correct" is not a claim of the essay: the essay does not say its masses are the first right ones; it says its results agree with Dalton's in many points (p. 76).
+
+**(d) "The essay was ignored."** What I saw: (i) Ampère 1814: a note, "Nach der Abfassung meiner Abhandlung habe ich erfahren, dass Herr Avogadro dieselbe Idee ... benutzt hat" (German 1889 translation; Guareschi p. XIII: "a pag. 47, in nota"); judgement in print by Ampère, no answer of Avogadro found in these sources; (ii) Avogadro himself: 1827 (Bulletin de Férussac, t. VII, p. 130: "principe que j'ai énoncé le premier"), 1832 (Mem. Soc. Ital., t. XX, p. 453), 1843 ("Journ. de Phys., juillet 1811 et février 1814"), all as quoted by Guareschi (H; not opened at source); (iii) Guareschi's judgement that later writers cited Ampère in preference (p. XXXV, XL). A citation by a person other than Ampère before 1830: **none seen**. Verdict: **not shown by the essay; in what I read, the first citation by another person is Ampère's note of 1814; the "ignored" is Guareschi's statement of 1911 (H) and rests on his reading of the later literature**.
+
+**(e) The name "Avogadro's hypothesis" or "loi d'Avogadro".** The essay calls it "notre hypothèse" (pp. 59, 76). The 1889 and 1893 volumes do not give the hypothesis a name in the parts I searched (no match of "Avogadro's law/hypothesis", "Avogadro'sche"). In Guareschi (1911): "legge di Avogadro" (59 matches), "ipotesi di Avogadro", "loi d'Avogadro" (10); he cites Nernst's book "Theoretische Chemie vom Standpunkte der Avogadroschen Regel und der Thermodynamik (sette edizioni dal 1893 al 1909)" (OCR offsets 73406 and 112759; running-head page not determined) and Wurtz's lecture of 1878. First print in what I read: **Nernst, title of 1893, as cited by Guareschi (second hand)**; first print opened: Guareschi 1911. Avogadro's own phrase of 1827: "principe que j'ai énoncé le premier". Dates later than 1830 beyond these are not searched; Cannizzaro 1858 is chapter 21.
+
+## Avogadro 1814: the densities that the memoir fixes (later report 1.5) and its recomputations (1.9)
+
+| Body (as printed) | Density printed (H = 1) | Air = 1 if printed | Rule / source on the page | Page |
+|---|---|---|---|---|
+| hydrogène, oxigène, azote, chlorine | not repeated ("rien de plus à ce que j'ai dit dans mon Essai") | | oxygen 15.074 given p. 136; chlorine 33.74 used in the footnote (2) p. 148 | 133, 136, 148 |
+| carbone | 11.364 (footnote p. 150) | | from CO2 = 1 vol carbon + 2 vol oxygen "avec redoublement" (Essai); kept | 134, 150 |
+| soufre | 30.542 (kept after 30.65, 31.73, 27.13) | 2.2360 (from 1.1912 for H2S, Gay-Lussac and Thenard); 2.244 (from SO2 2.226) | H2S = 1 vol sulfur gas + 2 vol hydrogen, doubled; mean "à très-peu près 30,6" | 135-136 |
+| phosphore | about 20 | 1.47 | phosphorous acid = equal volumes of phosphorus gas and oxygen; weights 4 : 3 (Davy) | 138 |
+| fluorium (new name; "conjectural") | about 10 ("40 - 30 = 10") | | fluoric acid 20.08 (from fluate of ammonia 76.4 : 23.6, "8 d'ammoniaque en volume sur un d'acide") = 1 vol radical + 2 vol oxygen, doubled | 139 |
+| bore | about 62 (60 from the weight; 62 from fluoboric gas 33 and boracic acid gas 46) | | boracic acid = 1 vol boron + 2 vol oxygen; boron takes half its weight of oxygen (Gay-Lussac and Thenard) | 140-141 |
+| mercure | 370 (was 362 in the Essai); 392 (corrosive sublimate), 408 (calomel) by Davy's analysis | 27 | calomel = 1 vol mercury + 2 vol chlorine (18.24 Cl per 100 Hg) | 141-142 |
+| fer | 106 1/2 (was another value in the Essai) | | minimum oxide (28.3 O per 100 Fe, Gay-Lussac) = 1 vol iron + 2 vol oxygen | 142 |
+| manganèse | 107.6 | | oxides 14, 28, 42, 56 O per 100 metal = 1, 2, 3, 4 vol | 143 |
+| argent | 206.36 (was 198 in the Essai) | | AgCl: 32.7 Cl per 100 Ag (Berzelius) = 2 vol Cl | 143 |
+| or | about 374 | | oxides 4.026, 8.05, 12.077 O per 100 = 1, 2, 3 vol | 144 |
+| plomb | 391 1/2 (was 206 in the Essai; 195 if 1 vol) | | oxides yellow, red, brown 2 : 3 : 4; minimum oxide 7.7 O per 100 = 2 vol | 144 |
+| cuivre | 123 (kept) | | 12.28 and 24.57 O per 100 (Gay-Lussac) = 1 and 2 vol | 144-145 |
+| étain | 221.6 ("222 en nombre rond") | | oxides 2 : 3 : 4; 27.2 O per 100 for the white oxide = 4 vol | 145 |
+| antimoine | about 162 | | three oxides like tin; 37.2 O per 100 | 145 |
+| arsenic | **"environ 89"** (recomputed 84.4; Berzelius's value gives 88) | | arsenic sulfide 58 : 42 (Laugier), 2 vol sulfur | 145-146 |
+| potassium | about 74 (was 80 in the Essai; 75.78 from the muriate) | | potash 17 O + 83 K; 1 vol K + 1 vol O | 146-148 |
+| sodium | 90 (not "about half of potassium") | | soda 25 O : 75 Na = 2 vol O to 1 vol Na; NaCl 60 : 40 = 4 vol Cl | 148-149 |
+| calcium | 77 (77.3 from lime; 79.4 from CaCl2) | | lime = 2 vol O + 1 vol Ca ("comme la soude") | 149-150 |
+| magnésium | about 47 | | magnesia 39 O per 100 = 2 vol O | 150 |
+| barium | 261 (264.6 from the muriate; 257.6 from the sulfate) | | baryta = 2 vol O ; BaCl2 = 4 vol Cl | 150-151 |
+| strontium | 201 (image; the OCR has "207") | | strontia 13.02 O + 86.98 Sr, 2 vol O | 151 |
+| aluminium | 34.28 | | alumina 46.8 O per 100 alumina, 2 vol O | 151 |
+| silicium | 27.33 | | fluosilicic gas 3.574 (air) = 48.82 H=1 = fluoric acid 20.08 + silica gas 28.74; silica 2 vol O, doubled | 151-152 |
+
+Elements that this memoir adds to the Essai of 1811: the memoir itself says which ones it revises ("J'avois fixé ... dans mon premier Mémoire": mercury, iron, silver, lead, copper, potassium, sulfur, carbon, phosphorus (kept in principle)). I read **ch10-avogadro.md? not read** (rule 14: the file is absent when this part was written): see `ch10-avogadro.md` for the table of 1811. By the memoir's own wording the entries that it presents as new, with no reference to the Essai, are: fluorium, boron, manganese, gold, tin, antimony, arsenic, sodium, calcium, magnesium, barium, strontium, aluminium, silicium (14). The test of this list needs the table of 1811 (see `ch10-avogadro.md`). The count of bodies treated in 1814: 4 (§I, by reference) + 5 (§II) + 10 (§III) + 8 (§IV) = 27 simple bodies; iodine, nitrogen's rivals, platinum, zinc, nickel, cobalt, bismuth etc. are not treated ("Je m'abstiendrai aussi ... d'étendre ces calculs aux autres métaux", p. 146, IMG not seen; OCR).
+
+Script `av1814_check.py` (this folder): 60 lines; **3 FLAG**: (i) arsenic 89 printed against 84.35 computed (5.2 per cent; F6); (ii) 100 As takes 35.7 O printed, but 33.9 with 89 (the same error; with 84.35 it gives 35.74); (iii) fluorium radical in oxygen units 0.66 printed against 0.663 (0.5 per cent: rounding, not an error). All other checks agree within 1.3 per cent of the printed digits (sulfur/oxygen = 2.026 against the author's "un peu plus que double"). The scale factor air -> hydrogen (13.659) is from the 1811 value of the hydrogen density (not on the pages of 1814).
+Ratio notes: Davy's numbers (p. 155): 15 (O) against Avogadro 15.074 (0.5 per cent); 11.4 against 11.364 (0.3 per cent); 75 against 74 (1.4 per cent; 75.78 by the muriate); 398 against 391.5 (1.7 per cent); 103 against 106.5 (3.3 per cent); 113 against 107.6 (5.0 per cent). Computed in the report from printed numbers.
+
+## Ampère 1814: the page map and the transcribed data (later report 2.5)
+
+p. 43 (index 42) IMG: head; Gay-Lussac's discovery as the source of the idea; the memoir "presque terminé".
+p. 44-45 (OCR): the extract; molecules and particles defined (quote 2.6); "forme représentative".
+p. 46-47 (IMG): the hypothesis and the footnote (quotes 2.6, 2.7); "on peut ne la considérer que comme une hypothèse".
+- eq.: none printed. The step in words: (same distance between particles at equal T and P) -> (number of particles proportional to volume). Assumption stated: heat alone separates the particles of a gas to distances "beaucoup plus grandes que celles où les forces d'affinité et de cohésion ont une action appréciable". Gap: no argument that the distance is the same for every gas (a premise, not derived), and none for the counting of "particules" in a compound gas that has changed its volume.
+p. 47-48 (IMG p. 47; OCR p. 48): the gas particles as printed:
+| gas | volumes of the components (as printed, p. 47) | particle of the compound (p. 47) | molecules (p. 48) |
+|---|---|---|---|
+| gaz nitreux | "la moitié de son volume en oxigène et la moitié en azote" | 1/2 particle O + 1/2 particle N | 4 (2 O + 2 N) |
+| gaz formé par chlore et oxide de carbone | volumes "égaux au sien" | 1 particle Cl + 1 particle CO | not counted |
+| eau en vapeur | "un volume égal d'hydrogène et la moitié de son volume en oxigène" (Gay-Lussac) | 1 particle H + 1/2 particle O | 6 (4 H + 2 O) |
+| gaz oxide d'azote | not printed (same reasoning) | 1 particle N + 1/2 particle O | 6 (4 N + 2 O) |
+| gaz ammoniacal | "un demi-volume d'azote et d'un volume et demi d'hydrogène" | 1/2 particle N + 1 1/2 particle H | 8 (6 H + 2 N) |
+The particles of O, N, H have 4 molecules each (p. 47-48: "la supposition la plus simple ... suffisamment justifiée par l'accord des conséquences que j'en ai déduites avec les phénomènes"); chlorine 8 (p. 48). The sums check (script `amp1814_check.py`).
+p. 49 (OCR): the five primitive forms: tetrahedron 4, octahedron 6, parallelepiped 8, hexagonal prism 12, rhomboidal dodecahedron 14 molecules; "j'ai montré dans mon Mémoire que le nombre 12 est celui qu'il faut employer pour exprimer la composition des particules de plusieurs combinaisons très-remarquables, et que le nombre 14 rend raison de celle des particules de l'acide nitrique, comme il serait si on pouvait l'obtenir sans eau, de celle des particules du muriate d'ammoniaque".
+pp. 50-70 (OCR): geometry of the combination of tetrahedra and octahedra (names given by Ampère: hexadécaèdre, triacontaèdre, trioctaèdre, trapézoïdal, tétra-tétraèdre, penta-tétraèdre, hexa-tétraèdre (an octahedron truncated at its 6 vertices), hexa-tétraèdre pyramidé, cubo-hexa-tétraèdre, amphièdre, pentacontaèdre, octocontaèdre, octo-tétraèdre, eptacontaèdre, trioctaèdre pyramidé, tétra-octaèdre, penta-octaèdre, epta-octaèdre). Two tetrahedra in "symétrique" position make a parallelepiped; two octahedra a hexagonal prism; two tetrahedra + one octahedron a dodecahedron (p. 54). Rule of exclusion (p. 55): irregular combinations are rejected because their proportions "ne se rencontrent point dans la nature" (e.g. 1 tetrahedron : 2 octahedra gives no regular form; so "un corps A ... tétraèdres, et un corps B ... octaèdres, ne s'uniront pas de manière qu'il y ait dans la combinaison une proportion de A et deux proportions de B", p. 55-56). **Three gaps: (i) no proof that only these 23 forms are possible (p. 57: "Il serait inutile de chercher à former d'autres combinaisons présentant quelque régularité"); (ii) no physical law fixes the combination geometry; (iii) the selection rule is a fit to the known proportions.**
+p. 71 (index 70, IMG, table printed sideways): **table of the 23 representative forms**, transcribed from the image (columns: nombre de tétraèdres, nombre d'octaèdres, nombre de sommets, triangles, quadrilatères, hexagones, octogones, faces; "»" = none):
+| form | tétr. | octa. | sommets | triangles | quadril. | hexag. | octog. | faces |
+|---|---|---|---|---|---|---|---|---|
+| Tétraèdre | 1 | » | 4 | 4 | » | » | » | 4 |
+| Octaèdre | » | 1 | 6 | 8 | » | » | » | 8 |
+| Parallélipipède | 2 | » | 8 | » | 6 | » | » | 6 |
+| Prisme hexaèdre | » | 2 | 12 | » | 6 | 2 | » | 8 |
+| Dodécaèdre | 2 | 1 | 14 | » | 12 | » | » | 12 |
+| Hexadécaèdre | 1 | 1 | 10 | 16 | » | » | » | 16 |
+| Triacontaèdre | 2 | 2 | 20 | 24 | 6 | » | » | 30 |
+| Trioctaèdre | » | 3 | 18 | 32 | » | » | » | 32 |
+| Trapézoïdal | 2 | 3 | 26 | » | 24 | » | » | 24 |
+| Tétra-tétraèdre | 4 | » | 16 | 28 | » | » | » | 28 |
+| Penta-tétraèdre | 5 | » | 20 | 12 | 12 | » | » | 24 |
+| Hexa-tétraèdre | 6 | » | 24 | » | 6 | 8 | » | 14 |
+| Hexa-tétraèdre pyramidé | 6 | 1 | 30 | 24 | » | 8 | » | 32 |
+| Cubo-hexa-tétraèdre | 8 | » | 32 | 48 | 6 | » | » | 54 |
+| Amphièdre | 8 | 1 | 38 | 24 | 24 | » | » | 48 |
+| Pentacontaèdre | 6 | 2 | 36 | 36 | 12 | 2 | » | 50 |
+| Octocontaèdre | 6 | 3 | 42 | 80 | » | » | » | 80 |
+| Octo-tétraèdre | 8 | » | 32 | » | 6 | 12 | » | 18 |
+| Eptacontaèdre | 8 | 2 | 44 | 64 | 2 | 4 | » | 70 |
+| Trioctaèdre pyramidé | 8 | 3 | 50 | 48 | 24 | » | » | 72 |
+| Tétra-octaèdre | » | 4 | 24 | 8 | » | » | 6 | 14 |
+| Penta-octaèdre | » | 5 | 30 | 56 | » | » | » | 56 |
+| Epta-octaèdre | » | 7 | 42 | 80 | » | » | » | 80 |
+(The print has the name "Hexadécaèdre" etc. with some letters broken in the type; I give the names as the text of pp. 56-69 prints them. The 3rd line of the printed table reads "Paralélipipède".) Each row checked by script: vertices = 4 x tetrahedra + 6 x octahedra, and faces = sum of the face kinds: **all 23 rows pass** (the digit "24" of Triacontaèdre triangles is printed "·4"; the faces total 30 settles it; the "8" of the Tétra-octaèdre triangles is faint; faces 14 = 8 + 6 settles it). Footnote: "(1) Ces vingt-trois polyèdres sont gravés dans les planches jointes à cet extrait; je les ai aussi fait faire en relief par M. Bloeuf. Cet artiste qui demeure au Muséum d'histoire naturelle et qui exécute de cette manière à un prix très-modéré, les modèles de tous les cristaux décrits dans la minéralogie de M. Haüy, a rendu les formes de ces polyèdres avec une intelligence et une précision qui ne laissent rien à désirer." (IMG; "M. B[l]œuf" is hard to read: letters broken.)
+pp. 71-73 (OCR): method; comparison with the "proportions" of other chemists (no name); hydrogen rule (4 more molecules).
+pp. 73-77 (OCR; IMG crop of p. 77): sulfates, sulfite, potash (see 2.2 item 10).
+pp. 77-85 (OCR): nitrous acid: Davy's analysis (2 volumes nitrous gas + 1 volume oxygen) gives an octahedron of 2 N + 4 O, but then no condensation would occur; the condensation observed is explained by the formation of hexadecahedra with tetrahedra of nitrous gas; the oxygen volume is a quarter of the nitrous gas; volumes of azote and oxygen "comme 4:6"; "Ces résultats s'accordent avec les expériences de M. Berzélius" (p. 78, class: use of work); nitric acid: composition "telle que l'a déterminée H. Davy" (p. 79) one particle N + 2 1/2 particles O = 4 N + 10 O molecules, a dodecahedron; with water a trioctahedron joined as trapezoidal; the water content "à très-peu près celle que M. Wollaston a déterminée par l'expérience" (p. 79-80); ammonium nitrate (hexa-tétraèdre pyramidé: 10 O, 8 N, 12 H, p. 80); chlorine and hydrogen unite by equal volumes and the muriatic gas has the sum of volumes (p. 81); two explanations (tetrahedra isolated, or parallelepipeds of 8 molecules), the second "la seule qui puisse s'accorder avec les proportions des autres combinaisons du chlore"; muriatic acid particle = octahedron of 2 H + 4 Cl (p. 82); with ammonia gas (cube) a rhombic dodecahedron: "cette forme est en effet une de celle qui appartiennent au système de cristallisation du sel ammoniac" (p. 82; use of Haüy's forms); euchlorine (pp. 82-86).
+p. 86 (IMG): last paragraph quoted in F4; "Les résultats que je viens d'indiquer ne font qu'une très-petite partie de ceux qu'on peut déduire de la considération des formes représentatives des particules des corps appliquée à la détermination des proportions des composés inorganiques. La chimie des corps organisés offre aussi de nombreuses applications de cette théorie ... J'en ai tiré néanmoins plusieurs déterminations relatives à la composition de différentes substances tirées du règne végétal, qui s'accordent trop bien avec les résultats de l'expérience pour laisser des doutes sur l'utilité dont elle peut être dans cette partie de la chimie. J'ai l'honneur d'être, etc." (OCR).
+
+## Berzelius 1814 against Avogadro 1814 (later report 3.4 and 3.7)
+
+Title: "Comparative Table of the Specific Weights of Elementary Bodies." Columns: Names; Symbols; "Weight in form of gas" (the standard: the volume of oxygen = 100: p. 451); "Ditto at a minimum"; "Ditto at a maximum"; "Sp. gr. in a solid form". "...." = empty cell in the print. Page 362 (rows Oxygen to Lead), page 363 (rows Tin to Potassium).
+| Name | Sym. | Weight in form of gas | at a minimum | at a maximum | Sp. gr. solid |
+|---|---|---|---|---|---|
+| Oxygen | O | 100.00 | .... | .... | .... |
+| Sulphur | S | 201.00 | 200.00 | 210.00 | 1.998 |
+| Phosphorus | P | 167.512 | 167.3 | .... | 1.714 |
+| Muriatic radicle | M | 139.56 | .... | 157.7 | .... |
+| Fluoric radicle | F | 60. | .... | .... | .... |
+| Boron | B | 73.273 | .... | .... | .... |
+| Carbon | C | 75.1 | 73.6 | 75.9 | 3.5 |
+| Nitric radicle | N | 79.54 | 75.51 | .... | .... |
+| Hydrogen | H | 6.636 | .... | 7.63 | .... |
+| Arsenic | As | 839.9 | .... | 852.2 | 8.81 |
+| Molybdenum | Mo | 601.56 | .... | .... | 8.6 |
+| Chromium | Ch | 708.045 | .... | .... | 5.9 ? |
+| Tungsten | Tn | 2424.24 | .... | .... | 17.22 |
+| Antimony | Sb | 1612.96 | .... | .... | 6.7 |
+| Tellurium | Te | 806.48 | .... | 819. | 0.115 (as printed) |
+| Columbium | Cl | .... | .... | .... | .... |
+| Titanium | Ti | 1801. | .... | .... | .... |
+| Zirconium | Zr | .... | .... | .... | .... |
+| Silicium | Si | 216.66 | .... | .... | .... |
+| Osmium | Os | .... | .... | .... | .... |
+| Iridium | I | .... | .... | .... | .... |
+| Rhodium | Rh | 1490.31 | .... | .... | 11. |
+| Platinum | Pl | 1206.7 | .... | .... | 21.65 |
+| Gold | Au | 2483.8 | .... | .... | 19.361 (digit unclear) |
+| Palladium | Pa | 1407.56 | .... | .... | 11.871 |
+| Silver | Ag | 2688.17 | .... | 2718.31 | 10.51 |
+| Mercury | Hg | 2531.6 | 2503.13 | 2536.1 | 13.56 |
+| Copper | Cu | 806.48 | 800. | .... | 8.722 |
+| Nickel | Ni | 733.8 | .... | .... | 8.666 |
+| Cobalt | Co | 732.61 | .... | .... | 8.7 |
+| Bismuth | Bi | 1774. | .... | .... | 9.88 |
+| Lead | Pb | 2597.4 | .... | 2620.2 | 11.445 |
+| Tin | Sn | 1470.59 | .... | .... | 7.299 |
+| Iron | Fe | 693.64 | .... | .... | 7.788 |
+| Zinc | Zn | 806.45 | .... | .... | 7.215 |
+| Manganese | Ma | 711.575 | .... | .... | 8.013 |
+| Uranium | U | .... | .... | .... | .... |
+| Cerium | Ce | 1148.8 | .... | .... | .... |
+| Yttrium | Y | 881.66 | 876.42 | .... | .... |
+| Glucinum | Gl | .... | .... | .... | .... |
+| Aluminum | Al | 228.025 | .... | 342. | .... |
+| Magnesium | Ms | 315.46 | 301.63 | 321.93 | .... |
+| Strontium | Sr | 1418.14 | .... | .... | .... |
+| Barytium | Ba | 1709.1 | .... | .... | .... |
+| Calcium | Ca | 510.2 | .... | .... | .... |
+| Sodium | So | 579.32 | .... | .... | 0.9348 |
+| Potassium | Po | 978.0 | .... | .... | 0.8 |
+- **Iodine is not in the table.** The symbol "I" is Iridium (empty row). Chlorine is not in the table either: the "muriatic radicle" M stands for the radical of muriatic acid (3.3, item 11). **Azote has no row:** the row "Nitric radicle N 79.54" is the radicle (nitrous oxide N + O, nitrous gas N + 3 O, p. 363 IMG); p. 452 calls "the nitric suboxide (azote)" a body of equal volumes of radicle and oxygen (IMG). The table gives **no number for azote**.
+- Printing doubts (image): "Tellurium solid 0.115" is printed so (the true specific gravity is about 6.1: printing slip or rows shifted; I give the print); "Gold solid 19.361" the second digit is blurred; "Chromium solid 5.9 ?" carries a question mark in the print.
+- The table has **no row for the atom weights as a separate series**: the "weights in form of gas" are the weights of one volume, which Berzelius calls the volume-equivalent of the atom (p. 450). The standard is "oxygen = 100" (the volume of oxygen), not "oxygen = 100 atoms".
+- "Explanation of some Compound Chemical Signs" (p. 363, IMG): S + 2 O and S + 3 O = sulphurous and sulphuric acid; M + 2 O and M + 3 O = muriatic acid and oxymuriatic acid; 2 H + O = water; 6 H + N + O = ammonia; N + O and N + 3 O = nitrous oxide and nitrous gas; As + 3 O, As + 6 O = arsenic oxide, arsenic acid; Fe + 2 O, Fe + 3 O = black and red oxide of iron; Po + 2 O, Po + 6 O = potash, peroxide of potassium; 2 H + S = sulphureted hydrogen; As + 12 S supersulphuret of arsenic; and so on to p. 364 (the oxygen counts of the salts are written above the O). Note: water is "2 H + O", i.e. **2 volumes of hydrogen to 1 of oxygen**; ammonia "6 H + N + O" is a body that holds oxygen in Berzelius's 1814 view (the OCR contents of the Jan. 1814 pp. 54 ff. agree: "ammonia contains the fourth part of its volume of oxygen", p. 55-56 OCR).
+
+Berzelius's numbers on the scale oxygen = 100 against Avogadro's densities (hydrogen = 1, oxygen 15.074) multiplied by 100/15.074 = 6.6339:
+| Body | Berzelius 1814 (p. 362-363) | Avogadro (printed, hydrogen = 1) | Avogadro on O = 100 | Berzelius / Avogadro |
+|---|---|---|---|---|
+| hydrogen | 6.636 | 1 | 6.634 | 1.0003 |
+| carbon | 75.1 | 11.364 (1814 p. 150, footnote) | 75.39 | 0.996 |
+| sulphur | 201.00 | 30.542 (1814 p. 135-136) | 202.61 | 0.992 |
+| mercury | 2531.6 | 370 (1814 pp. 141-142) | 2454.6 | 1.031 |
+| iron | 693.64 | 106 1/2 (1814 p. 142) | 706.5 | 0.982 |
+| phosphorus | 167.512 | "about 20" (1814 p. 138) | 132.7 | **1.263 FLAG** |
+| nitric radicle / azote | 79.54 ("nitric radicle") | 13.238 (azote, 1811 p. 60: see `ch10-avogadro.md`) | 87.82 | **0.906 FLAG** (different bodies: radicle against azote gas) |
+| muriatic radicle / chlorine | 139.56 ("muriatic radicle") | 33.74 (chlorine, 1814 p. 148 fn) | 223.83 | **0.624 FLAG** (different bodies) |
+- Reading: for hydrogen, carbon, sulphur, iron and mercury the two sets are within 3.1 % of each other (a fact of the numbers; Avogadro (1814) takes Berzelius's analyses for his own derivations: source 1, 1.9); **they are not "rival" in those five rows**. They differ for phosphorus and by the definition of the body for nitrogen and chlorine (Berzelius's table has radicles, Avogadro's the gases). The two sets share the scale (each is a weight of a volume of gas, oxygen being fixed) but differ in the rule: Berzelius reads his table as weights of volumes (and as atoms, p. 450); Avogadro reads the densities as masses of molecules (hypothesis of equal numbers). The comparison with Dalton's numbers of 1808 and 1810 (hydrogen 1, oxygen 7 and 8 per 1: another standard) is in the rival-sets table at the end (final section).
+- Printed correspondence that Avogadro states himself (1814 p. 148 fn (2); OCR of `journaldephysiqu78pari`, "33,74 - 7,54 : 33,74"): Avogadro converts Berzelius's "acide muriatique" by his chlorine; the other cross-references to Berzelius are in source 1 (1.9).
+
+## Avogadro 1821: the numbers (later report 6.6) and the date 1819 (6.7)
+
+Avogadro's two standards in this paper: the mass of the molecule of hydrogen = 1 (the standard of 1811 and 1814) and the mass of the molecule of oxygen = 1 (the standard of Berzelius, whom he follows in the comparison; note that Berzelius's own table has oxygen = 100). He changes his hydrogen number from the data of Berzelius and Dulong on water.
+| Body | Number in 1821 | Standard | Page | Evidence |
+|---|---|---|---|---|
+| hydrogen | 0.0624 | oxygen = 1 | p. 49 [161] | IMG, first printing |
+| oxygen | 16.026 (1814: 15.074) | hydrogen = 1 | p. 49 [161] | IMG, first printing |
+| azote | 13.9733 ("ou à peu près 14"; **FLAG**: 0.878161 x 16.026 = 14.0734 and 0.96913/0.06885 = 14.0760, a difference of 0.10 from the printed number); 0.878161 (his), 0.8863 (Berzelius) | hydrogen = 1; oxygen = 1 | p. 52 [163] | IMG, first printing leaf 94 (13.238, 13.9733, 0.878161, 0.8863 all seen) |
+| chlorine | 36.12x (last digit cut on the crop; OCR 36.124; 36.124 / 16.026 = 2.2541 against the printed 2.2535, a difference of 0.0006); 2.2535 ("2 fois et un quart" the molecule of oxygen); Berzelius 2.21825 | hydrogen = 1; oxygen = 1 | p. 64 [172-173] | 2.2535 and 2.21825 IMG; 36.124 OCR (last digit cut on the crop) |
+| carbon | 12.0823 (1814: 11.36); 0.75392 ("les trois quarts de celle de l'oxigène") | hydrogen = 1; oxygen = 1 | p. 78 [183] | IMG, first printing |
+| sulphur | 32.603 (hydrogen = 1; from 2.2447 air = 1 with hydrogen 0.06885; 1814: 30.542); 2.0144 (oxygen = 1; **FLAG**: 32.603 / 16.026 = 2.0344, a difference of 0.0200 from the printed 2.0144); Berzelius 2.01165; Dulong and Petit 2.011 | hydrogen = 1; oxygen = 1 | p. 88-89 [191-193] | IMG, first printing leaf 130 (30,542; 2,026; 0,06885; 1,1912; 2,2447; 32,603; 2,0144 all seen); p. 89 numbers OCR |
+| phosphorus | 1.9615 (Berzelius reduced to Dulong's system); Dulong 2.003; "à très-peu-près le double de l'oxigène" | oxygen = 1 | p. 95 [196-197] | OCR of the first printing and of the reprint; not viewed |
+| mercury | 370 (1814); Berzelius 25.316 (= "405 environ"); no single new number | hydrogen = 1; oxygen = 1 | p. 126-127 [222] | OCR; not viewed |
+| iron | 106.5 (1814); Berzelius 6.7843 (= "108,5 environ"), "on peut adopter ce résultat" | hydrogen = 1; oxygen = 1 | p. 135 [229] | OCR; not viewed |
+| iodine | not in the paper | | | OCR search for "iod": 1 hit, "iodure d'or" |
+Limit: the numbers of phosphorus, mercury and iron (and the lines of p. 89 for sulphur) are read in the OCR text only. The check script is `av1821_check.py` (5 FLAG lines: azote 3 lines, chlorine, sulphur). The sentence on iron at the reprint p. 229 is the one where Avogadro adopts a number of Berzelius.
+
+- The paper that the entry means (1821) is the one of 14 Feb. 1821 (6.2). "1819" is **not** printed as a date of Avogadro's paper of Turin in anything that I read.
+- What I found, in the 1821 paper itself, where the year 1819 occurs (each is a printed date of someone's work that Avogadro uses):
+  1. Dulong and Petit's law of the specific heats: "MM. Petit et Dulong ... (Annal. de chimie et de phys., avril 1819)" (first printing p. 41 [reprint p. 154, IMG leaf 307]). Dulong and Petit's memoir was read at the Academy of Sciences on Monday 12 April 1819 (Python; chapter 12 owns the memoir).
+  2. A memoir of Berzelius "dans les Annales de chimie et de physique mai 1819" (reprint p. 207, OCR), cited for the number 72.7815.
+  3. Avogadro's own paper "dans le Journal de physique etc. de Pavie ... (6.e bimestre 1819)" on the relation between the densities of liquids and of their vapours (reprint p. 133, note (a), IMG leaf 286). This is an Avogadro paper of 1819 in a journal of Pavia, not in the Memorie of Turin.
+  4. Berzelius's Essai, "publié à Paris dans l'année dernière" (p. 1; the year is not printed): the paper was written in 1820 (Guareschi), so "l'année dernière" is 1819, by an inference that depends on my outside knowledge of the Essai's date (Paris, 1819): flagged.
+- Ranking of candidates (by evidence in documents I read): (1) the Dulong and Petit memoir (1819) and the Berzelius table of 1819 as the work that Avogadro answers in 1821 (items 1, 2, 4); (2) Avogadro's Pavia paper of 1819 (item 3). I read no document that ties "1819" to an Avogadro chair or to Berzelius in Paris 1818-19 (not searched: `ch10-lives.md` was not read; its line 1 is STATUS: PARTIAL).
+- Verdict: **"not found" as a date of the Turin memoir.** The entry's "1819" fits best the Dulong-Petit memoir (12 April 1819) and the Berzelius Essai (1819) that the 1821 memoir cites. This is an inference, not a document.
+
+## The rival sets of weights, nine sources (later report)
+
+Each cell: the printed number; page; standard. "not in the table" = the source has no entry for that body in its table. Labels: IMG = compared with the page image; OCR = text only. Standards: Dalton and Avogadro and Davy: hydrogen = 1 (Davy also oxygen = 15); Berzelius: oxygen = 100; Wollaston: oxygen = 10.
+
+| Body | Dalton 1808 (Part I, Plate IV, p. 219; H = 1; IMG) | Dalton 1810 (Part II, Table 1, p. 560; H = 1; IMG) | Berzelius 1814 (table pp. 362-363; O = 100; IMG) | Avogadro 1811 (J. de phys. 73; H = 1; IMG) | Avogadro 1814 (J. de phys. 78; H = 1) | Ampère 1814 (Annales 90, pp. 43-86) | Wollaston 1813-14 (Phil. Trans. 104, p. 18; O = 10; OCR) | Davy 1812 (Elements, vol. 1; H = 1, O = 15) | Avogadro 1821 (Memorie 26; H = 1 unless noted) |
+|---|---|---|---|---|---|---|---|---|---|
+| oxygen | 7 | 7 | 100.00 (the standard) | 15.074 (p. 59) | 15.074 (p. 136) | not in the table (no weights) | 10.00 (the standard) | 15 (p. 113) | 16.026 (p. 49, IMG) |
+| hydrogen | 1 | 1 | 6.636 | 1 (the standard) | 1 (the standard) | not in the table | 1.32 (data line 1.327) | 1 (p. 113) | 1; 0.0624 on O = 1 (p. 49, IMG) |
+| azote | 5 | 5 | no row ("nitric radicle" 79.54) | 13.238 (p. 60) | 13.238 kept ("rien de plus", p. 133) | not in the table | 17.54 | 26 (p. 113) | 13.9733 "ou à peu près 14" (p. 52, IMG; FLAG: 14.07 recomputed) |
+| carbon | 5 | not in Table 1 as an element (5 or 5.4 in the text, p. 235, OCR) | 75.1 | 11.36 (p. 69) | 11.364 (p. 150 fn) | not in the table | 7.54 | about 11.4 (p. 305) | 12.0823 (p. 78, IMG) |
+| sulphur | 13 | not in Table 1 as an element (13 by the sums) | 201.00 | 31.73 ("30.94" after the division) (p. 66) | 30.542 (pp. 135-136) | not in the table | 20.00 | "nearly 30" (p. 278; page computed) | 32.603 (p. 88, IMG; the O = 1 form 2.0144 FLAG) |
+| phosphorus | 9 | not in Table 1 as an element (9 by the sums) | 167.512 | "environ 38" (p. 68) | "about 20" (p. 138) | not in the table | 17.40 | "about 20" (p. 289) | no Avogadro number read; Berzelius reduced to Dulong's system 1.9615 on O = 1 (p. 95, OCR) |
+| chlorine | not in the plate of 20 | not as an element (oxymuriatic acid 29, muriatic acid 22) | no row ("muriatic radicle" 139.56) | 33.74 (oxymuriatic gas, p. 70) | 33.74 (p. 148 fn) | not in the table | row named, number not read | 67; 33.5 if euchlorine holds two chlorine to one oxygen (pp. 113-114) | 36.12x; 2.2535 on O = 1 (p. 64, IMG for 2.2535) |
+| iodine | not in the plate | not in Table 1 | not in the table | not in the essay (iodine announced late 1813) | not in the memoir (no "iode", OCR) | not in the table | not read | not in the volume | not in the paper (OCR: 1 hit, "iodure d'or") |
+| mercury | 167 | not in Table 1 (gases) | 2531.6 | 181 (density 13.25); 362 by doubling (pp. 71-72) | 370 (pp. 141-142) | not in the table | not read | "about 380" (p. 440) | no single new number; Berzelius 25.316 on O = 1 (about 405 on H = 1) (pp. 126-127, OCR) |
+| iron | 38 | not in Table 1 (gases) | 693.64 | "94 environ" (p. 72) | 106 1/2 (p. 142) | not in the table | 34.5 | 103 (p. 386) | Berzelius 6.7843 on O = 1 (about 108.5 on H = 1), adopted (p. 135, OCR) |
+
+Notes to the table:
+- **Ampère 1814 prints no weight for any of the ten bodies.** The numbers of the letter are volumes and counts of molecules; the only weights in the letter are the potash figures (p. 77; source 2, F6). So "Ampère's set" has no column of weights; the cells say "not in the table".
+- Dalton: the 1810 Table 1 lists 16 gases and air with the "weight of an atom"; hydrogen 1, oxygen 7, azote 5 are printed there; carbon, sulphur and phosphorus come by the sums of the compounds' weights (carbonic oxide 12.4, sulphuretted hydrogen 14, phosphuretted hydrogen 10) and are not printed as elements. Dalton 1808 Plate IV prints 20 elements (p. 219, IMG in `ch09-table.md`). Dalton has no entry for chlorine as a simple body in 1808 or 1810.
+- Berzelius: the table's column is "Weight in form of gas"; azote and chlorine have no row, the radicles "nitric" (79.54) and "muriatic" (139.56) have. The agent's comparison with Avogadro (source 3, 3.7): hydrogen 1.0003, carbon 0.996, sulphur 0.992, mercury 1.031, iron 0.982, phosphorus 1.263 (FLAG) as ratios Berzelius / Avogadro on the scale O = 100.
+- Davy 1812: sulphur p. 278 is computed from the leaf number (not seen on the image).
+- Thomson (5th ed. 1817; source 5) uses oxygen = 1 and azote 1.75 by weight; he is not a column of this table.
+- Wollaston's table cells are OCR; hydrogen 1.32 and 1.327 are two OCR readings that agree with 10 x 11.714 / 88.286 = 1.3268.
+
+## Tests (a) to (e) of the later task
+
+**(a) "Avogadro's 2nd memoir extended the method to all simple bodies": partly supported; "all" not supported.** The memoir of 1814 (source 1, table 1.5) gives a mass of the molecule for 19 bodies besides oxygen, hydrogen, azote and chlorine: carbon, sulphur, phosphorus, "fluorium" (conjectural), boron, mercury, iron, manganese, silver, gold, lead, copper, tin, antimony, arsenic, potassium, sodium, calcium, magnesium (pp. 134-150). It does not treat iodine (no "iode" in the OCR) and I read no sentence that says "all". The extension is by a stated rule for each body (the number of volumes of the radical in the oxide) and is not a measurement of the density of the gas of the metal. Source: p. 1, 1.5 and F3.
+
+**(b) "Ampère reached the hypothesis independently": supported as Ampère's own statement, class tie.** Ampère writes in the letter (Annales 90, 30 April 1814, p. 47 footnote, L-R10-10) that he learned of Avogadro's work after he had written his memoir; Avogadro repeats it in 1821 (p. 12: "ainsi qu'il le dit, avant de connaître mes mémoires", L-R10-33). Two statements in two directions, both based on Ampère's word. The date at which Ampère wrote the memoir is not printed (the letter is undated; the volume is dated 30 April 1814; the full manuscript was in Berthollet's hands by 3 Sept. 1814 per Ampère to Pictet, SEC). No document that I read contradicts the statement.
+
+**(c) "Berzelius's weights with oxygen = 100 are the basis of the second rival set": supported for the table of 1814; the later tables are not read.** The table of May 1814 (Annals of Philosophy, pp. 362-363) has oxygen = 100 (p. 451: "I shall represent its volume by the number 100"). Its numbers equal Avogadro's, rescaled, to 0.03 per cent for hydrogen, 0.4 per cent for carbon, 0.8 per cent for sulphur, 1.8 per cent for iron, 3.1 per cent for mercury; phosphorus differs by 26 per cent (FLAG). The tables of 1818 and 1819 and the Essai of 1819 (Avogadro 1821 quotes its p. 52) were not read; Dalton's reply to the tables of 1819 is for chapter 12.
+
+**(d) "Davy was favourable to the atomic theory in 1812 and to the volumes": half supported (source 4, section 4.5).** For the volumes: yes (Davy calls Gay-Lussac "the first philosopher who attempted to generalize", p. 108, and uses the volume ratios for 26, 6 and 33.5/67, pp. 113-114). For the atomic theory: no; he keeps the atomic hypothesis outside the doctrine of proportions in 1812 (source 4, 4.5). In 1826 (source 8) he gives "the atomic or hypothetical part" to Dalton and keeps the "practical part", which Wollaston's table gives.
+
+**(e) "Avogadro's hypothesis was not noticed" (first in what I read): not supported as a general statement; supported for most of the English and Swedish sources.**
+- Noticed by name: Ampère 1814 (footnote p. 47, after he wrote; L-R10-10); Avogadro 1821 says that Berzelius "paraît enfin disposé" to adopt it (p. 11-12) and names Ampère and Mollet (p. 12, Journal de physique Feb. 1820); Berzelius, letter to Gilbert 8 Oct. 1814 (printed July 1815), names Avogadro, on the electro-chemical theory only.
+- Not named: Berzelius's essay of Dec. 1813 to May 1814 (source 3.6; no "Avogadro" and no "Ampère" in the installments read; and no sentence of equal numbers of atoms per volume); Thomson's System, 4th and 5th editions (0 hits for "Avog" in 9 OCR volumes; Ampère 7 hits, all on fluorine); Annals of Philosophy vols. 2 to 6 (1813-15), the hypothesis not named for either man; Davy 1812 (0 hits) and Davy 1826 (pp. 6-13: neither name); Wollaston 1814 (no name; he reports Bryan Higgins's equal-number sentence, L-R10-40).
+- Limit: the searches are OCR word searches; they find the name, not a description of the hypothesis without the name.
+
+## Dates and weekdays of the later report
+
+14 Feb. 1821 Wednesday (Avogadro's paper read at Turin); 12 April 1819 Monday (Dulong and Petit memoir read); 30 Sept. 1813 Thursday (Avogadro, Réflexions, Annales 88); 30 Nov. 1826 Thursday (Davy's discourse; the day from the task, not printed in the text read); 4 Nov. 1813 Thursday (Wollaston read); 30 April 1814 Saturday (Annales 90 volume date); 3 Sept. 1814 Saturday (Ampère to Pictet, SEC); 8 Oct. 1814 Saturday (Berzelius to Gilbert).
+
