@@ -124,9 +124,9 @@ btm = 0.05
 bQ = float(d1 / w1) * 0.5
 print("method (d), experiment I: w +-0.5 grain: %.3f; delta +-0.05: %.3f; t_m +-0.05; Q +-0.5 grain: %.3f" % (bw, bd, bQ))
 check(close(bw, 0.7043, 5e-4) and close(bd, 1.1513, 5e-4) and close(bQ, 0.0306, 5e-4), "B23: bounds on L of experiment I: w 0.70, delta 1.15, Q 0.03 degrees")
-tot_d = bw + bd + btm
-check(close(tot_d, 1.9056, 5e-4), "B24: the three bounds add to 1.91 degrees (linear sum, upper bound)")
-check(close(F(Q, 760), 23.026, 5e-4) and close(100 / 760, 0.1316, 5e-4) and close(sd / tot_d, 7.37, 0.01), "B24a: M_c/w = 23.03 in experiment I; 1 grain in 760 is 0.13 per cent; the standard deviation 14.04 is 7.4 times the method (d) bound 1.91")
+tot_d = bw + bd + bQ
+check(close(tot_d, 1.8862, 5e-4), "B24: the three bounds (w, delta, M_c) add to 1.89 degrees (linear sum, upper bound); t_m (0.05) is not in the sum")
+check(close(F(Q, 760), 23.026, 5e-4) and close(100 / 760, 0.1316, 5e-4) and close(sd / tot_d, 7.44, 0.01), "B24a: M_c/w = 23.03 in experiment I; 1 grain in 760 is 0.13 per cent; the standard deviation 14.04 is 7.4 times the method (d) bound 1.89")
 # the allowance for the pan
 pan_I = float(Q1 * F(1, 2) / w1)
 check(close(pan_I, 11.513, 5e-4) and close(947.5 - pan_I, 935.987, 5e-4), "B25: the half degree of the pan is worth 11.51 degrees of L in experiment I; without it L = 935.99")

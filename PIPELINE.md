@@ -45,7 +45,7 @@ Read `chNN/BRIEF.md` all, the frame all, and your episodes in the plan. Write `c
 
 ## Stage W3: assembly
 
-Model: `ch03/ASSEMBLY.md` and `code/ch03/assemble.py`. Write `chNN/chapterNN.md` (joins, duplicates removed, notation, "Not found", problems with solutions), `chNN/ASSEMBLY.md`, `code/chNN/assemble.py`, `xref_check.py`, `symbol_scan.py`, `problems.py`. All print PASS. Also append the episode agents' reports, in short form, to `chNN/AGENT-REPORTS.md` if the main session gave them to you.
+Model: `ch03/ASSEMBLY.md` and `code/ch03/assemble.py`. Write `chNN/chapterNN.md` (joins, duplicates removed, notation, "Not found", problems with solutions), `chNN/ASSEMBLY.md`, `code/chNN/assemble.py`, `xref_check.py`, `symbol_scan.py`, `problems.py`. All print PASS. `xref_check.py` must also fail on a working name in the text or notes (EVIDENCE.md, REPORT, PART, LEDGER.md, LIVES.md, PLAN, frame, step, brief, agent, W2) and on a note without "Type D", "Type R" or "Type H" (or "Not a claim about the past"); model: `code/ch04/xref_check.py`. Ledger ids like `4:L-V4-12` may stay. Also append the episode agents' reports, in short form, to `chNN/AGENT-REPORTS.md` if the main session gave them to you.
 
 ## Stage W4: figures, links, HTML
 

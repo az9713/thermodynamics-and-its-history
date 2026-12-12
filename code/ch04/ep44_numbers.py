@@ -103,7 +103,7 @@ check(close(F(227, 24), 9.4583, 0.0001), "B10: 227/24 = 9.458 bushels an hour (p
 r_ch = F(33, 2) / F(19, 2)
 check(close(r_ch, 1.7368, 0.0001) and abs(float(r_ch) - 1.75) < 0.02, "B11 (4.91): 16 1/2 : 9 1/2 = 1.737; Smeaton 'nearly as seven to four' = 1.75")
 r_exact = F(33, 2) / F(227, 24)
-check(close(r_exact, 1.7445, 0.0001), "B12: 16 1/2 against the unrounded 227/24: 1.745")
+check(close(r_exact, 1.7445, 0.0001), "B12: 16 1/2 against the unrounded 227/24: 1.7445")
 sav = 1 - F(19, 2) / F(33, 2)
 check(close(sav, 0.4242, 0.0001), "B13 (4.92): 1 - 9.5/16.5 = 0.424 of the fuel [comparison by this book]")
 check(close(1 - F(227, 24) / F(33, 2), 0.4267, 0.0001), "B14: with 227/24 the saving is 0.427")

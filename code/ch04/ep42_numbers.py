@@ -184,7 +184,8 @@ def south(t, c=CS, k=5.14, off=52.0):
 
 
 print("formula at 212 F: %.4f in." % south(212))
-check(close(south(212), 29.800, 5e-4), "(4.35) the formula gives 29.800 inches at 212 F")
+check(close(south(212), 29.800, 5e-4), "(4.35) the formula gives e = 29.800 inches at 212 F")
+check(close(south(212) - 0.1, 29.700, 5e-4), "(4.35) E = Theta^5.14/C_S is 29.700 at 212 F; e = E + 0.1 is 29.800")
 # the printed calculated column (p. 172): T, observed, calculated, difference (calculated minus observed)
 P172 = {32: (None, 0.18, None), 42: (None, 0.25, None), 52: (None, 0.35, None), 62: (0.52, 0.50, -0.02), 72: (0.73, 0.71, -0.02), 82: (1.02, 1.01, -0.01),
         92: (1.42, 1.42, 0.00), 102: (1.95, 1.96, 0.01), 112: (2.65, 2.67, 0.02), 122: (3.57, 3.58, 0.01), 132: (4.68, 4.74, 0.06),

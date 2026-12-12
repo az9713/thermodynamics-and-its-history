@@ -108,6 +108,25 @@ for i, line in enumerate(nocom.split("\n"), 1):
             continue
         fails.append(f"internal citation in body, line {i}: ...{line[max(0, m.start() - 40):m.end() + 30]}...")
 
+# ---------------------------------------------------------------- the notes (stage R, 2026-12-12)
+# 4a. A note names no working file or working step (ids of the form 4:L-V4-12 and 4:T4-3 are allowed).
+NOTE_INTERNAL = re.compile(
+    r"EVIDENCE|REPORT \d|LEDGER|[Ll]edger|LIVES|CH04|\bframe\b|\bFrame\b|E-line|main agent|\bstep [0-9]|\bstep-6|\bW[12]\b|search tool|search result|"
+    r"\(via Exa|\bExa\b|steam agent|patents agent|task file|\bplan wrote|the plan's|\bthe plan\b|\bThe plan\b|lives report|this stage|previous stage|in this session|an earlier session")
+# 4b. A note shows a type letter D, R or H, or says that it is not a claim about the past (brief, hard rule 1; design 3.7).
+NOTE_TYPE = re.compile(r"\b[Tt]ypes? [DRH]\b|\b[Tt]ypes?: [DRH]\b|Not a claim about the past")
+n_notes = 0
+for i, line in enumerate(nocom.split("\n"), 1):
+    m = re.match(r"\[\^([^\]]+)\]:", line)
+    if not m:
+        continue
+    n_notes += 1
+    for mm in NOTE_INTERNAL.finditer(line):
+        fails.append(f"working name in note {m.group(1)}, line {i}: ...{line[max(0, mm.start() - 40):mm.end() + 30]}...")
+    if not NOTE_TYPE.search(line):
+        fails.append(f"note {m.group(1)} has no type letter D, R or H")
+print(f"notes checked for working names and type letters: {n_notes}")
+
 # ---------------------------------------------------------------- section pointers written as equation numbers
 head_end = raw.index("## 4.1 Glasgow, 1736 to 1765.")
 sus = []
