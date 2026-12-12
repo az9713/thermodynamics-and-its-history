@@ -73,6 +73,8 @@ Questions (both answered):
 
 ## Next task
 
+**Chapter 10 is DONE (2026-12-12, eighteenth session): W4 6a47009 (19 figures, 13 PD images); V 14a87eb (A: P3 FAIL 3 blocking; B: E3 T4 L3 W3 O3 FAIL 5 blocking); R d6c05d7 (8 of 8 fixed; all scripts and render_check PASS; drafts ep10*.md updated with the repairs). ch09 line 1233 corrected: the 31 Dec. 1808 memoir was read at the Société philomathique (printed head). ch12 S6c DONE b6ba57b (PART 17 lines 44023-46374; LEDGER 13414-14535; LIVES 2987-3136; CH13-PLAN join 0 must change to the Dulong 1829/1830 numbers; no image list for ch12). RUNNING: ch11 S6c (PART 18), ch12 W1a. Next: ch12 W1b images (none listed: search), ch13 W1a + W1b, ch11 W1a + W1b.**
+
 **Eighteenth session (2026-12-12, later): ch10 W3 DONE (e44de56; chapter10.md 51,999 words, 80 notes; all code/ch10 scripts PASS; never assemble --force). ch11-sound.md COMPLETE (183,332 bytes; with an ADDENDUM A.1-A.7; two writers, earlier-session agent still alive). RUNNING: ch10 W4 (figures/HTML), ch12 S6c (PART 17). Next: ch10 V (two reviewers), R; then ch11 S6c (all 4 reports COMPLETE); then W1a/W1b of 12 and 13. Before starting an agent, check that no agent of an earlier session still works on the same stage (twice this session two agents wrote the same files).**
 
 **Agent limit (user, 2026-12-12): use no more than 2 subagents at a time.** A weekly usage limit stopped 4 agents at about 14:38: ch09 R (resumed), ch10 W1a (resumed, DONE 8c7f51d), ch13 S6c (resumed from the start), ch11 S6b sound (ch11-sound.md is PARTIAL, 118,786 bytes; resume or rerun). Running: ch10 W3, ch11 sound (resumed). Queue: then ch12 S6c (4 reports COMPLETE), then ch11 S6c. ch13 S6c: ch13-clapeyron.md final size is 204,084 bytes; PART 16 must hold that version.
