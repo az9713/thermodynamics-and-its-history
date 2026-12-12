@@ -1,0 +1,19 @@
+# Reports of the chapter 3 agents (step 8), summarized by the main agent
+
+## Frame (sonnet)
+CH03-FRAME.md 26,178 words; code/ch03/units.py PASS (300). Blocks: 3.1 (3.1)-(3.10); 3.2 (3.20)-(3.27); 3.3 (3.40)-(3.58); 3.4 (3.70)-(3.77); 3.5 (3.80)-(3.96); 3.6 (3.110)-(3.119); 3.7 (3.130)-(3.142); 3.8 (3.170)-(3.182); 3.9 (3.200)-(3.214); 3.10 (3.230)-(3.236). Changes of fact: Enquiry title "General Effects of Heat" (OCR); Fahrenheit base 1000 (13.575); Black "about 810" not the mean of three (796.7); Wilcke means close in 2 of 6 tables; Cavendish 982 only from the uncorrected reading. Open: Black acid loss 7.64 points below modern value (no cause); Bernoulli 2898 and 3 938 000 0.16 % and 0.11 % low (no cause).
+
+## 3.1 and 3.2 (sonnet)
+ep31.md about 18,840 words (chapter head [^30-1]-[^30-6]; (3.1)-(3.19)); ep32.md about 9,000 words ((3.20)-(3.39)). ep31_numbers 98, ep31_sympy 55, ep32_numbers 81 PASS. Taylor prints no datum; Fahrenheit no reading in supercooled water ((3.36) a bound); Taylor year 1722 (scan) or 1723 (plan) open; (3.32)-(3.35) out of order; Fahrenheit p. 83, Leiden p. 268 from the report only; Provoost OCR.
+
+## 3.3 and 3.4 (sonnet)
+ep33.md 9,370 words ((3.40)-(3.66), past the frame block end 3.58; no clash); ep34.md 4,422 words ((3.70)-(3.77)). ep33_sympy 55, ep33_numbers 66, ep33_rods 1609 (exact hard-rod simulation), ep34_numbers 44 PASS. Hydrodynamica: publisher Dulsecker (Strasbourg), printer Decker (Basel). Finite-size factor exact for hard rods, first order for spheres (stated). "Dr. Martin" in Black = Martine by title and numbers only. Agent did not re-read the two files end to end.
+
+## 3.5 and 3.6 (sonnet)
+ep35.md 10,166 words, 26 notes; ep36.md 9,277 words, 21 notes. ep35_numbers 83, ep35_sympy 30, ep36_numbers 67, ep36_sympy 10 PASS. Images vs record: Krafft p. 230 "gradus 80", table p. 231 85; frame (3.114) magnesia is wrong: p. 177 run is a fixed alkaline salt; Black p. 174 calls the 3 oz fire "imperfect" (25/48 vs MgCO3 not a test); p. 179 cause "fixed earth" carried off (plan said handling losses); T-C6 at Thomson p. 71 (ledger p. 72); Black's letter of 22 Nov 1755 written before Cullen's arrived. Richmann Table II fits about 3 measures (stated 1½). Not read: Richmann pp. 185-192, p. 284; Cullen pp. 149-150; Black p. 180.
+
+## 3.7 and 3.8 (sonnet)
+ep37.md 7,243 words; ep38.md 7,099 words. ep37_numbers 76, ep37_sympy 28, ep38_numbers 90 PASS; tags unique, notes all used. Images: Lectures pp. 120-121 now IMG; p. 122 states a diminishing rate ((3.130)(a) changed); (3.137) set-up does not match p. 121: one case kept, total heat bounds 101.9 and 218.3, 152.1 and 152.9 labelled illustrations; frame 14.8 half-hours is 14.85; "about 810" belongs to unprinted further experiments; T-W2 at Brewster vol. 2 p. 116 (IMG); Watt quotes Lectures p. 184 with three words different; Watt 1814 denial IMG; p. 124 prints 158 where the sense is 86. No source: globe weights, steam trial 1 quantity, club registers, Cavendish 920 data, a friendship of 1763, a loan Black to Watt. Watt's 1781 note (947.5, 960) OCR.
+
+## 3.9 and 3.10 (sonnet)
+ep39.md 7,751 words; ep310.md 9,828 words. ep39_sympy 17, ep39_numbers 75, ep310_sympy 20, ep310_numbers 54 PASS. Images: Irvine pp. 106-107 are Thomson's words; Irvine p. 122 prints "1×140/1" but 1260 needs 9×140 (left as printed); Irvine 1400 is a distance, 1260 a quantity of heat; Robison p. 507 confirms constant capacity; Black's 1780 letter has one marked cut on p. 119; the 1779 letter is on freezing mercury, not priority. Ten values for the heat of melting ice printed (frame said seven). Symbol c changed to t_h. Cavendish footnote kept in 3.9 with "(chapter 7)" flag (main agent keeps it). Open: Enquiry author; Wilcke Swedish original; day of the Oct 1779 letter; Irvine 9:10 origin; Cullen's age page 659/660; Wilcke 1771/1772, vol. 34/35; Enquiry steam 790 or 632.
