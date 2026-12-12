@@ -158,8 +158,28 @@ def s4():
     chk("computed vessel ice 0.252798", round(float(v), 6), 0.252798)
     chk("the difference is 5.3 grains", round(float((v - F("0.252219")) * LIVRE), 1), 5.3)
     chk("the vessel weight that gives 0,252219 is 1.7307", round(float(F("0.252219") * 60 / (c * F("79.5"))), 4), 1.7307)
-    chk("a change of 5e-5 livre in the vessel weight moves the ice by 7e-6",
-        round(float(F(5, 10**5) * c * F("79.5") / 60) * 1e6), 7)
+    chk("a change of 5e-5 livre in the vessel weight moves the ice by 7.3e-6",
+        round(float(F(5, 10**5) * c * F("79.5") / 60) * 1e6, 1), 7.3)
+    # the bound from ALL THREE printed inputs (review A, B1): 1,7347 (4 decimals), 0,109985 (6 decimals), 79 1/2 (half of 1/2 degree)
+    M_, t_ = F("1.7347"), F("79.5")
+    b_M = F(5, 10**5) * c * t_ / 60
+    b_c = M_ * t_ / 60 * F(5, 10**7)
+    b_t = M_ * c / 60 * F(1, 4)
+    chk("the half unit of 0,109985 (5e-7) moves the ice by 1.1e-6", round(float(b_c) * 1e6, 1), 1.1)
+    chk("the quarter degree (half of the last unit of 79 1/2) moves the ice by 7.95e-4", round(float(b_t) * 1e4, 2), 7.95)
+    bound = b_M + b_c + b_t
+    chk("the bound of the three inputs together is 8.03e-4", round(float(bound) * 1e4, 2), 8.03)
+    corner = max(abs((M_ + a) * (c + b) * (t_ + d) / 60 - v) for a in (-F(5, 10**5), F(5, 10**5))
+                 for b in (-F(5, 10**7), F(5, 10**7)) for d in (-F(1, 4), F(1, 4)))
+    chk("the worst corner of the box of the three half units is 8.03e-4", round(float(corner) * 1e4, 2), 8.03)
+    truth("the difference 5.79e-4 is inside the bound 8.03e-4", abs(v - F("0.252219")) < bound)
+    chk("the difference is 0.72 of the bound", round(float(abs(v - F("0.252219")) / bound), 2), 0.72)
+    truth("the difference is outside the bound 8.4e-6 of the two weights if the temperature is taken as exact",
+          abs(v - F("0.252219")) > b_M + b_c)
+    chk("the bound of the two weights is 8.4e-6", round(float(b_M + b_c) * 1e6, 1), 8.4)
+    chk("the temperature that gives 0,252219 from 1,7347 and 0,109985 is 79.318",
+        round(float(F("0.252219") * 60 / (M_ * c)), 3), 79.318)
+    truth("79.318 lies inside the quarter degree of 79 1/2", abs(F("0.252219") * 60 / (M_ * c) - t_) < F(1, 4))
     wice = F("3.966797") - F("0.252219")
     chk("water ice 3,966797 - 0,252219 = 3,714578 (exact)", wice, F("3.714578"))
     deg = F("2.74349") * F("79.5") / wice

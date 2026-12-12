@@ -1,6 +1,6 @@
 # Figure plan of chapter 7
 
-Drawn figures (5) are made by `code/ch07/figures.py` (files in `ch07/fig/`). Photographs and scans are the files of `ch07/img/`, each used once (7 files). 12 figures in all.
+Drawn figures (5) are made by `code/ch07/figures.py` (files in `ch07/fig/`). Photographs and scans are the files of `ch07/img/`, each used once (6 files). 11 figures in all.
 `code/ch07/add_figures.py` reads this file and inserts each figure into `chapter07.md`, after the paragraph that starts with the `after` text.
 The `section` field is checked against the nearest heading `## 7.k` above the anchor (`head` = before `## 7.1`). `{n}` becomes the number by order of appearance.
 Each caption keeps the caveat of its entry in `ch07/img/MANIFEST.md`. A fact from the chapter, not from the picture, names its section.
@@ -32,14 +32,6 @@ Two files of the first image pass (the title pages of the Traité and the Métho
 - files: img/laplace-heinsius.jpg
 - alts: Oil portrait of a man in a green velvet coat with a fur collar, a powdered wig and a pen in his right hand, resting on a closed book, with his left hand raised before a board that shows a geometrical diagram
 - caption: **Fig. 7.{n}.** A portrait that Wikimedia Commons labels as Pierre-Simon de Laplace, painted by Johann Ernst Heinsius (1731 to 1794). The Commons date is 1784 and the file title says 1775; the chapter gives his age on 18 June 1783 as 34 years 2 months 26 days. The Commons description says that it was "presumably commissioned by Laplace's patron to celebrate his first book"; its credit is a Pinterest pin, and no document read for the chapter confirms the sitter, so it is a portrait said to be Laplace ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pierre-Simon_de_Laplace_by_Johann_Ernst_Heinsius_%281775%29.jpg), public domain).
-
-### img-ice-machine-1780
-- section: 7.4
-- after: **(7.102) The machine.**
-- lead: Fig. 7.{n} shows the machine of ice that the paragraph above describes, as engraved in the memoir.
-- files: img/ice-calorimeter-1780-pl2.jpg
-- alts: Engraving of a tall metal vessel on three legs, cut open to show nested compartments and a perforated basket, with a funnel and a tap at the foot above a stoneware jar on a block; at the top right a small hook and a pin, and a domed bell standing in a rectangular trough
-- caption: **Fig. 7.{n}.** Figures 1, 6 and 7 of plate 2 of the memoir on heat, *Histoire de l'Académie royale des sciences, année 1780* (Paris, 1784); the plate is signed "Fossier del." and "Y. le Gouaz sculp." and its head line reads "Pag. 408 Pl. III". Figure 1 is the machine of ice; the letters x, y and k mark the tube and the tap (§7.4). The chapter has no text on figures 6 and 7. The file is a crop from Wikimedia Commons, taken from a web article, and not a library scan; its Commons caption cites the volume for 1777, p. 599, which does not fit. This book compared it with plate 2 of the volume for 1780 (leaf 518 of the Internet Archive item [`histoiredelacad80hist`](https://archive.org/details/histoiredelacad80hist), a scan that is not shown here for its licence) and finds the same engraving ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ice_calorimeter.jpg), public domain by age, an engraving of 1784).
 
 ### fig-specific-heats
 - section: 7.4
@@ -79,7 +71,7 @@ Two files of the first image pass (the title pages of the Traité and the Métho
 - lead: Fig. 7.{n} shows the title page of the book that prints the word "calorique" first, in the sources of this book.
 - files: img/methode-nomenclature-1787-title.jpg
 - alts: Title page in black type on yellowed paper: Méthode de nomenclature chimique, proposée par MM. de Morveau, Lavoisier, Bertholet and de Fourcroy, with a vignette, Paris, Cuchet, 1787, and a library label and stamp of the Royal College of Physicians of London
-- caption: **Fig. 7.{n}.** The title page of the *Méthode de nomenclature chimique, proposée par MM. de Morveau, Lavoisier, Bertholet, & de Fourcroy* (Paris: Cuchet, 1787), "M. DCC. LXXXVII", from the copy of the Royal College of Physicians of London at the Internet Archive (item [`b2803806x`](https://archive.org/details/b2803806x), page image 8, Public Domain Mark 1.0, public domain by age). The page carries the library label and the stamp of that college. The word "calorique" is at p. 31 of this book (§7.8); the memoir of Lavoisier that opens it is the one "read on 18 April 1787".
+- caption: **Fig. 7.{n}.** The title page of the *Méthode de nomenclature chimique, proposée par MM. de Morveau, Lavoisier, Bertholet, & de Fourcroy* (Paris: Cuchet, 1787), "M. DCC. LXXXVII", from the copy of the Royal College of Physicians of London at the Internet Archive (item [`b2803806x`](https://archive.org/details/b2803806x), page image 8, Public Domain Mark 1.0, public domain by age). The page carries the library label and the stamp of that college. The word "calorique" is at p. 31 of the *Méthode* (§7.8); the memoir of Lavoisier that opens it is the one "read on 18 April 1787".
 
 ### img-traite-1789-title
 - section: 7.8

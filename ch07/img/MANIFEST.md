@@ -1,6 +1,6 @@
 # Chapter 7 images: manifest (updated 2026-12-12, stage W4)
 
-Stage W1b (partial) and stage W4 (retry). Seven image files are in this folder (two of the three files of W1b, the two title pages, were replaced in W4: see their entries). The Wikimedia Commons downloads that were refused (HTTP 429) in W1b were retried in W4, one request at a time, with 35 s between requests and a plain user agent; all succeeded.
+Stage W1b (partial) and stage W4 (retry). Six image files are in this folder (two of the three files of W1b, the two title pages, were replaced in W4: see their entries). The Wikimedia Commons downloads that were refused (HTTP 429) in W1b were retried in W4, one request at a time, with 35 s between requests and a plain user agent; all succeeded.
 
 Licence rule: public domain only (PD by age, or "Public domain"; archive.org items need the Public Domain Mark). No CC BY, CC BY-SA, CC BY-NC or CC0 file, no Wellcome file on Commons under a CC licence, no archive.org `jstor-*` page scan. One archive.org item from the Wellcome Library (`b28777050_0003`) is used because its record carries the Public Domain Mark 1.0. A scan with a CC BY-NC licence (the BHL copy of the volume for 1780, item `histoiredelacad80hist`) was opened only to compare a figure and is not reproduced here.
 
@@ -44,14 +44,11 @@ Downloads went to `~/AppData/Local/Temp/claude/s/ch07/img/` first, then were cop
 - Licence: Public domain by age (1789). The item record carries "Creative Commons, Public Domain Mark 1.0" (rights field). Checked on 2026-12-12 in https://archive.org/metadata/b28777050_0003.
 - Caveat: One fold line runs down the page. The image index n286 shows the plate; n287 is the back of the leaf (show-through only). The chapter reads this plate (note 78-9, leaf 287). Checked by eye.
 
-### ice-calorimeter-1780-pl2.jpg (800 x 760 px)
-- Subject: Fig. 1, Fig. 6 and Fig. 7 of Pl. 2 of the memoir on heat, *Histoire de l'Académie royale des sciences, année 1780* (Paris, 1784), "Pag. 408 Pl. III" in the plate's own head line (the chapter calls it plate 2): the ice machine (Fig. 1, with the letters x, y, k, S, T, r), a hook and a pin (Fig. 6) and a bell on a trough (Fig. 7). Figs. 2 to 5 of the plate (the basket, rings and scale) are cut off in this file.
-- Date: 1784 (printing of the volume); the plate is engraved "Fossier del." and "Y. le Gouaz sculp." on the plate itself.
-- Artist: Fossier (draughtsman) and Y. le Gouaz (engraver), by the signatures on the plate; Commons names the uploader "AntoineLavoisier".
-- Holder: the Commons file is a crop, uploaded 2020-10-16 by user Salsero35; its source field is a web article, https://journals.openedition.org/ephaistos/4599#tocto1n1 (Ephaistos). It is not a scan with a stated holder.
-- Source: https://commons.wikimedia.org/wiki/File:Ice_calorimeter.jpg
-- Licence: Public domain (Commons template PD-old-70-expired; the plate is an engraving of 1784). The OpenEdition page was not opened for its own terms; the work reproduced is a 2-D engraving over 200 years old.
-- Caveat: The Commons caption cites "Mémoire sur la combustion en général", volume for 1777, p. 599. That citation does not fit: this book compared the file with the plate "Pl. 2" of the volume for 1780 (page image leaf 518 of the Internet Archive item `histoiredelacad80hist`, a CC BY-NC scan that is not reproduced here) and finds the same engraving for Figs. 1, 6 and 7. The scan source of the file is therefore a modern web page, not a library scan. Use with that caveat; replace it if a Public Domain Mark scan of the volume for 1780 is found (none was found in W4: the Internet Archive items for 1777, 1778, 1787 and 1788 to 1790 that carry the mark do not hold the volume for 1780).
+### REMOVED in stage R: ice-calorimeter-1780-pl2.jpg (Fig. 7.4 of the first assembly)
+- What it was: a crop of Figs. 1, 6 and 7 of plate 2 of the memoir on heat, *Histoire de l'Académie royale des sciences, année 1780* (Paris, 1784), "Pag. 408 Pl. III", from Wikimedia Commons (`File:Ice_calorimeter.jpg`, 800 x 760 px).
+- Why it was removed (decision of the main agent, 2026-12-12, on review B, B2): the web article that the Commons file cites (Durrive, e-Phaïstos 7-1, 2019) credits its figure to Gallica, Bibliothèque nationale de France. The terms of Gallica limit free reuse to non-commercial purposes, the same limit as the notice of the `jstor-*` scans, so the file does not meet the rule of this book (public domain only, no notice that limits reuse).
+- Search for a replacement (stage R, 2026-12-12): the volume for 1780 on the Internet Archive exists as `histoiredelacad80hist` (record licence CC BY-NC 3.0, not allowed). The items of the series that carry the Public Domain Mark (Google Books copies `bub_gb_*`, the EPFL series) were searched by title and year; none holds the volume for 1780 or its plate. `memoiresdelacad09acad` (NHM London, "9 (1771 - 1780)") has no licence field. The same machine stays in the chapter as Planche VI of the Traité (Fig. 7.10 after renumbering, file `traite-1789-planche-vi-calorimetre.jpg`, Public Domain Mark).
+- The file was moved out of this folder (to the scratch folder `~/AppData/Local/Temp/claude/s/ch07/`), its entry was removed from `ch07/FIGURES.md`, and its figure block was removed from `chapter07.md`; `add_figures.py` renumbered the later figures.
 
 ### laplace-guerin-1838.jpg (920 x 1190 px)
 - Subject: Pierre-Simon Laplace in the robes of chancellor of the Senate, a painting.

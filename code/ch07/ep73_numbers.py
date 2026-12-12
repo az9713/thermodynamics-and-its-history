@@ -93,7 +93,7 @@ SPAN_TRUE = F(180)                         # p. 309: "only 180 on a thermometer 
 
 
 def to_true(tg, boil=G_BOIL, freeze=G_FREEZE):
-    return freeze + (tg - freeze) * SPAN_TRUE / (boil - freeze)
+    return 32 + (tg - freeze) * SPAN_TRUE / (boil - freeze)   # the leading 32 is the true freezing point: exact, not a function of freeze
 
 
 def s2():
@@ -123,12 +123,45 @@ def s2():
     chk("modern mercury freezing point -38.8344 C = -37.902 F", round(float(hg_f), 3), -37.902)
     diff("Cavendish's -38 2/3 against the modern -37.902 (in F-degree units)", F(-116, 3), hg_f, F("0.7647"), tol=F(1, 10**3))
     diff("the rescale -38.704 against the modern -37.902", t_true, hg_f, F("0.802"), tol=F(1, 10**3))
-    truth("the difference to the modern value (0.80) is outside the bound +-0.491", abs(hg_f - t_true) > F(491, 1000))
+    # the bound from ALL THREE raw readings (review A, B2): 32 and -40 whole degrees, 215,3 one decimal; 8 corners of the box.
+    # Model: T = 32 + (r - F)*180/(B - F). The leading 32 is the true freezing point of water on the true scale and is
+    # exact whatever G reads at that point, so it does NOT vary with F (the first repair, T = F + ..., was wrong).
+    lo = hi = t_true
+    for a_ in (-F(1, 2), F(1, 2)):
+        for b_ in (-F(1, 2), F(1, 2)):
+            for d_ in (-F(1, 20), F(1, 20)):
+                v_ = to_true(F(-40) + b_, boil=G_BOIL + d_, freeze=G_FREEZE + a_)
+                lo, hi = min(lo, v_), max(hi, v_)
+    below, above = t_true - lo, hi - t_true
+    max_dev = max(below, above)
+    r_, B_, f0_ = sp.symbols("r B f0")
+    t_s = 32 + (r_ - f0_) * 180 / (B_ - f0_)
+    sub = {r_: -40, B_: sp.Rational(2153, 10), f0_: 32}
+    d_r, d_f, d_b = (sp.diff(t_s, v).subs(sub) for v in (r_, f0_, B_))
+    chk("SymPy: dT/dr = 180/(B-F) = 0.9820", round(float(d_r), 4), 0.9820)
+    chk("SymPy: dT/dF = (r-B) 180/(B-F)^2 = -1.368", round(float(d_f), 3), -1.368)
+    chk("SymPy: dT/dF is exactly (r-B)*180/(B-F)^2", sp.simplify(sp.diff(t_s, f0_) - (r_ - B_) * 180 / (B_ - f0_) ** 2), 0)
+    chk("SymPy: dT/dB = (r-F) (-180)/(B-F)^2 = 0.3857", round(float(d_b), 4), 0.3857)
+    chk("the mercury reading -40 (half-unit 1/2) moves the result by +-0.491", round(float(abs(d_r) / 2), 3), 0.491)
+    chk("the freezing reading 32 (half-unit 1/2) moves the result by +-0.684", round(float(abs(d_f) / 2), 3), 0.684)
+    chk("the boiling reading (half-unit 0.05) moves the result by +-0.019", round(float(abs(d_b) / 20), 3), 0.019)
+    chk("the three first-order parts add to +-1.194", round(float(abs(d_r) / 2 + abs(d_f) / 2 + abs(d_b) / 20), 3), 1.194)
+    chk("the interval of the rescale runs from -39.9015 to -37.5132 (corner search)", (round(float(lo), 4), round(float(hi), 4)), (-39.9015, -37.5132))
+    chk("the worst corner is 1.198 below and 1.191 above the rescale -38.7038", (round(float(below), 3), round(float(above), 3)), (1.198, 1.191))
+    truth("the bound is about +-1.19 to +-1.20 (the review's +-1.20)", F("1.19") <= above <= F("1.20") and F("1.19") <= below <= F("1.20"))
+    truth("the modern -37.902 lies INSIDE the interval", lo < hg_f < hi)
+    truth("Cavendish's -38 2/3 lies INSIDE the interval", lo < F(-116, 3) < hi)
+    truth("the difference to the modern value (0.802) is inside the bound 1.198 of the three readings", abs(hg_f - t_true) < max_dev)
+    truth("the difference of Cavendish's print to the modern value (0.765) is inside the bound", abs(hg_f - F(-116, 3)) < max_dev)
+    chk("the modern value lies 0.389 below the top of the interval and 2.000 above the bottom",
+        (round(float(hi - hg_f), 3), round(float(hg_f - lo), 3)), (0.389, 2.000))
+    chk("the differences 0.765 and 0.802 are 0.64 and 0.67 of the bound 1.198",
+        (round(float(abs(hg_f - F(-116, 3)) / max_dev), 2), round(float(abs(hg_f - t_true) / max_dev), 2)), (0.64, 0.67))
     # SymPy: the map is linear and exact at its fixed points
     tg, B, f0 = sp.symbols("t_G B f0")
-    t = f0 + (tg - f0) * 180 / (B - f0)
-    chk("SymPy: the map gives 32 at the freezing reading", sp.simplify(t.subs(tg, f0) - f0), 0)
-    chk("SymPy: the map gives 212 at the boiling reading", sp.simplify(t.subs(tg, B) - (f0 + 180)), 0)
+    t = 32 + (tg - f0) * 180 / (B - f0)
+    chk("SymPy: the map gives 32 at the freezing reading", sp.simplify(t.subs(tg, f0) - 32), 0)
+    chk("SymPy: the map gives 212 at the boiling reading", sp.simplify(t.subs(tg, B) - (32 + 180)), 0)
     chk("SymPy: slope 180/(B-f0)", sp.simplify(sp.diff(t, tg) - sp.Rational(180) / (B - f0)), 0)
     val = t.subs({tg: -40, B: sp.Rational(2153, 10), f0: 32})
     chk("SymPy: -38.7037 at G = -40", float(val), float(t_true), tol=F(1, 10**9))
