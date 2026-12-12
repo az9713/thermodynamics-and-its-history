@@ -594,3 +594,205 @@ Other dated facts (not counted): married 7 June 1756 at St George's, Hanover Squ
 
 Flags (Smeaton): no Savery or Newcomen statement in the 1759 paper (OCR search of smeaton1759.txt for Savery, Newcomen, Papin, Amontons, Belidor: no hit). The Reports mention Newcomen once in the life (OCR; page not recorded: "expressly to ascertain the power of the old, or Newcomen's, steam-engine"; chapter 4). The OCR of smeaton1759.txt spells Desaguliers as "Defaguliers"; my search covered both spellings.
 
+---
+
+# Chapter 3 persons (from `EVIDENCE.md` REPORT 8.4, copied by script, word for word)
+
+# Life sheet of Black
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 1728 (no day) | Born "in France, on the banks of the Garonne" | ROB xvii; FER 101 | R | ROB OCR; FER IMG | ROB: "born in France, on the banks of the Garonne, in the year 1728" |
+| before 1740 | Father John Black, native of Belfast, of a Scotch family, in the wine trade at Bordeaux; mother a daughter of Robert Gordon of Hilhead (ROB) / "of the family of Halhead" (FER), Aberdeenshire | ROB xvii; FER 101 | R | OCR; FER IMG | — |
+| before 1740 | Thirteen children, eight sons and five daughters; mother taught them to read English | ROB xviii (Black's own note) | R (Black's note) | OCR | "educated thirteen of their children, eight sons, and five daughters ... My mother taught her children to read English, there being no school for that purpose at Bordeaux" |
+| before 1740 | Montesquieu a friend of the father; letter on the father leaving Bordeaux | FER 103 (French footnote) | D (letter quoted in R) | IMG | "Je ne me fais point à l'idée de vous voir quitter Bourdeaux. Je perds le plaisir le plus agréable que j'eusse, qui étoit de vous voir souvent, et de m'oublier avec vous." Translation (FER's own text): "I cannot be reconciled to the thoughts of your leaving Bourdeaux ..."; rest: "I lose the most agreeable pleasure I had, which was to see you often and to forget myself with you" (translation by the agent) |
+| 1740 | Sent home at about 12 to school at Belfast | ROB xx; FER 103 | R | IMG | ROB: "This was in the year 1740, he being then twelve years of age" |
+| 1746 | Sent to the University of Glasgow; Robert Dick professor of natural philosophy | ROB xx | R | IMG | "he was sent, in 1746, to continue his education at college, in the University of Glasgow" |
+| about 1748–1752 | Cullen's assistant in the laboratory | ROB xxii; FER 103 | R | OCR; FER IMG | ROB: Cullen made Black "his assistant in all his operations" |
+| 1750 or 1751 / early 1752 | To Edinburgh to finish medical study; lived with his cousin James Russel (Ferguson also lived there) | ROB xxiv (IMG); THO 47 (OCR) | R | IMG / OCR | ROB: "Dr. Black went to Edinburgh, to finish his medical studies, in 1750, or 1751. There he lived with his cousin-german, Mr. James Russel"; THO: "in the beginning of 1752" |
+| 9 Dec. 1751 | Father to Cullen from "Blamont" on his son | THO 48 | D | IMG | "after my fifty-two years weary abode at Bordeaux ... your pupil, my son Joseph" |
+| 10 Feb. 1753 | Letter of Black to Cullen, dated Edinburgh | THO appendix note F, p. 577 ff. | D | OCR | — |
+| Nov. 1752 | Earliest dated case in the magnesia work (medical case) | ROB xxvi | R | OCR | — |
+| 1754 (summer) | Graduated MD at Edinburgh; Thesis dedicated to Cullen | ROB xxiv (IMG); THO 50–51 (OCR) | R; D | IMG / OCR | ROB: "When he was graduated in 1754" |
+| 18 June 1754 | Letter to Cullen on the Thesis (stakes) | THO 50–51 | D | OCR | "If the experiments are worth any thing they will be stolen by others" |
+| 1755 or 1756 | Magnesia paper printed in *Essays and Observations* vol. 2 (title page dated M,DCC,LVI, IMG); THO 51 says "published in 1755"; FER: "between the years 1754 and 1756" | THO 51; title page leaf 5 of `essaysobservatio02roya` | D | IMG (title) / OCR | — |
+| 1756 | Declined to stand at Plummer's vacancy (Edinburgh chemistry) so as not to hurt Cullen | THO 87 | D (letter) | OCR | "I am absolutely resolved to refuse it, if there is any hopes of its being of any advantage to you" |
+| 1756 | Professor of anatomy and lecturer on chemistry at Glasgow | ROB xxviii | R | IMG | "He was appointed professor of anatomy and lecturer on chemistry in the University of Glasgow, in 1756" |
+| after 1756 | Exchanged anatomy for the Institutes of Medicine (Cullen's former chair) | ROB xxix; FER 109; THO 72 | R | OCR | THO 72: "Dr Black was nominated by the Crown to succeed Dr Cullen" |
+| 1756–1757 | Latent heat queries in his note-books "not later than 1757" | FER 106 | R | IMG (page) | — |
+| 28 Mar. 1760 | Thermometer experiments read to the literary society of Glasgow | ROB xxxix | R | IMG | "on the 28th of March 1760" |
+| 1759–1763 | Heat doctrine brought "to maturity" | ROB xxxiv | R | OCR | "between the years 1759 and 1763" |
+| Dec. 1761 | Decisive ice experiment in a hall next to his college rooms | ROB xxxvi | R | IMG | "in December 1761, he made the decisive experiment, in a large hall adjoining to his college rooms ... somewhat more than 140 degrees" |
+| 23 Apr. 1762 | Latent heat read to the literary society | ROB xxxviii | R (cites registers) | IMG | "April 23. 1762, as appears by the registers of the society" |
+| 1761 | Taught the doctrine of steam in lectures before any experiment | ROB xli | R | OCR | "in his lectures in 1761, before he had made a single experiment" |
+| 9 Oct. 1764 | First measurement of the latent heat of steam, with Irvine | ROB (Black's text) 171 | R (Black's lecture) | OCR | "with the assistance of Mr. Irvin, on the 9th of October 1764" |
+| summer 1764 | Steam measurement; later with Watt "not less than 850" | ROB xlii, xlv | R | OCR | — |
+| 1766 | Moved to Edinburgh (three dates: see flag 2) | FER 110 (IMG); THO 160–161 (IMG); PLA 509 (OCR) | R | IMG | FER: "on the 17th of April 1766, admitted Professor of Chemistry at Edinburgh"; THO: Cullen admitted "on the 1st November 1766; and on the same day, Dr Black was admitted into the University as his successor in the Professorship of Chemistry" |
+| about 1766 (setback) | Lost three-fourths of his savings by a failed house | ROB lxxii, footnote | R | IMG | "About the time that he left Glasgow, he lost three-fourths of all the fruits of his labours, by the failure of the house where he had lodged his money. He foresaw this failure for two years" |
+| 1766–1799 | Edinburgh lectures; heat never printed by him | FER 110 | R | IMG | "that of latent heat was never otherwise published than as a part of his academical course" |
+| about 1770 | Poker Club; friends Hume, Smith, John Home, Carlyle, Clerk of Eldin, Hutton, Ferguson, Geddes, Watt | FER 113; ROB lxix–lxxi | R | OCR | — |
+| 1774 | Paper on boiled water in *Phil. Trans.* | ROB lxiii–lxiv | R | OCR | — |
+| 1784 | Letter printed by Crell; another to Lavoisier printed in *Annales de Chimie* | FER 111–112 | R | OCR | — |
+| later years | Foreign associate of the Paris Academy and of St Petersburg (title page 1803 also says so); sang and played the flute; unmarried | ROB lxv–lxvi, lxxi; title page leaf 7 | R | OCR; title IMG | — |
+| later years (setback) | Weak health; spitting of blood; friends urged him to publish | ROB lxi | R | OCR | — |
+| 26 Nov. 1799 | Death at Edinburgh, cup in hand | FER 117; ROB lxxiv | R | IMG | FER: "This accordingly followed, on the 26th of November 1799 ... without spilling a drop,—as if an experiment had been purposely made". ROB: "On the 26th Nov. 1799, and in the seventy-first year of his age, he expired ... some bread, a few prunes, and a measured quantity of milk, diluted with water, and having the cup in his hand ... without spilling a drop" |
+| after 26 Nov. 1799 | Estate "divided into ten thousand shares" among relatives | FER 117 | R | IMG | — |
+
+Four marks: whole life, setback, change, stakes are filled (section 1). Executors (Smith? Hutton?): **not found** (Smith died 1790, before Black).
+
+---
+
+# Cullen, Robison, Irvine, Watt (tie only)
+
+### William Cullen (1710–1790)
+
+| Date as printed | Event | Source, page | Type | Label |
+|---|---|---|---|---|
+| "15th day of April 1710" (OS) | Born at Hamilton | THO 46 | R | OCR |
+| before 1752 | Professor of Medicine at Glasgow; Black his assistant | FER 103; ROB xxii | R | IMG / OCR |
+| 19 Nov. 1755 | Elected "joint Professor of Chemistry" at Edinburgh | THO 90 | R | OCR |
+| 1756 | Moves to Edinburgh; Black succeeds him at Glasgow | THO 72; FER 109 | R | OCR |
+| 1 Nov. 1766 | Admitted Professor of the Institutes of Medicine at Edinburgh; Black admitted the same day to chemistry | THO 160–161 | R | IMG |
+| 30 Dec. 1789 | Resigned | THO2 659 | R | OCR |
+| 12 Jan. 1790 | Memorial committee; Black a member | THO2 659–660 | D (minute quoted) | OCR |
+| "Fifth day of February 1790" | Died at his house in the Mint, "aged seventy-nine years and eleven months" (computed: 79 y 9 m, see `ages.py`) | THO2 660 | D (minute quoted) | OCR |
+| 10 Feb. 1790 | Buried at Kirknewton | THO2 660 | R | OCR |
+
+### John Robison (1739–1805)
+
+| Date as printed | Event | Source, page | Type | Label |
+|---|---|---|---|---|
+| 1739 | Born at Boghall, parish of Baldernock | PLA | R | OCR |
+| Nov. 1750 | Entered Glasgow University | PLA | R | OCR |
+| Apr. 1756 | Degree in Arts | PLA | R | OCR |
+| 1758 | Met Black at Glasgow; London | ROB vii; PLA | R | OCR |
+| 1759 | Quebec with the fleet | PLA | R | OCR |
+| about 1762/63 | "after four years absence, I became Dr. Black's scholar" | ROB viii | R | IMG |
+| Oct. 1766 | First chemical lectures at Glasgow as Black's successor | ROB viii (IMG); PLA 509 (OCR) | R | IMG |
+| end Dec. 1770 | To St Petersburg with Admiral Knowles | PLA 510 | R | OCR |
+| June 1774 | Sailed from Cronstadt; admitted at Edinburgh 16 Sept. 1774 | PLA 512–513 | R | OCR |
+| 1774 | "I became Dr. Black's colleague in 1774" | ROB viii | R | IMG |
+| Jan.–May 1800 | Agreed to edit Black's lectures (January), began in May; proposed by Archibald Geddes | ROB x | R | OCR |
+| 7 Apr. 1803 | Dedication of the Lectures to Watt | ROB dedication | D | OCR |
+| end Jan. 1805 | Died (no day printed) | PLA | R | OCR |
+
+### William Irvine (1743–1787)
+
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| 1743 | Born at Glasgow | Wikipedia (cites DNB 1892) | H | SEC |
+| 9 Oct. 1764 | Assisted Black in the first steam measurement | ROB 171 | R | OCR |
+| 1764 or after | "young student of medicine"; made experiments on specific heats; Robison holds his registers | ROB xliv | R | OCR |
+| 1766 (SEC: 1770) | Black's successor in the chemical chair at Glasgow ("my pupil at Glasgow, and afterwards my successor") — SEC gives Robison as successor 1766, Irvine 1770 | ROB 137; Wikipedia | R; H | OCR; SEC |
+| up to 1784 | Essays read to the Literary Society of Glasgow | IRV | R | OCR |
+| 9 July 1787 | Died at Glasgow | Wikipedia | H | SEC |
+
+A life of Irvine in a document of the time: **not found** (IRV 1805 has no life in the parts read).
+
+### James Watt (tie with Black only): see section 7, events T-W1 to T-W7.
+
+---
+
+# Short lives
+
+### Fahrenheit (1686–1736)
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| 24 May 1686 (14 May OS) | Born at Danzig | Wikipedia | H | SEC |
+| 14 Aug. 1701 | Parents died | Wikipedia | H | SEC |
+| 1708 | Visited Rømer at Copenhagen | Wikipedia | H | SEC |
+| 2–4 March 1721 "(Styli V.)" | Freezing experiments in vacuo (OS printed as *Styli V.*) | FAH 78, 81 | D | OCR |
+| 1724 | Fixed points of the scale described: 0, 32, 96 | FAH 79 | D | IMG |
+| 5 May 1724 | Elected FRS | Wikipedia | H | SEC |
+| 11 Sept. 1736 | Signature on will at The Hague | Commons file of the will signature (source: van Zuiden) | D (image) | SEC |
+| 16 Sept. 1736 | Died at The Hague; buried Kloosterkerk | Wikipedia | H | SEC |
+
+### Boerhaave (1668–1738)
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| 31 Dec. 1668 | Born at Voorhout | Wikipedia | H | SEC |
+| 1701 | Lecturer on the institutes of medicine, Leiden | Wikipedia | H | SEC |
+| 1709 | Professor of botany and medicine | Wikipedia | H | SEC |
+| 1718 | Chair of chemistry | Wikipedia | H | SEC |
+| 1732 | *Elementa Chemiae* (reports Fahrenheit's mixtures made at his request; see T-FB1) | Black in ROB, about line 6072 of the OCR | R | OCR |
+| 23 Sept. 1738 | Died at Leiden | Wikipedia | H | SEC |
+
+### Brook Taylor (1685–1731)
+| Date as printed | Event | Source | Type | Label |
+|---|---|---|---|---|
+| "August 18, 1685" | Born at Edmonton; son of John Taylor of Bifrons | TAY life (Young), p. [17] | R | OCR |
+| 1709 | Bachelor of laws | TAY | R | OCR |
+| 1712 | FRS | TAY | R | OCR |
+| "January 13, 1714" | Elected Secretary of the Royal Society | TAY | R | OCR |
+| "October 21, 1718" | Resigned as Secretary (letter to Halley) | TAY | R | OCR |
+| early 1723 | First wife and infant died | TAY | R | OCR |
+| 1725 | Married Sabetta Sawbridge | TAY 35 | R | OCR |
+| July 1729 | Father died; succeeded to Bifrons | TAY 35 | R | OCR |
+| March 1730 | Second wife died in childbed | TAY 35 | R | OCR |
+| "December the 29th, 1731" | Died "in the 46th year of his age" (computed: 46 completed years); buried St Anne's, Soho | TAY | R | OCR |
+
+### George Martine (1700–1741)
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| 1700 (DNB: 1702) | Born in Scotland | Wikipedia (ODNB, DNB) | H | SEC |
+| 1715 | Led the bell-ringing riot at St Andrews | Wikipedia | H | SEC |
+| 1720 | Medicine at Edinburgh | Wikipedia | H | SEC |
+| 1725 | MD Leiden | Wikipedia | H | SEC |
+| 1740 | *Essays Medical and Philosophical*, London (scan `b30523680_0001`, not opened) | Commons record; Wikipedia | D | REC |
+| Oct. 1740 | Physician to the forces with Lord Cathcart | Wikipedia | H | SEC |
+| 1741 | Died of fever at Cartagena expedition | Wikipedia | H | SEC |
+
+### Richmann (1711–1753)
+| Date as printed | Event | Source | Type | Label |
+|---|---|---|---|---|
+| "the 11th of July, 1711" (OS) | Born at Pernau, after the death of his father William Richman, treasurer of the king of Sweden | RIC 69 | D (1755 account) | IMG |
+| — | Gymnasium at Revel; universities of Halle and Jena | RIC 69 | D | IMG |
+| 1735 | Member of the Imperial Academy | RIC 69 | D | IMG |
+| 1741 | Extraordinary professor | RIC 69 | D | IMG |
+| 1745 | Ordinary professor of experimental philosophy | RIC 69 | D | IMG |
+| "6th of September, this year 1753" | Intended date to read his treatise on electricity | RIC 62 | D | IMG |
+| "the 26th of July 1753" (OS) | At the Academy meeting, went home with the engraver Sokolow; killed "about half an hour after noon" | RIC 62 (IMG), 63 (OCR) | D | IMG/OCR |
+| "the 29th" (July 1753) | Buried | RIC 68 | D | OCR |
+| — | Widow; six children, three died before him | RIC 69 | D | IMG |
+
+### Daniel Bernoulli (1700–1782)
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| 8 Feb. 1700 (29 Jan. OS) | Born at Groningen | Wikipedia | H | SEC |
+| 1721 | Medical degree, Basel | Wikipedia | H | SEC |
+| 1724 | To St Petersburg as professor of mathematics | Wikipedia | H | SEC |
+| 1733 | Left St Petersburg for Basel | Wikipedia | H | SEC |
+| 1738 | *Hydrodynamica*, Strasbourg ("Argentorati ... Anno MDCCXXXVIII"); title calls him prior professor of mathematics at St Petersburg, now member and honorary professor | title page, `bub_gb_VP5xrx373N4C` leaf 3 | D | IMG |
+| May 1750 | FRS | Wikipedia | H | SEC |
+| 27 Mar. 1782 | Died at Basel | Wikipedia | H | SEC |
+
+Condorcet's éloge: not opened.
+
+### Wilcke (1732–1796)
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| 6 Sept. 1732 | Born at Wismar | Wikipedia | H | SEC |
+| 1749 | Uppsala | Wikipedia | H | SEC |
+| 1757 | Magister, Rostock | Wikipedia | H | SEC |
+| 1759 | Thamian lecturer in experimental physics, Academy of Sciences, Stockholm | Wikipedia | H | SEC |
+| 1772 | "Om snöns kyla vid smältningen", KVA Handlingar 33 | Wikipedia | H | SEC |
+| 1781 | Term "specific heat" (Handlingar new series 2) | Wikipedia | H | SEC |
+| 1784 | Permanent secretary of the Academy | Wikipedia | H | SEC |
+| 18 Apr. 1796 | Died at Stockholm | Wikipedia | H | SEC |
+
+### Newton
+Ties with the chapter persons: **none found** (none expected). Searched: ROB preface and life, FER, THO, TAY life. Taylor was Secretary of the Royal Society 1714–1718 under Newton as President (TAY, OCR; a tie with Newton is plausible but no quote was obtained in the pages read).
+
+---
+
+# Brief persons
+
+| Person | Rows | Source | Type | Label |
+|---|---|---|---|---|
+| Stephen Hales (1677–1761) | Portrait mezzotint by McArdell after Hudson, 1759 (see images). Life dates not opened. | Commons record | — | REC |
+| Georg Wolfgang Krafft (1701–1754) | Portrait by Wolfgang Dietrich Majer, 1746 (Commons). Life rows: not found in documents opened. | Commons record | — | REC |
+| Réaumur (1683–1757) | Portraits only (Commons). Life rows not opened. | Commons record | — | REC |
+| Celsius (1701–1744) | Portrait by Olof Arenius (Commons). The 1742 scale: not opened by this agent (technical agents). | Commons record | — | REC |
+
+---
+

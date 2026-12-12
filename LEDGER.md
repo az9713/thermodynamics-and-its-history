@@ -2827,3 +2827,1201 @@ T3c | 9 Nov 1752 | use of work (Smeaton describes De Moura's improvement of Save
 Python check of Smeaton's arithmetic on Reports p.148 (script `checks.py`): 60 x 10 / 22 = 27 3/11 hogsheads (printed 27 3/11); 14 x 7 1/8 = 99 3/4 (printed 99 3/4); 4 x 7 1/8 = 28 1/2 (printed 28 1/2); 86 / 4 x 14 = 301 (printed 301). All four agree. The tons-per-gallon step (27 3/11 hogsheads of 54 gallons = 7 1/8 tons) is not recomputed: the page gives no gallon weight.
 Searched: Reports 1812 life (pp.xxv-xxxii) and writings list (p.xxxi); Reports Gascoigne paper; Phil. Trans. 47 and 51 (OCR, including "Defaguliers"); DNB (Wikisource, SEC); RS record NA6321. Not searched: Smeaton's 1791 Narrative of the Eddystone; his letters; the Royal Society Journal Book.
 
+---
+
+# Chapter 3, "The degree and the quantity of heat" (1701 to 1803)
+
+Copied by script (`code/ch03/ch03_copy_step6.py`), word for word, from the four step 6 reports (`EVIDENCE.md` Part 8). Cite a row of this chapter as `3:L-B3-1`.
+
+## Rows from the Black report (prefix L-B3)
+
+### L-B3-1
+- claim: A footnote dated "June 5. 1755" stands on the first page of Black's paper on magnesia.
+- class: date
+- source: Black, "Experiments upon Magnesia alba, Quick-lime, and some other Alcaline Substances", Essays and Observations, Physical and Literary, vol. II, Edinburgh 1756, p. 157; first printing.
+- type: D
+- quote: "* June 5. 1755."
+- translation: none
+- edition opened: https://archive.org/details/essaysobservatio00phil, leaf 179, IMG
+- note: the page does not say that this is the date of reading. "Read 1755" is an inference.
+
+### L-B3-2
+- claim: Black learned from Alston that heat is not needed for the experiment with magnesia and lime-water.
+- class: tie
+- source: Black 1756, p. 171; first printing.
+- type: D
+- quote: "But Dr. *Alston*, who has obliged the world with many curious and useful discoveries on the subject of quick-lime, having had occasion to repeat it, I learned from him that heat is not necessary"
+- translation: none
+- edition opened: essaysobservatio00phil, leaf 193, IMG
+- note: the page does not say whether in talk or by letter.
+
+### L-B3-3
+- claim: Black uses Hales's proof that alkaline salts contain fixed air.
+- class: content of a paper (use of work)
+- source: Black 1756, p. 176 (also p. 210); first printing.
+- type: D
+- quote: "for Dr. *Hales* has clearly proved, that alkaline salts contain a large quantity of fixed air"
+- translation: none
+- edition opened: essaysobservatio00phil, leaves 198 and 232, IMG
+- note: use of work, not a tie.
+
+### L-B3-4
+- claim: Black gives the name "fixed air" and says it is perhaps improper.
+- class: quote
+- source: Black 1756, p. 199; first printing.
+- type: D
+- quote: "To this I have given the name of fixed air, and perhaps very improperly; but I thought it better to use a word already familiar in philosophy, than to invent a new name"
+- translation: none
+- edition opened: essaysobservatio00phil, leaf 221, IMG
+- note: "already familiar" can refer to Hales's term. This is an inference; Hales is named on pp. 176 and 210.
+
+### L-B3-5
+- claim: Black's thesis of 1754 already prints the calcination weighings of magnesia.
+- class: content of a paper
+- source: Black, Dissertatio medica inauguralis, de humore acido a cibis orto, et magnesia alba, Edinburgi 1754, Exper. XIII and XXI; first printing.
+- type: D
+- quote: "Magnesiae uncia in crucibulum ... per horam circiter stetit: frigefacto tum crucibulo, Magnesia drach. iii. scrup. i. pendebat." and "Magnesiae drach. ii. ... ad scrup. ii. granaque xii. redactae sunt ... Pondus jam ad drachmam i. granaque l. iterum increverat"
+- translation: "An ounce of magnesia ... stood in the crucible about an hour; when the crucible was cooled, the magnesia weighed 3 drams 1 scruple." "Two drams of magnesia ... were reduced to 2 scruples and 12 grains ... The weight had again increased to 1 dram and 50 grains" (translation by the agent)
+- edition opened: https://archive.org/details/b30353816, OCR (the agent corrected the long s in the Latin)
+- note: the title leaf gives "Ad diem 11 Junii". The thesis is dedicated to William Cullen, "cujus tutela, contubernio, inque studiis consilio et amicitia singulari ... usus sum" (OCR). This is a tie between Black and Cullen.
+
+### L-B3-6
+- claim: Black states that he began to teach latent heat at Glasgow in the winter 1757-58, or certainly in 1758-59.
+- class: date
+- source: Black to Watt, Edinburgh, 15 March 1780, printed in Muirhead, Origin and Progress of the Mechanical Inventions of James Watt, vol. 2, London 1854, p. 119; reprint of a letter.
+- type: R (Black's own recollection, 22 years later)
+- quote: "I began to give the doctrine of latent heat in my lectures at Glasgow in the winter 1757-58, which I believe was the first winter of my lecturing there; or, if I did not give it that winter, I certainly gave it in 1758-59"
+- translation: none
+- edition opened: india.history.resource.111621, leaf 152, IMG
+- note: Lectures p. 116 (OCR): "when I began to read my lectures in the University of Glasgow, in the year 1757".
+
+### L-B3-7
+- claim: Black read a paper on latent heat in the Glasgow Philosophical or University Club in the winter 1761-62 or soon after.
+- class: date
+- source: Black to Watt, 15 March 1780, Muirhead vol. 2, p. 120.
+- type: R
+- quote: "The following winter I was attended by Dr. Irvine and Pat. Wilson; and about that time, or soon after, I read a paper upon this subject in the Philosophical or University Club at Glasgow."
+- translation: none
+- edition opened: india.history.resource.111621, leaf 153, IMG
+- note: "The following winter" comes after 1760-61; thus 1761-62 (inference). Compare L-B3-9 and L-B3-10.
+
+### L-B3-8
+- claim: In March 1780 Black intended to publish on latent heat the next summer.
+- class: motive
+- source: Black to Watt, 15 March 1780, Muirhead vol. 2, p. 119.
+- type: D (a letter of the time)
+- quote: "my present intention is to publish myself next summer, if my health allows me, which I confess easily suffers from working a little."
+- translation: none
+- edition opened: leaf 152, IMG
+- note: no such publication was found. Black printed nothing on heat.
+
+### L-B3-9
+- claim: Black says he read the two ice experiments in the Glasgow club in 1762.
+- class: date
+- source: Black, Lectures on the Elements of Chemistry, ed. Robison, Edinburgh 1803, vol. 1, p. 125, footnote; first printing (posthumous).
+- type: R
+- quote: "These two experiments, and the reasoning which accompanies them, were read by me in the Philosophical Club, or Society of Professors and others in the University of Glasgow, in the year 1762, and have been described and explained in my lectures, there, and in Edinburgh, every year since."
+- translation: none
+- edition opened: b22014366_0003, leaf 207, IMG
+- note: the footnote is in the first person. The page does not say whether Black wrote it or Robison made it from Black's papers.
+
+### L-B3-10
+- claim: Robison dates the reading of Black's paper to 23 April 1762, from the registers of the society.
+- class: date
+- source: Robison, preface to Lectures 1803, vol. 1, p. xxxviii.
+- type: R (Robison cites a document of the time)
+- quote: "This was done April 23. 1762, as appears by the registers of the society."
+- translation: none
+- edition opened: b22014366_0003, leaf 44, IMG
+- note: the registers were not opened. The date is after 1752, thus Gregorian (NS).
+
+### L-B3-11
+- claim: Robison dates the decisive ice experiment to December 1761.
+- class: date
+- source: Robison, preface, Lectures 1803 vol. 1, p. xxxvi.
+- type: R
+- quote: "and in December 1761, he made the decisive experiment, in a large hall adjoining to his college rooms"
+- translation: none
+- edition opened: leaf 42, IMG
+- note: Robison gives no source for this date.
+
+### L-B3-12
+- claim: Robison dates Black's paper on the thermometer scale to 28 March 1760.
+- class: date
+- source: Robison, preface p. xxxix.
+- type: R
+- quote: "read an account of their result in the literary society above mentioned, on the 28th of March 1760."
+- translation: none
+- edition opened: leaf 45, IMG
+- note: Lectures p. 57 (OCR): "made an experiment to decide it in the year 1760".
+
+### L-B3-13
+- claim: Black says that in 1760 he saw that heats are not in proportion to the quantity of matter.
+- class: date
+- source: Lectures 1803 vol. 1, p. 79.
+- type: R
+- quote: "But very soon after I began to think on this subject, (anno 1760) I perceived that this opinion was a mistake"
+- translation: none
+- edition opened: leaf 161, IMG
+- note: none.
+
+### L-B3-14
+- claim: Black's first steam experiment is dated 4 October 1762.
+- class: date
+- source: Lectures 1803 vol. 1, p. 157.
+- type: R
+- quote: "This experiment was made 4th October 1762."
+- translation: none
+- edition opened: leaf 239, IMG
+- note: Robison (p. xlii) says that the precise quantity came "not till the summer of 1764".
+
+### L-B3-15
+- claim: Black made the first distillation measurement with Irvine at Glasgow on 9 October 1764.
+- class: tie
+- source: Lectures 1803 vol. 1, p. 171.
+- type: R
+- quote: "indisposition obliged me to commit the conduct of the experiments to one of my pupils, the late Dr. Irvin of Glasgow ... The following was the first of the experiments for this purpose, which I made in Glasgow, with the assistance of Mr. Irvin, on the 9th of October 1764."
+- translation: none
+- edition opened: leaf 253, IMG
+- note: none.
+
+### L-B3-16
+- claim: A few weeks after 9 Oct. 1764, Watt made similar experiments and got 825°.
+- class: tie
+- source: Lectures 1803 vol. 1, p. 173.
+- type: R
+- quote: "A few weeks after, Mr. Watt made similar experiments with a smaller still, better fitted for a trial of this question, and much more manageable. The medium result of these trials gave 825° for the heat contained in the steam."
+- translation: none
+- edition opened: leaf 255, IMG
+- note: Irvine 1805 p. 47 gives Watt "from 900° to 950 degrees" (IMG).
+
+### L-B3-17
+- claim: Robison says that Black taught the doctrine of vapour in 1761, before any experiment on it.
+- class: date
+- source: Robison, preface p. xli.
+- type: R
+- quote: "he taught this doctrine in his lectures in 1761, before he had made a single experiment on the subject"; "I have some notes taken in the class this session, by a nobleman eminent for his science and learning"
+- translation: none
+- edition opened: leaf 47, IMG
+- note: the notes and the nobleman are not identified.
+
+### L-B3-18
+- claim: Watt, who fitted the instruments in the Macfarlane Observatory, had the Newcomen model and learned the theory of ebullition from Black.
+- class: tie
+- source: Robison, preface p. xliii.
+- type: R
+- quote: "This was Mr. James Watt, then employed in fitting up the instruments in the M'Farlane Observatory of the University ... He chanced to have in his hands, for repairs, a model of Newcomen's steam-engine, belonging to the Natural Philosophy Class ... the theory of ebullition, which he had just learned from Dr. Black."
+- translation: none
+- edition opened: leaf 49, IMG
+- note: this page gives no date.
+
+### L-B3-19
+- claim: Robison claims the doctrine of latent heat for Black alone, against Fahrenheit, Boerhaave, Mairan, De Luc and Muschenbroek.
+- class: quote (judgement in print)
+- source: Robison, preface p. xxxvii.
+- type: R
+- quote: "Yet, before Dr. Black, no person seems to have made them. Fahrenheit, Boerhaave, Mairan, De Luc ... It is the undivided property of my ingenious and acute preceptor."
+- translation: none
+- edition opened: leaf 43, IMG
+- note: Robison was Black's pupil ("my ... preceptor"). This is a tie between Robison and Black.
+
+### L-B3-20
+- claim: Robison credits Wilcke with a dissertation of 1771 on the unequal distribution of heat, and says that Black saw this long before.
+- class: date
+- source: Robison, note to p. 84, Lectures 1803 vol. 1, pp. 503–504.
+- type: R
+- quote: "to Professor Wilcke of Stockholm, who read a dissertation on it in the Royal Academy in 1771 (Swed. Trans. vol. 35. p. 93. New Swed. Trans. 1782, Part Second, ) But Dr. Black had seen its importance long before"
+- translation: none
+- edition opened: b22014366_0003, OCR (page 503 or 504; not checked on the image)
+- note: the German vol. 34 (for 1772) has Wilcke on p. 93 (IMG). Robison's "vol. 35" and the task's "vol. 33" both differ from it.
+
+### L-B3-21
+- claim: Robison says that Black wrote projects of experiments in note-books before 1757.
+- class: date
+- source: Lectures 1803 vol. 1, the editor's footnote ("EDITOR") and the note on p. 504.
+- type: R
+- quote: "I see this project in a note-book written before 1757. EDITOR" (OCR); "He had made several of these before 1757" (OCR)
+- translation: none
+- edition opened: OCR only
+- note: the page of the first footnote was not found (the OCR has no page breaks).
+
+### L-B3-22
+- claim: Robison says that Black's registers of the capacity experiments, partly in Irvine's hand, are all from before 1770.
+- class: date
+- source: Lectures 1803 vol. 1, note, p. 504 (OCR).
+- type: R
+- quote: "Before the year 1765, Dr. Black had made many experiments on the heats communicated to water by different solid bodies ... The registers of these experiments remain among Dr. Black's papers, most of them dated, and partly written by himself, and partly by Mr. Irvine. They are all previous to 1770."
+- translation: none
+- edition opened: OCR only
+- note: the registers were not opened.
+
+### L-B3-23
+- claim: Black defines the capacity for heat from the mixture of mercury and water.
+- class: content of a paper (definition)
+- source: Lectures 1803 vol. 1, p. 81.
+- type: R (the text of a lecture, printed 1803)
+- quote: "Quicksilver, therefore, has less *capacity* for the matter of heat than water (if I may be allowed to use this expression) has; it requires a smaller quantity of it to raise its temperature by the same number of degrees."
+- translation: none
+- edition opened: leaf 163, IMG
+- note: none.
+
+### L-B3-24
+- claim: Black names "latent heat".
+- class: content of a paper (definition)
+- source: Lectures 1803 vol. 1, p. 157.
+- type: R
+- quote: "it is concealed, or latent, and I gave it the name of LATENT HEAT."
+- translation: none
+- edition opened: leaf 239, IMG
+- note: the first print of the term that was found is the Enquiry 1770 (L-B3-27).
+
+### L-B3-25
+- claim: Robison states Black's capacity rule and the gold example, 1 to 19.
+- class: content of a paper
+- source: Robison, Notes and Observations, Lectures 1803 vol. 1, p. 506.
+- type: R
+- quote: "Dr. Black estimated the capacities, by mixing the two bodies in equal masses, but of different temperatures; and then stated *their capacities as inversely proportional to the changes of temperature of each by the mixture*."
+- translation: none
+- edition opened: leaf 588, IMG
+- note: none.
+
+### L-B3-26
+- claim: Watt told Black that Wilcke's publication is dated 1772 and gives 72° of the Swedish thermometer.
+- class: tie
+- source: Watt to Black, [9 March 1780], Muirhead vol. 2, p. 118.
+- type: D
+- quote: "I have seen Bergman's book; the date of Wilcke's publication is 1772. Bergman says very little on it, only that the heat thrown out by water in freezing is 72° of the Swedish thermometer."
+- translation: none
+- edition opened: india.history.resource.111621, leaf 151, IMG
+- note: the date of this letter (9 March) is from the OCR of p. 117.
+
+### L-B3-27
+- claim: The Enquiry of 1770 credits latent heat to Black.
+- class: quote (judgement in print)
+- source: An Enquiry into the General Effects of Heat, London: J. Nourse, 1770, preface; first printing.
+- type: D
+- quote: "even that of latent heat, for which he must acknowledge himself strongly prepossessed, is not his property; being the invention of the ingenious Dr. Black, professor of Chemistry at Edinburgh—a man whose modesty is even superior to his merit!"
+- translation: none
+- edition opened: bim_eighteenth-century_an-enquiry-into-the-gene_1770, OCR (the preface was not compared with the image)
+- note: the author was not found.
+
+### L-B3-28
+- claim: Hutchins credits Black with the method to find the freezing point of mercury, and he prints Black's letter of October 1779.
+- class: tie
+- source: Thomas Hutchins, "Experiments for ascertaining the Point of Mercurial Congelation", Phil. Trans. 73 (1783), starred pages (OCR "*305", "*306"); first printing.
+- type: D
+- quote: "the ingenious Dr. Black, Professor of Chemistry at Edinburgh, who favoured me with some remarks on the experiments I made in 1775 to freeze quicksilver, and first suggested this method"
+- translation: none
+- edition opened: https://archive.org/details/jstor-106495 (106495_djvu.txt), OCR
+- note: Black's letter is addressed "To Mr. Andrew Graham, Edinburgh" and dated "[?]th Oct. 1779". The OCR does not show the day.
+
+### L-B3-29
+- claim: Black's letter of 1775 to Pringle reports that boiled water froze first, and it uses Fahrenheit's supercooling.
+- class: content of a paper
+- source: Black, Phil. Trans. 65 (1775), Art. XIII, from p. 124; first printing.
+- type: D
+- quote: "Edinburgh, Feb. 11, 1775"; "Read Feb. 23"; "The consequence was, that ice appeared first upon the boiled water"; "Fahrenheit was the first person who discovered that water, when preserved in tranquillity, may be cooled some degrees below the freezing point without freezing"
+- translation: none
+- edition opened: jstor-106184 (106184_djvu.txt), OCR
+- note: Fahrenheit: use of work.
+
+### L-B3-30
+- claim: Wilcke found that snow always takes a constant 72 degrees of the Swedish thermometer.
+- class: content of a paper
+- source: Wilcke, "Von des Schnees Kälte beym Schmelzen", Der Königl. Schwedischen Akademie der Wissenschaften Abhandlungen ... auf das Jahr 1772, transl. Kästner, vol. 34, 1776, p. 101; reprint in translation.
+- type: D
+- quote: "daß allemal eine gewisse und beständige Grösse davon verlohren geht, die zu des Thermometers 72 Gr. gehört."
+- translation: "that always a certain and constant quantity of it is lost, which belongs to 72 degrees of the thermometer" (translation by the agent)
+- edition opened: dlibra.bibliotekaelblaska.pl.010547-34_300.211284067, leaf 112, IMG
+- note: the Swedish original was not found. Black is not named (IMG pp. 93–104; OCR to p. 116).
+
+### L-B3-31
+- claim: Wilcke uses Richmann's mixture rule.
+- class: content of a paper (use of work)
+- source: Wilcke (German 1776), p. 93.
+- type: D
+- quote: "Nach Richmanns bekannter Regel (m.c + M.C)/(m + M) findet man den Thermometergrad einer Mischung zweyer Wasser von ungleicher Wärme ... Nou. Comm. Petrop. T. I. p. 168."
+- translation: "By Richmann's known rule ... one finds the thermometer degree of a mixture of two waters of unequal heat" (translation by the agent)
+- edition opened: leaf 104, IMG
+- note: none.
+
+### L-B3-32
+- claim: Irvine's son says that Black and Irvine gave the term "capacity" at about the same time.
+- class: quote
+- source: Irvine and Irvine jun., Essays, chiefly on chemical subjects, London 1805, p. 48.
+- type: R
+- quote: "was distinguished by Dr. Black and Dr. Irvine nearly about the same time, by the term capacity."
+- translation: none
+- edition opened: essayschieflyon00irvigoog, OCR (p. 48 shows only as an inset image)
+- note: this competes with Black's own words (Lectures p. 81: "if I may be allowed to use this expression").
+
+---
+
+## Table of the dates of Black's heat work (Black report, 7a)
+
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| before 1757 | projects of experiments in note-books | Robison, Lectures note p. 504 and footnote ("EDITOR") | R | OCR |
+| 1757 | Black begins his lectures at Glasgow | Lectures p. 116 | R | OCR |
+| winter 1757-58 or 1758-59 | latent heat first taught | Black to Watt, 15 Mar. 1780 | R (by Black) | IMG |
+| 1760 ("anno 1760") | Black sees that heats are not in proportion to the quantity of matter | Lectures p. 79 | R | IMG |
+| 1760 | the thermometer-scale experiment | Lectures p. 57 | R | OCR |
+| 28 March 1760 | the thermometer paper is read to the literary society | Robison, preface p. xxxix | R | IMG |
+| winter 1760-61 | Fitzmaurice, Menish and Farquhar attend | Black to Watt 1780 | R | IMG |
+| 1761 | the doctrine of vapour taught before any experiment | Robison, preface p. xli | R | IMG |
+| December 1761 | the decisive ice experiment | Robison, preface p. xxxvi | R | IMG |
+| winter 1761-62 (inferred) | Irvine and Pat. Wilson attend; the club paper "about that time, or soon after" | Black to Watt 1780 | R | IMG |
+| 1762 | the two ice experiments are read in the Glasgow club | Lectures p. 125, note | R | IMG |
+| 23 April 1762 | the paper is read in the Faculty-room society | Robison, preface p. xxxviii ("registers") | R (cites D) | IMG |
+| 4 October 1762 | the first steam experiment | Lectures p. 157 | R | IMG |
+| winters 1762-63 and 1763-64 | "numbers of gentlemen" attend | Black to Watt 1780 | R | IMG |
+| before 1763 | the date in Watt's answer to Magellan | Watt to Black, 1 Mar. 1780 | D (letter) | OCR |
+| summer 1764 | the precise quantity of the heat of steam | Robison, preface p. xlii | R | IMG |
+| 9 October 1764 | the distillation with Irvin: 739 to 774 | Lectures pp. 171–172 | R | IMG |
+| "a few weeks after" Oct. 1764 | Watt's trials: 825 | Lectures p. 173 | R | IMG |
+| winter 1764-65 | Desnitzky and Tretiakoff attend | Black to Watt 1780 | R | IMG |
+| before 1765 | the heats of solids by mixture | Robison, note p. 504 | R | OCR |
+| winter 1766-67 | Black begins at Edinburgh | Black to Watt 1780 | R | IMG |
+| Nov.–Dec. 1769 | Crell attends | Black to Watt 1780 | R | IMG |
+| before 1770 | the registers of the capacity experiments | Robison, note p. 504 | R | OCR |
+| 1770 | the Enquiry is printed and credits Black | Enquiry, preface | D | OCR |
+| Nov.–Dec. 1772 | Henry Gahn attends | Black to Watt 1780 | R | IMG |
+| 15 March 1780 | Black lists these facts for Watt | Muirhead 1854 | D (letter, reprint) | IMG |
+
+---
+
+## Rows from the thermometers report (prefix L-M3)
+
+### L-M3-1
+- claim: The 1701 "Scala graduum caloris" prints no author's name.
+- class: content of a paper
+- source: [Newton], Scala graduum caloris, Phil. Trans. 22 no. 270, pp. 824-829; first printing.
+- type: D
+- quote: (absence) no name on pp. 824-829.
+- translation: —
+- edition opened: archive.org jstor-102813, PDF pp. 2-7, IMG
+- note: none.
+
+### L-M3-2
+- claim: Martine in 1740 names Newton as the author of the 1701 scale.
+- class: tie (attribution)
+- source: George Martine, Essays Medical and Philosophical, London 1740, p. 227; first printing.
+- type: D (39 years after the paper)
+- quote: "Sir *Isaac Newton* saw very well how vague and uncertain all the Thermometers ... c Phil. Transf. No. 270. p. 824."
+- translation: —
+- edition opened: bim_eighteenth-century_essays-medical-and-philo_martine-george-md-o_1740, n244, IMG
+- note: earlier namings (Opuscula 1744 is later; anything before 1740) not found in this step.
+
+### L-M3-3
+- claim: Amontons's critique of the 1701 table was read in the Academy by Geoffroy; the title gives Tuesday 24 July 1703, the margin 4 August 1703.
+- class: date
+- source: Amontons, Remarques sur la Table des degrés de chaleur ..., Mém. Acad. 1703, p. 200; first printing.
+- type: D
+- quote: "lûes par M. Geofroy en l'Assemblée du Mardi 24 Juillet 1703"; margin "1703. 4. Août."
+- translation: "read by M. Geoffroy in the assembly of Tuesday 24 July 1703" (translation by the agent)
+- edition opened: histoiredelacad03laca leaf378, IMG
+- note: two dates on one page; NS (France).
+
+### L-M3-4
+- claim: Fahrenheit made his supercooling experiments on 2, 3 and 4 March 1721, Old Style.
+- class: date
+- source: Fahrenheit, Experimenta & Observationes de Congelatione aquæ in vacuo factæ, Phil. Trans. 33 no. 382, p. 78; first printing.
+- type: D
+- quote: "dies secundus, tertius & quartus *Martii*, (Styli V.) Anni 1721."
+- translation: "the second, third and fourth day of March (Old Style) of the year 1721" (translation by the agent)
+- edition opened: jstor-103744, IMG
+- note: none.
+
+### L-M3-5
+- claim: Fahrenheit began his boiling experiments after reading, about ten years before 1724, of Amontons's fixed boiling point.
+- class: tie (use of work) and date
+- source: Fahrenheit, Experimenta circa gradum caloris liquorum nonnullorum ebullientium, Phil. Trans. 33 no. 381, p. 1; first printing.
+- type: R (recollection in 1724)
+- quote: "CUM elapsis abhinc circiter decem annis in Historiâ Scientiarum Societatis Regiæ Parisiensis legissem, quod celeberrimus *Amontonius* ... detexisset, aquam fixo caloris gradu ebullire"
+- translation: "When about ten years ago I had read in the History of the Royal Academy of Sciences of Paris that the celebrated Amontons ... had discovered that water boils at a fixed degree of heat" (translation by the agent)
+- edition opened: jstor-103730, IMG
+- note: "about 1714" is an inference.
+
+### L-M3-6
+- claim: Fahrenheit made the mercury-and-water mixture experiments for Boerhaave.
+- class: tie
+- source: Boerhaave, Elementa Chemiae, Leiden 1732, vol. 1, p. 270; first printing.
+- type: D
+- quote: "Experimenta modo memorata instituit mihi Celebris Fahrenheitius."
+- translation: "The celebrated Fahrenheit made the experiments just mentioned for me." (translation by the agent)
+- edition opened: b30414313_0001 n299, IMG; Leipzig b3053219x_0001 n303, IMG
+- note: date of the trials not printed.
+
+### L-M3-7
+- claim: Boerhaave asked Fahrenheit and his relative Jodocus Provoost to make experiments to his prescription and to report the result.
+- class: tie
+- source: Boerhaave, Elementa Chemiae 1732, vol. 1, page not found.
+- type: D
+- quote: "Rogavi itaque solertissimum Virum, & toties in hisce laudatum, Fahrenheitium, atque amicum summum meum; & cognatum, Jodocum Provoostium, ut vellent ex voto meo, atque praescripto, Experimenta capere, atque dein fideliter mihi referre successum."
+- translation: "I therefore asked the most skilful man, so often praised here, Fahrenheit, my greatest friend, and my relative Jodocus Provoost, to make experiments according to my wish and prescription and then faithfully to report the result to me." (translation by the agent)
+- edition opened: b3053219x_0001 (Leipzig), OCR
+- note: page and image not checked.
+
+### L-M3-8
+- claim: Krafft made his mixture experiments in 1739.
+- class: date
+- source: Krafft, De calore ac frigore experimenta varia, Comm. Petrop. 14, p. 230; first printing.
+- type: D (printed later)
+- quote: "quae in experimentis ad hunc finem institutis observavi anno 1739."
+- translation: "which I observed in experiments made for this end in the year 1739." (translation by the agent)
+- edition opened: commentariiacade14impe leaf238, IMG
+- note: style not printed.
+
+### L-M3-9
+- claim: Krafft's dissertation was read in the assembly of the St Petersburg Academy, and Richmann then compared his own formula with it.
+- class: act
+- source: Richmann, De quantitate caloris ..., Novi Comm. Petrop. 1 (1750), p. 152; first printing.
+- type: D
+- quote: "Praelecta in conventu Academico Clariss. Krafftii diss. de calore et frigore, formulam ... examinans revocavi simul in memoriam, quae olim de hac materia meditatus sum."
+- translation: see page map p. 152 (translation by the agent)
+- edition opened: novicommentariac01impe leaf250, IMG
+- note: date of the reading not printed.
+
+### L-M3-10
+- claim: Richmann says he gave his mixture formula on 19 October 1744.
+- class: date
+- source: Richmann, Formulae pro gradu excessus caloris ..., Novi Comm. Petrop. 1, p. 168; first printing.
+- type: R (his statement in a later paper)
+- quote: "Dedi formulam ... an. 1744 d. 19. Oct."
+- translation: "I gave the formula ... in the year 1744 on 19 October" (translation by the agent)
+- edition opened: novicommentariac01impe leaf266, IMG
+- note: style not printed (Julian calendar in use in Russia; not stated on the page).
+
+### L-M3-11
+- claim: Richmann judged Boerhaave's mixture rule false by his Experiment IV.
+- class: content of a paper (judgement in print)
+- source: Richmann, Novi Comm. Petrop. 1, p. 171; first printing.
+- type: D
+- quote: "Ex experimento IV. collato cum formula Cel. Boerhauii elucet formulam illam veritati repugnare"
+- translation: see page map (translation by the agent)
+- edition opened: leaf269, IMG
+- note: none.
+
+### L-M3-12
+- claim: Richmann used two Fahrenheit mercury thermometers made by Prins of Amsterdam.
+- class: content of a paper
+- source: Richmann, Novi Comm. Petrop. 1, p. 173; first printing.
+- type: D
+- quote: "duobus thermometris Mercurialibus, Fahrenheitianis, optime constructis ab artifice Amstelodamensi Prins"
+- translation: "two mercury Fahrenheit thermometers, very well made by the Amsterdam craftsman Prins" (translation by the agent)
+- edition opened: novicommentariac01impe, OCR
+- note: none.
+
+### L-M3-13
+- claim: Cullen's paper on cold by evaporation is dated 1 May 1755 and starts from an observation of one of his pupils.
+- class: date, tie
+- source: Cullen, Of the Cold produced by Evaporating Fluids ..., Essays and Observations, Physical and Literary, vol. II, Edinburgh 1756, p. 145; first printing.
+- type: D
+- quote: "A Young Gentleman one of my pupils ... observed to me"; footnote "May 1. 1755."
+- translation: —
+- edition opened: essaysobservatio00phil leaf167, IMG
+- note: the pupil is not named; the footnote's meaning (date read) is not stated on the page.
+
+### L-M3-14
+- claim: After writing the paper, Cullen saw that Richmann had noted the cold of evaporating fluids.
+- class: tie (use of work; priority note)
+- source: Cullen 1756, p. 156; first printing.
+- type: D
+- quote: "Since writing the above, I have had occasion to observe, that Mr. *Richman* of the Acadamy of *Petersburg* has taken notice of the effect of evaporating fluids in producing cold"
+- translation: —
+- edition opened: leaf178, IMG
+- note: none.
+
+### L-M3-15
+- claim: Martine's mercury-water trials were repeated because everyone to whom he proposed the result expected the opposite.
+- class: content of a paper (statement of the author about his work)
+- source: Martine 1740, p. 261; first printing.
+- type: D
+- quote: "As this experiment differed so widely from the common opinion, and from what every body, to whom I have had occasion to propose it, expected, I tried it over again"
+- translation: —
+- edition opened: n278, IMG
+- note: date of the trials not printed.
+
+## Rows from the Bernoulli report (prefix L-N3)
+
+### L-N3-1
+- claim: Bernoulli prints a derivation of the pressure of air from impacts of particles in rapid motion, with π = P/s as limit.
+- class: content of a paper
+- source: D. Bernoulli, Hydrodynamica, Sectio X, §§2 to 5, Argentorati 1738, pp. 200 to 202; first printing.
+- type: D
+- quote: "Est igitur π = (1−∛m)/(s−∛mss) × P." ... "facta igitur m = 0, fit π = P/s, ita ut pondera comprimentia sint fere in ratione inversa spatiorum, quæ aër diversimode compressus occupat; quod multiplex experientia confirmavit."
+- translation: "Therefore π = ... × P. ... Thus with m = 0, π = P/s, so that the compressing weights are nearly in the inverse ratio of the spaces which air compressed in different ways occupies; which manifold experience has confirmed" (translation by the agent).
+- edition opened: https://archive.org/download/bub_gb_VP5xrx373N4C/page/leaf212_w1000.jpg (p. 202), IMG
+- note: Boyle and Mariotte are not named.
+
+### L-N3-2
+- claim: Bernoulli states that the weight P follows the square of the particle speed.
+- class: content of a paper
+- source: Hydrodynamica, Sectio X §6, p. 202; first printing.
+- type: D
+- quote: "Imo non difficile est videre pondus P secuturum rationem duplicatam istius velocitatis, ideo quod ab aucta velocitate tum numerus impetuum tum intensitas eorundem æqualiter crescat"
+- translation: "Indeed it is not difficult to see that the weight P will follow the square of this velocity, because with increased velocity both the number of impacts and their intensity grow equally" (translation by the agent).
+- edition opened: leaf 212, IMG
+- note: none.
+
+### L-N3-3
+- claim: Bernoulli credits Amontons (Mém. 1702) with the experimental proof of p ∝ ρ at equal heat and judges his own St Petersburg measurements more reliable.
+- class: quote (use of work and judgement in print)
+- source: Hydrodynamica, Sectio X §7, p. 203; first printing.
+- type: D
+- quote: "Istud, inquam, theorema experientia edoctus fuit D. Amontons idemque recensuit dans les mémoires de l'Acad. R. des Sc. de Paris pour l'année 1702." ... "Meis autem magis fidendum esse puto experimentis quam Amontonianis, ideo quod in his aër non conservarit suum volumen ejusque variationis nulla ab Auctore habita fuerit ratio in calculo."
+- translation: "This theorem, I say, Mr Amontons learned by experiment and reported in the Mémoires ... for 1702." ... "But I think my experiments are more to be trusted than Amontons's, because in his the air did not keep its volume and the author took no account of this change in the calculation" (translation by the agent).
+- edition opened: leaf 213, IMG
+- note: use of work + judgement in print. Not a tie (Amontons died 1705).
+
+### L-N3-4
+- claim: Bernoulli measured at St Petersburg the elasticity of the coldest air of 25 December 1731 (Old Style) as 523 to 1000 of that at the heat of boiling water.
+- class: date / content of a paper
+- source: Hydrodynamica, Sectio X §7, p. 203; first printing.
+- type: D (printed 1738 about 1731 and 1733)
+- quote: "Aëris qui hic Petropoli frigidissimus fuit die 25. Decembr. 1731. st. vet. elaterem deprehendi esse ad elaterem similis aëris, communi cum aqua bulliente calore præditi, ut 523 ad 1000."
+- translation: "I found that the elasticity of the air which was coldest here at Petersburg on 25 December 1731 Old Style was to the elasticity of similar air at the common heat of boiling water as 523 to 1000" (translation by the agent).
+- edition opened: leaf 213, IMG (date zoomed 2.5×, `img/c203date.jpg`)
+- note: corrects step 5 row H-P10.R2 ("2 Dec. 1731").
+
+### L-N3-5
+- claim: Bernoulli proposes to measure heat by the elasticity of air of common density, with boiling rain water as first degree; ratio 6 : 4 : 3.
+- class: content of a paper (definition)
+- source: Hydrodynamica, Sectio X §8, p. 204; first printing.
+- type: D
+- quote: see page map p. 204.
+- translation: see page map p. 204 (translation by the agent).
+- edition opened: leaf 214, IMG
+- note: Bernoulli calls the definition arbitrary ("quæ definitio arbitraria est").
+
+### L-N3-6
+- claim: De Lisle gave Bernoulli manuscript barometer observations.
+- class: tie
+- source: Hydrodynamica, Sectio X §23, p. 214; first printing.
+- type: D
+- quote: "in schedis autem quas D. De Lisle mecum communicavit habetur 28 poll. 4⅔ lin." and "tertiam autem habeo à Dno. De Lisle fuitque à R. P. Feuillée instituta atque coram Societate Reg. Scient. Paris. prælecta"
+- translation: "but in the papers which Mr De Lisle communicated to me there is 28 inches 4⅔ lines"; "the third I have from Mr De Lisle, and it was made by the Rev. Father Feuillée and read before the Royal Society of Sciences of Paris" (translation by the agent).
+- edition opened: leaf 224, IMG (fraction "4⅔" small)
+- note: De Lisle (Joseph-Nicolas Delisle, at St Petersburg from 1726: identification NO, recollection). Feuillée: use of work.
+
+### L-N3-7
+- claim: Bernoulli uses Hales's Vegetable Staticks for the air generated by burning coal.
+- class: quote (use of work)
+- source: Hydrodynamica, Sectio X §43, pp. 231 to 232; first printing.
+- type: D
+- quote: "Ita Halesius in veget. statiks deprehendit ex semipollice carbonis 180. pollices aëris ejusdem cum aëre naturali elasticitatis fuisse generatos; ergo pes cubicus carbonum aërem dabit ad 360. ped. cub."
+- translation: "Thus Hales in Vegetable Staticks found that from half a [cubic] inch of coal 180 [cubic] inches of air of the same elasticity as natural air were generated; therefore a cubic foot of coals will give air up to 360 cubic feet" (translation by the agent).
+- edition opened: leaves 241 to 242, IMG
+- note: Hales datum checked in Part C.
+
+### L-N3-8
+- claim: Bernoulli refers to Amontons's fire machine and estimates the work in a cubic foot of coal above the daily labour of 8 or 10 men.
+- class: quote (use of work)
+- source: Hydrodynamica, Sectio X §43, p. 231; first printing.
+- type: D
+- quote: "prouti D. Amontons jamjam docuit modum movendarum machinarum vi ignis. Mihi persuadeo si omnis vis viva, quæ in carbonum pede cubico latet, ex eodemque combustione elicitur, utiliter ad machinam movendam impendatur, quod plus inde profici possit, quam labore diurno octo aut decem hominum."
+- translation: "as Mr Amontons has already taught a way of moving machines by the force of fire. I am persuaded that if all the vis viva which lies in a cubic foot of coals and is drawn out of it by combustion were usefully spent to move a machine, more could be gained from it than from the daily labour of eight or ten men" (translation by the agent).
+- edition opened: leaf 241, IMG
+- note: link to chapter 2 (fuel of the engine). Amontons 1699 fire mill: not opened.
+
+## Rows from the Cavendish part (prefix L-N3)
+
+### L-N3-9
+- claim: Thorpe dates much of the experimental work "in or before 1764" from dates in the notes; the dates themselves are not printed.
+- class: editor's statement (secondary)
+- source: Scientific Papers vol. II (1921), ed. Thorpe, p. 326.
+- type: H
+- quote: "When they were actually begun is impossible to determine, but it is reasonably certain, from the few dates scattered among the notes, that much of the experimental work was done in or before 1764."
+- edition opened: https://archive.org/download/scientificpaper00cavegoog/page/leaf367_w1000.jpg, IMG for the page; the right margin is cut, so the wording is from the OCR (lines 23898 to 23901), OCR.
+- note: the step 5 phrase "written about 1765" fails this test.
+
+### L-N3-10
+- claim: Cavendish tests whether the mixing rule for water holds.
+- class: content of a paper
+- source: "Experiments on Heat", Sci. Papers vol. II (1921), p. 327; first printing of the MS.
+- type: D
+- quote: "It seems reasonable to suppose that on mixing hot and cold water the quantity of heat in the liquors taken together should be the same after the mixing as before; or that the hot water should communicate as much heat to the cold water as it lost itself; so that if the expansion of the mercury in the thermometer is proportional to the increase of heat the difference of the heat of the mixture and of the cold water as measured by the thermometer multiplied by the weight of the cold water should be equal to the difference of heats of the hot water and mixture multiplied by the weight of the hot water, or the excess of the heat of the mixture above that of the cold water should be to the difference of heats of the hot and cold water as the weight of the hot water [is] to that of the mixture. The following experiments were made with an intent to see whether the excess of the heats of the hot water and the mixture above the cold water really bore that proportion to each other or not."
+- edition opened: leaf 368 (p. 327), IMG for the page; wording from the OCR (OCR).
+- note: Exps. 1 to 4 recomputed in cav_check.py. "[is]" is the editor's insertion. The rule is stated as conservation of a quantity of heat, with the thermometer assumed proportional.
+
+### L-N3-11
+- claim: Cavendish shows that substances do not heat and cool each other in proportion to their weights.
+- class: content of a paper
+- source: as above, p. 332, "Section 2."
+- type: D
+- quote: "One would naturally imagine that if cold ☿ [mercury] or any other substance is added to hot water the heat of the mixture would be the same as if an equal quantity of water of the same degree of heat had been added; or, in other words, that all bodies heat and cool each other when mixed together equally in proportion to their weights. The following experiment, however, will show that this is very far from being the case."
+- edition opened: leaf 373, IMG for the page; wording from the OCR (OCR).
+- note: "[mercury]" is the editor's gloss.
+
+### L-N3-12
+- claim: Cavendish states that the ratio of the effects of two bodies does not depend on the third substance.
+- class: content of a paper
+- source: as above, p. 340.
+- type: D
+- quote: "It should seem, therefore, to be a constant rule that when the effects of any 2 bodies in cooling one substance are found to bear a certain proportion to each other that their effects in heating or cooling any other substance will bear the same proportion to each other."
+- edition opened: leaf 381, IMG for the page; wording from the OCR (OCR).
+- note: allowances 1·269, 1·241, 1·419, 1·303, 1·583 oz. of water printed as support.
+
+### L-N3-13
+- claim: Cavendish explains the unequal effects by unequal quantities of heat per degree.
+- class: content of a paper
+- source: as above, p. 340.
+- type: D
+- quote: "The true explanation of these phenomena seems to be that it requires a greater quantity of heat to raise the heat of some bodies a given number of degrees by the thermometer than it does to raise other bodies the same number of degrees."
+- edition opened: leaf 381, IMG.
+- note: no person is named in this passage.
+
+### L-N3-14
+- claim: Cavendish states that change from solid to fluid, or to an elastic fluid, generates cold, and the reverse generates heat, and gives the reason.
+- class: content of a paper
+- source: as above, Part II, p. 343.
+- type: D
+- quote: "As far as I can perceive it seems a constant rule in nature that all bodies in changing from a solid state to a fluid state or from a non-elastic state to the state of an elastic fluid generate cold, and by the contrary change they generate heat." Reason: "it requires a greater quantity of heat to make bodies shew the same heat by the thermometer when in a fluid than in a solid state, and when in an elastic state than in a non-elastic state."
+- edition opened: leaf 384, IMG.
+- note: "generate", not "latent"; compare L-N3-21.
+
+### L-N3-15
+- claim: Cavendish credits Cullen with proof that evaporation generates cold.
+- class: quote (use of work)
+- source: as above, p. 344.
+- type: D
+- quote: "Dr. Cullen has sufficiently proved that most if not all fluids generate cold by the first species of evaporation"
+- edition opened: leaf 385, IMG.
+- note: none.
+
+### L-N3-16
+- claim: Cavendish reports, by hearsay, a Black observation on the worm-tube in distillation.
+- class: report via another person (not a tie)
+- source: as above, p. 346.
+- type: D
+- quote: "I have been informed that Dr. Black has observed that in distilling water, the water in the worm-tube is heated thereby much more than it would be by mixing with it a quantity of boiling water equal to that which passes through the worm."
+- edition opened: leaf 387, IMG.
+- note: no informant and no date. It shows that a report of Black's work reached Cavendish; it does not show contact.
+
+### L-N3-17
+- claim: Cavendish measures the latent heat of steam (982°, 960°; condensation about 920°) and of snow (about 170°).
+- class: content of a paper
+- source: as above, pp. 346 to 348.
+- type: D
+- quote: "The cold produced seemed to be about 170 degrees" (p. 348). Editor's footnote: "[This is a fair approximation to the truth.]"
+- edition opened: leaves 387 to 389, IMG.
+- note: 982 and 960 recomputed in cav_check.py; see B1 item 7.
+
+### L-N3-18 (test of step 5 rows A:Cavendish:P6.R1 and P6.R2)
+- P6.R1 (values "not read" in step 5): now read, IMG. Steam 982° and 960° (p. 346), about 920° (p. 347); snow about 170° (p. 348); spermaceti about 70° (p. 349); mercury 1/30·1 and spirits 1/1·326 of water; solids, p. 342: iron filings 1/8·12 and 1/9·15; lead shot 1/33·6 and 1/32·2; tin 1/18; silver sand 1/5·1; white glass 1/8·07; white marble 1/4·856; brimstone 1/5·59; Newcastle coal 1/3·42; charcoal 1/3·57; air 5·51 and 9·2 times less than water (p. 343). Verdict: R1 can be filled with these values.
+- P6.R2 (date "about 1765"): NOT supported. Replace with "much of the experimental work in or before 1764 (Thorpe 1921, p. 326, from dates in the notes, not printed)".
+
+## Rows from the lives report (prefix L-V3)
+
+Rows that repeat a life-sheet line with full source, type, label and quote refer to it.
+
+### L-V3-1
+- claim: Black died on 26 November 1799.
+- class: date
+- source: Ferguson, "Minutes of the Life and Character of Joseph Black, M.D.", Trans. RSE 5 (1805), Hist. p. 117; Robison, preface, Lectures 1803, vol. 1, p. lxxiv; first printings.
+- type: R
+- quote: "This accordingly followed, on the 26th of November 1799"; "On the 26th Nov. 1799, and in the seventy-first year of his age, he expired"
+- translation: —
+- edition opened: transactionsofro05murr leaf 535 IMG; b22014366_0003 leaf 80 IMG
+- note: plan date 6 Dec. 1799 not supported. Playfair 1815 p. 531: "In autumn 1799".
+
+### L-V3-2
+- claim: Black died with a cup of milk and water in his hand without spilling it.
+- class: act
+- source: as L-V3-1.
+- type: R
+- quote: "without spilling a drop,—as if an experiment had been purposely made" (FER); "having the cup in his hand ... without spilling a drop" (ROB)
+- translation: —
+- edition opened: as L-V3-1, IMG
+- note: Ferguson was Black's cousin (ROB xvii, OCR) and the source of Robison's passage. Whether Ferguson was present: not stated in the pages read.
+
+### L-V3-3
+- claim: Black was born in 1728 on the banks of the Garonne.
+- class: date
+- source: ROB p. xvii; FER p. 101.
+- type: R
+- quote: "born in France, on the banks of the Garonne, in the year 1728"
+- translation: —
+- edition opened: b22014366_0003 leaf 23 OCR; transactionsofro05murr leaf 519 IMG
+- note: no day of birth printed. "Seventy-first year" (ROB lxxiv) fits only a birth after 26 Nov. 1728 (`ages.py`).
+
+### L-V3-4
+- claim: Black went to school at Belfast in 1740, aged 12.
+- class: date
+- source: ROB p. xx; FER p. 103.
+- type: R
+- quote: "This was in the year 1740, he being then twelve years of age"
+- translation: —
+- edition opened: b22014366_0003 leaf 26 IMG
+- note: FER: "being about twelve years of age".
+
+### L-V3-5
+- claim: Black entered Glasgow University in 1746.
+- class: date
+- source: ROB p. xx.
+- type: R
+- quote: "he was sent, in 1746, to continue his education at college, in the University of Glasgow"
+- translation: —
+- edition opened: b22014366_0003 leaf 26 IMG
+- note: plan's 1744 not found. THO 47: "nearly six years at Glasgow College" before early 1752 (consistent with 1746).
+
+### L-V3-6
+- claim: Black went to Edinburgh in 1750 or 1751 (Robison) or early 1752 (Thomson).
+- class: date
+- source: ROB p. xxiv; THO p. 47.
+- type: R
+- quote: "Dr. Black went to Edinburgh, to finish his medical studies, in 1750, or 1751"
+- translation: —
+- edition opened: b22014366_0003 leaf 30 IMG; b21517988_0001 leaf 65 OCR
+- note: first dated letter from Edinburgh: 10 Feb. 1753 (THO 577 ff., OCR).
+
+### L-V3-7
+- claim: John Black wrote to Cullen from Blamont on 9 December 1751 about "your pupil, my son Joseph".
+- class: tie
+- source: THO vol. 1, p. 48 (letter printed 1832).
+- type: D
+- quote: "after my fifty-two years weary abode at Bordeaux ... your pupil, my son Joseph"
+- translation: —
+- edition opened: b21517988_0001 leaf 66 IMG
+- note: none.
+
+### L-V3-8
+- claim: Black graduated MD at Edinburgh in 1754.
+- class: date
+- source: ROB p. xxiv.
+- type: R
+- quote: "When he was graduated in 1754"
+- translation: —
+- edition opened: leaf 30 IMG
+- note: THO 50–51: summer 1754.
+
+### L-V3-9
+- claim: Black feared his experiments would be taken by others (stakes).
+- class: motive
+- source: Black to Cullen, Edinburgh, 18 June 1754, in THO pp. 50–51.
+- type: D
+- quote: "If the experiments are worth any thing they will be stolen by others"
+- translation: —
+- edition opened: b21517988_0001 leaf 68–69 OCR
+- note: OCR only.
+
+### L-V3-10
+- claim: Black was appointed professor of anatomy and lecturer on chemistry at Glasgow in 1756.
+- class: date
+- source: ROB p. xxviii.
+- type: R
+- quote: "He was appointed professor of anatomy and lecturer on chemistry in the University of Glasgow, in 1756"
+- translation: —
+- edition opened: leaf 34 IMG
+- note: OCR reads 1750; image shows 1756.
+
+### L-V3-11
+- claim: Black refused to compete for the Edinburgh chemistry chair in 1756 for Cullen's sake.
+- class: tie
+- source: Black to Cullen, THO p. 87.
+- type: D
+- quote: "I am absolutely resolved to refuse it, if there is any hopes of its being of any advantage to you"
+- translation: —
+- edition opened: b21517988_0001 leaf 105 OCR
+- note: ROB xlviii: Black "not chosen" at Plummer's vacancy.
+
+### L-V3-12
+- claim: Black made the decisive ice experiment in December 1761.
+- class: date
+- source: ROB p. xxxvi.
+- type: R
+- quote: "in December 1761, he made the decisive experiment, in a large hall adjoining to his college rooms"
+- translation: —
+- edition opened: leaf 42 IMG
+- note: same page: "somewhat more than 140 degrees".
+
+### L-V3-13
+- claim: Latent heat was read to the Glasgow literary society on 23 April 1762.
+- class: date
+- source: ROB p. xxxviii.
+- type: R (cites registers)
+- quote: "April 23. 1762, as appears by the registers of the society"
+- translation: —
+- edition opened: leaf 44 IMG
+- note: page names 145 degrees.
+
+### L-V3-14
+- claim: Black's thermometer experiments were read on 28 March 1760.
+- class: date
+- source: ROB p. xxxix.
+- type: R
+- quote: "on the 28th of March 1760"
+- translation: —
+- edition opened: leaf 45 IMG
+- note: Robison says Black then did not know Brook Taylor's work.
+
+### L-V3-15
+- claim: Black first measured the latent heat of steam with Irvine on 9 October 1764.
+- class: date
+- source: Black's text, Lectures vol. 1 p. 171.
+- type: R
+- quote: "with the assistance of Mr. Irvin, on the 9th of October 1764"
+- translation: —
+- edition opened: leaf 253 OCR
+- note: ROB xlii: "the summer of 1764".
+
+### L-V3-16
+- claim: Black taught the doctrine of steam in 1761 before any experiment.
+- class: date
+- source: ROB p. xli.
+- type: R
+- quote: "in his lectures in 1761, before he had made a single experiment"
+- translation: —
+- edition opened: leaf 47 OCR
+- note: none.
+
+### L-V3-17
+- claim: Black was admitted Professor of Chemistry at Edinburgh on 17 April 1766 (Ferguson).
+- class: date
+- source: FER p. 110.
+- type: R
+- quote: "on the 17th of April 1766, admitted Professor of Chemistry at Edinburgh"
+- translation: —
+- edition opened: transactionsofro05murr leaf 528 IMG
+- note: conflicts with L-V3-18 and with PLA 509 "summer of 1766".
+
+### L-V3-18
+- claim: Black was admitted at Edinburgh on 1 November 1766 as Cullen's successor.
+- class: tie
+- source: THO pp. 160–161.
+- type: R
+- quote: "on the 1st November 1766; and on the same day, Dr Black was admitted into the University as his successor in the Professorship of Chemistry"
+- translation: —
+- edition opened: b21517988_0001 leaf 178 IMG
+- note: see L-V3-17.
+
+### L-V3-19
+- claim: About 1766 Black lost three-fourths of his savings in a bank failure.
+- class: act
+- source: ROB p. lxxii, footnote.
+- type: R
+- quote: "About the time that he left Glasgow, he lost three-fourths of all the fruits of his labours, by the failure of the house where he had lodged his money. He foresaw this failure for two years"
+- translation: —
+- edition opened: leaf 78 IMG
+- note: name of the house not printed.
+
+### L-V3-20
+- claim: Black never printed latent heat; it was taught only in his course.
+- class: content of a paper
+- source: FER p. 110.
+- type: R
+- quote: "that of latent heat was never otherwise published than as a part of his academical course"
+- translation: —
+- edition opened: leaf 528 IMG
+- note: none.
+
+### L-V3-21
+- claim: Watt, at Glasgow College, worked on the Newcomen model with Black's theory of ebullition.
+- class: tie
+- source: ROB p. xliii.
+- type: R
+- quote: "then employed in fitting up the instruments in the M'Farlane Observatory ... a model of Newcomen's steam-engine ... the theory of ebullition, which he had just learned from Dr. Black"
+- translation: —
+- edition opened: leaf 49 IMG
+- note: Watt 1814: he never attended Black's lectures.
+
+### L-V3-22
+- claim: Black said he suggested Watt's improvements of the engine.
+- class: tie
+- source: Lectures vol. 1, p. 184 (Black's text).
+- type: R
+- quote: "by suggesting to my friend Mr. Watt of Birmingham, then of Glasgow, his improvements on this powerful engine"
+- translation: —
+- edition opened: leaf 266 IMG
+- note: contradicted by L-V3-23.
+
+### L-V3-23
+- claim: Watt denied that his improvements came from Black's doctrine of latent heat.
+- class: quote
+- source: Watt to Brewster, Heathfield, May 1814, in Robison, System of Mechanical Philosophy, ed. Brewster, 1822, vol. 2.
+- type: R
+- quote: "I never did, nor could, consider my improvements as originating in those communications"; "Although Dr Black's theory of latent heat did not suggest my improvements on the steam-engine, yet the knowledge ... which he was pleased to communicate to me ... certainly conduced very much to facilitate the progress of my inventions"
+- translation: —
+- edition opened: asystemmechanic01wattgoog, prefatory letter, OCR
+- note: not compared with the image.
+
+### L-V3-24
+- claim: Black wrote to Watt on 15 February 1783 to assert Watt's sole right to the improvements.
+- class: tie
+- source: as L-V3-23 (Watt quotes the letter).
+- type: D (as quoted)
+- quote: "to assert clearly and fully your sole right to the honour of the improvements of the Steam-Engine"
+- translation: —
+- edition opened: OCR
+- note: none.
+
+### L-V3-25
+- claim: Watt dated his learning of latent heat from Black to summer 1764 and his condenser idea to early 1765.
+- class: date
+- source: Watt's note, System of Mechanical Philosophy vol. 2, p. 116.
+- type: R
+- quote: Black "then explained to me his doctrine of latent heat"
+- translation: —
+- edition opened: OCR
+- note: OCR misreads 1765 as 1705. PLA 508 dates the condenser idea 1764.
+
+### L-V3-26
+- claim: Black and Watt corresponded after Watt went to Birmingham.
+- class: tie
+- source: ROB p. lxxi.
+- type: R
+- quote: "Mr. Watt was now at a distance, in Birmingham; but they kept up a close and philosophical correspondence"
+- translation: —
+- edition opened: leaf 77 OCR
+- note: none.
+
+### L-V3-27
+- claim: Robison became Black's scholar after four years' absence.
+- class: tie
+- source: ROB p. viii.
+- type: R
+- quote: "When I returned to Glasgow, after four years absence, I became Dr. Black's scholar"
+- translation: —
+- edition opened: leaf 14 IMG
+- note: same page says Watt "had already heard two courses"; Watt 1814 denies it.
+
+### L-V3-28
+- claim: Black recommended Robison as his Glasgow successor in 1766.
+- class: tie
+- source: ROB p. viii.
+- type: R
+- quote: "When Dr. Black was removed to Edinburgh in 1766, he recommended me to the University of Glasgow as his successor in the chemical lectureship"
+- translation: —
+- edition opened: leaf 14 IMG
+- note: none.
+
+### L-V3-29
+- claim: Robison became Black's colleague at Edinburgh in 1774.
+- class: tie
+- source: ROB p. viii.
+- type: R
+- quote: "I became Dr. Black's colleague in 1774"
+- translation: —
+- edition opened: leaf 14 IMG
+- note: PLA 513: admitted 16 Sept. 1774 (OCR).
+
+### L-V3-30
+- claim: Irvine was Black's pupil and later his successor in the chemical chair.
+- class: tie
+- source: Lectures vol. 1, p. 137.
+- type: R
+- quote: "The late ingenious Dr. Irvin, who was my pupil at Glasgow, and afterwards my successor in the chemical chair"
+- translation: —
+- edition opened: leaf 219 OCR
+- note: SEC: Robison succeeded in 1766, Irvine in 1770.
+
+### L-V3-31
+- claim: Cullen made Black his assistant.
+- class: tie
+- source: ROB p. xxii.
+- type: R
+- quote: "his assistant in all his operations"
+- translation: —
+- edition opened: leaf 28 OCR
+- note: none.
+
+### L-V3-32
+- claim: Black asked Cullen whether he learned chemistry only to obstruct him.
+- class: tie
+- source: Black to Cullen, THO p. 49.
+- type: D
+- quote: "Did I learn chemistry from you, only to be a bar to your inquiries?"
+- translation: —
+- edition opened: b21517988_0001 leaf 67 OCR
+- note: none.
+
+### L-V3-33
+- claim: Black succeeded Cullen at Glasgow by Crown nomination.
+- class: tie
+- source: THO p. 72.
+- type: R
+- quote: "Dr Black was nominated by the Crown to succeed Dr Cullen"
+- translation: —
+- edition opened: leaf 90 OCR
+- note: none.
+
+### L-V3-34
+- claim: Cullen died 5 February 1790 at his house in the Mint.
+- class: date
+- source: THO2 (1859) p. 660.
+- type: D (minute quoted)
+- quote: "departed this life at his house in the Mint on the Fifth day of February 1790, aged seventy-nine years and eleven months"
+- translation: —
+- edition opened: 05397553.5833.emory.edu OCR
+- note: birth 15 April 1710 (THO 46) gives 79 years 9 months (`ages.py`).
+
+### L-V3-35
+- claim: Montesquieu was a friend of Black's father and regretted his leaving Bordeaux.
+- class: tie (family, not a chapter tie)
+- source: FER p. 103, footnote.
+- type: D (letter quoted)
+- quote: "Je ne me fais point à l'idée de vous voir quitter Bourdeaux. Je perds le plaisir le plus agréable que j'eusse, qui étoit de vous voir souvent, et de m'oublier avec vous."
+- translation: "I cannot get used to the idea of seeing you leave Bordeaux. I lose the most agreeable pleasure I had, which was to see you often and to forget myself with you." (translation by the agent)
+- edition opened: leaf 521 IMG
+- note: date of the letter not printed.
+
+### L-V3-36
+- claim: Lavoisier wrote to Black as the man who opened the career; Black replied.
+- class: tie (pointer to chapter 7)
+- source: FER p. 106.
+- type: R (letter quoted)
+- quote: "Il est bien juste, Monsieur, que vous soyez un des premiers informés des progrès qui se font dans une carriere que vous avez ouverte, et dans laquelle nous nous regardons tous comme vos disciples."
+- translation: "It is quite right, Sir, that you should be among the first informed of the progress made in a career which you opened, and in which we all regard ourselves as your disciples." (translation by the agent)
+- edition opened: leaf 524 IMG
+- note: date of the letter not printed on the page read.
+
+### L-V3-37
+- claim: Black cited Wilcke's experiments with praise.
+- class: cross-over (judgement in print)
+- source: Lectures vol. 1, Black's text (about line 6072 of the OCR file).
+- type: R
+- quote: "the valuable experiments of Jo. Carl. Wilcke"
+- translation: —
+- edition opened: OCR
+- note: page not identified.
+
+### L-V3-38
+- claim: Fahrenheit made a mixture experiment at Boerhaave's request.
+- class: tie
+- source: Black, Lectures vol. 1, citing Boerhaave, Elementa Chemiae, exp. 20, cor. 11.
+- type: R
+- quote: "the experiment which Fahrenheit made at his desire"
+- translation: —
+- edition opened: OCR
+- note: Boerhaave's Latin to be quoted by the technical agent.
+
+### L-V3-39
+- claim: Fahrenheit set 0 by a mixture of ice, water and sal ammoniac or sea salt; 32 by ice and water; 96 by body heat.
+- class: content of a paper
+- source: Fahrenheit, Phil. Trans. 33 (1724), p. 79; first printing.
+- type: D
+- quote: "primus illorum in infima parte vel initio scalae reperitur, & commixtione glaciei, aquae, & salis Armoniaci vel etiam maritimi acquiritur; huic mixturae si thermometron imponitur, fluidum ejus usque ad gradum, qui zero notatur, descendit."
+- translation: "The first of them is found at the lowest part or beginning of the scale, and is got by a mixture of ice, water and sal ammoniac or also sea salt; if a thermometer is put in this mixture, its fluid descends to the degree marked zero." (translation by the agent)
+- edition opened: jstor-103744 PDF page 4 IMG
+- note: refutes the Danzig 1708–9 zero story as Fahrenheit's own account.
+
+### L-V3-40
+- claim: Richmann was killed on 26 July 1753 (OS) after leaving the Academy meeting.
+- class: date
+- source: "An Account of the Death of Mr. George William Richman", Phil. Trans. 49 (1755), p. 62.
+- type: D
+- quote: "He was attending the usual meeting of the Academy the 26th of July 1753, a little before noon"
+- translation: —
+- edition opened: jstor-104909 PDF page 3 IMG
+- note: NS 6 Aug. 1753 (SEC, not computed from a source).
+
+### L-V3-41
+- claim: Richmann was born 11 July 1711 at Pernau; member 1735, extraordinary professor 1741, ordinary 1745.
+- class: date
+- source: as L-V3-40, p. 69.
+- type: D
+- quote: "He was born the 11th of July, 1711, at Pernau"
+- translation: —
+- edition opened: PDF page 10 IMG
+- note: none.
+
+### L-V3-42
+- claim: Brook Taylor was born at Edmonton on 18 August 1685 and died 29 December 1731.
+- class: date
+- source: Young, life of Taylor, in Contemplatio Philosophica, 1793.
+- type: R
+- quote: "Brook Taylor was born at Edmonton, August 18, 1685"
+- translation: —
+- edition opened: OCR
+- note: "46th year of his age" does not match the dates (`ages.py`).
+
+### L-V3-43
+- claim: Black's friends included Smith, Hume, Ferguson, John Home, Carlyle, Clerk of Eldin, Hutton, Watt, Geddes.
+- class: tie
+- source: FER p. 113; ROB lxix–lxxi.
+- type: R
+- quote: quote not obtained (OCR only)
+- translation: —
+- edition opened: OCR
+- note: each pair needs its own document.
+
+### L-V3-44
+- claim: Robison agreed to edit the lectures in January 1800 and began in May 1800.
+- class: date
+- source: ROB p. x.
+- type: R
+- quote: quote not obtained (OCR only)
+- translation: —
+- edition opened: leaf 16 OCR
+- note: none.
+
+### L-V3-45
+- claim: The Lectures 1803 title page names Robison as editor "from his manuscripts".
+- class: content of a paper
+- source: title page, Lectures vol. 1, 1803.
+- type: D
+- quote: "NOW PUBLISHED FROM HIS MANUSCRIPTS, BY JOHN ROBISON, LLD."
+- translation: —
+- edition opened: b22014366_0003 leaf 7 IMG
+- note: none.
+
+### L-V3-46
+- claim: Essays and Observations vol. 2 is dated 1756 on its title page.
+- class: date
+- source: title page.
+- type: D
+- quote: "Printed by G. HAMILTON and J. BALFOUR, Printers to the University. M,DCC,LVI."
+- translation: —
+- edition opened: essaysobservatio02roya leaf 5 IMG
+- note: THO 51 says the magnesia essay was published in 1755.
+
+---
+
+## Tie events (lives report, section 7)
+
+Format: id | date, place | act | class | source | type | quote | quote status | competing account.
+
+### Black – Cullen
+- **T-C1** | before 1752, Glasgow | Black assistant in Cullen's laboratory | Tie (teaching, employment) | ROB xxii | R | Cullen made Black "his assistant in all his operations" | OCR | FER 103 (IMG) says only that Black became connected with "William Cullen, M.D. then Professor of Medicine at Glasgow".
+- **T-C2** | 9 Dec. 1751, Blamont | John Black writes to Cullen about "your pupil, my son Joseph" | Tie (letter) | THO 48 | D | "your pupil, my son Joseph" | IMG | none.
+- **T-C3** | 1753–1755, Edinburgh | Black's letters to Cullen (10 Feb. 1753; 3 and 15 Jan. 1754; 18 June 1754; Aug. 1755) | Tie (letters) | THO 49–51, 577 ff. | D | "Did I learn chemistry from you, only to be a bar to your inquiries?" | OCR | none.
+- **T-C4** | 1754 | Thesis dedicated to Cullen | Tie | THO 50–51 | D | quote not obtained | — | none.
+- **T-C5** | 1756 | Black refuses to compete for Plummer's chair while it may serve Cullen | Tie | THO 87 | D | "I am absolutely resolved to refuse it, if there is any hopes of its being of any advantage to you" | OCR | none.
+- **T-C6** | 1756, Glasgow | Black succeeds Cullen | Tie (succession) | THO 72; FER 109 | R | "Dr Black was nominated by the Crown to succeed Dr Cullen" | OCR | none.
+- **T-C7** | 1 Nov. 1766, Edinburgh | Black admitted as Cullen's successor in chemistry, same day as Cullen's new chair | Tie | THO 160–161 | R | "on the same day, Dr Black was admitted into the University as his successor in the Professorship of Chemistry" | IMG | FER 110: 17 April 1766.
+- (also 12 Jan. 1790: Black on Cullen's memorial committee, THO2 659–660, OCR, no quote taken.)
+
+### Black – Watt
+- **T-W1** | about 1757–1764, Glasgow College | Watt fits instruments for the M'Farlane Observatory, repairs the Newcomen model, applies Black's theory of ebullition | Tie | ROB xliii | R | "then employed in fitting up the instruments in the M'Farlane Observatory ... a model of Newcomen's steam-engine ... the theory of ebullition, which he had just learned from Dr. Black" | IMG | WAT 1814 denies that he heard Black's lectures (Robison p. viii: "He had already heard two courses").
+- **T-W2** | summer 1764 | Watt tells Black of the tea-kettle experiment; Black explains latent heat | Tie | WAT note at p. 116 | R | Black "then explained to me his doctrine of latent heat" | OCR | none.
+- **T-W3** | 1764/65 | Steam latent heat measured with Watt "not less than 850" | Tie (joint work) | ROB xlv | R | "not less than 850" | OCR | 810 and 800 at ROB xliii.
+- **T-W4** | Black's lectures (printed 1803) | Black claims he suggested Watt's improvements | Tie, claim of one side | ROB 184 | R | "by suggesting to my friend Mr. Watt of Birmingham, then of Glasgow, his improvements on this powerful engine" | IMG | WAT 1814: "I never did, nor could, consider my improvements as originating in those communications".
+- **T-W5** | 15 Feb. 1783 | Black writes to Watt to assert Watt's sole right | Tie (letter) | WAT (quoted) | D | "to assert clearly and fully your sole right to the honour of the improvements of the Steam-Engine" | OCR | none.
+- **T-W6** | 1796 or 1797 | Black's written testimony at a trial | Tie | WAT | R | "Mr Watt was the sole inventor of the capital improvement" | OCR (garbled) | none.
+- **T-W7** | after 1774 | "close and philosophical correspondence" Edinburgh–Birmingham | Tie (letters) | ROB lxxi | R | "Mr. Watt was now at a distance, in Birmingham; but they kept up a close and philosophical correspondence" | OCR | none.
+- Money (loan): **no document found**. 1780 letter: **not found**.
+
+### Black – Robison
+- **T-R1** | about 1762–1766, Glasgow | Robison Black's scholar | Tie | ROB viii | R | "When I returned to Glasgow, after four years absence, I became Dr. Black's scholar" | IMG
+- **T-R2** | 1766 | Black recommends Robison as his successor | Tie | ROB viii | R | "When Dr. Black was removed to Edinburgh in 1766, he recommended me to the University of Glasgow as his successor in the chemical lectureship" | IMG
+- **T-R3** | 1774–1799, Edinburgh | Colleagues; Robison edits the lectures 1800–1803 | Tie; use of work | ROB viii, x | R | "I became Dr. Black's colleague in 1774" | IMG
+
+### Black – Irvine
+- **T-I1** | 9 Oct. 1764 | Joint steam measurement | Tie (joint work) | ROB 171 | R | "with the assistance of Mr. Irvin, on the 9th of October 1764" | OCR
+- **T-I2** | Glasgow | Pupil and successor; experiments at Black's desire | Tie | ROB 137 | R | "The late ingenious Dr. Irvin, who was my pupil at Glasgow, and afterwards my successor in the chemical chair" | OCR
+
+### Other ties found
+- **T-RW1** Robison – Watt | before 1758 and 1790s | Knew Watt at Glasgow; witness for Watt in London | Tie | PLA; WAT | R | quote not obtained (OCR passage not copied word for word) | OCR
+- **T-L1** Black – Lavoisier (pointer to chapter 7 only) | letter of Lavoisier and Black's reply in *Annales de Chimie* | Tie (letters) | FER 106, 112 | R | "Il est bien juste, Monsieur, que vous soyez un des premiers informés des progrès qui se font dans une carriere que vous avez ouverte, et dans laquelle nous nous regardons tous comme vos disciples." Translation: "It is quite right, Sir, that you should be among the first informed of the progress made in a career which you opened, and in which we all regard ourselves as your disciples" (translation by the agent) | IMG
+- **T-FB1** Fahrenheit – Boerhaave | before 1732 | Mixtures of water, and of quicksilver and water, made at Boerhaave's request | Tie (joint work), reported by Black from Boerhaave's text | ROB (Black), about line 6072 of the OCR | R | "the experiment which Fahrenheit made at his desire" | OCR | Boerhaave's Latin not opened by this agent (technical agent). Letters Fahrenheit–Boerhaave (Cohen, 20th c.): SEC only.
+
+### No tie found
+- **Black – Wilcke**: Black cites "the valuable experiments of Jo. Carl. Wilcke" (ROB, OCR) = judgement in print / use of work. No letter found. Searched ROB, FER.
+- **Richmann – Krafft**: RIC (1755) does not name Krafft. Nothing else opened.
+- **Martine – ?**: Leiden MD 1725 under Boerhaave's faculty (SEC); no document of contact. Searched: Wikipedia, Commons.
+- **Bernoulli – ?**: no chapter person in St Petersburg with him (he left 1733; Richmann member 1735, RIC 69). Searched: RIC, Wikipedia.
+- **Newton – any**: none (section 4).
+- **Black – Taylor**: ROB xxxix (IMG) states that Black did not then know Taylor's work (paraphrase). No tie.
+
+---
+

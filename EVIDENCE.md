@@ -15552,3 +15552,3959 @@ List public-domain images that the chapter can show: Papin (each portrait said t
 10. Usual stories that you tested and could not support (examples to test: "boatmen at Münden smashed Papin's boat"; "Papin died poor in London in 1712"; "Newcomen copied Papin"; "Savery stole the idea from the Marquis of Worcester"; "Newcomen corresponded with Hooke").
 11. Not found. 12. Sites and tools.
 
+# PART 8. Step 6 reports for chapter 3 (sixteenth session, 2026-12-11)
+
+Copied by `code/ch03/ch03_copy_step6.py`, word for word, from `.ignore/step6/ch03/`. Four agents (opus) wrote them.
+
+## REPORT 8.1 Black (1754, 1756, Lectures 1803, letter of 1780, Enquiry 1770, Wilcke 1772, Irvine) (agent `s6-black`, file `ch03-black.md`)
+
+STATUS: COMPLETE
+
+# ch03-black: Black 1756; Black's Lectures 1803 (ed. Robison); Black to Watt 1780; Enquiry 1770; Wilcke 1772; Irvine 1805
+
+Agent: s6-black. Date of work: 2026-12-11. Ledger prefix L-B3-.
+- Script: `~/AppData/Local/Temp/claude/s/992101074435/scratchpad/s6/black/py/recompute.py` (exact fractions; output in `py/recompute_out.txt`).
+- Image helper: `py/pair.py` (PIL, two page images side by side).
+- Downloads: `dl/` (texts, metadata, page-number files) and `img/` (page images).
+
+Weights:
+- Black 1756 and the 1754 thesis use oz, dr (dram/drachm), scruple and grain. The page does not define them.
+- The script uses 1 oz = 8 dr, 1 dr = 3 scr, 1 scr = 20 gr (apothecary series). Source of this conversion in the opened documents: not found.
+- Every printed sum closes with this conversion. Example, p. 177: 28 gr = "One scruple ... and eight grains". Example, p. 195: 120 − 52 = 68 gr = "one dram and eight grains".
+- Black 1756 does not say troy or avoirdupois. Lectures p. 171 says "avoirdupois" for the Irvin measures only.
+
+---
+
+## 1. Summary for the main agent
+
+**Black 1756.** Essays and Observations, Physical and Literary, vol. II, Art. VIII, pp. 157–225. First printing. IMG on pp. 157, 168–179, 194–199, 210–211, 220–221 and 224–225; the other pages are OCR.
+- pp. 157–168: magnesia alba, how it is made, and its salts. Hoffman is cited (use of work).
+- pp. 168–171: the attraction of magnesia for acids, and Geoffroy's table. Alston repeated an experiment (tie, p. 171).
+- pp. 172–174: calcination: 1 oz → 3 dr 1 scr, "lost 7/12". The lost matter is "mostly air" (p. 174).
+- pp. 175–179: the cycle followed with the balance: 2 dr → 2 scr 12 gr → dissolved and precipitated → 1 dr 50 gr.
+  - p. 177: the balance with the Florentine flask.
+  - Hales: use of work. Homberg: judgement in print.
+- pp. 191–199: five propositions on lime. Chalk weighings on pp. 194–196. "fixed air, and perhaps very improperly" (p. 199).
+- pp. 200–221: caustic alkali and more weighings. IMG on pp. 210–211 and 220–221; the other pages are OCR.
+- pp. 224–225: a new column for Geoffroy's table (IMG).
+
+**Lectures 1803, vol. 1.** First printing, edited by John Robison.
+- Preface pp. xxxvi–xliii (IMG): December 1761; 23 April 1762; 28 March 1760; the 1761 lectures; summer 1764; Watt.
+- pp. 77–82 (IMG on pp. 79–81): quantity of heat against intensity; mercury and water; "capacity".
+- pp. 120–125 (IMG on pp. 122–125): the ice ball gives 139 or 140; the mixing experiment gives 143.
+- pp. 155–158 (IMG on pp. 157–158): steam gives 810, 830 and 750. The name "LATENT HEAT".
+- pp. 171–173 (IMG): Irvin's distillation of 9 Oct. 1764 gives 739, 774 and 750. Watt gets 825.
+- Notes pp. 503–507 (IMG on pp. 506–507): Robison on capacity, the formula, Wilcke in 1771, and Irvine.
+
+**Black to Watt, 15 March 1780.** Muirhead 1854, vol. 2, pp. 118–120 (a reprint of a letter; IMG).
+- Black taught latent heat from 1757-58 or 1758-59.
+- The letter lists the witnesses by year.
+
+**Enquiry 1770.** Anonymous, London, J. Nourse. First printing. IMG on pp. 40–43 and 48–49.
+- The preface credits Black.
+- Ice: 23 half-hours and 7° each half-hour, "upwards of 140".
+- Steam: water at 54°, 5 × 158 = 790.
+
+**Wilcke.** German translation by Kästner: Abhandlungen vol. 34, for the year 1772, printed 1776, pp. 93–116. IMG on pp. 93–104.
+- Snow takes 72 Swedish degrees.
+- His rule: (m·c − 72n)/(m+n).
+- Black is not named.
+
+**Irvine 1805.** IMG on pp. 47 and 107.
+- Black styled the 140 degrees "latent heat".
+- The absolute zero is 1260° below 32°.
+
+**Flags**
+- F1. Step 5 row P2.R1 is wrong.
+  - The row says "120 grains to 52 grains, a loss of 7/12".
+  - 7/12 is the printed loss of the 1 oz experiment (p. 172: 480 → 200 gr).
+  - The 2 dr experiment (pp. 175–176) loses 68/120 = 17/30. Black prints no fraction for it.
+- F2. The ice experiment differs between the two prints.
+  - Lectures p. 122: 21 half-hours (10½ h). 7 × 21 = 147, minus 8 = 139 or 140.
+  - Enquiry 1770 p. 42: "11 1-half hours" (23 half-hours), "about 7 degrees" each half-hour, "upwards of 140".
+  - 23 × 7 = 161. The Enquiry does not show a subtraction.
+- F3. The first steam figures differ.
+  - Lectures p. 157: start at 50°, boiling after 4 min, all gone 20 min later. 162/4 × 20 = 810.
+  - Enquiry p. 49: start at 54°, a rise of 158 in 4 min, "5 times 158, or 790".
+- F4. The latent heat of fusion has three values in one volume.
+  - Preface pp. xxxvi–xxxviii: "somewhat more than 140", then "145" two times.
+  - p. 122: "139 or 140".
+  - pp. 124–125: 143.
+- F5. The steam values in Lectures 1803:
+  - 810: Black's first figure (p. 158).
+  - 830 and 750: Experiments 2 and 3.
+  - 739 and 774: Irvin, 1764 (p. 172).
+  - 750: the time method (p. 173).
+  - 825: Watt (p. 173).
+  - 810 and 800: the preface (p. xliii).
+  - The preface figure "not less than 850" (step 5 row P5.R3) was seen only in the OCR, not on an image.
+- F6. The three dates of the Glasgow club paper agree only in part.
+  - Black's note (p. 125): "in the year 1762".
+  - Robison (p. xxxviii): "April 23. 1762, as appears by the registers".
+  - Black's letter of 1780: "about that time, or soon after" the winter that followed 1760-61.
+- F7. Wilcke's volume number is not confirmed.
+  - The task says "Handlingar vol. 33, 1772". This is not confirmed.
+  - The German translation is vol. 34 ("Vier und dreyßigster Band") for the year 1772, printed 1776.
+  - Robison cites "Swed. Trans. vol. 35. p. 93" and a reading "in 1771".
+  - Watt (letter of 9 March 1780) gives the date of Wilcke's publication as 1772.
+  - The Swedish original was not found.
+- F8. Black's thesis of 1754 (OCR) already holds the calcination weighings.
+  - Exper. XIII: 1 oz → 3 dr 1 scr.
+  - Exper. XXI: 2 dr → 2 scr 12 gr → 1 dr 50 gr.
+  - Thus Black 1756 is not the first print of these weights.
+- F9. The author of the Enquiry 1770 was not found. The item has no attribution, and its archive.org metadata has none.
+- F10. Step 5 P2 says "read 1755". Black 1756 p. 157 has only the footnote "* June 5. 1755." (IMG). The page does not say that this is the date of reading.
+
+---
+
+## 2. Head of each source
+
+| Item | Title as printed | Where | Pages seen | Dates as printed | Scan; leaf rule |
+|---|---|---|---|---|---|
+| Black 1756 | "Experiments upon Magnesia alba, Quick-lime, and some other Alcaline Substances" (Art. VIII; title from contents, OCR) | Essays and Observations, Physical and Literary. Read before a Society in Edinburgh, and published by them. Volume II. Edinburgh: G. Hamilton and J. Balfour, 1756 (REC metadata) | p. 157 (first, IMG) to p. 225 (last, IMG; catchword "Art."); Art. IX (Lind) starts p. 226 (contents, OCR) | footnote p. 157 "* June 5. 1755." (IMG); printed 1756 (REC) | https://archive.org/details/essaysobservatio00phil ; leaf = page + 22 (tested p. 157 = leaf 179; also pp. 168–225, IMG) |
+| Black 1754 thesis | "Dissertatio medica inauguralis, de humore acido a cibis orto, et magnesia alba" | Edinburgi: apud G. Hamilton et J. Balfour, M.DCC.LIV (OCR of title leaf) | head, Exper. XIII and XXI (OCR) | "Ad diem 11 Junii" (OCR) | https://archive.org/details/b30353816 ; leaf rule not tested |
+| Lectures 1803 vol. 1 | "Lectures on the Elements of Chemistry, delivered in the University of Edinburgh" | Edinburgh: Mundell and Son, for Longman and Rees, London, and W. Creech, Edinburgh, 1803 (REC) | preface xxxvi–xliii; pp. 79–81, 122–125, 157–158, 171–173, 506–507 (IMG) | 1803 (REC) | https://archive.org/details/b22014366_0003 ; leaf = page + 82 (tested p. 79 = leaf 161, p. 122 = 204, p. 157 = 239, p. 171 = 253, p. 506 = 588); preface leaf = roman value + 6 (p. xxxvi = leaf 42, tested) |
+| Black to Watt | "[179.] Dr. Black to Mr. Watt. Edinburgh, 15th March, 1780." | J. P. Muirhead, The Origin and Progress of the Mechanical Inventions of James Watt, vol. II, Extracts from Correspondence, London: John Murray, 1854 (REC). Reprint; manuscript not opened | pp. 118–120 (IMG) | 15 March 1780 (IMG) | https://archive.org/details/india.history.resource.111621 (files 111621_*); leaf = page + 33 (p. 118 = leaf 151, IMG) |
+| Enquiry 1770 | "An Enquiry into the General Effects of Heat; with Observations on the Theories of Mixture. In two parts" (REC; title page OCR) | London, printed for J. Nourse ... MDCCLXX (OCR); anonymous | pp. 40–43, 48–49 (IMG); preface (OCR) | 1770 | https://archive.org/details/bim_eighteenth-century_an-enquiry-into-the-gene_1770 ; leaf = page + 13 (tested pp. 40–43, 48–49) |
+| Wilcke 1772 (German) | "I. Von des Schnees Kälte beym Schmelzen" (IMG p. 93) | Der Königl. Schwedischen Akademie der Wissenschaften Abhandlungen ... auf das Jahr 1772. Aus dem Schwedischen übersetzt von Abraham Gotthelf Kästner. Vier und dreyßigster Band (REC; printed 1776). Reprint in translation | p. 93 (first, IMG) to p. 104 (IMG); end p. 116 (OCR) | year 1772 (title of the volume); printed 1776 (REC) | https://archive.org/details/dlibra.bibliotekaelblaska.pl.010547-34_300.211284067 ; leaf = page + 11 (p. 93 = leaf 104, IMG) |
+| Irvine 1805 | "Essays, chiefly on chemical subjects" | London: J. Mawman, 1805 (REC); William Irvine and William Irvine jun. | pp. 47, 107 (IMG); pp. 48, 106, 122 (OCR) | 1805 (REC) | https://archive.org/details/essayschieflyon00irvigoog ; p. 47 = leaf 88, p. 107 = leaf 146 (offset not constant; Google scan) |
+| Black 1775 | "The supposed Effect of boiling upon Water, in disposing it to freeze more readily, ascertained by Experiments. By Joseph Black ... in a Letter to Sir John Pringle" | Phil. Trans. vol. 65 (1775), Art. XIII, from p. 124 (OCR) | OCR only | "Edinburgh, Feb. 11, 1775"; "Read Feb. 23" (OCR) | https://archive.org/details/jstor-106184 (file 106184_djvu.txt) |
+| Black's 1779 letter in Hutchins 1783 | "Dr. Black's Letter referred to above" | in Thomas Hutchins, "Experiments for ascertaining the Point of Mercurial Congelation", Phil. Trans. vol. 73 (1783), starred pages (OCR "*305", "*306") | OCR only | "Edinburgh, [?]th Oct. 1779" (OCR "£th 03. 1779"; the day cannot be read) | https://archive.org/details/jstor-106495 |
+
+---
+
+## 3. Symbol tables
+
+**Lectures 1803, the ice experiments (pp. 122–124)**
+
+| Symbol or term | Meaning in the text | Unit | Page |
+|---|---|---|---|
+| "degrees" | degrees of the thermometer, Fahrenheit's scale | °F | 120–122 |
+| "40-33×21" (bar over 40-33) | (40 − 33) × 21 | degrees | 122 |
+| "half-drachms" | the weight unit Black uses to count the masses | ½ dr = 30 gr | 124 |
+| 119, 135, 254, 16, 143, 262 | the ice, the hot water, the mixture, the glass, the warm matter, the whole | half-drachms | 124 |
+| 158 | excess of heat of the warm water over the ice (190 − 32) | degrees | 124 |
+
+**Robison's note (p. 506)**
+
+| Symbol | Meaning in the text | Page |
+|---|---|---|
+| W | "the quantity of the water" | 506 |
+| w | its temperature | 506 |
+| B | "the quantity of the other body" | 506 |
+| b | its temperature | 506 |
+| m | "temperature of the mixture" | 506 |
+| capacity of B | $\frac{W\times(m-w)}{B\times(b-m)}$ (water colder); $\frac{W\times(w-m)}{B\times(m-b)}$ (water hotter) | 506 |
+
+**Wilcke, German (pp. 93, 102)**
+
+| Symbol | Meaning in the words of the translation | Unit | Page |
+|---|---|---|---|
+| m, M | "die Massen" of the two waters (Richmann's rule) | weight | 93 |
+| c, C | "die Zahlen der Grade ihrer Wärme" | Swedish degrees, 0 at the ice point, 100 at boiling (p. 95) | 93 |
+| m (p. 102) | "die Masse, oder das Gewicht des Wassers" | weight | 102 |
+| c (p. 102) | "desselben Wärme nach dem Thermometer" | Swedish degrees | 102 |
+| n | "die Schneemasse" | weight | 102 |
+| 72 | the degrees that the snow takes ("die rechte Einheit") | Swedish degrees | 101–102 |
+| Loth, Pf. | Loth and Pfund ("1 Pf." with 4 Loth of snow; "2 Pf. Wasser, oder 64 Loth"), thus 32 Loth = 1 Pf. | weight | 98 |
+
+---
+
+## 4. Page maps
+
+### 4a. Black 1756
+
+p. 157 (leaf 179) IMG
+- does: opens Art. VIII on magnesia alba.
+- names:
+  - Hoffman ("Hoff. op. T. iv. p. 479"): use of work.
+  - The preamble refers to the article before it (Cullen's, Art. VII): use of work.
+- number: the footnote "* June 5. 1755." No word on the page says what the date marks.
+
+pp. 168–169 (leaves 190–191) IMG
+- does: Black looks for the place of magnesia in "Mr. *Geoffroy*'s table of elective attractions" (Geoffroy: use of work).
+- data: "THREE drams of *magnesia* in fine powder, an ounce of salt ammoniac, and six ounces of water were mixed together, and digested six days in a retort".
+- number: "The *magnesia* which had remained in the retort, when well washed and dried, weighed two scruples and fifteen grains" (= 55 gr).
+
+pp. 170–171 (leaves 192–193) IMG
+- data: "TWENTY seven grains of *magnesia* in fine powder were mixed with eighteen ounces of lime-water ... four days".
+- number: "The powder, after being perfectly well dried, weighed thirty seven grains."
+- names: "Dr. *Alston*, who has obliged the world with many curious and useful discoveries on the subject of quick-lime, having had occasion to repeat it, I learned from him that heat is not necessary".
+  - Class: tie. Black learned this from Alston; the page does not say whether in talk or by letter.
+
+p. 172 (leaf 194) IMG
+- does: calcination. "An ounce of magnesia" in a fire "sufficient to melt copper" for about an hour. It "weighed three drams and one scruple, or had lost 7/12 of its former weight".
+- number: printed 7/12. Inputs 480 gr and 200 gr. Computed (480 − 200)/480 = 7/12. Agrees.
+
+p. 173 (leaf 195) IMG
+- number: 1 dr of calcined magnesia with 1 oz of water "gained ten grains".
+- number: the distillation of 3 oz gave "only five drams of a whitish water".
+
+p. 174 (leaf 196) IMG
+- number: the residue "weighed an ounce, three drams, and thirty grains, or had lost more than the half of its weight".
+  - The start was 3 oz (from the text before).
+  - Computed loss 750/1440 = 25/48 = 0.52. Agrees with "more than the half".
+- inference: "We may therefore safely conclude, that the volatile matter, lost in the calcination of *magnesia*, is mostly air".
+
+pp. 175–176 (leaves 197–198) IMG
+- number: "Two drams of *magnesia* were calcined ... reduced to two scruples and twelve grains".
+  - 120 → 52 gr. Loss 68/120 = 17/30. No fraction is printed.
+- number: the calcined magnesia was dissolved in spirit of vitriol and thrown down by an alkali. It "weighed one dram and fifty grains" (110 gr) and had "acquired besides an addition of weight nearly equal to what had been lost in the fire".
+- gap: 110 gr against 120 gr is 10 gr short. Black explains the shortfall on p. 179; he does not measure it.
+- names: "for Dr. *Hales* has clearly proved, that alkaline salts contain a large quantity of fixed air". Class: use of work.
+
+p. 177 (leaf 199) IMG
+- does: the balance with the Florentine flask.
+  - 2 dr of fixed alkaline salt and 1 oz of water.
+  - The flask with its contents: 2 oz 2 dr.
+  - Acid used: 2 dr 2 scr 3 gr.
+  - After the reaction: 2 oz 4 dr 15 gr.
+  - "One scruple, therefore, and eight grains were lost".
+- eq. [p177-a]: loss = (flask + salt + water) + acid − (final weight).
+- number: 1080 + 163 − 1215 = 28 gr = 1 scr 8 gr. Agrees.
+
+pp. 178–179 (leaves 200–201) IMG
+- number: 2 dr of magnesia were dissolved by 4 dr 1 scr 7 gr of acid and lost 1 scr 16 gr (36/120 = 3/10).
+- number: calcined magnesia: 2 dr → 2 scr 12 gr. It took 4 dr 1 scr 2 gr of acid, and "no weight was lost".
+- names: Homberg. Black says that his estimate is "not accurate". Class: judgement in print.
+- "The rest is air."
+
+pp. 194–195 (leaves 216–217) IMG
+- does: "I therefore engaged myself in a set of trials ... I have never mentioned any without satisfying myself of their truth by experiment".
+- number: "I saturated two drams of chalk with diluted spirit of salt ... Seven drams and one grain of the acid finished the dissolution, and the chalk lost two scruples and eight grains of air." (48/120 = 2/5.)
+- number: "Two drams of chalk were converted into a perfect quick-lime, and lost two scruples and twelve grains in the fire." Then: "Six drams, two scruples and fourteen grains of the acid finished the saturation without any sensible effervescence or loss of weight."
+- inference: "no air is separated from quick-lime by an acid, and that chalk saturates nearly the same quantity of acid after it is converted into quick-lime as before."
+- number: "A piece of perfect quick-lime made from two drams of chalk, and which weighed one dram and eight grains". 120 − 52 = 68 gr. Agrees with the loss of 2 scr 12 gr.
+- names: footnote "* Hoff. Op. T. iv. p. 480." (use of work).
+
+pp. 196–197 (leaves 218–219) IMG
+- number: the lime powder, after the alkali, "dried, weighed one dram and fifty eight grains". This is 118 gr; the lime started at 1 dr 8 gr = 68 gr.
+- number: "A dram of pure salt of tartar was dissolved in fourteen pounds of lime-water, and the powder thereby precipitated ... weighed one and fifty grains." The words are as printed: "one and fifty grains" = 51 gr.
+- number: 8 gr of quick-lime in 2 dr of distilled water, then in 18 oz of distilled water.
+  - The sediment weighed "as nearly as I could guess, one third of a grain".
+  - The water gave "twelve grains of precipitate" with salt of tartar.
+  - In repeats the sediment was sometimes less, and sometimes amounted "to half a grain".
+
+pp. 198–199 (leaves 220–221) IMG
+- does: an air-pump test of 4 oz of strong lime-water against 4 oz of common water. The air "arose from each in nearly the same quantity".
+- definition (rule C): "To this I have given the name of fixed air, and perhaps very improperly; but I thought it better to use a word already familiar in philosophy, than to invent a new name, before we be more fully acquainted with the nature and properties of this substance".
+- method: the chalk was burnt "with the fiercest fire of a Black-smith's forge, for half an hour" in a crucible "of the *Austrian* kind".
+
+pp. 210–211 (leaves 232–233) IMG
+- names: "we learn from Dr. *Hales*, that the bodies of this class contain a large quantity of fixed air" (use of work).
+
+pp. 220–221 (leaves 242–243) IMG
+- number: the dried magnesia "weighed a dram and fifty eight grains" (p. 220).
+- data: "two drams of magnesia in the marine acid", then "thirty grains of strong quick-lime" (p. 221).
+- inference: "We must therefore acknowledge a stronger attraction between the calcarious earths and acids than between these and magnesia".
+
+pp. 224–225 (leaves 246–247) IMG
+- does: a new column for Geoffroy's table, "where the alkaline substances are all considered as in their pure state and free of fixed air."
+- table, as printed:
+
+| Acids. | Fixed air. |
+|---|---|
+| Fixed alkali, | Calcarious earth. |
+| Calcarious earth, | Fixed alkali. |
+| Volatile alkali and magnesia, | Magnesia. |
+| * * * * * * | Volatile alkali. |
+| | * * * * |
+
+- p. 225: "At the foot of the first column several of the metals might follow, and after these the earth of alum; but as I don't know what number of the metals should precede that earth, I have left it to be determined by further experience."
+- p. 225: "The volatile alkali and magnesia are placed in the same line of this column; because their force of attraction seems pretty equal."
+
+Other pages: OCR only. Each named person is a use of work. These pages were not compared with the images.
+- p. 166: footnote to Marggraf, Mém. Berlin 1750 p. 144.
+- p. 180: aurum fulminans.
+- p. 187: Margraaf, 8 oz of osteocolla.
+- pp. 200–202: lye; "nearly as six to five".
+- p. 208: Margraaf, Mém. Berlin 1746 p. 87.
+- p. 217: "Boerh. Operat. Chem. process LXXVI".
+- p. 219: 24 gr of magnesia "lost about the half of its weight".
+
+### 4b. Lectures 1803 vol. 1
+
+p. xxxvi (leaf 42) IMG
+- does: Black's plan: "Black hoped to do this by comparing the time of raising a pound of water one degree in its temperature, with the time required for melting a pound of ice, both being supposed to receive the heat equally fast."
+- assumption, stated: an equal rate of heat inflow ("both being supposed to receive the heat equally fast").
+- date: "he waited with impatience for the winter; and in December 1761, he made the decisive experiment, in a large hall adjoining to his college rooms".
+- number: "as much heat as would have raised the water somewhat more than 140 degrees in its temperature."
+
+p. xxxvii (leaf 43) IMG
+- priority: "Yet, before Dr. Black, no person seems to have made them. Fahrenheit, Boerhaave, Mairan, De Luc, and all the inquisitive meteorologists of the two preceding centuries ... never mention having had such a thought; nor is a trace of it to be seen in the laborious collections of that unwearied compiler, Professor Muschenbroeck. It is the undivided property of my ingenious and acute preceptor."
+  - Robison on these names: judgement in print.
+- number: "no indication of the presence of these 145 degrees of heat in the water."
+- definition: "Dr. Black therefore said that the heat is *concealed* in the water—*latet*; and he briefly expressed this *fact*, by calling it concealed or *latent heat*."
+
+p. xxxviii (leaf 44) IMG
+- date: "read it to a literary society which met every Friday in the Faculty-room of the college ... This was done April 23. 1762, as appears by the registers of the society."
+- number: "amounting to 145 degrees, which emerges from every particle of water as it freezes".
+
+p. xxxix (leaf 45) IMG
+- date: Black's thermometer-scale results: "read an account of their result in the literary society above mentioned, on the 28th of March 1760."
+- names: "Dr. Black did not know, at that time, that the celebrated mathematician, Dr. Brooke Taylor ... had had the same doubts respecting the thermometric scale, and had examined it by the very same experiments."
+  - Robison on Taylor: judgement in print. No tie.
+
+p. xl (leaf 46) IMG
+- names: "Mr. De Luc entertained similar suspicions"; the same doubts "had occurred long before to Brooke Taylor, and to Rhenaldini" (judgement in print).
+
+p. xli (leaf 47) IMG
+- date: "he taught this doctrine in his lectures in 1761, before he had made a single experiment on the subject".
+- source named by Robison: "I have some notes taken in the class this session, by a nobleman eminent for his science and learning".
+
+p. xlii (leaf 48) IMG
+- date: the precise quantity of the heat latent in steam was not found "till the summer of 1764".
+- number: water from "about 50°" to "(212°)": "the same fire must be applied five times as long, in order to convert it ...
+
+p. xliii (leaf 49) IMG
+- ... all into steam. Hence he might infer that the steam had carried off 810 degrees of heat."
+- "a pound of water passing along the worm of a still in the form of steam, communicated 20 degrees of heat to 40 pounds of water in the worm tub. Hence he inferred that the steam had given out 800 degrees of heat."
+- number: (212 − 50) × 5 = 810; 20 × 40 = 800. Both agree.
+- names: "Mr. James Watt, then employed in fitting up the instruments in the M'Farlane Observatory of the University ... a model of Newcomen's steam-engine, belonging to the Natural Philosophy Class ... the theory of ebullition, which he had just learned from Dr. Black."
+  - Class: tie (teaching).
+
+p. 79 (leaf 161) IMG
+- date: "But very soon after I began to think on this subject, (anno 1760) I perceived that this opinion was a mistake".
+- names:
+  - "the Comment. de Rebus in Medicina Gestis, vol. 21, and vol. 26, containing the valuable experiments of Jo. Carl. Wilcke, extracted from the Swedish Transactions."
+  - "Also experiments of Professor Godolin [sic], in the Nova Acta Reg. Societ. Upsalensis, tom. 5."
+  - Wilcke and Gadolin: judgement in print.
+  - "This opinion was first suggested to me by an experiment described by Dr. Boerhaave (Boerhaave Elementa Chemiæ, exp. 20, cor. 11.)". Boerhaave and Fahrenheit: use of work.
+- number: quicksilver "has more than 13 times the density of water", but acts like "only two-thirds of its bulk".
+
+p. 80 (leaf 162) IMG
+- does: an example in numbers.
+  - Water at 100 and an equal measure of quicksilver at 150 give a mixture that "turns out 120 degrees only, instead of 125".
+  - "The quicksilver, therefore, is become less warm by 30 degrees, while the water has become warmer by 20 degrees only".
+  - With water as the warmer mass, the mixture gives 130.
+  - "if we take three measures of quicksilver to two of water", the mixture gives "125 degrees".
+- eq. [p80-a]: heat lost by the mercury = heat gained by the water. Stated: "the quantity of heat which the water has gained is the very same quantity which the quicksilver has lost".
+- step: (capacity of a measure of mercury)/(capacity of a measure of water) = 20/30 = 2/3. Thus 3 measures × 2/3 = 2. Follows.
+- assumptions:
+  - Heat is conserved in mixing (stated in the quote above).
+  - The capacities do not change with temperature (not stated).
+
+p. 81 (leaf 163) IMG
+- definition: "Quicksilver, therefore, has less *capacity* for the matter of heat than water (if I may be allowed to use this expression) has; it requires a smaller quantity of it to raise its temperature by the same number of degrees."
+- judgement in print on Boerhaave: "he concludes that it is distributed in proportion to the space occupied by each body; a conclusion contradicted by this very experiment. Yet Muschenbroeck has followed him in this opinion."
+- names: "Dr. Martin (Essay on the Heating and Cooling of Bodies)".
+  - Martine found the quicksilver "warmed by the fire much faster than the water, almost twice as fast".
+  - The old expectation was "the proportion of 13 or 14 to one".
+  - Class: use of work.
+
+pp. 122–123 (leaves 204–205) IMG
+- does: the end of the ice-ball experiment; the start of the mixing experiment.
+- eq. [p122-a]: heat to the ice glass = 21 × (heat to the water glass in the first half-hour).
+- quote: "The whole quantity of heat, therefore, received by the ice-glass during the 21 half-hours, was 21 times the quantity received by the water-glass during the single half-hour. It was, therefore, a quantity of heat, which, had it been added to liquid water, would have made it warmer by 40−33×21, or 7×21, or 147 degrees. No part of this heat, however, appeared in the ice-water, except 8 degrees; the remaining 139 or 140 degrees had been absorbed by the melting ice, and were concealed in the water into which it was changed."
+- assumption, stated: the ice "was receiving the heat, or matter of heat, with the same celerity (very nearly) with which the water-glass received it, during the single half-hour in the first part of the experiment". The decrease of the rate "was much more slow, and corresponded to the whole time".
+- gap:
+  - The equal masses of ice and water come from p. 120 (OCR, "5 oz").
+  - The rate in the ice glass is assumed equal to the rate of the first half-hour of the water glass. Black argues that both rates decrease; the equality is not measured.
+- number: 7 × 21 = 147; 147 − 8 = 139. Agrees.
+- p. 123: the hot water was "just 190 degrees". The ice was "all melted in a few seconds". The mixture was "53 degrees".
+
+pp. 124–125 (leaves 206–207) IMG
+- data: "The weight of the ice, when put into the hot water, was seven ounces three drachms and a-half. The weight of the glass, with the whole mixture in it, was sixteen ounces, seven drachms, and seven grains. The weight of the glass alone was nearly one ounce."
+- table:
+
+| item | half-drachms |
+|---|---|
+| Thus the weight of the ice was | 119 |
+| —— Hot water | 135 |
+| —— Mixture | 254 |
+| —— Glass alone | 16 |
+
+- check:
+  - The ice: 7 oz 3½ dr = 59½ dr = 119 half-dr.
+  - The mixture with the glass: 16 oz 7 dr 7 gr = 270 7/30 half-dr. Minus the glass (16) = 254. Black: "we may overlook quantities less than half a drachm, or thirty grains".
+  - 119 + 135 = 254. Agrees.
+- assumption: "sixteen parts of hot glass have no more power in heating cold bodies, than eight parts of equally hot water". It comes from "other experiments" that are not shown. Thus 135 + 8 = 143.
+- eq. [p124-a]: expected rise = 158 × 143 / 262. The text: "the excess of heat in the warm water, multiplied by 143 ... and divided by 262, the quantity of the whole, which gives 86".
+- number: printed 86. Computed 11297/131 = 86.24.
+- eq. [p124-b]:
+  - Found: 21 (53 − 32).
+  - Lost: 86 − 21 = 65 degrees for the whole 262.
+  - For the ice alone, this heat "would be sufficient for increasing, by 143 degrees, the heat of a quantity of water, equal in weight to the ice alone".
+  - Computed 65 × 262/119 = 143.11. Agrees.
+- quote, p. 124, as printed: "the temperature of the mixture should have been 158, viz. the excess of heat in the warm water, multiplied by 143, ... divided by 262 ... which gives 86." The words say "158"; the sense is that the mixture should have been 86 degrees above melting ice.
+- footnote, p. 125, in the first person: "* These two experiments, and the reasoning which accompanies them, were read by me in the Philosophical Club, or Society of Professors and others in the University of Glasgow, in the year 1762, and have been described and explained in my lectures, there, and in Edinburgh, every year since."
+- p. 125: the two results agree; "the difference is not greater than what may be expected in similar experiments, and might arise from the accident of the central parts of the mass of ice being colder than the surface, by one or two degrees."
+- p. 125: ice in "an equal quantity of water, heated to the temperature 176" gives water "no hotter than water just ready to freeze". 176 − 32 = 144.
+
+pp. 157–158 (leaves 239–240) IMG
+- definition: "In both cases, considered as the cause of warmth, we do not perceive its presence: it is concealed, or latent, and I gave it the name of LATENT HEAT."
+- names: "a practical distiller" (no name).
+- Exp. 1st: tin-plate vessels "about 4 or 5 inches diameter", water "of the temperature 50 degrees". "After four minutes, the water began sensibly to boil, and in twenty minutes more, it was all boiled off. This experiment was made 4th October 1762."
+- Exp. 2d: "eight ounces of water in each, of the temperature 50°. They both began to boil at the end of three and a half minutes, and in eighteen minutes more, all the water was boiled off."
+- Exp. 3d: "twelve ounces of water in each, also of the temperature 50°. Both began to boil at the end of six and a quarter minutes, and the water was all boiled off, from the one in twenty-eight minutes, and from the other in something more than twenty-nine."
+- eq. [p158-a]: latent heat = (rise to boiling / minutes to boil) × (minutes to boil away). The text: "received 162 degrees of heat in four minutes, or 40½ degrees each minute. If we, therefore, suppose that the heat enters equally fast during the whole ebullition, we must suppose that 810 degrees of heat have been absorbed".
+- assumption, stated: "the heat enters equally fast during the whole ebullition".
+- number:
+  - Exp. 1: 162/4 × 20 = 810. Agrees.
+  - Exp. 2, printed "about 830": 162/3.5 × 18 = 833.1.
+  - Exp. 3, printed "about 750": 162/6.25 × 28 = 725.8; 162/6.25 × 29 = 751.7. Black's "750" matches the 29-minute vessel.
+- p. 158: "the absorption was found extremely regular, and amounted at an average to about 810 degrees."
+
+pp. 171–173 (leaves 253–255) IMG
+- names:
+  - "the late Dr. Irvin of Glasgow, a young gentleman of an inquisitive and philosophical mind". Black says that "indisposition obliged me to commit the conduct of the experiments to one of my pupils". Class: tie.
+  - "Dr. Hooke, Dr. Papin, Dr. Desaguilliers": judgement in print.
+- date: "the first of the experiments for this purpose, which I made in Glasgow, with the assistance of Mr. Irvin, on the 9th of October 1764."
+- data:
+  - "Five measures (each containing 4 lb. 5 oz. and 6 dr. avoirdupois) of water, of the temperature 52°".
+  - The fire was lit 40 min before.
+  - The first drop came after "an hour and twenty minutes".
+  - "in three hours and forty-five minutes more, three measures of water were distilled".
+  - The refrigeratory held "38 measures of water", at 52° at the start. It was at 76° after one measure, at 100° after two, and at 123° after three.
+- eq. [p172-a]: "Now 3 is to 38 as 71 to 899⅓". "The heat of the vapour ... was 212°, or 160° more than that of the water. Taking this from 899°, there remains 739°".
+- number: 71 × 38/3 = 899⅓; 899 − 160 = 739. Both agree.
+- correction:
+  - The water from the worm was "about 11° hotter than the water in the refrigeratory".
+  - Thus the steam was "not 160° hotter than the water which ran from the worm, but 125°, its mean temperature being about 87°".
+  - p. 173: the latent heat is "not less than 774 degrees". 899⅓ − 125 = 774⅓. Agrees.
+- eq. [p173-a]: "since 80 is to 225 as 160 to 450, as much heat was expended as would have raised the five measures 450° in temperature. This would have raised three measures 750° above the boiling heat already produced. This gives 750".
+- number: 160 × 225/80 = 450; 450 × 5/3 = 750. Both agree.
+- assumptions:
+  - The fire gives heat at a constant rate. This is used in [p173-a] and is not stated.
+  - The heat "unavoidably lost" to the air is not counted (stated).
+- names: "A few weeks after, Mr. Watt made similar experiments with a smaller still ... The medium result of these trials gave 825° for the heat contained in the steam."
+  - Class: use of work; also a tie between Black and Watt.
+
+pp. 506–507 (leaves 588–589) IMG (Robison's "Notes and Observations")
+- p. 506: "the experiments of Dr. Black and Dr. Irvine on bees wax, spermaceti, &c. directly prove the contrary". "Lichtenberg thinks that water itself becomes more perfectly fluid by increasing its heat."
+- definition: "Dr. Black estimated the capacities, by mixing the two bodies in equal masses, but of different temperatures; and then stated *their capacities as inversely proportional to the changes of temperature of each by the mixture*. Thus, a pound of gold, of the temperature 150°, being suddenly mixed with a pound of water, of the temperature 50°, raises it to 55° nearly: Therefore the capacity of gold is to that of an equal weight of water as 5 to 95, or as 1 to 19; for the gold loses 95°, and the water gains 5°."
+- eq. [p506-a]:
+  - capacity of B $=\frac{W\times(m-w)}{B\times(b-m)}$.
+  - "Or, when the water has been the hotter of the two, the capacity of B is" $\frac{W\times(w-m)}{B\times(m-b)}$.
+  - "In other words, *multiply the weight of the water by its change of temperature. Do the same for the other substance. Divide the first product by the second. The quotient is the capacity of the other substance, that of water being accounted* 1."
+- step: the formula follows from heat conservation: W(m − w)·1 = B(b − m)·c_B. On the gold example: 1·5/(1·95) = 1/19. Agrees.
+- the seven cautions (p. 506), word for word in part:
+  1. "The mixture must be made in a very extended surface".
+  2. "The stuff which is poured into the other should have the temperature of the room".
+  3. "The effect of the vessel in which the mixture is made must be considered."
+  4. "Less chance of error will be incurred when the substances are of equal bulk."
+  5. "The change of temperature of the mixture, during a few successive moments, must be observed".
+  6. "No substances should be mixed which produce any change of temperature by their chemical action".
+  7. "Each substance must be compared in a variety of temperatures, lest the ratio of the capacities should be different in different temperatures."
+- p. 507, judgement in print on each name:
+  - "Dr. Crawford ... a want of attention to some of the above mentioned cautions, particularly the sixth *, has led him into many mistakes".
+  - Kirwan: "His table is published in *Magellan's dissertations*".
+  - "Bergmann ... *essays on elective attraction*".
+  - "Baader ... *Dissertation on Heat*".
+  - "Gadolin ... *Theory of the Specific Heat of Bodies*, *Abo*. 1784."
+- p. 507: "Wilcke calls the number arising from *our* formula, the measure of the *specific heats*. But if the quantities of the substances are reckoned by their bulk, then the resulting numbers are the measures of what he calls the *relative heats*. ... the relative heat of gold is 1, or equal to that of water; while its specific is only 0,0526, or 1/19."
+- gap named by Robison: Irvine's method for the zero "evidently presupposes this constancy of specific heat".
+
+Pages read in the OCR only (not IMG):
+- pp. 57–58: the thermometer experiment "in the year 1760"; Brook Taylor, Phil. Trans. vol. 32, 1723.
+- p. 59: the expansion of mercury is "very nearly proportional".
+- p. 77: Musschenbroek's Latin sentence (§9).
+- p. 78: "quantity" against "intensity".
+- p. 82: "may be said to have less capacity".
+- pp. 84–87: Martin; Richman; Newton's rule.
+- p. 116: "in the year 1757".
+- pp. 120–121: the globes; the room at 47°F.
+- pp. 155–156: the editor's footnote.
+- pp. 159–162: Watt's digester; boiling in vacuo at 70°F.
+- p. 194: Irvin.
+- pp. 503–505: Wilcke in 1771; "before 1757"; "Before the year 1765"; "previous to 1770".
+
+### 4c. Black to Watt, 15 March 1780 (Muirhead 1854, vol. 2, pp. 118–120), full text, IMG
+
+> [179.] DR. BLACK TO MR. WATT.
+> Edinburgh, 15th March, 1780.
+> DEAR WATT,—I am in your debt for two letters of a late date. In the first you mention your having packed up a small cask for me with fluor, &c. * * The rest of that letter and the last are chiefly concerning the subject of Latent Heat and Magellan's purpose of publishing some history of it. Your anxiety with regard to this matter gives me the greatest pleasure, as it proceeds entirely from your friendship for me, and there is no person whose friendship I value more highly. As Magellan has already got a prejudice upon this subject, it may not be easy to set him right; but I hope his authority will not have very great weight in the meantime; and my present intention is to publish myself next summer, if my health allows me, which I confess easily suffers from working a little.
+> As you must answer Magellan's letter, however, I give you the following facts:—
+> I began to give the doctrine of latent heat in my lectures at Glasgow in the winter 1757-58, which I believe was the first winter of my lecturing there; or, if I did not give it that winter, I certainly gave it in 1758-59, and I have delivered it every year since that time in my winter lectures, which I continued to give at Glasgow until winter 1766-67, when I began to lecture in Edinburgh. The winter 1760-61, I had among my scholars the Honourable Mr. Fitzmaurice, brother to the Earl of Shelburne, and Dr. Menish, now settled in England; both of whom took notes, I believe, of many parts of my lectures. I was also attended the same year by Mr. George Farquhar, who is a surgeon in London, and who went from Glasgow to Paris to finish his education. The following winter I was attended by Dr. Irvine and Pat. Wilson; and about that time, or soon after, I read a paper upon this subject in the Philosophical or University Club at Glasgow. The winters '62-63 and '63-64 I was attended with numbers of gentlemen at Glasgow, many of whom will easily remember this doctrine; and the winter '64-65 I had Simeon Desnitzky and John Tretiakoff, the Russian students then at Glasgow.
+> Since I came here, Dr. Crell of Brunswick, who is now engaged in some periodical publications, attended these lectures in November and December, 1769; and in the same months of the year 1772, Dr. Henry Gahn from Sweden attended my course. I do not remember any other foreigners than the above, but could bring a multitude of other evidences to prove the early date of my doctrines on this subject; and I should reckon the testimony which you can give as equal to the greater part of them, you having been early acquainted with, and directed by it in your pursuit of improvements upon the steam-engine, and incited to make experiments with regard to it.
+> In your last letter from Cornwall you mentioned your being very busy about the Wheal Virgin mine; pray did you come to an agreement with the company?
+> I am ever, my dear Sir,
+> Yours affectionately,
+> JOSEPH BLACK.
+
+Notes on the letter and the letters near it:
+- The "* *" in the first paragraph is Muirhead's mark of an omission, as printed.
+- p. 118 (IMG), the end of Watt's letter [178], dated 9 March 1780 (the date is from the OCR):
+  - "I am really much vexed that you have let so many plagiaries rob you of the honour of the greatest discovery this age has produced".
+  - "Dr. Withering here has made on heating iron red-hot by hammering (at my instigation)".
+  - "I have seen Bergman's book; the date of Wilcke's publication is 1772. Bergman says very little on it, only that the heat thrown out by water in freezing is 72° of the Swedish thermometer."
+  - "I mentioned to Magellan that there have been several Swedish and Danish students at Edinburgh who understood your theories".
+- Letter [177], Watt to Black, March 1st, 1780 (OCR): Watt told Magellan "before the year 1763".
+
+### 4d. Enquiry 1770
+
+Title page and preface (OCR):
+- Title page: "LONDON, Printed for J. Nourse, Bookseller to his Majesty, opposite Catherine Street, in the Strand. MDCCLXX." No author name.
+- Preface: "even that of latent heat, for which he must acknowledge himself strongly prepossessed, is not his property; being the invention of the ingenious Dr. Black, professor of Chemistry at Edinburgh—a man whose modesty is even superior to his merit!"
+  - Class: judgement in print. The author knows Black's teaching. No document shows a tie.
+
+pp. 40–41 (leaves 53–54) IMG
+- "IN the same manner, the absorption of latent heat is observable in the reduction of a solid to a fluid—as of ice to water— a very great quantity of heat is absorbed before the ice begins to melt".
+- "It has been absorbed by the ice, and lies concealed in it in a latent form."
+- "THE following experiment is decisive upon this subject. Into a vessel was put some water cooled nearly to the freezing point; into another a quantity of ice: by a thermometer the change made upon the water during the first half hour, by the temperature of the warm room, in which the vessels were suspended, was observed, and it was found to have raised the liquor 7 or 8 degrees above the freezing point: no change was observable in the ice,
+
+pp. 42–43 (leaves 55–56) IMG
+- save that a very little of it was melted; ... The vessels hung, in this manner for 11 1-half hours, at the end of which time all the ice was melted. Now, as each vessel received from the temperature of the room in which it was placed, about 7 degrees of heat every half hour, it is evident, the vessel containing the ice, must, at the end of 11 hours and a half, have received upwards of 140 degrees of heat; ... that effect was not produced till the end of 23 half hours, when, by calculation, 140 degrees of heat, and upwards, must have successively passed through that substance."
+- number: 23 × 7 = 161 (not printed). The printed value is "upwards of 140".
+
+pp. 48–49 (leaves 61–62) IMG
+- "Two broad bottomed vessels of like form and bulk, inclosing equal quantities of water, were put upon a large plate of heated iron, called a kitchen-table. In four minutes they begun to boil and send forth steam, and at the end of 20 minutes, the plate being still of the same degree of heat, the water was wholly evaporated. At the beginning of the experiment, the water was of the temperature of 54 degrees, the heat of that fluid in summer; in 4 minutes it rose 158 degrees, or to the boiling point; and, during each of the succeeding 4 minutes, it received the same quantity of heat, that is, in 20 minutes, 5 times 158, or 790 degrees."
+- number: 54 + 158 = 212; 5 × 158 = 790. Both agree.
+- "at the end of 20 minutes" does not say whether the 20 minutes count from the start or from the boiling. The multiplier 5 implies 20 minutes of boiling.
+
+### 4e. Wilcke (German translation, 1776)
+
+p. 93 (leaf 104) IMG
+- "In diesem Jahre war viel Schnee auf einen kleinen Gartenplatz gefallen; man versuchte ihn durch Schmelzen mit heissem Wasser los zu werden; es gieng aber, wider Vermuthen, so langsam damit zu, daß man keinen Nutzen davon hatte".
+  - Translation by the agent: "This year much snow had fallen on a small garden plot; one tried to get rid of it by melting it with hot water; but, against expectation, it went so slowly that there was no use in it".
+- eq. [p93-a], Richmann's rule: $\frac{m\cdot c+M\cdot C}{m+M}$. Citation: "Nou. Comm. Petrop. T. I. p. 168." Richmann: use of work.
+
+p. 94 (leaf 105) IMG
+- "Das eyßkalte Wasser ließ mit gleich viel 68 Grad warmen vermischt, der Regel gemäß 34 Grad, aber eben so viel Schnee dem Gewichte nach nahm nicht nur alle diese Wärme weg, sondern blieb auch guten Theils ungeschmolzen".
+  - Translation by the agent: "Ice-cold water, mixed with as much water at 68 degrees, left 34 degrees, as the rule says; but the same weight of snow took away not only all this heat, but also stayed in good part unmelted".
+- method:
+  - Thin tall cylinders of sheet iron ("Büchsen von Eisenbleche").
+  - "selten weniger, als ein Pfund, aber wohl drey bis fünf Pfund Schneewasser".
+  - Errors "selten bis 2 Grade".
+
+pp. 95–98 (leaves 106–109) IMG: the tables
+- Columns:
+  - A: the water's heat before mixing.
+  - B: the heat after the snow is stirred in.
+  - C: the heat that ice-cold water would give by the rule.
+  - D: "Unterschied zwischen den Gradzahlen von B und C. oder: Verlust der Wärme beym Schnee" (D = C − B).
+- Scale: Swedish thermometer, ice point 0, boiling water 100.
+- Example, p. 95: 1:1 at 98° gave 13½; "sie hätte sollen 49 seyn, also sind 35½ verlohren gegangen". 49 − 13½ = 35½. Agrees.
+
+Table 1:1 (pp. 95–96), as printed:
+
+| A | B | C | D |
+|---|---|---|---|
+| 98 + | 13½ + | 49 + | 35½ + |
+| 89 | 7½ | 44½ | 37 |
+| 81½ | 5½ | 40¾ | 35¼ |
+| 84 | 6 | 42 | 36 |
+| 78 | 3 | 39 | 36 |
+| 77 | 2 | 38½ | 36½ |
+| 75 | 1 | 37½ | 36½ |
+| 70 | 0 | | Mitt. 36 3/28 (small fraction read with doubt; it fits the p. 100 unit 72 3/14) |
+
+The rows of the other tables are given as A, B, C, D, separated by "/". Small fractions were read with doubt where marked.
+- Table 2:1 (p. 96): 92+, 37+, 61⅓+, 24⅓ / 86, 32¾, 57⅓, 24 7/12 (doubt) / 83, 31, 55⅓, 24⅓ / 75½, 26⅓, 50⅓, 24 / 72, 24, 48, 24 / 70, 21½, 46⅔, 25 1/6 (doubt) / 65, 19, 43⅓, 24 / 63, 18½, 42, 23½ / 51, 11, 34, 23 / 45, 6½, 30, 23½ / 34, 0½, 24, — / 20, 0¼; Mitt. 24 1/40.
+- Table 3:1 (p. 96): 90+, 50+, 67½+, 17½+ / 69, 33⅓, 51¾, 18¼ / 63, 30, 47¼, 17¼ / 62, 28, 46½, 18 / 52, 21, 39, 18 / 51, 19½, 38¼, 18¾ / 47, 17½, 35¼, 17¾ / 40, 12, 30, 18 / 32, 6, 24, 18 / 25, 1, 18¾, 17¾ / 22, 0¼ / 20, 0¼ / 17, 0; Mitt. 18.
+- Table 4:1 (p. 97): 92+, 58½, 73⅗, 15 1/10 / 84, 53, 67⅕, 14⅕ / 73, 44, 58⅖, 14⅖ / 63, 35, 50⅖, 15⅖ / 50, 26, 40, 14 / 43, 21, 34⅖, 13⅖ / 35, 13, 28, 15 / 30, 10, 24, 14 / 28, 8, 22⅖, 14⅖ / 26, 7, 20⅘, 13⅘ / 23¼, 4½, 18⅗, 14 1/10 / 22, 3, 17⅗, 14⅗ / 17½, 0½, 14, 13½ / 15, 0¼ / 10, 0; Mitt. 14 3/10.
+- Table 5:1 (p. 97): 80+, 53+, 66⅔, 13⅔ / 56, 34, 46⅔, 12⅔ / 41, 22, 34⅙, 12⅙ / 35, 17, 29⅙, 12⅙ / 26, 10, 21⅔, 11⅔ / 24, 8, 20, 12 / 20, 5, 16⅔, 11⅔ / 16, 2½, 13⅔, 11⅙ / 12, 0¼ / 10, 0; Mitt. 12⅛.
+- Table 6:1 (pp. 97–98): 94+, 67½+, 80 4/7, 13 1/14 / 58, 38½, 49 5/7, 11 3/14 / 56, 37, 48, 11 / 46, 29, 39 3/7, 10 2/7 / 36½, 21, 31 2/7, 10 2/7 / 31, 17, 26 4/7, 9 4/7 / 26, 12, 22 2/7, 10 2/7 / 22, 8½, 18 6/7, 10 5/14 / 17, 4½, 14 4/7, "10 1/10" as read (14 4/7 − 4½ = 10 1/14) / 10, 0½, 8 4/7 / 7, 0; Mitt. 10⅜.
+- 7:1 (p. 98): 16¼+, 5, 14 7/32, 9¼.
+- 8:1 (p. 98): 24, 13+, 21⅓, 8⅓.
+- Check: for a ratio k:1, C = A·k/(k+1). Spot checks agree (1:1, 98 → 49; 3:1, 40 → 30; 5:1, 24 → 20; 6:1, 22 → 18 6/7). Not every row was checked by arithmetic (§9).
+
+p. 98 (leaf 109) IMG: 1 Pf. of water at 78°, with 4 Loth of snow added each time.
+
+| Loth | ratio | A | B | C | D |
+|---|---|---|---|---|---|
+| 32:4 | 8:1 | 78 | 61 | 69⅓ | 8⅓ |
+| | 9:1 | 61 | 47 | 54 9/10 | 7 9/10 |
+| | 10:1 | 47 | 36 | 42 8/11 | 6 8/11 |
+| | 11:1 | 36 | 26½ | 33 | 6½ |
+| | 12:1 | 26½ | 18½ | 24 6/13 | 5 25/26 |
+| | 13:1 | 18½ | 12 | 17 1/7 | 5 1/7 |
+| | 14:1 | 12 | 6⅔ | 11⅕ | 4 8/15 |
+| | 15:1 | 6⅔ | 2 | 6 ... (not legible) | 4 ... (not legible) |
+| | 16:1 | 2 | 0¼ | 1 15/17 | 1 ... (not legible) |
+
+- check:
+  - C = A·k/(k+1): 8:1 gives 78·8/9 = 69⅓. Agrees.
+  - D = C − B: 12:1 gives 24 6/13 − 18½ = 5 25/26. Agrees.
+  - The rule (32·78 − 4·72)/36 = 61⅓. The printed found value is 61.
+
+p. 99 (leaf 110) IMG: 2 Pf. (64 Loth) of water at 78°, with 4 Loth of snow added each time. As printed: "78 - 38 - 20 - 9 / 68 - 32 - 16 - 6 / 59 - 28 - 13⅓ - 3 / 44 - 24 - 11 - 1 darnach 0." The columns are not explained on the page.
+- Kästner's footnote, p. 99: "Zu 32 Loth Wasser, das 78 Gr. warm war, that er Schnee 4 Loth, und bekam so eine Masse von 61 Gr. W. Sie enthielt 36 Loth; zu ihr that er wieder 4 Loth Schnee, so entstund eine Mischung von 47 Gr. W. am Gewicht 40 Loth."
+  - Translation by the agent: "To 32 Loth of water at 78 degrees he added 4 Loth of snow, and so got a mass of 61 degrees of heat. It weighed 36 Loth; to it he again added 4 Loth of snow; so a mixture of 47 degrees arose, 40 Loth in weight."
+- p. 99: the losses form a harmonic series, "in der Ordnung ½, ⅓, ¼, ⅕, u. s. w. einer gewissen und beständigen Einheit".
+  - Translation by the agent: "in the order ½, ⅓, ¼, ⅕ and so on of a certain and constant unit".
+
+p. 100 (leaf 111) IMG: the summary table.
+- The column heads, as printed: "die Columne A des Wassers Verhältniß zum Schnee, B den Verlust der Wärme, C was für ein grosser Theil der Einheit verlohren geht, D die Einheit selbst, E der Wärme Verlust, nachdem man die Einheit 72, 73, oder 74 Grad nimmt."
+
+| A | B (Gr.) | C | D (Gr.) | E at 72 | E at 73 | E at 74 |
+|---|---|---|---|---|---|---|
+| 1:1 | 36 3/28 | ½ | 72 3/14 | 36 | 36½ | 37 |
+| 2:1 | 24 1/40 | ⅓ | 72 3/40 | 24 | 24⅓ | 24⅔ |
+| 3:1 | 18 | ¼ | 72 | 18 | 18¼ | 18½ |
+| 4:1 | 14 3/10 | ⅕ | 71½ | 14⅖ | 14⅗ | 14⅘ |
+| 5:1 | 12⅛ | ⅙ | 72¾ | 12 | 12⅙ | 12⅓ |
+| 6:1 | 10⅜ | 1/7 | 72⅝ | 10 2/7 | 10 3/7 | 10 4/7 |
+| 7:1 | — | — | — | 9 | 9⅛ | 9¼ |
+| 8:1 | — | — | Mitt. 72⅙ + | 8 | 8⅑ | 8 2/9 |
+
+- check (script): D = B × (k+1).
+  - 1011/14 = 72 3/14; 2883/40 = 72 3/40; 72; 71½; 72¾; 72⅝. All agree.
+  - The mean of the six D values is 72.194. The printed value is "72⅙ +" (72.167 and more). Agrees.
+- p. 100: "die Einheit finden, welche nach der Tafel 72⅙ Grad ist".
+- p. 100: with the other ratios, "als Mittel, die Einheit etwas grösser, 74".
+- p. 100: "Der Wahrheit am nächsten möchten 73 Gr. kommen."
+
+p. 101 (leaf 112) IMG
+- "die rechte Einheit 72 nehmen, zumal, weil im folgenden nichts darauf beruht."
+  - Translation by the agent: "take 72 as the right unit, especially as nothing in what follows depends on it."
+- result: "daß allemal eine gewisse und beständige Grösse davon verlohren geht, die zu des Thermometers 72 Gr. gehört."
+  - Translation by the agent: "that always a certain and constant quantity of it is lost, which belongs to 72 degrees of the thermometer."
+- Kästner's footnote: "Diese 72 Grade des schwedischen Thermometers sind beym 161,6 fahrenheitischen, und 42 de l'Iselischen. Sie betragen über dem Eyßpunct 129,6 fahrenheitische und 108 de l'Iselische. Dieß ist die Wärme des Prudels im Carlsbade".
+  - Translation by the agent: "These 72 degrees of the Swedish thermometer are at 161.6 of Fahrenheit and 42 of de l'Isle. Above the ice point they amount to 129.6 of Fahrenheit and 108 of de l'Isle. This is the heat of the Prudel at Carlsbad".
+  - Kästner cites his "Anfangsgründen der angewendeten Mathem. II. Ausgabe 556 S." for the conversion formulas.
+- check: 72 × 9/5 = 129.6; + 32 = 161.6; 72 × 3/2 = 108; 150 − 108 = 42. All agree. The conversion source is Kästner, as cited on the page.
+
+p. 102 (leaf 113) IMG
+- eq. [p102-a]: "Setzt man also die Schneemasse = 1; die Masse, oder das Gewicht des Wassers = m, desselben Wärme nach den Thermometer = c; so ist der Mischung Wärme $=\frac{m.c-72}{m+1}$." Then "$\frac{m.c-72n}{m+n}$".
+  - Translation by the agent: "If one sets the snow mass = 1, the mass or weight of the water = m, and its heat by the thermometer = c, then the heat of the mixture = (m·c − 72)/(m + 1)."
+- number, pp. 101–102:
+  - At 98°: "nur 13 Grad übrig". (98 − 72)/2 = 13. Agrees.
+  - Three parts of water at 40°: "120 − 72 = 48 ... 12 Grad". Agrees.
+- table, p. 102 (A water:snow, B the water's heat, C found, D by the rule):
+
+| A | B | C | D | computed D |
+|---|---|---|---|---|
+| 3:2 | 67 | 11 | 11⅖ | 57/5 = 11⅖ |
+| dergl. | 86 | 23 | 22⅘ | 114/5 = 22⅘ |
+| 4:3 | 89¾ | 18¾ | 20⅗ (reading uncertain: it can be 20 3/7) | 143/7 = 20 3/7 |
+| 7:4 | 72 | 20¼ | 19 7/11 | 216/11 = 19 7/11 |
+| 41½:32 | 88 | 18½ | 18⅓ | 2696/147 = 18.340 |
+
+p. 103 (leaf 114) IMG
+- "Zusatz. Der Mischung Wärme wird nach der Regel so oft = 0 oder eyßkalt, so oft m.c = 72 n oder m : n = 72 : c."
+- series, as printed: "72, 36, 24, 18, 14, 4, 12, 10²⁄₇, 9, 8". The "14, 4" is 14,4 = 72/5.
+  - Computed 72/m for m = 1 to 9: 72, 36, 24, 18, 72/5, 12, 72/7, 9, 8. Agrees.
+- Kästner's footnote: "mit Beybehaltung des Druckfehlers c = 1, welches n = 1 heissen muß".
+  - Translation by the agent: "keeping the misprint c = 1, which must read n = 1".
+  - His table: m = 1 to 5; c = 72, 36, 24, 18, 14,4.
+
+p. 104 (leaf 115) IMG
+- "da 100 m = 72 n, wenn m = 1 und n = 1 7/18, so erhellt: daß sich mit kochendem Wasser ... nie mehr als 1 7/18, oder ohngefähr 1⅓ [reading uncertain] so viel Schnee, nach dem Gewichte schmelzen läßt".
+- check: 100/72 = 25/18 = 1 7/18. Agrees.
+- Names:
+  - Black is not named on pp. 93–104 (IMG), nor in the OCR of pp. 105–116.
+  - Newton is named on p. 113 (OCR).
+
+### 4f. Irvine 1805
+
+p. 47 (leaf 88) IMG
+- "of bees' wax about 175°, and that of tin 500°, as measured by the capacity of solid tin. Dr. Black applied the same method of explanation to vaporizations of every kind ... Dr. Irvine by experiment, made the latent heat of steam amount to about 800°, by a method such as is detailed in Dr. Black's Lectures, though some particulars do not altogether coincide with the manuscript account of the experiment in my possession; Mr. Watt afterwards computed the latent heat of steam to be from 900° to 950 degrees; M. Lavoisier supposes it to be as high as 1000 degrees."
+- The writer is the son. He holds "the manuscript account" and he cites "Dr. Black's Lectures" of 1803. This is an inference by the agent from these words; the page does not state the author.
+
+p. 48 (OCR)
+- "This power of being unequally heated by equal quantities of heat, has been the object of considerable inquiry, and was distinguished by Dr. Black and Dr. Irvine nearly about the same time, by the term capacity."
+
+p. 107 (leaf 146) IMG
+- "155.°555 are equal to the difference between 1400°, measured by the capacity of water, and 1400°, measured by that of ice. Therefore, from 1400°, by the capacity of water, take 155°.555 by that of ice, or what is the same thing, 140° by that of water, and there remains 1260° measured by the capacity of water, equal to 1400°, measured by the capacity of ice."
+- Names "Dr. Thomson" (judgement in print).
+
+p. 106 (OCR, inset image)
+- "Calling the point of total privation of all heat 1260° below 32° as measured by the capacity of water, or 1400° by that of ice, the capacities of ice and water being as 9 : 10".
+
+p. 122 (OCR)
+- 1260 (9:10), 1120 (8:9), 980 (7:8), 840 (6:7).
+
+Check of the zero:
+- eq. [I-a]: the zero lies L·k/(1 − k) below 32°, with L = 140 and k = (capacity of ice)/(capacity of water).
+- Computed 1260, 1120, 980 and 840. All agree. 1400/9 = 155.556.
+- assumption: the capacities are constant at all temperatures. Robison names this on p. 507.
+
+---
+
+## 5. Chains
+
+### 5.1 Fixed air by the balance (Black 1756)
+1. Premise: magnesia is an alkaline earth that effervesces with acids (pp. 157–168, OCR).
+2. Calcination loses weight: 1 oz → 3 dr 1 scr, "lost 7/12" (p. 172, IMG).
+3. The lost matter is mostly air, not water. The distillation gives little water (pp. 173–174, IMG). "the volatile matter ... is mostly air" (p. 174).
+4. Recovery: the calcined 2 dr (52 gr after the fire) are dissolved and then precipitated by a mild alkali. They weigh 110 gr and effervesce again (p. 176, IMG).
+5. The added weight comes from the alkali: Hales showed that alkaline salts contain fixed air (p. 176).
+6. The loss in effervescence is measured directly: with the Florentine flask (p. 177), and with chalk (p. 194).
+7. Quick-lime takes the same acid as chalk, with no loss of weight (p. 195). The lost air is the only difference.
+8. The name "fixed air" (p. 199).
+- gaps:
+  - The air is never collected or weighed. Its weight is always a difference.
+  - The 10 gr shortfall in step 4 is explained by losses (p. 179), not measured.
+  - Black does not state the precision of his balance.
+  - The units are not defined.
+- PhD-level check: yes for the arithmetic; each weight closes. The chemical identity of the "air" is an inference, not a measurement.
+
+### 5.2 Latent heat of fusion (Lectures 1803)
+1. Premise: equal masses of ice at 32° and water at 33°, in still air at 47°F, receive heat at about equal rates. See pp. 120–122, and the preface p. xxxvi: "both being supposed to receive the heat equally fast".
+2. Datum: the water glass rose 7° in the first half-hour (p. 122).
+3. Datum: the ice glass needed 21 half-hours to reach 40° (pp. 121–122).
+4. Inference [p122-a]: the heat to the ice = 21 × 7 = 147 "degrees" of an equal mass of water.
+5. Datum: only 8 degrees show (the water is at 40°).
+6. Result: 139 or 140 degrees were "absorbed by the melting ice" (p. 122).
+7. The second test (pp. 123–125):
+   - Ice 119, hot water 135 at 190°, glass 16 (≡ 8 of water).
+   - Expected: 86 above melting ice. Found: 21.
+   - Lost: 65 for 262. Thus 143 for the ice alone.
+- assumptions:
+  - (a) The heat gained from the room is in proportion to time, at the same rate for the two glasses. Stated as "same celerity (very nearly)".
+  - (b) Heat is conserved in mixing. p. 123: "No part of the heat disappears on this occasion ... but the intensity of it only is diminished".
+  - (c) 16 of glass = 8 of water. From "other experiments" that are not shown.
+  - (d) The thermometer scale is linear in heat. See the 1760 test (pp. 57–58, OCR) and the preface p. xxxix.
+- gaps:
+  - Assumption (a) is not measured. The argument on p. 122 about the decreasing rate is qualitative.
+  - The mass of the ice is only "nearly" equal.
+  - Uncertainty: Black gives "139 or 140", and he says that 143 "coincides sufficiently".
+- PhD-level check: the arithmetic follows. A modern proof must add Newton's law of cooling with the two time constants, and the specific heat of glass.
+
+### 5.3 Latent heat of steam (Lectures 1803)
+1. Premise: a steady fire gives heat at a constant rate (pp. 157, 158).
+2. Data: three experiments, from 4 Oct. 1762 (pp. 157–158).
+3. Inference [p158-a]: L = (212 − 50)/t₁ × t₂.
+4. Results: 810, about 830, about 750; "an average to about 810".
+5. Irvin's distillation of 9 Oct. 1764 (pp. 171–173): 739, 774 (corrected), 750 (the time method).
+6. Watt, "a few weeks after": 825 (p. 173).
+- gap: the constant rate of heat flow during boiling is assumed ("If we, therefore, suppose"). The heat losses of the steam are not measured.
+
+### 5.4 Capacity for heat (Lectures 1803)
+1. Premise, the old view: the heat needed for equal rises is in proportion to the quantity of matter (p. 79).
+2. Fahrenheit's experiment, from Boerhaave (exp. 20, cor. 11): mercury, 13 times as dense, acts like ⅔ of its bulk of water (p. 79).
+3. Example: water at 100 with an equal measure of mercury at 150 gives 120, not 125 (p. 80).
+4. Heat is conserved: the 30° lost by the mercury = the 20° gained by the water (p. 80).
+5. Thus a measure of mercury needs ⅔ of the heat of a measure of water for the same rise. 3 measures of mercury ≡ 2 of water (p. 80).
+6. Definition: "less *capacity* for the matter of heat" (p. 81).
+7. Against Boerhaave: heat is not in proportion to space either (p. 81).
+8. Martine's heating rates: mercury heats "almost twice as fast". This agrees (p. 81).
+9. Robison's note gives the general formula and the gold example, 1/19 (p. 506).
+- Black's words on mixtures only: "the quantity of heat which the water has gained is the very same quantity which the quicksilver has lost" (p. 80).
+- Richmann's rule is not used in Black's argument on pp. 79–81. Richmann is named only on p. 86 (OCR), for cooling.
+- gap: Black does not state that the capacity is constant with temperature. Robison's caution 7 (p. 506) names this.
+
+---
+
+## 6. Inputs from other persons
+
+| What | From | As printed | Page | Label |
+|---|---|---|---|---|
+| Alkaline salts contain fixed air | Hales | "Dr. *Hales* has clearly proved" | Black 1756 p. 176, p. 210 | IMG |
+| Repetition of the lime-water experiment; heat not needed | Alston | "I learned from him" | Black 1756 p. 171 | IMG |
+| Magnesia, bittern | Hoffman | "Hoff. op. T. iv. p. 479", "p. 480", "p. 500" | Black 1756 pp. 157, 160, 194 | IMG (157, 194), OCR (160) |
+| Table of elective attractions | Geoffroy | "Mr. *Geoffroy*'s table" | Black 1756 pp. 168, 224 | IMG |
+| Mixture of mercury and water | Fahrenheit, reported by Boerhaave | "Boerhaave Elementa Chemiae, exp. 20, cor. 11." | Lectures p. 79 | IMG (cited page not opened) |
+| Heating rates of mercury and water | Martine | "Dr. Martin (Essay on the Heating and Cooling of Bodies)" | Lectures p. 81 | IMG (cited page not opened) |
+| Distillation measurements | Irvine | "with the assistance of Mr. Irvin, on the 9th of October 1764" | Lectures p. 171 | IMG |
+| Steam 825° | Watt | "Mr. Watt made similar experiments" | Lectures p. 173 | IMG |
+| Thermometer-scale experiment | Brook Taylor | "Phil. Trans. vol. 32, 1723" | Lectures p. 58 | OCR |
+| Mixture rule | Richmann | "Nou. Comm. Petrop. T. I. p. 168" | Wilcke p. 93 | IMG |
+
+---
+
+## 7. Ledger rows
+
+### L-B3-1
+- claim: A footnote dated "June 5. 1755" stands on the first page of Black's paper on magnesia.
+- class: date
+- source: Black, "Experiments upon Magnesia alba, Quick-lime, and some other Alcaline Substances", Essays and Observations, Physical and Literary, vol. II, Edinburgh 1756, p. 157; first printing.
+- type: D
+- quote: "* June 5. 1755."
+- translation: none
+- edition opened: https://archive.org/details/essaysobservatio00phil, leaf 179, IMG
+- note: the page does not say that this is the date of reading. "Read 1755" is an inference.
+
+### L-B3-2
+- claim: Black learned from Alston that heat is not needed for the experiment with magnesia and lime-water.
+- class: tie
+- source: Black 1756, p. 171; first printing.
+- type: D
+- quote: "But Dr. *Alston*, who has obliged the world with many curious and useful discoveries on the subject of quick-lime, having had occasion to repeat it, I learned from him that heat is not necessary"
+- translation: none
+- edition opened: essaysobservatio00phil, leaf 193, IMG
+- note: the page does not say whether in talk or by letter.
+
+### L-B3-3
+- claim: Black uses Hales's proof that alkaline salts contain fixed air.
+- class: content of a paper (use of work)
+- source: Black 1756, p. 176 (also p. 210); first printing.
+- type: D
+- quote: "for Dr. *Hales* has clearly proved, that alkaline salts contain a large quantity of fixed air"
+- translation: none
+- edition opened: essaysobservatio00phil, leaves 198 and 232, IMG
+- note: use of work, not a tie.
+
+### L-B3-4
+- claim: Black gives the name "fixed air" and says it is perhaps improper.
+- class: quote
+- source: Black 1756, p. 199; first printing.
+- type: D
+- quote: "To this I have given the name of fixed air, and perhaps very improperly; but I thought it better to use a word already familiar in philosophy, than to invent a new name"
+- translation: none
+- edition opened: essaysobservatio00phil, leaf 221, IMG
+- note: "already familiar" can refer to Hales's term. This is an inference; Hales is named on pp. 176 and 210.
+
+### L-B3-5
+- claim: Black's thesis of 1754 already prints the calcination weighings of magnesia.
+- class: content of a paper
+- source: Black, Dissertatio medica inauguralis, de humore acido a cibis orto, et magnesia alba, Edinburgi 1754, Exper. XIII and XXI; first printing.
+- type: D
+- quote: "Magnesiae uncia in crucibulum ... per horam circiter stetit: frigefacto tum crucibulo, Magnesia drach. iii. scrup. i. pendebat." and "Magnesiae drach. ii. ... ad scrup. ii. granaque xii. redactae sunt ... Pondus jam ad drachmam i. granaque l. iterum increverat"
+- translation: "An ounce of magnesia ... stood in the crucible about an hour; when the crucible was cooled, the magnesia weighed 3 drams 1 scruple." "Two drams of magnesia ... were reduced to 2 scruples and 12 grains ... The weight had again increased to 1 dram and 50 grains" (translation by the agent)
+- edition opened: https://archive.org/details/b30353816, OCR (the agent corrected the long s in the Latin)
+- note: the title leaf gives "Ad diem 11 Junii". The thesis is dedicated to William Cullen, "cujus tutela, contubernio, inque studiis consilio et amicitia singulari ... usus sum" (OCR). This is a tie between Black and Cullen.
+
+### L-B3-6
+- claim: Black states that he began to teach latent heat at Glasgow in the winter 1757-58, or certainly in 1758-59.
+- class: date
+- source: Black to Watt, Edinburgh, 15 March 1780, printed in Muirhead, Origin and Progress of the Mechanical Inventions of James Watt, vol. 2, London 1854, p. 119; reprint of a letter.
+- type: R (Black's own recollection, 22 years later)
+- quote: "I began to give the doctrine of latent heat in my lectures at Glasgow in the winter 1757-58, which I believe was the first winter of my lecturing there; or, if I did not give it that winter, I certainly gave it in 1758-59"
+- translation: none
+- edition opened: india.history.resource.111621, leaf 152, IMG
+- note: Lectures p. 116 (OCR): "when I began to read my lectures in the University of Glasgow, in the year 1757".
+
+### L-B3-7
+- claim: Black read a paper on latent heat in the Glasgow Philosophical or University Club in the winter 1761-62 or soon after.
+- class: date
+- source: Black to Watt, 15 March 1780, Muirhead vol. 2, p. 120.
+- type: R
+- quote: "The following winter I was attended by Dr. Irvine and Pat. Wilson; and about that time, or soon after, I read a paper upon this subject in the Philosophical or University Club at Glasgow."
+- translation: none
+- edition opened: india.history.resource.111621, leaf 153, IMG
+- note: "The following winter" comes after 1760-61; thus 1761-62 (inference). Compare L-B3-9 and L-B3-10.
+
+### L-B3-8
+- claim: In March 1780 Black intended to publish on latent heat the next summer.
+- class: motive
+- source: Black to Watt, 15 March 1780, Muirhead vol. 2, p. 119.
+- type: D (a letter of the time)
+- quote: "my present intention is to publish myself next summer, if my health allows me, which I confess easily suffers from working a little."
+- translation: none
+- edition opened: leaf 152, IMG
+- note: no such publication was found. Black printed nothing on heat.
+
+### L-B3-9
+- claim: Black says he read the two ice experiments in the Glasgow club in 1762.
+- class: date
+- source: Black, Lectures on the Elements of Chemistry, ed. Robison, Edinburgh 1803, vol. 1, p. 125, footnote; first printing (posthumous).
+- type: R
+- quote: "These two experiments, and the reasoning which accompanies them, were read by me in the Philosophical Club, or Society of Professors and others in the University of Glasgow, in the year 1762, and have been described and explained in my lectures, there, and in Edinburgh, every year since."
+- translation: none
+- edition opened: b22014366_0003, leaf 207, IMG
+- note: the footnote is in the first person. The page does not say whether Black wrote it or Robison made it from Black's papers.
+
+### L-B3-10
+- claim: Robison dates the reading of Black's paper to 23 April 1762, from the registers of the society.
+- class: date
+- source: Robison, preface to Lectures 1803, vol. 1, p. xxxviii.
+- type: R (Robison cites a document of the time)
+- quote: "This was done April 23. 1762, as appears by the registers of the society."
+- translation: none
+- edition opened: b22014366_0003, leaf 44, IMG
+- note: the registers were not opened. The date is after 1752, thus Gregorian (NS).
+
+### L-B3-11
+- claim: Robison dates the decisive ice experiment to December 1761.
+- class: date
+- source: Robison, preface, Lectures 1803 vol. 1, p. xxxvi.
+- type: R
+- quote: "and in December 1761, he made the decisive experiment, in a large hall adjoining to his college rooms"
+- translation: none
+- edition opened: leaf 42, IMG
+- note: Robison gives no source for this date.
+
+### L-B3-12
+- claim: Robison dates Black's paper on the thermometer scale to 28 March 1760.
+- class: date
+- source: Robison, preface p. xxxix.
+- type: R
+- quote: "read an account of their result in the literary society above mentioned, on the 28th of March 1760."
+- translation: none
+- edition opened: leaf 45, IMG
+- note: Lectures p. 57 (OCR): "made an experiment to decide it in the year 1760".
+
+### L-B3-13
+- claim: Black says that in 1760 he saw that heats are not in proportion to the quantity of matter.
+- class: date
+- source: Lectures 1803 vol. 1, p. 79.
+- type: R
+- quote: "But very soon after I began to think on this subject, (anno 1760) I perceived that this opinion was a mistake"
+- translation: none
+- edition opened: leaf 161, IMG
+- note: none.
+
+### L-B3-14
+- claim: Black's first steam experiment is dated 4 October 1762.
+- class: date
+- source: Lectures 1803 vol. 1, p. 157.
+- type: R
+- quote: "This experiment was made 4th October 1762."
+- translation: none
+- edition opened: leaf 239, IMG
+- note: Robison (p. xlii) says that the precise quantity came "not till the summer of 1764".
+
+### L-B3-15
+- claim: Black made the first distillation measurement with Irvine at Glasgow on 9 October 1764.
+- class: tie
+- source: Lectures 1803 vol. 1, p. 171.
+- type: R
+- quote: "indisposition obliged me to commit the conduct of the experiments to one of my pupils, the late Dr. Irvin of Glasgow ... The following was the first of the experiments for this purpose, which I made in Glasgow, with the assistance of Mr. Irvin, on the 9th of October 1764."
+- translation: none
+- edition opened: leaf 253, IMG
+- note: none.
+
+### L-B3-16
+- claim: A few weeks after 9 Oct. 1764, Watt made similar experiments and got 825°.
+- class: tie
+- source: Lectures 1803 vol. 1, p. 173.
+- type: R
+- quote: "A few weeks after, Mr. Watt made similar experiments with a smaller still, better fitted for a trial of this question, and much more manageable. The medium result of these trials gave 825° for the heat contained in the steam."
+- translation: none
+- edition opened: leaf 255, IMG
+- note: Irvine 1805 p. 47 gives Watt "from 900° to 950 degrees" (IMG).
+
+### L-B3-17
+- claim: Robison says that Black taught the doctrine of vapour in 1761, before any experiment on it.
+- class: date
+- source: Robison, preface p. xli.
+- type: R
+- quote: "he taught this doctrine in his lectures in 1761, before he had made a single experiment on the subject"; "I have some notes taken in the class this session, by a nobleman eminent for his science and learning"
+- translation: none
+- edition opened: leaf 47, IMG
+- note: the notes and the nobleman are not identified.
+
+### L-B3-18
+- claim: Watt, who fitted the instruments in the Macfarlane Observatory, had the Newcomen model and learned the theory of ebullition from Black.
+- class: tie
+- source: Robison, preface p. xliii.
+- type: R
+- quote: "This was Mr. James Watt, then employed in fitting up the instruments in the M'Farlane Observatory of the University ... He chanced to have in his hands, for repairs, a model of Newcomen's steam-engine, belonging to the Natural Philosophy Class ... the theory of ebullition, which he had just learned from Dr. Black."
+- translation: none
+- edition opened: leaf 49, IMG
+- note: this page gives no date.
+
+### L-B3-19
+- claim: Robison claims the doctrine of latent heat for Black alone, against Fahrenheit, Boerhaave, Mairan, De Luc and Muschenbroek.
+- class: quote (judgement in print)
+- source: Robison, preface p. xxxvii.
+- type: R
+- quote: "Yet, before Dr. Black, no person seems to have made them. Fahrenheit, Boerhaave, Mairan, De Luc ... It is the undivided property of my ingenious and acute preceptor."
+- translation: none
+- edition opened: leaf 43, IMG
+- note: Robison was Black's pupil ("my ... preceptor"). This is a tie between Robison and Black.
+
+### L-B3-20
+- claim: Robison credits Wilcke with a dissertation of 1771 on the unequal distribution of heat, and says that Black saw this long before.
+- class: date
+- source: Robison, note to p. 84, Lectures 1803 vol. 1, pp. 503–504.
+- type: R
+- quote: "to Professor Wilcke of Stockholm, who read a dissertation on it in the Royal Academy in 1771 (Swed. Trans. vol. 35. p. 93. New Swed. Trans. 1782, Part Second, ) But Dr. Black had seen its importance long before"
+- translation: none
+- edition opened: b22014366_0003, OCR (page 503 or 504; not checked on the image)
+- note: the German vol. 34 (for 1772) has Wilcke on p. 93 (IMG). Robison's "vol. 35" and the task's "vol. 33" both differ from it.
+
+### L-B3-21
+- claim: Robison says that Black wrote projects of experiments in note-books before 1757.
+- class: date
+- source: Lectures 1803 vol. 1, the editor's footnote ("EDITOR") and the note on p. 504.
+- type: R
+- quote: "I see this project in a note-book written before 1757. EDITOR" (OCR); "He had made several of these before 1757" (OCR)
+- translation: none
+- edition opened: OCR only
+- note: the page of the first footnote was not found (the OCR has no page breaks).
+
+### L-B3-22
+- claim: Robison says that Black's registers of the capacity experiments, partly in Irvine's hand, are all from before 1770.
+- class: date
+- source: Lectures 1803 vol. 1, note, p. 504 (OCR).
+- type: R
+- quote: "Before the year 1765, Dr. Black had made many experiments on the heats communicated to water by different solid bodies ... The registers of these experiments remain among Dr. Black's papers, most of them dated, and partly written by himself, and partly by Mr. Irvine. They are all previous to 1770."
+- translation: none
+- edition opened: OCR only
+- note: the registers were not opened.
+
+### L-B3-23
+- claim: Black defines the capacity for heat from the mixture of mercury and water.
+- class: content of a paper (definition)
+- source: Lectures 1803 vol. 1, p. 81.
+- type: R (the text of a lecture, printed 1803)
+- quote: "Quicksilver, therefore, has less *capacity* for the matter of heat than water (if I may be allowed to use this expression) has; it requires a smaller quantity of it to raise its temperature by the same number of degrees."
+- translation: none
+- edition opened: leaf 163, IMG
+- note: none.
+
+### L-B3-24
+- claim: Black names "latent heat".
+- class: content of a paper (definition)
+- source: Lectures 1803 vol. 1, p. 157.
+- type: R
+- quote: "it is concealed, or latent, and I gave it the name of LATENT HEAT."
+- translation: none
+- edition opened: leaf 239, IMG
+- note: the first print of the term that was found is the Enquiry 1770 (L-B3-27).
+
+### L-B3-25
+- claim: Robison states Black's capacity rule and the gold example, 1 to 19.
+- class: content of a paper
+- source: Robison, Notes and Observations, Lectures 1803 vol. 1, p. 506.
+- type: R
+- quote: "Dr. Black estimated the capacities, by mixing the two bodies in equal masses, but of different temperatures; and then stated *their capacities as inversely proportional to the changes of temperature of each by the mixture*."
+- translation: none
+- edition opened: leaf 588, IMG
+- note: none.
+
+### L-B3-26
+- claim: Watt told Black that Wilcke's publication is dated 1772 and gives 72° of the Swedish thermometer.
+- class: tie
+- source: Watt to Black, [9 March 1780], Muirhead vol. 2, p. 118.
+- type: D
+- quote: "I have seen Bergman's book; the date of Wilcke's publication is 1772. Bergman says very little on it, only that the heat thrown out by water in freezing is 72° of the Swedish thermometer."
+- translation: none
+- edition opened: india.history.resource.111621, leaf 151, IMG
+- note: the date of this letter (9 March) is from the OCR of p. 117.
+
+### L-B3-27
+- claim: The Enquiry of 1770 credits latent heat to Black.
+- class: quote (judgement in print)
+- source: An Enquiry into the General Effects of Heat, London: J. Nourse, 1770, preface; first printing.
+- type: D
+- quote: "even that of latent heat, for which he must acknowledge himself strongly prepossessed, is not his property; being the invention of the ingenious Dr. Black, professor of Chemistry at Edinburgh—a man whose modesty is even superior to his merit!"
+- translation: none
+- edition opened: bim_eighteenth-century_an-enquiry-into-the-gene_1770, OCR (the preface was not compared with the image)
+- note: the author was not found.
+
+### L-B3-28
+- claim: Hutchins credits Black with the method to find the freezing point of mercury, and he prints Black's letter of October 1779.
+- class: tie
+- source: Thomas Hutchins, "Experiments for ascertaining the Point of Mercurial Congelation", Phil. Trans. 73 (1783), starred pages (OCR "*305", "*306"); first printing.
+- type: D
+- quote: "the ingenious Dr. Black, Professor of Chemistry at Edinburgh, who favoured me with some remarks on the experiments I made in 1775 to freeze quicksilver, and first suggested this method"
+- translation: none
+- edition opened: https://archive.org/details/jstor-106495 (106495_djvu.txt), OCR
+- note: Black's letter is addressed "To Mr. Andrew Graham, Edinburgh" and dated "[?]th Oct. 1779". The OCR does not show the day.
+
+### L-B3-29
+- claim: Black's letter of 1775 to Pringle reports that boiled water froze first, and it uses Fahrenheit's supercooling.
+- class: content of a paper
+- source: Black, Phil. Trans. 65 (1775), Art. XIII, from p. 124; first printing.
+- type: D
+- quote: "Edinburgh, Feb. 11, 1775"; "Read Feb. 23"; "The consequence was, that ice appeared first upon the boiled water"; "Fahrenheit was the first person who discovered that water, when preserved in tranquillity, may be cooled some degrees below the freezing point without freezing"
+- translation: none
+- edition opened: jstor-106184 (106184_djvu.txt), OCR
+- note: Fahrenheit: use of work.
+
+### L-B3-30
+- claim: Wilcke found that snow always takes a constant 72 degrees of the Swedish thermometer.
+- class: content of a paper
+- source: Wilcke, "Von des Schnees Kälte beym Schmelzen", Der Königl. Schwedischen Akademie der Wissenschaften Abhandlungen ... auf das Jahr 1772, transl. Kästner, vol. 34, 1776, p. 101; reprint in translation.
+- type: D
+- quote: "daß allemal eine gewisse und beständige Grösse davon verlohren geht, die zu des Thermometers 72 Gr. gehört."
+- translation: "that always a certain and constant quantity of it is lost, which belongs to 72 degrees of the thermometer" (translation by the agent)
+- edition opened: dlibra.bibliotekaelblaska.pl.010547-34_300.211284067, leaf 112, IMG
+- note: the Swedish original was not found. Black is not named (IMG pp. 93–104; OCR to p. 116).
+
+### L-B3-31
+- claim: Wilcke uses Richmann's mixture rule.
+- class: content of a paper (use of work)
+- source: Wilcke (German 1776), p. 93.
+- type: D
+- quote: "Nach Richmanns bekannter Regel (m.c + M.C)/(m + M) findet man den Thermometergrad einer Mischung zweyer Wasser von ungleicher Wärme ... Nou. Comm. Petrop. T. I. p. 168."
+- translation: "By Richmann's known rule ... one finds the thermometer degree of a mixture of two waters of unequal heat" (translation by the agent)
+- edition opened: leaf 104, IMG
+- note: none.
+
+### L-B3-32
+- claim: Irvine's son says that Black and Irvine gave the term "capacity" at about the same time.
+- class: quote
+- source: Irvine and Irvine jun., Essays, chiefly on chemical subjects, London 1805, p. 48.
+- type: R
+- quote: "was distinguished by Dr. Black and Dr. Irvine nearly about the same time, by the term capacity."
+- translation: none
+- edition opened: essayschieflyon00irvigoog, OCR (p. 48 shows only as an inset image)
+- note: this competes with Black's own words (Lectures p. 81: "if I may be allowed to use this expression").
+
+---
+
+## 7a. Table of the dates of Black's heat work
+
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| before 1757 | projects of experiments in note-books | Robison, Lectures note p. 504 and footnote ("EDITOR") | R | OCR |
+| 1757 | Black begins his lectures at Glasgow | Lectures p. 116 | R | OCR |
+| winter 1757-58 or 1758-59 | latent heat first taught | Black to Watt, 15 Mar. 1780 | R (by Black) | IMG |
+| 1760 ("anno 1760") | Black sees that heats are not in proportion to the quantity of matter | Lectures p. 79 | R | IMG |
+| 1760 | the thermometer-scale experiment | Lectures p. 57 | R | OCR |
+| 28 March 1760 | the thermometer paper is read to the literary society | Robison, preface p. xxxix | R | IMG |
+| winter 1760-61 | Fitzmaurice, Menish and Farquhar attend | Black to Watt 1780 | R | IMG |
+| 1761 | the doctrine of vapour taught before any experiment | Robison, preface p. xli | R | IMG |
+| December 1761 | the decisive ice experiment | Robison, preface p. xxxvi | R | IMG |
+| winter 1761-62 (inferred) | Irvine and Pat. Wilson attend; the club paper "about that time, or soon after" | Black to Watt 1780 | R | IMG |
+| 1762 | the two ice experiments are read in the Glasgow club | Lectures p. 125, note | R | IMG |
+| 23 April 1762 | the paper is read in the Faculty-room society | Robison, preface p. xxxviii ("registers") | R (cites D) | IMG |
+| 4 October 1762 | the first steam experiment | Lectures p. 157 | R | IMG |
+| winters 1762-63 and 1763-64 | "numbers of gentlemen" attend | Black to Watt 1780 | R | IMG |
+| before 1763 | the date in Watt's answer to Magellan | Watt to Black, 1 Mar. 1780 | D (letter) | OCR |
+| summer 1764 | the precise quantity of the heat of steam | Robison, preface p. xlii | R | IMG |
+| 9 October 1764 | the distillation with Irvin: 739 to 774 | Lectures pp. 171–172 | R | IMG |
+| "a few weeks after" Oct. 1764 | Watt's trials: 825 | Lectures p. 173 | R | IMG |
+| winter 1764-65 | Desnitzky and Tretiakoff attend | Black to Watt 1780 | R | IMG |
+| before 1765 | the heats of solids by mixture | Robison, note p. 504 | R | OCR |
+| winter 1766-67 | Black begins at Edinburgh | Black to Watt 1780 | R | IMG |
+| Nov.–Dec. 1769 | Crell attends | Black to Watt 1780 | R | IMG |
+| before 1770 | the registers of the capacity experiments | Robison, note p. 504 | R | OCR |
+| 1770 | the Enquiry is printed and credits Black | Enquiry, preface | D | OCR |
+| Nov.–Dec. 1772 | Henry Gahn attends | Black to Watt 1780 | R | IMG |
+| 15 March 1780 | Black lists these facts for Watt | Muirhead 1854 | D (letter, reprint) | IMG |
+
+---
+
+## 7b. Test of the step 5 rows
+
+| Row | Verdict | Evidence |
+|---|---|---|
+| P2 head ("read 1755, usual account"; pp. 157–225) | pp. 157–225 confirmed (IMG of the first and the last page). "Read 1755": the page has only "June 5. 1755." | L-B3-1 |
+| P2.R1 | Partly wrong. The quotes on pp. 174 and 176 are confirmed. "120 grains to 52 grains, a loss of 7/12" is wrong: 68/120 = 17/30, and 7/12 belongs to the 1 oz experiment of p. 172. The sample that "lost more than the half" weighed 3 oz (p. 174), not about an ounce. | §4a |
+| P2.R2 | Confirmed in substance: "fixed air" (p. 199) and the cycle by weight (pp. 175–179, 194–196). | §5.1 |
+| P3.R1 | Confirmed in the OCR: Phil. Trans. 65, Art. XIII, letter "Edinburgh, Feb. 11, 1775", "Read Feb. 23". Boiled water froze first. Fahrenheit's supercooling is cited. The start page 124 is only partly legible in the OCR. | L-B3-29 |
+| P4.R1 | Confirmed in the OCR: Black's letter dated "[?]th Oct. 1779", to Andrew Graham, printed in Hutchins, Phil. Trans. 73 (1783). The method: freeze the mercury in a wide tube around the bulb of the thermometer. | L-B3-28 |
+| P5.R1 | Confirmed (IMG p. 122). The room at 47°F and the water at 33°F are on pp. 120–121 (OCR only). | §4b |
+| P5.R2 | Confirmed in substance (IMG pp. 79–81). The words "may be said to have less capacity" are on p. 82 (OCR). | §5.4 |
+| P5.R3 | 810 and 830 are confirmed (IMG p. 158). "not less than 850" from the preface: OCR only, not seen on an image. | F5 |
+| P5.R4 | Confirmed (IMG pp. xxxvi, xxxviii, 171). Add 28 March 1760 (p. xxxix). | §7a |
+| P5.R5 | Confirmed (IMG p. 79). The reference is in Black's first person in the text of the lecture (p. 79), not in a note by Robison. The spelling "Godolin" is as printed. | L-B3-13 |
+| P6.R1 | Confirmed: the preface names Black (OCR); "latent heat" and "140 degrees" (IMG pp. 40–42). Publisher J. Nourse (OCR of the title page). The compiler was not found. | L-B3-27, F2 |
+
+---
+
+## 8. Episode proposals
+
+**E1. The club paper and the pupils (Glasgow, 1757–1764).**
+- situation: Black teaches latent heat from 1757-58 or 1758-59 (letter of 15 Mar. 1780, Muirhead p. 119).
+- work:
+  - The ice experiments give 139 or 140, and 143 (Lectures pp. 120–125).
+  - They were read in the club in 1762 (p. 125, note). Robison gives 23 April 1762 from the registers (p. xxxviii).
+- consequence:
+  - 4 Oct. 1762: the first steam trial (p. 157).
+  - 9 Oct. 1764: the distillation with Irvin (p. 171).
+  - "A few weeks after": Watt gets 825 (p. 173).
+
+**E2. The priority letters of March 1780.**
+- situation: Magellan prepares a history that credits Wilcke (Watt to Black, 9 Mar. 1780, p. 118; the Magellan sentence is from the OCR).
+- work:
+  - Black lists the witnesses year by year (letter of 15 Mar. 1780, pp. 119–120).
+  - Watt gives his facts: Wilcke's date is 1772; the value is 72° Swedish (p. 118).
+- consequence:
+  - Black states his intention "to publish myself next summer" (p. 119). Nothing was printed.
+  - Robison's preface and notes of 1803 repeat the priority claim (pp. xxxvii, 503–504).
+
+**E3. Two finders, two units (1762 and 1772).**
+- situation: Black's 143 degrees of Fahrenheit's scale (Lectures pp. 124–125).
+- work:
+  - Wilcke gets 72 Swedish degrees from snow and hot water. He builds on Richmann's rule (German 1776, pp. 93–103).
+  - Kästner's conversion: 72 Swedish degrees = 129.6 Fahrenheit degrees above the ice point (p. 101, note).
+- consequence: Robison (p. 507) takes Wilcke's words "specific heats" and "relative heats" and the gold value 0,0526.
+- note: the two numbers measure different quantities in different units. The comparison of 129.6 with 143 is the agent's; no source states it.
+
+---
+
+## 9. Not found, not legible
+
+- The author of the Enquiry 1770: not found.
+- The Swedish original of Wilcke (Kongl. Vetenskaps Academiens Handlingar for 1772): not found on archive.org. The volume number 33 (task) is not confirmed.
+- Wilcke tables, pp. 95–98: several small fractions in column D were read with doubt (24 7/12, 25 1/6, 10 5/14, 10 1/10, and the rows 15:1 and 16:1 on p. 98). Not every row was checked by arithmetic; the spot checks agree.
+- Wilcke p. 102, row 4:3, column D: "20⅗" or "20 3/7". The rule gives 20 3/7.
+- Wilcke p. 104: "ohngefähr 1⅓" (reading uncertain).
+- Lectures p. 77, Musschenbroek's Latin sentence: OCR only. As read in the OCR (not checked): "Est enim ignis aequaliter per omnia, non admodum magna, distributus, ita ut in pede cubico auri et aëris et plumarum, par ignis sit quantitas".
+  - Translation by the agent: "For fire is distributed equally through all things, not very large ones, so that in a cubic foot of gold and of air and of feathers there is an equal quantity of fire."
+  - Not IMG.
+- Lectures pp. 503–505 (Wilcke in 1771; "before 1757"; "before 1765"; "previous to 1770"): OCR only. The exact page of each sentence was not found.
+- The preface figures "not less than 850" and "seven or eight hundred": OCR only.
+- Lectures pp. 120–121 (the sizes of the globes, the room at 47°F, 5 oz): OCR only.
+- Black's thesis of 1754: no page image opened; the leaf rule was not tested.
+- The registers of the Glasgow society (23 April 1762): not opened.
+- Watt to Black, 9 March 1780: the date line was seen only in the OCR.
+- Black's Phil. Trans. paper of 1775 and the letter of 1779: no page images opened. The JSTOR items hold PDFs; these were not rendered.
+- Black 1756 pp. 158–167, 180–193, 200–209, 212–219 and 222–223: OCR only.
+
+## 10. Sites and tools
+
+- archive.org with curl worked for the seven items: djvu.txt, page_numbers.json, metadata, and `page/leafN_w1000.jpg`.
+- `india.history.resource.111621_djvu.txt` gave 404. The files are named `111621_djvu.txt` and `111621_page_numbers.json`.
+- `jstor-NNNNNN_djvu.txt` gave 404. The files are named `NNNNNN_djvu.txt`.
+- The djvu.txt of the Lectures has no page breaks. The leaves were found from page_numbers.json, and by estimate for the preface (then checked on the images).
+- Irvine (a Google scan): some even pages appear only as small inset images inside the leaf of the odd page.
+- PIL two-page composites (`py/pair.py`) were used for reading. A narrow crop (0.02–0.78 of the width) cut off text, so the full width was used.
+- No sub-agents. No outside service other than archive.org.
+
+
+## REPORT 8.2 thermometers and mixtures (Newton 1701, Amontons, Fahrenheit 1724, Boerhaave 1732, Taylor 1723, Martine 1740, Richmann 1750, Cullen 1756, brief items) (agent `s6-thermo`, file `ch03-thermo.md`)
+
+STATUS: COMPLETE
+
+# Step 6 report, chapter 3: thermometers and the method of mixtures, 1701 to 1756 (agent `s6-thermo`)
+
+Work 2026-12-11. Scratch folder: `~/AppData/Local/Temp/claude/s/992101074435/scratchpad/s6/thermo/`. Ledger prefix `L-M3-`.
+All degrees are recorded as printed. "F" in this report means "Fahrenheit's scale as the source names it"; no conversion is made from recollection.
+
+## 1. Summary for the main agent
+
+Argument of each source (all IMG unless marked):
+1. Newton 1701 (anonymous), PT 22, pp. 824-829: scale, col. 1 = 12·2^(col2−1); oil to about 72; hot iron in wind above; rule p. 827 "ut calor totus ferri", p. 828 "excessus". No times printed.
+2. Amontons 1702 (p. 155 ff., OCR), 1703 (pp. 50-56, 200-210): air thermometer; boiling 73, freezing 51½ pouces; zero of spring = "extrême froid", no number.
+3. Taylor 1723, PT 32 p. 291: mixtures of k parts boiling water; oil reading ∝ k; no numbers.
+4. Fahrenheit 1724, PT 33: fixed points 0, 32, 96; boiling table (water 212 measured); supercooling 2-4 March 1721 "Styli V."; mercury SG 13575/10000.
+5. Boerhaave 1732, Leiden pp. 269-270 (Leipzig pp. 231-232, Exp. XX, Coroll. 11-12): water 212 + 32 equal weights "calorem graduum 90"; 3 vol. mercury = 2 vol. water; "Ignis ... ut per spatia"; trials made by Fahrenheit for him.
+6. Martine 1740, pp. 258-262: four tables, equal volumes mercury/water; water "about twice so slow"; agent fit k(Hg)/k(water) = 1.86, 1.89.
+7. Richmann 1750, Novi Comm. Petrop. 1: (am+bn)/(a+b) (pp. 152-154); table p. 158 recomputes; Exp. III-VI and three formulas (pp. 168-173); cooling law D_n = (a−b)^n/a^(n−1) (p. 193).
+8. Krafft, Comm. Petrop. 14 p. 230: (11am+8bn)/(11a+8b) fitted on 44 + 120 → 76; experiments 1739.
+9. Cullen 1756, EO vol. 2 pp. 145-156 ("May 1. 1755"): evaporation cold; ether in vacuo froze water.
+10. Réaumur 1730 p. 489: 1000 / 1080. Celsius 1742: German 1894 translation only.
+
+Flags:
+- F1 Newton: p. 827 whole heat, p. 828 excess.
+- F2 First naming of Newton found: Martine 1740 p. 227.
+- F3 Amontons: no numerical zero.
+- F4 Fahrenheit: 212 measured, not fixed; no reading inside supercooled water.
+- F5 Boerhaave "90" = half difference; mean 122. Richmann p. 171 refutes (n−m)/2.
+- F6 Boerhaave "20 ad 1"; Fahrenheit 13.575; Martine 13½. No mercury-trial temperatures printed.
+- F7 Step 5 scan b3053219x_0001 is Leipzig, not Leiden (Leiden = b30414313_0001).
+- F8 Martine 48/3½ = 13 5/7, printed 13½.
+- F9 Krafft text "80", table "85".
+- F10 Richmann col. VII (vessel + thermometer = 1½ measures) does not recompute in 25 of 30 rows (Tab. I: 5 of 10; Tab. II: 20 of 20).
+- F11 Celsius: translation heads "IV. Bd. 1742. p. 197-205"; step 5 says vol. 3, pp. 171-180.
+- F12 Cullen does not name Black.
+
+Counts: 15 ledger rows; 21 step 5 rows (18 tested, 3 skipped for s6-bernoulli); 6 scripts for recomputes.
+
+## 2. Head of each paper
+
+| source | title (original) | where | date read / printed | scan | leaf rule (tested on) |
+|---|---|---|---|---|---|
+| Newton | Scala graduum caloris. Calorum descriptiones & signa | Phil. Trans. 22, no. 270, pp. 824-829 | issue "March-April 1701" (step 5); not printed on the pages seen | archive.org `jstor-102813` (PDF p. 1 = JSTOR cover) | PDF page = journal page − 822 (p. 824 = PDF 2) |
+| Amontons 1702 | Discours sur quelques propriétés de l'Air, & le moyen d'en connoître la température dans tous les climats de la Terre | Mém. Acad. 1702, pp. 155 ff. | margin "1702. 28. Juin." (OCR) | `histoiredelacad02laca` | page_numbers.json (ch02 rule) |
+| Amontons 1703 (1) | Le Thermometre réduit à une mesure fixe & certaine ... | Mém. Acad. 1703, pp. 50-56 | not seen | `histoiredelacad03laca` | p. 52 = leaf220 (json wrong by 2 here) |
+| Amontons 1703 (2) | Remarques sur la Table des degrés de chaleur, extraite des Transactions Philosophiques du mois d'Avril 1701 | Mém. Acad. 1703, pp. 200-210 | title: read by Geoffroy "Mardi 24 Juillet 1703"; margin "1703. 4. Août." | same | p. 200 = leaf378, p. 204 = leaf384 |
+| Taylor | An Account of an Experiment, made to ascertain the Proportion of the Expansion of the Liquor in the Thermometer, with Regard to the Degrees of Heat | Phil. Trans. 32, p. 291 | not printed on the page | `jstor-103619` | PDF p. 2 = p. 291 |
+| Fahrenheit | (a) Experimenta circa gradum caloris liquorum nonnullorum ebullientium instituta; (b) Experimenta & Observationes de Congelatione aquæ in vacuo factæ; (c) Materiarum quarundam gravitates Specificæ; (e) Barometri novi descriptio | Phil. Trans. 33, nos. 381-382: pp. 1-3, 78-84, 114-118, 179-180 | experiments 2-4 March 1721 "(Styli V.)" | `jstor-103730`, `-103744`, `-103751`, `-103770` | PDF p. 2 = first page of item |
+| Boerhaave | Elementa Chemiae, tom. 1, "De igne", Experimentum XX | Leiden: Severinus 1732, pp. 269-270; Leipzig: Fritsch 1732, pp. 231-232 | 1732 (title pages, REC) | Leiden `b30414313_0001`; Leipzig `b3053219x_0001` | Leiden n = p + 29 (p. 269 = n298); Leipzig n = p + 71 (p. 231 = n302) |
+| Martine | Essays Medical and Philosophical; Essay IV "Different Thermometers" (running head), Essay V "The Heating and Cooling of Bodies" (running heads) | London 1740, pp. 227-228, 258-262 | first page of Essay V: not found | `bim_eighteenth-century_essays-medical-and-philo_martine-george-md-o_1740` | n = p + 17 (tested p. 227 = n244, p. 259 = n276, p. 262 = n279) |
+| Krafft | De calore ac frigore experimenta varia | Comm. Acad. Sci. Imp. Petrop. 14 (for 1744-1746), pp. 218-239 (contents list, OCR) | experiments "anno 1739" (p. 230 IMG); printing year not seen | `commentariiacade14impe` | p = leaf − 8 (p. 230 = leaf238, IMG) |
+| Richmann (1) | De quantitate caloris, quae post miscelam fluidorum, certo gradu calidorum, oriri debet, cogitationes | Novi Comm. Petrop. 1 (ad annum 1747 et 1748; printed 1750), pp. 152-167 | not printed | `novicommentariac01impe` | p = leaf − 98 (p. 153 = leaf251, p. 158 = leaf256) |
+| Richmann (2) | Formulae pro gradu excessus caloris supra gradum caloris mixti ex nive et sale amoniaco post miscelam duarum massarum aquearum diverso gradu calidarum confirmatio per experimenta | same, pp. 168-173 | formula "Dedi ... an. 1744 d. 19. Oct." (p. 168 IMG); style not printed | same | p. 168 = leaf266 |
+| Richmann (3) | Inquisitio in legem, secundum quam calor fluidi in vase contenti, certo temporis intervallo, in temperie aeris constanter eadem decrescit vel crescit ... | same, pp. 174-197 | not printed | same | p. 184 = leaf282, p. 193 = leaf291 |
+| Cullen | Of the Cold produced by Evaporating Fluids, and of some other Means of producing Cold | Essays and Observations, Physical and Literary, vol. II, Art. VII, pp. 145-156 | footnote "May 1. 1755" (p. 145 IMG): read; Britain NS after 1752 | `essaysobservatio00phil` | p = leaf − 22 (p. 145 = leaf167, p. 155 = leaf177) |
+| Réaumur | Regles pour construire des Thermometres dont les degrés soient comparables ... | Mém. Acad. 1730, p. 452 ff. (contents, OCR); quote p. 489 | not seen | `histoiredelacad03acad` | p. 489 = leaf645 (json) IMG |
+| Celsius | Swedish title: not found (original not opened); German translation heading "(Abhandlungen der schwedischen Akademie. IV. Bd. 1742. p. 197-205.)" | Ostwald's Klassiker reprint, "Abhandlungen über Thermometrie von Fahrenheit, Réaumur, Celsius", 1894 | 1742 | `abhandlungenber00celsgoog` (OCR) | not tested |
+
+## 3. Symbol tables
+
+Newton 1701: no letter symbols. "partes" = degrees of col. 1; oil volume in "partes" with 10000 at melting snow (p. 827-828).
+
+Taylor 1723: no symbols.
+
+Boerhaave 1732: no symbols.
+
+Richmann (1), pp. 152-156:
+| symbol | meaning (words of the paper) | unit | first page |
+|---|---|---|---|
+| a, b, c, d, e | "Massa fluidi" of each part | "mensura" (Krafft: 1 1/2 "pollicis cubici") | 153 |
+| m, n, o, p, q | "calor distributus per hanc massam" = degree of each part | gr. Fahrenheit above 0 (§4, §15 note) | 153 |
+| c (§6) | "massa thermometri" | mensura | 155 |
+| d (§6) | "massa vasis" | mensura | 155 |
+| x (§15 note) | "incognito": true heat at gr. 0 F, unknown | gr. | 167 |
+
+Richmann (2), p. 171: a = colder mass, b = hotter mass, m, n their heats; formulas (1) (am+bn)/(a+b) "meam", (2) Krafft (11am+8bn)/(11a+8b), (3) Boerhaave (n−m)/2.
+
+Richmann (3), p. 193: a = initial difference between the mass and the air; b = decrement in the first moment; n = number of equal moments.
+
+Krafft p. 229: m, a = degree and mass of the colder fluid; n, b = degree and mass of the hotter; x = degree of the mixture; α, β, γ, δ indeterminate coefficients.
+
+Martine: "gr." = degree of his thermometer; "Times ′" = minutes (prime sign under "Times"). Scale not named on pp. 258-262 (not found).
+
+
+## 4. Page maps
+
+### Newton 1701 (anonymous), Phil. Trans. 22, no. 270, pp. 824-829
+
+Scan: archive.org `jstor-102813` (JSTOR early journal content; PDF `102813.pdf`, 7 pages: page 1 = JSTOR cover, PDF page n = printed p. 822+n). First printing. All rows below IMG unless marked.
+
+- p. 824 IMG: heading "VII. *Scala graduum Caloris.* / *Calorum Descriptiones & signa.*" No author name on pp. 824-829. Row 0: "Calor aeris hyberni ubi aqua incipit gelu rigescere. Innotescit hic calor accurate locando Thermometrum in nive compressa quo tempore gelu solvitur." Rows "0,1,2." winter air; "2,3,4." spring and autumn air; "4,5,6." summer air; "6" noon air about July; "12 | 1" "Calor maximus quem Thermometer ad contactum corporis humani concipit. Idem circiter est calor avis ova incubantis."
+- pp. 825-827 IMG: the table (see section "Newton table" below).
+- p. 827 IMG: the two columns explained; the cooling rule; start of the oil thermometer data.
+- p. 828 IMG: oil volumes; the iron bar method; the excess-over-air statement; the wind.
+- p. 829 IMG: 3 lines: "Calores autem sic inventi eandem habuerunt rationem inter se cum caloribus per Thermometrum inventis & propterea rarefactiones olei ipsius caloribus proportionales esse recte assumpsimus."
+
+Newton table (IMG, pp. 824-827). Col. 1 = degree "in proportione arithmetica" (0 at freezing, 12 = body); col. 2 = degree "in ratione geometrica" (1 = body heat). Description abridged after the first words; key numbers kept.
+
+| col 1 | col 2 | description (first words; page) |
+|---|---|---|
+| 0 | (blank) | air in winter when water begins to freeze (824) |
+| 12 | 1 | greatest heat the thermometer takes from the human body; bird hatching eggs (824-825) |
+| 14 3/11 | 1 1/4 | bath nearly the greatest that a hand moved about can bear; blood just drawn (825) |
+| 17 | 1 1/2 (printed "1 ¹", denominator not legible; 1 1/2 by the series) | greatest bath a hand held still can bear (825) |
+| 20 2/11 | 1 3/4 | bath in which floating melted wax sets and loses transparency (825) |
+| 24 | 2 | bath in which wax melts and stays fluid without boiling (825) |
+| 28 6/11 | 2 1/4 | heat between wax melting and water boiling (825) |
+| 34 | 2 1/2 | water boils vehemently; mixture 2 lead, 3 tin, 5 bismuth sets on cooling. "Incipit aqua ebullire calore partium 33 & calorem partium plusquam 34 1/2 ebulliendo vix concipit." Iron cooling stops making water boil at 35 or 36 (hot drops) and 37 (cold drops) (825) |
+| 40 4/11 | 2 3/4 | least heat at which 1 lead, 4 tin, 5 bismuth melts (825) |
+| 48 | 3 | least heat at which equal parts tin and bismuth melt; sets at 47 (825) |
+| 57 | 3 1/4 | 2 tin + 1 bismuth melts; also 3 tin + 2 lead; 5 tin + 2 bismuth sets (825-826) |
+| 68 | 3 1/2 | least heat at which 1 bismuth + 8 tin melts. "Stannum per se funditur calore partium 72 & Defervendo rigescit calore partium 70." (826) |
+| 81 | 3 3/4 | bismuth melts; also 4 lead + 1 tin (826) |
+| 96 | 4 | least heat at which lead melts; "funditur calore partium 96 vel 97 & defervendo rigescit calore partium 95" (826) |
+| 114 | 4 1/4 (printed "4 ⁴", numerator not legible; 4 1/4 by the series) | glowing bodies stop shining in the dark of night (826) |
+| 136 | 4 1/2 | bodies glow in the night dark, not in twilight; "Regulus per se rigescit calore partium 146" (826) |
+| 161 | 4 3/4 | bodies glow in twilight before sunrise, not in clear day (826) |
+| 192 | 5 | heat of coals in a small kitchen fire of bituminous coal without bellows; also of iron as hot as it can glow in such a fire; small wood fire "paulo major ... nempe partium 200 vel 210" (827) |
+
+- Recompute (script `newton1701.py`): col 1 = 12·2^(col2 − 1). Rows at integer col 2 are exact (12, 24, 48, 96, 192). Other rows are rounded: largest differences 14 3/11 (computed 14.2705), 161 (computed 161.452), 81 (computed 80.726). The 11ths are Newton's rounding; no rule for them is printed.
+- p. 827 IMG, the rule of the columns: "In hujus Tabulæ columna prima habentur gradus caloris in proportione arithmetica computum inchoando a calore quo aqua incipit gelu rigescere tanquam ab infimo caloris gradu seu communi termino caloris & frigoris, & ponendo calorem externum corporis humani esse partium duodecim. In secunda columna habentur gradus caloris in ratione geometrica sic ut secundus gradus sit duplo major primo, tertius item secundo & quartus tertio, & primus sit calor externus corporis humani sensibus æquatus."
+  - translation (by the agent): "In the first column of this table are the degrees of heat in arithmetical proportion, the count starting from the heat at which water begins to freeze, as from the lowest degree of heat or the common bound of heat and cold, and putting the external heat of the human body as 12 parts. In the second column are the degrees of heat in geometrical ratio, so that the second degree is double the first, the third likewise of the second and the fourth of the third, and the first is the external heat of the human body as matched by the senses."
+- p. 827 IMG, the conclusions: "Patet autem per hanc Tabulam quod calor aquæ bullientis sit fere triplo major quam calor corporis humani, & quod calor stanni liquescentis sit sextuplo major & calor plumbi liquescentis octuplo major & calor Reguli liquescentis duodecuplo major & calor ordinarius ignis culinaris sexdecim vel septemdecim vicibus major quam calor idem corporis humani." Check: 34/12 = 2.83; 72/12 = 6; 96/12 = 8; 146/12 = 12.2; 192/12 = 16 (script).
+- p. 827 IMG, THE COOLING RULE: "Constructa fuit hæc Tabula ope Thermometri & ferri candentis. Per Thermometrum inveni mensuram calorum omnium usq; ad calorem quo stannum funditur & per ferrum calefactum inveni mensuram reliquorum. Nam calor quem ferrum calefactum corporibus frigidis sibi contiguis dato tempore communicat, hoc est calor quem ferrum dato tempore amittit est ut calor totus ferri. Ideoq; si tempora refrigerii sumantur æqualia calores erunt in ratione geometrica, & propterea per tabulam logarithmorum facile inveniri possunt."
+  - translation (by the agent): "This table was made by means of a thermometer and of red-hot iron. By the thermometer I found the measure of all the heats up to the heat at which tin melts, and by the heated iron I found the measure of the rest. For the heat that heated iron gives in a given time to cold bodies in contact with it, that is, the heat that the iron loses in a given time, is as the whole heat of the iron. Therefore if equal times of cooling are taken, the heats will be in geometrical ratio, and therefore can easily be found by a table of logarithms."
+  - FLAG: on p. 827 the heat lost is "ut calor totus ferri" (as the WHOLE heat), not "as the excess". The excess form comes on p. 828 (next row). Amontons 1703 (p. 204) read the p. 827 sentence literally and objected (see Amontons below).
+- p. 827-828 IMG, oil thermometer: "Primum igitur per Thermometrum ex oleo lini constructum inveni quod si oleum ubi Thermometer in nive liquescente locabatur occupabat spatium partium 10000, idem oleum calore primi gradus seu corporis humani rarefactum occupabat spatium 10256 & calore aquæ jamjam ebullire incipientis spatium 10705 & calore aquæ vehementer ebullientis spatium 10725 & calore stanni liquefacti de fervientis ubi incipit rigescere & consistentiam amalgamentis induere spatium 11516 & ubi omnino rigescit spatium 11496. Igitur oleum rarefactum fuit ac dilatatum in ratione 40 ad 39 per calorem corporis humani, in ratione 15 ad 14 per calorem aquæ bullientis, in ratione 15 ad 13 per calorem stanni defervientis ubi incipit coagulari & rigescere & in ratione 23 ad 20 per calorem quo stannum deferviens omnio rigescit. Rarefactio aeris æquali calore fuit decuplo major quam rarefactio olei, & rarefactio olei quasi quindecim vicibus major quam rarefactio spiritus vini. Et ex his inventis ponendo calores olei ipsius rarefactioni proportionales & pro calore corporis humani scribendo partes 12 prodijt calor aquæ ubi incipit ebullire partium 33 & ubi vehementius ebullit partium 34; & calor stanni ubi vel liquescit vel deferviendo incipit rigescere & consistentiam amalgamatis induere prodijt partium 72, & ubi defervendo rigescit & induratur partium 70." (spelling as printed: "omnio", "defervendo")
+  - measurement equation (Newton's words: "ponendo calores olei ipsius rarefactioni proportionales"): degree t = 12·(V − 10000)/(10256 − 10000), V = oil volume in parts, 10000 at melting snow. Modern form: t = 12 (V − V₀)/(V_b − V₀), a linear scale with fixed points melting snow (0) and body heat (12).
+  - recompute (`newton1701.py`): 10705 → 33.05 (printed 33); 10725 → 33.98 (printed 34); 11516 → 71.06 (printed 72); 11496 → 70.13 (printed 70). Ratios: 40/39 = 1.02564 against 10256/10000 = 1.0256; 15/14 = 1.07143 against 1.0705 (begins) and 1.0725 (vehement); 15/13 = 1.15385 against 1.1516; 23/20 = 1.15 against 1.1496.
+  - FLAG: tin "incipit rigescere" printed 11516 gives 71.06, not the printed 72. The printed ratio 15:13 gives 11538 and 72.09. Inference (not in the source): 11516 can be a misprint of 11538; or 72 is a rounding up. Not decided.
+- p. 828 IMG, the iron bar: "His cognitis ut reliqua investigarem calefeci ferrum satis crassum donec satis canderet & ex igne cum forcipe etiam candente exemptum locavi statim in loco frigido ubi ventus constanter spirabat & huic imponendo particulas diversorum metallorum & aliorum corporum liquabilium notavi tempora refrigerij donec particulæ omnes amissa fluiditate rigescerent & calor ferri æquaretur calori corporis humani. Deinde ponendo quod excessus calorum ferri & particularum rigescentium supra calorem atmosphæræ Thermometro inventum essent in progressione geometrica ubi tempora sunt in progressione Arithmetica, calores omnes innotuere. Locavi autem ferrum, non in aere tranquillo sed in vento uniformiter spirante ut aer a ferro calefactus semper abriperetur a vento & aer frigidus in locum ejus uniformi cum motu succederet. Sic enim aeris partes æquales æqualibus temporibus calefactæ sunt & calorem conceperunt calori ferri proportionalem."
+  - translation (by the agent): "These being known, to find the rest I heated a fairly thick iron until it glowed well, and taking it out of the fire with tongs, also glowing, I placed it at once in a cold place where the wind blew constantly; and putting on it small pieces of different metals and other fusible bodies, I noted the times of cooling until all the pieces lost their fluidity and set, and the heat of the iron became equal to the heat of the human body. Then, supposing that the excesses of the heats of the iron and of the setting pieces above the heat of the atmosphere, found by the thermometer, were in geometrical progression when the times are in arithmetical progression, all the heats became known. I placed the iron not in still air but in a uniformly blowing wind, so that the air heated by the iron was always carried off by the wind and cold air took its place with uniform motion. For thus equal parts of air were heated in equal times and took a heat proportional to the heat of the iron."
+  - model in modern form: θ(t) − θ_a = (θ₀ − θ_a)·r^t with r < 1 constant, i.e. dθ/dt = −k(θ − θ_a). Newton states it as a supposition ("ponendo quod"), with a physical reason (equal parts of air carried off in equal times, each heated in proportion to the heat of the iron).
+  - gap 1: no times, no air temperature, no calibration data are printed. The reader cannot recompute any degree above 72 from the paper.
+  - gap 2: the reason given proves only that the rate of heat given to the air is proportional to the iron's heat (above the air) if the air takes a heat "proportional to the heat of the iron"; this is itself assumed.
+  - gap 3: how the time scale is tied to the degree scale is not printed; two anchors are needed (Newton's p. 829 sentence says the iron degrees agreed with the thermometer degrees; data not printed).
+  - gap 4: p. 827 "ut calor totus ferri" against p. 828 "excessus ... supra calorem atmosphæræ": the two statements are the same only if the air is at the zero of the scale (melting snow). Not stated.
+- names on pp. 824-829: none. No person is named in the paper.
+
+Attribution to Newton: the paper prints no name. Two documents of 1703 call the author "l'Auteur Anglois" (Amontons, Mém. 1703, p. 200 ff.; Histoire 1703, p. 9-10), with no name. Documents that name Newton: see Martine 1740 and Boerhaave 1732 below (if found), else "not found" in this report. The usual attribution (Opuscula 1744; Horsley's Opera, vol. 4, 1782) was not opened: NO.
+
+### Amontons 1702, Mém. Acad. 1702 (printed 1743 per ch02 note [^26-31]), pp. 155-178(?), "Discours sur quelques propriétés de l'Air, & le moyen d'en connoître la température dans tous les climats de la Terre"
+
+Scan: archive.org `histoiredelacad02laca`. Leaf rule: chapter 2 found p. 155 = leaf 331 (IMG). The page_numbers.json gives 155→331, 159→335, 160→336 (consistent with leaf = page + 176 in this range). Text below is OCR unless marked; the ch02 agent saw pp. 155 and 159 as IMG.
+
+- p. 155 (margin "1702. 28. Juin."): the 1699 result restated (masses of air "chargées de mêmes poids" gain equal spring for equal heat); the rise from boiling water is "environ le tiers" of the load from "tempéré" (more than a third from colder, less from hotter). OCR; ch02 IMG.
+- p. 156 OCR: worked case: load 30 pouces → rise 10; 60 → 20; 90 → 30. Mariotte named ("suivant la régle de M. Mariotte"): use of work.
+- p. 157-158 OCR: defects of spirit thermometers (tubes not equal; graduated "à l'aventure" on the greatest cold and heat of some years). A fixed degree is needed: "Il faudroit donc qu'on convînt d'un certain degré de chaleur constant & invariable".
+- p. 159 OCR (ch02: IMG): Colbert's plan of sending thermometers (named: "feu Monsieur Colbert"; no class: a report). The fixed point: "celui de l'eau commune bouillante, l'expérience m'ayant fait connoître qu'elle ne peut acquérir un plus grand degré de chaleur, quelque long-tems qu'elle soit sur le feu, & quelque grand que soit ce feu." Tube ABCD: bore about half a ligne; ball about 3 1/4 pouces.
+- p. 160 OCR: tube 46 pouces, total about 48. In boiling water the enclosed air holds 73 pouces of mercury including the atmosphere "qu'on suppose toujours égal à 28 pouces", i.e. 45 pouces above the level E. Degrees below boiling are counted in pouces and lignes down from the boiling mark, corrected for the barometer above or below 28 pouces.
+- p. 162-164 OCR: how to fill (27 pouces above E at the "tempéré du huitiéme climat" with atmosphere 28 pouces); the mark at 73 − barometer.
+- p. 164 OCR: "J'ai observé avec ces Thermométres, que l'air que nous appellons ici tempéré, soutient environ 19 pouces de mercure moins que celui qui est poussé par un degré de chaleur égal à celui de l'eau bouillante. J'ai dit que nous appellons ici tempéré, parce qu'il n'est pas sûr qu'il soit le véritable, cette connoissance présupposant celle de l'extréme chaud & de l'extrême froid que nous ne connoissons pas encore". So temperate = 73 − 19 = 54 pouces; 54 × 4/3 = 72, consistent with "about a third" (script `amontons.py`).
+- p. 164-165 OCR: 16 June 1702, sun at noon: 13 pouces 2 lignes and a fraction below boiling, 5 pouces 9 lignes and a fraction above temperate (fractions not legible in OCR). Ice water: "le mercure n'y baissa que de deux [pouces] ... du tempéré, c'est-à-dire 21 pouces au-dessous du degré de chaleur de l'eau bouillante, d'où nous devons vrai-semblablement conjecturer qu'il reste encore dans la glace un degré de chaleur fort considérable". So ice water = 73 − 21 = 52 pouces (OCR; the 1703 memoir gives 51 1/2, see below).
+- p. 166-170 OCR: tests before the Academy, Saturday 1 July 1702 and Wednesday 5 July 1702 and Saturday 8 July 1702 (as printed "Samedi x. Juillet": OCR; the day number reads "1" by context). Numbers, recomputed (`amontons.py`): 1 July: load 14 p 4 l + atmosphere 27 p 6 1/2 l = 41 p 10 1/2 l, third = 13 p 11 1/2 l (printed 13 p 11 l +): follows. Observed rise 13 p 1 l and 12 p 3 l. 5 July: 27 p 5 l + 14 p 8 l = 42 p 1 l, third 14 p 1/3 l: follows. Air thermometer: 27 p 3 l + 27 p 5 l = 54 p 8 l, third 18 p 2 2/3 l, minus 15 l = 16 p 11 2/3 l: follows (printed fractions not legible in OCR).
+- p. 170 OCR: cellars of the Observatory: two thermometers fell 18 p 10-11 l and 18 p 6-7 l below boiling. The memoir was read "en l'Assemblée du Mercredi 28 Juin dernier, & relu une seconde fois dans les Assemblées suivantes".
+- p. 172-173 OCR: "Régle de M. Mariotte" (use of work): volumes reduce as 28 : 73; masses 1, 2, 3 go to 28/73, 56/73, 84/73. Then a model: "on ne peut guéres avoir d'autre idée des parties du feu, sinon qu'elles sont en un mouvement continuel & très-violent".
+- End page of the memoir: not seen (OCR continues after p. 173; not read to the end). The step 5 claim "1702 ... extrapolation to zero spring" is NOT in the 1702 text read here; it is in the 1703 memoir (next block).
+
+### Amontons 1703 (1), Mém. Acad. 1703, pp. 50-56, "Le Thermometre réduit à une mesure fixe & certaine, & le moyen d'y rapporter les observations faites avec les anciens Thermométres"
+
+Scan: archive.org `histoiredelacad03laca` (year 1703 volume; printing year not checked: title page not seen). Leaf rule: TESTED: p. 50 = leaf 218, p. 52 = leaf 220, p. 53 = leaf 221 (IMG). The page_numbers.json is wrong by 2 here (it gives 52→218). Near p. 200 the json is right: p. 200 = leaf 378, p. 204 = leaf 384 (IMG; a plate "Planche 6" lies between).
+
+- p. 50 IMG: title; margin "1703. 18. Avril." (date of reading; type D).
+- p. 51 IMG: Sanctorius named (thermometer acts by weight of air as much as by heat): judgement in print. Reference to "les Mémoires de Juin 1702".
+- p. 52 IMG, THE EXTREME COLD (zero spring): "Celle qui monte indique les degrés de chaleur ; c'est-à-dire, la quantité de pouces & de lignes en hauteur de Mercure que la chaleur fait soutenir au ressort de l'air ; d'où il paroît que l'extrême froid de ce Thermométre seroit celui qui réduiroit l'air à ne soutenir aucune charge par son ressort, ce qui seroit un degré de froid beaucoup plus considérable que celui que nous tenons pour très-froid ; puisque l'expérience nous a fait connoître que si la chaleur de l'eau bouillante rend le ressort de l'air capable de soutenir une charge égale à celle de 73 pouces de Mercure, le degré de chaleur qui reste dans l'air, quand l'eau se géle, est encore assez" / p. 53 IMG: "grand pour lui en faire soutenir une égale à 51 1/2, ce qui mérite une attention très-particuliere."
+  - translation (by the agent): "The [graduation] that rises shows the degrees of heat, that is, the quantity of inches and lines in height of mercury that the heat makes the spring of the air hold up; from which it appears that the extreme cold of this thermometer would be that which reduced the air to hold up no load by its spring, which would be a degree of cold much greater than what we take as very cold; since experience has shown us that if the heat of boiling water makes the spring of the air able to hold a load equal to 73 inches of mercury, the degree of heat that remains in the air when water freezes is still great enough to make it hold one equal to 51 1/2, which deserves very particular attention."
+  - FLAG: Amontons makes NO numerical extrapolation to the zero. He gives the two points (73 at boiling, 51 1/2 at freezing) and says the zero of spring is the "extrême froid" of this thermometer. Any "−239 °C" or "−248 °C" figure is a later calculation, not in this page.
+  - recompute (`amontons.py`, agent's own, not in source): 51 1/2 : 73 = 103/146 = 0.7055 (Amontons himself uses "la raison de 103 à 146", 1703 p. 207, OCR). On Newton's scale (0 freezing, 34 1/2 boiling, from Amontons's own equivalence p. 200) a linear zero of spring lies at −82.6 Newton degrees, i.e. 2.39 times the freezing-to-boiling interval below freezing. Conversion to modern degrees: not made (no source in hand).
+- p. 53 IMG: the figure: two thermometers side by side. "Ancien Thermometre" scale 1 to 100 with marks très-froid / froid / tempéré / chaud / très-chaud. "Nouveau Thermometre" two scales: "degrés de chaleur" 49 to 59 (rising) and "degrés de froid" 24 to 14 (falling), with "complément l'un à l'autre à 73". Labels: "Congélation du suif" (59), "Grandes chaleurs du 8e climat" (58), "Caves de l'Observatoire" (54), "Congélation de l'eau" (between 51 and 52: 51 1/2 by the text), "Grand froid du 8e climat" (50).
+- p. 54 OCR: greatest and least heat at Paris "sont à peu près entr'eux comme 6 à 5"; if the loss of heat were total, no body would stay liquid: "l'état naturel des corps est la solidité".
+- p. 55-56 OCR: method to re-graduate old thermometers ("lignes réduites"); example: old division 50 = 54 pouces rising = 19 descending = "environ les trois quarts de celui de l'eau bouillante" (54/73 = 0.74).
+
+### Amontons 1703 (2), Mém. Acad. 1703, pp. 200-210+, "Remarques sur la Table des degrés de chaleur, extraite des Transactions Philosophiques du mois d'Avril 1701; lûes par M. Geofroy en l'Assemblée du Mardi 24 Juillet 1703"
+
+- p. 200 IMG: title as above; margin date "1703. 4. Août." FLAG: the title says read by Geoffroy on Tuesday 24 July 1703; the margin says 4 August 1703. Two dates on one page; both type D. Geoffroy read it (not Amontons): an act of Geoffroy, recorded here.
+- p. 200 IMG, the conversion: "il paroît que ce degré de chaleur que l'Auteur nous détermine ici pour le premier de sa graduation, est le même que celui marqué sur la graduation de mon Thermometre à 51 pouces 6 lignes, & celui qu'il appelle 34 1/2 qu'il dit que l'eau bouillante ne peut passer, est celui qui est marqué sur mon Thermometre à 73 pouces : si bien que si de ces 73 pouces, on ôte 51 pouces 6 lignes, la différence sera 21 pouces 6 lignes, qui étant divisés par 34 1/2, donneront 7 lignes 11/23 de mon Thermometre, pour chacun des degrés de celui de l'Auteur." (fraction printed small; read 11/23; recompute 258/34.5 = 172/23 = 7 11/23 lignes: follows). Winter air 0 to 2 Newton degrees = 51 p 6 l to 52 p 8 22/23 l: recompute 52 p 8 22/23 l: follows.
+  - also p. 200 IMG: objection to Newton's zero: "toute quantité de chaleur pouvant être appellée chaude ou froide, selon qu'on la compare ou à l'extrême froid ou à l'extrême chaud ; ce degré de chaleur, par exemple, où l'eau se congele, pouvant être un degré de chaleur considérable comparé à l'extrême froid."
+- p. 201-203 OCR: comparison row by row; pulse-rate table (pulse has no relation to heat); his own melting points of wax 67 p 3 l, tallow 61 p 10 l, butter 59 p 9 l.
+- p. 204 IMG, against the geometric column: "elle me paroît assez inutile, étant même fondée sur un faux principe, qui est que l'eau qui commence à se geler n'a aucun degré de chaleur, ce qui est très-contraire à l'expérience ... il est bien plus vrai-semblable que ces degrés de chaleur ne sont entr'eux, que comme les nombres 59 1/?, 66 ?/?, & 73" (fractions small, not legible on the image at w1000; OCR also illegible).
+- p. 204 IMG, ON THE COOLING RULE (judgement in print of Newton's rule by Amontons): "Ce que l'Auteur dit du fer chaud dont il s'est servi pour trouver les degrés de chaleur qu'il n'a pû avoir par le Thermométre, n'est pas fort intelligible. Voici ses termes traduits du Latin : *La chaleur que le fer échauffé communique dans un certain tems aux corps froids qui le touchent, est comme la chaleur entiere du fer.* Il y a apparence qu'il faut entendre celle qui lui reste ; ... Ainsi, suivant l'Auteur, un fer chaud qui pendant un certain tems auroit perdu la moitié de sa chaleur, n'en perdroit que la moitié de la moitié, c'est-à-dire le quart, dans un autre tems égal au premier, le 1/8 dans un troisiéme tems, le 1/16 dans un quatriéme tems, & ainsi du reste. Mais il paroît que ce raisonnement suppose sans aucun fondement, que la raison de 2 à 1 regne continuellement dans cette progression décroissante ; toute autre raison comme de 3 à 1, de 4 à 1,"
+  - p. 205 OCR (continuation): "&c. pouvant de même s'y rencontrer, suivant que l'air qui environne le fer ... est plus ou moins froid, que ce fer est plus ou moins chaud, & que les tems des refroidissemens sont plus ou moins grands ... il faudroit avoir autant de Tables de Logarithmes qu'il peut y avoir de différentes progressions Géométriques ... encore faudroit-il toujours connoître deux degrés de chaleur de chaque progression."
+  - translation of the p. 204 core (by the agent): "What the Author says of the hot iron ... is not very intelligible. Here are his words translated from the Latin: *The heat that heated iron gives in a certain time to the cold bodies touching it is as the whole heat of the iron.* It seems one must understand the heat that remains to it ... Thus, according to the Author, a hot iron that in a certain time had lost half its heat would lose only half of the half, that is the quarter, in another equal time ... But it seems this reasoning supposes without any ground that the ratio of 2 to 1 holds continually in this decreasing progression; any other ratio, as 3 to 1, 4 to 1, [etc., could equally occur]."
+  - note (agent): Amontons reads "ratio 2 to 1" into Newton; Newton's text fixes no ratio. Amontons's last point (two known degrees are needed for each progression) is the same as gap 3 above.
+- p. 205-206 OCR: Amontons's own bar: iron bar 30 livres, 59 pouces long; distances from the hot end: thin glass melts 4 p 6 l; lead 8 p 6 l; gunpowder same; tin 11 p; solder (3 lead, 2 tin) 12 p; water drops boil 22 p; white wax 30 p 8 l; tallow 39 p; butter 42 p. He converts distances to his thermometer by linear proportion between the points known on both (boiling water, wax, tallow, butter): a linear-distance assumption, not Newton's geometric one.
+- p. 206-208 OCR: against Newton's ratios of rarefaction (air 10 × oil, oil 15 × spirit): his air thermometer volume ratio freezing to boiling "148 ? à 149 ?" (OCR damaged), oil 10000 : 10705 "ou comme 14 à 15", eau-de-vie 472 : 515 "ou comme 11 à 12"; with Mariotte's law, air at one atmosphere would expand "suivant la raison de 103 à 146". Not verified on the image.
+- p. 208-210 OCR: the "TABLE DE PLUSIEURS DEGRÉS de chaleur" comparing Newton's degrees (converted) with his own, all "exprimés par le nombre de pouces & de lignes de mercure ... dans l'eau bouillante cette hauteur de mercure seroit de 73 pouces". OCR too damaged to copy; not transcribed (image of pp. 208-210 not opened).
+- Histoire 1703, pp. 6-10 OCR (Fontenelle's summary, "Sur le nouveau Thermométre de M. Amontons"; marginal "V. les Mém. p. 50 & 200"): reports that Amontons used his thermometer "pour examiner une Table des degrés de chaleur, insérée dans les Transactions Philosophiques au mois d'Avril 1701"; "l'Auteur Anglois" not named; "il vaut mieux suspendre son jugement". Also (Histoire 1703, OCR line about Homberg): Homberg explains "un fait assez étonnant, que M. Amontons a découvert en travaillant à son Thermométre ... quand de l'eau boût autant qu'elle peut bouillir, son degré de chaleur n'augmente plus".
+- names: Newton (as "l'Auteur Anglois", unnamed): judgement in print (Amontons → Newton). No answer of Newton found. Mariotte: use of work. Geoffroy: read the memoir (act). Sanctorius: judgement in print.
+
+### Brook Taylor 1723, Phil. Trans. 32, p. 291 (one page)
+
+Scan: archive.org `jstor-103619` (PDF 2 pages: page 1 cover, page 2 = p. 291). IA metadata date 1722-01-01, volume 32. Number of the issue: not printed on p. 291 (not found). First printing.
+
+- p. 291 IMG, title: "III. *An Account of an Experiment, made to ascertain the Proportion of the Expansion of the Liquor in the Thermometer, with Regard to the Degrees of Heat.* By Brook Taylor, LL.D. R.S.S."
+- full text IMG: "IT has, I believe, been generally supposed, tho' not proved, that the Expansion of the Liquor in the Thermometer, is proportional to the Increase of Heat. To determine this Matter with Certainty, I made the following Experiment. / I provided a good Linseed Oil Thermometer, which I marked with small Divisions, not equal in Length, but equal according to the Capacity of the Tube in the several Parts of it, as all Thermometers ought to be graduated. I likewise provided two Vessels of thin Tin, of the same Shape, and equal in Capacity, containing each about a Gallon. Then (observing in every Trial, that the Vessels were cold, before the Water was put in them, as also that the Vessel I measured the hot Water with, was well heated with it) I successively fill'd the Vessels with one, two, three, *&c.* Parts of hot boiling Water, and the rest cold; and at last with all the Water boiling hot; and in every Case I immersed the Thermometer into the Water, and observed to what Mark it rose, making each Trial in both Vessels for the greater Accuracy. And having first observed where the Thermometer stood in cold Water, I found that its rising from that Mark, or the Expansion of the Oil, was accurately proportional to the Quantity of hot Water in the Mixture, that is, to the Degree of Heat."
+- measurement equation (agent): mixture of k parts boiling water (degree h) and n − k parts cold water (degree c), by volume, one liquid: the assumed degree of the mixture is c + (k/n)(h − c) ("proportional to the Quantity of hot Water ... that is, to the Degree of Heat"). Reading R_k − R_0 ∝ k. Modern: T_mix = c + (k/n)(h − c) needs equal heat capacity per unit volume over the range, and no heat to the vessel and air.
+- data: NONE printed: no number of parts, no readings, no degrees, no temperatures of the cold water. Cannot recompute. Uncertainty: none stated.
+- assumption (stated): the mixing rule itself ("that is, to the Degree of Heat") is the definition of the degree; the test is therefore a test of the oil against the mixing rule, not of either alone (agent's note: circular unless the mixing rule is given independently).
+- assumption (stated): vessels cold before filling; measuring vessel pre-heated.
+- names: none.
+
+### Fahrenheit 1724, Phil. Trans. 33
+
+Scans: archive.org `jstor-103730` (boiling), `jstor-103744` (congelation), `jstor-103751` (specific gravities), `jstor-103760` (areometer), `jstor-103770` (barometer). All first printing; IMG for the pages named.
+
+(a) "I. *Experimenta circa gradum caloris liquorum nonnullorum ebullientium instituta.* A Daniele Gabr. Fahrenheit, R. S. S.", pp. 1-3 ("Vol. XXXIII." at foot of p. 1; Phil. Trans. No. 381 by the footnote of paper (c), p. 117 IMG).
+- p. 1 IMG: "CUM elapsis abhinc circiter decem annis in Historiâ Scientiarum Societatis Regiæ Parisiensis legissem, quod celeberrimus *Amontonius*, ope alicujus thermometri ab eo inventi, detexisset, aquam fixo caloris gradu ebullire; statim magno accendebar desiderio, thermometrum ejusmodi mihimet ipsi præparare". Then the mercury idea: "In mentem autem mihi veniebant ea, quæ solertissimus ille rerum naturalium scrutator de rectificatione barometrorum scripserat; observaverat enim altitudinem columnæ mercurialis in barometro a vario temperamento mercurii aliquantulum (satis sensibiliter tamen) turbari. Ex his rebar, quod thermometron fortasse e mercurio construi posset".
+  - translation (by the agent): "When, about ten years ago, I had read in the History of the Royal Academy of Sciences of Paris that the celebrated Amontons, by means of a thermometer he had invented, had discovered that water boils at a fixed degree of heat, I was at once fired with a great desire to make myself a thermometer of that kind ... There came to my mind what that most skilful searcher of nature had written on the correction of barometers; for he had observed that the height of the mercury column in the barometer is somewhat (yet sensibly) disturbed by the varying temperature of the mercury. From this I thought that a thermometer could perhaps be made of mercury".
+  - class: use of work (Fahrenheit uses Amontons's finding). "circiter decem annis" before 1724 = about 1714 (inference; the date of the reading of the Histoire is not printed).
+- p. 2 IMG: "Tres jam erant anni elapsi, in quibus opticis aliisque incubuissem laboribus". Table (IMG, column heads word for word):
+
+| Liquores. | Gravitas specifica Liquorum ad 48 Gr. calidorum. | Gradus ebullitione acquisiti. |
+|---|---|---|
+| *Spiritus vel Alcohol vini.* | 8260 | 176 |
+| *Aqua Pluvia.* | 10000 | 212 |
+| *Spiritus Nitri.* | 12935 | 242 |
+| *Lixivium cineris clavellati* | 15634 | 240 |
+| *Ol. Vitrioli* | 18775 | 546 |
+
+- p. 2-3 IMG, the 48th degree: "calculo illorum gravitatem ad 48 gradum (qui in thermometris meis medium tenet locum inter terminum intensissimi frigoris arte commixtione aquæ, glaciei, salisque Armoniaci, vel etiam maritimi, confecti, & inter terminum caloris, qui in sanguine hominis sani reperitur) revocavi." So the scale in this paper: 0 = salt-ice-water mixture, 96 = blood of a healthy man (48 is the midpoint; 96 is implied, not printed here).
+- p. 3 IMG: volatile oils: boiling degree keeps rising; fixed oils: mercury boils with them; "Excepto spiritu vini & aqua, fortasse etiam gradus cœterorum liquorum hic commemoratorum variabit".
+- No mixture experiment in this paper.
+
+(b) "VIII. *Experimenta & Observationes de Congelatione aquæ in vacuo factæ* a D. G. Fahrenheit, R. S. S.", pp. 78-84; plate "Philosoph. Transact. No 382." with Fig. 6 (the evacuated glass ball). IMG pp. 78-84.
+- p. 78 IMG, dates: "dies secundus, tertius & quartus *Martii*, (Styli V.) Anni 1721." Style: "Styli V." = Old Style, as printed.
+- p. 78-79 IMG, THE SCALE: "Duo potissimum genera thermometrorum a me conficiuntur, quorum unum spiritu vini & alterum argento vivo est repletum ... Thermometrorum scala, quæ meteorologicis observationibus solummodo inserviunt, infra a Zero incipit & 96to gradu finitur. Hujus scalæ divisio tribus nititur terminis fixis, qui arte sequenti modo parari possunt; primus illorum in infima parte vel initio scalæ reperitur, & commixtione glaciei, aquæ, & salis Armoniaci vel etiam maritimi acquiritur; huic mixturæ si thermometron imponitur, fluidum ejus usque ad gradum, qui zero notatur, descendit. Melius autem hyeme, quam æstate hoc experimentum succedit. Secundus terminus obtinetur, si aqua & glacies absque memoratis salibus commiscentur, imposito thermometro huic mixturæ, fluidum ejus tricesimum secundum occupat gradum, & terminus initii congelationis a me vocatur; aquæ enim stagnantes tenuissima jam glacie obducuntur, quando hyeme liquor thermometri hunce gradum attingit. Terminus tertius in nonagesimo sexto gradu reperitur; & spiritus usque ad hunc gradum dilatatur, dum thermometrum in ore vel sub axillis hominis in statu sano viventis tam diu tenetur donec perfectissime calorem corporis acquisivit."
+  - translation (by the agent): "Two kinds of thermometer above all are made by me, one filled with spirit of wine, the other with quicksilver ... The scale of the thermometers that serve only for meteorological observations begins below at zero and ends at the 96th degree. The division of this scale rests on three fixed terms, which can be made in the following way. The first of them is at the lowest part or start of the scale and is obtained by a mixture of ice, water and sal ammoniac or also sea salt; if the thermometer is put in this mixture, its fluid descends to the degree marked zero. This experiment succeeds better in winter than in summer. The second term is obtained if water and ice are mixed without the said salts; with the thermometer put in this mixture, its fluid occupies the 32nd degree, and I call it the term of the beginning of freezing; for still waters are already covered with very thin ice when in winter the liquor of the thermometer reaches this degree. The third term is at the 96th degree; and the spirit expands to this degree while the thermometer is held in the mouth or under the armpit of a man living in health until it has fully taken the heat of the body."
+  - p. 79 IMG: fever thermometers to 128 or 132; "Thermometrorum scala, quorum ope ebullientium liquorum gradus caloris investigatur, etiam a zero incipit & 600 continet gradus, hoc enim circiter gradu Mercurius ipse (quo thermometron repletum est) incipit ebullire." Cylinders instead of balls for faster response.
+  - FLAG: 212 for boiling water is a MEASURED degree in paper (a), not a fixed point. The fixed points are 0, 32, 96.
+- p. 80 IMG: evacuating the ball by boiling the water and sealing the tip.
+- p. 81 IMG, SUPERCOOLING, 2 March 1721: ball about 1 inch diameter, half full of rain water, evacuated; "Aeris temperies in thermometro apposito quindecimo gradu notabatur. Elapso horæ spatio, aquam adhuc fluidam in globulo reperiebam"; left all night; 3 March "ad horam matutinam quintam aquam adhuc fluidam inveniebam & liquor thermometri eundem adhuc notabat gradum"; on breaking the tip "quo facto tota aquæ massa celerrime tenuissimis glaciei lamellis permiscebatur". The ice-and-water mixture in a cup: "Thermometron huic mixturæ impositum, trigesimum secundum notabat gradum."
+- p. 82 IMG: two more balls, air at 20 degrees, water fluid after one hour; air let in: ice. Night: three balls at 11 o'clock, air "vigesimo sexto" degree; at 4 a.m. two half-full balls still fluid; the third (one quarter empty) frozen and broken.
+- p. 83 IMG: the shaken flask: by chance on a stair "tota ejus massa plurimis permixta apparebat glacialibus lamellis. Hoc autem casu infortuito edocebar, glaciem in aqua satis frigida agitatione produci posse"; then in a ball in vacuum shaking also made ice: "simulque judicii errorem agnoscebam, quod nempe absentiæ aeris fluiditatem aquæ attribuissem." Air thermometer 28, then 32.
+- p. 84 IMG: winter 1722 mild in Holland; 1723 colder but no time.
+- FLAG for Black's argument: Fahrenheit printed NO reading of a thermometer INSIDE the supercooled water, and no reading of the rise to 32 at the moment of freezing. He gives the air degree (15, 20, 26) and the ice-and-water mixture in a cup (32). The rise of the supercooled water to the freezing point is not in this paper.
+
+(c) "VI. *Materiarum quarundam gravitates Specificæ, diversis temporibus ad varios scopos exploratæ* a D. G. Fahrenheit, R. S. S.", pp. 114-118. IMG pp. 114-115, 117 (part).
+- p. 114 IMG: Aurum 19081; Mercurius 13575*; Plumbum 11350; Argentum 10481; Cuprum Suecicum 8834; Idem Japonense 8799; Ferrum 7817; Stannum ... Malacca 7364; Stannum Anglicanum 7313; Marcasita alba 9850; Regulus Antimonii 6622; Aurichalcum 8412; Crystallus de rupe 2669; Pyrites homogeneus 2584.
+- p. 115 IMG: ... Oleum Vitrioli 1877 1/2*; Spiritus nitri 1293 1/2*; Aqua pluviatilis 1000*; Alcohol vini 826; Idem magis dephlegmatum 825 (liquids on a base of 1000; metals on 10000).
+- p. 117 IMG: "Gravitates liquorum, quæ asterisco notatæ sunt, ad gradum quadragesimum octavum meorum thermometrorum calculo sunt revocatæ"; footnote "* *Phil. Transf.* No. 381."
+- Use for the mixture table: mercury/water specific gravity at 48° F = 13575/10000 = 1.3575 × 10 (i.e. 13.575 on water = 1).
+
+(d) "V. *Aræometri novi descriptio & usus*", p. 140 ff. (OCR; not used).
+
+(e) "VI. *Barometri novi descriptio*", pp. 179-180 IMG: "gradum caloris aquæ ebullientis termino tunc memorato, 212 nempe graduum coerceri; postea variis observationibus atque experimentis edoctus sum terminum hunc, manente eadem atmosphæræ gravitate, satis fixum esse, sed variante gravitate atmosphæræ hunce terminum quoque diversimode variari posse." Example: barometer 28 inches London: lowest place of tube DE; 31 inches: highest place. No table of boiling degree against pressure printed ("Experimenta ... recensionem illorum usque in aliud tempus reponam").
+
+### Boerhaave 1732, Elementa Chemiae, tom. 1, "De igne", Experimentum XX
+
+Printings: Leiden, Severinus 1732 = first printing (`b30414313_0001`); Leipzig, Fritsch 1732 (`b3053219x_0001`; same Latin on the pages compared). English translations (Dallowe 1735, Shaw 1741): NO.
+
+p. 269 Leiden (n298) IMG
+- does: equal quantities of one fluid at two heats, mixed at once, give a heat equal to half the excess; then mercury with water.
+- quote: "Si ergo sumuntur duae quantitates aequales distinctae ejusdem fluidi, (Acetum fuerit, Alcol, Aqua, Oleum,) atque haec reducuntur ad calores diversos; tum, si ocyssime confusi inter se permiscentur penitus, obtinebunt calorem, qui est dimidium excessus calidioris supra minus calidam portionem. Si v. g. aquae ad gradus 212 bullientis ℔j. ita miscetur ad ℔j. aquae frigidae ad gradus 32, tum aquae mistae habebunt calorem graduum 90, scilicet dimidiati caloris 180, qui exprimebat differentiam inter 212 & 32. unde apparet, quod hic distributio Ignis sit ut moles"
+- translation (by the agent): "If then two equal, separate quantities of the same fluid are taken (vinegar, alcohol, water, oil), and are brought to different heats, then, if they are mixed together thoroughly and very quickly, they will get a heat that is half the excess of the hotter over the less hot portion. If, for example, 1 lb of water boiling at 212 degrees is mixed with 1 lb of cold water at 32 degrees, the mixed water will have a heat of 90 degrees, that is, of half the heat 180, which expressed the difference between 212 and 32. From this it appears that here the distribution of fire is as the bulk"
+- eq. [p269-a]: printed rule, as stated: mixture heat = (n − m)/2 (n hotter, m colder). Richmann (p. 171) writes it this way.
+- number: printed 90. Mean (212 + 32)/2 = 122 (`mixtures.py`). 90 = (212 − 32)/2. FLAG F5: as printed the rule gives the rise of the cold part above 32 (122 − 32 = 90), not the degree of the mixture. Inference, not in the source.
+- quote (mercury): "Si vero sumitur Argentum Vivum, & Aqua, ejusdem exquisitae mensurae, sed caloris diversi ... cum notabili quadam differentia. Si enim Aqua erat calidior, quam Mercurius, dum horum aequales, respectu areae, partes permiscebantur, tunc semper erat temperatura ex miscela hac nata calidior, quam differentia dimidiata, quae exspectabatur. Contra vero si Argentum Vivum foret calidius quam Aqua, tumque utriusque aequales extensione partes inter se commiscerentur, exsurgebat temperatio minus calida, quam esset dimidiata differentia. atque deprehendebatur semper talis diversitas; ac si in"
+- translation (by the agent): "But if mercury and water are taken, of the same exact measure but of different heat ... with a notable difference. For if the water was hotter than the mercury, when equal parts of them, by area [volume], were mixed, the temperature born of this mixture was always hotter than the half difference that was expected. On the contrary, if the mercury was hotter than the water, and equal parts by extension were mixed, a temperature less hot than the half difference arose. And such a difference was always found; as if in"
+- margin notes: "Miscela frigidi & calidi quid facit?"; "Et quae hic differentia?"
+- gap: no degree of any mercury trial is printed. No weights.
+
+p. 270 Leiden (n299) IMG
+- quote: "priori casu fuisset facta permistio trium partium calidarum aquae cum duabus partibus aquae frigidae. Aut in posteriore casu, ac si mistae fuissent tres partes aquae frigidae, cum duabus partibus aquae calidae. Quando autem sumuntur tres moles extensione aequales Mercurii, & duae tales moles Aquae; tum, si Mercurium calefeceris, vel Aquam, nihil refert: permistione facta, nascetur temperatio respondens dimidiatae differentiae caloris in utroque, ut prius in aqua, si aequales permiscerentur portiones."
+- translation (by the agent): "... the first case [water hotter] as if three hot parts of water had been mixed with two parts of cold water. Or in the second case as if three parts of cold water had been mixed with two parts of hot water. But when three bulks of mercury, equal in extension, and two such bulks of water are taken, it does not matter whether you heat the mercury or the water: after mixing, a temperature will arise that answers to the half difference of the heat in each, as before in water when equal portions were mixed."
+- margin: "Ignis in corpore juxta magnitudinem molis."
+- quote: "In hoc autem Experimento quam maxime notabile habetur, quod inde mirabilis lex naturae pateat, dum Ignis per corpora ut per spatia, non juxta densitates, distribuatur. Licet enim pondus Argenti Vivi respectu aquae fere esset in ratione 20 ad 1, tamen vis calorem pariens effectu mensurata tantum erat eadem, ac si aqua Aquae aequali fuisset permista copia. ... Experimenta modo memorata instituit mihi Celebris Fahrenheitius."
+- translation (by the agent): "In this experiment it is most remarkable that a wonderful law of nature appears from it: fire is distributed through bodies as through spaces, not according to densities. For although the weight of mercury to water was nearly in the ratio 20 to 1, yet the force producing heat, measured by its effect, was only the same as if water had been mixed with an equal amount of water. ... The experiments just mentioned the celebrated Fahrenheit made for me."
+- FLAG F6: "20 ad 1" against Fahrenheit 1724 p. 114 IMG: 13575 (mercury) on 10000 (rain water) at 48 degrees.
+- number: equal volumes, fraction of the way from the water degree to the mercury degree: by mass 543/583 = 0.931; by volume 1/2; by Boerhaave's 3:2 equivalence 2/5 (`mixtures.py`). With "20 ad 1": 20/21.
+- names: Fahrenheit (class: tie, the experiments made at Boerhaave's request; "instituit mihi").
+- Experiment and corollary number: Leipzig pp. 231-232 IMG show "EXPERIMENTUM XX", "COROLL. 11." (p. 231) and "COROLL. 12." (p. 232). Leiden corollary numbers: not seen (not found on n298-n299 crops read).
+
+Other Fahrenheit passages in Boerhaave 1732 (class for each):
+| passage | where | label | class |
+|---|---|---|---|
+| "Rogavi itaque solertissimum Virum, & toties in hisce laudatum, Fahrenheitium, atque amicum summum meum; & cognatum, Jodocum Provoostium, ut vellent ex voto meo, atque praescripto, Experimenta capere, atque dein fideliter mihi referre successum." (sugar-house heat; sparrow, dog, cat at 146 degrees) | Leipzig OCR about line 20442; page not found | OCR | tie (request and report) |
+| "industrius Fahrenheitius. Ille enim detexit, quod calor aquae ejusdem ebullientis semper major sit ..." (boiling heat larger under heavier air) | Leiden searchtext index 201 | OCR | use of work |
+| "calor noster vitalis est graduum 92 & infantibus saepe 94, ut Fahrenheitius observavit." | Leiden index 222 | OCR | use of work |
+| "Artifex Daniel Gabriel Fahrenheit, ut vellet pro ingenio ..." | Leiden index 167 | OCR | tie (commission of an instrument; wording cut) |
+| "DANIEL-GABRIEL FAHRENHEIT, id evidentissime ..." | Leiden index 204 | OCR | use of work |
+| "aqua ebulliens calorem habet 213 graduum" | Leipzig OCR | OCR | not checked on the image (213 against Fahrenheit's 212) |
+
+### Martine 1740, Essays Medical and Philosophical (London), first printing
+
+p. 227 (n244) IMG
+- names: "Sir *Isaac Newton*ᶜ saw very well how vague and uncertain all the Thermometers"; footnote "ᶜ Phil. Transf. No. 270. p. 824." (class: attribution of the anonymous 1701 paper; earliest naming found here, FLAG F2).
+- also: Royal Society thermometer: "*Extreme hot* about the top of the scale, *Hot* at *gr.* 25, *Temperate* at *gr.* 45, and *gr.* 65 is marked as the *point of freezing*"; Martine found it fell "to about *gr.* 78 or 79 in thawing snow; near 14 degrees lower"; Cyrilli at Naples "*gr.* 55"; "*gr.* 34½ answered to *gr.* 64 in ours".
+p. 228 (n245) OCR: Newton's scale: "begin your scale at Freezing, and the distance from that to the heat of boiling water you divide into 34 equal parts".
+p. 195 index (OCR): Réaumur "adjusted his Thermometer to the freezing point by an artificial mixture ... in the way Sir Isaac Newton had managed his oil Thermometers"; 1000 parts; spirit dilated 87½(?) or 80; footnote "Ibid. p. 655" (OCR; not checked).
+p. 201 index (OCR): mercury thermometers "first contrived by that curious Mathematician Olaus Roemer. Mr. Fahrenheit in Amsterdam, and other workmen in that country manufactured very many of them"; footnote "Boerh. Chem. I." (OCR).
+p. 287 index (OCR): Fahrenheit cooled spirit of nitre on ice to "gr. 40" below 0, "72 divisions below the freezing point"; footnote "Boerh. Chem. I. p. 163" (OCR, not checked).
+
+p. 258 (n275) IMG
+- does: states that mercury heats and cools sooner than water, "contrary to all our fine theory".
+- quote: "Air indeed is heated and cooled sooner than any other fluid I have had opportunity of trying, though not in such a different proportion as its extreme rarity, compared with the great density of other fluids, would require. And Water is slower of heating and cooling than either Oil or Alcohol: but, contrary to all our fine theory, Quicksilver, the most dense ordinary fluid in the world, excepting only melted Gold, is however the most ticklish next to Air; it heats and cools sooner than Water, Oil, or even rectified Spirit of Wine itself."
+- quote: "Taking about 15 ounces of Mercury, and 1/14 of this weight of Water, so that their volumes were pretty equal; I put them into two very thin glasses of the same size and make, with a Thermometer in each: and after letting them stand a good time in the cold air, till both Thermometers pointed precisely *gr.* 46, I set them down at the same time almost close to one another, before a great fire at a considerable distance from it, but so that the heat should equally act upon them."
+p. 259 (n276) IMG, table 1 (column heads: "Times ′" | "Water heating" | "Mercury heating"); margin text at 39-42: "The fire stirred."
+
+| Times | Water heating | Mercury heating |
+|---|---|---|
+| 0 or begin. | gr. 46 | gr. 46 |
+| 3 | 51 | 56 |
+| 6 | 57 | 66 |
+| 9 | 62 | 73 |
+| 12 | 66 | 78 |
+| 15 | 70 | 82 |
+| 18 | 73 | 84 |
+| 21 | 76 | 86 |
+| 24 | 77½ | 86½ |
+| 27 | 79 | 87 |
+| 30 | 80 | 87 |
+| 33 | 80½ | 87 |
+| 36 | 81 | 87 |
+| 39 | 82 | 88 |
+| 42 | 84 | 90 |
+| 45 | 85 | 92 |
+| 48 | 87 | 93− |
+| 51 | 87½ | 93+ |
+| 54 | 88 | 93+ |
+| 57 | 88½ | 93+ |
+| 60 | 89 | 93 |
+
+- then: "Then the Water and Quicksilver being both brought to the same temperature of *gr.* 89 were at the same time set down in an open window, where the temperature of the air was at *gr.* 52".
+p. 260 (n277) IMG, table 2 ("Times ′" | "Water cooling" | "Mercury cooling"); margin at 18-21: "A blast of air."
+
+| Times | Water cooling | Mercury cooling |
+|---|---|---|
+| 0 | gr. 89 | gr. 89 |
+| 3 | 85½ | 81½ |
+| 6 | 82 | 76 |
+| 9 | 79 | 72 |
+| 12 | 76 | 68 |
+| 15 | 73½ | 65 |
+| 18 | 70½ | 61½ |
+| 21 | 68 | 59½ |
+| 24 | 66 | 58 |
+| 27 | 64½ | 57 |
+| 30 | 63 | 56 |
+| 33 | 62 | 55½ |
+
+- quote (conclusion): "Here we see that Water, instead of acquiring or losing a given quantity of heat 13 or 14 times sooner than Quicksilver, as it should do by the common theory, is about twice so slow in heating and cooling than what Mercury was found to be. Could the glasses have been made any thinner, perhaps the Mercury would have appeared to cool still something more quickly. And as the fire did not act equally all the while you find too some little anomalies occasioned thereby."
+p. 261 (n278) IMG
+- quote: "As this experiment differed so widely from the common opinion, and from what every body, to whom I have had occasion to propose it, expected, I tried it over again with the same cautions, but with larger volumes, taking near 48 ounces of Mercury, and 3½ ounces of Water; their quantities being to one another as 13½ to 1; and so their volumes pretty equal."
+- number: 48 / (7/2) = 96/7 = 13 5/7 (printed 13½), FLAG F8.
+- table 3 ("Times ′" | "Water heating" | "Mercury heating"):
+
+| Times | Water heating | Mercury heating |
+|---|---|---|
+| 0 or beginning. | gr. 48 | gr. 48 |
+| 4 | 52 | 58 |
+| 8 | 57½ | 69 |
+| 12 | 63 | 78 |
+| 16 | 68 | 84½ |
+| 20 | 72½ | 89½ |
+| 24 | 77 | 92½ |
+| 28 | 80 | 95 |
+| 32 | 83 | 96½ |
+| 36 | 85 | 97 |
+| 40 | 87 | 98 |
+| 44 | 89 | 99 |
+| 48 | 91 | 100 |
+| 52 | 92½ | 100 |
+| 56 | 93½ | 100 |
+| 60 | 94 | 99½ |
+
+p. 262 (n279) IMG
+- quote: "They were both reduced to the heat of *gr.* 92, and then carried into the air of the temperature of *gr.* 51, and cooled in the following order; all the while the Water evaporating a little, and sticking in drops to the side of the glass."
+- table 4 ("Times" | "Water cooling" | "Mercury cooling"):
+
+| Times | Water cooling | Mercury cooling |
+|---|---|---|
+| 0 or beginning. | gr. 92 | gr. 92 |
+| 4 | 88 | 85½ |
+| 8 | 85 | 80½ |
+| 12 | 82 | 76 |
+| 16 | 79½ | 72½ |
+| 20 | 77 | 69½ |
+| 24 | 75 | 67 |
+| 28 | 73 | 64½ |
+| 32 | 71¼ | 62½ |
+| 36 | 69½ | 61 |
+| 40 | 68 | 59½ |
+| 44 | 66¾ | 58¼ |
+| 48 | 65½ | 57 |
+| 52 | 64½ | 56¼ |
+| 56 | 63¾ | 55¼ |
+| 60 | 62¾ | 54½ |
+| 64 | 61¾ | 54 |
+| 68 | 61 | 53½ |
+
+- next §: "19. As Oil is more tenacious than Water ..."
+- recompute (`martine1740.py`, agent's fit, not in the source): Newton-form constant k from ln(excess) against time, excess over the printed air degree. Cooling 1 (air 52): k water 0.0395/min, mercury 0.0735/min, ratio 1.86. Cooling 2 (air 51): water 0.0213/min, mercury 0.0403/min, ratio 1.89. First interval of heating: 1st trial water +5, mercury +10 in 3 min; 2nd trial water +4, mercury +10 in 4 min.
+- measurement equation (agent): for equal volumes in equal glasses before the same fire, (rate of rise) = (heat received per minute) / (heat needed per degree of the whole body). Martine's "common theory": heat needed per degree ∝ quantity of matter (weight), so water (1/13½ to 1/14 of the weight) should heat 13 to 14 times sooner. Observed: mercury about 2 times sooner. Martine does not draw a capacity conclusion.
+- gap: equal heat received is assumed (same glass, same distance); the scale of "gr." is not named on these pages; the "93−/93+" signs are not explained.
+- names on pp. 258-262: none.
+
+### Krafft, Comm. Petrop. 14, pp. 218-239 (brief item)
+
+- p. 229 OCR (§10-§11): Krafft reports Morin's formula (an astrological book; "mixtum admittere duntaxat octo gradus contrariarum qualitatum") and then builds "formulam generalem magis in natura rei fundatam, atque ad gradus caloris in thermometro Fahrenheitiano accommodatam": x = (γam + δbn)/(γa + δb) after conditions at n = m and at a or b infinite.
+- p. 230 (leaf238) IMG: "Cepi aequales portiones aquae frigidioris ad 44. gradus Thermometri *Fahrenheitiani*, et calidioris ad 120 gradus; mixtae secum hae dederunt gradum 76. Alias duas aquae portiones aequales, frigidioris ad 64, calidioris ad 111½, vidi producere gradum 84. In applicatione igitur ad formulam nostram est a = b, m = 44, n = 120, x = 76, quibus subrogatis existit γ = 11δ/8, et formula generalis nunc induit hanc faciem, x = (11am + 8bn)/(11a + 8b), quia δ per divisionem eliminatur."
+  - translation (by the agent): "I took equal portions of colder water at 44 degrees of Fahrenheit's thermometer and of hotter at 120 degrees; mixed, these gave 76 degrees. Two other equal portions, the colder at 64, the hotter at 111½, I saw produce 84 degrees. In the application to our formula, a = b, m = 44, n = 120, x = 76; substituting these, γ = 11δ/8, and the general formula now takes this form, x = (11am + 8bn)/(11a + 8b), since δ is eliminated by division."
+  - number: (11·44 + 8·120)/19 = 76 exactly; second pair (11·64 + 8·111½)/19 = 84 exactly (`mixtures.py`). Means: 82 and 87¾.
+  - quote: "observaui anno 1739. Accepi nempe primo aquae calidae ad gradus 42, mensuras 4, quae mensura continebat circiter 1½ pollicem cubicum; huic affudi aquae ferventis ad gradus 212 mensuram unam, deditque mixtum gradus 68; adiecta mensura secunda huic mixturae produxit gradus 80, reliquos docet sequens tabella" (date: style not printed).
+  - FLAG F9: "80" here; table p. 231 (OCR) and Richmann p. 158 give 85.
+- p. 231 OCR table (Tab. I data): measures added 1-10 give 68, 85, 98, 107, 113, 118, 123, 128, 130, 134; second series: 20 measures at 38 plus pairs of boiling water, first pair gives 52.
+
+### Richmann (1), Novi Comm. Petrop. 1, pp. 152-167
+
+p. 152 (leaf250) IMG
+- does: occasion of the paper; first premise.
+- quote: "Praelecta in conventu Academico Clariss. Krafftii diss. de calore et frigore, formulam, quam ingeniose invenit ad quantitatem sive gradum caloris mixtorum fluidorum determinandum, examinans revocavi simul in memoriam, quae olim de hac materia meditatus sum. ... Statim comparavi eam cum Clariss. Krafftii, atque ad casus in dissertatione ipsius adductos adplicavi, vidique maiores oriri gradus calorum secundum meam formulam, quam secundum Clariss. Krafftii, simulque a gradibus thermometro inventis multum abludere debere"
+- translation (by the agent): "When Krafft's dissertation on heat and cold had been read in the assembly of the Academy, examining the formula that he ingeniously found for determining the quantity or degree of heat of mixed fluids, I recalled what I had once thought on this matter. ... At once I compared it with Krafft's and applied it to the cases brought in his dissertation, and saw that larger degrees arise by my formula than by Krafft's, and that they must differ much from the degrees found by the thermometer"
+- premise §1: "Concepi calorem fluidi certae temperiei distributum aequaliter per totam massam fluidi" (heat spread equally through the whole mass).
+- names: Krafft (class: use of work; the reading in the Academy is an act; date not printed).
+p. 153 (leaf251) IMG
+- §1 end: "si idem caloris gradus per duplam triplam quadruplam etc. massam distributus esset, calorem hinc generatum esse debere prioris subduplum, subtriplum, subquadruplum etc. et in genere calorem eundem esse in ratione inversa massarum, per quas distributus est."
+- eq. [p153-a]: $\frac{am}{a+b}$ (heat m of mass a spread over a + b); eq. [p153-b]: $\frac{bn}{a+b}$; eq. [p153-c]: $\frac{ma+nb}{a+b}$ (sum, "per n. 1 et 2").
+- step: [p153-c] follows from [p153-a] + [p153-b] if heats spread over the same mass add. Assumption not stated: the two spread heats add; the degree is the heat per unit mass for one fluid (single substance).
+p. 154 OCR: §3, general form, "summa massarum ... est ad summam omnium factorum ex massis singulis in singularum massarum calores, ut unitas ad calorem in mixto": $\frac{am+bn+co+dp+eq}{a+b+c+d+e}$. §4: Fahrenheit scale, boiling 212, snow with sal ammoniac 0; the formula gives the excess over gr. 0, "non verus calor".
+p. 155 OCR: §5-§6: heat goes also into the vessel walls, the thermometer and the air; with thermometer mass c (heat o) and vessel d (heat p): $\frac{am+bn+co+dp}{a+b+c+d}$.
+p. 157 OCR: column key; col. VII assumes vessel 1 mensura, thermometer ½ mensura, both at the heat of the colder ingredient; mensura of Krafft = 1½ cubic inch. Tab. I: 4 measures at 42 plus successive single measures of boiling water; Tab. II: 20 measures at 38 plus pairs.
+p. 158 (leaf256) IMG, table in full (column heads "C. I." to "C. VII."):
+
+| | C. I. | C. II. | C. III. | C. IV. | C. V. | C. VI. | C. VII. |
+|---|---|---|---|---|---|---|---|
+| Tab. I. | 5 | 68.12 | 0.12 | 68 | 8.00 | 76.00 | 68.15 |
+| | 6 | 86.28 | 1.28 | 85 | 7.00 | 92.00 | 87.20 |
+| | 7 | 98.73 | 0.73 | 98 | 5.14 | 103.14 | 99.88 |
+| | 8 | 108.73 | 1.73 | 107 | 5.25 | 112.25 | 110.00 |
+| | 9 | 115.75 | 2.75 | 113 | 5.66 | 118.66 | 115.62 |
+| | 10 | 120.42 | 2.42 | 118 | 4.90 | 122.90 | 121.48 |
+| | 11 | 124.37 | 1.37 | 123 | 3.54 | 126.54 | 125.46 |
+| | 12 | 128.52 | 0.52 | 128 | 2.42 | 130.42 | 129.59 |
+| | 13 | 132.80 | 2.80 | 130 | 4.46 | 134.46 | 133.80 |
+| | 14 | 134.34 | 0.34 | 134 | 1.85 | 135.85 | 135.61 |
+| Tab. II | 22 | 49.80 | 2.20 | 52 | 1.82 | 53.82 | 52.00 |
+| | 24 | 61.92 | 0.08 | 62 | 3.33 | 65.33 | 63.85 |
+| | 26 | 70.58 | 1.42 | 72 | 1.54 | 73.54 | 72.34 |
+| | 28 | 79.42 | 0.58 | 80 | 2.00 | 82.00 | 81.03 |
+| | 30 | 86.52 | −1.52 | 85 | 3.80 | 88.80 | 88.00 |
+| | 32 | 90.87 | 0.13 | 91 | 1.94 | 92.94 | 92.25 |
+| | 34 | 96.26 | 0.74 | 97 | 1.12 | 98.12 | 97.54 |
+| | 36 | 101.72 | 1.28 | 103 | 0.39 | 103.39 | 102.90 |
+| | 38 | 107.24 | 0.76 | 108 | 0.74 | 108.74 | 108.32 |
+| | 40 | 111.83 | −0.83 | 111 | 2.20 | 113.20 | 112.86 |
+| | 42 | 114.55 | 0.45 | 115 | 0.81 | 115.81 | 115.49 |
+| | 44 | 118.25 | −1.25 | 117 | 2.41 | 119.41 | 119.13 |
+| | 46 | 120.04 | −1.04 | 119 | 2.13 | 121.13 | 120.88 |
+| | 48 | 121.85 | 0.15 | 122 | 0.87 | 122.87 | 122.64 |
+| | 50 | 124.65 | −0.65 | 124 | 1.60 | 125.60 | 125.39 |
+| | 52 | 126.49 | −1.49 | 125 | 2.38 | 127.38 | 127.20 |
+| | 54 | 127.37 | −1.37 | 126 | 2.22 | 128.22 | 128.05 |
+| | 56 | 128.25 | −0.25 | 128 | 1.07 | 129.07 | 128.92 |
+| | 58 | 130.13 | −1.63 | 128½ | 2.37 | 130.87 | 130.26 |
+| | 60 | 130.54 | −1.54 | 129 | 2.27 | 131.27 | 131.00 |
+
+- recompute (`richmann1750.py`): C. VI = ((N−1)·C.IV(previous row) + 212)/N for Tab. I (start 4 at 42) and ((N−2)·C.IV(previous) + 2·212)/N for Tab. II (start 20 at 38): all 30 rows agree to 0.03 (exact or 0.01 except row 58: 130.90 against printed 130.87). C. V = C. VI − C. IV: all agree to 0.03. C. III = |C. II − C. IV|: all agree; in Tab. II the sign is "+" when the thermometer is above C. II, "−" when below (10 and 10, as §9 says); Tab. I has no sign (thermometer always lower). C. II solved for Krafft's weight on the hot part: 0.725 to 0.729 in every row, i.e. 8/11 = 0.7273: C. II is Krafft's (11am+8bn)/(11a+8b) applied step by step. C. VII with vessel 1 + thermometer ½ at the colder heat: Tab. I rows 5, 6, 8, 12, 13 agree; rows 7 (99.94 against 99.88), 9 (117.00 against 115.62), 10 (121.61 against 121.48), 11 (125.52 against 125.46), 14 (135.29 against 135.61) do not; Tab. II all printed values are 0.07 to 0.81 lower than this assumption gives (row 22 needs about 2.9 measures). FLAG F10.
+pp. 159-166 OCR: §9-§14: discussion; small masses lose more heat to vessel and thermometer; Krafft fitted his formula on small masses, so his formula gives degrees that are too small; cautions (vessel, mass, air, time, pouring order, shape, wall density, glass expansion after Musschenbroek, "Essai de Phys. p. 469"); rule "Massa examinanda maior est eligenda".
+p. 167 OCR: §15 problems: x = (c − m)a/(n − c); note: "per calorem et temperiem fluidi non intelligere verum calorem sed excessum gr. therm. Fahren. super o".
+
+### Richmann (2), pp. 168-173
+
+p. 168 (leaf266) IMG
+- quote: "Dedi formulam pro gradu excessus caloris supra gradum caloris mixti ex nive et sale Ammoniaco post miscelam duarum massarum aquearum diverso gradu calidarum an. 1744 d. 19. Oct. Usus sum experimentis Clariss. Krafftii ad formulam meam firmandam, nunc, quae ipse experimenta hunc in finem instituerim cum societate communicabo."
+- translation (by the agent): "I gave the formula for the degree of excess of heat above the degree of heat of the mixture of snow and sal ammoniac, after the mixing of two masses of water heated to different degrees, in the year 1744, on 19 October. I used Krafft's experiments to confirm my formula; now I shall communicate to the Society the experiments that I made myself for this end."
+- date: 19 Oct. 1744, style not printed (Russia used the Julian calendar; the page does not say).
+- Exp. I (OCR): earthen vessel, 12 ounces of water, 4 London inches deep, mouth about 3 inches; air 66; from 128 to 67 in four hours; readings at 5-minute steps: 122, 116, 110, 108, 104, 101, 98, 95, 94, 92, 90, 88, 85, 84½(?), then 90 min 83, 110 min 82, 135 min 80, 155 min 79, 200 min 78 (OCR; not checked on the image).
+- Exp. II (OCR): same vessel, from 116 in air 57: 112 (3 min), 108 (7), 104 (12), 100 (18½?), 95 (26½?), 92 (35), 88 (45½?), 84 (55), 80 (72) (OCR).
+p. 169-170 OCR, p. 170 bottom (leaf268) IMG:
+- Exp. III IMG: "In aëre ad gr. 66 calido, aquae ad gr. 64 calidae, ponderis 24 unciarum, affudi massam aquae ponderis 12 unciarum ad gr. 178 calidam et post miscelam observatus est gradus caloris 100."
+- Exp. IV IMG: "Massa frigidiori ad gr. 88 calida aequali existente massae calidiori, ad gr. 172 calidae, gradus caloris post miscelam observatus est 126, calore aëris ambientis existente 66. gr."
+- Exp. V IMG: "Massa frigidiori ad gr. 77. calida, mixta cum duabus calidioribus massis, massae frigidiori aequalibus, ad gr. 156. calidis, eodem existente aeris ambientis calore ac exp. praec. gradus caloris post miscelam observatus 126."
+p. 171 (leaf269) IMG
+- Exp. VI: "Massis duabus frigidioribus ad gr. 70 calidis, aequalibus massae ad gr. 148 calidae, et mixtis cum eadem, gradus caloris post miscelam observatus est 94, eodem adhuc existente gradu caloris aëris ambientis."
+- §3: "(1) (am+bn)/(a+b) secundum formulam meam (2) Clariss. Krafftius dedit formulam (11.am+8bn)/(11a+8b). (3) Celeberr. Boërhaue, aequalibus massis existentibus, formulam suppeditavit (n−m)/2, conf. Pars I. Chymiae, exper. XX de igne, coroll. 11."
+- §5 table: "Ex. III. 100. - - - 102. - - - 94 2/5. - - - - - -"; "Ex. IV. 126. - - - 130. - - - 123 7/19 - - - - 42."; "Ex. V. 126. - - - 129 2/3. - - - 123 22/27 - - - - -"; "Ex. VI. 94. - - - 96. - - - 90 4/25(?)."
+- recompute (`richmann_cooling.py`): III 102, 94 2/5 agree; IV 130, 123 7/19, Boerhaave 42 agree; V 129 2/3, 123 22/27 agree; VI 96 agrees, Krafft gives 454/5 = 90 4/5; the printed fraction read "4/25" on the image (small type; the agent's reading is not sure).
+- quote §5: "Ex experimento IV. collato cum formula Cel. Boerhauii elucet formulam illam veritati repugnare, cum affusione calidioris sec: illam frigidior reddi debeat aqua, quod impossibile est."
+- translation (by the agent): "From experiment IV compared with the formula of the celebrated Boerhaave it is clear that the formula is against the truth, since by it the water would have to become colder by pouring in the hotter, which is impossible."
+- §6: Krafft's formula always gives less than experiment, so cannot be true, since heat always escapes during the experiment.
+p. 172-173 OCR: §7: his formula always gives more than experiment, by about 4 degrees in IV and V and 2 in VI and III, as Exp. I-II predict; end: "me in experimentis recensitis usum fuisse duobus thermometris Mercurialibus, Fahrenheitianis, optime constructis ab artifice Amstelodamensi Prins"; conical bulb about 4 London lines thick, 12 lines high, volume of about 30 grains of water.
+
+### Richmann (3), pp. 174-197
+
+p. 174 OCR: occasion: Exp. II of paper (2) left open "in qua ratione decrementa sint in aequalibus temporibus"; "incidi in legem, secundum quam decrementa fiunt".
+p. 175-177 OCR: thermometer tests; p. 176 §4: the mercury moves through space in equal times in proportion to the difference from the air ("si ... per gradum unum ... differentiam ... esse 6 gr."; examples).
+p. 180 OCR: Exp. VII: glass phial with spherical belly hung by a thread, boiling water poured in, air 68; from 177½ by 5-minute moments (171, 164½, 158½, 153, 148, 143½, 139, 135, 131, 127½, 124, 120½, 118, 115½, 113, 111, 108½, 106½, 104 ... OCR).
+p. 184 (leaf282) IMG: Exp. IX table, columns "obseru." "cal.aër." "calc." "diff." Rows (moment, minutes, observed, air, calc, diff): 10) 50: 110½, 20, 111., +0.50; 11) 55: 105½, 20, 106.4, +0.90; 12) 60: 101¼, 20+, 101.58, +0.33; 13) 65: 96¼, 20+, 97.5, +1.25; 14) 70: 93, 20½, 92.8, −0.20; 15) 75: 89½, 20½, 88.73, −0.77; 16) 80: 86, 21, 84.91, −1.09; 17) 85: 83, 21, 81.30, −1.70; 18) 90: 79¾, 21, 77.90, −1.85; 19) 95: 76, 21, 74.67, −1.33; 20) 100: 73½, 21, 71.64, −1.86; 21) 105: 71¼, 21, 68.77, −2.48; 22) 110: 68¾, 21¼, 66.06, −2.69; 23) 115: 66¼, 21¼, 63.49, −2.76; 24) 120: 64, 21¼, 61.09, −2.91; 25) 125: 62, 21¼, 58.80, −3.20; 26) 130: 60, 21¼, 56.65, −3.35; 27) 135: 58, 21¾, 54.61, −3.39; 28) 140: 56½, 21¾, 52.69, −3.81; 29) 145: 55½, 22, 50.86, −4.64; 30) 150: 53½, 22, 49.15, −4.35; 31) 155: 52, 22, 47.53, −4.47; 32) 160: 50¼, 22, 46.00, −4.25; 34) 170: 48, 21¾, 43.19, −4.81; 36) 180: 45½, 20½, 40.69, −4.81; 38) 190: 41½, 20½, 38.40, −3.10; 42) 210: 34¼(?), 19, 34.41, +0.21. Rows 1-9 on p. 183: not read. Note: "diff." column = calc − obs, with signs as printed; rows 10-13 printed "+" where calc > obs.
+p. 193 (leaf291) IMG, §26, the law:
+- quote: "Ex praecedenti tabula progressio clarissime patet, et quolibet momento differentia inter temperiem massae refrigerandae et aëris definiri potest. Est scil. differentia inter temperiem initialem massae refrigerandae et aëris scil. *a* evecta ad dignitatem, cuius exponens unitate minor est numero momentorum aequalium elapsorum, ad differentiam inter temperiem massae refrigerandae et aëris post primum momentum residuam, evectam ad dignitatem, cuius exponens aequalis est numero momentorum aequalium praeterlapsorum, ut unitas ad differentiam inter temperiem aëris et massae refrigerandae praeterlapso tempore residuam; quae si tali ratione invenitur, ei addi potest temperies aëris, ut temperies ipsa habeatur."
+- translation (by the agent): "From the preceding table the progression is very clear, and at any moment the difference between the temperature of the cooling mass and of the air can be found. Namely: the initial difference a between the temperature of the cooling mass and of the air, raised to the power whose exponent is less by one than the number of equal moments elapsed, is to the difference remaining after the first moment raised to the power whose exponent equals the number of equal moments elapsed, as unity to the difference between the air and the cooling mass remaining after that time; when this is found, the temperature of the air can be added to it to have the temperature itself."
+- eq. [p193-a]: $a^{n-1} : (a-b)^n = 1 : D_n$, so $D_n = \frac{(a-b)^n}{a^{n-1}} = a\left(\frac{a-b}{a}\right)^n$. Table on p. 192-193 (end rows of the table seen: "$\frac{(a-b)^n}{a^{n-1}}$").
+- step: follows from p. 176 / §30 premise: decrement in equal times in proportion to the difference (geometric progression). Modern: exponential decay, Newton's excess rule.
+- p. 194 OCR §29: parameters: Exp. I a = 22, b = 2; ...; Exp. IX a = 162, b = 9; Exp. X a = 152, b = 13½(?) (OCR damaged).
+- recompute (`richmann_cooling.py`, a = 162, b = 9, air 20): n = 10: 111.47 (printed 111.); n = 20: 71.65 (71.64); n = 30: 49.16 (49.15); n = 42: 34.69 (printed 34.41, with air 20; not reproduced; the air column says 19).
+- p. 194 OCR §30: Krafft's cooling experiment used: "spatia aequalibus temporibus a mercurio transita sint ut differentiae inter temperiem massae refrigerandae et aeris refrigerantis".
+- p. 195 OCR §31: "notissimam curvam Logarithmicam" useful for the decrements; logarithms used.
+- names: Krafft (use of work, his cooling data). Newton: not named in the three papers (OCR search: the only "Newton" hits in the volume are in other papers).
+
+### Cullen 1756, Essays and Observations vol. 2, Art. VII, pp. 145-156, first printing
+
+p. 145 (leaf167) IMG
+- quote: "A Young Gentleman one of my pupils, whom I had employed to examine the heat or cold that might be produced by the solution of certain substances in spirit of wine, observed to me: That, when a thermometer had been immersed in spirit of wine, tho' the spirit was exactly of the temperature of the surrounding air, or somewhat colder; yet, upon taking the thermometer out of the spirit, and suspending it in the air, the mercury in the thermometer, which was of *Farenheit's* construction, always sunk two or three degrees. This recalled to my mind some experiments and observations of *M. de Mairan* to the same purpose; which I had read some time before. *See Dissertation sur la glace, edit.* 1749. *pag.* 248, *& seq.*" Footnote: "* May 1. 1755."
+- names: the pupil (not named; class: tie, report to his teacher); de Mairan (use of work).
+p. 146-147 OCR: repeated dipping, fanning, bellows: "I have by spirit of wine made the mercury in the thermometer sink from 44 degrees to below the freezing point".
+p. 148 OCR: small-bulb spirit thermometer better than mercury; "an Air thermometer" best (figure of a bent tube).
+p. 149-150 OCR: list of fluids in order of the cold produced: quick-lime spirit of sal ammoniac; the æther of Frobenius; the nitrous æther; volatile tincture of sulphur; spirit of sal ammoniac with fixed alkali; brandy; wine; vinegar; water; oil of turpentine; oil of mint; oil of pimento. "the cold produced is the effect of evaporation".
+p. 151-152 OCR: fossil acids give heat (attraction of water from the air); acid of vitriol 1 part with 2 of spring water, at air temperature, gives cold.
+p. 153-154 OCR: air pump: thermometer sinks 2 or 3 degrees on exhausting; rises 2 or 3 above on readmitting air; spirit of wine in vacuo: "the mercury sinks very quickly eight or nine degrees".
+p. 155 (leaf177) IMG
+- quote: "In one experiment before exhausting the receiver, the thermometer had stood at 50 degrees, and, after exhausting, we could judge very certainly that it sunk to below 20. In another experiment made with the nitrous æther, when the heat of the air was about 53 degrees, we set the vessel containing the æther in another a little larger containing water. Upon exhausting the receiver, and the vessel's remaining for a few minutes *in vacuo*, we"
+p. 156 (leaf178) IMG
+- quote: "found the most part of the water frozen, and the vessel containing the æther surrounded with a thick and firm crust of ice."
+- quote: "Since writing the above, I have had occasion to observe, that Mr. *Richman* of the Acadamy of *Petersburg* has taken notice of the effect of evaporating fluids in producing cold; but does not impute it to the evaporation alone. His very exact account of the *phænomena*, and his theory with regard to them, may be seen in *Nov. Comment. Acad. Petropolitanæ ad ann.* 1747 & 1748. page 284."
+- names: Richman (use of work; priority note by Cullen). "we" on p. 155: helpers not named. Black: not named in Art. VII (FLAG F12). Art. VIII (p. 157) is Black's, footnote "June 5. 1755" (OCR).
+- data: no weights, no times; readings 44 → below 32; 50 → below 20; air 53, water frozen.
+
+### Réaumur 1730 (brief item)
+
+p. 489 (leaf645) IMG, Mém. Acad. 1730, first printing:
+- quote: "Un dont la dilatation comprise entre nos deux termes est de 32 mesures sur 400, est plus foible que ceux qui se trouvent communément ... Les huit mesures de dilatation, qu'il donne sur 100, est un nombre dont le partage est commode ... On écrira, par exemple, en haut : *Esprit de Vin, dont le volume condensé par la congélation de l'eau est 1000, & rarefié par l'eau boüillante est 1080.* Dans ce cas, si le Thermometre a assés de hauteur, le degré de dilatation marque d'un côté 80, & de l'autre 1080 sera le terme de l'eau boüillante."
+- translation (by the agent): "One whose dilatation between our two terms is 32 measures on 400 is weaker than those commonly found ... The eight measures of dilatation that it gives on 100 is a number easy to divide ... One will write, for example, at the top: Spirit of wine whose volume, condensed by the freezing of water, is 1000, and rarefied by boiling water is 1080. In this case, if the thermometer is tall enough, the degree of dilatation marked 80 on one side and 1080 on the other will be the term of boiling water."
+- number: 32/400 = 8/100 = 80/1000.
+- p. 502 OCR: cellars of the Observatoire "10 degrés ¼(?) au dessus du terme de la congélation", i.e. 1010¼ (OCR).
+
+### Celsius 1742 (brief item)
+
+German translation (Ostwald's Klassiker, 1894), `abhandlungenber00celsgoog`, OCR only; original Swedish: NO.
+- heading: "(Abhandlungen der schwedischen Akademie. IV. Bd. 1742. p. 197—205.)" (FLAG F11).
+- rule (OCR, German): "1) Setzet man den Cylinder des Thermometerglases AB ... in klebrichten Schnee, und bemerket genau den Punct des gefrierenden Wassers C ... 2) Wird der kochenden Wassers Punct D. bey der Barometerhöhe 25 Zoll und 3 Linien bemerket. 3) Die Weite CD in hundert gleiche Theile oder Grade getheilet, so, dass 0 auf D. und 100 auf C. fällt."
+- translation (by the agent): "1) Put the cylinder of the thermometer glass AB in sticky snow and mark exactly the point C of freezing water ... 2) Mark the boiling-water point D at a barometer height of 25 Zoll 3 Linien. 3) Divide the distance CD into a hundred equal parts or degrees, so that 0 falls on D and 100 on C."
+- OCR also: "so kamen 792 Gran auf die Entfernung DC; und weil 8 Gran einen Grad machen" (792/8 = 99, not 100: OCR or text; not checked).
+- editor's note (1894, OCR): "denn Celsius nannte den Siedepunkt 0, den Gefrierpunkt 100".
+
+## Extra A. Thermometer scales met in the sources, 1701 to 1756
+
+| source (page, label) | liquid | maker | fixed points as printed | other printed marks |
+|---|---|---|---|---|
+| Newton 1701, pp. 824-828 IMG | linseed oil | not named | 0 = "calor quo aqua incipit gelu rigescere"; 12 = body heat; oil 10000 at melting snow | water begins to boil 33, boils vehemently 34; oil "40 to 39" at body heat (10256), 15:14 at boiling (see page map) |
+| Amontons 1703 (1), pp. 52-53 IMG | air at constant volume, height of mercury | Amontons | boiling water 73 pouces; freezing 51 1/2 pouces (total height, as printed) | zero of spring = "extrême froid" (no number) |
+| Fahrenheit 1724 (b), pp. 78-79 IMG | spirit of wine; mercury | Fahrenheit | 0 = water, ice and sal ammoniac or sea salt; 32 = water and ice; 96 = mouth or armpit of a healthy man | boiling water 212 (measured, (a) p. 2); mercury boils about 600; fever thermometers to 128 or 132 |
+| Réaumur 1730, p. 489 IMG | spirit of wine | Réaumur | freezing water = 1000 (volume) | boiling water = 1080 for spirit dilating 8 in 100 |
+| Boerhaave 1732, p. 269 IMG | (Fahrenheit's) | Fahrenheit ("Artifex", OCR) | uses 212 boiling, 32 cold water | body 92, infants 94 (OCR) |
+| Martine 1740, p. 227 IMG | spirit (Royal Society standard) | not named on p. 227 | "Extreme hot" top; "Hot" 25; "Temperate" 45; freezing 65 | Martine: snow thawing 78 or 79; "34½ answered to 64 in ours" |
+| Martine 1740, p. 228 OCR | (Newton's) | — | freezing 0; boiling 34 | — |
+| Martine 1740, pp. 258-262 IMG | not named | not named | not printed on these pages | readings 46 to 100 |
+| Krafft 1739/1746, p. 229-230 IMG | mercury? "thermometri Fahrenheitiani" | not named on p. 230 | Fahrenheit degrees; boiling 212 | — |
+| Celsius 1742 (German 1894, OCR) | mercury (Gran weights) | Celsius (Upsala) | 0 = boiling water at barometer 25 Zoll 3 Linien; 100 = freezing water in snow | — |
+| Richmann 1750, p. 154 OCR; p. 173 OCR | mercury | "Prins", Amsterdam | 212 boiling; 0 snow with sal ammoniac | conical bulb, about 30 grains of water |
+| Cullen 1756, p. 145 IMG; p. 148 OCR | mercury "of Farenheit's construction"; spirit; air | not named | not printed | 44, 50, 53, "below 20", freezing point |
+
+## Extra B. Mixture experiments: data, and the weighted mean by mass and by volume (`mixtures.py`)
+
+For one liquid (water with water) the source gives no density change with heat; the prediction by mass and by volume is then the same number (agent's note).
+
+| source, page, label | parts (as printed) | initial degrees | final, printed | weighted mean (mass = volume for one liquid) | other prediction printed |
+|---|---|---|---|---|---|
+| Taylor 1723, p. 291 IMG | k parts boiling + rest cold, equal tin vessels about a gallon | not printed | not printed | — | proportional to k |
+| Boerhaave 1732, p. 269 IMG | 1 lb water + 1 lb water | 212, 32 | "90" | 122 | "dimidium excessus" = 90 |
+| Boerhaave 1732, pp. 269-270 IMG (Fahrenheit's trials) | equal volumes mercury + water | not printed | not printed: "calidior" / "minus calida" than the half difference | by mass: 543/583 = 0.931 of the way to the mercury degree (SG 13575/1000, Fahrenheit 1724 p. 114); by volume: 1/2 | 3 vol. mercury = 2 vol. water, i.e. 2/5 of the way; Boerhaave weight ratio "20 ad 1" gives 20/21 by mass |
+| Krafft, p. 230 IMG | equal portions water | 44, 120 | 76 | 82 | Krafft 76 (fitted) |
+| Krafft, p. 230 IMG | equal portions | 64, 111½ | 84 | 87¾ | Krafft 84 |
+| Krafft 1739, p. 230 IMG / Richmann p. 158 IMG, Tab. I | 4 measures + 1, then +1 each step | 42, 212 | 68, 85, 98, 107, 113, 118, 123, 128, 130, 134 | 76.00, 92.00, ... (C. VI) | Krafft C. II |
+| Krafft, p. 231 OCR / Richmann p. 158 IMG, Tab. II | 20 measures + 2, then +2 each step | 38, 212 | 52, 62, 72, 80, 85, 91, 97, 103, 108, 111, 115, 117, 119, 122, 124, 125, 126, 128, 128½, 129 | 53.82, ... (C. VI) | Krafft C. II |
+| Richmann Exp. III, p. 170 IMG | 24 oz + 12 oz water | 64, 178 | 100 | 102 | Krafft 94 2/5 |
+| Richmann Exp. IV, p. 170 IMG | equal masses | 88, 172 | 126 | 130 | Krafft 123 7/19; Boerhaave 42 |
+| Richmann Exp. V, p. 170 IMG | 1 mass + 2 equal masses | 77, 156 | 126 | 129 2/3 | Krafft 123 22/27 |
+| Richmann Exp. VI, p. 171 IMG | 2 masses + 1 equal mass | 70, 148 | 94 | 96 | Krafft 90 4/5 (printed read as 90 4/25) |
+
+Observed minus mean: Richmann III −2, IV −4, V −3 2/3, VI −2; Krafft Tab. I first step −8; Tab. II first step −1.82. Every water-water mixture is at or below the mean; Richmann's explanation: heat to vessel, thermometer and air (pp. 155, 172).
+No source of 1701-1756 read here prints the final degree of a mercury-water mixture (Boerhaave reports only the 3:2 equivalence). Martine's trials are rates, not mixtures.
+
+## 5. Chain of each main result
+
+C1 Newton's scale and cooling rule (rule B)
+1. Oil volume proportional to heat from 0 to 12 (assumed; p. 827-828) → degrees 0 to about 72 by the oil.
+2. Iron in constant wind: heat given in equal times "ut calor totus ferri" (p. 827) / excess over the air (p. 828) [assumption, reason given: air heated in proportion].
+3. Equal times → heats in geometric progression (p. 828).
+4. Time of cooling to each melt matched to the oil degrees (p. 828-829): GAP, no times or matching data printed.
+5. Col. 1 = 12·2^(col2−1) (recomputes).
+Complete at PhD level? No. A modern proof must add: the solution of dT/dt = −k(T − T_air) and the data that fix k and the time zero.
+
+C2 Taylor's rule (rule B)
+1. Mixture of k parts hot and n−k cold has degree c + (k/n)(h − c) (stated as "that is, to the Degree of Heat"; p. 291).
+2. Oil reading rises ∝ k (observed, no data).
+Complete? No: the mixing rule is assumed, the test is circular without an independent scale (agent). Modern proof must add: energy balance with equal specific heat and no losses.
+
+C3 Boerhaave's conclusion "fire by volume" (rule A and B)
+1. Equal measures of one fluid → half difference (p. 269) [rule printed as (n−m)/2; mean is meant? not stated].
+2. Equal volumes mercury/water → not the half difference; 3 vol. Hg ≈ 2 vol. water (p. 269-270; Fahrenheit's trials).
+3. Weight ratio "20 ad 1" against an effect of order 2:3 → fire distributed "ut per spatia, non juxta densitates" (p. 270).
+GAP: no temperatures; the step from "2:3 by volume" to "by volume" ignores the factor 3/2. Modern: heat capacity per volume differs (Black's capacity, chapter 3 later).
+
+C4 Richmann's mixture rule (rule B)
+1. Heat of a mass spread uniformly; same heat over k times the mass gives 1/k of the degree (§1, p. 152-153).
+2. am/(a+b) and bn/(a+b) (§2, p. 153).
+3. Sum (am+bn)/(a+b) (§2.3, p. 153). Assumption not stated: additivity of spread heats; one substance; degree measured from Fahrenheit 0, and the unknown true zero x cancels (p. 167 note: (m+x)a+(n+x)b over a+b minus x gives the same).
+4. Losses to vessel, thermometer: (am+bn+co+dp)/(a+b+c+d) (§6, p. 155).
+5. Tests: p. 158 and p. 171: observed always below his formula, above Krafft's in Tab. II half the rows.
+Complete? The algebra follows; the physical premise (degree × mass is conserved) is assumed, not derived. Modern proof must add: conservation of energy with constant specific heat of water over the range.
+
+C5 Richmann's cooling law (rule B and A)
+1. Equal-time decrements ∝ difference with the air (p. 176; §30 p. 194).
+2. Hence D_n = (a−b)^n / a^(n−1) (§26, p. 193).
+3. Tables observed against calculated (pp. 178-193); recomputes for Exp. IX.
+Complete? Step 1 to 2 is a discrete geometric series; follows. Modern: exponential law; the constant b/a depends on the moment chosen.
+
+C6 Cullen's cold by evaporation (rule A): measurement equation: drop of the reading of a wetted bulb = effect of evaporation; data: 2-3 degrees (pupil), 44 to below 32, 50 to below 20, water frozen at air 53. No quantity of heat; no uncertainty; "we could judge very certainly" (p. 155).
+
+## 6. Inputs from other persons
+
+| what | from whom | citation as printed | page | confirmed? |
+|---|---|---|---|---|
+| fixed boiling point of water | Amontons | "in Historiâ Scientiarum Societatis Regiæ Parisiensis legissem" | Fahrenheit (a) p. 1 | not opened (Histoire, year not printed) |
+| Newton's table | Newton (anonymous) | "Transactions Philosophiques du mois d'Avril 1701" | Amontons 1703 p. 200 | yes, IMG |
+| mercury-water trials | Fahrenheit | "Experimenta modo memorata instituit mihi Celebris Fahrenheitius" | Boerhaave p. 270 | Fahrenheit's own print of them: not found |
+| boiling and barometer | Fahrenheit | "industrius Fahrenheitius" | Boerhaave Leiden index 201 OCR | Fahrenheit (e) pp. 179-180 IMG agrees |
+| Newton's paper | Newton | "Phil. Transf. No. 270. p. 824." | Martine p. 227 IMG | yes (jstor-102813) |
+| Fahrenheit -40 / 72 below freezing | Fahrenheit via Boerhaave | "Boerh. Chem. I. p. 163" | Martine p. 287 OCR | not checked |
+| Krafft's formula and Tab. I-II | Krafft | "diss. de calore et frigore" | Richmann pp. 152, 157-158, 171 | yes: formula p. 230 IMG; Tab. I values p. 231 OCR |
+| Boerhaave's rule | Boerhaave | "Pars I. Chymiae, exper. XX de igne, coroll. 11" | Richmann p. 171 IMG | yes: Leipzig p. 231 "COROLL. 11." IMG |
+| thermometers | Prins, Amsterdam | "ab artifice Amstelodamensi Prins" | Richmann p. 173 OCR | — |
+| glass expansion | Musschenbroek | "Essai de Phys. (p. 469)" | Richmann p. 165 OCR | not opened |
+| evaporation cold | de Mairan | "Dissertation sur la glace, edit. 1749. pag. 248" | Cullen p. 145 IMG | not opened |
+| evaporation cold | Richmann | "Nov. Comment. Acad. Petropolitanæ ad ann. 1747 & 1748. page 284" | Cullen p. 156 IMG | not opened (p. 284 of the vol. not read) |
+
+## 7. Ledger rows
+
+### L-M3-1
+- claim: The 1701 "Scala graduum caloris" prints no author's name.
+- class: content of a paper
+- source: [Newton], Scala graduum caloris, Phil. Trans. 22 no. 270, pp. 824-829; first printing.
+- type: D
+- quote: (absence) no name on pp. 824-829.
+- translation: —
+- edition opened: archive.org jstor-102813, PDF pp. 2-7, IMG
+- note: none.
+
+### L-M3-2
+- claim: Martine in 1740 names Newton as the author of the 1701 scale.
+- class: tie (attribution)
+- source: George Martine, Essays Medical and Philosophical, London 1740, p. 227; first printing.
+- type: D (39 years after the paper)
+- quote: "Sir *Isaac Newton* saw very well how vague and uncertain all the Thermometers ... c Phil. Transf. No. 270. p. 824."
+- translation: —
+- edition opened: bim_eighteenth-century_essays-medical-and-philo_martine-george-md-o_1740, n244, IMG
+- note: earlier namings (Opuscula 1744 is later; anything before 1740) not found in this step.
+
+### L-M3-3
+- claim: Amontons's critique of the 1701 table was read in the Academy by Geoffroy; the title gives Tuesday 24 July 1703, the margin 4 August 1703.
+- class: date
+- source: Amontons, Remarques sur la Table des degrés de chaleur ..., Mém. Acad. 1703, p. 200; first printing.
+- type: D
+- quote: "lûes par M. Geofroy en l'Assemblée du Mardi 24 Juillet 1703"; margin "1703. 4. Août."
+- translation: "read by M. Geoffroy in the assembly of Tuesday 24 July 1703" (translation by the agent)
+- edition opened: histoiredelacad03laca leaf378, IMG
+- note: two dates on one page; NS (France).
+
+### L-M3-4
+- claim: Fahrenheit made his supercooling experiments on 2, 3 and 4 March 1721, Old Style.
+- class: date
+- source: Fahrenheit, Experimenta & Observationes de Congelatione aquæ in vacuo factæ, Phil. Trans. 33 no. 382, p. 78; first printing.
+- type: D
+- quote: "dies secundus, tertius & quartus *Martii*, (Styli V.) Anni 1721."
+- translation: "the second, third and fourth day of March (Old Style) of the year 1721" (translation by the agent)
+- edition opened: jstor-103744, IMG
+- note: none.
+
+### L-M3-5
+- claim: Fahrenheit began his boiling experiments after reading, about ten years before 1724, of Amontons's fixed boiling point.
+- class: tie (use of work) and date
+- source: Fahrenheit, Experimenta circa gradum caloris liquorum nonnullorum ebullientium, Phil. Trans. 33 no. 381, p. 1; first printing.
+- type: R (recollection in 1724)
+- quote: "CUM elapsis abhinc circiter decem annis in Historiâ Scientiarum Societatis Regiæ Parisiensis legissem, quod celeberrimus *Amontonius* ... detexisset, aquam fixo caloris gradu ebullire"
+- translation: "When about ten years ago I had read in the History of the Royal Academy of Sciences of Paris that the celebrated Amontons ... had discovered that water boils at a fixed degree of heat" (translation by the agent)
+- edition opened: jstor-103730, IMG
+- note: "about 1714" is an inference.
+
+### L-M3-6
+- claim: Fahrenheit made the mercury-and-water mixture experiments for Boerhaave.
+- class: tie
+- source: Boerhaave, Elementa Chemiae, Leiden 1732, vol. 1, p. 270; first printing.
+- type: D
+- quote: "Experimenta modo memorata instituit mihi Celebris Fahrenheitius."
+- translation: "The celebrated Fahrenheit made the experiments just mentioned for me." (translation by the agent)
+- edition opened: b30414313_0001 n299, IMG; Leipzig b3053219x_0001 n303, IMG
+- note: date of the trials not printed.
+
+### L-M3-7
+- claim: Boerhaave asked Fahrenheit and his relative Jodocus Provoost to make experiments to his prescription and to report the result.
+- class: tie
+- source: Boerhaave, Elementa Chemiae 1732, vol. 1, page not found.
+- type: D
+- quote: "Rogavi itaque solertissimum Virum, & toties in hisce laudatum, Fahrenheitium, atque amicum summum meum; & cognatum, Jodocum Provoostium, ut vellent ex voto meo, atque praescripto, Experimenta capere, atque dein fideliter mihi referre successum."
+- translation: "I therefore asked the most skilful man, so often praised here, Fahrenheit, my greatest friend, and my relative Jodocus Provoost, to make experiments according to my wish and prescription and then faithfully to report the result to me." (translation by the agent)
+- edition opened: b3053219x_0001 (Leipzig), OCR
+- note: page and image not checked.
+
+### L-M3-8
+- claim: Krafft made his mixture experiments in 1739.
+- class: date
+- source: Krafft, De calore ac frigore experimenta varia, Comm. Petrop. 14, p. 230; first printing.
+- type: D (printed later)
+- quote: "quae in experimentis ad hunc finem institutis observavi anno 1739."
+- translation: "which I observed in experiments made for this end in the year 1739." (translation by the agent)
+- edition opened: commentariiacade14impe leaf238, IMG
+- note: style not printed.
+
+### L-M3-9
+- claim: Krafft's dissertation was read in the assembly of the St Petersburg Academy, and Richmann then compared his own formula with it.
+- class: act
+- source: Richmann, De quantitate caloris ..., Novi Comm. Petrop. 1 (1750), p. 152; first printing.
+- type: D
+- quote: "Praelecta in conventu Academico Clariss. Krafftii diss. de calore et frigore, formulam ... examinans revocavi simul in memoriam, quae olim de hac materia meditatus sum."
+- translation: see page map p. 152 (translation by the agent)
+- edition opened: novicommentariac01impe leaf250, IMG
+- note: date of the reading not printed.
+
+### L-M3-10
+- claim: Richmann says he gave his mixture formula on 19 October 1744.
+- class: date
+- source: Richmann, Formulae pro gradu excessus caloris ..., Novi Comm. Petrop. 1, p. 168; first printing.
+- type: R (his statement in a later paper)
+- quote: "Dedi formulam ... an. 1744 d. 19. Oct."
+- translation: "I gave the formula ... in the year 1744 on 19 October" (translation by the agent)
+- edition opened: novicommentariac01impe leaf266, IMG
+- note: style not printed (Julian calendar in use in Russia; not stated on the page).
+
+### L-M3-11
+- claim: Richmann judged Boerhaave's mixture rule false by his Experiment IV.
+- class: content of a paper (judgement in print)
+- source: Richmann, Novi Comm. Petrop. 1, p. 171; first printing.
+- type: D
+- quote: "Ex experimento IV. collato cum formula Cel. Boerhauii elucet formulam illam veritati repugnare"
+- translation: see page map (translation by the agent)
+- edition opened: leaf269, IMG
+- note: none.
+
+### L-M3-12
+- claim: Richmann used two Fahrenheit mercury thermometers made by Prins of Amsterdam.
+- class: content of a paper
+- source: Richmann, Novi Comm. Petrop. 1, p. 173; first printing.
+- type: D
+- quote: "duobus thermometris Mercurialibus, Fahrenheitianis, optime constructis ab artifice Amstelodamensi Prins"
+- translation: "two mercury Fahrenheit thermometers, very well made by the Amsterdam craftsman Prins" (translation by the agent)
+- edition opened: novicommentariac01impe, OCR
+- note: none.
+
+### L-M3-13
+- claim: Cullen's paper on cold by evaporation is dated 1 May 1755 and starts from an observation of one of his pupils.
+- class: date, tie
+- source: Cullen, Of the Cold produced by Evaporating Fluids ..., Essays and Observations, Physical and Literary, vol. II, Edinburgh 1756, p. 145; first printing.
+- type: D
+- quote: "A Young Gentleman one of my pupils ... observed to me"; footnote "May 1. 1755."
+- translation: —
+- edition opened: essaysobservatio00phil leaf167, IMG
+- note: the pupil is not named; the footnote's meaning (date read) is not stated on the page.
+
+### L-M3-14
+- claim: After writing the paper, Cullen saw that Richmann had noted the cold of evaporating fluids.
+- class: tie (use of work; priority note)
+- source: Cullen 1756, p. 156; first printing.
+- type: D
+- quote: "Since writing the above, I have had occasion to observe, that Mr. *Richman* of the Acadamy of *Petersburg* has taken notice of the effect of evaporating fluids in producing cold"
+- translation: —
+- edition opened: leaf178, IMG
+- note: none.
+
+### L-M3-15
+- claim: Martine's mercury-water trials were repeated because everyone to whom he proposed the result expected the opposite.
+- class: content of a paper (statement of the author about his work)
+- source: Martine 1740, p. 261; first printing.
+- type: D
+- quote: "As this experiment differed so widely from the common opinion, and from what every body, to whom I have had occasion to propose it, expected, I tried it over again"
+- translation: —
+- edition opened: n278, IMG
+- note: date of the trials not printed.
+
+## 8. Proposals for episodes
+
+E1 "Fire by volume". Situation: Fahrenheit makes mercury-water trials for Boerhaave (Boerhaave 1732, p. 270, IMG). Work: 3 volumes of mercury act as 2 of water; "Ignis ... ut per spatia" (pp. 269-270). Consequence: Martine 1740 cites the common theory and finds mercury heats about twice as fast as water by volume (pp. 258-261, IMG); Richmann 1750 refutes Boerhaave's (n−m)/2 (p. 171, IMG).
+E2 "Two formulas in St Petersburg". Situation: Krafft's dissertation read in the Academy (Richmann p. 152, IMG); Krafft's 1739 data and fitted 11:8 formula (Krafft p. 230, IMG). Work: Richmann's (am+bn)/(a+b) and the table p. 158. Consequence: Richmann's own Exp. III-VI and the claim that losses explain the gap (pp. 168-173).
+E3 "Cold from evaporation". Situation: a pupil's observation (Cullen p. 145, IMG, footnote 1 May 1755). Work: ether in vacuo freezes water (pp. 155-156). Consequence: Cullen's note on Richmann (p. 156). Black's Art. VIII follows in the same volume (p. 157), with no tie printed in Art. VII.
+
+## 9. Not found, not legible
+
+- Newton's name in any document before 1740: not found (searched: Amontons 1703, Histoire 1703, Martine 1740). Opuscula 1744, Horsley 1782: NO.
+- Amontons's numerical zero of the air thermometer: not found in 1702-1703 (pp. 50-56 read).
+- Taylor 1723: issue number, data: not printed.
+- Boerhaave Leiden: corollary numbers of Experiment XX: not seen; page of the Provoost passage: not found; temperatures of the mercury trials: not printed.
+- Martine: first page and title page of Essay V: not found; the name of his thermometer scale on pp. 258-262: not found.
+- Krafft p. 231 table: OCR only. Krafft's text "80" against "85": not resolved.
+- Richmann p. 171 Krafft value for Exp. VI: fraction read "4/25", computed 4/5: image small, not sure.
+- Richmann (3): rows 1-9 of Exp. IX (p. 183), §29 parameter list (p. 194): OCR damaged.
+- Richmann p. 284 of Novi Comm. 1 (cited by Cullen): not opened.
+- Celsius 1742 original: no scan of Kongl. Svenska Vetenskaps Academiens Handlingar 1742 on archive.org (only vol. 1 index); German 1894 text only.
+- Black named in Cullen 1756 Art. VII: not found (absent).
+- De Mairan 1749: not opened.
+
+## 10. Sites and tools
+
+- archive.org download (djvu text, page images leafN and nN, page_numbers.json, hocr searchtext/pageindex), advancedsearch: all worked with curl.
+- archive.org page_numbers.json: wrong by 2 near p. 52 of histoiredelacad03laca; empty for b3053219x_0001 (used hocr). JSTOR items: file names NNNNNN.pdf, NNNNNN_djvu.txt (not jstor-NNNNNN_*.txt: 404).
+- PyMuPDF rendered the JSTOR PDFs; PIL crops.
+- Not used: Gallica, HathiTrust, Google Books (no need found).
+- Scripts in scratch: `dl.sh`, `render.py`, `crop.py`, `getpages.py`, `newton1701.py`, `amontons.py`, `martine1740.py`, `richmann1750.py`, `richmann_cooling.py`, `mixtures.py`.
+
+## Step 5 rows: verdicts
+
+| row | verdict | evidence |
+|---|---|---|
+| A:T2:P17.R1 (Amontons 1702 "environ le tiers") | confirmed, OCR | Mém. 1702 p. 155 OCR (page map above) |
+| A:T2:P17.R2 (zero of spring, Amontons 1703) | confirmed in words; FLAG F3: no number printed | Mém. 1703 pp. 52-53 IMG |
+| A:T2:P18.R1 (Newton) | confirmed with change: ratios 40:39 and 15:14 seen; add the "calor totus" / "excessus" difference (F1); attribution rests on later documents (F2) | pp. 824-829 IMG |
+| A:H:P1.R1 (Taylor) | confirmed; page 291 IMG; title in the row matches | jstor-103619 IMG |
+| A:H:P2.R1 (Fahrenheit boiling) | confirmed; the table has 5 liquids; mercury thermometer is in paper (b) | jstor-103730 IMG |
+| A:H:P3.R1 (supercooling, fixed points) | confirmed; pages 78-84; FLAG F4 (no reading inside the water; 212 not a fixed point) | jstor-103744 IMG |
+| A:H:P4.R1 (Réaumur) | confirmed for 1000 and 1080 (p. 489 IMG); "80 degrees" printed as "80" of dilatation | histoiredelacad03acad IMG |
+| A:H:P5.R1 (Boerhaave, boiling and barometer) | confirmed OCR; scan in the row is the Leipzig printing (F7) | Leiden index 201 OCR |
+| A:H:P5.R2 (mercury-water, 3 to 2) | confirmed and located: Leiden pp. 269-270, Leipzig pp. 231-232, IMG; Boerhaave's weight ratio is "20 ad 1" (F6); no temperatures | IMG |
+| A:H:P6.R1 (Celsius) | not confirmed at the original; 1894 translation says boiling point "bey der Barometerhöhe 25 Zoll und 3 Linien" (a single condition), and heads vol. IV, pp. 197-205 (F11) | OCR of translation |
+| A:H:P7.R1 (Martine) | confirmed; tables transcribed IMG pp. 259-262; ratio 13½ to 1 printed (13 5/7 computed) | IMG |
+| A:H:P8.R1 (Richmann formula) | confirmed; printed formula read on p. 153 IMG: (ma+nb)/(a+b) | IMG |
+| A:H:P8.R2 (pp. 168-173) | confirmed and read: Exp. I-VI, Krafft and Boerhaave formulas; Prins thermometers | IMG/OCR |
+| A:H:P8.R3 (pp. 174-197) | confirmed; law read: D_n = (a−b)^n/a^(n−1), p. 193 IMG | IMG |
+| A:H:P9.R1 (Krafft 11:8) | confirmed at p. 230 IMG; scan commentariiacade14impe | IMG |
+| A:H:P10.R1-R2 (Bernoulli) | skipped: belongs to agent s6-bernoulli | — |
+| A:H:P11.R1 (Hales) | skipped: belongs to agent s6-bernoulli | — |
+| A:H:P12.R1 (Cullen) | confirmed; ether in vacuo froze water p. 155-156 IMG; pages 145-156 | IMG |
+
+
+## REPORT 8.3 Bernoulli 1738, Cavendish on heat (MS, printed 1921; Phil. Trans. 1783), Hales 1727 (agent `s6-bernoulli`, file `ch03-bernoulli.md`)
+
+STATUS: COMPLETE
+
+# ch03 step 6, agent s6-bernoulli (ledger prefix N3-)
+
+Scratch folder: `~/AppData/Local/Temp/claude/s/992101074435/scratchpad/s6/bernoulli/` (page images in `img/` and `cimg/`; scripts `crop.py`, `bern_check.py`, `cav_check.py`, `hales_check.py`; 1783 renders in `hut/`; Hales images in `himg/`).
+
+---
+
+## 1. Summary of the whole report (all three sources)
+
+Three sources are covered: Bernoulli, Hydrodynamica 1738, Sectio X (Part A); the Cavendish heat MS, first printed 1921, and the 1783 Phil. Trans. paper (Parts B and C); Hales, Vegetable Staticks 1727, ch. VI (Part D). The report has 27 ledger rows, L-N3-1 to L-N3-27. Scripts: `crop.py`, `bern_check.py`, `cav_check.py`, `hales_check.py`.
+
+Main results:
+1. Bernoulli (first printing, 1738) derives π = (1−∛m)/(s−∛mss)·P and, for m = 0, π = P/s, from particle impacts, with P ∝ v² for heat. SymPy confirms the algebra. He names neither Boyle nor Mariotte. He names Amontons, Hales and De Lisle; De Lisle gave him manuscript data (a tie).
+2. Cavendish MS (first printing 1921, Thorpe): the mixing rule for water, ratios for mercury (1/30·1) and spirits, a table of solids, the capacity explanation (p. 340), the change-of-state rule (p. 343), steam 982/960/920, snow about 170. Thorpe dates much of the work "in or before 1764"; "about 1765" is not in the print.
+3. 1783 paper (first printing): the change-of-state rule as "now pretty well known"; snow "somewhat more than 150°"; footnote on Black's "latent heat ... evolved or set free", rejected for Newton's motion view; Black 140°, Wilke 130°, both by hearsay.
+4. Hales (first edition 1727) uses "fix'd state" and "fixt state" for air; the name "fixed air" was not found by OCR search. Chalk with oil of vitriol generates air; lime made of the same chalk absorbs air (p. 223). His coal figure (½ in³, 158 grains, 180 in³ of air, 51 grains) confirms Bernoulli's citation.
+
+Flags:
+- F1: step 5 H-P10.R2 date "2 Dec. 1731" is wrong; the print has "25. Decembr. 1731. st. vet.".
+- F2: step 5 H-P10.R1 inverts the s convention (EC = 1, eC = s < 1, force ∝ 1/s).
+- F3: Bernoulli's 6 : 4 : 3 and 2/3 are round figures, not exact from 523/1000 and 100/76.
+- F8: two Bernoulli vis viva values differ from his formula by 0·16% and 0·11%; cause not found.
+- Step 5 A:Cavendish:P6.R2 ("written about 1765") FAILS; P6.R1 values can now be filled (L-N3-18).
+- C-F1 to C-F6: inconsistencies inside the Cavendish MS print (Exp. 5: 17 gr. against 7 gr., and the printed "6.14.4" where 106°·8 and 1.6.2 need 6.18.4; mean 30·1 against 30·36; "112°·71" should be about 115°·35; air fraction 955/1000 against 955/1600; tin-bottle allowance 0·694 does not reproduce). 982 reproduces only with the uncorrected 195° reading.
+- Snow: MS about 170°, 1783 "somewhat more than 150°": the two Cavendish values differ by 20 degrees.
+- Cavendish–Black tie: none new. Every Black mention is "I have been informed", "I am informed", or through Hutchins's letter.
+- Not read: Cavendish p. 350 (unreadable scan; archive.org search finds no second scan of vol. II); Bernoulli Fig. 57; Wilson 1851; Black 1756.
+
+---
+
+# PART A. Daniel Bernoulli, Hydrodynamica (1738), Sectio X
+
+## A1. Argument and flags (Bernoulli)
+
+Sequence of the argument (Sectio X runs pp. 200 to 243; Sectio XI starts on p. 244, OCR):
+1. p. 200, §1: three properties of elastic fluids: heavy, expand in all directions if not contained, compress more and more under growing force.
+2. p. 200, §2 (Fig. 56): vertical cylinder ACDB, movable lid EF, weight P; cavity ECDF holds "corpuscula minima motu rapidissimo hinc inde agitata"; their impacts carry P. The weight of the fluid on the bottom CD is the same as if it had no elasticity.
+3. pp. 200 to 201, §3: infinite number of corpuscles; air in ECDF = "aër naturalis", the standard; P = pressure of the atmosphere (remark: this pressure is not the weight of the vertical air cylinder over the lid; it is "fourth proportional" of earth surface, lid area and weight of the whole atmosphere).
+4. pp. 201 to 202, §4: weight π that holds the air in the reduced space eCDf, with EC = 1, eC = s, same particle speeds. Two causes: (i) more particles at the lid, ratio s^{2/3} : 1; (ii) more frequent impacts, inversely as the mean distance between particle surfaces. Spheres of diameter d, mean centre distance D; D:d = 1:∛m, where m = mC is the height at which all particles touch. Result π = (1 − ∛m)/(s − ∛(mss)) · P.
+5. p. 202, §5: m very small; with m = 0, π = P/s: weights inversely as the spaces (Boyle's law, not named). Safe for rarer air; for very dense air not known; experiments to fix m must keep the heat constant.
+6. pp. 202 to 203, §6: heat raises elasticity; heat = stronger internal motion; P follows "rationem duplicatam" of particle speed v, because number of impacts and their intensity each grow as v. Weight = vvP at EF; = (1 − ∛m)/(s − ∛(mss)) · vvP at ef, nearly vvP/s.
+7. p. 203, §7: theorem: in air of any density at the same degree of heat the elasticities are as the densities, so the increments of elasticity from equal heat are as the densities. "experientia edoctus fuit D. Amontons" (Mém. Acad. 1702). Amontons: temperate air : boiling-water air = 3:4, more exactly 55:73. Bernoulli's own St Petersburg values disagree (523:1000 on 25 Dec 1731 OS; below half on 21 Jan 1733; hottest air 1731 about 4/3, more exactly 100/76, of the coldest, and 2/3 of boiling).
+8. p. 204, §8: a measure of heat: take the heat of air of common density proportional to its elasticity; first degree = rain water boiling. Boiling : hottest summer : coldest winter air in St Petersburg ≈ 6 : 4 : 3.
+9. pp. 204 to 206, §§9 to 10 (Fig. 57): air thermometer from an ordinary barometer sealed at m; heat ∝ height BD; correction when the air space is not infinite (error in Amontons's experiments); inclined-tube method; alternative fixed point from air density and barometer height (28 poll. Paris and 600 gran. Norimb. per cubic foot).
+10. pp. 206 to 243, §§11 onward: atmosphere (pressures in connected columns; densities at equal height inversely as square of speeds, p. 207 §13; barometer changes from heat in subterranean caverns, §§17 to 21; logarithmic height formula with De Lisle and Feuillée data, p. 214 §23 to 24; refraction, pp. 218 to 221; height of homogeneous air p. 223 §32; sound §33; vis viva of compressed air, §§40 to 43, pp. 229 to 232; Hales, Amontons fire machine, gunpowder, p. 231 to 232; then gun problem pp. 233 to 243).
+
+Flags:
+- F1. Step 5 row H-P10.R2 gives "coldest air 2 Dec. 1731". Image p. 203: "die 25. Decembr. 1731. st. vet." Correct date: 25 December 1731 Old Style (printed "st. vet."). IMG.
+- F2. Step 5 row H-P10.R1: "when the volume is reduced to 1/s, the force is as s". The page sets EC = 1, eC = s (s < 1); the force is as 1/s (π = P/s). The row inverts the convention.
+- F3. The 6 : 4 : 3 scale (p. 204) puts the coldest air at 1/2 of boiling; the printed measurement of 25 Dec 1731 is 523/1000. The 1733 value is "infra dimidiam". Hottest/boiling: printed "2/3"; 523/1000 × 100/76 = 523/760 = 0.688. The round figures are not derived exactly from the printed data. Bernoulli does not say which measurement sets the 3.
+- F4. Bernoulli names Boyle and Mariotte nowhere in Sectio X (OCR search of the section, "Boyl", "Mariott": no hit in the section; Mariotte is named in other sections on water flow). The law appears on p. 202 as "quod multiplex experientia confirmavit", with no name.
+- F5. The pressure law is derived for fixed speed (fixed heat); the v² law (p. 202) is a statement with a one-line reason, no calculation of the momentum transfer.
+- F6. Hales is named (p. 231, "Halesius in veget. statiks"): use of work, 180 cubic inches of air from half a cubic inch of coal. New name not in step 5 rows.
+- F7. De Lisle gave Bernoulli manuscript barometer data ("in schedis autem quas D. De Lisle mecum communicavit", p. 214; and a third observation "habeo à Dno. De Lisle", p. 214): a tie (document shows an act between them).
+- F8. Vis viva numbers p. 231 to 232: 865 (computed 865.30), 2898 (computed 2902.67), 3938000 (computed 3942394), 183913864 (computed 183913864.3). Two printed values differ from the formula of §42 by 0.16% and 0.11%. Cause not found (log table?). Do not state one.
+
+## A2. Head
+
+- Title: "HYDRODYNAMICÆ SECTIO DECIMA. De affectionibus atque motibus fluidorum elasticorum, præcipue autem aëris." (p. 200, IMG).
+- Book: Danielis Bernoulli ... Hydrodynamica, sive De viribus et motibus fluidorum commentarii. Opus academicum ab auctore, dum Petropoli ageret, congestum. Argentorati (Strasbourg): Joh. Reinholdi Dulseckeri, 1738 (title from archive.org metadata; title page not opened: REC for imprint).
+- Pages of Sectio X: 200 (IMG) to 243 (OCR: Sectio XI head on p. 244, OCR line 13522). First printing.
+- Date: no date of writing in the section; internal dates: 25 Dec 1731 st. vet., 21 Jan 1733 (style not printed for 1733), 1731 summer (p. 203 IMG).
+- Scan: https://archive.org/details/bub_gb_VP5xrx373N4C (Google scan, copy of the Austrian National Library per the end label "Konserviert durch Österreichische Flugsicherung Wien 1967"? label partly legible, leaf 337; not material).
+- Leaf rule: leaf = page + 10 (`/page/leafN_w1000.jpg`); tested on p. 200 (leaf 210), p. 203 (leaf 213), p. 214 (leaf 224), p. 231 (leaf 241). `nN` gave the same image as `leafN` for N = 210.
+- Plates: at end of the volume, leaves 327 to 336, folded and only partly scanned. Fig. 56 (cylinder ABCD, lid EF with weight P, marks e f and m n, particles drawn as small circles) and Fig. 58 on leaf 329 (IMG). Fig. 57 (barometer thermometer): not legible on the scan (plate cut at left).
+
+## A3. Symbol table (Bernoulli, §§2 to 8, 40 to 42)
+
+| Symbol | Meaning in the words of the paper | Unit | First use |
+|---|---|---|---|
+| ACDB | "vas cylindricum verticaliter positum" | — | p. 200 §2 |
+| EF | "operculum mobile" | — | p. 200 §2 |
+| P | "pondus P super incumbat"; = pressure of the atmosphere on the lid | weight (lb. in §40) | p. 200 §2, p. 201 §3 |
+| ECDF | space of the natural air; "aërem illa dicemus formare naturalem" | — | p. 200 §3 |
+| π | "pondus π, quod aërem ECDF in spatium eCDf condensare valeat" | weight | p. 201 §4 |
+| EC = 1, eC = s | heights of the lid, natural and compressed | ratio | p. 201 §4 |
+| n | number of particles contiguous to the lid at EF | number | p. 201 §4 |
+| D | "distantiam mediam inter centra globulorum pro situ operculi EF" | length | p. 201 §4 |
+| d | "diametrum globuli" | length | p. 201 §4 |
+| mn, m | position where "particulæ omnes se tangunt"; "lineam mC vocemus m" | height (EC = 1) | p. 202 §4 |
+| v | "velocitas particularum aërearum" | relative (v = 1 for natural) | p. 203 §6 |
+| a, x, p (§40) | FC = a (initial height), FH = x (descent), p = pressure of enclosed air = weight it holds | feet; lb | p. 229 §40 |
+| v (§40) | velocity of the support in position GH | — | p. 229 §40 |
+
+## A4. Page map (Bernoulli)
+
+p. 200 (leaf 210) IMG
+- does: title; §1 the three properties; §2 the model (Fig. 56); §3 begins.
+- assumption: corpuscles "minima", "motu rapidissimo hinc inde agitata"; impacts "continue repetitis" hold the lid; gravity of the fluid acts on CD whether particles move or rest.
+- quote §2: "Finge itaque vas cylindricum verticaliter positum ACDB (Fig. 56.) atque in illo operculum mobile EF, cui pondus P super incumbat: contineat cavitas ECDF corpuscula minima motu rapidissimo hinc inde agitata: sic corpuscula, dum impingunt in operculum EF idemque suis sustinent impetibus continue repetitis fluidum componunt elasticum quod remoto aut diminuto pondere P sese expandit: quod eodem aucto condensatur & quod in fundum horizontalem CD haud aliter gravitat, ac si nulla virtute elastica esset præditum".
+- translation: "Imagine therefore a cylindrical vessel ACDB placed vertically (Fig. 56), and in it a movable lid EF on which a weight P rests; let the cavity ECDF contain very small corpuscles agitated hither and thither with a very rapid motion; thus the corpuscles, while they strike the lid EF and hold it up by their continually repeated impacts, make up an elastic fluid, which expands when the weight P is removed or diminished, which is condensed when it is increased, and which presses on the horizontal bottom CD no otherwise than if it had no elastic power" (translation by the agent).
+
+p. 201 (leaf 211) IMG
+- does: §3 P = atmospheric pressure; remark on the "fourth proportional"; §4 counting of the first cause.
+- eq. [p201-a]: number at ef $= n : \left(\frac{eC}{EC}\right)^{2/3}$, "seu $= n : s^{2/3}$"; modern $n_s = n\,s^{-2/3}$.
+- eq. [p201-b]: force by first cause: natural : compressed "ut $s^{2/3}$ ad 1".
+- assumption: particles counted "ceu quiescentes" for the first cause; fluid not denser at bottom than top ("cum pondus P veluti infinitè majus est pondere proprio fluidi"); impacts "reciproce ut distantiæ mediæ inter superficies particularum".
+- eq. [p201-c]: mean centre distance at ef $= D\sqrt[3]{s}$; mean surface distance $= D\sqrt[3]{s} - d$ (natural: $D-d$).
+- step: [p201-a] follows if the number in the layer at the lid scales as (number density)^{2/3}; the paper does not state this reason.
+- gap: G1 spacing scales as ∛s in all three directions although only the height changes (stated without argument: "patet"). G2 impact frequency taken as inverse of the mean free gap, not derived. G3 all particles have the same speed.
+
+p. 202 (leaf 212) IMG
+- eq. [p202-a]: second cause, natural : compressed "ut $\frac{1}{D-d}$ ad $\frac{1}{D\sqrt[3]{s}-d}$, seu ut $D\sqrt[3]{s}-d$ ad $D-d$".
+- eq. [p202-b]: both causes: "ut $s^{2/3}\times(D\sqrt[3]{s}-d)$ ad $D-d$".
+- eq. [p202-c]: "erit D ad d ut 1 ad $\sqrt[3]{m}$"; forces "ut $s^{2/3}\times(\sqrt[3]{s}-\sqrt[3]{m})$ ad $1-\sqrt[3]{m}$, seu ut $s-\sqrt[3]{mss}$ ad $1-\sqrt[3]{m}$".
+- eq. [p202-d]: "Est igitur $\pi = \frac{1-\sqrt[3]{m}}{s-\sqrt[3]{mss}}\times P$."
+- step: checked with SymPy (`bern_check.py`): [p202-b] with d = D∛m equals (s − ∛(m s²))/(1 − ∛m): True. Follows.
+- §5 eq. [p202-e]: "facta igitur m = 0, fit π = P/s, ita ut pondera comprimentia sint fere in ratione inversa spatiorum, quæ aër diversimode compressus occupat; quod multiplex experientia confirmavit."
+- assumption §5: "gradus autem caloris in aëre, dum comprimitur, sollicitè invariatus conservetur" (the heat must be kept unchanged in the experiment to find m).
+- §6 quote: "Elasticitas interim aëris nonsolum à condensatione augetur, sed & ab aucto calore, & quia constat calorem intendi ubique crescente motu particularum intestino, sequitur, elasticitatem aëris spatium non mutantis auctam, intensiorem arguere motum in particulis aëris ... Imo non difficile est videre pondus P secuturum rationem duplicatam istius velocitatis, ideo quod ab aucta velocitate tum numerus impetuum tum intensitas eorundem æqualiter crescat, utrumq; vero seorsim proportionale sit ponderi P."
+- translation: "Meanwhile the elasticity of air is increased not only by condensation but also by increased heat; and since it is agreed that heat is everywhere intensified as the internal motion of the particles grows, it follows that an increased elasticity of air that does not change its space shows a more intense motion in the particles of air ... Indeed it is not difficult to see that the weight P will follow the doubled ratio [the square] of this velocity, because when the velocity is increased both the number of the impacts and their intensity grow equally, and each separately is proportional to the weight P" (translation by the agent).
+- gap: G4 heat ∝ internal motion is taken as "constat" (agreed), no source named. G5 "intensitas" of one impact taken ∝ v (momentum), not argued. G6 no link of v² to a thermometer reading; it is supplied only by definition in §8.
+
+p. 203 (leaf 213) IMG
+- eq. [p203-a]: "erit pondus, quod in situ operculi EF sustinere valet, = vvP & in situ ef = $\frac{1-\sqrt[3]{m}}{s-\sqrt[3]{mss}}$ × vvP, vel proxime = $\frac{vvP}{s}$, quia ut vidimus m numerus admodum exiguus est ratione unitatis & numeri s." (crop `img/c203a.jpg`, IMG; type small).
+- §7 quote (italics as printed): "Istud theorema, quod in præcedente paragrapho apposui, quo nempe indicatur, *in omni aëre cujuscunq; densitatis sed eodem caloris gradu prædito elasticitates esse ut densitates, atq; proinde etiam incrementa elasticitatum, quæ fiunt à calore æqualiter aucto proportionalia esse densitatibus*, Istud, inquam, theorema experientia edoctus fuit D. Amontons idemque recensuit *dans les mémoires de l'Acad. R. des Sc. de Paris pour l'année 1702*."
+- translation: "This theorem which I set out in the preceding paragraph, which states that in all air of whatever density but at the same degree of heat the elasticities are as the densities, and therefore also that the increments of elasticity produced by an equal increase of heat are proportional to the densities, this theorem, I say, Mr Amontons learned by experiment and reported in the Mémoires of the Royal Academy of Sciences of Paris for the year 1702" (translation by the agent).
+- number: example 100 lb → 120 lb at density 1; 200 lb → 240 lb at half volume; increments 20 and 40 lb, ratio 2 = density ratio. Follows.
+- number: Amontons "aëris, quem vocat temperatum, elaterem esse ad elaterem aëris ejusdem cum aqua bulliente caloris, proxime ut 3. ad 4 vel accuratius ut 55 ad 73". 55/73 = 0.7534.
+- number: "Aëris qui hic Petropoli frigidissimus fuit die 25. Decembr. 1731. st. vet. elaterem deprehendi esse ad elaterem similis aëris, communi cum aqua bulliente calore præditi, ut 523 ad 1000."
+- number: "Sed anno 1733. d. 21. Jan. multo intensius fuit frigus eique respondere observavi aëris elasticitatem infra dimidiam ejus quam habet similis aër ad aquam bullientem calefactus."
+- number: "Sed cum esset maximus aëris calor in loco umbroso ann. 1731. elasticitatem habuit proxime 4/3 & accuratius 100/76, ejus quam habuit aër frigidissimus & 2/3 ejus quam habet aër ejusdem cum aqua bulliente calore" (fractions read at 2.5× zoom; "2/3" small, IMG). Computed 523/1000 × 100/76 = 523/760 = 0.6882 against printed 2/3.
+- judgement on Amontons: "Meis autem magis fidendum esse puto experimentis quam Amontonianis, ideo quod in his aër non conservarit suum volumen ejusque variationis nulla ab Auctore habita fuerit ratio in calculo."
+- names: Amontons — use of work (theorem and 3:4, 55:73) and judgement in print (his data less trustworthy).
+
+p. 204 (leaf 214) IMG
+- does: end of §7; §8 measure of heat; §9 starts (Fig. 57).
+- quote: "maximæ igitur caloris variationes in aëre hic locorum continentur intra terminos 3 & 4, quos in Anglia non ultra terminos 7 & 8 excurrere legi. Calor autem aëris, cujus elasticitas tres quartas exæquet partes elasticitatis aëris instar aquæ bullientis calidi, corpori animali fere intolerabilem esse puto."
+- §8 quote: "mihi quidem videtur non incongrue aëris calorem si communis sit densitatis proportionalem statui ejus elasticitati. Primus autem caloris gradus, à quo reliqui mensuram accipiant, sumetur ab aqua pluviali bulliente ... His ita acceptis erunt calores aquæ bullientis, aëris tempore æstivo calidissimi & aëris tempore hyemali frigidissimi in hisce terris proxime ut 6, 4 & 3."
+- translation: "it seems to me not unfitting to take the heat of air, if it is of common density, proportional to its elasticity. The first degree of heat, from which the others take their measure, will be taken from boiling rain water ... With these assumptions the heats of boiling water, of the hottest summer air and of the coldest winter air in these lands will be nearly as 6, 4 and 3" (translation by the agent).
+- assumption: §8 is a definition ("definitio arbitraria est, neque in rerum natura posita").
+- names: "in Anglia ... legi" (source not named).
+- §9: barometer ACBE sealed at m; "esset calor in ratione altitudinis BD (per §.§. 7. & 8.)" if space AmF infinite; calor : calor aquæ ferventis = BD : BG.
+
+pp. 205 to 206 (leaves 215 to 216) IMG
+- p. 205: instrument notes (BE not below 4 feet; small ones 4 to 6 inches "sed parvæ virtutis"); §10: if AmF only 8 or 10 times DG, error: "hinc conjicio ortum esse errorem aliquem in definiendo elatere aëris mediocriter calidi in experimentis Amontonianis" (Amontons: judgement in print). Inclined-tube method; heats "proprie in ratione altitudinem gh".
+- p. 206: boiling-point fixed point uncertain; alternative: barometer 28 poll. Paris and a cubic foot of air 600 gran. Norimb.; at 29 poll. and 500 gran.: height for first degree $= \frac{29\cdot 600}{28\cdot 500}\times gh$ [p206-a]. Computed 87/70 = 1.2429. §11: atmosphere. §12 (Fig. 58): two tubes joined by transverse tubules; same speed everywhere.
+- gap: [p206-a] combines p/ρ as the measure of heat; follows from §8 + §7 if heat ∝ p/ρ; the paper states the rule, the reason is in §31 (p. 223).
+
+p. 207 (leaf 217) IMG
+- §13 quote: "Cum itaque loca in eadem altitudine posita æqualiter à superincumbente aëre premantur, erunt (p. §. 6.) densitates in locis homologis quibuscunque, veluti in g & h, proxime in reciproca ratione quadrata velocitatum, quibus in illis locis particulæ agitantur."
+- step: from [p203-a], p ∝ ρ v² at fixed p gives ρ ∝ 1/v². Follows.
+- §14: same barometer height at sea level everywhere if no winds.
+
+pp. 208 to 212 (leaves 218 to 222) IMG
+- p. 208: column weights $\int D\,dx$, $\int \delta\,dx$; §16 begins.
+- p. 209: D. Du Hamel ("Du Hamel in hist. Acad. Sc. Paris.") reports the English method of finding air/mercury specific gravity: judgement in print by Bernoulli (use of a report). Number: "elevationi 66 pedum proxime descensum respondere unius lineæ ... ut 1 ad 9504; ... gravitas specifica media aëris = 0,000105". Computed 66 × 144 = 9504 lines; 1/9504 = 0.0001052.
+- p. 210: mean specific gravity 0.000090 at the equator, 0.000210 near poles ("dupla aëris hic locorum densissimi"); §§17 to 19 barometer change from sudden heating.
+- p. 211: eq. [p211-a] $B+\beta : l :: B+A-C+\beta+\alpha-\gamma : x$, $x = \frac{B+A-C+\beta+\alpha-\gamma}{B+\beta}\,l$; rise $x-l = \frac{A-C+\alpha-\gamma}{B+\beta}\,l$ (= $\frac{A-C}{B}\,l$ for equal tubes). §20 subterranean cavities.
+- p. 212: §21 vapours; §22 moon has no effect on the barometer.
+
+p. 214 (leaf 224) IMG
+- names: "in schedis autem quas D. De Lisle mecum communicavit habetur 28 poll. 4⅔ lin." (tie: De Lisle gave papers); "tertiam autem habeo à Dno. De Lisle fuitque à R. P. Feuillée instituta atque coram Societate Reg. Scient. Paris. prælecta" (Feuillée: use of work, via De Lisle). Data: 1070 ped. Paris., E = 0,9520; 1542 ped., E = 0,9364; Pic of Tenerife 13158 ped., E = 0,6257; 65 ped., E = 0,9970. §24: logarithmic formula $-50194\,\log E = x$ (logarithms "secundum logarithmos Vlacquianos").
+
+pp. 218, 220 (leaves 228, 230): p. 220 IMG: Hauksbee's refraction experiments "in transactionibus Anglicanis" (use of work; "monuit D. Hauksbée"); Newton, Opticks, "Neut. tract. opt. pag. 321. edit. gall." (use of work). p. 218 OCR only: Newton's hypothesis of gravitation decreasing as inverse square in the atmosphere.
+
+p. 223 (leaf 233) IMG
+- §31: "apparet gradum eundem caloris aëri inesse, quoties eadem ratio intercedit inter ejus elasticitatem atque densitatem ... prouti D. Fahrenheid observatus fuit pendere à pondere atmosphæræ incumbentis" (Fahrenheit: use of work, boiling point depends on the barometer).
+- §32: height of homogeneous air: ratio 1 : 11000 and mercury "2⅓ ped. Paris."; printed "25666 pedum". Computed 11000 × 7/3 = 25666.67. Follows.
+
+pp. 229 to 232 (leaves 239 to 242) IMG
+- §40 (Fig. 62): "utemur hypothesi ordinaria, quod pressiones aëris cæteris paribus sint densitatibus proportionales". Eq. [p229-a] $dv = (P+p-\frac{ap}{a-x})\times\frac{dx}{v} : (P+p)$; [p229-b] $\frac12(P+p)vv = (P+p)x - ap\log\frac{a}{a-x}$. Statement: compression from a to a−x needs vis viva $ap\log\frac{a}{a-x}$ "quocunque modo illa compressio facta fuerit".
+- p. 230: "2 × 2240 × log. 2 = 3105"; "4 × 1120 log. 4" = 6210; 9315 lb for 8-fold expansion. Computed 3105.3, 6210.6, 9315.9 (natural log). Follows.
+- §42 p. 231: [p231-a] $\frac12 P vv = Px + px - ap\log\frac{a}{a-x}$; part passed to the air $-px + ap\log\frac{a}{a-x}$. Numbers: 865 lb (a = 2, x = 1, p = 2240; computed 865.30); 2898 lb (a = 3, x = 2; computed 2902.67).
+- §43 p. 231: "prouti D. Amontons jamjam docuit modum movendarum machinarum vi ignis" (use of work: Amontons's fire mill). "Mihi persuadeo si omnis vis viva, quæ in carbonum pede cubico latet ... utiliter ad machinam movendam impendatur, quod plus inde profici possit, quam labore diurno octo aut decem hominum."
+- p. 231 to 232: "Ita Halesius in veget. statiks deprehendit ex semipollice carbonis 180. pollices aëris ejusdem cum aëre naturali elasticitatis fuisse generatos; ergo pes cubicus carbonum aërem dabit ad 360. ped. cub." (Hales: use of work.) Vis viva: 3938000 lb·ft (a = 360; computed 3942394); ×4 for heat: 15752000 (= 4 × 3938000 exactly). London water engine "descripsit Cl. Weidlerus" (use of work). Gunpowder: a = 10000, x = 9999, p = 2240: 183913864 (computed 183913864.3).
+
+## A5. Chain of the main result (gas law from moving particles)
+
+1. Model (p. 200 §2, Fig. 56): particles in rapid motion; impacts hold P.
+2. Natural air, EC = 1, weight P (p. 200 to 201 §3).
+3. Same speeds after compression (p. 201 §4, assumption).
+4. First cause: particles at the lid n → n/s^{2/3} [p201-a] (gap G1: reason not stated).
+5. Second cause: impact rate ∝ 1/(mean surface gap); gaps D−d → D∛s − d [p201-c], [p202-a] (gap G2; gap G3 equal speeds; isotropic ∛s scaling assumed).
+6. Product [p202-b]; substitution D:d = 1:∛m [p202-c]; result [p202-d]. Algebra checked: follows.
+7. m → 0: π = P/s (p. 202 §5): Boyle's law, as limit, with the empirical statement.
+8. Heat: P ∝ v² (p. 202 §6) by "number of impacts ∝ v" × "intensity ∝ v" (gaps G4, G5).
+9. [p203-a]: weight = vvP(1−∛m)/(s−∛(mss)) ≈ vvP/s: in modern form p ∝ ρ v².
+10. §7 (p. 203): consequence: at equal heat p ∝ ρ; equal heat increments give increments ∝ ρ; credited to Amontons 1702 as experiment.
+11. §8 (p. 204): definition: heat of air ∝ elasticity at common density.
+
+Verdict: not complete at the level "each step can be checked by a PhD reader". Steps 4, 5, 8 are heuristic scaling claims. A modern proof must add: the momentum flux through a wall from a velocity distribution (p = (1/3) n m ⟨v²⟩), isotropy, and the averaging over directions; a correct excluded-volume treatment if the finite-size term is kept (Bernoulli's factor is not the van der Waals b); and the identification of ⟨v²⟩ with an empirical temperature (Bernoulli supplies only a definition, §8).
+
+## A6. Inputs from other persons (Bernoulli)
+
+| What | From | Citation as printed | Page | Checked |
+|---|---|---|---|---|
+| p ∝ ρ at equal heat; equal-heat increments ∝ ρ; 3:4, 55:73 | Amontons | "dans les mémoires de l'Acad. R. des Sc. de Paris pour l'année 1702" | 203 | Not opened by me. Step 5 EVIDENCE: Mém. 1702 p. 155 (histoiredelacad02laca). |
+| England's range 7 to 8 | not named | "quos in Anglia ... legi" | 204 | not found |
+| English method of air/mercury specific gravity | Du Hamel (report) | "Du Hamel in hist. Acad. Sc. Paris." | 209 | not opened |
+| barometer heights | De Lisle; Feuillée | "in schedis ... quas D. De Lisle mecum communicavit"; "à Dno. De Lisle ... à R. P. Feuillée instituta" | 214 | — |
+| refraction of air | Hauksbee; Newton | "in transactionibus Anglicanis"; "Neut. tract. opt. pag. 321. edit. gall." | 220 | not opened |
+| boiling point depends on barometer | Fahrenheit | "D. Fahrenheid observatus fuit" | 223 | not opened |
+| fire machine | Amontons | "D. Amontons jamjam docuit" | 231 | not opened |
+| 180 in³ air from ½ in³ coal | Hales | "Halesius in veget. statiks" | 231 | see Part C |
+| London water engine | Weidler | "descripsit Cl. Weidlerus" | 232 | not opened |
+
+## A7. Ledger rows (Bernoulli)
+
+### L-N3-1
+- claim: Bernoulli prints a derivation of the pressure of air from impacts of particles in rapid motion, with π = P/s as limit.
+- class: content of a paper
+- source: D. Bernoulli, Hydrodynamica, Sectio X, §§2 to 5, Argentorati 1738, pp. 200 to 202; first printing.
+- type: D
+- quote: "Est igitur π = (1−∛m)/(s−∛mss) × P." ... "facta igitur m = 0, fit π = P/s, ita ut pondera comprimentia sint fere in ratione inversa spatiorum, quæ aër diversimode compressus occupat; quod multiplex experientia confirmavit."
+- translation: "Therefore π = ... × P. ... Thus with m = 0, π = P/s, so that the compressing weights are nearly in the inverse ratio of the spaces which air compressed in different ways occupies; which manifold experience has confirmed" (translation by the agent).
+- edition opened: https://archive.org/download/bub_gb_VP5xrx373N4C/page/leaf212_w1000.jpg (p. 202), IMG
+- note: Boyle and Mariotte are not named.
+
+### L-N3-2
+- claim: Bernoulli states that the weight P follows the square of the particle speed.
+- class: content of a paper
+- source: Hydrodynamica, Sectio X §6, p. 202; first printing.
+- type: D
+- quote: "Imo non difficile est videre pondus P secuturum rationem duplicatam istius velocitatis, ideo quod ab aucta velocitate tum numerus impetuum tum intensitas eorundem æqualiter crescat"
+- translation: "Indeed it is not difficult to see that the weight P will follow the square of this velocity, because with increased velocity both the number of impacts and their intensity grow equally" (translation by the agent).
+- edition opened: leaf 212, IMG
+- note: none.
+
+### L-N3-3
+- claim: Bernoulli credits Amontons (Mém. 1702) with the experimental proof of p ∝ ρ at equal heat and judges his own St Petersburg measurements more reliable.
+- class: quote (use of work and judgement in print)
+- source: Hydrodynamica, Sectio X §7, p. 203; first printing.
+- type: D
+- quote: "Istud, inquam, theorema experientia edoctus fuit D. Amontons idemque recensuit dans les mémoires de l'Acad. R. des Sc. de Paris pour l'année 1702." ... "Meis autem magis fidendum esse puto experimentis quam Amontonianis, ideo quod in his aër non conservarit suum volumen ejusque variationis nulla ab Auctore habita fuerit ratio in calculo."
+- translation: "This theorem, I say, Mr Amontons learned by experiment and reported in the Mémoires ... for 1702." ... "But I think my experiments are more to be trusted than Amontons's, because in his the air did not keep its volume and the author took no account of this change in the calculation" (translation by the agent).
+- edition opened: leaf 213, IMG
+- note: use of work + judgement in print. Not a tie (Amontons died 1705).
+
+### L-N3-4
+- claim: Bernoulli measured at St Petersburg the elasticity of the coldest air of 25 December 1731 (Old Style) as 523 to 1000 of that at the heat of boiling water.
+- class: date / content of a paper
+- source: Hydrodynamica, Sectio X §7, p. 203; first printing.
+- type: D (printed 1738 about 1731 and 1733)
+- quote: "Aëris qui hic Petropoli frigidissimus fuit die 25. Decembr. 1731. st. vet. elaterem deprehendi esse ad elaterem similis aëris, communi cum aqua bulliente calore præditi, ut 523 ad 1000."
+- translation: "I found that the elasticity of the air which was coldest here at Petersburg on 25 December 1731 Old Style was to the elasticity of similar air at the common heat of boiling water as 523 to 1000" (translation by the agent).
+- edition opened: leaf 213, IMG (date zoomed 2.5×, `img/c203date.jpg`)
+- note: corrects step 5 row H-P10.R2 ("2 Dec. 1731").
+
+### L-N3-5
+- claim: Bernoulli proposes to measure heat by the elasticity of air of common density, with boiling rain water as first degree; ratio 6 : 4 : 3.
+- class: content of a paper (definition)
+- source: Hydrodynamica, Sectio X §8, p. 204; first printing.
+- type: D
+- quote: see page map p. 204.
+- translation: see page map p. 204 (translation by the agent).
+- edition opened: leaf 214, IMG
+- note: Bernoulli calls the definition arbitrary ("quæ definitio arbitraria est").
+
+### L-N3-6
+- claim: De Lisle gave Bernoulli manuscript barometer observations.
+- class: tie
+- source: Hydrodynamica, Sectio X §23, p. 214; first printing.
+- type: D
+- quote: "in schedis autem quas D. De Lisle mecum communicavit habetur 28 poll. 4⅔ lin." and "tertiam autem habeo à Dno. De Lisle fuitque à R. P. Feuillée instituta atque coram Societate Reg. Scient. Paris. prælecta"
+- translation: "but in the papers which Mr De Lisle communicated to me there is 28 inches 4⅔ lines"; "the third I have from Mr De Lisle, and it was made by the Rev. Father Feuillée and read before the Royal Society of Sciences of Paris" (translation by the agent).
+- edition opened: leaf 224, IMG (fraction "4⅔" small)
+- note: De Lisle (Joseph-Nicolas Delisle, at St Petersburg from 1726: identification NO, recollection). Feuillée: use of work.
+
+### L-N3-7
+- claim: Bernoulli uses Hales's Vegetable Staticks for the air generated by burning coal.
+- class: quote (use of work)
+- source: Hydrodynamica, Sectio X §43, pp. 231 to 232; first printing.
+- type: D
+- quote: "Ita Halesius in veget. statiks deprehendit ex semipollice carbonis 180. pollices aëris ejusdem cum aëre naturali elasticitatis fuisse generatos; ergo pes cubicus carbonum aërem dabit ad 360. ped. cub."
+- translation: "Thus Hales in Vegetable Staticks found that from half a [cubic] inch of coal 180 [cubic] inches of air of the same elasticity as natural air were generated; therefore a cubic foot of coals will give air up to 360 cubic feet" (translation by the agent).
+- edition opened: leaves 241 to 242, IMG
+- note: Hales datum checked in Part C.
+
+### L-N3-8
+- claim: Bernoulli refers to Amontons's fire machine and estimates the work in a cubic foot of coal above the daily labour of 8 or 10 men.
+- class: quote (use of work)
+- source: Hydrodynamica, Sectio X §43, p. 231; first printing.
+- type: D
+- quote: "prouti D. Amontons jamjam docuit modum movendarum machinarum vi ignis. Mihi persuadeo si omnis vis viva, quæ in carbonum pede cubico latet, ex eodemque combustione elicitur, utiliter ad machinam movendam impendatur, quod plus inde profici possit, quam labore diurno octo aut decem hominum."
+- translation: "as Mr Amontons has already taught a way of moving machines by the force of fire. I am persuaded that if all the vis viva which lies in a cubic foot of coals and is drawn out of it by combustion were usefully spent to move a machine, more could be gained from it than from the daily labour of eight or ten men" (translation by the agent).
+- edition opened: leaf 241, IMG
+- note: link to chapter 2 (fuel of the engine). Amontons 1699 fire mill: not opened.
+
+## A8. Episode proposal (Bernoulli)
+
+- Situation: 25 Dec 1731 OS, Bernoulli at St Petersburg measures the elasticity of the coldest air as 523/1000 of that at boiling water (p. 203).
+- Work: Hydrodynamica 1738, Sectio X §§2 to 8, pp. 200 to 204: particle model, π = P/s, P ∝ v², heat measured by elasticity.
+- Consequence: next dated act in a document: not found in my sources (step 5: Maxwell 1860 names Bernoulli; Clausius 1857 does not).
+
+## A9. Not found / not legible (Bernoulli)
+
+- Fig. 57 (air thermometer): plate cut on the scan, not legible.
+- Pages 213, 215 to 219, 221 to 222, 224 to 228, 233 to 243: not read on the image (OCR only for name search); pp. 214, 220, 223, 229 to 232 IMG.
+- Source of "in Anglia ... 7 & 8" (p. 204): not named.
+- Cause of 2898 and 3938000 differing from the §42 formula: not found.
+- Title page / imprint: not opened (REC).
+
+---
+
+# PART B. Cavendish, "Experiments on Heat" (manuscript; first printed 1921)
+
+(page notes first; sections B1 to B9 follow)
+
+Scan: https://archive.org/details/scientificpaper00cavegoog (The Scientific Papers of the Honourable Henry Cavendish, vol. II, Chemical and Dynamical, ed. Sir Edward Thorpe, Cambridge University Press 1921). Reprint (1921, Thorpe) of an unpublished manuscript; no earlier printing.
+Leaf rule: `/page/leafN_w1000.jpg`, leaf = page + 41 from leaf 366 on; tested p. 325 (leaf 366), p. 327 (368), p. 329 (370), p. 335 (376). Leaves 361 to 365 are a duplicate run (pp. 326 to 328 again, partly blank). The `_page_numbers.json` leafNum values are NOT the `/page/leafN` index for this item (json says 360 = p. 325; image leaf366 = p. 325). Two scans are interleaved (odd leaves: black-on-white copy; even leaves: tinted copy).
+
+Units: Fahrenheit degrees ("of heat"); weights in oz. (Troy, oz. dwt. grains: "9 oz. 18 dwt. 0 grains", p. 333) and decimal oz. from Exp. 7 on. Troy: 20 dwt = 1 oz, 24 gr = 1 dwt (conversion: standard Troy table; source page not opened, recollection NO).
+
+## Page notes p. 327 to 335 (all IMG)
+
+p. 327 (leaf 368): end of Thorpe's bracketed head note (starts p. 326). Opening rule of the manuscript (quote in ledger L-N3-10).
+p. 328: apparatus (OCR + IMG of duplicate leaf 363 partly): tin pan ABCD about 10 in. diameter, "holding about 400 oz. of water", stirrer M, funnel EFGH with pipe NP about 1 in., wooden board GHRS, cork pulled by wire.
+p. 329 (leaf 370) Experiment 1:
+| time | reading |
+|---|---|
+| 5 h 55' | cold water 48⅝° (fraction small: read "48⅝"), rising about 1° in 50 min |
+| 6 h 12 m 10 s | hot water in funnel 197° |
+| 12 m 50 s | 196 |
+| 13 m 25 s | 195 |
+| 6 h 16 m 0 s | mixture 99 |
+| 20 m 30 s | 98½ |
+Cork pulled 6 h 13 m 25 s; hot water ran out in near 30 s. Weights: cold 249 8/10 oz.; mixture 383 8/10; hot 134 oz. Corrected heats at 6 h 13 m 40 s: hot 194°·6, cold 49°, mixture 99 2/10. Pan 31·25 oz.; stirrer 2·3 oz.; cover 9 6/10 oz.; 33·55 oz. at mixture heat + 9·6 oz. at ½ → 38·35 oz. equivalent. Computed mixture 99°·2. Iron filings cool hot water "no more than the addition of 1/8½ that quantity of water".
+p. 330 (leaf 371): 38·35 oz. tin = 4·5 oz. water; mixture of 134 oz. at 194°·6 with 254·3 oz. at 49° is 99°·2, "exactly the same that it ought to be". Neglect of pan would make it 6/10 degree greater. Repeat: mixture 1/10 degree less than computed.
+ Experiment 2 (about equal quantities): 7.24.0 cold 48°; 7.37.0 funnel 193; 38.30 192; 40.0 191; 7.42.0 mixture 116¾; 43.40 116½; 46.30 116; cold 196·7 oz.; mixture 387·2. Corrected: cold 48°·3, hot 190·8, mixture 117·2; computed 117°·6; observed 4/10 degree less. Another trial: exactly as computed.
+p. 331 (leaf 372) Experiment 3 (about 2 hot to 1 cold): 6.4.0 cold 47°; 6.16.0 47½; 6.23.50 funnel 203; 25.0 202; 6.28.20 mixture 148; 31.45 147; cold 131·5 oz.; mixture 392·9 oz.; corrected hot 201·8°, cold 47·9, mixture 149·2; computed 149°·1; observed 1/10 degree greater.
+ Experiment 4 (hot in pan, cold in funnel): 6 h 58 m 30 s pan 198°·5; funnel 45°½ (read "45½"); 7.1.20 mixture 123°; 7.7.10 122°; cold 195 oz.; mixture 394½. True mixture 123°·5; computed with same pan allowance 123°·7.
+p. 332 (leaf 373): revised allowance (pan ⅓ full? printed "about ⅓ full"; part not in contact "about ⅔ of the whole"; small type) about 3 oz.; computed 123°½ "exactly the same as the observed heat". Another trial: ½ degree less. Conclusion: "the above-mentiond rule seems perfectly conformable to experiment."
+ Section 2 opens (quote in ledger L-N3-11). Glass bottle in tin pan ABCD with wool.
+p. 333 (leaf 374): bottle held rather more than 19 oz. water, weighed 9 oz. 18 dwt. 0 grains; tin pan and wool 11.15.4.
+ Exp. 5 (hot and cold water): 20 min 158½°; 23 155; 26 152; mixture 29 min 106½; 32 106; 35 105½. Cold 5 oz. 11 dwt. 17 gr. at 51°½; mixture 11.3.19; hot 5.12.2.
+ Exp. 6 (cold mercury with hot water): 43 min 161¼°; 46 158; 49 155; mixture 52 min 108¾; 55 108¾ (second printed "108¾"? small); 58 108. Mercury 171.12.0 at 54°½; mixture 177.4.3; hot water 5.12.3. Conclusion: "hot water is coold near as much by the addition of 1 part of cold water as by that of 30 parts of ☿ of the same heat." Editor's footnote: "[Time not stated.]"
+p. 334 (leaf 375): corrected Exp. 5: hot 151°·5, mixture 106°·7; cold 5 oz. 11 dwt. 7 gr. (here "7gr.", p. 333 says "17gra.": discrepancy in the print) at 51°·5; rule gives 106°·8 for 5.11.7 at 51°·5 with 6.14.4 at 151°·5; bottle and pan = 1.6.2 of water. Pounded glass cools water as much as 1/8·073 its weight of water; bottle = 1.4.12; pan etc. 2.2. Exp. 6 corrected: 154°½ (small) and 109°·1; ☿ equivalent to 5.15.21 water: 54°·3 : 45°·7 :: 6.18.5 : 5.15.21; "the effect of water in cooling hot water is 29·61 times greater than that of ☿ of the same heat."
+ Exp. 7 (cold water with hot): 2 min 151°; 5 149; 8 147; 11 mixture 119; 14 118½; 17 117¾.
+p. 335 (leaf 376): Exp. 7 cold 3·971 oz. at 51°¼ (small); mixture 12·715; hot 8·744. Exp. 8 (☿ with hot water): 22 min 157½°; 25 155; 28 152¾; 31 mixture 123; 34 122½; 37 121½; ☿ 120·212 oz. at 51°; hot water 8·719 oz. Corrected Exp. 7: 146°·7 and 119°·5; bottle and pan = 1·074 oz. water. Exp. 8: 152°·3 and 123°·6; 120·212 oz. ☿ = 3·871 oz. water; ratio 31·05.
+ Exp. 9 (cold ☿ with hot ☿): 7 min 167¼°; 10 163½; 13 160; 16 mixture 113; 19 113¼ (printed; rising?); 22 111½; cold ☿ 125·437 oz. at 54°⅛? (small: "54°⅛" or "54°½"); hot ☿ 125·45.
+ Exp. 10 (cold water to hot ☿): 42' 168; 45 164; 48 160¼; 51' mixture 113; 54 111¾; 57 110¾.
+p. 336 (leaf 377): Exp. 10 cold water 4·115 oz. at 52°¾ (small); hot ☿ 125·425. Exp. 9 corrected: hot ☿ 159°·4, mixture 114°·4; bottle = 42·08 of ☿. Exp. 10 corrected: 159°·6 and 113°·9; 4·115 water = 125·18 ☿; ratio 30·42. "By a mean of all 3 experiments the effect of water in cooling hot water or ☿ seems to be 30·1 times greater than that of ☿." (mean of 29·61, 31·05, 30·42 = 30·36; printed 30·1: see check).
+ Exp. 11 (hot water 138° into cold): 1 min poured; 4 min 91°; 6 90½; cold 5·606 at 54½; hot 5·59.
+ Exp. 12 (hot ☿ into cold water): 48' poured; 51 92½; 54 92; 57 91¾ (small); cold water 5·606 at 56°¼; hot ☿ 171·6 oz. at 138°.
+p. 337 (leaf 378): Exp. 11 corrected mixture 91°·5; bottle = 1·419 water. Exp. 12 corrected 93°; ☿ heated as 5·7 water; "the effect of water in heating water is 30·11 times greater than that of ☿." Argument with n and A (symbols: n = ratio of effect of cold water to cold ☿; A = parts of hot ☿) that heating and cooling ratios agree if the mixing rule holds for ☿. Exp. 13 (cold spirits of wine into hot ☿): 44' 148°¼; 47 145; 50 142; 53' 103°¼; 56 102¼; 59 101½; hot ☿ 125·45 oz.; spirits 5·275 at 54°.
+p. 338 (leaf 379): Exp. 13 corrected 141°·5, 104°; spirits = 123·62 ☿; ratio 23·43. Others: 7·85 spirits → 21·65; 5·852 → 22·82. Exp. 14 (cold spirits into hot spirits): 55 min 142°½; 58 140; 61 137½; 64 101°¾; 67 101; 70 100½; cold 6·404 at 56°; hot 6·412. Exp. 15 (cold ☿ into hot spirits): 50' 143°¾; 53 140¾; 56 138; 59 101°¾; 62 101¼; 65 100¾; ☿ 147·562 at 55°¾; spirits 6·406. Corrected 14: 137°·1, 102°·3; bottle = 2·1 spts. Corrected 15: 137°·54, 102°·17; ☿ = 6·481 spts.; ratio 22·77.
+p. 339 (leaf 380): mean 22·7 for spirits/☿, "and, consequently, 1·326 times less than that of water" (30·1/22·7 = 1·326). Exp. 16 (cold spirits into hot water; heat generated by mixing): 39' 153°¾; 42 151½; 45 149½; 49' 123; 52 122½; 55 121½; hot water 9·088; spirits 7·631 at 60°. Exp. 17 (warm water into warm spirits): 52' 114°¾; 55 113; 59' 121°½; 62 120¼; 65 119⅓? (small: "119½" or "119¾"); spirits 7·587; water 9·175 at 117°¾ (at 55 min). Corrected: spirits 112°·71, water 117°·46, mixture 122°·81; "the mixture was 7°·46 hotter than it would be if no heat was generated."
+p. 340 (leaf 381): Exp. 16 corrected hot water 148°·88, mixture 123°·88; without generated heat 116°·42; spirits 7·631 = 5·948 water; ratio 1·283 less than water, 23·46 greater than ☿. General rule (quote L-N3-12). Bottle-and-pan allowance: Exp. 5 1·269 oz. water; Exp. 7 1·241; Exp. 12 1·419; Exp. 9 39·21 oz. ☿ = 1·303 water; Exp. 14 2·099 spts. = 1·583 water. Explanation (capacity; quote L-N3-13). Tin bottle: holds 22·902 oz. water, weighs 3·9 oz.
+p. 341 (leaf 382; table cropped from full-size image): allowance for tin bottle:
+| | hot water | cold water | corr. hot | corr. mixture | heat of cold water | allowance for bottle and pan |
+|---|---|---|---|---|---|---|
+| 1st expt. | 12·935 | 9·137 | 153·75 | 108·5 | 39·5 | 1· |
+| 2nd expt. | 15·892 | 6·112 | 149·75 | 120·5 | 40·5 | ·85 |
+| 3rd. expt. | 17·171 | 4·035 | 155·25 | 134·5 | 41·5 | ·694 |
+ Glass bottle (hot ☿ + cold liquor); heads: "Name of liquor added", "Weights of hot ☿ oz. / cold liquor oz.", "Corrected heats of hot ☿ / mixture", "Heat of cold liquor", "Effect of these liquors in heating and cooling others: the effect of water = 1":
+| liquor | hot ☿ | cold liquor | hot ☿ ° | mixture ° | cold ° | effect |
+|---|---|---|---|---|---|---|
+| Saturated solution of sea-salt | 125·46 | 5·506 | 145·46 | 105·37 | 57 | 1/1·21 |
+| Solution of pearl-ashes in 2ce their weight of water | 125·46 | 5·5 | 154·13 | 111·12 | 54·5 | 1/1·32 |
+| Oil of vitriol mixed with an equal weight of water | 125·46 | 5·5 | 156·63 | 115·58 | 57 | 1/1·43 |
+ Solids less exact (reasons stated). Air experiment: smith's bellows through the worm of a still.
+p. 342 (leaf 383) "Experiments tried with tin bottle." Heads: "Name of substance tried", "Weights of hot water / solid substance", "Corrected heats of hot water / mixture", "Heat of solid substance", "Effect of substance in heating or cooling others":
+| substance | hot water | solid | hot ° | mixture ° | solid ° | effect |
+|---|---|---|---|---|---|---|
+| Iron filings | 14·965 | 42 | 153 | 128·5 | 53·75 | 1/8·12 |
+| The same tried again | 15·023 | 40·581 | 152¼ | 130½ (small) | 52·75 | 1/9·15 |
+| Lead shot | 13·2 | 102·1 | 152 | 133·25 | 47·5 | 1/33·6 |
+| The same tried again | 13·354 | 102·03 | 156 | 136·5 | 50 | 1/32·2 |
+| Tin reduced to lumps of about the size of peas | 13·929 | 57·471 | 154·5 | 135·5 | 48·5 | 1/18 |
+| Silver sand | 12·954 | 24·25 | 148 | 122·5 | 48·5 | 1/5·1 |
+| White glass | 11·904 | 28·892 | 148·25 | 126·75 | 50·75 | 1/8·07 |
+| White marble | 13·435 | 21·604 | 157 | 131·5 | 50·25 | 1/4·856 |
+| Brimstone | 12·756 | 17·502 | 150 | 131·25 | 50·75 | 1/5·59 |
+| Newcastle coal | 13·071 | 11·502 | 153·25 | 133 | 50 | 1/3·42 |
+| Charcoal | 13·583 | 3·987 | 156·25 | 148·5 | 49·5 | 1/3·57 |
+ Bellows: 283 cubic inches per stroke; only 955/1000? (printed fraction small, read "955/1000"; check below) passed through the worm; 1600 strokes in 57·0 min against 645 with the worm stopped.
+p. 343 (leaf 384) air table:
+| hr | min | secs | strokes given | thermom. in tub ° | do. in worm ° |
+|---|---|---|---|---|---|
+| 8 | 17 | 20 | 0 | 119½ | 118 |
+| | 28 | 25 | 300 | 118½ | 117½ |
+| | 46 | 20 | 800 | 117 | 116 |
+| 9 | 14 | 30 | 1600 | 114¾ (small) | 114 |
+ Water in tub 2250 oz.; 323 oz. allowance; room 52°; cooling without air 3°·79 in 57 min; cooled ·96° by air. Air 216½ oz., heated 63°: "as great a quantity of heat to raise 216½ oz. of air 63° ... as to raise 2573 oz. of water ·96°"; air effect "5·51 times less than that of water"; another exp. 9·2 times less; "a very imperfect guess".
+ PART II begins (quotes L-N3-14).
+
+p. 344 (leaf 385): Part II continued. "Dr. Cullen has sufficiently proved that most if not all fluids generate cold by the first species of evaporation" (use of work; L-N3-15). Water stays at the same heat while it boils; the steam is not hotter than the boiling water.
+p. 345 (leaf 386): lamp apparatus with letters A, B, bbb, CD, EFGH; lamp of 4 wicks. Water 15·696 oz. Taken off at 1 h 40 m 15 s; lost 1·469 oz. in boiling. Thermometer corrections: "called 195°" = [1]96°·1; "called 165°" = 165°·7; 95° true.
+p. 346 (leaf 387), Experiment I, water heated by the lamp (table copied from the image; the print leaves blanks "in   seconds"):
+
+| heat ° | time | difference (s) |
+|---|---|---|
+| 95 | 0.55.2 | 63 |
+| 100 | 56.5 | 65 |
+| 105 | 57.10 | 65 |
+| 110 | 58.15 | 63 |
+| 115 | 59.18 | 62 |
+| 120 | 60.20 | 66 |
+| 125 | 1.1.26 | 61 |
+| 130 | 2.27 | 63 |
+| 135 | 3.30 | 64 |
+| 140 | 4.34 | 64 |
+| 145 | 5.38 | 65 |
+| 150 | 6.43 | (none printed) |
+| 155 | 1.7.48 | 64 |
+| 160 | 8.52 | 65 |
+| 165 | 9.57 | 63 |
+| 170 | 11.0 | 68 |
+| 175 | 12.8 | 70 |
+| 180 | 13.18 | 65 |
+| 185 | 14.23 | 70 |
+| 190 | 15.33 | 68 |
+| 195 | 16.41 | 68 |
+| 200 | 17.49 | 66 |
+| 205 | 18.55 | 65 |
+| 210 | 20.0 | (none) |
+
+ Boiling began 1.20.22 and lasted 19 m 53 s. Results printed: "982°" (from the rate between 95 and 195) and "960°" (from the rate between 165 and 195). Exps. 2 to 5 are described without numbers.
+ The differences, recomputed from the times, agree with every printed entry (cav_check.py). The print gives no difference for 150 to 155 (recomputed: 65 s).
+ Black report (L-N3-16): "I have been informed that Dr. Black has observed that in distilling water, the water in the worm-tube is heated thereby much more than it would be by mixing with it a quantity of boiling water equal to that which passes through the worm."
+p. 347 (leaf 388): blanks again ("about   oz. or   gallons"); tub "upwards of 2300 oz.", weighed 712·2; worm 269·5; cover and stirrer 156. "SKETCH OF THE OTHER EXPERIMENTS": condensation of steam "about 920°"; fixed air in emission generates cold "about 1000 or 1700 degrees" (water of equal weight; the "or" is printed).
+p. 348 (leaf 389), second paper, "EXPERIMENTS TO SHOW THAT BODIES IN CHANGING FROM A SOLID STATE TO A FLUID STATE PRODUCE COLD AND IN CHANGING FROM A FLUID TO A SOLID STATE PRODUCE HEAT": "same kind of argument as was used in page 34 [of the MS.]". Supercooling experiment "I believe of Mairan's" (editor's footnote on Mairan). Snow melted in warm water: "The cold produced seemed to be about 170 degrees" (L-N3-17); editor's footnote: "[This is a fair approximation to the truth.]" No difference found between snow and ice. Freezing mixtures with sea-salt solution, pearl ashes, spirit of wine and aqua fortis.
+p. 349 (leaf 390): cold with these not very different from dissolving snow. Spermaceti about 70 degrees, loses fluidity near 115° (editor: melts 106° to 120° F). Bees-wax cooling table (room near 60°):
+
+| min secs | ° | interval | remark |
+|---|---|---|---|
+| 39 15 | 200 | | |
+| 40 45 | 190 | 1.30 | |
+| 42 45 | 180 | 2.0 | |
+| 45 10 | 170 | 2.25 | |
+| 47 55 | 160 | 2.45 | |
+| 49 15 | 155 | 1.20 | |
+| 50 55 | 150 | 1.40 | Began to harden round edges |
+| 52 40 | 145 | 1.45 | |
+| 54 30 | 143 | 1.50 | |
+| 56 30 | 142+ | 2.0 | A great deal hardend, remainder rather of a syropy consistence |
+| 65 0 | 142− | 8.30 | |
+| 77 0 | 141 | 12.0 | Much the greatest part hardend, remainder of consist. of very thick syrop |
+| 85 0 | 140 | 8.0 | |
+| 92 0 | 139 | 7.0 | |
+
+ (The interval column is printed to the left of the table; the agent matched intervals to rows from the time differences. The OCR reads the first time as "39 13"; the image was read as "39 15".) Editor: beeswax melts 144° to 151°, solidifies 142° to 146° F, "Cavendish's observations are therefore accurate". Tin and lead: the thermometer "remained perfectly stationary till it was all congealed"; the same point on melting. Bismuth: stationary only after much had hardened.
+p. 350 (leaf 391): the scan of this leaf is unreadable (binarised fragments). The OCR also fails for this page. Content NOT read.
+p. 351 (leaf 392): "THOUGHTS CONCERNING THE ABOVE MENTIOND PHENOMENA": "There are several of the above mentiond experiments which at first seemd to me very difficult to reconcile with Newton's theory of heat, but on further consideration they seem by no means to be so. But to understand this you must read the following proposition." Then "[THE END]". The proposition is not printed. Next item: "BOILING POINT OF WATER. At the Royal Society, April 18, 1766" (a separate, dated paper).
+
+## B1. Results and flags (Cavendish)
+
+The heat papers are printed for the first time in The Scientific Papers of the Honourable Henry Cavendish, vol. II, ed. Sir Edward Thorpe (Cambridge 1921), pp. 326 to 351. All numbers below are from the page images (IMG) unless marked.
+
+1. Date. Thorpe's head note (p. 326): "it is reasonably certain, from the few dates scattered among the notes, that much of the experimental work was done in or before 1764". The printed MS text, pp. 327 to 351, contains no year. The phrase "about 1765" is not in the head note. A grep of the whole vol. II OCR for 1764, 1765 and 176[0-9] finds 1765 only for other matters (introduction: Canton on the compressibility of water, "Phil. Trans. 52, 1765, p. 640" as the OCR prints it; Rathbone-Place water "1765, after a very dry summer"; the 1765 Phil. Trans. on Spa water), and "in or about 1764" only for the arsenic papers (OCR line 22294). In the MS range (OCR lines 24300 to 26300) the only years are 1764, 1758 (head note), 1783 (head note) and 1771 (Mairan footnote). The first dated item after the MS is "BOILING POINT OF WATER. At the Royal Society, April 18, 1766" (p. 351), a separate paper. Verdict: "written about 1765" is NOT supported by the 1921 print. The print supports "much of the experimental work in or before 1764", on Thorpe's word (type H); the dates he relies on are not printed.
+2. Thorpe on Black (p. 326; the right margin of leaf 367 is cut, so the wording is from the OCR, lines 23895 to 23905, checked against the visible part of the image): "The evidence contained in these papers leaves no room for doubt that Cavendish embarked upon his investigations at about the same period as Black, or possibly somewhat later, and that he worked independently, and to a large extent in ignorance of Black's observations and theories." "Black's earliest observations on heat were made in 1758, but nothing was published concerning them, or his subsequent work, except through his University Lectures at Glasgow and Edinburgh, until much later; and it is certain that Cavendish could have had no knowledge of Black's work through any printed source." p. 327 (OCR, IMG leaf 368): "Everything, therefore, goes to show that his work on heat was original and independent, and that he discovered for himself the facts concerning latent and specific heat, thermal expansion, melting points, heat of chemical combination, etc., contained in his manuscript remains." Thorpe quotes Wilson: "Perhaps," he adds, "a reluctance to enter into even the appearance of rivalry with Black, prevented him from publishing researches which might be thought to trespass upon ground which the latter had marked off for himself, and pre-occupied." Thorpe ends: had Cavendish published, "he would have anticipated much of the credit which belongs to Irvine, Crawford and especially Wilcke." Type H (L-N3-26).
+3. The mixing rule is confirmed for water (Exps. 1 to 4). Recomputed: 99·25 against printed 99°·2; 117·60 against 117°·6; 149·13 against 149°·1; 123·73 against 123°·7 (with the pan on the hot side).
+4. Water against mercury: 29·61, 31·05, 30·42 (all three reproduce from the printed weights: 29·618, 31·055, 30·420). The printed mean "30·1" is not the mean of these three; that mean is 30·36. Cause not found.
+5. Spirits of wine against mercury: printed mean 22·7 (mean of 23·43, 21·65, 22·82, 22·77 = 22·6675). 30·1/22·7 = 1·3260, printed 1·326.
+6. Capacity statement (p. 340) and Part II rule (p. 343): quoted in L-N3-13, L-N3-14.
+7. Latent heat of steam: 960 reproduces (959·2) with the corrected readings (165°·7, 196°·1). 982 does NOT reproduce with the corrected readings (992·1). It reproduces as 981·3 if the 95-to-195 rate is taken over 100 degrees (the uncorrected reading). The MS does not say which was used.
+8. Snow: "about 170 degrees" (MS p. 348), "rather more than 150°" (1783, p. 312), Black 140° and Wilke 130° (1783 footnote, both "as I have been informed").
+9. Black ties: none new. Both MS and 1783 mentions of Black are reports through others ("I have been informed", MS p. 346; "I am informed", 1783 p. 312). A third (1783, via Hutchins's letter) is a parallel, not a tie.
+
+Flags:
+- C-F1: p. 333 prints the cold water of Exp. 5 as "5 oz. 11 dwt. 17 gr." (OCR "s*"' ii'*"- 17*^"; IMG read "17"); p. 334 prints "5 oz. 11 dwt. 7 gr." for the same water (IMG).
+- C-F2: p. 334 (IMG) prints the hot-water equivalent as "6.14.4" twice. With 6.14.4 the rule gives 106·07 (cold 5.11.17) or 106·16 (cold 5.11.7), not the printed 106°·8, and 6.14.4 − 5.12.2 = 1.2.2, not the printed 1.6.2. With 6.18.4 the rule gives 106·79 (cold 5.11.17), and 6.18.4 − 5.12.2 = 1.6.2 exactly. So the printed arithmetic is consistent with 6.18.4 and 17 gr.; the printed digits "6.14.4" and "7 gr." do not fit it. The digits are kept as printed. (Exp. 6 on p. 334 uses 6.18.5 = 5.12.3 + 1.6.2 in the same way.) The later allowance for Exp. 5 on p. 340 is 1·269 oz., not 1.6.2 = 1·304 oz.
+- C-F3: mean 30·1 against computed 30·36 (item 4).
+- C-F4: p. 339 (IMG): the Exp. 17 mixture "if no heat was generated" is printed 112°·71. That is the corrected heat of the spirits alone. The printed 122°·81 − 7°·46 = 115°·35. The rule with 1·326 gives 115·63. So "112°·71" is an error in the MS or in the print; the 7°·46 agrees with about 115°·35.
+- C-F5: p. 342 air fraction printed "955/1000"; (1600 − 645)/1600 = 955/1600. The digit is ambiguous on the scan.
+- C-F6: the effects in the tin-bottle table (p. 342) reproduce within 1·2% (0·04% to 1·2%) only when about 0·85 oz. of water is added to the hot water for the bottle (assumption by the agent, from the p. 341 allowance table). With no allowance the recomputed denominators x in "1/x" are 5·0% to 6·5% larger than the printed ones. Recomputed allowances from p. 341: 0·998, 0·825, 0·914 against the printed 1, ·85, ·694. The third does not reproduce.
+- C-F7: p. 350 unread.
+
+## B2. Head (Cavendish)
+
+- Heading in print: "CAVENDISH'S PAPERS ON HEAT" (editor, p. 326); MS sections "Section 2." (p. 332) and "PART II" (p. 343); second paper (p. 348) titled as above.
+- Author: Henry Cavendish. Editor: Sir Edward Thorpe.
+- Printing: first printing, 1921 (Scientific Papers vol. II, Cambridge University Press), pp. 326 to 351. No earlier printing found.
+- Date of writing: not printed in the MS. Editor: "in or before 1764" for much of the experimental work (type H).
+- Scan: https://archive.org/details/scientificpaper00cavegoog (vol. II; vol. I is scientificpapers01caveuoft). The only vol. II scan that archive.org advanced search returns.
+
+## B3. Symbol table (Cavendish)
+
+| symbol | meaning, as printed | page |
+|---|---|---|
+| ° | degree of the Fahrenheit thermometer ("of heat") | throughout |
+| ☿ | mercury ("cold ☿ [mercury]", editor's gloss) | 332 |
+| spts., spt. | spirits of wine | 337 to 340 |
+| oz. dwt. gr. | Troy ounce, pennyweight, grain; "5.11.7" = 5 oz. 11 dwt. 7 gr. | 333 to 334 |
+| n | ratio of the effect of cold water to that of cold ☿ | 337 |
+| A | parts of hot ☿ | 337 |
+| "effect" | quantity of water that heats or cools the same; in modern terms heat capacity relative to water | 333 to 342 |
+| "1/x" | effect per unit weight as a fraction of that of water | 341 to 342 |
+
+## B4. Page map (Cavendish)
+
+pp. 326 to 327 editor's head note (IMG leaves 367, 368); pp. 327 to 343 Part I (IMG leaves 368 to 384); pp. 343 to 347 Part II, steam (IMG leaves 384 to 388); pp. 348 to 351 second paper (IMG leaves 389, 390, 392; p. 350 NOT read). Notes per page above.
+
+## B5. Chain of the main results (Cavendish)
+
+1. Rule of mixtures for water (p. 327): the heat of a mixture of hot and cold water is the weight average of the heats. Tested in Exps. 1 to 4, with corrections for cooling (extrapolation to the moment of mixing) and for the pan (a water equivalent of 4·5 oz.). Gap: the thermometer is taken as linear in "heat". A modern proof needs the mercury-expansion definition of the scale and a constant specific heat of water from 45° to 200° F.
+2. Unequal effects (Section 2): mercury, spirits and solids give much smaller effects per weight than water. Ratios from cooling and from heating agree (30·1 and 30·11). Rule (p. 340): the ratio of the effects of two bodies is the same whatever third substance they heat or cool. Modern content: specific heat is a property of the substance; the bottle allowance is a constant water equivalent. Gap: no error estimate; the allowance spread 1·241 to 1·583 oz. is put down to experimental error.
+3. Explanation (p. 340): more heat is needed to raise some bodies a given number of degrees. This is a definition of capacity, not a proof. It needs a conserved quantity of heat, which the MS assumes (heat generated by mixing spirits and water is subtracted as an exception).
+4. Part II rule (p. 343): solid to fluid, or non-elastic to elastic, generates cold; the reverse generates heat. Evidence: snow about 170°, spermaceti about 70°, beeswax and metals stationary while they set, steam 982, 960, 920. A modern proof adds the first law and the latent heat as an enthalpy difference at constant pressure; the stationary temperature needs the phase rule (one component, two phases, fixed pressure).
+5. Steam (p. 346): latent heat = (boiling time ÷ seconds per degree while heating) × (water ÷ water lost). It assumes a constant heat rate from the lamp and equal losses while heating and boiling. The two corrected rates (12·85 and 13·29 s per degree) differ by 3·4%; this gives the spread from 992 to 959.
+
+## B6. Inputs from other persons (Cavendish)
+
+- Cullen: evaporation generates cold (p. 344), use of work (L-N3-15).
+- Black: worm-tube observation, by report (p. 346, L-N3-16).
+- Mairan: supercooling experiment, "I believe of Mairan's" (p. 348), use of work; the MS itself is unsure of the attribution.
+- Newton: "Newton's theory of heat" (p. 351), use of work.
+- Lord Charles Cavendish: thermometry (editor, p. 326), type H.
+- Wilson, Life of Cavendish (1851), cited by the editor on Cavendish and Black (type H); Wilson's book was not opened.
+
+## B7. Ledger rows (Cavendish MS, first printing 1921)
+
+### L-N3-9
+- claim: Thorpe dates much of the experimental work "in or before 1764" from dates in the notes; the dates themselves are not printed.
+- class: editor's statement (secondary)
+- source: Scientific Papers vol. II (1921), ed. Thorpe, p. 326.
+- type: H
+- quote: "When they were actually begun is impossible to determine, but it is reasonably certain, from the few dates scattered among the notes, that much of the experimental work was done in or before 1764."
+- edition opened: https://archive.org/download/scientificpaper00cavegoog/page/leaf367_w1000.jpg, IMG for the page; the right margin is cut, so the wording is from the OCR (lines 23898 to 23901), OCR.
+- note: the step 5 phrase "written about 1765" fails this test.
+
+### L-N3-10
+- claim: Cavendish tests whether the mixing rule for water holds.
+- class: content of a paper
+- source: "Experiments on Heat", Sci. Papers vol. II (1921), p. 327; first printing of the MS.
+- type: D
+- quote: "It seems reasonable to suppose that on mixing hot and cold water the quantity of heat in the liquors taken together should be the same after the mixing as before; or that the hot water should communicate as much heat to the cold water as it lost itself; so that if the expansion of the mercury in the thermometer is proportional to the increase of heat the difference of the heat of the mixture and of the cold water as measured by the thermometer multiplied by the weight of the cold water should be equal to the difference of heats of the hot water and mixture multiplied by the weight of the hot water, or the excess of the heat of the mixture above that of the cold water should be to the difference of heats of the hot and cold water as the weight of the hot water [is] to that of the mixture. The following experiments were made with an intent to see whether the excess of the heats of the hot water and the mixture above the cold water really bore that proportion to each other or not."
+- edition opened: leaf 368 (p. 327), IMG for the page; wording from the OCR (OCR).
+- note: Exps. 1 to 4 recomputed in cav_check.py. "[is]" is the editor's insertion. The rule is stated as conservation of a quantity of heat, with the thermometer assumed proportional.
+
+### L-N3-11
+- claim: Cavendish shows that substances do not heat and cool each other in proportion to their weights.
+- class: content of a paper
+- source: as above, p. 332, "Section 2."
+- type: D
+- quote: "One would naturally imagine that if cold ☿ [mercury] or any other substance is added to hot water the heat of the mixture would be the same as if an equal quantity of water of the same degree of heat had been added; or, in other words, that all bodies heat and cool each other when mixed together equally in proportion to their weights. The following experiment, however, will show that this is very far from being the case."
+- edition opened: leaf 373, IMG for the page; wording from the OCR (OCR).
+- note: "[mercury]" is the editor's gloss.
+
+### L-N3-12
+- claim: Cavendish states that the ratio of the effects of two bodies does not depend on the third substance.
+- class: content of a paper
+- source: as above, p. 340.
+- type: D
+- quote: "It should seem, therefore, to be a constant rule that when the effects of any 2 bodies in cooling one substance are found to bear a certain proportion to each other that their effects in heating or cooling any other substance will bear the same proportion to each other."
+- edition opened: leaf 381, IMG for the page; wording from the OCR (OCR).
+- note: allowances 1·269, 1·241, 1·419, 1·303, 1·583 oz. of water printed as support.
+
+### L-N3-13
+- claim: Cavendish explains the unequal effects by unequal quantities of heat per degree.
+- class: content of a paper
+- source: as above, p. 340.
+- type: D
+- quote: "The true explanation of these phenomena seems to be that it requires a greater quantity of heat to raise the heat of some bodies a given number of degrees by the thermometer than it does to raise other bodies the same number of degrees."
+- edition opened: leaf 381, IMG.
+- note: no person is named in this passage.
+
+### L-N3-14
+- claim: Cavendish states that change from solid to fluid, or to an elastic fluid, generates cold, and the reverse generates heat, and gives the reason.
+- class: content of a paper
+- source: as above, Part II, p. 343.
+- type: D
+- quote: "As far as I can perceive it seems a constant rule in nature that all bodies in changing from a solid state to a fluid state or from a non-elastic state to the state of an elastic fluid generate cold, and by the contrary change they generate heat." Reason: "it requires a greater quantity of heat to make bodies shew the same heat by the thermometer when in a fluid than in a solid state, and when in an elastic state than in a non-elastic state."
+- edition opened: leaf 384, IMG.
+- note: "generate", not "latent"; compare L-N3-21.
+
+### L-N3-15
+- claim: Cavendish credits Cullen with proof that evaporation generates cold.
+- class: quote (use of work)
+- source: as above, p. 344.
+- type: D
+- quote: "Dr. Cullen has sufficiently proved that most if not all fluids generate cold by the first species of evaporation"
+- edition opened: leaf 385, IMG.
+- note: none.
+
+### L-N3-16
+- claim: Cavendish reports, by hearsay, a Black observation on the worm-tube in distillation.
+- class: report via another person (not a tie)
+- source: as above, p. 346.
+- type: D
+- quote: "I have been informed that Dr. Black has observed that in distilling water, the water in the worm-tube is heated thereby much more than it would be by mixing with it a quantity of boiling water equal to that which passes through the worm."
+- edition opened: leaf 387, IMG.
+- note: no informant and no date. It shows that a report of Black's work reached Cavendish; it does not show contact.
+
+### L-N3-17
+- claim: Cavendish measures the latent heat of steam (982°, 960°; condensation about 920°) and of snow (about 170°).
+- class: content of a paper
+- source: as above, pp. 346 to 348.
+- type: D
+- quote: "The cold produced seemed to be about 170 degrees" (p. 348). Editor's footnote: "[This is a fair approximation to the truth.]"
+- edition opened: leaves 387 to 389, IMG.
+- note: 982 and 960 recomputed in cav_check.py; see B1 item 7.
+
+### L-N3-18 (test of step 5 rows A:Cavendish:P6.R1 and P6.R2)
+- P6.R1 (values "not read" in step 5): now read, IMG. Steam 982° and 960° (p. 346), about 920° (p. 347); snow about 170° (p. 348); spermaceti about 70° (p. 349); mercury 1/30·1 and spirits 1/1·326 of water; solids, p. 342: iron filings 1/8·12 and 1/9·15; lead shot 1/33·6 and 1/32·2; tin 1/18; silver sand 1/5·1; white glass 1/8·07; white marble 1/4·856; brimstone 1/5·59; Newcastle coal 1/3·42; charcoal 1/3·57; air 5·51 and 9·2 times less than water (p. 343). Verdict: R1 can be filled with these values.
+- P6.R2 (date "about 1765"): NOT supported. Replace with "much of the experimental work in or before 1764 (Thorpe 1921, p. 326, from dates in the notes, not printed)".
+
+## B8. Episode proposal (Cavendish)
+
+The tin pan and the funnel (pp. 328 to 330). Cavendish pulls a cork at 6 h 13 m 25 s. 134 oz. of water at 194°·6 runs into 249·8 oz. at 49°, and the mixture is 99°·2, "exactly the same that it ought to be". Then he adds 171 oz. 12 dwt. of cold mercury to about 5½ oz. of hot water. It cools the water "near as much" as 5 oz. 11 dwt. 17 gr. of cold water: 1 part of water against 30 parts of mercury (p. 333). The episode shows a measured heat capacity, in a notebook that was not printed until 1921.
+
+## B9. Not found (Cavendish)
+
+- The dates "scattered among the notes" (Thorpe): not printed.
+- p. 350: not read (scan unreadable; archive.org advanced search returns only this scan of vol. II).
+- The "following proposition" (p. 351): not printed ("[THE END]").
+- Wilson 1851 on Cavendish and Black: not opened.
+- The cause of the mean "30·1" and of "112°·71": not found. (The Exp. 5 figures are explained by 6.18.4; see C-F2.)
+- Values for Exps. 2 to 5 of the steam series: not printed.
+
+# PART C. Cavendish, Phil. Trans. 73 (1783), "Observations on Mr. Hutchins's Experiments for determining the Degree of Cold at which Quicksilver freezes"
+
+Edition opened: first printing, Phil. Trans. vol. LXXIII (1783), pp. 303 to 328, "Read May 1, 1783." Scan: https://archive.org/details/jstor-106496 (file 106496.pdf, 27 pages; the text layer is unusable; pages rendered with PyMuPDF at 3×). Passages located first in the 1921 reprint OCR (Sci. Papers vol. II, from p. 145), then read on the 1783 page images. IMG for pp. 303, 304, 311, 312, 313.
+
+### L-N3-19
+- claim: Cavendish states that bodies generate heat from fluid to solid and from elastic to unelastic, and cold by the reverse, and that this explains the rise of the thermometer when supercooled water freezes.
+- class: content of a paper
+- source: Phil. Trans. 73 (1783), p. 311; first printing.
+- type: D
+- quote: "The cauſe of the riſe of the thermometer, when the water begins to freeze, is the circumſtance now pretty well known to philoſophers, that all, or almoſt all, bodies by changing from a fluid to a ſolid ſtate, or from the ſtate of an elaſtic to that of an unelaſtic fluid, generate heat; and that cold is produced by the contrary proceſs."
+- edition opened: 106496.pdf page 10 of 27 (p. 311), IMG.
+- note: "now pretty well known to philosophers": no name given.
+
+### L-N3-20
+- claim: Cavendish gives the cold of thawing snow as "somewhat more than 150°" from a former experiment of his own.
+- class: content of a paper
+- source: Phil. Trans. 73 (1783), p. 312.
+- type: D
+- quote: "I formerly found, by adding ſnow to warm water, and ſtirring it about till all was melted, that the water was as much cooled as it would have been by the addition of the ſame quantity of water, rather more than 150° colder than the ſnow; or, in other words, ſomewhat more than 150° of cold are generated by the thawing of ſnow; and there is great reaſon to think, that juſt as much heat is produced by the freezing of water. The cold generated was exactly the ſame whether I uſed ice or ſnow *."
+- edition opened: page 11 of 27 (p. 312), IMG.
+- note: the MS (p. 348) says "about 170 degrees" for the same kind of experiment; the two printed values differ by 20 degrees. The 1783 paper does not say which trial it means.
+
+### L-N3-21
+- claim: Cavendish reports Black's wording "latent heat is evolved or set free", rejects it as tied to the matter-of-heat hypothesis, prefers Newton's motion view, and gives Black 140° and Wilke 130°.
+- class: report via another person; statement of own view
+- source: Phil. Trans. 73 (1783), footnote pp. 312 to 313.
+- type: D
+- quote: "* I am informed, that Dr. BLACK explains the abovementioned phenomena in the ſame manner; only, inſtead of uſing the expreſſion, heat is generated or produced, he ſays, latent heat is evolved or ſet free; but as this expreſſion relates to an hypotheſis depending on the ſuppoſition, that the heat of bodies is owing to their containing more or leſs of a ſubſtance called the matter of heat; and as I think Sir ISAAC NEWTON's opinion, that heat conſiſts in the internal motion of the particles of bodies, much the moſt probable, I choſe to uſe the expreſſion, heat is generated. Mr. WILKE alſo, in the Tranſactions of the Stockholm Academy of Sciences, explains the phenomena in the ſame way, and makes uſe of an hypotheſis nearly ſimilar to that of Dr. BLACK. Dr. BLACK, as I have been informed, makes the cold produced by the thawing of ſnow 140°; Mr. WILKE, 130°."
+- edition opened: pages 11 and 12 of 27 (pp. 312, 313), IMG.
+- note: "I am informed" and "as I have been informed": reports, not a tie. Same passage as step 5 row P3.R2; the wording agrees.
+
+### L-N3-22
+- claim: Cavendish says Black, "without being acquainted with what I had done", recommended nearly the same method for the freezing point of mercury.
+- class: report of a parallel (not a tie)
+- source: Phil. Trans. 73 (1783), pp. 309 to 310; first printing. Reprint 1921, vol. II, p. 149.
+- type: D
+- quote: "It appears, however, from the letter inſerted by Mr. HUTCHINS, that Dr. BLACK, without being acquainted with what I had done, recommended nearly the ſame method of determining the degree of cold at which mercury freezes."
+- edition opened: 106496.pdf pages 8 and 9 of 27 (pp. 309, 310), IMG.
+- note: the knowledge comes from Hutchins's printed letter, not from contact. The same paragraph (p. 309) says the instruments "were prevented from being sent till 1781" (made, per the reprint OCR, in 1776).
+
+Also p. 313 (IMG): "I have formerly kept a thermometer in melted tin and lead till they became solid; the thermometer remained perfectly stationary from the time the metal began to harden round the sides of the pot till it was intirely solid". This matches the MS p. 349.
+
+Tie test Cavendish–Black: no new tie. Every mention of Black in the MS and in the 1783 paper is "I have been informed" or "I am informed", or comes through Hutchins's letter. This agrees with REPORT 4.5 (EVIDENCE.md line 3359): none found.
+
+# PART D. Hales, Vegetable Staticks (1727), chapter VI, "Analysis of the Air"
+
+Edition opened: first edition, London 1727. Scan: https://archive.org/details/bim_eighteenth-century_vegetable-staticks-or-_hales-stephen_1727 (430 images). Leaf rule (tested on images): leaf = page + 43 for pp. 158 to 160 (leaves 201 to 203); leaf = page + 45 for pp. 164 to 179 (leaves 209, 210, 221, 223, 224); leaf = page + 47 for pp. 221 to 223 (leaves 268 to 270). The offset changes between p. 160 and p. 164 (not examined). The `_page_numbers.json` agrees with leaf = page + 45 at pp. 175 to 183. The page where chapter VI starts was not opened (OCR line 11619, "CHAP: VI.").
+
+Does Hales use the word "fixed"? Yes: "fix'd", "fixt" and "fixed", always for a state of the air ("fix'd state", "fixt state"), or quoting Newton for bodies "which the chymists call fixed". The phrase "fixed air" (and "fix'd air", "fixt air") was not found by a regex search of the whole OCR with line breaks joined (pattern `fix\S{0,4} [aA]ir`: no match). OCR errors could hide a case.
+
+### L-N3-23
+- claim: Hales calls air "generated" when raised from a fixed to an elastic state, and "absorbed" when changed from an elastic to a fixed state.
+- class: content of a book
+- source: Hales, Vegetable Staticks (London 1727), ch. VI, p. 159; first edition.
+- type: D
+- quote: "the empty ſpace between y and z ſhewed how much Air was generated, or raiſed from a fix'd to an elaſtick ſtate, by the action of the fire in diſtillation: But if y the ſurface of the water was above z, the ſpace between z and y, which was filled with water, ſhewed the quantity of Air which had been abſorbed in the operation, i. e. was changed from a repelling elaſtick to a fix'd ſtate, by the ſtrong attraction of other particles, which I therefore call abſorbing."
+- edition opened: https://archive.org/download/bim_eighteenth-century_vegetable-staticks-or-_hales-stephen_1727/page/leaf202_w1000.jpg (p. 159), IMG.
+- note: other uses: p. 164 (IMG), quoting Newton, Opticks query 31: "true permanent Air ariſes by fermentation or heat, from thoſe bodies which the chymiſts call fixed"; p. 179 (IMG): "the more fixt nature of Sal Tartar"; OCR only: "fix'd ſtate" (OCR lines 13586, 14829), "fixt ſtate" (14891, 18956, 18964, 19979), "fixt to a re[pelling]" (18954).
+
+### L-N3-24
+- claim: Hales gives air volumes and weights from the distillation of Newcastle coal, Rhenish tartar and Sal Tartar.
+- class: content of a book
+- source: Hales 1727, Exps. LXVII, LXXIII, LXXIV, pp. 176, 178, 179.
+- type: D
+- table (assembled by the agent from the printed prose; Hales prints no table here):
+
+| Exp. | substance | bulk | grains | air, cubic inches | air weight, grains | printed fraction | recomputed (hales_check.py) |
+|---|---|---|---|---|---|---|---|
+| LXVII (p. 176) | Newcastle coal | ½ in³ | 158 | 180 | 51 | "nearly [?]" (digit blotted; 1/3 by the agent's reading of the blot, not certain) | 51/158 = 0·3228; 360 times its bulk |
+| LXXIII (p. 178) | Rhenish tartar | 1 in³ | 443 | 504 | 144 | "⅓ part" | 144/443 = 0·3251 |
+| LXXIV (pp. 178 to 179) | Sal Tartar made with nitre and tartar, mixed with a double quantity of calx of bones | ½ in³ | 304 | 112 ("224 times its bulk") | 32 | "nearly 1/9" | 32/304 = 0·1053 (1/9·5) |
+
+ Hales, p. 179: "There is a more intenſe degree of heat required to raiſe the air from Sal Tartar than from nitre. Hence we ſee, that the proportion of air in equal bulks of Sal Tartar and nitre is as 224 to 180." (224/180 = 56/45.)
+- edition opened: leaves 221, 223, 224, IMG.
+- note: implied air weight per cubic inch: 17/60 = 0·2833 grain (coal), 2/7 = 0·2857 grain (tartar, Sal Tartar). For comparison with Black 1756: Sal Tartar is a fixed alkali. Hales drives air out of it by fire with calx of bones and measures volume; Black (1756) measures loss of weight of alkalis and magnesia. Black's numbers were not opened in this task.
+
+### L-N3-25 (test of Bernoulli's citation of Hales)
+- claim: Bernoulli's 180 cubic inches of air from half a cubic inch of coal is Hales's Exp. LXVII.
+- class: check of a citation
+- source: Bernoulli, Hydrodynamica 1738, p. 231 (Part A, L-N3-7) against Hales 1727, p. 176.
+- type: D
+- quote (Hales): "Half a cubick inch, or 158 grains of Newcaſtle coal, yielded 180 cubick inches of air, which aroſe very faſt from the coal, eſpecially when the yellowiſh fumes aſcended. The weight of this air is 51 grains, which is nearly [blot] of the weight of the coals."
+- edition opened: leaf 221, IMG.
+- note: the citation agrees (180 in³ from ½ in³ = 360 times; bern_check.py). The OCR reads "155 grains" and "31 Brains"; the image reads 158 and 51.
+
+### L-N3-26
+- claim: Thorpe judges Cavendish's heat work original and independent of Black and quotes Wilson's guess that a wish to avoid rivalry with Black kept it unpublished.
+- class: editor's statement (secondary), with a quote of Wilson 1851
+- source: Sci. Papers vol. II (1921), ed. Thorpe, pp. 326 to 327.
+- type: H
+- quote: "Perhaps," he adds, "a reluctance to enter into even the appearance of rivalry with Black, prevented him from publishing researches which might be thought to trespass upon ground which the latter had marked off for himself, and pre-occupied."
+- edition opened: leaf 368 (p. 327), IMG for the page; wording from the OCR (lines 24345 to 24350), OCR.
+- note: Wilson's own book was not opened; the quote is Thorpe's.
+
+### L-N3-27
+- claim: Hales finds that chalk with oil of vitriol generates air, while lime made of the same chalk absorbs air.
+- class: content of a book
+- source: Hales, Vegetable Staticks (London 1727), Exp. C, p. 223; first edition.
+- type: D
+- quote: "A ſolid cubick inch of unpowdered Chalk, with an equal quantity of oil of Vitriol, fermented much at firſt, and in ſome degree for 3 days; they generated 31 cubick inches of air. The Chalk was only a little diſſolved on its ſurface. Yet Lime made of the ſame Chalk abſorbed much air; when oil of Vitriol was poured on it, and the ferment ſo violent that it breaking the glaſs veſſels, I was obliged to put the ingredients in an Iron veſſel. Two cubick inches of freſh Lime, and four of common white wine Vinegar ab[ſorbed] ..."
+- edition opened: https://archive.org/download/bim_eighteenth-century_vegetable-staticks-or-_hales-stephen_1727/page/leaf270_w1000.jpg (p. 223), IMG; the end of the last sentence from the OCR: "abſorbed in 15 das 22 cabick inches of air" (OCR, digits not checked on the image).
+- note: this is the passage closest to Black 1756 (chalk and quicklime). Hales measures volumes of air generated or absorbed; he gives no weights here.
+
+Step 5 H rows on Bernoulli and Hales: H-P10.R1 inverts the s convention and gives the date as 2 Dec. 1731 (Part A: the print has "die 25. Decembr. 1731. st. vet."). H-P11: the Hales scan is now opened; "fixed" is confirmed as "fix'd state" (L-N3-23).
+
+# 9. Not found (all parts)
+
+- Bernoulli: see A9. Fig. 57 not legible; cause of the two vis viva differences (0·16% and 0·11%) not found.
+- Cavendish MS: see B9.
+- Hales: page where ch. VI begins not opened; the phrase "fixed air" not found by OCR regex search; Black 1756 numbers not opened for comparison; the blotted fraction on p. 176 not legible.
+- Wilson, Life of Cavendish (1851): not opened.
+
+# 10. Sites and tools
+
+- archive.org (curl) worked for all items: `/download/ID/ID_djvu.txt`, `/page/leafN_w1000.jpg`, full-size `/page/leafN.jpg`, `/metadata/ID`, `/advancedsearch.php`.
+- bub_gb_VP5xrx373N4C (Bernoulli 1738): leaf = page + 10.
+- scientificpaper00cavegoog (Cavendish vol. II, 1921): leaf = page + 41 from leaf 366. The `_page_numbers.json` leafNum values do NOT match the `/page/leafN` index (misleading). Two scans are interleaved. Leaf 391 (p. 350) is unreadable.
+- jstor-106496 (Phil. Trans. 1783): no usable OCR (`_djvu.txt` 146 bytes; the PDF text layer is garbled). Rendered `106496.pdf` with PyMuPDF (fitz) at 3×.
+- Hales 1727 item: OCR has digit errors (155 for 158, 31 for 51); leaf offsets +43 and +45.
+- Tools: Python run as `python -X utf8 -I`; fractions.Fraction; SymPy (Bernoulli algebra); PIL (crops); PyMuPDF.
+- Scripts in `~/AppData/Local/Temp/claude/s/992101074435/scratchpad/s6/bernoulli/`: `crop.py` (image crops), `bern_check.py` (Bernoulli algebra and numbers), `cav_check.py` (Cavendish mixtures, ratios, Troy weights, table effects, air, steam), `hales_check.py` (Hales ratios).
+
+
+## REPORT 8.4 lives, timeline, ties, images (agent `s6-lives`, file `ch03-lives.md`)
+
+STATUS: COMPLETE
+
+# Chapter 3, step 6: lives, timeline, ties, images (agent `s6-lives`)
+
+Date of work: 2026-12-11. Ledger prefix: `L-V3-`. Scratch folder: `~/AppData/Local/Temp/claude/s/992101074435/scratchpad/s6/lives/`.
+
+Abbreviations of the editions opened (all first printings unless the row says otherwise):
+
+| Key | Edition | archive.org item | Leaf rule (tested at the image) |
+|---|---|---|---|
+| ROB | Black, *Lectures on the Elements of Chemistry*, ed. John Robison, Edinburgh: Mundell and Son, 1803, vol. 1 (Robison's preface, notes and life of Black are in it) | `b22014366_0003` | roman page n = leaf n+6 (xxviii = leaf 34; lxxiv = leaf 80); arabic page n = leaf n+82 (184 = leaf 266); title page = leaf 7 |
+| FER | Adam Ferguson, "Minutes of the Life and Character of Joseph Black, M.D.", *Transactions of the Royal Society of Edinburgh*, vol. 5 (1805), Part III, History of the Society, pp. 101–117; read 3 Aug. 1801; signed "Hallyards, in Tweeddale, 23d April 1801" | `transactionsofro05murr` | page = leaf − 418 (101 = leaf 519; 117 = leaf 535) |
+| THO | John Thomson, *An Account of the Life, Lectures, and Writings of William Cullen, M.D.*, vol. 1, Edinburgh 1832 (later printing of letters of 1751–1766) | `b21517988_0001` | leaf = page + 18 (48 = leaf 66; 160 = leaf 178) |
+| THO2 | Thomson (completed by David Craigie), same title, vol. 2, Edinburgh 1859 | `05397553.5833.emory.edu` | OCR only |
+| WAT | James Watt, letter to David Brewster, "Heathfield, May 1814", prefixed to Robison, *A System of Mechanical Philosophy*, ed. Brewster, Edinburgh 1822, vol. 2 (reprint of Robison, first printing of Watt's letter and notes) | `asystemmechanic01wattgoog` | OCR only |
+| PLA | John Playfair, "Biographical Account of the late John Robison, LL.D.", *Trans. RSE* vol. 7 (1815), pp. 495 ff., read 20 Feb. 1815 | `transactionsofro07murr` | OCR only |
+| IRV | William Irvine and William Irvine (son), *Essays, chiefly on Chemical Subjects*, London 1805 | `essayschieflyon00irvigoog` | OCR only |
+| RIC | "An Account of the Death of Mr. George William Richman ... Translated from the High-Dutch", *Phil. Trans.* vol. 49 part 1 (for 1755), pp. 61–69, read 20 March 1755 | `jstor-104909` (PDF; pages rendered with PyMuPDF) | PDF page 3 = p. 62; PDF page 10 = p. 69 |
+| FAH | D. G. Fahrenheit, "Experimenta & Observationes de Congelatione Aquae in Vacuo Factae", *Phil. Trans.* vol. 33 (1724), pp. 78–84 | `jstor-103744` (PDF) | PDF page 4 = p. 79 |
+| TAY | Brook Taylor, *Contemplatio Philosophica*, London 1793, with "a life of the author by his grandson, Sir William Young" | `bim_eighteenth-century_contemplatio-philosophic_taylor-brook_1793` | OCR only |
+
+URL of an archive.org item: `https://archive.org/details/<item>`; of a leaf: `https://archive.org/details/<item>/page/n<leaf>`; leaf image: `https://archive.org/download/<item>/page/leaf<N>_w1000.jpg`.
+
+---
+
+## 1. Summary for the main agent
+
+**Black, four marks.**
+- *Whole life:* filled. Birth 1728 on the Garonne (ROB xvii; FER 101, IMG); Belfast school from 1740 (ROB xx, IMG; FER 103, IMG); Glasgow College 1746 (ROB xx, IMG); Edinburgh 1750/51 or early 1752; MD 1754; Glasgow chair 1756; Edinburgh 1766; death 26 Nov. 1799.
+- *Setback:* filled. About 1766 he lost "three-fourths of all the fruits of his labours" when a house failed (ROB lxxii, IMG). Ill health: spitting of blood (ROB lxi, OCR). He was not chosen at Plummer's vacancy in 1756 (ROB xlviii, OCR).
+- *Change:* filled. In 1752 he was Cullen's assistant (ROB xxii, OCR); in 1756 he was Professor at Glasgow (ROB xxviii, IMG); in 1766 he was Cullen's successor at Edinburgh (THO 160–161, IMG).
+- *Stakes:* filled by documents. Black to Cullen, 18 June 1754: "If the experiments are worth any thing they will be stolen by others" (THO 50–51, OCR). Robison: Black's displeasure at "the artful conduct of Mr. Lavoisier" (ROB lxi, OCR).
+
+**Flags (each one changes a date in the plan).**
+1. Death date. FER 117 (IMG) and ROB lxxiv (IMG) both print **26 November 1799**. The plan's "6 Dec. 1799" has no support in the two documents. PLA 531 gives only "autumn 1799".
+2. Edinburgh admission, three dates: 17 April 1766 (FER 110, IMG); 1 November 1766 (THO 160, IMG); "summer of 1766" (PLA 509, OCR).
+3. Glasgow entry: 1746 (ROB xx, IMG). The plan's 1744 is not found.
+4. Glasgow chair: 1756 (ROB xxviii, IMG; the OCR misreads it as 1750).
+5. "Seventy-first year of his age" (ROB lxxiv) with birth in 1728 is exact only for a birth after 26 Nov. 1728 (`ages.py`). No day of birth is printed in ROB or FER.
+6. The cup of milk story is **in the documents** (FER 117, ROB lxxiv, IMG). Type R. It is not refuted.
+7. "Black gave Watt the separate condenser": Black claims he suggested the improvements (ROB 184, IMG). Watt denies it (WAT 1814, OCR). The claim is contradicted by Watt.
+8. Black's loan to Watt: not found. The 1780 letter of Black to Watt: not found (likely in Robinson and McKie 1970, in copyright). A letter of 15 Feb. 1783 is quoted by Watt (OCR).
+9. Fahrenheit's zero: his own 1724 text derives 0 from a mixture of ice, water and sal ammoniac or sea salt (FAH 79, IMG). The Danzig 1708–9 story is not in the paper.
+10. Richmann: died 26 July 1753 (OS; RIC 62, IMG). "First man killed": no document makes the claim.
+11. Cullen's age printed "seventy-nine years and eleven months"; the printed dates give 79 years 9 months (`ages.py`). Taylor "in the 46th year of his age"; the printed dates give 46 completed years, i.e. the 47th year.
+
+**Counts.** Tie events with a quote: 18 (Black–Cullen 6 of 7 events, Black–Watt 7, Black–Robison 3, Black–Irvine 2); plus Robison–Watt 1, Black–Lavoisier 1 (pointer), Fahrenheit–Boerhaave 1 (reported by Black, R). No tie found: Black–Wilcke, Richmann–Krafft, Martine–any, Bernoulli–any, Newton–any. Ledger rows: 46. Images listed: 62.
+
+**Other persons.** Cullen, Robison: sheets filled (OCR and IMG). Irvine: no life found in a document of the time; dates SEC only. Short lives: Richmann (IMG), Taylor (OCR), Fahrenheit, Boerhaave, Martine, Bernoulli, Wilcke (SEC).
+
+---
+
+## 2. Life sheet of Joseph Black (1728–1799)
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 1728 (no day) | Born "in France, on the banks of the Garonne" | ROB xvii; FER 101 | R | ROB OCR; FER IMG | ROB: "born in France, on the banks of the Garonne, in the year 1728" |
+| before 1740 | Father John Black, native of Belfast, of a Scotch family, in the wine trade at Bordeaux; mother a daughter of Robert Gordon of Hilhead (ROB) / "of the family of Halhead" (FER), Aberdeenshire | ROB xvii; FER 101 | R | OCR; FER IMG | — |
+| before 1740 | Thirteen children, eight sons and five daughters; mother taught them to read English | ROB xviii (Black's own note) | R (Black's note) | OCR | "educated thirteen of their children, eight sons, and five daughters ... My mother taught her children to read English, there being no school for that purpose at Bordeaux" |
+| before 1740 | Montesquieu a friend of the father; letter on the father leaving Bordeaux | FER 103 (French footnote) | D (letter quoted in R) | IMG | "Je ne me fais point à l'idée de vous voir quitter Bourdeaux. Je perds le plaisir le plus agréable que j'eusse, qui étoit de vous voir souvent, et de m'oublier avec vous." Translation (FER's own text): "I cannot be reconciled to the thoughts of your leaving Bourdeaux ..."; rest: "I lose the most agreeable pleasure I had, which was to see you often and to forget myself with you" (translation by the agent) |
+| 1740 | Sent home at about 12 to school at Belfast | ROB xx; FER 103 | R | IMG | ROB: "This was in the year 1740, he being then twelve years of age" |
+| 1746 | Sent to the University of Glasgow; Robert Dick professor of natural philosophy | ROB xx | R | IMG | "he was sent, in 1746, to continue his education at college, in the University of Glasgow" |
+| about 1748–1752 | Cullen's assistant in the laboratory | ROB xxii; FER 103 | R | OCR; FER IMG | ROB: Cullen made Black "his assistant in all his operations" |
+| 1750 or 1751 / early 1752 | To Edinburgh to finish medical study; lived with his cousin James Russel (Ferguson also lived there) | ROB xxiv (IMG); THO 47 (OCR) | R | IMG / OCR | ROB: "Dr. Black went to Edinburgh, to finish his medical studies, in 1750, or 1751. There he lived with his cousin-german, Mr. James Russel"; THO: "in the beginning of 1752" |
+| 9 Dec. 1751 | Father to Cullen from "Blamont" on his son | THO 48 | D | IMG | "after my fifty-two years weary abode at Bordeaux ... your pupil, my son Joseph" |
+| 10 Feb. 1753 | Letter of Black to Cullen, dated Edinburgh | THO appendix note F, p. 577 ff. | D | OCR | — |
+| Nov. 1752 | Earliest dated case in the magnesia work (medical case) | ROB xxvi | R | OCR | — |
+| 1754 (summer) | Graduated MD at Edinburgh; Thesis dedicated to Cullen | ROB xxiv (IMG); THO 50–51 (OCR) | R; D | IMG / OCR | ROB: "When he was graduated in 1754" |
+| 18 June 1754 | Letter to Cullen on the Thesis (stakes) | THO 50–51 | D | OCR | "If the experiments are worth any thing they will be stolen by others" |
+| 1755 or 1756 | Magnesia paper printed in *Essays and Observations* vol. 2 (title page dated M,DCC,LVI, IMG); THO 51 says "published in 1755"; FER: "between the years 1754 and 1756" | THO 51; title page leaf 5 of `essaysobservatio02roya` | D | IMG (title) / OCR | — |
+| 1756 | Declined to stand at Plummer's vacancy (Edinburgh chemistry) so as not to hurt Cullen | THO 87 | D (letter) | OCR | "I am absolutely resolved to refuse it, if there is any hopes of its being of any advantage to you" |
+| 1756 | Professor of anatomy and lecturer on chemistry at Glasgow | ROB xxviii | R | IMG | "He was appointed professor of anatomy and lecturer on chemistry in the University of Glasgow, in 1756" |
+| after 1756 | Exchanged anatomy for the Institutes of Medicine (Cullen's former chair) | ROB xxix; FER 109; THO 72 | R | OCR | THO 72: "Dr Black was nominated by the Crown to succeed Dr Cullen" |
+| 1756–1757 | Latent heat queries in his note-books "not later than 1757" | FER 106 | R | IMG (page) | — |
+| 28 Mar. 1760 | Thermometer experiments read to the literary society of Glasgow | ROB xxxix | R | IMG | "on the 28th of March 1760" |
+| 1759–1763 | Heat doctrine brought "to maturity" | ROB xxxiv | R | OCR | "between the years 1759 and 1763" |
+| Dec. 1761 | Decisive ice experiment in a hall next to his college rooms | ROB xxxvi | R | IMG | "in December 1761, he made the decisive experiment, in a large hall adjoining to his college rooms ... somewhat more than 140 degrees" |
+| 23 Apr. 1762 | Latent heat read to the literary society | ROB xxxviii | R (cites registers) | IMG | "April 23. 1762, as appears by the registers of the society" |
+| 1761 | Taught the doctrine of steam in lectures before any experiment | ROB xli | R | OCR | "in his lectures in 1761, before he had made a single experiment" |
+| 9 Oct. 1764 | First measurement of the latent heat of steam, with Irvine | ROB (Black's text) 171 | R (Black's lecture) | OCR | "with the assistance of Mr. Irvin, on the 9th of October 1764" |
+| summer 1764 | Steam measurement; later with Watt "not less than 850" | ROB xlii, xlv | R | OCR | — |
+| 1766 | Moved to Edinburgh (three dates: see flag 2) | FER 110 (IMG); THO 160–161 (IMG); PLA 509 (OCR) | R | IMG | FER: "on the 17th of April 1766, admitted Professor of Chemistry at Edinburgh"; THO: Cullen admitted "on the 1st November 1766; and on the same day, Dr Black was admitted into the University as his successor in the Professorship of Chemistry" |
+| about 1766 (setback) | Lost three-fourths of his savings by a failed house | ROB lxxii, footnote | R | IMG | "About the time that he left Glasgow, he lost three-fourths of all the fruits of his labours, by the failure of the house where he had lodged his money. He foresaw this failure for two years" |
+| 1766–1799 | Edinburgh lectures; heat never printed by him | FER 110 | R | IMG | "that of latent heat was never otherwise published than as a part of his academical course" |
+| about 1770 | Poker Club; friends Hume, Smith, John Home, Carlyle, Clerk of Eldin, Hutton, Ferguson, Geddes, Watt | FER 113; ROB lxix–lxxi | R | OCR | — |
+| 1774 | Paper on boiled water in *Phil. Trans.* | ROB lxiii–lxiv | R | OCR | — |
+| 1784 | Letter printed by Crell; another to Lavoisier printed in *Annales de Chimie* | FER 111–112 | R | OCR | — |
+| later years | Foreign associate of the Paris Academy and of St Petersburg (title page 1803 also says so); sang and played the flute; unmarried | ROB lxv–lxvi, lxxi; title page leaf 7 | R | OCR; title IMG | — |
+| later years (setback) | Weak health; spitting of blood; friends urged him to publish | ROB lxi | R | OCR | — |
+| 26 Nov. 1799 | Death at Edinburgh, cup in hand | FER 117; ROB lxxiv | R | IMG | FER: "This accordingly followed, on the 26th of November 1799 ... without spilling a drop,—as if an experiment had been purposely made". ROB: "On the 26th Nov. 1799, and in the seventy-first year of his age, he expired ... some bread, a few prunes, and a measured quantity of milk, diluted with water, and having the cup in his hand ... without spilling a drop" |
+| after 26 Nov. 1799 | Estate "divided into ten thousand shares" among relatives | FER 117 | R | IMG | — |
+
+Four marks: whole life, setback, change, stakes are filled (section 1). Executors (Smith? Hutton?): **not found** (Smith died 1790, before Black).
+
+---
+
+## 3. Cullen, Robison, Irvine, Watt (tie only)
+
+### William Cullen (1710–1790)
+
+| Date as printed | Event | Source, page | Type | Label |
+|---|---|---|---|---|
+| "15th day of April 1710" (OS) | Born at Hamilton | THO 46 | R | OCR |
+| before 1752 | Professor of Medicine at Glasgow; Black his assistant | FER 103; ROB xxii | R | IMG / OCR |
+| 19 Nov. 1755 | Elected "joint Professor of Chemistry" at Edinburgh | THO 90 | R | OCR |
+| 1756 | Moves to Edinburgh; Black succeeds him at Glasgow | THO 72; FER 109 | R | OCR |
+| 1 Nov. 1766 | Admitted Professor of the Institutes of Medicine at Edinburgh; Black admitted the same day to chemistry | THO 160–161 | R | IMG |
+| 30 Dec. 1789 | Resigned | THO2 659 | R | OCR |
+| 12 Jan. 1790 | Memorial committee; Black a member | THO2 659–660 | D (minute quoted) | OCR |
+| "Fifth day of February 1790" | Died at his house in the Mint, "aged seventy-nine years and eleven months" (computed: 79 y 9 m, see `ages.py`) | THO2 660 | D (minute quoted) | OCR |
+| 10 Feb. 1790 | Buried at Kirknewton | THO2 660 | R | OCR |
+
+### John Robison (1739–1805)
+
+| Date as printed | Event | Source, page | Type | Label |
+|---|---|---|---|---|
+| 1739 | Born at Boghall, parish of Baldernock | PLA | R | OCR |
+| Nov. 1750 | Entered Glasgow University | PLA | R | OCR |
+| Apr. 1756 | Degree in Arts | PLA | R | OCR |
+| 1758 | Met Black at Glasgow; London | ROB vii; PLA | R | OCR |
+| 1759 | Quebec with the fleet | PLA | R | OCR |
+| about 1762/63 | "after four years absence, I became Dr. Black's scholar" | ROB viii | R | IMG |
+| Oct. 1766 | First chemical lectures at Glasgow as Black's successor | ROB viii (IMG); PLA 509 (OCR) | R | IMG |
+| end Dec. 1770 | To St Petersburg with Admiral Knowles | PLA 510 | R | OCR |
+| June 1774 | Sailed from Cronstadt; admitted at Edinburgh 16 Sept. 1774 | PLA 512–513 | R | OCR |
+| 1774 | "I became Dr. Black's colleague in 1774" | ROB viii | R | IMG |
+| Jan.–May 1800 | Agreed to edit Black's lectures (January), began in May; proposed by Archibald Geddes | ROB x | R | OCR |
+| 7 Apr. 1803 | Dedication of the Lectures to Watt | ROB dedication | D | OCR |
+| end Jan. 1805 | Died (no day printed) | PLA | R | OCR |
+
+### William Irvine (1743–1787)
+
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| 1743 | Born at Glasgow | Wikipedia (cites DNB 1892) | H | SEC |
+| 9 Oct. 1764 | Assisted Black in the first steam measurement | ROB 171 | R | OCR |
+| 1764 or after | "young student of medicine"; made experiments on specific heats; Robison holds his registers | ROB xliv | R | OCR |
+| 1766 (SEC: 1770) | Black's successor in the chemical chair at Glasgow ("my pupil at Glasgow, and afterwards my successor") — SEC gives Robison as successor 1766, Irvine 1770 | ROB 137; Wikipedia | R; H | OCR; SEC |
+| up to 1784 | Essays read to the Literary Society of Glasgow | IRV | R | OCR |
+| 9 July 1787 | Died at Glasgow | Wikipedia | H | SEC |
+
+A life of Irvine in a document of the time: **not found** (IRV 1805 has no life in the parts read).
+
+### James Watt (tie with Black only): see section 7, events T-W1 to T-W7.
+
+---
+
+## 4. Short lives
+
+### Fahrenheit (1686–1736)
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| 24 May 1686 (14 May OS) | Born at Danzig | Wikipedia | H | SEC |
+| 14 Aug. 1701 | Parents died | Wikipedia | H | SEC |
+| 1708 | Visited Rømer at Copenhagen | Wikipedia | H | SEC |
+| 2–4 March 1721 "(Styli V.)" | Freezing experiments in vacuo (OS printed as *Styli V.*) | FAH 78, 81 | D | OCR |
+| 1724 | Fixed points of the scale described: 0, 32, 96 | FAH 79 | D | IMG |
+| 5 May 1724 | Elected FRS | Wikipedia | H | SEC |
+| 11 Sept. 1736 | Signature on will at The Hague | Commons file of the will signature (source: van Zuiden) | D (image) | SEC |
+| 16 Sept. 1736 | Died at The Hague; buried Kloosterkerk | Wikipedia | H | SEC |
+
+### Boerhaave (1668–1738)
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| 31 Dec. 1668 | Born at Voorhout | Wikipedia | H | SEC |
+| 1701 | Lecturer on the institutes of medicine, Leiden | Wikipedia | H | SEC |
+| 1709 | Professor of botany and medicine | Wikipedia | H | SEC |
+| 1718 | Chair of chemistry | Wikipedia | H | SEC |
+| 1732 | *Elementa Chemiae* (reports Fahrenheit's mixtures made at his request; see T-FB1) | Black in ROB, about line 6072 of the OCR | R | OCR |
+| 23 Sept. 1738 | Died at Leiden | Wikipedia | H | SEC |
+
+### Brook Taylor (1685–1731)
+| Date as printed | Event | Source | Type | Label |
+|---|---|---|---|---|
+| "August 18, 1685" | Born at Edmonton; son of John Taylor of Bifrons | TAY life (Young), p. [17] | R | OCR |
+| 1709 | Bachelor of laws | TAY | R | OCR |
+| 1712 | FRS | TAY | R | OCR |
+| "January 13, 1714" | Elected Secretary of the Royal Society | TAY | R | OCR |
+| "October 21, 1718" | Resigned as Secretary (letter to Halley) | TAY | R | OCR |
+| early 1723 | First wife and infant died | TAY | R | OCR |
+| 1725 | Married Sabetta Sawbridge | TAY 35 | R | OCR |
+| July 1729 | Father died; succeeded to Bifrons | TAY 35 | R | OCR |
+| March 1730 | Second wife died in childbed | TAY 35 | R | OCR |
+| "December the 29th, 1731" | Died "in the 46th year of his age" (computed: 46 completed years); buried St Anne's, Soho | TAY | R | OCR |
+
+### George Martine (1700–1741)
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| 1700 (DNB: 1702) | Born in Scotland | Wikipedia (ODNB, DNB) | H | SEC |
+| 1715 | Led the bell-ringing riot at St Andrews | Wikipedia | H | SEC |
+| 1720 | Medicine at Edinburgh | Wikipedia | H | SEC |
+| 1725 | MD Leiden | Wikipedia | H | SEC |
+| 1740 | *Essays Medical and Philosophical*, London (scan `b30523680_0001`, not opened) | Commons record; Wikipedia | D | REC |
+| Oct. 1740 | Physician to the forces with Lord Cathcart | Wikipedia | H | SEC |
+| 1741 | Died of fever at Cartagena expedition | Wikipedia | H | SEC |
+
+### Richmann (1711–1753)
+| Date as printed | Event | Source | Type | Label |
+|---|---|---|---|---|
+| "the 11th of July, 1711" (OS) | Born at Pernau, after the death of his father William Richman, treasurer of the king of Sweden | RIC 69 | D (1755 account) | IMG |
+| — | Gymnasium at Revel; universities of Halle and Jena | RIC 69 | D | IMG |
+| 1735 | Member of the Imperial Academy | RIC 69 | D | IMG |
+| 1741 | Extraordinary professor | RIC 69 | D | IMG |
+| 1745 | Ordinary professor of experimental philosophy | RIC 69 | D | IMG |
+| "6th of September, this year 1753" | Intended date to read his treatise on electricity | RIC 62 | D | IMG |
+| "the 26th of July 1753" (OS) | At the Academy meeting, went home with the engraver Sokolow; killed "about half an hour after noon" | RIC 62 (IMG), 63 (OCR) | D | IMG/OCR |
+| "the 29th" (July 1753) | Buried | RIC 68 | D | OCR |
+| — | Widow; six children, three died before him | RIC 69 | D | IMG |
+
+### Daniel Bernoulli (1700–1782)
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| 8 Feb. 1700 (29 Jan. OS) | Born at Groningen | Wikipedia | H | SEC |
+| 1721 | Medical degree, Basel | Wikipedia | H | SEC |
+| 1724 | To St Petersburg as professor of mathematics | Wikipedia | H | SEC |
+| 1733 | Left St Petersburg for Basel | Wikipedia | H | SEC |
+| 1738 | *Hydrodynamica*, Strasbourg ("Argentorati ... Anno MDCCXXXVIII"); title calls him prior professor of mathematics at St Petersburg, now member and honorary professor | title page, `bub_gb_VP5xrx373N4C` leaf 3 | D | IMG |
+| May 1750 | FRS | Wikipedia | H | SEC |
+| 27 Mar. 1782 | Died at Basel | Wikipedia | H | SEC |
+
+Condorcet's éloge: not opened.
+
+### Wilcke (1732–1796)
+| Date | Event | Source | Type | Label |
+|---|---|---|---|---|
+| 6 Sept. 1732 | Born at Wismar | Wikipedia | H | SEC |
+| 1749 | Uppsala | Wikipedia | H | SEC |
+| 1757 | Magister, Rostock | Wikipedia | H | SEC |
+| 1759 | Thamian lecturer in experimental physics, Academy of Sciences, Stockholm | Wikipedia | H | SEC |
+| 1772 | "Om snöns kyla vid smältningen", KVA Handlingar 33 | Wikipedia | H | SEC |
+| 1781 | Term "specific heat" (Handlingar new series 2) | Wikipedia | H | SEC |
+| 1784 | Permanent secretary of the Academy | Wikipedia | H | SEC |
+| 18 Apr. 1796 | Died at Stockholm | Wikipedia | H | SEC |
+
+### Newton
+Ties with the chapter persons: **none found** (none expected). Searched: ROB preface and life, FER, THO, TAY life. Taylor was Secretary of the Royal Society 1714–1718 under Newton as President (TAY, OCR; a tie with Newton is plausible but no quote was obtained in the pages read).
+
+---
+
+## 5. Brief persons
+
+| Person | Rows | Source | Type | Label |
+|---|---|---|---|---|
+| Stephen Hales (1677–1761) | Portrait mezzotint by McArdell after Hudson, 1759 (see images). Life dates not opened. | Commons record | — | REC |
+| Georg Wolfgang Krafft (1701–1754) | Portrait by Wolfgang Dietrich Majer, 1746 (Commons). Life rows: not found in documents opened. | Commons record | — | REC |
+| Réaumur (1683–1757) | Portraits only (Commons). Life rows not opened. | Commons record | — | REC |
+| Celsius (1701–1744) | Portrait by Olof Arenius (Commons). The 1742 scale: not opened by this agent (technical agents). | Commons record | — | REC |
+
+---
+
+## 6. Chapter timeline, 1700 to 1805
+
+| Date as printed | Act | Source | Type | Label |
+|---|---|---|---|---|
+| 1709 | Taylor LL.B. | TAY | R | OCR |
+| 1712 | Taylor FRS | TAY | R | OCR |
+| 13 Jan. 1714 | Taylor Secretary of the Royal Society | TAY | R | OCR |
+| 21 Oct. 1718 | Taylor resigns | TAY | R | OCR |
+| 2–4 Mar. 1721 OS | Fahrenheit freezing experiments in vacuo | FAH | D | OCR |
+| 1724 | Fahrenheit's papers in Phil. Trans. 33; scale 0/32/96 | FAH 79 | D | IMG |
+| 1728 | Black born | ROB xvii; FER 101 | R | IMG |
+| 1732 | Boerhaave, Elementa Chemiae | ROB (Black) | R | OCR |
+| 1735 | Richmann member of the St Petersburg Academy | RIC 69 | D | IMG |
+| 1738 | Bernoulli, Hydrodynamica | title page | D | IMG |
+| 1740 | Black to school at Belfast; Martine's Essays | ROB xx; REC | R | IMG/REC |
+| 1745 | Richmann ordinary professor | RIC 69 | D | IMG |
+| 1746 | Black to Glasgow University | ROB xx | R | IMG |
+| 1750/51 or early 1752 | Black to Edinburgh | ROB xxiv; THO 47 | R | IMG/OCR |
+| 9 Dec. 1751 | John Black to Cullen | THO 48 | D | IMG |
+| 1754 | Black MD | ROB xxiv | R | IMG |
+| 18 June 1754 | Black to Cullen on the Thesis | THO 50–51 | D | OCR |
+| 26 July 1753 OS | Richmann killed | RIC 62 | D | IMG |
+| 19 Nov. 1755 | Cullen joint professor of chemistry, Edinburgh | THO 90 | R | OCR |
+| 1756 | Essays and Observations vol. 2; Black professor at Glasgow | title; ROB xxviii | D; R | IMG |
+| 28 Mar. 1760 | Black's thermometer experiments read | ROB xxxix | R | IMG |
+| Dec. 1761 | Black's ice experiment | ROB xxxvi | R | IMG |
+| 23 Apr. 1762 | Latent heat read to the Glasgow literary society | ROB xxxviii | R | IMG |
+| 1764 (summer) | Watt learns latent heat from Black (Watt's date) | WAT note p. 116 | R | OCR |
+| 9 Oct. 1764 | Black and Irvine: first steam measurement | ROB 171 | R | OCR |
+| early 1765 | Watt's idea of the separate condenser (Watt's date; PLA: 1764) | WAT; PLA 508 | R | OCR |
+| 1766 | Black to Edinburgh (17 Apr. / 1 Nov. / summer); Robison lectures at Glasgow (Oct.) | FER 110; THO 160; PLA 509 | R | IMG/OCR |
+| Dec. 1770 | Robison to St Petersburg | PLA 510 | R | OCR |
+| 1772 | Wilcke on the cold of melting snow | Wikipedia | H | SEC |
+| 1774 | Black on boiled water; Robison back, Edinburgh chair 16 Sept. | ROB lxiii; PLA 513 | R | OCR |
+| 1781 | Wilcke "specific heat" | Wikipedia | H | SEC |
+| 15 Feb. 1783 | Black to Watt on Watt's sole right | WAT | D (quoted) | OCR |
+| 1784 | Black's letter printed by Crell | FER 111 | R | OCR |
+| 9 July 1787 | Irvine dies | Wikipedia | H | SEC |
+| 5 Feb. 1790 | Cullen dies | THO2 660 | D | OCR |
+| 1796 or 1797 | Black's written testimony for Watt at a trial | WAT | R | OCR |
+| 26 Nov. 1799 | Black dies | FER 117; ROB lxxiv | R | IMG |
+| 23 Apr. 1801 / 3 Aug. 1801 | Ferguson's Minutes signed / read | FER | D | IMG |
+| 7 Apr. 1803 | Lectures dedicated to Watt; published 1803 | ROB | D | OCR; title IMG |
+| Jan. 1805 | Robison dies; Irvine's Essays and Trans. RSE vol. 5 printed | PLA; IRV; FER | R/D | OCR |
+
+---
+
+## 7. Tie events
+
+Format: id | date, place | act | class | source | type | quote | quote status | competing account.
+
+### Black – Cullen
+- **T-C1** | before 1752, Glasgow | Black assistant in Cullen's laboratory | Tie (teaching, employment) | ROB xxii | R | Cullen made Black "his assistant in all his operations" | OCR | FER 103 (IMG) says only that Black became connected with "William Cullen, M.D. then Professor of Medicine at Glasgow".
+- **T-C2** | 9 Dec. 1751, Blamont | John Black writes to Cullen about "your pupil, my son Joseph" | Tie (letter) | THO 48 | D | "your pupil, my son Joseph" | IMG | none.
+- **T-C3** | 1753–1755, Edinburgh | Black's letters to Cullen (10 Feb. 1753; 3 and 15 Jan. 1754; 18 June 1754; Aug. 1755) | Tie (letters) | THO 49–51, 577 ff. | D | "Did I learn chemistry from you, only to be a bar to your inquiries?" | OCR | none.
+- **T-C4** | 1754 | Thesis dedicated to Cullen | Tie | THO 50–51 | D | quote not obtained | — | none.
+- **T-C5** | 1756 | Black refuses to compete for Plummer's chair while it may serve Cullen | Tie | THO 87 | D | "I am absolutely resolved to refuse it, if there is any hopes of its being of any advantage to you" | OCR | none.
+- **T-C6** | 1756, Glasgow | Black succeeds Cullen | Tie (succession) | THO 72; FER 109 | R | "Dr Black was nominated by the Crown to succeed Dr Cullen" | OCR | none.
+- **T-C7** | 1 Nov. 1766, Edinburgh | Black admitted as Cullen's successor in chemistry, same day as Cullen's new chair | Tie | THO 160–161 | R | "on the same day, Dr Black was admitted into the University as his successor in the Professorship of Chemistry" | IMG | FER 110: 17 April 1766.
+- (also 12 Jan. 1790: Black on Cullen's memorial committee, THO2 659–660, OCR, no quote taken.)
+
+### Black – Watt
+- **T-W1** | about 1757–1764, Glasgow College | Watt fits instruments for the M'Farlane Observatory, repairs the Newcomen model, applies Black's theory of ebullition | Tie | ROB xliii | R | "then employed in fitting up the instruments in the M'Farlane Observatory ... a model of Newcomen's steam-engine ... the theory of ebullition, which he had just learned from Dr. Black" | IMG | WAT 1814 denies that he heard Black's lectures (Robison p. viii: "He had already heard two courses").
+- **T-W2** | summer 1764 | Watt tells Black of the tea-kettle experiment; Black explains latent heat | Tie | WAT note at p. 116 | R | Black "then explained to me his doctrine of latent heat" | OCR | none.
+- **T-W3** | 1764/65 | Steam latent heat measured with Watt "not less than 850" | Tie (joint work) | ROB xlv | R | "not less than 850" | OCR | 810 and 800 at ROB xliii.
+- **T-W4** | Black's lectures (printed 1803) | Black claims he suggested Watt's improvements | Tie, claim of one side | ROB 184 | R | "by suggesting to my friend Mr. Watt of Birmingham, then of Glasgow, his improvements on this powerful engine" | IMG | WAT 1814: "I never did, nor could, consider my improvements as originating in those communications".
+- **T-W5** | 15 Feb. 1783 | Black writes to Watt to assert Watt's sole right | Tie (letter) | WAT (quoted) | D | "to assert clearly and fully your sole right to the honour of the improvements of the Steam-Engine" | OCR | none.
+- **T-W6** | 1796 or 1797 | Black's written testimony at a trial | Tie | WAT | R | "Mr Watt was the sole inventor of the capital improvement" | OCR (garbled) | none.
+- **T-W7** | after 1774 | "close and philosophical correspondence" Edinburgh–Birmingham | Tie (letters) | ROB lxxi | R | "Mr. Watt was now at a distance, in Birmingham; but they kept up a close and philosophical correspondence" | OCR | none.
+- Money (loan): **no document found**. 1780 letter: **not found**.
+
+### Black – Robison
+- **T-R1** | about 1762–1766, Glasgow | Robison Black's scholar | Tie | ROB viii | R | "When I returned to Glasgow, after four years absence, I became Dr. Black's scholar" | IMG
+- **T-R2** | 1766 | Black recommends Robison as his successor | Tie | ROB viii | R | "When Dr. Black was removed to Edinburgh in 1766, he recommended me to the University of Glasgow as his successor in the chemical lectureship" | IMG
+- **T-R3** | 1774–1799, Edinburgh | Colleagues; Robison edits the lectures 1800–1803 | Tie; use of work | ROB viii, x | R | "I became Dr. Black's colleague in 1774" | IMG
+
+### Black – Irvine
+- **T-I1** | 9 Oct. 1764 | Joint steam measurement | Tie (joint work) | ROB 171 | R | "with the assistance of Mr. Irvin, on the 9th of October 1764" | OCR
+- **T-I2** | Glasgow | Pupil and successor; experiments at Black's desire | Tie | ROB 137 | R | "The late ingenious Dr. Irvin, who was my pupil at Glasgow, and afterwards my successor in the chemical chair" | OCR
+
+### Other ties found
+- **T-RW1** Robison – Watt | before 1758 and 1790s | Knew Watt at Glasgow; witness for Watt in London | Tie | PLA; WAT | R | quote not obtained (OCR passage not copied word for word) | OCR
+- **T-L1** Black – Lavoisier (pointer to chapter 7 only) | letter of Lavoisier and Black's reply in *Annales de Chimie* | Tie (letters) | FER 106, 112 | R | "Il est bien juste, Monsieur, que vous soyez un des premiers informés des progrès qui se font dans une carriere que vous avez ouverte, et dans laquelle nous nous regardons tous comme vos disciples." Translation: "It is quite right, Sir, that you should be among the first informed of the progress made in a career which you opened, and in which we all regard ourselves as your disciples" (translation by the agent) | IMG
+- **T-FB1** Fahrenheit – Boerhaave | before 1732 | Mixtures of water, and of quicksilver and water, made at Boerhaave's request | Tie (joint work), reported by Black from Boerhaave's text | ROB (Black), about line 6072 of the OCR | R | "the experiment which Fahrenheit made at his desire" | OCR | Boerhaave's Latin not opened by this agent (technical agent). Letters Fahrenheit–Boerhaave (Cohen, 20th c.): SEC only.
+
+### No tie found
+- **Black – Wilcke**: Black cites "the valuable experiments of Jo. Carl. Wilcke" (ROB, OCR) = judgement in print / use of work. No letter found. Searched ROB, FER.
+- **Richmann – Krafft**: RIC (1755) does not name Krafft. Nothing else opened.
+- **Martine – ?**: Leiden MD 1725 under Boerhaave's faculty (SEC); no document of contact. Searched: Wikipedia, Commons.
+- **Bernoulli – ?**: no chapter person in St Petersburg with him (he left 1733; Richmann member 1735, RIC 69). Searched: RIC, Wikipedia.
+- **Newton – any**: none (section 4).
+- **Black – Taylor**: ROB xxxix (IMG) states that Black did not then know Taylor's work (paraphrase). No tie.
+
+---
+
+## 8. Ledger rows
+
+Rows that repeat a life-sheet line with full source, type, label and quote refer to it.
+
+### L-V3-1
+- claim: Black died on 26 November 1799.
+- class: date
+- source: Ferguson, "Minutes of the Life and Character of Joseph Black, M.D.", Trans. RSE 5 (1805), Hist. p. 117; Robison, preface, Lectures 1803, vol. 1, p. lxxiv; first printings.
+- type: R
+- quote: "This accordingly followed, on the 26th of November 1799"; "On the 26th Nov. 1799, and in the seventy-first year of his age, he expired"
+- translation: —
+- edition opened: transactionsofro05murr leaf 535 IMG; b22014366_0003 leaf 80 IMG
+- note: plan date 6 Dec. 1799 not supported. Playfair 1815 p. 531: "In autumn 1799".
+
+### L-V3-2
+- claim: Black died with a cup of milk and water in his hand without spilling it.
+- class: act
+- source: as L-V3-1.
+- type: R
+- quote: "without spilling a drop,—as if an experiment had been purposely made" (FER); "having the cup in his hand ... without spilling a drop" (ROB)
+- translation: —
+- edition opened: as L-V3-1, IMG
+- note: Ferguson was Black's cousin (ROB xvii, OCR) and the source of Robison's passage. Whether Ferguson was present: not stated in the pages read.
+
+### L-V3-3
+- claim: Black was born in 1728 on the banks of the Garonne.
+- class: date
+- source: ROB p. xvii; FER p. 101.
+- type: R
+- quote: "born in France, on the banks of the Garonne, in the year 1728"
+- translation: —
+- edition opened: b22014366_0003 leaf 23 OCR; transactionsofro05murr leaf 519 IMG
+- note: no day of birth printed. "Seventy-first year" (ROB lxxiv) fits only a birth after 26 Nov. 1728 (`ages.py`).
+
+### L-V3-4
+- claim: Black went to school at Belfast in 1740, aged 12.
+- class: date
+- source: ROB p. xx; FER p. 103.
+- type: R
+- quote: "This was in the year 1740, he being then twelve years of age"
+- translation: —
+- edition opened: b22014366_0003 leaf 26 IMG
+- note: FER: "being about twelve years of age".
+
+### L-V3-5
+- claim: Black entered Glasgow University in 1746.
+- class: date
+- source: ROB p. xx.
+- type: R
+- quote: "he was sent, in 1746, to continue his education at college, in the University of Glasgow"
+- translation: —
+- edition opened: b22014366_0003 leaf 26 IMG
+- note: plan's 1744 not found. THO 47: "nearly six years at Glasgow College" before early 1752 (consistent with 1746).
+
+### L-V3-6
+- claim: Black went to Edinburgh in 1750 or 1751 (Robison) or early 1752 (Thomson).
+- class: date
+- source: ROB p. xxiv; THO p. 47.
+- type: R
+- quote: "Dr. Black went to Edinburgh, to finish his medical studies, in 1750, or 1751"
+- translation: —
+- edition opened: b22014366_0003 leaf 30 IMG; b21517988_0001 leaf 65 OCR
+- note: first dated letter from Edinburgh: 10 Feb. 1753 (THO 577 ff., OCR).
+
+### L-V3-7
+- claim: John Black wrote to Cullen from Blamont on 9 December 1751 about "your pupil, my son Joseph".
+- class: tie
+- source: THO vol. 1, p. 48 (letter printed 1832).
+- type: D
+- quote: "after my fifty-two years weary abode at Bordeaux ... your pupil, my son Joseph"
+- translation: —
+- edition opened: b21517988_0001 leaf 66 IMG
+- note: none.
+
+### L-V3-8
+- claim: Black graduated MD at Edinburgh in 1754.
+- class: date
+- source: ROB p. xxiv.
+- type: R
+- quote: "When he was graduated in 1754"
+- translation: —
+- edition opened: leaf 30 IMG
+- note: THO 50–51: summer 1754.
+
+### L-V3-9
+- claim: Black feared his experiments would be taken by others (stakes).
+- class: motive
+- source: Black to Cullen, Edinburgh, 18 June 1754, in THO pp. 50–51.
+- type: D
+- quote: "If the experiments are worth any thing they will be stolen by others"
+- translation: —
+- edition opened: b21517988_0001 leaf 68–69 OCR
+- note: OCR only.
+
+### L-V3-10
+- claim: Black was appointed professor of anatomy and lecturer on chemistry at Glasgow in 1756.
+- class: date
+- source: ROB p. xxviii.
+- type: R
+- quote: "He was appointed professor of anatomy and lecturer on chemistry in the University of Glasgow, in 1756"
+- translation: —
+- edition opened: leaf 34 IMG
+- note: OCR reads 1750; image shows 1756.
+
+### L-V3-11
+- claim: Black refused to compete for the Edinburgh chemistry chair in 1756 for Cullen's sake.
+- class: tie
+- source: Black to Cullen, THO p. 87.
+- type: D
+- quote: "I am absolutely resolved to refuse it, if there is any hopes of its being of any advantage to you"
+- translation: —
+- edition opened: b21517988_0001 leaf 105 OCR
+- note: ROB xlviii: Black "not chosen" at Plummer's vacancy.
+
+### L-V3-12
+- claim: Black made the decisive ice experiment in December 1761.
+- class: date
+- source: ROB p. xxxvi.
+- type: R
+- quote: "in December 1761, he made the decisive experiment, in a large hall adjoining to his college rooms"
+- translation: —
+- edition opened: leaf 42 IMG
+- note: same page: "somewhat more than 140 degrees".
+
+### L-V3-13
+- claim: Latent heat was read to the Glasgow literary society on 23 April 1762.
+- class: date
+- source: ROB p. xxxviii.
+- type: R (cites registers)
+- quote: "April 23. 1762, as appears by the registers of the society"
+- translation: —
+- edition opened: leaf 44 IMG
+- note: page names 145 degrees.
+
+### L-V3-14
+- claim: Black's thermometer experiments were read on 28 March 1760.
+- class: date
+- source: ROB p. xxxix.
+- type: R
+- quote: "on the 28th of March 1760"
+- translation: —
+- edition opened: leaf 45 IMG
+- note: Robison says Black then did not know Brook Taylor's work.
+
+### L-V3-15
+- claim: Black first measured the latent heat of steam with Irvine on 9 October 1764.
+- class: date
+- source: Black's text, Lectures vol. 1 p. 171.
+- type: R
+- quote: "with the assistance of Mr. Irvin, on the 9th of October 1764"
+- translation: —
+- edition opened: leaf 253 OCR
+- note: ROB xlii: "the summer of 1764".
+
+### L-V3-16
+- claim: Black taught the doctrine of steam in 1761 before any experiment.
+- class: date
+- source: ROB p. xli.
+- type: R
+- quote: "in his lectures in 1761, before he had made a single experiment"
+- translation: —
+- edition opened: leaf 47 OCR
+- note: none.
+
+### L-V3-17
+- claim: Black was admitted Professor of Chemistry at Edinburgh on 17 April 1766 (Ferguson).
+- class: date
+- source: FER p. 110.
+- type: R
+- quote: "on the 17th of April 1766, admitted Professor of Chemistry at Edinburgh"
+- translation: —
+- edition opened: transactionsofro05murr leaf 528 IMG
+- note: conflicts with L-V3-18 and with PLA 509 "summer of 1766".
+
+### L-V3-18
+- claim: Black was admitted at Edinburgh on 1 November 1766 as Cullen's successor.
+- class: tie
+- source: THO pp. 160–161.
+- type: R
+- quote: "on the 1st November 1766; and on the same day, Dr Black was admitted into the University as his successor in the Professorship of Chemistry"
+- translation: —
+- edition opened: b21517988_0001 leaf 178 IMG
+- note: see L-V3-17.
+
+### L-V3-19
+- claim: About 1766 Black lost three-fourths of his savings in a bank failure.
+- class: act
+- source: ROB p. lxxii, footnote.
+- type: R
+- quote: "About the time that he left Glasgow, he lost three-fourths of all the fruits of his labours, by the failure of the house where he had lodged his money. He foresaw this failure for two years"
+- translation: —
+- edition opened: leaf 78 IMG
+- note: name of the house not printed.
+
+### L-V3-20
+- claim: Black never printed latent heat; it was taught only in his course.
+- class: content of a paper
+- source: FER p. 110.
+- type: R
+- quote: "that of latent heat was never otherwise published than as a part of his academical course"
+- translation: —
+- edition opened: leaf 528 IMG
+- note: none.
+
+### L-V3-21
+- claim: Watt, at Glasgow College, worked on the Newcomen model with Black's theory of ebullition.
+- class: tie
+- source: ROB p. xliii.
+- type: R
+- quote: "then employed in fitting up the instruments in the M'Farlane Observatory ... a model of Newcomen's steam-engine ... the theory of ebullition, which he had just learned from Dr. Black"
+- translation: —
+- edition opened: leaf 49 IMG
+- note: Watt 1814: he never attended Black's lectures.
+
+### L-V3-22
+- claim: Black said he suggested Watt's improvements of the engine.
+- class: tie
+- source: Lectures vol. 1, p. 184 (Black's text).
+- type: R
+- quote: "by suggesting to my friend Mr. Watt of Birmingham, then of Glasgow, his improvements on this powerful engine"
+- translation: —
+- edition opened: leaf 266 IMG
+- note: contradicted by L-V3-23.
+
+### L-V3-23
+- claim: Watt denied that his improvements came from Black's doctrine of latent heat.
+- class: quote
+- source: Watt to Brewster, Heathfield, May 1814, in Robison, System of Mechanical Philosophy, ed. Brewster, 1822, vol. 2.
+- type: R
+- quote: "I never did, nor could, consider my improvements as originating in those communications"; "Although Dr Black's theory of latent heat did not suggest my improvements on the steam-engine, yet the knowledge ... which he was pleased to communicate to me ... certainly conduced very much to facilitate the progress of my inventions"
+- translation: —
+- edition opened: asystemmechanic01wattgoog, prefatory letter, OCR
+- note: not compared with the image.
+
+### L-V3-24
+- claim: Black wrote to Watt on 15 February 1783 to assert Watt's sole right to the improvements.
+- class: tie
+- source: as L-V3-23 (Watt quotes the letter).
+- type: D (as quoted)
+- quote: "to assert clearly and fully your sole right to the honour of the improvements of the Steam-Engine"
+- translation: —
+- edition opened: OCR
+- note: none.
+
+### L-V3-25
+- claim: Watt dated his learning of latent heat from Black to summer 1764 and his condenser idea to early 1765.
+- class: date
+- source: Watt's note, System of Mechanical Philosophy vol. 2, p. 116.
+- type: R
+- quote: Black "then explained to me his doctrine of latent heat"
+- translation: —
+- edition opened: OCR
+- note: OCR misreads 1765 as 1705. PLA 508 dates the condenser idea 1764.
+
+### L-V3-26
+- claim: Black and Watt corresponded after Watt went to Birmingham.
+- class: tie
+- source: ROB p. lxxi.
+- type: R
+- quote: "Mr. Watt was now at a distance, in Birmingham; but they kept up a close and philosophical correspondence"
+- translation: —
+- edition opened: leaf 77 OCR
+- note: none.
+
+### L-V3-27
+- claim: Robison became Black's scholar after four years' absence.
+- class: tie
+- source: ROB p. viii.
+- type: R
+- quote: "When I returned to Glasgow, after four years absence, I became Dr. Black's scholar"
+- translation: —
+- edition opened: leaf 14 IMG
+- note: same page says Watt "had already heard two courses"; Watt 1814 denies it.
+
+### L-V3-28
+- claim: Black recommended Robison as his Glasgow successor in 1766.
+- class: tie
+- source: ROB p. viii.
+- type: R
+- quote: "When Dr. Black was removed to Edinburgh in 1766, he recommended me to the University of Glasgow as his successor in the chemical lectureship"
+- translation: —
+- edition opened: leaf 14 IMG
+- note: none.
+
+### L-V3-29
+- claim: Robison became Black's colleague at Edinburgh in 1774.
+- class: tie
+- source: ROB p. viii.
+- type: R
+- quote: "I became Dr. Black's colleague in 1774"
+- translation: —
+- edition opened: leaf 14 IMG
+- note: PLA 513: admitted 16 Sept. 1774 (OCR).
+
+### L-V3-30
+- claim: Irvine was Black's pupil and later his successor in the chemical chair.
+- class: tie
+- source: Lectures vol. 1, p. 137.
+- type: R
+- quote: "The late ingenious Dr. Irvin, who was my pupil at Glasgow, and afterwards my successor in the chemical chair"
+- translation: —
+- edition opened: leaf 219 OCR
+- note: SEC: Robison succeeded in 1766, Irvine in 1770.
+
+### L-V3-31
+- claim: Cullen made Black his assistant.
+- class: tie
+- source: ROB p. xxii.
+- type: R
+- quote: "his assistant in all his operations"
+- translation: —
+- edition opened: leaf 28 OCR
+- note: none.
+
+### L-V3-32
+- claim: Black asked Cullen whether he learned chemistry only to obstruct him.
+- class: tie
+- source: Black to Cullen, THO p. 49.
+- type: D
+- quote: "Did I learn chemistry from you, only to be a bar to your inquiries?"
+- translation: —
+- edition opened: b21517988_0001 leaf 67 OCR
+- note: none.
+
+### L-V3-33
+- claim: Black succeeded Cullen at Glasgow by Crown nomination.
+- class: tie
+- source: THO p. 72.
+- type: R
+- quote: "Dr Black was nominated by the Crown to succeed Dr Cullen"
+- translation: —
+- edition opened: leaf 90 OCR
+- note: none.
+
+### L-V3-34
+- claim: Cullen died 5 February 1790 at his house in the Mint.
+- class: date
+- source: THO2 (1859) p. 660.
+- type: D (minute quoted)
+- quote: "departed this life at his house in the Mint on the Fifth day of February 1790, aged seventy-nine years and eleven months"
+- translation: —
+- edition opened: 05397553.5833.emory.edu OCR
+- note: birth 15 April 1710 (THO 46) gives 79 years 9 months (`ages.py`).
+
+### L-V3-35
+- claim: Montesquieu was a friend of Black's father and regretted his leaving Bordeaux.
+- class: tie (family, not a chapter tie)
+- source: FER p. 103, footnote.
+- type: D (letter quoted)
+- quote: "Je ne me fais point à l'idée de vous voir quitter Bourdeaux. Je perds le plaisir le plus agréable que j'eusse, qui étoit de vous voir souvent, et de m'oublier avec vous."
+- translation: "I cannot get used to the idea of seeing you leave Bordeaux. I lose the most agreeable pleasure I had, which was to see you often and to forget myself with you." (translation by the agent)
+- edition opened: leaf 521 IMG
+- note: date of the letter not printed.
+
+### L-V3-36
+- claim: Lavoisier wrote to Black as the man who opened the career; Black replied.
+- class: tie (pointer to chapter 7)
+- source: FER p. 106.
+- type: R (letter quoted)
+- quote: "Il est bien juste, Monsieur, que vous soyez un des premiers informés des progrès qui se font dans une carriere que vous avez ouverte, et dans laquelle nous nous regardons tous comme vos disciples."
+- translation: "It is quite right, Sir, that you should be among the first informed of the progress made in a career which you opened, and in which we all regard ourselves as your disciples." (translation by the agent)
+- edition opened: leaf 524 IMG
+- note: date of the letter not printed on the page read.
+
+### L-V3-37
+- claim: Black cited Wilcke's experiments with praise.
+- class: cross-over (judgement in print)
+- source: Lectures vol. 1, Black's text (about line 6072 of the OCR file).
+- type: R
+- quote: "the valuable experiments of Jo. Carl. Wilcke"
+- translation: —
+- edition opened: OCR
+- note: page not identified.
+
+### L-V3-38
+- claim: Fahrenheit made a mixture experiment at Boerhaave's request.
+- class: tie
+- source: Black, Lectures vol. 1, citing Boerhaave, Elementa Chemiae, exp. 20, cor. 11.
+- type: R
+- quote: "the experiment which Fahrenheit made at his desire"
+- translation: —
+- edition opened: OCR
+- note: Boerhaave's Latin to be quoted by the technical agent.
+
+### L-V3-39
+- claim: Fahrenheit set 0 by a mixture of ice, water and sal ammoniac or sea salt; 32 by ice and water; 96 by body heat.
+- class: content of a paper
+- source: Fahrenheit, Phil. Trans. 33 (1724), p. 79; first printing.
+- type: D
+- quote: "primus illorum in infima parte vel initio scalae reperitur, & commixtione glaciei, aquae, & salis Armoniaci vel etiam maritimi acquiritur; huic mixturae si thermometron imponitur, fluidum ejus usque ad gradum, qui zero notatur, descendit."
+- translation: "The first of them is found at the lowest part or beginning of the scale, and is got by a mixture of ice, water and sal ammoniac or also sea salt; if a thermometer is put in this mixture, its fluid descends to the degree marked zero." (translation by the agent)
+- edition opened: jstor-103744 PDF page 4 IMG
+- note: refutes the Danzig 1708–9 zero story as Fahrenheit's own account.
+
+### L-V3-40
+- claim: Richmann was killed on 26 July 1753 (OS) after leaving the Academy meeting.
+- class: date
+- source: "An Account of the Death of Mr. George William Richman", Phil. Trans. 49 (1755), p. 62.
+- type: D
+- quote: "He was attending the usual meeting of the Academy the 26th of July 1753, a little before noon"
+- translation: —
+- edition opened: jstor-104909 PDF page 3 IMG
+- note: NS 6 Aug. 1753 (SEC, not computed from a source).
+
+### L-V3-41
+- claim: Richmann was born 11 July 1711 at Pernau; member 1735, extraordinary professor 1741, ordinary 1745.
+- class: date
+- source: as L-V3-40, p. 69.
+- type: D
+- quote: "He was born the 11th of July, 1711, at Pernau"
+- translation: —
+- edition opened: PDF page 10 IMG
+- note: none.
+
+### L-V3-42
+- claim: Brook Taylor was born at Edmonton on 18 August 1685 and died 29 December 1731.
+- class: date
+- source: Young, life of Taylor, in Contemplatio Philosophica, 1793.
+- type: R
+- quote: "Brook Taylor was born at Edmonton, August 18, 1685"
+- translation: —
+- edition opened: OCR
+- note: "46th year of his age" does not match the dates (`ages.py`).
+
+### L-V3-43
+- claim: Black's friends included Smith, Hume, Ferguson, John Home, Carlyle, Clerk of Eldin, Hutton, Watt, Geddes.
+- class: tie
+- source: FER p. 113; ROB lxix–lxxi.
+- type: R
+- quote: quote not obtained (OCR only)
+- translation: —
+- edition opened: OCR
+- note: each pair needs its own document.
+
+### L-V3-44
+- claim: Robison agreed to edit the lectures in January 1800 and began in May 1800.
+- class: date
+- source: ROB p. x.
+- type: R
+- quote: quote not obtained (OCR only)
+- translation: —
+- edition opened: leaf 16 OCR
+- note: none.
+
+### L-V3-45
+- claim: The Lectures 1803 title page names Robison as editor "from his manuscripts".
+- class: content of a paper
+- source: title page, Lectures vol. 1, 1803.
+- type: D
+- quote: "NOW PUBLISHED FROM HIS MANUSCRIPTS, BY JOHN ROBISON, LLD."
+- translation: —
+- edition opened: b22014366_0003 leaf 7 IMG
+- note: none.
+
+### L-V3-46
+- claim: Essays and Observations vol. 2 is dated 1756 on its title page.
+- class: date
+- source: title page.
+- type: D
+- quote: "Printed by G. HAMILTON and J. BALFOUR, Printers to the University. M,DCC,LVI."
+- translation: —
+- edition opened: essaysobservatio02roya leaf 5 IMG
+- note: THO 51 says the magnesia essay was published in 1755.
+
+---
+
+## 9. Images
+
+Commons URL = `https://commons.wikimedia.org/wiki/` + file name (spaces as `_`). Reuse status = the licence on the Commons file page (API field `LicenseShortName`). "Basis" = what the identification rests on. No file downloaded except the archive.org title leaves (small).
+
+### Black
+| # | File / leaf | Date | Artist | Holder (as stated) | Reuse | Basis |
+|---|---|---|---|---|---|---|
+| 1 | Professor-joseph-black-1728-1799-chemist.jpg (also "cropped") | 1787 (Commons) | David Martin | National Galleries of Scotland | CC BY-SA 4.0 | NGS title |
+| 2 | Black Joseph.jpg (also "cropped") | engraving of 1800 | James Heath after Henry Raeburn | from Ramsay, Gases of the Atmosphere 1902 | Public domain | caption of the print. Raeburn's oil itself: not found on Commons |
+| 3 | Joseph Black. Stipple engraving by J. Heath after H. Raeburn Wellcome V0000567.jpg | — | Heath after Raeburn | Wellcome | CC BY 4.0 | Wellcome title |
+| 4 | Joseph Black plaque by James Tassie, Hunterian Museum, Glasgow.jpg | 18th c. | James Tassie (photo Stephencdickson 2018) | Hunterian | CC BY-SA 4.0 | museum label (per uploader) |
+| 5 | Medallion of Dr Joseph Black, London Science Museum.jpg | photo 2015 | — | Science Museum | CC BY-SA 4.0 | uploader |
+| 6 | Portret van Joseph Black, RP-P-1910-1162.jpg | 1779–1832 | — | Rijksmuseum | CC0 | Rijksmuseum record |
+| 7 | Portrait of Joseph Black Wellcome M0002572.jpg; L0011643.jpg; Engraving of Joseph Black Wellcome M0001321.jpg | — | — | Wellcome | CC BY 4.0 | Wellcome title |
+| 8 | Black, PA05525.jpg | — | James Posselwhite | KU Leuven | Public domain | library record |
+| 9 | Joseph Black, M. D. CIPB0758.jpg | — | — | BIU Santé | Licence Ouverte | library record |
+| 10 | Joseph Black b1728.jpg | "before 1800" (Commons; doubtful, Blackie & Son) | J. Rogers | NLM B02979 | Public domain | NLM record |
+| 11 | Joseph Black2.JPG | "circa 1750" (Commons, not tested) | unknown | from Bugge 1929 | Public domain | weak: date and identity not supported |
+| 12 | Joseph Black and James Hutton, natural philosophers, talking Wellcome V0006715.jpg | — | (Kay caricature? not stated) | Wellcome | CC BY 4.0 | Wellcome title |
+| 13 | T1- d083 - Joseph Black fait l'expérience du calorique latent.png | 1867–1891 | Figuier | — | Public domain | later imaginary scene, not a record |
+| 14 | Joseph Black's Grave, Greyfriars Kirkyard - geograph.org.uk - 1351667.jpg | photo 2009 | Kim Traynor | geograph | CC BY-SA 2.0 | uploader |
+| 15 | Joseph Black plaque, Sylvan House - geograph.org.uk - 3258090.jpg | photo 2012 | Kim Traynor | geograph | CC BY-SA 2.0 | uploader |
+| 16 | Letter to Joseph Black.pdf | 8 Mar. 1789 | Thomas Fulhame | Edinburgh University openbooks | CC BY 4.0 | library record |
+| 17 | Elements-1.jpg (Lectures, Philadelphia 1807 ed.) | 1807 | — | AIP | Public domain | record |
+| 18 | Title page, Lectures 1803 vol. 1: archive.org b22014366_0003 leaf 7 | 1803 | — | Wellcome Library scan; library stamp of a medical society, partly legible | archive.org item (no restriction flag) | IMG of the leaf |
+| 19 | Title page, Essays and Observations vol. 2: archive.org essaysobservatio02roya leaf 5 | 1756 | — | Natural History Museum Library, London | "Public domain. The BHL considers that this work is no longer under copyright protection." | IMG of the leaf |
+
+### Cullen
+| # | File | Date | Artist | Holder | Reuse | Basis |
+|---|---|---|---|---|---|---|
+| 20 | William Cochran - William Cullen, 1710 - 1790. Chemist and physician - PG 1479 - National Galleries of Scotland.jpg | 1768 | William Cochran | NGS PG 1479 | Public domain | NGS record |
+| 21 | William Cochran (1738-1785) (style of) - William Cullen ... GLAHA-44194 - Hunterian Museum and Art Gallery.jpg | 1760s | style of Cochran | Hunterian | Public domain | Art UK |
+| 22 | WilliamCullenportrait.jpg | 1776 | David Martin | NGS | Public domain | NGS |
+| 23 | William Cullen. Mezzotint by V. Green, 1772, after W. Cochra Wellcome V0001369.jpg | 1772 | Valentine Green after Cochran | Wellcome | CC BY 4.0 | Wellcome |
+| 24 | William Cullen. Stipple engraving by F. Holl after D. Martin Wellcome V0001371.jpg | — | Holl after Martin | Wellcome | CC BY 4.0 | Wellcome |
+| 25 | Cameo of William Cullen, 1786, SNPG.JPG | 1786 (photo 2014) | (Tassie? not stated) | SNPG | CC BY-SA 4.0 | uploader |
+| 26 | William Cullen.jpg | 18th c. | unknown | University of Glasgow story UGSP00091 | Public domain | university record |
+| 27 | Cullen William.jpg | 1834 | Pettigrew, Medical Portrait Gallery | — | Public domain | book |
+| — | William Cullen (?). Oil painting. Wellcome M0006600.jpg | — | — | Wellcome | CC BY 4.0 | identity doubted by holder: do not use |
+
+### Robison, Irvine
+| 28 | John Robison.png | c. 1798 | Henry Raeburn | source 1st-art-gallery.com | Public domain | weak (dealer site); holder not stated |
+| 29 | John Robison. Stipple engraving by Mackenzie after J. Tassie Wellcome V0005048.jpg | — | Mackenzie after Tassie | Wellcome | CC BY 4.0 | Wellcome |
+| 30 | John Robison. Photograph by Drummond & Young after a paintin Wellcome V0027088.jpg | — | — | Wellcome | CC BY 4.0 | Wellcome |
+| — | Irvine: no portrait found. |
+
+### Fahrenheit
+| 31 | Thermometer by D.G. Fahrenheit (5192214397).jpg | photo 2010 | tacowitte (Flickr) | (museum not stated; Boerhaave Museum likely, not tested) | CC BY 2.0 | Flickr title |
+| 32 | Boerhaave Leiden original (by) Fahrenheit thermometers (5068844813).jpg | photo 2010 | Rob Koopman | Museum Boerhaave (per title) | CC BY-SA 2.0 | Flickr title |
+| 33 | Gedenksteen D.G. Fahrenheit, Kloosterkerk, Den Haag.jpg | photo 2023 | Dqfn13 | — | CC BY-SA 4.0 | uploader |
+| 34 | Daniel Gabriel Fahrenheit, place of burial.jpg | photo 2008 | Donarreiskoffer | — | CC BY-SA 3.0 | uploader |
+| 35 | Gabriel Fahrenheit last will signature (The Hague, 11 September 1736).png | 1736 | Fahrenheit | from van Zuiden, Het Testament | CC BY 3.0 | source book |
+| 36 | DanzigFahrenheitDenkmal.JPG | photo 2015 | Joergsam | — | CC BY-SA 4.0 | uploader |
+| — | Fahrenheit small.jpg (portrait) | "XVII–XVIII c." | anonymous | from nndb.com | Public domain | **no authentic portrait known (not tested)**: do not use without a holder |
+
+### Boerhaave
+| 37 | Arent de Gelder - Portrait of Herman Boerhaave (1688-1738) - 757 - Mauritshuis.jpg | c. 1722 | Arent de Gelder | Mauritshuis 757 | Public domain | museum record |
+| 38 | H. Boerhaave, PA00471.jpg | — | Cornelis Troost | KU Leuven | Public domain | library record |
+| 39 | Portret van Hermannus Boerhaave, hoogleraar Geneeskunde te Leiden Icones 127.tiff | — | — | Leiden University Library | CC BY 4.0 | library |
+| 40 | Portrait of Hermann Boerhaave Wellcome M0002614.jpg (and L0005482, L0007492, L0012411, M0006617) | — | — | Wellcome | CC BY 4.0 | Wellcome |
+
+### Richmann
+| 41 | Mort du Richmann.png | 1863 | unknown engraver | from Figuier, Les Grandes Inventions, p. 292 | Public domain | book (later imaginary scene) |
+| 42 | Richmanns Tod 1753.jpg | not stated | not stated | not stated | Public domain | **no source given**: weak |
+| — | Portrait of Richmann: not found. |
+
+### Bernoulli
+| 43 | Porträt des Daniel Bernoulli.jpg | c. 1720–1725 | attributed to Johann Rudolf Huber | (not read) | Public domain | Commons attribution |
+| 44 | Daniel Bernoulli by Grooth.jpg | 1790 (Commons) | Johann Nikolaus Grooth | artnet (sale) | Public domain | dealer record |
+| 45 | Portret van Daniel Bernoulli, RP-P-1908-3249.jpg | 1744 | — | Rijksmuseum | CC0 | museum |
+| 46 | Daniel Bernoulli 001.jpg | 18th c. | J. J. Haid after J. R. Huber | — | Public domain | print caption |
+| 47 | ETH-BIB-Bernoulli, Daniel (1700-1782)-Portrait-Portr 10971.jpg | c. 1750 | unknown | ETH-Bibliothek | Public domain | library |
+| 48 | Title page, Hydrodynamica 1738: archive.org bub_gb_VP5xrx373N4C leaf 3 | 1738 | vignette signed (illegible) | National Central Library of Florence (Google scan) | not stated in metadata | IMG of leaf |
+
+### Taylor, Martine, Wilcke
+| 49 | Taylor Brook Goupy NPG.jpg | 1720 | Louis Goupy | National Portrait Gallery, London | Public domain | NPG |
+| 50 | Hans Hysing (attributed to studio of) - Brook Taylor (1685–1731) - RS.9685 - Royal Society.jpg | — | studio of Hysing | Royal Society | (not read) | Art UK |
+| 51 | Brook Taylor. Line engraving after R. Earlom. Wellcome V0005740.jpg | (1793, frontispiece of Contemplatio?) | after Earlom | Wellcome | CC BY 4.0 | Wellcome |
+| 52 | Essays and observations on the construction and graduation of thermometers ... (IA b28766088).pdf (Martine) | (1772 or 1792 ed.) | — | Wellcome via IA | Public domain | IA record |
+| — | Martine portrait: not found. |
+| 53 | Johan Carl Wilcke.jpg | 1847 lithograph | unknown | from "Porträtter af namnkunniga svenske Män" | Public domain | book (200 px only) |
+
+### Brief persons
+| 54 | Stephen Hales Mezzotint.jpg | 1759 | James McArdell after Thomas Hudson | NPG mw36766 | Public domain | NPG |
+| 55 | Georg Wolfgang Krafft (1701–1754).jpg | 1746 | Wolfgang Dietrich Majer | (book by Seidl et al.) | Public domain | book |
+| 56 | Portret van Georg Wolfgang Krafft, RP-P-1918-657.jpg | 1747 | — | Rijksmuseum | CC0 | museum |
+| 57 | Réaumur.jpg | 18th c. | Johann Martin Bernigeroth | Smithsonian Libraries | Public domain | library |
+| 58 | Portrait of R.A.F. de Reaumur by Tardieu after Belle Wellcome L0008032.jpg | — | Tardieu after Belle | Wellcome | CC BY 4.0 | Wellcome |
+| 59 | Anders Celsius.jpg | 1700–1766 | Olof Arenius | (not read) | Public domain | Commons |
+| 60 | Portret van Anders Celsius, RP-P-1909-20.jpg | 1794–1825 | — | Rijksmuseum | CC0 | museum |
+
+### Places
+| 61 | Glasgow - 'The Prospect of ye Town of Glasgow from ye South' (5372742532).jpg | print date not read (Slezer type title) | — | National Library of Scotland (Flickr) | "No restrictions" | NLS title |
+| 62 | 1832 S.D.U.K. Map of Bordeaux | 1832 | SDUK | Geographicus | Public domain | map title (later than the chapter) |
+| — | Belfast 18th-century view; Edinburgh Old College 18th century; Leiden botanic garden engraving; Kunstkamera 18th-century engraving; Slezer's College of Glasgow plate: **not found** (searches returned modern photos or nothing; one query failed with HTTP 429). |
+
+---
+
+## 10. Usual stories tested
+
+| Story | Result | Evidence |
+|---|---|---|
+| "Black died holding a cup of milk without spilling it" | **Supported by documents of 1801 and 1803 (type R)**; not refuted. The date of the story in the plan (6 Dec.) is wrong: 26 Nov. 1799 | L-V3-1, L-V3-2 (IMG) |
+| "Black gave Watt the idea of the separate condenser" | **Not supported.** Black claims he suggested the improvements (ROB 184, IMG); Watt denies it in 1814 (OCR) and credits Black only with knowledge that "conduced" to progress | L-V3-22, L-V3-23 |
+| "Black lent Watt money" | **No document found** in ROB, FER, THO, WAT, PLA. Robinson and McKie 1970 not opened (copyright) | — |
+| "Fahrenheit took his zero from the coldest day of 1708–9 in Danzig" | **Not supported** by Fahrenheit's 1724 text, which gives a salt-ice-water mixture | L-V3-39 (IMG) |
+| "Richmann was the first man killed by an electrical experiment" | **Not supported by a document.** The 1755 account makes no such claim. The claim is a historian's ranking (SEC: Wikipedia, "appears to be the first") | L-V3-40 |
+| "Black entered Glasgow in 1744" (plan) | **Not supported.** 1746 | L-V3-5 |
+
+---
+
+## 11. Not found
+
+- Black's day of birth; the 1780 letter of Black to Watt; any loan of Black to Watt; Black's executors.
+- Irvine: a life in a document of the time; his birth and death in a document (SEC only).
+- Lavoisier's and Black's letter dates (FER pages read do not print them).
+- Boerhaave's Latin text on Fahrenheit's mixtures (left to the technical agent).
+- Portraits: Irvine, Martine, Richmann; authentic Fahrenheit portrait; Raeburn's oil of Black (only the Heath engraving).
+- Place views: Belfast, Edinburgh Old College, Leiden garden, Kunstkamera, Slezer's college plate.
+- Condorcet's éloge of Bernoulli; Martine's 1740 Essays (not opened); Wilcke's 1772 paper; Celsius 1742.
+- THO p. 58 letter dated "January 1745" by the OCR (probably 1755): not checked.
+
+---
+
+## 12. Sites and tools
+
+- archive.org (curl): metadata, djvu text, page leaves: worked. `_w600` returned empty files for some leaves; `_w1000` worked.
+- archive.org JSTOR early journal items: `_djvu.txt` for jstor-103744 returned an HTML page, not text. Fix: PDF + PyMuPDF (`render.py`) and its text layer.
+- Wikimedia Commons API (urllib, User-Agent "research-script/1.0"): worked; repeated HTTP 429 (rate limit). Retries in `commons.py`; one place query failed after retries.
+- Exa web_fetch: worked for Wikipedia pages (SEC). `en.wikipedia.org/wiki/Georg_Wolfgang_Krafft`: CRAWL_NOT_FOUND.
+- Scripts (scratch folder): `dl.py`, `srch.py`, `commons.py`, `render.py`, `ages.py` (ages at death with dates; uses `fractions.Fraction` for the chalk loss 41/100).
+- Python check results (`ages.py`): Cullen 79 y 9 m (printed 79 y 11 m); Taylor 46 y 4 m (printed "46th year"); Richmann 42 y 0 m; Black's "seventy-first year" needs birth after 26 Nov. 1728.
+
+
+## BRIEFS of the chapter 3 step 6 agents
+
+### BRIEF-common.md
+
+# Common brief for the step 6 agents (chapter 3, "The degree and the quantity of heat", 1701 to 1803)
+
+## The book
+
+One book on the history and the science of heat, steam and atoms, from 1662 to 1911. It has two threads in the same sections:
+- a documented history of the persons (lives, joint work, letters, quarrels);
+- a post-graduate textbook that proves each result in full, each step, from the original publications. An experimental result is not a proof: it gets the measurement equation, the data, the inference and the uncertainty, with the label "measured finding".
+
+A relation between two persons is shown only when a document shows that the two persons acted on each other. A citation is never a relation.
+
+## The chapter that this step prepares
+
+Chapter 3, "The degree and the quantity of heat" (order key 1756; also 1701, 1702, 1723, 1724, 1727, 1732, 1738, 1740, 1750, 1757, 1762, 1765, 1770, 1772, 1780, 1803). Question: what does a thermometer measure, and is it the same thing as the quantity of heat?
+- Core person: Joseph Black. Supporting: Fahrenheit, Boerhaave, Brook Taylor, George Martine, Richmann, Daniel Bernoulli, William Cullen, Newton, William Irvine, John Robison, Johan Carl Wilcke. Brief: Stephen Hales, Georg Wolfgang Krafft, Réaumur, Celsius. Visitor: James Watt (tie with Black; Watt's home chapter is 4).
+- Main results: (1) Fixed air by the balance, Black 1756 ("Experiments upon Magnesia alba, Quick-lime, and some other Alcaline Substances", Essays and Observations, Physical and Literary, vol. 2, Edinburgh 1756) [measured finding: the weights before and after]. (2) Latent heat of fusion and of steam; work about 1757 to 1764, dates from the editor Robison in 1803 (type R) and from Black's letter to Watt of 1780; first print 1770, not by Black [measured finding and derivation]. (3) Capacity for heat [definition of the time]. Black printed nothing on heat himself (flag): the source is the Lectures on the Elements of Chemistry, edited by John Robison, Edinburgh 1803, 2 vols.
+- Inputs, parallels, tests: Newton's scale of degrees of heat and his cooling rule (Phil. Trans. 1701, anonymous, "Scala graduum caloris"); Amontons's air thermometer (Mém. Acad. 1702); Brook Taylor's method of mixtures (Phil. Trans. 1723); Fahrenheit's thermometer (Phil. Trans. 1724) and the mixture of mercury and water reported in Boerhaave, Elementa Chemiae (1732); Martine's heating and cooling rates (Essays, 1740); Richmann's mixture formula (Novi Commentarii Petropolitani, vol. 1, 1750), which Black's result limits; Cullen's cold by evaporation (Essays and Observations, vol. 2, 1756); Daniel Bernoulli's derivation of the gas law from moving particles (Hydrodynamica, 1738, Sectio X, pp. 200 to 204), placed here by its date; Cavendish's paper on heat (written about 1765? printed 1921 in his Scientific Papers, vol. 2); Wilcke's independent latent heat (Kongl. Vetenskaps Academiens Handlingar, 1772); Irvine's doctrine of capacity (printed 1805).
+- The chapter takes from chapter 1: Boyle's law and the spring of the air; the air pump. From chapter 2: Amontons (1699, 1702 as input), the steam engine and its fuel cost, Desaguliers and Beighton's steam volume (13,338 against 2,669), the open question "how much heat does a volume of steam need?".
+- The chapter gives: latent heat (to chapter 4, Watt); fixed air and the balance (to chapter 5); capacity for heat (to chapter 7, Lavoisier and Laplace); Bernoulli's model (to chapter 20).
+
+**No chapter text is written in this step.** This step opens the sources in full and makes working records. A later step writes the chapter from your report with no second look at the pages. Thus your report must hold each table, each number and each quote that the chapter can need.
+
+## Labels (one legend for all agents; put one label on each item)
+
+- `IMG` = you compared the item with the page image, word for word or symbol for symbol.
+- `OCR` = you read it in the machine-read text of a scan. Not compared with the image.
+- `REC` = catalogue or bibliography record only.
+- `NO` = not opened. Recollection.
+- `SEC` = extract of a secondary page (search tool). Not IMG and not OCR.
+- Also say which printing you opened: `first printing` or `reprint (year, editor)`. A claim about 1673 to 1759 needs the first printing when it exists. Quote Papin 1690 from the Latin of the Acta Eruditorum, not from the French of 1695 or from a later translation. The Oeuvres complètes of Huygens (1888 to 1950) and Gerland's edition of the letters of Leibniz and Huygens with Papin (Berlin 1881) are later editions of documents of the time: name the edition.
+
+## Traps of 1700 to 1805 (each can make a number or a date wrong)
+
+- **Units and scales. Record each unit and each thermometer scale as the source defines it. Make no conversion from recollection.** When you need a conversion, give its source and page, or write "conversion not found". Expect: Fahrenheit degrees (and Fahrenheit's own fixed points of 1724, which are not the later 32 and 212), Newton's scale of 1701 (0 at melting snow, 12 at body heat), Réaumur, Celsius (in 1742 his scale ran from 100 at freezing to 0 at boiling), Delisle, the "degrees" of Martine; Troy and avoirdupois pounds, ounces, drachms, scruples, grains (Black's balance is in grains: say which); Scots, Paris and English measures; Swedish measures (Wilcke).
+- **Calendars.** Britain used the Julian calendar (Old Style) until September 1752, with the legal year from 25 March. Russia (Richmann, St Petersburg) used the Julian calendar. Record each date as printed, with "OS", "NS" or "style not known". A volume of a journal often carries a year that is not the year of printing: record the two.
+- **Dates of Black's work.** Black printed nothing on heat. Each date of his heat work comes from a later document (Robison 1803 in his preface and notes; Black's letter to Watt of 1780; the Glasgow and Edinburgh lecture notes taken by students; the 1770 "Enquiry into the general effects of heat"). Give each date with its source and its type (D or R). Do not repeat a date from a modern book as a fact.
+- **Long s.** The OCR reads "ſ" as "f". Search with the two forms. Quote with modern "s" but keep the original spelling otherwise.
+- **Latin, French, German, Swedish.** Quote in the original language and give a translation with the mark "translation by the agent".
+
+## Rules
+
+1. **Try to refute.** For each usual statement, test it at the page. "Not found" is an acceptable answer. A wrong entry has a higher cost than an empty entry.
+2. **Invent nothing.** No page number, date, equation, number or quote from a guess. A missing item is written "not found".
+3. **Copy each table and equation from the page image, not from the OCR.** The OCR damages numbers and fractions. Define each symbol on its first use.
+4. **A quote is word for word, in the original language, from the page image.** Join words that a line break divides. Mark italics with `*...*`. A paraphrase is never in quotation marks. Each quote that is not English gets an English translation with the mark "translation by the agent", or with the name of the translator.
+5. **Compute each number again** with Python (exact fractions with `fractions.Fraction`) where the source gives the inputs. Report the printed value, your value, and the inputs with their pages. Save each script in your scratch folder and list it in your report.
+6. A search extract (the snippet of a search engine) is not `IMG` and not `OCR`.
+7. Do not put a name, an e-mail address or a project name of the user into a request to an outside service.
+8. Write your full report to the file named in your task, with the Write tool. Markdown. Rows and short lines, no long prose. Save the file early and save it again as you go (put `STATUS: PARTIAL` at the top until the end, then `STATUS: COMPLETE`). Then verify that the file exists.
+9. Your final message is a summary of 400 words or less: the counts, the flags, the items not found, the sites and tools that failed, and the path and size of the report file. Do not repeat the full report.
+10. Edit no other project file. Put downloads (text files, page images, scripts) in the scratch folder named in your task, not in the project folder.
+
+## Access route (tested on 2026-12-09)
+
+- archive.org opens with `curl`. Text: `https://archive.org/download/ID/ID_djvu.txt`. Page image: `https://archive.org/download/ID/page/leafN_w1000.jpg` (or `/page/nN_w1000.jpg`), then the Read tool on the saved image. `_w1300` gave two truncated images; if an image is truncated, use `_w1000` or no size suffix.
+- Find the leaf of a printed page from `ID_page_numbers.json`, or from `ID_hocr_pageindex.json.gz` and `ID_hocr_searchtext.txt.gz`. For some items the true leaf is the index plus 1. **Test the leaf rule of each item on one known page before you rely on it.** Two earlier agents disagreed on `leafN` against `nN`.
+- Scans for chapter 3: none tested yet. Find each with the advanced search below and check its metadata. Known candidates (claims, not checked): Black, Lectures on the Elements of Chemistry (Edinburgh 1803), archive.org items such as `lecturesonelemen01blac` (vol. 1) and `lecturesonelemen02blac`; Essays and Observations, Physical and Literary (Edinburgh), vol. 2 (1756); Philosophical Transactions volumes on JSTOR early journal content (archive.org items `jstor-NNNNNN`); Boerhaave, Elementa Chemiae (Leiden 1732) and its English translation by Shaw (1741) or Dallowe (1735); Bernoulli, Hydrodynamica (Strasbourg 1738); Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae; The Scientific Papers of the Honourable Henry Cavendish, vol. 2 (Cambridge 1921).
+- Earlier agents found the chapter 2 items: Amontons 1702 in `histoiredelacad02laca` (Mém. 1702, from p. 155); Desaguliers 1744 in `courseofexperime00john_0`. The chapter 2 text and notes (`ch02/chapter02.md`, notes `[^2k-n]`) give the leaf rules found for these.
+- Full-text search of archive.org: `https://archive.org/services/search/beta/page_production/?service_backend=fts&...` worked with `curl` in step 5.
+- Find an item: `https://archive.org/advancedsearch.php?q=title:(...) AND year:YYYY&fl[]=identifier&fl[]=title&fl[]=year&rows=50&output=json`. Check `https://archive.org/metadata/ID`: `access-restricted-item` must not be `true`.
+- e-rara.ch answered HTTP 200 in step 5 (record only). e-rara offers IIIF: find the manifest from the record page and test one page image.
+- Gallica images open with curl on `openapi.bnf.fr` (`https://openapi.bnf.fr/iiif/image/v3/ark:/12148/ARK/fN/full/1000,/0/default.jpg`; manifest `https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/ARK/manifest.json`). Gallica text mode, HathiTrust page text and DBNL open with the Exa fetch tool only (load it with ToolSearch: `select:mcp__claude_ai_Exa__web_fetch_exa,mcp__claude_ai_Exa__web_search_exa`).
+- Refused `curl` in step 5 (HTTP 403): Gallica pages, BHL, HathiTrust, royalsocietypublishing.org, EEBO-TCP (quod.lib.umich.edu), DBNL, Wiley, Google Books. Modern editions in copyright (for example Rolt and Allen on Newcomen, 1977; the Newcomen Society Transactions after about 1930) are closed: record "closed" and go on.
+- The Read tool cannot open a PDF page here. PyMuPDF (`import fitz`) renders a PDF page to an image. PIL crops and enlarges an image.
+- Run Python as `python -X utf8 -I`. This machine is Windows with Git Bash; process starts are slow, so make one script for many downloads, not one call for each file.
+
+## Format of a ledger row (one block for each claim about the past)
+
+```
+### L-<your prefix><n>
+- claim: one sentence.
+- class: act | date | tie | motive | quote | content of a paper | cross-over
+- source: author, title in the original language, journal or book, volume, year, page or date of the letter; first printing or reprint.
+- type: D (document of the time) | R (later recollection) | H (historian's argument)
+- quote: "…" (original language, word for word)
+- translation: "…" (translation by the agent | name of the translator)
+- edition opened: URL, leaf, label IMG | OCR | REC | NO
+- note: a competing account, or an inference (example: a year that the entry does not print), or "none".
+```
+
+A tie claim and a motive claim are not valid without the quote. If you have no quote, write the row and put "quote not obtained".
+
+## The three classes that join two persons
+
+| Class | Definition |
+|---|---|
+| Tie | The two persons act on each other: teaching, employment, money, joint work, a visit, letters, a quarrel in person. A dispute in print is a tie only if it goes in the two directions: A writes against B by name, and B answers in a document. |
+| Judgement in print | A writes about the work of B by name. B does not answer, or no answer was found. |
+| Use of work | A uses a paper, a table or a machine of B. |
+
+When a source names a person, say which class the passage is. Do not present a use of work as a tie.
+
+
+### BRIEF-paper.md
+
+# Brief for the three paper agents (chapter 3) (read BRIEF-common.md first)
+
+## Task
+
+Open the papers of your task in full. Read each page image of the main paper (not only the OCR). Make a record from which a later step can write the complete derivation, with page numbers, and with no second look at the pages.
+
+## Report, in this order
+
+**1. Summary for the main agent (600 words or less).** The sequence of the argument of each paper in 10 to 20 lines with page ranges. Then the flags: each place where the paper differs from the usual statement, from the inventory rows in your task, or from the chapter plan.
+
+**2. Head of each paper.** Title in the original language; journal, volume, number, pages (first and last, seen on the images); date read and date printed, each with the place where the paper states it; the scan URL; the rule from printed page to leaf, with the page on which you tested it.
+
+**3. Symbol table of each paper.** Symbol, meaning in the words of the paper, unit, page of first use.
+
+**4. Page map.** One block for each page or for each two pages:
+```
+p. 372 (leaf N) IMG
+- does: what the author does on this page, in one or two lines.
+- eq. (n): LaTeX, as printed. Symbols that are new on this page.
+- step: how this equation follows from the earlier ones (your own check of the algebra). Write "follows" or name what is missing.
+- assumption: each assumption that the author states or uses.
+- gap: a step that does not follow, an assumption that is not stated, or a datum with no source.
+- number: the printed value; the inputs with their source and page; your computed value.
+- names: each person named on the page, what the author says, and the class (tie, judgement in print, use of work).
+```
+Leave out a line that is empty for a page. Keep the equation numbers of the paper. If the paper has no number for an equation, give it a label of your own of the form `[p372-a]`.
+
+**5. Chain of each main result.** For each main result in your task: the list of steps from the first assumption to the result, each with its equation label and page. Mark each gap. Say whether the original argument is complete at the level "each step can be checked by a reader with PhD-level mathematics". If it is not, say what a modern proof must add (one or two lines; do not write the modern proof).
+
+**6. Inputs from other persons.** Each result, datum or table that the paper takes from a different author: what, from whom, the citation as the paper prints it, the page. Where your task asks for it, open the cited page and confirm the datum (label it).
+
+**7. Ledger rows** (format in BRIEF-common.md). One row for each claim about the past that the paper itself supports: the date of reading, each credit to a different person, each letter that a footnote reports, each statement of the author about his own earlier view or about the time of his work. Give the quote for each one.
+
+**8. Proposals for episodes (short).** One to three. Each one: situation (a dated act with its source), work (the result and its page range), consequence (the next dated act with its source). Use only acts that you saw in a document. No motive and no cause without a document.
+
+**9. Not found, not legible.** Each item that you searched and did not find; each page or formula that you could not read.
+
+**10. Sites and tools.** What opened, what refused.
+
+
+## Extra rules for chapter 3
+
+Chapter 3 has three kinds of result. Treat each kind by its rule.
+
+**A. A measured finding** (Black 1756 weights; Black's ice and steam experiments in the Lectures 1803; Fahrenheit and Boerhaave's mixtures; Martine's rates; Richmann's mixture tests; Cullen's evaporation; Wilcke 1772; Cavendish). The book gives four items: the measurement equation, the data from the original print, the inference, the uncertainty. Thus:
+- Record each datum as printed (weights, temperatures, times, quantities), with its unit and scale, and who measured it and when (single observation, mean, round figure, a report of another person).
+- Transcribe each table in full from the page image (every row, the column heads word for word), and verify each row by its own arithmetic.
+- Give the measurement equation in the author's variables (in words and in LaTeX), and the modern form next to it. Recompute each derived number (for Black: the heat of fusion of ice in degrees of Fahrenheit's scale from the warming of water and of ice; the latent heat of steam from the boiling times) with Python, exact fractions.
+
+**B. A model of the time with a calculation or a derivation** (Richmann's mixture rule; Taylor's rule; Newton's cooling rule and scale; Bernoulli 1738; Black's capacity argument). The book gives the author's argument step by step, with each gap named, and then a modern proof. Record each premise in the author's words (quote, page), each step, and each assumption that is not stated.
+
+**C. A definition of the time** (Black's "capacity for heat", "latent heat"; the distinction of "quantity" and "intensity" of heat). Quote the definition word for word with its page, and say who first printed the word and where, if the source shows it.
+
+
+### TASK-black.md
+
+# Task of agent `s6-black` (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch03/ch03-black.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/992101074435/scratchpad/s6/black/`
+Prefix of your ledger rows: `B3-` (example: `L-B3-1`).
+
+Your sources are Black's own work and the prints that carry it. Rule A of BRIEF-paper.md for each measurement; rule C for each definition; rule B for the capacity argument.
+
+## Sources
+
+1. **Black 1756.** "Experiments upon Magnesia alba, Quick-lime, and some other Alcaline Substances", Essays and Observations, Physical and Literary, read before a Society in Edinburgh, vol. 2 (Edinburgh 1756), pp. 157 to 225 (claim; confirm). Read it in full on the images. Record: each weighing (the weights of magnesia before and after calcination, the loss, the weights of the salts, the "fixed air"), with the unit (grains? drachms? ounces? which pound?), each table in full, and the inference that the loss of weight is air "fixed" in the body. Recompute each balance. Quote p. 176 (step 5 IMG claim) and the passages that name Hales and other persons (class). Also the date read (if printed) and Black's Latin thesis of 1754 "De humore acido a cibis orto, et magnesia alba" (REC or OCR; only head and the claim that it holds the first weighings).
+2. **Black, Lectures on the Elements of Chemistry**, ed. John Robison, Edinburgh 1803, 2 vols. Vol. 1: Robison's preface and notes (each date he gives for Black's heat work and its source; Robison's claims of priority against Wilcke, De Luc, Irvine, Crawford); the lectures on heat: the thermometer and what it measures; the "quantity" against the "intensity" of heat; the method of mixtures and its failure for unlike bodies (mercury and water after Fahrenheit and Boerhaave); "capacity for heat"; the melting of ice (the experiment with a ball of ice and a ball of water warming in a room; the experiment of mixing ice and warm water); the boiling of water (the times to heat to boiling and to boil away; the number for the latent heat of steam); the name "latent heat". Transcribe each number and table from the page images (vol. 1 pp. 122 and 123 were IMG in step 5: start there). Recompute the latent heat of fusion and of steam from Black's own numbers, in his degrees, with Python. Record which numbers Robison says came from whom (Black, Irvine, Watt).
+3. **Black to Watt, Edinburgh, 15 March 1780**, printed in Muirhead, Origin and Progress of the Mechanical Inventions of James Watt (London 1854), vol. 2, pp. 118 to 120 (step 5 IMG: archive.org `india.history.resource.111621`, leaf 152). Copy the letter in full from the images. Record each date and each claim about latent heat and about Watt's experiments.
+4. **An Enquiry into the General Effects of Heat; with Observations on the Theories of Mixture** (London 1770; anonymous; author said to be ... ; test it). The first print of latent heat, not by Black. Find the scan; record the author attribution (with source), what it states about Black (quotes), its numbers.
+5. **Wilcke 1772.** Johan Carl Wilcke, "Om snöets kyla vid smältningen" (Kongl. Vetenskaps Academiens Handlingar, vol. 33, 1772; title and pages to confirm). The independent finding of the heat of fusion. Record the experiment, numbers (in his scale), the result and any name of Black (class). If the Swedish scan is not found, use a German translation (Der Königl. Schwedischen Akademie der Wissenschaften Abhandlungen) and name it.
+6. **Irvine** (input only): William Irvine and William Irvine jr., Essays, chiefly on Chemical Subjects (London 1805): the doctrine of capacity and the absolute zero computed from it, only the pages that state it and its numbers.
+
+## Step 5 rows to test (CHAPTER-LIST.md chapter 3; text in EVIDENCE.md REPORT 4.8, from line 4380; Black section from line 4630)
+
+A:Black:P2.R1-R2, A:Black:P3.R1, A:Black:P4.R1, A:Black:P5.R1-R5, A:Black:P6.R1. Each is a claim of one agent: test it at the page.
+
+## Extra items for your report
+
+- The chain of the latent heat argument as Black (via Robison) gives it: premise, experiment, datum, inference, with pages; where it needs an assumption (heat is conserved in mixing; the heat gained in the room is in proportion to time), name it.
+- The chain of the capacity argument: why equal masses of mercury and water at different temperatures do not mix to the mean; what Black concludes; what Richmann's rule would predict (the other agent reads Richmann; give only Black's words on mixtures).
+- Every date of Black's heat work with its source and type (D or R), as a table.
+
+
+### TASK-thermo.md
+
+# Task of agent `s6-thermo` (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch03/ch03-thermo.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/992101074435/scratchpad/s6/thermo/`
+Prefix of your ledger rows: `M3-` (example: `L-M3-1`).
+
+Your sources are the thermometers and the method of mixtures before Black, 1701 to 1756. Rule B of BRIEF-paper.md for each rule or model; rule A for each table of measurements.
+
+## Sources
+
+1. **Newton 1701**, "Scala graduum caloris. Calorum descriptiones & signa", Philosophical Transactions vol. 22, no. 270 (1701), pp. 824 to 829 (anonymous; claim). Record the scale in full (each degree and its description, the linseed-oil thermometer, the fixed points), and the cooling rule: the sentence that says the heat lost in equal times is in proportion to the excess of heat (quote, page), and how Newton uses it to find the higher degrees (the iron bar). Recompute the table where it is a geometric series. Also the attribution to Newton (on what document it rests).
+2. **Amontons 1702/1703**: only the air thermometer of constant volume and its scale, and any later memoir (1703) on the "extrême froid" (the limit where the spring of the air is nothing). The chapter 2 agent recorded Mém. Acad. 1702, p. 155 ff. in `histoiredelacad02laca` ("environ le tiers"): reuse it, and read the rest that is about the thermometer. Recompute any extrapolation to zero spring.
+3. **Fahrenheit 1724**, Philosophical Transactions vol. 33 (1724): "Experimenta & observationes de congelatione aquae in vacuo factae"; "Experimenta circa gradum caloris liquorum nonnullorum ebullientium"; "Materiarum quarundam gravitates specificae"; "Barometri novi descriptio". Record the fixed points as he defines them, the boiling points table in full, and the supercooled water.
+4. **Boerhaave, Elementa Chemiae** (Leiden 1732), vol. 1, the chapter "De igne": the experiments of mixing water and mercury made by Fahrenheit at his request (the numbers; the conclusion that fire is distributed by volume, not by weight), and every passage that names Fahrenheit (class: tie?). Use the Latin first printing; name any English translation you also open (Dallowe 1735, Shaw 1741).
+5. **Brook Taylor 1723**, "An Account of an Experiment, for the Discovery of the Proportion of Heat in Liquors at Different Degrees of Heat" (or similar title), Phil. Trans. vol. 32 (1723), p. 291 (claim). Record the experiment of mixing hot and cold water, the linseed-oil thermometer readings, and the rule as stated. Recompute.
+6. **George Martine, Essays Medical and Philosophical** (London 1740), the essays on thermometers and on the heating and cooling of bodies: the experiments with water and mercury in equal vessels (times to heat and to cool), the tables in full, the conclusion. Recompute.
+7. **Georg Wilhelm Richmann 1750**, "De quantitate caloris, quae post miscelam fluidorum, certo gradu calidorum, oriri debet, cogitationes" (Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae, vol. 1, for 1747 and 1748, printed 1750), pp. 152 ff. (claim). Record the derivation of the mixture rule step by step (weighted mean by mass), the tests, and any second paper of Richmann on cooling or on the heat of the vessel. Recompute.
+8. **William Cullen 1756**, "Of the Cold produced by evaporating Fluids, and of some other means of producing Cold", Essays and Observations, Physical and Literary, vol. 2 (Edinburgh 1756), pp. 145 ff. (claim). Record each experiment (ether, the air pump), the thermometer readings, the names (Black? class).
+9. **Brief items** (head, one quote, the date, or REC): Réaumur 1730 (Mém. Acad. 1730, his thermometer of spirit of wine); Celsius 1742 (Kongl. Svenska Vetenskaps Academiens Handlingar, vol. 3: the 100-degree scale with 0 at boiling); Krafft (Commentarii Petropolitani, on mixtures or cooling, about 1744 to 1750: test).
+
+## Step 5 rows to test (text in EVIDENCE.md REPORT 4.8, from line 4380, section H "the hole 1712 to 1760" and T2)
+
+A:T2:P17.R1-R2, A:T2:P18.R1, A:H:P1.R1, A:H:P2.R1, A:H:P3.R1, A:H:P4.R1, A:H:P5.R1-R2, A:H:P6.R1, A:H:P7.R1, A:H:P8.R1-R3, A:H:P9.R1, A:H:P10.R1-R2, A:H:P11.R1, A:H:P12.R1. Read each row first; some may belong to the other agent (Bernoulli, Hales): say so and skip.
+
+## Extra items for your report
+
+- A table of all thermometer scales of 1701 to 1756 met in the sources: fixed points as printed, the liquid, the maker, the page.
+- For each mixture experiment of the sources: masses (or volumes), initial readings, final reading, and the prediction of the weighted mean by mass and by volume. This table is the evidence that Black's capacity answers.
+
+
+### TASK-bernoulli.md
+
+# Task of agent `s6-bernoulli` (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch03/ch03-bernoulli.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/992101074435/scratchpad/s6/bernoulli/`
+Prefix of your ledger rows: `N3-` (example: `L-N3-1`).
+
+## Sources
+
+1. **Daniel Bernoulli, Hydrodynamica, sive de viribus et motibus fluidorum commentarii** (Strasbourg 1738), Sectio decima, "De affectionibus atque motibus fluidorum elasticorum, praecipue autem aeris", §§ 1 to about 20, pp. 200 to 204 and on (step 5: OCR only). Read each page on the image. Rule B: record the model (a cylinder with a piston, particles in rapid motion), each step of the derivation of the "vis elastica" in proportion to the density (Boyle's law), the correction for the size of the particles (the factor with the "distance" of the particles), the step to the effect of heat (the square of the speed), the comparison with Amontons's data (which numbers?), and every name (Boyle? Mariotte? Amontons? class). Copy every equation as printed and in modern form; check every step with SymPy. Name each gap (for example: the impacts counted per unit time; the speeds all equal; the finite size correction). This model is "placed here by its date"; the full kinetic theory is chapter 20.
+2. **Henry Cavendish on heat.** The Scientific Papers of the Honourable Henry Cavendish, vol. 2, Chemical and Dynamical (Cambridge 1921), the papers on heat ("Experiments on heat" or similar; written about 1765? test the date and its source). Record each measurement of the heat of fusion, of the "heat produced" in mixtures, of specific heats, with numbers and tables in full, and what the editor says of the date and of Black. Also Cavendish's 1783 Phil. Trans. paper on the freezing of mercury ("Observations on Mr. Hutchins's Experiments for determining the Degree of Cold at which Quicksilver freezes", Phil. Trans. 73, 1783), only its passages on latent heat and on Black (quote; class).
+3. **Stephen Hales, Vegetable Staticks** (London 1727), chapter VI "Analysis of the Air": the air "fixed" in bodies and released by fire and fermentation, with the tables of the volumes of air from each substance (transcribe one or two that Black 1756 can be compared with). Only as the input of Black 1756: does Hales use the word "fixed"? Quote it.
+
+## Step 5 rows to test
+
+A:Cavendish:P6.R1-R2 (EVIDENCE.md REPORT 4.8, from line 4380). Also any H row on Bernoulli or Hales (section H of the same report); the thermometer agent skips those.
+
+## Extra items
+
+- For Bernoulli: the chain from the first assumption to the gas law with each step and page; say whether a reader with PhD-level mathematics can check each step; what a modern proof must add.
+- For Cavendish: is any document of the time (letter, minute) a tie of Cavendish and Black? REPORT 4.5 found none (EVIDENCE.md line 3359): test only what is new.
+
+
+### TASK-lives.md
+
+# Task of agent `s6-lives` (read BRIEF-common.md first; BRIEF-paper.md is not for you)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch03/ch03-lives.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/992101074435/scratchpad/s6/lives/`
+Prefix of your ledger rows: `V3-` (example: `L-V3-1`).
+
+## Task
+
+Make the **life sheets** of the persons below, the **chapter timeline** of 1700 to 1805, the **tie events**, and a **list of public-domain images**. Three other agents read the technical texts (Black 1756 and the Lectures 1803; Newton 1701, Fahrenheit, Boerhaave, Taylor, Martine, Richmann, Cullen 1756; Bernoulli 1738, Cavendish, Hales). Do not read those texts for their science; you may read Robison's preface and memoir of Black for the life.
+
+## The persons
+
+- **Joseph Black (1728–1799).** Core; his home chapter is this one: whole life in depth. Birth at Bordeaux (father a wine merchant from Belfast, of Scottish family; mother), school at Belfast, Glasgow University (1744 to 1752?), Cullen's assistant, Edinburgh (MD 1754, thesis on magnesia), Glasgow chair (1756), the lectures, Watt, the move to Edinburgh (1766), the Edinburgh chair and the lectures to the end, his health, his friends (Adam Smith, Hutton: the executors?), his death (6 Dec. 1799, the cup of milk story: test it). Sources: Robison's preface to the Lectures (1803); Adam Ferguson, "Minutes of the Life and Character of Joseph Black" (Trans. Royal Society of Edinburgh, vol. 5, 1805); Thomson's life of Cullen (1832/1859) for Cullen and Black; Black's letters (Partners in Science, Robinson and McKie 1970, and the 2012 correspondence edition: REC only, in copyright); his family letters (father John Black at Bordeaux, Montesquieu: test).
+- **William Cullen (1710–1790)** (teacher and colleague of Black: the tie in documents), **John Robison (1739–1805)** (student, editor, friend of Watt), **William Irvine (1743–1787)** (student and assistant), **James Watt** (visitor: only the tie with Black, 1757 to 1799: the loan of money? letters).
+- **Fahrenheit (1686–1736), Boerhaave (1668–1738), Brook Taylor (1685–1731), George Martine (1700–1741), Richmann (1711–1753; his death by lightning in 1753), Daniel Bernoulli (1700–1782), Wilcke (1732–1796)**: short lives, 5 to 10 dated rows each. Newton: only ties in the chapter's persons (none expected: say so).
+- **Brief:** Hales, Krafft, Réaumur, Celsius: one to three rows each.
+
+Life sheet format, four marks (whole life, setback, change, stakes), chapter timeline, tie event format and the classes: as in BRIEF-common.md and as in the chapter 2 lives task (`.ignore/step6/ch02/TASK-lives.md`, read it for the format only).
+
+## Ties: search targets
+
+Black – Cullen (teaching; the Glasgow and Edinburgh chairs; letters); Black – Watt (the workshop at Glasgow College; the experiments on steam; money; the 1780 letter; later letters); Black – Robison; Black – Irvine (assistant; the capacity doctrine); Black – Wilcke (none expected); Black – Lavoisier (letters of 1790? only as a pointer to chapter 7); Fahrenheit – Boerhaave (the mixtures made at Boerhaave's request; letters); Richmann – Krafft (St Petersburg); Martine – ? ; Bernoulli – ? (Euler at St Petersburg is not a chapter person). Report "no tie found" with what was searched.
+
+## Images (the user wants many: families, homes, institutions, places)
+
+Portraits of Black (Raeburn? David Martin? James Tassie medallion: test each identification), Cullen, Robison, Fahrenheit, Boerhaave, Richmann (and the print of his death), Bernoulli, Martine, Taylor, Wilcke, Réaumur, Celsius; Bordeaux (18th century view), Belfast, the Old College of Glasgow (Slezer 1693, or later), Edinburgh University (Old College), Leiden (Boerhaave's lecture room, the botanic garden), St Petersburg Academy (Kunstkamera), title pages of Essays and Observations vol. 2 (1756), of the Lectures (1803), of Hydrodynamica (1738); a thermometer of Fahrenheit's make if a PD image exists. For each: identity, date of the image, artist, holder, URL (Wikimedia Commons file page or archive.org leaf), reuse status as the holder states it, and on what the identification rests. Do not download large files.
+
+## Report, in this order
+
+1. Summary for the main agent (600 words or less). 2. Life sheet of Black. 3. Cullen, Robison, Irvine, Watt (tie only). 4. Short lives. 5. Brief persons. 6. Chapter timeline, 1700 to 1805. 7. Tie events, then "no tie found" items. 8. Ledger rows. 9. Images. 10. Usual stories that you tested and could not support (examples: "Black died holding a cup of milk without spilling it"; "Black gave Watt the idea of the separate condenser"; "Black lent Watt money"; "Fahrenheit took his zero from the coldest day of 1708–9 in Danzig"; "Richmann was the first man killed by an electrical experiment"). 11. Not found. 12. Sites and tools.
+
+
