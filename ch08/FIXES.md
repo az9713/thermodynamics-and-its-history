@@ -36,3 +36,7 @@ PASS: `units.py` (434), `ep81_numbers.py` (33), `ep82_numbers.py` (131), `ep82_s
 ## HTML
 
 Order run: `add_links.py` (0 new; 14 item links, 150 notes), `add_figures.py` (0 new; 12 figures; 8 of 8 photographs and scans used), `break_wide.py` (0 broken), `build_html.py` (`ch08/chapter08.html`, 352,811 bytes, 565 math items), `render_check.py` (its own server on port 8808, started and stopped by the script; 0 MathJax errors, 0 bad images, 0 wide blocks; 15 images, 12 figures): all PASS.
+
+## Closing item: the 1930 photograph of Woburn removed (main-agent decision, 2026-12-12)
+
+The 1930 photograph of the birthplace (`img/rumford-woburn-birthplace-dpla-1930.jpg`, Abdalian, died 1967) is public domain in the United States only, and the book's rule is public domain only (the doubt of Review B N2 above). The file is moved to `~/AppData/Local/Temp/claude/s/ch08/removed/`, marked as removed in `img/MANIFEST.md`, and its image, its alt text and the sentences of its caption are removed from `FIGURES.md` and `chapter08.md`. Fig. 8.3 held two photographs, the 1930 one and the HABS one of 18 June 1940 (federal survey photograph, public domain). Only the 1930 photograph was removed. Fig. 8.3 stays, with the HABS photograph alone, so no figure is renumbered and no reference to a figure number changed. The lead sentence and the caption now speak of one photograph.

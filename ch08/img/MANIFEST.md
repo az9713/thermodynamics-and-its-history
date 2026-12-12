@@ -28,7 +28,8 @@ How to read the fields:
 - Licence: Public domain (Commons, the PD-Art tag).
 - Caveat: the Commons page carries a standard note that third parties may claim rights in a reproduction in some jurisdictions (the "sweat of the brow" note). The file is kept as the licence field says it is public domain; remove it if the reader's jurisdiction is a concern. The face was not compared with the Gainsborough portrait.
 
-### rumford-woburn-birthplace-dpla-1930.jpg (1051 x 800)
+### REMOVED 2026-12-12: rumford-woburn-birthplace-dpla-1930.jpg (1051 x 800)
+- **Removed and not used in the chapter.** Reason: the photographer Leon H. Abdalian died in 1967, so the photograph is not public domain by age outside the United States (the Commons page says so); the book's rule is public domain only. The file was moved out of this folder to `~/AppData/Local/Temp/claude/s/ch08/removed/`. The entry below is kept as a record.
 - Subject: the birthplace of Benjamin Thompson, Elm Street, Woburn, Massachusetts, a photograph (Commons title; checked by eye).
 - Date: 4 September 1930 (Commons, from the item).
 - Artist: Leon H. Abdalian (1884 to 1967).
@@ -92,6 +93,7 @@ How to read the fields:
 - Moritz Kellerhoven and the Gainsborough file: kept (see above).
 - `Portrait of Sir Benjamin Thompson, Count von Rumford MET 49.19.107.jpg` (Jean François Bozio, Metropolitan Museum): licence CC0. Not downloaded, under the chapter 6 rule (no CC0).
 - Wellcome files and the Davy portrait "Portrait of Sir Humphry Davy.jpg" (CC BY-SA 4.0): refused (licence). Dowry Square photographs, the plaque and "Count Rumford's cradle" (CC BY-SA 3.0): refused (licence).
+- `rumford-woburn-birthplace-dpla-1930.jpg` (Abdalian, DPLA): removed 2026-12-12, see section A (public domain in the United States only).
 - The other three HABS files of the same garden series (`1-4`, `1-5`, `1-6`) and the other DPLA copies: not downloaded (one view of the house is enough).
 - The three book files (Bence Jones 1871, Ellis 1871, Complete Works 1870) of the lead list: PDF and DjVu files of books, not images. Not downloaded; the chapter cites the page images from the Internet Archive.
 
