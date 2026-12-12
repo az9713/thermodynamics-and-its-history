@@ -13409,3 +13409,1127 @@ Each test states the story, the evidence from the pages (printed page, label), t
 
 - Printed date: none on leaves 1 to 5, none on the plate head; the year 1834 is by the German heading, by Barbin and by the BnF-type record of step 5. Date of reading: 31 December [1832], only in Barbin (S). Cahier: XXIIIe. Tome: XIV by the two translators; not on the leaves. English: 1837, Scientific Memoirs vol. I part III. German: 1843, Annalen vol. 59, Nos. 7 and 8. Clausius's note: 1850 (not read: reuse). Reading and printing days: not found.
 
+---
+
+# Chapter 12, "Dulong and Petit: the heat of atoms" (1815 to 1838)
+
+Copied by script (`code/ch12/ch12_copy_step6.py`), word for word, from the four step 6 reports (`EVIDENCE.md` Part 17). Cite a row of this chapter as `12:L-A12-1`, `12:L-C12-1`, `12:G12-1` (the rows of the gases report have no letter L) and `12:V12-1` (likewise).
+
+## Marks of the S6c agent (chapter 12; written by the integration agent, not by a step 6 agent)
+
+1. **What the S6c agent compared on the page image (4 items, and one more; all agree with the reports).** Scratch folder `~/AppData/Local/Temp/claude/s/ch12/s6c/`. (a) A number: Petit and Dulong 1819, p. 403 (IA `s3id13207780`, leaf 407; leaf = page + 4): the row "Platine, 0,0314 | 11,16 | 0,3740"; 0.0314 x 11.16 = 0.350424 (asserted), so the printed product is 6.7 per cent above c x w (atoms report, section 4a, the FLAG). The other 12 rows are as the report copies them (the ink spot on the gold weight and the stain on the copper product do not hide a digit). (b) A quote: p. 405 (leaf 409): "on est autorisé à en conclure la loi suivante :" and, on its own line, "Les atomes de tous les corps simples ont exactement la même capacité pour la chaleur."; also p. 405 "nous avons dû nous décider en faveur de celle qui établissait la relation la plus simple entre les élémens que nous comparions". (c) A date: Dulong 1829, Annales tome 41, p. 113 (IA `s3id13208100`, leaf 117; leaf = page + 4): "(Académie des Sciences; séance du 18 mai 1828.)", running head "T. XLI."; 18 May 1828 was a Sunday (asserted; the gases report, section 1.1, flags it; the S6c agent decides nothing about the cause). (d) A tie quote: Berzelius, Reseanteckningar, printed p. 185 (Runeberg `jbreseant`, page 0207, image `https://runeberg.org/img/jbreseant/0207.1.jpg`; running head "MARS 1819."): "Jämte dessa är jag sysselsatt att i sällskap med Dulong närmare bestämma vattnets sammansättning, än hittills skett ... som yttrade, att han funnit vätgasens egentliga vikt ringare, än Biot uppger. Detta gaf oss anledning att företaga en series af försök, som ännu ej är fullt slutad. Vi finna vattnet sammansatt af 88,94 d. syre mot 11,06 d. väte ... Vätgasens egentliga vikt är 0,0695, och vikten af en partikel väte är 6,25 eller något ringare." The dateline "Paris den 1 mars 1819" is on the page before (p. 184); the S6c agent did not compare it. (e) One more: Biot's notice on Petit, Annales tome 16, p. 335 (IA `s3id13207840`, leaf 339; leaf = page + 4): "communauté de travail qui s'était établie entre lui et M. Dulong" (the sentence begins on p. 334), "Seize mois après son mariage, sa femme tomba malade, et elle mourut le 5 avril 1817" and "le 21 juin 1820, à l'âge de vingt-neuf ans, Petit fut enlevé à l'amitié et aux sciences" (as in the lives report, rows V12-12 and V12-13). Not re-read: every other page; the Comptes rendus of 1838; the Procès-verbaux.
+2. **Weekdays (script).** 48 dates of the reports were computed by Python and agree with the printed weekdays, **except one**: the lives report (timeline, and the row for Berzelius leaving Paris with Brongniart) prints "Mon. 12 June 1819"; 12 June 1819 was a **Saturday** (asserted). The date rests on OCR of RB p. 198; the S6c agent did not read the page image. Use "12 June 1819 (a Saturday)" or leave the weekday out. The weekdays that the reports flag stand: 18 May 1828 a Sunday; 13 Sept. 1838 a Thursday against the sitting of Monday 17 Sept. 1838; the header "5 Dec. 1838" is a Wednesday and the sitting is Monday 3 Dec. 1838 (inference; page image not opened). Computed intervals: 24 Aug. 1818 to 12 Apr. 1819 = 231 days; 12 Apr. 1819 to 15 Feb. 1821 = 675 days; Nov. 1814 (4 Nov. is MacTutor's, SEC) to 5 Apr. 1817 = 29.0 months, against Biot's "seize mois".
+3. **Reports that disagree, and what the S6c agent decides.** (i) The Annales de chimie et de physique tome 15 (1820): the lives report says that it is not on the Internet Archive and lists the joint paper on water as "not obtained"; the atoms report found it (IA item `annales-de-chimie-et-de-physique-vol-15`, leaf = page + 17) and read pp. 386, 389, 393, 394 and 395 on the image. **The atoms report holds**; the rows of the lives report (section 5(b), timeline row "1820", section 10) are superseded. (ii) The year of tome 7: the title of the Internet Archive item and the title page (OCR) read 1817; the cahiers are February to April 1818 and the footnote of p. 113 names the sitting of 16 March 1818 (cooling 7.2; lives part 2). Both reports agree that the printing is of 1818. (iii) The atoms report says that the cooling report was PARTIAL when it was written; it is COMPLETE now; its story (f) (specific heats rise with temperature) is answered in decision 7. (iv) The lives report flag 3 (the letter of 2 May 1819 says "all simple gases" and "a few days ago") is not resolved by the atoms report. It stays a flag.
+4. **The year of the prize memoir (decision).** Three dates, none on the title page: the first paper on expansion read at the Institut on Mon. 29 May 1815 (translation, OCR; Biot's report June 1815, IMG); the commission's report (Fourier) on Mon. 2 Mar. 1818 and the award on Mon. 16 Mar. 1818 (Annales 7, pp. 322 to 324, IMG for p. 323); the printing in the cahiers of February to April 1818 (the cahier of February carries the footnote of 16 March and a "Note ajoutée" on p. 154). The date of reading or of deposit of the prize memoir: not found. The chapter dates it by the award and the cahiers. The entry's "1817" has no document of that year for this memoir.
+5. **"Dulong and Petit announced the law on 12 April 1819" (decision).** Supported with two limits (atoms test (a)): the head says "Présentées", the sitting (p. 429) says "M. Dulong lit"; the month of the number is not printed; the first print of the law by another person is Annals of Philosophy XIII, June 1819, pp. 463 to 464 (OCR). The chapter writes "the memoir, whose head says it was presented on 12 April 1819 and whose reading the minutes give to Dulong".
+6. **"A heat measurement corrected the chemists' atomic weights" (decision).** The memoir prints no correction of a named weight and names no source for any weight (atoms L-A12-5). The test of the atoms report (E4; script `weights_essai.py`; asserted again here): 12 of the 13 weights equal the weight of Berzelius's Essai (oxygen = 100; title page 1819) divided by 100 and multiplied by 1, 3/4, 1/2, 1/3 or 1/4 within 0.22 per cent; with the Essai weights the 13 products span a ratio 3.98, with the memoir's weights 1.04218; platinum does not fit (0.9183). The memoir says (p. 405, image) that the choice went to the hypothesis "qui établissait la relation la plus simple". The chapter writes that a heat measurement **chose among multiples** of Berzelius's weights; it does not write "corrected", and it names no element as corrected. Whether Berzelius changed a weight after the memoir: not found.
+7. **"The law used Berzelius's weights of 1818" and "specific heats rise with temperature" (decisions).** "Of 1818": not supported, not decided (no printed table of 1818 found; the Essai has the title-page date 1819; Berzelius was in Paris from Mon. 24 Aug. 1818 to June 1819 and gave Dulong "ett halft exemplar af tabellerna" before Fri. 15 Jan. 1819, RB p. 181, IMG, which tables is not named). The chapter says "the weights of the Essai of 1819". The rise with temperature is **not in the memoir of 1819** (atoms 4b: no table at two temperatures); it is in the prize memoir (iron 0.1098, 0.1150, 0.1218, 0.1255 at 0 to 100, 200, 300, 350 degrees, p. 148, IMG; platinum 0.0355 at both ends, so platinum does not rise; cooling 7.3(c)). Thomson (Annals of Philosophy XIII, 1819, OCR) says so of the prize memoir, "unless platinum be an exception".
+8. **Words that the record does not support.** Do not write: "the law of Dulong and Petit" as a phrase of 1819 to 1822 (not found in any print read; the authors write "la loi", "notre loi"); "Dulong and Petit corrected Berzelius's weights"; "exactly the same" as a measured result (the printed spread is 4.13 per cent, on weights chosen by the authors); "tellurium and cobalt were wrong" (no document found); "the memoir shows that specific heats rise with temperature" (for 1819); "Arago and Dulong" as the printed authors of the report of 1830 (the head page prints no name; the text says "la commission" and "nous"; the attribution is the convention); "Dulong's 1,410" (Rankine's reduction; Dulong prints 1,421); "Dulong lost an eye and fingers in an explosion of nitrogen chloride in 1811" (the speech names neither the substance nor a year; Wikipedia fr says Oct. 1812, SEC); "Dulong was left out of the Académie for lack of money" and similar motives (none documented); "Berzelius visited Dalton in 1818" (not in his journal, OCR); "Dalton and Berzelius quarrelled" (one courteous print of March 1814, no answer found); "Petit died of tuberculosis" (Biot: "maladie de poitrine"); "Petit taught at a lycée" (École centrale of Besançon); "Dulong and Petit divided the work" (no document of the time says who proposed, measured or wrote).
+9. **The division of the work and the order of names (decision).** No document of the time divides the work. The order of the names changes between documents and twice on one page of Biot (p. 333): Dulong-Petit on the heads of the prize memoir (Annales 7, pp. 113, 225, 337) and in the notice of 16 March 1818; Petit-Dulong in the notice of 2 March 1818 (p. 323), in the head of 1819 (tome 10) and in the body of the Bulletin report of June 1815 (the title of that report reads Dulong-Petit). The chapter keeps the order of each document and states none as a rule.
+10. **The visitor tie (decision).** Berzelius and Dulong, March 1819: a tie (each acts on the other: Berzelius's cobalt-oxide result and Dulong's lower weight of hydrogen; "Detta gaf oss anledning"), type D, IMG (mark 1d). Not decided: the place (Arcueil by inference from p. 184 and the letter of 25 March 1819); the addressee (C. Palmstedt, by the heading of the section). The joint paper (Annales 15, pp. 386 to 395; 12.488 parts of hydrogen per 100 of oxygen; hydrogen atom 6.244) names Berthollet's laboratory at Arcueil (p. 387, OCR). The water work does **not** enter any of the 13 weights of the table of 1819 (atoms F5).
+11. **Dates in two forms or not found.** Dulong born "au commencement de 1785" (Arago's speech, IMG p. 582); the day, 12 or 13 Feb., is Wikipedia's (SEC). Dulong's death: the funeral Fri. 20 July 1838 (CR7, OCR); the day of death, 18 or 19 July, not found. Petit died Wed. 21 June 1820 (Biot, IMG p. 335) against 29 June (Jamin 1855, SEC). Petit's marriage Nov. 1814 (Biot, "je cite cette date précise"); 4 Nov. is MacTutor's. Petit entered the École polytechnique in 1807 by computation (no year in Biot). The memoir of 1829 is dated 18 May 1828, a Sunday.
+12. **Numbers that conflict or are flagged** (each is shown with its print in the text; none is corrected silently). Atoms: the platinum product 0,3740 against c x w = 0.350424; the weight of gold 12,43 (last digit partly covered by an ink spot); the printed mean 12.488 against 12.4843 (0.0037); "presque un douzième" against 1/16.0 (6.26 per cent); the hydrogen density 0,0695 (letter) against 0,0687 or 0,0688 (paper; Thomson 1820 "0·0688, or 0·0689"). Cooling: mercury minus air at 300 degrees 8 1/3 (1815), 8.23 (1816), 7.30 (1817), at 250 degrees 5.83 then 4.95; a = 1.0077 from 1.165 per 20 degrees (1.007665); the sixth law prints 0,315 for hydrogen where the text has 0,38; the ratios 3,45 and 0,965 "at 0m,76" are ratios at 1 m (3.53 and 0.948 at 0.76 m); the second law says "décroissent" where p. 252 says "croît"; the time law p. 263. Gases: k = 1,421 for air, oxygen 1,413 to 1,417, hydrogen 1,405 to 1,409 (spread 0.016, 3.8 per cent of k - 1); the "0,00575" of the OCR for 0,00375; 233,4 for 223,3 (p. 108); "0°,4" against 0.73; 39 Boyle experiments printed against 42 rows counted; 17 kg m (steam) against 72.2 kg m (air), 4.25 times (72.19 recomputed); the ordinance 9 Oct. 1823 (IMG) against the OCR's "7 octobre 1828". Lives: Biot's "seize mois" against 29 months; "vingt-neuf ans" (28 completed years); Biot's "1814" for the paper of Arago and Petit (the Annales began in 1816).
+13. **Images (decision).** The lives agent made no search for images (lives report section 8: "Not reached"). Chapter 12 therefore has **no image list**; the W1b agent starts from nothing. Persons and places to look for: Dulong, Petit, Berzelius (Paris 1818 to 1819), Arago, Berthollet's house at Arcueil, the École polytechnique, the Société philomathique, Hachette, Biot, Gay-Lussac, Thénard, Magendie, the apparatus plates of the prize memoir (planche 2, figures 1 to 4), plates 1 and 2 of the report of 1830 (the tower of mercury; Internet Archive leaves 115 and 117 of tome 43 are named in the gases report, section 10), the title pages. Rules as in `PIPELINE.md` W1b (public domain only; no US-only file; no Gallica or BnF file; no `jstor-*` scan; Google scans allowed). The Wellcome scans (`s3id...`) carry a Wellcome notice: W1b must read it before use.
+14. **Modern values (decision).** None is used by this S6c agent. The atoms report compared no modern atomic weight (no cited table in its task). Step 8 may add one: it must come from a cited table (read in that step), and the comparison is labelled [comparison by this book]. The modern value of the ratio of the specific heats of air (and of hydrogen) is likewise not given here.
+15. **Chapters 9, 10 and 11 (reliance).** Chapters 9 and 10 are integrated: `9:L-T9-9` (Dalton 1808, Plate IV: the weights of 20 elements; hydrogen 1, oxygen 7), `9:L-T9-11` (the word "atom"; p. 72 "inversely as the weights of their atoms"), `10:L-R10-14` (Berzelius's table of 47 elementary bodies, oxygen = 100, May 1814), `10:L-R10-34` and `10:L-R10-35` (Avogadro 1821 takes the water weights of Berzelius and Dulong; quotes "MM. Petit et Dulong" and the date of 1819), `LIVES.md` rows BZ10 (Berzelius at Paris from 24 Aug. 1818) and BT12 (Berthollet receives him), and the lines of `LEDGER.md` for chapter 10 that leave "Dulong and Petit, 12 Apr. 1819" and "Berzelius and Dulong, Berzelius and Dalton" to chapter 12 (date only). Chapter 11 is not integrated: its four reports (all COMPLETE now) are in `.ignore/step6/ch11/`; the plan cites them by file and section (`ch11-heats.md`, `ch11-sound.md`) and gives no row ids.
+16. **Rows that repeat a row of this chapter or an earlier chapter.** Reuse by reference: Berzelius at Paris and Berthollet (`LIVES.md` BZ10, BT12); Berzelius's 1814 table (`10:L-R10-14`); Dalton 1808 (`9:L-T9-9`); Laplace, Clément and Desormes, Gay-Lussac and Welter, Delaroche and Bérard (chapter 11, raw reports); Carnot's citations of Petit and of Dulong and Petit (`13:L-N13-...`, `CH13-PLAN.md` section 2). The ledger of chapter 13 cites chapter 12 only by file and section; when this chapter is written, replace those pointers by `12:` row ids.
+17. **Not done by the S6c agent.** No page image beyond mark 1. No new search of any source. The Comptes rendus of 1838, the Procès-verbaux and the Journal de l'École polytechnique reprint were not opened. The reports' OCR-only statements are labelled as the agents labelled them. Git Bash failed for the four step 6 agents (the shell set-up takes up the limit of the shell); in this session Git Bash, PowerShell and Python worked.
+
+
+## Rows from the atoms report (prefix L-A12; 19 rows)
+
+### L-A12-1
+- claim: The memoir of Petit and Dulong is printed in the Annales de chimie et de physique, tome 10 (1819), pp. 395 to 413, with the head "Présentées à l'Académie des Sciences le 12 avril 1819", authors printed in the order Petit, Dulong.
+- class: date
+- source: Petit and Dulong, "Recherches sur quelques points importans de la théorie de la chaleur", Annales de chimie et de physique, tome 10, 1819, p. 395; first printing.
+- type: D
+- quote: "Par MM. Petit et Dulong. (Présentées à l'Académie des Sciences le 12 avril 1819.)"
+- translation: "By Messrs. Petit and Dulong. (Presented to the Académie des Sciences on 12 April 1819.)" (translation by the agent)
+- edition opened: https://archive.org/details/s3id13207780, leaf 399, IMG
+- note: 12 April 1819 was a Monday (Python). The head says "Présentées" (presented); the sitting report says "lit" (reads).
+
+### L-A12-2
+- claim: The sitting of the Académie of Monday 12 April 1819 is reported in the same volume (p. 429): M. Dulong read the work done jointly with M. Petit.
+- class: act
+- source: Annales de chimie et de physique, tome 10, 1819, p. 429, "Extrait des Séances de l'Académie royale des Sciences"; first printing.
+- type: D
+- quote: "Séance du lundi 12 avril. ... M. Dulong lit les *Recherches* qu'il a faites en commun avec M. Petit, *sur plusieurs points importans de la théorie de la chaleur*. (*Voyez plus haut.*)"
+- translation: "Monday sitting, 12 April. ... M. Dulong reads the Researches that he made in common with M. Petit, on several important points of the theory of heat. (See above.)" (translation by the agent)
+- edition opened: leaf 433, IMG
+- note: the report names only Dulong as reader and says "plusieurs points" where the head says "quelques points". The report of the sitting of 5 April and of 19 April are on the same page (p. 428, 429); no commission named for the memoir; the same sitting held a ballot for a correspondent in Botany (M. Dunal) and a reading by M. Girard.
+
+### L-A12-3
+- claim: The memoir states the law of atomic heats in one sentence on p. 405 and introduces it with the argument that the differences between the products are due to errors of the specific heats or of the chemical analyses.
+- class: quote
+- source: p. 405; first printing.
+- type: D
+- quote: "Les atomes de tous les corps simples ont exactement la même capacité pour la chaleur."
+- translation: "The atoms of all simple bodies have exactly the same capacity for heat." (translation by the agent)
+- edition opened: leaf 409, IMG
+- note: none.
+
+### L-A12-4
+- claim: The authors say that an element of arbitrariness attaches to the weights of the atoms, which they limit to two or three numbers in simple ratios (p. 404, not p. 405).
+- class: quote
+- source: p. 403-404; first printing.
+- type: D
+- quote: "comme il n'existe aucun moyen rigoureux de découvrir le nombre réel d'atomes de chaque espèce qui entrent dans une combinaison, on conçoit qu'il doit toujours y avoir quelque chose d'arbitraire dans la fixation du poids spécifique des molécules élémentaires ; mais l'indétermination qui en résulte ne porte au plus que sur deux ou trois nombres qui ont entre eux les rapports les plus simples."
+- translation: "since there is no rigorous means of discovering the real number of atoms of each kind that enter a combination, one conceives that there must always be something arbitrary in the fixing of the specific weight of the elementary molecules; but the indetermination that results from it bears at most on two or three numbers that have the simplest ratios between them." (translation by the agent)
+- edition opened: leaf 407 (end), leaf 408, IMG
+- note: step 5 R2 puts the sentence at p. 405. The English translation (Annals of Philosophy XIV, p. 193) prints "there must always be something arbitrary in the choice of the specific weight of the elementary molecules" (the French has "molécules élémentaires").
+
+### L-A12-5
+- claim: The memoir names no source for the weights of atoms and no chemist as the author of any weight.
+- class: content of a paper
+- source: p. 403; first printing.
+- type: D
+- quote: "Ces poids se déduisent, comme on le sait, des rapports que l'on observe entre les quantités pondérales des substances élémentaires qui s'unissent entre elles."
+- translation: "These weights are deduced, as one knows, from the ratios that one observes between the weights of the elementary substances that unite with each other." (translation by the agent)
+- edition opened: leaf 407, IMG
+- note: negative claim, tested on every page (IMG for all 19 pages).
+
+### L-A12-6
+- claim: The memoir states the aim that the law serve as a check on chemical analysis and, "dans certains cas", give the most exact means to learn the proportions of some compounds; it does not name an element whose weight is changed.
+- class: cross-over
+- source: pp. 405-406; first printing.
+- type: D
+- quote: "elle pourra désormais servir de contrôle aux résultats de l'analyse chimique, et, dans certains cas même, elle offrira le moyen le plus exact de parvenir à la connaissance des proportions de certaines combinaisons."
+- translation: "it will henceforth be able to serve as a check on the results of chemical analysis, and, in some cases even, it will offer the most exact means of arriving at the knowledge of the proportions of certain combinations." (translation by the agent)
+- edition opened: leaves 409, 410, IMG
+- note: future tense; no element named.
+
+### L-A12-7
+- claim: The authors report Dalton's hypothesis (equal heat with the particles of elastic fluids) and reject it as contradicted by experiment.
+- class: judgement in print
+- source: pp. 397-398.
+- type: D
+- quote: "Il en est de même d'une hypothèse très-ingénieuse proposée par M. Dalton. Suivant les idées de ce célèbre physicien, les quantités de chaleur unies aux particules élémentaires des fluides élastiques seraient les mêmes pour chacun d'eux." ... "il est impossible de ne pas rejeter le principe sur lequel reposent ces déterminations"
+- translation: "The same holds for a very ingenious hypothesis proposed by Mr. Dalton. According to the ideas of this celebrated physicist, the quantities of heat united to the elementary particles of elastic fluids would be the same for each of them." ... "it is impossible not to reject the principle on which these determinations rest" (translation by the agent)
+- edition opened: leaves 401, 402, IMG
+- note: Dalton is not named in the law's argument, only here.
+
+### L-A12-8
+- claim: The only mention of Berzelius in the memoir concerns the galvanic experiments of Hisinger and Berzelius, in the argument on the origin of the heat of combination.
+- class: judgement in print / use of work
+- source: p. 412.
+- type: D
+- quote: "on est autorisé à conclure du grand nombre d'expériences galvaniques faites par MM. Hisinger et Berzelius, et de celles de M. Davy, que tous les corps qui se combinent se trouvent, l'un par rapport à l'autre, au moment de la combinaison, précisément dans les mêmes conditions électriques que les deux poles d'une pile"
+- translation: "one is entitled to conclude from the great number of galvanic experiments made by Messrs. Hisinger and Berzelius, and from those of Mr. Davy, that all bodies that combine are, with respect to each other, at the moment of combination, exactly in the same electrical condition as the two poles of a pile" (translation by the agent)
+- edition opened: leaf 416, IMG
+- note: a use of work (electro-chemistry), not of weights.
+
+### L-A12-9
+- claim: The printed product of the platinum row does not follow from the printed specific heat and weight of that row.
+- class: content of a paper
+- source: p. 403.
+- type: D
+- quote: "Platine, 0,0314 / 11,16 / 0,3740"
+- translation: "Platinum, 0.0314 / 11.16 / 0.3740"
+- edition opened: leaf 407, IMG (zoom of the row)
+- note: 0.0314 x 11.16 = 0.350424; 0.3740 / 0.0314 = 11.9108. The inference "misprint of 11.91" is the agent's. The weight 11.91 against Berzelius's 1206.7/100 of 1814 is 0.987, against the Essai's 1215.226/100 it is 0.980.
+
+### L-A12-10
+- claim: Berzelius's Essai (1819) prints an atom weight for 12 of the 13 bodies of the table of 1819; the memoir's weight is the Essai weight divided by 100 and multiplied by a simple fraction, within 0.21 percent in 12 rows (platinum: 8.2 percent).
+- class: use of work (tie)
+- source: J. J. Berzelius, *Essai sur la théorie des proportions chimiques et sur l'influence chimique de l'électricité*, Paris, Méquignon-Marvis, 1819, pp. 123, 134-145 (paragraphs 2, 16, 23-36); first printing, French translation "publié par lui-même".
+- type: D
+- quote: "Nous pouvons en conclure que l'oxide de cobalt contient deux atomes d'oxigène. Dans ce cas, l'atome de cobalt pèse 738,00." (p. 142, nickel before it: "L'atome de nickel pèse donc 739,51.")
+- translation: "We can conclude from it that the oxide of cobalt contains two atoms of oxygen. In that case the atom of cobalt weighs 738.00." (translation by the agent)
+- edition opened: https://archive.org/details/b29298660, leaf 162 (p. 142), IMG; the other rows: OCR (`b29298660.txt`); leaf = page + 20 tested on pp. 122, 123, 142 (IMG)
+- note: `weights_essai.py` (prints PASS). Memoir 2.46 = 738.00 / 100 x 1/3. Platinum: Essai 1215.226 (p. 136: "Si les atomes sont combinés un à un, celui de platine doit peser 1215,226"); memoir 11.16 (printed product implies 11.91). The Essai is **not** a "table of 1818". The day of issue is not known.
+
+### L-A12-11
+- claim: The Essai does not mention the law of Petit and Dulong; it names Dulong twice, on other subjects.
+- class: content of a book (negative)
+- source: Berzelius, Essai, 1819, pp. 129 and 161.
+- type: D
+- quote: p. 129: "Par des expériences que j'ai faites conjointement avec M. Dulong, nous avons trouvé que 100 p. d'oxigène donnent 112,435 p. d'eau"; p. 161: "M. Dulong a trouvé que le plomb a un degré d'oxidation inférieur ... le protoxide de 1818 sera le deutoxide de 1820".
+- translation: "By experiments that I made jointly with M. Dulong, we found that 100 parts of oxygen give 112.435 parts of water"; "M. Dulong found that lead has a lower degree of oxidation ... the protoxide of 1818 will be the deutoxide of 1820." (translation by the agent)
+- edition opened: `b29298660.txt` (455,227 characters, searched for "Petit": 0 hits; "Dulong": 2 hits; "chaleur spécifique": 14 hits, all on gases and combustion, around p. 60), OCR; page of p. 129 from the running head
+- note: 112.435 is the first-experiment value of the water work (the letter of 1 March 1819 prints 88.94/11.06 = 12.435). So the Essai paragraph 9 was written after the first joint experiment; it was not necessarily written before 12 April 1819.
+
+### L-A12-12
+- claim: The joint paper of Berzelius and Dulong on water stands in the Annales de chimie et de physique, tome 15 (1820), pp. 386-395, with the authors in the order Berzelius, Dulong, and prints the mean 12.488 H per 100 O.
+- class: content of a paper
+- source: "Nouvelles déterminations des proportions de l'eau et de la densité de quelques fluides élastiques. Par MM. Berzelius et Dulong", Annales de chimie et de physique, tome 15, Paris, Crochard, 1820, pp. 386-395 (the text ends p. 394; the table of compounds is p. 395).
+- type: D
+- quote: "La moyenne de ces résultats donne 12,488 d'hydrogène pour 100 d'oxigène, au lieu de 13,27, nombre adopté : ce qui fait presque un douzième de différence." (p. 389)
+- translation: "The mean of these results gives 12.488 of hydrogen for 100 of oxygen, instead of 13.27, the adopted number: which makes almost a twelfth of difference." (translation by the agent)
+- edition opened: IA `annales-de-chimie-et-de-physique-vol-15` (Bavarian State Library copy, Google), leaves 403 (p. 386), 406 (p. 389), 410, 411, 412, IMG; leaf = page + 17
+- note: `water1820.py`. 0.782 is 6.26 percent of 12.488, that is 1/16.0, not "almost 1/12" (FLAG). The head prints no date of reading.
+
+### L-A12-13
+- claim: The paper prints the atom of hydrogen as 6.244 on the scale oxygen = 100, and the density of hydrogen as 0.0688 (0.0687 measured).
+- class: content of a paper
+- source: same paper, pp. 393 and 395.
+- type: D
+- quote: p. 395, table "Poids de l'atome, l'ox. = 100": "Hydrogène ... 0,0688 | 6,244"; p. 393, note (a): "on trouve pour la pesanteur spécifique du gaz hydrogène 0,0688 au lieu de 0,0687, nombre obtenu directement."
+- translation: "Hydrogen ... 0.0688 | 6.244"; "one finds for the specific gravity of hydrogen gas 0.0688 instead of 0.0687, the number obtained directly." (translation by the agent)
+- edition opened: leaves 410 and 412, IMG
+- note: 12.488/2 = 6.244 (script). The memoir of 1819 has no hydrogen row.
+
+### L-A12-14
+- claim: The letter of Berzelius of 1 March 1819 prints the water composition of experiment 1 of the joint paper, not the mean; its density of hydrogen (0.0695) differs from the paper (0.0687).
+- class: tie (visitor tie)
+- source: Jac. Berzelius Reseanteckningar, p. 185, letter "Paris den 1 mars 1819" (read on the image by `ch12-lives.md` line 153, IMG; not opened again here); joint paper p. 389 and p. 393 (IMG).
+- type: D
+- quote: "Vi finna vattnet sammansatt af 88,94 d. syre mot 11,06 d. väte ... Vätgasens egentliga vikt är 0,0695, och vikten af en partikel väte är 6,25 eller något ringare." (as quoted by `ch12-lives.md`)
+- translation: "We find water composed of 88.94 parts oxygen to 11.06 parts hydrogen ... The specific weight of hydrogen gas is 0.0695, and the weight of a particle of hydrogen is 6.25 or somewhat less." (translation by the agent)
+- edition opened: Runeberg text through `ch12-lives.md`; the paper IMG
+- note: paper experiment 1: 88.942 and 11.058 (same to two decimals); mean 88.9 and 11.1; "6.25 or somewhat less" contains 6.244; density 0.0695 against 0.0688 (1.02 percent apart). Same numbers as Essai p. 129 (12.435).
+
+### L-A12-15
+- claim: The first print by another person that I found, which reports the law, is a notice in Thomson's Annals of Philosophy, June 1819; it names Dulong alone and words the law differently.
+- class: judgement in print
+- source: Annals of Philosophy, vol. XIII (Jan.-June 1819), "Scientific Intelligence", I. "Specific Heat of Fluids and Solids", pp. 463-464 (head "[June").
+- type: D
+- quote: "M. Dulong is stated to have been led to conclude from his recent experiments on this difficult subject that the specific heat of all the simple gases is the same, and that the specific heat of simple solids is proportional to their capacity for oxygen. These laws, if well founded, may be justly classed among the most important developed by modern chemistry."
+- translation: not needed (English)
+- edition opened: IA `annalsofphilosop13phil`, OCR (page not looked at on the image)
+- note: "all the simple gases" and "proportional to their capacity for oxygen" are not the sentence of the memoir (p. 405). Whether this notice is later than the number of the Annales that holds the memoir: not decided (the month of that number is not printed on the pages read).
+
+### L-A12-16
+- claim: Thomson's Annals of Philosophy print a translation of the memoir in vol. XIV, Sept. 1819, pp. 189-197, headed "Petit and Dulong", with the table and the law, and with platinum 11.160 and product 0.3740 as in the French.
+- class: use of work
+- source: Annals of Philosophy, vol. XIV (July-Dec. 1819), Article "Researches on some important Points of the Theory of Heat. By MM. Petit and Dulong" ("Translated from the Annales de Chimie et Physique, x. 396").
+- type: D
+- quote: "The atoms of all simple bodies have exactly the same capacity for heat." and "there must always be something arbitrary in the choice of the specific weight of the elementary molecules"
+- translation: not needed (English)
+- edition opened: IA `annalsofphilosop14phil`, OCR (table rows read in the OCR text; image not looked at)
+- note: the translation carries the platinum row unchanged (0:0314, 11-160, 0:3740). The translator does not remark on it.
+
+### L-A12-17
+- claim: Biot's notice on Petit, read to the Société philomathique on 15 February 1821 and printed in the Annales, tome 16, states the law and says that the deviations are due "aux légères incertitudes des données".
+- class: judgement in print
+- source: Annales de chimie et de physique, tome 16 (1821), "Notice historique sur M. Petit, lue à la Société Philomatique, par M. Biot, le 15 février 1821", pp. 327 ff.; the passage on pp. 333-334; the sentence quoted is on p. 334 (after the head "( 334 )").
+- type: D
+- quote: "on trouve, comme MM. Dulong et Petit le font voir, que les atomes des corps simples ont tous une chaleur spécifique égale, quelle que soit la différence de leur nature chimique; et cette égalité est si exacte, qu'en déterminant le nombre qui exprime cette chaleur spécifique pour un seul corps simple ... on peut ensuite en déduire numériquement les chaleurs spécifiques de tous les autres corps simples, d'après les seuls poids de leurs atomes"
+- translation: "one finds, as Messrs. Dulong and Petit show, that the atoms of simple bodies all have an equal specific heat, whatever the difference of their chemical nature; and this equality is so exact that, by determining the number that expresses this specific heat for one simple body ... one can then deduce numerically the specific heats of all other simple bodies, from the weights of their atoms alone" (translation by the agent)
+- edition opened: IA `s3id13207840`, OCR (offset 602,300; page heads "( 333 )" and "( 334 )"); image not looked at
+- note: Biot uses both orders: "MM. Petit et Dulong" (four times, in the passages on cooling, as in the head of 1819) and "MM. Dulong et Petit" (twice, introducing the law, pp. 333-334; the OCR of the second reads "Duiong"). He says the weights are "tels qu'on les calcule aujourd'hui d'après les rapports des poids suivant lesquels les diverses substances s'unissent entre elles".
+
+### L-A12-18
+- claim: A paper in the Annales tome 13 (Jan.-Apr. 1820) already cites "la nouvelle densité que MM. Berzelius et Dulong ont trouvée au gaz hydrogène", before the joint paper (tome 15).
+- class: use of work
+- source: Th. de Saussure, paper on essential oils, Annales de chimie et de physique, tome 13 (1820), p. 262, note (1).
+- type: D
+- quote: "Ces analyses ... n'ont pas été corrigées pour la nouvelle densité que MM. Berzelius et Dulong ont trouvée au gaz hydrogène, et qui ne sera probablement pas la dernière."
+- translation: "These analyses ... have not been corrected for the new density that Messrs. Berzelius and Dulong have found for hydrogen gas, and which will probably not be the last." (translation by the agent)
+- edition opened: IA `s3id13207810`, OCR (head of the paper at offset 464,615 "Par M. Théodore de Saussure")
+- note: title page of tome 13 prints 1820.
+
+### L-A12-19
+- claim: Thomson's Annals of Philosophy, vol. XIII, number for April 1819, p. 317, print the first notice that I found of the joint work of Berzelius and Dulong on the weight of hydrogen: "very nearly 0.069". Thomson's Historical Sketch cites it as "xii. 317" (probably a slip for xiii. 317: the notice is in vol. XIII at p. 317; I did not find it in the OCR of two copies of vol. XII).
+- class: judgement in print
+- source: Annals of Philosophy, vol. XIII (Jan.-June 1819), "XIII. Berzelius's New Work on Mineralogy.-- Specific Gravity of Hydrogen", p. 317 (the next page head reads "318 ... [April"); and the Historical Sketch of 1818 prefixed to the same volume (roman-numbered page not read).
+- type: D
+- quote: "The same excellent experimentalist, in conjunction with M. Dulong, has been lately making experiments with the view of ascertaining the sp. gr. of hydrogen and oxygen. They are said to have determined the sp. gr. of hydrogen to be lower than any preceding chemist had found it, or to be very nearly 0.069." And in the Sketch: "My readers will see, by a notice in the Annals of Philosophy, xii. 317, that Berzelius and Dulong have lately made a new set of experiments on the specific gravity of hydrogen gas ... This result has been verified in my laboratory. We found the specific gravity of hydrogen gas in three trials 0.06933."
+- translation: not needed (English)
+- edition opened: IA `annalsofphilosop13phil`, OCR (offsets 1,119,500 and 69,807); images not looked at
+- note: the same notice says that Berzelius "is now engaged in Paris in printing a work on mineralogy, which will be ready for publication by the beginning of May": that is a work on mineralogy, not the Essai. The notice is "said to have", second hand. The number is dated April 1819; its day of issue is not known, so whether it is earlier than 12 April 1819 is not decided. The notice names Dulong and Berzelius together as experimenters on hydrogen and oxygen; the letter of 1 March 1819 (L-A12-14) is earlier.
+
+## Rows from the cooling report (prefix L-C12; 15 rows)
+
+### L-C12-1
+- claim: The memoir of Dulong and Petit won the prize of physics of the Academy at its public session of 16 March 1818.
+- class: act
+- source: Dulong and Petit, "Recherches sur la mesure des températures et sur les lois de la communication de la chaleur", Annales de chimie et de physique, tome 7, 1817 (volume date; cahier of February 1818), p. 113 footnote; first printing. Also Annales 7, pp. 322 to 324.
+- type: D
+- quote: "Ce Mémoire a obtenu le prix de physique décerné par l'Académie des Sciences, dans sa séance publique du 16 mars 1818."
+- translation: "This memoir obtained the prize of physics awarded by the Academy of Sciences at its public session of 16 March 1818." (agent)
+- edition opened: IA `s3id13207740`, leaf 117 (p. 113) and leaves 326 to 328; IMG
+- note: the footnote is in a cahier (February) that reports séances only to 23 February; inference: the footnote was added late; the Journal reprint (p. 189, OCR) repeats it.
+
+### L-C12-2
+- claim: The commission, with Fourier as rapporteur, judged the memoir worthy of the prize unanimously at the séance of Monday 2 March 1818; the sealed note named Petit and Dulong.
+- class: act
+- source: Annales de chimie et de physique, tome 7, "Extrait des Séances de l'Académie royale des Sciences", pp. 322 to 323; first printing.
+- type: D
+- quote: "Le jugement unanime de la commission a été que le Mémoire envoyé au concours était digne du prix. L'ouverture du billet cacheté a appris que les auteurs sont M. Petit, professeur à l'École polytechnique, et M. Dulong, professeur à l'École royale d'Alfort."
+- translation: "The unanimous judgement of the commission was that the memoir sent to the competition was worthy of the prize. The opening of the sealed note showed that the authors are M. Petit, professor at the École polytechnique, and M. Dulong, professor at the École royale d'Alfort." (agent)
+- edition opened: IA `s3id13207740`, leaves 326 and 327; IMG
+- note: the report of Fourier is not printed ("trop étendu"); the names of the other commissioners are not printed.
+
+### L-C12-3
+- claim: The prize was for a physics subject on the course of thermometers and the laws of cooling.
+- class: content of a paper
+- source: as L-C12-2, p. 322.
+- type: D
+- quote: "le prix de physique relatif à la marche des thermomètres et aux lois du refroidissement"
+- translation: "the prize of physics relating to the course of thermometers and to the laws of cooling" (agent)
+- edition opened: IA `s3id13207740`, leaf 326; IMG
+- note: the text of the programme itself, and the year it was set, not found.
+
+### L-C12-4
+- claim: A paper of Dulong and Petit on expansion and the exact measure of temperature was read to the Institut on 29 May 1815.
+- class: date
+- source: Dulong and Petit, as reprinted in Ostwald's Klassiker no. 44, "Das Ausdehnungsgesetz der Gase", Leipzig 1894 (translation of Annales de chimie et de physique 2, 1816, pp. 240 ff.); second printing in another language.
+- type: D (head reproduced in a translation of 1894; the original head not seen)
+- quote: "(Gelesen im Institut, am 29. Mai 1815.)"
+- translation: "(Read at the Institute on 29 May 1815.)" (agent)
+- edition opened: IA `dasausdehnungsg01goog`, OCR offset 66,823 (the digit 29 is read from the OCR "Q9."); label OCR
+- note: the Bulletin gives "Juin 1815" for Biot's report; 29 May 1815 was a Monday (`dates.py`).
+
+### L-C12-5
+- claim: In June 1815 Biot reported to the Institut on the memoir and named the laws of cooling as the purpose of the authors' plan.
+- class: motive
+- source: Bulletin des sciences par la Société philomathique, June 1815, pp. 107 to 112, "Extrait d'un rapport fait par M. Biot sur un Mémoire de MM. Dulong et Petit"; first printing (of an extract).
+- type: D
+- quote: "C'est alors, et seulement alors, que l'on pourra mesurer des quantités de chaleur par le thermomètre, soit d'air, soit de mercure, et que l'on pourra déterminer les vraies lois du refroidissement et de l'échauffement des corps à toutes les températures. C'est ce que les auteurs ont fort bien senti, et ils se préparent à continuer leurs expériences sous ce point de vue" (p. 112, OCR)
+- translation: "Only then can quantities of heat be measured by the thermometer, whether of air or of mercury, and only then can the true laws of cooling and heating of bodies at all temperatures be determined. The authors have felt this very well and are preparing to continue their experiments from that point of view." (agent)
+- edition opened: IA `bulletindesscien13181416plas`, leaves 325 to 330; IMG for the head and for two number sentences, OCR for the quote
+- note: in the three-class table this is a judgement in print (Biot writes about the authors by name; no answer of the authors to Biot was sought); the motive stated is Biot's account of the authors' plan, not the authors' own words; the extract is Biot's text.
+
+### L-C12-6
+- claim: In 1815 the mercury thermometer was said to read 300 deg when the air thermometer read 8 1/3 deg less, and the air thermometer 300 deg corresponded to mercury 310 and a metallic thermometer 320.
+- class: content of a paper
+- source: Bulletin 1815, pp. 110 and 111.
+- type: D
+- quote: "lorsque le premier marque 300 degrés, le second en marque 8 1/3 de moins" and "quand un thermomètre d'air marquerait 300 degrés sur son échelle, le thermomètre à mercure en marquerait 310, et le thermomètre métallique 320."
+- translation: "when the first reads 300 degrees the second reads 8 1/3 less" and "when an air thermometer would read 300 degrees on its scale, the mercury thermometer would read 310 and the metallic thermometer 320." (agent)
+- edition opened: IA `bulletindesscien13181416plas`, leaves 328 and 329; IMG
+- note: later figures: 8.23 (1816) and 7.30 (1817); the two sentences differ by about 1.5 deg.
+
+### L-C12-7
+- claim: The law of cooling in vacuum is V = m a^θ (a^t − 1) with a = 1.0077.
+- class: content of a paper
+- source: Annales de chimie et de physique, tome 7, p. 252 and footnote; first printing; reprint in the Journal de l'École polytechnique XVIIIe cahier (OCR).
+- type: D
+- quote: "On a donc enfin pour la valeur de la vitesse: V = m . a^θ (a^t − 1). Équation qui renferme la loi du refroidissement dans le vide."
+- translation: "One has finally, for the value of the speed: V = m . a^θ (a^t − 1). Equation which contains the law of cooling in vacuum." (agent)
+- edition opened: IA `s3id13207740`, leaf 256; IMG
+- note: a = 1.0077 is rounded from the ratio 1.165 per 20 deg (a = 1.007665); the printed calculated columns use the unrounded value.
+
+### L-C12-8
+- claim: The seven laws recapitulated at the end of the memoir (pp. 365 and 366) are the authors' summary of the whole.
+- class: content of a paper
+- source: Annales 7, pp. 364 to 367; Journal pp. 293 to 294 (reprint).
+- type: D
+- quote: "On voit, par l'énoncé de chacune de ces propositions, que la loi totale du refroidissement qui se composerait de toutes les lois précédentes doit être très-compliquée"
+- translation: "One sees from the statement of each of these propositions that the total law of cooling, which would be made of all the preceding laws, must be very complicated." (agent)
+- edition opened: IA `s3id13207740`, leaves 369 and 370; IMG for laws 2 to 7; OCR for the closing paragraph
+- note: the sixth law prints 0.315 for hydrogen in both printings; the text gives 0.38.
+
+### L-C12-9
+- claim: Dalton's and Leslie's determinations of cooling power and Newton's law are refuted by the authors by one argument: the speed depends on the temperature of the surrounding fluid as well as on the excess.
+- class: quote
+- source: Annales 7, pp. 362 to 363; first printing.
+- type: D
+- quote: "tandis que l'expérience prouve que, toutes choses égales d'ailleurs, cette vitesse change d'une manière très-notable avec la température du fluide qui entoure le corps."
+- translation: "while experiment proves that, all else equal, this speed changes very notably with the temperature of the fluid that surrounds the body." (agent)
+- edition opened: IA `s3id13207740`, leaves 366 to 367; OCR
+- note: three-class table: judgement in print (the authors write against Dalton, Leslie and Martine by name; no answer was sought). Martine is named in the same passage as earlier than Leslie and Dalton.
+
+### L-C12-10
+- claim: Leslie held the independence of the contact loss from the surface only as a likely consequence of two indirect experiments; the authors tested it directly.
+- class: quote
+- source: Annales 7, pp. 340 to 341.
+- type: D
+- quote: "cet habile physicien ne l'a présentée que comme une conséquence vraisemblable de deux expériences indirectes"
+- translation: "this able physicist presented it only as a likely consequence of two indirect experiments" (agent)
+- edition opened: IA `s3id13207740`, leaf 344; OCR
+- note: three-class table: judgement in print; the use of Leslie's method is also stated on pp. 355 to 358 ("dont l'idée est due à M. Leslie"), a use of work.
+
+### L-C12-11
+- claim: The specific heat of iron rises with the temperature in the table of 1817 to 1818 (0.1098 at 0 to 100 deg; 0.1255 at 0 to 350 deg).
+- class: content of a paper
+- source: Annales 7, p. 148; first printing.
+- type: D
+- quote: "Il en est donc des capacités des corps solides comme de leurs dilatabilités; elles croissent avec les températures mesurées sur le thermomètre à air."
+- translation: "So it is with the capacities of solid bodies as with their dilatabilities; they increase with temperatures measured on the air thermometer." (agent)
+- edition opened: IA `s3id13207740`, leaf 152; IMG
+- note: platinum 0.0355 at both ends contradicts "elles croissent" for that metal; the heat-ratio temperature 317.9 for platinum is not reproducible (300.0 from the printed capacities).
+
+### L-C12-12
+- claim: The authors cite earlier laws of cooling by name: Newton (Opuscula II, 425), Kraft and Richmann (Nov. Com. Ac. Pet. I, 195), Martine (1740), Erxleben, Leslie, Dalton, Laroche, Biot, Fourier.
+- class: quote
+- source: Annales 7, pp. 225 to 228; first printing.
+- type: D
+- quote: "Les premières vues relatives aux lois de la communication de la chaleur se trouvent consignées dans les Opuscules de Newton" (p. 225, IMG); Martine "publiée en 1740" (p. 226, IMG)
+- translation: "The first views on the laws of the communication of heat are recorded in the Opuscula of Newton"; Martine "published in 1740" (agent)
+- edition opened: IA `s3id13207740`, leaves 229 to 232; OCR with IMG at p. 226 (1740)
+- note: three-class table: judgement in print or use of work, per name, as stated in part 3; the earlier papers were not opened in this task; the quote field points to part 3 (word-for-word lines are there).
+
+### L-C12-13
+- claim: The order of the authors' names is Dulong, Petit on the heads of the memoir and in the award notice, and Petit, Dulong in the notice of the opening of the sealed note.
+- class: act
+- source: Annales 7, pp. 113, 225, 337, 323, 324; Bulletin 1815 pp. 107 and 109 to 111; Journal p. 189.
+- type: D
+- quote: "MM. Dulong et Petit" (heads) and "M. Petit ... et M. Dulong" (p. 323).
+- translation: not needed.
+- edition opened: as listed; IMG for the heads and pp. 323 and 324, OCR for the Journal and for the Bulletin body
+- note: no printed reason; the Bulletin body also says "MM. Petit et Dulong".
+
+### L-C12-14
+- claim: The memoir as printed has two parts; the instalment of pp. 337 to 367 belongs to the second part.
+- class: content of a paper
+- source: Annales 7, pp. 225, 264, 337; Journal p. 234.
+- type: D
+- quote: "SECONDE PARTIE. Des Lois du Refroidissement." (p. 225, IMG); "( La fin au Cahier prochain. )" (p. 264, OCR); "Du Refroidissement dans l'air et dans les gaz." (p. 337, IMG)
+- translation: "Second part. On the laws of cooling." / "(The end in the next cahier.)" / "On cooling in air and in gases." (agent)
+- edition opened: IA `s3id13207740`; IMG at pp. 225 and 337
+- note: the task text speaks of a "third part"; the print has none.
+
+### L-C12-15
+- claim: The authors say in 1815 that their wish is to find the true laws of cooling, and that this needs the relation between thermometer readings and heat quantities.
+- class: motive
+- source: Ostwald's Klassiker 44 (translation of Annales 2, 1816), [240] to [241].
+- type: D (reproduced in translation)
+- quote: "Dies sind zwei Fragen, welche man müsste beantworten können, um beispielsweise die wahren Gesetze der Abkühlung zu finden; thatsächlich haben wir gerade für diesen Zweck eine Reihe von Untersuchungen unternommen"
+- translation: "These are two questions that one would have to answer in order, for example, to find the true laws of cooling; in fact we have undertaken a series of researches for exactly this purpose." (agent; translation of a translation)
+- edition opened: IA `dasausdehnungsg01goog`, OCR offset 67,441; OCR
+- note: the French wording of 1816 not read; the quote is a translator's German.
+
+## Rows from the gases report (prefix G12; 31 rows; a table with the columns id, source and page, label, quote, translation by the agent)
+
+Prefix G12-. "quote" = as printed (OCR digits marked); "translation" = by the agent. Label as in the head.
+| id | source and page | label | quote | translation (by the agent) |
+|---|---|---|---|---|
+| G12-1 | Dulong 1829, p. 113 | IMG | "(Académie des Sciences; séance du 18 mai 1828.)" | Academy of Sciences; sitting of 18 May 1828. (18 May 1828 was a Sunday: FLAG in 1.1.) |
+| G12-2 | Dulong 1829, p. 156 | IMG | "des volumes égaux de tous les fluides élastiques pris à une même température et sous une même pression, étant comprimés ou dilatés subitement d'une même fraction de leur volume, dégagent ou absorbent la même quantité absolue de chaleur" | equal volumes of all elastic fluids, at one temperature and one pressure, when suddenly compressed or expanded by one same fraction of their volume, give off or take up the same absolute quantity of heat |
+| G12-3 | Dulong 1829, p. 156 | IMG | "les variations de température qui en résultent sont en raison inverse de leur chaleur spécifique à volume constant" | the temperature changes that result are in inverse ratio to their specific heat at constant volume |
+| G12-4 | Dulong 1829, p. 156 | IMG | "Peut-être trouvera-t-on que le nombre des gaz sur lequel cette loi se trouve maintenant appuyée, n'est pas suffisant pour lui donner toute la certitude désirable" | perhaps it will be found that the number of gases on which this law now rests is not enough to give it all the desirable certainty |
+| G12-5 | Dulong 1829, p. 153 | IMG | "le rapport des deux chaleurs spécifiques est, à fort peu près le même" | the ratio of the two specific heats is very nearly the same |
+| G12-6 | Dulong 1829, p. 154 | IMG | "on ne fera aucune difficulté d'attribuer aux erreurs de l'expérience les petites différences que l'on y aperçoit" | one will have no difficulty in assigning the small differences seen there to experimental errors |
+| G12-7 | Dulong 1829, p. 155 | IMG | "des nombres qui diffèrent très-peu de ceux qu'ont obtenus, par des observations directes, Bérard et Laroche" | numbers that differ very little from those that Bérard and Laroche obtained by direct observation (the differences are 1.4 to 16.4 percent: 1.7) |
+| G12-8 | Dulong 1829, p. 150, col. 8 | IMG | "1,421" (air) | the ratio of the specific heats for air, as printed |
+| G12-9 | Dulong 1829, p. 152 | OCR | "Une erreur un peu considérable, même sur une seule de ces données, aurait empêché d'apercevoir la relation existante" | a rather large error, even in one of these data, would have prevented one from seeing the relation |
+| G12-10 | Arago and Dulong 1830, p. 74 | IMG | "Le Gouvernement ayant résolu de soumettre les machines à vapeur à des épreuves préalables, et d'assujettir leur emploi à certaines mesures de sûreté, consulta l'Académie des sciences" | the Government, having resolved to put steam engines to prior tests and to bind their use to certain safety measures, consulted the Academy of Sciences |
+| G12-11 | Arago and Dulong 1830, p. 75 note (1) | IMG | "Le 9 octobre 1823. Bulletin des Lois, n° 637." | on 9 October 1823; Bulletin des Lois no. 637 (OCR gave 7 octobre 1828: wrong) |
+| G12-12 | Arago and Dulong 1830, pp. 76 to 77 | OCR | "Le Gouvernement engagea l'Académie à entreprendre ce travail, qui fut renvoyé à une commission dont la composition a subi quelques changemens pendant la longue durée de son existence" | the Government urged the Academy to undertake this work, which was referred to a commission whose make-up changed somewhat during the long time of its existence |
+| G12-13 | Arago and Dulong 1830, p. 77 | OCR | "MM. de Prony, Arago, Ampère, Girard et moi, qui ai été plus particulièrement chargé de la construction et de l'établissement des appareils" | Messrs de Prony, Arago, Ampère, Girard and I, who was more particularly in charge of building and setting up the apparatus |
+| G12-14 | Arago and Dulong 1830, p. 77 | OCR | "Aucun physicien n'avait été au-delà de 8" | no physicist had gone beyond 8 (atmospheres) |
+| G12-15 | Arago and Dulong 1830, p. 91 | IMG (the 1/100 sentence) and OCR (the 27 atmospheres sentence) | "dans aucun cas, la différence entre le calcul et l'observation ne s'élève à 1/100 ... la loi de compression de l'air atmosphérique ... vérifiée directement jusqu'à 27 atmosphères" | in no case does the difference between calculation and observation reach 1/100; the law of compression of atmospheric air is verified directly up to 27 atmospheres |
+| G12-16 | Arago and Dulong 1830, p. 98 | OCR | "il nous fut impossible d'aller au-delà de 24" | it was impossible for us to go beyond 24 (atmospheres) |
+| G12-17 | Arago and Dulong 1830, p. 108 | IMG | n° 30: "18,1894 m; 23,934 atm; 224°,15 observed; 222,09; 233,4; 224,0; 224,02" | the last observation: 23.934 atm at 224.15 degrees; col. (2) 233,4 is probably a misprint of 223,3 (FLAG, 2.5) |
+| G12-18 | Arago and Dulong 1830, p. 109 | IMG | "La plus grande différence est de 0°,4" | the largest difference is 0.4 degree (the table gives 0.73 at n° 1: FLAG, 2.5) |
+| G12-19 | Arago and Dulong 1830, p. 109 | IMG | "nous sommes persuadés qu'à 50 atmosphères, l'erreur ne serait pas d'un degré" | we are persuaded that at 50 atmospheres the error would not be one degree |
+| G12-20 | Arago and Dulong 1830, p. 107 | OCR | "Le seul coëfficient qui entre dans cette expression a été déduit du terme le plus élevé de nos observations" | the only coefficient in this expression was deduced from the highest term of our observations |
+| G12-21 | Arago and Dulong 1830, p. 101 | OCR | "à la température de 215° cent., la force de la vapeur serait de 35 atmosphères, tandis que nous l'avons trouvée seulement de 20" | at 215 degrees centigrade the force of steam would be 35 atmospheres, whereas we found only 20 (a communication from Perkins to Clément) |
+| G12-22 | Petit 1818, p. 287 | IMG | "La théorie des machines, envisagée sous ce point de vue, est presque entièrement à créer." | the theory of machines, seen from this point of view, is almost wholly still to be created |
+| G12-23 | Petit 1818, p. 294 | IMG | "d'élever à un mètre un poids de 17 kilogrammes" (steam) and "72 kilogs,2, résultat plus que quadruple de celui que donne la vapeur" (air) | to raise 17 kilograms by one metre (steam); 72.2 kilograms by one metre, more than four times the result of steam (air); 72.19 recomputed, 4.25 times |
+| G12-24 | Petit 1818, p. 294 | IMG | "Quoique je ne prétende déduire du rapprochement que je viens de faire aucune conséquence relative au meilleur moyen d'employer l'action de la chaleur comme force motrice" | although I do not claim to draw from this comparison any conclusion about the best way to use the action of heat as a motive force |
+| G12-25 | Petit 1818, p. 290 | OCR | "une journée de travail d'un animal" | a day's work of an animal (the only use of "travail") |
+| G12-26 | Petit 1818, pp. 297 to 298 | OCR | "qui s'est occupé de l'application du principe des forces vives à la théorie des machines, et qui m'a dit être parvenu, de son côté, à plusieurs des résultats rapportés dans ce Mémoire" | who has worked on applying the principle of vis viva to the theory of machines, and who told me he had reached, on his own, several of the results in this memoir (about Ampère) |
+| G12-27 | Dulong 1838 (Arago), p. 871 | OCR | "Après avoir reçu ... la lettre ci-jointe de M. Hess, de Pétersbourg, j'ai regardé comme un devoir de chercher sans retard si les lois relatées par ce savant académicien, résultaient des nombres consignés dans un journal d'expériences dont la famille de M. Dulong m'a fait l'honneur de me confier le dépouillement. Mes espérances, sous ce rapport, ne se sont pas réalisées." | after receiving the attached letter of Mr Hess of St Petersburg, I considered it a duty to look without delay whether the laws he reported followed from the numbers in a laboratory journal that Dulong's family honoured me by entrusting to me for sorting; my hopes in this respect were not met |
+| G12-28 | Dulong 1838 (Arago), p. 877 | OCR | "M. Dulong paraît avoir soupçonné l'existence d'un rapport simple entre les chaleurs spécifiques et les quantités de chaleur dégagées par une même absorption d'oxigène dans la combustion ; les nombres qu'on lit dans le tableau précédent paraissent favorables à cette idée." | Dulong seems to have suspected a simple relation between the specific heats and the quantities of heat given off by the same absorption of oxygen in combustion; the numbers in the table above seem favourable to that idea (words of Arago, from a loose sheet) |
+| G12-29 | Comptes rendus 7, pp. 601 to 604 | OCR | "on a trouvé au milieu des cendres de la cheminée du cabinet de M. Dulong, un petit carré de papier offrant en regard du nom de beaucoup de substances gazeuses, des chiffres qui semblent mettre sur la voie de deux belles lois" | a small square of paper was found among the ashes of the chimney of Dulong's study, with figures against the names of many gaseous substances that seem to point to two fine laws |
+| G12-30 | Comptes rendus 7, pp. 871 to 872 | OCR | "Il se dégage la même quantité de chaleur, pour la même quantité d'oxigène, soit qu'il se produise une combinaison comme R + O ou comme R + 2O." | the same quantity of heat is given off for the same quantity of oxygen, whether a compound like R + O or like R + 2O forms (law 3 in Hess's list; Hess writes it from his own journal, summer 1837) |
+| G12-31 | Comptes rendus 7, p. 128 or 129 | OCR | "tous les membres présents de l'Académie ont assisté, le 20, aux obsèques de M. Dulong" | all the members of the Academy present attended the funeral of Mr Dulong on the 20th (sitting of Monday 23 July 1838; 20 July 1838 was a Friday) |
+31 rows. **Page correction:** the funeral notice stands between the OCR page markers "(128)" and "( 130 )" of tome 7, that is on p. 128 or 129 (the marker of p. 129 is not in the OCR); the "p. 292" that sections 4.1 and 8 (and `dates.py`) first gave is wrong. The note on the scrap in the ashes stands after the markers "( 600 )" and "( 601 )" and before "( 604 )", so on pp. 601 to 604 (not only 603 to 604); the date of the sitting, 17 September 1838, is from the OCR header and is not checked on the image. No page of the Comptes rendus was compared with an image.
+
+## Rows from the lives report (prefix V12; 23 rows; a table with the columns row, claim, source, type, label, status)
+
+| Row | Claim | Source | Type | Label | Status |
+|---|---|---|---|---|---|
+| V12-1 | Dulong born at Rouen at the beginning of 1785; orphan at 4; École polytechnique at 16; left for illness | A1 pp. 581 to 582 | D | IMG | supported; day of birth not found |
+| V12-2 | Dulong lost an eye and two fingers (no date, no cause named) | A1 p. 583 | D | IMG | supported as injury; "nitrogen chloride, 1811" not supported by any document opened |
+| V12-3 | Dulong left his family nothing but the memory of his work | A1 p. 583 | D | IMG | supported |
+| V12-4 | Prize report 2 March 1818 (authors: Petit and Dulong, "professeur à l'École royale d'Alfort") | AC7 p. 323 | D | IMG | supported |
+| V12-5 | Prize awarded 16 March 1818 | AC7 p. 324 | D | OCR | supported |
+| V12-6 | Dulong elected 27 Jan. 1823, 36 against 20 for Fresnel | AC22 | D | OCR | supported |
+| V12-7 | Dulong's funeral 20 July 1838; death day not found (19 or 18 July: SEC only) | A1 n.; CR7 | D | OCR | supported for the funeral |
+| V12-8 | At death Dulong was director of the studies at the École polytechnique | CR7 20 and 27 Aug. 1838 | D | OCR | supported |
+| V12-9 | Petit born 2 Oct. 1791 at Vesoul; École centrale at Besançon | B1 p. 327 | D | IMG | supported ("lycée" is wrong) |
+| V12-10 | Petit doctor of sciences 1811; professor-adjoint at 23; titular 1815 | B1 p. 328 | D | IMG | supported |
+| V12-11 | Petit married in Nov. 1814 a daughter of Carrier; brother-in-law of Arago | B1 p. 334 | D | IMG | supported |
+| V12-12 | Petit's wife died 5 April 1817; "sixteen months" is wrong by about 13 months | B1 p. 335 | D | IMG | supported; internal flag |
+| V12-13 | Petit died 21 June 1820, "vingt-neuf ans" (28 completed years); "maladie de poitrine", not named tuberculosis | B1 p. 335 | D | IMG | supported; Jamin's 29 June differs |
+| V12-14 | Division of work between Dulong and Petit | none | | NO | not found at a document of the time |
+| V12-15 | Order of names varies: Petit-Dulong (AC7 p. 323; 1819 head), Dulong-Petit (AC7 p. 113, p. 324; JEP 11 p. 189) | as listed | D | IMG/OCR | supported |
+| V12-16 | Letter of 1 March 1819: Berzelius and Dulong work together on the composition of water | RB p. 185 | D | IMG | tie, supported; place by inference |
+| V12-17 | 15 Jan. 1819: Berzelius gave Dulong a half copy of his tables; Dulong lectured from it | RB p. 181 | D | IMG | tie |
+| V12-18 | 2 May 1819: Berzelius's first judgement on Dulong's law (names Dulong only) | RB p. 190 | D | IMG | supported; two flags |
+| V12-19 | Berzelius visited Dalton in 1818 | RB pp. 82 to 300 (OCR) | | NO | not supported |
+| V12-20 | Dalton's Remarks on Berzelius's essay, Annals vol. 3, March 1814, p. 174 | Annals of Philosophy 3 | D | OCR | supported (judgement in print) |
+| V12-21 | Dulong with Gay-Lussac: letter of 1818 | AC8 pp. 103 to 104 | D | OCR | tie |
+| V12-22 | Dulong with Thénard (note 15 Sept. 1823), Ampère (report) | AC23, AC25 | D | OCR | ties |
+| V12-23 | CR7 séance of the adjournment is Mon. 3 Dec. 1838 (header prints "5") | CR7 p. 965; `dates.py` | D | OCR | flag, page image not opened |
+
+## Ties (lives report, section 5: the visitor tie and the other ties)
+
+**VISITOR TIE: Berzelius and Dulong measure the composition of water, March 1819.**
+- (a) Letter of **1 March 1819** (dateline "Paris den 1 mars 1819"; the OCR gave "i mars"; the page image reads "1 mars"), extract to **C. Palmstedt** (by the section heading: inference). Place: the sentence does not name a place; the page before says that he still lives at Arcueil and works all day in the laboratory (p. 184, IMG); the letter of 25 March says that he finished his analyses at Arcueil and had been in Paris for 8 days. The place of the joint experiments is Arcueil by inference only. Sentence word for word, IMG p. 185: "Jämte dessa är jag sysselsatt att i sällskap med Dulong närmare bestämma vattnets sammansättning, än hittills skett; vid försöken öfver koboltoxidens sammansättning fann jag åter detsamma som förut, att vattnet måtte hålla mer syre, än vi trott, och kom att nämna det åt Dulong, som yttrade, att han funnit vätgasens egentliga vikt ringare, än Biot uppger. Detta gaf oss anledning att företaga en series af försök, som ännu ej är fullt slutad. Vi finna vattnet sammansatt af 88,94 d. syre mot 11,06 d. väte ... Vätgasens egentliga vikt är 0,0695, och vikten af en partikel väte är 6,25 eller något ringare." Translation by the agent: "Besides these I am occupied, in company with Dulong, with determining the composition of water more closely than has been done so far; in the experiments on the composition of cobalt oxide I found again what I had found before, that water must hold more oxygen than we had thought, and I happened to mention it to Dulong, who said that he had found the specific weight of hydrogen gas less than Biot gives it. This gave us occasion to undertake a series of experiments, which is not yet fully finished. We find water composed of 88.94 parts oxygen to 11.06 parts hydrogen ... The specific weight of hydrogen gas is 0.0695, and the weight of a particle of hydrogen is 6.25 or somewhat less." ("egentliga vikt" is printed in the letter: the term is quoted as printed.)
+- (b) The joint paper (1820): **not obtained**. Annales de chimie et de physique tome 15 (1820) is not on IA (no item `s3id13207830`; the search found only tomes 11 to 14 and 16 to 21), and it is not in the Commons PDFs listed. Head (authors' order, pages, date read): **not read**; see `ch12-atoms.md`. Third-party reports of the joint work in the Annals of Philosophy (Thomson, 1820, OCR): vol. 15: experiments "by Berzelius, Dulong, Davy, and myself"; vol. 16: "The first persons who attempted to verify Dr. Prout's conclusion were Berzelius and Dulong. They found the specific gravity of hydrogen gas only 0·0688, or 0·0689" (the number differs from 0·0695 of the letter of 1 March 1819: two documents, two dates; not reconciled).
+- (c) Dulong's own words: none on the water found in this task (Dulong to Gay-Lussac 1818: "la profonde estime et l'amitié sincère", AC8 p. 103, a different matter).
+- (d) Class and verdict: **tie** (joint experiments; each acts on the other: Berzelius gives the observation on the cobalt oxide, Dulong gives the weight of hydrogen, "Detta gaf oss anledning"). Quote status IMG. Type D. The place and the joint paper's head are open points.
+- (e) "Dulong and Petit's 1819 table used Berzelius's 1818 weights, rescaled": **use of work** until a document shows two acts. New: two acts before 12 April 1819: Berzelius gives Dulong "ett halft exemplar af tabellerna" (letter of 15 Jan. 1819, IMG p. 181) and Dulong lectures from them (same letter). Whether the memoir used those tables: not read here (task `atoms`). Which tables: not named in the passage ("tabellerna"); the Essai of 1818 is an inference.
+
+**Dulong and Petit (joint work): tie.** Documents: prize report 2 March 1818 (AC7 p. 323, IMG; sealed note names both); award 16 March 1818 (AC7 p. 324, OCR); the head of the memoir (AC7 p. 113, IMG); memoir of 12 April 1819 "ils présentèrent" (B1 p. 333, IMG); "communauté de travail" (B1 p. 335, IMG). Order of names: see section 3.
+
+**Petit and Arago: tie** (brother-in-law and friend: B1 p. 334, IMG; joint work on refraction: B1 p. 329, IMG). **Petit and Hachette: tie** (B1 p. 327, IMG). **Petit and Magendie: tie** (physician: B1 p. 335, IMG). **Petit and the École polytechnique: tie** (pupil, répétiteur, professor: B1 p. 328; monument by pupils: B1 p. 335).
+
+**Dulong and Gay-Lussac: tie** (letter in print, AC8 pp. 103 to 104, OCR). **Dulong and Thénard: tie** (note of 15 Sept. 1823; Berzelius letter of 15 Jan. 1819 shows Dulong substituting for Thénard). **Dulong and Ampère: tie** (joint report, AC25). **Dulong and Arago: tie** (joint table of steam elasticity, Arago's statement, type R, not located in a document of the time; Arago at the grave and as sorter of papers, 1838). **Dulong and Berthollet (Arcueil): no tie found** (A1 does not name Berthollet; Wikipedia fr "préparateur" is SEC; not searched in the Arcueil Mémoires). **Berzelius and Berthollet, Gay-Lussac, Thénard, Arago, Biot, Chevreul, Brongniart, Clément, Gahn (1818 to 1819):** ties by letters of RB pp. 178 to 198 (rows above). **Berzelius and Laplace:** no document found in RB pages read (not searched by name). **Berzelius and Poisson, Fourier, Fresnel, Hachette, Desormes, Mitscherlich, Despretz:** not searched.
+
+**Dalton and Berzelius: tie in two directions, in print.** (1) Berzelius's essay, Annals of Philosophy 1813 to 1814 (reused `ch10-later.md` 3.2 to 3.11): Dalton says it ascribes to him "the principal share in announcing and developing the corpuscular or atomic theory". (2) **Dalton, "Remarks on the Essay of Dr. Berzelius on the Cause of Chemical Proportions", Annals of Philosophy vol. 3, no. III, March 1814, p. 174** (IA `annalsphilosoph07thomgoog`, OCR offset 584,728; the contents list the article at p. 174; the head reads "(Read before the Manchester Society, Dec. 24, 1813.)"). Class: judgement in print, both directions. Quote (OCR, label OCR): "the scruples of one who has so eminently distinguished himself as a fellow labourer in the same field of science, and whose views and opinions in a great measure approximate to my own, are certainly entitled to consideration" and "Dr. B. seems to hold it necessary that all atoms should be of the same size ... Now this is no part of my doctrine." Did Berzelius answer in print: **not found** in the volume opened (vols 4 to 8 not searched). Visit of 1818: **not supported** (see above). Dalton's views on the atoms of Berzelius: not read.
+
+**Berzelius and Thomson (1818 tables; complaint 1814 to 1815): not reached** (the Annals vol. 12 pp. 336 ff. not opened). Thomson's two reports of the joint water work are above.
+
+**Berzelius, Dulong and phosphorus (Annales tome 10): not reached.**
+
+## Timeline 1815 to 1838 (lives report, section 6; the weekday of 12 June 1819 is wrong: see mark 2)
+
+| Date | Act | Source | Type | Label |
+|---|---|---|---|---|
+| 1815 (Mon. 29 May: task) | Paper on expansion read: **not tested here** (task `cooling`). | not opened | | NO |
+| 1815 | Petit becomes titular professor of physics at the École polytechnique. | B1 p. 328 | D | IMG |
+| 1816 | Founding of the Annales de chimie et de physique: not tested here (earlier chapters). | | | NO |
+| 1817 | Arcueil tome 3 members' list (reuse `ch10-lives.md` BT11). Sat. 5 April: Petit's wife dies. | B1 p. 335 | D | IMG |
+| Sat. 21 Feb. 1818 | Petit named member of the Société philomathique. | B1 p. 328 | D | IMG |
+| Mon. 2 March 1818 | Prize report (Fourier). | AC7 p. 322 to 323 | D | IMG p. 323 |
+| Mon. 16 March 1818 | Prize awarded to Dulong and Petit. | AC7 p. 324 | D | OCR |
+| Mon. 23 March 1818 | Letter of Berzelius to Berthollet read. | AC7 p. 324 | D | OCR |
+| 1818 (before 4 May) | Dulong's letter to Gay-Lussac. | AC8 pp. 103 to 104 | D | OCR |
+| 24 Aug. 1818 | Berzelius at Paris: reuse BZ10, BT12 (not re-tested). | ch10 | | |
+| Mon. 19 Oct. 1818 | Berzelius's first Paris extract. | RB p. 169 | D | IMG |
+| Fri. 15 Jan. 1819 | Berzelius reports the gift of tables to Dulong. | RB p. 181 | D | IMG |
+| Mon. 1 March 1819 | Letter: the water experiments with Dulong. | RB p. 185 | D | IMG |
+| Mon. 12 April 1819 | Memoir on specific heats presented at the Institut (date only). | B1 p. 333 | D | IMG |
+| Sun. 2 May 1819 | Berzelius's judgement on Dulong's law. | RB p. 190 | D | IMG |
+| Thu. 13 May 1819 | Berzelius, Dulong, Clément, Gahn at Jouy (announced 12 May). | RB p. 191 | D | OCR |
+| Mon. 12 June 1819 | Berzelius leaves Paris with Brongniart. | RB p. 198 | D | OCR |
+| 1820 | Joint paper on water (Annales tome 15): **not obtained**. | | | NO |
+| Wed. 21 June 1820 | Petit dies. | B1 p. 335 | D | IMG |
+| Thu. 15 Feb. 1821 | Biot reads the notice on Petit. | B1 p. 327 | D | IMG |
+| 2 Dec. 1822 | Dulong's memoir on animal heat presented at the Académie (reported 23 Dec. 1822). | CR7 pp. 603 to 604 | D (statement of 1838) | OCR |
+| Mon. 20 Jan. 1823 | Presentation of candidates. | AC22 | D | OCR |
+| Mon. 27 Jan. 1823 | Dulong elected (36 votes; Fresnel 20). | AC22 | D | OCR |
+| Mon. 31 March 1823 | Royal ordinance confirming Dulong read. | AC22 | D | OCR |
+| Mon. 15 Sept. 1823 | Note of Dulong and Thénard read. | AC23 p. 440 | D | OCR |
+| 1823 (steam commission, Poncet) | **Not found** (members, day). | | | NO |
+| 1829 (gases), 1830 (report), 1832 (posts, Clapeyron's memoir 31 Dec. 1832: chapter 13, date only) | **Not reached** here: tasks `gases`, chapter 13. | | | NO |
+| 1840 to 1841 | Regnault: chapter 14, date only. | | | |
+| Fri. 20 July 1838 | Dulong's funeral; Arago's speech. | A1 p. 581 n. | D | OCR |
+| Mon. 23 July 1838 | Académie notes attendance at the funeral "le 20". | CR7 | D | OCR |
+| Mon. 30 July; 20 Aug.; 27 Aug. 1838 | Director of the École: Arago commission; Coriolis presented (20 Aug.), elected 42 of 43 (27 Aug.). | CR7 pp. 285 to 288, 443, 485 | D | OCR |
+| Mon. 17 Sept. 1838 | Arago on Dulong's papers. | CR7 pp. 603 to 604 | D | OCR |
+| Mon. 22 Oct. 1838 | Candidacy for his place in the section of physics. | CR7 p. 746 | D | OCR |
+| Mon. 3 Dec. 1838 (printed "5") | Place adjourned six months: 29 for, 18 against. | CR7 p. 965 | D | OCR |
+| 1855 | Arago's speech in Notices biographiques 3 (reprint). | A1 | R | IMG |
+
+## Usual stories tested (lives report, section 9)
+
+- "Dulong lost an eye and fingers in an explosion of nitrogen chloride": the eye and two fingers are in A1 p. 583 (IMG); "nitrogen chloride" and "1811" are **not** in the document; Wikipedia fr says explosion Oct. 1812 (SEC): not supported as a document-based date.
+- "Dulong was a poor orphan who left the École polytechnique without a degree": orphan at 4 and entry at 16 are supported (A1, IMG); the cause of leaving is **illness** ("une grave indisposition"), not poverty; "no degree" is not stated; "an aunt at Auxerre" is **not** in A1.
+- "Petit entered at 16 and held a doctorate at 20": entry at 16 and first place supported (B1 p. 328); year 1807 by computation; the doctorate is dated 1811 (B1), so age 19 or 20 depending on the day; thesis day 30 Nov. 1811 is SEC.
+- "Petit died of tuberculosis at 28": Biot: "maladie de poitrine", death 21 June 1820, "vingt-neuf ans" (28 completed years). The word tuberculosis is a later diagnosis.
+- "Dulong and Petit won the prize in 1818": supported (AC7 pp. 322 to 324, 113).
+- "Dulong and Berzelius measured the composition of water together at Arcueil": the letter says "i sällskap med Dulong"; the place Arcueil is inferred (see block).
+- "Berzelius visited Dalton in 1818": not supported.
+- "Dalton and Berzelius quarrelled in print": one print found (Dalton 1814, courteous: "fellow labourer"); no answer found; "quarrelled" is not supported by the one print.
+- "Berzelius accepted the rescalings by 1826": task `atoms`.
+
+## Not found (lives report, section 10)
+
+Dulong: day of birth; aunt, Auxerre, school; thesis and year of the doctorate in medicine; Berthollet; nitrogen chloride and the explosion date; Alfort dates; professor and director dates at the École; Faculté chair 1832; secretary 1832; foreign honours; marriage; steam commission 1823; report 1830; the seat taken in 1823. Petit: the prize sum; the thesis page; Arago's notice; Moniteur June 1820; Bulletin philomathique 1820; the funeral éloges; the division of the work; the first Arago-Petit paper (Biot's "1814"). Berzelius: Dalton visit; answer to Dalton; Thomson 1818 tables; phosphorus papers; the joint paper on water (tome 15 not on IA). Not reached by choice of work order: images (part 7 of the task), the Arago rows beyond 8, the later Berzelius life to 1848.
+
+## Petit and Dulong 1819: symbol table (atoms report 3)
+
+| name as printed | meaning in the words of the memoir | unit / scale | page |
+|---|---|---|---|
+| "chaleurs spécifiques" (also "capacités") | the heat that a body needs for a given rise of temperature, compared with water | water = 1 (footnote 1 p. 403: "La chaleur spécifique de l'eau est prise pour unité.") | 403 |
+| "poids relatifs des atomes" ("poids de l'atome", "poids spécifique des atomes", "poids spécifique des molécules élémentaires") | the relative weight of the atom of a simple body | oxygen = 1 (footnote 2 p. 403: "Le poids de l'atome d'oxigène est supposé égal à un.") | 403, 404, 406 |
+| "produits du poids de chaque atome par la capacité correspondante" | the weight of the atom times the specific heat; the memoir says it expresses "les capacités des atomes de différente nature" | no unit | 403, 405 |
+| "capacité pour la chaleur" | the quantity that the law says is the same for the atoms of all simple bodies | | 405 |
+| "excès sur le milieu ambiant" | the temperature of the body above the enclosure | degrees (centigrade not named on these pages), "entre 10° et 5°" | 400 |
+| "tension ... de 2 millimètres environ" | the pressure of the air in the enclosure | millimetres (of mercury not stated) | 401 |
+| "30 grammes", "15 minutes" | the largest mass (gold, platinum) and the shortest duration of cooling | grams; minutes | 402 |
+| "demi-centième de degré" | the largest error of reading of the thermometer | degree | 400 |
+The column "meaning" is the agent's gloss in plain words; the memoir defines none of these terms (appendix A).
+No other symbol: the memoir prints **no equation and no formula** (p. 402: "Il resterait maintenant à indiquer la formule qui sert à calculer les observations ; mais ... nous nous réservons de reprendre quand nous publierons les résultats définitifs").
+
+## The table of p. 403, as printed and recomputed (atoms report 4a)
+
+Column heads (as printed, small capitals): "CHALEURS SPÉCIFIQUES (1)." / "POIDS RELATIFS des atomes (2)." / "PRODUITS du poids de chaque atome par la capacité correspondante." Footnotes: "(1) La chaleur spécifique de l'eau est prise pour unité." "(2) Le poids de l'atome d'oxigène est supposé égal à un." Printed order of the rows (the order is by increasing specific heat; the print has the decimal comma).
+| row (as printed) | specific heat | weight | product | c x w (exact) | product minus c x w, 4 decimals | deviation of the product from the mean 0.37528 (%) |
+|---|---|---|---|---|---|---|
+| Bismuth | 0,0288 | 13,30 | 0,3830 | 0.383040 | 0 | +2.056 |
+| Plomb | 0,0293 | 12,95 | 0,3794 | 0.379435 | 0 | +1.097 |
+| Or | 0,0298 | 12,43 (last digit partly covered by an ink spot in the print; 3 is the only digit that is consistent with the product 0,3704) | 0,3704 | 0.370414 | 0 | -1.302 |
+| Platine | 0,0314 | 11,16 | 0,3740 | **0.350424** | **+0.0236 FLAG** | -0.342 |
+| Etain | 0,0514 | 7,35 | 0,3779 | 0.377790 | +0.0001 (**FLAG**: rounding gives 0.3778, truncation 0.3777) | +0.697 |
+| Argent | 0,0557 | 6,75 | 0,3759 | 0.375975 | -0.0001 (fits truncation; rounding gives 0.3760) | +0.164 |
+| Zinc | 0,0927 | 4,03 | 0,3736 | 0.373581 | 0 | -0.449 |
+| Tellure | 0,0912 | 4,03 | 0,3675 | 0.367536 | 0 | -2.074 |
+| Cuivre | 0,0949 | 3,957 | 0,3755 | 0.375519 | 0 | +0.057 |
+| Nickel | 0,1035 | 3,69 | 0,3819 | 0.381915 | 0 | +1.763 |
+| Fer | 0,1100 | 3,392 | 0,3731 | 0.373120 | 0 | -0.582 |
+| Cobalt | 0,1498 | 2,46 | 0,3685 | 0.368508 | 0 | -1.808 |
+| Soufre | 0,1880 | 2,011 | 0,3780 | 0.378068 | -0.0001 (fits truncation; rounding gives 0.3781) | +0.724 |
+Comparison with the step 5 text (`EVIDENCE.md` line 2974): 39 numbers compared, **0 differences** (the script prints this). The table has 13 rows, no uncertainty column, no row for any compound. (The ink spot on the gold weight and the stain on the product of copper do not change a digit.)
+Recomputation (`table1819.py`, exact fractions): mean of the 13 printed products 0.3752846; max 0.3830 (bismuth); min 0.3675 (tellurium); max/min 1.04218; (max - min)/mean 4.130 %; rows within 1 % of the mean: 7; within 2 %: 11; rows beyond 2 %: bismuth (+2.056), tellurium (-2.074). Platinum has three readings (the product as printed 0.3740; the product c x w = 0.350424; the row excluded). Reading A (printed): mean 0.37528, spread 4.130 %, largest deviations tellurium -2.074, bismuth +2.056, cobalt -1.808; 7 rows within 1 %, 11 within 2 %. Reading B (platinum as c x w): mean 0.37347, spread 8.722 %, largest deviation platinum -6.171, then bismuth +2.551, nickel +2.257; 5 within 1 %, 10 within 2 %. Reading C (platinum excluded, 12 rows): mean 0.37539, spread 4.129 %, tellurium -2.102, bismuth +2.027, cobalt -1.836; 6 within 1 %, 10 within 2 %. **FLAG** printed for tellurium (largest |deviation| under readings A and C, by 0.018 and 0.075 percentage points over bismuth); under reading B the platinum row deviates most. Cobalt is the third largest under A and C. The ratio of the specific heats of zinc and tellurium (same weight 4.03): 0.0927 / 0.0912 = 1.0164 (they differ by 1.62 % of the zinc value; the memoir does not mention that two bodies carry the same weight).
+Sense of the columns: the memoir calls the third column "produits du poids de chaque atome par la capacité correspondante" and p. 404 says these products are "les capacités des atomes de différente nature" (p. 405: "les produits dont il s'agit, et qui expriment les capacités des atomes de différente nature"): in the memoir's own words, the product **is** the "capacité de l'atome" with oxygen = 1 and water = 1. No unit named.
+
+## Tables that the memoir of 1819 does not print (atoms report 4b)
+
+(i) No table of mean specific heats at two temperatures (0 to 100 degrees and 0 to 300 degrees): **not printed in this memoir** (checked on every page, on the image). The only temperature range: "entre 10° et 5° d'excès sur le milieu ambiant" (p. 400). (ii) No table of compound bodies, liquids or gases (they are referred to without numbers, pp. 406-408). (iii) No other table of numbers.
+**So the usual statement "the memoir shows (or its authors remark) that specific heats rise with temperature" is not found in the memoir of 1819.** The memoir states no temperature of the cooling bodies, except the excess over the ice-cooled enclosure (the surroundings are at the temperature of melting ice, p. 401, so the bodies were at 5 to 10 degrees above melting ice, in the unit of the thermometer; the unit is not named in these pages).
+
+## Chain of the result of 1819 and of the weights and the water (atoms report 5)
+
+1. p. 398: all earlier attempts to find "quelques lois dans les chaleurs spécifiques des corps" failed; measures are "extrêmement erronées". (A statement; no data.)
+2. pp. 399-402: the method of cooling in a rarefied-air enclosure at 0 degrees with a small silver vessel of powder; excess 10 to 5 degrees; thermometer read to a "demi-centième de degré"; masses at most 30 g; cooling lasts at least 15 minutes. (Described; the formula and the corrections are "réservés"; the agreement with mixtures or the calorimeter is asserted without a number.)
+3. p. 402: only the determinations "sur lesquelles nous ne conservons plus de doute" are printed. (A selection by the authors; the criterion for "doubt" is not given; how many bodies were measured and left out: not printed.)
+4. p. 403: the table (13 simple bodies) with weights "supposé" oxygen = 1; the weights "se déduisent ... des rapports que l'on observe entre les quantités pondérales des substances élémentaires qui s'unissent". (No analysis, no source, no oxide formula printed.)
+5. pp. 403-404: "il doit toujours y avoir quelque chose d'arbitraire" in the number of atoms of each kind in a compound; the indetermination reaches "au plus deux ou trois nombres" with simple ratios; "il n'est aucune des déterminations auxquelles nous nous sommes arrêtés qui ne soit d'accord avec les analogies chimiques les mieux établies". (A statement; the analogies are not listed.)
+6. p. 404: heat of the particle = specific heat of the body divided by the number of particles in unit weight; the number of particles is inversely as the weight of the atom; so multiply the specific heat by the weight of the atom. (Follows, with the wording slip noted above; this is the definition of "capacité de l'atome".)
+7. pp. 404-405: the products are nearly equal; the differences are attributed to errors "dans la mesure des capacités" and "dans les analyses chimiques". (No error figures; the products are computed from weights that the authors chose among simple multiples; step 4 and step 5 leave open that the choice was made to make the products equal. The memoir itself says so: "nous avons dû nous décider en faveur de celle qui établissait la relation la plus simple", p. 405.)
+8. p. 405: the law "Les atomes de tous les corps simples ont exactement la même capacité pour la chaleur." (Does not follow as "exactement": the observed spread of the products is 4.13 % and the authors give no bound for the errors; it follows only as "à quelques centièmes près", for these 13 bodies, with these weights.)
+9. pp. 405-406: the law may serve as a check on analysis and "dans certains cas même ... le moyen le plus exact de parvenir à la connaissance des proportions de certaines combinaisons" (a promise); it would fix the weights "d'une manière certaine et uniforme" if no fact contradicts it (conditional).
+10. p. 406: the law seems independent of the form of the body; supported by Laroche and Bérard's oxygen and nitrogen (within "erreurs probables"; no number), hydrogen "un peu trop faible", explained by an error that the authors estimate (no number).
+11. pp. 407-408: for compounds, "un rapport très-simple" between the capacity of compound atoms and of elementary atoms; no number; the heat of combination has "aucun rapport avec la capacité des élémens".
+Completeness at the level "each step can be checked by a reader with PhD-level mathematics": **no**. Missing: the raw cooling data; the formula; the corrections (conductibility, radiation, the silver vessel and the thermometer's heat capacity); the analyses behind each weight; an error budget. A modern proof (or measurement) must add: calorimetric specific heats with stated errors (the memoir itself reserves them); atomic weights fixed independently of the heat law (vapour densities, Avogadro's rule, isomorphism); the rule of the law as a limit at high temperature (the products depend on temperature and fail for light bodies).
+
+
+### Chain for source 3 (weights) and source 4 (water)
+1. The memoir prints 13 weights (p. 403) and names no source (L-A12-5).
+2. The Essai prints 13 weights on its own scale (oxygen atom = 100; per paragraph, one weight, with the number of oxygen atoms that Berzelius assumes). Divided by 100, 12 of them lead to the memoir weights by a simple fraction (appendix E). **Follows by arithmetic:** the numbers agree. **Does not follow:** that Dulong and Petit took them from the Essai; the memoir says nothing; no letter or proof sheet read.
+3. The factors are 1/2 (8 rows), 3/4 (bismuth), 1/4 (silver), 1/3 (cobalt), 1 (sulphur). The memoir says (p. 405) that the authors chose "celle qui établissait la relation la plus simple". **Tested here:** with the Essai weights the products fall in five groups (0.38; 0.51; 0.74 to 0.77; 1.11; 1.51), with the memoir weights in one (appendix E). So the factors are the ones that equalise the products. This is the agent's test; the memoir gives no list.
+4. Water: three weighings of copper oxide and of the calcium-chloride tube give 12.434, 12.601, 12.418 H per 100 O, mean printed 12.488 (p. 389). The inference from the mean to "the old number 13.27 is wrong" holds if the three experiments are the same kind of measurement; the uncertainty is not printed; the three values span 0.183 (1.5 % of the mean). The printed mean is 0.0037 above the mean of the printed column (FLAG, appendix F).
+
+## Inputs from other persons, memoir of 1819 (atoms report 6)
+
+| what | from whom | citation as printed | page | confirmed? |
+|---|---|---|---|---|
+| the weights of the 13 atoms | not named | "comme on le sait", "le soin que l'on a mis depuis quelques années dans la détermination des proportions de la plupart des composés chimiques" | 403 | no source printed |
+| the principle that heat is proportional to capacity | Irvine, Crawford (rejected) | named, no citation | 397 | not opened (earlier chapters) |
+| the hypothesis that the particles of elastic fluids hold equal quantities of heat | Dalton (rejected) | "une hypothèse très-ingénieuse proposée par M. Dalton"; "C'est ce que M. Dalton a fait" | 397-398 | no title or page; compare Dalton 1808 `ch09-table.md` 2.5 (not recomputed) |
+| good measures of specific heat | Laplace and Lavoisier; Laroche and Berard (gases only) | named, no citation | 398 | not opened here |
+| cooling method | Mayer; Leslie | named, no citation | 399 | not opened here |
+| gas specific heats O, N, H | Laroche and Berard | "les expériences de MM. Laroche et Berard" | 406 | chapter 11 |
+| heats of combustion; latent heat | Lavoisier; Laplace; Black | named | 409 | not opened here |
+| the carbon arc in the pile; electrical state of combining bodies | Davy; Hisinger and Berzelius | named | 411-412 | not opened here |
+| contraction of carbon disulphide and alcohol | Gay-Lussac | "La belle observation de M. Gay-Lussac" | 413 | not opened here |
+| the thermometer, the enclosure and its laws of cooling | the authors' own earlier work (not cited) | "les lois du refroidissement" (p. 399); "la connaissance des lois de la communication de la chaleur" (p. 401); "nos propres expériences nous l'ont appris" (p. 398) | 398-401 | the prize memoir is not cited by name on any page |
+
+## Words: atome, molécule, particule, capacité, loi, chaleur (atoms report, appendix A)
+
+- "atome": **pp. 403 to 413 many times.** First use p. 403 (heads of columns) and p. 396 as "théorie atomistique". Statement of what an atom is: **none** (no definition). "Le poids de l'atome d'oxigène est supposé égal à un" (p. 403 fn 2). "nombre réel d'atomes de chaque espèce qui entrent dans une combinaison" (pp. 403-404): the atom is the unit that enters a combination in whole numbers; "atomes composés" (p. 407): the compound has an atom too; "atomes simples" (p. 407).
+- "molécule(s)": p. 396 "l'action individuelle des molécules matérielles"; p. 404 "poids spécifique des molécules élémentaires" (the same thing as "poids spécifique des atomes", p. 405); p. 408 "celle qu'on regarde comme unie aux particules matérielles" (a text where the words "molécules matérielles" and "particules matérielles" are the same); p. 411 "entre leurs molécules" (affinity); p. 413 "les distances entre leurs molécules ... les distances des particules". **The memoir does not distinguish "atome", "molécule" and "particule"**: pp. 404-405 use "particules", "atomes", "densité des atomes", "densité des particules" for the same thing in one paragraph.
+- "particule(s)": p. 397 "particules élémentaires des fluides élastiques" (Dalton's words in the authors' report); p. 404 "chaleurs spécifiques des particules elles-mêmes", "nombres de particules renfermés dans un même poids"; p. 405 "la densité des particules"; p. 413 "distances des particules".
+- "théorie corpusculaire" (p. 396) next to "théorie atomistique" (p. 396): the authors use the two names for one theory.
+- "poids relatifs" (p. 403 head); "poids de l'atome" (pp. 403, 404); "poids spécifique des atomes" (pp. 405, 406, 407, 412); "équivalent": **not used**.
+- "capacité" / "capacités": pp. 397, 398, 399, 400, 402, 404, 405 (the law: "exactement la même capacité pour la chaleur"), 407, 408 ("la capacité des atomes composés et celle des atomes élémentaires", "la capacité des élémens"). First sense (p. 397): "la quantité de chaleur contenue dans les corps est proportionnelle à leur capacité" (as the authors report Irvine and Crawford). The phrase "capacité pour la chaleur": **p. 405 only** (the law). Definition: **none printed**. "Chaleur spécifique": pp. 397-413 (first p. 397, "Ces premiers résultats sont relatifs aux chaleurs spécifiques"); defined only by footnote (1) p. 403: water = 1.
+- "loi": p. 396 "des lois plus régulières et moins compliquées"; p. 399 "les lois du refroidissement"; p. 401 "lois de la communication de la chaleur"; p. 403 "la loi que nous nous proposons de faire connaître"; p. 405 "l'existence d'une loi physique susceptible d'être généralisée et étendue à toutes les substances élémentaires", "la loi suivante", "la loi que nous venons d'établir"; p. 406 "La loi que nous venons d'énoncer"; p. 407 "La loi des chaleurs spécifiques", "cette loi très-remarquable". **"Loi de Dulong et Petit" does not occur** (the authors call it "la loi", "notre loi").
+- "proportions chimiques": p. 395 "lois relatives aux proportions des composés chimiques"; p. 403 "proportions de la plupart des composés chimiques"; p. 406 "proportions de certaines combinaisons".
+- "chaleur": the authors' statements about what heat is: p. 397 "les idées qu'ils s'étaient formées sur la nature de la chaleur et sur son mode d'existence dans les corps"; p. 408 "la chaleur existe dans les corps sous deux états très-différens ... celle qu'on regarde comme unie aux particules matérielles" (said to be an "invraisemblable" supposition); p. 409 "chaleur latente", "calorique latent de l'oxigène". **The authors state no view on what heat is**; they reject the view that the heat of combination comes from latent heat and propose that it is of the same kind as the heating of the carbon in the pile (p. 412: "est aussi celle qui élève plus ou moins la température des corps pendant l'acte de la combinaison", put as a question: "N'est-il donc pas probable ...").
+Side by side (rule B): **atom** (Petit and Dulong 1819): a unit of matter with a "poids spécifique", entering whole in combinations, with a "capacité pour la chaleur" that the law says is the same for all simple bodies; no definition; the same body is called "molécule" and "particule". **Heat**: no definition; heat "unie aux particules" is a notion of others that the authors reject as the cause of the heat of combination (p. 408).
+
+## Uncertainty in the memoir of 1819 (atoms report, appendix C)
+
+- Thermometer: "ne pas commettre d'erreur qui s'élève à plus d'un demi-centième de degré" (p. 400); "une incertitude tout-à-fait négligeable" on the specific heat (no number).
+- Purity of the metals: **none printed**. Mass 30 g or less: p. 402. The state of the body: fine powder, strongly packed in a silver vessel (p. 401).
+- Weights: "ne peut laisser que des incertitudes bien légères" (p. 403); "quelque chose d'arbitraire ... deux ou trois nombres" (p. 404).
+- The products: "les différences très-légères qu'on y remarque" are due to "erreurs inévitables" (p. 405). No number.
+- Selection: "celles de ces déterminations sur lesquelles nous ne conservons plus de doute" (p. 402).
+- Agreement with the mixture and calorimeter methods: asserted ("accord remarquable") on the poorly conducting substances; no number (p. 402).
+
+## The weights of the memoir against the Essai of Berzelius (atoms report, appendix E)
+
+### E1. What the memoir says and what I found
+The memoir names no source (L-A12-5). The only printed document that I found that holds all the weights from which the memoir's numbers follow is **Berzelius's Essai** (Paris, Méquignon-Marvis, title page 1819; "traduit du suédois sous les yeux de l'auteur, et publié par lui-même"; dedicated "à l'auteur de l'Essai de statique chimique"; IA `b29298660`; leaf = page + 20, tested on the image at pp. 122, 123 and 142). Section "Exposition de la manière dont le poids de l'atome de chaque corps simple a été déterminé", paragraphs 2 to 39 and following (read to p. 146; paragraph numbers as printed). Scale: oxygen atom = 100 (e.g. "100 p. d'oxigène", p. 129). For each metal the Essai prints one weight and the number of oxygen atoms that it assumes.
+### E2. Table of weights side by side (agent's computation; script `weights_essai.py`, `weights.py`; PASS)
+Columns: memoir (oxygen = 1, p. 403); Essai (oxygen = 100, paragraph, page); memoir / (Essai / 100); Berzelius's table of May 1814 (oxygen = 100, rows of `ch10-later.md` 3.4, not copied again) and memoir / (1814 / 100); Dalton 1808 (Plate IV, hydrogen = 1, oxygen = 7 in `ch09-table.md` section 2; only rows that both hold) and memoir / (Dalton / 7).
+| element | memoir | Essai (n O atoms; para.; page) | m / (E/100) | 1814 | m / (B/100) | Dalton 1808 | m / (D/7) |
+|---|---|---|---|---|---|---|---|
+| Soufre | 2.011 | 201.166 (S + 3 O; 2; 123) | 0.9997 | 201.00 | 1.0005 | 13 | 1.083 |
+| Bismuth | 13.30 | 1773.8 (2; 31; 143) | 0.7498 | 1774 | 0.7497 | not in Plate IV | |
+| Plomb | 12.95 | 2589.00 (2, 3, 4; 33; 144) | 0.5002 | 2597.4 | 0.4986 | 95 | 0.954 |
+| Or | 12.43 | 2486.0 (3; 24; 137) | 0.5000 | 2483.8 | 0.5004 | 140 | 0.622 |
+| Platine | 11.16 | 1215.226 (1; 23; 136) | **0.9183 FLAG** | 1206.7 | 0.9248 | 100 | 0.781 |
+| Etain | 7.35 | 1470.68 (4; 32; 144) | 0.4998 | 1470.59 | 0.4998 | not in Plate IV | |
+| Argent | 6.75 | 2703.21 (2; 26; 138) | 0.2497 | 2688.17 | 0.2511 | 100 | 0.473 |
+| Zinc | 4.03 | 806.45 (2; 36; 145) | 0.4997 | 806.45 | 0.4997 | 56 | 0.504 |
+| Tellure | 4.03 | 806.45 (2; 16; 134) | 0.4997 | 806.48 | 0.4997 | not in Plate IV | |
+| Cuivre | 3.957 | 791.39 (2; 28; 140) | 0.5000 | 806.48 | 0.4907 | 56 | 0.495 |
+| Nickel | 3.69 | 739.51 (2; 29; 142) | 0.4990 | 733.8 | 0.5029 | not in Plate IV | |
+| Fer | 3.392 | 678.43 (3; 34; 144) | 0.5000 | 693.64 | 0.4890 | 38 | 0.625 |
+| Cobalt | 2.46 | 738.00 (2; 30; 142) | 0.3333 | 732.61 | 0.3358 | not in Plate IV | |
+Reading: (i) against the Essai, 12 rows lie within 0.21 percent of 1, 3/4, 1/2, 1/3 or 1/4 (largest: nickel 0.204 percent); platinum does not (0.9183; the weight 11.91 that the printed product implies gives 0.9801, 2.0 percent below 1). (ii) Against the table of 1814 the largest distance from a simple fraction among the 12 rows is 2.2 percent (iron); copper 1.9 percent. (iii) Against Dalton 1808 (8 rows in common) only zinc (0.504) and copper (0.495) lie within 1 percent of 1/2; the other six (sulphur 1.083, lead 0.954, gold 0.622, platinum 0.781, silver 0.473, iron 0.625) do not: no pattern. The Essai explains the rows that the 1814 table does not: copper, iron, cobalt and nickel.
+Notes: nickel: memoir 3.69 equals 738.00 / 200 (the cobalt number) exactly; 739.51 / 200 = 3.6976 rounds to 3.70 and truncates to 3.69 (truncation also fits silver and sulphur in the product column, section 4). Copper: the Essai (p. 140) admits that the protoxide (oxidule) is "composé d'un atome de chacun des deux éléments" and that the oxide holds 25,273 p. 100 of oxygen; 791.39 is the weight with two atoms in the oxide.
+Scale of each source: memoir oxygen = 1 (footnote 2 p. 403); Essai and 1814 oxygen = 100; Dalton oxygen = 7. A division by 100 or 7 is arithmetic on the scales as the sources print them.
+### E3. The number of oxygen atoms implied (agent's computation: Essai n x ratio)
+Bismuth 1.500, lead 1.000, gold 1.500, tin 1.999, silver 0.499, zinc 0.999, tellurium 0.999, copper 1.000, nickel 0.998, iron 1.500, cobalt 0.667, sulphur 1.000, platinum 0.918 (Essai counts 2, 2, 3, 4, 2, 2, 2, 2, 2, 3, 2, 1, 1). These numbers are **not** in the memoir. They show that the memoir's atoms do not stand in whole-number oxygen counts of the Essai in four rows (bismuth, gold, iron: 1.5; silver: 0.5; cobalt: 2/3).
+### E4. The cross-over test (agent's test; `weights_essai.py`)
+Products c x W with the Essai weights (divided by 100): sulphur 0.378, platinum 0.382, bismuth 0.511, **eight rows (lead 0.759, gold 0.741, tin 0.756, zinc 0.748, tellurium 0.736, copper 0.751, nickel 0.765, iron 0.746) between 0.736 and 0.765**, cobalt 1.106, silver 1.506; max/min 3.98. With the memoir weights: max/min 1.04218. The eight rows are twice the sulphur and platinum value (1.96 to 2.04 times the memoir mean); bismuth 1.36; cobalt 2.95; silver 4.01. The factors of E2 (1/2, 3/4, 1/3, 1/4) are the factors that bring all 13 products to about 0.375. **What the test shows:** the memoir's weights are the Essai's weights made to fit the equal-capacity relation. **What the memoir says (p. 405):** "ayant à choisir entre des hypothèses également vraisemblables, nous avons dû nous décider en faveur de celle qui établissait la relation la plus simple entre les élémens que nous comparions." No element is named; no weight before and after is printed. In the words of the entry: a measurement of heat **chose** among the weights of Berzelius; the memoir does not say that it **corrected** a named weight.
+### E5. Verdict on the sentence of the map ("Dulong and Petit's 1819 table used Berzelius's 1818 weights, rescaled")
+- "Berzelius's ... weights": **supported** for 12 of 13 rows by the Essai (agreement within 0.21 percent after the factors); platinum not supported.
+- "1818": **not supported, not decided.** No printed table of 1818 found. The only document of 1818 found is the Swedish volume of analyses that the Annales translated in tome 11 (1819), not a weights table. The Essai has the title-page date 1819; the day of issue is not known. The Essai paragraph 9 holds the first-experiment value of the water work, which the letter of 1 March 1819 also holds: so the text was written after that experiment. Whether the weights reached Dulong before 12 April 1819 (as manuscript, proof sheets or in conversation; Berzelius lived in Paris from 24 Aug. 1818 to June 1819, `ch10-lives.md` BZ10, type R): no document read says so.
+- "rescaled": **supported**, with the factors of E2 (not one factor).
+
+## Berzelius and Dulong on the composition of water, 1820 (atoms report, appendix F)
+
+### F1. Head and place
+- Title (p. 386, IMG): "NOUVELLES Déterminations des proportions de l'eau et de la densité de quelques fluides élastiques. / Par MM. BERZELIUS et DULONG." Authors in the order Berzelius, Dulong. The usual title and the pages 386 to 395 (tome 15, 1820) are **confirmed**: the text runs pp. 386 to 394 and the table of compounds is p. 395; the contents of the volume (OCR) print "386". The text before it on p. 386 ends an article on double refraction (author not read; the footnote "(1) Cette seconde loi ..." on p. 386 belongs to it).
+- Date of reading: **not printed**. Number: inferred December 1820 (section 9). Place of the work (p. 387, OCR): "M. Berthollet, dont la libéralité a été si souvent utile aux sciences, nous donna toutes les facilités desirables pour exécuter notre dessein, en mettant à notre disposition le laboratoire d'Arcueil."
+- Who did what (p. 387, OCR): "nous avions, chacun de notre côté, des raisons qui nous portaient à croire que ce nombre pouvait être affecté d'une légère erreur. La chose était assez importante pour mériter d'être vérifiée, et nous résolûmes de tenter ensemble les expériences nécessaires". The text says "nous" throughout; no "j'ai"; no division of the work. The letter (L-A12-14) says that the idea came from Berzelius's cobalt oxide experiments and Dulong's remark on the weight of hydrogen: the paper does not say that.
+### F2. Names and previous values (OCR except where marked)
+- Previous value: "Le nombre proportionnel de l'hydrogène 1,327" from the volumes of Gay-Lussac and Humboldt (eudiometry) and the densities of Biot and Arago (p. 387-388); "M. Dalton a prouvé qu'un gaz quelconque insoluble dans l'eau ne peut pas séjourner sur ce liquide ... sans être souillé" (p. 390: their reason for covering the water with oil, 2 to 3 cm); "M. Biot a proposé ... de peser le ballon vide avant et après" (p. 391: they weigh the empty flask after each full weighing instead).
+- Berzelius is cited by name only in note (1) p. 394 for an analysis of lead nitrate; Prout is **not** named: "un Mémoire anonyme imprimé dans les Annals of Phylosophy, pour novembre 1815 et février 1816 ... l'auteur anglais n'avait fait aucune observation, et les hypothèses ... absolument gratuites ou fausses" (p. 394, IMG). Lavoisier, Fourcroy and Dalton as authors of earlier compositions of water: not named (Dalton is named only for dissolved gases, p. 390).
+### F3. Method (rule A), data, recomputation (script `water1820.py`)
+- Method (p. 388-389, OCR): hydrogen made from zinc and dilute sulphuric acid, purified over moist potash, dried over calcium chloride, passed over dry copper oxide in a weighed tube heated by a spirit lamp; the water formed is taken in a weighed tube of calcium chloride. Measurement equation: oxygen = loss of weight of the oxide tube; water = gain of the calcium-chloride tube; hydrogen per 100 O = (water - oxygen) / oxygen x 100.
+- Table of p. 389 (IMG), grams: exp. 1: oxygen 8.051, water 9.052, H per 100 O 12.434, O 88.942, H 11.058; exp. 2: 10.832 (read on the full-size image; the OCR gives 10,892; the row's own columns need 10.832), 12.197, 12.601, 88.809, 11.191; exp. 3: 8.246, 9.270, 12.418, 88.954, 11.046; mean printed: 12.488; 88.9; 11.1.
+- Recomputed: exp. 1 12.433, exp. 2 12.602, exp. 3 12.418 (each agrees with the printed column within 0.001; the printed percentages agree too). **FLAG mean:** the mean of the printed column is 12.4843, the printed mean 12.488 (difference 0.0037).
+- Uncertainty: none printed as a number; "les résultats obtenus à diverses reprises s'éloignent très-peu l'un de l'autre" (p. 389); the printed values span 0.183 (1.5 percent of the mean).
+- Inference: "au lieu de 13,27 ... presque un douzième de différence": 0.782 = 6.26 percent of 12.488 = 1/16.0 (**FLAG**: "almost a twelfth" is 8.3 percent).
+- Densities (IMG p. 393): oxygen 1.1026 (dry), 1.1027 (saturated); hydrogen 0.0687 (saturated; note (a): 0.0688 computed from the proportions); nitrogen 0.976; carbon dioxide 1.524; against Biot and Arago: 1.10359, 0.07521, 0.969, 1.519. The paper says that the largest difference is the hydrogen (0.0688 against 0.07521) and gives as the only presumable cause the air dissolved in the water of the earlier work.
+- Atom weights (p. 395, IMG, oxygen = 100): hydrogen 6.244 (= 12.488/2), nitrogen 88.518, water vapour 56.244 with "Ox. 88,9 Hyd. 11,1".
+### F4. Comparison with the letter of 1 March 1819 (L-A12-14)
+| number | letter | paper | verdict |
+|---|---|---|---|
+| oxygen in water | 88.94 | 88.942 (exp. 1); mean 88.9 | same as exp. 1; same to one decimal as the mean |
+| hydrogen in water | 11.06 | 11.058 (exp. 1); mean 11.1 | same as exp. 1 |
+| density of hydrogen | 0.0695 | 0.0687 measured, 0.0688 computed | differs (1.02 percent); Annals XIII April 1819 "very nearly 0.069" |
+| weight of the particle of hydrogen | "6,25 eller något ringare" | 6.244 | the letter's phrase contains the paper's value |
+The letter prints the first experiment; the paper prints three and the mean. Essai p. 129 prints 112.435 (= the letter) and 6.2175, density "0,0688 ou 0,0689".
+### F5. Use in the table of 1819
+The table of 1819 has no row for hydrogen or oxygen; its weights are on the scale oxygen = 1 and do not depend on the weight of hydrogen. The paper's 6.244 or the Essai's 6.2175 do not enter any of the 13 weights. (A weight of a metal could depend on the density of hydrogen only through an oxide analysed by hydrogen; none of the 13 weights is said to come from such an analysis.)
+
+## First judgements in print, 1819 to 1826 (atoms report, appendix G)
+
+| date | who | where | what | class |
+|---|---|---|---|---|
+| Apr. 1819 | Thomson's Annals (unsigned notice) | Annals of Philosophy XIII, p. 317 | Berzelius and Dulong "have been lately making experiments" on the sp. gr. of hydrogen and oxygen, "very nearly 0.069" (the water work, not the law) | use of work |
+| June 1819 | Thomson's Annals (unsigned notice) | Annals of Philosophy XIII, pp. 463-464 | "M. Dulong is stated to have been led to conclude ... These laws, if well founded, may be justly classed among the most important developed by modern chemistry." | judgement in print (first found) |
+| Sept. 1819 | Thomson's Annals | XIV, pp. 189-197 | translation of the memoir | use of work |
+| 1820 (Jan.-Apr.) | Th. de Saussure | Annales tome 13, p. 262 | cites Berzelius and Dulong's hydrogen density only; does not cite the law | use of work |
+| 1819 | Berzelius | Essai | no mention of the law | none |
+| 15 Feb. 1821 (read); printed tome 16 | Biot | Annales tome 16, pp. 333-334 | states the law, says that the equality "est si exacte" that the specific heats of all simple bodies can be deduced from the weights of their atoms, the deviations being due "aux légères incertitudes des données" | judgement in print |
+Not found: any text of Berzelius on the law (1819 to 1822); the phrase "loi de Dulong et Petit" or "law of Dulong and Petit"; Dalton, Davy, Gay-Lussac, Thénard, Mitscherlich. Neumann 1831 and Regnault 1840-1841: date only (chapter 14). "Not reached" for 1823 to 1826.
+
+## Tests of the usual stories, memoir of 1819 (atoms report, appendix H)
+
+**(a) "Dulong and Petit announced the law on 12 April 1819."** First document: the head p. 395 and the sitting p. 429 of the Annales tome 10. Verdict: **supported with two limits.** The head says "Présentées"; the sitting says that Dulong alone read it ("M. Dulong lit"). The law is stated in the memoir (p. 405), which the Annales printed in a number whose month is not printed on the pages read; the first print of the law by another person that I found is June 1819 (Annals of Philosophy).
+**(b) "The law used Berzelius's weights of 1818, rescaled."** Verdict: **partly supported:** Berzelius's weights, rescaled by simple fractions (12 of 13 rows within 0.21 percent; the source is the Essai, title page 1819); "of 1818": not supported, not decided (E5). Platinum does not fit (FLAG).
+**(c) "A heat measurement corrected the chemists' atomic weights."** The memoir prints no named correction (L-A12-6). The numerical test (E4) shows that its weights are Berzelius's Essai weights times the factors that equalise the products; the memoir says (p. 405) that the choice among hypotheses went to the simplest relation. Verdict: **not supported as a recorded correction of a named element in this memoir; supported as a choice among multiples that the equal-capacity relation made.** Elements whose weight differs from the Essai's, with the factor: bismuth 3/4, lead 1/2, gold 1/2, tin 1/2, silver 1/4, zinc 1/2, tellurium 1/2, copper 1/2, nickel 1/2, iron 1/2, cobalt 1/3 (E2). Whether Berzelius changed his own weights after the memoir: **not found** (the Essai has no mention).
+**(d) "The law holds for all simple bodies with exactly the same capacity."** The memoir treats 13 bodies (12 metals and sulphur); the products span 4.13 percent (7 rows within 1 percent of the mean, 11 within 2 percent); "exactement" is printed with no precision (p. 405). Exceptions named: none for solids. Gases: hydrogen "un peu trop faible" in Laroche and Bérard, explained by a cause estimated "autant qu'il est possible", no number (p. 406). Carbon, silicon, boron, phosphorus and other simple bodies are not in the table. Verdict: **"exactement" is not supported by the table; the table supports equality within about 4 percent for 13 bodies, on weights that the authors chose.**
+**(e) "Tellurium and cobalt were wrong."** No document of the time found. In the table their deviations are -2.07 and -1.81 percent (the first and third largest). In the Essai-based factors tellurium has 1/2 of 806.45 and cobalt 1/3 of 738.00 (cobalt is the only row with the factor 1/3, with the oxygen count 2/3). Modern values: not compared (no cited modern table in this task). Verdict: **not found**.
+**(f) "Specific heats rise with temperature."** Not in this memoir (no table at two temperatures; section 4b). Thomson's Historical Sketch (Annals of Philosophy XIII, 1819, OCR) says of the prize memoir that of eight solids "the specific heat ... (unless platinum be an exception) increases with the temperature"; Thomson XII (1818) says that platinum's specific heat did not increase between 212 and 572 degrees (the values are Fahrenheit values for 100 and 300 centigrade; the text does not say; not checked). The prize memoir belongs to task `cooling` (`ch12-cooling.md`, line 1 `STATUS: PARTIAL` at the time of this report: not used). Verdict for the memoir of 1819: **not supported by this memoir**.
+**(g) "Berzelius accepted the rescalings."** Not found in the Essai, in the Annales 1819-1822 or in the Annals of Philosophy XIII-XV. Verdict: **not found; "not reached" for 1823 to 1826.**
+
+## Table of dates (atoms report, appendix I)
+
+| date | weekday | act | source |
+|---|---|---|---|
+| 16 Mar. 1818 | Monday | prize voted to Petit and Dulong (the cooling memoir) | Annals of Philosophy XII (1818), OCR |
+| 24 Aug. 1818 | Monday | Berzelius arrives in Paris | `ch10-lives.md` BZ10 (type R) |
+| 1 Mar. 1819 | Monday | letter of Berzelius, Paris: water with Dulong | `ch12-lives.md` line 153 (IMG) |
+| 25 Mar. 1819 | Thursday | letter of Berzelius: analyses finished at Arcueil | `ch12-lives.md` line 153 |
+| 12 Apr. 1819 | Monday | sitting: "M. Dulong lit" the memoir; head "Présentées ... le 12 avril 1819" | Annales tome 10, pp. 395, 429 (IMG) |
+| Apr. 1819 | | notice: Berzelius and Dulong experiment on the sp. gr. of hydrogen (very nearly 0.069) | Annals of Philosophy XIII, p. 317 (OCR) |
+| June 1819 | | notice of Dulong's conclusions | Annals of Philosophy XIII, pp. 463-464 (OCR) |
+| June 1819 | | end of the Paris stay of Berzelius | `ch10-lives.md` BZ10 (type R) |
+| Sept. 1819 | | translation of the memoir | Annals of Philosophy XIV, pp. 189-197 (OCR) |
+| 1819 | | Essai of Berzelius (title page) | IA `b29298660` |
+| Jan.-Apr. 1820 | | footnote citing the new density of hydrogen | Annales tome 13, p. 262 (OCR) |
+| Nov.-Dec. 1820 (inferred) | | joint paper on water printed | Annales tome 15, pp. 386-395 (IMG) |
+| 13 Nov. 1820 | Monday | sitting printed in the same number | Annales tome 15 ("lundi 13 novembre") |
+| 15 Feb. 1821 | Thursday | Biot reads the notice on Petit | Annales tome 16, p. 327 ff. (OCR) |
+Days from the arrival of Berzelius to the sitting: 231. From the sitting to Biot's reading: 675. The printed weekdays (Monday 12 April 1819; Monday 13, 20 Nov. and 4 Dec. 1820; Tuesday 26 Dec. 1820) all agree with Python.
+
+## Not found, atoms report (section 9)
+
+- **A printed table of Berzelius's weights of 1818: not found.** Searched: Annales tomes 11, 12, 13, 14, 16 (OCR) for 12 exact numbers of the Essai (2589; 1773,8; 1215,2; 2486,0; 806,45; 791,39; 678,43; 738,00; 2703,21; 1470,68; 201,16; 739,51): 0 hits that are weights (738,00 occurs once in tome 12 as a barometer height; one chance hit of "27,2" in tome 16, not read). Tome 11 prints Berzelius's "Expériences pour déterminer la composition de plusieurs combinaisons inorganiques ..." "Traduit de Afhandlingar i Fysik, etc., t. V, Stockholm, 1818" (p. 58 ff.): analyses of barium, arsenic and other compounds; it does not hold the metal analyses of the Essai (0 hits on 8 oxygen percentages). Berzelius's Swedish textbook (Lärbok, vol. 3, 1818): **not reached**. Thomson's table (Annals of Philosophy XII, Nov. 1818, p. 340): opened only to see that it is Thomson's table; not compared.
+- **The day or month of issue of the Essai: not found** (title page 1819 only; no preface date; the book is cited as "son important ouvrage sur la théorie des proportions chimiques" in the Annales tome 13, p. 308 (OCR), 1820). Not searched: Gallica and HathiTrust copies; the Bibliographie de la France.
+- **The number of the Annales (month) that holds the memoir: not found** (see section 2).
+- **Berzelius's own judgement on the law or on the rescaled weights, 1819 to 1826: not found.** The Essai has none. Annales tomes 11-14 and 16-21 (OCR) hold no phrase "Dulong et Petit", "Petit et Dulong" (outside Biot's notice in tome 16), "loi de MM." or "capacité pour la chaleur". "Berzelius accepted many rescalings by 1826": **not found** (not reached beyond 1822).
+- **The phrase "loi de Dulong et Petit" / "law of Dulong and Petit": not found** in what I read (Annales 1819-1822; Annals of Philosophy XIII-XV).
+- **Thomson, Dalton, Davy, Gay-Lussac, Thénard, Mitscherlich on the law:** not reached (Thomson's System of Chemistry, Dalton's New System part 2, Gay-Lussac's and Thénard's treatises: not opened). Bulletin de la Société philomathique, Journal de physique, Schweigger's and Poggendorff's journals: not searched.
+- **"Tellurium and cobalt were wrong": no document of the time found.** Not searched beyond the OCR greps above.
+- The cross-reference "xii. 317" of Thomson: the notice was found in vol. XIII p. 317 (L-A12-19); vol. XII p. 317 was not searched on the image.
+- **The date of reading of the joint paper (tome 15): not printed.** The number is inferred as December 1820 (the same number prints the sittings of 13 Nov. to 26 Dec. 1820 from p. 406 and a table "Décembre 1820").
+- **Pages 387, 388, 390 to 392 of the joint paper: OCR only** (pp. 386, 389, 393, 394, 395 on the image).
+
+## The prize memoir: head, dates and symbol table (cooling report 2 and 3)
+
+- Title (italic, p. 113): "RECHERCHES *Sur la Mesure des Températures et sur les Lois de la communication de la chaleur.*"
+- Authors, in the order printed: "Par MM. DULONG et PETIT (1)." (small capitals). **Order on this head: Dulong, then Petit.** (The head of tome 10, 1819, prints "Petit et Dulong": task `atoms`.)
+- Footnote (1), p. 113, word for word (IMG): "Ce Mémoire a obtenu le prix de physique décerné par l'Académie des Sciences, dans sa séance publique du 16 mars 1818."
+  - translation by the agent: "This memoir obtained the prize of physics awarded by the Académie des Sciences at its public sitting of 16 March 1818."
+  - Weekday of 16 March 1818 by Python: Monday (script `dates.py`, to be written; value checked below in the dates block).
+- No date of reading is printed on the head of this memoir. Place: Paris (the journal). Addressee: none printed. The head has no "présenté à l'Académie le ..." line.
+- Pagination: pp. 113 to 154 (first part; cahier of Feb. 1817 by the IA year, to be confirmed), 225 to 264 (second part), 337 to 367 (third part) by the contents (OCR of the contents page at OCR offset 830,522: "... sur la mesure des températures et sur les lois de la communication de la chaleur. — Introduction. — Mesure des températures. — Dila..."). Each part is in a different cahier; the running head carries "T. VII."
+- **Flag (year).** Entry year 1817 = year printed on the volume by the IA title. The prize was awarded on 16 March 1818 (p. 113 note, IMG). The note is printed in a volume dated 1817 by the IA title, and it speaks of a sitting of 16 March 1818: so **the note was added after the memoir was set in type, or the volume is not wholly of 1817**: the printing of tome 7 ran into 1818 or the note was added at the end of the printing. The year on the title page of tome 7 was not read (leaf 3 is the stamp leaf). Verdict: the three meanings of "year of the memoir": reading at the Académie = not printed here; prize = 16 March 1818 (IMG); printing = pp. 113 to 154 are in tome 7 whose IA title says 1817 (not tested on the title page). See block 4(e).
+
+| Symbol or word | Meaning in the words of the paper | Unit | Page |
+|---|---|---|---|
+| (no letter) "thermomètre à mercure" | thermometer filled with mercury, degrees read on its own scale | "degrés" (centesimal: 0 at melting ice, 100 at boiling water; the word "centigrade" is not printed on pp. 113-137) | p. 117 |
+| "thermomètre à air" | thermometer in which the dilatation of one mass of air is measured | degrees "corrigés de la dilatation du verre" | p. 118, p. 120 |
+| "volume d'une même masse d'air" | volume of a given mass of air, 1 at 0 deg | pure number | p. 120 |
+| h, h' | vertical heights of the two mercury columns at temperatures t and t' (cold column at 0) | metre | p. 126 |
+| d, d' | densities of mercury at t and t' | not stated | p. 126 |
+| v, v' | volumes that one mass of liquid occupies at t and t' | not stated | p. 126 |
+| r | absolute height of the reference point R (the "repère"), measured from the axis of the horizontal tube | metre | p. 133 |
+| "coefficient moyen de la dilatation" | mean dilatation coefficient between t and t' = (h'-h)/(h(t'-t)) (printed form) | per degree | p. 126 |
+| "dilatation absolue du mercure" | expansion of mercury itself (not the apparent expansion in glass); printed as 1/N: mean coefficient per degree between 0 and the stated temperature | per degree | p. 135 |
+| "dilatation apparente" | expansion of mercury seen in a glass vessel | | p. 125 |
+
+## The law in vacuum, pp. 246 to 259 (cooling report, part 3)
+
+- Reasoning that led to the law (p. 248, OCR): "Dans la théorie adoptée des échanges de chaleur, le refroidissement d'un corps dans le vide n'est que l'excès de son rayonnement sur celui des corps environnans." With θ the temperature of the enclosure and t + θ that of the body, speed V = F(t+θ) − F(θ) (V zero when t zero); F unknown, "la fonction inconnue de la température absolue qui représente la loi du rayonnement". If F were proportional to its variable, V = m t: Richmann's law, "les vitesses ... seraient en même temps indépendantes des températures absolues". "Mais si la fonction F n'est point proportionnelle à sa variable, ainsi que nos expériences le prouvent", V depends on both t and θ. (They write "nos expériences le prouvent" before the vacuum tables, p. 249.)
+- **Table of the glass thermometer, enclosure at 0 deg, p. 247 (IMG):** excess 240, 220, 200, 180, 160, 140, 120, 100, 80; speed 10.69, 8.81, 7.40, 6.10, 4.89, 3.88, 3.02, 2.30, 1.74 (degrees per minute, "en supposant le refroidissement uniforme pendant la durée de cette minute", p. 247, OCR). Enclosure was melting ice. Statement (p. 247, OCR): "dans cette loi [de Richmann], la vitesse de refroidissement à 200° devrait être double de celle qui correspond à 100°, et nous la trouvons plus que triple. En comparant de même les pertes à 240° et à 80° d'excès, on trouve la première environ six fois plus grande, tandis que, suivant la loi de Richmann, elle devrait être seulement triple." Check: 7.40/2.30 = 3.217; 10.69/1.74 = 6.144; **agree.** (Richmann's 240/80 would be exactly 3.) Statement on empirical formulas (p. 247, OCR): "Rien ne serait plus facile que de représenter avec une formule composée de deux ou trois termes les résultats ... mais les formules de ce genre ... ne sont jamais propres à faire connaître les lois du phénomène qu'on étudie." (the authors state they avoid a fitted formula before seeking a law: stated method.)
+- **Master table p. 249 (OCR; layout garbled, values of the first two columns IMG-checked through pp. 247 and 254):** excess against speed for enclosure at 0, 20, 40, 60, 80 deg. Column 0: 10.69 (240), 8.81, 7.40, 6.10, 4.89, 3.88, 3.02, 2.30, 1.74 (80). Column 20: 12.40, 10.41, 8.58, 7.04, 5.67, 4.57, 3.56, 2.74, 1.99, 1.40 (60). Column 40: 14.35, 11.98, 10.01, 8.20, 6.61, 5.32, 4.15, 3.16, 2.30, 1.62. Column 60 (OCR): 11.64 (200), 9.55, 7.68, 6.14, 4.84, 3.68, 2.78, 1.88 (60). Column 80 (OCR): 13.45 (200), 11.05, 8.95, 7.19, 5.64, 4.29, 3.18, 2.17 (60). "Ce tableau, qui n'a besoin d'aucune explication", which "ont d'ailleurs été répétées plusieurs fois" (p. 249, OCR): **the number of repeats is not printed.**
+- **First law (p. 251, OCR for the text; the wording follows the OCR line by line, italics in print): "La vitesse de refroidissement d'un thermomètre dans le vide pour un excès de température constant croît en progression géométrique, quand la température de l'enceinte croît en progression arithmétique. Le rapport de cette progression géométrique est le même, quel que soit l'excès de température considéré."** Test, pp. 250-251 (OCR): ratios of column 20 to column 0: "1,18 ... 1,16 ... 1,17 ... 1,17 ... 1,18 ... 1,15" (OCR), column 40 to 20: 1.16, 1.15, 1.16, 1.16, 1.17, 1.16, 1.17, 1.16, 1.16; 60 to 40: 1.16, 1.16, 1.15, 1.17, 1.16, 1.18, 1.16; 60 to 80: 1.15 (?), 1.16, 1.17, 1.16, 1.17 (OCR; some digits damaged). The authors say the differences need "un changement sur quelques vitesses observées qui s'élèverait à peine à un centième de leur valeur" (p. 250, OCR). **Check from the IMG-read columns (`tables_1b2.py`): ratio 20 to 0 at equal excess: n=9, min 1.144, max 1.191, mean 1.1674; 40 to 20: n=10, min 1.151, max 1.167, mean 1.1601; 40 to 60: n=8, min 1.154, max 1.209, mean 1.1679; 60 to 80: n=8, min 1.144, max 1.171, mean 1.1598.** The spread of single ratios (up to 1.209 and down to 1.144) is wider than "1.15 to 1.18" as printed (the printed rows are 6 to 9 values; the recomputation uses all common rows, including the low-excess rows where the speeds are small and two-digit rounding is large). The mean 1.165 holds to 0.005.
+- **The equation, p. 252 (IMG), word for word from the page:** after "Si les fonctions F(t+θ) et F(θ) étaient ..." the authors write V in the form (p. 251) with a(θ) a constant a and φ(t) "une fonction de la variable t seulement"; they develop in series, and "cette équation, devant être satisfaite pour toutes les valeurs de t, exige qu'on ait : F′θ = n . a^θ . n étant un nombre indéterminé, on en déduit : F(θ) = m . a^θ + constante, en faisant, pour abréger, n/log a = m. Et par suite : F(t+θ) = m . a^(t+θ) + constante. On a donc enfin pour la valeur de la vitesse : **V = m . a^θ (a^t − 1).** Équation qui renferme la loi du refroidissement dans le vide." (IMG). **The printed equation has the variable t (excess) in the bracket and the constant θ (enclosure temperature) in the first factor. On p. 259 (OCR) the authors write V = M (a^t − 1) with M = m a^θ.** The form "v = m a^θ (a^t − 1)" in the usual story is therefore **supported as printed; the letters are the same (V, m, a, θ, t; the page has a capital V).**
+- Symbol table for the equation (page, p. 251-252 and p. 247):
+  - V: "vitesse du refroidissement" = degrees of temperature that the body would lose in one minute at the speed of the instant, on the air-thermometer scale (printed p. 247, 231).
+  - t: excess of the body's temperature over the enclosure, degrees centigrade of the air thermometer.
+  - θ: temperature of the enclosure (the printed text says "température absolue" of the enclosure, but the zero point is arbitrary: see below; in the experiments it is measured from melting ice, 0 to 80).
+  - a: a constant "nombre constant", the same for all surfaces and all bodies.
+  - m: constant that depends on the surface (and the instrument): 2.037 for glass; for silver, m a^20 = 0.416 (m = 0.357 by my computation 0.416/1.165; the page prints "m = 0,35?" with a damaged last digit, OCR).
+- **Value of a (p. 252, OCR; IMG on p. 253): "a = 1,0077" (the second printing of the number is p. 253 IMG: "ou : a = 1,0077 (1)").** How found (p. 252, OCR): "lorsque θ augmente de 20°, t restant le même, la vitesse du refroidissement se trouve multipliée par 1,165, moyenne entre tous les rapports déterminés précédemment. On a donc : a^20 = 1,165, a = 1,0077" (OCR "a = ⁽²⁰⁾√1,165 = 1,0077"). **Check: 1.165^(1/20) = 1.007665; 1.0077^20 = 1.1658. The printed a is rounded to 4 decimals.** Footnote (1), p. 253 (IMG): "Pour se rappeler la valeur du coefficient 1,0077, on peut remarquer qu'il est égal à-peu-près au carré du coefficient de la dilatation des gaz." Check: (1.00375)^2 = 1.00751 (difference from 1.0077: 0.0002; the footnote says "à peu près").
+- **Tables comparing observed and calculated speeds (IMG for enclosure 0, 20, 40; OCR for 60, 80; `tables_1b2.py`).** Coefficient of (a^t − 1): 2.037 (enclosure 0), 2.374 (20, "multiplié par a^20 = 1.165"), 2.766 (40), 3.222 (60), 3.754 (80) (IMG for the first three on pp. 253-254; OCR for the last two). Recomputed m a^θ with m = 2.037 and a^20 = 1.165: 2.037, 2.373, 2.765, 3.221, 3.752: **agree to 0.002.**
+  - Enclosure 0 (IMG p. 253): t, observed, calculated: 240: 10.69, 10.68; 220: 8.81, 8.89; 200: 7.40, 7.34; 180: 6.10, 6.03; 160: 4.89, 4.87; 140: 3.88, 3.89; 120: 3.02, 3.05; 100: 2.30, 2.33; 80: 1.74, 1.72.
+  - Enclosure 20 (IMG pp. 253-254): 240: 12.40, 12.46; 220: 10.41, 10.36; 200: 8.58, 8.56; 180: 7.04, 7.01; 160: 5.67, 5.68; 140: 4.57, 4.54; 120: 3.56, 3.56; 100: 2.74, 2.72; 80: 1.99, 2.00; 60: 1.40, 1.38; 40: 0.86, 0.85; 20: 0.39, 0.39.
+  - Enclosure 40 (IMG p. 254): 240: 14.35, 14.44; 220: 11.98, 12.06; 200: 10.01, 9.97; 180: 8.20, 8.17; 160: 6.61, 6.62; 140: 5.32, 5.29; 120: 4.15, 4.14; 100: 3.16, 3.17; 80: 2.30, 2.33; 60: 1.62, 1.61.
+  - Enclosure 60 (OCR p. 255): 200: 11.64, 11.61; 180: 9.55, 9.52; 160: 7.68, 7.72; 140: 6.14, 6.16; 120: 4.84, 4.82; 100: 3.68, 3.69; 80: 2.78, (calc damaged); 60: 1.88, 1.87.
+  - Enclosure 80 (OCR p. 255): 200: 13.45, 13.52; 180: 11.05, 11.09; 160: 8.95, 8.98; 140: 7.19, 7.15 (calc digit damaged: 7.15 or 7.18); 120: 5.64, 5.61; 100: 4.29, 4.30; 80: 3.18, 3.16; 60: 2.17, 2.18.
+  - **Check:** the printed "calculated" columns follow a = 1.165^(1/20) = 1.007665 with the printed m, with largest differences 0.015 (enclosure 0), 0.005 (20), **0.083 (40, t = 240: printed 14.44, mine 14.52: FLAG)**, 0.013 (60), 0.030 (80). **If a = 1.0077 as printed is used instead, the largest differences rise to 0.121, 0.128, 0.226, 0.109, 0.134 (about 1.1 percent at excess 240).** So the printed "calculated" columns were computed with a value of a nearer 1.00766 than 1.0077; the printed 1.0077 is a rounded value. Observed against calculated: largest difference printed 0.09 (enclosure 0: 8.81 against 8.89) and the authors call it "l'accord remarquable" (p. 255, OCR). **FLAG lines in `tables_1b2.py` (4): enclosure 0 t=240 (0.015), enclosure 40 t=240 (0.083), enclosure 80 t=140 (0.030) and t=120 (0.021); the last two may be OCR digits.**
+  - Excess range of the tables: 20 to 240 degrees; enclosure 0 to 80 degrees: absolute temperature of the body up to 240 + 80 = 320 on the air scale (the authors say "dans une étendue de près de 300°", p. 257, OCR).
+  - Silver surface (OCR pp. 256-257; the numbers of the 20 deg series agree to 0.006 with m a^20 = 0.416): 280 (the first row, OCR damaged): 3.05, 3.11; 260: 2.59, 2.61; 240: 2.18, 2.18; 220: 1.83, 1.81; 200: 1.53, 1.50; 180: 1.26, 1.23; 160: 1.02, 1.00; 140: 0.81, 0.80; 120: 0.62, 0.62; 100: 0.47, 0.48; 80: 0.34, 0.35; 40: 0.15, 0.15; 20: 0.07, 0.07 (row 60 damaged). Enclosure 80 deg, m a^80 = 0.658 (OCR p. 257): 240: 3.40, 3.44; 220: 2.87, 2.86; 200: 2.35, 2.37; 180: 1.92, 1.94; 160: 1.56, 1.58; 140: 1.27, 1.26; 120: 0.99, 0.98; 100: 0.75, 0.76; 80: 0.56, 0.55. **The silver series start at excess about 280 (20 deg enclosure) and 240 (80 deg enclosure).**
+- Statements of the authors on the law (pp. 255-258, OCR):
+  - "L'accord remarquable des résultats du calcul et de l'observation ne permet point de douter de l'exactitude de la loi à laquelle nous avons été conduits." (p. 255)
+  - Silver against glass (p. 256): at the same enclosure temperature and the same excess, the speeds of the bare bulb "étaient ... proportionnelles aux vitesses correspondantes de refroidissement dans la boule à surface argentée: la formule trouvée précédemment s'appliquera donc au cas de l'argent, en conservant à a la même valeur, et en diminuant convenablement m."
+  - **Generality claim (p. 257, OCR): "La simplicité et la généralité de la loi que nous venons d'établir, l'exactitude avec laquelle l'observation la confirme dans une étendue de près de 300° de l'échelle thermométrique, tout nous prouve qu'elle représentera rigoureusement le progrès du refroidissement dans le vide, à toutes les températures, et pour tous les corps."** (a claim by the authors on the evidence of two surfaces, one glass and one silver, one instrument, and a range of 20 to about 300 degrees.)
+- Absolute radiation (pp. 258-259, OCR): the total radiation of the enclosure F(θ) = m a^θ + const; "le point à partir duquel se comptent les températures absolues θ étant arbitraire, on peut le choisir de manière que la constante soit nulle"; then "s'il était possible d'observer le refroidissement absolu d'un corps dans le vide, c'est-à-dire, les pertes de chaleur de ce corps, sans restitution de la part des corps environnans, ce refroidissement suivrait une loi dans laquelle les vitesses croîtraient en progression géométrique, les températures croissant en progression arithmétique; et de plus, que le rapport de cette progression géométrique serait le même pour tous les corps, quel que soit l'état de leurs surfaces." With M = m a^θ: V = M (a^t − 1); M "lié avec θ par la relation énoncée plus haut". Since a does not depend on the surface, "la loi du refroidissement dans le vide est la même pour tous les corps; en sorte que les pouvoirs rayonnans de diverses substances conservent les mêmes rapports à toutes les températures."
+- **Absolute zero (p. 259, OCR):** "On voit aussi, dans l'hypothèse qui nous a donné la loi du rayonnement absolu, qu'il faudrait faire θ = −∞ pour rendre la vitesse nulle; ce qui fixe le zéro absolu à l'infini. Cette opinion, rejetée par un grand nombre de physiciens parce qu'elle conduisait à regarder comme infinie la quantité de chaleur contenue dans les corps, en supposant leur capacité constante, devient au contraire vraisemblable, maintenant qu'on sait que les chaleurs spécifiques diminuent à mesure que la température s'abaisse." (OCR: "θ = ,co" and "−" damaged: the sign and the infinity are my reading of "0 t=,co"; **UNREAD on the image.**)
+- **Specific-heat sentences of the second part (OCR; page 260):** "Si les capacités des corps pour la chaleur étaient constantes lorsqu'on les détermine avec ce même thermomètre, la loi précédente donnerait encore l'expression des quantités de chaleur perdues, en fonction des températures correspondantes. Mais comme nous avons prouvé que le calorique spécifique des corps n'est constant dans aucune échelle thermométrique, on voit que pour passer à ces pertes réelles de chaleur, il faut admettre un élément de plus, savoir: la variation de capacité des corps soumis à l'observation." Then: to find the absolute losses one would multiply the speeds by "les capacités correspondantes". **The phrase "capacités des corps pour la chaleur" is printed here (p. 260, OCR; the first occurrence I found; it was not in pp. 113-154).** Not printed on the pages read: "atome", "chaleur spécifique" appears on p. 259 ("les chaleurs spécifiques diminuent", OCR) and "calorique spécifique" p. 260.
+- **Unpublished work and the prize programme (p. 261, OCR):** "La variation des capacités ne commençant à devenir très-sensible qu'au delà de ce terme [deux ou trois cents degrés], il faudrait pouvoir observer à des températures de 5 à 600°. On conçoit facilement toute la difficulté d'un pareil genre d'expérience. Cependant nous avons réussi à construire des appareils qui réunissent toutes les conditions désirables, et nous avons déjà fait un grand nombre d'observations relatives à ce sujet; mais comme nos résultats ne présentent point encore toute la régularité que nous pouvons espérer de leur donner, nous nous déterminons d'autant plus volontiers à en différer la publication, que la question qu'ils doivent résoudre n'est point comprise dans le programme." **This is the only printed sign in these pages that the memoir answers a programme (the prize competition): "le programme" is mentioned without a year, a body or a prize (p. 261, OCR). Not yet checked on the image: UNREAD (OCR only).**
+- Laroche's series (pp. 261-263, OCR): the authors test their law on Laroche's series for "un creuset de fer plein de mercure", the temperature "n'ayant pas excédé 200°", therefore specific heat taken constant; they use means by "la formule par laquelle M. Biot a représenté ces observations ... page 634 du 4me volume de son Traité de Physique"; they take a = "précisément égal à 1,0077". Table p. 263 (OCR; digits not checked on the image): t, "observed", calculated: 200: 15.33, 15.29; 180: 12.51, 12.52; 160: 10.09, 10.15; 140: 8.04, 8.11; 120: 6.30, 6.36; 100: 4.84(?), 4.86; 80: 3.60, 3.58; 60: 2.54, 2.47. "Les nombres que nous donnons comme résultat de l'observation sont donc déduits de la formule de M. Biot" (p. 262): **the "observed" column here is a formula of Biot's, not Laroche's raw readings; the authors say so.** Conclusion (p. 263): "a ne dépend ni de la masse ni de l'état de la surface du corps".
+- **Time law (p. 263, IMG):** "On peut déduire aisément de l'expression de la vitesse du refroidissement dans le vide, la relation qui lie les températures et le temps; en effet, en désignant le temps par x, on a : V = −dt/dx = M (a^t − 1). M étant un coefficient constant qui dépend seulement de la température de l'enceinte, on en conclut : dx = −dt / [M (a^t − 1)]. Et : x = [1 / (M log. a)] ( log. [(a^t − 1) / a^t] ) + const." (IMG). My check: ∫ dt/(a^t − 1) = (1/ln a) ln[(a^t − 1)/a^t]; so the printed x (with a plus sign) is the integral of +dt/(M(a^t−1)), while the printed dx is −dt/(M(a^t−1)). **FLAG: the printed x and the printed dx have opposite signs (IMG p. 263). Cause not stated: a misprint, or a sign convention. The book should not copy the time formula without this note.** Page 264 (OCR): "La constante arbitraire et le nombre M se détermineront dans chaque cas particulier lorsqu'on aura observé les valeurs de t, répondant à deux valeurs connues du temps x." "Si l'on supposait t assez petit pour que, eu égard à la petitesse du logarithme de a, on pût se borner aux termes de la première puissance dans le développement de a^t, on retomberait dans la loi de Newton." Check (`tables_1b2.py`): for small t, V = m a^θ ln a . t. At θ = 0 the slope is 2.037 x 0.007636 = 0.0156 degrees per minute per degree of excess. At t = 240 the exact bracket is a^t − 1 = 5.25 (a = 1.007665) against t ln a = 1.83 for the linear term, a ratio of 2.9. V(240)/V(80) = 6.144 against 3.0 for Newton.
+
+## The seven laws as printed, pp. 364 to 366 (cooling report, part 4)
+
+The authors give the reason for the recapitulation (p. 364, OCR): "La nécessité d'évaluer séparément l'influence de chacune des causes ... ne nous ayant pas permis de rapprocher les unes des autres les lois diverses auxquelles nous sommes parvenus, nous avons pensé qu'une récapitulation sommaire serait d'autant plus utile, qu'on pourrait y rétablir l'ordre naturel". By speed of cooling "nous entendons toujours le nombre de degrés dont la température du corps s'abaisserait pendant un intervalle de temps infiniment petit et constant" (pp. 364-365, OCR).
+1. **"1re Loi. Si l'on pouvait observer le refroidissement d'un corps placé dans un espace vide terminé par une enceinte absolument dépourvue de chaleur ou privée de la faculté de rayonner, les vitesses de refroidissement décroîtraient en progression géométrique, lorsque les températures diminueraient en progression arithmétique."** (p. 365, OCR; this is the "absolute radiation" statement of p. 258-259: speeds grow as a geometric progression when the temperature grows arithmetically.)
+2. **"2me Loi. Pour une même température de l'enceinte vide dans laquelle un corps est placé, ses vitesses de refroidissement, pour des excès de température en progression arithmétique, décroissent comme les termes d'une progression géométrique diminués d'un nombre constant. Le rapport de cette progression géométrique est le même pour tous les corps et égal à 1,0077."** (p. 365; the figure "1,0077" IMG; OCR printed "1,9077": OCR error.) (Checked on the image of p. 365, IMG: the 1st law prints "décroîtraient ... lorsque les températures diminueraient" and the 2nd law prints "décroissent comme les termes d'une progression géométrique diminués d'un nombre constant", for excesses in arithmetic progression. **Part 2 p. 252 (IMG) says "croît comme les termes d'une progression géométrique diminués d'un nombre constant". The two verbs are opposite in sense for the same quantity (the speed grows with the excess); the recapitulation has "décroissent" where the derivation has "croît". Misprint or slip; cause not stated. Same on the 1st law: "décroîtraient ... diminueraient" is the same law read downward and is consistent.**)
+3. **"3me Loi. La vitesse de refroidissement dans le vide, pour un même excès de température, croît en progression géométrique, la température de l'enceinte croissant en progression arithmétique. Le rapport de la progression est encore 1,0077 pour tous les corps."** (p. 365, IMG)
+4. **"4me Loi. La vitesse du refroidissement due au seul contact d'un gaz est entièrement indépendante de la nature de la surface des corps."** (IMG)
+5. **"5me Loi. La vitesse de refroidissement due au seul contact d'un fluide varie en progression géométrique, l'excès de température variant lui-même en progression géométrique. Si le rapport de cette seconde progression est 2, celui de la première est 2,35, quelle que soit la nature du gaz et sa force élastique. Cette loi peut encore s'énoncer en disant que la quantité de chaleur enlevée par un gaz est, dans tous les cas, proportionnelle à l'excès de la température du corps élevé à la puissance 1,233."** (pp. 365-366, IMG)
+6. **"6me Loi. Le pouvoir refroidissant d'un fluide diminue en progression géométrique lorsque sa tension diminue elle-même en progression géométrique. Si le rapport de cette seconde progression est 2, le rapport de la première est 1,366 pour l'air, 1,301 pour l'hydrogène, 1,431 pour l'acide carbonique, 1,415 pour le gaz oléfiant. On peut encore présenter cette loi de la manière suivante: Le pouvoir refroidissant d'un gaz est, toutes choses égales d'ailleurs, proportionnel à une certaine puissance de la pression. L'exposant de cette puissance qui dépend de la nature du gaz est 0,45 pour l'air, 0,315 pour l'hydrogène, 0,517 pour l'acide carbonique, 0,501 pour le gaz oléfiant."** (p. 366, IMG; "0,315" is as printed: see FLAG.)
+7. **"7me Loi. Le pouvoir refroidissant d'un gaz varie avec sa température, de telle manière que si ce gaz peut se dilater et qu'il conserve toujours la même force élastique, le pouvoir refroidissant se trouvera autant diminué par la raréfaction du gaz qu'il est augmenté par son échauffement; en sorte qu'il ne dépend en définitif que de sa tension."** (p. 366, IMG)
+- **The closing paragraph, pp. 366-367 (OCR):** "On voit, par l'énoncé de chacune de ces propositions, que la loi totale du refroidissement qui se composerait de toutes les lois précédentes doit être très-compliquée: aussi n'essayons-nous pas de la traduire en langage ordinaire. Nous l'avons donnée, dans le courant du Mémoire, sous une forme mathématique qui permet d'en discuter toutes les conséquences. Nous nous contenterons de remarquer que c'est sans doute à l'extrême complication de cette loi qu'il faut attribuer le peu de succès des tentatives faites jusqu'à ce jour pour la découvrir. On ne pouvait évidemment y parvenir qu'en étudiant à part chacune des causes qui contribuent à l'effet total." **The part ends p. 367 with no list of uses, no application to steam engines or to temperatures of furnaces, no word on the heat of bodies, on atoms or on the capacity of bodies, and no word on the prize: none of these appears in the text of pp. 337-367 (OCR search; UNREAD at the last page).** The word "capacité" does not appear in pp. 337-367 in the OCR (my reading of the text above); "chaleur spécifique" is not used either.
+- Count: there are seven laws, numbered "1re" to "7me"; two are about the vacuum radiation with the enclosure at a fixed temperature (2nd), the enclosure temperature (3rd), one about the absolute radiation (1st, in a hypothetical form), and four about contact with gases (4th to 7th).
+
+## The three printings of the table of mercury against air (cooling report 2d)
+
+| Mercury scale | Bulletin June 1815 (IMG) | Annales 1816, via translation (IMG) | Annales tome 7, 1817 (IMG, part 1a) |
+|---|---|---|---|
+| 150 | not printed | 1.30 | 1.30 |
+| 200 | not printed | 2.95 (air reading misprinted 187.05) | 2.95 |
+| 250 | not printed | 5.83 | 4.95 |
+| 300 | 8 1/3 | 8.23 | 7.30 |
+| 360 (boiling mercury) | not printed | not in the translated pages | 10.00 (air 350.00) |
+
+Air 300 = mercury 310 = metallic 320 (Bulletin, IMG). The air-thermometer reading for mercury 300 is therefore 291.67 (1815), 291.77 (1816), 292.70 (1817). **The difference at 300 was revised by 0.10 between June 1815 and 1816 and by 0.93 between 1816 and 1817.** Cause: not stated in any of the three printings (later correction of the glass expansion or of the tables; not read).
+
+## The Académie notices of 2 and 16 March 1818 (cooling report 7.1)
+
+- **Page 322 (IMG, leaf 326):** "Extrait des Séances de l'Académie royale des Sciences. Séance du lundi 2 mars 1818. ... Les commissaires nommés par l'Académie pour adjuger le prix de physique relatif à la marche des thermomètres et aux lois du refroidissement, font leur rapport. Ce rapport, rédigé par M. Fourier, est trop étendu pour que nous puissions cette fois le transcrire. Le jugement unanime de la commission a été que le Mémoire envoyé au concours était digne du prix. L'ouverture du" (continues p. 323) **"billet cacheté a appris que les auteurs sont M. Petit, professeur à l'École polytechnique, et M. Dulong, professeur à l'École royale d'Alfort."** (IMG leaf 327.) **Order of the names here: Petit, then Dulong. Professions: Petit at the École polytechnique; Dulong at the École royale d'Alfort.** The names of the other commissioners are not printed; only the rapporteur Fourier.
+- **Page 324 (IMG, leaf 328):** "Séance publique du lundi 16 mars. On a décerné, dans cette séance, le prix de physique à MM. Dulong et Petit; le prix sur la dorure à M. Darcet, et celui d'astronomie à M. Pond." **Order here: Dulong, then Petit.** So within three pages of one volume the order of names is Petit, Dulong (2 March) and Dulong, Petit (16 March).
+- The report of Fourier is not printed in this volume ("trop étendu"). Whether it was printed elsewhere: not searched.
+
+## The cahiers of the volume (cooling report 7.2)
+
+From the table of contents (OCR): the cahier that holds pp. 113 to 224 ends with "Observations météorologiques du mois de février. 224"; the next cahier (pp. 225 to 336) ends with "Observations météorologiques du mois de mars. 336"; the third begins p. 337. Part 1 of the memoir (pp. 113 to 154) is in the first of these, part 2 first instalment (pp. 225 to 264) in the second, and the instalment of pp. 337 to 367 in the third (the OCR shows "Suite des Recherches ... Du Refroidissement dans l'air et dans les gaz. 337"). The "Extrait des Séances" blocks (OCR) in the volume cover: 5, 12, 26 January 1818 (cahier of January); 2 February 1818 up to the 23rd (cahier of February, p. 208 onward); 2, 9, 16, 23 and 30 March (cahier of March, pp. 322 to 325 for 2 to 23 March); 6, 20, 27 April (cahier of April). **Finding: the cahier of February (which holds part 1) has a footnote on its first page of the memoir (p. 113, IMG) that gives the award date of 16 March 1818, while the last séance reported in that cahier is that of 23 February (OCR). So either the cahier "of February" was printed or finished after 16 March, or the footnote was put in late.** The "Note ajoutée" at p. 154 (part 1a above) shows that matter was added to this cahier late. Which of the two: not stated. The title page of the volume reads "1817" (OCR "1817*"), while the volume contains cahiers of January to April 1818 (and later months): the book date and the content date differ by one year. **For the chapter: the memoir should be dated by the award (16 March 1818) and by the cahiers (February to April 1818), not by the title page of the volume.**
+
+## Tests of the usual stories, prize memoir (cooling report 7.3)
+
+| Story | Result | Evidence |
+|---|---|---|
+| (a) The memoir won the prize of the Academy | **Supported.** The prize was that of physics "relatif à la marche des thermomètres et aux lois du refroidissement"; the commission reported on 2 March 1818 (rapporteur Fourier, unanimous: "digne du prix"); the sealed note named Petit and Dulong; the prize was awarded at the public session of 16 March 1818. The footnote of the memoir itself (Annales 7 p. 113; Journal p. 189) gives the same date. | p. 113 footnote IMG; pp. 322 to 324 IMG; Journal p. 189 OCR |
+| (b) Mercury thermometer above 100 deg runs ahead of the air thermometer | **Supported with numbers in three printings** (table 7.5). Mercury minus air at 300: 8 1/3 (June 1815), 8.23 (1816), 7.30 (1817). At 150 and 200: 1.30 and 2.95 in 1816 and 1817. The difference at 250 and 300 changed between 1816 and 1817. | Bulletin IMG; German translation IMG; Annales 7 IMG |
+| (c) Specific heats rise with temperature | **Supported for solids, with a caveat.** Iron 0.1098, 0.1150, 0.1218, 0.1255 (0 to 100, 200, 300, 350 deg); the authors write that specific heats increase ("elles croissent"); platinum has the same value (0.0355) at both ends, so platinum does not rise in the table. In the 1815 paper, the authors say (translation, OCR) that the specific heat of gases and liquids varies in Dalton's sense and that heat quantities at high temperature cannot be measured well enough. In part 2 (pp. 259 and 260, OCR) "les chaleurs spécifiques diminuent à mesure que la température s'abaisse". | Annales 7 p. 148 IMG; pp. 259 to 260 OCR; translation [242] to [243] OCR |
+| (d) The cooling law in vacuum is v = m a^θ (a^t − 1) with a = 1.0077 | **Supported as printed, with two caveats.** The printed form is V = m . a^θ (a^t − 1) (p. 252 IMG; the same in the reprint, OCR). The value a = 1.0077 is rounded: the table of ratios (1.165 for 20 deg of enclosure) gives a = 1.007665; the footnote says a is "à peu près" the square of the gas coefficient (1.00375 squared = 1.00751). The time law on p. 263 has a sign inconsistency. | p. 252 IMG; `tables_1b2.py`; p. 263 IMG |
+| (e) The year of the memoir | **Three dates, none the title page's.** Read to the Institut 29 May 1815 (translation OCR, first paper, expansion only); report of Biot June 1815 (IMG); prize memoir: awarded 16 March 1818, printed in the cahiers of February to April 1818 (volume title page 1817); reprint in the Journal de l'École polytechnique, XVIIIe cahier, tome 11 (task: 1820; not confirmed). The date on which the prize memoir was sent in: not found. | 7.2 above |
+| (f) The order of the names on each head | **Dulong, then Petit on every head of the memoir**: Annales 7 p. 113 (part 1), p. 225 (part 2), p. 337 (IMG each); Journal p. 189 (OCR); Bulletin June 1815 title "MM. Dulong et Petit" (IMG) but the body of the report says "MM. Petit et Dulong" (OCR); German translation head "Dulong und Petit". **The Academy notice of 2 March 1818 names "M. Petit ... et M. Dulong" (IMG p. 323) and that of 16 March "MM. Dulong et Petit" (IMG p. 324).** The order has no stated reason in any of these pages. | as listed |
+
+## Side by side: the laws of cooling (cooling report 7.4)
+
+| | Newton 1701 | Richmann (Novi Comm. Petrop. 1, 1750, p. 193) | Dalton 1800 (Manchester Memoirs 5, pp. 519 to 520) | Rumford 1804 (Phil. Trans. 94, pp. 86 to 89) | Gay-Lussac 1802 | Dulong and Petit 1818 |
+|---|---|---|---|---|---|---|
+| Statement | "ponendo quod excessus calorum ferri ... supra calorem atmosphaerae ... essent in progressione geometrica ubi tempora sunt in progressione arithmetica" (supposition; anonymous paper; p. 828; ch03-thermo.md lines 130 to 132) | D_n = (a − b)^n / a^(n−1), a = initial difference between the mass and the air, b = decrement in the first moment, n = number of equal moments (ch03-thermo.md lines 17 and 77): a geometric decrease of the difference | not stated as a law; the step "the equality of two rates is turned into the equality of two temperature differences" assumes that the rate depends on the difference alone (ch09-essays.md line 287) | the curve is "the logarithmic curve; or, if it vary from that curve, its variation ... will be so very small, that no sensible error will result"; the "very great philosopher" who said the velocity is as the difference is unnamed (ch08-enquiry.md lines 84 to 85) | **no cooling law in the cited line** (ch09-essays.md line 385 is about De Luc's coefficient of expansion of air) | in vacuum V = m a^θ (a^t − 1), a = 1.0077; by contact V = m p^c t^b, b = 1.233; total m (a^t − 1) + n t^b (pp. 252, 354, 359) |
+| Variable | excess over the air | difference to the air | difference | difference | not applicable | excess t over the enclosure; enclosure temperature θ; pressure p |
+| Dependence on the enclosure temperature | none (excess only) | none | none | none | not applicable | yes: factor a^θ (1.165 for 20 deg; p. 252) |
+| Dependence on the surface | not considered | not considered | not considered | not considered | not applicable | radiation term proportional to m (glass to silver 5.707); contact term independent of the surface |
+| Dependence on gas and pressure | wind only | not considered | the receiver is used | not considered | not applicable | contact term: c = 0.45 (air), 0.38, 0.517, 0.501; independent of gas temperature at constant elasticity |
+| What the authors of 1818 say of it | the authors call Newton's statement an assumption "à priori" (p. 225, IMG); "la loi admise par Newton est suffisamment approchée, tant que l'on ne considère que de petits excès de température; mais elle s'éloigne de plus en plus de la vérité" (Journal p. 237 or 238, OCR; the place in Annales 7 was not located) | Kraft and Richmann "ont essayé de vérifier cette loi par des expériences directes" (Nov. Com. Ac. Pet. I, 195); the authors call the law "loi de Richmann" from p. 227 and say it is Newton's in origin (pp. 225 to 227, part 3 above) | not named in this connection | not named | "Dalton et Leslie ... font uniquement dépendre la vitesse du refroidissement de l'excès de température ... l'expérience prouve que ... cette vitesse change ... avec la température du fluide" (p. 362 to 363, OCR; names Leslie, Dalton, Martine) | (their own) |
+
+Note: the ratio of the number of parameters: Newton 1 (the ratio per unit time), Dulong and Petit 3 constants a, b, c plus m, n, and the gas constants; this count is the agent's count, not a printed one.
+
+## Index of the data of the prize memoir (cooling report 7.5)
+
+| Table or quantity | Printed value | Unit | Page, label | Recomputation |
+|---|---|---|---|---|
+| Hg minus air at 150, 200, 250, 300 | 1.30, 2.95, 4.95, 7.30 (1817); 1.30, 2.95, 5.83, 8.23 (1816); 8 1/3 at 300 (1815) | deg | tome 7 table, IMG; German translation p. 38, IMG; Bulletin p. 110, IMG | `tables_2.py`: the 1816 row 200 / 187.05 / 2.95 inconsistent by 10 |
+| Specific heat of iron, 0 to 100 / 200 / 300 / 350 | 0.1098, 0.1150, 0.1218, 0.1255 | cal per g per deg (relative to water) | p. 148, IMG | `tables_1a.py` |
+| Coefficient of the vacuum law, glass, enclosure 0 deg | m = 2.037 (coefficients 2.037, 2.374, 2.766, 3.222, 3.754 for the enclosures) | deg per minute | p. 252 to 254, IMG | `tables_1b2.py` (ratios 1.144 to 1.209, mean 1.16 to 1.17; printed 1.165) |
+| a in the vacuum law | 1.0077 (from a^20 = 1.165: 1.007665) | none | p. 252, IMG | `tables_1b2.py` |
+| Silver m | 0.416 (m a^20; m about 0.357) | deg per minute | p. 253 to 254, OCR | the ratio 2.374 / 0.416 = 5.707 |
+| Ratio of radiating powers, glass to silver | 5.707 | none | pp. 255 and 359, OCR | recomputed 5.707 |
+| Contact exponent on the excess | b = 1.233; ratio 2.35 per doubling | none | pp. 353, 354, 365, IMG | log 2.35 / log 2 = 1.2327 |
+| Contact exponent on the pressure | c = 0.45, 0.38, 0.517, 0.501 | none | p. 350 and 354, IMG; p. 366 (misprint 0.315) | 0.4500, 0.3796, 0.5170, 0.5008 from 1.366, 1.301, 1.431, 1.415 |
+| Contact coefficient m (the thermometer used) | 0.00919 (air), 0.0318 (hydrogen), 0.00887 (carbonic acid), 0.01227 (olefiant gas) | deg per minute, p in metres, t in deg | p. 355, IMG | `tables_1c.py` (agrees within 3.3 per cent on columns) |
+| Cooling power ratios "at 0m,76" | 3.45 (hydrogen), 0.965 (carbonic acid) | none | p. 355, IMG | formula at 0.76: 3.53 and 0.948; the printed numbers are the ratios of m |
+| Open-air coefficient | 0.00857 | deg per minute | p. 357, OCR | agrees within 0.006 |
+| Total vacuum-law coefficient, open air extension | m = 2.61, a = 1.0077 | deg per minute | p. 358, OCR | agrees within 0.01 |
+| Highest excess in the cooling tables | 260 deg (280 in part 2 silver) | deg | pp. 356 to 361, OCR | none |
+| Prize date | 16 March 1818 | date | p. 113, IMG | Monday (`dates.py`) |
+
+## Not found, cooling report (7.8)
+
+1. Annales de chimie et de physique, tome 2 (1816), pp. 240 to 264, first printing: not in the Internet Archive (title search for "Volume 2, 1816": none; 23 Google items of 1816 opened at the first 9,000 bytes: none is tome 2; full-text search on the memoir title and on "Petit et Dulong": none). Other sites not tried.
+2. The text of the programme of the prize and the year it was set; the closing date of the competition; the date the memoir was sent in; the other members of the commission: not in pp. 322 to 324 of tome 7; the "Prix proposés ... 1819 et 1820" at p. 331 was not read.
+3. Fourier's report: not printed in the volume.
+4. Page images of the plates (planche 2, figures 1 to 4): not looked at.
+5. Image check of: the "programme" sentence on p. 261; "40 ou 50 degrés" on p. 225; the digits of most OCR tables of pp. 337 to 367; the Journal pages (all OCR).
+6. A cooling law in Gay-Lussac 1802 (ch09-essays.md line 385): none in the cited line.
+7. The 1819 memoir (heats of atoms): not read here (task `atoms`).
+8. Whether the first printing of the Journal cahier is dated 1820: title page not seen.
+9. A word-for-word comparison of the two printings of the memoir: not made.
+
+## Dulong 1829: the three tables and the recomputation (gases report 1.6 and 1.7)
+
+**Table of p. 150 (IMG, leaf 154; printed sideways).** Title: none printed. Columns, word for word:
+n° 1 "Noms des fluides élastiques." | n° 2 "Tons donnés par le même tuyau de 60 cent." | n° 3 "Nombre de vibrations en une seconde sexag." | n° 4 "Température, ther. centig." | n° 5 "Nombres adoptés dans le calcul pour la densité du fluide." | n° 6 "Vitesse de propagation du son, à la température de 0°, d'après la formule de Newton." | n° 7 "Vitesse de propagation du son, à la température 0°, déduite du ton donné par chaque fluide." | n° 8 "Rapport de la chal. spécif. à pression constante, à la chaleur spécifique à volume constant." | n° 9 "Chaleur spécifique à volume constant, celle de l'air étant prise pour unité." | n° 10 "Chaleur spécifique à pression constante, celle de l'air étant prise pour unité." | n° 11 "Chaleur spécifique à pression constante, d'après les observations de Laroche et Bérard." | n° 12 "Élévation de température produite par une condensat. d'1/267 du vol. primitif, supposé à 0° et à 0m,76."
+
+| gas | col 2 tone | col 3 vibrations | col 4 temp. | col 5 density | col 6 | col 7 | col 8 k' | col 9 | col 10 | col 11 | col 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Air atmosphérique | ut₁ méd. | 500,4 | 22° | 1 | 279m,29 | 333m | 1,421 | 1 | 1 | 1 | 0°,421 |
+| Gaz oxigène | +si₋₁ | 474,9 / 475,2 / 474,5 | 21 | 1,1026 | 266 | 317,17 | 1,415 / 1,417 / 1,413 | 1 | 1 | 0,976 | id. |
+| Hydrogène | −si₃ | 1883,6 / 1881 | 17 | 0,0688 | 1064,8 | 1269,5 | 1,409 / 1,405 | 1 | 1 | 0,903 | id. |
+| Acide carbonique | sol₋₁ | 393,18 (22°) / 392,68 (20,5°) | 22 / 20,5 | 1,524 | 226,24 | 261,6 | 1,337 / 1,340 | 1,249 | 1,175 | 1,258 | 0,337 |
+| Oxide de carbone | +ut₁ | 501,3 / 503,07 | 15 | 0,974 | 283 | 337,4 | 1,423 / 1,433 | 1 | 1 | 1,034 | 0,423 |
+| Oxide d'azote | sol₋₁ | 392,7 | 20,5 | 1,527 | 226 | 261,9 | 1,343 | 1,227 | 1,16 | 1,35 | 0,343 |
+| Gaz oléfiant | −si₋₁ | 466,9 | 16 | 0,981 | 281,99 | 314 | 1,240 | 1,754 | 1,531 | 1,553 | 0,240 |
+Row foot: "n° 1." to "n° 12." The sub-script signs of the tones (₋₁, ₃, ₁) are printed as small figures under the note names; a digit may be mis-read. The column heads of n° 8, 9 and 10 are as printed: **column 8 reads "rapport de la chal. spécif. à pression constante, à la chaleur spécifique à volume constant", so the table prints "chaleur spécifique à pression constante" and "à volume constant" as the two items of k.** Nitrogen ("azote") is not a row of the table: the simple gases of the table are air, oxygen and hydrogen (p. 153 IMG: "pour les gaz oxigène, hydrogène et pour l'air, c'est-à-dire, pour les gaz simples"). The table has **no value 1,410 for air**: the value for air is **1,421** (col. 8, col. 12 "0°,421", p. 153 text IMG, p. 155 note IMG). The printed values near 1.41: oxygen 1,413 to 1,417 and hydrogen 1,405 to 1,409. Heat-given-off numbers (col. 12) are for a condensation of 1/267 of the volume at 0 degrees and 0.76 m: 0°,421 (air), "id." (oxygen, hydrogen), 0,337 (carbonic acid), 0,423 (carbonic oxide), 0,343 (nitrous oxide), 0,240 (olefiant gas).
+
+**Table of p. 138 (IMG, leaf 142; air in an open pipe; the scan cuts the top of the heads).** Heads: "État de l'embouchure" | "N°s des expériences" | "Longueur du tuyau" | "Largeur du tuyau" | "Profondeur du tuyau" | "Largeur de la bouche" | "Pression dans le gazomètre, en eau" | "Nombre de vibrations par seconde sexag." | "Distance de la surface antérieure du piston à l'orifice" | "Température de l'air pendant l'expérience" | "Vitesse du son d'après la formule 333m √(1+0,00375 t)" | "[Vitesse du] son, déduite [de la] demi-concamération finale". Rows (n°; length; width; depth; mouth; pressure; vibrations; piston distance; temp.; v formula; v demi): 
+"Bouche libre": 4; 60c,2; 25m,5; 32m; 5m; 3c; 491,4; 33c,1; 20°; 345m,2; 325,3 | 5; id.; id.; id.; id.; id.; 490,6; 33,1; id.; id.; 324,7 | 6; id.; id.; id.; id.; 5; 504,6; 32,45; 20,5; ....; 327,5 | 32; id.; id.; id.; id.; 3; 495,6; 33,16; id.; ....; 328,6 | 33; 29,1; 18; 23; 4; 3; 973,2; 16,77; 20,3; ....; 326,4 | 34; id.; id.; id.; id.; id.; 973,6; 16,78; id.; ....; 326,6 | 38; 127,15; 62; 74; 8; id.; 239,3; 67,6; 20; 345,2; 323,7 | 63; 62,2; 14; 15; 5; 3; 487,4; 32,9; 9; 338,5; 320,7 | 63 bis; id.; id.; id.; id.; id.; 494; 32,4; id.; id.; 320,1.
+"Bouche couverte d'un entonnoir de fer-blanc": 8; 60,2; 25,5; 32; 5; 3; 466,6; 35,5; 20; 345,2; 331,28 | 9; id.; ...; 463,4; 36,3; id.; id.; 336,4 | 10; id.; ...; 467; 35,95; id.; id.; 335,77.
+"Embouchure de flûte traversière": 13; 61; 26,5; 30; 15; 3; 474,4; 33,15; id.; id.; 314,15 | 14; id.; id.; id.; id.; 5; 476,6; 33; id.; id.; 314,5.
+"Bouche rétrécie par une lame de plomb": 18; 60,2; 25,5; 32; 5; 3; 948; 17,2; id.; id.; 326 | 19; id.; ...; 954; 17,35; id.; id.; 331,4 | 20; id.; ...; 953,2; 17,35; id.; id.; 330,7.
+**Table of p. 140 (IMG, leaf 144).** Heads: "Modification de l'embouchure" | "N°s des expériences" | "Longueur du tuyau" | "Largeur du tuyau" | "Profondeur du tuyau" | "Largeur de la bouche" | "Pression dans le gazomètre, col. d'eau" | "Longueur de la demi-concamération finale" | "Distance des deux surfaces nodales" | "Température de l'air" | "Nombre de vibrations par seconde sexagés." | "Vitesse du son d'après la formule 333√(1+0,00375 t)" | "Vitesse du son conclue de la demi-concamération finale" | "Vitesse du son conclue de l'intervalle des 2 surfaces nodales". Rows (n°; L; l; depth; mouth; press.; demi-conc.; nodal distance; t; vibr.; v formula; v demi; v nodal): "Bouche rétrécie par une lame de plomb. Le tuyau octavié (1)": 30; 60c,2; 25m,5; 32m; 2m,25; 3c; 16c,2; 33,95; 20°; 990,4; 345m,2; 321; 336,2 | 31; id.; id.; id.; id.; id.; 16,1; 34,18; id.; 986; id.; 317,1; 336,6 | 35; 29,1; 18; 23; 2; id.; 8,1; 17,6; 20,3; 1935,2; .....; 321,6; 340,6 | 36; id.; id.; id.; id.; id.; 8,08; 17,52; 20; 1927,2; id.; 311,4; 337,6 | 39; 127,15; 62; ...; 4; ...; 33,85; 71,6; id.; 464,6; id.; 314,5; 332,6. "Le tuyau octavié par un plus grand volume d'air": 63; 62,2; 14; 15; 5; 3; 17,08; 31,9; 9; 984,7; 338,5; 336,4; 314,8. Then "Tuyau bouché par une extrémité. Son 3." "Bouche rétrécie par une lame de plomb, de manière à faire sortir le 2e son.": 40; 60,2; 25,5; 32; 5; 3; .....; 43,6; 20; 757,2; 345,2; .....; 330,1 | 41; id.; ...; 43,6; id.; 762,6; id.; .....; 332,4 | 41 bis; id.; ...; 43,47; id.; 761,3; ......; .....; 331.
+(The row of "(1)" refers to the note of p. 141, OCR: the note on the pipe of 60 cm and the octave; its text not compared with the image.)
+The p. 150 table (the six gases) is the only table that carries the results; the tables of pp. 138 and 140 are tests on air, which show that "toutes ces observations s'accordent à donner une vitesse de propagation trop petite" (p. 139, OCR line; IMG p. 139 first lines), the real speed of sound 333 m at 0 degrees being 345.2 at 20 degrees (formula) against 314 to 337 from the pipe (columns "demi-concamération finale").
+
+- Air: k = (333/279,29)² = 1.42160 against printed 1,421 (diff +0.0006: ok; the printed value is the value cut, not rounded to 1.422).
+- Col. 6 (Newton's speed for each gas) = 279.29/√P: oxygen 265.98 (printed 266), hydrogen 1064.78 (1064,8), carbonic acid 226.237 (226,24), carbonic oxide 282.99 (283), nitrous oxide 226.01 (226), olefiant gas 281.98 (281,99): all agree.
+- Col. 8 from the note of p. 149 with n = 500,4, t = 22, k = 1,421: oxygen 1.41608, 1.41787, 1.41370 against 1,415, 1,417, 1,413 (**FLAG on the first: +0.00108, 0.0001 above the unit**); hydrogen 1.40966 and 1.40577 against 1,409 and 1,405; carbonic acid 1.33699 and 1.34055 against 1,337 and 1,340; carbonic oxide 1.42356 and 1.43363 against 1,423 and 1,433; nitrous oxide 1.34333 against 1,343; olefiant gas 1.23936 against 1,240. The p. 149 formula reproduces col. 8 within one unit but one (oxygen, first trial).
+- Col. 12 = col. 8 minus 1: carbonic acid 0,337, carbonic oxide 0,423, nitrous oxide 0,343, olefiant gas 0,240: agree (first value of col. 8). For oxygen and hydrogen the print gives "id." (the value of air, 0°,421) while col. 8 gives 0.415 to 0.417 and 0.405 to 0.409: **the "id." of col. 12 is not the k−1 of col. 8: it differs by 0.004 to 0.016 (1.0 to 3.8 percent of 0.421)**. The text of p. 153 IMG says only that the ratio "est, à fort peu près le même".
+- Col. 9 (= 0,421 / col. 12): carbonic acid 1.24926 (printed 1,249), nitrous oxide 1.22741 (1,227), olefiant gas 1.75417 (1,754): agree. The p. 155 note (IMG) prints the proportion "0,421 : 0,337 :: x : 1, qui donne x = 1,249" (the OCR "0,557" is an OCR error; checked on the image).
+- Col. 10 (= (col. 9 + 0,421)/1,421; p. 155 note IMG "1,421 : 1,249+0,421 :: 1 : x = 1,175"): carbonic acid 1.17523 (1,175), nitrous oxide 1.15975 (1,16), olefiant gas 1.53061 (1,531): agree.
+- **Col. 7 does not follow col. 8 for oxygen, hydrogen, carbonic oxide:** (col. 7/col. 6)² = 1.4217 (oxygen), 1.4214 (hydrogen), 1.4214 (carbonic oxide), that is the value of air; for carbonic acid, nitrous oxide and olefiant gas (col. 7/col. 6)² = 1.3370, 1.3429, 1.2399, the values of col. 8. For the three gases of "id." or near-air value, col. 7 = col. 6 × √1,421 (oxygen 317.09 against printed 317,17; hydrogen 1269.30 against 1269,5; carbonic oxide 337.35 against 337,4). Not explained in the pages read.
+- Col. 10 against col. 11 (Laroche and Bérard): Dulong − L&B = 0.024 (oxygen, 1 against 0,976), 0.097 (hydrogen, 1 against 0,903), −0.083 (carbonic acid, 1,175 against 1,258), −0.034 (carbonic oxide, 1 against 1,034), −0.190 (nitrous oxide, 1,16 against 1,35), −0.022 (olefiant gas, 1,531 against 1,553). Dulong's text (p. 155 IMG): "on trouve des nombres qui diffèrent très-peu de ceux qu'ont obtenus, par des observations directes, Bérard et Laroche". The largest difference is 0.190 (nitrous oxide) and 0.097 (hydrogen); ratio L&B to Dulong 1.164 and 0.903. **"très-peu" is the author's word; the numbers are differences of 1.4 to 16.4 percent.**
+- p. 138 and p. 140: v(demi) = 2 d n and v(nodal) = d n: all rows agree within the unit of the printed distance except **n°13 (p. 138): printed 314,15, computed 314.53; n°19: printed 331,4, computed 331.04; p. 140 n°31 (nodal): printed 336,6, computed 337.01; n°35 (demi): printed 321,6, computed 313.50 (8.1 cm printed; 8.31 cm would give 321.6; **FLAG: 8.1 per cent difference**); n°63 (nodal) printed 314,8, computed 314.12.** The printed formula speed 345,2 = 333√(1+0,00375·20) = 345.26: agree; for 9 degrees 338,5 = 338.57: agree.
+- p. 142 OCR: the same tube sounds 500 vibrations at 22° and 484,8 at 4°; the formula "indiquait 484,2": 500 × √((1+0.00375·4)/(1+0.00375·22)) = 484.16: agrees (the OCR "0,00575" and "0,00875" of pp. 142 and 149 are OCR errors: p. 149 note IMG has 0,00375).
+
+## Dulong 1829: results and tests (gases report 1.8)
+
+**(a) "the same ratio for all simple gases".** The table (IMG p. 150) prints for the simple gases: air 1,421; oxygen 1,415, 1,417, 1,413 (mean of the three 1.415); hydrogen 1,409, 1,405 (mean 1.407). The words: p. 153 IMG "le rapport des deux chaleurs spécifiques est, à fort peu près le même"; p. 154 IMG "si l'on en conclurait donc que ces gaz, en subissant une même condensation, éprouvent une même élévation de température". The largest difference among the three simple gases is 1.421 − 1.405 = 0.016 in k, that is 0.016/0.421 = 3.8 percent of k−1. The author attributes the differences to experimental error (p. 154 IMG: "on ne fera aucune difficulté d'attribuer aux erreurs de l'expérience les petites différences que l'on y aperçoit", because the numbers come from the square of observed quantities). **Verdict: supported in the sense "à fort peu près" for air, oxygen and hydrogen; nitrogen is not in the table and not a simple gas of this memoir; the compound gases differ: carbonic acid 1,337/1,340, carbonic oxide 1,423/1,433 (same as the simple gases, 0.423), nitrous oxide 1,343, olefiant gas 1,240.** Carbonic oxide (a compound gas by the memoir's classing) has k−1 = 0.423 against 0.421 of air: the memoir does not remark on it in the pages read (OCR).
+**(c) the number for air.** Printed 1,421 (p. 150 col. 8 and col. 12 IMG; p. 153 text IMG; p. 155 note IMG). **Clausius ("k = 1,421 nach Dulong") uses Dulong correctly (IMG).** **1,410 is not printed in Dulong's memoir.** Rankine (EVIDENCE line 7787) says "The results of a reduction, according to correct data, of the experiments of DULONG upon the velocity of sound in atmospheric air, oxygen, and hydrogen, are as follows: Atmospheric air, γ = 1·410; Oxygen, 1·426; Hydrogen, 1·426": **his 1·410 is his own reduction of Dulong's observations with other data (E, m/Δ of Regnault), not a number printed by Dulong; class: "differs" (Rankine states a reduction, not a quotation).** Rankine's oxygen and hydrogen 1·426 differ from the printed 1,415 to 1,417 and 1,405 to 1,409.
+
+## Dulong 1829: inputs from other persons (gases report 1.9)
+
+| person | what is taken | citation as printed | page | class |
+|---|---|---|---|---|
+| Laroche and Bérard (written "Laroche et Bérard", "Laroche", "La Roche"; p. 115 "MM. Laroche et Bérard"; p. 150 head "Laroche et Bérard") | the specific heats of gases at constant pressure; "travail très-étendu et justement estimé"; col. 11 of the table | "Annales de Chimie, t. LXXXV, p. 72 et 113" | p. 114 OCR; p. 150 IMG | use of work (chapter 11 owns the paper) |
+| Haycraft | claim: all gases, simple or compound, have the same "capacité pour la chaleur" at equal volume under equal constant pressure; Dulong objects to apparatus and to the 6 gases | "Edinburgh Philos. Transact., Annal. de Chim. et de Phys., t. XXVI, p. 998" | pp. 115 to 117 OCR | judgement in print (Dulong writes against him by name; no answer found) |
+| A. de La Rive and Marcet (written "de La Rive et Marcel/Marcet") | claim of equal volumetric specific heat by cooling times in an enclosure; Dulong's calculation that the data give a negative capacity for rarefied air (note p. 122 to 123, OCR) | "Annal. de Chim. et de Phys., t. XXXV, p. 5" and p. 28 | pp. 117 to 124 OCR | judgement in print; their "2e Mémoire" published during the printing of Dulong's in "le Numéro de mai de ces Annales" (p. 124 note OCR) |
+| Laplace | the speed of sound = Newton's speed × √ ratio of the two specific heats; "une des inspirations les plus heureuses de M. de Laplace" | "Annales de Chimie et de Physique, t. III, p. 258 [OCR digits: 'm ; p. 258']; et Mécanique céleste, t. V, p. 123 [OCR '1a3']" (the digits of these two page numbers are OCR and may be wrong) | p. 126 to 127 OCR | use of work (chapter 11: one line) |
+| Biot, Poisson | the correction for the temperature change in the compressions; "Journal de Physique t. LV p. 173"; "Journal de l'Ecole polytechnique, 14e Cahier, p. 362"; Poisson's theorem "par un calcul plus direct" (Annales t. XXIII; Connaissance des Temps 1826, p. 257); Poisson on pipes (Mémoires de l'Académie 1817, p. 303) | as quoted | pp. 127 to 129, 139 OCR | use of work |
+| Clément and Désormes; Gay-Lussac and Welter | the ratio k for air from an experiment "répétée avec des appareils plus parfaits et dans des circonstances plus variées par MM. Gay-Lussac et Welter" | "Journal de Physique, t. LXXXIX, p. 553 [OCR; p. 128 note (3)]"; "Mécanique céleste, t. V, p. 12? [OCR '12$'; the page of note (4) p. 128; the same book cited as p. 123 for Laplace]" (page digits OCR, not compared with the image) | p. 128 OCR | use of work (chapter 11); the sentence says that with this value the computed speed of sound "ne différa plus que de quelques mètres de la vitesse observée" |
+| Ivory | "autre expression du même élément"; Avogadro (Memorie... Torino, t. XXXIII, p. 23?) "a fait voir comment M. Ivory avait été induit en erreur"; Dulong says his observations lead to an opposite conclusion | "Philos. Magazine new series, vol. I, p. 249" | note p. 129; p. 152 OCR | judgement in print; **Avogadro is named once, in a note, for a correction of Ivory (one line for chapter 10)** |
+| Dalton | the "essais ingénieux" on the change of temperature of a gas whose density changes suddenly (Manchester Memoirs vol. V p. 52?; New System t. I p. 127): they "pouvaient bien prouver" the thermometric variations were far from the real change; not good enough for the heat of condensation | note p. 130 OCR | | judgement in print |
+| Despretz | method for the heat of condensation of oxygen and burnt gases (Annales t. XXXVII p. 182): "il ne pourrait conduire même à une approximation grossière"; a computation that the heat of a doubling of density of oxygen is less than 1/? of the heat of combination with carbon | note p. 130 to 131 IMG p. 131 (partly) | | judgement in print |
+| Chladni, Jacquin; Kerby and Merrick; Benzenberg; Van Rees (Utrecht thesis of 1819, obtained through Hachette and Quetelet of Brussels); Bernoulli (D.); Cagniard de Latour; Moll; Grenié; Savart; Young | the pipe method and its earlier results; Dulong's judgement: Chladni "une ébauche très-imparfaite"; Van Rees "moins erroné" for hydrogen but about a tenth lower than Newton's formula | as printed | pp. 132 to 152 OCR | use of work / judgement in print |
+| **Dulong and Petit** ("Nous avons fait connaître, Petit et moi") | (1) the precautions for solids so that cooling times give the ratio of specific heats: "Annales de Chimie et de Physique, t. X, p. 400" (the memoir of 1819); (2) the "pouvoir refroidissant des fluides élastiques": "t. VII, p. 350" (the memoir of 1817); (3) "la loi que nous avons annoncée relativement à la capacité des corps composés": "t. X, p. 407 et 408"; (4) "s'il est reconnu que les gaz élémentaires ont la même chaleur spécifique sous une pression constante": "t. X, p. 406" (IMG p. 154 note); (5) "les remarques que nous avions faites sur l'erreur qui devait affecter spécialement le coefficient relatif au gaz hydrogène": "t. X, p. 406" (p. 116 note OCR) | pp. 118, 120, 121, 116, 154, 158 | joint work of the two authors (own earlier work) |
+Names **not** printed in the pages read: Berzelius, Arago, Avogadro (except Ivory's note), Ampère, Regnault, Gay-Lussac (except with Welter), Thénard; also "Rumford" appears once: "Le comte de Rumford avait proposé de placer dans l'axe de l'instrument un thermomètre à réservoir cylindrique" (p. 117 OCR), with "J'ai fait voir anciennement que ce moyen pouvait encore occasioner des erreurs assez grandes".
+
+## Dulong 1829: chain of the result and side by side with later quotations (gases report 1.12 and 1.13)
+
+1. Premise P1 (p. 131 IMG): (v/v_N)² = k [as printed, with the omission flagged]; its demonstration is by citation (Laplace, Poisson, Clément and Desormes, Gay-Lussac and Welter) and is not given here.
+2. Premise P2 (pp. 132 to 148): for the same pipe, the same mode of vibration and the nodal surface at the same place in all gases tried, the speed of sound is proportional to n (p. 148 OCR: "il suffit de constater les nombres de vibrations"). The test of the premise: "la surface nodale était exactement à la même place" for hydrogen and carbonic acid, "vérifié sur six gaz différens" (p. 148 OCR).
+3. Step: k' from n, n', t, t', P and k of air (note p. 149 IMG): each value of col. 8 (script).
+4. Interpretation (p. 153 IMG): k−1 = the rise of temperature, in units where the specific heat at constant volume is 1, for a sudden compression of 1/267 (compare: heat of expansion at constant temperature divided by the specific heat at constant volume).
+5. Observation: k−1 is about the same for air, oxygen, hydrogen (0.421, 0.415 to 0.417, 0.405 to 0.409), different for the compound gases (p. 153 to 154 IMG).
+6. Inference with the premise "s'il est reconnu que les gaz élémentaires ont la même chaleur spécifique sous une pression constante" [(t. X p. 406)]: it is "la manière la plus simple et la plus probable de beaucoup d'interpréter ce résultat" to admit equal specific heats at constant volume and equal absolute heat given off for equal condensation (p. 154 IMG).
+7. For the compound gases (p. 154 to 155): supposition "que ces différences de température ne proviendraient pas uniquement de la différence de capacité" gives the specific heats at constant volume by the proportion 0,421 : (k'−1) :: x : 1 (col. 9) and at constant pressure col. 10 = (col. 9 + 0,421)/1,421, compared with Laroche and Bérard (col. 11).
+8. The general law (p. 156 IMG), two propositions; the author's caveat (p. 156 IMG).
+**Gaps.** (a) P1 as printed is incomplete; the demonstration is by citation. (b) The step from col. 8 to heat given off assumes that the heat capacity at constant volume does not change between the two temperatures; the memoir does not state it (it says on p. 113 OCR that large changes of volume "entraînent [probablement] des variations considérables dans le coefficient de la chaleur spécifique"). (c) The "même quantité absolue de chaleur pour une condensation égale" is an inference from three gases (air, oxygen, hydrogen) whose k differ by up to 3.8 percent of k−1; the "id." of col. 12 is a rounding to the air value. (d) The compound gases' proportion uses the same law as a hypothesis ("dans la même hypothèse"). (e) The densities and the real speed of sound have no printed source. **Is the original argument complete at the level "each step can be checked by a reader with PhD-level mathematics"?** No: P1 is cited, not shown; steps 4 and 6 are verbal and rest on unstated premises (constant specific heat at constant volume over a temperature change of 1 degree and a compression of 1/267; equality of the heat given off and the heat absorbed). A modern proof must add: the derivation of the adiabatic speed of sound c² = γ (∂p/∂ρ)_T; the relation k−1 = (heat absorbed in isothermal expansion by dV)/(C_v dT)-type identity with the exact coefficient; and the statement that the equal-heat law fails (the measured k−1 is not constant for polyatomic gases). (Two lines: not a modern proof.)
+
+| quantity | printed in Dulong 1829 (page) | as quoted by the later author | difference |
+|---|---|---|---|
+| k for air | 1,421 (p. 150 col. 8 IMG; p. 153 IMG; p. 155 IMG) | Clausius 1850: "k = 1,421 nach Dulong" (EVIDENCE line 5212; pp. 395, 522) | none: correct use |
+| k for air | 1,421 | Rankine: "Dulong 1·410" (EVIDENCE lines 7787, 7806, 8424) as his reduction "according to correct data" | 0.011 (Rankine's own reduction; not printed in Dulong) |
+| k for oxygen | 1,415 / 1,417 / 1,413 | Rankine's reduction: 1·426 | +0.009 to +0.013 |
+| k for hydrogen | 1,409 / 1,405 | Rankine's reduction: 1·426 | +0.017 to +0.021 |
+| proposition 2 (k−1 inversely as specific heat at constant volume per unit volume) | p. 156 IMG, second part of the "loi générale": "les variations de température qui en résultent sont en raison inverse de leur chaleur spécifique à volume constant" | Clausius 1850 (EVIDENCE lines 5500 to 5531): Dulong found it by experiment and then assumed it strictly true | Dulong's words: "nous serions conduits"; with the caveat p. 156; the memoir says "chaleur spécifique à volume constant" and the units "celle de l'air étant prise pour unité" for equal volumes (col. 9); Clausius's "per unit of volume" matches col. 9 |
+| proposition 1 (equal volumes, equal fraction of volume, same absolute heat) | p. 156 IMG | Clausius 1850 (EVIDENCE lines 5531 to 5532) "proposition of Dulong" | matches the words of p. 156 |
+
+## The report of 1830: occasion, tables and chain (gases report 2.3, 2.5, 2.9)
+
+Words of the print (p. 74 to 77, OCR except the footnote, IMG):
+- The Government "consulta l'Académie des sciences" about the steam engines; "Cette importante question fut examinée par une commission spéciale, dont le rapport, discuté et approuvé par l'Académie, fut adressé à son Excellence le ministre de l'Intérieur." (p. 75 OCR)
+- "Quelques mois après (1) parut une ordonnance royale qui rendit obligatoires les mesures proposées par l'Académie, c'est-à-dire, l'essai préalable de la résistance des chaudières destinées à supporter un effort intérieur de plus de deux atmosphères; l'application d'une soupape grillée ...; enfin, un mur d'enceinte ...; Mais on y prescrit, en outre, l'emploi de rondelles métalliques fusibles à des températures qui surpassent de 10 à 20° les températures correspondant à l'élasticité de la vapeur dans le travail habituel de chaque machine." (p. 75 OCR). **Footnote (1), IMG p. 75: "Le 9 octobre 1823. Bulletin des Lois, n° 637."** (the OCR read "Le 7 octobre 1828. Bulletin des Lois, n° 63t": **the OCR digits are wrong in day, year and number; the image has "9 octobre 1823" and "n° 637"**). 9 October 1823 was a Thursday (Python, `dates.py`). FLAG: the day "9" is as printed; the ordinance of the steam engines is recalled as "29 octobre 1823" (recollection, NO; 29 October 1823 was a Wednesday). Not decided: the print has one digit "9".
+- "MM. les ingénieurs ... ont bientôt senti l'impossibilité de remplir cette dernière indication du règlement avec des données incertaines sur la force de la vapeur." The Administration "s'adressa de nouveau à l'Académie". "Dans cet état de choses, il fut fait un rapport provisoire, dans lequel on présenta à l'Administration une table (2) qui s'étendait jusqu'à huit atmosphères, et qui avait été déduite, par interpolation, de toutes les expériences qui paraissaient mériter le plus de confiance" (p. 76 OCR); footnote (2): "Annales de Chimie et de Physique, t. XXVII, p. [96 or 101: OCR 'qô' on p. 76; 'p. 101' on p. 107 note (6)]". Tome 27 is the volume of 1824 (recollection, NO).
+- "Le Gouvernement engagea l'Académie à entreprendre ce travail, qui fut renvoyé à une commission dont la composition a subi quelques changemens pendant la longue durée de son existence; elle est restée définitivement formée de MM. de Prony, Arago, Ampère, Girard et moi, qui ai été plus particulièrement chargé de la construction et de l'établissement des appareils." (p. 76 to 77 OCR)
+- **Verdict (f): the print dates the ordinance (9 October 1823, IMG), not the commission. The commission of the experiments came after the ordinance, after the engineers' difficulty and after a provisional report (published in tome 27 of the Annales); the print gives no date for the commission and says its composition changed "pendant la longue durée de son existence". "The commission of 1823 ordered the steam experiments" is not what the print says: the ordinance of 1823 required fusible plates; the Académie was asked afterwards, and the Government "engagea" (urged) the Académie to do the experiments.** The earlier commission (the one that produced the first report that went to the Minister of the Interior) is not named in the pages read. EVIDENCE.md line 167 "steam commission of 1823 (Poncet)": not tested beyond this: no "Poncet" in the OCR of pp. 74 to 110 (checked by search).
+- The Government's order: "Il nous a paru que, pour remplir les intentions du Gouvernement, il fallait que les observations s'étendissent à des tensions de plus de 20 atmosphères. Aucun physicien n'avait été au-delà de 8" (p. 77 OCR).
+
+**Table T1: p. 108, IMG (leaf 112, turned 90 degrees, columns read on a crop).** Eleven rows of the 30 observations, with the temperatures computed by four formulas. The heading of the columns: "Nos des observations", "Élasticité en mètres de mercure à 0°", "Élasticité en atmosph. de 0m,76", "Températ. observée", "Température calculée par la formule de Tredgold (1)", "... de Roche, coëff. moyen (2)", "... de Coriolis (3)", "... adoptée (4)". The footnotes (IMG): (1) t = 85 ⁶√f − 75, t the temperature in centigrade degrees from 0 degrees, f the elasticity in centimetres of mercury; (2) t = 11 (log f − log 760) / (0,1644 − 0,03 (log f − log 760)), t in centigrade degrees above 100°, f in millimetres of mercury; (3) t = (2,878 ⁵·³⁵⁵√f − 1) / 0,01878, t in centigrade degrees from 0°, f in atmospheres of 0m,76; (4) t = (⁵√f − 1) / 0,7153, t in centigrade degrees from 100°, "en prenant pour unité l'intervalle de 100°", f in atmospheres of 0m,76 [that is e = (1 + 0,7153 t)⁵].
+
+| n° | m Hg | atm | observed | (1) Tredgold | (2) Roche | (3) Coriolis | (4) adopted |
+|---|---|---|---|---|---|---|---|
+| 1 | 1.62916 | 2.14 | 123°,7 | 123°,54 | 123°,58 | 123°,45 | 122°,97 |
+| 3 | 2.1816 | 2.8705 | 133,3 | 133,54 | 133,43 | 133,34 | 132,9 |
+| 5 | 3.4759 | 4.5735 | 149,7 | 150,39 | 150,23 | 150,3 | 149,77 |
+| 8 | 4.9383 | 6.4977 | 163,4 | 164,06 | 163,9 | 164,1 | 163,47 |
+| 9 | 5.6054 | 7.3755 | 168,5 | 169,07 | 169,09 | 169,3 | 168,7 |
+| 15 | 8.840 | 11.632 | 188,5 | 188,44 | 188,63 | 189,02 | 188,6 |
+| 21 | 13.061 | 17.185 | 206,8 | 206,15 | 207,04 | 207,43 | 207,2 |
+| 22 | 13.137 | 17.285 | 207,4 | 206,3 | 206,94 | 207,68 | 207,5 |
+| 25 | 14.0634 | 18.504 | 210,5 | 209,55 | 210,3 | 211,06 | 210,8 |
+| 28 | 16.3816 | 21.555 | 218,4 | 216,29 | 218,01 | 218,66 | 218,5 |
+| 30 | 18.1894 | 23.934 | 224,15 | 222,09 | **233,4** | 224,0 | 224,02 |
+
+**Recomputation `steam.py` (IMG-read digits; tolerance 0.2 degree because the printed constants have 3 or 4 digits). FLAGS 4:** (i) **n° 30 column (2): printed 233,4; the printed formula gives 223.30 (+10.1): a printer's error in the tens digit, or a misprint; the neighbours are 222,09 and 224,0.** (ii) n° 28 column (1): printed 216,29, formula 216.84 (−0.55). (iii) n° 21 column (2): printed 207,04, formula 206.69 (+0.35). (iv) **the text of p. 109 (IMG) says: "La plus grande différence est de 0°,4 ; presque toutes les autres ne sont que de 0°,1. L'écart plus considérable, qui se remarque dans les deux premiers termes, serait de peu de conséquence"; the table gives observed minus adopted of +0.73 (n° 1), +0.40 (n° 3), −0.07, −0.07, −0.20, −0.10, −0.40 (n° 21), −0.10, −0.30 (n° 25), −0.10, +0.13: the largest is 0.73 at n° 1, not 0.4; four of eleven differences are 0.3 or more.** The other 40 comparisons agree within 0.2 (the first 123,54 differs from the formula by −0.106). The column (3) is labelled "(3)" in the head (IMG), the OCR reads "(5)".
+- The text under the table (p. 108 to 109, IMG): "En comparant les cinq dernières colonnes de ce tableau, on voit que, jusqu'à 3 ou 4 atmosphères, les trois premières colonnes représentent assez fidèlement les observations; mais, à partir de là, la quatrième formule, qui est celle que nous avons adoptée, est constamment plus rapprochée des résultats de l'expérience." and "Il paraît donc que l'emploi de la formule doit être restreint aux tensions supérieures à une atmosphère. On pourra continuer de se servir de celle de Tredgold jusqu'à 100° ou même 140°." and "nous sommes persuadés qu'à 50 atmosphères, l'erreur ne serait pas d'un degré." (p. 109 IMG).
+
+**Table T2: the Boyle table, pp. 88 to 89 (IMG leaves 92, 93, turned 90 degrees).** Title as printed (p. 88 IMG): "TABLE *des forces élastiques et des volumes correspondans d'une même masse d'air atmosphérique, la température étant supposée constante pendant chaque observation.*" Columns: elasticity in atmospheres of 0m,76; elasticity in centimetres of mercury; volume observed; volume calculated; temperature on the centigrade thermometer. Three series ("Iʳᵉ série", "IIᵉ série", "IIIᵉ série"); "39 expériences ... entre 1 et 27 atmosphères" (p. 91 IMG), with series I = 10 rows (atm 1, 2, 4, 4.8, 6.5, 7, 9, 11.6, 12, 14), II = 15 rows (atm 1, 2, 4, 4.7, 5, 6.1, 6.6, 6.6, 7.6, 7.6, 8, 11.5, 11.6, 12, 16.6), III = 17 rows: **42 rows counted on the images at display size against the printed "39 expériences": FLAG, not decided (a count error of mine at display size, or a printed count that omits repeated rows).** **I transcribed the IIIᵉ série in full (17 rows, `boyle.py`); series I and II are not transcribed (the first rows read on the image: I: 1 atm, 80.09 or 76? cm, V 479.73, 14.3 degrees; the others are in the image): "not done", see section 9.** The IIIᵉ série (temperature 13 degrees, "id." for all rows):
+
+| atm | cm Hg | V observed | V calculated |
+|---|---|---|---|
+| 1 | 76 | 501.3 | ... |
+| 4.75 | 361.248 | 105.247 | 105.47 |
+| 4.94 | 375.718 | 101.216 | 101.412 |
+| 5 | 381.228 | 99.692 | 99.946 |
+| 6 | 462.518 | 82.286 | 82.380 |
+| 6.58 | 500.078 | 76.095 | 76.198 |
+| 7.6 | 573.738 | 66.216 | 66.417 |
+| 11.3 | 859.624 | 44.308 | 44.325 |
+| 13 | 999.236 | 37.851 | 38.132 |
+| 16.5 | 1262.000 | 30.119 | 30.192 |
+| 17 | 1324.506 | 28.664 | 28.770 |
+| 19 | 1466.736 | 25.885 | 25.978 |
+| 21.7 | 1653.49 | 22.968 | 23.044 |
+| 21.7 | 1658.44 | 22.879 | 22.972 |
+| 24 | 1843.85 | 20.547 | 20.665 |
+| 26.5 | 2023.666 | 18.833 | 18.872 |
+| 27 | 2049.868 | 18.525 | 18.588 |
+
+**Recomputation (`boyle.py`, IMG-read at display size):** V calculated = 501.3 × 76 / p agrees for 15 of 16 rows within 0.012; **FLAG: row p = 2023.666: printed 18.872, formula 18.827 (digits probably transposed, in the print or in my reading)**. p·V for the 17 rows: minimum 37822 (p = 999.236), maximum 38112 (p = 2023.666), ratio 1.0077. **The text (p. 91 IMG): "dans aucun cas, la différence entre le calcul et l'observation ne s'élève à 1/100, qu'elle est pour la plupart de 1/200 environ, et pour quelques-uns presque nulle": the 0.77 percent spread of p·V in series III is consistent with "pas 1/100"; the differences (V obs minus V calc) are 0.01 to 0.28 percent for most rows, and 0.74 percent for p = 999.236 (37.851 against 38.132).** "On peut donc regarder la loi de compression de l'air atmosphérique comme étant vérifiée directement jusqu'à 27 atmosphères, et l'on pourrait sans doute en étendre l'application beaucoup au-dessus de cette limite sans erreur notable." (p. 91 OCR). The authors also say "On ne remarque pas que ces différences augmentent avec les pressions" (p. 91 IMG) and the best rows are those "qui s'écartent le moins des points de la graduation fixés par des mesures directes" (OCR).
+
+**Table T3: the 30 observations (pp. 99 to 100): NOT transcribed.** Only the key rows appear in T1 (n° 1, 3, 5, 8, 9, 15, 21, 22, 25, 28, 30). The OCR of pp. 99 to 100 gives garbage digits and was not compared with the image: "not done" (reason: the image budget; section 9). The observed numbers are the numbers of T1 for the 11 rows.
+
+**Table T4: p. 110, 1 to 50 atmospheres: NOT in the scan** (section 2.2). Agent's computation from the adopted formula (`steam_table.py`, **not the print**): 1 atm 100.00; 2 atm 120.79; 3 atm 134.35; 4 atm 144.67; 5 atm 153.09; 6 atm 160.25; 7 atm 166.51; 8 atm 172.10; 10 atm 181.77; 12 atm 190.00; 15 atm 200.49; 20 atm 214.72; 24 atm 224.17; 25 atm 226.33; 30 atm 236.22; 35 atm 244.86; 40 atm 252.56; 45 atm 259.53; 50 atm 265.91 (degrees centigrade, mercury thermometer scale as the authors reduce; the full list of 37 pressures is the output of the script).
+
+1. Premise: the elasticity of steam in equilibrium with water is measured by the mercury column that balances it (p. 77 OCR).
+2. Premise: the manometer of compressed air follows the law of Mariotte up to 27 atmospheres (T2; deviations below 1/100, mostly about 1/200, p. 91).
+3. Observation: 30 pairs (elasticity, temperature) up to 23.934 atmospheres and 224.15 degrees (T1 for 11 of the pairs).
+4. Fit: one constant in e = (1 + 0,7153 t)⁵, from the highest observation (p. 107).
+5. Extrapolation to 50 atmospheres: "nous sommes persuadés qu'à 50 atmosphères, l'erreur ne serait pas d'un degré" (p. 109 IMG); **the print gives no test beyond 24 atmospheres.**
+6. Gap: the table of p. 110 is not in the scan; the printed observed values of the 19 observations not in T1 are not copied.
+
+## Petit 1818: the argument and the heat passage (gases report 3.3 and 3.4)
+
+1. **Claim of purpose (p. 287 IMG):** "Les géomètres ont reconnu depuis long-temps que, parmi les propriétés générales du mouvement, celle qu'on désigne sous le nom de principe des forces vives était plus spécialement appropriée qu'aucune autre au calcul des machines." The reason: the forces vives "fournissant, dans chaque cas, l'évaluation la plus naturelle du moteur et de l'effet produit, l'équation qui détermine la relation qui lie ces deux quantités donne la solution directe et immédiate du seul problème qu'on ait besoin de considérer dans la pratique." And: "La théorie des machines, envisagée sous ce point de vue, est presque entièrement à créer." (p. 287 IMG).
+2. **Uniform motion (pp. 288 to 289):** a machine starts at an infinitely small speed that grows during "un temps ordinairement très-court", after which the motion is "sensiblement ... uniforme", because the motor's effort falls or the resistance rises as the speed rises; the water wheel and the animal motor are the examples. The paper treats machines only "parvenues au mouvement uniforme" (p. 290).
+3. **Two kinds of effect (p. 289):** at equilibrium the effect is measured by the weight sustained; in motion "il devient nécessaire d'avoir égard à un élément de plus, qui est l'espace qu'ont à parcourir les points d'application". "Lorsque la résistance est un poids, l'effet produit ... est mesuré par le poids soutenu ; mais quand elle est en mouvement, cet effet dépendant à-la-fois et du poids qu'elle entraîne et de la hauteur dont elle le lève, il doit naturellement être exprimé par le produit de ces deux facteurs." Then: "L'expression d'un pareil effet peut toujours se ramener à une force vive. Ainsi, M représentant la masse du poids élevé à la hauteur H, l'effet produit sera représenté par g M H, g étant l'intensité de la pesanteur ; or, en appelant V la vitesse acquise par un corps grave qui tombe de la hauteur H, on a V² = 2 g H" (OCR; the rest of the sentence, which would give M V² / 2, is lost in the OCR).
+4. **The motor too (p. 290):** "Ainsi, une chute d'eau dont la quantité et la hauteur sont données, un ressort comprimé et qui se détend dans un espace déterminé, une journée de travail d'un animal, etc., renferment une quantité déterminée de force vive qu'on peut, à l'aide d'une machine, transmettre à une résistance quelconque." So "le calcul de toute espèce de machine se réduit en définitif à la détermination du rapport entre la force vive employée et la force communiquée".
+5. **The principle as stated for machines in uniform motion driven by fluids (p. 290):** "La force vive communiquée à la résistance est égale à celle que possédait le moteur, diminuée, et des forces vives perdues dans les changemens brusques de vitesse, et de celle que le moteur conserve après avoir exercé son action."
+6. **Force vive of an elastic fluid (pp. 291 to 292):** a tube with a piston; b the section, a the length of the cylinder of fluid, h the height of the water column that balances the elasticity of the fluid, δ the density of water (OCR: "S"), g gravity, m the mass of the piston, v its speed at x. The motion: m v dv = g δ b h (a / x) dx. Integrating with v = 0 at x = a: **(1) m v² = 2 g δ h a b log (x / a)** (OCR: "mv² = 2g δ h a b log. (i)"; the argument of the log is lost in the OCR; **reconstructed by the agent from the integration: log (x/a)**). **(2)** with a constant external pressure h' (as a height of a water column): m v² = 2 g δ b [h a log (x/a) − h' (x − a)] (OCR fragments "2 g ... h a log. - h' (x - a)"; reconstructed). **(3)** with a constant internal pressure h (new fluid enters to keep the elasticity), against h': **m v² = 2 g δ b (h − h') (x − a)** (OCR: "2 g δ b (h − h') (x − a). (3)"), "ce qui a lieu lorsqu'une nouvelle quantité de fluide vient, à chaque instant, compenser la diminution d'élasticité résultante de la dilatation"; "Ce dernier cas est évidemment celui des vapeurs dans les pompes à feu." (p. 292 OCR).
+7. **The three laws in words (p. 293 OCR):** (i) a fluid of volume a and pressure h dilating without resistance to volume x has a force vive "capable d'élever à la hauteur h le poids d'une masse d'eau dont le volume serait a log (x/a)"; (ii) with an external pressure h' the volume is a log (x/a) − (h'/h)(x − a) [OCR damaged]; (iii) with constant opposite pressures h and h', the force vive can raise to the height h − h' the weight of "une masse d'eau dont le volume serait égal à celui que le piston a parcouru".
+8. **The example with heat (pp. 293 to 294, IMG):** see 3.4.
+9. **Several bodies moved by the sudden expansion of a gas (pp. 295 to 296 OCR):** if F is the force vive developed by the fluid and M, M', M'' the masses with final speeds u, u', u'': M u² + M' u'² + M'' u''² = F, and M u = M' u' = M'' u'' (equal momenta, "tous ces corps sont soumis à la même force"). For two bodies this is "le problème du mouvement d'un projectile dans une bouche à feu": the speed of the ball and of the recoil; the force vive of the powder gas is not computed because "il n'est pas vraisemblable que le gaz provenant de l'inflammation de la poudre éprouve des changemens d'élasticité conformes à la loi de Mariotte"; it "faudra la conclure de l'effet qu'elle produit": F = M u² (1 + M/M') with M the ball, M' the cannon (OCR fragment).
+10. **Losses (pp. 296 to 298):** (a) the speed that the fluid keeps after acting, which counts as its absolute speed in space "ainsi que Daniel Bernouilli l'a clairement établi dans son Hydrodynamique"; the centrifugal machine, with a remark "communiquée par M. Ampère, qui s'est occupé de l'application du principe des forces vives à la théorie des machines, et qui m'a dit être parvenu, de son côté, à plusieurs des résultats rapportés dans ce Mémoire" (notes pp. 297 to 298 OCR); (b) the sudden changes of speed: "la communication du mouvement paraît avoir beaucoup d'analogie avec celle qui a lieu entre des corps dépourvus d'élasticité", so the loss of force vive is "égale à la force vive due à la vitesse perdue" (the shock of hard bodies).
+11. **Paddle wheel (pp. 298 to 299):** u speed of the current, x speed of the paddles, M mass of water per unit time: force vive communicated = M u² − M x² − M (u − x)²; maximal at x = u/2 where it equals M u² / 2 ("moitié de la force vive possédée par le fluide"; script `petit.py`: maximum at x = 0.5000 u, value 0.5000 u²). "Ces résultats se rapprochent beaucoup de ceux que Smeaton a déduits d'expériences directes."
+12. **Bucket wheels (pp. 299 to 300):** the force vive of the water falling through H with the speed u already: M (u² + 2 g H); the water leaves with absolute speed u, so the loss is M u² and the communicated force vive is M · 2 g H: "le maximum d'effet de ces roues exigerait que leur vitesse de rotation fût infiniment petite"; with the jet at speed v striking tangentially: M (v² + 2 g H) − M u² − M (v − u)²; the maximum in u is at u = v/2 (OCR: "on trouve u = v/2"); "Les expériences de Smeaton ... sont aussi d'accord" and the speed must not be under "une certaine limite, passé laquelle les résistances, telles que le frottement, rendaient le mouvement irrégulier" (p. 300 to 301 OCR).
+13. **Reaction wheel (pp. 301 to 302):** the pressure from the centrifugal force: p = g (H + H'), H' the height due to the speed u; the relative outflow speed √(2g(H + H')); the absolute speed √(2g(H + H')) − √(2 g H'); the force vive lost M (…)²; the loss decreases as the wheel turns faster but is never zero ("dans la roue à réaction, il y a toujours une certaine portion de la force vive perdue").
+14. **Danaïde of M. Mannoury (pp. 303 to 305):** the two losses (the exit speed at the central orifice and the shock of the incoming water); both can be made zero when H' = H/2 and V = √(g H): "il faut partager la hauteur de la chute d'eau en deux parties égales"; and "C'est simplement une limite dont il faut se rapprocher autant qu'on le peut ; car, si on l'atteignait réellement, la machine ne dépensant point d'eau, ne produirait aucun effet." (p. 305 OCR).
+
+This is the only passage that treats heat. Printed (IMG p. 293 foot and p. 294):
+- "Pour donner un exemple de l'application de ces lois, je vais comparer entre elles les forces vives que peut produire une même quantité de chaleur, en supposant qu'on l'emploie successivement à vaporiser de l'eau et à échauffer de l'air."
+- "Supposons que la quantité d'eau vaporisée soit d'un gramme pris à la température de la glace fondante, réduite à l'état de vapeur à 100°, elle occupera à-peu-près 1700 centimètres cubes, et exercera une pression égale à celle d'une colonne d'eau de 10 mètres de hauteur. En la condensant complètement, la force vive développée sera, d'après ce que nous venons d'établir, capable d'élever à 10 mètres le poids de 1700 centimètres cubes, ou, ce qui revient au même, d'élever à un mètre un poids de 17 kilogrammes."
+- "Or, la chaleur nécessaire pour vaporiser un gramme d'eau pourrait, comme on sait, échauffer d'un degré 666 grammes d'eau, et par conséquent pourrait communiquer le même réchauffement à 2500 grammes d'air sous la pression d'une colonne d'eau de 10 mètres, en supposant, conformément aux expériences de Laroche et Bérard, que, dans cet état, le calorique spécifique de l'air soit 0,267, celui de l'eau étant pris pour unité. L'élasticité de cet air augmenterait de 0m,0375 ; la force vive produite serait donc capable d'élever à 0m,0375 le poids d'un volume d'eau égal à celui qu'occupent les 2500 grammes d'air. Ce volume est de 1925 décimètres cubes ; ainsi, toute réduction faite, la force vive que nous cherchons est suffisante pour élever à un mètre de hauteur un poids de 72 kilogs,2, résultat plus que quadruple de celui que donne la vapeur."
+- "Quoique je ne prétende déduire du rapprochement que je viens de faire aucune conséquence relative au meilleur moyen d'employer l'action de la chaleur comme force motrice, il est toutefois permis de croire qu'on retirerait quelque avantage du perfectionnement de celles des machines qui, comme le pyréolophore de MM. Niepce, ont pour moteur l'air subitement dilaté par la chaleur (1)." The note (1) (pp. 294 to 295 OCR) describes the machine of "MM. Niepce": a copper receiver of air; a lamp flame; a powdered very combustible matter blown in by a bellows; "dilate subitement et simultanément toute la masse d'air ... et produit ainsi une sorte d'explosion qui met le piston en mouvement."
+- **Recomputation (`petit.py`, PASS):** 1700 cm³ of water (1.7 kg) × 10 m = 17 kg × 1 m (exact). 666 / 0.267 = 2494.4 g (printed 2500: rounded). 10 m / 267 = 0.03745 m (printed 0m,0375). 1925 dm³ × 0.0375 m = 72.19 kg·m (printed 72,2). 1925 dm³ / 2500 g = 0.770 dm³ per gram: the air is 770 times lighter than water (the ratio is not printed). Ratio 72.2 / 17 = 4.25 ("plus que quadruple": correct). The "1/267" (= 0.00375) is the coefficient of the expansion of air that Dulong also uses (section 1.5; the number 267 is not named in Petit's text: the elasticity rise 0m,0375 is 10 m × 0.00375, implicit).
+- **Words in the paper (count in the OCR of pp. 287 to 305):** "force vive" 37 times; "effet" 21 times ("l'effet produit" for the useful work); "travail" 1 time ("une journée de travail d'un animal", p. 290); "chaleur" 4 times and "calorique" 1 time (all in the heat passage and its note); "vapeur" 3; "feu" 2 ("pompes à feu"); **"quantité d'action", "puissance" (as the measure of work), "moment d'activité": 0 times. First measure in what I read: "force vive" (m v², no factor 1/2: "l'effet produit sera représenté par g M H ... V² = 2 g H"); the effect "g M H" is the product weight × height, and Petit says it can be reduced to a force vive.** Chapter 13 point: Petit's unit of effect, the product of a weight by a height ("17 kilogrammes" raised "à un mètre"), is the kilogram-metre in all but name; he does not name the unit in the pages read.
+- **Whether heat is itself treated as a source of work: yes, in this one passage: the same quantity of heat ("une même quantité de chaleur") is compared in two uses. What is not printed: a statement of a law (the work per unit of heat), a statement that heat is consumed or conserved in producing the work, the word "cause" or "principe" for heat, the cold body (the condenser is named only through "En la condensant complètement"), or any name of Carnot, Watt, Clément or Désormes. The author says he draws "aucune conséquence relative au meilleur moyen d'employer l'action de la chaleur comme force motrice".**
+
+## The note of 1838: the table (gases report 4.3)
+
+Units of heat as in 4.2. "1 litre" = at 0° and 0m,76 (OCR "o m ^6"). Per row: the experiments in order.
+| substance | per what | values |
+|---|---|---|
+| hydrogène | 1 L H₂ / 1 L O₂ | 3120 / 6240; 3118 / 6236; 3108,6 / 621?,2; 3111,3 / 6022,6 (?); 3075,3 / 6150,6 |
+| gaz des marais | 1 L gas / 1 L O₂ | 9481,5 / 4740,7; 9604,2 / 4802,1; 9317 / 4658,5; 9948 / 4974 |
+| oxide de carbone (mixed with half its volume of H₂, "ne brûlant pas seul") | 1 L | 3069; 3120; 3202 |
+| gaz oléfiant | 1 L | 15264; 15298; 15576; 15051; 15501 |
+| alcool absolu | 1 L vapour | 1444?; 143?0 |
+| charbon | 1 L "vapeur de carbone" | 8009; 7540; 8040; 7843 |
+| essence de térébenthine | 1 L vapour; 1 g | 70607; 10836 |
+| huile d'olive | 1 g | 9862 |
+| éther sulfurique | 1 g; 1 L vapour | 9267,2; 32738 (exp. 1) and 9604,8; 33968 (exp. 2) |
+| cyanogène | 1 L | 12602; 12080; 12129 (note: "une petite quantité d'acide nitreux") |
+| hydrogène and oxide d'azote | 1 L H₂ | 5220,7 |
+| oxide de carbone and oxide d'azote | 1 L CO | 5549 (note: acide nitreux "en quantité très sensible"; "Le charbon ne peut pas brûler dans l'oxide d'azote avec le même degré d'incandescence que dans l'oxigène") |
+| soufre dans l'oxigène | 1 g | 2719,5; 2452; 2632 (note: "production d'acide sulfurique anhydre") |
+| fer | 1 L O₂ combined | 6152; 6281 |
+| étain | 1 L O₂ | 641?; 6790; 6325 |
+| protoxide d'étain | 1 L O₂ | 6343; 661?; 6262,9 (note: in the 2nd experiment "M. Dulong pense qu'il s'est formé une combinaison entre le protoxide et le peroxide") |
+| cuivre | 1 L O₂, "par les poids" / "par les volumes" | 3503 / 41?? ; 3742 / 3702; 3549 / 3719 |
+| protoxide de cuivre | 1 L O₂ | 3130 (one experiment) |
+| antimoine | 1 L O₂ | 5383,6 (poids) / 5259,8 (volumes); 5348 / 5373; 5707 (?); 5875; 5444,6 (note: "La proportion d'oxigène absorbée correspond exactement à l'acide antimonieux") |
+| zinc | 1 L O₂ | 7599; 7379 (?); 7753 (?) |
+| cobalt | 1 L O₂ | 5721 (one experiment) |
+| nickel | 1 L O₂ | 5333 (one experiment) |
+**Recomputation (`combustion.py`):** hydrogen: heat per litre of O₂ = 2 × heat per litre of H₂: rows 1, 2, 5 agree exactly (6240, 6236, 6150,6); row 3 prints "621?,2" against 6217,2 computed (the OCR "n" hides a digit; consistent with 6217,2); **row 4 prints 6022,6 against 6222,6 computed (FLAG: −200; an OCR error or a printed error; not compared with the image)**. Marsh gas (CH₄ + 2 O₂): heat per litre of O₂ = half the heat per litre of gas: 4740,75 / 4802,1 / 4658,5 / 4974 against 4740,7 / 4802,1 / 4658,5 / 4974: agree (the first by 0,05). Equal volumes (Hess's law 2): mean of 5 hydrogen values per litre 3107, mean of 3 carbon-monoxide values 3130, ratio 1.008. Per litre of oxygen the values are not equal across substances: hydrogen about 6200, iron 6152 to 6281, tin 6325 to 6790, zinc 7379 to 7753, copper 3503 to 3742, antimony 5259 to 5875, cobalt 5721, nickel 5333, marsh gas 4658 to 4974.
+
+## Tests of the usual stories, gases (gases report 5 and 5b)
+
+**(a)** "Dulong's gases of 1829 gave the same ratio of the specific heats for all simple gases": section 1.8 (a): supported for air, oxygen, hydrogen "à fort peu près" (difference 0.016 in k, 3.8 percent of k − 1), with the author's own attribution of the differences to experimental error; nitrogen (azote) is not in the table (not found); the compound gases differ (carbonic acid 1,337, nitrous oxide 1,343, olefiant gas 1,240) except carbonic oxide (1,423/1,433).
+**(b)** "equal volumes of the gases give off the same quantity of heat for an equal compression": section 1.8 and 1.13 (proposition 1 and 2, p. 156 IMG; the author's caveat; Clausius and Rankine's reading).
+**(c)** "Dulong's number for air is 1.421 (Clausius) or 1.410 (Rankine)": 1,421 is printed (p. 150, p. 153, p. 155 IMG); 1,410 is not printed in Dulong; Rankine's 1·410 is his own reduction (section 1.8 (c)).
+**(d)** "Arago and Dulong tested Boyle's law to 27 atmospheres and measured steam to 24 atmospheres": **the numbers are in the print: 27 atmospheres (Boyle: "39 expériences ... entre 1 et 27 atmosphères", p. 91 IMG; the IIIᵉ série ends at 27 atm, 2049.868 cm, V 18.525, p. 89 IMG) and 24 atmospheres (the steam: "il nous fut impossible d'aller au-delà de 24", p. 98 OCR; "où s'arrête l'observation", p. 109 IMG; the last observation of T1: 23.934 atm at 224°,15 on the mercury thermometer, which "se réduiraient à 220°,33, seulement, sur le thermomètre à air", p. 106 OCR).** The two numbers belong to two different tasks of the same apparatus: the 27 are the manometer tests with air (p. 89 to 91), the 24 the steam. **The names "Arago and Dulong" are not printed on the head page (2.1); the print says "la commission" and "nous".** The Boyle result is "vérifiée directement" with deviations below 1/100 (mostly about 1/200). The pressures intended were 30 atmospheres (p. 98 OCR). Verdict: the numbers are correct; the attribution to two authors is the convention, not the head.
+**(e)** "Petit used vis viva for machines before Carnot": section 3.6.
+**(f)** "the commission of 1823 ordered the steam experiments": section 2.3: the print dates the ordinance (9 octobre 1823, IMG) and not the commission; the Government urged the Académie after the engineers' difficulty and the provisional report.
+
+**(b) "equal volumes of the gases give off the same quantity of heat for an equal compression".** Printed (IMG p. 156, read on the image in this window, leaf 160): "... et nous serions conduits à cette loi générale remarquable par sa simplicité, savoir : 1° *que des volumes égaux de tous les fluides élastiques pris à une même température et sous une même pression, étant comprimés ou dilatés subitement d'une même fraction de leur volume, dégagent ou absorbent la même* QUANTITÉ ABSOLUE DE CHALEUR ; 2° *que les variations de température qui en résultent sont en raison inverse de leur chaleur spécifique à* VOLUME CONSTANT." The sentence starts with "nous serions conduits": a conditional. The paragraph after it (IMG p. 156): "Peut-être trouvera-t-on que le nombre des gaz sur lequel cette loi se trouve maintenant appuyée, n'est pas suffisant pour lui donner toute la certitude désirable". The same page shows that Dulong counts the olefiant gas as a test against the rival view: "la compression du gaz oléfiant devrait produire une élévation de température sensiblement plus grande que celle de l'air, tandis qu'elle est presque deux fois plus faible" (0,240 against 0,421, ratio 0.57; `gases.py`). Also on p. 156 the name is printed "MM. de La Roche et Bérard" (the OCR form "Laroche" of 1.9 is the form of other pages). **Verdict: the print states the law for "tous les fluides élastiques", on the evidence of the gases in the table (7 rows, 6 gases + air), in the conditional, and with the author's caveat on the number of gases. The statement "the same quantity of heat for an equal compression" is Dulong's proposition 1 and is not a measured fact of the memoir: the measured quantity is k−1 (col. 8, col. 12), and the heat quantity follows only with the premise on specific heats of p. 154 (1.12, step 6).**
+
+## Dates with weekdays (gases report 8)
+
+| weekday | date | event | label |
+|---|---|---|---|
+| Sunday | 18 May 1828 | printed date of the reading of Dulong 1829 | IMG (FLAG) |
+| Monday | 19 May 1828 | the Monday after it | computed |
+| Monday | 27 July 1818 | Thénard's paper, same cahier as Petit 1818 | OCR |
+| Thursday | 9 October 1823 | ordinance on steam engines, as printed | IMG |
+| Wednesday | 29 October 1823 | same ordinance if the recalled date is right | NO (recollection) |
+| Monday | 2 December 1822 | Dulong's animal-heat manuscript presented | OCR (CR 7 p. 603) |
+| Monday | 23 December 1822 | the report on it | OCR |
+| Monday | 7 December 1829 | Sérullas read, same tome 43 | OCR |
+| Wednesday | 18 July 1838 | usual date of Dulong's death | NO; not printed in the lines read |
+| Friday | 20 July 1838 | funeral | OCR |
+| Monday | 23 July 1838 | sitting that notes the funeral | OCR |
+| Thursday | 13 September 1838 | the "Compte rendu du 13 septembre" in Hess's letter | OCR (FLAG: the sitting printed is Monday 17 September) |
+| Monday | 17 September 1838 | Arago on the scrap found in the ashes | OCR |
+| Friday | 12 October 1838 | Hess's letter, St Petersburg; Julian, so 24 October Gregorian | OCR; conversion NO |
+| Monday | 19 November 1838 | the note with the combustion table | OCR |
+FLAGS: 1828-05-18 (Sunday), 1838-09-13 (Thursday against the sitting of Monday 17 September); the 1823 ordinance day "9" against the recalled "29" (the printed digit is 9, IMG).
+
+## Not found and not done, gases report (section 9)
+
+1. **Pages 110 and 111 of tome 43 are not in the IA scan** (the steam table to 50 atmospheres and the signature page with "Dulong, rapporteur"). Not read in another copy. Effect: the names of the signatories and their order are not read; the printed table T4 is not in this report.
+2. **Date of the reading of the steam report at the Académie:** not printed on the pages scanned.
+3. **The 30-observation table of pp. 99 to 100 and the Boyle series I and II** (pp. 88 to 89): not transcribed. Reason: the image budget (decision in the head, rule 8): I used the images for the heads, the key tables and the sentences that carry the claims. Eleven of the 30 observations (T1) and the whole of series III are in the report.
+4. **Mémoires de l'Académie 1831 and Poggendorff's Annalen printings of Dulong 1829; the second part of Dulong 1829:** not searched. Not found in tome 41.
+5. **Nitrogen ("azote") as a gas of the 1829 table:** not in the table.
+6. **Petit 1818:** 16 of 19 pages read in OCR only; the equations (1) and (2) carry OCR damage (reconstructed, marked in 3.3). No date of reading; the identity of "M. Petit" with A.-T. Petit is NO.
+7. **Comptes rendus 1838:** all numbers are OCR; no page image was compared; two FLAGs in 4.3 are probably OCR errors. The page of the funeral notice (G12-31) is not verified. Hess's "13 septembre" is not explained.
+8. **Dulong's death date:** not printed in the lines read.
+9. **"Collège Henri IV" and "Observatoire" as the places of the apparatus:** from the OCR of my first reading only; the image of the passage was not read.
+10. **Provisional report of Annales t. 27 (1824):** not opened (a paper cited by the authors).
+11. **Poncet, "steam commission of 1823" (EVIDENCE.md line 167):** no "Poncet" in the OCR of pp. 74 to 110.
+12. **Count of Boyle experiments:** 42 rows counted on the images against 39 printed: FLAG, not decided.
+
