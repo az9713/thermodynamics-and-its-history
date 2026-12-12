@@ -26,7 +26,7 @@ How to read the fields:
 - Holder: a museum display (not named on the record).
 - Source: https://commons.wikimedia.org/wiki/File:Antoine_Lavoisier_Trait%C3%A9_%C3%89l%C3%A9mentaire_de_Chimie_1789.jpg
 - Licence: Public domain (Commons licence field only).
-- Caveat: Not the title page. The photograph shows Planche IV, not Plate VII (Plate VII fig. 1 is in ch05). The rights of the photographer were not checked beyond the Commons licence field.
+- Caveat: Not the title page. The photograph shows Planche IV, not Plate VII (Plate VII fig. 1 is in ch05). The Commons licence field reads public domain (checked 2026-12-12 by review B of chapter 6).
 
 ## B. Monge
 
@@ -148,33 +148,36 @@ The items of the first list (Meusnier, Arcueil, the Méthode of 1787, Muirhead 1
 
 Source: the page images of the Internet Archive item (`https://archive.org/download/ITEM/page/nN_w1200.jpg`, N counted from 0), saved to this folder at 1000 to 1600 px wide. Item records read through `https://archive.org/metadata/ITEM`. Each file was viewed by eye. Licence rule: the work is public domain by age (1783 to 1846); the record statement is given for each.
 
-### cavendish-eudiometer-1783-p106.jpg (1100 x 1601)
+The four scans of Philosophical Transactions in this section (p. 106, p. 119, p. 329, p. 372) were first taken from JSTOR items on archive.org (`jstor-*`), whose notice limits reuse to non-commercial purposes. They were replaced on 2026-12-12 by the files below, taken from the Internet Archive items `philtrans*` that carry the Public Domain Mark 1.0 (see the decision in each entry).
+
+### cavendish-eudiometer-1783-p106.jpg (1100 x 1578)
 - Subject: first page (p. 106) of "An Account of a New Eudiometer. By Mr. Cavendish, F. R. S.", Philosophical Transactions 73, "Read January 16, 1783" (checked by eye).
 - Date: 1783.
-- Source: https://archive.org/details/jstor-106483 (page image 1; page image 0 is the JSTOR notice page, not used).
-- Licence: public domain by age (the paper is of 1783). The Internet Archive record has no licence field; the scan is the JSTOR Early Journal Content file, whose notice allows redistribution for non-commercial purposes.
-- Caveat: the rights of the JSTOR scan for a commercial publication were not checked.
+- Source: https://archive.org/details/philtrans06313007 (page image 0).
+- Licence: public domain by age (a work of 1783). The Internet Archive record `philtrans06313007` carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0), in the collection "Philosophical Transactions of the Royal Society of London (1776-1886)". The page image carries no notice and no footer (opened and viewed 2026-12-12). It replaces a copy from the JSTOR item `jstor-106483`, which carried the notice "for non-commercial purposes" (decision of the main agent, 2026-12-12: the book uses public-domain images only, and a file whose notice limits reuse to non-commercial purposes does not meet that rule; review B of chapter 6, B1). The JSTOR file was overwritten under the same file name.
+- Caveat: the file is page image 0 of the Internet Archive item (the page is the first page of the paper), resized to 1100 px wide (JPEG, quality 85). The item `paper-doi-10_1098_rstl_1783_0008` (Public Domain Mark in its record) was not used: its page images carry a JSTOR footer.
 
 ### cavendish-experiments-on-air-1784-p119.jpg (1100 x 1569)
 - Subject: first page (p. 119) of "Experiments on Air. By Henry Cavendish, Esq. F. R. S. & S. A.", Philosophical Transactions 74, "Read Jan. 15, 1784" (checked by eye).
 - Date: 1784.
-- Source: https://archive.org/details/jstor-106582 (page image 1).
-- Licence: public domain by age; JSTOR Early Journal Content scan (as above).
-- Caveat: as for the file of 1783.
+- Source: https://archive.org/details/philtrans05151386 (page image 0).
+- Licence: public domain by age (a work of 1784). The Internet Archive record `philtrans05151386` carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0), in the collection "Philosophical Transactions of the Royal Society of London (1776-1886)". The page image carries no notice and no footer (opened and viewed 2026-12-12). It replaces a copy from the JSTOR item `jstor-106582`, which carried the notice "for non-commercial purposes" (decision of the main agent, 2026-12-12: the book uses public-domain images only, and a file whose notice limits reuse to non-commercial purposes does not meet that rule; review B of chapter 6, B1). The JSTOR file was overwritten under the same file name.
+- Caveat: the file is page image 0 of the Internet Archive item (the page is the first page of the paper), resized to 1100 px wide (JPEG, quality 85). The item `paper-doi-10_1098_rstl_1784_0014` (Public Domain Mark in its record) was not used: its page images carry a JSTOR footer.
 
 ### watt-thoughts-1784-p329.jpg (1100 x 1569)
-- Subject: first page (p. 329) of "Thoughts on the Constituent Parts of Water and of Dephlogisticated Air ..." (Watt to De Luc), Philosophical Transactions 74, "Read April 29, 1784", headed "Birmingham, November 26, 1784" (checked by eye on a crop).
+- Subject: first page (p. 329) of "Thoughts on the Constituent Parts of Water and of Dephlogisticated Air ..." (Watt to De Luc), Philosophical Transactions 74, "Read April 29, 1784", headed "Birmingham, November 26, 1784" (checked by eye on the new file).
 - Date: 1784.
-- Source: https://archive.org/details/jstor-106594 (page image 1).
-- Licence: public domain by age; JSTOR Early Journal Content scan (as above).
-- Caveat: the printed date "November 26, 1784" is a misdating (chapter §6.6: the letter is of 26 November 1783). The caption says so.
+- Source: https://archive.org/details/philtrans02774891 (page image 0).
+- Licence: public domain by age (a work of 1784). The Internet Archive record `philtrans02774891` carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0), in the collection "Philosophical Transactions of the Royal Society of London (1776-1886)". The page image carries no notice and no footer (opened and viewed 2026-12-12). It replaces a copy from the JSTOR item `jstor-106594`, which carried the notice "for non-commercial purposes" (decision of the main agent, 2026-12-12: the book uses public-domain images only, and a file whose notice limits reuse to non-commercial purposes does not meet that rule; review B of chapter 6, B1). The JSTOR file was overwritten under the same file name.
+- Caveat: the file is page image 0 of the Internet Archive item (the page is the first page of the paper), resized to 1100 px wide (JPEG, quality 85). The item `paper-doi-10_1098_rstl_1784_0026` (Public Domain Mark in its record) was not used: its page images carry a JSTOR footer.
+- Caveat (date): the printed date "November 26, 1784" is a misdating (chapter §6.6: the letter is of 26 November 1783). The caption says so.
 
-### cavendish-experiments-on-air-1785-p372.jpg (1100 x 1603)
+### cavendish-experiments-on-air-1785-p372.jpg (1100 x 1569)
 - Subject: first page (p. 372) of "Experiments on Air. By Henry Cavendish, Esq. F.R.S. and A.S.", Philosophical Transactions 75, "Read June 2, 1785" (checked by eye).
 - Date: 1785.
-- Source: https://archive.org/details/jstor-106766 (page image 1).
-- Licence: public domain by age; JSTOR Early Journal Content scan (as above).
-- Caveat: as for the file of 1783.
+- Source: https://archive.org/details/philtrans03761202 (page image 0).
+- Licence: public domain by age (a work of 1785). The Internet Archive record `philtrans03761202` carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0), in the collection "Philosophical Transactions of the Royal Society of London (1776-1886)". The page image carries no notice and no footer (opened and viewed 2026-12-12). It replaces a copy from the JSTOR item `jstor-106766`, which carried the notice "for non-commercial purposes" (decision of the main agent, 2026-12-12: the book uses public-domain images only, and a file whose notice limits reuse to non-commercial purposes does not meet that rule; review B of chapter 6, B1). The JSTOR file was overwritten under the same file name.
+- Caveat: the file is page image 0 of the Internet Archive item (the page is the first page of the paper), resized to 1100 px wide (JPEG, quality 85). The item `paper-doi-10_1098_rstl_1785_0023` (Public Domain Mark in its record) was not used: its page images carry a JSTOR footer.
 
 ### muirhead-1846-title.jpg (1100 x 1601)
 - Subject: title page of Correspondence of the late James Watt on his discovery of the theory of the composition of water, with a letter from his son, edited by James Patrick Muirhead (London: John Murray, 1846) (checked by eye).
@@ -198,7 +201,7 @@ Source: the page images of the Internet Archive item (`https://archive.org/downl
 - Holder: Francis A. Countway Library of Medicine (Internet Archive contributor); volume 2 of the Internet Archive copy.
 - Source: https://archive.org/details/traitlmentairede02lavo (page image 354). The plate numbers were found on the page images 352 to 372 (Planche IV at 354, Planche XI at 368).
 - Licence: public domain by age; the record has no rights field.
-- Caveat: the OCR of tome 1 (`traitlmentairede01lavo`) cites "planche IV, fig. 5" for the balloon of "30 pintes environ" of the experiment "Recomposition de l'eau"; the figure 5 of the plate was seen by eye to be a large balloon on a tripod with a tube through the neck. The chapter's notes say the plates were not read; the chapter has no text on this plate.
+- Caveat: the OCR of tome 1 (`traitlmentairede01lavo`) cites "planche IV, fig. 5" for the balloon of "30 pintes environ" of the experiment "Recomposition de l'eau"; the figure 5 of the plate was seen by eye to be a large balloon on a tripod with a tube through the neck. The chapter reads the signature (Fig. 6.19, §6.9) and does not read the other plates.
 
 ## J. Wikimedia Commons, added in stage W4 (2026-12-12)
 
@@ -264,8 +267,8 @@ Method as in the head of this file (API `LicenseShortName` = "Public domain"; th
 - Artist: Mike Peel, for WikiProject Royal Society, "with the kind permission of the Royal Society Library" (Commons).
 - Holder: Royal Society Library.
 - Source: https://commons.wikimedia.org/wiki/File:Royal_Society_-_Charles_Blagden_collection_4.jpg
-- Licence: Public domain (Commons licence field; the file page was not read for the licence template).
-- Caveat: the page and the date of the entry shown are not stated; the file is not shown to carry the entry of 28 November 1782. The rights of the photograph for a commercial book are not certain; remove the file if the licence template does not hold. The original is 5184 x 3456 px.
+- Licence: Public domain (Commons licence field; the Commons categories `CC-PD-Mark` and `PD Old` read public domain, checked 2026-12-12 by review B of chapter 6). That Commons tag is the only basis for this photograph of 2014.
+- Caveat: the page and the date of the entry shown are not stated; the file is not shown to carry the entry of 28 November 1782. The original is 5184 x 3456 px.
 
 ## Found, checked and refused or not used (stage W4)
 

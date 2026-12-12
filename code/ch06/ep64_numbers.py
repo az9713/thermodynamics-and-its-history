@@ -133,7 +133,9 @@ def s3():
     chk("computed corrected total 2187.92 = 3 o 6 g 27.92", (round(float(corr), 2), round(float(corr - og(3, 6, 0)), 2)), (2187.92, 27.92))
     chk("printed corrected total 3 o 6 g 27.56 = 2187.56", og(3, 6, "27.56"), F("2187.56"))
     diff("p. 84 corrected total: printed 2187.56, computed", F("2187.56"), corr, F("0.3594"), tol=F(1, 1000))
-    chk("the difference 0.36 is 72 times the half-unit bound 0.005", round(float((corr - F("2187.56")) / F("0.005"))), 72)
+    bnd = F("0.005") + F("0.01") * cb   # printed total (0.005) and the two printed gas weights, each 0.005, times 323/329
+    chk("bound on the difference 0.0148 grain", round(float(bnd), 4), 0.0148)
+    chk("the difference 0.36 is 24 times that bound", round(float((corr - F("2187.56")) / bnd)), 24)
     liq, rest = og(3, 2, "45.1"), og(0, 2, "27.91")
     chk("liquor 3 o 2 g 45.1 = 1917.1", liq, F("1917.1"))
     chk("extracted air 0 o 2 g 27.91 = 171.91", rest, F("171.91"))
@@ -212,9 +214,9 @@ def s5():
 def s6():
     chk("printed decimals of two places: half unit 0.005 grain on each", F("0.005") * 2, F("0.01"))
     chk("bound on the corrected total from its printed decimals: 0.005", F("0.005"), F(1, 200))
-    chk("bound on the shortfall from three printed decimals (corrected total, liquor, air): 0.015 grain",
-        F("0.005") * 3, F("0.015"))
-    chk("shortfall 98.55 / 0.015 = 6570", round(float(F("98.55") / F("0.015"))), 6570)
+    chk("bound on the shortfall from the printed decimals (corrected total 0.005, liquor 0.05 with one decimal, air 0.005): 0.06 grain",
+        F("0.005") + F("0.05") + F("0.005"), F("0.06"))
+    chk("shortfall 98.55 / 0.06 = 1642", round(float(F("98.55") / F("0.06"))), 1642)
 
 
 if __name__ == "__main__":

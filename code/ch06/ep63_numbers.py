@@ -122,7 +122,18 @@ def s2():
     diff("theta_o printed 0.86866273", TH_O, round(to, 8), F(-5, 10**7), tol=F(1, 10**8))
     diff("theta_h printed 0.13133727", TH_H, round(th, 8), F(5, 10**7), tol=F(1, 10**8))
     chk("printed shares add to 1", TH_O + TH_H, 1)
-    chk("difference 5e-7 is 100 times the digit bound 5e-9", round(float(F(5, 10**7) / F(5, 10**9))), 100)
+    # bound by method (d): half of the last printed unit of each input (0,47317: 5e-6; 0,037449: 5e-7; 22,924345: 5e-7; 12 is a count)
+    # propagated through theta_o = wv / (wv + wi) by the partial derivatives (all three act together)
+    D = wv + wi
+    bound = (VOL_V * VOL_I * RHO_I * F(5, 10**6) + VOL_V * RHO_V * VOL_I * F(5, 10**7) + wv * RHO_I * F(5, 10**7)) / D**2
+    chk("bound from the half units of the three printed inputs: 2.73e-6", round(float(bound) * 1e6, 2), 2.73)
+    chk("difference 5.0e-7 is inside the bound and is 0.18 of it", (F(5, 10**7) < bound, round(float(F(5, 10**7) / bound), 2)), (True, 0.18))
+    chk("0.037448835 for the second density (1.65e-7 from 0,037449, inside 5e-7) gives the printed 0.86866273",
+        (round(float(wv / (wv + VOL_I * F("0.037448835"))), 8), abs(F("0.037448835") - RHO_I) < F(5, 10**7)), (0.86866273, True))
+    chk("0.4731721 for the first density (2.1e-6 from 0,47317, inside 5e-6) gives the printed 0.86866273",
+        (round(float(VOL_V * F("0.4731721") / (VOL_V * F("0.4731721") + wi)), 8), abs(F("0.4731721") - RHO_V) < F(5, 10**6)), (0.86866273, True))
+    chk("0,03745 is 3.55e-6 from the printed share, outside the bound",
+        (round(float(abs(wv / (wv + VOL_I * F("0.03745")) - TH_O)) * 1e6, 2), abs(wv / (wv + VOL_I * F("0.03745")) - TH_O) > bound), (3.55, True))
     chk("weight ratio 6.6140", round(float(TH_O / TH_H), 4), F("6.6140"))
     chk("computed weight ratio wv/wi to 4 places", round(float(wv / wi), 4), F("6.6140"))
     chk("volume ratio inflammable : vital 1.91036", round(float(VOL_I / VOL_V), 5), F("1.91036"))

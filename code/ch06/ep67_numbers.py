@@ -317,7 +317,7 @@ def secG():
     chk("0.5 on 1559 = 0.03 per cent", round(0.5 / 1559 * 100, 2), 0.03)
     ratio = F(198, 1559)
     bound = ratio * (F(1, 2) / 198 + F(1, 2) / 1559)
-    chk("bound on 198/1559: 0.0004", round(float(bound), 4), 0.0004)
+    chk("bound on 198/1559: 0.00036", round(float(bound), 5), 0.00036)
     chk("gap 0.0159 over the bound: 44", round(float((F(1, 7) - ratio) / bound)), 44)
     chk("1303 grains minus 6 and 1671: remainder 362", 1671 - 6 - 1303, 362)
     chk("1303 over the charcoal 303: 4.3", round(1303 / 303, 1), 4.3)
