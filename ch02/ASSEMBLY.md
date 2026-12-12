@@ -126,3 +126,67 @@ Other output of `xref_check.py`: 334 citations of a number in the text, 120 dist
 ## 11. Size
 
 `chapter02.md`: 91 229 words with notes, comments and end matter; 71 103 words of body text without notes and comments (before the Notation section). 257 notes. 106 distinct `\tag` numbers; 144 anchored numbers in all.
+
+## 12. Links in the notes (`code/ch02/add_links.py`)
+
+Run on a copy of `chapter02.md` (2026-12-11): 216 links added, 14 hand links repaired; 252 links in the notes (154 to a page), 219 of 257 notes with a link; a second run adds 0 and repairs 0 (asserted in the script). Scan ids: 32 archive.org ids, each checked with the metadata API (title, date), plus MDZ `bsb10843010`, DBNL (OC XXII), DigitaltMuseum 0211815733156 and the Royal Society page of RBO/9/82; the list is in the script's docstring.
+
+The "leaf" of a note is the scan's leafNum (`/page/leafN.jpg`). The viewer link `/page/nK` counts only the leaves that `scandata.xml` marks for the access formats, so K differs from the leaf. The rule per item is taken from `scandata.xml` and proved by byte-identical images nK and leaf(K + off) at two or more leaves (docstring). A page link is built from the printed leaf, or from a page rule that agrees with every printed leaf; otherwise the item is linked. JSTOR "PDF p." and MDZ "canvas" are not mapped (item links).
+
+Hand links repaired (the writers took n = leaf). Each new index is the viewer index of the printed leaf; the printed page was read on the image of the new link:
+
+| Note | Item | Old | New | Page seen on the new link |
+|---|---|---|---|---|
+| 27-4 | `nouvellemaniere00papigoog` | n13 | n12 | first page of the preface (p. 7, unnumbered) |
+| 27-13 | `nouvellemaniere00papigoog` | n28 | n27 | even page with "40. pieds" (p. 20, number not legible on the crop) |
+| 27-7 | `leibnizensundhu00leibgoog` | n354 | n353 | 339 |
+| 27-8 | same | n360 | n359 | (same rule) |
+| 27-9 | same | n373 | n372 | 358 |
+| 27-19 | same | n393 | n392 | (same rule) |
+| 27-20 | same | n300 | n299 | (same rule) |
+| 27-21 | same | n400 | n399 | (same rule) |
+| 27-22 | same | n121 | n120 | 106 |
+| 27-23 | same | n401 | n400 | (same rule) |
+| 27-25 | same | n406 | n405 | (same rule) |
+| 27-26 | same | n413 | n412 | (same rule; bytes n412 = leaf 413 proven) |
+| 28-3 | `courseofexperime00john_0` | n580 | n544 | 467 |
+| 28-9 | same | n675 | n631 | 532 |
+
+Before the repair, n354 opened p. 340 (seen on the image), and n580 opened a Desaguliers leaf 39 leaves later than leaf 580 (by the scandata rule). The Switzer link n96 (28-1) was correct (n = leaf on that scan) and was not changed.
+
+Sample check of new links (image of the link, page read): Acta n527 p. 501, n439 p. 412; Gerland n94 p. 80; Desaguliers n632 p. 533, n543 p. 466, n367 p. 312, n546 p. 469; OC VII n534 p. 499; OC VIII n189 p. 172; Birch IV n560 p. 553; Switzer n96 p. 342; Bélidor n413 p. 324; *Histoire* 1699 n135 p. 104, n291 *Mém.* p. 126; *Mém.* 1702 n324 p. 155; *Histoire* 1705 n164 p. 153; Papin 1707 n29 p. 22; Reports 1812 n194 p. 148; Papin 1681 n21 p. 2 (faint); Savery 1702 n13 p. 4, n19 p. 10, n31 p. 19, n47 p. 35, n88 p. 76. The Savery check found an error in the first rule (n = p + 12 opened p. 7 for p. 4; a plate lies between pp. 10 and 11); the rule is now pp. 4–10: n = p + 9, pp. 11–77: n = p + 12.
+
+Not linked: "As note X" notes (21-9, 21-12, 22-6); notes that cite only catalogues, DNB, reports or modern data (38 notes).
+
+## 13. Figures, images and the HTML page
+
+Scripts in `code/ch02/` (each prints PASS; each is idempotent): `figures.py`, `add_figures.py`, `add_links.py` (section 12), `break_wide.py`, `build_html.py`, `render_check.py`. They were copied from `code/ch01/`; the changes are the paths, the title, the chapter-2 tables and the asserts named below. `assemble.py --force` was not run after these edits: it rebuilds from the drafts and would remove the figures and links.
+
+### (a) Drawn figures: 7 SVG files, `figures.py` (126 asserts)
+
+Each number drawn is recomputed and asserted against the value that the chapter prints, and the printed string is asserted to stand in `chapter02.md`. The tables are not typed again: Beighton's table and steam ratio come from `ep29_numbers.py`, Smeaton's Table I from `ep210_checks.py` (imported; their own asserts run).
+
+1. `fig-timeline.svg`: 27 dated events, 1673 to 1759, each with its section.
+2. `fig-cycle-1690.svg`: Papin's cycle of 1690 in four states (piston at the bottom, top, top, bottom). Schematic, not to scale.
+3. `fig-residual-air.svg`: (2.45) for r = 1/5 and 1/6 (maxima 0.4781 and 0.5347), the table of §2.3, and κ(r) of (2.54) with the points of (2.53).
+4. `fig-loads.svg`: Newcomen's rule N(d) for hundreds of 100, 112 and 120 lb (11.19 and 11.98 at 22 in); the load as a fraction of the atmosphere: Griff 2/3, Beighton 0.54 and 7.86/14.8125, Bélidor 9165 and 9462 of 10 828 against his 5/6.
+5. `fig-beighton.svg`: 13 338 against 2669.4 (2426.7 to 2966.0) and 1671.7 [assumption]; the hour column of the 1717 table against 60 times the minute column, 15 bores.
+6. `fig-smeaton.svg`: Table I, 27 rows, Power and Effect against their own products, with the digit bound of each row; the 13 rows of (2.233) and the 6 beyond their digits.
+7. `fig-fire-mill.svg`: the drum of the fire mill (radii 4 and 6 pieds to scale; the place of the wet quarter is drawn by this book, not from the plate, which stays in `img/doubt/`), and the horses of the chain: 39 2/7, 39.81, 31.82, 32.24, 41.16.
+
+### (b) Images: all 64 files of `img/`, in 29 blocks
+
+`add_figures.py` (image entries written by a helper agent from `img/MANIFEST.md`; drawn entries added here). 36 figure blocks in all, Fig. 2.1 to 2.36, numbered by order of appearance. Asserts: 64 jpgs, each used once, none from `doubt/`, 7 drawn figures, numbers 1 to 36 in order. Captions keep the MANIFEST caveats: dates of late or invented scenes (Münden legend 1887, Figuier's Amontons scene, Crane Court meeting 1873, Borrel medal 1852, the Blois copy, Dartmouth 1814, Marburg about 1885); identifications by one record (Commons or holder title) are said so; the Canaletto tower is not called York Buildings; no age is given for the Karl portraits; the Bélidor plates are not matched to Fresnes; the licence notes (six JSTOR scans with a non-commercial notice on the scan; three IA items with no rights field; the Wolff photograph). Caption facts that the chapter does not state were left out.
+
+### (c) HTML
+
+`break_wide.py` breaks the 5 display blocks that `render_check.py` found wider than the 832 px column: (2.26) 869 px, (2.142) 926, (2.148) 1016, (2.225) 833, (2.235) 845. Layout only; each changed block is asserted equal to its old form with the layout tokens removed. `render_check.py` (its own server on 127.0.0.1:8792, started and stopped by its own process handle): 0 wide equations, 0 MathJax errors, 71 of 71 images loaded, 36 figures, 0 blocks wider than the page, PASS.
+
+### (d) Scripts run (`python -X utf8`, from ROOT)
+
+PASS: `figures.py`, `add_figures.py`, `add_links.py`, `break_wide.py`, `build_html.py`, `render_check.py`, `xref_check.py` (after the figures and again after the links), `problems.py`, `units.py`, and the 15 episode scripts. Not run to PASS: `assemble.py` refuses without `--force` (by design, exit 1), and `--force` would rebuild from the drafts; `ch02_copy_step6.py` writes to `LEDGER.md` and `LIVES.md`, outside `ch02/` and `code/ch02/`.
+
+### (e) Open
+
+1. The licence questions of the MANIFEST (JSTOR scans, IA items without a rights field) are for the user.
+2. 38 notes have no link (they cite catalogues, DNB, reports, modern data, or "As note X").
