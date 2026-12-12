@@ -24920,4 +24920,3447 @@ List public-domain images that the chapter can show: Cavendish (the portrait sai
 10. Usual stories that you tested and could not support (examples to test: "Lavoisier was told of oxygen at a dinner in Paris and then repeated Priestley's work"; "Priestley dined at Lavoisier's table in October 1774"; "Cavendish spoke to his servants by notes"; "Cavendish never married and left no will until the last year"; "Cavendish inherited a fortune in 1773"; "Lavoisier paid for his laboratory out of the tax farm"; "La République n'a pas besoin de savants"; "Lavoisier asked for a delay of a fortnight to finish an experiment"; "Priestley fled Birmingham in 1791 because of the burning of his laboratory").
 11. Not found. 12. Sites and tools.
 
+# PART 11. Step 6 reports for chapter 6 (seventeenth session, 2026-12-12)
+
+Copied by `code/ch06/ch06_copy_step6.py`, word for word, from `.ignore/step6/ch06/`. Four agents wrote them, one for each file. The Cavendish and Watt reports have a note after `STATUS: COMPLETE` on their first line; the script accepts it. The Lavoisier report is written in lettered parts (A to I) and has no section 12; its ledger prefix is L-S6.
+
+## REPORT 11.1 Cavendish, three papers on air and water (Phil. Trans. 73, 74, 75: the eudiometer of 1783, Experiments on Air 1784 and 1785); Thorpe 1921, Harcourt 1840 and Wilson 1851 for dates and editors (file `ch06-cavendish.md`)
+
+STATUS: COMPLETE (every numbered source is read, or marked "not found", or marked "not reached" with the reason; see section 12 for the "not reached" list)
+
+# REPORT 6.1 (chapter 6, agent s6-cavendish): Cavendish 1783, 1784, 1785 on air and water
+
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch06/cavendish/`. Script folder: `~/Downloads/my_history_book/code/ch06/step6-checks/cavendish/` (three scripts: `check_1784_table.py`, `check_1783_1785.py`, `check_dates.py`; each prints PASS last; they print FLAG for a printed value that differs from the computed value). Ledger prefix `C6-`.
+Labels: IMG = page image compared word for word (small stacked fractions zoomed at 600 dpi from the djvu word coordinates); OCR = text layer only; REC = recollection; NO = not opened. Types: D = document of the time; R = later recollection; H = historian's argument. Person classes: tie, judgement in print, use of work.
+Printing opened for the three papers: first printing, Phil. Trans., JSTOR early-journal scans on archive.org (`jstor-106483`, `jstor-106582`, `jstor-106766`). Source 4: Thorpe 1921 (`scientificpaper00cavegoog`, OCR) and Harcourt 1840 (`reportofbritisha39brit`, IMG for pp. 43, 44, 65, 66 and for the lithograph leaves n72 to n152 of the Appendix). Source 5: Wilson 1851 (`b28037108`, IMG for pp. 143, 144, 146; OCR for the rest).
+
+## 1. SUMMARY AND FLAGS
+
+Argument in the three papers (page ranges are printed pages):
+
+- 1783 eudiometer (pp. 106 to 135). Cavendish describes a way to measure the "goodness" of air by mixing it with nitrous air and measuring the diminution in "measures" of 282 grains of water each (p. 111). Two methods (nitrous air added to the air, or the reverse); a correction for the quantity of respirable air (p. 112); a short method for common air (p. 113); tests of common air from about 60 days in 1781 (highest 1.100, lowest 1.068, mean 1.082); a "standard" scale in which common air = 1 and the dephlogisticated air of the table = 4.8 (pp. 130 to 131). No water, no explosion in this paper.
+- 1784 Experiments on Air (pp. 119 to 153). Explosion of inflammable air with common air in a glass globe by an electric spark (pp. 126 to 128); table of six trials (p. 127); "423 measures of inflammable air are nearly sufficient to completely phlogisticate 1000 of common air" (p. 128); 500000 grain measures burnt in a glass cylinder, "upwards of 135 grains of water" (p. 129); the acid in the condensed liquor, trials with five kinds of dephlogisticated air (pp. 129 to 133); two explanations of the acid (pp. 135 to 138); the identification of the product with water: "dephlogisticated air is in reality nothing but dephlogisticated water" (p. 137) and "the utmost reason to think, that dephlogisticated air is only water deprived of its phlogiston" (p. 140); Watt (pp. 140 to 141); standard of pure dephlogisticated air about 5, common air one-fifth (p. 141); plants and air (pp. 142 to 150); Lavoisier's system, with the sentence that water consists of inflammable air united to dephlogisticated air, and the decision to keep phlogiston (pp. 150 to 153).
+- 1785 Experiments on Air (pp. 372 to 384). Electric spark through air over quicksilver with litmus, lime-water, soap-lees (pp. 372 to 377); the product is nitre; "dephlogisticated air is only water deprived of phlogiston" is used as a premise (p. 379); proportions 5 : 3 and the bubble that does not combine (p. 382); litmus and lime-water trials (p. 383 to 384). The last text sentence (p. 384): "But there is nothing, in any of these experiments, which favours the opinion of the air being at all diminished by means of phlogiston communicated to it by the electric spark."
+
+Flags (where the papers differ from the usual account, from the step 5 rows, or from my first list):
+
+F1. "20.83 per cent of dephlogisticated air" is NOT printed in the 1783 or the 1784 paper (full text of both read; "per cent" does not occur). Printed: the standard 4.8 of the 1783 table and, on p. 141 of 1784, "the standard of perfectly pure dephlogisticated air should be very nearly 5 ... common air must ... contain one-fifth of it". 1/4.8 = 0.208333 = 20.83 per cent is a reader's computation; 1/5 = 20 per cent is the 1784 figure. Step 5 row `A:Cavendish:P2.R1` = differs as a printed statement; the number is derived (type H arithmetic). Script: `check_1784_table.py`.
+F2. Step 5 "2.03 volumes" is one of two ratios in the 1784 table. .423 : .2083 = 2.03; .423 : (.612 - .423) = 2.238 (the 4th row of the table on p. 127: inflammable .423, diminution .612, remaining .811). Neither is printed as a ratio of the two airs.
+F3. The print of 1784 has no bracket, no note and no "since this paper was read" mark on any of the four passages that refer to events after the date of the reading or that carry no date (section 7). Wilson 1851 (p. 144) counts three "interpolations"; the third he calls a "postscript, which is in his own handwriting" and he says it criticises "Lavoisier's anti-phlogiston doctrines": that is pp. 150 to 153 of the print (checked: the passage on Lavoisier begins "There are several memoirs of Mr. Lavoisier ..." on p. 150).
+F4. No weight balance of the water against the two airs is printed in 1784 or 1785. Weights printed: "upwards of 135 grains of water" (p. 129); "in weight about 30 grains" (p. 131); no loss of weight of the vessel above one-fifth of a grain (pp. 126 to 127). Harcourt p. 44 quotes an abstract of Priestley's paper (read June 1783) from the Journal Book of the Royal Society that does state a weight balance for "an experiment of Mr. Cavendish": "yielded a deposit of water equal in weight to the decomposed air". See section 9.
+F5. Blagden is not named in any of the 35 pages of 1784. Thorpe and Harcourt name him; Wilson calls the "friend" of p. 134 "whom no one doubts was Dr. Blagden" (p. 143). The three papers do not name Blagden (OCR search of 1783, 1784, 1785).
+F6. The word "measure" has three different units: 1783 = 282 grains of water (p. 111); 1784 "grain measures" and "ounce measures" with no definition in the paper (the definition in the 1766 paper, p. 143, is the volume of a grain or an ounce Troy of water; see the chapter 5 report `ROOT/.ignore/step6/ch05/ch05-cavendish.md`); 1785 = the bulk of one grain of quicksilver (p. 381).
+F7. OCR numbers that the images correct: 1784 p. 131 "2950" (OCR 2050); p. 139 "119 grains" and "37" (OCR 3J); p. 144 "3155 grains of nitre" (OCR 3.155); 1783 p. 112 ".985 of a measure" (OCR .905); 1783 p. 111 the bottle "1 1/4" (OCR 1 1/2); 1784 p. 127 row 6 reads ",912" (OCR ",91 1"); 1785 p. 377 salt "1 4/10 gr." (OCR "i -X gi*-"). The title numeral of 1784 reads "XHI" in the print (OCR and the volume order give XIII).
+F8. Blagden memorandum "Thursday morning Mar. 10" (Thorpe, Chatsworth sheet; section 8) can only be 1785: 10 March is a Thursday in 1785 and in no other year from 1781 to 1786 (script `check_dates.py`). The memorandum quotes Crell's Annals "(May, 1784)" and "the next number ... (for June)". Thorpe says the memorandum "was the immediate occasion of Blagden's interpolation". So the "friend" passage (p. 134) was written after 10 March 1785 if Thorpe is right (type H; the weekday is my computation). I did not find the publication date of Phil. Trans. vol. 74.
+F9. Cavendish himself states the date of the 1784 paper. Letter to Mongez, "A Londres, ce 22 Fevrier, 1785" (Harcourt 1840, pp. 65 to 66, IMG): the French translation in the Journal de Physique is "datté de Janvier 83", the offprints ("exemplaires détachés imprimés pour l'usage de mes amis") carry the same error, "malgré que l'original publié dans les Transactions Philosophiques avoit été datté, comme il devoit l'être, de Janvier 84". Type D. This confirms the date of reading in a document by the author, and it shows that offprints for friends existed in Feb. 1785.
+F10. "No dated manuscript of 1781 in print" is false. Harcourt 1840 prints, as lithograph facsimile, Cavendish's note-book pages MS pp. 113 to 146 (and MS pp. 54 to 57, 100 to 108, 200 to 211). Dated entries seen on the images: MS p. 55 "June 16 1781"; p. 107 "Sept. 1781"; p. 127 "Sun. July"; p. 128 "Nov. 13 1782"; p. 147 "Sept. 28" (with the 1781 date of Harcourt's text); p. 148 "Oct. 1781"; p. 149 "Oct. 20"; p. 200 "Oct. 24 1782"; p. 205 "Dec. 4"; p. 204 "Dec. 3"; p. 208 "Dec. 1782"; p. 209 "Jan. 12". Table in section 10.
+F11. The printed rows of the table on p. 127 follow from the manuscript table on MS p. 119 ("globe holds 24705"). Row 1 (printed 1.241, .686, 1.555, .055) = MS 13680/11025 = 1.2408, 7564/11025 = .6861; row 6 (printed .206, .294, .912) = MS 4220/20485 = .2060, 6014/20485 = .2936. All six printed rows satisfy 1 + inflammable - diminution = remaining. Printed row 6 reads test ",048"; the manuscript reads ".648" (zoom on the leaf n102, image read). The printed "standard" column fits test - 0.067 for rows 4, 5 and (with .648) row 6 (.58); with .048 it does not. So ,048 is a probable misprint of .648 (type H; the fit is an empirical line through the printed numbers, not a rule printed by Cavendish). Script `check_1784_table.py` prints FLAG for row 6.
+F12. The footnote on p. 127, "Dr. PRIESTLEY, I am informed, has since found the experiment not to succeed.", is a fourth passage with no date and no name of an informant. It stands at the place "it seemed to diminish a little in weight, there were none in which it increased *". It is not one of the three "interpolations" of Wilson.
+F13. Two fractions lose digits in the print: 1784 p. 134 "not more than ...th of the dephlogisticated air employed, or ...th of the mixture" (the tens digit is not legible on the image; the OCR gives "T ' T th"); 1783 p. 124 a "1/106" read on the image. I did not use these two figures in any computed value.
+F14. MS against print for the 500000-measure experiment: MS p. 126 reads "About 3720 cyl. inc or 744000 gra. meas were burnt with about 2/5 of that quant. of inflam. air from zinc", cylinder "upwards of 10 feet long & about 3/4 inc diam"; MS p. 127 "About 135 of water were caught besides some which was lost by accident ... it was evap. to dryness in glass cup without leaving any sensible quantity of sediment it gave no pungent smell on evap." The print (pp. 128 to 129) reads "500000 grain measures of inflammable air ... about 2 1/2 times that quantity of common air ... eight feet long ... upwards of 135 grains of water". The quantities (744000 against 500000), the length (10 against 8 feet) and the wording ("About 135" against "upwards of 135") differ; I cannot tell from the pages whether the print reports the same run. The ratio 2/5 = 1 : 2.5 is the same.
+F15. MS against print for the globe trial: print pp. 129 to 131 = MS pp. 108 and 146 to 148. MS p. 108 "19500 of this air was mixed with 37000 of air from zinc ... globe holding 8800" = print "19500 ... 37000 ... 8800"; MS p. 146 "2206 & conseq. the whole quant. air in the small globe was 2954" = print 2950 (rounded by 4); MS p. 146 "30 gra." and "near 2 gra. of nitre" = print "about 30 grains", "near two grains of nitre". MS p. 148 has a second run with "50 gra." of acid water that the print does not report. MS p. 146 "75 or 1/29 of the whole" is 75/2206 = 1/29.4.
+F16. MS against print for the two comparison trials of p. 138 to 139: MS pp. 210 to 211 (entries after "Jan. 12", year not printed in the entry: Jan. 1783 by the order of the pages and by Harcourt's date, type H) give "stand = 1.86" and ".9"; print p. 139: "The standard of the burnt air in the first experiment was 1,86, and in the second only 0,9". The later pair (1500 + 12200 deph, 25900 inf., 119 and 37 grains of tartar solution) I did not locate in the MS pages that I opened (MS pp. 212 onward not opened).
+F18. The vessel of Warltire's comparison. Print p. 126: "the vessel I used held more than Mr. Warltire's, namely, 24,000 grains of water"; the note-book table MS p. 119 reads "globe holds 24705". The print gives a rounded figure.
+F17. Printed "about three times as acid" (p. 139) against 119/37 = 3.22 (script FLAG; the print says "about").
+
+## 2. HEADS OF THE THREE PAPERS
+
+| item | 1783 eudiometer | 1784 Experiments on Air | 1785 Experiments on Air |
+|---|---|---|---|
+| title as printed | "VIII. *An Account of a new Eudiometer.* By Mr. Cavendish, F. R. S." (p. 106) | "XIII. *Experiments on Air.* By Henry Cavendish, Esq. F. R. S. & S. A." (p. 119; numeral reads "XHI") | "XXIII. *Experiments on Air.* By Henry Cavendish, Esq. F.R.S. and A.S." (p. 372) |
+| journal | Phil. Trans. vol. 73 (for 1783), part 1 | Phil. Trans. vol. 74 (for 1784), part 1 | Phil. Trans. vol. 75 (for 1785), part 2 |
+| first and last page seen | 106 to 135; plate Tab. 2 "p. 134" (IMG) | 119 to 153; "Vol. LXXIV. X" on p. 153 (IMG) | 372 to 384; plate Tab. XV "p. 384" (IMG) |
+| date read | "Read January 16, 1783." p. 106 (IMG) | "Read Jan. 15, 1784." p. 119 (IMG) | "Read June 2, 1785." p. 372 (IMG) |
+| date printed | volume year only (JSTOR record); volume title pages not opened | same | same |
+| scan | https://archive.org/details/jstor-106483 | https://archive.org/details/jstor-106582 | https://archive.org/details/jstor-106766 |
+| leaf rule | PDF index (0-based) = page - 105; tested p. 106, 131 | = page - 118; tested p. 119, 127, 153 | = page - 371; tested p. 372, 376, 379, 382 |
+
+Weekdays (script `check_dates.py`): 16 Jan 1783, 15 Jan 1784, 2 June 1785 = Thursday (all three), also 29 Apr 1784 (Watt paper read) and 26 June 1783 (Priestley paper read). I claim nothing about the meeting day of the Society; no source.
+Other leaf rules: Harcourt 1840 archive leaf n = printed page + 29 (tested p. 43 = n72, p. 44 = n73, p. 66 = n95). Wilson 1851 leaf n = printed page + 21 near p. 143 (tested: p. 143 = n164, p. 144 = n165, p. 146 = n167). The first rule that I wrote for Wilson (+24) was wrong.
+
+## 3. SYMBOL TABLE (the papers use words and numbers, not symbols; quantities as the papers name them)
+
+| quantity (words of the paper) | unit | page of first use |
+|---|---|---|
+| "one measure" (1783) | 282 grains of water, vessel A | 1783 p. 111 |
+| test of the air ("diminution ... on mixing", "I call its test 2.353") | measures of 1783 | 1783 pp. 111 to 113 |
+| standard ("common air = 1") | pure number; (D + P)/D rule in the footnote p. 131; dephlogisticated air of the table = 4.8 | 1783 pp. 130 to 131 |
+| "grain measures", "ounce measures" (1784) | volume of a grain, an ounce Troy of water (1766 definition, by reference) | 1784 p. 128 |
+| "inflammable air ... expressed in decimals of the common air" | fraction of the volume of the common air | 1784 p. 127 |
+| "Diminution", "Air remaining after the explosion", "Test of this air in first method", "Standard" | decimals of the common air; test in 1783 measures | 1784 p. 127 |
+| "measures" (1785) | bulk of one grain of quicksilver | 1785 p. 381 |
+| "phlogisticated air", "dephlogisticated air", "inflammable air" | names of substances | 1784 p. 127 |
+
+## 4. PAGE MAP
+
+Pages that I did not annotate are not listed. For 1783 only the pages with numbers used in this chapter are listed (the 1783 paper was read on the images in the first part of the work; I did not make a block for each page).
+
+1783
+- p. 106 (leaf 1) IMG: head, date read. The paper names "the Abbe Fontana" as the inventor of the eudiometer that it replaces. names: Fontana, judgement in print and use of work (his apparatus, tested on pp. 106 to 126).
+- p. 111 (leaf 6) IMG: vessel A "holds 282 grains of water, and is the quantity which I shall distinguish by the name of one measure". number: 282.
+- p. 112 IMG: correction of the observed diminution. number: observed 2.353, respirable air .985, correction "increased by 15/985 of the whole or .035", true diminution 2.388. My value: 2.353 x 15/985 = .0358, so .036 and 2.389. FLAG (script `check_1783_1785.py`). gap: the printed correction rounds the other way.
+- p. 113 IMG: short method for common air. number: 1.08 x 1.02 = 1.1016; 1.1016 - 1.02 = .0816. follows.
+- p. 121 IMG: interpolation between two trials (ratios .70 and .465 recorded earlier; not recomputed here).
+- pp. 123 to 126 OCR: Abbe Fontana named again ("agrees with my own experiments").
+- p. 130 to 131 IMG: test of common air over about 60 days of 1781 (highest 1.100, lowest 1.068, mean 1.082: the mean is not the mid-range 1.084); the standard rule; table value 4.8. "as Mr. Scheele and Lavoisier suppose" (OCR line 1331, p. 130): judgement in print.
+
+1784
+- p. 126 (leaf 8) IMG: Warltire's experiment of 1781 (Priestley's last volume) described; Cavendish's repetition by explosion. names: Warltire.
+- p. 127 (leaf 9) IMG: closed-globe trials; "I could never perceive a loss of weight of more than one-fifth of a grain, and commonly none at all"; dew; table of six rows (section 5 and script); footnote on Priestley (F12).
+- p. 128 IMG: "From the fourth experiment it appears, that 423 measures of inflammable air are nearly sufficient to completely phlogisticate 1000 of common air; and that the bulk of the air remaining after the explosion is then very little more than four-fifths of the common air employed"; inference "almost all the inflammable air, and about one-fifth part of the common air, lose their elasticity, and are condensed into the dew which lines the glass". The 500000-measure experiment begins.
+- p. 129 IMG: "upwards of 135 grains of water were condensed in the cylinder, which had no taste nor smell, and which left no sensible sediment when evaporated to dryness ... in short, it seemed pure water"; "this dew is plain water, and consequently that almost all the inflammable air, and about one-fifth of the common air, are turned into pure water". Globe trial of 8800 grain measures starts.
+- p. 130 to 131 IMG: 19500 + 37000; burnt air 2950, standard 1.85; "in weight about 30 grains ... near two grains of nitre"; washed air; red lead air; plant air "in the manner of Doctors Ingenhousz and Priestley" (use of work).
+- pp. 132 to 133 IMG: plant air, red precipitate air, turbith mineral air; "seems pure water, without any addition, whatever"; "almost the whole of the inflammable and dephlogisticated air is converted into pure water" (p. 133).
+- pp. 134 to 135 IMG: "were made in the summer of the year 1781, and were mentioned by me to Dr. Priestley"; Lavoisier; "friend" (section 7).
+- pp. 135 to 136 OCR: phlogisticated air is nitrous acid united to phlogiston (nitre and charcoal).
+- p. 137 IMG for the key lines: the two explanations; the identification sentence; footnote on iron and Priestley (section 5).
+- pp. 138 to 139 IMG: comparison trials; MS pp. 210 to 211 (F16).
+- p. 140 IMG: "there seems the utmost reason to think, that dephlogisticated air is only water deprived of its phlogiston, and that inflammable air, as was before said, is either phlogisticated water, or else pure phlogiston; but in all probability the former." Then Watt.
+- p. 141 IMG: two airs distinct; "at least ...ths of the whole was turned into water"; liver of sulphur reduces dephlogisticated air "to less than ...th" (fraction not re-zoomed in this part of the work); standard 4.8; "very nearly 5"; one-fifth.
+- pp. 150 to 153 IMG: Lavoisier postscript (F3).
+
+1785
+- p. 372 (leaf 1) IMG: head. pp. 372 to 374: litmus, lime-water; "two-thirds of its original bulk"; "a greater diminution than it could have suffered by mere phlogistication, as that is very little more than one-fifth of the whole" (p. 374). names: Priestley, "conformably to what was observed by Dr. Priestley" (judgement in print / use of work).
+- p. 376 IMG: "common air consists of one part of dephlogisticated air, mixed with four of phlogisticated; so that a mixture of five parts of pure dephlogisticated air, and three of common air, is the same thing as a mixture of seven parts of dephlogisticated air with three of phlogisticated" (7 : 3 follows from 1/5; script).
+- p. 377 IMG: the larger scale, "1 4/10 gr. of salt, which is pretty exactly equal in weight to the nitre which that quantity of soap-lees would have afforded if saturated with nitrous acid".
+- p. 379 IMG: "as dephlogisticated air is only water deprived of phlogiston, it is plain, that adding dephlogisticated air to a body, is equivalent to depriving it of phlogiston, and adding water to it".
+- pp. 380 to 381 IMG: soap-lees yield one-tenth of their weight of nitre; 416 and 914; 1920 and 4860.
+- p. 382 IMG: the experiment for the part that does not combine; "only a small bubble of air remained unabsorbed, which certainly was not more than 1/120 of the bulk of the phlogisticated air let up into the tube" (fraction zoomed in the first part of the work). I say nothing here about what this bubble is.
+- pp. 383 to 384 IMG: pure dephlogisticated air between soap-lees, water, litmus; the last sentence (F1 section 1).
+
+## 5. CHAINS OF THE MAIN RESULTS
+
+### 5.1 Chain from the trials to "water" (1784)
+1. Premise (p. 127): the inside of the globe becomes "dewy" after the explosion, "as observed by Mr. WARLTIRE"; no soot. Apparatus: glass globe, electric spark, weighing before and after. Datum: no loss of weight above one-fifth of a grain.
+2. Datum (p. 127, table): for 1000 of common air, .423 of inflammable air leaves .811 of air with a "test" .097 (standard .03). Inference (p. 128): the remaining air is "very little more than four-fifths" of the common air, so about one-fifth of the common air and almost all the inflammable air "lose their elasticity".
+3. Datum (pp. 128 to 129): burning 500000 grain measures with about 2 1/2 times the quantity of common air in a glass cylinder gives "upwards of 135 grains of water", no taste, no smell, no sediment, "it seemed pure water". Inference (p. 129): "this dew is plain water".
+4. Datum (pp. 129 to 133): with dephlogisticated air (five kinds: red precipitate, red lead, plants, turbith mineral) and inflammable air the liquor is acid ("near two grains of nitre" from about 30 grains, p. 131), but not acid when the burnt air is "almost completely phlogisticated" (p. 132). Inference (p. 133): "almost the whole of the inflammable and dephlogisticated air is converted into pure water".
+5. Two explanations of the acid (pp. 136 to 137): (a) dephlogisticated air contains a little nitrous acid; (b) it does not, and the acid comes from phlogisticated air mixed with it. Evidence for (b) (pp. 138 to 139): no acid from liver of sulphur; more acid when phlogisticated air is added (119 against 37 grains of tartar solution; one-fifth of a grain of precipitate against several times less).
+6. Identification (p. 137): "If the latter explanation be true, I think, we must allow that dephlogisticated air is in reality nothing but dephlogisticated water, or water deprived of its phlogiston; or, in other words, that water consists of dephlogisticated air united to phlogiston; and that inflammable air is either pure phlogiston, as Dr. Priestley and Mr. Kirwan suppose, or else water united to phlogiston". Confirmed at p. 140 ("the utmost reason to think"). The choice between pure phlogiston and phlogisticated water is "in all probability the former" (p. 140), reasons in the footnote on p. 137.
+7. Assumptions (stated or used): the airs are pure ("if those airs could be obtained perfectly pure, the whole would be condensed", p. 134); common air is a mixture of one-fifth dephlogisticated air with phlogisticated air (p. 141); the residue (about 1/17, digits partly lost, p. 134) "proceeds only from the impurities"; no product other than water and the nitrous acid; the weight of the water equals the weight of the two airs: NOT tested and NOT stated by Cavendish. Rule B (identification of water): Cavendish identifies the dew with water by taste, smell and evaporation to dryness (p. 129), and by tests for acid (pp. 131 to 139: taste, saturation with alkali, marble powder, terra ponderosa salita). In the pages 126 to 139 that I read, no density, boiling point or freezing point of the liquid is printed, and no weight balance.
+8. Gaps: (i) no balance of weights; (ii) the number of grains of air in the experiment of p. 129 is not given, only grain measures, with no density of the airs; (iii) the acid explanation is conditional ("if the latter explanation be true") and the identification depends on it; (iv) the dependence on the phlogiston theory: water = dephlogisticated air + phlogiston, so "dephlogisticated air" is a compound; (v) MS against print differences, F14. Is the original argument complete at the level "each step checked by a reader with PhD-level mathematics"? No: the steps are experiments with decimal tables; the arithmetic of the table checks (script), the inference to pure water rests on the stated assumptions and on no weight balance.
+
+### 5.2 Chain of 1785 (nitrous acid; the bubble)
+1. Spark through common air over quicksilver with litmus: red colour, air diminished (p. 374). Lime-water: no cloud, air reduced to two-thirds (p. 374). Inference (p. 375): acid formed, not fixed air (reasoning on the cloud and its re-solution).
+2. 5 : 3 mixture (p. 376) with soap-lees until no further diminution; the liquor is neutral and leaves nitre (p. 377); the larger scale gives 1 4/10 grains of salt, equal to the nitre of the soap-lees saturated (p. 377); the salt is nitre (burning of paper; terra ponderosa salita test; silver test explained by phlogisticated nitre, pp. 377 to 378).
+3. Inference (p. 379): phlogisticated air is nitrous acid united to phlogiston; "dephlogisticated air is only water deprived of phlogiston"; so adding dephlogisticated air equals removing phlogiston and adding water; the acid is "more dilute".
+4. Quantities (p. 381): 416 measures of phlogisticated and 914 of dephlogisticated air absorbed in the first run; 1920 and 4860 in the second (ratios 2.20 and 2.53); "the proportion of each species of air absorbed is not known with much exactness" (some air remained).
+5. The part that does not combine (p. 382): a small bubble, not more than 1/120 of the bulk of the phlogisticated air let up; "if there is any part of the phlogisticated air of our atmosphere which differs from the rest ... it is not more than a small fraction of the whole" (OCR; fraction not re-zoomed). Gap: no statement of what the bubble is.
+
+### 5.3 Table of the trials (paper, part, trial, substances, quantities as printed, quantity measured, printed result, my result, page)
+
+| paper | trial | substances and quantities as printed | measured | printed result | my result | page |
+|---|---|---|---|---|---|---|
+| 1784 | table, row 1 | common air 1, inflammable air 1.241 | diminution; remaining; test; standard | .686; 1.555; .055; .0 | 1 + 1.241 - .686 = 1.555 (equal) | 127 |
+| 1784 | row 2 | 1, 1.055 | same | .642; 1.413; .063; .0 | 1.413 (equal) | 127 |
+| 1784 | row 3 | 1, .706 | same | .647; 1.059; .066; .0 | 1.059 (equal) | 127 |
+| 1784 | row 4 | 1, .423 | same | .612; .811; .097; .03 | .811 (equal) | 127 |
+| 1784 | row 5 | 1, .331 | same | .476; .855; .339; .27 | .855 (equal) | 127 |
+| 1784 | row 6 | 1, .206 | same | .294; .912; .048; .58 | .912 (equal); test .048 FLAG (MS .648) | 127 |
+| 1784 | cylinder | 500000 grain measures inflammable air, about 2 1/2 times as much common air, cylinder 8 feet by 3/4 inch | water condensed | "upwards of 135 grains", no taste, no smell, no sediment | mass of the airs not computed | 128 to 129 |
+| 1784 | globe, red precipitate air | 19500 dephlogisticated + 37000 inflammable, globe 8800 | burnt air; standard; liquor | 2950; 1.85; "about 30 grains", "near two grains of nitre" | MS 2954 and 2206 (F15) | 129 to 131 |
+| 1784 | same air washed | same | liquor | "still acid" (no number) | none | 131 |
+| 1784 | air from red lead and oil of vitriol | same method | liquor | acid, kind not determined | none | 131 |
+| 1784 | air from plants | same method | liquor | acid, nitrous kind | none | 131 |
+| 1784 | air from plants, more inflammable air | burnt air "almost completely phlogisticated" | liquor | "not at all acid" | none | 132 |
+| 1784 | red precipitate air, two runs | standards almost completely phlogisticated, and 1,86 | liquor | not acid; "considerably acid" | MS p. 210 gives 1.86 | 132 |
+| 1784 | air from turbith mineral | not much phlogisticated | liquor | acid, nitrous kind, "little or no vitriolic acid" | none | 132 to 133 |
+| 1784 | common air with inflammable air | burnt air standard about 1/?? (garbled) | liquor | "not in the least acid" | none | 133 |
+| 1784 | comparison, first pair | 18500 inflammable + 9750 dephlogisticated (red precipitate); second with +2500 phlogisticated air (iron filings and sulphur) | liquor; precipitate; standard | both acid, second more; one-fifth of a grain against several times less; standards 1,86 and 0,9 | MS pp. 210 to 211 (F16) | 138 to 139 |
+| 1784 | comparison, second pair | 1500 dephlogisticated first, then 12200 + 25900; second with 2500 phlogisticated | tartar solution to saturate; standards | 119 grains and 37; 1,96 and 0,78 | 119/37 = 3.22 (FLAG) | 139 |
+| 1784 | liver of sulphur | dephlogisticated air | residue; standard | "less than ...th" (fraction not re-zoomed); 4,8 | 5 x 29/30 = 4.833, printed 4.8 (FLAG) | 141 |
+| 1785 | litmus, lime-water | common air, spark | volume | "two-thirds of its original bulk" | none | 374 |
+| 1785 | soap-lees, 5 : 3 | 5 dephlogisticated + 3 common air | volume | almost all disappeared | 5.6 : 2.4 = 7 : 3 (equal to the text) | 376 |
+| 1785 | soap-lees, larger scale | about five times the soap-lees | salt | "1 4/10 gr." equal to the nitre of the soap-lees | 14 grains of soap-lees by the tenth rule | 377, 380 |
+| 1785 | absorption, first and second runs | measures of the bulk of one grain of quicksilver | phlogisticated and dephlogisticated air absorbed | 416 and 914; 1920 and 4860 | ratios 2.20 and 2.53 | 381 |
+| 1785 | the part that does not combine | dephlogisticated air added, liver of sulphur | bubble | "not more than 1/120 of the bulk" | none | 382 |
+| 1785 | litmus; lime-water | dephlogisticated air | volume | "by almost half"; "further diminished by about one-fifth"; "good dephlogisticated air" | none | 383 to 384 |
+
+### 5.4 Weight-balance statements (quoted, or "does not state")
+- 1783: no water, no balance.
+- 1784: "he does not state a weight balance" of the water against the airs. Weight statements: "I could never perceive a loss of weight of more than one-fifth of a grain, and commonly none at all" (pp. 126 to 127; vessel before and after); "upwards of 135 grains of water" (p. 129); "in weight about 30 grains" (p. 131); "near two grains of nitre" (p. 131).
+- 1785: "he does not state a weight balance" of airs against a product; the salt "1 4/10 gr." equals the nitre of the soap-lees (p. 377).
+- At second hand: Harcourt p. 43 quoted account "a quantity of pure water, equal in weight to the airs employed" (the account is not Cavendish's text); Harcourt p. 44 Journal Book abstract "a deposit of water equal in weight to the decomposed air"; Wilson p. 143 on Lavoisier.
+
+### 5.5 Words for the product (1784)
+"dew" (p. 127 "dewy"; p. 128 "the dew which lines the glass"; p. 129 "this dew is plain water"); "moisture" (p. 126, Warltire's opinion); "condensed liquor" and "condensed matter" (pp. 130 to 139); "pure water" (pp. 129, 132, 133 "converted into pure water"); "plain water" (p. 129); "dephlogisticated water" (p. 137); "phlogisticated water" (pp. 137, 140). 1785: "water" (p. 379 "dephlogisticated air is only water deprived of phlogiston"). Cavendish uses no word for the product in 1783.
+
+## 6. INPUTS FROM OTHER PERSONS
+
+- Warltire (1784 p. 127 "as observed by Mr. Warltire"): the dew; class: judgement in print and use of work. Warltire's own paper not opened (not in the task).
+- Priestley: 1784 p. 134 (paper "printed in the preceding volume" = Phil. Trans. vol. 73, read 26 June 1783 per my first reading of its first page; not re-opened here); p. 137 "Dr. Priestley and Mr. Kirwan suppose" inflammable air is pure phlogiston (judgement in print); p. 137 footnote on his experiment of expelling inflammable air from iron by heat alone ("I am not sufficiently acquainted with the circumstances of that experiment"); p. 127 footnote (F12); pp. 130 to 131 plant air "in the manner of Doctors Ingenhousz and Priestley" (use of work); 1785 p. 374 "conformably to what was observed by Dr. Priestley".
+- Kirwan: p. 137 (judgement in print).
+- Lavoisier: pp. 134 to 135 (told through "a friend"); p. 141 "as M. Lavoisier and Scheele suppose"; pp. 150 to 153 (discussion of his system; "I have adhered to" phlogiston); 1783 p. 130 "Mr. Scheele and Lavoisier suppose". Class: judgement in print. No answer to the 1784 postscript by Lavoisier was found (not searched).
+- Scheele: 1783 p. 130; 1784 p. 141: judgement in print.
+- Watt: 1784 pp. 140 to 141 "Mr. Watt, in a paper lately read before this Society, supposes water to consist of dephlogisticated air and phlogiston deprived of part of their latent heat"; class: judgement in print (the sentence names Watt and answers his latent-heat form of speech). Watt's paper read 29 Apr 1784; "lately read" therefore dates the sentence after that day (type D for the date of reading, H for the inference). Watt's letter has the printed date "Birmingham, November 26, 1784" (print anomaly noted in the first part of the work).
+- "a friend of mine": p. 134 (class: tie, Cavendish's statement of a communication to Lavoisier "during the last summer"; identity not printed).
+- Senebier (p. 150): judgement in print; Bergman (p. 153): judgement in print and use of work.
+- Fontana: 1783 (use of work: his eudiometer; judgement in print).
+- Density values from 1766 (for the weights of the airs): not read; see the chapter 5 report `ch05-cavendish.md` (by reference, with the page that the chapter 5 agent gives there).
+- Not found in the OCR of the three papers: Macquer, Bucquet, Black, Landriani, Marsilio, Blagden, de Saussure.
+
+## 7. THE FOUR PASSAGES THAT THE USUAL ACCOUNT CALLS "ADDITIONS"
+
+| passage | pages | text (OCR; year and fractions checked on the image) | what it dates |
+|---|---|---|---|
+| a | 134 to 135 | "All the foregoing experiments ... were made in the summer of the year 1781, and were mentioned by me to Dr. Priestley, who in consequence of it made some experiments of the same kind, as he relates in a paper printed in the preceding volume of the Transactions. During the last summer also, a friend of mine gave some account of them to M. Lavoisier, as well as of the conclusion drawn from them, that dephlogisticated air is only water deprived of phlogiston; but at that time so far was M. Lavoisier from thinking any such opinion warranted, that, till he was prevailed upon to repeat the experiment himself, he found some difficulty in believing that nearly the whole of the two airs could be converted into water." | after the Parisian experiments (24 June 1783; Wilson p. 143) and after "last summer"; Thorpe: Blagden's interpolation prompted by a memorandum that Thorpe prints (F8) |
+| b | 140 to 141 | "As Mr. Watt, in a paper lately read before this Society, supposes water to consist of dephlogisticated air and phlogiston deprived of part of their latent heat, whereas I take no notice of the latter circumstance, it may be proper to mention in a few words the reason of this apparent difference between us." | after 29 Apr 1784; Thorpe p. 36 (OCR): "This passage was interpolated by Cavendish after his paper was received by the Royal Society and before it was published in the Phil. Trans." |
+| c | 150 to 153 | the Lavoisier postscript | Wilson p. 144: "third interpolation, or rather postscript, which is in his own handwriting" (type H; he cites the manuscript without a page) |
+| d | 127, footnote | "Dr. PRIESTLEY, I am informed, has since found the experiment not to succeed." | undated; no informant named |
+
+The papers of Priestley and Watt that the passages cite: Priestley vol. 73 (read 26 June 1783); Watt (read 29 Apr 1784). Both checked in the first part of the work; not re-opened here. The print has no bracket and no note on any of the four passages. Wilson p. 144 footnote 1: La Place wrote to De Luc "up to the 28th June, 1783 ... they did not know whether the quantity of water produced represented the quantity of gas consumed". Wilson p. 143: Lavoisier says the experiments "were first performed on 24th June, 1783, in the presence of Blagden and others", reported to the Academy "the following day (June 25th)" (Wilson cites Mém. de l'Acad. des Sciences, 1781 (printed 1784), pp. 472 to 475).
+
+### 7b. The same experiment, three authors (only what Cavendish prints)
+- Warltire, 1781 (named by Cavendish): "In Dr. Priestley's last volume of experiments is related an experiment of Mr. Warltire's, in which it is said that, on firing a mixture of common and inflammable air by electricity in a close copper vessel holding about three pints, a loss of weight was always perceived, on an average about two grains, though the vessel was stopped in such a manner that no air could escape by the explosion. It is also related, that on repeating the experiment in glass vessels, the inside of the glass, though clean and dry before, immediately became dewy; which confirmed an opinion he had long entertained, that common air deposits its moisture by phlogistication." (1784 p. 126, OCR; p. 127 "dewy, as observed by Mr. Warltire", IMG.) Cavendish adds that the first experiment "did not succeed with me" (his vessel held 24,000 grains of water, loss never above one-fifth of a grain, p. 126 to 127). Class: judgement in print and use of work (Cavendish repeats and tests Warltire's experiment). Warltire is not named in the 1783 or 1785 papers. Year of Warltire's experiment: not printed by Cavendish (1781 comes from the paper of Priestley that I did not re-open).
+- Priestley, 1781 to 1783: Cavendish says that he told Priestley of his own experiments of the summer of 1781 and that Priestley "made some experiments of the same kind, as he relates in a paper printed in the preceding volume" (p. 134). Priestley's later view, in the footnote of p. 127: "Dr. PRIESTLEY, I am informed, has since found the experiment not to succeed" (no date).
+- Cavendish: the experiments of the summer of 1781 (p. 134), the table of p. 127, the 135 grains (p. 129).
+- Lavoisier repeated it after a friend of Cavendish told him in summer 1783 (pp. 134 to 135).
+- Cavendish does not print the date of Priestley's paper or of Watt's paper.
+
+## 8. THORPE AND HARCOURT (SOURCE 4): DATES AND EDITORS
+
+- Thorpe 1921, The Scientific Papers of the Honourable Henry Cavendish vol. 2 (OCR; page numbers inferred from the page-number lines of the OCR): the Chatsworth sheet "apparently in Blagden's handwriting, but unsigned" (p. 32): "In a number of Crell's Annals which I happened not to have looked over before (May, 1784) I found the following passage ... Nothing appears by which it is possible to judge from whom Mr Crell received this information. Thursday morning Mar. 10. It is right to mention, that in the next number of the Annals (for June) there is a letter from Mr Kirwan mentioning your paper in proper terms, without any notice of Mr Lavoisier's name or pretensions." Thorpe: "There can be little doubt that this memorandum was the immediate occasion of Blagden's interpolation, and that its introduction was sanctioned by Cavendish". The year of the memorandum is not printed: 1785 by the weekday (F8, type H).
+- Harcourt 1840 (Report of the British Association, vol. for 1839, Appendix on Cavendish): p. 43 (IMG): a quoted account with Harcourt's bracketed corrections, including "[There is no foundation for this statement.]" after "Dr. Priestley's experiments excited the attention of the Honourable Mr. H. Cavendish"; "in May 1783, he found that when six parts by weight of pure dephlogisticated air were exploded with one of inflammable air, they disappeared entirely, and that the result was, a quantity of pure water, equal in weight to the airs employed" (no bracket after this sentence); "[No such observations were made by Cavendish or published in the Transactions.]" after the sentences on the bursting of the vessel and the latent heat; "Mr. Blagden, Secretary of the Royal Society, went to Paris in June 1783". p. 44 (IMG): "The Secretary was Mr. Maty, not Dr. Blagden, who did not hold the office of Secretary till May 1784"; the Journal Book abstract of Priestley's paper "made by the Secretary of the Society immediately after the reading of Priestley's paper in June 1783", words in section 9; Watt's letter printed date "April 26", corrected in the MS in two places to "April 21". I did not search the Royal Society Journal Book; I quote only what Harcourt prints.
+- Harcourt pp. 65 to 66 (IMG): letter to Mongez (F9). Harcourt p. 67 (OCR): extract of a letter of Cavendish to Blagden on Lavoisier's "systematic names" (no date in the extract).
+- Harcourt Appendix: note-book facsimile; Harcourt's introductory note: "these experiments occupy about 100 sheets, of 4 pages each ... thus at page 128 an experiment of Nov. 1782 is inserted among those made in 1781, of which it was a repetition" (OCR, p. 67 to 68).
+
+## 9. SOURCE 5: WILSON 1851 (THE WATER QUESTION)
+
+Read: pp. 142 to 144 (IMG for pp. 143 and 144; OCR for p. 142 bottom), p. 146 (IMG), p. 428 (OCR), earlier the pp. 228 to 229 on the percentage. Wilson's book is a polemic; he is a partisan of Cavendish (type H). Statements useful for dates (each with its source named by Wilson; not checked at the source): Blagden in Paris June 1783 (p. 142); Lavoisier's experiments 24 June 1783, report 25 June (p. 143); Blagden authorised Kirwan in Dec. 1783 to tell Watt that he had explained "minutely" the English theories to Lavoisier (p. 143, Watt Corr. p. 39); Wilson's count of three "interpolations" (p. 144); Blagden's letter to Crell of 1786 (p. 144); Brewster's suggestion (North British Review, Feb. 1817, p. 487, OCR p. 428) that "the year 1783 took the place of 1784" in Blagden's mind, answered by Jeffrey (p. 428 ff.). Weight balance: Wilson p. 143 says that Lavoisier "professed to have been the first to observe that the weight of water produced was equal to the weight of gases burned".
+The Journal Book abstract: Harcourt p. 44: "These arguments received no small confirmation from an experiment of Mr. Cavendish, tending to prove the reconversion of air into water, in which pure dephlogisticated air and inflammable air were decomposed by an electric explosion, and yielded a deposit of water equal in weight to the decomposed air." Class: the Secretary's abstract of Priestley's paper, June 1783: Priestley's judgement about Cavendish in print, quoted by Harcourt (type D at second hand).
+
+## 10. TABLE OF DATES
+
+| date | event | type | source and page |
+|---|---|---|---|
+| June 16 1781 | MS p. 55 entry on air from "solat." (not the explosion experiments) | D | Harcourt Appendix, leaf n122, IMG |
+| early July 1781 (Harcourt: MS p. 113) | first explosion trials in the globe of 24705 grains | D (Harcourt's date) | Harcourt text; MS p. 119 table IMG |
+| a Sunday in July 1781 | MS p. 126 to 127: 744000 grain measures, "About 135 of water" ("Sun. July" at foot of MS p. 127) | D | IMG leaves n107, n108 |
+| Aug. 15 to 18, 25, 26 1781 | explosion trials with weights (MS pp. 135 to 139); the year follows Harcourt's text | D (year: H) | IMG |
+| Sept. 1 to 9 1781 | MS pp. 140 to 141 | D | IMG |
+| Sept. 1781 | MS p. 107 header; MS p. 108 globe 8800 | D | IMG |
+| Sept. 27 and 28 1781; Oct. 1781; Oct. 20 | MS pp. 147 to 149 | D (Harcourt: "28th of that month, 1781, MSS. p. 146") | IMG |
+| Oct. 24 to Nov. 19 1782 | air from plants (MS pp. 200 to 202) | D | IMG |
+| Nov. 13 1782 | MS p. 128: repeat, "about 150 gra. of water was caught which was not at all acid" (blank-page insertion) | D | IMG leaf n109 |
+| Nov. 29 1782; Dec. 3, 4 1782 | MS pp. 203 to 205: 21 gra. of water slightly acid; later 13 and 14 gra. | D | IMG |
+| Dec. 1782; Jan. 12 (1783) | MS pp. 208 to 209 | D (year of "Jan. 12": H) | IMG |
+| Jan. 1783 (order of pages) | MS pp. 210 to 211 = print p. 139 standards 1.86 and .9 | H | IMG |
+| 16 Jan. 1783 | 1783 paper read | D | 1783 p. 106 |
+| spring 1783; "May 1783" | claimed by the quoted account (Harcourt p. 43); Harcourt writes "after February 1783" about the last experiment | R | Harcourt p. 43 |
+| 24 and 25 June 1783 | Lavoisier's experiment and report | D (Lavoisier's own account, at second hand) | Wilson p. 143 |
+| 26 June 1783 | Priestley's paper read | D | first part of the work |
+| 28 June 1783 | La Place to De Luc: not yet known | D (at second hand) | Wilson p. 144 n. |
+| Dec. 1783 | Blagden to Kirwan for Watt | D (at second hand) | Wilson p. 143 |
+| 15 Jan. 1784 | 1784 paper read | D | 1784 p. 119 |
+| 29 Apr. 1784 | Watt's paper read | D | first part of the work |
+| May 1784 | Blagden becomes Secretary | D (Harcourt) | Harcourt p. 44 |
+| 10 Mar. (1785) | Blagden memorandum | H (weekday) | Thorpe (OCR p. 32) |
+| 22 Feb. 1785 | Cavendish to Mongez | D | Harcourt pp. 65 to 66 IMG |
+| 2 June 1785 | 1785 paper read | D | 1785 p. 372 |
+| 1786 | Blagden to Crell | D (at second hand) | Wilson p. 144 |
+
+## 11. LEDGER ROWS
+
+### L-C6-1
+- claim: The 1783 eudiometer paper was read at the Royal Society on 16 January 1783.
+- class: date
+- source: Henry Cavendish, "An Account of a new Eudiometer", Phil. Trans. 73 (1783), p. 106; first printing.
+- type: D
+- quote: "Read January 16, 1783."
+- translation: none (English).
+- edition opened: https://archive.org/details/jstor-106483, leaf 1, IMG
+- note: weekday Thursday (script).
+
+### L-C6-2
+- claim: The 1784 paper "Experiments on Air" was read on 15 January 1784.
+- class: date
+- source: Cavendish, "Experiments on Air", Phil. Trans. 74 (1784), p. 119; first printing.
+- type: D
+- quote: "Read Jan. 15, 1784."
+- translation: none.
+- edition opened: https://archive.org/details/jstor-106582, leaf 1, IMG
+- note: Cavendish repeats the year in his letter of 22 Feb. 1785 ("Janvier 84", L-C6-9).
+
+### L-C6-3
+- claim: The 1785 paper was read on 2 June 1785.
+- class: date
+- source: Cavendish, "Experiments on Air", Phil. Trans. 75 (1785), p. 372; first printing.
+- type: D
+- quote: "Read June 2, 1785."
+- translation: none.
+- edition opened: https://archive.org/details/jstor-106766, leaf 1, IMG
+- note: none.
+
+### L-C6-4
+- claim: Cavendish says that the explosion experiments of 1784 were made in the summer of 1781 and that he told Priestley, who then made similar experiments.
+- class: act, tie
+- source: Cavendish 1784, pp. 134 to 135; first printing.
+- type: R (a statement printed in 1784, with an addition after 15 Jan. 1784 possible; see section 7)
+- quote: "All the foregoing experiments, on the explosion of inflammable air with common and dephlogisticated airs, except those which relate to the cause of the acid found in the water, were made in the summer of the year 1781, and were mentioned by me to Dr. Priestley, who in consequence of it made some experiments of the same kind, as he relates in a paper printed in the preceding volume of the Transactions."
+- translation: none.
+- edition opened: jstor-106582, leaf 16 to 17; OCR for the sentence, IMG for the year.
+- note: Harcourt prints dated note-book pages of July 1781 (F10), which agree with the summer of 1781 (type D). Priestley's own paper not opened here.
+
+### L-C6-5
+- claim: A friend of Cavendish told Lavoisier in the summer of 1783 that dephlogisticated air is only water deprived of phlogiston, and Lavoisier did not believe it until he repeated the experiment.
+- class: tie
+- source: Cavendish 1784, pp. 134 to 135.
+- type: R
+- quote: "During the last summer also, a friend of mine gave some account of them to M. Lavoisier, as well as of the conclusion drawn from them, that dephlogisticated air is only water deprived of phlogiston; but at that time so far was M. Lavoisier from thinking any such opinion warranted, that, till he was prevailed upon to repeat the experiment himself, he found some difficulty in believing that nearly the whole of the two airs could be converted into water."
+- translation: none.
+- edition opened: jstor-106582, leaves 16 to 17, OCR.
+- note: the friend is Blagden according to Wilson 1851 p. 143 ("whom no one doubts was Dr. Blagden"; type H) and Thorpe (type H); not named in the print. The sentence does not appear before Jan. 1784 if Thorpe's reading of the memorandum is right (F8).
+
+### L-C6-6
+- claim: Cavendish writes that Watt, "in a paper lately read before this Society", supposes water to consist of dephlogisticated air and phlogiston with a loss of latent heat, and he explains why he does not use that form of speech.
+- class: content of a paper, tie (judgement in print)
+- source: Cavendish 1784, pp. 140 to 141.
+- type: D
+- quote: "As Mr. Watt, in a paper lately read before this Society, supposes water to consist of dephlogisticated air and phlogiston deprived of part of their latent heat, whereas I take no notice of the latter circumstance, it may be proper to mention in a few words the reason of this apparent difference between us."
+- translation: none.
+- edition opened: jstor-106582, leaves 22 to 23, OCR (page numbers by IMG of the headers).
+- note: Watt's paper was read 29 Apr. 1784; so the sentence was written after that date. Thorpe says the passage was "interpolated by Cavendish after his paper was received by the Royal Society and before it was published".
+
+### L-C6-7
+- claim: Cavendish states the identification of dephlogisticated air with water deprived of phlogiston as a consequence of the second explanation of the acid.
+- class: quote
+- source: Cavendish 1784, p. 137.
+- type: D
+- quote: "If the latter explanation be true, I think, we must allow that dephlogisticated air is in reality nothing but dephlogisticated water, or water deprived of its phlogiston; or, in other words, that water consists of dephlogisticated air united to phlogiston; and that inflammable air is either pure phlogiston, as Dr. Priestley and Mr. Kirwan suppose, or else water united to phlogiston".
+- translation: none.
+- edition opened: jstor-106582, leaf 19, OCR.
+- note: conditional ("If the latter explanation be true").
+
+### L-C6-8
+- claim: Cavendish states the conclusion more strongly at p. 140 and prefers phlogisticated water to pure phlogiston as the nature of inflammable air.
+- class: quote
+- source: Cavendish 1784, p. 140.
+- type: D
+- quote: "From what has been said there seems the utmost reason to think, that dephlogisticated air is only water deprived of its phlogiston, and that inflammable air, as was before said, is either phlogisticated water, or else pure phlogiston; but in all probability the former."
+- translation: none.
+- edition opened: jstor-106582, leaf 22, OCR.
+- note: none.
+
+### L-C6-9
+- claim: Cavendish states in a letter that the original in the Transactions is dated January 1784 and that the French translation and the offprints give January 1783 by an error.
+- class: date
+- source: Cavendish to T. A. Mongez le jeune, London, 22 Feb. 1785, printed in Harcourt 1840, pp. 65 to 66.
+- type: D
+- quote: "En lisant, Monsieur, la traduction de mon mémoire sur l'air publié dans le Journal de Physique, je fus frappé de le voir datté de Janvier 83, comme si la lecture en eut été faite alors devant la Société Royale. J'eus recours aux exemplaires détachés imprimés pour l'usage de mes amis ... malgré que l'original publié dans les Transactions Philosophiques avoit été datté, comme il devoit l'être, de Janvier 84."
+- translation: "On reading, Sir, the translation of my memoir on air published in the Journal de Physique, I was struck to see it dated January 83, as if the reading had been made then before the Royal Society. I turned to the separate copies printed for the use of my friends ... although the original published in the Philosophical Transactions had been dated, as it should be, January 84." (translation by the agent)
+- edition opened: https://archive.org/details/reportofbritisha39brit, leaves n94 to n95, IMG.
+- note: Cavendish says that the printer made the error in all the offprints; the text does not say who made the offprints or when.
+
+### L-C6-10
+- claim: Harcourt states that Blagden was not Secretary of the Society until May 1784 and quotes the Journal Book abstract of Priestley's paper of June 1783 that credits Cavendish with an experiment that gave water "equal in weight to the decomposed air".
+- class: act, content of a paper
+- source: Harcourt, Report of the British Association (1839, printed 1840), p. 44.
+- type: D (Journal Book words, at second hand); H (Harcourt's statement about the Secretary)
+- quote: "These arguments received no small confirmation from an experiment of Mr. Cavendish, tending to prove the reconversion of air into water, in which pure dephlogisticated air and inflammable air were decomposed by an electric explosion, and yielded a deposit of water equal in weight to the decomposed air." and "The Secretary was Mr. Maty, not Dr. Blagden, who did not hold the office of Secretary till May 1784".
+- translation: none.
+- edition opened: reportofbritisha39brit, leaf n73, IMG.
+- note: I did not search the Journal Book.
+
+### L-C6-11
+- claim: Wilson reports that Lavoisier says his experiments were first made on 24 June 1783 in the presence of Blagden, and reported on 25 June.
+- class: date, tie
+- source: Wilson, Life of Cavendish (1851), p. 143, citing Mém. de l'Acad. des Sciences 1781 (printed 1784) pp. 472 to 475.
+- type: H (Wilson), D at second hand (Lavoisier)
+- quote: "he stated that they were first performed on 24th June, 1783, in the presence of Blagden and others, and that the result was reported to the Academy on the following day (June 25th)."
+- translation: none.
+- edition opened: https://archive.org/details/b28037108, leaf n164, IMG.
+- note: Lavoisier's own volume not opened.
+
+### L-C6-12
+- claim: Wilson counts three interpolations in the 1784 paper and says that the third is in Cavendish's handwriting.
+- class: content of a paper
+- source: Wilson 1851, p. 144.
+- type: H
+- quote: "Cavendish's so-called third interpolation, or rather postscript, which is in his own handwriting, was a temperate and altogether unpolemical criticism of Lavoisier's anti-phlogiston doctrines".
+- translation: none.
+- edition opened: b28037108, leaf n165, IMG.
+- note: Wilson cites no page of the manuscript. The Royal Society manuscript was not opened.
+
+### L-C6-13
+- claim: In 1785 Cavendish uses "dephlogisticated air is only water deprived of phlogiston" as a premise.
+- class: quote
+- source: Cavendish 1785, p. 379.
+- type: D
+- quote: "But as dephlogisticated air is only water deprived of phlogiston, it is plain, that adding dephlogisticated air to a body, is equivalent to depriving it of phlogiston, and adding water to it".
+- translation: none.
+- edition opened: jstor-106766, leaves 7 to 8, IMG.
+- note: none.
+
+### L-C6-14
+- claim: Cavendish writes that, in Lavoisier's system, water consists of inflammable air united to dephlogisticated air, and that he keeps phlogiston because it explains all phenomena at least as well.
+- class: quote
+- source: Cavendish 1784, pp. 150 and 152.
+- type: D
+- quote: "According to this hypothesis, we must suppose, that water consists of inflammable air united to dephlogisticated air" and "as the commonly received principle of phlogiston explains all phenomena, at least as well as Mr. Lavoisier's, I have adhered to that."
+- translation: none.
+- edition opened: jstor-106582, leaves 32 to 34, OCR.
+- note: this is the passage that Wilson calls the third interpolation (L-C6-12).
+
+### L-C6-15
+- claim: The manuscript records "About 135 of water were caught" in a run dated by a Sunday in July.
+- class: act, quote
+- source: Cavendish's note-book MS p. 127, in Harcourt 1840, Appendix, lithograph.
+- type: D
+- quote: "About 135 of water were caught besides some which was lost by accident ... The water said to be caught had no tast nor smell it was evap. to dryness in glass cup without leaving any sensible quantity of sediment it gave no pungent smell on evap."
+- translation: none.
+- edition opened: reportofbritisha39brit, leaf n108, IMG.
+- note: the year is not on the page; Harcourt dates it "a Sunday in the latter part of July" 1781 (type H on the year).
+
+### L-C6-16
+- claim: A memorandum in Blagden's hand in the Chatsworth papers quotes Crell's Annals of May 1784 and carries the date "Thursday morning Mar. 10".
+- class: date
+- source: Thorpe 1921, Scientific Papers vol. 2, notes to "Experiments on Air" (page about 32, inferred).
+- type: D (the memorandum), H (Thorpe's reading)
+- quote: "Thursday morning Mar. 10."
+- translation: none.
+- edition opened: scientificpaper00cavegoog, OCR; the page image was not opened.
+- note: only 1785 has 10 March on a Thursday between 1781 and 1786. The year is my inference.
+
+## 12. EPISODE PROPOSALS, NOT FOUND, NOT REACHED, SITES AND TOOLS
+
+### Episode proposals
+1. "The fourth row of a table" (situation: 15 Jan. 1784, paper read, L-C6-2; work: 1784 pp. 127 to 129, the table and the 135 grains; consequence: the identification of p. 137, L-C6-7). Use the printed table and the note-book page MS p. 119 (F11).
+2. "Three authors, one experiment" (situation: summer 1781, Cavendish tells Priestley, L-C6-4; work: 1784 pp. 126 to 135; consequence: 24 June 1783, Lavoisier repeats with Blagden present, Wilson p. 143, and the sentence of p. 134, L-C6-5). Use only the dated acts; the motive of any person is not in a document here.
+3. "The date on the offprints" (situation: 15 Jan. 1784; work: 1784 pp. 119 to 153; consequence: 22 Feb. 1785 letter to Mongez, L-C6-9). Small; it shows a date error in print that the author corrected in writing.
+
+### Not found
+- Royal Society Journal Book: not searched (closed by the task); the one abstract that I quote comes from Harcourt p. 44.
+- Rayleigh and Ramsay citations of the 1785 residue: not searched; I do not say what the 1785 bubble is.
+- Macquer, Bucquet, Black, Landriani, Marsilio, de Saussure, Blagden in the three papers: not found in the OCR.
+- A dated manuscript of the passages a, b, c, d of section 7: not found (the Royal Society manuscript was not opened).
+
+### Not reached, with the reason
+- Wilson 1851, the full water controversy (about 2200 hits for the words Watt, Lavoisier, Blagden and dephlogisticated air): not read beyond pp. 142 to 146 and p. 428; reason: the book is a polemic of about 500 pages and the task asks for the dates and the editors; the pages that I read give the dates in section 10.
+- Harcourt lithograph MS pp. 212 onward, and MS pp. 128 to 133 in detail: not opened (the second comparison pair of p. 139 is therefore not matched; F16).
+- Thorpe pages: the page numbers of the Thorpe passages come from the OCR page-number lines (not opened as images).
+- 1783 paper: one block per page not written (section 4), the 1783 numbers that the chapter uses are checked.
+- 1785 p. 377 first-experiment soap-lees quantity and the fractions on pp. 382 to 383 other than 1/120: not re-zoomed.
+- The mass of the two airs in the 135-grain experiment: not computed (needs the densities of 1766, by reference to the chapter 5 report).
+
+### Sites and tools
+archive.org (`jstor-106483`, `jstor-106582`, `jstor-106766`, `reportofbritisha39brit`, `b28037108`, `scientificpaper00cavegoog`); PyMuPDF for page renders; djvu.xml word coordinates for 600 dpi zooms; PIL for crops; Python `fractions` and `datetime` in three scripts; PowerShell, because the Bash tool refused commands in the middle of this work.
+
+STATUS: COMPLETE
+
+
+## REPORT 11.2 Watt, "Thoughts on the constituent Parts of Water" (Phil. Trans. 74, 1784, pp. 329-353) and the Sequel; Muirhead's Correspondence (1846) and Life (1858); Priestley, Phil. Trans. 73; Blagden in Crell 1786 (file `ch06-watt.md`)
+
+STATUS: COMPLETE (every source read, or listed in section 11 as not found or read in part; OCR-only passages are labelled OCR)
+
+# ch06-watt.md — S6b report of agent `s6-watt` (chapter 6, "Water is not an element")
+
+No chapter text. Working record. Labels: IMG, OCR, REC, NO, SEC (legend in BRIEF-common.md). Types: D, R, H.
+The print of Watt's paper numbers its paragraphs 1 to 19 (printed "1." to "19."; the numbers of paragraphs 11 and 18 are not in the OCR text and not checked on the image). This report uses "para N" for the printed paragraph number and "Bn" only for rows of the step table, which follow the paragraphs. Page numbers are the print's own page numbers (PT 74).
+Words are printed as in the source ("dephlogisticated air", "inflammable air", "phlogiston"). No modern name is used inside a quote.
+
+## 0. Sources opened (one line each)
+
+| Source | Item | Edition | Label |
+|---|---|---|---|
+| Watt, "Thoughts on the constituent Parts of Water and of Dephlogisticated Air", Phil. Trans. 74 (for 1784), pp. 329-353 | `jstor-106594`; pdf page N = print page minus 327 (zero-indexed page = print page minus 328); all 25 pages read on the image | first printing | IMG |
+| Watt, "Sequel to the Thoughts ...", Phil. Trans. 74, pp. 354-357 | `jstor-106595`; all 4 pages read on the image | first printing | IMG |
+| Priestley, "Experiments relating to Phlogiston, and the seeming Conversion of Water into Air", Phil. Trans. 73 (for 1783), pp. 398-434 | `jstor-106498`; pdf page = print page minus 396 (p.398 = pdf page 2); the OCR was read in full, the pages p.398, 416, 424-427, 434 on the image | first printing | OCR in full; IMG for the pages named |
+| Muirhead (ed.), Correspondence of the late James Watt on his Discovery of the Theory of the Composition of Water (London 1846) | `correspondenceof00wattrich`; leaf = page + 142 for the Arabic pages (tested: p.18 = leaf 160, p.19 = 161, p.39 = 181, p.61 = 203); OCR of the whole book read; the pages quoted below read on the image | reprint (1846, Muirhead; the originals are said to be with James Watt junior) | OCR in full; IMG for the pages named |
+| Muirhead, The Life of James Watt (London 1858) | `lifejameswattwi01muirgoog`; leaf n = print page + 28 (p.322 = n350, p.328 = n356, p.329 = n357); OCR text of pp.317-337 searched; IMG for pp.322, 328, 329 | 1858 edition (narration, type H) | OCR; IMG for the pages named |
+| Blagden, "Vom Hrn. Dr. Blagden in London", Crell, Chemische Annalen 1786, Erster Band, pp.58-61 | BSB digital `bsb10072261` (image id = print page + 8); the other 1786 scan on archive.org (`bub_gb_PKY5AAAAcAAJ`, Zweyter Band) does not hold it | first printing | IMG |
+
+---
+
+## 1. WATT, PT 74 (1784) pp. 329-353 (the Letter to De Luc)
+
+### 1.1 Dates, copied from the page (IMG)
+
+| Item | Words printed | Page | Label |
+|---|---|---|---|
+| Title | "XXV. Thoughts on the constituent Parts of Water and of Dephlogisticated Air; with an Account of some Experiments on that Subject. In a Letter from Mr. James Watt, Engineer, to Mr. De Luc, F. R. S." | p.329 | IMG |
+| Date read | "Read April 29, 1784." | p.329 | IMG |
+| Date line | "Birmingham, November 26, 1784." | p.329 | IMG |
+| Letter to Priestley | "a letter addressed to him, dated April 26, 1783*" | p.330 | IMG |
+| Reading of that letter | footnote p.330: "The letter, therefore, was reserved until the 22d of April last; when, at the author's request, it was read before the Society." | p.330 fn | IMG |
+| Last page and signature | signed "JAMES WATT" | p.353 | IMG |
+| Sequel title | "XXVI. Sequel to the Thoughts on the constituent Parts of Water and Dephlogisticated Air. In a Subsequent Letter from Mr. James Watt, Engineer, to Mr. De Luc, F. R. S." "Read May 6, 1784." "Birmingham, April 30, 1784." | p.354 | IMG |
+| Sequel, first words | "On re-considering the subject of my letter to you of the 26th of November last" | p.354 | IMG |
+
+What the print itself proves on the date line:
+- The date line "November 26, 1784" is after the date read "April 29, 1784". A letter cannot be read before it is written. The print has an internal contradiction.
+- The sequel of 30 April 1784 (printed in the same volume) calls the letter "my letter to you of the 26th of November last". "Last" on 30 April 1784 means the November before, that is 1783. The print therefore supports 26 Nov 1783 for the letter.
+- The print does not say that "1784" is a misprint. The correction is in Muirhead 1846 (Appendix I heading and note, and the footnote on p.70; see section 2).
+- Text date of the volume: PT 74 is "for 1784" (volume title). Year of printing of the volume: not tested here (not on the pages read).
+
+### 1.2 The Letter as a letter (IMG)
+
+- Opening (p.329): "In compliance with your desire, I send you an account of the hypothesis I have ventured to form on the probable causes of the production of water from the deflagration of a mixture of dephlogisticated and inflammable airs, in some of our friend Dr. Priestley's experiments."
+- Watt is reluctant to publish "in their present indigested state, and without having been able to bring them to the test of such experiments as would confirm or refute them" (p.329).
+- Origin (pp.329-330): he first thought of it "in endeavouring to account for an experiment of Dr. Priestley's, wherein water appeared to be converted into air; and I communicated my sentiments in a letter addressed to him, dated April 26, 1783*, with a request that he would do me the honour to lay them before the Royal Society." He delayed because Priestley found the conversion "was not a real transmutation, but an exchange of the elastic fluid for the liquid".
+- Footnote p.330 (words of the editor, not marked as Watt's): Priestley "received at London; and, after shewing it to several Members of the Royal Society, he delivered it to Sir Joseph Banks ... The letter, therefore, was reserved until the 22d of April last; when, at the author's request, it was read before the Society. It has been judged unnecessary to print that letter, as the essential parts of it are repeated, almost verbatim, in this letter to M. De Luc; but, to authenticate the date of the author's ideas, the parts of it which are contained in the present letter are marked with double commas."
+- Closing (p.353): thanks to Priestley "who has given me every information and assistance in his power"; signature "JAMES WATT". Closing footnote: "On the whole, this question seems to involve so many difficulties, that it cannot be cleared up without many new experiments."
+- Request to De Luc in the sequel (p.357): "As I am informed that you have done me the honour to communicate my former letter on this subject to the Royal Society, I shall be obliged to you to do me the same favour in respect to the present letter."
+- Test of "the parts marked with double commas are from 26 April 1783": this is the print's own statement (D for the editor's claim, 1784). The pages show that: the hypothesis sentence (p.333) is inside double commas; the Priestley deflagration account (pp.331-332) is inside double commas; the footnote on Cavendish (p.332) and the paragraph "I am obliged to your friendship for the account of the experiments which have been lately made at Paris" (pp.332-333) are NOT inside double commas (see 1.5).
+
+### 1.3 The hypothesis sentence: A:Watt:P2.R1 (IMG, p.333)
+
+Printed in italics, inside double commas (from the letter of 26 April 1783 by the print's own mark):
+
+"*Are we not then authorised to conclude, that water is composed of dephlogisticated air and phlogiston, deprived of part of their latent or elementary heat; that dephlogisticated or pure air is composed of water deprived of its phlogiston, and united to elementary heat and light; and that the latter are contained in it in a latent state, so as not to be sensible to the thermometer or to the eye; and if light be only a modification of heat, or a circumstance attending it, or a component part of the inflammable air, then pure or dephlogisticated air is composed of water deprived of its phlogiston and united to elementary heat?*"
+
+- Every word compared with the image. Verdict: **confirmed IMG**. The words "authorised" (not "authorized") and "latent or elementary heat" are as printed.
+- Form: a question ("Are we not then authorised to conclude"). It is a conclusion drawn from the preceding statement: "water, light, and heat, are all the products" unless some other matter "escapes our senses".
+- Same words in other documents (reprint, Muirhead 1846): Watt to Black, 21 April 1783 (p.18-20): "Are we not then authorized to conclude, that water is composed of dephlogisticated and inflammable air, or phlogiston, deprived of part of their latent heat; and that dephlogisticated, or pure air, is composed of water deprived of its phlogiston, and united to heat and light; and if light be only a modification of heat, or a component part of phlogiston, then pure air consists of water deprived of its phlogiston and of latent heat?" (IMG pp.19-20). Differences from the print: "authorized"; "dephlogisticated and inflammable air, or phlogiston"; "latent heat" (the words "or elementary" are absent); "united to heat and light" (not "elementary heat"); "of its phlogiston and of latent heat" at the end. The Black letter is the earliest dated document with this form of the sentence.
+- Also in Muirhead pp. xlviii-l (Introductory Remarks, from the press copy of the letter to Priestley; OCR only, not opened on the image).
+- Words of "phlogiston": in this sentence "phlogiston" stands beside "inflammable air" (p.330-331: "this inflammable air ... is either wholly pure phlogiston", Priestley's words; see 1.7).
+
+### 1.4 The argument in steps, with pages (Rule B, model of the time)
+
+| Step | Page | Premise (whose) | Number | Assumption | Gap |
+|---|---|---|---|---|---|
+| B1 (opening, before para 1) | 329-330 | Priestley's experiment that seemed to turn water into air needs an explanation | none | Priestley's account is right | none printed; the explanation is a hypothesis, "in their present indigested state" (p.329) |
+| B2 (para 1) | 330-331 | Inflammable air is "either wholly pure phlogiston, or at least that it contains no apparent mixture of any other matter" (Priestley's words, p.330). From Priestley's reduction of calces of metals: "out of 101 ounce measures ... 99 ounce measures were absorbed ... only two ounce measures remained" (Priestley's measurement, p.330) | 101 to 2; 99 absorbed | The residue of 2 is an impurity; the calx took up phlogiston; there is one kind of phlogiston in all bodies | Volumes only, no weight of the metal; Watt's own view in a parenthesis: it "contains a small quantity of water and much elementary heat" (p.330). That parenthesis conflicts with "wholly pure phlogiston" unless the water and heat are counted apart |
+| B3 (para 2) | 331-333 | Priestley's deflagration: dry dephlogisticated and inflammable air fired by the electric spark in a closed glass vessel leave water "exactly, or very nearly, equal in weight to the airs employed" (inside double commas) and the vessel fills to within a tiny fraction of its contents (the fraction is 1/200 on the image at 4 times; Muirhead p.19 prints 1/200) | 1/200 residue; no weights or volumes of the airs are printed | The residue is phlogisticated air as an impurity; the water is not absorbed from the vessel | No weights, no volumes of the two airs, no statement of the proportion of the two airs in the paragraph; Watt did not weigh them |
+| B3a (end of para 2, after the closing double commas) | 332-333 | The Paris report (not inside double commas): "the deflagration or union of dephlogisticated and inflammable air, by means of ignition, produces a quantity of water equal in weight to the airs; and that the water, thus produced, appeared, by every test, to be pure water" | none | The report came by De Luc ("I am obliged to your friendship") | Watt: "As I am not furnished with any particulars of the manner of making the experiment, I can make no observations on it". No name of Lavoisier or Laplace on these two pages |
+| B4 (para 3) | 333 | Products are "water, light, and heat" (no other fixed matter) | none | No other matter "escapes our senses" | stated as a condition, not tested |
+| B5 (para 3) | 333 | **Hypothesis** (sentence in 1.3) | none | "latent or elementary heat" is a substance that the airs hold and water holds less of; light is "a modification of heat" or "a component part of the inflammable air" | The proportion of the two airs is not used; no equation; heat is not measured |
+| B6 (para 4) | 334-335 | Water without phlogiston is "dephlogisticated water", in De Luc's word "humor": it attracts phlogiston; it unites only if first made red-hot; iron filings with mercurius calcinatus per se give "fixed air" (Priestley's trial); fixed air holds more phlogiston than phlogisticated air (Watt's opinion) | none | as stated | opinion without a measurement |
+| B7 (para 5) | 335 | His old opinion that air is a modification of water, from the latent heat of steam being less at a greater pressure: "I now abandon this opinion in so far as relates to the change of water into air" | none | link to chapter 4 (latent heat; Black) | none |
+| B8 (paras 6-14) | 336-345 | Test of the claim that nitrous acid does not enter dephlogisticated air: Priestley's nitre (2 oz = 960 grains gave 787 ounce measures of dephlogisticated air); Watt's own experiments with mercury and nitrous acid, with cubic nitre, with spirit of nitre (numbers in 1.6) | see 1.6 | Kirwan's equivalence of the acid | Watt's own measures concern nitrous acid, not the proportions of water; the density used to turn 50 ounce measures into 34 grains is not printed in the paper (it is in the letter of 1 Dec 1783, Muirhead p.37: specific gravity 1/700 of water) |
+| B9 (paras 15-16) | 346-347 | General reasoning against acid-based and earth-based theories of air; Scheele's view (heat = dephlogisticated air + phlogiston) "must fall to the ground"; "since we know, from the late experiments, that water is a composition of air, or more properly, humor and phlogiston" | none | as above | "we know" rests on B3 |
+| B10 (para 16) | 347-349 | Proposed test: fire the two airs in a vessel in water of known heat; take off the latent heat of steam; it "may be made more compleatly by means of the excellent apparatus which Messrs. Lavoisier and De la Place have contrived for similar purposes" | the figures of the ice-calorimeter (68,634 oz of ice; 135 degrees; see 1.6) are Lavoisier and Laplace's, quoted | 135 degrees of heat to melt ice, "by Fahrenheit's scale" (their value) | a proposal, no result |
+| B11 (paras 17-19) | 349-351 | Dephlogisticated air unites with about twice its bulk of inflammable air (Priestley); inflammable air weighs 1/9,6 of an equal bulk of dephlogisticated air (the owner is not named on the page), so for double the bulk 1/4,8. One ounce (576 grains) of dephlogisticated air "will require 120 grains of inflammable air, or phlogiston"; the heat is 9265 degrees. Charcoal: 3,3167 oz of dephlogisticated air gives 3,6715 oz of fixed air; "61,5 grains of phlogiston"; heat 3988 degrees | see 1.6 | dephlogisticated air and inflammable air weigh as stated; charcoal adds phlogiston | 2/3 of the charcoal of Lavoisier and Laplace is "unaccounted for" (Watt asks); the ratio is a guess ("may be a little more than 1/8") |
+| B12 (end of para 19, after the footnote; unnumbered paragraphs) | 352-353 | Is the heat in the dephlogisticated air or the inflammable air? Inflammable air "ten times the bulk of dephlogisticated air"; steam of boiling water with latent and sensible heat "only 1100°, reckoning from 60°" is "more than twice the bulk of an equal weight of dephlogisticated air" (from Black's and Watt's experiments) | 1100; 60; 10 times | Black's latent-heat data | closing footnote: "cannot be cleared up without many new experiments" |
+
+### 1.5 Does Watt measure anything himself? (all numbers, with owner)
+
+Watt reports no measurement of the proportions by which the two airs unite, and none of the weight of the water produced. The two statements he uses ("twice its bulk", "water equal in weight to the airs") are Priestley's and the Paris report's.
+
+Statement tested after reading all pages (the agent read all 25 pages on the image). Watt's own measurements are all on nitrous acid and nitre (B8).
+
+| Number | Owner | Page | Label |
+|---|---|---|---|
+| 101 ounce measures reduced to 2; 99 absorbed | Priestley | p.330 | IMG |
+| residue "1/200" of the vessel | Priestley (inside double commas) | p.332 | IMG (4 times crop); Muirhead p.19 gives 1/200 |
+| 2 oz = 960 grains of nitre gave 787 (damaged digit on p.336; the middle digit is read from Muirhead p.31, OCR) ounce measures of dephlogisticated air | Priestley | p.336 | IMG + OCR (digit) |
+| 2 drams = 120 grains of nitre; acid recovered | Watt | pp.336-345 | IMG |
+| 240 grains of mercury with 480 grains of nitrous acid; 16 ounce measures of nitrous air; about 36 ounce measures of dephlogisticated air; 218 grains of mercury revived (22 grains as sublimate) | Watt | B8 (section 9-10 of the paper) | IMG |
+| proportion 352 : 120 :: 1395 : 475 ("excepting only five grains") | Watt (computed) | B8 | IMG; computed 475.57 (FLAG-free: printed 475, rounding) |
+| cubic nitre, 30 ounce measures | Watt | B8 | IMG |
+| 1 ounce = 480 grains of nitre; 50 ounce measures; 105 grains of spirit of nitre hold the acid of 60 grains of nitre; the 10 grains hold the acid of 5,7 grains of nitre, "two grains" of real acid (Kirwan's equivalence); "34 grains weight of dephlogisticated air produced, and only two grains of real acid missing" | Watt (acid equivalence: Kirwan) | B8 (section 12) | IMG |
+| 68,634 oz of ice per Paris ounce (= 576 Parisian grains) of dephlogisticated air burnt with phosphorus; x 135 degrees = 9265,590; 29,547 oz of ice x 135 = 3988,845; nitre ounce with sulphur 32 oz of ice; expected 34,317; 12 oz ice; 0,1507 oz of charcoal; 14,773 oz of ice; 3,3167 oz and 3,6715 oz | Lavoisier and Laplace (quoted by Watt) | pp.347-351 | IMG |
+| "twice its bulk" | Priestley | p.349 | IMG |
+| 1/9,6 and 1/4,8 | owner not named on the page | p.349 | IMG |
+| 576 grains; 120 grains; 9265 degrees | Watt (computed from the above) | p.350 | IMG |
+| 61,5 grains of phlogiston; 3988 degrees | Watt (computed) | p.351 | IMG; computed 61.62 (script, FLAG) |
+| 1100 degrees from 60; "ten times the bulk" | Watt, "from ... Black's ... experiments" | pp.352-353 | IMG |
+
+### 1.6 Recomputation (script `code/ch06/step6-checks/watt/watt_numbers.py`; last line PASS)
+
+| Item | Printed | Computed | Result |
+|---|---|---|---|
+| 68.634 x 135 | 9265,590 | 9265.590 | ok |
+| 29.547 x 135 | 3988,845 | 3988.845 | ok |
+| half of 68.634 | 34,317 | 34.317 | ok |
+| 576 / 4.8 | 120 | 120 | ok |
+| 29.547 / 2 | 14,773 | 14.7735 | ok (rounding) |
+| 3.6715 - 3.3167 | 0,3548 (p.351, IMG on the OCR line; "about 1/3 of an ounce" and "about 2/3 of an ounce ... unaccounted for") | 0.3548 oz | ok |
+| 0.3548 / 3.3167 x 576 | 61,5 grains | 61.617 grains | **FLAG** (0.117 grain) |
+| 120 x 1395 / 352 | 475 | 475.57 | ok (rounding down) |
+| 10 x 60 / 105 | 5,7 | 5.714 | ok |
+| 50 ounce measures at 1/700 of water (Muirhead p.37), 480 grains of water per ounce measure | 34 grains | 34.29 | ok (see script) |
+
+### 1.7 What Watt says inflammable air is (for the three-column table of section 8)
+
+- p.330 (Priestley's words, adopted): inflammable air "is either wholly pure phlogiston, or at least that it contains no apparent mixture of any other matter".
+- p.330 (Watt, parenthesis): "contains a small quantity of water and much elementary heat".
+- p.331 footnote: Kirwan "had proved, by very ingenious deductions from other facts, that inflammable air was, in all probability, the real phlogiston, in an aerial form".
+- p.331 italic conclusion (Priestley's): "it was reasonable to conclude, that inflammable air must be the pure phlogiston".
+- p.350: "120 grains of inflammable air, or phlogiston" (the two terms joined by "or").
+- p.352: inflammable air "ten times the bulk of dephlogisticated air".
+- Muirhead p.21 (letter of 22 Apr 1783 to Hamilton): "Pure inflammable air is phlogiston itself."
+
+### 1.8 Persons named in the paper, what Watt says, class
+
+| Person | Where | What Watt says | Class |
+|---|---|---|---|
+| Priestley | pp.329, 330-333, 334 (iron filings and mercurius calcinatus per se), 336 (nitre), 349, 353 | his experiments are the premises; acknowledgment at the end | Use of work; also a personal tie documented in Muirhead (lives agent decides) |
+| Cavendish | p.332 footnote only (paper); p.356 footnote (sequel) | p.332: "I believe that Mr. Cavendish was the first who discovered that the combustion of dephlogisticated and inflammable air produced moisture on the sides of the glass in which they were fired." p.356: "You have informed me, that Mr. Cavendish has also observed this fact; and that he has mentioned it in a paper lately read before the Royal Society; but I had observed the fact previous to my knowledge of his paper." | Judgement in print (Watt names Cavendish; Cavendish's answer not in this document). The sequel footnote is about the weakness of the affinity of nitrous acid with alkalies, not about the composition of water |
+| Lavoisier and "De la Place" | p.347 (named together); pp.332-333 (the Paris experiments, no names) | "the excellent apparatus which Messrs. Lavoisier and De la Place have contrived for similar purposes" | Use of work (their figures) |
+| Black | p.352 | the latent heat of steam, "Black's and Watt's own experiments" | Use of work (cited) |
+| De Luc | pp.329 (addressee), 334-335, 357 | his word "humor" for dephlogisticated water; "I am obliged to your friendship" for the account of Paris | Tie by letters (documented in Muirhead) |
+| Kirwan | p.331 footnote (on para 2: "Previous to Dr. Priestley's making these experiments, M. Kirwan had proved, by very ingenious deductions from other facts, that inflammable air was, in all probability, the real phlogiston, in an aerial form"); p.351 (para 19: "the quantity of phlogiston in which has been accurately determined by Mr. Kirwan"); B8 (acid equivalent) | proof that inflammable air is the real phlogiston; the equivalence of acid | Use of work |
+| Scheele | pp.337 (para 7), 344 (para 13), 347 (para 15, hypothesis on heat) | manganese in acid of phosphorus; his hypothesis "must fall to the ground" | Judgement in print |
+| Macquer, Warltire | not named in Watt's paper (pages searched on the OCR and read on the image) | — | not found in Watt's paper |
+
+Sentences on what Watt knew of Cavendish's or Lavoisier's experiments: the p.332 footnote (Cavendish), the Paris paragraph pp.332-333 ("the account of the experiments which have been lately made at Paris ... with large quantities of these two kinds of air"; source: De Luc, "your friendship"; date: not printed). No sentence states from whom or when Watt learned of Cavendish's experiment on the deflagration, in either letter. The sequel p.356 gives only the source (De Luc) and the order (his own observation "previous to my knowledge of his paper").
+
+### 1.9 The sequel (PT 74 pp.354-357, IMG)
+
+- Title, date and reading: see 1.1. It adds cautions for repeaters of the nitre experiments, and states (p.357) that the experiments are not "full proofs" that "no acid enters into the composition of dephlogisticated air; though they give great probability".
+- It mentions Cavendish's paper once (p.356 footnote, words in 1.8). The usual account that "Watt added a note after he saw Cavendish's paper" is supported for that footnote only, and on a different fact (nitrous acid and alkalies). It does not mention the paper in connection with the composition of water.
+- It does not name Lavoisier.
+
+### 1.10 Verdicts on step-5 row A:Watt:P2.R1 and priority case 13 dates
+
+| Item | Step-5 claim | Verdict |
+|---|---|---|
+| Quoted sentence (p.333) | "water is composed of dephlogisticated air and phlogiston, deprived of part of their latent or elementary heat" | **confirmed IMG** (exact words in 1.3) |
+| "no measurement of his own on the proportions" | gap | **confirmed**: all proportions are Priestley's or the Paris report's; Watt's own numbers are on nitrous acid (1.5) |
+| "phlogiston stands for inflammable air" | gap | **confirmed with a qualification**: the print uses "phlogiston" and "inflammable air" as two names ("120 grains of inflammable air, or phlogiston", p.350) and in the hypothesis sentence "dephlogisticated air and phlogiston" (p.333) |
+| Letter to Priestley of 26 April 1783 | date | **confirmed IMG** that the print says "dated April 26, 1783" (p.330). The print does not give the full letter. In Muirhead 1846 the extract of 26 April 1783 on p.21 is addressed to De Luc (IMG); the editor's note on p.21 says the letter to Priestley is "dated 26th April 1783"; Banks wrote on 23 April 1784 "April 21, 1783" for the letter read (Muirhead p.57, see section 2) |
+| Letter to De Luc "26 Nov (1783)" | date | **differs in the print** ("November 26, 1784", IMG p.329); **confirmed for 1783** by the sequel p.354 ("my letter to you of the 26th of November last", IMG) and by Muirhead's footnote p.70 and Watt's letter to Banks of 17 April 1784 (p.56, "my letter of 26th November to Mr. De Luc") |
+| "read 29 April 1784", PT 74 p.329 | date | **confirmed IMG** ("Read April 29, 1784." on p.329). The reading of the letter to Priestley is stated on p.330 footnote as "the 22d of April last" (IMG); Banks 23 April 1784: "was read to the Royal Society last night" (Muirhead p.57) |
+| First page of the paper | 329 | confirmed IMG |
+| Last page of the paper | 353 | confirmed IMG (signature "JAMES WATT" p.353) |
+| Sequel | pages 354-357 | confirmed IMG; read 6 May 1784; dated 30 April 1784 |
+
+
+### 1.11 Which passages carry the double commas (the print's own mark of the text of 26 April 1783)
+
+Read on the image: para 2 (pp.331-332), para 3 (p.333), para 4 (p.334, with two insertions outside the marks), para 6 (first sentences, p.336). Read on the OCR only (not compared with the image): para 5 (p.335, whole paragraph, ends "as I think that may be accounted for on better principles."), para 13 (first sentence, p.344), para 14 (first sentence, pp.344-345; and a few clauses), para 19 / p.352 (the clause "the general rule is not ... heat they contain" and "from some experiments of my friend Dr. Black's, and some of my own, that the steam of boiling water, whose latent and sensible heat are only 1100°, reckoning from 60°, or temperate, is more than twice the bulk of an equal weight of dephlogisticated air"; the OCR reads one word of the first clause badly, so it is not quoted here).
+Not inside the marks (OCR and image of the first pages): the footnote on Cavendish (p.332); the Paris paragraph (pp.332-333); the passage on Priestley's nitre experiment from "Dr. Priestley has lately made some experiments" (p.336) to the end of para 6 and the whole of paras 7-12, 15-17 and 18-19 except the clauses above; the sequel.
+Two details on the image (p.334, p.336), each a test of the marking:
+- Para 4 (p.334, IMG): `"It appears, that dephlogisticated water," or, which may be a better name for the basis of water and air, the element you call *humor*, "has a more powerful attraction for phlogiston ...` The words "or, which may be a better name ... the element you call *humor*" are outside the double commas. The word "humor" (De Luc's word, addressed to him: "you call") is therefore marked as not in the text of April 1783 in para 4.
+- Para 6 (p.336, IMG): inside the double commas: "... a stronger attraction for that substance than *humor* has; they should, therefore, dephlogisticate the water" [commas close] "or fixed air, and the *humor* thus set free should unite to the matter of fire and light and become pure air." The word "humor" in italics stands inside the marks in the first clause. The print marks it as of April 1783, while para 4 marks it as an insertion. Both marks are in the same print. This is a fact about the marking; the page gives no reason.
+- Para 6 (p.336): Priestley's nitre test is told as "he obtained from the nitre in one experiment 7?7, and in another experiment 800 ounce measures of dephlogisticated air" ("7?7": the middle digit is not readable on the image; 787 is the value in Watt to De Luc of 26 June 1783, Muirhead p.31, OCR). Watt then states that he examined a portion of the receiving water that Priestley "was so kind as to send me" and found "the acid belonging to 2 drams = 120 grains of nitre" (p.337).
+
+Consequence for dates (print only): the passage on Priestley's nitre experiment and Watt's own work on nitrous acid (paras 6-12) is not marked as of 26 April 1783. The print does not give its date. Muirhead p.31 gives Priestley's 787 in a letter of 26 June 1783; Muirhead pp.32-38 give Watt's nitre experiment in letters of 26 Nov and 1 Dec 1783.
+
+
+---
+
+## 2. MUIRHEAD (ed.), Correspondence of the late James Watt ... (London 1846), reprint
+
+Contents (OCR of the whole book; contents pages checked): Letter of James Watt junior of 5 Feb 1846 (pp. i-xv); Introductory Remarks (pp. xvii-cxxii, editor's argument, type H); Summary of the History (pp. cxxiii-cxxvii, type H); Extracts from Mr. Watt's Correspondence (pp. 3-70, letters and parts of letters, type D as reprinted in 1846); Blagden to Crell, translation (pp. 71-74); Appendix I to IX (I Watt's paper, p.77; II the sequel, p.106; III Cavendish, p.111; IV Meusnier and Lavoisier, p.151; V Lavoisier, p.171; VI Monge, p.205; VII Arago, extract, p.221; VIII Brougham, p.242; IX Comptes rendus, p.260).
+Who holds the originals: Watt junior's letter (pp. i-xv, OCR) says that press copies of the letter to Priestley of 26 April 1783 and of the letter to De Luc of 26 November 1783 exist, "tied up together" with the letters of Watt's correspondents, in his keeping; the editor says he collated the originals with the copies. No original was seen by the agent. All Muirhead texts are type D only as printed in 1846 (a reprint, extracts with omissions marked by asterisks); the editor's notes and bracketed summaries are type H.
+Appendix I reprints Watt's paper with the date "Birmingham, November 26, 1783" and a note: "Reprinted from the Philosophical Transactions, vol. lxxiv. for 1784, p. 329 to 353; the erroneous date of 1784 being now corrected to 1783" (OCR; the leaf was not opened on the image).
+The Encyclopaedia Britannica note quoted in the Introductory Remarks: "26th November 1784 is evidently an error of the press" (OCR).
+
+### 2.1 Table of documents in date order (all documents of the Extracts, pp. 3-70, and the three added)
+
+Columns: date as printed; sender to recipient; place; page; content in one line; label. All entries are reprint (Muirhead 1846). IMG = page image of `correspondenceof00wattrich` compared; OCR = machine text only.
+
+| # | Date as printed | From to | Place | Page | Content | Label |
+|---|---|---|---|---|---|---|
+| 1 | 8 Dec 1782 | Priestley to Watt | (not read) | 3 | Priestley's experiments (page opened as leaf 145, not quoted) | OCR |
+| 2 | 13 Dec 1782 | Watt to De Luc | Birmingham | 4 | air a modification of water; "one element dismissed from the list" | OCR |
+| 3 | 13 Dec 1782 | Watt to Black | Birmingham | 5 | the same opinion; latent heat of steam | OCR |
+| 4 | 26 Dec 1782 | Priestley to Watt | | 8 | experiments | OCR |
+| 5 | 3 Jan 1783 | Watt to Hamilton | | 8 | | OCR |
+| 6 | 30 Jan 1783 (printed "1763", a misprint of the print) | Black to Watt | Edinburgh | 9 | latent heat | OCR |
+| 7 | 31 Jan 1783 | De Luc to Watt | | 12 | "MM. Lavoisier et De La Place entr'autres sont en grand travail" (on heat) | OCR |
+| 8 | 3 Feb 1783 | Watt to Black | | 13 | | OCR |
+| 9 | 3 Feb 1783 | Watt to De Luc | | 14 | | OCR |
+| 10 | 13 Feb 1783 | Black to Watt | Edinburgh | 15 | | OCR |
+| 11 | 18 Feb 1783 | Watt to Hamilton | | 16 | | OCR |
+| 12 | March 1783 | Priestley (note) | | 17 | dry dephlogisticated and inflammable air fired by the electric spark in a closed glass vessel: water on the sides "equal in weight to the air employed" (this quotation is also in the Summary p.cxxiv-cxxv) | OCR |
+| 13 | 26 Mar 1783 | Watt to Hamilton | | 17 | mentions Priestley's experiment as new to him | OCR |
+| 14 | 11 Apr 1783 | Watt to De Luc | | 17 | | OCR |
+| 15 | 21 Apr 1783 | Watt to Black | | 18-20 | states the hypothesis "Are we not then authorized to conclude ..." (quote in 1.3); asks that his letter to Priestley be read at the Royal Society | IMG |
+| 16 | 22 Apr 1783 | Watt to Hamilton | Birmingham | 20-21 | "Facts" and "Deductions": "Pure inflammable air is phlogiston itself."; "Dephlogisticated air is water deprived of its phlogiston, and united to latent heat."; "Water is dephlogisticated air deprived of part of its latent heat, and united to a large dose of phlogiston." | IMG |
+| 17 | 26 Apr 1783 | Watt to De Luc | Birmingham | 21-23 | five propositions (quote in 2.2); editor's note p.21: the letter to Priestley "dated 26th April 1783" was to be read with Priestley's paper | IMG |
+| 18 | 27 Apr 1783 | Watt to Smeaton | | 23 | "By the help of Dr. Priestley's experiments, I have attempted to demolish two of the most ancient elements (air and water) ..." (section 4) | IMG |
+| 19 | 28 Apr 1783 | Watt to Priestley, in London | Birmingham | 23 | sends "another copy" to be put "in the place of that formerly sent you"; "Dr. Withering has read it, and approves of it"; Keir "adheres to his former opinion, that some acid enters into the composition of air" | IMG |
+| 20 | 28 Apr 1783 | Watt to Fry | | 24-25 | the "receipt": "of pure air one part, of phlogiston, in a fluid form, two parts, by measure"; "the water, (equal in weight to the air)" | OCR |
+| 21 | 29 Apr 1783 | Priestley to Watt | London | 25-26 | an apparatus "that has utterly ruined your beautiful hypothesis" (the earthen retort in a glass receiver) | OCR |
+| 22 | 2 May 1783 | Watt to Priestley | Birmingham | 26-27 | "I deny that your experiment ruins my hypothesis. It is not founded on so brittle a basis as an earthen retort" | OCR |
+| 23 | 8 May 1783 | De Luc to Watt | Londres | 28 | | OCR |
+| 24 | 18 May 1783 | Watt to De Luc | | 29 | | OCR |
+| 25 | 23 June 1783 | Watt to Black | Birmingham | 30-31 | "I have withdrawn my paper from the Royal Society, on account of an ugly experiment the said Dr. Priestley tried at my desire"; "I have not given up my theory" | OCR |
+| 26 | 26 June 1783 | Watt to De Luc | Birmingham | 31 | Priestley's nitre: "787 ounce measures of dephlogisticated air from two ounces of nitre" | OCR |
+| 27 | 25 Sep 1783 | Watt to Black | Birmingham | 32 | De Luc at Birmingham; the Lavoisier-Laplace memoir on heat | OCR |
+| 28 | 26 Nov 1783 (printed "2Cth", a misprint of the print) | Watt to Kirwan | Birmingham | 32-34 | the nitre experiment; "34 oz. measures" of air (the editor and Watt on p.37: a mistake for 34 grains) | OCR |
+| 29 | 29 Nov 1783 | Kirwan to Watt | London | 34-35 | objections: "you infer that 2 grains of real acid afford 34 oz. measures of air, I do not understand" | IMG p.35 |
+| 30 | 30 Nov 1783 | Watt to De Luc | Birmingham | 35-36 | Lavoisier "having heard some imperfect account of the paper I wrote in the Spring, has run away with the idea" | IMG |
+| 31 | 1 Dec 1783 | Watt to Kirwan | Birmingham | 36-38 | 34 grains at "specific gravity of 1/700 of that of water" ("I have never weighed it"); "Mr. Lavoisier has read a memoir, opening a theory very similar to mine ... I cannot help suspecting he has heard of the theory I ventured to form on that subject, as I know that some notice of it was sent to France." | IMG |
+| 32 | 7 Dec 1783 | De Luc to Watt | Windsor | 38-39 | "J'ai reçu tout à la fois votre mémoire en deux paquets, et la lettre qui l'a suivi."; "si votre système n'est pas absolument la vérité, il en est bien près" | IMG p.38 |
+| 33 | 13 Dec 1783 | Kirwan to Watt | London | 39 | the Lavoisier remark (quote in 2.2); "A mistake of Mr. Kirwan's for June.-ED." | IMG |
+| 34 | 30 Dec 1783 | Watt to De Luc | Birmingham | 39-40 | | OCR |
+| 35 | 9 Feb 1784 | De Luc to Watt | Londres | 40-42 | Laplace's letter of "28me" (June), quote in 2.2 | IMG pp.41-42 |
+| 36 | 22 Feb 1784 | Watt to De Luc | Birmingham | 42 | "I must still differ from you in regard to Mr. Lavoisier's knowledge of my theory before he even made his experiments" (quote in 2.2) | IMG |
+| 37 | 1 Mar 1784 | De Luc to Watt | Londres | 42-43 | Cavendish "a fait lire un long mémoire à la Société Royale, où il traite à fond le sujet de la combustion des deux airs"; "En bref, on expose et prouve votre système, mot pour mot, et on ne dit rien de vous." | IMG p.43 |
+| 38 | begun 1 Mar, ended 4 Mar 1784 | De Luc to Watt | Londres | 44-47 | De Luc has read Cavendish's paper; copies Cavendish's billet; "le fond de votre système se trouve en propres termes, quoiqu'il y manque l'addition du FEU" | OCR |
+| 39 | 6 Mar 1784 | Watt to De Luc | Birmingham | 47-49 | "the plagiarism of Mr. C."; "I think his theory very different from mine"; "It is barely possible he may have heard nothing of my theory" | IMG p.48 |
+| 40 | 4 Apr 1784 | Watt to De Luc | Birmingham | 49-50 | Banks called and asked to have his letters on air read | OCR |
+| 41 | 10 Apr 1784 | De Luc to Watt | Londres | 50-51 | send the new edition of the letter of 26 Nov "en y mettant la même date" | OCR |
+| 42 | 12 Apr 1784 | Watt to De Luc | Birmingham | 51 | after Cavendish's paper was read and he was civilly requested to publish in the same channel | OCR |
+| 43 | 12 Apr 1784 | Watt to Banks | Birmingham | 52-53 | the account of his experiments "made last summer" is "contained in my letter to Mr. De Luc of November 26th"; reasons for withdrawing the letter to Priestley | OCR |
+| 44 | 15 Apr 1784 | Banks to Watt | Soho Square | 53-54 | "I wish to have both your letters appear in the next volume of the Philosophical Transactions" | OCR |
+| 45 | 17 Apr 1784 | Watt to De Luc | Birmingham | 54-55 | "have added some notes, and have made some alterations on the first and last page of the letter" | OCR |
+| 46 | 17 Apr 1784 | Watt to Banks | Birmingham | 56 | quote in 2.2 | IMG |
+| 47 | 23 Apr 1784 | Banks to Watt | Soho Square | 57 | "Your letter to Dr. Priestley of April 21, 1783, was read to the Royal Society last night." | IMG |
+| 48 | 2 May 1784 | Watt to Banks | Birmingham | 57-58 | sends the sequel | OCR |
+| 49 | 2 May 1784 | Watt to De Luc | Birmingham | 58 | the sequel is "hastily and badly composed" | OCR |
+| 50 | 5 May 1784 | Watt to Banks | Birmingham | 59 | an alteration in the postscript | OCR |
+| 51 | 11 May 1784 | Banks to Watt | Soho Square | 59-60 | "Your paper commenced reading to the Royal Society on Thursday se'nnight; and last Thursday the postscript was read." "Dr. Blagden, our new Secretary, who has undertaken that it shall be made before the papers are printed." | OCR |
+| 52 | 12 May 1784 | De Luc to Watt | Londres | 60 | "La lettre au Dr. Priestley fut lue pendant son séjour ici; et celle du 26. Novembre à moi, ainsi que votre addition, durent être lues Jeudi dernier." | OCR |
+| 53 | 14 May 1784 | Watt to De Luc | Birmingham | 60-61 | Banks "has behaved with great civility and kindness in the affair of the letters" | OCR |
+| 54 | 15 May 1784 | Watt to Fry | Birmingham | 61 | the complaint (quote in 2.2) | IMG |
+| 55 | 21 May 1784 | Watt to Banks | Birmingham | 62 | sends a paper on a test for acids and alkalies (bracketed summary by the editor) | OCR |
+| 56 | 25 May 1784 | Blagden to Watt | London | 62-63 | quote in 2.2 | OCR |
+| 57 | 27 May 1784 | Watt to Blagden | Birmingham | 63-65 | the proposed note; double commas; experiment dates (quote in 2.2) | IMG p.64 |
+| 58 | 28 May 1784 | Black to Watt | | 65-66 | "I received Lavoisier's and De La Place's Memoir. Their method for measuring quantities of heat is ingenious" | OCR |
+| 59 | 31 May 1784 | Watt to Robison | Birmingham | 67 | (bracketed; "Mr. Cavendish, a year after the broaching of mine, had not published one of the same kind" OCR) | OCR |
+| 60 | 6 June 1784 | Watt to De Luc | Birmingham | 67 | "I preferred to print only the one to you; to mark with double commas the parts of it which were contained in the letter to Dr. Priestley" | OCR |
+| 61 | 9 Aug 1784 | Blagden to Watt | London | 68 | "Your paper is now going to be printed. I have marked off the similar parts, &c., according to your request, as well as I could make them out" | OCR |
+| 62 | 11 Aug 1784 | Watt to Blagden | Birmingham | 68-69 | accepts Blagden's marking; De Luc asks for fifty separate copies | OCR |
+| 63 | 11 Nov 1784 | Watt to Black | Birmingham | 69 | the paper "will be printed in the next volume of their Transactions" | OCR |
+| 64 | 9 May 1785 | Pictet to De Luc | Genève | 69-70 | Watt's experiments; "belle et simple Théorie" | OCR |
+| 65 | 27 June 1786 | Watt to De Luc | Birmingham | 70 | the two memoirs "both wrong dated"; editor's footnote (quote in 2.2) | OCR |
+
+Not in the Extracts: Watt's two letters themselves (Appendix I and II) and Cavendish's paper (Appendix III); other agents read Cavendish.
+The letter to Priestley of 26 April 1783: no complete text is printed in the Extracts; Muirhead cites it by the editor's note (p.20, p.21) and prints passages from the press copy in the Introductory Remarks (pp. xlviii-l, OCR only). The dated documents with the hypothesis words are row 15 (21 April 1783, to Black), row 17 (26 April 1783, to De Luc, five propositions) and row 20.
+
+### 2.2 Quotes from the page images (word for word; "[...]" marks my omission)
+
+- Watt to Black, 21 April 1783 (p.18, IMG; editor's bracketed text is not Watt's): "I have not yet begun to put my sentiments into writing." ... "Dr. Priestley has made many more experiments on the conversion of water into air, and I believe I have found out the cause of it; which I have put in the form of a letter to him, which will be read at the Royal Society, with his paper on the subject." (continues on p.19: the facts, then "Are we not then authorized to conclude ..." in 1.3.) p.19, IMG: "2dly, When quite dry pure inflammable air, and quite dry pure dephlogisticated air, are fired by the electric spark in a close glass vessel, he finds, after the vessel is cold, a quantity of water adhering to the vessel, equal, or very nearly equal, to the weight of the whole air; and when he opens the vessel under water, or mercury, it is filled within 1/200 part of its whole contents".
+- Editor's bracket p.20 (type H): "[Some farther explanations of the phenomena follow here, which it does not appear necessary to extract, as they are more fully developed in the letter to Dr. Priestley of 26th April 1783, printed in the Philosophical Transactions.]"
+- Watt to Hamilton, 22 April 1783 (p.20, IMG): "Dr. Priestley has made many discoveries lately in relation to the conversion of water into air; and I have from them made out what water is made of, and what air is made of; which theory I have given him in a letter to be read at the Royal Society, along with the accounts of his discoveries." p.21 IMG: "Facts.-1st, Pure dry dephlogisticated air and pure dry inflammable air fired together, leave no residuum, except a small quantity of water equal to their weight." "Deductions.-Pure inflammable air is phlogiston itself."
+- Editor's note p.21 (IMG, type H): "[Mr. Watt's letter to Dr. Priestley, dated 26th April 1783, gives the statement of his theory; to be read at the Royal Society, at the same time as Dr. Priestley's paper, containing the experiments upon which that theory was in great measure founded. Dr. Priestley's paper was addressed by him to Sir Joseph Banks on the 21st April 1783, and was read on the 26th June 1783. Dr. Priestley went to London about the former period, and had Mr. Watt's paper sent to him there; as appears from the following letter.]"
+- Watt to De Luc, 26 April 1783 (pp.21-22, IMG; heading "EXTRACT-MR. WATT TO MR. DE LUC"): "Lest you should not have seen him, I shall just mention what I attempt to prove from his experiments. 1st, That dephlogisticated air is composed of water deprived of its phlogiston, and united to latent or elementary heat and light. 2dly, That water is composed of pure air, deprived of a great part of its latent heat, and united to phlogiston. 3dly, That nitre and other salts attract the phlogiston from water; and, by the assistance of heat, convert it into air. 4thly, That clay vessels attract the phlogiston from water, and transmit it from particle to particle, until it comes to the outside, where they give it to the external air. 5thly, That air attracts phlogiston from clay, partially from the acid of nitre, and perfectly from vitriolic acid. These seem bold propositions, but I think they follow from the present state of the experiments".
+- Watt to Priestley, 28 April 1783 (p.23, IMG): "Having discovered some inaccuracies in language, and some inconsistencies in the theoretical essay I sent you, I have made out another copy, which I shall be obliged to you to put in the place of that formerly sent you, and to return the former to me when you return here."
+- Watt to Kirwan, 1 Dec 1783 (pp.37-38, IMG): "Mr. Lavoisier has read a memoir, opening a theory very similar to mine, on the composition of water; indeed, so similar, that I cannot help suspecting he has heard of the theory I ventured to form on that subject, as I know that some notice of it was sent to France. He does not seem, however, to have been more fortunate in his proofs of it than I have been."
+- Watt to De Luc, 30 Nov 1783 (p.35, IMG): "I was at Dr. Priestley's last night. He thinks, as I do, that Mr. Lavoisier, having heard some imperfect account of the paper I wrote in the Spring, has run away with the idea, and made up a memoir hastily, without any satisfactory proofs." (p.36, IMG): "I may be condemned as a plagiary, for I certainly cannot be heard in opposition to an Academician and a Financier." and "I may be doing Mr. Lavoisier injustice."
+- Kirwan to Watt, 13 Dec 1783 (p.39, IMG): "Mr. Lavoisier certainly learned your theory from Dr. Blagden, who first had it from Mr. Cavendish, and afterwards from your letter to Dr. Priestley, which he heard read, and explained the whole minutely to Mr. Lavoisier last July.* This he authorized me to tell you." Footnote: "A mistake of Mr. Kirwan's for June.-ED."
+- De Luc to Watt, 9 Feb 1784 (pp.41-42, IMG), quoting a letter of Laplace "du 28me" of June: "nous avons répété, ces jours derniers, Mr. Lavoisier et moi, devant Mr. Blagden et plusieurs autres personnes, l'expérience de Mr. Cavendish sur la conversion en eau des airs déphlogistiqué et inflammable, par leur combustion; avec cette différence, que nous les avons fait brûler sans le secours de l'étincelle électrique, en faisant concourir deux courants, l'un de l'air pur, l'autre de l'air inflammable. Nous avons obtenu de cette manière plus de 2 1/2 gros d'eau pure, ou au moins qui n'avoit aucun caractère d'acidité, et qui étoit insipide au goût; mais nous ne savons pas encore, si cette quantité d'eau représente le poids des airs consumés; c'est une expérience à recommencer avec toute l'attention possible, et qui me paroît de la plus grande importance." (translation by the agent: "we repeated, these last days, Mr. Lavoisier and I, before Mr. Blagden and several other persons, Mr. Cavendish's experiment on the conversion into water of the dephlogisticated and inflammable airs by their combustion; with this difference, that we burned them without the help of the electric spark, by making two currents meet, one of pure air, the other of inflammable air. We obtained in this way more than 2 1/2 gros of pure water, or at least water that had no character of acidity and was tasteless; but we do not yet know whether this quantity of water represents the weight of the airs consumed; it is an experiment to be repeated with all possible care, and which seems to me of the greatest importance.") The year of the letter is not printed; De Luc says "dans le mois de Juin" (p.41). The date "28me" belongs to the letter, not to the experiment ("ces jours derniers").
+- Watt to De Luc, 22 Feb 1784 (p.42, IMG): "I must still differ from you in regard to Mr. Lavoisier's knowledge of my theory before he even made his experiments; because, according to Mr. La Place's letter to you, Dr. Blagden was present when those gentlemen tried the experiment; and, as Dr. Blagden had not only heard of my theory, but had read with attention the paper which I drew up for the Royal Society, it was certainly natural for him to mention it; and I can easily conceive Mr. Kirwan, or Dr. Blagden himself, writing, or saying, July for June."
+- De Luc to Watt, 1 March 1784 (pp.42-43, IMG): "Mr. Cavendish a fait lire un long mémoire à la Société Royale, où il traite à fond le sujet de la combustion des deux airs, par des expériences et des raisonnemens." ... "Le Dr. Blagden, son ami, de qui je tiens ces détails" ... "Étant ici de ma lettre, j'ai reçu le mémoire de Mr. Cavendish, et je l'ai lu! !" ... "En bref, on expose et prouve votre système, mot pour mot, et on ne dit rien de vous." (translation by the agent: "In short, your system is set out and proved, word for word, and nothing is said of you.")
+- De Luc, 1-4 March 1784 (pp.44-46, OCR): Cavendish's billet, copied by De Luc, in English: "Mr. Cavendish, &c. ... Saw Mr. Planta yesterday, and informed him that he had no objection to his lending the paper to Mr. de Luc, and is glad to hear that he is preparing a work on these subjects." De Luc: "Dr. Blagden ... a eu pleine connaissance du mémoire de Mr. Cavendish avant qu'il fût lu à la Société Royale, et à sa lecture". The Extracts print a long transcript of Cavendish's memoir at this point only as an editor's bracket: "[Here follows a long transcript, with remarks on sundry parts of Mr. Cavendish's memoir.]"
+- Watt to De Luc, 6 March 1784 (p.47-48, IMG): "having much business as disagreeable, but of another nature than the plagiarism of Mr. C., pressing hard upon me. On the slight glance I have been able to give your extract of the paper, I think his theory very different from mine; which of the two is the right I cannot say; his is more likely to be so, as he has made many more experiments, and, consequently, has more facts to argue upon. I by no means wish to make any illiberal attack on Mr. C. It is barely possible he may have heard nothing of my theory".
+- Watt to Banks, 17 April 1784 (p.56, IMG): "I have not been able yet to finish the postscript to my letter of 26th November to Mr. De Luc [...] I have, however, revised the letter itself, and by this post send a corrected copy to him, which he will deliver to you. The principal alterations I have made are,-the retrenching some superfluous phrases in the first page, and some part at the end of the last page, which was complimentary to MM. Lavoisier and De La Place, to the former of whom I certainly owe nothing. I have also added some notes, on the left hand pages; which, being in my own hand-writing, are sufficiently distinguished. I thought it right to apprize you of these alterations, lest it should be said by anybody, that the letter was fabricated at a later date than it bears. If anything of that kind should be started, Mr. De Luc can produce the original, in my own handwriting, which can be compared with this present copy. Mr. Kirwan also has a copy, which he took from one I lent him when in town."
+- Banks to Watt, 23 April 1784 (p.57, IMG): "Your letter to Dr. Priestley of April 21, 1783, was read to the Royal Society last night. Yours to Mr. De Luc I have received, and shall bring it into reading as soon as I can do it. Probably, on Thursday, May 6th".
+- Watt to Fry, 15 May 1784 (p.61, IMG): "The papers which I mentioned to you that I had written, on the composition of water and dephlogisticated air, have been read at the Royal Society; I am told, with applause. [...] But I have had the honour, like other great men, to have had my ideas pirated. Soon after I wrote my first paper on the subject, Dr. Blagden explained my theory to M. Lavoisier at Paris; and soon after that, M. Lavoisier invented it himself, and read a paper on the subject to the Royal Academy of Sciences. Since that, Mr. Cavendish has read a paper to the Royal Society on the same idea, without making the least mention of me." Footnote (editor, type H): "Mr. Watt probably meant to say £1,000,000."
+- Blagden to Watt, 25 May 1784 (pp.62-63, OCR): "The Committee of Papers have ordered your two letters and postscript, on the production of air from water, to be printed; subject to your judgment, as to the best form under which they can appear. I am, therefore, to request that you would inform me, whether your first letter to Dr. Priestley, dated April 26th, 1783, should be published entire as it is, or be incorporated into the second or corrected letter, bearing date the 26th of November 1783." "The advantage of publishing the first letter at full length would be, to shew the exact state of your sentiments on that subject at a certain period."
+- Watt to Blagden, 27 May 1784 (pp.63-64, IMG p.64): "As I have marked some passages in my letter to Mr. De Luc with double commas, by way of directing the reader's attention to my conclusions, it will be necessary by this new arrangement to print those passages in italics, to distinguish them from the quotations. I am very sorry to give you the trouble of collating the two letters, and of marking off the passages wherein the same ideas are expressed in each; but I must beg it of you as a favour, as it will come with more propriety from the hand of the Secretary to the Royal Society, than from mine. If you shall judge it to be proper to insert upon the margin, the dates of my experiments mentioned in my letter to Mr. De Luc, they are as follows, § 7th May, 1783, § 8th June, § 9th July, 3d, § 10th July, 4th, § 12th Nov. 1st, § 13th Nov. 22d." The proposed title: "Thoughts (conjectures) on the constituent parts of water, and of dephlogisticated air; with an account of some experiments on that subject."
+- Blagden to Watt, 9 Aug 1784 (p.68, OCR): "I have marked off the similar parts, &c., according to your request, as well as I could make them out".
+- Watt to De Luc, 27 June 1786 (p.70, OCR) and the editor's footnote: "That letter to Dr. Priestley, written and dated 26th April 1783, was read at the Royal Society 22d April 1784. The letter to Mr. De Luc was written and dated 26th November 1783, and was read at the Royal Society 29th April 1784.-ED." (type H, 1846).
+
+Consequences for the print (what these documents say, type D unless marked):
+1. The double commas of the print (the text of 26 April 1783 inside the letter of 26 Nov 1783) were placed by Blagden as Secretary at Watt's request: Watt's own letter to De Luc had double commas only on his "conclusions" (27 May 1784, p.64); Blagden 9 Aug 1784 "I have marked off the similar parts ... as well as I could make them out" (p.68); Watt 11 Aug 1784 "I am satisfied that you would mark off with propriety" (p.68). The agent did not find a statement that Watt checked Blagden's marking in proof.
+2. The notes on "left hand pages" that Watt added on 17 April 1784 are not marked in the print as later additions. One note relates to Kirwan (Watt 17 Apr 1784, p.54-55: "The note on the left hand page, relating to Mr. Kirwan, I have left loose ... It is in the same paper wherein he treats of the quantity of phlogiston in fixed and nitrous airs"). The print has a footnote on Kirwan (p.331) and one on Cavendish (p.332); the documents do not say which notes are meant, nor whether the Cavendish note was among them. The date of the Cavendish footnote (p.332) is not decided by any document read. If it was added in April 1784 or later, Watt then knew of Cavendish's paper (De Luc to Watt, 1 Mar 1784 and Watt to De Luc 6 Mar 1784 show that he did by early March 1784).
+3. The print's footnote (p.330) is nearly the text that Watt proposed on 27 May 1784 (p.63-64); the print omits the clause "the author, having heard of Dr. Priestley's new experiments, begged that the reading might be delayed" and has "until the 22d of April last".
+4. Date of printing of the paper: Blagden on 9 Aug 1784 says "Your paper is now going to be printed" and Watt on 11 Nov 1784 says it "will be printed in the next volume of their Transactions" (p.69). Muirhead's Summary (p.cxxvii) says "July. Mr. Watt's paper is printed"; that is type H and conflicts with Blagden's 9 Aug 1784 line. The print itself gives no day of printing. Not decided.
+5. Banks on 15 April 1784 wished "to have both your letters appear in the next volume" (p.53-54). Blagden 25 May: the Committee of Papers ordered "your two letters and postscript" printed (p.62). The print has the one letter and the sequel as two papers (XXV and XXVI).
+
+### 2.3 "Who knew what, when", 1781 to 1784, from Muirhead's documents only
+
+| Date | Person | What the document says | Page | Label / type |
+|---|---|---|---|---|
+| (1781) | Cavendish, Priestley, Warltire | no document of 1781 in the Extracts; the Summary (H) says: Warltire before 18 April 1781 fired common and inflammable air by the electric spark in a closed metal flask and saw "the dewy deposit"; Priestley fired the airs in a closed glass vessel and saw "a deposit of water"; "In July ... Mr. Cavendish repeats them." | pp.cxxiii-cxxiv | OCR; H |
+| 13 Dec 1782 | Watt | air "a modification of water"; if all the latent heat of steam could be turned into sensible heat the steam would change | Summary p.cxxiv; letters pp.4-5 | OCR; D (letters), H (summary) |
+| March 1783 | Priestley | fires dry dephlogisticated and inflammable air in a closed vessel by the electric spark and finds "a quantity of water equal in weight to the air employed" | p.17; p.cxxiv | OCR; D |
+| 26 Mar 1783 | Watt | mentions that experiment as new to him | p.17 | OCR; D |
+| 21 Apr 1783 | Watt | states the hypothesis to Black | pp.18-20 | IMG; D |
+| 22 Apr 1783 | Watt | to Hamilton: Priestley's discoveries; "I have from them made out what water is made of" | p.20 | IMG; D |
+| 26 Apr 1783 | Watt | to De Luc: five propositions (2.2) | pp.21-22 | IMG; D |
+| 28 Apr 1783 | Watt | to Priestley: a second copy replaces the first; to Fry: the "receipt" | pp.23-25 | IMG/OCR; D |
+| 29 Apr, 2 May 1783 | Priestley, Watt | Priestley's apparatus; Watt's reply | pp.25-27 | OCR; D |
+| 23 June 1783 | Watt | has "withdrawn my paper from the Royal Society" | pp.30-31 | OCR; D |
+| 24 June 1783 | Lavoisier, Laplace, Blagden | no document in Muirhead's Extracts gives 24 June. Laplace's letter of "28me" (June; year not printed) says that they repeated "l'expérience de Mr. Cavendish" "devant Mr. Blagden et plusieurs autres personnes" "ces jours derniers" (quoted by De Luc 9 Feb 1784). The 24th is in the Summary (H) and in Blagden's letter to Crell (pp.71-74, "NOT DATED", translation; section 5) | pp.41; cxxv; 71-74 | IMG (p.41); H; R |
+| 26 June 1783 | Priestley | his paper is read (editor, p.21, H); the print of PT 73 says "Read June 26, 1783" (IMG, section 3) | p.21 | H; D (the print) |
+| 26 Nov 1783 | Watt | the letter to De Luc (Appendix I and the date 26 Nov in Watt's letters of 12 Apr, 17 Apr 1784, and Blagden's of 25 May 1784) | pp.52, 56, 62 | IMG/OCR; D |
+| 30 Nov 1783 | Watt | Lavoisier "having heard some imperfect account of the paper I wrote in the Spring, has run away with the idea" | p.35 | IMG; D |
+| 1 Dec 1783 | Watt | "I know that some notice of it was sent to France" | p.38 | IMG; D |
+| 7 Dec 1783 | De Luc | has received Watt's memoir "en deux paquets" | p.38 | IMG; D |
+| 13 Dec 1783 | Kirwan | Lavoisier "certainly learned your theory from Dr. Blagden, who first had it from Mr. Cavendish, and afterwards from your letter to Dr. Priestley, which he heard read" | p.39 | IMG; D (Kirwan's belief; Watt wrote "This is a mistake" on Kirwan's letter of 29 Nov (p.35 footnote), not on this one) |
+| 15 Jan 1784 | Cavendish | paper read (the Summary, H, p.cxxvi; the print of Cavendish is another agent's) | p.cxxvi | H |
+| 9 Feb 1784 | De Luc | De Luc says Laplace wrote to him in June about the repeated experiment of Cavendish before Blagden | pp.40-42 | IMG; D |
+| 22 Feb 1784 | Watt | Blagden "had not only heard of my theory, but had read with attention the paper which I drew up for the Royal Society" (Watt's belief) | p.42 | IMG; D |
+| 1 Mar 1784 | De Luc | Cavendish's long memoir has been read; De Luc has the memoir; Blagden told him | pp.42-47 | IMG/OCR; D |
+| 6 Mar 1784 | Watt | has seen De Luc's extract; "the plagiarism of Mr. C." | pp.47-49 | IMG; D |
+| 12 Apr 1784 | Watt | "after the reading of this paper of Mr. Cavendish's" | p.51 | OCR; D |
+| 22 Apr 1784 | Royal Society | the letter to Priestley is read (Banks 23 Apr) | p.57 | IMG; D |
+| 29 Apr 1784, 6 May 1784 | Royal Society | the letter to De Luc, then the postscript, read (Banks 11 May: "Thursday se'nnight", "last Thursday"; print: "Read April 29, 1784" and "Read May 6, 1784") | pp.59-60 | OCR; D |
+| 15 May 1784 | Watt | complaint to Fry (2.2) | p.61 | IMG; D |
+
+### 2.4 Documents in which Cavendish and Watt address or name each other (1783 to 1784)
+
+- No letter between Cavendish and Watt is printed in the Extracts (pp.3-70): confirmed on the OCR of the whole book (the step-5 statement is confirmed). Watt junior's letter (pp. i-xv, OCR) says that Watt first met Cavendish after he became a Fellow in 1785 (ties for 1785: the lives agent; step 5 report 4.5 is not repeated).
+- Cavendish names Watt: in no document of 1783 to 1784 in the Extracts. His billet to De Luc via Planta (De Luc 1-4 Mar 1784, p.45, OCR) does not name Watt.
+- Watt names Cavendish: to De Luc, 6 Mar 1784 ("Mr. C.", "the plagiarism of Mr. C.", p.48, IMG); to De Luc, 12 Apr 1784 (p.51, OCR); to Fry, 15 May 1784 (p.61, IMG); to Robison, 31 May 1784 (p.67, OCR); in the paper, PT 74 p.332 footnote and p.356 sequel footnote (section 1). Watt to De Luc, 22 Feb 1784 does not name Cavendish (names Blagden, Kirwan, Laplace).
+- Third persons name both: Kirwan 13 Dec 1783 (p.39); De Luc 1 Mar 1784 and 1-4 Mar 1784; De Luc 9 Feb 1784 (Laplace's letter names "l'expérience de Mr. Cavendish").
+- Muirhead's Introductory Remarks (OCR) contain 339 lines with "Cavendish" (step 5); they are type H and are not listed one by one here.
+- Class for the lives agent (listing only): Watt names Cavendish in print (p.332 footnote: judgement in print, attribution of one observation) and privately (letters to others); Cavendish's reply to Watt by name: not found in 1783-84.
+
+
+---
+
+## 3. PRIESTLEY, PT 73 (for 1783), "XXII. Experiments relating to Phlogiston, and the seeming Conversion of Water into Air"
+
+Scan `jstor-106498` (first printing). OCR read in full (lines 1-1487); images read for pp.398, 416, 424, 425, 426, 427, 434 and the 4-times crops of p.424 and p.425.
+
+### 3.1 Pages and dates (IMG, p.398)
+
+- Title: "XXII. Experiments relating to Phlogiston, and the seeming Conversion of Water into Air. By Joseph Priestley, LL. D. F. R. S.; communicated by Sir Joseph Banks, Bart. P. R. S."
+- "Read June 26, 1783." (IMG, p.398). The dedication: "TO SIR JOSEPH BANKS, BART, P. R. S. DEAR SIR, AT the persuasion of my friends, I beg you would lay before the Royal Society my late observations on Phlogiston, and also on the seeming Conversion of water into air, though I have by no means done all that I have in view with respect to these subjects. The principal facts are, I think, sufficiently ascertained, though I do not presume to give any opinion with respect to the theory of them. I am, with the greatest respect, &c. Birmingham, April 21, 1783." (IMG; the date "April 21, 1783" has a damaged "2" in the OCR and reads April 21, 1783 on the image.)
+- First page 398, last page 434 (p.434 ends with the thanks to Mr. Parker for his lens, IMG). Confirmed.
+- Structure: pp.399-414 "Experiments relating to Phlogiston"; pp.414-434 "Experiments relating to the seeming Conversion of Water into Air" (the second title is on p.414, OCR).
+- Same date as the 21 April 1783 letter of Watt to Black (Muirhead p.18) and the 21 April 1783 that the editor of 1846 gives for the paper of Priestley (Muirhead p.21). Watt's letter to Priestley also has a printed date of "April 21, 1783" in Banks's letter of 23 April 1784 (see 2.2). The agent states the coincidence of the three dates "21 April 1783"; the documents do not explain it.
+
+### 3.2 The plan
+
+Part 1 (pp.399-414): Priestley tests whether inflammable air is phlogiston, by reducing the calx of lead (minium) and calces of metals in inflammable air with a burning lens (Parker's lens, 12 inches), measuring the absorption in "ounce measures", and the products with charcoal, red precipitate and iron (fixed air). Part 2 (pp.414-434): Priestley heats water, or earth with water, in cast-iron vessels, gun-barrels and earthen retorts; he gets air in weight "very nearly, if not quite equal" to the water; he believes at first in a conversion of water into air; he then shows that air passes through the retort, and withdraws the claim (pp.431-433). The Cavendish sentence is on p.426.
+
+### 3.3 Trials that bear on the water question (one line each, with the page; numbers as printed)
+
+| Page | Trial | Numbers as printed | Label |
+|---|---|---|---|
+| 399-400 | Priestley on phlogiston; Lavoisier named | see 3.4 | OCR |
+| 401-402 | minium reduced in inflammable air from iron and oil of vitriol | "45 ounce measures of the air to five"; "101 ounce measures of inflammable air to two"; the residue is "phlogisticated or fixed air" not found; flame test: thirteen explosions against fourteen for fresh inflammable air | OCR |
+| 403 | calx of lead kept some weeks | "150 ounce measures of inflammable air to 10" (residue phlogisticated air) | OCR |
+| 404 | inflammable air from wood | "Forty ounce measures ... to 25" | OCR |
+| 405 | electric spark taken in alkaline air | "converted it into three times as much pure inflammable air" | OCR |
+| 406-409 | metals in inflammable air with the lens | absorptions listed (lead 100 to 108 etc.) | OCR |
+| 412-413 | charcoal; iron with red precipitate | "three ounce measures of dephlogisticated air go into the composition of two ounce measures of fixed air": "one ounce of this red precipitate gave 60 ounce measures of dephlogisticated air"; "about 40 ounce measures of fixed air" | OCR |
+| 415-417 | origin: lime, gun-barrels; Watt's idea | p.416 (IMG): "I was mentioning these ideas to Mr. Watt, in whose neighbourhood I have the happiness to be situated, when he mentioned a similar idea of his, viz. that of the possibility of the conversion of water, or steam, into permanent air; saying, that some appearances in the working of his fire-engine had led him to expect this. He thought that if steam could be made red-hot, so that all its latent heat should be converted into sensible heat, either this or some other change would probably take place in its constitution." | IMG |
+| 417-421 | lime with water in earthen retort: "several hundred times more than the bulk of the water"; "the weight of the air I caught was very nearly, if not quite equal to that of the water"; no air in a glass retort | OCR |
+| 421 | air from water in an earthen retort: "about an hundred ounce measures of air"; "an ounce weight of air, or 800 ounce measures"; the retort lost no weight (three grains heavier after the first process, 8 grains lighter after a red heat) | OCR |
+| 423-424 | clay in the retort: "200 ounce measures of air from one of water"; clay only: "between 500 and 600 ounce measures of air from one of water, which was about three-fourths of the weight of the water"; "very little less than nine-tenths" | OCR |
+| 424 | two weighed processes | see 3.5 | IMG |
+| 425 | water collected from the pores in an iron tube | see 3.5 | IMG |
+| 426 | mercury and linseed oil; **the Cavendish sentence** | see 3.4 | IMG |
+| 427 | **the explosion of the two airs** | see 3.4 and 3.5 | IMG |
+| 428 | "a presumption in favour of the generation of atmosphere from water"; Mr. de Luc concurs | OCR |
+| 431-433 | the receiver over the retort; air passes through the retort; inflammable air drawn through; "there was no real conversion of water into air in this process" (p.428); Watt named p.431 | OCR |
+| 433-434 | the last paragraph on Cavendish | IMG for p.434 |
+
+### 3.4 Sentences about persons (IMG unless marked OCR; modern "s" for the long s)
+
+- Cavendish, p.426 (IMG): "Still hearing of many objections to the conversion of water into air, I now gave particular attention to an experiment of Mr. Cavendish's, concerning the re-conversion of air into water, by decomposing it in conjunction with inflammable air. And in the first place, in order to be sure that the water I might find in the air was really a constituent part of it, and not what it might have imbibed after its formation," (continues p.427) "I made a quantity of both dephlogisticated and inflammable air in such a manner as that neither of them should ever come into contact with water, receiving them as they were produced in mercury; the former from nitre, and in the middle of the process (long after the water of crystallization was come over), and the latter from perfectly-made charcoal. The two kinds of air thus produced I decomposed by firing them together by the electric explosion, and found a manifest deposition of water, and to appearance in the same quantity as if both the kinds of air had been previously confined by water." Confirmed word for word (the step-5 wording "an experiment of Mr. Cavendish's, concerning the re-conversion of air into water, by decomposing it in conjunction with inflammable air" is exact).
+- p.427 (IMG): "In order to judge more accurately of the quantity of water so deposited, and to compare it with the weight of the air decomposed, I carefully weighed a piece of filtering paper, and then having wiped with it all the inside of the glass vessel in which the air had been decomposed, weighed it again, and I always found, as nearly as I could judge, the weight of the decomposed air in the moisture acquired by the paper." Mercury globules as a source of error: "I wished, however, to have had a nicer balance for the purpose: the result was such as to afford a strong presumption that the air was re-converted into water, and therefore that the origin of it had been water."
+- Priestley prints no quantity for the explosion trial: no volume of either air, no weight of the paper or of the water. (Checked on the image of p.427 and the OCR of pp.427-428.)
+- Cavendish, p.434 (IMG), end of the last paragraph on the lens experiments: "... cannot be explained so well on any other hypothesis any more than Mr. Cavendish's experiment on finding water on the decomposition of air."
+- Class: Priestley names Cavendish and an experiment of his (judgement in print and use of the experiment: Priestley repeats it with airs made over mercury). Priestley does not give a date for Cavendish's experiment and does not say how he learned of it.
+- Warltire: not named anywhere in pp.398-434 (OCR searched for "Warltire" and the variants of the long s; not found). The experiment of 1781 is not in this paper.
+- Watt, p.416 (IMG; quote in 3.3); p.431 (OCR): "it was concluded by several of my friends, and especially Mr. Watt, that the operation of the earthen retort was, to transmit phlogiston from the water contained in the clay to the external air; and that the water, thus dephlogisticated, was capable of being converted into respirable air by the intimate union of the principle of heat." Priestley does not state a composition of water by Watt. Class: Priestley names Watt as the source of an idea (tie by neighbourhood and talk, in print) and reports Watt's theory of the retort. The hypothesis of 26 April 1783 is not quoted.
+- Lavoisier, pp.399-400 (OCR): "Of late it has been the opinion of many celebrated chemists, Mr. Lavoisier among others, that the whole doctrine of phlogiston had been founded on mistake, and that in all cases in which it was thought that bodies parted with the principle of phlogiston, they in fact lost nothing, but on the contrary, acquired something; and in most cases an addition of some kind of air; that a metal, for instance, was not a combination of two things, viz. an earth and phlogiston, but was probably a simple substance in its metallic state; and that the calx is produced not by the loss of phlogiston, or of any thing else, but by the acquisition of air." "The arguments in favour of this opinion, especially those which are drawn from the experiments of Mr. Lavoisier made on mercury, are so specious, that I own I was myself much inclined to adopt it." Judgement in print. Lavoisier's composition of water is not named in this paper.
+- Kirwan, p.400 (OCR): "My friend Mr. Kirwan, indeed, always held that phlogiston was the same thing with inflammable air; and he has sufficiently proved this from many experiments and observations, my own as well as those of others."
+- De Luc, p.428 (OCR): "I have the pleasure to add, that Mr. de Luc himself concurs with me in this opinion" (the generation of air from water).
+- Parker, Wedgwood: thanks (pp.414, 416, 434).
+
+What the paper does NOT contain (tests at the page, for the dating of Watt's ¶2): the vessel "filled within 1/200 part" (not found in PT 73; the number is in Muirhead p.19 and in Watt's paper p.332), the words "red-hot" for the airs after the explosion (found only for the retort and the steam, pp.416 and later), the "dew" on the vessel after the explosion (the word "dew" is in the OCR only on the receiver of the retort experiment, line 1416 of the OCR), a "sooty" deposit (not found), and the figures "2 oz = 960 grains" with "787" and "800" ounce measures from nitre (not found in PT 73). Watt reports these as Priestley's. The source cannot be PT 73. Priestley's letters or talk: Muirhead p.17 (March 1783 note; Watt to Hamilton 26 Mar 1783).
+
+### 3.5 Recomputation of the numbers of the weighed trials (script `watt_numbers.py`)
+
+Unit as the paper defines it: p.421 (OCR): "an ounce weight of air, or 800 ounce measures" gives 480/800 = 0.6 grain per ounce measure of this air (a derived value; Priestley prints, on p.424, "(in the proportion of six grains to one ounce measure)", IMG 4 times crop; the two statements differ by a factor of ten). 1 oz = 20 dwts = 480 grains; 1 dwt = 24 grains (troy, derived).
+
+| Trial | Printed | Computed | Result |
+|---|---|---|---|
+| p.424 first process: loss "1 oz. 4 dwts. 12 grs." = 588 grains; air 741 ounce measures "would have weighed 18 dwts. 12 grs." (= 444 grains), "consequently three-fourths of the weight of the water" | 18 dwts 12 grs | 741 x 0.6 = 444.6 grains (at 6 grains per one ounce measure as printed: 4446 grains = 9 oz 5 dwts 6 grs) | **differs (the unit; not a script FLAG, the script uses 0.6)**: the printed "six grains to one ounce measure" gives ten times the printed weight; 0.6 grain per ounce measure gives 18 dwts 12.6 grs. Ratio 444/588 = 0.755 against "three-fourths" ok |
+| p.424 second process: loss "15 dwts. 18 grs." = 378 grains; air 556 ounce measures "would have weighed 13 dwts. 21 grs." = 333 grains | 13 dwts 21 grs | 556 x 0.6 = 333.6 | ok |
+| p.424 "the proportion ... between the weight of the air and that of the water was 111 to 116, or nearly nine to ten" | 111 to 116 (0.957) | 333:378 = 111:126 (0.881) | **FLAG**: 111:126 is computed; the print has "116"; 9:10 = 0.900 |
+| p.425 last process: loss 12 dwts 4 grs = 292 grains; air 173 ounce measures "would have weighed 4 dwts. 3 grs." = 99 grains; water collected "nearly 8 dwts. 3 grs." = 195 grains; together "12 dwts. 14 grs." = 302 grains, "or ten grains more than the original water" | 4 dwts 3 grs | 173 x 0.6 = 103.8 grains = 4 dwts 7.8 grs | **FLAG** (4.8 grains); 99 + 195 = 294 grains = 12 dwts 6 grs, against the printed 12 dwts 14 grs (**FLAG**, 8 grains; the text says "nearly" for the 8 dwts 3 grs); 302 - 292 = 10 ok |
+| p.423 "between 500 and 600 ounce measures of air from one of water" | "about three-fourths of the weight of the water" | 500 to 600 x 0.6 = 300 to 360 grains; one ounce measure of water = 480 grains: 0.625 to 0.75 | ok in the upper part (the lower end 0.625) |
+| p.402 "101 ounce measures of inflammable air to two" | 101 to 2 | absorbed 99 = 98.0 percent | ok |
+
+Units in Priestley: "ounce measure" is not defined in this paper (not found on pp.398-434); the weight of an ounce measure of water is not printed. The value 480 grains of water per ounce measure is the agent's assumption (ounce of water = 480 grains troy), not found in the paper.
+
+### 3.6 The sentence on p.426: what it shows for the dates
+
+The sentence shows that by 21 April 1783 (dedication date) or by 26 June 1783 (reading) or at the date of printing, Priestley knew of "an experiment of Mr. Cavendish's" on the re-conversion of air into water by "decomposing it in conjunction with inflammable air", and that Priestley repeated it with airs made over mercury. The paper has no sentence that gives the date of the experiment of Cavendish or of Priestley's own explosion trial. The volume year (1783) and the reading (26 June 1783) bound the time of printing of this paper at or after 26 June 1783; additions made after the reading are not marked in the pages read (the agent saw no "since this paper was read" note; searched the OCR for "fince" and "lately", not exhaustive).
+
+
+---
+
+## 4. The Smeaton item and Muirhead, Life of James Watt (1858)
+
+Edition opened: https://archive.org/details/lifejameswattwi01muirgoog ; leaf n = print page + 28 (tested: p.322 = n350, p.328 = n356, p.329 = n357); labels IMG for pp.322, 328, 329.
+
+### 4.1 The sentence
+
+- Muirhead 1846, p.23 (IMG, section 2.1 row 18): heading "EXTRACT - MR. WATT TO MR. SMEATON, 27th April 1783." Text: "By the help of Dr. Priestley's experiments, I have attempted to demolish two of the most ancient elements (air and water); a third, (fire), has been destroyed for some time, but in return we have made two or three more. For particulars I refer you to a letter of mine to Dr. Priestley, which he was to do me the honour to read to the Royal Society."
+- Muirhead 1858, p.329 (IMG): "To Mr. Smeaton, writing that he has "attempted to demolish two of the most ancient elements-air and water;" [footnote mark] and to Mr. Fry, ..." Footnote marks on the page: "* 26th April, 1783. [to De Luc] [dagger] 27th April, 1783. [to Smeaton] [double dagger] 28th April, 1783. [to Fry]".
+- Difference: the 1858 book quotes the clause inside its own sentence ("writing that he has ..."), not the full sentence, and has "-air and water" (dash, no brackets). The full sentence with the clause "a third, (fire), has been destroyed" and the reference to the letter to Priestley is only in the 1846 reprint. The 1858 book does not name where the letter is kept.
+- The date: "27th April 1783" in both books (IMG both). The date is a Muirhead heading on an extract; the original (Watt's copying-press book, said to be at Aston Hall) was not seen. The year is 1783 on both pages (the 1858 footnote and the 1846 heading; Watt's own letters of 26 and 28 April 1783 are in the same run).
+- Context in 1846: it follows the extract to De Luc of 26 April 1783 (five propositions) and precedes the letter to Priestley of 28 April 1783 (a "corrected copy" of the essay, p.23). The words "attempted to demolish two ... elements (air and water)" say that Watt treats air and water as no longer elementary; he names them "the most ancient elements" and says of fire that it "has been destroyed for some time" (no source given for that remark; the letter does not say what he means by it).
+- Class: a statement of an act of his own (what he claims to have done), D as printed in 1846. A letter of Watt to a friend; not a tie of Smeaton to the water question.
+- Smeaton: no letter of Smeaton to Watt on the water question is printed in the Extracts (checked in the table of section 2.1).
+
+### 4.2 Other pages of Muirhead 1858 on the water question
+
+Header-confirmed by the OCR and by IMG of pp.322, 328, 329. All is Muirhead's narration (type H), mostly the same argument as the Introductory Remarks of 1846 (the 1858 text repeats the 1846 footnotes: "Mr. Watt to Sir Joseph Banks, 12th April 1784", "De Luc, Meteorologie, tom. ii. p. 216. 1786", "Mr. Watt's letter to Blagden of 27th May 1784", OCR). The two books are therefore not independent.
+
+| Page(s) | Content (type H unless marked) | Label |
+|---|---|---|
+| 317-325 (Chap. XX, "Experiments of Cavendish"; headers "EXPERIMENTS OF CAVENDISH" p.317, "CAVENDISH DRAWS NO CONCLUSION" p.319, "THEORY OF CAVENDISH" p.321) | Cavendish and the deflagration; Watt "inadvertently stated" (p.318) that Cavendish saw the moisture first; Cavendish's "journal, or collection of laboratory notes" (p.318); the claim that a passage of Cavendish's paper "was afterwards added, not in Mr. Cavendish's hand" but Blagden's (pp.319-320) | OCR |
+| 322 | the Graham quotation on latent heat ("Elements of Chemistry, p.42", "p.154"); "M. Lavoisier, in his celebrated Memoir, admits that a partial communication was made by Blagden, to him and some other members of the French Academy, when, on the 24th of June, 1783, along with M. La Place, he tried the experiment which they reported to the Academy on the following day. "He informed us," says Lavoisier, "that Mr. Cavendish had already attempted to burn inflammable air in close vessels, and that he had obtained a very sensible quantity of water."" | IMG |
+| 323-325 | Lavoisier, Monge, Meusnier; "Lavoisier's paper having been in part read in November" (p.325); Lavoisier calls Blagden "aujourd'hui Secretaire de la Societe Royale" | OCR |
+| 326-337 (Chap. XXI; the heading lists "Mr. Watt's examination of Dr. Priestley's experiments in March and April, 1783 - his conclusions as to the composition of water - his letter to Dr. Priestley - delay in reading it before the Royal Society - known to Cavendish, Blagden, and Lavoisier, in 1783 - Cavendish's paper of January, 1784 - apparent plagiarism - curious double typographical errors - Blagden's letter to Crell, 1786") | the same chain as the Introductory Remarks of 1846 | OCR |
+| 328 | Watt on Priestley's experiment (letter to Hamilton, 26 March 1783: "He puts dry dephlogisticated air and dry inflammable air into a close vessel, and kindles them by electricity. No air remains, at least if the two were pure, but he finds on the sides of the vessel a quantity of water equal in weight to the air employed."); "In less than a month after" Watt writes to Black (21 April 1783, footnote); the hypothesis sentence (words in 4.3); the Hamilton letter of 22 April ("Deductions") | IMG |
+| 329 | Smeaton, Fry; the five propositions to De Luc (as in 1846, 4 days after the Hamilton letter) | IMG |
+| 330 | "it is very probable that the proportions ... viz., of pure air one part, and of inflammable air two parts, by measure, are exactly those which chemists of the present day would employ" (modern view of the editor, type H) | OCR |
+| 335 (foot) | footnotes: "Mr. Watt to Sir Joseph Banks, 12th April 1784", "Meteorologie, tom. ii. p. 216. 1786", "Watt's letter to Blagden of 27th May 1784" | OCR |
+
+Note (conflict to record, not to decide): the 1858 text (p.328, IMG) places the quotation of Priestley's experiment in the letter of 26 March 1783 ("To his brother-in-law, Mr. Gilbert Hamilton, 26th March, 1783"); the 1846 extract table has the Hamilton letter of 26 March at p.17 (OCR only). The words "dry dephlogisticated" and "equal in weight to the air employed" (1858 p.328, IMG; the words are in quotation marks, with the clause "No air remains, at least if the two were pure") are therefore a document of 26 March 1783 as quoted in 1858: Watt knew of Priestley's explosion result by that date. The quoted words are given in the 1858 book without the source of the original.
+
+### 4.3 The hypothesis sentence as quoted in 1858 p.328 (IMG), compared with the print PT 74 p.333 and 1846 pp.19-20
+
+- 1858 p.328: "Are we not then authorized to conclude, that water is composed of dephlogisticated and inflammable air, or phlogiston, deprived of part of their latent heat; and that dephlogisticated, or pure air, is composed of water deprived of its phlogiston, and united to heat and light; and if light be only a modification of heat, or a component part of phlogiston, then pure air consists of water deprived of its phlogiston and of latent heat?" The 1858 book gives the date "21st April, 1783" in a footnote to the letter to Black.
+- The print PT 74 p.333 reads (words in 1.3): "latent or elementary heat"; "united to elementary heat and light; and that the latter are contained in it in a latent state, so as not to be sensible to the thermometer or to the eye"; "a component part of the inflammable air"; "united to elementary heat".
+- 1846 pp.19-20 (IMG): the 21 April 1783 letter to Black has "latent heat" without "or elementary", and without the clause "and that the latter are contained in it in a latent state" (1.3).
+- So the sentence exists in three wordings: the 21 April 1783 letter (1846 pp.18-20, IMG; 1858 p.328 IMG, which agrees with 1846), the 26 April 1783 letter to Priestley (not printed whole; its text inside the double commas of the print p.333), and the print of 1784. The longest wording ("latent or elementary heat", "so as not to be sensible to the thermometer or to the eye") is in the print only. The documents do not show whether the extra clauses were in the letter of 26 April 1783 sent to Priestley, in the corrected copy of 28 April 1783, or added in 1783 or 1784. Muirhead (1846 p.17-20, p.23; H) says the letter of 26 April 1783 exists in the press copy collated with the original (Watt junior, p. i-xv). The agent did not see it.
+
+---
+
+## 5. Blagden
+
+### 5.1 The Crell print (found)
+
+- Source: Lorenz Crell, "Chemische Annalen fuer die Freunde der Naturlehre, Arzneygelahrtheit, Haushaltungskunst und Manufakturen", Helmstaedt and Leipzig, Jahrgang 1786, Erster Band (1786,1), item "Vom Hrn. Dr. Blagden in London", begins at the foot of p.58, runs pp.59, 60, 61 (end of p.61, then the next item "Vom ..."). Edition opened: https://www.digitale-sammlungen.de/de/view/bsb10072261 (Bayerische Staatsbibliothek digital, MDZ); image id bsb10072261_0066 = p.58, _0067 = p.59, _0068 = p.60, _0069 = p.61 (image number = print page + 8; tested on p.62 = _0070). Labels IMG for all four pages (the fraktur was read on the image; there is no OCR). The volume is Jahrgang 1786, Erster Band; the other 1786 scan on archive.org (`bub_gb_PKY5AAAAcAAJ`) is "Zweyter Band" and does not hold the letter (OCR searched for Blagden and variants: not found). Muirhead 1858 p.~331-333 and 1846 pp.230, 71-74 cite "vol. i. 1786, p. 59" and "pp. 58-61": confirmed.
+- The print has no date, no place and no signature; the heading is "Vom Hrn. Dr. Blagden in London." (IMG p.58). Muirhead's heading "NOT DATED" is correct. The letter is not addressed in the print by name to Crell in the pages read; the opening "Ich kann allerdings die genaueste Nachricht wegen des kleinen Streits ueber den ersten Erfinder der kuenstlichen Wassererzeugung geben, da ich das vorzueglichste Werkzeug war, durch den die erste Nachricht der schon gemachten Entdeckung an Hrn. Lavoisier kam." (p.58-59, IMG; the umlauts in the print are written "ü" and the long s; here they are written as ASCII.)
+- The sentences asked for (IMG; German as printed, with the long s as s):
+  - Cavendish, spring 1783 (p.59): "Im Fruehjahr 1783. theilte Hr. Cavendish mir und einigen andern Mitgliedern der Koen. Gesellschaft, seinen genauesten Freunden, das Resultat einiger Versuche mit, mit denen er seit geraumer Zeit beschaeftigt gewesen war. Er zeigt uns an, dass er aus ihnen den Schluss ziehen muesse, dephlogistisirte Luft sey nichts anders, als Wasser, das seines Brennbaren beraubt sey; und umgekehrt, Wasser sey dephlogistisirte Luft, zu der Phlogiston hinzugekommen waere."
+  - Watt (p.59): "Um dieselbe Zeit brachte man die Nachricht nach London, dass Hr. Watt zu Birmingham durch einige Beobachtungen veranlasst worden waere, eine aehnliche Meynung zu fassen."
+  - The visit (p.59): "Bald darauf gieng ich nach Paris: und ich gab in Gesellschaft vom Hrn. Lavoisier, und einigen andern Mitgliedern der Koen. Akademie der Wissenschaften, einige Nachricht von diesen neuen Versuchen, und darauf gegruendeten Meynungen." They answered "dass sie schon etwas von diesen Versuchen gehoert haetten, und vorzueglich, dass D. Priestley sie wiederholt haette", that they did not doubt that a considerable quantity of water might be obtained, "aber sie hielten sich ueberzeugt, dass sie keineswegs dem Gewicht nahe kaeme, das die beyden angewandten Luftarten gehabt haetten" (pp.59-60).
+  - The date of Lavoisier's experiment (p.60): "Dies Verlangen erfuellte er den 24. Jun. 1783. (wie er im neuesten Bande der Pariser Denkschriften anfuehrt.)" The date is therefore a reference to Lavoisier's printed memoir (the Mémoires volume of 1781, printed 1784), not a date from Blagden's own record.
+  - The expected product (p.60): "Nach Hrn. Lavoisier's eigner Erzaehlung seiner Versuche erhellet hinlaenglich, dass er damals noch nicht die Meynung gehegt hat, dass das Wasser aus dephlogistisirter und brennbarer Luft bestuende: denn er erwartete vielmehr, dass eine Art Saeure aus der Verbindung entstehen wuerde."
+  - The complaint (p.60): "Denn er sollte eingestanden haben, dass ich ihm einige Tage vorher von Hrn. Cavendish's Versuchen Nachricht gegeben haette: anstatt dessen scheint der Ausdruck "il nous apprit" die Idee erregen zu sollen, dass ich dies nicht eher, als an dem Tage gethan haette."
+  - The final points (pp.60-61): Lavoisier should have said that the water equalled the weight of both airs, "ferner haette er auch hinzufuegen sollen, dass ich ihn mit Hrn. Cavendish's und Watt's Folgerungen bekannt gemacht haette, dass nemlich Wasser, und nicht eine Saeure, oder irgend ein andres Wesen, aus der Verbindung des Brennbaren in der entzuendlichen Luft mit der dephlogistisirten, durch die Verbrennung entstuende." And: "Hrn. Monge's Experimente, (von welchem Hr. L. spricht, als wenn es ohngefehr um dieselbe Zeit gemacht waere) wurde wuerklich nicht eher angestellt, als ziemlich lange, ich glaube wenigstens zwey Monate spaeter, als Hrn. Lavoisier's seine".
+  - The close (p.61): Lavoisier "(anstatt auf die Entdeckung durch die Verfolgung der Versuche geleitet zu werden, die er und Hr. Bucquet im J. 1777. anzustellen anfiengen) bewogen wurde, von neuem dergleichen Versuche anzustellen, blos durch die Nachrichten, die er von mir und von unsern Englischen Versuchen erhielt, und dass er wuerklich nichts entdeckte, was ihm nicht vorher, als schon in England ausgemacht und erwiesen, angezeigt war."
+- Comparison with the English translation in Muirhead 1846 pp.71-74 (OCR of the translation; the content was compared sentence by sentence): the translation follows the print. Differences found: (a) the translation prints "and in the company of Mr. Lavoisier" for "in Gesellschaft vom Hrn. Lavoisier"; same. (b) Muirhead inserts German words in brackets ("Fruehjahr", "um dieselbe Zeit", "fassen", "bald darauf", "Vorrichtungen"); the print has these words in the places given. (c) The translation has "Cavendish and Watt's conclusions" for "Cavendish's und Watt's Folgerungen": same. No sentence of the print is missing from the translation in the pages checked; the end of the translation (p.74) was not compared with p.61 beyond the last paragraph.
+- What the letter does and does not give: it gives "spring 1783" for Cavendish's communication (no day); "about the same time" for the news of Watt (no source for the news, no date); "soon after" for the visit to Paris (no date); the 24 June 1783 only as Lavoisier's date; "some days before" for his own notice to Lavoisier. It does not state that Blagden had read Watt's paper or letter before going to Paris. Class: recollection (R), written after 1784 (the "latest volume of the Paris Memoirs" is the volume printed 1784) and before its print in 1786; it is Blagden's own account in a dispute in which he is a party (Muirhead's and Brougham's remark, H). It is also a statement about what Lavoisier said, not a document of Lavoisier.
+- Cross-check with a dated document: Laplace's letter of the "28me" (June; De Luc to Watt 9 Feb 1784, Muirhead pp.41-42, IMG) says that Lavoisier and Laplace repeated "l'experience de Mr. Cavendish" "devant Mr. Blagden et plusieurs autres personnes", "ces jours derniers". The letter was written on 28 June (year not printed in the extract; De Luc says "dans le mois de Juin"). The 24 June 1783 is a Tuesday and the 28 June 1783 a Saturday (computed). The documents are not in conflict about the order Blagden, then the experiment.
+
+### 5.2 The account of 1784
+
+No account of Blagden of 1784 on the composition of water was met in the sources opened, except:
+- the two letters of Blagden to Watt in Muirhead (25 May 1784, pp.62-63, and 9 Aug 1784, p.68; section 2.2), which concern the printing of Watt's paper, not a history;
+- the interpolations in the print of Cavendish's paper: Muirhead 1846 (Summary p.cxxvi, OCR) and Brougham (pp.245-250) say that two passages ("pp. 134, 135" and a passage on Watt, p.140 of PT 74) are in Blagden's hand and were added after the reading of 15 January 1784 (type H; the manuscript was not seen; the print of Cavendish is another agent's source). Brougham (p.245, OCR): "It is, moreover, not in Mr. Cavendish's hand, but in Sir Charles Blagden's".
+- Lavoisier's memoir (Mémoires 1781, p.472; printed 1784) names Blagden as the person who told them of Cavendish (Muirhead 1858 p.322, IMG, quoting Lavoisier; the memoir itself is the Lavoisier agent's source).
+Not found: a letter of Blagden to Banks, or a Blagden note printed in 1784 giving the story (the searches: the OCR of Muirhead 1846 and 1858 for "Blagden"; PT 74 p.329-357 for "Blagden" (not named)).
+
+---
+
+## 6. Brief items (type H, in Muirhead 1846, Appendix VII, VIII, IX)
+
+Edition opened: Muirhead 1846, `correspondenceof00wattrich`, OCR only for these (the pages were not opened as images, except where marked).
+
+| Item | Head and place | The sentence on dates or on documents | Page | Type |
+|---|---|---|---|---|
+| Arago, "Eloge historique de James Watt" (read to the Academy 1834; English translation London, John Murray, 1839) | Appendix No. VII, "Extract from the translation of M. Arago's Historical Eloge of James Watt, relative to the discovery of the composition of water" (Muirhead 1846) | (1) "In the beginning of the year 1781" Warltire made the experiment in a metal vessel (p.225). (2) "The certain date of his [Cavendish's] labours, (by certain I mean any date which can be proved by an authentic record, a memoir read to a Society, or a printed paper,) is not later than the month of April, 1783; since Priestley quotes Cavendish's observations in a paper dated the 21st of the month." (p.225-226). (3) Priestley "proved that the weight of the water ... is the sum of the weights of these two gases" (p.226). (4) The quoted sentence of Watt "is extracted from a letter of Watt, dated 26th April 1783 ... It figures in the 74th volume ... with its true date of 26th April 1783 ... contained in a letter from Watt to De Luc, dated 26th November 1783; and is distinguished by inverted commas, added by the Secretary of the Royal Society." (p.227). The translator's footnote (initials "TR."): Warltire's letter "dated Birmingham, 17th April, 1781" (p.225). | pp.221-241 (OCR) | H |
+| Brougham, "Historical note on the discovery of the theory of the composition of water" (in Muirhead 1846; a text of Brougham of the 1840s; the date of its first print is not given in the pages read, "Lives of Men of Letters and Science" 1845 not opened) | Appendix No. VIII | (1) "Mr. Warltire's letter is dated Birmingham, 18th April, 1781, and was published by Dr. Priestley in the Appendix to the 2d Vol. of his Experiments and Observations ... forming, in fact, the 5th volume of his Experiments and Observations on different kinds of Air; printed at Birmingham in 1781." (p.242, footnote). (2) Watt's footnote on p.332 "inadvertently states, that the dewy deposit was first observed by Mr. Cavendish" (p.243). (3) The Cavendish paper "was read 15th January 1784. The volume was published about six months afterwards." (p.245). (4) "it appears that he [Watt] wrote a letter to Dr. Priestley on 26th April 1783 ... it was not read until the 22d April 1784" (p.248). (5) Watt junior's note p.249: the letters were read 22 and 29 April 1784. (6) "Dr. Priestley, in his paper ... read June 1783, and written before April of that year, says nothing of Mr. Cavendish's theory, though he mentions his experiment." (p.246) | pp.242-259 (OCR) | H |
+| Comptes rendus hebdomadaires, 20 January 1840, pp.109-111 (Arago; Dumas) | Appendix No. IX, "Extract from the Comptes Rendus ...", "M. Arago. Sur la decouverte de la composition de l'eau; remarques a l'occasion d'une traduction anglaise de l'eloge historique de feu M. James Watt"; "M. Dumas. Sur les droits de Watt a la decouverte de la composition de l'eau" | (1) Arago repeats that he attributed to Priestley "cette observation capitale, portant la date du mois d'Avril 1783" (p.261). (2) Dumas says that he made a study "scrupuleuse de la correspondance de l'illustre ingenieur" at Aston Hall with Watt junior and adopts Arago's history. | pp.260-262 (OCR) | H |
+| De Luc, "Idees sur la meteorologie" (1786-87), as cited by Muirhead | Cited in Muirhead 1846, Introductory Remarks (p.lvi, OCR) as "De Luc, Meteorologie, tom. ii. p. 216. 1786" for a statement of Watt's letter of 26 Nov 1783 "repeated by Mr. De Luc in 1786" and in 1858 p.335 (foot) | The book itself was not opened (not searched at length, as instructed). | not seen | H |
+
+Other statements of Muirhead (H) that cite a document, listed for the lives agent:
+- Introductory Remarks (OCR, p.lvi-lvii): "We know, from a private letter of Blagden's, that on the 11th of June he had been in Paris for several days" (the letter is not named, not printed in the Extracts); and "Mr. Kirwan's letter completes the demonstration of Blagden having acquired a minute knowledge of the paper, some time at least before he went to Paris, which was not later than the beginning of June." The second sentence is an inference: Kirwan's letter (13 Dec 1783, p.39, IMG) says "Dr. Blagden, who first had it from Mr. Cavendish, and afterwards from your letter to Dr. Priestley, which he heard read, and explained the whole minutely to Mr. Lavoisier last July" (the editor's footnote: "A mistake of Mr. Kirwan's for June"). Nothing in the documents read gives the day of the reading of "your letter" in the presence of Blagden.
+- Muirhead's date "July" for the printing of Watt's paper (Summary, p.cxxvii) is not supported by the documents (Blagden 9 Aug 1784: "going to be printed").
+
+---
+
+## 7. All dates 1781 to 1784 of the water question, with type (D: document of the time; R: recollection written later; H: a historian's statement). The priority is not decided.
+
+| Date | Event | Source and page | Type | Label | Note on order |
+|---|---|---|---|---|---|
+| before 17 or 18 Apr 1781 | Warltire fires common and inflammable air in a metal flask by the electric spark; he also "fired air in glass vessels since I saw you [Priestley] venture to do it" | Warltire's letter to Priestley, quoted in Muirhead 1846 p.225 (footnote: "17th April, 1781") and p.242 (footnote: "18th April, 1781") | D as quoted in a book of 1846; the date differs by one day between the two footnotes in the same book | OCR | The letter itself (Priestley, Experiments and Observations vol. 5, 1781, appendix) was not opened |
+| (summer) 1781 | Cavendish's own experiments, "made in the summer of the year 1781 and mentioned by me to Dr. Priestley" | Cavendish, PT 74 (1784), as quoted in EVIDENCE.md line 4796 (step 5) | R (printed in 1784) | not opened by this agent | Cavendish's agent reads it |
+| 13 Dec 1782 | Watt, air a modification of water | Muirhead 1846 pp.4-5 (letters to De Luc and Black) | D | OCR | |
+| March 1783 | Priestley's experiment, as noted to Watt (note p.17); Watt to Hamilton, 26 Mar 1783: "a quantity of water equal in weight to the air employed" | Muirhead 1846 p.17; 1858 p.328 (IMG, quoting the Hamilton letter) | D | OCR; IMG (1858) | |
+| 21 Apr 1783 | Priestley dedication, PT 73 p.398, "Birmingham, April 21, 1783" | PT 73 p.398 | D | IMG | |
+| 21 Apr 1783 | Watt to Black: the hypothesis sentence | Muirhead 1846 pp.18-20; 1858 p.328 and footnote | D | IMG | |
+| 22 Apr 1783 | Watt to Hamilton: "Pure inflammable air is phlogiston itself." | Muirhead 1846 pp.20-21 | D | IMG | |
+| 26 Apr 1783 | Watt to De Luc: five propositions; the letter to Priestley dated by the print "April 26, 1783" | Muirhead 1846 pp.21-22 (IMG); PT 74 p.330 footnote (IMG) | D | IMG | The order of the draft of 21 April and the letter of 26 April is set by dates in the documents; the letter to Priestley itself (the press copy) was not seen |
+| 27 and 28 Apr 1783 | Smeaton, Priestley (second copy), Fry | Muirhead 1846 pp.23-25 | D | IMG (p.23), OCR | |
+| 29 Apr, 2 May 1783 | Priestley's apparatus; Watt "I deny that your experiment ruins my hypothesis" | Muirhead 1846 pp.25-27 | D | OCR | |
+| (before 26 Jun 1783) | Priestley's paper reports Cavendish's experiment | PT 73 p.426-427 (the paper is dated 21 Apr 1783, read 26 Jun 1783) | D | IMG | The words of p.426 do not say when Priestley learned of the experiment |
+| spring 1783 | Cavendish tells Blagden and others | Blagden, Crell 1786 pp.58-59 (IMG) | R | IMG | "Im Fruehjahr 1783"; no day |
+| about the same time | news of Watt's idea reaches London | the same | R | IMG | no day, no source |
+| 11 Jun 1783 | Blagden "had been in Paris for several days" | Muirhead 1846 Introductory Remarks p.lvi (a private letter of Blagden, not seen) | H | OCR | |
+| 23 Jun 1783 | Watt to Black: "I have withdrawn my paper from the Royal Society" | Muirhead 1846 pp.30-31 | D | OCR | |
+| 24 Jun 1783 | Lavoisier and Laplace make the experiment, Blagden present | Blagden, Crell 1786 p.60 (citing the "latest volume of the Paris Memoirs"); Muirhead 1858 p.322 (IMG, citing Lavoisier); Lavoisier's Mémoires volume for 1781 | R/H (the date comes from Lavoisier's memoir, printed 1784) | IMG | the Laplace letter of the "28me" (June) says "ces jours derniers" (Muirhead 1846 p.41, IMG) |
+| 28 Jun 1783 | Laplace writes to De Luc: they repeated Cavendish's experiment before Blagden | Muirhead 1846 p.41-42 (IMG; De Luc, 9 Feb 1784; the year is not printed in the extract) | D as quoted six months later | IMG | |
+| 26 Jun 1783 | Priestley's paper read | PT 73 p.398 | D | IMG | |
+| 11 Nov 1783 | Lavoisier's memoir read | Muirhead 1846 footnote p.230 (OCR) | H | OCR | |
+| 26 Nov 1783 | Watt's letter to De Luc | Muirhead 1846 pp.52, 56, 62, 70; PT 74 sequel p.354 (IMG) | D (the print dates it 1784) | IMG/OCR | |
+| 30 Nov 1783 | Watt suspects Lavoisier "having heard some imperfect account of the paper I wrote in the Spring" | Muirhead 1846 p.35 | D | IMG | |
+| 13 Dec 1783 | Kirwan to Watt: Lavoisier learned from Blagden, "last July" (editor: June) | Muirhead 1846 p.39 | D (Kirwan's belief) | IMG | |
+| 15 Jan 1784 | Cavendish's paper read | Watt to De Luc, 27 Jun 1786: "read January 1784"; Muirhead Summary p.cxxvi; Brougham p.245 | R (Watt 1786), H | OCR | |
+| 9 Feb, 1 Mar, 6 Mar 1784 | De Luc; De Luc; Watt on Cavendish | Muirhead 1846 pp.40-49 | D | IMG | |
+| 22 Apr 1784 | Letter to Priestley read | Banks, 23 Apr 1784 (Muirhead p.57, IMG); PT 74 p.330 footnote (IMG) | D | IMG | |
+| 29 Apr 1784 | Letter to De Luc read | PT 74 p.329 (IMG) | D | IMG | |
+| 6 May 1784 | the sequel read | PT 74 p.354 (IMG); Banks, 11 May 1784 (p.59-60, OCR) | D | IMG | |
+| 9 Aug 1784 | Blagden: "Your paper is now going to be printed" | Muirhead 1846 p.68 | D | OCR | the volume has the year 1784 on its title; the day of printing is not in the documents |
+
+Order not decided by the documents:
+1. Whether Blagden's account to Lavoisier (spring or early June 1783, "some days before" 24 June) included Watt's theory in words. Blagden says Cavendish's and Watt's conclusions were told (Crell p.61); Lavoisier's memoir says Cavendish only; Kirwan says Blagden had Watt's letter "read" to him.
+2. Whether the Laplace letter "28me" is dated 28 June 1783 or later (the year is not printed in the extract; De Luc places it "dans le mois de Juin").
+3. Whether the wording "latent or elementary heat" in the print is the wording of the letter of 26 April 1783 (4.3).
+4. When Watt learned of Cavendish's deflagration experiment (no document).
+5. The day of printing of PT 74 (Blagden 9 Aug 1784 against Muirhead's "July", H).
+
+---
+
+## 8. What inflammable air is: three columns (Watt: from this agent's reading; Cavendish and Lavoisier: only the step-5 starting points)
+
+| Author | Words (as printed) | Page | Status |
+|---|---|---|---|
+| Watt | (a) "inflammable air ... is either wholly pure phlogiston, or at least that it contains no apparent mixture of any other matter" (Priestley's words adopted); (b) Watt's parenthesis: "contains a small quantity of water and much elementary heat"; (c) "120 grains of inflammable air, or phlogiston"; (d) in the Hamilton letter of 22 Apr 1783: "Pure inflammable air is phlogiston itself."; (e) the hypothesis: "water is composed of dephlogisticated air and phlogiston" | PT 74 pp.330, 350, 333; Muirhead 1846 p.21 | read by this agent (IMG/OCR) |
+| Cavendish | "inflammable air is either pure phlogiston ... or else water united to phlogiston"; "dephlogisticated air is in reality nothing but dephlogisticated water, or water deprived of its phlogiston; or, in other words, that water consists of dephlogisticated air united to phlogiston" (Brougham, Muirhead p.248, adds that in the original part of the paper Cavendish "considers it more just to hold inflammable air to be phlogisticated water than pure phlogiston", PT 74 p.140, H) | PT 74 (1784), as in EVIDENCE.md line 4796 | starting point only; not read here |
+| Lavoisier | "Water is made of inflammable air and vital air; weights of the two airs against the weight of water (usual figures by weight about 85 to 15)" | EVIDENCE.md line 4718 (step 5, Meusnier and Lavoisier, Mém. Acad. 1781, p.269 ff.) | starting point only; not read here |
+
+The step-5 gap noted at line 4718 ("the synthesis of 24 June 1783 was not a weight balance; the proportions come from later work with Meusnier") agrees with Laplace's letter (Muirhead 1846 p.42, IMG): "nous ne savons pas encore, si cette quantite d'eau represente le poids des airs consumes". The words "more than 2 1/2 gros of pure water" are in the same letter.
+
+---
+
+## 9. Verdicts
+
+(See 1.10 for the verdict on `A:Watt:P2.R1` and the dates of the print.) Additions from sections 2 to 5:
+
+| Item | Verdict |
+|---|---|
+| `A:Watt:P2.R1` sentence | confirmed IMG (PT 74 p.333); the same sentence in shorter words in 1846 pp.19-20 and 1858 p.328 (both IMG) |
+| "letter to Priestley of 26 Apr 1783" | the print and the Muirhead editor give 26 April 1783; Banks (23 Apr 1784) and Muirhead's note p.21 give "April 21, 1783" for the paper of Priestley or for the letter read: the documents do not settle which is meant by Banks |
+| "letter to De Luc dated 26 Nov (1783)" | 1783 confirmed by four dated documents (sequel p.354, Watt to Banks 17 Apr 1784, Muirhead p.70, Blagden 25 May 1784); the print's "1784" is an error (Watt, 27 Jun 1786, p.70) |
+| "read 29 April 1784" | confirmed IMG; the reading of the first letter "22d of April last" is also confirmed |
+| "Priestley paper dated 21 Apr 1783" (Arago, repeated) | confirmed IMG (PT 73 p.398) |
+| Arago: Priestley "proved" that the weight of water equals the sum of the weights of the gases | not found as a measurement in PT 73 pp.426-427: Priestley writes "as nearly as I could judge" and "I wished, however, to have had a nicer balance", and prints no number |
+| Blagden's "24 June 1783" | the date is Lavoisier's (Crell p.60 says so); not an independent date |
+
+---
+
+## 10. Ledger (format of BRIEF-common.md)
+
+### L-W6-1
+- claim: Watt's paper of 1784 prints the hypothesis sentence on p.333 with the words "latent or elementary heat".
+- class: content of a paper
+- source: Watt, PT 74 (1784) p.333
+- type: D
+- quote: "Are we not then authorised to conclude, that water is composed of dephlogisticated air and phlogiston, deprived of part of their latent or elementary heat; that dephlogisticated or pure air is composed of water deprived of its phlogiston, and united to elementary heat and light; and that the latter are contained in it in a latent state, so as not to be sensible to the thermometer or to the eye; and if light be only a modification of heat, or a circumstance attending it, or a component part of the inflammable air, then pure or dephlogisticated air is composed of water deprived of its phlogiston and united to elementary heat?"
+- translation: none needed
+- edition opened: https://archive.org/details/jstor-106594, pdf page 6 (print p.333), IMG
+- note: the print marks the passage as taken from the letter of 26 April 1783 (double commas); the 21 April 1783 wording is shorter (L-W6-2).
+
+### L-W6-2
+- claim: The hypothesis in shorter words is in Watt to Black, 21 April 1783.
+- class: content of a paper
+- source: Muirhead 1846 pp.18-20; Muirhead 1858 p.328
+- type: D
+- quote: "Are we not then authorized to conclude, that water is composed of dephlogisticated and inflammable air, or phlogiston, deprived of part of their latent heat; and that dephlogisticated, or pure air, is composed of water deprived of its phlogiston, and united to heat and light; and if light be only a modification of heat, or a component part of phlogiston, then pure air consists of water deprived of its phlogiston and of latent heat?"
+- translation: none needed
+- edition opened: https://archive.org/details/correspondenceof00wattrich leaf 160-162 (p.18-20), IMG; https://archive.org/details/lifejameswattwi01muirgoog n356 (p.328), IMG
+- note: reprint (type D as printed 1846 and 1858). The 1858 book prints it as a quotation with footnote "21st April, 1783".
+
+### L-W6-3
+- claim: Watt dates his letter to De Luc 26 November 1783; the print says 1784.
+- class: date
+- source: PT 74 p.329; sequel p.354; Muirhead 1846 p.56, p.70
+- type: D
+- quote: "Birmingham, November 26, 1784." (print p.329); "my letter to you of the 26th of November last" (sequel p.354, dated 30 April 1784)
+- translation: none needed
+- edition opened: https://archive.org/details/jstor-106594 pdf pages 2 and 27, IMG; Muirhead leaf 212 (p.70), OCR
+- note: Watt to De Luc, 27 June 1786 (p.70): the print date is wrong.
+
+### L-W6-4
+- claim: The letter to Priestley was read on 22 April 1784 and the letter to De Luc on 29 April 1784.
+- class: date
+- source: PT 74 p.329-330; Muirhead 1846 p.57
+- type: D
+- quote: "Read April 29, 1784."; footnote p.330 "the 22d of April last"; Banks 23 Apr 1784: "Your letter to Dr. Priestley of April 21, 1783, was read to the Royal Society last night."
+- translation: none needed
+- edition opened: https://archive.org/details/jstor-106594 pdf pages 2-3, IMG; Muirhead leaf 199 (p.57), IMG
+- note: 22, 29 April and 6 May 1784 are Thursdays (computed).
+
+### L-W6-5
+- claim: Watt names Cavendish in the paper only in two footnotes (p.332; p.356).
+- class: tie
+- source: PT 74 p.332, p.356
+- type: D
+- quote: "I believe that Mr. Cavendish was the first who discovered that the combustion of dephlogisticated and inflammable air produced moisture on the sides of the glass in which they were fired." (p.332)
+- translation: none needed
+- edition opened: https://archive.org/details/jstor-106594 pdf pages 5 and 29, IMG
+- note: Judgement in print; a citation is not a tie. Brougham (p.243, H) says the footnote "inadvertently" gives Cavendish what Warltire saw.
+
+### L-W6-6
+- claim: Watt wrote the sentence "I have attempted to demolish two of the most ancient elements (air and water)" to Smeaton on 27 April 1783.
+- class: act
+- source: Muirhead 1846 p.23; Muirhead 1858 p.329
+- type: D (as printed in 1846; 1858 is a quotation of part of it)
+- quote: "By the help of Dr. Priestley's experiments, I have attempted to demolish two of the most ancient elements (air and water); a third, (fire), has been destroyed for some time, but in return we have made two or three more."
+- translation: none needed
+- edition opened: Muirhead 1846 leaf 165, IMG; Muirhead 1858 n357 (p.329), IMG
+- note: the original letter was not seen.
+
+### L-W6-7
+- claim: Priestley dedicates his paper to Banks on 21 April 1783, and it is read on 26 June 1783.
+- class: date
+- source: PT 73 p.398
+- type: D
+- quote: "Read June 26, 1783." "Birmingham, April 21, 1783."
+- translation: none needed
+- edition opened: https://archive.org/details/jstor-106498 pdf page 2, IMG
+- note: first printing; pp.398-434.
+
+### L-W6-8
+- claim: Priestley reports that Watt told him of a similar idea (conversion of water or steam into air).
+- class: tie
+- source: PT 73 p.416
+- type: D
+- quote: "I was mentioning these ideas to Mr. Watt, in whose neighbourhood I have the happiness to be situated, when he mentioned a similar idea of his, viz. that of the possibility of the conversion of water, or steam, into permanent air; saying, that some appearances in the working of his fire-engine had led him to expect this."
+- translation: none needed
+- edition opened: https://archive.org/details/jstor-106498 pdf page 20, IMG
+- note: a printed acknowledgment of a conversation; the date of the conversation is not printed.
+
+### L-W6-9
+- claim: Priestley names Cavendish's experiment and repeats it with airs made over mercury; no weights or volumes are printed.
+- class: content of a paper
+- source: PT 73 pp.426-427
+- type: D
+- quote: "I now gave particular attention to an experiment of Mr. Cavendish's, concerning the re-conversion of air into water, by decomposing it in conjunction with inflammable air." "I wished, however, to have had a nicer balance for the purpose: the result was such as to afford a strong presumption that the air was re-converted into water"
+- translation: none needed
+- edition opened: https://archive.org/details/jstor-106498 pdf pages 30-31, IMG
+- note: Rule A: the weighed numbers of pp.424-425 are recomputed in section 3.5 and four are flagged.
+
+### L-W6-10
+- claim: Priestley's unit gives "six grains to one ounce measure" in the print, against 480/800 = 0.6 grain per ounce measure from his own "800 ounce measures" to the ounce.
+- class: content of a paper
+- source: PT 73 p.424, p.421
+- type: D
+- quote: "(in the proportion of six grains to one ounce measure)"
+- translation: none needed
+- edition opened: https://archive.org/details/jstor-106498 pdf page 28, IMG
+- note: the unit difference is a printed-against-derived difference (the script computes with 0.6 and prints no FLAG for it); the script FLAGs are: "111 to 116" against 111:126, "4 dwts. 3 grs." against 4 dwts 7.8 grs, "12 dwts. 14 grs." against 294 grains.
+
+### L-W6-11
+- claim: Watt withdrew his paper from the Royal Society in June 1783 because of Priestley's experiment.
+- class: act
+- source: Muirhead 1846 pp.30-31
+- type: D
+- quote: "I have withdrawn my paper from the Royal Society, on account of an ugly experiment the said Dr. Priestley tried at my desire"
+- translation: none needed
+- edition opened: https://archive.org/details/correspondenceof00wattrich leaf 172-173, OCR
+- note: dated 23 June 1783 (Monday per the book: 23 June 1783 is a Monday; the letter is "Birmingham, 23d June 1783").
+
+### L-W6-12
+- claim: Laplace wrote to De Luc in June (the 28th) that he and Lavoisier had repeated Cavendish's experiment before Blagden.
+- class: act
+- source: Muirhead 1846 pp.41-42 (De Luc to Watt, 9 Feb 1784)
+- type: D (as quoted)
+- quote: "nous avons répété, ces jours derniers, Mr. Lavoisier et moi, devant Mr. Blagden et plusieurs autres personnes, l'expérience de Mr. Cavendish sur la conversion en eau des airs déphlogistiqué et inflammable, par leur combustion"
+- translation: "we repeated, these last days, Mr. Lavoisier and I, before Mr. Blagden and several other persons, Mr. Cavendish's experiment on the conversion into water of the dephlogisticated and inflammable airs by their combustion"
+- edition opened: https://archive.org/details/correspondenceof00wattrich leaf 183-184, IMG
+- note: the year is not printed in the extract.
+
+### L-W6-13
+- claim: Kirwan told Watt that Lavoisier learned Watt's theory from Blagden.
+- class: tie
+- source: Muirhead 1846 p.39 (Kirwan to Watt, 13 December 1783)
+- type: D (Kirwan's belief)
+- quote: "Mr. Lavoisier certainly learned your theory from Dr. Blagden, who first had it from Mr. Cavendish, and afterwards from your letter to Dr. Priestley, which he heard read, and explained the whole minutely to Mr. Lavoisier last July."
+- translation: none needed
+- edition opened: https://archive.org/details/correspondenceof00wattrich leaf 181, IMG
+- note: footnote by the editor: "A mistake of Mr. Kirwan's for June." Kirwan "authorized" Watt to report it; the source of Kirwan's information is Blagden by his words.
+
+### L-W6-14
+- claim: De Luc told Watt that Cavendish's memoir sets out Watt's system "word for word" and says nothing of Watt.
+- class: tie
+- source: Muirhead 1846 p.43 (De Luc to Watt, 1 March 1784)
+- type: D
+- quote: "En bref, on expose et prouve votre système, mot pour mot, et on ne dit rien de vous."
+- translation: "In short, your system is set out and proved, word for word, and nothing is said of you."
+- edition opened: https://archive.org/details/correspondenceof00wattrich leaf 185, IMG
+- note: De Luc's opinion; De Luc's later letter (4 March, OCR) says Cavendish's memoir lacks "l'addition du FEU".
+
+### L-W6-15
+- claim: Watt called it "the plagiarism of Mr. C." on 6 March 1784, and in the same letter said his theory is "very different".
+- class: motive
+- source: Muirhead 1846 p.47-48 (Watt to De Luc, 6 March 1784)
+- type: D
+- quote: "the plagiarism of Mr. C., pressing hard upon me. On the slight glance I have been able to give your extract of the paper, I think his theory very different from mine"
+- translation: none needed
+- edition opened: https://archive.org/details/correspondenceof00wattrich leaf 190, IMG
+- note: also "It is barely possible he may have heard nothing of my theory".
+
+### L-W6-16
+- claim: Watt wrote to Fry on 15 May 1784 that Blagden explained his theory to Lavoisier and that Cavendish read a paper on the same idea without naming him.
+- class: motive
+- source: Muirhead 1846 p.61
+- type: D
+- quote: "Soon after I wrote my first paper on the subject, Dr. Blagden explained my theory to M. Lavoisier at Paris; and soon after that, M. Lavoisier invented it himself, and read a paper on the subject to the Royal Academy of Sciences. Since that, Mr. Cavendish has read a paper to the Royal Society on the same idea, without making the least mention of me."
+- translation: none needed
+- edition opened: https://archive.org/details/correspondenceof00wattrich leaf 203, IMG
+- note: Watt's belief; the editor's footnote on the figure of Cavendish's wealth is H.
+
+### L-W6-17
+- claim: Blagden asked Watt on 25 May 1784 whether to print the letter to Priestley entire or to incorporate it in the letter of 26 November 1783; Watt chose to mark the repeated passages with double commas.
+- class: act
+- source: Muirhead 1846 pp.62-65; Blagden 9 Aug 1784, p.68
+- type: D
+- quote: "I have marked off the similar parts, &c., according to your request, as well as I could make them out" (Blagden, 9 Aug 1784)
+- translation: none needed
+- edition opened: https://archive.org/details/correspondenceof00wattrich leaf 206 (p.64), IMG; p.68 OCR
+- note: the double commas of the print are Blagden's marking at Watt's request; Watt's own proof check is not in the documents.
+
+### L-W6-18
+- claim: Blagden states that Cavendish told him and others the conclusion in spring 1783, that he went to Paris "soon after", and that Lavoisier's experiment was on 24 June 1783.
+- class: date
+- source: Crell, Chemische Annalen 1786 vol. 1, pp.58-61
+- type: R
+- quote: "Im Frühjahr 1783. theilte Hr. Cavendish mir und einigen andern Mitgliedern der Kön. Gesellschaft, seinen genauesten Freunden, das Resultat einiger Versuche mit"; "Bald darauf gieng ich nach Paris"; "Dies Verlangen erfüllte er den 24. Jun. 1783. (wie er im neuesten Bande der Pariser Denkschriften anführt.)"
+- translation: "In spring 1783 Mr. Cavendish communicated to me and to some other members of the Royal Society, his closest friends, the result of some experiments"; "Soon after I went to Paris"; "He met this wish on 24 June 1783 (as he states in the latest volume of the Paris Memoirs)."
+- edition opened: https://www.digitale-sammlungen.de/de/view/bsb10072261 images _0067 and _0068 (pp.59-60), IMG
+- note: undated letter; the 24 June date is Lavoisier's.
+
+### L-W6-19
+- claim: Blagden says that he told Lavoisier of Cavendish's experiments "some days before" 24 June, and of "Cavendish's and Watt's conclusions".
+- class: tie
+- source: Crell 1786 pp.60-61
+- type: R
+- quote: "dass ich ihm einige Tage vorher von Hrn. Cavendish's Versuchen Nachricht gegeben hätte"; "dass ich ihn mit Hrn. Cavendish's und Watt's Folgerungen bekannt gemacht hätte, dass nemlich Wasser, und nicht eine Säure, oder irgend ein andres Wesen, aus der Verbindung des Brennbaren in der entzündlichen Luft mit der dephlogistisirten, durch die Verbrennung entstünde"
+- translation: "that I had given him news of Mr. Cavendish's experiments some days before"; "that I had made him acquainted with Cavendish's and Watt's conclusions, namely that water, and not an acid or any other substance, arose from the combination of the combustible part of the inflammable air with the dephlogisticated air by burning"
+- edition opened: https://www.digitale-sammlungen.de/de/view/bsb10072261 images _0068 and _0069, IMG
+- note: Blagden is a party in the dispute (editor, H); Lavoisier's memoir says Cavendish only (Muirhead 1858 p.322, IMG).
+
+### L-W6-20
+- claim: Muirhead's Summary and Appendix state that two passages of Cavendish's paper are in Blagden's hand.
+- class: act
+- source: Muirhead 1846 p.cxxvi; Brougham (Muirhead 1846) p.245, p.250
+- type: H
+- quote: "It is, moreover, not in Mr. Cavendish's hand, but in Sir Charles Blagden's" (Brougham, p.245)
+- translation: none needed
+- edition opened: https://archive.org/details/correspondenceof00wattrich, OCR
+- note: the manuscript was not seen; claim stays H.
+
+### L-W6-21
+- claim: Arago attributes to Priestley, in a paper "dated the 21st of the month" (April 1783), the finding that the water weighs the sum of the two gases.
+- class: content of a paper
+- source: Muirhead 1846 pp.225-226 (translation of Arago's Éloge); Comptes rendus 20 Jan 1840 p.261
+- type: H
+- quote: "Priestley quotes Cavendish's observations in a paper dated the 21st of the month"; "le poids de l'eau qui se dépose sur les parois d'un vase fermé, au moment de la détonation de l'oxygène et de l'hydrogène, est la somme des poids de ces deux gaz"
+- translation: the first quote is the 1846 English; the second: "the weight of the water that is deposited on the walls of a closed vessel, at the moment of the explosion of the oxygen and the hydrogen, is the sum of the weights of these two gases"
+- edition opened: https://archive.org/details/correspondenceof00wattrich, OCR
+- note: PT 73 p.398 date is confirmed IMG; the weights in PT 73 pp.426-427 are "as nearly as I could judge" with no number (section 9).
+
+### L-W6-22
+- claim: Warltire's letter to Priestley is dated "17th April, 1781" in Arago's translator's footnote and "18th April, 1781" in Brougham's footnote.
+- class: date
+- source: Muirhead 1846 p.225 and p.242
+- type: H (both quote a letter printed in Priestley's Experiments and Observations vol. 5, 1781)
+- quote: "dated Birmingham, 17th April, 1781" (p.225); "dated Birmingham, 18th April, 1781" (p.242)
+- translation: none needed
+- edition opened: https://archive.org/details/correspondenceof00wattrich, OCR
+- note: the Summary of Muirhead (p.cxxiv) says "before 18 April"; the letter was not opened by this agent.
+
+---
+
+## 11. Not found
+
+- The letter of Watt to Priestley of 26 April 1783 as a separate whole text: Muirhead prints only parts (pp.21-22 are the extract to De Luc); the press copy was not seen. Searched: the Extracts pp.3-70 (every row of 2.1), the print PT 74, and Muirhead 1858 pp.317-337.
+- Any letter between Cavendish and Watt of 1783-1784 (2.4).
+- Warltire's letter itself (Priestley, Experiments and Observations vol. 5, 1781): not opened (outside this task's list); two dates for it are in section 7.
+- A Blagden account of 1784 on the water question: not found (5.2).
+- Muirhead 1858 for 1784-85 beyond Chapters XX-XXI: the pages on Cavendish, Blagden and the water question in Chapter XXI (pp.326-337) were read in the OCR in part only; pages 323-337 are not all opened as images.
+- De Luc, "Idees sur la meteorologie" (1786-87): not opened (instructed not to search at length).
+- Muirhead 1846 Introductory Remarks (pp.xvii-cxxii): read in part (the passages quoted in 6 and 2.4), not in full.
+- The original press copies and the manuscripts at Aston Hall: not seen (Muirhead 1846 is a reprint).
+- Priestley PT 73: pp.399-415 and pp.428-433 read in OCR only (images for pp.398, 416, 424-427, 434).
+- Muirhead 1846 earlier Extracts (pp.3-17, 24-34, 38-40, 44-47, 49-55, 58-60, 62-63, 65-70): OCR only; the page images for pp.18-23, 35-37, 39, 41-43, 48, 56-57, 61, 64 were opened.
+
+---
+
+## 12. Episode proposals (for the chapter plan; no text)
+
+1. Episode "Three wordings of one sentence": the hypothesis sentence of 21 April 1783 to Black (short, "latent heat"), the 26 April 1783 letter to Priestley (not seen), and the print of 1784 with "latent or elementary heat" and the clause on "so as not to be sensible to the thermometer or to the eye"; with the double commas of Blagden's marking. Documents: Muirhead 1846 pp.18-20, 62-68; PT 74 p.333; 1858 p.328.
+2. Episode "A paper withdrawn": Watt withdraws his paper on 23 June 1783 after Priestley's retort experiment; Watt's letters of 2 May and 23 June 1783; PT 73 pp.416, 431-433 on the same experiment. It joins the unit sections of the Priestley numbers (four flags).
+3. Episode "Blagden's three accounts": Crell 1786 (pp.58-61), Laplace's letter of the "28me" through De Luc, Kirwan's letter, Watt's 22 February 1784 reply. Place the documents side by side; do not decide.
+4. Episode "Watt's own measurements": Watt measures nitrous acid and nitre only; he takes the water proportions from Priestley and from Paris; the 61.5 against 61.617 flag; units of Priestley.
+5. Episode "A page of 1786 in fraktur": Blagden's letter, one paragraph in translation, with the printed date 24 June 1783 from Lavoisier's memoir.
+
+
+## REPORT 11.3 Lavoisier, memoir on the composition of water (Mem. Acad. 1781, pp. 468-494, read Saint-Martin 1783); Meusnier and Lavoisier (pp. 269-283); Traite 1789; Monge, Mem. 1783; Reflexions sur le phlogistique (file `ch06-lavoisier.md`)
+
+STATUS: COMPLETE
+
+# Report of agent s6-lavoisier (chapter 6, stage S6b). Lavoisier on water, 1783 to 1789
+
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch06/lavoisier/`. Scripts: `~/Downloads/my_history_book/code/ch06/step6-checks/lavoisier/` (`s1_memoir1783_checks.py`, `s1b_density_probe.py`; each prints PASS on the last line; FLAG lines are differences between a printed and a computed number, not script failures).
+Section order: A summary and flags (written last, see end of file); B source 1; C source 2; D source 3; E sources 4 to 6; F extra tables; G ledger rows; H not found; I sites.
+Labels: IMG, OCR, REC, NO as in BRIEF-common.md. "Mém." and "Hist." = the two paginations of the volume.
+
+---
+
+# A. SUMMARY AND FLAGS (about 520 words)
+
+Sources opened: (1) Lavoisier, memoir on water, Mém. 1781 pp. 468 to 494 (IMG); (2) Meusnier and Lavoisier, Mém. 1781 from p. 269, and the alcohol memoir (IMG/OCR); (3) Traité élémentaire de chimie, 1789, water chapter and fermentation (IMG/OCR); (4) Monge, Mém. 1783 pp. 78 to 88 (numbers IMG, conclusion OCR); (5) Lavoisier, "Réflexions sur le phlogistique", Mém. 1783 from p. 505 (OCR); (6) priority stories of "rien ne se perd, rien ne se crée".
+
+Main results:
+1. The synthesis of 24 June 1783 was not a weight balance. The airs were not weighed (p. 473); the water was "un peu moins de 5 gros" (360 grains). Equal weight is inferred. The proportion in the memoir (0.86866273 : 0.13133727; hydrogen 13.13 %) comes from later joint work with Meusnier (B.5, B.7).
+2. The Traité of 1789 is the first print of 85 : 15 (hydrogen 15 %) in the sources I opened. It says "n'a point encore été publiée" and gives no weights and no date (tome 1 p. 100; L-S6-13). Mém. 1784 has no such account; the volume for 1785 was not opened.
+3. "Rien ne se crée ... égale quantité de matière avant & après" is on Traité tome 1 pp. 140 to 141. "Rien ne se perd" is not in the Traité, in Mém. 1781, in the Réflexions or in the 1774 memoir. Nearest earlier forms: "rien ne s'anéantit" (Mém. 1781 p. 471) and Meusnier "il n'y a point dans la Nature de déperdition proprement dite" (p. 277). No earlier author is named in the Traité (E.3).
+4. Monge (Mém. 1783) weighed both gases and the liquor in a run of 372 explosions: 98.55 grains short of 2 187.56 grains (4.5 %). He does not conclude that water is composed; he states two readings and says that other experiments must decide (L-S6-28).
+5. Watt is not named in any source opened. Blagden is named only in Mém. 1781 (pp. 472, 478).
+
+FLAGS
+- Reading date of the Meusnier memoir: Wed. 21 April 1784, not 21 Feb. (C.1).
+- "Lavoisier says Blagden told him" (Mém. 1781 p. 472) is a document on one side of one meeting; no document of Blagden for that meeting was found (F.5). Cavendish enters the memoir only through Blagden.
+- Monge's footnote (p. 79) says that in June to Oct. 1783 he did not know of Cavendish's work or of that of Lavoisier and Laplace. The OCR reads the opposite ("je savois"); the image reads "ni que".
+- Meusnier's memoir gives three fractions of hydrogen (1/6, 1/7, 12.7 % in E3) and says the water "n'a jamais égalé rigoureusement" the airs; Lavoisier's memoir says "poids pour poids" (L-S6-4, L-S6-10).
+- Traité internal tension: p. 101 keeps decomposition of water in fermentation "au moins jusqu'à un certain point"; pp. 149 to 151 say it is not necessary and retract Mém. 1781 pp. 491 to 494 (L-S6-17, L-S6-18).
+- Fermentation tables of the Traité: each side totals 510 livres, but the elements do not balance (oxygen out lower by 2 livres 2 onces 5 gros 19.36 grains; hydrogen out higher by 2 l 2 on 6 g 57.30 gr). 8 FLAG lines in `s3_fermentation_table_checks.py`.
+- Printed against computed: Monge p. 84 corrected total 27,56 grains against 27,92 computed (0.36 grain); Mém. 1781 p. 474 oxygen share 0.86866273 against 0.86866223 computed (B.7); alcohol "un septième" is 1/6.4 (B.8).
+- Monge's inflammable air is 1.78 times denser than the Traité table (108.86 against 61.15 grains per pied cube); his hydrogen share by weight is 19.8 %, against 13.13 % (1781), 15 % (1789), modern 11.19 %.
+- Traité density of water: 70 livres per pied cube (tome 2 p. 263); 576 and 72 grains per once and gros are fixed only by Table II (p. 242), whose 0,5 row is uncertain.
+- Scan id `b28777050_0003` is tome 3; the Traité text is in `_0001` and `_0002`.
+- The Réflexions and pp. 86 to 88 of Monge are OCR only; no reading date for Monge or the Réflexions; the 1785 volume, the 1787 nomenclature and Traité tome 3 were not opened (H).
+
+Full contents: B source 1; C source 2; D source 3; E sources 4 to 6; F dates, words, names, proportions; G ledger rows L-S6-1 to L-S6-33 and episode proposals; H not found; I sites and tools.
+
+---
+
+# B. SOURCE 1. Lavoisier, memoir on the composition of water (Mém. 1781, pp. 468 to 494)
+
+## B.1 Head (IMG)
+
+- Scan: archive.org `histoiredelacad81hist` (Histoire de l'Académie royale des sciences, avec les Mémoires de mathématique et de physique, "Année M.DCCLXXXI", Paris, de l'Imprimerie royale, M.DCCLXXXIV). Title page read in the OCR of leaf 1-5 (OCR, "ANNÉE M.DCCLXXXI ... DE L'IMPRIMERIE ROYALE ... M.DCCLXXXIV"); the year of printing 1784 is also on the running texts of the table. First printing of the volume. Not a reprint.
+- Leaf rule of the **Mémoires** part of this scan (tested on p. 472 = leaf 630, p. 468 = leaf 626): **leaf = page + 158 for pp. 468 to 483**. Leaves 642 and 643 are two photographs of an open book with marker tabs (scan artefact, no text). **From p. 484 on: leaf = page + 160** (p. 484 = leaf 644, p. 485 = leaf 645, p. 487 = leaf 647, p. 489 = leaf 649, p. 493 = leaf 653, p. 494 = leaf 654 IMG).
+- **Histoire** part of the same scan: leaf = page + 14 (p. 21 = leaf 35, p. 23 = leaf 37, p. 25 = leaf 39; IMG).
+- The memoir covers **Mém. pp. 468 to 494** (first page 468 IMG with the title and the footnote; last page 494 IMG: text ends p. 494, then an ornament; p. 495 begins Vicq d'Azyr). Confirmed: 468 to 494.
+- Title as printed (p. 468, IMG): "MÉMOIRE Dans lequel on a pour objet de prouver que l'Eau n'est point une substance simple, un élément proprement dit, mais qu'elle est susceptible de décomposition & de recomposition *." Byline: "Par M. LAVOISIER." (Lavoisier alone. "M. de la Place" and "M. Meusnier" are named inside the text, not under the title.)
+- Footnote * (p. 468, IMG), word for word: "Ce Mémoire a été lû à la Rentrée publique de la Saint-Martin 1783; depuis on y a fait quelques additions relatives au travail fait en commun avec M. Meusnier, sur le même objet. Il auroit dû se trouver placé avant celui lû par M. Meusnier, à la Séance publique de Pâques 1784: Voyez page 269." (translation by the agent: "This memoir was read at the public reopening of Saint-Martin 1783; since then some additions have been made to it, relating to the work done in common with M. Meusnier on the same subject. It should have been placed before the one read by M. Meusnier at the public session of Easter 1784: see page 269.") This is the **print's own statement of additions**; it names the additions "relative to the work done with Meusnier".
+- The table of the Mémoires part (OCR, leaf near the start of the volume) lists "Mémoire où l'on prouve par la décomposition de l'Eau ... Par M. Meusnier & Lavoisier ... 269" and the Lavoisier memoir at p. 468 ("Mémoire dans lequel on a pour objet de prouver que l'Eau n'est point une substance simple ... de recomposition"); Lavoisier's memoir on air fixe (formation of the acid called air fixe) is at p. 448.
+
+## B.2 Where the Histoire part reports it (IMG for pp. 21, 23, 25; OCR for pp. 22 and 24)
+
+Hist. pp. 21 to 25: article "SUR LA FORMATION ET LA DÉCOMPOSITION DE L'EAU" (p. 21 IMG). Marginal note on p. 21 (IMG): "V. les Mém. pages 468 & 269." The article is unsigned (the Histoire part is the work of the secretary; the print does not name him here; no author claimed).
+- Hist. p. 21 (IMG): "Une expérience faite par M. Macquer, en 1776, & qu'il rapporte dans son Dictionnaire, pouvoit faire soupçonner qu'il se forme de l'eau dans la combustion de l'air inflammable avec l'air commun. Au mois de Juin 1783, M. Lavoisier qui, d'après des vues fondées sur une théorie déjà confirmée par beaucoup d'expériences, avoit préparé un appareil pour faire brûler dans des vaisseaux clos l'air inflammable avec l'air vital, trouva qu'il résultoit de cette combustion un liquide qui n'étoit que de l'eau très-pure, & dont le poids étoit sensiblement égal à celui des deux airs employés. Il apprit alors que M. Cavendish avoit retiré de l'eau par la même opération, & peu de temps après, M. Monge, alors à Mézières, avoit, en employant un autre appareil, fait la même expérience plus en grand, & en avoit déduit le même résultat, mais d'une manière plus précise encore..." (Hist. p. 22, OCR).
+- Hist. p. 22 (OCR): "Cette expérience prouve que dans la combustion de l'air inflammable & de l'air vital, il se forme une quantité d'eau égale au poids de ces airs considérés dans l'état de pureté ... Rien ne se perd dans cette expérience que la lumière & la chaleur qui s'échappent au travers du vaisseau." (a statement of the conservation of weight in a closed system, with the exception of light and heat; type D, 1784 print.)
+- Hist. p. 23 (IMG): the decomposition by Lavoisier and Meusnier ("M.rs Lavoisier & Meusnier imaginèrent d'essayer de le retirer de l'eau ...").
+- Hist. p. 24 (OCR) to p. 25 (IMG): "La théorie que M. Lavoisier a publiée, sur la formation & la décomposition de l'eau, n'a pas été adoptée généralement par les Chimistes ... il faut ou reconnoître que l'eau est formée par ces deux fluides, moins la quantité de lumière & de chaleur, qui en faisoit peut-être une des parties constituantes, ou que chacun de ces fluides n'est que l'eau combinée avec la lumière & la chaleur, de deux manières différentes. Jusqu'ici aucune expérience directe ne détruit ni ne confirme aucune de ces deux opinions, il semble qu'on doit pencher vers celle des deux qui paroît la plus naturelle, la plus simple, & alors tout l'avantage ne doit-il pas être pour celle de M. Lavoisier?" (Hist. p. 25, IMG). **This is a statement in the Histoire of 1784 that two readings stay open (water = two airs minus heat and light; or each air = water plus heat and light). No person is named for the second reading.** The Histoire does not name Watt; the whole volume has no "Watt" in the OCR (0 hits; label OCR).
+- The Histoire does not name the day of the reading here; it names "Au mois de Juin 1783" for the experiment, and no opinion of commissioners (no commission is named for this memoir).
+
+## B.3 The earlier printing (found): Rozier, Observations sur la physique, tome XXIII Part II, December 1783, pp. 452 to 455
+
+- Scan: archive.org `observationsetm23pari` (Observations et Mémoires sur la Physique, sur l'Histoire Naturelle et sur les Arts et Métiers; Tome 23). Leaf = page + 24 (p. 453 = leaf 477, p. 454 = leaf 478, p. 455 = leaf 479, p. 456 = leaf 480; IMG for the tops). Running head of p. 452: "Tome XXIII, Part. II, 1783. DÉCEMBRE." (OCR; the footer of the preceding page).
+- Heading (p. 452, IMG, lower part seen): "EXTRAIT D'UN MÉMOIRE Lu par M. Lavoisier, à la Séance publique de l'Académie Royale des Sciences du 22 Novembre, sur la nature de l'Eau, & sur des expériences qui paroissent prouver que cette substance n'est point un élément proprement dit, mais qu'elle est susceptible de décomposition & de recomposition." **This gives a date for the reading: 22 November 1783** (a Saturday, computed with Python; type D: a journal printed in Dec. 1783). The Académie volume says only "Saint-Martin 1783".
+- The extract is a summary in the third person by an unnamed writer ("M. Lavoisier & M. de la Place se sont proposé de le constater par une expérience en grand"). It is not the text of the memoir. It differs from the Mém. 1781 text: no weights, no proportion, no densities, no "principe oxygine", no Meusnier; it uses "air déphlogistiqué" (not "air vital", not "principe oxygine").
+- Extract, p. 452 (IMG): "Dès l'année 1777, dans une suite d'expériences faites en commun par M. Lavoisier & M. Bucquet ... M. Cavendish a fait la même remarque en Angleterre, & il a de plus observé, en opérant dans des vaisseaux secs, qu'il se déposoit sur les parois une portion d'humidité sensible."
+- p. 452 to 453 (IMG): "M. Lavoisier a donné, dans le mois de Juillet ou d'Août dernier, à l'Académie, une description détaillée de cet appareil. La quantité d'air inflammable qui fut brûlée dans cette expérience, étoit d'environ trente pintes, & celle d'air déphlogistiqué de quinze à dix-huit." (**volumes in pintes: 30 and 15 to 18; ratio 1.67 to 2.0 inflammable to dephlogisticated**; the Mém. 1781 text of 1784 has no such volumes.)
+- p. 453 (IMG): "L'expérience finie, on parvint à rassembler presque toute l'eau, par le moyen d'un entonnoir, & son poids se trouva de près de 5 gros; ce qui répondoit à-peu-près au poids des deux airs réunis. Cette eau étoit aussi pure que l'eau distillée."
+- p. 453 (IMG): "Peu de temps après, M. Monge a fait adresser à l'Académie le résultat d'une combustion semblable, faite à Mézières, avec un appareil tout différent, & qui peut-être est plus exact. Il a déterminé, avec un grand soin, la pesanteur des deux airs ... **Enfin, on vient d'apprendre, par une Lettre écrite de Londres par M. Blagden à M. Bertholet, que M. Cavendish avoit répété dernièrement la même expérience par différentes voies, & que, quand la quantité des deux airs étoit bien proportionnée, il avoit obtenu constamment le même résultat.**" (Bertholet = Berthollet; the spelling is the print's.) Translation by the agent: "Lastly, one has just learned, by a letter written from London by M. Blagden to M. Berthollet, that M. Cavendish had lately repeated the same experiment by different ways, and that when the quantity of the two airs was well proportioned he had always obtained the same result."
+- **Difference of the two prints on the news of Cavendish:** the Rozier extract (Dec. 1783) puts the news of Cavendish's repetition as a letter from Blagden to Berthollet received lately ("on vient d'apprendre"), and does not say that Blagden was present on 24 June. The Mém. 1781 text (printed 1784) says that Blagden was present on 24 June 1783 and told them that Cavendish "avoit déjà essayé" and had obtained "une quantité d'eau très-sensible". The two statements are different documents about two different pieces of news (the letter to Berthollet; the oral statement of 24 June) and the print does not reconcile them. The Histoire (Hist. p. 21, 1784) follows the Mém. line ("Il apprit alors").
+- p. 453 to 455: decomposition of water by iron filings under mercury (a jar of crystal; "limaille d'acier très-pure"), the argument "on est encore presque invinciblement conduit à conclure que l'eau n'est point une substance simple, un élément proprement dit" (p. 454, OCR), and the end (p. 455, IMG): "C'est que si la décomposition de l'eau dans une multitude d'opérations de la Nature & de l'Art n'est pas rigoureusement démontrée, elle est au moins infiniment probable." (translation: "if the decomposition of water in a multitude of operations of nature and of art is not rigorously demonstrated, it is at least infinitely probable.")
+- No other earlier printing of the memoir found: Rozier tome XXIV (1784) has the Meusnier memoir (see C), not this one. The Journal de physique was not opened.
+
+## B.4 Argument of the memoir in numbered steps (pages in Mém. 1781, IMG unless OCR is stated)
+
+Definitions at the start (p. 468, IMG): "l'air inflammable dont j'entends parler dans ce Mémoire, est celui qu'on obtient, soit de la décomposition de l'eau par le fer seul, soit de la dissolution du fer & du zinc dans les acides vitriolique & marin; que, comme il paroît prouvé que dans tous les cas cet air vient originairement de l'eau, je l'appellerai, lorsqu'il se présentera dans l'état aériforme, *air inflammable aqueux*; & lorsqu'il sera engagé dans quelque combinaison, *principe inflammable aqueux*." The memoir leaves open (p. 468) whether there are several kinds of inflammable air ("une question que je n'entreprendrai pas de résoudre dans ce moment"). Weight of the air: "Cet air pèse douze fois & demie moins que l'air commun, lorsqu'il est porté au dernier degré de pureté ... c'est au moins ce qui résulte des expériences que nous avons faites en commun, M. Meusnier & moi, & qui sont imprimées dans ce Volume".
+
+| Step | Page | Premise, observation or conclusion | Assumption needed and not stated, or stated |
+|---|---|---|---|
+| 1 | 469 | Premise (result as a rule): a little less than two parts (volume) of "air inflammable aqueux" burned with one part of "air vital", both "parfaitement purs": all of both airs is absorbed and a quantity of water "égale en poids à celui des deux airs" is found on the mercury. In case of mixture a residue and a "deficit" equal to the residue. | Stated: purity of the airs ("une condition ... difficile à obtenir"). Not stated: how the weight of the airs is known. |
+| 2 | 469 | The water is "parfaitement pure & dans l'état d'eau distillée"; sometimes a little "air fixe": then the inflammable air held carbonaceous matter in solution, or one of the two airs was mixed with air fixe. | Stated. |
+| 3 | 469 | "on a voulu élever quelque doute sur l'antériorité de cette découverte, je me crois obligé d'entrer dans quelques détails" (the priority sentence; the print names no one; see F.5). | none |
+| 4 | 469 to 470 | 1776 or 1777: Macquer, with Sigaud de la Fond present, held a white porcelain saucer over the flame of inflammable air and found drops "de l'eau pure" (cites the Dictionnaire de Chimie, 2nd ed., art. Gaz inflammable). Lavoisier "n'eus pas connoissance alors de l'expérience de M. Macquer". | Use of work (Macquer, in print, cited). |
+| 5 | 470 | Sept. 1777: Lavoisier and Bucquet burned inflammable air from iron and vitriolic acid in a bottle of five or six pintes with lime water poured through the flame: no precipitation: the product is not air fixe. | Observation only. Bucquet's opinion refuted. |
+| 6 | 470 to 471 | Winter 1781 to 1782, with Gingembre: a bottle of six pintes; air vital burned in inflammable air through a copper tube; lime water, distilled water, weak alkali: no acid, no fixed air. "Ces résultats me surprirent" (his theory expected an acid). | Stated: that an acid forms in every combustion (his earlier rule). |
+| 7 | 471 | "Cependant rien ne s'anéantit dans les expériences; la seule matière du feu, de la chaleur & de la lumière, a la propriété de passer à travers les pores des vaisseaux; les deux airs qui sont des corps pesans, ne pouvoient donc avoir disparu, ils ne pouvoient être anéantis: de-là la nécessité de faire les expériences avec plus d'exactitude & plus en grand." | **The sentence is the memoir's statement of conservation of weight as a premise** (see B.6). Fire matter is the only passer through vessel walls: asserted, not tested here. |
+| 8 | 471 to 473 | The experiment of 24 June 1783 (B.5). | Fire matter has no weight: stated as an objection on p. 473, answered "pour la négative" by facts in a memoir "déposé depuis plusieurs mois au Secrétariat". |
+| 9 | 473 to 474 | Conclusion drawn the next day, 25 June, at the Académie: "l'eau n'est point une substance simple, & qu'elle est composée poids pour poids d'air inflammable & d'air vital" (pp. 473 to 474). | The "poids pour poids" rests on: no residue and "le tout est égal à ses parties" (p. 473), on the weightlessness of fire matter, and on the tightness of the leather pipes, which was NOT assured (p. 473: they "n'étoient pas absolument imperméables à l'air"). |
+| 10 | 474 | Monge's parallel experiment (Mézières) known "quelques jours après par une lettre ... à M. Vandermonde" read at the Académie: pure water of nearly the weight of the airs; weight of the two airs measured with care, "opéré sans perte". | Use of work (judgement in print). |
+| 11 | 474 to 475 | Proportion and densities, "en rapprochant le résultat de ces premières expériences de ceux que nous avons obtenus, M. Meusnier & moi, dans des expériences faites postérieurement en commun": 12 parts of air vital to 22.924345 of inflammable by volume; weights of the airs per pouce cube; one livre of water = 0.86866273 livre oxygine + 0.13133727 inflammable (table B.7). "on ne peut disconvenir qu'il ne reste encore quelque incertitude sur l'exactitude de cette proportion" (p. 474). | **The figures come from work after the reading (winter 1783 to 1784 with Meusnier): an addition by the print's own rule (footnote p. 468).** Densities: p. 474 "ainsi qu'il résulte des expériences faites avec M. Meusnier"; the same densities (0.47317, 0.03745, 0.6950) are printed as "les pesanteurs spécifiques dont je suis parti" in the memoir on air fixe, Mém. p. 449 (OCR; read for the source of the density, not a source of this task). |
+| 12 | 475 | "Cette seule expérience de la combustion des deux airs, & leur conversion en eau, poids pour poids, ne permettoit guère de douter que cette substance, regardée jusqu'ici comme un élément, ne fût un corps composé: mais pour constater une vérité de cette importance, un seul fait ne suffisoit pas; il falloit multiplier les preuves & après avoir composé artificiellement de l'eau, il falloit la décomposer". Decomposition tried "pendant les vacances de 1783"; "j'ai rendu compte très-sommairement du succès de mes tentatives, dans un Mémoire lû à la Rentrée publique de la Saint-Martin, & dont l'Extrait a été publié dans plusieurs Journaux". | The print says here that the decomposition was reported at Saint-Martin; the footnote of p. 468 says the whole memoir was read then. The two statements are not reconciled. The extract in Rozier (B.3) is one of the "Journaux". |
+| 13 | 475 to 477 | If water is made of "principe oxygine" and "principe inflammable aqueux", it can be decomposed only by a body with more affinity for oxygine: iron, zinc, charcoal (Bergman: iron filings in distilled water give Aethiops martial and inflammable air; Fontana: quenched charcoal; Sage: red-hot iron, from Hassenfratz, Stoutz, d'Hellancourt). Laplace's note of Sept. 1783, quoted: the metal dissolves "sous forme de chaux, c'est-à-dire, uni à l'air vital"; the acid does not supply the air vital (no sulphurous acid, same alkali to saturate); "Il ne reste donc que l'eau". | Laplace's argument is a quoted document inside the memoir (the quotation begins "Par l'action des acides" and runs to p. 477 "se décompose dans ces opérations"). It uses **"air vital"** (Laplace as quoted). Assumption: the iron does not take oxygen from anything else (excluded: atmosphere, acid; not excluded: water in the filings or in the acid). |
+| 14 | 478 | Cold experiment: jars of mercury with boiled distilled water and pure filings, left "plusieurs mois": the filings become Aethiops martial; **"un quintal ou cent livres de limaille de fer, acquéroient ... vingt-cinq livres d'augmentation de poids, & qu'il se dégageoit en même temps 538 pieds cubes 1/3 d'air inflammable très-léger, pesant 3 livres 12 onces 3 gros 60 grains"**; "ces quantités sont même au moins du douzième plus fortes quand on opère avec du fer parfaitement pur". | The conversion pied cube to pouce cube is not printed (538 1/3 x 1728 = 930240, against 930198 on p. 489: see F.2). |
+| 15 | 478 to 479 | Blagden, "qui étoit à Paris", gave "une connoissance très-exacte" of Priestley's experiments on the revivification of metallic calces in inflammable air ("M. Magellan & plusieurs autres Physiciens Anglois en avoient déjà écrit à différens Membres de l'Académie"). Priestley: minium in inflammable air by a burning lens: 101 measures reduced to 2. Priestley concluded that inflammable air is phlogiston ("comme l'avoit avancé M. Kirwan"). Lavoisier: "J'observerai que M. Priestley n'a pas fait attention à une circonstance capitale": the lead loses about one twelfth of its weight (oxygen), no elastic fluid remains, the inflammable air disappears: "il est clair que M. Priestley a formé de l'eau sans s'en douter" (p. 479, judgement in print). | Assumption: the minium contains air vital for one twelfth of its weight; the water that forms was not weighed by Priestley. |
+| 16 | 480 to 483 | Numerical balances (tables B.8): Lavoisier's reduction of minium by charcoal in a retort in 1774 (the "Opuscules" of 1774, "Voyez page 270"), re-read through the new composition of water: 58 3/4 grains of water; the composition of minium by 6 onces and by quintal; of air fixe (72.125 oxygine, 27.875 carbon); Priestley's minium (108 mesures = 166 2/8 pouces cubes per ounce); red precipitate of mercury; calx of tin. | See B.8. The 58 3/4 grains of water use the proportion of p. 475 (the sum of 51.05 and 7.70). "j'ai prouvé ensuite par une expérience directe que cette perte de poids étoit due à l'eau qui passoit dans la distillation" (p. 480): the experiment is not described. |
+| 17 | 484 to 485 | Other calces; iron calx keeps the oxygine of Aethiops (the reduction stops there). Volatile alkali; "une nouvelle espèce d'eau" from the detonation of ammoniacal nitre (a statement of interest: "j'en entretiendrai particulièrement l'Académie"). | "peut-être" statements. |
+| 18 | 485 | "Tel étoit l'état de nos connoissances ... lorsque nous nous trouvâmes insensiblement engagés, M. Meusnier & moi, à reprendre cette question sous un autre point de vue, pendant l'hiver de 1783 à 1784. La commission dont nous fûmes chargés par l'Académie, d'après les ordres du Roi, pour la perfection des machines aérostatiques ..." "Le Mémoire que nous avons donné en commun à la rentrée publique de Pâques 1784, sur ce sujet, ayant été imprimé avant celui-ci, j'y renvoie les lecteurs" (footnote: "Voyez ci-dessus, page 269"). | **Passage of 1784: after the reading of Nov. 1783 (addition).** |
+| 19 | 486 to 489 | The gun-barrel apparatus (B.9) and the copper barrel; decomposition of water by red-hot iron; the iron gains "d'environ 25 livres par quintal"; the volume of inflammable air per quintal of iron: 930198 pouces cubes, or 538 pieds cubes 1/3, weight 3 livres 77986075 (see F.2). | Addition of 1784 by the footnote of p. 468 (the common work with Meusnier). |
+| 20 | 489 to 491 | Quenching red-hot bodies under a bell jar: only iron and zinc give inflammable air; charcoal gives it mixed with air fixe; gold (30 marcs) and silver gave none. Vegetation: water is decomposed in an inverse order (the air vital is freed). | Observation. |
+| 21 | 491 to 494 | Spirituous fermentation as a decomposition of water: the carbonaceous matter of sugar takes the oxygine (air fixe given off) and the inflammable principle fixes with carbonaceous principle to make alcohol. Combustion of alcohol: weight of the water larger than the weight of alcohol burned. Meusnier's apparatus (a Quinquet lamp under a copper chimney 2 pieds high; serpentine of 15 to 18 pieds): "chaque livre de seize onces donne ... dix-huit onces quatre à cinq gros d'eau très-pure, ce qui fait deux onces & demie d'augmentation par livre; c'est à très-peu-près un septième" (p. 493). The conclusion (p. 494): "l'augmentation de poids, la fixation d'air, est un phénomène général de toute combustion; ... enfin, que l'eau est un composé du principe oxygine uni à un principe inflammable." | Stated: "il y a des évaluations & des erreurs inévitables, qui peuvent influer sur l'exactitude du résultat" (p. 493). The words "l'eau est un composé du principe oxygine uni à un principe inflammable" are the conclusion of the whole memoir. |
+
+**What is excluded (named by the memoir) and what is not.** Excluded: that the product is air fixe (Bucquet, lime water, p. 470); that it is an acid (p. 471); that it is moisture of the airs (the Meusnier memoir, Mém. p. 270, OCR: the water of the airs is "d'une cause aussi légère"; not read in full here, see C); that the acid supplies the oxygen in the dissolution (Laplace's note, p. 476 to 477, from the saturation by alkali); that the atmosphere supplies it (closed vessels). Not excluded by the memoir: that the iron calx contains water (the filings and Aethiops are not analysed for water; the memoir does not say how the Aethiops was dried); that the two airs are water with heat and light (the Histoire of 1784, Hist. p. 25, names this alternative and says no direct experiment settles it); that inflammable air is phlogiston (Priestley/Kirwan: Lavoisier's reply is the weight of the lead, p. 479); that there are several kinds of inflammable air (left open, p. 468); that fire matter has weight (taken as negative on facts of another memoir, p. 473).
+
+## B.5 The experiment of 24 June 1783 (p. 472 to 474, IMG)
+
+Paragraph copied from the image (p. 472): "Ce fut le 24 Juin 1783 que nous fîmes cette expérience, M. de la Place & moi, en présence de M.rs le Roi, de Vandermonde, de plusieurs autres Académiciens, & de M. Blagden, aujourd'hui Secrétaire de la Société royale de Londres; ce dernier nous apprit que M. Cavendish avoit déjà essayé, à Londres, de brûler de l'air inflammable dans des vaisseaux fermés, & qu'il avoit obtenu une quantité d'eau très-sensible." Confirmed IMG, word for word as the step 5 row quotes (the row's ellipsis stands for "plusieurs autres Académiciens, & de M. Blagden, aujourd'hui Secrétaire de la Société royale de Londres"). Translation by the agent: "It was on 24 June 1783 that we made this experiment, M. de la Place and I, in the presence of MM. le Roi, Vandermonde, several other Academicians, and Mr. Blagden, today Secretary of the Royal Society of London; the latter told us that Mr. Cavendish had already tried, in London, to burn inflammable air in closed vessels, and that he had obtained a very sensible quantity of water."
+- Apparatus (pp. 471 to 472): a second "caisse pneumatique" built so that one box gives the inflammable air and the other the air vital; "un double ajutoir" (a double nozzle of copper with a tap for each air, ground into the upper tubulure of the bell jar like a crystal stopper); bell jar plunged on mercury; flexible leather pipes from the boxes to the bell jar. Volumes of the airs: **not printed in the Mém. 1781 text** (the Rozier extract prints "environ trente pintes" and "quinze à dix-huit"). How the airs were made: not stated (the inflammable air is "celui qu'on obtient" from iron or zinc and the acids, p. 468). How they were measured: not stated (the pneumatic boxes "que j'ai décrites dans un Mémoire particulier", p. 469). Spark/ignition: not stated. The tap opening was set by eye: "en observant la couleur & l'éclat du dard de flamme ... la juste proportion des deux airs donnoit la flamme la plus lumineuse & la plus belle" (p. 472). The airs burned "jusqu'à ce que nous eussions épuisé la provision que nous en avions faite". Collection of the water: a saucer passed under the bell jar without leaving the mercury, then water and mercury poured into a glass funnel; the water gathered in the tube of the funnel: "elle pesoit un peu moins de 5 gros" (p. 473, IMG; 5 gros = 360 grains by the ratio 72 grains to the gros, F.3). Time: "en quinze ou vingt minutes" the surface of the mercury was covered with drops (p. 472).
+- Tests of the water (p. 473): no reddening of litmus, no greening of syrup of violets, no precipitation of lime water, "par tous les réactifs connus, on ne put y découvrir le moindre indice de mélange".
+- **Error statements:** "il ne nous a pas été possible de nous assurer de la quantité exacte des deux airs dont nous avions ainsi opéré la combustion" because the leather pipes "n'étoient pas absolument imperméables à l'air" (p. 473). Temperature, barometer, loss and acid: **none printed** (no temperature, no barometer height for this experiment; no weight of the airs; "sans aucun autre résidu").
+- Inference printed (p. 473): "de ce que nous n'avions obtenu que de l'eau pure dans cette expérience sans aucun autre résidu, nous nous sommes cru en droit d'en conclure que le poids de cette eau étoit égal à celui des deux airs qui avoient servi à la former." Objection printed in the same place: that heat and light matter has no weight: "on pouvoit regarder cette supposition comme gratuite".
+- **Step 5 claim tested ("the synthesis of 24 June 1783 was not a weight balance; the proportions come from later work with Meusnier"): CONFIRMED IMG.** The print says in so many words that the quantity of the airs could not be assured (p. 473), gives only the weight of the water ("un peu moins de 5 gros"), and draws the proportion (p. 474) from "des expériences faites postérieurement en commun" with Meusnier. The equality "poids pour poids" is inferred, not measured, on the evidence of this text.
+- Date of the news of Cavendish's work: given by the memoir as 24 June 1783 (before or on the day of the synthesis). The Rozier extract of Dec. 1783 gives a later piece of news (letter of Blagden to Berthollet, "on vient d'apprendre").
+- The next day, 25 June: "nous en rendîmes compte dès le lendemain 25 à l'Académie" (p. 473). 24 June 1783 was a Tuesday, 25 June a Wednesday (Python); an Académie meeting day.
+
+## B.6 Conservation of weight in the memoir
+
+- p. 471 (IMG): "Cependant rien ne s'anéantit dans les expériences; la seule matière du feu, de la chaleur & de la lumière, a la propriété de passer à travers les pores des vaisseaux; les deux airs qui sont des corps pesans, ne pouvoient donc avoir disparu, ils ne pouvoient être anéantis." (translation by the agent: "Yet nothing is annihilated in experiments; only the matter of fire, of heat and of light has the property of passing through the pores of vessels; the two airs, which are heavy bodies, could not therefore have disappeared, they could not be annihilated.")
+- p. 473 (IMG): "il n'est pas moins vrai en Physique qu'en Géométrie, que le tout est égal à ses parties" and the weightless-fire objection.
+- p. 494 (IMG): "puisqu'un corps ne peut donner un résultat plus pesant qu'il ne l'est lui-même" (fermentation argument).
+- The wording "rien ne se perd, rien ne se crée" is not in the memoir. "rien ne s'anéantit" is (p. 471). Hist. p. 22 (OCR): "Rien ne se perd dans cette expérience que la lumière & la chaleur qui s'échappent au travers du vaisseau."
+
+## B.7 Table of the proportion of the two airs in water, as printed (pp. 474 to 475, IMG) and recomputed
+
+Printed inputs: air vital 0.47317 grain per pouce cube; air inflammable 0.037449 grain per pouce cube (printed "0^{grains},037449"), "à 28 pouces de pression & à 10 degrés du thermomètre" (the thermometer scale is not named on p. 474). The print does not say that a "grain" is the grain of the poids de marc; the sums of pp. 475 and 480 use 72 grains to the gros (F.3). The same densities appear on Mém. p. 449 (OCR) as "0,47317" and "0,03745" grain.
+
+| Quantity | Printed (page) | Recomputed (script `s1_memoir1783_checks.py`) | Verdict |
+|---|---|---|---|
+| Volume proportion, air vital : air inflammable | 12 : 22.924345 (p. 474) i.e. 1 : 1.91036 | 32321.29 / 16919.07 = 1.91035 (p. 475 values) | consistent |
+| Per livre of water, air vital ("principe oxygine") | 0.86866273 livre (p. 474) | 12 x 0.47317 / (12 x 0.47317 + 22.924345 x 0.037449) = 0.86866223 | **FLAG: differs in the 7th decimal (5 x 10^-7)**; the 8-digit print does not follow from the printed inputs to 8 digits |
+| Air inflammable | 0.13133727 livre | 0.13133777 | same flag |
+| Sum | 1.00000000 | 1 | OK |
+| In onces, gros, grains: principe oxygine | 13 o 7 g 13.6 (p. 475) | 13 o 7 g 13.596 | OK |
+| principe inflammable | 2 o 0 g 58.4 | 2 o 0 g 58.404 | OK |
+| Total | 16 o | 9216 grains = 16 x 576 | OK (576 grains to the once is implied by the sum, not printed) |
+| Volume of air vital, pouces cubes | 16919.07 | 0.86866273 x 9216 / 0.47317 = 16919.07 | OK |
+| Volume of air inflammable | 32321.29 | 32321.40 with 0.037449; 32321.29 with density 0.0374491 (implied) | **FLAG small: 0.11 pouce cube (3 x 10^-6 relative)**; consistent with the use of an unrounded density |
+| Total | 49240.36 | 16919.07 + 32321.29 = 49240.36 | OK |
+| Weight ratio, vital : inflammable | not printed | 0.86866273 / 0.13133727 = 6.614 : 1; 86.87 % and 13.13 % | derived |
+
+- The proportion "by weight about 85 to 15" of the step 5 row is **not in the memoir**. The memoir prints 0.86866273 to 0.13133727 (86.87 to 13.13), derived from a volume ratio that is itself "à très-peu près". Step 5's "85 to 15" is the agent's approximation: **not supported as a printed figure**.
+- Modern comparison (column "modern", not from a source of 1783): the mass fraction of oxygen in water computed from today's standard atomic weights (O 15.999, H 1.008) is 88.81 percent, hydrogen 11.19 percent. The memoir's 86.87 to 13.13 differs by 1.9 points of oxygen. The volume ratio 1 : 1.91 against the modern 1 : 2 (volumes of the two gases at equal conditions). These are the agent's computations from standard values; the memoir's data do not contain them.
+- The density of the inflammable air used: 0.037449 grain per pouce cube at 28 pouces and 10 degrees; common air is not printed in the memoir; p. 468 says the inflammable air weighs "douze fois & demie" less than common air; p. 487 says "environ de deux vingt-cinquièmes de celle de l'air commun" (2/25 = 0.08, i.e. 12.5 times lighter). The density ratio vital : inflammable is 12.635. Cavendish's value of 1766 (chapter 5) is not compared here (see section F.4: left to the chapter text, the value is in `ch05-cavendish.md`).
+- "Whose measurement, which page": the memoir says "ainsi qu'il résulte des expériences faites avec M. Meusnier" (p. 474); the same three densities are printed as the values from which the experiments of the memoir on air fixe start ("les pesanteurs spécifiques dont je suis parti", Mém. p. 449, OCR). No density of 1783 by Lavoisier alone is quoted.
+
+## B.8 Weighings and volumes of the numerical sections (pp. 478 to 483, 489, 493; IMG for pp. 478, 480 to 483, 489, 493)
+
+Recomputed in `s1_memoir1783_checks.py` (all differences listed).
+
+| Item (page) | Printed | Computed | Verdict |
+|---|---|---|---|
+| Iron filings, quintal (p. 478) | +25 livres; 538 1/3 pieds cubes of inflammable air; weight 3 l 12 o 3 g 60 gr | 3 l 12 o 3 g 60 gr = 3.7799 livres | consistent with 930198 pouces x 0.03745 = 3.7799 |
+| Air fixe from minium, p. 480 | 560 pouces cubes at 15.5 degrees, reduced to 545.7 at 10 degrees; 0.695 grain per pouce cube; total 0 o 5 g 19 1/4 | 545.7 x 0.695 = 379.26 grains = 5 g 19.26 | OK |
+| Retort residue, p. 480 | lead 5 o 3 g 12; unburnt charcoal 0 o 4 g 54; sum 5 o 7 g 66 | 5 o 7 g 66 | OK |
+| Total of product | 6 o 5 g 13 1/4 | 6 o 5 g 13 1/4 | OK |
+| Employed | 6 o 6 g 0 (6 onces minium + 6 gros charcoal) | | |
+| Loss | 58 3/4 grains (image; the OCR reads 58 1/4: **OCR wrong, IMG right**) | 6 o 6 g - 6 o 5 g 13 1/4 = 58 3/4 | OK |
+| Water 58 3/4 = oxygine 51.05 + inflammable 7.70 | 58 3/4 | 58.75 | OK (the OCR "58 1/4" would not add up) |
+| Charcoal consumed | 1 gros 18 grains | 6 g - 4 g 54 = 90 gr = 1 g 18 | OK |
+| True carbonaceous matter | 1 g 10 3/10 gr ("1 gros 10,3 grains" on p. 481) | 90 - 7.70 = 82.3 = 1 g 10.3 | OK |
+| Loss of minium, p. 481 | 4 g 60 gr = 51.05 + 2 g 68.95 + 1 g 12 | 51.05 + 144 + 68.95 + 72 + 12 = 348 = 4 g 60 | OK |
+| Composition of 6 onces minium, p. 481 | lead 5 o 3 g 12; air fixe 0 o 1 g 12; oxygine 0 o 3 g 48; total 6 o | 3456 grains = 6 x 576 | OK |
+| Per quintal | lead 89.9306; air fixe 2.4306; oxygine 7.6388; total 100.0000 | sum 100.0000 | OK |
+| Lead absorbs per quintal | air fixe 2.70275; oxygine 8.49410; total 111.19685 | 2.70275; 8.49411; 111.19686 | OK (rounding) |
+| Air fixe composition, p. 482 | oxygine 72.125; charcoal 27.875 | sum 100.000; from p. 481 inputs 27.8747 | OK |
+| Priestley's minium, p. 482 | 108 mesures = 166 2/8 pouces cubes of inflammable air per ounce (1 mesure = 1.539 pouces cubes, derived); weight 6.24 grains; oxygine 41.27; water 47.51 | 166.25 x 0.03745 = 6.226 (6.24 needs 0.03753) | **FLAG small: 6.24 against 6.23** (0.2 %) |
+| Sum | 6.24 + 41.27 = 47.51 | 47.51 | OK |
+| Lead of Priestley's minium: 7 gros 30.73 gr lead per ounce; "7 livres 11 onces 5 gros" oxygine per quintal | | 41.27 / (7 x 72 + 30.73) x 100 = 7.718 livres = 7 l 11 o 3.5 g | **FLAG: 7 l 11 o 5 g printed against 7 l 11 o 3.5 g computed (about 1.5 gros, 0.2 %)** |
+| First minium vs second, p. 482 | 1 l 2 o 5 1/2 g inflammable, 8 l 14 o 2 1/2 g water; 1 l 4 o 4 1/2 g and 9 l 12 o 4 1/2 g; "d'un onzième" | 8.8945 (first water) = 1.168 + 7.7266; 9.785 = 1.285 + 8.5 | OK; difference 0.0912 and 0.0910 = about 1/11 (0.0909): OK |
+| Mercury red precipitate, p. 483 | 108 livres; 297633 pouces cubes inflammable air; weight "1 livre,2095544" = 1 l 3 o 2 g 58 gr; water 9 l 3 o 2 g 58 gr | 297633 x 0.03745 / 9216 = 1.20946; 1 l 3 o 2 g 58 gr = 1.20942; the decimal 1.2095544 converts to 59.3 grains, not 58 | **FLAG: the decimal differs from its own conversion by about 1.3 grains (0.01 %)** |
+| Calx of tin, p. 483 | 581 3/4 pouces cubes = 21 8/10 gr; oxygine 2 g; water 2 g 21.8 | 581.75 x 0.03745 = 21.79 | OK |
+| Iron + water (copper barrel), p. 489 | +25 livres/quintal; 930198 pouces cubes = 538 pieds cubes 1/3; weight 3 livres 77986075 | 930198 x 0.03745 / 9216 = 3.77994; with 0.037449: 3.77984; printed 3.77986 implies density 0.0374492 | consistent to 2 x 10^-5; **FLAG: 930198 pouces cubes = 538.309 pieds cubes (at 1728 per pied cube), printed "538 1/3" (= 930240); the ratio 1728 is not printed in the memoir** |
+| Alcohol, p. 493 | 16 onces of alcohol give 18 onces 4 to 5 gros of water: "deux onces & demie d'augmentation par livre; c'est à très-peu-près un septième" | 2.5 / 16 = 0.156 (1/6.4); a seventh would be 2.29 onces | **FLAG: 2 1/2 onces on 16 is about 1/6.4, not 1/7 (the print says "à très-peu-près")** |
+
+**Uncertainty statements in the memoir:** "quelque incertitude sur l'exactitude de cette proportion" (p. 474); "ne doit pas s'écarter de beaucoup du vrai" (p. 474); "peut-être aussi peut on l'attribuer au défaut d'exactitude dans les expériences. Je crois pouvoir répondre de celles qui me sont propres" (p. 483, on the one eleventh between his minium and Priestley's); "des évaluations & des erreurs inévitables" (p. 493); no "à un grain près". Temperature and barometer: only the reduction to 28 pouces and 10 degrees (pp. 474, 480).
+
+## B.9 Apparatus of the decomposition (pp. 486 to 489, as the memoir reports it; IMG for 487 to 489, OCR for 486)
+
+"un canon de fusil dont on avoit ôté la culasse", covered in the middle with two layers of iron wire in spirals and a lute of "terre grasse, du sable & de la poudre de charbon"; passed through a furnace, inclined "de quelques degrés avec l'horizon"; a tin-plate funnel with a tap at the upper end; a tin serpentine at the lower end; a tubulated flask; a tube to the pneumatic trough. "Tous ces détails sont rendus sensibles dans la planche jointe au Mémoire que nous avons donné en commun M. Meusnier & moi (voyez page 269)" (p. 487, IMG). Copper barrel from the workshops of "M.rs Perier": "3 pouces de diamètre en dedans, & six lignes d'épaisseur" (p. 489, IMG). Duration: "au bout de huit à dix heures, plus ou moins, suivant l'épaisseur du canon" the passage of inflammable air slows (p. 487). Density of the inflammable air: "environ de deux vingt-cinquièmes de celle de l'air commun" (p. 487, IMG).
+
+## B.10 Persons named in source 1, with class (page)
+
+| Person | Pages | What the memoir says | Class |
+|---|---|---|---|
+| Cavendish | 472 (IMG) | "avoit déjà essayé, à Londres, de brûler de l'air inflammable dans des vaisseaux fermés, & ... avoit obtenu une quantité d'eau très-sensible" (told by Blagden) | judgement in print / report of a report; no document of Cavendish cited; **no tie** (Lavoisier's statement that Blagden told him: one side of one meeting) |
+| Blagden | 472, 478 (IMG) | present on 24 June 1783, "aujourd'hui Secrétaire de la Société royale de Londres"; p. 478: "qui étoit à Paris, nous donna une connoissance très-exacte des expériences faites par M. Priestley" | Lavoisier's account of meetings (one side of two meetings); class: tie claimed by one side only; document on one side |
+| Priestley | 478 to 479, 482 to 485 (IMG/OCR) | experiments on calx in inflammable air (known through Blagden and Magellan); "n'a pas fait attention à une circonstance capitale"; "a formé de l'eau sans s'en douter" | use of work and judgement in print; Priestley does not answer in this memoir |
+| Watt | not named | 0 hits in the OCR of the whole volume | not found |
+| Macquer | 469 to 470 | saucer experiment 1776 or 1777; cited from the Dictionnaire | use of work (in print); Lavoisier did not know it then |
+| Sigaud de la Fond | 470 | present at Macquer's experiment | judgement in print |
+| Bucquet | 470 | joint experiment Sept. 1777; his opinion (air fixe) refuted | joint work reported by Lavoisier (one side); judgement in print |
+| Gingembre | 470 to 471 | "mon coopérateur" in winter 1781 to 1782 | joint work reported by Lavoisier |
+| Laplace ("M. de la Place") | 472, 476 | co-experimenter on 24 June; p. 476 "m'avoit répété bien des fois" and quoted note of Sept. 1783 | joint work (the experiment of 24 June 1783) and use of work; both are statements of Lavoisier; the mathematician Laplace, not Meusnier (the print writes "de la Place" for Laplace and "Meusnier" for Meusnier) |
+| Le Roy, Vandermonde | 472, 474 | witnesses (M.rs le Roi, Vandermonde); Vandermonde read Monge's letter to the Académie | witnesses; "M. le Roi": the print does not say which Le Roy (not identified) |
+| Monge | 474 | experiment at Mézières, "beaucoup plus concluante encore que la nôtre"; letter to Vandermonde | judgement in print; parallel work |
+| Meusnier | 468, 474, 480, 485, 486, 489, 493 | "expériences que nous avons faites en commun"; densities from experiments with Meusnier; the winter of 1783 to 1784; the alcohol apparatus "a imaginé" | joint work (reported by Lavoisier); Meusnier's own memoir at p. 269 |
+| Kirwan | 479 | cited for "l'air inflammable & le phlogistique n'étoient qu'une seule & même chose" | use of work |
+| Magellan | 478 | wrote to members of the Académie | judgement in print |
+| Bergman, Fontana, Sage, Hassenfratz, Stoutz, d'Hellancourt | 476, 489 | experiments on iron/charcoal and water | use of work |
+| Perier | 489 | cast the copper barrel | supplier |
+| Van Helmont, Duhamel, Wallerius, Tillet, Ingenhousz, Sennebier | 491 | plants and water | use of work |
+| Papin | 486 | "la machine de Papin" for pressure | use of work |
+
+## B.11 Passages that refer to an event after the date of reading (22 Nov. 1783 by the Rozier extract; "Saint-Martin 1783" by the print)
+
+1. p. 468 footnote: the additions "relatives au travail fait en commun avec M. Meusnier" (the print's own statement).
+2. p. 468, text: "les expériences que nous avons faites en commun, M. Meusnier & moi, & qui sont imprimées dans ce Volume" (the volume was printed in 1784).
+3. p. 472: "M. Blagden, aujourd'hui Secrétaire de la Société royale de Londres" (the word "aujourd'hui" speaks from the time of the writing; the date of Blagden's election was not read in a document here: not found).
+4. pp. 474 to 475: the proportion and the table "d'après des expériences faites postérieurement en commun" with Meusnier (the experiments of winter 1783 to 1784; Meusnier's memoir was read on 21 April 1784).
+5. p. 485: "le Mémoire que nous avons donné en commun à la rentrée publique de Pâques 1784 ... ayant été imprimé avant celui-ci" (Easter 1784, i.e. the session of Wed. 21 April 1784; Easter Sunday was 11 April 1784).
+6. pp. 485 to 489: the gun barrel and copper barrel experiments with the plate of Meusnier's memoir.
+7. p. 475: "dont l'Extrait a été publié dans plusieurs Journaux" (the Rozier extract of Dec. 1783 is one; a statement after Dec. 1783).
+8. p. 469: "on a voulu élever quelque doute sur l'antériorité de cette découverte" (a dispute of priority; the print does not name who; the date of the doubt is not given; not in the Rozier extract).
+**What the print proves:** that the text of 1784 has additions about the work with Meusnier, and that it mentions the session of Easter 1784 and the printing of Meusnier's memoir. **What it does not prove:** which sentence of pp. 468 to 484 not tied to Meusnier was read in Nov. 1783: the Rozier extract (Dec. 1783) is a witness for the content of the reading: it has the 24 June experiment, the "près de 5 gros", Monge, the letter of Blagden to Berthollet, the decomposition by iron filings under mercury and the closing sentence "au moins infiniment probable", but **no proportion, no density, no "principe oxygine" and no Priestley, Kirwan, Macquer or Meusnier**. The words "principe oxygine" and "principe inflammable aqueux" are in the print of 1784; they are not in the extract of 1783 (the extract uses "air déphlogistiqué" and "air inflammable").
+
+## B.12 Words for the airs (as printed)
+
+- "air inflammable" (p. 468 and passim); "air inflammable aqueux" and "principe inflammable aqueux" are defined on p. 468 as Lavoisier's names; "air vital" (pp. 469 to 475); "air vital ou plutôt principe oxygine" and "air inflammable ou plutôt principe inflammable de l'eau" (p. 474, table); "principe oxygine" (pp. 474 to 494 passim; p. 482 also spelled "principe oxigine", IMG); "air déphlogistiqué" (p. 479: "l'eau est un composé d'air inflammable & d'air déphlogistiqué" in a sentence that gives the common ground with Priestley); "air fixe" and "acide charbonneux" (p. 468 to 469); "air commun" (p. 468); "air atmosphérique" (p. 470).
+- **"hydrogène" and "oxygène" do not occur in this memoir** (the OCR has "oxygine", with a "y"; "hydrogène" 0 hits). The first page of "oxygine" in what was read: Mém. p. 468 is not it (not used); first use p. 474 (table) and p. 475 (text); the volume has the word earlier in the memoir on air fixe (Mém. p. 449: "Je nommerai principe oxygine la substance qui s'unit ainsi avec les métaux ..."; OCR).
+- Definition of "substance simple" and "élément proprement dit": **not defined in the memoir**. Used in the title only ("n'est point une substance simple, un élément proprement dit"), and on p. 475: "cette substance, regardée jusqu'ici comme un élément". The definition of "principe" is the p. 468 statement of the two names. Definition of "principe oxygine" in the volume: Mém. p. 449 (OCR; memoir on air fixe).
+
+---
+
+---
+
+# C. SOURCE 2. Meusnier and Lavoisier, memoir on the decomposition of water (Mém. 1781, pp. 269 to 283)
+
+## C.1 Head (IMG for p. 278 to 281; OCR for the rest, checked against the image where the number matters)
+
+- Same scan as B.1 (`histoiredelacad81hist`). **Leaf rule for this stretch of the Mémoires part: leaf = page + 139** (tested: p. 278 = leaf 417, p. 276 = leaf 415, p. 279 = 418, p. 280 = 419, p. 281 = 420, p. 291 = leaf 432; the offset grows to +158 by p. 468 because of plates and inserted leaves between). IMG saved: `M410.jpg` to `M424.jpg`.
+- Title (OCR, p. 269): "MÉMOIRE Où l'on prouve par la décomposition de l'Eau, que ce Fluide n'est point une substance simple, & qu'il y a plusieurs moyens d'obtenir en grand l'Air inflammable qui y entre comme principe constituant. Par M.rs MEUSNIER & LAVOISIER." Margin note: "Lû le 21 Avril 1784." The memoir ends at **p. 283** (explanation of the figures); p. 283 is the "EXPLICATION DES FIGURES" (OCR), followed by the plate "Mém. de l'Ac. R. des Sc. an. 1781, Page 282, Pl. VI" (plate leaf is between pp. 282 and 283 in the OCR; the plate reads "F. 1 ... Échelle"; plate image not opened here: the OCR has only the caption).
+- Footnote on p. 269 (OCR): "Ce Mémoire se trouve dans ce même volume. C'est par erreur qu'il a été imprimé postérieurement à celui-ci." (about Lavoisier's memoir; it agrees with the footnote of p. 468.)
+- Voice: the first person singular "moi" appears in the text (p. 271: "M. Lavoisier & moi avons eu occasion de nous livrer": the writer of the text is **Meusnier**; the reading was "par M. Meusnier ... en commun avec M. Lavoisier" in Rozier). This is the print's own sign that Meusnier wrote the text.
+- Earlier printing: **Rozier, Observations sur la physique, tome XXIV, Part. I, May 1784, pp. 368 to about 380** (OCR; scan `observationsetm24pari`). Heading (OCR): "Lu à la rentrée publique de l'Académie des Sciences, le Mercredi 21 Avril 1784. Par M. MEUSNIER, Lieutenant en premier au Corps du Génie, Membre de l'Académie, en commun avec M. LAVOISIER." **21 April 1784 was a Wednesday (Python). Easter Sunday 1784 was 11 April; the session is ten days after Easter**, so "Pâques 1784" in the footnote of p. 468 is the print's name for the Easter public session. The Rozier text has the same numbers as the Mém. text (125 pintes; 3 onces 1 gros; neuf fois et demi; 61 pintes; 118 pintes; treize fois; septième; quinze cents; douzième) with three wording differences: (1) it says "Nous réservons pour nos séances particulières les détails de ce calcul" where Mém. 1781 has "pour un Mémoire ultérieur"; (2) it says "La Planche II montre le dessin d'un appareil propre à le vérifier, en faisant tomber l'eau goutte-à-goutte sur des huiles & graisses en ébullition; mais il exige quelque modification ... notre première épreuve a été accompagnée d'une violente explosion" (not in the Mém. text read; not checked line by line); (3) it names two plates (Planche I and II) where the Mém. text names one ("La Planche jointe à ce Mémoire"). The Rozier OCR is of poor quality (long s read as f); the three differences above are read from the OCR only, label OCR.
+- The Histoire part for 1781 (Hist. pp. 22 to 24, see B.2) reports this memoir in summary.
+
+## C.2 Argument in numbered steps (pages in Mém. 1781; OCR with the key numbers checked on IMG for pp. 276, 278, 279, 280, 281)
+
+| Step | Page | Premise, observation or conclusion | Assumption needed, stated or not |
+|---|---|---|---|
+| 1 | 269 | "Depuis qu'on connoît l'expérience dans laquelle un mélange d'air inflammable & d'air déphlogistiqué ... ne produit en brûlant que de l'eau très-pure, à peu-près égale en poids à celui des deux airs réunis": the first sentence takes the water of the combustion as known. "M. Lavoisier en tira cette conséquence dans un Mémoire qu'il lut à la dernière séance publique de cette Académie, en annonçant avec M. de la Place qu'ils avoient les premiers obtenu ainsi une quantité d'eau assez considérable pour la soumettre à quelques épreuves chimiques". Note the claim: "les premiers obtenu ... une quantité d'eau assez considérable": a claim of first in quantity (not of first to see water). | Stated: "en admettant quelqu'exactitude dans la détermination du poids des airs employés": the argument depends on the weights of the airs, which on 24 June 1783 were not known (B.5). |
+| 2 | 269 to 270 | Doubts ("on a cependant élevé des doutes"): some persons attribute the water to humidity dissolved in the airs. Monge's result at Mézières (a very exact apparatus) is named as agreeing "à peu-près en même temps". Answer: the humidity of the airs is a cause "aussi légère" next to the quantity of water; and "si les airs eux-mêmes n'y entroient pour rien, il resteroit à trouver quel est le produit réel de leur combustion". | Excluded: moisture in the airs, as to the order of magnitude (not by a weighing). Not tested in this text: the water content of the gas by a drying experiment. |
+| 3 | 270 | "C'est au reste la multitude des faits, bien plus que le raisonnement, qui doit établir toute espèce de théorie nouvelle." The aim: to decompose water by presenting to it bodies able to unite with one of its principles "avec une force supérieure à celle qui lie ces principes entr'eux" (affinity argument). | Assumption: affinity as the cause of union (the memoir's frame; p. 270). |
+| 4 | 271 | Lavoisier's cold experiment (iron filings, water, mercury) recalled; it shows too little air to meet the objection of impure water. Heat is needed: "la décomposition de l'eau exige donc, pour se faire rapidement, le concours d'une chaleur considérable" and water must be taken "déjà réduite en vapeurs". | Assumption: matter of fire is an element needed for forming elastic fluids (p. 271, stated). |
+| 5 | 272 | First trials with Berthollet "témoin & coopérateur"; then the apparatus: a red-hot iron tube fed with steam from a retort or with water dropped through a tap. Results: much inflammable air; its density "d'autant moindre que l'air atmosphérique ... s'y est mêlé en moindre proportion"; a volume ten times the capacity of the vessels gives an air "au moins neuf fois plus léger que celui de l'atmosphère"; the iron tube is converted gradually "en une matière singulière". | Berthollet named as witness and co-worker of the first trials (use of work; a tie claimed by the print). |
+| 6 | 273 to 274 | Quenching red-hot bodies in water under a bell jar: gold and silver masses of 30 and 45 marcs gave no inflammable air; flints and empty crucibles only a little incombustible air (that dissolved in water); red copper none; zinc, iron, vegetable charcoal and coal gave it; tin and antimony regulus exploded and broke the bells. "il faut bien que l'eau soit essentielle ... puisque l'immersion dans le mercure ne produit rien de semblable." | Not stated: that the charcoal has been freed of all its own inflammable air (done in step 12). |
+| 7 | 274 to 275 | Copper does not calcine in water vapour; so copper vessels should be used; no copper tube at hand: "l'empressement ... nous engagea à continuer les nôtres avec les tubes de fer que nous avions sous la main." Need for "expériences de poids & de mesure, sans lesquelles la Physique ni la Chimie ne peuvent plus guère rien admettre" (p. 275). | Stated: the method principle (weights and measures). |
+| 8 | 275 to 276 | First weighed experiment (E1, Pl. figure): funnel with tap, iron tube in a brazier, a serpentine in cold water, a tubulated flask for the condensed water, a bell jar for the air; "toutes les jointures ... hermétiquement fermées par des luts, de l'exactitude desquels on s'est assuré avec le plus grand soin". Result: **125 pintes** of inflammable air; water collected short by **3 onces 1 gros** of the water poured in ("deficit"); air weighed "avec la plus scrupuleuse attention", **nine and a half times lighter than atmospheric air**; so total weight "quatre gros & quelques grains", "à quelques grains près, le sixième de la quantité d'eau que nous avons vu s'être dissipée"; "cette proportion est aussi précisément celle qui résulte de l'expérience capitale dans laquelle on forme de l'eau par la combustion des deux airs" (p. 276). | Stated: the deficit is "beaucoup trop considérable pour qu'on pût l'attribuer à l'humidité qui avoit dû mouiller l'intérieur de la machine". Not stated: how the weight of the air was found (the 4 gros is derived from volume times the density, "par conséquent"). Not excluded: leakage through the luts; steam escaping un-condensed. **"Plusieurs Membres de l'Académie voulurent bien être témoins": not named.** |
+| 9 | 276 | Second experiment, same tube, aimed at full calcination: **61 pintes**, water loss **1 once 7 gros**, "dont la sixième partie étoit encore, à quelques grains près, égale au poids total du gaz dégagé". The tube was found changed throughout into a matter "qui n'avoit plus du fer que la couleur", with brilliant facets like specular iron ore; inner bore reduced "de sept lignes à quatre"; it does not give any gas with acids (pp. 276 to 277). | Stated. The tube was not weighed before (p. 277): "la persuasion où nous étions que notre tube de fer seroit calciné par dehors, nous ayant fait négliger de le peser avant l'opération, nous ne pûmes acquérir de cette conséquence une confirmation directe". The memoir states it in print: **the gain of iron by weight was not measured in E1 and E2.** |
+| 10 | 277 | "il falloit bien en effet que les cinq sixièmes du poids de l'eau qui nous manquoit, eussent été employés, & leur union avec le métal étoit la seule destination qu'on pût leur attribuer, puisqu'il n'y a point dans la Nature de déperdition proprement dite": **the statement of conservation of matter in this memoir** (p. 277, OCR; "point de déperdition proprement dite"). | The premise "il n'y a point dans la Nature de déperdition proprement dite" is stated as a premise; it is the form of the principle used here. Assumption: the whole lost 5/6 of the water went into the iron (E3 tests this). |
+| 11 | 277 to 279 | E3: a flat iron rod rolled like a screw thread, 18 pouces long, in a copper lining (the longitudinal joint not closed), weighing "exactement **deux onces cinq gros quarante-sept grains**"; the operation consumed "**une once cinq gros cinquante-quatre grains**" of water and produced "**cinquante trois pintes**" of inflammable air; the rod, "calcinée par l'eau", showed superficial fusion; its weight "se trouva augmenté de **deux gros cinquante-quatre grains**, comme notre théorie le demandoit. Cette augmentation de poids fait presque un septième du total" (p. 279, IMG for p. 278 and 279). Explanation: a core of uncalcined iron remained, so "elle ne peut servir à déterminer la vraie dose de cette saturation", but "il paroît qu'elle ne doit pas être éloignée de celle qu'on observe dans le fer calciné par l'air libre, qui augmente d'environ un quart de son poids" (p. 279). | **Direct weighing of the gain of the iron: the first in this memoir.** Stated: the objection that the metal gave up its own principle, and the prediction that if so "le fer ... diminueroit de poids" (p. 278). Not stated: the weight of the gas in E3. Not excluded: oxidation of the copper lining, fusion losses. |
+| 12 | 279 to 281 | Charcoal as a decomposer (E4): charcoal dried "pendant deux heures & demie dans un creuset rougi à blanc"; put **4 gros 15 grains** into the same apparatus; water dissipated **2 onces 3 gros**; "avec le charbon composoient un total de près de trois onces"; of all this only **6 grains** of ash remained; **118 pintes** of an inflammable aeriform fluid, "un peu plus du quart de son volume d'air fixe" by caustic alkali, "à peu-près la moitié de l'air atmosphérique" in weight; total weight "environ **neuf gros vingt-deux grains**, c'est-à-dire, plus du double du charbon employé"; "le poids de celle-ci s'y seroit retrouvé en entier, si le canon mal défendu par la doublure de cuivre n'eût absorbé une partie de l'air déphlogistiqué qu'elle contenoit". Claim: "le premier exemple d'une combustion entière, opérée sans le concours de l'air" (p. 281). | Stated: the "canon mal défendu" absorbed part of the oxygen (the memoir says that the balance would have closed). **The balance does not close in the text as printed: 1671 grains in, 6 grains of ash and 670 grains of gas out; the remaining 995 grains are not accounted for and the copper-lining explanation is the memoir's only answer (see C.4).** |
+| 13 | 281 | General results "de celles que nous avons faites jusqu'ici": the inflammable air of water "dans son plus grand état de pureté ... seroit environ **treize fois plus léger** que celui de l'atmosphère, & que l'eau en contient à peu-près **la septième partie de son poids**; d'où il suit qu'elle en peut fournir un volume **quinze cents fois égal au sien**". "Nous réservons pour un Mémoire ultérieur, les détails de ce calcul, que nous nous proposons d'établir sur un plus grand nombre d'expériences." "à l'aide d'une analyse fort simple" the figures are deduced from several trials compared (p. 281). | **The computation behind 13 and 1/7 is not printed** (promised for a later memoir). Stated: each experiment alone "ne peut pas seule déterminer ces données avec une précision mathématique". |
+| 14 | 281 | The "deficit" of the synthesis: "l'eau formée n'a jamais égalé rigoureusement leurs poids réunis: ce deficit, que les soins les plus attentifs n'ont jamais pu annuler, & que M. Monge a trouvé lui-même avec un appareil fermé de toutes parts, qu'on peut regarder comme un modèle de précision, vient de ce que l'air inflammable que l'on a employé, pesant toujours au moins la dixième partie de celui de l'atmosphère, contenoit un fluide plus pesant, outre l'air inflammable propre à constituer l'eau; on peut même maintenant calculer ce deficit, & à l'aide de nos nouvelles données, on trouve à priori qu'il devoit aller à environ un douzième de la somme du poids des deux airs". | **A document on a printed admission:** in the synthesis the water never equalled the weight of the two airs; the deficit is explained by an impurity of the inflammable air (density at least 1/10 of atmospheric against 1/13 for the pure air), and predicted at about one twelfth. Assumption: the extra weight is a heavier gas, not a loss of weight of the water. The "poids pour poids" of Lavoisier's memoir (B.4 step 9) and this "never equalled" are in the same volume. |
+| 15 | 282 | Application to making inflammable air on a large scale: furnace with copper tubes and a reservoir; iron turnings "donnera ... l'air le plus léger qu'on connoisse, à raison de cinq à six pieds cubes par livre"; vegetable charcoal "cinquante-quatre pieds cubes d'air inflammable de l'eau" per livre with about a quarter air fixe; alcohol and oils can be turned into inflammable air; "on peut rendre tous ces airs environ quatre fois plus légers que l'air commun". This is the "plusieurs moyens d'obtenir en grand l'air inflammable" of the title (the balloon work: the memoir names no balloon, see B.4 step 18 for the commission). | None. |
+
+**Excluded and not excluded (C).** Excluded by the text: that the inflammable air came from the iron by loss of the iron's own principle (E3: the iron gained weight); that the product depends on acids (there is none in the apparatus); that air from the atmosphere supplies the oxygen (closed, luted joints; stated, not tested by a blank). Not excluded: leaks; steam passing the serpentine; the oxide layer of the copper lining; the water content of the charcoal; the question of the two readings of Hist. p. 25 (air = water + heat) is not mentioned in this memoir.
+
+## C.3 Table of weighings and volumes (printed unit, my sum, page, proportion as the text prints it)
+
+Units printed: pintes (not defined in the memoir), onces, gros, grains, pouces (length), "quatre gros & quelques grains". The ratio 72 grains to the gros and 576 grains to the once is the same as in B.7 (implied; not printed here either).
+
+| Experiment (page) | Printed | Grains | Computed or comment | Verdict |
+|---|---|---|---|---|
+| E1 (p. 276) | 125 pintes; deficit of water 3 onces 1 gros | 3 o 1 g = 1800 | one sixth = 300 grains = 4 gros 12 grains: matches "quatre gros & quelques grains" and "le sixième" | OK |
+| E1 | air "neuf fois & demi plus léger que l'air atmosphérique"; weight "quatre gros & quelques grains" | | EXT check (pinte = 48 pouces cubes, air density derived from 12.5 x 0.037449): 125 pintes at 9.5 times lighter = 296 grains = 4.1 gros | consistent under the EXT assumption (the pinte is not defined in the memoir) |
+| E2 (p. 276) | 61 pintes; water loss 1 o 7 g | 1080 | one sixth = 180 grains = 2.5 gros; EXT weight of 61 pintes = 144 grains = 2 gros | **FLAG: 36 grains apart; the text says "à quelques grains près"** |
+| E3 (pp. 278 to 279) | rod 2 o 5 g 47; water used 1 o 5 g 54; 53 pintes; gain 2 g 54 | 1559; 990; ; 198 | gain / rod = 0.127 (1/7.9); gain / (rod + gain) = 0.113; "presque un septième" = 0.143 | **FLAG small: 0.127 against 0.143** |
+| E3 | gas 53 pintes | | EXT weight about 125 grains = 1.7 gros (ratio 9.5 assumed from E1; the text does not print the weight or the ratio for E3) | not checkable |
+| E3 | gain (198 grains) against gas (EXT 125 grains) | | oxygen : hydrogen of the memoir (86.87 : 13.13 = 6.61) would give oxygen 826 grains for 125 grains of gas; the rod took only 198 (the text: core not calcined) | consistent with the memoir's own statement that the rod was far from saturated |
+| E4 (p. 280) | charcoal 4 g 15; water 2 o 3 g; total "près de trois onces"; ash 6 grains | 303; 1368; 1671 | 1671 / 576 = 2.90 onces: OK | OK |
+| E4 | 118 pintes; weight "environ neuf gros vingt-deux grains" | 670 | gas / charcoal = 2.21: "plus du double": OK | OK |
+| E4 | density "à peu-près la moitié de l'air atmosphérique" | | EXT: 118 pintes at half of atmospheric density = 1326 grains; with 1/4 air fixe (0.695 grain per pouce cube) and 3/4 inflammable (0.0374): 1143 grains; printed 670 | **FLAG: 1.7 to 2.0 times heavier than printed under pinte = 48 pouces cubes; the pinte is not defined and the E4 numbers do not reconcile with E1 under one pinte** |
+| E4 | balance | | 1671 in; 6 ash + 670 gas = 676 out; 995 grains not accounted for | the memoir attributes the shortfall to oxygen taken up by the copper lining; no weight of the lining is given |
+| p. 281 | inflammable air of water about 13 times lighter than atmospheric; 1/7 of the weight of water | | hydrogen fraction 14.29 %; Lavoisier Mém. p. 475: 13.13 % (1 : 7.61); E1 and E2: 1/6 = 16.67 %; modern 11.19 % | three different fractions in one volume: 16.7 % (E1, E2), 14.3 % (Meusnier summary), 13.1 % (Lavoisier memoir) |
+| p. 281 | "quinze cents fois" the volume of the water | | EXT (70 livres per pied cube of water): 1481 volumes with 1/7 and 13 times lighter; 1309 with 13.13 % and 12.5 times lighter | consistent with Meusnier's 1/7 and 13; not with Lavoisier's 13.13 % |
+| p. 281 | deficit "environ un douzième de la somme du poids des deux airs" | | 1/10 of atmospheric weight against 1/13 for pure air (the text) | not recomputed: the calculation is not printed |
+
+## C.4 What the memoir proves about the synthesis, from its own text
+
+1. The weight of water formed "à peu-près égale" to the airs is stated in the first sentence of the memoir as known; two sentences later the writers say that "on a cependant élevé des doutes" (p. 269).
+2. In p. 281 the writers state that "l'eau formée n'a jamais égalé rigoureusement leurs poids réunis" and give a deficit of about one twelfth as expected from the proportions. This sentence is in the print of 1784 and in the Rozier print of May 1784. It contradicts, in the same volume, the unqualified "poids pour poids" of Lavoisier's memoir at p. 473 unless "poids pour poids" is read as "à très-peu près". Lavoisier's own memoir says at p. 474 "à très-peu de chose près égale" for Monge's result and at p. 473 "poids pour poids".
+3. The weighed experiments of this memoir (E1 to E4) are all decompositions, not syntheses. No weighed synthesis of water by Lavoisier appears in either memoir of the volume.
+
+## C.5 Names in source 2 (class)
+
+| Person | Page | Text | Class |
+|---|---|---|---|
+| Lavoisier | 269, 271, 277, 280 | "M. Lavoisier en tira cette conséquence dans un Mémoire"; first cold experiment; "la théorie donnée antérieurement par M. Lavoisier sur la combustion du charbon" | joint author; the third person for him in a text by Meusnier |
+| Laplace ("M. de la Place") | 269 | "en annonçant avec M. de la Place qu'ils avoient les premiers obtenu ainsi une quantité d'eau assez considérable" | tie by the print (the experiment of 24 June 1783) |
+| Monge | 269, 270, 281 | "malgré la conformité du résultat obtenu à peu-près en même temps par M. Monge, dans le laboratoire de l'École de Mézières, avec un appareil très-exact & les attentions les plus scrupuleuses"; p. 281: "un appareil fermé de toutes parts, qu'on peut regarder comme un modèle de précision" | judgement in print |
+| Berthollet | 272 | "dont M. Berthollet a bien voulu être témoin & coopérateur" | use of work (witness) |
+| Cavendish, Blagden, Priestley, Watt | none | **0 hits** in pp. 269 to 283 (OCR grep of the memoir text: names found are only Lavoisier, Laplace, Monge, Berthollet, Meusnier ("moi")) | not named: the memoir of 21 April 1784 does not name Cavendish, which is a fact about a document on one side only |
+
+## C.6 Brief item: the large experiment of February 1785 (Mém. 1784, printed 1787)
+
+- Scan `histoiredelacad84hist` (Histoire de l'Académie royale des sciences ... "Année M.DCCLXXXIV ... Imprimerie royale M.DCCLXXXVII", OCR only; page images not opened).
+- **Not found in this volume.** An OCR search of the whole volume for "décomposition de l'eau", "composition de l'eau", "formation de l'eau", "eau décomposée" gives only one hit that matters: the Lavoisier memoir on the alcohol "Mémoire sur la combinaison du Principe oxygine avec l'Esprit-de-vin, &c.", Mém. 1784, p. 593 (table of contents, OCR), which says near its end: "Ces résultats s'accordent assez bien avec les premiers aperçus que j'ai donnés sur le même objet, dans mon Mémoire sur la décomposition de l'eau, imprimé en 1784" (OCR; "1704" in the OCR, read as 1784: the sentence refers to the Mém. 1781 print of 1784). Meusnier appears only for a lamp memoir (p. 390, "sur l'Huile") and in four passing mentions. No account of an experiment of February 1785 on water was found in this volume. The volume of 1785 (printed 1788) was not opened (outside the task).
+- Facts from the alcohol memoir (Mém. 1784, p. 594, OCR, not weighed against the image): the water of the combustion of the spirit "excède communément d'un huitième le poids de l'esprit-de-vin" (1/8 = 12.5 %), against "c'est à très-peu-près un septième" in Mém. 1781 p. 493 (B.8, computed 1/6.4). The memoir uses "gaz inflammable", "air vital" and "principe oxygine" (OCR of the table and of the end: "combustion ... du gaz inflammable & de l'air vital").
+
+---
+(End of part 2: sources 1 and 2. Source 3 follows.)
+
+
+# D. SOURCE 3. Lavoisier, Traité élémentaire de chimie (Paris: Cuchet, 1789)
+
+## D.1 Head, edition, leaf rules
+
+- Copy read: Wellcome Collection scans on archive.org: `b28777050_0001` (tome 1), `b28777050_0002` (tome 2), `b28777050_0003` (tome 3). Images read at `https://archive.org/download/<id>/page/n<N>_w1400.jpg`. The text of the Gutenberg transcription `traitlmentairede52489gut` served only to find pages.
+- Title page (IMG, tome 1): "TRAITÉ ÉLÉMENTAIRE DE CHIMIE, présenté dans un ordre nouveau et d'après les découvertes modernes ... Nouvelle édition, à laquelle on a joint la Nomenclature Ancienne & Moderne ... Tome premier ... A Paris, Chez Cuchet ... M. DCC. LXXXIX." The text is in tomes 1 and 2. Tome 3 of this copy holds the "Nomenclature chimique ou synonymie ancienne et moderne" and the plates. **FLAG (task file):** the task names `b28777050_0003` for the Traité; the Traité text is in `_0001` and `_0002`. Edition question: this copy says "Nouvelle édition ... Nomenclature" on the title page; I did not compare it with a copy of the first issue. The pages cited below are the pages of this copy.
+- Leaf rules (image index n = OCR leaf minus 1): tome 1: Arabic page = OCR leaf minus 50 (p. 87 = leaf 137 = image n136; p. 94 = leaf 144 = n143; p. 100 = leaf 150 = n149; p. 141 = n190; p. 150 = n199); Discours: roman page = OCR leaf minus 6 (p. v = leaf 11; p. xviii = leaf 24). Tome 2: page = OCR leaf minus 14 (p. 185 = leaf 199; p. 250 = leaf 264 = n263; p. 263 = leaf 277 = n276). The Tables of tome 2 have their own printed numbers (p. 242 = leaf 256 = n255).
+- Read on IMG: tome 1 pp. 90 (n139), 91 (n140), 92 (n141), 93 (n142), 100 (n149), 141 to 151 (n190 to n200, see D.3); tome 2 pp. 242, 250, 263. Read on OCR only (leaf cited): tome 1 pp. 87 to 89, 94 to 99, 101 to 102, 54 to 55, xviii; tome 2 pp. 7 to 10, 25, 30, 32, 57, 145, 185, 136, 193, 306 to 313. Where a number matters, the number was taken from the image; OCR errors found are listed in D.9.
+
+## D.2 Chapter VIII of Part I: "Du principe radical de l'eau, & de sa décomposition par le charbon & par le fer" (tome 1, pp. 87 to 102)
+
+Page map (IMG where marked):
+
+- **p. 87 (leaf 137, OCR).** "Jusqu'à ces derniers tems on avoit regardé l'eau comme une substance simple, & les anciens n'avoient fait aucune difficulté de la qualifier du nom d'élément ... mais on va voir que l'eau n'est plus un élément pour nous." And: "Je ne donnerai point ici l'histoire de cette découverte, qui est très-moderne, & qui même est encore contestée. On peut consulter à cet égard les Mémoires de l'Académie des Sciences, année 1781. Je me contenterai de rapporter les principales preuves de la décomposition & de la recomposition de l'eau; j'ose dire que, quand on voudra bien les peser sans partialité, on les trouvera démonstratives." No person is named for the discovery; the reader is sent to Mém. 1781. The word "contestée" is Lavoisier's own.
+- **pp. 88 to 89 (leaves 138, 139, OCR): Experiment 1.** Glass tube (pl. VII fig. 11, "de 8 à 11 lignes de diamètre"), retort A with a known weight of distilled water, worm SS, two-necked flask H, curved tube KK to a gas apparatus. Result: "on retrouve dans le flacon H une quantité d'eau rigoureusement égale à celle qui étoit dans la cornue A, sans qu'il y ait eu dégagement d'aucun gaz" (a plain distillation; a control without charcoal or iron).
+- **pp. 90 to 92 (IMG): Experiment 2, charcoal.** 28 grains of charcoal, "long-tems exposé à une chaleur incandescente dans des vaisseaux fermés". After the run only "quelques atomes de cendre" remain. "Les gaz qui se sont dégagés, examinés avec soin, se trouvent peser ensemble 113 grains 7/10 (a); ils sont de deux espèces, savoir 144 pouces cubiques de gaz acide carbonique, pesant 100 grains, & 380 pouces cubiques d'un gaz extrêmement léger, pesant 13 grains 7/10, & qui s'allume par l'approche d'un corps enflammé lorsqu'il a le contact de l'air. Si on vérifie ensuite le poids de l'eau passée dans le flacon, on la trouve diminuée de 85 grains 7/10." Footnote (a), p. 90: "On trouvera dans la dernière partie de cet ouvrage, le détail des procédés qu'on emploie pour séparer les différentes espèces de gaz & pour les peser." Inference (p. 91): "85 grains 7/10 d'eau, plus 28 grains de charbon ont formé 100 grains d'acide carbonique, plus 13 grains 7/10 d'un gaz particulier susceptible de s'enflammer. Mais j'ai fait voir plus haut, que pour former 100 grains de gaz acide carbonique, il falloit unir 72 grains d'oxygène à 28 grains de charbon; donc les 28 grains de charbon placés dans le tube de verre ont enlevé à l'eau 72 grains d'oxygène; donc 85 grains 7/10 d'eau sont composés de 72 grains d'oxygène & de 13 grains 7/10 d'un gaz susceptible de s'enflammer." Then: "On verra bientôt qu'on ne peut pas supposer que ce gaz ait été dégagé du charbon, & qu'il est conséquemment un produit de l'eau."
+  - **Admission of a calculated correction (pp. 91 to 92, IMG):** "J'ai supprimé dans l'exposé de cette expérience quelques détails ... le gaz inflammable, par exemple, dissout un peu de charbon, & cette circonstance en augmente le poids & diminue au contraire celui de l'acide carbonique; l'altération qui en résulte dans les quantités n'est pas très-considérable; mais j'ai cru devoir les rétablir par calcul, & présenter l'expérience dans toute sa simplicité, & comme si cette circonstance n'avoit pas lieu." The printed figures (100 and 13.7 grains) are therefore corrected by calculation, not raw weighings. The size of the correction is not printed.
+  - The charge of the argument rests on a number from another chapter (72 : 28 for carbonic acid, "plus haut", Chap. V). The step "85.7 = 72 + 13.7" holds on the printed numbers (my sum: ok).
+- **pp. 92 to 94 (IMG for 92, 93): Experiment 3, iron.** 274 grains of "petites lames de fer très-doux roulées en spirales". Result (p. 93): no carbonic acid, "un gaz inflammable 13 fois plus léger que l'air de l'atmosphère: le poids total qu'on en obtient est de 15 grains, & son volume est d'environ 416 pouces cubiques. Si on compare la quantité d'eau primitivement employée avec celle restante dans le flacon H, on trouve un déficit de 100 grains. D'un autre côté, les 274 grains de fer renfermés dans le tube EF se trouvent peser 85 grains de plus que lorsqu'on les y a introduits; & leur volume se trouve considérablement augmenté: ce fer n'est presque plus attirable à l'aiman, il se dissout sans effervescence dans les acides; en un mot, il est dans l'état d'oxide noir". Réflexions: "Cent grains d'eau ont été décomposés; 85 d'oxygène se sont unis au fer ... & il s'est dégagé 15 grains d'un gaz inflammable particulier: donc l'eau est composée d'oxygène & de la base d'un gaz inflammable, dans la proportion de 85 parties contre 15" (p. 93 to 94). **OCR error:** the OCR of p. 93 reads "les 174 grains de fer"; the image reads 274.
+  - Everything in this experiment is a round number (100, 85, 15). The ratio "85 contre 15" of the chapter is stated here from an experiment whose printed numbers are rounded to whole grains. The text does not say it is rounded.
+- **p. 94 (IMG leaf 144 as OCR; wording checked on the Gutenberg text): the naming.** "Ainsi l'eau, indépendamment de l'oxygène qui est un de ses principes, & qui lui est commun avec beaucoup d'autres substances, en contient un autre qui lui est propre, qui est son radical constitutif, & auquel nous nous sommes trouvés forcés de donner un nom. Aucun ne nous a paru plus convenable que celui d'hydrogène, c'est-à-dire, principe générateur de l'eau, de ὕδωρ, eau, & de γείνομαι, j'engendre. Nous appellerons gaz hydrogène la combinaison de ce principe avec le calorique, & le mot d'hydrogène seul exprimera la base de ce même gaz, le radical de l'eau (a)." Footnote (a): "On a critiqué même avec assez d'amertume cette expression hydrogène, parce qu'on a prétendu qu'elle signifioit fils de l'eau, & non pas qui engendre l'eau. Mais qu'importe, si l'expression est également juste dans les deux sens! ... On peut donc dire également que l'eau engendre l'hydrogène, & que l'hydrogène engendre l'eau." **This is the page where "gaz hydrogène" and "hydrogène" are introduced** (tome 1, Chap. VIII, p. 94). "Gaz oxygène" is introduced earlier, on p. 55 (D.6).
+- **p. 95 (OCR).** The gas "est environ 13 fois plus léger que l'air de l'atmosphère", not absorbed by water, cannot serve respiration; a bottle with 1 part oxygen and 2 parts hydrogen explodes. **p. 96 (OCR):** the bottle must be of strong green glass "qui n'excède pas une pinte de capacité", wrapped in a cloth. The conditional statement: "si réellement cette substance est composée, comme j'ai cherché à l'établir, d'un principe qui lui est propre, d'hydrogène combiné avec l'oxygène, il en résulte qu'en réunissant ces deux principes, on doit refaire de l'eau, & c'est ce qui arrive en effet, comme on va en juger par l'expérience suivante."
+- **pp. 96 to 100 (OCR for 96 to 99, IMG for 100): Experiment 4, recomposition.** A balloon of "30 pintes environ" with a copper plate with four holes; tube H to an air pump; tube gg to an oxygen reservoir; tube dd' to a hydrogen reservoir ending in an opening "très-petite & à travers laquelle une très-fine aiguille peut à peine passer"; hydrogen pushed by "une pression de un ou deux pouces d'eau"; an electric spark from a metal wire GL; gases dried by tubes of "acétite de potasse, le muriate ou le nitrate de chaux"; oxygen left long in contact with potash freed of carbonic acid; "le double de gaz hydrogène" prepared "de la décomposition de l'eau par du fer". "J'ai donné ailleurs la description des appareils ... Voyez la troisième partie de cet Ouvrage." Then (p. 99 to 100): "il se dépose de l'eau sur les parois intérieures du ballon ... En pesant le matras avant & après l'opération, il est facile de connoître la quantité d'eau qui s'est ainsi rassemblée. On a donc dans cette expérience une double vérification; d'une part le poids des gaz employés, de l'autre celui de l'eau formée, & ces deux quantités doivent être égales."
+  - **p. 100 (IMG), the only printed figure for the synthesis in this chapter:** "C'est par une expérience de ce genre que nous avons reconnu, M. Meusnier & moi, qu'il falloit 85 parties en poids d'oxygène, & 15 parties également en poids d'hydrogène, pour composer 100 parties d'eau. Cette expérience qui n'a point encore été publiée, a été faite en présence d'une Commission nombreuse de l'Académie; nous y avons apporté les attentions les plus scrupuleuses, & nous avons lieu de la croire exacte à un deux-centième près tout au plus."
+  - No total weight of gas burnt, no weight of water, no duration and no date are printed in the Traité for this run. "Un deux-centième" of 100 parts is 0.5 part (my sum). The ratio 85 : 15 has a hydrogen share of 15 %; the 1781 memoir printed 13.13 % (B.7). The two numbers differ by 1.87 points of 100 (about 14 % of the hydrogen figure), more than the 0.5 part that the Traité claims as its limit.
+  - Then: "Ainsi, soit qu'on opère par voie de décomposition ou de recomposition, on peut regarder comme constant & aussi-bien prouvé qu'on puisse le faire en Chimie & en Physique, que l'eau n'est point une substance simple; qu'elle est composée de deux principes, l'oxygène & l'hydrogène, & que ces deux principes séparés l'un de l'autre, ont tellement d'affinité avec le calorique, qu'ils ne peuvent exister que sous forme de gaz, au degré de température & de pression dans lequel nous vivons."
+- **pp. 100 to 101 (OCR leaf 150, 151).** "Ce phénomène de la décomposition & de la recomposition de l'eau s'opère continuellement sous nos yeux, à la température de l'atmosphère, par l'effet des affinités composées. C'est à cette décomposition que sont dus, comme nous le verrons bientôt, au moins jusqu'à un certain point, les phénomènes de la fermentation spiritueuse, de la putréfaction, & même de la végétation. Il est bien extraordinaire qu'elle ait échappé jusqu'ici à l'œil attentif des Physiciens & des Chimistes, & on doit en conclure que dans les sciences comme dans la morale, il est difficile de vaincre les préjugés dont on a été originairement imbu ..." **Internal tension (flag):** p. 101 says that the decomposition of water causes fermentation "au moins jusqu'à un certain point"; pp. 149 to 151 of the same tome (D.3) say that "il n'est donc point nécessaire de supposer que l'eau se décompose dans cette opération" and retract the 1781 statement. The two passages are 48 pages apart in one printing; the text of p. 101 was not changed.
+- **pp. 101 to 102 (OCR): the alcohol experiment.** "Je terminerai cet article par une expérience beaucoup moins probante que celles que j'ai précédemment rapportées, mais qui m'a paru cependant faire plus d'impression qu'aucune autre sur un grand nombre de personnes. Si on brûle une livre ou seize onces d'esprit-de-vin ou alkool dans un appareil propre à recueillir toute l'eau qui se dégage pendant la combustion, on en obtient 17 à 18 onces. Or une matière quelconque ne peut rien fournir dans une expérience au-delà de la totalité de son poids; il faut donc qu'il s'ajoute une autre substance à l'esprit-de-vin pendant sa combustion: or j'ai fait voir que cette autre substance étoit la base de l'air, l'oxygène. L'esprit-de-vin contient donc un des principes de l'eau, l'hydrogène; & c'est l'air de l'atmosphère qui fournit l'autre, l'oxygène: nouvelle preuve que l'eau est une substance composée." Ratio 17/16 = 1.0625 and 18/16 = 1.125 (my sums). Compare Mém. 1781 p. 493 ("un septième") and Mém. 1784 p. 594 ("un huitième"); the Traité gives 1/16 to 1/8 and does not name the source.
+- **Words for water as "composé" and for the elements.** "l'eau est composée d'oxygène & de la base d'un gaz inflammable" (p. 93 to 94); "l'eau n'est point une substance simple; qu'elle est composée de deux principes, l'oxygène & l'hydrogène" (p. 100); "nouvelle preuve que l'eau est une substance composée" (p. 102). "Élément": "l'eau n'est plus un élément pour nous" (p. 87). The phrase "le dernier terme auquel parvient l'analyse" is in the Discours, p. xviii, see D.5.
+
+## D.3 The fermentation chapter (Part I, Chap. XIII, pp. 139 to 151; images n188 to n200; IMG unless OCR is stated)
+
+- **The sentence "rien ne se crée".** p. 140, end (OCR, then checked on the Gutenberg text): "car rien ne se crée, ni dans les opérations de l'art, ni dans celles de la nature". p. 141 (IMG), the paragraph on the principle: "& l'on peut poser en principes que, dans toute opération, il y a une égale quantité de matière avant & après l'opération; que la qualité & la quantité des principes est la même, & qu'il n'y a que des changemens, des modifications. C'est sur ce principe qu'est fondé tout l'art de faire des expériences en Chimie: on est obligé de supposer dans toutes une véritable égalité ou équation entre les principes du corps qu'on examine, & ceux qu'on en retire par l'analyse. Ainsi, puisque du moût de raisin donne du gaz acide carbonique & de l'alkool, je puis dire que le moût de raisin = acide carbonique + alkool." The text says "il y a une égale quantité de matière"; it does not say "poids" and it does not say "rien ne se perd". The sentence "rien ne se perd, rien ne se crée" in its two-clause form is **not** in the Traité (the text has "rien ne se crée" only, p. 140). It does not name an earlier author for the principle on pp. 140 to 141. (Priority stories: section E.)
+- **The experiment (pp. 142 to 149).** Sugar "un oxide à deux bases", composition "à-peu-près" (p. 142) hydrogène 8, oxygène 64, carbone 28 in 100. Materials (p. 143): "J'ai communément employé dix livres de levure en pâte pour un quintal de sucre, & une quantité d'eau égale à quatre fois le poids du sucre." Table of inputs: eau 400 livres; sucre 100; levure de bière en pâte 10 (eau 7 l. 3 on. 6 gros 44 gr.; levure sèche 2 l. 12 on. 1 gros 28 gr.); total 510 livres.
+- **Table of inputs, elements (p. 144), as printed** (livres, onces, gros, grains): water 407 l. 3 on. 6 g. 44 gr = hydrogène 61 1 2 71.40 + oxygène 346 2 3 44.60; sugar 100 l = hydrogène 8 + oxygène 64 + carbone 28; dry yeast 2 12 1 28 = carbone 0 12 4 59.00 + azote 0 0 5 2.94 + hydrogène 0 4 5 9.30 + oxygène 1 10 2 28.76. Recapitulation of inputs: oxygène 411 12 6 1.36; hydrogène 69 6 0 8.70; carbone 28 12 4 59.00; azote 0 0 5 2.94; total 510.
+- **Table of products (pp. 146 to 147), as printed.** p. 146: dry carbonic acid 35 l. 5 on. 4 g. 19 gr; dissolved water carried by the gas "environ 13 liv. 14 onces 5 gros"; the liquor weighs "460 liv. 11 onces 6 gros 53 grains"; "les résultats qui suivent ... seront détaillés dans les mémoires de l'Académie". The apparatus is "décrit dans la troisième partie de cet Ouvrage". p. 147: CO2 35 5 4 19 = oxygène 25 7 1 34 + carbone 9 14 2 57; water 408 15 5 14 = oxygène 347 10 0 59 + hydrogène 61 5 4 27; alkool 57 11 1 58 = oxygène 31 6 1 64 (with hydrogen) ... + hydrogène (with oxygène) 5 8 5 3 + hydrogène (with carbone) 4 0 5 0 + carbone 16 11 5 63; acetic acid 2 8 0 0 = hydrogène 0 2 4 0 + oxygène 1 11 4 0 + carbone 0 10 0 0; sugar residue 4 1 4 3 = hydrogène 0 5 1 67 + oxygène 2 9 7 27 + carbone 1 2 2 53; dry yeast residue 1 6 0 50 = hydrogène 0 2 2 41 + oxygène 0 13 1 14 + carbone 0 6 2 30 + azote 0 0 2 37; total 510.
+- **Recapitulation of products (p. 148):** oxygène 409 10 0 54; carbone 28 12 5 59; hydrogène 71 8 6 66; azote 0 0 2 37; each side totals 510.
+- **Sums recomputed** (`s3_fermentation_table_checks.py`, all in grains with exact fractions, ends PASS): every internal sum of each table agrees with its printed total, and each side totals 510 livres. **Differences between inputs and outputs, element by element (FLAG):**
+  - oxygène: in 411 l. 12 on. 6 g. 1.36 gr; out 409 l. 10 on. 0 g. 54 gr; the output is lower by 2 l. 2 on. 5 g. 19.36 gr.
+  - hydrogène: in 69 l. 6 on. 0 g. 8.70 gr; out 71 l. 8 on. 6 g. 66 gr; the output is higher by 2 l. 2 on. 6 g. 57.30 gr.
+  - carbone: in 28 l. 12 on. 4 g. 59 gr; out 28 l. 12 on. 5 g. 59 gr; the output is higher by 1 gros (72 gr).
+  - azote: in 0 0 5 2.94; out 0 0 2 37; the output is lower by 181.94 gr (the script prints the figure in grains).
+  - So the total mass balances to 510 on both sides while the elements do not balance: the oxygen deficit and the hydrogen excess are each about 2.2 livres. The text does not name them. (Water alone: water in 407 3 6 44; water out 408 15 5 14; the water out is higher by 1 l. 11 on. 6 g. 42 gr.)
+  - The three decimal places printed after "grains" (e.g. "71.40", "44.60") are the Traité's own; they are above the precision the author claims on p. 148.
+- **Admission of precision (p. 148, IMG):** "Quoique dans ces résultats j'aie porté jusqu'aux grains la précision du calcul, il s'en faut bien que ce genre d'expériences puisse comporter encore une aussi grande exactitude; mais comme je n'ai opéré que sur quelques livres de sucre, & que pour établir des comparaisons j'ai été obligé de les réduire au quintal, j'ai cru devoir laisser subsister les fractions telles que le calcul me les a données." The figures are scaled to 100 livres of sugar from a few livres; the real weighings are not printed.
+- **Undecomposed sugar (p. 149, IMG):** 4 l. 1 on. 4 g. 3 gr of the sugar stayed; "on n'a réellement opéré que sur 95 livres 14 onces 3 gros 69 grains de sucre; c'est-à-dire, sur 61 livres 6 onces 45 grains d'oxygène, sur 7 livres 10 onces 6 gros 6 grains d'hydrogène, & sur 26 livres 13 onces 5 gros 19 grains de carbone" (OCR reads "16 livres" for the carbon; the image reads 26). FLAG on sums: 64 %, 8 % and 28 % of 95 14 3 69 give oxygen 61 6 0 44.16, hydrogen 7 10 6 5.52, carbon 26 13 5 19.32; the printed values are 61 6 0 45, 7 10 6 6, 26 13 5 19; the three printed parts add to 95 14 3 70 against 95 14 3 69 (one grain). "Il n'est donc point nécessaire de supposer que l'eau se décompose dans cette opération."
+- **p. 150 (IMG; the lower lines are faded, wording confirmed on the Gutenberg text, line 4212): the results and the retraction.** "Les effets de la fermentation vineuse se réduisent donc à séparer en deux portions le sucre qui est un oxide; à oxygéner l'une aux dépens de l'autre pour en former de l'acide carbonique; à désoxygéner l'autre en faveur de la première pour en former une substance combustible qui est l'alkool: en sorte que, s'il étoit possible de recombiner ces deux substances ... on reformeroit du sucre." pp. 150 to 151: "J'avois avancé d'une manière formelle dans mes premiers Mémoires sur la formation de l'eau, que cette substance regardée comme un élément, se décomposoit dans un grand nombre d'opérations chimiques, notamment dans la fermentation vineuse: je supposois alors qu'il existoit de l'eau toute formée dans le sucre, tandis que je suis persuadé aujourd'hui qu'il contient seulement les matériaux propres à la former." This points back to Mém. 1781 pp. 491 to 494 (B.8). Note the words "mes premiers Mémoires sur la formation de l'eau": Lavoisier's own name for the 1781 print. p. 151 (OCR): "Mémoire que j'ai donné à l'Académie sur la Fermentation vineuse, & qui sera incessamment imprimé" (not opened; outside the task).
+- What the pages do **not** contain: no named author for "rien ne se crée"; no weighing of the sugar before and after in grains; no mention of Meusnier, Cavendish, Priestley, Blagden or Watt in Chap. XIII (checked: OCR of pp. 139 to 151 has no hit for these names).
+
+## D.4 Table of weights and measures, and the densities (tome 2)
+
+- **Weights, Part III Chap. I (tome 2, pp. 5 to 10, OCR).** p. 7: "j'ai toujours eu le projet de faire diviser la livre poids de marc en fractions décimales, & ce n'est que depuis peu que j'y suis parvenu." p. 8: the maker is "M. Fourché, Balancier, successeur de M. Chemin, rue de la Ferronnerie". The text proposes to give "les onces, gros & grains" as decimal fractions of the livre. A worked example (pp. 9 to 10) converts 4 livres into decimals: "2 livres 5 onces 3 gros 63 grains" = 2,3417734 livre; the sums are consistent with 1 livre = 9216 grains (63 grains = 0,0068359 livre, my sum 0.0068359; check in `s3_weights_table_checks.py`).
+- **The ratios 72 grains to the gros and 576 grains to the once are not stated in words in the pages I searched. They are fixed by Table II (printed p. 242, IMG):** "Table pour convertir les fractions décimales de livre en fractions vulgaires": 0,1 livre = 1 once 4 gros 57,60 grains; 0,2 = 3 · 1 · 43,20; 0,3 = 4 · 6 · 28,80; 0,4 = 6 · 3 · 14,40; 0,6 = 9 · 4 · 57,60; 0,7 = 11 · 1 · 43,20; 0,8 = 12 · 6 · 28,80; 0,9 = 14 · 3 · 14,40; 1 = 16 · 0 · 0. These agree with 1 livre = 16 onces = 128 gros = 9216 grains, 1 once = 576 grains, 1 gros = 72 grains (my sums: ok). The row for 0,5 livre reads "8 . . 8 . . 0" on the image I have; 0,5 livre is exactly 8 onces, so the middle figure should be 0. **FLAG (uncertain):** either a misprint in the Wellcome copy or a worn character; not resolved. The column for thousandths: 0,001 = 9,22 grains (9216/1000 = 9.216).
+- **Density of water, as printed (tome 2, p. 263, IMG): "Table des pesanteurs spécifiques des Fluides", Eaux:** "Eau distilée" specific gravity 10000; weight of the pouce cube "0 on. 5 gros 13 1/3 gr"; weight of the pied cube **70 livres 0 on. 0 g. 0 gr**. "Eau de pluie" the same. "Eau de la Seine filtrée" 10001,5 = 70 l. 0 on. 1 g. 25 gr; "Eau d'Arcueil" 10004,6; "Eau de mer" 10263 = 71 l. 13 on. 3 g. 47 gr. Check: 70 livres of 9216 grains over 1728 pouces cubes = 373.333 grains = 5 gros 13 1/3 grains (my sum: ok). So the density of water in the Traité is **70 livres per pied cube** (p. 263), i.e. 373.33 grains per pouce cube. It is the same value that the memoirs of 1781 imply (B.7 and `s1b_density_probe.py`: implied densities near 70 livres per pied cube); the memoirs do not print it.
+- **Gas weights, as printed (tome 2, p. 250, IMG), "Table des pesanteurs des différens gaz à 28 pouces de pression & à 10 degrés du thermomètre", grains per pouce cube:** air atmosphérique 0,46005 (1 on. 3 g. 3,00 per pied cube); gaz azote 0,44444; gaz oxygène 0,50694 (1 on. 4 g. 12,00); gaz hydrogène **0,03539** (0 on. 0 g. 61,15); gaz acide carbonique 0,68985; "D'après mes expér." for these five; nitrous, ammoniac and sulphurous "D'après M. Kirwan". Ratios (my sums): air / hydrogène = 12.9994 (the text says "13 fois plus léger"); oxygène / hydrogène = 14.32; water (373.33 grains per pouce cube) / hydrogène = 10 549; water / air = 811.5. (The lower half of this page in the Wellcome copy carries a manuscript table of specific gravities in a later hand; it is not printed text and is not used.)
+- **Consistency of the experiment numbers with these tables (my sums, `s3_weights_table_checks.py`):** 144 pouces of carbonic acid at 0,68985 gr = 99.34 gr (printed 100); 380 pouces of hydrogen at 0,03539 = 13.45 gr (printed 13.7; implied density 0,03605); 416 pouces at 0,03539 = 14.72 gr (printed 15; implied 0,03606). The two experiments imply the same hydrogen density, 0,0360, which is 1.9 % above the table. Not a contradiction; the table is for 28 pouces and 10 degrees and the experiments are not stated at those conditions. The volume ratio of hydrogen to oxygen implied by 85 : 15 and the table densities is 2.528 to 1 (modern figure 2 to 1; the difference comes from the 15 % against the true 11.19 %).
+- The pinte is **not** defined in the Traité pages I read (the balloon of "30 pintes environ", p. 96). 1 pied cube = 1728 pouces cubes is printed (tome 2 p. 64: "multipliant ce poids par 1728 pouces", OCR leaf 78).
+
+## D.5 Discours préliminaire and Avertissement: sentences naming persons or stating the method
+
+(OCR only; page = leaf minus 6. I did not read these pages on the image. The wording is the OCR wording, with the long-s and ligature noise normalised; a number or a name would need the image before it goes into the chapter.)
+
+- **p. v (leaf 11).** "Mémoire que j'ai lu à la séance publique de l'Académie des Sciences du mois d'Avril 1787, sur la nécessité de réformer & de perfectionner la Nomenclature de la Chimie"; "l'évidence des principes qui ont été posés par l'Abbé de Condillac dans sa Logique ... nous ne pensons qu'avec le secours des mots; que les langues sont de véritables méthodes analytiques; que l'algèbre ... est à-la-fois une langue & une méthode analytique". So Condillac is named once, as an authority for the thesis that language and analysis are one. p. vi: the memoir of 1787 became a Traité. p. ix and after: "du connu à l'inconnu".
+- **p. xviii (leaf 24), the "dernier terme" sentence in full (OCR, from the Gutenberg text and the djvu text; the page is headed "Discours" in the running title):** "...que si au contraire nous attachons au nom d'élémens ou de principes des corps l'idée du dernier terme auquel parvient l'analyse, toutes les substances que nous n'avons encore pu décomposer par aucun moyen sont pour nous des élémens; non pas que nous puissions assurer que ces corps que nous regardons comme simples, ne soient pas eux-mêmes composés de deux ou même d'un plus grand nombre de principes; mais puisque ces principes ne se séparent jamais, ou plutôt puisque nous n'avons aucun moyen de les séparer, ils agissent à notre égard à la manière des corps simples, & nous ne devons les supposer composés qu'au moment où l'expérience & l'observation nous en auront fourni la preuve." The sentence before it (p. xvii, end): "Tout ce qu'on peut dire sur le nombre & sur la nature des élémens se borne suivant moi à des discussions purement métaphysiques: ce sont des problèmes indéterminés qu'on se propose de résoudre, qui sont susceptibles d'une infinité de solutions, mais dont il est très-probable qu'aucune en particulier n'est d'accord avec la nature. Je me contenterai donc de dire que si par le nom d'élémens, nous entendons désigner les molécules simples & indivisibles qui composent les corps, il est probable que nous ne les connoissons pas". **Note:** this is the definition of "simple" by the limit of analysis. Water is not named in it. In Chap. VIII (p. 87) the same idea shows as: the ancients took water for simple "puisqu'ils n'étoient point parvenus à la décomposer".
+- **pp. xviii to xix (leaves 24, 25).** "Guidé par le travail que nous avons fait en commun en 1787, M. de Morveau, M. Berthollet, M. de Fourcroy & moi sur la Nomenclature" (leaf 55 repeats the work in common).
+- **Leaf 20 (p. xiv):** affinities, with Geoffroy, Gellert, Bergman, Schéele, Morveau, Kirwan named. **Leaf 29 (p. xxiii):** "les expériences de MM. Vandermonde, Monge & Berthollet" on carbon and iron. **Leaf 33 (p. xxvii):** Bergman and Macquer had asked for a reform of the nomenclature.
+- **Credit sentence, leaf 35 (p. xxix):** "les expériences ou les opinions de M. Berthollet, de M. de Fourcroy, de M. de la Place, de M. Monge, & de ceux en général qui ont adopté les mêmes principes que moi ... a établi entre nous une sorte de communauté d'opinions". **The Discours names no Meusnier, no Cavendish, no Priestley, no Blagden and no Watt** (OCR of pp. v to xxx; no hit). Meusnier is credited in the body: tome 1 p. 62 (leaf 112, OCR) "la machine hydro-pneumatique dont nous avons donné la description, M. Meusnier & moi, dans les Mémoires de l'Académie, année 1782, page 466 ... auquel M. Meusnier a fait depuis des additions & des corrections importantes"; tome 2 pp. 25, 30, 32 (gazomètre: "Depuis, nous avons fait, M. Meusnier & moi, des corrections & des additions considérables à ce premier essai"; "M. Meusnier ... a imaginé d'en déduire un moyen ..."; "M. Meusnier a imaginé d'élever perpendiculairement au milieu du fléau une tige quarrée de fer"); tome 2 p. 145 and p. 185 ("l'appareil que nous avons employé, M. Meusnier & moi, pour la combustion du gaz hydrogène"); and tome 1 p. 100 (D.2).
+- **Avertissement (tome 1, Part II, p. 185, leaf 239, OCR):** concerns the plan of the second part ("Si j'avois voulu suivre strictement le plan que je m'étois formé ..."); no person is named in the first lines. The Avertissement of tome 3 (line 3658 of the OCR) was not read.
+- **"Méthode de nomenclature chimique" (1787).** The Traité cites it as a joint work of 1787 (Discours p. xviii), and the Discours says that the 1787 memoir of April was the origin of the book (p. v). I did not open the printed "Méthode de nomenclature chimique" (Paris: Cuchet, 1787); it is outside the sources named for step 3. See H.
+
+## D.6 Where the new words are introduced (tome 1)
+
+- **p. 54 to 55 (leaves 104, 105, OCR): oxygène, gaz oxygène, azote, gaz.** p. 54: "Le mot gaz est donc pour nous un nom générique, qui désigne le dernier degré de saturation d'une substance quelconque par le calorique; c'est l'expression d'une manière d'être des corps." ... "Nous avons donné à la base de la portion respirable de l'air le nom d'oxygène, en le dérivant de deux mots grecs ὀξύς, acide, & γείνομαι, j'engendre, parce qu'en effet une des propriétés les plus générales de cette base est de former des acides, en se combinant avec la plupart des substances. Nous appellerons donc gaz oxygène la réunion de cette base avec le calorique: sa pesanteur dans cet état est assez exactement d'un demi-grain poids de marc, par pouce cube, ou d'une once & demie par pied cube, le tout à 10 degrés de température, & à 28 pouces du baromètre." (The OCR reads "18 pouces"; the table on tome 2 p. 250 gives "28 pouces"; the sentence reads 28 in sense.) "azote ... de l'α privatif des Grecs, & de ζωή ... Sa pesanteur est d'une once, 2 gros, 48 grains le pied cube, ou de 0,44444 grain le pouce cube." Check: 0.5 grain × 1728 = 864 gr = 1.5 onces (864/576); the table gives 0,50694 gr = 876 gr = 1 on. 4 g. 12 gr (my sums).
+- **Tome 1, p. 88 (leaf 88 → p. 38, OCR):** "Cet air que nous avons découvert presqu'en même tems, M. Priestley, M. Schéele & moi, a été nommé par le premier, air déphlogistiqué; par le second air empiréal. Je lui avois d'abord donné le nom d'air éminemment respirable: depuis, on y a substitué celui d'air vital." (Leaf 88 is p. 38.)
+- **p. 94:** "hydrogène", "gaz hydrogène" (D.2). The Traité uses "gaz inflammable" in the experiments of pp. 91 to 93 before the name is given on p. 94.
+- **Tome 2, p. 313 (leaf 327, OCR), in the "Rapport" of the Société Royale de Médecine of 6 Feb. 1789 (tome 2 pp. 306 to 3xx, by two commissaires whose names the OCR garbles; the text is third-party, printed in the Cuchet volume):** a summary of the water chapter in the older words: "il y a 85 grains d'eau changée de nature, & le charbon disparoît. On obtient 100 grains ou 144 pouces d'acide carbonique ... ce gaz acide carbonique est mêlé de 15 grains ou 380 pouces cubes de gaz inflammable; ces 13 grains ajoutés aux 72 grains d'oxygène enlevé par le carbone, font les 85 grains d'eau qui manquent; & en effet, en brûlant dans un appareil fermé 85 grains d'air vital & 15 de gaz inflammable, on a 100 grains d'eau." **FLAG:** this third-party summary (OCR) prints "15 grains" for the hydrogen of the charcoal run and "85 grains" for the water; Lavoisier's own p. 90 to 91 prints 13 7/10 and 85 7/10. The rapporteurs rounded in the text; I did not check this passage on the image. The rapport (p. 307, leaf 321) names "MM. Cavendish, Priestley" together with Bergman, Schéele as makers of experiments that "se sont tellement accordées avec les résultats généraux" of Lavoisier.
+
+## D.6b Names in the Traité (every hit found; class: U = use of work, J = judgement in print, T = tie)
+
+| Person | Place | Class | Sentence (short) |
+|---|---|---|---|
+| Cavendish | tome 1 p. 237 (leaf 287, OCR) | U | "M. Cavendish, qui a prouvé le premier & par voie de composition, que l'azote est le radical [de l'acide nitrique]" (the nitric acid, not water) |
+| Cavendish, Priestley | tome 2 p. 136 (leaf 150, OCR) | U | "M. Cavendish & M. Priestley, sont les premiers qui aient imaginé des appareils simples, pour recueillir ces fluides élastiques" |
+| Priestley | tome 1 p. 38 (leaf 88) | J | "découvert presqu'en même tems, M. Priestley, M. Schéele & moi" (priority sharing, for oxygen) |
+| Priestley | tome 2 p. 193 (leaf 207) | U | "Un premier moyen qu'on doit à M. Priestley" (calcination method) |
+| Priestley | tome 2 (leaves 320 to 321, rapport) | J | rapporteurs name him with Black |
+| Meusnier | tome 1 pp. 62, 100; tome 2 pp. 25, 30, 32, 145, 185 | T and U | see D.5 |
+| Monge | tome 2 p. 57 (leaf 71, OCR) | U | "Les expériences de M. Monge sembleroient annoncer que le gaz hydrogène est susceptible d'une dilatation un peu plus forte"; Discours p. xxiii |
+| Blagden | none | | no hit in tomes 1 to 3 |
+| **Watt** | **none** | | **no hit in tomes 1, 2 and 3** (OCR search of `W a t t`, `Watt`, `Vatt`, `Wat`, `James`; spelling variants tested; the OCR could still hide a spelling like "Wath"; I did not read the images of all 3 tomes) |
+
+Class note: no sentence in the three tomes credits any person with the discovery of the composition of water; the only credit tied to water is Meusnier's, on p. 100. p. 87 refers the history to Mém. 1781 and says the history "est encore contestée".
+
+## D.7 How the Traité differs from sources 1 and 2
+
+| Point | Mém. 1781 (Lavoisier) | Meusnier memoir (Mém. 1781, from p. 269) | Traité 1789 |
+|---|---|---|---|
+| Proportion of the airs in water | 0.86866 : 0.13134 (B.7); hydrogen 13.13 % | decompositions: hydrogen fraction 1/7 and 1/6 given in text (C.3) | 85 : 15, "à un deux-centième près tout au plus", p. 100; 15 % |
+| Experiment of 24 June 1783 | weighed only the water (a little under 5 gros); the two airs not weighed, p. 473 | not mentioned | not mentioned; the 85 : 15 run is named "une expérience de ce genre", made with Meusnier before a Commission, "n'a point encore été publiée" |
+| Who is named | Blagden, Cavendish (through Blagden), Laplace, Monge, Meusnier | Lavoisier, Laplace, Monge, Berthollet | Meusnier only, for the 85 : 15 run; Cavendish and Priestley for other things; no Watt, no Blagden |
+| Words | air inflammable aqueux, air vital, principe oxygine | air inflammable, air déphlogistiqué | gaz hydrogène (p. 94), gaz oxygène (p. 55); "gaz inflammable" in pp. 91 to 93 |
+| Plate | not compared (apparatus described on pp. 486 to 489, B.9) | not compared | pl. VII fig. 11 (tube, pp. 88 to 92), pl. IV fig. 5 (balloon, text p. 96), pl. VIII and IX (gazomètre); all plates are in tome 3 of this copy (not opened, so the plate itself is not described) |
+| Sugar contains water | yes, "de l'eau toute formée" in the sugar (B.8, pp. 491 to 494) | no | retracted, pp. 150 to 151 |
+| Weight law | "poids pour poids" (B.6) | water "n'a jamais égalé rigoureusement" the weight of the airs, deficit about 1/12 (C.2, p. 281) | "ces deux quantités doivent être égales" (p. 100) |
+| Density of water | not printed (implied near 70 livres per pied cube) | not printed | 70 livres per pied cube, tome 2 p. 263 |
+
+**Cavendish 1766 density against the density Meusnier and Lavoisier use** (task item; the Cavendish numbers are from `ch05-cavendish.md` section 6 and the section on the density chain, which cite the 1766 print, IMG there; I did not reopen the 1766 print):
+
+| Quantity | Cavendish 1766 | Meusnier and Lavoisier (Mém. 1781) | Lavoisier 1789 (Traité) |
+|---|---|---|---|
+| Common air against water | about 800 times lighter than water at 50 deg and 29 3/4 inches (p. 151 to 152; footnote: Hawksbee more than 850; Peru rule 798) | not printed (implied by the weighings, B.7, C.3) | 811.5 times lighter (my sum from 70 livres per pied cube and 0,46005 gr per pouce cube; tome 2 pp. 250, 263; the book prints each figure, not the ratio) |
+| Inflammable air against common air | "10 1/2 times lighter" (zinc, loss-of-weight method, p. 155); mean of six trials 8760 times lighter than water, "eleven" times lighter than air (p. 156); bladder method "near 7" (p. 152) | "13 fois plus léger" (C.2) | "13 fois plus léger" (tome 1 pp. 93, 95); table ratio 12.9994 |
+| Inflammable air against water | about 8410 (p. 155); mean 8760 (p. 156) | not printed | 10 549 (my sum from the Table) |
+
+The two chains differ in the air density by 1.4 % (811.5 against 800) and in the lightness of hydrogen by about 18 % (13 against 11). The ratio 13 is the one that the French authors use in both texts; Cavendish's own mean of six gives 11. The Traité does not cite Cavendish for this number.
+
+## D.8 What the Traité water chapter does and does not give for the story
+
+- It prints one synthesis result, 85 : 15, without a single weight of gas or water; the author says that the run "n'a point encore été publiée". For the brief item on first print: in the Académie volume for 1784 (printed 1787) an OCR search found no account of a run on water (C.6). So, **within the sources I opened, the Traité of 1789 is the first print of the 85 : 15 result and of the run before the Commission.** The volume for 1785 (printed 1788) was not opened.
+- It calls water a "composé" and the proof "démonstrative", and it does not give a priority for the composition of water. It sends the history to Mém. 1781 and calls it "contestée".
+- Exact numbers for the chapter are in D.2; sums in `s3_weights_table_checks.py` (PASS, 0 FLAG lines) and `s3_fermentation_table_checks.py` (PASS, 8 FLAG lines).
+
+## D.9 OCR errors found in source 3 (image reading used)
+
+- p. 93: "174 grains de fer" is 274. p. 142 (fermentation): "Carbone 18" is 28. p. 149: "16 livres" of carbon is 26. p. 90 to 91: the fraction after "113 grains" and "85 grains" reads "7/10" on the image (OCR prints "Z" or "I"). Tome 1 p. 55: "18 pouces du baromètre" is 28 pouces by sense and by the table (not read on the image).
+- The OCR of the heading page numbers of the Tables is unreliable; printed numbers p. 242, p. 250, p. 263 read on the image.
+
+
+
+
+# E. SOURCES 4 TO 6
+
+## E.1 SOURCE 4. Monge, "Mémoire sur le résultat de l'inflammation du Gaz inflammable & de l'Air déphlogistiqué, dans des vaisseaux clos", Mém. Acad. Sci. 1783, pp. 78 to 88 (printed 1786)
+
+### E.1.1 Head and leaf rule
+
+- Copy: archive.org `histoiredelacad83hist` ("Histoire de l'Académie royale des sciences. Année M.DCCLXXXIII. Avec les Mémoires de Mathématique & de Physique pour la même Année ... De l'Imprimerie royale M.DCCLXXXVI", OCR title page). Two paginations (Hist. and Mém.). Mém. page p = image n minus 143 (p. 79 = n222, p. 81 = n224, p. 83 = n226, p. 84 = n227, p. 85 = n228). Plate: "Mém. de l'Ac. R. des Sc. An 1783. Page 88. Pl. 1" follows p. 88 (OCR).
+- Table of contents of the volume (OCR): "Mémoire sur le résultat de l'inflammation du Gaz inflammable & de l'Air déphlogistiqué, dans des vaisseaux clos. Par M. Monge ... 78" (the OCR prints "738"). Title in the text: "Sur le résultat de l'inflammation du Gaz inflammable & de l'Air déphlogistiqué, dans des vaisseaux clos. Par M. Monge." (OCR).
+- Read on IMG: pp. 79, 81, 83, 84, 85. OCR only: pp. 78, 80, 82, 86, 87, 88. Numbers on pp. 80, 82, 86 to 88 are not numbers that the arithmetic needs (weights are on the IMG pages). **No reading date is printed in the OCR of the memoir.** The Hist. part of the volume (OCR search for "Monge", "inflammable", "Lavoisier") has no report of this memoir: the only Hist. hits are about the balloons (Montgolfier, Charles). So: reading date not found; the volume is 1783 and the print is 1786 (type D for the print; the experiments are dated by the author's own footnote).
+- Script `s4_monge_checks.py` (ends PASS; 1 FLAG line).
+
+### E.1.2 Dates from the paper itself (p. 79, footnote, IMG)
+
+"Les Expériences dont il s'agit dans ce Mémoire, ont été faites à Mézières, dans les mois de Juin & de Juillet 1783, & répétées en Octobre de la même année: je ne savois pas alors que M. Cavendish les eût faites plusieurs mois auparavant en Angleterre, mais plus en petit; ni que MM. Lavoisier & de la Place les fissent à peu-près dans le même temps à Paris, dans un appareil qui ne comportoit pas toute la précision de celui que j'ai employé."
+
+Translation (agent): "The experiments with which this memoir deals were made at Mézières, in the months of June and July 1783, and repeated in October of the same year. I did not know then that Mr. Cavendish had made them several months before in England, but on a smaller scale; nor that MM. Lavoisier and de la Place were making them at about the same time in Paris, in an apparatus that did not have all the precision of the one that I used."
+
+- **OCR error found:** the OCR reads "mais je savois ... qu e M. Lavoisier & de la Place les fissent"; the image reads "mais plus en petit; ni que MM. Lavoisier & de la Place les fissent". The image says Monge did not know either piece of news. Take the image reading.
+- Class: Monge names Cavendish and Lavoisier with Laplace; he states that he knew neither work when he made his own. A statement by Monge about his own knowledge, in a print of 1786, 3 years after the experiments; it is a document on one side. It is not a use of work and not a tie. Lavoisier names Monge in Mém. 1781 p. 474 (B.10): the two documents name each other; neither is written against the other.
+- The footnote gives "Juin & Juillet 1783" for Monge's work; Lavoisier's experiment is 24 June 1783 (B.5). The two months overlap; the footnote's phrase "à peu-près dans le même temps" is Monge's.
+
+### E.1.3 Chain of the argument (numbered; pages are Mém. 1783)
+
+1. p. 78 (OCR): "Lorsqu'à la manière de M. de Volta on enflamme un mélange d'air déphlogistiqué & de gaz inflammable par le moyen d'une étincelle électrique, ou par une élévation suffisante de température, les deux fluides se décomposent, & se dépouillent réciproquement d'une très-grande partie de la matière de la chaleur qui entroit auparavant dans leur composition." The frame is a theory of heat matter. Volta is named as the maker of the method (use of work).
+2. pp. 78 to 79: the residue of the explosion was unknown because earlier trials were "trop en petit" or done over water "qui masquoit ce résidu". "Ce résultat pouvant fournir une substance nouvelle, ou procurer des lumières sur la composition d'une substance déjà connue, il étoit important de répéter les expériences sur des quantités considérables de fluides élastiques, & dans des vaisseaux clos, secs & à l'abri du contact de toute matière étrangère" (p. 79, IMG).
+3. p. 79 (IMG): dephlogisticated air from the red precipitate, with nitre mercuriel first heated with running mercury to drive off nitrous gas; inflammable air from cleaned iron wire in weakened vitriolic acid, in one large vessel filled in one run (no opening).
+4. pp. 79 to 81: weights of known volumes. A bell of 22 pintes graduated by pintes of atmospheric air; a balloon of about 14 pintes evacuated and weighed (p. 80, OCR). The pinte is defined by water: "j'ai introduit une pinte d'eau, mesure de Paris; cette pinte contenoit 1 livre 14 onces 7 gros 44 grains d'eau de pluie filtrée, à la température de 12 degrés du thermomètre de Réaumur" (p. 80, OCR; sum: 17 828 grains, matches the pied cube below).
+5. p. 81 (IMG): at 27 pouces 5 lignes and 15 degrés Réaumur: 12 pintes 27/48 of dephlogisticated air weigh 4 gros 13 grains; 12 pintes 38/48 of atmospheric air weigh 3 gros 56 1/2 grains; 12 pintes 41/48 of inflammable air weigh 0 gros 39 1/64 grains. "Par des recherches antérieures je m'étois assuré que le pied cube d'eau de pluie filtrée, à la température de 12 degrés, pèse 69 livres 6 onces 0 gros 39 grains, & qu'il contient 35,865 fois la pinte qui me servoit alors d'unité".
+6. pp. 81 to 83: apparatus: a hydropneumatic box with constant water level EF; two reservoir bells G and H "semblables à celui qui m'avoit servi à prendre le poids des gaz" with taps; a balloon M as receiver with a silver spark exciter ("le cuivre se calcine par la chaleur des inflammations"); an air pump; lutes tested "en tenant l'eau suspendue pendant plusieurs jours à 18 pouces de hauteur par chaque robinet" (p. 82, OCR).
+7. p. 83 (IMG): the balloon is evacuated; 1/12 of its volume of dephlogisticated air enters; inflammable air "jusqu'à refus"; a spark; 6 explosions in a row; then 5; "j'ai pu produire cent trente-sept explosions"; the balloon is then "engorgé", the cloud is left to fall, the vacuum is made again and the extracted air is collected. "en trois suites d'explosions dont le nombre a été porté à trois cents soixante-douze, j'ai consommé 145 pintes 91/144 d'air inflammable et 74 pintes 9/16 d'air déphlogistiqué."
+8. p. 83 (IMG): weights "si leurs densités avoient été les mêmes que lorsque je les pesai": inflammable 0 onces 6 gros 10,03 grains; dephlogisticated 3 onces 0 gros 58,53 grains; total 3 onces 6 gros 68,56 grains.
+9. p. 84 (IMG): the barometer fell to 26 pouces 11 lignes during the work; the total is reduced "dans le rapport de 27 pouces 5 lignes à 26 pouces 11 lignes" to **3 onces 6 gros 27,56 grains**. Assumption printed: "il est très-probable qu'ils sont tous compressibles suivant la même loi".
+10. p. 84 (IMG): circumstances: heat felt "au visage, même à la distance de trois pieds du ballon"; the balloon cooled with wet cloths; "un brouillard très-épais" that disappears at the next explosion; a hissing noise ascribed to "la grande & subite compression qu'éprouvoit le fluide élastique intérieur".
+11. p. 85 (IMG): the balloon weighed with its liquid, emptied, dried, weighed again: difference **3 onces 2 gros 45,1 grains**, "le produit en liqueur de l'inflammation des deux gaz". The air extracted (7 pintes) weighs 2 gros 27,91 grains. Total of the products 3 onces 5 gros 1,01 grains; "il s'en faut 1 gros 26,55 grains que ce poids ne soit égal à celui des gaz que j'ai employés." Three causes of the difference are given (the mean barometer used for the correction; temperature changes in the reservoirs near the balloon; "la perte occasionnée par la vaporisation dans chaque opération du vide").
+12. pp. 85 to 86 (OCR for the percentages): the 7 pintes of extracted air contain a little fixed air (1/18 absorbed by lime water), then in Volta's eudiometer a further 1/5 of the volume is lost, so it was a mixture of inflammable and dephlogisticated air; "cet air ne peut être regardé comme le produit de l'inflammation, & ... il est le résultat des impuretés des deux gaz".
+13. p. 86 (OCR): the liquor is "parfaitement transparente", reddens litmus "imperceptiblement ... beaucoup moins que celle que j'avois obtenue dans une expérience antérieure, moins encore que la salive", does not precipitate lime water, whitens silver nitrate solution "à peine", mercury nitrate "un peu plus sensiblement", has "la faveur empyreumatique que prend toujours l'eau dans la distillation": "ce résultat doit donc être regardé comme de l'eau pure chargée de la petite quantité d'acide vitriolique qu'entraîne nécessairement avec lui l'air inflammable".
+14. pp. 86 to 87 (OCR): "Une partie de cette eau vient certainement de celle que les deux airs tenoient en dissolution dans leur état aériforme, mais on ne peut pas admettre qu'elle en vienne entièrement, car l'air inflammable & l'air déphlogistiqué ne seroient alors essentiellement composés l'un & l'autre que de la matière du feu & de celle de la lumière". Then: "Il suit de cette expérience, que lorsqu'on fait détonner le gaz inflammable & le gaz déphlogistiqué, considérés l'un & l'autre comme purs, on n'a d'autre résultat que de l'eau pure, de la matière de la chaleur & de celle de la lumière."
+15. p. 87 (OCR): two readings are offered. (a) The two gases are solutions of different substances in the fluid of fire; on ignition the substances leave the solvent and combine to make water, "qui ne seroit plus alors une substance simple". (b) The two gases are solutions of water in different elastic fluids; these leave the water and combine to form the fluid of fire and light, which would then be "une matière composée". "Les deux conséquences sont également extraordinaires, & l'on ne pourra se décider pour l'une d'elles que d'après des expériences d'un autre genre."
+16. pp. 87 to 88 (OCR): consequences of (a): vegetation would be a decomposition of water by Nature (he cites "M. Inghenouz" for the release of the other principle); water would be a material of plants, not only a vehicle; condensation of water in stove pipes; the violence of gunpowder would come from the vaporisation of the water that the ignition makes. Objection (p. 88): a mixture of the gases needs only a temperature rise to ignite; if the gases were solutions of two bases in the fluid of fire, raising the temperature would reduce the adhesion of the solvent to the bases, "ce qui est absolument contraire à ce qu'on observe dans toutes les opérations analogues de la Chimie". Close (p. 88): "Il nous manque donc encore beaucoup de lumières sur cet objet, mais nous avons droit de les attendre, & du temps, & du concours des travaux des Physiciens."
+
+**Unstated or stated assumptions.** Stated: the gases at the time of weighing and at the time of burning follow one compressibility law; the pressure change is the only correction; the residual air is impurity. Not stated: the temperature of the reservoirs; how the 7 pintes of residual air were counted in the balance (they are added to the products, although Monge says they are not a product, and that makes the balance of 98.55 grains a figure that holds a sum of impurity). **Excluded:** that the liquor is an acid (it is only slightly acid); that it comes from the sulphuric acid. **Not excluded:** both (a) and (b) of step 15; the memoir leaves them open and does not choose.
+
+### E.1.4 Numbers, as printed and as recomputed (`s4_monge_checks.py`)
+
+| Item | Printed (page, IMG) | My sum | Status |
+|---|---|---|---|
+| Pinte of dephlogisticated air | 23 193/201 grains (p. 81) | 301 gr / 12 27/48 = 23.9602 | follows |
+| Pinte of atmospheric air | 21 93/307 (p. 81) | 272.5 / 12 38/48 = 21.3029 | follows |
+| Pinte of inflammable air | 3 87/2468 (p. 81) | 39.0156 / 12 41/48 = 3.0353 | follows |
+| Pied cube, three airs | 1 on 3 g 67,36; 1 on 2 g 44,03; 0 on 1 g 36,86 | 859.33; 764.03; 108.86 grains (pinte x 35,865) | follow (to 0.03 grain) |
+| Rain water, pinte | 1 livre 14 on 7 g 44 gr = 17 828 gr (p. 80, OCR) | 639 399 gr / 35,865 = 17 827.9 | follows |
+| Volume of Monge's pinte | not printed | 1728 / 35,865 = **48.18 pouces cubes** | derived from his two printed numbers |
+| Consumed, inflammable | 0 on 6 g 10,03 gr (p. 83) | 145 91/144 pintes x 3.0353 = 442.03 gr | follows |
+| Consumed, dephlogisticated | 3 on 0 g 58,53 gr | 74 9/16 pintes x 23.9602 = 1 786.53 gr | follows |
+| Total of the gases | 3 on 6 g 68,56 gr | 442.03 + 1 786.53 = 2 228.56 gr | follows |
+| Total after the barometer correction | 3 on 6 g 27,56 gr (p. 84) | 2 228.56 x (26 p 11 l / 27 p 5 l) = 2 187.92 gr = 3 on 6 g 27,92 gr | **FLAG:** printed 27,56, computed 27,92 (0.36 grain apart) |
+| Liquor | 3 on 2 g 45,1 gr (p. 85) | 1 917.1 gr | |
+| Air extracted (7 pintes) | 2 g 27,91 gr | 171.91 gr | |
+| Products total | 3 on 5 g 1,01 gr | 1 917.1 + 171.91 = 2 089.01 gr | follows |
+| Shortfall | 1 gros 26,55 gr | 2 187.56 (printed) - 2 089.01 = 98.55 gr | follows; 4.5 % of the corrected weight of the gases |
+
+Derived (my sums, not printed by Monge): volume ratio of inflammable to dephlogisticated air consumed 145.632 : 74.5625 = **1.953 : 1**; weight of liquor over corrected weight of gases 87.6 %; hydrogen share of the uncorrected gas weight 19.8 % (442.03 / 2 228.56); weight ratio oxygen to hydrogen 4.04 : 1. Monge prints no weight proportion for water.
+
+**Density of Monge's inflammable air.** 108.86 grains per pied cube, against 61.15 grains in the Traité table (tome 2 p. 250) and 108.86 / 61.15 = **1.78 times heavier**. Air over inflammable air is 7.02 in Monge's figures, 12.9994 in the Traité table, "near 7" and "10 1/2" in Cavendish 1766 (bladder method and zinc method). Monge's gas was made from iron and weakened vitriolic acid, as was the Traité's; the printed numbers cannot say why it was 1.78 times heavier. Cavendish's "near 7" (p. 152) is a similar value. This difference is a reason that his hydrogen share by weight (19.8 %) is above the others (13.13 %, 15 %, modern 11.19 %).
+
+### E.1.5 Names and words (source 4)
+
+| Person | Page | Class |
+|---|---|---|
+| Volta | p. 78 (OCR); p. 85 "l'eudiomètre de M. de Volta" (IMG) | use of work (method, instrument) |
+| Cavendish | p. 79 footnote (IMG) | judgement in print: states that he did not know of Cavendish's earlier, smaller experiments |
+| Lavoisier and "de la Place" | p. 79 footnote (IMG) | judgement in print: parallel work at Paris with a less precise apparatus; Monge did not know of it then |
+| Ingenhousz ("M. Inghenouz") | p. 87 (OCR) | use of work |
+| Watt, Blagden, Priestley, Meusnier, Kirwan | none | OCR of pp. 78 to 88: 0 hits; **Watt is not named** |
+
+Words for the airs: "air déphlogistiqué", "air inflammable", "gaz inflammable" (title and p. 78), "gaz déphlogistiqué" (p. 85, 86), "fluide du feu", "matière de la chaleur", "matière de la lumière". No "oxygine", no "hydrogène".
+
+### E.1.6 What this source adds (compared with sources 1 and 2)
+
+- In the sources I opened, this is the only synthesis in which the two gases and the product are all weighed and the weights are printed (Lavoisier and Laplace did not weigh the airs on 24 June 1783, B.5; Meusnier and Lavoisier print weights of decompositions, C.3). It has an uncorrected shortfall of 98.55 grains (4.5 %).
+- It does not state "l'eau est composée". It states two readings and says that one cannot choose between them with this experiment. Lavoisier's memoir of 1781 does choose, with "au moins infiniment probable" (B.4; the Rozier extract of Dec. 1783 has the same sentence).
+- It prints a number of explosions (372 in three series; 137 in the first), the volumes in pintes and the apparatus in detail. These are items that Lavoisier's print of 24 June 1783 does not give (B.5).
+
+## E.2 SOURCE 5 (brief). Lavoisier, "Réflexions sur le phlogistique, pour servir de développement à la théorie de la combustion & de la calcination, publiée en 1777", Mém. Acad. Sci. 1783, from p. 505 (printed 1786); OCR only
+
+- Page 505 is the first page (the running head "DES SCIENCES. 505", OCR). The next memoir starts after the plates, at "Sur le calcul des probabilités" (OCR line 34018 of `h83.txt`). The pages I could read in the OCR are about 505 to 538. I did not open the images of this memoir. No reading date is printed in the OCR.
+- First sentences (OCR): "Dans la suite de Mémoires que je viens de communiquer à l'Académie *, j'ai passé en revue les principaux phénomènes de la Chimie ... J'ai déduit toutes les explications d'un principe simple, c'est que l'air pur, l'air vital, est composé d'un principe particulier qui lui est propre, qui en forme la base, & que j'ai nommé principe oxygine, combiné avec la matière du feu & de la chaleur." Footnote: "Quelques-uns de ces Mémoires ne sont point encore imprimés." So in 1783 Lavoisier names a "principe oxygine"; the word "hydrogène" and "oxygène" are not in it.
+- Water in this memoir: p. 533 (OCR): "la combustion de l'air inflammable & de l'air vital en réunit bien deux [circonstances], mais le produit qui est de l'eau, est dans l'état liquide, & non pas dans l'état concret". Footnote (OCR, pp. 533 to 534): "de la détonation de l'air vital & de l'air inflammable dans les vaisseaux fermés, le bruit & l'explosion dont elle est accompagnée, est un effet de la dilatation subite de l'eau qui se forme, & qui occupe un espace plus considérable que celui des deux airs, lorsqu'elle est dans l'état de vapeurs; mais bientôt elle se condense, & alors le volume des deux airs disparoît." So in 1783 Lavoisier writes of "l'eau qui se forme" as a fact, with no proof and no name in this memoir. No Cavendish, no Blagden, no Watt, no Meusnier, no Monge by name for water (OCR: 0 hits; Monge is named twice, near pp. 535 to 538 (the OCR running heads are garbled, so I give no exact page), for heat from mixing: "Quelques Physiciens, entr'autres M. Monge, qui adoptent ces mêmes principes"; and Vandermonde and Monge for the heat of compression: "M. Vandermonde & Monge ont avancé la même chose dans un Mémoire lu à l'Académie"). Priestley is named for the Stahl system and the nitrous experiment (p. 515, OCR).
+- "Poids pour poids" appears in this memoir for nitrous acid, not for water: "quand l'air nitreux & l'air vital qu'on emploie, sont purs, les deux airs s'absorbent en entier, & se convertissent en acide nitreux sans reste & poids pour poids" (OCR, about p. 515). The two-clause formula "rien ne se perd, rien ne se crée" is not in this memoir either (OCR search).
+- Use for the chapter: it shows that by the printing of 1786 Lavoisier already writes "de l'eau qui se forme" in a combustion without citing anyone. Class of the statement: content of a paper.
+
+## E.3 SOURCE 6 (brief). Priority stories of "rien ne se perd, rien ne se crée"
+
+Rules for this item: Lavoisier's 1774 memoir from `ch05-lavoisier.md`; Lomonosov only if a text is at hand; no search for Anaxagoras or Lucretius. The tests that I made are listed with their label.
+
+| Test | Result |
+|---|---|
+| Mém. 1774 (from step 5, `ch05-lavoisier.md`, IMG there) | The sealed retort showed no weight change: "peut être regardée comme nulle" (a loss of 0,27 gr in that run); p. 358: "tant que la cornue étoit demeurée scellée hermétiquement, il n'y avoit eu aucune augmentation de poids". The statement is an observation on a closed system, not a general principle. The word "conservation" does not occur in the memoir. The sentence "rien ne se perd" is not in it. |
+| Mém. 1781 (B.6, IMG) | p. 471: "Cependant rien ne s'anéantit dans les expériences". Hist. p. 22 (OCR): "Rien ne se perd dans cette expérience que la lumière & la chaleur qui s'échappent au travers du vaisseau." This is a statement about one experiment, in the Histoire part, not a principle. |
+| Meusnier, Mém. 1781 p. 277 (C.2) | "il n'y a point dans la Nature de déperdition proprement dite": a general statement written by Meusnier and printed in 1784, five years before the Traité. I did not search other books for an earlier one. The text on p. 281 says that the water formed "n'a jamais égalé rigoureusement" the weights together; the two statements are in the same memoir. |
+| Traité, tome 1, pp. 140 to 141 (IMG) | "car rien ne se crée, ni dans les opérations de l'art, ni dans celles de la nature" (p. 140 to 141); "dans toute opération, il y a une égale quantité de matière avant & après l'opération ... il n'y a que des changemens, des modifications"; "on est obligé de supposer dans toutes une véritable égalité ou équation". The sentence "rien ne se perd" is not in the Traité (OCR search of the 3 tomes: no hit for "rien ne se perd" and "conservation"). The Traité states the principle in the clause of the fermentation chapter, as the base of the art of experiments; it names no earlier author for it. |
+| Lomonosov | Not found. No text of Lomonosov was at hand; `ch05-lavoisier.md` searched the 1774 book, the Hist. 1774 and the Oeuvres (0 hits for "Lomono"). Not searched in other sources: out of scope. |
+| Priority claims by later writers | Not read (no later source was in scope for this step). |
+
+Result for the chapter: the sentence "rien ne se perd, rien ne se crée" in this two-clause form is not printed by Lavoisier in any of the texts I opened. The nearest printed forms are: "rien ne s'anéantit dans les expériences" (1784 print, p. 471), "il n'y a point dans la Nature de déperdition proprement dite" (Meusnier, p. 277), "rien ne se crée" with "une égale quantité de matière avant & après l'opération" (Traité 1789, pp. 140 to 141). If the chapter prints a two-clause sentence with Lavoisier's name, it needs another source, and that source is a type R or type H.
+
+
+# F. EXTRA TABLES
+
+## F.1 Dates (act, reading, volume year, printing year; type D = document of the time, R = later recollection)
+
+| Item | Date of the act | Date of the reading or report | Volume year | Printing year | Type and basis |
+|---|---|---|---|---|---|
+| Lavoisier and Laplace: burning of the two airs | Tue. 24 June 1783 (Mém. 1781 p. 472, IMG) | reported to the Académie "dès le lendemain 25" = Wed. 25 June 1783 (p. 473, IMG) | 1781 | 1784 | D (the print of 1784 states the date; it is written after the event; the next-day report is the author's statement) |
+| Lavoisier's memoir on water | winter 1782 to 1783, 24 June 1783; additions on the work with Meusnier after the reading (p. 468 footnote) | 22 Nov. 1783 (Rozier, Dec. 1783, B.3); the print's margin "Saint-Martin 1783" (B.11) | 1781 | 1784; extract in Rozier tome XXIII Part II, Dec. 1783, pp. 452 to 455 | D for both prints; the reading date comes from Rozier, not from the Mém. print |
+| Meusnier and Lavoisier: decomposition | experiments in winter 1783 to 1784 (inferred from Mém. 1781 pp. 474, 485) | Wed. 21 April 1784 (Easter 1784 = 11 April; margin note; Rozier print) | 1781 | 1784 (Mém.); Rozier tome XXIV (OCR) | D; the usual "21 Feb. 1784" is not supported by the margin note, the Rozier print or the calendar |
+| Monge at Mézières | June and July 1783, repeated Oct. 1783 (p. 79 footnote, IMG) | not printed in the OCR; not found | 1783 | 1786 | D for the print; the dates of the act are Monge's own, written for the print of 1786 |
+| Lavoisier, "Réflexions sur le phlogistique" | not an act | not printed in the OCR | 1783 | 1786 | D |
+| Lavoisier, Traité: tubes of water by charcoal and iron (exp. 2 and 3) | not dated | not dated; the Traité is printed 1789 | n/a | 1789 | D; the dates of the runs are not printed |
+| Lavoisier and Meusnier: run with 85 : 15, "en présence d'une Commission nombreuse de l'Académie" | not dated | "n'a point encore été publiée" (Traité tome 1 p. 100, IMG) | n/a | 1789 | D; the date is not given; the brief item of Feb. 1785 is **not found** in Mém. 1784 (C.6) |
+| Rapport of the Société Royale de Médecine on the Traité | n/a | 6 Feb. 1789 (printed in tome 2 p. 306, OCR) | n/a | 1789 | D |
+
+## F.2 Words for the airs and for water by source and page
+
+| Source | "oxygène" | "hydrogène" | Words used | Water |
+|---|---|---|---|---|
+| Lavoisier, Mém. 1781 (B.12) | no; "principe oxygine" | no; "air inflammable aqueux", "principe inflammable aqueux" | air vital, air déphlogistiqué | "composé"; "au moins infiniment probable" |
+| Meusnier, Mém. 1781 from p. 269 (C) | no | no | air inflammable, air déphlogistiqué | decomposed and formed (text of Meusnier) |
+| Monge, Mém. 1783 pp. 78 to 88 | no | no | air déphlogistiqué, gaz déphlogistiqué, air inflammable, gaz inflammable | "eau pure"; the composition is left open (E.1.3 step 15) |
+| Lavoisier, Réflexions, Mém. 1783 p. 505 and after | no; "principe oxygine" (p. 505) | no | air pur, air vital, air inflammable | "l'eau qui se forme" (pp. 533 to 534) |
+| Lavoisier, Traité 1789 | "oxygène" and "gaz oxygène" defined tome 1 p. 54 to 55 (OCR) | "hydrogène" and "gaz hydrogène" defined tome 1 p. 94 (OCR checked on the Gutenberg text) | "gaz inflammable" in pp. 91 to 93 before the name; "air vital" for the old name; "azote" p. 55 | "composée de deux principes, l'oxygène & l'hydrogène" (p. 100, IMG) |
+
+## F.3 Names, with class
+
+(Sources 1 and 2: B.10 and C.5. Sources 3 to 6: D.6b, E.1.5, E.2.)
+
+| Person | Source and page | Class |
+|---|---|---|
+| Cavendish | Mém. 1781 p. 472 (through Blagden) | judgement in print; a report of a report |
+| Cavendish | Monge 1783 p. 79 (footnote, IMG) | judgement in print: Monge did not know of the work |
+| Cavendish | Traité tome 1 p. 237 (OCR; nitric acid); tome 2 p. 136 (apparatus, with Priestley); Rapport p. 307 | use of work; none for water |
+| Blagden | Mém. 1781 pp. 472, 478 | a tie claimed by one side: Lavoisier says that Blagden was present on 24 June 1783 and told him about Cavendish's trials; Lavoisier says that Blagden gave "une connoissance très-exacte" of Priestley's experiments. **Flag: both are documents on one side of a meeting. No letter of Blagden in these sources states what he told Lavoisier. The Rozier extract (B.3) has a letter of Blagden to Berthollet; that letter is a second document.** |
+| Blagden | Monge, Réflexions, Traité | not named (0 hits) |
+| Priestley | Mém. 1781 pp. 478 to 485 | use of work; judgement in print |
+| Priestley | Traité tome 1 p. 38: "Cet air que nous avons découvert presqu'en même tems, M. Priestley, M. Schéele & moi" | judgement in print (priority shared, for oxygen); use of work for the methods, tome 2 p. 193 |
+| Priestley | Réflexions p. 515 (OCR) | judgement in print (his use of Stahl's system) |
+| **Watt** | Mém. 1781; Meusnier memoir; Monge; Réflexions (OCR of the volumes 1781 and 1783); Traité tomes 1 to 3 (OCR) | **not named in any source of this report** |
+| Meusnier | Traité tome 1 p. 100; tome 2 pp. 25, 30, 32, 145, 185 | tie (joint work, reported by Lavoisier) and use of work (instruments) |
+| Monge | Mém. 1781 p. 474; Traité tome 2 p. 57 (expansion of hydrogen), Discours p. xxiii; Réflexions (heat) | judgement in print; use of work |
+| Laplace ("M. de la Place") | Mém. 1781 pp. 472, 476; Monge p. 79; Traité tome 1 p. 103 (calorimeter, Mém. 1780 p. 355) and Discours p. xxix | tie (joint work with Lavoisier), reported by Lavoisier; named by Monge as a parallel worker |
+| Volta | Monge pp. 78, 85 | use of work |
+
+## F.4 The proportion of the two airs in water, side by side (hydrogen share by weight; my sums)
+
+| Source | Weight ratio oxygen : hydrogen | Hydrogen share of the water | Note |
+|---|---|---|---|
+| Mém. 1781 (Lavoisier), p. 474 to 475, IMG | 0.86866273 : 0.13133727 = 6.614 : 1 | 13.13 % | from "expériences faites postérieurement en commun" (Meusnier); not from the run of 24 June 1783 |
+| Meusnier memoir, Mém. 1781 | experiments E1 and E2: "le sixième" (C.3); summary on p. 281: "1/7 of the weight of water" (C.3) | 16.7 % (E1, E2) and 14.3 % (p. 281); E3 "presque un septième" is 12.7 % by my sum | the same memoir gives three different fractions; "13 times lighter" is stated on p. 281 |
+| Monge 1783 | no ratio printed; 1 786.53 : 442.03 = 4.04 : 1 from his printed weights of the gases (impure, uncorrected) | 19.8 % of the gas weight | the weights are the gases that he used, not a stated composition of water |
+| Traité 1789, tome 1 p. 100 (IMG) | 85 : 15 = 5.667 : 1; "exacte à un deux-centième près tout au plus" | 15 % | printed with Meusnier; no weights of the run printed |
+| Traité 1789, experiments 2 and 3 (pp. 91, 93) | 72 : 13.7 = 5.255 : 1 (exp. 2); 85 : 15 = 5.667 : 1 (exp. 3) | 16.0 % (exp. 2); 15.0 % (exp. 3) | each is rounded to the grain and the first is corrected by calculation |
+| Modern | 7.937 : 1 | 11.19 % | for comparison only |
+
+By volume: Monge 145.632 : 74.5625 = 1.953 : 1 of hydrogen to oxygen consumed; the Traité implies 2.528 : 1 (85 : 15 and the table densities, D.4); the modern value is 2 : 1. Hydrogen share by weight, differences in points of 100: Traité 15 % minus Mém. 1781 13.13 % = 1.87; Mém. 1781 minus modern 11.19 % = 1.94; Traité minus modern = 3.81; Monge's gas weights 19.8 % minus modern = 8.6.
+
+## F.5 The one-sided document flag
+
+"Lavoisier says that Blagden told him" (Mém. 1781 p. 472, IMG) is a document on one side of one meeting. The same holds for "Magellan wrote to members of the Académie" (p. 478) and "Blagden ... nous donna une connoissance très-exacte des expériences faites par M. Priestley" (p. 478). The chapter can print "Lavoisier wrote in 1784 that Blagden told him" and cannot print "Blagden told Lavoisier" as a fact of the meeting without a second document. The letter of Blagden to Berthollet that the Rozier extract quotes (B.3) is a different document: it gives news of Cavendish's work; it does not report the meeting of 24 June 1783.
+
+
+# G. LEDGER ROWS (one block for each claim; prefix L-S6-)
+
+Edition URLs: `A81` = `https://archive.org/details/histoiredelacad81hist`; `A83` = `.../histoiredelacad83hist`; `A84` = `.../histoiredelacad84hist`; `T1`, `T2` = `https://archive.org/details/b28777050_0001`, `..._0002`. Leaf = image index n in the URL pattern `https://archive.org/download/<id>/page/n<N>_w1400.jpg`. Sources 1 and 2 are detailed in B and C; the rows give the quote.
+
+### L-S6-1
+- claim: Lavoisier and Laplace burned the two airs together on 24 June 1783, before named Academicians and Blagden.
+- class: act
+- source: Lavoisier, "Mémoire dans lequel on se propose de prouver que l'eau n'est point une substance simple ...", Mém. Acad. Sci. 1781 (printed 1784), p. 472; first printing in the Mém. (earlier extract in Rozier, Dec. 1783).
+- type: D (written after the event)
+- quote: "Ce fut le 24 Juin 1783 que nous fîmes cette expérience, M. de la Place & moi, en présence de M.rs le Roi, de Vandermonde, de plusieurs autres Académiciens, & de M. Blagden, aujourd'hui Secrétaire de la Société royale de Londres"
+- translation: "It was on 24 June 1783 that we made this experiment, M. de la Place and I, in the presence of MM. le Roi, Vandermonde, several other Academicians, and Mr. Blagden, today Secretary of the Royal Society of London" (agent)
+- edition opened: A81, p. 472 (leaf 630; leaf = page + 158 for pp. 468 to 483, B.1), IMG
+- note: the word "aujourd'hui" speaks from the time of writing; 24 June 1783 was a Tuesday (Python).
+
+### L-S6-2
+- claim: Lavoisier states that Blagden told him, on that day, that Cavendish had already burned inflammable air in closed vessels and obtained water.
+- class: tie (claimed by one side only)
+- source: same, p. 472.
+- type: D
+- quote: "ce dernier nous apprit que M. Cavendish avoit déjà essayé, à Londres, de brûler de l'air inflammable dans des vaisseaux fermés, & qu'il avoit obtenu une quantité d'eau très-sensible."
+- translation: "the latter told us that Mr. Cavendish had already tried, in London, to burn inflammable air in closed vessels, and that he had obtained a very sensible quantity of water." (agent)
+- edition opened: A81, p. 472, IMG
+- note: document on one side of one meeting (F.5). No document of Blagden for this meeting was found. Cavendish enters the memoir only through Blagden.
+
+### L-S6-3
+- claim: the airs of the burning of 24 June 1783 were not weighed; only the water was.
+- class: content of a paper
+- source: same, p. 473.
+- type: D
+- quote: "il ne nous a pas été possible de nous assurer de la quantité exacte des deux airs dont nous avions ainsi opéré la combustion"; the water "pesoit un peu moins de 5 gros"
+- translation: "we could not make sure of the exact quantity of the two airs of which we had thus burned"; the water "weighed a little less than 5 gros" (agent)
+- edition opened: A81, p. 473, IMG
+- note: step 5 claim confirmed. 5 gros = 360 grains by the ratio 72 grains to the gros (D.4).
+
+### L-S6-4
+- claim: Lavoisier infers, but does not measure, that the weight of the water equals the weight of the two airs.
+- class: content of a paper
+- source: same, p. 473.
+- type: D
+- quote: "nous nous sommes cru en droit d'en conclure que le poids de cette eau étoit égal à celui des deux airs qui avoient servi à la former."
+- translation: "we thought ourselves entitled to conclude that the weight of this water was equal to that of the two airs that had served to form it." (agent)
+- edition opened: A81, p. 473, IMG
+- note: the print states the objection in the same place: that the matter of heat and light has no weight, so that the assumption could be called "gratuite".
+
+### L-S6-5
+- claim: the 1784 print has "rien ne s'anéantit", not "rien ne se perd, rien ne se crée".
+- class: quote
+- source: same, p. 471.
+- type: D
+- quote: "Cependant rien ne s'anéantit dans les expériences; la seule matière du feu, de la chaleur & de la lumière, a la propriété de passer à travers les pores des vaisseaux"
+- translation: "Yet nothing is annihilated in experiments; only the matter of fire, of heat and of light has the property of passing through the pores of vessels" (agent)
+- edition opened: A81, p. 471, IMG
+- note: Hist. 1781 p. 22 (OCR): "Rien ne se perd dans cette expérience que la lumière & la chaleur qui s'échappent au travers du vaisseau."
+
+### L-S6-6
+- claim: the proportion of the two airs in water in the memoir of Lavoisier is 0.86866273 livre of oxygen principle to 0.13133727 livre of inflammable air, from later joint experiments with Meusnier.
+- class: content of a paper
+- source: same, pp. 474 to 475.
+- type: D
+- quote: the numbers "0,86866273" and "0,13133727" as printed (B.7); the text says the proportion is taken "d'après des expériences faites postérieurement en commun"
+- translation: "from experiments made afterwards in common" (agent)
+- edition opened: A81, pp. 474 to 475, IMG
+- note: my sum of the two printed numbers gives 0.86866223 for the first (7th decimal, FLAG in B.7). The 85 : 15 of step 5 is the Traité's, not this memoir's.
+
+### L-S6-7
+- claim: the Académie heard Lavoisier's memoir on 22 Nov. 1783 (by Rozier's print); the Mém. print carries additions made after the reading.
+- class: date
+- source: Rozier, Observations sur la physique, tome XXIII Part II, Dec. 1783, pp. 452 to 455; Mém. 1781 p. 468 footnote.
+- type: D
+- quote: the footnote on p. 468 says that the additions are "relatives au travail fait en commun avec M. Meusnier" (B.11); the date 22 Nov. 1783 is in the Rozier extract (B.3)
+- translation: "relating to the work done in common with M. Meusnier" (agent)
+- edition opened: A81 p. 468; Rozier tome 23 (OCR); B.3, B.11
+- note: the print's margin has "Saint-Martin 1783"; the two dates need not be the same reading.
+
+### L-S6-8
+- claim: Meusnier and Lavoisier's memoir on the decomposition of water was read on Wed. 21 April 1784.
+- class: date
+- source: Mém. Acad. Sci. 1781, p. 269 (margin note); Rozier tome XXIV; Lavoisier's p. 485 ("la rentrée publique de Pâques 1784").
+- type: D
+- quote: the p. 485 phrase "le Mémoire que nous avons donné en commun à la rentrée publique de Pâques 1784" (B.11)
+- translation: "the memoir that we gave in common at the public session of Easter 1784" (agent)
+- edition opened: A81 pp. 269 and 485; C.1
+- note: Easter 1784 was 11 April; the session of Wed. 21 April 1784 follows. The usual "21 Feb. 1784" is not supported (C.1).
+
+### L-S6-9
+- claim: Meusnier states that there is no loss in Nature, properly speaking.
+- class: content of a paper
+- source: Meusnier, memoir on the decomposition of water, Mém. 1781 (printed 1784), p. 277.
+- type: D
+- quote: "il n'y a point dans la Nature de déperdition proprement dite"
+- translation: "there is in Nature no loss, properly speaking" (agent)
+- edition opened: A81 p. 277 (leaf = page + 139 in this stretch, C), OCR with the numbers on IMG for pp. 276, 278 to 281 (C)
+- note: not read on the image for this line.
+
+### L-S6-10
+- claim: in the same memoir the water formed never rigorously equalled the weights of the two airs together; the predicted deficit is about one twelfth.
+- class: content of a paper
+- source: same, p. 281.
+- type: D
+- quote: "l'eau formée n'a jamais égalé rigoureusement leurs poids réunis"
+- translation: "the water formed never rigorously equalled their weights taken together" (agent)
+- edition opened: A81 p. 281, IMG
+- note: Lavoisier's memoir says "poids pour poids" (L-S6-4); the two statements are in one volume of the Mém.
+
+### L-S6-11
+- claim: in 1789 Lavoisier sends the history of the composition of water to Mém. 1781 and calls it still contested.
+- class: quote
+- source: Lavoisier, Traité élémentaire de chimie (Paris: Cuchet, 1789), tome 1, p. 87.
+- type: D
+- quote: "Je ne donnerai point ici l'histoire de cette découverte, qui est très-moderne, & qui même est encore contestée. On peut consulter à cet égard les Mémoires de l'Académie des Sciences, année 1781."
+- translation: "I shall not give here the history of this discovery, which is very modern and is even still contested. One may consult on this the Mémoires of the Académie des Sciences, year 1781." (agent)
+- edition opened: T1 leaf 137 (OCR), image n136
+- note: no person is named for the discovery in the chapter.
+
+### L-S6-12
+- claim: the numbers of the charcoal experiment in the Traité are corrected by calculation for the dissolution of charcoal in the gas.
+- class: content of a paper
+- source: Traité, tome 1, pp. 91 to 92.
+- type: D
+- quote: "le gaz inflammable, par exemple, dissout un peu de charbon, & cette circonstance en augmente le poids & diminue au contraire celui de l'acide carbonique; l'altération qui en résulte dans les quantités n'est pas très-considérable; mais j'ai cru devoir les rétablir par calcul"
+- translation: "inflammable gas, for example, dissolves a little charcoal, and this circumstance increases its weight and on the contrary decreases that of the carbonic acid; the change that results in the quantities is not very considerable; but I thought I should restore them by calculation" (agent)
+- edition opened: T1 n140, n141, IMG
+- note: the size of the correction is not printed.
+
+### L-S6-13
+- claim: the Traité prints the figure 85 parts of oxygen and 15 parts of hydrogen for 100 parts of water, from a run with Meusnier before a Commission of the Académie that had not been published.
+- class: content of a paper
+- source: Traité, tome 1, p. 100.
+- type: D
+- quote: "C'est par une expérience de ce genre que nous avons reconnu, M. Meusnier & moi, qu'il falloit 85 parties en poids d'oxygène, & 15 parties également en poids d'hydrogène, pour composer 100 parties d'eau. Cette expérience qui n'a point encore été publiée, a été faite en présence d'une Commission nombreuse de l'Académie; ... nous avons lieu de la croire exacte à un deux-centième près tout au plus."
+- translation: "It is by an experiment of this kind that we found, M. Meusnier and I, that 85 parts by weight of oxygen and 15 parts, also by weight, of hydrogen were needed to compose 100 parts of water. This experiment, which has not yet been published, was made in the presence of a numerous Commission of the Académie; ... we have reason to believe it exact to one two-hundredth at most." (agent)
+- edition opened: T1 n149 (leaf 150), IMG
+- note: no weights of gas or water, no date and no duration are printed. Within the sources I opened, the Traité is the first print of 85 : 15 (Mém. 1784 has no such account, C.6); the volume for 1785 was not opened.
+
+### L-S6-14
+- claim: "hydrogène" and "gaz hydrogène" are introduced in the Traité on p. 94 with the sense "principe générateur de l'eau".
+- class: quote
+- source: Traité, tome 1, p. 94.
+- type: D
+- quote: "celui d'hydrogène, c'est-à-dire, principe générateur de l'eau ... Nous appellerons gaz hydrogène la combinaison de ce principe avec le calorique"
+- translation: "that of hydrogen, that is, generating principle of water ... We shall call hydrogen gas the combination of this principle with caloric" (agent)
+- edition opened: T1 leaf 144 (OCR), image n143; wording checked on the Gutenberg text
+- note: the footnote says that the word was criticised "avec assez d'amertume" as meaning "fils de l'eau".
+
+### L-S6-15
+- claim: "oxygène" and "gaz oxygène" are defined in the Traité on p. 54 to 55.
+- class: quote
+- source: Traité, tome 1, pp. 54 to 55.
+- type: D
+- quote: "Nous avons donné à la base de la portion respirable de l'air le nom d'oxygène ... Nous appellerons donc gaz oxygène la réunion de cette base avec le calorique"
+- translation: "We have given to the base of the respirable portion of the air the name oxygen ... We shall therefore call oxygen gas the union of this base with caloric" (agent)
+- edition opened: T1 leaves 104, 105 (OCR)
+- note: not read on the image.
+
+### L-S6-16
+- claim: the Traité states that nothing is created, and that matter is equal before and after an operation (the equation of the fermentation).
+- class: quote
+- source: Traité, tome 1, pp. 140 to 141.
+- type: D
+- quote: "car rien ne se crée, ni dans les opérations de l'art, ni dans celles de la nature, & l'on peut poser en principes que, dans toute opération, il y a une égale quantité de matière avant & après l'opération; que la qualité & la quantité des principes est la même, & qu'il n'y a que des changemens, des modifications."
+- translation: "for nothing is created, either in the operations of art or in those of nature, and one may lay down as principles that in every operation there is an equal quantity of matter before and after the operation; that the quality and quantity of the principles are the same, and that there are only changes, modifications." (agent)
+- edition opened: T1 n189 and n190 (pp. 140, 141), IMG
+- note: "rien ne se perd" is not in the Traité; no earlier author is named; the text says "quantité de matière", not "poids".
+
+### L-S6-17
+- claim: in the Traité Lavoisier retracts the statement of the 1781 memoir that sugar holds ready-made water.
+- class: quote
+- source: Traité, tome 1, pp. 150 to 151.
+- type: D
+- quote: "J'avois avancé d'une manière formelle dans mes premiers Mémoires sur la formation de l'eau, que cette substance regardée comme un élément, se décomposoit dans un grand nombre d'opérations chimiques, notamment dans la fermentation vineuse: je supposois alors qu'il existoit de l'eau toute formée dans le sucre, tandis que je suis persuadé aujourd'hui qu'il contient seulement les matériaux propres à la former."
+- translation: "I had put forward in a formal manner in my first Mémoires on the formation of water that this substance, regarded as an element, was decomposed in a great number of chemical operations, notably in vinous fermentation: I supposed then that there existed ready-made water in sugar, whereas I am persuaded today that it contains only the materials fit to form it." (agent)
+- edition opened: T1 n199 (p. 150, IMG; lower lines faded) and n200 (p. 151, OCR); wording checked on the Gutenberg text
+- note: points back to Mém. 1781 pp. 491 to 494 (B.8). Tension with tome 1 p. 101 (L-S6-18).
+
+### L-S6-18
+- claim: tome 1 p. 101 still says that the decomposition of water causes fermentation "au moins jusqu'à un certain point", 48 pages before the retraction.
+- class: content of a paper
+- source: Traité, tome 1, pp. 100 to 101 and 149 to 151.
+- type: D
+- quote: "C'est à cette décomposition que sont dus, comme nous le verrons bientôt, au moins jusqu'à un certain point, les phénomènes de la fermentation spiritueuse, de la putréfaction, & même de la végétation."
+- translation: "To this decomposition are due, as we shall see soon, at least to a certain point, the phenomena of spirituous fermentation, of putrefaction, and even of vegetation." (agent)
+- edition opened: T1 leaves 150 to 151 (OCR); p. 149 "il n'est donc point nécessaire de supposer que l'eau se décompose dans cette opération" IMG n198
+- note: no other sentence in the printing marks the change.
+
+### L-S6-19
+- claim: the elements of the fermentation tables of the Traité do not balance between inputs and outputs, although each side totals 510 livres.
+- class: content of a paper
+- source: Traité, tome 1, pp. 144 and 148.
+- type: D
+- quote: recapitulations printed: inputs oxygène 411 12 6 1.36, hydrogène 69 6 0 8.70; outputs oxygène 409 10 0 54, hydrogène 71 8 6 66 (livres, onces, gros, grains)
+- translation: not a sentence; numbers
+- edition opened: T1 n193, n197 (leaf 144, 148 by the Arabic page), IMG
+- note: differences: oxygène −2 liv 2 on 5 gros 19.36 gr; hydrogène +2 liv 2 on 6 gros 57.30 gr; carbone +1 gros; azote −181.94 gr (`s3_fermentation_table_checks.py`, 8 FLAG lines). The author admits that "il s'en faut bien que ce genre d'expériences puisse comporter encore une aussi grande exactitude" (p. 148).
+
+### L-S6-20
+- claim: the density of distilled water in the Traité is 70 livres per pied cube.
+- class: content of a paper
+- source: Traité, tome 2, p. 263 ("Table des pesanteurs spécifiques des Fluides").
+- type: D
+- quote: "Eau distilée ... 10000 ... 0 on. 5 gros 13 1/3 gr ... 70. 0. 0. 0" (the columns: specific gravity; pouce cube; pied cube)
+- translation: pouce cube 5 gros 13 1/3 grains; pied cube 70 livres (agent)
+- edition opened: T2 n276, IMG
+- note: my sum 70 x 9216 / 1728 = 373.33 grains = 5 gros 13 1/3 grains. The memoirs of 1781 print no such density.
+
+### L-S6-21
+- claim: the ratios 576 grains to the once and 72 grains to the gros are fixed by Table II of the Traité, not stated in words.
+- class: content of a paper
+- source: Traité, tome 2, Tables, N°. II, p. 242.
+- type: D
+- quote: "0,1 ... 1 · 4 · 57,60" (onces, gros, grains for a tenth of a livre)
+- translation: 0.1 livre = 1 once 4 gros 57.60 grains
+- edition opened: T2 n255, IMG
+- note: 576 + 4 x 72 + 57.6 = 921.6 = 9216 / 10. The row for 0,5 livre reads "8 . . 8 . . 0" on the image; 8 onces 0 gros 0 grains is expected. FLAG uncertain.
+
+### L-S6-22
+- claim: the Traité gives the weight of hydrogen gas as 0,03539 grain per pouce cube and calls it 13 times lighter than air.
+- class: content of a paper
+- source: Traité, tome 2, p. 250 (Table N°. VII) and tome 1 pp. 93, 95.
+- type: D
+- quote: "Gaz hydrogène ... 0,03539 ... » · » · 61,15 ... D'après mes expér."; "un gaz inflammable 13 fois plus léger que l'air de l'atmosphère"
+- translation: hydrogen gas 0.03539 grain per pouce cube, 61.15 grains per pied cube; "an inflammable gas 13 times lighter than the air of the atmosphere" (agent)
+- edition opened: T2 n263; T1 n142, IMG
+- note: air over hydrogen from the table 12.9994. Cavendish 1766: air about 800 times lighter than water; inflammable air "10 1/2" times lighter (zinc method) and "eleven" (mean of six) (from `ch05-cavendish.md`).
+
+### L-S6-23
+- claim: the Traité Discours defines the simple body by the limit of analysis.
+- class: quote
+- source: Traité, Discours préliminaire, p. xviii (tome 1).
+- type: D
+- quote: "si au contraire nous attachons au nom d'élémens ou de principes des corps l'idée du dernier terme auquel parvient l'analyse, toutes les substances que nous n'avons encore pu décomposer par aucun moyen sont pour nous des élémens"
+- translation: "if on the contrary we attach to the name of elements or principles of bodies the idea of the last term at which analysis arrives, all the substances that we have not yet been able to decompose by any means are elements for us" (agent)
+- edition opened: T1 leaf 24 (OCR), Gutenberg text
+- note: not read on the image.
+
+### L-S6-24
+- claim: the Discours names Condillac for the method and Berthollet, Fourcroy, Laplace and Monge for communauté d'opinions; it does not name Meusnier.
+- class: judgement in print
+- source: Traité, Discours, pp. v and xxix.
+- type: D
+- quote: "l'évidence des principes qui ont été posés par l'Abbé de Condillac dans sa Logique"; "les expériences ou les opinions de M. Berthollet, de M. de Fourcroy, de M. de la Place, de M. Monge, & de ceux en général qui ont adopté les mêmes principes que moi"
+- translation: "the evidence of the principles that were laid down by the Abbé de Condillac in his Logic"; "the experiments or opinions of M. Berthollet, M. de Fourcroy, M. de la Place, M. Monge, and of those in general who have adopted the same principles as I" (agent)
+- edition opened: T1 leaves 11, 35 (OCR)
+- note: OCR only.
+
+### L-S6-25
+- claim: Watt is not named in any of the sources of this report.
+- class: not found
+- source: OCR search of Mém. 1781 (whole volume), Mém. 1783 (whole volume), Traité tomes 1, 2, 3; Monge pp. 78 to 88; Réflexions.
+- type: —
+- quote: none (0 hits for "Watt", "Wat", "Vatt", "James")
+- translation: —
+- edition opened: A81, A83, T1, T2, T3 (OCR)
+- note: the OCR could hide a spelling; the images of the three tomes were not read in full.
+
+### L-S6-26
+- claim: Monge made his experiments at Mézières in June and July 1783, repeated them in October 1783, and did not know of the work of Cavendish or of Lavoisier and Laplace.
+- class: date
+- source: Monge, Mém. Acad. Sci. 1783 (printed 1786), p. 79, footnote.
+- type: D (written for the print of 1786)
+- quote: "Les Expériences dont il s'agit dans ce Mémoire, ont été faites à Mézières, dans les mois de Juin & de Juillet 1783, & répétées en Octobre de la même année: je ne savois pas alors que M. Cavendish les eût faites plusieurs mois auparavant en Angleterre, mais plus en petit; ni que MM. Lavoisier & de la Place les fissent à peu-près dans le même temps à Paris"
+- translation: see E.1.2 (agent)
+- edition opened: A83 image n222, IMG
+- note: the OCR reads "mais je savois" for "mais plus en petit; ni que". Image reading used.
+
+### L-S6-27
+- claim: Monge weighed the gases and the liquor of a large synthesis: 372 explosions, 145 pintes 91/144 of inflammable air and 74 pintes 9/16 of dephlogisticated air; liquor 3 onces 2 gros 45,1 grains; shortfall 1 gros 26,55 grains.
+- class: content of a paper
+- source: Monge, same, pp. 83 to 85.
+- type: D
+- quote: "en trois suites d'explosions dont le nombre a été porté à trois cents soixante-douze, j'ai consommé 145 pintes 91/144 d'air inflammable Et 74 pintes 9/16 d'air déphlogistiqué"; "il s'en faut 1 gros 26,55 grains que ce poids ne soit égal à celui des gaz que j'ai employés"
+- translation: "in three series of explosions whose number was brought to three hundred and seventy-two, I consumed ..."; "there falls short 1 gros 26.55 grains of this weight being equal to that of the gases that I used" (agent)
+- edition opened: A83 n226, n228, IMG
+- note: the corrected total 3 onces 6 gros 27,56 grains: my sum 27,92 (FLAG, 0.36 grain).
+
+### L-S6-28
+- claim: Monge concludes that the product is pure water and leaves two readings open (water compound, or fire a compound), without choosing.
+- class: content of a paper
+- source: Monge, same, pp. 86 to 88.
+- type: D
+- quote: "on n'a d'autre résultat que de l'eau pure, de la matière de la chaleur & de celle de la lumière"; "Les deux conséquences sont également extraordinaires, & l'on ne pourra se décider pour l'une d'elles que d'après des expériences d'un autre genre."
+- translation: "one has no other result than pure water, matter of heat and matter of light"; "The two consequences are equally extraordinary, and one can decide for one of them only from experiments of another kind." (agent)
+- edition opened: A83, OCR (images of pp. 86 to 88 not opened)
+- note: Lavoisier's memoir has "au moins infiniment probable" for the composition (B.4).
+
+### L-S6-29
+- claim: Monge's inflammable air weighs 1.78 times the inflammable air of the Traité table (108.86 against 61.15 grains per pied cube).
+- class: content of a paper
+- source: Monge p. 81; Traité tome 2 p. 250.
+- type: D
+- quote: "0. 1. 36,86" (Monge, grains per pied cube in the third column, onces, gros, grains) and "» · » · 61,15" (Traité)
+- translation: numbers
+- edition opened: A83 n224; T2 n263, IMG
+- note: ratio is my sum. The two printed conditions differ (Monge 27 pouces 5 lignes and 15 degrés Réaumur; Traité 28 pouces and 10 degrés); the difference of conditions does not explain 1.78.
+
+### L-S6-30
+- claim: in the Réflexions of 1783 Lavoisier names the "principe oxygine" and writes of "l'eau qui se forme" in the detonation of the two airs, with no person named.
+- class: content of a paper
+- source: Lavoisier, "Réflexions sur le phlogistique", Mém. 1783 (printed 1786), p. 505 and pp. 533 to 534.
+- type: D
+- quote: "que j'ai nommé principe oxygine, combiné avec la matière du feu & de la chaleur"; "la dilatation subite de l'eau qui se forme, & qui occupe un espace plus considérable que celui des deux airs, lorsqu'elle est dans l'état de vapeurs"
+- translation: "that I have named oxygine principle, combined with the matter of fire and of heat"; "the sudden dilatation of the water that forms, and that occupies a greater space than that of the two airs, when it is in the state of vapours" (agent)
+- edition opened: A83 (OCR only)
+- note: no image read.
+
+### L-S6-31
+- claim: the 1774 memoir states the weight of the sealed retort as unchanged within the error, as an observation; it does not contain "rien ne se perd".
+- class: content of a paper
+- source: Lavoisier, Mém. Acad. Sci. 1774 (printed 1778), pp. 351 to 367, as recorded in `ch05-lavoisier.md`.
+- type: D
+- quote: "tant que la cornue étoit demeurée scellée hermétiquement, il n'y avoit eu aucune augmentation de poids par l'effet de la calcination" (p. 358)
+- translation: "as long as the retort had remained hermetically sealed, there had been no increase of weight by the effect of the calcination" (agent)
+- edition opened: as in step 5 (`ch05-lavoisier.md`, IMG there); not reopened
+- note: the word "conservation" does not occur in the memoir.
+
+### L-S6-32
+- claim: the Feb. 1785 large experiment of Lavoisier and Meusnier is not in the Académie volume for 1784.
+- class: not found
+- source: OCR search of Mém. 1784 (printed 1787), `histoiredelacad84hist`.
+- type: —
+- quote: none
+- translation: —
+- edition opened: A84 (OCR)
+- note: the only related item is the alcohol memoir, Mém. 1784 p. 593 to 594, where the water exceeds the alcohol by one eighth (C.6). The volume for 1785 was not opened.
+
+### L-S6-33
+- claim: Lomonosov is not found in any source at hand for the story of the conservation of matter.
+- class: not found
+- source: `ch05-lavoisier.md` (0 hits for "Lomono" in the 1774 book, Hist. 1774, Oeuvres II pp. 89 to 123); this report's OCR of Mém. 1781, 1783, 1784 and the Traité.
+- type: —
+- quote: none
+- translation: —
+- edition opened: —
+- note: no search of Lomonosov's text was done: none at hand.
+
+---
+
+# EPISODE PROPOSALS (1 to 3)
+
+1. **A weight that nobody took (24 June 1783).** Material: B.5 and L-S6-1 to L-S6-4. A group in Paris burns two airs in a bell jar over mercury. Only the water is weighed ("un peu moins de 5 gros", 360 grains). The two airs are not weighed. The text says in one sentence that they could not be, and in the next that the authors felt entitled to say that the weights were equal. Blagden, in the room, tells them of Cavendish. The proportions come from later work with Meusnier. Use: the first scene of the water chapter; the gap between what was weighed and what was claimed is a number that the reader can check (360 grains of water; 0 grains of gas).
+2. **Four hydrogens.** Material: F.4, E.1.4, D.4. The share of hydrogen in water is 13.13 % (Lavoisier, printed 1784), 15 % (Traité 1789, "à un deux-centième près"), 19.8 % in the weights of Monge's gases (impure gas, 1.78 times heavier than the Traité's), and 11.19 % today. The airs were weighed by pintes, by pieds cubes, in grains, with the water at 70 livres per pied cube. Use: a chapter spine on how a ratio was fixed; each figure has a page and a sum.
+3. **"Rien ne se crée" and a table that does not close.** Material: D.3, L-S6-16 to L-S6-19, E.3. The Traité states the equality of matter before and after, uses it on a fermentation of 510 livres, and prints elements that differ by about 2.2 livres each way while the two totals are both 510. The same chapter retracts the 1781 idea that sugar holds water. Use: the principle as a working rule that the author applied to a table in which the elements did not close; the two-clause formula is not in the text.
+
+
+# H. NOT FOUND
+
+| Item | What I searched | Result |
+|---|---|---|
+| Watt, any spelling | OCR of Mém. 1781 (whole volume), Mém. 1783 (whole volume), Traité tomes 1 to 3; Monge pp. 78 to 88; Réflexions | 0 hits (L-S6-25). Images of the three tomes not read in full. |
+| Blagden in the Traité, in Monge, in the Réflexions | same | 0 hits |
+| Reading date of Monge's memoir | OCR of Mém. 1783 (memoir and Hist. part) | not printed; not found |
+| Reading date of the Réflexions | same | not printed; not found |
+| Page numbers of the Réflexions after p. 505 | OCR running heads are garbled | pp. 533 to 534 by OCR only; end page not fixed |
+| Mém. 1783 pp. 78, 80, 82, 86 to 88 on image | I read numbers on pp. 79, 81, 83, 84, 85 only | wording of pp. 86 to 88 (the conclusion) is OCR only |
+| The brief item of Feb. 1785 (large run, 85 : 15) | OCR of Mém. 1784 | not found; the volume for 1785 was not opened |
+| Lomonosov text | no text at hand | not found (L-S6-33) |
+| Rey as author of a conservation statement | Traité, Mém. 1781, Mém. 1783 | not named; Rey appears only in the 1792 text (from `ch05-lavoisier.md`) |
+| "Méthode de nomenclature chimique" (1787) | not opened | not read |
+| Traité tome 3 (plates, Nomenclature) and the Avertissement of tome 3 | not read | not read; the water-chapter text is in tomes 1 and 2 |
+| Pinte as a unit in the Traité and in Meusnier's memoir | Traité (OCR), Meusnier memoir | not defined there; Monge defines his pinte through water (E.1.3, step 4: 17 828 grains of water; 48.18 pouces cubes by my sum) |
+| Date of Blagden's election as Secretary of the Royal Society | not read | not found; "aujourd'hui" is Lavoisier's word (B.11) |
+| Which "M. le Roy" attended on 24 June 1783 | the print does not say | not identified |
+| Letter of Blagden to Berthollet (text) | only the Rozier extract quotes it | no original document found |
+| The 0,5 livre row of Traité Table II | image reads "8 . . 8 . . 0" | uncertain misprint (L-S6-21) |
+| Weights of the 85 : 15 run (Traité p. 100) | the page | not printed |
+
+# I. SITES AND TOOLS
+
+Sites (all opened with `curl` or the fetch tool; no refusals except as noted):
+- archive.org items: `histoiredelacad81hist` (Mém. 1781, printed 1784), `histoiredelacad83hist` (Mém. 1783, printed 1786; `_page_numbers.json` for the page index), `histoiredelacad84hist` (Mém. 1784, printed 1787; OCR search only), `b28777050_0001`, `b28777050_0002`, `b28777050_0003` (Traité, 1789; tome 3 holds the Nomenclature and plates; the task file named `_0003` for the Traité: flag), Rozier's Observations sur la physique `observationsetm23pari` (Dec. 1783) and `observationsetm24pari` (1784). Image URL pattern: `https://archive.org/download/<id>/page/n<N>_w1400.jpg`.
+- Gutenberg: `traitlmentairede52489gut` (Traité text, used to check the wording of L-S6-14, L-S6-17, L-S6-23, L-S6-24).
+- Local: `ch05-lavoisier.md` and `ch05-cavendish.md` (step 5 reports) for the 1774 memoir and for Cavendish 1766.
+
+Tools:
+- Python scripts in `~/Downloads/my_history_book/code/ch06/step6-checks/lavoisier/` (run with `python -X utf8 -I`; each prints PASS on the last line): `s1_memoir1783_checks.py`, `s1b_density_probe.py`, `s2_meusnier_checks.py`, `s3_fermentation_table_checks.py` (8 FLAG lines), `s3_weights_table_checks.py` (0 FLAG), `s4_monge_checks.py` (1 FLAG, the p. 84 corrected total).
+- Failure: the Bash tool refused every command in the later part of the work ("the set-up that it runs before each command takes up nearly all that the shell on Windows accepts"; a shorter command did not help). I wrote each Python script with the Write tool and ran it with PowerShell, and I appended the report parts with a small Python script.
+- Other slips: one `json.load` of an archive.org file failed on a BOM (fixed with `utf-8-sig`); the Write tool rejected a stray parameter once.
+- The OCR of archive.org has errors that I found on the images (listed in B, C, D, E: "58 1/4" for "58 3/4", "174" for "274", "Carbone 18" for "28", "16 livres" for "26", "mais je savois" for "ni que", "738" for "78", "An 1785" for "1783"). Every number printed in this report that comes from OCR only is marked OCR.
+
+
+## REPORT 11.4 lives of Cavendish, Watt, Lavoisier, Priestley, Blagden, Meusnier, Monge, Berthollet, De Luc, Laplace; timeline 1781 to 1789; ties; images (file `ch06-lives.md`)
+
+STATUS: COMPLETE
+
+# Chapter 6 lives (stage S6b): Water is not an element
+
+## 1. Summary
+
+Stage S6b, chapter 6 ("Water is not an element"). Check script `code/ch06/step6-checks/lives/dates.py` prints PASS.
+
+**Counts.** Ledger rows: 27 (L-V6-1 to L-V6-27). Tie events in section 8: 20 entries; 16 are ties with a quote (6 IMG, 9 OCR, 1 REC); 4 are not ties by the class rule (8.13 Lavoisier and Monge, judgement in print; 8.18 Lavoisier and Cavendish, judgement in print both ways; 8.19 Cavendish and Watt 1783 to 1784, no tie before Aug. 1785; 8.20 Lavoisier and Kirwan, use of work). Timeline rows: 42.
+
+**Four marks.** (Whole life, setback, change, stakes; a stake counts only with a document.)
+- Cavendish (new rows only): whole life, setback, change, stakes stand from ch05; for 1781-89 no setback and no stake in his own words; his own words on credit: THO pp. 173-174 and the "friend of mine" paragraph.
+- Watt: whole life from ch04; setback ("hard, that ... I should be thus anticipated", 6 Mar. 1784); change (mechanic to author in *Phil. Trans.* 74; Heathfield 1789); stake: money denied, reputation stated (M46 p. 48).
+- Lavoisier: whole life from ch05 plus 1778 to 1793; setback none in the 1781-89 documents (a charge by Watt only); change (1783 "il se formoit un acide" against Nov. 1783 "l'Eau n'est point une substance simple"); stake: none in his own words.
+- Priestley: all four filled for 1780 to 1791 (riots of 14 July 1791; stake: "a mere random experiment"; no priority claim for water found).
+- Blagden: all four filled with documents (war service; refused post; rupture 1789; Canterbury refusal); his own stake in the water question is not stated.
+- Meusnier: whole life outline, setback (death), change; stake not found. Monge: three marks; stake only through Grimaux. Berthollet: all four (explosion at Essonnes 26 Oct. 1788; stake in Watt's letter). De Luc and Laplace: short sheets by the task. Marie-Anne: rows only.
+
+**Findings that bear on the chapter.**
+1. Lavoisier's own print (p. 472, IMG) names Cavendish and Blagden and no Watt; Blagden's own letter (IMG) says he told Lavoisier "Messrs. Cavendish and Watt's conclusions" and that Lavoisier "concealed a part of the truth". The two accounts differ on the day Blagden spoke.
+2. Cavendish's printed paper names Watt; the passage was written after 29 Apr. 1784; whether it existed on 15 May 1784 (Watt's "without making the least mention of me") is not known.
+3. No document puts water on the table at Cavendish's visit to Watt in Aug. 1785.
+4. Lavoisier's footnote dates the water memoir to Saint-Martin 1783; Grimaux prints 4 Nov. 1785.
+
+**Flags.** (1) Grimaux 4 Nov. 1785 against the 1783 footnote. (2) Grimaux "dimanche 27 octobre 1788" against the calendar (Monday). (3) Wikipedia gives Berthollet's birth year 1748 and 1749. (4) Wilson's "1789" and "1786" for the Crell letter. (5) Banks's "April 21, 1783" for Watt's letter of 26 Apr. 1783. (6) Kirwan "last July" against June. (7) The Académie volume of 1781 holds text of 1784. (8) The file `Charles Otto Blagden.jpg` on Commons is another person; the Commons file titled "formerly called James Watt" is not Watt. (9) The Histoire 1782 sentence on water by Berthollet is in a volume printed in 1785.
+
+**Not found and tool failures:** section 12 and section 13. The Bash tool failed late in the work; PowerShell and the file tools finished it.
+
+
+## 2. Cavendish
+
+### 2.1 Henry CAVENDISH, new events 1781 to 1789 (core; the ch05 sheet and EVIDENCE lines 3274-3362 are reused by reference)
+
+Editions opened. THO = Thorpe 1921 (see 5.1; OCR; Cavendish's own texts reprinted from Phil. Trans.; type D for his text, H for the editor). WIL = Wilson 1851 (see 6.1; IMG at pp. 128, 131, 162). JM = Jungnickel and McCormmach 2016 (type H, label OCR). M46, M58 as in 3.1.
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| summer 1781 | The experiments on exploding inflammable air with common and dephlogisticated air "were made in the summer of the year 1781, and were mentioned by me to Dr Priestley, who in consequence of it made some experiments of the same kind, as he relates in a paper printed in the preceding volume of the Transactions." | THO (the paragraph after the foregoing experiments; page not fixed; the same words appear at three places of the text layer) | D (Cavendish's own words; the paper was read on 15 Jan. 1784) | OCR | quoted. **Two printed claims of the date, from Cavendish himself (1784) and from Priestley (1781 Appendix, 8.8): Warltire's letter is 18 Apr. 1781; Cavendish says the summer of 1781.** The order is documented only by Cavendish's later statement |
+| 16 Jan. 1783 | "An Account of a new Eudiometer", Phil. Trans. 73, 1783, p. 106, "Read January 16, 1783" (Thursday) | THO (OCR; printed heading in the text layer) | D | OCR | heading as printed. Not the water paper |
+| 28 Apr. 1783 | Lord Charles Cavendish, his father, dies (JM; "4 April" refuted in step 5) | JM | H | OCR | see ch05 |
+| spring 1783 | Cavendish tells Blagden and other Fellows of his experiments and the conclusion: Blagden's account for Crell (the letter printed in M46 pp. 71-74; IMG) | M46 p. 71 | D | IMG | "In the Spring (\"Frühjahr\") of 1783, Mr. Cavendish communicated to me and other members of the Royal Society, his particular friends, the result of some experiments with which he had for a long time been occupied." |
+| 28 Nov. 1782; 23 Dec. 1782 | Blagden's diary (through JM): helps test Plymouth air with the eudiometer at Cavendish's new house at Hampstead; **23 Dec. 1782: Cavendish's idea that "dephlogisticated air is only water deprived of phlogiston"** | JM 304, notes 22-24 | H quoting D | OCR | see 6.1. **Earliest dated document for the conclusion in Cavendish's words, seen only through JM** |
+| June 1783 | "During the last summer also, a friend of mine gave some account of them to M. Lavoisier, as well as of the conclusion drawn from them, that dephlogisticated air is only water deprived of phlogiston; but at that time so far was M. Lavoisier from thinking any such opinion warranted, that, till he was prevailed on to repeat the experiment himself, he found some difficulty in believing that nearly the whole of the two airs could be converted into water." (Cavendish; the friend is not named) | THO (same paragraph as the first row) | D | OCR | quoted. Compare Lavoisier MAC p. 472 (IMG) and Blagden to Crell (IMG): the three accounts of 24 June 1783 are in 8.1. **Cavendish's "last summer" (the reading is Jan. 1784) fits June 1783** |
+| 15 Jan. 1784 (Thursday) | **"Experiments on Air. By Henry Cavendish, Esq., F.R.S. & S.A. Read January 15, 1784", Phil. Trans. 74, 1784, p. 119.** The copies for private circulation have "Read ... January 15, 1783" on the title-page (a slip): M46 p. 70 note | THO (heading, OCR); M46 p. 70 (OCR) | D | OCR | heading as quoted. Watt, 27 June 1786: "Mr. Cavendish's dated, 'read January 1783,' when it was read January 1784" (M46 p. 70) |
+| 15 Jan. 1784 text; printed 1784 | **Cavendish's own words on Watt in the paper**: "As Mr. Watt, in a paper lately read before this Society, supposes water to consist of dephlogisticated air and phlogiston deprived of part of their latent heat, whereas I take no notice of the latter circumstance, it may be proper to mention in a few words the reason of this apparent difference between us." (continuing p. 174: "If there be any such thing as elementary heat, it must be allowed that what Mr. Watt says is true; but by the same rule we ought to say, that the diluted mineral acids consist of the concentrated acids united to water and deprived of part of their latent heat") | THO pp. 173-174 (header "174 Mr. CAVENDISH'S" seen; OCR) | D | OCR | quoted. **Watt's paper "lately read" is the letter to De Luc of 29 Apr. and 6 May 1784 (M46 p. 59): the passage was therefore added after the reading of 15 Jan. 1784** (type D, in print; the date of the addition is not on the page). Judgement in print; see 8.2 |
+| 1 Mar. 1784 | Cavendish, through Planta: "Mr. Cavendish, &c. ... Saw Mr. Planta yesterday, and informed him that he had no objection to his lending the paper to Mr. de Luc, and is glad to hear that he is preparing a work on these subjects." | M46 p. 45 (quoted by De Luc, 1-4 Mar. 1784) | D (a note of Cavendish, quoted by a third party; the original: not found) | OCR | quoted |
+| 5 May 1784 | Blagden elected Secretary of the Royal Society (Cavendish's friend and assistant) | WIL 129; JM 305 | H; R | OCR | see 6.1 |
+| 1784 to 1785 | Blagden moves to the same street as Cavendish: 19 Gower Street, Bedford Square | JM 307 | H quoting D | OCR | see 6.1 |
+| 1785 | Royal Society Council: Cavendish elected for every year from 1785 to 1809 (first elected 30 Nov. 1765) | step 5 (the RS Council records; EVIDENCE) | D | REC | not repeated; the exact lines are in step 5 |
+| Aug. 1785 | **Journey of Cavendish with Blagden; visit to Watt at Birmingham**: Cavendish's own MS journal "will illustrate" (Wilson): "At Birmingham we were informed by Dr. Withering and Mr. Watt ..." (p. 32 of the MS) ... "Mr. Watt's new method of giving a circular motion by the steam-engine" (p. 35) ... "Mr. Watt mentioned, that having found that some steam is condensed in the cylinder of the steam-engine, though surrounded with steam, he made an experiment to discover what happened" (p. 36) ... "Mr. Watt thinks to have ascertained by experiment, that the less heat water is converted into steam with, the more latent heat it requires to assume the elastic form" (p. 37) ... "Mr. Watt considers the heat of steam at 212 both sensible and latent, as near 1160°" (p. 38) | WIL p. 162, text and note (leaf 186; IMG) | R (Wilson 1851, quoting the MS journal; the journal at Chatsworth: not opened) | IMG | WIL p. 162: "The only fact, indeed, which I have found in the diaries of those journeys, which may be said to have an interest in reference to Cavendish's personality, is a visit which, in 1785, he paid to his great rival, Watt, at Birmingham. The meeting was a friendly one, and much intercourse must have occurred between the philosophers, especially in reference to the researches and inventions of Watt." and "No allusion is made to any difference having occurred between the parties who met in August 1785, for the first time after their rivalry in 1784." **Wilson's words "much intercourse must have occurred" are an inference of Wilson, not a document.** Cavendish's journal contains no line on water (the quotes in the note are on the steam-engine and heat) |
+| 21 Oct. 1785 (Friday) | **Watt's pocket-book: "Dined at Mr. Cavendish's, topic Hugenian telescope."** | M58 p. 386 (leaf 419; IMG) | D (Watt's own note; Muirhead prints it) | IMG | quoted; see 8.4 |
+| 24 Nov. 1785 | Cavendish signs, third, the certificate EC/1785/10 recommending Watt "from our personal knowledge" | EVIDENCE 3300-3308 (step 5) | D (catalogue transcript) | REC | see 8.5 |
+| 1785 to 1790 | Blagden's financial record shows no direct evidence of an annuity (JM); the break in 1789 is amicable (JM 308-309) | JM 306-309 | H | OCR | see 6.1 |
+| 1788 | Phil. Trans. 78: Cavendish, Blagden present at his experiments; Oct. 1790: Blagden invites colleagues to the experiment at Clapham (to Nairne, 5 Oct. 1790) | JM 309 | H quoting D | OCR | not repeated |
+
+**Marks (Cavendish, new rows).** Whole life: ch05 (filled); setback, change, stakes: the ch05 marks stand; new in 1781-89: **no setback of Cavendish in a document of his own**; the "setback" in the water question is Watt's letters (3.1), type D, one direction only; change: from a quiet experimenter of 1781 (summer experiments) to the author of the paper read on 15 Jan. 1784; **stakes in a document: none found.** Cavendish's own words on credit: only the paragraph quoted above (THO pp. 173-174, "the reason of this apparent difference between us") and the paragraph on Priestley and Lavoisier (THO; "were mentioned by me to Dr Priestley"; "a friend of mine gave some account of them to M. Lavoisier"). No own-word document on the dispute with Watt.
+
+
+## 3. Watt
+
+### 3.1 James WATT, new events 1781 to 1789 (core; whole life and marks are in ch04 Part B and are reused, not repeated)
+
+Editions opened. M46 = Muirhead (ed.), *Correspondence of the late James Watt on his discovery of the theory of the composition of water*, London: John Murray, 1846 (`correspondenceof00wattrich`; text layer, label OCR; leaf = page + 142; pp. 71 and 73 compared with the image, IMG). The letters in M46 pp. 37-70 are **extracts chosen by the editor** (his own words in square brackets mark the cuts); the French of De Luc and Laplace is printed as in the book without accents in the text layer: the quotes below restore no accent (OCR). M58 = Muirhead, *The Life of James Watt*, 2nd ed., London 1858 (`lifejameswattwi01muirgoog`; leaf = page + 33; p. 386 IMG). SMI = Smiles, *Lives of Boulton and Watt*, 1865 (`livesofboultonwa00smil`, OCR). MUI = Muirhead, *Mechanical Inventions of James Watt*, vol. 1 (ch04). Patent dates, FRSE, FRS and Heathfield: see ch04 Part B (MUI pp. 279, 285, 293, 530, 514, all OCR); not repeated here.
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| spring 1781 | Warltire's letter on firing inflammable air in close vessels is printed by Priestley (*Experiments and Observations*, vol. 5, Birmingham 1781, as M46 says); M46 calls it "the next considerable step" towards the discovery | M46 introduction (text line 1159; page number not fixed); Priestley vol. 5 not opened in this task (see 5, 8.8) | H (M46); D (Priestley print, not opened) | OCR | M46: "Mr. Warltire, whose mode of conducting his experiments on the combustion of gases was highly creditable to his ingenuity." |
+| about 1781 to 1783 | The Lunar Society discusses "philosophical news": SMI quotes Watt to Boulton: "The Lunar Society was held yesterday at Mr. Galton's at Barr. It was rather dull, there having been no philosophical news lately except Mr. Kirwan's discovery of an air from phosphorus" (the book prints "Gralton's"; the year of the letter is not printed in the passage I read) | SMI (text line 20493; page not fixed) | R (Smiles, 1865, quoting a Watt letter) | OCR | as quoted. Not used for a date |
+| 26 Apr. 1783 | Watt writes to Priestley a first paper on the constitution of water and of dephlogisticated air (Saturday). Priestley takes it to London and shows it to several Fellows, then gives it to Banks; Watt asks for the reading to be delayed. Banks's reading: 22 Apr. 1784. Banks writes "April 21, 1783" (see flag 1) | M46 p. 57 (Banks, 23 Apr. 1784); M46 pp. 63-64 (Watt's proposed note, 27 May 1784); M46 p. 70 (editor's note) | D | OCR | Watt, 12 Apr. 1784 (M46 p. 52): "my reasons for withdrawing it last year; which were, in the first place, my having attempted in that letter to account for the (apparent) conversion of water into air, by exposing it to heat in porous earthen vessels; which Dr. Priestley soon after discovered to be no real conversion, but an exchange of air for water or steam: and, secondly, my being informed that that theory was considered too bold, and not sufficiently supported by facts." |
+| 7 May to 13 Nov. 1783 | Watt's experiments: dates he gives to Blagden on 27 May 1784 for margin notes: "7th May, 1783, § 8th June, § 9th July, 3d, § 10th July, 4th, § 12th Nov. 1st, § 13th Nov. 22d" | M46 p. 64 | D | OCR | as quoted (the section signs are the book's) |
+| 26 Nov. 1783 | Watt's letter to De Luc, the "Thoughts on the Constituent Parts of Water and of Dephlogisticated Air" (Phil. Trans. 74, 1784, read 29 Apr. 1784; printed misdated "26th Nov. 1784": M46 p. 70 note) | M46 pp. 70, 76 ff. | D | OCR | M46 p. 70 note: "The letter to Mr. De Luc was written and dated 26th November 1783, and was read at the Royal Society 29th April 1784." |
+| 1 Dec. 1783 | Watt to Kirwan answering objections; "Whether M. Lavoisier acknowledges phlogiston yet, I cannot say; but in the 45th page of his and M. La Place's memoir on heat ..." | M46 p. 36-38 | D | OCR | Watt: "Mr. Lavoisier has read a memoir, opening a theory very similar to mine, on the composition of water; indeed, so similar, that I cannot help suspecting he has heard of the theory I ventured to form on that subject, as I know that some notice of it was sent to France." (M46 pp. 37-38) |
+| 13 Dec. 1783 | **Kirwan to Watt**: the first document in which a third party says Blagden gave Watt's theory to Lavoisier | M46 p. 39 | D | OCR | Kirwan: "Mr. Lavoisier certainly learned your theory from Dr. Blagden, who first had it from Mr. Cavendish, and afterwards from your letter to Dr. Priestley, which he heard read, and explained the whole minutely to Mr. Lavoisier last July. This he authorized me to tell you." The editor's note (p. 39): "A mistake of Mr. Kirwan's for June." |
+| 30 Dec. 1783 | Watt to De Luc, copying Kirwan | M46 pp. 39-40 | D | OCR | Watt: "You see from the above, that it is possible for a philosopher to be disingenuous. For Mr. Lavoisier had heard of my theory before he formed his ... He has, therefore, run away with a thing he does not understand." (M46 p. 40) |
+| 9 Feb. 1784 | De Luc to Watt, in French: he does not accuse Lavoisier and Laplace of copying, quoting Laplace's letter to him of 28 June 1783 | M46 pp. 40-42 | D | OCR | De Luc: "nous avons repete, ces jours derniers, Mr. Lavoisier et moi, devant Mr. Blagden et plusieurs autres personnes, l'experience de Mr. Cavendish sur la conversion en eau des airs dephlogistique et inflammable, par leur combustion" (Laplace to De Luc, 28 June 1783, quoted M46 p. 41). The words "Mr. Cavendish" are Laplace's, 28 June 1783, four days after the experiment, through De Luc (type D, quoted by a third party; the Laplace letter itself: not found) |
+| 22 Feb. 1784 | Watt to De Luc | M46 p. 42 | D | OCR | Watt: "it was certainly natural for him [Blagden] to mention it; and I can easily conceive Mr. Kirwan, or Dr. Blagden himself, writing, or saying, July for June. Of this matter you can easily satisfy yourself from Dr. Blagden." |
+| 1 Mar. 1784 | De Luc to Watt: Cavendish had read a memoir to the Society; he reads it; "En bref, on expose et prouve votre systeme, mot pour mot, et on ne dit rien de vous." | M46 pp. 42-43 | D | OCR | as quoted (M46 p. 43). **The words are De Luc's judgement, not a measured match** |
+| 1 to 4 Mar. 1784 | De Luc to Watt, second letter: extracts Cavendish's memoir for Watt; copies Cavendish's note: "Mr. Cavendish, &c. ... Saw Mr. Planta yesterday, and informed him that he had no objection to his lending the paper to Mr. de Luc, and is glad to hear that he is preparing a work on these subjects." | M46 pp. 44-47 | D | OCR | quoted. **Tie: the only text in Cavendish's words (through De Luc) that concerns De Luc and Watt's circle in 1784; no Cavendish-to-Watt letter is printed** |
+| 6 Mar. 1784 | Watt to De Luc, on Cavendish | M46 pp. 47-48 | D | OCR | "I by no means wish to make any illiberal attack on Mr. C. It is barely possible he may have heard nothing of my theory; but, as the Frenchman said when he found a man in bed with his wife, 'I suspect something.'" (p. 48) |
+| Mar. 1784 (week of 8 Mar.) | Watt in London; sees Banks, who calls on Monday or Tuesday and leaves a note (De Luc, 4 Apr. 1784: "Sir Joseph Banks called on me in London, on Monday or Tuesday") | M46 pp. 49-50 | D | OCR | quoted |
+| 22 Apr. 1784 | Watt's letter to Priestley (26 Apr. 1783) read at the Royal Society | M46 p. 57; p. 70 note | D | OCR | Banks 23 Apr. 1784: "Your letter to Dr. Priestley of April 21, 1783, was read to the Royal Society last night." (the figure 21 is Banks's; the editor's note p. 70 gives the letter's date as 26 Apr. 1783 and the reading as 22 Apr. 1784) |
+| 29 Apr. and 6 May 1784 | Letter to De Luc read, then the postscript; "Both appeared to meet with great approbation from large meetings of Fellows" (Banks, 11 May 1784; Banks gives the first reading as "Thursday se'nnight" and the postscript "last Thursday") | M46 p. 59 | D | OCR | quoted. Banks adds: "I have delivered to Dr. Blagden, our new Secretary" |
+| 25 May 1784 | **Blagden to Watt**: the Committee of Papers ordered the letters printed; asks whether to print the first letter entire; offers the choice | M46 pp. 62-63 | D | OCR | Blagden: "The Committee of Papers have ordered your two letters and postscript, on the production of air from water, to be printed; subject to your judgment, as to the best form under which they can appear." |
+| 27 May 1784 | Watt to Blagden: leaves out the Priestley letter; "My only reason for wishing my letter to Dr. Priestley to be read before the Royal Society, was to shew them what my ideas on the subject were, at the time it was written. On some other accounts, I would rather have wished it to be suppressed." (p. 63). Asks Blagden to mark the repeated passages; proposes the title "Thoughts (conjectures) on the constituent parts of water, and of dephlogisticated air; with an account of some experiments on that subject." | M46 pp. 63-65 | D | OCR | quoted |
+| 15 May 1784 | **Watt to Fry of Bristol**: the accusation | M46 p. 61; also SMI (a note) | D | OCR | "But I have had the honour, like other great men, to have had my ideas pirated. Soon after I wrote my first paper on the subject, Dr. Blagden explained my theory to M. Lavoisier at Paris; and soon after that, M. Lavoisier invented it himself, and read a paper on the subject to the Royal Academy of Sciences. Since that, Mr. Cavendish has read a paper to the Royal Society on the same idea, without making the least mention of me. The one is a French Financier; and the other a member of the illustrious house of Cavendish, worth above £100,000, and does not spend £1000 per year. Rich men may do mean actions." The editor's note: "Mr. Watt probably meant to say £1,000,000." |
+| 31 May 1784 | Watt to Robison | M46 p. 67 | D | OCR | "my natural timidity and diffidence would certainly have prevented me, if Mr. Lavoisier in France, having learned something about it from Dr. Blagden, had not adopted it as his own, and Mr. Cavendish, a year after the broaching of mine, had not published one of the same kind." |
+| 28 May 1784 | Black to Watt: received "Lavoisier's and De La Place's Memoir" (on heat) | M46 p. 66 | D | OCR | as printed; the editor's note dates the Mémoire "18th June, 1783 ... printed in the Memoires de l'Academie for 1780" |
+| 9 and 11 Aug. 1784 | Blagden to Watt: "Your paper is now going to be printed. I have marked off the similar parts" and Watt's reply: "I have no desire to see the proof-sheets, as I am satisfied that you would mark off with propriety the passages" | M46 pp. 68-69 | D | OCR | quoted. Both sides' letters printed |
+| 11 Nov. 1784 | Watt to Black | M46 p. 69 | D | OCR | "I am every day more and more satisfied that the doctrines it contains are true, however bold they appeared at first." |
+| 9 May 1785 | Pictet of Geneva to De Luc: Watt's son James Jr. attended his courses | M46 pp. 69-70 | D | OCR | "Aux experiences de M. Watt ... j'avois et j'ai encore la foi la plus implicite" |
+| Aug. 1785 | **Cavendish at Birmingham**: see 8.3 (document on Cavendish's side only: Cavendish's journal through Wilson p. 162, IMG) | WIL 162 | R (Wilson, quoting the MS journal) | IMG | see 8.3 |
+| 21 Oct. 1785 | Watt's pocket-book: "Dined at Mr. Cavendish's, topic Hugenian telescope." (Watt's own entry; day of the week: Friday) | M58 p. 386 | D | IMG | quote as given; see 8.4 |
+| 24 Nov. 1785 | Watt elected FRS. Certificate EC/1785/10 (step 5, EVIDENCE lines 3300-3308): the proposers are "J Smeaton; Joseph Priestley; H Cavendish; C Blagden; Rd Kirwan; ..." (catalogue transcript): **Cavendish third, Blagden fourth, Priestley second, Kirwan fifth** | EVIDENCE 3300-3308 (step 5); the catalogue record not opened here | D (catalogue transcript) | REC | "from our personal knowledge, recommend him" (step 5 text, catalogue transcript). Not repeated in 8; one row in the timeline |
+| 1786 | Watt and Boulton go to Paris on the invitation of the French Government (Marly machine; offer to build engines under a privilege). They refuse to make engines for France. Berthollet shows them bleaching with "the dephlogisticated acid of sea-salt" before spectators; Watt and Boulton tell Pitt on return. Names met: "Lavoisier, La Place, Monge, Berthollet, De Prony, Hassenfratz, Fourcroy, Delessert" | M58 pp. 397-400 (leaves 430-433; OCR; pp. 397-398 compared with text layer only) | R (Muirhead 1858, writing about 1858; no date inside the year) | OCR | M58 p. 399: "It was then that Berthollet communicated to Mr. Watt his discovery of the new method of bleaching, by means of what was at that time termed the dephlogisticated acid of sea-salt; and exhibited the process in the presence of a number of spectators, among whom were Mr. Watt and Mr. Boulton." and "the acquaintance of most of the eminent men of science of whom the great capital of France had then to boast, as Lavoisier, La Place, Monge, Berthollet, De Prony, Hassenfratz, Fourcroy, Delessert" |
+| 27 June 1786 | Watt to De Luc on the two wrong dates | M46 p. 70 | D | OCR | "It seems odd, but in the detached memoirs of Mr. Cavendish and myself, on the Composition of Water, they should be both wrong dated. Mr. Cavendish's dated, 'read January 1783,' when it was read January 1784, and my letter to Dr. Priestley, dated April 1784, when it was written April 1783." The editor's note (p. 70): the Cavendish copies for private circulation had "Read at the Royal Society, January. 15, 1783" on the title-page; the Phil. Trans. has it right |
+| 27 Apr. 1787 | Watt to Macgregor on Berthollet: "he is a man of science, a member of the Academy of Sciences at Paris, and a physician, not very rich, a very modest and worthy man, and an excellent chemist. My sole motives in meddling with it were, to procure such reward as I could to a man of merit who had made an extensively useful discovery in the arts" | M58 p. 400 | D | OCR | quoted |
+| 1788 to 1789 | Berthollet writes 50 pages in the *Annales de Chimie* in 1789 against Keir; Muirhead notes that Berthollet was "only a recent proselyte" | M58 (near p. 385) | H (Muirhead) | OCR | not quoted |
+| 1789 | Heathfield bought | MUI p. 514 | R | OCR | ch04 |
+
+**Flags for Watt.**
+1. Banks writes "April 21, 1783" (M46 p. 57); every other reference gives 26 April 1783 for the letter. The letter's date is 26 April 1783; the editor's note p. 70 says so. A reading of the letter's own date on the page image: not made.
+2. Muirhead's "Extracts" omit parts of letters where the text has "* * * *": a missing passage may hold a mention of Cavendish.
+3. Kirwan said "last July"; the editor says "June". Lavoisier's print (Mém. Acad. 1781, p. 472) says 24 Juin 1783. Watt, 22 Feb. 1784, accepted that the month might be written wrongly.
+4. The Fry letter: "worth above £100,000" with the editor's note "Mr. Watt probably meant to say £1,000,000". Cavendish's wealth is not Watt's business in this chapter; the statement is Watt's, 15 May 1784, type D.
+5. Watt in Paris: M58 gives no month or year within "In 1786". The Lavoisier side (Grimaux, see 4) and Berthollet (see 6.4) give no day either; the visit is not a "tie" with a day until a dated document is found.
+
+**Four marks (Watt, new rows only).**
+- *Whole life:* in ch04 Part B (filled). New rows here fill the years 1781 to 1789.
+- *Setback:* the priority row: Watt writes "I am diffident ... it seems hard, that in the first attempt I have made to lay any thing before the public, I should be thus anticipated" (Watt to De Luc, 6 Mar. 1784, M46 p. 49), and "At present, je me sens un peu blesse". Also: "had no leisure hours" and "headaches" (2 and 5 May 1784).
+- *Change:* from the Cornwall years "peace of mind, and delivery from Cornwall" (1782, ch04) to Heathfield owner 1789 (ch04), and from "a mechanic" to author in Phil. Trans. 74 (1784): "defects of my style, which must naturally be concluded to savour more of the mechanic than of the philosopher" (12 Apr. 1784, M46 p. 53).
+- *Stakes:* a stake in documents: Watt's statement that he would not mind "interest, in so far as connected with money" (M46 p. 48): "In point of interest, in so far as connected with money, that would be no bar; for, though I am dependent on the favour of the public, I am not on Mr. C. or his friends" (6 Mar. 1784). That is Watt's own stated stake: it is a denial of a money stake, and a stake of reputation: "I should be sorry ..." The engine business stake: his letter of 1786 to Boulton ("I think, if either of us go to France, we should first wait upon Mr. Pitt ... that the tongue of slander may be silenced", M58 p. 399, OCR).
+
+
+## 4. Lavoisier
+
+### 4.1 Antoine-Laurent LAVOISIER, new events 1776 to 1793 (core; ch05 sheet covers 1743-75 and 1793-94 and is not repeated)
+
+Editions opened. GRX = Grimaux, *Lavoisier 1743-1794 d'après sa correspondance, ses manuscrits, ses papiers de famille et d'autres documents inédits*, Paris: Alcan, 1888 (`b3377965x`; type H, quoting documents; label OCR for the text layer; leaf offsets vary: p. 123 = leaf 155, p. 124 = leaf 156, p. 45 = leaf 69, p. 46 = leaf 70; p. 123 compared with the image, IMG). MAC = *Histoire de l'Académie royale des sciences, année 1781*, Paris: Imprimerie royale, 1784 (`histoiredelacad81hist`; Mémoires part leaf = page + 158; pp. 468 and 472 compared with the image, IMG). Not searched again, as the task orders: the Académie registers, the arrêt of 30 Mar. 1775, Marie-Anne's own documents, Oeuvres vol. 6.
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 4 Jan. 1778 | Macquer to Guyton de Morveau on Lavoisier's "grande découverte": Macquer's fear of Lavoisier's theory | GRX p. 122 (OCR) | D (letter quoted by a historian) | OCR | Macquer: "M. Lavoisier m'effrayoit depuis longtemps par une grande découverte qu'il réservoit à petto et qui n'alloit pas moins qu'à renverser de fond en comble toute la théorie du phlogistique ou feu combiné" |
+| 1778 | Becomes pensionnaire of the Académie (associate 1772 in Macquer's place; pensionnaire in 1778 when Malouin died) | GRX p. 142 (OCR) | H | OCR | "devint pensionnaire en 1778 quand mourut Malouin, professeur au Jardin du Roi" |
+| winter 1781 to 1782 | **Lavoisier with Gingembre burns inflammable air in a bottle of six pints with a stream of vital air; the lime-water gives no precipitate; the water after the combustion is "aussi pure qu'auparavant"; he expected an acid. Not a measured quantity of water.** | MAC p. 470-471 (OCR; p. 471 text) | D | OCR | "Ce fut dans l'hiver de 1781 à 1782 que je m'en occupai & M. Gingembre, déjà connu de l'Académie, voulut bien être mon coopérateur pour une expérience qu'il m'étoit impossible de faire seul." (the page prints the long s: "impoflible"; spellings normalised from the text layer) and "ces résultats me surprirent d'autant plus, que j'avois antérieurement reconnu que dans toute combustion il se formoit un acide" |
+| 28 June 1783 (letter of Laplace to De Luc) | "nous avons répété, ces jours derniers, Mr. Lavoisier et moi, devant Mr. Blagden et plusieurs autres personnes, l'expérience de Mr. Cavendish sur la conversion en eau des airs déphlogistique et inflammable" | M46 p. 41 (quoted by De Luc, 9 Feb. 1784); Laplace's letter not found | D (quoted by a third party) | OCR | as quoted. "plus de 2 1/2 gros d'eau pure" |
+| 24 June 1783 | The experiment at the Arsenal with Laplace, in the presence of Le Roy, Vandermonde, other Académiciens and Blagden: **Lavoisier's own paragraph**: see 8.1 (IMG, MAC p. 472, leaf 630) | MAC p. 472 | D | IMG | see 8.1 |
+| Rentrée publique de la Saint-Martin, 1783 (11 Nov. is the saint's day; the day of the session: **not found**) | Lavoisier reads the memoir "Dans lequel on a pour objet de prouver que l'Eau n'est point une substance simple". **The footnote, in Lavoisier's print, dates the reading and says that additions were made after it.** | MAC p. 468, footnote (leaf 626; IMG) | D | IMG | "Ce Mémoire a été lû à la Rentrée publique de la Saint-Martin 1783; depuis on y a fait quelques additions relatives au travail fait en commun avec M. Meusnier, sur le même objet. Il auroit dû se trouver placé avant celui lû par M. Meusnier, à la Séance publique de Pâques 1784: Voyez page 269." (the page prints the long s and "Mémoire" in capitals) |
+| Easter 1784 (public session; day not found) | Meusnier reads his memoir (MAC p. 269) | MAC p. 468, footnote (IMG) | D | IMG | see the quote above. The memoir at p. 269: not opened here |
+| 6 Aug. 1785 (GRX) | Berthollet announces to the Académie that he joins the new doctrine | GRX p. 123 (IMG) | H | IMG | "Berthollet fut le premier à s'y rallier. Il annonça sa conversion à l'Académie le 6 août 1785." The day 6 August 1785 was a Saturday (`dates.py`): the Académie met on Wednesdays and Saturdays; the Académie's own register for this day: not found (the task orders no new search of the registers). See flag 1 |
+| 4 Nov. 1785 (GRX) | **GRX p. 123 (IMG): "A la séance publique de l'Académie, le 4 novembre 1785, il lut le mémoire dans lequel il était démontré que l'eau n'est pas une substance simple". The footnote of Lavoisier's own print gives the Saint-Martin session of 1783 for the same memoir.** The two are in conflict: see flag 1 | GRX p. 123 (IMG); MAC p. 468 (IMG) | H against D | IMG both | as quoted |
+| 1786 | Guyton de Morveau comes to Paris for Lavoisier's experiments and goes back convinced (GRX p. 123). Watt and Boulton in Paris (see 3.1) | GRX p. 123; p. 46 | H | IMG; OCR | "Guyton de Morveau, qui, venu à Paris en 1786 pour assister aux expériences de Lavoisier, était reparti convaincu de l'insuffisance de l'hypothèse du phlogistique." |
+| 1787 | *Méthode de nomenclature chimique* by Guyton, Lavoisier, Berthollet, Fourcroy (GRX writes "Nomenclature chimique"); the arrêt du conseil of 23 June 1787 in GRX p. 168 is a different matter (not this) | GRX p. 123 | H | IMG | "en 1787, ils publièrent une Nomenclature chimique appropriée à la théorie pneumatique" |
+| 20 Mar. 1788 | Lavoisier repeats experiments in front of Landriani, Welter, Hassenfratz and Marie-Anne, who wrote the account in his laboratory register | GRX p. 45 (OCR; note 3) | H quoting D (register not opened) | OCR | "devant qui Lavoisier répéta ses expériences le 20 mars 1788, en présence de Welter, d'Hassenfratz et de Mme Lavoisier qui a tracé le récit de cette séance dans le registre de laboratoire de son mari" (**the registre is Marie-Anne's own document: not searched, per the task**) |
+| Apr. 1788; 31 July 1788 | Lavoisier is named Fellow of the Royal Society of London in April 1788; the official letter of the Secretary Charles Peter Layard is dated 31 July (Layard, not Blagden, signs: Blagden resigned the secretaryship only in 1797) | GRX p. 124, note 2 (OCR) | H quoting D | OCR | "Lavoisier avait été nommé membre de la Société royale de Londres au mois d'avril 1788; la lettre officielle du secrétaire Charles Peter Layard qui lui annonçait sa nomination est du 31 juillet." **A Royal Society link in 1788: the certificate of Lavoisier: not looked up (the RS catalogue form failed)** |
+| 1788 | *Essai sur le phlogistique ... traduit de l'anglais de M. Kirwan, avec des notes de MM. de Morveau, Lavoisier, de Laplace, Monge, Berthollet et de Fourcroy*, Paris 1788. Translation by Marie-Anne ("je puis consulter le manuscrit où se trouvent des corrections de la main de son mari") | GRX p. 124, note 1 (OCR) | H quoting D | OCR | as quoted |
+| 7 Nov. 1788 | Saussure to Marie-Anne on her translation of Kirwan: "Lorsque je compare la clarté et la justesse de leurs arguments avec la confusion et le vague qui règnent dans les objections de M. Kirwan, je ne puis pas m'empêcher de penser que ... l'honneur que vous lui avés fait, Madame, de le traduire aura été funeste à sa réputation." | GRX p. 44, note 1 (OCR) | D (letter quoted by a historian) | OCR | as quoted |
+| Jan. to Mar. 1789 | *Traité élémentaire de chimie* printed by Cuchet, 2,000 copies; presented to the king in February; on sale in March | GRX p. 124, note 3 (OCR) | H | OCR | "Imprimé par Cuchet, il fut tiré à 2000 exemplaires. Présenté au roi au mois de février, le Traité de chimie fut mis en vente au mois de mars." The plates "Paulze Lavoisier sculpsit": see 4.2 |
+| 1789 | *Annales de chimie*: Lavoisier helps Adet obtain the privilege (GRX p. 51-52 area, with an Appendix VII on the creation of the Annales); Berthollet writes 50 pages in them against Keir (M58, see 3.1) | GRX (text lines 2654-2656); M58 | H | OCR | "Quand Adet eut l'idée de créer les Annales de chimie, c'est encore Lavoisier qui s'occupa de lui faire obtenir le privilège indispensable." |
+| 13 Nov. 1790 | Lavoisier to Black: the only indication of the last experiments on respiration, with Marie-Anne's drawings of the sessions (Gillan, an English doctor, a witness) | GRX p. 391 (text line 16212) | H | OCR | "adressa à Black, le 13 novembre 1790. Les dessins de Mme Lavoisier paraissent se rapporter à ces expériences" |
+| 19 Mar. 1791 | The Académie asked the Royal Society to set up an international commission for the new measure; "elle ne trouva pas auprès de l'illustre Société anglaise l'accueil qu'elle pouvait en espérer". Report of the central commission (Borda, Lagrange, Laplace, Monge, Condorcet); Lavoisier and Haüy to find the weight of a volume of water | GRX pp. 218-219 (OCR) | H | OCR | "l'Assemblée engagea l'Académie à s'entendre avec la Société royale de Londres pour constituer une commission internationale." **An institutional Académie-Royal Society contact; the Royal Society side: not searched** |
+| end of 1791 to Aug. 1793 | Lavoisier treasurer of the Académie; the Académie suppressed in August 1793 | GRX p. 148 (OCR) | H | OCR | "Nommé trésorier à la fin de 1791" ... "fut supprimée au mois d'août 1793" (the ch05 sheet takes it from here) |
+| 1793 to 1794 | in ch05 | | | | not repeated |
+
+**Four marks (Lavoisier, new rows).**
+- *Whole life:* in ch05 (filled); the new rows add 1778 (pensionnaire) to 1793.
+- *Setback:* in the 1781-89 window: **no setback in the documents read**. For 1778: Macquer's fear is a colleague's, not his. In 1793: the end of the Académie and the arrest (ch05). The setback in the water question: Watt's accusation (Fry letter, 15 May 1784) is a charge against Lavoisier; Lavoisier's reply in his own words in the Académie volume: **only the paragraph p. 472** ("ce dernier nous apprit"). Not found: a Lavoisier answer to the Fry letter.
+- *Change:* 1772 associate and 1778 pensionnaire (GRX p. 142); 1783 "il se formoit un acide" (p. 471) against Nov. 1783 reading "l'Eau n'est point une substance simple" (p. 468); both in his own print.
+- *Stakes:* Lavoisier's own document that states a stake for the water memoir: not found. His public stake is a doctrine (the end of phlogiston): GRX p. 121 quotes Fourcroy: "De 1777 à 1785 ... il était bien véritablement seul dans son opinion" (type H quoting R). The invention of motives: none.
+
+**Flags for Lavoisier.**
+1. **Reading date of the water memoir.** GRX p. 123 (IMG) writes "le 4 novembre 1785"; Lavoisier's own footnote in MAC p. 468 (IMG) writes "Rentrée publique de la Saint-Martin 1783" and gives the Easter 1784 reading of Meusnier. The page of GRX prints 1785 for both the memoir and Berthollet's conversion (6 Aug. 1785); the 1783 date of the footnote is the document of the time. For Berthollet's 6 Aug. 1785 the competing date is not found; the Berthollet paper on chlorine (Mém. Acad. 1785) was read in 1785 and the declaration of conversion could be of 1785 (see 6.4).
+2. The Académie volume of "1781" (printed 1784): the memoir was read in Nov. 1783 and additions were written later; Blagden's title "Secrétaire de la Société royale" on p. 472 is of after 5 May 1784 (see 6.1).
+3. "M. de la Place" in this memoir is Laplace the mathematician, not Meusnier (de la Place).
+
+### 4.2 Marie-Anne PAULZE LAVOISIER (1758 to 1836): engraver, translator, note-taker (documents only; no life sheet, by the task)
+
+All rows from GRX (Grimaux 1888; type H quoting documents; label OCR unless marked). **The documents themselves (her translations, the laboratory registers, the plates) were not opened: the task excludes "Marie-Anne's own documents" from new searches.**
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 1777 | She learns Latin from her brother Balthazard (GRX gives her age as "dix-neuf ans"; the birth year 1758 comes from the Metropolitan Museum title of the David portrait on Commons, type H; 1777 minus 1758 gives 19, so the two agree) | GRX p. 42 (OCR) | H quoting D (letter) | OCR | "Quand reviens-tu? Le latin a besoin que tu sois ici; viens l'ennuyer à me faire décliner et conjuguer pour me faire plaisir et me rendre digne de mon mari et de tes soins." |
+| before 1788 | Translator: "Elle apprit l'anglais et le sut assez pour aider Lavoisier en lui traduisant un grand nombre de mémoires de chimie. Outre des traductions inédites de Priestley, Cavendish, Henry, etc., elle fit imprimer une brochure de Kirwan Sur la force des acides, et un ouvrage du même auteur Sur le phlogistique." **A named translation of Cavendish by her: Grimaux says "inédites"; the manuscript, its date and its text are not given on the page** | GRX pp. 42-43 (OCR; p. 43 header "MADAME LAVOISIER. 43" seen) | H | OCR | as quoted. Relevant to the chapter: **not shown to cover the Cavendish water paper**; no document read that says which Cavendish paper. Marked: not found |
+| Oct. 1787 | Arthur Young's visit, quoted by Grimaux: "Mme Lavoisier, une personne pleine d'animation, de sens et de savoir ... soit sur l'Essai sur le phlogistique de M. Kirwan, qu'elle est en train de traduire" | GRX p. 43 (OCR) | R (Young, travel account, through GRX) | OCR | as quoted |
+| 1788 | *Essai sur le phlogistique ... traduit de l'anglais de M. Kirwan*, Paris 1788, with notes of Guyton, Lavoisier, Laplace, Monge, Berthollet and Fourcroy | GRX p. 43 note 1; p. 124 note 1 | H | OCR | see 4.1 |
+| 7 Nov. 1788 | Saussure to her on the translation | GRX p. 44 note 1 | D (letter quoted) | OCR | see 4.1 |
+| 20 Mar. 1788 | She writes the account of Lavoisier's repeated experiments in the laboratory register | GRX p. 45 note 3 | H quoting D | OCR | see 4.1 |
+| 26 Oct. 1788 | At Essonnes with Lavoisier and Berthollet for the chlorate powder trial | GRX (text line 4343; page not fixed) | H | OCR | see 6.4 |
+| 1789 | Engraver of the plates of the *Traité élémentaire de chimie*: "Elle dessinait et gravait; c'est elle qui fit les planches du Traité de chimie de son mari, publié en 1789; elle avait appris la peinture sous la direction de David, et l'on conserve d'elle un portrait de Franklin." | GRX p. 43 (OCR; the page is the one with the header "MADAME LAVOISIER. 43") | H | OCR | as quoted. **The signature "Paulze Lavoisier sculpsit" on a plate: not read in this task (a Commons file "Traité élémentaire de chimie - Lavoisier - Pl. VII" exists; the signature at the foot of the plate was not examined: see 10 and 12)** |
+| 23 Oct. 1788 | Franklin to her: "Ceux qui l'ont vu déclarent que la peinture a un grand mérite, mais surtout ce qui me le rend cher, c'est la main qui l'a faite" (the portrait of Franklin) | GRX p. 43 note 2 | D (letter quoted) | OCR | as quoted |
+| 1790 | Drawings by her of the respiration experiments (Lavoisier, Seguin, and herself writing at a table); GRX says "Elle a laissé deux dessins inédits où elle s'est représentée écrivant devant une table, pendant que Lavoisier et Seguin font une expérience sur les phénomènes de la respiration" | GRX p. 43 (OCR); p. 391 area | H | OCR | as quoted. The year is Grimaux's inference from the letter to Black of 13 Nov. 1790: "Les dessins de Mme Lavoisier paraissent se rapporter à ces expériences" |
+| 1788 | David's portrait of Lavoisier and Marie-Anne (painted 1788; Grimaux saw it at the château de la Canière) | GRX preface p. v (OCR; text line 4731) | H | OCR | "le grand portrait peint par David en 1788" |
+
+**Marie-Anne and the water question.** No document read puts her at the 24 June 1783 experiment (p. 472 names Laplace, Le Roy, Vandermonde, "plusieurs autres Académiciens", Blagden). Her tie to the chapter is later: the Kirwan translation of 1788, the plates of 1789, the laboratory register.
+
+
+
+## 5. Priestley
+
+### 5.1 Joseph PRIESTLEY, rows for 1781 to 1791 (supporting)
+
+Editions opened. PX81 = Priestley, *Experiments and observations relating to various branches of natural philosophy ... The second volume*, Birmingham: Pearson and Rollason, 1781 (`bim_eighteenth-century_experiments-and-observat_priestley-joseph-lld_1781_0`; no printed page numbers in the page-number file; leaf = page + 29 at p. 374 = leaf 403, and p. *397 = leaf 426; compared with the image at leaves 403, 423-427, IMG). PMEM = *Memoirs of Dr. Joseph Priestley, written by himself* vol. 1 (the scan `memoirsofdrjosep01prie`: the son's preface is signed Northumberland, Pennsylvania, 1 May 1805; the page headers in the text layer give p. 97, 115, 116, 118, label OCR). THO = Thorpe (ed.), *The Scientific Papers of the Honourable Henry Cavendish*, vol. 2, Cambridge 1921 (`scientificpaper00cavegoog`, OCR; introduction p. 44 and text p. 165-166; type H for the introduction, type D for Cavendish's text). M46 as in 3.1.
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 1780 (year not in the lines read) | Priestley at Birmingham: "I consider my settlement at Birmingham as the happiest event in my life". The Lunar Society dined monthly: Watt, Keir, Withering, Boulton, Darwin (soon left), Galton, later Johnson of Kenilworth, "calling ourselves the lunar society, because the time of our meeting was near the full moon" | PMEM p. 97 (OCR) | R (written 1795, printed 1806) | OCR | "the society of persons eminent for their knowledge of chemistry, particularly Mr. Watt, Mr. Keir, and Dr. Withering. These with Mr. Boulton, and Dr. Darwin, who soon left us by removing from Litchfield to Derby, Mr. Galton, and afterwards Mr. Johnson of Kenelworth and myself dined together every month, calling ourselves the lunar society" (the text layer reads "Litchfield", "Kenelworth", "lunar society ^") |
+| 18 Apr. 1781 (Wednesday) | **Warltire's letter to Priestley** from Birmingham on firing inflammable air mixed with common air in a close copper flask of three wine pints: "being encouraged by you, I procured a copper ball, or flask, which holds three wine pints, the weight 14 oz." The loss of weight "upon an average it was about two grains"; he fired the air in glass vessels: "the glass was clean and dry before, yet after firing the air, it became dewy, and was lined with a sooty substance" | PX81 pp. *395-*397 (leaves 424-426; IMG) | D (Warltire's own letter, printed by Priestley) | IMG | p. *395: "Birmingham, 18th April, 1781." and "I had long entertained an opinion that it might be determined whether heat is heavy or not, by firing inflammable air mixed with common air, and applying them to a nice balance"; p. *396: "I have fired air in glass vessels since I saw you venture to do it, and have observed, as you did, that though the glass was clean and dry before, yet" (continues p. *397: "after firing the air, it became dewy, and was lined with a sooty substance.") |
+| spring 1781 (printed in the Appendix, added after the volume was set) | **Priestley's note on Warltire's letter**: "Dr. Withering and myself were present when the mixture of common air and inflammable air was fired repeatedly in the close copper vessel ... the vessel certainly weighed less after the explosion than it had done before." And: "With me it was a mere random experiment, made to entertain a few philosophical friends, who had formed themselves into a private society, of which they had done me the honour to make me a member." | PX81 p. *397 (leaf 426), p. *398 (leaf 427) (IMG) | D | IMG | p. *397: "The preceding article, though coming too late to be printed together with the rest of the volume, and to be noticed in the contents of it, I have thought proper to insert on account of the remarkable facts it exhibits." / "Dr. Withering and myself were present when the mixture of common air and inflammable air was fired repeatedly in the close copper vessel, and we observed that, notwithstanding all the precautions we could think of, the vessel certainly weighed less after the explosion than it had done before." / "I do not think, however, that so very bold an opinion, as that of the latent heat of bodies contributing to their weight, should be received without more experiments, and made upon a still larger scale." p. *398: "With me it was a mere random experiment, made to entertain a few philosophical friends, who had formed themselves into a private society, of which they had done me the honour to make me a member." (the page prints the long s) |
+| 1781 to 1783 | **Cavendish's printed reply to the Warltire experiment**: in his paper "Experiments on Air" (Phil. Trans. 74, 1784) he writes of Priestley's "last volume of experiments" and "an experiment of Mr. Warltire's"; "it did not succeed with me; for though the vessel I used held more than Mr. Warltire's, namely, 24,000 grains of water ... I could never perceive a loss of weight of more than one-fifth of a grain"; "In all the experiments, the inside of the glass globe became dewy, as observed by Mr. Warltire" | THO pp. 165-166 (OCR; the text of Cavendish's paper, type D in a 1921 edition) | D (Cavendish's own paper; the 1921 print is H) | OCR | "Dr. Priestley, I am informed, has since found the experiment not to succeed." (THO note to the same paragraph). **Judgement in print: Cavendish on Priestley's volume and on Warltire; see 8.8** |
+| 1783 (Phil. Trans. 73) | Priestley's own paper: Cavendish had told Priestley of his repetition of Warltire's experiment; Priestley took it as the "reconversion of air into water"; Priestley writes: "Still hearing of many objections to the conversion of water into air, I now gave particular attention to an experiment of Mr. Cavendish's concerning the reconversion of air into water" | THO introduction p. 44 (OCR), quoting Priestley's Phil. Trans. paper | H quoting D | OCR | the Priestley quotation is through Thorpe; **the paper itself (Phil. Trans. 73, 1783): not opened here**: label SEC for the Priestley words |
+| 26 Apr. 1783 (Saturday) | **Watt's letter to Priestley** (from Birmingham): Watt's first paper on water and dephlogisticated air; Priestley takes it to London, shows it to several Fellows, then gives it to Banks; Watt asks for the reading to be delayed (see 3.1) | M46 pp. 52, 57, 63-64, 70 (OCR) | D | OCR | Watt, 27 May 1784, M46 p. 63-64: "Which letter Dr. Priestley received at London; and, after shewing it to several members of the Royal Society, he delivered it to Sir Joseph Banks the President, with a request that it might be read at some of the public meetings of the Society" (Watt's proposed note, p. 63; the text is Watt's, quoted word for word) |
+| Apr. 1784 | Priestley is in London: "Dr. Priestley is here, and in good health and spirits" (Banks to Watt, 23 Apr. 1784); De Luc: "La lettre au Dr. Priestley fut lue pendant son sejour ici" (12 May 1784) | M46 p. 57; p. 60 (OCR) | D | OCR | quoted. **The only 1784 document placing Priestley in London on the day of the reading (22 Apr. 1784, a Thursday)** |
+| 24 Nov. 1785 | Priestley is the second of the proposers of Watt's certificate (EC/1785/10): "J Smeaton; Joseph Priestley; H Cavendish; C Blagden; Rd Kirwan" | EVIDENCE 3300-3308 (step 5; catalogue transcript) | D (catalogue transcript) | REC | not repeated |
+| 1780 to 1791 | Priestley holds to phlogiston against Lavoisier: "in the prosecution of my experiments, I was led to maintain the doctrine of phlogiston against Mr. Lavoisier and other chemists in France, whose opinions were adopted not only by almost all the philosophers of that country, but by those in England and Scotland also. My friends, however, of the lunar society were never satisfied with the Anti-phlogistic doctrine." | PMEM p. 115 (OCR; the "continuation", written in America in 1795) | R | OCR | as quoted (the text layer reads "huiar society", read as "lunar society"; the sense is checked against the same page) |
+| 14 July 1791 (Thursday) | The riots: "on occasion of the celebration of the anniversary of the French revolution on July 14th, 1791, by several of my friends, but with which I had little to do, a mob encouraged by some persons in power, first burned the meeting house in which I preached, then another meeting house in the town, and then my dwelling house, demolishing my library, apparatus, and, as far as they could, every thing belonging to me." He goes to London | PMEM p. 118 (OCR) | R | OCR | as quoted. **Setback.** The Lunar Society friends' reaction: not found in the lines read |
+| 1794 | Leaves for America ("when I came to America", PMEM p. 116; "the beginning of the year" in Northumberland, p. 3928 line) | PMEM pp. 116-119 | R | OCR | whole-life one line: died in 1804 (the son's preface of 1 May 1805 is "Northumberland, Pennsylvania"; the death day: not read here) |
+
+**Marks (Priestley, rows 1781 to 1791).**
+- *Whole life:* ch05 covers 1733-80; here 1780-91 and one line for 1794.
+- *Setback:* 14 July 1791 (PMEM p. 118, his words); also Cavendish and Watt both take the "reconversion" in a different direction in 1783-84.
+- *Change:* "happiest event in my life" at Birmingham (PMEM p. 97) against "removals ... more painful to me than the removals themselves" (PMEM p. 115 area, line 3930: "it pleased the sovereign disposer of all things to appoint for me other removals, and the manner in which they were brought about were more painful to me than the removals themselves.").
+- *Stakes:* a document: PX81 p. *398 "a mere random experiment" (he claims no stake); the contest over phlogiston (PMEM p. 115). A priority claim for water by Priestley: **not found**.
+
+**Flags (Priestley).**
+1. PX81 prints Warltire's letter dated 18 April 1781 (IMG); Smiles (SMI) and Muirhead say "printed at Birmingham in 1781" without a day. The Appendix is "too late to be printed together with the rest of the volume" (p. *397): the print date is later than 18 Apr. 1781.
+2. The Lunar Society is spelled "Galton" in the correct form; Smiles prints "Gralton" (OCR noise). Priestley's text, p. 97: "Mr. Galton".
+
+
+## 6. Blagden, Meusnier, Monge, Berthollet, De Luc, Laplace, and ties-only persons
+
+### 6.1 Charles BLAGDEN (1748 to 1820), supporting, whole life
+
+Editions opened. WIL = Wilson, *The Life of the Honourable Henry Cavendish*, London: Cavendish Society, 1851 (first printing; `b28037108`; leaf = page + 24; tested on pp. 128, 131, 162: leaves 152, 155, 186 compared with the image). JM = Jungnickel and McCormmach, *Cavendish: The Experimental Life*, 2nd revised ed., Edition Open Access, Berlin 2016, open access PDF `mprl-series.mpg.de/media/studies/7/Studies7.pdf` (type H; the text layer of the PDF was read; printed page = PDF page minus 10; label OCR = PDF text layer, not compared with the image; JM quote the Blagden Letters and Diary in the Royal Society (RS) and Yale, which were **not** opened). DNB = *Dictionary of National Biography* vol. 5 (1886), article Blagden by Robert Harrison (Wikisource transcription, label SEC). M46 = Muirhead (ed.), *Correspondence of the late James Watt on his discovery of the theory of the composition of water*, London 1846 (`correspondenceof00wattrich`; leaf = page + 142 at pp. 71, 73).
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 17 Apr. 1748 (DNB); April 1748, baptised 19 April (WIL) | Born at "Wooton under Edge" in Gloucestershire. **The day: DNB gives 17 April; WIL says "The day of his birth I have not learned" and that his nephew and executor R. H. Blagden Hale told him the baptism was on 19 April.** No register opened | DNB; WIL 127 | H (DNB, no source stated for the day); R (WIL, from the nephew) | SEC; OCR (WIL 127 not compared; leaf 151 downloaded, not viewed) | WIL: "Charles Blagden was born at Wooton under Edge, in Gloucestershire, in April 1748. The day of his birth I have not learned, but Mr. Blagden Hale informs me that he was baptised on the 19th of the month." (OCR; the spelling "Wooton" is as printed) |
+| 1768 | M.D. of the University of Edinburgh; thesis *De Causis Apoplexiae*. He heard Cullen and Black; a copy of Black's lectures and Black's testimonial are among his papers (JM) | DNB; JM 301 and notes 2 | H | SEC; OCR | JM: "Cullen thought highly of Blagden, describing him as 'a man of very great worth,' who was 'very much in my family.'" (Cullen to W. Hunter, 11 Feb. 1769, through JM; not opened) |
+| 1769 to 1772 | Physician at Gloucester (a post at the infirmary offered in Sept. 1769); London friends advise waiting; in early 1772 a friend writes that he has left Gloucester. **Not in WIL or DNB** | JM 301-302, notes 3-7 (letters in the RS Blagden Letters C.72, S.11, C.78, S.16, not opened) | H quoting D | OCR | JM: "an 'immediate opening for a physician at Gloucester'" |
+| 25 June 1772; admitted 12 Nov. 1772 | Elected Fellow of the Royal Society (the heated room experiments of 1774-75 follow) | DNB; JM 302 ("election to the Royal Society in 1772") | H | SEC; OCR | DNB: "Blagden was elected fellow on 25 June 1772, and was admitted 12 Nov. of the same year." The certificate EC/1772 was not searched (the RS catalogue search form failed: see 13) |
+| 1773 to 1775 | Guest at the Royal Society Club in the autumn and winter of 1773, and in 1774 and 1775: the first meetings with Cavendish (Club minute books, RS; not opened) | JM 302 and note 10 | H quoting D | OCR | JM: "Blagden met Cavendish at the Royal Society Club, where he dined as a guest several times in the fall and winter of 1773" |
+| 1775 | Cavendish advises him, before he goes to America as an army surgeon, to compare the temperature of the air with that of the sea, and of wells. First documented scientific tie to Cavendish. Blagden's Gulf Stream paper (Phil. Trans. 1781, p. 334, as JM cite it; the volume number was not checked): a draft with Cavendish's part is at Yale | JM 302-303, note 11 | H | OCR | JM: "The first documented scientific connection between Blagden and Cavendish came about in the year of Blagden's last experiments in a heated room, 1775." |
+| about 1776 to late 1779 (setback: war service) | Army medical appointment; to America (New York); "returned ... about the latter end of 1779, or beginning of 1780" (nephew); General Cornwallis gave leave to return in late 1779 (JM). From America he wrote to Banks on 2 Mar. 1778 asking why Cavendish was left off the Council in 1778 | WIL 127-128 (OCR p. 127, IMG p. 128); JM 303 and note 16 | R (WIL); H (JM) | IMG (p. 128 sentence "beginning of 1780"); OCR | WIL 128: "beginning of 1780," and held an appointment at or near Plymouth, which he resigned after filling it a short time, and with it his connexion with the army." The sentence is cut at the page; the sentence before it is on p. 127 |
+| June 1780 to Nov. 1782 | At Plymouth in a military hospital (June 1780; JM: letter to Banks [21 June 1780]); in London for the Royal Society elections in Nov. 1781; breakfast at Cavendish's on 9 Mar. 1782 (the first diary entry of a visit); recalled to Plymouth in June 1782; in July 1782 he asked Banks for a post at the Royal Society ("Inspector of the Library") and Banks refused on 19 Aug. 1782; in Nov. 1782 he returned for good | JM 303-304, notes 14-21 (RS Diary 1; Dawson Turner Collection) | H quoting D (diary and letters not opened) | OCR | JM 303: "Soon after his return, on March 9, 1782, Blagden had breakfast at Cavendish's house, the first mention in his diary of a visit." **WIL 128 (IMG): "Mr. R. Brown ... informs me that Blagden was in Plymouth up to 1782, and that a letter from him in his possession, of that date, shows that he had not then become Cavendish's assistant."** The two accounts agree: no assistant before 1782 |
+| 28 Nov. 1782 | The first diary entry that points to a formal association: he assisted Cavendish to test the bottled Plymouth air with the eudiometer at Cavendish's new house at Hampstead. 17 Dec. 1782: at Hampstead for the freezing of mercury papers. **23 Dec. 1782 (diary): Cavendish's idea that "dephlogisticated air is only water deprived of phlogiston"** | JM 304, notes 22-24 (RS Diary 1) | H quoting D | OCR | JM 304: "In his diary in December, Blagden recorded Cavendish's idea that dephlogisticated air is only water deprived of phlogiston, his principal conclusion from a long series of experiments on air." (JM's note 24 gives the entry as 23 Dec. 1782). **This is the earliest dated document, seen only through JM, that fixes the conclusion in Cavendish's words to Blagden: type D of 1782 through H.** |
+| 21 Jan. and 25-26 Feb. 1783 | Measured the Hudson's Bay thermometer tubes with Cavendish; on 26 Feb. Cavendish froze mercury in London; Blagden froze a finger | JM 304, notes 25-26 | H quoting D | OCR | JM: "Such was the beginning of Cavendish and Blagden's association, and all indications are that it went well." |
+| 1783 (spring) | Cavendish tells Blagden and other Fellows his results and the conclusion on dephlogisticated air and water: Blagden's own account of 1786 (the letter to Crell) | M46 71 | D (printed 1786 in Crell's *Chemische Annalen*, pp. 58-61; the English is Muirhead's translation of 1846) | IMG (the page; M46, a translation) | "In the Spring (\"Frühjahr\") of 1783, Mr. Cavendish communicated to me and other members of the Royal Society, his particular friends, the result of some experiments with which he had for a long time been occupied." (IMG, M46 p. 71) |
+| 7 May 1783; 31 May 1783 (not in the sources) | War Office letter of 7 May 1783: half pay as an army physician (RS Blagden Letters F.10). **No later date for the end of service**: DNB says "remained in the service till 1814" (it is the army list of 1814 that DNB cites): the two do not conflict (half pay is still service) | JM 304, note 28; DNB | H | OCR; SEC | JM 304: "In May 1783, Blagden went on half pay as an army physician." |
+| 7 June to July 1783 | First visit to Paris. 7 June 1783: dined with Lavoisier, who "showed him experiments" (Blagden's diary of his travels, Yale: through JM). A list of people to meet: Laplace, Lagrange, Coulomb, Berthollet. 24 June 1783: present at Lavoisier's and Laplace's experiment. See the ties 8.1 | JM 304 and note 29; Mém. Acad. 1781, p. 472 | H quoting D; D (Lavoisier's print) | OCR (JM); IMG (p. 472) | JM 304: "More important, he dined with Lavoisier, who showed him experiments." Lavoisier's paragraph: see 8.1 |
+| 7-18 Oct. 1783 | Declines a Canterbury post worth "about 1000 guineas annually" (Heberden's letter of 7 Oct. 1783; Blagden's answer 8 Oct.): "My views are so little turned towards wealth and so earnestly fixed upon objects which can scarcely be obtained out of the capital" (JM, from RS Blagden Letters H.23, H.23a). 18 Oct. 1783: Banks writes that he wishes he were one of the secretaries (B.21) | JM 304-305, notes 30-32 | H quoting D | OCR | the quote of the answer: JM 304. Stake: **a refusal of income for a post near the Royal Society, in Blagden's own words through JM**. The two letters of Oct. 1783 are also printed in E. Heberden (1985, 185) (not opened) |
+| 29 Mar. 1784; 5 May 1784 | Banks's card to the Fellows, 29 Mar. 1784, and the election as one of the two Secretaries of the Royal Society in the place of Maty, "by a large majority" over Hutton, whom Horsley's party had brought forward; Blagden held the office until 30 Nov. 1797. DNB: "elected on 5 May 1784 by a large majority in a crowded meeting". JM: "late spring 1784, with Banks's backing ... a small salary" | WIL 129-130 (OCR; card quoted from Weld, *History of the Royal Society*, vol. 2, p. 561); DNB; JM 305 | R (WIL, from Weld); H | OCR; SEC | WIL 129: "On May 5th, 1784, Blagden was elected one of the Secretaries of the Royal Society of London, in room of Mr. Maty, who had resigned." (OCR, line by line; p. 129). Lavoisier's print of 1784 calls him "aujourd'hui Secrétaire de la Société royale de Londres": see 8.1 (the print therefore dates after 5 May 1784) |
+| autumn 1784 and spring 1785 | Lodgings off Great Ormond Street, then 7 Gower Street, then (spring 1785) 19 Gower Street, Bedford Square, on the same street as Cavendish (Bedford Square) | JM 307, notes 53-54 (Camden rate books, not opened) | H quoting D | OCR | JM: "he moved into another house on the same street on the same side as Cavendish's, No. 19 Gower St., Bedford Square" |
+| July to Aug. 1785 | Journey with Cavendish through England and Wales (Blagden to Banks, 31 July 1785, Kew: "perfectly successful" in measuring mountains); at Birmingham they visited Watt and Boulton at Soho. Blagden's "Journal of 1785" p. 53 (a copy in the Cavendish Mss: not opened). See the ties 8.3 | JM 429-430 (Chapter 16 notes 16-18); WIL 162 and note | H quoting D | OCR; IMG (WIL 162) | see 8.3 |
+| 1785 | 28 July and 4 Aug. 1785: Banks to Blagden, "May success attend all your mutual operations" (RS Blagden Letters B.35, B.36). 23 Oct. 1785: Blagden to Banks on Watt (Kew 1:212) (JM caption of Fig. 16.7) | JM 306 note 43; JM 429 | H quoting D | OCR | JM: "May success attend all your mutual operations." |
+| 24 Nov. 1785 | Signs, fourth in the list ("C Blagden"; Cavendish third, Priestley second, Kirwan fifth), the certificate EC/1785/10 for Watt (step 5, `EVIDENCE.md` lines 3300-3308) | RS catalogue (step 5) | D (catalogue transcript) | REC | not repeated |
+| 31 Jan. 1788 | Read: "On the Cooling of Water below its Freezing Point" (DNB date; Phil. Trans. 78, 1788). **Copley Medal for the later paper on the freezing points of solutions: the year is not in the sources read** | DNB; JM 306 note 46 | H | SEC; OCR | not quoted |
+| 1789 and 1790 (setback: rupture with Banks) | The association with Cavendish ends "in 1789" (usual date). **JM: Blagden felt exploited by Banks; he considered resigning the secretaryship ("the great misfortune of his life"); in Aug. 1789 he asked Cavendish whether his absence abroad would hold up work; in Oct. 1790 he still invited colleagues to Cavendish's experiment at Clapham (to Nairne, 5 Oct. 1790)**. WIL 128-129: parted "probably not before 1789"; the cause "not to suit" | JM 307-309, notes 49, 57-62; WIL 128-129 | H; R (WIL) | OCR; IMG (WIL 128 for the first sentence) | JM 309: "To all outward signs, Cavendish and Blagden's break was amicable, and it was not sharp." The sentence is from JM 308 and 309 (PDF pp. 318-319) |
+| 1792 | Knighted: "the title of Knight, which had been given to him in 1792, in recognition of his services to science" | WIL 130 (OCR; leaf 154 downloaded, not viewed); DNB gives no date | R (WIL) | OCR | quoted. The London Gazette notice: not found |
+| 30 Nov. 1797 | Ends the secretaryship | WIL 130 (citing Weld, vol. 2, p. 165) | R | OCR | not quoted |
+| 1814 to 1819 | After the Peace of 1814 he spends six months of each year "at Paris or Arcueil" (Jomard, *Moniteur*, 22 Sept. 1820, quoted in WIL 130) | WIL 130 | R (Jomard, an obituary of 1820, through WIL) | OCR | not quoted |
+| **26 Mar. 1820** | **Dies suddenly of apoplexy, in the house of his friend Berthollet at Arcueil.** WIL takes the day from the inscription on his tomb in Père Lachaise (copy sent by F. Delessert) | WIL 131 (leaf 155); DNB | R (WIL: from the tomb inscription, copied by Delessert); H (DNB) | **IMG (WIL 131)**; SEC | WIL 131: "in the neighbourhood, in the house of his friend Berthollet, where he died suddenly of apoplexy, on March 26th, 1820." (IMG; the first words are "which he travelled to Paris, and took up his residence at Arcueil, in the neighbourhood, in the house of his friend Berthollet"). Weekday of 26 Mar. 1820: Sunday (`dates.py`) |
+| after 26 Mar. 1820 | Will: legacies of 1,000 pounds each to Berthollet, to a daughter of Madame Cuvier and to a daughter of Rumford; 500 pounds to Thomas Thomson; 100 pounds to Laplace "to purchase a ring"; probate "under 50,000 l." **These are the legacies that WIL p. 134 lists: they are Blagden's will, not Cavendish's** (ch05 flag 6 tested and closed). JM: estate "around £50,000". **Brougham says Cavendish left Blagden £15,000; DNB says £16,000** | WIL 134 and note (OCR); JM 307; DNB | R (WIL); H | OCR; SEC | WIL 134: "Berthollet, the daughter of Madame Cuvier, and the daughter of Count Rumford, received each 1,000 l.; Dr. Thomas Thomson, of Glasgow, 500 l.; and La Place, 100 l., 'to purchase a ring.'" (OCR) |
+
+**Flags for Blagden.**
+1. The birth day: 17 April (DNB, no source) against the baptism on 19 April (WIL, from the nephew). A birth day after the baptism day is impossible; the day 17 is therefore consistent with the baptism on 19. No register opened: the day is "not tested". The place "Wotton-under-Edge" is in WIL 127 (OCR) and JM says "a village in Gloucestershire".
+2. Death at Arcueil "in Berthollet's house": supported by WIL 131 (IMG, from the tomb inscription and Jomard) and by DNB. Jomard's article of 1820 (*Moniteur*, 22 Sept. 1820, p. 1296) was not opened.
+3. WIL 128 prints "his letter to Crell, published in 1789" and gives, in its note on the same page, Crell's *Chemische Annalen* "1786, pp. 58-61": the print of the text says 1789; the note and M46 p. 71 say 1786 (IMG for WIL 128 and M46 71). The year 1786 stands: it is on the page of the translator.
+4. DNB says he was elected "in 1769 a correspondent of the Académie des Sciences of Paris" at the age of 21: not supported by any other source read; treat as an error of DNB.
+5. The "annuity of 500 pounds" from Cavendish: WIL 133, 142 and 160 and Brougham state it; JM 306 says that the six years of Blagden's financial records (1785 to 1790) show "no direct evidence of an annuity" and that a house in Gower Street was the "present"; type H. A document that shows the annuity: not found.
+
+**Four marks (Blagden).**
+- *Whole life:* filled. Early (1748 baptism, Edinburgh MD 1768, Gloucester 1769 to 1772, Fellow 1772), working (army surgeon in America 1776 to 1779; Plymouth 1780 to 1782; Cavendish's associate 1782 to 1789; Secretary of the Royal Society 1784 to 1797), late (knighted 1792; Paris and Arcueil 1814 to 1820; death 26 Mar. 1820). Apart from his papers: yes (rows by DNB, WIL, JM).
+- *Setback:* filled. (a) The war service in America, 1776 to 1779, longing "to return" (JM 303); (b) refused by Banks for the library post in Aug. 1782 (JM 303); (c) the rupture with Banks and the end of the work with Cavendish, 1789 (JM 308 to 309). The outcome of (c): he stays Secretary to 1797.
+- *Change:* filled. Situation at two dates: army surgeon in Plymouth, Nov. 1782, "miserable exile" (JM 303 to 304, quoting his letter to Banks of 3 Nov. 1782) against Secretary of the Royal Society with a salary and a house on Gower Street from May 1784 (WIL 129; JM 305, 307).
+- *Stakes:* filled for post and money through JM (the Canterbury refusal of Oct. 1783; the salary of the Secretary; the half pay); the alleged motive "salary and legacy" is the accusation of Watt's party that WIL 125 quotes (OCR: "The asserted, or suggested motive, to all these false dealings on the part of Blagden, was the salary which Cavendish paid him, and the legacy which he bequeathed to him."). **For the water question: a stake of priority or credit in Blagden's own document: not found.** His letter to Crell (M46 71 to 74) is a statement of priority for Lavoisier's debt and for Cavendish; the document does not state a gain.
+
+### 6.2 Jean-Baptiste MEUSNIER de la Place (1754 to 1793), supporting, whole life
+
+Sources: WP = English Wikipedia article "Jean Baptiste Meusnier" (read through the MediaWiki API; label SEC, type H, no source given for the dates in the lead); GRX p. 46 and note 3 (OCR); MAC = Académie volume 1781 pp. 468, 269 and Histoire pp. 21-24 (OCR; p. 468 IMG). **No library or archive record of Meusnier's birth (Tours, 1754) or death (Mainz, 1793) was opened.**
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 19 June 1754 | Born at Tours | WP | H | SEC | "Tours, 19 June 1754" (WP, no source). Baptismal record: not found |
+| before 1784 | Lieutenant of engineers; "devint membre de l'Académie, collabora comme Laplace et Monge avec Lavoisier" | GRX p. 46 | H | OCR | "le lieutenant du génie Meusnier, qui devint membre de l'Académie, collabora comme Laplace et Monge avec Lavoisier, et fut tué en 1793 au siège de Mayence où il commandait le génie" |
+| winter 1783 to 1784 | **Lavoisier and Meusnier decompose water in a heated iron tube and in a copper tube with pieces of iron; Meusnier reads at the Easter session of 1784** | MAC Histoire p. 23-24 (OCR); MAC Mém. p. 468 note (IMG: "celui lû par M. Meusnier, à la Séance publique de Pâques 1784: Voyez page 269") | D | OCR; IMG | Histoire p. 23: "M. Lavoisier & Meusnier imaginèrent d'essayer de le retirer de l'eau: pour cela, ils firent tomber de l'eau goutte à goutte dans un tube de fer, plongé dans des charbons ardens de manière à rester constamment rouge" (the Histoire part is not signed on the page read). The date "21 Feb. 1784" in the task: **not found** in these pages (see 8.5) |
+| 1784 | Elliptical balloon project presented to the Académie ("a ballonet 84 metres long") | WP | H | SEC | not used |
+| Dec. 1783 | Meusnier's plan for the reverberators (lighting), with Argand and Quinquet (GRX p. 134 area, text line 6521); Meusnier's helicoid and surface theorem (WP) | GRX; WP | H | OCR; SEC | not quoted |
+| 1791 | Put in charge of coastal defences | WP | H | SEC | not quoted |
+| 13 June 1793 | Dies of wounds from the siege of Mainz ("le Pont de Cassel, near Mainz"); "les ennemis l'honoraient à ce point qu'il y eut une suspension d'armes pendant les funérailles de Meusnier" (Reynaud, *Vie de Merlin de Thionville*, through GRX p. 46 note 3) | WP; GRX p. 46 note 3 | H; R | SEC; OCR | quoted |
+
+Four marks: *whole life* filled in outline (1754 to 1793, all SEC or H). *Setback:* the wound and death 1793 (WP). *Change:* a lieutenant at the École du génie to an Académie member and a general of the Revolution (WP: "Revolutionary general"; GRX "commandait le génie"). *Stakes:* a document with his own words: **not found.** His only own-word document found is the memoir read at Easter 1784 (MAC Mém. p. 269), **not opened in this task**.
+
+### 6.3 Gaspard MONGE (1746 to 1818), supporting, to 1789 in depth
+
+Sources: WP (SEC); MAC Histoire 1781 pp. 21-22 (OCR); MAC Mém. 1783 p. 536 and 1785 (OCR); GRX pp. 46, 57, 136-137 (OCR); Blagden to Crell (M46 p. 73, IMG).
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 9 May 1746 | Born at Beaune; died 28 July 1818 | WP | H | SEC | "9 May 1746 – 28 July 1818" (WP) |
+| 1764 | Draftsman at the École royale du génie at Mézières | WP | H | SEC | not quoted |
+| 1783 (a month after 24 June 1783: Blagden says "at least two months later") | **Monge at Mézières makes the same experiment on a larger scale**: the Académie's Histoire says "peu de temps après, M. Monge, alors à Mézières, avoit, en employant un autre appareil, fait la même expérience plus en grand, & en avoit déduit le même résultat, mais d'une manière plus précise encore, & par conséquent plus certaine." Blagden, in the letter to Crell: "Mr. Monge's experiments, (of which Mr. Lavoisier speaks as if made about the same time,) were really not made until pretty long, I believe at least two months, later than Mr. Lavoisier's own, and were undertaken on receiving information of them." | MAC Histoire pp. 21-22 (OCR); M46 p. 73 (IMG) | D (Histoire); D (Blagden) | OCR; IMG | both quoted. **The two accounts differ in tone, not in order: after 24 June 1783.** Monge's own memoir (Mém. Acad. 1783, "Mémoire sur le résultat de la combustion ..."): the page was not opened in this task |
+| 1783 | Vandermonde and Monge have read a memoir to the Académie on the release of the matter of heat when volume diminishes (Lavoisier's mémoire de 1783, p. 536) | MAC 1783 p. 536 (OCR) | D | OCR | "M. Vandermonde & Monge ont avancé la même chose dans un Mémoire lû à l'Académie." |
+| 1785 | "C'est postérieurement à la lecture de ce Mémoire & dans les expériences que nous avons faites sur le fer, M.rs Vandermonde, Monge & moi" (Berthollet's own footnote, Mém. Acad. 1785 p. 345) | MAC 1785 p. 345 (OCR) | D | OCR | quoted. **The author of the footnote ("moi") is not confirmed**: the memoir that carries it was not identified on the page read; the errata list in the same volume names a "Mémoire de M. Berthollet" at pp. 304 and 309, which suggests Berthollet, **not checked** |
+| 24 Sept. 1787 | Monge, Vandermonde, Berthollet and Lavoisier arrive at Le Creusot as commissioners | GRX p. 136 (OCR; text line 6296) | H | OCR | "Les commissaires Vandermonde, Berthollet, Monge et Lavoisier, arrivés au Creuzot le 24 septembre 1787" |
+| 1788 | Notes on Kirwan's *Essai*: "des notes de MM. de Morveau, Lavoisier, de Laplace, Monge, Berthollet et de Fourcroy" | GRX p. 124 note 1 | H | OCR | as quoted |
+| 1790 to 1791 | Member of the central commission for the new measure (19 Mar. 1791) and, with Messier, to fix the baselines | GRX p. 219 | H | OCR | see 4.1 |
+| 1794 to 1818 | later life, one line: École polytechnique (with Lamblardie and Carnot), Minister of the Marine in the Revolution (WP); died 28 July 1818. GRX p. 163 area: "ni Monge, que ses rapports avec Robespierre" did not intervene for Lavoisier | WP; GRX text line 13866 | H | SEC; OCR | not quoted |
+
+Marks: *whole life* in outline (1746 birth, 1764 Mézières, 1780s Académie, 1794 École polytechnique, 1818 death; all SEC). *Setback:* not found in a document of his own. *Change:* draftsman at Mézières 1764 to Minister of the Marine (WP). *Stakes:* a document: Lavoisier's own concession on Monge's priority in 1783 (GRX p. 57: "Son expérience est beaucoup plus concluante que la nôtre et ne laisse rien à désirer", quoted from Lavoisier through Grimaux; I did not find the sentence in MAC p. 468-478 in the text layer: **not confirmed in Lavoisier's own print**).
+
+### 6.4 Claude-Louis BERTHOLLET (1748 to 1822), supporting, to 1789 in depth
+
+Sources: WP (SEC); GRX pp. 123, 124 and text lines 4332-4357, 6246-6330 (OCR); MAC Histoire 1782 pp. 26-27 and Mém. 1785 (OCR); M58 pp. 399-400 (OCR); WIL 131 (IMG); M46 p. 71.
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 9 Dec. 1748 | Born at Talloires, Savoy (WP says "in 1749" in the text and "1748" in the lead: **WP is inconsistent**); died 6 Nov. 1822 | WP | H | SEC | "Claude Louis Berthollet (9 December 1748 – 6 November 1822)" |
+| 1780 | Member of the Académie des sciences (WP: "an active participant of the Academy of Science in 1780"); the Histoire 1780 refers to "un Mémoire de l'année 1780" by Berthollet (MAC 1782 Histoire p. 27) | WP; MAC 1782 Histoire p. 27 (OCR) | H; D | SEC; OCR | not quoted |
+| 1782 (the Académie volume of 1782, printed in 1785) | **Berthollet's memoir on the spontaneous decomposition of vegetable acids: "M. Berthollet observe que les acides en se décomposant peuvent laisser échapper à la fois de l'air vital & de l'air inflammable; & qu'il est vraisemblable que ces deux airs se combinent pour former de l'eau à mesure qu'ils se produisent."** The text is the Académie's account (Histoire 1782 pp. 26-27) of Berthollet's memoir (Mém. 1782 pp. 602 and 608 are cited). **The volume was printed after 1783: the sentence may carry later additions** | MAC 1782 Histoire pp. 26-27 (OCR; the page not compared with the image) | D (with the print-date caveat) | OCR | quoted above. See flag 1 |
+| 24 June 1783 | Not present on Lavoisier's list (Le Roy, Vandermonde, "plusieurs autres Académiciens", Blagden); see 8.1 | MAC Mém. p. 472 (IMG) | D | IMG | no Berthollet |
+| 7 June 1783 | Blagden's list of people to meet in Paris includes Berthollet (JM through Blagden's diary) | JM 304 | H quoting D | OCR | see 6.1 |
+| Dec. 1783 | Berthollet is on the Académie commission on balloons ("Berthollet déterminait la densité du gaz que fournit la distillation du charbon de terre") | GRX text line 6246-6258 (OCR) | H | OCR | quoted |
+| 6 Aug. 1785 (Saturday) | "Il annonça sa conversion à l'Académie le 6 août 1785." | GRX p. 123 (IMG) | H | IMG | the Académie register: not found. **Muirhead (M58, Brougham's note) says Berthollet "perhaps the most philosophical chemist of France, did not become a convert to this nomenclature [until ...]"; the page text is cut by OCR** |
+| 1785 | Chlorine bleaching ("acide marin déphlogistiqué"): the Mém. Acad. 1785 list of memoirs "Sur l'Acide marin déphlogistiqué: par M. Peletier" (a different author: **the Savans Étrangers list of 1785 prints "M. Peletier"; Berthollet's memoir is separate**: not found by me) | MAC 1785 Histoire (list; OCR) | D | OCR | not quoted |
+| 1786 | Watt and Boulton in Paris; **Berthollet shows the bleaching process "in the presence of a number of spectators, among whom were Mr. Watt and Mr. Boulton"** | M58 p. 399 (OCR) | R (1858) | OCR | see 3.1. The 1787 Watt letter to Macgregor (27 Apr. 1787) calls him "a man of science, a member of the Academy of Sciences at Paris, and a physician, not very rich, a very modest and worthy man, and an excellent chemist" (M58 p. 400, OCR; D) |
+| 1787 | *Méthode de nomenclature chimique* with Guyton, Lavoisier, Fourcroy | GRX p. 123 | H | IMG | see 4.1 |
+| 24 Sept. 1787 | Berthollet at Le Creusot | GRX p. 136 | H | OCR | see 6.3 |
+| 26-27 Oct. 1788 | Berthollet, Lavoisier and Marie-Anne go to Essonnes for the chlorate-of-potash powder trial; "Lavoisier prit rendez-vous ... pour le dimanche 27 octobre 1788; et s'y rendit la veille, accompagné de Berthollet et de Mme Lavoisier." **The mortar exploded; Marie-Anne is named at the scene** | GRX text lines 4328-4360 (page not fixed; ch05 may hold the page) | H | OCR | as quoted. 27 Oct. 1788 was a Monday (`dates.py`): see flag 2 |
+| 1789 | 50 pages in the *Annales de Chimie* against Keir (Muirhead 1858); first "Eau de Javel" in his laboratory on the quai Javel (WP) | M58 (near p. 385); WP | H | OCR; SEC | not quoted |
+| 1790s to 1822 | later life, one line: friend of Blagden, host at Arcueil; Blagden died in his house on 26 Mar. 1820 (WIL 131, IMG); died 6 Nov. 1822 (WP) | WIL 131; WP | R; H | IMG; SEC | see 6.1 |
+
+Marks: *whole life* in outline (1748 Talloires; Turin; Académie 1780; 1785 conversion; Arcueil; 1822). *Setback:* the Essonnes explosion of 27 Oct. 1788 (GRX: injury of people; the sentence is cut by my read); *change:* from a phlogiston chemist (GRX p. 121: "Priestley, Cavendish, Scheele, Kirwan, Macquer, Fourcroy, Berthollet, Guyton de Morveau, Baumé, Sage, ne pouvaient se décider à renoncer au phlogistique") to the first convert (GRX p. 123); *stakes:* Watt's letter says Berthollet "renounced any lucrative views" (M58 pp. 399-400; D through a later print).
+
+Flags (Berthollet): (1) **1782 volume**: the sentence on "deux airs ... pour former de l'eau" is in the Histoire part of the 1782 volume, printed in 1785; the memoir's reading date (1782?) is not on the page I read; Berthollet's own text, Mém. 1782 p. 602-608, not opened. (2) 27 Oct. 1788 is a Monday; the GRX sentence says "dimanche 27 octobre": **a calendar conflict inside Grimaux**: 26 Oct. 1788 was Sunday. (3) WP gives 1748 in the lead and 1749 in the body for the birth year.
+
+### 6.5 Jean-André DE LUC (1727 to 1817), short sheet (5 to 8 rows)
+
+Sources: WP (SEC); M46 pp. 38-48, 52-60, 70 (OCR).
+
+| Date as printed | Event | Source, page | Type | Label | Quote |
+|---|---|---|---|---|---|
+| 8 Feb. 1727 | Born at Geneva; died 7 Nov. 1817 at Windsor | WP | H | SEC | "8 February 1727 – 7 November 1817" |
+| 1773 | Moves to Britain, reader to Queen Charlotte for 44 years; FRS 1773 | WP | H | SEC | not quoted |
+| 7 Dec. 1783 | De Luc to Watt, from Windsor: "il y a un ensemble de faits, si beaux, si concluans, qui me plaisent tant ... que si votre système n'est pas absolument la vérité, il en est bien près" | M46 p. 38 | D | OCR | quoted (the text layer prints without accents) |
+| 9 Feb. 1784 | De Luc to Watt: Laplace's letter of 28 June 1783; "je ne saurois accuser MM. Lavoisier et La Place de vous avoir copié" | M46 pp. 40-41 | D | OCR | quoted in 3.1 |
+| 1 to 4 Mar. 1784 | De Luc reads Cavendish's paper: "En bref, on expose et prouve votre système, mot pour mot, et on ne dit rien de vous." and "ce qui est tout autrement clair, précis, étonnant, est le mémoire de Mr. Cavendish" | M46 pp. 43-44 | D | OCR | quoted in 3.1 |
+| 12 May 1784 | De Luc to Watt: "La lettre au Dr. Priestley fut lue pendant son séjour ici; et celle du 26. Novembre à moi, ainsi que votre addition, durent être lues Jeudi dernier." | M46 p. 60 | D | OCR | quoted |
+| 27 June 1786 | Watt to De Luc on the wrong dates | M46 p. 70 | D | OCR | see 3.1 |
+
+Marks (De Luc): whole life, setback, change, stakes: **short sheet only; not done as four marks** (the task asks 5 to 8 rows). His only own-word documents are French letters to Watt, 1783-84 (type D), printed in extracts by Muirhead.
+
+### 6.6 Pierre-Simon LAPLACE (1749 to 1827), one line and one tie
+
+Laplace, with Lavoisier, made the experiment of 24 June 1783 ("M. de la Place & moi", MAC Mém. p. 472, IMG); wrote to De Luc on 28 June 1783 that "nous avons répété, ces jours derniers ... l'expérience de Mr. Cavendish" (M46 p. 41, via De Luc); a Blagden letter to Crell names no Laplace; Watt, 17 Apr. 1784, cut from his letter the passage "complimentary to MM. Lavoisier and De La Place, to the former of whom I certainly owe nothing" (M46 p. 56). Life dates 1749 to 1827 (WP, SEC). No four marks (the task).
+
+### 6.7 People that appear only as ties (rows; no life sheets)
+
+| Person | Date and event | Source, page | Class | Type | Label | Quote or status |
+|---|---|---|---|---|---|---|
+| Banks | 21 to 23 Apr. 1784: Banks to Watt on the reading: "Your letter to Dr. Priestley of April 21, 1783, was read to the Royal Society last night." 11 May 1784: "I have delivered to Dr. Blagden, our new Secretary" | M46 pp. 57, 59 | tie (letters; Watt's answers are printed in M46 pp. 57-59 area) | D | OCR | quoted in 3.1 |
+| Banks | 29 Mar. 1784: card to the Fellows for Blagden's election; 19 Aug. 1782: refuses Blagden a post at the Society | WIL 129 (from Weld); JM 303 | tie (Banks and Blagden) | R; H | OCR | see 6.1 |
+| Banks | 2 Mar. 1778 letter from Blagden in America on why Cavendish was left off the Council; Blagden's letters of 1785 to Banks (31 July 1785 on the journey) | JM 303, 429-430 | tie (Banks and Blagden) | H quoting D | OCR | see 6.1 |
+| Kirwan | 13 Dec. 1783 to Watt (quoted in 3.1); the translation of 1788 (4.1, 4.2); Kirwan is the fifth proposer of Watt's certificate, 24 Nov. 1785 | M46 p. 39; GRX p. 124 note 1; EVIDENCE 3300-3308 | tie (letters); use of work (Kirwan's *Essay*, translated by Marie-Anne) | D; H | OCR; REC | Kirwan: "Mr. Lavoisier certainly learned your theory from Dr. Blagden" |
+| Fourcroy | 1787 Méthode with Guyton, Lavoisier, Berthollet; Fourcroy's later judgement: "De 1777 à 1785 ... il était bien véritablement seul dans son opinion" (through GRX p. 121); Watt names him among the French in Paris 1786 | GRX pp. 121, 123; M58 p. 399 | joint work (1787); judgement in print | H quoting R; R | OCR | not a tie with Watt or Cavendish in any document of the time |
+| Guyton de Morveau | 1778 letter from Macquer (GRX p. 122); 1786 visit to Paris, "reparti convaincu" (GRX p. 123); Kirwan notes 1788 | GRX pp. 122-124 | tie (visit, letters) | H quoting D | OCR; IMG (p. 123) | as quoted in 4.1 |
+| Le Roy and Vandermonde | Present on 24 June 1783: "en présence de M. le Roi, de Vandermonde, de plusieurs autres Académiciens" (the spelling "M. le Roi" is the print's, for Le Roy); Vandermonde and Monge's memoir on the matter of heat (Lavoisier's Mém. 1783, p. 536, OCR); the Creusot commission 1787 | MAC p. 472 (IMG); MAC 1783 p. 536; GRX p. 136 | tie (witnesses; joint commission) | D; H | IMG; OCR | quoted in 8.1 and 6.3 |
+| Macquer | 4 Jan. 1778 to Guyton (4.1); named in Histoire 1781 pp. 21-24 for 1776 (the combustion of inflammable air in a bottle, "les Chymistes ... Macquer" in the page text; **the sentence was read and not saved: quote not obtained**) | GRX p. 122; MAC Histoire pp. 21-24 | judgement in print | D; H | OCR | quote not obtained (Histoire) |
+| Boulton | Aug. 1785: Cavendish and Blagden at Soho (JM 429-430; Blagden's Journal, not opened); 1786: Paris with Watt before Berthollet's bleaching demonstration (M58 p. 399); the 1786 Watt letter to Boulton on Pitt | JM 429-430; M58 p. 399 | tie (visit, journey) | H quoting D; R | OCR | see 3.1 and 8.3 |
+
+
+
+## 7. Timeline 1781 to 1789 (every row has a source in the sheets above; "D" document of the time, "R" later recollection, "H" historian; weekdays by `dates.py`)
+
+| Date | Place | Event | Source (sheet) | Type | Label | Status |
+|---|---|---|---|---|---|---|
+| 18 Apr. 1781 (Wed.) | Birmingham | Warltire writes to Priestley on firing inflammable air with common air in a closed copper flask | PX81 pp. *395-*397 (5.1) | D | IMG | quoted |
+| spring 1781 | Birmingham | Priestley adds the letter to his volume as an Appendix and a note ("a mere random experiment") | PX81 pp. *397-*398 (5.1) | D | IMG | quoted |
+| summer 1781 | London | Cavendish's experiments on exploding inflammable air with common air and with dephlogisticated air, mentioned by him to Priestley (his words of 1784) | THO (2.1) | D | OCR | quoted; date from Cavendish alone |
+| winter 1781 to 1782 | Paris | Lavoisier with Gingembre burns inflammable air in a bottle; no acid, no weighed water | MAC pp. 470-471 (4.1) | D | OCR | quoted |
+| 16 Jan. 1783 (Thu.) | London | Cavendish's "New Eudiometer" read | THO (2.1) | D | OCR | heading only |
+| 23 Dec. 1782 | London | Blagden's diary notes Cavendish's idea that dephlogisticated air is only water deprived of phlogiston | JM 304 (6.1, 2.1) | H quoting D | OCR | diary not opened |
+| 26 Apr. 1783 (Sat.) | Birmingham | Watt's letter to Priestley (first paper on water); Priestley shows it in London and gives it to Banks; Watt withholds the reading | M46 pp. 52, 57, 63-64, 70 (3.1) | D | OCR | quoted |
+| 28 Apr. 1783 | London | Lord Charles Cavendish dies | JM (2.1; ch05) | H | OCR | |
+| spring 1783 | London | Cavendish tells Blagden and other Fellows his results (Blagden to Crell, 1786) | M46 p. 71 (6.1) | D | IMG | quoted |
+| 7 June 1783 (Sat.) | Paris | Blagden dines with Lavoisier, who shows him experiments (Blagden's travel diary, Yale, through JM) | JM 304 (6.1) | H quoting D | OCR | diary not opened |
+| **24 June 1783 (Tue.)** | **Paris, Arsenal** | **Lavoisier and Laplace burn the two airs in the presence of Le Roy, Vandermonde, other Académiciens and Blagden** | MAC p. 472 (4.1, 8.1) | D | IMG | quoted |
+| 28 June 1783 (Sat.) | Paris | Laplace to De Luc: "nous avons répété ... l'expérience de Mr. Cavendish" (letter known through De Luc, 9 Feb. 1784) | M46 p. 41 (3.1) | D (quoted by a third party) | OCR | Laplace's own letter not found |
+| 7 May to 13 Nov. 1783 | Birmingham | Watt's experiments, dates given to Blagden on 27 May 1784 | M46 p. 64 (3.1) | D | OCR | quoted |
+| Saint-Martin 1783 (the saint's day, 11 Nov. 1783, was a Tuesday) | Paris | Lavoisier reads the memoir "l'Eau n'est point une substance simple" | MAC p. 468 footnote (4.1) | D | IMG | day of session not found |
+| 26 Nov. 1783 | Birmingham | Watt's letter to De Luc ("Thoughts on the Constituent Parts of Water") | M46 p. 70 (3.1) | D | OCR | quoted |
+| 1, 13, 30 Dec. 1783 | | Watt to Kirwan; Kirwan to Watt ("learned your theory from Dr. Blagden"); Watt to De Luc | M46 pp. 36-40 (3.1) | D | OCR | quoted |
+| winter 1783 to 1784 | Paris | Lavoisier and Meusnier decompose water in a heated tube | MAC pp. 468, 23-24 (6.2) | D | IMG; OCR | |
+| 15 Jan. 1784 (Thu.) | London | Cavendish's "Experiments on Air" read | THO (2.1) | D | OCR | heading quoted |
+| 9 Feb. 1784 | Windsor | De Luc to Watt (Laplace's letter) | M46 pp. 40-41 (6.5) | D | OCR | quoted |
+| 1 to 4 Mar. 1784 | Windsor | De Luc reads Cavendish's paper: "on expose et prouve votre système, mot pour mot, et on ne dit rien de vous" | M46 pp. 42-47 (3.1) | D | OCR | quoted |
+| 6 Mar. 1784 | Birmingham | Watt to De Luc: "je me sens un peu blessé"; "I suspect something" | M46 pp. 47-49 (3.1) | D | OCR | quoted |
+| 11 Apr. 1784 (Sun.) | | Easter Sunday; Meusnier reads at the Easter public session (the day of the session: not found) | MAC p. 468 (4.1) | D | IMG | day not found |
+| 22 Apr. 1784 (Thu.) | London | Watt's letter to Priestley (26 Apr. 1783) read at the Royal Society | M46 pp. 57, 70 (3.1) | D | OCR | quoted |
+| 28 Apr. 1784 | | Watt's patent of 28 Apr. 1784 (enrolled 25 Aug.) | ch04 Part B (MUI) | D | OCR (ch04) | not repeated |
+| 29 Apr. 1784 (Thu.) | London | Watt's letter to De Luc read | M46 p. 70 (3.1) | D | OCR | quoted |
+| 5 May 1784 (Wed.) | London | Blagden elected Secretary of the Royal Society | WIL 129; DNB (6.1) | R; H | OCR; SEC | |
+| 6 May 1784 (Thu.) | London | Postscript to Watt's letter read | M46 p. 59 (3.1) | D | OCR | quoted |
+| 15 May 1784 (Sat.) | Birmingham | Watt to Fry: "pirated" | M46 p. 61 (3.1) | D | OCR | quoted |
+| 25 and 27 May 1784 | | Blagden to Watt; Watt to Blagden on printing | M46 pp. 62-65 (3.1) | D | OCR | quoted |
+| 9 and 11 Aug. 1784 | | Blagden to Watt; Watt's reply | M46 pp. 68-69 (3.1) | D | OCR | quoted |
+| 1784 (printed) | London | Phil. Trans. 74 prints Cavendish (p. 119) and Watt; Cavendish's text names Watt ("lately read") | THO pp. 173-174 (2.1) | D | OCR | quoted |
+| Feb. 1785 | Paris | Lavoisier's large experiment on water (the task's row) | | | | **not found in the sources read** (GRX, MAC 1784, 1785 searched by text) |
+| 1785 | Paris | Berthollet announces his conversion "le 6 août 1785" (Saturday) | GRX p. 123 (6.4) | H | IMG | Académie register not found |
+| Aug. 1785 | Birmingham | Cavendish (and Blagden) visit Watt and Boulton; no document on water | WIL 162; JM 429-430 (8.3) | R; H | IMG; OCR | |
+| 21 Oct. 1785 (Fri.) | London | Watt: "Dined at Mr. Cavendish's, topic Hugenian telescope" | M58 p. 386 (8.4) | D | IMG | quoted |
+| 4 Nov. 1785 (Fri.) | Paris | GRX's date for Lavoisier's reading of the water memoir (conflicts with the footnote of 1783) | GRX p. 123 (4.1) | H | IMG | flag |
+| 24 Nov. 1785 | London | Watt elected FRS; certificate EC/1785/10 (Cavendish third, Blagden fourth) | EVIDENCE 3300-3308 (step 5) | D | REC | not repeated |
+| 1786 | Paris | Watt and Boulton in Paris; Berthollet's bleaching shown | M58 pp. 397-400 (3.1) | R | OCR | no month |
+| 1787 | Paris | *Méthode de nomenclature chimique* (Guyton, Lavoisier, Berthollet, Fourcroy) | GRX p. 123 (4.1) | H | IMG | |
+| 24 Sept. 1787 | Le Creusot | Monge, Vandermonde, Berthollet, Lavoisier arrive | GRX p. 136 (6.3) | H | OCR | |
+| 26 and 27 Oct. 1788 | Essonnes | Chlorate powder trial; Lavoisier, Berthollet, Marie-Anne | GRX (6.4) | H | OCR | GRX writes "dimanche 27 octobre"; 27 Oct. 1788 was a Monday: flag |
+| Jan. to Mar. 1789 | Paris | *Traité élémentaire de chimie* printed (2,000 copies), shown to the king in February, on sale in March | GRX p. 124 note 3 (4.1) | H | OCR | |
+
+(The Saint-Martin row: the day of the Académie's session is not known; no weekday is claimed for it. Rows with no "Status" entry hold what the cited sheet holds.)
+
+## 8. Tie events
+
+Class check rule: tie, judgement in print, or use of work (BRIEF-common.md). A citation is never a tie. Quote status: IMG compared with the page image; OCR text layer; REC catalogue record; SEC secondary source; "not obtained".
+
+### 8.1 Blagden and Lavoisier, Paris, June 1783 (tie, both sides in documents)
+
+- **Act:** Blagden in Paris: 7 June 1783 dinner with Lavoisier (JM 304, from Blagden's diary, not opened); 24 June 1783 experiment at the Arsenal (type D, both sides).
+- **Lavoisier's print (type D, IMG, MAC p. 472, leaf 630):** "Ce fut le 24 Juin 1783 que nous fimes cette expérience, M. de la Place & moi, en présence de M. le Roi, de Vandermonde, de plusieurs autres Académiciens, & de M. Blagden, aujourd'hui Secrétaire de la Société royale de Londres; ce dernier nous apprit que M. Cavendish avoit déjà essayé, à Londres, de brûler de l'air inflammable dans des vaisseaux fermés, & qu'il avoit obtenu une quantité d'eau très-sensible." Translation by the agent: "It was on 24 June 1783 that we made this experiment, M. de la Place and I, in the presence of M. Le Roy, of Vandermonde, of several other Académiciens and of M. Blagden, now Secretary of the Royal Society of London; the latter told us that M. Cavendish had already tried, in London, to burn inflammable air in closed vessels, and that he had obtained a very noticeable quantity of water." The print is of 1784, after 5 May 1784 ("aujourd'hui Secrétaire").
+- **Same volume, p. 478 (IMG):** Blagden "une connaissance très-exacte des expériences faites par M. Priestley, sur la revivification des chaux métalliques dans l'air inflammable" (translation by the agent: "a very exact knowledge of the experiments made by Mr. Priestley on the revival of metallic calces in inflammable air"). Class: tie (information given in person); Priestley not present.
+- **Blagden's own account (type D, IMG, M46 pp. 71-73, translation of Crell's *Chemische Annalen*, 1786, pp. 58-61, by the editor):** "I was the principal instrument through which the first news of the discovery that had been already made was communicated to Mr. Lavoisier"; "Mr. Lavoisier cannot be convicted of having advanced any thing contrary to truth; but it can still less be denied, that he concealed a part of the truth. For he should have acknowledged that I had, some days before, apprized him of Mr. Cavendish's experiments; instead of which, the expression 'il nous apprit,' gives rise to the idea that I had not informed him earlier than that very day." Blagden adds that he told Lavoisier of "Messrs. Cavendish and Watt's conclusions" and that Lavoisier's party "had already heard something of these experiments; and, particularly, that Dr. Priestley had repeated them" and "felt convinced that it did not come near to the weight of the two species of air employed".
+- **Competing accounts:** (a) Lavoisier: Blagden spoke on the day, and names Cavendish only. (b) Blagden: "some days before"; Cavendish and Watt; and Lavoisier then expected "a sort of acid". (c) Kirwan to Watt, 13 Dec. 1783: "explained the whole minutely to Mr. Lavoisier last July" (editor: "A mistake of Mr. Kirwan's for June"). (d) Laplace to De Luc, 28 June 1783, through De Luc: the experiment of "Mr. Cavendish" repeated "devant Mr. Blagden". **No document of June 1783 gives the day Blagden spoke.** Lavoisier's own paragraph puts Cavendish before Watt; Watt's name is not in Lavoisier's print.
+- **Quote status:** IMG for Lavoisier (pp. 472, 478) and for Blagden (M46 pp. 71, 73); OCR for the rest.
+
+### 8.2 Blagden and Watt, May to Aug. 1784 (tie, letters in both directions)
+
+25 May 1784 Blagden to Watt: "The Committee of Papers have ordered your two letters and postscript, on the production of air from water, to be printed; subject to your judgment, as to the best form under which they can appear." 27 May 1784 Watt to Blagden (leave out the Priestley letter; "mark" the repeated passages). 9 Aug. 1784 Blagden: "Your paper is now going to be printed. I have marked off the similar parts"; 11 Aug. Watt: "I am satisfied that you would mark off with propriety the passages". (M46 pp. 62-69, type D, OCR.) Class: tie (editor and author). Watt's belief that Blagden carried his theory to Lavoisier (15 May 1784 to Fry) did not stop the exchange. No letter of Watt to Blagden before 25 May 1784 is printed.
+
+### 8.3 Cavendish and Watt, Birmingham, Aug. 1785 (tie, one side in documents; no document on the water question)
+
+Cavendish's MS journal, as Wilson prints it (WIL p. 162, IMG, leaf 186): "At Birmingham we were informed by Dr. Withering and Mr. Watt ..." (the dots are Wilson's); "Mr. Watt mentioned, that having found that some steam is condensed in the cylinder ..."; "Mr. Watt thinks to have ascertained by experiment, that the less heat water is converted into steam with, the more latent heat it requires to assume the elastic form". Wilson's own sentences: "The meeting was a friendly one, and much intercourse must have occurred between the philosophers" (**an inference of Wilson**) and "No allusion is made to any difference having occurred between the parties who met in August 1785, for the first time after their rivalry in 1784". Watt's side (pocket-book, letter): **not found** (Birmingham Archives MS 3219 not found). The subjects named in the journal: the steam engine, latent heat. **No document puts water on the table.** Blagden travelled with Cavendish (JM 429-430). This is a valid "no document on the water question".
+
+### 8.4 Watt at Cavendish's, London, 21 Oct. 1785 (tie)
+
+M58 p. 386 (leaf 419, IMG), Watt's pocket-book: "Dined at Mr. Cavendish's, topic Hugenian telescope." Friday. The page prints "Hugenian". One entry; no other guest named in the quote. Watt FRS follows on 24 Nov. 1785 (34 days later, `dates.py`).
+
+### 8.5 The certificate of 24 Nov. 1785 (joint act: signing)
+
+EC/1785/10 as recorded in step 5 (EVIDENCE 3300-3308): proposers "J Smeaton; Joseph Priestley; H Cavendish; C Blagden; Rd Kirwan; ..." with "from our personal knowledge". Label REC (catalogue transcript; the record not opened again). Class: tie (a joint act by five Fellows who also appear in this chapter's dispute).
+
+### 8.6 Watt, Kirwan: letters Dec. 1783 (tie, both directions)
+
+Watt 1 Dec. 1783: "Mr. Lavoisier has read a memoir, opening a theory very similar to mine ... I cannot help suspecting he has heard of the theory I ventured to form on that subject, as I know that some notice of it was sent to France." Kirwan 13 Dec. 1783: "Mr. Lavoisier certainly learned your theory from Dr. Blagden, who first had it from Mr. Cavendish, and afterwards from your letter to Dr. Priestley, which he heard read ... This he authorized me to tell you." Watt 30 Dec. 1783: "You see from the above, that it is possible for a philosopher to be disingenuous." (M46 pp. 37-40, OCR.) "He authorized me" is Kirwan's report of Blagden; Blagden's own text (8.1) names Cavendish and Watt.
+
+### 8.7 Watt and De Luc, Dec. 1783 to Mar. 1784 and later (tie, both directions; Cavendish's paper through De Luc)
+
+De Luc to Watt 7 Dec. 1783, 9 Feb., 1 to 4 Mar., 4 Apr., 12 May 1784; Watt to De Luc 26 Nov., 30 Dec. 1783, 22 Feb., 6 Mar., 12 Apr. 1784, 27 June 1786 (M46 pp. 38-70, OCR). De Luc, 1 Mar. 1784: "En bref, on expose et prouve votre système, mot pour mot, et on ne dit rien de vous." Cavendish's note, through De Luc: "Saw Mr. Planta yesterday ... no objection to his lending the paper to Mr. de Luc". Watt, 6 Mar. 1784: "I suspect something."
+
+### 8.8 Warltire, Priestley, Cavendish, 1781 (tie; both sides in print)
+
+Warltire to Priestley, "Birmingham, 18th April, 1781" (PX81 p. *395, IMG): "being encouraged by you, I procured a copper ball, or flask". Priestley's note (p. *397, IMG): "Dr. Withering and myself were present when the mixture ... was fired repeatedly in the close copper vessel". Cavendish (THO p. 165-166, OCR): "it did not succeed with me", "an experiment of Mr. Warltire's". Cavendish's 1784 text: "were mentioned by me to Dr Priestley". The 1781 letter is the earliest dated document in the chapter; it contains no word on water forming. Class: tie Warltire-Priestley (letter and presence); Cavendish on Warltire: judgement in print and a repetition (use of work).
+
+### 8.9 Cavendish and Priestley, 1781 to 1783 (tie, told in person or by letter)
+
+Cavendish, 1784: the experiments "were mentioned by me to Dr Priestley, who in consequence of it made some experiments of the same kind, as he relates in a paper printed in the preceding volume of the Transactions" (THO, OCR). Priestley, Phil. Trans. 73 (1783), through Thorpe p. 44: "I now gave particular attention to an experiment of Mr. Cavendish's concerning the reconversion of air into water" (SEC; the paper not opened). Competing account: none found.
+
+### 8.10 Watt and Priestley, 26 Apr. 1783 and Apr. 1784 (tie)
+
+See 5.1 and 3.1: the letter of 26 Apr. 1783; Priestley shows it to Fellows and gives it to Banks; Watt, 27 May 1784: "Which letter Dr. Priestley received at London; and, after shewing it to several members of the Royal Society, he delivered it to Sir Joseph Banks" (OCR). Priestley in London on 22 Apr. 1784 (Banks, 23 Apr.).
+
+### 8.11 Lavoisier and Laplace, 24 June 1783 and the memoir on heat (tie, joint work)
+
+MAC p. 472 (8.1, IMG: "M. de la Place & moi"); Black to Watt, 28 May 1784, received "Lavoisier's and De La Place's Memoir" (M46 p. 66, OCR; the editor's note dates the memoir "18th June, 1783" and prints "Mémoires de l'Académie for 1780"; the two dates were not checked against the Académie volume). Laplace's one line (6.6): legacy of 100 pounds in Blagden's will (WIL 134).
+
+### 8.12 Lavoisier and Meusnier, winter 1783 to 1784 (tie, joint work, in Lavoisier's own print)
+
+MAC p. 468 footnote (IMG): "Ce Mémoire a été lû à la Rentrée publique de la Saint-Martin 1783; depuis on y a fait quelques additions relatives au travail fait en commun avec M. Meusnier, sur le même objet." Translation by the agent: "This memoir was read at the public session after Saint-Martin 1783; since then some additions were made, concerning the work done in common with M. Meusnier on the same subject." Histoire 1781 p. 23 (OCR): they let water fall drop by drop into an iron tube kept red-hot. The "21 Feb. 1784" of the task: **not found**.
+
+### 8.13 Lavoisier and Monge, 1783 (judgement in print, with a dispute on the date; not a tie)
+
+Histoire 1781 pp. 21-22 (OCR): Monge "alors à Mézières" made "la même expérience plus en grand"; Blagden to Crell (IMG, 8.1): Monge's experiments were "really not made until pretty long, I believe at least two months, later than Mr. Lavoisier's own, and were undertaken on receiving information of them". Class: Lavoisier's side names Monge in print (judgement in print); Monge's own text on the experiment was not opened.
+
+### 8.14 Lavoisier and Berthollet (tie, joint work in the 1780s)
+
+Nomenclature 1787; Le Creusot 24 Sept. 1787; Essonnes 26 Oct. 1788 ("accompagné de Berthollet et de Mme Lavoisier", GRX); Dec. 1783 balloon commission (GRX, text line 6246). Berthollet's own sentence on water in the Académie's account of his 1782 memoir (6.4, with the print-date caveat). Berthollet's conversion: GRX p. 123 (IMG), the Académie register not found. All OCR except p. 123 (IMG).
+
+### 8.15 Watt and Berthollet, Paris 1786 (tie)
+
+M58 p. 399 (OCR): Berthollet "exhibited the process in the presence of a number of spectators, among whom were Mr. Watt and Mr. Boulton"; Watt to Macgregor, 27 Apr. 1787: "he is a man of science ... an excellent chemist". Muirhead (1858, R) gives no month. Watt's meeting with Lavoisier in Paris: only a list of names in the same book ("Lavoisier, La Place, Monge, Berthollet, ..."): a tie with Lavoisier is not shown by a document of the time (see "no tie found").
+
+### 8.16 Cavendish and Blagden, 1782 to 1789 (tie, employment)
+
+28 Nov. 1782 first diary entry (JM 304); 1783 spring: Blagden tells the story in his letter (IMG); 1784 to 1785: same street (JM 307); July to Aug. 1785 journey (JM 429-430; WIL 162); 1789 break (JM 308-309). Wilson 128 (IMG): "Blagden was in Plymouth up to 1782 ... he had not then become Cavendish's assistant."
+
+### 8.17 Watt and Banks, Apr. to May 1784 (tie, letters)
+
+Banks to Watt 23 Apr. 1784 ("Your letter to Dr. Priestley of April 21, 1783, was read to the Royal Society last night"); 11 May 1784 ("Both appeared to meet with great approbation from large meetings of Fellows"; "I have delivered to Dr. Blagden, our new Secretary"); Banks called on Watt in London in March 1784 (De Luc, 4 Apr. 1784). M46 pp. 49-59, OCR.
+
+### 8.18 Lavoisier and Cavendish, 1783 to 1784 (judgement in print in both directions; not a tie)
+
+Lavoisier, MAC p. 472 (IMG): "M. Cavendish avoit déjà essayé" (credit, through Blagden). Cavendish, THO (OCR): "so far was M. Lavoisier from thinking any such opinion warranted, that, till he was prevailed on to repeat the experiment himself, he found some difficulty in believing that nearly the whole of the two airs could be converted into water." Neither answers the other; no letter between them found.
+
+### 8.19 Cavendish and Watt, 1783 to 1784 (no tie before Aug. 1785; step 5 stands)
+
+No letter between them in M46 or in Wilson. Cavendish names Watt in print (THO pp. 173-174: "As Mr. Watt, in a paper lately read before this Society ..."). Watt names Cavendish in private letters (15 May 1784 to Fry: "without making the least mention of me"). **Date point:** Watt's paper was read on 29 Apr. 1784; the passage "lately read" was therefore written after that day; Watt's complaint of 15 May 1784 is 16 days later; the text of the paper as read on 15 Jan. 1784 is not on the page. Whether Cavendish's passage existed on 15 May 1784 is **not known**. Class: Cavendish on Watt, judgement in print; Watt on Cavendish, private judgement. Not a tie.
+
+### 8.20 Lavoisier and Kirwan, 1788 (use of work)
+
+The *Essai sur le phlogistique* translated by Marie-Anne with notes by Guyton, Lavoisier, Laplace, Monge, Berthollet and Fourcroy (GRX p. 124 note 1). Kirwan to Watt, 13 Dec. 1783, accuses Lavoisier through Blagden (8.6).
+
+### No tie found (searched in the sources read)
+
+Watt and Lavoisier (no letter, no meeting dated: only Watt's accusation, 15 May 1784, and Muirhead's names of 1786); Watt and Laplace; Cavendish and Laplace; Cavendish and Lavoisier in person; Cavendish and Berthollet; Cavendish and Monge; Priestley and Lavoisier 1781 to 1790 (Priestley's 1795 "against Mr. Lavoisier", PMEM p. 115, is a judgement); Priestley and Cavendish letters 1781 to 1783 (only the two printed statements); Watt and Meusnier; Banks and Lavoisier; the "club" tie of Cavendish and Banks (JM: Club 1773 to 1775 for Blagden; Cavendish and Banks not searched in this task).
+
+
+
+## 9. Ledger rows (prefix L-V6-)
+
+Editions: WIL = `https://archive.org/details/b28037108` (leaf = page + 24); M46 = `https://archive.org/details/correspondenceof00wattrich` (leaf = page + 142); M58 = `https://archive.org/details/lifejameswattwi01muirgoog` (leaf = page + 33); MAC = `https://archive.org/details/histoiredelacad81hist` (Mémoires leaf = page + 158); GRX = `https://archive.org/details/b3377965x`; THO = `https://archive.org/details/scientificpaper00cavegoog`; PX81 = `https://archive.org/details/bim_eighteenth-century_experiments-and-observat_priestley-joseph-lld_1781_0` (leaf = page + 29); JM = `https://mprl-series.mpg.de/media/studies/7/Studies7.pdf` (printed page = PDF page minus 10).
+
+### L-V6-1
+- claim: On 24 June 1783 Lavoisier and Laplace burned inflammable air and vital air at the Arsenal in front of Le Roy, Vandermonde, other Académiciens and Blagden.
+- class: act; date; tie
+- source: Lavoisier, "Mémoire dans lequel on a pour objet de prouver que l'eau n'est point une substance simple", *Mémoires de l'Académie royale des sciences, année 1781* (Paris, 1784), p. 472.
+- type: D
+- quote: "Ce fut le 24 Juin 1783 que nous fimes cette expérience, M. de la Place & moi, en présence de M. le Roi, de Vandermonde, de plusieurs autres Académiciens, & de M. Blagden, aujourd'hui Secrétaire de la Société royale de Londres"
+- translation: "It was on 24 June 1783 that we made this experiment, M. de la Place and I, in the presence of M. Le Roy, of Vandermonde, of several other Académiciens and of M. Blagden, now Secretary of the Royal Society of London" (translation by the agent)
+- edition opened: MAC leaf 630; IMG
+- note: The volume is of 1784 and the phrase "aujourd'hui Secrétaire" is after 5 May 1784. "M. de la Place" is Laplace. 24 June 1783 was a Tuesday.
+
+### L-V6-2
+- claim: Blagden told Lavoisier of Cavendish's result before or on 24 June 1783; the day Blagden spoke is not in a document of June 1783.
+- class: tie; date
+- source: same p. 472 (Lavoisier: "ce dernier nous apprit"); Blagden to Crell, in Crell, *Chemische Annalen* (Helmstädt, 1786), pp. 58-61, English in Muirhead (ed.), *Correspondence of the late James Watt* (London, 1846), pp. 71-73.
+- type: D (both)
+- quote: Lavoisier: "ce dernier nous apprit que M. Cavendish avoit déjà essayé, à Londres, de brûler de l'air inflammable dans des vaisseaux fermés". Blagden: "he should have acknowledged that I had, some days before, apprized him of Mr. Cavendish's experiments; instead of which, the expression 'il nous apprit,' gives rise to the idea that I had not informed him earlier than that very day."
+- translation: Lavoisier (translation by the agent): "the latter told us that M. Cavendish had already tried, in London, to burn inflammable air in closed vessels"; Blagden: translation of the editor (Muirhead 1846).
+- edition opened: MAC leaf 630 (IMG); M46 leaf 213 for p. 71 and leaf 215 for p. 73 (IMG)
+- note: Kirwan (13 Dec. 1783, M46 p. 39) writes "last July"; the editor corrects to June. The Blagden text is a translation from German of a letter not dated; the German original was not opened.
+
+### L-V6-3
+- claim: Lavoisier's account of 24 June 1783 names Cavendish and does not name Watt.
+- class: content of a paper
+- source: MAC p. 472 (compared with the image); text layer of the whole volume searched for "Watt" and "Wat".
+- type: D
+- quote: quote not obtained for an absent word; the search of the whole text layer of the volume (Histoire and Mémoires) finds no "Watt" and no "Wat" (label OCR)
+- translation: none
+- edition opened: MAC; OCR for the search; IMG for pp. 472, 478
+- note: A search of a text layer does not prove an absence on a page that the layer misreads (long s); the check covered only the spellings "Watt" and "Wat" followed by a non-letter. The volume was printed in 1784; the date on which the sheet with p. 472 was set is not known.
+
+### L-V6-4
+- claim: Blagden gave Lavoisier "une connaissance très-exacte" of Priestley's experiments on the revival of metallic calces in inflammable air.
+- class: tie; content of a paper
+- source: MAC p. 478.
+- type: D
+- quote: "une connaissance très-exacte des expériences faites par M. Priestley, sur la revivification des chaux métalliques dans l'air inflammable"
+- translation: "a very exact knowledge of the experiments made by Mr. Priestley on the revival of metallic calces in inflammable air" (translation by the agent)
+- edition opened: MAC leaf 636; IMG
+- note: none.
+
+### L-V6-5
+- claim: Lavoisier dates the reading of his water memoir to the Saint-Martin session of 1783 and says that additions on the work with Meusnier were made later.
+- class: date; act
+- source: MAC p. 468 footnote.
+- type: D
+- quote: "Ce Mémoire a été lû à la Rentrée publique de la Saint-Martin 1783; depuis on y a fait quelques additions relatives au travail fait en commun avec M. Meusnier, sur le même objet."
+- translation: "This memoir was read at the public session after Saint-Martin 1783; since then some additions were made, concerning the work done in common with M. Meusnier on the same subject." (translation by the agent)
+- edition opened: MAC leaf 626; IMG
+- note: Grimaux p. 123 (IMG) gives "le 4 novembre 1785" for the reading of the memoir (type H). The document of the time is the footnote. The day of the session in 1783 is not found.
+
+### L-V6-6
+- claim: Grimaux dates Berthollet's conversion to 6 Aug. 1785 (a Saturday).
+- class: date; act
+- source: Grimaux, *Lavoisier 1743-1794* (Paris, 1888), p. 123.
+- type: H
+- quote: "Il annonça sa conversion à l'Académie le 6 août 1785."
+- translation: "He announced his conversion to the Académie on 6 August 1785." (translation by the agent)
+- edition opened: GRX leaf 155; IMG
+- note: The Académie's register for that day was not searched (the task excludes it). Berthollet's 1782 Histoire already says "il est vraisemblable que ces deux airs se combinent pour former de l'eau" (6.4; volume printed 1785).
+
+### L-V6-7
+- claim: Watt wrote his first paper on water and dephlogisticated air to Priestley on 26 April 1783; it was read at the Royal Society on 22 April 1784.
+- class: date; act
+- source: Muirhead (ed.), *Correspondence* (1846), p. 70 note and pp. 57, 63-64.
+- type: D (editor's note on letters); H for the editor
+- quote: "That letter to Dr. Priestley, written and dated 26th April 1783, was read at the Royal Society 22d April 1784."
+- translation: none (English)
+- edition opened: M46 leaf 212 (p. 70); OCR
+- note: Banks (23 Apr. 1784) writes "April 21, 1783" (M46 p. 57); the figure is not corrected here.
+
+### L-V6-8
+- claim: Watt accused Blagden and Lavoisier of taking his idea, and Cavendish of using it without mention of him, in a letter of 15 May 1784.
+- class: motive; tie
+- source: Watt to Fry, 15 May 1784, M46 p. 61.
+- type: D
+- quote: "But I have had the honour, like other great men, to have had my ideas pirated. Soon after I wrote my first paper on the subject, Dr. Blagden explained my theory to M. Lavoisier at Paris; and soon after that, M. Lavoisier invented it himself, and read a paper on the subject to the Royal Academy of Sciences. Since that, Mr. Cavendish has read a paper to the Royal Society on the same idea, without making the least mention of me."
+- translation: none (English)
+- edition opened: M46 leaf 203 (p. 61); OCR
+- note: The accusation is Watt's, in a private letter. Cavendish's printed text names Watt (THO pp. 173-174), and that passage was written after 29 Apr. 1784 (8.19).
+
+### L-V6-9
+- claim: Kirwan told Watt that Lavoisier learned Watt's theory from Blagden.
+- class: tie; motive
+- source: Kirwan to Watt, 13 Dec. 1783, M46 p. 39.
+- type: D
+- quote: "Mr. Lavoisier certainly learned your theory from Dr. Blagden, who first had it from Mr. Cavendish, and afterwards from your letter to Dr. Priestley, which he heard read, and explained the whole minutely to Mr. Lavoisier last July. This he authorized me to tell you."
+- translation: none
+- edition opened: M46 leaf 181 (p. 39); OCR
+- note: The editor writes "A mistake of Mr. Kirwan's for June". Blagden's own letter (L-V6-2) says "Cavendish's experiments" and "Messrs. Cavendish and Watt's conclusions".
+
+### L-V6-10
+- claim: De Luc judged that Cavendish's paper set out Watt's system "mot pour mot".
+- class: judgement in print (private letter)
+- source: De Luc to Watt, 1 Mar. 1784, M46 p. 43.
+- type: D
+- quote: "En bref, on expose et prouve votre système, mot pour mot, et on ne dit rien de vous."
+- translation: "In short, your system is set out and proved, word for word, and nothing is said of you." (translation by the agent)
+- edition opened: M46 leaf 185 (p. 43); OCR (accents lost in the text layer)
+- note: A judgement of De Luc, not a measured comparison.
+
+### L-V6-11
+- claim: Laplace wrote to De Luc on 28 June 1783 that he and Lavoisier had repeated Cavendish's experiment in front of Blagden.
+- class: act; tie
+- source: De Luc to Watt, 9 Feb. 1784, M46 p. 41, quoting Laplace's letter.
+- type: D (quoted by a third party)
+- quote: "nous avons repete, ces jours derniers, Mr. Lavoisier et moi, devant Mr. Blagden et plusieurs autres personnes, l'experience de Mr. Cavendish sur la conversion en eau des airs dephlogistique et inflammable, par leur combustion"
+- translation: "we repeated, these last days, Mr. Lavoisier and I, in front of Mr. Blagden and several other persons, the experiment of Mr. Cavendish on the conversion into water of the dephlogisticated and inflammable airs by their combustion" (translation by the agent)
+- edition opened: M46 leaf 183 (p. 41); OCR
+- note: Laplace's own letter was not found. The quote is in De Luc's letter, in French.
+
+### L-V6-12
+- claim: Cavendish wrote that his experiments were made in summer 1781 and told to Priestley, and that a friend told Lavoisier in the summer of 1783.
+- class: date; tie
+- source: Cavendish, "Experiments on Air", *Phil. Trans.* 74 (1784), in Thorpe (ed.), *Scientific Papers of the Honourable Henry Cavendish*, vol. 2 (1921).
+- type: D (Cavendish's words, printed 1784; the edition of 1921 is H)
+- quote: "were made in the summer of the year 1781, and were mentioned by me to Dr Priestley" and "During the last summer also, a friend of mine gave some account of them to M. Lavoisier"
+- translation: none
+- edition opened: THO text layer, same paragraph at three places; OCR
+- note: The Phil. Trans. page number was not fixed; the paper is headed "Read January 15. 1784". The friend is not named (Blagden is Wilson's and Blagden's own account).
+
+### L-V6-13
+- claim: Cavendish names Watt in the printed paper and agrees to the facts, not to the "latent heat".
+- class: judgement in print; content of a paper
+- source: THO, p. 173-174.
+- type: D
+- quote: "As Mr. Watt, in a paper lately read before this Society, supposes water to consist of dephlogisticated air and phlogiston deprived of part of their latent heat, whereas I take no notice of the latter circumstance, it may be proper to mention in a few words the reason of this apparent difference between us."
+- translation: none
+- edition opened: THO; OCR (header "174 Mr. CAVENDISH'S" seen)
+- note: "lately read" points to a text written after 29 Apr. 1784 (Watt's reading), not after 15 Jan. 1784.
+
+### L-V6-14
+- claim: Cavendish visited Watt at Birmingham in Aug. 1785.
+- class: tie
+- source: Wilson, *The Life of the Honourable Henry Cavendish* (London, 1851), p. 162, quoting Cavendish's MS journal.
+- type: R (Wilson, 1851; the journal not opened)
+- quote: "The only fact, indeed, which I have found in the diaries of those journeys, which may be said to have an interest in reference to Cavendish's personality, is a visit which, in 1785, he paid to his great rival, Watt, at Birmingham."
+- translation: none
+- edition opened: WIL leaf 186; IMG
+- note: "much intercourse must have occurred" is Wilson's inference; the journal quotes are on the steam engine and latent heat. No document on the water question.
+
+### L-V6-15
+- claim: Watt dined at Cavendish's on 21 Oct. 1785.
+- class: tie; date
+- source: Watt's pocket-book, printed in Muirhead, *Life of James Watt*, 2nd ed. (1858), p. 386.
+- type: D (printed in a book of 1858)
+- quote: "Dined at Mr. Cavendish's, topic Hugenian telescope."
+- translation: none
+- edition opened: M58 leaf 419; IMG
+- note: The pocket-book was not opened. 21 Oct. 1785 was a Friday.
+
+### L-V6-16
+- claim: Cavendish signed third, Blagden fourth, on Watt's certificate of 24 Nov. 1785.
+- class: tie; date
+- source: Royal Society, certificate EC/1785/10, as recorded in step 5 (EVIDENCE lines 3300-3308).
+- type: D (catalogue transcript)
+- quote: "J Smeaton; Joseph Priestley; H Cavendish; C Blagden; Rd Kirwan" (catalogue transcript)
+- translation: none
+- edition opened: catalogue record of step 5; REC
+- note: Not opened again in this task.
+
+### L-V6-17
+- claim: Warltire wrote to Priestley on 18 April 1781 about firing inflammable air in a closed copper flask; Priestley printed it as an Appendix.
+- class: act; date; content of a paper
+- source: Priestley, *Experiments and Observations*, vol. 2 (Birmingham, 1781), pp. *395-*398.
+- type: D
+- quote: "Birmingham, 18th April, 1781." and "being encouraged by you, I procured a copper ball, or flask, which holds three wine pints"
+- translation: none
+- edition opened: PX81 leaves 424-427; IMG
+- note: The letter has no word on water forming; it describes a loss of weight and a "dewy" glass.
+
+### L-V6-18
+- claim: Cavendish did not obtain Warltire's loss of weight.
+- class: content of a paper
+- source: THO pp. 165-166.
+- type: D
+- quote: "it did not succeed with me; for though the vessel I used held more than Mr. Warltire's, namely, 24,000 grains of water ... I could never perceive a loss of weight of more than one-fifth of a grain"
+- translation: none
+- edition opened: THO; OCR
+- note: An editor's note says Priestley "has since found the experiment not to succeed".
+
+### L-V6-19
+- claim: Lavoisier and Gingembre burned inflammable air in a bottle in the winter of 1781 to 1782 and found no acid and no precipitate in lime-water.
+- class: act; content of a paper
+- source: MAC pp. 470-471.
+- type: D
+- quote: "Ce fut dans l'hiver de 1781 à 1782 que je m'en occupai & M. Gingembre, déjà connu de l'Académie, voulut bien être mon coopérateur"
+- translation: "It was in the winter of 1781 to 1782 that I took it up, and M. Gingembre, already known to the Académie, agreed to be my collaborator" (translation by the agent)
+- edition opened: MAC text layer; OCR (long s normalised)
+- note: The quote is from the text layer; p. 471 was not compared with the image.
+
+### L-V6-20
+- claim: Monge, at Mézières, made the same experiment on a larger scale "peu de temps après"; Blagden says at least two months later.
+- class: date; content of a paper
+- source: *Histoire de l'Académie, année 1781*, pp. 21-22 (OCR); Blagden to Crell (M46 p. 73, IMG).
+- type: D (both; the Histoire is the Académie's own account)
+- quote: Histoire: "peu de temps après, M. Monge, alors à Mézières, avoit, en employant un autre appareil, fait la même expérience plus en grand". Blagden: "Mr. Monge's experiments, (of which Mr. Lavoisier speaks as if made about the same time,) were really not made until pretty long, I believe at least two months, later than Mr. Lavoisier's own"
+- translation: Histoire (translation by the agent): "shortly after, M. Monge, then at Mézières, with another apparatus, made the same experiment on a larger scale"; Blagden: the editor's translation.
+- edition opened: Histoire leaf not fixed (OCR); M46 leaf 215 (IMG)
+- note: Monge's own memoir was not opened.
+
+### L-V6-21
+- claim: Marie-Anne engraved the plates of the *Traité élémentaire de chimie*.
+- class: act
+- source: Grimaux, p. 43.
+- type: H
+- quote: "Elle dessinait et gravait; c'est elle qui fit les planches du Traité de chimie de son mari, publié en 1789"
+- translation: "She drew and engraved; it was she who made the plates of her husband's Treatise on Chemistry, published in 1789" (translation by the agent)
+- edition opened: GRX text layer; OCR; page confirmed by the header "MADAME LAVOISIER. 43"
+- note: The signature on a plate was not read.
+
+### L-V6-22
+- claim: Blagden died in Berthollet's house at Arcueil on 26 March 1820.
+- class: act; date; tie
+- source: Wilson 1851, p. 131 (from the tomb inscription, copied by F. Delessert).
+- type: R
+- quote: "in the neighbourhood, in the house of his friend Berthollet, where he died suddenly of apoplexy, on March 26th, 1820."
+- translation: none
+- edition opened: WIL leaf 155; IMG
+- note: 26 Mar. 1820 was a Sunday. The Moniteur of 22 Sept. 1820 (Jomard) was not opened.
+
+### L-V6-23
+- claim: Blagden was elected Secretary of the Royal Society on 5 May 1784.
+- class: act; date
+- source: Wilson p. 129; DNB (Wikisource).
+- type: R; H
+- quote: "On May 5th, 1784, Blagden was elected one of the Secretaries of the Royal Society of London, in room of Mr. Maty, who had resigned."
+- translation: none
+- edition opened: WIL leaf 153 (OCR); DNB SEC
+- note: 5 May 1784 was a Wednesday. Watt's second reading was on 6 May.
+
+### L-V6-24
+- claim: Watt and Boulton saw Berthollet's bleaching in Paris in 1786.
+- class: tie; date
+- source: Muirhead 1858, p. 399.
+- type: R
+- quote: "exhibited the process in the presence of a number of spectators, among whom were Mr. Watt and Mr. Boulton."
+- translation: none
+- edition opened: M58 leaf 432; OCR
+- note: No month inside 1786.
+
+### L-V6-25
+- claim: Meusnier was born at Tours on 19 June 1754 and died of wounds at Mainz on 13 June 1793.
+- class: date; act
+- source: English Wikipedia "Jean Baptiste Meusnier", via the MediaWiki API.
+- type: H
+- quote: "Tours, 19 June 1754 — le Pont de Cassel, near Mainz, 13 June 1793"
+- translation: none
+- edition opened: API text; SEC
+- note: No register opened. Grimaux p. 46 note 3 gives the death at Mainz without a day.
+
+### L-V6-26
+- claim: Watt, in 1784, called his own style that of a mechanic and not a philosopher.
+- class: motive (stated)
+- source: Watt to De Luc, 12 Apr. 1784, M46 p. 53.
+- type: D
+- quote: "defects of my style, which must naturally be concluded to savour more of the mechanic than of the philosopher"
+- translation: none
+- edition opened: M46 leaf 195; OCR
+- note: Used for the cross-over test in 11.
+
+### L-V6-27
+- claim: Blagden's financial record shows no direct evidence of an annuity from Cavendish.
+- class: motive
+- source: JM p. 306 (PDF p. 316).
+- type: H
+- quote: quote not obtained (the sentence was read in the text layer and not saved word for word; the sense is "no direct evidence of an annuity")
+- translation: none
+- edition opened: JM text layer; OCR
+- note: Wilson (pp. 133, 142, 160) and Brougham state the annuity. A document that shows it: not found.
+
+
+
+## 10. Images (public domain only; no CC BY, no CC BY-SA, no Wellcome)
+
+Licence = the field "LicenseShortName" that the Commons API returns (`code/ch06/step6-checks/lives/commons_search.py`); the file pages were not opened for the author's statement. "Reuse by reference": ch05 section 9 (Cavendish, Priestley, Lavoisier, Black and others) and ch04 Part H (Watt, Boulton, Soho, steam engines) are not repeated here.
+
+| Subject | Commons file | Licence (API) | Date given | Size | Use and caution |
+|---|---|---|---|---|---|
+| Watt portrait | `File:Beechey James Watt.jpg` | Public domain | 1806 | 600 x 725 | small; a larger file: `William Beechey (1753-1839) - James Watt (1736–1819) - WA.214 - Heriot-Watt University.jpg`, Public domain, 994 x 1200 |
+| Watt portrait: **do not use** | `Portrait of an unknown man (formerly called James Watt, 1736-1819) RMG BHC3084.tiff` | Public domain | c. 1800 | | the title says the sitter is **not** Watt |
+| Heathfield | `Heathfield Hall, Handsworth by Allen Edward Everitt.jpg` | Public domain | 23 June 1853 | 700 x 455 | the house of Watt from 1789 (ch04) |
+| Watt's workroom | `James Watt's Workroom by Jonathon Pratt.jpg` | Public domain | 1889 | 700 x 558 | a picture of 1889, not of the 1780s |
+| Watt's workshop | `PSM V12 D153 Watt workshop at home.jpg` | Public domain | 1877-78 | 1902 x 1278 | same caution |
+| Boulton | `Lemuel Francis Abbott (1760-1803) - Matthew Boulton (1728–1809) - 1908P20 - Birmingham Museums Trust.jpg` | Public domain | 1801-03 | 568 x 685 | |
+| Lavoisier and Marie-Anne | `Jacques-Louis David - Portrait of Antoine-Laurent and Marie-Anne Lavoisier - WGA06059.jpg` | Public domain | 1788 | 1004 x 1336 | the portrait that Grimaux saw (GRX preface, "le grand portrait peint par David en 1788"); a larger scan: `David - Portrait of Monsieur Lavoisier and His Wife.jpg`, 4390 x 5852 |
+| Traité 1789 | `Antoine Lavoisier Traité Élémentaire de Chimie 1789.jpg` (1280 x 720); `Lavoisier - Traité élémentaire de chimie, 1789 - 3895821 F.tif` (1982 x 3104); `Traité élémentaire de chimie - Lavoisier - Pl. VII Fig. 1.png` (1400 x 900) | Public domain (each) | 2013; 1789 | | the plates are Marie-Anne's (GRX p. 43); the signature "Paulze Lavoisier sculpsit" **was not read** |
+| Respiration experiment | `Lavoisier humanexp.jpg` | Public domain | not given | 900 x 547 | the attribution to Marie-Anne's drawing (GRX p. 43: two drawings) is **not checked** |
+| Monge | `Gaspard Monge par André Dutertre.jpg` | Public domain | c. 1798-99 | 3000 x 2834 | later than 1789; also `Gaspard monge litho delpech.jpg` (898 x 968) |
+| Berthollet | `Portrait of Claude Louis Berthollet - DPLA - e989af230e09f3170b725006ccf6c87a.jpg` | Public domain | c. 1888 | 4046 x 5933 | the "Licence Ouverte" files (CIPA0501, CIPB1286, CIPB1304) are **excluded** |
+| De Luc | `Unknown artist - Jean Andre De Luc (1727–1817) - X260 - Royal College of Physicians.jpg` | Public domain | 1816 | 1014 x 1200 | |
+| Banks | `Joseph Banks 1773 Reynolds.jpg` | Public domain | c. 1771-73 | 646 x 800 | |
+| Kirwan | `Kirwan Richard portrait.jpg` | Public domain | 1915 (the date of the file) | 413 x 504 | the date of the original portrait not given; title page: `Essay on Phlogiston Richard Kirwan RGNb10340439.01.tp 1789.tif`, Public domain, 1198 x 2071 |
+| Phil. Trans. | `Philosophical Transactions - Volume 074.djvu` (1784); `... Volume 075.djvu` (1785) | Public domain | 1784; 1785 | 2033 x 2811 | the title page is a page of the djvu; **not rendered here** |
+| Royal Society's house | `Somerset House RMG PV2023.jpg` | Public domain | 19th century | 1280 x 876 | the Society met at Somerset House after 1780 (JM; not checked in this task) |
+
+**No public-domain image found:** Blagden (the Commons file `Charles Otto Blagden.jpg` is **another person**; `Sir Charles Blagden Wellcome M0013989.jpg` is CC BY 4.0, excluded); Meusnier (the Commons hits are other persons named Meusnier); Soho House (all hits are CC BY or CC BY-SA); Lunar Society (the Moonstones are CC BY-SA); the Royal Society meeting at Somerset House (the Wellcome prints are CC BY 4.0). **Not searched, or the answer was lost (an output file was empty): Meusnier's airship plate; Arcueil; *Méthode de nomenclature* 1787 title page; Muirhead 1846 and 1858 title pages (the archive.org scans hold them: leaf 1 of `correspondenceof00wattrich`); the *Mém. Acad.* 1781 title page (archive.org `histoiredelacad81hist`); the query "Paulze Lavoisier sculpsit" returned no file.** Each is a search to repeat.
+
+## 11. Usual stories tested
+
+1. **"Blagden gave Watt's theory to Lavoisier, who then took it."** Watt's accusation exists, in a private letter: "Dr. Blagden explained my theory to M. Lavoisier at Paris; and soon after that, M. Lavoisier invented it himself" (15 May 1784, M46 p. 61, D, OCR); Kirwan reports the same (13 Dec. 1783, D, OCR). Blagden's own text (IMG) says that he told Lavoisier "Messrs. Cavendish and Watt's conclusions" and that Lavoisier "cannot be convicted of having advanced any thing contrary to truth; but ... he concealed a part of the truth". Lavoisier's print (IMG) names Cavendish, **not Watt**; no "Watt" in the text layer of the whole volume. Verdict: the accusation is Watt's and Kirwan's (type D); Blagden's own words support a tie with Lavoisier and a smaller charge (concealment of a date and of the source) and name Watt. "Took" is not a statement of Blagden.
+2. **"Cavendish never mentioned Watt."** Watt, 15 May 1784: "without making the least mention of me". The printed paper (THO pp. 173-174) names Watt ("Mr. Watt, in a paper lately read before this Society") and gives a reason for the difference. The passage was written after Watt's reading of 29 Apr. 1784; Watt's letter is 16 days later. Whether the passage was in the paper on 15 May 1784: **not known**. Verdict: false for the printed paper; open for the text of the date of the letter.
+3. **"Cavendish and Watt discussed water at Birmingham in 1785."** Cavendish's journal (Wilson p. 162, IMG) lists the steam engine and latent heat; "much intercourse must have occurred" is Wilson's inference; no document on water. Verdict: the visit is supported (type R, IMG); a talk on water is not supported.
+4. **"Watt, an engine builder, prints a theory of water in 1784" (cross-over).** The paper: "Thoughts on the Constituent Parts of Water and of Dephlogisticated Air", written 26 Nov. 1783, read 29 Apr. 1784, printed in *Phil. Trans.* 74 (M46 p. 70 note, D, OCR). Watt's own description in 1784: "defects of my style, which must naturally be concluded to savour more of the mechanic than of the philosopher" (12 Apr. 1784, M46 p. 53). His patent of 28 Apr. 1784 (ch04) is the day before the reading (a fact of dates; no motive is read into it). Verdict: supported; "engine builder" is Watt's own word "mechanic".
+5. **"Lavoisier read the water memoir in 1785."** Grimaux p. 123 (IMG): "le 4 novembre 1785". Lavoisier's footnote (IMG): Saint-Martin 1783. Verdict: the footnote is the document of the time; the date of Grimaux is unexplained and is not corrected.
+6. **"Berthollet was the first to rally to Lavoisier, in 1785."** Grimaux p. 123 (IMG): "Berthollet fut le premier à s'y rallier". The *Histoire* 1782 (printed 1785, OCR) already reports Berthollet's sentence on the two airs forming water, so "convert in 1785" is Grimaux's date for a public statement; the register is not opened. Verdict: not tested to the register.
+7. **"Monge did the same experiment at the same time."** Histoire: "peu de temps après"; Blagden: "at least two months later". Both after 24 June 1783. Verdict: "at the same time" is not in either.
+8. **"Blagden left an annuity from Cavendish."** Wilson and Brougham state it; JM says "no direct evidence" in the 1785-90 accounts. Verdict: open; a document is not found.
+9. **"Blagden's legacies are Cavendish's."** WIL 134 lists Blagden's will (ch05 flag 6, closed here).
+10. **"Cavendish's paper was read in January 1783."** Some copies for private circulation carry "January 15, 1783"; Watt (27 June 1786) corrects it to 1784 (M46 p. 70, D). Verdict: 15 Jan. 1784 (Thursday).
+11. **"The Académie volume of 1781 shows what Lavoisier knew in 1781."** The volume was printed in 1784; p. 472 names Blagden as "aujourd'hui Secrétaire" (after 5 May 1784). Verdict: the volume holds text written up to 1784.
+
+## 12. Not found
+
+- The day of the Saint-Martin session of 1783 and of the Easter session of 1784 (public sessions of the Académie).
+- Meusnier's memoir (MAC p. 269) was not opened; Monge's own memoir was not opened.
+- Laplace's letter to De Luc of 28 June 1783; Cavendish's journal and Blagden's travel diaries and the Royal Society Blagden Letters (only through JM and Wilson).
+- A Cavendish-to-Watt or Watt-to-Cavendish letter of 1783 to 1789; a document on the water question for Aug. 1785 (Birmingham Archives MS 3219 not found); Watt's side of the meeting.
+- The Feb. 1785 "large experiment" (the task row) in GRX or the Académie volumes of 1784 and 1785 by text search.
+- Meusnier "21 Feb. 1784" (the task row with a question mark).
+- The signature "Paulze Lavoisier sculpsit"; the manuscript of Marie-Anne's translation of Cavendish (GRX p. 42: "traductions inédites de Priestley, Cavendish, Henry").
+- The Royal Society certificates (election of Blagden 1772, of Lavoisier 1788 and the "Layard" letter): the catalogue search form failed (record numbers unknown); Blagden's knighthood date only from Wilson; Jomard's article of 1820.
+- The Académie register for 6 Aug. 1785 (excluded by the task).
+- A public-domain picture of Blagden and of Meusnier (see 10).
+
+## 13. Sites and tools
+
+Opened: archive.org (djvu text files `_djvu.txt`, page-number JSON, page images by `fetch_leaf.py`: Wilson 1851, Muirhead 1846 and 1858, Grimaux 1888, *Histoire de l'Académie* 1781 to 1785, Smiles 1865, Priestley's *Memoirs*, Priestley 1781, Thorpe 1921); English Wikipedia and Wikisource through the MediaWiki API (`action=parse`, `prop=extracts`); the open-access PDF of Jungnickel and McCormmach 2016 (`Studies7.pdf`, text layer); the Commons API (`commons_search.py`, 5 s between queries; the first run printed to an output file that stayed empty, the second run printed to the terminal). Scripts in `code/ch06/step6-checks/lives/`: `dl_texts.py`, `fetch_leaf.py`, `commons_search.py`, `dates.py` (prints PASS as the last line). **Failed:** the Royal Society catalogue search form (no record opened); the Jungnickel and McCormmach chapter PDFs (HTTP 404; the whole PDF was used); the Bash tool refused every command late in the work ("the set-up that it runs before each command takes up nearly all that the shell on Windows accepts"; a harness fault, not a source fault): PowerShell and the file tools were used for the last steps. No subagent was used. No file of another stage was changed.
+
+
+## BRIEFS of the chapter 6 step 6 agents
+
+### BRIEF-common.md
+
+# Common brief for the step 6 agents (chapter 6, "Water is not an element", 1781 to 1789)
+
+## The book
+
+One book on the history and the science of heat, steam and atoms, from 1662 to 1911. It has two threads in the same sections:
+- a documented history of the persons (lives, joint work, letters, quarrels);
+- a post-graduate textbook that proves each result in full, each step, from the original publications. An experimental result is not a proof: it gets the measurement equation, the data, the inference and the uncertainty, with the label "measured finding".
+
+A relation between two persons is shown only when a document shows that the two persons acted on each other. A citation is never a relation.
+
+## The chapter that this step prepares
+
+Chapter 6, "Water is not an element" (order key 1781; also 1783, 1784, 1785, 1786, 1789). Question: what is water made of, and who found it?
+- Core persons: Henry Cavendish, Antoine-Laurent Lavoisier, James Watt. Supporting: Joseph Priestley, Charles Blagden, Jean-Baptiste Meusnier, Gaspard Monge, Claude-Louis Berthollet.
+- Cross-over (from `CHAPTER-LIST.md`): Watt, an engine builder, prints a theory of water in 1784 (Phil. Trans.).
+- Main results (from `CHAPTER-LIST.md`): (1) Cavendish's volumes, 423 to 1000: work in the summer of 1781 by his own statement in the paper of 1784 (type R); read 15 January 1784 (type D) [measured finding]. (2) Lavoisier's synthesis of 24 June 1783 and the decomposition with Meusnier [measured finding; Meusnier is a co-author of the decomposition only and stays supporting]. (3) The conservation of matter in the Traité of 1789 [regularity stated as a principle].
+- Inputs, parallels, tests: Watt's hypothesis of 1784; Cavendish's eudiometer (1783); Cavendish's bubble of 1785, "not more than 1/120" (it returns in chapter 32).
+- Step 5 rows (claims of one agent each; test each at the page; text in `EVIDENCE.md` REPORT 4.8: Watt from line 4663, Lavoisier from line 4694, Cavendish from line 4781): `A:Cavendish:P2.R1`, `A:Cavendish:P4.R1`, `P4.R2`, `P4.R3`, `A:Cavendish:P5.R1`, `A:Lavoisier:P6.R1`, `P6.R2`, `A:Lavoisier:P7.R1`, `A:Lavoisier:P8.R1`, `A:Watt:P2.R1`. Priority case 13 of REPORT 4.8 (line 4830) puts the three dates of the water question side by side: read it. Case 19 (line 4836) is the bubble of 1785.
+- Visitor tie (step 5, report 4.5, `EVIDENCE.md` lines 3283 to 3313): Cavendish visits Watt at Birmingham, August 1785. "No tie between Cavendish and Watt in 1783 to 1784 was found." Test only what is new.
+- The chapter takes from chapter 5: oxygen (Lavoisier's "principe" of 1775), the weight balance of 1774, Cavendish's inflammable air of 1766 and its density. The chapter gives: elements and compounds by weight, to chapter 9. Chapter 7 (Lavoisier and Laplace on heat, 1783) is the next chapter: Laplace is not a person of this chapter, only a name in Lavoisier's text of 24 June 1783.
+
+**No chapter text is written in this step.** This step opens the sources in full and makes working records. A later step writes the chapter from your report with no second look at the pages. Thus your report must hold each table, each number and each quote that the chapter can need.
+
+## What chapters 4 and 5 already did (reuse it; do not repeat it)
+
+The reports of chapter 5 are finished. Read the sections that you need; do not open the same pages again to get the same fact. You may upgrade a label (OCR to IMG) when the page is in a volume that you open for another reason.
+- `ROOT/.ignore/step6/ch05/ch05-cavendish.md`: Cavendish's Phil. Trans. 56 (1766), all three parts, every trial, the units (troy ounce of 480 grains; "ounce measure"), the density of common air that he uses (1/800 of water at 50 degrees and 29 3/4 inches), his definitions, the flag that "water" and "hydrogen" are not in 1766 (section 9), the iron value 8973 against 9073, Rey 1630, Lomonosov 1756 (not found), the leaf rule of `jstor-105491`. **Not for you:** the paper of 1766.
+- `ROOT/.ignore/step6/ch05/ch05-lavoisier.md`: Lavoisier's memoir of 1774 on tin (Mém. Acad. 1774, pp. 351 to 367), the Histoire part, the Opuscules of 1774, the sealed note of 1 Nov. 1772, the Oeuvres notes, the table of the weights with the implied Paris ratios (section 7: 72 grains to the gros, 576 grains to the once, "implied", not yet found printed: test it on a page of 1781 to 1789 if you can), Lavoisier on Boyle. **Not for you:** the memoir of 1774.
+- `ROOT/.ignore/step6/ch05/ch05-oxygen.md`: Lavoisier's memoir "sur la nature du principe qui se combine avec les métaux" (three printings), Priestley's air of 1774 and 1775, Bayen, Scheele, and the Académie volume of 1777 (printed 1780). It found that "air vital" is in Hist. 1777 p. 23 and that "principe oxygine" is **not** in that volume. **Not for you:** those texts.
+- `ROOT/.ignore/step6/ch05/ch05-lives.md`: the whole lives of **Cavendish** (to 1810), **Lavoisier** (1743 to 1775 and 1793 to 1794; **1778 to 1793 not read**), **Priestley** (to 1780 and one line after), the briefs of Bayen and Scheele, the timeline 1750 to 1780, the Paris tie of Oct. 1774 (Priestley's text of 1775 and of 1800), and the images found (30). Scans and leaf rules are in its section 12.
+- `ROOT/.ignore/step6/ch04/ch04-lives.md`: the whole life of **Watt** (1736 to 1819), the ties of Watt with Boulton, Black, Roebuck, Smeaton, Hornblower, and the line T4-23 "Watt and Cavendish, Priestley, De Luc (chapter 6): pointer only". It has Watt's letter to Smeaton of 1783 ("attempted to demolish two of the most ancient elements - air and water", Muirhead 1858 p. 329, label OCR). Watt's notes on steam, the patents and the Black ties are in `ROOT/.ignore/step6/ch04/` and `ROOT/.ignore/step6/ch03/` (not for you).
+- `EVIDENCE.md` REPORT 4.5 lines 3274 to 3362 (Cavendish ties, step 5): Cavendish and Watt (visit of Aug. 1785, dinner of Oct. 1785, certificate of Nov. 1785), Cavendish and Priestley (1772; 1781 to 1783; letters of Dec. 1784), Cavendish and Davy; Cavendish and Lavoisier "no tie found"; Cavendish and Black "no tie found". **Do not search these again and do not contradict them.** Quotes there that were copied from a secondary page (Wilson 1851 p. 162; Priestley and Cavendish letters in Jungnickel and McCormmach) may be upgraded at the page.
+- Chapter 3 reports (`EVIDENCE.md` PART 8) hold Cavendish's paper of 1783 on the freezing of mercury (Phil. Trans. 73, pp. 303 to 328; Black and Wilcke footnote) and Cavendish's manuscript on heat. Not for you.
+
+## Labels (one legend for all agents; put one label on each item)
+
+- `IMG` = you compared the item with the page image, word for word or symbol for symbol.
+- `OCR` = you read it in the machine-read text of a scan. Not compared with the image.
+- `REC` = catalogue or bibliography record only.
+- `NO` = not opened. Recollection.
+- `SEC` = extract of a secondary page (search tool). Not IMG and not OCR.
+- Also say which printing you opened: `first printing` or `reprint (year, editor)`. A claim about 1781 to 1789 needs the first printing when it exists. Later editions of documents of the time are reprints: name the edition each time (Cavendish, Scientific Papers, ed. Thorpe, 1921; Oeuvres de Lavoisier, Paris 1862 to 1893; Muirhead, Correspondence of Watt on the Composition of Water, 1846; Muirhead, Mechanical Inventions of Watt, 1854; Muirhead, Life of Watt, 1858; Priestley, Works, ed. Rutt). A reprint can change spelling, punctuation, pagination and the text itself. A volume of the Académie has an "Histoire" part and a "Mémoires" part with two paginations in one scan: write "Hist." or "Mém." with each page.
+
+## Traps of 1781 to 1789 (each can make a number or a date wrong)
+
+- **Words.** Record the name of each substance as the page prints it, in each column "as printed". Expect: "inflammable air" (Cavendish; Priestley; Lavoisier before 1787), "dephlogisticated air", "common air", "phlogisticated air", "pure air", "air vital", "air éminemment respirable", "air déphlogistiqué", "gaz". Cavendish writes "to phlogisticate" for "to burn". The words "hydrogène" and "oxygène" come from the Méthode de nomenclature chimique (Paris 1787) and the Traité (1789); say on which page of which text each one first appears in what you read, and never put "hydrogen", "oxygen", "nitrogen" or "H2O" inside a quote of 1781 to 1786. A modern name goes in a column marked "modern", with the source of the identification, or not at all. "Water" is the word of the sources: "dew" and "moisture" are also used for the product of burning.
+- **Persons with one name.** Lavoisier's "M. de la Place" of 1783 is the mathematician Laplace. Meusnier's full name is Jean-Baptiste Marie Charles Meusnier de la Place: two different men. Say which one each page means. James Watt (1736 to 1819) is not James Watt junior (1769 to 1848). "Dr. Blagden" is Charles Blagden (later Sir Charles, 1792). "Mr. Cavendish" is Henry; Lord Charles Cavendish, his father, died in 1783. De Luc: Jean-André De Luc (the elder; 1727 to 1817), not his brother Guillaume-Antoine. "M. le Roy" and "M. Le Roy": say which. "Mr. Warltire" is John Warltire of Birmingham (experiments of 1781).
+- **Units.** Record each unit as the source defines it. Make no conversion from recollection; give a conversion only with a source and a page, or write "conversion not found" and give the sum as printed. Cavendish: "measures" of an air (in 1784 the paper defines what it calls a measure; copy the definition word for word), troy grains and ounces (defined on p. 143 of the paper of 1766), inches of mercury, degrees of Fahrenheit's scale (the scale is not always named). Lavoisier: the Paris "poids de marc" (livre, once, gros, grain), the "pouce cube" and "pied cube" of Paris, "pintes", degrees of Réaumur, "pouces" and "lignes" of the barometer; the "pouce" is not the English inch. Watt: English units, degrees of Fahrenheit.
+- **Calendars.** Britain and France are both Gregorian in these years (New Style): no Old Style date. Compute a weekday or an Easter with Python and say so. A feast name is not a date: "la Saint-Martin" is the name of the public session of the Académie after the autumn recess, and the day of the session can differ from the feast of 11 Nov. (chapter 5 found 12 Nov. 1774 in Grimaux and in the print of Rozier's journal; 11 Nov. 1774 was a Friday). Copy the date as the print gives it, and compute the weekday with Python.
+- **Volume year, year of reading, year of printing.** Phil. Trans. 73 is the volume "for the year 1783", 74 for 1784, 75 for 1785: record the year on the title page and the year of printing, and test them. The Histoire de l'Académie royale des sciences "année 1781" was printed in 1784 (usual account: test it on the title page); a memoir that carries "lu" on one date can carry additions made after the reading: look for "depuis la lecture de ce Mémoire", "since this paper was read", a note in square brackets. **Cavendish 1784 and Lavoisier 1781 are both said to carry additions made after the reading** (the usual account says three additions in Cavendish; the step 5 row says Lavoisier's text is "with additions"). For each, list every passage that refers to an event after the date of reading, and say what the print itself proves and what it does not.
+- **Several printings of one text.** Lavoisier's memoir of the synthesis (read 1783; Mém. 1781, printed 1784) may have an earlier printing in Rozier's Observations sur la physique (1783 or 1784: test), and the Oeuvres (vol. 2, 1862) prints a third text. Quote the first printing and say which printing each quote comes from. The Traité of 1789 has a first printing (Paris, Cuchet, 2 vols), later editions (1793) and an English translation (Kerr, Edinburgh 1790): quote the first printing; the Gutenberg transcription is a transcription, not a printing; say which one you opened.
+- **Priority stories (test each at a document; report "not supported" when the document does not say it).** "Cavendish discovered the composition of water in 1781" (he prints that the experiments "were made in the summer of the year 1781": a statement of 1784, type R, in a passage that may be an addition); "Watt first said that water is a compound" (his letter to Priestley of 26 Apr. 1783: a document that exists only in Muirhead's edition of 1846?); "Lavoisier discovered it on 24 June 1783" and "Lavoisier took the idea from Blagden's news"; "Lavoisier's first experiment was a weight balance" (step 5: it was not); "Lavoisier discovered hydrogen" (Cavendish 1766, chapter 5); "water is H2O by volume 2 to 1 in Cavendish 1784" (he prints 423 to 1000 of common air; the conversion needs the eudiometer value of 1783); "Lavoisier stated the conservation of mass" and "nothing is lost, nothing is created" (find the sentence of the Traité and its page; say what is not in it; Lomonosov 1748 and 1756 and Anaxagoras are named in the usual stories: record only what you find at a document).
+- **Dates of Cavendish's work** come from his own statements in the paper of 1784 and from his notebooks, which are not in print before 1921 or are not printed. Record each date with its source and its type (D or R); do not repeat a date from a modern book as a fact.
+- **Long s.** The OCR reads "ſ" as "f". Search with the two forms. Quote with modern "s" but keep the original spelling otherwise.
+- **Latin, French, German, Swedish.** Quote in the original language and give a translation with the mark "translation by the agent".
+
+## Rules
+
+1. **Try to refute.** For each usual statement, test it at the page. "Not found" is an acceptable answer. A wrong entry has a higher cost than an empty entry.
+2. **Invent nothing.** No page number, date, equation, number or quote from a guess. A missing item is written "not found".
+3. **Copy each table and equation from the page image, not from the OCR.** The OCR damages numbers and fractions. Define each symbol on its first use.
+4. **A quote is word for word, in the original language, from the page image.** Join words that a line break divides. Mark italics with `*...*`. A paraphrase is never in quotation marks. Each quote that is not English gets an English translation with the mark "translation by the agent", or with the name of the translator.
+5. **Compute each number again** with Python (exact fractions with `fractions.Fraction`) where the source gives the inputs. Report the printed value, your value, and the inputs with their pages. Save each script in the script folder named in your task and list it in your report. Each script prints PASS on its last line; a difference between a printed number and a computed number is printed as `FLAG` and is not a script failure.
+6. A search extract (the snippet of a search engine) is not `IMG` and not `OCR`.
+7. Do not put a name, an e-mail address or a project name of the user into a request to an outside service.
+8. Write your full report to the file named in your task, with the Write tool. Markdown. Rows and short lines, no long prose. Save the file early and save it again as you go: put `STATUS: PARTIAL` at the top until the end, then `STATUS: COMPLETE`; write the report file in parts so that a stop does not lose it. `STATUS: COMPLETE` only when every numbered source of your task is read or marked "not found" or "not reached, with the reason" in the section "Not found". Then verify that the file exists.
+9. Your final message is a summary of 400 words or less: the counts, the flags, the items not found, the sites and tools that failed, and the path and size of the report file. Do not repeat the full report.
+10. Edit no other project file. Put downloads (text files, page images) in the scratch folder named in your task, not in the project folder. Put your scripts in the script folder named in your task (`ROOT/code/ch06/step6-checks/<name>/`; make it). Do not touch any file of `ch04`, `ch05`, `.ignore/step6/ch04`, `.ignore/step6/ch05`, `code/ch04` or `code/ch05`: you may read them. Other agents prepare other chapters at the same time.
+11. Do not spawn subagents.
+
+## Access route (tested on 2026-12-09 to 2026-12-11; lessons of chapters 1 to 5)
+
+- archive.org opens with `curl -L` (**without `-L` the files come empty**). Text: `https://archive.org/download/ID/ID_djvu.txt`. Page image: `https://archive.org/download/ID/page/leafN_w1000.jpg` (or `/page/nN_w1000.jpg`), then the Read tool on the saved image. `_w1300` gave two truncated images; if an image is truncated, use `_w1000` or no size suffix.
+- **File names inside an item are not always the item id.** For JSTOR items (`jstor-NNNNNN`) the files are `NNNNNN_djvu.txt`, `NNNNNN.pdf`, `NNNNNN_page_numbers.json`: the form `jstor-NNNNNN_djvu.txt` gave 404. List the real names with `https://archive.org/metadata/ID` first.
+- **Test the leaf rule of each item on one known page before you rely on it, and again in each new section of a volume.** `ID_page_numbers.json` was empty or wrong by two leaves in some items; the leaf is not always page plus a constant (Grimaux: p. 2 = leaf 22, p. 50 = leaf 74, p. 100 = leaf 128). Known rules: `jstor-105491` leaf = page minus 138; Wilson 1851 `b28037108` leaf = page + 24; Muirhead 1858 (step 5): check; an Académie volume: Histoire and Mémoires separate (Hist. 1777: leaf = page + 14).
+- Known items (claims from steps 5 and 6 of earlier chapters; check the metadata, `access-restricted-item` must not be `true`): Phil. Trans. 73 (1783): `bim_eighteenth-century_philosophical-transactio_royal-society-great-bri_1783_73`; Cavendish, eudiometer: `jstor-106483`; Cavendish, Experiments on Air 1784: `jstor-106582`; Watt 1784: `jstor-106594` and sequel `jstor-106595`; Priestley 1783 (Phil. Trans. 73, p. 398 ff.): `jstor-106498`; Cavendish 1785: `jstor-106766`; for other volumes of Phil. Trans. try the same name pattern with `_1784_74` and `_1785_75`. Histoire de l'Académie royale des sciences: année 1781 `histoiredelacad81hist`; année 1780 `histoiredelacad80hist`; année 1777 `histoiredelacad77hist`; for 1782 to 1786 try `histoiredelacad82hist` and so on (test each). Lavoisier, Traité 1789: `b28777050_0003` (scan), `traitlmentairede52489gut` (transcription); Oeuvres de Lavoisier vol. 2: `bub_gb_PoBojwoQc-oC` (the other volumes: `bub_gb_R4HJnXNp3TQC`, `bub_gb_TKuQ-D2Q0agC`, `bub_gb_oSdwpI4-wE8C`); Grimaux, Lavoisier (1888): `b3377965x`; Muirhead, Correspondence of Watt on the Composition of Water (1846): `correspondenceof00wattrich`; Muirhead, Life of Watt (1858): `lifejameswattwi01muirgoog`; Muirhead, Mechanical Inventions (1854): `india.history.resource.111621` (vol. 2) and `india.history.resource.111682`; Wilson, Life of Cavendish (1851): `b28037108`; Thorpe, Scientific Papers of Cavendish vol. 2 (1921): `scientificpaper00cavegoog`; Harcourt, BA Report 1839 (printed 1840): `reportofbritisha39brit`; Nordenskiöld, Scheele (1892): `nachgelassenebri00scheuoft`.
+- Lessons of chapter 5 on French sources: Rozier's Observations sur la physique, tome IV Part II (Dec. 1774) is `observationssur07unkngoog` (leaf = page + 38); the general table of the journal is `observationssur04rozigoog`; a reprint of a report is `observationssur00dargoog`. The first search for a memoir in Rozier failed because it used a lower-case title: the OCR of a body title in capitals needs a search with capitals and with the long s ("vaiffeaux"). Académie volumes: `histoiredelacad74hist` has the Histoire part at leaf = page + 14 and the Mémoires part at leaf = page + 176 (tested for 1774; **the offsets of the volume for 1781 and of other volumes are different: test each part on a known page**); other volumes found by chapter 5: `histoiredelacad72hist`, `histoiredelacad722hist`, `histoiredelacad73hist`. Oeuvres vol. 2 `bub_gb_PoBojwoQc-oC`: a footnote that gives the year of a memoir can be damaged in the OCR (the footnote of p. 424 reads "année 1782" with a damaged digit): test the year on the title page of the volume. Page numbers of the Oeuvres are best read from the page image.
+- OCR of the Phil. Trans. is also at `https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-NNNNNN/` (label OCR).
+- Find an item: `https://archive.org/advancedsearch.php?q=title:(...) AND year:YYYY&fl[]=identifier&fl[]=title&fl[]=year&rows=50&output=json`. Full-text search: `https://archive.org/services/search/beta/page_production/?service_backend=fts&...` worked with `curl` in step 5.
+- Gallica images open with curl on `openapi.bnf.fr` (`https://openapi.bnf.fr/iiif/image/v3/ark:/12148/ARK/fN/full/1000,/0/default.jpg`; manifest `https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/ARK/manifest.json`). Gallica text mode, HathiTrust page text and DBNL open with the Exa fetch tool only (load it with ToolSearch: `select:mcp__claude_ai_Exa__web_fetch_exa,mcp__claude_ai_Exa__web_search_exa`). The lavoisier.cnrs.fr site (Oeuvres online) answered in step 5: test it for the Traité and the memoirs.
+- Refused `curl` in step 5 (HTTP 403): Gallica pages, BHL, HathiTrust, royalsocietypublishing.org, EEBO-TCP, DBNL, Wiley, Google Books. The Royal Society catalogue (`catalogues.royalsociety.org`) opens with `curl` (the fetch tool refused the certificate). Modern books in copyright (Jungnickel and McCormmach 1999; the open-access chapters at `mprl-series.mpg.de` are free: step 5 and step 6 of chapter 5 used them as type H) are closed unless open access: record "closed" and go on.
+- The Read tool cannot open a PDF page here. PyMuPDF (`import fitz`) renders a PDF page to an image. PIL crops and enlarges an image; for a double page, use the full width.
+- Run Python as `python -X utf8 -I`. This machine is Windows with Git Bash; process starts are slow, so make one script for many downloads, not one call for each file. A shell here refuses a long heredoc: write a long file with the Write tool. Scratch folder of chapter 6: `~/AppData/Local/Temp/claude/s/ch06/<name>/` (make it).
+
+## Format of a ledger row (one block for each claim about the past)
+
+```
+### L-<your prefix><n>
+- claim: one sentence.
+- class: act | date | tie | motive | quote | content of a paper | cross-over
+- source: author, title in the original language, journal or book, volume, year, page or date of the letter; first printing or reprint.
+- type: D (document of the time) | R (later recollection) | H (historian's argument)
+- quote: "…" (original language, word for word)
+- translation: "…" (translation by the agent | name of the translator)
+- edition opened: URL, leaf, label IMG | OCR | REC | NO
+- note: a competing account, or an inference (example: a year that the entry does not print), or "none".
+```
+
+A tie claim and a motive claim are not valid without the quote. If you have no quote, write the row and put "quote not obtained".
+
+## The three classes that join two persons
+
+| Class | Definition |
+|---|---|
+| Tie | The two persons act on each other: teaching, employment, money, joint work, a visit, letters, a quarrel in person. A dispute in print is a tie only if it goes in the two directions: A writes against B by name, and B answers in a document. |
+| Judgement in print | A writes about the work of B by name. B does not answer, or no answer was found. |
+| Use of work | A uses a paper, a table or a machine of B. |
+
+When a source names a person, say which class the passage is. Do not present a use of work as a tie. In this chapter three persons claim one result: the class of each document that one of them writes about another is the main thing that the chapter needs.
+
+
+### BRIEF-paper.md
+
+# Brief for the three paper agents (chapter 6) (read BRIEF-common.md first)
+
+## Task
+
+Open the papers of your task in full. Read each page image of the main paper (not only the OCR). Make a record from which a later step can write the complete derivation, with page numbers, and with no second look at the pages.
+
+## Report, in this order
+
+**1. Summary for the main agent (600 words or less).** The sequence of the argument of each paper in 10 to 20 lines with page ranges. Then the flags: each place where the paper differs from the usual statement, from the inventory rows in your task, or from the chapter plan.
+
+**2. Head of each paper.** Title in the original language; journal, volume, number, pages (first and last, seen on the images); date read and date printed, each with the place where the paper states it; the scan URL; the rule from printed page to leaf, with the page on which you tested it.
+
+**3. Symbol table of each paper.** Symbol, meaning in the words of the paper, unit, page of first use. (For a paper with words and numbers and no symbols: the table of the quantities, as the paper names them, with unit and page.)
+
+**4. Page map.** One block for each page or for each two pages:
+```
+p. 372 (leaf N) IMG
+- does: what the author does on this page, in one or two lines.
+- eq. (n): LaTeX, as printed. Symbols that are new on this page.
+- step: how this equation follows from the earlier ones (your own check of the algebra). Write "follows" or name what is missing.
+- assumption: each assumption that the author states or uses.
+- gap: a step that does not follow, an assumption that is not stated, or a datum with no source.
+- number: the printed value; the inputs with their source and page; your computed value.
+- names: each person named on the page, what the author says, and the class (tie, judgement in print, use of work).
+```
+Leave out a line that is empty for a page. Keep the equation numbers of the paper. If the paper has no number for an equation, give it a label of your own of the form `[p372-a]`.
+
+**5. Chain of each main result.** For each main result in your task: the list of steps from the first assumption to the result, each with its equation label and page. Mark each gap. Say whether the original argument is complete at the level "each step can be checked by a reader with PhD-level mathematics". If it is not, say what a modern proof must add (one or two lines; do not write the modern proof).
+
+**6. Inputs from other persons.** Each result, datum or table that the paper takes from a different author: what, from whom, the citation as the paper prints it, the page. Where your task asks for it, open the cited page and confirm the datum (label it).
+
+**7. Ledger rows** (format in BRIEF-common.md). One row for each claim about the past that the paper itself supports: the date of reading, each credit to a different person, each letter that a footnote reports, each statement of the author about his own earlier view or about the time of his work. Give the quote for each one.
+
+**8. Proposals for episodes (short).** One to three. Each one: situation (a dated act with its source), work (the result and its page range), consequence (the next dated act with its source). Use only acts that you saw in a document. No motive and no cause without a document.
+
+**9. Not found, not legible.** Each item that you searched and did not find; each page or formula that you could not read; each source of your task that you did not reach, with the reason.
+
+**10. Sites and tools.** What opened, what refused.
+
+## Extra rules for chapter 6
+
+Chapter 6 has three kinds of result. Treat each kind by its rule.
+
+**A. A measured finding** (Cavendish 1784: the volumes of inflammable air and of common air that burn, and the water that forms; Cavendish 1783: the eudiometer; Cavendish 1785: the residue of 1/120; Lavoisier 1783: the synthesis of water, with the weights of the two airs and of the water; Meusnier and Lavoisier: the decomposition of steam by iron; Priestley 1783: his explosions; the fermentation balance of the Traité). The book gives four items: the measurement equation, the data from the original print, the inference, the uncertainty. Thus:
+- Record each datum as printed (volumes in "measures", weights, temperatures, barometer heights), with its unit, and say who measured it and when (single trial, mean, round figure, report of another person; the author's own date of the trial).
+- Transcribe each table in full from the page image (every row, the column heads word for word), and verify each row by its own arithmetic: each sum, each difference, each ratio, each fraction of a volume.
+- Give the measurement equation in the author's variables (in words and in LaTeX). For a volume result (423 to 1000): which assumptions turn "this much inflammable air and that much common air are used up" into "water is made of these two": the purity of the airs, the part of the common air that is "dephlogisticated" (the eudiometer value), the temperature and the pressure at each reading, the water vapour in the airs, the acid that forms. For a weight result: which assumption turns the weight of the water collected into the sum of the weights of the airs burned (the weight of an air from its volume and its density: whose density, and from which page). Say where the author states each assumption and where he does not.
+- Recompute each derived number with Python, exact fractions. Where the author says "about", "à peu près", "nearly", "near", record the word and say what error it allows.
+- **Uncertainty.** Record each statement of the author about the precision of the volume, of the balance, of the temperature ("to a grain", "à un grain près"). If there is none, write "none printed". Do not invent an uncertainty.
+
+**B. A model of the time with a derivation or an inference** (Cavendish: "dephlogisticated air is in reality nothing but dephlogisticated water"; Watt: water is dephlogisticated air and phlogiston "deprived of part of their latent or elementary heat"; Lavoisier: water is made of two airs, and the "base" of the inflammable air is a substance of its own). The book gives the author's argument step by step, with each gap named, and then a modern proof. Record each premise in the author's words (quote, page), each step, and each assumption that is not stated. Name the alternative explanation that the author excludes (and the experiment that excludes it), and the alternative that he does not exclude. For each author put side by side what he says the inflammable air is: the three statements are different, and the chapter needs the words.
+
+**C. A definition or a principle of the time** ("factitious air", "phlogisticate", "latent or elementary heat", "substance simple", "élément proprement dit", "principe", "rien ne se crée"). Quote the definition word for word with its page, and say who first printed the word and where, if the source shows it.
+
+
+### TASK-cavendish.md
+
+# Task of agent `s6-cavendish` (chapter 6) (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch06/ch06-cavendish.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch06/cavendish/`
+Script folder: `~/Downloads/my_history_book/code/ch06/step6-checks/cavendish/`
+Prefix of your ledger rows: `C6-` (example: `L-C6-1`).
+
+Your sources are Cavendish's three papers of 1783 to 1785 and the editors' notes on their dates. Rule A of BRIEF-paper.md for each measurement; rule B for the identification of water; rule C for each definition. **Do not read Cavendish's paper of 1766** (chapter 5 did: `ROOT/.ignore/step6/ch05/ch05-cavendish.md`; use its density of common air and its units by reference). Another agent reads Watt's paper of 1784 and Priestley's paper of 1783 with the letters of the dispute; another reads Lavoisier. Read each of your pages once.
+
+## Sources
+
+1. **Cavendish, "Experiments on Air"**, Philosophical Transactions vol. 74 (for the year 1784), pp. 119 to 153 (step 5: start page "partly legible", end page "usual"; confirm both on the images). Scan `jstor-106582` (list the files with the metadata; also the second scan of vol. 74 if one exists, for the title page and the printing year). Date: "Read January 15, 1784" (confirm the words and the place on the page; look for a "received" line). **Read every page on the image.** Record:
+   - the plan of the paper (the parts and the page of each): the explosion of inflammable air with common air, the explosion with dephlogisticated air, the water that forms, the acid that is found in the water in some trials, the discussion of phlogiston;
+   - **each trial in a table** with every number as printed: the kind and the volume of each air ("measures"), the proportion that is used up, the residue, the quantity of water, its weight or its other test, the test for acid, the temperature and the pressure if printed. The step 5 numbers to test: "423 measures of inflammable air are nearly sufficient to completely phlogisticate 1000 of common air", "the bulk of the air remaining after the explosion is then very little more than four-fifths of the common air employed" (p. 128, step 5 IMG), "almost all the inflammable air, and about one-fifth of the common air, are turned into pure water" (p. 129, step 5 OCR). Find where the paper prints the weight of the water formed and the weight of the two airs, or write "not printed";
+   - **the definition of a "measure"** and of the vessels (the glass globe, the copper vessel, the electric spark and its source: the first trial that used the spark; the way the air is measured over water or mercury): quote;
+   - **the three passages that the usual account calls additions** made after the reading. Find each passage in the print that refers to an event after 15 Jan. 1784 or that names a person or a paper of 1783 or 1784 ("were made in the summer of the year 1781, and were mentioned by me to Dr. Priestley"; "During the last summer also, a friend of mine gave some account of them to M. Lavoisier"; the passage that names Mr. Watt's paper, if any). For each: the page, the words, whether a bracket or a note marks it, and the date on which it can have been written, with the source of the date. Compare the print with the text in Thorpe 1921 (Scientific Papers vol. 2, p. 161 ff., `scientificpaper00cavegoog`) and with any text in Harcourt's Appendix (BA Report 1839) or in Wilson 1851: do the editors say which passages are additions, and on what document? "Not found" is valid. The Royal Society Journal Book is closed (chapter 5: not reached): do not search it again;
+   - **the identification of water**: the sentence "dephlogisticated air is in reality nothing but dephlogisticated water, or water deprived of its phlogiston; or, in other words, that water consists of dephlogisticated air united to phlogiston; and that inflammable air is either pure phlogiston ... or else water united to phlogiston" (step 5 R2: test and copy it whole with its page). The steps before it: premise, trial, inference. The alternative that he excludes and the one that he does not;
+   - the **acid** found in the water (nitrous acid): the trials, the proportions, the explanation that he gives and the page where he defers to the later paper of 1785;
+   - each person named (Priestley, Lavoisier, "a friend", Watt, Blagden, Warltire, Macquer, Bucquet, Black, Kirwan, Scheele, others) with the class. Does the paper name Warltire's experiment of 1781?
+   Recompute in exact fractions each ratio and each sum. In particular: 423 to 1000 and the fraction of the common air that the eudiometer of 1783 (source 2) gives for dephlogisticated air; the two volume ratios that follow; and compare them with the weights of the two airs if the density of inflammable air and of common air are printed (chapter 5: Cavendish 1766 gives 1/800 for common air against water and 8410 or 9000 and more for inflammable air: use only a value that you can cite with a page; give each as "input of 1766" with the page from the chapter 5 report). Say whether the printed numbers follow from the printed inputs.
+2. **Cavendish, "An Account of a new Eudiometer"**, Phil. Trans. vol. 73 (for 1783), pp. 106 to 135 (claim: confirm; the step 5 row `A:Cavendish:P2.R1` is `[C]`, record only). Scan `jstor-106483`. Read it fully. Record: the date read; the method (nitrous air added to common air; the vessel and the measure); the standard measure of nitrous air and the "test" of common air; every table of trials with the numbers as printed (place, date, wind, the number that he reads, the number of the "standard"); the statement of the composition of common air ("20.83 per cent"? copy the sentence and the page; the step 5 row says "20.83 per cent of dephlogisticated air" with the mark `[R]`: test it); the statement that common air is the same at all places and times tested; the error that he states for a single trial and for a mean; the way a result of this paper turns the volumes of the paper of 1784 into a fraction of "dephlogisticated air" (the paper of 1784 may cite the eudiometer: quote the sentence). Names: Priestley (nitrous test), Fontana, Landriani, Ingenhousz, Marsilio, others, with the class. Recompute each mean and each percentage.
+3. **Cavendish, "Experiments on Air"**, Phil. Trans. vol. 75 (for 1785), pp. 372 to 384 (read 2 June 1785 by step 5; confirm). Scan `jstor-106766`. Read every page on the image. This is the paper that returns in chapter 32 (the residue of 1/120): the record must be complete. Record: the plan; the apparatus (the glass tube over mercury or alkali, the electric machine and the spark, the "dephlogisticated air" added by small amounts); each trial in a table with every number (the volume of phlogisticated air, of dephlogisticated air, the volume of the residue, the time of sparking, the test of the residue); the sentence of p. 382 (step 5 IMG: "only a small bubble of air remained unabsorbed, which certainly was not more than 1/120 of the bulk of the phlogisticated air let up into the tube; so that if there is any part of the phlogisticated air of our atmosphere which differs from the rest, and cannot be reduced to nitrous acid, we may safely conclude, that it is not more than 1/120 part of the whole": confirm each word on the image); the explanation of the acid of the paper of 1784 (the link between the two papers: quote); the statement on the origin of the acid in the water; each person named. Recompute each number. Do **not** say that the residue "is argon": that is the usual story of 1894; test only that Rayleigh or Ramsay cite the page (one line, only if you meet it in a document at hand; else "not searched").
+4. **Dates and the editors.** Thorpe's introduction and head notes in Scientific Papers vol. 2 (1921) on the three papers: what he says about the date of the experiments, about the "friend" who told Lavoisier, about the "notes" of Cavendish that are in the Devonshire collection (Chatsworth), and about the dispute (type H). Harcourt 1840 (BA Report for 1839, Address and Appendix, `reportofbritisha39brit`): the pages that print Cavendish's papers or notes on water, with the heads of the notes. Record each dated manuscript note of Cavendish on the explosion (1781 to 1784) that these editors print: the date, the words, the page; **or write "no dated manuscript of 1781 found in print"**. Make a table of every date of the work (his own statement of the summer of 1781; the dated notes if any; the reading of 15 Jan. 1784; the printing year of the volume) with its source and its type D or R.
+5. **Wilson 1851 on the water question (type H and one document).** Wilson, Life of Cavendish (1851), `b28037108`: the chapter or the pages on the water controversy (the usual account puts it in the second half of the book; find it with a text search for "Watt" and "water"). Record only: each document that Wilson prints from the time (a letter, a journal entry, a passage of Blagden's) with its page and date; the sentences in which Wilson says that Cavendish's date of 1781 is supported or not, and on what; any statement about the added passages. Read pages 160 to 165 (the journey of 1785 and the note on Blagden: "Blagden did not become Cavendish's assistant till at least 1782") only for the water question: the lives agent reads them for the tie.
+
+## Step 5 rows to test (text in `EVIDENCE.md` REPORT 4.8, from line 4781)
+
+`A:Cavendish:P2.R1` (eudiometer, `[C]`), `A:Cavendish:P4.R1`, `P4.R2`, `P4.R3` (the volumes 423 to 1000; the interpretation in the terms of phlogiston; the dates "summer of the year 1781", "mentioned to Dr. Priestley", "a friend of mine ... M. Lavoisier"), `A:Cavendish:P5.R1` (the bubble, "not more than 1/120", p. 382). Priority case 13 (line 4830) puts the three dates of the water question side by side, and case 19 (line 4836) is the bubble of 1785: read both. Verdict for each number and each quote: confirmed IMG, confirmed OCR, differs, not found. Step 5 wrote for P4.R3: "Usual account: this passage was added after the paper was read (by Blagden); not checked": test it.
+
+## Extra items for your report
+
+- A table of all trials of the three papers: paper, part, trial number, substances, quantities as printed, the quantity measured, the printed result, your result, page.
+- The chain from the trial to "water" as Cavendish gives it: premise, apparatus, datum, inference, with pages; where it needs an assumption (the airs are pure; the part of the common air that burns; no other product; the water is the weight of the airs), name it.
+- What Cavendish says about the loss or the gain of weight in the explosion: quote each sentence, or write "he does not state a weight balance". (The chapter needs the exact limit of what the paper of 1784 proves about the conservation of weight.)
+- The words used for the product (water, dew, moisture, "pure water"), with the pages.
+- A table of the dates of the work and of the documents, each with source and type (D or R).
+- The part of the 1784 paper that the chapter can show as "the same experiment, three authors": Warltire 1781, Priestley 1781 to 1783, Cavendish: only what Cavendish prints about them.
+
+
+### TASK-watt.md
+
+# Task of agent `s6-watt` (chapter 6) (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch06/ch06-watt.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch06/watt/`
+Script folder: `~/Downloads/my_history_book/code/ch06/step6-checks/watt/`
+Prefix of your ledger rows: `W6-` (example: `L-W6-1`).
+
+Your sources are Watt's hypothesis of 1784 on the parts of water, the letters of 1783 to 1784 that Muirhead printed in 1846, and Priestley's paper of 1783 on which the hypothesis rests. Rule B of BRIEF-paper.md for Watt's argument (it is a model of the time with no measurement of his own: say so only after you have read every page); rule A for each number of Priestley's trials; rule C for each definition. Another agent reads Cavendish's papers (do not read them), and another reads Lavoisier. **Do not read Watt's notes on steam, the patents, or Watt's life** (chapter 4: `ROOT/.ignore/step6/ch04/`). The lives agent decides the tie classes of Watt with Cavendish, Blagden, Priestley and De Luc; you give the documents, the dates and the order of events.
+
+## Sources
+
+1. **Watt, "Thoughts on the constituent Parts of Water and of Dephlogisticated Air; with an Account of some Experiments on that Subject. In a Letter from Mr. James Watt, Engineer, to Mr. De Luc, F.R.S."**, Philosophical Transactions vol. 74 (for 1784), starting p. 329 (step 5; confirm the first and last page on the images). Scan `jstor-106594` and the sequel in the same volume (`jstor-106595`; usual pages 354 to 357; step 5 `[C]` only: find its title, its pages and its date). **Read every page on the image.** Record:
+   - the date read ("29 April 1784" by step 5: confirm the words and the page) and the date line of the letter ("Birmingham, November 26, 1784" in the print, a misprint for 1783 by the usual account): copy each date word for word, say what the print itself says on the point, and what the letters of source 2 say (the date of the letter to De Luc);
+   - the argument in numbered steps with pages: the experiments that Watt reports (whose? Priestley's, Warltire's, Cavendish's? his own? with the pages that give the quantities), the inference, the hypothesis ("water is composed of dephlogisticated air and phlogiston, deprived of part of their latent or elementary heat": confirm every word, the page, the words that the OCR did not read), the role of "latent heat" (here, "elementary heat") and of "phlogiston" (what he says inflammable air is), the predictions that he draws, the experiment that he proposes. For each step: premise, equation or number if any, assumption, gap;
+   - **whether Watt measures anything himself**: step 5 says "no measurement of his own on the proportions". List every number of the paper with its owner (Watt, Priestley, Warltire, others) and the page;
+   - every person named (Priestley, Cavendish, Lavoisier, Black, De Luc, Warltire, Macquer, Kirwan, others) with what Watt says and the class; and any sentence that states what Watt knew of Cavendish's experiments or of Lavoisier's, and from whom, and when (copy it);
+   - the sequel: what is added, and whether it mentions the paper of Cavendish (the usual account: Watt added a note after he saw Cavendish's paper; test it at the page and give the words);
+   - the **Letter to De Luc as a letter**: the opening and closing lines, any request or message to De Luc, any mention of a letter to Priestley of 26 April 1783.
+2. **Muirhead (ed.), Correspondence of the late James Watt on his Discovery of the Theory of the Composition of Water** (London 1846), `correspondenceof00wattrich`. Step 5 searched the OCR text (339 lines with "Cavendish"; "no letter between Watt and Cavendish in it"). Read the book in full on the OCR and open the images for each page that you quote. Record, as one table in date order: each document (letter, note, extract) with its date as printed, sender, recipient, page, the place, a one-line content, and the label. Then, for the following, the full quote from the image:
+   - Watt to Priestley, 26 April 1783 (the letter that carries his first statement of the view; confirm its date, its page and its words; who has the original? Muirhead's notes say what he saw);
+   - Watt to De Luc (the letter that became the paper), and De Luc's answers (`EVIDENCE.md` line 3312 names 1 March 1784 for De Luc's letter to Watt on Cavendish's paper);
+   - Watt to Fry of 15 May 1784 (the complaint); Watt to Blagden, if any; Blagden to Watt, if any; Priestley to Watt; Banks, Kirwan, Black, Boulton, Wedgwood, Lavoisier, Laplace: whoever writes about the dispute;
+   - the documents of the Royal Society that the book prints or describes (the order of the reading and of the printing of Watt's paper against Cavendish's).
+   Make **a table "who knew what, when"** for 1781 to 1784 from these documents only (each row: date, person, what the document says that this person knew or did about the explosion of the two airs and the water, the page, the quote). The rows that rest on a document of a later date (Muirhead's introduction, Brougham, Arago) are type R or H.
+   Also: **is there any document in which Cavendish and Watt address each other, or name each other, in 1783 to 1784?** Report each place where Muirhead's book names Cavendish and says what Cavendish wrote or said (step 5: "no letter between Watt and Cavendish in it"). The lives agent classifies; you list the documents.
+3. **Priestley, "Experiments relating to Phlogiston, and the seeming Conversion of Water into Air"**, Phil. Trans. vol. 73 (for 1783), usual pages 398 to 434 (step 5: the passage on p. 426 was seen on the image; confirm the first and last page). Scans: `bim_eighteenth-century_philosophical-transactio_royal-society-great-bri_1783_73` and `jstor-106498`. Record: the date read; the plan; each trial that bears on the water question (the heating of water or earth in a gun-barrel or in a retort, the burning of inflammable air in a closed vessel, "air from water"; the weights and volumes as printed); the sentence on p. 426 about "an experiment of Mr. Cavendish's, concerning the re-conversion of air into water, by decomposing it in conjunction with inflammable air" (confirm every word); what Priestley says of Mr. Warltire's experiment of 1781 (the vessel, the weight, the "dew": copy), of Mr. Watt, of Mr. Cavendish, of Lavoisier. Read all pages; but record in table form only the numbers that relate to the burning of inflammable air; state the others in a line each. Recompute each number that you list.
+4. **Watt to Smeaton (1783): "attempted to demolish two of the most ancient elements - air and water".** Chapter 4 has it as OCR from Muirhead 1858 p. 329 (`lifejameswattwi01muirgoog`; see `ch04-lives.md`). Open the page image, copy the sentence and its date and its context (who wrote it, to whom, where, on what date), and say whether the letter is of 1783. Also find in the same book (Muirhead 1858, chapters on the years 1783 to 1785) each page that speaks of the water question or of Cavendish or Blagden; quote only what is a document of the time (a letter) and mark the rest type H.
+5. **Blagden's account.** The usual account has Blagden's letter to Crell (1786) on the history of the discovery (Crell's Chemische Annalen). Find the scan (archive.org; Google Books is refused; BSB digital if the fetch tool opens it) and the title, the volume, the page, the date. Record the sentences about the visit to Paris in June 1783, Lavoisier, and the date of Cavendish's experiments. "Not found" is valid; say what you searched. Also the account that Blagden printed or wrote in 1784 (Phil. Trans. 74? a note in Cavendish's paper? a letter to Banks printed in the Banks correspondence? Muirhead 1846?): record only what you meet.
+6. **Brief items (head, the one sentence on the dates, the page, type; or "not found").** Arago, "Éloge historique de James Watt" (1834; the passage on water: type H); Lord Brougham, Lives of Men of Letters and Science (1845), Watt: type H; De Luc, Idées sur la météorologie (1786 to 1787) on Watt's theory (if you meet it in a document at hand: do not search long). For each, only the sentences that give a date or cite a document.
+
+## Step 5 row to test (text in `EVIDENCE.md` REPORT 4.8, from line 4669)
+
+`A:Watt:P2.R1`: "water is composed of dephlogisticated air and phlogiston, deprived of part of their latent or elementary heat" (words partly legible in the OCR); gap noted: no measurement of his own on the proportions; "phlogiston" stands for inflammable air. Priority case 13 (line 4830): Watt, letter to Priestley of 26 April 1783 (his statement), letter to De Luc dated 26 Nov. (1783), read 29 April 1784, PT 74 p. 329. Verdict for the quoted sentence: confirmed IMG, confirmed OCR, differs, not found; and for each date.
+
+## Extra items for your report
+
+- The chain of Watt's argument in numbered steps with pages: where it uses a measurement of someone else, whose and where printed; where it uses latent heat (the link to chapter 4 and to Black); what each step needs that is not stated.
+- A table of all dates of the water question 1781 to 1784 (Warltire's experiment; Cavendish's work by his statement; Priestley's repetition; Watt's letter to Priestley; Blagden in Paris; Lavoisier and Laplace on 24 June 1783; Watt's letter to De Luc; the reading of Cavendish on 15 Jan. 1784; the reading of Watt on 29 Apr. 1784; the printing year of the volume), each with its source and its type D or R. Do not decide the priority: put the documents side by side. Say where the order of two events is not decided by the documents.
+- The words that each of the three authors uses for what inflammable air is, in a three-column table, with pages (Watt here; Cavendish and Lavoisier from the step 5 rows in `EVIDENCE.md` lines 4796 and 4718 only as the starting point: the other agents write the full column).
+
+
+### TASK-lavoisier.md
+
+# Task of agent `s6-lavoisier` (chapter 6) (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch06/ch06-lavoisier.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch06/lavoisier/`
+Script folder: `~/Downloads/my_history_book/code/ch06/step6-checks/lavoisier/`
+Prefix of your ledger rows: `S6-` (example: `L-S6-1`).
+
+Your sources are Lavoisier's memoirs on the synthesis and the decomposition of water (1783 to 1784), Monge's parallel memoir, and the Traité of 1789. Rule A of BRIEF-paper.md for each weighing and each volume; rule B for the inference "water is not a simple substance"; rule C for each definition. **Do not read** the memoir of 1774 on tin, the Opuscules, the memoir of 1775 on the principle, or the volume for 1777 (chapter 5 did: `ROOT/.ignore/step6/ch05/ch05-lavoisier.md`, `ch05-oxygen.md`). Another agent reads Cavendish's and Watt's papers and Priestley's paper of 1783. The lives agent reads the lives and the ties.
+
+**This task is the longest of the chapter. Work in this order and save the report after each source:** 1, 2, 3, then 4 to 6. Write `STATUS: COMPLETE` only when 1, 2 and 3 are done; mark 4 to 6 "not reached, with the reason" if you stop there. Read each page once.
+
+## Sources
+
+1. **Lavoisier, "Mémoire dans lequel on a pour objet de prouver que l'eau n'est point une substance simple, un élément proprement dit, mais qu'elle est susceptible de décomposition et de recomposition"** (`A:Lavoisier:P6.R1-R2`), Histoire de l'Académie royale des sciences, année 1781, **Mémoires**, pp. 468 to 494 (step 5; confirm the first and last page; pp. 468, 473, 474 seen). Scan `histoiredelacad81hist` (the Mém. part has its own leaf rule: test it on a known page). Read every page on the image. Record:
+   - the head: the title; the authors named under it (Lavoisier alone? "M. de la Place"?); the line of the reading (step 5: "Nov. 1783, public session of la Saint-Martin, with additions"): copy the words that the print has, and find the Histoire part of the same volume that reports the memoir (page, quote: what it says was read, on which day, and the opinion of the commissioners if one is named); the title page of the volume for the year of printing;
+   - **the earlier printing**: is the memoir (or a part) printed before 1784 in Rozier, Observations sur la physique (1783, perhaps the volume for Nov. or Dec. 1783 or a "Supplément") or elsewhere? Find the scan or the list of contents and say what you find; compare the text on the points of the weights, of the names (Blagden, Cavendish) and of the date;
+   - **the experiment of 24 June 1783** (step 5 row `A:Lavoisier:P6.R1`, p. 472, IMG: "Ce fut le 24 Juin 1783 que nous fîmes cette expérience, M. de la Place & moi, en présence de M.rs le Roi, de Vandermonde, de plusieurs autres Académiciens, & de M. Blagden ..."): copy the whole paragraph on the image with the sentence that follows ("ce dernier nous apprit que M. Cavendish avoit déjà essayé, à Londres, de brûler de l'air inflammable dans des vaisseaux fermés, & qu'il avoit obtenu une quantité d'eau très-sensible"), confirm it, and record the apparatus (the vessel, the volumes of the two airs in "pouces cubes" or "pintes", how the airs were made and measured, the way the spark was given, how the water was collected and weighed), every number (volumes, weights in livres, onces, gros, grains, the temperature, the barometer), the result (the weight of the water, the weight of the airs used, the acid, the loss), and each statement on the error. Step 5: "the synthesis of 24 June 1783 was not a weight balance; the proportions come from later work with Meusnier": test it;
+   - **the weights of the two airs and the proportion** (step 5 row `A:Lavoisier:P6.R2`: "usual figures by weight about 85 to 15"): find every place where the memoir prints a proportion of the two airs in water (by weight or by volume), the numbers, the page, and the densities of the two airs that it uses (the source of each density: whose measurement, which page). Recompute 85 and 15 (or the printed pair) from the printed inputs. If the memoir prints no such proportion, write so and say which text does (source 2, source 3);
+   - the argument in numbered steps with pages (premise, observation, conclusion): what is excluded (the water that was in the airs; a change of the vessel; the acid); the experiment of the decomposition that the memoir announces (Meusnier, source 2); the words that define "substance simple", "élément proprement dit", and the name that the memoir gives to the inflammable air and to the vital air (as printed on each page);
+   - where the memoir states or uses conservation of weight (the weight of the closed system is the same before and after): quote the sentence, or write "not stated";
+   - every person named (Cavendish, Priestley, Blagden, Watt, Macquer, Sigaud de la Fond, Warltire, Laplace, Le Roy, Vandermonde, Meusnier, Monge, Kirwan, others) with what he says and the class. **Does the memoir name Watt?** Does it print any addition after the reading (a note, a "depuis")? List each passage that refers to an event after the date of reading, with the words.
+2. **Meusnier and Lavoisier, "Mémoire où l'on prouve par la décomposition de l'eau, que ce fluide n'est point une substance simple, et qu'il y a plusieurs moyens d'obtenir en grand l'air inflammable qui y entre comme principe constituant"** (`A:Lavoisier:P7.R1`), Mém. Acad. 1781, **Mémoires**, starting p. 269 (step 5; find the last page). Same scan. Read every page on the image. Record: the head (authors, reading date as printed; the usual account says read on 21 Feb. 1784: test; the Histoire part); the apparatus (the gun barrel, the furnace, the retort, the vessel for the steam; the measures of the iron before and after); **each experiment in a table** with every number as printed (the weight of the water that disappears, of the iron before and after, the weight and the volume of the inflammable air, the temperature, the barometer, the duration); the result and the balance (does the gain of the iron equal the loss of the water, minus the weight of the inflammable air: the sums as printed against your sums; the weights in grains by the ratios of the Paris weights: print the ratio and the page where the memoir or the Traité prints it, or "conversion not found"); the density of the inflammable air that Meusnier and Lavoisier use (value, source, page; compare with Cavendish's 1766 value from the chapter 5 report, section 6); the persons named (Monge: his parallel experiment: the words; Cavendish; Priestley; Laplace; others) with the class; the division of the work between the two authors (does the print say who made the experiments and who wrote the text? copy any such sentence; Meusnier's name as it stands in the print). Step 5 says that this memoir "names Monge's parallel experiment": confirm the page and the words.
+   Also, **brief item**: the large experiment of Feb. 1785 (Meusnier, Lavoisier and others; the usual account: printed in the volume for 1784, Mém. Acad. 1784, printed 1787): find the head, the date, the weights of the water decomposed and the gas obtained, one quote, the page, and whether the Académie volume or the Traité is the first print. "Not found" is valid.
+3. **Lavoisier, Traité élémentaire de chimie, présenté dans un ordre nouveau et d'après les découvertes modernes** (Paris: Cuchet, 1789, 2 vols) (`A:Lavoisier:P8.R1`). Scan `b28777050_0003` (find the volume and the leaf rule on a known page; step 5 saw only a transcription, `traitlmentairede52489gut`: the transcription is not a printing: use it only to find the page). Read on the images:
+   - **the chapter on the fermentation** (Part I, chapter XIII "De la décomposition des substances végétales par la fermentation vineuse", usual pp. 140 to 141; test the chapter number and the pages): copy the sentence "rien ne se crée, ni dans les opérations de l'art, ni dans celles de la nature" and the whole paragraph with the principle "il y a une égale quantité de matière avant et après l'opération" and the sentence that says that the art of the experiment is founded on it; then **the table of the fermentation in full** (the quantities of sugar, water, yeast and the products: acid, water, alcohol, residue, with the units as printed; the equation of the "balance" that he writes in words) and recompute each sum and each difference. Step 5: "the fermentation numbers that follow do not balance as well as he says (usual account)": test it with the printed numbers;
+   - **the chapters on water** (the usual account: Part I, chapter VIII, "De la décomposition de l'eau, et ..."; test): the synthesis and the decomposition of water as the Traité reports them, with every number as printed (weights, volumes, the proportion in the water by weight and by volume, the densities of the two airs), the persons named (Meusnier, Cavendish, Priestley, Monge, Laplace, Watt, Blagden: say whether Watt is named anywhere in the Traité), the plate of the apparatus (the plate number and the figure; copy the explanation of the plate). Compare the numbers with the memoir of 1783 (source 1) and the memoir with Meusnier (source 2) and say where they differ;
+   - **the "Discours préliminaire"** and the "Avertissement": only the sentences that name a person who worked on water, or that state the order or the method (Condillac), or that say what Lavoisier takes as his own and what he takes from others; and the sentence on the credit to Meusnier, if any;
+   - **the table of weights and measures** of the Traité (the chapter or the part where the poids de marc is divided; usual: Part III): copy the division of the livre, the once, the gros and the grain, with the page, and the density of water in livres per pied cube if printed (the ratios that chapter 5 only implied: 72 grains to the gros, 576 grains to the once);
+   - **the names**: the page on which "gaz hydrogène" and "gaz oxygène" are introduced, the definition of each name word for word, and any sentence on the origin of the names ("Méthode de nomenclature chimique" of 1787: its title page and the page of the name "hydrogène" or "radical de l'eau": find the scan and give the head and one quote, label it);
+   - the **words** that the Traité uses for water as "composé" and for what a simple substance is ("le dernier terme auquel parvient l'analyse": test whether this wording is in the Discours préliminaire and copy it).
+   Does the first printing of 1789 differ from the transcription on these pages? Say which copy you opened.
+4. **Monge, "Mémoire sur le résultat de l'inflammation du gaz inflammable et de l'air déphlogistiqué dans des vaisseaux clos"**, Mém. Acad. 1783 (printed 1786; claim: test the title, the volume and the pages). Find the scan. Record the head and the date of reading; the experiment; every number as printed; the result (water, acid); the persons named (Lavoisier, Cavendish, Priestley, Meusnier); the class of each. If Monge's memoir is in the Histoire part of 1783 only as a summary, say so. "Not found" is valid.
+5. **Lavoisier, "Réflexions sur le phlogistique, pour servir de développement à la théorie de la combustion et de la calcination"**, Mém. Acad. 1783 (read 1783; printed 1786; claim: test). Brief item: the head, the date of reading, the pages, the place where it says that water is a compound and what it says on the inflammable air and on phlogiston, one quote, the persons named (Cavendish? Watt? Priestley?). Do not read the whole.
+6. **Priority stories of the conservation of matter.** Test at a document: "Lavoisier stated that matter is conserved" (the sentence of source 3: what does it say and not say: matter, "quantité de matière", the weight; chapter 5 found whether the memoir of 1774 states a conservation of weight: read `ch05-lavoisier.md`, chain of the argument, and cite it); "nothing is lost, nothing is created" ("rien ne se perd, rien ne se crée": is this wording in any text of Lavoisier that you read? Say "not found" if it is not); Lomonosov (letter to Euler 5 July 1748 OS and the dissertation of 1760: only if a print or a translation of the time or a public-domain translation is at hand; "closed" or "not found" is valid); Anaxagoras and Lucretius (named in the usual stories: do not search). One page each at most.
+
+## Step 5 rows to test (text in `EVIDENCE.md` REPORT 4.8, from line 4716)
+
+`A:Lavoisier:P6.R1`, `A:Lavoisier:P6.R2`, `A:Lavoisier:P7.R1`, `A:Lavoisier:P8.R1` (P8.R2, the table of simple substances with caloric and light, belongs to chapter 7: do not read it more than the page that you pass). Priority case 13 of REPORT 4.8 (line 4830) holds the three dates side by side. Verdict for each quoted sentence and each number: confirmed IMG, confirmed OCR, differs, not found.
+
+## Extra items for your report
+
+- The chain of the argument of the memoir of 1783 (source 1) and of the memoir with Meusnier (source 2) in numbered steps with pages, from the first premise to "l'eau n'est point une substance simple"; the assumption that each step needs and does not state; the alternative that is excluded and the one that is not (for example: that the iron calx contains water; that the inflammable air is water in another form; that phlogiston is the common matter of both).
+- A table of every weighing and every volume of sources 1 to 3 with the printed unit, your sum, and the page; the proportion of the two airs in water by weight and by volume, as each text prints it, side by side (Cavendish 423 to 1000 from the other agent is not for you), and the modern value (column "modern": the source of the value, or leave the column empty).
+- A table of the dates: the experiment, the reading, the volume year, the printing year, each with source and type (D or R); the date that the memoir gives to the news of Cavendish's experiments (before or after 24 June 1783).
+- The words that Lavoisier uses on each page for the airs (no "hydrogène" before 1787); the first page on which "hydrogène" appears in what you read.
+- Every place where Lavoisier names Cavendish, Blagden, Priestley or Watt in the memoirs and the Traité, with the class (use of work, judgement in print, tie). **A tie is a document in which the two persons act on each other: Lavoisier's statement that Blagden told him something is a document on one side of one meeting; say so in the class.**
+
+
+### TASK-lives.md
+
+# Task of agent `s6-lives` (chapter 6) (read BRIEF-common.md first; BRIEF-paper.md is not for you)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch06/ch06-lives.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch06/lives/`
+Script folder: `~/Downloads/my_history_book/code/ch06/step6-checks/lives/`
+Prefix of your ledger rows: `V6-` (example: `L-V6-1`).
+
+## Task
+
+Make the **life sheets** of the persons below, the **chapter timeline** of 1781 to 1789, the **tie events**, and a **list of public-domain images**. Three other agents read the technical texts (Cavendish 1783 to 1785; Watt 1784, the letters of 1846 and Priestley 1783; Lavoisier 1783, 1784, Monge and the Traité of 1789). Do not read those texts for their science; you may read prefaces, lives and letters. You may open one page of a technical text to take a quote that a tie needs (for example Lavoisier's paragraph of the experiment of 24 June 1783, Mém. Acad. 1781, p. 472).
+
+**Chapters 4 and 5 already made the whole lives of four persons. Do not make them again, and do not search again what they recorded or did not find. Make only the new events of 1781 to 1789 (Lavoisier: 1776 to 1793).** Open the sections named here before you search; each item is split into "already recorded" and "search".
+
+- **Cavendish (1731 to 1810).** Sheet in `ROOT/.ignore/step6/ch05/ch05-lives.md` section 2 (lines 32 to 72; 24 rows; four marks; his own words about himself 1750 to 1780: none found).
+  - Already recorded (reuse by reference, no new search): the death of Lord Charles in 1783 and the move to Hampstead and to the house at Montague Place and Gower Street, the library in Dean Street, Clapham (WIL 163, 161, 164; THO 3 to 4; OCR); the change from the allowance in his father's house to wealth after 1783 (the "change" mark is filled); the habits stories with their sources; Playfair's note of 1782 on Cavendish at the Royal Society Club (WIL 165 to 166); the statement "Blagden did not become Cavendish's assistant till at least 1782, and probably not till after the death of Lord Charles Cavendish in 1783" (WIL 160 note); the three Cavendish and Watt events of 1785, the three Cavendish and Priestley events and the "no tie" results (EVIDENCE lines 3274 to 3362). The "stakes" mark is "not found" for 1766 to 1777.
+  - Search (new): the exact date of Lord Charles's death (4 Apr. 1783: test: a document), the document for Blagden as assistant, Cavendish's offices at the Royal Society 1781 to 1789 (Council, Club; documents), the journey of 1785 (the journal quoted by Wilson p. 162), any text of Cavendish about the credit for the water result (the print of 1784 is read by the Cavendish agent: you take a quote only for a tie or a stake), and any letter of his own of 1781 to 1789.
+- **Watt (1736 to 1819).** Sheet in `ROOT/.ignore/step6/ch04/ch04-lives.md` Part B (lines 47 to 112) and Part E (timeline).
+  - Already recorded: the patents of 1781, 1782 and 1784 with their dates; FRSE 1784, FRS 1785, the Batavian Society 1787 (MUI p. 530); Heathfield 1789; the letter to Smeaton of 1783 (MUI p. 329, OCR: the Watt agent opens the page); De Luc as a witness in 1793 and 1796; T4-23 "Watt and Cavendish, Priestley, De Luc: pointer only".
+  - Search (new): the Lunar Society documents on the water question; the journey to Paris in 1786 with Boulton and the visit to Berthollet on bleaching (MUI chapter on 1786 to 1787); letters to and from Priestley and De Luc (the Watt agent gives the science; you give the tie class); the election to the Royal Society (certificate EC/1785/10: opened by step 5 as a catalogue record).
+- **Lavoisier (1743 to 1794).** Sheet in `ch05-lives.md` section 3 (lines 73 to 113; 28 rows to 1775 and 1793 to 1794), ties T-4 to T-11 (lines 220 to 316: Scheele, Bayen, Priestley after 1775, Guettard, Rouelle, Macquer, Baumé, Trudaine, Paulze, Turgot), and the four marks.
+  - Already recorded: the family, the Académie, the Ferme, the marriage of 16 Dec. 1771, the Régie and the Arsenal of 1775, the end of 1793 to 1794 and the sentence "La République n'a pas besoin de savants" (no eyewitness), the dates of the sealed note and of the reading of Nov. 1774, Priestley and Lavoisier after 1775 (T-6 a to d, two directions in print, no printed reply before 1800). **1776 to 1793 was not read.**
+  - Search (new): the Académie (pensionnaire, 1778), the Ferme and the Revolution to 1793 (only as dated acts that a document gives), the experiment of 24 June 1783 and the people present, the conversions to his theory (Berthollet 1785; Fourcroy; Guyton), the Méthode de nomenclature (1787) and the Annales de chimie (1789), the Traité (1789) and Marie-Anne's plates, the Commission des poids et mesures (1790). Four marks for 1776 to 1793 only. Sources: Grimaux 1888 (`b3377965x`; leaf rule in `ch05-lives.md` section 12), Oeuvres vols 1 to 6 (vol. 6 holds correspondence and notes), the registers printed in the Histoire parts. **Not found by chapter 5, do not search again** (`ch05-lives.md` line 796): the Académie's registers (election of 1768; opening of the sealed note; the reading of Nov. 1774), the text of the arrêt of 30 Mar. 1775, Marie-Anne's own documents (memoirs, drawings), Oeuvres vol. 6.
+- **Priestley (1733 to 1804).** Sheet in `ch05-lives.md` section 4 (lines 114 to 144; 18 rows), T-1 Shelburne, T-2 Franklin, T-3 Cavendish. Already recorded: the riot of July 1791 (his own text), the Leeds and Shelburne posts and incomes. Search (new): 1781 to 1791 only (Birmingham; the Lunar Society; the water experiments; the letters to Watt, Cavendish and De Luc; his opposition to Lavoisier). Six to ten rows.
+
+New whole lives (home chapter 6: whole life in depth):
+- **Charles Blagden (1748 to 1820).** Supporting. Birth at Wotton-under-Edge (17 Apr. 1748: test); the Edinburgh MD (1768); the army medical service in America (1776 to 1780?); Cavendish's assistant; the visit to Paris in June 1783 (his own words: a letter to Banks? the diary? the letter to Crell 1786: the Watt agent searches Crell; you search the Banks and Royal Society papers and Blagden's papers (REC); the Royal Society Secretary 1784 to 1797; the quarrel in the Royal Society of 1783 to 1784; the knighthood of 1792; the death at Arcueil on 26 Mar. 1820 in Berthollet's house (test it); the legacy to Cavendish's heirs? (the "1,000 l. legacies on Wilson p. 134 are Blagden's", ch05 flag 6: test). Sources: the Dictionary of National Biography (1886, Wikisource: SEC); Wilson 1851; Thorpe 1921; Jungnickel and McCormmach (open-access chapters at `mprl-series.mpg.de`); Muirhead 1846; the Royal Society catalogue (`catalogues.royalsociety.org`, curl). Four marks.
+- **Jean-Baptiste Meusnier (1754 to 1793).** Supporting (co-author of the decomposition). Birth at Tours (19 June 1754: test); the engineer officer; the Académie (adjoint 1784); the airship of 1783 to 1784 (plans: a document of the time: the Académie's Mémoires 1784 or Meusnier's own memoir; test); his death at Mainz (13 or 14 June 1793: test). 8 to 12 dated rows; four marks if the sources give them.
+- **Gaspard Monge (1746 to 1818).** Supporting. Whole life to 1789 in depth (Beaune; Mézières; the Académie 1780; the memoir on the water of 1783; the marriage; the navy examiner 1783; his friendship with Berthollet and Lavoisier); one line on the later life (the École polytechnique 1794 and Egypt). Four marks for the years to 1789.
+- **Claude-Louis Berthollet (1748 to 1822).** Supporting. Whole life to 1789 in depth (Talloires; Turin; Paris 1772; physician to the Duc d'Orléans; the Académie 1780; the Gobelins 1784; the chlorine bleaching 1785 to 1787 and the visit of Watt; his conversion to Lavoisier's theory in 1785: the document; the nomenclature of 1787); one line on the later life (Arcueil; the Society of Arcueil; the Essai de statique chimique 1803: chapter 10 will take it). Four marks for the years to 1789.
+- **Jean-André De Luc (1727 to 1817).** Ties only, with five to eight dated rows (the Geneva watchmaker's son; the reader to Queen Charlotte from 1773; Fellow of the Royal Society 1773; his letters to Watt and his opinions on Cavendish's paper, 1 March 1784; witness for Boulton and Watt in 1793 and 1796: ch04 has it).
+- **Pierre-Simon Laplace (1749 to 1827).** One line only and the tie with Lavoisier of 24 June 1783 (his home chapter is 7).
+- **Ties only (no life sheet):** John Warltire, Joseph Banks, Richard Kirwan, Antoine-François Fourcroy, Guyton de Morveau, Jean-Baptiste Le Roy, Alexandre-Théophile Vandermonde, Pierre-Joseph Macquer, Marie-Anne Paulze Lavoisier (as engraver of the plates and as translator and note-taker, only the documents), Matthew Boulton (only in the visit to Paris of 1786).
+
+## The life sheet of each person
+
+A table of dated events. Columns: date (as printed, with a calendar flag where needed) | event (one line) | source and page | type D, R or H | label IMG, OCR, REC, SEC or NO | quote (for an event that the chapter can show as a scene, and for each setback, change and stakes item).
+
+The book judges a life by four marks. For each person with a sheet, say which events fill each mark, or write "not found":
+- **whole life:** dated events in the early life, in the working life and in the late life, apart from the papers;
+- **setback:** a failure, a loss or an exclusion, with its outcome;
+- **change:** the person's situation or view at two dates, and the two are different;
+- **stakes:** what the person could gain or lose by the work (post, income, priority, name), from a document. No motive is invented: a stake needs a document that states it. (For the water question: what each of Cavendish, Watt and Lavoisier says in a document of the time about credit or priority.)
+
+## The chapter timeline, 1781 to 1789
+
+One table, in date order, of each dated act of the persons above that a document gives: experiments, printings, letters, readings at the Académie and at the Royal Society, appointments, journeys, meetings. Each row: date | act | source and page | type | label. Include: Warltire's experiment of 1781 (Priestley's account); Cavendish's summer of 1781 (his own statement, type R); the Priestley and Cavendish contact (EVIDENCE line 3326); Watt to Priestley, 26 Apr. 1783; the death of Lord Charles Cavendish (1783); the eudiometer paper (Phil. Trans. 73, 1783: the reading date from the print); Blagden in Paris (June 1783); 24 June 1783; Priestley's paper of 1783; Watt to De Luc (1783); the reading of Lavoisier at the Académie (Nov. 1783); Cavendish read on 15 Jan. 1784; Meusnier and Lavoisier read (21 Feb. 1784?); Watt read on 29 Apr. 1784; De Luc to Watt (1 Mar. 1784); Watt to Fry (15 May 1784); the Royal Society quarrel; Cavendish's second paper (2 June 1785); Cavendish at Birmingham (Aug. 1785); the dinner (Oct. 1785); Watt FRS (24 Nov. 1785); the large experiment of Feb. 1785; Berthollet's conversion (1785); Watt in Paris (1786); the nomenclature (1787); the Traité (1789).
+
+## Ties: search targets
+
+For each pair, find tie events with a document and a quote, or report "no tie found" with the list of what you searched. **Reuse the events of `EVIDENCE.md` lines 3274 to 3362 (Cavendish with Watt, Priestley, Davy; Lavoisier; Black); do not search them again and do not contradict them.** You may upgrade a quote that step 5 copied from a secondary page (Wilson 1851 p. 162 note; Muirhead 1858 p. 385, already IMG; Royal Society EC/1785/10 catalogue record) to IMG when you open the page.
+- **The visitor tie of the chapter: Cavendish visits Watt at Birmingham, August 1785.** Test the two sides: Cavendish's journal (Wilson 1851 p. 162 note; the original is at Chatsworth) and Watt's side (letters, notes; the Birmingham Archives catalogue, MS 3219). What does each document say about the purpose (the steam engine, the latent heat, the water question)? Was the water question mentioned in any document of 1785? "No document on the water question" is a valid result.
+- **Cavendish and Watt, 1783 to 1784 (the dispute).** Search the letters printed in Muirhead 1846 (`correspondenceof00wattrich`) for the lines that name Cavendish or Blagden (the Watt agent reads the letters for their science and gives the table of documents; you give only the class of each pair: a tie needs a document in which the two act on each other). The result of step 5 stands unless you find a document.
+- **Watt – Priestley** (letters of 1783 to 1784; the Lunar Society; their friendship: the documents), **Watt – De Luc** (letters; the friendship; De Luc's visits to Birmingham), **Watt – Blagden** (any letter; the dinner of Oct. 1785 is in step 5), **Watt – Berthollet** (the visit of 1786 and the bleaching: letters, the documents), **Watt – Lavoisier** (any contact: Lavoisier's letter or a visit; "no tie found" is expected: test), **Watt – Boulton** (only where the visit to Paris needs it).
+- **Cavendish – Blagden** (assistant: the date and the document; Wilson p. 160 note says "not till at least 1782"; Blagden's own statements), **Blagden – Lavoisier** (Paris, June 1783: Lavoisier's own paragraph, Mém. Acad. 1781, p. 472, and Blagden's own account: both sides; the class: a meeting, in one document of each side), **Blagden – Banks** (employment of Blagden by the Royal Society; letters), **Blagden – Berthollet** (the friendship; the death at Arcueil).
+- **Lavoisier – Laplace** (24 June 1783: joint experiment; the document: Lavoisier's paragraph and the Histoire part; keep it short: chapter 7 takes the joint memoir on heat), **Lavoisier – Meusnier** (the joint memoir; the large experiment of 1785; Meusnier's role: documents), **Lavoisier – Monge** (the parallel experiment of 1783; their contact: the Académie; Monge's memoir), **Lavoisier – Berthollet** (1785: the conversion; the nomenclature; Berthollet's own sentence; their joint work on the nomenclature in 1787 with Guyton and Fourcroy), **Lavoisier – Priestley after 1775** (the dispute in print in the two directions? only dated documents of 1781 to 1790), **Lavoisier – Cavendish** (step 5: no tie found; test only 1781 to 1789; the news of Blagden is not a tie), **Lavoisier – Kirwan** (the phlogiston debate of 1787 to 1789: the translation of Kirwan's Essay by Madame Lavoisier, with the notes of the French chemists: a dispute in the two directions? the documents; short).
+- **Cavendish – Priestley** (1781 to 1789: reuse the events; add only what is new), **Cavendish – Banks and the Royal Society Club** (documents of 1781 to 1789 only), **Priestley – Watt – Boulton** (Lunar Society: only dated documents that bear on the water question).
+- **Test the line of the chapter plan: "cross-over: Watt, an engine builder, prints a theory of water in 1784 (Phil. Trans.)"** and the visitor tie: report what the documents show for each pair; "no tie found" is a valid answer.
+
+Use the event format: date, place, act; class check (tie, judgement in print, use of work); source; type; quote; quote status (IMG, OCR, SEC, not obtained); competing accounts.
+
+## Images (the user wants many: portraits, families, homes, institutions, places)
+
+List public-domain images that the chapter can show. **Public domain only (age or a PD mark); no CC BY or CC BY-SA; the Wellcome files are CC BY: excluded.** **Reuse by reference, and do not search again:** `ch05-lives.md` section 9 (31 rows: Cavendish rows 1 to 10, Lavoisier and Marie-Anne rows 11 to 17 including the David portrait, the drawing of the respiration experiment and Traité Pl. VII figs 1, 15, 17; Priestley, Shelburne, Franklin rows 19 to 27; Scheele, Bergman, Bayen) and `ch04-lives.md` Part H (Watt, Boulton, Smeaton and the others). **Not found by chapter 5, do not search again:** the Arsenal laboratory, the Académie at the Louvre, the hôtel on the Boulevard de la Madeleine, Lavoisier's balance (Musée des arts et métiers), Fieldhead, Calne, the Alexander watercolour of Cavendish with a holder's statement.
+New searches: Blagden (portrait; Wotton-under-Edge; Arcueil), Meusnier (portrait; the airship plates; Mainz 1793), Monge (portraits by Rouget or Naudet: test the date), Berthollet (portraits; the house at Arcueil), De Luc (portrait), Watt (a portrait of 1780 to 1790, if ch04 has none; Heathfield; Soho House at Birmingham as the place of the visit of 1785; the Lunar Society), Cavendish (the Royal Society at Somerset House from 1780; the Royal Society Club; the house at Clapham is in ch05 row 4), Lavoisier (the plates of the Traité that show the water apparatus and the gasometer, signed "Paulze Lavoisier sculpsit": which plate and figure; other portraits than the David), the title pages of Phil. Trans. vols 73 to 75, of Mém. Acad. 1781, of the Traité (1789), of the Méthode de nomenclature chimique (1787), of Muirhead 1846. For each: identity, date of the image, artist, holder, URL (Wikimedia Commons file page or archive.org leaf), reuse status as the holder states it, and on what the identification rests (a caption, a holder record, an engraved name). Do not download large files. The Wikimedia Commons API answers 429 to rapid queries: wait 3 to 8 seconds between calls (chapter 5: the first two script versions failed with 429).
+
+## Report, in this order
+
+1. Summary for the main agent (600 words or less): for each person the four marks (filled or not found), the count of tie events with a quote, and the flags.
+2. New events of Cavendish 1781 to 1789. 3. New events of Watt 1781 to 1789. 4. Lavoisier 1776 to 1793 (with the four marks). 5. Priestley 1781 to 1791. 6. Life sheets of Blagden, Meusnier, Monge, Berthollet; De Luc and Laplace (short).
+7. Chapter timeline, 1781 to 1789.
+8. Tie events (event format), then "no tie found" items.
+9. Ledger rows (format in BRIEF-common.md) for each life claim and tie claim that the chapter can use. An event that is in a life sheet with source, type, label and quote does not need a second copy: refer to its row.
+10. Images.
+11. Usual stories that you tested and could not support (examples to test: "Lavoisier was told of Cavendish's result by Blagden and then made the experiment"; "Lavoisier learned the whole of Cavendish's conclusion in June 1783"; "Watt and Cavendish quarrelled over water" (the documents); "Cavendish never spoke with Watt before 1785"; "Blagden died in Berthollet's house"; "Meusnier died of wounds at Mainz"; "Lavoisier paid for his laboratory out of the tax farm" (ch05 tested; add only new); "Lavoisier's wife translated Kirwan to attack him"; "Berthollet was the first to accept Lavoisier's theory").
+12. Not found. 13. Sites and tools.
+
 
