@@ -59,7 +59,7 @@ def load(name):
 EV = [  # (date, label, colour, string printed in the chapter)
  (date(1731, 10, 10), "10 Oct 1731: Cavendish born at Nice (§5.1)", TEAL, "10 October 1731"),
  (date(1743, 8, 26), "26 Aug 1743: Lavoisier born at Paris (§5.3)", ORANGE, "26 August 1743"),
- (date(1749, 11, 24), "24 Nov 1749: Cavendish admitted at Peterhouse (§5.1)", TEAL, "24 November 1749"),
+ (date(1749, 12, 5), "5 Dec 1749 (24 Nov OS): Cavendish admitted at Peterhouse (§5.1)", TEAL, "24 November 1749"),
  (date(1766, 5, 12), "12 May 1766: Cavendish's paper received (§5.1)", TEAL, "12 May 1766"),
  (date(1766, 11, 13), "13 Nov 1766: the last reading of the paper (§5.2)", TEAL, "13 November 1766"),
  (date(1771, 12, 16), "16 Dec 1771: Lavoisier marries Marie-Anne Paulze (§5.3)", ORANGE, "16 December 1771"),

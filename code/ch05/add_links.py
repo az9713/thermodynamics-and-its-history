@@ -16,7 +16,7 @@ P = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "ch05" / "chapter
 AO = "https://archive.org/details/"
 IDS = """BIUSante_43133x01 CarlWilhelmSche00Sche b22281824 b28037108 b30532401_0004
 bim_eighteenth-century_philosophical-transactio_royal-society-great-bri_1767_56 bub_gb_PoBojwoQc-oC dli.ernet.161840
-histoiredelacad74hist histoiredelacad75hist histoiredelacad77hist jstor-105491 memoirsofdrjosep01prie observationsetm05pari
+histoiredelacad74hist histoiredelacad75hist histoiredelacad77hist jstor-105491 jstor-106051 memoirsofdrjosep01prie observationsetm05pari
 scientificpaper00cavegoog""".split()
 alt = "|".join(re.escape(i) for i in sorted(IDS, key=len, reverse=True))
 TICKED = re.compile(r"(?<!\[)`(" + alt + r")`(?!\]\()")

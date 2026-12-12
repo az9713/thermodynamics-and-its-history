@@ -96,7 +96,8 @@ INTERNAL = re.compile(
     r"REPORT \d|CH0\d-|[Ll]edger|LEDGER|LIVES|EVIDENCE|Annex [AB]|design 3\.|BOOK-DESIGN|BOOK-SPEC|main agent|this writer|the writer of this|"
     r"\bframe\b|\bFrame\b|\btie T\d|\bT-[A-Z]\d|\bT4-\d|(?<![:/])\bT\d{1,2}\b(?!-)|\bL-[A-Z]\d|5:L-|E-line|\.py\b|decision \d|page map|page-map|working list|life sheet|lives sheet|"
     r"\(Part \d\)|\bPart \d\.\d\b|\bstep \d|\bin this step|of this step|plan's|\bplan (?:dates|wrote|says|gives)|\bthe plan\b(?! of a )|plan of (?:this|the) chapter|\bbrief\b|\bagent\b|record's table|"
-    r"the report of this|of the report\b|\bthe report(?:'s)?\b(?! of H)|\bscript\b|units\.py|\bW2\b|\bCH0[45]|\bT-\d+\b|this stage|HANDOFF|CHAPTER-LIST|ch0\d/")
+    r"the report of this|of the report\b|\bthe report(?:'s)?\b(?! of H)|\bscript\b|units\.py|\bW2\b|\bCH0[45]|\bT-\d+\b|this stage|HANDOFF|CHAPTER-LIST|ch0\d/|"
+    r"earlier reading(?!s)|earlier pass|earlier reader|search result|search tool|re-open|not re-read|chapter list|list of chapters|for this section|Where the record")
 for i, line in enumerate(nocom.split("\n"), 1):
     if line.startswith("[^") or line.lstrip().startswith(("<figure", "<img", "<figcaption", "</fig", "<div")):
         continue
@@ -107,6 +108,28 @@ for i, line in enumerate(nocom.split("\n"), 1):
         if m.group(0) == "frame" and ("upper part of the frame" in line or 'a frame "12 inches' in line):
             continue
         fails.append(f"internal citation in body, line {i}: ...{line[max(0, m.start() - 40):m.end() + 30]}...")
+
+# ---------------------------------------------------------------- the notes (stage R, 2026-12-12; model: code/ch04/xref_check.py)
+# 4a. A note names no working file or working step. Ids of the form 5:L-V5-9 and 5:T-4 are allowed;
+#     a tie id written T-4 without the prefix "5:" is not.
+NOTE_INTERNAL = re.compile(
+    r"EVIDENCE|REPORT \d|LEDGER|[Ll]edger|LIVES|CH0[45]|\bframe\b|\bFrame\b|E-line|main agent|\bstep [0-9]|\bstep-6|\bW[12]\b|search tool|search result|"
+    r"\(via Exa|\bExa\b|\bagent\b|task file|\bplan wrote|the plan's|\bthe plan\b|\bThe plan\b|lives report|this stage|previous stage|in this session|an earlier session|"
+    r"this section|this episode|this task|earlier reading|earlier reader|earlier pass|re-opened|re-open|re-read|chapter list|list of chapters|HANDOFF|CHAPTER-LIST|"
+    r"(?<![\w:])T-\d+")
+# 4b. A note shows a type letter D, R or H, or says that it is not a claim about the past (brief, hard rule 1; design 3.7).
+NOTE_TYPE = re.compile(r"\b[Tt]ypes? [DRH]\b|\b[Tt]ypes?: [DRH]\b|Not a claim about the past")
+n_notes = 0
+for i, line in enumerate(nocom.split("\n"), 1):
+    m = re.match(r"\[\^([^\]]+)\]:", line)
+    if not m:
+        continue
+    n_notes += 1
+    for mm in NOTE_INTERNAL.finditer(line):
+        fails.append(f"working name in note {m.group(1)}, line {i}: ...{line[max(0, mm.start() - 40):mm.end() + 30]}...")
+    if not NOTE_TYPE.search(line):
+        fails.append(f"note {m.group(1)} has no type letter D, R or H")
+print(f"notes checked for working names and type letters: {n_notes}")
 
 # ---------------------------------------------------------------- section pointers written as equation numbers
 head_end = raw.index("## 5.1 London, 1731 to 1766.")

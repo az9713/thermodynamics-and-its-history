@@ -123,6 +123,7 @@ check(close(M_CO2 / M_AIR, 1.5194, 0.0005), "modern: CO2 is 1.519 times heavier 
 # Calendar: Old Style is 11 days behind New Style from 1 March 1700 to 13 September 1752 (Gregorian from 14 September 1752 in England).
 OS_TO_NS = datetime.timedelta(days=11)
 check(date(1733, 3, 13) + OS_TO_NS == date(1733, 3, 24), "13 March 1733 OS = 24 March 1733 NS (Priestley's birth)")
+check(date(1749, 11, 24) + OS_TO_NS == date(1749, 12, 5), "24 November 1749 OS = 5 December 1749 NS (Cavendish's admission at Peterhouse)")
 
 # =====================================================================================
 section("1. Episode 5.1: Cavendish 1766, Part I (inflammable air)")
@@ -247,8 +248,9 @@ print("12 May 1766:", weekday(rec), "; 29 May 1766:", weekday(read1), "; 6 Nov 1
 cav_b, cav_d = D(1731, 10, 10), D(1810, 2, 24)
 check(age(cav_b, cav_d) == (78, 4, 14), "Cavendish 10 Oct 1731 to 24 Feb 1810: 78 y 4 m 14 d (in the 79th year)")
 check(age(D(1731, 10, 10), D(1766, 5, 12)) == (34, 7, 2), "Cavendish at receipt of the paper: 34 y 7 m 2 d")
-check(age(D(1731, 10, 10), D(1749, 11, 24)) == (18, 1, 14), "Cavendish at Peterhouse entry: 18 y 1 m 14 d")
-check(age(D(1749, 11, 24), D(1753, 2, 23)) == (3, 2, 30), "Peterhouse: 24 Nov 1749 to 23 Feb 1753: 3 y 2 m 30 d")
+check(age(D(1731, 10, 10), D(1749, 12, 5)) == (18, 1, 25), "Cavendish at Peterhouse entry, 24 Nov 1749 OS = 5 Dec 1749 NS: 18 y 1 m 25 d")
+check(age(D(1749, 12, 5), D(1753, 2, 23)) == (3, 2, 18), "Peterhouse: 5 Dec 1749 NS to 23 Feb 1753: 3 y 2 m 18 d")
+check(age(D(1731, 10, 10), D(1749, 11, 24)) == (18, 1, 14) and age(D(1749, 11, 24), D(1753, 2, 23)) == (3, 2, 30), "if the printed 24 Nov 1749 were NS: 18 y 1 m 14 d and 3 y 2 m 30 d")
 print("12 Apr 1757 (father's thermometer note):", weekday(D(1757, 4, 12)), "; Cavendish at that date:", age(cav_b, D(1757, 4, 12)))
 # Paper pages: article XIX pp. 141 to 184 = 44 pages (printed); manuscript L&P/4/334 has 33 pages
 check(184 - 141 + 1 == 44, "article XIX: pp. 141 to 184 = 44 pages (the manuscript of the archive: 33 pages)")

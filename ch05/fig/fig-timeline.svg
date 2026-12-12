@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="594.72pt" height="438.518617pt" viewBox="0 0 594.72 438.518617" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="608.211375pt" height="438.518617pt" viewBox="0 0 608.211375 438.518617" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -21,8 +21,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 438.518617 
-L 594.72 438.518617 
-L 594.72 0 
+L 608.211375 438.518617 
+L 608.211375 0 
 L 0 0 
 z
 " style="fill: #0f172a"/>
@@ -39,8 +39,8 @@ L 288.647918 81.692745
 " clip-path="url(#p51cecc2c92)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
-    <path d="M 328.924747 408.906702 
-L 328.924747 104.10466 
+    <path d="M 329.118938 408.906702 
+L 329.118938 104.10466 
 " clip-path="url(#p51cecc2c92)" style="fill: none; stroke: #334155; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
@@ -1517,13 +1517,52 @@ z
    </g>
    <g id="line2d_26">
     <g clip-path="url(#p51cecc2c92)">
-     <use xlink:href="#m55e0111593" x="328.924747" y="104.10466" style="fill: #2dd4bf; stroke: #0f172a; stroke-width: 1.5"/>
+     <use xlink:href="#m55e0111593" x="329.118938" y="104.10466" style="fill: #2dd4bf; stroke: #0f172a; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_3">
-    <!-- 24 Nov 1749: Cavendish admitted at Peterhouse (§5.1) -->
-    <g style="fill: #cbd5e1" transform="translate(335.372747 106.584347) scale(0.092 -0.092)">
+    <!-- 5 Dec 1749 (24 Nov OS): Cavendish admitted at Peterhouse (§5.1) -->
+    <g style="fill: #cbd5e1" transform="translate(335.566938 106.584347) scale(0.092 -0.092)">
      <defs>
+      <path id="Georgia-44" d="M 4553 2191 
+Q 4553 1625 4340 1209 
+Q 4128 794 3788 528 
+Q 3444 263 3016 131 
+Q 2588 0 2131 0 
+L 294 0 
+L 294 222 
+Q 384 222 529 239 
+Q 675 256 722 278 
+Q 816 319 858 398 
+Q 900 478 900 591 
+L 900 3791 
+Q 900 3897 864 3981 
+Q 828 4066 722 4116 
+Q 625 4163 512 4184 
+Q 400 4206 319 4213 
+L 319 4434 
+L 2256 4434 
+Q 2656 4434 3043 4311 
+Q 3431 4188 3719 3978 
+Q 4109 3700 4331 3250 
+Q 4553 2800 4553 2191 
+z
+M 3788 2194 
+Q 3788 2641 3669 3002 
+Q 3550 3363 3322 3631 
+Q 3106 3888 2792 4034 
+Q 2478 4181 2094 4181 
+Q 1966 4181 1805 4176 
+Q 1644 4172 1566 4169 
+L 1566 759 
+Q 1566 475 1731 365 
+Q 1897 256 2241 256 
+Q 2638 256 2934 397 
+Q 3231 538 3416 788 
+Q 3609 1050 3698 1395 
+Q 3788 1741 3788 2194 
+z
+" transform="scale(0.015625)"/>
       <path id="Georgia-39" d="M 3300 1613 
 Q 3300 1069 3128 589 
 Q 2956 109 2634 -253 
@@ -1555,6 +1594,55 @@ Q 2622 1275 2626 1312
 Q 2631 1350 2631 1419 
 Q 2631 1463 2634 1525 
 Q 2638 1588 2638 1650 
+z
+" transform="scale(0.015625)"/>
+      <path id="Georgia-53" d="M 3066 2034 
+Q 3206 1878 3273 1692 
+Q 3341 1506 3341 1259 
+Q 3341 672 2906 290 
+Q 2472 -91 1828 -91 
+Q 1531 -91 1234 1 
+Q 938 94 722 225 
+L 588 -3 
+L 338 -3 
+L 294 1516 
+L 547 1516 
+Q 625 1234 729 1007 
+Q 834 781 1006 584 
+Q 1169 400 1386 290 
+Q 1603 181 1891 181 
+Q 2106 181 2267 237 
+Q 2428 294 2528 397 
+Q 2628 500 2676 639 
+Q 2725 778 2725 959 
+Q 2725 1225 2575 1454 
+Q 2425 1684 2128 1803 
+Q 1925 1884 1662 1982 
+Q 1400 2081 1209 2169 
+Q 834 2338 626 2611 
+Q 419 2884 419 3325 
+Q 419 3578 522 3797 
+Q 625 4016 816 4188 
+Q 997 4350 1244 4442 
+Q 1491 4534 1759 4534 
+Q 2066 4534 2308 4440 
+Q 2550 4347 2750 4222 
+L 2878 4434 
+L 3128 4434 
+L 3153 2963 
+L 2900 2963 
+Q 2831 3216 2745 3447 
+Q 2659 3678 2522 3866 
+Q 2388 4047 2194 4155 
+Q 2000 4263 1719 4263 
+Q 1422 4263 1212 4072 
+Q 1003 3881 1003 3606 
+Q 1003 3319 1137 3130 
+Q 1272 2941 1528 2819 
+Q 1756 2709 1976 2629 
+Q 2197 2550 2403 2459 
+Q 2591 2378 2764 2275 
+Q 2938 2172 3066 2034 
 z
 " transform="scale(0.015625)"/>
       <path id="Georgia-6d" d="M 5503 0 
@@ -1633,58 +1721,69 @@ L 5503 0
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#Georgia-32"/>
-     <use xlink:href="#Georgia-34" x="55.859375"/>
-     <use xlink:href="#Georgia-20" x="112.353516"/>
-     <use xlink:href="#Georgia-4e" x="136.474609"/>
-     <use xlink:href="#Georgia-6f" x="213.183594"/>
-     <use xlink:href="#Georgia-76" x="267.089844"/>
-     <use xlink:href="#Georgia-20" x="316.748047"/>
-     <use xlink:href="#Georgia-31" x="340.869141"/>
-     <use xlink:href="#Georgia-37" x="383.837891"/>
-     <use xlink:href="#Georgia-34" x="434.082031"/>
-     <use xlink:href="#Georgia-39" x="490.576172"/>
-     <use xlink:href="#Georgia-3a" x="547.167969"/>
-     <use xlink:href="#Georgia-20" x="578.417969"/>
-     <use xlink:href="#Georgia-43" x="602.539062"/>
-     <use xlink:href="#Georgia-61" x="666.748047"/>
-     <use xlink:href="#Georgia-76" x="717.138672"/>
-     <use xlink:href="#Georgia-65" x="766.796875"/>
-     <use xlink:href="#Georgia-6e" x="815.136719"/>
-     <use xlink:href="#Georgia-64" x="874.21875"/>
-     <use xlink:href="#Georgia-69" x="931.640625"/>
-     <use xlink:href="#Georgia-73" x="960.9375"/>
-     <use xlink:href="#Georgia-68" x="1004.150391"/>
-     <use xlink:href="#Georgia-20" x="1062.353516"/>
-     <use xlink:href="#Georgia-61" x="1086.474609"/>
-     <use xlink:href="#Georgia-64" x="1136.865234"/>
-     <use xlink:href="#Georgia-6d" x="1194.287109"/>
-     <use xlink:href="#Georgia-69" x="1282.373047"/>
-     <use xlink:href="#Georgia-74" x="1311.669922"/>
-     <use xlink:href="#Georgia-74" x="1346.191406"/>
-     <use xlink:href="#Georgia-65" x="1380.712891"/>
-     <use xlink:href="#Georgia-64" x="1429.052734"/>
-     <use xlink:href="#Georgia-20" x="1486.474609"/>
-     <use xlink:href="#Georgia-61" x="1510.595703"/>
-     <use xlink:href="#Georgia-74" x="1560.986328"/>
-     <use xlink:href="#Georgia-20" x="1595.507812"/>
-     <use xlink:href="#Georgia-50" x="1619.628906"/>
-     <use xlink:href="#Georgia-65" x="1680.615234"/>
-     <use xlink:href="#Georgia-74" x="1728.955078"/>
-     <use xlink:href="#Georgia-65" x="1763.476562"/>
-     <use xlink:href="#Georgia-72" x="1811.816406"/>
-     <use xlink:href="#Georgia-68" x="1852.783203"/>
-     <use xlink:href="#Georgia-6f" x="1910.986328"/>
-     <use xlink:href="#Georgia-75" x="1964.892578"/>
-     <use xlink:href="#Georgia-73" x="2022.412109"/>
-     <use xlink:href="#Georgia-65" x="2065.625"/>
-     <use xlink:href="#Georgia-20" x="2113.964844"/>
-     <use xlink:href="#Georgia-28" x="2138.085938"/>
-     <use xlink:href="#Georgia-a7" x="2175.585938"/>
-     <use xlink:href="#Georgia-35" x="2225.585938"/>
-     <use xlink:href="#Georgia-2e" x="2278.417969"/>
-     <use xlink:href="#Georgia-31" x="2305.371094"/>
-     <use xlink:href="#Georgia-29" x="2348.339844"/>
+     <use xlink:href="#Georgia-35"/>
+     <use xlink:href="#Georgia-20" x="52.832031"/>
+     <use xlink:href="#Georgia-44" x="76.953125"/>
+     <use xlink:href="#Georgia-65" x="151.855469"/>
+     <use xlink:href="#Georgia-63" x="200.195312"/>
+     <use xlink:href="#Georgia-20" x="245.605469"/>
+     <use xlink:href="#Georgia-31" x="269.726562"/>
+     <use xlink:href="#Georgia-37" x="312.695312"/>
+     <use xlink:href="#Georgia-34" x="362.939453"/>
+     <use xlink:href="#Georgia-39" x="419.433594"/>
+     <use xlink:href="#Georgia-20" x="476.025391"/>
+     <use xlink:href="#Georgia-28" x="500.146484"/>
+     <use xlink:href="#Georgia-32" x="537.646484"/>
+     <use xlink:href="#Georgia-34" x="593.505859"/>
+     <use xlink:href="#Georgia-20" x="650"/>
+     <use xlink:href="#Georgia-4e" x="674.121094"/>
+     <use xlink:href="#Georgia-6f" x="750.830078"/>
+     <use xlink:href="#Georgia-76" x="804.736328"/>
+     <use xlink:href="#Georgia-20" x="854.394531"/>
+     <use xlink:href="#Georgia-4f" x="878.515625"/>
+     <use xlink:href="#Georgia-53" x="952.929688"/>
+     <use xlink:href="#Georgia-29" x="1009.033203"/>
+     <use xlink:href="#Georgia-3a" x="1046.533203"/>
+     <use xlink:href="#Georgia-20" x="1077.783203"/>
+     <use xlink:href="#Georgia-43" x="1101.904297"/>
+     <use xlink:href="#Georgia-61" x="1166.113281"/>
+     <use xlink:href="#Georgia-76" x="1216.503906"/>
+     <use xlink:href="#Georgia-65" x="1266.162109"/>
+     <use xlink:href="#Georgia-6e" x="1314.501953"/>
+     <use xlink:href="#Georgia-64" x="1373.583984"/>
+     <use xlink:href="#Georgia-69" x="1431.005859"/>
+     <use xlink:href="#Georgia-73" x="1460.302734"/>
+     <use xlink:href="#Georgia-68" x="1503.515625"/>
+     <use xlink:href="#Georgia-20" x="1561.71875"/>
+     <use xlink:href="#Georgia-61" x="1585.839844"/>
+     <use xlink:href="#Georgia-64" x="1636.230469"/>
+     <use xlink:href="#Georgia-6d" x="1693.652344"/>
+     <use xlink:href="#Georgia-69" x="1781.738281"/>
+     <use xlink:href="#Georgia-74" x="1811.035156"/>
+     <use xlink:href="#Georgia-74" x="1845.556641"/>
+     <use xlink:href="#Georgia-65" x="1880.078125"/>
+     <use xlink:href="#Georgia-64" x="1928.417969"/>
+     <use xlink:href="#Georgia-20" x="1985.839844"/>
+     <use xlink:href="#Georgia-61" x="2009.960938"/>
+     <use xlink:href="#Georgia-74" x="2060.351562"/>
+     <use xlink:href="#Georgia-20" x="2094.873047"/>
+     <use xlink:href="#Georgia-50" x="2118.994141"/>
+     <use xlink:href="#Georgia-65" x="2179.980469"/>
+     <use xlink:href="#Georgia-74" x="2228.320312"/>
+     <use xlink:href="#Georgia-65" x="2262.841797"/>
+     <use xlink:href="#Georgia-72" x="2311.181641"/>
+     <use xlink:href="#Georgia-68" x="2352.148438"/>
+     <use xlink:href="#Georgia-6f" x="2410.351562"/>
+     <use xlink:href="#Georgia-75" x="2464.257812"/>
+     <use xlink:href="#Georgia-73" x="2521.777344"/>
+     <use xlink:href="#Georgia-65" x="2564.990234"/>
+     <use xlink:href="#Georgia-20" x="2613.330078"/>
+     <use xlink:href="#Georgia-28" x="2637.451172"/>
+     <use xlink:href="#Georgia-a7" x="2674.951172"/>
+     <use xlink:href="#Georgia-35" x="2724.951172"/>
+     <use xlink:href="#Georgia-2e" x="2777.783203"/>
+     <use xlink:href="#Georgia-31" x="2804.736328"/>
+     <use xlink:href="#Georgia-29" x="2847.705078"/>
     </g>
    </g>
    <g id="line2d_27">
@@ -2034,45 +2133,6 @@ z
     <!-- 16 Dec 1771: Lavoisier marries Marie-Anne Paulze (§5.3) -->
     <g style="fill: #cbd5e1" transform="translate(236.155753 173.820092) scale(0.092 -0.092)">
      <defs>
-      <path id="Georgia-44" d="M 4553 2191 
-Q 4553 1625 4340 1209 
-Q 4128 794 3788 528 
-Q 3444 263 3016 131 
-Q 2588 0 2131 0 
-L 294 0 
-L 294 222 
-Q 384 222 529 239 
-Q 675 256 722 278 
-Q 816 319 858 398 
-Q 900 478 900 591 
-L 900 3791 
-Q 900 3897 864 3981 
-Q 828 4066 722 4116 
-Q 625 4163 512 4184 
-Q 400 4206 319 4213 
-L 319 4434 
-L 2256 4434 
-Q 2656 4434 3043 4311 
-Q 3431 4188 3719 3978 
-Q 4109 3700 4331 3250 
-Q 4553 2800 4553 2191 
-z
-M 3788 2194 
-Q 3788 2641 3669 3002 
-Q 3550 3363 3322 3631 
-Q 3106 3888 2792 4034 
-Q 2478 4181 2094 4181 
-Q 1966 4181 1805 4176 
-Q 1644 4172 1566 4169 
-L 1566 759 
-Q 1566 475 1731 365 
-Q 1897 256 2241 256 
-Q 2638 256 2934 397 
-Q 3231 538 3416 788 
-Q 3609 1050 3698 1395 
-Q 3788 1741 3788 2194 
-z
-" transform="scale(0.015625)"/>
       <path id="Georgia-2d" d="M 2128 1453 
 L 266 1453 
 L 266 1944 
@@ -2530,57 +2590,6 @@ z
    <g id="text_10">
     <!-- 30 Sep 1774: Scheele's letter to Lavoisier (§5.7) -->
     <g style="fill: #cbd5e1" transform="translate(293.138359 263.467751) scale(0.092 -0.092)">
-     <defs>
-      <path id="Georgia-53" d="M 3066 2034 
-Q 3206 1878 3273 1692 
-Q 3341 1506 3341 1259 
-Q 3341 672 2906 290 
-Q 2472 -91 1828 -91 
-Q 1531 -91 1234 1 
-Q 938 94 722 225 
-L 588 -3 
-L 338 -3 
-L 294 1516 
-L 547 1516 
-Q 625 1234 729 1007 
-Q 834 781 1006 584 
-Q 1169 400 1386 290 
-Q 1603 181 1891 181 
-Q 2106 181 2267 237 
-Q 2428 294 2528 397 
-Q 2628 500 2676 639 
-Q 2725 778 2725 959 
-Q 2725 1225 2575 1454 
-Q 2425 1684 2128 1803 
-Q 1925 1884 1662 1982 
-Q 1400 2081 1209 2169 
-Q 834 2338 626 2611 
-Q 419 2884 419 3325 
-Q 419 3578 522 3797 
-Q 625 4016 816 4188 
-Q 997 4350 1244 4442 
-Q 1491 4534 1759 4534 
-Q 2066 4534 2308 4440 
-Q 2550 4347 2750 4222 
-L 2878 4434 
-L 3128 4434 
-L 3153 2963 
-L 2900 2963 
-Q 2831 3216 2745 3447 
-Q 2659 3678 2522 3866 
-Q 2388 4047 2194 4155 
-Q 2000 4263 1719 4263 
-Q 1422 4263 1212 4072 
-Q 1003 3881 1003 3606 
-Q 1003 3319 1137 3130 
-Q 1272 2941 1528 2819 
-Q 1756 2709 1976 2629 
-Q 2197 2550 2403 2459 
-Q 2591 2378 2764 2275 
-Q 2938 2172 3066 2034 
-z
-" transform="scale(0.015625)"/>
-     </defs>
      <use xlink:href="#Georgia-33"/>
      <use xlink:href="#Georgia-30" x="55.175781"/>
      <use xlink:href="#Georgia-20" x="116.552734"/>

@@ -233,7 +233,9 @@ check(close(F(38400, 7) / (F(90424) / F(43, 4)), 0.6521, 5e-4), "N(bladder, 800)
 section("F. The life of Cavendish (ages, weekdays)")
 b = D(1731, 10, 10)
 d_end = D(1810, 2, 24)
-rows = [("Peterhouse entry 24 Nov 1749", D(1749, 11, 24), (18, 1, 14)),
+# 24 Nov 1749 is an English date before 14 Sep 1752: Old Style (Wilson prints no style); New Style it is 5 Dec 1749 (11 days later)
+check(D(1749, 11, 24) + datetime.timedelta(days=11) == D(1749, 12, 5), "24 Nov 1749 OS = 5 Dec 1749 NS")
+rows = [("Peterhouse entry 24 Nov 1749 OS = 5 Dec 1749 NS", D(1749, 12, 5), (18, 1, 25)),
         ("Peterhouse exit 23 Feb 1753", D(1753, 2, 23), (21, 4, 13)),
         ("thermometer note 12 Apr 1757", D(1757, 4, 12), (25, 6, 2)),
         ("receipt 12 May 1766", rec, (34, 7, 2)),
@@ -244,7 +246,11 @@ for nm, dt, exp in rows:
     print("%-32s %-10s age %s" % (nm, wd(dt), a))
     if exp:
         check(a == exp, nm + " age " + str(exp))
-check(age(D(1749, 11, 24), D(1753, 2, 23)) == (3, 2, 30), "Peterhouse residence 3 y 2 m 30 d")
+check(age(D(1749, 12, 5), D(1753, 2, 23)) == (3, 2, 18), "Peterhouse residence from 5 Dec 1749 NS: 3 y 2 m 18 d")
+check(wd(D(1749, 12, 5)) == "Friday", "5 Dec 1749 NS was a Friday")
+# if the printed 24 Nov 1749 were New Style (the value of the text in brackets)
+check(age(D(1749, 11, 24), D(1753, 2, 23)) == (3, 2, 30), "if NS: Peterhouse residence 3 y 2 m 30 d")
+check(age(b, D(1749, 11, 24)) == (18, 1, 14) and wd(D(1749, 11, 24)) == "Monday", "if NS: age 18 y 1 m 14 d, a Monday")
 check(wd(D(1757, 4, 12)) == "Tuesday", "12 Apr 1757 was a Tuesday")
 check(wd(d_end) == "Saturday", "24 Feb 1810 was a Saturday")
 check(age(b, D(1766, 11, 13)) == (35, 1, 3), "age at 13 Nov 1766: 35 y 1 m 3 d")
