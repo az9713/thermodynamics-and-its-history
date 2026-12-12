@@ -46371,4 +46371,3779 @@ List public-domain images that the chapter can show. **Reuse by reference, and d
 9. Usual stories that you tested and could not support (examples to test, from recollection: "Dulong lost an eye and fingers in an explosion of nitrogen chloride" (the document); "Dulong was a poor orphan who left the École polytechnique without a degree" (the document); "Petit entered the École polytechnique at 16 and held a doctorate at 20" (the document); "Petit died of tuberculosis at 28" (the document); "Dulong and Petit won the prize of the Académie in 1818" (the document); "Dulong and Berzelius measured the composition of water together at Arcueil" (the letter); "Berzelius accepted the rescalings of the weights by 1826" (task `atoms`); "Dalton and Berzelius quarrelled in print" (the two prints); "Berzelius visited Dalton in 1818" (the document)).
 10. Not found. 11. Sites and tools.
 
+# PART 18. Step 6 reports for chapter 11 (seventeenth session, 2026-12-12)
+
+Copied by `code/ch11/ch11_copy_step6.py`, word for word, from `.ignore/step6/ch11/`. Four agents wrote them, one for each file. All four start with `STATUS: COMPLETE`. The ledger prefixes are L-H11 (heats; 21 rows as `###` blocks), L-S11 (sound; 30 rows as `###` blocks), L-T11 (theory; 32 rows as `###` blocks) and L-V11 (lives; 28 rows as `###` blocks); the lives report also has 15 tie events T-1 to T-15 (Part 7). The sound report was written by two agents; it ends with an ADDENDUM (A.1 to A.7) that corrects some of its own lines; where they differ the addendum holds (ledger mark 4). The theory report has its own headings `# PART 1.` to `# PART 6.`; they are parts of that report, not book parts. Words in the summaries: heats 288, sound 241, theory 283, lives 298; they are copied as written. Not reached by any agent: the report of the Institut on the prize of 1811 to 1813, the commissioners and the day of the judgement; Gay-Lussac's note of July 1812 (Annales 83); the Journal de physique of 1813; the second printing of Newton (1713) and Motte (1729); Lagrange (Turin, 1759 to 1760) and Euler (Berlin, 1759 to 1760); Laplace's papers in the Connaissance des temps for 1824 and 1825 and chapter II of livre XII of the Mécanique céleste; pp. 435 to 452 of the second part of Desormes and Clément (Journal de physique 89) except p. 428 to 429; a print by Gay-Lussac or Welter that gives the ratio (22 volumes searched, none found); the cahier months of Arago's report, of Laplace's note of 1822 and of Poisson 1823; page 325 of Poisson 1808 (not in the scan); the plates of the three Annales volumes and of the Journal de physique; portraits of Desormes, Clément, Delaroche, Bérard and Welter; the deed of Arcueil (1806); the Bureau des longitudes minutes of 22 May and 5 June 1822.
+
+## REPORT 18.1 Gay-Lussac, Premier essai (Mémoires de la Société d'Arcueil, tome 1, 1807, pp. 180 to 203; read 15 Sept. 1806) and Extrait d'un Mémoire sur la capacité des gaz pour le calorique (Annales de chimie 81, 1812, pp. 98 to 108); Delaroche and Bérard, Mémoire sur la détermination de la chaleur spécifique des différens gaz (Annales de chimie 85, 1813, pp. 72 to 182); the earlier values of Crawford, Lavoisier and Laplace (pointers); usual stories tested (file `ch11-heats.md`)
+
+STATUS: COMPLETE
+
+# ch11-heats (stage S6b, chapter 11, task heats): report
+
+## SUMMARY AND FLAGS (under 300 words)
+Sources 1 to 3 are done, sources 4 to 6 are done except the items listed as not reached. Ledger rows L-H11-1 to L-H11-21. Scripts `gl1807.py`, `gl1812.py` and `delaroche.py` print PASS.
+
+- **Gay-Lussac 1807 (read Mon. 15 Sept. 1806, pp. 180 to 203):** the print states equal fall and rise, not "no net change". Hydrogen at 0.76 m: fall 0.92, rise 0.77. Two flasks of 12 litres. **Step 5 end page 204 differs: the paper ends at p. 203.**
+- **Gay-Lussac 1812 (read Mon. 20 Jan. 1812, an extract, tome 81 pp. 98 to 108):** equal capacity per equal volume. He calls his flask experiment open to "une autre explication". He does not name Delaroche or Bérard.
+- **Delaroche and Bérard (tome 85, pp. 72 to 182):** air 0.2669 against water, per weight (p. 155). The "1 and 1.24 at 1 and 1.36" is 1 : 1.2396 for pressures 0.7405 m and 1.0058 m (ratio 1.3583), not atmospheres. Sound: one passage, pp. 160 to 161, Laplace and Poisson (1/116, 1 degree).
+- **Date differs:** the print gives the prize question on Mon. 7 Jan. 1811, award at the beginning of 1813, not a contest of 1812.
+- **FLAGs (14):** air 1 at 0.76 m printed 15.644, computed 15.695; olefiant per weight 1.5763 against 1.5711; steam against water 0.8470 against 0.837; tube correction 2.5 against 2.79; compression scaled effect 1.2127 does not reproduce (1.1954 or 1.2045); water-current effect 20.713 against 20.8125; second way carries a 2.6 per cent pressure question; nitrous oxide compound 0.2404 against 0.2610; two table 2 row misprints.
+- **Not found:** the Institut report and commissioners; Gay-Lussac's note of July 1812 (tome 83) not opened. The Laplace tie to the print is left to `ch11-sound.md`.
+
+---
+
+## SOURCE 1. Gay-Lussac, "Premier essai pour déterminer les variations de température qu'éprouvent les gaz en changeant de densité, et considérations sur leur capacité pour le calorique" (read 1806, printed 1807)
+
+### 1.1 Head (IMG unless marked)
+- Title as printed (p. 180, leaf 193, IMG): "PREMIER ESSAI / *Pour déterminer les variations de température qu'éprouvent les gaz en changeant de densité, et considérations sur leur capacité pour le calorique.* / PAR M. GAY-LUSSAC. / Lu à l'Institut le 15 septembre 1806." Author line has no title and no first name. Running head of the following pages: "Premier essai" (even pages) and "Sur les gaz et la chaleur" (odd pages).
+- Weekday of 15 Sept. 1806 (Python, `gl1807.py`): **Monday**. The reading is in 1806; the print is in 1807 (the preface of tome 1 is signed "Arcueil, 9 juillet 1807", a **Thursday**). The paper names no commissioners and prints no report of the Institut.
+- First and last printed page: **pp. 180 to 203** (IMG: p. 180 head at leaf 193; the text ends at p. 203, leaf 216, with a rule under it; p. 204 begins the next paper "Sur la vaporisation des corps", "Lu à la Société, le 26 février 1807", OCR). The table of contents of the volume (OCR of the last leaves, not compared with the image) prints "Premier essai pour déterminer les variations de température qu'éprouvent les gaz en changeant de densité, et considérations sur leur capacité pour le calorique, par M. Gay-Lussac ... 180" and "Sur la vaporisation des corps, par M. Gay-Lussac ... 204" (OCR "2Q&"). **Differs from step 5 row P2 ("pp. 180 to 204"): the paper ends at p. 203; p. 204 is the next paper.**
+- Volume: *Mémoires de physique et de chimie, de la Société d'Arcueil*, TOME PREMIER, Paris, J. J. Bernard, quai des Augustins, M. DCCC. VII; "Imprimerie de H. L. Perronneau" (OCR of the title leaves). **First printing** (tome 1 is the first volume of the Société; no reprint opened).
+- Scan: IA `bub_gb_EWc7AAAAcAAJ` (Google scan; metadata licence URL `publicdomain/mark/1.0`; the pages carry the notice "Digitized by Google"). OCR: `s6a/bub_gb_EWc7AAAAcAAJ_djvu.txt`, head at offset 225,608.
+- **Leaf rule: leaf = printed page + 13.** Tested on p. 177 (leaf 190, IMG), p. 180 (leaf 193), p. 182 (leaf 195), p. 183 (leaf 196), p. 184 (leaf 197), p. 185 (leaf 198), p. 187 (leaf 200), p. 188 (leaf 201), p. 189 (leaf 202), p. 190 (leaf 203), p. 191 (leaf 204), p. 195 (leaf 208), p. 196 (leaf 209), p. 199 (leaf 212), p. 200 (leaf 213), p. 201 (leaf 214), p. 202 (leaf 215), p. 203 (leaf 216): each running head read on the image. (The OCR gives wrong page numbers: "i83" for 182, "l85" for 183, "ig4"; do not use the OCR numbers.)
+- Preface of the volume (OCR, offsets 2,000 to 5,500; `ch10-lives.md` read it as images): "Elle se réunit tous les 1 5 jours à Arcueil", "La Société voit avec orgueil le nom de M. La Place inscrit sur sa liste", list of nine names (La Place, C. L. Berthollet, Biot, Gay-Lussac, Humboldt, Thenard, Decandolle, Collet-Descostils, A. B. Berthollet), "Arcueil, 9 juillet 1807". **The preface does not name this memoir.** The memoir **has no printed address, no commissioners, no report**.
+- Printed in this volume with the memoir: Gay-Lussac's "Sur la vaporisation des corps" (p. 204, read 26 Feb. 1807) follows it; Humboldt and Gay-Lussac "Observations sur l'intensité et l'inclinaison des forces magnétiques" opens the volume ("Lu à l'Institut le 8 septembre 1806": also a Monday, Python). Two readings at the Institut of 8 and 15 Sept. 1806 are both Mondays.
+
+### 1.2 Data table (every number copied from the page image; averages as printed)
+Quantities: "densité de l'air exprimée par le baromètre" (the density is given as the height of mercury, in metres, that the gas pressure balances: the print says "Densité ... exprimée par le baromètre"; column heads word for word below); "Froid produit dans le ballon n°. 1" and "Chaleur produite dans le ballon n°. 2" in degrees of the centigrade thermometer ("o°,61" = 0.61 degree).
+
+| Gas | page (leaf) | density (m of mercury) | Froid, ballon n°1 (deg) | Chaleur, ballon n°2 (deg) | fall - rise | fall + rise | number of experiments averaged (page) |
+|---|---|---|---|---|---|---|---|
+| air atmosphérique | 188 (201) | 0,76 | 0,61 | 0,58 | +0,03 | 1,19 | six (p. 187: "résultats moyens de six expériences") |
+| air | 188 | 0,38 | 0,34 | 0,34 | 0,00 | 0,68 | same |
+| air | 188 | 0,19 | 0,20 | 0,20 | 0,00 | 0,40 | same |
+| gaz hydrogène | 195 (208) | 0,76 | 0,92 | 0,77 | +0,15 | 1,69 | four (p. 195: "moyens de quatre expériences") |
+| hydrogène | 195 | 0,38 | 0,54 | 0,54 | 0,00 | 1,08 | four (p. 196: "le résultat moyen de quatre expériences") |
+| gaz acide carbonique | 199 (212) | 0,76 | 0,56 | 0,50 | +0,06 | 1,06 | five (p. 198: "résultats moyens de cinq expériences", OCR) |
+| acide carbonique | 199 | 0,38 | 0,30 | 0,31 | -0,01 | 0,61 | five |
+| gaz oxigène | 199 | 0,76 | 0,58 | 0,56 | +0,02 | 1,14 | one ("dans une seule expérience, il est vrai, mais faite avec beaucoup de soins", p. 199) |
+| oxigène | 199 | 0,38 | 0,31 | 0,32 | -0,01 | 0,63 | one |
+
+Notes on the table:
+- **The OCR damages these tables**: it reads "o°,54" for the air row 2 rise (the print has "0°,34"), "oo,54" and "o°,2O". Use the image values above.
+- Column heads, word for word (p. 188): "DENSITÉ DE L'AIR exprimée par le baromètre." / "FROID PRODUIT dans le ballon n°. 1." / "Chaleur produite dans le ballon n°. 2." (hydrogen: "DENSITÉ du gaz hydrogène exprimée par le baromètre.", etc.).
+- No gas other than the four (air, hydrogen, carbonic acid, oxygen) is tabulated. **Nitrogen ("azote") has no experiment**: it is inferred (p. 201: "puisque les gaz oxigène et azote diffèrent peu en pesanteur spécifique, il en résulteroit qu'ils auroient à très-peu-près la même capacité").
+- The tables give no pressure in the usual sense, no temperature of the room per experiment (a range: "l'un n'ayant varié qu'entre 19 et 21 degrés centigrades, et l'autre qu'entre o^m,755 et o^m,765", pp. 186-187), no individual experiment, no sizes other than the vessels (below).
+- Script: `code/ch11/step6-checks/heats/gl1807.py` prints PASS. It prints `FLAG` for rows whose fall and rise differ by more than 0.01 degree (the printed division of the thermometer) and more than 1 per cent: **four rows at density 0,76** (air +0,03 = 4.9 per cent of the larger; hydrogen +0,15 = 16.3 per cent; carbonic acid +0,06 = 10.7 per cent; oxygen +0,02 = 3.4 per cent). Three rows differ by exactly 0,01 (carbonic acid and oxygen at 0,38): at the limit of the printed division, no FLAG for precision. Air at 0,38 and 0,19 and hydrogen at 0,38: difference 0,00.
+- The ratios of the air rows to the density: density ratios 1, 1/2, 1/4; fall ratios 1.000, 0.557, 0.328; rise ratios 1.000, 0.586, 0.345 (computed). The author says (p. 189) that the numbers 0,61, 0,34, 0,20 "ne suivent pas exactement le rapport des densités de l'air; ils diminuent suivant une loi moins rapide".
+
+### 1.3 Apparatus, procedure, conditions (words of the paper)
+- p. 183 (IMG): "J'ai pris deux ballons à deux tubulures, chacun de douze litres de capacité. A l'une des tubulures de chaque ballon étoit adapté un robinet, et à l'autre un thermomètre à alcool très-sensible, dont les degrés centigrades pouvoient être facilement divisés en centièmes." Translation by the agent: "I took two flasks with two necks, each of twelve litres capacity. To one neck of each flask a stopcock was fitted, and to the other a very sensitive alcohol thermometer whose centigrade degrees could easily be divided into hundredths." **Vessel sizes: both 12 litres (equal). Precision of the thermometer: divisions of 0.01 degree "facilement" (his words; no error stated).** The two thermometers (one in each flask) are the thermometers; the first flask n°. 1 holds the gas, n°. 2 is empty ("j'appellerai n°. 1 le ballon où est enfermé le gaz ... et n°. 2 celui qui est vide. C'est dans le premier qu'il se produit du froid, et dans le second de la chaleur", p. 186, OCR).
+- p. 183 (IMG): earlier he used an air thermometer "construit d'après les principes de M. le comte de Rumford, ou d'après ceux de M. Leslie; mais quoique infiniment plus sensible que celui à alcool, plusieurs inconvéniens auxquels je puis remédier maintenant, m'avoient fait préférer ce dernier, parce qu'il me donnoit des résultats plus comparables."
+- p. 183 (IMG): drying: "Pour éviter les effets de l'humidité, j'ai mis dans chaque ballon du muriate de chaux desséché." Procedure (pp. 183-184, IMG): vacuum in both flasks, check that they hold it, fill one with the gas; "Environ douze heures après, j'établissois entre eux une communication au moyen d'un tuyau de plomb, et en ouvrant les robinets, le gaz se précipitoit alors dans le ballon vide jusqu'à ce que l'équilibre de pression fût rétabli de part et d'autre. Pendant ce tems, le thermomètre éprouvoit des variations que je notois avec soin." (Waiting time 12 hours; the gas is allowed to equalise with the room before the opening.)
+- p. 186-187 (p. 187 IMG; p. 186 OCR): the room thermometer varied only "entre 19 et 21 degrés centigrades" and the barometer "entre o^m,755 et o^m,765"; "les corrections qu'il y auroit à faire dans les résultats sont très-peu considérables, et peuvent être négligées" (p. 187, IMG).
+- p. 187 (IMG): halving procedure: "j'ai opéré successivement sur de l'air dont les densités décroissoient comme les nombres 1, 1/2, 1/4, etc. Pour cela, après avoir fait passer l'air du récipient n°. 1 dans le récipient vide n°. 2, j'ai fait de nouveau le vide dans ce dernier, et j'ai attendu que l'équilibre de température fût parfaitement rétabli de part et d'autre. A cause de l'égalité de capacité des deux récipiens, la densité de l'air se trouvoit alors réduite à moitié." He stopped at one eighth ("je me suis borné à la réduire au huitième; car au-delà les variations de température, qui vont sans cesse en diminuant, auroient pu difficilement être observées avec exactitude"), but the tables print densities 0,76, 0,38, 0,19 (the 0,19 is a quarter of 0,76).
+- Time of the flow (p. 195, IMG): "j'ai trouvé constamment que le tems de l'écoulement étoit de 11''" for air, not varying with the density; for hydrogen and carbonic acid the orifice was narrowed or set "jusqu'à ce que le tems de l'écoulement fût égal" (pp. 195, 198, 199): hydrogen flows faster than air through the same opening ("L'écoulement du gaz hydrogène a été instantané, comparativement à celui de l'air atmosphérique", p. 192, OCR). Time of the whole effect: "d'environ deux minutes" (p. 189, IMG). The flow was timed by a small paper disc of 2 cm diameter on a lever with silk threads under the opening of the stopcock; the opening was varied with a device built by "M. Fortin" (disc with a sector opening, a second half-disc rotating by friction) (pp. 193-194, OCR). No drawing and no plate is printed (the leaves 193 to 216 carry text and tables only; IMG for the leaves viewed, OCR for 205, 206, 207, 210, 211).
+
+### 1.4 Argument in numbered steps (the order of the print)
+1. (p. 180-181, IMG for p. 180, OCR for 181) The occasion: in the eudiometric work with Humboldt (Journal de Physique, tome 60: footnote p. 180, IMG "(1) Journal de Physique, tom. 60.") they found that the spark does not inflame a mixture of oxygen and hydrogen completely "lorsque les deux gaz étoient entre eux comme 10 est à 1", and that nitrogen put in the place of the excess oxygen stopped the combustion at nearly the same point. Their explanation (p. 181, OCR): "le calorique, dégagé dans la combinaison, se trouvant absorbé par les parties de chaque gaz qui n'y étoient pas entrées, la température se trouvoit abaissée au-dessous du point nécessaire à la combustion". Inference they drew: oxygen and nitrogen "avoient sûrement une capacité égale pour le calorique"; "nous avions conservé l'opinion, moi en particulier, qu'il étoit très-possible que tous les gaz eussent la même capacité pour le calorique." (OCR.) **First sentence in what I read that says that gases may have equal capacity for caloric: p. 181.** The "spark in a mixture of oxygen and hydrogen" lines: confirmed (the flag of S6a is answered: the spark did not produce a complete inflammation at 10 to 1).
+2. (p. 182, IMG) After returning from the journey with Humboldt "en Italie et en Allemagne" he made direct experiments; "J'ai communiqué mon projet à M. Berthollet, qui m'a beaucoup engagé à l'exécuter, et il y a pris lui-même, ainsi que M. Laplace, le plus vif intérêt. S'il est flatteur pour moi de pouvoir citer ici ces deux illustres savans, qui m'honorent de leur estime, je dois déclarer en même tems que je dois beaucoup à leurs conseils éclairés. C'est à Arcueil, dans le cabinet de physique de M. Berthollet, que mes expériences ont été faites." Result announced: "des résultats inattendus, contraires à ceux que j'avois soupçonnés". (Translation by the agent: "I told Berthollet of my plan; he urged me to carry it out and took the keenest interest in it himself, as did Laplace. ... I owe much to their enlightened advice. It is at Arcueil, in Berthollet's physics cabinet, that my experiments were made.")
+3. (pp. 182-183, IMG) The method: starting from two facts "que les gaz se dilatent tous également par la chaleur, et qu'ils occupent des espaces qui sont entre eux en raison inverse des poids qui les compriment" (the law of Charles/Dalton and Mariotte: **no name is printed for either; no "Charles", no "Mariotte"**), "j'ai pensé, avec M. Dalton (1), qu'en les mettant tous dans les mêmes circonstances, et en diminuant également la pression qui leur seroit commune, on pourroit voir, par les changemens de température que produiroient les augmentations de volume, s'ils avoient ou non des capacités égales pour le calorique." Footnote (1) (IMG, leaf 195): "Journal des Mines, tom. 13, p. 257." **(The OCR reads "tom. i5"; the image has "13".)** Dalton is cited for the idea of the method, not for a datum.
+4. (pp. 184-185, IMG) First trial on air at Arcueil "avec MM. Laplace et Berthollet": "j'ai pu observer, avec MM. Laplace et Berthollet, que l'air, en entrant du ballon plein dans le ballon vide, a fait monter le thermomètre, comme plusieurs physiciens l'ont déjà annoncé." (Translation by the agent: "I could observe, with Laplace and Berthollet, that the air, entering the empty flask from the full one, made the thermometer rise, as several physicists have already announced.") **A document that Laplace was present at one of the experiments: p. 184, a statement of Gay-Lussac himself, no date.** He then states the old inference ("quelques physiciens avoient conclu que la capacité de l'air dilaté pour le calorique, est plus grande que celle de l'air condensé, et qu'un espace vide doit renfermer plus de calorique que le même espace occupé par de l'air") and rejects it for equal volumes: "rien n'autorise à croire que la même chose doit avoir lieu ... il n'est pas prouvé que la quantité de celui qui est absorbé soit plus grande que celle qui a été emportée. Par conséquent, l'opinion de ceux qui croient qu'un espace vide contient plus de calorique qu'un espace plein d'air, et qui n'est appuyée que sur ces considérations, est absolument sans fondement." (p. 185, IMG).
+5. (p. 185-186) Against Leslie: "On ne peut croire, avec M. Leslie, que c'est l'air resté dans le récipient, à cause du vide imparfait, qui, venant à éprouver une grande réduction de volume par l'effet de celui qu'on y fait entrer, donne naissance à toute cette chaleur." (p. 185, IMG.) His reason: the cold or heat would then be small with a small volume admitted; instead "il se dégage toujours de la chaleur"; and "malgré le vide le plus parfait que j'aie pu produire dans un de mes récipiens, j'ai toujours vu le thermomètre s'élever d'une manière très-marquée" (p. 186, OCR). Conclusion (p. 186, OCR): "plus un espace est vide, et plus il s'en dégage de la chaleur lorsque l'air extérieur y pénètre." **No Biot, no sound, no "proportional to the change of volume" in the sense of Biot 1802**: the only proportionality is the one that he finds between the thermometer readings and the densities (step 7).
+6. (pp. 186-189) Experiment on air, the table of p. 188 (IMG), "résultats moyens de six expériences" (p. 187): "les plus grands écarts au-dessus ou au-dessous de cette moyenne n'ont été que de 0,05, la densité de l'air étant exprimée par 0^m,76: quand les densités étoient exprimées par 0^m,38 et 0^m,19, ils ont été beaucoup plus petits" (p. 188, IMG). **The only statement of scatter in the paper.** Statement of the result (p. 189, IMG): "si on considère les résultats qui sont compris dans la deuxième et la troisième colonnes horisontales, on voit que les variations de température sont parfaitement égales entre elles. Je me crois donc suffisamment autorisé à conclure que lorsqu'on fait passer un volume donné d'air d'un récipient dans un autre qui soit vide et de même capacité, les variations de température sont égales de part et d'autre dans chaque récipient." **The word is "égales" ("parfaitement égales" for rows 2 and 3 of the air table; for row 1 he says that 0,61 against 0,58 is "déjà assez petite pour qu'on pût l'attribuer à quelques circonstances dont on peut entrevoir l'influence, ou même aux erreurs de l'observation", pp. 188-189). Not "à peu près".**
+7. (pp. 189-190, IMG) The numbers 0,61, 0,34, 0,20 "ne suivent pas exactement le rapport des densités de l'air; ils diminuent suivant une loi moins rapide." Explanation: the whole effect takes about two minutes; heating and cooling "sont d'autant plus grands dans le même tems, que la différence de température des milieux est plus grande"; so 0,20 deviates less from a quarter of 0,61 than 0,34 from a half; conclusion "il est probable que lorsqu'on condense ou dilate l'air, les variations de température qu'il éprouve sont proportionnelles à ses variations de densité." Then: "le nombre 0,20 a été moins influencé par les causes d'erreur que les deux autres ... le nombre 0,61, ... est trop foible, et il devroit être porté au moins à 0,80." (4 x 0,20 = 0,80; computed.) **A correction by the author from a hypothesis, not a measurement.** He adds that even 0,80 "n'exprime pas encore exactement tout le calorique qui a été absorbé ou dégagé. Pour avoir une idée de sa quantité, il faudroit avoir égard aux masses des récipiens et du thermomètre, qui sont très-considérables par rapport à celle de l'air. Un thermomètre à air, placé dans les mêmes circonstances que le thermomètre à alcool, a indiqué 5°,0, au lieu de 0°,61 qu'a indiqué ce dernier." (p. 190, IMG; the ratio 5.0/0.61 = 8.2, computed). **A statement of a systematic error: the alcohol thermometer reads about one eighth of the air thermometer; the vessel and the thermometer have large heat capacities compared with the air.** He promises to return to it.
+8. (p. 190-191) Moisture: "Pour éviter les effets de l'humidité, j'ai été obligé de me servir de deux récipiens, dans l'un desquels étoit du muriate de chaux pour dessécher l'air. Mais quand j'ai fait entrer directement l'air extérieur dans le récipient vide, les effets thermométriques ont été presque doublés" (p. 191, IMG). (No number printed; the humid air gave nearly twice the effect.)
+9. (p. 191, IMG) The vacuum: "Cette loi, que les effets thermométriques suivent le même rapport que les densités de l'air, nous conduit à conclure qu'en diminuant ou en augmentant subitement un espace parfaitement vide, il ne s'y produira aucune variation de température. J'ai ainsi diminué l'espace vide d'un large tube barométrique, dans lequel j'avois placé une des boules d'un thermomètre à air très-sensible, et soit en inclinant le baromètre, soit en le redressant, je n'ai apperçu aucun changement de température." **This is the nearest sentence in the paper to the usual statement "a gas expanding into a vacuum does not change its temperature". It is about a Torricellian vacuum, not about the gas of the full flask; no number; no sensitivity of the air thermometer stated.** The conclusion 1° of p. 202 is a different statement (below).
+10. (pp. 191-198) Hydrogen: the table of p. 195 (IMG) (0,92 and 0,77 at 0,76; 0,54 and 0,54 at 0,38). He says that the difference 0,92 to 0,77 "est beaucoup plus grande que celle de 0,61 à 0,58" but "je suis porté à croire que la différence de 0,77 à 0,92 tient uniquement à quelque circonstance de l'expérience", since "lorsque les températures s'éloignent moins en dessus ou en dessous de celles du milieu ambiant, il y a une plus grande égalité dans leur intensité" (p. 196, IMG). At the second halving the numbers are equal, 0,54 and 0,54 (p. 196-197); "c'est lorsque les variations de température sont très-grandes, que les erreurs sont aussi les plus fortes" (p. 197, OCR). He says Leslie, "dont l'ouvrage sur la chaleur renferme de très-belles expériences et beaucoup de vues nouvelles", was "induit en erreur par quelque cause particulière" when he saw hydrogen (with one tenth of air) give the same effect as air (pp. 197-198, OCR), and that Leslie's conclusion "qu'ils contiennent sous le même volume la même quantité de calorique, tombe d'elle-même" (p. 198, OCR). (A judgement in print on Leslie, with a footnote to "An experimental inquiry into the nature and propagation of heat, by John Leslie, pag. 534" and "pag. 533".)
+11. (pp. 198-199) Carbonic acid (five experiments) and oxygen (one experiment): tables of p. 199 (IMG). Statement: "Les variations de température, soit positives, soit négatives, approchent beaucoup, comme on voit, d'être égales et de suivre la loi des densités; mais elles sont plus petites que celles de l'air atmosphérique, et, à plus forte raison, que celles du gaz hydrogène." (p. 199, IMG.)
+12. (pp. 200-201, IMG) The inference on capacity: "les variations de température produites par les changemens de volume des gaz sont d'autant plus grandes, que les pesanteurs spécifiques de ces derniers sont plus petites. Ces variations sont moindres pour le gaz acide carbonique que pour le gaz oxigène; moindres pour le gaz oxigène que pour l'air atmosphérique; et beaucoup moindres enfin pour ce dernier que pour le gaz hydrogène, qui est le plus léger de tous. De plus, si nous remarquons que tous les gaz se dilatent également par la chaleur, et que, dans nos expériences, en occupant des volumes plus grands, mais égaux, ils ont absorbé des quantités de calorique d'autant plus grandes qu'ils ont moins de pesanteur spécifique, nous tirerons cette conséquence importante, savoir, que les capacités des gaz pour le calorique, sous des volumes égaux, suivent un rapport croissant quand leurs pesanteurs spécifiques diminuent. Mes expériences ne m'ont point encore appris quelle est la nature de ce rapport." (Translation by the agent of the last sentence: "My experiments have not yet taught me what the nature of this relation is.") Then: "Le gaz hydrogène seroit donc celui de tous les gaz connus qui auroit le plus de capacité pour le calorique, si toutefois je ne me fais point illusion sur les résultats de mes expériences" (p. 201, IMG).
+13. (p. 201-203, IMG) Six numbered conclusions "très-probables", given "avec la plus grande réserve" (pp. 202-203): 1° Lorsqu'un espace vide vient à être occupé par un gaz, le calorique qui se dégage n'est point dû au peu d'air qu'on pourroit supposer y être resté. 2° "Si l'on fait communiquer deux espaces déterminés, dont l'un soit vide et l'autre plein d'un gaz, les variations thermométriques qui ont lieu dans chaque espace sont égales entre elles." 3° "Pour le même gaz, ces variations thermométriques sont proportionnelles aux changemens de densité qu'il éprouve." 4° "Les variations de température ne sont pas les mêmes pour tous les gaz. Elles sont d'autant plus grandes, que leurs pesanteurs spécifiques sont plus petites." 5° "Les capacités d'un même gaz pour le calorique diminuent sous le même volume avec sa densité." 6° "Les capacités des gaz pour le calorique, sous des volumes égaux, sont d'autant plus grandes, que leurs pesanteurs spécifiques sont plus petites." Last sentence (p. 203): "il est facile de s'égarer dans l'interprétation des résultats: mais quoique les nouvelles recherches dans lesquelles elles m'ont engagé soient immenses, je ne me laisserai point rebuter par leur difficulté."
+
+### 1.5 Tests of the story and of the step 5 row (B:Gay-Lussac:R2)
+- **Row R2 text**: "A gas that expands from a full vessel into an empty vessel: the temperature fall in the first equals the rise in the second (no net change)." **Supported only in part.** The print (conclusion 2°, p. 202) says "les variations thermométriques ... sont égales entre elles": fall in the full flask and rise in the empty flask are equal. The words "no net change" are the row's reading: **the paper never says that the temperature of the gas as a whole is unchanged**; each thermometer is in a different flask; the fall n°1 and the rise n°2 are on two different parcels of gas (the part that stayed in n°1 is cooled; the part that went into n°2 is heated). With two flasks of equal size (12 litres each) and equal readings the weighted mean change of the gas is zero **only if** the thermometer reading of each flask represents the gas of that flask equally; the author says (p. 190) that the thermometer reading is about one eighth of the air-thermometer reading and that the vessel and the thermometer have a large mass compared with the air. "Precision of the thermometers not known" (row gap): **the print states divisions of 0,01 degree ("divisés en centièmes") and a maximum scatter of 0,05 degree at density 0,76; nothing else.**
+- **The usual story (priority story 6)** "Gay-Lussac proved in 1807 that a gas that expands into a vacuum does not change its temperature": **not supported as stated.** (a) It is a paper read in 1806 and printed in 1807; (b) the print says that the fall and the rise are equal, not that the temperature does not change; (c) the only "no change" sentence is for a Torricellian vacuum shortened or lengthened in a tube (p. 191); (d) for gases the temperature varies with the density and with the gas, as step 12 states; (e) Gay-Lussac's own explanation is in terms of "capacité pour le calorique" under equal volumes. Joule 1845 is chapter 15: date only.
+- **The coefficient 0.375 "en 1807"** (ch09 row G14): **not in this paper** (OCR search of the paper: no "375"). The 0,375 (the expansion coefficient) belongs to the paper of 1802 (chapter 9).
+- **Sound, Laplace's remark, Biot's proportionality, Dalton's heat of compression**: none printed. The paper does not mention the speed of sound, "la propagation du son", Biot, Charles, Crawford, Lavoisier or Delaroche (OCR count 0). It says nothing on the heat released by compression of air in a closed vessel; the nearest are "l'air en se dilatant ... absorbe du calorique, et réciproquement qu'en se condensant il en dégage" (p. 184, as the opinion of "plusieurs physiciens", **not as his own finding**).
+- **Capacity: first use of the word and its kind.** "Capacité pour le calorique" is the title word. **Per equal volume**: "sous des volumes égaux" (pp. 200-202). **Per equal weight** is excluded from the argument at the start: "En considérant des poids égaux de ce fluide, sous des pressions différentes et à des températures égales, il n'y a pas de doute qu'il ne renferme d'autant plus de calorique qu'il est plus dilaté, puisqu'en se dilatant il en absorbe continuellement" (p. 184-185, IMG). **The paper's own result (conclusion 6°) is a statement on "capacités ... sous des volumes égaux": hydrogen has the largest, carbonic acid the smallest of the four. No number for any capacity is printed.** The result is the reverse of the "equal capacity" conjecture of the opening (p. 182: "contraires à ceux que j'avois soupçonnés").
+- Table of the logic: the paper compares the temperature change of the gas that enters and of the gas that leaves; it does not use the words "chaleur spécifique", "à pression constante" or "à volume constant". (The pressure of the gas is not constant: it falls to a half.)
+- **What the mathematics lacks (gap for chapter 11):** no equation is printed; the paper has no thermometric model of the glass, the walls and the gas; the inference "capacité of the gas under equal volume grows when specific gravity falls" is a qualitative ranking from four gases. A modern reading (agent's gloss, not the paper's) is that the experiment compares the change of temperature of a gas at fixed total energy; the book can state that such an experiment measures nothing about the capacity per volume without the heat capacity of the vessels and thermometer, which the paper itself says it did not account for (p. 190).
+
+### 1.6 Names, with class
+| Person | page | what is said | class |
+|---|---|---|---|
+| Humboldt | 180, 181 (IMG p. 180), 201 | earlier joint work on eudiometry; the "Mémoire déjà cité, sur l'analyse de l'air" (p. 201); "le voyage que j'avois fait, avec M. Humboldt, en Italie et en Allemagne" (p. 181) | tie of joint work (already in the record, ch09 G-rows; the print is a document) |
+| Berthollet | 182, 184 | "Je ... communiqué mon projet à M. Berthollet, qui m'a beaucoup engagé à l'exécuter"; experiments done "dans le cabinet de physique de M. Berthollet" at Arcueil; observed the first trial "avec MM. Laplace et Berthollet" | tie (patron: the host and encourager; the place of the work): document of the time, print of Gay-Lussac, 1807 |
+| Laplace | 182, 184 | "il y a pris lui-même, ainsi que M. Laplace, le plus vif intérêt"; "je dois beaucoup à leurs conseils éclairés"; "j'ai pu observer, avec MM. Laplace et Berthollet, que l'air ... a fait monter le thermomètre" | **tie: Gay-Lussac names Laplace as adviser and as present at a trial; the paper holds no act of Laplace in the other direction (no letter, no paper of Laplace cited).** One document, written by Gay-Lussac. This is more than the 1802 acknowledgement (ch09). Laplace's reply: see `ch11-sound.md` (his 1823 text uses the one experiment sent by Gay-Lussac and Welter: not this paper) |
+| Dalton | 182 | "j'ai pensé, avec M. Dalton (1), qu'en les mettant tous dans les mêmes circonstances ... on pourroit voir ... s'ils avoient ou non des capacités égales" (footnote "Journal des Mines, tom. 13, p. 257") | use of work (the method) |
+| Leslie | 183, 185, 193, 197-198 | air thermometer "d'après ceux de M. Leslie" (p. 183); disagrees with Leslie on the source of the heat (p. 185) and on hydrogen (pp. 197-198); describes Leslie's method for gas density by the time of flow (p. 192-193, OCR; footnote to "An experimental inquiry into the nature and propagation of heat, by John Leslie, pag. 534") | judgement in print (no reply found) |
+| Rumford | 183 | air thermometer "construit d'après les principes de M. le comte de Rumford" | use of work |
+| Fortin | 194 | "j'avois prié M. Fortin de me construire un petit appareil" (the variable opening) | use of an instrument, maker (OCR) |
+Not named in the paper: Biot, Poisson, Delaroche, Bérard, Clément, Desormes, Welter, Crawford, Lavoisier, Charles, Mariotte (OCR, counts 0).
+
+### 1.7 Ledger rows (prefix H11-)
+
+### L-H11-1
+- claim: Gay-Lussac read the paper "Premier essai ..." at the Institut on 15 Sept. 1806 (a Monday); the paper was printed in 1807 in tome 1 of the Mémoires de la Société d'Arcueil (pp. 180 to 203).
+- class: date
+- source: Gay-Lussac, "Premier essai pour déterminer les variations de température qu'éprouvent les gaz en changeant de densité, et considérations sur leur capacité pour le calorique", Mémoires de physique et de chimie de la Société d'Arcueil, tome 1, Paris, J. J. Bernard, 1807, p. 180; first printing.
+- type: D
+- quote: "Lu à l'Institut le 15 septembre 1806."
+- translation: "Read at the Institut on 15 September 1806." (translation by the agent)
+- edition opened: https://archive.org/download/bub_gb_EWc7AAAAcAAJ/page/leaf193_w1000.jpg, leaf 193 (= p. 180 + 13), IMG
+- note: the preface of the volume is signed "Arcueil, 9 juillet 1807" (Thursday; OCR); the paper prints no report of the Institut and no name of a commissioner. Weekday by Python.
+
+### L-H11-2
+- claim: Gay-Lussac says that Berthollet and Laplace took the keenest interest in his plan and gave him advice, and that the experiments were made at Arcueil in Berthollet's physics cabinet.
+- class: tie
+- source: same paper, p. 182; first printing.
+- type: D (the author's own print, 1807)
+- quote: "J'ai communiqué mon projet à M. Berthollet, qui m'a beaucoup engagé à l'exécuter, et il y a pris lui-même, ainsi que M. Laplace, le plus vif intérêt. ... je dois déclarer en même tems que je dois beaucoup à leurs conseils éclairés. C'est à Arcueil, dans le cabinet de physique de M. Berthollet, que mes expériences ont été faites."
+- translation: translation by the agent (see 1.4 step 2)
+- edition opened: leaf 195 (p. 182), IMG
+- note: one-direction statement (Gay-Lussac about Laplace); no letter of Laplace; "avec M. Dalton" and the word "illustres savans ... qui m'honorent de leur estime" give Gay-Lussac's view of the relation, not Laplace's.
+
+### L-H11-3
+- claim: Laplace and Berthollet were present at an experiment on air with the two flasks, and saw the thermometer rise in the flask that received the air.
+- class: tie
+- source: same paper, p. 184.
+- type: D
+- quote: "j'ai pu observer, avec MM. Laplace et Berthollet, que l'air, en entrant du ballon plein dans le ballon vide, a fait monter le thermomètre, comme plusieurs physiciens l'ont déjà annoncé."
+- translation: translation by the agent (see 1.4 step 4)
+- edition opened: leaf 197 (p. 184), IMG
+- note: no date of the experiment printed (between the return from Italy and Germany, 1805 to 1806, and 15 Sept. 1806: inference from p. 181 and the head). The "voyage ... en Italie et en Allemagne" is dated 1805 by chapter 9 (G-rows), not by this paper.
+
+### L-H11-4
+- claim: Gay-Lussac found the fall of temperature in the full flask and the rise in the empty flask equal (to the hundredth of a degree at densities 0,38 and 0,19 of air) and stated it as the result of the experiment.
+- class: content of a paper
+- source: same paper, pp. 188 to 189 and 202.
+- type: D
+- quote: "on voit que les variations de température sont parfaitement égales entre elles. Je me crois donc suffisamment autorisé à conclure que lorsqu'on fait passer un volume donné d'air d'un récipient dans un autre qui soit vide et de même capacité, les variations de température sont égales de part et d'autre dans chaque récipient."
+- translation: translation by the agent: "one sees that the variations of temperature are perfectly equal to each other. I thus think myself sufficiently authorised to conclude that when a given volume of air is passed from one vessel into another that is empty and of the same capacity, the variations of temperature are equal on both sides in each vessel."
+- edition opened: leaf 202 (p. 189), IMG; table leaf 201 (p. 188), IMG
+- note: first row 0,61 against 0,58 (differs by 0,03); the author attributes it to circumstances or errors of observation (p. 188-189). Hydrogen row 1: 0,92 against 0,77 (differs by 0,15): p. 196.
+
+### L-H11-5
+- claim: Gay-Lussac found that the temperature changes are larger for the lighter gas and concluded that the capacities of gases for caloric, under equal volumes, increase as their specific gravities decrease; hydrogen would have the largest.
+- class: content of a paper
+- source: same paper, pp. 200 to 202.
+- type: D
+- quote: "les capacités des gaz pour le calorique, sous des volumes égaux, suivent un rapport croissant quand leurs pesanteurs spécifiques diminuent. Mes expériences ne m'ont point encore appris quelle est la nature de ce rapport."
+- translation: translation by the agent (see 1.4 step 12)
+- edition opened: leaves 213, 214, 215 (pp. 200 to 202), IMG
+- note: the result is opposite to the "equal capacity" conjecture of p. 181-182 (OCR) and to the number that Laplace uses in 1823 only through Gay-Lussac and Welter (see `ch11-sound.md`). No capacity is given as a number.
+
+### L-H11-6
+- claim: the paper says that the thermometer reading is far below the real change: an air thermometer in the same place read 5°,0 where the alcohol thermometer read 0°,61, and the vessels and the thermometer have masses "très-considérables" against the air.
+- class: content of a paper
+- source: same paper, p. 190.
+- type: D
+- quote: "Un thermomètre à air, placé dans les mêmes circonstances que le thermomètre à alcool, a indiqué 5°,0, au lieu de 0°,61 qu'a indiqué ce dernier."
+- translation: translation by the agent: "An air thermometer, placed in the same circumstances as the alcohol thermometer, indicated 5°,0, instead of the 0°,61 that the latter indicated."
+- edition opened: leaf 203 (p. 190), IMG
+- note: ratio 8.2 by Python; the statement of the uncertainty of the method.
+
+### L-H11-7
+- claim: the only sentence of the paper that says that no change of temperature occurs is about the shortening of a Torricellian vacuum in a barometer tube, with an air thermometer; it is a consequence of the "law" of proportionality to density.
+- class: content of a paper
+- source: same paper, p. 191.
+- type: D
+- quote: "J'ai ainsi diminué l'espace vide d'un large tube barométrique, dans lequel j'avois placé une des boules d'un thermomètre à air très-sensible, et soit en inclinant le baromètre, soit en le redressant, je n'ai apperçu aucun changement de température."
+- translation: translation by the agent: "I thus reduced the empty space of a wide barometer tube, in which I had placed one of the bulbs of a very sensitive air thermometer, and whether by inclining the barometer or by setting it upright, I perceived no change of temperature."
+- edition opened: leaf 204 (p. 191), IMG
+- note: no number, no sensitivity.
+
+### 1.8 Proposal for an episode (from acts that the document gives)
+- Situation: 15 Sept. 1806 (Monday), Gay-Lussac reads at the Institut the "Premier essai" on the temperature of gases that change density; the experiments were made at Arcueil in Berthollet's cabinet with Laplace and Berthollet present at the first trial (pp. 182, 184).
+- Work: the two 12-litre flasks; the tables of air, hydrogen, carbonic acid, oxygen; "parfaitement égales" at densities 0,38 and 0,19 of air; the conclusion that capacities under equal volumes grow as the specific gravities fall (pp. 183-202); the reserve on the thermometer (5°,0 against 0°,61, p. 190).
+- Consequence: 9 July 1807, preface of tome 1 of the Mémoires de la Société d'Arcueil, naming nine members with "La Place" among them; the paper is printed pp. 180 to 203. The chapter then asks what Laplace does with such equal falls and rises in 1816 to 1823 (`ch11-sound.md`).
+
+
+## SOURCE 2. Gay-Lussac, "Extrait d'un Mémoire sur la capacité des gaz pour le calorique", Annales de chimie, tome 81 (1812), pp. 98 to 108
+
+### 2.1 Head (IMG)
+- Title as printed (p. 98, index 101): "EXTRAIT / *D'un Mémoire sur la capacité des gaz pour le calorique;* / PAR M. GAY-LUSSAC. / (Lu à l'Institut, 20 janvier 1812.)" **It is an extract ("Extrait") of a memoir; the full memoir is not printed in this volume.** Running heads: "Annales" (even pages), "de Chimie" (odd pages). The step 5 title "Sur la capacité des gaz pour le calorique" is the entry of the table of contents of the volume (OCR of the contents leaf: "Sur la capacité des gaz pour le calorique; par M. Gay-Lussac", first cahier; the page number is damaged in the OCR). **Differs** from the step 5 / Royal Society head only by the word "Extrait d'un Mémoire sur".
+- Pages: **98 to 108** (first and last, IMG: p. 98 head; p. 108 ends with "mais je me propose de faire quelques essais à cet égard." and a half page of blank). Same as step 5. **Date read: Monday 20 Jan. 1812** (Python). Date of the print: the title leaf of the volume reads "ANNALES DE CHIMIE, ou RECUEIL DE MÉMOIRES CONCERNANT LA CHIMIE ET LES ARTS QUI EN DÉPENDENT, ET SPÉCIALEMENT LA PHARMACIE; Par MM. GUYTON-MORVEAU, MONGE, BERTHOLLET, SEGUIN, VAUQUELIN, ADET, HASSENFRATZ, C. A. PRIEUR, CHAPTAL, PARMENTIER, DEYEUX, BOUILLON-LAGRANGE, COLLET-DESCOSTILS, LAUGIER, GAY-LUSSAC et THENARD. 31 Janvier 1812. TOME QUATRE-VINGT-UN. A PARIS, Chez J. Klostermann fils, acquéreur du fonds de Mad. V^e. Bernard ... 1812" (OCR of the text layer, IMG for the existence of the leaf; the date "31 Janvier 1812" is on the title leaf, Friday by Python). **The paper is in the first cahier of tome 81 (the contents of the volume list "Premier Cahier"); the cahier is dated 31 Jan. 1812, 11 days after the reading.** Tome 81 holds the three cahiers of Jan., Feb. and March 1812 (the contents list "Premier Cahier", "Deuxième Cahier", "Troisième Cahier").
+- Author line: "PAR M. GAY-LUSSAC", no title. No addressee. No commissioners. **Gay-Lussac is one of the sixteen named editors of the Annales on the title leaf** (he is an editor of the journal that prints him: a fact of the title leaf, not a tie).
+- Scan: Wikimedia Commons "File:Annales de chimie, Tome 81, 1812.pdf" (Gallica scan; 82,260,104 bytes; 342 pages; downloaded 2026-12-12 with a plain client name). **Text source only: not an image for the book (Gallica).** The volume carries the signature "V. Regnault" on the leaf before the title (index 2, IMG): Regnault's own copy (chapter 14: noted, not used). **Rule from page to PDF index: index = printed page + 3** (p. 98 = index 101; p. 101 = index 104; p. 102 = 105; p. 103 = 106; p. 105 = 108; p. 107 = 110; p. 108 = 111; each printed number read on the image). **First printing.** (The other Commons file "tome 81-82, 1812.pdf", a HathiTrust scan of 560 MB, was not opened.) No IA item for tome 81 was identified (IA search of `title:(annales de chimie)` with years 1811 to 1814 gives only tomes 92 and a Munich "1813"; about 90 `annalesdechimie*unkngoog` items have wrong year metadata and were not probed one by one).
+
+### 2.2 The argument in numbered steps
+1. (p. 98, IMG) Recalls his memoir "lu à l'Institut en 1806, et publié dans le premier volume des Mémoires de la Société d'Arcueil": "que les gaz avaient, sous la même pression et sous le même volume, une capacité pour le calorique, d'autant plus grande, qu'ils avaient plus de légèreté spécifique. J'étais parvenu à ce résultat en prenant deux ballons égaux en capacité, dont l'un était vide, et l'autre plein du gaz qui devait être soumis à l'expérience: les deux ballons communiquant ensemble, il se faisait entre eux un partage du gaz, et il se dégageait autant de calorique de celui qui se remplissait, qu'il y en avait d'absorbé dans celui qui se vidait". (Translation by the agent: "I had announced in a memoir read at the Institut in 1806 and printed in the first volume of the Mémoires of the Société d'Arcueil that gases have, under the same pressure and the same volume, a capacity for caloric that is larger the lighter they are specifically. I had reached this result by taking two flasks of equal capacity, one empty, the other full of the gas ...; the two flasks being joined, the gas was shared between them and as much caloric was given out by the one that filled as was absorbed in the one that emptied.") **A statement by Gay-Lussac in 1812 of what his 1807 print says; it matches the 1807 print (conclusion 2° and 6°, equal fall and rise; capacity larger for the lighter gas). "Sous la même pression" is Gay-Lussac's 1812 gloss: the 1807 print says "sous des volumes égaux" and never says "même pression" (the pressure there falls to a half).**
+2. (pp. 98-99, IMG) "J'avertissais cependant que je n'annonçais ce résultat qu'avec beaucoup de réserve, et je ne regardais mon travail que comme un premier essai de recherches qui devaient être beaucoup plus étendues." (The 1807 print says "avec la plus grande réserve", p. 202; "Premier essai" is the title.)
+3. (p. 99, IMG) New phenomena for "environ dix-huit mois": in the eudiometer of Volta, detonating hydrogen and oxygen, the water column in the tube is depressed "bien plus fortement, lorsqu'il y avait un excès de gaz oxigène, que lorsqu'il y avait un excès de gaz hydrogène"; he used a mixture of "deux parties de gaz hydrogène, et d'une de gaz oxigène" and "100 parties de ce mélange et 100 d'oxigène, d'hydrogène, d'azote, ou d'acide carbonique" put on mercury (pp. 99-100). (Translation by the agent.) The expansion by the explosion forced water out through the mercury (p. 100). Reasoning: "Comme la quantité de chaleur dégagée dans chaque expérience était nécessairement constante, et qu'avec le gaz hydrogène, l'expansion était moins considérable qu'avec un autre gaz, on pouvait supposer que c'était parce qu'il avait plus de capacité pour le calorique." (p. 100). **No numbers of these eudiometer trials are printed.** "Depuis environ dix-huit mois" from Jan. 1812 puts the first of them about mid 1810: inference, not stated as a date.
+4. (p. 100, IMG) "Ces expériences sont très-exactes en elles-mêmes; mais n'étant pas plus directes que celles qui avaient fait l'objet du Mémoire cité, j'ai eu recours à un procédé qui me semble ne rien laisser à désirer, et qui est entièrement différent de ceux employés jusqu'à ce jour pour déterminer la capacité des fluides élastiques. Ce procédé est fondé sur le mélange des gaz, et je détermine leur capacité par rapport à l'air de la même manière que l'on détermine par la méthode de Crawford, celle des autres corps." (Translation by the agent: "These experiments are very exact in themselves; but being no more direct than those of the memoir cited, I had recourse to a procedure that seems to me to leave nothing to desire, and which is entirely different from those used until now to determine the capacity of elastic fluids. This procedure is based on the mixing of the gases, and I determine their capacity relative to air in the same way as, by Crawford's method, that of other bodies.") **Crawford is named for the method of mixtures (use of work, no page).**
+5. (pp. 100-101, IMG) The apparatus: "les deux gaz arrivent constamment au point de leur réunion en quantités égales en volume, et la somme de leurs températures par rapport à celle de l'air ambiant est 0. Pour remplir ces diverses conditions, j'emploie deux gazomètres de huit litres environ de capacité, communiquant tous deux, d'une part, avec le même réservoir d'eau qui y verse dans un tems donné des quantités égales de liquide, et communiquant de l'autre, l'un avec une caisse de fer blanc où se trouve un mélange frigorifique, et l'autre avec une seconde caisse semblable, mais contenant de l'eau chaude, dont la température est autant au-dessus de celle de l'air ambiant, que celle du mélange frigorifique est au-dessous. Les deux gaz, après avoir traversé ces deux boîtes dans de petits serpentins, se rendent dans un tube de verre placé à égale distance des deux boîtes, bien enveloppé d'édredon, et dans lequel est un thermomètre à mercure très-sensible. Par ce procédé, chaque gaz arrive, à la vérité, au lieu du mélange avec sa température un peu altérée; mais ces altérations sont telles qu'elles se compensent. J'ajouterai encore que les gaz, avant de parvenir des gazomètres aux boîtes, traversent des tubes remplis de muriate de chaux, où ils déposent leur humidité." (p. 100 end - p. 101, IMG.) **Quantities of the apparatus: two gasometers of "huit litres environ"; a freezing mixture on one side and hot water on the other; "mercure très-sensible" thermometer, no division stated; gases dried over lime muriate; the same flow of water pushes equal volumes; no vessel mass, no tube length, no flow time printed.** The apparatus is a mixing calorimeter for gases whose deviations of the incoming gases from their box temperatures "se compensent" (stated, not shown).
+6. (p. 102, IMG) Results (all temperatures in degrees "par rapport à la température de l'air ambiant", centigrade not stated in these lines; the 1807 print says centigrade): air at -21° and +21° gave "le thermomètre ne variait pas sensiblement"; hydrogen -22° with air +22° gave the mixture 0°, "la moyenne de douze expériences dans lesquelles j'ai eu l'attention de remplir alternativement chaque gazomètre de gaz hydrogène, afin de rendre les circonstances parfaitement égales de part et d'autre. La température moyenne du mélange dans chaque couple d'expériences s'est rarement écartée d'un demi-degré de la température moyenne des deux gaz." **The only statement of precision: the mixture temperature rarely deviated by half a degree from the mean temperature of the two gases (in each pair of experiments).** The next results are "seulement la moyenne de quatre expériences" (p. 102). Table below.
+7. (p. 103, IMG) Conclusion: "Il paraît suivre de ces expériences que les gaz précédens, et probablement tous les fluides élastiques, ont, sous le même volume, et des pressions semblables, la même capacité pour le calorique; résultat qui, relativement aux poids, est d'accord avec celui que j'avais annoncé il y a cinq ans; savoir, que plus les gaz ont de légèreté spécifique, plus ils ont de capacité pour le calorique. Mais je n'avais point découvert alors suivant quelle loi cette capacité variait, et aujourd'hui elle se trouve déterminée par mes nouvelles expériences, si, comme je n'en ai aucun doute, le procédé que j'ai employé, est à l'abri de toute objection." (pp. 103-104.) Translation by the agent: "It seems to follow from these experiments that the preceding gases, and probably all elastic fluids, have, under the same volume and under like pressures, the same capacity for caloric; a result which, relative to weights, agrees with the one that I announced five years ago, that the more specifically light the gases are, the more capacity for caloric they have. But I had not then discovered by what law this capacity varied, and today it is determined by my new experiments, if, as I have no doubt, the procedure that I used is free from all objection." **The law: equal capacity per equal volume at like pressure, hence a capacity per unit weight inversely as the density.** "Il y a cinq ans" from Jan. 1812 = 1806 to 1807.
+8. (p. 104, IMG) Admission: "quoique j'aie répété mes expériences un grand nombre de fois, les résultats sont si éloignés de ce qu'on savait sur cet objet, que j'aurais désiré pouvoir faire des essais plus en grand, et à des températures plus éloignées, et sur-tout déterminer la capacité des gaz par rapport à celle de l'eau; mais j'ai été forcé depuis près de deux mois de les suspendre, à cause des devoirs que j'ai à remplir, et les mêmes motifs, joints à la difficulté d'établir mes appareils dans le nouveau laboratoire que j'ai fait disposer, ne me permettent pas de les reprendre de quelque tems." (**"les résultats sont si éloignés de ce qu'on savait sur cet objet" is the author's judgement of the earlier values, with no name.**)
+9. (pp. 104-106, IMG) Capacity relative to water: "Ces expériences ne donnent pas la capacité des gaz par rapport à l'eau; mais on peut adopter la capacité du gaz oxigène, 0,64 déterminée par MM. Laplace et Lavoisier. Quoiqu'ils ne la présentent qu'avec réserve, je crois qu'elle ne s'éloigne pas beaucoup de la vérité." (p. 104, IMG; **the text layer of the PDF omits "0,64": read on the image.**) Reason: "la capacité d'un composé est moindre que la capacité moyenne de ses composans": taking a metal and its oxide, the oxide's capacity as the mean "on aura un *minimum* pour la capacité de l'oxigène" (p. 104-105). Table (p. 105, IMG): lead "(Syst. de Thomson, II, 227) 0,042"; yellow oxide "0,068"; capacity of oxygen "0,4241"; tin "0,069"; its oxide "0,100"; oxygen "0,21". "Les capacités de l'oxigène conclues de celles du plomb, de l'étain et de leurs oxides diffèrent entre elles considérablement" (p. 105): he explains it by the strength of the combination. **The paper prints no composition of the oxides: the oxygen fractions that fit his numbers are 0.0680 (lead) and 0.2199 (tin) by `gl1812.py` (agent's check).** These are capacities per unit weight, water = 1, taken from Thomson's *System of Chemistry* (volume II, p. 227): "Syst. de Thomson" (the print writes no author's first name or edition).
+10. (pp. 106-108, IMG) Further uses: the capacity of a compound as the sum, a method with equal weights of water and the body (p. 106); "S'il résulte des expériences que je viens de rapporter que les gaz ont, sous le même volume, la même capacité pour le calorique, il ne s'ensuit aucunement que celles que j'ai publiées antérieurement sur les changemens de température produits par les gaz en entrant dans un espace vide, ne sont point exactes; mais on doit supposer seulement qu'étant moins directes, elles sont susceptibles d'une autre explication, de même que celles que j'ai fait connaître au commencement de ce mémoire sur l'expansion produite par l'inflammation dans l'eudiomètre de Volta. Il serait peut-être possible d'expliquer ces dernières, en supposant que le gaz hydrogène, à cause de sa faible densité, intercepte moins aisément le calorique que les autres gaz. Au reste, on a des connaissances si peu certaines sur la nature du calorique, qu'on ne doit pas être surpris de la difficulté qu'on éprouve à lier des phénomènes produits dans des circonstances réellement très-différentes." (pp. 106-107, IMG.) Translation by the agent: "if it follows from the experiments that I have just reported that gases have, under the same volume, the same capacity for caloric, it does not at all follow that those that I published earlier on the changes of temperature produced by gases entering an empty space are inexact; one must only suppose that, being less direct, they are open to another explanation ...". **This is the only place where Gay-Lussac himself says in print that his earlier flask experiment (1807) does not show a capacity.** Then: a result for gas combining with a body without contraction of volume: "la perte de capacité pour le calorique est précisément égale à la capacité du corps qui se combine avec le gaz" (pp. 107-108); a "Mémoire sur la densité des vapeurs, lu à la classe, il y a deux mois" (p. 108: about Nov. 1811: inference "il y a deux mois" from Jan. 1812); and the heat of a mixture of two parts of hydrogen and one of oxygen entering an empty flask "n'est point assez forte pour l'enflammer" (p. 108).
+
+### 2.3 Table of the mixing experiments (copied from the page images, pp. 102 and 103; temperatures "par rapport à la température de l'air ambiant"; the sign "—" is "below ambient")
+| Pair mixed (equal volumes) | page | gas 1 | gas 2 | mixture | number of experiments (page) | computed ratio of the capacities per equal volume, c1/c2 (agent's mixing rule, script `gl1812.py`) |
+|---|---|---|---|---|---|---|
+| air / air | 102 | -21° | +21° | "ne variait pas sensiblement" (no number) | not stated | 1 |
+| hydrogen / air | 102 | hydrogen -22° | air +22° | = 0° | twelve (the gasometers filled alternately with hydrogen) | 1 |
+| carbonic acid / air | 102 | carbonic gas -24° | air +25,5° | 0,4° (no sign printed) | four ("seulement la moyenne de quatre expériences") | 1.029 (Tm +) or 1.098 (Tm -), CO2/air |
+| hydrogen / carbonic acid | 103 | hydrogen +23° | carbonic gas -23° | + 0,2° | four | 1.017, hydrogen/CO2 |
+| air / oxygen | 103 | air +22° | oxygen -21° | 0,8° (no sign printed) | four | 1.028 (Tm +) or 0.886 (Tm -), air/O2 |
+| air / nitrogen | 103 | air -21° | nitrogen +21° | 0,4° (no sign printed) | four | 0.963 (Tm +) or 1.039 (Tm -), air/N2 |
+Notes: (1) the mixing rule c1*T1 + c2*T2 = (c1 + c2)*Tm (equal volumes, capacity per volume) is the agent's, not printed; the paper never writes an equation. The printed zero for T1 + T2 = 0 is the author's criterion of equal capacities (p. 100: "la somme de leurs températures par rapport à celle de l'air ambiant est 0"). (2) With the sign of the mixture temperature unprinted in three rows, the capacity ratio departs from 1 by 1.7 per cent (favourable sign) to 11.4 per cent (unfavourable sign) at most (script). **The author's statement "la même capacité" has an error band of at least 1.7 to 11.4 per cent on his own numbers; he states only "rarement écartée d'un demi-degré" (p. 102).** (3) The apparatus gave a zero for air against air (an empty test). (4) The paper has no table of weights: the capacity per unit weight is inferred "relativement aux poids" from the specific gravity (p. 103); no density is printed. (5) No individual experiment and no pressure is printed ("des pressions semblables" only). (6) The OCR/text layer of the PDF has damaged these numbers (it reads "- *2®", "23°v", "O,8D"): the table above is from the image (crops at zoom 2.5).
+
+### 2.4 Tests
+- **Step 5 row B:Gay-Lussac:R4**: "heat capacities of gases compared by volume". **Supported, with a limit**: the paper compares the capacities per equal volume by the method of mixtures and finds them equal; it also gives (by inference from the equal capacity per volume) the capacity per weight as inversely as the density, with no number. It prints one number for a capacity relative to water: 0,64 for oxygen, credited to "MM. Laplace et Lavoisier" (p. 104, not checked here against the 1783 memoir: `ch07-memoir.md` and `ch07-heats.md` hold that memoir; a search of `.ignore/step6/ch07/` for "0,64" found no hit; **not tested: whether the 1783 memoir prints 0,64 for oxygen gas**), and two values from the oxides, 0,4241 and 0,21 (a "minimum"). **"Not checked" of the row is now answered.**
+- **Pages**: pp. 98 to 108 confirmed. **Title differs** (it is an "Extrait d'un Mémoire", read 20 Jan. 1812, printed in the first cahier, dated 31 Jan. 1812). Volume: tome 81 confirmed on the title leaf ("TOME QUATRE-VINGT-UN").
+- **Delaroche and Bérard**: **not named** in this paper (text layer count 0 for "Delaroche", "Bérard", "Berard" in all 342 pages of tome 81). **Clément and Desormes**: not named (count 0). **Welter**: not named (count 0). **Laplace**: named once (p. 104: "MM. Laplace et Lavoisier"); the one hit in the PDF index 107 = p. 104. The "contest question of Sept. 1812" is **after** this paper (the paper is of Jan. 1812); the paper does not mention a contest.
+- **The relation to 1807 (priority story 6, and the story "Gay-Lussac's paper of 1812 contradicted or confirmed Delaroche and Bérard")**: **the 1812 paper contradicts the 1807 inference of capacity under equal volume and equal pressure** (1807: the capacity per equal volume grows as the specific gravity falls, hydrogen largest; 1812: it is equal), **and says so** ("les résultats sont si éloignés de ce qu'on savait", p. 104; the 1807 experiment "susceptible d'une autre explication", p. 107). It does not mention Delaroche and Bérard (their memoir is of Sept. 1812 to 1813: source 3).
+- **Does the 1812 paper support "equal capacity of gases per volume"? and Laplace?** It gives equal capacity per equal volume for six pairs (air, hydrogen, carbonic acid, oxygen, nitrogen, each against air or against hydrogen) with the error band above. Laplace's use of Delaroche and Bérard's values (1816) is in `ch11-sound.md`; Delaroche and Bérard's own result on the capacity per volume of different gases is source 3 below.
+- **Sound, Laplace's remark, Biot, Dalton**: none printed (the words "son", "Biot", "Dalton", "Mariotte" do not appear in pp. 98 to 108: text layer, 0 hits for "Biot", "Dalton"; the eudiometer of Volta and Thomson's System are the only named works).
+
+### 2.5 Names with class
+| Person | page | what | class |
+|---|---|---|---|
+| Volta (eudiometer) | 99, 107 | his eudiometer | use of an instrument |
+| Crawford | 100 | "la méthode de Crawford" (mixtures) | use of work |
+| Laplace and Lavoisier | 104 | "la capacité du gaz oxigène, 0,64 déterminée par MM. Laplace et Lavoisier. Quoiqu'ils ne la présentent qu'avec réserve, je crois qu'elle ne s'éloigne pas beaucoup de la vérité." | use of work (a number of the memoir of 1783); judgement: "ne s'éloigne pas beaucoup de la vérité" |
+| Thomson (System of Chemistry) | 105 | lead 0,042 ("Syst. de Thomson, II, 227") | use of work |
+| "plusieurs autres physiciens" | 104 | capacity of a compound less than the mean | unnamed |
+Gay-Lussac names Laplace in 1812 with Lavoisier as an authority for a number; he does not name him as an adviser (as in 1807).
+
+### 2.6 Ledger rows (prefix H11-)
+
+### L-H11-8
+- claim: Gay-Lussac read a memoir on the capacity of gases for caloric at the Institut on 20 Jan. 1812 (Monday) and the Annales de chimie printed an extract in the first cahier of tome 81 (dated 31 Jan. 1812), pp. 98 to 108.
+- class: date
+- source: Gay-Lussac, "Extrait d'un Mémoire sur la capacité des gaz pour le calorique", Annales de chimie, tome 81, 1812, p. 98; first printing.
+- type: D
+- quote: "(Lu à l'Institut, 20 janvier 1812.)"
+- translation: "(Read at the Institut, 20 January 1812.)" (translation by the agent)
+- edition opened: Commons PDF "Annales de chimie, Tome 81, 1812.pdf" (Gallica scan), index 101 (p. 98 + 3), IMG; title leaf index 6 (text layer)
+- note: only an extract; the full memoir is not in tome 81. The title leaf date "31 Janvier 1812" is the date of the first cahier.
+
+### L-H11-9
+- claim: In 1812 Gay-Lussac found by mixing equal volumes of two gases at equal and opposite temperatures that the gases (hydrogen, air, carbonic acid, oxygen, nitrogen) have "sous le même volume, et des pressions semblables, la même capacité pour le calorique".
+- class: content of a paper
+- source: same paper, pp. 100 to 103.
+- type: D
+- quote: "Il paraît suivre de ces expériences que les gaz précédens, et probablement tous les fluides élastiques, ont, sous le même volume, et des pressions semblables, la même capacité pour le calorique"
+- translation: translation by the agent (see 2.2 step 7)
+- edition opened: index 106 (p. 103), IMG
+- note: mixture temperatures 0, 0, 0,4, +0,2, 0,8, 0,4 degrees; three signs not printed; hydrogen against air: mean of twelve experiments, the others of four.
+
+### L-H11-10
+- claim: Gay-Lussac says that his 1807 result (capacity per equal volume larger for lighter gas) does not follow from the mixing experiments, and that his flask experiments are "moins directes" and "susceptibles d'une autre explication".
+- class: quote
+- source: same paper, p. 107.
+- type: D
+- quote: "il ne s'ensuit aucunement que celles que j'ai publiées antérieurement sur les changemens de température produits par les gaz en entrant dans un espace vide, ne sont point exactes; mais on doit supposer seulement qu'étant moins directes, elles sont susceptibles d'une autre explication"
+- translation: translation by the agent (see 2.2 step 10)
+- edition opened: index 110 (p. 107), IMG
+- note: the author does not call the 1807 result wrong; he says it needs another explanation.
+
+### L-H11-11
+- claim: Gay-Lussac takes the capacity of oxygen gas relative to water as 0,64, "déterminée par MM. Laplace et Lavoisier", and derives two minima for oxygen from lead and tin and their oxides: 0,4241 and 0,21.
+- class: content of a paper
+- source: same paper, pp. 104 to 105.
+- type: D
+- quote: "on peut adopter la capacité du gaz oxigène, 0,64 déterminée par MM. Laplace et Lavoisier."
+- translation: "one may adopt the capacity of oxygen gas, 0,64, determined by Messrs. Laplace and Lavoisier." (translation by the agent)
+- edition opened: index 107 (p. 104) and crop of index 108 (p. 105), IMG
+- note: whether 0,64 is in the memoir of 1783 not tested (see 2.4).
+
+### 2.7 Proposal for an episode
+- Situation: 20 Jan. 1812 (Monday), Gay-Lussac reads at the Institut a memoir on the capacity of gases; the extract is printed in the Annales dated 31 Jan. 1812.
+- Work: mixtures of equal volumes at +/- 21 to 25.5 degrees; the capacities per volume are equal; he says that his flask experiment of 1806 (printed 1807) must have another explanation (pp. 98 to 108).
+- Consequence: the Institut's competition on the specific heats of gases is judged in Sept. 1812 (`ch11-sound.md` source 4: the avertissement of Clément and Desormes); the crowned memoir is the one of Delaroche and Bérard, source 3 here.
+
+
+## SOURCE 3. Delaroche and Bérard, "Mémoire sur la détermination de la chaleur spécifique des différens gaz", Annales de chimie, tome 85 (1813), pp. 72 to 110 and 113 to 182
+
+### 3.1 Head and occasion (IMG; text layer where marked)
+- **Title as printed (p. 72, index 75):** "MÉMOIRE sur la détermination de la chaleur spécifique des différens gaz; PAR MM. F. DELAROCHE, docteur-médecin, et J.-E. BÉRARD." Epigraph: "Tectus magis œstuat ignis. OVID." Footnote on p. 72: "(1) Ce Mémoire est celui qui a remporté le prix. (Note des rédacteurs)". **Title as step 5 and the task give it: confirmed** (the initials "F." and "J.-E." and "docteur-médecin" are printed; no first names in full).
+- **Volume and date of printing:** the title leaf of tome 85 reads "31 Janvier 1813 / TOME QUATRE-VINGT-CINQ" (Sunday by `delaroche.py`; first cahier). **Printed in two parts:** first cahier (Jan. 1813), pp. 72 to 110 (introduction and Section I, the apparatus); second cahier (Feb. 1813), headed "Suite", pp. 113 to 182 (Sections II to VII and Notes 1 to 3). The pages 111 and 112 are not part of the memoir (pagination break between the cahiers: the text goes from p. 110 to the "Suite" on p. 113, p. 111-112 not seen as text of the memoir; not tested further).- **Footnote of the editors (p. 110, text):** the experiments were made "dans le laboratoire de M. Berthollet, à Arcueil" (Berthollet's laboratory; the names of the experimenters are those of the title).
+- **The competition (p. 72, IMG):** the Institut, in its "séance du 7 janvier 1811" (**Monday** by Python), proposed for the physics prize "qui doit être distribué au commencement de 1813" the subject "la recherche de la chaleur spécifique des gaz". Words copied: "la recherche de la chaleur spécifique des gaz". **The OCR reads "1815" for "1813": the image reads 1813** (read twice). This is **a different date from the one in the task** ("the competition of 1812, the contest question of Sept. 1812"): **differs** from the step 5 / task statement: the print puts the question on **7 Jan. 1811** and the award at the **beginning of 1813**, not in Sept. 1812. The text of the question is all that this page prints; the full programme (conditions, value of the prize, closing date) is not printed in the memoir.
+- **The commission:** the authors speak "aux commissaires" (p. 81, text: "faire remarquer aux commissaires") without naming them. **Delambre's report, the Analyse des travaux de la classe 1812, and any Institut record: not found in this PDF, not searched elsewhere** (an English-language web search for the 1811 programme and Delambre's analysis gave only secondary pages on Delaroche and Bérard, nothing at the primary level; no commissioner is named in any source that I opened). **Laplace is not named as a commissioner in the print.** Laplace is named in the memoir only as co-author with Lavoisier (ice calorimeter), as the proposer of the explanation of the speed of sound (p. 160), and once in a list of physicists who admit caloric "à l'état de combinaison" (p. 175, text).
+- **Priority claim (p. 81, IMG + text):** after saying that Gay-Lussac "a reconnu à l'hydrogène et à l'acide carbonique des chaleurs spécifiques différentes l'une de l'autre et qui s'approchent beaucoup de celles que nous avons trouvées nous mêmes", the authors "font remarquer aux commissaires" that "un premier Mémoire ayant pour épigraphe: *Tectus magis œstuat ignis*, dans lequel se trouvent nos résultats les plus importans, était déjà déposé au secrétariat de l'Institut, le 3 février 1812 [the text layer reads "5 février 1812"], c'est-à-dire, plus de cinq mois avant que cette note de M. Gay-Lussac ait paru dans les Annales de chimie." **Date: the glyph is ambiguous in this typeface; the text layer reads 5, my reading of the image is 3. Mon. 3 Feb. 1812 is a Monday (session day of the Institut classes, like Mon. 7 Jan. 1811); Wed. 5 Feb. 1812 is not: this supports 3, but it is an inference.** **"Cette note de M. Gay-Lussac" is a note of tome 83 (July 1812)** (the print says "tome 83" in the footnote; tome 83 not opened here). A second statement (text, about p. 118): the authors' first memoir was handed in "plus d'un mois avant que M. de Rumford eût fait connaître ses expériences à la Classe". Both are claims by the authors, no document: class **H**-type claim about dates (the claim is theirs; the deposit date is not checked against an Institut record).
+- **Scan:** Wikimedia Commons "File:Annales de chimie, Tome 85, 1813.pdf" (Gallica scan; **text source only**). Local copy `annales85_1813.pdf` in the scratch folder. **Page rule (each tested on printed numbers read on the images):** pp. 72 to 114: index = page + 3 (p. 72 = index 75; p. 114 = index 117); two fold-out leaves, **index 118 and 119 = Table 1, printed "Annales de chimie, tom. LXXXV, pag. 114"**; pp. 115 to 126: index = page + 5 (p. 126 = index 131); **index 132 and 133 = Table 2, printed "pag. 126"**; pp. 127 to 182: index = page + 7 (checked at p. 128 = 135, p. 136 = 143, p. 149 = 156, p. 150 = 157, p. 155 = 162, p. 157 = 164, p. 161 = 168, p. 165 = 172, p. 171 = 178, p. 176 = 183, p. 182 = 189); the next article (Reid) begins at index 190 = p. 183. The IA Google scan `bub_gb_95Q5AAAAcAAJ` and the Journal de physique of 1813 were **not opened** (the Commons print is a complete scan of the first printing; time spent on source 4 to 6 instead).
+
+### 3.2 Symbols of the memoir (as printed or as the agent writes them: marked)
+| Symbol or word | Meaning | Where | Who writes it |
+|---|---|---|---|
+| "chaleur spécifique" | the heat that a body must receive to rise by one degree, compared with a standard; per equal volume "sous le même volume", per equal weight "sous le même poids" | throughout | printed |
+| "calorimètre" | the brass vessel filled with water (556 g, p. 143) through which the hot gas flows in a coil | Section I | printed |
+| "température stationnaire" | the temperature at which the calorimeter stays still because the heat it gains from the gas equals the heat it loses to the room | Note 2 | printed |
+| "l'effet" / "excès" | stationary temperature of the calorimeter minus the temperature of the surrounding air, minus 2.5 (the heat of the heating tube) | tables | printed (the 2.5 is the authors', Note 1) |
+| litres at 0 C | volume reduced to 0 C by 1/(1 + 0.00375 t); **the factor 0.00375 is not printed**: it is the agent's fit to the table (all rows) | table 1 | agent |
+| "les nombres de la dernière colonne" | the effect scaled to the same litres and same fall in temperature as the first air experiment; specific heats go as the inverse of these | p. 126 | printed |
+| P, D, c, x | formula of the correction for pressure (p. 138): (D' - 1) : (c' - 1) :: (P/D - 1) : (x/c - 1) with the authors' ratios 1.3583 and 1.2396 | p. 138 | printed (variables written P, D, c, x) |
+| 0.2669 | specific heat of air against water = 1, per equal weight | p. 155 | printed |
+| a, b, x | in Section VII: a = 1.000 (heat of the air at the pressure 0.7405 in the ratio of masses), b = 0.9126 (per mass at 1.0058), x = the number of degrees below the ice point: (a - b) x = 30.5 b | p. 162 | printed |
+
+### 3.3 Page map (pages as read; section starts as printed headings)
+- pp. 72 to ~84: introduction (the question, the prize, earlier values: Lavoisier and Laplace, Crawford, Leslie, Dalton, Gay-Lussac; the priority claim, p. 81). **No section number; the first part of Section I (apparatus) follows to p. 110.**
+- pp. 85 to 110: Section I, the apparatus: the gasometers (Wollaston type), the regular current, the brass calorimeter and coil, the tube heated by vapour, the thermometers; the first procedure and the stationary temperature.
+- pp. 113 to ~126: Sections II and III (the experiments by the first procedure; the second procedure, Rumford's). Table 1 is the fold-out of p. 114 (index 118-119); Table 2 the fold-out of p. 126 (index 132-133). **Specific heats of the gases per equal volume, by both procedures, on p. 126 (index 131), in two columns.** Per-weight results pp. 116 to 117 (text).
+- pp. 127 to ~132: Section IV, water vapour (p. 128: "il faut avoir recours à son mélange avec l'air"; results pp. 129 to 132).
+- pp. ~134 to 138: Section V, the heat of compressed air: the experiment with the water column (pp. 136 to 137), the result 1.2396 : 1 for 1.3583 : 1 (p. 137), the correction to 0.76 m (p. 138).
+- pp. ~139 to 156: Section VI: specific heats of the gases against water; three ways (water current pp. 143 to 145; cooling series pp. 149 to 150, formula S = A ln(A/B); the Rumford data p. 153); the table against water p. 155 (index 162).
+- pp. 157 to ~176: Section VII: (§I) no relation between specific heat and density (p. 157); (§II, p. 158) influence of density on the specific heat of one gas; the heat of compression and the absolute zero (pp. 158 to 163, including sound, Laplace, Poisson); the specific heats of compounds (pp. 171 to 172); steam; the conclusion on Irvine's hypothesis (pp. 172 to 176).
+- pp. 176 to 182: Notes 1 (heat of the tube, p. 177 to 178), 2 (stationary temperature of an air current), 3 (the formula of cooling by integration). **The section boundaries marked "~" are not tested on the page; the others are.**
+
+### 3.4 The method (the printed procedure, as read)
+1. A current of gas at about 97 C (95.7 to 97.71 in the table) crosses a coil in a brass calorimeter of 556 g of water. The current is regular, from a Wollaston-type gasometer, 10 minutes per experiment; the litres per 10 min are printed (30.31 to 37.84).
+2. The calorimeter rises until it keeps a stationary temperature: the authors find it from two series, heating from below and cooling from above, and take the mean of the two end points. The "excess" is the stationary temperature minus the surrounding air minus 2.5 (the tube, Note 1).
+3. All results are scaled to the litres and the fall in temperature of the first air experiment (35.99 l at 0 C, fall 72.415), then brought to 0.76 m of mercury. Specific heats go as the inverse of the effect (the authors' words, p. 126).
+4. Second procedure (Rumford's): the litres of gas needed to raise the calorimeter by 4 C (and by 2 C intermediate rise), at equal fall in temperature (85 C), at 0 C and 0.76 m.
+5. For the absolute values against water: **three ways** (water current 0.2460 and 0.2536, mean 0.2498; the cooling method 0.2813; the Rumford data 0.2697); mean **0.2669** against water = 1, per equal weight (p. 155: "0.2669 pour la chaleur spécifique de l'air, rapportée à celle de l'eau", text layer line "En prenant la moyenne, on trouve 0.2669").
+
+### 3.5 Table 1 (fold-out "pag. 114"; read from the image, eleven rows) with recomputation (`delaroche.py`)
+Columns as printed (headings damaged in the text layer; my reading of the image): litres in 10 min; thermometer; barometer; litres brought to 0 C; temperature of entry; stationary temperature of the calorimeter; temperature of the air; fall; effect (excess - 2.5); effect scaled to the first air experiment (same litres, same fall); effect brought to 0.76 m; mean. The recomputation shows that the 0.76 m correction is applied only in the last two columns.
+
+| Gas | Litres | T C | Baro m | Litres at 0 C | T in | T stat. | T air | Fall | Effect = stat - air - 2.5 | Scaled | At 0.76 m | Mean |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Air 1 | 36.91 | 6.8 | 0.7405 | 35.99 | 97.6 | 25.185 | 7.262 | 72.415 | 15.423 | 15.423 | 15.644 | 15.734 |
+| Air 2 | 30.55 | 11.2 | 0.7548 | 29.30 | 97.3 | 25.067 | 9.776 | 72.233 | 12.791 | 15.753 | 15.824 | |
+| H2 1 | 37.84 | 8.9 | 0.7494 | 36.62 | 95.8 | 24.765 | 8.040 | 71.035 | 14.225 | 14.254 | 14.388 | 14.214 |
+| H2 2 | 31.50 | 12.1 | 0.7545 | 30.14 | 95.7 | 25.807 | 12.017 | 69.893 | 11.290 | 13.972 | 14.040 | |
+| CO2 1 | 36.11 | 7.2 | 0.7582 | 35.16 | 96.8 | 27.548 | 6.552 | 69.278 | 18.496 | 19.791 | 19.798 | 19.800 |
+| CO2 2 | 30.95 | 12.2 | 0.7520 | 29.60 | 97.15 | 29.598 | 12.016 | 67.552 | 15.082 | 19.662 | 19.801 | |
+| O2 1 | 37.42 | 9 | 0.7484 | 36.20 | 97.71 | 25.769 | 8.158 | 71.941 | 15.111 | 15.124 | 15.281 | 15.365 |
+| O2 2 | 31.30 | 12.6 | 0.7503 | 29.89 | 96.30 | 27.764 | 13.205 | 68.536 | 12.059 | 15.344 | 15.449 | |
+| N2O | 30.31 | 9 | 0.7582 | 29.32 | 97.00 | 27.924 | 8.923 | 69.076 | 16.501 | 21.235 | 21.246 | 21.246 |
+| Olefiant | 30.85 | 10 | 0.7500 | 29.74 | 97.35 | 30.288 | 9.258 | 67.062 | 18.530 | 24.220 | 24.435 | 24.435 |
+| CO | 30.85 | 9 | 0.7555 | 29.84 | 97.55 | 24.505 | 8.475 | 73.045 | 13.530 | 16.177 | 16.270 | 16.270 |
+
+**Recomputed by the agent from the printed inputs** (litres at 0 C = L/(1 + 0.00375 t); fall = T in - T stat; effect = T stat - T air - 2.5; scaled = effect x (35.99/L0) x (72.415/fall); at 0.76 m by the authors' proportion with ratios 1.3583 and 1.2396; means):
+| Row | litres at 0 C | fall | effect | scaled | at 0.76 m | against the print |
+|---|---|---|---|---|---|---|
+| Air 1 | 35.99 | 72.415 | 15.423 | 15.423 | **15.695** | **FLAG: printed 15.644 (difference 0.051, 0.3 per cent); the printed mean 15.734 was built from the printed 15.644 and 15.824; every later number uses 15.734** |
+| Air 2 | 29.319 | 72.233 | 12.791 | 15.751 | 15.826 | printed 29.30, 15.753, 15.824: last-digit notes |
+| H2 1 | 36.62 | 71.035 | 14.225 | 14.252 | 14.388 | note on 14.254 |
+| H2 2 | 30.14 | 69.893 | 11.290 | 13.968 | 14.040 | note on 13.972 |
+| CO2 1 | 35.16 | 69.252 | 18.496 | 19.790 | 19.822 | notes: fall printed 69.278 (computed 69.252, 0.04 per cent); at 0.76 m printed 19.798 (computed 19.822) |
+| CO2 2 | 29.60 | 67.552 | 15.082 | 19.658 | 19.801 | ok |
+| O2 1 | 36.20 | 71.941 | 15.111 | 15.122 | 15.281 | ok |
+| O2 2 | 29.89 | 68.536 | 12.059 | 15.342 | 15.477 | **FLAG-note: printed 15.449 (0.2 per cent): the printed factor 1.00684 implies an effective pressure of 0.7523, not the printed 0.7503** |
+| N2O | 29.32 | 69.076 | 16.501 | 21.234 | 21.269 | note: printed 21.246 (0.1 per cent); the pressure 0.7582 gave **no** correction in the print |
+| Olefiant | 29.74 | 67.062 | 18.530 | 24.214 | 24.435 | ok within 0.006 |
+| CO | 29.84 | 73.045 | 13.530 | 16.177 | 16.241 (with 0.7555); **16.270 with 0.7535** | note: **table 1 prints baro 0.7555; table 2 prints 0.7535 for its rows of carbon monoxide (and 0.7555 for the first row only)**; the printed 16.270 fits 0.7535 |
+Means: air (15.644 + 15.824)/2 = 15.734 (ok); H2 14.214 (ok); CO2 19.800 (ok); O2 15.365 (ok). **Observation:** the table's pressure correction was not applied for the barometer readings 0.758 and 0.7582 (air, H2 and CO2 table 2; N2O), which are 0.2 per cent from 0.76.
+**The "excess minus 2.5" uses 2.5 degrees for the heat that the heating tube gives to the calorimeter: Note 1 (p. 178) says the tube gave 3.1 degrees at a difference of 80 degrees between tube and calorimeter, and that the figure would be 2.5 for a difference of 72 degrees "comme dans les expériences que nous avons faites sur les différens gaz". By the authors' own proportion (3.1 x 72/80) the figure is 2.79, not 2.5 (the proportion is the agent's reading of "devrait être"; a linear law is not stated for this correction). **FLAG: with 2.79 every effect falls by 0.29 degrees: for air 1, 15.133 against 15.423 (1.9 per cent); the ratios between gases change by less than 1.2 per cent for the gases near 15 and by about 0.5 per cent for the olefiant gas; the printed 2.5 is the authors' choice.**
+
+### 3.6 Results per equal volume and per equal weight (pp. 116 to 117 text; p. 126 image; p. 157 image)
+Air = 1, nitrogen not measured (the authors take nitrogen "1.0000", marked as assumed in the print: the second column of p. 126 reads "1.0000" for nitrogen; the table of p. 157 gives its density 0.9691). **Per equal volume, first procedure** (left: printed; right: mean over 15.734 recomputed): H2 0.9033 (0.9034), CO2 1.2583 (1.2584), O2 0.9765 (0.9766), N2O 1.3503 (1.3503), olefiant 1.5530 (1.5530), CO 1.0340 (1.0341) (agreement to one unit of the fourth decimal). **Per equal weight (printed, the quotient of the per-volume number and the density of the gas against air):**
+| Gas | per volume (first procedure) | density (air = 1, p. 157) | per weight, printed | per weight recomputed |
+|---|---|---|---|---|
+| Hydrogen | 0.9033 | 0.0732 | 12.3401 | 12.3402 |
+| Carbonic acid | 1.2583 | 1.5196 | 0.8280 | 0.8280 |
+| Oxygen | 0.9765 | 1.1036 | 0.8848 | 0.8848 |
+| Nitrogen | 1.0000 (assumed) | 0.9691 | 1.0318 | 1.0318 |
+| Nitrous oxide | 1.3503 | 1.5209 | 0.8878 | 0.8878 |
+| Olefiant gas | 1.5530 | 0.9885 | **1.5763** | **1.5711 (FLAG)** |
+| Carbon monoxide | 1.0340 | 0.9569 | 1.0805 | 1.0805 |
+**FLAG: olefiant per weight: 1.5530 / 0.9885 = 1.5711, not 1.5763 (0.3 per cent); the printed 1.5763 implies the density 0.98522.** (The densities are from the Mémoires d'Arcueil, tome 2, p. 253; the olefiant gas from Saussure: authors' note.)
+
+### 3.7 Table 2 (fold-out "pag. 126"; the Rumford procedure; read from the image)
+Method: the litres at 0 C and 0.76 m that the gas needs to raise the calorimeter by 4 C if the gas lost 85 C; two experiments for the 4 C rise and two for the intermediate 2 C rise. Starting air 11 C and 0.7580 m for air, H2 (12.5 C), CO2 (10.8 C); other temperatures as listed. Recomputation: litres0 = L/(1 + 0.00375 t); needed = litres0 x (4/effect col10) x (fall/85).
+| Gas | baro m; T C | fall | rows: litres / litres0 / effect (col9; col10) / litres needed | mean printed | mean recomputed | the three FLAGs |
+|---|---|---|---|---|---|---|
+| Air | 0.7580; 11 | 85.662 | 81.4/78.17/3.705; 40.2/38.61/1.852; 79.9/76.73/3.705; 38.2/36.69/1.852 / 85.04, 84.24, 83.48, 80.04 | 83.20 | 83.20 | 85.06 for the first row (printed 85.04); 84.04 for the second (printed 84.24: **0.2 litre**); 79.86 for the fourth (printed 80.04: **0.18 litre**) |
+| H2 | 0.7580; 12.5 | 83.057 | 89.6/86.04/3.610; 44.7/42.93/1.805; 90.0/86.43/3.610; 44.6/42.85/1.805 / 93.16, 92.96, 93.60, 92.76 | 93.12 | 93.12 | **FLAG: the litres at 0 C of all four rows (86.04, 42.93, 86.43, 42.85) correspond to a temperature of 11.0 C, not the printed 12.5 C (e.g. 89.6/1.04125 = 86.05 at 11 C against 85.59 at 12.5 C)** |
+| CO2 | 0.7580; 10.8 | 86.827 | 64.7/62.14/3.970; 32.3/31.02/1.985; 63.7/61.18/3.970; 31.8/30.54/1.985 / 63.96, 63.88, 62.96, 62.88 | 63.42 | 63.41 | ok |
+| O2 | 0.7503; 12.6 | 83.633 | 82.9/79.16/3.646 (col10 3.671); 41.3/39.44/1.823 (1.835); 84.0/80.21/3.646 (3.671); 41.95/40.06/1.823 (1.835) / 84.88, 84.60, 86.00, 85.92 | 85.35 | 85.35 | ok |
+| N2O | 0.7582; 9 | 88.135 | 59.6/57.66/3.800; 59.7/57.75/3.800; 30.2/29.22/1.900 / 62.92, 63.04, 63.76 | 63.24 | 63.24 | ok |
+| Olefiant | 0.7500; 10 | 87.881 | 49.8/48.00/3.886 (3.920); 23.8/23.00/1.943 (1.960); 50.0/48.19/3.886 (3.920); 23.7/22.84/1.943 (1.960) / 50.64, 48.40, 50.84, 48.20 | 49.52 | 49.52 | **FLAG: the second row: 23.8 l at 10 C is 22.94 l at 0 C, printed 23.00; the printed 48.40 fits 22.94 (48.40), not 23.00 (48.53)** |
+| CO | 0.7535; 9 | 89.080 | 77.6/75.07/3.705 (3.726); 38.2/36.95/1.852 (1.863); 78.0/75.45/3.705 (3.726); 39.5/38.21/1.852 (1.863) / 84.48, 83.16, 84.88, 85.96 | 84.62 | 84.62 | ok |
+**Second procedure, per equal volume (air 83.20 divided by each mean; printed on p. 126, IMG, left column) against the first procedure (right column):**
+| Gas | second procedure printed | recomputed | first procedure printed | difference of the two procedures |
+|---|---|---|---|---|
+| Hydrogen | 0.893 | 0.8935 | 0.9033 | -1.1 per cent |
+| Carbonic acid | 1.311 | 1.3119 | 1.2583 | +4.3 per cent |
+| Oxygen | 0.974 | 0.9748 | 0.9765 | -0.2 per cent |
+| Nitrogen | 1.000 (assumed) | | 1.0000 | |
+| Nitrous oxide | 1.315 | 1.3156 | 1.3503 | -2.6 per cent |
+| Olefiant gas | 1.680 | 1.6801 | 1.5530 | +8.2 per cent |
+| Carbon monoxide | 0.983 | 0.9832 | 1.0340 | -4.9 per cent |
+**The two procedures differ by up to 8.2 per cent (olefiant gas) and 4.9 per cent (carbon monoxide).** The authors keep the first procedure and treat the second as a confirmation of the principle (read on p. 126 and after); **the print states no error bar for the difference.**
+
+### 3.8 Water vapour (Section IV, pp. 128 to 132)
+Saturated air at 39 C: calorimeter 41.3 C, surrounding 29.8: effect 41.3 - 29.8 - 2 = 9.5; the gas fell 97.3 - 41.3 = 56. Dry air (after a freezing mixture colder than -15 C): fall 56.9, calorimeter 40.4, effect 8.6, brought to the fall 56: **printed 8.4** (**computed 8.464, which rounds to 8.5**). Difference of the two effects 1.1. Vapour tension at 39 C: 0.0505 m (Dalton's table); barometer 0.7596 m; ratio air to vapour 15.0 to 1 (0.7596/0.0505 = 15.04). 1.1 x 15.04 = 16.5; 16.5 / 8.4 = **1.96 per volume**; per weight with the vapour/air density ratio 10/16 (Gay-Lussac, Annales tome 80, p. 218): **3.136**; against water: 3.136 x 0.2669 = **0.837 (printed 0.8470, p. 165: FLAG)**. **Sensitivity:** with the unrounded 8.464 the vapour effect is 1.036 and the per-volume result 1.84 (per weight 2.95); a change of 0.1 degree in the dry effect moves the per-volume result by about 9 per cent (1.86 for 8.45, 2.07 for 8.35). The authors write that the results "ne doivent pas être très-éloignés de la vérité" (text, p. 131).
+
+### 3.9 The compression part (Section V, pp. 134 to 138; Section VII §II, pp. 158 to 163) and the numbers 1 and 1.24 at 1 and 1.36 atmospheres
+- **The experiment (p. 136, IMG):** "Les gazomètres étaient disposés de manière à donner dans 10 minutes un courant uniforme de 31 l.10 (à la température de 5°, et sous la pression de 0m.7527 du baromètre, plus une colonne d'eau de 3m.44, laquelle répondait à 0m.2531 de mercure; ce qui faisait en tout une pression de 1m.0058)" (**the image reads 3.44 m of water and 0.2531 m of mercury; the check: 3.44/13.6 = 0.2529; the print's 0.2531 is 0.1 per cent higher**). The current of compressed air "maintenait la température du calorimètre à 16°.117 au-dessus de l'air qui l'environnait, abstraction faite de la chaleur communiquée par le tuyau rempli de vapeurs". Gas entry 96.90, exit 22.832; **fall printed 74.63, computed from 96.90 - 22.832 = 74.068: FLAG: the difference is 0.56 degree (0.8 per cent)**. Scaled to the first air experiment: 18.703 (printed). Ratio 18.703 / 15.423 = **1.2127** (printed). **FLAG: the recomputation from the printed inputs gives 1.1954 with the fall 74.63 and 1.2045 with 74.068**, not 1.2127: the scaled effect of the pressure experiment cannot be reproduced to 0.7 to 1.4 per cent from the numbers printed in the text.
+- **The result (p. 137, text):** the experiment was repeated "avec le plus grand soin" (the free air and the compressed air); "pour le rapport de la chaleur spécifique d'un volume d'air soumis à la pression de 0m.7405 à celle d'un même volume d'air soumis à la pression de 1m.0058, celui de 1 à 1.2665; en prenant la moyenne entre les résultats de ces deux déterminations, on obtient le rapport de 1 à 1.2396." The pressure ratio is "1:1.3583" (1.0058/0.7405 = 1.3583: ok); "évidemment plus grand que celui des chaleurs spécifiques 1:1.2396".
+- **THE TABLE "1 and 1.24 at 1 and 1.36":** **the memoir prints no such rounded numbers.** It prints **1 : 1.2396 for 1 : 1.3583** (pressures 0.7405 m and 1.0058 m, not one atmosphere and 1.36 atmospheres; **the pressures are in metres of mercury; the first, 0.7405 m, is the barometer of the day of the first air experiment and is 0.974 of the normal atmosphere 0.76 m; 1.0058 m is 1.3234 atmospheres of 0.76 m**) (text-layer search of the whole memoir for "1.36", "1.24", "1,36", "1,24": no hit; the numbers 1.3583 and 1.2396 are on pp. 137, 138, 158). **Rounded, they are 1.36 and 1.24, but 1.36 is the ratio of 1.0058 to 0.7405 (1.3583), not a pressure in atmospheres.** Per mass (p. 158, text): "celui des chaleurs spécifiques d'une même masse d'air soumise à ces différentes pressions sera de 1:0.9126" (1.2396/1.3583 = 0.9126: checked).
+- **The authors' conclusion (p. 137):** "les chaleurs spécifiques de deux volumes égaux d'air soumis à différentes pressions, ne sont point égales"; "le rapport des chaleurs spécifiques n'est pas le même que celui des pressions, ou, ce qui revient au même, que celui des densités"; "Si on a égard aux poids, il résulte de ces mêmes expériences que la chaleur spécifique d'une masse d'air augmente avec son volume sans lui être proportionnelle." **No uncertainty on the 1.2396 is given: the two determinations are 1.2127 and 1.2665 (a spread of 4.3 per cent of the mean).**
+- **The correction to 0.76 m (p. 138, IMG):** the proportion (1.3583 - 1) : (1.2396 - 1) :: (P/D - 1) : (x/c - 1) "fondée sur la supposition que les différences entre les chaleurs spécifiques sont proportionnelles aux différences des pressions correspondantes" and "l'on peut, sans risquer de faire d'erreur de quelque importance, se servir pour cela de la proportion". (Text.)
+- **The heat of compression and sound (pp. 160 to 161, text + IMG):** "On sait que la théorie du son, fondée sur la connaissance de l'élasticité de l'air, donne, pour la vitesse de sa propagation, une quantité plus faible que l'expérience, M. De Laplace a pensé que cette différence entre les résultats de la théorie et ceux de l'observation tenait à ce qu'on avait négligé dans le calcul l'augmentation d'élasticité de l'air, dépendante de l'échauffement instantané que faisait éprouver successivement à ses différentes molécules la compression à laquelle elles étaient soumises dans chaque vibration; et M. Poisson a prouvé que, pour faire accorder les résultats de la théorie avec ceux de l'expérience, il fallait supposer qu'un volume quelconque d'air, lorsqu'il est soumis à une compression subite capable de le diminuer de 1/116, abandonne une quantité de chaleur suffisante pour élever sa température de 1 degré" (the text layer breaks the fraction ("6"): the image reads 1/116). Footnote (p. 161): "dans la supposition que le son parcourt 1038 pieds par seconde" (the text layer reads 1036: **the image reads 1038 feet per second**). **This is the only place where the memoir mentions sound or Laplace in connection with the specific heat of air; it is a use of Laplace's idea and Poisson's calculation, not a use of Delaroche and Bérard's numbers by Laplace.** The sentence that introduces it: "Différens motifs ... ont fait élever des doutes relativement à la justesse des principes sur lesquels reposait cette détermination du zéro absolu [Irvine's]. Nous sommes très-disposés à les partager; mais nous n'en croyons pas moins devoir présenter un calcul du même genre, dont les bases nous sont fournies en partie par nos expériences" (p. 160, text).
+- **The calculation (p. 162, IMG):** with a = 1.000 (heat of the air per mass at the lower pressure) and b = 0.9126 (heat per mass of the compressed air), the authors write (a - b) x = 30.5 b, hence **x = 318.4**; subtract 12 C (the temperature of the experiment) and the zero point is **306.4 degrees below the ice point**, against Irvine's 750 or 760 (printed "750°" in the text, p. 159, "760.0" in the table) and, in my image notes, -375 C for Irvine's absolute zero (the text layer shows only the 750 and the 760; the -375 is not confirmed in the text). **The authors write that they attach very little importance to the result** ("peu d'importance", p. 162). **Sensitivity (agent): with the two single determinations 1.2127 and 1.2665 in place of the mean 1.2396, the zero point would fall at 242 and 409 degrees below ice (b = 0.8928 and 0.9324); the print gives no spread.**
+- **Does the memoir link the 1:1.2396 to the speed of sound or to Laplace's ratio of the specific heats?** **No.** The word "son" occurs only in the passage above; no ratio of the specific heat at constant pressure to that at constant volume is mentioned; no "1.5", "1.4254" (as in Laplace's text of `ch11-sound.md`) or "gamma" appears in the memoir (text layer: no hit for "1.4254", "1.5" as a ratio of specific heats was not searched in the images). **"Laplace's 1.36 and 1.24" is not printed here: it is the rounding of 1.3583 and 1.2396 (agent's note; the use is in `ch11-sound.md`).**
+
+### 3.10 The absolute values against water (Section VI)
+**First way (water current, pp. 143 to 145):** a current of water (37.750 g in 10 min) takes the place of the gas current; thermometer readings: observation 1: air 7.772, water in the calorimeter 28.543, no. 1 60.53, no. 2 66.27, no. 3 63.19; observation 2: air 7.759, 28.613, 60.42, 66.30, 63.11. The text says that the water lost 2.7 degrees between the thermometer no. 1 and the entry and entered at 57.55; fall 29.072; effect 20.713; scaled to the air conditions (x 46.860/37.750 x 72.415/29.072) = **64.045** (ok); 15.734/64.045 = 0.24567; **printed 0.2460** (second experiment 0.2536; mean 0.2498, ok).
+- **FLAG: the two observations give a mean calorimeter reading of 28.578 (air 7.7655: excess 20.8125); the printed effect 20.713 and fall 29.072 fit a reading of 28.478, 0.100 lower. FLAG: 60.475 - 2.7 = 57.775 (mean of the two no. 1 readings less 2.7), not the printed 57.55 (the printed fall 29.072 = 57.55 - 28.478).** With the readings as they stand the scaled effect would be 64.574 and the result 0.2437 (against printed 0.2460; mean of the two experiments then 0.2487, not 0.2498: agent's recomputation, one experiment only).
+**Second way (cooling, pp. 149 to 150, IMG):** water equivalent of the calorimeter: 556 g of water + 328 g brass x 0.112 + 107 g solder x 0.038 = **596.8 g** (556 + 36.74 + 4.07 = 596.8, ok). Two series of cooling (series 1: 13 readings from 30.252 at time 0 to 19.246 at 70 min; series 2: 12 readings from 28.893 to 19.708 over 55 min; the air at 4.886 to 5.300). Cooling over 20 minutes: 23.425 - 20.507 = 2.918, "2.887" "if the excess were exactly 15.734" (computed 2.918 x 15.734/15.868 = 2.893: **0.2 per cent from the printed 2.887**); B = 15.734 - 2.887 = 12.847; S = A ln(A/B) = 15.734 ln(15.734/12.847) = 3.190 (3.1895 series 1, 3.2089 series 2); mean 3.1992; half = 1.5996 for 10 minutes. 596.8 x 1.5996/72.415 = 13.183 g of water-heat; 13.183/46.860 = **0.2813** (ok). The mass of air 46.860 g for 35.99 l = 1.3020 g/l. **FLAG: the 35.99 l are at 0.7405 m, and 1.3019 g/l is the figure for 0.76 m (108.320 g for 83.20 l in the third way); the mass for 35.99 l at 0.7405 m would be 45.65 g (2.6 per cent below 46.860 g): the second way carries a 2.6 per cent upward error unless the 35.99 l were reduced to 0.76 m (not stated).**
+**Third way (the Rumford data, p. 153):** 580 g of water + 40.7 g (equivalent of the metal) = 620.8 g; 620.8 x 4/85 = 29.214; 29.214/108.320 = **0.2697** (ok).
+**Mean:** (0.2498 + 0.2813 + 0.2697)/3 = **0.2669** (ok). **Spread of the three: 0.2498 to 0.2813, 12.6 per cent of the mean; the authors write that the three "ne diffèrent que peu l'une de l'autre" (p. 155, text).**
+
+### 3.11 The table against water (p. 155 index 162 and p. 165 index 172; air 0.2669 per weight)
+| Gas | per weight against water, printed | per weight x 0.2669 (recomputed) | check |
+|---|---|---|---|
+| Air | 0.2669 | | |
+| Hydrogen | 3.2936 | 3.2935 | ok |
+| Carbonic acid | 0.2210 | 0.2210 | ok |
+| Oxygen | 0.2361 | 0.2361 | ok |
+| Nitrogen | 0.2754 | 0.2754 | ok |
+| Nitrous oxide | 0.2369 | 0.2369 | ok |
+| Olefiant gas | 0.4207 | 0.4207 | ok |
+| Carbon monoxide | 0.2884 | 0.2884 | ok |
+| Water vapour | 0.8470 | 0.837 | **FLAG: printed 0.8470 against 0.837 (1.2 per cent)** |
+**Per equal volume against water** is not tabulated: the per-volume numbers of 3.6 are against air = 1.
+
+### 3.12 Section VII: no relation to the density; compounds; Irvine
+- **§I (p. 157):** the table of the specific heats and the densities side by side shows "aucune relation" between specific heat and density (the authors compare the two columns; no law).
+- **Compounds, calculated against observed (pp. 171 to 172, IMG):**
+| Compound | composition (as printed) | calculated | observed | recomputation (agent) |
+|---|---|---|---|---|
+| nitrous oxide | 0.633 N + 0.367 O (Davy) | 0.2404 | 0.2369 | **FLAG: 0.633 x 0.2754 + 0.367 x 0.2361 = 0.2610, not 0.2404** (printed calculation not reproduced; 8.6 per cent) |
+| carbonic acid | CO 0.634 + O 0.366 | 0.2692 | 0.2210 | 0.2693 (ok) |
+| red lead | 0.9 Pb + 0.1 O; Pb 0.0282 | 0.0490 | 0.0622 | 0.0490 (ok) |
+| red mercury oxide | 0.85 Hg + 0.15 O; Hg 0.029 | 0.0600 | "0.001" as printed (misprint) | 0.0600 (ok) |
+| water | 0.87 O + 0.13 H | 0.6335 | 1.0000 | 0.6336 (ok) |
+- **Conclusion (p. 175, text):** "en portant leur influence au-delà des limites qu'il est raisonnable de leur assigner, on ne pourra porter la chaleur spécifique de l'eau telle qu'elle est donnée par le calcul à 0.800; il faut donc ... abandonner absolument l'hypothèse d'après laquelle le dégagement de chaleur, qui a lieu dans les combinaisons, serait attribué uniquement au changement de capacité des corps pour le calorique, et admettre en conséquence ainsi que l'ont fait Blake, MM. Lavoisier et De Laplace, et un grand nombre de physiciens, l'existence du calorique à l'état de combinaison dans les corps." (The compound recomputation is the weight-fraction rule of the authors.)
+- A comparison of an air engine and a steam engine (ratio 1 to 1.285) closes the section (agent's reading from the image; not tested further).
+
+### 3.13 The statements of precision
+- Thermometers: certain to 0.02 degree; 1 C is about 1 cm of the scale (p. 90 to 100; text). **The entry temperature of the gas lies between 92.6 and 95.6; "c'est dans cette détermination que réside la plus grande incertitude"** (text; the authors' own statement of the largest uncertainty; **no number is given for its effect on the results**).
+- Heat of the tube: 3.1 degrees alone, 2.5 with the gas (Note 1; see the FLAG above). For the Rumford procedure: 0.1 degree in 10 minutes (p. 130, text).
+- Impurity of the gas after 6 hours: less than 3/100 (text). Moisture in the vessels: neglected (the vapour has about twice the heat of air per volume, but the temperature was low, 9 C).
+- The authors say they repeated the pressure experiment "avec le plus grand soin"; the two results differ by 4.3 per cent of the mean (1.2127 and 1.2665).
+- **No statement of a final error for the specific heats of the gases is printed.** The per-volume numbers are given to 4 decimals (0.9033, 1.2583, ...); **the printed two experiments per gas differ by 0.0 to 1.0 per cent of the mean (0.1 per cent for carbon dioxide, 1.0 per cent for hydrogen, 0.8 per cent for air: agent's computation from the last column)**, and the two procedures differ by up to 8.2 per cent.
+
+### 3.14 The names (page, class)
+| Person | page | what is said | class |
+|---|---|---|---|
+| Crawford | 73 to 74 (index 76 to 77, text layer) | "Crawford est, à notre connaissance, le premier qui s'en soit occupé"; "il publia le résultat de ses recherches en 1788" (the authors' date; their footnote: "A. Crawford experiments and observations, on animal heat and the inflammation of combustible bodies"); two copper vessels, one full of gas, one empty, plunged from boiling water into cold water; his table (water = 1.000): air 1.790, oxygen 4.749, nitrogen 0.793, carbonic acid 1.045, hydrogen 21.400; "il n'est pas moins évident que, vu leur petitesse, il ne pouvait nullement compter sur eux" (the effect was at most 0.4 degree Fahrenheit) | criticism of results |
+| Lavoisier and Laplace | 75 to 76 (index 78 to 79, text); 175 | "avaient fait sur ce sujet quelques expériences qui ne furent publiées que longtems après" (footnote: "Mémoires de chimie, tom. Ier"); ice calorimeter: "MM. Lavoisier et De Laplace ne soumirent à ce genre d'expériences que l'oxigène et l'air athmosphérique. Ils trouvèrent pour la chaleur spécifique du premier, celle de l'eau étant prise pour unité, 0.65, et pour celle du second 0.53. Au reste, M. Lavoisier avoue qu'on ne peut entièrement compter sur l'exactitude de ces résultats" (p. 76); criticism: the entry temperature of the gas taken wrongly, the gas not dried; the heat of freezing water (p. 159 note); the caloric "à l'état de combinaison" (p. 175) | use of work and criticism |
+| Leslie | 76 to 77 (index 79 to 80, text; footnote "An experimental inquiry into the nature of heat") | a comparison of hydrogen and air by the re-entry of a gas into a partly emptied vessel | use of work (a method) |
+| Dalton | 81 to 82 | his table of specific heats of gases "en partant de considérations purement théoriques" (hydrogen 9.382; System of Chemical Philosophy, p. 74); the table of vapour tension (p. 129) | criticism of a theory; use of a table |
+| Gay-Lussac | 81, ~84, 132, 138 | his note in tome 83 (July 1812) with different specific heats for hydrogen and carbonic acid "qui s'approchent beaucoup" of theirs (p. 81); the memoir of 1807 (Arcueil, vol. 1, p. 180) "très-compliqué"; his Annales 81, p. 98 paper "ne sont ni assez directes, ni susceptibles d'assez de précision" (see below); the vapour density (Annales 80, p. 218) | use of work; claim of priority |
+| Rumford | ~118 | his experiments (the second procedure); the authors' first memoir was handed in more than one month before Rumford's were made known | use of method; priority claim |
+| Wollaston | ~88 | the gasometer | use of an instrument |
+| Irvine (father and son) | 158 to 163 | the absolute zero by the specific heats (760 degrees below ice) | criticism |
+| Davy, Chenevix, Berzelius | 171 to 172 | the compositions of nitrous oxide, of the oxides | use of work |
+| Saussure | ~124 | the density of olefiant gas | use of a datum |
+| Poisson | 161 | 1/116 and one degree | use of work (see 3.9) |
+| Berthollet | 110 (editors' note) | the laboratory at Arcueil | place |
+| Saissy | ~100 | an experiment cited | use of work |
+| Blake | 175 | caloric in combination | authority named |
+**Names not found by the text-layer search:** Clément, Desormes, Biot, Carnot, Regnault (text layer count 0 for "Clément", "Desormes"; the text layer has not been checked for OCR variants; "Biot" and "Carnot" not searched). **Does the paper name Gay-Lussac 1807 or 1812? Yes, both** (class: use of work, with a judgement): on p. 81 the authors report Gay-Lussac's note of July 1812 (tome 83) as the nearest to their results (a priority claim, text); **on the compression and the expansion into a vacuum (pp. 136 to 138)** they say that Gay-Lussac's experiments (the flasks of 1807) "semblent décider pour l'affirmative la première partie, mais ne sont ni assez directes, ni susceptibles d'assez de précision pour répondre à la seconde" (the first part of the question being whether the specific heat varies with the density, the second the law), and that Gay-Lussac's experiment of 1807 is "très-compliqué" and "presqu'impossible de distinguer ce qui tient à la différente conductibilité des gaz" (IMG, ~p. 138; page not read on the page itself: **the quotations are from my image notes; the page number is approximate**). **The memoir is not the source of the statement "a gas expanding into a vacuum does not change its temperature": "vide" occurs only in the sense of Gay-Lussac's flask experiment, which the authors describe as inconclusive; no sentence of the memoir says that the net change is zero.**
+
+### 3.15 Ledger rows (prefix H11-; continuing from H11-11)
+
+### L-H11-12
+- claim: The Institut, in its session of 7 Jan. 1811, proposed as the subject of the physics prize, to be awarded at the beginning of 1813, "la recherche de la chaleur spécifique des gaz".
+- class: date
+- source: Delaroche and Bérard, Annales de chimie, tome 85 (1813), p. 72.
+- type: D
+- quote: "la recherche de la chaleur spécifique des gaz"
+- translation: "the search for the specific heat of gases" (translation by the agent)
+- edition opened: Commons PDF "Annales de chimie, Tome 85, 1813.pdf" (Gallica scan), index 75, IMG (the text layer reads 1815; the image reads 1813)
+- note: **differs** from the task text (a contest announced in 1812, judged in Sept. 1812). Mon. 7 Jan. 1811 by Python. The print says "prix ... qui doit être distribué au commencement de 1813". The programme beyond this one line is not printed.
+
+### L-H11-13
+- claim: The authors state that their first memoir, with the epigraph "Tectus magis œstuat ignis", was deposited at the secretariat of the Institut on 3 Feb. 1812 (text layer 5 Feb.), more than five months before Gay-Lussac's note appeared in the Annales (tome 83).
+- class: date
+- source: same, p. 81.
+- type: D
+- quote: "un premier Mémoire ayant pour épigraphe: Tectus magis œstuat ignis, dans lequel se trouvent nos résultats les plus importans, était déjà déposé au secrétariat de l'Institut, le 3 février 1812"
+- translation: translation by the agent
+- edition opened: index 84, IMG (the figure 3 or 5 is ambiguous in the typeface); text layer line "le 5 février 1812"
+- note: the deposit is a claim by the authors, not checked against an Institut record. Mon. 3 Feb. 1812 and Wed. 5 Feb. 1812 by Python.
+
+### L-H11-14
+- claim: Delaroche and Bérard give 0.2669 as the specific heat of air against water (equal weights), the mean of 0.2498, 0.2813 and 0.2697.
+- class: content of a paper
+- source: same, pp. 153 to 155.
+- type: D
+- quote: "En prenant la moyenne, on trouve 0.2669 pour la chaleur spécifique de l'air, rapportée à celle de l'eau."
+- translation: "Taking the mean, one finds 0.2669 for the specific heat of air, referred to that of water." (translation by the agent)
+- edition opened: index 161 to 162, text layer; table image index 162 and 172
+- note: **0.2669, printed to four decimals; the story "0.267 per weight (water = 1)" is the rounding of this and matches**; the three means span 12.6 per cent; the first way depends on printed numbers that do not reproduce (FLAGs, 3.10); the second way carries a 2.6 per cent pressure-reduction question.
+
+### L-H11-15
+- claim: The specific heat of equal volumes of air at the pressures 0.7405 m and 1.0058 m of mercury is in the ratio 1 : 1.2396 (mean of 1.2127 and 1.2665), the ratio of the pressures being 1 : 1.3583; per equal mass 1 : 0.9126.
+- class: content of a paper
+- source: same, pp. 136 to 138 and 158.
+- type: D
+- quote: "celui de 1 à 1.2396. ... le rapport des pressions auxquelles l'air était soumis dans nos expériences était celui de 1:1.3583, évidemment plus grand que celui des chaleurs spécifiques 1:1.2396."
+- translation: translation by the agent
+- edition opened: index 143 to 145 and 165, IMG and text layer
+- note: **the "1 and 1.24 at 1 and 1.36" of the usual story is a rounding of these two ratios, with pressures in metres of mercury, not atmospheres** (0.7405 m is 0.974 of 0.76 m); the recomputation of the scaled effect gives 1.1954 or 1.2045, not 1.2127 (FLAG, 3.9).
+
+### L-H11-16
+- claim: The memoir mentions the speed of sound and Laplace in one passage (pp. 160 to 161): Laplace's explanation by the sudden heating, and Poisson's finding that a sudden compression by 1/116 must heat the air by 1 degree for the formula to agree with a speed of 1038 feet per second.
+- class: content of a paper
+- source: same, pp. 160 to 161 (text and footnote).
+- type: D
+- quote: "M. Poisson a prouvé que, pour faire accorder les résultats de la théorie avec ceux de l'expérience, il fallait supposer qu'un volume quelconque d'air, lorsqu'il est soumis à une compression subite capable de le diminuer de 1/116, abandonne une quantité de chaleur suffisante pour élever sa température de 1 degré"
+- translation: translation by the agent
+- edition opened: index 167 to 168, text layer and IMG (the fraction and the 1038 are read on the image)
+- note: the authors say "Cette supposition est si probable" and use it for a calculation of the absolute zero (306.4 degrees below ice) to which they attach little importance. No ratio of specific heats and no formula for the speed of sound is printed.
+
+### L-H11-17
+- claim: The authors name Gay-Lussac's note of July 1812 as closest to their own results and claim priority by the deposit of their memoir on 3 Feb. 1812; they judge his flask experiments of 1807 inconclusive.
+- class: content of a paper
+- source: same, pp. 81 and ~138.
+- type: D
+- quote: "qui s'approchent beaucoup de celles que nous avons trouvées nous mêmes"
+- translation: "which come very close to those that we ourselves found" (translation by the agent)
+- edition opened: index 84, IMG and text layer; the second statement from my image notes (page ~138, not re-read on the page in this segment)
+- note: the printed memoir says nothing of Gay-Lussac's paper of Jan. 1812 beyond its title in the list of earlier work (the 1812 paper does not name Delaroche and Bérard: source 2).
+
+### L-H11-18
+- claim: The two procedures of the memoir give per-volume heats of the gases that differ by up to 8.2 per cent (olefiant gas 1.680 against 1.553).
+- class: content of a paper
+- source: same, p. 126 (left and right columns) and pp. 116 to 117.
+- type: D
+- quote: "Chaleur spécifique des gaz sous le même volume trouvées par le premier procédé" (heading of the right column)
+- translation: translation by the agent
+- edition opened: index 131, IMG
+- note: the authors keep the first procedure; hydrogen 0.893 against 0.9033; carbon dioxide 1.311 against 1.2583; carbon monoxide 0.983 against 1.0340.
+
+### L-H11-19
+- claim: The memoir names the largest uncertainty of the method: the entry temperature of the gas (92.6 to 95.6 C), and gives no error bar for the specific heats.
+- class: quote
+- source: same, text of Section I.
+- type: D
+- quote: "c'est dans cette détermination que réside la plus grande incertitude"
+- translation: "it is in this determination that the greatest uncertainty lies" (translation by the agent)
+- edition opened: text layer; page ~97, IMG not re-read for the page number
+- note: page number approximate; the statement is in the first cahier.
+
+### L-H11-20
+- claim: The tube-heat correction of 2.5 degrees that is subtracted from every effect differs from 2.79 which the authors' own proportion (3.1 degrees at 80 degrees difference, so 72 degrees) gives; with 2.79 every effect falls by 0.29 degrees (air 1: 1.9 per cent).
+- class: check
+- source: same, Note 1, pp. 177 to 178, and the tables.
+- type: R
+- quote: "cette élévation devrait être de 2°.5, dans le cas où la différence entre la température du tuyau DE, et celle du calorimètre serait seulement de 72°"
+- translation: translation by the agent
+- edition opened: index 185, IMG
+- note: the linear proportion is the agent's assumption; the authors do not state a law for this correction.
+
+### L-H11-21
+- claim: Delambre's report on the prize, the commissioners and the Institut's record of the judgement: not found.
+- class: not found
+- source: none; searched: the text layer and the images of tome 85 (the memoir), tome 81 (Gay-Lussac), one web search; not searched: Delambre's "Analyse des travaux de la classe ... 1812" (Institut), the Moniteur, the Mémoires de l'Institut.
+- type: R
+- quote: none
+- translation: none
+- edition opened: none
+- note: the memoir names no commissioner; the footnote says only "Ce Mémoire est celui qui a remporté le prix."
+
+### 3.16 Proposals for an episode (source 3)
+- **Episode A, the prize (7 Jan. 1811 to the print of Jan.-Feb. 1813):** the Institut proposes on Mon. 7 Jan. 1811 the question "la recherche de la chaleur spécifique des gaz"; Delaroche, a doctor of medicine, and Bérard, who works at Berthollet's laboratory at Arcueil, hand in a memoir under the epigraph "Tectus magis œstuat ignis" (3 Feb. 1812 by their own claim); the Annales print it as "celui qui a remporté le prix" in the cahiers of 31 Jan. 1813 and Feb. 1813. Acts from documents: the question and date (p. 72), the epigraph and the deposit date (p. 81), the footnote of the editors (p. 72), the laboratory of Berthollet (p. 110).
+- **Episode B, the pressure experiment (p. 136):** a column of water of 3.44 m pushes air into the calorimeter at 1.0058 m; the temperature stays 16.117 degrees above the room; the heat of air per equal volume rises by 1.2396 when the pressure rises by 1.3583. **The scene is set by documents; the recomputation does not reproduce 1.2127 from the printed numbers (3.9): the scene must keep "the authors state" for the number.**
+- **Episode C, the page that mentions sound (pp. 160 to 161):** in a calculation of the absolute zero the authors cite Laplace's thought and Poisson's 1/116 and 1 degree, and give 306.4 degrees below ice with little weight on it; the link between the heat of compressed air and the speed of sound is stated here by naming Laplace and Poisson, not by the authors' own numbers (the use by Laplace is in `ch11-sound.md`).
+
+
+## SOURCE 4. The tests of the usual stories (a) to (g)
+
+| Story | First document that tells it (as I read it) | Page | Verdict |
+|---|---|---|---|
+| (a) "Gay-Lussac proved in 1807 that a gas that expands into a vacuum does not change its temperature" | Gay-Lussac, Arcueil tome 1 (1807), conclusion 2, p. 202; the 1812 gloss in Annales 81, p. 98 | pp. 180 to 203 | **Not supported as stated.** The print says that the fall in the full flask and the rise in the empty flask are equal, four gases, with a difference of 0.15 degree for hydrogen at density 0.76 (fall 0.92, rise 0.77); it does not say that the temperature of the gas does not change. The only "no change" sentence is for a Torricellian vacuum in a tube (p. 191). In 1812 Gay-Lussac himself calls these experiments "moins directes" and "susceptibles d'une autre explication" (p. 107). Joule 1845: chapter 15, date only. |
+| (b) "Delaroche and Bérard measured the specific heat of air as 0.267 per weight (water = 1)" | Delaroche and Bérard, Annales 85, p. 155 (text index 161 to 162) | p. 155 | **Supported with a correction of the digits.** The print has 0.2669 (mean of 0.2498, 0.2813 and 0.2697; per equal weight, water = 1). The mean is reproduced (ok); the first and second of the three values do not reproduce from the printed numbers (FLAGs, 3.10); the three span 12.6 per cent. Regnault 1853 (0.2375): chapter 14, date only; not searched. |
+| (c) "Delaroche and Bérard found that the heat of air depends on the pressure: 1 at one atmosphere, 1.24 at 1.36" | same, p. 137 and p. 158 | pp. 136 to 138, 158 | **Supported in substance, wrong in units.** The print has 1 : 1.2396 for the pressures 0.7405 m and 1.0058 m of mercury, ratio 1 : 1.3583. 1.36 is the ratio of the two pressures, not a pressure in atmospheres; 0.7405 m is 0.974 of 0.76 m, 1.0058 m is 1.3234 of it. No uncertainty is given (the two determinations 1.2127 and 1.2665 differ by 4.3 per cent of the mean); the first of them does not reproduce from the printed inputs (1.1954 or 1.2045, FLAG). |
+| (d) "Delaroche and Bérard won the prize of the Institut" | the footnote of the editors of the Annales, p. 72 | p. 72 | **Supported by the editors' note** ("Ce Mémoire est celui qui a remporté le prix"). **The report of the Institut and the date of the judgement: not found** (the memoir prints neither). |
+| (e) "The prize question was the specific heats of the gases: the text, the date and the place" | p. 72 | p. 72 | **Text supported, date differs.** The print: the Institut, in its session of 7 Jan. 1811 (Monday), proposed for the physics prize "qui doit être distribué au commencement de 1813" the subject "la recherche de la chaleur spécifique des gaz". The task's "competition of 1812, judged Sept. 1812" **differs**: the print puts the question in 1811 and the award at the beginning of 1813. The check against the "avertissement" of Clément and Desormes (`ch11-sound.md` source 4) is **not made**: at the time of my check `ch11-sound.md` contained no hit for "avertissement", "concours" or "1812". The class of the Institut that proposed it is not named in the print. |
+| (f) "Gay-Lussac's paper of 1812 contradicted or confirmed Delaroche and Bérard" | Gay-Lussac, Annales 81, pp. 102 to 104; Delaroche and Bérard, p. 81 | pp. 98 to 108; 81 | **The paper of Jan. 1812 contradicts their per-volume results**: Gay-Lussac finds equal capacity per equal volume for air, hydrogen, carbonic acid, oxygen and nitrogen (mixtures 0 to 0.8 degree); they find 0.9033, 1.2583, 0.9765, 1.3503 and so on, differing from 1 by up to 55 per cent (olefiant gas 1.5530) and by 26 per cent for carbonic acid (1.2583). **The note of Gay-Lussac of July 1812 (Annales 83), which Delaroche and Bérard say found for hydrogen and carbonic acid specific heats "différentes l'une de l'autre et qui s'approchent beaucoup" of theirs, was not opened** (not reached: the volume is a separate Commons PDF, not fetched; time kept for the other sources). Neither paper names the other in the Jan. 1812 text (source 2); the authors name Gay-Lussac's note in 1813 (p. 81). |
+| (g) "Laplace used Delaroche and Bérard's values to correct Newton (1816) and Clément and Desormes's ratio later (1823)" | Laplace 1816 and 1823 | | **Not tested here** (`ch11-sound.md`). What this memoir prints: it names Laplace on the sound only on pp. 160 to 161, where it relies on Laplace and Poisson's idea; it prints no ratio of the specific heats of air and no speed of sound. The print of Delaroche and Bérard (Jan.-Feb. 1813) is earlier than 1816 by about three years. |
+
+## SOURCE 5. Crawford, Lavoisier and Laplace on the heat of air: pointers and a comparison table (no conversion)
+
+**Pointers (one line each; the files were consulted only for the numbers below, not re-read):**
+- `ch07-inputs.md` section 2.5: Crawford 1779 (first edition) experiment X, p. 53: "as 87 to 1" for dephlogisticated air against water; recomputed there 1363.2 x 3/47 = 87.01; that file marks the number as wrong by a factor of about 18 against Crawford's own table of 1788.
+- `ch07-inputs.md` section 2.5 (L-I7 row on the 1788 table, p. 489): air 1.7900, dephlogisticated air 4.7490, fixed air 1.0454, inflammable air 21.4000, water 1.0000.
+- `ch07-inputs.md` section 3 (Magellan 1780, communicated by Kirwan): water 1,000, air déphlogistiqué 87,000, air atmosphérique 18,670, air fixe 0,270.
+- `ch07-memoir.md`: the memoir of Lavoisier and Laplace of 1783 prints a table of 12 specific heats of solids and liquids (water 1, iron 0,109985, glass 0,1929, mercury 0,029 ...); **a search of `ch07-memoir.md` and `ch07-heats.md` for gas values found none**. The values 0.65 for oxygen and 0.53 for air come from Delaroche and Bérard's statement (p. 76) and Gay-Lussac's 0,64 (1812, p. 104); the original print is, by Delaroche and Bérard's footnote, "Mémoires de chimie, tom. Ier" (Lavoisier's Mémoires de chimie), **not opened**.
+
+| Source | gas | value as printed | unit as printed | row |
+|---|---|---|---|---|
+| Crawford 1779 | dephlogisticated air | 87 to 1 | against water, equal quantities of matter | `ch07-inputs.md` 2.5 |
+| Magellan 1780 | air atmosphérique | 18,670 | water 1,000 | `ch07-inputs.md` 3 |
+| Crawford 1788 (printed p. 489; the table also in Delaroche and Bérard p. 73 to 74) | atmospherical air / oxygen / nitrogen / carbonic acid / hydrogen | 1.7900 / 4.7490 / (0.793, Delaroche and Bérard's table only) / 1.0454 (D. and B.: 1.045) / 21.4000 | water 1.0000 | `ch07-inputs.md` 2.5; Delaroche and Bérard p. 74 |
+| Lavoisier and Laplace (by Delaroche and Bérard, p. 76) | oxygen; air | 0.65; 0.53 | "celle de l'eau étant prise pour unité" | Delaroche and Bérard p. 76 |
+| Lavoisier and Laplace (by Gay-Lussac 1812, p. 104) | oxygen | 0,64 | against water (Gay-Lussac: "la capacité du gaz oxigène, 0,64") | Gay-Lussac 1812 p. 104 |
+| Delaroche and Bérard 1813 | air; oxygen; nitrogen; carbonic acid; hydrogen | 0.2669; 0.2361; 0.2754; 0.2210; 3.2936 | per equal weight, water = 1 (p. 155) | 3.11 |
+**Ratios of printed numbers (a comparison, not a conversion; the units are said by the sources to be of the same kind: water = 1):** Crawford's air 1.790 over 0.2669 = 6.7; Lavoisier and Laplace's air 0.53 over 0.2669 = 2.0; Magellan's air 18,670 over 0.2669 = 70; oxygen: Crawford 4.749 over 0.2361 = 20.1; Lavoisier and Laplace 0.65 over 0.2361 = 2.75; Gay-Lussac's 0.64 over 0.2361 = 2.71; hydrogen: Crawford 21.4 over 3.2936 = 6.5; nitrogen: Crawford 0.793 over 0.2754 = 2.9; carbonic acid: Crawford 1.045 over 0.2210 = 4.7. **Each earlier air value is larger than 0.2669 by a factor from 2.0 to 70. Delaroche and Bérard call Crawford's results unreliable because of the size of the effect (0.4 degree Fahrenheit at most), and Lavoisier and Laplace's because of the entry temperature and the undried gas (p. 75 to 76, text).** The "specific heat" of the gas of Crawford and Magellan is a quantity of 1779 to 1788 defined with the absolute heat of the phlogiston theory (`ch07-inputs.md`); that is not the quantity of the 1813 table: the numbers cannot be compared as the same physical quantity without a conversion that the sources do not give.
+
+## SOURCE 6. Later statements on the 1807 experiment (cheap items only)
+- **In the volumes I opened:** Gay-Lussac 1812, p. 98 (a restatement: "que les gaz avaient, sous la même pression et sous le même volume, une capacité pour le calorique, d'autant plus grande, qu'ils avaient plus de légèreté spécifique"; with the gloss "sous la même pression" that the 1807 print does not have) and p. 107 ("moins directes ... susceptibles d'une autre explication"); Delaroche and Bérard 1813, ~p. 138 (the 1807 experiment "très-compliqué", "presqu'impossible de distinguer ce qui tient à la différente conductibilité des gaz": image notes, page approximate), and p. 81 (Gay-Lussac's 1812 note as close to theirs).
+- **Not reached, with the reason:** Laplace's use of the expansion experiment in the sound chapter (belongs to `ch11-sound.md`, whose text on the point was not found when I looked); the Annales' "Table" for Gay-Lussac (the volume of tables was not fetched; time kept for sources 1 to 3 and the checks); Joule 1845 (chapter 15, date only).
+
+## EXTRA TABLES
+
+### E1. Gay-Lussac 1807 data (table of source 1, 1.2, repeated in short)
+| Gas | density, m | fall, flask 1 | rise, flask 2 | fall - rise | sum | page |
+|---|---|---|---|---|---|---|
+| air | 0,76 | 0,61 | 0,58 | +0,03 | 1,19 | 188 |
+| air | 0,38 | 0,34 | 0,34 | 0,00 | 0,68 | 188 |
+| air | 0,19 | 0,20 | 0,20 | 0,00 | 0,40 | 188 |
+| hydrogen | 0,76 | 0,92 | 0,77 | +0,15 | 1,69 | 195 |
+| hydrogen | 0,38 | 0,54 | 0,54 | 0,00 | 1,08 | 195 |
+| carbonic acid | 0,76 | 0,56 | 0,50 | +0,06 | 1,06 | 199 |
+| carbonic acid | 0,38 | 0,30 | 0,31 | -0,01 | 0,61 | 199 |
+| oxygen | 0,76 | 0,58 | 0,56 | +0,02 | 1,14 | 199 |
+| oxygen | 0,38 | 0,31 | 0,32 | -0,01 | 0,63 | 199 |
+Both flasks 12 litres; alcohol thermometers divided to 0.01 degree; room 19 to 21 C, barometer 0.755 to 0.765 m (pp. 183 to 187). Full detail: 1.2.
+
+### E2. Delaroche and Bérard's specific heats (one table: gas, per volume, per weight, reference, pressure, page)
+| Gas | per equal volume (air = 1), first procedure | per equal volume, second procedure | per equal weight (air = 1) | per weight against water (air 0.2669) | pressure | page |
+|---|---|---|---|---|---|---|
+| Air | 1.0000 | 1.000 | 1.0000 | 0.2669 | 0.76 m (all values brought to it) | 116 to 117, 126, 155 |
+| Hydrogen | 0.9033 | 0.893 | 12.3401 | 3.2936 | same | same |
+| Carbonic acid | 1.2583 | 1.311 | 0.8280 | 0.2210 | same | same |
+| Oxygen | 0.9765 | 0.974 | 0.8848 | 0.2361 | same | same |
+| Nitrogen | 1.0000 (assumed, not measured) | 1.000 (assumed) | 1.0318 | 0.2754 | same | same |
+| Nitrous oxide | 1.3503 | 1.315 | 0.8878 | 0.2369 | same | same |
+| Olefiant gas | 1.5530 | 1.680 | 1.5763 (FLAG: 1.5711) | 0.4207 | same | same |
+| Carbon monoxide | 1.0340 | 0.983 | 1.0805 | 0.2884 | same | same |
+| Water vapour | 1.96 (3.8) | | 3.136 | 0.8470 (FLAG: 0.837) | at 39 C, 0.7596 m | 129 to 131, 165 |
+| Air, compressed | 1.2396 against 1 at 0.7405 m | | 0.9126 | | 1.0058 m | 137, 158 |
+The recomputation table is 3.5 (table 1), 3.7 (table 2), 3.8 to 3.11.
+
+### E3. The three measures of the heat of gases, side by side
+| | Gay-Lussac 1807 (read 15 Sept. 1806) | Gay-Lussac 1812 (read 20 Jan. 1812) | Delaroche and Bérard 1813 |
+|---|---|---|---|
+| Quantity measured | the fall of temperature in a flask that empties and the rise in an empty flask that fills, density halved or quartered | the temperature of a mixture of two equal volumes of two gases at equal and opposite temperatures about the air | the stationary temperature excess of a calorimeter crossed by a current of hot gas (about 97 C) |
+| Apparatus | two flasks of 12 litres, alcohol thermometers (0.01 degree), a stopcock, a lead tube, lime muriate | two gasometers of about 8 litres, a freezing mixture and a hot water box, coils, a glass tube lagged with eiderdown with a sensitive mercury thermometer | gasometers (Wollaston type), a brass calorimeter with 556 g of water, a coil, a tube heated by vapour, a thermometer |
+| The number | air at 0.76 m: 0.61 and 0.58 degrees; hydrogen 0.92 and 0.77; carbonic acid 0.56 and 0.50; oxygen 0.58 and 0.56; no capacity number | mixtures 0, 0, 0.4, 0.2, 0.8, 0.4 degrees (three signs unprinted); oxygen against water 0,64 (from Laplace and Lavoisier) | per volume 0.9033 to 1.5530 (air = 1); air 0.2669 against water; air at 1.0058 m 1.2396 times air at 0.7405 m |
+| Stated uncertainty | divisions of 0.01 degree; room 19 to 21 C; scatter in a set not given as a number except in the table averages (six, four, five, one experiments) | "rarement écartée d'un demi-degré" (p. 102); my recomputation: the capacity ratios depart from 1 by 1.7 to 11.4 per cent depending on the sign | thermometer 0.02 degree; the entry temperature "la plus grande incertitude" (92.6 to 95.6 C); two procedures differ up to 8.2 per cent; no final error given |
+| Conclusion drawn | capacity per equal volume largest for hydrogen, smallest for carbonic acid (qualitative) | equal capacity per equal volume (probably all gases) | capacity per volume differs by gas; rises with the pressure but less than the pressure (1.2396 for 1.3583) |
+
+### E4. Dates and weekdays (Python)
+| Date | Event | Weekday | Document |
+|---|---|---|---|
+| 8 Sept. 1806 | Humboldt and Gay-Lussac read at the Institut | Monday | Arcueil tome 1, p. 1 (1.1) |
+| 15 Sept. 1806 | Gay-Lussac "Premier essai" read at the Institut | Monday | Arcueil tome 1, p. 180 |
+| 26 Feb. 1807 | "Sur la vaporisation des corps" read at the Société | Thursday | Arcueil tome 1, p. 204 |
+| 9 July 1807 | the preface of Arcueil tome 1 signed | Thursday | preface |
+| 7 Jan. 1811 | the Institut proposes the prize on the specific heats of the gases | Monday | Annales 85, p. 72 |
+| 20 Jan. 1812 | Gay-Lussac reads his memoir on the capacity of gases | Monday | Annales 81, p. 98 |
+| 31 Jan. 1812 | title-leaf date of tome 81 (first cahier) | Friday | Annales 81 |
+| 3 Feb. 1812 (or 5 Feb., Wednesday) | the first memoir of Delaroche and Bérard deposited at the Institut, by their claim | Monday (Wednesday) | Annales 85, p. 81 |
+| July 1812 | Gay-Lussac's note in tome 83 (not opened) | | Annales 85, p. 81 |
+| 31 Jan. 1813 | title-leaf date of tome 85; first cahier with the memoir (pp. 72 to 110) | Sunday | Annales 85 |
+| Feb. 1813 | second cahier, "Suite", pp. 113 to 182 | | Annales 85 |
+| "commencement de 1813" | the date of the prize award planned by the programme | | Annales 85, p. 72 |
+**The Institut's judgement: not found** (the memoir does not date it).
+
+### E5. Chains (who uses whom in these three papers)
+- Gay-Lussac 1807 uses Dalton's method of putting gases "dans les mêmes circonstances" (p. 182), Leslie's and Rumford's air thermometer (p. 183; he preferred the alcohol thermometer), and the opinion of "plusieurs physiciens" on the heat of expansion (p. 184); he thanks Berthollet and Laplace for advice (pp. 182, 184; Laplace is a named adviser and present at a trial, not an authority for a number); he names no Crawford, Lavoisier, Delaroche or Bérard.
+- Gay-Lussac 1812 restates his 1807 paper (p. 98), uses Volta's eudiometer, "la méthode de Crawford", Laplace and Lavoisier's 0,64 and Thomson's System; he does not name Delaroche, Bérard, Clément or Desormes.
+- Delaroche and Bérard 1813 use Crawford (a method criticised), Lavoisier and Laplace (a method criticised; the numbers 0.65 and 0.53), Leslie, Dalton (a table and the vapour tension), Rumford (the second procedure), Wollaston (gasometer), Gay-Lussac (his Jan. paper title, his 1807 experiment as inconclusive, his July 1812 note as nearest, his vapour density), Irvine (criticised), Davy, Chenevix, Berzelius, Saussure, Poisson and Laplace (the sound passage), Blake.
+- Direction: Gay-Lussac 1807 to 1812 (self-correction); Gay-Lussac 1812 to Delaroche and Bérard (contradicted by their results); Delaroche and Bérard cite Gay-Lussac 1812/July 1812; Gay-Lussac 1812 does not cite them.
+
+## INPUTS FROM OTHERS (consulted)
+- `ch07-inputs.md` (Crawford, Magellan numbers); `ch07-memoir.md` and `ch07-heats.md` (no gas value for the 1783 memoir found by search).
+- `ch11-sound.md` (looked at for the avertissement of Clément and Desormes and for Laplace's use): no hit; the cross-check of dates with that file is left to the main agent.
+- BRIEF-common decision 10 (read 15 Sept. 1806 against printed 1807): done in source 1.
+
+## NOT FOUND (what I searched)
+- The report of the Institut on the prize (Delambre, "Analyse des travaux de la classe", 1812 or 1813), the names of the commissioners, the date of the judgement, the full programme of the competition: **not found in tome 85 (text layer and images) or in tome 81; one English-language web search; not searched: the Moniteur, the Mémoires de l'Institut, the Analyse itself.**
+- Gay-Lussac's note of July 1812 in Annales tome 83: **not opened** (not reached).
+- The Journal de physique 1813 and the IA scan `bub_gb_95Q5AAAAcAAJ`: **not opened** (the Commons print is a complete first printing).
+- The original of the numbers 0.65 and 0.53 of Lavoisier and Laplace ("Mémoires de chimie, tom. Ier"): **not opened**.
+- The page numbers marked "~" in 3.3 and 3.14 (section starts, Crawford-era quotations from image notes, the vacuum and the Gay-Lussac judgement at ~p. 138, the thermometer statement): **approximate; the text is from the text layer or image notes, the page not re-read in this session.**
+- The -375 C for Irvine's absolute zero is from my image notes; not confirmed in the text layer.
+
+## SITES AND TOOLS
+- Wikimedia Commons: "Annales de chimie, Tome 81, 1812.pdf" (342 pages) and "Annales de chimie, Tome 85, 1813.pdf", both Gallica scans: **text sources only, not book images** (decision of the main agent); plain client name, no personal data sent. Internet Archive `bub_gb_EWc7AAAAcAAJ` (Google scan of Arcueil tome 1; the licence URL in the metadata is the Public Domain Mark) used for source 1.
+- Tools: PowerShell and Python (`python -X utf8 -I`), PyMuPDF for the page images (`pdf_render.py`, `pdf_crop.py`), `pdf_probe.py`, `pdf_text.py`. The Bash tool failed once at the end of the session (the set-up of the shell exceeded the Windows limit): PowerShell was used instead. One web search (standard mode, no private data in the query). No subagent. No commit.
+- Scripts in `code/ch11/step6-checks/heats/`: `gl1807.py` (PASS), `gl1812.py` (PASS), `delaroche.py` (PASS with 14 FLAG lines), `merge.py`, and the helpers.
+
+
+## REPORT 18.2 Newton, Principia (1687, 1726), the speed of the pulses; Laplace, Sur la vitesse du son dans l'air et dans l'eau (Annales de chimie et de physique 3, 1816, pp. 238 to 241; read 23 Dec. 1816) and the note of 25 Nov. 1816; Laplace, Traité de mécanique céleste, tome 5, livre XII (sheet of April 1823); Desormes and Clément (Journal de physique 89, Nov. 1819; presented Sept. 1812); Cassini de Thury 1738; Arago for the Bureau des longitudes (Annales 20, 1822); Gay-Lussac and Welter; usual stories tested; addendum of the second reading (file `ch11-sound.md`)
+
+STATUS: COMPLETE
+
+# Report of task `sound` (chapter 11), agent `ch11-s6b-sound`, 2026-12-12
+
+(The summary of section 1 is written last; see the end of the file for sections by source. Parts are merged by `code/ch11/step6-checks/sound/merge.py`.)
+
+# SOURCE 1. Newton, Principia, Book II, section VIII, props. XLVII to L and the scholium
+
+## 1.1 Items opened
+
+| Item | Print | Leaf rule (tested) | Label |
+|---|---|---|---|
+| IA `philosophiaenat00newt` | **first edition 1687** (Streater; Burndy copy; title in metadata "Philosophiae naturalis principia mathematica", 1687) | leaf = printed page + 14 (tested on p. 356 = leaf 370, p. 366 = leaf 380, p. 376 = leaf 390; pp. 369 to 374 = leaves 383 to 388) | IMG for pp. 363, 369, 370; OCR for the rest of section VIII |
+| IA `bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726` | **third edition 1726** | leaf = printed page + 39 (tested on p. 341 = leaf 380; p. 372 = leaf 411; p. 373 = leaf 412) | IMG for pp. 368, 370, 371, 372, 373; OCR for p. 366 to 367, 369, 374 |
+
+Second edition 1713 (`bub_gb_WB-sJ5j-ybIC`): not opened (cheap route not needed: the 1726 print and the 1687 print differ and carry the two numbers). Motte 1729 (`..._1729_2`, OCR downloaded, not read): not opened. Page rule for the book: name the edition at each quote.
+
+## 1.2 What the print says (the words; page; edition)
+
+Word used: **"pulsus"** (plural "pulsus", also "pulsuum"), "aer" (written "aër" in 1726), "vis elastica", "densitas", "condensatio", "crassitudo" ("crassitudinis solidarum particularum aëris", 1726 p. 373), "vapores". The words "isothermal", "temperature" and "heat" as a physical premise are **not printed** in the props. (The word "calorem" occurs once, 1726 p. 373, for the season: see 1.4.)
+
+### The theorem on the velocity of the pulses
+
+- **1687, p. 363 (IMG), "Prop. XLVII. Theor. XXXVI."** (heading by OCR; the enunciation by IMG): "*Pulsuum in Fluido Elastico propagatorum velocitates sunt in ratione composita ex dimidiata ratione vis Elasticae directe & dimidiata ratione densitatis inverse; si modo Fluidi vis Elastica ejusdem condensationi proportionalis esse supponatur.*" Translation by the agent: the velocities of pulses propagated in an elastic fluid are in the ratio compounded of the half ratio of the elastic force direct and the half ratio of the density inverse, provided that the elastic force of the fluid is supposed proportional to its condensation.
+- **1726, p. 368 (IMG), "PROPOSITIO XLVIII. THEOREMA XXXVIII."** the same sentence with "subduplicata" in place of "dimidiata" and with lower-case italic: "*Pulsuum in fluido elastico propagatorum velocitates sunt in ratione composita ex subduplicata ratione vis elasticae directe & subduplicata ratione densitatis inverse; si modo fluidi vis elastica ejusdem condensationi proportionalis esse supponatur.*" **The numbering differs by edition:** in 1687 the velocity theorem is Prop. XLVII (Theor. XXXVI) and the pendulum-law-of-the-particles theorem is Prop. XLVIII (Theor. XXXVII); in 1726 the order is reversed: Prop. XLVII (Theor. XXXVII, the particles move by the law of the pendulum) then Prop. XLVIII (Theor. XXXVIII, the velocity ratio). (1687 numbering of XLVIII by OCR, offsets 676,181 and 679,240.)
+- **Premise stated by Newton:** only "si modo ... vis elastica ejusdem condensationi proportionalis esse supponatur" (the force proportional to the condensation). **No sentence says that the temperature is the same** (searched: 1687 pp. 363 to 372 by OCR and 1687 pp. 369 to 370 by image; 1726 pp. 366 to 374 by OCR and pp. 368 to 373 by image). "Isothermal" is not a word of the print.
+- Proof of the 1726 Prop. XLVIII (p. 368 to 369, OCR for p. 369): three cases (case 1: equal distances of the pulses, motion more intense in one medium; case 2: unequal distances; case 3: "In mediis igitur densitate & vi elastica paribus, pulsus omnes sunt aequiveloces"). Closing sentence: "Haec propositio ulterius patebit ex constructione sequentis." (p. 369, OCR).
+
+### The rule for the speed in a medium with given density and elastic force (Prop. XLIX)
+
+- **1726, p. 370 (IMG), "PROPOSITIO XLIX. PROBLEMA XI."** (the OCR read "X"; the image has XI): enunciation "*Datis medii densitate & vi elastica, invenire velocitatem pulsuum.*" Construction, copied: "Fingamus medium ab incumbente pondere pro more aëris nostri comprimi; sitque A altitudo medii homogenei, cujus pondus adaequet pondus incumbens, & cujus densitas eadem sit cum densitate medii compressi, in quo pulsus propagantur. Constitui autem intelligatur pendulum, cujus longitudo inter punctum suspensionis & centrum oscillationis sit A: & quo tempore pendulum illud oscillationem integram ex itu & reditu compositam peragit, eodem pulsus eundo conficiet spatium circumferentiae circuli radio A descripti aequale."- **p. 371 (IMG), Corol. 1:** "Velocitas pulsuum ea est, quam acquirunt gravia aequaliter accelerato motu cadendo, & casu suo describendo dimidium altitudinis A." **Corol. 2:** "Unde cum altitudo illa A sit ut fluidi vis elastica directe & densitas ejusdem inverse; velocitas pulsuum erit in ratione composita ex subduplicata ratione densitatis inverse & subduplicata ratione vis elasticae directe."
+- **The equation in the print's form:** none printed. The rule is in words and in the proportion. Agent's gloss (not in the print): velocity v with v^2 = g A (A the height of the homogeneous medium whose weight equals the superincumbent weight, g the acceleration of gravity); with p the pressure and rho the density, A = p/(g rho) so v = sqrt(p/rho). Newton's number uses the pendulum, not g.
+- In the 1687 print the same proposition is "Prop. XLIX. Prob. XII" (OCR; the statement and "nominavimus A" at 1687 p. 370 refer to it).
+
+### The numerical result for air (Prop. L, scholium)
+
+- **1726, p. 372 (IMG), "PROPOSITIO L. PROBLEMA XII. Invenire pulsuum distantias."** Scholium: the speed is computed in the scholium (copy): "Confirmatur etiam ex velocitate sonorum. Nam cum pondera specifica aquae pluvialis & argenti vivi sint ad invicem ut 1 ad 13 2/3 circiter, & ubi mercurius in *Barometro* altitudinem attingit digitorum *Anglicorum* 30, pondus specificum aëris & aquae pluvialis sint ad invicem ut 1 ad 870 circiter: erunt pondera specifica aëris & argenti vivi ut 1 ad 11890. Proinde cum altitudo argenti vivi sit 30 digitorum, altitudo aëris uniformis, cujus pondus aërem nostrum subjectum comprimere posset, erit 356700 digitorum, seu pedum *Anglicorum* 29725. Estque haec altitudo illa ipsa quam in constructione superioris problematis nominavimus A. Circuli radio 29725 pedum descripti circumferentia est pedum 186768. Et cum pendulum digitos 39 1/5 longum oscillationem ex itu & reditu compositam tempore minutorum duorum secundorum, uti notum est, absolvat; pendulum pedes 29725 seu digitos 356700 longum oscillationem consimilem tempore minutorum secundorum 190 3/4 absolvere debebit. Eo igitur tempore sonus progrediendo conficiet pedes 186768, ideoque tempore minuti unius secundi pedes 979." (fractions read from a crop at full size: 13 2/3; 39 1/5; 190 3/4.) Unit: English feet; "digitus" = English inch.
+- **Result: 979 (English) feet in one second.** No temperature is given for it.
+- **1687, p. 370 (IMG), first edition:** a different number from different data: "pondus specificum Aeris & aquae pluvialis sint ad invicem ut 1 ad 850 circiter: erunt pondera specifica aeris & argenti vivi ut 1 ad 11617 ... erit 348500 digitorum feu pedum Anglicorum 29042 ... circumferentia est pedum 182476 ... pendulum pedes 29042, seu digitos 348500, longum, oscillationem consimilem tempore minutorum secundorum 188 [fraction not clear] absolvere debebit. Eo igitur tempore sonus progrediendo conficiet pedes 182476, adeoque tempore minuti unius secundi pedes 968." **So the number 979 is not in the first edition: the first edition prints 968 feet; 979 is the number of the printing of 1726** (the 1713 print not opened: **not decided whether 979 first appears in 1713 or in 1726**). Moreover the 1687 scholium goes on with Mersenne (Ballistica, Prop. XXXV: 1150 French toises ["hexapedas Gallicas"] in 5 seconds; "pedes Anglicos 1474"), Roberval ("Theodonis" siege: 13 or 14 seconds for a half league; "pedes Parisienses 560, Anglicos vero 600 circiter") and Newton's own echo trials in the cloister of Trinity College ("in porticu Collegii nostri pedes 208 longa"; pendulum 6 or 7 inches; between 866 and 1272 feet per second, then between 920 and 1085: 1687 pp. 370 to 371, partly IMG p. 370, OCR p. 371): "Multum differunt hae Observationes ab invicem, & computus noster medium locum tenet" (1687 p. 371, IMG of the half sentence at the top of the page). These sentences are **not** in the 1726 print (the 1726 scholium has Sauveur in their place). **Cheap test result: the 1687 text of the scholium has the same four lines of method (heights, circumference, pendulum) but other data.**
+- **The correction for the "crassitude" (1726, p. 373, IMG):** "Caeterum in hoc computo nulla habetur ratio crassitudinis solidarum particularum aëris, per quam sonus utique propagatur in instanti. Cum pondus aëris sit ad pondus aquae ut 1 ad 870, & sales sint fere duplo densiores quam aqua; si particulae aëris ponantur esse ejusdem circiter densitatis cum particulis vel aquae vel salium, & raritas aëris oriatur ab intervallis particularum: diameter particulae aëris erit ad intervallum inter centra particularum, ut 1 ad 9 vel 10 circiter, & ad intervallum inter particulas ut 1 ad 8 vel 9. Proinde ad pedes 979, quos sonus tempore minuti unius secundi juxta calculum superiorem conficiet, addere licet pedes [fraction unclear on the image] seu 109 circiter, ob crassitudinem particularum aëris: & sic sonus tempore minuti unius secundi conficiet pedes 1088 circiter." Translation by the agent: the computation takes no account of the thickness of the solid particles of the air, through which the sound is propagated in an instant; one may add about 109 feet for it, so that the sound goes about 1088 feet in a second.
+- **The correction for the vapours (1726, p. 373, IMG):** "His adde quod vapores in aëre latentes, cum sint alterius elateris & alterius toni, vix aut ne vix quidem participant motum aëris veri quo soni propagantur. His autem quiescentibus, motus ille celerius propagabitur per solum aërem verum, idque in subduplicata ratione minoris materiae. Ut si atmosphaera constet ex decem partibus aëris veri & una parte vaporum, motus sonorum celerior erit in subduplicata ratione 11 ad 10, vel in integra circiter ratione 21 ad 20, quam si propagaretur per undecim partes aëris veri: ideoque motus sonorum supra inventus, augendus erit in hac ratione. Quo pacto sonus, tempore minuti unius secundi, conficiet pedes 1142."
+- **The sentence on heat or season (1726, p. 373, IMG):** "Haec ita se habere debent tempore verno & autumnali, ubi aër per calorem temperatum rarescit & ejus vis elastica nonnihil intenditur. At hyberno tempore, ubi aër per frigus condensatur, & ejus vis elastica remittitur, motus sonorum tardior esse debet in subduplicata ratione densitatis; & vicissim aestivo tempore debet esse velocior." Translation by the agent: this must hold in spring and autumn, when the air is rarefied by a mild heat and its elastic force somewhat increased; in winter, when the air is condensed by cold and its elastic force relaxed, the motion of sounds must be slower in the half ratio of the density, and in summer faster. **This is the only sentence of the section on heat; it says that the speed varies with the season and gives no rule for it; it gives no statement that the formula needs a constant temperature. For the 1687 print: none printed (OCR search pp. 363 to 372; image pp. 369 to 370).**
+- **The observed speeds in the 1726 print (p. 373, IMG):** "Constat autem per experimenta quod soni tempore minuti unius secundi eundo conficiunt pedes *Londinenses* plus minus 1142, *Parisienses* vero 1070." Then Sauveur on the pipe of five Paris feet giving the note of a string that recurs 100 times a second; the width of a pulse about 107 Paris feet (p. 373 to 374; OCR p. 374). **No author or place is given for the 1142 and 1070.** The observed 1142 equals Newton's corrected number 1142 (agent's arithmetic: 1088 x 21/20 = 1142.4).
+
+## 1.3 Check by script (`newton.py`, printed PASS)
+
+Every printed number of 1726 p. 372 and p. 373 follows from the printed inputs within the last digit (air to mercury 1 : 11890 = 870 x 13 2/3; A = 30 x 11890 = 356,700 inches = 29,725 feet; circumference 2 pi A = 186,767.7 against 186,768; time 190.78 s against 190 3/4; speed 186,768 / 190.75 = 979.12 against 979; with unrounded inputs 978.96 ft/s). 979 + 109 = 1088. 1088 x 21/20 = 1142.4 against 1142. 1070 Paris feet x 1.068 (the ratio of the Paris foot to the English foot printed in 1687 p. 370) = 1142.8. 1687: 850 x 13 2/3 = 11616.7 against 11617; 30 x 11617 = 348,510 against 348,500 (differs by 10: rounding to the hundreds); 2 pi x 29042 = 182,476.3; 182,476 / 188.58 = 967.6 against 968. No FLAG. The 1687 Roberval line: 7500 Paris feet in 13 or 14 seconds = 535.7 or 576.9 Paris feet per second against "560" printed (a mean, not stated; no FLAG set: the print says "circiter").
+
+## 1.4 Class and verdict (priority story 3 and test 7a)
+
+- **"Newton's formula is isothermal and Laplace's adiabatic":** the print of Newton states the premise "the elastic force proportional to the condensation" (Boyle's law in words) and names no temperature. It adds the two corrections (crassitude, vapours) in 1726, and the seasonal remark. **"Isothermal" is not in the print, and no sentence says that the formula needs the same temperature. "Not supported as a statement of Newton's words; it is a later reading."**
+- **Newton's own number after the corrections is 1142 English feet per second (1726)**: this is the value that agrees with "experimenta" 1142. **The usual statement "Newton's value 979 feet disagrees with the observed 1142 by 16 per cent" is true of the uncorrected number only (agent's computation: 1142/979 = 1.1665); in the 1726 print Newton himself corrects 979 to 1142 by two ad hoc corrections and says the observed value is 1142.** This is the position that Laplace's theorem replaces. (Laplace's own Newtonian value in 1816, 282.42 m at 6 degrees, is not Newton's 979 feet: see source 2.)
+
+## 1.5 Ledger rows (S11-)
+
+### L-S11-1
+- claim: Newton's rule for the velocity of pulses in an elastic fluid is stated as proportional to the square root of the elastic force and inversely to the square root of the density, on the premise that the force is proportional to the condensation.
+- class: content of a paper
+- source: Newton, Philosophiae naturalis principia mathematica, Book II, section VIII, 1687 p. 363 (Prop. XLVII, Theor. XXXVI) and 1726 p. 368 (Prop. XLVIII, Theor. XXXVIII); first printing and third edition.
+- type: D
+- quote: "Pulsuum in fluido elastico propagatorum velocitates sunt in ratione composita ex subduplicata ratione vis elasticae directe & subduplicata ratione densitatis inverse; si modo fluidi vis elastica ejusdem condensationi proportionalis esse supponatur." (1726 p. 368)
+- translation: translation by the agent (above)
+- edition opened: IA `philosophiaenat00newt` leaf 377 (1687); IA `bim_eighteenth-century_..._1726` leaf 407 (1726); IMG
+- note: the numbering of the propositions differs between 1687 and 1726; no temperature is named.
+
+### L-S11-2
+- claim: the first edition (1687) gives 968 English feet per second for sound; the third edition (1726) gives 979, then 1088 with the crassitude correction, then 1142 with the vapour correction, and says that experiments give "plus minus 1142" London feet or 1070 Paris feet.
+- class: content of a paper
+- source: Newton, Principia, 1687 p. 370 and 1726 pp. 372 to 373; first printing and third edition.
+- type: D
+- quote: "tempore minuti unius secundi pedes 968." (1687 p. 370); "tempore minuti unius secundi pedes 979." (1726 p. 372); "Quo pacto sonus, tempore minuti unius secundi, conficiet pedes 1142." (1726 p. 373)
+- translation: translation by the agent: in one second, 968 feet; 979 feet; by this the sound in one second will go 1142 feet.
+- edition opened: leaves 384 (1687) and 411, 412 (1726); IMG
+- note: the 1713 print was not opened: the date of the first print of 979 is not decided.
+
+### L-S11-3
+- claim: the only sentence of the section about heat says that the speed varies with the season; no sentence says that the formula needs the same temperature.
+- class: content of a paper
+- source: Newton, Principia, 1726 p. 373.
+- type: D
+- quote: "Haec ita se habere debent tempore verno & autumnali, ubi aër per calorem temperatum rarescit & ejus vis elastica nonnihil intenditur. At hyberno tempore, ubi aër per frigus condensatur, & ejus vis elastica remittitur, motus sonorum tardior esse debet in subduplicata ratione densitatis; & vicissim aestivo tempore debet esse velocior."
+- translation: translation by the agent (above)
+- edition opened: leaf 412 (1726), IMG
+- note: none in the 1687 print (OCR and IMG of pp. 369 to 370).
+
+# SOURCE 2. Laplace, "Sur la Vitesse du Son dans l'air et dans l'eau", Annales de chimie et de physique, tome 3 (1816), pp. 238 to 241 (and the earlier note of pp. 162 to 166)
+
+## 2.1 Head
+
+- Item: IA `s3id13207680` (Wellcome scan; rights field "Creative Commons, Public Domain Mark": **usable to read and cite by the decision of the main agent, 2026-12-12**); `first printing` of the volume (the Annales, tome 3, Sept. to Dec. 1816). **Leaf = printed page + 4**, tested on p. 238 (leaf 242), p. 239 (243), p. 240 (244), p. 241 (245), p. 162 (166), p. 165 (169), p. 166 (170).
+- **Title as printed (p. 238, IMG):** "*Sur la Vitesse du Son dans l'air et dans l'eau.*" Author line: "PAR M. LAPLACE." **Date line (IMG): "( Lu à l'Académie des Sciences le 23 décembre 1816. )".** So the date of reading **is printed**, with the words "Lu à l'Académie des Sciences" (not "à l'Institut"). 23 Dec. 1816 is a Monday (script `dates_sound.py`).
+- First and last page seen: 238 to 241 (the paper ends at the middle of p. 241, with a rule; the foot of p. 241 has the signature "T. III. 16"). Date of print: the volume is "Sept.-Dec. 1816" (tome 3); the month number of the Annales that carries p. 238 is **not printed on the page** (the page head has no month; OCR heads "décembre 1816" are the date line). Not decided whether the cahier of p. 238 is that of November or of December. Laplace's own reference on p. 241 is "page 166, Cahier d'octobre".
+- Persons named: see 2.4. Addressee: none printed. Communicated by: nobody named (Laplace reads at the Académie).
+- **Companion note, found here and not in the step 5 rows: pp. 162 to 166, "Sur l'action réciproque des Pendules, et sur la vitesse du son dans les diverses substances. Par M. Laplace. Lu à l'Académie des Sciences le 25 novembre 1816."** (IMG: head and date line on leaf 166; text on leaves 167 to 170: pp. 163 to 166 read by OCR, with the key sentences on p. 165 and the water numbers on p. 166 by IMG; the pendulum part pp. 162 to 165 not read in full, only listed). 25 Nov. 1816 is a Monday. **Laplace's own reference on p. 241 calls it "page 166, Cahier d'octobre": the print gives the reading date 25 Nov. 1816 and the cahier name October: differs; not decided.** (The page numbers of this note: it starts at the foot of p. 162 and ends on p. 166; a "Note du Rédacteur" on Ellicot's experiments follows on pp. 166 to 167.)
+
+## 2.2 Symbols
+
+The paper has **no equation and no symbol** (words and numbers only; the only mathematical signs are "√" and the fraction "3/2" on p. 240 and "√3" on p. 241). Units printed: "mètres" as "me" (superscript: "282^me,42"), "seconde sexagésimale" (p. 240 and p. 241), "millionièmes", "degrés" (Celsius not named on p. 240: "A la température de six degrés"; p. 165: "le thermomètre centigrade marquant 10°").
+
+## 2.3 Page map
+
+```
+p. 238 (leaf 242) IMG
+- does: states that Newton's second book gives the expression of the speed of sound; says that the speed so concluded is about a sixth less than the speed of the experiments of 1738; names the heat that air develops by its compression as the cause of the excess.
+- quote, line by line (copied):
+  "Newton a donné, dans le second livre des *Principes mathématiques de la Philosophie naturelle*, l'expression de la vitesse du son : la manière dont il y parvient est un des traits les plus remarquables de son génie. La vitesse conclue de cette expression est plus petite d'environ un sixième que celle qui résulte des expériences faites avec un grand soin, en 1738, par les membres de cette Académie. Newton, qui avait déjà reconnu cette différence par les expériences faites de son temps, a essayé de l'expliquer; mais les découvertes modernes sur la nature de l'air atmosphérique ont détruit cette explication et toutes celles que divers géomètres avaient proposées. Heureusement ces découvertes nous présentent un phénomène qui m'a paru être la vraie cause de l'excès de la vitesse observée du son sur sa vitesse calculée; ce que la plupart des physiciens géomètres ont ensuite adopté. Ce phénomène est la chaleur que l'air dévelope par sa compression. Lorsqu'on élève sa température, sa pression restant la même, une partie seulement du calorique qu'il reçoit est employée à produire cet effet : l'autre partie, qui devient latente, sert à dilater son volume. C'est elle qui [p. 239] se développe quand on réduit par la compression l'air ainsi dilaté à son volume primitif."
+- translation by the agent: Newton gave, in the second book of the Principia, the expression of the speed of sound; the way he reaches it is one of the most remarkable marks of his genius. The speed concluded from this expression is smaller by about a sixth than the one that results from the experiments made with great care in 1738 by the members of this Academy. Newton, who had already seen this difference through the experiments made in his time, tried to explain it; but modern discoveries on the nature of atmospheric air have destroyed this explanation and all those that various geometers had proposed. Happily these discoveries present to us a phenomenon that appeared to me to be the true cause of the excess of the observed speed of sound over its calculated speed; which most physicist-geometers have since adopted. This phenomenon is the heat that air develops by its compression. When its temperature is raised, its pressure remaining the same, only a part of the caloric that it receives is used to produce this effect; the other part, which becomes latent, serves to dilate its volume. It is this part that is released when the air, so dilated, is reduced by compression to its first volume.
+- number: "environ un sixième" less: computed (337.18 - 282.42) / 337.18 = 0.1624 (script `laplace1816.py`). The 1738 value is not given on this page; "en 1738", "par les membres de cette Académie".
+- names: Newton (judgement in print, use of work; "un des traits les plus remarquables de son génie"); "les membres de cette Académie" (use of work: the experiments of 1738; no names); "divers géomètres" (unnamed); "la plupart des physiciens géomètres" (unnamed; "ont ensuite adopté": no person named; a claim of priority in the words "m'a paru").
+- first use in what I read: "la chaleur que l'air dévelope par sa compression"; "calorique ... latente".
+
+p. 239 (leaf 243) IMG
+- does: gives the premise that the heat stays the same between two near molecules during a vibration, the two causes of repulsion, and the theorem.
+- assumption (the sentence, copied): "La chaleur dégagée par le rapprochement de deux molécules voisines d'une fibre aérienne vibrante, élève donc leur température, et se répand de proche en proche sur l'air et les corps environnans; mais cette diffusion et l'irradiation se faisant avec une extrême lenteur relativement à la vitesse des vibrations, on peut supposer sans erreur sensible que, pendant la durée d'une vibration, la quantité de chaleur reste la même entre deux molécules voisines. Ainsi ces molécules, en se rapprochant, se repoussent davantage, d'abord parce que leur température étant supposée constante, leur répulsion mutuelle augmente en raison inverse de leur distance; ensuite, parce que le calorique latent qui se développe élève leur température. Newton n'a eu égard qu'à la première de ces deux causes de répulsion; mais il est visible que la seconde cause doit accroître la vitesse du son, puisqu'elle augmente le ressort de l'air. En la faisant entrer dans le calcul, je parviens au théorème suivant :"
+- translation by the agent: The heat set free by the approach of two neighbouring molecules of a vibrating air fibre therefore raises their temperature and spreads from one to the next over the air and the surrounding bodies; but this diffusion and the irradiation take place with extreme slowness relative to the speed of the vibrations, so that one may suppose without sensible error that, during the duration of a vibration, the quantity of heat stays the same between two neighbouring molecules. So these molecules, as they approach, repel each other more: first because, their temperature being supposed constant, their mutual repulsion increases in inverse ratio of their distance; then because the latent caloric that is set free raises their temperature. Newton has regarded only the first of these two causes of repulsion; but it is clear that the second cause must increase the speed of sound, since it increases the spring of the air. Bringing it into the calculation, I arrive at the following theorem:
+- **THE THEOREM (copied, in quotation marks as printed):** "« La vitesse réelle du son est égale au produit de la vitesse que donne la formule newtonienne, par la racine carrée du rapport de la chaleur spécifique de l'air soumis à la pression constante de l'atmosphère et à diverses températures, à sa chaleur spécifique lorsque son volume reste constant. »"
+- translation by the agent: The real speed of sound is equal to the product of the speed that the Newtonian formula gives, by the square root of the ratio of the specific heat of air subjected to the constant pressure of the atmosphere and to various temperatures, to its specific heat when its volume stays constant.
+- eq.: none printed. In symbols (agent's symbols, not the print's): v = v_N x sqrt(c_P / c_V), where v_N is the speed of the formula of Newton, c_P the specific heat at constant pressure, c_V the specific heat at constant volume.
+- second statement (begins at the foot of p. 239 and ends p. 240, copied): "Si l'on suppose, avec plusieurs physiciens, que la chaleur contenue dans une masse d'air soumise à une pression constante et à des températures diverses est proportionnelle à son volume (ce qui doit s'écarter peu de la vérité), la racine carrée précédente devient celle du rapport de la différence de deux pressions, à la différence des quantités de chaleur que développent deux volumes égaux d'air atmosphérique soumis respectivement à ces pressions, en passant d'une température donnée à une même température inférieure, la plus petite de ces quantités de chaleur et la plus petite de ces pressions étant prises pour unités."
+- translation by the agent: If one supposes, with several physicists, that the heat contained in a mass of air under constant pressure and at various temperatures is proportional to its volume (which must depart little from the truth), the preceding square root becomes that of the ratio of the difference of two pressures to the difference of the quantities of heat that two equal volumes of atmospheric air, subjected respectively to those pressures, develop in passing from a given temperature to the same lower temperature, the smaller of these quantities of heat and the smaller of these pressures being taken as units.
+- gap: **no proof of any kind is printed** (the paper says "je parviens au théorème suivant" and prints no step). The premise "la quantité de chaleur reste la même entre deux molécules voisines" is printed in these words with the reason (extreme slowness of the diffusion and of the irradiation: "extrême lenteur relativement à la vitesse des vibrations"). The sentence on the proportionality of heat to the volume is attributed to "plusieurs physiciens" (no name); Laplace adds "(ce qui doit s'écarter peu de la vérité)". The Mariotte (Boyle) law is not named; it is used in "leur répulsion mutuelle augmente en raison inverse de leur distance" (inverse distance, for a given temperature).
+- names: Newton (judgement in print: "n'a eu égard qu'à la première de ces deux causes").
+- words: "formule newtonienne" (first in what I read, with "théorème"); "chaleur spécifique" (used for both: "chaleur spécifique de l'air soumis à la pression constante de l'atmosphère et à diverses températures" and "sa chaleur spécifique lorsque son volume reste constant"); "calorique latent"; "chaleur dégagée"; "fibre aérienne vibrante"; "ressort de l'air".
+
+p. 240 (leaf 244) IMG
+- does: compares the theorem with the experiments of La Roche and Bérard; computes the factor sqrt(3/2); gives Newton's value, the product and the observed value.
+- quote (copied): "Désirant de comparer ce théorème à l'expérience, j'ai heureusement trouvé les données d'observation qu'il suppose, parmi les nombreux résultats du travail intéressant de MM. La Roche et Bérard sur la chaleur spécifique des gaz. Ces habiles physiciens ont mesuré les quantités de chaleur qui dégagent, par un abaissement de température d'environ 80 degrés, deux volumes égaux d'air atmosphérique; l'un comprimé par le poids de l'atmosphère, l'autre comprimé par ce même poids augmenté de trente-six centièmes. Ils ont trouvé que la chaleur dégagée, relative à la plus grande pression, était 1,24; la chaleur relative à la plus petite pression étant l'unité. Il faut donc, suivant le théorème précédent, pour avoir la vitesse réelle du son, multiplier la vitesse déduite de la formule de Newton par la racine carrée du rapport de 36 centièmes à 24 centièmes, ou par la racine de 3/2. A la température de six degrés, cette formule donne 282^me,42 pour l'espace que le son doit parcourir dans une seconde sexagimale. En la multipliant par √(3/2), cet espace devient égal à 345^me,35. Les académiciens français l'ont observé de 337^me,18. La différence de ces deux résultats peut tenir à l'incertitude des expériences; mais la petitesse de cette différence établit, d'une manière incontestable, que l'excès de la vitesse observée du son sur sa vitesse calculée par la formule newto-[p. 241 nienne], est dû à la chaleur latente que la compression de l'air développe." (Spelling of the print: "seconde sexagimale" on p. 240 and "seconde sexagésimale" on p. 241.)
+- translation by the agent: Wishing to compare this theorem with experiment, I happily found the data of observation that it supposes among the numerous results of the interesting work of MM. La Roche and Bérard on the specific heat of gases. These able physicists measured the quantities of heat released, by a fall of temperature of about 80 degrees, by two equal volumes of atmospheric air, one compressed by the weight of the atmosphere, the other compressed by this same weight increased by thirty-six hundredths. They found that the heat released, relative to the greater pressure, was 1.24, the heat relative to the smaller pressure being unity. Therefore, by the preceding theorem, to have the real speed of sound one must multiply the speed deduced from Newton's formula by the square root of the ratio of 36 hundredths to 24 hundredths, or by the root of 3/2. At the temperature of six degrees this formula gives 282.42 metres for the space that sound must travel in a sexagesimal second. Multiplying it by sqrt(3/2) this space becomes 345.35 metres. The French academicians observed it as 337.18 metres. The difference of these two results may come from the uncertainty of the experiments; but the smallness of this difference establishes in an incontestable way that the excess of the observed speed of sound over its speed computed by the Newtonian formula is due to the latent heat that the compression of air develops.
+- eq.: none printed; the factor "la racine de 3/2" (the fraction 3 over 2 printed small, under a radical sign).
+- number, as printed: factor sqrt(36/24) = sqrt(3/2); Newton's value **282.42 m** at 6 degrees; the product **345.35 m**; observed **337.18 m**. **Computed (script `laplace1816.py`): sqrt(3/2) = 1.224745; 282.42 x 1.224745 = 345.8925 m. FLAG: the print gives 345.35 m; difference -0.54 m (-0.16 per cent). The three numbers 282.42, 345.35 and 337.18 and the factor 3/2 are all as in step 5; what differs is the product: the print itself is not consistent (345.35 / 282.42 = 1.22282, squared 1.4953, not 1.5).** The brief's flag is confirmed: the figure 345.35 is the printed one, and 345.89 is the computed one. The text does not say which of the two is wrong; the later numbers do not repeat 345.35 (p. 241 uses 1.5 and 1.4254).
+- the difference observed against computed: 345.35 - 337.18 = 8.17 m = 2.42 per cent of 337.18 (printed value); with the computed 345.89: 8.71 m = 2.58 per cent.
+- the data of La Roche and Bérard: **their numbers, 1 and 1.24 at the pressures 1 and 1.36 (an excess "de trente-six centièmes" of the pressure of the atmosphere), "environ 80 degrés" of fall of temperature; the quantity of heat is "relative" (units: the smaller heat = 1).** No weight, no unit of heat, no title of the memoir, no volume and no page of their work is printed. Not checked in the print of Delaroche and Bérard: see `ch11-heats.md`.
+- source of the observed 337.18 m: "Les académiciens français l'ont observé de 337^me,18." **Only these words: no name, no year, no place, no temperature on p. 240. p. 238 gives the year 1738 for the experiments "faites avec un grand soin ... par les membres de cette Académie".** The temperature of the observed value is not printed on pp. 238 to 241.
+- step: **follows from the printed premises?** (1) Factor: sqrt(0.36/0.24) = sqrt(3/2) follows from the theorem's second statement with the printed numbers (pressure difference 0.36, heat difference 0.24). (2) The product is not 345.35: 345.89. (3) The comparison with observation has no error bar; Laplace writes "peut tenir à l'incertitude des expériences".
+- names: **MM. La Roche et Bérard (use of work; print form "La Roche": two words; "Bérard"; no first names); "les académiciens français" (use of work, no names).**
+
+p. 241 (leaf 245) IMG
+- does: gives the fraction of heat released by compression (one third), asks the physicists to measure the ratio directly, gives the ratio 1.5 and the ratio 1.4254 from the observed speed; then the speeds of sound in rain water and sea water.
+- quote (copied): "Il résulte de ce qui précède que, la pression étant constante, si l'on augmente un volume donné d'air en élevant sa température, et qu'ensuite on le réduise par la compression à son volume primitif, il dégagera par cette compression un tiers de la chaleur employée. Il est à désirer que les physiciens déterminent, par des expériences directes, le rapport des chaleurs spécifiques de l'air à pression constante et de l'air à volume constant; rapport que nous venons de trouver égal à 1,5. La vitesse du son, observée par les académiciens français, donne 1,4254 pour ce rapport : peut-être, vu la difficulté des expériences directes, cette vitesse est le moyen le plus précis de l'obtenir."
+- translation by the agent: It follows from what precedes that, the pressure being constant, if one increases a given volume of air by raising its temperature, and then reduces it by compression to its first volume, it will release by this compression one third of the heat employed. It is to be desired that the physicists determine, by direct experiments, the ratio of the specific heats of air at constant pressure and of air at constant volume; a ratio that we have just found equal to 1.5. The speed of sound, observed by the French academicians, gives 1.4254 for this ratio: perhaps, given the difficulty of direct experiments, this speed is the most precise means of obtaining it.
+- number: **1.5** (from sqrt(3/2)); **1.4254** = (337.18 / 282.42)^2 = 1.42539 (computed; **ok**, last digit); **one third** = (r - 1)/r with r = 3/2 (agent's check: 1/3; the print gives the result, not the step). **This is the first appearance, in what I read, of the phrase "le rapport des chaleurs spécifiques de l'air à pression constante et de l'air à volume constant" and the first numerical ratio (1.5 and 1.4254). Laplace asks for a direct experiment: Clément and Desormes answer later (source 4).**
+- first in what I read: "rapport des chaleurs spécifiques", with "à pression constante" and "à volume constant" (p. 241); in the theorem of p. 239 the two are given with the longer words "chaleur spécifique de l'air soumis à la pression constante de l'atmosphère et à diverses températures" and "sa chaleur spécifique lorsque son volume reste constant".
+- the water paragraph (copied): "J'ai conclu (page 166, Cahier d'octobre) les vitesses du son dans l'eau de pluie et dans l'eau de mer égales à 2642^me,8 et 2807^me,4 par seconde sexagésimale, en partant des expériences de Canton sur la compression de ces liquides, et en n'ayant égard qu'à la diminution linéaire des dimensions du volume comprimé. J'ai reconnu qu'il faut considérer la diminution totale de ce volume, et qu'ainsi les nombres précédens doivent être divisés par √3, ce qui les réduit à 1525^me,8, et 1620^me,9; en sorte que la vitesse du son dans l'eau douce est quatre fois et demie plus grande que dans l'air."
+- translation by the agent: I concluded (page 166, October cahier) the speeds of sound in rain water and in sea water equal to 2642.8 and 2807.4 metres per sexagesimal second, starting from Canton's experiments on the compression of these liquids and having regard only to the linear diminution of the dimensions of the compressed volume. I have recognised that the total diminution of this volume must be considered, and that thus the preceding numbers must be divided by sqrt(3), which reduces them to 1525.8 and 1620.9; so that the speed of sound in fresh water is four and a half times greater than in air.
+- **Test of the step 5 row R3: the usual statement "Laplace corrects Newton's formula for water with the factor sqrt(3)" is NOT supported. The factor sqrt(3) corrects Laplace's own earlier numbers of 25 Nov. 1816 (a linear compression used instead of the volume compression). No factor of the heat of compression is applied to water on p. 241; the note of 25 Nov. 1816 says that the effect of the heat "variera très-sensiblement" and "est donc ici beaucoup moindre que pour l'air" for brass (p. 165).** The numbers 1525.8 and 1620.9 are as printed and as in step 5; the unit is "mètres par seconde sexagésimale".
+- data of Canton: **not on p. 241**; on p. 165 and 166 (IMG): "Suivant les expériences de Canton, rapportées dans les volumes LII et LIV des Transactions philosophiques, lorsque la hauteur du baromètre est 0^me,76, le thermomètre centigrade marquant 10°, la pression de l'atmosphère diminue le volume de l'eau de 42,5 millionièmes. La diminution linéaire est trois fois moindre; ainsi une colonne d'eau d'un mètre de longueur est diminuée de 14,5 millionièmes par une pression équivalente à celle d'une colonne verticale du même fluide haute de 10^me,325. Le raccourcissement de la première colonne, comprimée par un poids égal au sien, est donc 0^me,0000014044. En divisant 9^me,8088 par cette fraction, 2642,8, racine carrée du quotient, sera le nombre de mètres que le son parcourt dans l'eau pendant une seconde : sa vitesse dans ce fluide est donc à peu près huit fois plus grande que dans l'air. Les expériences de Canton sur l'eau de mer, dont la pesanteur spécifique est 1,028, donnent 37,5 millionièmes pour la diminution de son volume par la pression de l'atmosphère : d'où il suit que le son y parcourt 2807^m,4 dans une seconde. Ces deux vitesses relatives à une température de dix degrés varient très-sensiblement avec elle." (pp. 165 to 166, IMG; the first sentences by IMG of leaf 170, the Canton opening by OCR.) **Citation of Canton: "volumes LII et LIV des Transactions philosophiques" (print form "LIV"; OCR "LIY"); no year, no page.** What is compressed: a column of water of one metre, the volume of water at 10 degrees C and 0.76 m of barometer; by how much: 42.5 millionths (volume) per atmosphere for rain water; 37.5 millionths for sea water of specific weight 1.028.
+- **Check by script: FLAG: 42.5 / 3 = 14.17 millionths, not 14.5 as printed; the following numbers use 14.5 (14.5e-6 / 10.325 = 1.4044e-6, speed 2642.79 m: ok). With 14.17 the speed would be 2673.7 m. The cause of the 14.5 is not in the print (43.5 / 3 = 14.5: the agent's observation only).** Sea water: 37.5 / 3 = 12.5 millionths; column 10.325 / 1.028 = 10.044 m; shortening 1.2446e-6; speed 2807.38 (printed 2807.4: ok); divided by sqrt(3): 1620.85 (printed 1620.9: ok to the last digit). Rain water: 2642.8 / sqrt(3) = 1525.82 (printed 1525.8: ok). 1525.8 / 337.18 = 4.525 ("quatre fois et demie": ok); the print says "four and a half times greater than in air" and in the note of Nov. "à peu près huit fois" (2642.8/337.18 = 7.84).
+- names: Canton (use of work; "expériences de Canton"); the Académie ("les académiciens français", use of work).
+```
+
+## 2.4 Persons named, with class
+
+| Person | Where | Class |
+|---|---|---|
+| Newton | pp. 238, 239, 240 | judgement in print and use of work (the formula; he "n'a eu égard qu'à la première de ces deux causes") |
+| "les membres de cette Académie" / "les académiciens français" | pp. 238, 240, 241 | use of work (the observed speed; no names, year 1738 only on p. 238) |
+| "divers géomètres", "la plupart des physiciens géomètres", "plusieurs physiciens" | pp. 238, 239 | unnamed; the second is Laplace's claim of priority ("m'a paru ... ce que la plupart ... ont ensuite adopté") |
+| MM. La Roche et Bérard | p. 240 | use of work (their data of heat); Laplace calls their work "interessant" and "habiles physiciens"; no tie shown |
+| Canton | p. 241 (and pp. 165 to 166) | use of work (compressibility of water) |
+| Chladni, Borda, Ellicot, Breguet, Huygens, D. Bernoulli, F. Berthoud (note of 25 Nov. 1816, pp. 162 to 166) | pp. 163 to 166 | use of work (the pendulum and the rod; not read in detail) |
+| **Not named on pp. 238 to 241:** Biot, Poisson, Clément, Desormes, Gay-Lussac, Welter, Lagrange, Euler, Derham, Mariotte, Dalton | | **no hit by eye on the four pages; OCR of the four pages searched: none** |
+
+## 2.5 Reading of the usual statements (test results)
+
+- **A:Laplace:P2.R1 (the theorem):** the words of the print are given above. The theorem **has the factor sqrt(c_P/c_V)** with the longer words as printed (not "le rapport des deux chaleurs spécifiques" on p. 239; that phrase of 1823 is "rapport des deux chaleurs spécifiques"; on p. 241 of 1816 it is "le rapport des chaleurs spécifiques de l'air à pression constante et de l'air à volume constant"). **No proof printed: confirmed ("je parviens au théorème suivant").** The premise "la quantité de chaleur reste la même entre deux molécules voisines" is as in step 5 but with the longer clause "pendant la durée d'une vibration, la quantité de chaleur reste la même entre deux molécules voisines". About the difference between Newton's speed and the observed speed: the print says "plus petite d'environ un sixième" (p. 238).
+- **A:Laplace:P2.R2:** see p. 240: 282.42 (ok), 337.18 (ok), 3/2 (ok), **345.35 printed, 345.89 computed (FLAG, 0.54 m)**.
+- **A:Laplace:P2.R3:** see p. 241: numbers ok; the sqrt(3) corrects Laplace's own numbers; Canton's data are in the note of 25 Nov. (pp. 165 to 166), not on p. 241.
+- **Priority:** Laplace writes "m'a paru" (first person) for the cause and "ce que la plupart des physiciens géomètres ont ensuite adopté" (p. 238): **no name of any person who adopted it; neither Biot nor Poisson is named in 1816** (searched by eye on pp. 238 to 241 and by OCR of the four pages).
+- **The date:** the reading of the theorem is **23 Dec. 1816** (printed). The note on p. 165 (read 25 Nov. 1816) says "On sait que la vitesse du son dans l'air est accrue d'un sixième environ par la chaleur que développe le rapprochement des molécules vibrantes. La même cause doit sans doute altérer cette vitesse dans tous les corps." (IMG, leaf 169). **So the statement that the heat of compression raises the speed of sound by about a sixth is printed one month before the theorem, with "On sait que" (as a known fact), and without any name.** Class: Laplace's own earlier statement; the "on sait" gives it as a known thing (no source).
+
+## 2.6 Ledger rows
+
+### L-S11-4
+- claim: Laplace's paper of 1816 prints the theorem on the speed of sound with no proof, and states the date of reading.
+- class: date | content of a paper
+- source: Laplace, "Sur la Vitesse du Son dans l'air et dans l'eau", Annales de chimie et de physique, tome 3 (1816), pp. 238 to 241; first printing.
+- type: D
+- quote: "( Lu à l'Académie des Sciences le 23 décembre 1816. )"; "En la faisant entrer dans le calcul, je parviens au théorème suivant :"
+- translation: translation by the agent: Read at the Académie des Sciences on 23 December 1816; Bringing it into the calculation, I arrive at the following theorem.
+- edition opened: IA `s3id13207680` leaves 242 and 243; IMG
+- note: Monday (Python).
+
+### L-S11-5
+- claim: the numbers of p. 240 (282.42, 345.35, 337.18, factor sqrt(3/2)); the product printed 345.35 differs from the computed 345.89 by 0.54 m.
+- class: content of a paper
+- source: same, p. 240; first printing.
+- type: D
+- quote: "A la température de six degrés, cette formule donne 282^me,42 pour l'espace que le son doit parcourir dans une seconde sexagimale. En la multipliant par √3/2, cet espace devient égal à 345^me,35. Les académiciens français l'ont observé de 337^me,18."
+- translation: translation by the agent: (see 2.3)
+- edition opened: leaf 244, IMG
+- note: FLAG in `laplace1816.py`.
+
+### L-S11-6
+- claim: Laplace had printed (note read 25 Nov. 1816) that the speed of sound in air is increased by about a sixth by the heat that the approach of the vibrating molecules develops, as a fact "on sait"; the theorem of 23 Dec. 1816 follows it.
+- class: content of a paper | date
+- source: Laplace, "Sur l'action réciproque des Pendules, et sur la vitesse du son dans les diverses substances", Annales de chimie et de physique, tome 3 (1816), p. 165; first printing.
+- type: D
+- quote: "On sait que la vitesse du son dans l'air est accrue d'un sixième environ par la chaleur que développe le rapprochement des molécules vibrantes."
+- translation: translation by the agent: It is known that the speed of sound in air is increased by about a sixth by the heat that the approach of the vibrating molecules develops.
+- edition opened: leaf 169, IMG; head and date on leaf 166, IMG ("Lu à l'Académie des Sciences le 25 novembre 1816.")
+- note: Laplace on p. 241 calls this note "page 166, Cahier d'octobre": differs from the reading date 25 Nov.
+
+### L-S11-7
+- claim: the first printed ratio of the specific heats of air is Laplace's 1.5 (from the data of La Roche and Bérard), with the figure 1.4254 from the observed speed, and a call for direct experiments.
+- class: content of a paper
+- source: same 1816 paper, p. 241; first printing.
+- type: D
+- quote: "Il est à désirer que les physiciens déterminent, par des expériences directes, le rapport des chaleurs spécifiques de l'air à pression constante et de l'air à volume constant; rapport que nous venons de trouver égal à 1,5. La vitesse du son, observée par les académiciens français, donne 1,4254 pour ce rapport"
+- translation: translation by the agent: (see 2.3)
+- edition opened: leaf 245, IMG
+- note: first in what I read.
+
+### L-S11-8
+- claim: the factor sqrt(3) on p. 241 corrects Laplace's own water numbers of the note of 25 Nov. 1816 (linear compression), not Newton's formula.
+- class: content of a paper
+- source: same, p. 241; first printing.
+- type: D
+- quote: "J'ai reconnu qu'il faut considérer la diminution totale de ce volume, et qu'ainsi les nombres précédens doivent être divisés par √3"
+- translation: translation by the agent: I recognised that the total diminution of this volume must be considered, and that so the preceding numbers must be divided by sqrt(3).
+- edition opened: leaf 245, IMG
+- note: none.
+
+## 2.7 Chain of main result 1 (the theorem), as far as source 2 shows it (the rest in part 3)
+
+1. Newton's formula gives the speed (p. 238; the formula is not printed in 1816).
+2. The observed speed (1738) is larger by about a sixth (p. 238).
+3. Cause named: the heat developed by compression (pp. 238 to 239).
+4. Premise: the quantity of heat stays the same between two neighbouring molecules during a vibration, because diffusion and irradiation are extremely slow (p. 239). **No proof of the premise; stated.**
+5. Result stated: v = v_Newton x sqrt(c_P / c_V) (p. 239). **No derivation printed. Gap: all.**
+6. Reduction: with the heat proportional to the volume, the factor equals sqrt of the ratio of the two pressure differences to the two heat differences (pp. 239 to 240). **No derivation printed.**
+7. Numbers: La Roche and Bérard's data give 3/2 (p. 240).
+8. Product 345.35 (computed 345.89) against 337.18 (p. 240).
+9. Ratio 1.5 and 1.4254 (p. 241).
+**Complete at the level "each step can be checked"? No: steps 5 and 6 have no proof in this paper. Part 3 reads the derivation in the Mécanique céleste.**
+
+## 2.8 Not found / not read in source 2
+
+- The pendulum part of the note of 25 Nov. 1816 (pp. 162 to 165, on the reciprocal action of clocks): listed, not read.
+- The printed Canton volumes and pages: not given in the print beyond "volumes LII et LIV des Transactions philosophiques" (p. 165).
+- The number of the monthly cahier that carries pp. 238 to 241: not printed on the pages.
+
+# SOURCE 3. Laplace, Traité de mécanique céleste, tome V, livre XII (title sheet "AVRIL 1823"), chap. I (history, pp. 95 to 98) and chap. III no. 7 (the derivation and the numbers, pp. 119 to 131)
+
+## 3.1 Head
+
+- Item: IA `bub_gb_QjEVAAAAQAAJ` (Google scan, "Traité de mécanique céleste", year field 1823, licence URL `creativecommons.org/publicdomain/mark/1.0/`: Public Domain Mark; usable by the decision of the main agent, 2026-12-12). **Page rule: 0-based PDF index = printed page + 11**, tested on p. 95 (idx 106), p. 96 (107), p. 97 (108), p. 119 (130), p. 120 (131), p. 121 (132), p. 122 (133), p. 123 (134), p. 124 (135), p. 125 (136), p. 126 (137), p. 127 (138), all read by IMG.
+- Second scan, read for the date and for the OCR only: IA `CHEPFL_LIPR_AXB42_5` (EPFL, "t.5", year 1825, Public Domain Mark). It carries the same livre sheets (Huzard-Courcier printer's sheets, one per livre). A third scan (`dli.ernet.493093`, tome 5, 1825) has no licence field: not used.
+- **What this print is.** The volume title sheet reads "TOME CINQUIÈME. PARIS, Bachelier, quai des Augustins, 1823" (OCR of the Google scan, idx 1 to 6). The "AVERTISSEMENT" (printed, OCR in both scans) says: "Ce tome cinquième et dernier de mon Traité de Mécanique céleste, paraissant long-temps après les autres; il m'a paru convenable d'en publier séparément les divers livres, aussitôt après leur impression, en indiquant la date de leur publication." So each livre has its own dated sheet. **Livre XII carries the sheet "LIVRE XII. AVRIL 1823"** (Google idx 96; OCR in both scans; IMG not made); livre XI carries "MARS 1823"; livre XIII "FÉVRIER 1824" (EPFL OCR). This is the earliest print of the derivation that I found. The 1825 tome reprints the same sheets (the text of pp. 124 to 127 is the same in the EPFL OCR, with the digits 1,354; 1,37244; 1,3748 as in the Google scan). **Not checked: whether the livre XII sheet was sold before April 1823 or in a later month; the sheet date is the only date printed.**
+- Who: "PAR M. LE MARQUIS DE LAPLACE, Pair de France" (title sheet, OCR).
+- The text first states the heat theorem **"sans démonstration, dans les Annales de Physique et de Chimie de l'année 1816"** (p. 123, IMG): Laplace's own words that the 1816 paper has no proof.
+
+## 3.2 Symbols (as printed; the letters in this report are the agent's where marked)
+
+Chapter III, no. 7 uses these (p. 119 to p. 123, IMG): ρ density of the gas at the molecule A; c "la chaleur libre" of the molecule; i the "chaleur latente" (so that c + i is "la chaleur absolue"); u "la température de l'espace"; k and q constants (the equation `kρc² = qv` on p. 122 links the temperature v of the molecule to ρ and c); P the pressure, `P = 2π.H.K.(ρ)².c²` on p. 120 and `P = kρ²c²` in the later lines; V the function that gives c + i from kρ²c², ρ and u (p. 122); h the height of an atmosphere of the density (ρ); ε "la hauteur dont la pesanteur fait tomber les corps dans une seconde" (p. 121); μ the coefficient of dilatation, "0,00375 à la température de la glace fondante" (p. 123); C and C₁ the two specific heats on pp. 126 and 127 (C for constant pressure, C₁ for constant volume). **The small quantity printed like a curly 6 (it enters as "1 − 6" on pp. 120 to 122) is written θ in this report; the print has no name for it.** The equations in the page map below are written in the agent's notation.
+Words: "chaleur libre", "chaleur latente", "chaleur absolue", "calorique", "chaleurs spécifiques", "formule Newtonienne", "théorème". **Not used in the print: adiabatic, isothermal, gamma, C_p, C_v.**
+
+## 3.3 Page map
+
+```
+pp. 95 to 98 (idx 106 to 109) IMG for pp. 96, 97; OCR for pp. 95 and 98 (not copied here)
+- does: the history of the problem in the chapter on the history of the livre; names Newton, Lagrange, Euler, Poisson, Clément and Desormes, Gay-Lussac and Welter, the academicians of 1738, the Bureau des Longitudes, the Peru party; states the theorem; gives the ratio 1,3750.
+- quote, p. 95, Newton (OCR): "Newton est le premier qui s'en soit occupé, dans son ouvrage des Principes mathématiques de la Philosophie naturelle: sa théorie, quoique imparfaite, est un monument de son génie."
+- quote, p. 95 (OCR): "Le raisonnement par lequel Newton établit ce théorème, a paru généralement obscur aux géomètres." ... "Lagrange est le premier qui ait déduit cette expression, des équations analytiques aux différences partielles de ce mouvement. Euler et lui ont étendu leurs recherches au cas où l'air a trois dimensions; et ils ont trouvé que la vitesse est la même que dans le cas d'une seule dimension. J'ai reconnu que le cas où l'air n'aurait que deux dimensions, donne encore la même vitesse".
+- quote, p. 96 (IMG): "La différence qui s'élève au sixième de la vitesse totale, indique évidemment que deux forces jusqu'alors ignorées, influent sur la vitesse du son. Newton et les géomètres qui l'ont suivi, attribuaient cette différence aux molécules étrangères que l'air tient en suspension." ... "Cette force est la chaleur; et j'ai remarqué le premier, qu'en y ayant égard, on avait l'explication véritable de la différence observée. M. Poisson a développé ma remarque, dans un savant mémoire sur la Théorie du Son, inséré dans le Journal de l'Ecole Polytechnique. Enfin, je suis parvenu au théorème suivant, que j'ai publié dans les Annales de Physique et de Chimie de l'année 1816."
+- translation by the agent: The difference, which rises to a sixth of the whole speed, shows plainly that two forces, until then unknown, act on the speed of sound. Newton and the geometers after him attributed this difference to the foreign particles that the air holds in suspension. ... This force is heat; and I was the first to remark that, with regard to it, one had the true explanation of the observed difference. M. Poisson developed my remark in a learned memoir on the Theory of Sound, inserted in the Journal de l'École Polytechnique. Finally I arrived at the following theorem, which I published in the Annales de Physique et de Chimie of the year 1816.
+- THE THEOREM as printed on p. 96 (IMG, in quotation marks): "« La vitesse du son est égale au produit de la vitesse que donne la formule Newtonienne, par la racine carrée du rapport de la chaleur spécifique de l'air sous une pression constante, à sa chaleur spécifique sous un volume constant. »" (Shorter than the 1816 form: the words "à diverses températures" are gone.)
+- p. 96 to 97 (IMG), the heat argument in words: "La première de ces deux chaleurs spécifiques surpasse la seconde: il faut employer une plus grande quantité de calorique, pour élever d'un degré la température d'un volume d'air, lorsqu'il reste soumis à la même pression, que lorsqu'il est contenu dans le même espace; et c'est la raison pour laquelle il développe du calorique, par le seul effet de la compression." And the premise: "La durée de la vibration d'une molécule d'air, est au-dessous d'une tierce sexagésimale. Dans ce court intervalle, le calorique absolu de la molécule peut être supposé constant; car il ne peut se perdre que par le rayonnement de la molécule, ou par sa communication aux molécules voisines; et pour rendre cette perte sensible, il faut un temps beaucoup plus long qu'une tierce."
+- the two experiments, p. 96 to 97 (IMG): "MM. Clément et Desormes, ont les premiers, par un procédé ingénieux, imité ce qui se passe à cet égard, dans les vibrations de l'air. Ensuite, MM. Gay-Lussac et Welter ont fait, par un moyen encore plus précis, un grand nombre d'expériences de ce genre, qui donnent le rapport des deux chaleurs spécifiques, égal à 1,3750. Ainsi le produit de la formule Newtonienne par la racine carrée de ce nombre, est la vitesse du son."
+- p. 97 (IMG): "L'expérience faite en 1738, par les académiciens français, quoique la meilleure, laissait beaucoup à désirer sous ces rapports. Le Bureau des Longitudes a bien voulu sur ma proposition, répéter cette expérience dont le résultat ne diffère que de trois mètres, de celui de ma formule." "Les nombreuses expériences de MM. Gay-Lussac et Welter, s'étendent depuis la température de -10°, jusqu'à celle de 40°; et depuis la pression de deux atmosphères, jusqu'à la pression d'un vingtième de l'atmosphère: elles donnent le rapport des deux chaleurs spécifiques de l'air, à très peu près constant dans ces grands intervalles. Par la nature de ces expériences, le rapport qu'elles déterminent est toujours un peu moindre que le véritable, et la différence doit augmenter, quand la pression diminue."
+- number: 1,3750 here; 1,3748 on pp. 126 and 127; range -10 to 40 degrees and 2 atm to 1/20 atm here; -20 to 40 degrees and 144 mm to 1460 mm on p. 127 (IMG). **FLAG (internal): the two lists differ at the low ends (-10 against -20 degrees; 38 mm against 144 mm, which is 1/5.3 atm, not 1/20).** Script `laplace1823.py`.
+- gap: no proof on pp. 95 to 98; the theorem is stated, the proof is in chap. III (below).
+
+p. 91 and p. 92 (OCR only, idx 102, 103): the laws used. "ce qui est la loi de Mariote" (p. 91); "d'où résulte la belle loi que MM. Dalton et Gay-Lussac nous ont fait connaître" (p. 91); "la densité du fluide ne satisfait point à la loi de Mariote" for a first model (p. 92). p. 98 (IMG crop): "Mais pour satisfaire aux lois de Mariote et de MM. Dalton et Gay-Lussac, ce rayonnement doit être proportionnel à la compression que le calorique libre d'une molécule de gaz éprouve de la force répulsive du calorique libre des molécules qui l'environnent." Spelling as printed: "Mariote" (not Mariotte).
+
+p. 119 (idx 130) IMG, "CHAPITRE III. De la vitesse du Son et du mouvement des Fluides élastiques." No. 7 begins:
+- quote: "Considérons pour plus de simplicité, un cylindre horizontal, étroit, creux, rempli d'un gaz, et d'une longueur indéfinie. Soit x la distance d'une molécule A de gaz placée dans l'axe du cylindre, à l'origine de cet axe; ρ la densité du gaz, correspondante à cette molécule dont c soit la chaleur libre."
+- does: sets up the repulsion between the caloric of molecule A and the caloric of the whole gas (a force "−2π.Hc.∫ρ'c'.sds.φ₁(s)"), expands ρ'c' to two terms, and gets a repulsive force "4π.HKc.d.ρc/dx" toward the origin of x (pp. 119 to 120). Assumption: the two-term development is enough. **Not derived here: the law of the repulsion of the caloric (function φ) and the constants H and K: they come from the earlier chapter ("la fin du chapitre précédent").**
+
+p. 120 (idx 131) IMG:
+- eq. (agent's notation): d²x/dt² = −4π H K c · d(ρc)/dx. Put x = X + z, z small. Define θ by [d(ρc)/dx]/(ρc) = (1 − θ) · [dρ/dx]/ρ. Equilibrium density (ρ₀): ρ = (ρ₀) dX/(dX + dz). Neglecting dz², dρ/dx = −(ρ₀) d²z/dX². So d²z/dt² = 4π H K (ρ₀) c² (1 − θ) d²z/dX², and with P = 2π H K (ρ₀)² c² (from the previous chapter): **d²z/dt² = (2P/(ρ₀)) (1 − θ) d²z/dX².**
+- quote: "Ainsi la vitesse du son, ou l'espace qu'il parcourt dans une seconde, étant comme l'on sait, et comme il est facile de le conclure de l'équation précédente, la racine carrée du coefficient de (ddz/dX²); cette vitesse sera √(2P/(ρ₀) · (1 − θ))."
+- gap: the step "the speed is the square root of the coefficient" is called "comme l'on sait" (wave equation; no proof). The terms of order z² are dropped without a bound.
+
+p. 121 (idx 132) IMG:
+- quote: "Pour appliquer cette formule à l'air atmosphérique, soit h la hauteur d'une atmosphère de la densité (ρ), et ε la hauteur dont la pesanteur fait tomber les corps dans une seconde; cette vitesse sera √(4hε(1 − θ))." "Les géomètres en étendant ces principes et cette analyse au cas où l'air a trois dimensions, trouveront facilement que dans ce cas la vitesse du son a la même expression."
+- quote (the Newton comparison): "La formule de Newton donne √(2hε) pour l'expression de cette vitesse. En partant des valeurs connues de ε et de h, elle serait de 283m,4 dans une seconde sexagésimale, à la température de 7°,5. L'expérience faite en 1738, par les académiciens français, a donné à cette température, 337m,2. Il est donc bien certain que la formule de Newton donne un résultat trop faible. Si la valeur de i était nulle, ce qui rendrait c constant et par conséquent θ nul; la formule trouvée ci-dessus, donnerait 400m,4 pour la vitesse du son; résultat trop considérable. Il est donc bien prouvé par cette expérience, qu'il existe une chaleur latente i, dans les molécules des gaz."
+- translation by the agent: Newton's formula gives √(2hε) for the expression of this speed. Starting from the known values of ε and h, it would be 283.4 m in a sexagesimal second at the temperature of 7.5 degrees. The experiment made in 1738 by the French academicians gave 337.2 m at this temperature. So it is quite certain that Newton's formula gives a result too small. If the value of i were nil, which would make c constant and so θ nil, the formula found above would give 400.4 m for the speed of sound, a result too large. So it is well proved by this experiment that there is a latent heat i in the molecules of gases.
+- numbers: 283.4 m; 337.2 m; 400.4 m. **Computed (`laplace1823.py`): √2 × 283.4 = 400.79; the print has 400.4; FLAG, diff −0.39 m (0.1 per cent). 400.4/√2 = 283.13.** The gap Newton to observed: 337.2 − 283.4 = 53.8 m, 16.0 per cent of 337.2 (Laplace: "un sixième", 16.7 per cent); the observed value is 19.0 per cent above Newton.
+- the premise (copied): "Je vais maintenant déterminer la valeur de 1 − θ, dont dépend, comme on l'a vu, la vitesse du son dans l'atmosphère. Pour cela, j'observe que pendant la courte durée d'une vibration aérienne, la chaleur absolue c + i d'une molécule d'air, vibrante, peut être supposée constante; car cette chaleur ne pouvant se dissiper que par le rayonnement ou par sa communication aux molécules voisines, il faut, pour avoir ainsi une perte sensible, un temps beaucoup plus grand que la durée d'une vibration, durée qui n'excède pas une tierce. Il n'en est pas de même de la chaleur libre c, qui se perd non-seulement par le rayonnement, mais encore par sa combinaison due à la variation de la densité ρ. On peut donc, dans le cas présent, supposer dc ou d(c + i − i) égal à −di." Then: "La température u de l'espace ou la densité du fluide discret qui la représente, peut aussi être supposée constante pendant la durée d'une vibration aérienne."
+- translation by the agent (the key sentences): ...during the short duration of an air vibration the absolute heat c + i of a vibrating air molecule may be supposed constant; for this heat can be lost only by radiation or by communication to the neighbouring molecules, and to have a sensible loss in this way a time much greater than the duration of a vibration is needed, a duration that does not exceed a third. It is not so for the free heat c, which is lost not only by radiation but also by its combination due to the variation of the density ρ. One may therefore, in the present case, suppose dc, or d(c + i − i), equal to −di.
+- **Premise, as stated by Laplace: c + i and u constant during one vibration. The reason printed is a time-scale argument (loss needs "un temps beaucoup plus grand que" one vibration, which lasts less than "une tierce"). No number for the loss time is printed.** A sexagesimal third is 1/60 s by the usual definition (the print does not define it).
+
+p. 122 (idx 133) IMG:
+- does: shows that c + i depends only on c, u and ρ (the temperature v of the molecule is given by kρc² = qv), so c + i is a function V of kρ²c², ρ and u. Writes P for kρ²c² and sets, for c + i and u constant:
+- eq. (agent's notation): 0 = (dP/P) · P (∂V/∂P) + (dρ/ρ) · ρ (∂V/∂ρ); 2 d(ρc)/(ρc) = dP/P = −(dρ/ρ) · ρ (∂V/∂ρ) / (P ∂V/∂P); with the definition of θ: **1 − θ = −(1/2) ρ (∂V/∂ρ) / (P ∂V/∂P)** and the speed becomes {−2hε ρ (∂V/∂ρ) / (P ∂V/∂P)}^(1/2).
+- **SymPy check (`laplace1823.py`, part A): from dV = 0 and the definition of θ the printed value of 1 − θ follows. PASS.**
+- the next sentence, which ends p. 122 and begins p. 123 (IMG): "Il est facile de s'assurer que la fraction [−ρ(∂V/∂ρ)/(P ∂V/∂P)] est le rapport de la chaleur spécifique de l'air, lorsqu'il est soumis à une pression constante, à sa chaleur spécifique, lorsque son volume est constant."
+
+p. 123 (idx 134) IMG:
+- quote: "En effet, en élevant d'un degré la température u, d'une masse d'air soumise à une pression constante, on augmente sa chaleur absolue c + i, de la quantité −μρ(∂V/∂ρ), μρ étant la diminution de densité que cet accroissement de température produit dans la masse d'air, et μ étant un coefficient qui, suivant les expériences de M. Gay-Lussac, est 0,00375 à la température de la glace fondante. Si l'on suppose le volume de la masse, constant; la chaleur nécessaire pour accroître d'un degré sa température, sera μP(∂V/∂P). Ces deux quantités de chaleur sont ce que l'on nomme chaleurs spécifiques dont le rapport est ainsi [−ρ(∂V/∂ρ)/(P ∂V/∂P)]. De là, il suit que l'on aura la vitesse du son, en multipliant la formule Newtonienne par la racine carrée du rapport de ces chaleurs spécifiques; ce qui est le théorème que j'ai donné sans démonstration, dans les Annales de Physique et de Chimie de l'année 1816."
+- translation by the agent: Indeed, when the temperature u of a mass of air under constant pressure is raised by one degree, its absolute heat c + i is increased by the amount −μρ(∂V/∂ρ), where μρ is the fall of density that this rise of temperature produces in the mass of air, and μ is a coefficient that, by the experiments of M. Gay-Lussac, is 0.00375 at the temperature of melting ice. If the volume of the mass is supposed constant, the heat needed to raise its temperature by one degree will be μP(∂V/∂P). These two quantities of heat are what one calls specific heats; their ratio is thus [...]. From this it follows that the speed of sound is obtained by multiplying the Newtonian formula by the square root of the ratio of these specific heats; this is the theorem that I gave without proof in the Annales de Physique et de Chimie of the year 1816.
+- **SymPy check (part A): ratio of the two heats = 2(1 − θ); (v/v_Newton)² = 4hε(1 − θ)/(2hε) = ratio of the two heats. PASS.** So, inside Laplace's premises, the chain is closed.
+- gaps in the chain (what the print does not prove): (a) the form of the repulsion law and the constants H, K (previous chapter); (b) "c + i and u constant" is a premise with a time-scale reason, not a proof; (c) "Il est facile de s'assurer" (the identification of the fraction with the heat ratio is given in the lines that follow, from the definition of the heat taken at constant pressure and at constant volume; the line "μρ étant la diminution de densité" uses the law of Gay-Lussac for the density); (d) "comme l'on sait" for the wave speed.
+- name: "M. Gay-Lussac" (use of work: the coefficient 0,00375).
+
+pp. 123 to 125 (idx 134, 135, 136) IMG: the Clément and Desormes experiment (Laplace's account), see row L-S11-12.
+pp. 125 to 126: the experiment communicated by Gay-Lussac and Welter, see row L-S11-13.
+pp. 126 to 127: the repeat by the Bureau des Longitudes, see row L-S11-14.
+p. 127: Quito, see row L-S11-15.
+
+pp. 127 to 129 (idx 138, 139) IMG for the first lines, OCR for the rest: "La fonction V est inconnue, et l'avantage des expériences précédentes, est de donner le rapport des deux chaleurs spécifiques de l'air, sans faire aucune supposition sur cette fonction." With C/C₁ constant "à très peu près égal à 1,3748" (p. 127, IMG) the equation −ρ(∂V/∂ρ) = (C/C₁) P (∂V/∂P) integrates; "La valeur la plus simple de V" is F + H·(…)·P^(C₁/C)/ρ (form read in words on p. 97: "une constante, plus une autre constante divisée par la densité du gaz, et multipliée par sa pression élevée à une puissance égale au rapport de la chaleur spécifique [...] sous un volume constant, à sa chaleur spécifique sous une pression constante"). Test against La Roche and Bérard (OCR, pp. 128 to 129): the numbers 1,3137 and 1,2665 (their two results) and "1,249" (computed; EPFL OCR "1,240"): **not read by image, not in the ledger.**
+
+pp. 129 to 130 (idx 140, 141) IMG: "La théorie Newtonienne sur le son, est fondée sur les deux équations suivantes" (d²x/dt² = −dP/ρdX and P = qρv, with v the temperature). Laplace says the first is "inexacte, parce que l'air n'agit point sur une couche aérienne d'une épaisseur infiniment petite, par une simple différence de pression", and the second "n'est vraie que dans l'état d'équilibre de l'air"; and then: "Cependant il est remarquable que ces équations soient exactes, pourvu que P, au lieu d'exprimer la pression, comme dans l'état d'équilibre, exprime la quantité kρ²c², qui ne représente la pression, que dans l'état d'équilibre: cela donne [d²x/dt² = −(2P/ρ)(d.ρc/ρc.dX) = −(2P/ρ)(1 − θ) dρ/ρdX] d'où l'on tire [...] équation identique avec celle qui résulte de notre analyse." (p. 130, IMG.) This is Laplace's own statement of how his result differs from the Newton argument: the same two equations, with the quantity kρ²c² in place of the pressure.
+```
+
+## 3.4 Persons named in the pages read, with class
+
+- **Newton**: p. 95 (judgement: "sa théorie, quoique imparfaite, est un monument de son génie"; "Le raisonnement ... a paru généralement obscur"), p. 121 (use of work: the formula √(2hε)), p. 96 ("Newton et les géomètres qui l'ont suivi, attribuaient cette différence aux molécules étrangères").
+- **Lagrange**: p. 95 (priority statement by Laplace: "est le premier qui ait déduit cette expression, des équations analytiques aux différences partielles"; use of work). **Euler**: p. 95 (use of work, with Lagrange: three dimensions).
+- **Poisson**: p. 96 ("a développé ma remarque, dans un savant mémoire sur la Théorie du Son, inséré dans le Journal de l'École Polytechnique": use of work, priority statement by Laplace; no year given in the print).
+- **Clément and Desormes** ("MM. Desormes et Clément" on p. 123, "MM. Clément et Desormes" on pp. 96 and 125): use of work (the experiment), "Journal de Physique du mois de novembre 1819".
+- **Gay-Lussac and Welter**: pp. 96, 97, 125 to 127 (use of work: "ont bien voulu me communiquer une des nombreuses expériences"; their published reference is not given in the print).
+- **Gay-Lussac alone**: p. 123 (the coefficient μ = 0,00375), p. 91 (the law with Dalton).
+- **Biot and Arago**: p. 126 ("les expériences de MM. Biot et Arago, sur le rapport de la densité de l'air à celle du mercure": use of work, for h).
+- **Borda**: p. 126 ("l'expérience du pendule par Borda", for ε).
+- **La Roche and Bérard** (spelled "Laroche et Bérard"): p. 128 (use of work; OCR).
+- **Dalton**: p. 91, p. 98 (with Gay-Lussac, the law of the equal dilatation).
+- **The French academicians of 1738**: pp. 121, 125, 126 (observation 337.2 at 7.5 degrees). **The French and Spanish party sent to Peru**: pp. 97, 127 ("Les Savans français et espagnols envoyés au Pérou" [sic: "Savans"]; p. 97 gives "en 1740").
+- **The Bureau des Longitudes**: pp. 97, 126 ("sur ma proposition").
+
+## 3.5 Reading of the usual statements (test results)
+
+1. *"Laplace gave the factor sqrt(c_P/c_V) and so corrected Newton."* **Supported, with the proof printed here and not in 1816.** The 1816 paper (pp. 239 to 241) states the theorem and prints no step. The 1823 sheet prints the derivation (pp. 119 to 123) and says so itself: "le théorème que j'ai donné sans démonstration" (p. 123). SymPy check: PASS inside the premises.
+2. *"Laplace's value was 1.4 and the result was 340 m/s."* **Not supported by this print.** The ratios printed are 1,354 (Clément and Desormes), 1,37244 (Gay-Lussac and Welter), 1,3748 and 1,3750 (all experiments); 1,4 does not appear on pp. 95 to 98 or 119 to 131 (OCR search of the text of pp. 91 to 143 for "1,4": see 3.8). The speeds printed are 332.9, 335.2 and 337.144 (337.715 with the humidity term) m/s; the observed values are 340.4 (1738, scaled) and 340.889 m/s (1822).
+3. *"The theory agrees with experiment."* **Printed gaps: 7.5 m (2.20 per cent of 340.4) for the Clément and Desormes value; 5.2 m (1.53 per cent) for the Gay-Lussac and Welter value; 3.174 m (0.93 per cent of 340.889) for the Bureau repeat.** The text of p. 125 reads "résultat qui ne surpasse celui de la théorie, que de 7m,5": the observed value is higher than the theory in all three cases. Laplace's own wording for the Bureau repeat is "Cette différence me paraît être dans les limites des petites erreurs dont la nouvelle expérience et les élémens du calcul dont j'ai fait usage, sont encore susceptibles" (p. 127, OCR; the sentence is read on the OCR of idx 138, the words not resolved by image).
+4. *"Clément and Desormes measured gamma."* **Partly.** The ratio 1,354 is computed by Laplace from their published numbers (p. 125); he calls the experiment "une expérience très intéressante de MM. Desormes et Clément" (p. 123) and says it is "la meilleure de soixante expériences de ce genre qu'ils ont faites, en est le résultat moyen" (p. 124). The words "gamma" and "adiabatic" are not in the print.
+5. *"Laplace said sound is adiabatic."* **The word is not in the print.** The premise printed is "c + i et u constants" during one vibration with the time-scale argument; the print uses "chaleur absolue", "chaleur libre", "chaleur latente".
+6. *"The 1816 paper's number 345.35 was repeated."* **No.** The 1823 text gives its own numbers; 345.35 and 3/2 do not appear on pp. 119 to 131 (the 1816 ratio 1.5 is not repeated).
+
+## 3.6 Ledger rows
+
+### L-S11-9
+- claim: in 1823 Laplace claims first remark that heat explains the difference between the Newton speed and the observed speed, says Poisson developed the remark, and calls his result a theorem published in 1816.
+- class: content of a paper | claim of priority
+- source: Mécanique céleste, tome V, livre XII, p. 96; sheet dated April 1823 (Google scan, idx 107).
+- type: D
+- quote: "j'ai remarqué le premier, qu'en y ayant égard, on avait l'explication véritable de la différence observée. M. Poisson a développé ma remarque, dans un savant mémoire sur la Théorie du Son, inséré dans le Journal de l'Ecole Polytechnique. Enfin, je suis parvenu au théorème suivant, que j'ai publié dans les Annales de Physique et de Chimie de l'année 1816."
+- translation: translation by the agent: see the page map (p. 96).
+- edition opened: Google scan, IMG.
+- note: a priority claim by Laplace in his own book, not independent proof. Poisson's memoir is not read here (the date of it is not in the print).
+
+### L-S11-10
+- claim: the 1823 sheet prints the derivation of the factor: speed squared = 4hε(1 − θ); 1 − θ = −(1/2)ρ(∂V/∂ρ)/(P ∂V/∂P) from "c + i and u constant"; the ratio of the specific heats equals −ρ(∂V/∂ρ)/(P ∂V/∂P); so v = v_Newton × sqrt(ratio).
+- class: content of a paper
+- source: pp. 119 to 123 (idx 130 to 134), April 1823.
+- type: D
+- quote: "ce qui est le théorème que j'ai donné sans démonstration, dans les Annales de Physique et de Chimie de l'année 1816." (p. 123)
+- translation: translation by the agent: this is the theorem that I gave without proof in the Annales of 1816.
+- edition opened: Google scan, IMG (pp. 119 to 123).
+- note: SymPy: PASS (script `laplace1823.py`, part A). Premises not proved: c + i and u constant in one vibration (time-scale reason, no number); the repulsion law of the previous chapter. Laplace himself says the 1816 theorem had no proof.
+
+### L-S11-11
+- claim: the two-sided argument for the latent heat: Newton's value 283.4 m (7.5 degrees) is "trop faible" against the observed 337.2 m, and with i = 0 the formula would give 400.4 m, "trop considérable"; so a latent heat exists.
+- class: content of a paper
+- source: p. 121 (idx 132), April 1823.
+- type: D
+- quote: "Si la valeur de i était nulle, ce qui rendrait c constant et par conséquent θ nul; la formule trouvée ci-dessus, donnerait 400m,4 pour la vitesse du son; résultat trop considérable. Il est donc bien prouvé par cette expérience, qu'il existe une chaleur latente i, dans les molécules des gaz."
+- translation: translation by the agent: see the page map (p. 121).
+- edition opened: Google scan, IMG.
+- note: **FLAG: √2 × 283.4 = 400.79, printed 400.4 (diff 0.39 m).** The numbers 283.4 and 337.2 are Laplace's; the 1738 value at 7.5 degrees (337.2) is the value that the 1816 paper gives as 337.18 (p. 240).
+
+### L-S11-12
+- claim: Laplace uses the Clément and Desormes experiment (Journal de Physique, November 1819): a glass balloon of 28.40 litres, outside barometer 766.5 mm, temperature 12.5 degrees, pressure inside less than outside by 13.81 mm after the first draw, and by 3.611 mm after the stop of the opening and the return to the outside temperature; the opening was shorter than a fraction of a second; it is the best of sixty experiments and is their mean result; the ratio of the heats is 1,354; the speed 332.9 m; the observed 340.4 m is 7.5 m higher.
+- class: content of a paper | date
+- source: pp. 123 to 125 (idx 134 to 136), April 1823.
+- type: D
+- quote: "Ils ont rempli d'air atmosphérique, un ballon de verre, dont la capacité était de 28lit,40. La pression de l'air, tant à l'extérieur qu'à l'intérieur, était alors représentée par une hauteur du baromètre, égale à 766mil,5. La température était 12°,5" (p. 123); "Cette expérience, la meilleure de soixante expériences de ce genre qu'ils ont faites, en est le résultat moyen." (p. 124); "Le rapport des deux chaleurs spécifiques de l'air est donc, suivant cette expérience, égal à 1,354, lorsque la hauteur du baromètre est 752mil,69, et lorsque sa température est 12°,5." (p. 125)
+- translation: translation by the agent: They filled a glass balloon with atmospheric air; its capacity was 28.40 litres. The pressure of the air, outside and inside, was then represented by a barometer height equal to 766.5 mm. The temperature was 12.5 degrees. ... This experiment, the best of sixty experiments of this kind that they made, is the mean result. ... The ratio of the two specific heats of air is therefore, by this experiment, equal to 1.354, when the height of the barometer is 752.69 mm and when its temperature is 12.5 degrees.
+- edition opened: Google scan, IMG (pp. 123 to 125).
+- note: checks (`laplace1823.py`, all ok): 766.5 − 13.81 = 752.69; 13.81 − 3.611 = 10.199; 13.81/10.199 = 1.35405 (printed 1.354); 286.1 × sqrt(1.354) = 332.91 (printed 332.9); 337.2 + 3.2 = 340.4; 340.4 − 332.9 = 7.5; 3.2 = 337.2 × (286.1/283.4 − 1) = 3.21: Laplace scaled the observed value by the same factor as the Newton value. **Not resolved: the length of the opening ("n'a pas été ⅔?/5 de seconde", a small fraction with the denominator 5; the numerator is not legible at zoom 25 and the OCR gives "f" and "&"). Source 4 (the original paper) may give it.** Laplace writes P' for the barometer height and for the pressure inside: the same letter is used for "752,69" and as the internal pressure; as printed.
+
+### L-S11-13
+- claim: Gay-Lussac and Welter "ont bien voulu me communiquer une des nombreuses expériences" with compression instead of rarefaction; the interval of communication with the outside is shorter than a sixth of a second; excess of pressure 16.3644 mm before, 4.4409 mm after; barometer 757 mm; 13 degrees; the ratio is 1,37244; the speed 335.2 m, which brings the theory 2.3 m nearer to the observation.
+- class: content of a paper | claim of priority
+- source: pp. 125 to 126 (idx 136, 137), April 1823.
+- type: D
+- quote: "MM. Gay-Lussac et Welter ont bien voulu me communiquer une des nombreuses expériences qu'ils ont faites sur cet objet, par un moyen qui paraît encore plus précis, tant par la brièveté de l'intervalle pendant lequel l'air intérieur communique avec l'air extérieur, intervalle qui n'est pas d'un sixième de seconde, que par les précautions prises pour s'assurer que le manomètre indique à la fin de cet intervalle la même pression à l'intérieur qu'au dehors." (p. 125) ... "Elle rapproche la théorie, de 2m,3, du résultat de l'observation." (p. 126)
+- translation: translation by the agent: MM. Gay-Lussac and Welter were so kind as to communicate to me one of the many experiments that they made on this subject, by a means that appears still more precise, as much by the shortness of the interval in which the inside air communicates with the outside air, an interval that is not a sixth of a second, as by the precautions taken to be sure that at the end of that interval the manometer shows the same pressure inside as outside. ... It brings the theory nearer by 2.3 m to the result of the observation.
+- edition opened: Google scan, IMG (pp. 125 and 126).
+- note: checks: 16.3644/(16.3644 − 4.4409) = 1.372449 (printed 1,37244; within the last digit); 286.1 × sqrt(1.37244) = 335.17 (printed 335.2); (340.4 − 332.9) − (340.4 − 335.2) = 2.3: **"rapproche ... de 2,3" means "brings nearer by 2.3 m" (the gap goes from 7.5 to 5.2 m), not "to within 2.3 m".** The two ratios from experiments at nearly equal pressure and temperature (1,354 and 1,37244) differ by 0.0184 (1.36 per cent); Laplace writes that they "diffèrent peu entre elles, ce qui en prouve la justesse". The experiment of Gay-Lussac and Welter is given by Laplace as a private communication; no publication of it is named on pp. 123 to 131.
+
+### L-S11-14
+- claim: the Bureau des Longitudes repeated the 1738 experiment at Laplace's proposal: 340.889 m at 15.9 degrees, barometer 755.6 mm; Laplace's formula (h from Biot and Arago, ε from Borda's pendulum, ratio 1,3748 from the many experiments of Gay-Lussac and Welter) gives 337.144 m; the humidity term is +0.571 m (hair hygrometers 72 degrees); sum 337.715; the gap is 3.174 m.
+- class: content of a paper | date
+- source: pp. 126 to 127 (idx 137, 138), April 1823.
+- type: D
+- quote: "Cette considération me fit proposer au Bureau des Longitudes, la répétition de cette expérience. Elle donne 340m,889, à la température de 15°,9 centésimaux: la hauteur du baromètre était 755,6." (p. 126) ... "J'ai trouvé ainsi 337m,144 pour la vitesse du son à 15°,9 de température." (p. 126, IMG at zoom 10) ... "je trouve 0m,571 pour l'effet hygrométrique de l'air: en l'ajoutant à la vitesse précédente, on aura 337m,715, qui ne diffère du résultat 340m,889, que de 3m,174." (p. 127)
+- translation: translation by the agent: This consideration made me propose to the Bureau des Longitudes the repetition of this experiment. It gives 340.889 m at the temperature of 15.9 centesimal degrees; the height of the barometer was 755.6. ... I found thus 337.144 m for the speed of sound at 15.9 degrees of temperature. ... I find 0.571 m for the hygrometric effect of the air: adding it to the preceding speed, one has 337.715, which differs from the result 340.889 by only 3.174 m.
+- edition opened: Google scan, IMG.
+- note: 337.144 + 0.571 = 337.715 and 340.889 − 337.715 = 3.174: both ok. **The brief's "335.144" is not in the print: the image of p. 126 reads "337m,144" and the Google OCR reads 337; the EPFL OCR reads 335 (an OCR error in that scan). 335.144 + 0.571 = 335.715, which does not match the printed sum 337.715.** The place of the repeat, the names of the observers and the date of the repeat are not in these pages. The observed 340.889 m is at 15.9 degrees; the repeat is also quoted on p. 97 as "ne diffère que de trois mètres" (3.174 rounded).
+
+### L-S11-15
+- claim: Laplace uses the observation of the French and Spanish party at Quito (barometer 544 mm, "à fort peu près" the same speed as at Paris) as a test: the theorem requires that C/C₁ be about the same under 544 mm and 760 mm, and Gay-Lussac and Welter "ont trouvé par l'expérience" that it is.
+- class: content of a paper
+- source: p. 127 (idx 138), OCR; the line on the range of the experiments (144 mm to 1460 mm, −20 to 40 degrees) by IMG.
+- type: D
+- quote: (OCR) "Les Savans français et espagnols envoyés au Pérou pour mesurer un degré du méridien, ont fait à Quito, l'observation de la vitesse du son qu'ils ont trouvée la même à fort peu près que l'on avait observée à Paris, quoiqu'il y ait une grande différence entre les pressions de l'atmosphère dans ces deux villes, la hauteur moyenne du baromètre n'étant à Quito que de 544mm."
+- translation: translation by the agent: The French and Spanish savants sent to Peru to measure a degree of the meridian made at Quito an observation of the speed of sound, which they found nearly the same as the one observed at Paris, although there is a large difference between the pressures of the atmosphere in the two towns, the mean height of the barometer at Quito being only 544 mm.
+- edition opened: Google scan, OCR (not IMG).
+- note: p. 97 (IMG) says "élevé de 2800 mètres" for Quito. No speed value is printed for Quito. See the internal FLAG on the range in L-S11-9.
+
+### L-S11-16
+- claim: dates of this print: livre XI "MARS 1823", livre XII "AVRIL 1823", livre XIII "FÉVRIER 1824"; the Avertissement says each livre is published separately with the date of its publication; the volume title sheet is dated 1823, Bachelier, quai des Augustins.
+- class: date
+- source: Google scan idx 4 (livre XI sheet, OCR "MARS i8a3"), idx 96 (livre XII sheet, OCR "AVRIL i8a3"), idx 8 (Avertissement), idx 1 to 6 (title); EPFL scan for livre XIII ("LIVRE XIII. FÉVRIER 1824", OCR).
+- type: D
+- quote: "il m'a paru convenable d'en publier séparément les divers livres, aussitôt après leur impression, en indiquant la date de leur publication."
+- translation: translation by the agent: it seemed fitting to me to publish the various livres separately, at once after their printing, indicating the date of their publication.
+- edition opened: Google scan; sheet dates by OCR (the digits "1823" are OCR as "i8a3"; the month words are clear); IMG of the livre XII sheet not made.
+- note: the date means "the sheet that carries the date"; not a day. The Google item and the EPFL item are two scans of the same printer's sheets.
+
+## 3.7 Chain of main result 1 (the theorem), completed with source 3
+
+1. Newton's formula gives √(2hε) (p. 121); 283.4 m at 7.5 degrees; the observed speed is larger by one sixth (pp. 96, 121).
+2. The excess is attributed to a force that develops in the vibrations of gases: heat (p. 96); a latent heat i exists because i = 0 would give 400.4 m (flag: 400.79 computed) (p. 121).
+3. Model: molecules with caloric; repulsion of the caloric of A by the caloric of the whole gas gives −d²x/dt² = 4πHK c d(ρc)/dx (pp. 119 to 120). **Proof of the repulsion law and of H, K: in the previous chapter, not read.**
+4. Equation of motion with the definition (1 − θ): d²z/dt² = (2P/ρ₀)(1 − θ) d²z/dX² (p. 120); speed √(4hε(1 − θ)) (p. 121). **"comme l'on sait" for the wave speed.**
+5. Premise: c + i and u constant during one vibration, because loss needs a time much greater than one vibration ("n'excède pas une tierce") (p. 121). **No number for the loss time.**
+6. c + i = V(kρ²c², ρ, u); with dV = 0 at constant u: 1 − θ = −(1/2)ρ(∂V/∂ρ)/(P ∂V/∂P) (p. 122). SymPy PASS.
+7. The fraction −ρ(∂V/∂ρ)/(P ∂V/∂P) is the ratio of the specific heats (heat at constant pressure −μρ(∂V/∂ρ), heat at constant volume μP(∂V/∂P)) (pp. 122 to 123). SymPy PASS. **The words "Il est facile de s'assurer" stand in the place of a longer step.**
+8. So v = v_Newton × sqrt(ratio) (p. 123); Laplace: "le théorème que j'ai donné sans démonstration" in 1816.
+9. Numbers: 1,354 → 332.9 m; 1,37244 → 335.2 m; 1,3748 → 337.144 m (+0.571 humidity = 337.715) against 340.4, 340.4 and 340.889 m observed (pp. 125 to 127).
+**Complete at the level "each step can be checked": steps 4 to 8 are checked (SymPy); steps 3 and 5 rest on stated premises; step 9 is checked (all ok except the flag at step 2).**
+
+## 3.8 Rows for the extra tables (source 3)
+
+Speeds, as printed (m/s, as printed): Newton 283.4 at 7.5 deg (p. 121); 286.1 at 12.5 deg (p. 125, "√2hε"); Laplace 332.9 at 12.5 deg (C&D, p. 125); 335.2 at 13 deg (GL&W, p. 126); 337.144 at 15.9 deg, 337.715 with the humidity term (p. 126, 127); observed: 337.2 at 7.5 deg (1738, p. 121); 340.4 (scaled to 12.5 deg, p. 125); 340.889 at 15.9 deg (Bureau des Longitudes, barometer 755.6 mm, p. 126); with i = 0: 400.4 (p. 121, flag).
+Ratio of the specific heats, as printed: 1,354 (C&D, 12.5 deg, barometer 752.69 mm, p. 125); 1,37244 (GL&W, 13 deg, 757 mm, p. 126); 1,3748 ("l'ensemble des nombreuses expériences", p. 126 and p. 127); 1,3750 (p. 97); from the 1816 paper: 1,5 (La Roche and Bérard data) and 1,4254 (from the speed of 1738) (source 2, p. 241). **The number 1,4 does not appear; "gamma" and "adiabatic" do not appear (search of the OCR text of pp. 91 to 143, script `grep.py`).**
+
+## 3.9 Not found / not read in source 3
+
+- The previous chapter (chap. II, the pressure of the gas, "P = 2π.H.K.(ρ)².c²" and the law φ): not read.
+- Chapter III no. 8 (the general equations of motion of elastic fluids, p. 130 onward) and the later pages on the gas mixtures (pp. 135 to 136) and the atmosphere (pp. 137 to 143): listed by OCR, not read.
+- The La Roche and Bérard test (pp. 128 to 129): numbers by OCR only.
+- Poisson's memoir (Journal de l'École polytechnique) and the original Gay-Lussac and Welter experiments: not named with a date in this print; not read in this source.
+- Whether the livre XII sheet was sold in April 1823: the print gives no further date.
+
+# SOURCE 4. Desormes and Clément, "Détermination expérimentale du Zéro absolu de la chaleur et du calorique spécifique des Gaz", Journal de physique, de chimie et d'histoire naturelle, tome LXXXIX, Nov. 1819, first part pp. 321 to 346; second part Dec. 1819, from p. 427
+
+## 4.1 Head
+
+- Item: IA `journaldephysiqt89` (BHL scan; metadata field "possible-copyright-status: Public domain. The BHL considers that this work is no longer under copyright protection"; no licence URL). **Page rule: PDF idx = printed page + 9**, tested on p. 321 (idx 330), p. 330 (339), p. 331 (340), p. 332 (341), p. 333 (342), p. 334 (343), p. 344 (353), p. 346 (355), p. 428 (439), all read by IMG.
+- **Title as printed (p. 321, IMG): "DÉTERMINATION EXPÉRIMENTALE Du Zéro absolu de la chaleur et du calorique spécifique des Gaz; Par MM. DESORMES et CLÉMENT, Manufacturiers."** Page head: "JOURNAL DE PHYSIQUE, DE CHIMIE ET D'HISTOIRE NATURELLE. NOVEMBRE an 1819." Running head of the pages: "Tome LXXXIX. NOVEMBRE an 1819." Second part: p. 428, "DEUXIÈME PARTIE (1)", running head "DÉCEMBRE an 1819" on pp. 427, 435, 451.
+- **The authors write "Desormes" first on the title ("MM. DESORMES et CLÉMENT"); Laplace writes "MM. Desormes et Clément" on p. 123 and "MM. Clément et Desormes" on pp. 96 and 125.** The authors are called "Manufacturiers" (no other title).
+- **The Avertissement (p. 321, IMG for the heading, OCR for the text)** says: "La doctrine que nous allons tenter d'établir a été soumise au jugement de l'Institut de France au mois de septembre 1812, à l'occasion du concours ouvert sur la question des chaleurs spécifiques." ... "Cependant notre travail n'obtint pas le suffrage de l'Institut." And at p. 346: **"Nota. Ici se termine le Mémoire présenté à l'Institut en 1812. Nous continuerons à soutenir notre opinion dans le cahier prochain."** So the first part (pp. 321 to 346) prints the memoir of Sept. 1812 and the second part (pp. 427 onward) answers the objections. The experiment of the balloon is printed in the first part (pp. 329 to 334). **The print does not say that the balloon experiment itself dates from 1812;** it says that the memoir of 1812 is printed here; the experiments of the memoir are the ones described.
+- The winner of the contest is named in the second part (p. 429, IMG): "MM. Delaroche et Bérard, dont le Mémoire présenté comme le nôtre au concours, fut couronné par l'Institut."
+- Persons named in the first part (OCR search of pp. 321 to 346 and 427 to 452): Lavoisier and Laplace (their calorimeter, pp. 322, 334), Dalton ("la Philosophie chimique de Dalton", p. 323), Gay-Lussac (p. 324, 328 to 329, 332, 344 to 346), Newton (law of cooling, pp. 328 and 336), Poisson (one footnote, p. 334), Rumford (p. 337 onward), Delaroche and Bérard (p. 429 onward), Mayer (p. 336). **Not named: Biot, Welter; the word "vitesse du son" appears only in the Poisson footnote (OCR search: script lines in the notes of this part).**
+
+## 4.2 Symbols
+
+Words and numbers; no equations except ratios and the proportion "400 : 1000 :: 112° : x" (p. 344). Words: "calorique absolu de l'espace", "calorique spécifique", "capacité pour le calorique", "vide parfait", "température absolue", "zéro absolu", "maximum d'effet", "première époque / seconde époque de l'observation". **Not used: ratio of the specific heats, gamma, adiabatic, "rapport des deux chaleurs".** Units: "millim. de mercure", "litres" printed "28lit,40", degrees of the centigrade thermometer.
+
+## 4.3 Page map
+
+```
+p. 321 (idx 330) IMG: title, authors, date NOVEMBRE an 1819; Avertissement (above).
+
+p. 329 to 330 (idx 338, 339) IMG for p. 330: the principle and the apparatus.
+- quote, p. 330 (IMG): "Notre appareil était extrêmement simple; en voici la description: AB est un ballon de verre de 28lit,40 de capacité, portant une virole en cuivre, munie d'un robinet M, ayant une ouverture d'environ 0m,014 de diamètre. Sur le côté de la virole, en N se trouve un tube NB, communiquant à une machine pneumatique; ce tube communiquoit aussi à deux autres tubes GF et CE, dont le premier plongeoit dans du mercure et le second dans de l'eau. Celui-ci avoit dans sa hauteur un robinet L: leur longueur étoit de plus de 0m,77, et ils étoient divisés en parties du mètre. On observoit le baromètre et le thermomètre atmosphériques à chaque expérience."
+- quote, p. 330 (IMG): "Après plusieurs essais faits dans l'intention de nous familiariser avec cet appareil, nous reconnûmes que le maximum d'effet avoit lieu lorsque le baromètre d'eau avoit été élevé par le jeu de la machine pneumatique à 0m,200 de hauteur."
+- translation by the agent: Our apparatus was extremely simple; here is the description: AB is a glass balloon of 28.40 litres capacity, carrying a copper ferrule fitted with a cock M, with an opening of about 0.014 m diameter. On the side of the ferrule, at N, there is a tube NB, communicating with an air pump; this tube also communicated with two other tubes GF and CE, the first dipping in mercury and the second in water. The latter had a cock L in its height: their length was more than 0.77 m, and they were divided in parts of the metre. The atmospheric barometer and thermometer were observed at each experiment. ... After several trials made to become familiar with this apparatus, we found that the maximum effect took place when the water barometer had been raised by the working of the pneumatic machine to 0.200 m height.
+- number: a water column 0.200 m corresponds to 200/13.6 = 14.7 mm of mercury; the experiment below has a depression of 13.81 mm of mercury (= 187.8 mm of water): "0,200" is a round value.
+- gap: the aim of the experiment is stated in the line before ("Expériences pour déterminer le calorique absolu de l'espace"): it is the heat that a vacuum holds, not a specific-heat ratio. The principle is stated on p. 329 to 330: the air that enters a vacuum is heated because "C'est la réduction du volume, la disparition de l'espace qui fait surabonder le calorique."
+
+p. 331 to 332 (idx 340, 341) IMG: THE EXPERIMENT.
+- quote (p. 331, IMG): "Nous nous sommes donc arrêtés à ce degré de vide, qui n'exigeoit qu'environ 2/5 de seconde pour être rempli." ... "Nous allons rapporter en détail l'expérience que nous regardons comme la meilleure; elle est, sans exagération, le résultat de soixante observations, desquelles nous avions même eu soin de retrancher celles qui se trouvaient fautives par quelques maladresses, qui ne nous en laissaient pas la conscience satisfaite. Expérience indiquant le calorique absolu de l'espace à la température 12°,5. La température ambiante était de 12°,5; la hauteur du baromètre atmosphérique de 766,5 millim. de mercure; la capacité du ballon de 28,40 litres. On opéra, par la machine pneumatique, une dépression de 13,81 millim. de mercure, jugés sur le manomètre d'eau. La pression dans le ballon, après un temps suffisant, se trouva de 752,69 millim.; par conséquent, le volume d'air resté auroit été sous la pression atmosphérique de 27,888, et le vide fait de 28,4 - 27,880 = 0,52. Voilà l'état du récipient, avant l'expérience, noté sous tous les rapports. Nous appelons cet état la première époque de l'observation. Alors on a ouvert le robinet, et on a entendu l'air rentrer. On a vu le manomètre descendre au niveau: on a fermé le robinet, bien persuadé que la pression intérieure étoit égale à celle extérieure, autant par l'abaissement du manomètre à son niveau, que par la cessation du bruit de la rentrée de l'air et par l'impossibilité physique d'ouvrir et fermer le robinet en moins de 2/5 de seconde, temps plus considérable qu'il n'est nécessaire, d'après le calcul, pour opérer l'introduction de l'air. On a ensuite reporté son attention sur le manomètre que l'on a vu se relever avec une vitesse décroissante jusqu'à une hauteur de 3,611 millim. de mercure, toujours jugés sur la colonne d'eau: seconde époque de l'expérience." (pp. 331 to 332)
+- translation by the agent: (as above, in order) We therefore stopped at this degree of vacuum, which required only about two fifths of a second to be filled. ... We shall report in detail the experiment that we regard as the best; it is, without exaggeration, the result of sixty observations, from which we had even taken care to remove those that were faulty through some clumsiness, which did not leave us a satisfied conscience. Experiment showing the absolute caloric of space at the temperature 12.5 degrees. The ambient temperature was 12.5 degrees; the height of the atmospheric barometer 766.5 mm of mercury; the capacity of the balloon 28.40 litres. A depression of 13.81 mm of mercury was made with the air pump, judged on the water manometer. The pressure in the balloon, after a sufficient time, was found to be 752.69 mm; consequently the volume of air left would have been, under the atmospheric pressure, 27.888, and the vacuum made 28.4 - 27.880 = 0.52. This is the state of the vessel before the experiment, noted in all respects. We call this state the first epoch of the observation. Then the cock was opened and the air was heard to re-enter. The manometer was seen to fall to the level: the cock was closed, well persuaded that the inside pressure was equal to the outside pressure, as much by the fall of the manometer to its level, as by the stop of the noise of the re-entry of the air, and by the physical impossibility of opening and closing the cock in less than 2/5 of a second, a time more considerable than is needed, by calculation, to bring in the air. Then the attention was carried back to the manometer, which was seen to rise with a decreasing speed up to a height of 3.611 mm of mercury, always judged on the water column: second epoch of the experiment.
+- numbers: see 4.5. **The fractions "2/5" (twice) are small type; the numerator reads as 2 at zoom 40, with the resolution of the scan; the scan is blurred, so "2/5 of a second" is the reading and not a certainty.** Laplace's own copy of the same line (1823, p. 124) is the same fraction with the denominator 5 (OCR gives "f").
+- p. 332 (IMG), the six conclusions: "1°. Que la pression dans le récipient, après le retour de la température intérieure au degré de celle ambiante, était de 766,5 - 3,611 = 762,88; 2°. Que le volume d'air contenu alors seroit sous la pression atmosphérique de 28,26; 3°. Que, par conséquent, l'air rentré auroit sous la même pression un volume de 0lit,377; 4°. Que le vide détruit était égal à ce nombre, 0,377; 5°. Que, d'après la loi de la dilatabilité des gaz (loi donnée par Gay-Lussac et Dalton), la température acquise en excès était exactement de 1°,3212; 6°. Enfin, que si le vide détruit avait été égal au volume entier du ballon, c'est-à-dire à 28lit,40 ou 28,40/0,377 = 75 fois plus grand, le calorique dégagé auroit été aussi 75 fois plus grand = 1,3212 × 75 = 99° (1)." Then: "Ainsi notre résultat est bien clairement celui-ci; le vide parfait à la température de 12°,5 du thermomètre centigrade contient une quantité de calorique absolu, capable d'élever de 99° un volume d'air atmosphérique qui, à 766mm 5/10, seroit égal à lui, et qui ne changeroit pas." Footnote (1): "Il faut observer ici que la dilatation obtenue par le changement de température est si petite, que nous avons cru pouvoir négliger le changement de capacité qu'elle a dû nécessairement produire dans l'air, comme on le verra plus loin."
+- translation by the agent: ... 5. that, by the law of the dilatability of gases (law given by Gay-Lussac and Dalton), the temperature gained in excess was exactly 1.3212 degrees; 6. finally, that if the destroyed vacuum had been equal to the whole volume of the balloon, that is 28.40, or 28.40/0.377 = 75 times larger, the heat set free would have been also 75 times larger = 1.3212 x 75 = 99 degrees. So our result is quite clearly this: the perfect vacuum at the temperature of 12.5 degrees of the centigrade thermometer contains a quantity of absolute caloric able to raise by 99 degrees a volume of atmospheric air which, at 766 5/10 mm, would be equal to it, and which would not change.
+- gap: the "law of the dilatability" is used to turn the pressure drop (3.611 mm) into a temperature excess (1.3212 degrees); the coefficient is the one that the memoir gives later (1/266.66 per degree, p. 345; the same as Laplace's 0,00375 = 1/266.67).
+
+p. 333 (idx 342) IMG: corrections for the loss of heat.
+- quote: "Cependant il est bien certain que, malgré toutes les précautions que nous avons prises, une partie du calorique s'est échappée par les parois du vase, et que par conséquent nous n'avons pas obtenu le maximum d'effet." ... "[avec l'acide carbonique] sa température acquise se seroit trouvée moitié plus grande = 77°,50 + 77,50/2 = 116°,25 [the last digit reads 3 or 5]." "D'autres expériences faites pour évaluer le calorique perdu pendant le très-petit temps de l'introduction, nous ont laissés persuadés qu'il n'excédait pas 1/8 de la totalité; et par conséquent nous devions augmenter le résultat fourni par l'expérience sur l'air de 1/8, c'est-à-dire, le porter à 99 + 99/8 = 110°,4."
+- translation by the agent: Yet it is quite certain that, in spite of all the precautions that we took, a part of the caloric escaped through the walls of the vessel, and that so we did not obtain the maximum effect. ... [with carbonic acid] its acquired temperature would have been found half as large again = 77.50 + 77.50/2 = 116.25. Other experiments made to evaluate the caloric lost during the very short time of the introduction left us persuaded that it did not exceed 1/8 of the total; and therefore we had to increase the result given by the experiment on air by 1/8, that is, bring it to 99 + 99/8 = 110.4.
+- number: **FLAG: 99 + 99/8 = 111.375; the print says 110°,4 (diff −0.98).** (script `clement.py`.)
+
+p. 334 (idx 343) IMG: "prenant le terme moyen entre ces deux résultats, et en fixant par conséquent l'effet maximum à 113°,62 ou 114° (1)." 
+- **FLAG: the mean of 116.25 and 110.4 is 113.33; of 116.25 and 111.375, 113.81; the printed 113.62 matches neither (it would need 110.99 as the second value).**
+- THE FOOTNOTE (1) on p. 334 (IMG): "On lit dans le mémoire de M. Poisson sur la vitesse du son, que 1/116 de compression dans l'air, doit élever sa température de 1°. Pourroit-on dire qu'une réduction de volume, qu'une perte d'espace de 116/116, c'est-à-dire entière, donneroit une élévation de température de 116 degrés à un volume égal d'air atmosphérique? Dans ce cas, le résultat du calcul s'accorderoit merveilleusement avec celui de l'expérience."
+- translation by the agent: One reads in M. Poisson's memoir on the speed of sound that a compression of 1/116 in air must raise its temperature by 1 degree. Could one say that a reduction of volume, a loss of space of 116/116, that is, entire, would give a rise of temperature of 116 degrees to an equal volume of atmospheric air? In that case the result of the calculation would agree wonderfully with that of the experiment.
+- reading: this is the only place in the first part where sound is named. The authors set Poisson's compression-heating number (1 degree for 1/116, so 116 degrees for the whole) against their own 99 to 114 degrees. They do not give a ratio of specific heats and do not mention the theorem of Laplace. (The fractions 1/116 and 116/116 are small type; read at normal zoom.)
+
+p. 334 and following: the specific heats of air and of gases by Lavoisier and Laplace's calorimeter (250 for air, water = 1000: p. 335 (OCR)), the experiments with other gases, the heat of the space (pp. 339 to 344). Not read in detail: only the head lines and the numbers needed here.
+
+p. 344 (idx 353) IMG: the absolute zero by the first method: "400 : 1000 :: 112° : x = 112000/400 = 280. Dès-lors la température absolue à la glace fondante sera 280 - 12,5 = 267°,5; ou, ce qui revient au même, le zéro du thermomètre absolu se trouvera à 267°,5 au-dessous du zéro du thermomètre ordinaire." ("112°" here; 114° or 113.62 on p. 334: FLAG, internal.)
+p. 345 (idx 354) OCR: the second method (law of Gay-Lussac: 1/266,66 per degree): "le zéro absolu est à 266°,66 sous la glace fondante. Par la première méthode que nous avons employée, nous l'avions fixé à - 267°,50."
+p. 346 (idx 355) IMG: the summary: "2°. Le calorique absolu de l'espace, à la température de 12°,50, peut élever de 114° un volume d'air atmosphérique égal à lui, sous la pression atmosphérique et d'abord à la même température de 12°,50." ... "5°. Enfin, le zéro absolu de la température se trouve à 266°,66 au-dessous de la glace fondante." Then the Nota (above).
+
+p. 427 to 452 (idx 436 to 461) second part: the replies to the objections (the objection on the existence of the heat of the vacuum from Gay-Lussac's experiment of the Mémoires de la Société d'Arcueil, p. 434; the table of the specific heats of the gases of Delaroche and Bérard against theirs, p. 429; summary near p. 448). **Not read in full. OCR search of pp. 427 to 452 finds no "vitesse du son", no "Laplace" besides the calorimeter, and no ratio of specific heats.**
+```
+
+## 4.4 Persons named, with class (first part and the pages of the second part that I opened)
+
+- Lavoisier and Laplace: use of work (the calorimeter, pp. 322, 334), praise ("leur beau Mémoire sur la chaleur", p. 322).
+- Poisson: use of work (the footnote p. 334; the memoir "sur la vitesse du son" is named without year).
+- Gay-Lussac: use of work (the law of dilatation, "Gay-Lussac et Dalton", p. 332; "M. Gay-Lussac a publié des résultats d'expériences", p. 324; objection p. 434 by the experiment of the Mémoires de la Société d'Arcueil).
+- Delaroche and Bérard: rivals (the prize, p. 429).
+- Dalton: use of work (p. 323: "On trouve dans la Philosophie chimique de Dalton des vues plus nouvelles").
+- The Institut de France: the judge (Avertissement; "n'obtint pas le suffrage de l'Institut").
+
+## 4.5 Reading of the usual statements (test results)
+
+1. *"Clément and Desormes measured the ratio of the specific heats in 1819."* **Not supported by this print.** The 1819 paper has the apparatus and the numbers (pp. 330 to 332) but states its aim as "le calorique absolu de l'espace" and ends on the absolute zero (267.5 and 266.66 degrees below ice, pp. 344 to 346). No ratio of heats, no "1,354", no "gamma". The ratio 1,354 is in **Laplace's** calculation from their numbers (1823, p. 125); script `clement.py`: 13.81/(13.81 - 3.611) = 1.35405.
+2. *"The experiment is from 1819."* **The print says the memoir was presented to the Institut in September 1812 and is printed in 1819** (Avertissement; Nota p. 346). The experimental dates are not printed.
+3. *"The authors presented it as a test of Laplace's theorem."* **No.** The only mention of sound is the footnote on Poisson (p. 334). The authors do not name Laplace's theorem (1816).
+4. *"The numbers in Laplace's account (28.40 L, 766.5 mm, 12.5 degrees, 13.81 mm, 3.611 mm, 'la meilleure de soixante')"* **are the numbers of this print** (checked on pp. 331 to 332). Differences: the print gives "soixante observations" and "le résultat de soixante observations"; Laplace writes "la meilleure de soixante expériences de ce genre qu'ils ont faites, en est le résultat moyen" (1823, p. 124). The print says the experiment is "la meilleure" and "le résultat de soixante observations"; the word "moyen" is Laplace's.
+5. *"A check of the ratio from the authors' own temperature rise."* **Yes, consistent:** from their own numbers, 1 + (ΔT/T)/(ΔV/V) = 1 + (1.3212/279.17)/(0.37789/28.2662) = 1.3541, the same as Laplace's 1.354 (`clement.py`). The two routes use the same data, so this is a consistency check of the arithmetic, not an independent result.
+
+## 4.6 Ledger rows
+
+### L-S11-17
+- claim: the paper of Desormes and Clément has the title "Détermination expérimentale du Zéro absolu de la chaleur et du calorique spécifique des Gaz", was printed in the Journal de physique, tome LXXXIX, in the November 1819 cahier (first part, pp. 321 to 346) and in the December 1819 cahier (second part, from p. 427), and states that the memoir was presented to the Institut in September 1812 for the contest on the specific heats, where it was not crowned.
+- class: date | content of a paper
+- source: Journal de physique, tome LXXXIX, pp. 321 to 322, 346, 428, 429 (IMG for the title, the Nota and p. 429).
+- type: D
+- quote: "La doctrine que nous allons tenter d'établir a été soumise au jugement de l'Institut de France au mois de septembre 1812, à l'occasion du concours ouvert sur la question des chaleurs spécifiques." ... "Cependant notre travail n'obtint pas le suffrage de l'Institut." / "Nota. Ici se termine le Mémoire présenté à l'Institut en 1812."
+- translation: translation by the agent: The doctrine that we are going to try to establish was submitted to the judgement of the Institut de France in September 1812, on the occasion of the contest opened on the question of the specific heats. ... Yet our work did not obtain the vote of the Institut. / Note. Here ends the memoir presented to the Institut in 1812.
+- edition opened: BHL scan of the Journal de physique, tome LXXXIX.
+- note: Laplace cites it as "consignée dans le Journal de Physique du mois de novembre 1819" (1823, p. 123): same cahier. The balloon experiment is on pp. 330 to 332.
+
+### L-S11-18
+- claim: the balloon experiment as printed by its authors: balloon 28.40 litres; temperature 12.5 degrees; barometer 766.5 mm; depression 13.81 mm (first epoch); pressure inside 752.69 mm; opening short ("moins de 2/5 de seconde", "environ 2/5 de seconde" for the vacuum to fill); rise back to 3.611 mm below the outside (second epoch); result of sixty observations; aim: the absolute caloric of space.
+- class: content of a paper
+- source: pp. 330 to 332 (idx 339 to 341), Nov. 1819.
+- type: D
+- quote: see the page map (pp. 330 to 332).
+- translation: translation by the agent: see the page map.
+- edition opened: IMG.
+- note: checks (`clement.py`): 766.5 - 13.81 = 752.69 ok; 28.4 x 752.69/766.5 = 27.888 ok (the next line prints 27,880 and 0,52: 28.4 - 27.888 = 0.512: FLAG internal); 28.4 x 762.89/766.5 = 28.266 (printed 28.26: truncated); air that entered 0.3779 (printed 0.377: ok); excess temperature 1.3214 (printed 1.3212: ok); 28.40/0.377 = 75.3 (printed 75); 1.3212 x 75 = 99.09 (printed 99). **Not resolved: the fraction "2/5" (numerator at zoom 40 reads 2; low resolution).** The experiment is described by the authors as the best of sixty observations; the sixty are not given.
+
+### L-S11-19
+- claim: the paper's conclusion from the experiment is a heat of space of 99 degrees raw, corrected to "113°,62 ou 114°", and an absolute zero at 267.5 degrees (first method) or 266.66 degrees (second method) below the melting of ice; it gives no ratio of specific heats.
+- class: content of a paper
+- source: pp. 332 to 334, 344 to 346 (idx 341 to 343, 353 to 355), Nov. 1819.
+- type: D
+- quote: "le zéro absolu de la température se trouve à 266°,66 au-dessous de la glace fondante." (p. 346)
+- translation: translation by the agent: the absolute zero of temperature is found at 266.66 degrees below melting ice.
+- edition opened: IMG.
+- note: **FLAGS (script `clement.py`): 99 + 99/8 = 111.375, printed 110.4; the mean 113.62 matches neither 113.33 nor 113.81; p. 344 uses 112 degrees, p. 334 113.62 or 114, p. 346 114.** The 1/266.66 coefficient is the same as Laplace's 0,00375 (= 1/266.67). The search of the OCR text of pp. 321 to 346 and 427 to 452 for "1,35", "rapport des" and "vitesse du son" finds only the Poisson footnote.
+
+### L-S11-20
+- claim: the only mention of sound in the first part is a footnote on p. 334: Poisson's memoir on the speed of sound says that a compression of 1/116 raises the temperature of air by 1 degree; the authors note that the entire loss of space would then give 116 degrees, near their own result.
+- class: content of a paper | claim of priority (the authors place their result next to Poisson's)
+- source: p. 334 (idx 343), footnote 1.
+- type: D
+- quote: "On lit dans le mémoire de M. Poisson sur la vitesse du son, que 1/116 de compression dans l'air, doit élever sa température de 1°."
+- translation: translation by the agent: See the page map.
+- edition opened: IMG.
+- note: it is not independent of Laplace's heat idea: it shows that by 1819 Poisson's memoir on sound (no year printed) already gave a heating number for the compression of air. The year of Poisson's memoir is not in this print.
+
+### L-S11-21
+- claim: the number 1,354 for the ratio of the specific heats of air, which Laplace presents as the result of the experiment of Desormes and Clément, is Laplace's calculation; the authors of the 1819 paper did not compute it.
+- class: content of a paper | claim of priority
+- source: compare Mécanique céleste, tome V, livre XII, pp. 123 to 125 (source 3) with Journal de physique, tome LXXXIX, pp. 330 to 346 (this source).
+- type: D
+- quote: (Laplace, 1823, p. 125) "Le rapport des deux chaleurs spécifiques de l'air est donc, suivant cette expérience, égal à 1,354."
+- translation: translation by the agent: The ratio of the two specific heats of air is therefore, by this experiment, equal to 1.354.
+- edition opened: IMG for both.
+- note: both prints give the same raw numbers (28.40, 766.5, 12.5, 13.81, 3.611, "soixante"). The 1819 print has no "1,35". The cross-check by the authors' own temperature rise gives 1.3541.
+
+## 4.7 Not found / not read in source 4
+
+- The second part (pp. 427 to 452): read only p. 428 to 429 (IMG) and OCR searches. The objection by the "savant" (named only by friendship in the text on p. 428) is Gay-Lussac's experiment (p. 434, OCR).
+- Poisson's memoir "sur la vitesse du son": not read; its year is not in the print. (Search for it in source 5 if time allows.)
+- The experimental dates of the balloon experiment: not printed.
+- The numerator of "2/5 de seconde": low resolution of the scan.
+
+# SOURCE 5. The speed of sound as measured: (a) Cassini de Thury, "Sur la propagation du son", Mémoires de l'Académie royale des sciences for 1738 (printed 1740); (b) Arago for the Bureau des longitudes, Annales de chimie et de physique, tome 20 (1822), pp. 210 to 222; (c) Laplace's "Note sur la vitesse du son", same tome, pp. 266 to 268
+
+Script: `code/ch11/step6-checks/sound/speeds1822.py` (prints PASS; every number below that carries "agent" was made by this script).
+
+## 5.1 Items opened (the task said: test which of three ids holds 1738)
+
+| Item | Metadata | Result of the test |
+|---|---|---|
+| IA `histoiredelacad02alemgoog` | year 1738 (Google scan, Harvard) | OCR 675,164 characters. 0 hits for "vitesse du son", "Montlhery", "toises par seconde", also with long-s spellings. The memoir is not in the OCR. Not opened by image. |
+| IA `histoiredelacad13acad` | year 1739 (BHL, licence CC BY-NC 3.0 in the metadata) | 14 hits for "du son" with long-s spelling; 0 for the other words. Not read. |
+| IA `histoiredelacad00bovigoog` | year 1740 | 6 hits for "Montlhery" or "Montmartre", 1 for "toises par". Not read (it is not the volume of the title page for 1738). |
+| **IA `histoiredelacad17acad`** (found by an archive.org search; not in the task list) | metadata year 1740; Google scan, Harvard, "NOT_IN_COPYRIGHT" | **Holds the volume "Année M. DCCXXXVIII".** Used. PDF 544 pages. **Leaf rule (tested): PDF index (0-based) = printed page + 127** (p. 135 = index 262; p. 141 = index 268). |
+
+## 5.2 (a) The 1738 memoir
+
+- **Place and author line.** Table of the volume (OCR): "Sur la Propagation du Son. Par M. Cassini de Thury. 128". Running head of the memoir: "Mémoires de l'Académie royale", title "SUR LA PROPAGATION DU SON. Par M. Cassini de Thury". The memoir is signed by one author. Its first page says the Académie "nous a fait l'honneur de nous charger avec M. Maraldi, l'Abbé de la [Caille]" (the name is cut at the end of the OCR line; the rest of the sentence is not read by image). So the task's list "Cassini de Thury, Maraldi and La Caille" is the commission; the print carries one author line. The reading date of the memoir is not printed on the pages read (the preceding memoir ends "le 16 Avril 1738"; that is the date of another memoir).
+- **The Histoire (the unsigned summary, Histoire 1738, p. 1 of that part, OCR).** "Il y a déja long-temps que l'Académie avoit déterminé par des expériences, que la vitesse du Son est de 180 Toises par Seconde; mais d'autres Compagnies ou des Sçavants particuliers ayant trouvé aussi par des expériences, que cette vitesse étoit un peu trop grande, l'Académie ... se résolut volontiers à recommencer de nouveau tout ce travail." The memoir (p. 129, OCR) repeats "180 toises ou 1080 pieds de Roi" (observations of the Académie "rapportées par M. du Hamel"). Translation by the agent: the Académie had fixed 180 toises per second long before; other bodies found less; the Académie decided to repeat the work.
+- **Method (OCR, pp. 129 to 131).** Light and sound leave a firearm at one instant; the light is taken as instant; the delay of the sound is the time. Cannon at Montmartre (the pyramid) and at Montlhery (Mont-lehery), a "Boîte" (small mortar) at the Observatoire; observers at Montlhery, Lay, Fontenay-aux-Roses, Dammartin and the Observatoire. Distances in toises (OCR, not read by image): Observatoire to Montlhery 11756; Montlhery to Montmartre 14636; Montmartre to Dammartin 16079 (the last one by image on p. 141). Reciprocal shots (each place fires and hears the other) are the method that the memoir says removes the effect of the wind: "la même cause qui l'accelere dans un sens, le retarde dans l'autre" (OCR, p. 137 area; the words are the agent's reading of the OCR line "la mème caufe qui l'accelere").
+- **Dates of the experiments (the memoir; weekdays by Python).** 13 March 1738 (Thursday; wind north; heard at Montlhery after about 1 min 22 s); **14 March 1738 (Friday), reciprocal between the Observatoire and Montlhery, "1' 8" dans l'espace de 11756 toises, ce qui est à raison de 173 toises par seconde"** (OCR); 16 March (Sunday; "Le sur-lendemain 16 Mars"); 19 March (Wednesday; wind south); 20 March (Thursday, at Lay); 21 March (Friday, evening, calm after rain); 24 March (Monday); 25 March (Tuesday).
+- **The result as printed (IMG, p. 135).** "Prenant donc un milieu entre le résultat de toutes les observations que nous venons de rapporter, on aura la vitesse du Son de 173 toises ou 1038 pieds de Roy par seconde lorsque le temps est calme, ou lorsque le vent est dans une direction transversale à l'égard de celle du lieu où le Son est produit, à celui d'où on l'entend." (1038 pieds = 173 toises x 6: exact.)
+- **The comparison with Newton's number (IMG, pp. 135 to 136).** "Suivant les observations faites en Angleterre par M. Derham, la vitesse du Son a été déterminée de 1142 pieds Anglois dans une seconde, conforme à celle qui avoit été déterminée par MM. Flamsteed & Halley, & que M. Newton a déduit de ses Principes dans sa seconde Edition ... où il ne l'avoit supposée que de 968 pieds." The memoir converts English feet to pieds de roi with the ratio 864 to 811 (it says Picard had used 144 to 135) and gets "1072 pieds en une seconde ... encore plus grande de 34 pieds que celle qui résulte de nos observations". Check: 1142 x 811/864 = 1071.9; 1072 - 1038 = 34. PASS.
+- **Temperature and pressure (IMG, p. 141).** "celle du Thermometre a toujours été entre le 4 & le 6.me degré au dessus de la congélation. A l'égard du Barometre, sa plus grande variation a été observée de 8 lign. 3/4, le Mercure étant le 16 Mars à la hauteur de 27 pouc. 11 lign. & le 21 du même mois à celle de 27 pouc. 2 lign. 1/4; & cependant ... la vitesse du Son a été trouvée de la même quantité." The scale of the thermometer is not named on the pages read. (The Académie's instrument was usually Réaumur's; the memoir does not say so on these pages: not tested.)
+- **The Dammartin line (IMG, p. 141).** Pyramid of Montmartre to the bell tower of Dammartin, 16079 toises: "ne seroit que de 170 toises par seconde, au lieu qu'elle a été dans le même temps de 176 toises 1/2 dans l'intervalle entre Mont-lehery & Montmartre, ce qui vient de la direction du vent". The mean: "173 toises 1/4 à peu-près de même qu'on l'avoit trouvée par un temps calme".
+- **The conclusions (OCR, p. 142).** First: the speed in calm weather is 173 toises per second, nearly the same when the wind is perpendicular. Then: strong and weak sounds travel at the same speed (a half-pound charge at Montmartre was heard at Montlhery at the same delay as the cannon); the weight of the air (barometer) makes no sensible difference. The Histoire adds (OCR): "Il n'a pas paru que le chaud, ni le froid, ni le beau temps ou la pluye, ni les différentes pesanteurs de l'Air, influassent en rien sur le Son." So the 1738 print states that **heat and cold did not change the speed** (an observation made over a thermometer range of 4 to 6 degrees; the range is narrow).
+- **The error the Histoire allows.** The time is uncertain by half a second; in one experiment 170 half-seconds, so half a second is 1/170 of the time and gives "à peu-près 1 Toise" of error on 173.
+- **Theory in the memoir (OCR search of pp. 128 to 143).** No formula. "Newton" occurs once (the p. 135 sentence above). The word "ressort" (spring) occurs 3 times, in one passage near the end (OCR): the cause is left open, "soit que la propagation du Son se fasse par le ressort de l'air, soit par la communication d'une matière propre à le transmettre", and a spring is used as an image. No "élasticité", "chaleur" or "froid" in the memoir text (the word "Thermometre" occurs for the readings: on 19 March at 10 h "le Thermometre étoit à 6° au dessus de la congélation"). Translation by the agent: whether sound travels by the spring of the air or by a matter of its own. The passage is not read by image.
+
+## 5.3 (b) The Bureau des longitudes, 21 and 22 June 1822
+
+- **Head (IMG; the task asked: who made the experiments).** The paper is by **Arago** ("moi" in the commission list). Title as printed: "Résultats des expériences faites par ordre du Bureau des Longitudes, pour la détermination de la vitesse du son dans l'atmosphère", Annales de chimie et de physique, tome 20, pp. 210 to 222 (index: XX, 210). Leaf = page + 2 (tested on p. 219 = leaf 221). **The month of the cahier is not printed on the pages read.** Laplace's note (p. 267) says that Arago has "just published" the result "dans le volume du mois précédent", so the paper is in the cahier before the one with p. 266; the month is an inference (June 1822, because the experiments were on 21 and 22 June and the next cahier would be July): **mark: inference, not read.**
+- **Why and by whom (IMG, p. 211; OCR for the paragraph).** The earlier method is "indiquée par les académiciens de Paris dans les célèbres expériences de 1738; mais malheureusement il n'y a dans leur Mémoire que deux observations véritablement réciproques". "Le Bureau des Longitudes, **sur la proposition de M. de Laplace**, décida ... que les expériences seraient répétées par une Commission prise dans son sein, et composée de MM. de Prony, Bouvard, Mathieu et moi." Joined by Humboldt and "M. Gay-Lussac, dont les expériences récentes sur la chaleur spécifique de l'air ont servi de base à la nouvelle détermination théorique de la vitesse du son que M. de Laplace a obtenue, et qui consiste à multiplier la formule newtonienne par la racine carrée du rapport de la chaleur spécifique de l'air sous une pression constante, à cette chaleur spécifique sous un volume constant". The Maréchal duc de Raguse (Marmont) obtained the permissions and "deux pièces de six" with gunners of the Garde royale. Laplace's son (lieutenant-colonel, artillery of the Garde) watched the making of the 2 and 3 pound cartridges.
+- **Days and places.** "Nos premières épreuves ... eurent lieu le 21 juin dernier" (table: "vendredi 21 juin 1822"; Python: Friday). Stations: Montlhery (Humboldt, Gay-Lussac, Bouvard; Laplace fils) and Villejuif (Ville-Juif). Second day: 22 June 1822, Saturday. Reciprocal shots, 5 minutes apart ("intervalles de 5'"; OCR, p. 220).
+- **The speed of 21 June (IMG, p. 219).** 9549.6 toises (the distance as printed) divided by 54.6 s = **174.90 toises per second** "durant l'expérience du 21". Check: 9549.6 / 54.6 = 174.901. PASS.
+- **The reduction (IMG, p. 221).** "La correction de température pour chaque degré du thermomètre centigrade est de 0 toise 321. Nous déduirons de là, qu'à +10° la vitesse du son doit être 173,01 toises = 337,2 mètres." The conversion toise to metre is **given by the print** ("= 337,2 mètres"); the factor 1.949036 m per toise is the agent's division (173.01 x 1.949036 = 337.203). **The temperature of the 21 June run is not on the pages that I read by image:** the agent finds it by solving 174.90 - 0.321 (T - 10) = 173.01, T = 15.89 degrees, which agrees with the 15.9 that Laplace 1823 and Poisson 1823 print (so the reduction is consistent; the temperature itself is not read here).
+- **The speed at 0 degrees: not printed on the pages read.** Agent's conversion (linear, with the printed 0.321 toise per degree): 173.01 - 10 x 0.321 = 169.80 toises = 330.94 m/s (1.949036 m per toise). **Not a printed number.** The task's usual statement (members' figure at 0 degrees) is in BRIEF-common.md decision 10; not tested against a printed 0-degree line, because no such line is in the pages read.
+- **The error the paper allows (IMG, p. 221).** "Il ne paraît donc pas ... qu'on doive fixer à plus de 1/2 toise ou 1 mètre l'erreur dont notre résultat définitif peut être affecté."
+- **1738 against 1822 (IMG, p. 221).** "Les deux seuls coups réciproques ... observés par les académiciens de Paris, les 14 et 16 mars 1738, donnent pour vitesse moyenne **172 toises 56**. La température (nous ne pouvons la connaître qu'à 1° près) devait être d'environ +6° centigr. Réduisant comme tout-à-l'heure à +10°, nous trouverons pour vitesse 173,84; ce nombre, comme on voit, surpasse notre détermination de 83/100 de toise." Check: 172.56 + 4 x 0.321 = 173.844; 173.84 - 173.01 = 0.83. PASS. **Finding:** the number 172.56 is **Arago's**, not the memoir's (the memoir ends with 173). The agent reproduces it: the mean of 11756/68 = 172.88 (14 March) and 172 toises 1.5 pieds = 172.25 (16 March; the OCR reads "172 toises 1 pied +", "+" taken as one half) is 172.566. **Plausible, not proven** (OCR numbers, one half-foot reading). The "+6 degrees" is also Arago's estimate; the memoir says 4 to 6 degrees above freezing.
+- **22 June (OCR, pp. 221 to 222).** One observation at Montlhery by Gay-Lussac and Bouvard: the sound from Villejuif arrived in 54.3 s; the speed is higher than the day before by a fraction that the OCR does not give ("de ... plus forte que la veille"). The hygrometer had moved "beaucoup à l'humidité" and the temperature had risen by 2 degrees; "ces deux causes ... n'expliquent qu'une partie de la différence. Le reste dépend peut-être d'une variation que l'humidité apporte dans ce rapport des deux chaleurs spécifiques de l'air par la racine carrée duquel la formule newtonienne doit être multipliée; il est encore possible, d'après une conjecture de M. de Laplace, que les ondulations de l'air qui constituent le son ... déterminent une précipitation de vapeur et conséquemment un dégagement de calorique." The paper says it will not explain today the difference in loudness between the two directions.
+
+## 5.4 (c) Laplace's note of 1822 (cross-check; the full reading is in `ch11-theory.md`)
+
+I read pp. 266 to 268 by image (leaves 268 to 270; leaf = page + 2). It restates the theorem (multiply Newton's speed by the root of the ratio c_P/c_V), gives Newton's value at 0 degrees **279.331 m** (g = 9.80875; Borda, Biot and Arago's 10466.82), reduces it to 16 degrees with 0.00375 (Gay-Lussac): **287.59 m**, which "diffère de 53m,3" from "la nouvelle expérience que M. Arago vient de publier dans le volume du mois précédent". Then "Quatre de ces expériences faites sous la pression atmosphérique 757 mill., et que ces savans physiciens ont bien voulu me communiquer, m'ont donné pour ce rapport 1,3748. Les résultats extrêmes ne diffèrent pas de ce résultat moyen, d'un cent trente-sixième de sa valeur." Then 287.59 x root(1.3748) = 337.202; humidity correction 0.574 (OCR p. 268: "toutes les expériences de MM. Biot, Arago, Gay-Lussac et Welter ayant été faites sur un air privé d'humidité"); sum 337.776; against 340.9 observed: 3.1 m. All PASS in `speeds1822.py` (the image reads 287.59; the OCR reads 287.89). **No Newton-isothermal or adiabatic word.** The speed measured by the Bureau and the "four experiments" are both 1822 prints; the book of April 1823 (source 3) prints 337.144, 0.571, 337.715 and 3.174: a slight recomputation, with 1,3748 kept as the ratio.
+
+## 5.5 Ledger rows
+
+### L-S11-22
+- claim: the Académie's 1738 measurement of the speed of sound in air gave 173 toises (1038 pieds de roi) per second in calm weather, at a thermometer reading of 4 to 6 degrees above freezing, and the memoir says that heat, cold and barometer did not change the speed.
+- class: measurement | content of a paper
+- source: Mémoires de l'Académie royale des sciences, année 1738 (printed 1740), Cassini de Thury, "Sur la propagation du son", pp. 128 to 143; IA `histoiredelacad17acad`, index = page + 127; pp. 135 and 141 by IMG, p. 142 by OCR.
+- type: D
+- quote: (p. 135) "on aura la vitesse du Son de 173 toises ou 1038 pieds de Roy par seconde lorsque le temps est calme"; (p. 141) "celle du Thermometre a toujours été entre le 4 & le 6.me degré au dessus de la congélation".
+- translation: translation by the agent: one takes the mean of all the observations; the speed of sound is 173 toises or 1038 royal feet per second when the weather is calm; the thermometer was always between the 4th and the 6th degree above freezing.
+- edition opened: IMG (pp. 135, 141), OCR (rest).
+- note: scale of the thermometer not named on the pages read. 173 toises x 1.949036 m = 337.18 m (agent's conversion; this is the number that Laplace 1816 uses, source 2).
+
+### L-S11-23
+- claim: the Bureau des longitudes repeated the measurement on 21 and 22 June 1822, with Arago as author of the report; result 174.90 toises per second on 21 June, reduced to 173.01 toises = 337.2 m at +10 degrees, error at most 1/2 toise or 1 m.
+- class: measurement | act (a commission)
+- source: Annales de chimie et de physique, tome 20 (1822), pp. 210 to 222; IA `s3id13207880`, leaf = page + 2; pp. 219 and 221 by IMG.
+- type: D
+- quote: (p. 221) "Nous déduirons de là, qu'à +10° la vitesse du son doit être 173,01 toises = 337,2 mètres."
+- translation: translation by the agent: we conclude from this that at +10 degrees the speed of sound must be 173.01 toises = 337.2 metres.
+- edition opened: IMG.
+- note: 174.90 / 173.01 / 337.2 checked by `speeds1822.py` (PASS). Temperature of the run recovered by the agent: 15.89 degrees (agrees with Laplace's 15.9).
+
+### L-S11-24
+- claim: the Bureau's commission was proposed by Laplace; Gay-Lussac was joined to it because his experiments on the specific heat of air "ont servi de base" to Laplace's new theoretical determination; the report says this in 1822.
+- class: act | attribution (a statement in the report, by Arago)
+- source: same paper, p. 211 (IMG for the page, OCR for the words).
+- type: D
+- quote: "sur la proposition de M. de Laplace" and "M. Gay-Lussac, dont les expériences récentes sur la chaleur spécifique de l'air ont servi de base à la nouvelle détermination théorique de la vitesse du son que M. de Laplace a obtenue".
+- translation: translation by the agent: on the proposal of Mr de Laplace; Mr Gay-Lussac, whose recent experiments on the specific heat of air served as the base of the new theoretical determination of the speed of sound that Mr de Laplace has obtained.
+- edition opened: IMG and OCR.
+- note: the report names Gay-Lussac only, not Welter. Laplace's note of the same year (p. 267) names both and says that the experiments are in progress.
+
+### L-S11-25
+- claim: the value "172.56 toises at about +6 degrees" for the 1738 observations is Arago's own figure; the 1738 memoir ends with 173 toises.
+- class: measurement | attribution
+- source: Arago 1822 p. 221 (IMG) against Cassini de Thury 1738 pp. 135 and 142.
+- type: D (the agent's reproduction is marked "plausible, not proven")
+- quote: (Arago, p. 221) "donnent pour vitesse moyenne 172 toises 56. La température ... devait être d'environ +6° centigr."
+- translation: translation by the agent: give for the mean speed 172.56 toises; the temperature ... must have been about +6 degrees centigrade.
+- edition opened: IMG (Arago), IMG and OCR (1738).
+- note: the agent's reproduction (172.566) uses two OCR numbers; flag. The 1738 memoir says 4 to 6 degrees above freezing; Laplace 1816 says 6 degrees; Laplace 1823 uses 7.5 (see the FLAG in part 3).
+
+## 5.6 Not found / not read in source 5
+
+- The memoir's pages 129 to 134, 136 to 140 and 142 to 143: read by OCR only (p. 135 and 141 by image). The 13 March numbers and the 16 March "172 toises 1 pied" line are OCR readings.
+- The OCR of `histoiredelacad02alemgoog` has no sound memoir. This item is a Google scan with metadata year 1738: not opened by image, so I do not say what it holds.
+- The month of the cahier of Arago's paper (inference only).
+- The 0-degree speed that the Bureau's members state: no printed line on pp. 210 to 222 (read by image: 219 to 222; the others by OCR).
+- The 22 June fraction ("de ... plus forte"): damaged OCR; image not read at that line.
+- The Maraldi and La Caille names are not on the pages read except the cut sentence on p. 129.
+
+# SOURCE 6. Gay-Lussac and Welter: is there a print by either man that gives the ratio 1,3748, 1,3750 or 1,37244, with the method? And what do the prints say of Welter?
+
+## 6.1 What I searched (OCR with a regular expression; every hit read in context)
+
+Patterns: `Wel\s?ter`; `rapport\s+des\s+(deux\s+)?chaleurs`; `vitesse\s+du\s+son`; `1\s*,\s*37[45]`; for the "chaleur spécifique des gaz" family: `chaleur\s+sp[ée]cifique\s+des\s+gaz|chaleurs?\s+sp[ée]cifiques?\s+de\s+l.air`. The OCR has no form feeds, so a hit gives an offset, not a page; the pages below come from the page numbers printed in the OCR text, or from the images that I opened (marked IMG).
+
+| Tome (year) | IA id | Searched | "Welter" hits | Ratio hits (1,3748 / 1,3750 / "rapport des chaleurs") |
+|---|---|---|---|---|
+| 1 (1816) | `s3id11852300` | yes | 3 (a "tube de Welter", a substance "amer de Welter") | 0 |
+| 2 (1816) | not found (`s3id13207670` gives no file) | **no** | - | - |
+| 3 (1816) | `s3id13207680` | yes | 0 | 1 hit "rapport des chaleurs" (Laplace's note, source 2) |
+| 4, 5, 7, 8, 9, 11, 12, 14, 18, 21 (1817 to 1822) | `s3id13207750`, `...690`, `...740`, `...760`, `...770`, `...790`, `...800`, `...820`, `...860`, `...890` | yes | 0 or 1 (tome 7: the index line for Welter's chlorine paper) | 0 (tome 8: "1,374" is a refractive index of the eye; no ratio) |
+| 6, 15 | not found (`...700`, `...830` give no file) | **no** | - | - |
+| 10 (1819) | `s3id13207780` | yes | 5 | 0 |
+| 13 (1820) | `s3id13207810` | yes | 1 (index line) | 0 |
+| 16, 17 (1821) | `...840`, `...850` | yes | 2 and 2 (other authors on chlorine) | tome 17: "1,375" inside a vapour computation (not the ratio) |
+| 19 (1822) | `s3id13207870` | yes | 3 | 0 |
+| **20 (1822)** | `s3id13207880` | yes | 2 | **2 "rapport des chaleurs" (Arago p. 222; Laplace p. 267) and 1,3748 on p. 268** |
+| 22 (1823) | `s3id13207900` | yes | 1 (Savary, magnetism) | 0 |
+| 23 (1823) | `s3id13207910` | yes | 2 | 1 "rapport des chaleurs" (Poisson); no 1,3748, no 1,3750 |
+| 24, 25 (1823, 1824) | `...920`, `...930` | yes | 0 | 0 |
+| Index, tomes I to XXX (1831) | `s3id13207990` | yes | Welter: VII 383 (chlorine and lime) and X (sulphur acid) only | sound: III 162, 238; VII 93 (Bauza); XX 210; XX 266; XXIII 5, 7; XXIII 313 |
+
+- **Not searched:** the Connaissance des tems for 1825, the Bulletin des sciences, tomes 2, 6, 15 of the Annales (no usable id found by the same id pattern and by an archive.org title search for Volume 2, 6 and 15), and any year after 1824. The reason is cost and the missing ids. **Result for these: not reached.**
+- The index line "XXIII 313 (Nouvelles expériences sur le [Son])" is a sub-entry of the heading "Son" next to "Vibration moléculaire des corps". It is not an entry on the speed of sound. Not read by image.
+
+## 6.2 Result: no print by Gay-Lussac or Welter gives the ratio
+
+**In the 22 volumes of the Annales that I could search (tomes 1, 3 to 5, 7 to 14, 16 to 25), there is no paper by Gay-Lussac or by Welter that gives the ratio 1,3748, 1,3750 or 1,37244 or the method of the experiments.** The three numbers appear only in Laplace's prints:
+
+1. **1,3748: Laplace, Annales tome 20 (1822), p. 268 (IMG), first print.** "Quatre de ces expériences faites sous la pression atmosphérique 757 mill., et que ces savans physiciens ont bien voulu me communiquer, m'ont donné pour ce rapport 1,3748. Les résultats extrêmes ne diffèrent pas de ce résultat moyen, d'un cent trente-sixième de sa valeur." So 1,3748 is **a mean of four experiments** that Laplace received, and the print is by Laplace.
+2. **1,37244, 1,3750 and 1,3748 again: Laplace, Mécanique céleste tome V, livre XII, April 1823 (source 3, pp. 97, 126, 127).** The one experiment "sent" by the two men (1,37244) and the later statements are in Laplace's text.
+3. **A third-party statement of 1823 (IMG, below): the experiments are "non encore publiées".**
+
+### 6.2.1 The statement "non encore publiées" (Poisson, Annales tome 23, p. 10, footnote; IMG, leaf 14, leaf = page + 4)
+
+Footnote to the comparison of the Bureau's 340.89 m/s with Poisson's calculated 331.97 m/s: "(*) M. Laplace a réduit cette différence des deux vitesses à moitié, en calculant la valeur de k, d'après des expériences de MM. Gay-Lussac et Welter **non encore publiées**." (The OCR reads "Weber"; the image reads "Welter".) Translation by the agent: Mr Laplace has reduced this difference of the two speeds to a half, by calculating the value of k from experiments of Gay-Lussac and Welter not yet published. The page also prints P = 0.7665, P - P' = 0.01381, P - P'' = 0.00361 (the data of Clément and Desormes), "k = 1,3492", theta = 12.5 degrees, g = 9.8087, "a = 331,97", the Bureau's "340,89 à la température de 15,9, et l'hygromètre à cheveu marquant 72", an expected excess of 2.69 and an actual excess of 8.92, "ainsi la vitesse calculée est trop petite de 6,23". Checks: 340.89 - 331.97 = 8.92; 8.92 - 2.69 = 6.23; sqrt(1.3492 x 8327.66 x 9.8087) = 331.975. PASS (`speeds1822.py`). "Reduced to a half": 6.23 / 2 = 3.1, and Laplace's April 1823 gap is 3.174, his 1822 gap 3.1: the sentence fits. The month of the cahier of tome 23 p. 10 is not printed on the page. The theory task covers this memoir: see `ch11-theory.md`, part 5.
+
+### 6.2.2 The Institut note on the heat of gases (Annales tome 19, April 1822, pp. 436 to 437; OCR)
+
+Under the title "Sur la Dilatation de l'air", dated "Institut, 29 avril 1822" (Monday, Python): "MM. Welter et Gay-Lussac s'occupent de recherches sur la chaleur dégagée par les gaz, lorsqu'on fait varier leur volume sous des pressions très-différentes. Ils ont déjà obtenu plusieurs résultats, qu'ils se proposent de soumettre à l'Académie lorsque leur travail sera plus complet et plus digne de son attention; mais, en attendant, ils ont cru devoir lui communiquer un fait qui leur paraît très-singulier." The fact: "L'air qui s'échappe d'un vase en soufflant par une ouverture, sous une pression quelconque, ne change pas de température, quoiqu'il se dilate en sortant du vase." This is an editors' report of a communication to the Académie, in the third person. Tome 20 (OCR) says that "M. Gay-Lussac communique à l'Académie la Note relative au froid produit par la dilatation de l'air, qui a été insérée dans le Cahier d'avril." **The ratio of the specific heats is not in it.** The note says the two men keep their other results for a later memoir. So in April 1822 the experiments are in progress; in June or July 1822 Laplace prints a mean of four; in April 1823 Poisson says that they are not yet published. No later print of the memoir is in the volumes searched.
+
+### 6.2.3 What the prints say of the experiments, in order of date
+
+| Date | Print | What it says |
+|---|---|---|
+| 29 April 1822 | Annales tome 19, pp. 436 to 437 (OCR) | Welter and Gay-Lussac "s'occupent de recherches" on the heat released by gases; results to be submitted later; one fact reported (no change of temperature of air blowing out). No ratio. |
+| mid 1822 | Annales tome 20, p. 211 (Arago, IMG) | Gay-Lussac's "expériences récentes sur la chaleur spécifique de l'air ont servi de base" to Laplace's new determination. Gay-Lussac only. |
+| mid 1822 | Annales tome 20, pp. 267 to 268 (Laplace, IMG) | "des expériences intéressantes que MM. Gay-Lussac et Welter font dans ce moment sur la compression d[es gaz]" (the line is partly OCR); four of them communicated; mean 1,3748 at 757 mm; extremes within 1/136 of the mean; all the experiments of Biot, Arago, Gay-Lussac and Welter were made on dry air (OCR p. 268). |
+| April 1823 | Mécanique céleste tome V, livre XII (source 3) | 1,37244 (one experiment "sent"); 1,3750 (p. 97) and 1,3748 (p. 127) with different ranges (flag in part 3). |
+| 1823 | Annales tome 23, p. 10 (Poisson, IMG) | "expériences ... non encore publiées". |
+
+## 6.3 What the prints say of Welter (the OCR hits and the images that I opened; the life is in task `lives`)
+
+- **Name as printed:** "M. Welter" (tome 10, tome 16, tome 17, tome 20, tome 23), "J. J. Welter" (index of tome 7: "Sur la Combinaison du chlore avec la chaux; par J. J. Welter. 383"; and a signature "J. J. Welter." at the end of a note in tome 19 around p. 426, OCR: a note that offers "un essai de rapprochemens qui pourraient peut-être attirer l'attention des physiciens"; its subject is not read). First name: **not printed in the hits** (initials only).
+- **Post (tome 10, p. 312 area, OCR, footnote 1 of the paper "Sur un acide nouveau formé par le soufre et l'oxigène, par MM. Welter et Gay-Lussac"):** "dans le temps que M. Welter dirigeait une manufacture de blanchiment, il essayait avec l'acide sulfureux l'oxide d[e ...]" (OCR; the sentence is cut here). So the print says that Welter ran a bleaching works at the time of the discovery of the acid. No title (no "professeur", no "ingénieur") in the hits.
+- **Works named:** the chlorine and lime paper (Annales VII, 383; cited as "Ann. de Chim. et de Phys. VII. 383" in tome 10 and by another author in tome 17: "C'est, à ma connaissance du moins, M. Welter, qui le premier s'est occupé de l'analyse du chlorure de chaux"); the sulphur acid paper with Gay-Lussac (X); "Observations sur l'Essai des soudes et des sels de soude du commerce; par MM. Welter et Gay-Lussac" (index line of tome 13, p. 190 by the OCR); a "tube de Welter" (the safety tube; tome 1 and others); "l'amer de Welter" (a substance); the property of chlorine to decolour indigo (tome 16, a note by an unsigned author who thinks it is Thomson's); and the steel-ring experiment of "MM. Gay-Lussac et Welter" quoted by Savary (tome 22, OCR).
+- **No sentence names Welter as a member of the Institut, a professor, or an engineer in the hits.** The index of 1831 lists only the two papers under his name.
+
+## 6.4 Ledger rows
+
+### L-S11-26
+- claim: the ratio 1,3748 is the mean of four experiments of Gay-Lussac and Welter at 757 mm pressure, communicated to Laplace, and it is first printed by Laplace in the Annales (1822), not by the two experimenters.
+- class: attribution | content of a paper
+- source: Laplace, "Note sur la vitesse du son", Annales de chimie et de physique, tome 20 (1822), pp. 266 to 268; IA `s3id13207880`, leaf = page + 2; p. 268 by IMG.
+- type: D
+- quote: "Quatre de ces expériences faites sous la pression atmosphérique 757 mill., et que ces savans physiciens ont bien voulu me communiquer, m'ont donné pour ce rapport 1,3748."
+- translation: translation by the agent: four of these experiments, made at an atmospheric pressure of 757 mm, which these physicists kindly communicated to me, gave me for this ratio 1.3748.
+- edition opened: IMG.
+- note: answers the test (f). Compare source 3 for the 1823 wording. The theory task covers the same page: `ch11-theory.md`.
+
+### L-S11-27
+- claim: in 1823 the experiments of Gay-Lussac and Welter from which Laplace computed his k were "not yet published".
+- class: attribution | statement about a work
+- source: Poisson, "Sur la vitesse du son", Annales de chimie et de physique, tome 23 (1823), p. 10, footnote; IA `s3id13207910`, leaf = page + 4; leaf 14 by IMG.
+- type: D
+- quote: "M. Laplace a réduit cette différence des deux vitesses à moitié, en calculant la valeur de k, d'après des expériences de MM. Gay-Lussac et Welter non encore publiées."
+- translation: translation by the agent: Mr Laplace has reduced this difference of the two speeds to a half, by calculating the value of k from experiments of Gay-Lussac and Welter not yet published.
+- edition opened: IMG (the OCR reads "Weber").
+- note: the cahier month is not printed on the page. Poisson's own k = 1,3492 is from the data of Clément and Desormes.
+
+### L-S11-28
+- claim: in April 1822 Welter and Gay-Lussac told the Institut that they were working on the heat released by gases under varied pressures and that they would submit the results later; they reported only that air blowing out of a vessel keeps its temperature.
+- class: act | statement about work in progress
+- source: Annales de chimie et de physique, tome 19 (1822), pp. 436 to 437 ("Sur la Dilatation de l'air. Institut, 29 avril 1822"); IA `s3id13207870`; OCR (not opened by image).
+- type: D (OCR reading; page numbers from the OCR text)
+- quote: "MM. Welter et Gay-Lussac s'occupent de recherches sur la chaleur dégagée par les gaz, lorsqu'on fait varier leur volume sous des pressions très-différentes."
+- translation: translation by the agent: Welter and Gay-Lussac are working on researches on the heat released by gases when their volume is varied under very different pressures.
+- edition opened: OCR.
+- note: 29 April 1822 is a Monday (Python). The note is an editors' report in the third person.
+
+### L-S11-29
+- claim: no paper by Gay-Lussac or Welter in the searched volumes of the Annales (1816 to 1824) gives the ratio of the specific heats of air or the method of the experiments behind 1,3748, 1,3750 or 1,37244.
+- class: absence of a document (search result)
+- source: OCR searches of IA `s3id11852300`, `s3id13207680` to `s3id13207930` (not tomes 2, 6, 15) and of the index `s3id13207990`; patterns in section 6.1.
+- type: D (absence; the OCR can miss a hit)
+- quote: none.
+- translation: none.
+- edition opened: OCR.
+- note: the Connaissance des tems for 1825, the Bulletin des sciences and tomes 2, 6, 15 of the Annales were not searched.
+
+### L-S11-30
+- claim: Welter is named in the Annales as the author of the chlorine and lime paper (index: J. J. Welter, tome 7, p. 383) and as a co-author with Gay-Lussac of two papers; one footnote says that he ran a bleaching works when the sulphur acid was found.
+- class: identity of a person | content of a paper
+- source: Annales tome 7 index line (OCR); tome 10 (`s3id13207780`) title and footnote (OCR); tome 13 index line (OCR); Index of 1831 (`s3id13207990`).
+- type: D (OCR; not opened by image)
+- quote: (tome 10) "dans le temps que M. Welter dirigeait une manufacture de blanchiment".
+- translation: translation by the agent: at the time when Mr Welter was running a bleaching factory.
+- edition opened: OCR.
+- note: for the life, see task `lives` (`ch11-lives.md`); not copied here.
+
+## 6.5 Not found / not read in source 6
+
+- Any paper by Gay-Lussac or Welter with the ratio: **not found** (section 6.2).
+- The tome 19 note signed "J. J. Welter" (around p. 426): subject not read.
+- The cahier month of tome 23 p. 10 and of tome 20 pp. 210 and 266: not printed on the pages read.
+- Tomes 2, 6, 15; Connaissance des tems 1825; Bulletin des sciences: not searched.
+
+# SOURCE 7. The tests of the usual stories (a) to (f)
+
+Scripts: `stories_sound.py` (PASS) for the percentages and the differences; `speeds1822.py` (PASS) for the rest. Pages and rows are in parts 1 to 6.
+
+## 7.1 (a) "Newton's formula is isothermal and Laplace's is adiabatic"
+
+- **First document that tells it:** not found in the prints that I read (all are of 1687 to 1823; the story uses words that are not in them).
+- **Words printed.** Newton 1687 and 1726: "pulsus", "vis elastica", "densitas", "condensatio"; the premise is that the elastic force is proportional to the condensation; no sentence on temperature (source 1, section 1.2; 1726 p. 368 and p. 370). Laplace 1816, 1822, 1823: "chaleur libre / latente / absolue", "calorique", "formule Newtonienne", "loi de Mariote", "loi de MM. Dalton et Gay-Lussac" (source 2, source 3). Poisson 1823 and Arago 1822 add "chaleur spécifique", "rapport des deux chaleurs spécifiques". **Not printed in any page that I read: "isotherme", "isothermal", "adiabatique", "adiabatic", "gamma", "Cp", "Cv", "1,4".** (OCR test over the 38 texts in my scratch folder: "adiabat" 0 hits; "isotherm" 0 hits in the Mécanique céleste (EPFL), the Journal de physique tome 89, Annales tomes 3, 20 and 23, the Académie volume of 1738 and Newton 1726; "isotherm" has 66 hits in other Annales volumes, all of the kind "ligne isotherme zéro" (climate), the one I read being a mountain lake line; "gamma" has 1 hit, a geometry letter in Newton 1726.)
+- **Premise stated by Laplace (1823 p. 121):** "c + i" and the temperature "u" stay constant during one vibration, because a loss of heat "n'excède pas une tierce" in time. No number for the loss time.
+- **Verdict: the two words are later vocabulary. The premises are in the print: Newton's proportionality of force to density (printed); Laplace's constancy of the heat content during a vibration (printed, no number).** Newton's text does not say that the temperature is constant.
+
+## 7.2 (b) "Laplace gave the theorem in 1816 and the proof in 1823"
+
+- 1816, read 23 December 1816 (Monday; "Lu à l'Académie des Sciences le 23 décembre 1816"), Annales tome 3, pp. 238 to 241: the factor is stated, with the numbers 282.42, 345.35, 337.18 and the factor sqrt(3/2) (source 2).
+- 1821 (Annales tome 18): papers on the gas laws, not on the formula for sound (`ch11-theory.md`, part 4; I did not read them).
+- **1822, Annales tome 20, pp. 266 to 268 (IMG):** the theorem is restated in words ("Il faut multiplier cette vitesse par la racine carrée du rapport des deux chaleurs spécifiques de l'air"), with numbers (279.331 m, 287.59 m, 337.202 m, 1,3748); **no derivation on these pages**.
+- **1823 (April sheet), Mécanique céleste tome V, livre XII, chap. III, pp. 119 to 123:** the derivation is printed, and Laplace calls the 1816 theorem the one "que j'ai donné sans démonstration" (source 3). A script (SymPy) closes the steps 4 to 8; steps 3 and 5 rest on stated premises.
+- **Verdict: yes, the theorem is in 1816 and the first derivation that I found is in the sheet dated April 1823; the 1822 note restates the theorem without proof.** Whether the sheet was on sale before April 1823: not decided (the sheet date is a month, not a day).
+
+## 7.3 (c) "The correction is 18 per cent" or "about 20 per cent above Newton"
+
+The factor sqrt(1,4) = 1.1832 (+18.3 per cent) is a modern number: **1,4 is printed nowhere in the pages that I read.** The printed factors, computed (`stories_sound.py`): sqrt(3/2) = 1.2247 (+22.47 per cent; Laplace 1816); sqrt(1,4254) = 1.1939 (+19.39 per cent; 1816, from the speed of 1738); sqrt(1,354) = 1.1636 (+16.36 per cent; C&D by Laplace 1823); sqrt(1,37244) = 1.1715 (+17.15 per cent); sqrt(1,3748) = 1.1725 (+17.25 per cent; 1822 and 1823); sqrt(1,3750) = 1.1726 (+17.26 per cent; 1823 p. 97); sqrt(1,3492) = 1.1616 (+16.16 per cent; Poisson 1823). **The observed speed against Newton's:** 1816: 337.18 against 282.42, +19.39 per cent (Newton 16.24 per cent below the observed); 1823: 337.2 against 283.4, +18.98 per cent (Newton 15.95 per cent below; Laplace says "one sixth" on pp. 96 and 121 according to source 3; one sixth = 16.67 per cent). **Verdict: "about 20 per cent" fits the 1816 pair (19.4) and the 1823 pair (19.0); "17 per cent" is the printed 1822 and 1823 factor; 18 per cent needs the modern 1,4.**
+
+## 7.4 (d) "The measured speed (337 m/s) agrees with Laplace's 345 or 335"
+
+Differences theory minus observed, in metres and per cent of the observed value (`stories_sound.py`): 1816: 345.35 against 337.18, +8.17 m, +2.42 per cent (the computed product is 345.89, +8.71 m, +2.58 per cent; FLAG in source 2); 1822: 337.202 against 340.9, -3.70 m, -1.08 per cent; with the humidity term 337.776, -3.12 m, -0.92 per cent; 1823: 332.9 (C&D) against 340.4, -7.50 m, -2.20 per cent; 335.2 (one G-L and W experiment) against 340.4, -5.20 m, -1.53 per cent; 337.144 against 340.889, -3.745 m, -1.10 per cent; 337.715 (humidity) against 340.889, -3.174 m, -0.93 per cent. **The "observed" value is not one number: 337.18 (the académiciens of 1738, printed 1816), 337.2 (the same, 1823 p. 121), 340.4 (the same scaled to 12.5 degrees, 1823 p. 125), 340.9 and 340.889 (the Bureau, 1822 and 1823).** The 1816 "345" is 2.4 per cent above the 1738 value; the 1823 "335.2" is a one-experiment value, 1.5 per cent below the Bureau-scale value. **The brief's "335.144" is an OCR error for 337.144 (source 3).** Laplace's own words on the size of the gap: 1816 "la petitesse de cette différence" (source 2); 1823 "ne diffère ... que de 3m,174" (p. 127).
+
+## 7.5 (e) "Clément and Desormes measured the ratio first, in 1812"
+
+- The paper was submitted to the Institut in September 1812 for a competition on the specific heats of gases, and **it did not win** (Delaroche and Bérard were crowned; p. 429); it was printed in November 1819 (Journal de physique tome LXXXIX, pp. 321 to 346; the Nota on p. 346: "Ici se termine le Mémoire présenté à l'Institut en 1812").
+- **The aim in the print is the absolute zero of heat and the "calorique spécifique des gaz"** (title); the balloon experiment (pp. 330 to 332) gives the numbers 28.40 L, 12.5 degrees, 766.5 mm, 13.81 mm, 752.69, 3.611, but **no ratio of the two heats, no "1,35", and no speed of sound** (source 4).
+- **The number 1,354 is Laplace's calculation (1823, p. 125) from their numbers:** a/(a - b) with a = 13.81 mm and b = 3.611 mm gives 1.3541 (`speeds1822.py`). Poisson gets 1,3492 from the same data with a finite-pressure formula (1823 p. 10). **Neither "1,354" nor "1,3541" is in any of the 23 Annales volumes that I searched (0 hits for `1\s*,\s*354(?!\d)`).**
+- **Verdict: the experiment is dated by the print to 1812; the ratio as a number is first printed by Laplace in April 1823, and the 1819 paper does not give it.** "Measured the ratio first, in 1812" is not supported by the 1819 print. (The 1812 manuscript is not the print: the Nota says that the print ends at the memoir "présenté en 1812"; whether the manuscript held more: not found.)
+
+## 7.6 (f) "Laplace's 1823 value 1,3748 is Gay-Lussac and Welter's"
+
+- **1,3748 is the mean of four experiments by the two men at 757 mm that they communicated to Laplace; Laplace printed it first, in the Annales tome 20 (1822), p. 268** (L-S11-26). In 1823 (p. 126) it is "l'ensemble des nombreuses expériences" and the one experiment that the two "ont bien voulu me communiquer" gives 1,37244; p. 97 prints 1,3750 (L-S11-9 to 15 in part 3). **No print by Gay-Lussac or Welter gives the number or the method** (section 6.2); in 1823 Poisson says their experiments are "non encore publiées" (L-S11-27).
+- **Verdict: the number is the two men's data in Laplace's calculation and Laplace's print; it is not a printed result of the two men.** The words "les résultats extrêmes ne diffèrent pas ... d'un cent trente-sixième" give the spread: 1/136 = 0.74 per cent of 1,3748, that is about 0.0101 in the ratio.
+
+## 7.7 Ledger
+
+No new row for source 7: each test rests on the rows L-S11-1 to L-S11-30.
+
+---
+
+# EXTRA ITEMS
+
+## E.1 Table of the speeds of sound as printed
+
+"Conversion" is the print's own unless it says "agent's conversion". 1 toise = 6 pieds de roi (agent's division). Factor 1.949036 m per toise: **agent's**, from the print's pair "173,01 toises = 337,2 mètres" (Arago 1822 p. 221) and from 173 toises = 337.18 m (Laplace 1816).
+
+| Value as printed | Unit | Temperature | Source and page | Conversion |
+|---|---|---|---|---|
+| 968 | English feet per second (first edition) | none printed | Newton 1687, Book II, scholium after Prop. L, p. 370 | none in the print |
+| 979, then 1142 after the correction for "crassitudo" | English feet per second | none printed | Newton 1726, p. 372 (979), p. 373 (correction); 1142 is also the observed number there | none in the print |
+| 173 (and 1038) | toises (and pieds de roi) per second | thermometer 4 to 6 degrees above freezing, scale not named | Cassini de Thury, Mém. Acad. 1738, p. 135, p. 141 | 1 toise = 6 pieds (print: 173 and 1038). Agent's conversion: 337.18 m |
+| 1142 (Derham, Flamsteed, Halley, Newton 1726) = 1072 | English feet = pieds de roi per second | none printed | same, pp. 135 to 136 | ratio 864 to 811 printed; 1142 x 811/864 = 1071.9 |
+| 282.42 (Newton's formula); 345.35 (x sqrt(3/2)); 337.18 (observed) | m (as printed) | 6 degrees (agent's reading of the sources; the temperature of 337.18 is not printed on pp. 238 to 241) | Laplace, Annales tome 3 (1816), pp. 240 to 241 | the print is in metres. FLAG: sqrt(3/2) x 282.42 = 345.89, not 345.35 |
+| 279.331 (Newton, 0 deg); 287.59 (16 deg); 337.202; 337.776; 340.9; 53.3 (difference 287.59 to 340.9); 3.1 | m | 0 and 16 degrees | Laplace, Annales tome 20 (1822), pp. 267 to 268 | metres; the image reads 287.59 (OCR 287.89) |
+| 174.90 (21 June); 173.01 = 337.2 (at +10 deg); 172.56 (1738, about +6 deg); 173.84 (1738 reduced to +10 deg); 0.321 toise per degree | toises, with metres for the one pair | measured about 15.9 deg (agent's recovery); +10 deg for the reduced values | Arago, Annales tome 20 (1822), pp. 219 and 221 | the print gives 173.01 toises = 337.2 m. Agent's conversion for 174.90: 340.9 m |
+| 283.4 (Newton); 286.1 (Newton) | m | 7.5 and 12.5 deg | Laplace, Mécanique céleste V (April 1823), pp. 121 and 125 | metres |
+| 332.9; 335.2; 337.144; 337.715 (with humidity 0.571) | m | 12.5; 13; 15.9; 15.9 deg | same, pp. 125 to 127 | metres |
+| 337.2 (1738); 340.4 (1738 scaled); 340.889 (Bureau) | m (observed) | 7.5; 12.5; 15.9 deg | same, pp. 121, 125, 126 | metres |
+| 331.97 (calculated), 340.89 (Bureau) | m | 12.5; 15.9 deg | Poisson, Annales tome 23 (1823), p. 10 | metres |
+| 330.94 (at 0 deg) | m | 0 | **not printed**: agent's conversion, 173.01 - 10 x 0.321 = 169.80 toises x 1.949036 | agent's |
+
+## E.2 Table of the ratio of the specific heats as printed
+
+| Value as printed | Who made the measurement | Year of the measurement | Year of the print | Page |
+|---|---|---|---|---|
+| factor sqrt(3/2), i.e. the ratio 3/2 | data of Delaroche and Bérard (as Laplace uses them) | not printed in the pages read | 1816 | Laplace, Annales 3, p. 240 (source 2) |
+| 1,4254 | computed by Laplace from the speed of 1738 | speed of 1738 | 1816 | Annales 3, p. 241 |
+| 1,354 | Laplace's calculation from the numbers of Clément and Desormes (13.81 mm and 3.611 mm) | 1812 (submitted); date of the balloon experiment not printed | 1823 (the 1819 paper has no ratio) | Mécanique céleste V, p. 125 |
+| 1,3492 | Poisson's calculation from the same numbers | same | 1823 | Annales 23, p. 10 |
+| 1,3748 | mean of four experiments of Gay-Lussac and Welter at 757 mm | 1822 (inference: "font dans ce moment", April to mid-1822) | 1822 (Laplace), 1823 | Annales 20, p. 268; MC V, pp. 126 and 127 |
+| 1,37244 | one experiment of Gay-Lussac and Welter (16.3644 mm and 4.4409 mm; 757 mm; 13 deg) | 1822 or earlier (inference) | 1823 | MC V, p. 126 |
+| 1,3750 | "l'ensemble" of the experiments (Laplace's own summary) | not printed | 1823 | MC V, p. 97 (and the FLAG on p. 97 against p. 127) |
+
+## E.3 The chain of main result 2: from the two pressure readings to the ratio and to the speed
+
+1. **The experiment (Clément and Desormes, Journal de physique 1819, pp. 330 to 332; Gay-Lussac and Welter, MC V p. 125 to 126).** (Agent's description of the method, from the numbers and from Laplace's sentences.) A vessel holds air a little below (Clément and Desormes) or above (Gay-Lussac and Welter) the pressure of the room. It is opened to the room for a short time (about 2/5 of a second for C&D, the numerator not sure; "pas d'un sixième de seconde" for G-L and W), then closed. The air inside has changed its temperature by the rapid change of volume; it then goes back to the room temperature in the closed vessel, and the pressure changes again. Two readings of the manometer: the excess a before and b after (C&D: a = 13.81 mm, b = 3.611 mm, atmosphere 766.5 mm, 12.5 degrees; G-L and W: a = 16.3644 mm, b = 4.4409 mm, 757 mm, 13 degrees).
+2. **The ratio.** k = a/(a - b): C&D 13.81/10.199 = 1.3541 (printed 1,354); G-L and W 16.3644/11.9235 = 1.37245 (printed 1,37244; the last digit of the print is within the rounding of the numbers). **This form is the agent's reading: Laplace's text on pp. 124 to 126 gives the numbers and the result; the agent's formula reproduces both printed ratios** (`speeds1822.py`). Poisson 1823 p. 10 uses a finite-pressure form and gets 1,3492 from the C&D numbers (the same form gives 1.3666 for the G-L and W numbers: agent only, not printed).
+3. **The speed.** Speed = Newton's speed at the temperature x sqrt(k): 286.1 x sqrt(1.354) = 332.9 (printed 332.9); 286.1 x sqrt(1.37244) = 335.17 (printed 335.2); 279.331 x sqrt(1 + 15.9 x 0.00375) x sqrt(1.3748) = 337.144 (printed 337.144).
+4. **The humidity term.** +0.571 m (hair hygrometer 72; vapour lighter than air): 337.715 (p. 127).
+5. **The test.** The Bureau's speed, 340.889 m at 15.9 degrees: the gap is 3.174 m (0.93 per cent). Gaps in the earlier steps: 7.5 m (C&D) and 5.2 m (one G-L and W experiment); the sentence "rapproche la théorie, de 2m,3, du résultat" is the difference 7.5 - 5.2.
+6. **Gaps in the chain.** (i) The formula in step 2 is a small-difference form; Laplace's text does not print it as a formula on the pages read. (ii) The pressure and temperature of each G-L and W experiment are printed; the date and the place are not. (iii) The speed of the Bureau is for the air at 72 on the hair hygrometer; the humidity term is a calculation, not a measurement.
+
+## E.4 Dates (weekdays by Python)
+
+| Date | What | Day |
+|---|---|---|
+| 13 to 25 March 1738 | experiments of Cassini de Thury and colleagues (13, 14, 16, 19, 20, 21, 24, 25 March; the memoir's dates) | 13 Thu, 14 Fri, 16 Sun, 19 Wed, 20 Thu, 21 Fri, 24 Mon, 25 Tue |
+| September 1812 | competition of the Institut on the specific heats of gases (the Avertissement of 1819; no day printed) | not decidable |
+| November 1819 and December 1819 | the Journal de physique, tome LXXXIX; first part pp. 321 to 346 (NOVEMBRE), second part from p. 427 (DÉCEMBRE); month only | the 1st of each month: Monday and Wednesday (example; the print gives no day) |
+| 25 November 1816 and 23 December 1816 | Laplace reads the note on pendulums (Annales 3, p. 162) and the paper on the speed of sound (p. 238) at the Académie | both Monday |
+| 29 April 1822 | the Institut note on the work of Welter and Gay-Lussac (Annales 19, p. 436; OCR) | Monday |
+| 21 June 1822 and 22 June 1822 | Bureau experiments (table: "vendredi 21 juin 1822") | Friday, Saturday |
+| June or July 1822 | Arago's paper (cahier month inferred from the page count: tome 20 has 448 pages, 4 cahiers of about 112; p. 210 falls in the second, p. 266 in the same or the next; Laplace says "le mois précédent") | **inference** |
+| 1823 (cahier not printed) | Poisson, Annales 23, pp. 5 to 16 | not printed |
+| MARS 1823, AVRIL 1823, FÉVRIER 1824 | sheet dates of livres XI, XII, XIII of the Mécanique céleste, tome V | month only; 1 April 1823 was a Tuesday (example) |
+
+## E.5 Episode proposals (BRIEF-paper.md section 8; each rests on acts that a document gives)
+
+1. **The night of 14 March 1738.** The Académie sends Cassini de Thury and colleagues to measure the speed of sound again, because other bodies had found less than its own 180 toises per second. Cannon at Montmartre and Montlhéry, a small mortar at the Observatoire; on the night of 14 March the shots go both ways, the delays are taken, and the mean is 173 toises (1038 pieds). The memoir compares it with the 1072 pieds that Derham, Flamsteed and Halley and Newton's second edition give: 34 pieds more. Documents: Mém. Acad. 1738, pp. 128 to 143 (L-S11-22). No theory in the memoir; the story ends with a number that Laplace uses 78 years later (1816: 337.18 m).
+2. **A memoir that won nothing (1812 to 1819).** Clément and Desormes submit a memoir to the Institut in September 1812 for a competition on the specific heats of gases; it is not crowned (Delaroche and Bérard are); in November 1819 the Journal de physique prints it with an Avertissement and the Nota "Ici se termine le Mémoire présenté à l'Institut en 1812". Its balloon experiment is about the absolute zero; four years later Laplace takes its two pressure readings and computes 1,354. Documents: source 4 (L-S11-17 to 21).
+3. **Three metres (1816 to 1823).** On 23 December 1816 Laplace reads his note with a gap of 8.17 m between 345.35 and 337.18; on 21 and 22 June 1822 a commission of the Bureau (Arago, Prony, Bouvard, Mathieu, with Humboldt and Gay-Lussac; Laplace's son at Montlhéry) fires cannon between Montlhéry and Villejuif and gets 340.9 m; Laplace's note of 1822 and the sheet of April 1823 close the gap to 3.174 m with a ratio from two chemists' experiments that Poisson says are unpublished. Documents: L-S11-4 to 16, 23, 26, 27.
+
+---
+
+# NOT FOUND (whole report)
+
+- A print by Gay-Lussac or by Welter giving the ratio of the specific heats (22 volumes of the Annales searched; Connaissance des tems 1825, Bulletin des sciences, Annales tomes 2, 6, 15 not searched).
+- The temperature scale of the 1738 thermometer; the reading date of the 1738 memoir.
+- The 0-degree speed in Arago's paper (not on the pages read).
+- Cahier months of Arago's paper, Laplace's note of 1822 and Poisson's memoir.
+- The Newton second edition (1713) and Motte 1729 (not opened).
+- The date of the balloon experiment of Clément and Desormes; the numerator of "2/5 de seconde".
+- The pages of the 1738 memoir other than pp. 135, 141 by image.
+
+# SITES AND TOOLS
+
+- **Sites.** archive.org (Wellcome scans of the Annales, Public Domain Mark on the item pages of `s3id13207880`, `s3id13207910`, `s3id13207870` and `s3id11852300`, read in this session; the earlier items are in parts 1 to 4); Google Books scans on archive.org (`histoiredelacad17acad` has no rights field; the 1738 print is in the public domain by age; no image is copied into the book from it); EPFL (Public Domain Mark; source 3); BHL (Journal de physique; source 4). **IA metadata error:** the item `s3id13207870` is titled "Volume 19, 1821" but the print carries "29 avril 1822"; I used the print.
+- **Tools.** Python 3 with PyMuPDF (page images), Pillow (crops), SymPy (the chain of source 3), the standard library (regular expressions). Scripts in `code/ch11/step6-checks/sound/`: `ia.py`, `grep.py`, `leafof.py`, `cut.py`, `view.py`, `pdfpage.py`, `merge.py` (helpers); `newton.py`, `laplace1816.py`, `laplace1823.py`, `clement.py`, `dates_sound.py`, `speeds1822.py`, `stories_sound.py` (checks; all print PASS except `clement.py`, which prints ok and FLAG lines; the FLAG lines are listed in the source sections). Scratch: `~/AppData/Local/Temp/claude/s/ch11/sound/` (texts, crops, parts).
+- **Method rule.** Every number in a ledger row was read in the page image unless the row says OCR. Git Bash failed at the start of the task; all commands ran in PowerShell and Python.
+
+# LEDGER (rows L-S11-1 to L-S11-30)
+
+| Rows | Source |
+|---|---|
+| L-S11-1 to 3 | 1. Newton, Principia (1687, 1726) |
+| L-S11-4 to 8 | 2. Laplace 1816, Annales tome 3 |
+| L-S11-9 to 16 | 3. Laplace 1823, Mécanique céleste V, livre XII |
+| L-S11-17 to 21 | 4. Desormes and Clément 1819 |
+| L-S11-22 to 25 | 5. Speed measures: Cassini de Thury 1738; Arago 1822 |
+| L-S11-26 to 30 | 6. Gay-Lussac and Welter: Laplace 1822 note, Poisson 1823 footnote, Institut note 1822, the absence, Welter's name |
+
+# SUMMARY (the summary of this report; 300 words or fewer)
+
+Sources 1 to 7 are done; sources 5 and 6 have gaps listed in "Not found". Checks: six scripts print PASS, `clement.py` prints ok and FLAG lines only; 30 ledger rows; all page numbers read on images unless marked OCR.
+
+Findings. (1) Newton prints no temperature premise; Laplace 1816, 1822, 1823 print "chaleur" words only: "isothermal", "adiabatic", "gamma" and "1,4" are not printed. (2) Theorem in 1816 (read 23 December 1816); restated without proof in 1822; derivation first in the sheet dated April 1823. (3) The 1738 memoir gives 173 toises (1038 pieds) at 4 to 6 degrees; the Bureau gives 174.90 toises on 21 June 1822, 173.01 toises = 337.2 m at +10 degrees; the figure 172.56 for 1738 is Arago's, not the memoir's. (4) Clément and Desormes 1819 print no ratio; 1,354 is Laplace's (1823), reproduced as 13.81/(13.81 - 3.611). (5) 1,3748 is a mean of four Gay-Lussac and Welter experiments at 757 mm, printed first by Laplace (Annales 20, 1822, p. 268); Poisson (1823, p. 10) calls them "non encore publiées"; no print by the two men gives the ratio (22 volumes searched).
+
+Flags: 345.35 against computed 345.89; 400.4 against 400.79; 99 + 99/8 against 110.4; p. 97 against p. 127 ranges (1,3750 against 1,3748); 6 degrees against 7.5 degrees for 1738; the brief's 335.144 is 337.144.
+
+Not found: cahier months, 0-degree speed of the Bureau, tomes 2, 6, 15, Connaissance des tems 1825, Bulletin des sciences.
+
+
+---
+
+# ADDENDUM (second reading of sources 5 and 6 on page images, 2026-12-12; it corrects or adds to the lines above and changes none of them)
+
+Scripts `cassini1738.py`, `bureau1822.py`, `tests7.py` and `ratio_search.py` ran to PASS (0 FLAG lines) after the first writing of this report; the checks below come from them and from the page images.
+
+**A.1 The reading date of the 1738 memoir is printed (this closes a line of "NOT FOUND").** p. 128 (IMG; PDF idx = page + 127 in `histoiredelacad17acad.pdf`): in the left margin, beside the first line of the text, "16 Avril / 1738." It is a marginal date; the print does not write "lu". That it is the reading date is the agent's inference from the place of the date. Weekday by Python: Wednesday, 16 April 1738. The experiments (13 to 25 March) come before it. Pages by image: 128, 134 (16 March: "1' 8"1/4 dans cet intervalle, qui est de 11756 toises", "172 toises 1 pied 1/2"; 11756 / 68.25 = 172.249 toises, 1.49 pieds: agrees; the 14 March line "1' 8" dans l'espace de 11756 toises, ce qui est à raison de 173 toises par seconde" is on p. 133, OCR only; 11756 / 68 = 172.88), 135.
+
+**A.2 Histoire 1738 pp. 3 and 4 (IMG; PDF idx = page + 11), the sentences that matter.** p. 3: "il résulte que la vitesse du Son est de 173 Toises en 1 Seconde, plus grande dans le rapport de 180 à 173, qu'elle n'avoit été déterminée autrefois." **FLAG (wording):** 173 is smaller than 180; the print says "plus grande". The memoir itself (p. 129) gives the older value as 180 toises = 1080 pieds and the new one as 173, so the number that is smaller is the new one. p. 4: "Il n'a pas paru que le chaud, ni le froid, ni le beau temps ou la pluye, ni les différentes pesanteurs de l'Air, influassent en rien sur le Son." The memoir (p. 141) records the thermometer only between 4 and 6 degrees above freezing and the barometer between 27 pouces 2 lignes 1/4 and 27 pouces 11 lignes (a spread of 8 lignes 3/4, checked): so the statement on heat and cold rests on a range of about 2 degrees; for pressure, on that spread. This bears on test 7(a): in 1738 the academicians print that heat and cold do not change the speed; Arago (1822, p. 221) applies a correction of 0.321 toise per degree.
+
+**A.3 Arago 1822, pages by image: 210, 211, 212, 219 to 222 (leaf = page + 4 up to p. 214; the two fold-out tables are pp. 215 to 218; leaf = page + 2 after them).** Two flags that the sections above do not carry. (1) p. 212 (IMG): "Les expériences commencèrent à onze heures"; the table of 21 June (IMG) lists shots from 10 h 25 and 10 h 30 (Ville-Juif and Montlhery columns); the text and the table differ by 25 to 35 minutes; the print does not explain it. (2) p. 222 (IMG): the speed of 22 June is "1/99" greater than that of 21 June (the digits read on the image); the agent could not reproduce 1/99 from the printed means: combining 54,3 s with the 22 June means 53,72 to 53,78 s gives 1/92 to 1/96 (script `bureau1822.py`). The print does not say how the 1/99 was formed. Also: the p. 220 sentence "une variation de 0",2 sur le diviseur 54",6 n'altérerait le résultat que de 64/100 de toise" is exact (174.9011 x 0.2 / 54.6 = 0.6407). The 0-degree speed is not printed on pp. 210 to 223 (all read): the print gives only 174.90 at about 15.9 degrees and 173.01 toises = 337.2 m at +10 degrees. The "(Ar.)" signature is at the end of the article, p. 222 to 223.
+
+**A.4 Source 6: a sentence of Arago that bears on the ratio (IMG, p. 211).** The Bureau invited "M. Gay-Lussac, dont les expériences récentes sur la chaleur spécifique de l'air ont servi de base à la nouvelle détermination théorique de la vitesse du son que M. de Laplace a obtenue, et qui consiste à multiplier la formule newtonienne par la racine carrée du rapport de la chaleur spécifique de l'air sous une pression constante, à cette chaleur spécifique sous un volume constant." Translation by the agent: M. Gay-Lussac, whose recent experiments on the specific heat of air served as the basis of the new theoretical determination of the speed of sound that M. de Laplace has obtained, and which consists in multiplying the Newtonian formula by the square root of the ratio of the specific heat of air at constant pressure to that specific heat at constant volume. Class: use of work (names Gay-Lussac alone, not Welter). This is a third print, with Laplace 1822 and Poisson 1823, that says the numbers are Gay-Lussac's work, and none of the three is a paper by him.
+
+**A.5 Tome 19 item "Sur la Dilatation de l'air" (the row on Welter and Gay-Lussac above).** Printed page 436 (IMG; leaf = page + 2), continued on p. 437 (IMG); head line "Institut, 29 avril 1822" (Monday, Python). The title page of tome 19 carries "1 82 1" (IMG, OCR), so a note dated April 1822 sits in a tome whose title page says 1821 (the IA metadata also says 1821). Page 437 names "la machine à colonne d'eau de Schemnitz" and "la pompe à feu de Chaillot ... 2,6 atmosphères" as cases that the fact would explain. Tome 10, p. 312 (IMG): "Sur un Acide nouveau formé par le soufre et l'oxigène. Par MM. Welter et Gay-Lussac", with the footnote signed "G.-L." on Welter's bleaching works and the joint examination "dans mon laboratoire, à la Direction des poudres"; the title page of tome 10 carries "1819".
+
+**A.6 Search for the numbers.** `ratio_search.py` searched the OCR of Annales tomes 3 to 5, 7 to 14, 16 to 30 for 1,3748, 1,3750, 1,37244 and 1,354: only tome 20 (Laplace, pp. 267 to 268) holds 1,3748; tome 17 holds "1,375" inside a logarithm (not a ratio). Connaissance des tems for 1828 (IA `india.history.resource.73754`, printed 1825; OCR searched for "Welter", "vitesse du son", "chaleur spécifique"): 0 hits. The Connaissance des tems for 1825 and the Bulletin des sciences were not found as searchable text on IA (the search gives `nouveaubulletind12182526plas` and `bub_gb_IxA7AAAAcAAJ`; not searched here).
+
+**A.7 Percentages that the print does not give (test 7(c), script `tests7.py`).** The print gives factors, not percentages. Computed from printed ratios: sqrt(1.5) = 1.2247; sqrt(1.4254) = 1.1939; sqrt(1.354) = 1.1636; sqrt(1.37244) = 1.1715; sqrt(1.3748) = 1.1725; sqrt(1.3750) = 1.1726 (+22.5, +19.4, +16.4, +17.2, +17.3, +17.3 per cent). The factor "18 per cent" is sqrt(1.4) = 1.1832, a modern number that no print read here gives. Observed over Newton from printed speeds: 1816: 337.18 / 282.42 = +19.39 per cent; 1823: 340.889 / 287.538 = +18.55 per cent. Printed gaps between theory and observation (test 7(d)): 1816: +8.17 m (345.35 against 337.18; +8.71 m with the computed product 345.89); 1823: -7.5 m (332.9, Clément and Desormes), -5.2 m (335.2, Gay-Lussac and Welter), -3.745 m (337.144), -3.174 m (337.715 with the humidity term), all against the observed value as printed in each place. Note that 1,3750 (1823, p. 97) and 1,3748 (1823, pp. 126 to 127) differ by 0.0002 (0.0145 per cent), and that the speeds from the two ratios differ by 0.0073 per cent.
+
+
+## REPORT 18.3 Laplace 1821 to 1822 (Annales 18 and 20: the caloric theory of gases); Biot, Sur la théorie du son (Journal de physique 55, fructidor an X); Biot, Traité de physique, tome 2 (1816); Poisson, Mémoire sur la théorie du son (Journal de l'École polytechnique, 14e cahier, read 17 Aug. 1807); Poisson, Sur la vitesse du son (Annales 23, 1823, pp. 5 to 16); timeline of the prints; equation table; usual stories tested. The headings `# PART 1.` to `# PART 6.` inside this report are parts of the report, not book parts (file `ch11-theory.md`)
+
+STATUS: COMPLETE
+
+# Report of task `theory` (chapter 11, S6b) — agent ch11-s6b-theory
+Written in parts (1 to 6). Overall summary: section 6.1; timeline 6.3; equations 6.4; story tests 6.5; episodes 6.7; not found 6.8. Scripts in `code/ch11/step6-checks/theory/` (`fetch.py`, `grep_ocr.py`, `laplace1821.py`). Scratch: `~/AppData/Local/Temp/claude/s/ch11/theory/`.
+Labels: IMG, OCR, REC, NO (legend of BRIEF-common.md). Wellcome scans: see "Decision W" below.
+
+## Decision W (Wellcome scans, main-agent decision of 2026-12-12)
+The items `s3id13207860` (Annales 18), `s3id13207870` (Annales 19), `s3id13207880` (Annales 20) and `s3id13207990` (Table of tomes I to XXX) were read to cite. The IA metadata of each item (`/metadata/ID`, fetched by `fetch.py meta`) carries the line "This work is available under the Creative Commons, Public Domain Mark" (`http://creativecommons.org/publicdomain/mark/1.0/`) and no restricting notice. So each is usable to read and to cite. (Not an image decision for the book: column "W".)
+
+# PART 1. SOURCE 1: Laplace, 1821 to 1822, the caloric theory of gases
+
+## 1.1 Summary of part 1
+1. The step 5 row `A:Laplace:P3.R1` names three papers. **The titles are not exact.** What the Annales print (IMG):
+   - (a) **Annales de chimie et de physique, tome 18 (1821), pp. 181 to 190: "Sur l'Attraction des corps sphériques, et sur la Répulsion des fluides élastiques. Par M. de Laplace."** (step 5: "Sur l'attraction des sphères", differs: the print says "des corps sphériques"). It is the analysis-free account of the memoir that is to appear in the Connaissance des Temps for 1824 ("L'analyse sur laquelle ces divers résultats sont fondés va paraître dans la Connaissance des Temps de 1824", p. 188). The sentence "j'ai fait voir" and the formulas give p = k n² c² (p. 186). **Sound is not named in it.**
+   - (b) **Annales 18, pp. 273 to 280: "Éclaircissemens de la théorie des fluides élastiques. Par M. de Laplace."** (a title that step 5 did not list). Equations (1) p = k n² (c² − i c) and (2) n c (c − i′) = q u; with i = i′: p = q k n u (p. 276). Promise on p. 280: "Je donnerai, dans la Connaissance des Temps de 1825, de nouveaux développemens de ces formules, et leur comparaison avec les expériences déjà faites". **Sound is not named in it.**
+   - (c) **Annales 20 (1822), pp. 266 to 268: "Note sur la Vitesse du son. Par M. de Laplace."** (table of the volume: "Sur la Vitesse du son ; par M. de Laplace. 266"). It does NOT derive the formula. It restates the 1816 formula, computes Newton's value (279,331 m), reduces it to 16 degrees (287,59), multiplies by the root of 1,3748 (337,202), adds a hygrometric correction (0,574) = 337,776, against 340,9 observed: difference 3,1 m.
+   - (d) **The Connaissance des Temps for 1824 and for 1825 (the papers "Sur l'attraction des sphères..." and "Développement de la théorie des fluides élastiques, et application de cette théorie à la vitesse du son"): NOT FOUND** as a scan (see section 1.8). Step 5's title "Développement de la théorie ... à la vitesse du son" does not occur in tomes 18, 19, 20 of the Annales (OCR search "Développement", "fluides élastiques", "vitesse du son").
+2. **The hypothesis in words (Annales 18 p. 183, IMG):** "Je suppose que les molécules des gaz sont à une distance telle que leur attraction mutuelle soit insensible ... Je suppose ensuite que ces molécules retiennent par leur attraction la chaleur, et que leur répulsion mutuelle est due à la répulsion des molécules de la chaleur, répulsion dont je suppose l'étendue de la sphère d'activité insensible."
+3. **Chain printed in 1821 (p. 186 to 187, IMG; checks `laplace1821.py` B1 to B3 PASS):** p = k n² c² → rate of radiation of a molecule ∝ n c² (p. 184, words) set equal to extinction = q φ(t) → n c² = q φ(t) → p = n q k φ(t) → p = i ρ φ(t) (n ∝ ρ) → Mariotte's law (equal t) and the law "reconnue par M. Gay-Lussac" (equal p: ρ/ρ′ = φ(t′)/φ(t) independent of the gas). **The law is called "la loi reconnue par M. Gay-Lussac" (p. 187), "la loi de M. Gay-Lussac" (p. 276); in the book of 1823 it is "la belle loi que MM. Dalton et Gay-Lussac nous ont fait connaître" (Mécanique céleste, Livre XII sheets of April 1823, p. 91 and p. 108, IMG).** So the pair "Dalton and Gay-Lussac" is not in the Annales of 1821 (name "Dalton" appears on p. 188 only as the author of the supposition "répulsion nulle" between gases of a mixture).
+4. **What is not in 1821:** no specific heat of a gas is derived or named in the two papers of tome 18; no ratio of two specific heats; no sound. The specific heat enters in the book of 1823 only (Livre XII, chapter III of the tome of 1825, pp. 133 to 138 of the reprint; the sheets of April 1823 have their own pagination: **see `ch11-sound.md`** for those pages). From the reprint OCR (type H, label OCR, formulas garbled): the sound formula is derived there from the equation of motion with a force 4πHK c² ∂(ρc)/∂x…, giving v = sqrt(P/ρ (1 − δ)) [garbled], where (1 − δ) is shown to be "le rapport de la chaleur spécifique de l'air lorsqu'il est soumis à une pression constante à sa chaleur spécifique lorsque son volume est constant" and the sentence "de là il suit que l'on aura la vitesse du son en multipliant la formule newtonienne par la racine carrée du rapport de ces chaleurs spécifiques, ce qui est le théorème que j'ai donné sans démonstration dans les Annales de Physique et de Chimie de l'année 1816" (Oeuvres complètes de Laplace, tome 5, 1882, p. 137: reprint of the tome of 1825).
+5. **Answer to the question of the chapter (priority story 9):** the papers of tome 18 (1821) derive the laws of Mariote and of Gay-Lussac from the hypothesis; they do not derive the sound formula. The theorem of 1816 is stated in 1816 without derivation and restated in 1822 (tome 20) without derivation; the derivation that uses the hypothesis is printed in the book of 1823 (sound agent). So the papers 1821 to 1822 do not prove the theorem. What the derivation of 1823 assumes (OCR of the reprint, to be confirmed by `ch11-sound.md`): the hypothesis of repulsion by caloric; that the "chaleur absolue c + i" of a molecule is constant during a vibration because heat cannot be lost by radiation or by communication in a time as short as one vibration ("durée qui n'excède pas une tierce"); and that the temperature u of the space is constant during a vibration. The independence of the ratio from pressure and temperature is NOT derived: Laplace measures it (Annales 20 p. 268: "Il est très-remarquable que ce rapport soit à fort peu près constant à toutes les pressions et à toutes les températures").
+6. **Flags:** (i) titles of step 5 differ (see 1); (ii) printed 279,331 is 279,3322 by Python, and 337,202 is 337,205 by Python from 287,59 (differences 0,0012 m and 0,003 m: last digit, 4 and 9 parts per million; FLAG in `laplace1821.py`); (iii) the first number "9m,80876" is printed once as 9m,80876 in the OCR of p. 266/267; the image of p. 267 prints "9m,80875" twice (the OCR of one place may read 6 for 5); the computed Newton value is the same to 0,0001 m with either; (iv) OCR of p. 268 "757mill" damaged ("5r]m[n'"): read on the image.
+
+## 1.2 Head of each paper
+| item | head as printed | journal, volume, pages | date | label |
+|---|---|---|---|---|
+| (a) | "Sur l'Attraction des corps sphériques, et sur la Répulsion des fluides élastiques. Par M. de Laplace." | Annales de chimie et de physique, tome 18 ("TOME DIX-HUITIÈME", "A PARIS, Chez CROCHARD, ... 1821", "Par MM. GAY-LUSSAC et ARAGO"), pp. 181 to 190 | read at the Académie des Sciences **Monday 10 Sept. 1821** (p. 303: "Séance du lundi 10 septembre. ... M. Laplace lit un Mémoire sur l'Attraction des corps sphériques et sur la Répulsion des fluides élastiques. (Voyez le précédent Cahier.)": the year is that of the volume; weekday by Python = Monday). Cahier of the print: October 1821 (inferred: p. 181 lies between the pages of the Sept. cahier (p. 5 "Cahier de septembre") and p. 303, which cites it as "le précédent Cahier"; no month printed on the leaves seen) | IMG pp. 181, 183, 186, 187, 303; OCR pp. 182, 184, 185, 188 to 190 |
+| (b) | "Éclaircissemens de la théorie des fluides élastiques. Par M. de Laplace." | same volume, pp. 273 to 280 | no date printed. Cahier: November 1821 (inferred from the table: pp. 225 to 336 form the third cahier of the volume; month not printed on the leaves seen) | IMG pp. 273, 275, 276; OCR 274, 277 to 280 |
+| (c) | "Note sur la Vitesse du son. Par M. de Laplace." (table: "Sur la Vitesse du son ; par M. de Laplace. 266") | Annales tome 20 (1822), pp. 266 to 268; follows "Réponse aux observations de M. Lonchamp ... par M. Anglada, Montpellier, 20 juin 1822" (p. 246 to 266) | no date printed on the note. **After 22 June 1822**: it cites "la nouvelle expérience sur le son, que M. Arago vient de publier dans le volume du mois précédent" (p. 267) = the report of the experiments of 21 and 22 June 1822 printed at p. 210 (tome 20; read by `ch11-sound.md`). Cahier: July 1822 (inferred: the table has "Observations météorologiques du mois de juin" at p. 224 and "du mois de juillet" at p. 336; "Supplément à l'extrait de la séance du 22 juillet 1822" at p. 294). | IMG pp. 266, 267, 268 |
+Scan URLs: `https://archive.org/details/s3id13207860` (tome 18), `s3id13207880` (tome 20), `s3id13207870` (tome 19), `s3id13207990` (table, tomes I to XXX). Leaf rules tested on pages with printed numbers: tome 18: leaf = page + 4 (leaf 190 = p. 186; leaf 185 = p. 181; leaf 307 = p. 303). Tome 20: leaf = page + 2 (leaf 271 = p. 269; leaf 268 = p. 266). Printing opened: first printing (the cahiers bound in the volume).
+Tome 19 (1821): OCR search of "Laplace" (15 hits), "fluides élastiques", "vitesse du son", "répulsion": no paper of the gas theory (hits: commissions, Lavoisier and Laplace's table of heats, Poisson's remark "due à M. Laplace" on the temperature of the earth). Nothing to record.
+
+## 1.3 Symbol table
+### (a) tome 18 pp. 181 to 190 (formulas on pp. 186 to 187; IMG)
+| symbol | meaning in the words of the paper | page |
+|---|---|---|
+| p | "la pression" | 186 |
+| n | "le nombre des molécules de gaz contenues dans l'espace pris pour unité" | 186 |
+| c | "la chaleur contenue dans chaque molécule" | 186 |
+| k | "une quantité constante pour le même gaz" | 186 |
+| t | "la température" | 186 |
+| φ(t) | "une fonction de la température, indépendante de la nature du gaz" | 186 |
+| q | "une constante dépendante de la nature du gaz" (extinction = q φ(t)) | 186 |
+| ρ | "la densité du gaz" (n "évidemment proportionnel" à ρ) | 186 |
+| i | "un facteur constant pour le même gaz" (agent's note: here i = k q × the factor n/ρ; the print uses "i" with another meaning in paper (b)) | 187 |
+| p′, ρ′, t′ | pressure, density, temperature in a second state | 187 |
+### (b) tome 18 pp. 273 to 280 (IMG pp. 273, 275, 276)
+| symbol | meaning | page |
+|---|---|---|
+| p, k, n, c | as above, with "n ... un espace pris pour unité, et que je supposerai être un litre" and "c est le calorique contenu dans chaque molécule" | 273 |
+| i | "une constante dépendante de l'attraction de la chaleur par les molécules fluides" | 273 |
+| i′ | in (2): "une constante dépendante de l'attraction des molécules du gaz sur le calorique"; i and i′ may be set equal "que dans le cas où la loi de la force attractive des molécules du gaz sur le calorique est, relativement à la distance, la même que la loi de la force répulsive mutuelle des molécules de la chaleur" | 275 |
+| u | "la température" = "la densité du fluide discret" of calorific rays, measured by the air thermometer at constant pressure | 274 to 275 |
+| q, q′ | "une constante dépendante de la nature du gaz" | 275 to 276 |
+| a, a′, s, n′, c′, i′ (second gas) | the water-vapour estimate, p. 277 to 279 (OCR) | 277 to 279 |
+
+## 1.4 Page map (tome 18, paper (a))
+```
+p. 181 (leaf 185) IMG
+- does: title, author; recalls Newton's two properties of attraction ∝ 1/r² and Laplace's Mécanique céleste book II; says that for another law the action of spheres depends on their size.
+- eq: none printed.
+- names: Newton (use of work, "a démontré"); Mécanique céleste livre II (own).
+p. 182 (leaf 186) OCR
+- does: states the theorem of the spheres (attraction of the big sphere on a point of the small one : attraction of the small sphere on a point of the big one :: the big surface : the small surface); applies it to spheres of fluid with repelling molecules; "Newton a supposé entre deux molécules d'air une force répulsive réciproque à leur distance mutuelle. Mais ... je trouve que la pression du fluide ... suit une loi bien différente de la loi générale des fluides élastiques, suivant laquelle la pression à températures égales est proportionnelle à la densité. Aussi Newton n'admet-il la répulsion ... que dans une très-petite étendue; mais l'explication qu'il donne de ce défaut de continuité est bien peu satisfaisante." "Je crois y être parvenu".
+- names: Newton: judgement in print (the first of Newton's repulsion ∝ 1/distance, Principia Book II prop. 23: not opened by me).
+p. 183 (leaf 187) IMG
+- does: the hypothesis (copied in 1.1 item 2); "la pression dans l'intérieur et à la surface d'une sphère formée d'un pareil fluide est égale au produit du carré du nombre de ses molécules contenues dans un espace donné pris pour unité, par le carré de la chaleur renfermée dans une quelconque de ces molécules, et par un facteur constant pour le même gaz." Starts the radiation argument.
+- eq: none printed (in words: p = k n² c²).
+p. 184 (leaf 188) OCR
+- does: the radiation argument (rays emitted by the surroundings; extinction = constant × function of the temperature; radiation of a molecule "en raison composée de la densité du calorique ... et de la chaleur propre à chaque molécule"; density of caloric ∝ n c; so radiation ∝ n c²; "la température restant la même, la chaleur propre de chaque molécule est réciproque à la racine carrée de la densité du gaz dans ses diverses condensations; d'où il suit que, par la pression, il doit développer de la chaleur").
+- assumption: the radiation law above; "à cause de l'extrême vitesse que l'on doit supposer à ces rayons" the free heat of space is "une partie insensible de la chaleur contenue dans ces corps".
+p. 185 (leaf 189) OCR
+- does: substitutes n c² = q φ(t) in the pressure → p ∝ φ(t) n → the two laws (Mariote; and "la belle loi que M. Gay-Lussac nous a fait connaître, et suivant laquelle, sous la même pression, le même volume des divers gaz croît également par un accroissement égal de température"). Theorem in quotation marks: "La quantité de chaleur dégagée par un volume de gaz, en passant sous une pression déterminée, d'une température à une autre inférieure, est proportionnelle à la racine carrée de cette pression." 
+- gap: the theorem is stated in words; the volume and the mass are not specified; `laplace1821.py` B4 gives one reading (agent's), PASS.
+p. 186 (leaf 190) IMG
+- does: second consequence (pressure of steam ∝ square of the heat per unit space; "Cela explique l'économie de combustible que procurent les machines à vapeur, à grandes pressions."); then "Les géomètres saisiront mieux ces rapports traduits en langage algébrique."
+- eq: p = k n² c² ; n c² = q·φ(t) ; p = n q k φ(t) ; n ∝ ρ.
+p. 187 (leaf 191) IMG
+- eq: p = i·ρ·φ(t); p′ = i ρ′ φ(t′); p : p′ :: ρ φ(t) : ρ′ φ(t′) [print: "p : p′ :: p. φ(t) : ρ′. φ(t′)"]; if t = t′: p′/p = ρ′/ρ (Mariote); if p = p′: ρ/ρ′ = φ(t′)/φ(t) "indépendant de la nature du gaz" → "la loi reconnue par M. Gay-Lussac". Then mixture of gases.
+- step: follows (B2, B3 PASS). gap: "i ... constant pour le même gaz" is used with the same i for the two states; for the law across gases, φ must not depend on the gas (stated, not derived).
+p. 188 to 190 (leaves 192 to 194) OCR
+- p. 188: the mixture of gases (oxygen and nitrogen in the atmosphere): the theorem P = p + p′ + p″ + etc. (partial pressures add), "sans supposer avec M. Dalton cette répulsion nulle, supposition qui paraît contraire à l'expérience" (Dalton: judgement in print). "L'analyse sur laquelle ces divers résultats sont fondés va paraître dans la Connaissance des Temps de 1824."
+- p. 189 to 190: the temperature measured by the density of the caloric of space, "le thermomètre de la nature" (air thermometer at constant pressure); the polish of a body; an observation on the four actions of two molecules (repulsion of caloric by caloric; attraction of molecule by the other's caloric twice; attraction of the two molecules): "Les deux lois de Mariote et de M. Gay-Lussac, et le théorème précédent sur le mélange des gaz, subsisteront toujours, quelles que soient les trois premières forces, pourvu que leurs lois soient les mêmes relativement à la distance des molécules." Close: "j'ose présenter aux physiciens la répulsion mutuelle des molécules de la chaleur et leur attraction par les molécules des corps, comme le principe général des forces d'où ces lois dérivent. On n'a pas besoin, pour expliquer ces lois, de connaître la loi de cette répulsion; il suffit qu'elle soit insensible à des distances sensibles". And: "Ces recherches peuvent être considérées comme un supplément à celles que j'ai publiées sur ce genre de forces, dont dépendent presque tous les phénomènes de la physique et de la chimie."
+```
+## 1.5 Page map (tome 18, paper (b))
+```
+p. 273 (leaf 277) IMG
+- does: "La théorie que j'ai donnée de ces fluides consiste à regarder chacune de leurs molécules comme un petit corps en équilibre dans l'espace, en vertu de toutes les forces qui le sollicitent. Ces forces sont, 1° l'action répulsive de la chaleur des molécules environnant une molécule A, sur la chaleur propre que cette molécule retient par son attraction; 2° l'attraction de cette dernière chaleur par les mêmes molécules; 3° l'attraction qu'elles exercent sur la molécule A. Je suppose que ces forces répulsives et attractives ne sont sensibles qu'à des distances imperceptibles, et qu'à raison de la rareté du fluide, la troisième de ces forces est insensible."
+- eq (1): p = k n² (c² − i c)
+- names: none.
+p. 274 (leaf 278) OCR
+- does: a vacuum litre traversed by caloric rays "fluide discret"; its density gives a definition of the temperature u: "Elle croît proportionnellement aux dilatations du thermomètre d'air à pression constante, et qui, par cette raison, me paraît être le vrai thermomètre de la nature."
+p. 275 (leaf 279) IMG
+- eq (2): n c (c − i′) = q u. Reasoning: action of the caloric of molecule B on that of A "proportionnelle à c" but "diminuée par l'attraction de la molécule B sur le calorique de A"; "donc proportionnelle à c − i′"; the radiation of A "proportionnel au produit c (c − i′)". "On peut voir dans la Connaissance des Temps de 1824, l'analyse sur laquelle ces résultats sont fondés. En supposant i = i′, les équations (1) et (2) donnent:"
+- step: with i = i′, (1) is p = k n [n c (c − i)] = k n q u (A1 PASS).
+p. 276 (leaf 280) IMG
+- eq: p = q k . n u ; "n est évidemment proportionnel à la densité du gaz; l'équation précédente donne ainsi la loi de Mariote." Other gas: p = q′ k . n′ u; "quels que soient p et u": n′/n = q/q′ "ce qui est la loi de M. Gay-Lussac" (A2 PASS). From (1): c = i + c . p/(k n² c²) (A3 PASS). A gas with n, c, i written n_, c_, i_: n_² c_² (1 − i_/c_) = p/k (A4 PASS); "le gaz relativement auquel le facteur 1 − i_/c_ est un minimum, est celui dont un litre, sous une pression et une température données, contient le moins de chaleur exprimée par n_ c_."
+pp. 277 to 280 (leaves 281 to 284) OCR
+- the hydrogen: "Le gaz hydrogène est, de tous les gaz dont on a déterminé les chaleurs spécifiques, celui qui jouit de cette propriété." Takes i_ = 0 for it. Heat in one gram of hydrogen at 100 degrees and 0m,76: "366 2/3 × la chaleur spécifique du gaz hydrogène" (the specific heat 3,2936 by experiment: the OCR prints 3,2986 once and 3,2936 once; read on the image before use); ratio of the densities of hydrogen and water vapour s = 0,12282; latent heat of 1 g of vapour at 100 degrees = "capable d'élever d'un degré la température de 560 grammes d'eau" (+ the heat of 1 g of water at 100 degrees); a = heat of 1 g of water at 0 degrees; ice-melting heat 75 (Lavoisier and Laplace: "l'expérience que nous avons faite, M. de Lavoisier et moi"); specific heat of ice "conformément à l'expérience de Irvine" [OCR "Kirwan"/"Irvan": illegible: read on image]; a = 760 [OCR]; the fraction c p/(k n² c²) "devient à-peu-près égale à 15" and "les limites de α peuvent être supposées 0 et 15". Concludes that the heat of 1 g of vapour "reste à très peu près constante, quel que soit l'accroissement de la pression p′" and credits Southern and Rumford (latent heat 567 against 532).
+- closing (p. 280): "J'observerai en finissant, que la supposition précédente, et qui me paraît très-naturelle, que l'action du calorique d'une molécule B de gaz sur le calorique d'une molécule A de gaz et sur cette molécule A n'est point modifiée par la nature de ces molécules, simplifie les formules que j'ai publiées dans la Connaissance des Temps de 1824. Elle diminue le nombre des constantes à déterminer par l'expérience. Je donnerai, dans la Connaissance des Temps de 1825, de nouveaux développemens de ces formules, et leur comparaison avec les expériences déjà faites, et avec celles que plusieurs physiciens préparent sur cet objet."
+- names: Lavoisier (own earlier work), Rumford, Southern, Irvine [OCR], Arago ("d'après M. Arago", refraction of light), all uses of work.
+```
+## 1.6 Page map (tome 20, note (c); IMG)
+```
+p. 266 (leaf 268)
+- does: head; "La formule de la vitesse du son, que j'ai publiée dans les Annales de Chimie et de Physique, pour l'année 1816, consiste à multiplier la formule newtonienne, par la racine carrée du rapport de la chaleur spécifique de l'air sous une pression constante, à sa chaleur spécifique sous un volume constant. La formule de Newton donne la vitesse du son, égale à la racine carrée du rapport de la pression, à la densité de l'air. Si l'on prend pour unité la seconde sexagésimale; ce rapport à zéro de température, et sous la pression barométrique 0m,76, est le pro-"
+p. 267 (leaf 269)
+- "duit de cette pression, par le rapport de la densité du mercure à celle de l'air, et par le double de l'espace dont la pesanteur fait tomber les corps dans la première seconde. J'ai conclu ce double espace, des expériences de Borda sur la longueur du pendule, qui le donnent égal à 9m,80875. MM. Biot et Arago ont trouvé le rapport de la densité du mercure à celle de l'air, sous la pression 0m,76 et à zéro de température, égal à 10466,82. On aura donc, par la formule newtonienne, la vitesse du son égale à la racine carrée du produit de ces trois nombres, 9m,80875, 0m,76 et 10466,82; ce qui donne 279m,331, pour l'espace décrit par le son dans une seconde sexagésimale. On doit remarquer que, par la loi de Mariote, cette vitesse est constante, quelle que soit la pression, pourvu que la température reste la même. On réduira cette vitesse à la température de 16°, à laquelle on peut supposer que la nouvelle expérience de la vitesse du son a été faite, en la multipliant par la racine carrée de l'unité, augmentée du produit de 16° par la dilatation de l'air, correspondante à un accroissement d'un degré dans la température; dilatation que M. Gay-Lussac a trouvée égale à 0,00375. On a ainsi 287m,59 pour cette vitesse; ce qui diffère de 53m,3, du résultat de la nouvelle expérience sur le son, que M. Arago vient de publier dans le volume du mois précédent, de ces Annales. Il faut multiplier cette vitesse par la racine carrée du rapport des deux chaleurs spécifiques de l'air. Ce rapport important peut être conclu avec une grande exactitude, des expériences intéressantes que MM. Gay-Lussac et Welter font dans ce moment sur la compression de l'air. Quatre de ces expériences faites sous la pression"
+p. 268 (leaf 270)
+- "atmosphérique 757mill., et que ces savans physiciens ont bien voulu me communiquer, m'ont donné pour ce rapport 1,3748. Les résultats extrêmes ne diffèrent pas de ce résultat moyen, d'un cent trente-sixième de sa valeur. Il est très-remarquable que ce rapport soit à fort peu près constant à toutes les pressions et à toutes les températures. Dans les grands intervalles de −20° à 40° et de 142mill. de pression à 2300mill., ce rapport n'a pas varié d'un seizième de sa valeur. En multipliant donc 287m,59 par la racine carrée de 1,3748, on a pour la vitesse du son 337m,202. On doit faire à ce résultat une petite correction dépendante de l'état hygrométrique de l'air; toutes les expériences de MM. Biot, Arago, Gay-Lussac et Welter ayant été faites sur un air privé d'humidité. La vapeur aqueuse répandue dans l'air atmosphérique étant plus légère que ce fluide, le rend moins dense; elle doit donc produire sur la vitesse du son, un effet analogue à celui de la chaleur. Dans la nouvelle expérience sur cette vitesse, les hygromètres à cheveu indiquaient 72°. En partant des expériences de M. Gay-Lussac sur ce genre d'hygromètres, et en supposant avec lui la densité de la vapeur aqueuse égale à 10/16 de la densité de l'air; je trouve 0m,574 pour l'effet hygrométrique de l'air, qu'il faut ajouter à la vitesse précédente. Elle devient ainsi 337m,776. La nouvelle expérience sur le son donne 340m,9: la différence 3m,1 me paraît être dans les limites des petites erreurs dont cette expérience et les éléments de calcul dont j'ai fait usage, sont encore susceptibles."
+- numbers and checks (`laplace1821.py` C1 to C6):
+  | item | printed | agent (Python) | result |
+  |---|---|---|---|
+  | Newton v at 0 degrees from 9,80875 × 0,76 × 10466,82 | 279,331 | 279,3322 | FLAG: 0,0012 m (4 parts per million) |
+  | × sqrt(1 + 16 × 0,00375) = × 1,029563 | 287,59 | 287,59 | PASS |
+  | 340,9 − 287,59 | 53,3 | 53,31 | PASS |
+  | 287,59 × sqrt(1,3748) = × 1,172519 | 337,202 | 337,205 | FLAG: 0,003 m (9 parts per million) |
+  | 337,202 + 0,574 | 337,776 | 337,776 | PASS |
+  | 340,9 − 337,776 | 3,1 | 3,124 | PASS (rounded) |
+  | spread of the four ratios | "d'un cent trente-sixième" of 1,3748 | 0,0101 (so 1,3647 to 1,3849) | arithmetic of the statement only; the four values are not printed |
+  | variation over −20 to +40 degrees and 142 to 2300 mm | "d'un seizième" | 0,0859 of 1,3748 | arithmetic of the statement only |
+- hygrometric correction 0,574: the formula is not printed (hygrometer 72°, density of vapour "10/16" of the air: the image prints "10/16", i.e. 5/8, a value that Gay-Lussac's table gives); gap: **not checkable from the print**.
+- the ratio 1,3748 is "la moyenne" of "quatre de ces expériences faites sous la pression atmosphérique 757 mill." (image: "757mill") that "ces savans physiciens ont bien voulu me communiquer"; the experiments "font dans ce moment": Laplace's note is thus written while the experiments run. The names: Borda (pendulum; use of work); Biot and Arago (density of mercury to air 10466,82; use of work); Gay-Lussac (dilatation 0,00375; hygrometers: use of work); Gay-Lussac and Welter (an act toward Laplace: "ont bien voulu me communiquer": the text says they communicated the experiments: type D tie of the act); Arago (publishes the new experiment on the speed of sound in the previous cahier).
+- the number "0,00375" differs from the OCR "0,00875" (OCR error; image 0,00375).
+```
+
+## 1.7 Chain of the main result and the question (priority story 9, point (e))
+| step | what | page | status |
+|---|---|---|---|
+| 1 | hypothesis: molecules of a gas attract and hold the caloric; their mutual repulsion is the repulsion of the caloric; ranges insensible; attraction of molecules for each other insensible | 18: 183 / 273 | premise (a model of the time, not measured) |
+| 2 | pressure on a spherical envelope = (number n)² × (heat c)² × a factor (1821 a): p = k n² c² | 183, 186 | derivation by the theorem on spheres (printed in the Connaissance des Temps 1824: not found) |
+| 3 | radiation of a molecule ∝ n c²; extinction = q φ(t) | 184, 186 | premise: "il est visible que ce rayonnement sera en raison composée de la densité du calorique ... et de la chaleur propre" (a stated assumption) |
+| 4 | n c² = q φ(t) ⇒ p = n q k φ(t): Mariote's law and the law of Gay-Lussac | 186 to 187 | follows (PASS) |
+| 5 | (b) with attraction of heat by the molecules: p = k n²(c² − i c), n c (c − i′) = q u, i = i′ ⇒ p = q k n u | 273 to 276 | follows (PASS) but i = i′ is an assumption (p. 275) |
+| 6 | specific heats and the ratio | not in tome 18 | **in the book of 1823 only** (see `ch11-sound.md` and 1.1 item 4) |
+| 7 | sound formula: Newton × sqrt(ratio of the two specific heats) | 1816: stated; 1822 (tome 20) p. 266: restated; 1823: derived in the book | the derivation is not in the Annales of 1821 to 1822 |
+| 8 | ratio independent of pressure and temperature | tome 20 p. 268 | measured (four experiments at 757 mm; "n'a pas varié d'un seizième" between −20 and 40 degrees and 142 and 2300 mm): not derived |
+Verdict (e) "Laplace's caloric theory derives the sound formula from first principles": **the theory of tome 18 derives two gas laws; the sound formula and the specific-heat ratio are not in those papers; in the book of 1823 the derivation uses the hypothesis AND the extra assumptions that c + i and u are constant during a vibration.** "First principles" means here a model of the author (the repulsion of caloric), which the book must show as a model of the time.
+Whether the theory proves the theorem of 1816 (priority story 9): the 1816 statement has no proof in the Annales (see `ch11-sound.md`); the proof is printed in 1823; the papers of 1821 to 1822 prepare the premises (the pressure formula) only.
+The specific-heat law ("the heat at constant pressure exceeds that at constant volume by a fixed factor"): not stated in tome 18, 19, 20. In the reprint OCR of 1825, p. 137, the factor "(1 − δ)" is the ratio of the two specific heats and is a function of ρ, c, u (V = function of (kρ²c², ρ, u)): not a constant by derivation.
+
+## 1.8 Not found in source 1 (searches made)
+- Connaissance des Temps for 1824 and 1825: no IA item (searches of S6a; also title search `identifier:connaissancedes*` not repeated). The Oeuvres complètes de Laplace tomes 13 and 14 (`uvrescompltesde13fragoog`, `uvrescompltesde14fragoog`): they are tomes 2 and 3 of the Mécanique céleste (1878), not the Connaissance des Temps papers (OCR: "calorique" 0 hits, "vitesse du son" 0). `uvrescompltesde17fragoog` is the Oeuvres complètes tome 5 (Gauthier-Villars 1882, reprint of the tome 5 of 1825; "TOME CINQUIÈME ... BACHELIER ... 1825"): it holds Livre XII (chapter II: "Sur l'attraction des sphères et sur la répulsion des fluides élastiques", p. 113; chapter III: "De la vitesse du son, du mouvement des fluides élastiques et de la vapeur aqueuse" (table) / "De la vitesse du son et du mouvement des fluides élastiques" (chapter head, p. 133)). Type H (reprint); label OCR.
+- The Connaissance des Temps papers are not the same text as Livre XII chapter II: the Livre of April 1823 (IA `bub_gb_QjEVAAAAQAAJ`, first printing, sheets of April 1823; leaf = page + 11 tested: leaf 100 = p. 89, leaf 118 = p. 107, leaf 119 = p. 108) has, at pp. 88 to 91 (in the "Notice historique", chapter I) the hypothesis and the two laws in words (IMG p. 89 and p. 91), and at pp. 107 to 109 the formulas (1) P = 2π H K ρ² c², (2) ρ c² = q′ Π(u), (3) P = i ρ Π(u), with i = 2π H K q′ (IMG pp. 107 and 108). The same theory in 1823 has no attraction constant i of paper (b) (the "latent heat" i of chapter III is another quantity: see 1.1 item 4). **The title "Développement de la théorie des fluides élastiques, et application de cette théorie à la vitesse du son" is not found in any print I opened.**
+- Page (IMG) of the Livre XII sheets for the sound derivation: not read by me (task `sound`).
+
+## 1.9 Inputs from other persons (source 1)
+| what | from whom | as printed | page | label |
+|---|---|---|---|---|
+| Newton's attraction theorems; Newton's repulsion ∝ 1/distance | Newton | "Newton a démontré ces deux propriétés remarquables ..." | 18: 181 / 182 | IMG / OCR |
+| rejection of "répulsion nulle" between gases | Dalton | "sans supposer avec M. Dalton cette répulsion nulle, supposition qui paraît contraire à l'expérience" | 18: 188 | OCR |
+| law of equal expansion | Gay-Lussac (1821); Dalton and Gay-Lussac (1823) | "la loi reconnue par M. Gay-Lussac" (187 IMG); "la loi de M. Gay-Lussac" (276 IMG); "la belle loi que MM. Dalton et Gay-Lussac nous ont fait connaître" (Livre XII April 1823, p. 91 and p. 108 IMG) | | |
+| latent heat of ice 75 (units of 1 g of water per degree) | Lavoisier and Laplace | "l'expérience que nous avons faite, M. de Lavoisier et moi" | 18: 278 | OCR |
+| latent heat of steam 567 against 532 | Rumford; Southern | | 18: 280 | OCR |
+| heat of hydrogen 3,2936 and 366 2/3 | experiments not named in my OCR (specific heat of gases: Delaroche and Bérard 1813: see `ch11-heats.md`) | | 18: 277 | OCR |
+| Borda's pendulum; Biot and Arago's density ratio 10466,82; Gay-Lussac 0,00375; Gay-Lussac's hygrometer | Borda; Biot, Arago; Gay-Lussac | | 20: 267 to 268 | IMG |
+| experiments "font dans ce moment sur la compression de l'air": four, 757 mm, ratio 1,3748 | Gay-Lussac and Welter ("ont bien voulu me communiquer") | | 20: 267 to 268 | IMG |
+
+## 1.10 Ledger rows (source 1)
+### L-T11-1
+- claim: Laplace read to the Académie des Sciences, on Monday 10 Sept. 1821, a memoir on the attraction of spherical bodies and the repulsion of elastic fluids.
+- class: act
+- source: Annales de chimie et de physique, tome 18 (1821), p. 303 (the report of the sittings); first printing
+- type: D
+- quote: "Séance du lundi 10 septembre. ... M. Laplace lit un Mémoire sur l'Attraction des corps sphériques et sur la Répulsion des fluides élastiques. (Voyez le précédent Cahier.)"
+- translation: "Sitting of Monday 10 September. ... M. Laplace reads a memoir on the attraction of spherical bodies and on the repulsion of elastic fluids. (See the previous cahier.)" (translation by the agent)
+- edition opened: https://archive.org/details/s3id13207860 leaf 307, IMG
+- note: the year 1821 is the year of the volume; the page does not print it. The same paper is printed at p. 181 of the same volume.
+### L-T11-2
+- claim: In 1821 Laplace derives Mariote's law and the law of equal expansion from the hypothesis that the molecules of a gas hold the caloric by attraction and repel each other by the repulsion of the caloric; he names the law as Gay-Lussac's.
+- class: content of a paper
+- source: Annales de chimie et de physique, tome 18 (1821), pp. 183 and 187; first printing
+- type: D
+- quote: "Je suppose ensuite que ces molécules retiennent par leur attraction la chaleur, et que leur répulsion mutuelle est due à la répulsion des molécules de la chaleur" (p. 183); "la fraction ρ/ρ′ est la même pour tous les gaz, ce qui donne la loi reconnue par M. Gay-Lussac" (p. 187; the fraction is printed as a small fraction in the image, read as ρ/ρ′)
+- translation: "I suppose then that these molecules hold the heat by their attraction, and that their mutual repulsion is due to the repulsion of the molecules of heat" (translation by the agent)
+- edition opened: https://archive.org/details/s3id13207860 leaves 187, 191, IMG
+- note: the print has no word "Dalton" with the law; in April 1823 the same law is "la belle loi que MM. Dalton et Gay-Lussac nous ont fait connaître" (Livre XII, p. 91, IMG leaf 102 of `bub_gb_QjEVAAAAQAAJ`).
+### L-T11-3
+- claim: In the note of 1822 Laplace says that the ratio of the specific heats can be concluded from experiments that Gay-Lussac and Welter "font dans ce moment" and that they communicated to him four of them.
+- class: act | tie (an act of Gay-Lussac and Welter toward Laplace: communication)
+- source: Annales de chimie et de physique, tome 20 (1822), pp. 267 to 268; first printing
+- type: D
+- quote: "des expériences intéressantes que MM. Gay-Lussac et Welter font dans ce moment sur la compression de l'air. Quatre de ces expériences faites sous la pression atmosphérique 757mill., et que ces savans physiciens ont bien voulu me communiquer, m'ont donné pour ce rapport 1,3748."
+- translation: "interesting experiments that MM. Gay-Lussac and Welter are making at this moment on the compression of air. Four of these experiments made at atmospheric pressure 757 mm, and which these learned physicists were so kind as to communicate to me, gave me for this ratio 1,3748." (translation by the agent)
+- edition opened: https://archive.org/details/s3id13207880 leaves 269, 270, IMG
+- note: the note is undated; after 22 June 1822 (it cites Arago's report "dans le volume du mois précédent"); one direction only (Gay-Lussac and Welter to Laplace); no reply of Laplace shown.
+### L-T11-4
+- claim: Laplace says in 1822 that the formula he published in the Annales for 1816 multiplies Newton's formula by the square root of the ratio of the specific heat of air at constant pressure to its specific heat at constant volume.
+- class: content of a paper | quote
+- source: Annales de chimie et de physique, tome 20 (1822), p. 266; first printing
+- type: D
+- quote: "La formule de la vitesse du son, que j'ai publiée dans les Annales de Chimie et de Physique, pour l'année 1816, consiste à multiplier la formule newtonienne, par la racine carrée du rapport de la chaleur spécifique de l'air sous une pression constante, à sa chaleur spécifique sous un volume constant."
+- translation: "The formula of the speed of sound that I published in the Annales de Chimie et de Physique for the year 1816 consists in multiplying the Newtonian formula by the square root of the ratio of the specific heat of air under constant pressure to its specific heat under constant volume." (translation by the agent)
+- edition opened: https://archive.org/details/s3id13207880 leaf 268, IMG
+- note: first print in what I read of the words "chaleur spécifique de l'air sous une pression constante ... sous un volume constant" in a text of Laplace: this one (1822); the 1816 print is read by `ch11-sound.md`.
+### L-T11-5
+- claim: In the volume of 1821 Laplace promised the analysis for the Connaissance des Temps of 1824 and a development, with a comparison with experiments, for that of 1825.
+- class: act | quote
+- source: Annales de chimie et de physique, tome 18 (1821), pp. 188 and 280
+- type: D
+- quote: "L'analyse sur laquelle ces divers résultats sont fondés va paraître dans la Connaissance des Temps de 1824." (p. 188, OCR); "Je donnerai, dans la Connaissance des Temps de 1825, de nouveaux développemens de ces formules, et leur comparaison avec les expériences déjà faites" (p. 280, OCR)
+- translation: (translation by the agent) "The analysis on which these results are founded will appear in the Connaissance des Temps for 1824." / "I shall give in the Connaissance des Temps for 1825 new developments of these formulae and their comparison with the experiments already made."
+- edition opened: https://archive.org/details/s3id13207860 leaves 192, 284 (OCR)
+- note: the Connaissance des Temps volumes were not found.
+
+
+# PART 2. SOURCE 2: Biot, "Sur la théorie du son", Journal de physique tome 55 (an X)
+
+## 2.1 Summary of part 2
+1. **The paper is on pp. 173 to 182 of Tome LV, cahier of Fructidor an 10** (IMG). Title as printed: "SUR LA THÉORIE DU SON; Par le cit. BIOT, associé de l'Institut national." The foot of p. 173 and of p. 181 prints "Tome LV. FRUCTIDOR an 10." p. 183 begins the next article (Cotte, observations of 5 to 9 Aug 1802), so the paper ends at p. 182.
+2. **173 against 179 is settled on page images: 173.** The cahier table (PDF index 259, printed p. 244) and the Table générale (PDF index 504, printed p. 479) both print "Sur la théorie du son, par le cit. Biot. 173" (IMG). The "179" seen in the OCR of the Table générale (offset 1,072,452) is an OCR error. Leaf rule (IA `journaldephysiqu55pari`): `fetch.py leaf N` gives page = N − 16 (leaf 193 = p. 177, leaf 198 = p. 182); the PDF 0-based index is page + 15 (index 188 = p. 173).
+3. **Dates (script `calendar11.py`, PASS):** Fructidor an X = Thursday 19 Aug 1802 to Friday 17 Sept 1802 (1 vendémiaire an X = Wednesday 23 Sept 1801). The same cahier prints the title of Cotte's paper "5, 6, 7, 8 et 9 août 1802 (17, 18, 19, 20 et 21 thermidor an X)": the script reproduces these five pairs. **The task text says tome 55 is "Messidor an X = 20 June to 19 July 1802"; the pages print "FRUCTIDOR an 10" (p. 173 and p. 181 foot, IMG). The task text is wrong on this point: 1 messidor an X = 20 June 1802 is checked by the script, but this cahier is the one of fructidor.** The paper has no date of its own. The Institut reading date is not printed ("les recherches que je vais soumettre à l'Institut"). **The cahier is later than 9 Aug 1802** because it prints Cotte's observations of 5 to 9 Aug. The day of publication is not printed.
+4. **Who asked for the work (a tie, document of Biot, p. 173 IMG):** "Le cit. la Place m'ayant engagé à examiner l'influence que pourroient avoir sur la vîtesse du son les variations de température qui accompagnent les dilatations et les condensations de l'air". Laplace is named "le cit. la Place" and only here; no other mention of Laplace in pp. 173 to 182 (OCR counts in pp. 173 to 182: "la Place" 1, "Laplace" 0, "La Place" 0; pp. 173, 176 to 182 also read on images).
+5. **What Biot derives (chain in 2.5):** the speed of sound is the Newtonian speed multiplied by sqrt(1 + k), where k is a coefficient that links the elasticity increase to the condensation through the heat set free. Newton's value is 915 pieds per second; k is not computed from a heat law. **k is fixed from the measured speed of sound itself:** 1038 pieds (the value found "en 1738 par les membres de l'académie des sciences") gives 1 + k = (1038/915)² and k = 0,2869. There is no ratio of two specific heats, no "chaleur spécifique" of air, no hypothesis of caloric, no Laplace factor in the paper. (OCR count of "spécifique" in pp. 173 to 182: 2, both in Lambert's "pesanteur spécifique".) The paper uses "chaleur latente", "chaleur sensible", "chaleur rayonnante" (OCR counts in pp. 173 to 182: "calorique" 2, "latente" 2, "rayonnante" 3, "sensible" 11).
+6. **The premise (p. 178 IMG):** the temperature variations are "regardés comme proportionnels à ces changemens [du volume]". It is a stated assumption ("ce qui sera sensiblement vrai"), not derived. The coefficient is to be found "d'après les expériences faites sur la propagation du son".
+7. **Flags (script `biot1802.py`, last line PASS):** (i) k printed 0,3922 for 1080 pieds, the formula gives 0,3932; with 0,3922 the printed β = 94°,3 does not follow (240 × 0,3922 = 94,13; 240 × 0,3932 = 94,37); (ii) β printed 228° for 80/0,35 = 228,57 (truncation); (iii) the dilatation printed on p. 181 is 0,35 for 80° Réaumur; Laplace in 1822 gives Gay-Lussac's 0,00375 per degree (0,375 over 100 degrees). If the same 0,375 were used for the 80° of Biot's page, β = 213,33, k = 0,889, v = 1257,5 pieds (conditional: the equality of the two intervals is a scale definition not opened in a source). Whether Gay-Lussac's own memoir of 1802 printed 0,35 is not checked here; (iv) units: Biot 1802 gives pieds (915, 1038, 1080 pieds per second), Laplace 1822 gives metres (279,331 m); conversion not found in a source, so the two Newton values are not compared (BRIEF-common.md rule on units).
+8. **Biot's own judgement of his result (p. 182 IMG):** the value k from 1038 is "adopté de préférence, parce qu'il est déduit d'un plus grand nombre d'expériences faites avec le soin et les appareils convenables". The conclusion is that "il est facile de concilier par cette considération le calcul et l'expérience". The paper does not claim a proof.
+
+## 2.2 Head
+| field | value | label |
+|---|---|---|
+| title | "SUR LA THÉORIE DU SON ; Par le cit. BIOT, associé de l'Institut national." | IMG p. 173 |
+| journal | Journal de physique, de chimie et d'histoire naturelle, Tome LV, cahier "FRUCTIDOR an 10", pp. 173 to 182 | IMG pp. 173, 181 |
+| date | cahier 19 Aug to 17 Sept 1802; no day on the paper; later than 9 Aug 1802 (Cotte, same cahier) | IMG pp. 183, 244 |
+| scan | https://archive.org/details/journaldephysiqu55pari (IA metadata of the item: title "Journal de Physique, de Chimie et d'Histoire Naturelle", year 1802; no rights notice in the metadata read; not a Wellcome scan) | |
+| printing | first printing, the cahier bound in the volume | |
+
+## 2.3 Symbol table (IMG pp. 178 to 182)
+| symbol | meaning in the words of the paper | page |
+|---|---|---|
+| p, q, r | "les vîtesses des particules du fluide parallèlement à trois axes rectangulaires x y z", "très-petites" | 178 |
+| ε | "l'élasticité de ces particules" | 178 |
+| Δ | "leur densité dans l'état de mouvement" | 178 |
+| X, Y, Z | "les forces qui leur sont appliquées" (put to 0: "nous faisons abstraction des forces accélératrices") | 178, 180 |
+| Δ′ | "la densité de la particule d'air que l'on considère, avant qu'elle fût ébranlée" (then taken equal to 1) | 179 |
+| s | "une quantité fort-petite", condensation if positive, dilatation if negative; Δ = Δ′ {1 + s} | 179 |
+| β′ | "la variation de température correspondante à une condensation très-petite, comme seroit par exemple 1/100", "exprimé en degrés du thermomètre"; β = 100 β′ | 179 |
+| γ | "l'accroissement de l'élasticité pour une petite variation de température, comme seroit, par exemple, 1/100 de degré" | 179 |
+| k | k = 100 γ β ("l'accroissement que l'on pourra exprimer par k s") | 179 |
+| φ(Δ) | "une fonction quelconque de la densité" = g n H Δ | 179 |
+| g, n, H | "la gravité", "le rapport de la densité du mercure à celle de l'air", "la hauteur du baromètre" | 179 |
+| E, l | E = g n H (1 + k) l.Δ ; l = logarithme | 180 |
+
+## 2.4 Page map (IMG for pp. 173, 176 to 182; OCR for pp. 174, 175, matched to the images where tested)
+```
+p. 173 (pdf 188) IMG
+- does: head; the request of "le cit. la Place"; "On sait que la théorie de Newton sur la propagation du son donne une vîtesse sensiblement plus petite que l'expérience. Les géomètres ont depuis présenté cette théorie sous une forme plus rigoureuse, et ils sont parvenus aux mêmes résultats."; "Il n'est pas rare de voir l'auteur du Livre des principes arriver ainsi comme par une sorte d'inspiration à des conséquences que les calculs les plus rigoureux ont depuis presque toujours confirmées." Starts Newton's explanation (volume of the particles).
+- names: la Place (tie, request); Newton (judgement in print); "les géomètres" (unnamed).
+p. 174 (leaf 190) OCR
+- does: against Newton's correction by the volume of air particles (density of salts; "des hypothèses bien précaires"); "Il est extrêmement douteux aujourd'hui que l'air doive son élasticité à la nature et au diamètre de ses particules, plutôt qu'au calorique dans lequel il est dissous" ("calorique" occurs twice in pp. 173 to 182: here, and on p. 178 "le calorique dégagé ne rencontre pas de corps capable de l'arrêter"; in neither place as a hypothesis on which the formula rests); vapours in the air.
+- names: Newton (judgement).
+p. 175 (leaf 191) OCR
+- does: against Newton's vapours (the academicians' experiments of 1738: fog does not change the speed); "Quelque fortes que me paroissent les preuves que j'ai apportées, je ne les propose cependant qu'avec défiance. Quand on croit découvrir une erreur dans les ouvrages d'un si grand homme et d'un si sage observateur de la nature, il faut longtemps douter et examiner, de peur de se tromper soi-même." Lambert (Berlin Mémoires for 1768): air charged with "vapeurs et d'autres matières hétérogènes"; refuted.
+- names: Newton, Lambert, "membres de l'académie des sciences" 1738 (judgements in print).
+p. 176 (leaf 192) IMG
+- does: Lambert's result (vapours more than a third of the weight of air: "ne peut s'accorder avec les expériences que l'on a faites depuis"), Lambert's memoir of 1772. "Après avoir parlé des tentatives ... je vais en partant de faits bien constatés, exposer une cause à laquelle il paroît très-possible de rapporter leur différence". The principle: "on sait par expérience que l'élasticité de l'air est proportionnelle à sa densité: d'après ce seul fait, on calcule la vîtesse ... et on trouve pour le résultat 915 pieds par seconde, tandis que l'expérience en donne 1038." "Comme il n'y a rien dans la marche du calcul qui ne soit rigoureux, il faut nécessairement que la loi qui lui sert de base ait besoin de quelque modification". Latent and sensible heat of air when condensed and rarefied; thermometer under the pump receiver.
+- number: 915 pieds (Newton's value as printed), 1038 pieds (observed).
+p. 177 (leaf 193) IMG
+- does: thermometer mass in the receiver; "Aussi arrive-t-il que pour des dilatations égales la variation du thermomètre diminue avec les dimensions des récipiens"; in mines, compressed air expanding deposits ice. "Dans la propagation du son les condensations et les dilatations successives de l'air doivent nécessairement occasionner dans les particules qui les éprouvent, des variations de température très-petites du même ordre ... et ces variations doivent influer sur leur élasticité : par conséquent la loi suivant laquelle le ressort de l'air est proportionnel à sa densité, n'a lieu que dans l'état de repos où on laisse reprendre à ce fluide la température qu'il avoit avant le changement de volume qu'on lui fait subir". 
+- assumption: the temperature variation in sound is of the same kind as in the receiver experiments.
+p. 178 (leaf 194) IMG
+- does: finishes the sentence on the quantity of heat; "il est possible qu'il s'en échappe une portion sous forme rayonnante"; the premise (copied in L-T11-8); title in italics "Théorie de la propagation du son en ayant égard à la chaleur développée par les changemens de volume des particules de l'air."; the three equations (1) Δ{dp/dt + X} + dε/dx = 0 and the two like for y and z; (2) dΔ/dt + d(Δp)/dx + d(Δq)/dy + d(Δr)/dz = 0; "Voyez la Mécanique analytique, pag. 496 et suivantes"; "Lorsqu'on fait abstraction de la chaleur, l'élasticité ε est une fonction de la densité Δ".
+- eq: (1), (2) printed. step: standard equations of motion and continuity (use of Lagrange).
+p. 179 (leaf 195) IMG
+- eq: ε = {1 + k s} φ(Δ); Δ = Δ′ {1 + s}; φ(Δ) = g n H Δ. Defines β′, β, γ, k (2.3). "En vertu de ces modifications, l'expression de l'élasticité ε deviendra pendant le mouvement ε = {1 + ks} φ(Δ)". Takes the initial density uniform and equal to 1 "conformément à ce qu'ont fait les auteurs qui ont traité la théorie du son"; "C'est le cas de l'atmosphère quand on n'en considère qu'une couche peu épaisse".
+- assumption: the temperature effect on elasticity is linear in s (k s); initial density uniform.
+p. 180 (leaf 196) IMG
+- eq: ε = g n H {1 + k s}{1 + s} → ε = g n H {1 + (1 + k) s} (terms of order s² dropped); dε/Δ = g n H (1 + k) ds/(1 + s); ∫ dε/Δ = E = g n H (1 + k) l.Δ; −dE = (dp/dt) dx + (dq/dt) dy + (dr/dt) dz; p dx + q dy + r dz = dφ; E = −(dφ/dt) l Δ = −(1/(g n H (1 + k))) dφ/dt [as printed, form unclear in image]; result: d²φ/dt² = g n H (1 + k) { d²φ/dx² + d²φ/dy² + d²φ/dz² }. "Voyez pour ces formules la Mécanique analytique de la Grange, seconde partie, pag. 500." "En supposant k nul, on auroit l'équation ordinaire de la propagation du son".
+- step: check A1, A2 PASS (`biot1802.py`).
+p. 181 (leaf 197) IMG
+- does: "telle que l'ont donné Euler et la Grange, en faisant abstraction de la chaleur rendue sensible par la condensation de l'air. Cette considération ne fait par conséquent qu'augmenter le coefficient g n H dans le rapport de 1 + k à l'unité, k étant toujours un nombre positif: or on sait, et cela peut être démontré directement, que c'est de ce coefficient que dépend la vîtesse de la propagation du son, laquelle est exprimée par √(g n H) en faisant abstraction de la chaleur. Nos formules donneront par conséquent pour cette vîtesse √(g n H) √(1 + k), ou 915 pieds √(1 + k), elle sera ainsi plus grande que par la théorie ordinaire". 
+- k needs a value: "On n'a point encore d'expériences directes, qui fassent connoître les variations de l'élasticité de l'air pour des changemens très-petits de température"; Amontons: spring of air + 1/3 for 80° Réaumur; if uniform: 1/240 per degree, 100 γ = 1/240, k = β/240. Assumption "avec quelques physiciens": bodies in expansion/compression "dégagent ou absorbent autant de chaleur qu'il faudroit leur en ôter ou leur en donner pour les réduire naturellement aux volumes qu'on leur fait occuper"; all heat made sensible goes to the temperature, "sans qu'il se dissipe rien en chaleur rayonnante"; Gay-Lussac's dilatation: 80° gives 0,35; β = 80°/0,35 = 228°; k = 0,95; v = 915 √1,95 = 1277,73 pieds.
+- names: Euler, Lagrange (use of work); Amontons, Gay-Lussac ("expériences très-précises") (use of work).
+p. 182 (leaf 198) IMG
+- does: "Ce résultat est beaucoup plus grand que celui qui est donné par l'expérience, et la différence peut venir ou de ce que l'hypothèse que nous venons d'admettre n'est pas tout-à-fait exacte, ou de ce qu'une partie de la chaleur rendue sensible par la compression se dissipe sous forme rayonnante sans élever la température de l'air". Then k from the speed: 1 + k = (1038)²/(915)², k = 0,2869, β = 68°,856, "c'est-à-dire que lorsque l'on dilate ou que l'on condense du double le volume de l'air, sa température s'abaisse ou s'élève d'environ 69 degrés du thermomètre de Réaumur". With 1080 pieds ("la plus grande que l'on ait trouvée"): k = 0,3922, β = 94°,3. Chooses the first. Close: "il est facile de concilier par cette considération le calcul et l'expérience dans une des théories les plus importantes de la physique mathématique."
+- gap: the print states two reasons for the difference of the first result with the measured value (the hypothesis inexact or radiation); k from the speed of sound is thus a fit, not a prediction.
+```
+
+## 2.5 Chain of the main result
+| step | what | page | status |
+|---|---|---|---|
+| 1 | Newton's value from "élasticité proportionnelle à la densité": 915 pieds against observed 1038 | 176 | premise and printed number (915 not recomputed here) |
+| 2 | air condensed gives heat, rarefied absorbs heat; effect on elasticity | 176 to 177 | observation (pump receiver); premise that sound has the same effect |
+| 3 | temperature variation ∝ volume change | 178 | **premise** ("nous les regarderons comme proportionnels") |
+| 4 | ε = (1 + k s) φ(Δ), φ = g n H Δ | 179 | definition of k |
+| 5 | equations of motion and continuity (Lagrange) → d²φ/dt² = g n H (1 + k) ∇²φ | 178 to 180 | follows (A1, A2 PASS) |
+| 6 | speed = 915 pieds √(1 + k) | 181 | follows |
+| 7 | value of k by Amontons (1/240 per degree) and Gay-Lussac (0,35 for 80°): k = 0,95; speed 1277,73 pieds | 181 | follows (B5, B6, B7 PASS); printed result "beaucoup plus grand" than the experiment |
+| 8 | value of k from the speed 1038: k = 0,2869, β = 68°,856 | 182 | follows (B1, B2 PASS) but circular as a derivation of the speed |
+**Verdict (priority story 2, "Laplace gave the idea to Biot in 1802" or "Biot published it first"), first part, the document of 1802:** (i) "Laplace gave the idea": **supported by Biot's own sentence** (L-T11-6): Biot says "le cit. la Place" urged him ("m'ayant engagé") to examine the effect and to see whether the experiment and the calculation could be reconciled. What the idea was, beyond "examine the influence of the temperature variations", is not printed. (ii) "Biot published it first": the paper is the earliest print in my sources with the heat of compression in the equation of sound (cahier of 19 Aug to 17 Sept 1802); I did not search for an earlier print by Laplace (task `sound` has Laplace 1816 and 1823). (iii) What the 1802 paper contains is the form speed = Newton's speed × √(1 + k), k a coefficient fixed from the measured speed. It does not contain the ratio of the specific heats. √(1 + k) = 1,1344 for k = 0,2869 (agent's number); the ratio 1,3748 is in Laplace 1822. The agent does not claim that 1 + k equals that ratio. (Priority stories 1 and 9: see `ch11-sound.md` and Part 1.)
+Modern comparison: none made (no conversion of units or scales from recollection).
+
+## 2.6 Inputs from others
+| what | from whom | as printed | page | label |
+|---|---|---|---|---|
+| the request to study the effect of the temperature changes | "le cit. la Place" | (see L-T11-6) | 173 | IMG |
+| Newton's theory and its correction | Newton | | 173 to 175 | IMG / OCR |
+| mathematical form of the equations of motion | Euler, Lagrange (Mécanique analytique pp. 496, 500) | "telle que l'ont donné Euler et la Grange" | 180 to 181 | IMG |
+| Lambert's memoirs (1768, 1772) | Lambert | | 175 to 176 | OCR / IMG |
+| 1738 experiment: 1038 pieds | "les membres de l'académie des sciences" | "la valeur trouvée en 1738" | 182 | IMG |
+| elasticity of air increases by 1/3 for 80° Réaumur | Amontons | "d'après les expériences d'Amontons" | 181 | IMG |
+| dilatation 0,35 for 80° | Gay-Lussac | "les expériences très-précises de Gay-Lussac sur la dilatation des gaz" | 181 | IMG |
+
+## 2.7 Ledger rows (source 2)
+### L-T11-6
+- claim: Laplace asked Biot to study the effect of the temperature changes on the speed of sound.
+- class: tie
+- source: Journal de physique, de chimie et d'histoire naturelle, Tome LV (Fructidor an 10), p. 173; first printing
+- type: D
+- quote: "Le cit. la Place m'ayant engagé à examiner l'influence que pourroient avoir sur la vîtesse du son les variations de température qui accompagnent les dilatations et les condensations de l'air, et à chercher, s'il seroit possible de concilier par cette considération l'expérience et le calcul, j'ai fait sur ce sujet, et d'après ces données, les recherches que je vais soumettre à l'Institut."
+- translation: "Citizen La Place having urged me to examine the influence that the temperature variations that accompany the dilatations and condensations of air could have on the speed of sound, and to look whether it would be possible to reconcile experiment and calculation by this consideration, I made on this subject, and from these data, the researches that I am going to submit to the Institute." (translation by the agent)
+- edition opened: https://archive.org/details/journaldephysiqu55pari, PDF index 188 (= p. 173), IMG
+- note: it is Biot's statement; Laplace's side is not shown in this paper. "d'après ces données" is not explained in the paper. The date of the reading at the Institut is not printed.
+### L-T11-7
+- claim: Biot says in 1802 that Newton's theory gives a speed "sensiblement plus petite" than the experiment and that the geometers who recast it found the same result.
+- class: judgement in print
+- source: same, p. 173
+- type: D
+- quote: "On sait que la théorie de Newton sur la propagation du son donne une vîtesse sensiblement plus petite que l'expérience. Les géomètres ont depuis présenté cette théorie sous une forme plus rigoureuse, et ils sont parvenus aux mêmes résultats."
+- translation: "One knows that Newton's theory of the propagation of sound gives a speed distinctly smaller than the experiment. The geometers have since presented this theory in a more rigorous form, and they reached the same results." (translation by the agent)
+- edition opened: same, IMG
+- note: unnamed geometers; the paper names Euler and Lagrange on p. 181 only as the source of the ordinary equation.
+### L-T11-8
+- claim: Biot takes the temperature variations as proportional to the volume changes and plans to find the coefficient from the speed of sound.
+- class: content of a paper
+- source: same, p. 178
+- type: D
+- quote: "les variations correspondantes de la température devant croître avec les changemens que l'on fait subir au volume d'air, nous les regarderons comme proportionnels à ces changemens, ce qui sera sensiblement vrai, sur-tout dans la théorie du son où les condensations et les raréfactions sont comprises dans des limites peu étendues, et nous essayerons ensuite de déterminer, d'après les expériences faites sur la propagation du son, le coefficient de cette proportionnalité."
+- translation: "the corresponding variations of the temperature having to increase with the changes made to the volume of air, we shall regard them as proportional to these changes, which will be nearly true, above all in the theory of sound, where the condensations and rarefactions lie within narrow limits, and we shall try afterwards to determine, from the experiments made on the propagation of sound, the coefficient of this proportionality." (translation by the agent)
+- edition opened: same, PDF index 193 (fetch leaf 194), IMG
+- note: premise, not derived.
+### L-T11-9
+- claim: Biot's formula for the speed of sound is the Newtonian speed times √(1 + k).
+- class: content of a paper
+- source: same, p. 181
+- type: D
+- quote: "Nos formules donneront par conséquent pour cette vîtesse √(g n H) √(1 + k), ou 915 pieds √(1 + k), elle sera ainsi plus grande que par la théorie ordinaire"
+- translation: "Our formulae will therefore give for this speed √(g n H) √(1 + k), or 915 pieds √(1 + k); it will thus be greater than by the ordinary theory" (translation by the agent)
+- edition opened: same, fetch leaf 197, IMG
+- note: the square-root signs are drawn over the symbols in the print; k a "nombre positif".
+### L-T11-10
+- claim: Biot fixes k from the speed of 1738, k = 0,2869, and a temperature change of about 69 degrees Réaumur for doubling or halving the volume.
+- class: content of a paper
+- source: same, p. 182
+- type: D
+- quote: "1 + k = (1038)²/(915)², k = 0,2869 ce qui donne β = 68°,856 c'est-à-dire que lorsque l'on dilate ou que l'on condense du double le volume de l'air, sa température s'abaisse ou s'élève d'environ 69 degrés du thermomètre de Réaumur"
+- translation: "which gives ... that is to say that when one dilates or condenses the volume of air to double, its temperature falls or rises by about 69 degrees of the Réaumur thermometer." (translation by the agent)
+- edition opened: same, fetch leaf 198, IMG
+- note: with 1080 pieds the print gives k = 0,3922 (computed 0,3932) and β = 94°,3: FLAG. The ratio is not a ratio of specific heats.
+### L-T11-11
+- claim: Biot uses Euler's and Lagrange's equation as the case k = 0 (use of work, not a tie).
+- class: use of work
+- source: same, pp. 180 to 181
+- type: D
+- quote: "En supposant k nul, on auroit l'équation ordinaire de la propagation du son, telle que l'ont donné Euler et la Grange, en faisant abstraction de la chaleur rendue sensible par la condensation de l'air."
+- translation: "Supposing k zero, one would have the ordinary equation of the propagation of sound, as Euler and Lagrange gave it, leaving aside the heat made sensible by the condensation of the air." (translation by the agent)
+- edition opened: same, fetch leaves 196, 197, IMG
+- note: the references "Mécanique analytique ... pag. 496 et suivantes" (p. 178) and "seconde partie, pag. 500" (p. 180) are in the print; they were not opened.
+### L-T11-12
+- claim: The paper is in the cahier of Fructidor an 10 (19 Aug to 17 Sept 1802) of Tome LV, pp. 173 to 182; the tables print the page 173.
+- class: act (publication)
+- source: Journal de physique tome 55: p. 173 foot, p. 244 (table of the cahier), p. 479 (Table générale)
+- type: D
+- quote: "Sur la théorie du son, par le cit. Biot. 173" (both tables); foot "Tome LV. FRUCTIDOR an 10."
+- translation: (none needed)
+- edition opened: same, PDF indexes 188, 259, 504, IMG
+- note: the OCR "179" of the Table générale is an OCR error; the dates are computed by `calendar11.py`.
+
+## 2.8 Not found in source 2
+- Biot's own earlier account of the reading to the Institut and its date: not found in this volume (search of the OCR of pp. 173 to 182 for "Institut": 1 hit, p. 173 "que je vais soumettre à l'Institut"; no minute). The procès-verbaux of the Institut are not in my search.
+- The Mécanique analytique pages 496 and 500: not opened (Lagrange's book is source 6, optional).
+
+
+# PART 3. SOURCE 3: Biot, Traité de physique expérimentale et mathématique, tome 2 (1816), chapter on sound
+
+## 3.1 Summary of part 3
+1. **Head (IMG, title page):** "TRAITÉ DE PHYSIQUE EXPÉRIMENTALE ET MATHÉMATIQUE, PAR J. B. BIOT, Membre de l'Académie des Sciences ... TOME SECOND. A PARIS, Chez DETERVILLE, Libraire, rue Hautefeuille, n° 8. 1816." (OCR of the title page; the printed year is 1816, no month.) Livre second "DE L'ACOUSTIQUE", chapter I "De la production et de la propagation du Son"; the speed of sound and the heat of compression are on pp. 12 to 26 and pp. 31 (references). Scan: https://archive.org/details/traitdephysiquee02biot (Duke University Libraries copy, digitized 2011; "Library / Treasure Room" in the OCR; IA metadata of the item: title "Traité de physique expérimentale et mathématique", year 1816; no rights notice read; not a Wellcome scan). Leaf rule: `fetch.py leaf N` gives page = N − 10 (leaf 27 = p. 17); the PDF 0-based index is page + 9 (index 26 = p. 17). The offsets given in the task (34,825; 48,419; 955,215) are not the offsets of my copy of the OCR (my hits: "Laplace" at 40,947 = p. 17 and 56,988 = p. 24; a third at 1,127,526 = Lavoisier and Laplace in another matter); I searched the whole OCR.
+2. **How Biot states the correction in 1816 (priority story 2, second document).** He does not claim it. He attributes it to Laplace twice (IMG): p. 17 "Mais il est une autre cause à laquelle nous n'avons pas eu égard dans le calcul, et qui a été indiquée par M. Laplace; c'est l'influence de la chaleur qui se développe dans l'air par l'effet de la compression." (L-T11-13); p. 24 "l'ingénieuse idée de M. Laplace sur les effets de la chaleur dégagée ou absorbée dans la transmission du son" (L-T11-16). **Neither sentence says "le premier" or tells when or how Laplace gave it.** The Traité does not cite Biot's own paper of 1802: the OCR of the whole tome has 0 hits for "1802", 0 for "Journal de physique" and 0 for "Annales de chimie" (search made), and the pages 15 to 26 and 31 read on images show no such citation (L-T11-18, label NO).
+3. **The formula and the numbers (images pp. 15, 17, 19, 20, 21, 22; script `biot1816.py`, last line PASS, one FLAG on p. 15, see item 6):** Newton's value, by the law that elasticity is proportional to density, is 279,29 √(1 + t · 0,00375) m (density ratio 10463, pressure 0m,76, gravity 9m,8088 at Paris); at 6 degrees 282,42 m "pour la valeur qui convient aux circonstances où ils ont observé"; observed by the members of the Académie "337m,18", which is "moindre de 1/6" than the observed speed. The heat correction: elasticity "gp (1 + ω + Kω) lorsque la densité est D(1 + ω)", with K "un coefficient constant et inconnu"; the speed becomes √(gp (1 + K)/D) = 282,42 √(1 + K); the observed speed fixes **K = 0,4254** (check B1 PASS). Then t′ = aω with a = 115°,99 (B2 PASS): for ω = 1/116, t′ = 1°. For other temperatures: 333,44 √(1 + t · 0,00375) (C1 to C3 PASS).
+4. **K is not a ratio of specific heats.** Biot defines it as the unknown coefficient of the elasticity increase caused by the heat set free, and fixes it by the 1738 speed. The Traité has no "chaleur spécifique" in the sound chapter (OCR: "chaleur spécifique" 0 hits in the whole tome; "spécifique" 6 hits in other matters). The same method as the paper of 1802 (a coefficient fixed from the observed speed), with the temperature step t′ = aω added. **The premise of the heat staying in the molecule during the vibration is printed (p. 19 IMG): "La rapidité même avec laquelle les vibrations se succèdent, doit empêcher cette chaleur dégagée de se disperser, et doit lui donner plus d'influence sur la température."** (L-T11-14)
+5. **Poisson, Delaroche, Bérard, Lagrange, Euler (class use of work).** Poisson: p. 26 "Ces résultats, et ceux que j'ai rapportés plus haut sur la réflexion, sont extraits d'un Mémoire de M. Poisson, inséré dans le 14e cahier du Journal de l'École Polytechnique" (the results cited are the variation with the temperature of the layers and the reflection, not the heat of compression; Poisson is not named on pp. 17 to 24 for the heat; L-T11-17); the same sentence judges that memoir "a étendu leurs résultats, et les a rendus plus rigoureux" (of Newton, Euler, Lagrange). p. 31: "outre le Mémoire de M. Poisson, que j'ai cité plus haut, consulter les Recherches de Lagrange dans les Mémoires de Turin, celles d'Euler dans les Mémoires de Berlin, 1759, 1765; et dans les nouveaux Commentaires de Pétersbourg, tome XVI" (the OCR reads "1769, 1766": the image reads 1759, 1765). Delaroche: only p. 16 "comme nous l'avons éprouvé, Delaroche et moi", experiments on gas mixtures compressed to 30 atmospheres under the sea (a joint work of Biot and Delaroche, on a matter other than heats of gases); Bérard: 0 hits in the tome.
+6. **Flags.** (i) p. 15: sqrt(10463 × 0,76 × 9,8088) = 279,282, printed 279,29 (difference 0,008, 29 parts per million; with 0m,76 and 9m,8088 as printed); the next number 282,42 differs by 0,005 from 279,29 √(1 + 6 × 0,00375) = 282,415 (printed value follows the printed 279,29); (ii) p. 17: the speed increase due to vapour: factor √(0,76/(0,76 − 0,0116)) = 1,00772 = 1 + 1/129,4, printed "1 + 1/130"; the increase "2m,5" is 337,18/130 = 2,59 (printed 2,5; the print's own rounding); (iii) the ratio 1 + K = 1,4254 (Biot 1816) is a number in a print other than Laplace 1822 (1,3748) and Biot 1802 (1,2869); the Newton value of 1816 is 279,29 against Laplace's 279,331 in 1822 (ratio 0,99985; densities 10463 against 10466,82; no equality claimed).
+7. **Order of the prints.** The Traité's year is 1816 and no month is printed on the title page; the date of 23 Dec. 1816 (Laplace) cannot be compared with it from the print: **not found** (the months of publication of the Traité: not searched beyond the title page). On the page the Traité's argument stands without the ratio of the heats; whether it was printed before or after Laplace's note of December 1816 is not shown by the text. (Laplace 1816: see `ch11-sound.md`; the same numbers 282,42 and 337,18 occur in the BRIEF's citation of Laplace 1816 p. 240; I copy no number from `ch11-sound.md`.)
+
+## 3.2 Symbol table (IMG pp. 15 to 22)
+| symbol | meaning in the words of the print | page |
+|---|---|---|
+| D | "la densité initiale d'une molécule aérienne" (the density of the air at rest) | 19 |
+| ω | "une quantité fort petite qui exprime la proportion suivant laquelle cette densité se trouve alors diminuée ou augmentée" (density D(1 + ω)) | 19 |
+| g p | the elasticity ("ressort") at rest (g gravity, p the barometric pressure) | 15, 19 |
+| K | "un coefficient constant et inconnu" (the term K g p ω added to the elasticity) | 19 |
+| t, (t) | the temperature (degrees: the print gives 0,00375 per degree) | 15, 20 |
+| t′ | "un nombre t′ de degrés" by which the particle is heated "en la contenant toujours dans le même espace" | 20 |
+| a | "un coefficient constant qu'il faudra déterminer par les phénomènes mêmes" (t′ = aω) | 21 |
+| T | tension of the vapour of water (0m,031 at 30 degrees, Dalton) | 16 to 17 |
+
+## 3.3 Page map
+```
+p. 12 to 14 (leaves 22 to 24) OCR
+- does: coexistence of small motions (Daniel Bernoulli's remark); the experiments of the members of the Académie between Montlhéry and Montmartre by cannon signal; "la vitesse de la propagation était uniforme"; the value "de 337m,18 par seconde" (OCR damaged here; p. 15 IMG gives 337m,18); the formula with the density 10463 and its independence of the pressure.
+- names: Daniel Bernoulli (use of work), les membres de l'Académie des sciences (1738 by OCR "lySB").
+p. 15 (leaf 25) IMG
+- does: gravity 9m,8088; speed 279,29 √(1 + t · 0,00375); 279m,29 at 0 degrees; 282m,42 at 6 degrees; "Ce résultat est moindre de 1/6 que la vitesse observée 337m,18"; "Newton, et après lui tous les géomètres qui ont calculé la vitesse du son, se sont accordés à la trouver telle que la donne la formule précédente"; Newton's explanation (propagation through the matter of the molecules) begun.
+- number: FLAG 279,29 against 279,282 (see 3.1 item 6).
+p. 16 (leaf 26) IMG
+- does: against Newton: the molecules do not touch even at 30 atmospheres ("Delaroche et moi"); "La valeur de la dilatation donnée par MM. Gay-Lussac et Dalton est d'une exactitude qui ne peut être révoquée en doute; et l'évaluation de la densité de l'air, déduite des expériences que j'ai faites avec M. Arago"; the vapour of water in the air in an extreme case (31 millimetres, Dalton): p − T + (10/16) T = p − 3/8 T.
+p. 17 (leaf 27) IMG
+- does: the speed with vapour: factor √(p/(p − 3/8 T)) = 1 + 1/130 ("n'augmenterait pas la vitesse du son de 1/130, ou de 2m,5 par seconde"); then the sentence on Laplace (L-T11-13); compression gives heat, rarefaction takes heat; the walls of the vessels hide the effect.
+p. 18 (leaf 28) OCR
+- does: the thermometer in the receiver of a pump; "on parvient à en dégager même de la lumière, et à enflammer ainsi des corps combustibles" (fire piston); "les compressions et les dilatations excessivement rapides qu'un corps sonore fait éprouver aux molécules d'air ... doivent alternativement en dégager de la chaleur et les disposer à en absorber."
+p. 19 (leaf 29) IMG
+- does: the heat cannot disperse (L-T11-14); the elasticity gp(1 + ω) without heat, plus the term K g p ω; the new speed √(gp(1 + K)/D).
+- eq: gp, gp(1 + ω), gp(1 + ω + Kω), √(gp/D) → √(gp(1 + K)/D).
+- assumption: "quelle que soit la forme générale de ce terme, lorsque la variation du volume sera fort petite, il doit lui devenir sensiblement proportionnel".
+p. 20 (leaf 30) IMG
+- eq: 282,42 √(1 + K) = 337,18 → K = 0,4254. Then the reasoning for the temperature: the particle compressed slowly keeps temperature (t) and elasticity gp(1 + ω); heated t′ degrees at fixed density its spring becomes 1 + [(t) + t′] 0,00375, divided by 1 + (t) 0,00375; elasticity gp(1 + ω){1 + [(t) + t′]·0,00375}/{1 + (t)·0,00375}.
+p. 21 (leaf 31) IMG
+- eq: t′ = aω; elasticity gp(1 + ω + a·0,00375/(1 + (t)·0,00375) · ω); K = a·0,00375/(1 + (t)·0,00375); (t) = +6 degrees (the Académie's experiments); a = 115°,99; t′ = 115°,99 ω; for ω = 1/116, t′ = 1° "C'est très-probablement ce qui a lieu dans la formation du son."
+- gap: t′ = aω is a proportionality assumed ("on peut sans erreur le supposer proportionnel"); a is found from K and K from the observed speed.
+p. 22 (leaf 32) IMG
+- does: "puisqu'en passant de la température de zéro à celle de 6°, le coefficient 279,29, donné par la théorie, a dû être augmenté de 3m,13; de même le coefficient véritable 337m,18 ... devra être diminué proportionnellement de 3m,74 pour être ramené à la température 0; ce qui le réduit à 333,44"; the speed 333,44 √(1 + t · 0,00375) at any temperature, on the assumption that K stays the same ("supposition qui n'est probablement pas très-éloignée de la vérité"); the changes of heat in the sound "ne sauraient être appréciables par le thermomètre"; sound in vapours as a test of the effect.
+p. 23 (leaf 33) OCR
+- does: vapour of water in a closed space keeps its tension (Deluc, Saussure, Dalton); a sounding body that only compresses and dilates the vapour would produce no sound if no heat were set free; Watt's number for the heat of condensation of steam (OCR "5x5°" damaged, not used).
+p. 24 (leaf 34) IMG
+- does: L-T11-16 and the experiment "par les procédés expliqués page 4": sound is transmitted in vapours "tout aussi bien que dans les gaz"; "l'influence du développement de la chaleur dans ce phénomène est incontestable"; the effect is insensible on the thermometer "que l'on ne demande pourquoi le baromètre n'y varie point".
+p. 25 (leaf 35) OCR
+- does: the air bounded by a fixed surface; reflection; the propagation in layers of unequal temperature (OCR p. 25 to 26).
+p. 26 (leaf 36) IMG
+- does: L-T11-17 (Poisson, 14e cahier); "La théorie du son est une des applications les plus belles et les plus satisfaisantes du calcul. Newton en a jeté les premiers fondemens; Euler et Lagrange y ont ajouté de grandes découvertes".
+p. 31 (leaf 41) IMG
+- does: references (Poisson; Lagrange, Mémoires de Turin; Euler, Mémoires de Berlin 1759, 1765; Nouveaux Commentaires de Pétersbourg, tome XVI).
+```
+
+## 3.4 Chain of the main result
+| step | what | page | status |
+|---|---|---|---|
+| 1 | Newton's value 279,29 √(1 + t·0,00375); at 6 degrees 282,42 | 15 | follows except the last digit (FLAG A1) |
+| 2 | the observed 337,18 is larger by about 1/6 | 15 | printed |
+| 3 | the other explanations (Newton's matter, vapour, density, dilatation) are rejected | 15 to 17 | arguments, the vapour one with numbers (D1 to D4) |
+| 4 | heat of compression "indiquée par M. Laplace" | 17 | attribution |
+| 5 | the heat stays in the particle during the vibration | 19 | **premise** (stated as "doit empêcher") |
+| 6 | the heat adds a term K g p ω to the elasticity, proportional to ω | 19 | **premise** (unknown coefficient) |
+| 7 | speed = √(gp(1 + K)/D) = 282,42 √(1 + K) | 19 to 20 | follows |
+| 8 | K = 0,4254 from the observed speed | 20 | follows (B1 PASS), a fit |
+| 9 | t′ = aω, a = 115,99, t′ = 1° for ω = 1/116 | 20 to 21 | follows (B2, B3 PASS) from the premise of proportionality |
+| 10 | 333,44 √(1 + t·0,00375) for all temperatures | 22 | assumption that K is constant (C1 to C3 PASS) |
+| 11 | test: sound is made in vapours (Biot's experiment) | 22 to 24 | experiment reported, no data given |
+**Verdict (priority story 2, second document):** in 1816 Biot says the idea of the heat of compression "a été indiquée par M. Laplace" and calls it "l'ingénieuse idée de M. Laplace"; he gives no account of the time or form of the indication and does not cite his own paper of 1802. The print supports "the idea is Laplace's" as Biot's statement (type D). It does not support "Biot published it first" as Biot's claim: he does not claim it. Biot's Traité has no theorem on the ratio of the specific heats; K is a fitted number (1 + K = 1,4254).
+
+## 3.5 Inputs from others
+| what | from whom | as printed | page | label |
+|---|---|---|---|---|
+| the idea of the effect of the heat of compression | "M. Laplace" | "qui a été indiquée par M. Laplace" | 17 | IMG |
+| the speed observed, 337,18 m | members of the Académie (1738 by OCR) | "la vitesse observée 337m,18" | 15 | IMG |
+| the dilatation 0,00375 | Gay-Lussac and Dalton | "La valeur de la dilatation donnée par MM. Gay-Lussac et Dalton" | 16 | IMG |
+| the density of air | Biot and Arago | "les expériences que j'ai faites avec M. Arago" | 16 | IMG |
+| the tension of vapour 31 mm at 30° | Dalton | "d'après les expériences de Dalton" | 16 | IMG |
+| equations and results on reflection and on layers | Poisson | "extraits d'un Mémoire de M. Poisson ... 14e cahier" | 26 | IMG |
+| first foundations; great discoveries | Newton; Euler and Lagrange | | 26 | IMG |
+| experiments on gases at 30 atmospheres | Delaroche and Biot | "Delaroche et moi" | 16 | IMG |
+
+## 3.6 Ledger rows (source 3)
+### L-T11-13
+- claim: Biot says in 1816 that the influence of the heat set free by compression on the speed of sound is a cause that Laplace indicated.
+- class: use of work
+- source: Biot, Traité de physique expérimentale et mathématique, tome 2 (Paris, Deterville, 1816), p. 17; first printing
+- type: D
+- quote: "Mais il est une autre cause à laquelle nous n'avons pas eu égard dans le calcul, et qui a été indiquée par M. Laplace; c'est l'influence de la chaleur qui se développe dans l'air par l'effet de la compression."
+- translation: "But there is another cause that we did not take into account in the calculation, and which was indicated by M. Laplace; it is the influence of the heat that develops in the air by the effect of compression." (translation by the agent)
+- edition opened: https://archive.org/details/traitdephysiquee02biot leaf 27 (p. 17), IMG
+- note: no date, no place, no mention of the paper of 1802; "indiquée" does not say "remarquée le premier".
+### L-T11-14
+- claim: Biot states in 1816 that the rapidity of the vibrations prevents the heat set free from spreading.
+- class: content of a paper
+- source: same, p. 19
+- type: D
+- quote: "La rapidité même avec laquelle les vibrations se succèdent, doit empêcher cette chaleur dégagée de se disperser, et doit lui donner plus d'influence sur la température."
+- translation: "The very rapidity with which the vibrations follow each other must prevent this released heat from spreading, and must give it more influence on the temperature." (translation by the agent)
+- edition opened: same, leaf 29, IMG
+- note: premise, not derived; compare with the assumption in Laplace's book (Part 1, 1.1 item 5; see `ch11-sound.md`).
+### L-T11-15
+- claim: Biot's formula for the speed with heat is 282,42 √(1 + K), with K an unknown constant coefficient fixed by the observed speed 337,18 m; K = 0,4254.
+- class: content of a paper
+- source: same, pp. 19 to 20
+- type: D
+- quote: "K étant un coefficient constant et inconnu." (p. 19); "ne le connaissant pas, on peut se servir de cette condition pour le déterminer. On a alors 282,42 √(1 + K) = 337,18; d'où l'on tire K = 0,4254." (p. 20)
+- translation: "K being a constant and unknown coefficient." / "not knowing it, one can use this condition to determine it. One has then ... from which one draws K = 0,4254." (translation by the agent)
+- edition opened: same, leaves 29, 30, IMG
+- note: K is not named as a ratio of heats; check B1 PASS.
+### L-T11-16
+- claim: Biot says that an experiment of his, sound in vapours, tests "the ingenious idea of M. Laplace".
+- class: judgement in print
+- source: same, p. 24
+- type: D
+- quote: "On peut donc ainsi éprouver, par l'expérience, l'ingénieuse idée de M. Laplace sur les effets de la chaleur dégagée ou absorbée dans la transmission du son ; car si l'effet qu'il a supposé n'a pas lieu, les vibrations des corps sonores dans les vapeurs ne doivent absolument y produire aucun son"
+- translation: "One can thus test by experiment the ingenious idea of M. Laplace on the effects of the heat released or absorbed in the transmission of sound; for if the effect that he supposed does not occur, the vibrations of sounding bodies in vapours must produce absolutely no sound" (translation by the agent)
+- edition opened: same, leaf 34, IMG
+- note: "l'effet qu'il a supposé" says Laplace supposed the effect; Biot's experiment is said to be done "par les procédés expliqués page 4" (p. 4 not read); no data printed.
+### L-T11-17
+- claim: Biot cites Poisson's memoir in the 14th cahier of the Journal de l'École polytechnique for results on reflection and the speed with varying temperature, and judges that it extended and made more rigorous the results of Newton, Euler and Lagrange.
+- class: use of work | judgement in print
+- source: same, p. 26
+- type: D
+- quote: "Ces résultats, et ceux que j'ai rapportés plus haut sur la réflexion, sont extraits d'un Mémoire de M. Poisson, inséré dans le 14e cahier du Journal de l'École Polytechnique. ... Newton en a jeté les premiers fondemens; Euler et Lagrange y ont ajouté de grandes découvertes; le Mémoire que nous venons de citer a étendu leurs résultats, et les a rendus plus rigoureux."
+- translation: "These results, and those I reported above on reflection, are extracted from a memoir of M. Poisson, inserted in the 14th cahier of the Journal of the École Polytechnique. ... Newton laid its first foundations; Euler and Lagrange added great discoveries; the memoir we have just cited extended their results and made them more rigorous." (translation by the agent)
+- edition opened: same, leaf 36, IMG
+- note: the "résultats" cited are those of the paragraph on layers of unequal temperature and density; the heat of compression is not attributed to Poisson in this sentence.
+### L-T11-18
+- claim: The Traité of 1816 does not cite Biot's own paper of 1802 in the sound chapter.
+- class: absence
+- source: whole OCR of tome 2 (0 hits for "1802", "Journal de physique", "Annales de chimie") and images pp. 15 to 22, 24, 26, 31
+- type: D (absence in a document)
+- quote: (none; label NO)
+- translation: (none)
+- edition opened: https://archive.org/details/traitdephysiquee02biot, OCR and leaves 25 to 36, 41
+- note: pages 12 to 14, 18, 23, 25 and 27 to 30 read by OCR only (OCR has the sound chapter's text); the OCR search covers all pages.
+
+## 3.7 Not found in source 3
+- The month of publication of the Traité (title page: 1816 only): not found; the order against 23 Dec. 1816 (Laplace) is therefore not decided.
+- p. 4 of the Traité (the procedure for sound in vapours): not read.
+- The sentence "M. Laplace a remarqué le premier": not in the Traité (searched "premier" near "Laplace": the two hits of "Laplace" at pp. 17, 24 give "indiquée" and "idée").
+
+
+# PART 4. SOURCE 4: Poisson, "Mémoire sur la théorie du son", Journal de l'École polytechnique, 14e cahier (printed 1808)
+
+## 4.1 Summary of part 4
+1. **Head (IMG leaf 320 = p. 319):** "MÉMOIRE SUR LA THÉORIE DU SON, Lu à l'Institut le 17 août 1807; Par M. POISSON." Pages 319 to 392 (OCR of the page headers "392 ANALYSE" and the following article "SUITE DE L'ANNONCE", p. 393). 17 August 1807 is a Monday (calendar check D1, PASS). The year of the cahier is 1808 by the metadata of the item (https://archive.org/details/journaldelcolep00fragoog, Google scan, year 1808, "Public domain" notice of the scan; not a Wellcome scan). **The title page of the cahier is not in the OCR of this scan; the month and year of printing are not read from a title page: not found.** Biot cites it as "le 14e cahier" in 1816 (Part 3, L-T11-17).
+2. **Leaf rule of this scan (checked on images):** leaf N shows page N − 1 at pp. 318 to 324; **page 325 is not in this scan** (leaf 325 = p. 324, leaf 326 = p. 326; the sentence "Tous les physiciens ... plus grande" at the foot of p. 324 continues at the head of p. 326 "compression, la chaleur rendue sensible ne fût pas la même que quand ..."). Leaves 332, 358 to 363 are the pages 332, 360 to 365 (leaf = page − 2 from p. 360 on; leaf 359 = p. 361; leaf 360 = p. 362; leaf 361 = p. 363; leaf 362 = p. 364 in my fetch). I verified each page number on the image. **What p. 325 says (it may name an author for the heat remark) is not read: not found.** Other copies of the cahier on archive.org: searched by title and subject; none found with this cahier.
+3. **What the memoir does (IMG pp. 319, 320; OCR for the rest):** theorems on the propagation and reflection of sound, "indépendans des mouvemens particuliers des molécules d'air et de la cause qui a produit le son" (p. 319), with the equation of motion for a fluid under general forces (§1, p. 329 to 330), the sphericity of the wave in the general case (p. 320), reflection on ellipsoids, paraboloids, hyperboloids (p. 323 to 324), the "Examen des différentes circonstances physiques" (§21 to 22, pp. 360 to 364), the motion of an air line without the small-velocity assumption (§23, pp. 364 ff.), temperature and density varying with height (p. 327 to 328 and later), and a heavy chain (p. 391 to 392).
+4. **The heat term (IMG p. 332, p. 360, p. 363):** Poisson adds to the elasticity gh(1 + γ) "un terme de la forme g h . k γ", with k "un coefficient constant, dont nous déterminerons la valeur dans la suite de ce Mémoire" (p. 332, §3). The speed is a, with a² = (gh/D)(1 + k) (p. 360). k is fixed by the observed 337,18 m/s of the Académie (1738) and the computed 282,42 m/s at 6 degrees: k = 0,4254 (p. 362). Then he computes the temperature rise: ω = mγ, k = 0,00375 m/(1 + 0,00375 θ), m = 115°,99 for θ = 6; a compression of 1/116 heats by one degree (p. 363). **The memoir has no specific heats, no ratio of heats and no "calorique": OCR searches of pp. 319 to 392 for "spécifique", "calorique" give 0 hits.** The structure is the same as Biot 1816 (a fitted constant); the digits are the same as Biot 1816 pp. 19 to 21 (Part 3). The memoir says the heat effect cannot be found a priori: "il est donc impossible de déterminer, à priori, l'augmentation de l'élasticité due au développement de chaleur" (p. 326).
+5. **Names (OCR over pp. 319 to 392, p. 325 absent):** Lagrange ("M. Lagrange est le premier qui ait soumis ce mouvement à l'analyse mathématique", p. 319, IMG); Euler (p. 326: he thought the difference came from neglecting the square of the velocity); Newton (p. 364: "que Newton a remarquée, le premier, entre la vitesse du son donnée par le calcul, et celle qui résulte de l'observation", IMG); Daniel Bernoulli (p. 320, IMG); Gay-Lussac (p. 360, 0,00375 per degree); Biot and Arago (p. 362: the density ratio 10475,68, "Physique de M. Haüy, page 299"); Saussure (p. 361, vapour); Legendre, Lacroix (p. 364, p. 366 ff.); **Laplace** only for: the method of integration of partial differential equations (pp. 328, 364, in the OCR p. 329 "M. Laplace s'en était déjà servi pour déterminer la vitesse du son dans le cas où l'on fait abstraction d'une dimension de l'air", about a definite integral), the spherical-harmonic expansion and "Mécanique céleste; liv. III, chap. II" (OCR, the page of the hit not checked) and "le 10.e livre de la Mécanique céleste" for the fall of temperature with height (p. 327, IMG). **Not Laplace for the heat remark; not Biot for the heat remark** (pages read: 319 to 320, 324, 326 to 327, 332, 360 to 364, 366 by image; rest by OCR search).
+6. **Verdict for priority story 8 ("Poisson's paper of 1808 developed Laplace's remark").** The print does not support it. (i) Poisson does not name Laplace for the heat of compression in any page read (p. 325 not available). (ii) Poisson's k is a fitted constant, as in Biot 1816; the memoir has no factor that equals c_p/c_v or its root. (iii) What the memoir adds on the heat: the term gh·kγ in the equations of motion (§3), the numbers k = 0,4254 and m = 115,99, the remark that k depends on temperature (p. 361: "ces expériences offriraient aussi un moyen de reconnaître si la quantité k varie sensiblement avec la température de l'air"). (iv) The verdict "developed Laplace's remark" would need a sentence of Poisson that attributes the remark to Laplace: **not found**. For priority story 2: Poisson 1808 names no one for the heat term in the pages read.
+7. **Flags (script `poisson1808.py`, last line PASS; 4 FLAG lines):** B1: p. 362 prints "279m,395" for sqrt(gh/D); with g = 9m,7979 (p. 361), h = 0m,76, ratio 10475,68 (p. 362) the root is 279,296; the next printed value 282,42 matches 279,296 (B2 ok) and not 279,395 (which gives 282,52). **A misprint in the print.** B6: "surpasse d'un cinquième" (0,2); the ratio is 0,194 (printed in words, rounded). B7: p. 361 prints "1 + 1/16" for sqrt(1 + 30 × 0,00375); computed 1 + 1/18,26 (0,0548 against 0,0625). B8: p. 360 text prints "0,09375" for the expansion per degree; the formulas on p. 360 and 363 print 0,00375. Priority and bearing: none of these four changes the conclusions; each is a printed value that does not follow from the printed inputs.
+
+## 4.2 Symbol table (IMG pp. 332, 360 to 364)
+| symbol | meaning in the words of the print | page |
+|---|---|---|
+| D | "la densité ... dans toute l'étendue de la masse d'air, avant que le mouvement ait commencé" | 332 |
+| h | "la hauteur du baromètre" | 332 |
+| g | "la gravité" (unit: density of mercury); g = 9m,7979 | 332, 361 |
+| gh | "la pression correspondante à la densité D ... la mesure de l'élasticité de l'air" | 332 |
+| γ | "la condensation, positive ou négative des molécules d'air" (density D(1 + γ)) | 332 |
+| k | "un coefficient constant" in the term gh . kγ | 332 |
+| a | "cette quantité a qui représente la vitesse du son", a² = (gh/D)(1 + k) | 360 |
+| n | the temperature in centigrade degrees; "0,00375" the expansion per degree | 360 |
+| k′ | "ce que devient k à la même température" | 360 |
+| θ, ω | temperature; "le nombre de degrés dont cette compression ferait monter le thermomètre" | 362 |
+| m | ω = mγ ("proportionnelle") | 363 |
+
+## 4.3 Page map
+```
+p. 319 to 320 (leaves 320, 321) IMG
+- does: states the aim; Lagrange first; Lagrange and Euler assumed the velocity of the molecules depends only on the distance; Poisson shows in the general case the wave stays spherical.
+p. 324 to 326 (leaves 325, 326) IMG
+- does: reflection (ellipsoid, paraboloid, hyperboloid, conic); "Il existe une différence sensible entre la vitesse du son, calculée d'après la théorie, et celle qui résulte de l'expérience."
+- p. 325: not in the scan.
+- p. 326: heat cannot be fixed a priori; the heat effect "incontestable"; to compare the calculated and observed speeds "on déterminera la quantité de chaleur rendue sensible dans la production du son, et employée à augmenter l'élasticité de l'air"; Euler's view; the line-of-air treatment.
+p. 327 (leaf 327) IMG: "(quand on néglige la correction due au développement de la chaleur)"; variation of temperature with height (Mécanique céleste, livre 10).
+p. 332 (leaf 332) IMG: §3 the term gh . kγ.
+p. 360 to 361 (leaves 358, 359) IMG: §21: a² = (gh/D)(1 + k); variation with temperature; moisture (Saussure); §22 begins with g = 9m,7979, h = 0m,76.
+p. 362 (leaf 360) IMG: 10475,68 (Biot and Arago, Haüy p. 299); 279m,395 [FLAG]; 282m,42; the Académie 1738; k = 0,4254.
+p. 363 (leaf 361) IMG: the pressure after heating by ω and compressing slowly; ω = mγ; k = (0,00375 m)/(1 + 0,00375 θ); m = 115°,99; 1/116; "(116°).γ".
+p. 364 (leaf 362) IMG: "on fera disparaître la différence que Newton a remarquée, le premier ..."; §23 an air line without the small-velocity assumption; Laplace's and Legendre's methods named for the integration.
+p. 366 (leaf 364) IMG: the two particular integrals; no heat.
+p. 391 to 392: the heavy chain (OCR).
+```
+
+## 4.4 Chain of the main result (heat part)
+| step | what | page | status |
+|---|---|---|---|
+| 1 | pressure gh(1 + γ) if the temperature does not vary (law of Mariotte) | 332 | printed |
+| 2 | the compression heats; "la variation de température proportionnelle à cette condensation" | 332 | **premise** |
+| 3 | add a term gh . kγ, k constant | 332 | **premise** (form of the term) |
+| 4 | a² = (gh/D)(1 + k) | 360 | follows (SymPy A2) |
+| 5 | 279,296 (misprint 279,395); 282,42 at 6 degrees | 361 to 362 | B1, B2 |
+| 6 | observed 337,18 (Académie 1738) gives k = 0,4254 | 362 | follows (B3), a fit |
+| 7 | ω = mγ; gas expansion law; k = 0,00375 m/(1 + 0,00375 θ) | 363 | follows from the premise ω = mγ (SymPy A1 PASS) |
+| 8 | m = 115°,99; 1/116 compression gives one degree | 363 | follows (B4) |
+| 9 | "on fera disparaître la différence que Newton a remarquée, le premier" | 364 | judgement; the temperature rise "qu'on ne peut vérifier par aucune expérience directe" |
+
+## 4.5 Ledger rows (source 4)
+### L-T11-19
+- claim: Poisson reads a memoir on the theory of sound to the Institut on 17 August 1807; it is printed in the 14e cahier of the Journal de l'École polytechnique at pp. 319 to 392.
+- class: tie (date of reading, printed)
+- source: Journal de l'École polytechnique, 14e cahier, p. 319
+- type: D
+- quote: "Lu à l'Institut le 17 août 1807; Par M. Poisson."
+- translation: "Read to the Institut on 17 August 1807; by M. Poisson." (translation by the agent)
+- edition opened: https://archive.org/details/journaldelcolep00fragoog leaf 320, IMG
+- note: the year of printing (1808) comes from the item metadata; title page of the cahier not read.
+### L-T11-20
+- claim: Poisson names Lagrange as the first to subject the motion of air to mathematical analysis.
+- class: judgement in print
+- source: same, p. 319
+- type: D
+- quote: "M. Lagrange est le premier qui ait soumis ce mouvement à l'analyse mathématique, et qui en ait déduit les points principaux de la théorie du son."
+- translation: "M. Lagrange is the first who subjected this motion to mathematical analysis, and who deduced from it the principal points of the theory of sound." (translation by the agent)
+- edition opened: leaf 320, IMG
+- note: concerns the analysis, not the heat.
+### L-T11-21
+- claim: Poisson introduces a heat term in the elasticity: gh . kγ, with k a constant to be determined later.
+- class: content of a paper
+- source: same, p. 332 (§3)
+- type: D
+- quote: "on peut supposer la variation de température proportionnelle à cette condensation; il faudra donc ajouter à la quantité g h (1 + γ), un terme de la forme g h . k γ, pour avoir l'élasticité de l'air pendant le mouvement, k étant un coefficient constant, dont nous déterminerons la valeur dans la suite de ce Mémoire."
+- translation: "one can suppose the variation of temperature proportional to this condensation; one will therefore have to add to the quantity gh(1 + γ) a term of the form gh . kγ, to have the elasticity of the air during the motion, k being a constant coefficient, whose value we shall determine in the sequel of this memoir." (translation by the agent)
+- edition opened: leaf 332, IMG
+- note: premise in print; no author named for it on p. 332.
+### L-T11-22
+- claim: Poisson says the heat effect cannot be found a priori but is "incontestable", and plans to determine it by comparing the calculated and observed speeds.
+- class: content of a paper
+- source: same, p. 326
+- type: D
+- quote: "il est donc impossible de déterminer, à priori, l'augmentation de l'élasticité due au développement de chaleur qui accompagne la propagation du son. Quoi qu'il en soit, cet accroissement n'en est pas moins incontestable, et l'on ne saurait douter qu'il n'influe sur la vitesse du son."
+- translation: "it is therefore impossible to determine a priori the increase of elasticity due to the development of heat that accompanies the propagation of sound. However that may be, this increase is no less incontestable, and one cannot doubt that it influences the speed of sound." (translation by the agent)
+- edition opened: leaf 326, IMG
+- note: the sentences before ("... la chaleur rendue sensible ne fût pas la même que quand nous comprimons un volume d'air dans un vaisseau fermé") start on p. 325, which is not in this scan.
+### L-T11-23
+- claim: Poisson fixes k from the observed 337,18 m/s and the computed 282,42 m/s: k = 0,4254; the temperature rise is 115°,99 per unit condensation, one degree for a compression of 1/116.
+- class: content of a paper
+- source: same, pp. 362 to 363
+- type: D
+- quote: "Pour accorder le calcul et l'observation, il suffit de faire (282m,42) . √(1 + k) = 337m,18, équation d'où l'on tire k = 0,4254." (p. 362); "d'où l'on tire m = 115°,99, en prenant θ = 6°, et k = 0,4254; par conséquent, si la dilatation ou la compression a été de 1/116, la température a dû s'abaisser ou s'élever d'un degré centigrade" (p. 363)
+- translation: "To make calculation and observation agree, it suffices to make ... from which one draws k = 0,4254." / "from which one draws m = 115°,99, taking θ = 6° and k = 0,4254; consequently, if the dilatation or the compression was 1/116, the temperature must have fallen or risen by one degree centigrade" (translation by the agent)
+- edition opened: leaves 360, 361, IMG
+- note: same numbers as Biot 1816 pp. 20 to 21 (Part 3, L-T11-15); the print of p. 362 has 279,395 for 279,296 (FLAG B1).
+### L-T11-24
+- claim: Poisson says the hypothesis about the temperature rise cannot be tested directly and that with it one removes the difference that Newton was the first to remark.
+- class: judgement in print
+- source: same, pp. 363 to 364
+- type: D
+- quote: "En admettant ce résultat, qu'on ne peut vérifier par aucune expérience directe, on fera disparaître la différence que Newton a remarquée, le premier, entre la vitesse du son donnée par le calcul, et celle qui résulte de l'observation."
+- translation: "By admitting this result, which one cannot verify by any direct experiment, one will make disappear the difference that Newton remarked, the first, between the speed of sound given by calculation and that which results from observation." (translation by the agent)
+- edition opened: leaves 361, 362, IMG
+- note: here the "first" is said of Newton and of the difference; the heat remark is attributed to no one in this sentence.
+### L-T11-25
+- claim: In pages 319 to 392 of the memoir (except p. 325, not in the scan), Laplace is named for methods of integration, for spherical harmonics and for the tenth book of the Mécanique céleste, and is not named for the heat of compression; Biot is named only for the density of air.
+- class: absence
+- source: OCR of the whole memoir, images pp. 326 to 327, 360 to 364
+- type: D (absence in a document)
+- quote: (none; label NO) The hits: p. 327 "(Voyez le 10.e livre de la Mécanique céleste)"; p. 362 "selon MM. Biot et Arago (Physique de M. Haüy, page 299)".
+- translation: (none)
+- edition opened: leaf 327, leaf 360, IMG; OCR of the item for the rest
+- note: p. 325 not read: "not found".
+
+## 4.6 Inputs from others
+| what | from whom | as printed | page | label |
+|---|---|---|---|---|
+| observed speed 337m,18, six degrees, line of about 29000 m | "les membres de l'Académie des Sciences" (Mémoires, 1738) | "(Mémoires de cette Académie, pour l'année 1738)" | 362 | IMG |
+| density ratio 10475,68 | Biot and Arago | "Physique de M. Haüy, page 299" | 362 | IMG |
+| expansion 0,00375 per degree (text prints 0,09375) | Gay-Lussac | "les expériences de M. Gai-Lussac" | 360 | IMG |
+| density of vapour 5 to 7; 1/72 of the mass | Saussure | "Essai sur l'Hygrométrie" | 361 | IMG |
+| fall of temperature with height | the 10th book of the Mécanique céleste (Laplace) | "(Voyez le 10.e livre de la Mécanique céleste)" | 327 | IMG |
+| principle of coexistence of small oscillations | Daniel Bernoulli | "le principe de Daniel Bernoulli" | 320 | IMG |
+| the first analysis of the motion of air | Lagrange | "est le premier" | 319 | IMG |
+| the observed excess over the calculation | Newton | "que Newton a remarquée, le premier" | 364 | IMG |
+
+## 4.7 Not found in source 4
+- p. 325 of the cahier (not in the Google scan); the title page of the cahier (month, year); the page count of the end of the memoir by the table (the table image not read; end p. 392 by OCR headers).
+- A sentence in which Poisson attributes the heat term to Laplace or to Biot: not found in the pages read.
+- The mention of Poisson 1808 in Laplace 1816 or 1823: see `ch11-sound.md` (not copied).
+
+
+# PART 5. SOURCE 5: Poisson, "Sur la vitesse du son", Annales de chimie et de physique, tome 23 (1823), pp. 5 to 16
+
+## 5.1 Summary of part 5
+1. **Head (IMG leaf 9 = p. 5):** "ANNALES DE CHIMIE ET DE PHYSIQUE. Sur la Vitesse du son. Par M. POISSON." It is the first article of tome 23. Title page of the tome (OCR leaf 5): "ANNALES DE CHIMIE ET DE PHYSIQUE, Par MM. GAY-LUSSAC et ARAGO. TOME VINGT-TROISIÈME. A PARIS, Chez CROCHARD ... 1823." Pages 5 to 16 (p. 16 ends the article; a memoir of Chevreul begins on p. 16, IMG). Scan: https://archive.org/details/s3id13207910 (Wellcome Library, Digitized by the Internet Archive in 2019; item page: Creative Commons Public Domain Mark, read in the item metadata; see Decision W). Leaf rule (checked on the images): leaf = page + 4 (leaf 15 = p. 11; leaf 20 = p. 16). **The month of the issue is not printed on pages 5 to 16, and I did not establish it from a table of the tome.** The tome contains the session of "lundi 12 mai 1823" (OCR offset 344,313); 12 May 1823 is a Monday (check C1 PASS).
+2. **The first sentence (IMG p. 5):** "La vitesse du son dans l'air, déduite de la formule que Newton a donnée pour l'exprimer, diffère, comme on sait, de la vitesse directement observée, laquelle surpasse la vitesse calculée d'un cinquième environ." Then Lagrange: he explained nothing particular about "cet accroissement d'élasticité" (p. 6); "c'est à M. Laplace que nous devons d'en avoir assigné la véritable cause et d'avoir ainsi complètement expliqué et fait disparaître la différence entre la formule de Newton et l'observation." (p. 6). **The attribution is explicit and complete: the cause is Laplace's.**
+3. **What Poisson says of his own memoir (p. 6 to 7, IMG):** "Dans mon Mémoire sur la théorie du son, qui fait partie du 14e Cahier du Journal de l'Ecole Polytechnique, j'ai eu égard aux variations de température qui accompagnent les vibrations de l'air ... en la désignant par a, j'ai trouvé pour sa valeur : a = √[(gh/D)(1 + αω/((1 + αθ)γ))]" (eq. 1). "A l'époque, déjà éloignée (en 1807), où j'ai écrit ce Mémoire, les physiciens n'avaient encore fait aucune expérience qui pût servir à déterminer ω : je renversai donc la question; et, en égalant l'expression de a à la vitesse du son observée, j'en déduisis la valeur de ω que je trouvai égale à un degré, pour une compression de 1/116 à-peu-près." (p. 7). The equation (1) is the 1808 formula under other letters: with ω = mγ the factor is 1 + αm/(1 + αθ) = 1 + k(1808) (SymPy A5 PASS). **Poisson's k of 1808 (p. 332) is the k of 1823 minus one**: k(1808) = 0,4254, k(1823) is the ratio of the specific heats (item 4).
+4. **The new result (pp. 7 to 14, IMG):** from the experiment of Clément and Desormes (published in the Journal de physique, November 1819, "page 334" on the image; the OCR reads 354): pressures P = 0m,7665, P − P′ = 0m,01381, P − P″ = 0m,00361 give γ = 0,01355 (eq. 2), k = 1 + (P − P″)P′/((P″ − P′)P″) = **1,3492** (p. 10), ω = 1°,321 (eq. 6), and with h/D = 8327m,66 (inputs not printed; they are 0,76 × 10466,82 × (1 + 0,00375 × 12,5) by check B10) and g = 9m,8087, **a = 331m,97** (eq. 4, p. 10). The Bureau des Longitudes' 340m,89 at 15°,9 exceeds it by 8m,92, of which 2m,69 is due to temperature and humidity, "ainsi la vitesse calculée est trop petite de 6m,23; ce qu'on peut attribuer aux erreurs de l'observation et des données du calcul" (p. 10). Footnote p. 10: "M. Laplace a réduit cette différence des deux vitesses à moitié, en calculant la valeur de k, d'après des expériences de MM. Gay-Lussac et Welter non encore publiées." (the OCR reads "Weber"; the image reads Welter). **A test: the sentence "k = 1,3750" is not on pp. 5 to 16: the OCR search for 1,3750 (also with "i" for "1", with spaces) gives 0 hits in the whole tome; the page image p. 10 prints k = 1,3492.**
+5. **The heat balance and the ratio (pp. 11 to 14, IMG).** Poisson: "M. Laplace a donné, pour exprimer la vitesse du son, une formule qui revient à l'équation (4), en y représentant par k le rapport de la chaleur spécifique de l'air sous une pression constante, à sa chaleur spécifique sous un volume constant, et conservant aux autres lettres leurs significations précédentes. Il a conclu ce résultat des hypothèses qu'il a faites pour expliquer la loi de Mariotte et celle de la dilatation des gaz; mais on peut aussi déduire la nouvelle formule de M. Laplace, de l'équation (1) citée au commencement de cet article, laquelle est fondée sur ces mêmes lois regardées comme des données de l'expérience, ce qui la rend indépendante de toute explication particulière." (pp. 11 to 12). His derivation (pp. 12 to 13): the condensation γ equals that of a cooling by n at constant pressure, γ = αn/(1 + αθ) (eq. 5); N is the heat needed to heat a mass of air from θ − n to θ at constant pressure; compress it suddenly to its first volume: temperature θ + ω; let it cool at constant volume to θ − n; the heat lost is "regardée comme proportionnelle à la petite diminution ω + n de température", c(ω + n), c the heat to raise it one degree at constant volume; the heat communicated equals the heat lost: N = c(ω + n), so N/(cn) = 1 + ω/n; "le rapport N/(cn) est évidemment celui des deux chaleurs spécifiques de l'air à la température θ"; called k, so a = √[(gh/D) k] "ce qu'il s'agissait de démontrer" (p. 13). Equation (4): **a = √(gh/D · k): k appears under the root with the print's symbol k, the ratio itself, not its square root.**
+6. **Further results (pp. 14 to 16):** ω = (k − 1)(1 + αθ)γ/α = (k − 1)(266°,7 + θ)γ (eq. 6; 1/α = 800°/3 = 266°,7); the hypothesis "L'expérience peut seule nous apprendre comment le rapport k dépend de la température et de la densité de l'air; elle paraît indiquer qu'il est indépendant de ces deux élémens (Mécanique céleste, livre XII, page 127); admettons donc cette hypothèse" (p. 14); for a mass in a vessel "imperméable à la chaleur": 1 + αθ = (ρ/D)^(k−1) (eq. 7) and p = P(ρ/D)^k (eq. 8): "la force élastique de l'air croîtra pendant la compression sans perte de chaleur, comme la puissance k de la densité" (p. 15). "Lagrange avait trouvé qu'on satisfait à la vitesse du son observée, en supposant l'élasticité de l'air proportionnelle à la puissance 4/3 à-peu-près de la densité (Mémoires de Turin, tome II, page 153); ce qui s'accorde, d'après la valeur de k, avec le résultat que nous énonçons." (pp. 15 to 16; the exponent is read as a fraction 4 over 3 on the image). Last sentence: the formulas hold for all gases and mixtures of gas and vapour "pourvu que l'on n'étende pas la compression au-delà du point où la vapeur commence à se liquéfier : elles supposent seulement que le rapport k des deux chaleurs spécifiques soit invariable et donné pour chaque gaz ou mélange en particulier" (p. 16).
+7. **What Poisson 1823 assumes about the heat (story d).** (i) The laws of Mariotte and of Gay-Lussac (α = 0,00375), as data of experiment, not as consequences of a theory of heat (p. 12). (ii) Heat as a quantity N that is communicated and lost, with N equal to the heat lost in a closed sequence of states ("il est nécessaire que la quantité de chaleur N qui lui avait été communiquée soit égale à celle qu'elle a perdue", p. 13); (iii) the heat lost proportional to the fall of temperature, with c constant ("qu'on pourra regarder comme proportionnelle", p. 13); (iv) the compression sudden, with no heat lost to the walls during it (p. 13 "comprime subitement"; p. 8, p. 11 the vessel of Clément and Desormes absorbs "d'un peu moins d'un cinquième de degré" of heat, p. 11); (v) ω proportional to γ for small γ (p. 7 "assez petite pour que ω lui soit proportionnelle"); (vi) k independent of θ and density, admitted from experiment (p. 14). **The print states that the result is "indépendante de toute explication particulière" of the two gas laws; it does not say that Laplace's hypothesis is not needed for the heat itself.** Poisson keeps a conserved quantity of heat and a constant specific heat.
+8. **Verdicts.** Priority story 8 (Poisson 1808 "developed" Laplace's remark): in 1823 Poisson attributes the cause to Laplace in full ("c'est à M. Laplace que nous devons d'en avoir assigné la véritable cause") and describes his own memoir as having "eu égard aux variations de température"; he does not say that his 1808 memoir developed or received Laplace's remark; he says the 1808 coefficient ω was deduced backward from the observed speed ("je renversai donc la question"). Priority story 9 (Laplace's caloric theory derives the sound formula from first principles) is for source 7. Story (d): partly supported; see item 7. Story (c) (Poisson 1808 contains Laplace's factor): the 1823 text itself shows the 1808 and 1823 formulae differ in what they fix: 1808 fixes a constant from the observed speed; 1823 gives k as the measured ratio of heats; the factor (1 + k(1808)) equals k(1823) only by definition (A5), and the value differs: 1,4254 (1808, fitted) against 1,3492 (1823, from the experiment). Story (f): the 1823 print writes the ratio with k and the formula a = √(gh/D · k).
+9. **Flags (script `poisson1823.py`, last line PASS, 0 FLAG):** all printed values of p. 10 and p. 11 follow from the printed inputs (B1 to B9). The inputs of h/D = 8327m,66 are not printed; check B10 reproduces it with 0m,76 and 10466,82 (the density ratio of Laplace 1822, Part 1); this identifies the data but the page does not say it (label inference). The OCR errors found against the image: 0,00875 for 0,00375 (p. 7), 8827 for 8327 (p. 10), "Weber" for "Welter" (p. 10), page 354 for 334 (p. 7), "1°5321" for 1°,321 (p. 11).
+10. **Order of the prints (story b), what the prints show.** Biot 1802; Poisson, read 17 Aug 1807 (Monday), printed in the cahier of 1808 (year from item metadata); Biot, Traité 1816 (no month); Laplace, note of 23 Dec 1816 (a Monday) and later; Poisson 1823 (month not established); Laplace 1823 (the Mécanique céleste sheet date: see `ch11-sound.md`, status PARTIAL, nothing copied). In the printed order Biot 1802 comes first and carries the heat correction (Part 2), without Laplace's ratio. Poisson 1823 states that the cause was assigned by Laplace; Biot 1802 names Laplace once, in the words "le cit. la Place m'ayant engagé" (Part 2).
+
+## 5.2 Symbol table (IMG pp. 6 to 16)
+| symbol | meaning in the words of the print | page |
+|---|---|---|
+| a | the speed of sound | 6, 10 |
+| g, h | "la gravité", "la hauteur barométrique" | 6 |
+| D | "le rapport de la densité de l'air à celle du mercure" (here D is the density ratio air to mercury, h/D = 8327m,66) | 7 |
+| θ | "la température de l'air" | 7 |
+| ω | "l'augmentation de cette température correspondant à une condensation γ" | 7 |
+| γ | the condensation (small; ω proportional to it) | 7 |
+| α | "le coefficient de la dilatation des gaz", 0,00375 | 7 |
+| P, P′, P″, D, D′, D″ | the pressures and densities of the experiment of Clément and Desormes | 7 to 8 |
+| k | "le rapport de la chaleur spécifique de l'air sous une pression constante, à sa chaleur spécifique sous un volume constant" | 11, 13 |
+| n | the small variation of temperature of the equivalent cooling at constant pressure | 12 |
+| N | the quantity of heat to heat a mass of air from θ − n to θ at constant pressure | 12 |
+| c | the quantity of heat to raise the mass one degree at constant volume | 13 |
+
+## 5.3 Page map
+```
+p. 5 (leaf 9) IMG: title; Newton's formula; the observed speed larger by about a fifth; Lagrange's first researches.
+p. 6 (leaf 10) IMG: Lagrange's remark on a larger ratio of elasticity to density; "c'est à M. Laplace que nous devons d'en avoir assigné la véritable cause"; the cause = the release of heat; Poisson's memoir of the 14e cahier; eq. (1).
+p. 7 (leaf 11) IMG: the symbols; "en 1807"; "je renversai donc la question"; 1 degree for 1/116; Clément and Desormes (Journal de physique, Nov. 1819); the experiment described.
+p. 8 to 9 (leaves 12, 13) IMG: the experiment; equations (2), (3), (4); k defined by the pressures.
+p. 10 (leaf 14) IMG: the data; k = 1,3492; h/D = 8327m,66; g = 9m,8087; a = 331m,97; the Bureau des Longitudes 340m,89; footnote on Laplace (k from Gay-Lussac and Welter).
+p. 11 (leaf 15) IMG: ω = 1°,321 and 1°,513; the vessel's absorption; "M. Laplace a donné ... une formule qui revient à l'équation (4)".
+p. 12 to 13 (leaves 16, 17) IMG: the derivation of k as the ratio of specific heats; eq. (5).
+p. 14 (leaf 18) IMG: eq. (6); the hypothesis that k does not depend on temperature and density (Mécanique céleste, livre XII, p. 127).
+p. 15 to 16 (leaves 19, 20) IMG: eq. (7), (8); Lagrange's exponent; gases and mixtures; the article ends; Chevreul's memoir begins.
+```
+
+## 5.4 Chain of the main result
+| step | what | page | status |
+|---|---|---|---|
+| 1 | the 1808 formula (1) with ω fitted to the observed speed | 6 to 7 | recalled from 1808 (A5) |
+| 2 | γ and ω from the pressures of the experiment of Clément and Desormes | 7 to 9 | eq. (2), (3) from the laws of Mariotte and Gay-Lussac |
+| 3 | k = 1 + (P − P″)P′/((P″ − P′)P″) = 1,3492 and a = 331m,97 | 9 to 10 | follows (B1 to B4) |
+| 4 | N/(cn) = 1 + ω/n is the ratio of the two specific heats | 12 to 13 | **premise**: the heat balance with c constant and proportional loss |
+| 5 | a = √(gh/D · k) is Laplace's formula | 11 to 13 | follows from step 4 |
+| 6 | ω = (k − 1)(266°,7 + θ)γ | 14 | follows (A3) |
+| 7 | p = P(ρ/D)^k without loss of heat | 14 to 15 | **premise**: k constant (A4) |
+| 8 | Lagrange's exponent 4/3 agrees with k | 15 to 16 | judgement (k = 1,3492 against 4/3: difference 0,0159) |
+
+## 5.5 Inputs from others
+| what | from whom | as printed | page | label |
+|---|---|---|---|---|
+| Newton's formula; the excess of the observed speed | Newton (formula); "on sait" | "la formule que Newton a donnée" | 5 | IMG |
+| the first rigorous analysis, and the remark on a larger rate of elasticity | Lagrange | "Lorsque Lagrange, dans ses premières recherches sur la théorie du son" | 5 to 6 | IMG |
+| the opinion on the extent of the vibrations | Euler | "contre l'opinion d'Euler" | 5 | IMG |
+| the true cause: the release of heat | Laplace | "c'est à M. Laplace que nous devons d'en avoir assigné la véritable cause" | 6 | IMG |
+| the experiment on the compression and the expansion | MM. Clément and Desormes | "une expérience très-ingénieuse" | 7 | IMG |
+| the observed speed 340m,89 at 15°,9 | "Les membres du Bureau des Longitudes" | as printed | 10 | IMG |
+| the values of k from experiments of Gay-Lussac and Welter | Laplace (the footnote) | "non encore publiées" | 10 | IMG |
+| k independent of temperature and density | experiment; "Mécanique céleste, livre XII, page 127" | | 14 | IMG |
+| the exponent 4/3 | Lagrange | "Mémoires de Turin, page 153" | 15 to 16 | IMG |
+
+## 5.6 Ledger rows (source 5)
+### L-T11-26
+- claim: In 1823 Poisson says that the true cause of the difference between Newton's formula and the observation, the release of heat in compression, was assigned by Laplace, who explained the difference completely.
+- class: judgement in print
+- source: Annales de chimie et de physique, tome 23 (1823), p. 6; first printing
+- type: D
+- quote: "c'est à M. Laplace que nous devons d'en avoir assigné la véritable cause et d'avoir ainsi complètement expliqué et fait disparaître la différence entre la formule de Newton et l'observation."
+- translation: "it is to M. Laplace that we owe having assigned its true cause and thus having completely explained and made disappear the difference between Newton's formula and the observation." (translation by the agent)
+- edition opened: https://archive.org/details/s3id13207910 leaf 10, IMG
+- note: no date for Laplace's work in this sentence.
+### L-T11-27
+- claim: Poisson says in 1823 that he had regard in 1807 to the temperature variations in the vibrations of air and found ω = one degree for a compression of about 1/116, by reversing the question.
+- class: content of a paper | use of work
+- source: same, pp. 6 to 7
+- type: D
+- quote: "A l'époque, déjà éloignée (en 1807), où j'ai écrit ce Mémoire, les physiciens n'avaient encore fait aucune expérience qui pût servir à déterminer ω : je renversai donc la question ; et, en égalant l'expression de a à la vitesse du son observée, j'en déduisis la valeur de ω que je trouvai égale à un degré, pour une compression de 1/116 à-peu-près."
+- translation: "At the already distant time (in 1807) when I wrote this memoir, physicists had made no experiment yet that could serve to determine ω: I therefore reversed the question; and by equating the expression of a to the observed speed of sound, I deduced the value of ω that I found equal to one degree, for a compression of about 1/116." (translation by the agent)
+- edition opened: leaves 10, 11, IMG
+- note: agrees with the 1808 print (m = 115°,99, 1/116; Part 4, L-T11-23).
+### L-T11-28
+- claim: Poisson says that Laplace gave a formula equal to his equation (4), with k the ratio of the specific heat at constant pressure to the specific heat at constant volume, that Laplace deduced it from hypotheses about the laws of Mariotte and of gas expansion, and that it can also be deduced from Poisson's equation (1), founded on those laws as data of experiment, "independent of any particular explanation".
+- class: content of a paper | judgement in print
+- source: same, pp. 11 to 12
+- type: D
+- quote: "M. Laplace a donné, pour exprimer la vitesse du son, une formule qui revient à l'équation (4), en y représentant par k le rapport de la chaleur spécifique de l'air sous une pression constante, à sa chaleur spécifique sous un volume constant, et conservant aux autres lettres leurs significations précédentes. Il a conclu ce résultat des hypothèses qu'il a faites pour expliquer la loi de Mariotte et celle de la dilatation des gaz ; mais on peut aussi déduire la nouvelle formule de M. Laplace, de l'équation (1) citée au commencement de cet article, laquelle est fondée sur ces mêmes lois regardées comme des données de l'expérience, ce qui la rend indépendante de toute explication particulière."
+- translation: "M. Laplace has given, to express the speed of sound, a formula that comes back to equation (4), representing in it by k the ratio of the specific heat of air under constant pressure to its specific heat under constant volume, and keeping for the other letters their previous meanings. He concluded this result from the hypotheses that he made to explain the law of Mariotte and that of the expansion of gases; but one can also deduce M. Laplace's new formula from equation (1) cited at the beginning of this article, which is founded on these same laws considered as data of experiment, which makes it independent of any particular explanation." (translation by the agent)
+- edition opened: leaves 15, 16, IMG
+- note: "la nouvelle formule de M. Laplace" is the print's phrase; no date or place.
+### L-T11-29
+- claim: Poisson derives k as the ratio N/(cn) of the heats from a heat balance in which heat is communicated and lost, the loss proportional to the fall of temperature.
+- class: content of a paper
+- source: same, pp. 12 to 13
+- type: D
+- quote: "il est nécessaire que la quantité de chaleur N qui lui avait été communiquée soit égale à celle qu'elle a perdue ; on aura donc : N = c (ω + n) ; ... Or, le rapport N/(cn) est évidemment celui des deux chaleurs spécifiques de l'air à la température θ, l'une sous une pression constante, et l'autre sous un volume constant ; ce rapport étant donc représenté par k, on aura : 1 + ω/n = k, et, par conséquent, a = √(gh/D · k) ; ce qu'il s'agissait de démontrer."
+- translation: "it is necessary that the quantity of heat N that had been communicated to it be equal to that which it has lost; one will have therefore: ... Now the ratio N/(cn) is evidently that of the two specific heats of air at the temperature θ, the one under constant pressure and the other under constant volume; this ratio being therefore represented by k, one will have: ... and therefore ...; which was to be demonstrated." (translation by the agent)
+- edition opened: leaves 16, 17, IMG
+- note: "quantité de chaleur ... qu'on pourra regarder comme proportionnelle à la petite diminution ω + n de température" (p. 12 to 13) is the premise.
+### L-T11-30
+- claim: Poisson's experiment-based values: k = 1,3492; ω = 1°,321; a = 331m,97; the observed 340m,89 exceeds it by 8m,92, of which 2m,69 is from temperature and humidity, leaving a calculated speed too small by 6m,23.
+- class: content of a paper
+- source: same, pp. 10 to 11
+- type: D
+- quote: "k = 1,3492." / "a = 331m,97." / "ainsi la vitesse calculée est trop petite de 6m,23 ; ce qu'on peut attribuer aux erreurs de l'observation et des données du calcul" / "M. Laplace a réduit cette différence des deux vitesses à moitié, en calculant la valeur de k, d'après des expériences de MM. Gay-Lussac et Welter non encore publiées."
+- translation: "... thus the calculated speed is too small by 6m,23; which can be attributed to the errors of observation and of the data of the calculation" / "M. Laplace has reduced this difference of the two speeds to a half, by calculating the value of k from experiments of MM. Gay-Lussac and Welter not yet published." (translation by the agent)
+- edition opened: leaf 14, IMG
+- note: the sentence "k = 1,3750" is not in this article (0 hits).
+### L-T11-31
+- claim: Poisson admits, from experiment, that k does not depend on temperature and density, and cites the Mécanique céleste, livre XII, p. 127.
+- class: use of work
+- source: same, p. 14
+- type: D
+- quote: "L'expérience peut seule nous apprendre comment le rapport k dépend de la température et de la densité de l'air ; elle paraît indiquer qu'il est indépendant de ces deux élémens (*) ; admettons donc cette hypothèse" with the footnote "(*) Mécanique céleste, livre XII, page 127."
+- translation: "Experiment alone can teach us how the ratio k depends on the temperature and the density of air; it appears to indicate that it is independent of these two elements; let us therefore admit this hypothesis" (translation by the agent)
+- edition opened: leaf 18, IMG
+- note: the page 127 of the Mécanique céleste, livre XII: see `ch11-sound.md` (not copied here).
+### L-T11-32
+- claim: Poisson says that Lagrange found the observed speed by taking the elasticity proportional to about the 4/3 power of the density, which agrees with the value of k.
+- class: use of work | judgement in print
+- source: same, pp. 15 to 16
+- type: D
+- quote: "Lagrange avait trouvé qu'on satisfait à la vitesse du son observée, en supposant l'élasticité de l'air proportionnelle à la puissance 4/3 à-peu-près de la densité (*) ; ce qui s'accorde, d'après la valeur de k, avec le résultat que nous énonçons." with "(*) Tome II des anciens Mémoires de Turin, page 153."
+- translation: "Lagrange had found that one satisfies the observed speed of sound by supposing the elasticity of air proportional to about the 4/3 power of the density; which agrees, according to the value of k, with the result that we state." (translation by the agent)
+- edition opened: leaves 19, 20, IMG
+- note: the print writes the exponent as a fraction; I read 4 over 3 on the image; k = 1,3492 against 4/3 differs by 0,0159.
+
+## 5.7 Not found in source 5
+- The month of the issue of tome 23 that holds the article: not found (no table of the tome read).
+- The sentence "k = 1,3750": not found (see 5.1 item 4).
+- Laplace's dates for the formula that Poisson calls "la nouvelle formule de M. Laplace": not in the text; the Laplace prints: see `ch11-sound.md`.
+
+
+# PART 6. SOURCES 6 AND 7: not reached (6), story tests, timeline, equations, dates, episodes, sites and tools
+
+## 6.1 Summary of the whole report (under 300 words)
+Sources 1 to 5 are read on page images, with six scripts ending PASS and 32 ledger rows. Source 6 (Lagrange, Euler) is not reached.
+
+**Findings.** (1) Biot 1802 (fructidor an X; after 9 Aug 1802) is the earliest print in my sources with the heat of compression in the equation of sound; it names Laplace once ("le cit. la Place m'ayant engagé à examiner ..."), and fits a coefficient k = 0,2869 to the observed 1038 pieds; no ratio of heats. (2) Poisson, read 17 Aug 1807 (Monday), printed 1808, adds a term gh·kγ and fits k = 0,4254; it names no one for the heat term in the pages read; **page 325 is missing in the scan**. (3) Biot 1816 prints the same digits (282,42; 337,18; 0,4254; 115,99; 1/116), credits "M. Laplace" twice, and does not cite his own 1802 paper. (4) Laplace 1821 (tome 18) derives two gas laws, not the sound formula; the 1822 note restates the factor in words and gives 1,3748. (5) Poisson 1823 says "c'est à M. Laplace que nous devons d'en avoir assigné la véritable cause", derives k as the ratio of the two specific heats without Laplace's explanation of the gas laws, and gets k = 1,3492; the sentence "k = 1,3750" is not in it.
+
+**Flags.** 10 FLAG lines in four scripts, each a printed value that does not follow from the printed inputs (for instance 279,395 for 279,296 on Poisson 1808 p. 362). The task text "Messidor an X" is wrong: the page prints "FRUCTIDOR an 10".
+
+**Not found.** Connaissance des Temps 1824 and 1825; months of Biot 1816 and Poisson 1823; Newton's prints (not opened). Laplace 1816 and 1823: see `ch11-sound.md`.
+
+## 6.2 Source 6: Lagrange 1760, Euler 1759 to 1760
+**Not reached.** Reason: sources 1 to 5 took the working time; the items are optional in the task. What the prints I read say of them: Biot 1816 p. 31 lists "Recherches de Lagrange dans les Mémoires de Turin, celles d'Euler dans les Mémoires de Berlin, 1759, 1765; et dans les nouveaux Commentaires de Pétersbourg, tome XVI" (IMG); Poisson 1808 p. 319 and p. 326 (Lagrange first; Euler's view on the square of the velocity); Poisson 1823 p. 5 to 6 and p. 15 to 16 ("Mémoires de Turin, tome II, page 153"; exponent 4/3). No page of Lagrange or Euler was opened, so no ledger row.
+
+## 6.3 Timeline of the prints (first statement of the heat correction)
+| print | date (as printed or established) | page of the first statement | formula (symbols as printed) | predecessor named | label |
+|---|---|---|---|---|---|
+| Newton, Principia 1687, 1713, 1726 | not opened | not opened | not opened | not opened | not found |
+| Lagrange (Turin) 1759 to 1760; Euler (Berlin) 1759 to 1760 | not reached (6.2) | not reached | not reached | not reached | not reached |
+| Biot, Journal de physique t. 55 | Fructidor an X (19 Aug to 17 Sept 1802; after 9 Aug 1802) | p. 173 (the sentence on Laplace); p. 176 to 179 the effect | speed = 915 pieds √(1 + k); k = 0,2869 | "le cit. la Place m'ayant engagé" | IMG |
+| Poisson, Journal de l'École polytechnique, 14e cahier | read 17 Aug 1807 (Monday); cahier year 1808 (item metadata) | p. 326 (a priori impossible, effect "incontestable"); p. 332 (the term gh . kγ) | a² = (gh/D)(1 + k); k = 0,4254 | none for the heat term in the pages read; p. 325 not in the scan | IMG |
+| Biot, Traité t. 2 | 1816 (no month on the title page) | p. 17 | gp(1 + ω + Kω); speed √(gp(1 + K)/D) = 282,42 √(1 + K); K = 0,4254 | "M. Laplace" (pp. 17, 24) | IMG |
+| Laplace, Annales (note of 23 Dec. 1816, a Monday) | 23 Dec. 1816 | see `ch11-sound.md` | see `ch11-sound.md` | see `ch11-sound.md` | not copied |
+| Laplace, Annales t. 18 (papers (a) and (b)) | 1821; read at the Académie Monday 10 Sept. 1821 (a) | pp. 181 to 190, 273 to 280 (no sound, no heat ratio) | p = k n² c² (p. 186) | Gay-Lussac (law) | IMG |
+| Laplace, Annales t. 20, note | 1822, after 22 June 1822 (the cahier of July inferred) | p. 266 | "multiplier la formule newtonienne, par la racine carrée du rapport de la chaleur spécifique de l'air sous une pression constante, à sa chaleur spécifique sous un volume constant"; 1,3748 | his own formula "que j'ai publiée ... pour l'année 1816" | IMG |
+| Poisson, Annales t. 23 | 1823 (month not established) | p. 6 (attribution), p. 11 (Laplace's formula = eq. 4), p. 13 (derivation) | a = √(gh/D · k); k = 1,3492 | Laplace (cause, formula); Lagrange | IMG |
+| Laplace, Mécanique céleste livre XII (sheets) | 1823 | see `ch11-sound.md` | see `ch11-sound.md` | see `ch11-sound.md` | not copied |
+
+## 6.4 Equation table (symbols as printed)
+| author, print | symbol of the effect | equation | value | page |
+|---|---|---|---|---|
+| Biot 1802 | k (k s in the elasticity ε) | ε = (1 + k s) φ(Δ), φ(Δ) = g n H Δ; speed = 915 pieds √(1 + k) | k = 0,2869 | 179, 181, 182 |
+| Poisson 1808 | k (term g h . k γ) | elasticity g h (1 + γ + kγ); a² = (gh/D)(1 + k) | k = 0,4254 | 332, 360, 362 |
+| Poisson 1808 | m (ω = mγ) | k = 0,00375 m/(1 + 0,00375 θ) | m = 115°,99 | 363 |
+| Biot 1816 | K | elasticity g p (1 + ω + Kω); √(gp(1 + K)/D) | K = 0,4254; a = 115°,99 | 19, 20, 21 |
+| Laplace 1822 | (the ratio in words) | Newton × √(ratio of the specific heat at constant pressure to the specific heat at constant volume) | 1,3748 | tome 20, 266 to 268 |
+| Poisson 1823 | k (ratio of the two specific heats) | a = √(gh/D (1 + αω/((1 + αθ)γ))) (1); a = √(gh/D · k) (4); ω = (k − 1)(1 + αθ)γ/α (6); p = P (ρ/D)^k (8) | k = 1,3492 | 6, 9, 14, 15 |
+| Laplace 1816, 1823 | see `ch11-sound.md` | | | |
+Relation (SymPy A5 in `poisson1823.py`): k(Poisson 1823) = 1 + k(Poisson 1808), with ω = mγ. The 1808 and 1823 values differ: 1 + 0,4254 = 1,4254 (fitted to 337,18) against 1,3492 (from the experiment of Clément and Desormes); Laplace 1822: 1,3748.
+
+## 6.5 Tests of the stories (a) to (f)
+**(a) "Laplace gave the remark to Biot in 1802."** Supported in a narrow form. Biot 1802 p. 173 (IMG, L-T11-6): "Le cit. la Place m'ayant engagé à examiner l'influence que pourroient avoir sur la vîtesse du son les variations de température qui accompagnent les dilatations et les condensations de l'air". The print says Laplace urged Biot to examine the effect of the temperature variations. It does not say that Laplace gave a remark, a formula or the ratio of the heats; the day of the conversation is not printed; the cahier is after 9 Aug 1802. Later prints: Biot 1816 p. 17 "indiquée par M. Laplace" (L-T11-13); Poisson 1823 p. 6 "c'est à M. Laplace que nous devons d'en avoir assigné la véritable cause" (L-T11-26). Wording to use: "Biot says Laplace engaged him to examine ...".
+
+**(b) "Biot published the heat correction first."** In the order of printing in my sources, yes for the form (heat set free adds a term to the elasticity): Biot 1802; then Poisson (read 17 Aug 1807, printed 1808); Biot 1816 (no month); Laplace, note of 23 Dec. 1816 (see `ch11-sound.md`); Laplace 1821 to 1822; Poisson 1823; Laplace 1823 (see `ch11-sound.md`). Three limits: (i) Biot himself credits Laplace as the one who engaged him (1802) and who indicated the cause (1816); (ii) the 1802 paper has a fitted coefficient, not the ratio of the heats; (iii) I did not search for a print of Laplace before 1802 on this point.
+
+**(c) "Poisson 1808 contains Laplace's factor."** No. The factor of Laplace is the square root of the ratio of the two specific heats (Laplace 1822 p. 266, in words). Poisson 1808 prints a² = (gh/D)(1 + k) with k a fitted constant (0,4254); OCR search of pp. 319 to 392 for "spécifique", "calorique": 0 hits. Poisson in 1823 (p. 11) says Laplace's formula "revient à l'équation (4)" of 1823, with k the ratio of the heats; the 1808 expression is of the same form under (1 + k(1808)), but the identification with the ratio of heats and the value 1,3492 are in 1823 only (A5).
+
+**(d) "Poisson 1823 proves that Laplace's hypothesis is not needed."** Partly. Poisson p. 12: the formula can be deduced from his eq. (1), "fondée sur ces mêmes lois regardées comme des données de l'expérience, ce qui la rend indépendante de toute explication particulière": independent of Laplace's explanation of the two gas laws (L-T11-28). The derivation assumes: the laws of Mariotte and Gay-Lussac as data; a quantity of heat N communicated and lost, equal over the closed sequence; loss proportional to the temperature fall with c constant; sudden compression without loss to the walls; ω proportional to γ; k independent of temperature and density (admitted from experiment, p. 14). The print does not say "Laplace's hypothesis is not needed"; it says the formula does not depend on a particular explanation of the gas laws. Poisson keeps heat as a conserved quantity.
+
+**(e) "Laplace's caloric theory derives the sound formula from first principles."** Not supported by the Annales of 1821 to 1822 (Part 1, 1.7): tome 18 derives the laws of Mariotte and Gay-Lussac from the repulsion of caloric; the ratio of the heats and the sound formula are not in it; tome 20 p. 266 to 268 restates the formula in words and gives the ratio as measured (1,3748; "Il est très-remarquable que ce rapport soit à fort peu près constant"). The derivation is in the book of 1823: see `ch11-sound.md`; its premises: the repulsion of caloric and the constancy of the heat of a molecule during a vibration.
+
+**(f) "The factor is √(c_p/c_v), written as c_p over c_v by Laplace."** The factor is the square root of the ratio: Laplace 1822 p. 266 says so in words. The print's own words: "la racine carrée du rapport de la chaleur spécifique de l'air sous une pression constante, à sa chaleur spécifique sous un volume constant" (Laplace 1822, L-T11-4); "le rapport de la chaleur spécifique de l'air sous une pression constante, à sa chaleur spécifique sous un volume constant" (Poisson 1823, p. 11). **No symbol "c_p", "c_v", "γ" for the ratio, and no word "adiabatique", on any page image that I read.** Poisson 1823 writes the ratio as k and the formula as a = √(gh/D · k) (k under the root, not √k). Laplace's own symbol in the book: see `ch11-sound.md`; the reprint OCR (type H) writes (1 − δ) (Part 1, 1.1 item 4), not c_p/c_v.
+
+## 6.6 Dates and weekdays (script `calendar11.py`, `poisson1808.py`, `poisson1823.py`)
+| date | weekday | what | label |
+|---|---|---|---|
+| 1 vendémiaire an X = 23 Sept 1801 | Wednesday | start of the year of Biot's paper | calendar check |
+| fructidor an X = 19 Aug to 17 Sept 1802 | Thursday to Friday | the cahier of Biot 1802 (IMG p. 173) | IMG |
+| 17 to 21 thermidor an X = 5 to 9 Aug 1802 | | Cotte's observations in the same cahier | IMG |
+| 17 Aug 1807 | Monday | Poisson reads at the Institut (IMG p. 319) | IMG |
+| 23 Dec 1816 | Monday | Laplace's note (date from the task; page in `ch11-sound.md`) | calendar check |
+| 10 Sept 1821 | Monday | Laplace reads at the Académie (Annales 18 p. 303) | IMG |
+| 22 July 1822 | Monday | session of the "Supplément à l'extrait de la séance du 22 juillet 1822" (tome 20, table, p. 294) | OCR |
+| 12 May 1823 | Monday | session in tome 23 (OCR) | OCR |
+Print dates not established: Poisson 1808 cahier (year 1808 from item metadata); Biot 1816 (no month); Poisson 1823 (no month).
+
+## 6.7 Episode proposals (three, each with the print to open)
+1. **"Le cit. la Place m'ayant engagé".** Biot's one sentence of 1802: the request, the fitted coefficient k = 0,2869 against 1038 pieds, no ratio of heats. Print: Journal de physique t. 55, p. 173 and pp. 178 to 182. Wording: "Biot says Laplace engaged him".
+2. **Four authors, one set of digits.** Poisson 1808 p. 362 to 363 and Biot 1816 pp. 19 to 21 print 282,42; 337,18; 0,4254; 115,99; 1/116. Biot 1816 p. 26 cites Poisson's memoir for results on reflection and the layers; the heat derivation is not said to be Poisson's. The print gives no sentence on who took the numbers from whom: write only the coincidence.
+3. **1823: the cause is named, the ratio is measured.** Poisson 1823 p. 6 attributes the cause to Laplace; p. 10 computes 331,97 against the observed 340,89 (6,23 m short); footnote: Laplace halves the difference with Gay-Lussac and Welter's unpublished experiments; Laplace 1822 p. 268 prints k = 1,3748 and 337,202.
+
+## 6.8 Not found (whole report)
+- Connaissance des Temps for 1824 and 1825 (Laplace's analysis and development): no scan found.
+- Month of Biot's Traité tome 2 (1816); month of the cahier of Poisson 1808 and of tome 23 (Poisson 1823); title page of the cahier of Poisson 1808.
+- Page 325 of Poisson 1808 (absent in the scan `journaldelcolep00fragoog`); no other copy of the cahier found.
+- Newton's prints; Lagrange 1760; Euler 1759 to 1760 (not opened).
+- The sentence "k = 1,3750" (not in Poisson 1823 pp. 5 to 16; the print gives 1,3492 and Laplace 1822 gives 1,3748).
+- The Mécanique céleste sheet date and Laplace 1816 and 1823 pages: see `ch11-sound.md` (status PARTIAL when I wrote; nothing copied).
+- A unit conversion (Paris foot to metre): conversion not found in a source; none made.
+
+## 6.9 Sites and tools
+- Sites (archive.org): `s3id13207860` (Annales 18), `s3id13207870` (19), `s3id13207880` (20), `s3id13207910` (23), `s3id13207990` (table), `journaldephysiqu55pari`, `traitdephysiquee02biot`, `journaldelcolep00fragoog`, `bub_gb_QjEVAAAAQAAJ`. Wellcome items: Public Domain Mark read in the item metadata (Decision W; tome 23 also: "Creative Commons, Public Domain Mark").
+- Tools: `fetch.py` (ocr, meta, leaf; W=1300), `grep_ocr.py`, `pdfpages.py` (PyMuPDF), SymPy, Python datetime. Scripts in `code/ch11/step6-checks/theory/`: `laplace1821.py`, `calendar11.py`, `biot1802.py`, `biot1816.py`, `poisson1808.py`, `poisson1823.py`, `append_part.py`.
+- Failures: Git Bash failed (command space); used PowerShell and Python. MCP servers kb, bookmark-agent and others failed to connect; not used. OCR errors corrected on images: 179 for 173, "1769, 1766" for 1759, 1765, 0,00875 for 0,00375, 8827 for 8327, "Weber" for "Welter", 354 for 334, 279,395 vs 279,296 (a printing misprint, not OCR). IA search for another copy of the cahier of Poisson 1808: none; `journal-de-lecole-polytechnique-vol-7, -8, -9` returned an HTML page, not text.
+
+
+## REPORT 18.4 lives of Laplace (1795 to 1827), Poisson, Biot, Desormes, Clément, Delaroche, Bérard and Welter; new rows for Gay-Lussac and Berthollet; tie events T-1 to T-15 and "no tie found"; timeline 1738 to 1827; 28 rows V11; images (none downloaded); usual stories tested (file `ch11-lives.md`)
+
+STATUS: COMPLETE
+
+# Summary for the main agent (about 290 words)
+
+**Counts.** Life-sheet rows: Laplace 1795 to 1827: 23 (plus 10 Bureau minutes); Poisson 20; Biot 16; Desormes 10; Clément 7; Delaroche 5; Bérard 11; Welter 7; Gay-Lussac (new) 9; Berthollet (new) 7. Timeline: 35 rows. Tie events: 15, with a quote 14 (IMG 3, OCR 1, SEC 10). Ledger: 28 rows (`L-V11-1` to `L-V11-28`). Images: 13 usable, about 25 excluded, 2 in column W.
+
+**Four marks.** Laplace: whole life, setback (Interior 1799, Académie française 1816) and change (regime; view of heat) are filled; stakes: no statement of his own found. The other persons have life sheets only. Almost every career date rests on a dictionary of 1891 read as an extract (label SEC); the Gallica text refused reading (HTTP 403).
+
+**Flags.**
+1. Laplace died 5 March 1827 (three later prints; Fourier prints 5 May). Count: 24 Apr. 1808, not 1806.
+2. Arcueil house: 1806, from Biot's note (R, IMG, printed 1858); no deed.
+3. Funeral 7 Mar. 1827: Biot spoke (IMG). Poisson did not, by this page.
+4. Poisson: Bureau 1808 (not 1823); baron 1837 per DSB (1821 not supported).
+5. Gay-Lussac and Welter are not in the Bureau's minutes of May to July 1822; the pair rests on Finn 1964 (SEC).
+6. Clément (1779 to 1841) and Desormes (1777 to 1862) are two men; THEP's "à la mort de son beau-père" cannot hold as printed.
+7. Desormes born 1777 (Dijon's page: 1773). Bérard correspondent 20 Dec. 1819 (R&C: 1818). Prize 1812 (question 1811).
+8. BDL prints "an VII" for 25 May 1800 (slip) and "1919" for 1819.
+9. No usable Berthollet portrait except one DPLA file. Kneller copy excluded. No portrait of Clément, Desormes, Delaroche, Bérard or Welter found.
+
+**Not done.** Laplace's burial, the 1812 commission, the Journal de physique and Mécanique céleste title pages, apparatus plates.
+
+# Chapter 11, task `lives` (agent ch11-s6b-lives; ledger prefix V11-). Report written in parts.
+
+Scratch: `~/AppData/Local/Temp/claude/s/ch11/lives/`. Scripts: `code/ch11/step6-checks/lives/` (ia_search.py, ia_get.py, g.py, leaf.py, web_get.py, dates.py, merge.py; each prints PASS). Weekdays: `dates.py` (Python). Republican dates: formula of BRIEF-common decision 7, tested on 17 thermidor an X and 21 brumaire an VIII (`dates.py` asserts).
+
+**Source keys.** BIOT = Biot, *Mélanges scientifiques et littéraires*, Paris, Michel Lévy, 1858, tome 1 (IA `mlangesscientif00biotgoog`; Google scan; Biot's Avertissement is signed "Paris, 20 janvier 1858"; **leaf = printed page + 15, tested on p. 9 = leaf 24 and p. 11 = leaf 26, IMG**). ARG3 = Arago, *Oeuvres*, tome 3 (Paris, 1854; IA `oeuvresdefranois03arag`, OCR; running head "LAPLACE", pp. 455 to 4xx; leaf rule not tested: OCR only). ARG1 = Arago, *Oeuvres*, tome 1, "Histoire de ma jeunesse" (1854; IA `oeuvresdefranois01arag`, OCR). R&C = Robert and Cougny, *Dictionnaire des parlementaires français*, tome 4 (Paris, Bourloton, 1891; **read only as the extract printed on senat.fr, label SEC**; the Gallica page was not opened). FOU = Fourier's Éloge (reuse `ch07-lives.md` Part 3). ACF = Académie française page for Laplace (academie-francaise.fr, SEC). AND = Andoyer, *L'oeuvre scientifique de Laplace* (Payot, 1922; text read as a search extract, SEC). FIN = Finn, "Laplace and the speed of sound", Isis 55 (1964) (SEC, extract). Labels as in the brief; "SEC" = extract of a secondary page, not IMG, not OCR.
+
+## Part 1. Laplace (1749 to 1827), rows from 1795 to 1827 (not made by chapter 7: `ch07-lives.md` line 182 "Not reached")
+
+Reused, not repeated: birth to 1795 and the d'Alembert episode (`ch07-lives.md` Part 3, rows at lines 163 to 172, marks at lines 174 to 178); Lavoisier (`ch07-lives.md` lines 96 to 132); Arcueil lists, Berthollet's letter 1810, Cuvier, Dalton 7 July 1822 (BRIEF-common row 6: `ch10-lives.md` B1, E1, E50, E52, E62); the memoir of 1783 (`ch07-memoir.md` B.4, B.6, B.8).
+
+### 1a. Life sheet, 1795 to 1827
+
+| Date (weekday by Python) | Event | Source and page | Type | Label | Quote or note |
+|---|---|---|---|---|---|
+| 1773 (4 Apr. 1773, Sun., Wikipedia only) and 1785 | Adjoint member of the Académie des sciences 1773; full member ("titulaire") 1785 "en remplacement de Leroy" | R&C (senat.fr extract): "L'Académie des Sciences l'admit, en 1773, comme membre adjoint, et comme titulaire en 1785, en remplacement de Leroy." | H (a dictionary of 1891) | SEC | The exact day 4 Apr. 1773 is on the Wikipedia page only (REC). The ranks were "not reached" by ch07. **Not checked against the Académie's own minutes: see "Not found".** |
+| 1794 (R&C) | "Professeur d'analyse aux écoles normales en 1794, membre et président du bureau des Longitudes" | R&C extract | H | SEC | **The usual date of the Écoles normales lectures is 1795; R&C prints 1794: differs.** No date for the Bureau, none for the presidency. The decree creating the Bureau (7 messidor an III = 25 June 1795, Thu., by `dates.py`) was not found in a document read: **usual statement, REC.** |
+| 20 Nov. 1795 (Fri.) | Member of the Institut national, section of mathematics | Wikipedia (fr.), note 43 there | H | REC | not checked against a document |
+| Brumaire an VIII (23 Oct. to 21 Nov. 1799, by `timeline_dates.py`; 21 brumaire = 12 Nov.), before or about 9 Nov. 1799 (18 brumaire, Sat.) | At the "classe" (the Académie) Biot presents his memoir; the commissioners named are "les citoyens Laplace, Bonaparte et Lacroix"; Laplace lives "rue Christine"; "Madame Laplace, alors jeune et belle"; Bonaparte "récemment revenu d'Égypte" attends as member of the section of mechanics | BIOT pp. 5 to 7 (OCR; p. 9 and p. 11 IMG) | R (read at the Académie française on 5 Feb. 1850, Tue., printed 1858) | OCR | "On me donna pour commissaires les citoyens Laplace, Bonaparte et Lacroix. La séance finie, j'accompagnai M. Laplace rue Christine, où il demeurait alors." The day is not printed; the month is "brumaire an viii" (BIOT p. 1). Biot dates the first contact "il y a quelque cinquante ans". |
+| 12 Nov. 1799 (Tue.; 21 brumaire an VIII) | Minister of the Interior | Wikipedia (fr.) "12 novembre - 25 décembre 1799"; R&C: "remplit pendant quelques jours les fonctions de ministre de l'Intérieur" | H | SEC | **Duration: 12 Nov. to 25 Dec. 1799 = 43 days (computed) = 6 weeks and 1 day: "six weeks" fits the Wikipedia dates, not tested at a document of 1799.** R&C: "administrateur plus que médiocre", "a dit Napoléon" (a quotation without source in the extract; the Mémorial de Sainte-Hélène is the usual place: **not opened, REC**) |
+| 25 Dec. 1799 (Wed.; 4 nivôse an VIII) | Replaced by Lucien Bonaparte | Wikipedia (fr.); R&C "vite remplacé par Lucien" | H | SEC | |
+| 24 Dec. 1799 (Tue.; 3 nivôse an VIII, Python) | Member of the Sénat conservateur "à la création de ce corps" | R&C: "nommé membre du Sénat conservateur, à la création de ce corps, le 3 nivôse an VIII" | H | SEC | The date of the Senate (24 Dec.) is one day before his replacement at the Interior (25 Dec.): the two dates are consistent with "he lost the ministry and entered the Senate" (Wikipedia: "Ainsi Laplace perd-il sa charge, mais il maintient sa fidélité"): an inference of the page, not a document. |
+| 1803 (September per Wikipedia) | Vice-president, then chancellor of the Senate | R&C: "devint vice-président du Senat et chancelier en 1803" | H | SEC | **Biot's note says the Arcueil house was bought "deux ans après que l'empereur l'eut promu aux premières dignités du sénat" and puts the purchase in 1806: that implies 1804 for the promotion: differs by one year from R&C (1803).** |
+| 12 Oct. 1803 (Wed.; 19 vendémiaire an XII) and 14 June 1804 (Thu.; 25 prairial an XII) | Légion d'honneur; grand officer | R&C extract | H | SEC | Gregorian by `dates.py` |
+| 1806 | Buys the house at Arcueil, next to Berthollet's | BIOT p. 9, "Note relative à l'habitation de M. Laplace à Arcueil" | R (note added 1850 or later; printed 1858) | **IMG (leaf 24)** | "Elle fut acquise par lui en 1806, deux ans après que l'empereur l'eut promu aux premières dignités du sénat. Il l'acheta, sans l'avoir vue, sur le rapport de Mme Laplace, se contentant de savoir qu'elle était contiguë à celle de son ami Berthollet. Un simple mur de jardin les séparait. Berthollet y fit percer une trouée, et placer une porte, avant que Laplace arrivât; puis, il vint le recevoir en cérémonie, sur la limite de leurs domaines respectifs, lui apportant les clefs de communication qui leur donnaient un libre accès, l'un chez l'autre." (translation by the agent: "It was bought by him in 1806 ... He bought it without having seen it, on the report of Madame Laplace, content to know that it was next to that of his friend Berthollet. A simple garden wall separated them. Berthollet had a gap cut in it and a door fitted before Laplace arrived; then he came to receive him with ceremony on the boundary of their two estates, bringing him the keys that gave each free access to the other's.") **This answers the brief's question "when did he buy Arcueil": 1806 by Biot's note (R); no deed, no letter and no document of 1806 found. The brief's "château Colbert" caption: not found in what I read.** First contact of the Société d'Arcueil's first volume (preface signed 9 July 1807): reuse row 6. |
+| 24 Apr. 1808 (Sun.) | Count of the Empire, "lettres patentes ... Bayonne" | R&C: "créé comte de l'Empire le 24 avril 1808"; Wikipedia: "lettres patentes du 24 avril 1808, Bayonne" | H | SEC | **The brief and Larousse (SEC) say 1806: differs; R&C and Wikipedia say 1808.** Not tested at the patent. |
+| 3 Apr. 1813 (Sat) | Grand-croix of the Ordre de la Réunion | R&C: "grand-croix de l'ordre de la Réunion le 3 avril 1813" | H | SEC | weekday by Python |
+| Apr. 1814 | Votes the deposition of the emperor and the provisional government | R&C: "il n'en vota pas moins, en avril 1814, la déchéance de l'empereur" | H | SEC | R&C adds: "Pour l'en récompenser, Louis XVIII le fit marquis et le nomma pair de France, le 4 juin 1814" (a motive claim of a dictionary, no document: type H). The Senate's own act and the list of votes: **not found** |
+| 4 June 1814 (Sat.) | Named to the Chamber of Peers by Louis XVIII; again a peer after the Hundred Days (1815) | senat.fr: "Nommé à la Chambre des pairs par Louis XVIII le 4 juin 1814 ... Redevenu membre de la Chambre des Pairs (1815)"; "Il se tint à l'écart pendant les Cent-Jours" (R&C) | H | SEC | **Peerage 1814, not 1815: usual statement "1814 or 1815" resolved by the senat.fr page for 1814 (first), 1815 (second).** R&C: "il vota pour la mort dans le procès du maréchal Ney" (1815; not tested). |
+| 21 Mar. 1816 (Thu.) and 11 Apr. 1816 (Thu.) | Académie française: the royal ordinance of 21 March 1816 names nine members to replace eleven who were excluded; on 11 April 1816 Laplace is elected to a remaining place (seat 8), in the place of Regnaud de Saint-Jean d'Angély | ACF: "Il fut élu le 11 avril 1816 à l'Académie française en remplacement de Regnaud de Saint-Jean d'Angély qui avait été exclu par l'ordonnance royale de 1816"; AND p. (Payot 1922): "l'ordonnance royale du 21 mars avait nommé seulement neuf membres pour remplacer les onze qui étaient exclus comme partisans de l'Empire, et ... les élections du 11 avril pour les deux places qui restaient à remplir ne paraissent pas avoir été entièrement spontanées; d'ailleurs aucun des nouveaux académiciens ne prononça de discours de réception." | H (Andoyer 1922); ACF is an institutional record | SEC | **Wikipedia (fr.) prints "21 mars 1816" for the membership: differs from ACF (11 April).** Royer-Collard took the seat on 13 Nov. 1827 (Tue.), "reçu par le comte Daru" (AND). ACF: Laplace "s'abstint, en sa qualité de pair de France, dans le vote relatif à la proposition Lacretelle". |
+| 1816 | Presides the commission that reorganises the École polytechnique | R&C extract | H | SEC | |
+| 31 Aug. 1817 (Sun.) and 20 Dec. 1817 (Sat.) | Marquis, hereditary peer: ordonnance and lettres patentes | Wikipedia (fr.) "Marquis de Laplace, pair héréditaire le 31 août 1817 (lettres patentes du 20 décembre 1817, sans majorat)" | H | REC | **R&C (extract) says the king "le fit marquis et le nomma pair de France, le 4 juin 1814": the title of marquis is dated 1814 or 1817: differs.** The brief's "1817" is supported by Wikipedia only. |
+| 1842 | The Chamber of Deputies votes 40,000 francs for the reprint of the works; Arago is the reporter | R&C: "la Chambre des députés, en 1842, vota un crédit de 40.000 francs"; ARG3 p. 455 | H and R | SEC; OCR | see 1b below |
+| 5 Mar. 1827 (Mon.) | Death in Paris | R&C: "mort à Paris le 5 mars 1827"; senat.fr: "Décédé le 5 mars 1827"; ARG3 p. 458: "il est mort le 5 mars 1827" | H / R | SEC; OCR | **FLAG L1 of ch07 (Fourier prints "5 mai 1827"): three later sources print 5 March 1827 and the age "78.me année" fits 5 March. No document of 1827 itself (Moniteur, minutes, funeral card) was found: the date rests on three later prints that agree with each other and with the age; type H.** Born "23 mars 1749" in R&C and senat.fr; **"28 mars 1749" in ARG3 p. 458 (OCR): differs by five days from Fourier and R&C.** |
+| 7 Mar. 1827 (Wed.) | Funeral: Biot speaks at the house of the dead, as the convoy is about to set out | BIOT p. 11, title "Discours prononcé aux obsèques de M. Laplace, le 7 mars 1827" and footnote 1 | R (the footnote is signed "Décembre 1857") | **IMG (leaf 26)** | "On était réuni à la maison mortuaire; et le convoi allait se mettre en marche. M. Fourier, le secrétaire perpétuel de l'Académie des sciences pour la section de mathématiques, s'était excusé de se rendre à cette cérémonie, étant retenu chez lui par une indisposition; et personne ne se présentait pour exprimer les regrets de cette compagnie, dont M. Laplace avait été une des plus grandes gloires. Son fils, aujourd'hui le général Laplace, me pria de suppléer, autant que je le pourrais, à cet abandon, qui aurait été si affligeant. Je me retirai donc, pendant quelques instants, dans une chambre voisine, où j'écrivis le peu de mots qu'on va lire." (translation by the agent). **Usual statement "Poisson spoke at the funeral": not supported by BIOT (he names Biot as the speaker for the Académie, and Fourier as absent); Poisson is not named in this footnote. No other document of the funeral found: not decided.** The burial place (Père-Lachaise) and the later transfer: not searched yet (see part 7 "Not found"). |
+| 2 Apr. 1827 (Mon.) | Éloge of Laplace in the Chamber of Peers by the marquis de Pastoret | AND (extract): "Son éloge fut prononcé à la Chambre des Pairs le 2 avril 1827, par le marquis de Pastoret" | H | SEC | |
+| 19 Apr. 1827 (Thu.) | His son Charles-Émile-Pierre-Joseph is admitted to the Chamber of Peers (hereditary) | senat.fr | H | SEC | |
+| 15 June 1829 (Mon.) | Fourier's Éloge read at the Académie des sciences | AND: "à l'Académie des Sciences le 15 juin 1829, par le baron Joseph Fourier"; `ch07-lives.md` line 157 | R | SEC | agrees with ch07 |
+
+### 1b. Arago's report of 1842 and its facts (ARG3 pp. 455 to 459, OCR)
+
+- Heading and purpose, ARG3 p. 456 (OCR): "Rapporteur de la Commission de la Chambre des députés qui fut chargée, en 1842, d'examiner une proposition faite par le ministre de l'instruction publique touchant l'impression, aux frais de l'État, des OEuvres de Laplace, je crus devoir tracer l'analyse succincte des principales découvertes de notre illustre compatriote." The analysis was then printed in the Annuaire du Bureau des Longitudes (ARG3 p. 456 to 457). Type R (a text of 1842 reprinted 1854).
+- Facts in it: in 1842 no copy of the Théorie analytique des probabilités remained at the booksellers in Paris; "madame de Laplace" and "M. le général de Laplace" (the son) are living; the family had been ready to sell "un petit domaine, voisin de Pont-l'Évêque" to pay for a reprint (p. 457 to 458, OCR); the ministry of public instruction asked the Chamber to take the reprint on the State.
+- Arago's chronology of the Mécanique céleste (p. 459, OCR): "Les tomes I et II de la Mécanique céleste ont été publiés en 1799; le tome III a paru en 1802, le tome IV en 1805; pour le tome V, les livres XI et XII, ont été publiés en 1823, les livres XIII, XIV et XV en 1826, et le livre XVI en 1825. La Théorie des probabilités date de 1812." **The sound chapter (book XII) is "publié en 1823" by Arago: agrees with the entry "book XII, 1823"; the order "livre XVI en 1825, livres XIII to XV en 1826" is as printed (OCR): not tested.**
+- Birth "à Beaumont-en-Auge, d'un simple cultivateur, le 28 mars 1749" (p. 458, OCR): **the place and the father's occupation are supported by Arago and by R&C ("fils d'un modeste cultivateur"); the date differs from Fourier and R&C (23 March).** The usual story "son of a poor farmer" (ch07 line 184: not found in a document): now found in two later prints (Arago 1842; R&C 1891): type R and H, not a document of the time.
+
+### 1c. Four marks for Laplace (1795 to 1827 rows added; earlier marks of ch07 stand)
+
+- **Whole life:** filled for early life (ch07), for working and late life by the rows above, with the type H/R of each (no document of the time found except BIOT, which is itself of 1850 to 1858). The dates of the career (Écoles normales, Bureau, Institut, Senate, Count, Peerage, Académie française) rest on one dictionary of 1891 read as an extract and on a Wikipedia page: **a later step that needs them as facts should open R&C tome 4 and the Moniteur** (Gallica refused automatic reading: HTTP 403).
+- **Setback:** (1) the ministry of the Interior, 12 Nov. to 25 Dec. 1799 (43 days), replaced by Lucien Bonaparte; the document is the pair of dates (SEC) and Napoleon's judgement as quoted in R&C ("administrateur plus que médiocre"; the source of the quotation not opened: REC). (2) Académie française 1816: elected into a vacancy made by an ordinance of exclusions; AND says the elections "ne paraissent pas avoir été entièrement spontanées" (H). (3) The funeral of 1827: the Académie sent no speaker (BIOT, IMG): a lapse of the Académie, not a setback of Laplace.
+- **Change:** (1) regime: Republic (Institut 1795, Interior Nov. 1799), Empire (Senate; Count 1808), Restoration (peer 4 June 1814; marquis 1814 or 1817): R&C: "Il montra pour les Bourbons ... le même dévouement qu'au Sénat de l'empire: un de ses biographes a noté ... que la conclusion de son Exposition du système du Monde reflétait très exactement les variations de ses opinions politiques" (H; the biographer is not named; this is a remark on the Exposition, not a document). (2) The view of heat: 1783 (a fluid, or the motion of insensible parts: `ch07-memoir.md` B.4, B.6) to the caloric theory of 1821 to 1822 and the sound formula of 1816 and 1823: the documents are in `ch11-theory.md` and `ch11-sound.md`; **see those files; nothing copied here.** FIN (SEC) says "Laplace saw the source of error in the speed-of-sound calculation at least as early as 1802; he used the terminology 'ratio of specific heats' by 1816": a historian's argument, not tested by me.
+- **Stakes:** from documents: the 1842 reprint and the 40,000 francs (R&C; ARG3), the offices and titles in the rows above (each a document of the State, seen only through later prints). **No statement of Laplace himself about a stake in the sound work was found; none invented.**
+
+### 1d. Laplace and the Bureau des longitudes and the Académie: documents (BDL = the database "Les procès-verbaux du Bureau des longitudes", bdl.ahp-numerique.fr, transcriptions by J.-M. Feurtet of the manuscript minutes, Archives Henri Poincaré; texts under CC BY-SA 3.0 FR: **text sources only, no image used**; label for each: SEC (a transcription page opened as a search extract; the manuscript image not viewed))
+
+| Date | Event | Source | Type | Label | Quote or note |
+|---|---|---|---|---|---|
+| 1795 | Entry to the Bureau des longitudes as "Géomètre" (with Lagrange) | BDL record "Laplace, Pierre-Simon de (1749-1827)" (items/show/12029) | D/H (a database compiled from the minutes) | SEC | "Année d'entrée au Bureau des longitudes: 1795; Géomètre (1795)". **The founding decree of 25 June 1795 (7 messidor an III, Thu., by `dates.py`) is not in what I read: usual statement, REC.** |
+| 1 May to 19 Sept. 1796; 27 Jan. 1804 to 3 Oct. 1805; 1807; 1809; 1811; 1816; "1919" [as printed; read 1819]; 1822; 1825 | President of the Bureau | same record | D/H | SEC | **"Président du Bureau des longitudes": R&C's "membre et président du bureau des Longitudes" is supported; the record has 9 terms.** The record prints "1919": an obvious slip for 1819 (the session of 5 Jan. 1819 elects him: next row). |
+| 29 brumaire an IV = 20 Nov. 1795 (Fri.; Python) | "Nommé Membre résidant de la 1ère Classe de l'Institut national (section de mathématiques) par arrêté du Directoire exécutif" | same record | D/H | SEC | **Confirms the date 20 Nov. 1795 that Wikipedia gave (REC above) and the form: by order of the Directory, not by election.** Académie royale: "Adjoint mécanicien le 4 avril 1773; Associé mécanicien le 25 janvier 1783; Pensionnaire de la Classe de mécanique lors de la réorganisation du 23 avril 1785" (same record): **supports R&C's 1773 and 1785 and adds the intermediate rank "associé" in 1783.** |
+| 5 Jan. 1819 (Tue.) | The Bureau elects its president: "M. Laplace ayant réuni la majorité des suffrages, il est proclamé président et prend le fauteuil [Laplace 5 voix, Buache 1, Rossel 1, Burckhardt 1]"; Delambre secretary (7 voix), Bouvard treasurer (7). Present: Arago, Poisson, Bouvard, Laplace, Rosily, Rossel, Buache, Delambre, Mathieu, Prony, Lefrançais (Lalande), Biot; "Arrêté à 12", signed "Laplace président" | BDL items/show/1406 (minutes, Volume 1811-1820, id O1811_1820_429) | D | SEC | Laplace, Poisson and Biot sit in the same body: **co-membership of a named body: a document; not by itself a tie** (class rule). |
+| 15 May 1822 (Wed.) | The Bureau "reproduit le projet de vérifier les expériences sur la vitesse du son et ... discute de nouveau les précautions à prendre. On va s'occuper du choix des stations." Present: Lefrançais, Bouvard, Arago, Mathieu, Laplace, Burckhardt, Rossel, Delambre, Sédillot, Poisson, Lerebours, Breguet, Lenoir, Prony; signed "Laplace président" | BDL items/show/1584 | D | SEC | **First minute found on the sound experiments of 1822: "On reproduit le projet de vérifier les expériences sur la vitesse du son".** The Bureau decided the project: Laplace presided. |
+| 29 May 1822 (Wed.) | "On continue la discussion sur les expériences du son." Present includes Biot | BDL items/show/1586 | D | SEC | |
+| 12 June 1822 (Wed.) | "On parle des expériences du son et des montres qu'il conviendra d'y employer. Le Bureau arrête que toutes les dépenses seront faites sur ses fonds." | BDL items/show/1588 | D | SEC | |
+| 19 June 1822 (Wed.) | "On s'occupe de nouveau des expériences qui doivent être faites cette semaine sur la vitesse du son. Il est décidé que le premier coup dans chaque station sera tiré avec deux livres de poudre; le coup suivant sera de 3 livres; le troisième de 2 livres, et ainsi de suite alternativement, jusqu'au nombre total de 10 coups. On tirera deux coups préparatoires ..." [Arago rédige]. Present: 14 names, including Laplace and Poisson | BDL items/show/1589 | D | SEC | |
+| "lundi 26 juin 1822" (the transcriber's comment: "La date est manifestement erronée. Il s'agit soit du lundi 24, soit du mercredi 26") | "On rend un compte détaillé des observations qui ont été faites vendredi et samedi dernier sur la vitesse du son." Signed "Laplace président" | BDL items/show/1590 | D | SEC | **"vendredi et samedi dernier" = Fri. 21 and Sat. 22 June 1822 (Python: 21 June 1822 was a Friday): fits the dates of the usual statement (21 and 22 June). The nights are named by the Bureau only as "vendredi et samedi"; the dates 21 and 22 June are in the text of a school handbook (eduscol extract of Pinault 1836: "commencèrent à onze heures du soir, le 21 et le 22 juin 1822": SEC, type R).** |
+| 10 July 1822 (Wed.) | "M. Arago lit une notice sur les dernières expériences qui ont été faites sur la propagation du son. Un tableau des résultats sera imprimé dans la Connaissance des tems. Il est décidé que ces expériences ne seront répétées qu'en hiver." Same session: the commission for Cassini's manuscripts is "MM. Laplace, Biot et Arago"; present includes Biot | BDL items/show/1592 | D | SEC | **Gay-Lussac is not named in any of the six minutes above (15 May to 10 July 1822) and is not among those present; Welter is not named in the whole BDL corpus (keyword search "Welter": 0 results); Gay-Lussac appears in the BDL only in the list "Personnes citées" (keyword search page 1 of 8 only: not exhausted).** The usual statement that Gay-Lussac was part of the commission (eduscol extract: "réalisée par François Arago, Louis Joseph Gay-Lussac et Gaspard de Prony en 1822 ... sur demande du Bureau des Longitudes"): **not supported by the minutes read; supported by one handbook extract (SEC, type R).** Minutes of 22 May and 5 June 1822: not read. |
+
+Laplace 1822 to Bureau: the minutes show that the experiments on the speed of sound were decided and financed by the Bureau, with Laplace in the chair, in the month of May to July 1822, and that Poisson and Biot (the latter on 29 May and 10 July) sat in it. The tie of Laplace with the Gay-Lussac and Welter measurement of the ratio is **not** shown by these minutes: see part 7.
+
+## Part 2. Poisson and Biot
+
+### 2a. Siméon-Denis Poisson (1781 to 1840): life sheet (supporting; 20 events)
+
+Sources: ARG-P = Arago, "Poisson", read in extracts at the public sitting of the Académie des sciences on 16 Dec. 1850 (Mon.; the head of the text: "BIOGRAPHIE LUE PAR EXTRAITS EN SÉANCE PUBLIQUE DE L'ACADÉMIE DES SCIENCES, LE 16 DÉCEMBRE 1850"), printed in Arago, *Oeuvres complètes*, tome 2 (Paris, Gide et Baudry; Leipzig, Weigel, 1854), pp. 593 to 6xx (the contents list of the Wikisource page: "Naissance de Poisson ... 593", "Mort de Poisson ... 662", "Appendice. Discours prononcé aux funérailles de Poisson"). Read as extracts of the Wikisource transcription (text established by Barral) and of an e-book copy: label SEC; **the page of each statement is not known; the IA scan of tome 2 (`oeuvresdefranois02arag`) has no text file.** LIB = Libri, "Lettres à un Américain sur les sciences en France", lettre 3 "M. Poisson", Revue des Deux Mondes, tome 23 (1840), pp. 414 to 441 (Wikisource transcription, SEC; written after the death of 25 April 1840: **type R, a contemporary obituary**). BDL as above. DSB and MacTutor: SEC, type H.
+
+| Date | Event | Source | Type | Label | Quote or note |
+|---|---|---|---|---|---|
+| 21 June 1781 (Thu.) | Born at Pithiviers (Loiret), son of Siméon Poisson and "mademoiselle Franchetère" | ARG-P | R | SEC | "Siméon-Denis Poisson naquit à Pithiviers, département du Loiret, le 21 juin 1781, de Siméon Poisson et de mademoiselle Franchetère, sa femme." LIB: "Siméon-Denis Poisson naquit à Pithiviers, le 21 juin 1781. Sa famille n'avait pas de fortune." **The date agrees in the two prints and with the brief.** |
+| before 1796 | Father a private soldier in the Hanover wars, then holder of "une petite place administrative", in the Revolution "juge de paix" (LIB) or "président du district" (ARG-P) | ARG-P; LIB | R | SEC | **ARG-P and LIB differ on the father's office** (Arago: "président du district"; Libri: "greffier ... juge de paix à la révolution"; Arago also: "des fonctions analogues à celles qui aujourd'hui sont dévolues aux juges de paix"). The brief's "a soldier turned local official" is supported. |
+| 1790s | Apprentice to his uncle Lenfant, surgeon at Fontainebleau; gives it up | ARG-P; LIB | R | SEC | ARG-P: "Poisson alla s'installer auprès d'un oncle, M. Lenfant, qui exerçait cet art à Fontainebleau"; he reports the story of the infant who died after a blister ("je déclarai sur l'heure que je ne serais jamais ni médecin ni chirurgien") "de qui je tiens cette anecdote": Arago says Poisson told him (type R, first hand). **"Surgeon's apprentice at Fontainebleau" supported.** |
+| 1796 | École centrale of Fontainebleau: the mathematics teacher M. Billy takes him as a pupil | LIB ("En 1796, M. Lenfant engagea ses élèves à suivre les cours ... École Centrale nouvellement fondée à Fontainebleau"); ARG-P (Billy) | R | SEC | the year 1796 is in LIB only |
+| end of 1798 | Admitted to the École polytechnique, first of his promotion, aged 17; the examiner is named "M. Labbé" (ARG-P) or "Labey" (LIB) | ARG-P: "Poisson, âgé de dix-sept ans, fut reçu le premier de sa promotion à la fin de 1798"; LIB: "reçu le premier et hors de rang dans la promotion de 1798" | R | SEC | **The name of the examiner differs in the two prints (Labbé; Labey).** Age: 21 June 1781 to Dec. 1798 = 17 years: consistent. |
+| 1798 to 1800 | Student: Lagrange's course on analytic functions; Lagrange "s'empressait de rendre une justice éclatante" to his remarks | ARG-P | R | SEC | LIB adds that Lagrange's papers contained after his death the note that Poisson had given him with a postil of Lagrange (LIB footnote [4]: not read). **Lagrange and Laplace teaching him: "Lagrange, Laplace, Monge, Prony, Fourier, Berthollet ... y étaient attachés à différens titres" (LIB: the École in 1798). A teaching tie with Lagrange is documented by ARG-P; with Laplace by LIB only in general terms (below).** |
+| beginning of 1800 | Répétiteur at the École polytechnique | ARG-P: "L'École polytechnique lui confia successivement les fonctions de répétiteur au commencement de 1800, celles de professeur suppléant en 1802, et enfin les fonctions de professeur titulaire en 1806, à la place de Fourier, qui, depuis son retour d'Égypte, était préfet du département de l'Isère." | R | SEC | LIB: "répétiteur-adjoint ... pendant deux années ... avec le traitement fort modique de chef de brigade". MacTutor and DSB (SEC): répétiteur 1800 "mainly on the strong recommendation of Laplace" (type H: **Arago's sentence does not say who proposed him**). |
+| 1802; 1806 | Deputy professor 1802; full professor 1806 in Fourier's place | ARG-P | R | SEC | agrees with the brief (1806, successor to Fourier) |
+| 1799 to 1800 | Laplace proclaims his talent | LIB: "ses talens proclamés par Laplace devaient l'élever à une brillante position sans que jamais il fût obligé de rien demander. Tantôt c'était une gratification extraordinaire, tantôt une chaire vacante que l'illustre auteur de la Mécanique céleste obtenait pour lui. Aux remerciemens réitérés du jeune géomètre, Laplace se contentait toujours de répondre: Véritablement (c'était son mot favori), véritablement cela vous était dû." | R (1840) | SEC | **A document for a patronage tie, from a contemporary obituary; no letter of Laplace found.** Libri adds that Laplace, "qui n'était pas prodigue de louanges", wrote in the Mécanique céleste that Poisson's researches "avaient acquis à M. Poisson de justes droits à la reconnaissance des géomètres et des astronomes" (LIB, quoted: the page of the Mécanique céleste is not given: **not tested; belongs to `ch11-theory.md` and `ch11-sound.md`**). |
+| 1806 | First try for the Institut, backed by Laplace, Lagrange, Lacroix, Legendre and Biot; no vacancy (Bossut lived to 1813) | MacTutor (SEC) | H | SEC | not in ARG-P extracts: **usual statement, type H; no document read** |
+| 24 Aug. 1808 (Wed.) | Elected to a post at the Bureau des longitudes | ARG-P: "Le 24 août 1808, Poisson fut élu à une place d'astronome au Bureau des longitudes, laissée depuis longtemps vacante."; BDL record (items/show/12089): "Année d'entrée au Bureau des longitudes: 1808; Membre adjoint (1808); Géomètre (1827); Président (1827, 1830, 1833, 1836)" | R; D/H | SEC | **Arago: "astronome"; BDL: "membre adjoint": the status word differs.** The brief's "Bureau des longitudes 1823 (test)": **not supported: 1808 in both documents.** |
+| 1809 | Faculté des sciences: chair of rational mechanics | ARG-P: "À la formation de la Faculté des sciences, en 1809, il fut chargé d'y professer la mécanique rationnelle." | R | SEC | agrees with the brief |
+| 18 Feb. 1812 (Tue.) and 23 Mar. 1812 (Mon.) | Examiner of the artillery in place of Legendre (18 Feb.); "nommé membre de l'Institut" (23 Mar.), in the physics section, in the place of Malus (died 24 Feb. 1812: MacTutor) | ARG-P: "il devint examinateur de l'arme de l'artillerie, en remplacement de M. Legendre, démissionnaire, le 18 février 1812, et le 23 mars suivant, il fut nommé membre de l'Institut."; DSB: "On 23 March 1812 Poisson was elected to the physics section of the Institute ... by 14 April his nomination had received the imperial approbation" | R; H | SEC | **Brief: "Académie des sciences 1812": supported, 23 Mar. 1812.** BDL: "Année d'entrée à l'Académie des sciences: 1812" |
+| 26 July 1820 (Wed.) | Councillor of the Université | ARG-P | R | SEC | |
+| 1815; 1816 | Examines the pupils of Saint-Cyr (1815); examiner of exit at the Polytechnique after Lacroix (1816) | ARG-P | R | SEC | |
+| 1822 | Sits in the Bureau at the sessions on the speed of sound (15 May, 19 June, 26 June, 10 July 1822) | BDL minutes (part 1d) | D | SEC | no act of his on the sound experiments is recorded in these minutes |
+| 1823 | The Annales paper "Sur la vitesse du son" | date only: `ch11-theory.md` | | | see `ch11-theory.md` |
+| 1837 | Baron | DSB (SEC): "When in 1837 Poisson accepted elevation to the nobility (he became a baron), even as Laplace had done" | H | SEC | **Brief "baron (1821: test)": the DSB extract says 1837; no document read: not decided; 1821 not supported.** |
+| 25 Apr. 1840 (Sat.) | Death: "On le transporta à Sceaux ... Le matin du 25 avril dernier il demanda à se lever ... il expira sans douleur" ; age "cinquante-huit ans" | LIB; MacTutor "Sceaux" | R; H | SEC | DSB (SEC) writes "d. Paris": **differs from LIB and MacTutor (Sceaux)**. 25 Apr. 1840 is a Saturday (Python). He was "président" of the Académie in 1840 (LIB: "l'Académie des Sciences, dont il était président"). |
+| 1840 | Funeral speeches: Arago's Oeuvres list an "Appendice. Discours prononcé aux funérailles de Poisson" | ARG-P contents (Wikisource) | R | SEC | the speaker is not read: **not found** |
+
+**Poisson and Laplace, documents:** (1) LIB 1840 (type R, above): Laplace obtained a gratification and a chair for him, and told him "véritablement cela vous était dû". (2) The Bureau's minutes put the two in the same room from 1808 (Poisson) to 1827 (BDL, 5 Jan. 1819 and the sessions of 1822: part 1d). (3) MacTutor (H): "Laplace ... regarded him almost as his son" is the sentence of the 1911 Britannica extract (SEC, type H, no document). **Class: tie (patronage: LIB, R) with no letter; "Poisson was Laplace's favourite pupil": not supported by a document of the time; supported by LIB's "regarded" type sentences only.** Two directions: Laplace names Poisson in print (LIB's quotation from the Mécanique céleste: to be tested by `ch11-sound.md` / `ch11-theory.md`); Poisson names Laplace: Arago's extract names Laplace among the "grands géomètres" ("le nom de Poisson se trouva glorieusement mêlé aux noms de Lagrange, de Laplace": this is **Arago's** sentence, not Poisson's). **Poisson's own texts: see `ch11-theory.md`.**
+
+**Poisson and Lagrange:** teacher and pupil, documented by ARG-P (Lagrange's course 1798 to 1800; "Lagrange s'empressait de rendre une justice éclatante") and LIB (the note with the postil in Lagrange's papers). **Poisson and Biot:** MacTutor (SEC): classmates at the Polytechnique ("befriending a fellow student, Siméon-Denis Poisson"), and "backed by ... Biot" in 1806: type H, no document read. **Poisson and Fourier:** ARG-P: Poisson replaces Fourier as professor in 1806: succession, not a tie.
+
+### 2b. Jean-Baptiste Biot (1774 to 1862): life sheet (supporting; 16 events)
+
+Sources: BIOT (see key); BDL record for Biot (items/show/11881); ACF (academie-francaise.fr page for Biot); MacTutor and the Biographical Encyclopedia of Astronomers (BEA; SEC, type H); the Universalis extract (SEC). Reused: the balloon of 24 Aug. 1804 with Gay-Lussac (`ch09-lives.md` G8, E27, I4).
+
+| Date | Event | Source | Type | Label | Quote or note |
+|---|---|---|---|---|---|
+| 21 Apr. 1774 (Thu.) | Born in Paris | ACF: "Né à Paris, le 21 avril 1774"; MacTutor and BEA agree | H | SEC | agrees with the brief; his father Joseph, a Parisian bourgeois who wanted him in commerce (BEA); Universalis says "fils d'un paysan lorrain": **differs** |
+| 1792 to 1793 | Volunteer gunner at Hondschoote, Sept. 1793 | MacTutor; BEA | H | SEC | "the artillery (test)": supported by two secondary pages, no document |
+| Nov. 1794 | École polytechnique (first the École des ponts et chaussées, Jan. 1794) | MacTutor | H | SEC | brief: "1794": supported |
+| Feb. 1797 | Professor of mathematics at the École centrale of the Oise at Beauvais | BEA ("February 1797"); BDL ("professeur de mathématiques et d'astronomie à l'Ecole centrale de l'Oise"); BIOT p. 1 to 2 (OCR): "J'étais alors un tout petit professeur de mathématiques à l'École centrale de Beauvais. Sorti nouvellement de l'École polytechnique" | R / H | OCR (BIOT) | brief: "1797": supported |
+| Brumaire an VIII (Oct. to Nov. 1799) | Writes twice to Laplace to ask for the printed sheets of the Mécanique céleste; Laplace refuses, then sends all the sheets already printed "en y joignant une lettre charmante ... remplie des plus vifs et des plus précieux encouragements" | BIOT pp. 2 to 3 (OCR): "J'osai écrire directement à l'illustre auteur, pour le prier de permettre que son libraire m'envoyât les feuilles de son livre, à mesure qu'elles s'imprimaient. M. Laplace me répondit avec autant de cérémonie que si j'eusse été un savant véritable." | R (told in 1850) | OCR | **The first document of a Laplace-Biot tie: letters in both directions (Biot's two letters, Laplace's two answers), reported by Biot 50 years later; the letters themselves not found.** The Mécanique céleste's first volume "était sous presse" (BIOT p. 2). |
+| 1799 to 1800 | Biot presents his memoir on equations of mixed differences at the "classe" the day after showing it to Laplace; the commissioners are "les citoyens Laplace, Bonaparte et Lacroix" | BIOT pp. 5 to 7 (OCR) | R | OCR | Biot says Laplace had kept in a cabinet his own old notebook with the same method and said nothing: "Le rapport académique auquel il prit part n'en porte aucune trace; et il ne me permit pas d'y faire la moindre allusion quand je publiai mon travail." (BIOT p. 9, **IMG leaf 24**). **The anecdote is of priority given up by Laplace to Biot (R, 1850); nothing in it concerns heat or sound.** |
+| 25 May 1800 (Sun.; 5 prairial an VIII) | Associate (non-resident) member of the first class of the Institut | BDL record: "Elu associé non résidant de la 1ère Classe de l'Institut national le 5 prairial an VII (25 mai 1800)"; ACF: "Associé non résident 1ère classe le 25 mai 1800" | D/H | SEC | **The BDL record prints "an VII" with 25 May 1800: 5 prairial an VII is 24 May 1799 and 5 prairial an VIII is 25 May 1800 (`dates.py`): the year of the Republic is a slip, the Gregorian date stands.** Biot: "Quelques mois plus tard, on me fit l'insigne honneur de me nommer associé de l'Institut national" (BIOT p. 1, OCR). |
+| 1800 | Professor of mathematical physics at the Collège de France (Nov. 1800 per BEA) | BEA; Universalis; BDL | H | SEC | brief: "Collège de France 1800": supported |
+| 11 Apr. 1803 (Mon.; 21 germinal an XI) | Member (section of geometry) of the Institut | BDL record: "Membre le 21 germinal an XI (11 avril 1803)"; MacTutor: "elected on 11 April 1803" | D/H | SEC | Python: 21 germinal an XI = 11 Apr. 1803: agrees |
+| 24 Aug. 1804 | Balloon ascent with Gay-Lussac | reuse `ch09-lives.md` G8 | | | |
+| 1806 | Bureau des longitudes, "membre adjoint" (1806); astronome 1825; president 1835 | BDL record items/show/11881 | D/H | SEC | brief: "1806": supported; MacTutor adds "again with the support of Laplace" (H) |
+| 3 Sept. 1806 to 1808 | Arc of the meridian in Spain with Arago | MacTutor; BEA; ARG1 (Arago's own account: not read for this task: chapter 12 owns Arago) | H | SEC | date only |
+| 1809 | Professor of physical astronomy at the Faculté des sciences of Paris | MacTutor; Universalis ("1808": **differs by one year**) | H | SEC | |
+| 1816 | Traité de physique | date only; `ch11-theory.md` | | | |
+| 1827 (7 Mar.) | Speaks at Laplace's funeral at the request of Laplace's son | BIOT p. 11 note 1 (**IMG**): see part 1a | R | IMG | |
+| 3 Feb. 1862 (Mon.) | Death in Paris at the Collège de France | ACF: "Mort le 3 février 1862 ... Mort au Collège de France" | H | SEC | agrees with the brief |
+
+**Biot and Laplace (the usual story: a protégé).** Documents: BIOT pp. 1 to 9 (OCR, p. 9 IMG): Biot, as a young teacher at Beauvais, wrote to Laplace, was refused, wrote again, received the printed sheets of the Mécanique céleste and "une lettre charmante"; each time he came to Paris he brought his proofreading to Laplace, who "l'accueillait toujours avec bonté, l'examinait, le discutait"; he was received at breakfast "dans l'appartement de Mme Laplace"; Laplace introduced the memoir at the Académie the next day through Monge; and Laplace "m'avait imposé un silence absolu sur ce qu'il avait fait pour moi". And "nous ... qui l'avons connu intimement ... ses enfants adoptifs" (BIOT p. 9, IMG). **Verdict: tie (teaching and patronage: letters, proofreading visits, a joint commission), documented by one witness 50 years later (type R) and by the BDL minutes of 1822 (Biot and Laplace on a joint commission, 10 July 1822, type D) and by the list of the Société d'Arcueil (reuse row 6). "Laplace's protégé from the 1790s" is not supported (the first contact in Biot's own telling is Oct. to Nov. 1799); "from the 1800s" is supported (Institut 1800, Collège de France 1800, Bureau 1806: patronage by MacTutor and BEA, type H).** Biot's own published judgement of Laplace in print: BEA gives "the Analyse du Traité de mécanique céleste de P. S. Laplace" of 1801 (Biot's first astronomical work; ACF lists "1801 Analyse du traité de mécanique céleste de Laplace"): **a judgement in print and a use of work, label SEC, not opened.** Laplace names Biot in print: `ch11-sound.md` / `ch11-theory.md` ("j'ai remarqué le premier": the Biot paper of 1802).
+
+## Part 3. Desormes and Clément
+
+Sources: THEP = André Thépot, "CLÉMENT, Nicolas, dit CLÉMENT DESORMES (1778-1841). Professeur de Chimie industrielle (1819-1836)", in *Les professeurs du Conservatoire national des arts et métiers. Dictionnaire biographique 1794-1955*, tome 1 (Paris, INRP, 1994), pp. 337 to 339 (Persée page; SEC, type H). SYC = Assemblée nationale, base Sycomore, fiche 11194, quoting Robert and Cougny (1889 to 1891) (SEC, type H). DIJ = Académie des sciences, arts et belles-lettres de Dijon, "Décès de Charles-Bernard Desormes" (SEC, type H). CTHS = cths.fr records for Clément (id 100312) and Desormes (id 100313) (SEC, type H; source named there: Franqueville, *Institut de France, le premier siècle*, tome 2). CAL = ABES Calames record "Bibl. 211", letter of Payen to General Morin, 20 Sept. 1854, giving to the archives of the Conservatoire "une notice de M. Clément" (a manuscript summary of Clément's own works; **the record's description is read, the manuscript is not** : SEC). VERB = the page of the mairie of Verberie (SEC, type H). CNAM = the Cnam history page "De la chimie industrielle au génie des procédés" (SEC). **Every row below is SEC and type H unless another type is written. No document of the time (a register, a will, a minute) was opened for these two men.**
+
+### 3a. Charles-Bernard Desormes (1777 to 1862): 10 events
+
+| Date | Event | Source | Type | Label | Quote or note |
+|---|---|---|---|---|---|
+| 3 June 1777 (Tue.; Python) | Born at Dijon | SYC (R&C): "né à Dijon ... le 3 juin 1777"; CTHS; VERB | H | SEC | **DIJ prints "Né le 3 juin 1773": differs by four years** (the same page gives the first promotion of the École "An III, 1794": age 21 in 1794 if 1773, 17 if 1777). The brief's 1777 is supported by three pages. |
+| 15 Dec. 1794 | Enters the École polytechnique (first promotion, "à sa fondation") | VERB: "Il entra à l'école Polytechnique le 15 décembre 1794"; SYC: "à sa fondation"; DIJ: "première promotion (An III, 1794)" | H | SEC | the day 15 Dec. 1794 is on the Verberie page only |
+| 1794 to 1804 | Aide-préparateur, then "répétiteur" of chemistry at the École (course of Guyton de Morveau), "jusqu'en 1804"; VERB: "avec ses collègues Louis Jacques Thénard et Louis Joseph Gay-Lussac, répétiteur et préparateur de chimie dans cette école" | SYC; DIJ; CTHS ("Répétiteur et préparateur de chimie à Polytechnique"); VERB | H | SEC | **"Répétiteur at the École: supported" (four pages). Assistant of Berthollet: not supported (all four say Guyton de Morveau).** CTHS adds "Assistant au laboratoire de Guyton de Morveau" through THEP. The tie with Gay-Lussac (same school, same years: VERB, a municipal page: type H) is not a document of joint work |
+| 1804 or 1806 | Works for chemical products at Verberie (Oise) with Clément (and Montgolfier, SYC and VERB) | SYC: "fonda alors [1804] à Verberie, avec MM. Montgolfier et Clément, une fabrique de produits chimiques"; DIJ: "En 1806, avec son gendre, Nicolas Clément ... il monta une grande manufacture d'alun à Verberie"; CAL: a marginal note by "Thenard" (according to Payen) on "la manufacture d'alun en Picardie": "1804, Ribeaucourt, quelque temps avant fabrique détruite" | H; D (the marginal note: a note of the time? undated) | SEC | **1804 (SYC, VERB) against 1806 (DIJ, CTHS for the enterprise): differs.** THEP: in 1806 they published "Théorie sur la fabrication de l'acide sulfurique" (the lead chambers) and the analysis of ultramarine; in 1801 to 1802 the composition of carbon monoxide and of the sulphide of carbon. |
+| Marriage of Clément to his daughter | Date | THEP: "il rencontra ... Charles Bernard Desormes ... dont il devait épouser la fille"; CAL: Clément calls Desormes "son ami et beau-père"; VERB: **"sur son acte de décès, il est stipulé qu'il était célibataire ! Avec qui a-t-il eu ses deux filles ?"** (a note of the municipal page: the death record read at the Archives de l'Oise) | H; D (Clément's own words in CAL, undated, 1854 as given) | SEC | **The date of the marriage: not found.** The relation father-in-law (Desormes) and son-in-law (Clément) is stated by THEP, DIJ, CTHS, CNAM and by Clément's own notice (CAL: "son ami et beau-père"); the Verberie page adds a doubt on Desormes's marital status. |
+| 1812 to 1819 | The experiments on heat with Clément; the competition of the Institut | THEP: "De 1812 à 1819, Clément et Desormes portèrent leur attention sur la chaleur"; CAL (Clément's own list): "le zéro absolu de la température et capacité des gaz par la chaleur (1812)" | H; D (CAL, Clément's own list) | SEC | **Both dates: 1812 (the work), 1819 (the print): agrees with the S6a flag.** The print: `ch11-sound.md`. |
+| 1819 | Corresponding member of the Académie des sciences (chemistry) | CTHS ("membre correspondant (section de Chimie), 1819"); DIJ; VERB | H | SEC | |
+| 1821 to 1826, 1831 to 1840, 1843 to 1851 or 1852 | Mayor of Verberie (three terms) | DIJ (1821 to 1826; 1831 to 1840; 1843 to 1851); VERB (1821 to 1826; 1831 to 1840; 1843 to 1852) | H | SEC | **the end of the third term: 1851 or 1852: differs** |
+| 23 Apr. 1848 to 26 May 1849 | Deputy of the Oise at the Constituent Assembly (moderate republican); earlier unsuccessful candidate (1834, 1837, 1842) | SYC (Sycomore dates: "Du 23 avril 1848 au 26 mai 1849"; R&C: elected "le 23 avril 1848 ... le 7e sur 10, par 54,496 voix") | H | SEC | brief: "later a deputy in 1848 (test)": supported |
+| 30 Aug. 1862 (Sat.; Python) | Death at Verberie, aged 85 | SYC: "Décédé le 30 août 1862 à Verberie"; VERB | H | SEC | agrees with the brief for the date |
+
+### 3b. Nicolas Clément (1779 to 1841): 7 events
+
+| Date | Event | Source | Type | Label | Quote or note |
+|---|---|---|---|---|---|
+| 12 Jan. 1779 (CTHS) or "fin 1778 ou début 1779" (THEP) | Born at Dijon | CTHS: "Naissance: 12 janvier 1779 à Dijon"; THEP: "né à Dijon, fin 1778 ou début 1779" | H | SEC | The title of THEP and DIJ print "1778"; **differs: 1778 or 1779**. The brief: 1779. Law studies at Dijon, then a notary's clerk in Paris with an uncle (CTHS; THEP "un oncle notaire à Paris") |
+| about 1800 to 1806 | Enters "le petit monde des sciences gravitant autour de l'École polytechnique" where he meets Desormes; THEP: "ayant très opportunément gagné à la loterie" (CNAM: "riche - grâce à un gain important à la loterie") | THEP; CNAM | H | SEC | **the lottery story is told by "ses biographes" (THEP) and is not documented there: type R/H, not supported by a document** |
+| 1812 to 1817 | Member of the council and of the committee of chemical arts of the Société d'encouragement pour l'industrie nationale | CTHS | H | SEC | |
+| 23 Nov. 1813; 29 Nov. or 6 Dec. 1813 | Shows iodine to Davy with Ampère and Desormes; reads the discovery of Courtois at the Institut | reuse `ch10-lives.md` GN13, AM10, E40; `ch09-lives.md` G20 | | | THEP (SEC): "Guyton de Morveau ayant recommandé à Desormes le jeune salpêtrier Bernard Courtois ... Desormes et Clément ... publièrent les recherches en 1813" (the DIJ page): **a second account of the iodine, with Desormes (not Clément) as the man to whom Courtois was recommended: type H, differs in emphasis from `ch10-lives.md`.** |
+| 1816 | Member of the Société philomathique | CTHS ("membre (1816), 1816-1841") | H | SEC | |
+| 25 Nov. 1819 | Ordinance that creates the first three chairs of the Conservatoire des arts et métiers, one of them "Chymie appliquée aux Arts"; Clément is its first holder (1819 to 1836 in THEP's title) | CNAM: "Arago rédige l'ordonnance du 25 novembre 1819 qui établit les trois premières chaires. L'une de ces trois chaires s'appelle 'Chymie appliquée aux Arts'. Son premier titulaire, Nicolas Clément ..." | H | SEC | **Chapter 13 owns the lectures and the steam memoir: one line only. 1819 is also the year of the print on the specific heats: both are acts of 1819.** |
+| 21 Nov. 1841 (Sun.; Python) | Death at Paris | THEP; CTHS | H | SEC | agrees with the brief |
+
+**One man or two? Two men.** Nicolas Clément (1779 or 1778 to 1841) and his father-in-law Charles-Bernard Desormes (1777 to 1862) are two persons, with two birth records (CTHS records 100312 and 100313; SYC for Desormes; THEP for Clément). The compound "Clément-Desormes" is used for Clément alone by THEP ("dit Clément Desormes"; "Clément accola le nom de son beau-père au sien"), by CNAM ("se fera appeler à la mort de son beau-père Clément-Desormes"), and for the pair in the "expérience de Clément-Desormes" (VERB, CTHS, DIJ: "Son nom [Desormes] est le plus souvent associé à celui de son gendre sous la forme Clément-Desormes"). **THEP and CNAM say Clément added the name "dès la mort de celui-ci" / "à la mort de son beau-père": but Clément died in 1841 and Desormes in 1862: the sentence cannot be taken as printed: differs.** The Journal de physique of Nov. 1819 prints "Desormes et Clément" in the head (S6a, OCR) and Laplace 1823 prints "MM. Clément et Desormes" (BRIEF-common; not opened by me). **Order of the names: Desormes first in the print of 1819, Clément first in Laplace 1823.** Clément's own notice (CAL, 1854 by Payen) says that most of his works "sont communs à Desormes, son ami et beau-père".
+
+**Desormes and Clément (tie):** father-in-law and son-in-law (marriage: date not found), joint works 1801 to 1819 (THEP; CAL: Clément's own list), partners at Verberie (SYC, DIJ), authors of the iodine paper of 1813 (DIJ, THEP). Class: tie (joint work, marriage). **Laplace and Clément, Desormes: no tie found** (the competition of 1812: see 4c: Laplace's membership of the commission is not shown in what I read). **Gay-Lussac and Desormes:** colleagues as répétiteurs at the École polytechnique, per VERB only (type H, municipal page); Gay-Lussac's own school years are in `ch09-lives.md`.
+
+## Part 4. Delaroche, Bérard, Welter
+
+### 4a. François-Étienne Delaroche (also "de La Roche"; 1781 to 1813): 5 events
+
+Sources: APPL = Association pour la protection du Père-Lachaise, page on "DELAROCHE François Etienne (1781-1813)" (SEC; it cites Gabrielli, *Dictionnaire historique du Père Lachaise*, 2002, p. 124, and Wikipedia). FRW = fr.wikipedia page "François-Étienne de La Roche" (SEC). EHESS = "Bérard, Jacques Étienne (1789-1869) et ses proches. Une correspondance familiale", lettresfamiliales.ehess.fr (SEC; the letter itself not opened).
+
+| Date | Event | Source | Type | Label | Quote or note |
+|---|---|---|---|---|---|
+| 9 Dec. 1781 (Sun.; Python) | Born at Geneva, son of Daniel de La Roche (1743 to 1812), physician, friend of Louis Odier, later in Paris physician of the duc d'Orléans | APPL; FRW | H | SEC | **The brief's "François Delaroche, about 1781 to 1813": supported; he is a Genevan by birth.** The name is "Delaroche" or "de La Roche": record both. |
+| 1806 | Medical thesis at the Faculté de Paris: "Expériences sur les effets qu'une forte chaleur produit dans l'économie animale" | APPL; FRW (citing Dezeimeris et al., *Dictionnaire historique de la médecine*, 1834, p. 38) | H | SEC | **A Delaroche who experimented on the heat of the human body: the same man (thesis of 1806).** |
+| Sept. 1812 | A letter of Alphonsine Delaroche to her husband mentions the work of her brother François with "M. Bérard" | EHESS | D (a family letter of the time, read through an edition's summary) | SEC | "Quelques mois plus tôt (septembre 1812) Alphonsine Delaroche a signalé à son mari le travail de son frère François avec 'M. Bérard'." **The letter is the one document of the time that shows the two men at work together in 1812; the edition's summary does not give the words of the letter.** The husband of Alphonsine is Constant Duméril (APPL: "son beau-frère, le zoologiste Constant Duméril"). |
+| 1812 | Shares the "grand prix de physique" of the Académie (First Class of the Institut) with Bérard | APPL ("En 1812, il reçoit le grand prix de physique de l'Académie des Sciences de Paris"); SYC for Bérard (R&C: "En 1812, il remporta, conjointement avec M. de la Roche, le grand prix de physique"); DSB for Bérard: "the prize offered by the First Class of the Institute in 1811" | H | SEC | **1812 (APPL, R&C) against "offered in 1811" (DSB): the two are consistent if the question was set in 1811 and the prize given in 1812; no document of the competition read** (the Clément and Desormes avertissement says their doctrine "a été soumise au jugement de l'Institut ... au mois de septembre 1812": BRIEF-common decision 10). The prize is Delaroche and Bérard's per the three pages above. |
+| 23 Dec. 1813 (Thu.; Python) | Death at Paris, aged 32; buried at Père-Lachaise in the tomb with his brother-in-law Duméril | APPL; FRW | H | SEC | **"A young man who died young": supported: he died 23 Dec. 1813, about a few months after the print of the memoir (Annales tome 85, 1813).** Whether Bérard's text says so: `ch11-heats.md`. No Moniteur notice of 1813 found. Physician at the Hospice Necker (APPL). |
+
+### 4b. Jacques-Étienne Bérard (1789 to 1869): 11 events
+
+Sources: SYC10557 = Sycomore fiche 10557 quoting R&C (SEC); ASLM = Académie des sciences et lettres de Montpellier, biography (SEC); DSB-B = Crosland's article "Bérard, Jacques Étienne" in the Dictionary of Scientific Biography (encyclopedia.com copy; SEC); CHARL = Colette Charlot, "Le professeur Jacques Étienne Bérard (1789-1869)", Revue d'histoire de la pharmacie 102 (2015), no. 385, pp. 101 to 108 (Persée extract; SEC); EHESS as above.
+
+| Date | Event | Source | Type | Label | Quote or note |
+|---|---|---|---|---|---|
+| 12 Oct. 1789 (Mon.; Python) | Born at Montpellier, son of Étienne Bérard (1764 to 1839), chemical manufacturer, associate of Chaptal | SYC10557; ASLM; DSB-B | H | SEC | agrees with the brief (1789). ASLM prints "mort ... le 10-6-1889" once (a slip for 1869) |
+| 1802 or about 1807 | Goes to Arcueil, to Berthollet, as laboratory assistant, recommended by Chaptal | DSB-B: "About 1807 young Bérard went to live in Berthollet's house at Arcueil, near Paris, and he soon became a member of the Society of Arcueil"; CHARL: "En 1802, il va entrer dans la Société d'Arcueil ... Son apprentissage va durer 6 ans"; SYC10557: "il resta huit ans" | H | SEC | **1802 (CHARL), about 1807 (DSB-B, Wikipedia): differs; at age 13 in 1802 the first is not plausible. The Société was formed in 1807 to 1809 (reuse row 6): 1802 is not supported.** Reuse `ch10-volumes.md` line 112 (Bérard at Arcueil in 1809). |
+| 1809 to 1810 | First papers (analysis of salts; solubilities) done "at the behest of Berthollet"; his density of nitric oxide used by Gay-Lussac | DSB-B | H | SEC | reuse `ch10-volumes.md` |
+| 1811 | Bachelier ès lettres; then licencié ès sciences at the University of Paris | DSB-B; Wikipedia (en.) | H | SEC | |
+| 1812 | Prize with Delaroche (see 4a) | | | | |
+| 1813 | Returns to Montpellier; the memoir with Delaroche: Annales de chimie 85, pp. 72 to 110 and 113 to 182 | DSB-B; ASLM | H | SEC | The page range of the memoir in two parts (72 to 110; 113 to 182): `ch11-heats.md` reads the print. |
+| 9 July 1817 | M.D. | DSB-B | H | SEC | ASLM: "Docteur en médecine et Pharmacien en 1817": agrees |
+| 20 Dec. 1819 | Corresponding member (chemistry) of the Académie des sciences | DSB-B: "elected a correspondent in the chemistry section ... on 20 December 1819"; Wikipedia (en.) agrees | H | SEC | **R&C (SYC10557) says "en 1818" for the correspondent: differs; ASLM says "membre de l'Académie des Sciences depuis 1819".** |
+| 1827 or 1834 | Chair at Montpellier: "professeur de Chimie générale à l'École de Pharmacie de 1827 à 1869" (ASLM); "nommé, en 1834, professeur de chimie générale et de toxicologie à la Faculté de médecine" (R&C) | ASLM; SYC10557; DSB-B ("professor of mineral chemistry ... in 1827" Wikipedia en.) | H | SEC | **differs: 1827 (pharmacy school) against 1834 (faculty of medicine): two chairs or one error: not decided.** Dean of the Faculty of Medicine 1846 to 1867 (ASLM) or 1847 to 1869 (Wikipedia en.): **differs** |
+| 4 Nov. 1837 to 1839 | Deputy of the Hérault (moderate liberal) | SYC10557 (R&C: "élu ... député du 2e collège de l'Hérault ... par 288 voix sur 528 votants et 697 inscrits"); ASLM | H | SEC | |
+| 10 June 1869 (Thu.; Python) | Death at Montpellier | SYC10557; ASLM | H | SEC | agrees with the brief |
+
+**Bérard and Laplace.** EHESS (SEC, type H): Bérard "fréquente la Société d'Arcueil, est lié à Berthollet, Chaptal, Laplace, de Candolle, Gay-Lussac"; CHARL: he learns under "Gay-Lussac, Laplace, Thénard ... Biot, Dulong ou Arago". **Class: co-membership of a named society and one house (Bérard lived in Berthollet's house, Laplace next door: part 1a): no document shows two acts between Bérard and Laplace: no tie found.** Laplace's use of Bérard's work (the factors 1 and 1.24 of Delaroche and Bérard in the paper of 1816): use of work, `ch11-sound.md`. **Delaroche and Bérard (tie):** joint work in 1812 and 1813 shown by one document of the time (EHESS: the letter of Sept. 1812: through the summary) and the memoir signed by both (the print: `ch11-heats.md`); "pupil and teacher": not shown (Bérard is eight years younger: 1789 against 1781, computed from the two births). **Gay-Lussac and Bérard:** Bérard's density of nitric oxide is Gay-Lussac's datum (DSB-B: use of work: reuse `ch10-volumes.md` line 112); EHESS says "lié à ... Gay-Lussac": the word "lié" is the edition's summary: not a document.
+
+### 4c. Welter (Jean-Joseph Welter, 1763 to 1852)
+
+Sources: CTHS = cths.fr record 116321 (SEC); B&B = Beretta and Brenni, "Biographical Dictionary of Lavoisier's Instrument Makers and Suppliers of Chemicals", in *Lavoisier's laboratory* (Brill, 2022), appendix 6, entry "Welter, Jean Joseph (1763-1852)" (SEC, extract, type H); CAL2 = ABES Calames record "Bibl. 137", an undated note "Probablement 1807" on the Conservatoire (SEC); FIN = Finn 1964 (SEC); FER = Ferréol Welter, *Jean-Joseph Welter, professeur, chimiste-mécanicien et manufacturier: sa vie et ses oeuvres* (1911; HathiTrust `hvd.hncdi5`, full view; **not opened: the site refuses automatic reading**).
+
+| Date | Event | Source | Type | Label | Quote or note |
+|---|---|---|---|---|---|
+| 3 May 1763 (Tue.; Python) | Born at Rédange (Moselle) | CTHS | H | SEC | the brief's "1763 to 1852?": supported for both ends |
+| 20 Mar. 1788 (Thu.) | "Velter" is among the four named at the laboratory on the day of Lavoisier's repetition: "On s'est rassemblé au laboratoire: MM. Landriani. Assenfratz. Velter. Lavoisier." | B&B footnote 212, citing Berthelot (1890) p. 307 (the register of the laboratory) | D (the register; read through B&B) | SEC | **B&B: "It is likely that he was Jean Joseph Welter, the industrial chemist who ... produced large quantities of gunpowder at Meudon"; they give the evidence as "likely", with no proof. The spelling of the register: "Velter". The brief's test ("is it the same man?"): not decided; likely, per one secondary source.** |
+| 1798 | The "tube de sûreté de M. Welther" is among the instruments of the maker Assier-Périca | B&B footnote 13 (an advertisement quoted from Crosland 1969, p. 172: "le tube de sûreté de M. Welther") | D (an advertisement of 1798, through B&B) | SEC | **"Welter invented the safety tube": supported by an advertisement of 1798 (spelled "Welther") and by CTHS ("A inventé plusieurs appareils dont des tubes de sûreté qui portent son nom"); the first printing of the tube: not found by me.** |
+| 1799 to 1816 | Associate (non-resident) member of the class of sciences (chemistry) of the Institut, 1799 to 1803; correspondent 1803 to 1816; then correspondent of the Académie des sciences 1816 to 1852 | CTHS | H | SEC | |
+| 1807 (probably) | The Conservatoire note (by Molard): "si l'on croyait nécessaire d'attacher un chimiste au Conservatoire Molard propose Welter, élève de Berthollet. Il a donné des leçons de chimie à l'École polytechnique et établit une blanchisserie des fils par l'acide muriatique oxygéné à Menin." | CAL2 | D (a note of the time; the date is the catalogue's "Probablement 1807") | SEC | **"Welter, a pupil of Berthollet": a document of the time ties him to Berthollet, and by the Polytechnique lessons to Gay-Lussac's school (not shown).** |
+| 1822 | "Gay-Lussac and J. J. Welter measured the ratio of the specific heat at constant pressure of air to the specific heat at constant volume. The details of their experiment were never published ... The ratio obtained was 1.3748." | FIN p. (extract; his note 34: Laplace, "Note sur la vitesse du son", Annales de chimie 20 (1822), p. 200) | H | SEC | **Finn gives 1822 as the date of the experiment and says "never published": agrees with the brief's step 5 line 3136 (printed only by Laplace). The experiment of Gay-Lussac and Welter: `ch11-sound.md` source 4.** |
+| 6 July 1852 (Tue.; Python) | Death at Paris | CTHS | H | SEC | |
+
+B&B (type H): "At the beginning of the nineteenth century he became Berthollet's, Laplace's, and Guy Lussac's occasional collaborator" (note 216: Crosland 1967, pp. 238 to 239; **Crosland's page not opened**). **Welter and Gay-Lussac: tie of joint work claimed by FIN and B&B, shown in the print only by Laplace's text (`ch11-sound.md`); not shown by the Bureau's minutes (no "Welter" in the corpus: keyword search, 0 results). Welter and Laplace: no document of any act between the two found; the text of Laplace 1823 names "MM. Gay-Lussac et Welter".** Searched and not found: Fourcroy's Système des connaissances chimiques (not opened), the Annales de chimie 1798 to 1805 (not opened), the Arcueil lists (his name is not on the three lists: BRIEF-common row 6).
+
+## Part 5. Gay-Lussac (new rows) and Berthollet (new rows; the visitor-tie block)
+
+Reused, not repeated: Gay-Lussac G1 to G29 and marks B2 (`ch09-lives.md`), GN1 to GN17 and marks B3 (`ch10-lives.md`); Berthollet (`ch06-lives.md` 6.4; `ch07-lives.md` Part 3; `ch09-lives.md` G5, G11, G13, D37, G23; `ch10-lives.md` C2). HEATS = `ch11-heats.md` (line 1 read: `STATUS: PARTIAL`; the items below **are in it** at the lines named, so rule 14 allows the copy; labels are that agent's). SOUND = `ch11-sound.md` (line 1: `STATUS: PARTIAL`; it holds no item on Gay-Lussac and Welter at the time of reading: "see `ch11-sound.md`").
+
+### 5a. Gay-Lussac, 1806 to 1823, as it bears on gases, heat and sound (9 rows)
+
+| Date | Event | Source | Type | Label | Quote or note |
+|---|---|---|---|---|---|
+| 15 Sept. 1806 (Mon.) | Reads at the Institut the "Premier essai pour déterminer les variations de température qu'éprouvent les gaz en changeant de densité, et considérations sur leur capacité pour le calorique" | head of the paper in Arcueil tome 1 (S6a, OCR; HEATS) | D | OCR (S6a); HEATS reads the pages as images | The paper is **read in 1806 and printed in 1807** (preface of the volume signed 9 July 1807, Thu.). Date of reading only here; the content: HEATS. |
+| 1806 to 1807 (undated) | Tells Berthollet of his plan; Berthollet urges him; "il y a pris lui-même, ainsi que M. Laplace, le plus vif intérêt ... je dois beaucoup à leurs conseils éclairés. C'est à Arcueil, dans le cabinet de physique de M. Berthollet, que mes expériences ont été faites." | Gay-Lussac, Arcueil tome 1 (1807), p. 182 (HEATS line 52, IMG: the other agent's reading; copied here) | D (Gay-Lussac's own print) | IMG (HEATS) | **Tie in the print: Gay-Lussac names Laplace as adviser (a document of the time, print of 1807). Translation by the agent: "I told Berthollet of my plan; he urged me to carry it out and took the keenest interest in it himself, as did Laplace ... I owe much to their enlightened advice. It is at Arcueil, in Berthollet's physics cabinet, that my experiments were made."** |
+| 1806 to 1807 (undated) | First trial with air at Arcueil "avec MM. Laplace et Berthollet": "j'ai pu observer, avec MM. Laplace et Berthollet, que l'air, en entrant du ballon plein dans le ballon vide, a fait monter le thermomètre, comme plusieurs physiciens l'ont déjà annoncé." | Arcueil tome 1, p. 184 (HEATS line 54, IMG) | D | IMG (HEATS) | **A document that Laplace was present at one of the experiments: a statement of Gay-Lussac himself; no date; no act of Laplace in the other direction in the paper (HEATS line 79).** This is the best single document for the tie Gay-Lussac and Laplace in 1806 to 1807 (BRIEF-common row 6: tie event E30 of ch09, type R by Arago, is now supported by a type D passage). |
+| 24 Aug. 1804 | Balloon with Biot | reuse G8, E27 | | | |
+| 1808 to 1815 | Not a member of the Bureau des longitudes | BDL: no member record found; the BDL keyword search "Gay-Lussac" shows him only under "Personnes citées" (page 1 of 8 read) and the Bureau's "mention" entries for his barometer (21 June, 5 July, 12 July 1815; 30 Oct. 1816; 19 Mar. 1817) and his thermometer (11 Jan. 1826) | D (the minutes' index) | SEC | **"Was he a member of the Bureau? From 1822?": not found in the member database (274 members); the minutes of 15 May to 10 July 1822 do not list him among those present (part 1d).** The only acts shown are mentions of his instruments. (The member list was searched through the keyword search, not read in full: HTTP 500 on the full list.) |
+| 1812 | Competition of the Institut on the specific heats of gases: did he sit on the commission? | **not found** | | | I found no document that names the commission of 1812. The winners (Delaroche and Bérard) are in part 4a. |
+| 21 and 22 June 1822 (Fri., Sat.) | Night experiments on the speed of sound between Montlhéry and Villejuif | Pinault 1836 via an eduscol handbook extract: "réalisée par François Arago, Louis Joseph Gay-Lussac et Gaspard de Prony en 1822 ... sur demande du Bureau des Longitudes" ; "commencèrent à onze heures du soir, le 21 et le 22 juin 1822" | R (a textbook of 1836) | SEC | **The BDL minutes of 15 May to 10 July 1822 (part 1d) do not name Gay-Lussac. The usual story that Gay-Lussac was one of the observers: supported by the handbook extract only (type R, 14 years later).** The print of Laplace's note or of the "Résultats des expériences" with the names "Biot, Arago, Gay-Lussac et Welter" (S6a flag): `ch11-sound.md` source 5. |
+| 1822 | With Welter measures the ratio of the specific heats of air | FIN (SEC), Laplace 1822 note and 1823: see SOUND | H | SEC | **How Laplace asked for or received the work: not found in what I read** (FIN: "The details of their experiment were never published"). Whether Laplace's text of 1823 says "sent" ("a communiqué", "m'ont envoyé"): `ch11-sound.md`. |
+| 6 Nov. 1822 | Death of Berthollet (reuse G23) | Cuvier's éloge: "Il est décédé le 6 novembre 1822, âgé de 74 ans" (academie-sciences.fr PDF of the éloge read 7 June 1824: extract, SEC) | R | SEC | agrees with ch09 |
+
+**Four marks for Gay-Lussac (only new events):** whole life: not extended (done by ch09 and ch10). Setback: none new found for 1806 to 1823. Change: Gay-Lussac's own sentence of 1807 puts the work of heat at Arcueil under Berthollet and Laplace; by 1822 (FIN) he measures the ratio of specific heats with Welter (two documents of two different dates; the 1822 one is a historian's sentence). Stakes: none stated by a document in what I read.
+
+### 5b. Berthollet (1748 to 1822): new rows that name Laplace, Gay-Lussac, Bérard or the gases (7 rows)
+
+| Date | Event | Source | Type | Label | Quote or note |
+|---|---|---|---|---|---|
+| 1801 | Settles at Arcueil, in his new property, and equips a laboratory | Fleury-Heusghem, "Claude-Louis Berthollet (1748-1822)", Bulletin de la Sabix 24 (2000) pp. 5 to 12: "s'installe en 1801 dans sa nouvelle propriété d'Arcueil qu'il équipe aussitôt d'un laboratoire remarquable"; Landru (cemetery site): "Berthollet s'installa à Arcueil en 1801" | H | SEC | **Berthollet 1801; Laplace 1806 (Biot's note, IMG): five years between the two; the door was cut by Berthollet "avant que Laplace arrivât" (Biot).** |
+| 1806 | Laplace buys the next house; Berthollet "fit percer une trouée, et placer une porte ... lui apportant les clefs de communication" | BIOT p. 9 (IMG, leaf 24): quoted in full in part 1a | R | IMG | **The best document for "neighbours" and for "his friend Berthollet" ("celle de son ami Berthollet"). Type R: Biot, a witness, in 1850; printed 1858.** |
+| 1806 to 1807 | Gay-Lussac's plan is urged by Berthollet; experiments in "le cabinet de physique de M. Berthollet" | Arcueil tome 1, p. 182 (HEATS, IMG) | D | IMG (HEATS) | see 5a |
+| 1807 | The Société d'Arcueil: "Berthollet, qui a une maison à Arcueil, et Laplace, qui devient son voisin, constituent autour d'eux la Société d'Arcueil, héritière du cercle de l'Arsenal de Lavoisier"; "Sont particulièrement étudiés: le son et la lumière, les gaz, la capillarité" | "Société d'Arcueil", in *Une correspondance familiale* (lettresfamiliales.ehess.fr; SEC) | H | SEC | **"le son": the edition's summary says that sound was among the subjects studied at Arcueil; no document read shows a paper on sound in the three volumes (not searched by me): not supported by a document.** The list of members there: Biot, de Candolle, Collet-Descostils, Humboldt, Thénard, Gay-Lussac, Amédée Berthollet, Arago, Bérard, Chaptal, Dulong, Malus, Poisson; "dissoute en 1816" (differs from "tome 3, 1817" of BRIEF-common row 6: the volume of 1817 is the last printed) |
+| Apr. 1814; 1814 | Berthollet, like Laplace, votes the deposition of the emperor and is named a peer by Louis XVIII a month later | Fleury-Heusghem: "Berthollet est du nombre et s'exécute. Un mois plus tard, il est nommé Pair de France par Louis XVIII, avec tous les sénateurs ayant permis le retour de la monarchie" | H | SEC | **A parallel in the two lives (both senators, both voted in April 1814, both peers): a likeness, not a tie.** Laplace's row: part 1a |
+| 6 Nov. 1822 | Death; "Des funérailles grandioses" | Cuvier ("Il est décédé le 6 novembre 1822, âgé de 74 ans"); Fleury-Heusghem ("Des funérailles grandioses honorent le doyen des chimistes français"); Wisniak 2008 (SEC): "buried in the cemetery at Arcueil" | R; H | SEC | **Who attended: not found. Laplace's presence: not found.** Landru (SEC) notes that the place of burial in Cachan/Arcueil is itself uncertain. |
+| 7 June 1824 | Cuvier's éloge: "M. Berthollet fut le promoteur et le président de cette société"; the three volumes of the Mémoires "doivent" to these meetings | Cuvier, academie-sciences.fr PDF (extract) | R | SEC | reuse `ch10-lives.md` E1/E50 (already read as a print of the Mémoires of the Académie) |
+
+**The visitor-tie block (Laplace and Berthollet; the entry's "none found. Search in step 6").** Documents already in the record (BRIEF-common row 6; not repeated): the three printed lists of Arcueil; Berthollet's letter of 28 Sept. 1810; Cuvier's éloge; Fourier's "jardins ... n'étaient point séparés"; Dalton's journal of 7 July 1822. **New documents of this task:** (1) Gay-Lussac's print of 1807 (pp. 182 and 184, IMG by HEATS): Laplace and Berthollet together at the trial and as advisers: type D, a tie of Laplace and Berthollet in the same place and act, seen from a third person. (2) Biot's note (p. 9, IMG): the purchase of 1806, the cut in the wall, the door, the keys, "son ami Berthollet": type R, 1850. (3) Fleury-Heusghem: Monge and Laplace "deviendront pour lui de vrais amis" (from the Arsenal group, c. 1780; H, no source given). **Verdict:** a tie exists (neighbouring estates joined by a door at Berthollet's act; joint presence at a trial of Gay-Lussac; the same Société and the same house of meeting): documents of types D and R. **"Friends" rests on one witness (Biot, R) and on a modern summary (H): the verdict of `ch10-lives.md` E1 stands ("friends" is type R only).** No letter from either man to the other, no minute of the Institut with both present, no will: not found.
+
+## Part 6. Chapter timeline, 1738 to 1827
+
+Weekdays: `timeline_dates.py` and `dates.py` (Python; each prints PASS). Rule for the "Source" column: a row marked **(file)** takes the date and the page from another agent's report of this chapter (`ch11-sound.md`, `ch11-heats.md`, `ch11-theory.md`; each had `STATUS: PARTIAL` when I read it); I did not re-open the page. A row marked **(mine)** is in parts 1 to 5 above. **(date only)** means that the brief fixes the date and no document of it was read by me. Republican dates: an X begins 23 Sept. 1801, an VIII begins 23 Sept. 1799 (the formula tested in `dates.py`).
+
+| Date | Weekday | Act | Source and page | Type | Label |
+|---|---|---|---|---|---|
+| 1687 (title page: "IMPRIMATUR. S. PEPYS ... Julii 5. 1686"; Julian style; = 15 July 1686 Gregorian) | Mon. | Principia, first edition, printed 1687; the licence of the Royal Society is dated 5 July 1686 (old style) | Commons title-page file `Newton's Principia title page.png` (transcribed in the file description); IA `philosophiaenat00newt` for the text (file: `ch11-sound.md` source 1) | D (the printed title page) | SEC (the Commons description of the page); IMG in `ch11-sound.md` for pp. 363 and 370 |
+| 1713; 1726 | | Principia, second and third editions | (date only); `ch11-sound.md` source 1 reads the 1726 pages 368 and 372 to 373 | | |
+| 1738 | | Experiments on the speed of sound by "les membres de cette Académie" (Paris), 337.18 m/s as Laplace prints it | (file) `ch11-sound.md` source 2: Laplace 1816 p. 238 names the year 1738, no names; p. 240 "les académiciens français l'ont observé de 337 m,18" | R (a later print of the result) | IMG (the other agent) |
+| 1783 | | Laplace and Lavoisier, memoir on heat (ice calorimeter) | reuse `ch07-memoir.md` B.4, B.6, B.8 | D | (reuse) |
+| Brumaire an VIII = 23 Oct. to 21 Nov. 1799 | | Biot's first letters to Laplace; presents his memoir; Laplace, Bonaparte and Lacroix as commissioners | (mine) BIOT pp. 1 to 9 | R (1850) | OCR; p. 9 IMG |
+| 1 to 30 messidor an X = 20 June to 19 July 1802 | Sun. to Mon. | Biot's paper on the speed of sound in solids, read at the Institut | the month is the brief's (BRIEF-common decision 7); the page and wording: `ch11-sound.md` (not read by me); `ch11-theory.md` for "j'ai remarqué le premier" | (date only) | |
+| 1802 | | FIN (SEC): Laplace "saw the source of error ... at least as early as 1802" | (mine, part 1c) | H | SEC |
+| 15 Sept. 1806 | Mon. | Gay-Lussac reads his "Premier essai" on the temperature changes of gases | (mine, part 5a) head of the paper in Arcueil tome 1 | D | OCR (S6a); content: `ch11-heats.md` |
+| 1806 | | Laplace buys the house at Arcueil | (mine) BIOT p. 9 | R (1850, printed 1858) | IMG |
+| 9 July 1807 | Thu. | Preface of the first volume of the Société d'Arcueil, signed at Arcueil; Gay-Lussac's paper printed in it, pp. 180 and after | reuse `ch10-lives.md` E1 and `ch11-heats.md` lines 16, 52 | D | IMG (file) |
+| 24 Aug. 1808 | Wed. | Poisson elected to a place at the Bureau des longitudes | (mine, part 2a) | R; D/H | SEC |
+| 1808 | | Poisson's memoir on the propagation of heat (the brief's date) | `ch11-theory.md` (date only here) | | |
+| 1811 to Sept. 1812 | | Competition of the Institut on the specific heats of gases: question set 1811 (DSB), memoir submitted "au mois de septembre 1812" (the Clément and Desormes avertissement, BRIEF-common decision 10) | (mine, part 4a) APPL; R&C for Bérard; DSB | H; D (the avertissement) | SEC |
+| Feb. 1813 | | Delaroche and Bérard, the separate print from the Annales de chimie ("Extrait des Annales de Chimie; février 1813"), 115 pages, 2 folding plates | Nigel Phillips Rare Books listing (a bookseller: SEC); the memoir itself: `ch11-heats.md` | H | SEC |
+| 3 Apr. 1813 | Sat. | Laplace made grand-croix of the Ordre de la Réunion | (mine) R&C | H | SEC |
+| 23 Nov. 1813 | Tue. | Iodine shown to Davy by Ampère, Clément and Desormes | reuse `ch10-lives.md` GN13, AM10, E40; Faraday's journal (IM15 of ch10) | D | (reuse) |
+| 23 Dec. 1813 | Thu. | Death of Delaroche | (mine, part 4a) APPL | H | SEC |
+| 4 June 1814 | Sat. | Laplace named to the Chamber of Peers | (mine) senat.fr | H | SEC |
+| 11 Apr. 1816 | Thu. | Laplace elected to the Académie française | (mine) ACF | H (institutional record) | SEC |
+| 1816 | | Biot's Traité de physique | (date only); `ch11-theory.md` | | |
+| 23 Dec. 1816 | Mon. | Laplace reads "Sur la vitesse du son dans l'air et dans l'eau" at the Académie des sciences; printed in Annales de chimie et de physique 3, pp. 238 to 241 | (file) `ch11-sound.md` source 2, p. 238 date line (IMG) | D | IMG (file) |
+| 5 Jan. 1819 | Tue. | The Bureau elects Laplace president; Poisson and Biot present | (mine) BDL items/show/1406 | D | SEC |
+| 12 Apr. 1819 | Mon. | Dulong and Petit (chapter 12) | (date only; chapter 12 owns it) | | |
+| Nov. 1819 | | Clément and Desormes's memoir printed (Journal de physique, tome 89; head names "Desormes et Clément") | (file) `ch11-heats.md`; BRIEF-common; the S6a flag on the order of the names | D | (file) |
+| 25 Nov. 1819 | Thu. | Ordinance creating the three first chairs of the Conservatoire; Clément first holder of "Chymie appliquée aux Arts" (chapter 13 owns the lectures) | (mine, part 3b) CNAM page | H | SEC |
+| 1821 to 1822 | | Laplace's papers on the ratio and on the corrections of the speed of sound (Annales de chimie et de physique 18, 1821; 20, 1822, p. 200 per FIN) | (file) `ch11-theory.md`, `ch11-sound.md`; FIN note 34 (mine) | D | (file) |
+| 15 May to 10 July 1822 | | The Bureau des longitudes decides, finances and hears the report on the experiments of sound (six minutes) | (mine, part 1d) BDL items/show/1584, 1586, 1588, 1589, 1590, 1592 | D | SEC |
+| 21 and 22 June 1822 | Fri. and Sat. | Night firing between Montlhéry and Villejuif | (mine) BDL 1590 ("vendredi et samedi dernier"); dates from the eduscol extract (R, 1836) | D (weekday names); R (dates) | SEC |
+| 1822 | | Gay-Lussac and Welter measure the ratio of the specific heats (1.3748 as Laplace prints it per FIN) | (mine, part 4c) FIN | H | SEC |
+| 6 Nov. 1822 | Wed. | Death of Berthollet | reuse `ch09-lives.md` G23; Cuvier's éloge (mine, part 5b) | R | SEC |
+| 1823 | | Poisson's paper on the speed of sound; Laplace's book XII of the Mécanique céleste, tome 5 (Arago 1842: "publiés en 1823") | (mine) ARG3 p. 459 (OCR) for book XII; Poisson: `ch11-theory.md` | R; D | OCR (ARG3) |
+| 7 June 1824 | Mon. | Cuvier reads the éloge of Berthollet | (mine, part 5b) | R | SEC |
+| June 1824 | | Carnot's *Réflexions* (chapter 13) | (date only) | | |
+| 5 Mar. 1827 | Mon. | Death of Laplace | (mine) R&C, senat.fr, ARG3 | H / R | SEC; OCR |
+| 7 Mar. 1827 | Wed. | Funeral; Biot's speech | (mine) BIOT p. 11 | R | IMG |
+
+**Flags.** (1) The ordinance of 25 Nov. 1819 and the memoir of Nov. 1819 are of the same month; which came first is not known (the memoir row is placed first by month only). (2) The row "1821 to 1822" is placed before "15 May to 10 July 1822" by its start year. (3) Julian style: the Principia licence of 5 July 1686 is old style; the weekday (Monday) is for 15 July 1686 Gregorian and, by the same count, for 5 July Julian.
+
+## Part 7. Tie events (event format) and "no tie found"
+
+Format: **T-n. Pair.** date; place; act | class | source | type | quote (status) | competing accounts. Class rule: a tie is a joint act or a teaching or patronage act shown by a document; a judgement in print and a use of work are separate classes; co-membership of a named body is a document and not by itself a tie. Reused and **not searched again** (BRIEF-common row 6; `ch10-lives.md` E1, E50, E52, E62; `ch09-lives.md` G8, E27): Laplace and Lavoisier; Laplace, Berthollet and Gay-Lussac at Arcueil (lists, letter of 28 Sept. 1810, Cuvier, Fourier, Dalton's journal of 7 July 1822); Biot and Gay-Lussac (balloon of 24 Aug. 1804); Dalton and Laplace; Laplace and Fourier (the éloge).
+
+**T-1. Laplace and Biot, first contact.** Brumaire an VIII (23 Oct. to 21 Nov. 1799); Beauvais and Paris; Biot writes twice to ask for the printed sheets of the Mécanique céleste; Laplace refuses, then sends them. Class: tie (letters in both directions; patronage). Source: BIOT pp. 2 to 3. Type R (told 5 Feb. 1850, printed 1858). Quote (OCR): "J'osai écrire directement à l'illustre auteur, pour le prier de permettre que son libraire m'envoyât les feuilles de son livre, à mesure qu'elles s'imprimaient. M. Laplace me répondit avec autant de cérémonie que si j'eusse été un savant véritable." Translation by the agent: "I dared to write directly to the famous author, to ask him to let his bookseller send me the sheets of his book as they were printed. Laplace answered me with as much ceremony as if I had been a real scholar." Competing: none found; the letters themselves not found.
+
+**T-2. Laplace and Biot, the brother in the household.** 1799 to 1827; Paris and Arcueil; proofreading visits, breakfast "dans l'appartement de Mme Laplace", silence imposed. Class: tie (patronage). Source: BIOT p. 9 (note on Arcueil, **IMG leaf 24**). Type R. Quote (IMG; the words "enfants adoptifs" are from the same page, as the agent reads it in part 2b): "nous ... qui l'avons connu intimement ... ses enfants adoptifs" (the elisions are the agent's). Translation: "we who knew him closely ... his adopted children". Competing: "Laplace's protégé from the 1790s" not supported (part 2b).
+
+**T-3. Laplace and Biot, joint commission.** 10 July 1822 (Wed.); Paris, the Bureau des longitudes; commission for Cassini's manuscripts "MM. Laplace, Biot et Arago". Class: tie (a joint act of a commission). Source: BDL items/show/1592. Type D. Quote (SEC): "MM. Laplace, Biot et Arago" (as the agent noted the commission). Translation: none needed. Competing: none.
+
+**T-4. Laplace and Berthollet, the door.** 1806; Arcueil; Berthollet cuts a door in the garden wall and brings the keys. Class: tie. Source: BIOT p. 9, IMG (full quote in part 1a). Type R. Competing: Biot says "son ami Berthollet" only here; "friends" rests on this witness (R) and a modern summary; no letter. Verdict in part 5b.
+
+**T-5. Laplace, Berthollet and Gay-Lussac, the trial of 1806 to 1807.** Undated; Arcueil, Berthollet's physics cabinet; first trial with air "avec MM. Laplace et Berthollet". Class: tie (presence at an experiment; advice). Source: Arcueil tome 1 (1807) pp. 182 and 184; read as image by the `heats` agent (`ch11-heats.md` lines 52 and 54), copied here. Type D. Quote (IMG, other agent): "j'ai pu observer, avec MM. Laplace et Berthollet, que l'air, en entrant du ballon plein dans le ballon vide, a fait monter le thermomètre". Translation: "I could observe, with Laplace and Berthollet, that the air entering the empty flask from the full one made the thermometer rise." Competing: no act of Laplace in the other direction in the paper.
+
+**T-6. Poisson and Laplace, patronage.** 1799 to 1800 and after; Paris; Laplace "obtained" a gratification and a chair; the word "véritablement". Class: tie (patronage), second hand. Source: Libri, Revue des Deux Mondes 23 (1840). Type R (contemporary obituary). Quote (SEC): "Aux remerciemens réitérés du jeune géomètre, Laplace se contentait toujours de répondre: Véritablement ... cela vous était dû." Translation: "To the young geometer's repeated thanks Laplace always replied only: truly ... you were owed it." Competing: MacTutor and DSB: Laplace's "strong recommendation" for the répétiteur post of 1800 (H); Arago's sentence names no sponsor. The funeral speech of 1827: Poisson did not speak (T-2 source names Biot).
+
+**T-7. Poisson and Lagrange, teacher and pupil.** 1798 to 1800; the École polytechnique. Class: tie (teaching). Source: Arago, "Poisson" (read 16 Dec. 1850), tome 2 of the Oeuvres (SEC; page not known). Type R. Quote (SEC): "Lagrange s'empressait de rendre une justice éclatante" (to his remarks). Translation: "Lagrange hastened to do him full justice." Competing: Libri adds a note with Lagrange's postil (not read).
+
+**T-8. Poisson and Biot, classmates and support.** 1798 to 1806; the École polytechnique. Class: tie only if two acts; here one secondary sentence. Source: MacTutor (SEC). Type H. Quote (SEC, paraphrase by MacTutor): "befriending a fellow student, Siméon-Denis Poisson". Competing: the 1806 support for the Institut candidacy (MacTutor, H, no document). **Status: weak; not a documented tie.** Poisson and Biot sit together at the Bureau on 5 Jan. 1819 and 15 May to 10 July 1822 (BDL; co-membership only).
+
+**T-9. Poisson and Fourier.** 1806; the École polytechnique. Class: succession (Poisson takes Fourier's chair), not a tie. Source: Arago, "Poisson" (SEC). Type R.
+
+**T-10. Desormes and Clément, marriage and joint work.** 1801 to 1819 (marriage: date not found); Dijon, Paris, Verberie. Class: tie (family; joint works). Source: THEP (Persée); CAL (Clément's own notice, 1854 summary). Type H; D (Clément's words as reported in CAL). Quote (SEC): "son ami et beau-père" (CAL); "dont il devait épouser la fille" (THEP). Translation: "his friend and father-in-law"; "whose daughter he was to marry". Competing: Verberie's page says Desormes's death record gives "célibataire" and asks who bore his two daughters (a doubt on the page, not a document read).
+
+**T-11. Delaroche and Bérard, joint work.** Sept. 1812; Paris. Class: tie (joint work). Source: EHESS edition summary of a family letter of Sept. 1812. Type D (the letter), read as a summary (SEC). Quote (SEC): "le travail de son frère François avec 'M. Bérard'". Translation: "the work of her brother François with Mr. Bérard". Competing: the print of 1813 carries both names (`ch11-heats.md`). Teacher and pupil: not shown.
+
+**T-12. Bérard and Berthollet.** about 1807 (CHARL: 1802, not plausible); Arcueil. Class: tie (a house and a patron). Source: DSB-B (Crosland). Type H. Quote (SEC): "About 1807 young Bérard went to live in Berthollet's house at Arcueil". Competing: 1802 (CHARL); eight years (SYC10557: "il resta huit ans").
+
+**T-13. Welter and Berthollet.** about 1807; Paris, Conservatoire. Class: tie (pupil). Source: Calames "Bibl. 137", a note on the Conservatoire. Type D (a note of the time; date "Probablement 1807" is the catalogue's). Quote (SEC): "Welter, élève de Berthollet". Translation: "Welter, a pupil of Berthollet". Competing: B&B (H): Welter was "Berthollet's, Laplace's, and Guy Lussac's occasional collaborator" (note 216, Crosland 1967, not opened).
+
+**T-14. Gay-Lussac and Welter, the measurement.** 1822; Paris. Class: tie (joint experiment). Source: FIN (Isis 55, 1964) and Laplace 1822, Annales 20, p. 200 (via FIN, not opened). Type H. Quote (SEC): "Gay-Lussac and J. J. Welter measured the ratio of the specific heat at constant pressure of air to the specific heat at constant volume. The details of their experiment were never published ... The ratio obtained was 1.3748." Competing: the BDL minutes of 15 May to 10 July 1822 do not name either man (part 1d); Welter occurs nowhere in the BDL corpus (0 results). What Laplace's own text says: `ch11-sound.md`.
+
+**T-15. Bérard and Gay-Lussac, use of work.** 1809 to 1810; Arcueil. Class: use of work (Bérard's density of nitric oxide used by Gay-Lussac). Source: DSB-B (SEC). Type H. Reuse `ch10-volumes.md` line 112. The EHESS "lié à Gay-Lussac" is the edition's summary, not a document.
+
+### "No tie found" (searched, nothing that meets the class rule)
+
+| Pair | What I searched | Result |
+|---|---|---|
+| Laplace and Clément, Desormes | BDL keyword and the member database ("Clément", "Desormes"); R&C and THEP extracts; Calames; CNAM page | **No document that Laplace sat on the commission of 1812 or named either man before 1819.** Laplace prints "MM. Clément et Desormes" in 1823 (BRIEF-common; a judgement or use of work: `ch11-heats.md`). **No tie found.** |
+| Laplace and Delaroche | APPL, FRW extracts; EHESS | Nothing links them. **No tie found.** |
+| Laplace and Bérard | EHESS ("fréquente la Société d'Arcueil, est lié à Berthollet, Chaptal, Laplace"); CHARL; DSB-B | Same society, same house; **no document of two acts: co-membership only.** The 1816 use of Delaroche and Bérard's factors by Laplace: `ch11-sound.md` (use of work). |
+| Laplace and Welter | BDL (0 results for Welter); B&B; FIN | B&B (H) calls him an "occasional collaborator" of Laplace, citing Crosland 1967 (not opened). **No document of any act found by me.** |
+| Gay-Lussac and Delaroche | APPL; FRW; DSB-B | **No tie found** (Delaroche d. 1813; no joint act). |
+| Gay-Lussac and Desormes | VERB page (municipal): colleagues as répétiteurs at the École polytechnique | One municipal sentence, type H; **no document of a joint act.** The iodine of 1813 (reuse `ch09-lives.md` G20). |
+| Delaroche and Bérard, teacher and pupil | EHESS; APPL; R&C | **Not shown**; Bérard is 8 years younger (1781 and 1789). |
+| Laplace and Poisson, "two directions" | LIB (1840): Laplace praises Poisson in the Mécanique céleste (quotation not located by me) | One direction documented (Laplace to Poisson, second hand); **the other direction (Poisson naming Laplace in 1808 or 1823): `ch11-theory.md`.** |
+| The "report of 1799" (Lagrange and Laplace on a Poisson memoir) | ARG-P extracts; LIB | **Not found.** Poisson entered the École in Dec. 1798; no report of 1799 is named in the extracts. |
+
+**Count.** 15 tie or related events written (T-1 to T-15). **With a quote: 14** (T-9 has no quote). Of these, **IMG: 3** (T-2, T-4 by me; T-5 by the `heats` agent); **OCR: 1** (T-1); **SEC: 10**.
+
+## Part 8. Ledger rows (prefix V11-)
+
+Format of BRIEF-common.md. Label SEC = extract of a secondary page (the brief's labels IMG, OCR, REC, NO plus SEC as used in this report). A row that repeats a life-sheet event gives the event's place in its part. "Quote not obtained" is written where a tie or motive claim has none. Translations are by the agent.
+
+### L-V11-1
+- claim: Laplace bought the house at Arcueil in 1806, next to Berthollet's, and Berthollet cut a door through the wall.
+- class: tie
+- source: Biot, *Mélanges scientifiques et littéraires*, Paris, Michel Lévy, 1858, tome 1, p. 9, "Note relative à l'habitation de M. Laplace à Arcueil"; first printing.
+- type: R
+- quote: "Elle fut acquise par lui en 1806, deux ans après que l'empereur l'eut promu aux premières dignités du sénat. ... Berthollet y fit percer une trouée, et placer une porte, avant que Laplace arrivât; puis, il vint le recevoir en cérémonie, sur la limite de leurs domaines respectifs, lui apportant les clefs de communication"
+- translation: "It was bought by him in 1806, two years after the emperor had raised him to the first dignities of the senate. ... Berthollet had a gap cut in it and a door fitted before Laplace arrived; then he came to receive him with ceremony on the boundary of their two estates, bringing him the keys of communication."
+- edition opened: IA `mlangesscientif00biotgoog`, leaf 24 (page + 15), IMG
+- note: Biot dates the senate promotion to 1804; R&C dates "vice-président ... en 1803": differs by one year. No deed of 1806 found.
+
+### L-V11-2
+- claim: Laplace died on 5 March 1827 (Fourier prints "5 mai").
+- class: date
+- source: Robert and Cougny, *Dictionnaire des parlementaires français*, tome 4 (1891), via senat.fr; Arago, *Oeuvres*, tome 3, p. 458; later prints.
+- type: H (R&C); R (Arago 1842)
+- quote: "mort à Paris le 5 mars 1827"
+- translation: "died in Paris on 5 March 1827"
+- edition opened: senat.fr extract (SEC); IA `oeuvresdefranois03arag` (OCR)
+- note: Fourier's éloge prints 5 May (ch07 flag L1). No document of 1827 read. Age "78.me année" fits March. Arago prints birth "28 mars" against "23 mars" in R&C.
+
+### L-V11-3
+- claim: At Laplace's funeral on 7 March 1827 Biot spoke for the Académie des sciences, at the request of Laplace's son; Fourier was absent through illness.
+- class: act
+- source: Biot, *Mélanges*, tome 1, p. 11 and note 1 (signed "Décembre 1857").
+- type: R
+- quote: "M. Fourier, le secrétaire perpétuel de l'Académie des sciences pour la section de mathématiques, s'était excusé de se rendre à cette cérémonie, étant retenu chez lui par une indisposition; et personne ne se présentait pour exprimer les regrets de cette compagnie"
+- translation: "Fourier, perpetual secretary of the Académie des sciences for the section of mathematics, had excused himself from attending the ceremony, being kept at home by an indisposition; and nobody came forward to express the regrets of that body."
+- edition opened: IA `mlangesscientif00biotgoog`, leaf 26, IMG
+- note: "Poisson spoke at the funeral" is not supported by this page; no other document of the funeral found.
+
+### L-V11-4
+- claim: Laplace was Minister of the Interior from 12 November to 25 December 1799 (43 days).
+- class: date
+- source: R&C extract (senat.fr): "remplit pendant quelques jours les fonctions de ministre de l'Intérieur"; Wikipedia (fr.) for the dates.
+- type: H
+- quote: "administrateur plus que médiocre" (R&C, attributed there to Napoleon; source not opened)
+- translation: "a more than mediocre administrator"
+- edition opened: senat.fr extract, SEC
+- note: The dates are not tested at a document of 1799. The motive claim "Napoleon dismissed him for his poor administration": quote not obtained from a source of the time.
+
+### L-V11-5
+- claim: Laplace was made Count of the Empire on 24 April 1808, not in 1806.
+- class: date
+- source: R&C; Wikipedia (fr.), "lettres patentes ... Bayonne".
+- type: H
+- quote: "créé comte de l'Empire le 24 avril 1808"
+- translation: "created count of the Empire on 24 April 1808"
+- edition opened: senat.fr extract, SEC
+- note: Larousse (SEC) and the brief print 1806. Patent not opened.
+
+### L-V11-6
+- claim: Laplace was named to the Chamber of Peers on 4 June 1814 and voted the emperor's deposition in April 1814.
+- class: date
+- source: senat.fr; R&C.
+- type: H
+- quote: "il n'en vota pas moins, en avril 1814, la déchéance de l'empereur"
+- translation: "he nonetheless voted, in April 1814, the deposition of the emperor"
+- edition opened: SEC
+- note: R&C ties the peerage and the title of marquis to the vote as a reward (motive claim, no document). Marquis: 1814 (R&C) or 31 Aug. 1817 (Wikipedia).
+
+### L-V11-7
+- claim: Laplace was elected to the Académie française on 11 April 1816, to a place left by the ordinance of exclusions of 21 March 1816.
+- class: date
+- source: Académie française page for Laplace; Andoyer, *L'oeuvre scientifique de Laplace*, Payot, 1922.
+- type: H
+- quote: "les élections du 11 avril pour les deux places qui restaient à remplir ne paraissent pas avoir été entièrement spontanées"
+- translation: "the elections of 11 April for the two places that remained to be filled do not seem to have been entirely spontaneous"
+- edition opened: SEC
+- note: Wikipedia (fr.) prints 21 March 1816 for the membership.
+
+### L-V11-8
+- claim: Biot first wrote to Laplace in brumaire an VIII (23 Oct. to 21 Nov. 1799), and Laplace sent him the printed sheets of the Mécanique céleste.
+- class: tie
+- source: Biot, *Mélanges*, tome 1, pp. 2 to 3; read to the Académie française on 5 Feb. 1850.
+- type: R
+- quote: "J'osai écrire directement à l'illustre auteur, pour le prier de permettre que son libraire m'envoyât les feuilles de son livre, à mesure qu'elles s'imprimaient."
+- translation: "I dared to write directly to the famous author, to ask him to let his bookseller send me the sheets of his book as they were printed."
+- edition opened: IA `mlangesscientif00biotgoog`, OCR
+- note: The letters are not found. Fifty years between the event and the telling.
+
+### L-V11-9
+- claim: Biot calls himself and others close to Laplace "ses enfants adoptifs".
+- class: tie
+- source: Biot, *Mélanges*, tome 1, p. 9.
+- type: R
+- quote: "ses enfants adoptifs"
+- translation: "his adopted children"
+- edition opened: leaf 24, IMG
+- note: A self-description by the witness; no document of the time.
+
+### L-V11-10
+- claim: On 5 January 1819 the Bureau des longitudes elected Laplace president, 5 votes of 8; Poisson and Biot were present.
+- class: act
+- source: Bureau des longitudes, minutes, volume 1811 to 1820, session of 5 Jan. 1819 (BDL database, items/show/1406).
+- type: D
+- quote: "M. Laplace ayant réuni la majorité des suffrages, il est proclamé président et prend le fauteuil"
+- translation: "Laplace having gathered the majority of the votes is proclaimed president and takes the chair."
+- edition opened: BDL transcription page, SEC (manuscript image not viewed)
+- note: Co-membership of the Bureau, not a tie by itself. The database record prints "1919" for 1819.
+
+### L-V11-11
+- claim: In May to July 1822 the Bureau des longitudes, with Laplace presiding, decided, financed and heard the report on the experiments on the speed of sound; the experiments were on the nights of Friday 21 and Saturday 22 June 1822.
+- class: act
+- source: BDL minutes of 15 May, 29 May, 12 June, 19 June, "26 juin" [sic] and 10 July 1822 (items/show/1584, 1586, 1588, 1589, 1590, 1592).
+- type: D
+- quote: "On reproduit le projet de vérifier les expériences sur la vitesse du son" (15 May); "les observations qui ont été faites vendredi et samedi dernier sur la vitesse du son" (the session dated "26 juin")
+- translation: "The plan to verify the experiments on the speed of sound is brought up again"; "the observations that were made last Friday and Saturday on the speed of sound"
+- edition opened: BDL transcriptions, SEC
+- note: The minute dated Monday 26 June 1822 is wrong by the transcriber's own note (Monday the 24th or Wednesday the 26th). The dates 21 and 22 June come from a school handbook of 1836 (R).
+
+### L-V11-12
+- claim: Gay-Lussac is not named in the Bureau's minutes of 15 May to 10 July 1822 on the experiments of sound.
+- class: act (negative)
+- source: same six minutes.
+- type: D
+- quote: quote not obtained (a negative result)
+- translation: not applicable
+- edition opened: SEC; minutes of 22 May and 5 June 1822 not read
+- note: A handbook extract (Pinault 1836, type R) lists "Arago, Gay-Lussac et Prony". Not supported by the minutes read.
+
+### L-V11-13
+- claim: Poisson was born at Pithiviers on 21 June 1781.
+- class: date
+- source: Arago, "Poisson", *Oeuvres*, tome 2, p. 593 (read 16 Dec. 1850); Libri, Revue des Deux Mondes 23 (1840).
+- type: R
+- quote: "Siméon-Denis Poisson naquit à Pithiviers, département du Loiret, le 21 juin 1781"
+- translation: "Siméon-Denis Poisson was born at Pithiviers, department of Loiret, on 21 June 1781."
+- edition opened: Wikisource transcription, SEC
+- note: The two prints agree.
+
+### L-V11-14
+- claim: Laplace obtained a gratification and a chair for Poisson and answered his thanks with "Véritablement ... cela vous était dû."
+- class: tie
+- source: Libri, "Lettres à un Américain sur les sciences en France", lettre 3, Revue des Deux Mondes 23 (1840), pp. 414 to 441.
+- type: R
+- quote: "Aux remerciemens réitérés du jeune géomètre, Laplace se contentait toujours de répondre: Véritablement (c'était son mot favori), véritablement cela vous était dû."
+- translation: "To the young geometer's repeated thanks Laplace always replied only: Truly (his favourite word), truly you were owed it."
+- edition opened: Wikisource transcription, SEC
+- note: No letter of Laplace found. MacTutor and DSB add "strong recommendation of Laplace" (H).
+
+### L-V11-15
+- claim: Poisson was elected to the Bureau des longitudes on 24 August 1808 (not 1823).
+- class: date
+- source: Arago, "Poisson"; BDL record items/show/12089.
+- type: R; D/H
+- quote: "Le 24 août 1808, Poisson fut élu à une place d'astronome au Bureau des longitudes, laissée depuis longtemps vacante."
+- translation: "On 24 August 1808 Poisson was elected to an astronomer's place at the Bureau des longitudes, long left vacant."
+- edition opened: SEC
+- note: BDL: "Membre adjoint (1808)". The status word differs.
+
+### L-V11-16
+- claim: Poisson was named a member of the Institut on 23 March 1812, in the physics section.
+- class: date
+- source: Arago, "Poisson"; DSB.
+- type: R; H
+- quote: "le 23 mars suivant, il fut nommé membre de l'Institut"
+- translation: "on 23 March following he was named member of the Institut"
+- edition opened: SEC
+- note: DSB: imperial approbation by 14 April.
+
+### L-V11-17
+- claim: Biot was named associate member of the Institut on 25 May 1800 and member (geometry) on 11 April 1803.
+- class: date
+- source: BDL record items/show/11881; Académie française page for Biot.
+- type: D/H
+- quote: "Membre le 21 germinal an XI (11 avril 1803)"
+- translation: same date
+- edition opened: SEC
+- note: The record prints "5 prairial an VII (25 mai 1800)": the year of the Republic is a slip (an VIII). Python: 21 germinal an XI = 11 Apr. 1803.
+
+### L-V11-18
+- claim: Desormes was born on 3 June 1777 (Dijon's academy prints 1773).
+- class: date
+- source: Sycomore fiche 11194 (R&C); cths.fr record 100313; Académie de Dijon page.
+- type: H
+- quote: "né à Dijon ... le 3 juin 1777"
+- translation: "born at Dijon ... on 3 June 1777"
+- edition opened: SEC
+- note: Dijon page prints 1773 and the first promotion of the École polytechnique (1794), which fits 1777 as age 17.
+
+### L-V11-19
+- claim: Clément was born on 12 January 1779 (THEP: "fin 1778 ou début 1779") and was Desormes's son-in-law.
+- class: date; tie
+- source: cths.fr record 100312; Thépot in *Les professeurs du Conservatoire national des arts et métiers*, tome 1 (1994), pp. 337 to 339.
+- type: H
+- quote: "dont il devait épouser la fille"
+- translation: "whose daughter he was to marry"
+- edition opened: Persée extract, SEC
+- note: Clément's own notice (Calames, Bibl. 211): "son ami et beau-père". The marriage date is not found. The Verberie page raises a doubt on Desormes's marital status.
+
+### L-V11-20
+- claim: Delaroche and Bérard shared the grand prix de physique of the Institut in 1812.
+- class: act
+- source: APPL page for Delaroche; R&C for Bérard (Sycomore 10557); DSB.
+- type: H
+- quote: "En 1812, il remporta, conjointement avec M. de la Roche, le grand prix de physique" (R&C)
+- translation: "In 1812 he won, jointly with Mr de la Roche, the grand prize of physics."
+- edition opened: SEC
+- note: DSB: prize "offered ... in 1811". No document of the competition read.
+
+### L-V11-21
+- claim: Delaroche died on 23 December 1813, aged 32.
+- class: date
+- source: APPL (citing Gabrielli, 2002); fr.wikipedia.
+- type: H
+- quote: quote not obtained
+- translation: not applicable
+- edition opened: SEC
+- note: No death notice of 1813 found.
+
+### L-V11-22
+- claim: Delaroche and Bérard worked together in September 1812 (a letter of Alphonsine Delaroche).
+- class: tie
+- source: EHESS edition "Bérard, Jacques Étienne (1789-1869) et ses proches" (summary of the letter).
+- type: D (the letter), read through a summary
+- quote: "le travail de son frère François avec 'M. Bérard'"
+- translation: "the work of her brother François with Mr. Bérard"
+- edition opened: SEC
+- note: The letter itself is not opened.
+
+### L-V11-23
+- claim: Bérard was elected correspondent of the Académie des sciences on 20 December 1819.
+- class: date
+- source: DSB, "Bérard, Jacques Étienne".
+- type: H
+- quote: "elected a correspondent in the chemistry section ... on 20 December 1819"
+- translation: same
+- edition opened: encyclopedia.com copy, SEC
+- note: R&C says 1818.
+
+### L-V11-24
+- claim: Gay-Lussac and Welter measured the ratio of the specific heats of air in 1822; the details were never published; the ratio was 1.3748.
+- class: tie
+- source: Finn, "Laplace and the speed of sound", Isis 55 (1964); Laplace, Annales de chimie 20 (1822), p. 200, as cited by Finn.
+- type: H
+- quote: "Gay-Lussac and J. J. Welter measured the ratio of the specific heat at constant pressure of air to the specific heat at constant volume. The details of their experiment were never published"
+- translation: not needed (English)
+- edition opened: SEC (extract); Laplace's page not opened by me
+- note: What Laplace prints: `ch11-sound.md`.
+
+### L-V11-25
+- claim: A note on the Conservatoire (probably 1807) calls Welter "élève de Berthollet" who lectured at the École polytechnique.
+- class: tie
+- source: Calames record "Bibl. 137", undated note, catalogue date "Probablement 1807".
+- type: D
+- quote: "Molard propose Welter, élève de Berthollet. Il a donné des leçons de chimie à l'École polytechnique"
+- translation: "Molard proposes Welter, a pupil of Berthollet. He has given chemistry lessons at the École polytechnique."
+- edition opened: SEC
+- note: The date is the catalogue's.
+
+### L-V11-26
+- claim: Bérard lived in Berthollet's house at Arcueil from about 1807.
+- class: tie
+- source: DSB, "Bérard"; Charlot, Revue d'histoire de la pharmacie 102 (2015).
+- type: H
+- quote: "About 1807 young Bérard went to live in Berthollet's house at Arcueil"
+- translation: not needed
+- edition opened: SEC
+- note: Charlot prints 1802, which does not fit the age of 13.
+
+### L-V11-27
+- claim: Berthollet died on 6 November 1822, aged 74, after a long illness.
+- class: date
+- source: Cuvier, "Éloge historique de M. le comte Berthollet", read 7 June 1824; Académie des sciences PDF.
+- type: R
+- quote: "Il est décédé le 6 novembre 1822, âgé de 74 ans."
+- translation: same
+- edition opened: academie-sciences.fr PDF extract, OCR/SEC
+- note: Fleury-Heusghem (2000): "en trois jours" by septicaemia; Cuvier: "lentement pendant plusieurs mois": the two differ.
+
+### L-V11-28
+- claim: Gay-Lussac names Laplace as adviser and as present at a trial at Arcueil in 1806 to 1807.
+- class: tie
+- source: Gay-Lussac, Mémoires de physique et de chimie de la Société d'Arcueil, tome 1 (1807), pp. 182 and 184.
+- type: D
+- quote: "j'ai pu observer, avec MM. Laplace et Berthollet, que l'air, en entrant du ballon plein dans le ballon vide, a fait monter le thermomètre"
+- translation: see T-5 (part 7)
+- edition opened: read as image by the `heats` agent (`ch11-heats.md` lines 52, 54); not re-opened here
+- note: Also in the `heats` ledger; no act of Laplace in the other direction.
+
+**Count:** 28 rows (L-V11-1 to L-V11-28). Class: tie rows 1, 8, 9, 14, 19, 22, 24, 25, 26, 28 (10). IMG: rows 1, 3, 9 (3); the claims of rows 4, 5, 6, 7, 18 to 21, 23 to 26 rest on secondary extracts (SEC).
+
+## Part 9. Images (public domain only)
+
+Rule (main session, 2026-12-12): public domain by age or a Public Domain Mark; no CC BY, BY-SA, BY-NC, CC0; no `jstor-*` scan; no Gallica/BnF-sourced file; Wellcome Commons files excluded; Wellcome `s3id` book scans go in column W. Method: web searches of Commons file and category pages and museum pages; the licence text is copied as the page prints it where I read the page. **I downloaded no image file.** The Commons API was not called by me in this task (the search tool returned the file pages as text). "Templates not opened" means that I saw the file in a category listing only.
+
+### 9a. Usable (public domain)
+
+| ID | Subject | Date, artist | Holder or source | File or page | Licence as printed | Identification rests on | Flag |
+|---|---|---|---|---|---|---|---|
+| V11-I1 | Newton's Principia, title page of the first edition | 1687 (licence line "Julii 5. 1686") | Internet Archive (Bern Dibner copy) via Commons | `File:Prinicipia-title.png` (displayed as "Newton's Principia title page.png"; 1,930 x 2,674 px, 4.78 MB) | "public domain in its country of origin ... life plus 100 years or fewer"; "public domain in the United States ... before January 1, 1931"; "free of known restrictions" (the Public Domain Mark) | the printed title text, transcribed in the file description | file name on Commons is the mis-spelled one in the URL |
+| V11-I2 | Newton's Principia 1687, title page, other copies | 1687 | Commons | `Newton - Principia (1687), title, p. 5, color.jpg` (2,536 x 2,988); `Philosophiae Naturalis Principia Mathematica (1687) Titel (Schweizer Exemplar).jpg` (3,916 x 5,466) | **templates not opened** | file names | choose I1 unless a larger scan is needed |
+| V11-I3 | Poisson, charcoal drawing | 1804; E. Marcellot; 62 x 57 cm | École polytechnique, Palaiseau (patrimoine) via Commons | `File:E. Marcellot Siméon-Denis Poisson 1804.jpg` (1,381 x 1,536 px, 305 KB) | "faithful photographic reproduction of a two-dimensional, public domain work of art"; "public domain in its country of origin ... life plus 70 years or fewer"; "free of known restrictions" | the file description and the holder's source link | **the artist's death date is not printed**: Commons asserts life + 70; the main session decides |
+| V11-I4 | Poisson, lithograph | before 1825; François-Séraphin Delpech (d. 1825) after N. E. Maurin | Museum of Fine Arts Ghent (inv. 2013-BC) | https://www.mskgent.be/en/collection/2013-bc | "Public Domain" (the holder's statement) | the inscription "lith. de Delpech" and "Poisson" on the sheet | the holder's page lists the print as 190 x 120 mm; a Smithsonian copy (library.si.edu image 74035) states no rights on the page I read |
+| V11-I5 | Gay-Lussac, lithograph by Delpech | before 1825 | Commons; Science History Institute | reuse `ch09-lives.md` I3 (`File:Gaylussac.jpg`, PD-Art; SHI "Public Domain Mark 1.0") | as in ch09 | engraved name | the drawing is by Belliard |
+| V11-I6 | Gay-Lussac and Biot in the balloon, 24 Aug. 1804 (later view) | Appleton 1884 plate | Science History Institute `ldg0a5b` | reuse `ch09-lives.md` I4 | "Public Domain Mark 1.0" | SHI caption | label "later view" |
+| V11-I7 | Laplace, portrait | Paulin Guérin (d. 1855) | Commons; credit photo.rmn.fr | reuse `ch07-lives.md` Part 9: `File:Pierre-Simon, marquis de Laplace (1745-1827) - Guérin.jpg` (920 x 1,190) | "Public domain" (ch07; templates not re-read) | Commons caption | **credit is a picture agency (RMN): the agency's statement on a scan of a PD painting is not read**; Commons dates it 1838 |
+| V11-I8 | Berthollet, portrait | c. 1888 | DPLA via Commons | reuse `ch06-lives.md` section 10: `Portrait of Claude Louis Berthollet - DPLA - e989af230e09f3170b725006ccf6c87a.jpg` (4046 x 5933) | "Public domain" (ch06) | the DPLA title | the only Berthollet portrait left after the rule (see 9b) |
+| V11-I9 | Mémoires de physique et de chimie de la Société d'Arcueil, tomes 1 to 3: title pages | 1807, 1809, 1817 | Google Books scans on Commons; IA `bub_gb_EWc7AAAAcAAJ` (tome 1) | reuse `ch10-lives.md` IM12, IM13 | "PD-old-100, PD-old-text, PD-old-warning-text, Cc-pd-mark-footer" for tome 2; the pages of tomes 1 and 3 not opened | the printed title pages | the Google scans carry Google's request for non-commercial use on first pages (a request, not a licence) |
+| V11-I10 | Davy, portrait by Lawrence | 1821; Royal Society RS.9343 | Commons | reuse `ch08-lives.md` I7 | "Public domain" | title and accession | |
+| V11-I11 | Dalton, portrait | 1823 print after J. Allen | Commons | reuse `ch09-lives.md` I1 (`File:Dalton John desk.jpg`) | "Public domain" (US tag; file page warns outside the US) | Roscoe 1895 | the tag is the US tag |
+| V11-I12 | Lavoisier's ice calorimeter, plate VI of the Traité of 1789 | 1789; "Paulze Lavoisier Sculp." | IA `traitlmentairede02lavo`, leaf 359 | reuse `ch07-lives.md` Part 9 | no rights line | engraved plate number and signature | |
+| V11-I13 | Faraday's journal page of 23 Nov. 1813 (Ampère, Clément, Desormes with Davy) | 1870 print | IA `lifelettersoffar01joneuoft`, leaf 111 | reuse `ch10-lives.md` IM15 | the item notice was not read in ch10 | printed page | read the IA item page before use |
+
+### 9b. Excluded: licence or source (rule applied again to every reused image)
+
+| Subject | File | Why excluded |
+|---|---|---|
+| Poisson, medallion by David d'Angers 1836 | `Portrait de Siméon-Denis Poisson (1781-1840), géomètre, S445.jpg` (Carnavalet) | **CC0** (the page prints "CC0 1.0 Universal Public Domain Dedication") |
+| Laplace, medallion 1835 | Carnavalet S442 | CC0 (ch07) |
+| Laplace's house, rue du Bac, drawing 1889 | Carnavalet | CC0 (ch07) |
+| École militaire: façade, plan 1778 | Carnavalet | CC0 (ch07) |
+| École militaire view c. 1760 | BnF | **BnF-sourced** (ch07) |
+| Beaumont-en-Auge priory print | *Monasticon Gallicanum*, BnF | **BnF-sourced** (ch07) |
+| Laplace's funeral monument at Beaumont, photograph 2024 | Commons | CC0 (ch07) |
+| View of Arcueil c. 1650 by Silvestre | Commons | CC0 (ch07) |
+| Collège des Quatre-Nations interior (Janinet) | Commons | CC0 (ch10 G2) |
+| Berthollet, four Wellcome files (V0000502, V0000499, L0017201, M0004639) | Commons | Wellcome, CC BY 4.0 (ch10) |
+| Berthollet `CIPA0501`, `CIPB1286`, `CIPB1304` | Commons | "Licence Ouverte", not a Public Domain Mark (ch06, ch10) |
+| Gay-Lussac, Wellcome L0023583 (Belliard) and V0002196 (Albert) | Commons | CC BY 4.0 (ch09, ch10) |
+| Biot, Wellcome L0018452 (Quenedey) | `Portrait of Jean Baptiste Biot (1774-1862) Wellcome L0018452.jpg` | the file page prints "licensed under the Creative Commons Attribution 4.0 International license" |
+| Biot, Wellcome V0000553 and V0000554 | Commons | Wellcome files (CC BY on Commons); the Wellcome site page for 1116i prints "Public Domain Mark" for the image: **a conflict between the two holders' pages, not decided; excluded by the rule on Wellcome Commons files** |
+| Biot, lithograph by Jules Boilly 1820 | Metropolitan Museum 1987.1183.83; Commons `Portrait of Jean-Baptiste Biot MET DP874365.jpg` | the museum prints "Public Domain" (its Open Access programme is CC0); **Commons template not opened: treat as CC0 until read** |
+| Rumford, Bozio portrait | MET 49.19.107 | CC0 (ch08) |
+| Charles, balloon prints `btv1b...` | Commons | BnF Gallica-sourced (ch09 I7) |
+| Gillray print, BnF copy | `... btv1b108440656.jpg` | BnF-sourced (ch08 I6; the Library of Congress copy stays) |
+| Berzelius `Bref 1.djvu` (letters of Berthollet) | Commons | BnF copy (ch10 IM14) |
+| Scan of Mém. Acad. 1780 on BHL | `histoiredelacad80hist` | CC BY-NC 3.0 (ch07) |
+| Plana, Avogadro, Ampère (Wellcome), their buildings | various | CC0, CC BY or CC BY-SA (ch10 G2) |
+| Clément-Desormes experiment diagram | `File:Clement Desormes.jpg` (Xzapro4, 2006; edited 2017 by Chabanel-m) | a modern schematic by a Wikipedia user; the "Public domain" tag is the author's own dedication, not age and not a Public Domain Mark. **Not a document of the time; not recommended** |
+| Newton, Kneller 1689, file `Sir Isaac Newton (1643-1727).jpg` and the category "Portrait of Isaac Newton (Godfrey Kneller - Isaac Newton Institute)" | Commons | the Institute's painting is, by the category text, "a copy ... painted by Barrington Bramley" and given to the Institute in 1992; the file `GodfreyKneller-IsaacNewton-1689.jpg` names "James Thronill after Kneller". **The copyist is not clear and the 1992 copy would have its own copyright: excluded until a PD portrait with a holder record is found** |
+
+### 9c. Column W (Wellcome book scans with a Public Domain Mark)
+
+| Item | Where | Note |
+|---|---|---|
+| Magellan 1780, title page | IA `b30792137` (ch07 Part 9) | seen at thumbnail size only; main session decides |
+| Lavoisier, *Méthode de nomenclature chimique* 1787, title page | IA `b2803806x` (RCP London copy, "Public Domain Mark"; ch07) | main session decides |
+| New in this task | none found | |
+
+### 9d. Not found or not reached (each a search I did or did not make)
+
+- **Portraits of Desormes, Clément, Delaroche, Bérard, Welter:** the Commons category "Nicolas Clément" lists no portrait in what I read (only a grave subcategory, "Grave of Desormes, Père-Lachaise, division 58", 4 files, **licences not read**). No search for Bérard, Delaroche or Welter returned a portrait file. **Not found.**
+- **Verberie works (alum, chemical products) or Clément's Paris laboratory:** not searched beyond the municipal page (text only).
+- **The Annales de chimie plates of Delaroche and Bérard** (tome 85; two folding engraved plates per a bookseller's listing): a Gallica-sourced Commons PDF; **text and plate only as a source, not an image for the book**. No other scan found.
+- **The plate of Clément and Desormes's flask (Journal de physique tome 89):** not located; the IA copy and its leaf not searched.
+- **Gay-Lussac's two-flask plate (Arcueil tome 1, `bub_gb_EWc7AAAAcAAJ`):** not opened for plates.
+- **Principia 1726 title page; Mécanique céleste tome 5 title page (`CHEPFL_LIPR_AXB42_5`); Journal de physique tome 55 title page (1802):** not searched in this task (time). The Mécanique céleste record's "Public Domain Mark" was named by the brief, not read by me.
+- **Bureau des longitudes, Observatoire print before 1900, Montlhéry and Villejuif maps or prints:** not searched.
+- **Biot, daguerreotype or photograph by Regnault 1851** (`Jean-Baptiste Biot by Henri Victor Regnault, 1851.jpg`, 1,166 x 1,461) and Reutlinger c. 1860: seen in the Commons category list only; **templates not opened; Reutlinger c. 1860 and a photograph of 1851 need the author's death date.** The Smithsonian lithograph by A. C. Lemoine (library.si.edu image 73433) states no rights on the page I read.
+- **Archives nationales, "Portrait ministre de l'Intérieur Laplace"** (`.png`, Commons): in the category list only; holder is a French state archive; **licence not read**.
+
+## Part 10. Usual stories tested
+
+| Story | What the documents show | Verdict |
+|---|---|---|
+| "Laplace was the son of a poor farmer." | Arago 1842 (ARG3 p. 458, OCR): "d'un simple cultivateur"; R&C 1891: "fils d'un modeste cultivateur" | found in two later prints (R and H); no document of the time. Ch07 had "not found". |
+| "Laplace was Minister of the Interior for six weeks." | Dates 12 Nov. to 25 Dec. 1799 = 43 days (computed from Wikipedia fr. and R&C); R&C quotes "administrateur plus que médiocre" | the length fits "six weeks and a day"; the dates are not tested at a document of 1799; the quotation is not traced |
+| "Laplace was made a count in 1806." | R&C and Wikipedia: 24 Apr. 1808 | **1806 not supported** (Larousse and the brief print it) |
+| "Laplace's Arcueil house was the château Colbert." | Biot's note: bought 1806, "contiguë à celle de son ami Berthollet", no name | the name is not in the document read |
+| "Poisson spoke at Laplace's funeral." | Biot p. 11: Biot spoke for the Académie; Fourier was absent through illness | **not supported** by the one document of the funeral that I read |
+| "Poisson was Laplace's favourite pupil." | Libri 1840 (R): Laplace obtained a gratification and a chair and said "Véritablement ... cela vous était dû"; the word "favourite" is not in the extracts | patronage: supported (second hand); "favourite": not supported |
+| "Poisson entered the Bureau des longitudes in 1823." | Arago and BDL: 24 Aug. 1808 | **1823 not supported** |
+| "Poisson was made a baron in 1821." | DSB extract: 1837 | **1821 not supported**; 1837 not tested at a document |
+| "Biot was Laplace's protégé from the 1790s." | Biot's own telling: first contact brumaire an VIII (1799) | 1799 supported (R); earlier not supported |
+| "Gay-Lussac observed the speed of sound at Montlhéry in 1822." | BDL minutes of 15 May to 10 July 1822 name neither Gay-Lussac nor Welter; a school handbook of 1836 names "Arago, Gay-Lussac et Prony" | not supported by the minutes; supported by one handbook (R) |
+| "Clément-Desormes was one man." | CTHS has two records, 100312 (Clément, 1779 to 1841) and 100313 (Desormes, 1777 to 1862) | **two men, father-in-law and son-in-law**; the compound names Clément (THEP, CNAM) or the pair (experiment) |
+| "Clément added Desormes to his name at his father-in-law's death." | THEP: "dès la mort de celui-ci"; Clément d. 1841, Desormes d. 1862 | **cannot hold as printed** (Clément died first) |
+| "Clément became rich by winning the lottery." | THEP: "ses biographes" say so; CNAM: "un gain important à la loterie" | a biographers' story; no document |
+| "Delaroche died young." | APPL and Wikipedia fr.: 9 Dec. 1781 to 23 Dec. 1813 (32 years) | supported (H) |
+| "Bérard learnt at Arcueil from 1802." | DSB: about 1807; Charlot: 1802; Bérard born 12 Oct. 1789 | 1802 would be age 12 to 13: **not plausible**; about 1807 fits the Société's formation (preface of 9 July 1807) |
+| "Welter invented the safety tube." | an advertisement of 1798 ("le tube de sûreté de M. Welther", via B&B, from Crosland 1969); CTHS: "tubes de sûreté qui portent son nom" | supported by one advertisement of 1798; first printing not found |
+| "Welter of 1822 is the 'Velter' of Lavoisier's laboratory register of 20 Mar. 1788." | B&B: "likely"; no proof | **not decided** |
+| "The Société d'Arcueil studied sound." | EHESS summary: "Sont particulièrement étudiés: le son et la lumière, les gaz, la capillarité" | **not supported by a document**; no paper on sound found in the tables of the three volumes (not opened by me) |
+
+## Part 11. Not found
+
+- **Laplace:** a document of 1827 giving the day of death (Moniteur, Académie minutes, funeral card); the deed of Arcueil of 1806; the act of the Senate for the chancellorship; the patents of 1808 and 1817; the source of Napoleon's remark on his administration; his burial and later transfer (not searched); the commission of 1812 for the prize on the specific heats of gases (no list of commissioners found); any letter between Laplace and Berthollet; Berthollet's funeral guest list.
+- **Gallica text:** R&C tome 4, the Moniteur, the Journal de physique and Annales on Gallica gave HTTP 403 to automatic reading (the Exa fetch also timed out). Nothing from Gallica was read; every R&C statement here comes from the senat.fr or Sycomore extract.
+- **Poisson:** the page of each statement in Arago's éloge (the IA scan of tome 2 has no text file); the speaker at the funeral of 1840; the first sentence of Libri's quotation from the Mécanique céleste; a document of the "baron" patent.
+- **Biot:** letters of Laplace to Biot of 1799; Biot's note of 1850 compared with a second witness; Biot's paper of messidor an X (date only).
+- **Desormes and Clément:** the marriage record; the date of the joint business at Verberie (1804 or 1806); the wording of the commission of 1812; any portrait.
+- **Delaroche and Bérard:** the letter of Sept. 1812 itself; the death record of Delaroche; a portrait of either; the competition's report.
+- **Welter:** Ferréol Welter, *Jean-Joseph Welter* (1911; HathiTrust `hvd.hncdi5`, refused automatic reading); Crosland 1967 and 1969; the Annales de chimie of 1798 to 1805; any act of Laplace and Welter.
+- **Gay-Lussac:** the member list of the Bureau read in full (the BDL list returned HTTP 500; keyword search page 1 of 8 only); the Bureau minutes of 22 May and 5 June 1822; Laplace's source for "Gay-Lussac et Welter" (`ch11-sound.md`).
+
+## Part 12. Sites and tools
+
+- **Bureau des longitudes minutes:** bdl.ahp-numerique.fr (items/show/1406, 1584, 1586, 1588, 1589, 1590, 1592; member records 11881, 12029, 12089). Transcriptions by J.-M. Feurtet, CC BY-SA 3.0 FR: used as text sources only. Useful: keyword search; the full list returns HTTP 500 at `per_page=300`.
+- **Robert and Cougny:** senat.fr and Sycomore (`assemblee-nationale.fr`, fiches 11194 and 10557) give the dictionary extracts when Gallica refuses.
+- **Biot, *Mélanges*, tome 1:** IA `mlangesscientif00biotgoog`; leaf = page + 15 (tested on pp. 9 and 11). Arago's tomes: IA `oeuvresdefranois01arag`, `oeuvresdefranois03arag` (OCR); tome 2 has no text.
+- **Persée:** Thépot on Clément (Conservatoire dictionary); Charlot on Bérard (Revue d'histoire de la pharmacie 102). **CTHS** (cths.fr) for the member records. **Calames** (ABES) for the Conservatoire notes. **EHESS** (lettresfamiliales.ehess.fr) for Bérard's family letters.
+- **Commons:** file pages come back as text through the search tool; templates are printed; the API was not needed. Plain client name; no download.
+- **Scripts** (`code/ch11/step6-checks/lives/`): `dates.py`, `timeline_dates.py` (weekdays, Julian and Republican conversion; PASS), `ia_search.py`, `ia_get.py`, `g.py`, `leaf.py`, `web_get.py`, `bdlsearch.py`, `merge.py`.
+- **Git Bash failed to start; PowerShell and Python worked.** Inline Python with quotes failed in PowerShell: write a `.py` file and run it with `python -X utf8 -I`.
+
+
+
+## BRIEFS of the chapter 11 step 6 agents
+
+### BRIEF-common.md
+
+# Common brief for the step 6 agents (chapter 11, "Sound and the two specific heats of a gas", 1816; also 1802, 1807, 1812, 1813, 1819, 1821, 1823)
+
+Written by S6a on 2026-12-12. Model of form: the files of chapter 10 (`.ignore/step6/ch10/BRIEF-common.md`), which adapt the chapter 3 briefs of `EVIDENCE.md` (`## BRIEFS of the chapter 3 step 6 agents`). Rule 6 of `PIPELINE.md` names chapter 3 as the model; S6a used chapter 10 because it is the latest adaptation and it is complete.
+
+## The book
+
+One book on the history and the science of heat, steam and atoms, from 1662 to 1911. It has two threads in the same sections:
+- a documented history of the persons (lives, joint work, letters, quarrels);
+- a post-graduate textbook that proves each result in full, each step, from the original publications. An experimental result is not a proof: it gets the measurement equation, the data, the inference and the uncertainty, with the label "measured finding".
+
+A relation between two persons is shown only when a document shows that the two persons acted on each other. A citation is never a relation.
+
+## The chapter that this step prepares
+
+Chapter 11, "Sound and the two specific heats of a gas" (order key 1816; also 1802, 1807, 1812, 1813, 1819, 1821, 1823; `CHAPTER-LIST.md` line 163). Question: why is sound faster than Newton's formula says?
+- Persons: core: Laplace (**home chapter 7**: whole life already begun, with a gap, see below) and Gay-Lussac (**home chapter 9**: whole life already done; chapter 10 added new rows 1808 to 1822). Supporting: Poisson, Biot, Delaroche, Bérard, Clément, Desormes, Welter. **No person has chapter 11 as home chapter** (S6a read the table of home chapters at `CHAPTER-LIST.md` lines 589 to 619: Laplace 7, Gay-Lussac 9; Poisson is named at line 621 as a "border case that stays supporting": "development of Laplace's remark"; Biot, Delaroche, Bérard, Desormes, Welter are not in the table; Clément is a supporting person of the map, line 625, and is also a supporting person of chapter 13). Fields: physicist of heat; cross-over: none.
+- Main results (from the entry): (1) Laplace's theorem on the speed of sound, stated 1816, derived in Mécanique céleste, book XII, 1823 [exact theorem inside the caloric model; the adiabatic condition: **the word "adiabatic" is the entry's word, not a word of the sources: see "Words"**]. (2) Laplace's number for the speed of sound from the measured ratio of the two specific heats (1.354; 1.3748) [derivation with data of other persons].
+- Inputs, parallels, tests (from the entry): the ratio measured by Clément and Desormes (1819) and by Gay-Lussac and Welter; Gay-Lussac's expansion into an empty vessel (1807); specific heats of gases by Delaroche and Bérard (1813), **0.267 for air (no step 5 row holds this number: find it in the print)**; Poisson's development; Laplace's caloric theory of gases (1821).
+- Step 5 rows (claims of one agent each; test each at the page; the lines are of `EVIDENCE.md`):
+  - `A:Laplace:P2.R1` to `R3` (lines 4740 to 4743; the paper: Annales de chimie et de physique, vol. 3 (1816), pp. 238 to 241, "read 23 Dec. 1816"; pp. 239 and 240 were compared with the page image by step 5, leaves 243 and 244 of IA `s3id13207680`, lines 4931 and 4929): R1 the theorem (p. 238 to 239); R2 the number (p. 240: Delaroche and Bérard, heats 1 and 1.24 at 1 and 1.36 atmospheres, factor sqrt(36/24) = sqrt(3/2), Newton's value 282.42 m at 6 degrees, times the factor 345.35 m, observed by the French academicians 337.18 m); R3 sound in water (p. 241: 1525.8 m/s rain water, 1620.9 m/s sea water from Canton's data, with a correction by sqrt(3)).
+  - `A:Laplace:P3.R1` (lines 4745 to 4746; "1821 to 1822": three papers named by step 5, **no scan opened, label R**: Connaissance des tems for 1824 (printed 1821) and Annales 18 (1821), "Sur l'attraction des sphères, et sur la répulsion des fluides élastiques"; Connaissance des tems for 1825 (printed 1822), "Développement de la théorie des fluides élastiques, et application de cette théorie à la vitesse du son"; Annales 20 (1822), "Sur la vitesse du son": **usual statements to test**): the caloric theory of gases, with the derivation of Boyle's (Mariotte's) law, of "the law of Dalton and Gay-Lussac" and of the sound formula.
+  - `A:Laplace:P4.R1` to `R3` (lines 4748 to 4751; the work: Traité de mécanique céleste, tome 5, livre XII, "April 1823 (date printed in the volume); volume dated 1825"; step 5 saw only pp. 89, 96, 97, 101, 115, 117, 126 of IA `CHEPFL_LIPR_AXB42_5`): R1 the history in Laplace's words (pp. 96 to 97: "j'ai remarqué le premier"; Poisson "a développé ma remarque"; Clément and Desormes "ont les premiers"; Gay-Lussac and Welter "1,3750"); R2 the printed derivation and the numbers 1,354 (Clément and Desormes: air at 752.69 mm and 12.5 degrees), 1,37244 (one experiment of Gay-Lussac and Welter, p. 126), 1,3748 (all their experiments), 335.144 m at 15.9 degrees, "7.5 m above the theory" with 1,354; R3 the laws named ("la loi de Mariote", "la loi de MM. Dalton et Gay-Lussac").
+  - `B:Gay-Lussac:R2` (line 2932; paper P2, line 2925: "Premier essai pour déterminer les variations de température qu'éprouvent les gaz en changeant de densité, et considérations sur leur capacité pour le calorique", Mémoires de la Société d'Arcueil, tome 1, pp. 180 to 204, 1807; label C, "no scan opened"): "a gas that expands from a full vessel into an empty vessel: the temperature fall in the first equals the rise in the second (no net change)"; class: measurement; gap: "precision of the thermometers not known".
+  - `B:Gay-Lussac:R4` (line 2934; paper P4, line 2927: "Sur la capacité des gaz pour le calorique", Annales de chimie, tome 81, pp. 98 to 108, 1812; label C by RSC vol. 2; "no scan found"): "heat capacities of gases compared by volume"; class: measurement; "not checked".
+  - Priority case 14 of step 5 (line 4831): "Laplace corrected Newton's speed of sound (1816)": found theorem 1816 with no derivation; derivation and 1.3748 in Mécanique céleste book XII; Laplace says he made the remark first and that Poisson developed it; Biot 1802 and Poisson 1808 not opened.
+  - Inputs of step 5 (lines 4867 to 4875): Delaroche and Bérard, Annales de chimie 85 (1813), "no scan opened", line 4868; Clément and Desormes, Journal de physique 89 (1819), "pages not seen", line 4873; "Gay-Lussac and Welter: no separate paper found", line 4875; Poisson 1808 and Biot 1802 "not opened", line 4871; line 4908 ("the 1820s papers of Laplace in the Connaissance des tems; Biot 1802; Poisson 1808; Clément and Desormes 1819; Delaroche and Bérard 1813 (not opened)"); Newton's sound formula is only named, line 4846; "Mariotte" line 4844; Crawford's value for air, line 4863. Not found by step 5: line 3136 ("any paper by Gay-Lussac that prints the Gay-Lussac and Welter ratio of specific heats (recollection: it is printed only by Laplace)"), line 3141. Page-image comparisons by step 5: lines 4929 to 4931.
+  - **Map relations** (S6a read every line of `EVIDENCE.md` 18 to 460 that names Laplace, Poisson, Biot, Delaroche, Bérard, Clément, Desormes, Welter, Berthollet or Gay-Lussac): **the map holds no relation of Laplace with Gay-Lussac, Berthollet, Biot, Poisson, Delaroche, Bérard, Clément, Desormes or Welter.** The texts that touch the chapter: relation 11, line 147 (Lavoisier and Laplace, 1782 to 1789, chapter 7: finished; reuse); relation 16, line 152, and lines 305, 377 to 378 (Clément and Carnot: chapter 13; **fence**); line 166 ("Clément and Desormes: chemists with the 1819 steam memoir": the paper of 1819 on the specific heats of gases is not the steam memoir of the map: **test which memoir the map means; the steam memoir is chapter 13**); line 373 ("Gay-Lussac: Dalton rejected his result": chapter 10); line 220 (the question of the map for Carnot: does the book use the gas data of Gay-Lussac, Dalton, Delaroche and Bérard?: chapter 13).
+- Visitor tie of the entry: "none found. Search in step 6: Laplace and Berthollet; Gay-Lussac and Welter's experiment for Laplace." What is already in the record for Laplace and Berthollet is in the reuse table below (rows 5 and 6); the new part is what documents of 1795 to 1827 add.
+- Depends on: chapters 1 (Boyle's law), 7 (Laplace and Lavoisier, the calorimeter, Laplace's life), 9 (Dalton and Gay-Lussac on gases). Gives: the ratio of the specific heats and the value 0.267, to chapters 13, 15 and 17.
+- **Fences (do not read, do not search; where your task needs a date of one of these, take it from `CHAPTER-LIST.md` and write "chapter N: date only"):**
+  - chapter 9: Gay-Lussac 1802 and Dalton 1800 and 1801 (reuse the rows named below);
+  - chapter 10: the memoir of 1808 on the combining volumes, Avogadro, Ampère, Berzelius, Dalton Part II (reuse the rows named below; **`ch10-later.md` has `STATUS: PARTIAL` at the time of writing: apply rule 14 to it**);
+  - chapter 12: Dulong and Petit (the memoir of 12 April 1819 and the table), **Dulong's specific heats of gases of 1829** (main result 3 of chapter 12), Arago, Berzelius;
+  - chapter 13: Carnot's book of 1824 (pp. 1 to 118) and Clapeyron; **Clément's lectures, Clément's memoir on the steam engine (abstract in the Bulletin of the Société philomathique 1819), the Carnot and Clément tie**; Carnot's use of Delaroche and Bérard and of the ratio (chapter 13 reads the book; chapter 11 reads only the sources of the data). The S6a of chapter 13 wrote on 2026-12-12 that chapter 13 takes from chapter 11 "Laplace; the ratio of the specific heats of Clément and Desormes 1819; Delaroche and Bérard 1813 as a measurement; Poisson 1823". Do not read or edit the files of chapter 13;
+  - chapter 14: Regnault; chapter 15: Mayer, Joule, Séguin (the mechanical equivalent from the two specific heats); chapter 17: Clausius and Thomson (finished).
+
+**No chapter text is written in this step.** This step opens the sources in full and makes working records. A later step writes the chapter from your report with no second look at the pages. Thus your report must hold each table, each number and each quote that the chapter can need.
+
+## Already searched: reuse it, do not repeat it (chapters 1 to 10 are finished or complete in their reports)
+
+Reports of chapters 3 to 10 are in `EVIDENCE.md` (PART 8 from line 15555 to PART 14, chapter 9, from line 34329; chapter 10 is not yet in `EVIDENCE.md`) and as files in `ROOT/.ignore/step6/chNN/`. **Read the sections that you need. Do not open the same pages again to get the same fact. You may upgrade a label (OCR to IMG) when the page is in a volume that you open for another reason. Where a report says "not found", do not search again unless your task says so.** The working files of chapters 10, 12 and 13 may still change (other agents work on them at the same time): read only the finished reports named here (line 1 starts with `STATUS: COMPLETE`), and write nothing outside chapter 11.
+
+| # | Item | Where it is (file; row or section) | Use |
+|---|---|---|---|
+| 1 | **Laplace: whole life to 1829** (birth 23 Mar. 1749, d'Alembert, École militaire, 1787, Arcueil "jardins", death) with four marks; **FLAG L1: Fourier prints "5 mai 1827" for the death, the age "78.me année" fits 5 Mar. 1827** | `ch07/ch07-lives.md` Part 3, lines 155 to 184 (the table rows, the marks at lines 174 to 178, "not reached" at line 182) | Reuse by reference. **Part 3 has no career date after the d'Alembert episode ("Not reached in part 3", line 182: the Académie ranks, the Écoles normales and the Bureau des longitudes 1795, Mécanique céleste 1799, the ministry of 1799, Count 1806, Marquis 1817) and no document of the time for the death date. Task `lives` must write these rows (1795 to 1827) and must not reuse them by reference.** |
+| 2 | Laplace and Lavoisier: the memoir of 1777 (never printed), the memoir "sur la chaleur" read 18 June 1783, the Hôtel-Dieu commission 1785, the note in Kirwan's translation 1788, the weights commission 1790 to 1792, no tie in the exit of 1793 to 1794; who wrote the memoir (the opening is in Laplace's voice: type H inference); Fourier's judgement | `ch07/ch07-lives.md` lines 96 to 132 | Reuse. |
+| 3 | The memoir of 1783: the two hypotheses on heat (a fluid; the vis viva of insensible motions); the mixture formulas; the "force vive" passage; "what the method needs about the nature of heat"; the chain of the main results; the table of weighings; the three models of heat side by side (1777, 1783, 1789) | `ch07/ch07-memoir.md` B.4 (line 339), B.6 (line 367), B.8 (line 392); `ch07/ch07-heats.md` section 5d (line 643) and 4b (line 361) | Reuse. **The stored report has no statement on the compression of air** (`ch09/ch09-essays.md` line 448): chapter 11 asks whether the memoir of 1783 or the "Histoire" part of 1780 says anything on the heat of compressed air or on sound: **test once by OCR of `histoiredelacad80hist` (leaf = page + 104); "not found" is valid**. |
+| 4 | Crawford, Wilcke, Magellan, Kirwan on the specific heat of air and gases; Crawford's value for pure air, "87 times water" as quoted by Lavoisier and Laplace | `ch07/ch07-inputs.md` sections 2 and 3, 4.4 (line 355); `EVIDENCE.md` line 4863 | Reuse. |
+| 5 | **Gay-Lussac: whole life** (birth 6 Sept. 1778 against 6 Dec. 1778, school, Polytechnique, Berthollet's patronage 1800, balloons 1804 with Biot, journey with Humboldt 1805, the Institut 1806, chairs, iodine 1813, Annales 1816 with Arago, president 1822, the sword, death 9 May 1850) with four marks | `ch09/ch09-lives.md` PART B, rows G1 to G29 (lines 133 to 162), marks B2 (lines 164 to 169); **new rows 1808 to 1822**: `ch10/ch10-lives.md` PART B, rows GN1 to GN17 (lines 123 to 141) and marks B3 (lines 143 to 148; STATUS: COMPLETE) | Reuse by reference. Task `lives` writes only what chapter 11 adds (1806 to 1823 as it bears on gases, heat and sound). Rows G8 (balloon with Biot, 24 Aug. 1804), G13 (Arcueil, 1807), G14 (the coefficient 0.375 "en 1807"; **"the experiment of 1807 on the expansion into an empty vessel: chapter 11"**), G22 (the Annales de chimie et de physique with Arago, 1816), G23 (the sword) are the ones to link. |
+| 6 | **Laplace, Berthollet and Gay-Lussac at Arcueil: documents already in the record.** The three printed lists of the Société d'Arcueil: tome 1 (preface signed "Arcueil, 9 juillet 1807", Thursday; "tous les 15 jours à Arcueil"; nine names with "La Place"), tome 2 (list dated "Arcueil, 7 juin 1809", Wednesday; ten names with Laplace first), tome 3 (1817, 12 names: Arago, Berard, Berthollet, Biot, Chaptal, Decandolle, Dulong, Gay-Lussac, Humboldt, Laplace, Poisson, Thénard); the preface sentence "La Société voit avec orgueil le nom de M. La Place inscrit sur sa liste"; Berthollet's letter of 28 Sept. 1810 ("les deux premiers volumes des mémoires d'une Société qui se réunit chez moi à Arcueil"); Cuvier's éloge (read 7 June 1824: "promoteur et président"); Fourier's "jardins de Berthollet ... n'étaient point séparés de ceux de Laplace" (leaf 110, IMG; years not printed); Gay-Lussac 1802 p. 140 ("le cit. Berthollet, dont j'ai l'honneur d'être l'élève ... ses conseils, et ceux du cit. Laplace"); Dalton's journal, dinner at Arcueil with Laplace, Berthollet, Biot and Fourier on 7 July 1822 (Sunday); tie event E30 (Gay-Lussac and Laplace, 1807: type R, Arago) | `ch10/ch10-lives.md` B1 (lines 98 to 119), E1 (line 332: verdict), E50, E52 and E52b (lines 348, 350, 351), E62 (line 361); `ch07/ch07-lives.md` line 170; `ch09/ch09-essays.md` lines 414 to 415 and 514 to 518 (ledger row); `ch09/ch09-lives.md` D46 (line 92), E16 (line 364), E30 (line 378), G13 (line 145) | Reuse. **Task `lives` adds only documents of 1795 to 1827 that are not in these rows** (for example: when Laplace bought or lived at Arcueil, a letter, a will, a funeral, the Société's own memoirs, Laplace's name in the Mémoires of tome 3). The verdict of E1 stands: **co-membership of a named society and a letter of the host are documents; "friends" is type R only**. |
+| 7 | Gay-Lussac 1802 (expansion of gases: every page on the image; the sentence on Charles p. 157; "Berthollet and Laplace" p. 140); Dalton 1800 (heat of compression explained by a change of capacity, pp. 515 to 526) and Dalton 1801; Dalton's statement of Clément and Desormes's paper on vapour (Annales de chimie 42: label U) | `ch09/ch09-essays.md` section 3, lines 317 to 330 and 414; section 2.6, lines 442 to 449; `ch09/ch09-vapours.md` lines 61 and 196 | Reuse. Do not open the paper of 1802 again. |
+| 8 | Bérard at Arcueil in 1809 (he weighs nitrous gas, density 1.04 against 1.10: Gay-Lussac's memoir of 1808, Dalton's table 1810); Biot and Arago's densities of the gases (air = 1; oxygen 1,10359; azote 0,96913; hydrogen 0,07321) with the table at tome 2 p. 252; Biot and Gay-Lussac's muriatic gas 1,278; Laplace's "idées" on neutrality named by Avogadro 1811 p. 75 (use of work) | `ch10/ch10-volumes.md` lines 112, 265, 284; `ch10/ch10-avogadro.md` lines 189, 222 to 224, 285 to 288, 316, 327, 487 to 494 | Reuse. Chapter 11 uses these densities only where Laplace uses them (the density of air to mercury of Biot and Arago, Livre XII; "Laplace's formula h"). |
+| 9 | Dalton and Laplace, Biot, Thénard, Ampère, Humboldt in Paris, July 1822 (Dalton's journal) | `ch09/ch09-lives.md` D46 (line 92), E16 (line 364); `ch10/ch10-lives.md` BT13 (line 201) | Reuse. |
+| 10 | Biot: the balloon of 24 Aug. 1804 with Gay-Lussac (a tie of joint work) | `ch09/ch09-lives.md` G8 (line 140), E27 (line 375), I4 (line 715) | Reuse. **Biot's own life is new.** |
+| 11 | Clément, Ampère and Désormes show iodine to Davy, 23 Nov. 1813 (Faraday's journal p. 95, IMG); Clément reads Courtois's discovery at the Institut, 29 Nov. or 6 Dec. 1813 (differ); Gay-Lussac reads on the new acid 6 Dec. 1813 "à l'invitation de M. Clément" | `ch10/ch10-lives.md` GN13 (line 137), AM10 (line 169), E40 (line 338); `ch09/ch09-lives.md` G20 (line 152), timeline lines 323 to 324 | Reuse. **The life of Clément and of Desormes before 1819 is new**; Clément's lectures, his steam memoir and Carnot are chapter 13. |
+| 12 | Berthollet: life to 1789; Egypt; Arcueil; the gift of Arcueil tome 2 to Dalton (autumn 1809); Berzelius's letters; the éloge by Cuvier; the sword | `ch06/ch06-lives.md` section 6.4; `ch07/ch07-lives.md` Part 3; `ch09/ch09-lives.md` G5, G11, G13, D37; `ch10/ch10-lives.md` PART C2 (line 182) | Reuse by reference; **new rows only where a document names Laplace, Gay-Lussac, Bérard or the gases** (task `lives`). |
+| 13 | Welter at Lavoisier's repetition of the experiments, 20 Mar. 1788 ("devant qui Lavoisier répéta ses expériences le 20 mars 1788, en présence de Welter, d'Hassenfratz et de Mme Lavoisier"; Grimaux p. 45 note 3, OCR) | `ch06/ch06-lives.md` line 133 | Reuse. **Test whether this Welter is the Welter of "Gay-Lussac and Welter"** (task `lives`). |
+| 14 | Davy: whole life; Davy's Elements 1812 (the pages on heat and on Gay-Lussac's law); Rumford; Davy and Dalton | `ch08/ch08-lives.md` sections 5 and 6; `ch10/ch10-later.md` source 4 (rule 14) | Reuse where needed; not part of chapter 11. |
+
+**New for chapter 11 (not searched by any earlier chapter; S6a searched the files of `.ignore/step6/` for each name on 2026-12-12, case-sensitive, the folders of chapters 1 to 10):** Laplace 1816 (Annales 3); Laplace's Mécanique céleste livre XII (all of the sound chapter); Laplace 1821 to 1822; Newton's formula (Principia, Book II); Gay-Lussac 1807 (Arcueil tome 1) and 1812 (Annales 81); Delaroche and Bérard 1813; Clément and Desormes 1819; Gay-Lussac and Welter; Biot 1802 and 1816; Poisson 1808 and 1823; the measured speed of sound (1738; 1822); the lives of Poisson, Biot, Delaroche, Bérard, Desormes, Welter and Clément (to 1819); Laplace's career 1795 to 1827. Hits found: "Poisson" only in `ch10-lives.md` (the list of 1817); "Delaroche" none; "Bérard" in `ch09-lives.md` (list), `ch10-volumes.md` and `ch10-later.md`; "Welter" in `ch06-lives.md` line 133 only; "Desormes" and "Clément" in `ch09-vapours.md`, `ch09-lives.md` and `ch10-lives.md` (iodine 1813; Dalton's page 253); "sound" none except incidental words. No earlier chapter opened a text on the speed of sound.
+
+## Decisions of S6a (2026-12-12; pipeline rule 8: decide, write the reason)
+
+1. **Three paper tasks and one lives task** (the pipeline allows 2 to 4 task files). The 9 result ids are each in exactly one task (checked by script `check11.py` in the S6a scratch folder): `sound` has `A:Laplace:P2.R1`, `R2`, `R3` and `A:Laplace:P4.R1`, `R2`, `R3`; `heats` has `B:Gay-Lussac:R2` and `B:Gay-Lussac:R4`; `theory` has `A:Laplace:P3.R1`. Reasons: (a) the paper of 1816 and the book of 1823 are one argument and one number (the theorem and 1,354 and 1,3748); (b) Gay-Lussac's two rows and the data of Delaroche and Bérard are measurements of the heats of gases, with no theory; (c) the caloric theory of 1821 to 1822 and the earlier or later developments of the remark (Biot 1802, Poisson 1808 and 1823) are the theory side. `lives` has no result id.
+2. **Sources added by S6a that no step 5 row holds** (the chapter's question needs them; each is marked in its task as required or optional): Newton's formula (Principia, Book II, props. 48 to 50; task `sound`, required); the measured speeds that Laplace compares with (the French academicians 1738; the Bureau des longitudes 1822; task `sound`, optional); Delaroche and Bérard 1813 (task `heats`, required: the entry names it as the source of "0.267 for air" and Laplace takes his factor from it); Clément and Desormes 1819 (task `sound`, required: the source of 1,354); Biot 1802 and 1816 and Poisson 1808 and 1823 (task `theory`, required); Lagrange 1760 and Euler (task `theory`, optional).
+3. **Where the same page is needed by two tasks:** the task that owns the paper reads it; the other writes "see `ch11-<name>.md`" (rule 14).
+4. **Summaries.** The final message of each agent is under 300 words (the main session asked for this; chapter 9 allowed 400). The summary at the head of each report file is 300 words or less.
+5. **Image rule (decision of the main session, 2026-12-12; `PIPELINE.md` W1b): public domain only** (PD by age, or a Public Domain Mark). **No CC BY, no CC BY-SA, no CC BY-NC, no CC0.** **No archive.org `jstor-*` scan** (its notice limits reuse to non-commercial purposes). **No Gallica/BnF-sourced file** (this is new in chapter 11): the Wikimedia Commons PDFs "Annales de chimie, Tome NN, YYYY.pdf" and other Commons files that name Gallica or the BnF as source are **not images for the book**; the **paper agents may read them as text sources**. Wellcome files on Commons are CC BY: excluded. The archive.org items whose identifier starts `s3id` are Wellcome Library scans: their record carries a "Public Domain Mark" in the `rights` field, but chapter 7 treated Wellcome-origin items as excluded from the image list (`ch07/ch07-lives.md` line 597): **list them in a separate column "W" and leave the decision to the main session**. Task `lives` lists the images with this rule.
+6. **Weekdays computed by S6a (Python, Gregorian; `dates11.py` in the S6a scratch folder):** 15 Sept. 1806 (the date printed by the OCR of Gay-Lussac's paper "Lu à l'Institut le 15 septembre 1806") is a **Monday**; 23 Dec. 1816 (Laplace's reading, step 5) a **Monday**; 21 June 1822 a Friday and 22 June 1822 a Saturday (the usual dates of the night experiments of the Bureau des longitudes: **recollection**); 9 July 1807 a Thursday; 7 June 1809 a Wednesday; 23 Mar. 1749 (Laplace) a Sunday; 5 Mar. 1827 a Monday (ch07 FLAG L1); 15 June 1829 (Fourier's éloge) a Monday; 7 July 1822 a Sunday; 21 Apr. 1774 (Biot's usual birth date) a Thursday; 3 Feb. 1862 (his usual death date) a Monday; 21 June 1781 (Poisson's usual birth date) a Thursday; 25 Apr. 1840 (his usual death date) a Saturday; 3 June 1777 (Desormes's usual birth date) a Tuesday; 30 Aug. 1862 (his usual death date) a Saturday; 14 Sept. 1812 a Monday (an example only, not a datum: **the month of September 1812 is in the avertissement of Clément and Desormes, the day is not**). Two of the dates above are Mondays and are said to be days of reading at the Institut: 15 Sept. 1806 (the printed head of Gay-Lussac's paper, OCR) and 23 Dec. 1816 (step 5, no source); that is two dates, not a rule. **Every date above that has no source cited here comes from recollection and is a usual statement to test.** The weekday of a date that you find: compute it with Python.
+7. **Calendar.** France used the Republican calendar until 31 Dec. 1805. Chapter 11 has two items in the Republican years X and XI (Biot's paper of 1802, in the Journal de physique, tome 55, "MESSIDOR AN X"; the dates in Cotte's paper of the same volume "5 août 1802 (17 thermidor an 10)", which fits the formula below). **Formula, tested on that one date:** 1 vendémiaire an X = 23 Sept. 1801 (Wednesday); the 12 months have 30 days; so 1 messidor an X = 20 June 1802 (Sunday), 1 thermidor an X = 20 July 1802, 1 fructidor an X = 19 Aug. 1802, 1 vendémiaire an XI = 23 Sept. 1802 (Thursday); 5 Aug. 1802 = 17 thermidor an X (Thursday). Write each Republican date of a source as printed, then the Gregorian date computed with `calendar11.py` (make it; it prints PASS). The Journal de physique of 1819 prints "NOVEMBRE an 1819" in its heads (the OCR of IA `journaldephysiqt89`): record the form. 1823 and later: Gregorian.
+8. **The IA items and OCR files probed by S6a** are listed under "Access route". S6a downloaded the OCR text of 11 items into `~/AppData/Local/Temp/claude/s/ch11/s6a/` (`ID_djvu.txt`). You may reuse them (do not edit them). Counts of OCR hits are not findings.
+9. **The OCR has long-s damage, double spaces and digit damage** (it reads "1,3748" once and "1,354" zero times in the first printing of livre XII, where the page shows "1,354" in the usual statement of step 5: **the OCR writes "i" for "1" in places: "i,3 7 48", "i8a3"**). Search with `\s+` between words and with `[1i]` for the digit 1. **Copy each number from the page image, not from the OCR.**
+10. **Flags from S6a (each one a test for an agent; write "differs" and name the document where a test fails):**
+    - **The number 345.35.** Step 5 records "Newton's formula gives 282.42 m at 6 degrees; times the factor: 345.35 m". S6a computed 282.42 x sqrt(3/2) = **345.89 m** (Python; sqrt(36/24) = sqrt(3/2) = 1.224745). The difference is 0.54 m. Test the three numbers on p. 240 of the Annales (image): is it 345.35 m printed, is the factor 1.2247, is Newton's value 282.42 m or another?
+    - **The date of reading "23 Dec. 1816".** Step 5 gives it without a source. Find the printed words (the head of the paper, the number of the Annales for December 1816, the Académie's sitting). A Monday.
+    - **Which printing of livre XII is first.** The IA item `bub_gb_QjEVAAAAQAAJ` (Google scan; title page "TOME CINQUIÈME. PARIS, ... BACHELIER ... 1823" in the OCR; an "AVERTISSEMENT" that says that this fifth and last volume appears "long-temps après les autres" and that it seemed proper to publish "séparément" parts of it) carries the sheet heads "LIVRE XI. MARS 1823", "LIVRE XII. AVRIL 1823" (OCR offset about 137,800) and "LIVRE XIII. FÉVRIER 1824" (about 243,000). The step 5 record read the item `CHEPFL_LIPR_AXB42_5` ("volume dated 1825"; livre XII "date printed in the volume: April 1823"). **Decide which print is first (the separate livres of 1823 and 1824, or the tome of 1825), give the title page of each, and take each page number from the print that you open.** The entry says "book XII, 1823".
+    - **Two values for one ratio.** The sentence "MM. Gay-Lussac et Welter ... qui donnent le rapport des deux chaleurs spécifiques, égal à 1,3750" (livre XII p. 97 in the 1823 sheets, OCR offset about 162,500) and the sentence "l'ensemble des nombreuses expériences de MM. Gay-Lussac et Welter, m'a donné 1,3748 pour le rapport des deux chaleurs spécifiques" (about offset 215,000, p. 129 by the OCR heads: to test) differ in the last digits: **1,3750 against 1,3748** (the step 5 rows R1 and R2 have one each). Test the two on the images and say which is a rounding of which.
+    - **"0.267 for air".** No step 5 row holds it (the entry's input line). Find the number in Delaroche and Bérard 1813 and say what the page calls it (per unit weight, water = 1? at what pressure?).
+    - **Poisson.** "Poisson's development" can be the paper of 1808 (Journal de l'École polytechnique, 14e cahier; Laplace's livre XII p. 96: "M. Poisson a développé ma remarque, dans un savant mémoire sur la Théorie du Son, inséré dans le Journal de l'École Polytechnique") or Poisson's paper "Sur la vitesse du son" in Annales 23 (1823; the OCR of IA `s3id13207910` has 16 hits for "Poisson" and the paper opens the volume; it cites the experiments of Gay-Lussac and Welter "citées dans la Mécanique céleste" with "k = 1,3750"). **Both are sources of task `theory`.** The chapter list (line 170) says "Poisson's development"; the fence list above (chapter 13 takes "Poisson 1823" from chapter 11) names the 1823 paper.
+    - **Clément and Desormes.** The print of IA `journaldephysiqt89` (Journal de physique, tome 89, "NOVEMBRE an 1819") has the head "DÉTERMINATION EXPÉRIMENTALE Du Zéro absolu de la chaleur et du calorique spécifique des Gaz; Par MM. DESORMES et CLÉMENT, Manufacturiers" (OCR: **the order of the names is Desormes first**), and the avertissement says that the doctrine "a été soumise au jugement de l'Institut de France au mois de septembre 1812, à l'occasion du concours ouvert sur la question des chaleurs spécifiques" and that their work "n'obtint pas le suffrage de l'Institut" because another memoir was crowned. **So the date of the measurement is 1812, the date of the print is 1819, and the crowned memoir is Delaroche and Bérard's** (to test at the page: S6a read the OCR only). The step 5 line 4873 gives "Détermination expérimentale du zéro absolu de la chaleur et du calorique spécifique des gaz"; the contents of the volume list pages 321 and 428 (the second part "DEUXIÈME PARTIE" starts about OCR offset 1,015,874). **One person or two:** the entry lists "Clément, Desormes" as two persons; the usual name "Clément-Desormes" is one man, Nicolas Clément, who married Desormes's daughter (recollection, to test). Write which one each source means.
+    - **Biot 1802.** The IA item `journaldephysiqu55pari` (tome 55, "MESSIDOR AN X", Delamétherie) lists "Sur la théorie du son, par le cit. Biot" at page **173** in one table of contents and at page **179** in another (OCR; **differs**). The OCR of the paper says that the heat released by the change of volume is "regardé comme proportionnel à ces changemens ... dans la théorie du son" and that "nous essayerons ensuite de déterminer, d'après les expériences faites sur la propagation du son, le coefficient de cette proportionnalité". **S6a found no "Laplace" or "La Place" in the pages of this paper (OCR, offsets about 393,000 to 435,000)**: test it on the images. The usual story "Laplace gave the remark to Biot in 1802" rests on Laplace's own words of 1816 and 1823 ("j'ai remarqué le premier"): **test where it first appears in print**.
+    - **The 1822 experiments.** The OCR of IA `s3id13207880` (Annales 20, 1822) has, at about offsets 329,000 to 345,000, "Résultats des expériences faites par ordre du Bureau des Longitudes, pour la détermination de la vitesse du son dans l'atmosphère" (headed "Tiré de la Biblioth. univ.") with the names Laplace (4 hits) and "MM. Biot, Arago, Gay-Lussac et Welter" ("toutes les expériences ... ayant été faites sur un air privé d'humidité"). **Test who made the 1822 experiments, on which days, what the speed at 0 degrees is and what Laplace did with it** (the usual statement: the commission was Prony, Arago, Mathieu, Bouvard, Humboldt and Gay-Lussac, 21 and 22 June 1822, between Montlhéry and Villejuif: **recollection**). This bears on the tie of Gay-Lussac and Laplace.
+    - **"Printed only by Laplace".** Step 5 line 3136 says (recollection) that Gay-Lussac and Welter's ratio is printed only by Laplace. S6a saw it in Poisson 1823 (a citation of Laplace). **Search for any print by Gay-Lussac or by Welter** (task `sound`, source 4); "not found" is valid.
+    - **The year 1802 of the entry.** The entry lists 1802 without a text. Candidates: Biot (Journal de physique 55, 1802) and Gay-Lussac's paper on the expansion of gases (Annales 43, 1802, chapter 9). **Say which one the entry means, or that neither is fixed.**
+    - **Gay-Lussac 1807.** The step 5 row (line 2925) has "1807". The OCR of tome 1 (IA `bub_gb_EWc7AAAAcAAJ`, offset about 218,650) prints the head "PREMIER ESSAI Pour déterminer les variations de température qui éprouvent les gaz en changeant de densité, et considérations sur leur capacité pour le calorique. Par M. Gay-Lussac. Lu à l'Institut le 15 septembre 1806." **The reading is in 1806 (a Monday), the print in 1807** (the preface of the volume is signed 9 July 1807). Test on the page image. The first lines say that Humboldt and he had found that the spark in a mixture of oxygen and hydrogen produced no [change of volume?]: the OCR stops there.
+11. **Each date, title, page and number in these files that has no source cited here is a usual statement to test.** An agent that finds that it differs writes "differs" and the document.
+
+## Labels (one legend for all agents; put one label on each item)
+
+- `IMG` = you compared the item with the page image, word for word or symbol for symbol.
+- `OCR` = you read it in the machine-read text of a scan. Not compared with the image.
+- `REC` = catalogue or bibliography record only.
+- `NO` = not opened. Recollection.
+- `SEC` = extract of a secondary page (search tool). Not IMG and not OCR.
+- Also say which printing you opened: `first printing` or `reprint (year, editor)`. A claim about 1738 to 1827 needs the first printing when it exists. Later editions and reprints: Laplace, Oeuvres complètes (Paris, Gauthier-Villars, 1878 to 1912: IA `uvrescompltesde05fragoog` and others; the editors' notes are type H), Newton's Principia 2nd and 3rd editions (1713, 1726) and Motte's English translation (1729), Biot's Traité (1816) and Précis (1817), Poisson's Traité de mécanique (1811, 1833), Roscoe and Harden (1896), Gay-Lussac's collected papers (none found by step 5, line 3142). Name the edition each time.
+
+## Traps of 1687 to 1829 (each can make a number or a date wrong)
+
+- **Names.** "Laplace" is Pierre-Simon Laplace (1749 to 1827; "marquis de Laplace" from 1817, count of the Empire from 1806: test), **not** his son Charles-Émile; the preface of Arcueil tome 1 prints "M. La Place", the head of Livre XII "Laplace". "Gay-Lussac": record the form (Gay-Lussac, Gay Lussac, Gay-Lussac et Welter). "Poisson" is Siméon-Denis Poisson (1781 to 1840: test). "Biot" is Jean-Baptiste Biot (1774 to 1862: test), **not** his son Édouard Biot (1803 to 1850). "Delaroche" is the physicist (François Delaroche, 1781 to 1813?: test; he is not the painter Paul Delaroche); the print writes "Delaroche" or "De la Roche": record the form. "Bérard" is Jacques-Étienne Bérard (1789 to 1869?: test; a pupil of Berthollet at Arcueil in 1809 by `ch10-volumes.md` line 112). "Clément" is Nicolas Clément (1779 to 1841), who later wrote "Clément-Desormes"; **"Desormes" is Charles-Bernard Desormes (1777 to 1862?)**, his father-in-law (recollection: test); the print of 1819 writes "Désormes" and "Desormes" and puts the name of Desormes first. "Welter": first name and function **not known to S6a** (the Welter of Lavoisier's circle in 1788, `ch06-lives.md` line 133, may or may not be the man; the "Welter's safety tube" of the chemists is a possible, unproven link). "Newton" is Isaac Newton. "Euler" is Leonhard Euler; "Lagrange" is Joseph-Louis Lagrange (Turin, 1759 to 1760: the *Miscellanea Taurinensia*, tome 1: recollection). "Canton" is John Canton (the compressibility of water, Phil. Trans. 1762 to 1764: recollection). "Derham" is William Derham (the speed of sound, Phil. Trans. 1708: recollection). "Arago" is François Arago; "Mathieu", "Bouvard", "Prony", "Humboldt" (Alexander), "Gay-Lussac" are the members of the commission of 1822 in recollection.
+- **Calendars.** See decision 7. Two dates of reading at the Institut that S6a checked (15 Sept. 1806; 23 Dec. 1816) are Mondays; the Académie's sittings of 1823 to 1827 were on Mondays too (recollection: test at a document).
+- **Units and scales: record each unit and each scale as the source defines it. Make no conversion from recollection; give a conversion only with its source and page, or write "conversion not found" and give the sum as printed.** The sources use: the **mètre** and the second (Laplace 1816 p. 240: "282.42 m", "337.18 m"); the **toise**, the **pied** and the **tierce** (Newton in feet per second; the French academicians of 1738 in toises per second: "173 toises" in recollection; one toise = 1.949 m in recollection: **test**); the **degree of the Réaumur thermometer** (the 80-part mercury scale of the memoir of Lavoisier and Laplace 1783) and the **centigrade** degree (the memoir of 1823 and the Annales of 1822; Gay-Lussac writes "centigrade"); pressure in **millimetres of mercury** ("752.69 mm") and in "atmosphères"; the density of air in relation to water or to mercury (Biot and Arago's "rapport de la densité de l'air à celle du mercure": the number is a datum of Laplace's formula h); **specific heats**: per unit weight, per unit volume, "capacité", "chaleur spécifique" (record which the page means: "à pression constante", "lorsque son volume reste constant", "à volume égal", "à poids égal"). A ratio of two specific heats has no unit: say what the two quantities are.
+- **Words (record the name of each thing as the page prints it).** Laplace: "chaleur spécifique", "capacité pour le calorique", "chaleur développée par la compression", "la formule newtonienne", "théorème", "rapport des deux chaleurs spécifiques", "fluide élastique", "calorique", "molécule", "loi de Mariote", "loi de MM. Dalton et Gay-Lussac". Newton: "pulsus", "aer", "elasticitas", "crassitudo". Biot and Poisson: "condensation", "dilatation", "température", "chaleur". **The words "adiabatic" (Rankine, 1850s: later), "isothermal", "gamma", "Cp", "Cv", "ideal gas", "heat capacity ratio", "isentropic", "equation of state", "entropy" are not words of the sources: never write one of them inside a quotation unless the page prints it; if the book needs one, write it as the agent's word.** "Newton's formula is isothermal" is a later reading: record the premise that Newton states (the pressure proportional to the density: Boyle's law, with no change of temperature stated: test) and that Laplace states ("la quantité de chaleur reste la même entre deux molécules voisines": step 5 line 4741: test). **On which page of which text each of these first appears in what you read** ("first in what I read"): "chaleur spécifique à volume constant"; "rapport des deux chaleurs spécifiques"; the explanation of the excess of the observed speed by the heat of compression; "Laplace's theorem" or "théorème de Laplace" (it is a name that others give: say who first prints it, if you meet it).
+- **Priority stories (test each at a document; report "not supported" when the document does not say it):**
+  1. "Laplace corrected Newton's speed of sound in 1816" (step 5 case 14, line 4831): the dates of the three prints (1816; 1821 to 1822; 1823), the theorem as stated in 1816 without proof, the proof of 1823.
+  2. "Laplace gave the idea to Biot in 1802" or "Biot published it first" (Biot 1802, p. 173 or 179 of tome 55: the text; Laplace 1816 and 1823: "j'ai remarqué le premier"; Poisson 1808: does he name Laplace and for what?): the block of priority (BRIEF-paper rule D).
+  3. "Newton's formula is the isothermal speed and Laplace's the adiabatic one" (words; premises; Newton's own correction of 1687 and 1713 for the "crassitude" of the particles and for vapours: copy it).
+  4. "Lagrange and Euler (1759 to 1760) had already found Newton's value by the equations of motion" (task `theory`, optional).
+  5. "Clément and Desormes measured the ratio first (1812, printed 1819); Gay-Lussac and Welter measured it again with greater precision" (Laplace's words: "ont les premiers"; "par un moyen encore plus précis"): the dates, the methods, the numbers, the print.
+  6. "Gay-Lussac proved that a gas that expands into a vacuum does not change its temperature on the whole" (the 1807 paper; Joule 1845 is chapter 15: date only): what the 1807 paper says, with the numbers.
+  7. "Delaroche and Bérard won the prize of the Institut in 1812; they measured the specific heats of gases under constant pressure; air 0.267" (the paper, the prize question, the judges, the numbers).
+  8. "Poisson's paper of 1808 'developed' Laplace's remark" (task `theory`: the content of the paper; what it adds: the equations; whether it names Laplace; whether it gets the factor of the heat).
+  9. "Laplace's caloric theory of 1821 derived the law of Boyle, the law of Dalton and Gay-Lussac and the speed of sound from one hypothesis" (task `theory`: the hypothesis in words; the steps; where the sound formula comes out).
+- **Long s.** The OCR reads long "s" as "f" or "ſ". Search with the two forms. Quote with modern "s" but keep the original spelling otherwise.
+- **French, Latin, English.** Quote in the original language and give a translation with the mark "translation by the agent" (or the name of the translator: for Newton in English, Motte 1729 is a translation of 1729, type H as a translation).
+
+## Rules
+
+1. **Try to refute.** For each usual statement, test it at the page. "Not found" is an acceptable answer. A wrong entry has a higher cost than an empty entry.
+2. **Invent nothing.** No page number, date, equation, number or quote from a guess. A missing item is written "not found".
+3. **Copy each table and equation from the page image, not from the OCR.** The OCR damages numbers and fractions (chapter 6 found "58 1/4" for "58 3/4"; chapter 9 could not read the first digit of "213,33"; S6a found "i" for "1" in the 1823 print). Define each symbol on its first use.
+4. **A quote is word for word, in the original language, from the page image.** Join words that a line break divides. Mark italics with `*...*` and small capitals or capitals as the print has them. A paraphrase is never in quotation marks. Each quote that is not English gets an English translation with the mark "translation by the agent", or with the name of the translator.
+5. **Compute each number again** with Python (exact fractions with `fractions.Fraction`; SymPy for each algebraic step of the derivations) where the source gives the inputs. Report the printed value, your value, and the inputs with their pages. Save each script in the script folder named in your task and list it in your report. Each script prints PASS on its last line; a difference between a printed number and a computed number is printed as `FLAG` and is not a script failure.
+6. A search extract (the snippet of a search engine) is not `IMG` and not `OCR`.
+7. Do not put a name, an e-mail address or a project name of the user into a request to an outside service.
+8. **Write your full report to the file named in your task, with the Write tool, IN PARTS AS YOU WORK.** Markdown. Rows and short lines, no long prose. Write the file after the first source, and append (read it, then write it whole with the new part, or write the new part to a second file `<name>-partN.md` in the same folder and merge at the end) after each further source or after each 8 to 10 pages. **The first line is `STATUS: PARTIAL` until the end, then `STATUS: COMPLETE`.** A stop of the session must not lose more than the last part. `STATUS: COMPLETE` only when every required source of your task is read, or marked "not found", or marked "not reached, with the reason" in the section "Not found" (your task says which sources are required). Then verify that the file exists and print its size.
+9. **Your final message is a summary of under 300 words**: the counts, the flags, the items not found, the sites and tools that failed, and the path and size of the report file. Do not repeat the full report.
+10. Edit no other project file. Put downloads (text files, page images) in the scratch folder named in your task (**its own subfolder of `~/AppData/Local/Temp/claude/s/ch11/`; make it; do not use another agent's subfolder**), not in the project folder. Put your scripts in the script folder named in your task (`ROOT/code/ch11/step6-checks/<name>/`; make it). **Do not touch any file of chapters 1 to 10 and 12 onward** (`chNN/`, `.ignore/step6/chNN/`, `code/chNN/`, `CHNN-PLAN.md`): you may read the finished reports of chapters 1 to 10 named above.
+11. Do not spawn subagents.
+12. If Git Bash fails, use PowerShell and Python (it failed on 2026-12-12 with the message that the set-up of the shell takes up the limit). Write a UTF-8 file only with Python (`python -X utf8 -I`) or the Write tool, never with PowerShell Get-Content/Set-Content. Write a long script with the Write tool and run it with PowerShell.
+13. **Models.** The main session runs each S6b agent on sonnet or haiku. Never Fable. Do not ask the user questions: decide, write the decision and its reason into your report, and go on.
+14. **The four agents run at the same time and write their report files in parts.** Where your task says to take a number, a page or a quote from another agent's file (`ch11-sound.md`, `ch11-heats.md`, `ch11-theory.md`, `ch11-lives.md`), or from a file of chapter 10 that is not yet finished, first read line 1 of that file. **If the file is absent or line 1 is `STATUS: PARTIAL` and the item is not in it, write "see `ch11-<name>.md`" and copy no number.** Never wait for another agent. Never edit another agent's file.
+15. **Ledger prefixes** (one letter and the chapter number, as in chapters 4, 9 and 10; the pattern `\bL-[A-Z]\d` of `code/ch04/xref_check.py` flags such ids in chapter text, which is the intended behaviour): `S11-` (sound), `H11-` (heats), `T11-` (theory), `V11-` (lives).
+
+## Access route (tested on 2026-12-09 to 2026-12-12; lessons of chapters 1 to 10, and the S6a probes of chapter 11)
+
+- archive.org opens with `curl -L` (**without `-L` the files come empty**) and with Python `urllib` and a browser User-Agent. Text: `https://archive.org/download/ID/ID_djvu.txt`. Page image: `https://archive.org/download/ID/page/leafN_w1000.jpg` (or `_w1300`; if an image is truncated use `_w1000` or no size suffix), then the Read tool on the saved image. archive.org answered 503 once to `CHEPFL_LIPR_AXB42_05_djvu.txt`: retry after a wait.
+- **File names inside an item are not always the item id.** List the real names with `https://archive.org/metadata/ID` first (example: the item `CHEPFL_LIPR_AXB42_5` holds the files `CHEPFL_LIPR_AXB42_05.pdf` and `CHEPFL_LIPR_AXB42_05_djvu.txt`). The Read tool cannot open a PDF page here: PyMuPDF (`import fitz`) renders a PDF page to an image; PIL crops and enlarges it (render at zoom 2 to 3 for a table of figures; zoom 3 to 4 for a digit that is not clear).
+- **Test the leaf rule of each item on one known page before you rely on it, and again in each new section of a volume.** `ID_page_numbers.json` was empty or wrong by two leaves in some items. Google-scan items (`bub_gb_...`, `...goog`) number leaves with front matter: count from the first page that prints a number. Known rules: `s3id13207680` leaf = page + 4 (step 5, pp. 239 and 240 = leaves 243 and 244); the Commons PDF of Annales de chimie tome 90 had PDF index (0-based) = printed page - 1 (`ch10-later.md` line 211): **test each other volume**.
+- **Known items for chapter 11** (S6a probes of 2026-12-12; OCR sizes and offsets are approximate (characters of the S6a download); each item to be tested):
+  - **Laplace 1816** (Annales de chimie et de physique, tome 3): IA `s3id13207680` (Wellcome scan, "Public Domain Mark" in its rights field; the Commons file "Annales de chimie et de physique. Volume 3, 1816 (IA s3id13207680).pdf"). Tome 18 (1821): `s3id13207860`; tome 19: `s3id13207870`; tome 20 (1822): `s3id13207880`; tome 21: `s3id13207890`; tome 22: `s3id13207900`; tome 23 (1823): `s3id13207910`; tome 24: `s3id13207920`. The OCR of tome 18 has "répulsion des fluides" 0 times and "Laplace" 6 times (offsets about 49,522; 425,017; 466,552; 467,468; 467,956; 628,114): **find the title of the paper in the table of the volume**. The Annales of 1816 to 1825 have an index: Commons "Annales de chimie et de physique, Index, t. 1-30, 1816-1825.pdf" and IA `s3id13207990` (the Table of tomes I to XXX, 1831).
+  - **Laplace, Mécanique céleste, tome 5:** IA `bub_gb_QjEVAAAAQAAJ` (Google scan, metadata year 1823, licence URL "publicdomain/mark/1.0"; OCR 626,988 characters; **the sheets of 1823 and 1824**: see flag in decision 10; the passage on Clément and Desormes and on Gay-Lussac and Welter at p. 97, offset about 162,500; "1,3748" at about 215,000 (one locator for the OCR of this item: to test; the page is about p. 129 by the OCR heads); "Biot et Arago" and the density of air to mercury at about 214,975; "Poisson" at about 160,955 and 434,379); IA `CHEPFL_LIPR_AXB42_5` (1825; the file `CHEPFL_LIPR_AXB42_05_djvu.txt`; licence "publicdomain/mark/1.0"); IA `dli.ernet.493093` (tome 5, 1825; the file `493093-Traite De Mecanique Celeste Tome 5_djvu.txt`); the Oeuvres complètes tome 5: IA `uvrescompltesde05fragoog` (1878, later reprint); the other tomes of the Mécanique céleste (`traitdemcanique05lapl` etc.) are different editions: **do not use a tome 5 of the 1798 to 1805 series.**
+  - **Laplace 1821 to 1822, Connaissance des tems:** S6a found no item for "pour l'an 1824" and "pour l'an 1825" on IA with the spelling "tems" or "temps" (IA items found: `india.history.resource.73754` (1825), `india.history.resource.106937` (1828), `bub_gb_MYlXVURrixEC` (1830, "Astronomie pratique"): not the volumes needed). Routes: Gallica and Google Books by the Exa fetch tool, the Oeuvres complètes tome 13 or 14 (`uvrescompltesde13fragoog`, `uvrescompltesde14fragoog`, 1878: **reprints, type H for the editors**), and the Annales 18 (1821) and 20 (1822), which print the same papers or abstracts (test).
+  - **Gay-Lussac 1807:** IA `bub_gb_EWc7AAAAcAAJ` (Arcueil tome 1; Google scan; OCR 465,037; the head of the paper at offset about 218,650; `ch10-lives.md` read its preface leaves 9 to 11 as images: the leaf rule is not recorded there, test it).
+  - **Gay-Lussac 1812 and Delaroche and Bérard 1813** (Annales de chimie, tome 81 and tome 85): no IA item identified (`bub_gb_95Q5AAAAcAAJ`, "1813", a Munich copy of an Annales volume: tome number not tested; no hit for "Delaroche" or "Bérard" in its OCR 388,606 characters; the IA items `annalesdechimie0Xmorvgoog` are tomes 5, 8, 19, 63, 69, 71, 92). **Wikimedia Commons PDFs (Gallica scans; text sources only): "File:Annales de chimie, Tome 81, 1812.pdf" and "File:Annales de chimie, tome 81-82, 1812.pdf"; "File:Annales de chimie, Tome 85, 1813.pdf"** (S6a found the names by the Commons API search; the files were not opened). Download by the Commons API `imageinfo` URL with a plain client name and 5 seconds between calls.
+  - **Clément and Desormes 1819:** IA `journaldephysiqt89` (Journal de physique, tome 89; OCR 1,171,864; first part at offset about 762,917, p. 321, running head "Tome LXXXIX. NOVEMBRE an 1819"; second part at about 1,015,874, p. 428). `journaldephysiqu88pari` (1819) has no hit for "Desormes", "Clément" or "zéro absolu".
+  - **Biot 1802:** IA `journaldephysiqu55pari` (tome 55, "MESSIDOR AN X", Delamétherie; OCR 1,076,048; the paper at offset about 393,000 to 400,000). Biot's Traité de physique expérimentale et mathématique (1816), tome 2: IA `traitdephysiquee02biot` (OCR 1,309,561; "vitesse du son" 11 hits at offsets 28,863 to 34,666; "Laplace" at 34,825, 48,419, 955,215); also `traitdephysiquee01biot`, `03`, `04`, `b29332631_0001`, `b29332631_0003`; Biot's Précis (1817): `prcislmentairede01biot`, `02`, `b29316765_0001`.
+  - **Poisson 1808:** IA `journaldelcolep00fragoog` (Journal de l'École polytechnique, year 1808; OCR 804,348; "théorie du son" 9 hits, "Poisson" 11 hits, "CAHIER" 46 hits: **test which cahier it holds; the usual: cahier 14, tome 7**). **Poisson 1823:** Annales 23, `s3id13207910`, the first article. Poisson's Traité de mécanique: `traitdemcani01pois` (1811) and `traitedemecaniqu01pois` (1833; later; optional).
+  - **Newton:** Principia 1687, first edition: IA `philosophiaenat00newt`, `philosophinatur03newtgoog`, `McGillLibrary-osl_newton-philosophiae-naturalis-principia-mathematica_N563p1687-20098`, `bim_early-english-books-1641-1700_philosophiae-naturalis-p_newton-sir-isaac_1687`; 2nd edition 1713: `bub_gb_WB-sJ5j-ybIC`, `principiamathem00newtgoog`; 3rd edition 1726: `bim_eighteenth-century_philosophiae-naturalis-p_newton-sir-isaac_1726`, `CHEPFL_LIPR_AXB39`; Motte's English translation 1729: `bim_eighteenth-century_principia-english-th_newton-sir-isaac_1729_1` and `_2`. **S6a opened none.** The usual place: Book II, section VIII, propositions 47 to 50 and the scholium (the speed "979 feet per second" and the correction): **usual statements to test.**
+  - **The speed measured in 1738:** the Académie's Histoire for 1738 (printed 1740): IA `histoiredelacad02alemgoog` (title year 1738), `histoiredelacad13acad` (1739), `histoiredelacad00bovigoog` (1740): **S6a did not test which holds the volume "année 1738"**; the usual statement is the memoir of Cassini de Thury, Maraldi and La Caille: "173 toises" per second (recollection).
+  - **Lagrange 1760, Euler 1759 (optional):** the Miscellanea Taurinensia tome 1 (Turin 1759): no IA item found by S6a; Lagrange's Oeuvres tome 1: IA `uvresdelagrange01lagr` (name guessed from `uvresdelagrange10lagr`, which is real: **test the id**).
+  - **The Institut's competition of 1812** (the prize question, the commission, the report): Delambre's "Analyse des travaux de la classe des sciences mathématiques et physiques de l'Institut" for 1812 (printed 1813), the Moniteur, the Procès-verbaux of the Académie (volumes of 1810 to 1815): no item probed by S6a.
+- Find an item: `https://archive.org/advancedsearch.php?q=title:(...) AND year:YYYY&fl[]=identifier&fl[]=title&fl[]=year&rows=50&output=json` (the search fails on a query with non-ASCII letters; the year field of Google scans is often wrong: test on the title page). The IA search `identifier:(journaldephysiqu*pari)` lists the volumes of the Journal de physique (tomes 44 to 96); `journaldephysiqt85` (1817) and `journaldephysiqt89` (1819) are of the other family `journaldephysiqt*`.
+- Gallica images open with curl on `openapi.bnf.fr` (`https://openapi.bnf.fr/iiif/image/v3/ark:/12148/ARK/fN/full/1000,/0/default.jpg`). Gallica text mode, HathiTrust page text and DBNL open with the Exa fetch tool only (load it with ToolSearch: `select:mcp__claude_ai_Exa__web_fetch_exa,mcp__claude_ai_Exa__web_search_exa`). The Wikimedia Commons API answers 429 to a browser User-Agent: use a plain client name and wait 3 to 8 seconds (the S6a probe of 2026-12-12 worked with 5 seconds).
+- Hathi, Google Books and royalsocietypublishing.org refused `curl` in step 5; modern books in copyright are closed unless open access: record "closed" and go on.
+- Run Python as `python -X utf8 -I`. **Line numbers of `EVIDENCE.md` and of the reports of chapters 1 to 10 are those of 2026-12-12 (S6a checked them by `check11.py`); chapter 10 work runs now and may move them. If a line does not match, search for the row id or the quoted words.** This machine is Windows; process starts are slow, so make one script for many downloads, not one call for each file. Scratch folder of chapter 11: `~/AppData/Local/Temp/claude/s/ch11/<name>/` (make it; the folder `.../s/ch11/s6a/` holds the S6a probes and the OCR files: leave them).
+
+## Format of a ledger row (one block for each claim about the past)
+
+```
+### L-<your prefix><n>
+- claim: one sentence.
+- class: act | date | tie | motive | quote | content of a paper | cross-over
+- source: author, title in the original language, journal or book, volume, year, page or date of the letter; first printing or reprint.
+- type: D (document of the time) | R (later recollection) | H (historian's argument)
+- quote: "..." (original language, word for word)
+- translation: "..." (translation by the agent | name of the translator)
+- edition opened: URL, leaf, label IMG | OCR | REC | NO
+- note: a competing account, or an inference (example: a year that the entry does not print), or "none".
+```
+
+A tie claim and a motive claim are not valid without the quote. If you have no quote, write the row and put "quote not obtained".
+
+## The three classes that join two persons
+
+| Class | Definition |
+|---|---|
+| Tie | The two persons act on each other: teaching, employment, money, joint work, a visit, letters, a marriage, a quarrel in person. A dispute in print is a tie only if it goes in the two directions: A writes against B by name, and B answers in a document. |
+| Judgement in print | A writes about the work of B by name. B does not answer, or no answer was found. |
+| Use of work | A uses a paper, a table or a machine of B. |
+
+When a source names a person, say which class the passage is. Do not present a use of work as a tie. In this chapter the pairs to class are: Laplace and Biot (Biot 1802 and 1816, Laplace 1816 and 1823: "j'ai remarqué le premier"); Laplace and Poisson (Laplace names Poisson in 1823; Poisson names Laplace in 1808 and 1823?: test; two directions only with two documents); Laplace and Clément, Desormes ("ont les premiers"); Laplace and Gay-Lussac and Welter (Laplace uses "un grand nombre d'expériences"; the one experiment that Gay-Lussac and Welter "sent to him", p. 126: **an act of the two toward Laplace, if the text says "sent"**; the Bureau des longitudes of 1822: members; Gay-Lussac's note of thanks in 1802 to Laplace: use of work or tie); Laplace and Delaroche, Bérard (Laplace 1816 uses their ratio 1 to 1.24; Bérard at Arcueil with Berthollet, Laplace's neighbour: **a tie only if a document shows two acts**); Laplace and Berthollet (the visitor tie of the entry: reuse rows 5 and 6; new documents only); Gay-Lussac and Delaroche, Bérard (Gay-Lussac 1812: judgement in print or use of work: task `heats`); Gay-Lussac and Clément, Desormes (the iodine 1813 is reused, row 11); Delaroche and Bérard (joint work: the crowned memoir; a document); Clément and Desormes (joint work and marriage: a document); Biot and Gay-Lussac (reuse G8, E27); Biot and Arago (1806 to 1808, the densities: reuse ch10 `ch10-avogadro.md` lines 285 to 288; chapter 12 owns Arago); Poisson and Biot.
+
+
+### BRIEF-paper.md
+
+# Brief for the three paper agents (chapter 11) (read BRIEF-common.md first)
+
+## Task
+
+Open the papers of your task in full. Read each page image of the main paper (not only the OCR). Make a record from which a later step can write the complete derivation, with page numbers, and with no second look at the pages.
+
+**Write your report file in parts as you work** (BRIEF-common.md rule 8): after each paper, or after each 8 to 10 pages, save what you have; put `STATUS: PARTIAL` on line 1 until the end. Do the sources in the order of your task; the later sources may be marked "not reached, with the reason" where your task allows it. **Your final message to the main session is under 300 words.**
+
+## Report, in this order
+
+**1. Summary for the main agent (300 words or less).** The sequence of the argument of each paper in 10 to 20 lines with page ranges. Then the flags: each place where the paper differs from the usual statement, from the step 5 rows in your task, from the S6a flags (BRIEF-common.md decision 10) or from the chapter entry.
+
+**2. Head of each paper.** Title in the original language; journal, volume, number, pages (first and last, seen on the images); date read and date printed, each with the place where the paper states it; the name and title of the author as the head prints them; to whom the paper is addressed or by whom it is communicated; the scan URL; the rule from printed page to leaf, with the page on which you tested it; the printing you opened (first printing or reprint).
+
+**3. Symbol table of each paper.** Symbol, meaning in the words of the paper, unit, page of first use. Where you introduce a symbol for the later proof, mark it "agent's symbol". These papers print few symbols in 1807 to 1819 (words and numbers) and more in Laplace 1823 and Poisson 1808 and 1823 (partial derivatives, series): copy each one as printed.
+
+**4. Page map.** One block for each page or for each two pages:
+```
+p. 240 (leaf N) IMG
+- does: what the author does on this page, in one or two lines.
+- eq. (n): LaTeX, as printed. Symbols that are new on this page. ("none printed" where there is none.)
+- step: how this number or inference follows from the earlier ones (your own check of the arithmetic). Write "follows" or name what is missing.
+- assumption: each assumption that the author states or uses.
+- gap: a step that does not follow, an assumption that is not stated, or a datum with no source.
+- number: the printed value; the inputs with their source and page; your computed value.
+- names: each person named on the page, what the author says, and the class (tie, judgement in print, use of work).
+```
+Leave out a line that is empty for a page. Keep the numbers of the paper's own items (sections; paragraphs; tables; numbered equations or formulas, for example Laplace's "(h)" and "(i)" of book XII). If the paper has no number for an item, give it a label of your own of the form `[p240-a]`.
+
+**5. Chain of each main result.** For each main result in your task: the list of steps from the first observation to the conclusion, each with its page. Mark each gap. Say whether the original argument is complete at the level "each step can be checked by a reader with PhD-level mathematics". If it is not, say what a modern proof must add (one or two lines; do not write the modern proof).
+
+**6. Inputs from other persons.** Each result, datum, table or instrument that the paper takes from a different author: what, from whom, the citation as the paper prints it, the page. Where your task asks for it, open the cited page and confirm the datum (label it).
+
+**7. Ledger rows** (format in BRIEF-common.md). One row for each claim about the past that the paper itself supports: the date of reading, where the author was and who else was present (if printed), each credit to a different person, each statement of the author about his own earlier view or about the time of his work. Give the quote for each one.
+
+**8. Proposals for episodes (short).** One to three. Each one: situation (a dated act with its source), work (the result and its page range), consequence (the next dated act with its source). Use only acts that you saw in a document. No motive and no cause without a document.
+
+**9. Not found, not legible.** Each item that you searched and did not find; each page or figure that you could not read; each source of your task that you did not reach, with the reason.
+
+**10. Sites and tools.** What opened, what refused.
+
+## Extra rules for chapter 11
+
+Chapter 11 has four kinds of result. Treat each kind by its rule.
+
+**A. A theorem and its derivation inside a model of the time** (Laplace's theorem on the speed of sound, 1816, and its derivation in Mécanique céleste, book XII; Poisson 1808 and 1823; Biot 1802). The book gives the author's argument step by step, with each gap named, and then a modern proof. Record:
+- **each premise in the author's words** (quote, page): the law of Mariotte (Boyle); the law of Dalton and Gay-Lussac; the heat given out by compression, "proportional" to the change of volume (Biot's word; Laplace's "la quantité de chaleur ... reste la même entre deux molécules voisines": step 5 line 4741); the specific heats at constant pressure and at constant volume (the words the page uses); the caloric theory of gases of 1821 (where used);
+- **each step**, with the equation as printed (copy symbol for symbol from the page image: the partial derivatives, the series, the functions of the density and of the temperature) and **your check of it with SymPy** (script in the script folder; prints PASS). Where a step cannot be checked from the printed premises, write "gap";
+- **the sound formula at the end**, as printed, and the form that you get from it with the data of the author. **State the factor** by which the result differs from Newton's formula, with its name in the paper (the square root of the ratio of the two specific heats), and the page. Do not write "adiabatic", "gamma", "Cp", "Cv" as if the paper printed them (BRIEF-common.md "Words"). If you use them, put them in a line marked "agent's gloss".
+- **the alternative reading that the author excludes or does not exclude**: Newton's own correction (Principia, 1713 and 1726) with the "crassitude" of the particles and the vapours; the heat conducted between the particles (Laplace says it does not have the time: **copy the sentence**).
+
+**B. A measured finding** (the ratio of the specific heats of air by Clément and Desormes, by Gay-Lussac and Welter; the specific heats of gases by Delaroche and Bérard; Gay-Lussac's expansion into an empty vessel; the speeds of sound of 1738 and 1822). The book gives four items: the measurement equation, the data from the original print, the inference, the uncertainty. Thus:
+- Record each datum as printed (each pressure, temperature, volume, time, weight; each reading of a thermometer or manometer), with its unit and its scale, and say who measured it and when (the author's own trial; a report of another person, with the citation). **For each experiment list the quantities that a modern reader needs** (the pressures before and after; the temperature of the gas; its moisture; its purity; the volume of the vessel; the time of the fall) and say for each one: printed (page), estimated by the author (page, his words), or not printed.
+- **Transcribe each table in full from the page image** (every row, the column heads word for word), and verify each row by its own arithmetic (sums, differences, ratios).
+- **Recompute each printed result with exact fractions or with SymPy from the printed inputs** (for Clément and Desormes: the ratio from the two pressures by the formula that the paper gives; for Delaroche and Bérard: the specific heats from the weights of water and the temperatures; for the sound: Newton's speed from the pressure and the density and the factor). Print `FLAG` where the printed value and your value differ in more than the last digit printed, or more than 1 per cent where the number of digits is not given. **Do not say that a difference is large or small without the number.**
+- **Uncertainty.** Record each statement of the author about the precision of the measures, the drying of the gas, the corrections applied (the heat of the vessel, the water vapour, the expansion of the glass) and the repetitions. If there is none, write "none printed". Do not invent an uncertainty. Do not put a modern value in a row unless the column is marked "modern" with its source and page.
+
+**C. A definition of the time or a regularity with no derivation** (the "capacity for caloric"; the specific heat "à pression constante" and "à volume constant"; Laplace's "rapport des deux chaleurs spécifiques"; the law of Dalton and Gay-Lussac). Quote the definition word for word with its page, and say who first printed the word and where, if the source shows it. **Do not say "first" without a date and a document in what you read; write "first in what I read".**
+
+**D. Priority and first printing.** For a result with a priority story (BRIEF-common.md "Priority stories"), give a block: the claim; the documents with dates of reading and of printing; the page where each author names the other or names no one; the verdict ("supported", "not supported", "not decided by the documents read"). **For the speed of sound the block compares: Biot 1802 (printed in the Journal de physique, tome 55); Poisson 1808 (Journal de l'École polytechnique); Laplace 1816 (the theorem, no proof); Laplace 1821 to 1822; Poisson 1823; Laplace 1823 (the history in his own words at the start of the sound chapter of book XII).** Each block gives the date of printing, the page where the author names a predecessor, and the quote.
+
+**E. Words.** Record, with page and sentence, each use of the words that BRIEF-common.md lists under "Words". Never write "adiabatic", "isothermal", "gamma", "Cp", "Cv" or "ideal gas" inside a quotation unless the page prints it. When the source uses "chaleur spécifique" for two things (by weight and by volume; at constant pressure and at constant volume), copy the sentence that says which is which.
+
+**F. Equations are the point of this chapter.** The chapter has a post-graduate proof. For the book to prove the formula, the later step needs, from you: (1) the premises, (2) each derived equation with its page, (3) the point at which the modern proof differs. If an equation of the print is damaged or cut off in the scan, say "illegible" and give the leaf; do not complete it from memory.
+
+
+### TASK-heats.md
+
+# Task of agent `ch11-s6b-heats` (chapter 11) (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch11/ch11-heats.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch11/heats/`
+Script folder: `~/Downloads/my_history_book/code/ch11/step6-checks/heats/`
+Prefix of your ledger rows: `H11-` (example: `L-H11-1`).
+
+**Write the report in parts as you go** (BRIEF-common.md rule 8): one part after each numbered source. `STATUS: PARTIAL` on line 1 until the end. **Final message: under 300 words.**
+
+Your sources are the measurements of the heat of gases that Laplace uses or that the chapter compares: Gay-Lussac's expansion of a gas into an empty vessel (1806 read, 1807 printed), Gay-Lussac's paper of 1812 on the capacity of gases, and the prize memoir of Delaroche and Bérard (1813). They carry the step 5 rows `B:Gay-Lussac:R2` and `B:Gay-Lussac:R4` and the input "Delaroche and Bérard 1813" of main result 2 (the number 0.267 for air). **Do not read:** Gay-Lussac 1802 (chapter 9: reuse `ch09/ch09-essays.md` section 3), Gay-Lussac 1808 on the volumes (chapter 10), Clément and Desormes 1819 and Laplace (task `sound`), Dulong's specific heats of gases of 1829 and the Dulong and Petit memoir of 1819 (chapter 12), the later work on the same question by Regnault (chapter 14) and Joule (chapter 15), and Carnot's use of the data (chapter 13: if you meet Carnot's page, give nothing but its citation).
+
+**Work in this order and save the report after each source:** 1, 2, 3, then 4 to 6. Write `STATUS: COMPLETE` only when sources 1 to 3 are done (or marked "not found" with the search that you made) and 4 to 6 are done or marked "not reached, with the reason".
+
+## Step 5 rows to test (text in `EVIDENCE.md` lines 2925 to 2927 and 2932 to 2934; a usual statement to test at the page)
+
+- `B:Gay-Lussac:R2` (P2, "Premier essai pour déterminer les variations de température qu'éprouvent les gaz en changeant de densité, et considérations sur leur capacité pour le calorique", Mémoires de physique et de chimie de la Société d'Arcueil, tome 1, Paris 1807, pp. 180 to 204; label C, scan never opened by step 5): "A gas that expands from a full vessel into an empty vessel: the temperature fall in the first equals the rise in the second (no net change)." Class: measurement; gap: "precision of the thermometers not known". Test: the apparatus (two glass balloons joined by a stopcock; the thermometers where?), the data (the fall and the rise in degrees, the pressures, the gases: air, hydrogen, oxygen, carbonic acid? test), the author's statement of the result (equal? "à peu près"?), the precision, and the inference that Gay-Lussac draws on the capacity of gases for caloric. **Flags in BRIEF-common.md decision 10: read 15 Sept. 1806 against printed 1807; the first lines (the spark in the mixture of oxygen and hydrogen: Humboldt and he).**
+- `B:Gay-Lussac:R4` (P4, "Sur la capacité des gaz pour le calorique", Annales de chimie, tome 81 (1812), pp. 98 to 108; label C by the Royal Society catalogue vol. 2; "no scan found"): "Heat capacities of gases compared by volume." Class: measurement; "not checked". Test: the number of the volume and the pages (the Royal Society catalogue is a later list: **differs** if the head differs), what Gay-Lussac compares, with what apparatus (a calorimeter? the heating of a current of gas?), the numbers (the gases, the capacities per volume and per weight), whether he names Delaroche and Bérard (who won the Institut prize in 1812: the contest question of Sept. 1812) or Clément and Desormes (whose paper was submitted at the same time), the relation to his paper of 1807, and the conclusion that "the capacities of the gases per equal volume are equal" or something else (**write what the print says**).
+
+## Sources
+
+1. **Gay-Lussac, "Premier essai pour déterminer les variations de température qu'éprouvent les gaz en changeant de densité ...", Mémoires de physique et de chimie de la Société d'Arcueil, tome 1 (1807), about pp. 180 to 204** (IA `bub_gb_EWc7AAAAcAAJ`; Google scan; OCR in `s/ch11/s6a/bub_gb_EWc7AAAAcAAJ_djvu.txt`, the head at offset about 218,650; `ch10/ch10-lives.md` read the preface at leaves 9 to 11: test the leaf rule on the page with the printed number 180 and again at p. 204). Read every page as an image. Record:
+   - **the head**: title as printed; the author line; "Lu à l'Institut le 15 septembre 1806" (copy the date; weekday by Python); the printed pages (first and last); the page of the volume's contents; the preface (date 9 July 1807) as far as it names the memoir;
+   - **the argument in numbered steps (rule B of BRIEF-paper)**: the question (what is the temperature change of a gas when its density changes), the earlier knowledge he cites (Dalton's papers? Crawford? the experiments of Dalton on the heat of compression, `ch09/ch09-essays.md` section 2.6; Biot? Laplace? the "feu" of the experiment of the syringe), the apparatus **drawn as the page describes it** (the vessels, their sizes, the thermometers, the stopcock, the air pump; if a plate is printed, name the plate and the leaf), the procedure, **each experiment as a row** (the gas, the starting pressure, the final pressure, the fall of temperature in the full vessel, the rise in the empty one, the sizes of the vessels, the sensitivity of the thermometer), the result, and the general statement. **Recompute each sum and each ratio** (script `gl1807.py`: for each experiment the sum of the fall and the rise, with `FLAG` where the print says "equal" and the numbers differ by more than the precision of the thermometer that the print states, or more than 1 per cent of the larger where none is stated);
+   - **the title says "considérations sur leur capacité pour le calorique"**: copy every sentence in which he draws a statement on the capacity of the gases from the experiment (words: "capacité", "chaleur spécifique", "calorique", "chaleur"), with the page; **whether he says the heat of compression is proportional to the change of volume** (Biot's premise, 1802) and **whether he says anything on sound or on Laplace's remark** (write "none printed" if so); and what he says of the density of the gas and of the "changement de densité" in relation to heat (the coefficient 0.375 "en 1807", `ch09/ch09-lives.md` row G14: **test whether this paper prints it and on which page**);
+   - **the names** (Dalton, Biot, Laplace, Berthollet, Humboldt, Charles, Crawford, Lavoisier, Delaroche and Bérard, Clément and Desormes) with page and class; the words "vide" and "expérience de M. Dalton"; **whether the memoir is the source of the usual statement "a gas expanding into a vacuum does not change its temperature" (priority story 6): quote the sentence that comes closest, with the number and the sign of any net change**;
+   - **the usual story and its limit**: the experiment shows that the fall and the rise cancel, not that the temperature of an ideal gas is independent of its density; **write whether the print gives the sizes of the two vessels, and what the net change is if they are of different size**; date and uncertainty rule B.
+2. **Gay-Lussac, "Sur la capacité des gaz pour le calorique", Annales de chimie, tome 81 (1812), about pp. 98 to 108.** Items: **no IA item identified.** Routes (BRIEF-common.md "Access route"): the Wikimedia Commons PDFs "Annales de chimie, Tome 81, 1812.pdf" and "Annales de chimie, tome 81-82, 1812.pdf" (Gallica scans: **read as text sources; these are not images for the book**; download by the Commons API `imageinfo` URL with a plain client name, 5 seconds between calls; PyMuPDF renders a page; test the PDF index against the printed page), the IA search `identifier:(annalesdechimie*)` (test the volume number on the page), the Gallica text mode by the Exa fetch tool, and the Royal Society Catalogue of Scientific Papers vol. 2 (Gay-Lussac's list: one line, to test the head). Record, as in source 1: the head (volume, month, pages, title); the author line; whether it prints a reading date; the argument; every datum; the result; the names; "Delaroche and Bérard"; the first sentence that states that the heats of gases are compared "à volume égal" or "à poids égal" and the result. **If the volume is not found, mark "not found" with the places searched, and take the only content that a later source reports** (Laplace 1823, Delaroche and Bérard 1813's sequel, the Annales' "Table"): write each as type R or H.
+3. **Delaroche and Bérard, "Mémoire sur la détermination de la chaleur spécifique des différens gaz", Annales de chimie, tome 85 (1813), about pp. 72 to 110 and 113 to 182** (the pages by recollection: **test**; the title may differ: "Mémoire sur la détermination de la chaleur spécifique des différens gaz, par MM. F. Delaroche et J. E. Bérard"; **the prize memoir of the Institut's competition of 1812**). Items: Wikimedia Commons PDF "Annales de chimie, Tome 85, 1813.pdf" (Gallica scan; text source only), the IA Google scan `bub_gb_95Q5AAAAcAAJ` (a Munich copy of an Annales volume: S6a found no hit for "Delaroche" or "Bérard" in its OCR; test its tome number on the title page), the Journal de physique of 1813 (the same paper may be in the Journal de physique tome 76 or 77: **search**), and the Royal Society catalogue vol. 2. Read every page as an image. Record:
+   - **the head and the occasion**: the authors as printed (first names, titles), the volume, the months, the pages; the competition of the Institut (the prize question, the date announced, the date of the judgement, the commission: copy the paragraph; **the Institut announced the competition for 1812 and judged it in Sept. 1812 according to the avertissement of Clément and Desormes, `ch11-sound.md` source 4**: take each date from this print and write "differs" where the two differ); Laplace's name (a member of the commission? "rapport de M. Laplace"?);
+   - **the method** (the calorimeter by flow of a stream of gas through a worm into a water vessel: the apparatus word for word; the quantities measured; the corrections for the vessel, for the gas in the worm, for the water vapour; **the mathematics of the correction**: the formula for the specific heat from the rise of the water temperature, the weight of gas, the fall in temperature of the gas) and **every experiment as a table** (the gas, its pressure, the volume or weight that passed, the temperatures in and out, the rise of the water temperature, the specific heat found per weight and per volume, the reference gas: air); **recompute each specific heat from the rows that the print gives** (script `delaroche.py`; `FLAG` where the printed and computed values differ by more than the last digit);
+   - **the results as a table** (the gases: air, hydrogen, oxygen, nitrogen, carbonic acid, nitrous oxide, oxide of carbon, olefiant gas, water vapour; the specific heat per equal volume and per equal weight, relative to air = 1 and to water = 1; **the number 0.267 for air: find the sentence, say whether it is per weight, water = 1, at what pressure**; **the claims on the dependence of the specific heat of air on the pressure: "the heat at 1 and at 1.36 atmospheres: 1 and 1.24"** (Laplace's numbers): copy the table and the sentence that gives the two pressures; **the factor sqrt(36/24) of Laplace 1816 is the ratio of these: test how Laplace gets "36" and "24" from "1.36" and "1.24" or from other numbers: `ch11-sound.md` source 2 reads Laplace's page; write what the Delaroche and Bérard print gives and leave the use to that file**);
+   - **the second part** (the heat of compression and expansion: the experiment on the sudden compression of air by a piston; "chaleur dégagée par la compression"; **the number or the formula for the heat given out when the volume of air changes**; whether the paper links it to the speed of sound: **copy any sentence that mentions sound or "la propagation du son" or Laplace**; "none printed" is valid);
+   - **the statements of precision**: the author's statements on the error of the experiment, the repetition, the limit; "none printed" otherwise;
+   - **the names** (Crawford, Lavoisier and Laplace, Dalton, Gay-Lussac, Clément and Desormes, Black, Irvine, Leslie, Berthollet) with page, class and what is said; **Does the paper name Gay-Lussac 1807 or 1812 (class)?** The usual story: this paper won the prize of the Institut in 1812 and was printed 1813; Clément and Desormes were not crowned (`ch11-sound.md` source 4); **test each statement at this print and at the Institut's report if found (Delambre, "Analyse des travaux de la classe des sciences mathématiques et physiques de l'Institut", 1812: name the volume; "not found" is valid).**
+4. **The tests of the usual stories** (one block each: the story, the first document that tells it, the page, the verdict): (a) "Gay-Lussac proved in 1807 that a gas that expands into a vacuum does not change its temperature" (source 1: the exact statement and the limits; Joule 1845 is chapter 15: date only); (b) "Delaroche and Bérard measured the specific heat of air as 0.267 per weight (water = 1)" (source 3: the page; **Regnault 1853 gives 0.2375: chapter 14, date only; do not search**); (c) "Delaroche and Bérard found that the heat of air depends on the pressure: 1 at one atmosphere, 1.24 at 1.36" (source 3: the table; the unit); (d) "Delaroche and Bérard won the prize of the Institut" (the print and the report); (e) "the two prizes of the Institut of 1812 were a contest on the specific heats of gases: the question's text" (the question as printed; the date and the place); (f) "Gay-Lussac's paper of 1812 contradicted or confirmed Delaroche and Bérard" (source 2); (g) "Laplace used Delaroche and Bérard's values to correct Newton (1816) and Clément and Desormes's ratio later (1823)" (the dates of use are in `ch11-sound.md`; here: the print that Laplace cites).
+5. **Crawford, Lavoisier and Laplace on the heat of air** (reuse only: `ch07/ch07-inputs.md` sections 2 and 3, 4.4; `ch07/ch07-heats.md`). Write a one-line pointer per item in your report; **do not open them again**. Compare each printed specific heat of air of 1779 to 1789 with the Delaroche and Bérard value in one table (value, unit as printed, source row), the comparison without a conversion that the sources do not give.
+6. **Later statements on the 1807 experiment** (only if cheap, in the volumes that you open for sources 1 to 3): Laplace's use of the expansion experiment in the sound chapter (`ch11-sound.md`), the Annales' "Table" for Gay-Lussac. "Not reached" is valid.
+
+## Extra items for your report
+
+- **One table** of each datum of Gay-Lussac 1807: gas, vessel sizes, initial pressure, fall and rise (as printed), sum, page.
+- **One table** of Delaroche and Bérard's specific heats: gas, per volume, per weight, reference, pressure, page; and a second table of the experiments with the recomputed values.
+- **One table of the three measures of the heat of gases** side by side (Gay-Lussac 1807; Gay-Lussac 1812; Delaroche and Bérard 1813), the quantity measured, the apparatus, the number, the stated uncertainty.
+- **Dates:** the date of reading of Gay-Lussac 1807 (weekday), the printing of Arcueil tome 1 (the preface's date: 9 July 1807, a Thursday), the number of the Annales of 1812 and 1813 (month), the competition (the dates in the print), the Institut's judgement.
+- **Episode proposals** (BRIEF-paper.md section 8): one to three, each from acts that a document gives: the reading of 15 Sept. 1806 and the print at Arcueil; the competition of 1812 and the prize memoir of 1813.
+
+
+### TASK-sound.md
+
+# Task of agent `ch11-s6b-sound` (chapter 11) (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch11/ch11-sound.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch11/sound/`
+Script folder: `~/Downloads/my_history_book/code/ch11/step6-checks/sound/`
+Prefix of your ledger rows: `S11-` (example: `L-S11-1`).
+
+**Write the report in parts as you go** (BRIEF-common.md rule 8): one part after each numbered source. `STATUS: PARTIAL` on line 1 until the end. **Final message: under 300 words.**
+
+Your sources are the speed of sound itself: Newton's formula, Laplace's theorem of 1816 and its derivation in book XII of the Mécanique céleste (1823), the measurement of the ratio of the specific heats by Clément and Desormes (printed 1819), and the observed speeds that Laplace compares with. They carry the main result 1 and main result 2 of the chapter. **Do not read:** the caloric theory of 1821 to 1822, Biot 1802, Poisson 1808 and 1823 (task `theory`: for the pages of Poisson 1823 that Laplace cites, write "see `ch11-theory.md`"); Delaroche and Bérard 1813, Gay-Lussac 1807 and 1812 (task `heats`: take their numbers from `ch11-heats.md` when line 1 is `STATUS: COMPLETE` or when the item is in it, else take only the number that Laplace's print gives and say so); Dulong 1829 (chapter 12); Carnot (chapter 13).
+
+**Work in this order and save the report after each source:** 1, 2, 3, 4, then 5 to 7. Write `STATUS: COMPLETE` only when sources 1 to 4 are done (or marked "not found" with the search that you made) and 5 to 7 are done or marked "not reached, with the reason".
+
+## Step 5 rows to test (text in `EVIDENCE.md` lines 4740 to 4743 and 4748 to 4751; a usual statement to test at the page)
+
+- `A:Laplace:P2.R1` (P2, "Sur la vitesse du son dans l'air et dans l'eau", Annales de chimie et de physique, tome 3 (1816), pp. 238 to 241; "read 23 Dec. 1816"; step 5 compared pp. 239 and 240 with the page image, leaves 243 and 244 of IA `s3id13207680`, `EVIDENCE.md` lines 4929 and 4931): the theorem. The usual statement: the true speed of sound is Newton's speed multiplied by the square root of the ratio of the specific heat of air at constant pressure to its specific heat at constant volume; the paper gives it with no proof. Test the words of the print, the premise "the heat stays the same between two near particles" (line 4741), the form of the factor, and what the page says of the difference between Newton's speed and the observed speed.
+- `A:Laplace:P2.R2` (same paper, p. 240): the number. The usual statement: with Delaroche and Bérard's heats 1 and 1.24 at the pressures 1 and 1.36 atmosphere the factor is sqrt(36/24) = sqrt(3/2); Newton's value is 282.42 m at 6 degrees; times the factor gives 345.35 m; the French academicians observed 337.18 m. **Flag (BRIEF-common.md decision 10): 282.42 x sqrt(3/2) = 345.89 m, not 345.35 m. Test each of the three numbers and the factor on the image of p. 240.**
+- `A:Laplace:P2.R3` (same paper, p. 241): sound in water. The usual statement: Laplace corrects Newton's formula for water with the factor sqrt(3)?, and finds 1525.8 m/s for rain water and 1620.9 m/s for sea water (Canton's data on compression). Test the numbers, the data (what is compressed, by how much), the unit and Canton's citation.
+- `A:Laplace:P4.R1` (P4, Traité de mécanique céleste, tome 5, livre XII, 1823; step 5 saw the leaves of the item `CHEPFL_LIPR_AXB42_5`, pp. 89, 96, 97, 101, 115, 117, 126): the history in Laplace's words. The usual statement: Laplace says that he "remarked first" (p. 96), that Poisson developed the remark, that Clément and Desormes "were the first" to measure the ratio and that Gay-Lussac and Welter did it again with a more exact method (p. 97). Test each sentence, word for word.
+- `A:Laplace:P4.R2` (same, pp. 101 to 126): the printed derivation and the numbers: 1,354 (Clément and Desormes: air at 752.69 mm and 12.5 degrees), 1,37244 (one experiment of Gay-Lussac and Welter, p. 126), 1,3748 (all their experiments; about p. 129 by the S6a OCR: to test), 335.144 m at 15.9 degrees, "7.5 m above the theory" with 1,354. **Flags in BRIEF-common.md decision 10: 1,3750 against 1,3748; the printing (1823 sheets against the tome of 1825).**
+- `A:Laplace:P4.R3` (same): the laws named: "la loi de Mariote" and "la loi de MM. Dalton et Gay-Lussac". Test the words, the pages and what each law states in Laplace's print.
+
+## Sources
+
+1. **Newton, Philosophiae naturalis principia mathematica, Book II, section VIII ("De motu per fluida propagato"), propositions 47 to 50 and the scholium** (first edition 1687; second edition 1713; third edition 1726; Motte's translation 1729). Items: BRIEF-common.md "Access route" (Newton). **Test the ids and open the pages as images.** Record, for the edition that you open (open the 1687 and the 1726 if both are cheap; name the one you use for each quote): the proposition that gives the speed of the pulses in a medium ("Prop. L"? test), the words of the rule (the speed is as the square root of the elastic force divided by the density: **copy it word for word and give the equation in the print's form**), the numerical result for air ("979 feet per second" in recollection: test), the correction that Newton adds for the "crassitude" of the particles and for the vapours (the figure "1142 feet": test) and the sentence on the temperature or the heat, if any (BRIEF-common.md "Words": Newton states the premise "the force of the air proportional to its density", not the word "isothermal"). **Is "pulsus" the word? Which sentence says the formula needs the air to be at the same temperature? "none printed" is valid.** Class: Newton's statement is the premise that Laplace corrects.
+2. **Laplace, "Sur la vitesse du son dans l'air et dans l'eau", Annales de chimie et de physique, tome 3 (1816), pp. 238 to 241** (IA `s3id13207680`: leaf = page + 4, to be tested again on p. 238; the Commons PDF "Annales de chimie et de physique. Volume 3, 1816 (IA s3id13207680).pdf" is the same scan). Read all four pages as images. Record: the head (title; author line; "Lu à l'Institut ..." or any date: **find the 23 Dec. 1816 or write "not printed on these pages" and name the number of the volume where the date is** (the Annales of 1816 have monthly numbers: test December); the first sentence; the theorem in the print's words; every equation (none?); the numbers of p. 240 with the three tests of S6a flag 1 (the factor, Newton's value at 6 degrees, the product, the observed value 337.18 m; its source: the commission of 1738 or the Bureau des longitudes: **copy the sentence**); the water paragraph of p. 241 (the data of Canton: what the compression of water is per atmosphere and in what units; the factor; the two speeds 1525.8 and 1620.9 m/s in the print); every person named (Newton, Delaroche, Bérard, Canton, Poisson?, Biot?, Clément?: **page and class**); any statement on who first saw the effect of the heat of compression. **Recompute with Python: 282.42 x sqrt(3/2); sqrt(36/24); the water speeds from the data that the page gives (script `laplace1816.py`; prints `FLAG` where the print differs from the computed value).** Label each page IMG.
+3. **Laplace, Traité de mécanique céleste, tome 5, livre XII, chapter "De l'action des fluides élastiques ... de la vitesse du son" (name the head as printed) (1823 sheets; tome 5 title page "1825" or "1823": see flag).** Items: `bub_gb_QjEVAAAAQAAJ` (Google scan; the sheets of livre XII "AVRIL 1823"; test the leaf rule on a known page) and `CHEPFL_LIPR_AXB42_5` (the file `CHEPFL_LIPR_AXB42_05.pdf`; IA gave a 503 once on the text file: retry; use PyMuPDF for page images) and `dli.ernet.493093`. **Decide which print is first** (BRIEF-common.md decision 10) with the title page of each: copy the imprint, the year as printed, the avertissement. Then read the whole sound chapter as images (about pp. 89 to 130 in the print that step 5 used; test the numbers of the first and last page of the chapter). Record:
+   - the head of the book and of the chapter; the avertissement (the dates; "parts published separately");
+   - **the history in Laplace's words** (pp. 96 to 97): every sentence that names a person (Newton, Euler, Lagrange, Biot, Poisson, Clément, Desormes, Gay-Lussac, Welter, Delaroche, Bérard, Dalton, Berthollet, the "académiciens français", the Bureau des longitudes), word for word, with page and class. **Test priority story 1, 2, 5 and 8 of BRIEF-common.md here.**
+   - **the derivation**, rule A of BRIEF-paper: the premises, every equation as printed (the equations are numbered with letters in this book: copy the numbers), the differential equation of the motion of the air, the introduction of the heat of compression, the formula of the speed (the one with the square root of the ratio), and **the point where the specific heats enter**. Check each step with SymPy (script `laplace1823.py`; prints `FLAG` where a printed equation does not follow from the one before). Say which assumptions are stated and which are used and not stated (the temperature is the same at each point of a molecule; the compression is small; the heat does not pass between the layers during the time of a vibration: **copy the sentence or write "not stated"**).
+   - **the numbers**: Biot and Arago's density of air to mercury (the ratio), the heights of the barometer, the coefficient of expansion ("0.00375"? test: Gay-Lussac 1802, chapter 9: reuse), the temperature, the ratio 1,354 with its source (the sentence p. 97 and the one at p. 126), 1,3750 (p. 97) and 1,3748 (about p. 126), 1,37244 (one experiment), the computed speed 335.144 m at 15.9 degrees (what temperature is the speed for?), the observed speeds (the commission of 1738: 337.18 m? the Bureau des longitudes of 1822: the sentence): **recompute each with exact fractions and SymPy (script `laplace1823-numbers.py`)** and print the difference between the printed and the computed value; `FLAG` where more than the last digit printed.
+   - **the sound in other gases and in liquids**: whether Laplace extends the formula to other gases (carbonic acid, hydrogen) or to water and what he says of the specific heats of those gases; note only; do not derive.
+   - **the words** (rule E of BRIEF-paper): every use of "chaleur spécifique", "capacité pour le calorique", "rapport des deux chaleurs spécifiques", "loi de Mariote", "loi de MM. Dalton et Gay-Lussac", "théorème", "formule newtonienne", "calorique", "fluide élastique".
+   - **Poisson**: the exact sentence, the page, and the citation of Poisson's memoir (the Journal de l'École polytechnique, which cahier; a date?); **the sentence "citées dans la Mécanique céleste" of Poisson 1823 is in task `theory`**.
+4. **Clément and Desormes, "Détermination expérimentale du zéro absolu de la chaleur et du calorique spécifique des gaz", Journal de physique, de chimie, d'histoire naturelle et des arts, tome 89 (1819), "NOVEMBRE an 1819", the first part from p. 321 and the second part from p. 428** (IA `journaldephysiqt89`; the S6a OCR is in `s/ch11/s6a/journaldephysiqt89_djvu.txt`, about offsets 762,917 and 1,015,874; leaf rule: test on p. 321). Read all pages as images. Record:
+   - **the head** (title; the authors as printed, in the order printed: **Desormes first**; their titles "Manufacturiers"), the avertissement (the competition of the Institut of September 1812, the prize, the report; **copy the paragraph word for word**: who won, what the report said, why the authors print in 1819; **which memoir was crowned: Delaroche and Bérard's?** The sentence is the document), the table of contents;
+   - **the method**: the apparatus (the large flask: the size, the stopcock, the manometer of water or mercury), the two pressures, the steps of the experiment (air a little compressed or rarefied, the stopcock opened for an instant, the air heated or cooled by the sudden expansion, the pressure after it returns to the temperature of the room); **the formula of the ratio from the two pressure differences** (the one that Laplace uses at p. 97: copy it as printed and **check it with SymPy: the ratio as the quotient of the logarithms or as the quotient of the heights?**: script `clement.py`);
+   - **every experiment as a table**, every row as printed (the pressure of the air, the readings, the ratio found), the mean, the number of experiments, the conditions (the temperature of the room, the dryness, the barometric height); **recompute the ratio for each row with Python (exact fractions) and print `FLAG` where it differs from the print**; the printed result 1.354? (Laplace's number) or another (e.g. 1.3?): **say what the 1819 print gives and say whether it equals Laplace's "1,354" with the page of each**;
+   - **the second part (p. 428 and after)**: what the "zéro absolu" is (the number: "-267 degrees" or similar: copy it word for word and give its page; **chapter 13 owns the discussion of the absolute zero; chapter 11 records the number and the method only**), the specific heats of other gases;
+   - **the names** (Laplace, Gay-Lussac, Welter, Delaroche, Bérard, Dulong, Dalton, Berthollet, the Institut commission) with page and class;
+   - **the date of the measurement** (1812?) against the date of the print (1819): every sentence that states a year. Is the printed number the number that Laplace uses in 1816? (He prints "1 and 1.24" from Delaroche and Bérard in 1816; the Clément-Desormes number 1,354 first appears in print in Laplace's book of 1823 in what S6a read: **test whether it appears in an earlier print: the Annales of 1818 to 1822, Biot's Traité of 1816, Poisson 1823**).
+5. **The speed of sound as measured** (optional but wanted): (a) the commission of the Académie in 1738 (memoir by Cassini de Thury, Maraldi and La Caille in the Mémoires de l'Académie des sciences for 1738, printed 1740: IA `histoiredelacad02alemgoog`, `histoiredelacad13acad`, `histoiredelacad00bovigoog`; test which holds the year 1738): the number as printed (toises per second; the temperature), the method (cannon at Montlhéry and Montmartre), the date; the page that Laplace cites; (b) the experiments of the Bureau des longitudes of 21 and 22 June 1822 (the Annales de chimie et de physique, tome 20 (1822): IA `s3id13207880`, about OCR offsets 329,000 to 345,000: **test who made the experiments, on which days, what speed at 0 degrees; read the page images**; the usual statement of the members is in BRIEF-common.md decision 10). For each: the number, the unit, the conversion given by the source (none from memory), and the page. "Not found" is valid.
+6. **Gay-Lussac and Welter: any print by either man.** Search the Annales de chimie et de physique of 1816 to 1823, the Connaissance des tems for 1825, and the Bulletin des sciences, with the OCR of `s3id13207900`, `s3id13207910`, `s3id13207920` and the index volume `s3id13207990`, for "Welter" and for "rapport des chaleurs" and "chaleur spécifique des gaz". The question: **is there a print in which Gay-Lussac or Welter gives the ratio 1,3748, 1,3750 or 1,37244, and the method?** (Laplace p. 126 says that they "sent" one experiment: copy his sentence). Also record **what the print says of Welter** (first name, title, post): the OCR hits only; the life is in task `lives`. "Not found" is valid.
+7. **The tests of the usual stories** (one block each: the story, the first document that tells it, the page, the verdict): (a) "Newton's formula is isothermal and Laplace's is adiabatic" (words and premises: sources 1 to 3); (b) "Laplace gave the theorem in 1816 and the proof in 1823" (the dates of printing; what the 1816 note says it will do; **does the proof appear earlier, in 1821 to 1822 (`ch11-theory.md`)?**); (c) "the correction is 18 per cent" or "the result is about 20 per cent above Newton" (the factor sqrt(1.4)=1.18 is a modern number: **the print's factor and its percentage, computed**); (d) "the measured speed (337 m/s) agrees with Laplace's 345 or 335" (the numbers of the print: 345.35 or 345.89 against 337.18 in 1816; 335.144 against the observed value in 1823: which observed value? **compute each difference in metres and per cent**); (e) "Clément and Desormes measured the ratio first, in 1812" (the avertissement); (f) "Laplace's 1823 value 1,3748 is Gay-Lussac and Welter's" (p. 129: the sentence; is the number a mean, or the result of the "ensemble"?).
+
+## Extra items for your report
+
+- **One table** of the speeds of sound as printed (Newton's 979 feet; the académie 1738; Laplace 1816's two numbers; Laplace 1823's 335.144; the Bureau des longitudes 1822): value, unit as printed, temperature, source and page, **a conversion to m/s only where the source gives the conversion, or with a computed line marked "agent's conversion" and its factor with source**.
+- **One table** of the ratio of the specific heats as printed (Delaroche and Bérard 1816 factor; Clément and Desormes 1,354; Gay-Lussac and Welter 1,37244, 1,3748, 1,3750): value, who, year of the measurement, year of the print, page.
+- **The chain of main result 1** (BRIEF-paper.md section 5): from Newton's premise to the factor, with each page and each gap; and **the chain of main result 2**: from the two pressure readings to the ratio and to the speed.
+- **Dates**: the date of the reading of Laplace 1816 (printed? weekday by Python), the date of the sheets of 1823, the date of the Journal de physique number of Nov. 1819, the date of the competition of Sept. 1812 (weekday).
+- **Episode proposals** (BRIEF-paper.md section 8): one to three, each from acts that a document gives: the measurement of 1738 against Newton's value; the competition of 1812 and the print of 1819; the note of 1816 and the book of 1823.
+
+
+### TASK-theory.md
+
+# Task of agent `ch11-s6b-theory` (chapter 11) (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch11/ch11-theory.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch11/theory/`
+Script folder: `~/Downloads/my_history_book/code/ch11/step6-checks/theory/`
+Prefix of your ledger rows: `T11-` (example: `L-T11-1`).
+
+**Write the report in parts as you go** (BRIEF-common.md rule 8): one part after each numbered source. `STATUS: PARTIAL` on line 1 until the end. **Final message: under 300 words.**
+
+Your sources are the theory around the theorem: Laplace's caloric theory of gases (1821 to 1822), Biot's paper of 1802 and his Traité of 1816, Poisson's papers of 1808 and 1823, and (optional) the equations of Lagrange and Euler (1759 to 1760) that give Newton's value. They carry the step 5 row `A:Laplace:P3.R1` and the chapter entry's lines "Poisson's development" and "Laplace's caloric theory of gases 1821". **Do not read:** Laplace 1816 and the sound chapter of book XII (task `sound`: for each page of them that you need, write "see `ch11-sound.md`"); the heats of gases (task `heats`); Clément and Desormes (task `sound`); Dulong 1829 (chapter 12); Carnot (chapter 13); Fourier's theory of heat (chapter 14: if a text names Fourier, give the name and the page only).
+
+**Work in this order and save the report after each source:** 1, 2, 3, 4, then 5 to 7. Write `STATUS: COMPLETE` only when sources 1 to 4 are done (or marked "not found" with the search that you made) and 5 to 7 are done or marked "not reached, with the reason".
+
+## Step 5 row to test (text in `EVIDENCE.md` lines 4745 to 4746; a usual statement to test at the page)
+
+- `A:Laplace:P3.R1` (P3, 1821 to 1822: three papers named by step 5 from a list, **no scan opened, label R**: "Sur l'attraction des sphères, et sur la répulsion des fluides élastiques", Connaissance des tems pour 1824 (printed 1821) and Annales de chimie et de physique, tome 18 (1821); "Développement de la théorie des fluides élastiques, et application de cette théorie à la vitesse du son", Connaissance des tems pour 1825 (printed 1822); "Sur la vitesse du son", Annales, tome 20 (1822)): "the caloric theory of gases: Laplace derives Boyle's (Mariotte's) law, 'the law of Dalton and Gay-Lussac' and the sound formula from the hypothesis that the molecules of a gas are repelled by the caloric that surrounds them." Class: model of the time with a derivation. Test: the titles and the volumes of each paper (**the table of the Annales and the OCR of `s3id13207860` (tome 18) and `s3id13207880` (tome 20) did not print the title "répulsion des fluides" in S6a's search: find the real titles, which may differ**), the hypothesis in words, the pressure formula, the connection with the heat (the temperature as the quantity of caloric), the law of the specific heat of a gas (does the paper state that the heat at constant pressure exceeds that at constant volume by a fixed factor?), the sound formula and its numbers, and **whether the paper is where the ratio of the specific heats is shown to be independent of the pressure and the temperature**.
+
+## Sources
+
+1. **Laplace, 1821 to 1822: the caloric theory of gases.** Items: Annales de chimie et de physique, tome 18 (1821; IA `s3id13207860`), tome 20 (1822; IA `s3id13207880`; the sound experiments of the Bureau des longitudes at about OCR offsets 329,000 to 345,000: that page is read by task `sound`, source 5), tome 19 (IA `s3id13207870`), the index of the Annales (IA `s3id13207990`; Commons "Annales de chimie et de physique, Index, t. 1-30, 1816-1825.pdf": Gallica scan, text only), the Connaissance des tems for 1824 and 1825 (S6a found no IA item: search Google Books items and the Oeuvres complètes, tome 13 or 14, IA `uvrescompltesde13fragoog`, `uvrescompltesde14fragoog`: **reprints of 1878: type H for the editors' notes; say so each time**). **Search the OCR of tomes 18 to 20 for "Laplace", "fluides élastiques", "répulsion", "calorique", "vitesse du son", and read each hit as an image.** Record: the exact titles, the volumes and pages of the three papers or the abstracts (the Annales print "Extrait" and "Note" of papers of the Connaissance des tems: copy the heads), **the hypothesis in words, the equations as printed and their numbers**, the chain from the hypothesis to the pressure law, to "the law of Dalton and Gay-Lussac" (what Laplace says it is: the equal expansion of all gases?), to the specific heat at constant volume and at constant pressure, and to the sound formula; **check each step with SymPy where the premises are printed (script `laplace1821.py`; `FLAG` where a step does not follow)**; the citations (Newton, Poisson, Biot, Gay-Lussac, Welter, Clément, Desormes, Delaroche, Bérard, Dalton, Berthollet) with page and class; **the date of reading at the Institut or the Bureau des longitudes if printed**; the numbers (ratio 1,3748 or other; speed of sound). If the full text of the Connaissance des tems papers is not reachable, record only what the Annales print and say what is missing. The question of the chapter: **does the 1821 to 1822 theory prove the theorem of 1816 (priority story 9)? List what it derives and what it assumes (the hypothesis of repulsion by caloric: a model of the time; the book will show it as the author's model, not as a result).** Label each page IMG, OCR, REC.
+2. **Biot, "Sur la théorie du son", Journal de physique, de chimie, d'histoire naturelle et des arts, tome 55 (Messidor an X = 20 June to 19 July 1802), printed at p. 173 or 179 to about p. 190** (IA `journaldephysiqu55pari`; OCR in `s/ch11/s6a/journaldephysiqu55pari_djvu.txt`, the paper at about offsets 393,000 to 435,000; **the two tables of contents differ on the first page: 173 against 179: settle it on the page image**; test the leaf rule on a page with a printed number). Read every page as an image. Record: the head (the title as printed, the author as printed: "Biot", "le cit. Biot", the titles; the date of reading at the Institut or the Société philomathique if printed; the Republican date and the Gregorian date computed with `calendar11.py` (BRIEF-common.md decision 7)); the argument in numbered steps (rule A of BRIEF-paper): the premises (the law of Mariotte; the elasticity of the air; **the heat released by the change of volume "regardé comme proportionnel à ces changemens"**: copy the page), every equation as printed, **the formula of the speed and the "coefficient de cette proportionnalité"**, the determination of the coefficient "d'après les expériences faites sur la propagation du son" (**which experiments: the speeds measured by whom?**), and the result (the number, the factor against Newton's value). **Whether the print names Laplace or La Place, or Newton, Lagrange, Euler, Lambert, Dalton, Gay-Lussac, Crawford: each name with page and class. S6a found no "Laplace" in the OCR of the paper's pages: test on the images.** Say whether the paper states the **effect of the heat on the speed as a new idea** or as a correction that someone else suggested. **Check each equation with SymPy (script `biot1802.py`).** The label of each page: IMG or OCR.
+3. **Biot, Traité de physique expérimentale et mathématique (1816), tome 2, the chapter on sound** (IA `traitdephysiquee02biot`; the OCR has "vitesse du son" at offsets 28,863 to 34,666 and "Laplace" at 34,825, 48,419, 955,215; **a first printing of 1816: the title page says "Paris, Deterville, 1816"? test**). Read the pages that name the speed of sound and the heat of compression (about 8 to 12 pages) as images. Record: the head, the year; **how Biot states the correction in 1816** (words; "M. Laplace a remarqué le premier"? or his own claim: **copy the sentences; priority story 2**); the formula; the numbers (the ratio, the speed, the observed value); the citation of his own paper of 1802 (page and volume as printed); the citation of Laplace, of Poisson, of Delaroche and Bérard. The dates matter: Biot's Traité (1816) is printed in the same year as Laplace's note (23 Dec. 1816): **compare the order**. If the Traité states that Laplace gave him the idea, copy it with the page. Label each page.
+4. **Poisson, "Mémoire sur la théorie du son", Journal de l'École polytechnique, 14e cahier (tome 7), 1808, about pp. 319 to 392** (IA `journaldelcolep00fragoog`; the OCR has "théorie du son" 9 hits and "CAHIER" 46 hits: **find the cahier, the pages and the year on the title pages; the cahier number is not tested by S6a**; the S6a OCR is in `s/ch11/s6a/journaldelcolep00fragoog_djvu.txt`). The paper is long: read the introduction, the equations (the equation of the motion of the air with the heat term, the speed formula) and the conclusion as page images; the intermediate pages by OCR with their label. Record: the head and the date (the presentation date "présenté à la Classe le ..." if printed; the date of the cahier), **what Poisson says he does** (the first paragraph: copy it), **whether he mentions the heat of compression or the change of temperature in the sound wave** (**Laplace says in 1823 that Poisson "a développé ma remarque": test whether the paper of 1808 contains the heat term, the factor, or only the exact solution for Newton's law of pressure**), his formula and numbers, every name (Laplace, Biot, Lagrange, Euler, Newton, Lambert, Gay-Lussac) with page and class. Check the main equations with SymPy (script `poisson1808.py`). **Priority story 8 verdict.**
+5. **Poisson, "Sur la vitesse du son", Annales de chimie et de physique, tome 23 (1823), the first article from about p. 5 to 16** (IA `s3id13207910`; the OCR has 16 hits for "Poisson"; the first line of the S6a reading: Poisson cites "les expériences de MM. Gay-Lussac et Welter, citées dans la Mécanique céleste" with "k = 1,3750"; **test the whole sentence, the page and what k is**). Read every page as an image. Record: the head (month, page, title as printed, the author), the argument (the equation of the motion, the introduction of the heat, the formula with k, the numbers), the data (what are the "expériences": the ratio 1,3750 from p. 97 of Laplace; the speed observed in 1822: **by whom**), the names, the first sentence (does it say "Laplace a fait remarquer"?), **the printed date of reading**, and **how the formula agrees with Laplace's formula in 1816 (same factor?)**. **Check each equation with SymPy (script `poisson1823.py`). Priority story 8 and 9: Poisson 1823 against Laplace 1823: which print is first, which cites the other? Dates by the numbers of the Annales (month) and the sheets of the Mécanique céleste (`ch11-sound.md` source 3: take the sheet date from there when `STATUS: COMPLETE`, else write "see `ch11-sound.md`").**
+6. **Lagrange 1760 and Euler 1759 to 1760 (optional)**: Lagrange, "Recherches sur la nature et la propagation du son", Miscellanea Taurinensia tome 1 (Turin 1759; printed 1762?), in Oeuvres de Lagrange tome 1 (1867; IA `uvresdelagrange01lagr`: **test the id**; a reprint: type H for the editor); Euler, "De la propagation du son", Mémoires de l'Académie de Berlin 1759 (printed 1766?), "Sur la propagation du son" (1759): name each print and its year. Record only: the equation of the motion of air with Boyle's law, the speed formula, the value that results (Newton's), and the sentence in which each says that Newton's derivation was not rigorous. "Not reached" is valid.
+7. **The tests of the usual stories** (one block each: the story, the first document that tells it, the page, the verdict): (a) "Laplace gave the remark to Biot in 1802" (source 2: does Biot name Laplace? source 3: how Biot tells it in 1816; Laplace 1816 and 1823 are in `ch11-sound.md`); (b) "Biot published the heat correction first" (the dates of printing in the order: Biot 1802; Poisson 1808; Biot 1816; Laplace 1816; Laplace 1821 to 1822; Poisson 1823; Laplace 1823); (c) "Poisson's paper of 1808 contains Laplace's factor" (source 4); (d) "Poisson's paper of 1823 is the proof that Laplace's hypothesis is not needed" (source 5: **what Poisson assumes about the heat**); (e) "Laplace's caloric theory derives the sound formula from first principles" (source 1); (f) "the factor is sqrt(c_p/c_v), written as c_p over c_v by Laplace" (the symbols and words in each print; **the print's symbol, not a later one**).
+
+## Extra items for your report
+
+- **One timeline table** of the prints on the speed of sound with the heat correction: Newton 1687, 1713, 1726; Lagrange and Euler 1759 to 1760; Biot 1802 (month); Poisson 1808 (cahier, year); Biot 1816; Laplace 1816 (23 Dec. in the entry); Laplace 1821 to 1822; Poisson 1823 (month); Laplace 1823. Each with the page of the first statement of the heat correction, the formula, and the person named as predecessor.
+- **One table** of each equation that the chapter will prove (the equation of motion; the elasticity; the heat of compression; the speed formula): symbol by symbol as printed in each author, with page.
+- **Dates**: the Republican dates of 1802 with the Gregorian dates by `calendar11.py` (print PASS), the reading and print dates of Poisson 1808 and 1823, the Annales' month for each paper, weekdays by Python.
+- **Episode proposals** (BRIEF-paper.md section 8): one to three, each from acts that a document gives: Biot's paper of 1802 and its premise; the paper of 1808 and the remark that Laplace credits to himself; the papers of 1821 to 1823 and the book.
+
+
+### TASK-lives.md
+
+# Task of agent `ch11-s6b-lives` (chapter 11) (read BRIEF-common.md first; BRIEF-paper.md is not for you)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch11/ch11-lives.md`
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch11/lives/`
+Script folder: `~/Downloads/my_history_book/code/ch11/step6-checks/lives/`
+Prefix of your ledger rows: `V11-` (example: `L-V11-1`).
+
+**Write the report in parts as you go** (BRIEF-common.md rule 8): one part after each numbered work step below, and one part after each 15 rows of a life sheet. `STATUS: PARTIAL` on line 1 until the end. **Final message: under 300 words.**
+
+## Task
+
+Make the **life sheets** of the persons below, the **chapter timeline** of 1738 to 1827, the **tie events**, and a **list of public-domain images**. Three other agents read the technical texts (`ch11-s6b-sound`: Newton, Laplace 1816 and 1823, Clément and Desormes 1819; `ch11-s6b-heats`: Gay-Lussac 1807 and 1812, Delaroche and Bérard 1813; `ch11-s6b-theory`: Laplace 1821 to 1822, Biot, Poisson, Lagrange and Euler). Do not read those texts for their science. You may read prefaces, lives, minutes, letters and the heads of papers. You may open one page of a technical text to take a quote that a tie needs.
+
+**Chapters 3 to 10 already made the lives and ties listed in BRIEF-common.md ("Already searched"). Do not make them again and do not search again what they recorded or did not find. Make only the new events.** Where this file says "reuse", write one line "reused from `chNN-lives.md` section N or row X" and go on. **Poisson, Biot (his own life), Delaroche, Bérard, Desormes, Clément (before 1819) and Welter were not searched by any earlier chapter.** No person has chapter 11 as home chapter: Laplace (home 7) and Gay-Lussac (home 9) are core persons of the chapter whose lives are done up to a point and are **completed here**.
+
+## Step 5 rows to test
+
+None. The nine result ids of the chapter are in the three paper tasks (`TASK-sound.md`, `TASK-heats.md`, `TASK-theory.md`). The step 5 events of Laplace that this task tests are in `EVIDENCE.md` lines 4734 to 4737 (P1) and 4831; the map lines are in BRIEF-common.md.
+
+## The persons
+
+- **Pierre-Simon Laplace (1749 to 1827). Core. HOME CHAPTER 7: the life to 1795 is made (reuse `ch07/ch07-lives.md` Part 3, rows and marks at lines 155 to 184, and lines 96 to 132 for Lavoisier). PART 3 IS INCOMPLETE ("Not reached in part 3", line 182): write the rows from 1795 to 1827 here and do not reuse them by reference.** Usual outline, **each item a usual statement to test at a document**: the Écoles normales, 1795 (the lectures on mathematics: the date and the place); the Bureau des longitudes (founded 25 June 1795: test; his post); the Institut national (1795: the section of mathematics; president?); the Exposition du système du monde (1796); the Mécanique céleste, tomes 1 and 2 (1799), 3 (1802), 4 (1805), 5 (1823 to 1825: `ch11-sound.md` source 3 reads the print); Napoleon and the Ministry of the Interior (six weeks, Nov.-Dec. 1799: test; the story of Napoleon's remark on God in the Mécanique céleste is a usual story: type R only); the Senate (1799), chancellor of the Senate (1803), Count of the Empire (1806), the vote of the Senate against Napoleon (1814), the Restoration, the Chamber of Peers (1814 or 1815: test), the title of Marquis (1817: test), the Académie française (1816: test); the Société d'Arcueil (1807: reuse the three lists, BRIEF-common.md row 6) and the house at Arcueil (**when he bought or lived at Arcueil: find a document: the "ancien château Colbert" of the Commons caption is a later caption; test**); the Théorie analytique des probabilités (1812); the Bureau des longitudes experiments on the speed of sound of June 1822 (date only; `ch11-sound.md` reads the print); the death: Paris, 5 Mar. 1827 (Monday: BRIEF-common.md flag L1: **the age "78e année" of Fourier's éloge fits 5 Mar. 1827; Fourier prints "5 mai 1827" in the leaf that `ch07-lives.md` read: find a document of the time for the date: the Moniteur, the Académie's minutes, the funeral announcement of 7 Mar.? Poisson spoke at the funeral: test**), the funeral, the burial at Père-Lachaise and the later transfer to Saint-Julien-de-Mailloc (Calvados; **test: 1888 in recollection**). **Four marks (rewritten where the earlier sheet is silent):** whole life; setback (the loss of a place? the 1814 vote? the Académie française election? **a document**); change (the view of heat: the caloric fluid of 1783, the caloric theory of 1821: reuse `ch07/ch07-memoir.md` B.4, B.6, B.8; the new document of the change: `ch11-theory.md` if `STATUS: COMPLETE`, else "see `ch11-theory.md`"); stakes (the Bureau, the Senate, the title: from a document). Sources: Fourier's "Éloge historique de M. le marquis de Laplace" (read 15 June 1829, a Monday; the IA item is in `ch07-lives.md`: reuse), Poisson's funeral speech, the Mémoires of the Académie, the Moniteur (Gallica), Arago's "Notices biographiques", Cuvier's éloge of Berthollet (for Arcueil), Biot's "Essai sur l'histoire générale des sciences" (1803?) and Biot in the Biographie universelle (**type R by a pupil**), Bigourdan's articles on the Bureau des longitudes (type H), the Dictionary of Scientific Biography (SEC), Wikipedia (SEC). **Gillispie's "Pierre-Simon Laplace, 1749 to 1827" (1997) is closed: record "closed".**
+- **Siméon-Denis Poisson (1781 to 1840). Supporting. A life sheet of 10 to 18 dated events.** Usual outline: born at Pithiviers (Loiret), 21 June 1781 (a Thursday); his father (a soldier turned local official: test); the apprenticeship (surgeon's apprentice at Fontainebleau? test); the École polytechnique 1798 (student of Lagrange and Laplace); the remarks of Lagrange and Laplace on his first memoir of 1799 (test: the Procès-verbaux or Fourier's éloge); répétiteur 1800, professor 1806 (successor to Fourier); the Académie des sciences 1812 (test); the Bureau des longitudes 1823 (test); the Faculté des sciences (1809); the memoir on the speed of sound 1808 (date only; task `theory` reads it) and 1823 (date only); the baron (1821: test); the peerage (1837: test); his friendship with Laplace (type R: **find a document: Arago's éloge of Poisson, 1850? Laplace's letters? a joint act**); the death at Sceaux (near Paris), 25 Apr. 1840 (a Saturday). Sources: Arago, "Éloge historique de Siméon-Denis Poisson" (read 1850; Arago's Oeuvres tome 2; type R), Dupin's notices, the Académie's Comptes rendus 1840, Wikipedia (SEC), the École polytechnique's "Registre" (the page, if on line: a document), "Poisson" in the DSB (SEC).
+- **Jean-Baptiste Biot (1774 to 1862). Supporting. A life sheet of 10 to 18 dated events.** Reuse G8 (the balloon with Gay-Lussac, 24 Aug. 1804) and E27 (`ch09-lives.md`). New: born at Paris, 21 Apr. 1774 (a Thursday); the artillery (test); the École polytechnique (1794; test); professor at the École centrale of Beauvais (1797), at the Collège de France (1800: chair of mathematical physics); the Institut (1803: test); the Bureau des longitudes (1806: test); the arc of the meridian with Arago in Spain (1806 to 1808: date only; chapter 12 owns Arago); the Faculté des sciences (1809); the Traité de physique (1816: date only; task `theory` reads it); **Biot and Laplace: the usual story that Biot was Laplace's protégé from the 1790s or 1800s: find one document (Biot's own Mélanges? "Laplace et Biot" in Fourier? the Société d'Arcueil's list: Biot is a member), and class it (type R if from Biot's later memoir)**; the death, 3 Feb. 1862 (a Monday). Sources: Biot's own "Mélanges scientifiques et littéraires" (1858; type R; a first-hand source: **find the IA item**), the éloge by Bertrand or by Lefort (type R), Arago's autobiographical sketch (for the arc), Wikipedia (SEC).
+- **Nicolas Clément (1779 to 1841) and Charles-Bernard Desormes (1777 to 1862). Supporting. A short sheet for each (6 to 12 events).** Usual outline for **Desormes**: born at Dijon, 3 June 1777 (a Tuesday); the École polytechnique 1794 (a "répétiteur" at the École: test); assistant of Berthollet and Guyton? (test); the sulphuric acid works at Verberie (the Oise) with Clément (the "chambre de plomb" process: **dates 1801 to 1806: documents**); the marriage of Clément to his daughter (**test: date**); the experiments of 1812 for the competition; the death (30 Aug. 1862, a Saturday); later a deputy in 1848 (test). Usual outline for **Clément (called Clément-Desormes)**: born at Dijon, 1779; the Conservatoire des arts et métiers (professor of applied chemistry 1819; **chapter 13 owns his lectures and the steam memoir: one line**); the iodine of Courtois, Nov. 1813 (reuse `ch10/ch10-lives.md` GN13, AM10, E40 and `ch09/ch09-lives.md` G20); death at Paris, 21 Nov. 1841. **One line in your report for "Clément-Desormes": the name of one man or two** (BRIEF-common.md decision 10): the documents in which the name appears (the Journal de physique 1819 prints "Desormes et Clément"; test Laplace 1823 "MM. Clément et Desormes"; the Notice by Dumas? test). Sources: Dumas's notice on Clément?, the obituaries (Comptes rendus 1841 and 1862), Gallica's Annales du Conservatoire (type R), the Wikipedia pages (SEC), Hachette's "Notice historique", the Conservatoire's own list of professors (a document). **"Not found" is valid for each event.**
+- **François Delaroche (about 1781 to 1813) and Jacques-Étienne Bérard (1789 to 1869). Supporting. A short sheet for each (3 to 8 events).** Usual outline: **Delaroche**: a physician and physicist (the Delaroche who experimented on the heat of the human body in the 1800s? test; the Delaroche of the "Delaroche and Bérard" memoir of 1813 "a young man who died young": **find a document**: Bérard's own note at the head of the printed memoir? a Moniteur death notice 1813? the Arcueil lists?); the death in 1813: **test**. **Bérard**: born at Montpellier, 1789 (test); a pupil of Berthollet at Arcueil in 1809 (`ch10/ch10-volumes.md` line 112: reuse); the memoir of 1813 (date only; task `heats` reads it); professor at the Faculty of Montpellier (a chair of chemistry 1810s: test); the death 1869 (test). Sources: the Comptes rendus, Wikipedia (SEC), Montpellier's university records, the Mémoires d'Arcueil tome 3 list (reuse), Biographie universelle (type R), the Académie's minutes of 1812 (the competition: only a date and who won: `ch11-heats.md` reads the print). **"Not found" is valid.**
+- **Welter. Brief (a line to 3 events).** The partner of Gay-Lussac in the experiment on the ratio of the specific heats (Laplace 1823 p. 97: "MM. Gay-Lussac et Welter"). First name and function **not known to S6a**: usual statements (**all to test**): "Joseph Welter, a mining engineer and chemist, 1763 to 1852?, the man of the Welter safety tube (the bent tube, 1798)"; the Welter of Lavoisier's laboratory on 20 Mar. 1788 (reuse `ch06/ch06-lives.md` line 133: "devant qui Lavoisier répéta ses expériences le 20 mars 1788, en présence de Welter, d'Hassenfratz et de Mme Lavoisier"; **test: is it the same man?**); the École des mines? the Arcueil lists do not print his name (BRIEF-common.md row 6: the three lists are given; test). Sources: Fourcroy's "Système des connaissances chimiques" (the safety tube), the Annales de chimie 1798 to 1805, the Biographie universelle, Wikipedia (SEC). **"Not found" is valid; one clear statement of what was searched is the result.**
+- **Joseph Louis Gay-Lussac (1778 to 1850). Core. HOME CHAPTER 9: whole life made (`ch09/ch09-lives.md` PART B rows G1 to G29, marks B2) with the new rows of chapter 10 (`ch10/ch10-lives.md` rows GN1 to GN17, marks B3). Write only what chapter 11 adds, 1806 to 1823 as it bears on heat, gases and sound:** the reading of 15 Sept. 1806 and the print of 1807 (date only; `ch11-heats.md` reads it); **the Bureau des longitudes** (was he a member? **from 1822?**: test: a document); the experiments of June 1822 on sound (date only; `ch11-sound.md` source 5 reads the print); **the experiment with Welter for Laplace**: any document of how the work was asked for or done (a letter, a note in Laplace's text: `ch11-sound.md` copies the sentence: take it from there when the file exists; else write "see `ch11-sound.md`"); the prize competition of 1812 (the Institut: did he sit on the commission? test: only a document); Berthollet's death 6 Nov. 1822 (reuse G23) and Laplace's age and place (1823: Laplace's book names both men). **Four marks: only new events.**
+- **Claude-Louis Berthollet (1748 to 1822).** Reuse (BRIEF-common.md row 12). **New rows (4 to 8) only where a document names Laplace, Gay-Lussac, Bérard or the gases:** the visitor tie of the entry ("Laplace and Berthollet"): reuse row 6 of BRIEF-common.md and **add documents of 1795 to 1827 that are not in those rows** (the neighbouring gardens at Arcueil: when Laplace bought the house (**a deed? Arago? a letter**); the Société's own papers: any minute or list; the Institut's Procès-verbaux for sittings in which both sat: a document (one is enough); a letter of Laplace to Berthollet or of Berthollet to Laplace; Berthollet's will and the sword (reuse G23); who attended Berthollet's funeral). One block with the verdict.
+- **Ties only (no life sheet; one to six rows each, with source):** Lagrange (Poisson's teacher: reuse for Laplace's tie: one line), Fourier (the éloge: reuse), Arago (the Annales with Gay-Lussac 1816: reuse G22; **chapter 12 owns Arago**), Humboldt (one line), Thénard (reuse), Dalton (the visit of 1822: reuse D46), Dulong and Petit (chapter 12: one line), Davy (the Institut and the iodine: reuse), Prony, Mathieu, Bouvard (the Bureau des longitudes and the experiments of 1822: **names only, from the print read by `ch11-sound.md`; no life**).
+
+## Work order and rule of completion
+
+This is a large task. **Work in this order and save the report after each part:** (1) Laplace 1795 to 1827 with the four marks; (2) Poisson and Biot; (3) Desormes and Clément; (4) Delaroche, Bérard and Welter; (5) Gay-Lussac's new rows and Berthollet's new rows (with the visitor-tie block); (6) the timeline and the ties; (7) the ledger rows; (8) the images. **Write `STATUS: COMPLETE` only when parts 1 to 5 are done (each person either filled or marked "not found, with the sources searched"), and parts 6 to 8 are done or marked "not reached, with the reason" in the section "Not found".** Put `STATUS: PARTIAL` at the top until then.
+
+## The life sheet of each person
+
+A table of dated events. Columns: date (as printed, with a calendar flag where needed) | event (one line) | source and page | type D, R or H | label IMG, OCR, REC, SEC or NO | quote (for an event that the chapter can show as a scene, and for each setback, change and stakes item).
+
+The book judges a life by four marks. For Laplace (and the Gay-Lussac update) say which events fill each mark, or write "not found":
+- **whole life:** dated events in the early life, in the working life and in the late life, apart from the papers;
+- **setback:** a failure, a loss or an exclusion, with its outcome, from a document of the time;
+- **change:** the person's situation or view at two dates, and the two are different, each with a document;
+- **stakes:** what the person could gain or lose by the work (post, income, priority, name), from a document. No motive is invented: a stake needs a document that states it.
+
+For the other persons the sheet is enough; add the four marks only where a document gives them cheaply.
+
+## The chapter timeline, 1738 to 1827
+
+One table, in date order, of each dated act of the persons above that a document gives: the measurement of 1738 (date only: `ch11-sound.md` source 5); Newton's Principia (1687; 1713; 1726: date only); Laplace and Lavoisier's memoir of 1783 (reuse); Biot's paper (June to July 1802); Gay-Lussac's reading (15 Sept. 1806); the Société d'Arcueil (July 1807); Poisson's memoir (1808); the competition of the Institut (Sept. 1812); Delaroche and Bérard (1813); the iodine (Nov. 1813: reuse); Biot's Traité (1816); Laplace's note (23 Dec. 1816); Dulong and Petit (12 April 1819: chapter 12, date only); Clément and Desormes's print (Nov. 1819); Laplace's papers (1821 to 1822); the experiments of the Bureau des longitudes (June 1822); Poisson's paper (1823); Laplace's book XII (1823); Berthollet's death (6 Nov. 1822: reuse); Carnot's book (June 1824: chapter 13, date only); Laplace's death (5 Mar. 1827). Each row: date | act | source and page | type | label. Weekdays by Python (`dates.py`; make it; each script prints PASS). **Republican dates** (Biot's paper, Messidor an X): use `calendar11.py` of BRIEF-common.md decision 7.
+
+## Ties: search targets
+
+For each pair, find tie events with a document and a quote, or report "no tie found" with the list of what you searched. **Reuse the rows of BRIEF-common.md (Laplace and Lavoisier; Laplace, Berthollet and Gay-Lussac at Arcueil; Biot and Gay-Lussac; Dalton and Laplace) and the ties of `EVIDENCE.md` lines 4734 to 4753; do not search them again and do not contradict them.**
+- **Laplace and Poisson** (teacher and pupil: the Polytechnique 1798 to 1800; Laplace's note on Poisson's memoir of 1799? **Lagrange and Laplace's report of 1799? a document**; the funeral speech 1827; **class: tie if teaching or a joint act is documented; Laplace names Poisson in 1823 (judgement in print) and Poisson names Laplace in 1808 or 1823 (task `theory`): two directions only with two documents**).
+- **Laplace and Biot** (the usual story: protégé; the Institut report on Biot's work; the joint reports; Biot's Essai de 1803? **a document**), **Biot and Poisson**, **Biot and Gay-Lussac** (reuse G8, E27).
+- **Laplace and Clément, Desormes** (the competition of 1812: was Laplace on the commission? a document: only a date and a name), **Laplace and Delaroche, Bérard** (the same competition; Bérard at Arcueil, Laplace's neighbour: **a tie only if a document shows two acts**), **Laplace and Welter** (the experiment: a letter or a note: `ch11-sound.md`).
+- **Gay-Lussac and Welter** (joint work: the experiment of the ratio, the Bureau des longitudes, 1822: **a document that says they worked together: copy it**), **Gay-Lussac and Delaroche, Bérard** (judgement in print or use of work: `ch11-heats.md`), **Desormes and Clément** (the marriage and the joint works: a document), **Delaroche and Bérard** (the joint memoir, the pupil and teacher? a document).
+- **Poisson and Lagrange** (teacher and pupil; documents: one line), **Poisson and Fourier** (one line), **Laplace and Fourier** (the éloge: reuse).
+
+Use the event format: date, place, act; class check (tie, judgement in print, use of work); source; type; quote; quote status (IMG, OCR, SEC, not obtained); competing accounts.
+
+## Images (the user wants many: portraits, families, homes, institutions, places)
+
+**RULE (decision of the main session, 2026-12-12): public domain only (age or a Public Domain Mark). No CC BY, no CC BY-SA, no CC BY-NC, no CC0. No archive.org `jstor-*` scan (its notice limits reuse to non-commercial purposes; find another scan of the same page). No Gallica/BnF-sourced file: the Wikimedia Commons PDFs "Annales de chimie, Tome NN, YYYY.pdf" and other files that name Gallica or the BnF as source are text sources only, not images for the book. The Wellcome files on Wikimedia Commons are CC BY: excluded; the archive.org `s3id...` items are Wellcome scans with a Public Domain Mark: list them in a separate column "W" and leave the decision to the main session.** Photographs of modern buildings are usually under a CC licence: exclude them; use prints and photographs that are public domain by age with the author's death date or the PD mark on the file page. For each file record the licence **as the file page prints it** (the name of the template: "PD-Art", "PD-old-100", "Public Domain Mark 1.0"; a file with any CC licence is excluded and listed as "excluded: licence").
+
+List public-domain images that the chapter can show. **Reuse by reference, and do not search again:** the images of Laplace in `ch07/ch07-lives.md` Part 9 (the Guérin portrait; the Heinsius portrait with the weak provenance; the CC0 items are excluded; Beaumont-en-Auge: none found; the École militaire files: CC0, excluded; the Bureau? not found), of Gay-Lussac (`ch09-lives.md` I3, I4), of Berthollet (`ch06-lives.md` section 10), of Davy (`ch08-lives.md` section 9; the file has no Newton row), of Lavoisier and the calorimeter (`ch07-lives.md` Part 9), of Arcueil (`ch10/ch10-lives.md` lines 645 to 700: the images of the Société and of the volumes). **Apply the chapter 11 rule again to every reused image**: list a Gallica/BnF-sourced file (for example the Beaumont priory print and the École militaire view of `ch07-lives.md` Part 9) and every CC0 file as "excluded", and do the same for the images of `ch10/ch10-lives.md` lines 645 to 700; a Wellcome `s3id` scan goes in column W. **New searches:** **Newton** (portrait: Kneller 1689 or 1702, or another PD portrait; the Principia title pages), **Poisson** (portrait: the drawing or the lithograph by Dupin? Pithiviers; the École polytechnique of 1798: a print; his title page), **Biot** (portraits: the portrait by Louis Dupré? the daguerreotype of c. 1850s: test the date and the licence; the balloon of 1804: reuse I4), **Desormes and Clément** (portraits; the factory at Verberie or at Paris: a print), **Delaroche, Bérard** (portrait of Bérard? a title page), **Welter** (portrait? the safety tube: a plate of Fourcroy or of the Annales), **the apparatus of the chapter**: the plate of Clément and Desormes's flask (the Journal de physique tome 89, plate: name the leaf), the plate of Delaroche and Bérard's apparatus (Annales tome 85: Gallica-sourced: **text and plate only as a source; not an image for the book**), the plate of Gay-Lussac's two balloons (Arcueil tome 1: `bub_gb_EWc7AAAAcAAJ`, Google scan: name the leaf and the licence line), **Newton's Principia title pages 1687 and 1726** (`philosophiaenat00newt` and others: the leaf and the licence line), the title page of the Mécanique céleste tome 5 (1825, `CHEPFL_LIPR_AXB42_5`: Public Domain Mark in its record; leaf), **the Bureau des longitudes** (a print of the Observatoire or the Hôtel des monnaies? a print before 1900), **the experiments of sound at Montlhéry and Villejuif** (a map or a print: test), **the Journal de physique tome 55 title page** (1802). For each: identity, date of the image, artist, holder, URL (Wikimedia Commons file page or archive.org leaf), reuse status as the holder states it, and on what the identification rests (a caption, a holder record, an engraved name). Do not download large files. The Wikimedia Commons API answers 429 to rapid queries and to a browser User-Agent: use a plain client name and wait 3 to 8 seconds between calls.
+
+## Report, in this order
+
+1. Summary for the main agent (300 words or less): for each person the four marks (filled or not found), the count of tie events with a quote, and the flags.
+2. Laplace 1795 to 1827 with four marks. 3. Poisson; Biot. 4. Desormes; Clément; Delaroche; Bérard; Welter. 5. Gay-Lussac (new rows); Berthollet (new rows and the visitor-tie block). 6. Chapter timeline, 1738 to 1827.
+7. Tie events (event format), then "no tie found" items.
+8. Ledger rows (format in BRIEF-common.md) for each life claim and tie claim that the chapter can use. An event that is in a life sheet with source, type, label and quote does not need a second copy: refer to its row.
+9. Images (the table; then the list "excluded: licence" with the reason).
+10. Usual stories that you tested and could not support (examples to test, from recollection: "Laplace and Berthollet were neighbours and friends at Arcueil" (type R; documents); "Napoleon dismissed Laplace after six weeks" (type R; the document); "Laplace voted against Napoleon in 1814" (the Senate's act: the document); "Laplace gave the idea to Biot" (the documents are in `ch11-theory.md`); "Poisson was Laplace's favourite pupil" (documents); "Clément-Desormes was one man" (source); "Welter invented the safety tube" (source)).
+11. Not found. 12. Sites and tools.
+
 
