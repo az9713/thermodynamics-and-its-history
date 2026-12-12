@@ -23,7 +23,7 @@ How to read the fields:
 - Subject: Sir Benjamin Thompson, Count von Rumford, half-length in profile, in a red and blue uniform with a sash and a star (checked by eye).
 - Date: "early 19th century" (Commons). The Commons data also gives "based on a work of 1792" and a property field with 1850. These do not agree. Do not give a date for the likeness beyond "after a work of 1792".
 - Artist: after Moritz Kellerhoven (Commons).
-- Holder: not stated on the Commons record.
+- Holder: National Portrait Gallery, London, NPG 1332 (Commons credit; object history "Purchased, 1902").
 - Source: https://commons.wikimedia.org/wiki/File:Sir_Benjamin_Thompson,_Count_von_Rumford_by_Moritz_Kellerhoven.jpg
 - Licence: Public domain (Commons, the PD-Art tag).
 - Caveat: the Commons page carries a standard note that third parties may claim rights in a reproduction in some jurisdictions (the "sweat of the brow" note). The file is kept as the licence field says it is public domain; remove it if the reader's jurisdiction is a concern. The face was not compared with the Gainsborough portrait.
@@ -34,7 +34,7 @@ How to read the fields:
 - Artist: Leon H. Abdalian (1884 to 1967).
 - Holder: Boston Public Library, through the Digital Public Library of America (Commons credit).
 - Source: https://commons.wikimedia.org/wiki/File:Birthplace_of_Benjamin_Thompson,_Count_Rumford,_Elm_Street,_Woburn,_Mass._-_DPLA_-_077c065f2313d5919f45481dcac9e667.jpg
-- Licence: Public domain (Commons).
+- Licence: Public domain (Commons: public domain in the United States, rights statement "No Copyright - United States"; the Commons page adds that the image might not be public domain outside the United States).
 - Caveat: a photograph of 1930 of a house of the 1750s. Not a view of the house in the 1750s. Use with the caption "the house in 1930".
 
 ### rumford-woburn-habs-1940.jpg (1280 x 903)
@@ -50,7 +50,7 @@ How to read the fields:
 
 ### gillray-royal-institution-lecture-1802.jpg (1280 x 919)
 - Subject: "Scientific Researches! - New Discoveries in Pneumaticks! - or - An Experimental Lecture on the Powers of Air", a satirical print of a lecture at the Royal Institution, with a lecturer and a man at a table of apparatus, and an audience (checked by eye).
-- Date: 1802. The imprint at the lower right reads "Pub. May 25, 1802" (seen by eye on the page image).
+- Date: 1802. The imprint at the lower right gives the day of publication as 23 May 1802 (the Library of Congress record reads "1802 May 23d."; the figure on the image is small and was not read with certainty).
 - Artist: James Gillray (signed at the lower left, "Gillray inv. & fect."; the Commons artist field gives the Library of Congress British Cartoon Prints Collection).
 - Holder: Library of Congress, LCCN 94509819 (Commons credit).
 - Source: https://commons.wikimedia.org/wiki/File:Scientific_researches!_-_New_discoveries_in_pneumaticks!_-_or_-_An_experimental_lecture_on_the_powers_of_air_LCCN94509819.jpg

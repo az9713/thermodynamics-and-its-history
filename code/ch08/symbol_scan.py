@@ -68,6 +68,7 @@ def read_group(s, i):
 
 def tokens(math):
     s = math.strip("$")
+    s = re.sub(r"\\mathcal\s*\{?([A-Za-z])\}?", lambda m: "\\cal" + m.group(1), s)   # \mathcal W is the letter calW, not W
     s = re.sub(r"\\(?:text|textrm|operatorname|mathrm|mathbf)\s*\{[^{}]*\}", " ", s)
     s = re.sub(r"\\mathrm\s*[A-Za-z]", " ", s)
     s = re.sub(r"\\begin\{array\}\{[lcr|]*\}", " ", s)
@@ -84,7 +85,7 @@ def tokens(math):
                 i += 2
                 continue
             name, j = m.group(1), i + len(m.group(0))
-            if name in GREEK:
+            if name in GREEK or re.fullmatch(r"cal[A-Z]", name):
                 key = "\\" + name
             elif name == "rm":
                 m2 = re.match(r"\s*[A-Za-z]+", s[j:])

@@ -195,7 +195,7 @@ def s4():
     chk("32 turns a minute x 150 minutes = 4800", turns, 4800)
     chk("heat per turn = 4784.4 / 4800 = 0.99675 lb-degrees", q3 / turns, F("0.99675"), F("5e-6"))
     chk("sensitivity: 31 turns a minute gives 1.0289", q3 / (31 * 150), F("1.02890"), F("5e-5"))
-    chk("sensitivity: 33 turns a minute gives 0.9666", q3 / (33 * 150), F("0.96655"), F("5e-5"))
+    chk("sensitivity: 33 turns a minute gives 0.9665 (4784.4/4950 = 0.96655)", q3 / (33 * 150), F("0.96655"), F("5e-5"))
     # (4) the water
     qw = M_WATER * 150
     chk("heat taken by the water 18.77 x 150 = 2815.5 lb-degrees", qw, F("2815.5"))

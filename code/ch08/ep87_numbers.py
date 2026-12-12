@@ -337,13 +337,14 @@ def secF():
     chk("p. 146: 9954 - 9597 = 357", 9954 - 9597, 357)
     prec("p. 146: '1 to 27' against 9597/357", "27", F(9597) / 357, "H", hu=F(1, 2))
     chk("p. 146: 9597/357 = 26.88", F(9597) / 357, F("26.88"), F("0.005"))
-    d = corners(lambda a, b: F(9919) * a / b, [F("37.25"), F("38.5")], [F(1, 8), F(1, 8)])
+    d = corners(lambda c, a, b: c * a / b, [F(9919), F("37.25"), F("38.5")], [F(1, 2), F(1, 8), F(1, 8)])
     half = (d[1] - d[0]) / 2
-    chk("half-width of 9597 from the two times (quarter minutes, half unit 1/8) = 63.4 parts", half, F("63.4"), F("0.1"))
+    chk("half-width of 9597 from 9919 (half unit 1/2) and the two times (half unit 1/8) = 63.85 parts", half, F("63.85"), F("0.01"))
     lo, hi = (9597 - half) / (357 + half + F(1, 2)), (9597 + half) / (357 - half - F(1, 2))
     chk("data range of '1 to 27': low 22.6", lo, F("22.6"), F("0.1"))
     chk("data range of '1 to 27': high 33.0", hi, F("33.0"), F("0.1"))
-    chk("the difference 357 has data half-width 63.9 parts = 17.9 per cent", (half + F(1, 2)) / 357, F("0.1789"), F("5e-4"))
+    chk("the difference 357 has data half-width 64.35 parts = 18.0 per cent", half + F(1, 2), F("64.35"), F("0.01"))
+    chk("64.35 is 18.0 per cent of 357", (half + F(1, 2)) / 357, F("0.1803"), F("5e-4"))
     chk("p. 162: 18 squared over 9 squared = 4", F(18 ** 2, 9 ** 2), 4)
 
 
