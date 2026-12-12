@@ -23,7 +23,6 @@ def C(title):   # Commons file page from the file title
 def L(text, url):
     return f"[{text}]({url})"
 
-JSTOR = "the scan carries a notice that the JSTOR \"Early Journal Content\" may be used for non-commercial purposes"
 NORIGHTS = "the record has no rights field; public domain by age"
 
 FIGS = [
@@ -64,7 +63,7 @@ FIGS = [
   "Fig. 2.{n} shows a paper of Papin of the same years in the *Philosophical Transactions*; this chapter does not treat it.",
   ["img/papin-1685-pt178-tab3-plate.jpg", "img/papin-1685-pt178-p1274-full-description.jpg"],
   ["Engraved plate: a hollow rock with a pump, pipes and a wheel, and six shells", "Printed page headed A Full Description of the new Contrivance for raising Water, by Dr Papin"],
-  "**Fig. 2.{n}.** Left: *Philosophical Transactions* No. 178 (1685), Tab. 3, engraved by Michael Burghers (\"M. Burghers sculp.\"): in Fig. 1 a decorated rock hides a pump with a wheel and pipes; Figs. 3 to 8 are shells. This book turned the scan, which came sideways. Right: p. [1274], \"A Full Description, with the Use, of the new Contrivance for raising Water, propounded in the Phil. Transf. No. 173; by Dr Papin, Fellow of the R. S.\" (" + L("Internet Archive", IA + "jstor-102201") + ", leaves 1 and 2; " + NORIGHTS + ", and " + JSTOR + ")."),
+  "**Fig. 2.{n}.** Left: *Philosophical Transactions* No. 178 (1685), Tab. 3, lettered \"Philosoph. Transact. Numb. 178\" and, at the foot, \"M Burgesses sculp.\": Fig. 1 is a hollow rock, Fig. 2 a set of cylinders with pipes and a wheel (the text on p. [1276] sends the reader to \"Tab. 3. Fig. 2\"), and Figs. 3 to 8 are shells. This book turned the page image, which came sideways. Right: p. [1274], \"A Full Description, with the Use, of the new Contrivance for raising Water, propounded in the Phil. Transf. No. 173; by Dr Papin, Fellow of the R. S.\" (" + L("Internet Archive", IA + "philtrans07386997") + " item `philtrans07386997`, page images 6 and 0; public domain by age, a work of 1685; the record carries the Public Domain Mark 1.0 and the page images carry no use notice)."),
  ("img-marburg", "The payment of 23 November 1687 (Old Style), with which §2.2 closes",
   "Fig. 2.{n} shows Marburg, the town of Papin's chair.",
   ["img/marburg-merian-1646.jpg", "img/marburg-view-anonymous-17c.jpg", "img/marburg-alte-universitaet-1880s.jpg"],
@@ -93,7 +92,7 @@ FIGS = [
   "Fig. 2.{n} shows the plate and the page of Numb. 253.",
   ["img/savery-1699-pt253-plate.jpg", "img/savery-1699-pt253-p228.jpg"],
   ["Engraved plate of Savery's engine: two vessels, a boiler, cocks, a forcing pipe and a suction pipe", "Printed page 228: An Account of Mr. Tho Savery's Engine for raising Water by the help of Fire"],
-  "**Fig. 2.{n}.** Left: the plate headed \"Philos. Transact. No. 253\": Savery's engine with its two vessels D, the boiler, the cocks, the forcing pipe and the suction pipe, and a small Fig. 2 at right. Right: p. 228, \"An Account of Mr. Tho Savery's Engine for raising Water by the help of Fire\", dated June 14, 1699, the day of the model at the Royal Society (§2.5) (" + L("Internet Archive", IA + "jstor-102623") + ", leaves 1 and 2; " + NORIGHTS + ", and " + JSTOR + ")."),
+  "**Fig. 2.{n}.** Left: the plate headed \"Philos. Transact. N:253\": Fig. I shows the two vessels D with the cocks C and the valves E, the forcing pipe G and the suction pipe H; Fig. II shows the furnace A, the boiler B and a vessel D. The plate is bound about 40 leaves before p. 228 in this copy, and this book turned the page image, which came sideways. Right: p. 228, \"An Account of Mr. Tho Savery's Engine for raising Water by the help of Fire\", dated June 14, 1699, the day of the model at the Royal Society (§2.5) (" + L("Internet Archive", IA + "philosophicaltra2116roya") + " item `philosophicaltra2116roya`, *Philosophical Transactions* vol. 21 (1699), a copy of the Natural History Museum Library, London, leaves 210 and 250; the record states \"Public domain. The BHL considers that this work is no longer under copyright protection\" and carries no use notice; a library stamp is on the plate)."),
  ("img-miners-friend", "Savery printed *The Miners Friend* in 1702.",
   "Fig. 2.{n} shows Savery's book of 1702 and its plate.",
   ["img/savery-1702-miners-friend-title.jpg", "img/savery-1702-miners-friend-plate.jpg"],
@@ -164,7 +163,7 @@ FIGS = [
   "Fig. 2.{n} shows the first page and the plate of Smeaton's paper of 1759.",
   ["img/smeaton-1759-pt51-p100.jpg", "img/smeaton-1759-pt51-tab4.jpg"],
   ["Printed page 100: An Experimental Enquiry concerning the Natural Powers of Water and Wind to turn Mills", "Engraved plate: a model water wheel with a pulley, a scale pan and a trough"],
-  "**Fig. 2.{n}.** Left: p. [100] of the *Philosophical Transactions*, vol. LI, the start of Smeaton's \"An Experimental Enquiry concerning the Natural Powers of Water and Wind to turn Mills\", \"Read May 3 & 10, 1759\" (§2.10). Right: the plate \"Philos. Trans. Vol. LI, Tab. IV, p. 101\": the model water wheel, with a pulley, a scale pan and a trough (" + L("Internet Archive", IA + "jstor-105363") + ", leaves 1 and 2; " + NORIGHTS + ", and " + JSTOR + ")."),
+  "**Fig. 2.{n}.** Left: p. [100] of the *Philosophical Transactions*, vol. LI, the start of Smeaton's \"An Experimental Enquiry concerning the Natural Powers of Water and Wind to turn Mills\", \"Read May 3 & 10, 1759\" (§2.10). Right: the plate \"Philos. Trans. Vol. LI, Tab. IV, p. 101\": the model water wheel, with a pulley, a scale pan and a trough (" + L("Internet Archive", IA + "philtrans04492943") + " item `philtrans04492943`, page images 0 and 2; public domain by age, a work of 1759; the record carries the Public Domain Mark 1.0 and the page images carry no use notice)."),
  # drawn figures, made by code/ch02/figures.py
  ("fig-timeline", "The chapter follows one object in all these documents",
   "Fig. 2.{n} shows the dated events of the chapter in time order.",

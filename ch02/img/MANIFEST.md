@@ -1,8 +1,8 @@
 # Chapter 2 images: manifest
 
-Collected 2026-12-11. 64 usable files in this folder, total about 32.8 MB (each file between 48 KB and 1.1 MB, long side at most 2000 px). One more file sits in `doubt/` and is not usable. Each file was opened and looked at after download.
+Collected 2026-12-11. 64 usable files in this folder, total about 33.1 MB (each file between 48 KB and 1.1 MB, long side at most 2000 px). One more file sits in `doubt/` and is not usable. Each file was opened and looked at after download.
 
-Licence rule: public domain, CC0 or Public Domain Mark only. No CC BY, CC BY-SA or CC BY-NC file is used. The two Science Museum Group prints (Beighton 1717, Barney 1719; CC BY-NC-SA) are not used. No Newcomen portrait is used (none exists that is authenticated).
+Licence rule: public domain, CC0 or Public Domain Mark only. No archive.org `jstor-*` page scan is used as an image (decision of 2026-12-12; see `ch02/IMG-LICENCE-FIX.md`). No CC BY, CC BY-SA or CC BY-NC file is used. The two Science Museum Group prints (Beighton 1717, Barney 1719; CC BY-NC-SA) are not used. No Newcomen portrait is used (none exists that is authenticated).
 
 How to read the fields:
 - "Commons page" means `https://commons.wikimedia.org/wiki/File:<title>`. Licence, date and credit lines come from the Commons API (`extmetadata`, read 2026-12-11).
@@ -59,17 +59,18 @@ Three files were copied unchanged from `ch01/img` and were not downloaded again:
 ### papin-1681-digester-plate.jpg (1000 x 727) and papin-1681-title.jpg (714 x 1000)
 - Copied from `ch01/img`; see that manifest for the full entry. The plate shows the digester of Papin's 1681 book. The title is the 1681 title page.
 
-### papin-1685-pt178-tab3-plate.jpg (1508 x 1999)
-- Shows: Philosophical Transactions No. 178, Tab. 3. Fig. 1 a hollow rock with a tumbler, pipes and a pump with a wheel at the right; Figs. 3 to 8 are shells. Engraver's mark at the foot right: "M. Burghers sculp." (Michael Burghers).
-- Date: 1685. Holder: JSTOR "Early Journal Content" scan on IA, item `jstor-102201`, leaf 1 (rotated by me, the leaf came sideways).
-- Licence: no rights field in the IA record; public domain by age. See the JSTOR notice in "Problems and limits".
-- Test: printed "Philosoph. Transact. Number 178 / Tab. 3".
-- Caption: the plate of Papin's "new way for raising water" in the Philosophical Transactions of 1685. A decorated rock hides the pump.
+### papin-1685-pt178-tab3-plate.jpg (1459 x 2000)
+- Shows: Philosophical Transactions No. 178, Tab. 3. Fig. 1 is a hollow rock; Fig. 2 a set of cylinders with pipes and a wheel; Figs. 3 to 8 are shells. Lettering: "Philosoph. Transact. Numb. 178" at the top, "Tab. 3", and at the foot right "M Burgesses sculp." (read on the new file, 2026-12-12; the first entry read "M. Burghers sculp.", which this file does not support; the engraver is not identified here).
+- Date: 1685. Source: https://archive.org/details/philtrans07386997 (page image 6, full-size file; the image came sideways and was turned 90 degrees clockwise by me; resized to 2000 px on the long side, JPEG quality 85).
+- Licence: public domain by age (a work of 1685). the record carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0), in the Internet Archive collection of the Philosophical Transactions; the page images carry no notice and no footer (opened and viewed 2026-12-12). Replaces a copy from the JSTOR item `jstor-102201`, whose notice limits reuse to non-commercial purposes (decision of 2026-12-12: the book uses public-domain images only). The file was overwritten under the same name.
+- Test: printed "Philosoph. Transact. Numb. 178 / Tab. 3". The text of p. [1276] sends the reader to "Tab. 3. Fig. 2".
+- Caption: the plate of Papin's "new way for raising water" in the Philosophical Transactions of 1685, as in Fig. 2.9.
 
-### papin-1685-pt178-p1274-full-description.jpg (1315 x 2000)
-- Shows: page [1274] of the Transactions, headed "A Full Description, with the Use, of the new Contrivance for raising Water, propounded in the Phil. Transf. No. 173; by Dr Papin, Fellow of the R. S." Describes Tab. 1, Fig. 4 and the pipe ILL.
-- Date: 1685. Holder: IA `jstor-102201`, leaf 2. Licence and caveat as the entry above.
-- Test: printed heading. Caption: the first page of Papin's "full description" of his water-raising contrivance, 1685.
+### papin-1685-pt178-p1274-full-description.jpg (1371 x 2000)
+- Shows: page [1274], headed "A Full Description, with the Use, of the new Contriuance for Raising-Water, Propounded in the Phil. Trans. N degrees. 173; By Dr Papin, Fellow of the R. S." It describes Tab. 1, Fig. 4 and the pipe ILL.
+- Date: 1685. Source: https://archive.org/details/philtrans07386997 (page image 0; resized to 2000 px on the long side, JPEG quality 85).
+- Licence: public domain by age (a work of 1685). the record carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0), in the Internet Archive collection of the Philosophical Transactions; the page images carry no notice and no footer (opened and viewed 2026-12-12). Replaces a copy from the JSTOR item `jstor-102201`, whose notice limits reuse to non-commercial purposes (decision of 2026-12-12: the book uses public-domain images only). The file was overwritten under the same name.
+- Test: printed heading. Caveat: the date field of the record reads 1753, which is not the date of the paper (the record's description gives vol. 15, pp. 1274 to 1278).
 
 ### papin-1688-acta-tab10-p498.jpg (1461 x 2000)
 - Shows: Acta Eruditorum plate, headed "TAB. X ad A. 1688, pag. 498". Fig. 1 and Fig. 2: two cylinders with pulleys, cords and weights (one marked K).
@@ -203,10 +204,12 @@ Three files were copied unchanged from `ch01/img` and were not downloaded again:
 - Test: Commons title and holder number; the lighthouse fits Smeaton.
 - Caveat: only 500 px wide; the original is 637 x 800. Caption: John Smeaton, painted by Mather Brown in 1788, with the Eddystone lighthouse behind him.
 
-### smeaton-1759-pt51-tab4.jpg (1839 x 2000) and smeaton-1759-pt51-p100.jpg (1281 x 2000)
-- Shows: the plate "Philos. Trans. Vol. LI, Tab. IV, p. 101" (a model water wheel with a pulley, a scale pan and a trough), and page [100], where Smeaton's "An Experimental Enquiry concerning the Natural Powers of Water and Wind to turn Mills" begins ("Read May 3 & 10, 1759").
-- Date: 1759. Holder: JSTOR Early Journal Content on IA, item `jstor-105363`, leaves 2 and 1. Licence: no rights field; public domain by age. See the JSTOR notice in "Problems and limits".
-- Test: printed header and title. Caption: Smeaton's model water wheel, Plate IV of the Philosophical Transactions of 1759.
+### smeaton-1759-pt51-tab4.jpg (1587 x 1792) and smeaton-1759-pt51-p100.jpg (1309 x 2000)
+- Shows: the plate "Philos. Trans. Vol. LI, Tab. IV, p. 101" (a model water wheel with a pulley, a scale pan and a trough; "J. Smeaton delin."), and page [100], where Smeaton's "An Experimental Enquiry concerning the Natural Powers of Water and Wind to turn Mills" begins ("Read May 3 & 10, 1759").
+- Date: 1759. Source: https://archive.org/details/philtrans04492943 (page image 2 for the plate, page image 0 for p. [100]; full-size files, the page resized to 2000 px on the long side, JPEG quality 85; the plate file is 1587 x 1792 as the item gives it).
+- Licence: public domain by age (a work of 1759). the record carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0), in the Internet Archive collection of the Philosophical Transactions; the page images carry no notice and no footer (opened and viewed 2026-12-12). Replaces a copy from the JSTOR item `jstor-105363`, whose notice limits reuse to non-commercial purposes (decision of 2026-12-12: the book uses public-domain images only). The file was overwritten under the same name.
+- Test: printed header and title. The item holds pp. 100 to 174 of the paper; its page image 5 and 6 carry Tab. V (not used).
+- Caption: Smeaton's model water wheel, Plate IV of the Philosophical Transactions of 1759 (Fig. 2.35).
 
 ### triewald-schroeder-1740.jpg (1280 x 1503)
 - Shows: Mårten Triewald, half length, in a blue velvet coat and a light wig, holding an air-pump bell jar with a small red bird inside. Oil painting.
@@ -216,15 +219,17 @@ Three files were copied unchanged from `ch01/img` and were not downloaded again:
 
 ## E. Savery
 
-### savery-1699-pt253-plate.jpg (1345 x 2000)
-- Shows: Savery's engine: two vessels (marked D) either side, boiler, cocks, a forcing pipe, a suction pipe into a water surface. A small second figure at right ("Fig. 2"). Header at the top left: "Philos. Transact. No. 253".
-- Date: 1699. Holder: JSTOR Early Journal Content on IA, `jstor-102623`, leaf 1. Licence: no rights field; public domain by age. See the JSTOR notice.
-- Test: printed header. Caption: the plate of Savery's engine for raising water by fire, as shown to the Royal Society in 1699.
+### savery-1699-pt253-plate.jpg (1304 x 1945)
+- Shows: Savery's engine. Fig. I: two vessels D with cocks C and valves E, the forcing pipe G and the suction pipe H into the water I. Fig. II: the furnace A, the boiler B and a vessel D. Header at the top left: "Philos. Transact. N:253". A library stamp of the Natural History Museum Library is on the sheet.
+- Date: 1699. Source: https://archive.org/details/philosophicaltra2116roya (leaf 210, full-size file; Philosophical Transactions vol. 21 (1699), bound volume of the Natural History Museum Library, London, scanned for the Biodiversity Heritage Library). The image came sideways and was turned 90 degrees clockwise by me; the edge strip with the binding crease was cut off; resized to 2000 px on the long side before the cut, JPEG quality 85. The plate stands about 40 leaves before p. 228 in this copy (the foldout is bound out of place).
+- Licence: public domain by age (a work of 1699). The Internet Archive record has no licenseurl; its field `possible-copyright-status` reads "Public domain. The BHL considers that this work is no longer under copyright protection"; the page images carry no use notice and no footer (viewed 2026-12-12). This is a statement of the holder, not a Public Domain Mark 1.0 field. No philtrans* or paper-doi* item of this paper exists (searched by title, 2026-12-12). Replaces a copy from the JSTOR item `jstor-102623`, whose notice limits reuse to non-commercial purposes (decision of 2026-12-12: the book uses public-domain images only). The file was overwritten under the same name.
+- Test: printed header "Philos. Transact. N:253" and the letters of the key of p. 228.
+- Caption: the plate of Savery's engine for raising water by fire, as shown to the Royal Society in 1699 (Fig. 2.17).
 
-### savery-1699-pt253-p228.jpg (1283 x 2000)
-- Shows: page 228, "An Account of Mr. Tho Savery's Engine for raising Water by the help of Fire", dated "June 14, 1699", with the key letters A to I and the imprint "London: Printed for Sam. Smith, and Benj. Walford, Printers to the Royal Society ... 1699."
-- Date: 1699. Holder: IA `jstor-102623`, leaf 2. Licence as above.
-- Test: printed heading. Caption: the first page of Savery's account of 1699.
+### savery-1699-pt253-p228.jpg (1351 x 2000)
+- Shows: page 228, "III. An Account of Mr Tho. Savery's Engine for raising Water by the help of Fire", "Mr Savery, June 14. 1699. Entertain'd the Royal Society ...", with the key A to I and the imprint "LONDON: Printed for Sam. Smith, and Benj. Walford, Printers to the Royal Society ... 1699."
+- Date: 1699. Source: https://archive.org/details/philosophicaltra2116roya (leaf 250, full-size file; resized to 2000 px on the long side, JPEG quality 85). Licence and replacement note as the plate above.
+- Test: printed heading and page number. Caveat: a dark binding edge runs down the right side of the leaf.
 
 ### savery-1702-miners-friend-title.jpg (1247 x 2000)
 - Shows: the title page "The Miners Friend; or, an Engine to raise Water by Fire, described. And of the manner of fixing it in Mines ... By Tho. Savery Gent. ... London: Printed for S. Crouch ... 1702."
@@ -357,14 +362,14 @@ All the Merian views come from his "Topographia" volumes and are public domain b
 
 ## Problems and limits
 
-1. Licence flag, JSTOR: the IA leaf 0 of the JSTOR items carries a notice that the "Early Journal Content" may be used for non-commercial purposes. The works are from 1685, 1699 and 1759. Files affected: `papin-1685-pt178-tab3-plate.jpg`, `papin-1685-pt178-p1274-full-description.jpg`, `savery-1699-pt253-plate.jpg`, `savery-1699-pt253-p228.jpg`, `smeaton-1759-pt51-tab4.jpg`, `smeaton-1759-pt51-p100.jpg`. The text of a 17th- or 18th-century work is public domain; the notice is a claim over the scan. The user must decide.
+1. Licence flag, JSTOR: resolved on 2026-12-12. The six files that came from the JSTOR items `jstor-102201`, `jstor-102623` and `jstor-105363` (notice: "Early Journal Content" for non-commercial purposes) were replaced by page images of the Internet Archive items `philtrans07386997`, `philtrans04492943` (Public Domain Mark 1.0) and `philosophicaltra2116roya` (a Natural History Museum Library copy; holder statement "Public domain", no Public Domain Mark field). See `ch02/IMG-LICENCE-FIX.md`.
 2. Licence flag, IA items with no rights field (Savery 1702, Desaguliers 1744, Bélidor 1739): public domain by age only. The Wellcome copies of the Acta and the Huygens Google scan carry a Public Domain Mark.
 3. Identification rests on the Commons or holder title alone for: `huygens-netscher-1671.jpg`, `huygens-vaillant-1686.jpg`, `huygens-print-1687.jpg`, `leibniz-francke-1695.jpg`, `colbert-lefebvre-1666.jpg`, `colbert-print-1664.jpg`, `desaguliers-hysing-engraving.jpg`, `triewald-schroeder-1740.jpg`, both Karl portraits, `york-water-gate-canaletto-1746.jpg`, `kassel-view-1652.jpg`, `marburg-alte-universitaet-1880s.jpg` and the two Münden views. The others carry a name or title on the picture or the page.
 4. The Karl portraits: the sitter looks younger than 70, the age Karl had in 1725.
 5. Invented or late scenes: `papin-legend-muenden-1887.jpg`, `amontons-telegraph-figuier.jpg`, `crane-court-meeting-1873.jpg`, `papin-medal-borrel-1852.jpg`, `papin-blois-engelhard-copy.jpg`, `dartmouth-cooke-1814.jpg`. Give each of them its date in the caption.
 6. Small files: `desaguliers-hysing-engraving.jpg`, `karl-hessen-kassel-de-quiter-1725.jpg` and `smeaton-mather-brown-1788.jpg` are 500 px wide. Larger originals exist on Commons. `papin-engelhard-portrait.jpg` is 844 px wide.
 7. Poor scans: the 1702 "Miner's Friend" leaves are from microfilm (dark edges, a cut strip). The Acta 1688 plate is cut at the left. The Acta 1690 plate is on toned, folded paper.
-8. Papin's 1685 plate (the sideways JSTOR leaf) was rotated by me. The Huygens title page was cropped by me to remove a "Digitized by Google" mark. The Desaguliers leaves were cropped to the plate.
+8. Papin's 1685 plate and Savery's 1699 plate (both sideways in their items) were rotated by me; the Savery plate was also cut at the binding edge. The Huygens title page was cropped by me to remove a "Digitized by Google" mark. The Desaguliers leaves were cropped to the plate.
 9. Commons returned HTTP 429 (too many requests) many times, with waits up to 10 minutes. I used the 1920-px thumbnail path, which has shorter waits. One file was not downloaded for that reason (Papin 1707 title, above).
 10. Facts in captions that come from the chapter evidence, not from the pictures: Papin at Marburg 1688 to 1695, Karl giving Papin a place at Kassel in 1695, Papin's birth at Chitenay in 1647, his study at Angers, Leibniz in Hanover from 1676, the Royal Society's move to Crane Court in 1710, the Observatory building dates (1667 to 1672). Check each against `EVIDENCE.md` before print.
 11. I wrote nothing outside `ch02/img/`. The work scripts are in the session scratchpad, not in the project.

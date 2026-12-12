@@ -4,7 +4,7 @@ Collected 2026-12-11 by `code/ch03/get_images.py` (22 files), then by `code/ch03
 
 Source list: `.ignore/step6/ch03/ch03-lives.md`, section 9. In the first run eleven images were refused with HTTP 429. The second run fetched them with 45 s between requests (section H).
 
-Licence rule: public domain, CC0 or Public Domain Mark only. No CC BY, CC BY-SA or NC file is used. The "Licence" line gives the licence that Commons (or archive.org) states for the file.
+Licence rule: public domain, CC0 or Public Domain Mark only. No archive.org `jstor-*` page scan is used as an image (decision of 2026-12-12; see `ch03/IMG-LICENCE-FIX.md`). No CC BY, CC BY-SA or NC file is used. The "Licence" line gives the licence that Commons (or archive.org) states for the file.
 
 How to read the fields:
 - "Basis" and "Doubt" are copied from the image report. Where my check found a new fact, it is marked "Check:".
@@ -327,45 +327,45 @@ These eleven were refused with HTTP 429 in the first run (rows 27, 28, 38, 44, 4
 
 Fetched by `code/ch03/get_ia_images.py`. Each file is a page image of a leaf of the archive.org scan, saved at width 1200 and cut to 2000 px on the long side. Each file was opened with PIL. The 35 files are the pages that the chapter figures (`ch03/FIGURES.md`) use.
 
-### newton-1701-pt270-p824.jpg (1265 x 2000)
+### newton-1701-pt270-p824.jpg (1322 x 2000)
 - Shows: Page 824 of the *Philosophical Transactions* no. 270 (1701): start of "Scala Graduum Caloris. Calorum Descriptiones & Figna" (Newton's anonymous paper, in Latin).
-- Date and holder: item date 1700; archive.org item `jstor-102813`, leaf 1. Publisher field: Philosophical Transactions (1683-1775).
-- Source: https://archive.org/download/jstor-102813/page/leaf1_w1200.jpg (item page: https://archive.org/details/jstor-102813)
-- Licence: JSTOR "Early Journal Content" scan on archive.org. The archive.org record has no rights field; the work is public domain by age. The scan carries a non-commercial notice (see "Problems and limits").
+- Date and holder: a work of 1701; Internet Archive item `philtrans07084697` (Royal Society of London, uploaded 2011), page image 0. Collection: `philosophicaltransactions`.
+- Source: https://archive.org/details/philtrans07084697 (page image 0, full-size file; resized to 2000 px on the long side, JPEG quality 85).
+- Licence: public domain by age. The record carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0); the page image carries no notice and no footer (opened and viewed 2026-12-12). Replaces a copy from the JSTOR item `jstor-102813` (leaf 1), whose notice limits reuse to non-commercial purposes (decision of 2026-12-12: the book uses public-domain images only). The file was overwritten under the same name.
 - Test: Printed heading and page number.
-- Doubt: none recorded.
+- Doubt: The date field of the new record reads 1753, which is not the date of the paper (the description gives vol. 22, pp. 824 to 829). The chapter dates the paper 1701.
 
-### newton-1701-pt270-p825.jpg (1269 x 2000)
+### newton-1701-pt270-p825.jpg (1322 x 2000)
 - Shows: Page 825 of the same paper: Newton's table of degrees of heat (column 1 and column 2).
-- Date and holder: item date 1700; archive.org item `jstor-102813`, leaf 2. Publisher field: Philosophical Transactions (1683-1775).
-- Source: https://archive.org/download/jstor-102813/page/leaf2_w1200.jpg (item page: https://archive.org/details/jstor-102813)
-- Licence: JSTOR "Early Journal Content" scan on archive.org. The archive.org record has no rights field; the work is public domain by age. The scan carries a non-commercial notice (see "Problems and limits").
+- Date and holder: a work of 1701; Internet Archive item `philtrans07084697` (Royal Society of London, uploaded 2011), page image 1. Collection: `philosophicaltransactions`.
+- Source: https://archive.org/details/philtrans07084697 (page image 1, full-size file; resized to 2000 px on the long side, JPEG quality 85).
+- Licence: public domain by age. The record carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0); the page image carries no notice and no footer (opened and viewed 2026-12-12). Replaces a copy from the JSTOR item `jstor-102813` (leaf 2), whose notice limits reuse to non-commercial purposes (decision of 2026-12-12: the book uses public-domain images only). The file was overwritten under the same name.
 - Test: Printed page number and table.
-- Doubt: none recorded.
+- Doubt: Same date note as p. 824.
 
-### taylor-1723-pt32-p291.jpg (1270 x 2000)
+### taylor-1723-pt32-p291.jpg (1322 x 2000)
 - Shows: Page 291 of the *Philosophical Transactions* vol. 32: Brook Taylor, "An Account of an Experiment, Made to Ascertain the Proportion of the Expansion of the Liquor in the Thermometer".
-- Date and holder: item date 1722; archive.org item `jstor-103619`, leaf 1. Publisher field: Philosophical Transactions (1683-1775).
-- Source: https://archive.org/download/jstor-103619/page/leaf1_w1200.jpg (item page: https://archive.org/details/jstor-103619)
-- Licence: JSTOR "Early Journal Content" scan on archive.org. The archive.org record has no rights field; the work is public domain by age. The scan carries a non-commercial notice (see "Problems and limits").
+- Date and holder: a work of the early 1720s; Internet Archive item `philtrans06725368` (Royal Society of London, uploaded 2011), page image 0. Collection: `philosophicaltransactions`.
+- Source: https://archive.org/details/philtrans06725368 (page image 0, full-size file; resized to 2000 px on the long side, JPEG quality 85).
+- Licence: public domain by age. The record carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0); the page image carries no notice and no footer (opened and viewed 2026-12-12). Replaces a copy from the JSTOR item `jstor-103619` (leaf 1), whose notice limits reuse to non-commercial purposes (decision of 2026-12-12: the book uses public-domain images only). The file was overwritten under the same name.
 - Test: Printed heading.
-- Doubt: The archive.org record dates the item 1722; the chapter cites 1723 (volume 32 covers 1722-23).
+- Doubt: The date field of the new record reads 1753, which is not the date of the paper (the old record read 1722; the chapter cites 1723; vol. 32 covers 1722 to 1723). The item has the one page.
 
-### fahrenheit-1724-pt33-plate.jpg (1222 x 1235)
-- Shows: Plate that goes with Fahrenheit's papers in the *Philosophical Transactions* vol. 33 (1724).
-- Date and holder: item date 1724; archive.org item `jstor-103744`, leaf 1. Publisher field: Philosophical Transactions (1683-1775).
-- Source: https://archive.org/download/jstor-103744/page/leaf1_w1200.jpg (item page: https://archive.org/details/jstor-103744)
-- Licence: JSTOR "Early Journal Content" scan on archive.org. The archive.org record has no rights field; the work is public domain by age. The scan carries a non-commercial notice (see "Problems and limits").
+### fahrenheit-1724-pt33-plate.jpg (2000 x 1856)
+- Shows: The plate lettered "Philosoph. Transact. No 382" at the end of Fahrenheit's paper in vol. 33: Figs. 1 to 5 show a comet at three dates (11, 13 and 15 October, as lettered) and small figures; Fig. 6 shows a glass ball on a stem. Page 80 of the paper cites "Fig. 6" for the glass bulb (read on the item).
+- Date and holder: a work of 1724; Internet Archive item `philtrans02211855` (Royal Society of London, uploaded 2011), page image 8. Collection: `philosophicaltransactions`.
+- Source: https://archive.org/details/philtrans02211855 (page image 8, full-size file; resized to 2000 px on the long side, JPEG quality 85).
+- Licence: public domain by age. The record carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0); the page image carries no notice and no footer (opened and viewed 2026-12-12). Replaces a copy from the JSTOR item `jstor-103744` (leaf 1), whose notice limits reuse to non-commercial purposes (decision of 2026-12-12: the book uses public-domain images only). The file was overwritten under the same name.
 - Test: Printed plate number.
-- Doubt: none recorded.
+- Doubt: The plate carries comet figures that belong to another paper of the same number; only Fig. 6 is tied to Fahrenheit's text, by the citation on p. 80. The old caption ("a plate that goes with Fahrenheit's papers") is replaced by this reading.
 
-### fahrenheit-1724-pt33-p78.jpg (1232 x 2000)
+### fahrenheit-1724-pt33-p78.jpg (1322 x 2000)
 - Shows: Page 78 of the same volume: Fahrenheit, "Experimenta & Observationes De Congelatione Aquae in Vacuo Factae" (his thermometer scale is described here).
-- Date and holder: item date 1724; archive.org item `jstor-103744`, leaf 2. Publisher field: Philosophical Transactions (1683-1775).
-- Source: https://archive.org/download/jstor-103744/page/leaf2_w1200.jpg (item page: https://archive.org/details/jstor-103744)
-- Licence: JSTOR "Early Journal Content" scan on archive.org. The archive.org record has no rights field; the work is public domain by age. The scan carries a non-commercial notice (see "Problems and limits").
+- Date and holder: a work of 1724; Internet Archive item `philtrans02211855` (Royal Society of London, uploaded 2011), page image 0. Collection: `philosophicaltransactions`.
+- Source: https://archive.org/details/philtrans02211855 (page image 0, full-size file; resized to 2000 px on the long side, JPEG quality 85).
+- Licence: public domain by age. The record carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0); the page image carries no notice and no footer (opened and viewed 2026-12-12). Replaces a copy from the JSTOR item `jstor-103744` (leaf 2), whose notice limits reuse to non-commercial purposes (decision of 2026-12-12: the book uses public-domain images only). The file was overwritten under the same name.
 - Test: Printed heading and page number.
-- Doubt: none recorded.
+- Doubt: The date field of the new record reads 1753, which is not the date of the paper (the description gives vol. 33, pp. 78 to 84).
 
 ### boerhaave-1732-elementa-title.jpg (1165 x 2000)
 - Shows: Title leaf of Boerhaave's *Elementa chemiae*, 1732.
@@ -535,19 +535,19 @@ Fetched by `code/ch03/get_ia_images.py`. Each file is a page image of a leaf of 
 - Test: Printed page number and table.
 - Doubt: Same item note.
 
-### cavendish-1783-pt73-p303.jpg (1374 x 2000)
-- Shows: Page 303 of the *Philosophical Transactions* vol. 73 (1783): Cavendish, "Observations on Mr. Hutchins's Experiments for Determining the Degree of Cold at which Quicksilver Freezes".
-- Date and holder: item date 1783; archive.org item `jstor-106496`, leaf 1. Publisher field: Philosophical Transactions of the Royal Society of London.
-- Source: https://archive.org/download/jstor-106496/page/leaf1_w1200.jpg (item page: https://archive.org/details/jstor-106496)
-- Licence: JSTOR "Early Journal Content" scan on archive.org. The archive.org record has no rights field; the work is public domain by age. The scan carries a non-commercial notice (see "Problems and limits").
+### cavendish-1783-pt73-p303.jpg (1394 x 2000)
+- Shows: Page 303 of the *Philosophical Transactions* vol. 73 (1783): Cavendish, "Observations on Mr. Hutchins's Experiments for Determining the Degree of Cold at which Quicksilver Freezes", "Read May 1, 1783".
+- Date and holder: a work of 1783; Internet Archive item `philtrans03035957` (Royal Society of London, uploaded 2011), page image 0. Collection: `philosophicaltransactions`.
+- Source: https://archive.org/details/philtrans03035957 (page image 0, full-size file; resized to 2000 px on the long side, JPEG quality 85).
+- Licence: public domain by age. The record carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0); the page image carries no notice and no footer (opened and viewed 2026-12-12). Replaces a copy from the JSTOR item `jstor-106496` (leaf 1), whose notice limits reuse to non-commercial purposes (decision of 2026-12-12: the book uses public-domain images only). The file was overwritten under the same name.
 - Test: Printed heading.
 - Doubt: none recorded.
 
-### cavendish-1783-pt73-p312.jpg (1374 x 2000)
-- Shows: Page 312 of the same paper: the passage on the heat of ice ("somewhat more than 150"), as cited in the chapter.
-- Date and holder: item date 1783; archive.org item `jstor-106496`, leaf 10. Publisher field: Philosophical Transactions of the Royal Society of London.
-- Source: https://archive.org/download/jstor-106496/page/leaf10_w1200.jpg (item page: https://archive.org/details/jstor-106496)
-- Licence: JSTOR "Early Journal Content" scan on archive.org. The archive.org record has no rights field; the work is public domain by age. The scan carries a non-commercial notice (see "Problems and limits").
+### cavendish-1783-pt73-p312.jpg (1394 x 2000)
+- Shows: Page 312 of the same paper: the passage on the heat of ice ("somewhat more than 150"), with the footnote on Dr. Black, as cited in the chapter.
+- Date and holder: a work of 1783; Internet Archive item `philtrans03035957` (Royal Society of London, uploaded 2011), page image 9. Collection: `philosophicaltransactions`.
+- Source: https://archive.org/details/philtrans03035957 (page image 9, full-size file; resized to 2000 px on the long side, JPEG quality 85).
+- Licence: public domain by age. The record carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0); the page image carries no notice and no footer (opened and viewed 2026-12-12). Replaces a copy from the JSTOR item `jstor-106496` (leaf 10), whose notice limits reuse to non-commercial purposes (decision of 2026-12-12: the book uses public-domain images only). The file was overwritten under the same name.
 - Test: Printed page number.
 - Doubt: none recorded.
 
@@ -591,25 +591,25 @@ Fetched by `code/ch03/get_ia_images.py`. Each file is a page image of a leaf of 
 - Test: Printed title.
 - Doubt: none recorded.
 
-### richmann-death-1755-pt49-p61.jpg (1273 x 2000)
-- Shows: Page 61 of the *Philosophical Transactions* vol. 49: "An Account of the Death of Mr. George William Richman".
-- Date and holder: item date 1755; archive.org item `jstor-104909`, leaf 1. Publisher field: Philosophical Transactions (1683-1775).
-- Source: https://archive.org/download/jstor-104909/page/leaf1_w1200.jpg (item page: https://archive.org/details/jstor-104909)
-- Licence: JSTOR "Early Journal Content" scan on archive.org. The archive.org record has no rights field; the work is public domain by age. The scan carries a non-commercial notice (see "Problems and limits").
+### richmann-death-1755-pt49-p61.jpg (1291 x 2000)
+- Shows: Page 61 of the *Philosophical Transactions* vol. 49: "An Account of the Death of Mr. George William Richman", "Read March 13, 1755".
+- Date and holder: a work of 1755; Internet Archive item `philtrans04619227` (Royal Society of London, uploaded 2011), page image 0. Collection: `philosophicaltransactions`.
+- Source: https://archive.org/details/philtrans04619227 (page image 0, full-size file; resized to 2000 px on the long side, JPEG quality 85).
+- Licence: public domain by age. The record carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0); the page image carries no notice and no footer (opened and viewed 2026-12-12). Replaces a copy from the JSTOR item `jstor-104909` (leaf 1), whose notice limits reuse to non-commercial purposes (decision of 2026-12-12: the book uses public-domain images only). The file was overwritten under the same name.
 - Test: Printed heading.
 - Doubt: none recorded.
 
-### richmann-death-1755-pt49-p69.jpg (1273 x 2000)
-- Shows: Page 69 of the same account.
-- Date and holder: item date 1755; archive.org item `jstor-104909`, leaf 9. Publisher field: Philosophical Transactions (1683-1775).
-- Source: https://archive.org/download/jstor-104909/page/leaf9_w1200.jpg (item page: https://archive.org/details/jstor-104909)
-- Licence: JSTOR "Early Journal Content" scan on archive.org. The archive.org record has no rights field; the work is public domain by age. The scan carries a non-commercial notice (see "Problems and limits").
+### richmann-death-1755-pt49-p69.jpg (1291 x 2000)
+- Shows: Page 69 of the same account (his birth on 11 July 1711 at Pernau, and the end of the account).
+- Date and holder: a work of 1755; Internet Archive item `philtrans04619227` (Royal Society of London, uploaded 2011), page image 8. Collection: `philosophicaltransactions`.
+- Source: https://archive.org/details/philtrans04619227 (page image 8, full-size file; resized to 2000 px on the long side, JPEG quality 85).
+- Licence: public domain by age. The record carries licenseurl `http://creativecommons.org/publicdomain/mark/1.0/` (Public Domain Mark 1.0); the page image carries no notice and no footer (opened and viewed 2026-12-12). Replaces a copy from the JSTOR item `jstor-104909` (leaf 9), whose notice limits reuse to non-commercial purposes (decision of 2026-12-12: the book uses public-domain images only). The file was overwritten under the same name.
 - Test: Printed page number.
 - Doubt: none recorded.
 
 ## Problems and limits (second run)
 
-- JSTOR "Early Journal Content" scans (items `jstor-*`): the archive.org record has no rights field. The works date from 1701 to 1783 and are public domain by age. JSTOR asks that this collection be used for non-commercial purposes. The ch02 manifest has the same notice. Decide before a commercial edition whether to replace these leaves. Files: the two Newton leaves, Taylor, the two Fahrenheit leaves, the two Cavendish 1783 leaves and the two Richmann death leaves (nine files).
+- JSTOR "Early Journal Content" scans (items `jstor-*`): resolved on 2026-12-12. The nine files that came from them (two Newton leaves, Taylor, two Fahrenheit leaves, two Cavendish 1783 leaves, two Richmann death leaves) were replaced by page images of the Internet Archive items `philtrans*` (Public Domain Mark 1.0, no notice). See `ch03/IMG-LICENCE-FIX.md`.
 - Boerhaave: the scan is the Leipzig reprint of 1732, not the Leiden print that the chapter cites.
 - Microfilm scans (Martine, *Enquiry*, Hales): dark borders on the leaf; the text is legible.
 - Cavendish pp. 346 and 348 are the 1921 print of his manuscript. Muirhead 1854 pp. 118 and 119 are a reprint of letters. Neither leaf is the original document.

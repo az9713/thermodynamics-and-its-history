@@ -4,7 +4,7 @@
 `code/ch03/add_figures.py` reads this file and inserts each figure into `chapter03.md`, after the paragraph that starts with the `after` text.
 The `section` field is checked against the nearest heading `## 3.k` above the anchor (`head` = before `## 3.1`). `{n}` becomes the number by order of appearance.
 Each caption keeps the caveat of its entry in `ch03/img/MANIFEST.md`. A fact from the chapter, not from the picture, names its section.
-Licence statements come from the manifest; the JSTOR notice is repeated in each caption of a JSTOR scan.
+Licence statements come from the manifest. The page scans of the Philosophical Transactions come from archive.org items philtrans* (Public Domain Mark 1.0, no use notice); no jstor-* scan is used as an image (see ch03/IMG-LICENCE-FIX.md).
 
 ### fig-timeline
 - section: head
@@ -28,7 +28,7 @@ Licence statements come from the manifest; the JSTOR notice is repeated in each 
 - lead: Fig. 3.{n} shows the two pages of Newton's paper of 1701 that hold the table.
 - files: img/newton-1701-pt270-p824.jpg ;; img/newton-1701-pt270-p825.jpg
 - alts: Printed page 824 of the Philosophical Transactions headed Scala Graduum Caloris ;; Printed page 825 with the table of the degrees of heat
-- caption: **Fig. 3.{n}.** Pages 824 and 825 of the *Philosophical Transactions*, no. 270 (1701): "Scala Graduum Caloris. Calorum Descriptiones & Figna", in Latin. Page 825 holds the table of §3.1. The archive.org record dates the item 1700; the chapter dates the paper 1701 ([Internet Archive](https://archive.org/details/jstor-102813), no rights field; public domain by age; the scan carries a notice that the JSTOR "Early Journal Content" may be used for non-commercial purposes; [Internet Archive](https://archive.org/details/jstor-102813), no rights field; public domain by age; the scan carries a notice that the JSTOR "Early Journal Content" may be used for non-commercial purposes).
+- caption: **Fig. 3.{n}.** Pages 824 and 825 of the *Philosophical Transactions*, no. 270 (1701): "Scala Graduum Caloris. Calorum Descriptiones & Figna", in Latin. Page 825 holds the table of §3.1. The date field of the archive.org record reads 1753, which is not the date of this paper; the chapter dates it 1701 ([Internet Archive](https://archive.org/details/philtrans07084697) item `philtrans07084697`, page images 0 and 1; public domain by age, a work of 1701; the record carries the Public Domain Mark 1.0 and the page images carry no use notice).
 
 ### fig-newton-table
 - section: 3.1
@@ -60,15 +60,15 @@ Licence statements come from the manifest; the JSTOR notice is repeated in each 
 - lead: Fig. 3.{n} shows Taylor's page and a portrait of Taylor.
 - files: img/taylor-1723-pt32-p291.jpg ;; img/taylor-goupy-npg-1720.jpg
 - alts: Printed page 291 of the Philosophical Transactions: an account of an experiment on the expansion of the liquor in the thermometer ;; Brook Taylor, half length, in a blue coat
-- caption: **Fig. 3.{n}.** Left: p. 291 of the *Philosophical Transactions*, vol. 32, Brook Taylor's "An Account of an Experiment, Made to Ascertain the Proportion of the Expansion of the Liquor in the Thermometer". The archive.org record dates the item 1722; the chapter cites 1723 ([Internet Archive](https://archive.org/details/jstor-103619), no rights field; public domain by age; the scan carries a notice that the JSTOR "Early Journal Content" may be used for non-commercial purposes). Right: Brook Taylor, painted by Louis Goupy in 1720, National Portrait Gallery, London ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taylor_Brook_Goupy_NPG.jpg), public domain).
+- caption: **Fig. 3.{n}.** Left: p. 291 of the *Philosophical Transactions*, vol. 32, Brook Taylor's "An Account of an Experiment, Made to Ascertain the Proportion of the Expansion of the Liquor in the Thermometer". The date field of the archive.org record reads 1753, which is not the date of the paper; the chapter cites 1723 ([Internet Archive](https://archive.org/details/philtrans06725368) item `philtrans06725368`, page image 0; public domain by age, a work of the 1720s; the record carries the Public Domain Mark 1.0 and the page image carries no use notice). Right: Brook Taylor, painted by Louis Goupy in 1720, National Portrait Gallery, London ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taylor_Brook_Goupy_NPG.jpg), public domain).
 
 ### img-fahrenheit
 - section: 3.2
 - after: Fahrenheit's experiments on water that stays liquid
 - lead: Fig. 3.{n} shows a plate and the first page of Fahrenheit's paper in the *Philosophical Transactions* of 1724.
 - files: img/fahrenheit-1724-pt33-plate.jpg ;; img/fahrenheit-1724-pt33-p78.jpg
-- alts: Engraved plate of the Philosophical Transactions with figures of a glass ball and a tube ;; Printed page 78 headed Experimenta et Observationes de Congelatione Aquae in Vacuo Factae
-- caption: **Fig. 3.{n}.** Left: a plate that goes with Fahrenheit's papers in the *Philosophical Transactions*, vol. 33 (1724). Right: p. 78, "Experimenta & Observationes De Congelatione Aquae in Vacuo Factae" ([Internet Archive](https://archive.org/details/jstor-103744), no rights field; public domain by age; the scan carries a notice that the JSTOR "Early Journal Content" may be used for non-commercial purposes; [Internet Archive](https://archive.org/details/jstor-103744), no rights field; public domain by age; the scan carries a notice that the JSTOR "Early Journal Content" may be used for non-commercial purposes).
+- alts: Engraved plate of the Philosophical Transactions with figures of a comet and of a glass ball on a stem ;; Printed page 78 headed Experimenta et Observationes de Congelatione Aquae in Vacuo Factae
+- caption: **Fig. 3.{n}.** Left: the plate lettered "Philosoph. Transact. No 382" at the end of Fahrenheit's paper in the *Philosophical Transactions*, vol. 33 (1724): Figs. 1 to 5 show a comet at several dates, and Fig. 6 shows a glass ball on a stem (p. 80 of the paper cites "Fig. 6" for a glass bulb). Right: p. 78, "Experimenta & Observationes De Congelatione Aquae in Vacuo Factae" ([Internet Archive](https://archive.org/details/philtrans02211855) item `philtrans02211855`, page images 8 and 0; public domain by age, a work of 1724; the record carries the Public Domain Mark 1.0 and the page images carry no use notice).
 
 ### img-boerhaave
 - section: 3.2
@@ -180,7 +180,7 @@ Licence statements come from the manifest; the JSTOR notice is repeated in each 
 - lead: Fig. 3.{n} shows an engraving of Richmann's death, drawn long after, and two pages of the account of it in the *Philosophical Transactions*.
 - files: img/richmann-death-scene-1863.png ;; img/richmann-death-1755-pt49-p61.jpg ;; img/richmann-death-1755-pt49-p69.jpg
 - alts: Engraving of a man struck by lightning in a room, with onlookers ;; Printed page 61 headed An Account of the Death of Mr. George William Richman ;; Printed page 69 of the same account
-- caption: **Fig. 3.{n}.** Left: the death of Richmann, struck by lightning in 1753; an imagined engraving of the 19th century (the Commons credit names a book of 1863), not a record of the event ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mort_du_Richmann.png), public domain). Centre and right: pp. 61 and 69 of the *Philosophical Transactions*, vol. 49, "An Account of the Death of Mr. George William Richman" ([Internet Archive](https://archive.org/details/jstor-104909), no rights field; public domain by age; the scan carries a notice that the JSTOR "Early Journal Content" may be used for non-commercial purposes; [Internet Archive](https://archive.org/details/jstor-104909), no rights field; public domain by age; the scan carries a notice that the JSTOR "Early Journal Content" may be used for non-commercial purposes).
+- caption: **Fig. 3.{n}.** Left: the death of Richmann, struck by lightning in 1753; an imagined engraving of the 19th century (the Commons credit names a book of 1863), not a record of the event ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mort_du_Richmann.png), public domain). Centre and right: pp. 61 and 69 of the *Philosophical Transactions*, vol. 49, "An Account of the Death of Mr. George William Richman" ([Internet Archive](https://archive.org/details/philtrans04619227) item `philtrans04619227`, page images 0 and 8; public domain by age, a work of 1755; the record carries the Public Domain Mark 1.0 and the page images carry no use notice).
 
 ### img-bordeaux
 - section: 3.6
@@ -300,7 +300,7 @@ Licence statements come from the manifest; the JSTOR notice is repeated in each 
 - lead: Fig. 3.{n} shows the first page of Cavendish's paper of 1783.
 - files: img/cavendish-1783-pt73-p303.jpg
 - alts: Printed page 303 of the Philosophical Transactions headed Observations on Mr. Hutchins's Experiments
-- caption: **Fig. 3.{n}.** P. 303 of the *Philosophical Transactions*, vol. 73 (1783): Cavendish, "Observations on Mr. Hutchins's Experiments for Determining the Degree of Cold at which Quicksilver Freezes" ([Internet Archive](https://archive.org/details/jstor-106496), no rights field; public domain by age; the scan carries a notice that the JSTOR "Early Journal Content" may be used for non-commercial purposes).
+- caption: **Fig. 3.{n}.** P. 303 of the *Philosophical Transactions*, vol. 73 (1783): Cavendish, "Observations on Mr. Hutchins's Experiments for Determining the Degree of Cold at which Quicksilver Freezes" ([Internet Archive](https://archive.org/details/philtrans03035957) item `philtrans03035957`, page image 0; public domain by age, a work of 1783; the record carries the Public Domain Mark 1.0 and the page image carries no use notice).
 
 ### img-enquiry
 - section: 3.9
@@ -348,7 +348,7 @@ Licence statements come from the manifest; the JSTOR notice is repeated in each 
 - lead: Fig. 3.{n} shows the page of Cavendish's paper with the footnote on Black and Wilke.
 - files: img/cavendish-1783-pt73-p312.jpg
 - alts: Printed page 312 of the Philosophical Transactions with the footnote on the heat of ice
-- caption: **Fig. 3.{n}.** P. 312 of the *Philosophical Transactions*, vol. 73 (1783): the passage on the heat of ice with its footnote (pp. 312 to 313) ([Internet Archive](https://archive.org/details/jstor-106496), no rights field; public domain by age; the scan carries a notice that the JSTOR "Early Journal Content" may be used for non-commercial purposes).
+- caption: **Fig. 3.{n}.** P. 312 of the *Philosophical Transactions*, vol. 73 (1783): the passage on the heat of ice with its footnote (pp. 312 to 313) ([Internet Archive](https://archive.org/details/philtrans03035957) item `philtrans03035957`, page image 9; public domain by age, a work of 1783; the record carries the Public Domain Mark 1.0 and the page image carries no use notice).
 
 ### img-black-watt-letters
 - section: 3.10
