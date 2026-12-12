@@ -37,7 +37,7 @@ Read `chNN/BRIEF.md` and `CHNN-PLAN.md`, and `ch03/CH03-FRAME.md` as the model o
 
 ## Stage W1b: images (haiku)
 
-Read the image list in the lives report of the chapter (`EVIDENCE.md`, the new PART) and `ch03/img/MANIFEST.md`. Download public-domain images only (PD by age, or PD mark); no CC BY or CC BY-SA. Retry an HTTP 429 after a wait. Write `chNN/img/` and `chNN/img/MANIFEST.md` (source URL, author, date, licence, caveat for each file). Aim for many: portraits, families, homes, institutions, title pages, apparatus plates.
+Read the image list in the lives report of the chapter (`EVIDENCE.md`, the new PART) and `ch03/img/MANIFEST.md`. Download public-domain images only (PD by age, or PD mark); no CC BY, CC BY-SA, CC BY-NC or CC0 (chapter 6 rule). No archive.org `jstor-*` page scans: their notice limits reuse to non-commercial purposes (decision 2026-12-12, ch06 REVIEW-B B1); find another scan of the same page. Retry an HTTP 429 after a wait. Write `chNN/img/` and `chNN/img/MANIFEST.md` (source URL, author, date, licence, caveat for each file). Aim for many: portraits, families, homes, institutions, title pages, apparatus plates.
 
 ## Stage W2: episodes (one agent per 2 episodes)
 
