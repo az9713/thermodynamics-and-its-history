@@ -11694,3 +11694,1718 @@ Notes to the table:
 
 14 Feb. 1821 Wednesday (Avogadro's paper read at Turin); 12 April 1819 Monday (Dulong and Petit memoir read); 30 Sept. 1813 Thursday (Avogadro, Réflexions, Annales 88); 30 Nov. 1826 Thursday (Davy's discourse; the day from the task, not printed in the text read); 4 Nov. 1813 Thursday (Wollaston read); 30 April 1814 Saturday (Annales 90 volume date); 3 Sept. 1814 Saturday (Ampère to Pictet, SEC); 8 Oct. 1814 Saturday (Berzelius to Gilbert).
 
+---
+
+# Chapter 13, "Carnot and Clapeyron: the motive power of fire" (1824 to 1878)
+
+Copied by script (`code/ch13/ch13_copy_step6.py`), word for word, from the four step 6 reports (`EVIDENCE.md` Part 16). Cite a row of this chapter as `13:L-T13-1`, `13:L-N13-1`, `13:L-K13-1`, `13:L-V13-1`.
+
+## Marks of the S6c agent (chapter 13; written by the integration agent, not by a step 6 agent)
+
+1. **What the S6c agent compared on the page image (6 items; all agree with the reports).** Scratch folder `~/AppData/Local/Temp/claude/s/ch13/s6c/`. (a) The theorem: Carnot 1824, p. 38 (IA `bub_gb_QX9iIWF3yOMC`, a Google scan; leaf = page + 11, leaf 49): "La puissance motrice de la chaleur est indépendante des agens mis en œuvre pour la réaliser; sa quantité est fixée uniquement par les températures des corps entre lesquels se fait en dernier résultat le transport du calorique" (L-T13-11, L-T13-12). (b) A number: p. 82 (leaf 93): "0,267 : 0,000372 :: 1000 : x, d'où x = 372/267 = 1,395 unités"; the arithmetic gives 1.3933 (asserted); 1000 units of heat falling from 1 degree to 0 degrees "en agissant sur l'air". (c) A quote and a tie document: p. 98 (leaf 109), footnote 1: "Ce principe, véritable fondement de la théorie des machines à vapeur, a été développé avec beaucoup de clarté, par M. Clément, dans un mémoire présenté à l'Académie des sciences, il y a quelques années. Ce mémoire n'a jamais été imprimé, mais j'en ai dû la connaissance à la complaisance de l'auteur." (d) A number that differs between prints: Clapeyron 1834, p. 185 (nd.edu PDF of 39 leaves; printed page = leaf + 152; leaf 33): the left column prints 1,586 (t = 0), 1,292, 1,142, 1,102, 1,072 and the right column 1,410, 1,365, 1,208, **1,106**, 1,078; the German print of 1843 has 1,115 and 1,076 (K-column of the report, section 2.3). (e) A date and an act: Procès-verbaux de l'Académie des sciences, tome VIII (IA `per_academie-des-sciences_academie-des-sciences_1824_8`; leaf = page - 1; leaf 117), p. 118, head "SÉANCE DU 26 JUILLET 1824" (a Monday): "M. Girard rend un compte verbal de l'ouvrage de M. S. Carnot, intitulé Réflexions sur la puissance motrice du feu." The minutes say "compte verbal" (a verbal account), not "rapport". The p. 113 of the same volume (leaf 112) is the sitting of Monday 19 July 1824 and has no Carnot item. (f) **New, not in any report:** Procès-verbaux, tome X, partie I, année 1832 (IA `per_academie-des-sciences_academie-des-sciences_1832_10`; leaf = page - 1; p. 173 = leaf 172, p. 174 = leaf 173), p. 173, head "SÉANCE DU 31 DÉCEMBRE 1832" (a Monday): "M. Clapeyron, ingénieur des mines, adresse un Mémoire sur la *Puissance mécanique de la chaleur*, dans lequel il cherche à démontrer, par le raisonnement et le calcul, plusieurs lois relatives à la chaleur dégagée par les compressions et aux quantités relatives des chaleurs latentes des vapeurs. MM. Arago, Poisson et Dulong sont chargés de l'examen de ce travail." Type D, IMG. See mark 4. Not re-read: the other pages of the reports.
+2. **The final Clapeyron file.** The coordinator's note says `ch13-clapeyron.md` was still being written after the S6c agent started and is final at 204,084 bytes (it was 198,769 bytes at 06:23). The copy script reads the file at run time and asserts its size is exactly 204,084 bytes and that line 1 is `STATUS: COMPLETE`. REPORT 16.3 holds that version.
+3. **Modern values (decision; the main agent's note).** Every modern value of this chapter comes from one cited table: NIST Special Publication 811 (Guide for the Use of the International System of Units), Appendix B.8 (conversion factors) and B.9 (temperature: K = degC + 273.15), read on 2026-12-12 at nist.gov/pml/special-publication-811. Values used: foot 0.3048 m (exact); kilogram-force 9.806 65 N (exact); kilocalorie IT 4186.8 J and kilocalorie th 4184 J (exact); kilocalorie (mean) 4190.02 J (not exact). The script is `code/ch13/ch13_modern_values.py` (prints PASS). Results [comparison by this book]: (i) one unit of heat (the heat for 1 kg of water for 1 degree) is 426.93 kg-force metres (kcal IT), 426.65 (th) or 427.26 (mean); the three differ by 0.14 per cent. (ii) The conversion 1000 / 2,70 = 370.37 kg m of the letter of 1878 is 13.2 to 13.3 per cent below the modern 426.9. (iii) The work per unit of heat per degree at 0 degC is J/T = 1.562 to 1.564 kg m: Carnot's 1,395 (air, p. 82, "1 degree to 0 degrees") is 10.7 to 10.8 per cent below it; Clapeyron's 1,41 (p. 181, at 0 degC) is 9.7 to 9.9 per cent below it; his recomputed 1,3968 is 10.6 to 10.7 per cent below; his 1,586 (p. 185, t = 0, the second series) is 1.4 to 1.5 per cent above it. The form J/T is modern knowledge (not in the print of 1834). (iv) 1/0,00375 = 266.67 (exact fraction 800/3) and Clapeyron's 267 are 2.37 and 2.25 per cent below 273.15. (v) The Cornish duty of 56 million (pounds raised one foot per bushel of 88 lb; the pound cancels) is 193,964 kg m per kg of coal; with Carnot's 3920 units of heat per kg of coal it is 49.48 kg m per unit of heat, 13.4 per cent of Carnot's 370.37 (the same ratio as 195 / 3920 = 1/20, with 195 printed). No modern value of the calorific value of coal is used: no cited table was found, so none is given. The temperature of Carnot's 1,395 is stated in the print only as "1 degree to 0 degrees".
+4. **The date of Clapeyron's memoir at the Académie (decision).** Barbin (2021, SEC) gives 31 December [1832] with no document cited; the lives report records it as "date per Barbin (reuse)". The Procès-verbaux (mark 1f, IMG) put an act on **Monday 31 Dec. 1832**: Clapeyron "adresse" (sends) the memoir; the commissaires are Arago, Poisson and Dulong. The minutes do not say that it was read. Differences from the print of 1834: the minutes call it "Puissance mécanique de la chaleur" (the print: "puissance motrice"); the summary in the minutes (compression heat and the latent heats of vapours) fits the contents of the print. The index of the volume of 1835 (the same tome X, OCR) lists "Commission Clapeyron, 173" (agrees with the image) and "Puissance mécanique de la chaleur, 175" (the image puts the item on p. 173; p. 175 is not read: not decided), and further pages **465, 467, 467 and 557** under "Clapeyron". Those pages are after p. 424 of the 1833 volume (OCR of the 1833 volume: pages 185 to 424), so by inference in 1834 or later; the item for 1834 (`per_academie-des-sciences_academie-des-sciences_1834_10`) returned HTTP 503 twice, so the pages were **not read**. A lead for step 8: they may hold a report or a later act of the commissaires. The report of the commissaires is still not found.
+5. **Carnot's theorem and the conservation of heat (decision).** The theorem of p. 38 rests on the impossibility of perpetual motion (pp. 20 to 22). The caloric model enters at pp. 9 to 10. The conservation of heat is named only in the footnote of p. 37, with the doubt that it "aurait besoin de l'examen le plus attentif" (theory report, summary item 1). The print has no "cycle", "réversible" or "second law". The chapter writes "derivation inside the caloric model; the gap is the conservation of heat" (the entry's label stands).
+6. **The number 370 and the notes (decision).** 370 (370,37 = 1000 / 2,70) is printed only in H. Carnot's letter (1878, p. 69). The note (p. 95) prints 2,70 and 7000 with no calculation and no date; the word "équivalent" is not in the note. The notes carry no date: H. Carnot says "postérieures à 1824 et antérieures à 1832" (p. 68). The letter says the notes are "dix ou quinze ans plus tôt" than Mayer and Joule; 1832 to 1842 is 10 years and 1824 to 1842 is 18 (asserted). The letter joins quotations of pp. 92, 94 and 95 of the Extrait with no page and no ellipsis. The note prints 8/1000 for 27/3500 (3.7 per cent above). The "manuscript" of the letter is "quatre cahiers" in the Comptes rendus of 16 Dec. 1878 (a Monday); the letter is dated Saturday 30 Nov. 1878. The Extrait names "mathématiques" and "autres sujets" in its title; pp. 89 to 102 hold physics only.
+7. **Carnot and Clément (decision; the visitor tie of the entry).** The entry says "Carnot attends Clément's lectures and cites his memoir (map, type D)". Documents: the footnote of p. 98 (mark 1c, IMG) is an act of each man: Clément's memoir was shown to Carnot "à la complaisance de l'auteur", and Carnot judges it in print; it gives no date and no lessons. Notice of 1878, p. 77 (type R): Carnot "fréquentait alors beaucoup M. Clément Desormes" (about 1828, four years after the book). "Attended the lectures" rests on the DSB, Hertz 2004 (search extracts) and Lervig; the one document pointed to (Baudot's notes, MS145 p. 148r, lesson 14) was not opened; the dates in print are 20 Jan. 1825 (Thursday, a lesson day) and 25 Jan. 1825 (Tuesday, not a lesson day). **Decision: the lectures are not decided; the chapter writes "Carnot cites Clément's unprinted memoir and says he owes it to the author's kindness" (type D), and "frequented" for 1828 (type R).** The entry is changed.
+8. **No tie between Carnot and Clapeyron (decision).** None found (Hertz 2004, H: "Les deux hommes ne se sont pas connus"). Clapeyron's print names "M. S. Carnot" at pp. 154, 155, 169 and 187 (citations of the book: use of work). Third parties name the two together in 1858: Reech (11 Jan. 1858: "les conséquences de MM. Carnot et Clapeyron") and Laboulaye (19 Apr. 1858); both are judgements in print (Comptes rendus vol. 46, OCR; the page images were not compared). The claims "Clapeyron saved Carnot's manuscripts" (Nature 1933, SEC) and "Clapeyron and Carnot never met" (lives, test 3: no document either way) are not supported by a document. The overlap in Paris was at most from Nov. 1831 to 24 Aug. 1832.
+9. **"Ignored until 1843" (decision).** Not supported as written: the English translation of 1837 (Scientific Memoirs vol. I, part III, pp. 347 to 376); the German editors of 1843 write that the essay was "bisher nur von Wenigen ... beachtet" (IMG); the Procès-verbal of 31 Dec. 1832 shows examiners named (mark 4). "Noticed by few before 1843" is supported by the German editors' own statement. The chapter writes the weak form.
+10. **Numbers that conflict (none corrected silently).** 267 has no source in the memoir (1/0,00375 = 266.67, p. 187; Gay-Lussac 1802: 266,66, a reading). Water: 1/C = 1,115 (pp. 183, 184) and 1,106 (p. 185 right column, mark 1d); the 1834 and the 1837 English prints both have 1,106 and 1,078, the German of 1843 has 1,115 and 1,076; Clausius's 1,22 follows 1,115 (clapeyron report 2.3, flag). 1/C = 1,41 recomputes to 1,3968. Four misprints (p. 169 inverted fraction; "1 + 0/0,421" and "C = 1/410", p. 186; φ(p, z), p. 189): the English keeps all four, the German corrects one. Carnot: 1,395 printed against 1,3933 computed (0.12 per cent); steam 1,112 against 1,1127; alcohol 1,230 against 1,2271 or 1,2126; 1,290 and 1,212 have no inputs printed (with Dalton's table 1,170 and 1,205); the footnote of p. 114 to 117 prints 30 million (104 000 kg m; 103 909 computed); the best Cornish engine 195 (193,96 computed); Carnot's first "55" of the Perkins engine is a misprint for 35 atmospheres; the OCR reads "1,43" where the print has 1,44 (exact 1,4345).
+11. **Dates in two forms (kept, none chosen).** Girard's presentation: Bibliographie de la France 12 June 1824 (Saturday), presented to the Académie Monday 14 June ("Carnot le fils", not identified in the minutes), the verbal account **Monday 26 July 1824 (minutes, IMG, mark 1e)** against 28 July (Hertz, SEC; a Wednesday): the image decides 26 July. Girard's review in the Revue encyclopédique: pages 411 to 412 (image) against 411 to 414 (the cross-reference in the Revue itself and the DSB; the review ends on p. 412); the Procès-verbaux index says p. 138 for the report that the image puts on p. 118. Clapeyron's birth: 26 Jan. or 26 Feb. 1799. His chair at the École des ponts: 2 Oct. 1844 or 1852. His election: 22 Mar. 1858 (Comptes rendus; Barbin's 1848 is refuted); the interval from the memoir is 26 years by the years and 25 years and 81 days by the dates (asserted). Hippolyte's birth: 6 Apr. 1801 (BnF; Monday) against 6 Oct. (Wikipedia fr). Woolf's death 16 or 26 Oct. 1837. Giddy's birth 1767 (Nature: 1769). Lazare Carnot's exile 1815 or 1816. Penydarren 21 or 22 Feb. 1804. Clément's birth 1779 (one Cnum record: 1769).
+12. **The printing of 1824 (kept as a lead, unreconciled).** The lives report (S17, S26) gives a printer's invoice of 2 June 1824 (a Wednesday) for 600 copies at the author's expense (Bertrand and Lemort 2024, SEC). The theory report did not find a copy count (a lead in Fox 1986, closed). Both are kept: the statement is secondary and the invoice itself was not seen.
+13. **"Carnot's papers were burnt after his death" (decision).** Not supported by a document read: the Notice (pp. 67 to 80) and the letter of 30 Nov. 1878 do not say it; a word search of the whole 1878 volume gave no hit; the Notice says that "des cahiers de brouillons" survive. The claim is in the DSB and in Nature 1933 (SEC). The chapter writes "the Notice does not say it".
+14. **Images.** The lives report Part G lists 28 Commons files that the file pages print as public domain (25 counted). The brief's rule (PIPELINE W1b, 2026-12-12) is stricter: public domain only; no CC BY, BY-SA, BY-NC or CC0; no `jstor-*` scans; no Gallica or BnF-sourced files; no file that is public domain in the US only. Google scans of Carnot 1824 (this S6c agent used them for reading) are allowed as images under the rule, the "digitized by Google" mark being a request and not a licence; prefer a non-Google scan if one exists. Cautions: I3 (the source line names the sitter Lazare, not Sadi; use I1 or I2); I10 (annales.org: "to ask"); I9, I11, I12 and I13 (no author or source on the page; I9 and I11 have none at all); I25 (third-party claims named on the page); I1's holder is not printed. The Commons API answered HTTP 429 for four files in this session (Lamé, Trevithick Linnell, the National Trust copy, "Catch me who can"), so their licence fields were not re-read by the S6c agent (the lives report read them). 16 of 21 files spot-checked answered "Public domain". The image agent (W1b) must read each licence template and exclude files that are public domain in the US only. Excluded: Sadi Carnot polytechnique.jpg (CC0), Woolfsche Balanciermaschine (CC BY-SA 2.5), the Wellcome files (CC BY), the replicas photographed by others. No portrait of Clément, Desormes or Woolf found. The leaf numbers of the e-rara volume of 1878 (title page, frontispiece) were not recorded by the lives agent.
+15. **Chapters 11 and 12 are not yet integrated.** Chapter 13 relies on them for: Clément and Desormes 1819 (read in `ch11-sound.md` source 4: Journal de physique tome LXXXIX, Nov. 1819, pp. 321 to 346, a memoir presented to the Institut in Sept. 1812; it prints the absolute zero, 267.5 and 266.66 degrees below ice, and **no ratio of the specific heats**; Laplace computes 1,354 from it; Carnot cites a memoir of Clément alone); Delaroche and Bérard (`ch11-heats.md`: Annales de chimie 85, p. 155, air 0.2669 against water per weight, the mean of 0.2498, 0.2813 and 0.2697 spanning 12.6 per cent; Carnot's 0,267 is its rounding); Gay-Lussac and Welter (1,3748; chapter 11); Dulong (`ch12-gases.md`: Annales 41, 1829, k = 1,421 for air, hence the later "1,410" of Rankine is not Dulong's print) and Dulong and Petit 1818; Petit 1818 (vis viva for machines; 17 kg m from steam against 72.2 kg m from the same heat in air; Carnot not named). All four reports of chapter 12 and two of chapter 11 are COMPLETE; the other two of chapter 11 (sound, theory) are PARTIAL. Raw reports were read only where needed. Row ids of those chapters are not cited; cite the raw reports by file and section until chapters 11 and 12 are integrated.
+16. **Rows that repeat a row of this chapter or an earlier chapter.** The S6c agent scanned `LEDGER.md` for Carnot and Clapeyron (39 lines; all in chapter 17, Clausius 1850 and Thomson 1851, which name them by reference). No row of chapters 3 to 10 repeats a row of chapter 13 by claim. Reuse by reference: the engine data and Watt's duty (chapter 4, `4:L-H4-13` to `4:L-H4-15`: Watt's proposal 1778, Smeaton 1775, the Cornish table of 1830); the steam table and Dalton's vapour tensions (chapter 9); Gay-Lussac's 1802 coefficient (chapter 9, `ch09-essays.md`); Gay-Lussac's volumes (chapter 10). The lives report reuses step 5 for Clapeyron's letters (`EVIDENCE.md` step 5 lines 3442 to 3468).
+17. **Not done by the S6c agent.** No page image was read beyond the six items of mark 1. The Procès-verbaux for 1834 were not read (HTTP 503). The Comptes rendus images of 1858 (Reech, Laboulaye) were not compared. No new search for Baudot's MS145, the commissaires' report, the plate of 1824, Lean, Farey or Woolf's patent. The reports' OCR-only statements are labelled as the agents labelled them. Git Bash failed for the step 6 agents (the shell set-up takes up the limit of the shell); PowerShell and Python were used. No result depends on the failure.
+
+
+## Rows from the theory report (prefix L-T13; 37 rows)
+
+### L-T13-1
+- claim: The book was printed in Paris at the shop of the bookseller Bachelier, quai des Augustins no. 55, in 1824; the author is named "S. Carnot, ancien élève de l'Ecole polytechnique".
+- class: act
+- source: Carnot, Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance, Paris, Bachelier, 1824, title page; first printing.
+- type: D
+- quote: "Par S. CARNOT, ANCIEN ÉLÈVE DE L'ÉCOLE POLYTECHNIQUE. A PARIS, CHEZ BACHELIER, LIBRAIRE, QUAI DES AUGUSTINS, N°. 55. 1824."
+- translation: "By S. Carnot, former pupil of the École polytechnique. In Paris, at Bachelier's, bookseller, quai des Augustins, no. 55. 1824." (translation by the agent)
+- edition opened: `bub_gb_QX9iIWF3yOMC`, leaf 10, IMG (thumbnail size; text confirmed by OCR).
+- note: no month and no printer's name. The words "chez Bachelier" say where the book was on sale; they do not say who paid for the printing.
+
+### L-T13-2
+- claim: The print of 1824 carries no dedication, no preface, no date of reading, no presentation to the Académie des sciences and no name of an addressee.
+- class: act (negative)
+- source: same, leaves 1 to 12 and leaf 129 (p. 118).
+- type: D
+- quote: not applicable (absence). The text starts with "Personne n'ignore que la chaleur peut être la cause du mouvement" (p. 1).
+- translation: "Nobody is unaware that heat can be the cause of motion." (translation by the agent)
+- edition opened: leaves 8, 10, 12, 129, IMG at thumbnail size.
+- note: "not found" is the verdict for story (e) ("the book states a date of reading or a presentation at the Académie"). A document outside the book (a report of the Académie, the Bibliographie de la France) was not searched in this source (see source 3).
+
+### L-T13-3
+- claim: Carnot names Savery, Newcomen, "Smeathon", Watt, Woolf and "Trevetick" as the creators of the fire engine.
+- class: content of a paper (judgement in print)
+- source: Carnot 1824, p. 6.
+- type: D
+- quote: "Savery, Newcomen, Smeathon, le célèbre Watt, Woolf, Trevetick et quelques autres ingénieurs anglais, sont les véritables créateurs de la machine à feu"
+- translation: "Savery, Newcomen, Smeaton, the famous Watt, Woolf, Trevithick and some other English engineers are the true creators of the fire engine" (translation by the agent; the print's spellings "Smeathon" and "Trevetick")
+- edition opened: leaf 17, IMG.
+- note: judgement in print, no tie shown. No date, no title of a work and no number of any of these builders is cited in pp. 1 to 59.
+
+### L-T13-4
+- claim: Carnot says in 1824 that the theory of the fire engines is little advanced and that improvements are "presque au hasard".
+- class: motive (statement of the author about the state of the field)
+- source: Carnot 1824, p. 6.
+- type: D
+- quote: "leur théorie est fort peu avancée, et les essais d'amélioration tentés sur elles sont encore dirigés presque au hasard."
+- translation: "their theory is very little advanced, and the attempts at improvement made on them are still directed almost at random" (translation by the agent)
+- edition opened: leaf 17, IMG.
+- note: none.
+
+### L-T13-5
+- claim: Carnot's definition of "puissance motrice": the useful effect that a motor can produce, assimilated to the raising of a weight to a height, measured by weight times height.
+- class: content of a paper (definition)
+- source: Carnot 1824, p. 6 footnote (1).
+- type: D
+- quote: "Nous nous servons ici de l'expression puissance motrice pour désigner l'effet utile qu'un moteur est capable de produire. Cet effet peut toujours être assimilé à l'élévation d'un poids à une certaine hauteur; il a, comme on sait, pour mesure le produit du poids multiplié par la hauteur dont il est censé élevé."
+- translation: "We use here the expression motive power to denote the useful effect that a motor can produce. This effect can always be assimilated to the raising of a weight to a certain height; it has, as is known, for measure the product of the weight multiplied by the height to which it is supposed raised." (translation by the agent)
+- edition opened: leaves 17 and 18, IMG for the beginning (leaf 17), OCR for the end.
+- note: the print of p. 7 has "vapeur motrice du feu" for "puissance motrice du feu" (misprint, IMG).
+
+### L-T13-6
+- claim: Carnot states that the motive power of steam engines comes from the transport of caloric from a hot to a cold body and not from a consumption of caloric.
+- class: content of a paper (model of heat)
+- source: Carnot 1824, pp. 10 to 11.
+- type: D
+- quote: "La production de la puissance motrice est donc due, dans les machines à vapeur, non à une consommation réelle du calorique, mais à son transport d'un corps chaud à un corps froid, c'est-à-dire à son rétablissement d'équilibre"
+- translation: "The production of motive power is thus due, in steam engines, not to a real consumption of caloric, but to its transport from a hot body to a cold body, that is to its restoration of equilibrium" (translation by the agent)
+- edition opened: leaf 21 (p. 10), OCR; the italic words seen at thumbnail size.
+- note: stated for the steam engine; extended to "toute machine à feu" at p. 14 (OCR).
+
+### L-T13-7
+- claim: Carnot uses the impossibility of perpetual motion to prove that no method gives more motive power than steam used with no useless restoration of equilibrium, and presents this proof as a sketch.
+- class: content of a paper (derivation)
+- source: Carnot 1824, pp. 20 to 22.
+- type: D
+- quote: "ce serait là, non seulement le mouvement perpétuel, mais une création indéfinie de force motrice sans consommation ni de calorique ni de quelque autre agent que ce soit. Une semblable création est tout-à-fait contraire aux idées reçues jusqu'à présent, aux lois de la mécanique et de la saine physique; elle est inadmissible"; and "Celle-ci ne doit être considérée que comme un aperçu."
+- translation: "that would be not only perpetual motion but an unlimited creation of motive force without consumption either of caloric or of any other agent. Such a creation is entirely contrary to the ideas received up to now, to the laws of mechanics and of sound physics; it is inadmissible"; and "This one is to be regarded only as a sketch." (translation by the agent)
+- edition opened: leaves 32 and 33, IMG.
+- note: the author announces a second, "plus rigoureuse" demonstration at p. 29.
+
+### L-T13-8
+- claim: In a footnote of 1824 Carnot says that the phenomena of heat and of electricity can only be "des mouvemens quelconques de corps" and so are subject to the laws of mechanics.
+- class: content of a paper (statement of the author's view)
+- source: Carnot 1824, p. 21 footnote (1).
+- type: D
+- quote: "mais peut-on concevoir les phénomènes de la chaleur et de l'électricité comme dus à autre chose qu'à des mouvemens quelconques de corps, et comme tels ne doivent-ils pas être soumis aux lois générales de la mécanique?"
+- translation: "but can one conceive the phenomena of heat and of electricity as due to anything other than some motions of bodies, and as such must they not be subject to the general laws of mechanics?" (translation by the agent)
+- edition opened: leaf 32, IMG.
+- note: a rhetorical question in the print, used as the premise for the impossibility of perpetual motion; in the same pages the text speaks of caloric transported. No consequence is drawn about the nature of heat in pp. 1 to 59. This sentence is the only place of pp. 1 to 59 where heat is said to be a motion.
+
+### L-T13-9
+- claim: Carnot says that the matter is "tout à fait nouvelle" and that he must use "des expressions encore inusitées".
+- class: content of a paper (priority claim by the author about his own subject)
+- source: Carnot 1824, p. 28 footnote (1).
+- type: D
+- quote: "La matière ici traitée étant tout à fait nouvelle, nous sommes forcés d'employer des expressions encore inusitées et qui n'ont peut-être pas toute la clarté désirable."
+- translation: "The matter treated here being entirely new, we are forced to use expressions still unusual and which perhaps do not have all the desirable clearness." (translation by the agent)
+- edition opened: leaf 39, IMG.
+- note: attached to the phrase "la hauteur de sa chute" (the height of the fall of caloric).
+
+### L-T13-10
+- claim: Carnot cites Laplace for the heating of air by sudden compression and cites an experiment of Gay-Lussac and Welter as the only fact that can be opposed.
+- class: content of a paper (judgement in print)
+- source: Carnot 1824, pp. 30 to 31, footnote of p. 29.
+- type: D
+- quote: "M. de Laplace a fait voir que, pour soumettre exactement ces résultats à la théorie et au calcul, il fallait admettre l'échauffement de l'air par une compression subite." and "Le seul fait qui puisse être opposé à ceux-ci est une expérience de MM. Gay-Lussac et Welter, décrite dans les Annales de physique et de chimie."
+- translation: "M. de Laplace has shown that, to bring these results exactly under theory and calculation, one had to admit the heating of air by a sudden compression." and "The only fact that can be opposed to these is an experiment of Messrs. Gay-Lussac and Welter, described in the Annales de physique et de chimie." (translation by the agent)
+- edition opened: leaf 41, IMG.
+- note: no volume or page for Laplace or for the first Gay-Lussac and Welter citation here (the later citation, p. 59: juillet 1822, p. 267). The OCR text had suggested the name of Laplace at about p. 39; the image puts it at p. 30.
+
+### L-T13-11
+- claim: Carnot writes that his demonstration assumes that a body returned to its initial state contains the same quantity of heat, and adds that the foundations of the theory of heat "auraient besoin de l'examen le plus attentif".
+- class: content of a paper (assumption named by the author)
+- source: Carnot 1824, p. 37 footnote (1).
+- type: D
+- quote: "nous supposerons, dis-je, que ce corps se trouve contenir la même quantité de chaleur qu'il contenait d'abord, ou autrement, que les quantités de chaleur absorbées ou dégagées dans ses diverses transformations sont exactement compensées. Ce fait n'a jamais été révoqué en doute; il a été d'abord admis sans réflexion et vérifié ensuite dans beaucoup de cas par les expériences du calorimètre. Le nier, ce serait renverser toute la théorie de la chaleur, à laquelle il sert de base. Au reste, pour le dire en passant, les principaux fondemens sur lesquels repose la théorie de la chaleur auraient besoin de l'examen le plus attentif. Plusieurs faits d'expérience paraissent à peu près inexplicables dans l'état actuel de cette théorie."
+- translation: "we shall suppose, I say, that this body contains the same quantity of heat that it contained at first, or, otherwise, that the quantities of heat absorbed or given out in its various transformations are exactly compensated. This fact has never been called in doubt; it was first admitted without reflection and verified afterwards in many cases by the experiments of the calorimeter. To deny it would be to overturn the whole theory of heat, of which it is the base. For the rest, to say it in passing, the principal foundations on which the theory of heat rests would need the most attentive examination. Several facts of experiment appear almost inexplicable in the present state of this theory." (translation by the agent)
+- edition opened: leaf 48, IMG.
+- note: this is the sentence that step 5 cites. The "examen le plus attentif" sentence is about "les principaux fondemens" of the theory of heat, with no named alternative and no date; it is in the book of 1824 (not in the notes of 1878).
+
+### L-T13-12
+- claim: The theorem: the motive power of heat is independent of the agents and fixed only by the temperatures of the bodies between which the caloric is transported.
+- class: content of a paper (derivation, result)
+- source: Carnot 1824, p. 38.
+- type: D
+- quote: "La puissance motrice de la chaleur est indépendante des agens mis en œuvre pour la réaliser; sa quantité est fixée uniquement par les températures des corps entre lesquels se fait en dernier résultat le transport du calorique."
+- translation: "The motive power of heat is independent of the agents put to work to realise it; its quantity is fixed only by the temperatures of the bodies between which the transport of caloric is made in the last result." (translation by the agent)
+- edition opened: leaf 49, IMG.
+- note: the next paragraph states the condition "chacune des méthodes ... atteint la perfection dont elle est susceptible".
+
+### L-T13-13
+- claim: Carnot credits Poisson with the datum that air heats by 1 degree under a sudden compression of 1/116.
+- class: content of a paper (credit)
+- source: Carnot 1824, p. 43 text and footnote (1).
+- type: D
+- quote: "L'air atmosphérique doit s'élever de 1° centigrade, lorsqu'il éprouve par la compression subite une réduction de volume de 1/116" and "M. Poisson, à qui cette donnée est due"
+- translation: "Atmospheric air must rise by 1 degree centigrade when it undergoes by sudden compression a reduction of volume of 1/116" and "M. Poisson, to whom this datum is due" (translation by the agent)
+- edition opened: leaf 54, IMG.
+- note: use of work, no tie. No title or date of Poisson's work is cited (chapter 11 owns Poisson 1823).
+
+### L-T13-14
+- claim: Carnot cites the experiments of Dulong and Petit (Annales de physique et de chimie, Feb. 1818, tome 7, p. 122) and of Davy and Faraday as verifications of the laws of Mariotte and of Gay-Lussac and Dalton.
+- class: content of a paper (credit)
+- source: Carnot 1824, p. 51 footnote (1).
+- type: D
+- quote: "les expériences de MM. Dulong et Petit. (Voy. Annales de physique et de chimie, février 1818, tome 7, page 122.) On peut citer encore des expériences plus récentes de MM. Davy et Faraday."
+- translation: "the experiments of Messrs. Dulong and Petit. (See Annales de physique et de chimie, February 1818, volume 7, page 122.) One may cite also more recent experiments of Messrs. Davy and Faraday." (translation by the agent)
+- edition opened: leaf 62, IMG.
+- note: judgement in print and use of work; no reply is shown. The volume number of the Annales is read as "tome 7" on the image.
+
+### L-T13-15
+- claim: Carnot cites the ratio of the specific heats of air by Gay-Lussac and Welter as 1,3748 (Annales de physique et de chimie, juillet 1822, p. 267; also the Mécanique céleste) and says his own value (267 + 116)/267 = 1,44 differs from it by 1/20.
+- class: content of a paper (use of work; comparison)
+- source: Carnot 1824, p. 59 footnote and its end on p. 60.
+- type: D
+- quote: "d'après MM. Gay-Lussac et Welter, 1,3748" and "au nombre (267 + 116)/267 = 1,44, qui en diffère de 1/20"
+- translation: "according to Messrs. Gay-Lussac and Welter, 1.3748" and "to the number (267 + 116)/267 = 1.44, which differs from it by 1/20" (translation by the agent)
+- edition opened: leaves 70 and 71, IMG.
+- note: the exact fraction is 1.4345 (rounds to 1.43); (1.44 - 1.3748)/1.3748 = 1/21.1; the author's rounding "1/20" is within 5 per cent of that (script: FLAG for the "1,44").
+
+### L-T13-16
+- claim: Carnot states that the reader is supposed to be "au courant des derniers progrès de la physique moderne" on gases and heat.
+- class: content of a paper (audience)
+- source: Carnot 1824, p. 39 footnote (1) (and p. 9: the reader is supposed to know the steam engine superficially).
+- type: D
+- quote: "Nous supposerons, dans ce qui va suivre, le lecteur au courant des derniers progrès de la physique moderne, en ce qui concerne les substances gazeuses et la chaleur."
+- translation: "We shall suppose in what follows the reader up to date with the latest progress of modern physics concerning gaseous substances and heat." (translation by the agent)
+- edition opened: leaf 50, OCR.
+- note: none.
+
+### L-T13-17
+- claim: H. Carnot sent the manuscripts to the Académie des sciences on 30 November 1878, asking that the manuscript of Sadi Carnot be placed in the Archives de l'Institut.
+- class: act
+- source: Lettre adressée à M. le Président et à MM. les Membres de l'Académie des Sciences, par M. H. Carnot, Sénateur, in Réflexions sur la puissance motrice du feu, Paris, Gauthier-Villars, 1878, p. 67.
+- type: R (the editor's statement about his own act; the letter is a document of 1878)
+- quote: "j'ai l'honneur de vous adresser le manuscrit même de mon frère, avec prière de vouloir bien en ordonner le dépôt dans les Archives de l'Institut, où il pourra toujours être consulté."
+- translation: "I have the honour to send you my brother's manuscript itself, with the request that you order its deposit in the Archives of the Institut, where it can always be consulted." (translation by the agent)
+- edition opened: e-rara 10.3931/e-rara-60458, pdf p. 83 (index), IMG.
+- note: the letter does not say where the manuscript was before. The receipt is in the Comptes rendus of 16 Dec. 1878 (row L-T13-18). The letter does not name the editor of the notes besides "H. Carnot".
+
+### L-T13-18
+- claim: The Académie received the new edition and the manuscript on Monday 16 December 1878; the President presented them "au nom de la famille Carnot".
+- class: act
+- source: Comptes rendus hebdomadaires des séances de l'Académie des sciences, t. 87 (1878), issue of 16 Dec. 1878, "CORRESPONDANCE", p. 967 (the number is printed above the heading; OCR).
+- type: R (report of the Académie, 1878)
+- quote: "M. le Président présente à l'Académie, pour être déposés à la bibliothèque de l'Institut, au nom de la famille Carnot: 1° Un exemplaire imprimé d'une nouvelle édition du Mémoire publié en 1824 par Sadi Carnot ... avec addition de Fragments inédits trouvés dans les papiers de l'auteur, et d'une Notice biographique par M. H. Carnot; 2° Le manuscrit de ce Mémoire et des fragments nouveaux, en quatre cahiers, écrits en entier de la main de Sadi Carnot." And: "que l'Académie reçoit avec reconnaissance."
+- translation: "The President presents to the Académie, to be deposited in the library of the Institut, in the name of the Carnot family: 1. a printed copy of a new edition of the memoir published in 1824 by Sadi Carnot ... with the addition of unpublished fragments found in the author's papers and of a biographical notice by M. H. Carnot; 2. the manuscript of this memoir and of the new fragments, in four notebooks, written entirely in the hand of Sadi Carnot." (translation by the agent)
+- edition opened: IA `comptes-rendus-hebdomadaires-academie-des-sciences_1878-12-16_87_25` (djvu text), OCR.
+- note: the place of deposit here is "la bibliothèque de l'Institut"; the letter says "les Archives de l'Institut". The Comptes rendus print the full letter after this paragraph (the first lines are the same as p. 67 of the edition).
+
+### L-T13-19
+- claim: H. Carnot dates the notes only as "après 1824, avant 1832" and says that he cannot give a precise date.
+- class: judgement in print (1878)
+- source: letter, p. 68.
+- type: R
+- quote: "sans pouvoir assigner une date précise aux notes manuscrites de Sadi Carnot, on sait, du moins, qu'elles sont postérieures à 1824 et antérieures à 1832, époques, l'une de la publication de son Ouvrage et l'autre de sa mort."
+- translation: "without being able to give a precise date to Sadi Carnot's manuscript notes, one knows at least that they are later than 1824 and earlier than 1832, the dates of the publication of his book and of his death." (translation by the agent)
+- edition opened: pdf p. 84 (index), OCR.
+- note: the letter does not say how "on sait". No note is dated in the print.
+
+### L-T13-20
+- claim: H. Carnot says that the law of equivalence was unknown to Sadi Carnot himself when he wrote the book, and that the notes object to the matter-of-caloric hypothesis, which Sadi Carnot "avait prise pour point de départ" in the book.
+- class: judgement in print (1878)
+- source: letter, pp. 68 and 69.
+- type: R
+- quote: "Ces lois, la loi d'équivalence du moins, était ignorée de tous, et de Sadi Carnot lui-même, lorsqu'il composa son livre. Elle se dégagea peu à peu dans la suite de ses travaux." And: "Les Notes de Sadi Carnot contiennent une série d'objections contre l'hypothèse de la matérialité du calorique, hypothèse admise presque universellement jusqu'alors, sous l'autorité des plus grands noms, et que lui-même avait prise pour point de départ dans ses Réflexions sur la puissance motrice du feu."
+- translation: "These laws, the law of equivalence at least, were unknown to all, and to Sadi Carnot himself, when he composed his book. It came out little by little in the course of his work." "The notes of Sadi Carnot contain a series of objections against the hypothesis of the materiality of caloric, a hypothesis accepted almost universally until then, under the authority of the greatest names, and which he himself had taken as the starting point in his Réflexions sur la puissance motrice du feu." (translation by the agent)
+- edition opened: pdf pp. 84 (OCR) and 85 (IMG).
+- note: for story 3. This is the editor's account (1878, 46 years after the death). It gives the 1824 belief and the later objections in one paragraph, and gives no order of notes.
+
+### L-T13-21
+- claim: The letter names Clausius, Clapeyron, Mayer, Colding and Joule; it does not name Hirn.
+- class: judgement in print (1878)
+- source: letter, p. 68 (OCR); pp. 69 to 70.
+- type: R
+- quote: "dont plus tard Clausius a démontré l'exactitude en dehors de toute hypothèse sur la nature de la chaleur"; "dix ans plus tard, Clapeyron remit en lumière"; "les découvertes de Mayer, de Colding et de Joule".
+- translation: "of which Clausius later proved the exactness apart from any hypothesis on the nature of heat"; "ten years later, Clapeyron brought to light again"; "the discoveries of Mayer, of Colding and of Joule". (translation by the agent)
+- edition opened: pdf p. 84, OCR.
+- note: "dix ans plus tard" counted from 1824 gives 1834 (the Clapeyron memoir; see `ch13-clapeyron.md`). The letter also says that Mayer and Joule "n'eurent pas connaissance des travaux de leur prédécesseur".
+
+### L-T13-22
+- claim: The number 370 kg·m per unit of heat is printed in the letter as "1000/2,70", and not in the note.
+- class: calculation by the editor (a conversion), with a judgement in print
+- source: letter, p. 69; note p. 95.
+- type: R (the number 370); D (the number 2,70 in the note)
+- quote: "Elle équivaut donc à 1000 kilogrammètres, et par conséquent l'unité de chaleur correspondrait, d'après cette note, à 1000/2,70 ou à 370 kilogrammètres." The note: "la production d'une unité de puissance motrice nécessite la destruction de 2,70 unités de chaleur."
+- translation: "It is therefore equal to 1000 kilogrammetres, and consequently the unit of heat would correspond, according to this note, to 1000/2.70 or to 370 kilogrammetres." (translation by the agent)
+- edition opened: pdf p. 85 (IMG, p. 69) and pdf p. 113 (IMG, p. 95).
+- note: 1000/2,70 = 10000/27 = 370,370... (script). The letter uses the conditional "correspondrait". Chapter 15 owns the equivalent.
+
+### L-T13-23
+- claim: H. Carnot gives Mayer's number as 365 kg·m (1842) and "425" after Joule, and says that the note's value was "un peu plus voisine de la vérité que celle de Mayer".
+- class: judgement in print (1878)
+- source: letter, p. 69.
+- type: R
+- quote: "En 1842, Mayer ... arriva au nombre de 365 kilogrammètres. Depuis les expériences de Joule, on a généralement adopté le nombre 425 pour l'équivalent mécanique d'une unité de chaleur." "cette valeur était même un peu plus voisine de la vérité que celle de Mayer."
+- translation: "In 1842 Mayer ... arrived at the number 365 kilogrammetres. Since the experiments of Joule, the number 425 has generally been adopted for the mechanical equivalent of a unit of heat." "this value was even a little nearer to the truth than Mayer's." (translation by the agent)
+- edition opened: pdf p. 85, IMG.
+- note: against 425, 370,37 is 12,9 per cent below and 365 is 14,1 per cent below; against 426,93 (modern, agent's calculation) 13,2 and 14,5 per cent. The letter's claim holds as arithmetic.
+
+### L-T13-24
+- claim: The notes reject the hypothesis of caloric as matter, in the print of p. 90, and say that the facts against it include friction, the pneumatic machine and the expansion of air.
+- class: content of a note (undated)
+- source: Extrait, p. 90 to 91.
+- type: D
+- quote: "Lorsqu'une hypothèse ne suffit plus à l'explication des phénomènes, elle doit être abandonnée. C'est le cas où se trouve l'hypothèse par laquelle on considère le calorique comme une matière, comme un fluide subtil." "Ainsi la chaleur est créée par le mouvement. Si elle est une matière, il faut admettre que la matière est créée par le mouvement."
+- translation: "When a hypothesis no longer suffices to explain the phenomena, it must be abandoned. That is the case of the hypothesis by which caloric is considered as a matter, as a subtle fluid." "So heat is created by motion. If it is a matter, one must admit that matter is created by motion." (translation by the agent)
+- edition opened: pdf pp. 108 and 109, OCR.
+- note: the sentence "Lorsqu'une hypothèse ..." is a rule; the note applies it to the caloric. No date.
+
+### L-T13-25
+- claim: The note proposes as a hypothesis that heat is the result of a motion, and in the same page says what it cannot yet explain.
+- class: content of a note
+- source: Extrait, p. 92.
+- type: D
+- quote: "Qu'il nous soit permis de faire ici une hypothèse sur la nature de la chaleur." "La chaleur est donc le résultat d'un mouvement. Alors il est tout simple qu'elle puisse se produire par la consommation de puissance motrice et qu'elle puisse produire cette puissance." "il serait difficile de dire pourquoi, dans le développement de la puissance motrice par la chaleur, un corps froid est nécessaire, pourquoi, en consommant la chaleur d'un corps échauffé, on ne peut pas produire du mouvement."
+- translation: "Let us be permitted to make here a hypothesis on the nature of heat." "Heat is therefore the result of a motion. Then it is quite simple that it can be produced by the consumption of motive power and that it can produce this power." "it would be difficult to say why, in the development of motive power by heat, a cold body is necessary, why, by consuming the heat of a heated body, one cannot produce motion." (translation by the agent)
+- edition opened: pdf p. 110, OCR.
+- note: "nous" is the author's plural of modesty (the note is a private notebook). The last sentence is the question of the theorem of 1824: the need of a cold body.
+
+### L-T13-26
+- claim: The notes ask whether heat is a vibratory motion and whether motive power can be produced with a real consumption of heat.
+- class: content of a note (questions)
+- source: Extrait, pp. 93 to 94.
+- type: D
+- quote: "La chaleur est-elle le résultat d'un mouvement vibratoire des molécules? Si cela est, quantité de chaleur n'est autre chose que quantité de puissance motrice." "Peut-on trouver des exemples de production de puissance motrice avec consommation réelle de la chaleur?" "Si cela était possible, on pourrait créer de la puissance motrice sans consommation de combustible et par simple destruction de la chaleur des corps."
+- translation: "Is heat the result of a vibratory motion of the molecules? If that is so, quantity of heat is nothing other than quantity of motive power." "Can one find examples of production of motive power with real consumption of heat?" "If that were possible, one could create motive power without consumption of fuel and by simple destruction of the heat of bodies." (translation by the agent)
+- edition opened: pdf pp. 111 to 112, OCR (p. 94 IMG for the last sentence).
+- note: p. 93 asks, p. 94 states: the same notebook has both forms within two pages.
+
+### L-T13-27
+- claim: R6: the note states that heat is motion that has changed form, with proportionality of heat produced to motive power destroyed. The same page also uses the words "rétablissement d'équilibre ... du calorique".
+- class: content of a note (statement)
+- source: Extrait, p. 94.
+- type: D
+- quote: "Alors le rétablissement d'équilibre immédiat du calorique et son rétablissement avec production de puissance motrice seraient essentiellement différents l'un de l'autre. La chaleur n'est autre chose que la puissance motrice, ou plutôt que le mouvement qui a changé de forme. C'est un mouvement dans les particules des corps. Partout où il y a destruction de puissance motrice, il y a, en même temps, production de chaleur en quantité précisément proportionnelle à la quantité de puissance motrice détruite. Réciproquement, partout où il y a destruction de chaleur, il y a production de puissance motrice."
+- translation: "Then the immediate restoration of equilibrium of the caloric and its restoration with production of motive power would be essentially different from each other. Heat is nothing other than motive power, or rather than motion that has changed form. It is a motion in the particles of bodies. Wherever motive power is destroyed, heat is produced at the same time in a quantity precisely proportional to the quantity of motive power destroyed. Conversely, wherever heat is destroyed, motive power is produced." (translation by the agent)
+- edition opened: pdf p. 112 (IMG, p. 94); fac-simile plate (IMG).
+- note: the fac-simile shows "ou plutôt que le mouvement" and "dans les particules des corps" as interlinear insertions; the print does not mark them. The sentence about "rétablissement d'équilibre" is in the conditional of the argument ("seraient"), so it is not an assertion of the caloric model; the page uses the caloric words as the words of the model that is being tested.
+
+### L-T13-28
+- claim: R5: the note states that motive power is invariable in nature and that one unit of motive power needs the destruction of 2,70 units of heat; it prints no calculation.
+- class: content of a note (regularity with no derivation)
+- source: Extrait, p. 95.
+- type: D
+- quote: "On peut donc poser en thèse générale que la puissance motrice est en quantité invariable dans la nature, qu'elle n'est jamais, à proprement parler, ni produite, ni détruite." "D'après quelques idées que je me suis formées sur la théorie de la chaleur, la production d'une unité de puissance motrice nécessite la destruction de 2,70 unités de chaleur." "(Chaque unité de puissance motrice ou dynamie représentant le poids de 1 mètre cube d'eau élevé à 1 mètre de hauteur.)"
+- translation: "One can therefore lay down as a general thesis that motive power is in invariable quantity in nature, that it is never, strictly speaking, either produced or destroyed." "According to some ideas that I have formed on the theory of heat, the production of one unit of motive power requires the destruction of 2.70 units of heat." "(Each unit of motive power or dynamie representing the weight of 1 cubic metre of water raised to a height of 1 metre.)" (translation by the agent)
+- edition opened: pdf p. 113 (IMG, p. 95).
+- note: the unit of heat is not defined on p. 95. Compare Thurston 1890, appendix (a later translation): "the production of a unit of motive power necessitates the destruction of 2.70 units of heat".
+
+### L-T13-29
+- claim: The note gives a coal example: 20 units of motive power per kg of coal use 20×2,70/7000 of the heat of the coal, "8/1000 environ", "moins de 1/100".
+- class: content of a note (illustration)
+- source: Extrait, p. 95.
+- type: D
+- quote: "Une machine qui produirait 20 unités de puissance motrice par kilogramme de charbon devrait anéantir 20×2,70/7000 de la chaleur développée par la combustion; 20×2,7/7000 = 8/1000 environ, c'est-à-dire moins de 1/100."
+- translation: "A machine that would produce 20 units of motive power per kilogram of coal would have to annihilate 20×2.70/7000 of the heat developed by the combustion; 20×2.7/7000 = 8/1000 about, that is to say less than 1/100." (translation by the agent)
+- edition opened: pdf p. 113, IMG; fac-simile plate, IMG.
+- note: 27/3500 = 0,0077143 (1/129,6); the printed "8/1000" is 3,7 per cent above (FLAG, script).
+
+### L-T13-30
+- claim: The notes list experiments "à faire" on heat and motive power, among them the measurement of the motive power consumed together with the heat produced in Rumford's boring.
+- class: content of a note (plan)
+- source: Extrait, pp. 95 to 96.
+- type: D
+- quote: "Répéter l'expérience de Rumford sur le forage d'un métal dans l'eau, mais mesurer la puissance motrice consommée en même temps que la chaleur produite"
+- translation: "Repeat Rumford's experiment of boring a metal in water, but measure the motive power consumed at the same time as the heat produced" (translation by the agent)
+- edition opened: pdf p. 113, IMG.
+- note: this is the plan of an experiment that would measure the equivalent. The note does not say that it was done. The letter (p. 68) calls these "ses programmes d'expériences" and compares them to "les expériences qui ont été réalisées par Joule".
+
+### L-T13-31
+- claim: The print of the edition of 1878 says that the book of 1824 was "tiré à un petit nombre d'exemplaires" and gives no number.
+- class: judgement in print (1878; editors of the Annales of 1872)
+- source: footnote (1), p. 1.
+- type: R
+- quote: "Tiré à un petit nombre d'exemplaires, ce mémorable travail est resté longtemps inconnu aux premiers auteurs de la Thermodynamique"
+- translation: "Printed in a small number of copies, this memorable work remained long unknown to the first authors of Thermodynamics." (translation by the agent)
+- edition opened: the PDF text layer of p. 1 (OCR).
+- note: "600 copies" is not in this footnote (see section C).
+
+### L-T13-32
+- claim: The book of 1824 was announced in the Bibliographie de la France on Saturday 12 June 1824 as printed by Guiraudet and sold by Bachelier.
+- class: act (record)
+- source: Bibliographie de la France, 13th year, no. 24, 12 June 1824, p. 364, entry 3119.
+- type: D
+- quote: "RÉFLEXIONS sur la puissance motrice du feu, et sur les machines propres à développer cette puissance. Par S. Carnot, ancien élève de l'école polytechnique. In-8° de 7 feuilles 5/8. Impr. de Guiraudet, à Paris. — A Paris, chez Bachelier."
+- translation: "Réflexions on the motive power of fire, and on the machines suited to develop this power. By S. Carnot, former pupil of the École polytechnique. In octavo of 7 and 5/8 sheets. Printed by Guiraudet, at Paris. At Paris, at Bachelier's." (translation by the agent)
+- edition opened: IA `bibliographie-nationale-francaise-livres_1824-06-12_13_24`, PDF page of p. 364, IMG.
+- note: first dated document of the book that I found. The title page (leaf 10) prints no printer's name; the printer comes from this entry.
+
+### L-T13-33
+- claim: On Monday 14 June 1824 Girard presented to the Académie des sciences the book "de la part de M. Carnot le fils"; on Monday 26 July 1824 he gave a verbal report.
+- class: act
+- source: Procès-verbaux des séances de l'Académie des sciences, t. VIII, pp. 101 and 118.
+- type: R (the minutes are a record of the Académie; the minutes of 1824 were printed later)
+- quote: "M. Girard présente, de la part de M. Carnot le fils, un ouvrage intitulé De la puissance motrice du feu etc.."; "M. Girard rend un compte verbal de l'ouvrage de M. S. Carnot, intitulé Réflexions sur la puissance motrice du feu."
+- translation: "M. Girard presents, on behalf of M. Carnot the son, a work entitled On the motive power of fire, etc." "M. Girard gives a verbal account of the work of M. S. Carnot entitled Réflexions on the motive power of fire." (translation by the agent)
+- edition opened: IA `per_academie-des-sciences_academie-des-sciences_1824_8`, leaf 100 (p. 101) and leaf 117 (p. 118), IMG.
+- note: the minutes give no first name and do not explain "le fils". The book itself has no presentation (L-T13-2). The date of the presentation is not on the book.
+
+### L-T13-34
+- claim: Girard, in the Revue encyclopédique of 1824, reviews the book and calls it a first production of an author "très-capable d'approfondir une matière" important to geometers and physicists.
+- class: judgement in print (1824)
+- source: Revue encyclopédique, t. XXIII, "Livres français", no. 170, pp. 411 to 412.
+- type: D
+- quote: "des aperçus ingénieux, présentés avec une réserve qui n'ôte rien à la netteté de l'expression, caractérisent cet écrit. M. Carnot ne craint point d'aborder des questions difficiles; et il s'annonce, par cette première production, comme très-capable d'approfondir une matière qui est devenue aujourd'hui l'une des plus importantes dont les géomètres et les physiciens puissent s'occuper."
+- translation: "ingenious views, presented with a reserve that takes nothing from the clearness of expression, characterise this writing. M. Carnot does not fear to approach difficult questions; and he announces himself, by this first production, as very capable of going deeper into a subject that has become today one of the most important with which geometers and physicists can occupy themselves." (translation by the agent)
+- edition opened: IA `revueencyclopd23pari`, leaves 429 and 432 (pp. 411 and 412), IMG.
+- note: the review ends with the signature "P.-S. GIRARD". The same man presented the book at the Académie. The review gives no judgement of the theorem. It summarises the argument and repeats Carnot's example of 7000 units (agent: from pp. 64 to 65 of the book, task `numbers`).
+
+### L-T13-35
+- claim: In 1832 Robelin wrote that Carnot "créa la théorie de la puissance motrice du feu" and that the book reached too few readers.
+- class: judgement in print (1832)
+- source: Revue encyclopédique, t. LV, Nécrologie, p. 529; the manuscripts: p. 530.
+- type: D
+- quote: "dans un ouvrage très-remarquable (1) il créa la théorie de la puissance motrice du feu. Malheureusement cet écrit, trop peu développé, et dans lequel l'auteur a supposé au lecteur des connaissances chimiques et physiques fort étendues, s'est trouvé à la portée d'un trop petit nombre de lecteurs"; "Il a laissé de nombreux manuscrits qui sont aujourd'hui la propriété de son frère; mais M. Hippolyte Carnot comprendra sûrement que le pays est en droit de revendiquer la publication de documens précieux".
+- translation: "in a very remarkable work (1) he created the theory of the motive power of fire. Unfortunately this writing, too little developed, and in which the author supposed in the reader very extensive chemical and physical knowledge, was within the reach of too small a number of readers"; "He left numerous manuscripts, which are today the property of his brother; but M. Hippolyte Carnot will surely understand that the country has the right to claim the publication of precious documents". (translation by the agent)
+- edition opened: IA `revueencyclopd55pari`, leaves 543 and 544, IMG.
+- note: 1832: a public request to publish the manuscripts, 46 years before the Extrait of 1878. Robelin is the source of the Notice (Notice p. 74: "publia sur lui une Notice dans la Revue encyclopédique, t. LV"). The same Revue t. XXIII has the review of 1824 (footnote (1)).
+
+### L-T13-36
+- claim: The Annales de chimie et de physique (1833) record the death of Sadi Carnot and name his book as "remarquable par des vues originales".
+- class: judgement in print (1833)
+- source: Annales de chimie et de physique, vol. 52 (1833), pp. 211 to 212.
+- type: D
+- quote: "Il avait publié un ouvrage, remarquable par des vues originales, intitulé: Réflexions sur la puissance motrice du feu et les machines propres à la développer."
+- translation: "He had published a work, remarkable for original views, entitled: Réflexions on the motive power of fire and the machines suited to develop it." (translation by the agent)
+- edition opened: IA `s3id13208210`, OCR.
+- note: the necrology gives the age as 36 (born 1796, died 1832).
+
+### L-T13-37
+- claim: The Bulletin universel (Férussac), in the account of the Académie sitting of July 1824, says that on the request of the commission of fire engines Navier was named a commissioner for the book.
+- class: act
+- source: Bulletin universel des sciences et de l'industrie, 1824 volume, sitting of July 1824.
+- type: D
+- quote: "M. Girard rend un compte verbal de l'ouvrage de M. S. Carnot ... Sur la demande de la commission des machines à feu, M. Navier est nommé l'un des commissaires."
+- translation: "M. Girard gives a verbal account of the work of M. S. Carnot ... At the request of the commission of fire engines, M. Navier is named one of the commissioners." (translation by the agent)
+- edition opened: IA `bulletinunivers26unkngoog`, OCR (the date digits are garbled in the OCR).
+- note: not found in the Procès-verbaux page that I read (p. 118 has only the verbal report). The sentence ties the book to a commission of the Académie for fire engines. Image not read.
+
+## Rows from the numbers report (prefix L-N13; 12 rows)
+
+### L-N13-1
+- claim: Carnot cites the Perkins engine and its coal saving to the Annales de chimie et de physique of April 1823, p. 429.
+- class: content of a paper
+- source: Annales de chimie et de physique, tome 22, 1823, pp. 429-432, "Sur les nouvelles Machines à vapeur de M. Parkins"; first printing.
+- type: D
+- quote: "la pression de la vapeur était alors de trente-cinq atmosphères seulement" and "ne consume guère, dit-on, à égalité de produit, que le dixième du combustible qu'emploie une machine de Watt"
+- translation: "the pressure of the steam was then only thirty-five atmospheres" and "it hardly burns, it is said, for equal output, more than one tenth of the fuel that a Watt engine uses" (agent).
+- edition opened: IA s3id13207900, OCR text (Carnot p. 99 on IMG leaf 110), OCR.
+- note: Carnot's first "55 atmosphères" (p. 99) is a misprint; the year reads 1823 on the image.
+
+### L-N13-2
+- claim: Carnot says that Clément gave the principle of decreasing pressures in a memoir to the Académie, unprinted, known to Carnot by the author's courtesy.
+- class: tie (act on behalf of: one document, two acts)
+- source: Carnot 1824, p. 98 footnote (continued p. 99), first printing.
+- type: D
+- quote: "Ce mémoire n'a jamais été imprimé, mais j'en ai dû la connaissance à la complaisance de l'auteur."
+- translation: "This memoir has never been printed, but I owe my knowledge of it to the author's kindness" (agent).
+- edition opened: IA bub_gb_QX9iIWF3yOMC, leaves 109-110, IMG.
+- note: no date; no lectures mentioned.
+
+### L-N13-3
+- claim: An abstract of the memoir of Desormes and Clément on the theory of fire engines was printed in 1819 and the memoir was read at the Académie on 16 and 23 August 1819.
+- class: date
+- source: Bulletin des sciences par la Société philomathique de Paris, année 1819, pp. 115-118 (margin: "Acad. des Sciences, 16 et 23 août 1819"); first printing.
+- type: D
+- quote: "MM. Desormes et Clément viennent de les déterminer par des expériences"
+- translation: "MM. Desormes and Clément have just determined them by experiments" (agent).
+- edition opened: IA bulletindesscien46plass, OCR text offset 1,365,431, OCR.
+- note: the OCR reads the year as 1810; Marcet (p. 119) is dated Août 1819. The abstract has two authors; Carnot names one. The date of the margin note is the Bulletin's; the Académie's minutes are not read.
+
+### L-N13-4
+- claim: Carnot dates the first expansion engines of Watt in 1778, the idea in 1769 and the patent in 1782.
+- class: date
+- source: Carnot 1824, p. 100, first printing.
+- type: D (Carnot; no source named)
+- quote: "Les premières machines agissant sur ce principe datent de 1778. Watt en avait conçu l'idée dès 1769, et prit patente pour cet objet en 1782."
+- translation: "The first engines working on this principle date from 1778. Watt had conceived the idea in 1769 and took a patent for it in 1782" (agent).
+- edition opened: IA bub_gb_QX9iIWF3yOMC, leaf 111, IMG.
+- note: 1782 supported by ch04; 1769 contradicted by the 1769 specification; 1778 not decided.
+
+### L-N13-5
+- claim: Carnot prints a table annexed to Watt's patent with a mean pressure 0,579.
+- class: content of a paper
+- source: Carnot 1824, p. 101, first printing.
+- type: D
+- quote: "Somme ... 11,583. Pression moyenne 11,583/20 = 0,579."
+- translation: "Sum 11,583. Mean pressure 11,583/20 = 0,579" (agent).
+- edition opened: leaf 112, IMG.
+- note: three divisions differ from Muirhead 1854 (0,655 for 0,555; 0,375 for 0,357; 0,025 for 0,250); 0,830 for 0,833.
+
+### L-N13-6
+- claim: Carnot calls the two-cylinder engine an invention of Hornblower, improved by Woolf.
+- class: tie (judgement in print)
+- source: Carnot 1824, p. 103, first printing.
+- type: D
+- quote: "machines inventées par M. Hornblower, perfectionnées par M. Woolf, et qui passent pour les plus avantageuses relativement à l'économie du combustible"
+- translation: "engines invented by Mr Hornblower, improved by Mr Woolf, and which pass for the most advantageous with respect to economy of fuel" (agent).
+- edition opened: leaf 114, IMG.
+- note: no document of Carnot's; Woolf's engines in 1822: row 18 of source 6.
+
+### L-N13-7
+- claim: The best result of the Cornish two-cylinder engines is 56 million lb a bushel of 88 lb = 195 units a kg of coal; it lasted one month, at Wheal Abraham.
+- class: content of a paper
+- source: Carnot 1824, p. 115 and p. 116 footnote, first printing.
+- type: D
+- quote: "56 millions de livres d'eau ont été élevées d'un pied anglais par boisseau de charbon brûlé (le boisseau pèse 88 livres)" and "il n'a été que momentané et ne s'est soutenu que pendant un seul mois"
+- translation: "56 million pounds of water were raised one English foot by a bushel of coal burnt (the bushel weighs 88 pounds)" and "it was only momentary and lasted only one single month" (agent).
+- edition opened: leaves 126-127, IMG.
+- note: 56 x 0,3048/88 = 193,96 against 195. No document of 1823-1824 found with this number.
+
+### L-N13-8
+- claim: Carnot calls 30 million (88 lb bushel) a usual good result of steam engines, sometimes reached by Watt engines, = 104 000 kg m a kg of coal.
+- class: content of a paper
+- source: Carnot 1824, p. 116 footnote, first printing.
+- type: D
+- quote: "Le produit de 30 millions de livres élevées de un pied anglais par boisseau de charbon de 88 livres est regardé généralement comme un excellent résultat des machines à vapeur"
+- translation: "The product of 30 million pounds raised one English foot by a bushel of coal of 88 pounds is generally regarded as an excellent result of steam engines" (agent).
+- edition opened: leaf 127, IMG.
+- note: the conversion 103 909 is right to 0,09 %. Source of the number not found.
+
+### L-N13-9
+- claim: Carnot gets 195 units a kg of coal against a theoretical maximum of 3920, about 1/20.
+- class: content of a paper
+- source: Carnot 1824, pp. 114-117, first printing.
+- type: D
+- quote: "195 unités ne sont que le vingtième de 3920, maximum théorique"
+- translation: "195 units are only the twentieth of 3920, theoretical maximum" (agent).
+- edition opened: leaves 125-128, IMG.
+- note: 3920 = 7 x 560; 560 is half of 1120 by a guess ("évaluation tout-à-fait grossière"); 1120 = 1,12 x 1000 where p. 84 prints 1,112.
+
+### L-N13-10
+- claim: Carnot says the fundamental law is verified in one case (1,290 against 1,395, error 1/13) but then says its base is not solid.
+- class: content of a paper
+- source: Carnot 1824, pp. 86 and 89, first printing.
+- type: D
+- quote: "Ainsi se trouve vérifiée, dans un cas particulier, notre loi fondamentale." and "cette base ne nous paraît pas d'une solidité inébranlable."
+- translation: "So the fundamental law is verified in a particular case." and "this base does not seem to us of an unshakeable solidity" (agent).
+- edition opened: leaves 97 (p. 86) IMG; p. 89 OCR.
+- note: the inputs of 1,290 are not printed; agent recomputation with Dalton 1,170.
+
+### L-N13-11
+- claim: Woolf's Redruth engine of 1822 raised 159 696 kg m a kg of coal (about 46 million lb ft a bushel of 88 lb).
+- class: content of a paper
+- source: Bulletin des sciences par la Société philomathique, année 1822 (about February), pp. 36-37 of the issue, extract of Phil. Mag., "Note sur quelques machines à vapeur dont les dimensions sont extraordinaires"; first printing.
+- type: D
+- quote: "son effet consiste à élever 159,696 kilogrammes (ou environ 140 mètres cubes d'eau) à la hauteur d'un mètre pour chaque kilogramme de houille consommée"
+- translation: "its effect is to raise 159,696 kilograms (or about 140 cubic metres of water) to a height of one metre for each kilogram of coal consumed" (agent).
+- edition opened: IA bulletindesscien79plas, OCR text offset 1,171,693, OCR.
+- note: two internal numbers of the extract do not agree (591 million/4250 = 139 059; 154 m3 in 35 days = 4,4 m3 a day).
+
+### L-N13-12
+- claim: "Duty" is defined as pounds x feet divided by bushels of 84 lb, and the Poldice standard of 1778 was 7,0378 million.
+- class: content of a paper
+- source: Davies Gilbert, "On the progressive improvements made in the efficiency of steam engines in Cornwall", Phil. Trans. 1830, pp. 121-127; read 4 March 1830.
+- type: H (1830; copies the report of 1778)
+- quote: "give what is now termed the duty of the engine"
+- translation: "give what is now called the duty of the engine" (agent).
+- edition opened: IA philtrans06993060, OCR.
+- note: "now termed" shows the word in use by 1830.
+
+## Rows from the clapeyron report (prefix L-K13; 18 rows)
+
+### L-K13-1
+- claim: Clapeyron's memoir was printed in the XXIIIe cahier of the Journal de l'École polytechnique (printed pp. 153 to 190 and one plate); the year 1834 is not on any leaf of the copy.
+- class: act
+- source: Clapeyron, "Mémoire sur la puissance motrice de la chaleur", Journal de l'École polytechnique, XXIIIe cahier, pp. 153 to 190 and a plate headed "Journal de l'École Polytechnique XXIIIme Cahier, page 190."; first printing (a copy cut from the cahier).
+- type: D (the copy); the year and the tome XIV by the English heading of 1837 and the German heading of 1843 (D, later) and by Barbin 2021 (H)
+- quote: "MÉMOIRE SUR LA PUISSANCE MOTRICE DE LA CHALEUR, PAR E. CLAPEYRON, INGÉNIEUR DES MINES." (leaf 1); English 1837: "From the Journal de l'Ecole Royale Polytechnique; Paris; vol. xiv. p. 153 et seq."; German 1843: "Aus dem Journ. de l'école polytechnique, T. XIV (1834) p. 170."
+- translation: "Memoir on the motive power of heat, by E. Clapeyron, mining engineer." (agent)
+- edition opened: nd.edu PDF, leaves 1 and 39, IMG; IA `scientificmemoir37tayl` (OCR); IA `sim_annalen-der-physik_1843_59_7` (OCR)
+- note: the German gives "p. 170" for the first page; the scan has p. 153. Day and month of the issue: not found.
+
+### L-K13-2
+- claim: Clapeyron read the memoir at the Académie des sciences on 31 December [1832].
+- class: date
+- source: Barbin, "Partie II", Bulletin de la Sabix 2021 (web), `https://journals.openedition.org/sabix/2910`; secondary; no document of the time seen.
+- type: H (Barbin cites the letters and the Annales des Mines for other dates; for this sentence no source is given in the text that I read)
+- quote: "Clapeyron présente le 31 décembre à l'Académie des sciences un mémoire sur la puissance motrice de la chaleur inspiré par sa lecture de l'ouvrage de Sadi Carnot de 1824." and, later, "Mémoire sur la puissance motrice de la chaleur de Clapeyron, présenté à l'Académie des sciences fin 1832"
+- translation: "Clapeyron presents on 31 December to the Académie des sciences a memoir on the motive power of heat inspired by his reading of the work of Sadi Carnot of 1824." (agent)
+- edition opened: Exa fetch of the openedition page, SEC (full page text)
+- note: the year is by the second sentence; the first sentence has no year. The print of 1834 has no date of reading (NO). Barbin: "Il n'est pas certain que ce mémoire soit identique à celui qui est paru en 1834."
+
+### L-K13-3
+- claim: Clapeyron names "M. S. Carnot" and his book of 1824 and judges its idea "féconde et incontestable".
+- class: quote (judgement in print)
+- source: Clapeyron 1834, p. 154 (leaf 2); first printing.
+- type: D
+- quote: "Je citerai enfin parmi les travaux qui ont paru sur la théorie de la chaleur, un ouvrage de M. S. Carnot, publié en 1824, sous le titre de Réflexions sur la puissance motrice du feu. L'idée qui sert de base à ses recherches me paraît féconde et incontestable"
+- translation: "Lastly I shall cite among the works that have appeared on the theory of heat a book by M. S. Carnot, published in 1824 under the title Réflexions sur la puissance motrice du feu. The idea that serves as the base of his researches seems to me fertile and incontestable." (agent)
+- edition opened: nd.edu PDF, leaf 2, IMG
+- note: the English 1837 text has the same sentence in translation (p. 348, read in the OCR only). The print gives no first name and no word on the author's life.
+
+### L-K13-4
+- claim: Clapeyron says that Carnot avoided analysis and reached results that "se déduisent sans peine d'une loi plus générale" that he will establish.
+- class: quote (judgement in print and a claim about his own work)
+- source: Clapeyron 1834, p. 155 (leaf 3).
+- type: D
+- quote: "M. S. Carnot, évitant l'emploi de l'analyse mathématique, arrive par une série de raisonnemens délicats et difficiles à saisir, à des résultats qui se déduisent sans peine d'une loi plus générale, que je vais chercher à établir."
+- translation: "M. S. Carnot, avoiding the use of mathematical analysis, arrives by a series of delicate reasonings that are hard to grasp at results that are deduced without trouble from a more general law, which I shall try to establish." (agent)
+- edition opened: nd.edu PDF, leaf 3, IMG
+- note: none.
+
+### L-K13-5
+- claim: at the end of the text Clapeyron says that Carnot "paraît avoir posé les véritables bases" of the use of heat as a motive force.
+- class: quote (judgement in print)
+- source: Clapeyron 1834, p. 187 (leaf 35).
+- type: D
+- quote: "M. S. Carnot, dans l'ouvrage déjà cité, nous paraît avoir posé les véritables bases de cette partie importante de la mécanique pratique."
+- translation: "M. S. Carnot, in the work already cited, seems to us to have laid the true bases of this important part of practical mechanics." (agent)
+- edition opened: nd.edu PDF, leaf 35, IMG; the English 1837 has "appears to have established the true basis" (p. 374, IMG)
+- note: "nous" here, "je" on p. 155.
+
+### L-K13-6
+- claim: Clapeyron uses a result of Dulong's experiments as a check of Carnot's first theorem.
+- class: use of work
+- source: Clapeyron 1834, pp. 154 to 155.
+- type: D
+- quote: "M. Dulong, dans un Mémoire qu'il a publié sous le titre de Recherches sur la Chaleur spécifique des fluides élastiques, a établi par des expériences à l'abri de toute objection, que des volumes égaux de tous les fluides élastiques pris à une même température et sous une même pression, étant comprimés ou dilatés subitement d'une même fraction de leur volume, dégagent ou absorbent la même quantité absolue de chaleur."
+- translation: "M. Dulong, in a memoir that he has published under the title Recherches sur la Chaleur spécifique des fluides élastiques, has established by experiments beyond all objection that equal volumes of all elastic fluids taken at the same temperature and under the same pressure, when compressed or dilated suddenly by the same fraction of their volume, give off or absorb the same absolute quantity of heat." (agent)
+- edition opened: nd.edu PDF, leaves 2 to 3, IMG
+- note: the memoir of Dulong is fenced for this task (date only). The title is given without the year.
+
+### L-K13-7
+- claim: Clapeyron takes the datum for the rise of temperature of air by a compression of 1/267 (0°,421) from Dulong.
+- class: use of work
+- source: Clapeyron 1834, pp. 180 to 181 and 186.
+- type: D
+- quote: "M. Dulong a fait voir que l'air et tous les autres gaz pris à la température de 0°, et sous la pression 0ᵐ,76 de mercure, étant comprimés de 1/267 de leur volume, dégagent une quantité de chaleur capable d'élever de 0,421 le même volume d'air atmosphérique."
+- translation: "M. Dulong has shown that air and all other gases taken at the temperature 0° and under the pressure 0m,76 of mercury, when compressed by 1/267 of their volume, give off a quantity of heat able to raise by 0,421 the same volume of atmospheric air." (agent)
+- edition opened: nd.edu PDF, leaves 28 to 29, IMG
+- note: no title or year on this page. The German 1843 has an erratum on the p. 576 phrase "um 0°,421".
+
+### L-K13-8
+- claim: Clapeyron takes the values of dC/dt from an experiment of Laroche and Bérard on the specific heat of air at two pressures.
+- class: use of work
+- source: Clapeyron 1834, pp. 154 and 182.
+- type: D
+- quote: "le travail de MM. Laroche et Bérard sur le calorique spécifique des gaz" (p. 154); the datum "dC/dt = 0,002565", air entering at 96°,90 and leaving at 22°,83 (p. 182).
+- translation: "the work of MM. Laroche and Bérard on the specific heat of gases" (agent)
+- edition opened: nd.edu PDF, leaves 2 and 30, IMG; the English prints "La Roche" (p. 348) and "De Laroche" (pp. 370, 372)
+- note: none.
+
+### L-K13-9
+- claim: Clapeyron takes the new experiments of Arago and Dulong as a proof of Mariotte's law within wide limits of pressure, and uses their vapour pressures from 100° to 224°.
+- class: use of work
+- source: Clapeyron 1834, pp. 153 and 184.
+- type: D
+- quote: "Les expériences nouvelles faites par MM. Arago et Dulong ne laissent plus aucun doute sur l'exactitude de la première entre des limites très étendues de la pression" (p. 153); "et depuis 100° jusqu'à 224 des expériences récentes de MM. Arago et Dulong" (for dp/dt of steam; p. 184, continued on p. 185).
+- translation: "The new experiments made by MM. Arago and Dulong leave no more doubt of the exactness of the first [law] between very wide limits of pressure"; "and from 100° to 224, recent experiments of MM. Arago and Dulong." (agent)
+- edition opened: nd.edu PDF, leaves 1 and 32, IMG
+- note: no title or date is printed for Arago and Dulong.
+
+### L-K13-10
+- claim: Clapeyron judges the theoretical researches of Laplace and Poisson on the heat of gases to rest on "données hypothétiques".
+- class: quote (judgement in print)
+- source: Clapeyron 1834, p. 154.
+- type: D
+- quote: "Laplace, et plus tard M. Poisson, ont publié sur ce sujet des recherches théoriques très remarquables, mais qui reposent sur des données hypothétiques qui paraissent contestables"
+- translation: "Laplace, and later M. Poisson, have published on this subject very remarkable theoretical researches, but which rest on hypothetical data that seem open to dispute." (agent)
+- edition opened: nd.edu PDF, leaf 2, IMG
+- note: Barbin (S): Poisson, Dulong and Arago later examined the memoir.
+
+### L-K13-11
+- claim: Clapeyron names Lagrange's proof of virtual velocities by pulleys as analogous to his axiom.
+- class: quote (judgement in print)
+- source: Clapeyron 1834, p. 163.
+- type: D
+- quote: "L'impossibilité d'un pareil résultat me paraît pouvoir être acceptée comme un axiome fondamental de la mécanique; la démonstration par les poulies, que Lagrange a donnée du principe des vitesses virtuelles, contre laquelle on n'a pas songé à élever d'objection, repose sur quelque chose d'analogue."
+- translation: "The impossibility of such a result seems to me acceptable as a fundamental axiom of mechanics; the proof by pulleys that Lagrange has given of the principle of virtual velocities, against which no one has thought of raising an objection, rests on something analogous." (agent)
+- edition opened: nd.edu PDF, leaf 11, IMG
+- note: the Mécanique analytique is not named.
+
+### L-K13-12
+- claim: Clapeyron's premise of the circle is that the gas has the same absolute quantity of heat at the end as at the start.
+- class: content of a paper
+- source: Clapeyron 1834, p. 158.
+- type: D
+- quote: "Le gaz dans cet état possède la même quantité absolue de chaleur qu'au moment où l'on a commencé l'opération, quand il occupait le volume AB sous la pression CB."
+- translation: "The gas in this state has the same absolute quantity of heat as at the moment when the operation was begun, when it occupied the volume AB under the pressure CB." (agent)
+- edition opened: nd.edu PDF, leaf 6, IMG
+- note: the use of the assumption is in 22 places (section 5); the print does not name it.
+
+### L-K13-13
+- claim: the number 267 of the gas law has no source in the memoir.
+- class: content of a paper
+- source: Clapeyron 1834, p. 164 (and pp. 169, 178, 181, 186, 187 tested).
+- type: D
+- quote: "p v = R (267 + t)" (K-3); no sentence names a source.
+- translation: none needed.
+- edition opened: nd.edu PDF, leaves 12, 17, 26, 29, 34, 35, IMG
+- note: p. 187 prints 0,00375 for the dilatability of air: 1/0,00375 = 266,67. Gay-Lussac 1802 (chapter 9 record, `ch09-essays.md` lines 16, 25 and 26): 100/266,66, i.e. 0,375 for 100 degrees. The link between 267 and these is an inference.
+
+### L-K13-14
+- claim: the memoir prints two values for 1/C of water at 100°: 1,115 (pp. 183, 184) and 1,106 (p. 185).
+- class: content of a paper
+- source: Clapeyron 1834, pp. 183, 184, 185.
+- type: D
+- quote: p. 185: "Ces dernières, déduites d'expériences sur le son, les vapeurs d'éther sulfurique, d'alcool, d'eau et d'essence de térébenthine, présentent, avec les premières, un accord assez satisfaisant." (with the table whose right column reads 1,410; 1,365; 1,208; 1,106; 1,078)
+- translation: "These last, deduced from experiments on sound and on the vapours of sulphuric ether, alcohol, water and essence of turpentine, show with the first a rather satisfactory agreement." (agent)
+- edition opened: nd.edu PDF, leaves 31, 32, 33, crops at zoom 3 to 4, IMG; English 1837 p. 372, IMG (1,106 and 1,078); German 1843 p. 580, IMG (1,115 and 1,076)
+- note: Clausius 1850, as recorded in `EVIDENCE.md` lines 5622 to 5629: C = 0,897 at 100° (= 1/1,115) and the ratios 1; 1,13; 1,22; 1,27.
+
+### L-K13-15
+- claim: the memoir was printed in English in 1837 (Scientific Memoirs vol. I, part III, pp. 347 to 376).
+- class: act
+- source: Scientific Memoirs, selected from the Transactions of Foreign Academies of Science and Learned Societies and from Foreign Journals, edited by Richard Taylor, vol. I (London, printed by Richard and John E. Taylor), Art. XV; first printing of the English text.
+- type: D
+- quote: "Art. XV.—Memoir on the Motive Power of Heat. By E. Clapeyron, Mining Engineer ...... 347"
+- translation: none (English).
+- edition opened: IA `scientificmemoir37tayl`, leaves 358 to 387, IMG for pp. 350, 360, 372 to 376, OCR for the rest
+- note: the translator is not named on the pages read. The year 1837 is by the IA item name and the task text; the title-page year was not read on an image. The English keeps the misprints of p. 169, of 1 + 0/0,421, of C = 1/410 and of φ(p, z).
+
+### L-K13-16
+- claim: the German editors of 1843 say that the essay had been noticed only by few, among them Suerman.
+- class: quote (judgement in print about reception)
+- source: Annalen der Physik und Chemie, vol. 59 (1843), No. 7, head of the article; first printing of the German text.
+- type: D
+- quote: "Dieser bisher nur von Wenigen (unter andern von Suerman; Annalen, Bd. XXXXI S. 491) beachtete Aufsatz schien seiner Wichtigkeit wegen noch jetzt ein volles Recht zur Aufnahme zu haben."
+- translation: "This essay, noticed until now only by a few (among others by Suerman; Annalen vol. XXXXI p. 491), seemed by its importance to have a full right to be taken in even now." (agent)
+- edition opened: IA `sim_annalen-der-physik_1843_59_7`, OCR
+- note: the volume year of Bd. XXXXI and the page 491 were not opened. The editors are not named.
+
+### L-K13-17
+- claim: Clapeyron wrote in April 1833 to Lamé that Poisson and Dulong did not understand the principle of living forces well enough, and Arago hardly.
+- class: quote (a statement of the author about others, reported)
+- source: Barbin 2021, Partie II (letters of 1 and 8 April 1833, not seen).
+- type: H (reports a letter)
+- quote: "ne comprennent pas assez le principe des forces vives" (Poisson and Dulong), "ne le comprend guère" (Arago) (Barbin's quotation marks, for letters of 1 April and 8 April 1833)
+- translation: "do not understand well enough the principle of living forces"; "hardly understands it" (agent)
+- edition opened: Exa fetch of openedition, SEC (full page text)
+- note: quote not obtained from the letters themselves. The memoir of 1834 uses "force vive" five times (pp. 156, 162, 163, 187, 188; my count agrees with Barbin's).
+
+### L-K13-18
+- claim: the memoir does not mention an indicator, a diagram of a machine or any instrument (map relation 8, Cardwell).
+- class: content of a paper
+- source: Clapeyron 1834, pp. 153 to 190 and plate.
+- type: D
+- quote: quote not obtained (an absence; read on all 38 leaves and the plate).
+- translation: none.
+- edition opened: nd.edu PDF, leaves 1 to 39, IMG
+- note: the fig. 1 of p. 156 draws the volume as abscissa and the pressure as ordinate for a gas, not for a machine; § VIII (p. 187 to 188) talks of engines without a diagram. "Not seen" is not "not there": the 1834 scan has no usable OCR and I did not run a text search.
+
+## Rows from the lives report (prefix L-V13; 25 rows)
+
+### L-V13-1
+- claim: Sadi Carnot was born on 1 June 1796 at the Petit Luxembourg, his father being then a Director.
+- class: date
+- source: Hippolyte Carnot, "Notice sur Sadi Carnot", in the 1878 volume, p. 71 (R: the brother, 1878); sheet row S1.
+- type: R
+- quote: "Nicolas-Léonard-Sadi Carnot naquit le 1er juin 1796, au petit Luxembourg. C'était la portion du Palais qu'habitait alors notre père, comme membre du Directoire."
+- translation: "He was born on 1 June 1796 at the Petit Luxembourg. It was the part of the Palace where our father then lived as a member of the Directory." (agent)
+- edition opened: 1878 volume, p. 71 (leaf 87), IMG
+- note: birth act not found (not opened). The weekday (Wednesday) comes from `dates.py`.
+
+### L-V13-2
+- claim: The name Sadi was chosen by Lazare Carnot, who had given it to a first son who died after a few months.
+- class: motive
+- source: same Notice, p. 71; row S2.
+- type: R
+- quote: "Notre père avait une prédilection pour le nom de Sadi, qui rappelait à son esprit des idées de sagesse et de poésie. Son premier-né avait porté ce nom, et, malgré le sort de ce pauvre enfant, dont l'existence n'avait duré que peu de mois, il appela encore le second Sadi, en souvenir du célèbre Persan, poète et moraliste."
+- translation: see row S2 (agent)
+- edition opened: 1878 volume, p. 71, IMG
+- note: the Notice does not write "Saadi"; the identification with Saadi of Shiraz is an inference of a secondary page (SEC).
+
+### L-V13-3
+- claim: Carnot owed the knowledge of Clément's memoir on steam engines to the author; Clément presented it to the Academy "il y a quelques années"; it was never printed.
+- class: tie
+- source: S. Carnot, *Réflexions sur la puissance motrice du feu*, footnote, p. 55 of the 1878 volume (reprint of the first print of 1824; the page of the first print: see `ch13-numbers.md`); row CL8.
+- type: D
+- quote: "Ce principe, véritable fondement de la théorie des machines à vapeur, a été développé avec beaucoup de clarté par M. Clément, dans un Mémoire présenté à l'Académie des Sciences, il y a quelques années. Ce Mémoire n'a jamais été imprimé, mais j'en ai dû la connaissance à la complaisance de l'auteur."
+- translation: "This principle, the real foundation of the theory of steam engines, was developed with much clarity by M. Clément in a memoir presented to the Academy of Sciences some years ago. This memoir was never printed, but I owe my knowledge of it to the kindness of the author." (agent)
+- edition opened: 1878 volume, p. 55 (leaf 71), OCR
+- note: proves an act of each man and a judgement in print; proves no date, no meeting, no lessons. Date of the memoir: `ch13-numbers.md`. DSB and Wikipedia say 1819 (SEC).
+
+### L-V13-4
+- claim: In the years after 1828 Carnot saw Clément Desormes often, and Clément took his advice; both came from Burgundy.
+- class: tie
+- source: Notice, p. 77; row S21 and CL11.
+- type: R
+- quote: "Il fréquentait alors beaucoup M. Clément Desormes, professeur au Conservatoire des Arts et Métiers ... M. Clément Desormes prenait volontiers ses avis. Il était né en Bourgogne, pays de notre famille; cette circonstance, je crois, les avait rapprochés."
+- translation: "He then saw M. Clément Desormes much ... M. Clément Desormes willingly took his advice. He was born in Burgundy, the country of our family; this fact, I believe, had brought them together." (agent)
+- edition opened: 1878 volume, p. 77 (leaf 93), IMG
+- note: the Notice places the friendship "alors", that is after 1828, four years after the book; it does not say that Carnot attended lectures.
+
+### L-V13-5
+- claim: Carnot attended Clément's lectures at the Conservatoire and spoke at the lesson of 20 Jan. 1825.
+- class: act
+- source: DSB "Clément, Nicolas" (SEC); Hertz 2004 (SEC); Cnum MS145 (Baudot's notes, lesson 14, p. 148r: REC); row CL10.
+- type: H (secondary), pointing to D (Baudot's notes)
+- quote: quote not obtained from a document of the time (Hertz, search extract: "Sadi qui assistait à cette séance prit la parole"; no source printed in the extract)
+- translation: "Sadi, who attended that session, spoke." (agent)
+- edition opened: https://cnum.cnam.fr (MS145, table of lessons only), REC; page image not opened
+- note: not decided. Two dates are in print: 20 Jan. 1825 (Thursday, a lesson day by Cnum) and 25 Jan. 1825 (Tuesday, not a lesson day).
+
+### L-V13-6
+- claim: Carnot names Savery, Newcomen, Smeaton, Watt, Woolf and Trevithick as the "véritables créateurs de la machine à feu".
+- class: tie (judgement in print by Carnot; no act of the six toward Carnot found)
+- source: *Réflexions*, introduction, p. 4 of the 1878 volume (first print 1824: page in `ch13-numbers.md`).
+- type: D
+- quote: "Savery, Newcomen, Smeathon, le célèbre Watt, Woolf, Trevetick et quelques autres ingénieurs anglais sont les véritables créateurs de la machine à feu; elle a acquis entre leurs mains tous ses degrés successifs de perfectionnement."
+- translation: "Savery, Newcomen, Smeaton, the celebrated Watt, Woolf, Trevithick and some other English engineers are the true creators of the steam engine; it acquired in their hands all its successive degrees of improvement." (agent)
+- edition opened: 1878 volume, p. 4 (leaf 20), OCR
+- note: the print spells "Smeathon" and "Trevetick". No document of any of the six names Carnot (Life of Trevithick OCR: 0 hits for "Carnot").
+
+### L-V13-7
+- claim: Carnot praises Watt as the author of almost all the great improvements, and as the first to use steam under steadily falling pressure (patent of 1782).
+- class: tie (judgement in print; use of work: Watt's patent table)
+- source: *Réflexions*, p. 56 of the 1878 volume.
+- type: D
+- quote: "Watt, à qui l'on doit presque toutes les grandes améliorations des machines à vapeur, et qui a porté ces machines à un état de perfection aujourd'hui difficile à dépasser, Watt est aussi le premier qui ait employé la vapeur sous des pressions progressivement décroissantes."
+- translation: "Watt, to whom almost all the great improvements of steam engines are due, and who brought these engines to a state of perfection hard to surpass today, is also the first to have used steam under steadily falling pressures." (agent)
+- edition opened: 1878 volume, p. 56, OCR
+- note: the same passage gives "prit patente pour cet objet en 1782"; Carnot's dates are his; the date of Watt's patent belongs to chapter 4.
+
+### L-V13-8
+- claim: Carnot says that the compound (two-cylinder) engine was invented by Hornblower and improved by Woolf.
+- class: tie (judgement in print)
+- source: *Réflexions*, p. 56 of the 1878 volume.
+- type: D
+- quote: "les machines à deux cylindres, machines inventées par M. Hornblower, perfectionnées par M. Woolf, et qui passent pour les plus avantageuses relativement à l'économie du combustible."
+- translation: "the two-cylinder engines, invented by Mr Hornblower, improved by Mr Woolf, and which pass for the most advantageous as to the economy of fuel." (agent)
+- edition opened: 1878 volume, p. 56, OCR
+- note: row WO3 and WO5 give the documents of the time on each man; no document of Woolf names Carnot.
+
+### L-V13-9
+- claim: The best engines known to Carnot were the large two-cylinder engines of the Cornwall mines; the record figure came from an engine at Wheal Abraham, for one month only.
+- class: content of a paper
+- source: *Réflexions*, p. 64 and note, 1878 volume.
+- type: D
+- quote: "Les machines qui ont présenté jusqu'ici les résultats les plus avantageux sont les grandes machines à deux cylindres employées à l'épuisement des mines d'étain et de cuivre de Cornwall." and, in the note: "elle est employée à l'épuisement d'une des mines de Cornwall, nommée Wheal Abraham. Ce résultat doit être considéré en quelque sorte comme une exception, car il n'a été que momentané et ne s'est soutenu que pendant un seul mois."
+- translation: "The engines that have given the most advantageous results up to now are the large two-cylinder engines used for draining the tin and copper mines of Cornwall." / "it is used to drain one of the Cornwall mines, called Wheal Abraham. This result must be considered in a way an exception, for it was only momentary and kept up for one month only." (agent)
+- edition opened: 1878 volume, p. 64, OCR
+- note: **inference, not a document:** the DNB (SEC) says that Woolf erected compound engines at Wheal Abraham in 1814 and 1815 (row WO7); Carnot does not name Woolf at Wheal Abraham and does not name the source of the figure. The numbers (65 million pounds, 195 units) belong to `ch13-numbers.md`.
+
+### L-V13-10
+- claim: The Woolf engine reached France in 1815 (report of 1819) and was at work at Valenciennes by 1824 (article of 1824 citing "le principe de M. Clément"); Carnot cites Héron de Villefosse, *De la richesse minérale*, for engines.
+- class: content of a paper
+- source: *Annales des Mines* 1819 vol. 4; 1824 vol. 9 pp. 441 to 457 (author not read); Prony 1826 report (rows WO8); Carnot's note, 1878 volume, p. 58 (OCR).
+- type: D
+- quote: "n'a été importée en France qu'en 1815" (1819, as copied in WO8); Carnot's note: "On trouve, dans l'ouvrage intitulé De la Richesse minérale, par M. Héron de Ville-" [the sentence is cut by the page break in the OCR]
+- translation: "was imported into France only in 1815" (agent)
+- edition opened: Mines ParisTech transcriptions (`dewey-migration.minesparis.psl.eu/scripto/transcribe/...`), OCR; 1878 volume p. 58 (leaf 74), OCR
+- note: not a tie. That Carnot read the 1819, 1824 or 1826 articles: **not shown**. The passage of Villefosse was not read.
+
+### L-V13-11
+- claim: Perkins's high-pressure engine did not fulfil the hopes (Carnot, citing the *Annales de chimie et de physique*, April 1823, p. 429).
+- class: tie (judgement in print)
+- source: *Réflexions*, pp. 55 to 56, 1878 volume.
+- type: D
+- quote: "Aussi la machine de M. Perkins ne paraît-elle pas réaliser les espérances qu'elle avait d'abord fait concevoir." and "Ces assertions ne se sont pas vérifiées."
+- translation: "So the engine of Mr Perkins does not seem to realise the hopes that it first raised." / "These claims have not been borne out." (agent)
+- edition opened: 1878 volume, p. 56, OCR
+- note: the source is the journal, not a letter or visit: use of a printed report.
+
+### L-V13-12
+- claim: Carnot names Trevithick and Vivian as the builders of most of the high-pressure single-cylinder engines without condenser.
+- class: tie (judgement in print)
+- source: *Réflexions*, 1878 volume, p. 59 (section on high-pressure engines).
+- type: D
+- quote: "La plupart de ces dernières ont été construites par deux habiles ingénieurs anglais, MM. Trevetick et Vivian. Elles emploient la vapeur sous une pression très-élevée, quelquefois 8 à 10 atmosphères, mais elles sont sans condenseur."
+- translation: "Most of these last were built by two skilful English engineers, Messrs Trevithick and Vivian. They use steam at a very high pressure, sometimes 8 to 10 atmospheres, but they have no condenser." (agent)
+- edition opened: 1878 volume, p. 59 (leaf 75), OCR
+- note: **page flag:** the header of this page is damaged in the OCR ("5g"); a first name search had read it as "5". The sequence of the readable headers (57, "58", "5g", 60) puts the passage on p. 59. Not compared with the image. The pressure "8 à 10 atmosphères" is a number for `ch13-numbers.md`.
+
+### L-V13-13
+- claim: Reech named "MM. Carnot et Clapeyron" together in Jan. 1858 and described Clapeyron's memoir of 1834 as reaching the conditions of a theoretically perfect engine.
+- class: tie (judgement in print by Reech; none found in the other direction)
+- source: F. Reech, "Note sur un Mémoire intitulé: Théorie des propriétés calorifiques et expansives des fluides élastiques", CR 46 (1858), séance of Monday 11 Jan. (OCR head "H"), about p. 85.
+- type: D
+- quote: "M. Clapeyron, dans son Mémoire de 1834 [Journal de l'Ecole Polytechnique], est parvenu, selon moi, à établir les conditions de fonctionnement et à représenter le maximum de force motrice d'une machine théoriquement parfaite ... J'admets ensuite, pour échapper aux conséquences de MM. Carnot et Clapeyron, que dans une machine motrice il y a une certaine destruction de chaleur."
+- translation: "M. Clapeyron, in his memoir of 1834, has, in my opinion, succeeded in establishing the conditions of working and in representing the maximum motive force of a theoretically perfect engine ... Then, to escape the consequences of Messrs Carnot and Clapeyron, I assume that in a motive engine there is a certain destruction of heat." (agent)
+- edition opened: https://archive.org/details/comptesrendusheb46acad (djvu text), OCR; page image not opened
+- note: date by the OCR head ("H" read as 11; Monday); page number read from the OCR text "( 85 )" inside the note. New to the chapter.
+
+### L-V13-14
+- claim: In April 1858 Laboulaye recalled that in 1850 he had set out "les idées de Sadi-Carnot" in the *Dictionnaire des Arts et Manufactures* and had computed a maximum work per calorie from the specific heat of Delaroche and Bérard.
+- class: tie (use of work and judgement in print on Carnot)
+- source: Ch. Laboulaye, "Note sur des expériences à l'aide desquelles on détermine la valeur de l'équivalent mécanique de la chaleur", CR 46 (1858), séance of Monday 19 Apr., p. 773.
+- type: D
+- quote: "Ayant à exposer dans cet ouvrage les idées de Sadi-Carnot, à faire comprendre l'impossibilité de dépasser une quantité de travail maximum pour une calorie en modifiant l'excipient qui reçoit la chaleur dans les machines à feu, je cherchai à déterminer la valeur de ce maximum théorique."
+- translation: "Having to set out in this work the ideas of Sadi Carnot, to make clear the impossibility of exceeding a maximum quantity of work for one calorie by changing the body that receives the heat in fire engines, I tried to find the value of this theoretical maximum." (agent; OCR has "Sidi-Carnot")
+- edition opened: IA `comptesrendusheb46acad`, p. 773, OCR; the book of 1850 not opened
+- note: OCR reads "Sidi-Carnot"; the printed name is read as Sadi. The same page prints Clapeyron's naming to the Suez commission (consistent with sheet C19).
+
+### L-V13-15
+- claim: The brother lived with Sadi at the rue du Parc-Royal and read passages of the manuscript to test whether it was clear; the brother gives no reason why Sadi wrote the book.
+- class: tie
+- source: Notice, p. 76; row S18.
+- type: R
+- quote: "Préoccupé du désir d'être clair, Sadi me faisait lire des passages de son manuscrit, afin de s'assurer qu'il serait compris par des personnes vouées à d'autres études." and: "Comment se détermina-t-il à donner une forme à ses idées sur la puissance motrice de la chaleur? ... Je suis encore à me le demander."
+- translation: "Anxious to be clear, Sadi had me read passages of his manuscript, to make sure that it would be understood by persons given to other studies." / "How did he decide to give a form to his ideas on the motive power of heat? ... I am still asking myself." (agent)
+- edition opened: 1878 volume, p. 76 (leaf 92), OCR
+- note: a motive claim for the book is therefore **not available** from the brother.
+
+### L-V13-16
+- claim: The manuscript was deposited at the Academy by Hippolyte Carnot with a letter of 30 Nov. 1878.
+- class: act
+- source: Letter to the President of the Academy, 1878 volume, p. 67; row S27 and HI5.
+- type: R
+- quote: "j'ai l'honneur de vous adresser le manuscrit même de mon frère, avec prière de vouloir bien en ordonner le dépôt dans les Archives de l'Institut, où il pourra toujours être consulté."
+- translation: "I have the honour to send you the very manuscript of my brother, with a request to order its deposit in the Archives of the Institute, where it can always be consulted." (agent)
+- edition opened: 1878 volume, p. 67, OCR
+- note: the Academy's act of receipt: not found.
+
+### L-V13-17
+- claim: Sadi Carnot died on 24 Aug. 1832 (a Friday) of cholera, after scarlet fever.
+- class: date
+- source: Notice p. 79 (IMG); sheets S24, S25; competing account Hertz 2004 (SEC): death in an establishment at Ivry, "mort du choléra" in the register.
+- type: R
+- quote: see sheet S24 ("inflammation de gorge, suivie d'une fièvre scarlatine ... Cette lettre est de la fin de juillet")
+- translation: see sheet S24
+- edition opened: 1878 volume, p. 79, IMG
+- note: place of death in Paris not in the Notice; the register not opened. On the burning of effects: see sheet S25 and section 9 (the claim is not decided by a document that I opened).
+
+### L-V13-18
+- claim: Clapeyron was elected to the Academy on 22 Mar. 1858.
+- class: date
+- source: CR 46 (1858), séance of 22 Mar.; sheet C19 (settles the year 1848 of other accounts).
+- type: D
+- quote: see sheet C19
+- translation: see sheet C19
+- edition opened: IA `comptesrendusheb46acad`, OCR
+- note: consistent with L-V13-14 (Clapeyron sits in the Academy by 19 Apr. 1858).
+
+### L-V13-19
+- claim: Clapeyron and Lamé returned from Russia in late 1831; Clapeyron's setback and resignation date in 1831.
+- class: act
+- source: Gouzévitch 2009 and Lapparent (SEC; reused); sheets C9, C11, LA7.
+- type: H
+- quote: quote not obtained (secondary; not reopened)
+- translation: not applicable
+- edition opened: NO for the originals
+- note: letters of Clapeyron to Lamé begin 27 Jan. 1833 (step 5): the first document in his own hand.
+
+### L-V13-20
+- claim: Trevithick and Giddy exchanged letters in both directions (1801 to 1815), including the letter to Trevithick on Woolf's engines of 13 July 1815.
+- class: tie
+- source: *The Life of Richard Trevithick*, vol. 1 (OCR of three scans); sheets GI4, GI5, WO7.
+- type: D
+- quote: see sheets GI4 and GI5 (the letter of 13 July 1815 is cited at vol. 1 p. 349)
+- translation: see sheets
+- edition opened: Internet Archive `liferichardtrev00trevgoog`, `liferichardtrev01trevgoog`, `lifeofrichardtre02trevrich` (djvu text), OCR; page images not opened
+- note: OCR damage is flagged in each row (for instance "1801" for 1804 in two letter headers).
+
+### L-V13-21
+- claim: Trevithick and Woolf worked together in 1800 to 1801 and fell out.
+- class: tie
+- source: *Life of Trevithick* vol. 1 (OCR); DNB (SEC); sheets WO4, WO6.
+- type: D (letters in the Life); R (the son's account)
+- quote: see sheets WO4 and WO6
+- translation: see sheets
+- edition opened: as L-V13-20
+- note: the quarrel is on the son's side only; no document of Woolf.
+
+### L-V13-22
+- claim: Lazare Carnot taught Sadi in his early studies.
+- class: act
+- source: Notice p. 73; sheets S5, LZ6.
+- type: R
+- quote: see sheet S5
+- translation: see sheet S5
+- edition opened: 1878 volume, p. 73, IMG
+- note: a document of the time for the teaching: not found.
+
+### L-V13-23
+- claim: Hippolyte Carnot was born on 6 April 1801 at Saint-Omer.
+- class: date
+- source: BnF and FranceArchives records (REC); sheet HI1.
+- type: D (records)
+- quote: not applicable
+- translation: not applicable
+- edition opened: data.bnf.fr record, REC
+- note: the infobox of Wikipedia fr prints 6 Oct.; the brief's 6 Oct. is not supported by a record that I opened.
+
+### L-V13-24
+- claim: Davies Giddy took the name Gilbert on 10 Dec. 1817 (Venn and Wikipedia: 1816), and became President of the Royal Society on 30 Nov. 1827 (Nature: 6 Nov.).
+- class: date
+- source: sheets GI2, GI3 (Nature 1939; Wikipedia; Royal Society page).
+- type: H
+- quote: quote not obtained
+- translation: not applicable
+- edition opened: SEC / REC
+- note: new rows only, as the brief asks; chapter 4 has Giddy's other dates.
+
+### L-V13-25
+- claim: Lazare Carnot, Hippolyte Carnot, Clapeyron and Lamé lived in the dates given in sections 2 to 4 (Lazare 13 May 1753 to 2 Aug. 1823; Lamé died 1 May 1870).
+- class: date
+- source: sheets LZ1, LA11, HI6.
+- type: H
+- quote: not applicable
+- translation: not applicable
+- edition opened: SEC
+- note: see the flags in section 10 (exile date of Lazare 1815 or 1816; Lamé's entry rank 11 against "troisième").
+
+## Tie events (lives report, section 6)
+
+Class rule of BRIEF-common: **tie** = the two persons act on each other; **judgement in print** = A writes of B by name, no answer found; **use of work** = A uses a paper, a table or a machine of B. Each block: event, class, document, quote, label. The Notice and the volume of 1878 are cited by the printed page of the e-rara scan (the pagination of 1878; the page of the first print of 1824: see `ch13-theory.md`).
+
+### 6.1 Carnot and Clément (the block)
+
+See 4.2: **tie**, one document (the footnote, p. 55) with an act of each and no date; **the lectures: not decided** (Cnum MS145 p. 148r not opened); **the friendship: tie, type R** (Notice p. 77: "Il fréquentait alors beaucoup M. Clément Desormes"). **Use of work and judgement in print by Carnot:** p. 36 ("une loi due à MM. Clément et Desormes ... établie par la voie de l'expérience directe"), pp. 48 and 49 (the same law used for a comparison), p. 23 (a note: Poisson's figure "s'accorde assez bien avec le résultat d'une expérience de MM. Clément et Desormes sur la rentrée de l'air dans le vide"). **An answer by Clément: not found** (his memoir was never printed; his lessons of 1824 to 1825 are known through Baudot, page not opened).
+
+### 6.2 Carnot and Hippolyte Carnot; Carnot and Lazare Carnot
+
+- **Hippolyte: tie** (4.6): the brother lived with Sadi in the rue du Parc-Royal and read passages of the manuscript to test whether it was clear (Notice p. 76, OCR; section 2 row S18); nursed him in 1832 (S25); after the death, the letter and the deposit (HI5, S27). The letter of 30 Nov. 1878: "j'ai l'honneur de vous adresser le manuscrit même de mon frère, avec prière de vouloir bien en ordonner le dépôt dans les Archives de l'Institut" (OCR).
+- **Lazare: tie, type R** (4.7, LZ6): Notice p. 73; the letter of 12 Apr. 1814 (S9). Judgement of father on son's science: not found. Judgement of the son on the father's *Essai*: not found in the Notice.
+
+### 6.3 Carnot and the engine builders (Savery, Newcomen, Smeaton, Watt, Woolf, Trevithick): judgement in print by Carnot; no act of the builders toward Carnot found
+
+- **Judgement in print, p. 4 of the edition of 1878 (OCR):** "cet honneur ne peut être ici refusé à l'Angleterre : Savery, Newcomen, Smeathon, le célèbre Watt, Woolf, Trevetick et quelques autres ingénieurs anglais sont les véritables créateurs de la machine à feu; elle a acquis entre leurs mains tous ses degrés successifs de perfectionnement." (The print spells "Smeathon" and "Trevetick"; the page of the first print: see `ch13-theory.md`.) Also p. 59 (the first name search had read the damaged page header "5g" as "5"; the header sequence of the OCR puts the passage on p. 59): "La plupart de ces dernières ont été construites par deux habiles ingénieurs anglais, MM. Trevetick et Vivian" (high-pressure single-cylinder engines "sans condenseur"). Class: **judgement in print**. **Watt:** p. 56: "Watt, à qui l'on doit presque toutes les grandes améliorations des machines à vapeur, et qui a porté ces machines à un état de perfection aujourd'hui difficile à dépasser, Watt est aussi le premier qui ait employé la vapeur sous des pressions progressivement décroissantes" (the patent of 1782 and the table of the patent: "prit patente pour cet objet en 1782"; "Le docteur Robinson avait ajouté au travail de Watt une formule simple"): **use of work** (Watt's patent table) and judgement in print. **Woolf and Hornblower:** p. 56: "les machines à deux cylindres, machines inventées par M. Hornblower, perfectionnées par M. Woolf, et qui passent pour les plus avantageuses relativement à l'économie du combustible": judgement in print.
+- **Use of a machine's result, p. 64 (OCR):** "Les machines qui ont présenté jusqu'ici les résultats les plus avantageux sont les grandes machines à deux cylindres employées à l'épuisement des mines d'étain et de cuivre de Cornwall"; the note: "une machine dont le grand cylindre a pour dimensions 45 pouces de diamètre et 7 pieds de course; elle est employée à l'épuisement d'une des mines de Cornwall, nommée Wheal Abraham. Ce résultat doit être considéré en quelque sorte comme une exception, car il n'a été que momentané et ne s'est soutenu que pendant un seul mois." **A link by place: the DNB says Woolf erected his compound engines at Wheal Abraham in 1814 and 1815 (WO7); Carnot does not name Woolf at Wheal Abraham, and the source of the figure is not named in the note read: an inference, not a document.** The numbers (65 million pounds per bushel; 195 units) belong to task `numbers`.
+- **Perkins (pp. 55 to 56):** a judgement in print against Perkins's 35-atmosphere engine ("ne paraît-elle pas réaliser les espérances qu'elle avait d'abord fait concevoir"), citing "Annales de Chimie et de Physique, avril 1823, p. 429". **The source of Carnot's knowledge of the Woolf engines (a document of the time, not a tie):** Carnot cites "De la Richesse minérale, par M. Héron de Villefosse" (note at the foot of p. 58, OCR; the sentence is cut by the page break) for the engines: the same atlas is the subject of the review in the *Annales des Mines* 1819 vol. 4 that says "machine de Wolf ... n'a été importée en France qu'en 1815" (WO8). **Use of work: Carnot uses Villefosse; the passage of Villefosse that he cites is not read.**
+- **Searched for an act of an engine builder toward Carnot (all "none found"):** (a) the OCR of the whole volume of 1878 (Notice and letter included): the names Watt, Woolf, Trevetick, Newcomen, Savery appear only in the *Réflexions* (pp. 4, 56, 58, 59, 64; Perkins pp. 55 to 56), never in the Notice or the letter; (b) the OCR of the Life of Trevithick (three scans, about 2.5 million characters): **0 hits for "Carnot", "Sadi", "Clapeyron"**; (c) the OCR of the *Bibliographie de la France* of 1824 (the volume of the entry of 12 June): "Carnot" 17 hits (the entry and other Carnot books: not each read), "Woolf" none (the one hit "Wolff" is a plaintiff at Strasbourg), "Watt" none (the 2 hits are the name Wattier); (d) the Comptes rendus of 1858 (Clapeyron's election): 7 hits for "Watt", none read as a tie with Carnot. **No letter, visit or reply between Carnot and Watt, Woolf, Trevithick or Smeaton was found. Watt died on 25 Aug. 1819 (chapter 4) and Smeaton in 1792: no act of either toward the author of the book of 1824 is possible after those dates; before them, no document was found.**
+
+### 6.4 Carnot and Poisson, Gay-Lussac, Welter, Delaroche and Bérard, Dalton, Dulong and Petit, Betancourt, Perkins (one line each; use of work or judgement in print)
+
+Page numbers: read from the page headers of the OCR of the 1878 volume. Some headers are damaged ("5g" for 59, "3a.)" for 24); the pages were fixed by the sequence of the readable headers. A range "24-25" means that the damaged header does not decide between the two pages. Not compared with the page images.
+
+| name | class | page of 1878 (OCR) | quote |
+|---|---|---|---|
+| Poisson | use of work | p. 23, note | "M. Poisson, à qui cette donnée est due, a fait voir qu'elle s'accorde assez bien avec le résultat d'une expérience de MM. Clément et Desormes" |
+| Gay-Lussac (and Welter) | use of work; judgement | pp. 16, 23, 24-25, 27, 32-33, 36, 40-43 | p. 16: "Le seul fait qui puisse être opposé à ceux-ci est une expérience de MM. Gay-Lussac et Welter, décrite dans les Annales de Chimie et de Physique" |
+| Delaroche and Bérard | use of work (their table of specific heats of gases) | pp. 24-25, 32-33, 39, 40-41, 45, 48 | pp. 24-25: "dont la première colonne est le résultat des expériences directes de MM. Delaroche et Bérard, sur la chaleur spécifique des gaz soumis à la pression atmosphérique" |
+| Dalton | use of work (a table; the law "de MM. Gay-Lussac et Dalton") | pp. 22, 24-25, 27, 36, 47 | p. 27 (note): "la loi de Mariotte et aussi de celle de MM. Gay-Lussac et Dalton" |
+| Dulong and Petit | use of work; judgement | pp. 27, 34-35, 36 | "les expériences de MM. Dulong et Petit ont fait voir l'inexactitude lorsqu'on veut l'étendre à des températures fort au-dessus de 100 degrés" (Annales, Feb. to Apr. 1818) |
+| Betancourt, Prony | use of work | p. 49 | "[c'est du moins ce qui résulte des expériences de M. Bétancour, rapportées dans la seconde Partie de l'Architecture hydraulique de M. Prony, p. 180, 195]" |
+| Davy and Faraday | judgement in print | pp. 27 (note) and 49 | "Tout récemment MM. H. Davy et Faraday ... ont cherché à reconnaître les changements de tension de ces gaz liquéfiés ... (Annales de Chimie et de Physique, janvier 1824, p. 80)" |
+| Laplace | use of work (sound, heating on compression) | p. 16 | "M. de Laplace a fait voir que, pour soumettre exactement ces résultats à la théorie et au calcul, il fallait admettre l'échauffement de l'air par une compression subite" |
+
+**Not found for these names:** an act of any of them toward Carnot, and a reply to Carnot, in the Notice, in the letter and in the Bibliographie de la France of 1824. (Gay-Lussac's and Welter's experiments are chapter 9's: reuse.) **Fourier, Dupin, Arago, Hachette, Girard:** the name Fourier, Dupin, Arago and Hachette: **0 hits** in the *Réflexions* of 1878; Girard: 0 hits in the *Réflexions*; Girard appears in the secondary account of the presentation to the Academy (Hertz; section 2, S17). **"Carnot knew Fourier's theory or was in the circle of Laplace and Fourier": no document of the time found; the only name of that circle in the book is Laplace (p. 16: use of work).**
+
+### 6.5 Clapeyron with Lamé, Dulong, Regnault, Clément, Poncelet, Pereire, Carnot, Carnot's heirs
+
+- **Clapeyron and Lamé: tie (reuse):** step 5 lines 3442 to 3468 and section 3 C12, LA9. **Clapeyron and Dulong:** through Lamé only (step 5: do not count). **Regnault; Clément: no tie found (step 5).** **Poncelet; Pereire:** reuse step 5 (Pereire: letter of 9 June 1835). **Carnot and Clapeyron: no tie (step 5)**; Clapeyron on Carnot 1834: use of work and judgement in print (`ch13-clapeyron.md` for the page). Hertz 2004 (H; SEC): "Les deux hommes ne se sont pas connus". The OCR of the book of 1878 has no hit for "Clapeyron". **New, from the Comptes rendus vol. 46 (OCR; the page images not compared):** two documents of 1858 in which third parties name Carnot with Clapeyron. (1) **Reech**, "Note sur un Mémoire intitulé: Théorie des propriétés calorifiques et expansives des fluides élastiques" (séance of Monday 11 Jan. 1858 by the OCR head; printed about p. 85): "M. Clapeyron, dans son Mémoire de 1834 [Journal de l'Ecole Polytechnique], est parvenu, selon moi, à établir les conditions de fonctionnement et à représenter le maximum de force motrice d'une machine théoriquement parfaite, soit à gaz, soit à vapeur ... J'admets ensuite, pour échapper aux conséquences de MM. Carnot et Clapeyron, que dans une machine motrice il y a une certaine destruction de chaleur." Class: **judgement in print by Reech; he names the two as authors of one set of consequences; no answer by either.** Reech wrote in Jan. 1858, two months before Clapeyron's election (C19). (2) **Ch. Laboulaye**, "Note sur des expériences à l'aide desquelles on détermine la valeur de l'équivalent mécanique de la chaleur" (séance of Monday 19 Apr. 1858, printed p. 773): "Ayant à exposer dans cet ouvrage [the *Dictionnaire des Arts et Manufactures*, 1850] les idées de Sadi-Carnot, à faire comprendre l'impossibilité de dépasser une quantité de travail maximum pour une calorie en modifiant l'excipient qui reçoit la chaleur dans les machines à feu, je cherchai à déterminer la valeur de ce maximum théorique"; he used "la chaleur spécifique de l'air du chiffre donné par Delaroche et Bérard" (the table that Carnot also uses, p. 23 of 1878). Class: **use of work and judgement in print on Carnot (1850, repeated in 1858)**. The same page prints that Clapeyron "est désigné pour remplir dans cette Commission [the Suez isthmus] la place vacante" (Clapeyron sits in the Academy by 19 Apr. 1858: consistent with C19). **These two items are new to the chapter; the page images and the Laboulaye book of 1850 were not opened.**
+- **Clapeyron and Carnot's heirs (Hippolyte Carnot): none found.** Searched: the Notice and the letter of 1878 (no "Clapeyron" hit in the OCR of the volume), BnF and FranceArchives records of Hippolyte (no mention), the Comptes rendus 1858. The Nature note of 4 Mar. 1933 (SEC, section 2) says that Carnot's manuscripts "were saved by his friend Clapeyron": **a secondary claim, no document**: the Notice does not say it.
+
+### 6.6 Trevithick with Giddy, Woolf, Boulton and Watt; Woolf with Hornblower, Boulton and Watt
+
+- **Trevithick and Giddy: tie** (4.5, GI4, GI5; documents on both sides).
+- **Trevithick and Woolf: tie** (employment and money, 1800 to 1801; WO4; a quarrel on the son's side only; WO6, WO7).
+- **Trevithick and Boulton and Watt: judgement in print by Trevithick's side** (TR6; the letter of 1803); **no document of Boulton and Watt seen; no act of Watt toward Trevithick found.** Chapter 4 recorded the Watt, Boulton, Hornblower and Giddy ties: not repeated.
+- **Woolf and Hornblower: tie** (WO3). **Woolf and Boulton and Watt: use of work (trials); no tie by a document** (4.4).
+- **Trevithick and Carnot; Woolf and Carnot:** judgement in print by Carnot only (6.3); **no document of Trevithick or Woolf names Carnot** (Life: 0 hits; DNB extracts: none).
+- **Trevithick and Rumford, Davy (not asked):** DNB: "interviewed by Count Rumford and Davy" (Jan. 1802); chapter 8 has Rumford and Davy: one line.
+
+### 6.7 Clément with Desormes, Gay-Lussac, Davy, Berthollet, Dupin
+
+In the table of 4.2. **Clément and Desormes: tie (kinship and joint work).** **Clément, Gay-Lussac, Davy: reuse `ch09-lives.md` G20.** **Clément and Berthollet: one-direction dispute (DSB); not a tie by the rule.** **Clément and Dupin: none found by a document.**
+
+## Timeline 1783 to 1878 (lives report, section 5)
+
+Row ids refer to the life sheets (S: section 2; C: section 3; LA, CL, TR, WO, GI, HI, LZ: section 4). Dates that other agents own are written "see `ch13-<name>.md`" (their files were absent at the last check, Sat 12 Dec. 2026, so no number is copied). A day with a flag has the flag in the row it names.
+
+| date | event | row | note |
+|---|---|---|---|
+| 1783 | Lazare Carnot, *Essai sur les machines en général* (Dijon) | LZ2 | year by three secondary sources; title page not opened |
+| 1 June 1796 (Wed) | Sadi Carnot born at the Petit Luxembourg | S1 | Notice p. 71, IMG |
+| 4 Sept. 1797 (Mon) | Coup of 18 fructidor an V; the Director leaves | LZ3, S3 | date from DSB (SEC) |
+| 26 Jan. 1799 or 26 Feb. 1799 | Clapeyron born at Paris | C1 | differs between sources |
+| 6 Apr. 1801 (Mon) | Hippolyte Carnot born at Saint-Omer | HI1 | BnF record; the infobox of Wikipedia fr prints 6 Oct. |
+| 24 Dec. 1801 (Thu) | Trevithick's road carriage on Camborne Hill; 28 Dec. second trial | TR4 | recollections of 1872 |
+| 24 Mar. 1802 (Wed) | Trevithick and Vivian patent (DNB) | TR5 | one source |
+| 29 July 1803 (Fri); 1804 | Woolf's patents (boiler; compound engine) | WO5 | day of the 1804 patent not found |
+| 21 Feb. 1804 (Tue) | Penydarren locomotive; letter to Giddy dated 22 Feb. | TR7 | DNB gives 22 Feb. for the journey |
+| 1808 | "Catch-me-who-can" | TR10 | recollection |
+| 1812 | Sadi admitted to the Ecole polytechnique, 24th | S6 | Notice, IMG |
+| 29 Dec. 1813 (Wed) | Pupils' address to the Emperor (copy in Sadi's papers) | S7 | Notice p. 73 |
+| Nov. and Dec. 1813 | Clément and Desormes: iodine | CL5 | reused: `ch09-lives.md` G20 |
+| March 1814; 12 Apr. 1814 (Tue); Oct. 1814 | Vincennes; Lazare's letter from Antwerp; Sadi to Metz | S8, S9, S10 | Notice pp. 73 to 74 |
+| 1814 and 1815 | Woolf's compound engines at Wheal Abraham and Wheal Var; the Woolf engine "importée en France en 1815" (1819 report) | WO7, WO8 | DNB; *Annales des Mines* 1819 |
+| 13 July 1815 | Giddy to Trevithick on Woolf's engines | WO7, GI4 | Life vol. 1 p. 349 |
+| 1815 to Nov. 1816 | Lazare Carnot's exile: Warsaw, Magdeburg | LZ5 | date differs between sources |
+| 20 Oct. 1816 (Sun) | Trevithick sails for Peru | TR12 | DNB |
+| 1816 to 1818 | Clapeyron at the Ecole polytechnique | C3 | flag X1815 |
+| 20 Jan. 1819 (Wed) | Sadi "lieutenant d'état-major" | S13 | Notice p. 75 |
+| 25 Nov. 1819 (Thu) | Ordinance creating the three chairs of the Conservatoire (Clément: applied chemistry) | CL7 | Cnum note |
+| 1/13 July 1820 (Thu N.S.) | Clapeyron and Lamé enter Russian service | C5, LA5 | Gouzévitch 2009, reused |
+| 1821 | Lamé and Clapeyron on the vaults of St Isaac's; Sadi visits Magdeburg | C7, LA6, S15 | |
+| 2 Aug. 1823 (Sat) | Lazare Carnot dies at Magdeburg | LZ1, S16 | four sources |
+| 2 June 1824 (Wed) | Printer's invoice of the *Réflexions* | S17 | Bertrand per section 2 |
+| 12 June 1824 (Sat) | Entry in the *Bibliographie de la France* | S17 | issue head read, OCR |
+| 14 June and 26 or 28 July 1824 | Girard presents the book; report read | S17 | differs (26 or 28 July); `dates.py` |
+| 1824 | *Annales des Mines* vol. 9 prints "Sur les machines à vapeur" (pp. 441 to 457) with Woolf engines of Valenciennes and "le principe de M. Clément" | WO8, CL-block | author not read |
+| 6 Dec. 1824 (Mon) | Clément's course of 1824 to 1825 opens (Baudot's notes) | CL9 | Cnum MS145 |
+| 20 Jan. 1825 (Thu) | Lesson 14 "De sa puissance mécanique"; Hertz: Carnot present | CL10 | page image not opened |
+| about 1826 | Clément, *Théorie générale de la puissance mécanique de la vapeur d'eau* | CL12 | not opened |
+| 1826 (end), 1827 | Staff lieutenants back to the line; Sadi to the engineers, captain | S19 | Notice p. 77 |
+| 1828 | Sadi resigns; sees Clément Desormes | S20, S21 | Notice p. 77 |
+| 1831 (Jan. to Nov.) | Clapeyron's setback in Russia; resignation 21 Oct. 1831 | C9 | Gouzévitch |
+| late Nov. or Dec. 1831 | Lamé and Clapeyron return to Paris | LA7, C11 | |
+| 24 Aug. 1832 (Fri) | Sadi Carnot dies of cholera at Paris | S25 | Notice p. 79 |
+| 31 Dec. 1832 (Mon) | Clapeyron's memoir to the Academy | see `ch13-clapeyron.md` | date per Barbin (reuse); not repeated here |
+| 27 Jan. 1833 to 31 May 1835 | Clapeyron's 35 letters to Lamé | C12, LA9 | reuse step 5 |
+| 22 Apr. 1833 (Mon) | Trevithick dies at Dartford | TR13 | note of the day, printed in the Life |
+| 7 Jan. 1834 (Tue) | Clapeyron marries Mélanie Vasseur | C13 | |
+| 1834 | Clapeyron's memoir printed in the *Journal de l'Ecole polytechnique* | see `ch13-clapeyron.md` | |
+| 1835 to 1837 | Clapeyron and the Paris to Saint-Germain line | C15 | |
+| 16 or 26 Oct. 1837 | Woolf dies at Guernsey | WO9 | differs |
+| 24 Dec. 1839 (Tue) | Giddy (Gilbert) dies at Eastbourne | GI7 | |
+| 21 Nov. 1841 (Sun) | Clément dies at Paris | CL13 | one source |
+| 1843; 2 Oct. 1844 | Lamé to the Academy; Clapeyron's chair at the Ecole des ponts | LA10, C17 | |
+| 11 Jan. 1858 (Mon) | Reech names "MM. Carnot et Clapeyron" in a note to the Academy | section 6.5 | Comptes rendus 46, OCR |
+| 22 Mar. 1858 (Mon) | Clapeyron elected to the Academy (Comptes rendus) | C19 | settles 1848 |
+| 19 Apr. 1858 (Mon) | Laboulaye: his exposition of "les idées de Sadi-Carnot" (1850) recalled; Clapeyron named to a commission | section 6.5 | Comptes rendus 46 p. 773, OCR |
+| 1863 to 1864 | Hippolyte's *Mémoires sur Carnot par son fils* (first indirect words on Sadi) | HI notes | Wikipedia fr (SEC) |
+| 28 Jan. 1864 (Thu) | Clapeyron dies at Paris | C21 | |
+| 1 May 1870 (Sun) | Lamé dies | LA11 | |
+| 1872 | Reprint of the *Réflexions* in the *Annales scientifiques de l'Ecole normale* | HI notes | Wikipedia fr (SEC); not opened |
+| 30 Nov. 1878 (Sat) | Hippolyte sends the manuscript to the Academy; edition of 1878 with the Notice and the notes | HI5, S27 | title page: see `ch13-theory.md` |
+| 16 Mar. 1888 (Fri) | Hippolyte dies | HI6 | |
+
+## Usual stories tested (lives report, section 9)
+
+The verdicts repeat the tests in sections 2 to 4 and name the row. "Supported" means: a document that I opened says it. "Not decided" means: no document that I opened decides it.
+
+| story | verdict | document and row |
+|---|---|---|
+| Sadi Carnot was named after the Persian poet Saadi | **Partly supported.** The Notice says the name recalled "le célèbre Persan, poète et moraliste"; it prints "Sadi", not "Saadi", and does not name the poet. A first-born son of the same name lived a few months. The step to "Saadi of Shiraz" is an inference of a secondary page | Notice p. 71, IMG; S2; L-V13-2 |
+| Carnot attended Clément's lectures | **Not decided.** The Notice says only that he "fréquentait beaucoup" Clément (from 1828, four years after the book). The claim stands on the DSB, Hertz 2004 and Lervig's title; the one document pointed to (Baudot's notes, lesson 14, p. 148r) was not opened. Two dates in print: 20 Jan. 1825 (a lesson day) and 25 Jan. 1825 (not a lesson day) | CL10, CL11; L-V13-4, L-V13-5 |
+| Carnot learned from Clément | **Supported as an act, without a date:** the footnote of the book (p. 55 of 1878) says Clément's memoir reached Carnot through "la complaisance de l'auteur" | CL8; L-V13-3 |
+| Carnot's papers were burnt after his death from cholera | **Not supported by a document that I opened.** The Notice (pp. 67 to 80) and the letter of 30 Nov. 1878 do not say it; a word search of the whole 1878 volume ("brûl", "détruit", "incendi", "inhum", "enterr") gave no hit about Sadi's death. The Notice says that "des cahiers de brouillons" survive. The claim is in the DSB, Nature 1933 (a notice of an article of 1 Feb. 1933) and Wikipedia en (all SEC, type H or R) | S25, S27; section 2 notes |
+| Carnot died of cholera | **Supported with a sequence:** the Notice p. 79 gives sore throat, scarlet fever and brain fever, then cholera; death 24 Aug. 1832 (a Friday). Place: not in the Notice; Hertz says an establishment at Ivry (search extract only) | S24, S25; L-V13-17 |
+| Carnot's book was reviewed or noticed on its appearance | **Partly supported:** entry in the *Bibliographie de la France*, 12 June 1824; a note in the *Annales de chimie et de physique*, Feb. 1833 (DSB: SEC); the obituary in the *Revue encyclopédique* 1832 (not opened) | S17, S26 |
+| Clapeyron and Lamé were together in Russia for eleven years | **Supported as a duration, from secondary dates:** leave of France 1 to 5 July 1820; Lamé left on 17/29 Nov. 1831 and Clapeyron's resignation oukase is 21 Oct. 1831 (Gouzévitch 2009, SEC): 11 years and 4 to 5 months. "Together" rests on the same staff list and on step 5 (the letters of 1833 to 1835 begin after the return) | C5, C9, C11, LA5, LA7; L-V13-19 |
+| Clapeyron was elected to the Academy in 1858 | **Supported:** the Comptes rendus put the election on 22 Mar. 1858; Barbin's 1848 is refuted | C19; L-V13-18 |
+| Clapeyron saved Carnot's papers | **Not supported:** the claim is in Nature 1933 (SEC); the Notice says nothing of Clapeyron | section 6.5 |
+| Clapeyron knew Carnot | **No tie found:** Hertz: "Les deux hommes ne se sont pas connus"; Clapeyron's memoir of 1834 names Carnot (use of work); Reech names both in 1858 | section 6.5; L-V13-13 |
+| Woolf's engines were widely used in France by 1824 | **Not supported as "widely".** Documents of the time: the Woolf engine "n'a été importée en France qu'en 1815" (1819); an article of 1824 on a Woolf engine at Valenciennes; Prony's report of 1826. **No count of engines found** | WO8; L-V13-10 |
+| Trevithick's engine did more work per bushel than Watt's | **Not tested at a document of the time.** The Life (type R, the son) prints that "the Watt Treskerby engine did seventeen and a half millions" and that with Trevithick's boiler and pole "the duty was increased to more than forty millions" (the unit is not in the lines read). The figures belong to `ch13-numbers.md` and to chapter 4 | section 4.3 (paragraph on the Cornish boiler); the Life, item 01 |
+| Watt called Trevithick's engine dangerous | **Not supported as a quotation of Watt about Trevithick.** First documents found: (1) Watt's words on a Pepin's digester (1761 or 1762): "danger of bursting the boiler" (about a digester engine, not about Trevithick); (2) Robison, quoted by the son: Watt kept "the most rooted prejudices against the use of high steam" (type H, no date); (3) Trevithick's letter of 1 Oct. 1803 reporting that Boulton and Watt wrote that "the risk was too great to be left to careless enginemen" (the letter of Boulton and Watt: not seen) | TR6; Life pp. 45 to 46, 149 to 150 |
+| Sadi lived at Lyon; was slightly wounded at Vincennes; learned from the steam engines of Magdeburg | **Not supported by the Notice.** The Notice names "plusieurs places fortes" and Vincennes, with no wound; no engine of Magdeburg in the Notice (MacTutor's "first steam engine coming to Magdeburg in 1818": SEC) | S8; section 2 notes |
+| Hippolyte's birth date 6 Oct. 1801 | **Not supported:** BnF and FranceArchives give 6 Apr. 1801; the infobox of Wikipedia fr prints 6 Oct. | HI1; L-V13-23 |
+
+## Not found (lives report, section 10)
+
+**Not found: documents.**
+- Birth acts of Sadi Carnot, Clapeyron, Hippolyte; the original page of the footnote of 1824; the date of Clément's memoir (see `ch13-numbers.md`).
+- Baudot's MS145 p. 148r (page image); Lervig 1985 (abstract only); Hertz 2004 (search extracts only).
+- Clément: his first use of "Clément-Desormes"; his marriage year; the date of his appointment and of his first lecture; his portrait.
+- Lamé: the year in which his chair began; his own letters; the day of his election.
+- Woolf: the days of the patents and which number belongs to 1804; the birth day; a portrait; the author of the *Annales des Mines* article of 1824 (vol. 9 pp. 441 to 457).
+- Trevithick: the year of his bankruptcy (the Life prints no year in the lines read); the page images of the Life; the hamlet "Tregajorran"; the patent text.
+- Lazare Carnot: a document that dates his departure into exile; a document of the time for his teaching of Sadi.
+- Any document of Watt or of Boulton and Watt toward Trevithick, Woolf or Carnot; any document of Trevithick or Woolf that names Carnot (Life: 0 hits).
+- Fourier, Dupin, Arago, Hachette: no document that names any of them with Carnot or Clément; in the *Réflexions*, Betancourt is named only through Prony's book (p. 49), and Fourier, Dupin, Arago and Hachette are not named at all.
+- The Academy's act of receipt for the manuscript of 1878; the book of Laboulaye of 1850; the page images of the two items of the Comptes rendus 1858 (L-V13-13, L-V13-14).
+- Images: no portrait of Clément, Desormes or Woolf; no print before 1850 of the Conservatoire, the Ecole polytechnique, the Petit Luxembourg, Magdeburg or the Institute of Ways of Communication (section 8.4).
+- **Not reached:** Hathi (Hippolyte, *Mémoires sur Carnot par son fils*), Google Books and royalsocietypublishing (refused `curl` in earlier chapters); the modern books (Fox, Taton, Cardwell, Hodge, Harris, Jenkins, Reinhard) were closed.
+
+**Open flags (two sources differ; each stays in its row).**
+Clément's birth year (1779 against 1769 in one Cnum record); Hippolyte's birth month; Woolf's death (16 against 26 Oct. 1837); Giddy's birth year (Nature 1939 prints 1769), name-change year (1817 against 1816) and the day of his presidency (30 Nov. against 6 Nov. 1827); Lamé's entry rank (11 against "troisième"); Lazare's exile (1815 against 1816); the Penydarren day (21 against 22 Feb. 1804); Clapeyron's birth (26 Jan. against 26 Feb. 1799), his chair (2 Oct. 1844 against 1852) and his return (Nov. against late Dec. 1831); Trevithick in Costa Rica (1822 against 1826 to 1827); Sadi's school rank (artillery against engineers in the Notice itself); the page of the *Réflexions* for L-V13-12 (p. 59, from a damaged header).
+
+**Not reached, with the reason.** Images (section 8): done for the Commons search and the licence fields only; no file was downloaded, and the title page and the frontispiece of the e-rara volume were not re-read (the leaf numbers were not recorded in the notes; section 8.4).
+
+**Other agents' files, at the last check (Sat 12 Dec. 2026):** `ch13-numbers.md` line 1 = `STATUS: COMPLETE`; `ch13-theory.md` line 1 = `STATUS: PARTIAL`; `ch13-clapeyron.md` absent. No number was copied from any of them; the places that need them say "see `ch13-<name>.md`".
+
+## Carnot 1824, pp. 1 to 60: quantities and numbers (theory report 3)
+
+Script: `carnot1824_pp1_59_numbers.py` (prints PASS; 6 FLAG lines, all explained below; a FLAG is a difference larger than 1 per cent or larger than the author's own "environ" or "à peu près"). Printed values were read on the images (IMG).
+
+| No | Quantity | Printed value | Unit / scale | Page | Source | Computed (exact fractions) | FLAG |
+|---|---|---|---|---|---|---|---|
+| Q1 | caloric to melt 1 kg of ice (the unit of caloric in the question) | "celle qui est nécessaire pour fondre un kilogramme de glace" | kg of ice | 15 (OCR) | own definition by example | none | |
+| Q2 | temperatures of the two bodies | A at "100°", B at "0°" | degrees (centigrade named on p. 43: "1° centigrade") | 15 (OCR), 29 (IMG) | own, an example | none | |
+| Q3 | fall of the thermometer under the receiver of an air pump | "au delà de 40 à 50 degrés" (Breguet's thermometer) | degrees | 29 fn (IMG) | not cited | none | |
+| Q4 | compression of air that raises it by 1 degree | 1/116 of the volume | 1 degree centigrade | 43 (IMG) | "M. Poisson, à qui cette donnée est due"; from the theory of sound | none (data of Poisson, not opened: chapter 11) | |
+| Q5 | pressure and temperature of the sound experiments | "760 millimètres de mercure" and "6°" | mm Hg, degrees | 43 (IMG) | experiments on the speed of sound, no author named | none | |
+| Q6 | expansion of air heated 1 degree at constant pressure | 1/267 of "ce qu'il serait à 0°" | fraction of volume at 0° | 44 (IMG) | "la règle de M. Gay-Lussac" | 1/267 = 0.003745; 1/0.003745 = 267 | |
+| Q7 | ratio Cp : Cv | "267 + 116 à 267" | pure number | 45 (IMG) | derived from Q4, Q6 | 383/267 = 1.43446 | |
+| Q8 | Cv in units of Cp | "267/(267+116) ou à peu près 0,700" | pure number | 45 (IMG) | derived | 267/383 = 0.69713 (diff -0.0029, 0.41 %) | within "à peu près" |
+| Q9 | Cp - Cv in units of Cp | "1 - 0,700 ou 0,300" | pure number | 45 (IMG) | derived | 1 - 267/383 = 0.30287 (0.96 %) | within 1 % |
+| Q10 | Cp for 8 gases (table p. 47, first column), Cv = Cp - 0,300 | air 1,000; hydrogen 0,903; carbonic acid 1,258; oxygen 0,976; azote 1,000; protoxide of azote 1,350; olefiant gas 1,553; oxide of carbon 1,034 | units of Cp of air, per equal volume at atmospheric pressure | 47 (IMG) | first column "résultat des expériences directes de MM. Delaroche et Bérard" (p. 46) | the 8 values of Cv = Cp - 0.300 are all right (script) | |
+| Q11 | Cv column of the same table | 0,700; 0,603; 0,958; 0,676; 0,700; 1,050; 1,253; 0,734 | same | 47 (IMG) | derived | check: every row equals first column minus 0,300 | none |
+| Q12 | rise of temperature for a compression of 1/116, 8 gases (table p. 49) | 1,000; 1,160; 0,730; 1,035; 1,000; 0,667; 0,558; 0,955 | degrees | 49 (IMG) | derived from the rule "en raison inverse" of the specific heat at constant volume (p. 48, OCR) | 0,700/Cv: 1.000; 1.1609; 0.7307; 1.0355; 1.000; 0.6667; 0.5587; 0.9537 | 0,558 against 0.5587 (last digit: rounding gives 0,559) and 0,955 against 0.9537 (rounding gives 0,954): last digit differs in two rows |
+| Q13 | volume of air in the example of p. 42 | "un litre d'air à la température 100° et sous la pression une atmosphère", its volume doubled | litre, degree, atmosphere | 42 (OCR) | own example | none | |
+| Q14 | example of halvings | "un litre d'air maintenu à la température 10°", reduced to 1/2, 1/4, 1/8 litre | litre, degree | 53 (IMG) | own example | none | |
+| Q15 | heating of air compressed to 1/14 of its volume (footnote) | "x = 300° environ" for (115/116)^x = 1/14 | degrees | 54 (IMG) | derived with logarithms; assumes constant specific heat | x = ln 14 / ln(116/115) = 304.8 (1.60 %) | FLAG, but the print says "environ" |
+| Q16 | rise for compression to 1/2 | "x = 80°" | degrees | 54 (IMG) | derived | 80.06 (0.07 %) | |
+| Q17 | correction for the decrease of specific heat | "réduite dans le rapport de 700 à 616 ... il faut multiplier le nombre 80° par 700/616, ce qui le porte à 90°" | degrees | 54 (IMG) | the 616 is from the table of p. 62 (task `numbers`, not read here); refers to "ci-après pages 58 et 61" | 80 x 700/616 = 90.91; 80.06 x 700/616 = 90.98 | FLAG: 1.0 to 1.1 % above the printed 90 |
+| Q18 | ratio of the specific heats of air by Gay-Lussac and Welter | "1,3748" | pure number | 59 fn (IMG) | "d'après MM. Gay-Lussac et Welter ... Annales de physique et de chimie, juillet 1822, p. 267" | none | |
+| Q19 | Carnot's own value of the same ratio, footnote of p. 59 continued on p. 60 | "(267 + 116)/267 = 1,44, qui en diffère de 1/20" | pure number | 60 fn (IMG) | derived (Q7) | 383/267 = 1.4345, which rounds to 1.43, not 1.44 (0.38 %); (1.44 - 1.3748)/1.3748 = 0.0474 = 1/21.1; with 1.4345: 0.0434 = 1/23.0 | FLAG for the rounding 1,44 (the OCR reads 1,43; **the image prints 1,44**); "1/20" is within the author's rounding |
+| Q20 | density of the example of p. 62 | not in pp. 1 to 59 | | | | | task `numbers` |
+
+Notes on the table:
+- The fraction "1/116" is a datum of Poisson taken from the theory of sound (p. 43, footnote). The number 267 is "la règle de M. Gay-Lussac" (p. 44): it is the denominator that the print gives, not 266.67 (1/0.00375) and not 272.85 (see chapter 9 record: Gay-Lussac 1802, `ch09/ch09-essays.md`; I did not open it again).
+- Modern cross-check (labelled modern, my own calculation, not a source): for a perfect gas under adiabatic compression dT/T = (gamma - 1) dV/V. With T = 267 (Carnot's constant), gamma = 383/267 and dV/V = 1/116, dT is exactly 1 degree (script section 5). So the numbers 116, 267 and 383/267 are consistent with each other under the modern relation. This is a check of Carnot's arithmetic, not a statement that Carnot used the relation.
+- Proportionality of heat to the change of volume (p. 45: "sensiblement proportionnelles aux changemens de volume"): for the volumes used (-1/116 and +1/267) the heat of an isothermal change of a perfect gas follows ln(1 + v); it departs from v by 0.43 % and 0.19 % (modern relation, my check). Carnot prints no estimate of this error.
+
+## The chain of the theorem of p. 38 and the proposition of p. 46 (theory report 5)
+
+**5.1 Chain of the theorem (step 5 R1).** Carnot gives two demonstrations, both by the impossibility of perpetual motion.
+1. (p. 6 to 8) Aim: a reasoning independent of any mechanism or agent, for "toute machine à feu imaginable". Premise P0, stated as a plan, not argued.
+2. (p. 9 to 11) Premise P1 (from the steam engine): the production of motion is accompanied by "rétablissement d'équilibre dans le calorique"; the motive power comes "non à une consommation réelle du calorique, mais à son transport d'un corps chaud à un corps froid" (p. 10). **Conserved quantity used: the caloric. Status: stated, with no experiment; it is a description of the engine. This is the first place the model enters.**
+3. (p. 11 to 14) P1 is extended without proof to every "machine à feu" ("Nous verrons bientôt"; p. 14: "cela a lieu ... pour toute machine à feu"). P2: heat is a cause of motion only by changes of volume or form (p. 14, stated).
+4. (p. 15) The question is posed for a given quantity of caloric and given temperatures. The quantity of caloric is taken as a fixed measure (p. 15 and its footnote: "quantité de calorique ou quantité de chaleur", "indifféremment"). **Conserved quantity used again.**
+5. (p. 17 to 19) Construction: bodies A (hot) and B (cold), "réservoirs indéfinis de calorique", the three operations with steam. Assumptions stated: constant temperatures of A and B; steam formed at A's temperature; expansion until the temperature of B; condensation on B under constant pressure. The footnote of p. 18 grants that a temperature difference "aussi petite qu'on voudra" is needed, by an analogy with the differential calculus.
+6. (p. 19) The operations "eussent pu être faites dans un sens et dans un ordre inverse" (stated: reversibility is assumed, not proved; the word "réversible" is not printed).
+7. (p. 19 to 20) Equalities: with no loss of motive power and no loss of caloric, "la quantité de puissance motrice produite dans le premier cas sera égale à celle qui aura été dépensée dans le second, et la quantité de calorique passée ... du corps A au corps B sera égale à la quantité qui repasse ... du corps B au corps A" (p. 20). **Conserved quantity: the caloric (transported intact); work gained in one direction is the work spent in the other. These two equalities are the two halves that Clausius 1850 split (reuse `EVIDENCE.md` line 5243 and PART 5; not repeated).**
+8. (p. 20 to 21) Hypothesis H: a better method exists, that gives more motive power from the same caloric falling between the same two temperatures. Then "il suffirait de distraire une portion de cette puissance" to return the caloric from B to A by the inverse operations, and begin again: "non seulement le mouvement perpétuel, mais une création indéfinie de force motrice sans consommation ni de calorique ni de quelque autre agent que ce soit". Used without being stated: (i) the returned caloric is exactly the caloric that fell (conservation); (ii) the inverse engine can be driven by a part of the surplus work with the same quantity of caloric (the sizes of the two engines are matched; the text says "la même quantité de vapeur", p. 20).
+9. (p. 21 to 22) "Une semblable création est tout-à-fait contraire aux idées reçues jusqu'à présent, aux lois de la mécanique et de la saine physique; elle est inadmissible." Premise P3: the impossibility of perpetual motion is carried from mechanics to heat and electricity by the footnote of p. 21 (heat and electricity are "des mouvemens quelconques de corps", so "soumis aux lois générales de la mécanique"; and "à posteriori" all attempts failed). **Premise P3 is stated (with the footnote) and is an assumption about nature, not a deduction.**
+10. (p. 22) Conclusion, first statement: the maximum of motive power from steam is the maximum "réalisable par quelque moyen que ce soit". Labelled by the author "un aperçu" (a sketch), to be replaced by "une seconde démonstration plus rigoureuse" (p. 29).
+11. (p. 22 to 27) Conditions of the maximum: no change of temperature that is not due to a change of volume (pp. 23 to 24); the apparent objection of the water that is cooled (p. 25 to 26); the remedy of an infinitely small difference of temperature (p. 27); the extension to a large difference by a chain of intermediate bodies B, C, D ... Z (p. 27). **Gap: "infiniment petite" is used to dispose of heat-transfer losses; the limit is not computed (the same device as the differential calculus, p. 18 note).**
+12. (p. 28 to 29) Analogy with the fall of water ("hauteur de sa chute"); Carnot says the proportionality of the motive power to the temperature difference is not known: "nous ignorons si elle est proportionnelle à cette différence" (p. 28 to 29). The author himself marks the function of temperature as unknown (this is the origin of the later "Carnot function"; chapters 16 and 17).
+13. (p. 29 to 36) Second demonstration with air: the fact taken "pour base" (p. 29) that a gas heats under compression and cools under dilatation; the seven items of fig. 1 (pp. 32 to 34); the work is positive because the pressure at equal volume is higher during the expansion (p. 34 to 35); the reversed series (p. 35); "ces deux suites d'opérations s'annullent" (p. 36); the impossibility of getting more is "facile à prouver" by "un raisonnement entièrement semblable à celui ... pag. 20" with one more degree of exactness because the air returns exactly to its state (p. 36). **Conserved quantity used: p. 36 to 37 "ramené précisément à l'état où il se trouvait d'abord" is said to give the same heat content (footnote p. 37).**
+14. (p. 37) Footnote (1): the explicit assumption "que ce corps se trouve contenir la même quantité de chaleur qu'il contenait d'abord". Carnot says it "n'a jamais été révoqué en doute ... Le nier, ce serait renverser toute la théorie de la chaleur", and adds that "les principaux fondemens sur lesquels repose la théorie de la chaleur auraient besoin de l'examen le plus attentif. Plusieurs faits d'expérience paraissent à peu près inexplicables dans l'état actuel de cette théorie." **This is the page where the conservation of heat is named. The footnote does not say that the author doubts it; it says it was "admis sans réflexion" and "vérifié ensuite dans beaucoup de cas par les expériences du calorimètre".**
+15. (p. 37 to 38) Generalisation: the same reasoning "pour toute autre substance gazeuse, et même pour tout autre corps ... ce qui comprend tous les corps de la nature, ou du moins tous ceux qui sont propres à réaliser la puissance motrice" (an induction by "il est évident", not a proof for liquids or solids; the author states the limit "ou du moins").
+16. (p. 38) THE THEOREM, with the condition "Il faut sous-entendre ici que chacune des méthodes ... atteint la perfection dont elle est susceptible".
+
+**Is the original argument complete at the level "each step can be checked by a reader with PhD-level mathematics"?** Not complete. The gaps: (a) the conservation of heat (steps 2, 4, 7, 14), which the author names only in the footnote of p. 37; (b) reversibility is assumed (step 6) and the "infinitely small difference" is not treated as a limit (step 11); (c) the impossibility of perpetual motion is taken from mechanics (step 9) and is the only premise on which the conclusion stands; (d) the engines compared must use "la même quantité de vapeur" (p. 20) and the matching of sizes is not shown; (e) the generalisation to all bodies (step 15) is not argued; (f) heat and motive power are not related by any equation (no equivalent). A modern proof must add: (1) the equivalence of heat and work (first law) which makes the "caloric transported" equal to Q_h - Q_c, not Q_h, (2) a statement of the impossibility as the postulate of Kelvin or Clausius (chapter 17), (3) the limit of reversible processes.
+
+**5.2 Alternative that the author excludes and the one that he does not.** Excluded (with argument): a better method than the reversible one (steps 8 to 10). Not excluded: that heat is partly consumed when work is produced (the author says in the first sentence of p. 10 that the engine does not consume caloric, and doubts "les principaux fondemens" on p. 37 without a stated alternative; the conservation is not tested in the book); that heat is motion (p. 21 footnote says heat and electricity must be motions of bodies, without drawing a consequence in pp. 1 to 59).
+
+**5.3 Chain of the proposition of p. 46 (step 5 R2): "La différence entre la chaleur spécifique sous pression constante et la chaleur spécifique sous volume constant est la même pour tous les gaz".**
+1. (p. 40) The two-operation cycle (fig. 2) gives the motive power = work of expansion at the temperature of A minus work of compression at that of B.
+2. (p. 40 to 41) For two gases at the same pressure and temperature the elastic forces stay equal for any change of volume and temperature ("lois de Mariotte et de MM. Gay-Lussac et Dalton"). Hence equal motive power.
+3. (p. 41) By the theorem of p. 38 equal motive power requires equal caloric passed from A to B; the caloric passed is that absorbed in the expansion ("ou celle que ce gaz abandonne ensuite par la compression"). **Caloric conservation within the cycle used here.** So the heat absorbed or given up in a change of volume at constant temperature, between given volumes and pressures, is the same for every gas (proposition p. 41 to 42).
+4. (p. 42 to 44) The measure: there is no direct experiment; Poisson's datum from the speed of sound: 1/116 compression gives +1° for air (p. 43 and its footnote).
+5. (p. 44) Two states of the same temperature + 1° are compared: air compressed by 1/116 (volume V - V/116) and air heated 1° at constant pressure by Gay-Lussac's rule (volume V + V/267). The heat difference between the two states "est évidemment la quantité employée à l'élever directement de 1°", so heat absorbed between V - V/116 and V + V/267 at constant temperature = Cp (for 1°). **Used without being stated: the heat content of the air is a function of state (temperature and volume) so that the path does not matter (caloric as a state function); the "évidemment" is where it enters.**
+6. (p. 44 to 45) Same for constant volume: heated 1° in a closed vessel, the air differs from the compressed air only by a volume larger by 1/116; so heat given up in a compression of 1/116 = Cv (for 1°).
+7. (p. 45) The volume differences are small: heat is taken "sensiblement proportionnelle aux changemens de volume". (Assumption, stated; not tested: 0.43 % and 0.19 % for a perfect gas by my check.) Hence Cp : Cv = (1/116 + 1/267) : 1/116 = (267 + 116) : 267 and Cp - Cv = 0.300 Cp (printed 0,300; 0.3029 exact).
+8. (p. 46) By Gay-Lussac and Dalton the expansion for 1° at constant pressure is the same fraction of the volume for every gas, and by the theorem of p. 41 the heat for equal volume increases is the same for every gas; so Cp - Cv is the same for every gas, per equal volume and at the same pressure (p. 46: "mesurées par rapport aux volumes").
+9. (p. 46 to 47) Use: with Cp from Delaroche and Bérard (first column) Cv = Cp - 0,300 (second column); p. 48 to 49: the rise of temperature in a compression of 1/116 is inversely as Cv.
+**Gaps:** (i) the proportionality of heat to volume change (step 7); (ii) the step "la différence entre les quantités de chaleur que possède l'air" (step 5) is a statement that heat content is a state function; (iii) the datum of Poisson (1/116) is taken as exact; it is a result of a theory of sound with the adiabatic assumption (Laplace) and not a measurement of the compression of air; (iv) the constant 267 is the coefficient of expansion at 0°, applied at ordinary temperature without comment; (v) "by equal volumes": the sum Cp - Cv is for equal volumes, not equal masses, which is why Carnot says so (p. 46). **Modern proof must add:** the definition of heat capacities, the relation for a perfect gas Cp - Cv = nR from the first law, and the proof that the isothermal heat of a perfect gas is proportional to ln(V2/V1) (this is stated in pp. 52 to 53 as "progression arithmétique").
+
+## Inputs from other persons in pp. 1 to 59 (theory report 6)
+
+| Person / work | Page | The printed sentence (short) | Class | Taken from / used for |
+|---|---|---|---|---|
+| Savery, Newcomen, "Smeathon", Watt ("le célèbre"), Woolf, "Trevetick" | 6 | "sont les véritables créateurs de la machine à feu" | judgement in print (no tie) | named as builders; no values taken in pp. 1 to 59 |
+| Volta | 21 | "la pile de Volta" | judgement in print (the pile as a claimed perpetual motion) | no values |
+| Breguet | 29 | "le thermomètre de Breguet" | use of work (an instrument) | the fall of 40 to 50 degrees |
+| Laplace | 30 | "M. de Laplace a fait voir que, pour soumettre exactement ces résultats [la vitesse du son] à la théorie et au calcul, il fallait admettre l'échauffement de l'air par une compression subite" | use of work (the theory of sound) | the heating by sudden compression |
+| Gay-Lussac and Welter | 30; 43; 59 | "le seul fait qui puisse être opposé à ceux-ci"; "un certain résultat"; ratio 1,3748, Annales juillet 1822 p. 267 | judgement in print and use of work | the ratio 1,3748 and the experiment of the opening |
+| Mariotte | 40, 41, 51, 58 | "la loi de Mariotte" | use of work | the law of the gas |
+| Gay-Lussac and Dalton | 40, 41, 44, 46, 51 | "la loi de MM. Gay-Lussac et Dalton"; "la règle de M. Gay-Lussac" (p. 44) | use of work | the law of equal expansion; the 1/267 |
+| Poisson | 43 | "M. Poisson, à qui cette donnée est due" | use of work (credit given) | 1/116 for 1° |
+| Clément and Desormes | 43 | "une expérience de MM. Clément et Desormes sur la rentrée de l'air dans le vide" | use of work (agreement noted by Poisson) | the agreement of 1/116 |
+| Delaroche and Bérard | 46, 55 | "les expériences directes de MM. Delaroche et Bérard"; "Annales de chimie, tom. 85, pag. 72, 324" (OCR) | use of work | the first column of the table of p. 47 |
+| Dulong and Petit | 51 | "les expériences de MM. Dulong et Petit (Voy. Annales de physique et de chimie, février 1818, tome 7, page 122)" | use of work (verification cited) | no values |
+| Davy and Faraday | 51 | "des expériences plus récentes de MM. Davy et Faraday" | judgement in print | no values; no citation |
+
+(No tie between Carnot and any of these is shown by the page; each is a use or a judgement. The step 5 map statement "Carnot attended Clément's lectures" is not on pp. 1 to 59; the only mention of Clément in pp. 1 to 59 is the one on p. 43: the experiment of Clément and Desormes quoted through Poisson. The footnote about Clément's memoir is at about p. 97, task `numbers`.)
+
+**Heat words of pp. 1 to 59 (rule E).** Page lists from the OCR (script `word_pages.py`; counts are of the machine text and include the footnotes; an OCR count is not a finding; labels OCR):
+- "calorique": 9 (3), 10 (4), 12, 14 (3), 15 (3), 16 (3), 17 (3), 19 (4), 20 (5), 21, 23 (2), 24 (2), 25 (2), 26 (2), 27 (2), 28 (3), 29 (2), 31 (4), 32 (3), 33 (5), 35 (2), 36 (2), 41 (3), 55, 56 (2), 57 (3), 58. First: p. 9, "rétablissement d'équilibre dans le calorique".
+- "chaleur": from p. 1 (3 times) on; first sentence: "la chaleur peut être la cause du mouvement". "chaleur" and "calorique" are the same thing for the author: p. 15 footnote "quantité de calorique ou quantité de chaleur (car nous employons indifféremment les deux expressions)".
+- "puissance motrice": 1, 2, 6, 8, 10 to 17, 19, 20, 22, 23, 26, 27, 28, 29, 34 to 41. The definition is the footnote of p. 6 ("l'effet utile qu'un moteur est capable de produire ... assimilé à l'élévation d'un poids à une certaine hauteur"). "Force motrice" occurs once (p. 21: "création indéfinie de force motrice"); "force mouvante" once (p. 1-2: "la force mouvante nécessaire à nos besoins"); "force expansive" (pp. 40, 41); "force élastique" (p. 34).
+- "chute": 1 ("la chute des pluies"), 2, 8, 28 (5), 29 (2): the "chute du calorique" at pp. 28 to 29, with "la hauteur de sa chute" defined as "la différence de température des corps entre lesquels se fait l'échange du calorique" (p. 28).
+- "équilibre": 9, 10 (2), 11, 12, 14 (2), 16 (4), 17, 23 (3), 26 (2): "rétablissement d'équilibre dans le calorique" (p. 9, defined as "son passage d'un corps où la température est plus ou moins élevée à un autre où elle est plus basse"); "rupture d'équilibre" (pp. 10 to 11, 16).
+- "mouvement perpétuel": 21 (3), 22 (OCR: the footnote of p. 22 and the text of p. 21). "Création de puissance motrice" p. 22.
+- "réservoir": p. 1 (heat as "cet immense réservoir"), p. 17 ("deux réservoirs indéfinis de calorique": A and B), p. 19, p. 28 ("réservoir supérieur ... inférieur" of water), p. 30 (reservoir of compressed air). Carnot's sense for A and B: "réservoirs indéfinis de calorique" (p. 17, IMG), named "foyer" (A) and "réfrigérant" (B).
+- "corps A" and "corps B": first at p. 15 (A is damaged in the OCR), then 17 to 41, 50, 52, 56.
+- "inverse" and "renversé": "inverse" pp. 17, 19, 20, 26, 35 (2), 36, 42, 48 (2); "renvers-": none. "Opérations inverses" pp. 20, 26, 27, 35, 36. The author's sense: "dans un sens et dans un ordre inverse" (p. 19).
+- "cycle": **none in pp. 1 to 59.** "cercle": pp. 36, 56, 57 ("un cercle complet d'opérations" p. 56 to 57; "cercle d'opérations" p. 36). "période" for the items of the sequence (pp. 32 to 40). "opération": pp. 19 to 21, 23, 26, 27, 32, 34 to 36, 39 to 41, 50, 56.
+- "maximum": 22 (2), 23 (2), 24, 25, 28 ("toutes deux ont un maximum que l'on ne peut pas dépasser"). "principe": 7, 8 (2), 11 (2), 24: "ce principe ... il en est la base fondamentale" (p. 24). "théorème": first at p. 22 ("seconde démonstration plus rigoureuse de ce théorème"); "proposition" pp. 22, 27, 29, 38, 41, 46, 52, 57, 58. "loi": Mariotte, Gay-Lussac and Dalton: 40, 41, 46, 51, 56, 58. "hypothèse": 48 and 54. "démonstration": 22, 24, 25, 29, 51.
+- **Not in pp. 1 to 59:** "rendement", "effet utile" as a term beyond the footnote of p. 6 (the footnote prints "effet utile"), "cycle", "réversible", "irréversible", "adiabatique", "entropie", "isotherme", "second principe", "efficiency", "heat engine" ("machine à feu" is Carnot's word, p. 8 footnote). The phrase "la puissance motrice de la chaleur" is Carnot's; "heat engine" is not.
+
+## The table of the notes of 1878 (theory report B4.1)
+
+| n | Topic | Page | One line | Label |
+|---|---|---|---|---|
+| 1 | Opening paragraph | 89 | "On a fort peu étudié jusqu'ici les changements de température survenus dans les corps par l'effet du mouvement"; where motive power is consumed or produced "il arrive des changements remarquables dans la distribution de la chaleur et peut-être dans sa quantité" | OCR (title of the page IMG) |
+| 2 | I. Shock of bodies | 89 to 90 | Perfectly elastic bodies "n'existent pas dans la nature"; Berthollet's explanation (heat from reduction of volume) is rejected; a lead cube struck on all faces gives heat "sans diminution sensible" | OCR (p. 90) |
+| 3 | Percussion: medals, lead and iron, metal rod | 90 | "la chaleur se dégage précisément là où la force mouvante se consomme"; the rod near rupture heats more the longer it stretches | OCR |
+| 4 | "II. [La suite est restée en blanc.]" | 90 | The editor's bracket: the rest of II. is blank in the manuscript | OCR |
+| 5 | The hypothesis of caloric as matter, and 1° | 90 to 91 | "Lorsqu'une hypothèse ne suffit plus à l'explication des phénomènes, elle doit être abandonnée. C'est le cas où se trouve l'hypothèse par laquelle on considère le calorique comme une matière, comme un fluide subtil."; 1° Rumford's friction | OCR |
+| 6 | 2° Pneumatic machine | 91 | Air enters at 10 degrees and leaves at "10° + 90°, ou 100 degrés par exemple": "création de chaleur par le mouvement" | OCR |
+| 7 | 3° Compressed air escaping | 91 | By Gay-Lussac and Welter the air does not cool on leaving; experiment to do with a boiler tap and a thermometer | OCR |
+| 8 | 4° Air entering a vacuum | 91 | The rise of temperature is attributed to friction of the air | OCR |
+| 9 | 5° Gay-Lussac's two vessels | 91 to 92 | "M. Gay-Lussac a fait voir (dit-on)" that one vessel warms as the other cools | OCR |
+| 10 | Hypothesis on the nature of heat | 92 | Light is a vibration; radiant heat has the speed of light; "La chaleur est donc le résultat d'un mouvement." The calorimeter results "pourraient s'expliquer dans cette hypothèse; mais il serait difficile de dire pourquoi ... un corps froid est nécessaire" | OCR |
+| 11 | Questions on heat and motive power | 93 | "La chaleur est-elle le résultat d'un mouvement vibratoire des molécules? Si cela est, quantité de chaleur n'est autre chose que quantité de puissance motrice."; "Peut-on trouver des exemples de production de puissance motrice avec consommation réelle de la chaleur?" | OCR |
+| 12 | Question of the heat that arrives at B | 93 to 94 | Whether the heat reaching B equals the heat taken from A; "Pourrait-on même la consommer tout entière sans en faire arriver au corps B? Si cela était possible, on pourrait créer de la puissance motrice sans consommation de combustible" | OCR |
+| 13 | Steam in an engine | 94 | "Est-il bien certain que la vapeur d'eau, après avoir agi dans une machine ..., soit capable d'élever l'eau de condensation, comme si elle y avait été conduite immédiatement?" | IMG |
+| 14 | Reasoning on force vive; the statement R6 | 94 | No loss of "force vive" if bodies never touch; molecules never in contact; "Cette puissance serait en quantité immuable comme la matière."; "Alors le rétablissement d'équilibre immédiat du calorique et son rétablissement avec production de puissance motrice seraient essentiellement différents l'un de l'autre."; then "La chaleur n'est autre chose que la puissance motrice, ou plutôt que le mouvement qui a changé de forme." | IMG |
+| 15 | General thesis, 2,70, coal example (R5) | 95 | "puissance motrice ... en quantité invariable dans la nature"; 2,70 units of heat per unit of motive power; 20 units per kg of coal, 20×2,70/7000 = 8/1000 "environ", "moins de 1/100"; the dynamie | IMG |
+| 16 | Experiments to do on heat and motive power | 95 to 96 | Rumford boring in water "mais mesurer la puissance motrice consommée en même temps que la chaleur produite"; lead struck; water stirred; air into a vacuum; Bréguet thermometer; "Répéter les expériences de Dalton ... 30 ou 40 atmosphères"; vapour of alcohol and ether | OCR |
+| 17 | Experiments on the tension of vapours | 97 to 98 | Capillary tubes; Fig. 6 (p. 97), Fig. 7 and Fig. 8 (p. 98) | OCR |
+| 18 | Experiments on gases and vapours | 99 to 102 | Bréguet thermometer to 50 or 60 degrees; Fig. 9; design of a manometer; rates of cooling; "Amplitude du mouvement de l'index ... 3 mm,70" (p. 102); the air pump; ends "Ainsi de suite." | OCR |
+
+**Order and dates.** No note is dated in the print or in the fac-simile. The print gives no sign of the order in the manuscript beyond the order of the pages. H. Carnot's statement of the period (after 1824, before 1832: letter p. 68) is the only date. The Extrait is a selection ("Extrait"): the editor's bracket on p. 90 ("La suite est restée en blanc") and the title show that parts of the notebook are not printed. The pages of the notes on the subject of heat are 89 to 96; the other subjects named on the title (mathematics, "autres sujets") do not appear in pp. 89 to 102: the printed notes are all on heat, vapour tension and gases. **FLAG: the title says "sur les mathématiques, la physique et autres sujets"; the 14 pages of OCR text contain only physics (heat, vapours, gases).**
+
+## Chains of R6 and R5 of the notes (theory report B4.2 and B4.3)
+
+1. (p. 89) Observation: temperature changes in bodies in motion are little studied. Class: description. Printed with "peut-être dans sa quantité": the quantity of heat may change.
+2. (pp. 89 to 91) Facts against the caloric as matter: shock (Berthollet rejected), friction (Rumford), the pneumatic machine, compressed air escaping, air entering a vacuum, Gay-Lussac's vessels. Quote of the rule, p. 90: "Lorsqu'une hypothèse ne suffit plus à l'explication des phénomènes, elle doit être abandonnée." Printed consequence, p. 91: "Ainsi la chaleur est créée par le mouvement. Si elle est une matière, il faut admettre que la matière est créée par le mouvement."
+3. (p. 92) The hypothesis, as a hypothesis: "Qu'il nous soit permis de faire ici une hypothèse sur la nature de la chaleur." Argument: light is a vibration; radiant heat goes with light at the same speed; "Un mouvement (celui de la chaleur rayonnante) pourrait-il produire un corps (le calorique)? Non, sans doute, il ne peut produire qu'un mouvement. La chaleur est donc le résultat d'un mouvement." The same page lists what the hypothesis could explain (the constancy in calorimeter experiments) and what it cannot yet explain (the need for a cold body).
+4. (p. 93) Questions, not assertions: "La chaleur est-elle le résultat d'un mouvement vibratoire des molécules?" and the conditional "Si cela est, quantité de chaleur n'est autre chose que quantité de puissance motrice." The note adds that with vibratory motion "la quantité de chaleur doit être immuable ... mais, lorsqu'elle passe dans des mouvements d'une amplitude sensible, la quantité de chaleur ne doit plus rester constante."
+5. (p. 94) Premise on force vive: bodies that act without touching lose no force vive; "tout nous conduit à penser" that molecules never touch. Conclusion in the conditional: "il ne peut jamais y avoir ni production, ni perte de puissance motrice dans la nature. Cette puissance serait en quantité immuable comme la matière."
+6. (p. 94) **Place where the caloric model is still in the text:** the sentence "Alors le rétablissement d'équilibre immédiat du calorique et son rétablissement avec production de puissance motrice seraient essentiellement différents l'un de l'autre." uses the caloric words of pp. 9 to 10 of 1824 on the same page as the next sentence.
+7. (p. 94) Statement R6: "La chaleur n'est autre chose que la puissance motrice, ou plutôt que le mouvement qui a changé de forme. C'est un mouvement dans les particules des corps. Partout où il y a destruction de puissance motrice, il y a, en même temps, production de chaleur en quantité précisément proportionnelle à la quantité de puissance motrice détruite. Réciproquement, partout où il y a destruction de chaleur, il y a production de puissance motrice." Type: assertion with no premise given after steps 3 to 5 other than the argument above. The word "précisément proportionnelle" gives proportionality; it gives no number.
+8. (p. 95) R5 follows (below).
+**Gaps:** (a) steps 3 and 5 argue from light and from the contact of molecules; the note does not measure anything; (b) steps 3 and 4 are a hypothesis and questions, step 7 is stated as fact; the print shows no sign for the change; (c) the experiments that would test it are listed as "à faire" (pp. 95 to 96), so the note itself marks the statement as untested; (d) the fac-simile shows the clauses "ou plutôt que le mouvement" and "dans les particules des corps" as insertions.
+
+1. (p. 95) Thesis: "On peut donc poser en thèse générale que la puissance motrice est en quantité invariable dans la nature, qu'elle n'est jamais, à proprement parler, ni produite, ni détruite. A la vérité, elle change de forme, c'est-à-dire qu'elle produit tantôt un genre de mouvement, tantôt un autre; mais elle n'est jamais anéantie." (IMG)
+2. (p. 95) R5, with the only words about its method: "D'après quelques idées que je me suis formées sur la théorie de la chaleur, la production d'une unité de puissance motrice nécessite la destruction de 2,70 unités de chaleur." (IMG) **The note prints no calculation, no experiment and no source for 2,70. The words "d'après quelques idées que je me suis formées" are the whole statement of method.**
+3. (p. 95) Example: "Une machine qui produirait 20 unités de puissance motrice par kilogramme de charbon devrait anéantir 20×2,70/7000 de la chaleur développée par la combustion; 20×2,7/7000 = 8/1000 environ, c'est-à-dire moins de 1/100." The unit of heat is not defined on the page; 7000 is the heat of 1 kg of coal. The line "(Chaque unité de puissance motrice ou dynamie représentant le poids de 1 mètre cube d'eau élevé à 1 mètre de hauteur.)" defines the unit of motive power only. (IMG)
+4. Numbers (script, exact fractions): 20 × 2,70 / 7000 = 27/3500 = 0,0077143 = 1/129,6. The printed "8/1000 environ" is 3,7 per cent above the exact value (**FLAG**; "environ" covers it). "Moins de 1/100" holds. 20 × 2,7 = 20 × 2,70.
+5. The unit of heat: the book of 1824, p. 114, task `numbers` (see `ch13-numbers.md`), says that 1 kg of coal in the calorimeter gives 7000 units, "d'après la définition donnée (pag. 81)", that is the heat that raises 7000 kg of water by 1 degree. If the unit of the note is the same, 1 unit of heat = heat to raise 1 kg of water by 1 degree (agent's reading; the note does not say it; **H**).
+6. Where the caloric model sits: R5 says "destruction ... de chaleur", so heat is not conserved in the engine. The theorem of 1824 (p. 38) uses conservation of the caloric (steps 2, 4, 7, 14 of 5.1). The note does not mention the theorem and does not say that the theorem needs a change.
+**Gaps:** no derivation; no date; the page of the note in the notebook is not given; the number may come from data (agent: see the check below) or from a guess; the print does not say.
+
+**Check (agent's calculation, not in the print; labelled H).** If heat is turned into work with the modern relation work = J × Q × dT/T, then 370,37 / 267 = 1,3872 kg·m per unit of heat per degree of fall at T = 267. Carnot's p. 82 of 1824 prints 1,395 (1,3933 recomputed; see `ch13-numbers.md`), a gap of 0,57 per cent. Carnot does not make this comparison and the note does not say that 2,70 comes from the 1,395.
+
+## Numbers of the letter and the note (theory report B4.4)
+
+| Item | Printed | Page | Computed | Difference | FLAG |
+|---|---|---|---|---|---|
+| Heat to work, kg·m per unit of heat | 370 | letter 69 | 1000 / 2,70 = 10000/27 = 370,370... | printed value 0,1 per cent below | FLAG (370 is a 3-digit rounding of 10000/27) |
+| 2,70, other direction | 2,70 | note 95 | 1 kg·m = 2,70/1000 = 0,0027 unit of heat = 1/370,37; 1 / 2,70 = 0,37037 dynamie per unit of heat | none | none |
+| Coal example | 8/1000 environ | note 95 | 20 × 2,70 / 7000 = 27/3500 = 0,0077143 = 1/129,63 | 3,7 per cent above | FLAG |
+| "moins de 1/100" | < 1/100 | note 95 | 0,77 per cent | holds | none |
+| Mayer | 365 | letter 69 | 370,37 is 1,5 per cent above 365 | | none |
+| Joule | 425 | letter 69 | 370,37 is 12,9 per cent below 425; 365 is 14,1 per cent below | Carnot's value nearer to 425 than Mayer's value (distances 54,63 and 60): the letter's "un peu plus voisine" is numerically right | none |
+| Modern | 426,93 kgf·m per kcal (4186,8 / 9,80665; agent's value) | | 370,37 is 13,2 per cent below; 365 is 14,5 per cent below | | none |
+| 1,395 of 1824 | | | see the check above | 0,57 per cent | H |
+| Date | 30 Nov. 1878; 16 Dec. 1878 | | Saturday; Monday; 16 days apart | | none |
+
+**Is 370 printed in the note itself?** No. The note (p. 95) prints 2,70, 7000, 20, 8/1000 and "moins de 1/100". 370 is printed only in the letter (p. 69), as "1000/2,70 ou ... 370 kilogrammètres", and in no page of the notes (OCR count of "370" in pp. 89 to 102: 0). The note says "dynamie" and does not say "kilogrammètre".
+
+## Dates of the 1878 documents (theory report B6)
+
+| Date | Event | Source | Label |
+|---|---|---|---|
+| 1824 to 1832 | Notes of Sadi Carnot (period given by the editor; no precise date) | letter 68 | OCR |
+| 24 Aug. 1832 | Death by cholera | Notice (sentence read in OCR; task `lives`) | OCR |
+| 1872 | Reprint in Annales scientifiques de l'École Normale supérieure, 2nd series, t. I | footnote p. 1 | OCR |
+| 30 Nov. 1878 (Saturday) | Letter of H. Carnot to the Président and the members of the Académie des sciences | p. 67 | IMG |
+| 16 Dec. 1878 (Monday) | Présentation and receipt at the Académie: a printed copy of the new edition and the manuscript "en quatre cahiers, écrits en entier de la main de Sadi Carnot" | Comptes rendus t. 87, "CORRESPONDANCE" (section C) | OCR |
+| 16 Dec. 1878 | The new edition is on the list "Ouvrages reçus dans la séance du 16 décembre 1878", with the entry "Réflexions sur la puissance motrice du feu ... par S. Carnot. Paris, Gauthier-Villars, 1878; in-4°" (OCR reads "1898") | Comptes rendus t. 87, issue of 30 Dec. 1878, Bulletin bibliographique | OCR |
+
+**FLAG (the manuscript in the Comptes rendus).** The letter sends "le manuscrit même de mon frère" (the notes) and an "autographe des Réflexions". The Comptes rendus of 16 Dec. 1878 call the deposit "Le manuscrit de ce Mémoire et des fragments nouveaux, en quatre cahiers, écrits en entier de la main de Sadi Carnot". The title page of the Extrait says "le cahier manuscrit". The numbers (one notebook; four notebooks) are not the same in the two documents.
+
+## Reception of the book, 1824 to 1834 (theory report C1)
+
+| Date | Document | Page | What it says | Label |
+|---|---|---|---|---|
+| Sat. 12 June 1824 | Bibliographie de la France, 13th year, no. 24 (IA `bibliographie-nationale-francaise-livres_1824-06-12_13_24`) | p. 364, no. 3119 | "RÉFLEXIONS sur la puissance motrice du feu, et sur les machines propres à développer cette puissance. Par S. Carnot, ancien élève de l'école polytechnique. In-8° de 7 feuilles 5/8. Impr. de Guiraudet, à Paris. — A Paris, chez Bachelier." No price (the neighbouring entries 3113 and 3122 print prices; 3125 prints "chez l'auteur"). 7 5/8 sheets × 16 pages = 122 pages = 118 pages plus 4 (agent's calculation). | REC, IMG |
+| Mon. 14 June 1824 | Procès-verbaux des séances de l'Académie des sciences, t. VIII (IA `per_academie-des-sciences_academie-des-sciences_1824_8`), séance du 14 juin 1824 | p. 101 | "M. Girard présente, de la part de M. Carnot le fils, un ouvrage intitulé De la puissance motrice du feu etc.." | REC, IMG |
+| Mon. 26 July 1824 | same, séance du 26 juillet 1824 | p. 118 | "M. Girard rend un compte verbal de l'ouvrage de M. S. Carnot, intitulé Réflexions sur la puissance motrice du feu." No content of the report is recorded. | REC, IMG |
+| July to Sept. 1824 | Revue encyclopédique, t. XXIII (IA `revueencyclopd23pari`), "Livres français", no. 170 | pp. 411 to 412 | Entry: "* Réflexions sur la Puissance motrice du feu, et sur les machines propres à développer cette puissance; par S. Carnot, ancien élève de l'École polytechnique. Paris, 1824; Bachelier, quai des Augustins, n° 55. In-8° de 118 pag., avec une planche; prix 3 fr." A review of 1.5 pages summarises the introduction and the caloric balance and ends: "Quoique les réflexions ... soient contenues dans un petit nombre de pages ... des aperçus ingénieux, présentés avec une réserve qui n'ôte rien à la netteté de l'expression, caractérisent cet écrit. M. Carnot ne craint point d'aborder des questions difficiles; et il s'annonce, par cette première production, comme très-capable d'approfondir une matière qui est devenue aujourd'hui l'une des plus importantes dont les géomètres et les physiciens puissent s'occuper. P.-S. GIRARD." | IMG |
+| July 1824 (réunion of 26) | same t. XXIII, Académie des sciences, "Du 26" | p. 504 | "M. Girard rend un compte verbal de l'ouvrage de M. S. Carnot, intitulé: Réflexions sur la puissance motrice du feu. (Voyez ci-dessus, pages 411-414)". | IMG |
+| 1824 (July sitting) | Bulletin universel des sciences et de l'industrie (Férussac), 1824 volume (IA `bulletinunivers26unkngoog`), "Séance du 26 juillet" (digits garbled) | n.p. | "M. Girard rend un compte verbal de l'ouvrage de M. S. Carnot ... Sur la demande de la commission des machines à feu, M. Navier est nommé l'un des commissaires." | OCR |
+| 1825 | Bulletin universel, 1825 volume (IA `bulletinunivers82unkngoog`), no. 309 | n.p. | "Réflexions ... In-8. de 7 feuilles 3/4. Paris, Bachelier." no price. | OCR |
+| 1827 | Procès-verbaux, cumulative index (IA `per_academie-des-sciences_academie-des-sciences_1827_8`, p. 679) | p. 679 | "Carnot (fils). De la puissance motrice du feu etc., 101. — Rapport verbal sur cet ouvrage, 138" in one table and "Présentation Carnot fils, 101. — Rapport verbal d°, 118" in another. **FLAG: 138 against 118; the page image of the séance gives 118.** | REC, IMG for p. 101, p. 118 |
+| 1832 (Aug. death; the necrology in the Revue of Sept.) | Revue encyclopédique, t. LV (IA `revueencyclopd55pari`), Nécrologie, signed Robelin, "ancien élève de l'École polytechnique" | p. 529 (leaf 543; the number derived from p. 530 on leaf 544) | "Frappé du prodigieux avantage que pouvait apporter à la France l'application du calorique considéré comme force motrice, il chercha à soumettre à des règles certaines la fabrication des machines à feu, ... et dans un ouvrage très-remarquable (1) il créa la théorie de la puissance motrice du feu. Malheureusement cet écrit, trop peu développé, et dans lequel l'auteur a supposé au lecteur des connaissances chimiques et physiques fort étendues, s'est trouvé à la portée d'un trop petit nombre de lecteu[rs]" (the line is cut at the right edge of my crop; the next line ends "... là du degré d'utilité qu'il comportait"). Footnote (1): the title, "Paris, 1824, Bachelier, libraire; in-8°", "Voy. Revue encyclopédique, tom. XXIII, un compte rendu de cet ouvrage, par M. G[irard]". | IMG |
+| 1832 | same, p. 530 | p. 530 | "Au mois d'août dernier il s'occupait de recherches sur les propriétés physiques des gaz" ... "frappé par une attaque de choléra, qui l'a enlevé en quinze heures"; "Il a laissé de nombreux manuscrits qui sont aujourd'hui la propriété de son frère; mais M. Hippolyte Carnot comprendra sûrement que le pays est en droit de revendiquer la publication de documens précieux qui se rattachent presque tous à la prospérité de la France." | IMG |
+| 1833 | Annales de chimie et de physique, vol. 52 (1833), pp. 211 to 212, necrology of 1832 (IA `s3id13208210`) | 211 to 212 | "Carnot (Sadi), né en 1796, à Paris, est mort dans la même ville, du choléra, à la fin d'août, à l'âge de 36 ans. Sadi Carnot était le fils de l'illustre général. Il avait publié un ouvrage, remarquable par des vues originales, intitulé: Réflexions sur la puissance motrice du feu et les machines propres à la développer." | OCR |
+
+Translations by the agent where needed. Other mentions found by the search and not opened: Heidelberger Jahrbücher 1825 (`bub_gb_b-ZaAAAAQAAJ`), Journal of the Franklin Institute 1826 (`journalfranklini118fran`), La France littéraire 1828 (`bub_gb_cAPM68rMyjIC`), Philosophical Magazine 1832 (`s2id11853710`, "217. Carnot (S.) sur la Puissance Motrice du feu et sur les Machines, &c., ... plates"), Bulletins de l'Académie de Belgique 1834 (`bulletinsdelacad1882acad`), Magasin pittoresque, Athenaeum 1830, Clef de l'industrie 1835. These are "found, not read".
+
+**Flags of section C.**
+- **FLAG (cross-reference).** The Revue's "Voyez ci-dessus, pages 411-414" (p. 504) and the review that ends on p. 412 on the image. The reference runs two pages beyond the review.
+- **FLAG (plate).** The Revue says "avec une planche" (a plate of figures); the Google scan that I used for source 1 has no plate (section 2 of Part A). The plate was printed in 1824; the scan lacks it.
+- **FLAG (pages).** The Revue says "118 pag." (the same as the print); the Bibliographie says "7 feuilles 5/8" (122 pages by the sheet rule, so the sheets include the 4 pages of the title block); the Bulletin of 1825 says "7 feuilles 3/4" (OCR).
+- **FLAG (price).** The price of 3 fr. is in the Revue only; the Bibliographie and the Bulletin print none.
+- **FLAG (necrology page).** The page number 529 is derived (leaf 543 is the page before p. 530).
+
+## Tests of the usual stories (theory report, Part D)
+
+The wording of the stories is from BRIEF-common.md (lines 98 to 103). "First document" = the first document that I opened that tells the story or its fact.
+
+**Story 1. "Carnot's theorem is the second law of thermodynamics (1824)."**
+- Statement of p. 38 in words (IMG; Part A, section 5): the motive power of heat does not depend on the agents used to produce it; its quantity is fixed only by the temperatures of the bodies between which the transport of caloric is finally made. The printed text is: "La puissance motrice de la chaleur est indépendante des agens mis en oeuvre pour la réaliser; sa quantité est fixée uniquement par les températures des corps entre lesquels se fait en dernier résultat le transport du calorique." The condition that follows: each method reaches "la perfection dont elle est susceptible".
+- Premise: the proof is by the impossibility of perpetual motion (pp. 20 to 22), "une création indéfinie de force motrice sans consommation ni de calorique ni de quelque autre agent" is "inadmissible" (p. 21), supported by the footnote of p. 21 (heat and electricity are motions, so subject to the laws of mechanics).
+- Footnote on the conservation of heat, p. 37 (IMG; Part A, step 14): the footnote says that the assumption "n'a jamais été révoqué en doute" and that "les principaux fondemens sur lesquels repose la théorie de la chaleur auraient besoin de l'examen le plus attentif. Plusieurs faits d'expérience paraissent à peu près inexplicables dans l'état actuel de cette théorie."
+- Words: "second law", "second principe", "cycle", "réversible", "rendement" do not occur in pp. 1 to 59. The print says "cercle d'opérations" (pp. 36, 56, 57).
+- First document that tells the story, among those opened: the letter of H. Carnot of 30 Nov. 1878 (p. 68): "l'exposé de l'un des deux principes fondamentaux de la Thermodynamique, du principe auquel est particulièrement attaché son nom, et dont plus tard Clausius a démontré l'exactitude en dehors de toute hypothèse sur la nature de la chaleur". The letter says "one of the two fundamental principles of Thermodynamics". It does not say "second law", and it says that Clausius proved it later "en dehors de toute hypothèse sur la nature de la chaleur" (agent's reading: the proof of 1824 was not free of such a hypothesis). The Notice (pp. 77 to 78, OCR) calls the equivalence "second principe, celui de l'équivalence"; the editor's "second principe" is the equivalence, not Clausius's second law (**FLAG: a reader who sees "second principe" in 1878 can take it for the second law**).
+- Verdict: **not supported as stated.** The theorem of p. 38 is a statement of 1824; the name "second law" is of a later date; the proof of 1824 needs the conservation of heat, which the author names only in the footnote of p. 37; the 1878 letter calls it "one of the two fundamental principles" and says that its exact proof is Clausius's. The step from the theorem to the second law is the work of Clausius 1850 (`EVIDENCE.md` line 5243 and the chapter 17 lines) and of Thomson 1851 (chapter 17).
+
+**Story 3. "Carnot believed in caloric in 1824 and gave it up before 1832."**
+- Dates: the book is 1824 (title page). The notes carry no date; H. Carnot says after 1824 and before 1832, "sans pouvoir assigner une date précise" (letter p. 68). The order of the notes is the order of the pages of the Extrait (the editor's selection; one bracket "La suite est restée en blanc", p. 90). No note is dated, and the order of writing in the notebook is not given.
+- The editor's judgement (1878; letter pp. 68 to 69): the hypothesis of the materiality of caloric is the one that Sadi Carnot "avait prise pour point de départ" in the book; the notes contain "une série d'objections" against it; the law of equivalence "était ignorée ... de Sadi Carnot lui-même, lorsqu'il composa son livre".
+- The 1824 text on caloric (Part A, section 5): the production of motive power comes "non à une consommation réelle du calorique, mais à son transport d'un corps chaud à un corps froid" (p. 10); "quantité de calorique ou quantité de chaleur (car nous employons indifféremment les deux expressions)" (p. 15 note); the conservation of heat "n'a jamais été révoqué en doute" (p. 37 note), with the doubt "les principaux fondemens ... auraient besoin de l'examen le plus attentif". In the same book (p. 21 note), heat and electricity are "des mouvemens quelconques de corps".
+- The notes: p. 90 "doit être abandonnée" (the caloric as matter); p. 92 the hypothesis of heat as motion, with the cold body as an unresolved difficulty; p. 93 questions; p. 94 R6 and, on the same page, the words "rétablissement d'équilibre ... du calorique" in the conditional; p. 95 R5 (the notes use no word "équivalent").
+- Verdict: **supported in part; the second half has no document for its date.** (a) For 1824, the text uses the caloric model and names the conservation of heat as an assumption (pp. 10, 15, 37), with a stated doubt on p. 37, so "believed" is a reading of "assumed, with a doubt". (b) The notes reject the caloric as matter (p. 90) and state heat as motion (p. 94), so "gave it up" is shown by the notes. (c) "Before 1832" is the editor's statement (1878), not a date on a note; no document opened dates a single note; the order of the notes in the print is the editor's. (d) The pages 92 and 93 give the same idea as a hypothesis and as questions; p. 94 states it; the print shows no sign of the change between them; the fac-simile shows two insertions in the statement.
+
+**Story 4. "Carnot found the mechanical equivalent of heat (370 kg·m) before Mayer and Joule."**
+- What the note prints (p. 95, IMG): "la production d'une unité de puissance motrice nécessite la destruction de 2,70 unités de chaleur", the unit "dynamie" = 1 m³ of water raised 1 m, the coal example with 7000. **No calculation, no experiment, no source, no date, and the number 370 is not in the note.**
+- 370: printed only in the letter (p. 69), by H. Carnot, as 1000/2,70 with the conditional "correspondrait". 1000/2,70 = 370,370... (script).
+- "Before": the letter says that the notes are from 1824 to 1832 and "dix ou quinze ans plus tôt" than Mayer (1842). The notes were printed in 1878, 36 years after Mayer's 1842 (agent's subtraction) and after Joule's experiments. H. Carnot adds that Mayer and Joule "n'eurent pas connaissance des travaux de leur prédécesseur".
+- Verdict: **the number 2,70 is in the note, in Sadi Carnot's hand (fac-simile plate); the number 370 is the editor's conversion of 1878; the note gives no method; the date is not on the note.** The usual statement "found 370 kg·m" joins three things that are in different places: the note (2,70), the editor's conversion (370, letter), the period (letter). Chapter 15 owns the equivalent.
+
+**Story 6. "The names and the data in the first half of the book."**
+- Names with page and class: Part A, section 6 (12 rows: Savery, Newcomen, "Smeathon", Watt, Woolf, "Trevetick", Volta, Breguet, Laplace, Gay-Lussac and Welter, Mariotte, Gay-Lussac and Dalton, Poisson, Clément and Desormes, Delaroche and Bérard, Dulong and Petit, Davy and Faraday). Values taken in pp. 1 to 59: Poisson 1/116 for 1 degree (p. 43); Gay-Lussac 1/267 (p. 44); Delaroche and Bérard (first column of the table, p. 47); Gay-Lussac and Welter 1,3748 (pp. 59 to 60, footnote: "Annales de physique et de chimie, juillet 1822, p. 267", read on the image); Mariotte and Dalton as laws. Betancourt, Prony, Petit 1818 and Desprets are in pp. 60 and later: see `ch13-numbers.md`.
+- 1878 pages: names in section B5 (Berthollet, Rumford, Gay-Lussac and Welter, Dalton, Bréguet; and Clausius, Clapeyron, Mayer, Colding, Joule in the letter). No value is taken from any of them in the notes.
+- Verdict: **each name in pp. 1 to 59 is a use of data or a law, or a judgement; no page shows a tie, a lecture or a conversation.** The step 5 map statement that Carnot attended Clément's lectures is not on pp. 1 to 59 (Part A, section 6). In 1878 H. Carnot is the only source for what Sadi's notes owe to or foresee of Mayer and Joule.
+
+**Story (e). "The book states a date of reading or a presentation at the Académie."**
+- The print: none (Part A, L-T13-2; leaves 8, 10, 12 and 129 at thumbnail size).
+- Documents of the time: Bibliographie 12 June 1824 (the book is on sale); Procès-verbaux: presented by Girard 14 June 1824, verbal report 26 July 1824 (L-T13-33).
+- Verdict: **not in the book; found in the minutes of the Académie.** The presentation was by Girard "de la part de M. Carnot le fils", not by the author in person (the minutes do not say).
+
+**Story (f). "The book was printed at the author's cost."**
+- The print has "chez Bachelier" (title page). The Bibliographie of 12 June 1824 adds "Impr. de Guiraudet" and "chez Bachelier"; it does not print "chez l'auteur" (the neighbouring entry 3125 does for another book). The Revue encyclopédique gives "Bachelier, quai des Augustins, n° 55 ... prix 3 fr." No document that I opened says who paid for the printing.
+- Fox 1986 (closed) has a list of illustrations with "Bill for printing 600 copies of the ..." (snippet from the IA full-text search).
+- Verdict: **not found.** A bill exists according to the snippet; the documents opened show a printer and a bookseller, not the payer.
+
+**Extra test: "the book was ignored until 1834 or 1848" (not in the list; the documents give material).** Between 1824 and 1834 I found: the entry in the Bibliographie (12 June 1824), a presentation (14 June) and a verbal report (26 July) at the Académie, a review in the Revue encyclopédique (pp. 411 to 412), the necrologies of 1832 and 1833. Clapeyron 1834: see `ch13-clapeyron.md`. Clausius could not get the book in 1850 (`[Q368-b]`). The documents show notice at the time, in the Académie and in the reviews; they do not show use of the theorem by another author before 1834 (not searched).
+
+## Flags, all sources (theory report)
+
+1. OCR of 1824 reads "1,43" where the print has 1,44; the exact value is 1,4345 (script, Part A).
+2. 1824 p. 54: 300 against computed 304,8; 90 against 90,9 and 90,98 (Part A script, 6 FLAGs).
+3. 1824 p. 57 prints b' twice; p. 7 prints "vapeur motrice" for "puissance motrice"; the spellings "Smeathon" and "Trevetick".
+4. The plate of figures is not in the scan.
+5. 1878 contents page: "Réflexions p. 2" is 1 too high (text starts on the unnumbered p. 1); the Notice begins on p. 71 (the "7(" is cut).
+6. 1878 letter p. 69 joins quotations of pp. 92, 94 and 95 of the Extrait with no page and no ellipsis.
+7. The letter says "dix ou quinze ans plus tôt"; the period of the notes (1824 to 1832) gives 10 to 18 years before 1842.
+8. The letter and the Notice use "second principe" or "principe d'équivalence" for the equivalence; the "second principe" of 1878 is not Clausius's second law.
+9. The letter says "le manuscrit"; the Comptes rendus of 16 Dec. 1878 say "quatre cahiers"; the title of the Extrait says "le cahier manuscrit".
+10. The title of the Extrait names mathematics and "autres sujets"; the pages 89 to 102 hold heat, vapour tension and gases only.
+11. The note prints "8/1000 environ" for 27/3500 = 0,0077143 (3,7 per cent above).
+12. 370 is in the letter, not in the note; the note does not use the word "équivalent".
+13. The print of the fac-simile has the two insertions in the line without a sign.
+14. The Revue encyclopédique's cross-reference "pages 411-414" against a review that ends on p. 412; the Procès-verbaux index says 138 for the report that the image puts on p. 118.
+15. The "Carnot le fils" of the minutes of 14 June 1824 is not identified in the minutes.
+
+## Carnot 1824, pp. 60 to 118: quantity and symbol table (numbers report 3)
+
+| Symbol or quantity | Meaning (Carnot) | Page | Unit | Note |
+|---|---|---|---|---|
+| unité de chaleur | heat that raises 1 kg of water by 1 degree centigrade | 81 (defined; used p. 81, 84, 114) | kg x degree | "pag. 81" cited on p. 114 |
+| unité de puissance motrice | 1 m3 of water raised 1 m (= 1000 kg m) | 80 ("mètres cubes d'eau élevés de 1 mètre de hauteur"), 114 | m3 x m | step 5 guess confirmed |
+| chute du calorique | passage of heat from body A (high temperature) to B (low); "de 100 degrés" if the temperature difference is 100 degrees | 96 (defined again), earlier before p. 60 | degrees | first use is before p. 60 (task theory) |
+| N | a constant "pour abréger" (OCR damaged; N = P/267 in the algebra) | 75 | | algebra, footnote pp. 73-78 |
+| r | motive power of an expansion from 1 litre to v litres at constant t | 74-75 | | dr = p dv (eq. 1) |
+| F t, F' t | motive power of the fall of 1 unit of heat from t to 0; its derivative | 75-78 | | eq. (4) to (6) |
+| T = N / F' t | function of t only | 76 | | e = T log v |
+| s | heat to bring the air from volume 1 and 0 degrees to v and t | 77 | | s = e + U (eq. 5) |
+| A, B, A', B' | constants | 63, 67-68 | | B' = 3,30 (OCR 5,3o); 19,64 + 3,30 log v on p. 68 |
+| 267 | inverse of the expansion coefficient of gases (Gay-Lussac) | 74, 75, 82 | degrees | printed "267" for 266,7 |
+| 0,267 | specific heat of air by weight, water = 1 (Delaroche and Bérard) | 81 | | one page of the memoir not opened (chapter 11) |
+| 1,3748 | ratio of the specific heats of air (Gay-Lussac and Welter) | 59-60 fn | | the footnote runs from p. 59 to p. 60 |
+
+## Chain of each main result (numbers report 5)
+
+R3 (p. 72). 1) Equal falls give equal power at 100/(100-h) and 1/(1-h) degrees (p. 70; the proof is "un raisonnement simple" that Carnot does not write: gap). 2) The heats are a + b = b' + a' (two paths to the same state, caloric conserved). 3) a' > a because the capacity of air grows as its density falls (Delaroche and Bérard). 4) So b > b': more heat is used in the isothermal expansion at the higher temperature. 5) Equal power with more heat at the higher temperature: less power per unit heat there. Assumptions: conservation of heat; capacity of air depends on density. Carnot's own limit (p. 73): the effect is small and "pourraient à la rigueur être attribuées à des erreurs d'observation". The footnote (pp. 73-78) gives F t = A t (specific heat at constant volume constant) or F t = A log (1 + t/B).
+
+R4 (pp. 79-88). Air: product of volume rise (1/116 + 1/267), volume 0,77 m3 and pressure rise 10,40/267 000 m of water = 3,709e-7 (printed 3,72e-7), divided by 0,267 units and multiplied by 1000: 1,3933 (printed 1,395). Steam: 1,700 m3 x 0,36 m = 0,612 (printed 0,611) per 550 units: 1,1127 (printed 1,112). Steam 1 to 0 degrees with 650 units: 1,290 (inputs not printed). Alcohol 0,251 or 0,254 per 207 units: 1,2126 or 1,2271 (printed 1,230). Steam 78 to 77: 1,212. All values rest on data of Delaroche and Bérard, Dalton, Clément and Désormes, Bétancour and Gay-Lussac. No uncertainty is given, except "erreur qui n'est pas hors des limites présumables" (p. 86). Third result (pp. 114-117): see section 4, pp. 114-117.
+
+## Inputs from others, pp. 60 to 118 (numbers report 6)
+
+Delaroche and Bérard: 0,967 (p. 60), the table of p. 61, 0,267 (p. 81), 207 units (p. 87). Gay-Lussac and Welter: 1,3748 (p. 59-60 fn). Gay-Lussac: 267 (pp. 74-82). Dalton: tensions (pp. 66, 83-84, 87 fn). Biot: columns 1 and 2 of the p. 67 table (OCR). Clément and Désormes: constant heat of steam (p. 66, 85, 88). Bétancour in Prony: alcohol 1/25 (p. 87). Dulong and Petit: p. 64-65 fn. Petit: p. 86 fn. Desprets: p. 87 fn. Davy and Faraday: p. 87-88 fn. Oersted: p. 93 fn. Perkins: p. 99. Watt: pp. 100-102. Héron de Villefosse and the Encyclopaedia Britannica: p. 105 fn. Niepce: p. 110-111 fn. Engine data of Cornwall (56 and 30 million): no source named.
+
+## Table of each datum (numbers report)
+
+| # | Substance | Quantity | Printed | Unit | Source | Page | Recomputed | FLAG |
+|---|---|---|---|---|---|---|---|---|
+| 1 | air | ratio of specific heats | 1,3748 | | Gay-Lussac, Welter | 59-60 fn | | |
+| 2 | air | (267+116)/267 | 1,44 | | Carnot | 60 fn | 1,4345 | FLAG |
+| 3 | air | specific heat at 1 m Hg | 0,967 | | Delaroche, Bérard | 60 | 0,9667 | ok |
+| 4 | air | table of 22 cells | 1,840 ... 0,160 | | Carnot (from D and B) | 61 | step 0,084 | FLAG 1/4 (1,165 against 1,168) |
+| 5 | steam | p, v at 0, 20, 40, 60, 80, 100 C | see p. 67 | mm Hg; litres a gram | Dalton via Biot | 67 | v = c (267+t)/p, 1 % | ok; 40 C damaged |
+| 6 | steam | 19,64 + 3,30 log v | | | Carnot | 68 | not tested | |
+| 7 | air | volume rise | 1/116 + 1/267 | | Carnot | 79 | 0,012366 | |
+| 8 | air | atmosphere in water | 10,40 | m | Carnot | 80 | | |
+| 9 | air | volume of 1 kg at 0 C | 0,77 | m3 | Carnot | 80 | | |
+| 10 | air | product | 0,000000372 | units | Carnot | 80 | 3,709e-7 | FLAG |
+| 11 | air | specific heat of air | 0,267 | | Delaroche, Bérard | 81 | | |
+| 12 | air | motive power of 1000 units | 1,395 | units | Carnot | 82 | 1,3933 | FLAG (0,12 %) |
+| 13 | steam | tension difference 100 to 99 | 26 mm = 0,36 m | | Dalton | 84 | 26,57 mm (ch09); 0,3536 m for 26 mm | FLAG |
+| 14 | steam | volume of 1 kg | 1,700 | m3 | Carnot | 84 | | |
+| 15 | steam | power | 0,611 | units | Carnot | 84 | 0,612 | FLAG |
+| 16 | steam | heat | 550 | units | experiment | 84 | | |
+| 17 | steam | x | 1,112 | units | Carnot | 84 | 1,1109; 1,1127 | FLAG |
+| 18 | steam | 1,112 against 1,395 | 1/4 | | Carnot | 85 | 0,2545 | ok |
+| 19 | steam | 650 = 550 + 100 | 650 | units | C and D | 85 | | |
+| 20 | steam | 1 to 0 degrees | 1,290 | units | Carnot | 86 | 1,170 (Dalton, ch09) | FLAG, inputs not printed |
+| 21 | steam | difference 1,290 against 1,395 | 1/13 | | Carnot | 86 | 1/13,29 | ok |
+| 22 | alcohol | boiling point | 78,7 | C | | 87 | | |
+| 23 | alcohol | latent heat | 207 | units | D and B | 87 | | |
+| 24 | alcohol | tension deficit at 1 C below | 1/25 | | Bétancour | 87 | | |
+| 25 | alcohol | power | 0,251 or 0,254 | units | Carnot | 88 | 0,2567 (inference) | FLAG |
+| 26 | alcohol | x | 1,230 | units | Carnot | 88 | 1,2271; 1,2126 | FLAG |
+| 27 | steam | 78 to 77 degrees | 1,212 | units | Carnot | 88 | 1,2049 | inputs not printed |
+| 28 | steam | 1,230 against 1,212 | 1/50 | | Carnot | 88 | 1/68,3 | FLAG |
+| 29 | steam | oersted, water at 5 atm | no change | | Oersted | 93 fn | | |
+| 30 | steam | pressure and temperature of engines | 6 atm, 160 C, 40 C, 120 | | Carnot | 96-97 | 160 - 40 = 120 | ok |
+| 31 | Perkins | pressure | 55; 35; 35 | atm | Annales | 99 | source says 35 | FLAG |
+| 32 | Perkins | saving | 9/10 | | Annales | 99 | | |
+| 33 | Watt | table of 20 ordinates | | | Watt (1782) | 101 | 5/n | FLAG (6 cells) |
+| 34 | Watt | mean | 0,579 | | Carnot | 101 | 0,5786 (exact 5/n) | ok |
+| 35 | coal | heat of 1 kg | 7000 | units | | 114 | | |
+| 36 | steam | cited p. 84 value | 1,12 | units | Carnot | 114 | 1,112 | FLAG |
+| 37 | coal | 1,12 x 1000 | 1120 | | Carnot | 114 | 1120 | ok |
+| 38 | coal | 7 x 560 | 3920 | | Carnot | 115 | 3920 | ok |
+| 39 | Cornwall | 56 million | 195 | units | Carnot | 115 | 193,96 | FLAG |
+| 40 | Cornwall | 30 million | 104 000 | kg m | Carnot | 116 | 103 909 | ok |
+| 41 | engine | 10 hp | 26 | kg an hour | Carnot | 116 | 25,96 | ok |
+| 42 | Cornwall | 195 / 3920 | 1/20 | | Carnot | 117 | 1/20,10 | ok |
+| 43 | Chaillot | 20 x 33 / 30 | 22 | units | Carnot | 117 | 22 | ok |
+| 44 | Chaillot | 195/22; 3920/22 | 9; 180 | | Carnot | 117 | 8,86; 178,2 | ok |
+
+## The motive power of 1000 units of heat, side by side (numbers report)
+
+| Case | Printed | Page | Inputs | Heat | Recomputed | Ratio to 1,395 |
+|---|---|---|---|---|---|---|
+| air 1 to 0 | 1,395 | 82 | 1/116 + 1/267; 0,77; 10,40; 0,267 | 0,267 | 1,3933 | 1,0000 |
+| steam 100 to 99 | 1,112 | 84 | 26 mm = 0,36 m; 1,700 m3 | 550 | 1,1109 (0,611) | 0,7971 |
+| steam 1 to 0 | 1,290 | 86 | not printed | 650 | 1,170 (Dalton, ch09) | 0,9247 |
+| alcohol 78,7 to 77,71 | 1,230 | 88 | 0,251 or 0,254 | 207 | 1,2271 (0,254); 1,2126 (0,251) | 0,8817 |
+| steam 78 to 77 | 1,212 | 88 | not printed | 572 (650 - 78, inference) | 1,2049 | 0,8688 |
+
+## Engine statements, pp. 89 to 118 (numbers report)
+
+| Statement | Page | Person | Confirming or refuting document | Verdict |
+|---|---|---|---|---|
+| Solids and liquids are poor working bodies | 90-93 | | Oersted, tome 22 (water at 5 atm: no change) | supported by the footnote |
+| Rules: highest temperature, lowest cooling, fall by expansion | 94-95 | | none | principle |
+| Boilers rarely above 6 atm; 160 degrees; condenser 40 degrees | 96-97 | | none | Carnot's figures |
+| High-pressure engines are better because the fall is larger | 98 | | Clément (Bulletin 1819: classes 17,68; 16,64; 115 units) | supported |
+| Perkins: 35 atm, saving 9/10 not verified | 99 | Perkins | Annales tome 22 pp. 429-432 | number supported; "not verified" is Carnot's |
+| Watt first used decreasing pressures; machines 1778, idea 1769, patent 1782 | 100 | Watt | ch04 | see source 3 |
+| Two-cylinder engines: Hornblower, Woolf, "plus avantageuses" | 103 | Hornblower, Woolf | Bulletin 1822; Henwood (ch04) | partly supported |
+| Third cylinder would give 16 times the volume | 104 | | none | arithmetic |
+| Two-cylinder engines vary; models lacking | 105 | | none | Carnot's opinion |
+| Trevetick and Vivian: 8 to 10 atm, no condenser | 106 | Trevetick, Vivian | not reached (Life 1872) | not decided |
+| Non-condensing engines used on mine railways in England | 107 | | none | not tested |
+| Air engine of Niepce (pyréolophore, lycopodium) | 110 | Niepce | none | not tested |
+| Best Cornish duty: 56 million, one month, Wheal Abraham | 115-116 | | none for 1824; Gilbert 1830 rows | not found |
+| Usual good result: 30 million; Watt engines seldom pass | 116 | Watt | Gilbert 1798; Henwood 1823 | 30 million between Cornwall mean and Woolf's 1823 mean |
+| Chaillot: 20 m3 to 33 m for 30 kg of coal | 117 | | none | arithmetic 22 |
+
+## Tests of the usual stories (numbers report, source 7)
+
+- Stories 6 and 10 (BRIEF-common list, as named in the task): "the agreement of 1,112 and 1,395": not found in Carnot. He prints a difference of about 1/4 (computed 0,2545) and explains it by the different temperatures. The "agreement" he claims is 1,290 against 1,395 (error 1/13) and 1,212 against 1,230 (1/50 printed; 1/68,3 computed). The inputs of 1,290 and 1,212 are not printed. Verdict: the usual story is not supported by pp. 84-88; the two agreements are partial and use values with unprinted inputs.
+- (a) Hornblower invented, Woolf improved: Carnot's sentence is a statement, no document. The Bulletin 1822 note names "Arthur Wolf" for three engines at Redruth, with expansion and "haute pression", and nothing of Hornblower. The patent of 13 July 1781 (Hornblower) is in ch04-lives (not re-read). Verdict: supported only as a statement of Carnot; no document in this task joins Hornblower to Woolf.
+- (b) Watt's 1769 idea: not supported by the 1769 document (ch04); Watt's later account is type R.
+- (c) The a posteriori argument of pp. 98-105 does not use the theorem. It uses: the fall of heat is larger in a high-pressure engine; steam must be used at decreasing pressures; Watt's table; the loss in the two-cylinder engine; the 3 conditions of pp. 94-95. The only numbers are Watt's. The theorem (power depends only on the temperatures) appears through "la loi citée (pag. 66)" in the Clément footnote and through the "chute du calorique". Verdict: the argument is qualitative; it uses the principle, not the theorem.
+- (d) "Carnot's 30 million is the usual figure in 1824": the rows 14-19 do not contain a table for 1824. In 1823 the average of Cornwall was 26,9 and Woolf's 36 (Henwood); 30 million falls between them. Verdict: plausible; not decided by a table of 1824.
+
+## Clapeyron 1834: symbol table (clapeyron report 3)
+
+Symbols as the 1834 print uses them, with the first page and the sentence or figure that defines them. "agent's symbol" is marked where I add one. Units: Clapeyron prints few units (see section 5, R5, for the unit of 1/C).
+
+| Symbol | Meaning in the words of the memoir | Unit | First page |
+|---|---|---|---|
+| T | temperature of the body A (the source) | degree centigrade (the print says "température", with "°" only on numbers) | 156 ("deux corps entretenus, l'un à une température T, l'autre à une température inférieure t") |
+| t | temperature of the body B (lower), and from p. 164 the temperature of the gas in the gas law | degree | 156 |
+| A, B | the two bodies kept at T and t ("pour plus de simplicité le premier corps A, et le second B") | | 156 |
+| v₀ | volume of the gas at the start, drawn as the abscissa AB | | 156 |
+| AB, CB | abscissa = volume; ordinate = pressure (fig. 1) | | 156 |
+| CE, EF, KF, KC | the four curves of the circle (isothermal CE at T; EF "loi inconnue"; KF isothermal at t; KC the curve of the return) | | 156 to 158 |
+| F, F′ | "quantité d'action", also called "force vive" on the same page: the action developed by the passage of heat from A to B; F′ a supposed larger action | | 162 |
+| C (letter 1) | a corner of figs. 1 and 2; **also** a quantity of heat on p. 162; **also** the function C of p. 167 (three uses of one letter) | | 156, 162, 167 |
+| p₀, v₀, t₀ | a reference state of the same weight of gas | | 164 |
+| p, v | pressure, volume | p: not printed on p. 164; p. 181 gives kg per m² (10230) | 157 (words), 164 (letters) |
+| R | constant "pour simplifier", R = p₀v₀/(267 + t₀) | | 164 |
+| 267 | the number in the gas law, p v = R (267 + t) | | 164 |
+| dt, dv = eg, dp = bn | infinitesimal steps of the circle of fig. 3 | | 164, 165 |
+| Q | "quantité absolue de chaleur" of the gas, Q = f(p, v); the letter first appears on p. 165 ("la surface Q = f(p, v)"); the words are on pp. 158 to 162 | the heat unit of p. 182 | 165 |
+| dQ/dv, dQ/dp | partial derivatives, written with the letter d (the print has no ∂) | | 166 |
+| log (hyp) | natural logarithm (the print writes "log [(hyp) p]") | | 167 |
+| F(p·v), f(p·v) | arbitrary functions of the product p v | | 167 |
+| B(t), C(t) | functions of the temperature only in Q = R (B − C log p); C is "la même pour tous les gaz", "essentiellement positive" | | 167 |
+| Q′, v′, p′ | a second state at the same temperature | | 168 to 169 |
+| 1/C | the maximum action per unit of heat per degree: "le coefficient de dT dans l'expression de la quantité d'action maximum"; 1/C = 1,41 at 0° | kg·m per unit of heat per degree | 166 (as the factor of dt), named 1/C on p. 167 |
+| H, K | the end of the compression in contact with B (volume AH, pressure HK) | | 158 |
+| ρ, δ | density of the liquid, density of the vapour | no unit ("densité" for both) | 172 |
+| k | "calorique latent que contient l'unité de volume de la vapeur", a function of t | heat unit per unit volume | 172 |
+| dp/dt | the vapour pressure's coefficient of the temperature | | 173 |
+| T (function) | the temperature as a function of p and v: dT/dp, dT/dv (§ V) | | 175 |
+| f (in K-34 to K-36) | a point of fig. 5; **also** the symbol f of Q = f(p, v) | | 176 |
+| φ(p, v), F(T) | "fonction particulière", "fonction arbitraire de la température" (K-45, Note) | | 178 to 179 |
+| K | latent heat in a unit volume of steam in the formula 1/C = (dp/dt)/K (p. 184 to 185; same role as k) | | 184 |
+| 0,421; 0,267; 0,770; 10230 | rise of temperature of air on a compression of 1/267 (Dulong); heat to raise 1 kg of air 1° at constant pressure; volume of 1 kg of air at 0° and 0m,76 of mercury; pressure in kg per m² | ° ; heat unit; m³; kg/m² | 181 |
+| dC/dt | 0,002565 (Laroche and Bérard data) and 0,00187 (from 1/C = 1,41 and 1,115) | per degree | 182, 184 |
+| 0,00375; 0,00003663 | cubic dilatability of air; of iron | per degree | 187 |
+| agent's symbols | I use "K-n" for each numbered equation of this report and "R1 to R8" for the checks of the script; "use #n" for the n-th place where the heat assumption is used | | |
+
+## Clapeyron 1834: chain of each main result (clapeyron report 5)
+
+Gap marks: [GAP] a step that the print does not give; [CHECK] the step is checked in `clapeyron_checks.py` (name of the check). "Use #n" is the number of the place where the argument uses the conservation of heat (the list is at the end of this section).
+
+**R1 (p. 164): the gas law p v = R (267 + t).**
+1. Premise: Mariotte's law and Gay-Lussac's law, named on p. 153 ("La loi de Mariotte et celle de M. Gay-Lussac ... depuis long-temps l'assentiment des savans") and used on p. 164: p v = [p₀v₀/(267 + t₀)] (267 + t) (K-1).
+2. The substitution R = p₀v₀/(267 + t₀) (K-2) gives K-3 [CHECK R1].
+3. [GAP] The source of 267: not printed (tested pp. 164, 169, 178, 181, 186, 187). Test 7 (Source 4): 1/0,00375 = 266,67; Gay-Lussac 1802 gives 100/266,66 in the chapter 9 record. The model is a gas model at all temperatures; the print says "gaz quelconque".
+4. Class: model; checks: R1.
+
+**R2 (pp. 156 to 166, plate): the circle of operations and the maximum effect.**
+1. p. 156: two bodies A (T) and B (t < T); a gas at T touches A; fig. 1: volume = abscissa, pressure = ordinate.
+2. p. 156 to 157: operation 1, isothermal expansion at T with heat from A (CE); operation 2, expansion in a covering "imperméable à la chaleur" (EF, "loi inconnue") until the temperature is t; operation 3, compression at t in contact with B (KF); operation 4, return to the start (KC). The work of each step is an area, ∫ p dv (p. 157, IMG).
+3. p. 158: the circle closes; the gas has "la même quantité absolue de chaleur" at the end as at the start (use #4); p. 159: all the heat given by A is received by B (uses #6 to #8).
+4. pp. 159 to 160: reverse operations give back the heat to A and use the action; two statements of Carnot's principle; p. 160 to 161: the same circle with a liquid and its vapour (fig. 2).
+5. p. 162: the proof of the maximum by contradiction ("F′ > F" would allow a gain without consumption of heat or without loss; uses #11, #12) and p. 163: the axiom ("L'impossibilité d'un pareil résultat me paraît pouvoir être acceptée comme un axiome fondamental de la mécanique", with Lagrange's pulleys) and the list of principles (the maximum is independent of the nature of the body, p. 163).
+6. pp. 164 to 166: the infinitesimal circle (fig. 3), a parallelogram of area dv × R dt/v = R dt dv/v (K-5, K-6) [CHECK R1b]; the surface Q = f(p, v) with ad and bc where Q is constant (use #13); heat taken in the isothermal step = dQ (K-9, use #14); effect per unit of heat = R dt / (v dQ/dv − p dQ/dp) (K-10).
+7. [GAP] the curve EF is "suivant une loi inconnue" (p. 157); the proof of the parallelogram form by "valeurs infiniment petites" (p. 165) is not given in steps; the equality "chaleur absorbée = dQ" (use #14) is the central identification and is not argued. Plate: Fig. 1 has an unlabelled dashed straight line from A and two dotted isothermals; Fig. 3 has points m, a, e, f, g, h, n.
+8. Complete at the level of a reader with PhD-level mathematics? For the area and for the parallelogram: yes, after the infinitesimal steps are written out; for the maximum and the heat balance: no (the argument by contradiction needs the conservation of heat and the condition that bodies touch only at equal temperatures, which the print states as "contact entre corps de température égale"). A modern proof must add: Q is not a state function (the first law has heat and work as path-dependent), and the reversal argument must be tied to the second law (one or two lines; not written here).
+
+**R3 (p. 167): Q = R (B − C log p), C independent of the gas.**
+1. K-8, K-9: at constant t, v dp + p dv = 0, so dQ = (Q_v − (p/v) Q_p) dv; K-10 gives the effect per unit heat.
+2. The effect for 1 unit of heat is the same for all gases (maximum independent of the body, p. 163), so R dt / (v Q_v − p Q_p) is the same for all gases: v Q_v − p Q_p = F(p v) (K-11) with the "dt/C" form (K-17).
+3. "elle a pour intégrale" Q = f(pv) − F(pv) log[(hyp) p] (K-12); [GAP] the integration is not shown; K-12 satisfies K-11 [CHECK R2, R3]. Putting f = R B(t), F = R C(t) gives K-13.
+4. K-14 to K-17: the derivatives and the cancellation give the factor R C; so the factor C in "dt/C" is the C of K-13 [CHECK R3].
+5. Conservation of heat: use #13, #14 (Q single-valued in (p, v); the heat taken = dQ). [GAP] C(t) is the same for all gases because the effect is the same; the print does not prove that C depends on t only for each gas separately; it says "C est une fonction de t seulement" after K-11 and K-13.
+6. Clausius 1850 (reuse), p. 371, on Holtzmann: "verfährt er ebenso wie Clapeyron, so daß darin doch wieder stillschweigend die Annahme liegt, daß die Quantität der Wärme constant sey" (`EVIDENCE.md` line 6146; row R3 at line 3681). This is Clausius on Holtzmann, with Clapeyron as the model.
+
+**R4 (p. 173): vapours, k = (1 − δ/ρ)(dp/dt) C.**
+1. Fig. 4: the infinitesimal circle of a liquid with its vapour; the area cdef = v (1 − δ/ρ) (dp/dt) dt (K-27 to K-29) [CHECK R4].
+2. The heat spent = the latent heat of the vapour formed, k v (use #16); the effect per unit heat = (1 − δ/ρ)(dp/dt) dt / k (K-30).
+3. Carnot's theorem (the maximum does not depend on the body): this effect equals the gas value dt/C, so K-31, K-32: k = (1 − δ/ρ)(dp/dt) C; for δ/ρ small, k = C dp/dt "sensiblement" (K-33).
+4. [GAP] no number for δ/ρ is printed on this page; the memoir gives no liquid density; C is not known as a function of t at this point; "tant que la température n'est pas très élevée" is the condition.
+
+**R5 (pp. 181 to 185): the values of 1/C.**
+1. p. 181: from Dulong's compression (1/267 gives 0,421 on air at 0°), 0,267 (heat unit for 1 kg of air at constant pressure per degree; source unnamed), p = 10230 kg/m², v = 0,770 m³, K-50 to K-54 give 1/C = 1,41 at 0° [GAP: the print states 1,41; recomputation with the printed 10230 gives 1,3968; 10333 gives 1,4109 (script R1c FLAG)]. (The heat taken at constant pressure is used as the sum of two terms on p. 186: use #21 below.)
+2. pp. 181 to 182: 1/C is "kilogrammètres par unité de chaleur" (units p. 182).
+3. p. 182: dC/dt from Laroche and Bérard (0,002565 between 22°,83 and 96°,90) [CHECK R5b].
+4. p. 183: the table of vapours: 1/C = (dp/dt)/k, with k from the density of the vapour and the latent heat per kg: ether 1,365; alcohol 1,208; water 1,115; essence of turpentine 1,076 [CHECK R5c: the inputs give 1,3667; 1,2088; 1,1165; 1,0768 at p = 10333].
+5. p. 184: from 1,41 at 0° and 1,115 at 100°, C = 0,7092 and 0,8969; the increase 0,1876 (print "0,187", truncated); dC/dt = 0,00187 [CHECK R5a, K-58]. Assumptions (p. 184): the heat in a given weight of steam is the same at every temperature and the gas laws apply to the vapour (use #20: the conservation of heat applied to steam).
+6. p. 185: first series of the task text, left column "on trouve ainsi" (from dp/dt and k = f(t), steam as a gas): 1,586; 1,292; 1,142; 1,102; 1,072; second series, right column "nous avons déjà trouvé": 1,410; 1,365; 1,208; 1,106; 1,078 (R5 settled below).
+7. Statement: "un accord assez satisfaisant"; "coïncidences remarquables ... ajouter beaucoup à l'évidence de notre théorie". The columns differ by 11,1; 5,7; 5,8; 0,4; 0,6 per cent of the left value [CHECK R5e]. [GAP] the source of the steam table and of the latent heats is "divers physiciens" and the memoir gives no page.
+
+**R5 table with the Clausius ratios by reference (from EVIDENCE.md lines 5598 to 5641; not re-read beyond them).**
+
+| t | p. 183 (the vapours) | p. 185 right column, second series ("déjà trouvé") | p. 185 left column, first series ("on trouve ainsi") | Clausius 1850 C (EVIDENCE.md line 5622 to 5627) | 1/C from Clausius C |
+|---|---|---|---|---|---|
+| 0 | (1,410 at 0°, K-54, p. 181) | 1,410 | 1,586 | not given | |
+| 35,5 | 1,365 | 1,365 | 1,292 | 0,733 | 1,364 |
+| 78,8 | 1,208 | 1,208 | 1,142 | 0,828 | 1,208 |
+| 100 | **1,115** | **1,106** | 1,102 | 0,897 | 1,115 |
+| 156,8 | 1,076 | 1,078 | 1,072 | 0,930 | 1,075 |
+
+Ratios of C, relative to t = 35,5 (the same ratios the print of Clausius gives: 1; 1,13; 1,22; 1,27, EVIDENCE.md line 5629): from the p. 183 values 1,130; 1,224; 1,269 (agree with Clausius to the printed digit); from the p. 185 values 1,130; 1,234; 1,266 (the middle ratio would print 1,23, not 1,22). **1,106 versus 1,115 settled: both are printed in 1834 (1,115 on p. 183 and twice on p. 184; 1,106 once on p. 185); the English 1837 print has both; the German 1843 print has 1,115 and 1,076 in both places; the figure that Clausius's ratio 1,22 and C = 0,897 follow is 1,115.** The step 5 reading 1,106 is correct as a reading of p. 185; it is the second figure.
+
+**R6 (pp. 178 to 180, 186 to 187; agent's label): heat of compression of any body.**
+1. § V, pp. 174 to 178: the circle with two isothermals and two isochores for any body (fig. 5); the n + 1 sources device (p. 176); K-34 to K-38 give the effect per unit heat as dT/(Q_v T_p − Q_p T_v).
+2. p. 178: put equal to dT/C with the same C as for gases (K-41; the print: "dans laquelle C est une fonction de la température qui est la même pour tous") [GAP: the identification of C for solids and liquids with the C of gases is by Carnot's theorem; the print gives it as a consequence]. K-42 to K-45 reproduce R3 for gases [CHECK R6, R6b: the cancellation needs C = C(T)].
+3. p. 179 to 180: K-48 dQ = dv C/(dT/dp) = −dp C/(dT/dv); K-49 dQ = −dp C (dv/dT), with dv/dT the coefficient of dilatation at constant pressure; the law in italics: "si l'on augmente d'une petite quantité la pression supportée par différens corps pris à la même température, il s'en dégagera des quantités de chaleur qui seront proportionnelles à leur dilatabilité par la chaleur" [CHECK R6]. The print calls this "cette loi générale" and says it is "la conséquence la plus générale" of the axiom "qu'il est absurde de supposer que l'on puisse créer gratuitement et de toutes pièces de la force motrice ou de la chaleur".
+4. pp. 186 to 187: air 0,07911 for 0,77 m³ at 1/267 atm; iron 0,07911 : x = 0,00375 : 0,00003663; x = 0,0007718 (recomputed 0,0007727, 0,12 percent); 5996 kg; 0,00003436 per kg per atmosphere; "trop faible pour être apprécié par nos instrumens thermométriques" [CHECK R6a, R6d]. The memoir gives no specific heat of iron.
+5. Gap: the dilatabilities and the density of iron have no source printed.
+
+**Places where the argument uses the conservation of heat (22 places; the numbers are those of the page map above).** #1 p. 155 (the heat that leaves A arrives at B: "passage d'une quantité déterminée de calorique"); #2 p. 156 (heat made "latente" by the expansion is a quantity); #3 p. 157 (sensible heat becomes latent); #4 p. 158 (the gas has "la même quantité absolue de chaleur" at the end as at the start); #5 p. 158 (the state variables fix the heat); #6, #7, #8 p. 159 (all the heat supplied by A flows into B; "le passage du calorique"; the same absolute heat from the same V and p); #9, #10 p. 161 (the liquid-vapour circle: all the heat given by A is returned to B; the mixture has the same heat at the end); #11, #12 p. 162 (all the heat of A passed to B; the reverse process needs "la même quantité de chaleur C"); #13 p. 165 (Q = f(p, v) single-valued; Q constant on ad and bc); #14 p. 166 (the heat taken = dQ); #15 p. 170 (the heat disengaged on the entry of air into a vacuum); #16 p. 172 (heat spent = the latent heat k v); #17 p. 174 (Q for any body: "des quatre quantités ... deux étant connues, les deux autres s'ensuivent"); #18 p. 175 (Q the same when V returns); #19 p. 177 (the heat accounting of the n + 1 sources); #20 p. 184 (steam holds the same heat at every temperature and pressure: assumption (a)); #21 p. 186 (the heat at constant pressure is the sum of two terms); #22 p. 187 (the caloric "contenu dans la vapeur" passes from boiler to condenser with its quantity kept: Clapeyron's § VIII). In every use Clapeyron states the assumption in words once (p. 158, p. 165, p. 174, p. 184); he does not name it "conservation du calorique" and he does not say that heat is a substance (the word "conservation" in this sense was not seen on the pages read: NO).
+
+## Clapeyron 1834: inputs from other persons (clapeyron report 6)
+
+| What | From whom, as printed | Page | Class | Checked? |
+|---|---|---|---|---|
+| Law of volume and pressure of a gas | "la loi de Mariotte" | 153, 164 | law named, no date, no title | NO |
+| Law of the expansion by temperature | "celle de M. Gay-Lussac" | 153, 164 | law named | compared with the chapter 9 record (Test 7) |
+| New experiments on the exactness of Mariotte's law | "MM. Arago et Dulong" | 153 | use of work | not opened (fenced by the task) |
+| Specific heats of gases | "MM. Laroche et Bérard", "le travail ... sur le calorique spécifique des gaz" | 154 | judgement in print | not opened |
+| Equal volumes of gases give equal heat on compression | "M. Dulong, dans un Mémoire ... sous le titre de Recherches sur la Chaleur spécifique des fluides élastiques" (italics as printed) | 154 | use of work (verification of theorem 1°, p. 155) | title as printed; not opened (fenced) |
+| Theoretical researches on the heat of gases | "Laplace, et plus tard M. Poisson" | 154 | judgement in print: "hypothétiques ... contestables" | not opened |
+| Three theorems | "M. S. Carnot, ... Réflexions sur la puissance motrice du feu" (1824) | 154, 155, 169, 187 | judgement in print and use of work | one page each: not opened (the task allows only the pages that Clapeyron cites; he gives no page number) |
+| The pulley proof of virtual velocities | "Lagrange" | 163 | judgement in print | NO |
+| Compression of 1/267 raises air by 0°,421 | "M. Dulong a fait voir" | 180 to 181 | use of work | not opened |
+| 0,267 (heat to raise 1 kg of air by 1° at constant pressure) | no name | 181 | datum of others, unnamed | NO |
+| p = 10230 kg/m², v = 0,770 m³ | no name | 181 | datum, unnamed | recomputed (R1c) |
+| dC/dt = 0,002565 from "deux expériences" | "MM. Laroche et Bérard" (the print writes "Laroche"; English 1837 and German 1843 write "De Laroche", "Delaroche") | 182 | use of work | not opened |
+| Densities, latent heats, boiling points of four liquids | "Des expériences de divers physiciens"; no name | 183 | data of others | NO |
+| dp/dt from 0 to 100° | "anciennes expériences dues à divers physiciens" | 184 | data of others | NO |
+| dp/dt from 100° to 224° | "des expériences récentes de MM. Arago et Dulong" | 184 | use of work | not opened |
+| Values of 1/C at 0° "du son" | "expériences sur le son", no name | 184 to 185 | data of others | NO |
+| Dilatability of air 0,00375 and of iron 0,00003663 | no name | 187 | data of others | the air value agrees with Gay-Lussac 1802 (Test 7) |
+| Engines of "Wolff à deux cylindres" | "machines de Wolff" | 188 | judgement in print | NO |
+
+## The path of the memoir: dates and acts (clapeyron report, source 3)
+
+Sources used. (1) Barbin, Évelyne, "Partie II. Le retour à Paris : le temps des entreprises entre science, industrie et politique (1832)", Bulletin de la Sabix 2021, `https://journals.openedition.org/sabix/2910` (fetched with the Exa fetch tool; 58,758 characters read in two calls; web text, a secondary source of 2021; label SEC: a secondary page read in full by the fetch tool; statements that Barbin makes from letters are second-hand). Barbin cites letters of Clapeyron to Lamé that I did not see. (2) The 1834 print itself (no date, no addressee, no tome on any leaf: tested on leaves 1 to 5 and on the head of the plate, leaf 39). (3) The two translations (section Source 2). (4) Gallica, HathiTrust: closed in this task (not tried). Barbin's bibliography entry `https://doi.org/10.4000/sabix.2904` was not opened.
+
+### 3.1 Table of dated acts
+
+Type: P = primary (a document of the time that I saw), S = secondary (a modern text that cites a document that I did not see). "[year]" = the year is not in the sentence; it is taken from the context of Barbin's section, which is headed "(1832)".
+
+| Date | Act | Type, source | Remark |
+|---|---|---|---|
+| January 1831 | Clapeyron is invited to Witegra, more than 300 km from Saint-Petersburg; he may not leave the town; he resigns | S, Barbin, citing Jeanson 1998, 65 to 66 | context only |
+| November 1831 | Clapeyron returns to Paris (Lamé in December) | S, Barbin | "Le retour à Paris de Clapeyron en novembre 1831" |
+| 27 April 1832 | Clapeyron and Lamé are promoted ingénieurs des Mines de 1re classe | S, Barbin, citing Annales des Mines 1832, III, 1, p. 456 | |
+| October [1832] | Clapeyron is named professor of exploitation and construction at the École des Mineurs of Saint-Étienne | S, Barbin, citing Annales des Mines 1832, III, 1, p. 455 | he joins in January 1833 |
+| "fin 1832" and 31 December [1832] | Clapeyron "présente le 31 décembre à l'Académie des sciences un mémoire sur la puissance motrice de la chaleur inspiré par sa lecture de l'ouvrage de Sadi Carnot de 1824". A later sentence says the memoir was "présenté à l'Académie des sciences fin 1832" | S, Barbin (no source cited for the date in the text that I read) | the only date of the reading that I found; the year is by the later sentence, not in the first one; no Procès-verbal entry seen |
+| 1 April 1833 and 8 April 1833 | Clapeyron writes to Lamé that Poisson and Dulong do not "comprennent pas assez le principe des forces vives" to see the use he makes of it, and that Arago does not "comprend guère" it | S, Barbin, citing the letters | the three persons Poisson, Dulong, Arago are, in Barbin's words, those who examined the memoir ("ceux-là même qui ont examiné le mémoire sur la chaleur de Clapeyron"); Barbin does not name the commissaires in a sentence of its own in the part I read |
+| 5 May 1833 | Lamé verifies the calculations (letter) | S, Barbin | "Lamé a vérifié les calculs (lettre du 5 mai 1833)" |
+| 9 June 1833 | letter in which Clapeyron says that he meets Poncelet | S, Barbin | also the letter of 3 March 1834 |
+| first quarter 1834 | letters on a discussion of the publication with Dulong: the subject of Barbin's sentence is Lamé ("Lamé a vérifié les calculs (lettre du 5 mai 1833) et il a donc pu suggérer des modifications avant de discuter de sa publication avec Dulong") | S, Barbin | by BRIEF-common the pair Clapeyron and Dulong is "through Lamé only: do not count" |
+| 3 March 1834 | letter: Poncelet; the revolts of Lyon and Saint-Étienne, seen by Clapeyron | S, Barbin | |
+| 1834 | the memoir is printed in the Journal de l'École polytechnique, XXIIIe cahier (scan: pp. 153 to 190 and 1 plate); Barbin: Lamé's memoir on the ether and Clapeyron's memoir are "réunis dans le même numéro du Journal de l'École polytechnique de 1834" | P (the scan: "XXIIIe Cahier", no year printed on the leaves) and S (Barbin; the German editor of 1843 and the English heading name tome XIV; the German names "(1834)") | day and month of the issue: not found |
+| 1837 (before 29 June 1837 for the complete volume) | English translation in Scientific Memoirs vol. I, part III, pp. 347 to 376 | P (IA scan of the volume; OCR: title page "1837"; the Preface to the four parts of the volume is signed "Red Lion Court, June 29, 1837") | publication day of part III: not found (the "Advertisement on the Publication of Part III" is listed in the contents; its text was not found in the OCR) |
+| 1843 | German translation in Annalen der Physik und Chemie vol. 59 (Nos. 7 and 8) | P (IA scans) | the editors' note says the essay was until now noticed "nur von Wenigen" |
+| 1850 | Clausius's note (reuse of `EVIDENCE.md` lines 5595 to 5644 only) | not read here | date only |
+
+Barbin's remarks on the content (S): the memoir is "inspiré par sa lecture de l'ouvrage de Sadi Carnot de 1824"; Clapeyron "pense que les objections faites à son mémoire de 1832 par les académiciens concernent son usage du 'principe des forces vives'"; "Il n'est pas certain que ce mémoire soit identique à celui qui est paru en 1834" (Lamé checked the calculations; changes before the printing are possible); "Le terme 'force vive' figure cinq fois dans le mémoire de 1834." My own count on the images (pp. 156, 162, 163, 187, 188) is five, which agrees. Barbin quotes the p. 156 sentence and the p. 163 principles with the page numbers 156 and 163 (checked: both are on those pages in the scan).
+
+### 3.2 What the memoir itself says about its path
+
+- The 1834 print gives no date of reading, no addressee and no commission (leaves 1 to 5, 39 read; the others read for the text and no such words seen: NO).
+- The print says nothing of an earlier version or of the Académie. The words "ce Mémoire" occur at § VIII (p. 187: "les résultats énoncés dans ce Mémoire").
+- Clapeyron's own words on his task: "Je crois qu'il est de quelque intérêt de reprendre cette théorie" (p. 155).
+
+### 3.3 Not found (the reason)
+
+- **The report of the commissaires** on the memoir (if any): not found. Barbin's text says that Poisson, Dulong and Arago examined it; no report is cited in the part I read. The Procès-verbaux des séances de l'Académie des sciences for 31 December 1832 and the following weeks: these are on Gallica (closed in this task); NOT REACHED. The Comptes rendus hebdomadaires begin in 1835 (the task text); not searched.
+- **The date of the printing** of the XXIIIe cahier: not found. The Bibliographie de la France of 1834 was not reached: I did not search for it. The title page of tome XIV is not in the scan (the scan has 39 leaves, no cover).
+- **The date of part III of Scientific Memoirs vol. I** (the volume Preface is dated 29 June 1837) and of Nos. 7 and 8 of vol. 59 of the Annalen (year 1843 by the IA item name; the issue days were not read).
+- **Search for the printed Procès-verbaux** (Barbin cites "Académie des sciences, 1922, t. X" for March 1832, so a 31 December 1832 entry would be in the same series): three queries on archive.org (title words "proces verbaux seances academie des sciences" with year 1921 and 1922, and a keyword query): no volume of that series found (one hit: Comptes rendus hebdomadaires vol. 174, 1922: not the series). Not found.
+- The source of Barbin's 31 December date (the text cites no document for that sentence in the part I read). The year is "1832" by the later sentence only.
+
+## Tests of the usual stories about the memoir (clapeyron report, source 4)
+
+Each test states the story, the evidence from the pages (printed page, label), the result, and what was not tested. Results: SUPPORTED (the pages say it), NOT SUPPORTED (the pages say otherwise), PARTLY, NOT TESTED.
+
+### Test 1. "Clapeyron drew the first pressure-volume (indicator) diagram"
+
+- Pages: p. 156, first mention of fig. 1: "représentons son volume v₀ par l'abscisse AB, et sa pression par l'ordonnée CB (fig. 1)" (IMG). Volume is the abscissa, pressure the ordinate, from the first line of the construction. p. 157: work = "l'intégrale du produit de la pression, par la différentielle du volume", "représentée géométriquement par la surface comprise entre l'axe des abscisses, les deux coordonnées CB, DE, et la portion d'hyperbole CE" (IMG). The same figure is used for the circle of four curves (CE, EF, FK, KC) and its area is the net work (pp. 158 to 162).
+- The memoir does not claim to be first. It names no earlier diagram and no instrument (the words "indicateur" and "Watt" were not seen on any of the 38 pages; read as images, so a search is by reading: NO for the whole text, IMG at the places above).
+- Result: the diagram with p on the ordinate, v on the abscissa and the work as the area is printed in this memoir (SUPPORTED as "it is in the memoir"). "First" is NOT TESTED: it needs a document earlier than 1834 that shows such a diagram; the task forbids the Carnot reading. The earlier record of the indicator is in the chapter 4 record, cited by reference and not opened (BRIEF-common line 41: the spring gauge of the Appendix of 1822, with no board and no pencil; the earliest print of a pencil-and-board indicator found is Quarterly Journal of Science vol. 13 (1822) pp. 91 to 96). Cardwell's relation 8 ("Clapeyron met the indicator by 1834"), tested at Clapeyron's own text: the memoir names no indicator and no instrument for the diagram (L-K13-18); the relation is therefore not supported by the text of the memoir.
+- Also not supported: that the diagram is a "Clapeyron diagram" for a modern cycle. The four curves are two isotherms and two curves of "loi inconnue" (the second is not named as adiabatic: the print says "dans une enveloppe imperméable à la chaleur", p. 157, and the law "suivant une loi inconnue"). The word "adiabatique" is not printed. NO.
+
+### Test 2. "The Clapeyron equation (dp/dT = L / (T Δv)) is in the memoir"
+
+- Pages: p. 173 prints k = (1 − δ/ρ)(dp/dt) C and "sensiblement" k = C dp/dt (K-32, K-33; IMG), where k is the latent heat of a unit volume of vapour and C is the unknown function of the temperature of R3. p. 173: "le calorique latent que renferment des volumes égaux de vapeur de différens liquides à la même température et sous la pression correspondante, est proportionnel au coefficient dp/dt".
+- Test by arithmetic (script `clapeyron_checks.py`, check R8): the printed 1/C is the effect per heat unit per degree. The product (1/C)(267 + t) is 376.5, 412.9, 417.7, 409.2, 456.0 for the first series (pp. 183 to 184) and 423.5, 390.8, 394.9, 404.4, 454.3 for the second (p. 185, left column); the spread is 21.1 and 16.2 percent. So the memoir does not print, and its numbers do not give, 1/C proportional to 1/(267 + t). The form dp/dt = L/(T Δv) (L latent heat per kg, T absolute temperature) needs 1/C ∝ 1/T; that step is not in the memoir (the print writes "C" and leaves it as a function to be found by experiment, § VII, p. 186).
+- The memoir has the vapour relation in the form with C. The equation k = (1 − δ/ρ)(dp/dt) C is the equation that, with the later result for C, gives the modern form: this is a reading of the later literature (not tested here: Clausius and Thomson reuse only).
+- Result: NOT SUPPORTED as a statement "the equation is printed in the memoir with temperature T and the latent heat". PARTLY: the relation between latent heat, dp/dt and the volume is printed with the unknown C.
+
+### Test 3. "Clapeyron and Carnot never met"
+
+- The 1834 print names "M. S. Carnot" at four places (pp. 154, 155, 169, 187). Each place is a citation of the book of 1824 ("un ouvrage de M. S. Carnot, publié en 1824, sous le titre de Réflexions sur la puissance motrice du feu"; "dans l'ouvrage déjà cité", p. 187). No place says that Clapeyron knew the author, spoke with him or lost him; the print has no word on the death of the author or on a personal contact. IMG.
+- Barbin: Clapeyron returned to Paris in November 1831; "inspiré par sa lecture de l'ouvrage de Sadi Carnot de 1824". BRIEF-common gives Carnot's years as 1796 to 1832 (the day of his death is not in the sources that I read). So the overlap in Paris is at most from November 1831 to a day of 1832. No document of the time that I saw records a meeting or says that there was none; the lives agent has the date of death.
+- Result: the pages give no support for or against; the story rests on the dates of the lives (NOT TESTED).
+
+### Test 4. "Clapeyron put Carnot's theory into equations"
+
+- Words printed: p. 155, "M. S. Carnot, évitant l'emploi de l'analyse mathématique, arrive par une série de raisonnemens délicats et difficiles à saisir, à des résultats qui se déduisent sans peine d'une loi plus générale, que je vais chercher à établir." pp. 163 to 164, § III: "Nous allons maintenant traduire analytiquement les opérations diverses que nous avons décrites dans le paragraphe précédent" (the English 1837 text of § III: "We shall now translate analytically the various operations"). So the claim in print is analysis plus "une loi plus générale". IMG at the two places.
+- What the memoir adds to the three theorems of p. 154: (a) the figure with the work as an area (pp. 156 to 162); (b) the state function Q = f(p, v) (K-4, p. 165); (c) the function C and its numerical values (pp. 181 to 185); (d) the table of vapours (p. 183); (e) the general body with two isotherms and two isochores, the n + 1 sources device (§ V, pp. 174 to 180); (f) the proportion for iron (p. 186 to 187). Carnot's three theorems are re-derived: theorem 1° as K-18 comparison, 2° as K-26, 3° as K-18 (SymPy checks in the script, R3, R3e).
+- The memoir also changes the premise: the "quantité absolue de chaleur" Q = f(p, v) is stated as a function of state in 22 places (the conservation of heat; see section 5). The Carnot reading of the premise is in `ch13-theory.md`, which I did not read: NOT TESTED whether Carnot used the same premise in the same words.
+- Result: SUPPORTED in Clapeyron's own words (analysis; "loi plus générale"); the claim that it is "Carnot's theory" unchanged is NOT SUPPORTED: item (a) to (f) are additions, and the conclusion p. 188 restates Carnot's theorem as "nous avons démontré".
+
+### Test 5. "C is Carnot's function"
+
+- Pages: p. 167 introduces C as a function of the temperature, the same for all gases ("la fonction C ... est indépendante de la nature des gaz, et n'est fonction que de la température", K-13 to K-17), "essentiellement positive". p. 178: C is "le même pour tous" (K-41). p. 181: "1/C" is the effect per heat unit per degree, 1,41 kg·m at 0°.
+- The print does not call C "la fonction de Carnot" (read on all pages: no such words), and does not name a Carnot symbol, F or f, in that place. The text names only the "coefficient de dT" of the maximum action (p. 178: "nous avons nommé 1/C le coefficient de dT dans l'expression de cette quantité d'action maximum").
+- A numerical test of the identity of C with a function printed by Carnot: not done (the Carnot book is not read in this task).
+- Result: the identification is a reading by later authors; the memoir has "C" without the name. NOT TESTED against Carnot's book.
+
+### Test 6. "The memoir was ignored until 1843"
+
+- Evidence against the literal form: (i) the English translation was printed in 1837 in Scientific Memoirs vol. I, part III (pp. 347 to 376; the Preface of the volume is dated 29 June 1837): six years before 1843; (ii) the German editors of 1843 write that the essay was "bisher nur von Wenigen (unter andern von Suerman; Annalen, Bd. XXXXI S. 491) beachtet": so they name at least one earlier notice, in the Annalen itself; (iii) Barbin (S): Poisson, Dulong and Arago examined the memoir (his words: "ceux-là même qui ont examiné le mémoire sur la chaleur de Clapeyron"), and Clapeyron wrote to Lamé in April 1833 about their understanding of the "forces vives". The discussion of the publication with Dulong in the first quarter of 1834 is, in Barbin's sentence, by Lamé, not by Clapeyron; a tie of Clapeyron and Dulong is not counted (BRIEF-common).
+- Evidence for the weak form: the German editors say that few noticed it before 1843; the two translations are the only two printed notices found in this task.
+- Result: "ignored until 1843": NOT SUPPORTED as written. "Noticed by few before 1843": SUPPORTED by the German editors' own statement (OCR). Suerman's page (Annalen vol. 41, p. 491) was not read (NOT REACHED); other notices from 1834 to 1842: not searched (Thomson 1848/1849 and Clausius 1850 are fenced).
+
+### Test 7. The number 267 and the chapter 9 record
+
+- 1834 print: 267 appears in K-1 to K-3 and K-42 (pp. 164, 178), in "R(267 + t)", and as "1/267 de leur volume" (pp. 180 to 181, 186) and "267 fois plus considérable" (p. 187) (IMG). **The memoir gives no source for 267.** p. 164 says only that the law of Mariotte combined with that of Gay-Lussac gives the relation. Tested on pp. 164, 169, 178, 181, 186, 187 (IMG).
+- The same page 187 prints the cubic dilatability of air as 0,00375 (K-62). 1/0,00375 = 800/3 = 266,67 (exact fraction); 267 is that number to the nearest whole. The memoir does not say so; this is an inference from two printed numbers.
+- Chapter 9 record, by reference (not re-read beyond the lines named): `.ignore/step6/ch09/ch09-essays.md` line 16 and lines 25 to 26 (flags 6 and 7), and the table near lines 428 to 433. Gay-Lussac 1802 (pp. 174 to 175, conclusions; pp. 165 to 167 for the air 100 to 137,50): "80/213,33 or 100/266,66", each equal to 3/8, i.e. the expansion 0,375 of the volume at 0° from 0° to 100° centigrade. The record says "read with the first digit 2" (the print is damaged), so the denominator 266,66 is a reading. Clapeyron's 267 and 0,00375 agree with Gay-Lussac's 266,66 and 0,375 per 100 degrees: 267 = 266,66 rounded up to the whole number (difference 0,13 percent).
+- Result: the coefficient of the record is 1/266,66 per degree centigrade (Gay-Lussac 1802, pp. 174 to 175); the memoir does not cite it by number; the agreement is by arithmetic. The step 5 value "1/267 = 0,003745" is the reciprocal of 267 and differs from 0,00375 by 0,13 percent.
+
+## Dates in the memoir and about it (clapeyron report)
+
+- Printed date: none on leaves 1 to 5, none on the plate head; the year 1834 is by the German heading, by Barbin and by the BnF-type record of step 5. Date of reading: 31 December [1832], only in Barbin (S). Cahier: XXIIIe. Tome: XIV by the two translators; not on the leaves. English: 1837, Scientific Memoirs vol. I part III. German: 1843, Annalen vol. 59, Nos. 7 and 8. Clausius's note: 1850 (not read: reuse). Reading and printing days: not found.
+
