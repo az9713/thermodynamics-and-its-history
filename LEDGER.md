@@ -9139,3 +9139,1083 @@ The order Rumford 1798 before the letter of April 1798 holds by the printed date
 | Davy 1812 (Elements) | "The immediate cause of the phaenomena of heat then is motion" (pp. 94 to 95; p. 95 by OCR); the fluid view "less simple" (p. 96, OCR) | section 8.3, IMG/OCR | D |
 Observation: the 1799 essay and Rumford 1798 reach "not matter" by different tests (Davy: an elimination of three ways by which a body of matter could rise in temperature; Rumford: no limit to the heat drawn from metal by boring, p. 99). Davy 1802 puts Rumford's friction experiments on the "motion" side and keeps the ethereal-medium theory. This table makes no claim of priority; the priority question is a question of dates (9.4).
 
+---
+
+# Chapter 9, "Dalton: gases, vapours and the weights of atoms" (1800 to 1810)
+
+Copied by script (`code/ch09/ch09_copy_step6.py`), word for word, from the four step 6 reports (`EVIDENCE.md` Part 14). Cite a row of this chapter as `9:L-E9-1`, `9:L-P9-1`, `9:L-T9-1`, `9:L-V9-1`.
+
+## Marks of the S6c agent (chapter 9; written by the integration agent, not by a step 6 agent)
+
+1. **What the S6c agent compared on the page image (6 items; all agree with the reports).** Scratch folder `~/AppData/Local/Temp/claude/s/ch09/s6c/`. (a) A number: the whole table of p. 287 of the Memoirs 2nd series vol. 1 (`memoirsofliterar01lite`, leaf 313): the 21 names, the 21 numbers and the order agree with the table report 1.2 (L-T9-2). (b) A quote: the footnote of p. 286 (leaf 312): "* Subsequent experience renders this conjecture less probable." (L-T9-5). (c) A date: p. 259 (leaf 279): "Read Jan. 28, 1803." (the diffusion paper; the digit 2 is in the old form). (d) A tie quote: Henry, Phil. Trans. 93, p. 33 (`s3id13528410`, leaf 47; leaf = page + 14): "Of the cause of these variations I was not aware, till my friend Mr. Dalton suggested, that they probably depended on the variable amount of the residues" (L-P9-17). Two more: p. 535 of Dalton's essays (`bim_eighteenth-century_memoirs-of-the-literary-_literary-and-philosophic_1785_5`, leaf 575): "READ Oct. 2, 16 AND 30, 1801." (L-E9-1); Arago, Oeuvres tome 3, p. 2 (leaf 10): "naquit le 6 septembre 1778, à Saint-Léonard" (L-V9-16).
+2. **The footnote of p. 286 reads "experience", not "experiments".** The table report read it on the image (1.3). The vapours report read "experiments" from the OCR (section 4 and L-P9-14). The image shows "experience". Use the image reading. The page is not headed "First" and the word "atom" is not on pp. 271 to 287. The last two entries (carburetted hydrogen from stag. water 6.3; olefiant gas 5.3) and the run 15.4, 15.3, 15.1 are not in the order of the numbers.
+3. **Reading dates (decisions).** The diffusion paper was read on 28 Jan. 1803, a Friday (image, S6c; 13 Jan. 1803 was a Thursday; the date "13 Jan." is not on the page). The paper on the atmosphere was read on 12 Nov. 1802 (a Friday; image by the vapours agent; the printed text holds sentences of July 1804). The absorption paper was read on 21 Oct. 1803 (a Friday; image by the table agent). Dalton's three essays were read on 2, 16 and 30 Oct. 1801 (all Fridays; image, S6c); the page does not say which essay was read on which day (L-E9-1). The paper on compression of air was read on 27 June 1800 (a Friday). Henry signed on 8 Dec. 1802 (a Wednesday) and was read on 23 Dec. 1802 (a Thursday). Gay-Lussac read on 11 pluviôse an X = 31 Jan. 1802 (a Sunday; computed from 1 vendémiaire an X = 23 Sept. 1801). The volume of 1805 has an Advertisement of 6 Nov. 1805 (a Wednesday). From 30 Oct. 1801 to 31 Jan. 1802 is 93 days; from 12 Nov. 1802 to 28 Jan. 1803 is 77 days.
+4. **The printed table of 1805 (p. 287) cannot be the text read on 21 Oct. 1803 unchanged.** The entry "carburetted hydrogen from stag. water 6.3" rests on experiments that began on 6 Aug. 1804 (a Monday; Roscoe and Harden p. 29, REC), 290 days after the reading; the print was finished 747 days after it (Advertisement of 6 Nov. 1805). The footnote of p. 286 is a change after the reading. **Whether the other 20 entries were read in 1803 is not decided by a document.** The usual "Dalton's table of 1803" is the notebook table of Tuesday 6 Sept. 1803 (14 entries; oxygen 5.66), not the printed one (L-T9-12, L-T9-13, L-T9-17). The table has no composition and no derivation (L-T9-2, L-T9-3). Five values of the weight of oxygen are printed or written from 1803 to 1808: 5.66, 6.5, 5.5, 6 and 7. The book does not write "Dalton's table of 1803 was printed in 1805".
+5. **Sum test of the 1805 entries: two counts that differ, and why.** The 1805 paper prints no composition, so every sum test needs an assumed composition. (a) The table agent used the compositions of 1808 and found 7 of 12 sums equal and 5 different (nitrous gas, nitrous oxide, sulphuretted hydrogen, alcohol, sulphuric acid). (b) The vapours agent used the sulphur compounds on 1:1 and 1:2 (the notebook rule) and found 11 of 13 equal and 2 different. Both agree on the nitrous pair: nitrous gas 9.3 against azote + oxygen 4.2 + 5.5 = 9.7; nitrous oxide 13.7 against 2 azote + oxygen = 8.4 + 5.5 = 13.9. The copy script asserts nine sums that hold on the notebook rule (ammonia 5.2, water 6.5, phosphuretted hydrogen 8.2, sulphuretted hydrogen 15.4, nitric acid 15.2, gaseous oxide of carbone 9.8, carbonic acid 15.3, sulphureous acid 19.9, sulphuric acid 25.4) and the two that differ. The book states both counts and the composition that each one assumes.
+6. **"Charles's law" (decision).** One document: Gay-Lussac, Annales de chimie 43, p. 157 (image, read by the essays agent and the lives agent): the citizen Charles "avait remarqué depuis 15 ans" the equal expansion, did not publish it, and showed Gay-Lussac his apparatus (L-E9-6 = L-V9-20). The year 1787 is a count back from 1802 (asserted by the script), not printed. No text of Charles was found. Gay-Lussac names Berthollet and Laplace (p. 140; L-E9-5) and does not name Dalton on pp. 137 to 175. Dalton 1801 does not name Gay-Lussac (the pages read). Dalton 1808 names Gay-Lussac at pp. 9, 11 to 12, 19, 127 and 158 (OCR) and writes that Gay-Lussac's experiments "immediately succeeded" his own (p. 9; L-E9-8). The words "Charles", "Dalton's law" and "partial pressure" are not in the OCR of Part I of 1808. Arago (1852) says that Gay-Lussac did not know Dalton's work (L-V9-23; a judgement of 1852, an inference from an absence). The book writes the sentence of Gay-Lussac as the one document and does not print "Charles's law" as a law that Charles published.
+7. **The expansion numbers (printed against computed).** Dalton 1801 (Essay IV, pp. 595 to 602): 1000 parts at 55 degrees become 1325 at 212 degrees, which is 1321 + 4 for the glass; the intervals of p. 599 add to 155, not 157; the zero of heat is 1547 degrees below freezing from the rounded ratio 10:11 (157 x 10 - 23 = 1547), and the exact ratio 10:10.9834 gives 1573.4. Dalton gives up the cube conjecture in 1808 (p. 12; L-E9-9). Dalton 1800: 1/10 of the bulk for 50 degrees means 0.36 over 32 to 212 F. Gay-Lussac: 100 become 137,50 (0.375); 80/213,33 and 100/266,66 are both 3/8, and agree only when the first digit of each denominator is read as 2 (7 times zoom, essays agent; with a first digit 1 the ratio would be 0.706). Dalton 1808 takes 1000 at 32 degrees to 1376 at 212 "according to Gay Lussac's and my own experiments" (L-E9-10). Gay-Lussac's six trials differ by 0.21 on 37.5. How the gas itself was dried for air, hydrogen, oxygen and nitrogen is not printed.
+8. **The steam table (decision).** The table of the force of vapour is printed from -40 to 325 F (pp. 559 to 563) and was measured only from 32 to 212 F (p. 555); the range beyond is a geometric extension with a diminishing ratio (p. 558). The book writes "printed from -40 to 325, measured from 32 to 212". The comparison with chapter 4 (Dalton 2.63 times Robison at 40 F, 1.50 at 60 F, 1.10 at 150 F, 1.007 at 210 F, 0.84 at 260 and 280 F; within 4.1 per cent of Watt's Table IV from 213 to 268 F; within 3 per cent of Southern from 72 to 182 F) uses numbers copied from `ch04-steam.md` (REC), not new page images. The vapours agent counts 103 FLAGs (41 + 24 + 17 + 8 + 8 + 4 + 1; asserted); none changes a verdict. The figures 6.18 and 23.36 inches in the paper of 1805 are not derived in the paper (NO).
+9. **Henry and the cube rule (decision).** The cube rule gives 1/27 = 3.70 and 1/64 = 1.5625 per 100 of water. Henry's appendix at 60 F: oxygen 3.7 (0 per cent), azotic gas 1.53 (-2.1 per cent), hydrogen 1.61 (+3.0 per cent against 1.5625; +3.2 per cent against Dalton's printed 1.56) fit; nitrous gas 5 (+35 per cent against 1/27), carburetted hydrogen 1.40 (-62 per cent against 1/27) and carbonic oxide 2.01 (+29 per cent against 1/64) miss. The report says "within 3 per cent" for the three that fit; the hydrogen figure is 3.0 to 3.2 per cent, so the book writes "about 3 per cent". Three of six gases fit. Henry's law (the quantity absorbed is as the pressure) rests on at least 50 experiments, up to 3 atmospheres, **none printed** (L-P9-15). Both men credit the other: Dalton p. 280 "This was discovered by Mr. Wm. Henry, before either he or I had formed any theory on the subject" (L-P9-13) and "reciprocal communications" (p. 279; L-T9-4); Henry p. 33 "my friend Mr. Dalton suggested" the residues (L-P9-17, image, S6c) and, in the appendix p. 274 (undated), the mechanical theory "suggested to me" by Dalton (L-P9-16, L-P9-19). L-T9-4, L-P9-13 and L-P9-19 overlap. No document of the time states a priority between them.
+10. **Births, honours, meetings (decisions).** Dalton was born on 5 Sept. 1766 (a Friday; W. C. Henry p. 1, OCR, type H; the register of the Friends was not opened; L-V9-1). Gay-Lussac: Arago prints 6 Sept. 1778 (image, S6c; L-V9-16); the usual date is 6 Dec. 1778 (fr.wikipedia, SEC, not tested); both days were Sundays; no civil record was found. The book writes "6 Sept. 1778 by Arago; 6 Dec. by later texts". William Henry received the Copley Medal in 1808 and was elected FRS in 1809 (Wikipedia list, SEC; L-V9-26); "Copley 1824" is not supported. Dalton and Gay-Lussac met three times, on 8, 14 and 15 July 1822 (Monday, Sunday, Monday), by Dalton's own journal (W. C. Henry pp. 164 to 166; Roscoe pp. 178 to 180; OCR; one party; L-V9-11); the DNB sentence "Gay-Lussac called on Dalton" is supported for 14 July only. Joule took lessons from Dalton from 1834 to 18 Apr. 1837 (a Tuesday; Reynolds 1892 p. 27, from the diary of B. A. Joule; L-V9-13); Reynolds does not say that Joule took his method from Dalton (the visitor tie of the chapter entry; type H).
+11. **Weekdays.** The pattern "the Institut readings of the documents are Mondays" (6, 13, 20 Dec. 1813; 21 Jan. 1805; 8 July 1822) fails for 31 Jan. 1802 (a Sunday) and 31 Dec. 1808 (a Saturday). The two dates are not confirmed by a printed day in the reports (L-E9-3: "agent's conversion"). The book prints 31 Jan. 1802 as the conversion of 11 pluviôse an X and does not print the day of 31 Dec. 1808. Thomson's visit of 26 Aug. 1804 is a Sunday (20 days after 6 Aug. 1804; L-T9-18 = L-V9-8); the date is from Thomson's journal as he printed it in 1830 (type R); the weekday is flagged by the lives and table reports and is not explained by them. The "dinner of 26 Dec. 1809 with Davy and Wollaston" (a Tuesday) has no document.
+12. **Chapter 10 boundary.** Gay-Lussac's law of combining volumes (read 31 Dec. 1808) is the first main result of chapter 10 (`CHAPTER-LIST.md`). This chapter uses Gay-Lussac only for the memoir of 1802 and for his life and ties. Thomson's letter to Dalton on the memoir (13 Nov. 1809, a Monday; L-V9 row D36) is named in one line (tie E14).
+13. **Lengths of the summaries.** The summaries of the essays (750 words), table (652) and lives (617) reports exceed the 600 words of the briefs; the vapours summary has 593. The pipeline says to copy word for word, so none was shortened.
+14. **Images (lives report Part G; copied into `LIVES.md`).** Public domain by the holder's statement: Dalton, the engraving by Worthington after Joseph Allen (Commons `Dalton John desk.jpg`; the PD tag is the US tag); Gay-Lussac, the lithograph by Delpech (Commons `Gaylussac.jpg`; SHI Public Domain Mark); the balloon plate of 1884 (SHI ldg0a5b; label it "later view": it is 60 to 80 years after the event); Charles and Robert, the print of 1783 (Library of Congress cph.3a03436; LoC says Marie-Noël Robert, Wikipedia says Nicolas-Louis Robert). Excluded: the Wellcome files (CC BY). **Do not list the Commons file `Jacques Charles.jpg` as Charles: its description names Guillaume Amontons.** No public-domain portrait of William Henry or Thomas Henry was found. Reused by reference: Davy (`ch08-lives.md` section 9), Berthollet (`ch06-lives.md` section 10), Laplace, Lavoisier, Marie-Anne (`ch05-lives.md` section 9, `ch07-lives.md` Part 9).
+15. **Rows that repeat a row of this chapter, or an earlier chapter.** No row of chapter 9 repeats a row of chapters 3 to 8 by claim (the S6c agent scanned `LEDGER.md` for Dalton, Henry, Gay-Lussac, Charles, Thomson, Berthollet, Davy, Robison, Southern, Crawford, Irvine, Amontons and vapour). Reuse by reference, not by row: Davy's life, `8:L-V8-x` and `ch08-lives.md` section 5; the Davy-Rumford texts, chapter 8; Berthollet, `ch06-lives.md` section 10; Lavoisier, Laplace and Marie-Anne, `ch05` and `ch07` lives; the steam numbers of Robison, Watt and Southern, `ch04-steam.md` (Southern's own rows: `4:L-S4-5`, `4:L-S4-17`, `4:L-S4-18`); Black and Irvine on the zero of heat, `ch03-black.md` 5.4 and `ch07-inputs.md` 2.4 (Crawford 1779 `7:L-I7-7`); Amontons's air-spring rows, `2:L-T2` and `2:L-T8`. Inside chapter 9: L-E9-6 = L-V9-20 (Charles, p. 157); L-T9-18 = L-V9-8 (Thomson, 26 Aug. 1804); L-T9-4, L-P9-13 and L-P9-19 overlap (Henry's credit); L-E9-1 and the lives row D21 give the same reading dates; L-E9-5 and L-V9-17 (Berthollet, tie E26) are two accounts, one of 1802 by Gay-Lussac (D) and one of 1852 by Arago (R).
+16. **Not done by the S6c agent.** No page image was read beyond the six items of mark 1; the other quotes are as the agents marked them (IMG or OCR). The leaf 291 of the 1805 volume (p. 271, "Read October 21, 1803.") was downloaded and not re-read. No new search for Charles, for the third edition of Thomson (1807), for Dalton's letter of invitation to the Royal Institution, for the managers' minutes, for the Friends' register or for the civil record of Gay-Lussac. Git Bash refused every command, as in chapter 8; PowerShell and Python were used. No result depends on the failure.
+
+
+## Rows from the essays report (prefix L-E9)
+
+### L-E9-1
+- claim: Dalton's three essays were read at the Manchester Society on 2, 16 and 30 October 1801.
+- class: date
+- source: Dalton, "Experimental Essays", Memoirs of the Literary and Philosophical Society of Manchester, vol. 5 part 2, p. 535 (first printing; title page of the part: MDCCCII).
+- type: D
+- quote: "READ Oct. 2, 16 AND 30, 1801."
+- translation: not needed (English).
+- edition opened: IA item `bim_eighteenth-century_memoirs-of-the-literary-_literary-and-philosophic_1785_5`, leaf 575, IMG.
+- note: the page does not say which essay was read on which day; law XIV of the Society (leaf 4, p. v) limits one paper to two evenings "without the consent of the Society"; the page does not say whether consent was given.
+### L-E9-2
+- claim: Dalton's paper on the heat and cold of condensed and rarefied air was read on 27 June 1800.
+- class: date
+- source: same volume, p. 515.
+- type: D
+- quote: "READ JUNE 27, 1800."
+- translation: not needed.
+- edition opened: same item, leaf 552 (p. 515 = leaf 552 by the +37 rule of 0.1), IMG.
+- note: the rule leaf = page + 37 was tested on p. 525 = leaf 562; the leaf of p. 515 is derived, not seen separately.
+### L-E9-3
+- claim: Gay-Lussac read his memoir on the expansion of gases and vapours at the Institut national on 11 pluviôse an 10 (31 January 1802, agent's conversion).
+- class: date
+- source: Gay-Lussac, "Recherches sur la dilatation des gaz et des vapeurs", Annales de chimie, t. 43, p. 137.
+- type: D
+- quote: "lues à l'Institut national, le 11 pluviôse an 10,"
+- translation: "read at the National Institute, on 11 pluviôse year 10," (agent).
+- edition opened: `https://academicweb.nd.edu/~powers/ame.20231/gaylussac1802.pdf`, PDF page 0, IMG.
+- note: month of printing not on pages 137 to 175.
+### L-E9-4
+- claim: Dalton says that the first of his principles (no mutual repulsion between unlike gases) was the last one to be found, after all the facts.
+- class: quote
+- source: Dalton 1801, p. 536.
+- type: D (statement of the author about his own earlier work; one source)
+- quote: "the first law, which is as a mirror in which all the experiments are best viewed, was *last* detected, and after all the particular facts had been previously ascertained."
+- translation: not needed.
+- edition opened: IA item above, leaf 576, IMG.
+- note: no second document in what I read.
+### L-E9-5
+- claim: Gay-Lussac states that he is the pupil of Berthollet, owes him the means for the work, and was guided by his advice and that of Laplace.
+- class: tie
+- source: Gay-Lussac 1802, p. 140.
+- type: D (author's statement in a printed paper)
+- quote: "le cit. Berthollet, dont j'ai l'honneur d'être l'élève. Je lui dois les moyens nécessaires à l'exécution de ce travail, dans lequel j'ai souvent été dirigé par ses conseils, et ceux du cit. Laplace:"
+- translation: see 3.9 (agent).
+- edition opened: ND PDF, spread 2, IMG.
+- note: Berthollet a witness of the ether experiment (p. 173).
+### L-E9-6
+- claim: Gay-Lussac credits Charles with the observation of equal expansion of gases about 15 years earlier, unpublished, learned "by chance", and rejects Charles's results for the soluble gases.
+- class: tie (judgement in print and report of a communication in person)
+- source: Gay-Lussac 1802, pp. 157 to 158.
+- type: D
+- quote: "le cit. Charles avait remarqué depuis 15 ans la même propriété dans ces gaz; mais n'ayant jamais publié ses résultats, c'est par le plus grand hasard que je les ai connus."
+- translation: see 3.9 (agent).
+- edition opened: ND PDF, IMG.
+- note: "ayant eu la complaisance de me faire voir son appareil" (p. 158): one act of Charles seen by Gay-Lussac; no date, no place.
+### L-E9-7
+- claim: Gay-Lussac judges the experiments of Guyton and Duvernois to be altered by water left in the balloon.
+- class: content of a paper (judgement in print)
+- source: Gay-Lussac 1802, p. 154.
+- type: D
+- quote: "Je soupçonne donc que leur ballon n'aura pas été séché convenablement, et qu'il s'y sera glissé un peu d'eau en y introduisant les gaz."
+- translation: "I therefore suspect that their balloon will not have been dried properly, and that a little water will have slipped in when the gases were introduced." (agent).
+- edition opened: ND PDF, IMG.
+- note: no answer by Guyton or Duvernois in the pages read.
+### L-E9-8
+- claim: Dalton states in 1808 that Gay-Lussac's experiments on the expansion of elastic fluids "immediately succeeded" his own and that both show the sameness for all permanently elastic fluids.
+- class: cross-over
+- source: Dalton, New System, Part I (1808), p. 9 (running head read as 9 in the OCR).
+- type: D (author's statement, 1808, about the order of the two works); R for the order in time
+- quote: "Since the publication of my experiments on the expansion of elastic fluids by heat, and those of Gay Lussac, immediately succeeding them, both demonstrating the perfect sameness in all permanently elastic fluids in this respect;"
+- translation: not needed.
+- edition opened: IA item `b33286206_0001`, djvu text, OCR.
+- note: the page image was not opened; the printing year 1808 is from the OCR ("MAY, 1808").
+### L-E9-9
+- claim: Dalton gives up in 1808 the conjecture that air expands as the cube of the temperature from absolute privation.
+- class: quote
+- source: New System, Part I, p. 12 (OCR running head "1?").
+- type: D
+- quote: "I had formerly conjectured that air expands as the cube of the temperature from absolute privation, as hinted in the essay above-mentioned; but I am now obliged to abandon that conjecture,"
+- translation: not needed.
+- edition opened: IA item `b33286206_0001`, OCR.
+- note: "the essay above-mentioned" is the 1801 Essay IV (p. 537 and p. 601).
+### L-E9-10
+- claim: Dalton takes the volume 1000 at 32° to be 1376 at 212° "according to Gay Lussac's and my own experiments".
+- class: cross-over
+- source: New System, Part I, p. 19.
+- type: D
+- quote: "The volume at 32° istaken 1000, and at 212°, 1376 according to Gay Lussac's and my own experiments."
+- translation: not needed.
+- edition opened: IA item `b33286206_0001`, OCR (the OCR has "istaken").
+- note: Gay-Lussac 1802: 137,50 on 100, i.e. 1375 on 1000 (script: difference 1 part, 0.073%).
+### L-E9-11
+- claim: Dalton explains the heat and cold of condensed and rarefied air by a change of the capacity of air for heat (Lambert's theory as adopted by Saussure and Pictet).
+- class: content of a paper
+- source: Dalton 1800, p. 526.
+- type: D
+- quote: "the *denser* air is, the *less* is its capacity for heat" (and "I think there is little doubt of it").
+- translation: not needed.
+- edition opened: IA item, leaf 563, IMG.
+- note: Lambert is named only through Saussure and Pictet; no title.
+### L-E9-12
+- claim: Dalton says that the gases of his table, apart from air, were not freed from aqueous vapour.
+- class: content of a paper
+- source: Dalton 1801, p. 600.
+- type: D
+- quote: "not freed from aqueous vapour, which was the situation of all my factitious gases" (the words as read in Part 1 of this report; full sentence on p. 600).
+- translation: not needed.
+- edition opened: IA item, IMG.
+- note: contrast with Gay-Lussac 1802 pp. 163 to 164 and 169 (drying), 3.7.
+### L-E9-13
+- claim: The printed volume of the Manchester Memoirs that holds Dalton's two papers is dated 1802 on the title page of part II.
+- class: date
+- source: Memoirs of the Literary and Philosophical Society of Manchester, vol. 5 part 2, title page.
+- type: D
+- quote: "MDCCCII"
+- translation: 1802.
+- edition opened: leaf 344, IMG.
+- note: BHL's year 1798 is the year of part I.
+
+## Rows from the vapours report (prefix L-P9; bullet lines, section 8.7)
+
+- L-P9-1: "the force of vapour in the atmosphere is the very same as in vacuo, when they are both at their utmost for any given temperature" (1805 pp. 252 to 253, IMG); [rule A as measured by the dew point, rule B as hypothesis].
+- L-P9-2: "equal to 30, 15, 10, 7 1/2, 6 and 5 inches of mercury respectively" (1802 p. 580, IMG); table values 30, 15.15, 10.41, 7.81, 6.37, 5.44 (REC).
+- L-P9-3: "the general law of evaporation continues the same below the point of congelation as above it" (1802 p. 593, IMG).
+- L-P9-4: "it was, I think, unfortunate that he attached so much importance to and confidence in his hygrometer; and that he adopted the theory of chymical solution of water in air, contrary to the facts he discovered" (1802 p. 594, IMG).
+- L-P9-5: "the different atmospheres not gravitating one upon another" (1805 p. 246, IMG); "their densities at different heights must be regulated by their specific gravities" (p. 258).
+- L-P9-6: "but with no intermediate quantity" (1805 p. 250, IMG: oxygen with one portion of nitrous gas or twice that portion); 36 and 72 per 100 of air.
+- L-P9-7: "at the height of Mount Blanc (nearly three English miles) the ratio of oxygenous gas to azotic ... would be nearly as 20 to 80" (1805 p. 258, IMG); REC 19.4 to 19.6 (assumed scale height).
+- L-P9-8: "a lighter elastic fluid cannot rest upon a heavier, as is the case with liquids" (diffusion pp. 260 to 261, OCR).
+- L-P9-9: "The facts stated above, taken altogether, appear to me to form as decisive evidence for that theory of elastic fluids which I maintain" (diffusion p. 270, OCR).
+- L-P9-10: "it will absorb its bulk of the gas, or otherwise a part of it equal to some one of the following fractions, namely 1/8, 1/27, 1/64, 1/125, &c. these being the cubes of the reciprocals of the natural numbers 1, 2, 3, &c." (absorption p. 271, IMG for the figures).
+- L-P9-11: "the water will absorb portions of each gas the same as if they were presented to it separately in their proper density" (p. 273, OCR); 1.234 + .778 = 2.012 (IMG, REC).
+- L-P9-12: "According to Mr. William Henry's experiments, water does not imbibe quite its bulk of nitrous oxide; in one or two instances with me it has come very near it" (p. 272 footnote, IMG).
+- L-P9-13: "This was discovered by Mr. Wm. Henry, before either he or I had formed any theory on the subject" (p. 280, IMG); "This fact was the result of my own enquiry" (p. 281, OCR).
+- L-P9-14: "the circumstance depends upon the weight and number of the ultimate particles of the several gases: those whose particles are lightest and single being least absorbable" (p. 286, OCR) with the footnote "Subsequent experiments render this conjecture less probable" (OCR) and the table of p. 287 (IMG).
+- L-P9-15: "that, under equal circumstances of temperature, water takes up, in all cases, the same volume of condensed gas as of gas under ordinary pressure" (Henry pp. 41 to 42, OCR).
+- L-P9-16: "the theory which Mr. Dalton has suggested to me on this subject, and which appears to be confirmed by my experiments, is, that the absorption of gases by water is purely a mechanical effect, and that its amount is exactly proportional to the density of the gas, considered abstractedly from any other gas with which it may accidentally be mixed" (Henry p. 274, IMG).
+- L-P9-17: "my friend Mr. Dalton suggested, that they probably depended on the variable amount of the residues" (Henry p. 33, OCR).
+- L-P9-18: "about 1/14 of the whole bulk absorbable at 55 degrees, is the diminution of the quantity of absorption produced by each elevation of 10 degrees of temperature" (Henry p. 36, IMG); Dalton p. 282: "I have tried the experiments in a considerable variety of temperature without perceiving any deviation from the principle" (OCR).
+- L-P9-19: "we have been enabled to bring the results of our experiments to a near agreement; as the quantities he has given in his appendix to that paper nearly accord with those I have stated in the second article" (Dalton p. 279, IMG).
+
+## Rows from the table report (prefix L-T9)
+
+### L-T9-1
+- claim: Dalton's paper "On the Absorption of Gases by Water and other Liquids" was read to the Manchester Society on 21 October 1803.
+- class: date
+- source: John Dalton, Memoirs of the Literary and Philosophical Society of Manchester, second series, vol. 1 (Manchester: for R. Bickerstaff, London, by S. Russell, 1805), p. 271; first printing.
+- type: D
+- quote: "Read October 21, 1803."
+- edition opened: https://archive.org/download/memoirsofliterar01lite/page/leaf291_w1300.jpg, leaf 291, IMG
+- note: the weekday is not printed; 21 Oct. 1803 was a Friday (Python `datetime`, recompute_part3.py).
+### L-T9-2
+- claim: Dalton prints a "Table of the relative weights of the ultimate particles of gaseous and other bodies" of 21 entries, hydrogen 1 to olefiant gas 5.3, at p. 287 of the volume of 1805, with no derivation.
+- class: content of a paper
+- source: as L-T9-1, p. 287 (leaf 313); first printing.
+- type: D
+- quote: "of the relative weights of the ultimate particles of gaseous and other bodies." (heading; the word TABLE in capitals above it)
+- edition opened: leaf 313, IMG
+- note: no "First", no date, no footnote on the page.
+### L-T9-3
+- claim: Dalton says the principle of the enquiry into the relative weights of the ultimate particles cannot be given in this paper, and that the enquiry is, as far as he knows, entirely new.
+- class: quote
+- source: as L-T9-1, p. 286 (leaf 312); first printing.
+- type: D
+- quote: "An enquiry into the relative weights of the ultimate particles of bodies is a subject, as far as I know, entirely new : I have lately been prosecuting this enquiry with remarkable success. The principle cannot be entered upon in this paper ; but I shall just subjoin the results, as far as they appear to be ascertained by my experiments."
+- edition opened: leaf 312, IMG
+- note: the footnote on the same page ("Subsequent experience renders this conjecture less probable.") belongs to the sentence "I am nearly persuaded that the circumstance depends upon the weight and number of the ultimate particles of the several gases"; the footnote does not mention the table.
+### L-T9-4
+- claim: Dalton credits Henry with the law that the quantity of gas absorbed is as the pressure, and states "reciprocal communications" with Henry after Henry's paper of 1803.
+- class: tie
+- source: as L-T9-1, pp. 279 and 280; first printing.
+- type: D
+- quote: "By the reciprocal communications since, we have been enabled to bring the results of our Experiments to a near agreement" (p. 279); "This was dicovered by Mr. Wm. Henry, before either he or I had formed any theory on the subject." (p. 280)
+- edition opened: leaves 299, 300, IMG
+- note: acts of both men stated by Dalton only; class "tie by acts, one side seen"; Henry's side: task `vapours`.
+### L-T9-5
+- claim: A footnote on p. 286 says that later experience made less probable the conjecture that the absorption of a gas depends on the weight and number of its ultimate particles.
+- class: quote
+- source: as L-T9-1, p. 286; first printing.
+- type: D
+- quote: "Subsequent experience renders this conjecture less probable."
+- edition opened: leaf 312, IMG
+- note: this is the only sentence on pp. 271 to 287 that marks a change of the text after its writing; it names no date.
+
+### L-T9-6
+- claim: In Part I of A New System, Dalton defines the aim of the work as finding the relative weights of the ultimate particles, equal to "atoms", of simple and compound bodies, and the numbers of atoms in a compound particle.
+- class: content of a paper
+- source: John Dalton, A New System of Chemical Philosophy (Manchester: S. Russell for R. Bickerstaff, London, 1808), p. 213; first printing.
+- type: D
+- quote: "whereas from the relative weights in the mass, the relative weights of the ultimate particles or atoms of the bodies might have been inferred" ... "Now it is one great object of this work, to shew the importance and advantage of ascertaining the relative weights of the ultimate particles, both of simple and compound bodies"
+- edition opened: https://archive.org/download/b33286206_0001/page/leaf229_w1500.jpg, leaf 229, IMG
+- note: same words "ultimate particles" as 1805 p. 286 to 287; the equation "ultimate particles or atoms" is first in what I read here.
+### L-T9-7
+- claim: The first rule of combination: when only one combination of two bodies can be obtained, it must be presumed binary, unless some cause appear to the contrary.
+- class: content of a paper
+- source: as L-T9-6, p. 214; first printing.
+- type: D
+- quote: "1st. When only one combination of two bodies can be obtained, it must be presumed to be a binary one, unless some cause appear to the contrary."
+- edition opened: leaf 230, IMG
+- note: seven rules on p. 214 (binary, ternary, quaternary; rule 5 and 6 on specific gravity).
+### L-T9-8
+- claim: The weights of water, ammonia, nitrous gas and others are derived by the rules and "expressed in atoms of hydrogen, each of which is denoted by unity".
+- class: content of a paper
+- source: as L-T9-6, p. 215; first printing.
+- type: D
+- quote: "That water is a binary compound of hydrogen and oxygen, and the relative weights of the two elementary atoms are as 1 : 7, nearly" ... "In all these cases the weights are expressed in atoms of hydrogen, each of which is denoted by unity."
+- edition opened: leaf 231, IMG
+- note: no data are printed on pp. 213 to 216 for 7; they are promised "in the sequel" (p. 216).
+### L-T9-9
+- claim: Plate IV prints the weights of 20 "chemical elements or ultimate particles" (hydrogen 1 ... mercury 167) and of 17 compound atoms (water 8 ... sugar 35).
+- class: content of a paper
+- source: as L-T9-6, p. 219 and Plate 4 (leaf 243); first printing.
+- type: D
+- quote: "PLATE IV. This plate contains the arbitrary marks or signs chosen to represent the several chemical elements or ultimate particles,"
+- edition opened: leaf 235 (p. 219) and leaf 243 (plate), IMG
+- note: recomputation: 17 of 17 compound weights equal the sum of the printed constituents.
+### L-T9-10
+- claim: Dalton says it is not necessary to insist on the accuracy of the compounds, both in number and weight, and that soda and potash are, by Davy's discoveries, metallic oxides.
+- class: quote
+- source: as L-T9-6, p. 220; first printing.
+- type: D
+- quote: "nor is it necessary to insist upon the accuracy of all these compounds, both in number and weight; the principle will be entered into more particularly hereafter"; "according to Mr. Davy's very important discoveries, they are metallic oxides"; "(a copy of which essay he has just favoured me with)"
+- edition opened: leaf 236, IMG
+- note: tie by an act of Davy (a copy given): the date of the gift is not printed.
+### L-T9-11
+- claim: Dalton used the word "atom" in Part I before the chapter on synthesis: first in what I read on p. 49 and on p. 72.
+- class: content of a paper
+- source: as L-T9-6, p. 49, p. 72; first printing.
+- type: D
+- quote: "in consequence of which every atom of liquid possesses a larger sphere than before." (p. 49); "inversely as the weights of their atoms or molecules." (p. 72)
+- edition opened: leaf 65, leaf 88, IMG
+- note: the sense on p. 49 is a particle with an atmosphere of heat.
+
+### L-T9-12
+- claim: Dalton's notebook has a page headed "Observations on the ultimate particles of bodies & their combination" dated "Sepr. 6 - 1803", with five symbols.
+- class: date
+- source: Roscoe and Harden, A New View of the Origin of Dalton's Atomic Theory (London: Macmillan, 1896), Plate 3 facing p. 28, facsimile of notebook vol. i, p. 244; type H, with a facsimile of the document.
+- type: D (facsimile of a document of 1803)
+- quote: "Observations on the ultimate particles of Bodies, & their combination." and "Sepr. 6 - 1803" (read from the facsimile)
+- edition opened: https://archive.org/download/newviewoforigino00rosc/page/leaf53_w2000.jpg, leaf 53, IMG
+- note: 6 Sept. 1803 was a Tuesday (Python); the weekday is not on the page; the original is not seen (the claim that originals were destroyed in 1940 is untested).
+### L-T9-13
+- claim: Notebook p. 248 holds a table of 14 entries (hydrogen 1; oxygen 5.66; azot 4; carbon (charcoal) 4.5; water 6.66; ammonia 5; nitrous gas 9.66; nitrous oxide 13.66; nitric acid 15.32; sulphur 17; sulphureous acid 22.66; sulphuric acid 28.32; carbonic acid 15.8; oxide of carbone 10.2).
+- class: content of a paper
+- source: as L-T9-12, Plate 3 (lower picture) and R&H p. 28
+- type: D (facsimile) / H (print)
+- quote: "Ult. at. Hydrogen ... Oxygen 5.66 ... Azot 4 ... Water 6.66 ... Sulphuric acid 28.32 ..." (R&H p. 28)
+- edition opened: leaf 53 IMG (some numbers under ink spots; read with R&H)
+- note: sums by the composition that fits: 7 of 9 exact; carbonic acid 15.82 and oxide of carbone 10.16 against 15.8 and 10.2 (rounding).
+### L-T9-14
+- claim: On 22 Dec. 1803 Dalton compared his "theory" for the oxides of nitrogen with "Davy's expts".
+- class: content of a paper
+- source: R&H p. 43 to 44 (notebook i. 262, 22nd December 1803)
+- type: D (transcription as printed by R&H)
+- quote: "Proportions of compounds according to theory: ... Nitrous oxide 62 38 Nitrous gas 42.1 57.9 Nitric acid 26.7 73.3 ... Davy's EXPTS. Nitrous oxide 63.3 36.7 Nitrous gas 44.05 55.95 Nitric acid 29.5 70.5"
+- edition opened: OCR of `newviewoforigino00rosc` only
+- note: Davy 1800 table (leaf 593, IMG) has the same six numbers; nitrous oxide 62 / 38 is not the sum of N 4 and O 5.5 (59.26 / 40.74): FLAG.
+### L-T9-15
+- claim: In the lecture of 27 Jan. 1810 Dalton says the idea of the difference of size of the particles occurred to him in 1805.
+- class: quote
+- source: R&H pp. 13 to 18 (lecture notes of 1810, "Lecture 17. — Chemical Elements")
+- type: D (1810 notes as R&H print them)
+- quote: "This idea occurred to me in 1805."
+- edition opened: OCR only
+- note: R&H p. 25 call 1805 "a clerical error for 1803" (class H, their reasoning: the communication to Thomson in 1804 and the table of 1803).
+### L-T9-16
+- claim: Roscoe and Harden state that the atomic theory arose from Dalton's physical study of gases and that the law of multiple proportions followed from it.
+- class: quote
+- source: R&H, pp. viii to ix and p. 50
+- type: H
+- quote: "It was the theory of the existence of atoms of different weights which led Dalton to the discovery of the facts of combination in multiple proportions."
+- edition opened: OCR only
+- note: the table of 1803 has no hydrocarbon entry (R&H p. 29, REC).
+### L-T9-17
+- claim: R&H say that the carburetted hydrogen from stagnant water in the printed table of 1805 shows that the paper was brought up to date before printing.
+- class: date
+- source: R&H p. 29 and p. 31
+- type: H
+- quote: "the mention of carburetted hydrogen, derived from stagnant water, in the paper read 1803, but published in 1805, the experiments having been performed in 1804, proves that the statements contained in the paper published in the above year were brought up to date by their author"
+- edition opened: leaves 55 and 59 (contact sheet, low resolution; the words are from the OCR)
+- note: first notebook experiments on this gas: "6th August 1804" (R&H p. 29, REC).
+### L-T9-18
+- claim: Thomson says that on 26 Aug. 1804 he spent a day or two at Manchester with Dalton and wrote down Dalton's account, with a table (oxygen 6.5, hydrogen 1, carbon 5, azote 5).
+- class: date
+- source: Thomas Thomson, The History of Chemistry (London: Colburn and Bentley, 1830-31), vol. 2, pp. 289 to 290
+- type: R (1830; quotes a journal of 1804, lost)
+- quote: "In the year 1804, on the 26th of August, I spent a day or two at Manchester, and was much with Mr. Dalton. At that time he explained to me his notions respecting the composition of bodies. I wrote down at the time the opinions which he offered, and the following account is taken literally from my journal of that date"
+- edition opened: https://archive.org/download/historyofchemist02thomuoft/page/leaf299_w1800.jpg, leaves 299 and 300, IMG
+- note: 26 Aug. 1804 was a Sunday (Python); 13 of 13 sums equal.
+### L-T9-19
+- claim: Thomson reports that Dalton told him the theory first came from olefiant gas and carburetted hydrogen.
+- class: quote
+- source: Thomson, History of Chemistry, vol. 2, p. 291
+- type: R
+- quote: "Mr. Dalton informed me that the atomic theory first occurred to him during his investigations of olefiant gas and carburetted hydrogen gases, at that time imperfectly understood"
+- edition opened: leaf 301, OCR (page not studied as image beyond the opening lines)
+- note: the sentence stands after the journal quotation, in Thomson's own voice of 1830; the table of 6 Sept. 1803 has neither gas.
+### L-T9-20
+- claim: Thomson printed a short sketch of Dalton's hypothesis "with Mr Dalton's permission".
+- class: tie
+- source: Thomson, A System of Chemistry, 4th ed. (Edinburgh: Bell & Bradfute, 1810), vol. 3, p. 441; the sentence is also given as of the 3rd ed. 1807, vol. 3, pp. 424 to 429 and 451 to 452 by the Alembic Club reprint (1911)
+- type: D (Thomson's own print) for 1810; SEC for 1807
+- quote: "I have ventured, with Mr Dalton's permission, to enrich this Work with a short sketch of it"
+- edition opened: https://archive.org/download/systemofchemistr03thomuoft/page/leaf455_w1600.jpg, leaf 455, IMG
+- note: the scan of the 3rd ed. was not found; the footnote of 1807 on "a few minutes' conversation, and ... a short written memorandum" is in the reprint, not in the 4th ed. (OCR).
+### L-T9-21
+- claim: Wollaston, read 28 Jan. 1808, names Dalton's theory "as explained and illustrated by Dr. Thomson" and cites the 3rd ed., vol. III, p. 425.
+- class: tie
+- source: Phil. Trans. 98 (1808), "V. On Super-acid and Sub-acid Salts", p. 96 and footnote
+- type: D
+- quote: "since the publication of Mr. Dalton's theory of chemical combination, as explained and illustrated by Dr. Thomson,* the inquiry which I had designed appears to be superfluous" with the footnote "* Thomson's Chemistry, 3d Edition, Vol. III. p. 425."
+- edition opened: OCR of `s3id13528460` only
+- note: Wollaston's paper follows Thomson's of 14 Jan. 1808 in the same volume ("the paper which has just been read").
+### L-T9-22
+- claim: Thomson's paper on oxalic acid, read 14 Jan. 1808, prints the weights oxygen 6, azote 5, carbon 4.5, hydrogen 1 and says the theory "belongs to Mr. Dalton".
+- class: content of a paper
+- source: Phil. Trans. 98 (1808), "IV. On Oxalic Acid", pp. 85 to 88
+- type: D
+- quote: "This curious theory, which promises to throw an unexpected light on the obscurest parts of chemistry, belongs to Mr. Dalton. I have elsewhere illustrated it at considerable length." ("See System of Chemistry, III. 424, &c. 3d Edition.")
+- edition opened: OCR only
+- note: carbon 4.5 here and in the notebook of 1803; carbon 5 in Thomson's journal of 1804 and Plate IV of 1808.
+### L-T9-23
+- claim: Davy's Researches of 1800 print per cent by weight for the compounds of nitrogen: nitrous oxide 63.30 / 36.70; nitrous gas 44.05 / 55.95; nitric acid 29.50 / 70.50; ammoniac 80 / 20.
+- class: content of a paper
+- source: Humphry Davy, Researches, Chemical and Philosophical (London: Johnson, 1800), the table "No. II. Approximations to the Composition and Weight of the aëriform Combinations of Nitrogene", the leaf before p. (567)
+- type: D
+- quote: "100 grains are composed of ... Nitrous oxide ... 63.30 ... 36.70"
+- edition opened: https://archive.org/download/researcheschemic00davy/page/leaf593_w1600.jpg, leaf 593, IMG (low resolution)
+- note: the uncertainty stated by Davy for these numbers: not read.
+### L-T9-24
+- claim: Editions 1 (1802) and 2 (1804) of Thomson's System have no sketch of Dalton's atomic hypothesis in the volumes searched.
+- class: other (negative finding)
+- source: `b21299043_0001` to `_0003`, `b33088524_0004`; `b22040134_0001` to `_0003`; OCR search for "Dalton", "atom", "ventured", "permission"
+- type: D (the books)
+- quote: not applicable
+- edition opened: OCR only
+- note: vol. 4 of the 2nd ed. not read (HTTP 503).
+
+## Rows from the lives report (prefix L-V9)
+
+### L-V9-1
+- claim: Dalton was born on 5 Sept. 1766 at Eaglesfield, near Cockermouth.
+- class: date
+- source: W. C. Henry, *Memoirs of the Life and Scientific Researches of John Dalton*, London (Cavendish Society), 1854, p. 1; first printing.
+- type: H
+- quote: "John Dalton was born on the 5th of September, 1766, at the village of Eaglesfield, near Cockermouth, Cumberland."
+- translation: same (English).
+- edition opened: A memoirslifeands00henrgoog, OCR
+- note: the brief says "5 or 6"; WCH prints the 5th. Friends' register not opened. Row D1.
+
+### L-V9-2
+- claim: Dalton was elected to the Manchester Literary and Philosophical Society on 3 Oct. 1794 (a Friday), proposed by Thomas Henry, Percival and Robert Owen.
+- class: tie
+- source: H. E. Roscoe, *John Dalton and the Rise of Modern Chemistry*, London, 1895, p. 71, note; WCH p. 23 gives only "1794".
+- type: H
+- quote: "Dalton was elected a member of the Society on October 3rd, 1794, having been proposed by Dr. Thomas Henry, Dr. Percival, and Robert Owen, the veteran social reformer."
+- translation: same.
+- edition opened: A johndaltonriseof00roscuoft, OCR
+- note: minute-book not opened; Roscoe does not name his source. Rows D14, T5.
+
+### L-V9-3
+- claim: Dalton's paper on colour vision was read to the Society on 31 Oct. 1794 and printed in the *Memoirs* vol. 5, p. 28.
+- class: act
+- source: WCH pp. 24 to 25.
+- type: D (the paper, as quoted)
+- quote: "It appears therefore, almost beyond a doubt, that one of the humours of my eye, and of the eyes of my fellows, is a coloured medium, probably some modification of blue."
+- translation: same.
+- edition opened: A memoirslifeands00henrgoog, OCR
+- note: the reading day (31 Oct.) is the brief's; WCH p. 24 to 25 gives "Vol. V. p. 28"; the minute not opened. Row D15.
+
+### L-V9-4
+- claim: Dalton received about eight years of lessons from John Gough at Kendal and thanked him in 1793 and 1834.
+- class: tie
+- source: WCH pp. 9 to 11 (preface of 1793; preface of 1834).
+- type: D
+- quote: "if there be anything new and of importance to science contained in this work, it is owing, in great part, to my having had the advantage of his instruction and example in philosophical investigation."
+- translation: same.
+- edition opened: A memoirslifeands00henrgoog, OCR
+- note: "Gough dissuaded him from law and medicine" is not supported (L-V9-5). Row D8.
+
+### L-V9-5
+- claim: In April 1790 Thomas Greenup and Elihu Robinson, not Gough, answered Dalton's question about law or medicine.
+- class: act
+- source: WCH pp. 14 to 15.
+- type: D
+- quote: "As to the two professions of law and physic, if thou wishest to be at the head of one of those professions ... I think they are both totally out of the reach of a person in thy circumstances"
+- translation: same.
+- edition opened: A memoirslifeands00henrgoog, OCR
+- note: Robinson's reply: "thy talents were well adapted to thy present profession". Row D11.
+
+### L-V9-6
+- claim: Dalton gave lectures at the Royal Institution from 22 Dec. 1803 (a Thursday) to about 28 Jan. 1804, one hour each, to 100 to 300 hearers.
+- class: act
+- source: Dalton to his brother, "2nd month, 1st, 1804", in WCH pp. 47 to 49; RO pp. 163 to 166.
+- type: D
+- quote: "My first was on Thursday, December 22, which was introductory, being entirely written, giving an account of what was intended to be done, and natural philosophy in general."
+- translation: same.
+- edition opened: A memoirslifeands00henrgoog, OCR
+- note: who invited him and the fee: not found. Row D30.
+
+### L-V9-7
+- claim: Davy and Dalton met at the Royal Institution by 10 Jan. 1804 and criticised each other's reading of the first lecture.
+- class: tie
+- source: Dalton to John Rothwell, 10 Jan. 1804, WCH pp. 49 to 50; RO p. 166.
+- type: D
+- quote: "The evening before the lecture, Davy and I went into the theatre; he made me read the whole of it, and he went into the furthest corner; then he read it and I was the audience; we criticised upon each other's method."
+- translation: same.
+- edition opened: A memoirslifeands00henrgoog, OCR
+- note: row D31.
+
+### L-V9-8
+- claim: Thomson visited Dalton at Manchester on 26 Aug. 1804 and wrote down Dalton's notions at the time.
+- class: tie
+- source: T. Thomson, *The History of Chemistry*, vol. 2, London, 1831 (title page; "1830" in the IA record), pp. 289 to 290.
+- type: R
+- quote: "In the year 1804, on the 26th of August, I spent a day or two at Manchester, and was much with Mr. Dalton. At that time he explained to me his notions respecting the composition of bodies."
+- translation: same.
+- edition opened: A historyofchemist02thomuoft, OCR
+- note: 26 Aug. 1804 was a Sunday (flag); Thomson's journal not found. Row D33.
+
+### L-V9-9
+- claim: On 15 Nov. 1809 Davy wrote to Dalton that the managers accepted a second course of twenty lectures.
+- class: tie
+- source: WCH p. 96.
+- type: D
+- quote: "I shall be very glad to hear your new views of the atomic system. I think it likely that there is always a regular order of proportions in composition, but I doubt whether we have yet obtained any elements"
+- translation: same.
+- edition opened: A memoirslifeands00henrgoog, OCR
+- note: row D38.
+
+### L-V9-10
+- claim: Davy asked Dalton in 1810 to stand for the Royal Society; Dalton declined; Dalton gives no reason.
+- class: tie
+- source: Dalton, Addenda to an Essay on the phosphates and arseniates (1840), as printed in WCH p. 163; RO p. 174.
+- type: D (Dalton, 1840); the reasons are H
+- quote: "In 1810 I was solicited by Davy to offer myself as a candidate to the Royal Society, but I declined it. In 1822 some of my friends proposed me without my knowledge"
+- translation: same.
+- edition opened: A memoirslifeands00henrgoog, OCR
+- note: WCH guesses the fee; RO guesses the fee or Davy's opposition to the atoms. Row D42. The motive claim has no quote of Dalton: "quote not obtained" for the reason.
+
+### L-V9-11
+- claim: At Paris on 8, 14 and 15 July 1822 Dalton and Gay-Lussac met three times; Dalton was announced by Gay-Lussac as president.
+- class: tie
+- source: Dalton's journal, WCH pp. 164 to 166; RO pp. 178 to 180.
+- type: D
+- quote: "Monday, 8th July. Walked down to the arsenal; saw Gay-Lussac for half an hour ... was announced by Gay-Lussac (as president) as a corresponding member (English) present"
+- translation: same.
+- edition opened: A memoirslifeands00henrgoog and A johndaltonriseof00roscuoft, OCR (compared)
+- note: one party's journal. Row D46.
+
+### L-V9-12
+- claim: On 12 Feb. 1818 Davy invited Dalton to the polar expedition with 400l. or 500l. a year; Dalton declined.
+- class: tie
+- source: WCH pp. 161 to 163; RO pp. 176 to 178.
+- type: D
+- quote: "Probably 400l. or 500l. a-year will be allowed during the voyage." (Davy); "I must therefore decline the acceptance of the proposition." (Dalton)
+- translation: same.
+- edition opened: A memoirslifeands00henrgoog, OCR
+- note: row D47.
+
+### L-V9-13
+- claim: James and Benjamin Joule took lessons from Dalton from 1834 to 18 Apr. 1837 at 36 George Street, Manchester, in arithmetic and Euclid book 1.
+- class: tie
+- source: O. Reynolds, *Memoir of James Prescott Joule*, Manchester Lit. and Phil. Soc. Memoirs vol. 6, 1892, pp. 27 to 28.
+- type: H (from the diary of B. A. Joule)
+- quote: "In 1834 their father determined that they should study chemistry under Dalton, who received pupils in the buildings of this Society, 36, George Street"
+- translation: same.
+- edition opened: A cu31924012326009, OCR
+- note: Joule's own words not found. Reynolds does not infer that Joule took his method from Dalton. Rows J1 to J4.
+
+### L-V9-14
+- claim: The examination of Dalton's eyes after death found a pale yellow vitreous humour, not a blue medium.
+- class: act
+- source: WCH p. 25.
+- type: H (Ransome's examination, as reported)
+- quote: "The vitreous humour was of a pale yellow colour, and when used as a lens, it caused no modification of tint in red and green objects."
+- translation: same.
+- edition opened: A memoirslifeands00henrgoog, OCR
+- note: Ransome's own report not found. Row D55.
+
+### L-V9-15
+- claim: Dalton died on Saturday 27 July 1844.
+- class: date
+- source: RO p. 189.
+- type: H
+- quote: "on the 27th of July he was found dead in his bed"
+- translation: same.
+- edition opened: A johndaltonriseof00roscuoft, OCR
+- note: weekday by Python. Row D54.
+
+### L-V9-16
+- claim: Arago prints Gay-Lussac's birth as 6 Sept. 1778 at Saint-Léonard.
+- class: date
+- source: F. Arago, "Gay-Lussac", *Oeuvres complètes, Notices biographiques* t. 3, Paris, 1855, p. 2; read 1852.
+- type: R
+- quote: "naquit le 6 septembre 1778, à Saint-Léonard, petite ville de l'ancien Limousin"
+- translation: "was born on 6 September 1778 at Saint-Léonard, a small town of the old Limousin" (agent).
+- edition opened: A oeuvresdefranois03arag, leaf 10, IMG
+- note: the usual date is 6 Dec. 1778 (fr.wikipedia, SEC); the civil register not opened. Row G1.
+
+### L-V9-17
+- claim: Berthollet asked for an Ecole polytechnique pupil in 1800 and chose Gay-Lussac; Berthollet's words are Arago's report.
+- class: tie
+- source: Arago, p. 7.
+- type: R
+- quote: "Jeune homme, votre destinée est de faire des découvertes, vous serez désormais mon commensal; ... je veux être votre père en matière de science."
+- translation: "Young man, your destiny is to make discoveries; you will be my table companion from now on; ... I want to be your father in matters of science." (agent)
+- edition opened: A oeuvresdefranois03arag, OCR
+- note: no document of 1800; 52 years later. Row G5.
+
+### L-V9-18
+- claim: On 16 Sept. 1804 Gay-Lussac rose alone to 7,016 m; the air he analysed was taken at 6,636 m and was the same as air at the ground.
+- class: act
+- source: Arago, pp. 10 to 16 (the figure 6,636 m: p. 13).
+- type: R (quoting Gay-Lussac's report; the report itself not opened)
+- quote: "Cette ascension eut lieu le 16 septembre 1804, à neuf heures quarante minutes du matin. Cette fois, Gay-Lussac s'éleva jusqu'à la hauteur de 7,016 mètres au-dessus de la mer"
+- translation: "This ascent took place on 16 September 1804 at 9:40 a.m. This time Gay-Lussac rose to a height of 7,016 metres above the sea." (agent)
+- edition opened: A oeuvresdefranois03arag, OCR (p. 9 for 24 Aug. read as IMG)
+- note: the 7,016 m and 6,636 m need the *Annales de chimie* 52 text. Row G9.
+
+### L-V9-19
+- claim: Humboldt, after criticism by Gay-Lussac, became his friend and ascribed to Gay-Lussac the finding that 100 parts of oxygen need 200 parts of hydrogen.
+- class: tie
+- source: Arago, pp. 17 to 20 (Humboldt's note quoted).
+- type: R
+- quote: "le fait de la saturation complète est dû à la sagacité seule de Gay-Lussac"
+- translation: "the fact of complete saturation is due to the sagacity of Gay-Lussac alone" (agent)
+- edition opened: A oeuvresdefranois03arag, OCR
+- note: memoir read 1 pluviôse an XIII = Mon. 21 Jan. 1805. Row G10.
+
+### L-V9-20
+- claim: Gay-Lussac wrote in 1802 that Charles had noticed the equal expansion of the gases 15 years earlier, did not publish it, and showed Gay-Lussac his apparatus.
+- class: quote
+- source: Gay-Lussac, *Annales de chimie*, 1802, p. 157 (volume number not read on the leaf; usual t. 43, SEC); a scan at academicweb.nd.edu/~powers/ame.20231/gaylussac1802.pdf, PDF page 10.
+- type: D
+- quote: "le cit. Charles avait remarqué depuis 15 ans la même propriété dans ces gaz; mais n'ayant jamais publié ses résultats, c'est par le plus grand hasard que je les ai connus."
+- translation: "Citizen Charles had noticed the same property in these gases 15 years earlier; but as he never published his results, it is by the greatest chance that I learned them." (agent)
+- edition opened: the PDF, page image read: IMG
+- note: the year 1787 is the agent's count back from 1802, not printed. Row C5.
+
+### L-V9-21
+- claim: On 20 Dec. 1813 Gay-Lussac wrote in a footnote that Davy had announced the detonating iodine salt before him.
+- class: tie
+- source: Gay-Lussac, "Note sur la combinaison de l'iode avec l'oxygène", read at the Institut "le 2'à décembre 1813" (OCR damage: 20 read from other extracts), footnote (1) on p. 73 of the *Journal des mines* vol. 35 n° 205, 1814 (the printed reprint; PDF annales.mines-paristech.fr/articles/1814-1/30-40.pdf opened as OCR text).
+- type: D (printed reprint of 1814)
+- quote: "J'étais parvenu de mon côté à la connaissance de ce sel détonant de l'iode; mais M. Davy l'a annoncé avant moi."
+- translation: "I had reached on my side the knowledge of this detonating salt of iodine; but Mr. Davy announced it before me." (agent)
+- edition opened: PDF text (OCR); the page image not read
+- note: row G20. The day digits of the reading date are damaged in the OCR: image check needed. The main text on the same page says "J'ai formé, comme l'a fait M. Davy, un sel détonant".
+
+### L-V9-22
+- claim: Davy wrote from Paris on 11 Dec. 1813; his letter was read at the Institut on 13 Dec. 1813 and named Gay-Lussac.
+- class: tie
+- source: Davy to Cuvier, "Paris, 11 décembre 1813" (OCR "I L décembre 18 3"), *Journal des mines* vol. 35 n° 205, 1814, pp. 67 to 72, with the footnote "lue à la séance de la première classe de l'Institut, du 13 décembre 1813".
+- type: D (printed reprint of 1814)
+- quote: "il est probable qu'une partie de mes conclusions auront été également trouvées par eux, et principalement par M. Gay-Lussac, dont la sagacité et l'habileté doivent nous faire espérer une histoire complète de cette substance"
+- translation: "it is probable that a part of my conclusions will have been found equally by them, and mainly by Mr. Gay-Lussac, whose sagacity and skill must make us hope for a complete history of this substance" (agent)
+- edition opened: PDF text (OCR); the page image not read
+- note: row G20. The "11" of the letter date is damaged in the OCR (read from other extracts).
+
+### L-V9-23
+- claim: In 1852 Arago wrote that Gay-Lussac did not know Dalton's work on the expansion of air and placed Dalton at Dumfries.
+- class: quote (judgement in print)
+- source: Arago, pp. 30 to 31.
+- type: R
+- quote: "Mais Gay-Lussac ne connaissait pas les travaux de l'illustre physicien anglais, car il n'en fait aucune mention dans l'historique très-développé et très-instructif des expériences faites par des physiciens qui l'avaient précédé."
+- translation: "But Gay-Lussac did not know the work of the illustrious English physicist, for he makes no mention of it in the very full and instructive history of the experiments of the physicists who had preceded him." (agent)
+- edition opened: A oeuvresdefranois03arag, OCR
+- note: Dalton lived at Manchester from 1793, not Dumfries (error); the inference "did not know" is Arago's, from an absence. Row G15.
+
+### L-V9-24
+- claim: In Oct. 1810 William Henry dedicated the sixth edition of his *Elements of Experimental Chemistry* to Dalton "by his friend the author".
+- class: tie
+- source: W. Henry, *The Elements of Experimental Chemistry*, 6th ed., vol. 1, London, 1810, dedication.
+- type: D
+- quote: "AS A TESTIMONY OF RESPECT FOR THE ZEAL, DISINTERESTEDNESS, AND SUCCESS, WITH WHICH HE HAS DEVOTED HIMSELF TO THE ADVANCEMENT OF CHEMICAL PHILOSOPHY, THIS WORK IS INSCRIBED, BY HIS FRIEND THE AUTHOR."
+- translation: same.
+- edition opened: A b21299444, OCR
+- note: Dalton's reply not found. Row H10.
+
+### L-V9-25
+- claim: The same edition calls Dalton's atoms "an hypothesis ... developed with great ingenuity" (vol. 1, pp. 81 to 83).
+- class: quote (judgement in print and use of work)
+- source: Henry 1810, vol. 1, pp. 81 to 83 (p. 81 inferred from the head "82" after the footnote).
+- type: D
+- quote: "this doctrine, it must be confessed, cannot at present be regarded in any other light than that of an hypothesis. But it is an hypothesis which has been developed with great ingenuity and patience of investigation"
+- translation: same.
+- edition opened: A b21299444, OCR
+- note: the 1801 *Epitome* has no "Dalton" (0 hits). Row H11.
+
+### L-V9-26
+- claim: William Henry received the Copley Medal in 1808 and was elected FRS in 1809.
+- class: date
+- source: en.wikipedia "Copley Medal" and "William Henry (chemist)"; NPG sitter page.
+- type: not a document (SEC)
+- quote: quote not obtained (the Royal Society's catalogue is closed).
+- translation: —
+- edition opened: SEC
+- note: the brief's "Copley 1824" is not supported. Row H7.
+
+### L-V9-27
+- claim: Thomas Henry translated Lavoisier's essays (vol. 1, London, Johnson, 1776), dedication dated Manchester 1 Feb. 1776.
+- class: tie
+- source: *Essays physical and chemical by M. Lavoisier ... translated ... by Thomas Henry, F.R.S.*, title page and dedication.
+- type: D
+- quote: "TRANSLATED FROM THE FRENCH, WITH NOTES, AND AN APPENDIX, By THOMAS HENRY, F.R.S."
+- translation: same.
+- edition opened: A essaysphysicalch00lavo, OCR
+- note: row T2.
+
+### L-V9-28
+- claim: Charles and N.-L. Robert flew from the Tuileries on 1 Dec. 1783 (a Monday).
+- class: act
+- source: Arago p. 8 (R, 1852); Library of Congress print LCCN 2002721982 (D, 1783; caption and title read from the item page, image not opened).
+- type: R; D
+- quote: "De son voyage, exécuté le 1er décembre 1783, en compagnie de l'artiste Robert"
+- translation: "From his voyage, made on 1 December 1783, with the artist Robert" (agent)
+- edition opened: A oeuvresdefranois03arag, OCR; loc.gov item page: SEC
+- note: Robert is Nicolas-Louis (WP) or Marie-Noël (LoC): competing. Row C3.
+
+### L-V9-29
+- claim: Gay-Lussac was elected to the Institut in 1806 in place of Brisson.
+- class: date
+- source: Arago p. 29 (no day); fr.wikipedia gives 8 Dec. 1806 (a Monday).
+- type: R; SEC
+- quote: "Ce ne fut pas sans peine que Gay-Lussac, qui ne possédait, lui, que quelques instruments de recherche, parvint à surmonter de tels préjugés."
+- translation: "It was not without difficulty that Gay-Lussac, who possessed only a few instruments of research, managed to overcome such prejudices." (agent)
+- edition opened: A oeuvresdefranois03arag, OCR; fr.wikipedia: SEC
+- note: the Procès-verbal not opened. Row G12.
+
+### L-V9-30
+- claim: In autumn 1809 Dalton and Berthollet exchanged books: Dalton's *New System* Part I for the Arcueil *Mémoires*.
+- class: tie
+- source: Dalton to Jonathan Dalton, "12 mo., 11th, 1809" (Mon. 11 Dec.), RO pp. 157 to 158; WCH p. 64.
+- type: D
+- quote: "About two months ago I received a very handsome present from Berthollet, sent me in return for mine sent him."
+- translation: same.
+- edition opened: A johndaltonriseof00roscuoft, OCR
+- note: date of Dalton's sending: not given. Row D37.
+
+### L-V9-31
+- claim: Arago, in 1852, named Gay-Lussac, Dalton, Davy and Berzelius as the men of his priority debates.
+- class: quote (judgement in print)
+- source: Arago, pp. 58 to 59.
+- type: R
+- quote: "Cette polémique scientifique a particulièrement eu lieu entre Gay-Lussac, Dalton, Davy, Berzélius, etc."
+- translation: "This scientific polemic took place particularly between Gay-Lussac, Dalton, Davy, Berzelius, etc." (agent)
+- edition opened: A oeuvresdefranois03arag, OCR
+- note: page numbers 58 and 59 read from the heads. Row G25b.
+
+## Tie events (lives report, Part E)
+
+Each event: date, place, act; class; source (life-sheet row); type; quote status; competing accounts. The quotes are in the rows named.
+
+| # | Pair | Date, place | Act and class | Source row | Type | Quote status | Competing accounts |
+|---|---|---|---|---|---|---|---|
+| E1 | Dalton and Davy | 10 Jan. 1804, Royal Institution, London | **Tie**: Davy advises Dalton on the first lecture; they rehearse in the theatre, each as audience for the other | D31 | D (Dalton's letter) | OCR | who invited Dalton: not found |
+| E2 | Dalton and Davy | 15 Nov. 1809, London to Manchester | **Tie**: Dalton proposes a second course; Davy answers for the managers; Davy writes on the atomic system | D38 | D | OCR | the fee not found |
+| E3 | Dalton and Davy | 1810 | **Tie**: Davy solicits, Dalton declines (his words 1840) | D42 | D | OCR | reasons only conjecture (fee; Davy's opposition): WCH against RO |
+| E4 | Dalton and Davy | 12 Feb. 1818 | **Tie**: invitation and refusal of the polar expedition; a stake of 400l. to 500l. a year | D47 | D | OCR | none |
+| E5 | Dalton and Davy | 1826 | **Judgement in print** with a prize (Royal Medal; Davy president); text in task `table` | D48 | D | OCR | none |
+| E6 | Dalton and Thomson | 26 Aug. 1804, Manchester | **Tie** (visit; Thomson writes down Dalton's notions) | D33 | R (1830 to 1831 from a journal of 1804) | OCR | Sunday flag |
+| E7 | Dalton and Thomson | 13 Nov. 1809 | **Tie** (letter) | D36 | D | OCR | — |
+| E8 | Dalton and Thomson | 1813 to 1822 | **Tie by print** (Dalton's papers in Thomson's *Annals*) | Th7 | D (list) | OCR | Berzelius's attack: chapter 12, one line |
+| E9 | Dalton and Henry (William) | 1810 | **Tie in print**: Henry's dedication "by his friend the author", and **judgement in print and use of work** (the atoms, p. 81 to 83); Dalton's answer: not found | H10, H11, H12 | D | OCR | the "1801 Elements" of the brief is the 1801 *Epitome* (flag) |
+| E10 | Dalton and Henry (Thomas) | 3 Oct. 1794 | **Tie** (proposer of Dalton at the Society) | D14, T5 | H (RO) | OCR | minute-book not opened |
+| E11 | Dalton and W. C. Henry | 1854 | The biographer is the son of the friend; the father's papers | H14 | H | OCR | — |
+| E12 | Dalton and Berthollet | autumn 1809 | **Tie** (an exchange of books: Dalton's *New System* Part I for the Arcueil *Mémoires*; two acts) | D37 | D | OCR | date of Dalton's sending not given |
+| E13 | Dalton and Gay-Lussac | 8, 14, 15 July 1822, Paris | **Tie** (Dalton visits Gay-Lussac at the Arsenal; Gay-Lussac and Humboldt call; Dalton announced by Gay-Lussac as president) | D46 | D (Dalton's journal, one party) | OCR (WCH and RO compared) | the DNB statement "Gay-Lussac called on Dalton" is supported only for 14 July |
+| E14 | Dalton and Gay-Lussac | 1808 and 1810 | print: **chapter 10, one line** (Thomson to Dalton, 13 Nov. 1809, D36, is a letter that names the memoir) | D36 | D | OCR | — |
+| E15 | Dalton and Gay-Lussac | 1852 | **Judgement in print** (Arago): Gay-Lussac "ne connaissait pas" Dalton's work; Dalton "à Dumphries" (an error) | G15 | R | OCR | the texts themselves: task `essays` |
+| E16 | Dalton and Laplace, Berthollet, Biot, Thénard, Ampère, Humboldt | 7, 8, 14 July 1822 | **Tie** (dinner at Arcueil with Laplace, Berthollet, Biot, Fourier; Biot introduces him at the Institut; breakfast with Thénard; Ampère's apparatus; Humboldt calls) | D46 | D | OCR | — |
+| E17 | Dalton and Joule | 1834 to 1837; visits to 1840 | **Tie** (lessons, visits, tea; two parties act) | J1 to J3 | H (Reynolds; diary of B. A. Joule) | OCR | Reynolds will not say Joule took his method from Dalton (J4) |
+| E18 | Dalton and Gough | 1787 to 1790; 1793; 1834 | **Tie** (lessons; Gough's recommendation for the Manchester post; Dalton's thanks in print) | D8, D12 | D | OCR | "Gough dissuaded" not supported (D11) |
+| E19 | Dalton and Elihu Robinson | c. 1776 to 1790 | **Tie** (studies directed by Robinson; the reply of Apr. 1790) | D4, D11 | R, D | OCR | — |
+| E20 | Dalton and Peter Clare | — | **No tie found** (search: WCH and RO pages read; no document with two acts seen; not searched by name in the full OCR: see Not found) | — | — | NO | — |
+| E21 | Dalton and Percival | 1794 | **Tie** (proposer; Percival's daughters taught chemistry by Dalton, D22) | D14, D22 | H, D | OCR | — |
+| E22 | Dalton and Wollaston | 26 Dec. 1809 | **No tie found for the dinner**; Dalton's letter of 30 Oct. 1817 names Wollaston as the one other British corresponding member (a judgement of rank, not an act) | D39, D43 | D | OCR | the 2017 article is closed |
+| E23 | Dalton and William Allen | 28 Jan. 1804 | **Tie** (Dalton saw his successor Allen "fairly launched" at the Institution; Allen's first lecture on the Tuesday before the end) | D30 | D | OCR | — |
+| E24 | Dalton and Berzelius | 1818 | chapter 12: **no search** | — | — | — | — |
+| E25 | Dalton and Avogadro | — | chapter 10: no search (`EVIDENCE.md` line 81: "no contact") | — | — | — | — |
+| E26 | Gay-Lussac and Berthollet | 1800 on; 1805; 1807; 1822 | **Tie** (patronage: Berthollet asks for a pupil; a "congé" for the journey "par l'amitié et l'entremise de Berthollet"; the Society of Arcueil; the sword of 1822) | G5, G11, G13, G23 | R | OCR | no document of the time; Arago's words are of 1852 |
+| E27 | Gay-Lussac and Biot | 24 Aug. 1804 | **Tie** (joint ascent, joint report) | G8 | R | IMG (p. 9) | the report in the *Annales de chimie* not opened |
+| E28 | Gay-Lussac and Humboldt | 1805 to 1806 | **Tie** (criticism, friendship, joint memoir, travel) | G10, G11 | R | OCR | Humboldt's note via Arago |
+| E29 | Gay-Lussac and Thénard | 1808 to 1811 | **Tie** (joint work; *Recherches physico-chimiques* 1811) | G16, G19 | R, SEC | OCR; SEC | — |
+| E30 | Gay-Lussac and Laplace | 1807 | **Tie** (Society of Arcueil: members' list in Arago's *Biographies*; Laplace's name is in the list) | G13 | R | OCR | — |
+| E31 | Gay-Lussac and Arago | 1816 on; 1815 | **Tie** (editors of the *Annales*; the tour of England in 1816; Gay-Lussac interrupts a colleague's attack on Arago in 1815) | G22, G24 | R | OCR | — |
+| E32 | Gay-Lussac and Davy | Nov. 1813 to Aug. 1814 | **Tie by print in two directions** (Davy's letter names Gay-Lussac; Gay-Lussac's note names Davy in a footnote) | G20 | D (reprint of 1814) | OCR (day digits damaged) | "quarrel": not supported (see stories) |
+| E33 | Gay-Lussac and Ampère | — | chapter 10: one line | — | — | — | — |
+| E34 | Gay-Lussac and Charles | 1802 | **Judgement in print** on Charles's work and a report of one meeting (Charles shows his apparatus), told by Gay-Lussac alone | C5 | D | IMG | no document by Charles |
+| E35 | Charles and the Robert brothers | 27 Aug. and 1 Dec. 1783 | **Tie** (joint building and flight; prints name "Charles et Robert") | C2, C3 | D (print) | SEC | which Robert (N.-L.; Marie-Noël in LoC and WP): flag |
+| E36 | Charles and Franklin | 27 Aug. 1783 | **No tie found** (WP: Franklin among the onlookers: no document of an act) | C8 | — | NO | — |
+| E37 | T. Henry and Lavoisier | 1776 | **Tie in print** (translation with notes and appendix; one direction) | T2 | D | OCR | `ch05-lavoisier.md` section 8 (reused) |
+| E38 | Henry and Davy; Davy and Thomson | — | **No tie found** | H17, Dv7 | — | NO | — |
+
+**Count of tie events with a quote (class tie or tie in print, quote present in the row):** E1, E2, E3, E4, E6, E7, E9, E10, E12, E13, E16, E17, E18, E19, E21, E23, E26, E27, E28, E31, E32, E35, E37: **23 ties with a quote**; E8, E29, E30 have a document without a verbatim quote of the act (E29: AR p. 40 to 41 words, E30: the list). **"No tie found": E20, E22 (dinner), E36, E38. Judgements in print: E5, E15, E34. Not searched, assigned to other chapters: E14, E24, E25, E33.**
+
+## Timeline 1783 to 1850 (lives report, Part D)
+
+Weekdays by Python (`dates.py` and a one-line check in this session). Republican dates are converted: 11 pluviôse an X = Sun. 31 Jan. 1802; 1 pluviôse an XIII = Mon. 21 Jan. 1805; 6 nivôse an VI = Tue. 26 Dec. 1797. **Pattern seen: the Institut reading days in the documents are Mondays (6, 13, 20 Dec. 1813; 8 July 1822; 21 Jan. 1805).** "Row" refers to the life-sheet row that carries source, type, label and quote; the label is the label of that row.
+
+| Date | Day | Act | Row | Type | Label |
+|---|---|---|---|---|---|
+| 1 Dec. 1783 | Mon. | Charles and N.-L. Robert fly from the Tuileries | C3 | D (print); R (AR) | SEC; OCR |
+| 1787 (inferred) | — | Charles's unpublished work on expansion ("depuis 15 ans" counted back from 1802) | C5 | D (1802) | IMG |
+| 24 Mar. 1787 | Sat. | Dalton's first entry of the weather journal (Kendal) | D9 | H | OCR |
+| 9 and 10 Apr. 1790 | — | Dalton asks about law or medicine; Greenup and Robinson answer | D11 | D | OCR |
+| spring 1793 | — | Dalton moves to Manchester (the college) | D12 | H, D | OCR |
+| 21 Sept. 1793 | Sat. | Preface of *Meteorological Observations and Essays* | D13 | D | OCR |
+| 3 Oct. 1794 | Fri. | Dalton elected to the Manchester Society (proposed by T. Henry, Percival, Owen) | D14, T5 | H | OCR |
+| 31 Oct. 1794 | Fri. | Dalton's paper on colour vision read | D15 | D | OCR |
+| 2 Apr. 1796 | — | W. Henry elected to the Society (WP) | H3 | SEC | SEC |
+| 1797 to 1800 | — | W. Henry Secretary of the Society (WP) | H4 | SEC | SEC |
+| 26 Dec. 1797 | Tue. | Gay-Lussac admitted to the Ecole polytechnique (6 nivôse an VI; FW 27 Dec.) | G4 | R; SEC | OCR; SEC |
+| 1 Mar. 1799 | Fri. | Dalton's paper on rain and dew read (first print of aqueous vapour as a separate fluid) | D18 | D | OCR |
+| 1799 | — | Dalton leaves the New College | D12, D20 | H | OCR |
+| 1800 | — | Berthollet takes Gay-Lussac as helper (AR); FW: Ponts et Chaussées end Nov. 1800 | G5 | R; SEC | OCR; SEC |
+| 1801 | — | Henry's *Epitome of Chemistry* | H5 | D | OCR |
+| 2, 16, 30 Oct. 1801 | Fri. | Dalton's essays read (text: tasks `essays`, `vapours`) | D21 | D | OCR |
+| 31 Jan. 1802 | Sun. | Gay-Lussac's memoir on expansion read at the Institut (11 pluviôse an X; **a Sunday, not a Monday: flag**; text: task `essays`) | G7 | date only | — |
+| 1802 | — | Gay-Lussac prints "le cit. Charles avait remarqué depuis 15 ans" (*Annales de chimie*, p. 157) | C5 | D | IMG |
+| 12 Nov. 1802 | Fri. | Dalton's paper on the atmosphere read | D21 | H | OCR |
+| 1803 | — | Henry's paper on absorption (*Phil. Trans.* 93) | H6 | SEC | SEC |
+| 21 Oct. 1803 | Fri. | Dalton's paper read (task `vapours`/`table`) | D21 | H | OCR |
+| 22 Dec. 1803 | Thu. | Dalton's first lecture, Royal Institution | D30 | D | OCR |
+| 10 Jan. 1804 | Tue. | Dalton meets Davy; the rehearsal of the first lecture | D31 | D | OCR |
+| 28 Jan. 1804 | Sat. | Dalton back in Manchester ("last seventh day" of the letter of 1 Feb.) | D30 | D | OCR |
+| 1 Feb. 1804 | Wed. | Dalton's letter on the lectures ("2nd month, 1st, 1804") | D30 | D | OCR |
+| 26 Feb. 1804 | Sun. | Dalton to his brother: "drawn the attention of most of the philosophers of Europe" | D32 | D | OCR |
+| 24 Aug. 1804 | Fri. | Gay-Lussac and Biot ascend (to about 4,000 m) | G8 | R | IMG |
+| 26 Aug. 1804 | Sun. | Thomson at Manchester with Dalton (date flag) | D33 | R | OCR |
+| 16 Sept. 1804 | Sun. | Gay-Lussac alone, 7,016 m; air analysed from 6,636 m | G9 | R | OCR |
+| 23 Sept. 1804 | Sun. | Gay-Lussac répétiteur at the Ecole polytechnique (FW; **a Sunday: flag**) | G6 | SEC | SEC |
+| 21 Jan. 1805 | Mon. | Gay-Lussac and Humboldt: memoir on eudiometry read (1 pluviôse an XIII) | G10 | R | OCR |
+| 12 Mar. 1805 | Tue. | Departure of Gay-Lussac and Humboldt from Paris | G11 | R | OCR |
+| 5 July 1805 | Fri. | Rome (fluoric acid with phosphoric acid in fish bones announced 7 July) | G11 | R | OCR |
+| 16 Nov. 1805 | Sat. | Berlin; wintering at Humboldt's house | G11 | R | OCR |
+| end of 1805 | — | Dalton's essays printed in the Society's *Memoirs* (2nd series, vol. 1) | D34 | H | OCR |
+| 7 Feb. 1806 (FW) / 8 Dec. 1806 (FW) | Fri. / Mon. | Consultative bureau of arts (FW); election to the Institut (FW; AR gives no day) | G12 | SEC | SEC |
+| spring 1807 | — | Dalton lectures twice at Edinburgh, once at Glasgow | D35 | D | OCR |
+| 1807 | — | Berthollet forms the Society of Arcueil; Gay-Lussac a first member | G13 | R | OCR |
+| 1807 | — | Gay-Lussac's coefficient 0.375; Thomson's *System* 3rd edition with the sketch of Dalton (task `table`) | G14, Th5 | R | OCR |
+| 1807 to 1809 | — | T. Henry president of the Society (WP; flag) | T4 | SEC | SEC |
+| 1808 | — | Dalton's *New System*, Part I (title: tasks `table`) | D35 (the preface) | D | OCR |
+| 1808 | — | W. Henry Copley Medal (WP list) | H7 | SEC | SEC |
+| 31 Dec. 1808 | Sat. | Gay-Lussac's memoir on combining volumes (**date only; chapter 10; a Saturday: flag**) | G16 | date only | — |
+| 11 May 1809 | Thu. | Gay-Lussac's chair of physics at the Faculté des sciences (FW) | G17 | SEC | SEC |
+| Feb. 1809 | — | W. Henry elected FRS (WP) | H8 | SEC | SEC |
+| 13 Nov. 1809 | Mon. | Thomson to Dalton on Gay-Lussac's memoir | D36 | D | OCR |
+| 15 Nov. 1809 | Wed. | Davy to Dalton for the managers: second course accepted | D38 | D | OCR |
+| 26 Dec. 1809 | Tue. | The "dinner with Davy and Wollaston": **not supported** | D39 | — | — |
+| 11 Dec. 1809 | Mon. | Dalton's letter to Jonathan: the exchange of books with Berthollet ("12 mo., 11th") | D37 | D | OCR |
+| 1 Jan. 1810 (FW) | Mon. | Gay-Lussac instituteur at the Ecole polytechnique after Fourcroy | G17 | SEC | SEC |
+| 29 Jan. 1810 | Mon. | Dalton in London, poisoned by porter; mentions Dr. Henry | D41, H13 | D | OCR |
+| 1810 | — | Davy solicits Dalton to stand for the Royal Society; Dalton declines | D42 | D (1840) | OCR |
+| Oct. 1810 | — | Henry's dedication of the sixth edition to Dalton; the passage on Dalton's atoms | H10, H11 | D | OCR |
+| 1810 | — | *New System* Part II (task `table`) | — | — | — |
+| 29 Nov. 1813 | Mon. | Clément names Courtois's substance at the Institut (SEC; Arago prints 6 Dec.: differs) | G20 | SEC; R | SEC |
+| 6 Dec. 1813 | Mon. | Gay-Lussac reads on the new acid ("invitation de M. Clément") | G20 | D (reprint 1814) | OCR |
+| 11 Dec. 1813 | Sat. | Davy's letter to Cuvier written at Paris | G20 | D (reprint 1814) | OCR |
+| 13 Dec. 1813 | Mon. | Davy's letter read at the Institut | G20 | D (reprint 1814) | OCR |
+| 20 Dec. 1813 | Mon. | Gay-Lussac's note: "M. Davy l'a annoncé avant moi" | G20 | D (reprint 1814) | OCR |
+| 18 Mar. 1814 | Fri. | Davy to his brother: priority | G20 | SEC | SEC |
+| 1 Aug. 1814 | Mon. | Gay-Lussac's full memoir on iodine read | G20 | R (AR) | OCR |
+| 12 Feb. 1818 | Thu. | Davy invites Dalton to the polar expedition | D47 | D | OCR |
+| 1822 (read: 6 to 15 July) | — | Dalton at Paris; Gay-Lussac president of the Académie | D46, G23 | D | OCR |
+| 1826 | — | Royal Medal to Dalton, Davy president | D48 | D | OCR |
+| 1834 | — | The Joule brothers begin lessons with Dalton | J1 | H | OCR |
+| 18 Apr. 1837 | Tue. | Dalton's first stroke: the lessons end | D52, J2 | H | OCR |
+| 20 May 1844 | Mon. | Dalton's second seizure | D53 | H | OCR |
+| 27 July 1844 | Sat. | Dalton dies | D54 | H | OCR |
+| 9 May 1850 | Thu. | Gay-Lussac dies | G29 | R | OCR |
+
+**Flags from the timeline.** (1) 31 Jan. 1802 and 31 Dec. 1808 are not Mondays: the reading day "31 Jan. 1802" and "31 Dec. 1808" of the brief are not confirmed here (task `essays` and chapter 10 own them). (2) The "dinner of 26 Dec. 1809" is a Tuesday and has no document. (3) Thomson's "26 Aug." 1804 is a Sunday.
+
+---
+
+## Dalton 1801, Essay IV: tables of experiments (essays report 1.7)
+
+| # | Apparatus | Gas | Ends (scale) | Result as printed | Corrections | Trials, observer | Page |
+|---|---|---|---|---|---|---|---|
+| E1 | straight manometer tube (1/15 inch bore, p. 571), air dried by sulphuric acid, a column of dry mercury; Florence flask with steam to 212° | common air | 55° and 212° (Fahrenheit, mercury thermometer as p. 601 to 602) | 1000 parts → 1321 parts | + 4 parts "for the corresponding expansion of glass" → 325 on 1000 "for 157° of the thermometric scale" | "repeatedly found", "a great many experiments"; Dalton ("I") | 598, 599 |
+| E2 | same, hot water in a deep tin vessel, "well agitated" | common air | 55° → 77½° above (132½°) | 167 parts (on 1000 at 55°) | not stated | not stated | 599 |
+| E3 | same | common air | next 77½° | 158 parts | not stated | not stated | 599 |
+| E4 | same, gas drawn over water ("water apparatus") | hydrogenous, oxygenous, nitrous, carbonic acid gas | as E1 (55° and 212°; "gradual diminution in ascending") | no number apart from "the small differences observed never exceeded 6 or 8 parts on the whole 325" | none stated; "not freed from aqueous vapour" (p. 600) | "several experiments"; Dalton | 598, 599 to 600 |
+Quantities that a modern reader needs for each experiment: starting volume (1000 parts: printed, a round figure); final volume (1321: printed); glass correction (4 parts: printed); the temperatures (55° and 212°: printed; the scale is Fahrenheit by the contents of pp. 537 and 598 ("32° to 212°")); the pressure ("common pressure": **no number printed**: the barometer height is not given); the room temperature while reading, and the temperature of the mercury column: **not printed**; the vapour correction: air dried by sulphuric acid: none (p. 596 to 597); other gases wet and no correction (p. 600); the precision of the thermometer and of the division: **none printed**; the volume of the part of the tube outside the bath: not discussed ("as much of the manometer as was necessary ... might be in the tube", p. 598); the number of trials: "repeatedly", "a great many" (no count).
+
+**Uniformity (R1: "his remark that the expansion is not exactly uniform"):** found. p. 537 (head): "this expansion is very nearly in the same equable way as that of mercury; at least from 32° to 212°"; p. 571 to 572: "expands nearly in a uniform manner"; **p. 599: "the expansion in every part of the scale seems to be a gradually diminishing one in ascending"; p. 600: "for any given expansion of mercury, the corresponding expansion of air is proportionally something less, the higher the temperature."** The statement is relative to the mercury thermometer (a scale of heat of unknown relation to the true increments of heat, as Dalton says on p. 601 to 602).
+
+## The zero of heat side by side (essays report 1.9)
+
+| Author | Zero (as printed) | Scale | How it is found | Source in this book |
+|---|---|---|---|---|
+| Amontons 1703 | the "zero of spring" = "extrême froid"; **no number printed** | air thermometer; boiling 73, freezing 51½ pouces (heights of mercury as printed) | extrapolation of the spring of air to zero: no number (a linear zero lies 2.39 freezing-to-boiling intervals below freezing: the agent of ch03's computation, not in Amontons) | `ch03-thermo.md` (Amontons 1703 pp. 52 to 53 IMG; F3, line 166) |
+| Crawford 1779, 1788 | 1779: "200 below frost" as a supposition (pp. 4 to 5); 1788: "the point of total privation ... is 1333 degrees below the common temperature of the atmosphere" and "1551 degrees for the whole quantity of heat contained in the airs" (p. 264, OCR); **Dalton prints 1532° and cites Crawford "page 267"** (the figure 1532 is not among the numbers in `ch07-inputs.md`: not reconciled; Crawford's p. 267 was not opened here) | degrees of Fahrenheit | from the capacities of the airs by the method of mixtures, with the principle that the mercurial thermometer measures the quantities of absolute heat (1788) | `ch07-inputs.md` section 2.4 |
+| Irvine 1805 | "1260° below 32° as measured by the capacity of water, or 1400° by that of ice, the capacities of ice and water being as 9 : 10" (pp. 106, 107) | Fahrenheit | from the capacities of ice and water and the latent heat (140°): 1400 − 140 = 1260 | `ch03-black.md` (Irvine 1805 IMG pp. 47, 107) |
+| Dalton 1801 | **1547° below the freezing point** (p. 601) | Fahrenheit, mercury thermometer | from the volume of air at 55° and 212° with the hypothesis "repulsive force ∝ heat" and the cube-root rule | this report 1.8 |
+Class of the tie Dalton–Crawford: **judgement in print and use of work** (Dalton names Crawford with a page, compares the numbers; no answer); no document seen of a meeting or letter. Irvine, Black and Amontons: **not named in the pages of Dalton read** (pp. 535 to 550, 571 to 574, 594 to 602).
+
+## Dalton 1800: table of experiments (essays report 2.3)
+
+| # | Apparatus and circumstance | Quantity measured | Result as printed | Trials | Page |
+|---|---|---|---|---|---|
+| 1 | receiver of about 120 cubic inches, small thermometer with "clear bulb" in the centre; room without a fire | reading in room; on exhaustion; on restoring | 36°.8; 34.7; 38.9 | "several trials nearly agreeing", medium | 517 |
+| 2 | the same receiver, two thermometers, bulb diameters .35 and .65 inch | "mean of the variations" | small 2°.8; large 2°.2 | repeated "in succession" (no count) | 518 |
+| 3 | small thermometer: 1st bulb in the centre; 2d on wet leather of the plate; 3d against the side | "Reduced by exhaustion" | 2°.45; 2.15; 1.2 | not stated | 518 |
+| 3 | same | "Raised by restoring the air" | 4.05; 2.25; 2.8 | not stated | 518 |
+| 4 | wine glass, about a cubic inch of water, bulb in it, in the receiver | fall and rise | half a degree suddenly; then stationary; half a degree | one description | 519 |
+| 5 | same receiver and thermometer; pump worked one minute | fall on exhaustion | nearly 2° in first half minute; a few tenths in the second; recovery of one degree "some minutes" | not stated | 519 |
+| 5 | restore air by opening the cock | rise | receiver full in 5 seconds; greatest velocity about the end of that time; rising 30 or 40 seconds; ¾ of the effect in the first 10 seconds; greatest velocity 1° in 3½ seconds; then fall at 1/16 [or 1/10] degree per minute | not stated | 519 to 520 |
+| 6 | the same thermometer, heated to 50° above the air, cooled in the air | rate of fall | 1° in 3½ seconds | one | 520 |
+| 7 | spherical receiver above one gallon (something more than twice 120 cubic inches), larger bulb, brass cap and stop-cock; density doubled by a condenser | rise on condensing; fall on letting out | 2° or more; 3° to 3°.5 "each time"; a dense mist | "each time" (no count) | 521 |
+| 8 | outdoors, air at 20°, 15 minutes to equalise; density doubled | fall on opening | 3°.3 | medium of 5 | 522 |
+| 9 | dyer's stove, about 100°, air with vapour "in a transparent state" | fall on opening | 3° ("sunk only 3°") | medium of 5 | 522 |
+| 10 | tube 1/15 inch internal diameter, 10 inches long, sealed at one end, short mercury column near the open end, in the receiver; density doubled; cock opened, then turned | fall back of the column | nearly 1/10 of the whole air column, over 5 or 10 seconds | "always the same" | 523 to 524 |
+| 11 | column let down by a wire to 1/4 of the tube from the sealed end; 3/4 of the air exhausted | rise of the column after opening and turning the cock | more than 1/10 of the original height above the stationary point, over 5 or 10 seconds | not stated | 524 |
+Quantities that a modern reader needs and the paper does not print: the barometer height and the pressure before and after (Experiments 1 to 9: "doubled the density" is the only measure; the density of the exhausted air is not given); the temperature of the room in Experiments 1 to 6 apart from 36°.8 (Experiment 1: the thermometer scale and the zero of its scale are not stated: Fahrenheit by context only); the response time (time constant) of the thermometer; the volume of the bulbs; the heat capacity of the glass and mercury; the pump stroke volume; the thermometer in Experiment 7 "of a larger bulb" (diameter not given); the moisture content of the air in Experiments 1 to 7 (not measured; the only values are the supposed 1/60 of its weight as an example, p. 523); the scale of the manometer (divisions, p. 523: "graduated").
+
+## Gay-Lussac 1802: table of every experiment (essays report 3.4)
+
+| # | Apparatus | Gas or vapour | Ends and scale | Result as printed | Trials | Page |
+|---|---|---|---|---|---|---|
+| G1 | balloon of about 350 g of water in capacity (footnote (1) p. 165), apparatus 1 or 2 (more often the second) | air atmosphérique | melting ice to boiling water | "100 volumes égaux d'air atmosphérique ... sont devenus 137,40; 137,61; 137,44; 137,55; 137,48; 137,57; dont la moyenne est à peu près 137,50" | 6 | 165 |
+| G2 | same | gaz hydrogène, "retiré du fer par l'acide sulfurique faible" | same | 137,49; 137,56; mean 137,52 | 2 | 166 |
+| G3 | same | gaz oxigène "retiré du muriate oxigéné de potasse" | same | 137,47; 137,54; 137,45; mean 137,48 | 3 | 167 |
+| G4 | same | gaz azote "obtenu de la décomposition de l'ammoniaque par l'acide muriatique oxigéné" | same | 137,42; 137,56; 137,50; 137,46; 137,55; mean 137,49 | 5 | 167 |
+| G5 | two tubes T, T (fig. 2, pl. II), 100 measures in each, 100 divisions, a stove | gaz acide carbonique "retiré du marbre par le moyen de l'acide sulfurique" against air | "Depuis le 5e degré jusqu'au 90e" | "les expansions ont été les mêmes dans les deux tubes" (no number) | not stated | 170 |
+| G6 | same | gaz acide muriatique "retiré par le moyen de l'acide sulfurique concentré du muriate de soude fortement desséché" against air | "depuis le 3e degré jusqu'au 86e" | "les expansions des deux gaz ont été absolument les mêmes"; repeated "plusieurs fois" (no number) | "plusieurs" | 170 |
+| G7 | same | gaz acide sulfureux; gaz nitreux | not stated | "les mêmes expansions que l'air atmosphérique" (no number) | not stated | 170 |
+| G8 | same | gaz ammoniacal from muriate d'ammoniaque and ordinary lime | rising | first run: "se dilatait progressivement plus que l'air atmosphérique; de manière qu'il le surpassa bientôt du double" (trace of liquid and crystals seen on cooling); second run after a flask of caustic potash: "depuis 0 jusqu'à 95°, ses dilatations suivirent exactement celles de l'air atmosphérique" | "répétée plusieurs fois" | 170 to 171 |
+| G9 | same | vapeur d'éther sulfurique against air | stove at about 60°, raised to 100° | "la vapeur de l'éther et l'air atmosphérique correspondaient toujours en même tems aux mêmes divisions" up and down; "jamais je n'ai pu observer aucune différence"; "quelques degrés au-dessus de celui de l'ébullition de l'éther, ses condensations sont un peu plus rapides" | "répétée plusieurs fois", before Berthollet | 172 to 173 |
+Quantities that a modern reader needs, and where each stands: volume at the start (100 parts, round; the balloon holds about 350 g of water, p. 165, footnote 1); volume at the end (the numbers above; found by weighing: the volume of water that replaces the expelled gas, p. 160: "Cette méthode a l'avantage de donner une grande précision"); temperatures of the two ends: melting ice and boiling water ("l'eau bouillante", not a number of degrees; the 80-part and the centigrade scale are named on pp. 166 and 175); **pressure: not printed**: the paper restores "l'équilibre de pression entre l'air extérieur et le gaz du ballon" (p. 159), and the footnote of p. 165 says that the barometer at the boiling of water was not taken into account ("si j'eusse pu tenir compte de l'état du baromètre"); **the correction for the glass: none printed** (the volumes are weighed in water at the bath temperature; the expansion of the balloon is not mentioned); **the correction for the vapour of water: none**; the method excludes water (3.7); the temperature of the mercury and of the room: not printed.
+
+## The two papers side by side (essays report 3.11)
+
+| | Dalton 1800 (p. 525) | Dalton 1801 Essay II (p. 572) | Dalton 1801 Essay IV (p. 599) | Gay-Lussac 1802 (pp. 165, 175) |
+|---|---|---|---|---|
+| Gas | air | "any elastic fluid" | common air (others "agree") | six trials of air; H, O, N and others |
+| Interval | 50° (Fahrenheit, as printed) | 180° of heat (32° to 212°, p. 537) | 55° to 212° = "157° of the thermometric scale" | melting ice to boiling water (80 or 100 degrees) |
+| Printed increase | "1/10 nearly" per 50° | 1000 parts become "1370 or 1380" (base temperature not stated on the page) | 1000 parts at 55° become 1321, + 4 for the glass = 325 | 100 become 137,50 (mean of six); "80/213,33" or "100/266,66" of the primitive volume |
+| Per degree F (fraction of the volume at the start) | 1/500 = 0.002000 | 0.002056 to 0.002111 (if 1000 is at 32°) | 0.002070 of V(55°) = 0.002169 of V(32°) if the law is linear | 0.002083 (3/8 divided by 180: 1/480) |
+| Ratio to Gay-Lussac | 0.960 | 0.987 to 1.013 | 1.041 (referred to V(32°)) | 1 |
+| Total 32° to 212° | 0.360 (by 180 x 1/500) | 0.370 to 0.380 | 0.3905 (agent's rescale, assumes linearity and the base) | 0.375 exactly (3/8) |
+Notes: Dalton's three numbers differ among themselves by up to 8.5 per cent (0.360 to 0.3905 against 0.375); Gay-Lussac's six trials differ by 0.21 on 37.5 (0.56 per cent); the middle of Dalton's p. 572 pair equals Gay-Lussac's 0.375 exactly; **Dalton does not name Gay-Lussac and Gay-Lussac does not name Dalton in the pages read**. The Dalton numbers come from the earlier parts of this report; the glass correction is printed by Dalton (4 parts) and **not printed by Gay-Lussac**.
+
+## Dates and the tests of the priority stories (essays report 3.12)
+
+- Dalton: "READ Oct. 2, 16 AND 30, 1801" (p. 535); printed in vol. 5 part 2, title page "MDCCCII" (1802); month of printing not found. Dalton, the heat of compression: "READ JUNE 27, 1800" (p. 515). Gay-Lussac: "lues à l'Institut national, le 11 pluviôse an 10" = 31 January 1802; printed in the Annales de chimie, tome 43 (the number and the month are not on the pages seen).
+- **(a) "Dalton and Gay-Lussac found the same law independently":** both papers state that gases expand equally (Dalton p. 600; p. 537: "All elastic fluids expand the same quantity by heat"; Gay-Lussac p. 174 and 175, 1° and 2°). Dalton read first (Oct. 1801 against 31 Jan. 1802: 3 to 4 months). Neither names the other (Dalton pp. 535 to 550, 571 to 574, 594 to 602 read; Gay-Lussac pp. 137 to 175 read in full). Gay-Lussac names Charles as the earlier observer of the equal expansion and states that he himself had "reconnu un grand nombre de fois" the equal expansion. **Verdict: independence is consistent with the pages (no name, no mention of a contact), and not decided by them; a document of contact was not searched beyond these papers. The order of printing is not decided (month of each printing not found).** Differences between the results: Dalton: "very nearly" uniform on the mercury thermometer, with a diminishing rate (p. 599), and the other gases agree "not only in the total expansion", with a spread of "6 or 8 parts on the whole 325" (p. 600), with all but air wet; Gay-Lussac: equal expansion for the gases examined by the same dry method, spread 0.02 on 37.5 for four gases (0.05 per cent); the 100 to 137.5.
+- **(b) "Charles found the law in 1787":** at the page only: Gay-Lussac p. 157 says "depuis 15 ans", not "1787"; Charles published nothing ("n'ayant jamais publié ses résultats"); the first print of the year 1787 for Charles: **not searched in this task (not reached)**.
+- **(c) "Dalton's law of partial pressures":** the name is **not on any page of Dalton's paper or of Gay-Lussac's paper that I read**; Dalton's own sentence is "the pressure or whole weight upon any one particle arises solely from those of its own kind" (p. 536). First print of the name: **not found, not searched beyond these papers (not reached)**.
+- **(d) "The expansion of gases is linear in the temperature":** Dalton p. 537, "very nearly in the same equable way as that of mercury; at least from 32° to 212°", p. 599, "gradually diminishing one in ascending" (against the mercury thermometer); Gay-Lussac p. 175, the law "reste à déterminer", p. 166 "les coefficients de la dilatation varient avec la température d'où l'on part"; **neither paper states linearity in temperature as a result**: Gay-Lussac gives a mean coefficient between two fixed points and equal expansions of the gases against each other.
+
+## Dalton 1800 against Black, Irvine, Crawford, Lavoisier and Laplace (essays report 2.6)
+
+| | What the source says about heat and capacity | What Dalton 1800 (pp. 515 to 526) says or does not say |
+|---|---|---|
+| Black, Lectures 1803, pp. 79 to 81 (`ch03-black.md` 5.4) | "Capacity" is defined from mixtures of two bodies at two temperatures: mercury needs 2/3 of the heat of an equal measure of water for the same rise; "less *capacity* for the matter of heat" (p. 81). The report records no statement on a capacity that changes with the density of one gas; it records a gap: no statement that capacity is constant with temperature (Robison's caution 7, p. 506). | Dalton uses the word "capacity for heat" (p. 526) in the same sense (heat held per degree) and applies it to one gas at two densities: "the *denser* air is, the *less* is its capacity for heat". He does not name Black (name search of the twelve pages). The step from Black's capacity of different bodies to a capacity of one gas that falls with density is Dalton's, with the source given as Lambert through Saussure and Pictet. |
+| Irvine (named in `ch07-inputs.md` 2.4 by Crawford 1779 pp. 2, 14 to 15, 49 to 50) | Crawford credits to Irvine the doctrine that the heat in a body is "absolute heat" and that Irvine's discoveries on latent heat were "not communicated to the world" (1779 pp. 49 to 50): no text of Irvine was read in my stored reports. | Not named by Dalton in pp. 515 to 526. No comparison is possible on the page. |
+| Crawford, 1779 and 1788 (`ch07-inputs.md` 2.4) | Principle 3 of 1779 (pp. 3 to 4): for one homogeneous body at one sensible heat, the absolute heat is proportional to "the bulk or quantity of matter". 1788: equal weights of atmospherical air hold 1.7900 times the heat of water for the same rise (table, Appendix pp. 489 to 491), a figure for air at one density. | Dalton 1800 asks how the heat in one gas changes when the gas is compressed or rarefied; Crawford's principle 3 would give a heat proportional to the quantity of matter, so a change of density at fixed mass would not change the heat per unit mass. Dalton says the capacity falls as the density rises, without saying whether per unit weight or per unit volume (p. 526): **the two are not the same and the page does not decide which**; if per unit weight, Dalton 1800 contradicts the principle 3 of Crawford; if per unit volume, it does not. Dalton does not name Crawford in the paper. |
+| Lavoisier and Laplace, Mémoire sur la chaleur (1783), pp. 358 to 359 (`ch07-memoir.md`; B.8 and the hypotheses) | Two hypotheses on heat: a fluid and the vis viva of insensible motions; the friction case is "named as favourable to" the second; the stored report has no statement on the compression of air. | Dalton 1800 states neither hypothesis. His explanation (change of capacity) belongs to the "fluid" kind: heat is held or released by a body according to its capacity. The paper has no sentence on work, motion or friction (pp. 515 to 526); the words "caloric", "calorique", "latent" are not in these pages. Gay-Lussac 1802 uses the word "calorique" on pp. 139 and 142 in the plain sense of a quantity of heat. |
+Summary of the comparison: in pp. 515 to 526 Dalton names none of the five (Black, Irvine, Crawford, Lavoisier, Laplace); the only persons named are Lambert, Saussure and Pictet. The relation to Black and Crawford is a use of the word "capacity"; whether it is a use of work is not shown by the page.
+
+## Verdicts on the step 5 rows (vapours report 8.8)
+
+- `B:Dalton:R4` ("Table of the force of steam from 32 to 212 degrees F; the same law for other liquids counted from their boiling points"): the table is printed from -40 to 325 F (pp. 559 to 563) and measured only from 32 to 212 F (p. 555): phrase "32 to 212" CHANGED to measured range only. The equal-distance law for other liquids: CONFIRMED as a stated rule, tested on water, ether, spirit, ammonia, muriate of lime, mercury and sulphuric acid with 8 FLAGs; ether 137.6875 against 137.28 (0.3 per cent), spirit 58 1/2 against 57.31 (2.1 per cent). "Only approximate": CONFIRMED by these numbers.
+- `B:Dalton:R6`: "two fixed proportions, one double the other": CONFIRMED by p. 250 (36 and 72 per 100 of air, ratio 2; "no intermediate quantity"); also p. 272 footnote 3 1/2 and p. 274 footnote 3.4 (OCR) of nitrous gas per measure of oxygen, and by hand 72/21 = 3.43. "(first case of multiple proportions)": NOT TESTED; the pages 244 to 258 do not contain "atom" or "multiple" in the combining sense; text printed 1805 holds later events (Helvellyn July 1804, p. 258 footnote; "as I have lately ascertained", p. 274 footnote).
+- `B:Dalton:R8`: see 4a and 5b above.
+- Henry row ("Henry's law is Henry's of 1803"): "proportional to the pressure": CONFIRMED at pp. 41 to 42 and by Dalton p. 280; "Dalton's explanation of it is wrong in the cube rule": the cube-rule fractions are not in Henry; Henry's appendix numbers fit 3 of 6 gases and not 3 of 6; "wrong" NOT TESTED as a modern judgement (no modern solubility table opened).
+
+## Table of each experiment (vapours report 8.9)
+
+| Source | No. | Apparatus | Gas or liquid | Temperature (F) | Pressure | Result as printed | Page |
+|---|---|---|---|---|---|---|---|
+| Essay III | 1 | tin vessel 3 1/4 in diameter, 2 1/2 in deep, balance | water | 180, 164, 152, 144, 138, 212 | atmosphere | 18 to 22, 10 to 16, 8 to 12 grains per minute; forces 30, 15, 10, 7 1/2, 6, 5 inch | 577 to 580 |
+| Essay III | 2 | 6-inch tin vessel, window | water | air temperature | atmosphere | about .9 grain/min calm; 1.8 strong wind | 583 to 584 |
+| Essay III | 3 | 4-inch surface | spirit of wine | air 53; atmosphere 49 | atmosphere | 54 grains in 25 min; "nearly 5 grains per minute" for 6 in | 590 |
+| Essay III | 4 | tin 1 3/4 in; porcelain 2 1/2 in | ether | air 50; ether 28 and 30 | atmosphere | 40 grains in 8 min 6 s and 3 min; 17 and 22 1/2 grains/min for 3 1/4 in | 590 to 591 |
+| Essay III | 5 | 6-inch tin vessel | ice | air 26 to 32 | atmosphere | 8 rows, .05 to .33 grain/min | 593 |
+| 1805 | 1 | tube 3/10 in wide, 5 in long | air + nitrous gas over water | not stated | atmosphere | 100 + 36 gives 79 or 80 | 248 to 250 |
+| 1805 | 2 | wide vessel over water, agitation | air + nitrous gas | not stated | atmosphere | 100 + 72 leaves 79 or 80 | 249 to 250 |
+| 1805 | 3 | eudiometer, electricity | hydrogen + air | not stated | atmosphere | 60 hydrogen with common air gives 100; 21 oxygen take 39 hydrogen | 251 to 252 |
+| 1805 | 4 | lime water 125 grains, 102,400 grains of rain water | carbonic acid of the open air | not stated | atmosphere | 70 grain measures; 1/1460 | 253 to 254 |
+| 1805 | 5 | assembly of 200 people, 2 hours | air | not stated | atmosphere | "little more than 1 per cent" carbonic acid | 254 |
+| Diffusion | 1 to 5 (class 1) | phials, 30-in and 10-in tubes | carbonic acid below, other gases above | not stated | atmosphere | acid in the small phial after 3 hours (1 hour none) | 261 to 262 |
+| Diffusion | class 2, 1 to 5 | phials 1 to 6 oz, tubes 3 and 10 in | hydrogen, air, oxygen | not stated | atmosphere | 1/3 air upper in 2 days; 1.67 and 1.66 in 15 hours | 262 to 263 |
+| Diffusion | class 3 and 4 | as above | nitrous gas, azotic gas | not stated | atmosphere | standards 1.47 and 1.44; 3 parts need 4 of air; 2 per cent oxygen lost | 264 to 267 |
+| Absorption | art. 2 to 15 | phial 2700 grains of water; eudiometer tube | 13 gases and air | "considerable variety" (p. 282) | pressure of the impregnation | fractions 1 to 1/125; 1.234 + .778 = 2.012 | 271 to 282 |
+| Henry | 1 to 9 | vessel A, tube B, mercury | carbonic acid | 55, 85, 110 | atmosphere | 108, 84, 108, 100, 90, 84, 70, 60, 45 per 100 | 35 |
+| Henry | 10 | same | sulphuretted hydrogen | 55; 85 | atmosphere | 86; 78 (appendix 106 to 108 at 60) | 36, 275 |
+| Henry | 11 | same | nitrous oxide | 45; 70; 60 | atmosphere | 50; 44; appendix 77.65 raw, 86 inferred | 36, 275 |
+| Henry | 12 | vessel of 57 1/2 cubic inches | 7 less absorbable gases | 60 | atmosphere | 5, 2.63, 2.14, 2.01, 1.40, 1.20, 1.08; appendix actual 5, 3.55, 2.14, 2.01, 1.40, 1.47, 1.53, inferred 5, 3.7, -, -, -, 1.53, 1.61 | 37, 276 |
+| Henry | 13 | globe 117 1/2 cubic inches, brine bath 6 to 7 hours | spring water | boiling brine | atmosphere | 5.38 cubic inches of gas (4.76 per 100 of water; 1.38 air) | 38 to 39 |
+| Henry | 14 | A with tube B lengthened | carbonic acid, sulphuretted hydrogen, nitrous oxide, oxygen, azotic | not stated | 1, 2, 3 atmospheres | "at least fifty experiments"; law p. 41 to 42; none printed | 39 to 42 |
+| Henry | 15 | thermometer in the gas | carbonic acid | not stated | doubled density | gas rose "about 1 1/2 degree"; water "barely 1/2 a degree" | 42 |
+
+## The theories of a vapour side by side (vapours report 8.10)
+
+| Author | What a vapour (or steam) in air is | Page |
+|---|---|---|
+| Watt, De Luc | not available in this record (from `ch04-steam.md`, held by the lead) | - |
+| Lavoisier | not available in this record | - |
+| Dalton 1801 (Essay II to III) | vapour exists "independently under the pressure of the atmosphere"; De Saussure's "chymical solution of water in air" is contrary to the facts; "if [the vapour] can for a moment exist independently under the pressure of the atmosphere, why may it not continue to exist in that state?" | 594 to 595 (IMG) |
+| Dalton 1802 (printed 1805) | "Vapour contracts no chemical union with any of the gases"; the force of vapour in air equals that in vacuo; vapour is one of the four independent atmospheres (aqueous vapour, with .700 specific gravity) | 252 to 253, 255 to 257 |
+| Dalton 1803 (diffusion) | every gas is a medium for other gases like a vacuum; the elastic force is "diametrically opposite to affinity" | 264 |
+| Dalton 1803 (absorption) | a dissolved gas is "mechanically mixed with the liquid, and not chemically combined"; "the intervening water having no other influence in this respect than a mere vacuum" | 282 (OCR) |
+| Henry 1803 | solubility "forms, generally, a part of [a gas's] chemical history" (p. 29, OCR); appendix: absorption "purely a mechanical effect", exactly proportional to the density of the gas | 29, 274 |
+
+## Dates (vapours report 8.11)
+
+| Event | Date | Page or label |
+|---|---|---|
+| Essays read to the Society | Oct. 2, 16, 30, 1801 | p. 535 |
+| Memoirs vol. 5 part 2 | title page MDCCCII | faint, IMG |
+| Atmosphere paper read | Nov. 12, 1802 | IMG |
+| Henry signs | Dec. 8, 1802 | p. 42 IMG |
+| Henry read at the Royal Society | Dec. 23, 1802 | p. 29 OCR |
+| Diffusion paper read | Jan. 28, 1803 | p. 259 IMG |
+| Absorption paper read | Oct. 21, 1803 | p. 271 IMG |
+| Henry appendix printed | after the paper; Phil. Trans. MDCCCIII | undated |
+| Memoirs 2nd series vol. 1 | 1805 (task statement; title page not read here) | not tested |
+| Helvellyn air, footnote | July 1804 | p. 258 footnote, OCR |
+| First mention of Henry by Dalton | pp. 272, 279 in a text read Oct. 21, 1803 | IMG |
+| First mention of Dalton by Henry | p. 33 (Dec. 1802): "my friend Mr. Dalton" | OCR |
+
+## Recomputation of the 21 entries of the table of 1805 (table report 1.7)
+
+- The paper (pp. 271 to 287) states no rule of combination and no composition of any entry; the rule (binary, ternary, "1 atom of A + 1 atom of B") is printed in the book of 1808 (2.2). Column "composition" below = the composition that 1808 prints for the same name on p. 219 (an assumption of this check; "not stated" where the 1808 plate has no entry of that name). Script `recompute_tables.py` (PASS); exact fractions; FLAG = printed differs from the sum.
+| Entry | Printed | Composition (1808 name) | Sum | Diff |
+|---|---|---|---|---|
+| Hydrogen | 1 | simple body | | |
+| Azot | 4.2 | simple body | | |
+| Carbone | 4.3 | simple body | | |
+| Ammonia | 5.2 | 1 azote + 1 hydrogen | 5.2 | 0 |
+| Oxygen | 5.5 | simple body | | |
+| Water | 6.5 | 1 hydrogen + 1 oxygen | 6.5 | 0 |
+| Phosphorus | 7.2 | simple body | | |
+| Phosphuretted hydrogen | 8.2 | not stated (no entry on p. 219 of 1808) | | |
+| Nitrous gas | 9.3 | 1 azote + 1 oxygen | 9.7 | 0.4 FLAG |
+| Ether | 9.6 | not stated | | |
+| Gaseous oxide of carbone | 9.8 | 1 carbone + 1 oxygen | 9.8 | 0 |
+| Nitrous oxide | 13.7 | 2 azote + 1 oxygen | 13.9 | 0.2 FLAG |
+| Sulphur | 14.4 | simple body | | |
+| Nitric acid | 15.2 | 1 azote + 2 oxygen | 15.2 | 0 |
+| Sulphuretted hydrogen | 15.4 | 1 sulphur + 3 hydrogen | 17.4 | 2.0 FLAG |
+| Carbonic acid | 15.3 | 1 carbone + 2 oxygen | 15.3 | 0 |
+| Alcohol | 15.1 | 3 carbone + 1 hydrogen | 13.9 | -1.2 FLAG |
+| Sulphureous acid | 19.9 | not stated | | |
+| Sulphuric acid | 25.4 | 1 sulphur + 3 oxygen | 30.9 | 5.5 FLAG |
+| Carburetted hydrogen from stag. water | 6.3 | 1 carbone + 2 hydrogen | 6.3 | 0 |
+| Olefiant gas | 5.3 | 1 carbone + 1 hydrogen | 5.3 | 0 |
+- Result: of 12 compounds with a 1808 composition, 7 sums equal the printed number and 5 are FLAG. The further inference (agent's search, not in any text) and the comparison with the notebook of 1803 are in 2.4 and 3.2.
+
+## Compare 1805 with 1808, entry by entry (table report 2.4)
+
+Printed 1805 -> printed 1808 (names matched by the agent; "only in 1805": Phosphuretted hydrogen 8.2, Ether 9.6, Sulphureous acid 19.9; the 14 other elements of the plate (magnesia ... mercury) are only in 1808):
+| 1805 name (p. 287) | 1805 | 1808 name (p. 219) | 1808 | change |
+|---|---|---|---|---|
+| Hydrogen | 1 | Hydrog. | 1 | 0 |
+| Azot | 4.2 | Azote | 5 | +0.8 |
+| Carbone | 4.3 | Carbone or charcoal | 5 | +0.7 |
+| Oxygen | 5.5 | Oxygen | 7 | +1.5 |
+| Phosphorus | 7.2 | Phosphorus | 9 | +1.8 |
+| Sulphur | 14.4 | Sulphur | 13 | -1.4 (the only fall) |
+| Water | 6.5 | water or steam | 8 | +1.5 |
+| Ammonia | 5.2 | ammonia | 6 | +0.8 |
+| Nitrous gas | 9.3 | nitrous gas | 12 | +2.7 |
+| Gaseous oxide of carbone | 9.8 | carbonic oxide | 12 | +2.2 |
+| Nitrous oxide | 13.7 | nitrous oxide | 17 | +3.3 |
+| Nitric acid | 15.2 | nitric acid | 19 | +3.8 |
+| Sulphuretted hydrogen | 15.4 | sulphuretted hydrogen | 16 | +0.6 |
+| Carbonic acid | 15.3 | carbonic acid | 19 | +3.7 |
+| Alcohol | 15.1 | alcohol | 16 | +0.9 |
+| Sulphuric acid | 25.4 | sulphuric acid | 34 | +8.6 |
+| Carburetted hydrogen from stag. water | 6.3 | carburetted hydrogen | 7 | +0.7 |
+| Olefiant gas | 5.3 | olefiant gas | 6 | +0.7 |
+Ratios 1808/1805: 1.000 (H), 1.190 (azote), 1.163 (carbone), 1.273 (oxygen), 1.250 (phosphorus), 0.903 (sulphur). Oxygen to hydrogen: 5.5 (= 11/2) in 1805, 7 in 1808. The 1808 weights are whole numbers for all 37 entries; the 1805 weights have one decimal.
+**1805 entries against the compositions that 1808 prints** (the 1805 paper prints no composition; each composition below is the one printed for the same name on p. 219 of 1808, an assumption of this check): the sum of the 1805 weights equals the printed 1805 number for 7 of the 12 entries of this kind (ammonia 5.2 = 1 + 4.2; water 6.5 = 1 + 5.5; gaseous oxide of carbone 9.8 = 4.3 + 5.5; nitric acid 15.2 = 4.2 + 2 x 5.5; carbonic acid 15.3 = 4.3 + 2 x 5.5; carburetted hydrogen 6.3 = 4.3 + 2; olefiant gas 5.3 = 4.3 + 1). **FLAG (5):** nitrous gas printed 9.3, sum 9.7 (4.2 + 5.5), diff 0.4; nitrous oxide 13.7, sum 13.9 (2 x 4.2 + 5.5), diff 0.2; sulphuretted hydrogen 15.4, sum 17.4 (14.4 + 3), diff 2.0; alcohol 15.1, sum 13.9 (3 x 4.3 + 1), diff -1.2; sulphuric acid 25.4, sum 30.9 (14.4 + 3 x 5.5), diff 5.5.
+Agent inference (exact-sum search, **not in either text**): the flagged 1805 numbers for sulphuric acid, sulphureous acid and sulphuretted hydrogen are reproduced exactly by sulphur + 2 oxygen (25.4 = 14.4 + 11), sulphur + 1 oxygen (19.9 = 14.4 + 5.5) and sulphur + 1 hydrogen (15.4 = 14.4 + 1). So in 1805 the sulphur compounds fit 1 : 1 and 1 : 2 combinations; in 1808 sulphuric acid is 1 sulphur + 3 oxygen (34) and sulphuretted hydrogen 1 sulphur + 3 hydrogen (16): the composition of those two entries changed between the two tables, or the 1805 numbers were computed in another way; the page does not say which. Nitrous gas 9.3 and nitrous oxide 13.7 are reproduced by no sum of at most 4 simple atoms of the 1805 weights (the search found for nitrous oxide only sums with phosphorus, which are not claimed). Ether 9.6 = 2 carbone + 1 hydrogen; phosphuretted hydrogen 8.2 = phosphorus + hydrogen; alcohol 15.1 = 2 carbone + 1 hydrogen + 1 oxygen: each is an agent's search result, not a statement of Dalton. The 12 flagged and unflagged entries show that the 1805 numbers are not all produced by the 1808 rule with the 1805 weights: **the 1805 table does not follow from a single rule on its own page.**
+
+## The three tables side by side: 1803, 1804, 1805 and Thomson 1807 (table report 3.8)
+
+Cells: number; "not in the table" = no entry (not a zero). Labels: 1803 IMG/REC (3.2); 1804 IMG (Thomson History, vol. 2, pp. 289 to 290); 1805 IMG (p. 287, 1.2); 1807 SEC (chemteam page and the Alembic Club reprint of 1911, "Foundations of the Atomic Theory", with the page of the 3rd ed. given as iii. 424 to 429 and 451 to 452; the scan of the 3rd ed. was not found: 4.1); 1810 IMG (4th ed., vol. 3, pp. 441 to 445, leaves 455 to 459); 1808 IMG (2.3).
+| Name | 1803 (6 Sept.) | 1804 (Thomson) | 1805 | 1807 | 1810 (4th ed.) | 1808 |
+|---|---|---|---|---|---|---|
+| Hydrogen | 1 | 1 | 1 | 1 | 1 | 1 |
+| Oxygen | 5.66 | 6.5 | 5.5 | 6 | 6 | 7 |
+| Azote | 4 | 5 | 4.2 | 5 (after 4 for the first step) | 5 | 5 |
+| Carbon(e) | 4.5 | 5 | 4.3 | not in the table | not in the table | 5 |
+| Water | 6.66 | 7.5 | 6.5 | 7 | 7 | 8 |
+| Ammonia | 5 | 6 | 5.2 | 6 | omitted on purpose (p. 445) | 6 |
+| Nitrous gas | 9.66 | 11.5 | 9.3 | 11 | 11 | 12 |
+| Nitrous oxide | 13.66 | 16.5 | 13.7 | 16 | 16 | 17 |
+| Nitric acid | 15.32 | 18 | 15.2 | 17 | 17 | 19 |
+| Carbonic acid | 15.8 | 18 | 15.3 | not in the table | not in the table | 19 |
+| Gaseous oxide of carbone | 10.2 | 11.5 | 9.8 | not in the table | not in the table | 12 |
+| Sulphur | 17 | not in the table | 14.4 | not in the table | not in the table | 13 |
+| Sulphureous acid | 22.66 | not in the table | 19.9 | not in the table | not in the table | not in Plate IV |
+| Sulphuric acid | 28.32 | not in the table | 25.4 | not in the table | not in the table | 34 |
+| Muriatic acid | not in the table | not in the table | not in the table | 9 (chemteam SEC; the OCR of the reprint loses the number) | 18 (IMG p. 444) | not in Plate IV (22 on p. 73, OCR) |
+| Olefiant gas | not in the table | 6 | 5.3 | not in the table | not in the table | 6 |
+| Carburetted hydrogen | not in the table | 7 | 6.3 (from stagnant water) | not in the table | not in the table | 7 |
+| Ether | not in the table | 11 | 9.6 | not in the table | not in the table | not in Plate IV |
+| Alcohol | not in the table | 23.5 | 15.1 | not in the table | not in the table | 16 |
+| Nitrous acid | not in the table (symbol only p. 249) | 29.5 | not in the table | not in the table | not in the table | 31 |
+| Oxynitric acid | not in the table | 24.5 | not in the table | not in the table | not in the table | 26 |
+Notes: (1) The 1807 column rests on a transcription (SEC); the 1810 column is IMG (the oxygen is 6 in both). (2) The muriatic acid cell: the chemteam page gives "Muriatic acid 9" in the table (the IA OCR of the reprint shows no number there), and the 1810 print (IMG, p. 444) prints "Muriatic acid 18" with a symbol of a circle with a bar; so the transcription or the number changed between 1807 and 1810 (not decided; the 3rd ed. scan is needed). The reprint also lists "Oxymuriatic acid 24" and "Hyperoxymuriatic acid 27" which the 1810 print does not list on p. 444. (3) Thomson's 1807 text says "density" ("the density of the atoms"), the 1810 text says "weight" (IMG p. 440 to 445). (4) The numbers in each column are the printed numbers; the columns are not to be read as one author's single set.
+- Differences 1803 to 1805 (script): hydrogen 0; oxygen -0.16; azote +0.2; carbone -0.2; water -0.16; ammonia +0.2; nitrous gas -0.36; nitrous oxide +0.04; nitric acid -0.12; sulphur -2.6; sulphureous acid -2.76; sulphuric acid -2.92; carbonic acid -0.5; oxide of carbone -0.4. The only large change is the sulphur group (sulphur 17 to 14.4). R&H p. 84 to 86 (REC) give reasons for oxygen (5.66 to 5.5 by notebook i. 257), azote (4 from Austin's ammonia 121 : 32; 4.2 from Berthollet's 121 : 29) and carbon (4.5 "probably a miscalculation" of 4.4); they do not give a reason for the sulphur change in the part I read (the OCR of R&H ch. III on sulphur was not read).
+
+## Table of dates, 1789 to 1827 (table report 3.9)
+
+| Date | Event | Document | Label |
+|---|---|---|---|
+| 1789 | Higgins, A Comparative View of the Phlogistic and Antiphlogistic Theories | named in the task; not opened | not reached (source 6) |
+| 1792 to 1794 | Richter, Stöchiometrie | not opened | not reached |
+| 1799 to 1806 | Proust papers | not opened | not reached |
+| 1800 | Davy, Researches: table "Approximations to the Composition and Weight of the aeriform Combinations of Nitrogene" (leaf before p. 567) | IA `researcheschemic00davy`, leaf 593 | IMG |
+| 12 Nov. 1802 | Paper on the atmosphere read (R&H p. 32) | R&H p. 32 | REC |
+| 1802 | 1st ed. of Thomson's System: no Dalton sketch (4.3) | `b21299043` etc. | OCR |
+| 6 Sept. 1803 (Tuesday) | Notebook p. 244 and 248: the first table, 14 entries | R&H Plates 3 and 4 | IMG |
+| 19 Sept. 1803 | Notebook p. 258, table of specific gravities and "Wt. of ult. at." | R&H p. 40 to 42 | REC |
+| 10 Oct. to 13 Nov. 1803 | Notebook p. 305, nitrous gas numbers 36 and 72 | R&H p. 35 | REC |
+| 21 Oct. 1803 (Friday) | Reading of the paper on absorption (R&H p. 1); the date on the page: see 1.6 | R&H p. 1; Memoirs i. 271 ff. | REC / IMG |
+| 22 Dec. 1803 (Thursday) | Notebook p. 262, theory against "Davy's expts"; first lecture at the Royal Institution (R&H p. 44) | R&H p. 43 to 44 | REC |
+| Dec. 1803 to Jan. 1804 | RI lectures: "an outline of the new theory" (R&H p. 3) | R&H only | H, not shown by a lecture note |
+| 6 Aug. 1804 (Monday) | first notebook experiments on carburetted hydrogen from stagnant water | R&H p. 29 | REC |
+| 26 Aug. 1804 (Sunday) | Thomson at Manchester; table of 1804 | Thomson, History ii. 289 to 290 | IMG |
+| 1804 | 2nd ed. of Thomson's System: no Dalton sketch (4.3) | `b22040134_0001`, `_0003` | OCR |
+| 1805 | Memoirs, 2nd series, vol. 1; the table at p. 287 | `memoirsofliterar01lite` | IMG |
+| 1806 | Phil. Mag. xxiii. 351 cited by Thomson 1807 for the numbers 36 and 72 of nitrous gas | named in the 1807 sketch (SEC); not opened | not reached |
+| 1807 | Thomson, System of Chemistry, 3rd ed., iii. 424 to 429 and 451 to 452 | SEC (reprint), 4th ed. IMG for the same sentence | SEC / IMG |
+| autumn 1807 | Thomson and Davy at the Royal Institution; dinner | Thomson, History ii. 293 | OCR |
+| 14 Jan. 1808 (Thursday) | Thomson's paper on oxalic acid read | Phil. Trans. 98, "Read January 14th, 1808", p. 63 ff. | OCR |
+| 28 Jan. 1808 (Thursday) | Wollaston's paper on super-acid and sub-acid salts read | Phil. Trans. 98, p. 96 | OCR |
+| 1808 | New System, Part I; Plate IV | `b33286206_0001` | IMG |
+| 1810 | New System, Part II; 4th ed. of Thomson's System | not read (Part II); 4th ed. IMG | |
+| 1826, 1827 | Davy's address; New System vol. 2 part 1 | not reached | |
+
+## The data behind each number (table report 7.1)
+
+"no source printed" = the page of the print names none. The notebook sources are as R&H print them (REC).
+| Entry | 1805 (p. 287) | 1808 (p. 219) | Notebook 6 Sept. 1803 and R&H (REC) | Thomson 1807 (SEC) |
+|---|---|---|---|---|
+| Hydrogen 1 | unit; no source printed | unit ("expressed in atoms of hydrogen, each of which is denoted by unity", p. 215) | unit | unit |
+| Oxygen | 5.5: no source printed | 7: no source printed; "1 : 7, nearly" (p. 215) from water | 5.66 from Lavoisier's water 85 : 15 (R&H p. 84, class H); 5.5 from notebook i. 257 "84½ to 15½" | 6 from water 14 1/3 : 85 2/3 (no author named in the lines read) |
+| Azote | 4.2: no source printed | 5: no source printed; "1 : 5, nearly" (p. 215) from ammonia | 4 from ammonia 80 : 20 (R&H p. 85: Austin, Phil. Trans. 1788, "121 parts of nitrogen to 32 of hydrogen"); 4.2 from Berthollet 121 : 29 (R&H p. 85, Journ. de Phys. xxix. 177) | 4 from ammonia 80 : 20; "5 instead of 4" if 83 : 17 |
+| Carbone | 4.3: no source printed | 5: no source printed | 4.5: R&H p. 30 "No information is actually given as to the source of the number for carbon"; R&H p. 86: from Lavoisier's carbonic acid 72 : 28 (class H, inference) | not in the table read |
+| Sulphur | 14.4: no source printed | 13: no source printed | 17 from Chenevix 61½ : 38½ (notebook p. 247; also Thenard, Fourcroy named) | not in the table read |
+| Phosphorus | 7.2: no source printed | 9: no source printed | not in the table | not in the table |
+| Earths, alkalis, metals (14 entries of 1808) | not in the table | no source printed on p. 219; p. 220 names Davy for soda and potash being metallic oxides (and the figures "17" and "20" per cent oxygen quoted from his essay) | not in the table | Thomson 1808 (Phil. Trans.) lists soda 24, lime 23, barytes 67 (OCR) |
+| Compounds | no composition printed; no source printed | composition printed on p. 219 and weights by sum (17 of 17 equal); the analyses: "In the sequel, the facts and experiments from which these conclusions are derived, will be detailed" (p. 216): none printed in Part I | compositions: numbers fit the rule (3.2); sources: only the notebook entry of 22 Dec. 1803 for nitrogen oxides ("Davy's expts") | analyses of water, ammonia and the oxides named as "analysis" without author in the lines read; nitrous gas and air numbers 36 and 72 cited to Dalton and "Phil. Mag. xxiii. 351" |
+So: **in the two printed tables of Dalton (1805, 1808, Part I) no source of data is printed for any number**; the sources are in the notebook of 1803 (as R&H print it: Lavoisier, Austin, Berthollet, Chenevix, Thenard, Fourcroy, Davy 1800) and in Thomson 1807 (the analyses of water and ammonia, anonymous). R&H p. 84 to 85 also say that Dalton "adopted" Gay-Lussac and Humboldt's analysis of water (87.4 : 12.6, 6.93 : 1) at "New System i. 274" (this page is in Part II, 1810: **not read**; class H). 87.4/12.6 = 6.937 (agent's computation).
+
