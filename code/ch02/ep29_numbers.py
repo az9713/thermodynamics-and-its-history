@@ -96,11 +96,18 @@ check(1 / a_oz < F(1, 10) and 1 / a_dr < F(1, 10), "inside Desaguliers's tenth (
 print("excess pressure: 1/", float(a_oz), "=", round(float(1 / a_oz), 5), "air (ounce); 1/", round(float(a_dr), 4), "(dram); printed 1/15 =", round(1 / 15, 5))
 # Modern bound (assumption: IAPWS-IF97, saturated vapour at 100 C, v_g = 1.6718 m3/kg; water 999.972 kg/m3)
 beta_mod = 1.6718 * 999.972
-check(close(beta_mod, 1671.7, 0.1), "modern ratio at 1 atm about 1672")
+check(close(beta_mod, 1671.8, 0.05), "modern ratio at 1 atm 1671.8 (1.6718 x 999.972 = 1671.75)")
+# review A, N8: v_g at 101.325 kPa is 1.6729 m3/kg (IAPWS-IF97, 99.97 C); the bound moves by 0.063 %, under 0.1 %
+check(abs(1.6729 * 999.972 / 1671.8 - 1) < 0.001, "v_g 1.6729 at 101.325 kPa changes the bound by < 0.1 %")
+# (2.184a) round-inch reading of Beighton's "superficial Inch" (review A, B10 (b)): 14.8125 x 4/pi lb on a square inch
+sq = 14.8125 * 4 / pi
+check(close(sq, 18.86, 0.005), "14.8125 x 4/pi = 18.86 lb on a square inch")
+hg_in = sq * 0.45359237 * 9.80665 / 0.0254**2 / (13595.1 * 9.80665) / 0.0254
+check(close(hg_in, 38.40, 0.005), "18.86 lb a square inch = 38.40 inches of mercury (13595.1 kg/m3)")
 check(float(lo) > beta_mod, "the whole range 2426.7-2966.0 lies above 1672")
 feed = 1808 * 282 / beta_mod / 38.2
 check(close(feed, 7.98, 0.01), "feed needed at 1672: 7.98 pints")
-check(close(beta / F(beta_mod), 1.597, 0.001), "2669.4 / 1671.7 = 1.597")
+check(close(beta / F(beta_mod), 1.597, 0.001), "2669.4 / 1671.8 = 1.597")
 print("modern bound", round(beta_mod, 1), "; feed for it", round(feed, 2), "pints; ratio", round(float(beta) / beta_mod, 3))
 check(close(F(14000) / 16, 875, 0), "Belidor art. 1317: 14000 / 16 = 875")
 

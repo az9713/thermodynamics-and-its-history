@@ -1769,12 +1769,14 @@ Format: id | claim | class | source | type | quote | translation | edition opene
 
 ### L-T4
 - claim: Amontons rates a horse as a continual power of 60 livres going one lieue per hour, and a man as 12½ livres going ¼ lieue per hour, about 1/6 of a horse.
+- correction (ch02 repair, page image p. 121): the page prints ¾ de lieuë, not ¼; the man goes ¾ lieue per hour.
 - class: content of a paper
 - source: same, pp.120-121
 - type: D
 - quote: see p.120 and p.121 quotes in §4.
 - edition opened: leaves 292-293, IMG
 - note: lieue not defined; the two printed ratings give 1/19.2, not 1/6.
+- correction (ch02 repair, page image p. 121): the page prints ¾ de lieuë, not ¼; the two printed ratings give 1/6.4, about 1/6 (review A, B5).
 
 ### L-T5
 - claim: Amontons states that friction is proportional to load, not to the area in contact (in the moulin-à-feu memoir).

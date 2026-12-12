@@ -51,7 +51,7 @@ check(F(10, 30) == F(1, 3), "10 pounds = 1/3 of 30 pounds a year")
 # Savery's letter: 19 March 1704/5 OS = 30 March 1705 NS; days after Papin's letter of 15 Jan 1705 (NS)
 check(date(1705, 3, 19) + timedelta(days=11) == date(1705, 3, 30), "19 Mar 1704/5 OS = 30 Mar 1705 NS")
 check((date(1705, 3, 30) - date(1705, 1, 15)).days == 74, "74 days after 15 Jan 1705")
-check(1759 - 1708 == 51, "1708 to 1759 = 51 years")
+check(1759 - 1708 == 51 and 1759 - 1709 == 50, "1708 to 1759 = 51 years; 50 if the year is 1708/9 read as 1709")
 
 print("\n== 2. The pump DD and the air vessel NN (Papin 1707, pp. 15 to 20) ==")
 DD = pi * 10 ** 2 * 16                      # cubic pouces; diameter 20, stroke 16

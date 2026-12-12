@@ -231,17 +231,18 @@ check(F(255, 8) + 5 == F(295, 8), "+ 5 s = 36 s 10 1/2 d")
 check(close(F(365, 365 - 86), 1.308, 0.0005), "365/279 = 1.308 against 'le quart'")
 check(F(24, 10) == F(12, 5), "24/10 = 2.4 men (printed 'deux')")
 check(F(3, 2) / F(1, 2) == 3 and 3 * 3600 == 10800, "1 1/2 pied in 1/2 s = 3 pieds/s = 10800 pieds an hour")
-check(F(60 * 1, 1) / (F(25, 2) * F(1, 4)) == F(96, 5), "60 x 1 : 12 1/2 x 1/4 = 19.2")
+# p. 121 prints "3/4 de lieue" (page image, leaf 293; ch02 repair)
+check(F(60 * 1, 1) / (F(25, 2) * F(3, 4)) == F(32, 5), "60 x 1 : 12 1/2 x 3/4 = 6.4")
 # The lieue implied by each statement (pieds); the book adopts none
 lieue_turn_mid = PI7 * 10 * 400
 lieue_turn_out = PI7 * 12 * 400
-lieue_quarter = 4 * 10800
+lieue_three_q = F(4, 3) * 10800
 lieue_sixth = F(6) * F(25, 2) * 10800 / 60
 check(lieue_turn_mid == 12571 + F(3, 7) and close(lieue_turn_out, 15085.7, 0.1), "400 turns: 12571 (10 pieds), 15086 (12 pieds)")
-check(lieue_quarter == 43200 and lieue_sixth == 13500, "'1/4 lieue': 43200; '1/6 of a horse': 13500")
-check(close(F(lieue_quarter) / lieue_turn_mid, 3.4, 0.05), "43200 is 3.4 times 12571 3/7")
+check(lieue_three_q == 14400 and lieue_sixth == 13500, "'3/4 lieue': 14400; '1/6 of a horse': 13500")
+check(close(F(lieue_three_q) / lieue_turn_mid, 1.1455, 0.0001), "14400 is 1.1455 times 12571 3/7")
 print("lieue implied: 400 turns at diameter 10 pieds ->", float(lieue_turn_mid), "; at 12 ->", round(float(lieue_turn_out), 1),
-      "; man '1/4 lieue' ->", lieue_quarter, "; '1/6' ->", lieue_sixth, "(lieue de Paris 1674: 12000)")
+      "; man '3/4 lieue' ->", lieue_three_q, "; '1/6' ->", lieue_sixth, "(lieue de Paris 1674: 12000)")
 check(close(F(60 * 12000) / (F(25, 2) * 10800), 5.33, 0.005), "with 12000 pieds: horse/man = 5.33")
 # 1702: about a third
 check(F(30, 3) == 10 and close(F(28, 3), 9.33, 0.005), "1/3 of 30 = 10; of 28 = 9.33")

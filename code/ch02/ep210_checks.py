@@ -120,6 +120,8 @@ check(F(1, 10) == F(1, 10), "steam never above 1/10 stronger or weaker than air 
 area3 = pi / 4 * 36 ** 2                      # square inches (float: pi)
 pb = 1400 / area3
 check(close(area3, 1017.88, 0.01) and close(pb, 1.375, 0.001), "1400 lb on a 3-ft circle: 1.375 lb per square inch")
+check(1.375 < pb <= 1.376, "upper bound printed as 1.376 (1400/1017.876 = 1.37541; review A, N12)")
+check(close(686 / 704, 0.97443, 0.000005) and close(38 / 39, 0.97436, 0.000005), "686/704 = 0.97443 against 38/39 = 0.97436")
 pb400 = 400 / area3
 check(close(pb400, 0.393, 0.001), "400 lb: 0.393 lb per square inch")
 # head of water over the holes, with Smeaton's 0.579 oz a cubic inch (p. 111)
@@ -299,6 +301,7 @@ man = 640 * 10
 check(man == 6400 and 5 * man == 32000, "(2.238) man 6400 lb-ft a minute; horse 32 000")
 griff = 32 * 112 * 6 * 16
 check(griff == 344064 and close(F(griff, 32000), 10.75, 0.005) and close(F(griff, 6400), 53.76, 0.005), "(2.239) Griff 344 064 = 10.75 horses = 53.76 men")
+check(close(F(30, 7), 4.286, 0.0005), "30/7 = 4.286 (Smeaton p. 167 prints 4,28)")
 check(close((F(30, 7)) ** 2, 18.37, 0.005) and close(F("18.3") / 5, 3.66, 1e-9), "(30/7)^2 = 18.37, printed 18,3; /5 = 3.66 = 3 2/3")
 
 # ===========================================================================

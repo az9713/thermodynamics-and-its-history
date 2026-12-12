@@ -12877,6 +12877,7 @@ All recomputations: `scripts/calc.py` (Python, `fractions.Fraction`, SymPy for B
 - p. 118-119 Exp. IV: tubes 1 ft → 8 ft; burning coals instead of boiling water: larger spring gain.
 - p. 119-120 Exp. V: 5 men × 200 l = 1000 l; horses (4 at a time, relays) die after ~6 h/24 h, ~6 lieues; 16 horses for day and night; **1 horse = 60 livres continuous at 1 lieue/hour**; horse cost ≈ 40 sols per working day.
 - p. 120-122 Exp. VI: glass polishers: mean force 25 l at 3 pieds/s for 10 h of 12; **1 man = 12½ l at ¼ lieue/hour ≈ 1/6 of a horse**; polishing data; **friction ∝ load, not area** (p. 122).
+- correction (ch02 repair, page image p. 121): the page prints ¾ de lieuë, not ¼; the man is 12½ l at ¾ lieue/hour; 60×1 : 12½×¾ = 6.4, which fits "environ la sixième partie" (review A, B5).
 - p. 122-123 Problème: equilibrium of equal weights on a half wheel = sum of sines / (whole sine × number).
 - p. 123-126 Description: the moulin à feu (Fig. 4, plate "Mem. de 1699 Page 123"); net head 5 pieds 3 pouces 2 lignes; resistance = 11/14 of water weight; 12 000 l → 9428 4/7 l; wheel 12 ft diam., 12 ft long, cells 2 ft deep → 13 200 l water; = 157 horses at 1 lieue/h; at 36 s/revolution (Exp. III) → **39 horses or 234 men**; wood cost under 78 l per 24 h.
 
@@ -12895,6 +12896,7 @@ All recomputations: `scripts/calc.py` (Python, `fractions.Fraction`, SymPy for B
 6. Amontons: "first measurement of pressure rise of air between cold and boiling water" — the memoir measures a rise of ≈ 10 pouces Hg over the atmosphere (9 pouces 10 lignes read + 2 lignes correction, p. 114). In 1702 (p. 155) he states this 1699 figure was wrong in general ("me porterent pour lors à croire …") and replaces it with "environ le tiers" of the load.
 7. Amontons's computation has internal approximations: 6 pieds 4 pouces 10 lignes printed vs 6 pieds 5 pouces computed (p. 125, 2 lignes); "deux hommes" for 24 h where 24/10 = 2.4 (p. 121); horse cost 36 s 10½ d computed vs "près de 40 s" (p. 120, includes maréchal and bourlier, unpriced).
 8. Amontons's man/horse ratio printed "environ la sixième partie" (p. 121) vs 60×1 : 12½×¼ = 19.2 if the same lieue — the 1/6 is not the ratio of the two printed ratings. See L-T4 note.
+- correction (ch02 repair, page image p. 121): the page prints ¾ de lieuë, not ¼; 60×1 : 12½×¾ = 6.4, not 19.2; the printed 1/6 agrees with the two printed ratings (review A, B5).
 9. Smeaton p. 116 quotes effect of No. 25 as **785**; Table I p. 115 prints **783**.
 10. Smeaton p. 166: "a load of 17,25 lb" then "multiplied by 17,52 lb, makes … 1287" — 73,45×17,52 = 1286.8 (matches); 17,25 gives 1267.
 11. Smeaton p. 166-167: "76800; which is 19 times greater" — computed 19.89; he then uses √ = 4,46 = √19.89 (not √19 = 4.36).
@@ -12985,6 +12987,7 @@ p.114 (leaf 286) IMG
 - data: bore "gueres que demi ligne de diametre"; mercury at B "trois pouces plus haut qu'en E"; on heating "neuf pouces plus haut que B" when water begins "à fremir", "neuf pouces dix lignes lorsqu'elle a été entierement boüillante".
 - premise (quote): "3°. Que la chaleur de l'eau boüillante n'augmente la force du ressort de l'air que jusqu'à lui faire soûtenir environ le poids de dix pouces en hauteur de mercure, ou de onze pieds huit pouces d'eau plus que le poids de l'atmosphere."
 - step: 9 pouces 10 lignes read + "deux lignes qui manquent aux dix pouces" lost by dilatation → 10 pouces. Margin: "On suppose que le poids de l'eau est à celui du mercure comme 1. à 14."
+- correction (ch02 repair, page image p. 114, leaf 286): the two lignes are "la quantité dont l'air diminuë son ressort en se dilatant pour remplacer le mercure qui monte de B en F", the spring that the air loses as it expands, not a dilatation of the glass (review A, B5).
 - number: 10 pouces Hg × 14 = 140 pouces = 11 pieds 8 pouces (computed = printed).
 - 4°: free air grows "d'environ le tiers de sa masse" (Mariotte).
 - names: "M. Mariotte" — use of work (Mariotte's law).
@@ -13019,8 +13022,11 @@ p.120 (leaf 292) IMG
 p.121 (leaf 293) IMG
 - data: "la volée de leur fléche … est ordinairement d'un pied & demi, & le tems … une demie seconde"; 1/6 of time lost; "des douze heures, on n'en doit gueres compter que dix, pendant lesquelles leur travail équivaut à l'élevation continuelle d'un fardeau de 25. l. à trois pieds par seconde."
 - conclusion (quote): "Que pour entretenir un semblable travail pendant 24. heures, il faudroit deux hommes; & qu'ainsi un homme seul ne tient lieu que d'une puissance continuelle de 12 l. 1/2 faisant 1/4 de lieuë par heures; c'est à dire, environ la sixieme partie du travail d'un cheval."
+- correction (ch02 repair, page image p. 121): the page prints ¾ de lieuë, not ¼; the quote reads "faisant ¾ de lieuë par heures" (review A, B5).
 - translation (by the agent): "That to keep up such work for 24 hours two men would be needed; and that thus one man alone counts only as a continual power of 12½ l. going ¼ league per hour; that is, about the sixth part of the work of a horse."
+- correction (ch02 repair, page image p. 121): the page prints ¾ de lieuë, not ¼; the translation reads "going ¾ league per hour" (review A, B5).
 - gap: 1½ ft per ½ s = 3 ft/s ✓; 24/10 = 2.4 men, printed 2. 12½ l at ¼ lieue/h vs horse 60 l at 1 lieue/h = ratio 1/19.2, not 1/6 (no lieue defined; the 1/6 is not derivable from the two printed ratings). 25 l × 3 ft/s → ½ (two men): 12½ l at 3 ft/s = 10 800 ft/h; = ¼ lieue/h only if 1 lieue = 43 200 pieds = 7200 toises (not a lieue of the time; conversion not found in the source).
+- correction (ch02 repair, page image p. 121): the page prints ¾ de lieuë, not ¼; the ratio is 1/6.4, about 1/6; 12½ l at 3 ft/s = 10 800 ft/h = ¾ lieue/h if 1 lieue = 14 400 pieds (review A, B5).
 - polishing data: polissoir 6 pouces² pressed 28 l: 23 l (fort), 20 l (foible); pressed 30 l: 26 l (foible); 11 pouces², 28 l: 25 / 23; 24 pouces², 28 l: 25 / 23; same 30 l: 28 / 25.
 
 p.122 (leaf 294) IMG
@@ -13183,12 +13189,14 @@ p.166-168 IMG — man and horse equivalents (windmill sails).
 
 ### L-T4
 - claim: Amontons rates a horse as a continual power of 60 livres going one lieue per hour, and a man as 12½ livres going ¼ lieue per hour, about 1/6 of a horse.
+- correction (ch02 repair, page image p. 121): the page prints ¾ de lieuë, not ¼; the man goes ¾ lieue per hour.
 - class: content of a paper
 - source: same, pp.120-121
 - type: D
 - quote: see p.120 and p.121 quotes in §4.
 - edition opened: leaves 292-293, IMG
 - note: lieue not defined; the two printed ratings give 1/19.2, not 1/6.
+- correction (ch02 repair, page image p. 121): the page prints ¾ de lieuë, not ¼; the two printed ratings give 1/6.4, about 1/6 (review A, B5).
 
 ### L-T5
 - claim: Amontons states that friction is proportional to load, not to the area in contact (in the moulin-à-feu memoir).

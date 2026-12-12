@@ -18,10 +18,12 @@ JS = r"""() => {
    const mw = parseFloat(getComputedStyle(s).minWidth) || 0; const w = Math.max(s.getBoundingClientRect().width, mw);
    if (w > col + 1) out.push({w: Math.round(w), col: Math.round(c.clientWidth), tag: (it.math.match(/\\tag\{([^}]*)\}/)||[])[1], tex: it.math.slice(0, 90)});
  }
- const err = document.querySelectorAll('mjx-merror').length;
+ // MathJax 3 SVG output marks a TeX error with the attribute data-mjx-error and makes no mjx-merror element (ch02 review A, N1)
+ const errs = [...document.querySelectorAll('[data-mjx-error], mjx-merror')].map(e => e.getAttribute('data-mjx-error') || 'merror');
+ const err = errs.length;
  const imgs = [...document.images].filter(i => !(i.complete && i.naturalWidth > 0)).map(i => i.src);
  const wide = [...document.querySelectorAll('img,figure,table,svg.fig')].filter(e => e.getBoundingClientRect().right > document.body.getBoundingClientRect().right + 1).length;
- return {col: Math.round(col), overflow: out, merror: err, badimg: imgs, wideblocks: wide, nimg: document.images.length,
+ return {col: Math.round(col), overflow: out, merror: err, merrors: errs.slice(0, 10), badimg: imgs, wideblocks: wide, nimg: document.images.length,
          nfig: document.querySelectorAll('figure').length};
 }"""
 def port_open():

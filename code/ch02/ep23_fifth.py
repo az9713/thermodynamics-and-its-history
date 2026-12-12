@@ -106,6 +106,7 @@ mean_force = W5 / 0.8 * FULL
 check(close(mean_force, 179.3, 0.05), "(2.46) mean force over the best stroke 179.3 lb")
 rel = (0.5 - W5) / 0.5
 check(close(rel, 0.0438, 0.00005), "(2.46) 0.4781 is 4.38 % below 1/2")
+check(close((0.5 - W5) / W5, 0.0458, 0.00005), "Fig. 2.12 caption: 1/2 is 4.58 % above 0.4781")
 print("     x 300 lb x 1 pes =", round(work_lbft, 1), "; mean force over 4/5 pes =", round(mean_force, 1),
       "lb; below 1/2 by", round(100 * rel, 2), "%")
 # (2.51) the other reading: compare with the void over the same stroke s* (not the whole stroke)
