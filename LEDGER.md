@@ -8372,3 +8372,770 @@ Weekdays by `dates.py` and `dates2.py` (both print PASS). Type D is a document o
 
 ---
 
+---
+
+# Chapter 8, "Rumford: heat without limit" (1785 to 1814)
+
+Copied by script (`code/ch08/ch08_copy_step6.py`), word for word, from the four step 6 reports (`EVIDENCE.md` Part 13). Cite a row of this chapter as `8:L-R8-1`, `8:L-E8-1`, `8:L-D8-1`, `8:L-V8-1`.
+
+## Marks of the S6c agent (chapter 8; written by the integration agent, not by a step 6 agent)
+
+1. **The number "37 lb. 7 oz. Troy, = 181920 grains" (Phil. Trans. 88, p. 93, first printing, IMG, crop compared by the S6c agent).** The print reads "(see his Treatise on Heat, p. 321,) 37 lb. 7 oz. Troy, = 181920 grains, of water". 181920 grains is 31 lb 7 oz (31 x 5760 + 7 x 480); 37 lb 7 oz is 216480 grains. The product that follows (x 2 1/10 = 382032) uses 181920. The reprint of 1870 (Complete Works vol. 1 p. 484, IMG) repeats it. Crawford's own page (Treatise, 2nd ed. 1788, p. 321) was not opened. The book prints the figure as printed and the two computed values side by side; it does not correct it silently. The other printed-against-computed flags of the rumford report (L-R8-7, L-R8-9, L-R8-11, L-R8-28; all kept as printed): 1798, 15.2 lb for the water row against 15.625 (total 26.58 against 27.00); 188060 grains for 26.58 lb against 186060; "1/948" against 946.1; "824" grains per half hour against 829; specific heat 0.1100 against 0.1076 by the plain mixture (Crawford's loss correction is not printed); 1799, "(32 + 140) 162" against 172 and "only 60 short of boiling" against 50 (40 with 172; the reprint of 1870 prints 172 and 40, by OCR); three OCR misreadings of the 1799 weights corrected on the image. The seven printed-against-computed lines of the 1804 paper are in L-E8-5 and in section 5e of the enquiry report.
+2. **"Rumford measured the mechanical equivalent of heat in 1798" is not supported.** The paper prints no work, no force of the horses, no friction coefficient and no ratio of work to heat (rumford report A6; L-R8-12, L-R8-18). The figure 1034 foot-pounds is Joule's computation of 1849 to 1850 (Phil. Trans. 140, p. 62, IMG): Watt's 33,000 foot-pounds a minute x Rumford's 150 minutes = 4,950,000, divided by 26.58 lb x 180 degrees = 1034.61 (Joule prints 1034). With the total 27.00 it is 1018.5. Joule's own value in the same paper is 772. Joule quotes the Abridged edition, which differs from the first printing in five places (L-R8-33, L-R8-34). Step 5 row `A:Rumford:P1.R2` already says the figure is Joule's.
+3. **Reading date of the paper of 1804 (resolved on the page image).** Phil. Trans. 94, p. 77 prints "Read February 2, 1804." (compared by the S6c agent, IMG; the digit 2 is printed in the old form). 2 Feb. 1804 was a Thursday, the day of the other meetings in the volume; 3 Feb. 1804 was a Friday. Rumford's Historical Review (Complete Works vol. 2 p. 234, IMG by the enquiry agent) says "the 3d of February". The book uses 2 Feb. 1804 (type D, the print; the abstract agrees) and shows 3 Feb. as Rumford's later statement (type R). Row L-E8-1.
+4. **Dates in the quarrel with Leslie.** Leslie's dedication is dated "20th March, 1804" on Leslie's own page (IMG by the enquiry agent); Rumford writes "the 20th of May, 1804" (Complete Works vol. 2 p. 236, IMG). The difference is 61 days (20 March was a Tuesday, 20 May a Sunday). The book uses 20 March (Leslie's print, type D) and shows 20 May as Rumford's statement (type R); Rumford's argument on the date of publication rests on the May date. The Moniteur date of the "Reflections on Heat" has three values in the Complete Works: 26 June 1804 (source note), 28 June (computed from 9 Messidor an XII, checked by the S6c agent), 29 June (Historical Review); "6th Messidor (June 26)" computes to 25 June. The five earlier Republican dates of the Institute convert correctly (enquiry agent). The Moniteur was not opened. The book prints none of the three as the day of the issue (L-E8-18).
+5. **Davy's ice: two experiments, not one (IMG pp. 16 and 18 to 20 by the davy agent).** Experiment II (p. 16) rubs two blocks of ice on each other in air: ice at 29 degrees, water at 35 degrees, no scale, no mass, no time. Experiment III (pp. 18 to 20) is a clock-work wheel on a thin metal plate in an exhausted receiver ("a vacuum nearly perfect was, I believe, made"); the ice is not rubbed. "Davy melted ice by friction in a vacuum" joins the two; it is not supported by the page (L-D8-2, L-D8-3). The "withdrew the essay" story is third hand: John Davy 1836 p. 80 (IMG) writes that Dr. Hope told him Davy said he would "joyfully relinquish" his later reputation "were it possible to withdraw these essays"; the verb "withdrew" is not on the page, and the fault that John Davy names is Experiment I (light), not the heat experiments (L-D8-11). Page 212 of the volume (compared by the S6c agent, IMG: "Long before I was acquainted with these discoveries, or Count Rumford's experiments on friction ... my first knowledge of him arose from a letter written in April 1798 ... his first knowledge of Count Rumford's paper was conveyed by my answer ... independently conceived ... pupil to a surgeon-apothecary in the most remote town of Cornwal") is by the editor Beddoes, not by Davy. The Addenda page (leaf 226) is misprinted "179" (true p. 199 by sequence), is unsigned, and is attributed to Davy only by "my essay" (L-D8-5). John Davy's "twenty months later" (1839) against "published early in 1799" cannot both be exact (L-D8-13).
+6. **Marriage of Rumford and Marie-Anne Lavoisier: 24 Oct. 1805 against 22 Oct. 1805.** Rumford's letter of "Paris, 25th October, 1805, Rue d'Anjou, No. 39" says "which in fact took place yesterday" (Ellis p. 548; compared by the S6c agent, IMG; the OCR reads "15th"). His letter of 24 Oct. 1809 says "to-day four years" (Ellis p. 566, IMG by the lives agent). Both give 24 Oct. 1805 (a Thursday; 2 brumaire an XIV). Guizot 1859 p. 418 (IMG by the lives agent) and Grimaux p. 335 (OCR) give 22 Oct. 1805 (a Tuesday); Ellis p. 579 marks the difference "[a discrepancy of date]". The book uses 24 Oct. 1805 (type D, Rumford's own letters) and shows 22 Oct. as type R and H. No civil act and no contract was found (L-V8-9). **Separation.** The day 30 June 1809 rests on one source (Guizot p. 419, through Ellis p. 564, IMG); Rumford's letter of 24 Oct. 1809 says he has been away from her "for the last six months", about three months earlier (L-V8-11). **No document read says "divorced"**: Ellis writes "separation" and, in his own words, "repudiated"; Guizot writes "séparation ... à l'amiable". The book writes "separated" and states that a divorce would need a French civil act that was not found. The claim of James (2023) that they "divorced" (`EVIDENCE.md` line 148) is not supported by a document read. **The name:** the contract, as Guizot reports it (R), says "madame Lavoisier de Rumford"; in 1808 she asked to keep "le nom de Lavoisier" (L-V8-10). Nothing found says she refused the name Rumford.
+7. **The boiling-water story** is Rumford's own letter of 24 Oct. 1807 (Ellis p. 560, IMG): "she goes and pours boiling water on some of my beautiful flowers". The flowers are his (L-V8-12). **"What a singular destiny for the wife of two Philosophers!!"** (`EVIDENCE.md` line 148, "contemporary document (1804 letter)") was not found in Ellis, Bence Jones, Guizot or Grimaux by the lives agent: the book does not print it as a document.
+8. **Source 5 (first printings and translations: Bibliothèque britannique, Nicholson's Journal, the Annales de chimie notice, Scherer) was reached by no agent.** It is listed in "Not found". The book does **not** claim an order of first printing between Rumford and Davy. The dates in documents: Rumford's paper "Read January 25, 1798" (the issue day of Phil. Trans. vol. 88 is not printed in the scan); Davy's letter to Beddoes "April 1798" and Beddoes's answer, which told Davy of the paper, no date (p. 212); Davy's Addenda "long before the publication" of Rumford's paper, no date; John Davy's note-book "four months of chemistry" (R, 1836). No document gives a day for Davy's experiments. The volume of Beddoes is dated 1799 (title page) and has no day or month.
+9. **Engagement of Davy (tie, 1801).** The map says type H; the documents are type D (Rumford's letter of 16 Feb. 1801, Davy's letters of 31 Jan. and 8 Mar. 1801, the minute of 16 Feb. 1801), printed in Bence Jones 1871 (H) and John Davy 1836 (R); the originals were not opened (flag E1). Dates: managers' resolution 16 Feb. 1801 (a Monday, BJ p. 321, IMG); Davy arrives 11 Mar.; Garnett's resignation accepted 15 June; Young authorised 6 July. First lecture 25 April 1801 (a Saturday; BJ p. 322 says "Tuesday evening, April 25", IMG: the weekday or the day is wrong). Salary: "100l." (BJ p. 318) against "one hundred guineas" (BJ p. 321), two figures for one resolution (100 and 105 pounds). Rumford left England on 9 May 1802; no minute or letter of the time records a quarrel with the managers; the statements of a quarrel are of 1815 (obituaries) and Bence Jones denies it (L-V8-5).
+10. **Fordyce 1785 reports one experiment**, not "experiments" (as Rumford 1799 p. 180 writes), and does not use the words "latent heat"; the inference to latent heat on 1799 p. 186 is Rumford's (L-R8-24, L-R8-31). The 1799 first run (winter 1787) gave a gain of 1/35904 (0.134 grain); Rumford explains it by moisture or currents without a test (L-R8-20). The "one part in a million" is a claim about the balance (p. 187: "one millionth part" would "certainly" have been found; 1/700000 measured), with no scatter and no count of repeats printed (L-R8-25).
+11. **Words.** "Rumford disproved the caloric theory" is not supported: 1797, "I dare not take upon me to decide" (L-E8-16); 1798, he asks "What is heat?" and writes that a source that is "inexhaustible" "cannot possibly be a material substance" and cannot be conceived "except it be MOTION" (L-R8-13 to L-R8-16); 1799, "I cannot help entertaining doubts" and does not "conceive it to be sufficiently proved" (L-R8-27, OCR); 1804, the vibration is a condition, "an hypothesis of ancient date" (L-E8-9), and the target is the accumulation and exchange of a substance (L-E8-11). The sentences that join the two halves ("opposed caloric in 1798, held the vibration theory in 1804") are in later texts (L-E8-18, L-E8-19, OCR). The title spelling is "Inquiry" in 1798 and 1799 and "Enquiry" in 1804 (each print).
+12. **Rows that repeat a row of an earlier chapter, or of this chapter (reuse the id in the chapter text).** Lavoisier's marriage to Marie-Anne on 16 Dec. 1771 = `5:L-V5-19`. The execution of 8 May 1794 = `5:L-V5-24`. The Kirwan translation of 1788 by Marie-Anne = `7:L-V7-8`. The plates of the Traité engraved by Marie-Anne = `6:L-V6-21`. Lavoisier's words in the Traité "nous ne sommes pas même obligés de supposer que le calorique soit une matière réelle" (tome 1 pp. 5 to 6), which Rumford quotes in the "Reflections" (OCR) = `7:L-C7-17`; the Traité names caloric on tome 1 p. 5 = `7:L-C7-16`. Crawford's mixture rule (1779 pp. 18 to 22) is in the inputs report 2.4 of chapter 7, not in a ledger row. Crawford 1788 p. 321 (the wax experiment that Rumford quotes) has no row; it was not opened. Inside chapter 8: L-E8-15 = L-V8-8 (Rumford on Lavoisier, 1797); L-D8-6 and L-D8-7 = L-V8-1 (Beddoes 1799); L-D8-12 = L-V8-2 (Davy's note-book of Aug. 1799). The ties of Cavendish with Davy are in `EVIDENCE.md` lines 3274 to 3362 (the lives agent reused them).
+13. **Images (lives report part 9).** Public-domain by Commons: Gainsborough's Rumford (1783, Fogg), Bozio (MET, CC0 as stated), after Kellerhoven, the birthplace at Woburn (DPLA, 1930) and HABS (1940), Gillray's lecture of 1802 (persons shown not checked), Lawrence's Davy (1821, Royal Society) and Pickersgill's copy (RI). Excluded: Wellcome files (CC BY), "Portrait of Sir Humphry Davy.jpg" (CC BY-SA 4.0), the Dowry Square photographs and plaque (CC BY-SA 3.0), "Count Rumford's cradle" (CC BY-SA 3.0). Not found: Marie-Anne as Countess Rumford, her house in the Rue d'Anjou (pulled down in 1841), the Munich monument, the Pneumatic Institution.
+14. **What the S6c agent compared on the page image (4 items, all agree):** (a) the number of mark 1 (Phil. Trans. 88 p. 93); (b) the reading date of mark 3 (Phil. Trans. 94 p. 77); (c) the quote of mark 5 (Beddoes 1799 p. 212; leaf 243, scratch folder `~/AppData/Local/Temp/claude/s/ch08/davy/`); (d) the tie quote of mark 6 (Ellis p. 548, leaf 588). The other items are as the agents marked them (IMG or OCR). The dates, weekdays and arithmetic of this list are asserted by `code/ch08/ch08_copy_step6.py` when it runs.
+
+
+## Rows from the rumford report (prefix L-R8; a table)
+
+| ID | claim | class | source | type | quote | edition, label | note |
+|---|---|---|---|---|---|---|---|
+| L-R8-1 | 1798 paper: title, author line, date of reading 25 Jan. 1798 (Thursday) | -- | Phil. Trans. 88, p. 80 | D | "An Inquiry concerning the Source of the Heat which is excited by Friction. By Benjamin Count of Rumford, F.R.S. M.R.I.A." "Read January 25, 1798." | first printing, jstor-106970, IMG | the word is "Inquiry" (not "Enquiry"). Year of the Munich work not printed. |
+| L-R8-2 | the work was done at the Munich arsenal during the boring of cannon | -- | p. 81 | D | "in the workshops of the military arsenal at Munich" | first printing, IMG | boiling point "at Munich" 210 degrees (p. 92). |
+| L-R8-3 | specific heat of the gun-metal chips and slips: 0.1100 by Crawford's rule | use of work (Crawford named) | p. 82 footnote | D | "calculated according to the rule given by Dr. CRAWFORD" | first printing, IMG | simple mixture gives 0.1076 (2 % off); the correction of Crawford's rule is not printed. |
+| L-R8-4 | the hollow cylinder weighed 113.13 lb avoirdupois | -- | p. 84 | D | "113.13 lb. avoirdupois" | first printing, IMG | OCR read "113a 3lb". |
+| L-R8-5 | normal pressure about 10000 lb; about 32 turns per minute by horses; 960 turns in 30 minutes | -- | p. 85 | D | "equal to the weight of about 10000 lb. avoirdupois"; "(by the force of horses,) at the rate of about 32 times in a minute" | first printing, IMG | "about" in print: estimates. |
+| L-R8-6 | Experiment 1: 60 degrees to 130 degrees in 30 minutes; cooling table to 110 degrees at 41 minutes | -- | pp. 85 to 86 | D | "almost instantly to 130 degrees" (p. 86) | first printing, IMG | 13 cooling readings (A2). |
+| L-R8-7 | dust 837 grains Troy; "1/948 th part"; 948 x 70 = 66360 | -- | p. 87 | D | "1/948 th part" | first printing, IMG | computed 1/946.1 (flag, 0.2 %). |
+| L-R8-8 | Experiment 3: water 18.77 lb to boiling in 2 h 30; readings 107, 142, 178, 200 degrees | -- | pp. 91 to 92 | D | "it ACTUALLY BOILED" | first printing, IMG | OCR read "18,771b". |
+| L-R8-9 | heat budget: 15.2 + 10.37 + 1.01 = 26.58 lb of ice-cold water heated 180 degrees | -- | p. 93 | D | "Total quantity of ice-cold water which, with the heat actually generated by friction, and accumulated in 2 hours and 30 minutes, might have been heated 180 degrees, or made to boil: 26.58" | first printing, IMG; reprint 1870 (Complete Works vol. 1 p. 484) IMG: same | 15.2 against 15.625 computed (flag). No estimate for the box or for dispersed heat (N.B., p. 93). |
+| L-R8-10 | Crawford's wax experiment as quoted: 181920 grains of water heated 2 1/10 degrees by 26 grains of wax | use of work | pp. 93 to 94 | D | "In one of Dr. CRAWFORD's experiments, (see his Treatise on Heat, p. 321,)" "37 lb. 7 oz. Troy, = 181920 grains" | first printing, IMG | 37 lb 7 oz Troy = 216480 grains; 181920 = 31 lb 7 oz (flag). Crawford's page not opened. |
+| L-R8-11 | 26.58 lb avoirdupois = 188060 grains; 2303.8 grains of wax needed; 245 grains per candle in 150 min; 9 candles burn 2205 grains | -- | pp. 94 to 95 | D | "2303.8" | first printing, IMG | 26.58 x 7000 = 186060 (flag, 1.1 %). |
+| L-R8-12 | "could easily be carried round by the force of one horse"; two horses used | -- | p. 95 | D | "the machinery used in this experiment could easily be carried round by the force of one horse, (though, to render the work lighter, two horses were actually employed in doing it,)" | first printing, IMG | no force, no foot-pound in the paper. |
+| L-R8-13 | the source of heat "appeared evidently to be inexhaustible" | judgement in print | p. 99 | D | "*inexhaustible*" | first printing, IMG | -- |
+| L-R8-14 | heat cannot be a material substance | judgement in print | p. 99 | D | "cannot possibly be a *material substance*" | first printing, IMG | inference from "inexhaustible" (A9). |
+| L-R8-15 | the only thing Rumford can conceive for heat is motion | judgement in print | p. 99 | D | "except it be MOTION" | first printing, IMG | small capitals. |
+| L-R8-16 | Rumford asks "What is heat?" and about "caloric" | judgement in print | p. 98 | D | "What is heat?--Is there any such thing as an *igneous fluid*?--Is there any thing that can with propriety be called *caloric*?" | first printing, IMG | the question form. |
+| L-R8-17 | Rumford names no predecessor except Crawford (and Newton as a model) | -- | p. 100 | D | "I have made no mention of the names of those who have gone over the same ground before me" | first printing, IMG | -- |
+| L-R8-18 | the 1798 paper prints no work-to-heat number | (priority test) | whole paper | H (agent) | -- | first printing, IMG | priority case 15: not supported (A6). |
+| L-R8-19 | 1799 paper: title, date, author line; read 2 May 1799 (Thursday) | -- | Phil. Trans. 89, p. 179 | D | "An Inquiry concerning the Weight ascribed to Heat. By Benjamin Count of Rumford" "Read May 2, 1799." | first printing, jstor-107032, IMG | -- |
+| L-R8-20 | first run (winter 1787): bottle A (water) heavier after freezing | -- | pp. 180 to 182 | D | "I found that the bottle A very sensibly preponderated" | first printing, IMG for p. 181 to 182 | 1/35904 of 4811,23 grains = 0.134 grain; OCR read 4811,25. |
+| L-R8-21 | balance of the Elector Palatine Duke of Bavaria; winter of 1787 | tie (patron) | p. 180 | D | "an excellent balance, belonging to His most Serene Highness the Elector Palatine Duke of Bavaria; early in the beginning of the winter of the year 1787" | first printing, OCR | page not viewed. |
+| L-R8-22 | Blagden: Rumford wrote to him; Blagden expressed doubts; Rumford learned how dangerous it is to conclude from single experiments | tie | p. 182 | D | "how very dangerous it is, in philosophical investigations, to draw conclusions from single experiments" | first printing, IMG | letters not seen. |
+| L-R8-23 | the test of the balance with two gilt brass globes of 4975 grains each at 61 and 26 degrees | -- | p. 185 | D | "These globes, which weighed 4975 grains each" | first printing, IMG | -- |
+| L-R8-24 | Rumford infers that Fordyce's gain must come from the loss of latent heat | use of work (Fordyce) | p. 186 | D | "I could not conceive any other cause ... than the loss of so great a proportion of its latent heat as that fluid is known to evolve when it congeals" | first printing, IMG | Fordyce 1785 does not say "latent heat" (C). |
+| L-R8-25 | latent heats of water and mercury as 1000 to 33; one millionth part discoverable; 1/700000 measurable | -- | p. 187 | D | "one millionth part of the weight of either of the fluids, I should certainly have discovered it" | first printing, IMG | the claim is about the balance; no scatter and no count of repeats printed. |
+| L-R8-26 | final design: three bottles, thermometers in A and B, 4214,28 grains each; all at 29 F after 48 hours; no change of weight, repeated "several times" | -- | pp. 188 to 190 | D | "all standing at the same point, 29 F" (p. 189) | first printing, IMG for p. 188; OCR for pp. 189 to 190 | OCR read 4314,28. |
+| L-R8-27 | heat as a substance: Rumford has "doubts"; the vibratory motion would not change weights | judgement in print | p. 192 | D | "(of which, however, I cannot help entertaining doubts)"; "without, however, adopting it entirely, as I do not conceive it to be sufficiently proved" | first printing, OCR | page not viewed. |
+| L-R8-28 | freezing water loses 140 degrees; (32 + 140) printed 162; "60 short of boiling" | -- | pp. 192 to 193 | D | "(32 + 140) 162" | first printing, IMG for p. 193 | 32 + 140 = 172; the reprint of 1870 prints 172 and 40 (OCR). |
+| L-R8-29 | the heat lost by freezing water would heat gold 140 x 20 = 2800 degrees; 4214 grains (about 9 3/4 oz.) of gold | -- | p. 193 | D | "instead of being heated 162 degrees, would be heated 140 x 20 = 2800 degrees" | first printing, IMG | a computation, not a gold experiment. |
+| L-R8-30 | final claim | judgement in print | p. 194 | D | "ALL ATTEMPTS TO DISCOVER ANY EFFECT OF HEAT UPON THE APPARENT WEIGHTS OF BODIES, WILL BE FRUITLESS." | first printing, IMG | small capitals. |
+| L-R8-31 | Fordyce 1785: one experiment, read 28 April 1785; globe about 1700 grains of New-River water; 1/1600 grain per division; the ice gained 3/16 grain and 4 divisions; kept 1/16 grain less 1 division at 32 degrees | -- | Phil. Trans. 75, pp. 361 to 362 | D | "I shall content myself with relating the following one" | first printing, jstor-106764, IMG | 2150 31/32 read at moderate confidence. |
+| L-R8-32 | Fordyce's view of heat: if heat lowered gravitation he would call heat "the quality of diminution of attraction" | judgement in print | p. 364 | D | "I should not hesitate to consider heat as the quality of diminution of attraction, which would in that case account for all its effects" | first printing, IMG | -- |
+| L-R8-33 | Joule 1850 computes 1034 foot-pounds per lb-degree F from Rumford's third experiment with Watt's 33,000 foot-pounds per minute | use of work (Joule's) | Phil. Trans. 140, p. 62 | D | "the heat required to raise a lb. of water 1 degree will be equivalent to the force represented by 1034 foot-pounds" | first printing, jstor philosophicaltra1401roya, IMG | 4,950,000 / (26.58 x 180) = 1034.61; Joule's own value 772. |
+| L-R8-34 | Joule's quotations of Rumford differ from the first printing (2h 30m; "the experiment"; "was made"; "next page"; lower-case "motion") | -- | pp. 61 to 62 | D | see section D | first printing of Joule; Abridged edition source | Joule cites "Phil. Trans. Abridged, vol. xviii. p. 283" and "p. 286". |
+| L-R8-35 | reprint 1870 corrected the 1799 "162" and "60" to 172 and 40; the reprint also has a Supplement | -- | Complete Works vol. 2 | D (reprint) | "(32 + 140) 172" | reprint (1870, American Academy), OCR | not seen on an image. |
+
+## Rows from the enquiry report (prefix L-E8)
+
+### L-E8-1
+- claim: The paper of 1804 was read at the Royal Society on 2 February 1804, a Thursday.
+- class: date
+- source: Rumford, "An Enquiry concerning the Nature of Heat, and the Mode of its Communication", Philosophical Transactions 94 (1804), p. 77; first printing.
+- type: D
+- quote: "Read February 2, 1804."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/s3id13528420 leaf 97, IMG
+- note: Rumford's Historical Review (Complete Works vol. 2, p. 234, IMG) says "until the 3d of February" (a Friday). The printed head and the abstract (`jstor-109581`, OCR) agree on 2 February.
+
+### L-E8-2
+- claim: The title page of the paper spells "Enquiry" and names Rumford "V. P. R. S. Foreign Associate of the National Institute of France".
+- class: content of a paper
+- source: Phil. Trans. 94 (1804), p. 77; first printing.
+- type: D
+- quote: "VII. An Enquiry concerning the Nature of Heat, and the Mode of its Communication. By Benjamin Count of Rumford, V. P. R. S. Foreign Associate of the National Institute of France, &c."
+- translation: not needed
+- edition opened: https://archive.org/details/s3id13528420 leaf 97, IMG
+- note: none
+
+### L-E8-3
+- claim: The experiments of 1804 were done at Munich in 1803, and the paper was written for the Society as a whole, with no person addressed.
+- class: act
+- source: Phil. Trans. 94 (1804), p. 83 (register), p. 82 footnote.
+- type: D
+- quote: "Experiments on Heat, made at Munich, 11th March, 1803."
+- translation: not needed
+- edition opened: leaf 103, IMG
+- note: the head prints no place of writing. The date 1803 (the year before the reading) comes from the page.
+
+### L-E8-4
+- claim: The paper measures the warmth of a covering by the time that a cylinder of hot water needs to cool through 10 degrees Fahrenheit, 50 to 40 degrees above the air; clothing sometimes shortens this time.
+- class: content of a paper
+- source: Phil. Trans. 94 (1804), pp. 83 to 85, 90.
+- type: D
+- quote: "Hence it appears, that clothing may, in some cases, expedite the passage of heat out of a hot body, instead of confining it in it."
+- translation: not needed
+- edition opened: leaf 103 (IMG, table); text of p. 84 in OCR
+- note: times 55 min (No. 1) and 36½ min (No. 2) recomputed in `check_cooling.py`.
+
+### L-E8-5
+- claim: A small part of the heat that a hot body loses leaves it as calorific rays through the air; the paper computes this from a budget of 10000 parts, with the result "1 to 27".
+- class: content of a paper
+- source: Phil. Trans. 94 (1804), pp. 144 to 146; reprint: Complete Works vol. 2, p. 93.
+- type: D
+- quote: "a comparatively small quantity of the heat a hot body loses ... being sent off through the air, to a distance, in calorific rays"
+- translation: not needed
+- edition opened: leaves 164 to 166, IMG (p. 144, 145)
+- note: the printed subtraction 10000 - 1081 = "9199" is a misprint for 9919 (the next line uses 9919; reprint CW p. 93 prints 9919). Other flags: section 5e.
+
+### L-E8-6
+- claim: Rumford repeated the thermoscope experiments at Geneva in August 1803 in the presence of Pictet, Saussure and Senebier.
+- class: tie
+- source: Phil. Trans. 94 (1804), p. 122; Complete Works vol. 2, p. 234.
+- type: D (p. 122); R (p. 234)
+- quote: "Pictet, Saussure, Senebier" are the persons named on p. 122 (IMG); p. 234 (IMG): "I read my memoir in the presence of Professor Pictet, De Saussure, and various other persons, and at the same time repeated some of my experiments with the thermoscope."
+- translation: not needed
+- edition opened: PT leaf 142 (IMG); CW leaf 256 (IMG)
+- note: the paper does not print the word "August" on p. 122; the month is from CW p. 234.
+
+### L-E8-7
+- claim: Rumford says the rays that generate cold are as real as the rays that generate heat.
+- class: content of a paper
+- source: Phil. Trans. 94 (1804), p. 122.
+- type: D
+- quote: "at equal intervals of temperature, the rays which generate cold, are just as real, and just as intense, as those which generate heat"
+- translation: not needed
+- edition opened: leaf 142, IMG
+- note: the abstract (`jstor-109581`) paraphrases it: "the rays which generate cold are just as real and just as intense as those which generate heat".
+
+### L-E8-8
+- claim: On p. 112 Rumford puts the question whether the equal lack of transparency of all bodies is a strong presumption that heat is communicated "by means of radiations, or undulations".
+- class: content of a paper
+- source: Phil. Trans. 94 (1804), p. 112.
+- type: D
+- quote: "Is not this owing to their being all equally wanting in transparency? And does not this afford us a strong presumption that heat is, in all cases, excited and communicated by means of radiations, or undulations, as I should rather choose to call them?"
+- translation: not needed
+- edition opened: leaf 132, IMG
+- note: a question, not a statement.
+
+### L-E8-9
+- claim: The paper states the vibration view as a conditional hypothesis "of ancient date".
+- class: quote
+- source: Phil. Trans. 94 (1804), p. 157; reprint Complete Works vol. 2, pp. 105 to 106.
+- type: D
+- quote: "Supposing now, that heat be nothing more than the motions of the constituent particles of bodies among themselves, (an hypothesis of ancient date, and which always appeared to me to be very probable,)"
+- translation: not needed
+- edition opened: leaf 177, IMG; Complete Works leaf not recorded (OCR and comparison of the sentence)
+- note: the reprint drops the comma after "now".
+
+### L-E8-10
+- claim: On p. 170 Rumford again states the vibration as a condition and names Pictet as "my ingenious friend".
+- class: quote
+- source: Phil. Trans. 94 (1804), p. 170.
+- type: D
+- quote: "If heat be a vibratory motion ..." and "my ingenious friend Professor Pictet, of Geneva"
+- translation: not needed
+- edition opened: leaf 190, IMG
+- note: a friend named in print is a judgement in print about Pictet and, with the visit of 1803, a tie.
+
+### L-E8-11
+- claim: Rumford says the experiments on exchange cannot be reconciled with the opinions of the modern chemists on the nature of heat, and cannot be reconciled with heat as an accumulation of something emitted.
+- class: quote
+- source: Phil. Trans. 94 (1804), pp. 175, 177.
+- type: D
+- quote: "I do not see how they can be reconciled with the opinions of modern chemists, respecting the nature of heat." (p. 175); "I never could reconcile it with the supposition that heat is caused by the accumulation of any thing emitted by the sun; or by any other body which sends off calorific radiations." (p. 177)
+- translation: not needed
+- edition opened: leaves 195 and 197, IMG
+- note: the word "caloric" does not appear in the p. 177 sentence.
+
+### L-E8-12
+- claim: Rumford names Leslie's hygrometer in print.
+- class: tie (by the three-class rule: a judgement in print)
+- source: Phil. Trans. 94 (1804), p. 101; first printing.
+- type: D
+- quote: "Like the hygrometer of Mr. Leslie, (as he has chosen to call his instrument,)"
+- translation: not needed
+- edition opened: leaf 121, OCR (this leaf not compared on image)
+- note: this is a judgement in print (Rumford names Leslie; no answer by name found). The brief class rule says a dispute in print is a tie only if it goes in two directions: Leslie's Note XXXIX names no one.
+
+### L-E8-13
+- claim: The Edinburgh Review of July 1804 reviewed the paper in an unsigned article and accused Rumford of borrowing Leslie's discovery.
+- class: tie (by the three-class rule: a judgement in print, one direction)
+- source: [Anon.], Edinburgh Review vol. 4 (1804), no. 8 (July), Art. XII, pp. 399 to 415; first printing.
+- type: D
+- quote: "who do not think very highly of Count Rumford's talents as a philosopher" (p. 399 to 400); "the thermoscope is exactly Mr. Leslie's elegant instrument" (pp. 403 to 404); "leave the amusement of framing hypotheses to inferior men" (p. 413)
+- translation: not needed
+- edition opened: `sim_edinburgh-review-critical-journal_1804-07_4_8`, OCR text only; no page images were viewed (OCR)
+- note: the article is unsigned; no author found in the pages read. The review quotes p. 157 of the paper and calls Rumford's "peculiar theory of heat" a vibration (pp. 409 to 410, OCR).
+
+### L-E8-14
+- claim: Leslie's book carries a dedication dated at Largo on 20 March 1804; Rumford states the date as 20 May 1804.
+- class: date
+- source: Leslie, An Experimental Inquiry into the Nature and Propagation of Heat (1804), dedication, p. [v]; Rumford, Complete Works vol. 2, p. 236.
+- type: D (Leslie); R (Rumford)
+- quote: "LARGO, FIFESHIRE, 20th March, 1804." (Leslie, IMG); "the dedication is dated at Largo, in Fifeshire (Scotland), the 20th of May, 1804" (Rumford, IMG)
+- translation: not needed
+- edition opened: `bub_gb_Cz4IAAAAIAAJ` leaf 11, IMG; Complete Works `completeworksofc02rumfiala` leaf 258, IMG
+- note: the two dates differ by 61 days. Rumford uses 20 May to argue that the book "cannot, however, possibly have been published before the middle of May". If the dedication date is 20 March, that argument has no basis on the page. The date of publication of Leslie's book is not given on the pages read.
+
+### L-E8-15
+- claim: In 1797 Rumford writes of Lavoisier by name and calls the caloric force of gunpowder "an agent whose existence is not yet clearly demonstrated".
+- class: quote
+- source: Rumford, "Experiments to determine the Force of fired Gunpowder", Phil. Trans. 87 (1797), p. 233; first printing.
+- type: D
+- quote: "M. Lavoisier, I know, imagined that the force of fired gunpowder, depends in a great measure upon the expansive force of uncombined caloric, supposed to be let loose in great abundance during the combustion or deflagration of the powder: but it is not only dangerous to admit the action of an agent whose existence is not yet clearly demonstrated, but it appears to me that this supposition is quite unnecessary"
+- translation: not needed
+- edition opened: https://archive.org/details/jstor-106929 leaf 12, IMG (head on leaf 1: "Read May 4, 1797.")
+- note: judgement in print, no answer possible (Lavoisier died in 1794).
+
+### L-E8-16
+- claim: In 1797 Rumford says he cannot decide whether caloric exists, and that he once thought that the heat of a fired gun came from "vibration or friction" of its parts but now cannot explain it so.
+- class: quote
+- source: Phil. Trans. 87 (1797), p. 249.
+- type: D
+- quote: "I dare not take upon me to decide upon such important questions. I once thought that the heat acquired by a piece of ordnance in being fired, arose from the vibration or friction of its parts, occasioned by the violent blow it received in the explosion of the powder; but I acknowledge fairly, that it does not seem to be possible to account in a satisfactory manner for the very considerable degree of heat which the barrel acquired in these experiments, merely on that supposition."
+- translation: not needed
+- edition opened: leaf 28, IMG
+- note: the 1797 paper is read on 4 May 1797 (Thursday); the reading date at the head is confirmed on image (leaf 1, p. 222).
+
+### L-E8-17
+- claim: In 1812 Rumford writes of Lavoisier by name with "implicit reliance".
+- class: quote
+- source: Rumford, "On the Heat developed in Combustion", Complete Works vol. 2, pp. 379 to 380.
+- type: D (the paper) in a reprint
+- quote: "as I have the most implicit reliance on everything published by that excellent man, I sincerely wished to find in this comparison a proof of the accuracy of my method, and at the same time a confirmation of the estimates of M. Lavoisier."
+- translation: not needed
+- edition opened: `completeworksofc02rumfiala`, leaves 405 to 406, IMG
+- note: first printing not opened. The contents give "24 Feb and 30 Nov 1812" as reading dates; a second use of Lavoisier's numbers is at pp. 405 to 407 (OCR).
+
+### L-E8-18
+- claim: In the "Reflections on Heat" Rumford quotes Lavoisier's reserve about caloric and holds that heating is "the acceleration of its motion" and not accumulation.
+- class: quote
+- source: Complete Works vol. 2, pp. 168, 173 (the contents: read at the Institute on 26 June 1804).
+- type: R (a reprint of a translation; the first printing is the Moniteur)
+- quote: "we are not even obliged to suppose that caloric is a material substance" (Lavoisier, as quoted, p. 168); "but still the heating of a body cannot be regarded ... as the result of the accumulation of this substance, but as the acceleration of its motion" (p. 173)
+- translation: English edition
+- edition opened: OCR
+- note: the date is flagged: "June 26, 1804" (contents) against "9 Messidor, An 12 (June 26, 1804)" (source note): 9 Messidor An 12 is 28 June 1804 by computation.
+
+### L-E8-19
+- claim: In the Historical Review Rumford says that he could explain the results of his friction experiments only through the old doctrine of vibration.
+- class: quote
+- source: Complete Works vol. 2, p. 213 (translated from the German, Kleine Schriften vol. 4).
+- type: R
+- quote: "I must confess that it has always been impossible for me to explain the results of such experiments except by taking refuge in the very old doctrine which rests on the supposition that heat is nothing but a vibratory motion taking place among the particles of bodies."
+- translation: English edition
+- edition opened: OCR
+- note: a retrospective statement. The paper of 1798 offers no mechanism (see 5d).
+
+### L-E8-20
+- claim: Rumford received a letter from Davy on 6 June 1804 that told him of Leslie's book.
+- class: tie
+- source: Complete Works vol. 2, p. 234 (Historical Review).
+- type: R
+- quote: "At the same time I received a letter from Mr. Davy, Professor of Chemistry at the Royal Institution, in which he informed me that Mr. Leslie had, a short time previously, published a memoir on heat"
+- translation: not needed
+- edition opened: leaf 256, IMG
+- note: Davy's own letter is not found. The page puts 2 June (Berthollet sends Leslie's book) after 6 June (the letter): the order is odd. 2 June 1804 is a Saturday, 6 June a Wednesday.
+
+### L-E8-21
+- claim: A friend wrote to Rumford that Davy had spoken publicly of Rumford's discoveries in lectures on chemistry.
+- class: use of work
+- source: Complete Works vol. 2, p. 233 (Historical Review).
+- type: R
+- quote: Davy "had spoken publicly of them in his lectures on chemistry" (OCR)
+- translation: not needed
+- edition opened: OCR
+- note: the report of a friend, not a document of Davy. The date of the lectures is not given in the lines read.
+
+### L-E8-22
+- claim: Rumford calls the priority question "of such slight importance" and says that he and Leslie differ so in explanation that no question can arise between them.
+- class: quote
+- source: Complete Works vol. 2, p. 236.
+- type: R
+- quote: "Still the priority in question, considered in and by itself, is of such slight importance that I should not have mentioned it at all" and "we differ from each other in our mode of explanation to such an extent that there can no question arise between us"
+- translation: not needed
+- edition opened: leaf 258, IMG
+- note: the second sentence continues on p. 237.
+
+### L-E8-23
+- claim: The anonymous abstracter in Abstracts of the Papers printed in the Philosophical Transactions vol. 1 reports that Rumford is "ever doubtful of the existence of the caloric of the modern chemists".
+- class: quote
+- source: [Anon.], Abstracts of the Papers Printed in the Philosophical Transactions, vol. 1, pp. 139 to 147.
+- type: D (a secondary summary)
+- quote: "Our author, ever doubtful of the existence of the caloric of the modern chemists, thinks himself authorized here to throw out the following observation respecting that favourite hypothesis."
+- translation: not needed
+- edition opened: https://archive.org/details/jstor-109581 , OCR
+- note: not Rumford's words. Date of printing of the abstract volume: not checked.
+
+### L-E8-24
+- claim: In the reprint of the paper (Complete Works vol. 2, p. 93) the figure 9919 replaces the 9199 of the Phil. Trans. text.
+- class: content of a paper
+- source: Phil. Trans. 94 (1804), p. 145; Complete Works vol. 2, p. 93.
+- type: D (first printing); R (reprint)
+- quote: first printing: "9199"; reprint: "9919"
+- translation: not needed
+- edition opened: PT leaf 165 (IMG); CW (OCR, and the value compared on image)
+- note: all other figures of the passage (1081, 1046, 1396) are unchanged. The correction is silent in the reprint.
+
+### L-E8-25
+- claim: Rumford's glacier paper, read on 15 December 1803, was written after an excursion to the glaciers of Chamouny with Pictet, and argues that water is not a conductor of heat.
+- class: tie
+- source: Rumford, "An Account of a curious Phenomenon observed on the Glaciers of Chamouny; together with some occasional Observations concerning the Propagation of Heat in Fluids", Phil. Trans. 94 (1804), pp. 23 and 27.
+- type: D
+- quote: "Read December 15, 1803." and "In an excursion which I made the last summer, in the month of August, to the Glaciers of Chamouny, in company with Professor Pictet of Geneva" (p. 23); "I wish that gentlemen who refuse their assent to the opinions I have advanced respecting the causes of this curious phenomenon, would give a better explanation of it than that which I have ventured to offer." (p. 27)
+- translation: not needed
+- edition opened: leaves 39 and 43, IMG
+- note: p. 23 prints "last summer"; the month August is printed on the page.
+
+## Rows from the davy report (prefix L-D8)
+
+### L-D8-1
+- claim: Davy printed in 1799 the heading "The phaenomena of repulsion are not dependant on a peculiar elastic fluid for their existence, or Caloric does not exist." and the plan to show by reductio ad absurdum that heat "is not matter".
+- class: content of a paper
+- source: Davy, "An Essay on Heat, Light, and the Combinations of Light", in Beddoes, Contributions to Physical and Medical Knowledge (Bristol and London 1799), p. 14; first printing.
+- type: D
+- quote: "The phaenomena of repulsion are not dependant on a peculiar elastic fluid for their existence, or Caloric does not exist."
+- translation: none (English)
+- edition opened: archive.org item of the volume (OCR in scratch), leaf 39, IMG
+- note: p. 14 also says "I shall attempt to demonstrate by experiments that it is not matter".
+
+### L-D8-2
+- claim: Experiment II of the essay melts two blocks of ice by rubbing them together in air; ice at "29°", water at "35°"; no scale, mass or time is printed.
+- class: act
+- source: same volume, p. 16; first printing.
+- type: D
+- quote: "I procured two parallelepipedons of ice,* of the temperature of 29°, six inches long, two wide, and two thirds of an inch thick"
+- translation: none
+- edition opened: same item, leaf 41, IMG
+- note: the reprint of 1839 has the same numbers (OCR). The experiment is not in a vacuum.
+
+### L-D8-3
+- claim: Experiment III is a clock-work wheel on a thin metal plate, with a piece of ice and wax, in an exhausted receiver; the vacuum is "I believe" nearly perfect.
+- class: act
+- source: same volume, pp. 18 to 20; first printing.
+- type: D
+- quote: "a vacuum nearly perfect was, I believe, made."
+- translation: none
+- edition opened: same item, leaves 43 to 45, IMG
+- note: ice is not rubbed in this experiment; footnote of temperature (32°, near 33°).
+
+### L-D8-4
+- claim: Davy defines heat in 1799 as "a peculiar motion, probably a vibration, of the corpuscles of bodies, tending to separate them", and names it "the repulsive motion".
+- class: content of a paper
+- source: same volume, pp. 21 to 22; first printing.
+- type: D
+- quote: "may be defined a peculiar motion, probably a vibration, of the corpuscles of bodies, tending to separate them. It may with propriety be called the repulsive motion."
+- translation: none
+- edition opened: same item, leaves 46 to 47, IMG (the report section 4)
+- note: the reprint of 1839 has the same words (OCR).
+
+### L-D8-5
+- claim: In the Addenda of the first printing a writer who says "my essay" names Rumford's paper and says the experiments on heat were made "long before" its publication.
+- class: quote
+- source: same volume, the "ADDENDA", printed page number "179" (a misprint; p. 199 by sequence); first printing.
+- type: D
+- quote: "The experiments on the generation of heat were made long before the publication of Count Rumford's ingenious paper on the heat produced by friction."
+- translation: none
+- edition opened: same item, leaf 226, IMG
+- note: the Addenda are unsigned; Davy is the writer by "my essay" (inference). Judgement in print of Davy about Rumford by name; no tie.
+
+### L-D8-6
+- claim: Beddoes printed in 1799 that Davy wrote him a letter in April 1798 on heat and light, and that Beddoes's answer told Davy of Rumford's paper.
+- class: tie
+- source: Beddoes (editor), "Specimen of an arrangement of bodies", "Remarks on the preceding table", p. 212, in the same volume; first printing.
+- type: D
+- quote: "My first knowledge of him arose from a letter written in April 1798, containing an account of his researches on heat and light : and his first knowledge of Count Rumford's paper was conveyed by my answer."
+- translation: none
+- edition opened: same item, leaf 243, IMG
+- note: the letters are not printed; "him" and "the author" are Davy by the sense; the speaker is the editor by the page heading "By the EDITOR". Two-direction tie, reported by a third person who is one of the two.
+
+### L-D8-7
+- claim: Beddoes said in 1799 that the "simple and decisive experiments on heat were independently conceived", and that Davy was then "pupil to a surgeon-apothecary in the most remote town of Cornwal", under twenty.
+- class: quote
+- source: same page, p. 212; first printing.
+- type: D
+- quote: "The two essays contain proofs enough of an original mind to make it credible that the simple and decisive experiments on heat were independently conceived."
+- translation: none
+- edition opened: same item, leaf 243, IMG
+- note: Beddoes's judgement, not a record of dates; "Penzance" and "apprentice" are not on the page.
+
+### L-D8-8
+- claim: In the preface of the Researches (25 June 1800) Davy wrote that he had "seldom entered into theoretical discussions, particularly concerning light, heat, and other agents".
+- class: quote
+- source: Davy, Researches, Chemical and Philosophical (London 1800), p. xiii; first printing.
+- type: D
+- quote: "Hence I have seldom entered into theoretical discussions, particularly concerning light, heat, and other agents, which are known only by isolated effects. Early experience has taught me the folly of hasty generalisation."
+- translation: none
+- edition opened: `researcheschemic00davy`, leaf 23 jpg, IMG
+- note: the sentence names no essay and no withdrawal.
+
+### L-D8-9
+- claim: The Syllabus of 1802 names Rumford's "valuable experiments" as the support for heat excited by friction, and says the new propositions on undulations "in some measure, reconcile the two different theories".
+- class: quote
+- source: Davy, A Syllabus of a Course of Lectures on Chemistry (London 1802), pp. 52 to 54; first printing.
+- type: D
+- quote: "These propositions are evidently countenanced by the experiments of Count Rumford, and Professor Pictet, on the heat produced by friction."
+- translation: none
+- edition opened: `b22039739`, leaves 62 to 64, IMG
+- note: Davy's own experiments of 1799 are not cited. Judgement in print and use of work.
+
+### L-D8-10
+- claim: The Elements of 1812 has no ice or clock-work experiment, and gives for friction only a hedged statement on capacity and the case of Rumford's metal kept hot.
+- class: content of a paper
+- source: Davy, Elements of Chemical Philosophy, vol. 1 part 1 (London 1812), pp. 93 to 96; first printing.
+- type: D
+- quote: "When the temperature of bodies are raised by friction, there seems to be no diminution of their capacities, using the word in its common sense"
+- translation: none
+- edition opened: `ElementschemicaVol1Davy`, leaves 113 to 114, IMG (pp. 95 to 96: OCR)
+- note: negative finding by OCR search of the whole volume; section 8.3 lists the differences from 1799.
+
+### L-D8-11
+- claim: John Davy printed in 1836 that Dr. Hope told him Davy said he would joyfully relinquish his later reputation "were it possible to withdraw these essays".
+- class: motive
+- source: John Davy, Memoirs of the Life of Sir Humphry Davy, vol. 1 (London 1836), p. 80.
+- type: R
+- quote: "he would joyfully relinquish any little glory or reputation which he might have acquired by his later researches, were it possible to withdraw these essays, and remove the impression which he fancied then they were likely to produce."
+- translation: none
+- edition opened: `memoirslifesirh00davygoog`, leaf 97 jpg, IMG
+- note: hearsay through "Dr. Hope", no date; a wish in a conditional, not an act; the quote is valid for the motive claim only as John Davy's report.
+
+### L-D8-12
+- claim: John Davy printed in 1836 a note-book entry of Davy (August 1799) that the experiments "were made when I had studied chemistry only four months".
+- class: date
+- source: John Davy, Memoirs vol. 1, pp. 69 to 70.
+- type: R
+- quote: "perhaps do not understand that these experiments were made when I had studied chemistry only four months"
+- translation: none
+- edition opened: leaf 86 jpg, IMG (the sentence breaks at "These critics" and continues on p. 70, OCR)
+- note: with "About twenty months ago, I began the study of chemistry" (same note-book, Aug. 1799) the experiments are about April 1798 by arithmetic; the note-book itself was not seen.
+
+### L-D8-13
+- claim: John Davy wrote in 1839 that the essays "were published early in 1799" and "finished at Clifton, twenty months later".
+- class: date
+- source: Davy, Collected Works vol. 2 (London 1839), editor's note before the essay.
+- type: R
+- quote: "were published early in 1799.* They were commenced at Penzance, shortly after he had entered on the study of Chemistry ; and were finished at Clifton, twenty months later."
+- translation: none
+- edition opened: `b33286425_0002`, leaf 19 jpg, IMG
+- note: the two figures cannot both hold with the note-book of Aug. 1799 (section 7).
+
+## Rows from the lives report (prefix L-V8)
+
+### L-V8-1
+- claim: Beddoes stated in print in 1799 that he had dropped "the matter of heat, or caloric" before he knew Davy's work or Rumford's friction experiments, and that Davy owed nothing to Rumford.
+- class: quote
+- source: J. Davy, *Memoirs of the Life of Sir Humphry Davy*, vol. 1 (London 1836), p. 69, quoting T. Beddoes, "On the Arrangement of Bodies according to their Principles", in *Contributions to Physical and Medical Knowledge* (1799); reprint (quotation in a later book).
+- type: D (Beddoes 1799) inside R (1836)
+- quote: "Long before I was acquainted with those discoveries or Count Rumford's experiments on friction, I had expunged the matter of heat, or caloric, from my chemical system; and on this occasion it is but justice to attest, that the author of the former derived no assistance whatever from the Count's ingenious labours."
+- translation: not needed (English)
+- edition opened: https://archive.org/download/memoirslifesirh00davygoog/page/leaf86_w1000.jpg, leaf 86, IMG
+- note: Beddoes's own paper (1799 volume) was not opened; the quotation is by John Davy. The same page gives Davy's first letter to Beddoes as "April 1798".
+
+### L-V8-2
+- claim: Davy's note-book of August 1799 says he began chemistry about twenty months earlier with Lavoisier's system, in which "an imaginary being, called caloric" engaged his attention.
+- class: date | quote
+- source: JD vol. 1 (1836), p. 69, quoting Davy's note-book, Aug. 1799; first printing of this note-book text not known.
+- type: D inside R
+- quote: "About twenty months ago, I began the study of chemistry. The system of Lavoisier, almost the only elementary book in my possession, was the first that I studied. In that system, an imaginary being, called caloric, engaged my attention."
+- translation: not needed
+- edition opened: same leaf 86, IMG
+- note: "twenty months before Aug. 1799" is about Dec. 1797 (computed); the note-book was not opened.
+
+### L-V8-3
+- claim: Borlase released Davy from his indenture on 1 Oct. 1798 and Davy left home the next day.
+- class: act | date
+- source: JD vol. 1 (1836), pp. 58 to 59 (OCR), quoting a note written on the back of the indenture.
+- type: D (Borlase's note) inside R
+- quote: "all engagements whatever, on account of his excellent behaviour" ... "because, being a youth of great promise, I would not obstruct his present pursuits"
+- translation: not needed
+- edition opened: https://archive.org/download/memoirslifesirh00davygoog/memoirslifesirh00davygoog_djvu.txt, OCR (leaf of the pages 58 to 59 not image-checked)
+- note: the indenture itself not opened; JD says "now before me".
+
+### L-V8-4
+- claim: Rumford offered Davy the post of "assistant lecturer on chemistry, and experimenter to the Institute".
+- class: act | tie
+- source: JD vol. 1 (1836), p. 133 to 134, a letter of Davy to a relative (addressee and date not copied).
+- type: D inside R
+- quote: "Count Rumford has made proposals to me to settle myself there, with the present appointment of assistant lecturer on chemistry, and experimenter to the Institute"
+- translation: not needed
+- edition opened: OCR; p. 133 (the "sacred terms of independence" sentence) IMG
+- note: the part 2 table gives the managers' minutes of 16 Feb. 1801.
+
+### L-V8-5
+- claim: In the quarrel of 1800 to 1801 the Institution engaged Davy on 16 Feb. 1801, he came on 11 March 1801, Garnett's resignation was accepted on 15 June 1801, and Rumford was authorised to engage Young on 6 July 1801.
+- class: date | act | tie
+- source: Ellis 1871, pp. 433 to 434, quoting a letter whose writer is not named in the lines read.
+- type: R (a later letter summarising minutes)
+- quote: "On the 1 6th of February Rumford engaged Davy. On March 1 1 Davy came. On the 15th of June the resignation of Garnett was accepted. On July 6, Rumford was authorised to engage Dr. Young."
+- translation: not needed
+- edition opened: OCR of `memoirofsirbenja00elli`, offset 817,351 (leaf = page + 40 = 474 and 475; not image-checked)
+- note: BJ gives the minutes (part 2.4); the weekday of 16 Feb. 1801 is Monday (computed), of 11 Mar. 1801 Wednesday, of 15 June 1801 Monday, of 6 July 1801 Monday.
+
+### L-V8-6
+- claim: Rumford gave the Royal Society £1,000 stock on 12 July 1796 for a medal "for discoveries on heat and light", and the Council gave the first medals to Rumford himself on 11 Nov. 1802.
+- class: act | date | tie
+- source: Ellis 1871, pp. 241 to 242 (letter to Banks), p. 246 (Council minute of 11 Nov. 1802).
+- type: D in H
+- quote: "the allotment of the gold and silver medals on Count Rumford's foundation was taken into consideration ... it was unanimously resolved, by ballot, that the said medals be given to Benjamin, Count Rumford, for his various discoveries on the subject of heat and light."
+- translation: not needed
+- edition opened: OCR (p. 246 = leaf 286)
+- note: Weekday of 12 July 1796: Tuesday; of 11 Nov. 1802: Thursday (computed).
+
+### L-V8-7
+- claim: Lord Grenville refused in Sept. 1798 to receive Rumford as Bavarian Minister.
+- class: act | date | motive
+- source: Ellis 1871, pp. 335 to 339, copies of Foreign Office papers (Grenville to Paget, 14 Sept. 1798; Rumford to Grenville, 19 Sept. 1798; Grenville to Rumford, 21 Sept. 1798).
+- type: D inside H
+- quote: "His Majesty will by no means consent to receive Count Rumford in the character which has been assigned to him." Motive: "the circumstances of Count Rumford's having heretofore filled a confidential Situation (that of Under-Secretary of State in the American Department) under His Majesty's Gov^t makes the appointment in his Person peculiarly improper and objectionable."
+- translation: not needed
+- edition opened: OCR, leaf 376 to 379 by the page rule (not image-checked)
+- note: The motive is the stated motive of the letter. A motive of "spy" is not in the letters read.
+
+### L-V8-8
+- claim: Rumford named Lavoisier in print in 1797 as holder of a caloric explanation of gunpowder force and called the action of caloric "dangerous to admit".
+- class: quote (the pair class is "judgement in print", not a tie)
+- source: Rumford, *Experiments to determine the force of fired gunpowder*, Complete Works (Boston 1870), vol. 1, p. 109; the paper's first printing (Phil. Trans.) not opened.
+- type: D
+- quote: "M. Lavoisier, I know, imagined that the force of fired gunpowder depends in a great measure upon the expansive force of uncombined caloric supposed to be let loose in great abundance during the combustion or deflagration of the powder; but it is not only dangerous to admit the action of an agent whose existence is not yet clearly demonstrated, but it appears to me that this supposition is quite unnecessary"
+- translation: not needed
+- edition opened: `completeworksofc11870rumf_djvu.txt`, OCR, offset 184,204
+- note: The year 1797 is the usual date of the paper; the file's title page was not read (flag R-C). The enquiry agent covers the papers.
+
+### L-V8-9
+- claim: The marriage of Rumford and Marie-Anne Lavoisier was on 24 Oct. 1805 by Rumford's letters, on 22 Oct. 1805 by Guizot.
+- class: date | tie
+- source: Ellis pp. 548, 566 (Rumford's letters of 25 Oct. 1805 and 24 Oct. 1809); Guizot 1859, tome 2, p. 418.
+- type: D (letters) against R (Guizot 1841/1859)
+- quote: "which in fact took place yesterday" (Ellis p. 548, letter of 25 Oct. 1805); "Elle l'épousa le 22 octobre 1805" (Guizot p. 418)
+- translation: "She married him on 22 October 1805" (translation by the agent)
+- edition opened: both IMG (Ellis leaf 588; Guizot leaf 442)
+- note: see part 4b, G6.
+
+### L-V8-10
+- claim: The marriage contract stipulated that Marie-Anne would be called "Madame Lavoisier de Rumford"; she asked in 1808 to keep the name of Lavoisier.
+- class: motive | quote
+- source: Guizot 1859, tome 2, p. 418 (Notice written in 1841), quoting a letter of 1808.
+- type: R (Guizot) containing D (1808 letter)
+- quote: "Madame de Rumford, en se remariant, avait formellement stipulé dans son contrat qu'elle se ferait appeler madame Lavoisier de Rumford."
+- translation: translation by the agent (part 4b, G7)
+- edition opened: IMG, leaf 442
+- note: the contract text was not found.
+
+### L-V8-11
+- claim: The separation took place "by agreement" on 30 June 1809.
+- class: date | act
+- source: Guizot 1859, tome 2, p. 419; Ellis p. 564 (English).
+- type: R
+- quote: "la séparation devint nécessaire, et elle eut lieu à l'amiable le 30 juin 1809"
+- translation: translation by the agent
+- edition opened: Ellis p. 564 IMG (English); Guizot OCR
+- note: Rumford's letter of 24 Oct. 1809 says "for the last six months" (flag S1); no deed of separation found; "divorced" has no document.
+
+### L-V8-12
+- claim: The boiling-water story about Marie-Anne and the flowers comes from Rumford's own letter of 1807.
+- class: act | quote
+- source: Ellis p. 560 (letter of 24 Oct. 1807; day printed in the page).
+- type: D
+- quote: "After that she goes and pours boiling water on some of my beautiful flowers."
+- translation: not needed
+- edition opened: IMG, leaf 600
+- note: earlier printings before 1871 were not searched.
+
+### L-V8-13
+- claim: Marie-Anne published the *Mémoires de chimie* of Lavoisier; Cuvier thanked her; four dates are given for the book (1803, an XII, 1805, 1806).
+- class: date | act
+- source: Grimaux, *Lavoisier 1743 to 1794* (1888), pp. 332 to 334, 337; Guizot p. 415; Ellis p. 579.
+- type: H, R
+- quote: "Les deux volumes des Mémoires de chimie, parus en l'an XII (1805), ne furent pas mis en vente, mais donnés à tous les hommes éminents de l'époque."
+- translation: translation by the agent (part 4b, G3)
+- edition opened: IMG for p. 334 (leaf 390), OCR for pp. 332 to 333
+- note: an XII ran 24 Sept. 1803 to 22 Sept. 1804; the title page was not found in the IA search (part 11).
+
+### L-V8-14
+- claim: Rumford was knighted on 23 Feb. 1784, made a Count of the Holy Roman Empire in 1791, and died on 21 Aug. 1814 at Auteuil.
+- class: date | act
+- source: Ellis pp. 158, 164, 621.
+- type: H, R
+- quote: "conferred on him the honor of knighthood on February 23, 1784"; "raise Sir Benjamin, in 1791, to the dignity of a Count of the Holy Roman Empire"; "He died on the 21st of August, 1814, in his country-house at Auteuil"
+- translation: not needed
+- edition opened: OCR
+- note: Ellis p. 107: the election to the Royal Society was in 1779, "not in 1778, as stated by his biographers".
+
+### L-V8-15
+- claim: Davy married on 11 April 1812 after receiving the honour of knighthood (by his own letter of 10 April 1812).
+- class: date | act
+- source: JD vol. 1 (1836), p. 434 (OCR), letter to his brother.
+- type: D inside R
+- quote: "I am going to be married to-morrow; and I have a fair prospect of happiness" ... "The Prince Regent, unsolicited by me, or by any of my intimate friends, was pleased to confer the honour of knighthood on me at the last levee."
+- translation: not needed
+- edition opened: OCR (leaf 451 by the page rule, not image-checked)
+- note: the letter is headed "Friday, April 10th, 1812"; Friday is correct for 10 April 1812 (computed). The bride's name is not in the lines read.
+
+## Tie events (lives report, part 7)
+
+Class: tie, judgement in print (J), use of work (U). Quote status: IMG, OCR, SEC (a quotation inside another source), NO (quote not obtained). Reused (not searched again): the ties of Cavendish with Davy of `EVIDENCE.md` lines 3274 to 3362 and the earlier lives files; this report did not re-open them and does not contradict them.
+
+### 7.1 Tie events found
+
+| # | Pair | Date, place, act | Class | Source | Type | Quote | Status | Competing account |
+|---|---|---|---|---|---|---|---|---|
+| T1 | Rumford and Banks | 12 July 1796 (Tue), London: Rumford writes to Banks, P.R.S., and offers £1,000 stock to the Society | Tie (letter) | Ellis pp. 241 to 242 | D in H | "To Sir Joseph Banks, Bart., K. B., P. R. S. ... I take the liberty to request that the Royal Society would do me the honour to accept of one thousand pounds stock" | OCR | none |
+| T2 | Rumford and Banks (and Davy) | 25 Apr. 1801 (Sat), Royal Institution: "Sir Joseph Banks, Count Rumford, and other distinguished philosophers, were present" at Davy's first lecture | Tie (visit; Banks and Rumford present) | JD vol. 1 pp. 135 to 136, quoting Phil. Mag. xxxv p. 281 | D (print of 1801) in R | "Sir Joseph Banks, Count Rumford, and other distinguished philosophers, were present." | OCR | BJ preface: "Sir Joseph Banks and Mr. Cavendish had been managers" (BJ, offset 1957, OCR; the page was not found). |
+| T3 | Rumford and Garnett; Rumford and Davy; Rumford and Young | Sept. 1799 to July 1801, Royal Institution: Rumford authorised to engage Garnett (Sept. 1799), Garnett comes 23 Dec.; "war between Garnett and Rumford" before Feb. 1801 about Garnett's lectures ("Garnett published two syllabusses, which the managers objected to"); "On the 16th of February Rumford engaged Davy. On March 11 Davy came. On the 15th of June the resignation of Garnett was accepted. On July 6, Rumford was authorised to engage Dr. Young." | Tie (employment, quarrel); Garnett: tie in both directions (the managers object, Garnett publishes) | Ellis pp. 433 to 434 (a quoted letter in Ellis; its writer is not named in the lines read) | R (a later letter that summarises minutes) | as quoted | OCR | BJ gives the managers' minutes (part 2.4, E-rows): the dates there differ in one place (part 2.5, flag E2). The sentence "It is very clear to me that Count Rumford fell out with Mr. Bernard, and with Sir John Hippesley" is the opinion of the letter writer, not a minute. |
+| T4 | Rumford and Davy | 16 Feb. to 25 Apr. 1801: the engagement | Tie (engagement and answer) | part 2, table 2.2 (E1 to E12) and 2.3 | D | see part 2 | IMG for BJ p. 317 and JD p. 133 | the usual stories "recommended by Beddoes or Giddy": part 2 |
+| T5 | Davy and Beddoes | Apr. 1798 (letter of Davy), 1798 (offer of post), 1799 (Beddoes in print) | Tie (letters, employment) and J (Beddoes writes of Davy's discoveries in print) | JD vol. 1 pp. 58 to 59, 69 | D (Beddoes's 1799 text) in R | "Dr. Beddoes offered him the situation of superintendent of the Pneumatic Institution"; "Long before I was acquainted with those discoveries ... I had expunged the matter of heat, or caloric, from my chemical system" | IMG (p. 69); OCR (p. 58 to 59) | Beddoes's own claim of priority over Davy: his statement; Davy's note-book agrees (same page). |
+| T6 | Davy and Giddy | 1798, Penzance: Giddy aids Davy in the negotiation with Beddoes | Tie (help) | JD vol. 1 (OCR, about p. 58) | R | "After some negotiation respecting the terms of the appointment (in which Mr. Davies Gilbert aided him in a very friendly manner), he gladly accepted it" | OCR | Dr. Paris's account of the first meeting is called by JD "exaggerated" (about p. 51). BJ (offset 539,328): "Mr. Davies Gilbert heard that the boy was fond of making chemical experiments. He encouraged him and spoke of him to Dr. Beddoes" (OCR, H). |
+| T7 | Davy and Gregory Watt | winter 1797 to spring 1798, Penzance | Tie (lodger in the household) | JD vol. 1 (OCR, about pp. 44 to 46) | R | "This gentleman came to Penzance in the winter of 1797, and remained there during the following spring; and, fortunately for my brother, became a lodger in my mother's house" | OCR | Dr. Paris's account; James Watt (brother) in a letter "does not think ... that the published accounts have done full justice" (JD, about p. 47, OCR, SEC). |
+| T8 | Davy and James Watt | letter of James Watt to John Craig quoted by JD | J | JD vol. 1 (OCR, about p. 47) | D in R | "I do not think, speaking from the recollection of my impressions ... that the published accounts have done full justice" | OCR (partial quote) | This is James Watt writing about Gregory Watt and Davy: a judgement in print, not a tie of James with Davy. No other act found (part 7.2). |
+| T9 | Rumford and Karl Theodor (Elector) | 1784 (permission and entry into service), 1791 (Count), Sept. 1798 (appointment as Minister) | Tie (patronage) | Ellis pp. 158, 164, 335 to 339 | H and D | "raise Sir Benjamin, in 1791, to the dignity of a Count of the Holy Roman Empire, with the Order of the White Eagle"; "His most Serene Electoral Highness ... having been pleased to appoint me to be His Envoy Extraordinary and Minister Plenipotentiary" | OCR | none |
+| T10 | Rumford and Pictet | undated; Pictet described as "an intimate, confidential, and admiring friend of Count Rumford"; Pictet's visit and description of the house at Brompton (Ellis ch. VII heading; p. 430) | Tie (friendship, visit) by Ellis; Pictet's own text not read | Ellis p. 6, p. 430 | H | "Pictet was an intimate, confidential, and admiring friend of Count Rumford" | OCR | A document of Pictet: not obtained (Bibliothèque britannique: not opened in this report). |
+| T11 | Rumford and Leslie | 11 Nov. 1802 to 1804: the Council of the Royal Society gives the medals to Rumford; "The next who received the medals was John Leslie, in 1804, for 'Experiments on Heat.'" | J (a Council award to Leslie on Rumford's foundation; no act of the two on each other) | Ellis p. 247 | D (Council) in H | "The next who received the medals was John Leslie, in 1804, for 'Experiments on Heat.'" | OCR | none |
+| T12 | Davy and Leslie; Davy and Rumford (use of heat work) | 1802 (year not read): the lecture lists the heat work of "Professor Black ... Dr. Herschel, Count Rumford, and Mr. Leslie" | U (Davy cites the results of the four) | JD vol. 1 pp. 172 to 173 | D in R | "the later discoveries and facts of Dr. Herschel, Count Rumford, and Mr. Leslie, as far as they claim any relation to the general subject" | OCR | none |
+| T13 | Rumford and Marie-Anne Lavoisier | 24 Oct. 1805 (Thu) vs 22 Oct. 1805 (Tue), Paris: marriage | Tie | part 4.1 (M rows) and G6 | D (Rumford's letters) and R (Guizot) | part 4 | IMG | 24 Oct. against 22 Oct.: part 4b |
+| T14 | Rumford and Blagden | 1805: Blagden's letters report Rumford's "matrimonial purposes"; a "breach of intercourse" | Tie (letters) by Ellis's chapter headings | Ellis contents, ch. IX and X (headings only) | H | "Friendship and Letters of Sir Charles Blagden. -- His Report of the Count's Matrimonial Purposes." | OCR (heading) | The letters themselves, and Ellis pp. 541 and 554 named in an earlier note of this agent, were not re-read in this window: quote not obtained from the body text. |
+| T15 | Rumford and Laplace | undated (Paris, 1804 to 1814): the Count "differed in opinion on capillary attraction from their despotic leader, Laplace" | J (an opinion on Laplace in print by an unnamed writer quoted by Ellis); no act of the two | Ellis p. 625 | R (a quoted character sketch; its writer is not named in the lines read) | "in consequence of having differed in opinion on capillary attraction from their despotic leader, Laplace" | OCR | none |
+| T16 | Rumford and Lavoisier | 1797: Rumford writes of Lavoisier's caloric by name | J | Rumford, Complete Works 1870, vol. 1 p. 109 | D | R8 | OCR | No answer possible after Lavoisier's death in 1794; a meeting: no tie found (part 7.2). |
+| T17 | Marie-Anne and Laplace, Berthollet | 1805 to 1836, Rue d'Anjou: her salon "où se rencontraient ... Delambre, Cuvier, Prony, Lagrange, Laplace, Berthollet, Arago, Biot, Humboldt" | Tie (salon) | Grimaux p. 334 (IMG), Ellis p. 8 (OCR, "Lagrange, Laplace, Berthollet, Cuvier, Prony, Humboldt, and Arago") | H | as quoted | IMG | Ellis's list omits Delambre and Biot. Only Marie-Anne's tie, not Rumford's. |
+| T18 | Rumford and Sarah Thompson (daughter) | 1805 | Tie (Rumford sends for the daughter, letters; Sarah's "extracts" of the 104 letters) | Ellis pp. 546, 566 and part 4 | D/H | part 4 | IMG | The extracts are selected by Sarah (flag M1). |
+
+### 7.2 No tie found (with the search list)
+
+| Pair | What was searched | Result |
+|---|---|---|
+| Rumford and Cavendish | Ellis (1.5 MB OCR) for "Cavendish": 0 matches; BJ for "Cavendish": 2 matches, one is the preface list "Sir Joseph Banks and Mr. Cavendish had been managers" (a use as manager, no act with Rumford) and one is a list of the names proposed to the Institute with Rumford (`BJ` offset 131,682: "Your name is followed by those of Maskelyne, Cavendish, Herschel ..."). | Class: both are lists. No act of the two. No tie found. |
+| Rumford and Prevost | Ellis: 0; BJ: 0. | No tie found. Pictet's circle (Geneva) not searched in the Bibliothèque britannique. |
+| Rumford and Fordyce | Ellis: 0; BJ: 1 match (offset 68,762): "he began to repeat the experiments of Dr. Fordyce ... on the weight said to be acquired by water in the act of freezing". | Use of work (U) by Rumford, in BJ's narrative (H), not a tie; the page of BJ was not found. |
+| Rumford and Berthollet | Ellis: Berthollet appears only in the list of Marie-Anne's circle (Ellis p. 8). | No tie of Rumford with Berthollet found. |
+| Davy and Cavendish | Reused from `EVIDENCE.md` 3274 to 3362: not searched again. BJ: Cavendish as manager. | no new event |
+| Davy and Marie-Anne | JD vol. 1 and 2: no search for "Lavoisier" in connection with Marie-Anne beyond V4. | no tie found in the lines read; see part 11. |
+| Rumford and Maximilian Joseph | Ellis contents heading for ch. IV: "Meeting with Maximilian de Deux Ponts" (the future Elector Maximilian Joseph; identification: by the title, not checked in the text). | The body text was not read: tie by heading only; quote not obtained. |
+| Rumford and Young | Ellis headings: "Dr. Young appointed Professor, Editor of Journal, and Superintendent"; T3 gives "On July 6, Rumford was authorised to engage Dr. Young." | The appointment is an act of Rumford (T3); Young's answer and any later act of the two: not read. |
+| Rumford and Lavoisier (meeting) | Ellis: "Lavoisier" in the text read (Ellis pp. 543, 574 to 580 only as the first husband of Marie-Anne). | No meeting found. The usual story that they met: no document; part 10. |
+| James Watt and Davy | See T8. | No tie event of James Watt with Davy found. |
+
+## Timeline 1796 to 1805 (lives report, part 6)
+
+Every row refers to a table of this report. Weekdays computed with `dates.py`/`python`. Label as in the row.
+
+| Date | Event | Row |
+|---|---|---|
+| 12 July 1796 (Tue) | Rumford gives £1,000 of stock to the Royal Society (letter to Banks); a gift to the American Academy of $5,000 follows (letter not dated in the lines read) | R6 |
+| 1796 (18 July; Mon 18 July 1796 is 30 messidor an IV) | Seguin sends a draft preface for Lavoisier's memoirs; Marie-Anne gives up the plan | G2 |
+| 1797 | Rumford writes of Lavoisier's caloric: "dangerous to admit the action of an agent whose existence is not yet clearly demonstrated" | R8 |
+| about Dec. 1797 | Davy starts chemistry with Lavoisier's system | V4 |
+| Winter 1797 to spring 1798 | Gregory Watt lodges with Davy's mother | V3 |
+| April 1798 | Davy's first letter to Beddoes | V5 |
+| 14 Sept. (Fri) to 21 Sept. (Fri) 1798 | The British government refuses to receive Rumford as Bavarian Minister | R9 |
+| 1 and 2 Oct. 1798 (Mon, Tue) | Davy leaves Penzance for the Pneumatic Institution, Clifton | V7 |
+| 1799 | Davy's *Essays* in Beddoes's volume; Beddoes states independence from Rumford | V8, 5.1 |
+| Sept. 1799 | Rumford authorised to engage Garnett; Garnett arrives 23 Dec. 1799 (Mon) | T3 |
+| Aug. 1799 | Davy's note-book: caloric "an imaginary being" | V9 |
+| 1801 (before 16 Feb.) | Rumford's proposals to Davy | V10, part 2 |
+| 16 Feb. 1801 (Mon) | Rumford engages Davy | T3 |
+| 11 Mar. 1801 (Wed) | Davy comes to the Institution | T3 |
+| 25 Apr. 1801 (Sat) | Davy's first lecture (galvanism) | V11 |
+| 15 June 1801 (Mon) | Garnett's resignation accepted | T3 |
+| 6 July 1801 (Mon) | Rumford authorised to engage Young | T3 |
+| 2 Apr. 1802 / 11 Nov. 1802 (Thu) | Dies for the Rumford Medal approved; the Royal Society gives the medals to Rumford | R7 |
+| 1803 (the year of the proposal to close the Institution, by the quoted letter) | Rumford goes to Paris | T3 |
+| 1804 | Rumford's letter on Marie-Anne's house; Leslie receives the Rumford Medal; contract of 7 Feb. 1804 is cited in M4 | R7, M4 |
+| 22 Oct. 1805 (Tue) / 24 Oct. 1805 (Thu) | Marriage: 22 Oct. (Guizot, Grimaux) against 24 Oct. (Rumford's two letters) | G6, M-rows |
+
+## Table of dates of the paper of 1804 (enquiry report, 5c)
+
+| Event | Date | Weekday | Source and label |
+|---|---|---|---|
+| Rumford reads his memoir at Geneva | "in August" (1803) | not given | Complete Works vol. 2 p. 234 (IMG, recollection) |
+| Memoir copied at Paris (by Mr. Cadel of Glasgow), sent to London by the younger Mr. Livingston "in the middle of December" | mid Dec 1803 | not given | p. 234 (IMG, R) |
+| Delivered to Banks | 23 Dec 1803 | Friday | p. 234 (IMG, R) |
+| Glacier paper read at the Royal Society | "Read December 15, 1803." | Thursday | p. 23 of Phil. Trans. 94 (IMG) |
+| **Paper of 1804 read at the Royal Society** | **"Read February 2, 1804."** | **Thursday** | **p. 77 (IMG).** The same date is in the abstract (OCR). |
+| Rumford's own review gives the reading date | "the 3d of February" (as the first public meeting after the Christmas recess) | Friday | Complete Works vol. 2 p. 234 (IMG): **differs from the printed head by one day; 3 Feb. 1804 is a Friday**, the Society met on Thursdays (8, 15, 22 Dec. 1803 and 2 and 16 Feb. 1804 are Thursdays). The printed head decides. |
+| Institute: five memoirs between 19 March and 7 May 1804 (footnote p. 234) | 19 Mar (28 Ventose An 12), 26 Mar (5 Germinal), 9 Apr (19 Germinal), 30 Apr (10 Floreal), 7 May (17 Floreal) | all Mondays | Complete Works vol. 2 pp. 234, 237 to 240 (footnote IMG; dates OCR). All five Republican dates convert to the printed dates (`check_dates.py`). |
+| Leslie's dedication, Largo | **"20th March, 1804"** | Tuesday | Leslie 1804, p. [v] (IMG) |
+| The same dedication as Rumford states it | **"the 20th of May, 1804"** | Sunday | Complete Works vol. 2 p. 236 (IMG). **Differs from Leslie's page by 61 days.** |
+| Rumford receives Leslie's book from Berthollet | "The 2d of June" | Saturday | p. 234 (IMG) |
+| Rumford receives two printed copies of his memoir, and Davy's letter | "The 6th of June" | Wednesday | p. 234 (IMG). The text puts 6 June before 2 June: order flagged. |
+| Edinburgh Review review | issue of July 1804 (vol. 4, no. 8), Art. XII, pp. 399 to 415 | not applicable | OCR of the periodical, item `sim_edinburgh-review-critical-journal_1804-07_4_8` |
+| "Reflections on Heat" read | "June 26, 1804" (contents) | Tuesday | Complete Works vol. 2, contents (OCR) |
+| Moniteur issue of the "Reflections" | "9 Messidor, An 12 (June 26, 1804)" (source note) and "9th Messidor, or the 29th of June, 1804" (Historical Review) | computed: 28 June, Thursday | **FLAG: three values: 26 June (source note), 29 June (Historical Review), 28 June (computation from 1 Vendemiaire An 12 = 24 Sep 1803).** "6th Messidor (June 26, 1804)" also differs: computed 25 June. The five earlier Republican dates agree, so the converter is not the cause. |
+| Printing of the paper | The title page of the volume: "FOR THE YEAR MDCCCIV. PART I. LONDON, PRINTED BY W. BULMER AND CO. ..." (OCR). The head of the last page of the paper is "MDCCCIV" (p. 177, IMG). No printed day. | not applicable | |
+| Place of writing | not printed in the head; experiments "made at Munich, 11th March, 1803" (p. 83, IMG) | | |
+| Rumford 1797, read | "Read May 4, 1797." | Thursday | p. 222 (IMG) |
+
+## Table: what each text says heat is, Rumford 1797 to 1804 (enquiry report, 5a)
+
+| Text | Date and place of the date | Page | What the text says | Label |
+|---|---|---|---|---|
+| Rumford, "Experiments to determine the Force of fired Gunpowder", Phil. Trans. 87 | "Read May 4, 1797." (p. 222, IMG; Thursday) | 233 | M. Lavoisier "imagined that the force of fired gunpowder, depends in a great measure upon the expansive force of uncombined caloric ... but it is not only dangerous to admit the action of an agent whose existence is not yet clearly demonstrated, but it appears to me that this supposition is quite unnecessary" | IMG |
+| same | same | 249 | "Was this occasioned by the caloric, disengaged from the powder in its combustion, making its escape through the iron? And is this a proof of the existence of caloric, considered as a fluid sui generis ... I dare not take upon me to decide upon such important questions. I once thought that the heat acquired by a piece of ordnance in being fired, arose from the vibration or friction of its parts ... but I acknowledge fairly, that it does not seem to be possible to account in a satisfactory manner for the very considerable degree of heat which the barrel acquired in these experiments, merely on that supposition." | IMG |
+| Rumford, 1798 paper, Phil. Trans. 88 | "Read January 25, 1798." (p. 80; Thursday) | 99 | "cannot possibly be a material substance"; "except it be MOTION"; no mechanism offered. **Taken from `ch08-rumford.md` (agent `rumford`), not opened by me. Status PARTIAL.** | REC |
+| Rumford, 1804 paper, Phil. Trans. 94 | "Read February 2, 1804." (p. 77, IMG; Thursday) | 157 | Conditional: "Supposing now, that heat be nothing more than the motions of the constituent particles of bodies among themselves, (an hypothesis of ancient date, and which always appeared to me to be very probable,)" | IMG |
+| same | same | 170, 175, 177 | "If heat be a vibratory motion ..."; "I do not see how they can be reconciled with the opinions of modern chemists, respecting the nature of heat."; "I never could reconcile it with the supposition that heat is caused by the accumulation of any thing emitted by the sun ..." | IMG |
+| "Reflections on Heat", Complete Works vol. 2 (the contents page: "Read before the National Institute of France, June 26, 1804"; source note: "translated from the Moniteur Universel, 9 Messidor, An 12 (June 26, 1804)") | 26 June 1804 (contents); Moniteur 9 Messidor An 12 = 28 June 1804 by computation: **flag** | 167 | "Some regard it as a substance, others as a vibratory motion of the particles of matter of which a body is composed." | OCR |
+| same | same | 168 | Quotes Lavoisier's Traite ("we are not even obliged to suppose that caloric is a material substance") and says the French philosophers "always speak of it with that modest reserve". | OCR |
+| same | same | 172 to 173 | "the sum of the active forces in the universe must always remain constant" (p. 172); the vibration hypothesis is reconciled "to a certain extent" with a calorific substance, "but still the heating of a body cannot be regarded ... as the result of the accumulation of this substance, but as the acceleration of its motion" (p. 173). | OCR |
+| "Experimental Investigations concerning Heat", Complete Works vol. 2 (the contents: read 9 and 30 April and 7 May 1804 and 2 April 1805) | 1804 to 1805 | 139 to 140 | "If we admit the hypothesis that hot bodies are cooled, not by losing or acquiring some material substance, but by the action of colder surrounding bodies, communicated by undulations or radiations excited in an ethereal fluid, the results of this experiment may be easily explained; but, if this hypothesis be not adopted, I cannot explain them." | OCR |
+| "Historical Review of Experiments", Complete Works vol. 2 (source note: translated from the German, Kleine Schriften, vol. 4; the text names events of June 1804; the date of writing is not printed in the pages read) | after 6 June 1804 | 213 | "Whence, then, came this heat? and what is heat actually? I must confess that it has always been impossible for me to explain the results of such experiments except by taking refuge in the very old doctrine which rests on the supposition that heat is nothing but a vibratory motion taking place among the particles of bodies." A retrospective statement about the experiments of 1798. | OCR |
+| same | same | 190 to 191, 198 | "I never could reconcile myself to the hypothesis which has been developed with regard to caloric" (gunpowder; retrospective). | OCR |
+
+## Persons named in the texts of 1804 (enquiry report, part 6)
+
+### 6a. Persons named in the paper of 1804 (Phil. Trans. 94, pp. 77 to 182)
+
+| Person | Pages | Passage | Class |
+|---|---|---|---|
+| Leslie | 101 | "Like the hygrometer of Mr. Leslie, (as he has chosen to call his instrument,)" (OCR) | Judgement in print. In July 1804 the Edinburgh Review says Rumford "borrowed" his discovery (OCR); Leslie's own book names no Rumford in the OCR (Note XXXIX p. 401 speaks of "a late ingenious experimenter" without a name). Reply by name: not found. |
+| Pictet | 112, 122, 124, 170 | "my ingenious friend Professor Pictet, of Geneva" (p. 170, IMG); present at the experiment at Geneva (p. 122, IMG); the Chamouny excursion "in company with Professor Pictet of Geneva" (glacier paper p. 23, IMG) | Tie (joint act in person: an excursion, a repeated experiment). A document written by Pictet to Rumford: not found in this task. |
+| Saussure | 122 | present at the Geneva experiment (IMG) | Tie by presence at one act (the same event as above). No document by Saussure found. |
+| Senebier | 122 | same | same |
+| Bacon | 123 | the cold that "suspected by Bacon" (OCR) | Use of the idea of an old author (named by Rumford). No tie. |
+| The Florentine academicians | 124 | experiment on the reflection of cold (IMG) | Use of work. |
+| "modern chemists" | 124, 155, 175 | collective, no person | not a person |
+| Not found in the paper (word count over all OCR pages) | | Lavoisier, Davy, Prevost, Crawford, Newton, Banks, Black (as a person) | The words do not occur (`words.py`); "latent" occurs once (p. 160). |
+
+### 6b. Persons named in the later texts (Complete Works vol. 2)
+
+| Person | Page | Passage | Class |
+|---|---|---|---|
+| Davy | 234 (IMG) | "I received a letter from Mr. Davy, Professor of Chemistry at the Royal Institution, in which he informed me that Mr. Leslie had, a short time previously, published a memoir on heat" | A letter to Rumford (act by Davy). The document is Rumford's recollection (type R); Davy's letter is not found. |
+| Davy | 233 (OCR) | A friend wrote that he learned of the discoveries from Mr. Davy, who "had spoken publicly of them in his lectures on chemistry". | A friend's report (R); Davy's lectures are not shown by this page. Not a tie. |
+| Leslie | 235 (IMG) | "speaks of me as of a man already dead" (a note; Leslie's Note XXXIX); "we are perfect strangers to each other" | Judgement in print by Rumford against Leslie; Leslie answers in print (in the book) without the name: not a tie by the class rule. They state that they are strangers. |
+| Berthollet | 234 (IMG), 237 to 240 (OCR) | sent Rumford Leslie's book on 2 June; "our (in all respects very friendly) controversy on the reality of caloric" | Tie by the act of sending a book and by a controversy (type R); the form of the controversy (letters or speech) is not given in the lines read. |
+| Livingston (younger and elder), Cadel, Banks | 234 (IMG) | carried or delivered the memoir (Cadel copied it) | Use of persons as carriers (ties of an act). |
+| Lavoisier | 168 (OCR); 379 to 380 (IMG); 405 to 407 (OCR) | see ledger rows L-E8-15 to L-E8-17 | Judgement in print (no answer possible after 1794). |
+
+## Table of dates (davy report, 9.4)
+
+| Date | Fact | Source | Label |
+|---|---|---|---|
+| 25 Jan. 1798 | Rumford's paper "Read January 25, 1798." | `ch08-rumford.md` A (IMG p. 80) | D, by reference |
+| 1798 | Phil. Trans. vol. 88 "for the year 1798": the day of issue is not printed in the paper | `ch08-rumford.md` | D, by reference |
+| Dec. 1797 (by arithmetic) | Davy "began the study of chemistry" "about twenty months" before Aug. 1799 | Memoirs 1836 p. 69 (IMG), `words_scan.py` | R |
+| April 1798 | Davy's letter to Beddoes "containing an account of his researches on heat and light"; Beddoes's "answer" conveyed Rumford's paper | Beddoes 1799 p. 212 (IMG); Memoirs 1836 p. 69 (IMG) | D (the print); the letters themselves not seen |
+| Oct. 1798 | Davy writes to his mother from Clifton ("October 11th, 1798. Clifton") | Memoirs 1836 vol. 1 p. 65 (OCR) | R; for task `lives` |
+| 1799 | Date of the volume (title page, IMG). **No day or month of publication found in a document of the time.** John Davy 1839: "published early in 1799" | title page; Collected Works vol. 2 note | D (year); R (early) |
+| Aug. 1799 | Davy's note-book (as printed 1836): "These critics ..." (reviewers have attacked the essays); "I was perhaps wrong in publishing, with such haste, a new theory" | Memoirs 1836 pp. 69 to 70, 81 (IMG p. 69; OCR p. 81) | R |
+| Oct. 1799 | note-book: "I renounce my own particular theory as being a complete arrangement of facts" | Memoirs 1836 p. 82 (OCR) | R |
+| 25 June 1800 | Researches, preface signed "Dowry-Square, Hotwells, Bristol. June 25th, 1800." | IMG | D |
+| Dec. 1800 | "my infant chemical speculations" (Nicholson's Journal 4to vol. 4 p. 395, as the 1839 note says) | Collected Works vol. 2 (IMG); the original **not opened** | R |
+| 1801 | Davy's first lecture at the Royal Institution, "six weeks after his arrival", spring 1801 (Memoirs, OCR) | for task `lives` | R |
+| 1802 | Syllabus: Rumford "important discoveries", "valuable experiments" | IMG | D |
+| 1812 | Elements vol. 1: no ice experiment; "Rumford's experiments" on metal kept hot | IMG | D |
+| 1836, 1839 | John Davy's Memoirs; Collected Works vol. 2 | IMG | R |
+The order Rumford 1798 before the letter of April 1798 holds by the printed dates "Read January 25, 1798" and "April 1798". Whether Davy's experiments were done before Rumford's paper was **read** (25 Jan. 1798) or only before it was **printed** and reached Davy is not shown by any document: Davy says "long before the publication" (Addenda); Beddoes says Davy's first knowledge of the paper came by Beddoes's answer after the letter of April 1798; the note-book (1836) puts the experiments at "only four months" of chemistry, about April 1798 by arithmetic. The three statements do not give a day for the experiments.
+
+## Theories of heat side by side (davy report, 9.3)
+
+| Person, date | What heat is, in the person's own words | Source | Label |
+|---|---|---|---|
+| Black (the lectures, printed 1803; the doctrine of 1760s) | quicksilver "has less *capacity* for the matter of heat than water (if I may be allowed to use this expression) has" (p. 81 of the 1803 lectures) | `.ignore/step6/ch03/ch03-black.md` section 5.4 (read by reference) | R (1803), from step 6 chapter 3 |
+| Crawford (1779, 1788) | 1779 p. 1: "an unknown principle, whether we call it a quality or a substance"; p. 2: "that power or element"; p. 3: "the element of fire"; 1788 p. 14 keeps both: "a force or power belonging to bodies, or an elementary principle contained in them" | `.ignore/step6/ch07/ch07-inputs.md` section 2.4 (OCR in that file) | D, by reference |
+| Rumford (read 25 Jan. 1798) | "cannot possibly be a *material substance*", "except it be MOTION" (p. 99); declines to explain how motion is excited (p. 99) | `.ignore/step6/ch08/ch08-rumford.md` (task `rumford`, IMG p. 99); the file was PARTIAL when read | D, by reference |
+| Davy 1799 | caloric "does not exist" (p. 14, heading); heat = "a peculiar motion, probably a vibration, of the corpuscles of bodies, tending to separate them" (pp. 21 to 22) | this report, IMG | D |
+| Beddoes 1799 | "I had expunged the *matter of heat* or *caloric* from my chemical system" (p. 212) | section 6, IMG | D |
+| Davy 1802 (Syllabus) | two theories listed; the new propositions "in some measure, reconcile the two different theories" (pp. 53 to 54); "ethereal medium", "undulations", Herschel | section 8.2, IMG | D |
+| Davy 1812 (Elements) | "The immediate cause of the phaenomena of heat then is motion" (pp. 94 to 95; p. 95 by OCR); the fluid view "less simple" (p. 96, OCR) | section 8.3, IMG/OCR | D |
+Observation: the 1799 essay and Rumford 1798 reach "not matter" by different tests (Davy: an elimination of three ways by which a body of matter could rise in temperature; Rumford: no limit to the heat drawn from metal by boring, p. 99). Davy 1802 puts Rumford's friction experiments on the "motion" side and keeps the ethereal-medium theory. This table makes no claim of priority; the priority question is a question of dates (9.4).
+

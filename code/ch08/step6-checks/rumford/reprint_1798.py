@@ -1,0 +1,40 @@
+"""Print contexts of the OCR of Complete Works vol. 1 (1870) at the places that are checked against the first printing (1798)."""
+import re
+P = "~/AppData/Local/Temp/claude/s/ch08/s6a/completeworksofc11870rumf_djvu.txt"
+t = open(P, encoding="utf-8", errors="replace").read()
+start = t.find("Source of the Heat which is excited by Friction")
+print("title offsets:", [m.start() for m in re.finditer(r"Source of the Heat which is", t)][:6])
+a = 801739
+seg = t[a - 1500: a + 26000]
+def show(label, pat, w=420):
+    m = re.search(pat, seg, re.S)
+    print("=====", label, "offset", (a - 1500 + m.start()) if m else None)
+    if m:
+        s = max(0, m.start() - 150)
+        print(seg[s: s + w].replace("\n", " "))
+show("head", r"INQUIRY CONCERNING|Inquiry concerning|AN INQUIRY")
+show("Read", r"Read January|read January|Jan\. 25|January 25")
+show("molten/boring intro", r"Being engaged, lately", 600)
+show("modern doctrines", r"modern\s+doctrines", 500)
+show("footnote 4590", r"4590", 700)
+show("1016", r"1016", 200)
+show("0.37 hole", r"0\.37", 300)
+show("113.13", r"113\.13", 300)
+show("10000", r"10000", 300)
+show("960", r"960", 200)
+show("837", r"837", 200)
+show("948", r"948", 300)
+show("18.77", r"18\.77", 200)
+show("15.2 table", r"15\.2", 400)
+show("26.58", r"26\.58", 300)
+show("Crawford p.321", r"Crawford.{0,80}321|321.{0,80}Crawford|Treatise\s+on\s+Heat", 500)
+show("188060", r"1880[0-9]+", 300)
+show("2303.8", r"2303", 200)
+show("824", r"824", 300)
+show("inexhaustible", r"inexhaustible", 500)
+show("material substance", r"material\s+substance", 600)
+show("MOTION", r"MOTION|Motion|motion\.", 200)
+show("What is heat", r"What is heat", 400)
+show("Newton", r"Newton|NEWTON", 300)
+show("no mention", r"no mention of the names", 500)
+print("PASS")
