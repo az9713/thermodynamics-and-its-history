@@ -4025,3 +4025,738 @@ Format: id | date, place | act | class | source | type | quote | quote status | 
 
 ---
 
+---
+
+# Chapter 4, "Watt: steam measured and the separate condenser" (1764 to 1822)
+
+Copied by script (`code/ch04/ch04_copy_step6.py`), word for word, from the four step 6 reports (`EVIDENCE.md` Part 9). Cite a row of this chapter as `4:L-S4-1`.
+
+## Rows from the steam report (prefix L-S4)
+
+### L-S4-1
+- claim: Watt made experiments at Glasgow in the winter 1764-5 on the elasticity of steam, with a digester.
+- class: use of work
+- source: Robison/Watt 1822 vol. II, p. 29 foot (note signed W.)
+- type: R
+- quote: "In the winter 1764-5, I made experiments at Glasgow on the subject, in the course of my endeavours to improve the steam-engine, and as I did not then think of any simple method of trying the elasticities of steam at temperatures less than that of boiling water, and had at hand a digester by which the elasticities at greater heats could be tried"
+- translation: none (English)
+- edition opened: 1822 reprint, item 03 leaf 50, IMG
+- note: note written about 1814. The subject is pressure, not latent heat. Points: 15 in. at 236 F, 30 in. at 252 F (digester); no table of 1764-5 is printed. The first document of an experiment on the boiling heat against pressure is Muirhead no. 120, 17 Aug. 1773 (SEC). The word "simple" is in italics in the print (as I read it).
+
+### L-S4-2
+- claim: Watt's first experiments on the latent heat of distillation were made "in a rude way in 1765" and gave above 1200.
+- class: use of work
+- source: 1822 vol. II, p. 10 foot (note signed W.); p. 8 (same year, "at Glasgow in 1765, which were made in a hasty manner")
+- type: R
+- quote: "In my first experiments, made in a rude way in 1765, the latent heat appeared to be above 1200°"
+- translation: none
+- edition opened: item 03 leaves 29 to 31, IMG
+- note: no method, weight or table is printed for 1765; Watt calls the result erroneous. Black's date for Watt's trial is "a few weeks after" 9 Oct. 1764 (chapter 3: 825): the two dates differ by one year and the two values by more than 375.
+
+### L-S4-3
+- claim: Watt made 11 experiments on latent heat in February and March 1781; mean 945.3.
+- class: use of work
+- source: 1822 vol. II, pp. 5 to 8 (table p. 7)
+- type: R
+- quote: "Adding together the sums in the 8th column, and dividing by 11, gives 945°.3 for the average, but the 2d and 11th experiments, giving a much smaller result than any of the others, appear to me to be objectionable, and if rejected, will give 949°.9 for the average."
+- translation: none
+- edition opened: item 01 leaf 29 (table), item 03 leaves 26 to 28, IMG
+- note: computed 945.10 and 949.907 (`latent_1781_1783.py`). "8,137,500" printed for 813,750. The date "February and March 1781" is from the note of about 1814.
+
+### L-S4-4
+- claim: Watt made an experiment on the latent heat of distillation in vacuo in 1783 and obtained 1006.79 at a mean steam heat of 146 degrees; he was "by no means satisfied".
+- class: use of work
+- source: 1822 vol. II, pp. 8 to 10
+- type: R
+- quote: "I have said that I am by no means satisfied with the accuracy of this experiment."
+- translation: none
+- edition opened: item 03 leaves 29 to 31, IMG
+- note: Watt kept "minutes" of this experiment ("the only experiments of which I have retained minutes"). Arithmetic reproduced.
+
+### L-S4-5
+- claim: Southern, in 1803, measured the latent heat of steam at 229, 270 and 295 degrees and found 942, 942 and 950.
+- class: use of work
+- source: 1822 vol. II, p. 8 foot (Watt's note); Southern's letter pp. 164 to 166
+- type: R (the letter is of 1814 about experiments of 1803)
+- quote: "In 1803 Mr Southern examined with great care the latent heat of steam at the temperatures of 229°, 270°, and 295°, and after making the due corrections, found it to be 942°, 942°, and 950°"
+- translation: none
+- edition opened: item 03 leaf 29 (Watt's note), item 01 leaf 201 (p. 166: "1171°, 1212° and 1245° ... 942°, 942° and 950°"), IMG
+- note: the first set gave 928, 974, 961 and the second set raw 890, 920, 933; the "due corrections" are the heat lost by the tin vessel and the 1/2 lb of water for it. No document of 1803.
+
+### L-S4-6
+- claim: Southern's letter to Watt is dated Oakhill, 26 March 1814.
+- class: tie (Southern to Watt, letter) and date
+- source: 1822 vol. II, p. 173
+- type: D (a letter; the 1822 print is a copy)
+- quote: "Oakhill, 26th March, 1814. JOHN SOUTHERN. To JAMES WATT, Esq. Heathfield."
+- translation: none
+- edition opened: item 01 leaf 208, IMG
+- note: first line of the letter: "The experiments, of which the particular circumstances are hereafter related, were made in 1803" (OCR). Assisted by William Creighton (OCR).
+
+### L-S4-7
+- claim: Watt's letter to Brewster is dated Heathfield, May 1814.
+- class: tie (Watt to Brewster, letter) and date
+- source: 1822 vol. II, p. x; Muirhead 1854 vol. II no. 394
+- type: D
+- quote: "Your most obedient humble servant, JAMES WATT. HEATHFIELD, May 1814."
+- translation: none
+- edition opened: item 03 leaf 21, IMG; Muirhead text, SEC
+- note: Brewster's request: Muirhead no. 390, 5 Dec. 1813 (SEC).
+
+### L-S4-8
+- claim: Date of the first print of Watt's notes: before 1822, privately to friends (1818 by the project file); 1822 print in vol. II.
+- class: date of print
+- source: 1822 title page; Muirhead vol. II p. 347 footnote
+- type: H (Muirhead 1854)
+- quote: "Mr. Watt presented several of his friends with copies of the Treatises on "Steam" and "Steam-engines," with notes and additions by himself" (Muirhead; this quote has no year)
+- translation: none
+- edition opened: item 03 leaf 8 (title page 1822), IMG; Muirhead text, SEC
+- note: the 1818 print was not opened. The first print of Robison's articles is the Britannica 3rd edition, before the Supplement of 1801; not opened.
+
+### L-S4-9
+- claim: Watt says Dr Black explained latent heat to him in summer 1764 (this upgrades T-W2).
+- class: tie claim (Black to Watt)
+- source: 1822 vol. II, p. 116 (Watt's note)
+- type: R
+- quote: "who then explained to me his doctrine of latent heat, which he had taught for some time before this period, (summer 1764,)"
+- translation: none
+- edition opened: item 03 leaf 135, IMG (the fragment as read in part 1)
+- note: the footnote of p. 115 reads (IMG, item 01 leaf 150): "In the contrivance of this experiment I was assisted by Dr Black." Watt's letter p. ix: "applied to Dr Black, as is related in the short history, p. 116, Note" (OCR).
+
+### L-S4-10
+- claim: Watt says steam is 1800 times the bulk of water: flask experiment.
+- class: use of work
+- source: 1822 vol. II, p. 115
+- type: R
+- quote: "which gave about 1800 for the expansion of water converted into steam of the heat of boiling water."
+- translation: none
+- edition opened: item 01 leaf 150 and item 03 leaf 134, IMG
+- note: the fractions after "4" and after "17" are not legible.
+
+### L-S4-11
+- claim: Watt to Darwin, 24 Nov. 1789: "Steam is only 1800 times the bulk of water; Beighton knew nothing of it."
+- class: use of work (a number in a letter)
+- source: Muirhead 1854 vol. II no. 300, p. 237 postscript
+- type: D
+- quote: "Steam is only 1800 times the bulk of water ; Beighton knew nothing of it."
+- translation: none
+- edition opened: text file of `india.history.resource.111621`, SEC
+- note: the earliest document with the number 1800. The image was not viewed.
+
+### L-S4-12
+- claim: Watt's sentence on Desaguliers and Beighton: 14,000 against 1800 to 2000.
+- class: judgement in print
+- source: 1822 vol. II, p. 67 (italics: Watt's alteration)
+- type: R
+- quote: "From them he made the deduction, that steam was 14,000 times rarer than water; but Mr Watt, whose experiments have been fully verified by long practice on a great scale, makes it, when under the pressure of the atmosphere and of the heat of 213°, onl from 1800 to 2000 times less heavy than the same bulk of water."
+- translation: none
+- edition opened: item 03 leaf 88, IMG
+- note: "213°" and "onl" as printed. Desaguliers p. 469 (IMG): "making its Bulk 14000 lefs than it had when Steam".
+
+### L-S4-13
+- claim: Beighton's experiment gives 13 thousand 338 cubic inches of steam from one cubic inch of water.
+- class: measured result (in a book)
+- source: Desaguliers 1744 vol. 2, pp. 533 to 534
+- type: D (a book of 1744; the date of the experiment is not printed)
+- quote: "hence it appears one Cubic Inch of Water by boiling 'till its Elasticity is capable of overcoming about [fraction] of the Atmosphere, will make 13 thousand 338 Cubic Inches of Steam."
+- translation: none
+- edition opened: `courseofexperime00john_0` leaves 676 and 677, IMG
+- note: on the printed data 2,669 (factor 5). Chapter 2 report 7.2.
+
+### L-S4-14
+- claim: Priestley was present during the ninth and tenth experiments of 1781 and in 1783; De Luc attended a repetition.
+- class: tie
+- source: 1822 vol. II, p. 10 foot
+- type: R
+- quote: "Dr Priestley favoured me with his company during the ninth and tenth experiments in 1781 and in 1783; Mr De Luc attended a repetition of these experiments, and the distillations in vacuo."
+- translation: none
+- edition opened: item 03 leaf 31, IMG
+- note: no document of the time found (section 8). By the book rule a tie needs a document; this is a statement of about 1814.
+
+### L-S4-15
+- claim: Dr Irvine observed the elasticities in Watt's experiments with the digester.
+- class: tie
+- source: 1822 vol. II, p. 34
+- type: R
+- quote: "The degrees of elasticity were observed by my friend Dr Irvine, whilst I observed those of the thermometer in all these experiments."
+- translation: none
+- edition opened: item 03 leaf 55, IMG
+- note: not dated on the page.
+
+### L-S4-16
+- claim: Southern was assisted by William Creighton in the experiments of his letter.
+- class: tie
+- source: 1822 vol. II, p. 160 foot (note) and p. 173 foot
+- type: R
+- quote: "These are inserted from numerous experiments made by Mr W. Creighton."
+- translation: none
+- edition opened: item 01 leaf 208, IMG (p. 173); the p. 160 note: OCR
+- note: statement of 1814.
+
+### L-S4-17
+- claim: Southern concludes that the latent heat of steam is a constant quantity.
+- class: judgement in print
+- source: 1822 vol. II, p. 166
+- type: R (1814)
+- quote: "The opinion which I entertain from these experiments as to the latent heat of steam is, that it is a constant quantity"
+- translation: none
+- edition opened: item 01 leaf 201, IMG
+- note: Watt's reply in the note p. 10: Southern "is inclined to conclude ... that the latent heat is a constant quantity, instead of the sum of the latent and sensible heats being so."
+
+### L-S4-18
+- claim: Southern's densities of steam: 1.430, 2.940, 4.279 cubic inches of water per cubic foot of steam at 40, 80, 120 inches.
+- class: measured result
+- source: 1822 vol. II, pp. 162 to 163
+- type: R (1814, experiments of 1803)
+- quote: "40.00, 82.24, 119.70" (the densities, proportional)
+- translation: none
+- edition opened: item 01 leaves 197 and 198, IMG
+- note: the ratios 1208, 588, 404 against NIST 1170, 586, 399.
+
+### L-S4-19
+- claim: Watt says that he kept memorandums made at or soon after the time.
+- class: judgement in print (a record that existed)
+- source: 1822 vol. II, p. iv
+- type: R
+- quote: "If I had not retained some memorandums made at the time of, or soon after, their occurrence, I should myself have felt great difficulty in recalling to mind the particulars"
+- translation: none
+- edition opened: item 03, OCR (the image of the page was not read)
+- note: the memorandums are not listed.
+
+### L-S4-20
+- claim: Watt altered Robison's text and marked his alterations in italics.
+- class: judgement in print
+- source: the preface to the letter, 1822 vol. II
+- type: R
+- quote: "in some places I judged it necessary to alter the text; which alterations I have marked to be printed in Italics, that they may be readily distinguished from the original."
+- translation: none
+- edition opened: item 03, OCR
+- note: the passages on p. 7 (about 1000) and p. 67 (14,000 and 1800) are in italics (p. 67 IMG).
+
+### L-S4-21
+- claim: The Britannica Supplement 1801 prints corrections of "Steam, Steam-Engine" by their author.
+- class: date of print
+- source: Supplement, vol. 2 (IND-ZEN), entry "STEAM, Steam-Engine"
+- type: D
+- quote: "The few following corrections of these articles in the Encycl. were communicated by the author."
+- translation: none
+- edition opened: text file only, OCR
+- note: so the first print of the articles is before 1801.
+
+### L-S4-22
+- claim: Watt to Dr Small, 17 Aug. 1773: an experiment on the heat of boiling water for pressures from vacuo to air.
+- class: use of work (an experiment in a letter)
+- source: Muirhead vol. II no. 120, pp. 58 to 59
+- type: D
+- quote: "I have tried a curious experiment to determine the heats at which water boils at every inch of mercury from vacuo to air. De Luc's observations and mine agree; but his rule is false."
+- translation: none
+- edition opened: text file, SEC
+- note: it fits the experiments of 1773-4 (Table I). It shows that Watt had read De Luc by 17 Aug. 1773; Watt's note p. 31 says De Luc's Treatise "came to my hands about this time".
+
+## Table of the latent-heat values 1762 to 1814 (steam report, 9.1)
+
+| Year of the measurement | Who | Value | Where | Type |
+|---|---|---|---|---|
+| 1762 to 1764 | Black (Robison's text) | "not less than 800" | Steam p. 4 | R |
+| 9 Oct. 1764 | Black and Irvine, still | 739 to 774 (Robison p. 4: "774") | Lectures pp. 171 to 172 (chapter 3) | R |
+| "a few weeks after" Oct. 1764 | Watt, small still | 825 | Lectures p. 173 (chapter 3) | R |
+| 1764/65 | Black and Watt | "not less than 850" (810 and 800 at ROB xliii) | chapter 3 row T-W3 | R |
+| 1765 | Watt, vacuum, "rude" | above 1200 | note p. 10 | R (about 1814) |
+| Feb. and March 1781 | Watt, 11 experiments | 947.5 (exp. I); mean 945.3 (computed 945.10); 949.9 (9 exp.); "960" safe; in vacuo at 70 F "about 1000"; Robison's text p. 6 "948 or 950" | note pp. 5 to 8 | R (about 1814) |
+| 1783 | Watt, vacuum, still and cones | 1006.79 at mean steam heat 146 | note pp. 8 to 10 | R |
+| 1803 | Southern, first set | 928, 974, 961 at 229, 270, 295 | letter p. 164 | R (letter of 1814) |
+| 1803 | Southern, second set, raw | 890, 920, 933 | p. 165 | R |
+| 1803 | Southern, corrected | 942, 942, 950 | p. 166; Watt p. 8 foot | R |
+| (no date read) | Cavendish | 982 and 960; about 920 | chapter 3 rows L-N3-17, 18 (pp. 346 to 348) | D (a paper) |
+| modern | NIST | 970.7 (212 F); 959.9 (229); 932.4 (270); 914.5 (295); 1010.8 (146); 1054.4 (70) | section 4.4 | H |
+
+## Rows from the power report (prefix L-H4)
+
+Format: claim / class / source / type / quote / translation / edition opened (label) / note.
+
+- **L-H4-1** / Watt's note defines the horse as 150 lb at 2½ mph = 33,000 ft lb/min / horse_power / Robison 1822 vol. II p. 145, footnote * signed "W." / R (written c. 1814, printed 1818, reprinted 1822) / "A horse going at the rate of 2½ miles an hour raises a weight of 150 lbs. by a rope passing over a pulley, which is equal to the raising 33,000 pounds one foot high in a minute." / none needed / 1822 reprint, `asystemmechanic03wattgoog`, leaf 164, IMG / the note gives no length of the mile; 220 x 150 = 33,000 with 5,280 ft (`horsepower.py`, PASS).
+- **L-H4-2** / the footnote gives the origin of the standard: the mill-horse of the breweries and distilleries of the metropolis / horse_power / same / R / "Horses being the power then generally employed to move the machinery in the great breweries and distilleries of the metropolis, where these engines came first into demand, the power of a mill-horse was considered by them to afford an obvious and concise standard of comparison" / none / IMG / no brewery name, date or measurement; does not support "dray horses".
+- **L-H4-3** / piston load assumed 7 lb per square inch; engines work well to 10 lb / horse_power / same / R / "the load was only assumed at about 7 lbs. on the square inch of the piston, although the engines work well to 10 lbs. on the inch, exclusive of their own friction" / none / IMG / an allowance for engines in poor order; no mention of buyers.
+- **L-H4-4** / Watt's range of duty, 24 to 32 million / duty / Robison 1822 vol. II p. 145 para. 73, italic text (Watt's alteration, not a note) / R / "The burning of one bushel of good Newcastle or Swansea coals in Mr Watt's reciprocating engines, working more or less expansively, was found, by the accounts kept at the Cornish mines, to raise from 24 to 32 millions of pounds of water one foot high" / none / IMG / no mine, year, reporter or bushel weight.
+- **L-H4-5** / examples of 40, 20 and 10 horse engines / horse_power / same p. 145 / R / "31½ inches diameter, 17½ strokes of 7 feet long per minute, called 40 horses' power"; "23¾ inches ... 21½ strokes of 5 feet ... 20 horses' power"; "17½ inches ... 25 strokes of 4 feet ... 10 horses' power" / none / IMG (23¾ is the least certain glyph) / the horse powers follow only with double strokes (F5, `horsepower.py`).
+- **L-H4-6** / Watt's Indicator, a spring gauge with no drawing / indicator / Robison 1822 vol. II pp. 156-157 (Appendix) / R (undated) / "The following instrument, called the *Indicator*, is found to answer the end sufficiently." / none / IMG, leaves 175-176 / no author line in the passage; no date.
+- **L-H4-7** / a pencil and board indicator described in a journal in 1822 / indicator / Quarterly Journal of Science vol. 13 (1822) pp. 91-96, Art. VIII, letter dated Glasgow 14 Feb. 1822, signed H. H. Jun. (OCR) / D / "the pencil, in the socket L, will trace upon the board, or upon a piece of paper applied to its surface, a figure, something like P Q R S" / none / IMG p. 95 (leaf 113 of `s2id13383430`) / Plate II not viewed.
+- **L-H4-8** / the 1822 letter says the instrument came from Watt and had never been publicly described / indicator / same p. 91 / D / "This instrument which has been long known to engineers, though I believe never publicly described, originated with our illustrious countryman, the late Mr. Watt." / none / IMG / the writer's belief; his instrument "was made from a description ... given to us by Mr. Field, of London".
+- **L-H4-9** / Farey cannot name the inventor of the card / indicator / Farey 1827 pp. 481-486 / H / "The author has not been able to learn who was the inventor of this ingenious device, of tracing a card by the indicator; but he has seen cards made in that way which are said to have been taken 25 and 30 years ago." / none / OCR / Southern not named; "Southern 1796" not found.
+- **L-H4-10** / Watt 1784: horse-mill horse "near 200 lbs." at 1½ mph / horse_power / Muirhead, Correspondence vol. 2, letter 264 (27 Aug. 1784), pp. 198-199 / D / "yet they exert near 200 lbs. each in the latter, at the rate of 1½ miles per hour" / 26,400 ft lb/min (agent's arithmetic) / IMG / not 33,000.
+- **L-H4-11** / Watt 1787: Whitbread's brewery engine does the work of 30 strong horses on 8/10 bushel (about 66 lb) an hour / horse_power, duty / Muirhead vol. 2, letter 289 (1 July 1787), p. 218 / D / "The engine does the work for which 30 strong horses were kept, grinds 800 quintals of malt in 8 hours, besides pumping all the water and worts used in the brew-house, and consumes only 8/10 of a bushel of coals (or about 66 pounds weight) per hour." / none / IMG / bushel = 82.5 lb by the agent's arithmetic.
+- **L-H4-12** / Desaguliers 1744: horse = 5 men; hogshead 50 ft a minute / horse_power / Course of Experimental Philosophy vol. 2 p. 536 / D / "By the Use of this Engine an Horse of middling Force will easily bring up Water at the rate of one Hogshead 50 Feet in a Minute, which is just five times more than a Man can do, as we have said before." / none / IMG (leaf 679 of `courseofexperime00john_0`) / the text gives no weight of a hogshead.
+- **L-H4-13** / Watt's 1778 proposal, 500,000 cu ft per 112 lb of coal / duty / Farey 1827 pp. 336-337 / H / not copied word for word (OCR figures only) / none / OCR / reproduces Farey's 23.44 million (`duty.py`).
+- **L-H4-14** / Smeaton's Chacewater estimate 1775: 16½ against 9½ bushels an hour / duty / Reports 1812 vol. 2 p. 77 / D / (OCR) "as 16½ to 9½, that is, nearly as seven to four" / none / OCR / design estimate, not a trial.
+- **L-H4-15** / the 1830 Cornish table / duty / Henwood, Phil. Mag. N.S. vol. 7 (1830) pp. 323-324 / R/H / "the average duty of Watt's engines here, whilst superintended by his own agents, was about 25" millions (OCR; the OCR reads "25° millions") / none / OCR / after 1818.
+- **L-H4-16** / Southern's 1796 steam experiments (not an indicator) / indicator / Farey 1827 pp. 399-400 / H / not quoted / none / OCR / shows that Farey ties Southern to steam-pressure tests, not to the card.
+
+## Table of the ratings of a horse 1699 to 1814 (power report, 5e)
+
+Type: D document of the time, R recollection, H historian. Label: what I opened.
+
+| # | Author, year | Rating of a horse as printed | Page / place | Type | Label |
+|---|---|---|---|---|---|
+| 1 | Amontons 1699 | a horse = 60 livres carried at one lieue an hour, continuously; a man = 12½ livres at a quarter lieue an hour, "environ la sixième partie" of a horse | Mém. Acad. 1699 pp. 119-122 | D | REC (REPORT 7.3) |
+| 2 | Savery 1702 | an engine "will do the work or labour of ten or twelve Horses" (no horse rating in lb) | pp. 29-30 | D | REC (REPORT 7.2) |
+| 3 | Desaguliers 1744 | "an Horse of middling Force will easily bring up Water at the rate of one Hogshead 50 Feet in a Minute, which is just five times more than a Man can do"; a man: a hogshead 10 ft in a minute; "an Horse is equal to five Men" | Course vol. 2 p. 536 (IMG, leaf 679); p. 468 (OCR only) | D | IMG for p. 536 |
+| 4 | Smeaton 1759 | "5 men to a horse", taken from Desaguliers | PT 51 | D | REC (REPORT 7.3) |
+| 5 | Watt 1775 | "100l. for each horse's power" (sale rate) | Muirhead vol. 2, letter 140 | D | OCR |
+| 6 | Watt 1784 | horse-mill horse "near 200 lbs." at "1½ miles per hour" | letter 264, pp. 198-199 | D | IMG |
+| 7 | Watt 1786 | "10 lbs. of coals and 1 cubic foot of water per hour" per horse | letter 280 | D | OCR |
+| 8 | Watt 1787 | engine "does the work for which 30 strong horses were kept" (Whitbread's brewery) | letter 289, p. 218 | D | IMG |
+| 9 | Watt note, written c. 1814, printed 1818, reprinted 1822 | 150 lb at 2½ miles an hour = 33,000 ft lb a minute | Robison 1822 vol. II p. 145, footnote | R | IMG |
+| 10 | Robison 1822 text p. 145 (italic) | 40 horses' power = 31½ inch cylinder, 17½ strokes of 7 ft a minute | p. 145 | R | IMG |
+
+Desaguliers p. 536 gives no weight for a hogshead: conversion not found in the text. I do not convert it, because the weight would come from outside the text.
+
+Ratings in lb and feet before 1814 that I found: no. 1 (Amontons, in livres and lieues, not converted by me) and no. 6 (Watt 1784). None gives 33,000.
+
+## Table of the duty figures 1717 to 1818 (power report, 5f)
+
+Duty = millions of lb of water raised one foot by one bushel of coal. Recomputed in `duty.py` (all PASS). ASSUMED = constant not printed in this item (water 62.5 lb a cubic foot). With 62.5 lb and Farey's 84 lb bushel the script reproduces Farey's own 23.44 (row 4), so the two constants agree with Farey.
+
+| # | Year | Engine / place | Figure as printed | Kind | Source, label | Recompute |
+|---|---|---|---|---|---|---|
+| 1 | 1717 or later | Beighton / Desaguliers, Griff (Newcomen) | "less than £150 a year against at least £900 for horses"; more than 50 horses (cost, not a duty) | cost | REPORT 7.2; Desaguliers 1744 vol. 2 p. 482 (OCR) | not a duty; conversion not found |
+| 2 | 1739 | Fresnes, Bélidor | 155 muids an hour, 2 muids of coal in 24 h | as printed | REPORT 7.2 | conversion not found (muid) |
+| 3 | 1775 | Smeaton, Chacewater design, 14 Feb. | 880 hogsheads an hour, 51 fathoms, 13 bushels (London measure) an hour; two old engines burnt 11 chaldrons in 24 h = 16½ bushels an hour; new engine expected 9½; "as 16½ to 9½, that is, nearly as seven to four" | design estimate | Reports 1812 vol. 2 p. 77 (OCR) | ratio 1.737 (PASS); a chaldron of 36 bushels is Farey's note, not Smeaton's; duty in millions: conversion not found |
+| 4 | 1778 | Watt's proposal (Farey) | 500,000 cu ft of water per 112 lb of Wednesbury coal | round figure (proposal) | Farey 1827 pp. 336-337 (OCR) | 23.44 million (PASS) |
+| 5 | 1778 | Smeaton, Birmingham canal engine (Farey) | 20 in cylinder, 11 strokes of 5 ft 9 in, 27 ft lift, 65 lb in an hour: 232,937 lb ft/min = 7 hp; about 18 millions | trial | Farey 1827 pp. 336-339 (OCR); Smeaton's own record not found | 7.06 hp, 18.06 million (PASS) |
+| 6 | 1778 | Boulton and Watt, Hawkesbury | 58 in cylinder, 12 strokes of 8 ft, 65 fathoms; 406,000 cu ft per cwt; about 76 hp | trial (newspaper) | Farey 1827 (OCR) | 19.03 million (PASS) |
+| 7 | 1778 | Boulton's rule (Farey) | 21.77 million | round figure | Farey 1827 (OCR) | not reproducible: no inputs |
+| 8 | 1778 | Watt to Black, 12 Dec.: Chacewater, 63 in cylinder, 9 ft stroke, 11 strokes a minute, pump 17 in, 53 fathoms; 128 bushels of Welsh coal in 24 h; £700 a year for Watt's share of the savings | no duty printed | report | Muirhead vol. 2 letter 170, pp. 111-112 (OCR only) | 128 bushels in 24 h = 5.33 an hour. A duty needs the pump stroke (not printed): not computed |
+| 9 | 1779 | Smeaton, Hull engine (Farey) | 22 in, 8 ft stroke, 11 strokes, 34 ft lift, 90 lb an hour: "nearly 10 hp", 18½ millions | trial | Farey 1827 (OCR) | 18.48 million at 10 hp (PASS) |
+| 10 | 1782 | Newcomen engine, Walker Colliery (Farey) | 26 in cylinder; 36 cwt in 12 h; 8.46 million per bushel | trial | Farey 1827 pp. 305-307 (OCR) | 36 cwt in 12 h = 4 bushels an hour (PASS); 8.46 not recomputed (inputs not in my notes) |
+| 11 | 1769-72 | Smeaton, Long Benton, 40 hp Newcomen (Farey pp. 174-183) | 7.56 bushels (635 lb) an hour; 15.87 lb per hp-hour; "10½ millions" | engine as built | Farey 1827 pp. 174-182 (OCR) | PASS (10.48 million) |
+| 12 | 1814-18 | Watt, Robison 1822 p. 145 para. 73 | "from 24 to 32 millions" | range of reported figures | IMG | no inputs. The 40-hp engine of the same page at 4 bushels an hour gives 19.8 million (`horsepower.py` INFO), below 24. The two statements are for different engines (rotative against pumping), so I do not combine them |
+| 13 | 1823-29 | Henwood, Phil. Mag. N.S. vol. 7 (1830) pp. 323-324 | Watt's proposals "23.44 millions of pounds one foot high, by the consumption of one bushel (= 84 pounds) of coal"; average duty of Watt's engines in Cornwall "about 25" (Mr Sims); 1823: all Cornwall 26.9, Woolf's 36, Watt's highest 40.6; 1829 (to June) 40.72 | H/R, after 1818 | OCR | outside the date range; copied for comparison |
+
+Cornish engines before 1818: **no document found** in what I opened. The first yearly table I found is 1823 (row 13). Lean's Engine Reporter (from 1811) was not searched.
+
+Earliest print of the word "duty" for work per bushel: **not found before Henwood 1830** in my record (OCR "average duty"). The word does not occur in this sense in Smeaton's Reports 1812 (both volumes, OCR; only the sense of obligation), in Farey 1827 (12 hits, none for work per bushel; Watt's term there is "millions pounds"), or in Muirhead vol. 2. Paragraph 73 itself does not use the word "duty". The Penny Magazine uses "duty of the engine" (search extract, after 1832, SEC). So calling the 24 to 32 million figures a "duty" is a later naming.
+
+Bushel conversion: Farey gives the legal coal bushel of 2815 cubic inches and a chaldron of 36 bushels of about 27 cwt = 3,024 lb, so 84 lb a bushel; inferior sorts 78 to 80 lb (OCR). Watt, 1787, implies 82.5 lb (66 lb for 8/10 bushel). Robison 1822 p. 145 gives no weight of the bushel. Smeaton's Reports: conversion not found.
+
+## Rows from the patents report (prefix L-X4)
+
+Format: claim / class / source / type / quote / translation / edition opened with label / note.
+
+### L-X4-1
+- claim: Watt's Letters Patent are dated 5 Jan. 1769 for fourteen years.
+- class: use of work (instrument). source: Muirhead 1854 vol. 3 pp. 1-9. type: D (print of an instrument). quote: "Witness Ourself at Westminster, the fifth day of January, in the ninth year of our reign." edition: Muirhead 1854, IMG (heading), OCR (p. 9). note: enrolment within "four calendar months".
+### L-X4-2
+- claim: The 1769 specification was signed 25 Apr. and enrolled 29 Apr. 1769.
+- class: use of work. source: Muirhead vol. 3 pp. 15-16. type: D. quote: "Inrolled the twenty-ninth day of April, in the year of our Lord one thousand seven hundred and sixty-nine." edition: Muirhead 1854, IMG. note: signature date 25 April is new to the brief.
+### L-X4-3
+- claim: The 1769 specification has seven articles, no drawing, no number, no performance statement.
+- class: judgement in print (Watt's own claim). source: Muirhead vol. 3 pp. 13-15. type: D. quote: "my Method of lessening the consumption of steam, and consequently fuel, in fire engines, consists of the following principles". edition: Muirhead 1854, IMG. note: editor p. 12 says the absence of a drawing was "intentional".
+### L-X4-4
+- claim: The 1769 text printed in 1796, 1799/1802, 1822, 1827 and 1854 has the same sense; one printed slip in 2 H. Bl. 465.
+- class: judgement in print. source: section D. type: D (prints). quote (B p. 465): "these cylinders ought at least to be kept as cool as the air". edition: IMG (M, R, B), OCR (T, F). note: slip, not a claim.
+### L-X4-5
+- claim: The 1782 patent was granted 12 Mar., signed and acknowledged 3 Jul., enrolled 4 Jul. 1782.
+- class: use of work. source: Muirhead vol. 3 pp. 55-56, 86-87. type: D. quote: "Inrolled in His Majesty's High Court of Chancery, the fourth day of July, in the year of our Lord 1782". edition: Muirhead 1854, IMG (p. 87), OCR (pp. 55, 86). note: the brief's 3 July is the signing.
+### L-X4-6
+- claim: The first new improvement of 1782 is working with cut-off and expansion.
+- class: judgement in print. source: Muirhead vol. 3 p. 60. type: D. quote: "admitting steam into the cylinders or steam vessels of the engine only during some certain part or portion of the descent or ascent of the piston". edition: IMG. note: five improvements in all (F2).
+### L-X4-7
+- claim: With cut-off at 1/4, pressures are 7, 4 2/3 and 3 1/2 lb at 1/2, 3/4 and 1 of the stroke (p0 = 14 lb).
+- class: judgement in print (claim of the patentee; rule D). source: Muirhead vol. 3 p. 62. type: D. quote: "seven pounds ... one-half of the original power". edition: IMG. note: `expansive_check.py` PASS (exact fractions 1/2, 1/3, 1/4).
+### L-X4-8
+- claim: Plate VIII gives ordinates 5/n at division n (1 for n <= 5).
+- class: judgement in print. source: Muirhead vol. 3 Plate VIII Fig. 1 (leaf 88). type: D. quote: "expressed in decimal fractions of the whole original power". edition: IMG (4x). note: digits at 13, 17, 19 uncertain; letter P misplaced against the text (F3).
+### L-X4-9
+- claim: Watt states the effect is more than one-half of a full cylinder with one-fourth of the steam.
+- class: judgement in print. source: Muirhead vol. 3 p. 63. type: D. quote: "only one-fourth of the steam necessary to fill the whole cylinder is employed, and that the effect produced is equal to more than one-half". edition: IMG. note: exact mean 0.5966 under Boyle's law; Watt's sum 0.5786 > 0.57; PASS.
+### L-X4-10
+- claim: Under Boyle's law, mean pressure fraction m(c) = c(1 + ln(1/c)): 0.5966, 0.6995, 0.8466 for c = 1/4, 1/3, 1/2.
+- class: model (rule B). source: `expansive_check.py`. type: H (my computation). quote: none. edition: none. note: gaps listed in F4 (Boyle's law for steam, condensation on expansion, friction, back pressure).
+### L-X4-11
+- claim: The 1781 patent is the rotative patent; the 1769 patent does not claim cut-off.
+- class: use of work. source: Muirhead vol. 3 (contents, headings); Farey 1827 p. 347. type: D/H. quote: Article 4 of 1769: "to employ the expansive force of steam to press on the pistons". edition: IMG (Art. 4), OCR. note: 25 vs 26 Oct. 1781 inconsistent in print.
+### L-X4-12
+- claim: Act 15 Geo. III c. 61 vested the privilege in Watt for 25 years from its passing.
+- class: use of work. source: Muirhead vol. 3 pp. 17-26. type: D (print of a statute). quote: "for and during the term of twenty-five years". edition: Muirhead 1854, OCR. note: day of passing not found; Watt's letter of 8 May 1775 says it was obtained.
+### L-X4-13
+- claim: Watt wrote on 8 May 1775 that the Act was obtained after being in Parliament since 22 Feb.
+- class: tie (letter to father). source: Muirhead vol. 2 letter 149. type: D. quote: "It has been in Parliament ever since the 22nd of February". edition: Muirhead 1854, OCR. note: 75 days; PASS.
+### L-X4-14
+- claim: Boulton and Watt v. Bull: Common Pleas divided 2-2, 16 May 1795; no judgment.
+- class: judgement in print. source: 2 H. Bl. 463 p. 500; Muirhead vol. 1 p. cxcii. type: D. quote: "The court being thus equally divided, no judgment was given". edition: IMG (H. Bl. p. 500). note: for the patent Eyre and Rooke; against Heath and Buller.
+### L-X4-15
+- claim: Eyre CJ: the patent is "for a process" not a mere principle.
+- class: judgement in print. source: Muirhead vol. 3 p. 199; 2 H. Bl. 499-500. type: D. quote: "the specification calls a method of lessening the consumption of steam in fire engines a principle, which it is not". edition: IMG (H. Bl.), OCR (Muirhead). note: Muirhead p. 199 quote "it is not for principle, but it is for a process" is OCR.
+### L-X4-16
+- claim: Hornblower and Maberly v. Boulton and Watt: judgment affirmed unanimously, Fri. 25 Jan. 1799.
+- class: judgement in print. source: 8 TR 95. type: D. quote: "I have no doubt in saying that this is a patent for a manufacture, which I understand to be something made by the hands of man." edition: IMG (p. 99, heading p. 95). note: Kenyon CJ, Ashhurst, Grose, Lawrence JJ.
+### L-X4-17
+- claim: The Hornblower action was tried 16 Dec. 1796 before Eyre CJ; verdict for Boulton and Watt.
+- class: judgement in print. source: Muirhead vol. 1 p. cxciv. type: H (editor). quote: "tried in the Common Pleas on the 16th of December, 1796". edition: Muirhead 1854, OCR. note: weekday check PASS (Friday).
+### L-X4-18
+- claim: Black's statement of 1796-97: "Mr. Watt was the sole inventor of the capital improvement and contrivance".
+- class: tie. source: Muirhead vol. 1 pp. xxxviii-xxxix. type: D (date of statement), R (events). quote: "But Mr. Watt was the sole inventor of the capital improvement and contrivance above mentioned." edition: IMG. note: upgrades T-W6 from OCR (garbled).
+### L-X4-19
+- claim: Black says the specification was drawn without machinery on the advice of Watt's friends.
+- class: tie / judgement. source: Muirhead vol. 1 p. xxxix. type: R (for 1769), D (for the lawsuit). quote: "he should not attempt to describe the machinery of the engine". edition: IMG. note: statement in a lawsuit.
+### L-X4-20
+- claim: Hornblower's patent is dated 13 July 1781 and uses steam twice with a condenser on metal surfaces.
+- class: use of work. source: Farey 1827 p. 346. type: H. quote: "dated 13th July, 1781". edition: Farey, OCR. note: patent number not found.
+### L-X4-21
+- claim: Boulton and Watt called Hornblower's engine "a direct and palpable plagiarism" in 1792.
+- class: judgement in print. source: Farey 1827 p. 389. type: D through H. quote: "a direct and palpable plagiarism of Mr. Watt's invention". edition: Farey, OCR. note: party's claim.
+### L-X4-22
+- claim: In Oct. 1765 Watt measured 125 4/5 solid feet of steam per stroke in a cylinder of 32 in. by 5 1/5 ft (4.33 cylinder volumes).
+- class: use of work (measurement). source: Muirhead vol. 1 p. 7. type: D (editor's summary of a letter). quote: "steam used each stroke, 125 4/5 solid feet". edition: IMG. note: `heat_account_check.py` PASS.
+### L-X4-23
+- claim: Earliest dated document of the new engine: letter of 29 Apr. 1765; first trial with exhausting cock: 23 Aug. 1765.
+- class: tie / use of work. source: Muirhead vol. 1 pp. 3-4. type: D. quote: "immediately on turning the exhausting cock, the piston ... ascended as quick as the blow of a hammer". edition: OCR. note: condenser not named in the April letter.
+### L-X4-24
+- claim: Watt's own date for the condenser idea: "early in 1765".
+- class: judgement in print. source: Robison 1822 vol. 2 p. 116 note. type: R. quote: "early in 1765 it occurred to me that if a communication were opened between a cylinder containing steam, and another vessel which was exhausted". edition: scan `asystemmechanic03wattgoog`, OCR (p. 116), IMG (pp. 119-120). note: about 1814-1822.
+### L-X4-25
+- claim: Webster 1844 prints "16 G. 3, c 61" and "6th January, 1769".
+- class: judgement in print. source: Webster 1844 "Other Acts". type: H. quote: "Watt's act, 16 G. 3, c 61, a.d. 1775". edition: OCR. note: wrong against the Act title and the Letters Patent; do not copy.
+
+## Table of the dates of the idea of the separate condenser (patents report, E3)
+
+| Document | Date | What it gives | Type | Label |
+|---|---|---|---|---|
+| Watt to Lind, Glasgow (Muirhead vol. 1 pp. 3-4) | 29 Apr. 1765 | "I have now almost a certainty of the facturum of the fire-engine, having determined ... the quantity of steam destroyed by the cold of its cylinder ... mine ought to raise water to 44 feet with the same quantity of steam that theirs does to 32"; "I can think of nothing else but this machine". Does not name the condenser. | D | OCR |
+| Watt to Roebuck (p. 4) | 23 Aug. 1765 | "I have tried my new engine with good success ... immediately on turning the exhausting cock, the piston ... ascended as quick as the blow of a hammer, and as quick when loaded with 18 lbs. (being 7 lbs. on the inch) as it would have done if it had had an injection as usual"; has "set about a larger and more perfect model". Endorsement in Watt's hand: "the invention was, probably, made in 1765". | D (letter), R (endorsement) | OCR |
+| Watt to Lind | 4 Sept. 1765 | "my small model of my perfect engine ... I expect almost totally to prevent waste of steam" | D | OCR |
+| Roebuck to Watt | 13 Sept. 1765 | doubts about "condensation in vacuo"; "your plan of an engine" | D | OCR |
+| Watt to Roebuck | 11 Oct. 1765 | "I have made a trial of my machine ... the untightness of the piston ... its consumption of steam will be extremely small, and the condensation quick enough" | D | OCR |
+| Black's written statement (Muirhead vol. 1 pp. xxxv-xl; envelope "Mr. Watt's law-suit, 1796-97") | 1796-97 | "in the beginning of the year 1765, that the fortunate thought occurred to him of condensing the steam by cold in a separate vessel or apparatus" (p. xxxvii) | D (1796-97), R (1765) | OCR (p. xxxvii); IMG pp. xxxviii-xxxix |
+| Robison's Narrative, endorsed "Versus Hornblower and Mahberly, 1796" (Muirhead vol. 1 pp. xli-lv) | 1796 | model repaired "summer of 1764, or, perhaps, in the spring of that year"; "At the breaking-up of the College (I think in 1765)", Watt: "I have now made an engine that shall not waste a particle of steam" | D (1796), R (1764-65) | OCR |
+| Watt, "A Plain Story", prepared 1796 for the litigation, first printed 1854 (Muirhead vol. 1 pp. lxxx-xci) | 1796 | the argument: the cylinder always as hot as the steam, the steam cooled below 100°; "in a few days he had a model at work" | D (1796), R (1765) | OCR |
+| Watt's note in Robison 1822 (E1) | about 1814-1822 | "early in 1765" | R | IMG (pp. 119-120), OCR (p. 116) |
+| Watt to John Hart, 1817 (Muirhead vol. 1 pp. lxxix-lxxx, from a notice by Dr John Smith) | 1817 | Sunday afternoon walk on Glasgow Green between Herd's House and Arn's Well | R | OCR (year and day of the walk are not stated in the lines read) |
+
+Result: no document of the time before 29 April 1765 shows the new engine. All later accounts (Black 1796-97, Robison 1796, Watt 1822) say 1765; Watt 1822 says early 1765, the model repair in winter 1763-4, the talk with Black on latent heat in summer 1764. The earliest document of the time that names a trial with an exhausting cock is the letter of 23 Aug. 1765. Watt and Robison disagree on the order of latent heat and the condenser (Watt's note in Muirhead vol. 1 pp. xlix-l: "Dr. Robison is mistaken in this. I had not attended to Dr. Black's experiment or theory on latent heat, until I was led to it in the course of experiments upon the engines ..."; type D, undated note of about 1796 to 1817); the steam agent covers the ties.
+
+## Rows from the lives report (prefix L-V4)
+
+### L-V4-1
+- claim: Watt was born on 19 January 1736, fourth of five children of James Watt of Greenock and Agnes Muirheid; his brother John (born 1739) died at sea in 1762.
+- class: date
+- source: Muirhead, *The Life of James Watt*, London 1858, p.17 (first edition 1858); first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: R
+- quote: "was James, the subject of this biography, who was born on the 19th day of January, 1736; and the fifth was John, who was born in 1739, and died at sea, as has already been mentioned, in 1762."
+- translation: not needed (English)
+- edition opened: archive.org, india.history.resource.91575 leaf 34; IMG; label IMG
+- note: The page shows no register; Muirhead gives no source for the day.
+
+### L-V4-2
+- claim: Glasgow trades kept Watt out of the burgh in 1756-57: he was not a burgess's son, had not married a burgess's daughter, and had served no apprenticeship; the University gave him a shop within the College by midsummer 1757.
+- class: act
+- source: Muirhead 1858, pp.42-43; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: R
+- quote: "was forbidden to set up even a humble workshop, himself its solitary tenant, within the limits of the burgh." and "By midsummer, 1757, he had received permission to occupy an apartment and open a shop within the precincts of the College"
+- translation: not needed (English)
+- edition opened: archive.org, leaf 60 (p.43) IMG; p.42 OCR; label IMG
+- note: The word 'Hammermen' is not in Muirhead (OCR search, two spellings); the Hammermen claim of the task file is not supported. Muirhead notes that no contemporary University record of the date exists.
+
+### L-V4-3
+- claim: Robison's account puts the start of his acquaintance with Watt in 1758; Watt's Recollections of Robison (April 1805) put it in 1756 or 57.
+- class: date
+- source: Muirhead 1858, p.60 and note (Robison's narrative; its manuscript is indorsed 'Versus Hornblower and Maberly, 1796'); first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D (Robison, 1796); R (Watt, 1805)
+- quote: "My acquaintance with Mr. Watt began in 1758." / "our acquaintance began in 1756 or 57"
+- translation: not needed (English)
+- edition opened: archive.org, leaf 77; image checked for the Robison sentence; label IMG (Robison); OCR (Watt)
+- note: The two dates differ by one or two years; Muirhead reasons that Dick (died 1757) shows that one of Watt's two dates is right.
+
+### L-V4-4
+- claim: Robison visited Watt in his parlour in about 1765 and was told: 'I have now made an engine that shall not waste a particle of steam.'
+- class: tie
+- source: Muirhead 1858, pp.67-68 (Robison's narrative of 1796); Smiles 1865 p.131; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D (written 1796) about an event of about 1765
+- quote: "You need not fash yourself any more about that, man; I have now made an engine that shall not waste a particle of steam. It shall all be boiling hot ;—aye, and hot water injected if I please."
+- translation: not needed (English)
+- edition opened: archive.org, leaves 84-85; label OCR
+- note: Robison writes 'I think in 1765'. Class: tie (visit).
+
+### L-V4-5
+- claim: The idea of the separate condenser came to Watt before 29 April 1765: Watt's own note says 'early in 1765'; Black writing 31 years after says 'in the beginning of the year 1765'; Watt wrote to Dr Lind on 29 April 1765 that he had 'almost a certainty of the facturum of the fire-engine'.
+- class: date
+- source: Muirhead 1858, p.94; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D (letter of 29 Apr. 1765); R (the three recollections)
+- quote: "it must have been previous to the 29th of April in that year, as on that day Mr. Watt writes to his friend Dr. Lind, 'I have now almost a certainty of the facturum of the fire-engine, having determined the following particulars: the quantity of steam produced; the ultimatum of the lever engine; the quantity of steam destroyed by the cold of its cylinder; the quantity destroyed in mine: and if there is not some devil'"
+- translation: not needed (English)
+- edition opened: archive.org, leaf 111; label IMG
+- note: The page does not state that this letter names the condenser. It proves that the work on the steam account was done before 29 Apr. 1765. The sentence continues on the next page (not read).
+
+### L-V4-6
+- claim: Watt told John Hart in 1817 that the idea came on a Sunday afternoon walk on the Green of Glasgow between the Herd's House and Arn's Well.
+- class: date
+- source: Muirhead 1858, p.82; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: R (told 1817, about 52 years after 1765; reported by Hart)
+- quote: "One Sunday afternoon I had gone to take a walk in the Green of Glasgow, and when about half way between the Herd's House and Arn's Well, my thoughts having been naturally turned to the experiments I had been engaged in for saving heat in the cylinder, at that part of the road the idea occurred to me"
+- translation: not needed (English)
+- edition opened: archive.org, leaf 99; label OCR
+- note: No year in the quote. The date 1765 and the claim of a Sunday are not both proved: 17 Sundays fall between 1 Jan. and 29 Apr. 1765 (script lives_dates.py). The first printing of Hart's report (the date) is not given.
+
+### L-V4-7
+- claim: Watt as a boy took the lid off a kettle and held a cup and a silver spoon over the steam (Mrs Campbell's memoranda of 1798).
+- class: act
+- source: Muirhead 1858, pp.20-21; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: R (memoranda dictated 1798 about about 1750)
+- quote: "taken off the lid of that kettle and put it on again, holding now a cup and now a silver spoon over the steam, watching how it rises from the spout"
+- translation: not needed (English)
+- edition opened: archive.org, leaf 37-38; label OCR
+- note: Muirhead presents Arago's later comment on it. It is a tale of a woman's recollection, 48 years after; no document of 1750.
+
+### L-V4-8
+- claim: Watt died at his house at Heathfield on 19 August 1819, not on 25 August.
+- class: date
+- source: Muirhead 1858, p.521; Smiles 1865, p.507; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: R
+- quote: "On the 19th of August, at his own house at Heathfield, he tranquilly expired" / "on the 19th of August, 1819, in the eighty-third year of his age."
+- translation: not needed (English)
+- edition opened: archive.org, leaf 544; livesofboultonwa00smil leaf 533; label IMG (both)
+- note: The task file said 25 Aug. (to test): not supported. The 'eighty-third year' of Smiles is a completed-years count (script: 83 y 7 m).
+
+### L-V4-9
+- claim: Matthew Boulton died on 17 August 1809 at the age of eighty-one (count of the year of life; completed 80 y 11 m).
+- class: date
+- source: Smiles 1865, p.477; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: R
+- quote: "peacefully expired on the 17th of August, 1809, at the age of eighty-one."
+- translation: not needed (English)
+- edition opened: archive.org, leaf 503; label IMG
+- note: Birmingham Archives catalogue (SEC) also gives 17 Aug. 1809.
+
+### L-V4-10
+- claim: Boulton's summary of his articles of partnership with Watt (July 1776): Watt one-third and Boulton two-thirds; 25 years from 1 June 1775; 'I had rather [live harmoniously to wear out the twenty-five years] than gain a Nabob's fortune by being the sole proprietor'.
+- class: tie
+- source: Muirhead 1858, pp.257-259; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D (Boulton's letter, July 1776)
+- quote: "hoping that we shall harmoniously live to wear out the twenty-five years, which I had rather do than gain a Nabob's fortune by being the sole proprietor."
+- translation: not needed (English)
+- edition opened: archive.org, leaves 276-278; label IMG (this sentence); OCR (the 11 heads)
+- note: Boulton says the heads are 'to the best of my knowledge all that our articles contain'; the articles themselves are not on these pages.
+
+### L-V4-11
+- claim: Watt and Roebuck signed a mutual discharge at Kinneil on 17 May 1773 which recites a partnership of 1767: Roebuck pays Watt's debt of 1000 pounds and the cost of the patent; Watt assigns him two-thirds of the invention.
+- class: tie
+- source: Muirhead 1858, p.244; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D
+- quote: "In the year 1767, Doctor John Roebuck at Kinneil entered into partnership with James Watt at Glasgow, to verify and carry into practice an improved fire-engine invented by the said James Watt." ... "Kinneil, May 17th, 1773." JAMES WATT / "Kinneil, May 17, 1773." JOHN ROEBUCK.
+- translation: not needed (English)
+- edition opened: archive.org, leaf 263; label IMG
+- note: Competing: Watt to Boulton, 20 Oct. 1768: 'About three years ago ... Dr. Roebuck agreed to take my debts upon him' (about 1765).
+
+### L-V4-12
+- claim: Watt told Boulton on 20 Oct. 1768 that he had involved himself in debt, that about three years before a partner had died, and that Roebuck then agreed to take his debts and lay out the money for experiments, receiving two-thirds of the property of the invention.
+- class: tie
+- source: Muirhead 1858, p.179; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D
+- quote: "About three years ago, a gentleman who was concerned with me died. As I had at that time conceived a very clear idea of my present improvements ... Dr. Roebuck agreed to take my debts upon him, and to lay out whatever more money was necessary either for experiments or securing the invention; for which cause I made over to him two-thirds of the property of the invention. The debts and expenses are now about 1200l."
+- translation: not needed (English)
+- edition opened: archive.org, leaf 198; label OCR
+- note: The date of the letter ('the 20th of that month', October) is given by Muirhead; the year 1768 is from Muirhead's chapter (p.179): the page head read says 'Answer to Mr. Boulton's proposal'. The Craig partnership ended 1765 (accounts) per MUI p.45 (Muirhead's inference).
+
+### L-V4-13
+- claim: The patent was granted on 5 January 1769.
+- class: date
+- source: Muirhead 1858, p.180 and p.406; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D (patent) via R
+- quote: "On the 5th of January, 1769, accordingly, the memorable patent" / "granted for fourteen years from the 5th of January, 1769"
+- translation: not needed (English)
+- edition opened: archive.org, leaf 199; leaf 429; label OCR
+- note: Enrolment in April: Watt's own note (MUI p.82): 'enrolled in Chancery in April following'. The day of enrolment: not found.
+
+### L-V4-14
+- claim: The patent of 1781 was taken on 25 Oct. 1781 and enrolled on 23 Feb. 1782; the patent of 1782 passed the Great Seal on 12 March 1782; the patent of 1784 was taken on 28 Apr. 1784 and enrolled on 25 Aug. 1784.
+- class: date
+- source: Muirhead 1858, pp.279, 285, 293; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D via R
+- quote: "On the 25th of October, 1781, Mr. Watt took out his third patent ... the specification was enrolled on the 23rd of February, 1782" / "which passed the Great Seal on the 12th of March, 1782" / "which Mr. Watt took out on the 28th of April, 1784. The relative specification, enrolled on the 25th of August in that year"
+- translation: not needed (English)
+- edition opened: archive.org, leaves 298, 304, 312; label OCR
+- note: The 3 July 1782 enrolment of the chapter plan is not on these pages.
+
+### L-V4-15
+- claim: Boulton and Watt v. Bull was tried at Common Pleas on 22 June 1793 before Lord Chief Justice Eyre; verdict for the plaintiffs; the judges were equally divided on the special case on 16 May 1795.
+- class: date
+- source: Muirhead 1858, pp.404-405; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D (trial) via R
+- quote: "The cause of 'Boulton and Watt v. Bull,' was tried in the Court of Common Pleas on the 22nd of June, 1793, by a special jury, before Lord Chief Justice Eyre."
+- translation: not needed (English)
+- edition opened: archive.org, leaf 427; 428; label IMG (22 June 1793); OCR (16 May 1795)
+- note: Witnesses for the plaintiffs: De Luc, Herschel, Lind, Southern, Mylne, Cumming, Murdock, More, Rennie, Ramsden. The task's 'loss of the suit of Bull' is not supported.
+
+### L-V4-16
+- claim: Boulton and Watt v. Hornblower and Maberly was tried in the Common Pleas on 16 December 1796 before Lord Chief Justice Eyre; verdict for the plaintiffs; the writ of error ended in the unanimous opinion of four judges.
+- class: date
+- source: Muirhead 1858, p.406; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D (trial) via R
+- quote: "The cause of 'Boulton and Watt v. Hornblower and Maberly,' was tried in the Common Pleas on the 16th of December, 1796, and, like the previous case, by a special jury, before Lord Chief Justice Eyre."
+- translation: not needed (English)
+- edition opened: archive.org, leaf 429; label IMG
+- note: Final decision January 1799: Watt to Boulton, 25 Jan. 1799: 'We have won the cause hollow.' (SMI p.420 note, OCR).
+
+### L-V4-17
+- claim: Two Jonathans: Watt met (the elder) Jonathan Hornblower in Cornwall in 1777; the patentee of 13 July 1781 is Jonathan Carter Hornblower (born 5 July 1753).
+- class: date
+- source: Smiles 1865 p.232 and p.296; DNB (Exa) Hornblower, Jonathan; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: R; H
+- quote: "At Chacewater Watt first met Jonathan Hornblower, son of the Joseph Hornblower who had come into Cornwall from Staffordshire" (Smiles); "Jonathan Carter Hornblower (1753–1815), the most distinguished engineer of the family, was Jonathan's fourth son. He was born at Chacewater on 5 July 1753" (DNB)
+- translation: not needed (English)
+- edition opened: archive.org, leaf 258; leaf 322; label OCR (Smiles); SEC (DNB)
+- note: Muirhead p.405 prints '[Jonathan] Hornblower' in brackets and names Jabez the elder as a defendant. The party of the 1796 suit is unresolved at the court record.
+
+### L-V4-18
+- claim: Watt in a letter to Banks of 18 Aug. 1812 wrote of Smeaton: 'In justice to Father Smeaton ... his example and precepts made us all engineers.'
+- class: quote
+- source: Muirhead 1858, p.172 and footnote; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D (letter)
+- quote: "In justice to Father Smeaton," wrote Mr. Watt, "... we should observe that he lived before Rennie, and before there was one-tenth of the artists there are now. Suum cuique;—his example and precepts made us all engineers."
+- translation: not needed (English)
+- edition opened: archive.org, leaf 189 (and footnote crop); label IMG
+- note: Judgement of Watt on Smeaton. Smeaton's view of the condenser: not found.
+
+### L-V4-19
+- claim: Smeaton, invited to Soho to test the first new engine, judged it far above Newcomen's but doubted it could be made with the needed precision (anecdote told by Boulton, printed in Keir's Life of Thomas Day, 1791).
+- class: tie
+- source: Muirhead 1858, pp.255-256; Smiles 1865 p.202; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: R (Boulton's anecdote, printed 1791)
+- quote: "the intelligent and judicious Smeaton, who had been invited to satisfy himself of the superior performance of the engine by his own experiments upon it, and had been convinced of its great superiority over Newcomen's, doubted the practicability of getting the different parts executed with the requisite precision"
+- translation: not needed (English)
+- edition opened: archive.org, leaves 274-275; label OCR
+- note: Not evidence for 'Smeaton disliked the condenser'.
+
+### L-V4-20
+- claim: Small to Watt: 'Smeaton has only trifled hitherto ... He told Boulton some time ago that the circular engine would not do ... As B. does not much respect his genius, this had no effect.'
+- class: quote
+- source: Smiles 1865, p.196 note 3; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D (Small's letter, reply to Watt's of 17 Aug. 1773)
+- quote: "Smeaton has only trifled hitherto, though he may perhaps discover something. He told Boulton some time ago that the circular engine would not do."
+- translation: not needed (English)
+- edition opened: archive.org, leaf 222; label IMG
+- note: Judgement of Smeaton in a private letter.
+
+### L-V4-21
+- claim: Boswell at Soho, 22 March 1776, quoted Boulton: 'I sell here, Sir, what all the world desires to have—POWER.'
+- class: quote
+- source: Smiles 1865 p.478-479 (quoting Boswell); Boswell, *Life of Johnson* (Hill ed.), vol. 2; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: R (Boswell, first printed 1791, from his journal)
+- quote: "I shall never forget Mr. Bolton's expression to me: 'I sell here, Sir, what all the world desires to have—POWER.' He had about seven hundred people at work."
+- translation: not needed (English)
+- edition opened: archive.org, leaf 505; web text; label IMG (Smiles p.479); OCR (Boswell text via Gutenberg ebook 9072, fetched with the Exa tool)
+- note: The date 22 Mar. 1776: SEC (Wikiquote; todayinsci). The words are not 'power is what the world desires' of the usual paraphrase.
+
+### L-V4-22
+- claim: John Southern was among the plaintiffs' witnesses at the Bull trial of 22 June 1793.
+- class: tie
+- source: Muirhead 1858, p.404; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D via R
+- quote: "Among the witnesses on the side of the plaintiffs were De Luc, Herschel, Lind, Southern, Mylne, Cumming, Murdock, More, Rennie, and Ramsden"
+- translation: not needed (English)
+- edition opened: archive.org, leaf 427; label IMG
+- note: The name is 'Southern' without a first name on the page.
+
+### L-V4-23
+- claim: Watt, in his letter to Brewster of May 1814, thanks his friend John Southern for checking the algebraic formulae in Robison's articles ('marked with his initials').
+- class: tie
+- source: Muirhead 1858, p.496; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D (letter)
+- quote: "I have called in the aid of my friend Mr. John Southern, and of my son ... and of the former, to examine such of the algebraic formulae as appeared essential,—an office for which he is much better qualified than myself; and he has accordingly marked those formulae with his initials."
+- translation: not needed (English)
+- edition opened: archive.org, leaf 519; label OCR
+- note: The letter of 26 March 1814 of the task file (Southern's): not found.
+
+### L-V4-24
+- claim: Watt in May 1814 says he had personally stated to Robison remarks on his articles 'Steam' and 'Steam-engines' and that Robison 'availed himself to a small extent' of them in the Supplement to the Encyclopaedia Britannica; he also says Robison had 'been led into mistakes in regard to facts'.
+- class: tie
+- source: Muirhead 1858, p.495 (Watt to Brewster, 'Heathfield, May, 1814', first printed in Brewster's 1822 edition, MUI p.494 note); first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: R (1814, about 1800) 
+- quote: "I had about that period an opportunity of personally stating to Dr. Robison some remarks upon them, of which he availed himself to a small extent in the Supplement to the 'Encyclopedia Britannica,'"
+- translation: not needed (English)
+- edition opened: archive.org, leaf 518; label OCR
+- note: Class: judgement in print (Robison's articles, 1797-1801, dates not read) and Watt's answer by name (1814). No Robison claim to the invention found in my pages.
+
+### L-V4-25
+- claim: Watt retired from business in 1800 when the partnership with Boulton ended with the exclusive privilege.
+- class: date
+- source: Muirhead 1858, p.519 note (Watt's note on Robison); first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: R
+- quote: "In 1774-5, I commenced a partnership with Mr. Boulton, which terminated with the exclusive privilege in the year 1800, when I retired from business; but our friendship continued undiminished to the close of his life."
+- translation: not needed (English)
+- edition opened: archive.org, leaf 542; label OCR
+- note: SEC: J. Watt jun.'s memorandum (Birmingham Archives catalogue MS 3147/1): Watt withdrew 30 Sept. 1799; the concern came to a close Dec. 1800.
+
+### L-V4-26
+- claim: Boulton to Franklin, 22 Feb. 1766: his own fire-engine for Soho.
+- class: act
+- source: Smiles 1865, p.183; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: D (letter)
+- quote: "My engagements since Christmas have not permitted me to make any further progress with my fire-engine ... Query,—Which of the steam-valves do you like best?"
+- translation: not needed (English)
+- edition opened: archive.org, leaf 209; label OCR
+- note: Confirms the task's 'letter to Franklin of 1766'.
+
+### L-V4-27
+- claim: Small died in February 1775; Muirhead brackets the date '25 February, 1775'.
+- class: date
+- source: Muirhead 1858, p.248; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: H (editor's bracket)
+- quote: "The last scene," ... "is just closed; the curtain is fallen, and I have this evening bid adieu to our once good and virtuous friend" [25 February, 1775.]
+- translation: not needed (English)
+- edition opened: archive.org, leaf 267; label OCR
+- note: The bracket is Muirhead's; the letter has no date on the page.
+
+### L-V4-28
+- claim: Southern wrote on 14 March 1796 that he had 'contrived an instrument that shall tell accurately what power any engine exerts' (the drawing indicator).
+- class: date
+- source: archivingindustry.com/Indicator/firststeps.htm (quoting a letter of 14 Mar. 1796); first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: H (modern page citing a letter)
+- quote: "contrived an instrument that shall tell accurately what power any engine exerts"
+- translation: not needed (English)
+- edition opened: archive.org, web page, Exa search; label SEC
+- note: The letter itself not opened; the same page says Watt's own first gauge was tried by Dec. 1793 (1 inch bore, 6 inches long).
+
+### L-V4-29
+- claim: Watt's first wife died in the autumn of 1773 after a still-born child, on his return from the Caledonian Canal survey.
+- class: act
+- source: Muirhead 1858, p.240; first edition (Muirhead 1858, Smiles 1865) unless marked
+- type: R
+- quote: "he had the deep grief of finding on his return home that she had died, after having given birth to a still-born child."
+- translation: not needed (English)
+- edition opened: archive.org, leaf 259; label OCR
+- note: No day or month given on the page.
+
+## Tie events (lives report, Part F)
+
+Quote status: IMG / OCR / SEC / not obtained. Each event: date, place, act | class | source | type | quote | quote status | competing accounts.
+
+T4-1. Watt and Robison, 1758, Glasgow College. Act: Robison, a student, met Watt in his shop within the College, brought by professors Simson, Dick and Moor. Class: tie (conversation, repeated visits). Source: MUI p.60. Type D (Robison's own narrative of 1796, written for counsel: indorsed "Versus Hornblower and Maberly, 1796"). Quote: "My acquaintance with Mr. Watt began in 1758." Status IMG. Competing: Watt, Recollections of Robison, April 1805: "our acquaintance began in 1756 or 57" (MUI p.60 note, OCR). Robison says he was 19 (born 1739: script). This gives the quote that T-RW1 lacked.
+T4-2. Robison and Watt, 1765 (about), Glasgow, Watt's parlour. Act: Robison visits, speaks of steam; Watt: "You need not fash yourself any more about that, man; I have now made an engine that shall not waste a particle of steam." Class: tie (visit). Source: MUI pp.67-68 (Robison's narrative 1796). Type D (1796) about 1765 (31 years). Quote status OCR. Competing: SMI p.131 tells the same scene.
+T4-3. Robison, Russia, 1773. Robison invites Watt to employment in Russia (heading and first lines of MUI chap. XVIII, p.262, OCR): "In 1773 he had received an invitation from his friend Robison to ...". Class: tie (offer, letters). Type R. Quote status OCR (sentence cut off in my read).
+T4-4. Robison's articles (Supplement to the Encyclopaedia Britannica, 1797 to 1801: dates not on my pages). Class: judgement in print (Robison writes of Watt's work by name). Watt "had about that period an opportunity of personally stating to Dr. Robison some remarks upon them, of which he availed himself to a small extent in the Supplement" (Watt to Brewster, May 1814, MUI p.495). Class: tie (a personal statement) in Watt's account; type R (about 1800, written 1814). Quote status OCR. Editor Gleig: NOT FOUND.
+T4-5. Watt answers Robison by name (letter to Brewster, "Heathfield, May, 1814"): "At your request, I have carefully perused my late excellent friend Dr. Robison's articles 'Steam' and 'Steam-engines' in the 'Encyclopaedia Britannica,' and have made remarks upon them in such places where ... he had been led into mistakes in regard to facts" (MUI p.495, OCR). Class: Robison judgement in print (1797 to 1801) and Watt's answer in print (1814, printed 1822): the answer goes in the direction required for a tie only as an answer to a dead man (Robison d. 1805), so by the definition of the brief, a dispute in print in two directions holds in the sense that B answers A by name. But Watt does not call it a dispute and says "There had been but very little interchange of letters between us for some years previous to his writing those articles". The dispute on the invention of the condenser: Robison's own 1796 narrative supports Watt's originality (heading of MUI chap. VIII: "Entire originality of Mr. Watt's invention — Confirmed by Dr. Roebuck"; the chapter text not read). So no claim by Robison against Watt on invention is found in my pages. Status: not obtained for any Robison claim of invention against Watt; OCR for Watt's answer.
+T4-6. Watt and Boulton, 1767 summer, Soho. Watt visits; Boulton absent; Small and Fothergill show him over: not a tie with Boulton (Watt-Small tie; MUI p.173 OCR).
+T4-7. Watt and Boulton, 1768, Birmingham. First meeting (Smiles): "There he saw his future partner for the first time, and they at once conceived a hearty liking for each other." SMI p.186. Type R (Smiles from Boulton MSS; no letter quoted for the day). Status OCR. Competing: MUI p.173, 1767, Boulton absent.
+T4-8. Watt to Boulton, Glasgow, 20 Oct. 1768: letter on the debts and Roebuck's two-thirds: "When you were so kind as to express a desire to be concerned in my fire-engine, I was sorry I could not immediately make you an offer." MUI p.179. Type D. Status OCR. This is a letter, the first Watt-to-Boulton letter I read. Earlier letters: not found. A letter Boulton to Watt before it: not found (Boulton's letters to Roebuck and Watt of 7 Jan. 1768 are mentioned by Small, SMI p.186 note, OCR).
+T4-9. Boulton to Watt, Soho, July 1776: the articles (the summary of the 11 heads) and the sentence "hoping that we shall harmoniously live to wear out the twenty-five years, which I had rather do than gain a Nabob's fortune by being the sole proprietor." Status IMG. Class: tie (money, joint work). Head 1: "You have assigned to me two-thirds of the Act of Parliament"; head 4: profits divided in three parts, Watt one-third, Boulton two-thirds; head 9: "The contract to continue in force for twenty-five years from the 1st of June, 1775." (MUI p.258-259, OCR except as noted IMG). Boulton says "to the best of my knowledge all that our articles contain": the articles themselves are not printed there. The task's "share, date, document": share two-thirds Boulton, one-third Watt of the Act and the engine trade profits; date 1 June 1775; document: the articles (not seen), summarised in Boulton's letter of July 1776. Wait: "assigned to me two-thirds of the Act", then "I would willingly give you two, or perhaps three thousand pounds for ... your third part of the Act" (quote on p.258 line before the crop).
+T4-10. Watt to Boulton on the Hornblowers (24 June, 16 July 1781); Boulton to Watt from Redruth, 18 Nov. 1780 (cut): Class: tie (partners' letters). Status OCR.
+T4-11. Watt on Boulton's death, 22 Aug. 1809 (to his son): "his friends could rationally have desired the prolongation of a life which has long been passed in torture, without hope of relief. May he therefore rest in peace" (SMI p.488 note, OCR). Class: tie (friendship at death); type D.
+T4-12. Watt's note (printed by Muirhead p.519 from the notes on Robison): "our friendship continued undiminished to the close of his life." Status OCR. Class: tie (later recollection).
+T4-13. Watt and Roebuck, Kinneil, 17 May 1773: mutual discharge. Status IMG. Class: tie (money, joint work). Competing: partnership "1767" (this document) against "about three years ago" (Watt, 20 Oct. 1768, p.179).
+T4-14. Roebuck to Watt, 12 Nov. 1774, "You have now effectually established the justness of the principles on which your machine is constructed" (MUI p.245, OCR). Roebuck to Small and Boulton, Birmingham, 28 Nov. 1769 (MUI p.195, OCR).
+T4-15. Watt and Small: Small to Watt, Birmingham, 7 Jan. 1768, "Before I knew of your connexion with Dr. R. my idea was that you should settle here, and that Boulton and I should assist you as much as we could" (SMI p.186 note, OCR); Watt to Small 28 Jan. 1769, sends the intended specification (SMI p.187, OCR); Small later: "Do come to England with all possible speed. At this moment, how I could scold you for negligence!" (SMI p.188, OCR; undated on the page read); Watt to Small 17 Aug. 1773: "at least I ought not to lose the honour of my experiments" (SMI p.196, IMG); Boulton to Watt on Small's death (MUI p.248, OCR): "The last scene is just closed; the curtain is fallen". Class: tie (letters, many).
+T4-16. Watt and Smeaton: (a) 1772, Watt "showed the instrument to all my friends at the time, and, among others, to Mr. Smeaton" (MUI p.231, OCR; Watt's own note, written later); (b) Smeaton, informed by Watt's claim, told the Society of Arts of it when a Mr Green sought a premium in 1778: "Mr. Smeaton apprised me of, and also informed the Society of my claims" (MUI p.231, OCR): tie (act on behalf); (c) Smeaton at Soho, invited to test, doubts it will be built (MUI p.255-256, OCR; Boulton's anecdote printed 1791: R); (d) 18 Aug. 1812 Watt to Banks: "his example and precepts made us all engineers" (MUI p.172, IMG): judgement in print by Watt (a letter, not print; class: judgement). Whether Smeaton answers Watt: no tie in two directions by print.
+T4-17. Watt and Southern: 22 June 1793 witness (IMG); 16 Dec. 1796 witness (OCR); Watt to Brewster, May 1814 (MUI p.496, OCR): "my friend Mr. John Southern". Class: tie (employment and joint work). The "letter of 26 March 1814": NOT FOUND in MUI.
+T4-18. Boulton and Southern: Mint work: "In this he was ably assisted by William Murdock, Peter Ewart, James Lawson, and John Southern" (SMI p.390, OCR); "Among these were Murdock, Walker, Southern, Ewart, and Lawson, who enjoyed the fullest confidence of their chiefs" (SMI p.400, OCR). Class: tie (employment).
+T4-19. Watt and Hornblower: (a) 4 Aug. 1777 Chacewater, Watt meets (the elder) Jonathan Hornblower (SMI p.232, OCR); (b) letters of 24 June and 16 July 1781 (OCR, Watt writes of them by name; no Hornblower answer found); (c) suit "Boulton and Watt v. Hornblower and Maberly" 16 Dec. 1796, Common Pleas, verdict for plaintiffs (IMG); final decision Jan. 1799 (Watt's letter of 25 Jan. 1799, OCR): class: suit in which the printed report names both sides: tie by the brief's rule only if the court record names both: the record was not opened, Muirhead cites "the reports of the opinions of the Judges, taken in short-hand at the time, and printed in a former work" (the Appendix to the Mechanical Inventions, vol. iii pp.164-207 and 252-292: MUI p.404 note, OCR) which the patents agent reads; (d) Watt "employed them in erecting his engines" (SMI p.296, OCR; Smiles: "Watt had befriended the family"). Result for the plan line "Watt against Hornblower, patent suit of 1796 to 1799 (map, type H)": SUPPORTED for 1796 (trial, IMG) and Jan. 1799 (letter, OCR); the plaintiffs are Boulton and Watt (both); Hornblower is the defendant with Maberly (Muirhead: "Maberly supplied the purse, and Mr. Hornblower the ingenuity"). The map type H can become type D for the trial date; the court "result" (Common Pleas verdict for plaintiffs, confirmed by writ of error; four judges, unanimous) is also given by Muirhead. Bull is a separate suit (22 June 1793), verdict for the plaintiffs, judges equally divided on 16 May 1795.
+T4-20. Watt and Bull / Maberly: no tie other than the suits; Bull had been "employed by Boulton and Watt in that honourable capacity [stoker], and afterwards as an assistant engine-tender" (MUI p.404, IMG for the sentence of the trial; the words are Sergeant Adair's, as reported by Muirhead).
+T4-21. Boulton and Smeaton: (a) Boulton, Feb. 1769 to Gilbert: "The very holes which Mr. Smeaton hath dug to try the ground, drink up the water" (SMI p.179, OCR); (b) Boulton told Keir the anecdote of Smeaton at Soho (MUI p.255-256, OCR; Keir, 1791); (c) Boulton "went to see the York Buildings engine, which had been reconstructed by Smeaton" (SMI p.217, OCR): use of work; (d) Small to Watt: "As B. does not much respect his genius" (SMI p.196, IMG): judgement (private). Class mix: judgement in print/letter; no meeting of the two is documented on my pages.
+T4-22. Watt and Giddy: no tie found (searched MUI and SMI). Boulton and Giddy: none.
+T4-23. Watt and Cavendish, Priestley, De Luc (chapter 6): pointer only. De Luc appears as a witness for the plaintiffs in 1793 and 1796 (MUI pp.404, 413: OCR/IMG): note for chapter 6.
+T4-24. Watt and Black: no new event (rule). Note MUI p.165: the Roebuck introduction "doubtless owing to Dr. Black".
+
+Count of tie events with a quote: 20 events have a quote, of which IMG quotes: T4-1, T4-9, T4-13, T4-15 (the 1773 Small letter), T4-16(d), T4-19(c: the trial sentence). Not obtained: Robison's claim of invention (T4-5); Watt's reply to Hornblower; Smeaton's own words on the condenser.
+
+"No tie found": Watt-Giddy; Boulton-Giddy; Watt-Maberly (other than the suit); Watt-Bull (other than the suit); Boulton-Hornblower (letters mention them: Boulton, Redruth, 18 Nov. 1780: cut); Roebuck-Smeaton directly (only Roebuck's use of Smeaton, MUI p.163; SMI p.212: Roebuck about to take an engine order out of Smeaton's hands).
+
