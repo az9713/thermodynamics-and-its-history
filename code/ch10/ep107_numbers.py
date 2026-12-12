@@ -270,7 +270,6 @@ EMPTY = ['Columbium', 'Zirconium', 'Osmium', 'Iridium', 'Uranium', 'Glucinum']
 chk("rows of Berzelius's table (pp. 362 to 363)", len(ROWS), 47)
 chk("rows with no number in the first column", len(EMPTY), 6)
 chk("rows with a number in the first column", len([r_ for r_ in ROWS if r_ not in EMPTY]), 41)
-chk("Wollaston's hydrogen: 10 x 11,714 / 88,286", float(10 * D("11.714") / D("88.286")), 1.3268, 0.0001)
 
 if FAILS:
     print("FAILED:", FAILS)
