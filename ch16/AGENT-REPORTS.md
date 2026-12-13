@@ -30,3 +30,22 @@ FIX AT ASSEMBLY:
 5. Extras (16.201)-(16.210) not in ascending order of position; renumber if wanted.
 6. In ep163 proof items are called "item N", not "step N".
 
+## W2 ep165 + ep166 (sonnet, 2026-12-13)
+
+ep165.md ~10,600 words, notes 165-1 to 165-5, ep165_numbers.py PASS 84; ep166.md ~5,600 words, notes 166-1 to 166-4, ep166_numbers.py PASS 45. No BOM, no CR; working-word scan found only the ordinary word "report".
+
+Not found: raw readings of the test of 21 January 1850, the pressure-gauge calibration, repeat readings; sizes of gm and hn in James Thomson's figure; sources of 1.087, 4925, 4.97; Faraday's answers, any Gordon letter, Art. XLVIII of the reprint; images of reprint pp. 119-129 (machine text only) and pp. 157-160, 162, 163.
+
+Doubts: Phil. Mag. footnote "February 1850" vs sitting 21 January 1850, unresolved; year 1892 of the peerage not on the page (rests on weekdays only); .2713 as the part of the heat turned into work is the book's reading; modern values (J = 1400.7, 372.9, slope .00752) not in the record, marked.
+
+FIX AT ASSEMBLY:
+1. Proc. RSE 2 leaf rule: leaf = page - 263, not -259.
+2. "no printed calibration of the pressure gauge": the thermometer tube has a "rough calibration".
+3. Thompson (1910) also uses the word "prediction".
+4. Reprint p. 155 note ends "= 1/5.49 x 1390" on the image; machine text drops it.
+5. Frame 16.308 ("reprint not reached") is outdated: reprint = Math. J. text plus the restored footnote.
+6. Frame 16.306 "32 and 30 years": the 1851 notes are 2 years after the first printing, the 1881 notes 32.
+7. Date 10 Feb 1881 on p. 156 is 268 days before 5 Nov 1881; no explanation found.
+8. For chapter 17 (main session): peerage gazetted 23 Feb, not "1 Jan. 1892"; four rows from machine text to image: Thompson pp. 97, 133, 184, 220.
+9. Thomson-Maxwell tie "asks Maxwell to make specimens" has no document; kept out of the text.
+
