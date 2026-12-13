@@ -33,3 +33,18 @@ FIX AT ASSEMBLY:
 9. Step-6 divisor control had the wrong sign; 1,8 ppm should read 17,7 ppm.
 Doubts: memoir 4 reduction formula pp. 164-168 OCR only, (14.106) a reconstruction; Fsat_D constants not re-read; 28-atm experiment table not read (temperature unknown); Izarn Pyrenees dates from Wikisource text; 7 May 1845 departure is Thomson's stated plan (OCR); Dumas p. lvij naming Thomson IMG only to "Pflaunder, Nor-", rest OCR; Annales 1842/1844/1845, Magnus 1844, plates not opened; Minister's order: no day, Minister not named.
 
+## W2 ep147 + ep148 (sonnet, 2026-12-12)
+
+ep147.md 7,458 words, ep147_numbers.py PASS 138; ep148.md 10,706 words, ep148_numbers.py PASS 107. 14.8 uses (14.420)-(14.439). No working names.
+
+FIX AT ASSEMBLY:
+1. Frame (14.365): bracket form is on the p. 420 image, not p. 409; pp. 421, 426, 427 are IMG, not OCR.
+2. Frame, hydrogen: m = 2 is 1,000555 (not 1,000553); m = 20 is 1,013436 (not 1,013430).
+3. Frame, air m = 18: 17,762562 is not a print error; the "17,702562" flag was wrong.
+4. 14.7: CO2 second formula prints x = 12,92609, solving gives 13,92608; p. 363 "(h - 0,076)" a misprint; mercury-column derivation has an open z = 0 gap.
+5. 14.8: frame gives the 1853 note as pp. 676-689; the text ends on p. 687.
+6. 14.8: "quelle que soit la theorie" and the Izarn/Descos paragraph are in the 1853 print too; the 1862 head dates the whole Introduction 1853, but pp. ix-x cannot have been read then.
+7. 14.8: p. 107 prints 0,23755 (0 to 200 deg); pp. 108, 298 print 0,23751; the 28 values give 0,237515.
+8. 14.8: CO2 volume value above weight value x density in both prints: 0,00099 (1862), 0,0019 (1853, OCR).
+Doubts: Introduction pp. iii-x, p. 298, pp. 303/311/313 quoted from the earlier reading; 1853 gas table OCR (chlorine 0,2062 read as 0,2962; last bound 225 IMG vs 226 OCR); join into 14.7 from the frame (ep146 not read); N2 and CO2 constants in 14.7 OCR; weight P = 152,568 on a page not read.
+
