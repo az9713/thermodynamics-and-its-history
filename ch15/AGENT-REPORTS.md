@@ -47,3 +47,20 @@ FIX AT ASSEMBLY:
 5. ep156: 4 June 1849 is 682 days after 23 July 1847; 6 June is 684.
 6. ep155: reserved numbers (15.250)-(15.257) not in reading order.
 
+## W2 ep157 + ep158 (sonnet, 2026-12-13; restarted once after a stream stall)
+
+ep157.md ~9,200 words, ep157_numbers.py PASS 80; ep158.md ~13,200 words, ep158_numbers.py PASS 127. Equations (15.421)-(15.437) all in ep158; notes [^158-1]-[^158-9]. Last sentence of ep157 leads into 15.8. No BOM.
+
+Not found: no Mayer-Joule letter; no first print of the Liebig lecture, no Vogt report; Joule's note Phil. Mag. (4) 24 pp. 121-123 not opened; no Royal Society or Paris minutes; Joule's Tables I-III not read on images; Reynolds page images not opened (summary rows of the record used).
+
+Doubts: Joule's money: his paper says funds "placed at my disposal" by the 1870 British Association committee; Reynolds p. 163 says a 200 pound Royal Society grant; no document links them; ep158 states both. Summary table p. 383 gives metallic friction for Table V as 1/120; Table V heading in Part 2 gives 1/108. The 0.30 and 0.38 per cent gap in Tables IV and V is resolved by a relation found by trial (R+r minus the mean r of the same pair in Part 1), reproducing all 13 printed E within 0.015; the paper does not state this step and ep158 says so.
+
+FIX AT ASSEMBLY:
+1. EVIDENCE.md 54278 and frame (15.426): 0.37 per cent for Table V; correct is 0.38.
+2. EVIDENCE.md 772.546; computation gives 772.544.
+3. EVIDENCE.md 3259: 1865 for the Tyndall letter; page image has 1866.
+4. EVIDENCE.md T-T2: "Bonn" for the Clausius letter; the letter is from Zurich.
+5. ep158 uses notes [^158-1]-[^158-9]; frame lists five.
+6. Main session: chapter 17 Not-found item 38 still to correct.
+7. Joule 200 pound conflict open.
+
