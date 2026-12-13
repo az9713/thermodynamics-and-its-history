@@ -109,7 +109,7 @@ EXPECT = {
     'N1687 A = 30 x 11617 = 348500 (print)': 'D',
     'N1687 A / 12 = 29042 feet': 'H',
     'N1687 circumference 2 pi 29042 = 182476': 'HD',
-    'N1687 speed 182476 / 188.6 = 968': 'H',
+    'N1687 speed 182476 / 188 4/7 = 968': 'H',
     'A1738 14 March 11756 toises / 68 s = 173': 'HD',
     'A1738 16 March 11756 / 68 1/4 = 172 toises 1 pied 1/2 = 172.25': 'HD',
     'A1738 Montlhery to Montmartre 14636 / 84 1/2 = 173': 'H',
@@ -482,8 +482,9 @@ def sec2():
     prec_all(2, "N1687 A = 30 x 11617 = 348500 (print)", "348500", lambda a: 30 * a, ["11617"], None)
     prec_all(2, "N1687 A / 12 = 29042 feet", "29042", lambda a: a / 12, ["348500"], None)
     prec_all(2, "N1687 circumference 2 pi 29042 = 182476", "182476", c, ["29042"], None)
-    prec_all(2, "N1687 speed 182476 / 188.6 = 968", "968",
-             lambda cc, t: cc / t, ["182476", ("188.6", "0.05")], None)
+    # the print has 188 4/7 (not 188.6): the divisor is the exact fraction 1320/7 (corrected at assembly)
+    prec_all(2, "N1687 speed 182476 / 188 4/7 = 968", "968",
+             lambda cc, t: cc / t, ["182476", (F(1320, 7), 0)], None)
     # the Academie 1738 (memoir, pp. 133-135 and 141, IMG for 134, 135, 141)
     prec_all(2, "A1738 14 March 11756 toises / 68 s = 173", "173", lambda d, t: d / t, ["11756", "68"], None)
     prec_all(2, "A1738 16 March 11756 / 68 1/4 = 172 toises 1 pied 1/2 = 172.25", "172.25",
@@ -711,8 +712,9 @@ def sec6():
     ga, gb, g0 = D("16.3644"), D("4.4409"), D("757")
     chk("GLW ratio 16,3644 / (16,3644 - 4,4409) = 1.37245", ga / (ga - gb), F("1.37245"), F(1, 100000))
     prec_all(6, "GLW ratio printed 1,37244", "1.37244", lambda x, y: x / (x - y), ["16.3644", "4.4409"], None)
-    chk("GLW the finite form of Poisson on the same numbers = 1.3666 (a comparison by this book; no print)",
-        1 + gb * (g0 - ga) / (((g0 - gb) - (g0 - ga)) * (g0 - gb)), F("1.3666"), F(1, 5000))
+    # corrected at assembly: the compression pair P = 757, P' = 757 + 16.3644, P'' = 757 + 4.4409 gives 1.37828 (the frame had 1.3666, which does not reproduce)
+    chk("GLW the finite form of Poisson on the compression pair = 1.37828 (a comparison by this book; no print)",
+        1 + (g0 - (g0 + gb)) * (g0 + ga) / (((g0 + gb) - (g0 + ga)) * (g0 + gb)), F("1.37828"), F(1, 50000))
     # symbolic, Layer 2: air let in suddenly (adiabatic compression of the part inside), then cooling at constant volume
     P, Pp, Ppp, r, T, T1 = sp.symbols("P Pp Ppp r T T1", positive=True)
     # inside gas at T and Pp is compressed adiabatically to P: T1 = T (P/Pp)^((r-1)/r); then cools at constant volume to T: Ppp = P T / T1
