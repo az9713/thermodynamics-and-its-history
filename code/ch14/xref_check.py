@@ -238,7 +238,7 @@ mathrm mathbf mathit mathcal mathbb mathsf mathtt text textrm textbf textit rm b
 hat bar tilde vec dot ddot overline underline overbrace underbrace widehat widetilde
 begin end aligned align array cases matrix pmatrix bmatrix vmatrix gathered split
 quad qquad hspace vspace hphantom vphantom phantom mathstrut strut
-tag label nonumber notag displaystyle textstyle scriptstyle scriptscriptstyle limits nolimits
+tag label nonumber notag displaystyle textstyle scriptstyle scriptscriptstyle limits nolimits small scriptsize
 langle rangle lfloor rfloor lceil rceil lvert rvert lVert rVert vert Vert mid parallel perp angle triangle
 degree circ prime star ast bullet oplus otimes odot dagger ddagger S P blacksquare square qed
 binom choose over atop stackrel overset underset substack
