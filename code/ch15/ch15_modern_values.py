@@ -30,7 +30,7 @@ devs = {
     "Holtzmann 1845, 374": dev(374, kgm["IT"]),
     "Helmholtz/Joule 1843, 838 as 459.76": dev(conv(838), kgm["IT"]),
     "Joule 1850, 772.692 as 423.93": dev(conv("772.692"), kgm["IT"]),
-    "Joule 1850, 773.762 as 424.52 (air)": dev(conv("773.762"), kgm["IT"]),
+    "Joule 1850, 773.762 (series 2, mercury, in air; x 0.998775 = 772.814) as 424.52": dev(conv("773.762"), kgm["IT"]),
     "Joule 1878, 772.55 as 423.85": dev(conv("772.55"), kgm["IT"]),
     "Regnault 1870, 436.08": dev("436.08", kgm["IT"]),
 }
