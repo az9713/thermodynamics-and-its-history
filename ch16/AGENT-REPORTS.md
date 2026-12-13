@@ -14,3 +14,19 @@ FIX AT ASSEMBLY:
 3. Frame note [^160-1] still says leaf rule "page - 259"; settled rule is page - 263.
 Not in the record: Steele's tables; the source page of the 1849 quoted Joule words; any tie to Black.
 
+## W2 ep163 + ep164 (sonnet, 2026-12-13)
+
+ep163.md, ep163_numbers.py PASS 65; ep164.md ~10,500 words, (16.181)-(16.200) plus extras (16.201)-(16.210), notes [^164-1]-[^164-6], ep164_numbers.py PASS 404 (also runs units.py). Account pp. 549-550, 552-554, 556, 558-561, 563, 565-569, 571-574 read on images.
+
+Not found: Gordon's side of the tie; any source for 8 1/2 pounds of steam per pound of coal; text of pp. 561-562 and 564 (define W and H); the cause of five rows of Table I, of Table III, and of the abstract's numbers. Not re-read: Proc. RSE 2 p. 244, Clausius p. 507, reprint notes, chapter-17 values, Regnault tables.
+
+Doubts: the air entry in the sec. 43 table has two one-digit readings; both printed, neither decided. Modern J (1400.7), 372.9 duty and 67.8 per cent are additions of this book, labelled as such.
+
+FIX AT ASSEMBLY:
+1. Frame (16.182) says density .036869 is "at 0 deg"; the sec. 36 formula puts it at 100 deg and 760 mm; the text uses 100 deg.
+2. Add two misprint flags: "3 1/2 temperatures" for atmospheres (p. 571 footnote dagger), and "131" for 121 (p. 572 footnote *).
+3. Frame says Table III's coefficient column is below the formula "for t >= 100 deg"; it is below from 20 deg; the text says so.
+4. Air entry flag in the frame: the misprint may be in 4.377 or in .383.
+5. Extras (16.201)-(16.210) not in ascending order of position; renumber if wanted.
+6. In ep163 proof items are called "item N", not "step N".
+
