@@ -14,3 +14,16 @@ FIX AT ASSEMBLY:
 3. Check (18.12) agrees with chapter 17 (17.140).
 4. K=.238 and H=26 224 (attributed in 18.1 to the 1854 joint paper) not re-read; marked in text; episode 18.4 should confirm.
 
+## W2 ep183 + ep184 (sonnet, 2026-12-13)
+
+ep183.md, ep183_supplement.py PASS 81, 0 FLAGS; ep184.md, ep184_plug.py PASS 165, 3 FLAGS. No BOM, no CRLF. Item 4 above: the print gives K = .238 and J = 1390 on p. 359 (18.185).
+
+FLAGS in ep184: (1) p. 349 table mean of columns 289.33 vs printed 289.68 (18.187), no sign choice fixes it; (2) reduced formula p. 337 gives 7.35, 7.04, 4.53 vs printed 8.27, 8.07, 4.96 (18.194); (3) Part IV p. 579 prints .0474, book recomputes .0479 (18.196).
+
+FIX AT ASSEMBLY:
+1. Numbers (18.128)-(18.131), (18.201), (18.202) added beyond the frame.
+2. In ep183 "episode 18.7" changed to "episode 18.6" for Thomson's May 1854 paper.
+3. Frame errors on page images: K, J, H are on p. 359, not pp. 347-348; Part I p. 363 has no P - P' column; p. 358 prints "Section II." where the book reads Section III; p. 321 footnote calls Part I "Part III"; 1416, 1390, 1.019 are steam-density ratios; Rankine's May 1854 letter prints C = 274, his other letters 274.6; Part IV p. 579 prints 17 deg.125, not found in Part II (mean bath of Table I is 17.006).
+4. Re-verify quotes on images: p. 357, p. 321, p. 365, Part IV pp. 579 and 587 (not re-viewed after a context break).
+Doubts: authors' words on p. 329 group values not quoted (G6); not read: eq. (18), eq. (15), Regnault's compressibility data, value of Pi; Pi = 2117/144 and 14.7 lb per atmosphere are test inputs; Reynolds brewery passage, series 11 and "continued the research alone" are machine text only.
+
