@@ -48,3 +48,16 @@ FIX AT ASSEMBLY:
 8. 14.8: CO2 volume value above weight value x density in both prints: 0,00099 (1862), 0,0019 (1853, OCR).
 Doubts: Introduction pp. iii-x, p. 298, pp. 303/311/313 quoted from the earlier reading; 1853 gas table OCR (chlorine 0,2062 read as 0,2962; last bound 225 IMG vs 226 OCR); join into 14.7 from the frame (ep146 not read); N2 and CO2 constants in 14.7 OCR; weight P = 152,568 on a page not read.
 
+## W2 ep145 + ep146 (sonnet, 2026-12-12)
+
+ep145.md 12,104 words, notes [^145-1]-[^145-8], ep145_numbers.py PASS 116; ep146.md 9,602 words, notes [^146-1]-[^146-5], ep146_numbers.py PASS 53. Tags (14.205)-(14.220) in 14.5, (14.285)-(14.308) in 14.6 (added 14.299-14.308 inside the block). No working names; every note typed.
+
+FIX AT ASSEMBLY:
+1. Frame (14.285) cites p. 583 for the 760 mm definition; p. 583 does not hold it in the pages read; ep146 says so; listed under "Not found".
+2. Frame's [^146-1] text replaced by the episode's own five notes.
+3. Frame (14.291) names three values at -10 deg; ep146 gives five; cause not found.
+4. Frame (14.294): Dulong-Arago point no. 30 read on the air-thermometer scale (+3.94 per cent, 2,09 deg); both signs kept.
+5. Ledger 24,663 and 25,125 at 224 and 225 deg are 0,003 below computed; p. 626 prints no atmosphere column; both shown.
+6. p. 621 prints "Difference 173"; the figures beside it give 193; both shown, neither corrected.
+Doubts: sign in printed (7) p. 596 not decided from the image (relies on (9) and (11)); "erreurs probables" p. 613 and 0mm,38 error p. 607 OCR only; Tables I-IV, apparatus, Roche constants, constants of (K), (L), (G) not read; 1,9 per cent Roche-form fit (14.308) uses three points chosen by the agent, not Roche's fit and not (K).
+
