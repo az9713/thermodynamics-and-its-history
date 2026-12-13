@@ -141,6 +141,13 @@ chk("D 0,558 against 0.5587", 0.700 / 1.253, 0.5587, 5e-5)
 chk("D 0,955 against 0.9537", 0.700 / 0.734, 0.9537, 5e-5)
 say("D last digits: 0.700/1.253 rounds to", round(0.700 / 1.253, 3), "(print 0,558); 0.700/0.734 rounds to", round(0.700 / 0.734, 3), "(print 0,955)")
 truth("D the two last digits differ", round(0.700 / 1.253, 3) == 0.559 and round(0.700 / 0.734, 3) == 0.954)
+# count of rows whose print differs in the last digit from the rule rounded to three decimals (text of 13.43: five rows)
+diff_rows = [g for g in cp_print if round(0.700 / float(F(cv_print[g])), 3) != float(rise_print[g])]
+say("D rows whose last digit differs from the rounded rule:", diff_rows)
+truth("D five rows differ in the last digit (hydrogen, carbonic acid, oxygen, olefiant gas, oxide of carbon)", len(diff_rows) == 5)
+import math as _m
+cut_rows = [g for g in diff_rows if _m.floor(0.700 / float(F(cv_print[g])) * 1000) / 1000 == float(rise_print[g])]
+truth("D four of the five equal the rule cut off at the third decimal; oxide of carbon does not", len(cut_rows) == 4 and "oxide of carbon" not in cut_rows)
 # the equal-volume reading: per litre, cp - cv is the same for every gas; a modern check by n R / V with the same p and T
 # sympy: cp - cv per volume from the first law and p V = n R T, same p, T, V -> same n
 nn, Rg, TT, PP, VV = sp.symbols("n R T P V", positive=True)

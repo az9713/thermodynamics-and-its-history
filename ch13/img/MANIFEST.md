@@ -137,6 +137,15 @@ Caption rule for every file: say what the image shows, its date, and the holder 
 - Caveat: small. The annales.org page is the source of the photograph; the image itself is not listed as an annales.org file in this chapter.
 - Caption: Émile Clapeyron, photograph after 1839 (date unknown).
 
+### lame-portrait-19c.jpg (483 x 715)
+- Shows: Gabriel Lamé, an older man seated in an armchair, in a dark cap, round spectacles, a dark coat and a bow cravat; portrait print in an oval vignette.
+- Date: "19th century" (Commons date field); no year.
+- Artist: unknown (Commons author field).
+- Source: https://commons.wikimedia.org/wiki/File:Gabriel-Lamé.jpeg (credit: a MacTutor page, history.mcs.st-andrews.ac.uk, PictDisplay/Lame.html). The file in the folder has the same sha1 (`5a98d744...`) as the Commons file (checked by review B, 2026-12-12).
+- Licence: Commons "Public domain". With no author and no year, "public domain by age" cannot be shown; the licence rests on the Commons field.
+- Caveat: identity rests on the file title and the MacTutor credit. Not a likeness of 1820. If the strict rule (age shown) is wanted, delete this file and its half of Fig. 13.16.
+- Caption: Gabriel Lamé, portrait print, 19th century (author and year unknown).
+
 ## D. Books and their pages (first printings and first editions)
 
 ### carnot-1824-p1-first-page.jpg (leaf 12 of the IA Google scan; printed p. 1)
