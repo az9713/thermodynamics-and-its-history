@@ -64,3 +64,6 @@ FIX AT ASSEMBLY:
 6. Main session: chapter 17 Not-found item 38 still to correct.
 7. Joule 200 pound conflict open.
 
+## W3 assembly (sonnet, 2026-12-13)
+
+ch15/chapter15.md: 68,858 words without comments (63,731 in the body, 5,127 in 51 notes), eight sections 15.1 to 15.8. code/ch15/assemble.py (184 edits; identical to the file; PASS), xref_check.py (PASS), symbol_scan.py (0 undeclared uses; PASS), problems.py (53 checks; PASS). units.py, ch15_modern_values.py and ep151_numbers.py to ep158_numbers.py: PASS. 27 of the 28 FIX AT ASSEMBLY items were applied or confirmed; ep157+158 item 6 and the EVIDENCE.md, frame and chapter 17 corrections are listed in ch15/ASSEMBLY.md section 11 for the main session. Doubts: the middle parts of 15.4 to 15.8 were checked by script only; the types of notes 150-1 and 150-2 follow the frame.
