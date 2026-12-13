@@ -17968,6 +17968,8 @@ Result A: the pressure of aqueous vapour (memoir 8). Result B: the total heat of
 | C: Q(100) | p. 746 | 100,5 | 100,5 | 0 | OCR |
 | C: Q(200) | p. 746 | 203,2 | 203,20 | 0 | OCR |
 | C: specific heat c at 0, 100, 200 degrees | p. 746 | 1,0000; 1,0130; 1,0440 | 1,0000; 1,0130; 1,0440 | 0 | OCR |
+
+**Correction (main session, 2026-12-13, from ch14/FIXES.md B6):** the atmosphere values 24,663 (224 degrees) and 25,125 (225 degrees) in the table above are not printed by Regnault. They come from a wrong division by 760 by the step 6 agent. The correct quotients are 18746,07/760 = 24,6659 and 19097,04/760 = 25,1277. The rows are kept as written.
 - **Reading of the numbers:** the formula for A is fitted to five points per range; the formula for B is fitted to two points (637 at 100 degrees, 666 at 195 degrees) and "adopted provisionally" (PART 3.5); Q is fitted to two points, Q(100) = 100,5 and Q(200) = 203,2 (PART 4.4). The checks in the table are checks of the arithmetic of the print; they are not checks that the physics is right.
 - **Printed-number errors found in the memoirs' tables** (each in the PART where the table is): Table II exp. 18, 41, 72; Table III exp. 3, 21; Table IV exp. 15, 17, 20; memoir 10 Q(70) 70,210 against 70,201 and 13 experiments with a hot-water weight 128 to 405 g above what the printed c needs. None of them changes the formula or the table by more than the tolerance stated in its PART.
 

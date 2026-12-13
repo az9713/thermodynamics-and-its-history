@@ -50707,6 +50707,8 @@ Columns: No.; cold water in the tin vessel 17500 grains; its temperature (°F); 
 | 224 | 18746,07 | 24,66325 | (H): 18746,05 |
 | 225 | 19097,04 | 25,12505 | (H): 19097,04 |
 | 230 | 20926,40 | 27,53474 | (H): 20926,37 |
+
+**Correction (main session, 2026-12-13, from ch14/FIXES.md B6):** the atmosphere values 24,663 (224 degrees) and 25,125 (225 degrees) in the table above are not printed by Regnault. They come from a wrong division by 760 by the step 6 agent. The correct quotients are 18746,07/760 = 24,6659 and 19097,04/760 = 25,1277. The rows are kept as written.
 - The 133 rows that I transcribed (−32 to 100 by 1 degree; 110 to 230 by 10 degrees) are in `formula8_check.py`. I did not transcribe all 251 rows. The tenths table and the table's last page (pp. 627, 631 to 633) were **not read**.
 - **Flag F10:** the table is headed "de −32 à +230 degrés" (IMG p. 624), but the contents list of the volume prints "depuis −20° jusqu'à +230°" (IMG p. 752 to 754). The table itself runs from −32 (p. 624). The book must quote the table's own head.
 - **Flag F11 (three numbers for one point, p. 599, IMG):** at −10 degrees the text gives 2,190 mm from formula (D) and 2,05 mm from the graphic curve; the general table prints 2,093 mm at −10 (made with (E)). The OCR printed "−16" for "−10" here; the image shows −10. The three numbers are in the print; the text does not say why they differ.
