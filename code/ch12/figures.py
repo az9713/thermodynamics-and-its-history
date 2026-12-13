@@ -81,7 +81,7 @@ EV = [  # (date, label, colour, date text as printed, weekday word)
  (date(1838, 7, 20), "Fri 20 Jul 1838: Dulong's funeral; Arago speaks (12.9)", DU, "Friday 20 July 1838", "Friday"),
  (date(1838, 7, 23), "Mon 23 Jul 1838: the first sitting after the funeral (12.9)", OT, "Monday 23 July 1838", "Monday"),
  (date(1838, 9, 17), "Mon 17 Sep 1838: Arago reports the papers and the scrap (12.9)", OT, "Monday 17 September 1838", "Monday"),
- (date(1838, 10, 24), "Wed 24 Oct 1838, New Style: the date of the letter of Hess (12.9)", OT, "Wednesday 24 October 1838", "Wednesday"),
+ (date(1838, 10, 24), "Wed 24 Oct 1838, if Julian (assumed): the letter of Hess dated 12 Oct (12.9)", OT, "Wednesday 24 October 1838", "Wednesday"),
  (date(1838, 11, 19), "Mon 19 Nov 1838: the table of heats of combustion (12.9)", DU, "Monday 19 November 1838", "Monday"),
  (date(1838, 12, 3), "Mon 3 Dec 1838: the election to his place is put off six months (12.9)", OT, "Monday 3 December 1838", "Monday"),
 ]
@@ -95,8 +95,8 @@ for e in EV:
         check(d0.weekday() == WD[wd], f"weekday of {d0}: {wd}")
         near_text(ptxt, wd)
 check([ev_date(e) for e in EV] == sorted(ev_date(e) for e in EV), "events in date order")
-# The letter of Hess is dated 12 October 1838 in the Julian calendar. The chapter prints the weekday Friday for that digit string
-# (the weekday of 12 October in the New Style) and Wednesday 24 October 1838 for the same day in the New Style. Only the New Style date is drawn.
+# The letter of Hess is dated 12 October 1838 (a Friday as the date stands) and names no calendar. The chapter reads the date as Julian only as an assumption (12.9);
+# on that assumption the New Style day is Wednesday 24 October 1838. Only that assumed day is drawn, and its label says so.
 printed("Wednesday 24 October 1838"); check(date(1838, 10, 24).weekday() == 2, "24 Oct 1838 New Style is a Wednesday")
 INT = (  # (from, to, days, phrase printed)
  (date(1815, 5, 29), date(1818, 3, 16), 1022, "1022 days"),
