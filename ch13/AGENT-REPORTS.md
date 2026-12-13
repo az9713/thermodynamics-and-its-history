@@ -11,3 +11,10 @@
   - English p. 371 vapour table: 1,115 and 1,076; German pp. 579, 580: 1,115 and 1,076 in both places.
 - Not in the record: issue date of English Part III (only volume date 29 June 1837); the English translator; reason for p. 170 in the German note and for the 1832-1858 wait.
 - Doubts: German No. 7 scan page numbers irregular (n110, n111 print 463, 464; two images carry 449; reading them as 447, 448 unproven); German completeness for 1834 pp. 154-166 not checked; p. 175 "V" not found in English or German; English p. 374 OCR digits differ (image not seen); séance dates 22 March and 19 April from OCR heads only.
+
+## W2 agent ep138 (twentieth session, sonnet)
+
+- ep138.md: 8369 words, 12 notes, equations (13.320) to (13.336); ep138_numbers.py PASS 63 (needs SymPy; runs ch13_modern_values.py and ep137_numbers.py).
+- New against the record: Suerman, Annalen 41 pp. 474-492 read on images; cites Clapeyron "T. XIV, 1834, p. 170" as the German head of 1843; printed fit 0,5139 - 0,7998 log p gives -1.790 at p = 760, the printed 0,2835 only with 0,07998. German "Berichtigung" corrects the German printer's own word on p. 576. Reech note on p. 84, not 85. Laboulaye prints "Sidi-Carnot". Election and Section list pp. 564, 545 read on images. Water: pressure closing 1,115 is 10 319.4 (inside the common interval of 13.7); for 1,106 it is 10 236.1 (outside).
+- Not found: English translator and issue day; Suerman first printing and the page defining gamma; Clausius pp. 505-507 image and which print he read; source of his 0,930; why German p. 580 differs from 1834 p. 185.
+- Doubts: English pp. 360, 375 and German pp. 449, 584 from an earlier reading (see the old agent's checks above); sitting heads of 15, 22 March and 19 April OCR only; Suerman "1837" and German "1843" from archive item names; test (13.329) assumes the right column of p. 185 follows the p. 183 formula. Did not use the [measured finding] label.
