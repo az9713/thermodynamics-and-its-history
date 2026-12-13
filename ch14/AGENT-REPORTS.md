@@ -61,3 +61,22 @@ FIX AT ASSEMBLY:
 6. p. 621 prints "Difference 173"; the figures beside it give 193; both shown, neither corrected.
 Doubts: sign in printed (7) p. 596 not decided from the image (relies on (9) and (11)); "erreurs probables" p. 613 and 0mm,38 error p. 607 OCR only; Tables I-IV, apparatus, Roche constants, constants of (K), (L), (G) not read; 1,9 per cent Roche-form fit (14.308) uses three points chosen by the agent, not Roche's fit and not (K).
 
+## W2 ep149 + ep1410 (sonnet, 2026-12-13)
+
+ep149.md 11,159 words, (14.490)-(14.513), notes [^149-1]-[^149-5], ep149_numbers.py PASS 149; ep1410.md 5,806 words, (14.550)-(14.562), notes [^1410-1]-[^1410-3], ep1410_numbers.py PASS 71. Last paragraph = join to chapter 15 (provisional).
+
+FIX AT ASSEMBLY:
+1. Frame says the print gives no g; the page prints g = 9m8088.
+2. 330,6 is the limit speed in the conduits; 330,7 the free-air mean.
+3. 1,3748 is a Gay-Lussac and Welter mean printed by Laplace in 1822, not Delaroche and Berard.
+4. "(11.8)" is a section; the Laplace relation is (11.200), proof setting (11.208).
+5. Formula gives 436,0874 (rounds 436,09); print has 436,08.
+6. Printed series coefficients 0,668 and 0,886 match m = 1,3935, not 1,3945.
+7. First law needed only to read E as the mechanical equivalent; E itself comes from the rectangle.
+8. LIVES.md puts the death announcement at Comptes rendus p. 127 and prints "F. Regnault"; the image shows the unnumbered first page of the sitting, "V. Regnault".
+9. Frame's "8 years older" / "died 8 years before" replaced by day counts.
+10. Frame has phi(p,v,t); p. 573 prints phi(p,t).
+11. Added (14.513) outside the frame: tome 3 p. 888 (IMG) "E = 436,1" and Regnault's caveat that the methods do not fix the exact value.
+12. Equations numbered in order of appearance, not the frame's fixed mapping; no other citations of (14.49x)/(14.5xx) found.
+Doubts: tome 3 pp. 560-563, 566-570, 575, 680-685 OCR only; Dumas pages other than lvij, lxxj OCR only; Bourget 1859 not opened; no Joule/Thomson reply found (one search); four life-date doubts stated with both values; join to ch15 provisional.
+
