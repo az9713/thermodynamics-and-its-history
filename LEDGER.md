@@ -19894,3 +19894,1070 @@ Clapeyron's formula and function C (pp. 33 to 37); Holtzmann's equivalent 374 an
 - Clausius 1853 and 1856 papers in German: not opened; only the English text in EVIDENCE.md.
 - The value of k and the unit of the table values of Clapeyron: not in the pamphlet.
 
+---
+
+# Chapter 16, "Thomson: an absolute scale and Carnot's theory in numbers" (1845 to 1851)
+
+Copied by script (`code/ch16/ch16_copy_step6.py`), word for word, from the four step 6 reports (`EVIDENCE.md` Part 21). Cite a row of this chapter as `16:L-S16-1`, `16:A16-1`, `16:L-F16-1`, `16:L-V16-1`.
+
+## Marks of the S6c agent (chapter 16; written by the integration agent, not by a step 6 agent)
+
+1. **What the S6c agent compared on the page image (4 items, and a fifth; all agree with the reports).** Scratch folder `~/AppData/Local/Temp/claude/s/ch16/s6c/`; images `https://archive.org/download/ID/page/leafN_w1600.jpg`. (a) **A number.** Thomson, Phil. Mag. ser. 3 vol. 33 no. 222 (Oct. 1848), p. 317 (`londonedinburghp33lond`, leaf 331 = page + 14): "Note.--If we add together the first hundred numbers given in the first table, we find 135·7 for the amount of work due to a unit of heat descending from a body A at 100° to B at 0°. Now 79 such units of heat would, according to Dr. Black (his result being very slightly corrected by Regnault), melt a kilogramme of ice." "... the amount of work to be obtained by the descent of a unit of heat from 100° to 0° is 79 × 135·7, or 10,700 nearly. This is the same as 35,100 foot-pounds, which is a little more than the work of a one-horse-power engine (33,000 foot-pounds) in a minute"; "rather less than a pound of ice would be melted in a minute". The same page: "Mr. William Steele, lately of Glasgow College, now of St. Peter's College, Cambridge" and "His results in tabulated forms were laid before the Society, with a diagram". Asserted: 79 x 135.7 = 10,720.3 (printed 10,700 nearly); 10,700 x 3.2808 = 35,104.6 (printed 35,100); 33,000 / 35,100 = 0.940. No table is on the page. (b) **A quote.** The same item, p. 316 (leaf 330): "The characteristic property of the scale which I now propose is, that all degrees have the same value; that is, that a unit of heat descending from a body A at the temperature T° of this scale, to a body B at the temperature (T—1)°, would give out the same mechanical effect, whatever be the number T. This may justly be termed an absolute scale, since its characteristic is quite independent of the physical properties of any specific substance." The foot of the page: "infinite cold must correspond to a finite number of degrees of the air-thermometer below zero ... which would be marked as —273° (—100/·366, if ·366 be the coefficient of expansion) of the scale; and therefore —273° of the air-thermometer is a point which cannot be reached at any finite temperature, however low." The print has no formula and no logarithm on pp. 316 and 317 (asserted by reading the two pages). (c) **A date.** Thompson, *Life of William Thomson* vol. 2, p. 913 (`lifeofwilliamtho02thomuoft`, leaf 359; the page head reads "THE NEW PEER"): "On February 23 Sir William Thomson was gazetted as Baron Kelvin of Largs, in the county of Ayr. He took his seat in the House of Lords on February 25, being introduced, with the prescribed ceremonies, by Lord Rayleigh and Lord Sandford." **The page prints no year**; the year 1892 is that of the row of `LIVES.md` line 132 and of the lives report, not of the page. 23 Feb. 1892 is a Tuesday and 25 Feb. a Thursday (asserted). (d) **A tie quote.** Thompson vol. 1, p. 133 (`lifeofwilliamtho01thomuoft`, leaf 163): "Not until the end of the year 1848 did he see the book, a copy of it being sent him by Professor Lewis Gordon. But of this more hereafter." and, above it, "Years afterwards he narrated¹ how in 1845, when in Paris, he sought in vain for this work." ... "This is Thomson's own account of the matter:—" and the block quote "I went to every book-shop I could think of ... but the *Puissance motrice du feu* was quite unknown." Footnote 1 reads "The Fortnightly Review, March 1892, in an article 'On the Dissipation of Energy.'" and its number stands on the word "narrated"; **the block quote has no source line of its own** (as the lives report says). (e) **A date (fifth item).** Thomson, Trans. RSE vol. 16 (`transactionsofro16roy`, leaf 583 = page + 42), p. 541: "XXXVI.--An Account of Carnot's Theory of the Motive Power of Heat; with Numerical Results deduced from Regnault's Experiments on Steam. By William Thomson, Professor of Natural Philosophy in the University of Glasgow." and "(Read January 2, 1849.)"; foot: "VOL. XVI. PART V." and the signature "7 A". 2 Jan. 1849 is a Tuesday (asserted). Not compared on an image by the S6c agent: the Tables I and II of the Account, the freezing papers, the Proceedings, the reprint of 1882, and every other row (the step 6 agents' labels stand).
+2. **Correction of chapter 17: the peerage date (decision: recorded, no chapter 17 file edited).** `LIVES.md` line 132 (the Thomson sheet of chapter 17) reads "peerage (1 Jan. 1892)". The lives report (row L-V16-27, section 2.3) and the S6c agent on the page image (mark 1c) find **"On February 23 Sir William Thomson was gazetted as Baron Kelvin of Largs" (Thompson vol. 2, p. 913)**: the date to use is **Tue. 23 Feb. [1892], gazetted; he took his seat Thu. 25 Feb.** The source of "1 Jan. 1892" (Gray p. 300 in the row; it may be the New Year honours list) is not confirmed. `ch17/chapter17.md` does not state a peerage date (grep for "peerage" and "1 Jan" gives no hit), so no sentence of the chapter text needs correcting; `LIVES.md` line 132 does, at the next pass of the main agent. The same lives report: the death on 17 Dec. 1907 at 10.15 p.m. is supported (vol. 2 p. 1209, IMG; Gray's "December 18", p. 303, is not supported by Thompson); the knighthood on 10 Nov. 1866 is supported (vol. 1 p. 505, IMG); four rows change from OCR to IMG (Second Wrangler p. 97; election p. 184; Gordon's copy p. 133; the letter of 15 Oct. 1849 p. 220).
+3. **Row ids (decision).** Cite a row as `16:L-S16-1` (scale), `16:A16-1` (account: this report's ids have no "L-"), `16:L-F16-1` (freezing), `16:L-V16-1` (lives). The tie events of the lives report are `T-V1` to `T-V17`; the rows of Thomson's life are `T1` to `T30` (`T14` removed), Stokes `S1` to `S9`, James Thomson `J1` to `J10`, Gordon `G1` to `G7`, Forbes `F1` to `F6` (these are row ids of the lives sheets, not of the ledger).
+4. **The date of the scale paper (decision).** "5 June 1848" is a head of the Proceedings (p. 64, IMG) and of the reprint (p. 100, IMG); the Phil. Mag. prints no date under the paper (the head "June 5." is over M'Coy's abstract on p. 311 only). A Monday. The Proceedings name no reader. The chapter writes: the head of the meeting of Mon. 5 June 1848 in the Proceedings; the number of the Phil. Mag. of Oct. 1848 (118 days after the meeting to 1 Oct., asserted; the day of issue not printed).
+5. **"Predicted" (decision).** The word is William Thomson's (Proc. RSE 2 p. 267, 1850; reprint note) and Larmor's (1912); **James Thomson's print of 2 Jan. 1849 does not use "predict" and states that he made no experiment** (p. 577). The chapter writes "James Thomson derived" and "William Thomson wrote in 1850 that the phenomenon had been predicted"; it does not write that James "predicted" in 1849.
+6. **Heat conserved (decision).** The paper of 1848 does not write "conserved"; it writes that conversion of heat into mechanical effect is "probably impossible, certainly undiscovered" (p. 315) and names "Mr. Joule of Manchester" in a footnote. The note of Nov. 1881 (reprint p. 106, type R) says the paper "was wholly founded on Carnot's uncorrected theory". The Account (1849, p. 543 and p. 547) keeps the doubt in a footnote; the reprint adds the notes of Nov. 1881 (James Thomson's and Maxwell's corrections). The chapter tells these as documents; "Carnot or Joule" is chapter 17's.
+7. **Which scale (decision).** The scale of 1848 is not the scale of 1854. The formula that relates them (theta = 100 (log t - log 273) / (log 373 - log 273), reprint p. 106, IMG) is of Nov. 1881 and is **not in the paper of 1848**; the print of 1848 has no formula, no integral, no logarithm and no table. The chapter's derivation (the agent's, `scale_derivation.py`) is marked as the book's own and labelled [comparison by this book]; chapter 18 takes the scale of 1854.
+8. **Table I and Table II (decision).** 231 rows each; the CSV files `table1.csv` and `table2.csv` are in `code/ch16/step6-checks/account/`. Table II has three misprints in the first printing (rows 123, 133, 146: 521.174, 558.051, 604.099 for 521.774, 558.011, 604.149), repeated in the reprint. The first printing misprints the cubic term of lambda ("0.000000" for 0.0000003). The five values of chapter 17 follow from Table I (difference 0.000 to 0.002). Clausius's four C "nach Thomson" equal 3.2808 / mu for the four mu values of the table of section 43 (p. 565), within 0.0008 (asserted: 0.728, 0.814, 0.855, 0.952), **not** values of Table I. The air entry of section 43 (4.377 and .383) is a probable misprint (4.577; .583) repeated in the reprint; the chapter shows print and computation side by side and does not correct the print.
+9. **The Fowey Consols engine (decision).** Three numbers for one engine: 57½ per cent (253/440; Account p. 571), 64½ per cent (283/439; Proceedings of Mon. 30 Apr. 1849, p. 244) and 67 per cent (Thomson 1851 with duty 377; 57.5 x 440 / 377 = 67.1; reprint note of 15 Mar. 1851: 253 = .1820 x 1390 and 377.1 = .2713 x 1390; asserted). D16.2 of chapter 17 holds for the print only. The source of the engine's duty is Gordon (no report named).
+10. **The freezing experiment (decision).** William Thomson's two readings: 8.1 atm gave 7½ divisions (.106 against .109 by theory), 16.8 atm gave 16½ divisions (.232 against .227); differences -.003 and +.005 degree F; his own words: "I could not but attribute it in some degree to chance" (Proc. RSE 2 p. 270). Two readings, the pressure "estimated", no gauge calibration printed (flags 4 and 6 of the report). The chapter states the equation under test, the two readings, the printed uncertainty and the gaps; it does not call the result a proof (the print says "established" and "highly satisfactory"). Flags of James Thomson's paper: the slip "Process 2" on p. 578 (kept in the reprint) and "Processes 1 and 2" for 1 and 3 on p. 579 (corrected in the reprint); the numbers 4925 and 1.087 have no source in print; 4.97 is from "the tables deduced in the preceding paper" (not a row of Table I; Table I extrapolated to 0 degrees gives 4.967).
+11. **Gordon's copy of Carnot's book (decision: three layers, none chosen).** Print of 1848 (D): "Having never met with the original work". Thomson, note of Sat. 5 Nov. 1881 (R): "A few months later through the kindness of my late colleague Prof. Lewis Gordon, I received a copy of Carnot's original work". Thompson 1910 (H; page image, mark 1d): "Not until the end of the year 1848". The bookshop story of 1845 is Thomson's recollection of 47 years (R, via the Fortnightly Review of March 1892, not opened). No letter of Gordon or Thomson about the gift; Gordon's Memoir (1877) has no hit for Carnot.
+12. **Numbers that conflict (none corrected silently).** 135.7 (printed sum of the first hundred entries of the first table; not recomputable from the print) against 132.95 (the agent's test with Regnault's data; -2.0 per cent; variant 132.58, -2.3 per cent); 10,700 nearly against 10,720.3; 4.960 (row 1 of Table I) against 5.12 (the abstract of 2 Jan. 1849 in the Proceedings; 1.0 to 3.2 per cent above Table I); 1/1693.5 (reprint note only) against 1/1696 (Rankine's, in the same note); 1.69076 (the note) against 1.6932 (computed from .036869 lb per cubic foot); Table III's coefficient below the formula for t >= 100 (up to 12.5 per cent at 230 degrees; unresolved); the row 160 degrees of section 51 (1489.2 against 1487.0); Tables A and B (111.3, 8.6, 130.7 or 130.8, 614 against 612.58); Regnault's "trois mois" (testimonial of 1 July 1846) against about seven weeks (15 Mar. to about 7 May 1845); "about a quarter of a degree" for about ten atmospheres (letter of 31 Jan. 1850) against .0075 degree C or .0135 degree F per atmosphere (3.3 or 1.9 times).
+13. **Dates in two forms (kept, none chosen).** Forbes at Glasgow on Fri. 5 Feb. 1847 (James Thomson's letter) against Thomson at Edinburgh in Feb. 1847 (Thompson p. 199); Stokes born Fri. 13 Aug. 1819 (his own letter) against Wed. 18 Aug. 1819 (his daughter); Elizabeth Thomson born 1818 or 1819; the letter of 10 May [1846] (a Sunday) against Forbes's reply of Mon. 11 May 1846; William Thomson's marriage on 14 or 15 Sept. 1852 (chapter 17; not decided); the year of the Mathematical Journal editorship, 1845 (Thompson) against 1848 (Larmor); the date of issue of Trans. RSE 16 part V (after Mon. 19 Mar. 1849 by the order of articles); the Phil. Mag. footnote "February 1850" against the sitting of Mon. 21 Jan. 1850; the number of Thompson's page for "Trans. R. Soc. Edinb. xvi ... Jan. 2, 1849" (pp. 269 and 275, two printings, not decided: BRIEF-common).
+14. **Images.** Rule (PIPELINE W1b): public domain only; no CC BY, BY-SA, BY-NC or CC0; no `jstor-*`; no Gallica or BnF file; no file that is PD in the US only. The lives report lists 9 rows (3 opened, no download): the facsimile of 26 May 1846 (`lifeofwilliamtho01thomuoft` leaf 197, printed turned 90 degrees); the portrait of Thomson of 1852 (leaf 269; the photographer is not named; "Emery Walker Ph.sc." is the process engraver); the quadrangle of the Old College (leaf 37; photographer not named); the head of the Account (leaf 583, p. 541: opened by the S6c agent, mark 1e); the head of the scale paper (leaf 327); the reprint p. 100; a portrait of Stokes (Smithsonian Flickr Commons file, licence field "No restrictions", **to verify on the file page**). Excluded: three Commons files of Stokes under CC BY-SA 2.0. **No portrait of James Thomson, Gordon or Forbes was found**; the frontispieces of the Life of Forbes (1873), the Collected Papers (1912) and the Memoir of Gordon (1877) are not opened. W1b reads each licence.
+15. **Modern values (decision).** None is computed in step 6 beyond the arithmetic of the prints. A modern comparison (for example the kelvin scale, or the lowering of the melting point of ice per atmosphere) needs one cited table and a script `code/ch16/ch16_modern_values.py` that the W1a agent writes; the S6c agent states no modern value.
+16. **Reuse of earlier rows (chapters 13, 14, 15, 17).** Carnot's 1.395 (p. 82) and Clapeyron's 1/C = 1.41, with the table of four vapours, are chapter 13 (`13:L-K13-13`, `13:L-K13-14`); Regnault's data (memoirs 8, 9, 10; Mem. Acad. t. XXI, 1847) are chapter 14 (the agents used `ch14-steam.md` and its scripts read only); Joule's 838, 798, 772 and 772.692 in Thomson's units are chapter 15 (`15:L-J15-2`, `15:L-J15-12`; the table of units D8 of `CH15-PLAN.md`; chapter 16 must cite it and not redo the conversion); Thomson 1851, Clausius 1850 p. 507, the Joule and Thomson letters of 8 July 1847, 9 Dec. 1848 and 15 Oct. 1850, Rankine and the events E1 to E19 are chapter 17 (`LEDGER.md` L-T1 to L-T20 and the events). The rows of this chapter's lives report that repeat nothing of chapter 17 are listed in the lives report section 2.
+17. **Not done by the S6c agent.** Only the five page images of mark 1 were read. Not opened: the Tables I and II as images; the Proceedings RSE; the freezing papers; the reprint of 1882; the Thompson pages other than vol. 1 p. 133 and vol. 2 p. 913. The ledger rows and the lives rows were copied word for word; the S6c agent edited none. `EVIDENCE.md` was only appended to (no earlier line changed).
+
+
+## Rows from the scale report (prefix L-S16; 12 rows)
+
+### L-S16-1
+- claim: The Proceedings print Thomson's paper under the meeting head "June 5, 1848."
+- class: date
+- source: Proceedings of the Cambridge Philosophical Society, vol. 1, p. 64 (head) and pp. 66 to 71 (paper); first printing.
+- type: D
+- quote: "June 5, 1848."
+- translation: none (English).
+- edition opened: `mathematicalpro03englgoog`, leaf 74 (p. 64), IMG.
+- note: The Proceedings name no reader and no one present. The Phil. Mag. prints "June 5." only over M'Coy (p. 311), and has no date under Thomson's paper.
+
+### L-S16-2
+- claim: The paper is in the Phil. Mag. number for Oct. 1848.
+- class: date
+- source: Phil. Mag. S. 3, vol. 33, no. 222, Oct. 1848, pp. 313 to 317; first printing.
+- type: D
+- quote: "Phil. Mag. S. 3. Vol. 33. No. 222. Oct. 1848."
+- translation: none.
+- edition opened: `londonedinburghp33lond`, leaf 327 (p. 313), IMG.
+- note: day of issue not printed.
+
+### L-S16-3
+- claim: In 1848 Thomson knew Carnot's theory only through Clapeyron's paper.
+- class: act
+- source: Phil. Mag. 33, p. 313, footnote *; first printing.
+- type: D
+- quote: "Having never met with the original work, it is only through a paper by M. Clapeyron, on the same subject, published in the Journal de l'Ecole Polytechnique, vol. xiv. 1834, and translated in the first volume of Taylor's Scientific Memoirs, that the author has become acquainted with Carnot's theory.--W. T."
+- translation: none.
+- edition opened: leaf 327, IMG; same words in the Proceedings p. 66 (IMG).
+- note: a competing account: Thomson 1881 (L-S16-9) gives the date of his copy as "a few months later".
+
+### L-S16-4
+- claim: The definition of the scale of 1848: all degrees have the same value.
+- class: content of a paper
+- source: Phil. Mag. 33, p. 316; Proc. p. 69; reprint p. 103 (same words).
+- type: D
+- quote: "The characteristic property of the scale which I now propose is, that all degrees have the same value; that is, that a unit of heat descending from a body A at the temperature T° of this scale, to a body B at the temperature (T-1)°, would give out the same mechanical effect, whatever be the number T."
+- translation: none.
+- edition opened: leaf 330 (IMG); Proc. leaf 79 (IMG).
+- note: no formula follows in the paper. The logarithmic form is of 1881 (L-S16-10) and of the agent (`scale_derivation.py`), marked.
+
+### L-S16-5
+- claim: Thomson states Carnot's proposition: the effect of a transmission of heat depends only on the interval of temperature.
+- class: content of a paper
+- source: Phil. Mag. 33, p. 315.
+- type: D
+- quote: "will depend, as Carnot demonstrates, not on the specific nature of the substance employed as the medium of transmission of heat in the engine, but solely on the interval between the temperatures of the two bodies between which the heat is transferred."
+- translation: none.
+- edition opened: leaf 329 (IMG); reprint p. 103 (IMG crop) prints "temperature" (singular).
+- note: a use of work (Carnot through Clapeyron).
+
+### L-S16-6
+- claim: The paper takes heat to be transmitted and not converted, and names Joule as holding a contrary opinion.
+- class: quote
+- source: Phil. Mag. 33, p. 315 and its footnote *.
+- type: D
+- quote: "the conversion of heat (or caloric) into mechanical effect is probably impossible*, certainly undiscovered" and "A contrary opinion however has been advocated by Mr. Joule of Manchester".
+- translation: none.
+- edition opened: leaf 329 (IMG); Proc. p. 68 foot (leaf 78, IMG crop).
+- note: class: judgement in print (Joule not answering in this paper). The footnote ends "much is involved in mystery with reference to these fundamental questions of natural philosophy."
+
+### L-S16-7
+- claim: The tables were calculated by Mr. William Steele and are not printed.
+- class: tie
+- source: Phil. Mag. 33, p. 317; Proc. p. 70.
+- type: D
+- quote: "has been kindly undertaken by Mr. William Steele, lately of Glasgow College, now of St. Peter's College, Cambridge. His results in tabulated forms were laid before the Society, with a diagram, in which the comparison between the two scales is represented graphically."
+- translation: none.
+- edition opened: leaf 331 (IMG); Proc. leaf 80 (IMG).
+- note: a use of work and a thanks. The paper does not say who laid the tables before the Society. No other document of the tie was searched.
+
+### L-S16-8
+- claim: The Note gives 135·7 and the arithmetic to a pound of ice per minute.
+- class: content of a paper
+- source: Phil. Mag. 33, p. 317; Proc. p. 70 to 71; reprint p. 106.
+- type: D
+- quote: "If we add together the first hundred numbers given in the first table, we find 135·7 for the amount of work due to a unit of heat descending from a body A at 100° to B at 0°."
+- translation: none.
+- edition opened: leaf 331 (IMG); Proc. leaves 80, 81 (IMG); reprint leaf 128 (IMG: "79 x 135·7"; the reprint's OCR "73" is damage).
+- note: 79 x 135,7 = 10,720,3 printed "10,700 nearly"; 35,100 foot-pounds; 33,000 / 35,100 = 0,940. Agent's test of 135,7: 132,95 (section 5).
+
+### L-S16-9
+- claim: Thomson received a copy of Carnot's book through Lewis Gordon after the paper.
+- class: tie
+- source: Thomson, Math. and Phys. Papers vol. 1 (1882), p. 100, note of Nov. 5th, 1881.
+- type: R
+- quote: "A few months later through the kindness of my late colleague Prof. Lewis Gordon, I received a copy of Carnot's original work and was thus enabled to give to the Royal Society of Edinburgh my "Account of Carnot's theory" which is reprinted as Art. XLI. below."
+- translation: none.
+- edition opened: `mathematicalphys01kelv`, leaf 122 (IMG).
+- note: a tie of one act (a copy); the document is a note written 33 years later. No document of 1848 or 1849 for it was found in this task.
+
+### L-S16-10
+- claim: In 1881 Thomson says the corrections of Carnot's theory do not affect the scale of 1848, and relates it to the scale of 1854.
+- class: content of a paper
+- source: reprint p. 106, note of Nov. 4, 1881.
+- type: R
+- quote: "These corrections however do not in any way affect the absolute scale for thermometry which forms the subject of the present article."
+- translation: none.
+- edition opened: leaf 128 (IMG). Formula as read on the image: θ = 100 (log t − log 273)/(log 373 − log 273).
+- note: the paper of 1848 has no formula. Chapter 18 treats the scale of 1854.
+
+### L-S16-11
+- claim: The footnote on -273 gives "infinite cold" and a finite number of degrees of the air-thermometer.
+- class: content of a paper
+- source: Phil. Mag. 33, p. 316, footnote *.
+- type: D
+- quote: "infinite cold must correspond to a finite number of degrees of the air-thermometer below zero ... which would be marked as -273 deg (- 100/.366, if .366 be the coefficient of expansion) of the scale; and therefore -273 deg of the air-thermometer is a point which cannot be reached at any finite temperature, however low."
+- translation: none.
+- edition opened: leaf 330 (IMG).
+- note: -100/0,366 = -273,22 (agent's division). The word "infinity" is not in the print.
+
+### L-S16-12
+- claim: Thomson calls Clapeyron's data "confessedly very imperfect" and uses Regnault's first part, "just published".
+- class: quote
+- source: Phil. Mag. 33, pp. 313 and 316.
+- type: D
+- quote: "In M. Clapeyron's paper various experimental data, confessedly very imperfect, are brought forward" and "is just published in the Mémoires de l'Institut, of which it constitutes the twenty-first volume (1847)."
+- translation: none.
+- edition opened: leaves 327, 330 (IMG).
+- note: judgement in print (Clapeyron) and use of work (Regnault).
+
+## Rows from the account report (prefix A16, no "L-"; 22 rows, one table)
+
+| Row | Claim | Page | Type |
+|---|---|---|---|
+| A16-1 | The Account is "Read January 2, 1849"; the Proceedings print "Tuesday, January 2, 1849" | p. 541; Proc. p. 198 | date; confirmed by two sources |
+| A16-2 | The Appendix is "Read April 30, 1849" (Monday); Proceedings p. 244 | p. 564 | date |
+| A16-3 | μ = (1−σ)(dp/dt)/k = E p0 v0/(v dq/dv), "Carnot's coefficient" | p. 556 | derivation (SymPy PASS) |
+| A16-4 | Table I: 231 rows, 4·960 to 3·134, falls in every row | p. 560 | table; CSV |
+| A16-5 | Table II: 231 rows, cumulative sum; three misprints (rows 123, 133, 146) | p. 561 | table; CSV; also in the reprint |
+| A16-6 | Chapter 17's five μ values follow from Table I | section 6 | check (PASS) |
+| A16-7 | Clausius's four C "nach Thomson" = 3·2808/μ of the §43 column to 0·0008 | p. 565 | check (PASS) |
+| A16-8 | λ formula: the cubic term is misprinted "0·000000" in the first printing, 0·0000003 in the reprint | p. 558; reprint p. 137 | misprint; R |
+| A16-9 | The density of steam 1/1693·5 is not in the first printing (·036869 lb per cubic foot is) | p. 558; reprint note | gap |
+| A16-10 | §43 air entry prints 4·377 and the difference ·383; the arithmetic gives ·583 (probable misprint of 4·577 for Carnot's 1·395 × 3·2808) | p. 565 | flag; repeated in the reprint |
+| A16-11 | Fowey Consols: 125,089,000 foot-pounds per 94 lb; 156,556; 508; 618; 253; 583·0 − 143 = 440; 57½ per cent; Gordon cited | p. 571 | recomputed (D16.2 follows) |
+| A16-12 | "Proceedings" give 64½ per cent (283/439) for the same engine | Proc. p. 244 | difference from the print |
+| A16-13 | Table of §51 (24 values); row 160° prints 1489·2 against 1487·0 | p. 568 | recomputed; flag |
+| A16-14 | Joule 820, 814, 760 × 1·8 = 1476, 1465, 1368 | p. 568 | follows |
+| A16-15 | Tables A and B: flags 111·3, 8·6, 130·7/130·8, 614 against 612·58, "131 to 30" for 121, 30·7 | pp. 572 to 574 | flags |
+| A16-16 | Compression formula (8) to (11); excess of specific heats (12) | pp. 566, 569 | SymPy PASS |
+| A16-17 | The first printing does not name James Thomson's paper; the reprint does | p. 546; reprint p. 120 | R |
+| A16-18 | The abstract of 2 Jan. 1849 prints 13 mean values 1·0 to 3·2 per cent above Table I | Proc. p. 203 | difference |
+| A16-19 | The correction of the Phil. Mag. note ("I cannot omit this opportunity of correcting ...") is in the Proceedings only | Proc. p. 199 | difference |
+| A16-20 | The reprint adds ten notes of 1881 and 1851 (section 3) | reprint pp. 113 to 155 | R |
+| A16-21 | Table III coefficient below the formula for t ≥ 100 (up to 12·5 per cent at 230°) | p. 563 | unresolved |
+| A16-22 | Doubt footnote on the materiality of heat (p. 543, §3) and §15 "Carnot's fundamental axiom" (p. 547); reprint adds the notes of Nov. 1881 | pp. 543, 547 | judgement in print |
+
+## Rows from the freezing report (prefix L-F16; 15 rows)
+
+### L-F16-1
+- claim: James Thomson's paper on the lowering of the freezing point was read at the Royal Society of Edinburgh on 2 January 1849 and was communicated by his brother William.
+- class: date
+- source: James Thomson, "Theoretical Considerations on the Effect of Pressure in Lowering the Freezing Point of Water", Trans. Roy. Soc. Edinburgh vol. 16, art. XXXVII, p. 575; first printing.
+- type: D
+- quote: "By JAMES THOMSON, Esq., of Glasgow. Communicated by Professor WILLIAM THOMSON. (Read 2d January 1849.)"
+- translation: not applicable (English).
+- edition opened: https://archive.org/details/transactionsofro16roy leaf 617, IMG.
+- note: 2 Jan. 1849 is a Tuesday (computed); the Account in the same Part is "Read January 2, 1849" (`ch16-account.md`).
+
+### L-F16-2
+- claim: William Thomson told his brother James of a conclusion drawn from Carnot's principles: water at the freezing point can be turned into ice by a mechanical process with no final expenditure of work.
+- class: tie
+- source: as L-F16-1, p. 575.
+- type: D (James's own text of 1849)
+- quote: "Some time ago my brother, Professor WILLIAM THOMSON, pointed out to me a curious conclusion to which he had been led, by reasoning on principles similar to those developed by CARNOT, with reference to the motive power of heat."
+- translation: not applicable.
+- edition opened: leaf 617, IMG.
+- note: "Some time ago" is not dated. James adds: "it occurred to me that it is necessary farther to conclude, that the freezing point becomes lower as the pressure to which the water is subjected is increased." The lowering is James's conclusion in his own words.
+
+### L-F16-3
+- claim: James Thomson had made no direct experiment on the lowering of the freezing point and judged that it would need delicate apparatus.
+- class: act
+- source: as L-F16-1, p. 577 and p. 578.
+- type: D
+- quote: "I have not, however, made any attempt to do so in this way. The variation to be appreciated is extremely small, so small, in fact, as to afford sufficient reason for its existence never having been observed by any experimenter."
+- translation: not applicable.
+- edition opened: leaf 619, IMG.
+- note: this is the only sentence on an experiment; the print does not use "predict" or "prediction" and proposes no test.
+
+### L-F16-4
+- claim: James Thomson states that his derivation uses the perfect conservation of heat, and that the step involves questions not yet answered.
+- class: content of a paper
+- source: as L-F16-1, p. 578, footnote.
+- type: D
+- quote: "This step, as well as the corresponding one in CARNOT's investigation, it must be observed, involves difficult questions, which cannot as yet be satisfactorily answered, regarding the possibility of the absolute formation or destruction of heat as an equivalent for the destruction or formation of other agencies, such as mechanical work; but, in taking it, I go on the almost universally adopted supposition of the perfect conservation of heat."
+- translation: not applicable.
+- edition opened: leaf 620, IMG.
+- note: the Account's §8 and the footnote of its §12 (`ch16-account.md`) state the same doubt with Joule named; James names no one.
+
+### L-F16-5
+- claim: James Thomson's number 4.97 foot-pounds per thermic unit per degree is taken from "the preceding paper" (the Account of William Thomson, same volume), which computed it from Regnault's experiments.
+- class: use of work
+- source: as L-F16-1, p. 580.
+- type: D
+- quote: "by the tables deduced in the preceding paper from the experiments of REGNAULT, we find that the quantity of work developed by one of the same thermic units descending through one degree about the freezing point, is 4·97 foot-pounds."
+- translation: not applicable.
+- edition opened: leaf 622, IMG.
+- note: the Account is not named by title. A use of work, not a tie.
+
+### L-F16-6
+- claim: James Thomson derived t = .0075 n degrees centigrade for n additional atmospheres.
+- class: content of a paper
+- source: as L-F16-1, p. 580, eq. (2).
+- type: D
+- quote: "That is, the freezing point of water, under the pressure of one additional atmosphere, is -·0075° centigrade; and, hence, if the pressure above one atmosphere be now denoted in atmospheres, as units by n, we obtain t, the lowering of the freezing point in degrees centigrade, by the following formula-- t = ·0075 n."
+- translation: not applicable.
+- edition opened: leaf 622, IMG.
+- note: recomputed .007535 from the printed inputs (script `james_derivation.py`).
+
+### L-F16-7
+- claim: William Thomson's paper on the experimental test of the lowering of the freezing point was read at the Royal Society of Edinburgh at the sitting of Monday 21 January 1850.
+- class: date
+- source: Proc. Roy. Soc. Edinburgh vol. 2, no. 36, p. 263 (sitting) and pp. 267 to 271 (item 4); first printing.
+- type: D
+- quote: "Monday, January 21, 1850. Dr CHRISTISON, V.P., in the Chair." / "The following Communications were read" / "4. The Effect of Pressure in Lowering the Freezing-Point of Water experimentally demonstrated. By Professor W. THOMSON, Glasgow."
+- translation: not applicable.
+- edition opened: item `per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-society-of_1850_2_36` leaf 0 and leaves 4 to 8, IMG.
+- note: 21 Jan. 1850 is a Monday (`dates.py`). The print gives one date for the sitting, not one per item. The Phil. Mag. footnote says "February 1850" for the Proceedings; the difference is not resolved.
+
+### L-F16-8
+- claim: William Thomson wrote that James Thomson's paper predicted a new physical phenomenon, and that its observation was pointed out as an object for experiment.
+- class: judgement in print
+- source: Proc. RSE 2, p. 267; Phil. Mag. ser. 3 vol. 37, p. 123.
+- type: D
+- quote: "In this very remarkable speculation, an entirely novel physical phenomenon was *predicted* in anticipation of any direct experiments on the subject; and the actual observation of the phenomenon was pointed out as a highly interesting object for experimental research."
+- translation: not applicable.
+- edition opened: leaf 4, IMG.
+- note: the word "predicted" is William's. James's pages (575 to 580) do not use it and state that he made no experiment (L-F16-3).
+
+### L-F16-9
+- claim: William Thomson reported two readings, 8·1 atm with 7½ divisions and 16·8 atm with 16½ divisions of an ether thermometer, and the table of depressions against the theory.
+- class: content of a paper (measured finding)
+- source: Proc. RSE 2, pp. 269 to 270; Phil. Mag. 37, pp. 125 to 126.
+- type: D
+- quote: "I found that a pressure of, as nearly as I have been able to estimate it, 8·1 atmospheres produced a depression measured by 7½ divisions" ; table rows "8·1 Atmospheres ·106 ·109 -·003" and "16·8 Atmospheres ·232 ·227 +·005".
+- translation: not applicable.
+- edition opened: leaves 6 to 7, IMG; Phil. Mag. images pp. 124 to 126.
+- note: recomputed in `experiment.py` (no FLAG). Pressure is "estimated"; no uncertainty on the pressure is printed.
+
+### L-F16-10
+- claim: William Thomson wrote that the closeness of the agreement was in part chance, given the "very rude" conduct of the quantitative parts.
+- class: judgement in print (own work)
+- source: Proc. RSE 2, p. 270; Phil. Mag. 37, p. 126.
+- type: D
+- quote: "I found the numbers I had noted down indicated in reality an agreement so remarkably close, that I could not but attribute it in some degree to chance, when I reflected on the very rude manner in which the quantitative parts of the experiment (especially the measurement of the pressure, and the evaluation of the division of the ether thermometer) had been conducted."
+- translation: not applicable.
+- edition opened: leaf 7, IMG.
+- note: the print does not use "proves" or "confirms" for the experiment.
+
+### L-F16-11
+- claim: William Thomson wrote that the lowering of the freezing point of water was now established by experiment and that the theory indicates the same kind of effect in other liquids.
+- class: content of a paper
+- source: Proc. RSE 2, p. 271.
+- type: D
+- quote: "the same theory which pointed out the remarkable effect of pressure on the freezing-point of water, now established by experiment, indicates that a corresponding effect may be expected for all liquids which expand in freezing; that a reverse effect ... for all liquids which contract in freezing"
+- translation: not applicable.
+- edition opened: leaf 8, IMG.
+- note: quote cut at "...". The reverse sign for liquids that contract is in the print.
+
+### L-F16-12
+- claim: Professor Forbes of Edinburgh suggested to William Thomson to cover the whole bulb of the thermometer with mercury; this note is in the Phil. Mag. and not in the Proceedings.
+- class: tie (one act)
+- source: Phil. Mag. ser. 3 vol. 37, p. 124, footnote.
+- type: D
+- quote: "Following a suggestion made to me by Professor Forbes of Edinburgh, I have in subsequent experiments with this thermometer, used it with enough of mercury introduced into the tube in which it is hermetically sealed to entirely cover its bulb;"
+- translation: not applicable.
+- edition opened: `londonedinburg3371850lond` leaf 138 (p. 124), IMG.
+- note: the footnote is not in the Proceedings. The print does not say if the two readings of the table used the mercury ("subsequent experiments").
+
+### L-F16-13
+- claim: James Thomson's paper was reprinted with slight alterations in the Cambridge and Dublin Mathematical Journal, with a note that the predicted phenomena were "fully confirmed by experiment".
+- class: content of a paper; judgement in print (author of the note not printed)
+- source: Cambridge and Dublin Math. J. vol. 5 (Nov. 1850), pp. 248 and 255; William Thomson's Phil. Mag. footnote (p. 123).
+- type: D
+- quote: "(Taken, with some slight alterations made by the author, from the Transactions of the Royal Society of Edinburgh, vol. xvi. part v. 1849.)" and "[The phenomena predicted by the author of the preceding paper, in anticipation of any direct observations on the freezing point of water, have been fully confirmed by experiment. ...]"
+- translation: not applicable.
+- edition opened: `sim_cambridge-and-dublin-mathematical-journal_the-cambridge-and-dublin-mathematical-jour_1850_5` leaves 251 and 258, IMG.
+- note: the differences are in section 12a. The footnote on the conservation of heat is not in the reprint.
+
+### L-F16-14
+- claim: Clausius wrote that James Thomson had concluded the lowering from Carnot's principle, that the experiment confirmed it, and that he did not dispute James's priority.
+- class: judgement in print
+- source: Annalen der Physik und Chemie 81 (1850), pp. 168 to 169 (reuse, L-C8).
+- type: D
+- quote: see section 14 (German, word for word).
+- translation: agent's, section 14.
+- edition opened: reuse of `EVIDENCE.md` lines 9339 to 9346; not re-opened.
+- note: no answer in the ledger.
+
+### L-F16-15
+- claim: William Thomson, in 1851, called James Thomson "my elder brother" and wrote that James obtained .0075° cent. per atmosphere from Table I at 0°.
+- class: tie (attribution) and use of work
+- source: Thomson 1851 §57 (reuse, `EVIDENCE.md` line 7346).
+- type: D
+- quote: see section 14.
+- translation: not applicable.
+- edition opened: reuse; not re-opened.
+- note: Table I at 0° is William's reading of James's input. James's own paper says only "the tables deduced in the preceding paper".
+
+## Rows from the lives report (prefix L-V16; 30 rows, one table)
+
+| Row | Claim | Source | Type | Label | Note |
+|---|---|---|---|---|---|
+| L-V16-1 | William and James matriculated at Glasgow in Oct. 1834; William "ten years and three months" old (26 June 1824 to 1 Oct. 1834 = 10.26 years). | Thompson p. 8 (album entry) | H; D at second hand | OCR | `dates.py` |
+| L-V16-2 | Thomson read Fourier's book from 1 May 1840, "in a fortnight I had mastered it". | Thompson pp. 13 to 14 (Thomson to Thompson, 1906) | R | OCR | 66 years after; Kelland 1837 had called Fourier "mostly wrong" |
+| L-V16-3 | Admitted at Peterhouse 6 Apr. 1841; in residence Oct. 1841. | Thompson pp. 23 to 25 (Admission Book) | H; D at second hand | OCR | "because of the fame of Hopkins" is Thompson's "probably" |
+| L-V16-4 | Second Wrangler, Smith's Prize first; Parkinson of St John's Senior Wrangler (Jan. 1845). | Thompson p. 97 | H | IMG | was OCR in `LIVES.md` |
+| L-V16-5 | In Regnault's laboratory three months (Regnault, 1 July 1846) against about seven weeks (15 Mar. to about 7 May 1845, letters). | Thompson p. 177 (IMG); pp. 124, 128 | D; D | IMG; IMG | FLAG; not reconciled; "four and a half months in Paris" is Thompson's total |
+| L-V16-6 | The block quote of the bookshops ("Caino? Je ne connais pas cet auteur") has no source of its own on p. 133; footnote 1 (Fortnightly Review, March 1892) stands on the word "narrated". | Thompson p. 133 | R in H | IMG | the Fortnightly article was not opened (section 9) |
+| L-V16-7 | Forbes, 11 May 1846: "I have no intention of being a candidate. I hope that your son will, and that he will obtain it." | Thompson p. 162 | D at second hand | IMG | father wrote to Forbes first |
+| L-V16-8 | Stokes, 6 July 1846: "a personal acquaintance of his"; "from my conversation with him, and from the perusal of his writings". | Thompson p. 176 | D at second hand | IMG | earliest dated Stokes to Thomson document found |
+| L-V16-9 | Regnault, 1 July 1846: "m'a assisté dans mes expériences". | Thompson p. 177 | D at second hand | IMG | translation by the agent |
+| L-V16-10 | Election 11 Sept. 1846 "unanimously"; admission Tue. 13 Oct. 1846; age 22 years 2 months. | Thompson pp. 183 to 185 | D at second hand | IMG (p. 184) | no vote count, no reason of the electors; "campaign" is not a word of the minute |
+| L-V16-11 | A certificate of oaths for Thomson was signed by Walter Crum, J.P. (13 Oct. 1846). | Thompson p. 185 | D at second hand | OCR | Crum = later father-in-law; Thompson does not say so on the page |
+| L-V16-12 | Thomson elected FRSE on 1 Feb. 1847 (Monday). | Thompson p. 199 | H | IMG | proposer not printed |
+| L-V16-13 | Forbes visited Glasgow College on Fri. 5 Feb. 1847 (James, letter of 13 Feb.); Thomson visited Forbes at Edinburgh in February (Thompson). | Collected Papers p. xxxiii; Thompson p. 199 | D at second hand; H | OCR; IMG | FLAG: not reconciled |
+| L-V16-14 | 11 June 1847: lecture of Faraday, conversation; Gordon away from London, "very likely he will remain in London and give up his professorship". | Thompson p. 202 | D at second hand | IMG | Gordon resigned in 1855 (L-V16-25) |
+| L-V16-15 | March 1848: "a new absolute thermometric scale with the help of his pupil Steele". | Thompson p. 207 | H | IMG | tables not printed |
+| L-V16-16 | Carnot's book from Gordon: 1848 print "Having never met with the original work"; 1881 note "A few months later through the kindness of my late colleague Prof. Lewis Gordon"; 1910 "end of the year 1848". | `ch16-scale.md`; Thompson p. 133 | D; R; H | IMG | three layers kept apart; month not stated by Thomson |
+| L-V16-17 | Father died 12 Jan. 1849 (Friday), aged 62; cholera named by Thompson (p. 209) and Larmor (1912, Collected Papers p. xxxviii): "an epidemic of cholera devastated Glasgow". | Thompson p. 209; Collected Papers | H; H | IMG (date, words); OCR (Larmor) | the letter of 12 Jan. 1849 as printed does not name the disease; funeral date not found |
+| L-V16-18 | Letter of 15 Oct. 1849 to Mrs King (Fortbreda): "a paper on 'The Motive Power of Heat' for the Edinburgh Royal Society" completed in the first half of June 1849. | Thompson p. 220 | D at second hand | IMG | which paper: not decided |
+| L-V16-19 | Thomson wrote to Faraday on 10 and 14 Jan. 1850 on the freezing experiments; to Mrs King on 31 Jan. 1850 "a discovery made by James last year". | Thompson p. 221 | H; D | IMG | letters not printed; "about a quarter of a degree" for "about ten" atmospheres: 3·3 times the 0·0075 degree (C) per atmosphere, 1·9 times 0·0135 (F) |
+| L-V16-20 | "About the year 1850 an old disused wine-cellar in the College basement" taken for the laboratory. | Thompson p. 297 | H | IMG | no document of 1850 |
+| L-V16-21 | James Thomson born Belfast Sat. 16 Feb. 1822; children list gives Elizabeth born 1818 (Thompson 1819). | Collected Papers p. xvii | H | OCR | FLAG on Elizabeth |
+| L-V16-22 | Larmor writes that James "predicted, in advance of all experiment"; James's own print has no experiment and no word "predict". | Collected Papers p. xxxiv; `ch16-freezing.md` | H; D | OCR; IMG | "predicted" is William's word (1850, p. 267) |
+| L-V16-23 | Stokes born 13 Aug. 1819 (own letter, 9 July 1875); Mrs Humphry: "August 18th, 1819". | Memoir vol. 1 p. 404 (IMG); p. 4 (OCR) | R; H | IMG; OCR | FLAG: his own date used |
+| L-V16-24 | Kelvin to Stokes letters are not in the 1907 Memoir by the editor's rule. | Memoir vol. 1 preface | H | OCR | absence of a text, not a finding on the men |
+| L-V16-25 | Gordon: born 6 Mar. 1815; chair of Civil Engineering 1840; resigned 1855, Rankine successor; Rankine: "Lewis Gordon is one of my truest friends". | Memoir of Gordon pp. 1, 42 to 45 | H; R | OCR | death date not found |
+| L-V16-26 | Forbes elected Secretary of the RSE in Nov. 1840. | Life of Forbes p. 151 | H | OCR | held until his health failed |
+| L-V16-27 | Late life: knighthood 10 Nov. 1866; gazetted Baron Kelvin 23 Feb. [1892]; death 17 Dec. 1907 at 10.15 p.m.; funeral fixed for Mon. 23 Dec. | Thompson vol. 1 p. 505; vol. 2 pp. 913, 1209 | H | IMG | FLAG: `LIVES.md` has "1 Jan. 1892" for the peerage; Thompson gives 23 Feb.; Gray's "December 18" not supported |
+| L-V16-28 | Tait (1873): Clausius "declares his object merely to be to show that Thomson's result (Trans. R. S. E. 1849) is in accordance with his own mode of viewing the subject". | Life of Forbes p. 516 footnote | H | OCR | agrees with `ch16-freezing.md` source 3 |
+| L-V16-29 | James's waterwheel model tested at Walter Crum's works, Thornliebank, on or before 12 Apr. 1847 (69 to 70 per cent). | Collected Papers p. xxviii | D at second hand | OCR | |
+| L-V16-30 | The Fowey Consols data of the Account (p. 571) come from Gordon; no report is named. | `ch16-account.md` A16-11 | D | IMG | |
+
+## Tie events (lives report, part 5)
+
+Format: date, place, act | class | source, type | quote | status | competing accounts. **A citation is not a tie.** Ids `T-V1` to `T-V17` are new in this stage; E1 to E19 are in `LEDGER.md` and are not repeated. Page labels: IMG = compared with the page image; OCR = machine text only.
+
+**T-V1. Mon. 11 May 1846, Cumberland to Glasgow. Forbes answers James Thomson sr about the vacant chair.** Class: **tie** (letter; the father wrote first "to ascertain his views and intentions"). Source: Thompson p. 162, type D at second hand. Quote: "I have no intention of being a candidate. I hope that your son will, and that he will obtain it." Status: IMG. Competing: none. Forbes also gave a testimonial (p. 167 list, OCR).
+
+**T-V2. Mon. 6 July 1846, Cambridge. Stokes writes a testimonial for Thomson.** Class: **tie and judgement in print** (an act addressed to the electors; says how they knew each other). Source: Thompson p. 176, type D at second hand. Quote: "I am desirous, as a personal acquaintance of his, of expressing my opinion of his fitness for that office. ... from my conversation with him, and from the perusal of his writings, I am fully satisfied of the original character of his mind." Status: IMG. Competing: Thompson p. 299 (IMG) puts the start of the acquaintance after May 1845 and gives the editing of the Journal as the cause ("It seems that"): H, 1910, an inference from the absence of Stokes's name in the earlier letters.
+
+**T-V3. Wed. 1 July 1846, Paris. Regnault writes a testimonial for Thomson.** Class: **tie and judgement in print.** Source: Thompson p. 177, type D at second hand. Quote: "Pendant son séjour à Paris, Mr. Thomson a travaillé pendant trois mois dans mon laboratoire, et m'a assisté dans mes expériences." Translation (agent): During his stay in Paris Mr. Thomson worked for three months in my laboratory and assisted me in my experiments. Status: IMG. Competing: the letters of 1845 give admission on 15 Mar. and departure about 7 May (about seven weeks; reuse E1).
+
+**T-V4. Fri. 11 June 1847, Cambridge to Glasgow (letter of William to James). Thomson hears Faraday and talks with him; Gordon is not met.** Class: **tie** (conversation after a lecture; Gordon: a missed meeting, no tie of that day). Source: Thompson p. 202, type D at second hand. Quote: "I heard a lecture of Faraday's on Saturday, and had some conversation with him afterwards." / "Gordon was away from town during my visit, but I hope to see him again soon." Status: IMG. Competing: none.
+
+**T-V5. Mon. 12 Apr. 1847, Thornliebank. James Thomson's waterwheel is tested at Walter Crum's works.** Class: **tie** (a loan of works and a test; James to McClean). Source: Collected Papers p. xxviii, type D at second hand. Quote: "at his works, which are very extensive and varied in their character, a large model of one of my wheels was constructed and its performance carefully tested". Status: OCR. Competing: none. Walter Crum is later the father-in-law of William (reuse row 13 July 1852).
+
+**T-V6. Sat. 24 July 1847, Salford to Cambridge. Joule answers Stokes.** Class: **tie** (letter; Joule thanks Stokes for a "communication"). Source: Stokes Memoir vol. 2 p. 46, type D. Quote: "I feel greatly obliged for your kind communication which will afford me a great deal of matter for reflection and study." Status: OCR. Competing: none. Not a tie of Thomson.
+
+**T-V7. March to June 1848, Cambridge to Glasgow. Steele calculates two tables for Thomson's scale.** Class: **tie** (a pupil's work for the professor; a named person in the print). Source: Thompson p. 207 (H); Phil. Mag. p. 317 (D, `ch16-scale.md`). Quote: "In March 1848 he was working at a new absolute thermometric scale with the help of his pupil Steele." Status: IMG (Thompson); IMG (Phil. Mag. by `ch16-scale.md`). Competing: the tables are not printed; Steele's first name appears only in the print: "Mr. William Steele".
+
+**T-V8. 1845 to end 1848, Glasgow. Gordon gives data and, later, a copy of Carnot's book.** Class: **use of work and tie** (two things given). (a) Data: the Fowey Consols duty, "Gordon of Glasgow", Account p. 571 footnote (D, IMG by `ch16-account.md`). (b) The copy: three layers, kept apart. 1848 print (D): "Having never met with the original work" (Phil. Mag. p. 313, IMG). Thomson, 5 Nov. 1881 (R): "A few months later through the kindness of my late colleague Prof. Lewis Gordon, I received a copy of Carnot's original work" (`ch16-scale.md`, IMG). Thompson 1910 (H): "Not until the end of the year 1848 did he see the book, a copy of it being sent him by Professor Lewis Gordon. But of this more hereafter." (p. 133, IMG). Competing accounts: **the bookshop story** (Thompson p. 133, IMG): Thomson's "I went to every book-shop I could think of" (R, 47 years later; footnote 1 names the Fortnightly Review, March 1892; the page does not say that the block quote is from it); the three layers agree that the book did not come before Oct. 1848 and disagree on the month; no letter of Gordon to Thomson or of Thomson to Gordon found.
+
+**T-V9. Thu. 10 and Mon. 14 Jan. 1850, Glasgow to London. Thomson writes twice to Faraday about the freezing experiments.** Class: **tie** (two letters; named by Thompson, not printed). Source: Thompson p. 221, type H on letters. Quote: "William wrote to Faraday, on January 10th and January 14th, two letters describing his experiments." Status: IMG. Competing: Faraday's answers: not found. The Account, the scale paper and the freezing papers do not name Faraday.
+
+**T-V10. Aug. 1850, Phil. Mag. A suggestion of Forbes is used.** Class: **tie by one act** (a suggestion named in print). Source: Phil. Mag. ser. 3 vol. 37 p. 124 footnote, type D (`ch16-freezing.md`). Quote: "Following a suggestion made to me by Professor Forbes of Edinburgh, I have in subsequent experiments with this thermometer, used it with enough of mercury introduced into the tube in which it is hermetically sealed to entirely cover its bulb;". Status: IMG. Competing: the note is not in the Proceedings (21 Jan. 1850).
+
+**T-V11. Fri. 5 Feb. 1847, Glasgow. Forbes visits the College.** Class: **tie** (a visit and a long talk with James Thomson on glaciers). Source: Collected Papers p. xxxiii, type D at second hand (letter of James to Anna, 13 Feb. 1847). Quote: "On the Friday before last Professor Forbes came here [Glasgow College] on a visit to us, by William's invitation.... I had a good deal of conversation with him". Status: OCR. Competing: Thompson p. 199 (IMG): "In February, too, Thomson visited J. D. Forbes at Edinburgh University, to witness some experiments with electric light in his lecture-room." The two are not reconciled: two visits, or two reports of one.
+
+**T-V12. 1873, Edinburgh and London. The Life of Forbes judges the priority of James Thomson and Clausius.** Class: **judgement in print** (H, 1873; not a tie of 1850). Source: Life of Forbes pp. 516 to 517, a paraphrase of Helmholtz with a footnote of Tait. Quote: "This was first pointed out by James Thomson of Belfast, and almost at the same time by Clausius of Zurich"; Tait: "he declares his object merely to be to show that Thomson's result (Trans. R. S. E. 1849) is in accordance with his own mode of viewing the subject." Status: OCR. Competing: `ch16-freezing.md` source 3: Clausius does not dispute James's priority.
+
+**T-V13. 1855, Glasgow. Rankine succeeds Gordon in the chair.** Class: **tie** (a successor, with the retiring professor's support; Gordon and Rankine, not Thomson). Source: Memoir of Gordon pp. 44 to 45, type H quoting Rankine's note-book (R). Quote: "Lewis Gordon is one of my truest friends. I am in a great measure indebted to him for my success in obtaining the Professorship, which he resigned this year." Status: OCR. Competing: none.
+
+**T-V14. Fri. 31 Jan. 1845, Paris. Thomson calls on Liouville.** Class: **tie** (a call, received "very freely"). Source: Thompson p. 115, type D at second hand (letter of 4 Feb. 1845). Quote: "I called on Liouville on Friday, Jan. 31, and he received me very freely." Status: OCR. Competing: Liouville's testimonial of 1846 is named in the list on p. 168 (OCR), text not found.
+
+**T-V15. 10 May [1846], Glasgow to Cambridge (a Sunday by Python). James Thomson sr advises William on the candidacy.** Class: **tie** (family letter, an act of the father; "you must do everything that honour and propriety will allow"). Source: Thompson p. 163, type D at second hand. Quote: "A testimonial from Regnault (and perhaps others in Paris) as to your knowledge of experimental and the lighter subjects would do great good." Also on p. 163: "I have had no conversation, therefore, in reference to you with anyone except Dr. W. Thomson. He is quite friendly, but he evidently fears your instructions would be too deep for our students". Status: IMG for p. 163 (the date line is on p. 162, not compared). Competing: **FLAG:** the year of the letter is not certain from the page read (OCR), and 10 May 1846 is a Sunday (Python, asserted in `dates2.py`; 11 May 1846 is a Monday); Forbes's reply is dated 11 May 1846 and answers "a hasty note" of the father after the news of the vacancy (T-V1; Thompson p. 162, IMG).
+
+**T-V16. 1841 to 1842 and 1850 to 1851, Glasgow and London. James Thomson and Gordon.** Class: **tie** (teaching: James a student in Gordon's class of 1841 to 2; later James "continued to live in London working with Professor Lewis Gordon"). Source: Collected Papers pp. xxi, xl (OCR), type H. Quote: "James Thomson was a student in his class of 1841-2." Competing: no letter of James to Gordon found.
+
+**T-V17. No tie found (list).** (a) Stokes to Thomson letters of 1845 to 1851: none in the Memoir by the editor's rule (preface). (b) Gordon to William Thomson, any letter: not found; Gordon's own Memoir (1877) has no hit for Carnot, Joule, thermodynamic or "mechanical equivalent". (c) Faraday's answers to the letters of Jan. 1850: not found. (d) Regnault's reply to the Account, or a letter of Thomson asking for the testimonial: not found. (e) Clapeyron and the Carnot family: no act of persons. (f) Biot, Arago and Dumas: introductions in the father's letter of Jan. 1845, no meeting documented. (g) Maxwell before 1851: no document; his name is in the notes of 1881 only. (h) Forbes to Thomson letters of 1848 to 1850: not searched beyond the letter of 15 Aug. 1850 in the Life; **the Life of Forbes (1873) prints only that one letter of Thomson found by the searches for "William Thomson", "Thomson of Glasgow" and "Professor Thomson"; the other hits are of 1859, 1866 and the paraphrase of Helmholtz.** (i) The text of Liouville's testimonial of 1846: not found.
+
+## Timeline 1845 to 1851 (lives report, part 4; the order of the report is kept: the plan has the sorted table)
+
+Dates of the three other ch16 reports (all `STATUS: COMPLETE`) are taken from their summaries. "Reuse" = a row of chapter 17. Type and label are in sections 2, 3 and 5.
+
+| Date | Weekday | Event | Where |
+|---|---|---|---|
+| 1845-01-17 | Fri | Tripos list day ("the fateful 17th of January", letter text of 9 Jan. 1845, OCR); Thomson Second Wrangler, Smith's Prize first (T11) | Thompson p. 97 (IMG); letter of 9 Jan. 1845 before p. 103 (OCR, page not checked) |
+| 1845-01-24 | Fri | Letter: "I am successful in getting the first. Parkinson has the second." | Thompson p. 103 (OCR) |
+| 1845-01-31 | Fri | Thomson calls on Liouville in Paris (T-row, section 3) | Thompson p. 115 (OCR) |
+| 1845-03-15 | Sat | Enters Regnault's laboratory (reuse E1) | Thompson pp. 124, 128 |
+| 1845-05-07 | Wed | About this day: leaves the laboratory (reuse E1); about seven weeks | Thompson p. 128 |
+| 1845-06-28 | Sat | Elected Foundation Fellow of Peterhouse (reuse) | Thompson p. 134 (IMG) |
+| 1846-05-11 | Mon | Forbes to James Thomson sr: "I have no intention of being a candidate" (T16) | Thompson p. 162 (IMG) |
+| 1846-05-26 | Tue | William's printed announcement to the electors (T17) | Thompson p. 164 (OCR) |
+| 1846-06-20 | Sat | Father's circular with the testimonials (T17) | Thompson p. 164 (OCR) |
+| 1846-07-01 | Wed | Regnault's testimonial, three months in his laboratory (T20) | Thompson p. 177 (IMG) |
+| 1846-07-06 | Mon | Stokes's testimonial, "a personal acquaintance of his" (T19) | Thompson p. 176 (IMG) |
+| 1846-09-11 | Fri | Elected to the chair of Natural Philosophy, unanimously; age 22 years 2 months (T21) | Thompson p. 184 (IMG) |
+| 1846-10-13 | Tue | Admitted; certificate of oaths signed by Walter Crum (T22) | Thompson pp. 184 to 185 |
+| 1846-12-25 | Fri | James Thomson writes to McClean of a model of a horizontal waterwheel (J3) | Collected Papers p. xxvii (OCR) |
+| 1847-02-01 | Mon | Thomson elected FRSE (T23) | Thompson p. 199 (IMG) |
+| 1847-02-05 | Fri | Forbes at Glasgow College by William's invitation (J4; conflicts with T23) | Collected Papers p. xxxiii (OCR) |
+| 1847-04-12 | Mon | James's large model tested at Thornliebank (Walter Crum's works), 69 to 70 per cent (J3) | Collected Papers p. xxviii (OCR) |
+| 1847-04-21 | Wed | Thomson gives Stirling's air-engine to the Glasgow Philosophical Society (reuse) | Thompson p. 266 (IMG) |
+| 1847-06-11 | Fri | Letter to James: Faraday's lecture, Gordon "away from town" (T24) | Thompson p. 202 (IMG) |
+| 1847-06-23 | Wed | British Association, Oxford, opens ("commences on the 23rd"); to 29 June (reuse E2) | Thompson pp. 202, 264 to 266 |
+| 1847-07-12 | Mon | Thomson to James, enclosing Joule's papers: "some great flaws must be found" (reuse) | Thompson p. 266 (IMG); Collected Papers p. xxviii |
+| 1847-07-22 | Thu | Thomson in Paris meets Poncelet (J9) | Collected Papers p. xxviii (OCR) |
+| 1847-07-24 | Sat | Joule to Stokes (S5) | Stokes Memoir vol. 2 p. 46 (OCR) |
+| 1847-08-29 | Sun | Chamonix, Thomson meets Joule (reuse E3) | Thompson p. 265 |
+| 1848-03-06 | Mon | James Thomson reads his paper on the Parallel Roads of Lochaber, RSE (J5) | Collected Papers p. xxxiv (OCR) |
+| 1848-03 | (no day) | "In March 1848 he was working at a new absolute thermometric scale with the help of his pupil Steele" (T25) | Thompson p. 207 (IMG) |
+| 1848-06-05 | Mon | Head "June 5, 1848" of the scale paper in the Proceedings and the reprint (not in Phil. Mag.) | `ch16-scale.md` (IMG) |
+| 1848-06-27 | Tue | Letter to Faraday after a June visit (T25) | Thompson p. 207 to 208 (IMG) |
+| 1848-10 | (no day) | Phil. Mag. no. 222 (Oct. 1848), pp. 313 to 317: "Having never met with the original work" | `ch16-scale.md` (IMG) |
+| 1848-11 | (no day) | James Thomson's two papers in the Cambridge and Dublin Mathematical Journal (J6) | Collected Papers p. xxxiv (OCR) |
+| 1848-12-09 | Sat | Joule's letter to Thomson (reuse E4) | Thompson p. 274; Phil. Mag. 11 p. 447 |
+| 1848-12 | (no day) | "End of the year 1848": Gordon's copy of Carnot's book (H); Thomson 1881: "A few months later" than the paper of Oct. 1848 (R) (T26) | Thompson p. 133 (IMG) |
+| 1849-01-02 | Tue | Account of Carnot's theory and James's paper on the freezing point read, RSE | `ch16-account.md`; `ch16-freezing.md` (IMG) |
+| 1849-01-12 | Fri | Father, Professor James Thomson, dies (cholera: T27, J8) | Thompson p. 209 (IMG); Collected Papers p. xxxviii |
+| 1849-01-26 | Fri | James to McClean on the loss of the father (J8) | Collected Papers p. xxxviii (OCR) |
+| 1849-04-30 | Mon | Proceedings of the RSE: Notes to a paper on the Motive Power of Heat (Appendix) | `ch16-account.md` section 4 |
+| 1849-06 | (no day) | First half: Thomson completes "a paper on 'The Motive Power of Heat' for the Edinburgh Royal Society" (T28; which paper not decided) | Thompson p. 220 (IMG) |
+| 1849-06-21 | Thu | Joule's paper communicated to the Royal Society by Faraday (S5) | Stokes Memoir vol. 2 p. 46 (OCR) |
+| 1849-07-25 | Wed | Thomson leaves London for Copenhagen, Norway and Sweden (T28) | Thompson p. 220 (IMG) |
+| 1849-10-01 | Mon | Thomson arrives in London (T28) | Thompson p. 220 (IMG) |
+| 1849-10-15 | Mon | Letter to Mrs King from Fortbreda, Belfast (T28) | Thompson p. 220 (IMG) |
+| 1850-01-10 | Thu | Thomson to Faraday on the freezing experiments (T29) | Thompson p. 221 (IMG) |
+| 1850-01-14 | Mon | Thomson to Faraday, second letter (T29) | Thompson p. 221 (IMG) |
+| 1850-01-21 | Mon | Thomson reads his paper on the freezing point, RSE, Proc. 2 pp. 267 to 271 | `ch16-freezing.md` (IMG) |
+| 1850-01-31 | Thu | Thomson to Mrs King: "I have been able to verify a discovery made by James last year" (T29) | Thompson p. 221 (IMG) |
+| 1850-02-18 | Mon | Poggendorff brings Clausius's paper to the Berlin Academy (reuse E8) | Bericht 1850 p. 42 |
+| 1850-07 | (no day) | James Thomson takes the patent for the vortex turbine (J9) | Collected Papers p. xxviii (OCR) |
+| 1850-08 | (no day) | Thomson's paper in Phil. Mag. ser. 3 vol. 37 pp. 123 to 127, with the Forbes footnote (F6) | `ch16-freezing.md` (IMG) |
+| 1850-08-14 | Wed | Letter to Tyndall (reuse) | Thompson p. 222 (IMG) |
+| 1850-08-15 | Thu | Thursday, Aug. 15, notebook: "I have just written to Rankine telling him of Clausius' paper" (reuse E6); same day, letter to Forbes on double stars (F4) | Thompson p. 223 (IMG); Life of Forbes p. 473 |
+| 1850-09-14 | Sat | Rankine to Poggendorff (reuse E7) | Annalen 81 pp. 172 to 176 |
+| 1850-10-06 | Sun | Thomson in Paris, Hotel Corneille (reuse) | Thompson p. 223 (IMG) |
+| 1850-10-15 | Tue | Thomson to Joule, printed Phil. Mag. Nov. 1850 (reuse E5) | Math. Papers vol. 1 p. 170 |
+| 1851-03-17 | Mon | Thomson reads "On the Dynamical Theory of Heat", RSE, Proc. 3 p. 45 | Proc. RSE 3 (IMG, reuse) |
+| 1851-03-27 | Thu | Rankine's letter to Thomson (reuse E10); Thomson's footnote of 4 Apr. 1851 | Math. Papers vol. 1 p. 200 |
+| 1851-06-06 | Fri | Thomson, Huxley and Stokes elected FRS (S8) | Thompson p. 226 (IMG) |
+| 1866-11-10 | Sat | Late life: knighthood at Windsor Castle (IMG) | Thompson vol. 1 p. 505 |
+| 1892-02 | (no day) | Late life: 23 Feb. gazetted Baron Kelvin of Largs; 25 Feb. takes his seat (IMG; year not on the page) | Thompson vol. 2 p. 913 |
+| 1907-12-17 | Tue | Late life: dies at 10.15 p.m. (IMG) | Thompson vol. 2 p. 1209 |
+| 1907-12-23 | Mon | Late life: funeral fixed for "Monday, December 23, at noon" (IMG) | Thompson vol. 2 p. 1209 |
+
+Intervals (Python): 2 Jan. 1849 to 12 Jan. 1849 = 10 days; 2 Jan. 1849 to 21 Jan. 1850 = 384 days; 21 Jan. 1850 to 17 Mar. 1851 = 420 days; 11 June 1847 to 17 Mar. 1851 = 1375 days.
+
+Gaps in the record: between 9 Dec. 1848 and 2 Jan. 1849 the Account is read, 24 days (Python), and no document of the writing of the Account between the copy from Gordon and the reading is found; between 30 Apr. 1849 and 15 Oct. 1849 the only document of Thomson's work on heat is the letter of 15 Oct. (T28).
+
+## Usual stories tested (lives report, part 8)
+
+1. **"Thomson hunted the bookshops of Paris for Carnot's book" (1845).** Supported only as a recollection. The block quote on Thompson p. 133 (IMG) has no source line of its own; footnote 1 gives "The Fortnightly Review, March 1892" on the word "narrated". No document of 1845 states the search. The 1848 print says "Having never met with the original work". **Verdict: R (47 years later), not tested against a document.**
+2. **"Gordon sent Carnot's book at the end of 1848."** Three layers: 1848 (D), 1881 (R: "A few months later through the kindness of my late colleague Prof. Lewis Gordon"), 1910 (H: "end of the year 1848"). Thomson gives no month; the Account is read on Tue. 2 Jan. 1849. **Verdict: the gift is supported by Thomson himself (R); the date "end of 1848" is Thompson's.**
+3. **"Professor at 22, by his father's campaign."** Documents: the father's letter to Forbes (11 May 1846 reply, IMG), advice letters (p. 163, IMG), a circular of 20 June 1846, the printed announcement of 26 May 1846 (facsimile, IMG), eight or more testimonials, and a minute "unanimously" on Fri. 11 Sept. 1846 (age 22 years 2 months). No vote count and no reason of the electors found; "campaign" is not a word of the documents. **Verdict: the father's acts are documented; the causal claim is not.**
+4. **"The father died of cholera on 12 Jan. 1849."** Date: IMG (Thompson p. 209, chapter 17). Cause: Thompson (H) and Larmor 1912 (H): "an epidemic of cholera devastated Glasgow ... Professor James Thomson senior, who died on January 12, 1849, aged 62". The letters as printed do not name the disease. **Verdict: supported by two historians; no document of 1849 names it.**
+5. **"The letter of 15 Oct. 1849 reports the paper on the Motive Power of Heat."** Addressee Mrs King (his sister); place Fortbreda, Belfast; the paper was completed in the first half of June 1849; the Account was read on 2 Jan. 1849 and the Appendix on 30 Apr. 1849. **Verdict: the paper is not identified.**
+6. **"The old wine-cellar laboratory."** Thompson p. 297 (IMG): "About the year 1850". **Verdict: supported as H, with "about".**
+7. **"Stokes was Thomson's friend from the start."** First dated document: the testimonial of Mon. 6 July 1846 ("a personal acquaintance"). Thompson (p. 299, IMG): the acquaintance began after May 1845. "Stokes ... inclined to be a Joulite": R, "not long after" 1847. The Memoir of Stokes excludes the Kelvin letters. **Verdict: tie documented from 1846; "friend from the start" has no document.**
+8. **"James predicted, William verified."** "Predicted" is William's word of 1850 (`ch16-freezing.md`) and Larmor's of 1912; James's print has no experiment and no "predict". William's letter of 31 Jan. 1850 says "a discovery made by James last year". **Verdict: the word is later than James's paper.**
+9. **"Second Wrangler: a shock."** Thompson p. 97 (IMG): "to the amazement and chagrin of Thomson's friends"; Smith's Prize first. **Verdict: supported (H).**
+10. **"Regnault's laboratory: a long stay."** Regnault's testimonial: three months; the letters: about seven weeks; Thompson: four and a half months in Paris. **Verdict: three figures for different things; not reconciled.**
+11. **"Clausius took James Thomson's result."** Tait (1873): Clausius "declares his object merely to be to show that Thomson's result ... is in accordance with his own mode of viewing the subject"; Clausius 1850 does not dispute the priority (`ch16-freezing.md`). **Verdict: not supported by the documents read.**
+12. **"The peerage came on 1 Jan. 1892."** Thompson vol. 2 p. 913 (IMG): "On February 23 Sir William Thomson was gazetted as Baron Kelvin". **Verdict: the date of chapter 17 is not confirmed; the gazette date is 23 Feb. [1892].**
+
+## Not found (lives report, part 9)
+
+- The text of Faraday's answers to Thomson's letters of 10 and 14 Jan. 1850; the letters of Thomson to Faraday themselves.
+- Any letter of Gordon to Thomson or of Thomson to Gordon about Carnot; Gordon's own report of the gift (the Memoir of 1877 has no hit for Carnot, Joule, thermodynamic or "mechanical equivalent"); Gordon's death date.
+- The Fortnightly Review article of March 1892: not opened (one search not made; the footnote on Thompson p. 133 is the only pointer).
+- Any Stokes to Thomson letter of 1845 to 1851 (excluded from the Memoir by the editor's rule; the separate collection of the letters was not searched).
+- Forbes's letters to Thomson of 1848 to 1850 and the Proceedings of the RSE for the name of the Secretary in 1849 to 1850 (only the election in Nov. 1840 is documented).
+- The vote count of 11 Sept. 1846, the electors' reasons, the text of Liouville's testimonial, and the date and cause of the father's death in a letter of 1849; the funeral date.
+- Which paper Thomson completed in the first half of June 1849; the date of issue of Trans. RSE 16 part V.
+- The salary of the chair; the grant for the apparatus room of 1849 (named in the letter of 15 Oct. 1849 only).
+- Mrs Humphry's "August 18th, 1819" page (p. 4) was not imaged; the proposer of Thomson's FRSE election.
+- James Thomson's footnote p. 201 of the Collected Papers (the changed sentence of Nov. 1850) was not read.
+- Portraits of James Thomson, Gordon and Forbes (section 7).
+- Vol. 2 of Thompson read only at three pages (pp. 913, 1209, and vol. 1 p. 505); the other late-life dates (1870, 24 June 1874, 1 Oct. 1899) are OCR short list of chapter 17.
+
+## Scale: summary, flags and sequence (scale report 0 and 0.1)
+
+Thomson's paper of 1848 is five pages (Phil. Mag. 33, no. 222, Oct. 1848, pp. 313 to 317; Proc. Camb. Phil. Soc. vol. 1, pp. 66 to 71; reprint 1882, Art. XXXIX, pp. 100 to 106). The definition of the scale is on p. 316 (IMG): all degrees have the same value, a unit of heat descending from T to T-1 gives the same mechanical effect "whatever be the number T". The paper prints no formula, no integral, no logarithm and no table. Mr. William Steele calculated two tables and a diagram, "laid before the Society", and the print describes them in words. The only number work is the Note on p. 317: 135.7; 79 x 135.7 = 10,720.3, printed "10,700 nearly"; 35,100 foot-pounds; 0.940 pound of ice per minute. My test of 135.7 with Regnault's data gives 132.95 (-2.0 per cent): a test, not a recomputation. "June 5, 1848" is a head of the Proceedings (p. 64, IMG) and of the reprint (p. 100, IMG); the Phil. Mag. prints no date under the paper. Thomson had not seen Carnot's book (fn., p. 313); the Gordon copy is in a note of Nov. 1881 (type R). Joule is named once, in a footnote on p. 315. The two first printings have the same words. The reprint adds four notes of Nov. 1881. The 1881 formula relates this scale to the scale of 1854 (chapter 18). Not found: the day of issue, the reader of the paper, a notice of 1848 to 1850, the tables of Steele.
+
+Pages seen on image: Phil. Mag. pp. 309, 311 (crop), 313 to 318 (8); Proceedings pp. 64, 66, 67, 68 (foot crop), 69, 70, 71 (7); reprint pp. 100, 103 (crop), 105 (crop), 106 (4). Total 19 views.
+
+### 0.1 Flags and sequence (from PART 1)
+
+The paper of 1848 is five pages (Phil. Mag. 33, no. 222, Oct. 1848, pp. 313 to 317 = leaf 327 to 331, IMG; p. 318 holds another item, not Thomson's). It has the head "Cambridge Philosophical Society" in the running line of every page. It prints **no table, no formula for the scale, no integral and no logarithm**: the print says that the two tables of Mr William Steele "were laid before the Society, with a diagram", and describes them in words (pp. 317). **So the task items (d) "derivation of the formula" and (e) "the table of the paper" have nothing in the print to copy: "not printed"** (the same in the Proceedings and, apart from one footnote of 1881 and a formula of 1881, in the reprint). The only number-work of the print is the Note on p. 317 (135.7; 79 x 135.7 = "10,700 nearly"; 35,100 foot-pounds; rather less than a pound of ice per minute), re-done in `sum1357_check.py`.
+
+Sequence of the paper (Phil. Mag. pages, IMG):
+- p. 313 (from mid-page, after the abstract of M'Coy's fossil fish that is dated "June 5." on p. 311): title; footnote * (Carnot's work, known only through Clapeyron 1834 and Taylor's Scientific Memoirs vol. 1); footnote † (Regnault's researches, Mémoires de l'Institut vol. 21, 1847); the problem of thermometry; "equal additions of heat" cannot be the principle.
+- p. 314: the air-thermometer and its arbitrary graduation; Regnault's fourth memoir (footnote *); the question "Is there any principle on which an absolute thermometric scale can be founded?"
+- p. 315: Carnot's relation (heat and intervals of temperature as the sole elements); "conversion of heat (or caloric) into mechanical effect is probably impossible*" with the footnote naming Mr. Joule of Manchester; Carnot's "letting down" of heat; engines "worked backwards".
+- p. 316: Clapeyron's data "confessedly very imperfect" and "the value of a degree" of the air-thermometer, "less for high than for low temperatures*"; **the definition (R1)**; the way to compare (Carnot's expression for the steam-engine; latent heat and pressure of saturated vapour); Regnault's researches 0 to 230 degrees; the footnote on -273.
+- p. 317: the density of saturated vapour by the gas laws (Mariotte and Gay-Lussac, or Boyle and Dalton); Regnault's Etudes hygrométriques; "approximate comparison"; Mr. William Steele's calculation; the first table and the second table described; unit of heat and unit of mechanical effect; the Note (135.7).
+- No signature, no place, no date at the foot of the last page. The only dates in the print are the running line "Oct. 1848" (foot of p. 313: "Phil. Mag. S. 3. Vol. 33. No. 222. Oct. 1848.") and, on p. 311, the heading "June 5." of the item just before (M'Coy).
+
+Flags (each a test of a usual statement):
+1. **Date.** "5 June 1848" is not printed on the paper in the Phil. Mag. It rests on (a) p. 311, "June 5.--On some new Fossil Fish ... By Frederic M'Coy", the item before Thomson's, and (b) the **Proceedings (IMG, p. 64): "June 5, 1848." is a head over three papers: De Morgan, M'Coy, Thomson (pp. 64 to 71)**, and (c) the reprint (IMG, p. 100): "[Cambridge Philosophical Society Proceedings for June 5, 1848; and Phil. Mag., Oct. 1848.]". So the date is a head of the Proceedings: **supported by a printed head** (type: document of the time). Monday (`dates.py`). The Proceedings do not say that Thomson was present, nor who read the paper; they print "By Prof. W. Thomson, Fellow of St. Peter's College" and no word "read" or "communicated".
+2. **Carnot's text.** p. 313 footnote *: "Having never met with the original work, it is only through a paper by M. Clapeyron ... that the author has become acquainted with Carnot's Theory.--W. T." The reprint adds (IMG, p. 100) a Note of Nov. 5th, 1881: "A few months later through the kindness of my late colleague Prof. Lewis Gordon, I received a copy of Carnot's original work ..." (type R). Consistent with Thompson's "end of 1848" (see `ch16-lives.md`); the print of 1848 itself says only "never met with".
+3. **Heat conserved.** The paper does not use the word "conserved" or "permanence". It says (p. 315) "no operation is known by which heat can be absorbed ... and the conversion of heat (or caloric) into mechanical effect is probably impossible*, certainly undiscovered", and names **Mr. Joule of Manchester** in the footnote as the holder of a contrary opinion, with "much is involved in mystery". Reprint note of Nov. 4, 1881 (p. 106): "This paper was wholly founded on Carnot's uncorrected theory ... quantity of heat taken in ... equal to that abstracted" (type R).
+4. **The scale of 1848 is not the scale of 1854.** The reprint note of Nov. 4, 1881 (p. 106) says that the corrections of Carnot's uncorrected theory "do not in any way affect the absolute scale" of this paper, and relates it by a formula to "my second thermodynamic absolute scale" of 1854 (type R; quoted in 3.2 G5). Chapter 18's. **Nothing of the paper's own gives the logarithmic form**: it is of 1881.
+5. **-273.** The footnote on p. 316 gives "-273 deg ( - 100/.366 , if .366 be the coefficient of expansion)" and says that "-273 deg of the air-thermometer is a point which cannot be reached at any finite temperature, however low". The print's word is "infinite cold" (not "minus infinity"). The statement that the zero of the air-thermometer lies at minus infinity of the scale is **the agent's reading of the footnote and of the 1881 formula**; the paper has no formula.
+6. **The Note on p. 317:** 79 x 135.7 = 10,720.3, printed "10,700 nearly" (difference +20.3, +0.19 per cent); 10,700 x 3.2808 = 35,105, printed 35,100 (the factor 3.2808 is the agent's, not in the print); 33,000 / 35,100 = 0.940 pound per minute ("rather less than a pound": follows). The agent's test of the sum 135.7 with Regnault's pressures (chapter 14, `T` of `formula8_check.py`), total heat 606.5 + 0.305 t and the gas laws gives 132.95 (-2.0 per cent): see PART 1 section 5; **it is a test, not a recomputation from the print, which gives neither table nor formula**.
+7. **No Mayer, no Rankine, no Dulong, no Gay-Lussac-as-experimenter beyond a law**: names on the five pages (IMG): Carnot, Clapeyron, Regnault, Joule (footnote, p. 315), Gay-Lussac (p. 317, "experiments which have been made by Gay-Lussac and others" and the law), Mariotte, Boyle, Dalton, Dr. Black (p. 317 Note), Mr. William Steele (p. 317). Not named: Mayer, Rankine, Clausius, Faraday, Stokes, James Thomson, Lewis Gordon.
+8. **The Proceedings and the Phil. Mag. print the same text.** Word diff of the OCR of the two printings (`diff_ocr.py`): only footnote signs and their places differ; no word, number or formula differs (section 2.4). In the Proceedings the Carnot and Regnault footnotes are at the foot of p. 66 (IMG) and the Regnault footnote on gases at p. 67; the Phil. Mag. has them at p. 313 and p. 314.
+9. **The reprint of 1882 (Art. XXXIX, pp. 100 to 106; leaf = page + 22) adds four notes of Nov. 1881** (word for word in 3.3): Gordon and Carnot's book (p. 100), Regnault's later volumes (p. 100), the table is repeated "in § 38" of the Account (p. 105), and the note on Carnot's uncorrected theory with the formula (p. 106).
+
+The paper of 1848 is five pages (Phil. Mag. 33, no. 222, Oct. 1848, pp. 313 to 317 = leaf 327 to 331, IMG; p. 318 holds another item, not Thomson's). It has the head "Cambridge Philosophical Society" in the running line of every page. It prints **no table, no formula for the scale, no integral and no logarithm**: the print says that the two tables of Mr William Steele "were laid before the Society, with a diagram", and describes them in words (pp. 317). **So the task items (d) "derivation of the formula" and (e) "the table of the paper" have nothing in the print to copy: "not printed"** (the same in the Proceedings and, apart from one footnote of 1881 and a formula of 1881, in the reprint). The only number-work of the print is the Note on p. 317 (135.7; 79 x 135.7 = "10,700 nearly"; 35,100 foot-pounds; rather less than a pound of ice per minute), re-done in `sum1357_check.py`.
+
+Sequence of the paper (Phil. Mag. pages, IMG):
+- p. 313 (from mid-page, after the abstract of M'Coy's fossil fish that is dated "June 5." on p. 311): title; footnote * (Carnot's work, known only through Clapeyron 1834 and Taylor's Scientific Memoirs vol. 1); footnote † (Regnault's researches, Mémoires de l'Institut vol. 21, 1847); the problem of thermometry; "equal additions of heat" cannot be the principle.
+- p. 314: the air-thermometer and its arbitrary graduation; Regnault's fourth memoir (footnote *); the question "Is there any principle on which an absolute thermometric scale can be founded?"
+- p. 315: Carnot's relation (heat and intervals of temperature as the sole elements); "conversion of heat (or caloric) into mechanical effect is probably impossible*" with the footnote naming Mr. Joule of Manchester; Carnot's "letting down" of heat; engines "worked backwards".
+- p. 316: Clapeyron's data "confessedly very imperfect" and "the value of a degree" of the air-thermometer, "less for high than for low temperatures*"; **the definition (R1)**; the way to compare (Carnot's expression for the steam-engine; latent heat and pressure of saturated vapour); Regnault's researches 0 to 230 degrees; the footnote on -273.
+- p. 317: the density of saturated vapour by the gas laws (Mariotte and Gay-Lussac, or Boyle and Dalton); Regnault's Etudes hygrométriques; "approximate comparison"; Mr. William Steele's calculation; the first table and the second table described; unit of heat and unit of mechanical effect; the Note (135.7).
+- No signature, no place, no date at the foot of the last page. The only dates in the print are the running line "Oct. 1848" (foot of p. 313: "Phil. Mag. S. 3. Vol. 33. No. 222. Oct. 1848.") and, on p. 311, the heading "June 5." of the item just before (M'Coy).
+
+Flags (each a test of a usual statement):
+1. **Date.** "5 June 1848" is not printed on the paper in the Phil. Mag. It rests on (a) p. 311, "June 5.--On some new Fossil Fish ... By Frederic M'Coy", the item before Thomson's, and (b) the **Proceedings (IMG, p. 64): "June 5, 1848." is a head over three papers: De Morgan, M'Coy, Thomson (pp. 64 to 71)**, and (c) the reprint (IMG, p. 100): "[Cambridge Philosophical Society Proceedings for June 5, 1848; and Phil. Mag., Oct. 1848.]". So the date is a head of the Proceedings: **supported by a printed head** (type: document of the time). Monday (`dates.py`). The Proceedings do not say that Thomson was present, nor who read the paper; they print "By Prof. W. Thomson, Fellow of St. Peter's College" and no word "read" or "communicated".
+2. **Carnot's text.** p. 313 footnote *: "Having never met with the original work, it is only through a paper by M. Clapeyron ... that the author has become acquainted with Carnot's Theory.--W. T." The reprint adds (IMG, p. 100) a Note of Nov. 5th, 1881: "A few months later through the kindness of my late colleague Prof. Lewis Gordon, I received a copy of Carnot's original work ..." (type R). Consistent with Thompson's "end of 1848" (see `ch16-lives.md`); the print of 1848 itself says only "never met with".
+3. **Heat conserved.** The paper does not use the word "conserved" or "permanence". It says (p. 315) "no operation is known by which heat can be absorbed ... and the conversion of heat (or caloric) into mechanical effect is probably impossible*, certainly undiscovered", and names **Mr. Joule of Manchester** in the footnote as the holder of a contrary opinion, with "much is involved in mystery". Reprint note of Nov. 4, 1881 (p. 106): "This paper was wholly founded on Carnot's uncorrected theory ... quantity of heat taken in ... equal to that abstracted" (type R).
+4. **The scale of 1848 is not the scale of 1854.** The reprint note of Nov. 4, 1881 (p. 106) says that the corrections of Carnot's uncorrected theory "do not in any way affect the absolute scale" of this paper, and relates it by a formula to "my second thermodynamic absolute scale" of 1854 (type R; quoted in 3.2 G5). Chapter 18's. **Nothing of the paper's own gives the logarithmic form**: it is of 1881.
+5. **-273.** The footnote on p. 316 gives "-273 deg ( - 100/.366 , if .366 be the coefficient of expansion)" and says that "-273 deg of the air-thermometer is a point which cannot be reached at any finite temperature, however low". The print's word is "infinite cold" (not "minus infinity"). The statement that the zero of the air-thermometer lies at minus infinity of the scale is **the agent's reading of the footnote and of the 1881 formula**; the paper has no formula.
+6. **The Note on p. 317:** 79 x 135.7 = 10,720.3, printed "10,700 nearly" (difference +20.3, +0.19 per cent); 10,700 x 3.2808 = 35,105, printed 35,100 (the factor 3.2808 is the agent's, not in the print); 33,000 / 35,100 = 0.940 pound per minute ("rather less than a pound": follows). The agent's test of the sum 135.7 with Regnault's pressures (chapter 14, `T` of `formula8_check.py`), total heat 606.5 + 0.305 t and the gas laws gives 132.95 (-2.0 per cent): see PART 1 section 5; **it is a test, not a recomputation from the print, which gives neither table nor formula**.
+7. **No Mayer, no Rankine, no Dulong, no Gay-Lussac-as-experimenter beyond a law**: names on the five pages (IMG): Carnot, Clapeyron, Regnault, Joule (footnote, p. 315), Gay-Lussac (p. 317, "experiments which have been made by Gay-Lussac and others" and the law), Mariotte, Boyle, Dalton, Dr. Black (p. 317 Note), Mr. William Steele (p. 317). Not named: Mayer, Rankine, Clausius, Faraday, Stokes, James Thomson, Lewis Gordon.
+8. **The Proceedings and the Phil. Mag. print the same text.** Word diff of the OCR of the two printings (`diff_ocr.py`): only footnote signs and their places differ; no word, number or formula differs (section 2.4). In the Proceedings the Carnot and Regnault footnotes are at the foot of p. 66 (IMG) and the Regnault footnote on gases at p. 67; the Phil. Mag. has them at p. 313 and p. 314.
+9. **The reprint of 1882 (Art. XXXIX, pp. 100 to 106; leaf = page + 22) adds four notes of Nov. 1881** (word for word in 3.3): Gordon and Carnot's book (p. 100), Regnault's later volumes (p. 100), the table is repeated "in § 38" of the Account (p. 105), and the note on Carnot's uncorrected theory with the formula (p. 106).
+
+## Scale: head, symbols and the definition in symbols (scale report 1.1 to 1.3, 1.5)
+
+- Item `londonedinburghp33lond` (archive.org): title "London and Edinburgh Philosophical Magazine and Journal of Science", volume "33 (3rd Series)", date 1848, contributor "Natural History Museum Library, London"; **`licenseurl` none, `rights` none, `possible-copyright-status` none** (metadata API, tested 2026-12-13). A work of 1848: public domain by age. Image URL pattern `https://archive.org/download/londonedinburghp33lond/page/leafN_w2000.jpg`.
+- **Leaf rule (tested on the printed page numbers of the images): leaf = page + 14** (p. 313 = leaf 327; p. 314 = 328; p. 315 = 329; p. 316 = 330; p. 317 = 331; p. 318 = 332; p. 309 = 323; p. 311 = 325). IMG for each.
+- Title as printed (p. 313, IMG): "On an Absolute Thermometric Scale founded on Carnot's Theory of the Motive Power of Heat*, and calculated from Regnault's observations†. By Prof. W. Thomson, Fellow of St. Peter's College." **The title has no ending "on the Pressure and Latent Heat of Steam"; step 5's title is right.** There is no item number on p. 313 (the item is an extract of the Society's proceedings, not a numbered article): the section head on p. 309 is "XLVII. Proceedings of Learned Societies. CAMBRIDGE PHILOSOPHICAL SOCIETY. [Continued from vol. xxxii. p. 144.]" (p. 309, IMG); its first dated item is "Dec. 6, 1847." (Stokes, "On the Critical Values of the sums of Periodic Series. By G. G. Stokes, M.A., Fellow of Pembroke College, Cambridge."). The running head of pp. 309 to 317 is "Cambridge Philosophical Society.". The next section, on p. 318, is "XLVIII. Intelligence and Miscellaneous Articles." (Heineken, Sidmouth, "Sept. 2, 1848").
+- Author as the head prints him: "Prof. W. Thomson, Fellow of St. Peter's College." (no "Esq."; no Glasgow named in the head; "Fellow of St. Peter's College" = Peterhouse, Cambridge).
+- Who communicated it: **not printed.** No "read", no "communicated", no "received". The item is one of the abstracts of the Society's meeting; the only date is the head of the meeting (see 1.2).
+- Number of the Phil. Mag.: **"Phil. Mag. S. 3. Vol. 33. No. 222. Oct. 1848."** at the foot of p. 313 (IMG; the signature line, printed with the sheet letter "Y"; p. 315 has "Y 2"). Day of issue: not printed. The contents list (OCR) has "Proceedings of the Cambridge Philosophical Society 309" and, in the same list, "On a singular Irregularity of Vision, by N. S. Heineken, Esq. . 318" (OCR).
+- The paper ends on p. 317 at "...rather less than a pound of ice would be melted in a minute." (IMG) with no signature, no place and no date. **(j) End: no signature, place or date at the foot.**
+
+- p. 311 (IMG crop): "June 5.--On some new Fossil Fish of the Carboniferous Period. By Frederic M'Coy, M.G.S., N.H.S.D." Above it, the end of an abstract of a paper on a definite integral with Professor De Morgan's series (p. 311; the paper is not named in my crop). Thomson's paper follows M'Coy's abstract on p. 313 with **no date line of its own**. In the Phil. Mag. the date head "June 5." stands before M'Coy only; it is one head for the items after it until the next head (there is none before p. 318).
+- **Proceedings p. 64 (IMG): "June 5, 1848."** as a head, then "Methods of Integrating Partial Differential Equations. By Prof. De Morgan.", then "On some new Fossil Fish of the Carboniferous Period. By Frederic M'Coy, M.G.S., N.H.S.D.", and the Thomson paper on pp. 66 to 71. So the head of the Society's meeting is printed in the Proceedings and covers Thomson's paper by position; the Proceedings do not name a reader.
+- Monday (`dates.py`: 5 June 1848 is a Monday; the Society's meetings printed in this Part are 6 Dec. 1847, 8 May, 22 May and 5 June 1848: all Mondays).
+- The Phil. Mag. number is "Oct. 1848" (no. 222). The interval from the meeting to the number: 118 days to 1 Oct. (agent's count; the day of issue is not printed).
+- **Verdict on "5 June 1848": supported by a printed head (Proceedings p. 64 IMG; reprint p. 100 IMG), not printed in the Phil. Mag. under the paper.** The paper of the Phil. Mag. has no printed word that Thomson read it himself.
+
+| symbol or term | meaning in the paper's words | unit | page of first use |
+|---|---|---|---|
+| T° | "the temperature T° of this scale" | degree of the proposed scale | p. 316 |
+| (T-1)° | the temperature of the body B | degree of the proposed scale | p. 316 |
+| "the value of a degree" | "(estimated by the mechanical effect to be obtained from the descent of a unit of heat through it)" | not a symbol | p. 316 |
+| a unit of heat | "the quantity necessary to elevate the temperature of a kilogramme of water from 0 deg to 1 deg of the air-thermometer" | kilogramme-degree | p. 317 |
+| the unit of mechanical effect | "a metre-kilogramme; that is, a kilogramme raised a metre high" | metre-kilogramme | p. 317 |
+| ·366 | "the coefficient of expansion" (of air; footnote) | per 100 degrees | p. 316 fn |
+| 135·7 | "the amount of work due to a unit of heat descending from a body A at 100 deg to B at 0 deg" | metre-kilogramme per unit of heat (agent: the print gives the units only for the first table) | p. 317 |
+| "metre-pound" | the unit of mechanical effect of the second reckoning | metre-pound | p. 317 |
+
+No letter for Carnot's function is printed. **The print does not write mu, "Carnot's function" or "coefficient"** (words not on the five pages, OCR and IMG). The quantity is "the value of a degree" and "the amounts of mechanical effect due to a unit of heat descending a degree of the air-thermometer".
+
+Words of the paper (IMG): "heat", "caloric" (p. 315: "the conversion of heat (or *caloric*) into mechanical effect"), "mechanical effect" (pp. 315, 316, 317), "motive power" (title; p. 315), "labouring force" (p. 315), "work" (p. 317 Note, "amount of work due to a unit of heat" and "amount of work to be obtained"), "economy" spelt "oeconomy" in pp. 315 and 316 ("perfect oeconomy"), "transmission" and "letting down" of heat (p. 315), "absolute" (title; pp. 314 to 316, with the sentence that defines it, p. 316), "thermometry", "thermometric substance", "air-thermometer", "degree". **Not on the five pages: "energy", "force" (as a technical word) apart from "labouring force" and "horse-power", "entropy", "efficiency", "thermodynamic", "reversible", "conserved", "kelvin", "joule", "mu".** ("thermodynamic" occurs only in the notes of 1881 of the reprint, p. 106: "thermodynamic estimates", "first and ... second thermodynamic absolute scale".)
+
+Print: the definition (1.4, p. 316) and the sentences "The arbitrary points which coincide on the two scales are 0 and 100" (p. 317), "the second table, the temperatures according to the proposed scale, which correspond to the different degrees of the air-thermometer from 0 to 230". **The paper does not write the formula T(t), an integral or a logarithm (IMG).**
+
+Agent's derivation (script `scale_derivation.py`, prints PASS):
+- (agent) Let t be the reading of the air-thermometer (Cent.), mu(t) the mechanical effect per unit of heat descending one air degree at t (the print's "value of a degree"); let T be the reading of the new scale. The definition says: a unit of heat descending from T to T - 1 gives the same mechanical effect w for every T. For a small interval, the effect from a unit of heat descending dt of the air scale is mu(t) dt; on the new scale it is w dT. So w dT = mu(t) dt, dT = (1/w) mu(t) dt (the "same value" is the constant w).
+- (agent) The fixed points 0 and 100 coincide (print p. 317): T(0) = 0, T(100) = 100, so w = (1/100) integral from 0 to 100 of mu dt, and T(t) = 100 (integral 0 to t of mu) / (integral 0 to 100 of mu).
+- (agent) With mu proportional to 1/(1 + E t) (the form of mu used in later accounts; not in the print): T(t) = 100 ln(1 + E t) / ln(1 + 100 E). For E = 1/273: T = 100 ln((273 + t)/273)/ln(373/273). T tends to minus infinity as t tends to -273 (limit by SymPy). **Marked: the form mu proportional to 1/(1 + E t) is not in the paper of 1848; it is the form in which the reprint's note of 1881 (p. 106) relates the two scales: see 3.2 G5 and 3.3.**
+- (agent) The sum of the paper's Note: the work of one unit of heat from 100 to 0 is the sum of the first hundred entries of the first table: sum of mu over 100 degrees = 135.7 m-kg per unit (print); in the new scale this is 100 w, so w = 1.357 metre-kilogramme per degree for a unit of heat of a kilogramme-degree (agent's division; the print does not print w).
+
+## Scale: the Proceedings and the reprint, differences between the printings (scale report 2.4, 3.2 to 3.4)
+
+Method: word diff of the two OCR texts (`diff_ocr.py`: 2,577 and 2,556 words; 57 differing runs), then each real difference compared with the images (pp. 313 to 317; pp. 66, 67 of the Proceedings; the others by OCR: label OCR).
+
+| # | item | Phil. Mag. 1848 | Proceedings | label |
+|---|---|---|---|---|
+| 1 | footnote signs | Carnot * (p. 313), Regnault researches † (p. 313), "researches‡" with ‡ "A very important section" (p. 313), "inappreciable*" with * "Regnault, Relation des Expériences ..." (p. 314), "impossible*" (Joule), "temperatures*" (the -273 footnote) | Carnot * and Regnault † at the foot of p. 66; "researches*" with * "A very important section" (p. 67); "inappreciable†" with † "Regnault ..." (p. 67); the Joule footnote and the -273 footnote carry the same signs as the text | IMG pp. 313, 314, 66, 67; OCR others |
+| 2 | place of the footnotes | foot of pp. 313, 314, 315, 316 | foot of pp. 66, 67, 68, 69 | IMG/OCR |
+| 3 | text | (none) | (none): no word, number, formula or table differs | OCR (all) and IMG (pp. 66, 67) |
+| 4 | the heading "June 5, 1848." | not printed over the paper (only "June 5." over M'Coy, p. 311) | printed as a head over the three papers (p. 64) | IMG |
+| 5 | page of the same sentence "The characteristic property of the scale which I now propose..." | p. 316 | p. 69 (OCR) | OCR |
+| 6 | the Note on the sum 135·7 | p. 317 | p. 71 (OCR "135*7'": misreads) | OCR |
+
+The words that the OCR shows as differing are damage of the OCR ("Camot", "wonls", "thermometry scale" in the Phil. Mag. OCR for the image's "thermometric scale", "fint", "withoat"): each is checked against the image where the image is mine (the Phil. Mag. p. 316 line "interval of the thermometric scale": IMG "thermo-/metric scale").
+
+| # | place | in the reprint | in the first printings | label |
+|---|---|---|---|---|
+| G1 | p. 100, bracket before the title | "[Cambridge Philosophical Society Proceedings for June 5, 1848; and Phil. Mag., Oct. 1848.]" | none: the Phil. Mag. has no date under the paper; the Proceedings have the head "June 5, 1848." | IMG |
+| G2 | p. 100, footnote *, after "...W. T." | "[Note of Nov. 5th, 1881. A few months later through the kindness of my late colleague Prof. Lewis Gordon, I received a copy of Carnot's original work and was thus enabled to give to the Royal Society of Edinburgh my "Account of Carnot's theory" which is reprinted as Art. XLI. below. The original work has since been republished, with a biographical notice, Paris, 1878.]" | none | IMG |
+| G3 | p. 100, footnote †, after "...not yet been published." | "[Note of Nov. 5, 1881. The continuation of these researches has now been published: thus we have for the whole series, Vol. I. in 1847; Vol. II. in 1862; and Vol. III. in 1870.]" | none | IMG |
+| G4 | p. 105, footnote * on "In the first table*" (a sign added) | "* [Note of Nov. 4, 1881. This table (reduced from metres to feet) was repeated in my "Account of Carnot's Theory of the Motive power of Heat," republished as Article XLI. below, in § 38 of which it will be found.]" (IMG: "§ 38"; OCR "§ 88" is a misreading) | none | IMG |
+| G5 | p. 106, after the Note, end of the article | "[Note of Nov. 4, 1881. This paper was wholly founded on Carnot's uncorrected theory, according to which the quantity of heat taken in in the hot part of the engine, (the boiler of the steam engine for instance), was supposed to be equal to that abstracted from the cold part (the condenser of the steam engine), in a complete period of the regular action of the engine, when every varying temperature, in every part of the apparatus, has become strictly periodic. The reconciliation of Carnot's theory with what is now known to be the true nature of heat is fully discussed in Article XLVIII. below; and in §§ 24--41 of that article, are shewn in detail the consequently required corrections of the thermodynamic estimates of the present article. These corrections however do not in any way affect the absolute scale for thermometry which forms the subject of the present article. Its relation to the practically more convenient scale (agreeing with air thermometers nearly enough for most purposes, throughout the range from the lowest temperatures hitherto measured, to the highest that can exist so far as we know) which I gave subsequently, Dynamical Theory of Heat (Art. XLVIII. below), Part VI., §§ 99, 100; Trans. R. S. E., May, 1854: and Article 'Heat,' §§ 35--38, 47--67, Encyclopaedia Britannica, is shewn in the following formula: [formula] where θ and t are the reckonings of one and the same temperature, according to my first and according to my second thermodynamic absolute scale.]" | none | IMG (p. 106; "taken in in" as printed) |
+| G6 | the formula of G5 | IMG: θ = 100 (log t − log 273)/(log 373 − log 273) | none | IMG |
+| G7 | p. 103, the sentence on Carnot's proposition | "solely on the interval between the temperature of the two bodies" (singular) | "solely on the interval between the temperatures of the two bodies" (plural; Phil. Mag. p. 315, Proc. p. 69: IMG both) | IMG (reprint p. 103 crop; Phil. Mag. p. 315; Proc. p. 69) |
+| G7b | p. 103 | "the economy is perfect" ("economy") | "the oeconomy is perfect" (Phil. Mag. p. 315, IMG; Proc. p. 69, IMG) | IMG |
+| G7c | p. 100, footnote *, last words | "that the Author has become acquainted with Carnot's Theory.--W. T." and "Vol. xiv." (capitals) | "that the author has become acquainted with Carnot's theory.--W. T." and "vol. xiv." | IMG (p. 100; Phil. Mag. p. 313) |
+| G7d | p. 100, head | no line "By Prof. W. Thomson, Fellow of St. Peter's College." | the line is printed (Phil. Mag. p. 313, Proc. p. 66) | IMG |
+| G7e | other spellings | "shews" for "shows" (p. 103), "Mr Joule", "Mr William Steele", "Dr Black" without the full stop; the sign * on "first table" | with the full stop; no sign | OCR (word diff `diff_reprint.py`: 73 differing runs, of which these, the added notes and OCR damage are all; no number, no formula, no other word differs) |
+| G8 | p. 106 | "79 x 135·7" (IMG; the OCR reads "73") | "79 x 135·7" | IMG |
+| G9 | pp. 103 to 105 | the text of the paper is the same as the first printings in all the OCR (word diff not run on the reprint; the page by page text read in OCR: pp. 100 to 106) | | OCR |
+
+(Reading note: in G5 the 1881 "t" is the reading of the second thermodynamic scale (chapter 18's), "θ" of the first; the formula has θ tending to minus infinity as t tends to 0 (agent's limit, `sum1357_check.py`); at t = 273 θ = 0 and at t = 373 θ = 100.)
+
+In G5: "These corrections however do not in any way affect the absolute scale for thermometry which forms the subject of the present article. Its relation to the practically more convenient scale ... which I gave subsequently, Dynamical Theory of Heat ..., Part VI., §§ 99, 100; Trans. R. S. E., May, 1854 ... is shewn in the following formula ...". Thomson writes "my first and ... my second thermodynamic absolute scale" (type R, 1881). He says that the two scales are related by the formula and that the second is "practically more convenient"; he does not say "replaced". **Chapter 18: see there; no value of the scale of 1854 is written here.**
+
+(A page of the reprint that names the scale of 1848 elsewhere: `mathematicalphys01kelv` OCR p. 393, under the running head "OF FLUIDS IN MOTION. PART II." (Art. XLIX), § 4 "On an absolute Thermometric Scale founded on the Mechanical Action of Heat": "In a communication to the Cambridge Philosophical Society* of June, 1848, [Art. xxxix. above] it was pointed out that any sy..." (OCR only; the footnote of that page cites the paper as "On an Absolute Thermometric Scale ... calculated from Regnault's Observations on Steam," Proceedings Camb. Phil. Soc.). It is a text of chapter 18: date and title only.)
+
+- Images seen of the reprint: pp. 100, 103 (crop of the middle), 105 (bottom crop), 106. Pages 101, 102 and 104 are read in OCR only (leaves 123, 124, 126 downloaded, not viewed). The word diff of the OCR of the reprint against the OCR of the Phil. Mag. (`diff_reprint.py`: 2,587 and 3,001 words, 73 differing runs, PASS) shows that all differences are: hyphenation of the reprint's line ends, spellings (G7e), the four notes of 1881 (G2 to G6), the added head line (G7d) and OCR damage. **No number, no formula and no sentence of the paper differs in the reprint.**
+- The reprint is type R for its notes (Nov. 1881, 33 years after) and type D for the text of 1848 (reset, same words).
+- The notes G2 and G5 are the only places that give Thomson's own later words on the paper. Both are in 3.2.
+
+## Scale: other documents, the data cited, the chain of R1, inputs, episodes, not found, the Note's numbers, words, priority, doubts (scale report 4 to 7, 9 to 15)
+
+(a) The Account of 1849 (task `account`): the first table is repeated "in § 38" (G4, IMG). `ch16-account.md` is not on disk at the time of this report (the folder `ch16` holds the briefs and `ch16-scale.md` only). **The Account's sentence on the paper: not copied; see `ch16-account.md`.**
+
+(b) Thomson 1851, art. XV: reuse of `EVIDENCE.md` line 7135: "The absolute temperature does not appear in art. XV or art. XVI." Not reopened. The 1851 paper stays outside this report.
+
+(c) One search for a notice or review of the paper in 1848 to 1850 (web search, query: "Absolute Thermometric Scale" Thomson 1848 Carnot's theory Regnault review notice 1849 report progress physics). **Result: not found.** The search gave modern pages (a Pitt course copy of the reprint, MacTutor, Wikipedia) and no review of 1848 to 1850. One search is the limit set by the task. I did not open an annual report (Berichte, Jahrbuch) or a review journal.
+
+| item cited | as printed (IMG) | where in the chapter | what I did |
+|---|---|---|---|
+| Regnault, memoirs of the Institut | "Mémoires de l'Institut, of which it constitutes the twenty-first volume (1847)" (p. 313, fn. †); "Relation des Expériences, &c., Fourth Memoir, First Part" (p. 314); "Etudes Hygrométriques in the Annales de Chimie" (p. 317) | `ch14-steam.md` (memoirs 8, 9, 10 of tome 1, Mém. Acad. t. XXI, 1847: pressures to 230 degrees, total heat 606,5 + 0,305 T); `ch14-air.md` (memoir 4, thermometers, from about p. 163) | citation only. No page is printed in the paper for any of the three. I did not reopen Regnault. |
+| Clapeyron 1834 | "Journal de l'Ecole Polytechnique, vol. xiv. 1834" and "the first volume of Taylor's Scientific Memoirs" (p. 313, fn. *) | `ch13-clapeyron.md`: 1/C = 1,41 at 0 degrees (p. 181 of the memoir; recomputes to 1,3968 with the printed inputs); the table of four vapours on p. 183; water 1/C 1,115 (pp. 183, 184) and 1,106 (p. 185) | citation only |
+| Carnot 1824 | "Réflexions sur la Puissance Motrice du Feu, by M. S. Carnot" (p. 313, fn. *) | chapter 13 reports | citation only; Thomson had not seen the book (fn. *) |
+
+Two rows of the Note cannot be recomputed from the print: (1) the sum 135·7 of the first hundred entries of the first table, because the table is not printed; (2) the second table (the scale of 1848 against the air-thermometer, 0 to 230 degrees), because the table and the formula are not printed. What is missing: the 230 entries, the latent heat of "a given volume" and the density of saturated vapour that Thomson estimated by the gas laws. The agent's test (`sum1357_check.py`, PASS) with Regnault's pressures (chapter 14), L = 606,5 + 0,305 t - t and the gas laws gives 132,95 for the sum (variant with 1693,5 for the steam volume at 100 degrees: 132,58), against 135,7 printed: -2,0 per cent and -2,3 per cent. The cause is not decided: the unit of heat, the steam density and the function of the latent heat are not printed.
+
+For comparison, Clapeyron's 1/C = 1,41 at 0 degrees is a value at one point, in the same units (kilogramme-metres per unit of heat per degree; Clapeyron's p. 182 defines the unit). The mean over 0 to 100 degrees printed here is 1,357 (135,7 / 100). The agent's test gives 1,5125 at 0,5 degree and 1,1707 at 99,5 degrees. I do not claim that the three numbers agree or disagree: their inputs differ and the paper's own are not printed.
+
+| step | what the print gives | page | gap |
+|---|---|---|---|
+| 1 | The air-thermometer scale is arbitrary: it refers "to a specific body" | Phil. Mag. p. 314 (IMG) | none |
+| 2 | The question: "Is there any principle on which an absolute thermometric scale can be founded?" Answer: Carnot's theory | p. 314 to 315 | none |
+| 3 | Carnot's proposition: the effect of a transmission of heat depends only on the interval of temperature, not on the substance | p. 315 | the proof is not given ("for a full account ... the reader is referred") |
+| 4 | Premise: heat is transmitted, not converted ("probably impossible, certainly undiscovered"); Joule named as a contrary opinion | p. 315 and fn. * | no experiment of Joule cited |
+| 5 | The "value of a degree" of the air-thermometer, from Clapeyron's data "confessedly very imperfect", changes with the part of the scale | p. 316 | no number printed |
+| 6 | **The definition**: a unit of heat from T to T-1 gives the same effect "whatever be the number T" | p. 316 | no formula |
+| 7 | The comparison needs "an expression, obtained by Carnot" with the latent heat of a given volume and the pressure of saturated vapour | p. 316 | the expression is not written |
+| 8 | Regnault gives pressures and latent heats of a given weight, 0 to 230 degrees; the density of saturated vapour is estimated by the gas laws | pp. 316 to 317 | density unmeasured above 100 degrees ("may be very erroneous ... 230") |
+| 9 | Steele calculates two tables and a diagram, laid before the Society | p. 317 | the tables are not printed |
+| 10 | The Note: 135·7; 79 x 135·7 = 10,700 nearly; 35,100 foot-pounds; rather less than a pound of ice per minute | p. 317 | the sum is not recomputable (section 5) |
+| 11 | Footnote: -273 degrees is not reached at any finite temperature ("infinite cold") | p. 316, fn. * | no formula |
+
+- Lives (`ch16-lives.md`): Thompson's statement "end of 1848" for Thomson's first sight of Carnot's book. Not read here (the task forbids). The 1881 note G2 says "a few months later", from a date of June to Oct. 1848: consistent. The print of 1848 says only "never met with" (fn. *).
+- Account (`ch16-account.md`): not on disk (section 4a).
+- Chapter 14 (Regnault) and chapter 13 (Clapeyron): the data and values in section 5, reused by reference.
+- Chapter 15 (`ch15-joule.md`): Joule 1843 on the friction of fluids and the magneto-electric machine. The footnote of p. 315 names these two things without a title or a year.
+- `EVIDENCE.md` line 7135: Thomson 1851 art. XV (section 4b).
+
+1. **"A degree with the same value everywhere" (5 June 1848 to Oct. 1848).** Thomson reads or sends a paper at the Society's meeting; the print gives the definition, no formula and no table. Use: L-S16-1, 2, 4, 11. Caution: no reader is named.
+2. **The pound of ice and the one-horse engine.** The Note on p. 317: 135·7, 10,700, 35,100 foot-pounds, rather less than a pound of ice per minute. Use: L-S16-8, section 5 (the test of 135,7 gives -2 per cent).
+3. **A scale built on a book not yet seen.** Thomson writes on Carnot through Clapeyron only; Gordon's copy comes "a few months later" (R, 1881). Use: L-S16-3, 9. Caution: the date of the copy rests on the note of 1881 and on Thompson (lives).
+
+- The day of the Phil. Mag. issue; the year of printing of the Proceedings volume (the title leaf shows "Vol. I. 1843--63. Cambridge." and no year).
+- Who read or communicated the paper; who laid Steele's tables before the Society.
+- The tables and the diagram of Steele (no printing found; the first table is in the Account, § 38).
+- A review or notice of the paper, 1848 to 1850 (one web search).
+- A document of 1848 for the Gordon copy; Regnault's page numbers as cited by Thomson (none printed).
+- Reprint pp. 101, 102, 104 on image.
+
+| quantity | printed | recomputed | difference | script |
+|---|---|---|---|---|
+| 79 x 135·7 | 10,700 nearly | 10,720,3 | +20,3 (+0,19 per cent of 10,700) | `sum1357_check.py` |
+| 10,700 m-lb in foot-pounds | 35,100 | 35,104,6 (factor 3,2808, agent's) | +4,6 | same |
+| 33,000 / 35,100 | "rather less than a pound" | 0,940 | none | same |
+| 35,100 / 33,000 | "a little more than" one horse-power minute | 1,064 | none | same |
+| sum of the first hundred entries | 135·7 | 132,95 (variant 132,58): a test with Regnault's data, not a recomputation | -2,0 per cent (-2,3 per cent) | same |
+| -100 / .366 | -273 | -273,22 | +0,22 | same |
+
+Counted in the OCR of the five pages (`words.py`, PASS): "energy" 0, "entropy" 0, "first law" 0, "thermodynamic" 0, "efficiency" 0, "kelvin" 0, "conserv-" 0, "permanen-" 0, "dynamical" 0. "Joule" 1 (Mr. Joule, p. 315). The print's words: "absolute" (9; "absolute scale", "absolute thermometric scale", "absolute differences", "absolute amount"), "mechanical effect" (9), "unit of heat" (7), "motive power" (3), "transmission" (3), "caloric" (2), "labouring force" (2), "oeconomy" (2, in OCR "ceconomy"), "work" (11; the senses are not sorted here; the Note has "amount of work"), "infinite cold" (1), "the value of a degree". This chapter uses "absolute" only as the print's word.
+
+- **A scale defined by equal value of every degree, from the mechanical effect of a unit of heat:** first in what I read (Phil. Mag. 33, p. 316); I read no earlier source for it and I did not search for one. Not a claim of priority in general.
+- **The footnote that the zero of the air-thermometer is not reached at "infinite cold":** first in what I read as a statement of the finite number of degrees (-273). It is a statement about the air-thermometer, not a formula.
+- **Joule named in print by Thomson:** in what I read of Thomson, p. 315 (footnote) of this paper is the place; Thomson's earlier texts were not searched here.
+- **Table and formula of the scale:** not printed in 1848; the formula is first in what I read in the note of Nov. 1881 (reprint p. 106), and relates the scales of 1848 and 1854.
+
+1. Phil. Mag. date: from the head of the Proceedings only. 2. The test of 135,7 differs by 2 per cent; the cause is not found. 3. The Proceedings' part number and year are not printed. 4. Reprint pp. 101, 102 and 104 were not viewed. 5. The count of words (section 13) is on OCR, not on the images.
+
+## Account: summary and head (account report, summary and 1)
+
+Source 1 (first printing, pp. 541 to 574), source 2 (reprint of 1882) and source 3 (Proceedings RSE vol. 2) are read on page images (sections 2 to 4).
+- Table I (231 rows, 4·960 to 3·134, monotone) and Table II (cumulative sum) are in CSV. Table II has three misprints (rows 123, 133, 146), repeated in the reprint. No digit of the two tables differs between first printing and reprint.
+- The five values of chapter 17 follow from Table I (difference 0·000 to 0·002). Clausius's four C "nach Thomson" equal 3·2808/μ for the four μ values of the table of §43 (p. 565), within 0·0008; they are not rows of Table I.
+- μ = (1−σ)(dp/dt)/k follows by SymPy. The first printing misprints the cubic term of λ (0·000000; reprint 0·0000003); 24 recomputed rows agree within 0·0048. The first printing gives no source for the density of steam.
+- Fowey Consols: 253/440 = 57½ per cent follows from the printed numbers; 440 = II(140) − II(30) = 439·923. The data come from Gordon (no report named). The Proceedings of 30 Apr. 1849 print 64½ per cent (283/439).
+- 2 Jan. 1849 is a Tuesday; the Proceedings print "Tuesday". The Appendix was read on Monday 30 Apr. 1849.
+- Flags: §43 air entry (4·377; ·383); §51 row 160° (1489·2 against 1487·0); Tables A and B (111·3, 8·6, 130·7/130·8, 614 against 612·58, "131 to 30"); Table III coefficient below the formula for t ≥ 100 (unresolved); the Proceedings abstract prints μ values 1·0 to 3·2 per cent above Table I (cause not found).
+- The first printing does not name James Thomson's paper; the reprint adds ten notes of 1851 and 1881.
+
+- Item `transactionsofro16roy` (archive.org): title "Transactions of the Royal Society of Edinburgh", volume "Volume 16", date 1849, contributor Natural History Museum Library, London, 702 images. **`licenseurl` none, `rights` none, `possible-copyright-status` none** (metadata API, tested 2026-12-13). Work of 1849: public domain by age; not a `jstor-*` item; image source allowed.
+- Leaf rule: **leaf = page + 42** (p. 541 = leaf 583, printed number on the image; p. 540 = 582, 542 = 584, 543 = 585, 560 = 602, 574 = 616 by `page_numbers.json`; images tested at p. 541, 542, 543).
+- p. 541 (IMG) head word for word: "XXXVI.--*An Account of* CARNOT'S *Theory of the Motive Power of Heat;** *with Numerical Results deduced from* REGNAULT'S *Experiments on Steam.*† By WILLIAM THOMSON, Professor of Natural Philosophy in the University of Glasgow." Then "(Read January 2, 1849.)" Foot of p. 541: "VOL. XVI. PART V." and signature "7 A". The running head of the following pages: "PROFESSOR WILLIAM THOMSON'S ACCOUNT OF" (left pages) and "CARNOT'S THEORY OF THE MOTIVE POWER OF HEAT." (right pages).
+- **Weekday: 2 Jan. 1849 is a Tuesday** (script `dates.py`: PASS; the Proceedings also print "Tuesday").
+- Footnote * (p. 541, IMG): "Published in 1824, in a work entitled, "Réflexions sur la Puissance Motrice du Feu, et sur les Machines Propres à Développer cette Puissance. Par S. CARNOT." An account of CARNOT'S Theory is also published in the *Journal d'Ecole Polytechnique*, vol. xiv., 1834, in a paper by Mons. CLAPEYRON."
+- Footnote † (p. 541, IMG): "An account of the first part of a series of researches undertaken by Mons. REGNAULT, by order of the late French Government, for ascertaining the various physical data of importance in the theory of the steam-engine, has been recently published (under the title, "Relation des Expériences," &c.) in the *Mémoires de l'Institut*, of which it constitutes the twenty-first volume (1847). The second part of these researches has not yet been published."
+- No "communicated by" line. Note: the OCR prints the article number as "XXXVII" at one place (line 51590) and "XXXVI" in the contents (line 453); the image prints XXXVI.
+
+## Account: the reprint of 1882 with every note of 1881, 1882 and 1851, and the Proceedings (account report 3 and 4)
+
+- **Item** `mathematicalphys01kelv` (archive.org metadata API, tested 2026-12-13): "Mathematical and physical papers", 1882, Cambridge: At the University Press, 634 images; files include `_djvu.txt`, `.pdf`, `_jp2.zip`; **`licenseurl` none; `possible-copyright-status` none.** The item `mathematicaland04kelvgoog` (title "Mathematical and physical papers, collected from different scientific periodicals from May, 1841, to the present time", 1882) exists; not opened (not needed). Leaf rule by `page_numbers.json`: **leaf = page + 22** (p. 113 = leaf 135, p. 137 = leaf 159, p. 139 = leaf 161, p. 141 = leaf 163); tested on the images of leaves 158 (p. 136), 159 (p. 137) and 162 (p. 140, printed number "140").
+- **Where the Account stands.** Art. XLI, pp. 113 to 155 (head on p. 113 IMG not read at zoom; OCR: line 8388 to 13015 of the OCR file); James Thomson's paper is appended on pp. 156 to 164 by permission ("[Appended to the preceding (Art. XLI.), by permission of my brother Professor James Thomson. February 10, 1881.]", OCR). The paragraph numbers of the reprint are those of the first printing (§12 footnote, §13, §14, §29, §30, §36, §43, §51, §57 tested).
+- **Head (OCR, p. 113):** "[From Transactions of the Edinburgh Royal Society, xvi. 1849; Annal. de Chimie, xxxv. 1852.]" Title "XLI. An Account of Carnot's Theory of the Motive Power of Heat*; with Numerical Results deduced from Regnault's Experiments on Steam *†" and "(Read January 2, 1849.)" (**the reprint repeats the date line of the first printing and adds the reference to the French translation in the Annales de Chimie, 1852**).
+- **Every note that Thomson added in 1881 or 1882 or 1851 (type R; text OCR; page from the OCR page heads; images not read unless marked IMG):**
+  1. p. 113, footnote on Carnot's book: "[Note of Nov. 5, 1881. The original work has now been republished, with a biographical notice, Paris, 1878.]"
+  2. p. 113, footnote on Regnault: "[Note of Nov. 5, 1881. The continuation of these researches has now been published; thus we have for the whole series, Vol. i. in 1847; Vol. ii. in 1862; and Vol. iii. in 1870.]"
+  3. p. 119, §12 footnote, end: "[Note of Sep. 1881. The Theory of the Dissipation of Energy (Article lviii., below) completely answers this question and removes the difficulty.]" (the question: what becomes of the mechanical effect lost when heat is conducted through a solid; the first printing's text of the footnote is kept, including the sentence about Joule's paper of May 1845: "a view which is strongly urged by Mr Joule (at the conclusion of his paper "On the Changes of Temperature produced by the Rarefaction and Condensation of Air." Phil. Mag., May 1845, Vol. xxvi.)").
+  4. p. 120, §14 footnote: the first printing's "A case minutely examined in another paper, to be laid before the Society at the present meeting." is followed by the title "Theoretical considerations on the Effect of Pressure in lowering the Freezing Point of Water," by Prof. James Thomson, and "[Appended at the end of the present Article by his permission Nov. 5, 1881.]" (**the first printing names neither the author nor the title**).
+  5. pp. 122 and 123, §15, operation (3) and (4): "[Note of Nov. 5, 1881. The specification of this operation, with a view to the return to the primitive condition, intended as the conclusion to the four operations, is the only item in which Carnot's temporary and provisional assumption of the materiality of heat has effect. To exclude this hypothesis, Prof. James Thomson gave (see p. 161) the following corrected specification for the third operation: Let the piston be pushed down, till it reaches a position E4F4 [OCR "EaF"], determined so as to fulfil the condition, that at the end of the fourth operation, the primitive temperature S shall be reached:]" and a footnote "[Note of Nov. 5, 1881. Maxwell has simplified the correction by beginning the cycle with Carnot's second operation, and completing it through his third, fourth, and first operations ...]" and "[Note of Nov. 5, 1881. With Prof. James Thomson's correction of operation (3), the words in virtue of "Carnot's Fundamental Axiom" must be replaced by "the condition fulfilled by operation (3)," in the description of the results of operation (4).]" (**the reprint states that the cycle of the first printing, §15 operation (3) and (4), used the conservation of heat; the first printing says "in virtue of Carnot's fundamental axiom" (p. 547, part 2 of this report)**).
+  6. pp. 127 to 128, §22, air-engine operation (3): "[Note of Nov. 5, 1881. To eliminate the assumption of the materiality of heat, make Professor James Thomson's correction here also; as above in § 15; or take Maxwell's re-arrangement of the cycle described in the foot-note to § 15.]"
+  7. p. 129, §27 (the differential): "[Note of Nov. 5, 1881. In the corrected theory it is (M − Jp)dv + N dt, that is a complete differential, not M dv + N dt. See Dynamical Theory of Heat (Art. xlviii., below), § 20.]"
+  8. p. 136, §36, footnote to the constant ·036869 (**undated; not in square brackets in the OCR; IMG at zoom on leaf 158**): "It appears that the vol. of 1 kilog. must be 1·69076 according to the data here assumed. The density of saturated steam at 100° is taken as 1/1693·5 of that of water at its maximum. Rankine takes it as 1/1696." (**not in the first printing (IMG p. 558: formula without the asterisk); the date of this note is not printed; Rankine's value must come from a paper of 1850 or later**). Test: ·036869 lb per cubic foot = ·59058 kg per cubic metre, so 1 kg occupies 1·6932 cubic metres, not 1·69076 (agent's conversion, 1 ft³ = ·0283168 m³, 1 lb = ·45359 kg); 62·43 lb/ft³ divided by 1693·5 = ·036866. **The note's 1·69076 differs from 1·6932 by 0·14 per cent; the unit is not printed in the note ("1 kilog."): the number is a volume in cubic metres or a ratio.**
+  9. p. 148, §51, after "1369 and 1379 as the result*": "[Note added Mar. 14, 1851; 772 is now the most probable, 1390 foot-pounds for 1° Cent.]" (772 × 1·8 = 1389·6).
+  10. p. 155, Table A: "[Note added March 15, 1851. Total work for thermal unit, 1390 (Joule), 377·1 corrected by the dynamical theory, March 15, 1851, 377·1 = ·2713 × 1390; 253 = ·1820 × 1390.]" (OCR; check: 377·1/1390 = ·27129; 253/1390 = ·18201: follow.) (**the "377" of Thomson 1851 §40 is thus placed by Thomson himself beside the "440" of the first printing; the sentence "253 = ·1820 × 1390" gives the Fowey Consols duty of the Account as 18·2 per cent of Joule's equivalent**).
+- **Changes without a note (type R, first printing against reprint):**
+  - **§36, the formula of λ: the reprint prints "0·0000003 t³" (IMG, p. 137); the first printing prints "0·000000 t³" (IMG, p. 558).** The change is not announced; it is the value that the recomputation of Table I requires (`recompute_mu.py`, section 5).
+  - §38, the rule of Table II: the reprint (OCR, p. 138): "we have merely to subtract the value of M, for the number T, from the value for the number S, given in Table II."; the first printing (IMG p. 559): "for the number T + 1". **The correction agrees with the arithmetic of the table (`sympy_checks.py` item 2); the rule of §37 ("T+1, T+2, ... S−2, S−1", IMG p. 137) is not changed and still lacks the term S.**
+  - §57, "practica cases" (first printing, IMG p. 571) is printed "practical cases" in the reprint (OCR).
+  - The reprint breaks the pages differently (Table II alone on p. 140; Table I on p. 139).
+- **Table I and Table II (the test of rule G).** Table I: the reprint (OCR, 228 values read) has no value that is not in the first printing; the three values the OCR lost are 3·134, 3·155 and 4·331: **no changed digit in Table I** (`compare_reprint.py`). Table II (OCR, 224 values read; IMG p. 140 for the rows below): **the three misprints of the first printing are repeated in the reprint: row 123 prints 521·174, row 133 prints 558·051, row 146 prints 604·099 (IMG, leaf 162)**; the true sums are 521·774, 558·011 and 604·149. The reprint's row 153 shows a damaged first digit "62S·578" (IMG; first printing 628·578; the OCR reads 623·578: an OCR error). First, middle and last rows (IMG, leaf 162): 1° 4·960; 94° 412·545; 186° 740·310; 231 885·004: the same as the first printing (`table2.csv`: 1: 4·960; 94: 412·545; 231: 885·004; row 186: 740·310). **Chapter 17's Table II values (from the OCR of the reprint) are the values of the first printing: the open question "first printing against reprint" has the answer: no difference in the digits of the two tables, and the same three misprints in Table II.**
+- **§43 and sec. v in the reprint (OCR; digits compared):** the table of §43 has the same rows (Carnot 4·377; 4·960; ·383; ether (Clapeyron) 4·478, 4·510, ·032; alcohol 3·963, 4·030, ·071; water 3·658, 3·837, ·179; turpentine 3·530, 3·449, −·081) and the same footnote (4·035 and 3·648). **The air entry 4·377 and the difference ·383 are repeated: no correction of the probable misprint (4·577).** Sec. v: 125,089,000 and 94 lbs, 156,556, 508, 618, 253, 583·0, 143, 440, 57½ per cent, 198·3, 45, 36·1, 130·7 (OCR "1307"), 29·7, 371, 43·2 and the footnote "from 131 to 30" are the same; Table A has the same numbers (585,106; 68,836; 111·3; 25·3; 165,000; 23,571; 38·1; 8·6; 495,000; 70,710; 114·4; 26); **the reprint adds the two notes of March 1851 (items 9 and 10 above).**
+- **Test "Col. III." misprint of `chapter17.md` line 3201:** that misprint is in Thomson's art. XV of 1851 (a different article); it is **not applicable** to Art. XLI; not tested.
+
+- **Items** (metadata API, 2026-12-13): `per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-socie_1848-1849_2_33` ("Proceedings of the Royal Society of Edinburgh 1848-1849: Vol 2 Iss 33"; PDF of 32 leaves; sittings from 4 Dec. 1848 to 5 Feb. 1849 by the OCR) and `per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-society-of_1849_2_34` ("1849: Vol 2 Iss 34"; 26 leaves; sittings from 5 Feb. 1849 to 30 Apr. 1849 and later). **`licenseurl` none for both; no `rights` field.** Images read from the PDF at 110 to 130 dpi (leaf 10 = p. 198, leaf 11 = p. 199, leaf 15 = p. 203; leaf 24 = p. 244 of vol. 2). OCR files: `9_2_33.txt`, `9_2_34.txt` in the scratch folder.
+- **The sitting of the reading (IMG, p. 198):** "**Tuesday, January 2, 1849. Dr CHRISTISON in the Chair.** The following Communications were read:— 1. An Account of Carnot's Theory of the Motive Power of Heat,* with Numerical Results deduced from Regnault's Experiments on Steam.† By Professor William Thomson, of Glasgow." **The Proceedings themselves print "Tuesday": the reading on 2 Jan. 1849 is on a Tuesday (`dates.py`); every other sitting of the session in the OCR is a Monday (4 Dec. 1848, 18 Dec. 1848, 15 Jan. 1849, 5 Feb., 19 Feb., 5 Mar., 19 Mar., 2 Apr., 16 Apr., 30 Apr. 1849: all Mondays by `dates.py`).** The reason for the Tuesday is not given in the Proceedings (the agent notes that Monday 1 January 1849 was New Year's Day; not tested in a source).
+- **Item 2 of the same sitting (OCR, p. 204):** "2. Theoretical Considerations on the Effect of Pressure in Lowering the Freezing-Point of Water. By James Thomson, Esq., jun., Glasgow. Communicated by Professor W. Thomson." (**James Thomson's paper was read at the same sitting, as the footnote of §14 says**). The Proceedings print an abstract of the Account of pp. 198 to 204 (the number of pages is by OCR page heads); the abstract is written in the first person for the footnotes ("I cannot omit ...") and in the third person in the text.
+- **The abstract differs from the print in these places (IMG unless marked OCR):**
+  1. **p. 199, footnote * (IMG): "I cannot omit this opportunity of correcting an expression which I made use of in a note published in the Philosophical Magazine (vol. xxxiii., p. 315), in alluding to the generation of heat by such operations, which I inadvertently asserted to have been proved by "known experiments, adduced by Mr Joule.""** Then: "It is true that the evolution of heat in a fixed conductor ... has long been known ...; but it was pointed out by Mr Joule that we cannot infer, from any previously published experimental researches, the actual generation of heat when the current originates in electro-magnetic induction ...". **The first printing's footnote (IMG p. 543, OCR line 51738 of `t16.txt`) begins at "The evolution of heat in a fixed conductor ..." and does not contain the sentence of correction; the reprint does not contain it either (OCR search "inadvert", "opportunity of correcting": no match in either).** The correction concerns the note of Thomson's paper "On an Absolute Thermometric Scale" (Phil. Mag. vol. xxxiii, p. 315; the task `scale` reports the same sentence: see ch16-scale.md): the sentence that Joule's "known experiments" proved the generation of heat is withdrawn in the abstract of 2 Jan. 1849 and not in the Transactions.
+  2. **p. 200 (OCR):** "On this understanding the author of the present paper refers to Carnot's fundamental principle, as if its truth were thoroughly established." (first printing: "On this understanding, and to avoid a repetition of doubts, I shall refer to CARNOT'S fundamental principle, in all that follows, as if its truth were thoroughly established.")
+  3. **p. 203 (IMG): the abstract prints a table of "Mean values of μ for Cent. degrees of the Air-thermometer", 13 rows: No. on the scale 1: 5·12; 20: 4·85; 40: 4·57; 60: 4·31; 80: 4·09; 100: 3·90; 120: 3·73; 140: 3·60; 160: 3·48; 180: 3·37; 200: 3·30; 220: 3·23; 230: 3·19; and "Sums of values of μ for intervals of 20°": 1 to 20: 99·8; 21 to 40: 94·2; 41 to 60: 88·8; 61 to 80: 83·9; 81 to 100: 79·7; 101 to 120: 76·2; 121 to 140: 73·3; 141 to 160: 70·7; 161 to 180: 68·5; 181 to 200: 66·7; 201 to 220: 65·2.** These numbers are **1·0 to 3·2 per cent above Table I of the print** (row 1: 5·12 against 4·960, ratio 1·032; row 100: 3·90 against 3·837; row 230: 3·19 against 3·137; `proc_compare.py`), and the sums are 0·85 to 3·14 above the differences of Table II (rows 1 to 20: 99·8 against 96·66). **The abstract therefore prints an earlier calculation than the Tables of the Transactions; the cause is not stated in the abstract (the neglect of σ explains 0·06 per cent only; the missing cubic term of λ gives the wrong sign at high temperature: `recompute_mu.py`).** The text of p. 203 adds (IMG): "the factor σ, in the expression for μ, which for all temperatures between 0° and 100° is less than 1/1700, is neglected" (the print: "less than 1/1700", footnote † p. 557: the same figure, but the print calls it a factor that "we might neglect altogether" and keeps (1−σ) in the formula of §36 and §34).
+  4. **p. 204 (OCR): the example "boiler at 120°, condenser at 40°: 328·6 foot-pounds" (sum of the 20-sums from 41 to 120); Table II of the print gives II(120) − II(40) = 322·55.**
+- **The Appendix in the Proceedings: "4. Notes to a Paper on the Motive Power of Heat. By Professor William Thomson." at the sitting of Monday 30 April 1849 (Bishop Terrot, V.P., in the Chair; IMG p. 244, pdf leaf 24 of Iss 34; OCR pp. 241 to 244).** The notes are numbered (1.) to (5.): (1.) values of μ from observations on the vapours of various liquids (sec. I of the Appendix); (2.) the heat developed by the compression of air (sec. II); (3.) the specific heats of gases (sec. III); (4.) comparison of the relative advantages of the air-engine and steam-engine (sec. IV); (5.) the economy of actual steam-engines (sec. V). **These are the five sections of the Appendix as printed in the Transactions ("Read April 30, 1849", p. 564): the date of the Appendix is that of this sitting, and "sec. v" of Thomson 1851 = note (5.) = §56 to §58 (pp. 570 to 574).**
+  - **(1.) of the Proceedings (OCR): "Carnot gives values of μ for the temperatures of the boiling of sulphuric ether, alcohol, water, and essence of turpentine, derived from various observations upon those liquids."** The Proceedings' table has 4·48 / 4·51 / ·03 (ether, 35·5); 3·96 / 4·03 / ·07 (alcohol, 78·8); 3·66 / 3·84 / ·18 (water, 100); the turpentine row is lost in the OCR. **The Transactions print ascribes the same numbers (4·478, 3·963, 3·658, 3·530) to Clapeyron's table, and prints Carnot's numbers only for air (4·377) and in a footnote (4·035, 3·648).** The difference of attribution is between the Proceedings of 30 Apr. 1849 and the Transactions print.
+  - **Table A of the Proceedings (IMG, p. 244) differs from Table A of the Transactions (IMG, p. 573) in every row:** Fowey Consols 1,488,000 | 175,000 | 283 | 64½; Taylor 1,167,000 | 137,300 | 222 | 50½; French * * * * | 98,427 | 159 | 36; English 565,700 | 66,550 | 108 | 24½; Cornish average 631,000 | 74,240 | 120 | 27⅓; Common 165,000 | 19,410 | 31·4 | 7⅙; Improved 495,000 | 58,240 | 94·3 | 21½. The theoretical duty is "439 foot-pounds" (OCR, p. 243; the print: 440). **Reading: the Proceedings' per-pound-of-coal figures are the engine's duty per bushel divided by 84 (125,089,000/84 = 1,489,155; 98,000,000/84 = 1,166,667; 53,000,000/84 = 630,952), and the second column is divided by 8½ in all cases, including (4.), (6.) and (7.) (565,700/8½ = 66,553; 165,000/8½ = 19,412; 495,000/8½ = 58,235); the print divides by 94 and by 7 for (4.), (6.), (7.), and gives 55,000,000 for the Cornish average (53,000,000 in the Proceedings by this reading).** (`proc_compare.py`; the divisors are the agent's reading of the numbers, not printed words.) **The percentage for the Fowey Consols engine is 64½ in the Proceedings (283/439) and 57½ in the print (253/440): D16.2 holds for the print only.** The "pressure 3½ atmospheres; 37 lbs. on the square inch of the safety-valve" of the Proceedings footnote has no counterpart in the print's footnote † (the print: 3½ atmospheres, 2½ to 5 atmospheres in Cornish engines).
+- **The weekday test:** "read 2 Jan. 1849" is a Tuesday and the Proceedings print "Tuesday, January 2, 1849" (IMG): the date of the print is confirmed by an independent source. The Appendix reading on 30 April 1849 is a Monday.
+
+## Account: the tables, Table I against three sources, the measurement model, the chains of D16.1 and D16.2 (account report 5 to 8)
+
+- **Files** (script folder `ROOT/code/ch16/step6-checks/account/`): `table1.csv` (columns n, t_mid, mu; 231 rows; first row `1,0.5,4.960`, last row `231,230.5,3.134`) and `table2.csv` (columns n, value; 231 rows; first `1,4.960`, last `231,885.004`). Source: first printing pp. 560 and 561 (IMG, zoom 2 to 3, crops of about 25 rows; every row typed from the image; the OCR of `t16.txt` used only as a second reading).
+- **Heads (IMG, word for word):** Table I "Mean Values of μ for the successive Degrees of the Air-Thermometer from 0° to 230°." Table II "Mechanical Effect in Foot-Pounds due to a Thermic Unit Centigrade, passing from a body, at any Temperature less than 230° to a body at 0°." (columns "Superior Limit of Temperature." and "Mechanical Effect." ). **The row labels of both tables run 1° to 231; the heads say "0° to 230°" and "less than 230°": 231 rows cover the degrees 0 to 231.** Table I footnote (p. 560): the numbers "may also be regarded as the actual values of μ for t = ½, 1½, 2½, ..." so row n is the value at t = n − ½. Unit of μ: not printed in the head; foot-pounds for one thermic unit (1 pound of water, 1° cent.) falling one degree (§34, head of Table II). Three decimals in both tables.
+- **Checks (`check_tables.py`, PASS; FLAG for each difference):**
+  - (i) row count: Table I 231, Table II 231.
+  - (ii) monotony: Table I falls in every row (no break in 230 steps); first differences 0.003 to 0.014.
+  - (iii) Table II(n) against the cumulative sum of Table I (exact fractions on the printed digits): 228 rows differ by at most 0.001 (rounding of the three-decimal digits); **3 rows differ by more: row 123 prints 521·174 (sum 521·774, difference −0·6), row 133 prints 558·051 (sum 558·011, +0·04), row 146 prints 604·099 (sum 604·149, −0·05).** The images were looked at again at zoom for these three rows: the print has the digits above (IMG): three misprints of the first printing. The increments of Table II at rows 123, 124, 133, 134, 146, 147 differ from Table I for the same reason. The reprint repeats the three values (section 3).
+  - (iv) the five values of μ of chapter 17: see section 6.
+  - (v) the four numbers of Clausius: see section 6.
+- **Rule for the use of Table II (the sections 37 and 38 of the print):** effect of a thermic unit from S° to T° = II(S) − II(T) (II = Table II). The first printing's rule of §37 (IMG p. 559) sums rows "T+1, T+2, ... S−2, S−1", and the rule of §38 prints "II(S) − II(T+1)"; each is one row off (`sympy_checks.py` item 2: rows 31 to 140 sum to 439·923 = II(140) − II(30); the printed rule of §37 gives 436·374, the printed rule of §38 gives 435·351). The reprint corrects §38 (section 3).
+
+Row n of Table I is the mean of μ over the degree n−1 to n (value at t = n − ½). "Mean" below is the mean of the rows t and t+1 (value at t); for t = 0 the value is the extrapolation 1·5 × row 1 − 0·5 × row 2. Script: `chapter17_check.py` (PASS) and `check_text.py` sections A and B.
+
+| Source | t (°C) | Value in the source | Table I (first printing) | Difference | Note |
+|---|---|---|---|---|---|
+| Chapter 17, from Thomson 1851 art. XV, column "−h" | 0 | 4·969 | 4·967 (mean) | −0·002 | rows 1 and 2 give 4·960 and 4·946 |
+| same | 50 | 4·338 | 4·337 | −0·001 | |
+| same | 100 | 3·832 | 3·833 | +0·001 | |
+| same | 150 | 3·486 | 3·487 | +0·001 | |
+| same | 200 | 3·248 | 3·247 | −0·001 | |
+| Chapter 17, from first differences of Table II of the reprint (OCR) | 0, 50, 100, 150, 200 | 4·967, 4·337, 3·833, 3·487, 3·247 | 4·967, 4·337, 3·833, 3·487, 3·247 | 0·000 in all five | **the five values follow from Table I of the first printing** |
+| Account §43, column "Regnault" (p. 565, IMG) | 0·5 | 4·960 | 4·960 (row 1) | 0 | the table of §43 takes row 1 |
+| same | 35·5 | 4·510 | 4·510 (row 36) | 0 | |
+| same | 78·8 | 4·030 | 4·025 (interpolated rows 79, 80); row 79 is 4·028 | +0·005 | **FLAG: 4·030 is not a row of Table I** |
+| same | 100 | 3·837 | 3·833 (interpolated); row 100 is 3·837 | +0·004 | the table of §43 takes row 100 (t = 99·5) |
+| same | 156·8 | 3·449 | 3·4495 (interpolated rows 157, 158) | 0 | |
+| Clausius 1850 (Pogg. Ann. 79, p. 507; reuse) C "nach Thomson" | 35·5 / 78·8 / 100 / 156·8 | 0·728 / 0·814 / 0·855 / 0·952 | 3·2808/μ(§43) = 0·7275 / 0·8141 / 0·8550 / 0·9512 | +0·0005 / −0·0001 / 0 / +0·0008 | `clausius_check.py` PASS; **Clausius's C equals 3·2808 divided by the four values of the Regnault column of §43 (feet per metre; the factor is the agent's reading), not by the rows interpolated from Table I (the C at 78·8 would be 0·8151 and at 100 would be 0·8559)** |
+| Clausius C "nach Clapeyron" | same | 0·733 / 0·828 / 0·897 / 0·930 | 3·2808/μ(Clapeyron column of §43) = 0·7326 / 0·8279 / 0·8969 / 0·9294 | +0·0004 / +0·0001 / +0·0001 / +0·0006 | follows |
+| Clausius's ratios to the first value | | 1; 1·12; 1·17; 1·31 | 1/μ ratios from §43: 1; 1·1191; 1·1754; 1·3076; from Table I interpolated: 1; 1·1205; 1·1766; 1·3074 | | rounds to 1; 1·12; 1·18 (1·1754 and 1·1766 both round to 1·18); **FLAG: Clausius prints 1·17 for the third; his own C values give 0·855/0·728 = 1·1745 (1·17)** |
+| Proceedings RSE, sitting of 2 Jan. 1849, p. 203 (IMG): 13 mean values | 1, 20, 40, ..., 230 (row numbers) | 5·12 ... 3·19 | 4·960 ... 3·137 | +0·160 ... +0·053 (ratio 1·0099 to 1·0323) | section 4; the abstract prints an earlier calculation |
+| Reprint 1882 | rows 1 to 231 | OCR 228 of 231 values read | no value changed | 0 | section 3 |
+
+**Answer to the question of Clausius (D16.1):** the Account prints the four numbers from which Clausius's C come, but not in Table I: they are the "Regnault" and "Clapeyron" columns of the table of §43 (p. 565): μ = 4·510, 4·030, 3·837, 3·449 and 4·478, 3·963, 3·658, 3·530. The function is C = (a constant, 3·2808 in the check) / μ, so the ratios of Clausius are ratios of 1/μ (test 1/μ: PASS within the rounding of Clausius's three digits). The Account prints no table of C.
+
+**Symbols (as the print defines them; page).** t temperature of the air-thermometer, °C. p pressure of saturated steam (p. 549 onward; Regnault's mm of mercury × 2·7896 = lb per square foot, §34). dp/dt its derivative with respect to t. σ ratio of the density of saturated steam to the density of water at the same temperature (§20, "a quantity depending on the temperature"). k "the quantity of heat required to evaporate a unit of volume of the liquid", here the latent heat per unit volume of saturated steam, thermic units per cubic foot (§20). λ latent heat per pound of steam (§36, from Regnault's total heat). H heat transmitted, τ the fall of temperature. M the mechanical effect. μ "Carnot's coefficient" (§30), "Carnot's multiplier" (§31). E coefficient of expansion of air, ·00366 per °C (§36, §51). p0, v0 pressure and volume of the mass of air at 0° (§26); V, V' volumes before and after compression; Q heat evolved; W work spent (Appendix §46 to §49).
+
+| Quantity | Equation as printed (page) | Data (page) | Check |
+|---|---|---|---|
+| M (effect of H falling through τ), steam-engine | (1): M = H ∫(1−σ)(dp/dt)/k dt (p. 550, IMG); for small τ (5): M = (1−σ)(dp/dt)/k · Hτ (p. 556) | σ, k, p functions of t | |
+| M, air-engine | (3): M = E p0 v0 /(v dq/dv) · Hτ (p. 554) | air | |
+| μ (definition, §30) | (6): μ = (1−σ)(dp/dt)/k = E p0 v0 /(v dq/dv) (p. 556) | | `sympy_checks.py` item 1: (1−σ)(dp/dt)/k = (dp/dt)(v_s − v_w)/λ: **PASS** with k = λ ρ_s, σ = ρ_s/ρ_w, v = 1/ρ. The test of BRIEF-common ("μ = (dp/dt)(s − σ)/L") is **the same relation** with volumes of 1 lb in place of densities. |
+| k | k = (p/760)·(1 + ·00366 × 100)/(1 + ·00366 t) × ·036869 × λ (p. 558, IMG at zoom) | the constant ·036869 (agent: = 62·43/1693·5 lb per cubic foot, steam at 100° and 760 mm; the print does not say what it is; the number 1693·5 is **not** in the first printing, only in the reprint footnote, section 3); the gas laws for other p and t | `recompute_mu.py` |
+| λ | λ = (606·5 + 0·305 t) − (t + ·00002 t² + 0·0000003 t³) (p. 558; the first printing prints "0·000000 t³") | total heat of Regnault's 9th memoir 606·5 + 0·305 t; heat of the liquid of the 10th memoir | misprint (section 3, `recompute_mu.py`) |
+| dp/dt | from Regnault's pressures of the 8th memoir (formula and table); the print does not say which formula or which differences | `formula8_check.py` of chapter 14 (read only) | rows 1 and 11, 21, ... 231 calculated directly (§37); the rest interpolated |
+| Table II | II(n) = Σ of the first n values of Table I (§38) | | section 5: PASS, 3 misprints |
+| Duty of 1 unit of heat from S° to T° | II(S) − II(T) (§38 as corrected by the reprint) | | `sympy_checks.py` item 2 PASS |
+| Compression of a gas | (8) dq = (E p0 v0/μ)(dv/v); (9) Q = (E p0 v0/μ) ln(V/V'); (10) Q = E P V/(μ(1+Et)) ln(V/V') (p. 566, Appendix §46) | Boyle, Gay-Lussac; p v = p0 v0 (1 + E t) | `sympy_checks.py` item 3: **PASS** |
+| W | p0 v0 (1+Et) ln(V/V') (§49); W/Q = μ(1+Et)/E (11) | | PASS |
+| Excess of specific heats | (12): B = A + E² p /(μ(1+Et)²) (§53) | | `sympy_checks.py` item 3: PASS (per unit volume, first order in τ) |
+| Table of §51: μ(1+Et)/E | 24 values at 0°, 10°, ..., 230° (p. 568) | μ from Table I (mean of rows t and t+1; t = 0 extrapolated), E = ·00366 | `check_text.py` section F: 23 of 24 within 0·2 foot-pound; **row 160°: printed 1489·2, computed 1487·0 (FLAG)**; with E = 1/273 all rows are 0·6 to 1·1 lower |
+| Efficiency of an engine | duty of the engine / (II(S) − II(T)) (§57) | Gordon's data (p. 571 footnote) | section 8 |
+
+**Table III (p. 563, "the following Table"):** columns x' + (1/k) H, with the first row "x' + 5·409 H" for t = 0 (`check_text.py` section G: 1/k at 0° = 5·409 follows from the print's formula with p = 4·600 mm). **FLAG (unresolved): for t ≥ 100 the coefficient of Table III is below (1−σ)/k computed from the formula, by up to 12·5 per cent at 230°; x' at 70° prints 21·94 (computed 23·99) and at 220° prints 0·3310 (computed about 0·0364).** The cause is not found (see section 13).
+
+**D16.1: from Regnault's printed data to Table I and Table II.**
+1. Regnault, 8th memoir (Mém. Inst. vol. 21, 1847): "a table of the pressures of saturated steam for the successive temperatures 0°, 1°, 2°, ... 230°, expressed in millimetres of mercury", "at the end of the eighth Mémoire"; multiplied by 2·7896 to give lb per square foot (§35, p. 558, IMG). No page of the Mémoires is printed (head footnote p. 541, † gives only "the twenty-first volume (1847)"). The pressures of chapter 14 (read only) hold every degree from −32° to 100° and every 10° from 110° to 230°; the Account's table has every degree to 230°.
+2. Regnault, 9th memoir: total heat 606·5 + 0·305 t; 10th memoir: heat of the liquid; λ by subtraction (§36, p. 558). **Gap G1: the cubic term of λ is misprinted "0·000000" in the first printing; the reprint prints 0·0000003.**
+3. Density of steam: the constant ·036869 in the formula of k (§36). The print does not say what it is. Agent's test: 62·43 lb per cubic foot of water ÷ 1693·5 = ·03687, the weight of a cubic foot of saturated steam at 100° and 760 mm; other pressures and temperatures by the gas laws (the factors (p/760) and (1 + ·00366 × 100)/(1 + ·00366 t)). **Gap G2: the print gives no source for the density of steam and no number 1/1693·5; the reprint footnote prints "1/1693·5" (section 3).** The unit conversions: mm × 2·7896 = lb per square foot; the English foot and pound (p. 558).
+4. (1−σ)(dp/dt)/k = μ at the chosen degrees, §37 rows 1, 11, ..., 231 calculated directly; the other rows interpolated "which must agree with what would be found by calculation" (p. 559). **Gap G3: five of the 24 recomputed rows differ from the print by more than 0·0015 (rows 21, 31, 81, 91, 111; up to 0·0048 at row 21); the largest difference over all 231 rows by the direct formula is 0·0147 at row 100.** The cause may be the interpolation or Regnault's pressure differences used by Thomson; not found.
+5. Table II = running sums (§38). **Gap G4: three misprints (rows 123, 133, 146).**
+6. Rows beyond 230: Table II ends at row 231 (value 885·004).
+
+**D16.2: from Table II to "57½ per cent".** (p. 571, IMG)
+1. Duty of the engine (Fowey Consols, 1845): 125,089,000 foot-pounds per bushel of 94 lb; source: Gordon of Glasgow (footnote *), no report named.
+2. 8½ lb of steam per lb of coal (Cornish average; no source in the print): 125,089,000/94/8·5 = 156,556·9 foot-pounds per lb of steam (printed 156,556).
+3. Boiler at 3½ atmospheres, 140° (footnote †: 128° to 152° for 2½ to 5 atmospheres; "from Regnault's table"); condenser 30°; heat per lb of steam 508 + 110 = 618 (Regnault memoir 10 for 508: formula gives 507·985).
+4. 156,556/618 = 253·3 (printed 253).
+5. Table II: II(140) − II(30) = 582·981 − 143·058 = 439·923 (printed 583·0 − 143 = 440).
+6. 253/440 = 57·5 per cent (printed 57½; 57·6 per cent with 253·3/439·92).
+**Gaps:** the data of steps 1 to 3 are not Thomson's measurements; the result depends on the pressure (140° is "the better class" of engines, footnote †); the same engine in the Proceedings of 30 April 1849 is 64½ per cent (283/439, with 84 lb per bushel and 8½ for all cases: section 4); Thomson 1851 prints 67 per cent for the same engine with the duty 377 (57·5 × 440/377 = 67·1, BRIEF-common D16.2).
+
+## Account: inputs, episodes, not found, doubts (account report 9, 11 to 13)
+
+| Name | What the Account takes | Where (page; IMG) | Class |
+|---|---|---|---|
+| Regnault | pressures (8th memoir), total heat (9th), specific heat of water (10th); expected data on "five or six liquids" | pp. 541, 558, 566, 571 | data |
+| Carnot, Réflexions (1824) | theory; pp. 52, 53 (compression of air, footnote p. 567); pp. 80 to 82 (mean μ from the experiments of Delaroche and Bérard, 4·377 in the print, p. 565); p. 112 (air-engine trials in England, footnote p. 570) | pp. 541, 565, 567, 570 | theory and data |
+| Clapeyron (J. Éc. Polytechn. 1834) | graphical method; four values of μ (ether, alcohol, water, turpentine) | pp. 541, 562, 565 | data and method |
+| Joule 1843 (Phil. Mag. 23, 263, 347, 435), 1845 | heat generated by magneto-electricity; rarefaction and condensation of air; 820, 814, 760 foot-pounds | pp. 543, 568 | data and judgement |
+| Dulong | equal volumes of gases disengage equal heat on compression | pp. 564, 567 | theory (support) |
+| Delaroche and Bérard | the experiments from which Carnot derives his mean μ for air | p. 565 | data (of Carnot) |
+| Gordon of Glasgow | the data of §57 | p. 571 footnote | data |
+| M'Naught of Glasgow | separate expansion cylinders | p. 572 footnote | fact |
+| Stirling of Galston | air-engine | p. 570 | fact |
+| J. Thomson | the paper "to be laid before the Society at the present meeting" | p. 546 footnote | alluded to without a name in the first printing |
+| Maxwell | note of 1881 in the reprint only | section 3 | R |
+| Rankine | 1/1696 for the density of steam, note in the reprint only | section 3 | R |
+
+(Source of the table: the page notes of parts 2 to 5. Dulong is named at pp. 564 and 567.)
+
+1. **The reading on a Tuesday, 2 January 1849.** Documents: the head of the Transactions print (p. 541) and the Proceedings (p. 198: "Tuesday, January 2, 1849. Dr Christison in the Chair"). Acts: Thomson reads the Account; James Thomson's paper is read at the same sitting (Proc. p. 204; the print's footnote, p. 546); the abstract withdraws the sentence on Joule's "known experiments" (Proc. p. 199). Joule's letter to Thomson is of Saturday 9 December 1848 (BRIEF; reuse). Every other sitting of the session is a Monday.
+2. **Three numbers for one engine.** The Fowey Consols engine at 57½ per cent in the print (253/440), at 64½ per cent in the Proceedings of 30 April 1849 (283/439), and at 67 per cent in Thomson 1851 (duty 377). Documents: p. 571; Proc. p. 244; the reprint note of 15 March 1851 ("253 = ·1820 × 1390"); BRIEF D16.2.
+3. **Clausius reads the table of §43.** Clausius's four C "nach Thomson" are 3·2808/μ of the four values printed at p. 565, not values of Table I. Documents: p. 565; Clausius 1850 p. 507 (reuse).
+
+- **Not found:** the report or source of Gordon's data (the print cites only "the kindness of Professor Gordon", p. 571); the density 1/1693·5 in the first printing; any list of errata; any signature or date line at the end of p. 574; the cause of the 5·12 of the Proceedings against 4·960 of Table I (neglect of σ explains 0·06 per cent only); the cause of Table III's coefficient below the formula for t ≥ 100; the date of the reprint's footnote on 1/1693·5 and Rankine's 1/1696; the reason for the Tuesday sitting.
+- **Not reached (reason):** `mathematicaland04kelvgoog` (second copy of the reprint; not needed: the first copy was read); the Annales de Chimie 1852 translation (not asked; the brief gives no item); the image of reprint p. 113 at zoom (head read in OCR); the OCR of reprint pp. 138 to 154 was compared by digits, images only on pp. 136, 137, 140. Table I of the reprint: 3 of 231 values not read by the OCR (3·134, 3·155, 4·331); Table II: 7 not read by the OCR.
+
+1. D16.1: "from Regnault's 8th and 10th memoirs" (TASK) is incomplete: the 9th memoir (total heat) is also used (§36).
+2. §43 air: 4·377 and ·383 look like misprints (4·577; ·583); the reprint repeats them. The sentence at p. 566 calls the discrepancy "not to be wondered at"; it does not say that the numbers are misprinted.
+3. Table III: unresolved (section 7).
+4. Proceedings 64½ per cent and 439: the divisor 84 lb per bushel is the agent's reading of the numbers; the Proceedings words were not searched further.
+5. The cubic term "0·000000": the agent reads a misprint of 0·0000003 on two grounds (the recomputation of 24 rows; the reprint). The first printing's image shows six zeros (IMG).
+
+## Freezing: summary, head and symbols of James Thomson's paper, chain, inputs (freezing report summary, 1, 2, 4, 5)
+
+All four sources are read on page images (IMG) except where marked.
+- **Source 1.** James Thomson, Trans. RSE 16, pp. 575 to 580, "Read 2d January 1849" (a Tuesday), communicated by William Thomson. Reductio on perpetual motion, then an ice-engine of four processes: .087 p foot-pounds = 4925 x 4.97 x t; t = .00000355 p (1); t = .0075 n degrees centigrade (2). James says he made no experiment (p. 577). His print never uses "predict".
+- **Source 2.** William Thomson, Proc. RSE 2 pp. 267 to 271, sitting of "Monday, January 21, 1850"; Phil. Mag. ser. 3 vol. 37 pp. 123 to 127 (Aug. 1850). Theory reduced to .0135 degree Fahrenheit per atmosphere. Two readings: 8.1 atm gave 7½ divisions of an ether thermometer, .106 degree against .109 by theory (-.003); 16.8 atm gave 16½ divisions, .232 against .227 (+.005). He writes that he "could not but attribute it in some degree to chance". The word "predicted" is in William's text (p. 267), not in James's.
+- **Source 3.** Clausius 1850 (Annalen 81, pp. 168 to 169, reuse): "dieses hat sich bei dem Versuche vollkommen bestätigt"; he does not dispute James's priority.
+- **Source 4.** Reprint in Camb. and Dublin Math. J. vol. 5, pp. 248 to 255, signature "Nov. 1850", text altered (section 12). Not reached: the BA 1850 report and the reprint of 1882.
+- **Flags.** (1) "Process 2" slip, p. 578, kept in the reprint. (2) "Processes 1 and 2" for 1 and 3, p. 579, corrected in the reprint. (3) 4925 and 1.087 have no source in print. (4) William's calibration sentence says "pressure" for temperature in both printings. (5) Who wrote the bracketed "fully confirmed" note in the reprint is not printed. (6) Two readings only; pressure "estimated"; no gauge calibration printed.
+- "First prediction then measured" holds only as "first in what I read".
+
+Source 1 (James Thomson, first printing, Trans. RSE 16, pp. 575 to 580) is read on the six page images (IMG).
+- Head: "By JAMES THOMSON, Esq., of Glasgow. Communicated by Professor WILLIAM THOMSON. (Read 2d January 1849.)" 2 Jan. 1849 is a Tuesday (`dates.py`). The foot of p. 580 prints no date and no place; p. 581 starts art. XXXVIII (W. Swan, "Read March 19, 1849").
+- Sequence: p. 575 William "pointed out to me a curious conclusion" (water at the freezing point can be turned into ice by a purely mechanical process with no final expenditure of work); James derives that the freezing point falls as pressure rises (pp. 575 to 577, a cycle of air and water cylinders); p. 577 he says he has made no direct experiment ("very delicate apparatus"); pp. 578 to 580 the "ice-engine": four processes, the area of the figure e f g h = .087 p foot-pounds; 4925 thermic units x 4.97 foot-pounds x t = .087 p; t = .00000355 p (1); 1 atmosphere = 2120 lb per square foot; t = .0075 for one atmosphere; t = .0075 n (2).
+- Recomputed: .087/(4925 x 4.97) = 3.554e-6 (printed .00000355); x 2120 = .007535 (printed .0075; the print has two figures). No FLAG. SymPy: t = (volume change x p)/(H x mu x ...) follows.
+- The print does not use the words "predict" or "prediction". It says no test was made by James.
+- Flags: (1) p. 578 Process 3 says the heat was "taken in during Process 2"; Process 1 takes it in (slip or misprint). (2) 4925 thermic units per cubic foot of ice, 1.087 and the unit of the weight of a cubic foot of water have no source printed. (3) 4.97 is "from the tables deduced in the preceding paper" (the Account): it is not a row of Table I (rows at 0°·5: 4·960); linear extrapolation to 0° gives 4.967. (4) The print names "Carnot" and "Regnault" but not the Account by title.
+
+- Item `transactionsofro16roy` (archive.org); title "Transactions of the Royal Society of Edinburgh", volume 16, 1849, 702 images; contributor Natural History Museum Library, London. **`licenseurl` none, `rights` none, `possible-copyright-status` none** (metadata API, 2026-12-13). Not a `jstor-*` item; work of 1849: image source allowed.
+- Leaf rule: **leaf = page + 42** for pp. 572 to 583 (`transactionsofro16roy_page_numbers.json`: leaf 614 = p. 572 ... 623 = p. 581; the images show the printed numbers 575, 576, 577, 578, 579, 580, 581 on leaves 617 to 623). Tested on p. 575 (leaf 617).
+- Head, word for word (p. 575, IMG): "XXXVII.--*Theoretical Considerations on the Effect of Pressure in Lowering the Freezing Point of Water.* By JAMES THOMSON, Esq., of Glasgow. Communicated by Professor WILLIAM THOMSON." Then "(Read 2d January 1849.)". Foot of p. 575: "VOL. XVI. PART V." and signature "7 K". Running heads: "JAMES THOMSON, ESQ., ON THE EFFECT OF PRESSURE" (pp. 576, 578), "IN LOWERING THE FREEZING POINT OF WATER." (pp. 577, 579), "EFFECT OF PRESSURE IN LOWERING FREEZING POINT OF WATER." (p. 580).
+- **Style:** "Esq., of Glasgow" (not "C.E.", not "Professor"). **Communicator:** "Professor WILLIAM THOMSON" (the brother).
+- **Weekday of 2 Jan. 1849: Tuesday** (`dates.py`: PASS). The Account (same sitting, per `ch16-account.md`) prints "Read January 2, 1849" and its Proceedings note prints "Tuesday". See source 4 for the Proceedings.
+- Last page: p. 580 ends with footnote * (the atmosphere = 760 millimetres = 29.92 English inches). **No date, no place and no signature at the foot.** p. 581 (leaf 623) opens art. XXXVIII, "On the Gradual Production of Luminous Impressions on the Eye ... By WILLIAM SWAN, F.R.S.E. (Read March 19, 1849.)" (19 Mar. 1849 is a Monday). So Part V holds papers read from 2 Jan. to at least 19 Mar. 1849: Part V was not issued before 19 Mar. 1849 (an inference from the order of the articles; the date of issue is not printed on these pages).
+- Persons named in a preface or thanks: none. The paper names "my brother, Professor WILLIAM THOMSON" (p. 575), CARNOT (pp. 575, 576, 578), REGNAULT (p. 578). It names no title of the Account; it says "the preceding paper" (p. 580), the Account being art. XXXVI of the same volume and the same Part (it is p. 541 ff.; ends p. 574).
+
+| Symbol | Meaning in the words of the paper | Unit | Page |
+|---|---|---|---|
+| t | "the lowering of the freezing point in degrees centigrade"; the freezing point is "-t° C" | degree centigrade | 578, 580 |
+| p | "pressure inside ... increased by any desired quantity ... in pounds on the square foot" (pressure above that of the atmosphere) | pounds on the square foot | 578, 580 |
+| n | "the pressure above one atmosphere ... denoted in atmospheres ... by n" | atmosphere (760 mm of mercury = 29.92 in.; footnote p. 580) | 580 |
+| E G | stroke of the piston "in feet", area one square foot, so that lengths also express cubic feet | foot | 579 |
+| E F | .087 feet = the change of volume on melting one cubic foot of water from ice | foot | 579 |
+| E e | one atmosphere of pressure (vertical ordinates) | | 579 |
+| f m | the increase of pressure during Process 2 | | 579 |
+| 1.087 | cubic feet of ice that melt into one cubic foot of water | cubic foot | 579 |
+| 4925 | "thermic units" to melt a cubic foot of ice; unit = "the quantity of heat required to raise a pound of water from 0° to 1° centigrade" | thermic unit | 580 |
+| 4.97 | "the quantity of work developed by one of the same thermic units descending through one degree about the freezing point", from "the tables deduced in the preceding paper from the experiments of Regnault" | foot-pounds | 580 |
+| 2120 | one atmosphere in pounds on a square foot | lb per square foot | 580 |
+| (agent) H, mu, dv | H = heat of melting in thermic units; mu = work per thermic unit per degree (the 4.97); dv = .087 cubic foot | agent's symbols | `james_derivation.py` |
+
+1. (p. 575) William Thomson's conclusion, reported by James: water at the freezing point may be converted into ice by a purely mechanical process with no final expenditure of work. [attributed to William; not derived in the print]
+2. (pp. 575 to 577) James's reductio: if the freezing point did not fall under pressure, the expansion of freezing water would give work for nothing (a perpetual motion); with the air cylinder and the water cylinder he shows that the water freezes under a pressure above that of the atmosphere at a temperature below 0°. Uses: Carnot's principle of no work on a passage of heat at one temperature (p. 576); conservation of heat in the cycle (p. 576 "easily shewn").
+3. (p. 577) No direct test: not made.
+4. (pp. 578 to 579) The ice-engine of four processes; the diagram; heat H of melting a cubic foot of ice absorbed at 0° and given out at -t°.
+5. (pp. 579 to 580) Work of the cycle = ·087 x p foot-pounds (area of the rectangle e f m n; the two end curves neglected).
+6. (p. 580) The same work = H x (work per thermic unit per degree) x t = 4925 x 4·97 x t. Equating gives (1) and with 2120 gives ·0075 and (2).
+7. Complete at the level "each step can be checked": **no.** Gaps: the sources of 4925 and 1·087; Table I of the Account at 0° not a printed row; the neglect of the compressibility and of the change of the heat of melting with t is stated only for the volumes; "Process 2" slip.
+Layer 2 (a later modern treatment) must fill: the unstated assumptions (d), the sign of dT/dp, the units.
+
+| Input | From | Citation as printed | Page | Label |
+|---|---|---|---|---|
+| the conclusion that water may be frozen by a purely mechanical process with no final expenditure of work | William Thomson ("my brother") | "pointed out to me" (no paper cited) | 575 | IMG |
+| Carnot's principle and the ice-engine "analogous to the imaginary steam-engine conceived by CARNOT" | Carnot | named, no title, no page | 576, 578 | IMG |
+| "the known expansion of water in freezing" (1·087) | not cited | none | 578, 579 | IMG |
+| "data founded on the experiments of REGNAULT on steam at the freezing point" | Regnault | named, no citation | 578 | IMG |
+| 4·97 foot-pounds per thermic unit per degree | the Account (W. Thomson), from Regnault | "the tables deduced in the preceding paper from the experiments of REGNAULT" | 580 | IMG |
+| heat of melting a cubic foot of ice, 4925 thermic units | not cited | none | 580 | IMG |
+| atmosphere = 760 mm = 29·92 in. | not cited | none | 580 | IMG |
+
+## Freezing: William Thomson's paper: heads, symbols, the numbers, the measurement model, the differences between printings, the chain (freezing report 7, 8, 10 to 13)
+
+**7a. Proceedings of the Royal Society of Edinburgh, vol. 2, no. 36 (first printing).**
+- Item `per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-society-of_1850_2_36` (archive.org), 14 leaves; `licenseurl` none, `rights` none. Work of 1850: image source allowed.
+- Leaf rule: **leaf = page - 259** (leaf 0 = p. 263; leaf 4 = p. 267; leaf 8 = p. 271). Read at zoom 3 with crops at zoom 5 of the fractions and the table.
+- Sitting (p. 263, IMG): "Monday, January 21, 1850. Dr CHRISTISON, V.P., in the Chair." 21 Jan. 1850 is a **Monday** (`dates.py`: PASS; the print says Monday).
+- The paper is **item 4 of the 5 communications** listed by the OCR for this number (item 1 Christison, Gamboge Tree of Siam; item 2 Deposit of Shells near Borrowstoun; item 3 Monstrosities; item 5 "On the Extinction of Light in the Atmosphere", pp. after 271), pp. 267 to 271. Head: "The Effect of Pressure in Lowering the Freezing-Point of Water experimentally demonstrated. By Professor W. THOMSON, Glasgow." Style: "Professor", "Glasgow". Item 4 is stated as read at the sitting of 21 Jan. 1850 by the heading of the number ("The following Communications were read"); the print does not give a separate day for each item.
+- End of item 4: **no date, no place, no signature.** The date of issue of no. 36 is not printed on the pages read.
+- Persons named: James Thomson ("James Thomson, Esq., of Glasgow", p. 267), Carnot, Regnault, M. I. Pierre, Mr Robert Mansell, Crichton, Œrsted. Table in section 16.
+
+**7b. Philosophical Magazine, ser. 3, vol. 37, no. 248, August 1850, pp. 123 to 127 (reprint, same text).**
+- Item `londonedinburg3371850lond` ("3rd ser. v. 37 1850", Smithsonian Libraries, 584 images); no `licenseurl`. **Leaf = page + 14.** Read pp. 122 to 128 (images `pm37_p122..128.jpg`).
+- Head: "XII. The Effect of Pressure in Lowering the Freezing-Point of Water experimentally demonstrated. By Professor W. THOMSON, Glasgow*." Footnote *: "From the Proceedings of the Royal Society of Edinburgh, February 1850." (Note: the sitting is 21 Jan. 1850; the Phil. Mag. says "February 1850". The Proceedings issue date is not printed on the pages read; the Phil. Mag. date is not decided.)
+- No date, no place at the end; the next article (XIII, J. P. Joule, "On a remarkable appearance of Lightning") begins on p. 127.
+
+| Symbol | Meaning in the words of the paper | Unit | Page (Proc.) |
+|---|---|---|---|
+| n | "n atmospheres" of "29·922 inches of mercury" | atmosphere | 267 |
+| t = n x 0·0135 | "the temperature of freezing" lowered; James's result reduced to the Fahrenheit scale | degree Fahrenheit | 267 |
+| division | one of 220 equal parts "of the tube" (about 5½ in.) of the ether thermometer | division | 268 |
+| 1/71 | value of a division: "about 212 divisions" for "about 3°" | degree Fahrenheit per division | 268, 269 |
+| 1/68 to 1/75 | limits of the "probable value" of a division | degree Fahrenheit per division | 269 |
+| ·00151, ·000179 | expansion of ether at 0° C "according to M. I. Pierre"; of mercury "according to Regnault" | per degree centigrade | 268 |
+| 8·1, 16·8 | pressures "as nearly as I have been able to estimate it" | atmosphere | 269 |
+| 7½, 16½ | depressions measured in divisions | division | 269 |
+| ·106, ·232 | observed depressions (7½/71, 16½/71) | degree Fahrenheit | 269, 270 |
+| ·109, ·227 | depressions "according to Theory" (8·1 x ·0135, 16·8 x ·0135) | degree Fahrenheit | 269, 270 |
+| -·003, +·005 | "Differences" | degree Fahrenheit | 270 |
+
+| Number | Paper, page | Printed | Recomputed (`james_derivation.py`, `experiment.py`) | Result |
+|---|---|---|---|---|
+| ·087 / (4925 x 4·97) | James p. 580 | ·00000355 | 3.5543e-6 | follows |
+| x 2120 | James p. 580 | ·0075 | .007535 | follows to the two figures printed |
+| 760 mm x 2.7896 lb per sq ft per mm | James p. 580 (2120); factor from the Account §35 | 2120 | 2120.096 | follows |
+| 4·97 | James p. 580 | 4·97 | Table I extrapolated to 0°: 4.967 | follows, not a printed row |
+| ·0075 °C x 9/5 | William p. 267 | ·0135 °F | .0135 exactly | follows |
+| 3 / 212 | William p. 268 | 1/71 | 1/70.67 | follows; within 1/68 to 1/75 |
+| 7½ / 71 | William p. 269 | ·106 | .10563 | follows |
+| 16½ / 71 | William p. 269 | ·232 | .23239 | follows |
+| 8·1 x ·0135 | William p. 269 | ·109 | .10935 | follows |
+| 16·8 x ·0135 | William p. 269 | ·227 | .2268 | follows |
+| ·106 - ·109; ·232 - ·227 | William p. 270 | -·003; +·005 | -.003; +.005 (printed numbers) | follows |
+| 1/68 to 1/75 per division | William p. 269 | band | depression .1000 to .1103 (7½ div.); .2200 to .2426 (16½ div.) | agent; theory .1094 and .2268 lie inside both |
+| implied pressure (agent) | | | 7.82 atm and 17.21 atm against 8.1 and 16.8 (-3.4 and +2.5 per cent) | agent only |
+| depression per atmosphere (agent) | | | .00725 and .00768 °C against .0075 | agent only |
+
+`experiment.py` printed no FLAG and PASS.
+
+1. **Equation under test.** The depression of the freezing point is proportional to the pressure above one atmosphere: t = n x 0·0135 degree Fahrenheit (p. 267). The line passes through the origin. The slope is James's .0075 °C x 9/5. William does not fit a slope.
+2. **Data.** Two readings, one at each pressure (8·1 and 16·8 atm), and one preliminary run (12 to 15 atm; column from about 67 to below 61). No raw table of repeated readings is printed.
+3. **Inference.** Observed depression = divisions x (1/71 degree per division). Compare with n x ·0135. The differences are -·003 and +·005 degree Fahrenheit, that is -3.4 and +2.5 per cent of the theory value (agent). The signs differ, so the data show no systematic offset of one sign; two points cannot show more.
+4. **Uncertainty printed.** (a) Value of a division: probable value between 1/68 and 1/75 degree. With this band alone the observed depressions lie in .1000 to .1103 and .2200 to .2426 (agent); the theory values lie inside both. (b) The pressure is "estimated", with no number for its error. (c) The author says the evaluation of the division and the measurement of the pressure were "very rude".
+5. **Gaps (not printed).** No calibration of the air gauge; no correction of the gauge for temperature or for the compressibility of the water; no uncertainty of a reading in divisions; no number of repeats of the deliberate run; no correction of the ether thermometer for pressure on its bulb; the time to reach equilibrium. The preliminary run gives a lower bound only: a fall of more than 6 divisions at 12 to 15 atm, against 11.5 to 14.4 divisions by theory (agent), so it does not test the slope.
+6. **Author's own judgement of the agreement.** The agreement is "so remarkably close" that he could "not but attribute it in some degree to chance". The print does not call the result a proof. It calls the comparison "highly satisfactory" and the lowering "established".
+7. **Second source of doubt, printed only in the Phil. Mag. (Aug. 1850).** A footnote on p. 124 says that "in subsequent experiments" he used enough mercury in the sealed tube to cover the bulb, on a suggestion of Professor Forbes, because "if the experiment was conducted in a warm room, the indications of the thermometer were frequently deranged by the portion of the water which was left free from ice becoming slightly elevated in temperature." The print does not say whether the two readings of the table were made with or without the mercury.
+
+Method: OCR text of the two printings compared word by word (`diff_cdmj_trans.py`: 122 raw differences, most OCR noise), then each difference read on the page images. Only the differences confirmed on the images are listed.
+
+**12a. James Thomson: Trans. RSE 16 pp. 575 to 580 (first printing, read 2 Jan. 1849) against Cambridge and Dublin Math. J. vol. 5 pp. 248 to 255 (signature "NEW SERIES, VOL. V.--Nov. 1850", p. 249).**
+
+| # | Place | Trans. RSE 16 | C. and D. Math. J. 5 | Label |
+|---|---|---|---|---|
+| 1 | head | "By JAMES THOMSON, Esq., of Glasgow. Communicated by Professor WILLIAM THOMSON. (Read 2d January 1849.)" | "By JAMES THOMSON. (Taken, with some slight alterations made by the author, from the Transactions of the Royal Society of Edinburgh, vol. xvi. part v. 1849.)" No "Read" date, no communicator, no "Esq." | IMG p. 575, p. 248 |
+| 2 | first sentence | "my brother, Professor WILLIAM THOMSON," | "my brother (Professor William Thomson)" | IMG |
+| 3 | p. 249 foot | none | footnote: "The centigrade thermometric scale is adopted throughout this paper." | IMG |
+| 4 | lake of Part 2 | "an indefinitely large lake, of which the temperature is above 0° by an infinitely small quantity" | "an indefinitely large lake at 0°"; the clauses on "infinitely small quantity" and the footnote "In saying "an equal quantity" I, of course, neglect infinitely small quantities..." (Trans. p. 577) are absent | IMG pp. 250, 251 |
+| 5 | names of the cylinders | "a second imaginary cylinder" | "the water cylinder", "the air cylinder" named (p. 250) | IMG |
+| 6 | Process 3 footnote (Trans. p. 578) on conservation of heat | present: "I go on the almost universally adopted supposition of the perfect conservation of heat." | **absent**; text added instead (p. 253): "This, if Carnot's principles be admitted, as they are supposed be be throughout the present investigation, is the same as to say,--Continue the motion till all the heat has been given out ..." ("be be" is a misprint in the print) | IMG |
+| 7 | Process 3, "which was taken in during Process 2" | printed "Process 2" | printed "Process 2" (same slip kept) | IMG pp. 578, 253 |
+| 8 | Process 4 | "The temperature and pressure, during this process, must vary with one another, as they did in Process 2. Also, since as much heat has been given out as was taken in; ..." | "At the end of this fourth process the mass ... must, according to the condition by which the termination of Process 3 was fixed, have its original temperature and pressure, and therefore it must be in every respect in its original physical state." | IMG pp. 579, 253 |
+| 9 | lines of pressure | "the lines of pressure for Processes 1 and 2" (a misprint: e f and g h belong to Processes 1 and 3) | "Processes 1 and 3" | IMG pp. 579, 254 |
+| 10 | strokes in the diagram | not stated | added: "Let FG be the compression during Process 2, and HE the expansion during Process 4." | IMG p. 254 |
+| 11 | spelling | "non-conducing" | "non-conducting" | IMG |
+| 12 | end | footnote of 760 mm = 29·92 in. | same footnote; plus a bracketed note (no signature): "[The phenomena predicted by the author of the preceding paper, in anticipation of any direct observations on the freezing point of water, have been fully confirmed by experiment. See a short paper published in the Proceedings of the Royal Society of Edinburgh (Feb. 1850), and republished in the Philosophical Magazine for August 1850, under the title "The Effect of Pressure in Lowering the Freezing Point of Water experimentally demonstrated. By Prof. William Thomson."]" Who wrote it is not printed. | IMG p. 255 |
+| 13 | numbers | 4925, 4·97, ·087, ·00000355, 2120, ·0075 | same | IMG |
+
+Stray asterisk: in C. and D. Math. J. p. 253 an asterisk appears inside the word "original" with no footnote at the foot (blemish of the page). Not a footnote.
+
+**12b. William Thomson: Proc. RSE 2 pp. 267 to 271 (first printing) against Phil. Mag. ser. 3 vol. 37 pp. 123 to 127.**
+
+| # | Place | Proc. RSE | Phil. Mag. | Label |
+|---|---|---|---|---|
+| 1 | head | no footnote | footnote *: "From the Proceedings of the Royal Society of Edinburgh, February 1850." | IMG |
+| 2 | reference to the Transactions | none | footnote: "It will appear also, with some slight alterations made by the author, in the Cambridge and Dublin Mathematical Journal, Nov. 1850.--W. T." | IMG |
+| 3 | p. 124 | none | footnote (Forbes, mercury over the bulb; text in section 11, item 7) | IMG |
+| 4 | spelling | "ether", "phenomenon", "Mr Robert Mansell" | "æther", "phænomenon", "Mr. Robert Mansell"; "²ths" for ⅜ ths | IMG |
+| 5 | numbers and table | 8·1, 16·8, 7½, 16½, ·106, ·232, ·109, ·227, -·003, +·005 | same | IMG |
+| 6 | "pressure from 31° to 34°" | "pressure" | "pressure" (the same, probable misprint) | IMG |
+
+**12c. Not compared:** the reprint of both papers in Mathematical and Physical Papers vol. 1 (1882): not reached (section 15).
+
+1. (Proc. p. 267) James's result .0075 °C per atmosphere is reduced to the Fahrenheit scale: ·0135 °F per atmosphere. Recomputed: .0075 x 9/5 = .0135 exactly. Check: yes.
+2. (pp. 268 to 269) The thermometer scale: about 212 divisions for about 3° gives 1/71 °F per division; probable value between 1/68 and 1/75. Recomputed 3/212 = 1/70.67. Check: arithmetic yes; the "212" and "3" are printed estimates, not shown measurements.
+3. (p. 269) Two readings: 7½ divisions at "estimated" 8·1 atm; 16½ divisions at 16·8 atm. Check: not possible (raw data of one session; no record).
+4. (pp. 269 to 270) Observed depressions ·106 and ·232; theory ·109 and ·227; differences -·003 and +·005. Recomputed: .10563, .23239, .10935, .2268, -.003, +.005. Check: yes.
+5. (p. 270) Judgement of the author: "highly satisfactory comparison"; agreement attributed "in some degree to chance".
+6. (p. 271) Conclusion: effect "now established by experiment"; extension to other liquids.
+**Complete at the level "each step can be checked": no.** Steps 1, 2 (arithmetic) and 4 can be checked. Steps 2 (inputs) and 3 cannot be checked from the print: the pressure estimate and the division value are the author's estimates.
+Whole chain D16.3: James's chain (section 4) gives ·0075 °C per atmosphere from the sources 4925, 1·087 and 4·97 (Account, Regnault); William's section above tests it by two readings. The link between the two is an attribution in print by William (p. 267: "predicted"; "pointed out as a highly interesting object for experimental research") and by James (p. 575: William "pointed out to me a curious conclusion").
+
+## Freezing: Clausius's note, dates and printings, inputs, episodes, not found (freezing report 14 to 16, 18, 19)
+
+Source: R. Clausius, Annalen der Physik und Chemie 81 (1850), Stück 9. W. Thomson's German version of the Phil. Mag. paper is item VI, pp. 163 to 168. Clausius's note is item VII, pp. 168 to 172. Reuse of `EVIDENCE.md` lines 9339 to 9346 and `LEDGER` L-C8 (no page opened again; the page signature and date are in the ledger).
+- Footnote 1 of the note cites "Proceedings of the Royal Soc. of Edinburgh, February 1850, und Phil. Mag. S. III., Vol. 37, p. 123".
+- p. 168, word for word: "Hr. William Thomson hat eine experimentelle Untersuchung beschrieben ¹), welche er in Folge einer theoretischen Betrachtung seines Bruders James Thomson ausgeführt hat. Der letztere hatte nämlich aus dem bekannten Carnot'schen Grundsatze geschlossen, daß der Gefrierpunkt des Wassers sich erniedrigen müsse, wenn der äußere Druck verstärkt werde; und dieses hat sich bei dem Versuche vollkommen bestätigt."
+- Translation (agent): "Mr William Thomson has described an experimental investigation, which he carried out as a result of a theoretical consideration of his brother James Thomson. The latter had namely concluded from the well-known Carnot principle that the freezing point of water must fall if the external pressure is raised; and this has been fully confirmed in the experiment."
+- p. 169 footnote 1, word for word: "Ich brauche wohl kaum zu bemerken, daſs ich dabei nicht daran denke, dem Hrn. J. Thomson die *Priorität* dieser sinnreichen Anwendung des Carnot'schen Satzes in irgend einer Weise streitig zu machen." Translation (agent): "I hardly need to remark that I do not think, in doing so, of disputing in any way the priority of Mr J. Thomson for this ingenious application of Carnot's principle."
+- Class: **judgement in print** by Clausius (a third person) on the relation of the two brothers' papers. It is not a tie. The "bestätigt" is Clausius's word, not William's.
+- Reply: no answer by James or William before 1851 in the ledger. L-C8 is "closed 29 Sept 1850" there.
+- Thomson 1851 §57 (reuse, `EVIDENCE.md` line 7346): "This agrees with the conclusion arrived at by my elder brother in his Theoretical Investigation of the Effect of Pressure in Lowering the Freezing Point of Water.* His result, obtained by taking as the value for μ, that derived from Table I. of my former paper for the temperature 0°, is that the freezing point is lowered by ·0075° cent. by an additional atmosphere of pressure." Class: use of work and tie by attribution ("my elder brother"). This sentence says Table I at 0°; the first printing of James's paper says only "the tables deduced in the preceding paper" (p. 580).
+
+| Item | Result | Label |
+|---|---|---|
+| (a) Date of issue of Trans. RSE 16 Part V | not printed on pp. 575 to 581; art. XXXVIII is "Read March 19, 1849"; the volume title page is dated MDCCCXLIX; the Part V contents list is in the OCR. So issued after 19 Mar. 1849 (inference from the order of articles) | IMG, OCR |
+| (b) Sitting of the Proceedings | "Monday, January 21, 1850" (Monday: yes) | IMG |
+| (c) Date of issue of Proc. RSE 2 no. 36 | not printed | IMG |
+| (d) Phil. Mag. date | no. 248, August 1850; footnote says "From the Proceedings ... February 1850" | IMG |
+| (e) Reprint of James's paper | Cambridge and Dublin Math. J. vol. 5 (new series), signature "Nov. 1850", pp. 248 to 255; item `sim_cambridge-and-dublin-mathematical-journal_the-cambridge-and-dublin-mathematical-jour_1850_5`; no `licenseurl`; leaf = page + 3. William's Phil. Mag. footnote announces it ("Nov. 1850"). The text is altered (section 12a) | IMG |
+| (f) BA 1850 (Edinburgh) report: dates, and whether the experiment was shown or discussed | **not reached**: no search of the report was made in this session. Reason: the sources 1 and 2 and the reprint used the time; "not found" is allowed by the brief | NO |
+| (g) Reprint in Math. and Phys. Papers vol. 1 (1882), IA `mathematicalphys01kelv` | **not reached**: not opened. The Account report says James Thomson's paper is appended there with notes of 10 Feb. 1881 and 5 Nov. 1881 (Thursday and Saturday, `dates.py`); William's 1850 paper may be near. Opening it needs the page images of about 10 pages | NO |
+
+| Input | From | Citation as printed | Page | Class, label |
+|---|---|---|---|---|
+| the theory tested; "predicted" | James Thomson ("James Thomson, Esq., of Glasgow") | by title and "Transactions, Vol. XVI., Part V." | Proc. 267 | use of work, D |
+| "fundamental axiom of Carnot's Theory of the Motive Power of Heat" | Carnot | named | 267 | use of work, D |
+| the ether thermometer | Mr Robert Mansell of Glasgow (maker) | "made by Mr Robert Mansell of Glasgow" | 268 | use of work (instrument), D |
+| expansion of ether ·00151 | M. I. Pierre | "according to M. I. Pierre"; footnote "See Dixon on Heat, p. 72" | 268 | use of work, D |
+| expansion of mercury ·000179 | Regnault | "according to Regnault" | 268 | use of work, D |
+| comparison thermometer | Crichton | "a thermometer of Crichton's with an ivory scale" | 268 | use of work (instrument), D |
+| pressure apparatus | Œrsted | "Œrsted's apparatus for the compression of water" | 268 | use of work (instrument), D |
+| mercury over the bulb | Professor Forbes of Edinburgh | "Following a suggestion made to me by Professor Forbes of Edinburgh" (Phil. Mag. p. 124 only) | Phil. Mag. 124 | tie by one act (a suggestion), D |
+| vapour data for other liquids | Regnault | "Regnault's observations on vapour" | 271 | use of work, D |
+
+No relation in this table is a tie other than the William and James Thomson relation (brothers, per James p. 575 and Clausius p. 168), and the one suggestion of Forbes. A citation is not a personal tie.
+
+1. **The reading of 2 January 1849.** Two brothers; a paper "Communicated by Professor WILLIAM THOMSON" on the same day as the Account. The scene is James's reductio on perpetual motion and his four-process ice-engine, with the numbers .087, 4925, 4·97, .0075 and the doubt printed in the footnote (conservation of heat). It states that James made no experiment. Sources: L-F16-1 to L-F16-6.
+2. **The reading of 21 January 1850, and the August 1850 reprint.** William's two readings (8·1 and 16·8 atm), the table, his own remark that the agreement might be chance, and the Forbes footnote added in the Phil. Mag. Sources: L-F16-7 to L-F16-12.
+3. **A German reader's note.** Clausius, in Annalen 81 (1850), writes that the experiment confirmed James's conclusion from Carnot's principle and that he does not dispute James's priority; the 1851 text of William names his "elder brother" and the figure .0075. Sources: L-F16-14, L-F16-15. The word "predicted" is in William's 1850 print (L-F16-8) and in the reprint's note (L-F16-13), not in James's paper.
+
+- No raw reading table, no gauge calibration, no uncertainty of the pressure, no repeat of the deliberate run in William's print.
+- No date, place or signature at the end of James's paper (Trans.) or of William's paper (Proc., Phil. Mag.).
+- No source printed for 4925 thermic units per cubic foot of ice, for 1·087, or for the weight of a cubic foot of water.
+- No print of the date of issue of Trans. RSE 16 Part V or of Proc. RSE 2 no. 36.
+- Who wrote the bracketed note in the Cambridge and Dublin Math. J.
+- No answer by James Thomson or William Thomson to Clausius before 1851 in the ledger.
+- Not reached: the BA 1850 report; the 1882 reprint.
+- Earlier measurement of the lowering by pressure: not searched. "First in what I read" is the only claim this report supports. James writes (p. 577) that the variation was "never having been observed by any experimenter".
+
