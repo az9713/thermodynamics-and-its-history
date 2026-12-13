@@ -49,3 +49,7 @@ FIX AT ASSEMBLY:
 8. For chapter 17 (main session): peerage gazetted 23 Feb, not "1 Jan. 1892"; four rows from machine text to image: Thompson pp. 97, 133, 184, 220.
 9. Thomson-Maxwell tie "asks Maxwell to make specimens" has no document; kept out of the text.
 
+
+## W3 assembly (sonnet, 2026-12-13)
+
+chapter16.md built by code/ch16/assemble.py (165 edits, 31 notes, 51,128 words without comments); xref_check, symbol_scan, problems (37 checks), units and ep161 to ep166 numbers scripts all PASS. Details and the list for the main session: ch16/ASSEMBLY.md.
