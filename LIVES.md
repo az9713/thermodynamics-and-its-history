@@ -4195,3 +4195,95 @@ Rules applied: PD by age, or a Public Domain Mark; no CC BY, CC BY-SA, CC BY-NC,
 
 Not listed: any image of a lecture room, Peterhouse or Regnault's laboratory (no search made in this stage); the apparatus plates of James's and William's freezing papers are listed in `ch16-freezing.md`.
 
+---
+
+# Chapter 18 persons (from `EVIDENCE.md` REPORT 22.4, copied by script, word for word)
+
+## Marks of the S6c agent (chapter 18)
+
+- The rows of earlier chapters are not rewritten. This chapter adds **new years** for seven men (the lives report, part A: A1 Thomson, A2 Joule, A3 Clausius, A4 Rankine, A5 Helmholtz, A6 Tait, A7 Hirn). Tait and Hirn have a first sheet; they stay in the chapter only where a documented act was found (`LEDGER.md` chapter 18, mark 3).
+- Ties in print (both texts read on the image): Clausius and Thomson (20 Mar. and 12 May 1856); Joule and Clausius (20 Oct. and 16 Nov. 1856; new); Rankine and Clausius (1865 to 1866); Rankine to Joule (Sat. 11 Dec. 1852). Dispute on the discharge potential: Clausius and Helmholtz (1852 to 1854; not a priority dispute). Joint work: Thomson and Joule (1852 to 1862); the joint patent of 1854 (Thomson, Rankine, J. Thomson). No tie found: Rankine and Helmholtz; Helmholtz and Joule; Hirn and the three British men.
+- Images: see the lives report, part D (below): four portraits, the plates III and IV of the plug paper and the heads of Parts I to IV; two CC BY-NC items are excluded; no portrait of Clausius, Helmholtz or Hirn was found. W1b reads each licence.
+
+## A. New years, 1852 to 1866 (lives report, part A)
+
+Labels: IMG = compared with the page image; OCR = machine text only. Types: D = document of the time; R = later recollection; H = historian or biographer. Page numbers of Thompson (`lifeofwillthom01thomrich`, 1910, type H, with letters in print) are from the running heads of the OCR; where only OCR was read the number is inferred from the heads on both sides and marked "(OCR)".
+
+### A1. William Thomson
+- **13 Jul. 1852 (Tue.)**: letter to his sister Elizabeth: "I have a piece of news to tell you which I think will please you as much as it will surprise you. Margaret Crum has consented to be mine, and to-day we are engaged to be married." Thompson vol. 1 p. 232 (IMG, leaf 264). Type D (letter) in H (book). Home life; the same weeks as E16 (the ten days at Manchester, May 1852) and before the paper read at Belfast on 3 Sept. 1852.
+- **15 Aug. 1850 (Thu.)** (before the years, kept because it is an act toward Rankine): a diary entry "I have just written to Rankine telling him of Clausius' paper in Poggendorff" (Thompson vol. 1 p. 223, OCR; the year 1850 follows the order of entries: the next letter in the book is dated Paris, Oct. 6, 1850). **Class: act (a letter of Thomson to Rankine, 1850); the letter itself is not printed.** Type D (diary) in H.
+- **24 Jul. 1855 (Tue.)**: Thomson to Helmholtz from Creuznach, to invite him to the British Association at Glasgow (Sept.): "I would look forward on my own account with the greatest pleasure to such an opportunity of making your acquaintance, which I have been anxious to do ever since I first had the 'Erhaltung der Kraft' in my hands. I regretted extremely not having been at the Hull meeting, when I heard you had been there, and I was much disappointed, too, to lose the opportunity of seeing you when you were so good as to call on me afterwards in Glasgow" (Thompson vol. 1 p. 309, OCR). The postscript asks him to write in German. **Class: tie (first letter of the pair in the record; two earlier events named: Helmholtz at Hull (B.A. meeting of 1853) and a call at Glasgow that missed Thomson).** Type D (letter) in H.
+- **About 31 Jul. to 6 Aug. 1855**: Helmholtz goes to Creuznach; on 6 Aug. (Mon.) he writes to his wife: "He far exceeds all the great men of science with whom I have made personal acquaintance, in intelligence, and lucidity, and mobility of thought, so that I felt quite wooden beside him sometimes" (Thompson vol. 1 p. 310, OCR). Type D (letter of Helmholtz) in H. **Class: tie, first meeting (document of one side only).**
+- **12 Sept. 1855 (Wed.)**: British Association, Glasgow: Thomson "communicated no fewer than six papers" (Thompson p. 310, OCR). **Sept. 1855:** Maxwell writes to him on electricity (p. 311; not on this book's questions).
+- **1856**: the exchange with Clausius (B1) and Joule's note and Clausius's reply (B8): both in print.
+- **1860**: Tait appointed to the Edinburgh chair (Thompson vol. 1 p. 408, OCR: "Earlier in the year Forbes had retired from the Edinburgh chair of Natural Philosophy, and after some delay Tait was appointed to succeed him"). 13 Jul. 1901 (Sat.), Thomson to Chrystal: "I first became personally acquainted with Tait a short time before he was elected Professor in Edinburgh; but, I believe, not before he became a candidate for the chair" (Thompson vol. 1 p. 452, OCR). Type R (1901, 41 years after).
+- **Plug papers 1852 to 1862**: see B7.
+- **Not tested here:** the Royal Medal of 1856 (the one test was not made: no document read); the laboratory of the Glasgow years (Thompson ch. VII, p. 308 and after: not read beyond pp. 308 to 311); first dated documents with Rankine (see B5).
+
+### A2. James Prescott Joule
+- **His own words on the work with Thomson** (Reynolds, *Memoir of James Prescott Joule*, Manchester 1892, `cu31924012326009`, p. 140 (OCR "14°": the page number is read from the head "JOINT RESEARCH WITH THOMSON" and is not tested on the image); type R, a note by Joule printed in the reprint of 1885): **"My work with Thomson was chiefly experimental, performed in Manchester and the neighbourhood. We pursued the discussion of the thermal effects of fluids in motion until the experiments were interrupted by the action of the owners of the adjacent property, who, on the strength of an obsolete clause in the deed of conveyance, threatened legal proceedings, the cost of which I did not feel disposed to incur."** Reynolds (OCR, p. 139 or 140): the research "was continued, with interruptions, till 1859". **FLAG: the heads of Part III (read 21 Jun. 1860) and Part IV (read 19 Jun. 1862) are later than 1859 (IMG, B7). The two statements are not reconciled: Reynolds's "till 1859" may mean the experiments and not the printing.**
+- **Where the first experiments were made (Reynolds p. 154 or nearby, OCR):** "The Brewery in Salford, where he, with Sir William Thomson, had made the experiments on the thermal effects of fluid in motion in 1853, being sold in 1854, he had his steam engine and appliances removed to Oakfield". This agrees with Part II (1854, p. 329 IMG): "A fermenting tun 10 feet deep ... was filled with wort" (a brewery; no name printed). Type R.
+- **Summer 1855**: "at the kindly instance of Sir William Thomson, Joule resumed his experimental work on electro-magnets" (Reynolds, OCR). Type R. **Class: act (Thomson asks, Joule works); the instance itself is not in a letter read.**
+- **12 Dec. 1852**: not a Joule act; Rankine writes to Joule on 11 Dec. 1852 (B4). **20 Oct. 1856 (Mon.)**: Joule's note on Clausius (B8). **Oakfield, Moss Side**: Joule's note of 20 Oct. 1856 is dated "Oakfield, Moss Side" (OCR, p. 386). Thomson's letter of 12 May 1856 carries the head "Oakfield, Moss Side, Manchester" (B1). **FLAG: the same address on both documents. I infer that Thomson wrote from Joule's house on 12 May 1856 (Reynolds, OCR, places Joule's laboratory at Oakfield after 1854); no document read says that Thomson was there on that day.**
+
+### A3. Rudolf Clausius
+- **27 Jan. 1862 (Mon.)**, **25 Aug. 1863 (Tue.)**, **24 Apr. 1865 (Mon.)**: readings at Zurich, Samaden, Zurich (Annalen 116 p. 73, 120 p. 426, 125 p. 353; IMG; from `ch18-entropy.md`, L-S18-5, -6, -1).
+- **22 Aug. 1865 (Tue.)**: reads at Geneva (Phil. Mag. 31 p. 28 footnote, from B2).
+- **20 Mar. 1856 (Thu.)**: letter to the editors (B1); **16 Nov. 1856 (Sun.)**: reply to Joule (B8). Both are signed "Zurich" (IMG).
+- **Address:** Zurich in 1856 and 1865 (IMG; both documents).
+- Clausius to Hirn 1863: B6. Clausius to Helmholtz 1853 to 1854: B3.
+
+### A4. William John Macquorn Rankine
+- **Letter to Joule 11 Dec. 1852 (Sat.)**, **letter of 15 Nov. 1865 (Wed.)**: B4 and B2.
+- **Patent No. 2547 of 1854**, "Improvements in electrical conductors for telegraphic communication", in the names of W. Thomson, Rankine and J. Thomson: Thompson vol. 1 p. 349 (OCR): "He had in 1854, along with Rankine, taken out a patent, No. 2547, for improvements in electrical conductors for telegraphic communication, in which they proposed a stranded multiple conductor. For some reason this patent was abandoned." Appendix C list, vol. 2 p. 1275 (IMG in step 5, `EVIDENCE.md` line 2750). Type H.
+- **Dec. 1849 paper at Edinburgh**: Thompson vol. 1 p. 277 (OCR): "Rankine, a rising engineer, only three years senior to Thomson (and later his colleague at Glasgow), in December 1849 sent to the Edinburgh Royal Society a remarkable paper 'On the Mechanical Action of Heat'". Type H.
+- **Not tested here:** election to the Royal Society (2 Jun. 1853, Thu., from the task's list; no document read), the chair at Glasgow (7 Nov. 1855, task's list; no document read), and the date of "entropie" in the French print (see B2).
+
+### A5. Hermann von Helmholtz
+- **1853**: at the British Association meeting at Hull (named by Thomson, 24 Jul. 1855, OCR p. 309); a call at Glasgow, Thomson absent (same letter).
+- **1853 to 1854**: the exchange with Clausius (B3; Annalen 89 pp. 568 to 579 on the side of Clausius).
+- **24 Jul. to 6 Aug. 1855**: invited by Thomson; meets him at Creuznach (A1). Thompson says: "Thomson had in 1852 read Helmholtz's now famous memoir on the Conservation of Force; and Helmholtz, in a Konigsberg memoir, had discussed Thomson's thermodynamic papers of 1852" (Thompson vol. 1 p. 308, OCR). Type H.
+
+### A6. Peter Guthrie Tait (first sheet)
+Source: Knott, *Life and Scientific Work of Peter Guthrie Tait*, Cambridge 1911 (`lifescientificwo00knotuoft`; OCR; type H); Thompson vol. 1 (type H and R).
+- **28 Apr. 1831 (Thu.)** born at Dalkeith (Knott, OCR). **1848** to Peterhouse with W. J. Steele; coached with William Hopkins, "another of whose pupils a few years earlier was William Thomson, afterwards Tait's lifelong friend" (Knott, OCR, pp. 8 to 11 by the table of contents). **Jan. 1852**: Senior Wrangler (Knott, OCR; the exact day was not read: the text line reads "Jan. 31?, 1852" as OCR). **14 Sept. 1854 (Thu.)** Professor of Mathematics at Queen's College, Belfast (p. 12, OCR); colleagues there included Thomas Andrews and James Thomson (Kelvin's brother); with Andrews, work on ozone.
+- **Tait and Thomson:** "I first became personally acquainted with Tait a short time before he was elected Professor in Edinburgh" (Thomson, 13 Jul. 1901; Thompson vol. 1 p. 452, OCR). Chrystal to Thomson (1901, p. 451, OCR): "Tait appears as a fully indoctrinated disciple in 1862, and had apparently fully declared his position and views in his introductory lecture in Edinburgh in 1860. Before that I have no trace of him." **So no act of Tait toward Thomson, Rankine, Clausius or Joule before 1860 was found in these two books. No act toward Clausius before 1866 was found.** (A later controversy of Tait with Clausius on the discoveries of Kelvin is named in Knott pp. 18 to 19 (OCR: "the discussion with Clausius in reference to the thermo-dynamic discoveries of Kelvin"); the dates are not in the passage read and the matter is after 1866 in the books known (Tait's *Sketch of Thermodynamics*, 1868, not read): class "judgement in print, later than the chapter": **not classed**.)
+- Tait on Rankine: memoir in *Miscellaneous Scientific Papers* of Rankine, 1881, "Some special details I have had from his own lips" (`EVIDENCE.md` line 2768, type R; not re-read). The Rankine volume carries Tait's memoir on its title page: "WITH A MEMOIR OF THE AUTHOR BY P. G. TAIT, M.A." (IMG, leaf 7 of `miscellaneoussci00rank`).
+
+### A7. Gustave-Adolphe Hirn (first sheet)
+- **1862** first edition of the *Exposition analytique et expérimentale de la théorie mécanique de la chaleur*, Colmar (title page OCR; year from the IA record only). **1863**: Clausius answers an objection of Hirn, who had published two articles in the *Cosmos* (Clausius's footnotes; B6). **1865**: second edition (IA record). Hirn credits Clausius in the book (B6). **No act of Hirn toward Thomson, Joule or Rankine found.** Birth and chair: not found in this stage (no source read).
+
+## D. Public-domain image candidates (lives report, part D)
+
+Machine list: `code/ch18/step6-checks/lives/images.csv` (written by `images.py`, which prints PASS; it reads the licence fields live and asks only for the byte size of each page image). Tests for every candidate: **(a)** licence field recorded; **(b)** id is not `jstor-*`; **(c)** not Gallica or BnF; **(d)** not PD-US-only (work before 1900 or maker dead before 1955); **(e)** no CC label. Leaf URL pattern: `https://archive.org/download/ID/page/leafN_w1500.jpg`. Licence fields: `licenseurl` and `rights` empty for every candidate below; `possible-copyright-status` "NOT_IN_COPYRIGHT" (Thompson 1 and 2, Knott, Rankine, Clausius 1864) or "Public domain. The BHL considers that this work is no longer under copyright protection" (Phil. Trans. 143, 144, 150, 152) or empty (Reynolds, Phil. Mag. vol. 12). All tests passed for items 1 to 12; items 13 and 14 failed (e).
+
+**Item 1 (required): portraits.**
+| # | Person | Item and leaf | What (IMG) | Size at w1500 | Note |
+|---|---|---|---|---|---|
+| 1 | Thomson, 1852 | `lifeofwillthom01thomrich` leaf 267 (Plate IV, facing p. 232) | photogravure "[1852]" with signature "Yours very truly William Thomson", Emery Walker | 950,412 bytes | tissue guard on leaf 265; crop the plate, not the page; photographer of 1852 not named in the list of plates |
+| 2 | Tait, 1870 | `lifescientificwo00knotuoft` leaf 9 (frontispiece) | photograph by Dr Adamson of St Andrews, with signature | 113,728 bytes | small file: check the pixel size before use; **the plate "Peterhouse Group of Graduates, 1852, Tait and Steele" (to face p. 11) was not located: leaves 29 to 33 hold pp. 7 to 10; leaf 34 or later: not viewed** |
+| 3 | Joule | `cu31924012326009` leaf 9 | engraving after George Patten A.R.A., 1863, with facsimile and signature | 224,756 bytes | Patten died 1865; engraver's name not read |
+| 4 | Rankine | `miscellaneoussci00rank` leaf 10 | engraved frontispiece with signature | 572,571 bytes | engraver not read; leaf 11 shows the same plate through the tissue of the preface leaf |
+| - | Clausius, Helmholtz, Hirn | not found in this stage | no source with a portrait was opened (`abhandlungenber00claugoog`, 1864, licence NOT_IN_COPYRIGHT, was not searched for a portrait) | | |
+
+**Item 2 (required): plug plates.** `philosophicaltra1441roya` (Phil. Trans. 144, 1854), plates sit before p. 297 (OCR lines 34596 to 34617): **leaf 321 = Plate III (Chart N° 1 and Chart N° 3), leaf 323 = Plate IV (Chart N° 2 and an apparatus figure at the foot, the "fig. 1, Plate IV" of the nozzle in Part II)**; leaves 320, 322, 324 are blank with a library stamp. IMG at 260 px width; the numbers of the figures on Plate IV were **not read at full size**. Sizes 1,139,181 and 1,120,363 bytes. Engraver on the plates: "J. Basire sc." (OCR). Plate leaves of Part I (1853) were not looked for.
+
+**Item 3 (required): title pages and heads** (crop the top 40 percent of the leaf unless stated):
+| Head | Item and leaf | IMG | Bytes |
+|---|---|---|---|
+| Part I, Phil. Trans. 143, p. 357 | `philosophicaltra1431roya` leaf 375 | yes (plug agent) | 1,202,865 |
+| Part II, 144, p. 321 | `philosophicaltra1441roya` leaf 351 | yes | 1,069,231 |
+| Part III, 150, p. 325 | `philosophicaltra1501roya` leaf 371 | **yes (this stage)** | 920,595 |
+| Part IV, 152, p. 579 | `philosophicaltra1521roya` leaf 655 | **yes (this stage)** | 1,107,603 |
+| Joule's note, Phil. Mag. S.4 vol. 12, p. 385 | `londonedinburghd12lond` leaf 399 | yes | 1,182,954 |
+| Clausius's reply, same, p. 463 (lower half) | same, leaf 477 | yes | 1,082,461 |
+| Annalen 125 pp. 353 and 400 (Clausius 1865) | `sim_annalen-der-physik_1865_125_7` | leaf **not determined** in this stage | |
+| Annalen 93 p. 481 (Clausius 1854) | item **not found** (`..._1854_93_1` and `_93_3` have no record) | | |
+| Trans. R. S. Edinb. 21 p. 123 | item **not found** (`transactionsofro21roya` is the Royal Society of South Australia, a wrong item) | | |
+
+**Excluded, with the reason (failed test (e), CC BY-NC):** `londonedinburghp11maga` (Phil. Mag. S.4 vol. 11: Clausius's letter of 20 Mar. 1856 at leaf 409 = p. 389, Thomson's at leaf 469 = p. 447) and `londonedinburghp04maga` (vol. 4 Supplement: the first plug paper, p. 481, leaf 507). **For these two letters and this paper no image is a candidate: the text is quoted, the page is not shown. The B1 quotes carry the label OCR from that item and IMG from the compare view only; E17 of chapter 17 holds the same readings.**
+
+**Items 4 and 5 (optional):** the letter of 24 Jul. 1855 (Thompson vol. 1 p. 309) and the page with Thomson's letter of 13 Jul. 1852 (p. 232, leaf 264, IMG, `lifeofwillthom01thomrich`) are text pages that pass all tests; a sheet of Rankine's letter of 11 Dec. 1852 is in part 1 (B4). No other item was searched.
+
+---
+
