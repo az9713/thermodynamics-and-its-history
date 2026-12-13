@@ -1,0 +1,85 @@
+# Chapter 16 images: manifest
+
+Collected 2026-12-13 (stage W1b, chapter 16). Status: complete for this stage. 35 files are kept. Each kept file was opened with the Read tool and checked against its caption or its file title. Scratch folder for new downloads: `~/AppData/Local/Temp/claude/s/ch16/img/`.
+
+Licence rule: public domain by age of the author's death (or by publication date for anonymous works), or a Public Domain Mark. No CC BY, CC BY-SA, CC BY-NC or CC0 file. No archive.org `jstor-*` scan. No file from Gallica or the BnF. No file that is public domain only in the US. Google Books scans are used only where the work is public domain by age; the Google note is a request, not a licence.
+
+Source of each row: "new" = downloaded here, licence read from the Commons API (`extmetadata`) or the archive.org metadata. "reused" = a copy of a file already kept and checked in another chapter's manifest (named in the caveat).
+
+## A. Papers of the chapter (first pages and title page)
+
+| File | Shows | Date | Author / holder | Source | Licence | Caveat |
+|---|---|---|---|---|---|---|
+| rse16-title-page-1849.jpg | Title page, "Transactions of the Royal Society of Edinburgh, Vol. XVI", Edinburgh, 1849 | 1849 | Royal Society of Edinburgh | new: archive.org `transactionsofro16roy`, leaf 5 (`metadata`: no `licenseurl`, no `rights`) | Public domain by age (printed 1849) | Shows the volume title only. |
+| rse16-carnot-account-p541-first-page.jpg | First page of William Thomson, "An Account of Carnot's Theory of the Motive Power of Heat", p. 541 | 1849 (read 2 Jan. 1849) | William Thomson (d. 1907) | new: archive.org `transactionsofro16roy`, leaf 583 (offset +42 for this volume) | Public domain by age | Leaf verified on the page image. |
+| rse16-james-thomson-p575-first-page.jpg | First page of James Thomson, "Theoretical Considerations on the Effect of Pressure in Lowering the Freezing Point of Water", p. 575 | 1849 | James Thomson (d. 1892) | new: archive.org `transactionsofro16roy`, leaf 617 | Public domain by age | Leaf verified on the page image. |
+| phil-mag-1848-p313-thermometric-scale-first-page.jpg | Page 313 of Philosophical Magazine, ser. 3, vol. 33 no. 222 (Oct. 1848), where Thomson's "On an Absolute Thermometric Scale" begins | 1848 | William Thomson | new: archive.org `londonedinburghp33lond`, leaf 327 (offset +14) | Public domain by age | The paper begins in the lower half of the page, under the end of the previous article. Title and footnote are legible. |
+| phil-mag-1850-p123-freezing-point-first-page.jpg | Page 123 of Philosophical Magazine, ser. 3, vol. 37 (Aug. 1850), where Thomson's freezing-point paper (XII) begins | 1850 | William Thomson | new: archive.org `londonedinburg3371850lond`, leaf 137 (offset +14) | Public domain by age | The footnote says "From the Proceedings ... February 1850". |
+| proc-rse-1850-p267-freezing-point-first-page.jpg | Page 267 of Proceedings of the Royal Society of Edinburgh, vol. 2: item 4, "The Effect of Pressure in Lowering the Freezing-Point of Water ... By Professor W. Thomson, Glasgow" | 1850 | William Thomson | new: archive.org `per_proceedings-...-1850_2_36`, leaf 4 (offset +263) | Public domain by age | The Proceedings page has no date. The sitting was Monday 21 Jan. 1850 (EVIDENCE.md, ch16 step 6). |
+
+## B. Persons
+
+| File | Shows | Date | Author / holder | Source | Licence | Caveat |
+|---|---|---|---|---|---|---|
+| thomson-portrait-1852-thompson1910-leaf269.jpg | Clear half-length photograph of William Thomson, seated, with the signature "Yours very truly William Thomson" and "[1852]" | 1852 (date in brackets in the book) | photographer not named; printed by Emery Walker (process, "Ph.sc.") in S. P. Thompson's *Life of William Thomson* (1910) | new: archive.org `lifeofwilliamtho01thomuoft`, leaf 269 | Public domain by age (print of 1910; S. P. Thompson d. 1916) | The date is in brackets, so it is not certain. Use the signature as identity. Leaf 267 of the same book (also a Thomson portrait, faded) was rejected. |
+| thomson-glasgow-1860s.jpg | William Thomson, seated in a professor's gown, with a paper | 1860s (Commons) | unknown; University of Glasgow Story image UGSP00039 | reused: `ch17/img/thomson-1860s.jpg` (checked in ch17 manifest) | Public domain (PD-old) | The photograph is from Glasgow University. Identity from the Commons caption. |
+| thomson-peterhouse-dickinson-1869.jpg | Oil painting: a bearded man in a red academic gown, leaning on a table | 1869 | Lowes Cato Dickinson (1819 to 1908) | new: Commons "Lowes Cato Dickinson ... William Thomson ... 26 - Peterhouse" (Peterhouse collection) | Public domain (PD-Art; artist d. 1908) | Identity comes from the file title and the Peterhouse record. The face is not named on the image. |
+| thomson-jeens-engraving-1876.jpg | Engraved portrait of William Thomson, half-length, with the caption "Sir William Thomson" | 1876 (printed caption "Nature, Sept. 7th 1876") | engraved by C. H. Jeens from a photograph by Fergus (Glasgow); published by Macmillan | new: Commons "Portrait of Sir William Thomson (4672085)", National Library of Wales | Public domain (PD-old-100; NLW) | The Commons date of "c. 1865" is wrong: the print gives 1876. The engraver is named on the print. |
+| thomson-age22-psm-1908.png | Small oval photograph of a young man, dark hair, white collar, captioned as William Thomson at 22 | c. 1846 (sitter's age 22); magazine 1908 | unknown; *Popular Science Monthly* vol. 72 p. 191 (1908) | new: Commons "PSM V72 D191 William thomson lord kelvin at the age of twenty two" | Public domain (anonymous, published 1908) | The identity rests on the magazine caption (file title). The image itself has no name. Use with that caveat. |
+| glasgow-old-college-quadrangle-thompson1910-leaf37.jpg | "Quadrangle of the Old Glasgow College" with the caption "The rooms used as Laboratory of Natural Philosophy are in the dark corner on the right" | photograph, before 1870 (the building left the site in 1870) | photographer not named; in S. P. Thompson (1910) | new: archive.org `lifeofwilliamtho01thomuoft`, leaf 37 | Public domain by age | Shows the place where Thomson's laboratory was. The caption does not date the use. |
+| thomson-letter-1846-thompson1910-leaf197.jpg | Facsimile letter of 26 May 1846 from William Thomson to the Rev. Dr Fleming, asking for support for the Glasgow chair | 26 May 1846 | William Thomson (d. 1907); reproduced in Thompson (1910) | new: archive.org `lifeofwilliamtho01thomuoft`, leaf 197 | Public domain by age | The leaf is printed turned 90 degrees; it is shown as printed. |
+| glasgow-college-1870.jpg | Old University of Glasgow on the High Street, with the clock tower | c. 1870 | Thomas and Richard Annan (photograph); copy in Eyre-Todd (1898) | reused: `ch17/img/glasgow-college-1870.jpg` (checked in ch17 manifest) | Public domain | The caption fact "Thomson taught here from 1846" is not on the image. |
+| edinburgh-royal-institution-1829.jpg | Royal Institution, Mound, Edinburgh | 1829 | drawn by Thomas H. Shepherd, engraved by A. Cruse (*Modern Athens*, 1829) | reused: `ch17/img/edinburgh-royal-institution-1829.jpg` | Public domain | The building stood in 1850. It is not confirmed that the Royal Society of Edinburgh met there in 1849 (ch17 caveat). |
+| peterhouse-loggan-1690.jpg | Engraved view of the court of Peterhouse, "Collegium sive Domus Sancti Petri", Cambridge | 1690 | David Loggan (d. 1723) | new: Commons "Peterhouse, Cambridge by Loggan 1690 ... gbooks" (Google Books scan of *Cantabrigia Illustrata*) | Public domain (PD-old; artist d. 1723) | This is the college as engraved in 1690, not as it stood in 1848 to 1850. |
+| forbes-hill-adamson-calotype-1845.jpg | Calotype of a seated man with a book on his knee | 1845 | Hill & Adamson (David Octavius Hill d. 1870; Robert Adamson d. 1848) | new: Commons "James David Forbes by Hill" | Public domain (PD-old) | Identity of Forbes comes from the file title. The image has no caption. Forbes was in Glasgow in 1845. |
+| forbes-watson-gordon-rse-c1860.jpg | Oil portrait, James David Forbes, seated in a red chair | 1860 to 1861 | John Watson Gordon (1788 to 1864); Royal Society of Edinburgh (PCF11) | new: Commons "John Watson Gordon ... James David Forbes ... PCF11 - Royal Society of Edinburgh" | Public domain (PD-Art) | Identity from the file title and the RSE catalogue. |
+| regnault-amaury-duval-c1840.jpg | Oil portrait, seated, one hand at the chin | c. 1840 | Amaury-Duval (artist) | reused: `ch14/img/regnault-amaury-duval-c1840.jpg` (checked in ch14 manifest) | Public domain | Identity is from the Commons title only; the image has no caption. |
+| regnault-cremiere-1861-65.jpg | Carte-de-visite, Regnault seated at a table with books | 1861 to 1865 | Léon Crémière (1831 to 1872), Paris; Metropolitan Museum of Art | reused: `ch17/img/regnault-1861-65.jpg` (checked in ch17 manifest) | Public domain (PD-old) | The Commons page gives the Met Museum as the holder. |
+| regnault-laboratory-instruments-zeno-c1851.jpg | Photograph of laboratory apparatus on a bench: flasks, a bowl, a glass tube and a stand | c. 1851 | Victor Regnault (titled "Laborinstrumente", Zeno Fotografie) | new: Commons "Regnault, Victor - Laborinstrumente (Zeno Fotografie)" | Public domain (PD-old) | The room is not named as Regnault's. Use as an example of his apparatus of the period. |
+| regnault-zeno-apparatus-c1851.jpg | Heliogravure of a man at a metal vessel on a stand, with tongs | c. 1851 | Regnault (Zeno series; Dujardin heliogravure) | reused: `ch14/img/regnault-zeno-acoustic-experiment-c1851.jpg` | Public domain | The ch14 file title calls it an acoustic experiment. The image shows a metal vessel on a stand. Do not name the experiment without a source. |
+| regnault-primi-elementi-chimica-milan-1851-title.jpg | Title page, *Primi elementi di chimica* by V. Regnault, Italian edition (Masserotti), Milan, Vallardi, 1851 | 1851 | Henri-Victor Regnault (d. 1878) | new: Commons "Regnault, Henri-Victor – Cours élémentaire de chimie, 1851 – BEIC 12279181" | Public domain (PD by age) | The Commons title names the French *Cours élémentaire*. The page shows the Italian edition. The file name here uses the title shown on the page. |
+| clapeyron-photograph-after-1839.jpg | Photograph of Émile Clapeyron, seated, reading a printed sheet | after 1839 (exact date not known) | unknown; ENSMP photo credit (annales.org) | reused: `ch17/img/clapeyron.jpg` | Public domain (PD-old) | Commons says "about 1834", which cannot be right for a photograph. |
+| carnot-boilly-1813-engraving-1878.jpg | Sadi Carnot at 17, in the uniform of the École polytechnique | painting 1813; engraving 1878 | Louis-Léopold Boilly (painter, 1813); engraving printed in the 1878 edition of *Réflexions* | reused: `ch17/img/carnot-1813.jpg` (same file as `ch13/img/sadi-carnot-boilly-1813.jpg`) | Public domain | The holder of the painting is not printed. |
+| joule-eth-c1860.jpg | Close view of James Prescott Joule's face (halftone) | c. 1860 | unknown; ETH-Bibliothek Zürich (credit) | reused: `ch17/img/joule-1860.jpg` | Public domain | Identity comes from the ETH caption only. Not confirmed by a second source (ch17 caveat). |
+| joule-alfred-brothers-c1875.jpg | Carte-de-visite, Joule, handwritten "Dr Joule", imprint "A. Brothers, Manchester" | c. 1875 | Alfred Brothers (1826 to 1912); Metropolitan Museum of Art | reused: `ch15/img/joule-alfred-brothers-c1875.jpg` | Public domain (PD-old) | Handwritten name on the print. |
+| joule-collier-1882.jpg | Oil portrait, Joule, bearded | 1882 | John Collier (1850 to 1934); credit ssplprints | reused: `ch15/img/joule-collier-1882.jpg` | Public domain (PD-Art; life plus 70) | Not public domain in life-plus-100 countries until 2035 (ch15 caveat). Use with that caveat. |
+| joule-eth-c1870-engraving.jpg | Engraved portrait of Joule, caption "J. P. Joule" | c. 1870 | unknown; ETH-Bibliothek Zürich | reused: `ch15/img/joule-eth-c1870-engraving.jpg` | Public domain | Caption on the image. |
+| joule-nlw-c1875.jpg | Oval photograph of Joule, bearded | c. 1875 | Alfred Brothers; National Library of Wales | reused: `ch15/img/joule-nlw-c1875.jpg` | Public domain (PD-old-100) | Identity from the NLW catalogue record. |
+| joule-psm-1874-engraving.jpg | Wood engraving, Joule, caption "J. P. Joule" | 1874 | unknown; *Popular Science Monthly* vol. 5 p. 8 | reused: `ch15/img/joule-psm-1874-engraving.jpg` | Public domain (PD-old) | Caption on the image. |
+
+## C. Carnot and Clapeyron (the books, reused from chapter 13)
+
+| File | Shows | Date | Author | Source | Licence | Caveat |
+|---|---|---|---|---|---|---|
+| carnot-1824-p1-first-page.jpg | First page of the text of Carnot's *Réflexions sur la puissance motrice du feu* (1824) | 1824 | Sadi Carnot (d. 1832) | reused: `ch13/img/carnot-1824-p1-first-page.jpg` (Google scan, copy of the IA item) | Public domain by age | Google scan; the Google note is not a licence. |
+| carnot-1824-p38-proposition.jpg | Printed p. 38 of the 1824 book, the general proposition on the motive power of heat | 1824 | Sadi Carnot | reused: `ch13/img/carnot-1824-p38-proposition.jpg` | Public domain by age | As above. |
+| clapeyron-1834-p153-first-page.jpg | First page of Clapeyron's "Mémoire sur la puissance motrice de la chaleur", *Journal de l'École polytechnique*, XXIIIe cahier, p. 153 | 1834 | Émile Clapeyron (d. 1864) | reused: `ch13/img/clapeyron-1834-p153-first-page.jpg` (university PDF copy) | Public domain by age | The page header shows "XXIIIe Cahier". |
+| clapeyron-1834-plate-p190.jpg | Plate of Clapeyron's memoir, p. 190: Fig. 1 is the Carnot cycle in the pressure-volume plane | 1834 | Émile Clapeyron | reused: `ch13/img/clapeyron-1834-plate-p190.jpg` | Public domain by age | The plate has no engine. |
+
+## Rejected (checked, not kept)
+
+- `ia-thomson-thompson1910-leaf267`: Thomson portrait, faded, the face is barely visible. Leaf 269 is kept instead.
+- Commons "Forbes" oval photograph (`James David Forbes.jpg`, Commons licence PD): no caption on the image names the sitter. Identity rests on the file title only. Not kept.
+- Commons "George Gabriel Stokes, ante 1903 - Accademia delle Scienze di Torino" (engraving, Public domain): very low resolution; the sitter cannot be confirmed from the image. Not kept.
+- Commons "Stokes" portraits 1839, 1870 and 1857: CC BY-SA 2.0 on the file. Excluded by licence.
+- Commons "Portrait of George Gabriel Stokes (2551115803)" (Smithsonian): licence "No known copyright restrictions" (Flickr Commons). This is not a Public Domain Mark. Excluded.
+- Commons "Portrait of William Thomson, Baron Kelvin" (Smithsonian): "No known copyright restrictions". Excluded by the same rule.
+- Commons "1) Professor J. Thomson, Sr.; (2) Lord Kelvin ... in 1891 ... (3) Professor James Thomson" (Library of Congress): the licence on the file is not a clear PD mark, and the LoC holder is a US-only source. Not kept. This is the best image of James Thomson found; it needs a licence check before use.
+- Commons "Lister, Inner Quadrangle of the old college of Glasgow. Wellcome M0006515": CC BY 4.0. Excluded.
+- Commons "Henri Victor Regnault 1860s" (Mondadori reproduction): Public domain on the file, but the holder and the maker are not clear. Not kept (same decision as ch17).
+- Commons "Lord Kelvin ... Wellcome V0026630, V0028628, V0017943, M0000145", "Henri Victor Regnault. Photograph by L. Cremière & E. Hanfst Wellcome V0027066": Wellcome files, CC BY terms. Not checked further; excluded by the Wellcome rule (ch15).
+- Commons Stokes and Forbes items from Flickr and Wellcome: not used.
+- Commons "Joule-1.jpg" (photograph of Joule's Scientific Papers volumes): shows books, not Joule. Not kept.
+- Carnot 1824 and Clapeyron 1834 pages of `ch13/img/lazare-*`: Lazare Carnot, not Sadi. Not used.
+
+## Not found
+
+- A portrait of James Thomson (1822 to 1892). The Commons search gives a Collected Papers PDF (1912) but no portrait leaf; the frontispiece of `collectedpapersi00thomuoft` was not opened.
+- A portrait of Lewis Dunbar Brodie Gordon (1815 to 1876). No Commons portrait found.
+- A PD portrait of George Gabriel Stokes that the image itself confirms (the one candidate was rejected above).
+- An image of the Collège de France laboratory of Regnault (the Commons search gave only a histology laboratory of 1900s). No view of the Peterhouse rooms of 1848 to 1850 either.
+- A plate of the apparatus of William Thomson's 1850 freezing-point experiment (Phil. Mag. 1850 and Proc. RSE 2 have no plate in the pages read).
+- The title page of the Cambridge and Dublin Mathematical Journal, 1850 (archive.org `sim_cambridge-and-dublin-mathematical-journal_..._1850_5` found, not opened).
+- The Royal Society of Edinburgh's 1849 meeting room, and a print of the British Association at Edinburgh (1850).
+- The Belfast Academical Institution: only modern photographs and JSTOR scans (excluded).
+- Photographs of the Old Glasgow College from the 1869 album (`oldcollegebeingg00univiala`): found on archive.org, not opened.
