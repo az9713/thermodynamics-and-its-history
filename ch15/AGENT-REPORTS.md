@@ -31,3 +31,19 @@ FIX AT ASSEMBLY:
 10. Frame table "425 m" for the reprint stays.
 Doubts: printed corrected rows differ slightly from plain differences (0,285 vs 0,2866; 0,6680 vs 0,6678; 1,5138 vs 1,5171), each flagged in text; Holtzmann (IV) not re-derived, only form compared with Mayer; no modern comparison for Joule's 480 (rule: no modern gas table).
 
+## W2 ep155 + ep156 (sonnet, 2026-12-13)
+
+ep155_numbers.py PASS 78; ep156_numbers.py PASS 112 (with SymPy proof checks). Banned-word grep run on both; no BOM.
+
+Not found: page images of Helmholtz pp. 15 and 20 and of Koenigsberger; the Magnus and Poggendorff letters and a date of the refusal; rows of Joule's series 2-5 and the derivations of 0.04654, 0.002184, 0.8464, 0.998775; 7000 grains per pound and g not printed; no free image of the apparatus.
+
+Doubts: pamphlet's Joule numbers (452, 521, 481, 464, 479) are 0.5836-0.5854 x Joule's 774, 890, 823, 795, 820 (comparison by this book); a Paris-foot ratio 1.8 x 367/1130 = 0.5846 lies in the range, no source says Helmholtz used it; 40 rows of Table I typed from images reproduce the printed means; Joule's 0.04654 vs regression slope 0.04637; Helmholtz's last row 0.904 vs his formula 0.9807.
+
+FIX AT ASSEMBLY:
+1. Frame (15.306) wrong: 773.762 is series 2 (mercury, in air), x 0.998775 = 772.814; the water row is 773.640 -> 772.692.
+2. ch15_modern_values.py labels "773.762 as 424.52 (air)" without saying it is the mercury series.
+3. Frame (15.249) and L-H15-14: Phil. Mag. 26 p. 379 "4 deg.085" is the fall of one pound of water; Helmholtz "4 deg,085 F." is the cooling of the surrounding water; 136.5 and 22 are not on p. 379; 22 atmospheres belongs to Table III.
+4. L-H15-15 and frame: 481, 464, 479 are Helmholtz's numbers for Joule's Tables I, II, IV (823, 795, 820), not only air.
+5. ep156: 4 June 1849 is 682 days after 23 July 1847; 6 June is 684.
+6. ep155: reserved numbers (15.250)-(15.257) not in reading order.
+
