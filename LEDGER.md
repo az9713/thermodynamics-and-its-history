@@ -16808,3 +16808,1719 @@ Print dates not established: Poisson 1808 cahier (year 1808 from item metadata);
 - The Mécanique céleste sheet date and Laplace 1816 and 1823 pages: see `ch11-sound.md` (status PARTIAL when I wrote; nothing copied).
 - A unit conversion (Paris foot to metre): conversion not found in a source; none made.
 
+---
+
+# Chapter 14, "Regnault: the numbers for steam" (1840 to 1878)
+
+Copied by script (`code/ch14/ch14_copy_step6.py`), word for word, from the four step 6 reports (`EVIDENCE.md` Part 19). Cite a row of this chapter as `14:L-S14-1`, `14:L-A14-1`, `14:L-G14-1`, `14:L-V14-1`.
+
+## Marks of the S6c agent (chapter 14; written by the integration agent, not by a step 6 agent)
+
+1. **What the S6c agent compared on the page image (6 items; all agree with the reports).** Scratch folder `~/AppData/Local/Temp/claude/s/ch14/s6c/` (leaves downloaded from archive.org; the leaf rules of the reports hold on each page tested). (a) **A number.** Tome XXI p. 73 (BHL `mmoiresdelacad21memo`, leaf 107 = page + 34): "En résumé, les cinq séries d'expériences que je viens de décrire ont donné les moyennes suivantes : Première série 1,36623; Deuxième série 1,36633; Troisième série 1,36679; Quatrième série 1,36650; Cinquième série 1,36706", then "J'admettrai pour le coefficient de dilatation de l'air obtenu par ces procédés le nombre 0,003665 (1)" and "Le nombre 0,003670 donné par la cinquième série, doit être adopté dans les expériences où le gaz se dilate librement en conservant la même force élastique." Footnote 1: "M. Babinet m'a fait remarquer qu'en adoptant pour le coefficient de dilatation de l'air le nombre 0,366666....., ce coefficient se trouvait représenté par la fraction très-simple 11/30 (the fraction is printed small), qui est très-commode à employer dans les calculs." 1/0,003665 = 272,851 and 1/0,003670 = 272,480 (asserted). The first mean is printed with a thin digit (1,36623; the air report flags it A2: the 14 values give 1,366269). (b) **A number and a formula.** Tome XXI p. 726 (leaf 764 = page + 38): "Si l'on pose lambda = A, on a la loi de Watt, dont l'inexactitude est démontrée par les expériences qui précèdent"; the total heat of saturated steam "pour la température de + 10°" 610 units, at 63 degrees 625, at 100 degrees 637, at 195 degrees (air thermometer) 666; "j'ai trouvé ainsi : A = 606,5, B = 0,305; de sorte que la formule numérique est : lambda = 606,5 + 0,305.T." The text prints "625" at 63 degrees; the column of p. 727 (625,2; recomputed 625,715) was not re-read (steam report, flag). 606,5 + 0,305 x 100 = 637,0 and x 195 = 665,975 (asserted). (c) **A quote.** p. 24 (leaf 58): footnote 1: "Pendant que je me livrais à ces recherches, M. Magnus traitait la même question à Berlin. — Le mémoire de M. Magnus a été présenté à l'Académie de Berlin, le 25 novembre 1841; mon mémoire a été lu à l'Académie des sciences de Paris, le 13 décembre 1841; mais j'avais communiqué verbalement quelques résultats de mon travail dans la séance du 12 avril 1841. (Voyez les Comptes-rendus des séances de l'Académie, tome XII, page 661.) Le mémoire de M. Magnus est imprimé dans les Annales de chimie et de physique, troisième série, tome VI, page 330." (the image prints tome VI; the air report's flag A25 stands: tome IV on p. 79). The same page: "J'ai fait mes expériences par quatre procédés différents" and Rudberg's 0,3646. (d) **A date.** p. 635 (leaf 673), head "NEUVIÈME MÉMOIRE (1). SUR LES CHALEURS LATENTES DE LA VAPEUR AQUEUSE A SATURATION SOUS DIVERSES PRESSIONS"; footnote 1: "Les huitième, neuvième et dixième mémoires ont été lus à l'Académie des sciences, dans sa séance du 15 décembre 1845." (Monday, asserted). (e) **A tie quote (use of work; Regnault and Magnus).** Comptes rendus t. XVIII, 1844, p. 538 (IA `comptesrendusheb18acad`, leaf 552, page image of the first printing): "Les résultats que je présente aujourd'hui à l'Académie ne devaient être publiés que plus tard, je me proposais d'attendre que les expériences sur la force élastique de la vapeur dans les hautes températures fussent plus complètes; mais j'ai reçu ces jours derniers un Mémoire imprimé de M. Magnus, de Berlin, qui renferme des recherches analogues, entre des limites de températures moins étendues. Cette circonstance me détermine à faire connaître aujourd'hui la première partie de mes expériences, me réservant de les compléter prochainement par les expériences faites sous de plus fortes pressions." **New, not in any report:** the same page says that "le Mémoire complet que je dois publier sur cette matière" will appear "très-prochainement dans les Annales de Chimie et de Physique" and that "M. le Ministre des Travaux publics a bien voulu m'accorder un crédit spécial" (the apparatus "considérables"). So the first printing of the steam work is a note of Mon. 1 Apr. 1844 and a memoir announced for the Annales (3e série t. XI, 1844, cited by Regnault in 1845 for the table from -32 to 100 degrees; not opened: lead for step 8). (f) **A tie quote (thanks; Regnault and Izarn).** Tome XXI p. 13 (leaf 47 = page + 34): "Mais je dois témoigner d'une manière toute particulière ma reconnaissance à mon ami M. Izarn, pour le zèle et l'abnégation complète avec lesquels il m'a aidé dans cette longue série de travaux, dont quelques-uns n'étaient pas sans danger, et qui tous ont été très-pénibles, ainsi que dans les longs et fastidieux calculs numériques qui en ont été la suite." **New:** the next sentence, "A l'aide de son active coopération, il m'a été permis de terminer ces travaux en beaucoup moins de temps qu'il ne m'eût été possible de le faire, si j'avais été réduit à mes seuls efforts personnels." The pupils named just before: "MM. Bertin, Grassi, Bertrand, Lissajoux, Silbermann". The same page: the whole will be summed up "dans un rapport qui sera adressé à M. le ministre des travaux publics ... au calcul théorique des machines à vapeur". Not re-read: the other pages of the reports.
+2. **"Total heat", not "latent heat" (decision; S6a flag 1 settled).** The print calls lambda of memoir 9 "la chaleur totale" of saturated steam taken from water at 0 degrees (p. 726, mark 1b). The latent heat at 100 degrees that the report computes is 637,0 - 100,5 = 536,5 (asserted; 100,5 is Q(100) of memoir 10, p. 746). The entry's "the latent heat, with the formula 606.5 + 0.305 T" is changed: the chapter writes "total heat" for lambda and gives 536,5 as a computation from two prints. The formula is fitted to two points (100 and 195 degrees), checks at 10 and 63 degrees; Watt's law (lambda = A) and Southern's law (latent heat constant) both fail (+29 units, 4.6 per cent, and -66 units, from 100 to 195 degrees).
+3. **The two coefficients (decision).** The entry's "0.003665" is true with its conditions: the mean of series 4 (constant volume, the change of elastic force, p. 73), air at about the pressure of the atmosphere, Mariotte's law used; the free expansion (series 5) gives 0,003670. The five means differ by 0,00083 on 1 + 100 alpha. The chapter prints both with the conditions and does not write "Regnault's coefficient" as one number. Babinet's remark (11/30 = 0,3666...) is attached to 0,003665 and is not a measurement.
+4. **Priority between Regnault and Magnus (decision; air report 6.7).** The documents give: Mon. 12 Apr. 1841 (Regnault announces a direction, no number, 227 days before Magnus reads); Thu. 25 Nov. 1841 (Magnus at the Berlin Academy); Mon. 13 Dec. 1841 (Regnault's note, "environ 0,3665", 18 days after Magnus); the German editor places Magnus first by the date of the reading and does not name the 12 April announcement. Verdict kept: the direction supported, no number; who printed a number first not decided; no claim of priority is made. No tie (no letter, no visit: T6). The second round, steam: Mon. 1 Apr. 1844 (mark 1e) is a use of work, not a tie. Flag A25 (Magnus's memoir in the Annales: tome IV on p. 79, tome VI on p. 24) stays open; the volumes were not opened.
+5. **The Minister's order (decision; steam report 6.1; lives T12).** No dated document of the order was found. Documents: Regnault nominated member of the Commission centrale des machines à vapeur in **April 1843** (Daubrée 1878, IMG, type R); "1843" for the order (Le Chatelier 1910, type R); Legrand, sous-secrétaire d'État from 18 May 1839 to 20 Dec. 1847, proposes (1847 p. 4 to 5, IMG); the Minister of Public Works before 16 Dec. 1843 was Teste by the list (SEC), not by a document that names him. The entry's "1842" (DSB) is not supported. The title of tome 1 says "sur la demande" (Comptes rendus 1845; tome 1) or "sur la proposition" (tome 2): flag F14, no document tells which is exact.
+6. **Regnault and Thomson (decision).** Documents: Thomson's letters (Thompson, Life of Lord Kelvin vol. 1 pp. 124 and 128; ledger of chapter 17, event E1: 3 Mar., computed from "On Monday" in a letter of Wed. 5 Mar. 1845; the work from 15 Mar. to about 7 May 1845; asserted weekdays) and p. 226 (visit of June to Aug. 1851, E18). Regnault's side: no thanks to Thomson in the Introduction of 1847 (p. 13, mark 1f, lists others); in 1862 he names "MM. Joule, Thomson et Rankine" with no work and no date; Dumas names Thomson among the foreign professors in 1881 (type R). The chapter writes: the tie rests on Thomson's letters (type D) and one later recollection; no document in Regnault's own words. It is not written as "Thomson studied under Regnault".
+7. **Mendeleev (decision).** No tie found in a document of the time; the statement "studied under Regnault" rests on secondary texts; Salvà 2015: "very probably visited"; Mendeleev's note of 1860 cites tome 1 p. 328 (a use of work); Dumas 1881 does not name him (lives T13). The chapter does not use it as a tie (chapter 25: date only).
+8. **Other usual statements (decisions).** The chair of Gay-Lussac at the École polytechnique: supported by the minutes of 1840 (Regnault sole candidate, 51 votes; the minister's decision Fri. 11 Dec. 1840; OCR; the sitting dates not read). The chair at the Collège de France in 1841 is not Dulong's (Savart and Ampère; the decree of 21 Apr. 1841 rests on Langevin 1910, one text). Sèvres: 1852 (three recollections), not 1854. The pillage of Sèvres in 1870 and the burnt notes: three recollections, no document of the time; two quotations attributed to Regnault are Dumas's report of 1881. Death 7 years to the day after the son: 2557 days (asserted). Orphan and shop clerk: two recollections (1878, 1881). Giessen: one recollection (Dumas). The stroke: 1873 or end of 1874.
+9. **The join to chapter 13 (decision).** Chapter 13 ends by pointing to the table of four vapours of Clapeyron (p. 183; section 13.7) and to the two printed places that set Regnault against Carnot: H. Carnot's Notice of 1878, p. 79, and Laboulaye's note of Mon. 19 Apr. 1858 (use of Regnault's specific heat of air). Regnault's side of the same pair is in this chapter: **1862, Introduction p. iv: "S. Carnot a publié, en 1824, ... un ouvrage auquel on ne fit pas d'abord grande attention" and "M. Clapeyron a développé, par le calcul, l'hypothèse de Carnot"; the same words stand in the Comptes rendus of Mon. 18 Apr. 1853, pp. 677 to 678 (OCR).** Memoir 8 names Clapeyron (Journal de l'École polytechnique t. XIV p. 153) among "plusieurs autres théoriciens" who reached Roche's formula (p. 585, IMG). Both are judgements in print and uses of work; no tie between Regnault and Clapeyron was found (both sat in the Académie from Mon. 22 Mar. 1858 to Thu. 28 Jan. 1864); no tie between Regnault and Carnot. The fraction 1/20 stands in Carnot (195 against 3920 units, chapter 13) and in Regnault 1853 p. 679 ("n'est pas le 1/20 de la chaleur dépensée", IMG): the same fraction, for two different quantities; no document connects the two uses.
+10. **Numbers that conflict (none corrected silently).** 1,36623 (printed mean of series 1) against 1,366269 (14 values); 0,36457 (Rudberg's printed mean) against 0,364717 (12 values); 0,3647 (Magnus quoting Rudberg) against 0,3646; Dalton 0,392 (Regnault) against 0,39125 (proportion) and 0,3912 (Rudberg); 625,2 (formula column) against 625,715 at 63 degrees and 625 (text); 612,00 against 612,05 (t. XXVI p. 890); the CO2 volume c_p 0,3307 against 0,3297; Joule's mean 0,2296 against 0,22973; 0,2377 (1853 and 1870) against 0,2375 (1862); -10 degrees: 2,05, 2,190, 2,093; the N2 table pressure at m = 17 (a print error); 28 atm as the stated top against 27,535 atm (20926,40 mm) at 230 degrees; the SO2 coefficient 0,3902 (p. 117) against 0,3903 (p. 91), both on the image; Verdet "page 95" (image) against "page 96" (OCR).
+11. **Dates in two forms (kept, none chosen).** Regnault born Sat. 21 July 1810 (Lapparent, CTHS; not Dumas); the Collège de France decree 21 Apr. 1841 (one text); the order 1842 or 1843; Sèvres 1852 or 1854; the accident of Aug. 1856 (a fall or an accident; Regnault's own words, 1862 p. x); the stroke 1873 or end 1874; Magnus's death 4 or 5 Apr. 1870; Henri Regnault's birth 30 or 31 Oct. 1843; Legrand's birth 20 or 22 Jan. 1791 and death 25 or 26 Aug. 1848; Jamin's "jusqu'à hier"; Magnus's gas paper "1840" on p. 1 of the Annalen (a misprint for 1841; the editor says so).
+12. **Images.** The rule (PIPELINE W1b, 2026-12-12): public domain only; no CC BY, BY-SA, BY-NC or CC0; no `jstor-*` scans; no Gallica or BnF file; no file public domain in the US only. The lives report lists 9 usable files (I1 to I9) from file pages only: **no image was viewed**; W1b must read each licence template. Cautions: I1 is 263 by 354 pixels; I3 (the Met page may carry an open-access label: check); I4 (Wellcome Public Domain Mark: a mark, not a licence; the date and Hanfstaengl's dates to confirm); I7 (a Public Domain Mark note); I8 (the photographer is Jagemann on the file page and Halffter on the Vienna record: a doubt). Excluded with reasons: the Cleveland Sèvres calotype (CC0), the Met Salomé photograph (CC0), "Regnault-Vittorio-ritratto" (CC BY-SA), the BnF photograph of Henri, the Musée d'Orsay portrait (terms not checked), the Getty-sourced file, the BHL plates of tome 1 (CC BY-NC), the Carnavalet drawing (CC0). **No apparatus plate, institution, family home or title page of tome 1 or 2 was found as an allowed image** (the plates are in the BHL scans, text only by decision; tome 3 of the Google scan has no plates; the Atlas of HathiTrust 011616910 was not opened). The Google scan of tome 3 and the Académie's own PDF of Dumas's Éloge (terms not read) are the only allowed sources for a page. The Collège de France category on Commons (28 files) and Sèvres were not opened file by file.
+13. **Modern values (decision).** None is computed in this step except arithmetic of printed numbers (asserted above). Every modern value of the chapter (273.15 K for 0 degC; the pressure of steam at 100 degrees, 760 mm by the definition of the boiling point on the scale; the heat capacity of water; the speed of sound) must come from one cited table, as in chapter 13 (`code/ch13/ch13_modern_values.py`, NIST SP 811 B.8 and B.9). A comparison is labelled [comparison by this book].
+14. **Chapters 9 to 13 are integrated; chapters 11 and 12 rows are cited by id.** Reuse: Watt's experiments and Southern's constant latent heat (chapter 4: `4:L-S4-3`, `4:L-S4-4`, `4:L-S4-5`, `4:L-S4-17`); Gay-Lussac's memoir of 31 Jan. 1802 (`9:L-E9-3`; the coefficient 0,375 is in `ch09-essays.md`, not re-read); Delaroche and Bérard's 0,2669 (`11:L-H11-14`, `11:L-H11-15`); Gay-Lussac and Welter's 1,3748 (`11:L-S11-26`); Clément and Desormes's absolute zero 267.5 and 266.66 (`11:L-S11-19`); the thermometers of Dulong and Petit (`12:L-C12-6`: air 300 degrees against mercury 310 in 1815; here 7,30 at 300 degrees with 0,00375, p. 192); Clapeyron's 267 and 1/C (`13:L-K13-13`, `13:L-K13-14`); Clapeyron's use of Arago and Dulong to 224 degrees (`13:L-K13-9`); Carnot's 0,267 and 1,3748 (`13:L-T13-15`). Chapter 17 holds Clausius's use of 0,003665 and Rankine's 1/0,00364166 (`LEDGER.md` chapter 17 and `CH17-PLAN.md` line 38).
+15. **Not done by the S6c agent.** No page image was read beyond the six items of mark 1. Not opened: the Annales 1842, 1844 and 1845; Regnault 1840 to 1841; the Minister's order; any answer of Joule or Thomson to 1870; source 7; the plates; the right halves of the tables of pp. 303 to 315; the sitting dates of the Comptes rendus t. XI. The BHL scans were used for reading only.
+
+
+## Rows from the steam report (prefix L-S14; 26 rows)
+
+### L-S14-1
+- claim: Regnault's Relation is titled as made by order of the Minister of Public Works and on the proposal of the central commission of steam engines.
+- class: cross-over
+- source: V. Regnault, Relation des expériences ... pour déterminer les principales lois et les données numériques qui entrent dans le calcul des machines à vapeur, Mém. Acad. sci. Inst. France t. XXI, Paris, Firmin Didot, 1847, title of the Relation, p. 3; first printing in the Mémoires (the volume); the memoirs 1 to 10 are in the volume, earlier printings of some in other journals (part 5).
+- type: D
+- quote: "ENTREPRISES PAR ORDRE DE MONSIEUR LE MINISTRE DES TRAVAUX PUBLICS, ET SUR LA PROPOSITION DE LA COMMISSION CENTRALE DES MACHINES A VAPEUR"
+- translation: "Undertaken by order of the Minister of Public Works, and on the proposal of the central commission of steam engines" (translation by the agent)
+- edition opened: https://archive.org/download/mmoiresdelacad21memo/page/leaf37_w1300.jpg (leaf 37 = p. 3), IMG
+- note: the title gives no year and no name of the Minister or of the members of the commission. The text of the Introduction names a different proposer (L-S14-2).
+
+### L-S14-2
+- claim: The funds for the large apparatus came from the Minister of Public Works on the proposal of M. Legrand, under-secretary of State, after the author's own trial experiments had shown that the laboratory means were too small.
+- class: act
+- source: same, Introduction, pp. 4 to 5.
+- type: D
+- quote: "si M. le ministre des travaux publics, sur la proposition de M. Legrand, sous-secrétaire d'État, avec une bienveillance qui sera appréciée par tous les amis des sciences, n'avait mis à ma disposition les fonds nécessaires à l'exécution de ce long et pénible travail"
+- translation: "if the Minister of Public Works, on the proposal of M. Legrand, Under-Secretary of State, with a kindness that will be appreciated by all friends of the sciences, had not put at my disposal the funds needed for the carrying out of this long and painful work" (translation by the agent)
+- edition opened: leaf 39 (p. 5, IMG) and leaf 38 (p. 4, OCR+layout)
+- note: no year; the Minister is not named; M. Legrand has no first name. The person who proposed: the title says the commission, the text says Legrand: F1.
+
+### L-S14-3
+- claim: Regnault thanked five of his pupils and especially his friend Izarn, for aid in the experiments, some of which "n'étaient pas sans danger", and in the calculations.
+- class: tie
+- source: same, Introduction, p. 13.
+- type: D
+- quote: "j'ai été obligé de profiter de l'obligeance de plusieurs de mes élèves, parmi lesquels je me plais à citer MM. Bertin, Grassi, Bertrand, Lissajoux, Silbermann" and "mon ami M. Izarn, pour le zèle et l'abnégation complète avec lesquels il m'a aidé dans cette longue série de travaux, dont quelques-uns n'étaient pas sans danger"
+- translation: see 1.5 (translation by the agent)
+- edition opened: leaf 47 (p. 13, IMG)
+- note: one document, Regnault's side only; no first names; spelling "Lissajoux" as printed.
+
+### L-S14-4
+- claim: Regnault says the preliminary researches forced on him long series of experiments he had not foreseen, and that he had to redo the determination of many data that seemed certain.
+- class: quote
+- source: same, Introduction, p. 12 (OCR; the page image not opened).
+- type: D
+- quote: "Il m'a fallu reprendre, en effet, la détermination d'un grand nombre de données, qui, pour la plupart, paraissaient fixées avec une certitude complète par les recherches de mes prédécesseurs, et sur lesquelles les physiciens ne conservaient aucun doute."
+- translation: "I had in fact to take up again the determination of a large number of data which for the most part seemed fixed with complete certainty by the researches of my predecessors, and on which physicists kept no doubt" (translation by the agent)
+- edition opened: OCR of the BHL scan; page not compared with an image
+- note: label OCR.
+
+### L-S14-5
+- claim: Regnault wrote, at the time of the Introduction, that the three possible cases for the total heat of steam were not decided by experiment and that mechanicians had adopted the first (constant total heat).
+- class: content of a paper
+- source: same, Introduction, pp. 7 to 8.
+- type: D
+- quote: "L'expérience n'a pas décidé quelles étaient les lois qui présidaient à ces variations" (p. 7, OCR) and "les mécaniciens ont généralement adopté la première, qui est à la fois la plus simple et la plus précise" (p. 8, OCR)
+- translation: "Experiment has not decided which laws govern these variations" and "the mechanicians have generally adopted the first, which is at the same time the simplest and the most precise" (translation by the agent)
+- edition opened: OCR; layout of p. 7 not compared with an image
+- note: label OCR. The first case is Watt's law as stated at p. 642.
+
+### L-S14-6
+- claim: The eighth, ninth and tenth memoirs were read to the Académie des sciences on 15 December 1845.
+- class: date
+- source: V. Regnault, Relation des expériences, Mém. Acad. sci. t. XXI (1847), memoir 9, p. 635, footnote (1). First printing of the volume; earlier printing of the memoirs in the Comptes rendus: see part 5.
+- type: D
+- quote: "(1) Les huitième, neuvième et dixième mémoires ont été lus à l'Académie des sciences, dans sa séance du 15 décembre 1845."
+- translation: "The eighth, ninth and tenth memoirs were read to the Academy of sciences in its sitting of 15 December 1845." (translation by the agent)
+- edition opened: leaf 673, IMG (BHL `mmoiresdelacad21memo`)
+- note: the note is a note of the volume of 1847; 15 December 1845 was a Monday (Python). Whether the text printed in 1847 is the text read in 1845 is not stated.
+
+### L-S14-7
+- claim: Regnault gives the unit of heat of memoir 9 as the number of kilograms of liquid water that the heat can warm from 0 to 1 degree centigrade.
+- class: quote
+- source: same, memoir 9, p. 635.
+- type: D
+- quote: "Nous exprimerons ces quantités de chaleur, en désignant le nombre de kilogrammes d'eau liquide qu'elles sont susceptibles d'échauffer de 0° à 1° centigrade."
+- translation: "We shall express these quantities of heat by the number of kilograms of liquid water that they are able to warm from 0 to 1 degree centigrade." (translation by the agent)
+- edition opened: leaf 673, IMG
+- note: none.
+
+### L-S14-8
+- claim: Regnault calls Watt's law a hypothesis of the famous mechanician, not founded on direct experiments, and says Watt made only one experiment at a pressure below the atmosphere, "très-imparfaite".
+- class: quote (judgement in print)
+- source: same, memoir 9, p. 643.
+- type: D
+- quote: "Cette proposition, qui est connue sous le nom de loi de Watt, doit plutôt être considérée comme une hypothèse du célèbre mécanicien, car Watt ne l'établit pas sur des expériences directes : il ne fit qu'une seule expérience sous une pression plus faible que celle de l'atmosphère, et cette expérience était très-imparfaite, comme Watt le reconnaît lui-même"
+- translation: "This proposition, known under the name of Watt's law, should rather be regarded as a hypothesis of the famous mechanician, for Watt did not establish it on direct experiments: he made only one experiment under a pressure lower than that of the atmosphere, and this experiment was very imperfect, as Watt himself acknowledges." (translation by the agent)
+- edition opened: OCR of the BHL scan (page not compared with an image)
+- note: label OCR. Watt's own words quoted by Regnault in the note (pp. 643 to 645): "je n'étais nullement satisfait du résultat de cette expérience".
+
+### L-S14-9
+- claim: Regnault says that his experiments at 1 atmosphere (38 experiments after six preliminary ones) give total heats between 635,6 and 638,4 with the general mean 636,67.
+- class: content of a paper
+- source: same, memoir 9, p. 698.
+- type: D
+- quote: "Les 38 autres expériences ont donné des valeurs dont les extrêmes sont 635,6 et 638,4. La moyenne générale est de 636,67."
+- translation: "The 38 other experiments gave values whose extremes are 635.6 and 638.4. The general mean is 636.67." (translation by the agent)
+- edition opened: leaf 736, IMG
+- note: the agent's mean of the printed column (18) for experiments 7 to 44 is 636,666: agrees.
+
+### L-S14-10
+- claim: Regnault says that no author who had tried to prove Watt's law or Southern's law a priori by physical or mechanical considerations had a sound basis, and that the question can be decided only by direct experiments.
+- class: quote (judgement in print, no name given)
+- source: same, memoir 9, p. 654.
+- type: D
+- quote: "Je ne m'arrêterai pas ici à discuter ces spéculations qui reposent toujours sur des principes contestables : il est clair que la question qui nous occupe, ne peut être décidée que par des expériences directes"
+- translation: "I shall not stop here to discuss these speculations, which always rest on contestable principles: it is clear that the question that concerns us can be decided only by direct experiments." (translation by the agent)
+- edition opened: OCR
+- note: label OCR. The sentence names no person. Clapeyron is not named in memoir 9 (OCR).
+
+### L-S14-11
+- claim: Regnault states that the total heat of saturated steam is not constant, and not total-minus-T constant, so neither Watt's nor Southern's law holds, and that a true law cannot yet be sought for lack of the density of steam and the heat of non-saturated steam.
+- class: quote (result)
+- source: Relation des expériences, Mém. Acad. sci. t. XXI (1847), memoir 9, pp. 722 to 725.
+- type: D
+- quote: "La loi de Southern s'écarte donc encore davantage que la loi de Watt, des résultats numériques donnés par l'expérience directe." and "je ne pense pas que cette recherche puisse être faite actuellement avec quelque chance de succès, car il nous manque plusieurs éléments dont la connaissance me paraît absolument nécessaire à la solution du problème."
+- translation: "Southern's law therefore departs even more than Watt's law from the numerical results given by direct experiment." and "I do not think that this search can be made at present with any chance of success, for we lack several elements whose knowledge seems to me absolutely necessary to the solution of the problem." (translation by the agent)
+- edition opened: leaf 762 onwards, OCR for pp. 722 to 725 (page images of p. 726 to 728 read)
+- note: label OCR for pp. 722 to 725.
+
+### L-S14-12
+- claim: Regnault fits lambda = 606.5 + 0.305 T to two measured points (100 deg, 637; 195 deg, 666) and calls it provisional.
+- class: quote (numerical law, no derivation)
+- source: same, memoir 9, pp. 726 to 727.
+- type: D
+- quote: "Nous adopterons donc provisoirement la formule λ = 606,5 + 0,305 T, comme exprimant la loi numérique du phénomène, en attendant qu'une étude plus approfondie des propriétés des vapeurs nous permette d'établir sa véritable loi physique."
+- translation: "We shall therefore adopt provisionally the formula λ = 606.5 + 0.305 T, as expressing the numerical law of the phenomenon, until a more thorough study of the properties of vapours allows us to establish its true physical law." (translation by the agent)
+- edition opened: leaf 765, IMG
+- note: IMG. The exact fit through the two points is A = 606,474 and B = 29/95 (script).
+
+### L-S14-13
+- claim: Regnault calls 0.305 "une capacité calorifique particulière" of saturated steam, the heat needed to raise its temperature 1 degree while compressing it to keep it saturated.
+- class: quote (meaning of a coefficient)
+- source: same, memoir 9, pp. 727 to 728.
+- type: D
+- quote: "La fraction 0,305 est donc une capacité calorifique particulière de la vapeur d'eau, différente des capacités calorifiques des gaz à volume constant ou à pression constante, mais en relation intime avec ces dernières."
+- translation: "The fraction 0.305 is therefore a particular heat capacity of aqueous vapour, different from the heat capacities of gases at constant volume or at constant pressure, but closely related to the latter." (translation by the agent)
+- edition opened: leaves 765 and 766, IMG
+- note: IMG. No relation is printed.
+
+### L-S14-14
+- claim: The formula value printed for 63 degrees (625,2) does not follow from the printed constants (606,5 + 0,305 × 63 = 625,715).
+- class: finding of the agent (print inconsistency)
+- source: same, memoir 9, p. 727.
+- type: R
+- quote: "Pour T = + 63°, la formule donne λ = 625,2 / Nos expériences ont donné λ = 625,0"
+- translation: "For T = +63 degrees, the formula gives λ = 625.2 / Our experiments gave λ = 625.0" (translation by the agent)
+- edition opened: leaf 765, IMG (zoomed)
+- note: script `formula_check.py`. The p. 728 table interpolated at 63 degrees gives 625,7.
+
+### L-S14-15
+- claim: Regnault finds the specific heat of liquid water to rise with temperature: about 1,005 between 30 and 110 degrees and about 1,015 between 30 and 190 degrees, when it is 1,000 between 0 and 30.
+- class: quote (result)
+- source: Relation des expériences, Mém. Acad. sci. t. XXI (1847), memoir 10, p. 745.
+- type: D
+- quote: "La chaleur spécifique moyenne de l'eau étant représentée par 1000 entre 0° et 30°, elle devient 1005 environ, entre 30° et 110°, et à peu près 1015 entre 30° et 190°."
+- translation: "The mean specific heat of water being represented by 1000 between 0 and 30 degrees, it becomes about 1005 between 30 and 110 degrees, and nearly 1015 between 30 and 190 degrees." (translation by the agent)
+- edition opened: leaf 783 (table, IMG); sentence read in OCR
+- note: IMG for the table, OCR for the sentence. Group means recomputed: 1,00539 at T about 110, 1,01569 at T about 186 (script).
+
+### L-S14-16
+- claim: Regnault gives the formula Q = T + 0.00002 T² + 0.0000003 T³ and dQ/dT = 1 + 0.00004 T + 0.0000009 T², fitted to the two values 100.5 (0 to 100 degrees) and 203.2 (0 to 200 degrees).
+- class: quote (numerical law, no derivation)
+- source: same, memoir 10, p. 746.
+- type: D
+- quote: "Q = T + 0,00002.T² + 0,0000003 T³." and "dQ/dT = 1 + 0,00004 T + 0,0000009 T²"
+- translation: same formulas; "The quantity of heat that 1 kg of water at temperature T absorbs to warm by 1 degree will be given by the expression." (translation by the agent)
+- edition opened: OCR (p. 746), table p. 748 on image
+- note: OCR for the formulas, checked by script (A and B solve exactly from Q(100) and Q(200)).
+
+### L-S14-17
+- claim: Regnault defines the latent heat of saturated steam at T as the total heat of p. 728 minus Q, and prints 536.5 at 100 degrees.
+- class: quote (definition + number)
+- source: same, memoir 10, p. 747 and table p. 748.
+- type: D
+- quote: "Ces dernières quantités, que l'on appelle ordinairement les chaleurs latentes de la vapeur, sont données par la colonne (5) de la table."
+- translation: "These last quantities, which are usually called the latent heats of the vapour, are given by column (5) of the table." (translation by the agent)
+- edition opened: OCR (p. 747), IMG (p. 748 table)
+- note: 536,5 at 100 degrees = 637,0 − 100,5 (script).
+
+### L-S14-18
+- claim: Recomputing equation (3) of memoir 10 from the printed columns reproduces the printed c in 27 of 40 experiments; 13 experiments have a printed hot-water weight 128 to 405 g above the weight their printed c needs.
+- class: finding of the agent
+- source: same, memoir 10, pp. 742 to 745.
+- type: R
+- quote: (table; no single sentence)
+- translation: not applicable
+- edition opened: leaves 780 to 783, IMG
+- note: script `memoir10_check.py`. Cause not found.
+
+### L-S14-19
+- claim: Memoirs 8, 9 and 10 were read to the Academy of Sciences on Monday 15 December 1845.
+- class: Regnault's own statement, confirmed by the Comptes rendus
+- source: Regnault, Mém. Acad. sci. t. XXI (1847), p. 635, footnote; Comptes rendus t. XXI (1845), "Séance du lundi 15 décembre 1845", p. 1287.
+- type: D
+- quote: "Les huitième, neuvième et dixième mémoires ont été lus à l'Académie des sciences, dans sa séance du 15 décembre 1845."
+- translation: The eighth, ninth and tenth memoirs were read to the Academy of Sciences at its meeting of 15 December 1845.
+- edition opened: tome 21 leaf 673 (IMG); Comptes rendus t. XXI archive.org item `comptesrendusheb21acad` (OCR)
+- note: weekday computed by script `compare_check.py`. The Comptes rendus print only the title of the reading, not the memoir.
+
+### L-S14-20
+- claim: The first part of the experiments of memoir 8 (pressures below 100 degrees) was first printed in 1844 in the Annales de chimie et de physique.
+- class: Regnault's own statement
+- source: tome 21, p. 465, footnote.
+- type: R
+- quote: "La première partie des expériences contenues dans ce mémoire a déjà été publiée en 1844, Annales de Chimie et de Physique, 3e série, t. XI, p. 273."
+- translation: The first part of the experiments in this memoir was already published in 1844, Annales de chimie et de physique, 3rd series, vol. XI, p. 273.
+- edition opened: tome 21 (OCR; p. 465 not read on the image)
+- note: the Annales were not opened. CR t. XX p. 163 (20 January 1845) cites "3e série, t. XI, page 334" for the table "de −32 à 100 degrés".
+
+### L-S14-21
+- claim: Regnault could not obtain Roche's memoir. He says Clapeyron, August, de Wrede and Holtzmann reached the same formula by analysis. He doubts the principles of these derivations.
+- class: Regnault's own statement
+- source: tome 21, pp. 583 to 589 (IMG p. 585).
+- type: R
+- quote: "Plusieurs autres théoriciens ... arrivés par l'analyse à la même formule. Je citerai MM. Clapeyron (2), August, de Wrede, Holtzmann."
+- translation: Several other theorists reached the same formula by analysis. I shall cite Messrs Clapeyron, August, de Wrede, Holtzmann.
+- edition opened: leaf 623 (IMG)
+- note: the sentence on Roche's memoir and Dulong and Arago (Mém. Inst. t. X p. 227) is given here in sense only.
+
+### L-S14-22
+- claim: The Dulong-Arago commission of 1823 came at the request of the Minister of the Interior and presented on 30 November 1829; the American commission was constituted on 1 November 1830 at the request of S. D. Ingham.
+- class: Regnault's own statement (history)
+- source: tome 21, pp. 465 to 469.
+- type: D
+- quote: "En 1823, une commission fut chargée par l'Académie des sciences, sur la demande du ministre de l'intérieur"
+- translation: In 1823 a commission was charged by the Academy of Sciences, at the request of the Minister of the Interior.
+- edition opened: OCR
+- note: not an order to Regnault. Both dates are Mondays (script). The 30 November 1829 presentation and the 1 November 1830 date were not checked on the image.
+
+### L-S14-23
+- claim: The general table gives 760,000 mm at 100 degrees, 18746,07 mm at 224 degrees, 19097,04 mm at 225 degrees, 20926,40 mm at 230 degrees; the formula (H) reproduces each to 0,03 mm or less.
+- class: finding of the agent
+- source: tome 21, pp. 624 to 626.
+- type: R
+- quote: (table; no sentence)
+- translation: not applicable
+- edition opened: leaves 662 to 664 (IMG)
+- note: script `compare_check.py`. Flag F10 (the table head −32 against the contents list −20).
+
+### L-S14-24
+- claim: Regnault's large apparatus reached 28 atmospheres; the manometer limit was 30 atmospheres; a 25 mm iron bolt of the armature broke under a long run.
+- class: Regnault's own statement
+- source: tome 21, end of the description of the large apparatus (page number not read; OCR offset only).
+- type: R
+- quote: "Le manomètre à air libre ne permettait pas de mesurer des pressions supérieures à 30 atmosphères"
+- translation: The open-air manometer did not allow pressures above 30 atmospheres to be measured.
+- edition opened: OCR only
+- note: the bolt sentence is in sense. The number 28 comes from "jusqu'à 28 atmosphères" in the same passage.
+
+### L-S14-25
+- claim: Regnault checked his table near 100 degrees by boiling points on the Mont Pilat (Marié, December 1843), in the Pyrenees (Izarn, July and August 1844), on the Mont Blanc (Bravais and Martins, summer 1844) and on the Pichincha (Wisse, January 1844).
+- class: Regnault's own statement
+- source: tome 21, pp. 530 to 535; CR t. XX p. 163 to 166 (20 January 1845).
+- type: R
+- quote: "Une autre série de déterminations a été faite par M. Izarn, dans les Pyrénées, avec le thermomètre n° 8 et un baromètre de Fortin"
+- translation: Another series of determinations was made by M. Izarn in the Pyrenees with thermometer no. 8 and a Fortin barometer.
+- edition opened: OCR only
+- note: flag F12 (volume number of the Bravais and Martins note).
+
+### L-S14-26
+- claim: Dulong and Arago's pressure at their point no. 30 differs from Regnault's table by 3,2 per cent (at 224,15 degrees) or 3,9 per cent (at 220,33 degrees).
+- class: finding of the agent
+- source: Regnault table, pp. 625 to 626; Dulong and Arago numbers from the ch12 record (not re-read).
+- type: R
+- quote: (arithmetic)
+- translation: not applicable
+- edition opened: IMG (table); ch12 record for the D-A numbers
+- note: linear interpolation; flag F13.
+
+## Rows from the air report (prefix L-A14; 33 rows)
+
+### L-A14-1
+- claim: Regnault opens memoir 1 by saying that the coefficient of expansion of air has been measured more than any other physical number and is not yet known with sufficient precision.
+- class: content of a paper
+- source: Regnault, Relation des expériences ..., Mém. Acad. sci. t. XXI (Paris, Firmin Didot, 1847), 1er mémoire, p. 15; first printing of the volume (the memoir was printed earlier in the Annales, 3e série t. IV p. 5 and t. V p. 52, per footnote 1).
+- type: D
+- quote: "Il n'existe pas en physique d'élément numérique qui ait été soumis à un plus grand nombre de déterminations expérimentales que le coefficient de dilatation de l'air, et cependant nous ne pouvons pas dire que ce coefficient nous soit connu jusqu'à présent avec une précision suffisante."
+- translation: "There is no numerical element in physics that has been subjected to a greater number of experimental determinations than the coefficient of expansion of air, and yet we cannot say that this coefficient is known to us up to now with sufficient precision." (translation by the agent)
+- edition opened: BHL `mmoiresdelacad21memo`, leaf 49, IMG
+- note: none
+
+### L-A14-2
+- claim: Regnault states that 0,375 of Gay-Lussac was adopted by all physicists until Rudberg doubted it, and gives Rudberg's range as 364 to 365.
+- class: content of a paper
+- source: as above, 1er mémoire, p. 16; first printing of the volume.
+- type: D
+- quote: "M. Gay-Lussac fit voir, par un grand nombre d'expériences, que le coefficient de dilatation entre 0° et 100° était le même pour tous les gaz et pour les vapeurs, lorsqu'elles sont un peu éloignées de leur point de condensation, et que sa valeur était 0,375."
+- translation: "M. Gay-Lussac showed, by a great number of experiments, that the coefficient of expansion between 0° and 100° was the same for all gases and for vapours when they are a little way from their point of condensation, and that its value was 0,375." (translation by the agent)
+- edition opened: leaf 50, IMG
+- note: the page says "0,375" for the whole interval 0° to 100°, the same statement as the chapter 9 record ("0.375 per 100 degrees"). Gay-Lussac's own page was not opened here.
+
+### L-A14-3
+- claim: Regnault's note on Magnus gives three dates and the place of Magnus's memoir; it does not say that Regnault was first.
+- class: date
+- source: as above, 1er mémoire, p. 24, footnote (1); first printing of the volume.
+- type: D (Regnault's own statement; the three dates are tested against other documents in part 3)
+- quote: "Le mémoire de M. Magnus a été présenté à l'Académie de Berlin, le 25 novembre 1841; mon mémoire a été lu à l'Académie des sciences de Paris, le 13 décembre 1841; mais j'avais communiqué verbalement quelques résultats de mon travail dans la séance du 12 avril 1841. (*Voyez les Comptes-rendus des séances de l'Académie*, tome XII, page 661.)"
+- translation: see 1.2 (translation by the agent)
+- edition opened: leaf 58, IMG
+- note: weekdays (Python, script `weekdays.py`): 25 Nov. 1841 a Thursday; 13 Dec. 1841 a Monday; 12 Apr. 1841 a Monday.
+
+### L-A14-4
+- claim: Regnault says Rudberg's work "n'a jamais paru en France", gives an extract of it, and thinks Rudberg's lower numbers come from a cause of error that Rudberg did not mention.
+- class: motive
+- source: as above, pp. 16 and 33 to 34.
+- type: D (Regnault's opinion)
+- quote: "Comme le travail de Rudberg n'a jamais paru en France, il m'a semblé convenable d'en donner ici un extrait." (IMG p. 16) and "il est évident, d'ailleurs, qu'elle a échappé à son attention, par cela seul qu'il n'en a pas parlé." (OCR p. 34)
+- translation: "As the work of Rudberg has never appeared in France, it seemed fitting to me to give an extract of it here." and "it is evident, besides, that it escaped his attention, for the one reason that he did not mention it." (translation by the agent)
+- edition opened: leaf 50 IMG; p. 34 OCR
+- note: judgement in print by Regnault; no reply of Rudberg found (part 3).
+
+### L-A14-5
+- claim: Regnault says he tried Gay-Lussac's index method and could not obtain constant numbers.
+- class: act
+- source: as above, p. 66 footnote (1), continued on pp. 67 to 68.
+- type: D
+- quote: "J'ai fait également quelques expériences pour déterminer le coefficient de dilatation de l'air par le procédé de M. Gay-Lussac." ... "il me suffira de dire que je n'ai pas réussi à obtenir des nombres constants."
+- translation: "I also made a few experiments to determine the coefficient of expansion of air by the method of M. Gay-Lussac" ... "it will be enough to say that I did not succeed in obtaining constant numbers." (translation by the agent)
+- edition opened: leaf 100 IMG (first sentence), leaf 102 IMG (second)
+- note: no number is printed for these experiments, except one pair of index readings.
+
+### L-A14-6
+- claim: Regnault adopts 0,003665 for the coefficient of air deduced from the change of elastic force at constant volume and 0,003670 for free expansion at constant pressure.
+- class: content of a paper
+- source: Regnault, Relation des expériences, Mém. Acad. sci. t. XXI (1847), 1er mémoire, p. 73 and p. 119; first printing of the volume (earlier printing in the Annales, 3e série, t. IV p. 5 and t. V p. 52).
+- type: D
+- quote: "J'admettrai pour le coefficient de dilatation de l'air obtenu par ces procédés le nombre 0,003665 (1). Le nombre 0,003670 donné par la cinquième série, doit être adopté dans les expériences où le gaz se dilate librement en conservant la même force élastique."
+- translation: "I shall adopt, for the coefficient of expansion of air obtained by these methods, the number 0,003665. The number 0,003670 given by the fifth series is to be adopted in the experiments where the gas expands freely while keeping the same elastic force." (translation by the agent)
+- edition opened: BHL `mmoiresdelacad21memo`, leaf 107 (p. 73), IMG
+- note: the print gives no weighting; the mean of the five printed means is 1,36658 (script); 0,003665 is series 4's mean (1,3665) rounded.
+
+### L-A14-7
+- claim: Babinet remarked to Regnault that the number 0,366666... is the fraction 11/30.
+- class: tie
+- source: as above, p. 73 footnote (1).
+- type: D
+- quote: "M. Babinet m'a fait remarquer qu'en adoptant pour le coefficient de dilatation de l'air le nombre 0,366666....., ce coefficient se trouvait représenté par la fraction très-simple 11/30, qui est très-commode à employer dans les calculs."
+- translation: see 1c.2 (translation by the agent)
+- edition opened: leaf 107, IMG (zoom)
+- note: no date, place or letter is printed; the class is a remark by Babinet reported by Regnault in print (one document, two acts).
+
+### L-A14-8
+- claim: Regnault states his estimate of the error from the barometer alone and compares it with the spread of his results.
+- class: content of a paper
+- source: as above, pp. 70 to 71.
+- type: D
+- quote: "Ainsi l'on voit que si l'on admet que l'on ne peut pas répondre de plus de 1/10 de millimètre dans les observations barométriques, les déterminations de la dilatation de l'air seront susceptibles de présenter par cette seule cause d'erreur un maximum d'écart de 1/1000 environ. On remarquera que c'est à peu près la plus grande différence que l'on observe dans mes résultats."
+- translation: "So one sees that if one admits that one cannot answer for more than 1/10 of a millimetre in barometric observations, the determinations of the expansion of air will be liable to show, from this cause of error alone, a maximum spread of about 1/1000. It will be noted that this is about the largest difference observed in my results." (translation by the agent)
+- edition opened: leaf 105, IMG
+- note: the formula behind it is on p. 70 (IMG); SymPy confirms it.
+
+### L-A14-9
+- claim: Regnault says he made experiments on oxygen and that they gave numbers "tellement variables" that none could be used, because the mercury was altered.
+- class: act
+- source: as above, p. 77 (OCR; not read on an image).
+- type: D
+- quote: "J'ai fait plusieurs expériences sur le gaz oxygène; mais elles m'ont donné des nombres tellement variables, qu'il a été impossible d'en tirer aucun parti."
+- translation: "I made several experiments on oxygen gas; but they gave me numbers so variable that it was impossible to draw any use from them." (translation by the agent)
+- edition opened: OCR only
+- note: label OCR.
+
+### L-A14-10
+- claim: Regnault concludes that the equality of the coefficients of expansion of all gases is a limiting law, valid in extreme rarefaction.
+- class: content of a paper
+- source: as above, pp. 119 to 120.
+- type: D
+- quote: "la loi qui consiste à dire que *tous les gaz ont le même coefficient de dilatation*, peut être considérée comme une *loi limite* qui s'applique aux gaz dans un état de dilatation extrême"
+- translation: "the law that says that all gases have the same coefficient of expansion can be considered as a limiting law that applies to gases in a state of extreme rarefaction" (translation by the agent)
+- edition opened: leaf 154, IMG
+- note: none.
+
+### L-A14-11
+- claim: Regnault obtains 1,293187 g for the weight at Paris of a litre of dry air at 0° and 760 mm, 0,49 per cent below Biot and Arago's 1,299541.
+- class: content of a paper
+- source: Regnault, Relation des expériences, Mém. Acad. sci. t. XXI (1847), 3e mémoire, p. 157.
+- type: D
+- quote: "on trouve pour le poids du litre d'air dans les conditions normales 1 gr,293187, valeur notablement plus faible que celle qui a été admise jusqu'ici, d'après les expériences de MM. Biot et Arago"
+- translation: "one finds for the weight of the litre of air in the normal conditions 1,293187 g, a value notably lower than the one admitted until now from the experiments of MM. Biot and Arago" (translation by the agent)
+- edition opened: BHL `mmoiresdelacad21memo`, leaf 191, IMG
+- note: weight in grams, litre of 9,881086 litres of capacity; Paris laboratory.
+
+### L-A14-12
+- claim: Regnault gives a cause for the excess of the Biot-Arago value: water given up by the glass when moist air entered the balloon.
+- class: judgement in print
+- source: as above, p. 157 footnote (1).
+- type: D
+- quote: "il me paraît aussi très-probable que, lorsque le ballon se remplissait d'air très-voisin de la saturation, celui-ci abandonnait une nouvelle portion d'eau à la surface vitreuse"
+- translation: "it seems to me also very probable that, when the balloon filled with air very close to saturation, the air gave up a new portion of water to the glass surface" (translation by the agent)
+- edition opened: leaf 191, IMG
+- note: a probable cause, not measured.
+
+### L-A14-13
+- claim: Regnault finds the density of mercury at 0°, against water at 4°, equal to 13,59599, 13,59578 and 13,59602 for three samples, and 13595,93 g for one litre (the mean).
+- class: content of a paper
+- source: as above, pp. 160 to 162.
+- type: D
+- quote: "Ces densités peuvent être considérées comme absolument identiques."
+- translation: "These densities can be considered as absolutely identical." (translation by the agent)
+- edition opened: leaves 194 to 196, IMG
+- note: the adopted value is the mean 13,59593; the exact quotients of the printed weights are 13,59599, 13,59579 and 13,59608; flag A12.
+
+### L-A14-14
+- claim: Regnault gives the ratio of the weight of mercury to that of air at Paris as 10513,5, and 10517,3 at sea level and 45° latitude.
+- class: content of a paper
+- source: as above, p. 162.
+- type: D
+- quote: "Le rapport des poids du mercure et de l'air à la température de 0° et sous la pression de 0 m,760 observée à Paris, est donc 10513,5. Au niveau de la mer, et à la latitude de 45°, ce rapport devient de 10517,3."
+- translation: see 3.6 (translation by the agent)
+- edition opened: leaf 196, IMG
+- note: the second figure has no derivation in the print.
+
+### L-A14-15
+- claim: Regnault finds 12,7781 g for the air filling his balloon at 0° and 760 mm, from nine weighings that differ by at most 0,0065 g.
+- class: content of a paper
+- source: Regnault, Relation des expériences, Mém. Acad. sci. t. XXI (1847), 2e mémoire, p. 138.
+- type: D
+- quote: "La plus grande différence que l'on observe dans ces poids s'élève à 0 gr,0065 = 1/2000 environ."
+- translation: "The largest difference observed in these weights is 0,0065 g, about 1/2000." (translation by the agent)
+- edition opened: BHL `mmoiresdelacad21memo`, leaf 172, IMG
+- note: the mean of the nine printed values is 12,77827, not 12,7781 (flag A16).
+
+### L-A14-16
+- claim: Regnault finds that carbonic acid departs from Mariotte's law at 0° below one atmosphere and follows it at 100°.
+- class: content of a paper
+- source: as above, pp. 148 to 150.
+- type: D
+- quote: "On voit par là que, même dans les pressions plus faibles que l'atmosphère, l'acide carbonique s'écarte de la loi de Mariotte d'une manière très-marquée."
+- translation: see 2.4 (translation by the agent)
+- edition opened: leaves 182, 183, 184, IMG
+- note: flags A17b and A18.
+
+### L-A14-17
+- claim: Regnault proposes that gas densities be referred to oxygen, not to air, because the composition of air is not invariable.
+- class: judgement in print
+- source: as above, p. 138.
+- type: D
+- quote: "Cette convention est fâcheuse, car elle suppose que la composition de l'air est absolument invariable."
+- translation: "This convention is unfortunate, since it supposes the composition of air to be absolutely invariable." (translation by the agent)
+- edition opened: leaf 172, IMG
+- note: none.
+
+### L-A14-18
+- claim: Regnault defines his air thermometer as a constant-volume instrument that reads the change of elastic force, filled usually with dry air at atmospheric pressure when the bulb is in melting ice, and adopts it as the only instrument for temperatures above 100°.
+- class: content of a paper
+- source: Regnault, Relation des expériences, Mém. Acad. sci. t. XXI (1847), 4e mémoire, p. 259 (general conclusions).
+- type: D
+- quote: "le thermomètre à air est le seul instrument de mesure que l'on puisse appliquer avec confiance à la détermination des températures élevées; c'est le seul que nous emploierons à l'avenir, lorsque les températures dépasseront 100°."
+- translation: "the air thermometer is the only measuring instrument that can be applied with confidence to the determination of high temperatures; it is the only one that we shall use in future when the temperatures exceed 100°." (translation by the agent)
+- edition opened: OCR only (leaf about 295, not opened on an image)
+- note: label OCR.
+
+### L-A14-19
+- claim: Regnault finds that air, hydrogen and carbonic acid follow the same law of expansion between 0° and 350°, with different coefficients, and that the air law is independent of the initial density.
+- class: content of a paper
+- source: as above, pp. 189 to 190.
+- type: D
+- quote: "Ainsi des thermomètres construits avec ces différents gaz marcheront d'accord, pourvu que l'on calcule les températures avec le coefficient propre à chacun d'eux."
+- translation: "Thermometers made with these different gases will therefore run in agreement, provided that the temperatures are calculated with the coefficient proper to each." (translation by the agent)
+- edition opened: OCR only
+- note: label OCR; the hydrogen comparison table of p. 208 (IMG) supports it to 0,19° at 325°.
+
+### L-A14-20
+- claim: Regnault finds that Dulong and Petit's table of air against mercury thermometer was calculated with the coefficient 0,00375, and that Dulong and Petit did not test it near 100°.
+- class: judgement in print
+- source: as above, pp. 192 to 193.
+- type: D
+- quote: "il est facile de s'assurer, par la comparaison des colonnes 2 et 3 du tableau précédent, que c'est au moyen du coefficient 0,00375 que l'on a calculé les températures de la colonne 3"
+- translation: "it is easy to ascertain, by comparing columns 2 and 3 of the preceding table, that it is with the coefficient 0,00375 that the temperatures of column 3 were calculated" (translation by the agent)
+- edition opened: leaf 226 (table, IMG); the sentence in OCR
+- note: the check in 4.4 confirms it to the last digit for the rows 150 to 360.
+
+### L-A14-21
+- claim: Regnault compares the mercury thermometer in crystal with the hydrogen and air thermometers and finds it 8,23° above the gas scale at 325,3°.
+- class: content of a paper
+- source: as above, p. 208.
+- type: D
+- quote: "(t − T) +8,23" (table, series 2, last row)
+- translation: not a sentence; table value.
+- edition opened: leaf 242, IMG
+- note: flag A19 on series 1.
+
+### L-A14-22
+- claim: Regnault shows that Dulong and Petit's mean dilatation of mercury (1/5550 at 100°, 1/5425 at 200°, 1/5300 at 300°) was calculated on an air thermometer with a coefficient too large, and gives the corrected values 1/5677, 1/5550, 1/5423.
+- class: judgement in print
+- source: Regnault, Relation des expériences, Mém. Acad. sci. t. XXI (1847), 5e mémoire, pp. 272 to 273.
+- type: D
+- quote: "Les températures observées par Dulong et Petit sur le thermomètre à air, sont nécessairement inexactes, puisqu'elles ont été calculées avec un coefficient de dilatation de l'air beaucoup trop fort."
+- translation: "The temperatures observed by Dulong and Petit on the air thermometer are necessarily inexact, since they were calculated with a coefficient of dilatation of air far too large." (translation by the agent)
+- edition opened: BHL `mmoiresdelacad21memo`, leaves 308 and 309, IMG
+- note: the print does not give a percentage; the agent's figures are 0,74 per cent (printed number), 2,99 per cent after rescaling at 102,3°.
+
+### L-A14-23
+- claim: Regnault represents the absolute dilatation of mercury by δ_T = bT + cT² with log b = 4̄,2528690 and log c = 8̄,4019441 (printed as "a" and "b"), fitted to δ₁₅₀ = 0,027419 and δ₃₀₀ = 0,055973.
+- class: content of a paper
+- source: as above, p. 326.
+- type: D
+- quote: "une formule parabolique à deux termes δ_T = bT + cT²"
+- translation: "a parabolic formula with two terms" (translation by the agent)
+- edition opened: leaf 362, IMG
+- note: flag A20; recomputed b = 1,7901 × 10⁻⁴, c = 2,5222 × 10⁻⁸.
+
+### L-A14-24
+- claim: Regnault gives the table of the absolute dilatation of mercury every 10° from 0° to 350°, with δ₁₀₀ = 0,018153 and mean coefficient 1/5509 between 0° and 100°.
+- class: content of a paper
+- source: as above, p. 328.
+- type: D
+- quote: table, row T = 100: "0,018153 | 0,00018153 | 0,00018305 | 100 » | 0,000"
+- translation: table values.
+- edition opened: leaf 364, IMG
+- note: flag A21 (0,00018305 for 0,00018405).
+
+### L-A14-25
+- claim: the general table of the experiments on mercury has four series, the first three by one method of communicating columns and the fourth by another; the printed group means of T are 75,18°, 90,22°, 100,52° and 132,15° in series I.
+- class: content of a paper
+- source: as above, pp. 300 and 312; method statement p. 322 to 323.
+- type: D
+- quote: "Les points 4, qui se rapportent à la quatrième série, ont été obtenus par une méthode différente de celle qui a été suivie dans les expériences des trois premières." (OCR p. 322)
+- translation: "Points 4, which relate to the fourth series, were obtained by a method different from that followed in the experiments of the first three." (translation by the agent)
+- edition opened: leaves 336 and 348 (tables, IMG); the sentence in OCR
+- note: right halves of the tables not read.
+
+### L-A14-26
+- claim: Regnault announced to the Academy of Sciences on Mon. 12 Apr. 1841 that his direct experiments on air gave a coefficient a little larger than Rudberg's, and that a memoir would follow; no number was given.
+- class: date
+- source: Comptes rendus des séances de l'Académie des sciences, t. 12 (1841), p. 661, séance of 12 Apr. 1841.
+- type: D (minute of the séance, OCR)
+- quote: "Les nombres qu'il a obtenus pour le coefficient de dilatation de l'air sec s'éloignent peu de celui adopté par Rudberg : ils sont cependant constamment un peu plus forts."
+- translation: "The numbers that he obtained for the coefficient of dilatation of dry air differ little from the one adopted by Rudberg: they are however always a little larger." (translation by the agent)
+- edition opened: IA `comptesrendusheb12acad` (OCR text; the page image was not opened)
+- note: the 1847 footnote (p. 24) cites this page; confirmed.
+
+### L-A14-27
+- claim: Regnault read to the Academy on Mon. 13 Dec. 1841 a note with four series of coefficients for dry air, general mean "environ 0,3665", and for carbonic acid a larger coefficient.
+- class: date
+- source: Comptes rendus t. 13 (1841), séance of 13 Dec. 1841, pp. 1077 to 1079.
+- type: D (minute, OCR)
+- quote: "On voit que la moyenne générale de toutes ces expériences est environ 0,3665."
+- translation: "One sees that the general mean of all these experiments is about 0,3665." (translation by the agent)
+- edition opened: IA `comptesrendusheb13sean` (OCR)
+- note: the note has four series ("quatre procédés"), not five; explains A1.
+
+### L-A14-28
+- claim: Magnus's paper on the expansion of gases was read to the Berlin Academy on 25 Nov. 1841 and prints 0,366508 for air; Poggendorff says his results were made known on that date and that Regnault's experiments "dienen ... nur zur Bestätigung derselben".
+- class: judgement in print
+- source: Poggendorff's Annalen Bd. 55 (1842) no. 1, p. 1 (footnote) and p. 141 (editor's footnote).
+- type: D (OCR; the year on p. 1 is damaged in the OCR; the editor's note gives 1841)
+- quote: "Es konnte natürlich Hrn. Regnault nicht bekannt seyn, dass Prof. Magnus sich gleichzeitig dieselbe Aufgabe gestellt, ja schon am 25. Nov. 1841 ... seine Resultate bekannt gemacht hatte."
+- translation: see 6.5 (translation by the agent)
+- edition opened: IA `sim_annalen-der-physik_1842_55_1` (OCR)
+- note: verdict in 6.7.
+
+### L-A14-29
+- claim: Magnus says that Regnault's very detailed investigation confirmed in general his own results, that Regnault had first found a larger coefficient for hydrogen and 0,3669 for sulphurous acid, and that Regnault later took back both.
+- class: judgement in print
+- source: Poggendorff's Annalen Bd. 57 (1842) no. 10, p. 177 and its first footnote.
+- type: D (OCR)
+- quote: "Diese Resultate wurden unmittelbar nachdem ich sie hier mitgetheilt hatte, durch eine sehr ausführliche Untersuchung von Herrn Regnault in Paris im allgemeinen bestätigt"
+- translation: "These results were, immediately after I had communicated them here, confirmed in general by a very detailed investigation by M. Regnault in Paris." (translation by the agent)
+- edition opened: IA `sim_annalen-der-physik_1842_57_10` (OCR)
+
+### L-A14-30
+- claim: Regnault says in 1847 that Magnus worked on the question "en même temps que moi" and cites the Magnus memoir as Annales 3e série t. IV p. 334 (p. 79) and, in the footnote on p. 24, as t. VI p. 330.
+- class: tie
+- source: Mém. Acad. t. XXI (1847), memoir 1, pp. 24, 78 to 79.
+- type: D (IMG leaves 58, 112, 113)
+- quote: "M. Magnus, qui s'est occupé en même temps que moi de ce sujet de recherches, conclut de ses expériences (Annales de chimie et de physique, 3e série, tome IV, page 334) que l'hydrogène a un coefficient de dilatation plus petit que celui de l'air"
+- translation: "M. Magnus, who worked on this subject of research at the same time as I, concludes from his experiments ... that hydrogen has a coefficient of dilatation smaller than that of air." (translation by the agent)
+- edition opened: BHL `mmoiresdelacad21memo`, leaves 112 and 113 (zoom)
+- note: flag A25 (volume IV against volume VI).
+
+### L-A14-31
+- claim: Rudberg's twelve experiments of 1838 give a printed mean of 0,36457; the twelve printed values average 0,364717.
+- class: use of work
+- source: Rudberg, Poggendorff's Annalen Bd. 44 (1838), p. 122 to 123; Regnault 1847 p. 22.
+- type: D (OCR; the same twelve values on IMG p. 22 of Regnault)
+- quote: "Mittlerer Werth von 100 α = 0,36457."
+- translation: "Mean value of 100 α = 0,36457."
+- edition opened: IA `sim_annalen-der-physik_1838_44_5` (OCR)
+- note: flag A27; script.
+
+### L-A14-32
+- claim: Regnault gave the 1841 note and the first memoir of 1842 as four procedures, and tome XXI (1847) keeps "quatre procédés" (p. 24) while printing five series; the fifth series (free expansion, 0,36706) stands in the Annales memoir t. 5 (1842) according to the Klassiker 44 translation.
+- class: use of work
+- source: Mém. Acad. t. XXI, p. 24 (IMG) and p. 66 (IMG); C. R. t. 13 p. 1077; Klassiker 44 (OCR).
+- type: D / H
+- quote: "J'ai fait mes expériences par quatre procédés différents."
+- translation: "I made my experiments by four different procedures." (translation by the agent)
+- edition opened: BHL `mmoiresdelacad21memo` leaf 58 (IMG); IA `comptesrendusheb13sean` (OCR)
+- note: explains flag A1; the Annales t. 4 and t. 5 not opened.
+
+### L-A14-33
+- claim: Regnault, in 1847, thanks or names as lender the balance maker Deleuil and the owner Paul Thenard for the balance of the gas weighings, and a glass tube from Pelouze (Sweden, 1840) for thermometer n° 11.
+- class: tie
+- source: Mém. Acad. t. XXI, pp. 129, 160, 233 to 235 (OCR).
+- type: D (OCR)
+- quote: "Les pesées ont été faites avec une excellente balance construite par M. Deleuil, et appartenant à M. Paul Thenard"
+- translation: "The weighings were made with an excellent balance built by M. Deleuil, and belonging to M. Paul Thenard." (translation by the agent)
+- edition opened: BHL `mmoiresdelacad21memo` (OCR)
+
+## Rows from the gases report (prefix L-G14; 26 rows)
+
+### L-G14-1
+- claim: The Introduction of tome 2 is headed as read to the Académie des sciences on 18 April 1853 (Comptes rendus t. XXXVI p. 676); its text as printed in 1862 also reports events of 1855 and 1856.
+- class: date
+- source: Regnault, Mémoires de l'Académie des sciences de l'Institut impérial de France, t. XXVI (Paris, 1862), Introduction, p. iii (head), pp. viij to x (events of 1855 and 1856); first printing of tome 2.
+- type: D
+- quote: "Lue à l'Académie des Sciences le 18 avril 1853. (Comptes rendus, tome XXXVI, page 676.)"
+- translation: "Read at the Academy of Sciences on 18 April 1853. (Comptes rendus, tome XXXVI, page 676.)" (translation by the agent)
+- edition opened: BHL `mmoiresdelacad26memo`, leaf 63 (= p. iii), IMG (CC BY-NC label: not an image source)
+- note: 18 Apr. 1853 is a Monday (Python). The head may date only the first part of the text; the paragraphs that mention 1855 and 1856 (pp. ix to x) were written later.
+
+### L-G14-2
+- claim: Regnault wrote in 1862 that Carnot published in 1824 a work "auquel on ne fit pas d'abord grande attention" and that Clapeyron developed Carnot's hypothesis by calculation.
+- class: quote
+- source: Regnault, t. XXVI, Introduction, p. iv; first printing.
+- type: D
+- quote: "S. Carnot a publié, en 1824, sous le titre de *Réflexions sur la puissance motrice du feu*, un ouvrage auquel on ne fit pas d'abord grande attention ... M. Clapeyron a développé, par le calcul, l'hypothèse de Carnot"
+- translation: "S. Carnot published, in 1824, under the title Réflexions sur la puissance motrice du feu, a work to which at first no great attention was paid ... M. Clapeyron developed Carnot's hypothesis by calculation" (translation by the agent)
+- edition opened: leaf 64 (= p. iv), IMG
+- note: judgement in print, one direction. Regnault gives no title, page or year for Clapeyron's memoir here.
+
+### L-G14-3
+- claim: In 1862 Regnault named Joule, Thomson and Rankine "en Angleterre" and Mayer and Clausius "en Allemagne" as the persons who developed the mechanical theory of heat by calculation, and wrote that he himself had long set out analogous ideas in his courses.
+- class: quote
+- source: Regnault, t. XXVI, Introduction, p. vj; first printing.
+- type: D
+- quote: "MM. Joule, Thomson et Rankine en Angleterre, MM. Mayer et Clausius en Allemagne, en partant souvent de points de vue différents, ont développé par le calcul cette théorie mécanique de la chaleur ... De mon côté, depuis longtemps, j'ai exposé dans mes cours des idées analogues"
+- translation: "Messrs. Joule, Thomson and Rankine in England, Messrs. Mayer and Clausius in Germany, starting often from different points of view, have developed this mechanical theory of heat by calculation ... For my part, for a long time I have set out in my courses analogous ideas" (translation by the agent)
+- edition opened: leaf 66 (= p. vj), IMG
+- note: judgement in print (list sentence, no work named, no year). The claim about his courses is Regnault's own statement; no second document found.
+
+### L-G14-4
+- claim: Regnault stated that in the best steam engine the heat used for mechanical work is not 1/20 of the heat spent, and gave 653 - 637 = 16 units (1/40) and 653 - 619 = 34 units (a little more than 1/20) as the heat used in two engines.
+- class: content of a paper
+- source: Regnault, t. XXVI, Introduction, pp. v and vj; first printing.
+- type: D
+- quote: "la quantité de chaleur utilisée pour le travail mécanique serait 653 — 637 = 16 unités, c'est-à-dire seulement 1/40 de la quantité de chaleur donnée à la chaudière" and "dans la meilleure machine à vapeur d'eau, la chaleur utilisée pour le travail mécanique n'est pas le 1/20 de la chaleur dépensée"
+- translation: "the quantity of heat used for mechanical work would be 653 - 637 = 16 units, that is, only 1/40 of the quantity of heat given to the boiler" and "in the best steam engine, the heat used for mechanical work is not 1/20 of the heat spent" (translation by the agent)
+- edition opened: leaves 65 and 66, IMG (fractions on a crop at zoom 2)
+- note: the arithmetic of the page is checked by `weekdays.py` (16/653 = 1/40.8; 34/653 = 1/19.2).
+
+### L-G14-5
+- claim: Regnault named M. Izarn and a young mining engineer, M. Descos, attached by the Minister of Public Works for two years, as his helpers for the work after 1847, and listed nine visiting physicists who stayed in his laboratory.
+- class: tie
+- source: Regnault, t. XXVI, Introduction, p. ix; first printing.
+- type: D
+- quote: "J'ai été puissamment secondé par M. Izarn, qui m'avait déjà prêté son concours pour la première partie de mes travaux, et par un jeune ingénieur des mines, M. Descos, que M. le ministre des travaux publics a bien voulu m'adjoindre pendant deux ans"
+- translation: "I was powerfully helped by M. Izarn, who had already lent me his help for the first part of my works, and by a young mining engineer, M. Descos, whom the Minister of Public Works kindly attached to me for two years" (translation by the agent)
+- edition opened: leaf 69 (= p. ix), IMG
+- note: the nine visitors (L. Soret of Geneva, Bède of Liége, Bohn of Frankfurt, Lange of Vienna, Auspitz of Vienna, Christie of Christiania, Lubimoff of Moscow, Rubinson of Stockholm, Blaserna of Venice) are listed with no year; one direction (Regnault's side).
+
+### L-G14-6
+- claim: Regnault wrote that the memoir on the specific heats of elastic fluids was printed at the end of 1855 and that Biot presented a copy to the Académie on 1 September 1856; a grave accident in August 1856 stopped the publication of the rest for several years.
+- class: act
+- source: Regnault, t. XXVI, Introduction, p. x; first printing.
+- type: D
+- quote: "Le Mémoire sur les chaleurs spécifiques des fluides élastiques était imprimé à la fin de 1855 ; M. Biot a bien voulu en présenter un exemplaire, en mon nom, à l'Académie des sciences dans sa séance du 1er septembre 1856 (Comptes rendus, tome XLIII, page 459)"
+- translation: "The Memoir on the specific heats of elastic fluids was printed at the end of 1855; M. Biot kindly presented a copy of it, in my name, to the Academy of Sciences in its sitting of 1 September 1856 (Comptes rendus, tome XLIII, page 459)" (translation by the agent)
+- edition opened: leaf 70 (= p. x), IMG
+- note: 1 Sept. 1856 is a Monday (Python). The Comptes rendus t. 43 p. 459 is not opened here.
+
+### L-G14-7
+- claim: Regnault stated that the experiments of his programme were "à peu près terminées en 1852" and that he had announced the work as finished to the Académie in 1853 and 1855.
+- class: date
+- source: Regnault, t. XXVI, Introduction, p. x; first printing.
+- type: D
+- quote: "Les expériences qui se rapportent à ces diverses questions étaient à peu près terminées en 1852." and "travaux que j'annonçais comme terminés à l'Académie en 1853 et 1855"
+- translation: "The experiments that relate to these various questions were nearly finished in 1852." and "works that I announced as finished to the Academy in 1853 and 1855" (translation by the agent)
+- edition opened: leaf 70, IMG
+- note: statement of the author about his own work; type D for the statement, not for the fact.
+
+### L-G14-8
+- claim: Regnault stated that his experiments were designed so that they can be used "quelle que soit la théorie qui finisse par prévaloir".
+- class: quote
+- source: Regnault, t. XXVI, Introduction, p. viij; first printing.
+- type: D
+- quote: "je me suis toujours appliqué à définir, de la manière la plus précise, les conditions dans lesquelles j'opérais, afin que l'on puisse tirer parti de mes expériences, quelle que soit la théorie qui finisse par prévaloir"
+- translation: "I have always applied myself to define, in the most precise manner, the conditions in which I operated, so that one can make use of my experiments, whatever the theory that ends by prevailing" (translation by the agent)
+- edition opened: leaf 68 (= p. viij), IMG
+- note: none.
+
+### L-G14-9
+- claim: Regnault printed 0,2375 as the mean c_p of air at constant pressure, from the 33 experiments of tableau n° III.
+- class: tie
+- source: Regnault, t. XXVI, p. 107 (leaf 177); first printing.
+- type: D
+- quote: "La moyenne de tous ces résultats est 0,2375."
+- translation: "The mean of all these results is 0.2375."
+- edition opened: IMG
+- note: recomputed mean of the 33 printed values = 0,23750 (script, ok).
+
+### L-G14-10
+- claim: Regnault stated that c_p of air does not vary with temperature when temperature is read on the air thermometer.
+- class: tie
+- source: Regnault, t. XXVI, p. 298 (leaf 370), Résumé; first printing.
+- type: D
+- quote: "la chaleur spécifique de l'air atmosphérique ne varie pas sensiblement avec la température, quand celle-ci est déterminée sur le thermomètre à air."
+- translation: "the specific heat of atmospheric air does not vary appreciably with temperature, when this is determined on the air thermometer."
+- edition opened: IMG
+- note: values printed 0,23771 / 0,23741 / 0,23751 for three ranges; "identiques" is Regnault's word.
+
+### L-G14-11
+- claim: The same quantity (c_p of air, 0 to 200 degrees) is printed 0,23755 on p. 107 and 0,23751 on p. 108, p. 101 and p. 298.
+- class: tie
+- source: Regnault, t. XXVI, p. 107 and p. 108, p. 101, p. 298; first printing.
+- type: D
+- quote: "0,23755" (p. 107); "0,23751" (pp. 101, 108, 298)
+- translation: none (numbers)
+- edition opened: IMG
+- note: FLAG; the recomputed mean is 0,237515. Small (0,00004 = 0.02 per cent); no effect on 0,2375.
+
+### L-G14-12
+- claim: Regnault wrote that his experiments on the c_p of gases were finished long before Joule's published work.
+- class: judgement in print
+- source: Regnault, t. XXVI, p. 41; first printing.
+- type: D
+- quote: "toutes les expériences que je publie dans ce mémoire étaient terminées longtemps avant la publication de l'habile physicien anglais."
+- translation: "all the experiments I publish in this memoir were finished long before the publication of the skilful English physicist."
+- edition opened: OCR only (image of p. 41 not read)
+- note: re-check on the image before the book quotes it.
+
+### L-G14-13
+- claim: Regnault wrote that Laplace's explanation of the speed of sound is "an hypothesis" needing experiment, and that the direct measurements of the ratio of the two specific heats cannot be trusted.
+- class: judgement in print
+- source: Regnault, t. XXVI, p. 40; first printing.
+- type: D
+- quote: "l'explication de Laplace n'est encore aujourd'hui qu'une hypothèse, très-ingénieuse sans doute, mais qui a besoin d'être confirmée par l'expérience."
+- translation: "Laplace's explanation is still today only a hypothesis, very ingenious no doubt, but one that needs confirmation by experiment."
+- edition opened: OCR only
+- note: Regnault prints no k of his own in memoir 11 (checked in OCR and the table of contents).
+
+### L-G14-14
+- claim: In the Résumé, the printed volume-based c_p of CO2 (0,3307) differs from weight-based c_p times density (0,2169 x 1,5201 = 0,3297) by 0,0010.
+- class: tie
+- source: Regnault, t. XXVI, p. 313 (leaf 385); first printing.
+- type: D
+- quote: "0,2169 / 0,3307 / 1,5201"
+- translation: none (numbers)
+- edition opened: IMG
+- note: FLAG; every other row agrees within 0,0003 (script).
+
+### L-G14-15
+- claim: Memoir 6 states the law of compression of air as an interpolation formula in the ratio r/m = P1V1/(P0V0) with constants fitted at m = 8 and m = 16, for the start pressure P0 = 1 m of mercury.
+- class: use of work
+- source: Regnault, Mém. Acad. t. XXI (1847), pp. 417 to 428 (leaves 453 to 464; leaf = page + 36); first printing.
+- type: D
+- quote: formula as read on pp. 418, 420: r/m = 1 -/+ A(m-1) +/- B(m-1)^2 (notation only; the numbers are in the tables of the part above)
+- translation: none (numbers)
+- edition opened: IMG (pp. 418, 420), OCR (pp. 421 to 427)
+- note: Computed by `mem6_check.py`: pV departs from constant by -0,11 per cent (air, P1 = 2 m) to -1,40 per cent (air, P1 = 19,7 m); CO2 -0,85, -6,01 and -12,96 per cent; H2 +0,42 and +1,01 per cent. These are computed from the printed constants, not printed in this form by Regnault.
+
+### L-G14-16
+- claim: A true print error in the nitrogen table of memoir 6: the pressure at m = 17 prints 16,942920 (IMG) where the printed constants give 16,84292.
+- class: tie
+- source: Regnault, t. XXI, p. 425 (leaf 461); first printing.
+- type: D
+- quote: "16,942920" (IMG; the computed value is 16,84292, a difference of 0,1)
+- translation: none (numbers)
+- edition opened: IMG
+- note: FLAG. Other flags in `mem6_check.py`: mercury correction mu at z = 25 m (1,3589 computed against 1,3560 printed; the table matches mu = 0,00000462); air at m = 18 (17,702562 computed against 17,76256, OCR); CO2 at m = 14 (0,88787 against 0,887856).
+
+### L-G14-17
+- claim: Memoir 7 gives the compressibility of the mercury of the manometer as 0,000003517 per atmosphere.
+- class: tie
+- source: Regnault, t. XXI, pp. 429 to 464; first printing.
+- type: D
+- quote: "0,000003517" (OCR, page not read on an image)
+- translation: none (numbers)
+- edition opened: OCR
+- note: Consistent with mu = 0,00000463 per metre of column of memoir 6 (3,517e-6 / 0,76 = 4,6276e-6). Memoir 7 also holds the thermoelectric test of the heat released by compressing water: read in OCR only.
+
+### L-G14-18
+- claim: The sentence that names Joule, Thomson and Rankine in England and Mayer and Clausius in Germany as developers of the "théorie mécanique de la chaleur" is in the Comptes rendus of 18 April 1853, not an addition of 1862.
+- class: judgement in print
+- source: Regnault, Comptes rendus 36 (18 Apr. 1853), p. 679; first printing (Monday).
+- type: D
+- quote: "MM. Joule, Thomson et Rankine en Angleterre, MM. Mayer et Clausius en Allemagne, en partant souvent de points de vue différents, ont développé par le calcul cette théorie mécanique de la chaleur, et ils ont cherché à en déduire les lois de tous les phénomènes relatifs aux fluides élastiques." (IMG p. 679 and OCR p. 680)
+- translation: Joule, Thomson and Rankine in England, Mayer and Clausius in Germany, often starting from different points of view, have developed this mechanical theory of heat by calculation, and have tried to deduce from it the laws of all phenomena of elastic fluids.
+- edition opened: IMG
+- note: The same sentence is on p. vj of the Introduction of 1862 (Part 1). Resolves the question of Part 1.1 for this sentence.
+
+### L-G14-19
+- claim: In April 1853 Regnault prints c_p of air as constant between -30 and +225 degrees: 0,2377, 0,2379, 0,2376.
+- class: tie
+- source: Regnault, Comptes rendus 36, p. 685 (leaf 17); first printing.
+- type: D
+- quote: "Entre - 30° et + 10° 0,2377; Entre + 10 et 100 0,2379; Entre + 100 et 225 0,2376. Ainsi, contrairement aux expériences de Gay-Lussac, la chaleur spécifique de l'air ne varierait pas sensiblement avec la température."
+- translation: Between -30 and +10 degrees 0,2377; between +10 and 100, 0,2379; between +100 and 225, 0,2376. So, against the experiments of Gay-Lussac, the specific heat of air would not vary appreciably with temperature.
+- edition opened: IMG
+- note: The OCR read 226 for the last bound; the image reads 225. The four-digit 0,2375 is not in this note: the single number is "0,237". First printed 0,2375: 1862, p. 107.
+
+### L-G14-20
+- claim: In 1853 Regnault says that 0,237 is "notablement plus faible" than the 0,2669 of Delaroche and Bérard and that it comes from "plus de cent déterminations".
+- class: judgement in print
+- source: Regnault, Comptes rendus 36, pp. 685 to 686; first printing.
+- type: D
+- quote: "La chaleur spécifique 0,237 de l'air par rapport à l'eau est notablement plus faible que le nombre 0,2669 admis par Delaroche et Bérard; elle résulte de plus de cent déterminations faites dans des conditions variées." (IMG p. 685 to the word "elle ré-", OCR p. 686)
+- translation: The specific heat 0,237 of air against water is appreciably lower than the number 0,2669 accepted by Delaroche and Bérard; it results from more than a hundred determinations made in varied conditions.
+- edition opened: IMG and OCR
+- note: 0,2669 is 12,4 per cent above 0,2375.
+
+### L-G14-21
+- claim: In 1853 Regnault says that in a steam engine the heat used for work is "pas le 1/20" of the heat spent.
+- class: judgement in print
+- source: Regnault, Comptes rendus 36, p. 679; first printing.
+- type: D
+- quote: "tandis que, dans la meilleure machine à vapeur d'eau, la chaleur utilisée pour le travail mécanique n'est pas le 1/20 de la chaleur dépensée." (IMG)
+- translation: while, in the best steam engine, the heat used for mechanical work is not 1/20 of the heat spent.
+- edition opened: IMG
+- note: 16/653 = 1/40,8 and 34/653 = 1/19,2 (the two cases printed on p. 678, OCR).
+
+### L-G14-22
+- claim: In tome 3 (1870) Regnault gets the ratio m = 1,3945 and the mechanical equivalent E = 436 km 08 from the speed of sound.
+- class: use of work
+- source: Regnault, Relation des expériences, t. III (1870), p. 574 (leaf 586); first printing.
+- type: D
+- quote: "On a dans ce cas (page 557): 330m6 = 279m955 sqrt(m); d'où m = 1,3945. ... On en tire E = 436km08. Telle est la valeur de l'équivalent mécanique de la chaleur que je déduis de mes vitesses limites de propagation des ondes dans l'air atmosphérique." (IMG, the formula as in the part above)
+- translation: One has in this case (page 557): 330m6 = 279m955 sqrt(m); hence m = 1,3945. ... From it one draws E = 436 km 08. Such is the value of the mechanical equivalent of heat that I deduce from my limit speeds of propagation of waves in atmospheric air.
+- edition opened: IMG
+- note: `tome3_check.py`: (330,6/279,955)^2 = 1,39453; E = 436,087. Used c = 0,2377 (not 0,2375).
+
+### L-G14-23
+- claim: The c_p of air used in tome 3 (0,2377) is not the 1862 mean (0,2375); the difference changes E by 0,37.
+- class: tie
+- source: Regnault, t. III, p. 574 (IMG); t. XXVI, p. 107 (IMG).
+- type: D
+- quote: "c = 0,2377" (IMG)
+- translation: none (numbers)
+- edition opened: IMG
+- note: FLAG. E = 436,45 with 0,2375 and 436,07 with 0,23771 (script).
+
+### L-G14-24
+- claim: Regnault opens the wave-speed memoir by saying that scientists agree to consider heat as the result of vibratory motions, which ties calorimetry to rational mechanics.
+- class: judgement in print
+- source: Regnault, t. III (1870), memoir "Sur la vitesse de propagation des ondes", Introduction; first printing.
+- type: D
+- quote: "Cette étude prend encore un intérêt plus grand depuis que les savants s'accordent à considérer la chaleur comme le résultat produit par des mouvements vibratoires, ce qui établit une relation intime entre la calorimétrie et la mécanique rationnelle." (OCR; page not read on an image)
+- translation: This study takes on still greater interest since scientists agree to consider heat as the result produced by vibratory motions, which sets up an intimate relation between calorimetry and rational mechanics.
+- edition opened: OCR
+- note: Next sentences (OCR): the excess of the real speed over Newton's gives "le seul [moyen] que nous ayons trouvé jusqu'ici, de déterminer avec précision l'effet mécanique produit par une quantité connue de chaleur"; first experiments 1855; the conditions came only in 1862.
+
+### L-G14-25
+- claim: Regnault says that the results of his expansion experiments agree with those of Joule and Thomson, but that he explains them otherwise and draws "très-différentes" conclusions.
+- class: judgement in print
+- source: Regnault, t. III (1870), memoir "Sur la détente des gaz", p. 678 (leaf 690); first printing.
+- type: D
+- quote: "Ces résultats ne sont pas en désaccord avec ceux qui ont été observés par MM. Joule et Thomson dans des conditions analogues. Mais je les explique autrement, et je tire de mes expériences des conclusions très-différentes de celles que les physiciens anglais ont déduites des leurs." (IMG)
+- translation: These results do not disagree with those observed by Joule and Thomson in similar conditions. But I explain them otherwise, and I draw from my experiments conclusions very different from those the English physicists drew from theirs.
+- edition opened: IMG
+- note: He then transcribes Verdet's summary, from "théorie mécanique de la chaleur (page 95)" (IMG reads 95; OCR read 96). His cause: air compressed directly by the pump, temperature not equal along the tube.
+
+### L-G14-26
+- claim: Regnault denies that the principles of the ideal gas hold for a natural gas in motion.
+- class: judgement in print
+- source: Regnault, t. III, pp. 680 to 685; first printing.
+- type: D
+- quote: "je pense que l'on ne peut pas admettre, pour un gaz naturel en mouvement, les principes que l'on pose théoriquement pour le gaz idéal, lors même qu'ils seraient à peu près vrais pour le gaz naturel à l'état de repos." (OCR)
+- translation: I think one cannot admit, for a natural gas in motion, the principles that are posed theoretically for the ideal gas, even if they were about true for natural gas at rest.
+- edition opened: OCR
+- note: Also (OCR): "Je n'ai jamais réussi à observer un phénomène semblable" for the heating by friction that Joule and Thomson report; the apparent heating of his thermometer is "une déformation du réservoir".
+
+## Rows from the lives report (prefix L-V14; 25 rows)
+
+### L-V14-1
+- claim: Regnault was orphaned at 8 and worked as a shop clerk in Paris until 18.
+- record: Class: life. Source: Daubrée, C. R. 86 (1878) p. 138. Type R. IMG. Quote: "Orphelin de père et de mère dès l'âge de huit ans, et privé de ressources, il fut réduit, peu d'années après, à entrer dans une maison de commerce de Paris". Note: Dumas p. xxxix to xl (OCR) agrees; no document of the time.
+- translation: "Orphan of father and mother from the age of eight, and without resources, he was reduced, a few years later, to entering a commercial house of Paris." (translation by the agent)
+
+### L-V14-2
+- claim: Regnault left the Polytechnique second of his promotion in 1832 and entered the Ecole des mines.
+- record: Source: Daubrée p. 138. R. IMG. Quote: "le second de sa promotion, il entra, en 1832, à l'École des Mines".
+- translation: "the second of his promotion, he entered, in 1832, the Ecole des Mines." (translation by the agent)
+
+### L-V14-3
+- claim: Regnault was elected to the Académie on Mon. 6 July 1840 by 45 of 50 votes, in the seat of Robiquet.
+- record: Source: C. R. t. 11 p. 14 (by the index). D. OCR. Quote: "Au premier tour de scrutin, M. Regnault obtient 45 suffrages; M. Bussy 3; M. Fremy 2". Note: digits of the vote not compared with the image.
+- translation: "At the first ballot, M. Regnault obtains 45 votes; M. Bussy 3; M. Fremy 2." (translation by the agent)
+
+### L-V14-4
+- claim: Regnault succeeded Gay-Lussac in the chair of chemistry at the Polytechnique; the Minister's decision is dated Fri. 11 Dec. 1840.
+- record: Source: C. R. t. 11 pp. 872, 900, 978. D. OCR. Quote: "La section de Chimie présente pour candidat unique M. Regnault" and "au premier tour de scrutin M. Regnault obtient l'unanimité des suffrages". Note: sitting dates not read.
+- translation: "The section of Chemistry presents as sole candidate M. Regnault" and "at the first ballot M. Regnault obtains the unanimity of the votes." (translation by the agent)
+
+### L-V14-5
+- claim: the chair at the Collège de France (1841) was that of Savart and Ampère, not of Dulong.
+- record: Source: Laboulaye p. 141 (IMG); Dumas p. lvij (IMG); Langevin 1910 (SEC: decree of Wed. 21 Apr. 1841; "désigné à l'unanimité par l'assemblée des professeurs pour succéder à Savart"). R. Quote: "à recueillir l'héritage de Savart et d'Ampère".
+- translation: "to gather the inheritance of Savart and Ampère." (translation by the agent)
+
+### L-V14-6
+- claim: Regnault was named a member of the Commission centrale des machines à vapeur in April 1843; the order of the Minister has no day in any document read.
+- record: Source: Daubrée pp. 139 to 140. R. IMG. Quote: "dont il fut nommé membre en avril 1843".
+- translation: "of which he was named a member in April 1843." (translation by the agent)
+
+### L-V14-7
+- claim: Legrand was sous-secrétaire d'État (18 May 1839 to 20 Dec. 1847) and proposed the funds; Regnault says so himself.
+- record: Source: Regnault 1847 p. 4 to 5 (D, IMG, from `ch14-steam.md`); Annales des Mines 1839 t. 15 p. 749 (ordinance of 18 May 1839, OCR); Annales des Mines 1844 t. 5 (circular signed Legrand, 15 Dec. 1843, OCR). Quote: "sur la proposition de M. Legrand, sous-secrétaire d'État". Note: Legrand's death date 25 or 26 Aug. 1848 (sources differ).
+- translation: "on the proposal of M. Legrand, under-secretary of state." (translation by the agent)
+
+### L-V14-8
+- claim: Regnault was promoted to ingénieur en chef in Sept. 1847, after the first volume.
+- record: Source: Daubrée p. 140 and footnote ("Moniteur universel du 14 septembre 1847"). R quoting D. IMG. Quote: "la promotion exceptionnelle au grade d'Ingénieur en chef, qui suivait immédiatement la publication du premier volume". Note: the Moniteur not opened.
+- translation: "the exceptional promotion to the rank of Chief Engineer, which immediately followed the publication of the first volume." (translation by the agent)
+
+### L-V14-9
+- claim: in Aug. 1856 an accident put his life in danger and delayed his publications.
+- record: Source: Regnault 1862 p. x (D, IMG by `ch14-gases.md`): "un grave accident, dont je fus victime en août 1856, me força de renoncer pendant plusieurs années à la publication de mes anciens travaux"; Debray p. 134 (IMG): "la chute qu'il y fit en 1856". Note: "fall" is Debray's and Lapparent's word; Dumas says "accident de laboratoire".
+- translation: "a grave accident, of which I was the victim in August 1856, forced me to give up for several years the publication of my earlier works"; "the fall he made there in 1856." (translation by the agent)
+
+### L-V14-10
+- claim: Regnault directed Sèvres from 1852 (not 1854).
+- record: Source: Daubrée pp. 140 to 141. R. IMG. Quote: "fut appelé, en 1852, à la direction de la Manufacture de Sèvres, pour y succéder à l'ingénieur des Mines Ebelmen". Note: no decree found.
+- translation: "was called, in 1852, to the direction of the Manufacture of Sèvres, to succeed there the mining engineer Ebelmen." (translation by the agent)
+
+### L-V14-11
+- claim: in 1870 the laboratory at Sèvres was destroyed by the enemy.
+- record: Source: Debray p. 134 (IMG); Laboulaye p. 142 (IMG); Dumas pp. lxxj to lxxij (IMG / OCR). R. Quote: "La main brutale d'un soldat ennemi avait détruit, dans son laboratoire de Sèvres, les nombreux et précieux instruments de mesure". Note: no document of the time.
+- translation: "The brutal hand of an enemy soldier had destroyed, in his laboratory at Sèvres, the numerous and precious measuring instruments." (translation by the agent)
+
+### L-V14-12
+- claim: Henri Regnault was killed at Buzenval on 19 Jan. 1871.
+- record: Source: Laboulaye p. 142 (IMG). R. Quote: "Le 19 janvier 1871, son fils ... tombait héroïquement à Buzenval". Note: the OCR prints 1891.
+- translation: "On 19 January 1871, his son ... fell heroically at Buzenval." (translation by the agent)
+
+### L-V14-13
+- claim: Regnault died on 19 Jan. 1878; the funeral was on 22 Jan.
+- record: Source: C. R. 86 p. 127 (OCR; D): "M. F. Regnault, Membre de la Section de Chimie, décédé le 19 janvier" and "celles de M. Regnault doivent avoir lieu demain 22 janvier". Note: the print reads "F."; the place of death only in the CTHS record (REC).
+- translation: "M. F. Regnault, Member of the Section of Chemistry, deceased on 19 January" and "that of M. Regnault must take place tomorrow 22 January." (translation by the agent)
+
+### L-V14-14
+- claim: the stroke dates from 1873 (Laboulaye) or the end of 1874 (Debray, Lapparent).
+- record: Source: Laboulaye p. 142 (IMG); Debray p. 134 (IMG). R. Status: differ; unsolved.
+
+### L-V14-15
+- claim: Thomson worked with Regnault in Paris in March to May 1845.
+- record: Source: Thompson vol. 1 p. 128 (E1 of `LEDGER.md`). D. IMG (earlier session). Note: "On Monday Biot introduced me" = Mon. 3 Mar. 1845, no error.
+
+### L-V14-16
+- claim: Dumas lists Thomson among the foreign professors who worked with Regnault, and does not list Mendeleev.
+- record: Source: Dumas p. lvij. R. IMG.
+
+### L-V14-17
+- claim: Regnault announced a direction of result on 12 Apr. 1841; Magnus read his paper on 25 Nov. 1841; Regnault read his numbers on 13 Dec. 1841.
+- record: Source: `ch14-air.md` 6.7 (copied; the footnote p. 24 IMG). D. Verdict: direction supported (227 days before Magnus), no number; who printed first not decided.
+
+### L-V14-18
+- claim: on 1 Apr. 1844 Regnault published his first steam results early because a printed memoir of Magnus reached him.
+- record: Source: C. R. t. XVIII p. 538. D. IMG. Quote: "j'ai reçu ces jours derniers un Mémoire imprimé de M. Magnus, de Berlin ... Cette circonstance me détermine à faire connaître aujourd'hui la première partie de mes expériences".
+- translation: "I have received these last days a printed memoir of M. Magnus, of Berlin ... This circumstance decides me to make known today the first part of my experiments." (translation by the agent)
+
+### L-V14-19
+- claim: Gay-Lussac, Pouillet and Regnault were commissioners for one memoir of Despretz in 1840.
+- record: Source: C. R. t. 11 p. 806. D. OCR. Quote: "(Commissaires, MM. Gay-Lussac, Pouillet, Regnault.)".
+- translation: "(Commissioners, Messrs. Gay-Lussac, Pouillet, Regnault.)" (translation by the agent)
+
+### L-V14-20
+- claim: Izarn, "mon ami", helped in the experiments and the calculations; first name, post and dates not found.
+- record: Source: Regnault 1847 p. 13 (IMG, `ch14-steam.md` 1.5). D. IMG.
+- translation: "But I must express in a quite particular way my gratitude to my friend M. Izarn, for the zeal and the complete self-denial with which he helped me in this long series of works" (the full translation is in `ch14-steam.md` 1.5) (translation by the agent)
+
+### L-V14-21
+- claim: Izarn observed boiling points in the Pyrenees, 22 July to 16 Aug. 1844; his note was presented on Mon. 20 Jan. 1845.
+- record: Source: C. R. t. XX p. 163 and index p. 169 (Wikisource text); Mém. Acad. t. 21 (Wikisource page /568). D. OCR-class.
+
+### L-V14-22
+- claim: Mendeleev studied in Regnault's laboratory in 1859 to 1861.
+- record: Source: secondary texts only (SEC). Verdict: not supported by a document of the time; Mendeleev's Annalen note of 1860 cites Regnault 1847 t. 1 p. 328 (a use of work).
+
+### L-V14-23
+- claim: Magnus was born 2 May 1802 and died 4 Apr. 1870 (NDB: 5 Apr.).
+- record: Source: ADB; BBAW; NDB. SEC / REC. Differ by one day.
+
+### L-V14-24
+- claim: Henri Regnault was born on 30 or 31 Oct. 1843 (fr.wikipedia text 30, its box 31, Commons and de.wikipedia 31) and won the Prix de Rome in 1866. SEC. Cazalis 1872 not opened.
+- record: 
+
+### L-V14-25
+- claim: Regnault died seven years to the day after his son: 19 Jan. 1871 to 19 Jan. 1878 = 2557 days (script).
+- record: Source: L-V14-12 and L-V14-13. Supported by documents of both dates.
+
+## Tie events (lives report, part 5)
+
+Event format: date, place, act | class | source, type | quote | status | competing accounts. Classes: tie (an act between two persons: a meeting, a letter, work together, teaching, employment, a commission), judgement in print, use of work (a named use of a result; not a tie), dispute in print (a tie only if both directions are documented).
+Weekdays by script `dates.py` (PASS): 3 Mar. 1845 Monday; 5 Mar. 1845 Wednesday; 21 Apr. 1841 Wednesday; 18 Mar. 1844 Monday; 1 Apr. 1844 Monday; 6 July 1840 Monday; 11 Dec. 1840 Friday; 1 Sep. 1856 Monday; 24 Dec. 1877 Monday.
+
+### 5.1 Regnault and Thomson (Lord Kelvin from 1892)
+**T1. 3 Mar. (computed date of the introduction, from "On Monday" in a letter of Wed. 5 Mar.) and 15 Mar. to about 7 May 1845 (the work, from E1), Paris. Thomson is introduced to Regnault by Biot and works in his laboratory.** Class: tie (introduction; work together). Source: Thompson, Life of Lord Kelvin, vol. 1 pp. 124 and 128 (D: letters of Thomson to his father, first printing 1910): reuse of `LEDGER.md` event E1 (p. 128 compared with the page image in that session; I did not re-open it). Quote (p. 128): "It has been a very successful plan for me going to Regnault's laboratory. I always get plenty to do, and Regnault speaks a great deal to me about what he is doing, and has of late employed me in working, along with him, some of the formulas necessary for the reduction of the experiments." Status: IMG (by the earlier session; copied). The date line of the letter of "5 Mar. 1845" (OCR in E1) says: "On Monday Biot introduced me to Regnault". **The doubt of my summary (5 Mar. 1845 is a Wednesday) is solved: "Monday" is Mon. 3 Mar. 1845 (Python), two days before the letter; no error.** The start of the work, 15 Mar., is from E1 (not re-read). Regnault's side: **none in his own words** (the 1847 volume prints no thanks to Thomson; checked in the pages of the thanks, p. 13, by `ch14-steam.md` 1.5); Dumas 1881 p. lvij (IMG) lists Thomson in the laboratory (T2).
+**T2. 1881, Paris. Dumas names Thomson among the foreign professors Regnault trained.** Class: judgement in print (by the secretary of the Académie, 36 years after T1). Source: Dumas, Éloge, Mém. Acad. t. 42 p. lvij (IMG for the first lines, compared on a crop at 220 dpi, down to "Pflaunder, Nor-"; the last words from the text layer of the PDF): "Entouré de jeunes maîtres heureux de se voir associés à ses recherches, il animait de son ardeur des savants français : MM. Bertin, Reiset, Jamin, Alluard, Izarn, Descos ; des professeurs étrangers : MM. Soret, Bede, Blaserna, Lubimoff, Pflaunder, Nordenskiôld et sir William Thomson, l'illustre physicien écossais." Type R. **Mendeleev is not in this list** (see T12).
+**T3. Jun. to Aug. 1851, Paris and Florence. Thomson visits Regnault and writes for him an account of the dynamical theory of heat.** Class: tie (visit; text written for Regnault). Source: Thompson vol. 1 p. 226 (H, from letters): reuse of E18 (IMG by the earlier session; line ends cut at the gutter). Quote: "visiting Regnault in Paris, and then staying with the Blackburns in Florence, where he spent much of his time in writing out for Regnault an account of the dynamical theory of heat." **The account itself, and any reply of Regnault: not found.** Competing: none. The words of Regnault in 1862 (p. vj, IMG, from `ch14-gases.md` 1.2): "MM. Joule, Thomson et Rankine en Angleterre, MM. Mayer et Clausius en Allemagne, en partant souvent de points de vue différents, ont développé par le calcul cette théorie mécanique de la chaleur" and "De mon côté, depuis longtemps, j'ai exposé dans mes cours des idées analogues": **judgement in print, one direction (Regnault names Thomson without a work or a date).**
+**Thomson's own side after 1850:** the use of Regnault's tables by Thomson (Math. Papers vol. 1; the Joule-Thomson papers 1853 ff.) is in the chapter's other reports; not repeated here.
+
+### 5.2 Regnault and Magnus
+**T4. 12 Apr. to 13 Dec. 1841 (Paris) and 25 Nov. 1841 (Berlin). The two works on the expansion of gases.** Class: judgement in print, both directions (Regnault's footnote of 1847; Poggendorff's footnote and Magnus's own text of 1842); **not a dispute** (nobody claims priority over the other for the number 0,3665) and **no tie** (no letter, no meeting: see T6). Source: copied from `ch14-air.md` 6.7, 6.4 and 1.2 (type D; IMG for p. 24 of 1847; OCR for the German text): Regnault 1847 p. 24 (IMG): "Le mémoire de M. Magnus a été présenté à l'Académie de Berlin, le 25 novembre 1841; mon mémoire a été lu à l'Académie des sciences de Paris, le 13 décembre 1841; mais j'avais communiqué verbalement quelques résultats de mon travail dans la séance du 12 avril 1841". Poggendorff, Ann. 55 (1842) p. 141 (OCR): "Es konnte natürlich Hrn. Regnault nicht bekannt seyn, dass Prof. Magnus sich gleichzeitig dieselbe Aufgabe gestellt, ja schon am 25. Nov. 1841 ... seine Resultate bekannt gemacht hatte. Hrn. R's. Versuche dienen übrigens nur zur Bestätigung derselben." Magnus, Ann. 57 (1842) p. 177 (OCR): his results were confirmed in general by Regnault's investigation, "unmittelbar nachdem ich sie hier mitgetheilt hatte". Intervals (script of the air agent): 12 Apr. to 25 Nov. = 227 days; 25 Nov. to 13 Dec. = 18 days. **Verdict (the air agent's words, kept): Regnault communicated a direction of result on 12 Apr. 1841 (no number in the minute, C. R. t. 12 p. 661); "Magnus first" is claimed by the German editor by the date of the reading; who printed a number first is not decided by the documents.** The ADB life of Magnus (1884, p. 77 to 90, SEC) says the work of Regnault came "fast unmittelbar nach dem Bekanntwerden seiner Resultate" and that Regnault "später veranlaßt seine ersten Angaben zu berichtigen" (hydrogen; sulphurous acid), which matches Magnus's own text of 1842 (not new evidence: one tradition).
+**T5. Mon. 1 Apr. 1844, Paris (Académie des sciences). Regnault announces his first steam results because a printed memoir of Magnus has reached him.** Class: use of work (a named result of Magnus is the stated cause of an act of Regnault) and judgement in print. Not a tie by the rule (no letter, no meeting). Source: Comptes rendus t. XVIII (1844, 1er sem.) no. 14, séance du lundi 1er avril 1844, pp. 537 to 538 (D; **IMG: p. 538 compared on the page image, leaf 552**; p. 537 read in the OCR). Quote (p. 538, IMG): "Les résultats que je présente aujourd'hui à l'Académie ne devaient être publiés que plus tard, je me proposais d'attendre que les expériences sur la force élastique de la vapeur dans les hautes températures fussent plus complètes ; mais j'ai reçu ces jours derniers un Mémoire imprimé de M. Magnus, de Berlin, qui renferme des recherches analogues, entre des limites de températures moins étendues. Cette circonstance me détermine à faire connaître aujourd'hui la première partie de mes expériences". Translation by the agent: "The results that I present today to the Academy were not to be published until later; I planned to wait until the experiments on the elastic force of steam at high temperatures were more complete; but I have received these last days a printed memoir of M. Magnus, of Berlin, which contains analogous researches between narrower limits of temperature. This circumstance decides me to make known today the first part of my experiments." Also on p. 537 (OCR, quoted by the steam agent): the work is done "sur la demande de la Commission centrale des machines à vapeur" and p. 538 (IMG): "pour lesquels M. le Ministre des Travaux publics a bien voulu m'accorder un crédit spécial". **This is a document of the time that shows a cause of publication: the printed memoir of Magnus (a competitor on the same question in the same year) made Regnault publish the first part early.** Which memoir of Magnus ("Ueber die Spannkraft des Wasserdampfes", Pogg. Ann. 61, 1844): not stated on the page; not checked here. Competing accounts: none. Weekday: Monday (script).
+**T6. Regnault and Magnus: no tie found.** Searched: the three reports (`ch14-air.md`, `ch14-steam.md`, `ch14-gases.md`) for a letter, a visit, a thanks; ADB 1884 (SEC), NDB (SEC), the BBAW record (REC): none names Regnault as a visitor, host, or correspondent. **Magnus's stay in Paris, 1829** (BBAW archive record, REC: "seit 1829 in Paris bei Gelehrten wie Louis-Jacques Thenard und Joseph-Louis Gay-Lussac"; NDB, SEC: "Nach einem eher enttäuschenden Aufenthalt in Paris kehrte er 1829 endgültig nach Berlin zurück") is eleven years before Regnault's election and does not name Regnault.
+
+### 5.3 Regnault and Gay-Lussac (the new rows; the earlier life of Gay-Lussac is in `LIVES.md`)
+**T7. 1836, Paris, Ecole polytechnique. Regnault is répétiteur in the chair of Gay-Lussac.** Class: tie (employment under a chair holder). Source: Dumas, Éloge p. xli (OCR; R, 45 years after): "il rentrait à l'École polytechnique en 1836, attaché à la chaire de Gay-Lussac"; Lapparent 1896 (SEC): "répétiteur du cours de Gay-Lussac". **No document of the time (the register of the school not opened).** Gay-Lussac's side: none found (no letter, no recommendation).
+**T8. 1840, Paris. Gay-Lussac resigns the chair of chemistry at the Ecole polytechnique; the Académie presents Regnault as sole candidate; the Minister of War names him on 11 Dec. 1840.** Class: tie of succession through an official act (the vacancy by the resignation of A, the nomination of B to the same chair); **not a personal tie between the two men, no document says that Gay-Lussac chose or backed Regnault.** Source: C. R. t. 11 (1840, 2e semestre), minutes: p. 872 (by the index; the passage lies at line 43951 of the OCR) and p. 900 (header "( 9°° )" in the OCR) (D; OCR; **the sitting dates were not read: the headings are damaged**). Quotes: "M. le Ministre de la Guerre invite l'Académie à lui présenter, conformément à l'article 14 de l'Ordonnance du 30 octobre 1832, relative à l'organisation de l'École Polytechnique, un candidat pour la place de professeur de Chimie devenue vacante à cette École par suite de la démission de M. Gay-Lussac." ... "La section de Chimie présente pour candidat unique M. Regnault. Le nombre des votants est de 51 : au premier tour de scrutin M. Regnault obtient l'unanimité des suffrages." (OCR; "Si" in the print for "51": **digits not compared with the image**). Decision of 11 Dec. 1840 (Friday): p. 978 (index; OCR). **The reason of the resignation: not stated in the minutes; not found.**
+**T9. 1840, Paris (Académie des sciences). Gay-Lussac, Pouillet and Regnault are named commissioners for a memoir of Despretz on the heat absorbed in the fusion of bodies.** Class: tie (joint commission; both named in the same line). Source: C. R. t. 11 p. 806 (OCR; D): "(Commissaires, MM. Gay-Lussac , Pouillet, Regnault.)". The report of the commission: not found. The sitting date: not read (damaged heading), so after 6 July 1840 only if Regnault was already a member (a commissioner must be a member): **the line shows Regnault as a member by the date of this sitting; the date is between 6 July and Dec. 1840 by the page position (p. 806 lies before p. 872).**
+**T10. Gay-Lussac in the work of Regnault (use of work and judgement in print; not a tie).** 1847 p. 15 to 16 (IMG, `ch14-air.md` 1.2): the coefficient 0,375 of 1802 named as the starting point of the question; `ch14-steam.md` line 200: Regnault says he found nowhere the details of the experiments for the number 650 attributed to Gay-Lussac and to Clément and Desormes ("On trouve, dans le Traité de Physique de M. Biot, t. IV, page 713, que M. Gay-Lussac, d'un côté, MM. Clément et Desormes, de l'autre, ont obtenu le même nombre 650. Je n'ai trouvé nulle part les d..." as quoted there): **a judgement in print of Regnault on a tradition, one direction.** The 1862 mention of the gas that doubles its volume (`ch14-gases.md` line 49): the page does not name Gay-Lussac (one document).
+
+### 5.4 Regnault and Izarn
+Izarn's first name, post and dates: **not found** (an inspector general of the Université named Joseph Izarn, 1766 to 1847, appears in a search; the record is a different person: born 1766, retired 1817, no tie to Regnault. **Not used.**)
+**T11. 1844 to 1862, Paris and the Pyrenees. Izarn helps Regnault in the experiments and the calculations.** Class: tie (work together; "mon ami"). Documents (all D):
+- C. R. t. XX (1845, 1er sem.), séance du lundi 20 janvier 1845, p. 163: Regnault presents the note of Bravais and Martins and the "Note sur la température de l'ébullition de l'eau à différentes hauteurs dans les Pyrénées; par M. Izarn" (table of contents of t. XX, p. 169, Wikisource text of the index, OCR-class); Regnault says Izarn assisted him "dans toutes mes expériences sur les vapeurs avec autant d'habileté que de zèle" (CR t. XX pp. 163 to 166, OCR, by `ch14-steam.md` line 563). Izarn's own series: Pyrenees, 22 July to 16 Aug. 1844 (dates printed: Mon. 22 July 1844, 23 July, 27 July, 12, 15 and 16 Aug. 1844; thermometer no. 8; Fortin barometer).
+- Regnault 1847, tome 1, p. 13 (IMG, `ch14-steam.md` 1.5): "Mais je dois témoigner d'une manière toute particulière ma reconnaissance à mon ami M. Izarn, pour le zèle et l'abnégation complète avec lesquels il m'a aidé dans cette longue série de travaux, dont quelques-uns n'étaient pas sans danger, et qui tous ont été très-pénibles, ainsi que dans les longs et fastidieux calculs numériques qui en ont été la suite."
+- Regnault 1847, Mém. Acad. t. 21, the page of the Pyrenees series (Wikisource page "Mémoires de l'Académie des sciences, Tome 21.djvu/568", text, not compared with an image; printed page by `ch14-steam.md` pp. 530 to 535): "Une autre série de déterminations a été faite par M. Izarn, dans les Pyrénées, avec le thermomètre n° 8 et un baromètre de Fortin qui avaient servi dans nos expériences sur les forces élastiques de la vapeur aqueuse".
+- Regnault, Annales des Mines 5e série t. 4 (1853) (Mines ParisTech transcription, text): "J'ai été puissamment secondé par M. Izarn, qui m'avait déjà prêté son concours pour la première partie de mes travaux, et par un jeune ingénieur des mines M. Descos, que M. le ministre des travaux publics a bien voulu m'adjoindre depuis deux ans". The same sentence is in the tome 2 Introduction (1862) p. ix (by `ch14-steam.md` line 59; the gases agent lists "Izarn, Descos, nine visitors" on p. ix, IMG).
+- Dumas 1881 p. lvij (IMG): Izarn in the list of T2. Langevin 1910 (Wikisource text of the speech, R): "Lissajoux, Izarn, Reiset, Descos" named as pupils or assistants. A Revue des Deux Mondes text of 1865 (Wikisource page, SEC): "M. Izarn obtenait dans les Pyrénées aux environs des Eaux-Bonnes, à de faibles hauteurs, des résultats qui ... s'écartent en moyenne d'un vingt-cinquième de degré seulement des températures observées au Collège de France."
+Status: IMG for the 1847 thanks and Dumas p. lvij; OCR or Wikisource text for the rest. Competing: none. **Not a tie in Izarn's own words (no letter of Izarn found); the note of 1845 is Izarn's own printed text, shown only in the index of t. XX.**
+
+### 5.5 Regnault, Legrand and the Minister of Public Works
+Persons (SEC unless marked): Baptiste-Alexis-Victor Legrand, born at Paris 20 Jan. 1791 (the notice of the Polytechnique gives 22 Jan.; Sycomore and Wikipedia 20 Jan.), died at Uriage 25 or 26 Aug. 1848 (Sycomore 25 Aug.; Wikipedia 26 Aug.: **differ**); polytechnicien 1809; directeur général des ponts et chaussées et des mines 10 June 1834 to 20 Dec. 1847; **sous-secrétaire d'État aux Travaux publics from 18 May 1839 to 20 Dec. 1847** (ordinance of 18 May 1839 printed in Annales des Mines 1839 t. 15 p. 749, Mines ParisTech transcription, D, OCR: "M. Legrand, membre de la chambre des députés, directeur général des ponts-et-chaussées et des mines, est nommé sous-secrétaire d'état des travaux publics"). Ministers of Public Works (Wikipedia list, SEC): Teste, 29 Oct. 1840 to 16 Dec. 1843; Dumon, 16 Dec. 1843 to 9 May 1847; Jayr from 9 May 1847 (to 18 Sept. 1847, then Guizot ministry).
+**T12. 1843, Paris. The Minister of Public Works, on the proposal of the Commission centrale des machines à vapeur and of Legrand, puts the determination of the physical data of steam engines in Regnault's hands, with funds.** Class: tie (commission and funds: an order of an authority to a person). Documents:
+- Regnault 1847 p. 4 to 5 (IMG, `ch14-steam.md` 1.2): "les moyens très-bornés que nous avons à notre disposition dans les laboratoires de physique, et j'aurais été arrêté complétement dans l'exécution de mes projets, si M. le ministre des travaux publics, sur la proposition de M. Legrand, sous-secrétaire d'État, avec une bienveillance qui sera appréciée par tous les amis des sciences, n'avait mis à ma disposition les fonds nécessaires à l'exécution de ce long et pénible travail." The title of the volume (D): "Relation des expériences entreprises par ordre de monsieur le ministre des travaux publics, et sur la proposition de la Commission Centrale des Machines à Vapeur" (HathiTrust record; the title pages of t. 2 and 3 add "et sur la demande de la Commission Centrale").
+- Annales des Mines 1843 série 4 t. 3, annuary page 964 to 965 (Mines ParisTech, transcription of the page; OCR, damaged): "COMMISSION CENTRALE DES MACHINES A VAPEUR. MM. CORDIER ... président ... REGNAULT ing. des mines ..." (**a list of the members in 1843; the line of Regnault is read in damaged OCR; the page image not opened**); the listing shows Regnault as "ing. des mines" (the Collège de France chair not named there).
+- Annales des Mines 1844 série 4 t. 5, circular of Paris, 15 Dec. 1843, "Le sous-secrétaire d'État des travaux publics, Signé LEGRAND" (transcription; D, OCR): shows Legrand in post on 15 Dec. 1843.
+- C. R. t. XVIII, 1 Apr. 1844 (T5, IMG): "sur la demande de la Commission centrale des machines à vapeur" and "M. le Ministre des Travaux publics a bien voulu m'accorder un crédit spécial".
+- Daubrée 1878 p. 139 to 140 (IMG): Regnault "reçut une mission du Ministre des Travaux publics ... sur la proposition de la Commission centrale des machines à vapeur (dont il fut nommé membre en avril 1843)" and "feu M. Legrand, directeur général des Ponts et Chaussées et des Mines, qui provoqua une mesure doublement féconde pour la Science et pour l'industrie en général". Lapparent 1896 (SEC): "M. Legrand, l'éminent sous-secrétaire d'Etat, eut l'heureuse idée de charger Regnault". Le Chatelier 1910 (annales.org, SEC, R of 1910): "le Ministre nomma Regnault membre de la Commission, en le chargeant de toutes les expériences" in 1843 and "une subvention annuelle de 5.000 francs"; "Legrand, directeur des Mines et des Ponts et Chaussées, l'intelligente initiative".
+**Result.** The act is dated: Regnault's membership of the Commission, **April 1843** (Daubrée, IMG, R) and the order of the Minister, "1843" (Le Chatelier 1910, R); **the order itself (a decree or arrêté of a day) was not found**. **The Minister of the day: Teste (in post 29 Oct. 1840 to 16 Dec. 1843) for any date before 16 Dec. 1843: by the list, not by a document that names him.** The date "1842" of the usual statement (Encyclopedia.com / DSB: "In 1842 ... appointed by the minister of public works"; SEC) **is not supported by any document read.** The sum 5.000 francs a year: one recollection of 1910 (not checked).
+
+### 5.6 Regnault and Mendeleev
+**T13. 1859 to 1861. Mendeleev "studied under Regnault" in Paris.** Class: **no tie found in a document of the time.** What was found: (a) secondary texts (SEC) that say it: a biography by Van Tiggelen (science-story-telling.eu pdf, "Tout d'abord, il étudia à Paris, sous la supervision du professeur Henri Victor Regnault"), RSC Education 2007, Tilden 1909 (Scientific American 1910: "by permission of the Minister of Public Instruction, Mendeleeff proceeded to study under Regnault in Paris and afterward in Heidelberg"), Encyclopedia.com; (b) Salvà 2015 (Catalan, SEC): "A París molt probablement visità els laboratoris de Regnault i Wurtz" (**"very probably visited", not "studied under"**); (c) **a use of work, not a tie:** Mendeleev's note in Liebigs Annalen 114 (1860) pp. 165 to 169 cites "Regnault, Relation des expériences ... Paris 1847, T. I, p. 328" for the coefficient of dilatation of mercury (reference list on the Wiley page, REC): a citation; (d) Dumas 1881 p. lvij (IMG) lists the pupils and foreign visitors and **does not name Mendeleev**; Langevin 1910 (R) lists the French pupils and quotes Pfaundler (1864), no Mendeleev. **Verdict: the statement "Mendeleev worked in Regnault's laboratory" rests on secondary texts and one catalogue; no letter of Mendeleev, no text of Regnault, no register of the Collège de France names it. Not supported by a document of the time.**
+
+### 5.7 Other ties found (one line each; class)
+**T14. Regnault and Biot.** 1 Sep. 1856, Paris: Biot presented a copy of the memoir on the specific heat of elastic fluids to the Académie "en mon nom" (Regnault 1862 p. x, IMG, `ch14-gases.md` 1.2). Class: tie (an act of Biot for Regnault, Regnault's own words, D). Also the portrait photograph of Biot of 1851 (section 7). **Regnault and Berthier:** R10 (employment; Daubrée p. 139, IMG, R). **Regnault and Boussingault:** R11 (stand-in, Dumas, OCR, R). **Regnault and Reiset:** R25 (Debray p. 133, IMG, R: "son ami, M. Reiset"; Langevin 1910 (R): sheep kept in the courtyard of the Collège). **Regnault and Ebelmen:** R13 and R28 (Daubrée, IMG: Ebelmen succeeded him at the Ecole des mines in Nov. 1840 and he succeeded Ebelmen at Sèvres in 1852). **Regnault and Soret (Geneva):** R37 (Dumas p. lxxiii, OCR; Langevin 1910: Regnault took refuge with Soret "pendant et après la guerre"). **Regnault and Pfaundler:** admitted to the Sèvres laboratory in 1864 "grâce à l'intervention de mon vénéré maître Ad. Wurtz" (Pfaundler, quoted by Langevin 1910, Wikisource text; R, 46 years after).
+
+### 5.8 No tie found (searched)
+- Regnault and Magnus: no letter, visit or thanks (T6). Searched: the three sister reports, ADB, NDB, BBAW.
+- Regnault and Thomson after Aug. 1851: no letter; Thomson's account written for Regnault (T3) not found; no thanks in the 1847 volume.
+- Regnault and Gay-Lussac: no document in which Gay-Lussac speaks of him, none on the reason of the resignation (T7 to T9).
+- Regnault and Mendeleev: no document of the time (T13).
+- Regnault and Izarn: no text in Izarn's own words except his note of 1845 (index only); no biography (T11).
+- Regnault and Legrand: no letter; the order of the Minister has no day (T12).
+- Regnault and Clausius, Joule, Rankine: no letter or meeting in the sister reports; 1862 p. vj names them (judgement in print, one direction).
+- Regnault and Dulong: no document names Dulong in the chair of 1841 (R17).
+
+---
+
+---
+
+## Timeline 1810 to 1881 (lives report, part 4)
+
+Weekdays by `dates.py` (PASS). Type: D document of the time; R recollection. Label as in the rows named in the last column.
+| Date | Event | Type | Label | Row |
+|---|---|---|---|---|
+| Sat. 21 July 1810 | Regnault born at Aachen (day: Lapparent 1896 and CTHS; not in the speeches) | R | SEC | R1 |
+| 1818 | orphaned (age 8, Daubrée) | R | IMG | R3 |
+| 1830 / 1832 | Ecole polytechnique (rank 54 in, 2 out) / Ecole des mines | R / SEC | IMG / SEC | R6, R8 |
+| Dec. 1835 | Berthier attaches him to the laboratory of the Ecole des mines | R | IMG | R10 |
+| 1836 | répétiteur in the chair of Gay-Lussac | R | OCR | R12, T7 |
+| Feb. 1838 | professeur adjoint of docimasie | R | IMG | R13 |
+| Mon. 6 July 1840 | elected to the Académie, section of chemistry, seat of Robiquet; 45 of 50 votes | D | OCR | R15 |
+| autumn 1840 | Gay-Lussac resigns the chair at the Polytechnique; section presents Regnault; 51 votes, unanimity | D | OCR | R16, T8 |
+| Nov. 1840 | Ebelmen succeeds him at the Ecole des mines | R | IMG | R13 |
+| Fri. 11 Dec. 1840 | Minister of War names Regnault professor of chemistry at the Polytechnique | D | OCR | R16 |
+| Mon. 12 Apr. 1841 | Regnault tells the Académie his air coefficient is a little above Rudberg's; no number | D | OCR (air agent) | T4 |
+| Wed. 21 Apr. 1841 | decree naming him professor of physics at the Collège de France (Langevin 1910; one text) | R | SEC | R17 |
+| Thu. 25 Nov. 1841 | Magnus reads his gas paper in Berlin | D | OCR | T4 |
+| Mon. 13 Dec. 1841 | Regnault reads his note with the numbers; "environ 0,3665" | D | OCR (air agent) | T4 |
+| Apr. 1843 | Regnault named member of the Commission centrale des machines à vapeur; order of the Minister of 1843 (no day found); Minister Teste (list) | R | IMG | R19, T12 |
+| 15 Dec. 1843 | Legrand signs a circular as sous-secrétaire d'État | D | OCR | T12 |
+| Mon. 1 Apr. 1844 | Regnault presents his steam table because a printed memoir of Magnus reached him | D | IMG | T5 |
+| 22 July to 16 Aug. 1844 | Izarn's boiling-point series in the Pyrenees | D | OCR | T11 |
+| Mon. 20 Jan. 1845 | Regnault presents the notes of Bravais and Martins and of Izarn | D | OCR | T11 |
+| 3 Mar. to about 7 May 1845 | Thomson in Regnault's laboratory | D | IMG (E1) | T1 |
+| 1847 | tome 1; the thanks to Izarn; Legrand and the funds | D | IMG | R20, T11 |
+| Tue. 14 Sept. 1847 | Moniteur: promotion to ingénieur en chef | R (quoting D) | IMG | R21 |
+| 1848 | funds in doubt; the London engineers' offer | R | OCR | R22 |
+| 1849 | respiration work with Reiset (year from the chapter plan; not in the documents read) | R | IMG (title only) | R25 |
+| Jun. to Aug. 1851 | Thomson visits Regnault; Biot photographed by Regnault (1851) | D / H | IMG | T3 |
+| 1852 | director of Sèvres, after Ebelmen (three recollections); the brief's 1854 not supported | R | IMG | R28 |
+| 1853 | Introduction of tome 2 read to the Académie (the gases agent: 18 Apr. 1853) | D | IMG | R27 |
+| Aug. 1856 | grave accident (Regnault's own words 1862) | D / R | IMG | R30 |
+| Mon. 1 Sep. 1856 | Biot presents a copy of the memoir for him | D | IMG | R27, T14 |
+| 1862 | tome 2; Introduction names Joule, Thomson, Rankine, Mayer, Clausius; Izarn thanked | D | IMG | T3, T11 |
+| 1863 | Commander of the Légion d'honneur | R | IMG | R32 |
+| 1866 | wife dies; Henri wins the Prix de Rome | R / SEC | IMG / SEC | R33, H4 |
+| 1870 | tome 3; Sèvres occupied; laboratory destroyed (three recollections) | R | IMG / OCR | R35 |
+| Thu. 19 Jan. 1871 | Henri Regnault killed at Buzenval | R | IMG | R36, H7 |
+| 1873 or end of 1874 | last blow; stroke; his sister dies | R | IMG / OCR | R38 |
+| Mon. 24 Dec. 1877 | last sitting he attended (Lapparent; Jamin: the news of liquefied oxygen) | R | OCR / SEC | R39 |
+| Sat. 19 Jan. 1878 | death, 2557 days after Buzenval (7 years to the day) | D (announcement) | OCR | R40 |
+| Mon. 21 Jan. 1878 | the Académie announces the death and lifts the sitting | D | OCR | R41 |
+| Tue. 22 Jan. 1878 | funeral; four speeches | R | IMG / OCR | R42 |
+| Mon. 14 Mar. 1881 | Dumas reads the Éloge | R | IMG | R43 |
+
+---
+
+
+---
+
+## Usual stories tested (lives report, part 8)
+
+Verdicts are limited to documents read. Rows refer to Parts 2 to 5.
+1. **Magnus and Regnault, priority.** Regnault announced a direction of result on 12 Apr. 1841; Magnus read on 25 Nov. 1841; Regnault gave numbers on 13 Dec. 1841. Direction supported (227 days before Magnus), no number; first print undecided (T4). The second round, steam, 1 Apr. 1844: Regnault says a printed memoir of Magnus decided him to publish (T5, IMG).
+2. **Regnault, orphan and shop clerk.** Supported by two recollections (Daubrée 1878 IMG, Dumas 1881 OCR); no document of the time (R3, R4).
+3. **Successor of Gay-Lussac.** Supported by the minutes of 1840 (D, OCR); no document that Gay-Lussac backed him (T8).
+4. **Chair of Dulong (Collège de France 1841).** Not supported: Savart and Ampère (R17).
+5. **The minister's order of 1842.** Not supported as 1842; April 1843 for the Commission membership; the order has no day (T12).
+6. **Sèvres 1854.** Not supported: 1852 in three recollections (R28).
+7. **Laboratory pillaged in 1870; notes burnt.** Supported by three recollections, none of the time (R35). The two lines of Regnault quoted ("l'œuvre d'un vrai connaisseur"; "c'est ce qui reste de ma gloire") are Dumas's report of 1881, not Regnault's text.
+8. **Died seven years to the day after his son.** Supported by two documents of the dates (the Académie's announcement; Laboulaye) and a script count of 2557 days (R40, L-V14-25). Jamin's "jusqu'à hier" differs.
+9. **Mendeleev his pupil.** Not supported by a document of the time (T13).
+10. **Thomson in Regnault's laboratory.** Supported by Thomson's letter (E1, IMG, earlier session); Regnault's own side: a list sentence in 1862 only (T1, T3).
+11. **Regnault's "deficit" statement of 1847 and the 1862 Introduction** are in `ch14-steam.md` and `ch14-gases.md` (the change mark); not repeated.
+
+---
+
+## Not found (lives report, part 9)
+
+- Regnault's birth record (Aachen), the register of the Ecole polytechnique, the decree of 21 Apr. 1841 (only in Langevin 1910), the decree for Sèvres (1852), the Minister's order of 1843 and its date, the Moniteur of 14 Sept. 1847: **not opened**.
+- Izarn: first name, post, dates, birth and death: not found (the Joseph Izarn of 1766 to 1847 in the INRP dictionary is another person).
+- The reason of Gay-Lussac's resignation (1840); the sitting dates of C. R. t. 11 pp. 14, 872, 900, 978: **the OCR headings are damaged; the dates were not read from the images** (the page numbers are from the index of the volume).
+- Any letter between Regnault and Magnus, Regnault and Thomson (after 1851), Regnault and Gay-Lussac, Regnault and Mendeleev.
+- Henri Regnault: Cazalis 1872 (Gallica, not opened, text only; not an image), Salon livrets, the register of the Villa Medici.
+- Magnus: printed ADB and NDB pages, the register of death; the date of the colloquium (1843 or 1848) and of the laboratory (1840 or 1863).
+- The Comptes rendus of 24 Dec. 1877 (was Regnault present?), the Comptes rendus of 1871 (a report of the loss at Sèvres), Peligot's speech of 22 Jan. 1878.
+- The page images for pp. 131, 132, 135 to 137, 143 of C. R. t. 86 and for Dumas's pages except lvij and lxxj: OCR only.
+- Images: all image files (Part 7: file pages read only); the Atlas; institutions; family homes.
+- **Not reached, with the reason (time of the session; no tool failure):** Commons file pages of the Collège de France, Sèvres and Henri's other works; the HathiTrust Atlas; the sitting dates of C. R. t. 11 (the page-leaf method used for t. 18 would find them; not run); the ledger covers 25 key rows of Parts 2 to 5, not every row of the tables. Everything else of the task order is done.
+
+---
+
+## Steam: table of numbers of the main results (steam report 7.1)
+
+Result A: the pressure of aqueous vapour (memoir 8). Result B: the total heat of the vapour (memoir 9). Result C: the specific heat of liquid water (memoir 10).
+| Quantity | Page | Printed | Recomputed | Difference (recomputed minus printed) | Label |
+|---|---|---|---|---|---|
+| A: force at 100 degrees | table pp. 624 to 626 | 760,000 mm | (H) 760,00 | 0,00 | IMG |
+| A: force at 224 degrees | same | 18746,07 mm = 24,663 atm | (H) 18746,05 | −0,02 mm | IMG |
+| A: force at 225 degrees | same | 19097,04 mm = 25,125 atm | (H) 19097,04 | 0,00 | IMG |
+| A: force at 230 degrees (top) | same | 20926,40 mm = 27,535 atm | (H) 20926,37 | −0,03 mm | IMG |
+| B: total heat at 0 degrees | p. 726 and 728 | 606,5 | 606,5 (A of the formula) | 0 | IMG |
+| B: total heat at 100 degrees | p. 728 | 637,0 | 606,5 + 30,5 = 637,0 | 0 | IMG |
+| B: total heat at 195 degrees | p. 726 | 666 | 665,975 | −0,025 | IMG |
+| B: total heat at 63 degrees | p. 727 | 625,2 (formula column) | 625,715 | +0,5 | IMG, **FLAG** `formula_check.py`; text prints "Nos expériences ont donné λ = 625,0" |
+| B: mean of Table I (1 atm) | pp. 694 to 697 | 636,67 (extremes 635,6 and 638,4) | 636,67 | 0 | IMG |
+| B: latent heat at 100 degrees | p. 728 less Q | 536,5 | 637,0 − 100,5 = 536,5 | 0 | IMG/OCR |
+| C: Q(100) | p. 746 | 100,5 | 100,5 | 0 | OCR |
+| C: Q(200) | p. 746 | 203,2 | 203,20 | 0 | OCR |
+| C: specific heat c at 0, 100, 200 degrees | p. 746 | 1,0000; 1,0130; 1,0440 | 1,0000; 1,0130; 1,0440 | 0 | OCR |
+- **Reading of the numbers:** the formula for A is fitted to five points per range; the formula for B is fitted to two points (637 at 100 degrees, 666 at 195 degrees) and "adopted provisionally" (PART 3.5); Q is fitted to two points, Q(100) = 100,5 and Q(200) = 203,2 (PART 4.4). The checks in the table are checks of the arithmetic of the print; they are not checks that the physics is right.
+- **Printed-number errors found in the memoirs' tables** (each in the PART where the table is): Table II exp. 18, 41, 72; Table III exp. 3, 21; Table IV exp. 15, 17, 20; memoir 10 Q(70) 70,210 against 70,201 and 13 experiments with a hot-water weight 128 to 405 g above what the printed c needs. None of them changes the formula or the table by more than the tolerance stated in its PART.
+
+## Steam: the laws tested at 100 degrees (steam report 7.2)
+
+| Law | Statement | Regnault's number at or near 100 degrees | Verdict in the print |
+|---|---|---|---|
+| Watt (1781) | the total heat of the vapour is the same at all pressures | total heat 637,0 at 100 degrees and 666 at 195 degrees: +29, +4,6 per cent of 637 (PART 3.4). Watt's own six experiments gave 613,7 to 626,5 (PART 2.4); Regnault says Watt made one experiment at 1 atmosphere | fails; "une hypothèse" (PART 2) |
+| Southern | the latent heat is the same at all pressures | total minus T: 537,0 at 100 degrees, 471 at 195 degrees: −66; column (19) falls from 560 to 471 (recomputed 562,5 and 470,1) | fails more than Watt's law (p. 724) |
+| Dalton | table of pressure against temperature, Fahrenheit | 30 inches = 762,0 mm at 212 F against 760,000: +2,0 mm (0,26 per cent) | not tested by Regnault in the passage I read; the comparison is the agent's |
+| Roche | F = a α^{t/(1+mt)} | no number computed at 100 degrees; constants (K), (L) not read | "exactitude remarquable"; Regnault says the derivation is not safe from objection |
+| Dulong and Arago | F = (1 + 0,7153 T)^5 | 83,11 mm at 50 degrees against 91,98 observed; 1,42 mm at 0 against 4,60. At the 224 degree end, their point no. 30 is 3,2 or 3,9 per cent from the table (flag F13) | Regnault rejects their apparatus above 100 degrees (not true boiling) |
+| Regnault, memoir 9 | λ = 606,5 + 0,305 T | 637,0 at 100 degrees | "provisoire"; a true law cannot be sought until the density and the heat of non-saturated steam are measured |
+
+## Steam: symbols (steam report 7.3)
+
+| Symbol | Meaning | Where |
+|---|---|---|
+| F | elastic force of the vapour, mm of mercury at 0 degrees | memoir 8, 5.3 |
+| t, T | temperature in degrees centigrade (T for the air thermometer in (H); t for (D), (E)) | 5.3 |
+| a, b, c, α, β | constants of the formulas (D), (E), (H) | 5.3 |
+| λ | total heat of 1 g of saturated vapour taken from water at 0 degrees: heat given up when it falls to liquid at 0 degrees | memoir 9, 3.5 |
+| A, B | 606,5 and 0,305 in λ = A + B T | 3.5 |
+| Q | heat that 1 g of water takes from 0 degrees to T, unit = the heat of water from 10 to 11 degrees | memoir 10, 4.4 |
+| c | dQ/dT = 1 + 0,00004 T + 0,0000009 T² | 4.4 |
+| X, M, m, e, t0, t1 | the quantities of the formula m X = M (t0 − t1 + e) of Table IV | 3.3 |
+- The symbols of the mixture formula λ = P Δt/p + θ are defined in PART 2.7; I do not restate them.
+
+## Steam: page map (steam report 7.4)
+
+| Pages | Content | Part of this report |
+|---|---|---|
+| 3 to 13 | Introduction | 1 |
+| 465 to 512 | memoir 8, part 1: pressures below 100 degrees | 5.1 |
+| 513 to 552 | memoir 8, part 2: apparatus above 100 degrees | 5.4 |
+| 583 to 589 | memoir 8, the formulas | 5.3 |
+| 598 to 617 | memoir 8, comparison of the formulas with experiment | 5.3 (flag F6 to F8 in PART 1.7) |
+| 623 | the general table is made with (E), (D), (H) | 5.3 |
+| 624 to 634 | the general table, −32 to 230 degrees | 5.5 |
+| 635 | memoir 9 and the reading footnote | 2 |
+| 694 to 697 | Table I | 2.8 |
+| 702 to 721 | Tables II, III, IV | 3 |
+| 722 to 728 | the laws and the formula | 3.4, 3.5 |
+| 729 to 748 | memoir 10 | 4 |
+| 749 to 768 | contents list | 1.7 |
+
+## Steam: Watt's table of 1781 as copied by Regnault, recomputed (steam report 2.4)
+
+Columns: No.; cold water in the tin vessel 17500 grains; its temperature (°F); weight of condensed vapour (grains); final temperature (°F); rise (°F); sum of sensible and latent heat in °F and in °C.
+| No | t cold | vapour g | t final | rise | sum °F (printed) | sum °C (printed) | recomputed x = W·rise/p + t_final (°F) | diff |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 43,5 | 760 | 89,5 | 46,5 | 1159,5 | 626,5 | 1160,2 | +0,7 |
+| 2 | 44,5 | 708 | 86,5 | 42,5 | 1136,9 | 613,7 | 1137,0 | +0,1 |
+| 3 | 44,5 | 899 | 98,0 | 54,0 | 1149,1 | 620,4 | 1149,2 | +0,1 |
+| 4 | 44,5 | 467,5 | 73,5 | 29,5 | 1175,6 | 637,1 | 1177,8 | **+2,2 FLAG** |
+| 5 | 44,5 | 369 | 67,25 | 23,0 | 1158,0 | 625,2 | 1158,0 | 0,0 |
+| 6 | 47,5 | 642 | 87,0 | 40,0 | 1177,3 | 636,0 | 1177,3 | 0,0 |
+| 7 | 49,0 | 588,5 | 84,5 | 36,0 | 1155,0 | 623,6 | 1155,0 | 0,0 |
+| 8 | 47,0 | 675 | 87,5 | 41,0 | 1150,5 | 622,3 | 1150,5 | 0,0 |
+| 9 | 45,0 | 680,5 | 86,5 | 42,0 | 1166,5 | 630,1 | 1166,6 | +0,1 |
+| 10 | 45,0 | 664,25 | 85,5 | 41,0 | 1165,7 | 629,8 | 1165,7 | 0,0 |
+| 11 | 45,0 | 975 | 102,0 | 57,5 | 1134,0 | 612,9 | 1134,1 | +0,1 |
+| Mean | | | | | **1157,1** | **625,2** | mean of the printed °F: 1157,10; of the printed °C: 625,24 | 0 |
+- Regnault's worked example above the table (IMG): water in tin vessel before 43,5; after 89,5; rise 46,0; heat taken by the tin vessel 0,5; total rise 46,5; weight of water 17500 before, 18260 after; weight of vapour 760: "Ainsi, on a 17500 × 46,5 = 760 (x − 89,5)".
+- **Findings: the printed mean of the sums matches the mean of the printed values (1157,10 and 625,24). Row 4 does not reproduce (printed 1175,6; recomputed 1177,8; its °C 637,1 corresponds to 1178,8 by (°F − 32)/1,8): either a misprint in the copy or a datum of Watt's that differs; the source of Watt's own table not opened (chapter 4 holds Watt). The conversion from °F to °C that matches the other rows is (x − 32) × 5/9 (e.g. row 1: 626,4 against 626,5 printed).**
+- Watt's final step (p. 636 to 637, OCR): "il adopte, comme plus probable, le nombre 633,3"; the footnote to the table (p. 639, OCR): "je pense que l'on peut adopter le nombre (960 + 212) ou 1172 (633,3 C) comme représentant la somme de la chaleur sensible et de la chaleur latente": a total heat of 1172 degrees Fahrenheit counted as 960 latent plus 212 sensible; the centigrade equivalent as printed: 633,3. **Test: (1172 − 32) × 5/9 = 633,33: agrees with the printed 633,3 (arithmetic by the agent).**
+
+## Steam: the formula lambda = A + B T and its check (steam report 3.5)
+
+- **General form (p. 726, image):** "quelle que soit la loi qui lie les quantités totales de chaleur avec les températures, on peut toujours, dans les limites de mes expériences, développer numériquement cette loi suivant les puissances ascendantes de T, et supposer qu'elle donne λ = A + B T + C T² + D T³ + ..., A, B, C, D... étant des coefficients constants. Si l'on pose λ = A, on a la loi de Watt, dont l'inexactitude est démontrée par les expériences qui précèdent." Then he tries the two-term form: "J'ai cherché si l'on pouvait représenter mes expériences, avec une précision suffisante, au moyen de la formule à deux termes".
+- **Three data points named (p. 726):** 610 at 10 degrees (from Table IV); 637 at 100 degrees (Table I); 666 at 195 degrees (end of Table II). **A and B are computed "au moyen des deux dernières observations, c'est-à-dire, au moyen des valeurs de la chaleur totale aux températures de 100° et de 195°, qui m'inspirent toute confiance": A = 606,5, B = 0,305; "λ = 606,5 + 0,305.T".** Exact fit by the script: B = 29/95 = 0,30526, A = 606,474; with the printed constants the value at 195 degrees is 665,975.
+- **Checks printed on p. 727 (image):** T = +10: formula 609,6, experiment 610,0; T = +63: formula **625,2**, experiments 625,0. Recomputed: 606,5 + 0,305 × 10 = 609,550 (printed 609,6 in the text and 609,5 in the table of p. 728); 606,5 + 0,305 × 63 = **625,715**. **FLAG: the printed 625,2 is 0,51 below 625,715 (the image prints 625,2).** The p. 728 table interpolated at 63 degrees (624,8 at 60, 627,8 at 70) gives 625,7, so the 625,2 of the text is out of line with Regnault's own table (a misprint or an arithmetic slip; cause not stated).
+- **Statement on the fit (p. 727, image):** "les nombres donnés par la formule pour les différentes températures auxquelles les expériences des tableaux n° II et n° III ont été faites, ne présentent jamais, avec les nombres trouvés expérimentalement, des différences qui surpassent les erreurs probables des observations. On peut donc admettre que notre formule numérique représente toutes nos déterminations expérimentales d'une manière satisfaisante, et que les expériences ne sont pas susceptibles d'une précision assez grande, pour qu'il soit utile d'avoir recours à une formule à trois termes." **Recomputed residuals (printed lambda minus formula at the printed T of column 16): Table II mean −1,12, largest absolute 3,93 at exp. 56 (8,85 atm); Table III mean −2,25, largest absolute 5,99 at exp. 17 (0,322 atm); Table I rows 7 to 44: mean 636,67 against the formula 636,97 at the mean T.** So the statement "ne surpassent jamais les erreurs probables" holds only if the probable error is of order 4 to 6, which exceeds the printed spread inside one pressure group (2,8 in Table I; up to 4,7 in Tables II and III, p. 712). Regnault gives no probable error in the pages read: **doubt noted, not a finding of fault**.
+- **Wording of the status (p. 727, image):** "Nous adopterons donc **provisoirement** la formule λ = 606,5 + 0,305 T, comme exprimant la loi numérique du phénomène, en attendant qu'une étude plus approfondie des propriétés des vapeurs nous permette d'établir sa véritable loi physique."
+- **The meaning given to B (p. 727 to 728, image):** "la chaleur totale, renfermée dans un kilogr. de vapeur saturée à la température T, est égale à la quantité de chaleur qu'un kilogr. de vapeur saturée à 0° abandonne en passant à l'état d'eau liquide à 0°, augmentée du produit 0,305 T. La fraction 0,305 est donc une capacité calorifique particulière de la vapeur d'eau, différente des capacités calorifiques des gaz à volume constant ou à pression constante, mais en relation intime avec ces dernières. C'est la quantité de chaleur qu'il faut fournir à un kilogr. de vapeur saturée, pour élever sa température de 1°, lorsque l'on comprime en même temps cette vapeur, de manière à la maintenir à l'état de saturation." (see the glossary: this quantity is, in the words of the print, a "capacité calorifique particulière" of the saturated steam.)
+- **The table of p. 728 (image):** 24 rows, T = 0, 10, ..., 230 degrees, with the elastic force in mm and in atm and the total heat from 606,5 (0°) to 676,6 (230°): script: every printed total heat equals the formula to 0,05 and every printed atm equals mm/760 to 0,0008 (0 rows disagree). 100 degrees = 760,00 mm = 1,000 atm = 637,0. The table has no column for the latent heat.
+- **Cross-reference to the latent heat in the words of the print:** the title of the memoir says "chaleurs latentes", the table of p. 728 says "chaleur totale" and the Introduction p. 10 defines the latent heat as the total heat minus the sensible heat (see 1.7, F9). At 100 degrees: latent heat = 637,0 − 100 × c(mean) (c from memoir 10, see PART 4).
+- **Is a derivation printed? No.** The memoir fits a straight line to two measured points and calls the slope a "capacité calorifique particulière" without a derivation from a thermodynamic argument. The statement that B is "en relation intime" with the heat capacities of the gases is made without a relation. (agent's reading of pp. 726 to 728).
+
+## Steam: Regnault's table against the older numbers (steam report 5.7)
+
+- **Dalton:** boiling point of water under 30 inches of mercury is 212 degrees Fahrenheit = 100 degrees C. 30 inches × 25,4 = 762,0 mm against Regnault's 760,000 mm: +2,0 mm, 0,26 per cent. (Dalton's own table is in Fahrenheit; measured range 32 to 212 degrees F in the ch09 record; I did not open Dalton.)
+- **Dulong and Arago, 1830:** their experiment no. 30 gives 23,934 atmospheres at 224,15 degrees (mercury thermometer), which they reduce to 220,33 degrees on the air thermometer (numbers from the ch12 record, not re-read here). Regnault's table at 224,15 degrees (linear between 224 and 225) is 18798,7 mm = 24,735 atm: their pressure is lower by 0,801 atm, 3,24 per cent. At the reduced temperature 220,33 degrees the table gives 17499,8 mm = 23,026 atm: their pressure is higher by 0,908 atm, 3,94 per cent. **Flag F13:** the two comparisons differ in sign, so the size of the difference depends on which temperature scale is applied to their point. The text of Regnault (p. 466 to 469) gives about 0,65 atmosphere for the American-French difference at about 10 atmospheres, not for this point. I did not find a sentence in which Regnault states a number for his own difference with Dulong and Arago at 224 degrees.
+
+## Steam: the history that Regnault gives, and the Roche and Clapeyron passage (steam report 5.2 and 5.3)
+
+- Authors named for the pressures of steam, in the order printed: Achard, Gren, Dalton, Christian, Arzberger, Watt, Robison, Bétancourt, Schmidt, Bicker, Southern, Ure, Gay-Lussac, August, Kaemtz, Taylor.
+- **Dulong and Arago:** "En 1823, une commission fut chargée par l'Académie des sciences, sur la demande du ministre de l'intérieur" (OCR p. 466). This is the order that started the 1823 to 1829 work. Their result was presented on **30 November 1829** (a **Monday**), printed in Mém. Institut t. X p. 194. It is not the order of the Minister of Public Works that started Regnault's own work (see 6.1).
+- **American commission:** constituted by the Franklin Institute on **1 November 1830** (a **Monday**), at the request of S. D. Ingham, Secretary of the Treasury; pressures up to 10 atmospheres. Regnault states the difference between the American and the French results at about 10 atmospheres as 0,65 atmosphere (OCR p. 468; not checked on the image).
+- **Why Regnault does not use the Dulong-Arago apparatus above 100 degrees (OCR p. 513):** "Dans l'appareil de MM. Arago et Dulong, l'eau n'entrait réellement pas en ébullition" (the sense of the passage: the water was heated in a closed vessel, so the pressure was not the pressure of true boiling). I did not check the full sentence on the image.
+
+| Author | Form | Regnault's remark |
+|---|---|---|
+| Young | F = (a + bt)^m | tried, not kept |
+| Dulong and Arago | F = (1 + 0,7153 T)^5, one constant, T in units of 100 degrees | At 50 degrees it gives 83,11 mm against 91,98 observed; at 0 degrees 1,42 mm against 4,60 (figures printed in the memoir, checked on the table values of 5.5) |
+| Roche | F = a α^{t/(1+mt)} | "avec une exactitude remarquable"; also fits ether and alcohol vapours |
+| Biot | log F = a + b α^t + c β^t | the type that Regnault keeps (formulas D, H) |
+- **Roche's memoir:** Regnault says he could not obtain it. He says Dulong and Arago, who had it, do not think its reasoning would win the assent of physicists (Mém. Inst. t. X p. 227). (IMG p. 585 for the sense; the sentence is long and I give the sense only.)
+- **Clapeyron and others (IMG p. 585):** "Plusieurs autres théoriciens ... arrivés par l'analyse à la même formule. Je citerai MM. Clapeyron (2) [Journal de l'École polytechnique t. XIV p. 153], August, de Wrede, Holtzmann." Translation: several other theorists reached the same formula by analysis; Regnault cites Clapeyron, August, de Wrede and Holtzmann. This is the passage to quote in an episode on Clapeyron's use of Roche's form.
+- **Regnault's judgement of these derivations:** the principles are "pas à l'abri de toute objection"; he names two of them, "la loi de Watt" and "la loi des capacités calorifiques des gaz", and says experiment does not confirm them. Consequence he draws: the formulas serve as interpolation. (OCR; the two named principles are the ones tested in 3.4.)
+- **Formulas of Regnault (all checked with `formula8_check.py` and `compare_check.py`, printed constants, OCR):**
+  - (D) 0 to 100 degrees: log F = a + b α^t − c β^t; five data points (0; 4,60), (25; 23,55), (50; 91,98), (75; 288,50), (100; 760,00). Constants: log α = 0,006865036; log β = 1̄,9967249; log b = 2̄,1340339; log c = 0,6116485; a = 4,7384380. Fit to the table: 0,016 per cent at worst.
+  - (E) −32 to 0 degrees: F = a + b α^x, x = t + 32; data (−32; 0,32), (−16; 1,29), (0; 4,60); log b = 1̄,6024724; log α = 0,0333980; a = −0,08038. Fit: 0,010 mm at worst.
+  - (F) and (G): 100 to 230 degrees with the air thermometer and with the mercury thermometer (fits to the experiments; not summarised further).
+  - (H) 100 to 230 degrees, air thermometer: log F = a − b α^x − c β^x, x = T + 20; data (−20; 0,91), (40; 54,91), (100; 760,00), (160; 4651,60), (220; 17390,0). log α = 1̄,994049292; log β = 1̄,998343862; log b = 0,1397743; log c = 0,6924351; a = 6,2640348. The table above 100 degrees equals (H) to 0,001 per cent (the table rows at 100, 120, 150, 180, 200, 220, 224, 225 and 230 are in `compare_check.py`; worst difference 0,03 mm at 230 degrees).
+  - (I): the mercury-thermometer version of (H); data (−20; 0,91), (40; 54,97), (100; 760), (160; 4580), (220; 16823). I read the constants in OCR and did **not** check them by script.
+  - (K) and (L): the Roche forms. Constants **not read** (see Not found).
+- **The general table was made with (E) from −32 to 0, (D) from 0 to 100, and (H) from 100 to 230 (p. 623, OCR and IMG).**
+
+## Steam: the first printings and the order of the Minister (steam report 6.1 to 6.4)
+
+- **Title of the reading, as the Comptes rendus print it (CR t. XXI, 2nd semester 1845, "Séance du lundi 15 décembre 1845", before p. 1288; the index of the volume gives p. 1287):** "M. Regnault lit un Mémoire ayant pour titre: Relation des expériences entreprises par ordre de M. le Ministre des Travaux publics, et sur la demande de la Commission centrale des Machines à vapeur, dans le but de déterminer les principales lois et les données numériques qui entrent dans le calcul des machines à vapeur." (OCR.) The president of that meeting is Élie de Beaumont. The Comptes rendus print **no text of the memoir**; only this title. A search of t. XXI for "606,5", "0,305", "chaleur totale" and "forces élastiques de la vapeur" finds no abstract.
+- **Date and name of the Minister's order: not found.** Neither the Introduction of tome 1 (PART 1), nor the Comptes rendus title, nor the tome 2 title gives the date of the order or the name of the Minister. The only name in the Introduction near the order is M. Legrand, under-secretary of state (PART 1.2). Tome 2 (title page, 1862) says "par ordre de Monsieur le ministre des travaux publics, et sur la proposition de la commission centrale des machines à vapeur" (OCR of the table of articles of t. XXVI): tome 1 and the Comptes rendus say "sur la demande", tome 2 says "sur la proposition". **Flag F14** (the wording changes between the two volumes; I have no document that tells which is exact).
+- **Comptes rendus t. XX (1st semester 1845), "Séance du lundi 20 janvier 1845" (a Monday), p. 163:** "Note sur les températures de l'ébullition de l'eau à différentes hauteurs; par M. V. Regnault." He presents two notes: one by Bravais and Martins (Mont Blanc), one by Izarn (Pyrenees). He cites "Annales de Chimie et de Physique, 3e série, t. XI, page 334", the table of elastic forces of aqueous vapour "de −32 à 100 degrés" (the OCR prints "−02"); and for thermometer no. 8 "Annales de Chimie, tome XI, page 278". The Izarn note is printed in the same session; it says the boiling apparatus is the one used "dans le laboratoire du Collège de France, pour déterminer le point 100 des thermomètres". It prints a comparison table of thermometer no. 8 against a small hypsometric thermometer (differences −0,03 to −0,09 degree; the rows I could read).
+- **First printing of the high-pressure results (100 to 230 degrees) before December 1845: not found.** A search by string in t. XXI (second half of 1845) found no earlier note by Regnault on pressures above 100 degrees; I did not read the volume page by page. I did not read t. XIX (second half of 1844) or the Annales t. XIV and XV (1845), which the bibliographic bulletins list ("Annales de Chimie et de Physique, 3e série, tome XIV, août 1845"; "tome XV, décembre 1845").
+- **t. XXII (1846) and t. XXIII (1846):** the hits for "chaleur totale" are notes by C.-C. Person on the latent heat of fusion and the absolute zero (t. XXIII, July to December 1846; the text of Person says he has already reported "une loi remarquable que suit la chaleur latente de vaporisation"). They are not by Regnault. They show the subject was open to others in 1846; I did not open them further. The hit "0,305" in t. XXIII is a comet ephemeris (log of a distance), not Regnault.
+- **Poggendorff's Annalen (Bd. 78, 1849) for memoir 9, and Annales de chimie 3e série t. XI (1844) for the elastic forces: not reached.** Reason: the Annales and Poggendorff are not in the items I opened; the search did not reach them in the time spent on tome 1.
+
+| Date | Weekday | What | Source |
+|---|---|---|---|
+| 30 November 1829 | Monday | Dulong and Arago results presented | tome 21 p. 466, OCR |
+| 1 November 1830 | Monday | Franklin Institute commission constituted | tome 21 pp. 465 to 469, OCR |
+| 22 July 1844 | Monday | first date in Izarn's table | tome 21 p. 532 to 533, OCR |
+| 16 August 1844 | Friday | last date in Izarn's table | same |
+| 20 January 1845 | Monday | Regnault presents the notes on boiling at altitude | CR t. XX p. 163 |
+| 15 December 1845 | Monday | memoirs 8, 9 and 10 read | tome 21 p. 635, IMG; CR t. XXI |
+| 14 August 1854 | Monday | tome 2, "Deuxième mémoire sur les forces élastiques des vapeurs", read | tome 26 (OCR, p. 335) |
+- Weekdays of other dates in the Introduction (PART 1.6) are not recomputed here.
+- The OCR of the tome 2 head of the memoir on specific heat reads "Lu à l'Académie des sciences dans la séance du 48 avril 1853"; I take it as 18 April 1853 (a Monday); the OCR digit is doubtful.
+
+- **Title page (OCR):** "Relation des expériences entreprises par ordre de Monsieur le ministre des travaux publics, et sur la proposition de la commission centrale des machines à vapeur ... par M. V. Regnault", (the page numbers of the OCR are garbled). Published 1862 (title page, OCR). The Introduction of tome 2 says: "J'ai publié, en 1847, la première partie de mes recherches; elle compose le tome XXI des Mémoires de l'Académie." It names M. Izarn, who helped in tome 1, and a young mining engineer, M. Descos, whom the Minister of Public Works "a bien voulu m'adjoindre pendant deux ans" (OCR p. IX).
+- **Contents of tome 2 (printed at the end, pp. 917 to 926):** first memoir on the specific heat of elastic fluids (pp. 1 to 334 as printed in the list; 4 parts); **second memoir on elastic forces of vapours (p. 335 to ~760)**: first part on saturation in vacuum with the first class "liquides de volatilité moyenne" from alcohol, p. 349, then a second class (mercury and others, from p. 504), then a third class of gases liquefiable by compression (from p. 535; sulphurous acid p. 587 to chlorine p. 633; conclusions p. 640; boiling temperatures p. 658); second part on salt solutions; third part on vapours in gases; fourth on mixtures; fifth on solid and liquid state; **second memoir on the latent heats of vapours under various pressures (from p. 761)**.
+- **How tome 2 cites tome 1 (OCR):**
+  - The second memoir on latent heats opens: "J'ai donné, dans le premier volume de ces recherches (tome XXI, p. 635), les expériences que j'ai faites pour déterminer les quantités de chaleur qui sont absorbées par l'eau, lorsque, sans changer de température, elle passe de l'état liquide à l'état gazeux sous les différentes pressions." (Translation: I gave in the first volume the experiments for the heat absorbed by water when it passes from liquid to gas without change of temperature.)
+  - The memoir on the vapour pressure says: "J'ai publié dans le premier volume de ces Mémoires (t. XXI, page 465) les recherches que j'ai faites sur les forces élastiques de la vapeur d'eau à saturation depuis les pressions les plus faibles jusqu'à celle de 28 atmosphères." This confirms 28 atmospheres as the stated top.
+  - On the specific heat of water, tome 2 says "ce sujet a été traité, d'une manière très-complète, dans mon premier travail (tome XXI, page 729)" and gives the same Q formula for water (the numbers are in the OCR: not recomputed here).
+- **Does tome 2 change the steam numbers of tome 1? In what I read, no.** At t. XXVI p. 881 the table of the constants of the formula X = A + BT + CT² lists **water: A = 606,5, B = +0,305, C = 0** (the same constants as t. XXI p. 726). At p. 890 Regnault compares this formula with his new experiments of evaporation in air at low temperature (mean temperature of vaporisation 18,21 degrees): first series, formula 611,53 against 612,84 from experiment ("ces nombres diffèrent à peine"); second series, formula 612,00 against **623,18** from experiment, difference 11,18 (1,79 per cent of 623,18). He explains: water at low temperature is hard to use, the weight vaporised is small against the air, the run lasts 40 or 50 minutes, the corrections are large. Recomputed: 606,5 + 0,305 × 18,21 = 612,05 (printed 612,00). **Flag F15:** the printed 612,00 and the recomputed 612,05 differ by 0,05; the memoir of tome 2 does not replace the formula of tome 1.
+- **What tome 2 shows for the book:** the formula 606,5 + 0,305 T is still in use by Regnault in 1862 as the formula for water, and he tested it at the low-temperature end where it was not fitted (fitted at 100 and 195 degrees in tome 1).
+
+- I did not open any paper that uses Regnault's table. The task allows this as "reuse only". The only entries that I can state from what I opened:
+| Year | Who | What he used | Source and status |
+|---|---|---|---|
+| 1862 | Regnault himself | λ = 606,5 + 0,305 T for water | t. XXVI p. 881 and p. 890, OCR |
+| 1846 | C.-C. Person | writes of a law of latent heat of vaporisation (Regnault's memoir is not named in the sentence I read) | CR t. XXIII, OCR; not opened further |
+- **Clausius (the expression "c = 1 + 0,00004 T + 0,0000009 T²" named in the task):** the expression is the derivative dQ/dT of Regnault's Q formula of memoir 10 (p. 746), recomputed in PART 4 (c(0) = 1,0000, c(100) = 1,0130, c(200) = 1,0440). I did not open Clausius, so I cannot say in which year or which paper he used it. Reason: not reached.
+- Rankine, Zeuner, Thomson and the others who used the table: not opened.
+
+---
+
+## Steam: not found (steam report 7.6)
+
+- **Date and name of the Minister's order:** not in the Introduction, in the Comptes rendus title or in the tome 2 title. A document from the Ministry or the Commission centrale is needed. Not reached: no archive of the Commission.
+- **Constants and residuals of formulas (K) and (L) (Roche forms), and (F), (G), (I) constants checked by script:** the OCR and the images of the pages that carry them were not read in the time spent (pp. 598 to 617 is the range). (I) is read but not script-checked.
+- **The tenths table and the table pp. 627 to 634 beyond what is in the 133 transcribed rows:** not read.
+- **Part 1 of memoir 8 (pp. 476 to 512, the barometric method and its observation tables):** not read in detail.
+- **First printing of memoir 9 and memoir 10:** none found (PART 6.1). Annales de chimie t. XIV and XV (1845) and Poggendorff's Annalen Bd. 78 (1849) not opened.
+- **Annales t. XI (1844), pp. 273 to 334:** not opened; I cannot compare the 1844 table with the 1847 table.
+- **Who used Regnault's table in which year (source 7):** not reached (PART 6.4). Clausius not opened.
+- **Tome 2 beyond the contents, p. 881, p. 890 and the two openings:** not read.
+- **Cause of the 13 weight differences in memoir 10 and of the Table II exp. 72 weight:** not found.
+- **Cause of the difference between 2,05 (graphic curve), 2,190 (formula D) and 2,093 (table) at −10 degrees:** the text does not give it.
+
+## Air: summary and the table of the coefficient (air report 0 and 1.4)
+
+**Status: complete, with named gaps (8.1).** About 60 pages of tome XXI on images; the rest OCR, labelled.
+
+**Sequence.** Memoir 1 (pp. 15 to 120): five series for air; constant volume by pressure (series 4) gives 1 + 100α = 1,3665; free expansion (series 5) 1,36706; p. 73 adopts 0,003665 and 0,003670; Babinet's remark (11/30) is on the same page. Memoir 2 (pp. 121 to 150): densities of gases. Memoir 3 (pp. 151 to 162): litre of air 1,293187 g (12,7781 g / 9,881086 l, confirmed), 0,49 per cent below Biot and Arago; mercury 13,59593. Memoir 4 (pp. 163 to 270): air thermometer; tables for crystal and glass; at 300° the Dulong-Petit difference 7,30 (computed with 0,00375). Memoir 5 (pp. 271 to 328): mercury dilatation, δ_T = bT + cT², δ₁₀₀ = 0,018153 (1/5509); table to 350°.
+
+**Priority verdict.** Regnault's footnote (p. 24) gives three dates and does not claim to be first. The minute of Mon. 12 Apr. 1841 (C. R. t. 12 p. 661) shows that he announced a result a little above Rudberg's, with no number, 227 days before Magnus read in Berlin (Thu. 25 Nov. 1841). First numbers: Regnault 13 Dec. 1841, "environ 0,3665"; Magnus 0,366508. Who printed a number first: not decided.
+
+**Main flags (index 8.3).** A1 explained (the 1841 note had four series). A25: Magnus cited as t. IV p. 334 and t. VI p. 330. A6/A27: Rudberg's twelve values average 0,364717, not 0,36457. A12 to A18: printed arithmetic in memoirs 2 and 3. A19, A20, A21, A28: a table digit, a mislabel, a digit, a plate number.
+
+**Not reached.** Annales 1842 (not found); right halves of the tables of pp. 303 to 315; plate numbers; t. 13 p. 1077 on the image (the fraction "1/…" is illegible in the OCR).
+
+
+---
+
+| Gas | Series | Pressure | Method | 1 + 100α (printed mean) | α | 1/α | Page | Label |
+|---|---|---|---|---|---|---|---|---|
+| air | 1 | atmosphere | mercury weighed (like Rudberg 1) | 1,36623 | 0,0036623 | 273,05 | 33 | IMG |
+| air | 2 | atmosphere | constant volume, balloons | 1,36633 | 0,0036633 | 272,98 | 43 | IMG |
+| air | 3 | 770 to 1050 mm | constant volume, piston (Rudberg 2) | 1,36679 | 0,0036679 | 272,64 | 51 | IMG |
+| air | 4 | 550 to 1040 mm | constant volume, siphon | 1,3665 | 0,003665 | 272,85 | 58 | IMG |
+| air | 5 | about 755 mm | free expansion (Pouillet's principle) | 1,36706 | 0,0036706 | 272,44 | 66 | IMG |
+| air (Rudberg 1, as quoted) | | | | 1,3646 | 0,003646 | 274,3 | 24 | IMG (the number) |
+- Differences (script `series45_check.py`): series 5 minus the mean of the printed means of series 1 to 4 = 0,0005975 on 1 + 100α. Series 4 gives exactly 1,3665, the number that Regnault later writes 0,003665 (part 1c).
+- Scripts, PASS: `series1_check.py` (FLAG A2), `series2_check.py` (FLAG A3), `series3_check.py`, `series45_check.py`.
+
+## Air: the priority verdict (air report 6.1 to 6.7)
+
+- Searched: archive.org advanced search by title "annales de chimie et de physique" with year 1842, with volume, with "third series": the third-series items that the search lists start at vol. 52 (1858; ids `s696id13378850`, `s696id13664690` and later); no item for 3e série t. 4, 5 or 6 (1842) turned up. BHL search page (`biodiversitylibrary.org/search`) answered with a 5 KB page and no list. Google Books and Gallica were not tried (no id known). **Not reached.**
+- What stands in for it (labels: reuse and OCR). (a) Poggendorff's Annalen Bd. 55 pp. 391 to 415 (first memoir, "Mit einigen Abkürzungen aus den Ann. de chim. et de phys. S. III. T. IV. p. 5") and Bd. 55 pp. 557 to 584 and Bd. 57 pp. 199 to 218 (second memoir; Annales t. 5): the German text of Poggendorff. Klassiker 44 says (p. 210 of the Klassiker, OCR) that the Annales pages are t. 4 pp. 5 to 67 and t. 5 pp. 53 to 104 of 1842 and that the Klassiker follows Poggendorff's German text. (b) The OCR of the Klassiker gives the Annales page numbers in square brackets in the text.
+- **What these stand-ins show (OCR; the Annales text itself unread).** (1) The first Annales memoir (t. 4 p. 5) says "Ich habe meine Versuche auf viererlei Weise angestellt" (Pogg. Bd. 55 p. 392; Klassiker OCR line 6509): four procedures, as in the Comptes rendus note of 13 Dec. 1841. The sentence of the 1847 volume, "J'ai fait mes expériences par quatre procédés différents" (p. 24, IMG), is therefore the sentence of 1841/1842 carried into a memoir that prints five series. This explains **flag A1** (four procedures against five series). (2) The fifth series (free expansion, mean 0,36706, 1847 memoir 1 p. 66) stands in the Klassiker at the Annales page marker [80] of the second Annales memoir (t. 5), in the list "Wasserstoff 0,36613; Atmosphärische Luft 0,36706; Kohlenoxyd 0,36688; Kohlensäure 0,37099; Stickstoffoxydul 0,37195": so the fifth series of 1847 memoir 1 was first printed, in what I read, in Annales t. 5 (1842), not t. 4. (3) The bracketed editor's note of Poggendorff at Bd. 55 p. 391 says that Rudberg's memoirs "bis dahin noch ganz unbekannt in Frankreich waren"; the 1847 text p. 16 (IMG) says "Comme le travail de Rudberg n'a jamais paru en France". (4) The second memoir of 1842 (Annales t. 5 p. 76 by the Klassiker marker) cites Magnus as "Poggendorff's Annalen, Bd. LV, S. 20" and says his result on hydrogen is similar ("Zu einem ähnlichen Resultat ist Hr. Magnus gelangt"; the differences "liegen in den Gränzen der Beobachtungsfehler"). In the 1847 volume (p. 78 to 79, IMG) the same remark carries the citation "Annales de chimie et de physique, 3e série, tome IV, page 334" and the words "M. Magnus, qui s'est occupé en même temps que moi de ce sujet de recherches". **The citation of Magnus therefore changed between 1842 and 1847: Poggendorff Bd. 55 p. 20 (as translated, 1842) against Annales t. IV p. 334 (1847).**
+- **FLAG A25 (three citations of Magnus in tome 1, 1847).** p. 24 (IMG, read on the zoom, leaf 58): "Le mémoire de M. Magnus est imprimé dans les Annales de chimie et de physique, troisième série, tome VI, page 330." p. 79 (IMG, leaf 113): "(Annales de chimie et de physique, 3e série, tome IV, page 334)". p. 193 (OCR; image of the leaf read in part 4): "M. Magnus s'est occupé de cette question [the comparison of mercury thermometers], à peu près à la même époque (Annales de Chimie, 3e série, t. VI, p. 353) ... (Voyez ma note au sujet du Mémoire de M. Magnus, Annales de Chimie, tome VI, p. 370)." Volume IV against volume VI for what the p. 24 footnote and p. 79 treat as the same Magnus memoir on gases: **one of the two is a misprint, or they are two different texts (a translation in t. IV and a second item in t. VI)**; the volumes were not opened: **not decided**. By volume number the first Annales memoir of Regnault (t. IV, 1842) is earlier than t. VI; a footnote in the t. IV text that cites t. VI could not be in it: the p. 24 footnote is in this reading an addition of 1847, but if p. 24 has a misprint for IV the footnote could be of 1842. The two readings are not separated by anything I opened. The Klassiker translation of the t. IV memoir has no mention of Magnus (OCR search of the whole first memoir for "Magnus", "1841", "Dec."; no hit).
+
+- Séance heading "SÉANCE DU LUNDI 12 AVRIL 1841" (OCR line 32999). The text of p. 661 is the end of the discussion of a note of Pambour (Pambour had recomputed the vapour-volume table of Dulong and Petit with the coefficient 0,003646 instead of 0,00375; p. 660 to 661, and a second note by Pambour on p. 766 to 767, which belongs to another séance: see 6.6).
+- **What p. 661 prints (OCR, word for word):** "Au sujet de la communication de M. de Pambour, M. Regnault fait remarquer que Rudberg a annoncé lui-même que l'on obtenait une coïncidence presque complète dans la marche des thermomètres à air et à mercure, en calculant les expériences de Dulong et Petit avec le coefficient de dilatation de l'air 0,003646 qui résulte de ses expériences. M. Regnault saisit cette occasion pour annoncer à l'Académie qu'il lui présentera très-prochainement une nouvelle série d'expériences directes sur la détermination du coefficient de dilatation des gaz et sur la comparaison du thermomètre à mercure avec le thermomètre à air. Les nombres qu'il a obtenus pour le coefficient de dilatation de l'air sec s'éloignent peu de celui adopté par Rudberg : ils sont cependant constamment un peu plus forts." (The OCR has "tirés prochainement" for "très-prochainement"; the words "s'éloignent peu" and "constamment un peu plus forts" are legible.) Translation by the agent: "M. Regnault takes the occasion to announce to the Academy that he will present to it very soon a new series of direct experiments on the determination of the coefficient of dilatation of gases and on the comparison of the mercury thermometer with the air thermometer. The numbers that he obtained for the coefficient of dilatation of dry air differ little from the one adopted by Rudberg: they are however always a little larger."
+- What it does **not** contain: no number (the coefficient 0,3665 is not printed); no method; no apparatus. It announces a direction (higher than Rudberg's 0,3646) and a coming memoir. Also on 12 Apr. 1841, Pambour's note (p. 660 to 661) states "nous n'avons pas les nombres originaux des expériences de Petit et Dulong, mais seulement les résultats de leur interpolation", the same complaint that Regnault makes in memoir 5 (p. 272, part 5).
+- Page and date check: 12 April 1841 is a Monday (script). **The date of p. 661 is secured by page order (grep of the OCR file):** the heading "SÉANCE DU LUNDI 12 AVRIL 1841" is at OCR line 32999; the page marks "( 659 )", "( 660 )", "( 662 )" are at lines 34961, 35005 and 35139, so the text between 35005 and 35139 is p. 661; the next heading "SÉANCE DU LUNDI 19 AVRIL" is at line 35490. The sheet footer after p. 661 reads "(T. XII, N° 13.)" and the sheet mark "99"; the 12 Apr. séance should be N° 15 (the séances of 15 Mar. and 29 Mar. are N° 11 and N° 13 in the IA list). The footer disagrees with the date by one issue number; the OCR may have misread 15 as 13, or the footer may be a printer's error. The footer is not used for the date. The footnote of 1847 cites "tome XII, page 661": **confirmed** (this text is on p. 661). The image of p. 661 was not opened.
+
+- Heading "SÉANCE DU LUNDI 13 DÉCEMBRE 1841. PRÉSIDENCE DE M. SERRES. MÉMOIRES ET COMMUNICATIONS DES MEMBRES ET DES CORRESPONDANTS DE L'ACADÉMIE." Title: "PHYSIQUE. — Sur le coefficient de dilatation des gaz; par M. V. REGNAULT." Pages 1078 and 1079 are numbered in the OCR (the note begins on p. 1077, the first page of the séance: the page number is not legible in the OCR; p. 1076 stands before the heading). The sheet footer reads "C. R., 1841, 2e Semestre. (T. XII, N° 24.)": the printer's "T. XII" for t. 13; N° 24 is right for 13 Dec. No commission is named in the minute.
+- Text (OCR): "Le coefficient de dilatation des gaz, admis depuis longtemps par les physiciens, est devenu douteux par les expériences faites sur cet objet il y a quelques années, par M. Rudberg. Cet habile physicien a montré que le coefficient 0,375 était beaucoup trop fort, qu'il fallait le diminuer de [fraction not legible in the OCR: it reads "-&"; the German translation reads "„4"] environ. La moyenne de ses expériences donne à ce coefficient la valeur 0,3646." "Il m'a semblé que de nouvelles expériences étaient nécessaires pour décider la question ... Dans l'impossibilité de faire comprendre mes procédés d'expériences sans figures ... je donnerai seulement ici les nombres obtenus dans chaque expérience. Mon travail complet sera publié très-prochainement. Les expériences ont été faites par quatre procédés différents. Les procédés qui m'ont donné les nombres de la première et de la troisième série sont à peu près ceux suivis par Rudberg. J'ai trouvé dans ces procédés des causes d'erreur que j'ai eu d'abord beaucoup de peine à éviter et qui ont très-probablement eu de l'influence dans les expériences de ce physicien, et lui ont fait trouver constamment des nombres un peu trop faibles." Table "Coefficients trouvés dans les quatre séries d'expériences pour l'air sec": 1re série; 2e série, appareil à grosse boule; 3e série, 1er appareil par les pressions; 4e série, 2e appareil par les pressions; values of the form 0,36556 0,36624 ... (OCR: 14 legible values in the first series, 14 in the second, 12 in the third, 6 in the fourth; the OCR of the printed means is damaged). **Check (script):** the means of the legible values are 0,36629, 0,36627, 0,36678, 0,36650; the 1847 printed means of series 1 to 4 are 1,36623, 1,36633, 1,36679, 1,3665. Series 3 and 4 agree to 0,00001; series 1 and 2 differ by +0,00006 and −0,00006 (the 1847 memoir may use other experiment lists; the OCR lists may be incomplete: **not decided**). The mean of the four means is 0,36646, which the note calls "environ 0,3665". Then: "On voit que la moyenne générale de toutes ces expériences est environ 0,3665." Then carbonic acid ("l'acide carbonique a un coefficient de dilatation notablement plus fort que l'air entre 0 et 100°"): apparatus no. 2: 0,36844 0,36981 0,36913 0,36848 (mean 0,368965, script; the Annalen translation prints 0,36896); apparatus no. 4: 0,36831 0,36857 0,36846 0,36866 (mean 0,368500; the Annalen prints "0,368550": OCR, not decided). "Je continue mes expériences sur la dilatation des différents gaz au moyen d'un appareil qui mettra les différences, si elles existent, très-nettement en évidence, et qui est une espèce de thermomètre différentiel."
+- Fraction check (agent's arithmetic, not a reading): (0,375 − 0,3646)/0,375 = 0,0277, about 1/36, so a fraction of the form 1/36 to 1/40 is possible; the printed denominator is not known. The value "1/40" given in an earlier draft of this section is withdrawn. The image of t. 13 p. 1077 was not opened.
+- **What the note shows about the five series of 1847.** The note has four series (the four "procédés"), all for air at about the pressure of the atmosphere or above (3rd and 4th: "par les pressions", the method of the 1847 series 3 and 4: constant volume with change of pressure). The series 5 of the memoir (free dilatation, Pouillet's principle) is not in it. The 1841 value of the general mean, "environ 0,3665", is the number that the 1847 memoir adopts for the constant-volume method (p. 73, 0,003665 from series 4). The sentence "J'ai trouvé dans ces procédés des causes d'erreur ... lui ont fait trouver constamment des nombres un peu trop faibles" is a judgement in print on Rudberg's number (a causal claim without a quoted test; the 1847 memoir does the test in 1c.1 by the error analysis of H/(H' − h)).
+- Poggendorff translated this note: Annalen Bd. 55 pp. 141 to 143 (no. 1 of 1842), "XV. Ueber den Ausdehnungscoefficienten der Gase; von Hrn. V. Regnault. (Gelesen in der Pariser Academie am 13. Dec. 1841. Aus den Compt. rend.)", with the footnote of the editor quoted in 6.5.
+
+- Title: "I. Ueber die Ausdehnung der Gase durch die Wärme; von Gustav Magnus *)." Footnote *): "Gelesen in der Academie der Wissensch. am 25. Nov. 1841" (the OCR prints "180%": **the year is not legible in the OCR**; the editor's own note on p. 141 says "am 25. Nov. 1841 (nicht 1840, wie durch Druckfehler auf S. 1 dieses Heftes steht)": so the p. 1 print has "1840" by a misprint, and the editor corrects it. The place of the academy (Berlin) is not named on p. 1; the Klassiker says Magnus was a member of the Berlin Academy from 1840).
+- Content, in the order of the paper: (1) Gay-Lussac's 0,375 "zu Anfang dieses Jahrhunderts ... zwischen 0° und 100°" and that all gases and vapours expand by the same amount; Dalton in Manchester: 1000 parts of air at 55 °F expand by 321 parts to 212 °F (plus 4 for the glass); (2) Rudberg in Upsala "mit einer neuen Arbeit", mean 0,3646, two methods (Annalen Bd. 41 p. 271 and Bd. 44 p. 119); Rudberg died soon after; "Da jetzt fast 5 Jahre seit der Bekanntmachung derselben verflossen sind, ohne dass Jemand etwas zur Entscheidung des Gegenstandes veröffentlicht hat, so entschloss ich mich, denselben von Neuem zu untersuchen"; (3) the aim: "ob eines der allgemeinsten Gesetze der Physik richtig sey oder nicht, ob nämlich alle Gasarten sich um denselben Coëfficienten ausdehnen oder nicht" and the dependence of thermometry on the air thermometer since Dulong and Petit; (4) a first method (Gay-Lussac's) gave 32 values with a mean of 0,36930 (the script recomputes 0,36931 from the 30 legible values: OCR); a second apparatus after Rudberg's last one (Taf. I Fig. 1; a leather bag in a Fortin-like vessel); (5) the table with the means **air 0,366508; hydrogen 0,365659; carbonic acid 0,369087; sulphurous acid 0,385618** (OCR; the script: H2 0,23 per cent below air; CO2 0,70 per cent above; SO2 5,2 per cent above); (6) the comparison with Rudberg: "Hr. Rudberg hat ... im Mittel bei der ersten Arbeit 0,3647 [sic: Regnault and the 1837 paper print 0,3646], und bei der zweiten 0,36457 oder im Mittel von beiden 0,36463 erhalten, ich hingegen 0,3665, wobei bemerkenswerth ist, dass der kleinste Werth, den ich erhalten habe, noch immer 0,3650 ist"; Rudberg's number is for 0° to the boiling point under 0,76 m, Magnus's under 28 Zoll Par., which is 0,905 Linien less, a temperature 100,075 °C if 100 is taken at 28 Zoll, so that the mean of his experiments becomes **0,366782** (script: 0,366508 × 1,00075 = 0,366783); (7) a search for the cause of the difference from Rudberg (temperature of ice and boiling water; scale; calculation: "alle Rechnungen durch einen Andern gleichzeitig ausführen"), none found. Magnus's text of 1842 names Regnault only in the pages that follow in the same issue (not in his own paper: no hit for "Regnault" before line 7836 of the OCR, which is the editor's page 141).
+- **FLAG A26 (Rudberg's first mean, as Magnus quotes it).** Magnus (Bd. 55, near the end of the paper; page not determined in the OCR) writes 0,3647 for Rudberg's first work; Rudberg's own memoir (Bd. 41 p. 271 ff., OCR) concludes "Das Mittel aus diesen Versuchen wird also = 0,3646" and Regnault (p. 24, IMG) prints 0,3646: the 0,3647 is Magnus's (or his OCR's) number. Size: 0,0001.
+- Magnus's second paper (Bd. 57 no. 10, 1842, p. 177 ff., "Ueber die Ausdehnung der atmosphärischen Luft in höheren Temperaturen", OCR): "Diese Resultate wurden unmittelbar nachdem ich sie hier mitgetheilt hatte, durch eine sehr ausführliche Untersuchung von Herrn Regnault in Paris im allgemeinen bestätigt, nur hatte derselbe den Coëfficienten für Wasserstoffgas etwas grösser gefunden als den für atmosphärische Luft, und von der schwefligen Säure behauptet er, dass sie sich wenig mehr ausdehne als diese, nämlich nur um 0,3669." And footnote: "Seitdem hat auch Herr Regnault in einer Fortsetzung seiner Untersuchung seine früheren Resultate zurückgenommen und sowohl die geringere Ausdehnung des Wasserstoffgases bestätigt, als auch für die schweflige Säure genau denselben Ausdehnungs-Coëfficienten gefunden als ich, Annales de Chim. et de Phys. Ser. III Tom. V p. 76 und 81, oder das vorhergehende Heft dieser Annalen." Magnus redid the sulphurous acid test with sulphuric acid drying and a 996 cm³ bulb "so dass über die Richtigkeit desselben wohl kein Zweifel obwalten kann". Class of both sentences: judgement in print (by Magnus) on Regnault's work: general confirmation, then Regnault's retraction for H2 and SO2. This matches the Klassiker note (p. 207) and our flag A10 (SO2 0,3902/0,3903 in 1847 memoir 1 against 0,3669 of the 1841/42 first memoir).
+- Magnus's thermometer paper (Annales t. VI p. 353, cited in 1847 p. 193): not read.
+
+- Poggendorff, footnote 1 to the translation of Regnault's note, Bd. 55 p. 141: "Es konnte natürlich Hrn. Regnault nicht bekannt seyn, dass Prof. Magnus sich gleichzeitig dieselbe Aufgabe gestellt, ja schon am 25. Nov. 1841 (nicht 1840, wie durch Druckfehler auf S. 1 dieses Heftes steht) seine Resultate bekannt gemacht hatte. Hrn. R's. Versuche dienen übrigens nur zur Bestätigung derselben." (translation by the agent: "It could naturally not be known to M. Regnault that Prof. Magnus had set himself the same task at the same time, and had already made his results known on 25 Nov. 1841 ... M. R.'s experiments serve moreover only as a confirmation of them.") Class: judgement in print by an editor, German side, in 1842. **The editor places Magnus first by the date of the reading (25 Nov.) and does not mention Regnault's 12 April announcement.**
+- Ostwald (Klassiker 44, 1894, p. 207, OCR): "In Deutschland übernahm Magnus, und in Frankreich Regnault die Nachprüfung der unerwarteten Entdeckung; das Ergebniss war bei beiden ein gleiches: dass Rudberg wesentlich Recht hatte, dass aber seine Constante wieder um ein Geringes zu klein ausgefallen war, 0,365 statt 0,366 bis 0,367." It does not rank the two. It records that Regnault corrected the SO2 error after Magnus. Class: later text (type H).
+
+- Bd. 41: "III. Ueber die Ausdehnung der trocknen Luft zwischen 0° und 100° C.; von F. Rudberg." Opening: "Unter den Constanten in der Physik ist gewiss keine für sicherer bestimmt angesehen worden als die Ausdehnung der Luft" and "der bis jetzt angenommene Werth dieser Constante nicht unbedeutend fehlerhaft ist ... statt 0,375 nur 0,364 bis 0,365 zu seyn scheint". The first three experiments gave 0,3623; "Allein ich konnte nicht mit diesen Versuchen zufrieden seyn"; the mean of the later ones "= 0,3646, woraus wenigstens mehr als wahrscheinlich ist, dass die Ausdehnung der trocknen Luft zwischen 0° und 100° nur 0,364 bis 0,365 beträgt". Consequence for thermometry (OCR): an observed air expansion 0,75 means 205,70 °, not 200 (0,75/0,3646 = 205,70 ✓.), 1,125 means about 308,6 ° (1,125/0,3646 = 308,56 ✓.). The mean agrees with the number that Regnault quotes (p. 24, IMG).
+- Bd. 44: "Ueber die Ausdehnung der Luft zwischen 0° und 100°; von F. Rudberg": twelve experiments with a new apparatus: 0,3640 0,3648 0,3641 0,3648 0,3640 0,3656 0,3643 0,3648 0,3653 0,3640 0,3664 0,3645, "Mittlerer Werth von 100α = 0,36457" and "wagt ... als entschieden anzusehen: dass die wahre Ausdehnung der trocknen Luft zwischen 0° und 100° C. nur 36,4 bis 36,5 Procent von dem Volumen bei 0° beträgt". **FLAG A27: the mean of the twelve printed values is 0,364717 (script), not 0,36457; the difference is 0,00015. The same twelve values stand in Regnault's copy (1847 p. 22, IMG; same multiset) with the same printed mean: so the number is Rudberg's.** (If the value for experiment 11 were 0,3644 instead of 0,3664, the mean would be 0,36455: a possible misprint, but not testable here.)
+- Zusatz of Rudberg (Bd. 44 p. 123, OCR): Dalton's and Gay-Lussac's experiments "nicht ... ziemlich nahe einerlei, sondern im Gegentheil sehr von einander abweichende Resultate gaben. Aus Dalton's Versuchen folgt nämlich in Wahrheit der Werth von 100α = 0,3912"; this "schon im J. 1803 von Gilbert (dessen Annal. Bd. XIV S. 267) bemerkt, aber, wie es scheint, seitdem ganz vergessen worden" (Gilbert got 0,393). Regnault takes this remark from Rudberg (p. 23, IMG; his Dalton value 0,392).
+- Rudberg and the Dulong-Petit table: Pambour (C. R. t. 12 p. 766, "Note additionnelle", under the heading "SÉANCE DU MERCREDI 5 MAI 1841" at OCR line 39269; the next heading is the séance of 10 May at line 42732; OCR) says that "Rudberg avait déjà indiqué ce résultat, qui l'a été encore depuis par M. Berzelius": the correction of the Dulong-Petit comparison by the coefficient 0,003646 was made first, in what I read, by Rudberg; Pambour's own note followed. Regnault's remark of 12 Apr. (p. 661, 6.2) says the same. Pambour writes "dans son avant-dernière séance" for his first note; 5 May is three séances after 12 Apr. (19 Apr., 26 Apr., 5 May), so his count does not fit; not resolved. Earlier drafts of this report dated p. 766 to 12 Apr.: that date is withdrawn.
+
+Documents and dates (all by documents read; weekdays by script):
+| Date | Act | Document | What it prints |
+|---|---|---|---|
+| Mon. 12 Apr. 1841 | Regnault tells the Academy of Sciences, Paris, in a remark on Pambour's note, that his direct experiments on air give numbers "un peu plus forts" than Rudberg's and that a memoir will follow "très-prochainement" | C. R. t. 12 p. 661 (OCR) | no number |
+| Thu. 25 Nov. 1841 | Magnus reads his paper to the Academy of Sciences of Berlin | Pogg. Ann. 55 p. 1, footnote (OCR; year damaged), the editor's note p. 141; Regnault 1847 p. 24 (IMG) | air 0,366508 (in the printed paper); date as printed in the three places |
+| Mon. 13 Dec. 1841 | Regnault reads the note with the numbers of four series to the Academy, Paris | C. R. t. 13 pp. 1077 to 1079 (OCR) | mean "environ 0,3665" |
+| 1842 (Heft 1) | Poggendorff prints Magnus (pp. 1 to 27) and Regnault's note in translation (pp. 141 to 143) in the same issue | Annalen Bd. 55 | editor's footnote |
+| 1842 (Jan. to Apr.?) | Regnault's first memoir, Annales t. 4 pp. 5 to 67 | Klassiker 44 p. 210 (OCR), Pogg. 55 p. 391 | not read |
+| 1847 | Regnault's footnote in tome XXI | Mém. Acad. t. 21 p. 24 (IMG) | three dates, no claim |
+Intervals (script): 12 Apr. to 25 Nov. 1841 = 227 days; 25 Nov. to 13 Dec. = 18 days; 12 Apr. to 13 Dec. = 245 days.
+- **What the footnote of 1847 (p. 24) claims:** that Magnus worked on the same question in Berlin at the same time ("Pendant que je me livrais à ces recherches, M. Magnus traitait la même question à Berlin"); the date of presentation of Magnus's memoir (25 Nov. 1841), the date of reading of his own (13 Dec. 1841), and that "j'avais communiqué verbalement quelques résultats de mon travail dans la séance du 12 avril 1841", with the page of the Comptes rendus. **What it does not claim:** it does not say "I was first", does not say that the two works were independent, does not give any of Magnus's numbers, and does not say what results were communicated on 12 April. It lists dates in the order Magnus (Nov.), Regnault (Dec.), Regnault (April), which lets the reader see that the April date is the earliest.
+- **What the documents show.** (a) The minute of 12 Apr. 1841 shows that Regnault announced on that day, before the Academy and on the record, a direction of result (a coefficient for dry air a little above Rudberg's 0,3646) and a coming memoir; it contains no number. This is **supported**: the footnote of 1847 does not overstate it ("quelques résultats"). (b) The first numbers of Regnault in print, in what I read, are those of 13 Dec. 1841; the first numbers of Magnus in print are those of the Annalen Bd. 55 no. 1 (read 25 Nov. 1841, printed 1842). Which of the two printed first is **not decided by the documents read**: the dates of issue of the Annalen no. 1 and of the Berlin Monatsberichte were not found; the Comptes rendus of 13 Dec. 1841 were printed after the séance (issue N° 24). (c) Both give the same number for air to 4 figures: Magnus 0,3665 (0,366508 mean; 0,366782 after the boiling-point correction), Regnault "environ 0,3665", 0,36650 for the series 4 of 1847. They differ from Rudberg (0,3646) by +0,52 per cent. (d) The German side (Poggendorff, 1842) gives the priority of date to Magnus and calls Regnault's work "nur zur Bestätigung"; Magnus himself (Bd. 57) says Regnault's investigation came "unmittelbar nachdem ich sie hier mitgetheilt hatte" and "im allgemeinen bestätigt". Regnault (1847 p. 78) says Magnus worked "en même temps que moi". Nobody in the documents read claims a priority over the other for the number 0,3665.
+- **Verdict.** For the claim "Regnault communicated his result to the Academy before Magnus read his paper": **supported** for the direction of the result (12 Apr. 1841, 227 days before 25 Nov.), **not supported** for any number (the minute prints none). For the claim "Regnault published a number first": **not decided by the documents read**. For the claim "Magnus was first": **not supported and not refuted**: the German editor claims it by the date of the reading; the French minute of 12 April predates it. The wording that the documents allow: the two works were done in the same months by two men, each at his academy; Regnault names the three dates and leaves the order to the reader.
+
+## Air: the earlier values of the coefficient, and the reuse block (air report 6.8 and 6.9)
+
+| Author, year | Value of 100α | As Regnault quotes it (page, label) | Original opened? | Method | Difference from 0,3665 |
+|---|---|---|---|---|---|
+| Gay-Lussac 1802 | 0,375 | p. 15 to 16 (IMG, 1.2) | not opened; Klassiker 44 gives the memoir (Annales de Chimie t. 43, an X) in translation (reuse) | volume increase, air in a bulb with a drop of mercury | +2,32 per cent |
+| Dulong and Petit 1815 to 1818 | 0,375 (used) | pp. 191 to 193, 271 to 273 (IMG) | Annales t. VII (1817): chapter 12 reuse; not opened | thermometer comparison, air thermometer by 0,375 | +2,32 per cent |
+| Dalton ~1801 | 0,392 (Regnault's computation) | p. 23 (IMG): 1000 to 1321, +4 for the glass, 157 °F; script: 100α = 0,392; Dalton's other figure 1000 to 1376 for 32 to 212 °F gives 0,376 | not opened (Gilbert's Annalen Bd. 12 p. 313, as cited) | volume increase | +6,96 per cent (0,392); +2,6 per cent (0,376) |
+| Dalton by Rudberg's computation | 0,3912 | OCR Pogg. Bd. 44 p. 123 | read (OCR) | same | +6,74 per cent |
+| Gilbert 1803 | 0,393 | Rudberg's Zusatz (OCR) | not opened | from Dalton's text | +7,23 per cent |
+| Rudberg 1837 | 0,3646 (mean), 0,3623 (first three) | p. 24 (IMG) and OCR pp. 16 to 25 | read (OCR) | mercury drop and weighed bulbs | −0,52 per cent |
+| Rudberg 1838 | 0,36457 printed (A27: 0,364717 recomputed) | p. 22 (IMG, 12 values) | read (OCR) | new apparatus | −0,53 per cent |
+| Magnus 1842 | 0,366508 (0,366782 corrected) | Regnault p. 78 to 79 (IMG), p. 193 (IMG) cites his text for H2 and for thermometers; the value for air: not quoted | read (OCR) | after Rudberg's last apparatus | +0,002 per cent (+0,08 per cent corrected) |
+Not reached: the originals of Gay-Lussac, Dalton and Dulong-Petit (reuse of chapters 9 and 12 records; the page numbers there not re-read).
+
+- **Clausius 1850, p. 377 (`EVIDENCE.md` line 5328):** "Der Werth von 1/a ist nach übereinstimmenden Versuchen von Regnault und Magnus für die atmosphärische Luft, wenn die Temperatur nach Centesimalgraden vom Gefrierpunkte aus gezählt wird, gleich 0,003665." (The record adds: 0,003665 is the constant-volume number; 0,003670 at constant pressure; Clausius prints a = 273.) **Clausius's "Regnault und Magnus" is borne out by 6.4: both found 0,3665 for air, in 1841/42.** Clausius's a = 273 against 1/0,003665 = 272,851: +0,055 per cent.
+- **Clapeyron 1834 (`ch13-clapeyron.md` lines 12, 20, 131 to 134):** "p v = R (267 + t)", pp. 163 to 166 of the Journal de l'École polytechnique; the record: "267 has no source (1/0,00375 = 266,67 on p. 187)". 1/267 = 0,003745. Against Regnault's 272,851: **267 is 2,14 per cent lower (and 0,003745 is 2,19 per cent higher than 0,003665)**; Clapeyron's 267 is Gay-Lussac's coefficient (1/0,00375 = 266,67: 0,12 per cent from 267), not Regnault's.
+- **Rankine (`CH17-PLAN.md` line 38):** "The expansion coefficient of gases (a = 273; Regnault's 0,003665; Rankine uses 1/0·00364166) | Clausius (I.); Rankine p. 151". 1/0,00364166 = 274,60 (script). **Rankine's 0,00364166 is 0,64 per cent below Regnault's 0,003665 (and 274,6 is 0,64 per cent above 272,851).** It is nearest to Rudberg's 0,3646 (0,00364166 against 0,003646: 0,12 per cent lower).
+- Order by size of difference from Regnault's 1/0,003665 = 272,851: Clapeyron 267 (−2,14 per cent), Rankine 274,6 (+0,64 per cent), Clausius 273 (+0,055 per cent).
+
+## Air: names, words, plates, dates (air report 7.1 to 7.4)
+
+Classes: **tie** (a personal link: thanks, a remark made to him, a loan, a joint act); **judgement in print** (a statement on the quality or the result of another's work); **use of work** (a citation of a result, a method, an instrument or a table).
+| Name | Pages (OCR scan; IMG where marked) | What the print says | Class |
+|---|---|---|---|
+| Gay-Lussac | 15 (fn 2, IMG), 16 (IMG), 23, 24, 66, 74, 119 (IMG), 192 | Annales de chimie 1re série t. XLIII p. 137; coefficient 0,375 "adopté par tous les physiciens"; the same for all gases and vapours | use of work; judgement in print (the value too large, 1.2) |
+| Dalton | 23 (IMG) | 1000 to 1321, +4 for the glass, 157 °F; Regnault's reduction 100α = 0,392 | use of work |
+| Gilbert | 23 (IMG) | the remark of 1803 (Annalen t. XIV p. 267) that Dalton and Gay-Lussac differ much | use of work; judgement in print |
+| Rudberg | 16 to 25 (IMG pp. 16, 22 to 24), 33, 34, 43, 46, 52, 119 | an extract of two memoirs (Poggendorff t. XLI and t. XLIV); "Comme le travail de Rudberg n'a jamais paru en France"; the methods of series 1 and 3 are "à peu près" his, with causes of error | use of work; judgement in print |
+| Magnus | 24 (IMG), 78 to 79 (IMG), 193 (OCR and IMG of p. 193) | the footnote with three dates; hydrogen "en même temps que moi"; thermometers "à peu près à la même époque", "les nombres qu'il a publiés ne s'accordent pas avec les miens" | tie (same time); judgement in print (disagrees; the glass differs) |
+| Dulong and Petit | 24, 31, 69, 191 to 193 (IMG p. 192), 271 to 280 (IMG pp. 272 to 273), 289 | method of series 1; "habiles expérimentateurs"; no original data published; the table computed with 0,375 | use of work; judgement in print |
+| Biot | 15 (fn 2), 66 (Traité de physique t. I p. 182), 72, 151, 157 (fn), 162 | his tables of vapour pressure; the weight of the litre of air 1,299541 | use of work; judgement in print (3.1) |
+| Arago | 151, 157, 162 | with Biot, the litre of air and the density of mercury 13,588597 | use of work; judgement in print |
+| Pouillet | 59, 170, 240, 243 | the air pyrometer (Traité de physique, 4e éd., t. I, p. 255 or 266); the sine compass (boussole des sinus) | use of work |
+| Babinet | 73 (IMG) | "m'a fait remarquer" that 0,366666... = 11/30 | tie (a remark; no date) |
+| Gambey | 29 | a cathetometer reading 1/50 mm | use of work (instrument maker) |
+| Fortin | 72, 127, 129 | a cistern barometer "de Fortin", compared with the Observatory's | use of work (instrument) |
+| Deleuil | 129, 160 | the balance that weighs 10 kg to 1 or 2 mg; on p. 129 "appartenant à M. Paul Thenard" | tie (a loan: balance of Paul Thenard) |
+| Paul Thenard | 129 | owner of the Deleuil balance | tie |
+| Dumas, Boussingault | 123, 124, 142, 144 to 145, 150 | Annales 3e série t. III p. 270 on the weight of gases "avec beaucoup de succès"; their N₂ density 0,970 0,972 0,974 (mean 0,972) against Regnault's 0,97137; "À la même époque ... je m'occupais, de mon côté, de la détermination des densités de la vapeur d'eau" | use of work; judgement in print; statement on his own time (p. 124) |
+| Pelouze | 233 to 235 (a–b?) | glass tube "que Pelouze avait rapporté de Suède en 1840" (the thermometer n° 11) | tie (a gift or supply) |
+| Berzelius | 150 | the atomic weight of carbon 76,44 "admis pendant longtemps d'après M. Berzelius", against Regnault's 76,60 | use of work; judgement in print |
+| Davy (H.) | 96 | the only physicist who studied gases at very different pressures (Phil. Trans. 1823 t. II p. 204) | use of work |
+| Lavoisier and Laplace | 275 | the dilatation of mercury 0,018110 | use of work |
+| Becquerel, Breschet, Melloni | 240, 258 | thermo-electric instruments | use of work (background, memoir 4 third part) |
+| Mariotte | 59, 132 to 135, 139, 140, 148 to 149 | the "loi de Mariotte" | use of work |
+Not found in pp. 15 to 328 by OCR (searched under the spellings given): Despretz, Bravais, Izarn, Bertrand, Lissajous, Silbermann, Bunten, Golaz, Schumacher, Delaroche, Bérard, Clément, Desormes, Poisson, Pambour (Pambour is named in the Comptes rendus of 12 Apr. 1841, not in the memoirs). The helpers' thanks are in the Introduction (task `steam`). Class for "Magnus" as a whole: **the page decides, not the class of the work**: the three citations differ (A25).
+
+| Word | First use (page; label) | Sentence |
+|---|---|---|
+| coefficient de dilatation | p. 15 (IMG) | "...que le coefficient de dilatation de l'air, et cependant nous ne pouvons pas dire que ce coefficient ..." |
+| force élastique | p. 22 (IMG) | "...pour la force élastique de l'air H° + k − e" (OCR scan p. 22; no earlier hit) |
+| thermomètre à air | p. 24 (IMG; the line break "ther-" / footnote / "momètre à air" hides it from the scan: "...avec le thermomètre à air"); the scan finds the whole phrase first at p. 80 (OCR) | "celle au moyen de laquelle Dulong et Petit ont fait la comparaison du thermomètre à mercure avec le thermomètre à air" |
+| loi de Mariotte | p. 59 (OCR; series 5) | "nous en concluons la dilatation, en nous fondant sur la loi de Mariotte" (16 hits to p. 149) |
+| loi de Gay-Lussac | **not found** in pp. 15 to 328 (the OCR has no hit; "loi de Mariotte" has 16) | the memoir speaks of "le coefficient de M. Gay-Lussac" (p. 16); "loi de dilatation" occurs on pp. 167 to 169 (memoir 4) and later, without the name of Gay-Lussac in the scan; "loi de Mariotte" is named |
+| cubique | p. 169 (OCR; memoir 4, "coefficient de dilatation cubique moyen du réservoir"); later pp. 194, 197, 274, 276, 296, 298, 321, 326 | the 9 hits of the OCR; in memoir 5 "dilatations cubiques" p. 320 to 321 |
+| thermomètre normal | p. 166 (OCR) | "le thermomètre à gaz était le véritable thermomètre normal, auquel tous les phénomènes de la chaleur doivent être rapportés" (said of the opinion of "quelques-uns, plus hardis"; not Regnault's own; his own definition p. 259) |
+| fluides élastiques | p. 15 (title) | the memoir 1 title "SUR LA DILATATION DES FLUIDES ÉLASTIQUES"; "gaz" in the text |
+| tension | p. 154 (OCR) | "tension de vapeur égale à 4 mm,90": the only two uses in pp. 15 to 328 (the word "force élastique" is Regnault's word for pressure of a gas; "pression" appears 190 times, first p. 15) |
+| force expansive, chaleur spécifique | **not found** in pp. 15 to 328 | |
+"Force élastique" and "pression": in memoir 1 p. 22 the force élastique of the air is the pressure H° + k − e in the bulb; Regnault uses both words for the same quantity in the series by pressures ("par les pressions" p. 59 and later; p. 73 "se dilate librement en conservant la même force élastique"). He does not say that they are two things. Heat words ("chaleur", "quantités de chaleur") occur in memoir 4 p. 163 to 168 ("Nous ne possédons jusqu'à présent aucun moyen direct pour mesurer les quantités de chaleur ..."); "entropie", "thermodynamique", "adiabatique", "isotherme", "Joule", "chaleur totale": no hit in pp. 15 to 328 (OCR search, case-blind); "chaleur latente": one hit, on a leaf at p. 295 (leaf 331: outside the pages read on images; context not read).
+
+- Where the plates are: **at the end of the volume, leaves 806 to 822 of the BHL scan** (the table of contents is on leaves 803 to 805; leaves 823 and 824 are blank or covers). By a contact sheet of the leaves 803 to 824 (IMG at thumbnail size) and a zoom: the drawing leaves are **808, 810, 812, 814, 816, 818, 820** (apparatus, folded plates; the leaves between them show little or no printing in the thumbnails) and **821, 822** (two large graph sheets). The legend "Planche II" is legible on leaf 810 and "Planche IV" on leaf 814 (partly cut); the OCR of leaf 813 reads "Planche V". **Not resolved:** the one-to-one assignment of plate numbers to leaves; I did not open each plate at zoom. Leaf 821 reads "Planche VIII" at the top right (low-resolution zoom) and carries the title "DIFFÉRENCE ENTRE LES TEMPÉRATURES DONNÉES PAR LES THERMOMÈTRES À MERCURE ET LES TEMPÉRATURES INDIQUÉES PAR UN THERMOMÈTRE À AIR, CORRIGÉ DE LA DILATATION DE SON ENVELOPPE" (the graph of memoir 4; the text of memoir 4, p. 238, cites "planche VIII" for these constructions). Leaf 822 is a multi-curve sheet that I did not identify.
+- **FLAG A28 (plate number of the mercury graph in memoir 5).** Memoir 5 cites the copper plate of the mercury dilatation as "planche VIII" at p. 316 and p. 326 (OCR "VIIL", "VIIT") and as "planche VII" at p. 320 (OCR "VIT"); memoir 4 p. 238 cites "planche VIII" for the comparison graph, which is the plate that leaf 821 labels VIII. Two different graphs are called by the same number in print, or the OCR digits are wrong in memoir 5 (VII for p. 316 and 326). The plate of memoir 5 is probably leaf 822 or one of 820 to 822: **not decided**.
+- Plate citations by page (OCR scan): pl. I figs. 4, 5, 6 (series 1, p. 29 ff.), fig. 17 (p. 103), fig. 4 (p. 195), figs. 11 to 13 (pp. 210 to 236?); pl. II fig. 16 (p. 169), figs. 13 to 15 (p. 172), fig. 24 (p. 253), fig. 10 (p. 261), figs. 28 and 29 (p. 318: the micrometer carriage); pl. III fig. 1 (p. 281: the two iron columns of memoir 5); pl. V (p. 291: the cold-water tank X); pl. VII or VIII (pp. 238, 316, 320, 326); 1.3 of this file has the plate and figure of each series of memoir 1.
+- **Makers and supply printed in pp. 15 to 328 (OCR):** cathetometer by Gambey (p. 29); barometer "de Fortin" (pp. 72, 127, 129); balance by Deleuil, owned by Paul Thenard (p. 129), and the large Deleuil balance for 10 kg (p. 160); the glass of thermometer n° 11 "que Pelouze avait rapporté de Suède en 1840" (pp. 233 to 235); Rudberg's glass "de la fabrique de Reymira" (p. 16 to 17, in Rudberg's description). **Bunten, Golaz, Fastré, Salleron: no hit**; the Ministry and the laboratory are not named in these pages. The copper plate of the graph of memoir 5 was divided by the author's own team and engraved (p. 316, OCR).
+- The apparatus drawings are also an input for the images task: the plate leaves listed here carry the apparatus of memoirs 1 to 5; CC BY-NC label: **no BHL image of this item goes to the image list**.
+
+| Date | Weekday | Act | Where |
+|---|---|---|---|
+| 12 Apr. 1841 | Monday | Regnault's remark at the Académie des sciences | C. R. t. 12 p. 661 (OCR) |
+| 25 Nov. 1841 | Thursday | Magnus's paper read to the Berlin Academy | Regnault 1847 p. 24 (IMG); Pogg. Ann. 55 p. 1 (OCR, year damaged) and p. 141 (editor) |
+| 13 Dec. 1841 | Monday | Regnault's note read in Paris | C. R. t. 13 pp. 1077 to 1079; Regnault 1847 p. 24 (IMG) |
+| 1842 | – | the two Annales memoirs, t. 4 pp. 5 to 67 and t. 5 pp. 52 to 83 | 1847 p. 15 fn 1 (IMG, OCR "[V" for IV); not opened |
+| 1847 | – | tome XXI of the Mémoires | no date of reading is printed on the heads of memoirs 1 to 5 (p. 15 IMG; pp. 121, 151, 163, 271 OCR) |
+| 1842 | – | Magnus, Poggendorff's Annalen Bd. 55, Heft (no.) 1, pp. 1 to 27; Regnault's note in the same Heft, pp. 141 to 143 | issue date not found |
+Intervals: 227 days (12 Apr. to 25 Nov.), 18 days (25 Nov. to 13 Dec.), 245 days (12 Apr. to 13 Dec.).
+
+## Air: symbols, measurement models, page map (air report 7.5 to 7.7)
+
+- **Memoir 1 (pp. 15 to 120).** α the coefficient of dilatation of the gas between 0° and 100° (printed as 100α or "1 + 100α" in the tables); δ the cubic coefficient of the glass; H, H′, h, P, P′, p, T, H₁, T₁ for series 1: see the symbol line of 1.3.1 (p. 30 to 31, OCR); for series 2 to 5 the symbols are given in 1.3.2 to 1.3.5. A symbol table for the pressure series (3 and 4) and the series 5: H₀, H, h, e (vapour pressure at the temperature of the bath), k (glass), t, T: as defined where each series is described (1.3.3 to 1.3.5). Printed list of columns, series 1: "NUMÉROS DES EXPÉRIENCES | H | H′ | h | P′ | P | T | H₁ | T₁ | p | 100·δ" (1.3.1).
+- **Memoir 2 (pp. 121 to 150).** P, p, P′, p′ the four weights (full, emptied, full of gas, emptied again); H, x, H′, x′ the corresponding pressures; t, t′ the temperatures; a the coefficient of air; k that of glass (2.1).
+- **Memoir 3 (pp. 151 to 162).** V, k, R, a, h, λ, H₀, t (3.7).
+- **Memoir 4 (pp. 163 to 270).** The symbols as the memoir defines them are in 4.3 (hydrogen table, OCR p. 207, IMG header p. 208; the line "Symbols" there), 4.5 (glass table: k the mean cubic coefficient of the reservoir) and 4.6 (the general table); p. 169 (OCR) gives V the volume of the reservoir A at 0°, K the mean cubic coefficient of the reservoir from 0° to x, z the coefficient of the gas. Table columns are listed in 4.3 to 4.6.
+- **Memoir 5 (pp. 271 to 328).** δ_T, δ̄, δ′, h, h′, H, H′, H₀ + h₀, θ, b, c: see 5.6; the double use of θ is flagged A24.
+- Agent's symbols: ε_α (the standard uncertainty on α in the sensitivity analysis of 1c.1) and Δ in the script outputs.
+
+1. **Memoir 1.** Measured: the change of pressure of a fixed volume of air (constant-volume series 2, 3, 4) or of volume at constant pressure (series 1, 5) between 0° (melting ice) and T (water boiling at the pressure of the day). Equation (agent's reduction; the memoir's full formulas are in 1.3): series 2 to 4: α = (H′ − H₀)/(H₀ T) with the corrections for the glass and for the cold parts; series 1: mass of mercury raised (a weighing). Data printed: each experiment (1.3.1 to 1.3.5). Inference: mean of each series; the mean 0,0036650 (series 4) and 0,0036706 (series 5) are the two numbers adopted (p. 73). Uncertainty as Regnault states it: "plus grande différence 0,00140" (series 1) and equivalent spreads; no probable error. The analysis of the factor H/(H′ − h) (pp. 69 to 71, 1c.1) is redone in `error_check.py` (SymPy): the difference of the two factors equals the printed e(2H + H′ − h)/((H′ − h)(H′ − h − 2e)); with H = H′ = 760 and h = 190 the factor 2H + H′ − h over H′ − h is 3,67, and e = 0,1 mm adds 0,367 mm, 0,00048 of 760 (printed), 0,00096 at most.
+2. **Memoir 2.** Measured: weights of a balloon full of gas and of the same balloon pumped, at known t and pressure; density = ratio of the weights of two gases reduced to 0° and 760 mm; the dependence on α (the same coefficient 0,003665 in the reduction of air; "en admettant que le coefficient de dilatation du gaz est le même que celui de l'air"). Data: nine weighings of air (p. 138, 2.2); other gases (2.3, OCR). Uncertainty: "plus grande différence 0 gr,0065 = 1/2000 environ".
+3. **Memoir 3.** Measured: the capacity of the balloon by weighing water at 4° (V = grams/1000, with the flagged 0,999881 divisor, A12); the weight of the air that fills it at 0° and 760 mm (12,7781 g by memoir 2) divided by V: 1,293187 g, reduced to Paris. Mercury: the weight of the mercury that fills the balloon divided by V: 13,59599, 13,59578, 13,59602 (mean 13,59593) (3.6). The checks: `memoir3_check.py`.
+4. **Memoir 4.** Measured: the readings of mercury (and glass) thermometers against an air thermometer at constant volume with 0,003665 and the glass expansion in the reservoir; tables "de 10 en 10°". The model (agent's reduction, from the definition on p. 259, 4.1): the air temperature T from the pressure ratio of a constant volume, T = (H′ − H₀)/(α H₀) with the glass correction; the mercury thermometer read in the same bath; the difference t − T (4.6). Data: the printed tables (4.3 to 4.6). Uncertainty: no number is printed in the pages read on images for the comparison tables (hydrogen against air: 4.3 records the printed differences).
+5. **Memoir 5.** See 5.6.
+
+- **IMG (page image viewed, usually a zoom of the part needed):** pp. 15, 16, 22, 23, 24, 33, 41 to 43, 49 to 51, 57, 58, 65, 66, 68, 70, 71, 73, 78, 79, 91, 99, 100?, 104, 115, 116, 119, 120 (memoir 1); 138, 148 to 150 (memoir 2); 151 to 158, 160 to 162 (memoir 3; pp. 152 and 159 OCR); 192, 208, 209, 237, 239 (memoir 4); 272, 273, 300, 312, 326, 327, 328 (memoir 5); plate leaves 806 to 822 (contact sheet and 3 zooms). About 55 pages of text on images.
+- **OCR only:** pp. 17 to 21, 25 to 32, 34 to 40, 44 to 48, 52 to 56, 59 to 64, 67, 69, 72, 74 to 98 (selected), 101 to 103, 105 to 114, 117, 118; pp. 121 to 137 and 139 to 147; pp. 163 to 191, 193 to 207, 210 to 236, 238, 240 to 270; pp. 271, 274 to 299, 301 to 311, 313 to 325. For pages marked OCR the figures were cross-checked only where a script is named.
+- **Not read:** the right halves of the tables of pp. 300 to 315 (columns 6 to 13), the plates at zoom, the Annales text of 1842.
+
+## Air: inputs from other persons, the chain of each result, episodes (air report 7.8 to 7.10)
+
+| Datum | From | Citation as printed | Page | Opened? |
+|---|---|---|---|---|
+| coefficient 0,375 | Gay-Lussac | Annales de chimie 1re série t. XLIII p. 137; Biot, Traité de physique t. I p. 182 | 15 (fn 2) | not opened; Klassiker 44 has the memoir in translation |
+| Rudberg's two memoirs and the glass of Sweden | Rudberg | Poggendorff's Annalen t. XL(I) and t. XLIV | 16 to 25 | opened in OCR (6.6) |
+| Dalton's figures and Gilbert's remark | Dalton, Gilbert | Annales de Gilbert t. XII p. 313; t. XIV p. 267 | 23 | not opened; Rudberg's Zusatz opened (OCR) |
+| tables of vapour pressure | Biot | "calculées dernièrement par M. Biot" | 72 | not opened |
+| weight of the litre of air 1,299541 and density of mercury 13,588597 | Biot and Arago | Biot, Traité de physique t. I p. 409 | 151, 162 | not opened |
+| Dulong and Petit's table of mercury against air; the mean dilatation of mercury 1/5550 etc. | Dulong and Petit | Annales de chimie et de physique t. VII pp. 124 to 136 | 192, 272 | not opened (chapter 12 reuse) |
+| the mercury dilatation 0,018110 | Lavoisier and Laplace | Mémoires de Lavoisier t. I p. 308 | 275 | not opened |
+| the densities of N₂ and H₂ | Dumas and Boussingault | Annales 3e série t. III p. 270 | 123, 142, 144 | not opened |
+| 0,366666... = 11/30 | Babinet | a remark | 73 | – |
+
+1. **0,003665 (memoir 1).** Apparatus (plate I, figs. 4 to 7, 17, 19: 1.3) → procedure of series 4 (siphon, constant volume, pressures 550 to 1040 mm; p. 53 to 59) → 6 experiments with 1 + 100α printed → mean 1,3665 (p. 58, IMG) → adoption on p. 73 (IMG) with the sentence of choice. **Gaps:** (a) the adopted number is the series 4 mean; the page does not say that the other series are given a weight (the five series differ by up to 0,0006 on 1 + 100α; 1.4); (b) the one-decimal rounding "0,003665" is the series 4 value exactly, and the memoir's general statement p. 73 says "est égal à 0,003665" for gas at about the pressure of the atmosphere; the choice of series 4 over the mean of the five (1,366582 for five, 1,3664625 for the first four; script `series45_check.py`) is not argued in the page; (c) the corrections for the glass dilatation come from the glass table of memoir 4 (p. 237), which uses the interpolation formula of memoir 5 (p. 326: "La formule que je viens de donner, a été utilisée dans le précédent mémoire"): a loop resolved by successive approximation, not displayed. **Verdict on completeness:** the reduction from data to each series mean can be redone from the printed data for series 1 to 3 (checks in 1.3); for series 4 and 5 the printed per-experiment data allow the means; the choice of the adopted number cannot be redone from print.
+2. **1,293187 g (memoir 3).** Data: 12,7781 g (mean of nine; flagged A16: 12,77827) / 9,881086 l (water weighings, flagged A12, A13) → 1,293187. Redone: 12,7781/9,881086 = 1,2931878. Gap: the water divisor and the glass correction have flagged inconsistencies, each of the order 10⁻⁵ of the result.
+3. **The thermometer tables (memoir 4).** Data: comparisons of mercury thermometers with an air thermometer at constant volume; the table "de 10 en 10°" (p. 239) → crystal at 300 ↔ 294,61 air degrees; Dulong and Petit (p. 192) mercury 300 ↔ air 292,70 (7,30), with their 0,00375, which with 0,003665 would be 299,48 (4.4). Gap: the glass expansions used in the air-thermometer reservoir are from the same memoir and depend on memoir 5's table of mercury.
+4. **δ_T (memoir 5).** Data of the four series (tables pp. 300 to 315; right halves not read) → graph → the two-point parabola (p. 326) → the table p. 328. Gap: the right-hand columns are not read; so the reduction from the single experiments to each δ_T was not redone: **the reduction cannot be checked from what I read**; the interpolation formula and the table are checked (5.4, 5.5); the stated constant error of series 4 (about 1/350 mm at the highest temperatures; source not found) and the origin of the columns (1,25 mm) are the stated uncertainties.
+
+1. **"Twelve April, twenty-fifth November, thirteenth December, 1841."** Situation: Mon. 12 Apr. 1841, Regnault, at the Académie des sciences, answers Pambour's note and announces that his numbers for dry air are "un peu plus forts" than Rudberg's (C. R. t. 12 p. 661); Thu. 25 Nov. 1841 Magnus reads his paper to the Berlin Academy (Pogg. Ann. 55 p. 1 and p. 141; Regnault 1847 p. 24). Work: Regnault's four series, general mean "environ 0,3665", with the five series and the pages 15 to 120 of tome XXI. Consequence: Mon. 13 Dec. 1841 the note with the numbers (C. R. t. 13 pp. 1077 to 1079), printed with Magnus's paper in Poggendorff's Annalen Bd. 55 (1842), whose editor writes that Regnault's experiments serve "nur zur Bestätigung" (p. 141). The sources agree on all dates; they do not agree on who was first for the number (6.7).
+2. **"Two numbers, 0,003665 and 0,003670."** Situation: the question of 1802 (0,375, Gay-Lussac, p. 15) and Rudberg's 0,3646 (pp. 16 to 25). Work: five series; the constant-volume mean 0,003665 (series 4) and the free-expansion mean 0,0036706 (series 5), p. 73 with Babinet's remark about 11/30. Consequence: Clausius 1850 p. 377 prints 0,003665 for "Regnault und Magnus" and a = 273 (`EVIDENCE.md` line 5328); Rankine uses 1/0·00364166 (`CH17-PLAN.md` line 38), 0,64 per cent from Regnault's.
+3. **"The thermometers at three hundred degrees."** Situation: Dulong and Petit's table (Annales t. VII; cited p. 272) with 0,375: mercury 300 ↔ air 292,70, difference 7,30 (p. 192); Pambour's recomputation with 0,003646 at the séance of 12 Apr. 1841 (C. R. t. 12 pp. 660 to 661). Work: Regnault's table of memoir 4 (p. 239: crystal 300 ↔ 294,61; glass n° 5 ↔ 298,95) and the mercury dilatation table (p. 328: θ = 308,34 at 300). Consequence: the corrected values 1/5677, 1/5550, 1/5423 for Dulong and Petit's mercury dilatations (pp. 272 to 273).
+
+## Air: not found, tools, index of flags (air report 8.1 to 8.3)
+
+- **Source 2, the Annales 1842 (3e série t. 4 pp. 5 to 67; t. 5 pp. 52 to 83): not reached.** Searched: archive.org advanced search by title, year, volume ("annales de chimie et de physique" with 1842, with "third series"); the third-series items listed begin at vol. 52 (1858). BHL search: refused (5 KB page, no list). Google Books and Gallica: no id; not tried. The Klassiker 44 translation (via Poggendorff) stands in for the text (6.1). Three archive.org items with Regnault named as co-editor and the label year 1816 were opened by their OCR text (`annalesdechimie00regngoog`, `annalesdechimie00goog`, `annalesdechimie01wurtgoog`): the first is the 3e série volume of 1844 (title page "TROISIÈME SÉRIE 1844"; 0 hits for Rudberg; 1 line of "coefficient de dilatation" about metals), the second has years 1843 to 1852 in its text (0 hits for Rudberg), the third years 1867 to 1870 (1 line with "Rudberg", not about the air coefficient). None is t. 4 or t. 5 of 1842. The metadata year (1816) is wrong on all three, as the brief warns; a volume of 1842 was not among them. Flag A25 (Magnus cited as t. IV p. 334 and t. VI p. 330, four pages apart in the number, six volumes apart in the series) stays open.
+- **Source 1, memoir 1:** pp. 74 to 114 mostly OCR; p. 69 (leaf 103), p. 84 (leaf 118), p. 100 (leaf 134), p. 109 (leaf 143) and p. 117 (leaf 151) now read on images (1c.8); the fractions of the footnote on p. 31 (leaf 65) not opened. **Memoir 2:** the pages 121 to 147 in OCR except p. 138. **Memoir 4:** pp. 163 to 270 OCR except the required tables. **Memoir 5:** the right half (columns 6 to 13) of p. 301 is read (5.3b); the right halves of pp. 303 to 315 are not read; pp. 278 to 299 and 316 to 325 in OCR; the one-to-one assignment of plate numbers to leaves 806 to 822.
+- The "8 1/3" of Dulong and Petit (1815) in memoir 4: not located in the pages read (p. 192 has 7,30; p. 209 the 8,23 is t − T at air 325,40, series 2).
+- Magnus's thermometer paper (Annales t. VI p. 353, p. 370) and the Annales translation of Magnus's gas paper (t. IV p. 334 or t. VI p. 330): not opened. The Berlin Monatsberichte: not searched. The date of issue of Poggendorff's Annalen Bd. 55 no. 1: not found. The Magnus paper pages on images: not opened (OCR only).
+- Gay-Lussac 1802, Dalton, Dulong and Petit, Biot and Arago originals: not opened (reuse).
+- Words not found: "loi de Gay-Lussac"; "force expansive"; "chaleur spécifique" (none in pp. 15 to 328 by OCR).
+- Names not found in pp. 15 to 328: Despretz, Bravais, Izarn, Bertrand, Lissajous, Silbermann, Bunten, Golaz, Schumacher.
+
+- **Opened:** archive.org downloads of the BHL item `mmoiresdelacad21memo` (page images by `leafN` URLs; `_djvu.txt`; `_djvu.xml` for the per-leaf text); `sim_annalen-der-physik_1842_55_1`, `..._55_3`, `..._57_9`, `..._57_10`, `..._57_11`, `..._1837_41_5`, `..._1837_41_6`, `..._1838_44_5`, `..._1838_44_6` (OCR text); `comptesrendusheb12acad`, `comptesrendusheb13sean` (OCR); the S6a copy of Ostwald's Klassiker 44 (`dasausdehnungsg01goog`). Tools: Python (fractions, SymPy, PIL), curl.
+- **Refused or empty:** BHL web search (5 KB, no list); archive.org title searches for the 1842 Annales (0 hits for 1842). The Comptes rendus items have OCR errors in numerals ("43 DÉCEMBRE 4841" for 13 Dec. 1841; "(66r)" for 661): the dates were read from the minute's heading and the intervals checked by script.
+- **Rules kept:** no image of the CC BY-NC item goes to the image list; no subagent was used; OCR figures that decide a claim were read on the image where an image is named.
+
+| Flag | Where | One line |
+|---|---|---|
+| A1 | 1.2, 6.1 | "quatre procédés" (p. 24) against five series: carried over from the 1841 note; series 5 first printed in Annales t. 5 (by translation) |
+| A2 | 1.3.1 | series 1 printed mean 1,36623; the 14 values give 1,366269 |
+| A3 | 1.3.2 | p. 41 prints 1,36691, p. 43 prints 1,36591 for experiment 8 |
+| A4 | – | number not used |
+| A5 | 1.3.1 | the table head prints "100·δ" and the text a different letter for the same quantity |
+| A6 | 1.2 | Rudberg's twelve values average 0,364717, not the printed 0,36457 (same as A27, which confirms it on Rudberg's own paper) |
+| A7 | 1.2 | Dalton's proportion gives 100α = 0,39125; Regnault prints 0,392 (0,18 per cent) |
+| A8 | 1c.6 | Rudberg's mean 0,3645 (p. 119), 0,3646 (pp. 24, 33), 0,36457 (his second memoir) |
+| A9 | 1c.2 | Babinet's footnote names 0,366666 = 11/30 but is attached to 0,003665 |
+| A10 | 1c.8 | SO₂ 0,3902 (p. 117 IMG) against 0,3903 (p. 91 IMG): confirmed on both images |
+| A11 | 1c.6 | conclusion 1 gives only the two numbers; the choice is on p. 73 |
+| A12 to A15 | part 3 | water divisor 0,999881 against 0,99989; 9882,0148 not 9882,000; 1,292721 not 1,292673; 12,502 not 12,473 |
+| A16, A16a, A17a, A17b, A18 | part 2 | mean of nine weights 12,77827 not 12,7781; weighing IX line; CO₂ density mean; 383,39 for 338,39; 9,6628 uses 375,84 mm |
+| A19 | 4.3 | hydrogen table, series 1 row 5: 0,039407 printed for 0,036404 |
+| A20 | 5.4 | "Log a", "Log b" printed for log b and log c |
+| A21 | 5.4, 5.5 | real coefficient at 100° printed 0,00018305; formula 0,00018405 |
+| A22 | 5.1 | 306°,9 printed for 306,96 |
+| A23 | 5.5, 1c.1 | 1/5550 (memoir 1 p. 69, IMG) against 1/5509 (memoir 5): 0,75 per cent; effect on 1 + 100α estimated at 0,013 per cent; Regnault calls it insensible |
+| A24 | 5.6 | θ is used for two quantities |
+| A25 | 6.1 | Magnus cited as Annales t. VI p. 330 (p. 24), t. IV p. 334 (p. 79), t. VI p. 353 and p. 370 (p. 193) |
+| A26 | 6.4 | Magnus quotes Rudberg's first mean as 0,3647 against 0,3646 |
+| A27 | 6.6 | Rudberg's twelve values average 0,364717, not the printed 0,36457 |
+| A28 | 7.3 | plate number of the mercury graph: VII (p. 320) and VIII (pp. 316, 326), VIII also for memoir 4 |
+
+## Gases: summary and the Introduction of 1862 (gases report)
+
+**Done:** source 1 (memoir 6, pp. 329 to 428; images on leaves 365, 399, 400, 410, 454, 456, 459, 461) and source 3 (Introduction, memoir 11 head, Résumé pp. 298, 303, 311, 313: images). Sources 2, 4 and 5 are done in part (OCR, with images for p. 679, 683, 685, 689 of the Comptes rendus and leaves 586, 690, 691 of tome 3). Source 8 is done (table in Part 5). **Not reached:** source 6 (Regnault 1840-41, the Avogadro passage; no volume found). **Not found:** source 7 (one search).
+**Main findings:** (1) The sentence naming Joule, Thomson, Rankine, Mayer and Clausius is in the Comptes rendus of Monday 18 Apr. 1853 (IMG p. 679), not an addition of 1862; the 1862 paragraphs on the visitors, 1855, the accident of August 1856 and Biot are not in the 1853 print. (2) 1853 prints air c_p as 0,2377 / 0,2379 / 0,2376 (IMG p. 685; the OCR read 226 for 225); 0,2375 is first printed in 1862 (p. 107); tome 3 (1870) uses 0,2377. (3) Tome 3: m = 1,3945, E = 436 km 08 (IMG p. 574; script checks). (4) Tome 3 states that his results do not disagree with Joule and Thomson but explains them otherwise (IMG p. 678). Memoir 11 prints no k of its own.
+**Flags:** p. 107 reads 0,23755 against 0,23751; CO2 volume c_p 0,3307 against 0,3297; N2 table pressure at m = 17 (a true print error, 16,942920 against 16,84292); mercury mu table against the printed constant (0,2 per cent); Joule's mean 0,2296 printed against 0,22973 computed; tome 3 uses 0,2377 against 0,2375 (E changes by 0,37); "page 95" (IMG) against "page 96" (OCR) for Verdet; the gas table of 1853 is OCR only. OCR-only doubts: the 114 mm deviation on p. 369; the surface ratio 5,58 against 3,58; 285,41 g/min in table I of memoir 11; log M 2,8222605 against 2,8222695 in the OCR of the footnote on p. 95.
+
+---
+
+| Item | Page | Print |
+|---|---|---|
+| Older view | iii to iv | the quantities of heat of a fluid between two states "ne dépendaient que des conditions initiales et finales de température et de pression" |
+| Carnot | iv | "S. Carnot a publié, en 1824, ... Réflexions sur la puissance motrice du feu, un ouvrage auquel on ne fit pas d'abord grande attention" |
+| Clapeyron | iv | "a développé, par le calcul, l'hypothèse de Carnot" |
+| "théorie mécanique de la chaleur" | iv | "a pris faveur depuis quelques années"; the principle of Carnot "modifié": heat can become work and work heat |
+| Numbers | v | 653, 637, 619 units; 16 = 1/40; 34 = a little more than 1/20; "n'est pas le 1/20" at p. vj |
+| Persons | vj | Joule, Thomson, Rankine (England); Mayer, Clausius (Germany); "De mon côté, depuis longtemps, j'ai exposé dans mes cours des idées analogues" |
+| Examples | vj to vij | two examples, the gas that doubles its volume and the gas through a coil and a calorimeter |
+| Method | viij | "quelle que soit la théorie qui finisse par prévaloir" |
+| Dates | iii, viij, x | 1840, 1847, 1852, end 1855, 1 Sept. 1856, Aug. 1856, 1853, 1855 |
+| Helpers | ix | Izarn, Descos, nine visitors |
+
+## Gases: memoir 6, Mariotte's law (gases report)
+
+- Air (pp. 367 to 369, OCR): "Or on reconnaît que ce rapport est toujours plus grand que l'unité, et qu'il va en augmentant d'une manière très-régulière, à mesure que les forces élastiques deviennent plus considérables. On peut conclure de là, avec certitude, que l'air atmosphérique ne suit pas rigoureusement la loi de Mariotte, et qu'il se comprime réellement un peu plus que cela ne devrait avoir lieu d'après cette loi." In experiments 55 to 62 the difference between the observed pressure and the one the law gives "s'élève à 114 millimètres" (p. 369).
+- Nitrogen (p. 370, OCR): same anomaly, the ratio "augmente d'ailleurs moins rapidement pour l'azote que pour l'air atmosphérique, il est donc très-probable que le gaz oxygène s'écarte encore plus de la loi de Mariotte que les deux gaz que nous venons de nommer" (a prediction, oxygen not tested here).
+- CO2 (pp. 371 to 372, OCR): ratio 1,0076 at an initial pressure of one atmosphere, 1,0999 at 12,66 (unit as printed; read in OCR, unit not checked); at a volume ratio of 1/... (column 10) 1,1772 at a force from 6820 to 20284 mm. "la loi de Mariotte ne peut pas même être considérée comme une loi approchée".
+- Hydrogen (p. 372 to 373, OCR): ratios "toujours plus petits que l'unité, et vont en diminuant avec la pression ... Le gaz hydrogène ne suit donc pas mieux la loi de Mariotte que l'air atmosphérique; mais, ce qui est très-remarquable, il s'en écarte en sens contraire." Tables IV and V were done after the air table I and at the very end, "on n'avait d'ailleurs rien changé à l'appareil". "La force élastique du gaz hydrogène est donc analogue à celle d'un ressort métallique, qui offre une résistance d'autant plus grande à la compression, qu'il se trouve déjà soumis à une pression plus considérable."
+- Conclusions (pp. 402 to 405, OCR): this result "me paraît de la plus haute importance pour la théorie mécanique des gaz". For air, N2, CO2 the law "peut être considérée comme une loi limite qui n'est rigoureusement observée, que lorsque les gaz sont infiniment dilatés"; hydrogen would be "un fluide élastique plus que parfait" if Mariotte's law were the definition of the perfect state. Predictions (not tests): the ratio for hydrogen probably passes a minimum and returns to 1; air at higher temperature would deviate in the sense of hydrogen; "il existe, pour chaque gaz pris dans un état de condensation déterminé, une température à laquelle il suit sensiblement la loi de Mariotte". Class: judgement in print and prediction.
+- Test not made (pp. 405 to 409, OCR): a proposed weighing method in two copper flasks of 12 litres, at the temperature of melting ice and of boiling water; "je n'ai pu me procurer jusqu'à présent une balance pouvant peser des poids de 4 à 5 kilogrammes avec une exactitude suffisante". Regnault names the objection that "une action condensante de la surface du verre" may produce part of the deviations: surface of the tube 864,3 cm², volume 237,7 cm³; a sphere of the same capacity has 241,5 cm²; ratio of surfaces 5,58 (864,3 / 241,5 = 3,579; the printed ratio 5,58 reads 3,58 in OCR "= 5,58": FLAG, OCR). Two other apparatus (plate II, figs. 20 and 21) are described (two flasks of 1 litre, or two of 200 cm³, mixing at different pressures) but no results are given.
+- Mercury theory remark: Regnault says "la loi de Mariotte n'exprimant pas les relations qui existent réellement ... il convient de chercher s'il ne serait pas possible d'exprimer ces relations par une nouvelle loi. Malheureusement, cela paraît très-difficile" (p. 409, OCR); he then plots F = (V0/V1)/(P1/P0) - 1 against P0 on plates VII and VIII (not seen), p. 410 to 417.
+
+| gas | P0 (m of mercury) | P1 (m) | pV/(p0 V0) | deviation | source |
+|---|---|---|---|---|---|
+| air | 1 | 1,997828 | 0,998914 | -0.11 per cent | p. 421 OCR |
+| air | 1 | 7,945696 | 0,993212 | -0.68 per cent | p. 420 IMG |
+| air | 1 | 15,804480 | 0,987780 | -1.22 per cent | p. 420 IMG |
+| air | 1 | 19,719880 | 0,985994 | -1.40 per cent | p. 421 OCR |
+| nitrogen | 1 | 7,964112 | 0,995514 | -0.45 per cent | p. 423 IMG |
+| nitrogen | 1 | 15,859712 | 0,991232 | -0.88 per cent | p. 423 IMG |
+| CO2 | 1 | 1,98292 | 0,99146 | -0.85 per cent | p. 425 IMG |
+| CO2 | 1 | 7,51936 | 0,93992 | -6.01 per cent | p. 425 IMG |
+| CO2 | 1 | 13,92608 | 0,87038 | -12.96 per cent | p. 425 IMG |
+| hydrogen | 1 | 8,033944 | 1,004243 | +0.42 per cent | p. 427 OCR |
+| hydrogen | 1 | 16,161632 | 1,010102 | +1.01 per cent | p. 427 OCR |
+
+pV/(p0 V0) < 1 means the gas is compressed more than the law gives. Sign: air, N2, CO2 negative; hydrogen positive (opposite sense), as Regnault states. All pressures are above P0 = 1 m = 1,316 atmospheres of 0,76 m; P1 = 19,72 m is 25,9 atmospheres.
+**Comparison with Dulong and Arago (by reference to ch12-gases.md):** they claimed deviations "dans aucun cas ... 1/100", mostly about 1/200, from 1 to 27 atmospheres; the p . V of their series III spreads by 0,77 per cent over about 13 to 27 atmospheres (ch12 recomputation). Regnault's air deviation is 0,68 per cent at 10,5 atmospheres (m = 8 from 1,3 atmospheres: P1/0,76 = 10,5) and 1,40 per cent at 25,9 atmospheres. His figures are of the same order as their stated limit of 1/100 at the top of their range and above their spread, in the same direction (compression more than the law). His claim is about the trend (regular rise), theirs about the absence of a trend ("ne remarque pas que ces différences augmentent avec les pressions"). Regnault's own account of their result (pp. 336 to 337, OCR) is the same as the ch12 text: no trend, differences below a fraction (garbled in OCR). The deviation of 114 mm at experiments 55 to 62 (p. 369) is 114 mm on a force of about 20 m (read as one fifth of 1 per cent? not checked on the image: FLAG, OCR).
+**Comparison with Mariotte and Boyle (ch01 record):** Regnault reproduces Boyle's and Mariotte's statements and the claim "Boyle avait déjà cru remarquer que ... l'air se comprimait moins" above 4 atmospheres; I did not re-read ch01.
+
+- Measured quantity: pressure ratio P1/P0 for a volume ratio fixed by two marks on a vertical tube (V0/V1 near 2). Estimated quantity: F = (V0/V1)/(P1/P0) - 1.
+- Contributions named by the author: gauging of the volumes between marks (checked by re-gauging at the end of the series; a constant gauging error shifts column 9 by the same factor for every pressure); the mercury column corrections (level, compressibility: 0,0012 mm at 1 m to 1,356 mm at 25 m; glass tube expansion: "à négliger"); temperature (few hundredths of a degree); condensation on the glass wall (unresolved, a named objection); purity of the gas (N2, CO2, H2 preparation washes listed).
+- Statement of uncertainty: none as a number. Evidence of repeatability: repeated ratios of the same pair type at different series, which agree to about 4e-6 in table I (my recomputation; the printed differences are about 1,4e-3 to 3,3e-3 near 3 to 6 m).
+
+## Gases: memoir 11, symbols, measurement equation, the summary tables (gases report)
+
+| symbol | meaning (source words) | unit |
+|---|---|---|
+| P | poids de gaz écoulé pendant l'expérience, from the gas reservoir (p. 6, tableau) | g |
+| h (column 3) | pression du gaz dans le réservoir, colonne mercurielle à 0° | mm |
+| T | température moyenne du bain d'huile, thermomètre à air | degree |
+| t | durée de l'écoulement | min |
+| Δθ | élévation de température du calorimètre (observed, corrected) | degree |
+| M, log M | water value of the calorimeter apparatus; "valeur du degré du thermomètre du calorimètre" | log M = 2,8222605; degree value 19,404 for table III |
+| A, K | coefficients of the correction formula (cooling by the surroundings), columns 12 and 13 | per minute |
+| c (column 18) | chaleur spécifique de l'air, in each experiment; column 19 the means | dimensionless (water = 1) |
+
+Footnote p. 95 (OCR): table I log M = 2,8220372, degree 14,538; table II log M = 2,8220372 (exp. 20, 21, 23, 24, 25) and 2,8222695 (others), degree 19,404; table III log M = 2,8222605 (read "2,8222695" in the same footnote's other line; OCR inconsistent), degree 19,404, except exp. 1, 2, 3 (14,538) and exp. 4 and 5 (7,413). The inconsistency between 2,8222605 and 2,8222695 in the OCR is not resolved on an image: FLAG, not tested.
+
+Regnault's worked example (OCR p. 96): log M = 2,8222695; log P = log 152,568 = 2,1834636; log(Δθ - correction) = log 10,5537 = 1,0234047; log T = log 192,83 = 2,2851746; result 0,23825. So the c_p printed is
+
+c_p = M · Δθ / (P · T)  (M in the calorimeter's water value, P the weight of gas in g, T the excess of the gas's initial temperature over the calorimeter's final mean).
+
+Check: log(M Δθ) - log(P T) = 2,8222695 + 1,0234047 - 2,1834636 - 2,2851746 - ... The log sum in the OCR: 3,8456742 (= 2,8222695 + 1,0234047) and 4,4686382 (= 2,1834636 + 2,2851746); the difference is -0,6229640, and 10^(-0,6229640) = 0,23825. Script `resume_check.py` does not redo this (SymPy is not needed: the equation is a product). The log of the water value is stated, not derived in the pages read; the derivation of M is in memoir pp. 49 to 69 (not read).
+
+- p. 298 (leaf 370): air: between -30 and +10, 0,23771; 0 and 100, 0,23741; 0 and 200, 0,23751; "Ces valeurs sont identiques" (as printed). Italic conclusion: "la chaleur spécifique de l'air atmosphérique ne varie pas sensiblement avec la température, quand celle-ci est déterminée sur le thermomètre à air." CO2: -30 to +10, 0,18427; 10 and 100, 0,20246; 10 and 200, 0,21692; elementary values (p. 130) 0,1870 at 0 degrees, 0,2145 at 100, 0,2396 at 200. Hydrogen follows the same law as air (p. 123, OCR).
+- p. 299 (leaf 371): part of the CO2 rise is "attributed" to its departure from Mariotte's law; tome 1 p. 187 (air thermometer and CO2 thermometer agree from 0 to 320 degrees); "modifications moléculaires".
+- pp. 300 to 302 (OCR): for some gases c_p varies with temperature; the law that for the permanent gases c_p "ne dépend que de leur poids" (density varied 1 to 12 for air and hydrogen, 1 to 8 for CO2; part 2).
+- p. 303 (leaf 375, IMG): weight-based c_p, volume-based c_p, density admitted: O2 0,21751 / 0,24049 / 1,1056; N2 0,24380 / 0,23680 / 0,9713; H2 3,40900 / 0,23590 / 0,0692; Cl 0,12099 / 0,29645 / 2,4502; Br 0,05552 / 0,30400 / 5,4772.
+- p. 311 (leaf 383, IMG): NO 0,2317 / 0,2406 / 1,0384; CO 0,2450 / 0,2370 / 0,9673; HCl 0,1852 / 0,2333 / 1,2596 (corrected value 0,2352, as printed in text).
+- p. 313 (leaf 385, IMG): CO2 0,2169 / 0,3307 / 1,5201; N2O 0,2262 / 0,3447 / 1,5241; water vapour 0,4805 / 0,2989 / 0,6219; SO2 0,1544 / 0,3414 / 2,2113; H2S 0,2432 / 0,2857 / 1,1747; CS2 0,1569 / 0,4122 / 2,6258.
+- Check in `resume_check.py`: weight value times density against the printed volume value. All within 0,0003 except CO2: 0,2169 x 1,5201 = 0,32971 against the printed 0,3307, difference 0,0010 (0.3 per cent). FLAG: printed 0,3307 may be a misprint for 0,3297 (the surrounding N2O row 0,2262 x 1,5241 = 0,34475 against 0,3447 agrees). Br: 0,30409 against 0,30400 (0,00009); CS2: 0,41199 against 0,4122 (0,0002): rounding.
+- p. 304 (OCR): the volume values of H2, O2 and N2 differ slightly and "paraît augmenter sensiblement avec la densité". pp. 305 to 309 (OCR): chlorine and bromine corrections; platinum calorimeter gave 0,2356 against 0,2375 for air; the 0,2334 against 0,2375 velocity effect (p. 98); densities "adoptées provisoirement". pp. 309 to 310 (OCR): series argument for Mariotte's law, "AΔv + BΔv² + CΔv³ + ...". p. 309: Dulong and Petit named; the law of c_p against atomic weight is rejected for gases.
+- pp. 318 to 333 (OCR only; values partly garbled): vapour table; comparison tables; states of aggregation. Printed values read in OCR: water solid 0,4740 (-78 to 0), 0,5040 (-20 to 0); liquid 1,0000 at 10; vapour 0,480 (128 to 220); bromine gas 0,0555 (83 to 228); alcohol gas 0,4534 (105 to 220); ether gas 0,4797 (70 to 220). Conclusion (p. 333, OCR): "la chaleur spécifique en poids d'un corps gazeux est toujours plus faible que celle du même corps liquide."
+
+Delaroche and Bérard 1813: 0,2669 (mean of three, "approximation", Regnault p. 36 OCR). Haycraft, de la Rive and Marcet, Apjohn and Suerman: named, not copied here. Joule (as cited by Regnault, Phil. Mag. vi p. 143): 0,2300 / 0,2267 / 0,2325, mean 0,2296. Regnault 1862: 0,2375 (mean of tableau n° III as printed, p. 107). Delaroche and Bérard's value was copied by chapter 11 (ch11-heats.md); not re-copied here.
+
+## Gases: the note of 1853, tome 3 of 1870, 1840-41, the answer to 1870, the table of c_p of air (gases report)
+
+Images read: leaf 11 (lower half, p. 679), leaf 15 (crop, p. 683), leaf 17 (p. 685), leaf 21 (crop, p. 689, only to fix the leaf rule). All other statements are OCR (`cr_0418.txt`, scratch folder).
+Head (OCR, p. 676): "SÉANCE DU LUNDI 18 AVRIL 1853. PRÉSIDENCE DE M. DE JUSSIEU." Then "PHYSIQUE. - Recherches sur les chaleurs spécifiques des fluides élastiques; par M. V. Regnault. « Je m'occupe, depuis plus de douze ans, de rassembler les éléments nécessaires à la solution du problème général dont voici l'énoncé ... »". Footnote (3): "L'Académie, après avoir entendu la communication de M. Regnault, a décidé qu'elle serait imprimée en entier dans le Compte rendu, quoique dépassant l'étendue allouée par le règlement." The note occupies pp. 676 to 687 and the page headers run to p. 699 for the issue.
+
+**What is the same in 1853 and in the 1862 Introduction (tome 2, p. iii to x):**
+- The Carnot (1824), Clapeyron paragraph (OCR p. 677 to 678): "S. Carnot a publié, en 1824, ... un ouvrage auquel on ne fit pas d'abord grande attention"; "M. Clapeyron a développé, par le calcul, l'hypothèse de Carnot". Same words as 1862 p. iv.
+- The numerical example (OCR p. 678): "653 unités ... 637 ... 653 - 637 = 16 unités, c'est-à-dire seulement [fraction garbled] de la quantité de chaleur donnée à la chaudière"; second case 619 and 34 units "un peu plus que [fraction garbled]". Same 653, 637, 619 as the 1862 print (fractions read 1/40 and 1/20 on the 1862 image).
+- **Image, p. 679 (leaf 11): "la chaleur utilisée pour le travail mécanique n'est pas le 1/20 de la chaleur dépensée"** (printed fraction 1/20, identical to 1862 p. vj). The OCR "Éricson" spelling is "Ericson" on the image.
+- **Image, p. 679 (leaf 11): "MM. Joule, Thomson et Rankine en Angleterre, MM. Mayer et Clausius en Allemagne, en partant souvent de points de vue différents, ont développé par le calcul cette théorie mécanique de la chaleur"** and (OCR, p. 680) "De mon côté, depuis longtemps, j'ai exposé dans mes cours des idées analogues, auxquelles j'avais été amené par mes recherches expérimentales sur les fluides élastiques." **The sentence naming Joule, Thomson, Rankine, Mayer and Clausius is therefore in the print of 18 April 1853, not an addition of 1862.** (This answers the flag of Part 1: the judgement in print of 1862 p. vj is the 1853 sentence.)
+- The Fresnel analogy (OCR p. 681 to 682): "La théorie des ondulations lumineuses, telle qu'elle a été établie par Fresnel, en présente seule un exemple jusqu'ici en physique."
+- Izarn and Descos (OCR p. 682): "M. Izarn ... et par un jeune ingénieur des mines, M. Descos, que M. le Ministre des Travaux publics a bien voulu m'adjoindre depuis deux ans" (1862 p. ix repeats this).
+- The programme of nine items (OCR p. 682 to 683): same list as 1862 p. ix to x (items 6 to 9 read: "6° Les chaleurs spécifiques des gaz permanents et des vapeurs sous différentes pressions; 7° ... 8° ... 9° Enfin, les densités des vapeurs à saturation sous diverses pressions"). Image of p. 683: "... sont aujourd'hui à peu près terminées. Mais, comme il me faudra encore beaucoup de temps pour les mettre en ordre et les discuter avec le soin convenable, je me propose d'en présenter successivement les résultats généraux à l'Académie, en attendant que je puisse les publier dans leur ensemble."
+
+**What is in 1862 and not in 1853 (searched in OCR for each string):** the nine visitors (Soret, Bède, Bohn, Lange, Auspitz, Christie, Lubimoff, Rubinson, Blaserna: no hit for "Soret" or "Blaserna"), Biot (no hit), "1852", "1855", "1856" (no hit), "accident" (no hit), "quelle que soit la théorie qui finisse par prévaloir" (no hit for "quelle que soit"). So the passages of 1862 pp. viij (the "whatever theory" sentence), p. ix (visitors) and p. x (the accident of August 1856, the 1855 printing, Biot's copy of 1 Sept. 1856) are not in the Compte rendu of 1853: they date from 1856 to 1862.
+
+**The c_p of air printed in 1853 (IMG, p. 685, leaf 17): "D'après mes expériences, la chaleur spécifique de l'air, par rapport à l'eau, est: Entre - 30° et + 10° 0,2377; Entre + 10 et 100 0,2379; Entre + 100 et 225 0,2376."** (the OCR read "226"; the image reads 225). "Ainsi, contrairement aux expériences de Gay-Lussac, la chaleur spécifique de l'air ne varierait pas sensiblement avec la température." Then, from the image: "Dans des expériences sur l'air atmosphérique, faites sous des pressions qui ont varié depuis 1 jusqu'à 10 atmosphères, je n'ai pas trouvé de différence sensible ... Ainsi, contrairement aux expériences de Delaroche et Bérard qui ont constaté une différence très-notable pour des pressions qui variaient seulement de 1 atmosphère à 1 atm,3, la chaleur spécifique d'une même masse de gaz serait indépendante de sa densité ... Je présente cependant cette loi avec quelque réserve; je ne puis pas encore décider si la capacité calorifique sous différentes pressions est absolument constante, ou si elle subit une variation très-légère, parce que mes expériences exigent peut-être une légère correction provenant de l'état de mouvement du gaz. La chaleur spécifique 0,237 de l'air par rapport à l'eau est notablement plus faible que le nombre 0,2669 admis par Delaroche et Bérard; elle résulte de plus de cent déterminations faites dans des conditions variées." (the last line to "faites" read on the image and the OCR.)
+**Comparison of the two prints (script `cpair_check.py`):**
+
+| interval | 1853 print (p. 685) | 1862 print (pp. 101, 108, 298) | difference |
+|---|---|---|---|
+| -30 to +10 | 0,2377 | 0,23771 | 0,00001 (rounding) |
+| +10 to 100 (1853); 0 to 100 (1862) | 0,2379 | 0,23741 | 0,00049 (1853 higher) |
+| +100 to 225 (1853); 0 to 200 (1862) | 0,2376 | 0,23751 | 0,00009 (1853 higher) |
+| single number | 0,237 | 0,2375 (p. 107) | - |
+
+The first print that gives 0,2375 (four digits) is the 1862 print of memoir 11 (p. 107). The note of 1853 gives "0,237" and the three numbers above. The intervals differ (the 1853 note starts the second interval at 10 degrees and the third ends at 225; the 1862 tables use 0 to 100 and 0 to 200): so the 1853 and 1862 numbers do not refer to the same intervals, and the difference of 0,0005 in the middle interval is not a change of the same measurement.
+The gas table of 1853 (OCR p. 685 to 686) against 1862 (p. 303, IMG): weight-based c_p: O2 0,2182 (1853) against 0,21751 (1862); N2 0,2440 against 0,24380; H2 "0 ,1010 / 3,4046?" (OCR garbled; 1862: 3,40900); Cl 0,1214 against 0,12099; Br 0,05518 against 0,05552. Volume-based: O2 0,2412 against 0,24049; N2 0,2370 against 0,23680; H2 0,2366 against 0,23590; Cl 0,2062? (OCR; 1862 0,29645); Br 0,2992 against 0,30400. Densities: O2 1,106 against 1,1056; N2 0,9713 same; H2 0,0692 same; Cl 2,4400 against 2,4502; Br 5,39 against 5,4772. The 1862 values are the finished ones; the 1853 note is a first report ("je me propose d'en présenter successivement les résultats généraux"). These OCR values are not image-read except the air numbers: FLAG for the table.
+
+Title page (OCR, image not read): "RELATION DES EXPÉRIENCES ENTREPRISES PAR ORDRE DE S. E. M. LE MINISTRE DES TRAVAUX PUBLICS, ET SUR LA DEMANDE DE LA COMMISSION CENTRALE DES MACHINES A VAPEUR, POUR DÉTERMINER LES LOIS ET LES DONNÉES PHYSIQUES NÉCESSAIRES AU CALCUL DES MACHINES A FEU. Par M. V. REGNAULT, ingénieur en chef des mines, membre de l'Académie des sciences. TOME TROISIÈME. PARIS, Librairie de Firmin Didot frères, 1870." (the Google stamp "JUL 8 1920" is on the same page).
+
+**The Introduction of the memoir "Sur la vitesse de propagation des ondes dans les milieux gazeux" (OCR, p. 3 of the memoir; head "INSTITUT IMPÉRIAL DE FRANCE"; image not read):** "La connaissance exacte de la vitesse avec laquelle un ébranlement se propage dans un milieu élastique fournit des éléments précieux pour étudier la constitution moléculaire de ce milieu et pour vérifier les diverses lois qui ont été établies par des expériences d'un autre ordre. Cette étude prend encore un intérêt plus grand depuis que les savants s'accordent à considérer la chaleur comme le résultat produit par des mouvements vibratoires, ce qui établit une relation intime entre la calorimétrie et la mécanique rationnelle." Then Newton's formula V = sqrt(e/d), Laplace's factor "la racine carrée du rapport entre la capacité calorifique du gaz sous pression constante, et celle du même gaz sous volume constant". Next (OCR): "Si l'on retranche de la vitesse réelle de propagation, celle que l'on déduit de la loi de Newton, on a un effet mécanique, l'augmentation de la vitesse de propagation, lequel est produit par une quantité de chaleur dont l'origine et la nature sont bien définies. Cela fournit un moyen simple, et c'est le seul que nous ayons trouvé jusqu'ici, de déterminer avec précision l'effet mécanique produit par une quantité connue de chaleur, sans qu'il y ait intervention d'un appareil ou d'une machine, qui trouble toujours les résultats." Then: "Mes premières expériences datent de 1855 ... elles ne se présentèrent qu'en 1862, à la suite des grands travaux de canalisation que la ville de Paris fit exécuter pour conduire le gaz de l'éclairage dans la vaste zone annexée à la ville, et pour amener à l'intérieur les eaux de la Marne et de la Dhuis." The word used by Regnault is "chaleur ... considérer comme le résultat produit par des mouvements vibratoires" (vibratory motions), and "mécanique rationnelle". No name of Joule, Mayer, Clausius or Thomson occurs in this memoir (OCR search of the whole item: Joule and Thomson occur 7 times, all in the memoir on expansion pp. 677 to 700; Mayer, Clausius, Dulong: no hit).
+**The wave-speed memoir's conclusions, p. 574 (IMG, leaf 586):** "On a dans ce cas (page 557): 330m6 = 279m955 sqrt(m); d'où m = 1,3945. On a d'ailleurs H = 10333k; M = 1k293187; c = 0,2377; α = 0,00367. On en tire E = Hα / (Mc(1 - 1/m)) = 436km08. Telle est la valeur de l'équivalent mécanique de la chaleur que je déduis de mes vitesses limites de propagation des ondes dans l'air atmosphérique. Pour qu'elle diffère de l'équivalent théorique, il suffit que la vitesse limite soit influencée par les parois dans mes tuyaux du diamètre de 1m10, ou par cette viscosité de l'air que je ne peux pas définir, et dont l'effet doit être surtout sensible pour les ondes très-faibles." (Words as printed: "équivalent mécanique de la chaleur", "vitesses limites", "viscosité".) The statement before it (p. 573, OCR): "Mes expériences sur la vitesse de propagation du son ne pourront être utiles pour fixer l'équivalent mécanique E de la chaleur que si elles donnent une valeur incontestable pour la quantité m ..." and "Mes expériences prouvent que a varie avec la pression ... m ne subit pas de variation sensible entre les limites de pression où j'ai opéré."
+Script `tome3_check.py`: (330,6/279,955)² = 1,39453 (printed 1,3945: ok); E = Hα/(Mc(1 - 1/m)) = 436,087 with m = 1,3945 (printed 436,08: ok). Sensitivity: with c = 0,2375 (the 1862 mean) E = 436,45; with c = 0,23771 (the cold-bath mean) E = 436,07: so the c = 0,2377 of tome 3 is the cold-bath value of the 1862 table or the 1853 value 0,2377 (p. 685, IMG), not the 1862 mean 0,2375. FLAG for the book: tome 3 (1870) uses c_p = 0,2377, memoir 11 (1862) gives mean 0,2375; the difference changes E by 0,37 (0.08 per cent).
+**Comparison of k = m = 1,3945 with earlier values, by reference to ch12-gases.md and the brief:** Laplace 1,3748 (brief), Dulong 1,421 (brief): Regnault's 1,3945 is 0,0197 above Laplace's (1.4 per cent) and 0,0265 below Dulong's (1.9 per cent). Not re-read in ch12 here: not recomputed.
+**The "détente des gaz" memoir, pp. 679 to 700 (OCR, p. 677 to 697; IMG for p. 678 and p. 679):** Head (OCR, p. 579): "Je réunis dans ce mémoire les nombreuses expériences que j'ai faites, dans une période de 20 ans, pour déterminer les pertes de chaleur qu'un gaz subit lorsqu'il se détend dans les conditions si diverses où ce phénomène se réalise dans la nature et dans les expériences de nos laboratoires." ("Lorsque je commençais en 184[?] mes expériences pour déterminer la capacité calorifique des gaz" the year is garbled in OCR: not read on the image.)
+The passage, p. 677 to p. 678 (IMG on p. 678): "Ces résultats ne sont pas en désaccord avec ceux qui ont été observés par MM. Joule et Thomson dans des conditions analogues. Mais je les explique autrement, et je tire de mes expériences des conclusions très-différentes de celles que les physiciens anglais ont déduites des leurs. Pour le faire comprendre, je transcris ici l'analyse succincte d'une partie du mémoire de MM. Joule et Thomson, telle qu'elle a été donnée par Verdet dans sa théorie mécanique de la chaleur (page 95)." **(The image reads "page 95"; the OCR of the same line read "page 96": FLAG OCR.)** Verdet's account (IMG, pp. 678 to 679, summary): a single-acting pump driven by a steam engine; copper coil 0m05 inside diameter, 10 to 11 m long; two such coils each in a vessel 1m20 in diameter filled with cold water; a thin copper plate with a hole of 1mm2 [1,2 mm] diameter; 27 strokes a minute; pressure near the orifice 8 atm,4; thermometer bulb "pas tout à fait 4 millimètres". Table (IMG, p. 679): pressure 8,4 atm: air in the coil 22,0 degrees, after the orifice 8,58, cooling 13,42; 4,9 atm: 22, 11,65, 10,35; 2,1 atm: 22, 16,25, 5,75 (the subtractions agree: ok, script). Second table (IMG, first row): 8,4 atm, 22,0, 45,75 in the gutta-percha tube, warming by friction 23,75 (45,75 - 22,0: ok); OCR rows 4,8 atm: 22, 39,23, 17,23 (ok). Then Verdet's three finger experiments (OCR, p. 679 to 680): fingers above the orifice: warm "plus de cinq à six secondes"; finger near the orifice: warm sensation while the orifice is very cold; thick rubber piece pressed against the orifice: heating "bientôt tel, qu'on ne peut supporter le contact".
+Regnault's answer (OCR, pp. 680 to 685): "Le premier tableau de MM. Thomson et Joule montre des abaissements de température beaucoup plus considérables que ceux que j'ai obtenus dans des conditions analogues. Cela peut tenir en partie à ce que la vitesse d'écoulement était plus grande dans leurs expériences, mais surtout, je le pense, à ce fait que dans les expériences des physiciens anglais, l'air est comprimé directement par la pompe dans le long tube de section uniforme, où il circule rapidement jusqu'au petit orifice par lequel il se déverse dans l'atmosphère. Or je crois que, dans ce cas, la température est loin d'être égale dans les différentes parties du tuyau. L'air arrive très-échauffé par le jeu de la pompe; j'admets qu'il perd ce grand excès de chaleur dans le long parcours du double serpentin; mais les couches d'air, voisines de l'orifice, fournissent directement le travail qui pousse le gaz en dehors, en perdant une certaine quantité de chaleur qu'elles n'ont pas le temps de reprendre aux nouvelles couches qui arrivent pour les remplacer. En un mot, je pense que l'on ne peut pas admettre, pour un gaz naturel en mouvement, les principes que l'on pose théoriquement pour le gaz idéal, lors même qu'ils seraient à peu près vrais pour le gaz naturel à l'état de repos. Quant à la force vive que les molécules prennent dans l'expansion, comme sa création n'a lieu qu'au passage de l'orifice, il est certain qu'elle ne se fait qu'aux dépens de la chaleur du gaz lui-même, dont la température doit s'abaisser beaucoup par ce fait." Then (OCR): the reservoir surrounded by water takes "10 à 15 minutes" to return to rest when it is 20 cm in diameter; a glass capillary tube and a thermometer in a 30 mm tube: from 10 atmospheres "le thermomètre baisse vivement, et descend souvent de 20 à 25° au-dessous de la température de l'eau de la cuve"; "Une très-minime fraction de cet abaissement est produite par la détente du gaz dans le tube capillaire; la plus grande partie provient de ce que l'air en repos du réservoir s'est beaucoup refroidi par la détente intérieure". On the heating by friction: "MM. Joule et Thomson parlent d'un dégagement considérable de chaleur qu'ils ont observé lorsque l'air vient frotter contre un obstacle ... Je n'ai jamais réussi à observer un phénomène semblable, et le fait me paraît en contradiction avec les expériences que j'ai faites avec les serpentins formés par les fils capillaires d'argent, où je n'ai jamais pu constater de chaleur dégagée par la friction." The apparent warming of his thermometer at the orifice is attributed "à une déformation du réservoir, provenant des pressions inégales que le courant d'air lui imprime"; test: mercury replaced by alcohol, "le thermomètre ainsi modifié ne montra jamais une température plus élevée que celle de la cuve". With a thermo-electric element (p. 683 to 694): "Ce dernier fait est en opposition complète avec les élévations de température signalées par MM. Thomson et Joule." In section III (OCR, p. 697): "MM. Joule et Thomson, persuadés qu'il était impossible d'obtenir un résultat satisfaisant quand le gaz se détend par un seul orifice en mince paroi, ont eu l'idée de faire opérer cette détente à travers un tampon poreux ... J'ai fait, avant et depuis la publication du mémoire des savants anglais, beaucoup de tentatives dans la même direction."
+Class: judgement in print (a disagreement with Joule and Thomson, with attribution of their result to non-uniform temperature of the flow, in the text of 1870; the porous-plug experiment named, no result of his own with it in the pages read). The résumé at p. 665 and p. 846 to 863 of the table of contents (OCR) is for other sections: the text of the memoir after p. 697 (porous plugs, résumé) was not read. Not done: p. 697 onward; the résumé of the détente memoir; the war note (none in the OCR: the search for "guerre" gave no hit in the whole item).
+**Table of contents of tome 3 (OCR):** wave memoir pp. 3 to 577 with a first-part "Conclusions" at pp. 565 to 575 ("FIN DE LA PREMIÈRE PARTIE" after p. 575); "Mémoire sur la détente des gaz" from p. 579; résumés at pp. 441, 831 ("Résumé des expériences sur la vitesse de propagation d'une onde sonore dans l'air libre") and at p. 665 and p. 846 to 863.
+
+Searched: the IA item `annalesdechimie20willgoog` (the Google item named in my candidate list) is tome LXXV (2e série, 1840): it contains no memoir of Regnault on specific heats but a memoir read to a Société by authors who say "nous" (de la Rive and Marcet in other readings; I did not verify the authors), which names Avogadro ("M. Avogadro, en particulier, a publié des Mémoires intéressants sur ce sujet; mais les lois qu'il établit nous ont paru trop compliquées ... pour que l'on puisse les adopter sans de nouvelles recherches", OCR p. 115 of the volume; and "M. Avogadro avait trouvé pour le carbone 0,24"). **This is not the passage the task asks for** (Regnault's own text). The volumes of the series with IDs `annalesdechimie{15,17,18,19,22,23}willgoog` fetched: tomes of the 2e series 1839 (15), 3e series XV (17), and others, none t. LXXIII (Jan to April 1840) nor 3e série t. I (1841). IDs 16 returned 404; the other IDs tried were slow and are listed in "Sites and tools". The Avogadro word is not in the three Regnault volumes read here (memoir 6 and tome 2, tome 3: no hit for "Avogadro"). Not done: the passage that names Avogadro in Regnault's memoir; the test of the law of Dulong and Petit on Regnault's numbers (ch12 0.37528 and 4.13 per cent not re-tested). Reason: the Annales volumes for 1840 (t. LXXIII) and 1841 (3e série t. I) were not found on the Internet Archive by title search; with more time: search Gallica and the Biodiversity Heritage Library.
+
+Search made: Internet Archive advanced search (title and full-text fields) for "Joule AND Thomson AND Regnault AND porous plug" with date 1870 to 1875: 0 hits. A second search by title, "thermal effects of fluids in motion", returned 28 items: all are Joule and Thomson papers of 1853 to 1862 (Phil. Trans. 1853, 1854, 1856, 1859, 1862), that is before the print of 1870, so none can answer it. Not searched: Philosophical Magazine 1870 to 1875, Thomson's Mathematical and Physical Papers, Joule's Scientific Papers. Reason: the one search allowed returned no candidate; the answer is "not found", not "does not exist".
+
+| Author, print, year | c_p (per unit weight, water = 1) | difference from 0,2375 | label |
+|---|---|---|---|
+| Delaroche and Bérard, as cited by Regnault 1862 p. 36 (their date, 1813, is from the usual citation, not read on the page) | 0,2669 (mean of three methods, p. 36 OCR) | +0,0294 (+12,38 %) | OCR |
+| Joule, Phil. Mag. t. VI p. 143, as cited by Regnault 1862 p. 41 | 0,2296 (three values 0,2300, 0,2267, 0,2325; the mean of the three is 0,22973) | -0,0079 (-3,33 %) | OCR; FLAG: printed mean 0,2296, computed 0,2297 |
+| Regnault, Comptes rendus 36, 18 Apr. 1853, p. 685: -30 to +10 / +10 to 100 / +100 to 225 degrees | 0,2377 / 0,2379 / 0,2376; single number 0,237 | +0,0002 / +0,0004 / +0,0001 | IMG |
+| Regnault, Mém. Acad. t. XXVI (1862), p. 107, mean of tableau III | 0,2375 | 0 | IMG |
+| Regnault 1862 p. 298, three intervals: -30 to +10 / 0 to 100 / 0 to 200 | 0,23771 / 0,23741 / 0,23751 | +0,00021 / -0,00009 / +0,00001 | IMG |
+| Regnault 1870, tome 3 p. 574, the c used for E | 0,2377 | +0,0002 | IMG |
+| Dulong (k = c_p/c_v = 1,421) and Laplace (k = 1,3748) | not a c_p; k values, from ch12-gases.md and the brief | - | by reference |
+| Regnault 1870 m = c_p/c_v | 1,3945 | against Laplace +0,0197 (1,4 %); against Dulong -0,0265 (1,9 %) | IMG |
+
+Reading: the earliest printed number (Delaroche and Bérard, 0,2669) is 12,4 per cent above Regnault's; Joule's (0,2296) is 3,3 per cent below. Regnault's numbers of 1853, 1862 and 1870 lie within 0,0004 of one another (0,17 per cent). The 0,0004 spread is one of the three intervals of 1853 (+10 to 100 degrees, 0,2379); the 1862 interval 0 to 100 gives 0,23741. In 1862 (p. 41, OCR) Regnault says of Joule's work: "Je n'insisterai pas sur le travail de M. Joule; car toutes les expériences que je publie dans ce mémoire étaient terminées longtemps avant la publication de l'habile physicien anglais."
+
+---
+
+## Gases: episode proposals, not found, not done (gases report part 6)
+
+1. **"Mondays: 18 April 1853"** (rows L-G14-18 to 21, Part 1). The Académie meets on Monday 18 April 1853 and prints the whole of Regnault's communication, beyond the length the rules allow. In it Regnault names Joule, Thomson, Rankine, Mayer and Clausius, gives 653, 637 and 619 units for the heat of steam, and puts the useful fraction of the best engine at less than 1/20. His c_p of air is 0,2377, 0,2379, 0,2376, against the 0,2669 of Delaroche and Bérard. The same text is the head of the Introduction of 1862, with later paragraphs on the accident of August 1856.
+2. **"The same number, three prints"** (rows L-G14-19, 22, 23; table of source 8). 0,2377 (1853), 0,2375 (1862), 0,2377 (1870): three prints, one gas, a spread of 0,0004. The number reaches the equivalent E = 436 km 08 only through c; the change from 0,2377 to 0,2375 moves E by 0,37.
+3. **"Regnault answers Joule and Thomson in 1870"** (rows L-G14-25, 26). Regnault writes that his results are not in disagreement with Joule and Thomson, but explains them otherwise; his air in motion is not at one temperature along the tube. No reply was found (source 7).
+
+- Source 6: Regnault 1840 to 1841 on specific heats (Annales t. LXXIII, 1840; 3e série t. I, 1841), the passage that names Avogadro, and the test of the law of Dulong and Petit: not found in the Internet Archive items reached (see Part 4, "Source 6").
+- Source 7: an answer by Joule or Thomson to the passage of 1870: not found (one search; see above).
+- The first printing of 0,2375 before 1862: not found (1853 prints 0,237 and 0,2377, 0,2379, 0,2376).
+- The résumé of the "détente" memoir (tome 3, after p. 697): not read.
+
+- Memoir 6, "Tableau général des expériences", pp. 375 to 401: not transcribed (image budget). The ten pair ratios of table I (p. 374) are checked (script).
+- Memoir 7: read in OCR only.
+- Tome 3: only pp. 574, 678 and 679 read on images; the title page, the Introduction and the pages 680 to 697 are OCR.
+- Comptes rendus 1853: pp. 679, 683, 685 and 689 on images; the rest OCR. The gas table of 1853 is OCR (FLAG for its numbers).
+- The Introduction of 1862: which paragraphs were first read on 18 April 1853: now decided for the sentence on persons (L-G14-18) and for the paragraphs listed under Source 4; the 1862 paragraphs on visitors, 1855 and 1856 are not in the 1853 print (search of OCR).
+
