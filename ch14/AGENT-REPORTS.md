@@ -80,3 +80,10 @@ FIX AT ASSEMBLY:
 12. Equations numbered in order of appearance, not the frame's fixed mapping; no other citations of (14.49x)/(14.5xx) found.
 Doubts: tome 3 pp. 560-563, 566-570, 575, 680-685 OCR only; Dumas pages other than lvij, lxxj OCR only; Bourget 1859 not opened; no Joule/Thomson reply found (one search); four life-date doubts stated with both values; join to ch15 provisional.
 
+
+## W3 assembly (sonnet, 2026-12-13)
+
+chapter14.md 103,101 words (94,039 in the body, 9,062 in 80 notes). 171 edits in assemble.py. assemble.py, xref_check.py (joins 0 to 10, 31 numbers out of order), symbol_scan.py (N6 added) and problems.py (61 checks) print PASS; units.py and ep141 to ep1410 numbers scripts print PASS. Plant tests of xref_check: working name fails, quoted period word passes, note without type letter fails. Decisions on the FIX AT ASSEMBLY items are in ASSEMBLY.md section 2 and 3.
+
+Doubts: sections read in slices (middle parts by script only); note 140-4 plan wording not checked at source; 32 repeated quotations kept (ASSEMBLY.md section 5); join 10 to chapter 15 is provisional.
+
