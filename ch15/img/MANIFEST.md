@@ -1,6 +1,6 @@
 # Chapter 15 images: manifest
 
-Collected 2026-12-13 (stage W1b, chapter 15). Status: PARTIAL. Sixteen files are kept and each was opened with the Read tool. The Commons downloads of the remaining candidates were rate-limited (HTTP 429) and are not done (see "Not finished").
+Collected 2026-12-13 (stage W1b, chapter 15). Status: PARTIAL. Twenty-four files are kept and each was opened with the Read tool. The Commons downloads of the remaining candidates were rate-limited (HTTP 429) and are not done (see "Not finished").
 
 Sources: Wikimedia Commons (licence template, artist and date from the API `extmetadata` and the file page), and the Internet Archive (item metadata and page images). Scratch folder: `~/AppData/Local/Temp/claude/s/ch15/img/`.
 
@@ -27,6 +27,15 @@ Licence rule: public domain by age or by publication, or the Public Domain Mark.
 | helmholtz-heliogravure-1894.jpg | Helmholtz, heliogravure with the signature "H. Helmholtz" | before 1894 | unknown; Meisenbach, Riffarth & Co. (Berlin); Zeitschrift fuer Physikalische Chemie vol. 15 (1894) | https://commons.wikimedia.org/wiki/File:Hermann_von_Helmholtz_01.jpg | Public domain (PD-old) | Identity rests on the signature. |
 | helmholtz-1847-title-page.jpg | Title page of "Ueber die Erhaltung der Kraft", Berlin, G. Reimer, 1847 (read to the Physical Society, 23 July 1847) | 1847 | Helmholtz; scan by Google of a 1966 Brussels anastatic reprint (Culture et Civilisation), item `berdieerhaltung00berlgoog` on archive.org | https://archive.org/details/berdieerhaltung00berlgoog | No licence field on the item. Google usage note: the note is a request for non-commercial use, not a licence (decision 2026-12-12, ch10). | The image is a page of the 1966 facsimile, not a separate scan of the print. No other scan of the 1847 print was found. Leaf 9 of the item. |
 
+| helmholtz-hoffmann-litho-1857.jpg | Helmholtz, lithograph by R. C. Hoffmann after a photograph by Schallenberg (Bonn), signed "H. Helmholtz" | 1857 | Rudolf Hoffmann (1820 to 1882); printed by J. Haller; publisher G. A. Lenoir (Vienna) | https://commons.wikimedia.org/wiki/File:Hermann_von_Helmholtz_Litho.jpg | Public domain (PD-old-70-1923) | Identity from the printed signature. |
+| helmholtz-photo-1884.jpg | Helmholtz, sepia photograph in profile, dated "1884" on the print | 1884 | Julius Cornelius Schaarwaechter | https://commons.wikimedia.org/wiki/File:Hermann_von_Helmholtz_photographed_in_1884.jpg | Public domain (PD-old-70-expired) | Identity from the file title and the print's own date. |
+| liebig-loecherer-photo-c1853.jpg | Liebig, salt-paper photograph, seated, with the autograph "Justus v. Liebig" | c. 1853 | Alois Loecherer; Zeno.org | https://commons.wikimedia.org/wiki/File:Justus_von_Liebig_um_1853_001.jpg | Public domain (PD-old-100) | Identity from the printed autograph. |
+| liebig-portrait-1839.jpg | Liebig, portrait (engraving or print) | 1839 | unknown; Giessen University publication (credit) | https://commons.wikimedia.org/wiki/File:Liebig_1839.jpg | Public domain (PD-old) | Identity rests on the file title. The caption is not on the image. |
+| liebig-trautschold-painting-c1846.jpg | Liebig, oil portrait, signed "Trautschold 1846" | c. 1846 | Wilhelm Trautschold (1815 to 1877) | https://commons.wikimedia.org/wiki/File:Justus_von_Liebig_by_Trautschold.jpg | Public domain (PD-old-100) | Identity from the file title. |
+| liebig-giessen-laboratory-1841.png | Giessen laboratory of Liebig with students at work (coloured illustration) | 1841 | Wilhelm Trautschold; Spiegel der Forschung (2007) | https://commons.wikimedia.org/wiki/File:Trautschold_liebig_laboratorium_1841.png | Public domain (PD-Art) | The people in the scene are not named in any source read. Caption it as the laboratory, not as named persons. |
+| liebig-with-friends-albert-1865.jpg | Four seated and standing men in a photographic studio (Liebig with friends, Atelier Albert) | 1865 | Josef Albert; ImageZeno.org ID 20001843761 | https://commons.wikimedia.org/wiki/File:Albert,_Joseph_-_Justus_von_Liebig_mit_Freunden_im_Atelier_Albert_(Zeno_Fotografie).jpg | Public domain (PD-old-100-1923) | Which of the four is Liebig is not stated in the source read. Do not name the figures without a source. |
+| poggendorff-hoffmann-litho-1856.jpg | Poggendorff, lithograph, signed "J. C. Poggendorff" | 1856 | R. C. Hoffmann (1856 print); after a photograph by Halffter | https://commons.wikimedia.org/wiki/File:Poggendorff_Litho.jpg | Public domain (PD-old-100) | Identity from the printed signature. |
+
 ## Rejected (viewed or checked, not kept)
 
 - Commons "Heilbronn-hafenmarkt1868, Ausschnitt.jpg": a thin crop (167 x 935 px); the subject is not legible. Rejected.
@@ -44,7 +53,6 @@ Licence rule: public domain by age or by publication, or the Public Domain Mark.
 
 ## Not finished
 
-- Candidates t20 to t34 are NOT viewed and NOT kept: Helmholtz 1848 (photo, Commons "Helmholtz 1848.jpg": the first download was rate-limited, and the file was removed), Helmholtz by Brady 1893, the Helmholtz photo album (Rade), Hoffmann lithograph 1857, Helmholtz 1884 carte, Liebig 1839, Liebig by Trautschold, the Trautschold laboratory views (1840, 1841), Liebig by Hanfstaengl, Liebig 1853 (Loecherer), Liebig with friends 1865 (Albert), Seguin (Flandrin), Poggendorff (1 portrait and 1 lithograph).
+- Still not downloaded (Commons HTTP 429 throttling; retry running): Helmholtz 1848 (Commons "Helmholtz 1848.jpg"), Helmholtz by Brady 1893, the Helmholtz photo album plate (Rade), Liebig's laboratory 1840 (Commons "Justus von Liebigs Labor, 1840.jpg"), Hanfstaengl's Liebig photograph c.1866, Seguin (Flandrin), and the Poggendorff portrait (Commons "Johann Christian Poggendorff.jpg"). Each is viewed before it is kept.
 - Commons extras not downloaded: Wohnhaus Robert Mayer, Arbeitszimmer, 1878 (D032-442; PD-old, Stadtarchiv Heilbronn); Robert-Mayer-Gymnasium Heilbronn, c. 1890 (Widmann; PD-old); Robert-Mayer-Denkmal by Heinrich Schuler (PD-old-auto-expired).
-- Helmholtz 1848 and the rest of the list must be downloaded with a pause of at least 60 seconds between Commons requests.
 - Phil. Trans. 1850 Plate VII, Manchester and Königsberg images, the Royal Institution (no PD image found).
