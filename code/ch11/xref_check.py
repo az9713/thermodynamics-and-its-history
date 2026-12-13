@@ -182,6 +182,25 @@ for i, line in enumerate(nocom.split("\n"), 1):
         fails.append(f"note {m.group(1)} has no type letter D, R or H")
 print(f"notes checked for working names and type letters: {n_notes}; lines with quoted text skipped in the body: {n_quote_skipped}")
 
+# ---------------------------------------------------------------- working-process phrases, body, captions and notes (repair of review B2)
+# A phrase that names the work done on the chapter (a reading "not read again", "the record's" or "per the record" for an earlier
+# reader, "the brief", "the manifest", "the sheets of chapter 11") says nothing to the reader about a source. Quoted text is skipped.
+# The plain use "the record has no document" is not matched. Lines of captions and notes are checked as well as the body.
+PHRASES = re.compile(
+    r"not read again|did not read again|were not read again|not opened again|read again|"
+    r"\bthe record's|\bthe record\b(?= (?:gives|reads|read|viewed|searched|cites|takes|took|attributes|adds|lists|says|quotes)\b)|"
+    r"\b(?:per|by|from|as) the record\b|\bThe record (?:gives|reads|read|viewed|searched|cites|takes|took|attributes|adds|lists|says|quotes)\b|"
+    r"[Tt]he brief\b|\b[Mm]anifest\b|sheets of chapter|Record only")
+n_phr = 0
+for i, line in enumerate(nocom.split("\n"), 1):
+    u = unquote(line)
+    if u is None:
+        continue
+    n_phr += 1
+    for m in PHRASES.finditer(u):
+        fails.append(f"working-process phrase [{m.group(0)}], line {i}: ...{u[max(0, m.start() - 40):m.end() + 40]}...")
+print(f"lines checked for working-process phrases: {n_phr}")
+
 # ---------------------------------------------------------------- glued LaTeX macros
 MATHRE = re.compile(r"\$\$.*?\$\$|(?<!\\)\$[^$\n]*?(?<!\\)\$", re.S)
 KNOWN = set("""alpha beta gamma delta epsilon varepsilon zeta eta theta vartheta iota kappa lambda mu nu xi pi varpi rho varrho sigma varsigma
