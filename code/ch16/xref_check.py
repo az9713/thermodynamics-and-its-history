@@ -15,8 +15,9 @@ FILE defaults to ch16/chapter16.md (a planted copy can be given to test that the
    Quoted text (inside "..." or a block quotation) is skipped: an ordinary word of the period such as "agent" or
    "step" inside a quotation from a source is not a working name. No quotation may be moved out of the body to
    satisfy this check. A line with an odd number of straight quotes fails (the quotation could not be skipped).
-5. A note names no working file or working step (row ids such as 14:L-G14-22 are allowed), and carries
-   "Type D", "Type R", "Type H" or "Not a claim about the past".
+5. A note names no working file or working step, and carries "Type D", "Type R", "Type H" or "Not a claim about the past".
+   Unlike chapters 4 to 15, the text, the captions and the notes of this chapter print no ledger row id or tie number
+   (16:L-F16-3, 16:A16-20, 16:T26, T-V10, "Row ids:", "rows `...`", "saved code", "(84 checks)"): LEDGER_IDS fails on each.
 6. Prints the equation numbers that stand out of order and fails if Notation N5 does not list exactly those numbers
    (a number keeps the place that the block of its section gave it), and the citations (16.1) to (16.60) outside
    section 16.1 that are not anchored (a section pointer must be written "\u00a716.k"), and with --list the order
@@ -216,6 +217,20 @@ for i, line in enumerate(prose.split("\n"), 1):
     if not NOTE_TYPE.search(line):
         fails.append(f"note {m.group(1)} has no type letter D, R or H")
 print(f"notes checked for working names and type letters: {n_notes}; lines with quoted text skipped in the body: {n_quote_skipped}")
+
+# ---------------------------------------------------------------- ledger row ids, tie numbers and working-file wording (repair of review B-B7, B-B3 to B-B5)
+# Chapter 15 prints none of these. A reader has no ledger and no saved files: a row id ("16:L-F16-3", "16:A16-20", "16:T26"), a tie number
+# ("T-V10"), a "Row ids:" sentence, a "rows `...`" phrase, "saved code" and "(84 checks)" are names of the working files. Body, captions and notes
+# are all checked (HTML comments are removed first, so the references to scripts in comments stay).
+LEDGER_IDS = re.compile(
+    r"\b\d{1,2}:(?:L-|A\d|T-?\d|T-V|E\d|lives)[\w-]*|\bT-V\d+|\bL-[A-Z]\d+-\d+|\bRow ids?\b|\b[Rr]ows?:? `|\bsaved code\b|"
+    r"\bearlier check of this chapter|\(\d+ checks\)|\bNumber checks:")
+n_ids = 0
+for i, line in enumerate(nocom.split("\n"), 1):
+    for m in LEDGER_IDS.finditer(line):
+        n_ids += 1
+        fails.append(f"ledger id or working-file wording [{m.group(0)}], line {i}: ...{line[max(0, m.start() - W):m.end() + W - 10]}...")
+print(f"ledger ids and working-file wording in the text and notes: {n_ids}")
 
 # ---------------------------------------------------------------- working-process phrases, body, captions and notes (repair of review B2)
 # A phrase that names the work done on the chapter (a reading "not read again", "the record's" or "per the record" for an earlier

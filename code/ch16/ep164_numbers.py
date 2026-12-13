@@ -183,7 +183,8 @@ d0 = {n: float(T1[n]) - mu_row(n, 0.0) for n in rows24}
 check("G5 with the printed cubic term 0.000000 rows 121 to 231 differ by more than 0.003; the largest is 0.0272", all(abs(d0[n]) > 0.003 for n in rows24 if n >= 121) and near(max(abs(x) for x in d0.values()), 0.0272, 2e-4))
 allrows = {n: float(T1[n]) - mu_row(n, 3e-7) for n in range(1, 232)}
 mx = max(allrows, key=lambda n: abs(allrows[n]))
-check("G6 all 231 rows: the largest difference is 0.0147 at row 100; the mean difference is below 0.0005", mx == 100 and near(abs(allrows[mx]), 0.0147, 3e-4) and abs(sum(allrows.values()) / 231) < 0.0005)
+check("G6 all 231 rows: the largest difference is 0.0147 at row 100; the signed mean difference is 0.00002 and the mean absolute difference is 0.0012", mx == 100 and near(abs(allrows[mx]), 0.0147, 3e-4) and near(sum(allrows.values()) / 231, 2.3e-5, 5e-6) and near(sum(abs(v) for v in allrows.values()) / 231, 0.0012, 1e-4))
+check("G6b dropping sigma changes row 1 by 0.0005 per cent (sigma = 5.06e-6)", near((dens(0) + dens(1)) / 2 / 62.4 * 100, 0.0005, 5e-5))
 check("G7 lambda(140) = 507.985 with the term 3e-7 (print 508) and 508.81 without it", near(lam(140, 3e-7), 507.985, 2e-3) and near(lam(140, 0.0), 508.808, 2e-3))
 # the pressure of the boiler: the footnote of p. 571: 2.5 to 5 atmospheres give 128 to 152 deg; 3.5 atmospheres give 140; 2 atmospheres (15 lb per square inch gauge) give 121
 def t_at(mm):
@@ -220,7 +221,7 @@ print("== I. the Fowey Consols chain and Tables A and B")
 II = lambda n: float(T2[n])
 check("I1 125,089,000 / 94 = 1,330,734; / 8.5 = 156,556.9 (print 156,556); / 618 = 253.33 (print 253)", near(125089000 / 94, 1330734, 1) and int(1330734 / 8.5) == 156556 and near(156556 / 618, 253.33, 0.01))
 check("I2 508 + (140 - 30) = 618; II(140) = 582.981 (print 583.0), II(30) = 143.058 (print 143), the difference 439.923 (print 440)", 508 + 110 == 618 and near(II(140), 582.981, 5e-4) and near(II(30), 143.058, 5e-4) and near(II(140) - II(30), 439.923, 5e-4))
-check("I3 253 / 440 = 57.5 per cent; 253.33 / 439.923 = 57.59", near(253 / 440 * 100, 57.5, 0.01) and near(253.33 / 439.923 * 100, 57.58, 0.02))
+check("I3 253 / 440 = 57.5 per cent; 253.328 / 439.923 = 57.58", near(253 / 440 * 100, 57.5, 0.01) and near(253.328 / 439.923 * 100, 57.58, 0.005))
 check("I4 the footnote of p. 571: 440 agrees 'very closely' with II(100) = 435.695: 1.0 per cent", near(pct(440, II(100)), 0.99, 0.02))
 tabA = [  # (case, per lb of coal, per lb of water, per unit of heat, per cent) as printed in Table A (p. 573, IMG)
     (1, 1330734, 156556, 253, 57.5), (2, 1042553, 122653, 198.4, 45.1), (3, None, 98427, 159, 36.1), (4, 565700, 80814, 130.8, 29.7),
@@ -303,7 +304,7 @@ for i, c in enumerate(coef):
     kk = d * lam(tt_, 3e-7)
     dev.append(pct(c, (1 - d / 62.4) / kk))
 check("K4 first coefficient 5.409 recomputes to 5.409; below the formula for t >= 100 in every row", near(1 / (dens(0) * lam(0, 3e-7)), 5.409, 0.02) and all(x < 0 for x in dev[10:]))
-check("K5 at 230 deg the print is 11.0 per cent below the formula (the formula is 12.4 per cent above the print)", near(dev[23], -11.0, 0.3) and near((1 / (1 + dev[23] / 100) - 1) * 100, 12.4, 0.3))
+check("K5 at 230 deg the print is 10.98 per cent below the formula (the formula is 12.3 per cent above the print)", near(dev[23], -10.98, 0.05) and near((1 / (1 + dev[23] / 100) - 1) * 100, 12.3, 0.05))
 ab = [(1, 5.12), (20, 4.85), (40, 4.57), (60, 4.31), (80, 4.09), (100, 3.90), (120, 3.73), (140, 3.60), (160, 3.48), (180, 3.37), (200, 3.30), (220, 3.23), (230, 3.19)]
 rat = [pct(vv_, float(T1[n])) for n, vv_ in ab]
 check("K6 the abstract (Proc. 2 p. 203) is above Table I in 13 of 13 rows, by 1.0 to 3.2 per cent", all(x > 0 for x in rat) and near(min(rat), 0.99, 0.02) and near(max(rat), 3.23, 0.02))

@@ -128,12 +128,12 @@ check("C1 the formula gives 0 at s = 273 and 100 at s = 373", sp.simplify(theta.
 check("C2 the base of the logarithm does not matter", sp.simplify(sp.log(373, 10) - sp.log(273, 10) - (sp.log(373) - sp.log(273)) / sp.log(10)) == 0)
 dth = sp.diff(theta, s_)
 sl0, sl100 = float(dth.subs(s_, 273)), float(dth.subs(s_, 373))
-check("C3 the formula's degree: d theta / d s is 1.1737 at 0 degree and 0.8591 at 100 degrees (s = 273 + t)", near(sl0, 1.1737, 5e-4) and near(sl100, 0.8591, 5e-4))
+check("C3 the formula's degree: d theta / d s is 1.1736 at 0 degree and 0.8590 at 100 degrees (s = 273 + t)", near(sl0, 1.17364, 5e-5) and near(sl100, 0.85899, 5e-5))
 mu0 = float((3 * T1[1] - T1[2]) / 2)
 mu100 = float((T1[100] + T1[101]) / 2)
 w = II100 / 100
 check("C4 Table II: a degree of the air-thermometer is mu / w = 1.140 degrees of the scale of 1848 at 0 and 0.880 at 100", near(mu0 / w, 1.140, 5e-4) and near(mu100 / w, 0.880, 5e-4))
-check("C5 the two slopes differ by +3.0 per cent at 0 degree and -2.4 per cent at 100 degrees (formula against Table II)", near(pct(sl0, mu0 / w), 3.0, 0.1) and near(pct(sl100, mu100 / w), -2.4, 0.1))
+check("C5 the two slopes differ by +2.95 per cent (written 2.9) at 0 degree and -2.4 per cent at 100 degrees (formula against Table II)", near(pct(sl0, mu0 / w), 2.95, 0.01) and near(pct(sl100, mu100 / w), -2.4, 0.1))
 rows = {}
 for tt in (50, 100, 150, 200, 230):
     Ttab = 100 * float(T2[tt]) / II100

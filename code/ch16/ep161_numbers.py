@@ -203,7 +203,7 @@ check("E5 it rises 5.4 per cent from 0 to 100 and 16.3 per cent from 0 to 230", 
 # divergence: the integral of c/(1 + alpha s) from t0 to 0 diverges at t0 = -1/alpha (logarithm), the integral of a bounded mu does not
 t0 = sp.symbols("t0", negative=True)
 check("E6 the integral of 1/(1 + s/273) from t0 to 0 tends to infinity as t0 tends to -273", sp.limit(sp.integrate(1 / (1 + s / 273), (s, t0, 0)), t0, -273, "+") == sp.oo)
-check("E7 the integral of a bounded mu over (-273, 0) is finite (mu = 4.967: 1355.9)", near(4.967 * 273, 1356.0, 0.2))
+check("E7 the integral of a bounded mu over (-273, 0) is finite (mu = 4.967: 1356.0)", near(4.967 * 273, 1356.0, 0.2))
 
 # ------------------------------------------------------------------ F
 print("== F. Layer 2: the scale of equal effect per degree, two readings of 'a unit of heat'")

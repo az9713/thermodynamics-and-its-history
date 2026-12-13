@@ -1,0 +1,61 @@
+# Chapter 16: repair after reviews A and B (2026-12-13)
+
+Reviewed state: `ch16/chapter16.md` of commit 79781e1 (1127 lines). Review A (P3, FAIL, 1 blocking, N1 to N14) and review B (FAIL, 8 blocking, B1 to B8, N1 to N11) were applied together. The two reviews number their items separately: here they are A-B1, B-B1 to B-B8, A-N1 to A-N14, B-N1 to B-N11. Every edit was found by its text, not by its line number, and each old text was checked to occur the expected number of times (88 counted replacements, all as expected) before any file was written. Nothing is committed. `code/ch16/assemble.py` was never run. Line endings (LF) are kept; `chapter16.md` has no BOM and no CR.
+
+**Scope limit.** Written: `ch16/chapter16.md`, `ch16/chapter16.html` (rebuilt by `build_html.py`), `ch16/FIGURES.md` (the caption source, so a rerun of `add_figures.py` does not bring the old words back), `ch16/img/MANIFEST.md`, `ch16/fig/fig-fowey.svg` (redrawn by `figures.py`), `ch16/FIXES.md`, and the check scripts named below. The file `ch16/img/thomson-age22-psm-1908.png` is deleted. The drafts `ep161.md` to `ep166.md`, `ch16/ASSEMBLY.md`, `ch16/AGENT-REPORTS.md` and `code/ch16/assemble.py` were not changed and hold the pre-repair text, as in chapters 14 and 15. If the chapter is built again from the drafts, the repairs below are lost; the main session must carry them into the drafts and `assemble.py` first.
+
+## Blocking defects: 9 of 9 fixed
+
+| Id | Defect | Change (line numbers of the repaired file differ by at most 2 from the reviews) | Check |
+|---|---|---|---|
+| A-B1 | The premise of Carnot for the air-engine is not named in (16.256) | Condition (b) now reads "Heat is conserved in each engine (premise of Carnot; gap G3)", with the ice-engine half, the air-engine half, and the statement that the second equality is false in the modern theory (heats $nRT_1\ln(V_i/V_f)$ and $nRT_2\ln(V_i/V_f)$) and that the proof is a proof inside the theory of Carnot. The end of the paragraph says that the print states the water half of (b) in the footnote of p. 578 and the air half for one temperature only (p. 576). Gap G8 is added to the list at the line before (16.256), and "Three gaps" there is now "Four gaps". The text is the review's text. | `xref_check.py` PASS; no number changed |
+| B-B1 | "206 days after the sitting" had no source (15 August is a notebook date) | Line 709: "the day of issue is not printed, and 1 to 31 August is 192 to 222 days after the sitting". `ep165_numbers.py` A4 now checks 192, 222 and the 206 of the notebook date. | `ep165_numbers.py` PASS (84) |
+| B-B2 | "typed in a saved file" | Line 535 now reads "Row 2, which is 4.946, is also read on the image of p. 560" (the script reference stays in an HTML comment). | PASS |
+| B-B3 | The reader is told to look for "saved code" that the page does not show (lines 958, 1050) | Both sentences now say that a program that is kept with the book checks the numbers. I wrote "program" and not the review's "script": `xref_check.py` lists `\bscript\b` as a working word in the body and in the notes, and I kept that rule. | `xref_check.py` PASS |
+| B-B4 | Working paths and wording in note 164-2 | Rewritten as the review gives it, with the script names kept in HTML comments. | PASS |
+| B-B5 | Working wording in notes 164-5, 162-2, 165-1, 166-1 | "read on the image in an earlier check of this chapter ... In this section neither page was opened again" is "read on the image"; the "Number checks" phrases are "The numbers are checked by programs that are kept with the book"; "(84 checks)" and "(45 checks)" are deleted. Also tidied in the same way: notes 161-3, 163-1 and 164-1 had "Number checks:" before a comment that does not show. | PASS |
+| B-B6 | "nach Thomson" twice with no English | Lines 19 and 933 now give (translation by this book: "after Thomson"). | `xref_check.py` PASS (10 non-English quotations with translation) |
+| B-B7 | Ledger row ids and tie numbers in 14 notes | Every "Row ids:" sentence and every phrase that names a row or a tie (`16:L-F16-3`, `16:A16-20`, `16:T26`, `T-V8`, `T-V9`, `T-V10`, `T-V12`, `T-V17`, `13:L-K13-13`, `16:L-V16-28`, and others) is deleted or reworded as the review gives it. Also found in the same notes and not in the review: note 160-3 ("row `T-V17` lists the ties ...", now "the ties that were looked for and not found are named in the sections"), note 165-1 ("is in `16:A16-8`", now "is quoted in section 16.5"), note 166-1 ("rows of this chapter"). `code/ch16/xref_check.py` has a new rule, LEDGER_IDS, that fails on a row id of the form `NN:L-...`, `NN:A..`, `NN:T..`, a tie number `T-V..`, "Row ids", "rows `", "saved code", "earlier check of this chapter", "(N checks)" and "Number checks:" in the text, the captions and the notes (comments are removed first). I tested the pattern on 13 sample strings. The check printed 0 matches after the repair; the first run, before the rewording, is not recorded. The docstring of the script says that the allowance for row ids is gone. | `xref_check.py` PASS (0 ids) |
+| B-B8 | Fig. 16.4 held a file that is public domain in the US only | Lead sentence (line 93), the `<img>` tag (line 96) and the caption (line 97) now name one picture, the half-length photograph of 1852. The caption starts "William Thomson. A half-length photograph" and ends "the picture shows him some years after that day." The same changes are in `FIGURES.md` (lead, files, alts, caption). `FIGURES.md` counts are 34 files, "eleven figures hold two or more files", and decision 3 (four Thomson files). `img/thomson-age22-psm-1908.png` is deleted. `img/MANIFEST.md`: row deleted, "34 files are kept", and a "Rejected" entry with the reason (PD-US only; the photographer is unknown, so no date of death gives public domain by age). The figure numbers do not change (23 figures; the review's "renumber" has nothing to do, because the figure keeps its number). | `add_figures.py` PASS (23 figures, 34 of 34 photographs and scans); `render_check.py` PASS (44 images) |
+
+## Non-blocking items: applied
+
+Review A:
+- A-N1 (line 139): "A fall of no degrees gives no effect: $F(a,a)=0$ by definition. This is also the limit of (16.3b) for $b\to a$."
+- A-N2 (lines 502, 531): "0.0005 per cent". `ep164_numbers.py` has a new check G6b (sigma $=5.06\times10^{-6}$, so 0.0005 per cent).
+- A-N3 (line 529): "the signed mean difference is 0.00002 and the mean absolute difference is 0.0012". `units.py` 4.8 and `ep164_numbers.py` G6 now check these two numbers and not the old bound.
+- A-N4 (line 678): 12.3. `units.py` 9.3 and `ep164_numbers.py` K5 now expect 10.98 and 12.3 with tolerance 0.05 (they passed).
+- A-N5 (line 663): the order is $+5.4$, $+4.6$ and $-2.3$ per cent.
+- A-N6 (lines 616, 644, 989): all three read 57.58 per cent. The review asks for "(253.3283/439.923)"; I wrote 253.328/439.923 (it is 57.5846). The same change is in `FIGURES.md` (caption of Fig. 16.15), in `figures.py` (the printed phrase and the box of the figure; `fig/fig-fowey.svg` is redrawn) and in `ep164_numbers.py` I3.
+- A-N7 (line 618): "This accounts in size for", and the sentence "The Layer 2 duty gives 67.8 per cent and the note of 1851 gives 67.1 per cent; the 0.7 points that remain are not explained here."
+- A-N9 (line 741): "8.6 per cent above 0.007535", and the two sentences on the mass of the stroke as the review gives them.
+- A-N10 (lines 353 and 421): "five places (pp. 543, 545, 547, 551 and 564)". Line 421 had the same count and now says "five places".
+- A-N11 (line 916): slopes 1.1736 and 0.8590, and "2.9 per cent above the table at 0°". `ep166_numbers.py` C3 and C5 and `figures.py` (the printed phrases and the slope check) were changed to match; C5 checks 2.95 within 0.01.
+- A-N12 (line 922): the weekdays alone also fit 1864, 1869, 1875, 1886 and 1897 (I checked this by a short computation: 23 February is a Tuesday in 1864, 1869, 1875, 1886, 1892 and 1897). The review also asks to say why the range 1890 to 1894 was chosen; the chapter has no reason for it, and I did not invent one. The sentence now says that the book reads 1892 "from the range 1890 to 1894 and from this fit, and not from the page".
+- A-N13 (line 707): "by a linear extrapolation from rows 1 and 2".
+- A-N14 (N4 table): two rows added, for Table III and for the table of §51, with the numbers of the review.
+- A-N8 (partly): see below.
+
+Review B:
+- B-N1 (line 191): 1356.0; `ep161_numbers.py` E7 label changed.
+- B-N2 (lines 417, 676, 684): [comparison by this book].
+- B-N3 (line 407): "the letter is not quoted here". No quotation was added.
+- B-N4 (line 399): "a region without holes (a simply connected region)". The review says the term is defined in the Notation; I found no definition, so the plain words stay beside it.
+- B-N6 (head of the table of (16.307) and the Maxwell and Rankine rows): "act or citation"; "a citation, not a tie:".
+- B-N7: "in the order of the files" is deleted in the 9 captions that hold it (the review lists 10 figures; the file has 9 lines with the phrase, one of them the caption of Fig. 16.4 that was rewritten), in the chapter and in `FIGURES.md`. "In the source of chapter 14" is "In chapter 14"; "copies of the files of chapter 13" is "those of chapter 13"; "the chapter does not cite it" is "this chapter does not cite it".
+- B-N8: one row "Machine text" in the table of units at the head defines "machine text" and "OCR".
+- B-N9: "saved code" is "a program that is kept with the book" in lines 48, 74, 373, 391 and 1087 (and the two lines of B-B3).
+- B-N10: "*Life of Lord Kelvin*" is "*The Life of William Thomson*" (3 places).
+
+## Non-blocking items: not applied
+
+- A-N8: the values 132.95 and 132.58 still have no script. I could not find the code that gave them: they are in the step 6 copy (`ch16_copy_step6.py` line 38 only checks their percentages) and no script of `step6-checks/` computes them. Review A did reproduce 132.58 but not 132.95. I added one sentence at line 250 that says that the factor for mercury and the density of steam at 100° that give the two values are not kept with the book as a program, and that the values are not recomputed here. A reader of the chapter now knows the limit. A script needs the typed table of Regnault's pressures of chapter 14 and a choice of the two inputs that this book cannot make from its sources. Open item for the main session.
+- B-N5 (line 995, the sentence that lists the numbers out of order): kept. `xref_check.py` item 6 reads exactly this sentence in the Notation and fails if it does not list the 19 numbers; moving it needs a change of that check.
+- B-N11 (the picture of Carnot's p. 38, not cited by the chapter): kept as it is; the caption says that this chapter does not cite it.
+- Review A section 5 and "What I did not do" (no page image compared) and review B section 8 doubts (licences of five reused files, Collier life-plus-70 caveat, the Clausius and Larmor lines not compared with an image): no change follows; the captions already say the Collier caveat. I did not read these again.
+
+## Scripts
+
+All run with `python -X utf8 -I` from ROOT. All PASS.
+
+`units.py` (297 checks), `ep161_numbers.py` (102), `ep162_numbers.py` (42), `ep163_numbers.py` (65), `ep164_numbers.py` (405), `ep165_numbers.py` (84), `ep166_numbers.py` (45), `xref_check.py` (0 ledger ids; 19 numbers out of order, information), `symbol_scan.py` (0 undeclared), `problems.py` (37 checks), `figures.py` (292 assertions). The first run of `figures.py` failed on two printed phrases that the repair changed (the slopes and "3.0 per cent"); the phrases in the script were changed to the new text, not the fact. The first run of `xref_check.py` after the repair failed on the word "script" in 10 places; I used "program". Then in order: `add_links.py` (0 new links), `add_figures.py` (0 inserted, 23 figures, 10 drawn, 34 of 34 photographs and scans), `break_wide.py` (0 broken), `build_html.py` (`ch16/chapter16.html`, 362 501 bytes, 1388 math items), `render_check.py` with `RENDER_PORT=8816` and a server started by this agent: PASS, 0 wide blocks, 0 MathML errors, 0 bad images, 44 images, 23 figures. The server PID was 21816; it was stopped by that PID and no process of it remained (only closed connections in TIME_WAIT).
