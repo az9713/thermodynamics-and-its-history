@@ -17,3 +17,19 @@ FIX AT ASSEMBLY:
 10. 14.45 (virial model vs p. 115) and proof (14.44) go beyond the frame: remove if assembly disallows.
 Doubts: 14.1 notes keep row ids like 14:L-V14-4; 14.2 never says "first" for either man (priority wording as the record allows).
 
+## W2 ep143 + ep144 (sonnet, 2026-12-12)
+
+ep143.md about 13,600 words, notes 143-1 to 143-12; ep144.md about 10,100 words, notes 144-1 to 144-10, 15 numbered items. ep143_numbers.py PASS 243; ep144_numbers.py PASS 117. No working names; no duplicate tags; every note typed.
+
+FIX AT ASSEMBLY:
+1. Frame (14.91): 1,097625 is the volume increase; R is 2,097625.
+2. Frame 294,61 and 298,95 are this book's linear interpolations of p. 239, not printed values.
+3. Symbols delta_t, k_t, theta, t_c, t_Hg not in the frame symbol table; frame (14.90) uses T where the chapter rule says t.
+4. Title: "proposition" on the page image, "demande" in the Comptes rendus OCR.
+5. Frame (14.147)-(14.149) now IMG (pp. 539-540, 551-552): manometer crack (shock) vs bolt broken (prolonged pressure).
+6. p. 551 "quatre determinations" at 10-minute intervals but "40 minutes"; four span 30.
+7. Reservoir A on p. 552, B on p. 540.
+8. Unused tags: (14.115), (14.121)-(14.144), (14.160)-(14.204).
+9. Step-6 divisor control had the wrong sign; 1,8 ppm should read 17,7 ppm.
+Doubts: memoir 4 reduction formula pp. 164-168 OCR only, (14.106) a reconstruction; Fsat_D constants not re-read; 28-atm experiment table not read (temperature unknown); Izarn Pyrenees dates from Wikisource text; 7 May 1845 departure is Thomson's stated plan (OCR); Dumas p. lvij naming Thomson IMG only to "Pflaunder, Nor-", rest OCR; Annales 1842/1844/1845, Magnus 1844, plates not opened; Minister's order: no day, Minister not named.
+
