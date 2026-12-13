@@ -23,3 +23,11 @@
 - ep139.md: Situation, Work (8 sections), Consequence, 12 notes; (13.350)-(13.359) plus added (13.360)-(13.367): deposit documents, units against the 1824 print, coal against 3920, a Layer 2 reconstruction J = N/(cp - cv) with 1824 inputs = 370.89, 1000/J = 2.6962 -> 2,70 (other roundings 2,69, 2,68, 2,67; gap G7: weak evidence). ep139_numbers.py PASS 86. Comptes rendus pp. 967-969 and Fizeau head read on images.
 - Not found (13.359): manuscript scan, date of any note, the calculation of 2,70, Académie minutes of 1878, where the four notebooks are now.
 - FIX AT ASSEMBLY: ep135 (13.178) quotes "qui rend beaucoup plus faciles"; both images (edition p. 68, CR p. 968) read "rendit". ep135 pdf page numbers for p. 69 and p. 95 are one higher than the renders: use printed folios. Ledger says the act of receipt was not found: it is on CR p. 967. 425 is exactly 14.75 per cent above 370.37 (frame: 14.8). (13.357) points to ep135 (13.156) "dix ou quinze ans". pp. 92-93 OCR only; plate read at display size. Chapter 14 join provisional.
+
+## W3 agent (twenty-first session, sonnet)
+
+- chapter13.md: 86,106 words in the body, 94 notes, 9 sections, 228 anchors, 38 numbers out of order (listed in N5). Scripts written: code/ch13/assemble.py (222 edits; PASS, identical to the file), xref_check.py, symbol_scan.py, problems.py (45 checks); all PASS with units.py (214) and the ten ep13*_ scripts. Details and decisions: ch13/ASSEMBLY.md.
+- The three FIX AT ASSEMBLY items above are applied (rendit; act of receipt on CR p. 967; folios instead of pdf numbers; 14.75 per cent).
+- The "Not found" lists of the sections were merged into the end matter (9 items). Clausius pp. 505 to 507 and English pp. 360 and 375 and German pp. 449 and 584 were compared on images in earlier checks, so they are not listed as absent.
+- Chapter 17 was not changed. Its D13.3 gives 0,930; its text has no "1,075" and no "1,364": those are inverses of its values computed in (13.207).
+
