@@ -65,3 +65,19 @@ FIX AT ASSEMBLY:
 
 FIX AT ASSEMBLY for W3: ep188 line 111 names "James Thomson" as the third patentee of No. 2547 (1854), from Thompson vol. 1 p. 349 OCR. The ch19 lives search reads the name as "J. Thomson", probably John Thomson the engineer (inference only). Check the patent list on the page image; if it prints only the initial, write "J. Thomson" and say that the print gives the initial only. The patent is for electrical conductors, not an engine.
 
+## W2 ep189 + ep1810 (sonnet, 2026-12-13)
+
+ep189.md, ep189_clausius.py PASS 57; ep1810.md, ep1810_entropy.py PASS 27. No BOM, no CR, every note has a body mark. Tags (18.482)-(18.496) in 18.9, (18.541)-(18.550) in 18.10. 18.10 ends pointing to the steam-engine paper named on p. 385, Rankine's Manual and Hirn, for chapter 19.
+
+Not found: Hirn's replies in the Cosmos (only Clausius's footnotes report them); the Geneva (Archives) print; Rankine's 1866 reply in Phil. Mag. (vol. 31 searched); the second Mayer letter beyond one line of each; issue dates; the plate of the Earth paper.
+
+Doubts (pages taken from earlier reports, not viewed by this agent): Annalen 125 pp. 391-398; Annalen 116 pp. 78-80, 91-92, 109-112; Annalen 120 pp. 435-439; Phil. Mag. pp. 244, 28, 33, 407-410; Proc. RSE pp. 610-611. C = c + AR derived by the book, print statement not read. Greek word p. 390: no claim on the accent. Zurich print "inconsequenter Weise" (OCR) vs Annalen "in consequenter Weise". "Feb. 1852" in footnote of Trans. RSE 23 p. 158 vs 19 April 1852 in 18.2. Geneva journal title: "Physiques et Naturelles" vs "Physiques et Mathematiques". Annalen 120 "fs" spelling viewed on pp. 426, 446, 447 only.
+
+Frame errors: 18.10 frame joins p. 244 and pp. 407-410 into one paper (two papers); "entropie" is in the body of Rankine's para. 13, not a footnote; the report's G = 1/17.7 is 1/22.6 by the script; frame rows 548, 549 carry no display equation.
+
+FIX AT ASSEMBLY:
+1. Rankine's "vol. xcvi. p. 73" vs Clausius's "cxvi. p. 73" (Annalen 116 is correct).
+2. Order of the Zurich print and the Annalen print not established.
+3. Mayer letters are in 18.9 (Work 7, note 189-22): check no repeat in another episode.
+4. Frame equation numbers differ from the episodes in 18.9 and 18.10.
+
