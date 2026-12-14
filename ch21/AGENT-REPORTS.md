@@ -36,3 +36,15 @@ Frame errors: 1840 prize text in the seance of 13 July 1840 (not 6 July); tome 1
 
 FIX AT ASSEMBLY: ep215 refers to (21.14), (12.190), (12.195); ep216 refers to (21.125), (21.126), the table of 21.4, (21.2).
 
+## W2 ep217 + ep218 (sonnet, 2026-12-14)
+
+ep217.md (notes to 217-21), ep217_couper.py PASS 4797; ep218.md (notes to 218-18), ep218_karlsruhe.py PASS 62. LF, no BOM, every marker has its note.
+
+Not found: Chemical News pp. 227-228 not used (p. 226 read on the image); Anschutz 1909 (the 1906 letters), Kekule's 1890 speech and the Annalen editors' note of 1859 read only as search or machine text; the Mendeleev and Piria letters known only through secondary books; Cannizzaro's letter of 12 Jan 1861 a catalogue record only; the Wurtz minutes (Anschutz 1929) not read (in copyright); no 1860 print of a members' list.
+
+Doubts (stated in the text): circular day digit "15" (16 not excluded); Kekule's formula digit (4 or 1); the "C2" at the head of the oxalic-acid bracket in Couper's note; the reply's date inferred from text order and the volume index; Chemical News and Phil. Mag. machine text only.
+
+Frame errors: the reply's "Nous ne saurions..." is on p. 379 (not 378-379); the Moniteur prints "Lundi 9" and also "Mardi 9 septembre"; 9 Sept 1860 was a Sunday, so both are the Moniteur's errors; "vor allen Wurtz" not used (not verified).
+
+FIX AT ASSEMBLY: (21.436) sits before (21.426) on purpose (five propositions before the Tuesday debate); place images; check each episode's first-line pickup; ep218 cites Greenberg and Clark's translation in Nye 1984 FROM MEMORY: main session decision: remove that citation at W3 unless a page of the print is read (a secondary book in copyright may be cited only from a page actually read).
+
