@@ -2878,7 +2878,7 @@ because the factor $a + t_3 > 0$ cancels. This is the case $n = 2$ of the divisi
 
 [^171-36]: Rankine, "On the Mechanical Action of Heat, especially in Gases and Vapours", [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/171), p. 171, p. 166 and p. 169 (IMG). Type D.
 
-[^171-37]: Rankine, *Trans. RSE* XX, Part I: the month of issue is not printed on the pages read: not found. An upper limit comes from a document of September 1850 (§17.5). Type D (content of the printed pages).
+[^171-37]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal), Part I: the month of issue is not printed on the pages read: not found. An upper limit comes from a document of September 1850 (§17.5). Type D (content of the printed pages).
 
 [^171-38]: [*Monatsberichte der Königl. Preuß. Akademie der Wissenschaften zu Berlin*](https://archive.org/details/berichtberdiez50berl), Februar 1850, p. 36 (heading "18. Febr. Sitzung der physikalisch-mathematischen Klasse.") and p. 42 (IMG; first printing). Type D. The link of the heading on p. 36 to the entry on p. 42 is an inference from the OCR.
 
@@ -2976,7 +2976,7 @@ because the factor $a + t_3 > 0$ cancels. This is the case $n = 2$ of the divisi
 
 [^173-6]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/502), No. 4, p. 502–503 (italics of the print). Type D. The test on p. 503 was compared with the page image twice.
 
-[^173-7]: Clausius, *Annalen der Physik und Chemie* 79 (1850), No. 4, p. 503. Gaps (i) to (v) are named in §17.3 and gap (vi) is this book's. Type D for the page; the gaps are the analysis of this book.
+[^173-7]: Clausius, [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/503), No. 4, p. 503. Gaps (i) to (v) are named in §17.3 and gap (vi) is this book's. Type D for the page; the gaps are the analysis of this book.
 
 [^173-8]: Clausius, "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", [*Annalen der Physik und Chemie* 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/503), No. 4, p. 503. Type D. The words "zweiten Grundsatz" occur once in the paper.
 
@@ -3074,7 +3074,7 @@ because the factor $a + t_3 > 0$ cancels. This is the case $n = 2$ of the divisi
 
 [^175-11]: Rankine, [*Annalen* Bd. 81](https://archive.org/details/sim_annalen-der-physik_1850_81_9/page/176), p. 176 (IMG). Type D.
 
-[^175-12]: Rankine, *Annalen der Physik und Chemie* Bd. 81 (1850), p. 172–176 (the letter): the letter has no statement that the paper has, or has not, the second principle of Clausius. The words Carnot, Thomson, Holtzmann, Mayer are not in the letter. Type D (content of the letter).
+[^175-12]: Rankine, [*Annalen der Physik und Chemie* Bd. 81 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_81_9/page/172), p. 172–176 (the letter): the letter has no statement that the paper has, or has not, the second principle of Clausius. The words Carnot, Thomson, Holtzmann, Mayer are not in the letter. Type D (content of the letter).
 
 [^175-13]: W. J. M. Rankine, "On the Mechanical Theory of Heat", [*Philosophical Magazine* ser. 4, vol. 2](https://archive.org/details/londonedinburghd02lond/page/61), No. 8 (July 1851), p. 61–65; footnote on p. 65, signed "W. J. M. R. London, June 7, 1851." First printing of the English text, IMG. Type D.
 
@@ -3100,7 +3100,7 @@ because the factor $a + t_3 > 0$ cancels. This is the case $n = 2$ of the divisi
 
 [^175-24]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/173), Part I, p. 173 (eq. (31.) to (33.), IMG). Type D.
 
-[^175-25]: Rankine, *Trans. RSE* XX, Part I: the paper prints no value of $K_S$. Type D (content of the paper).
+[^175-25]: Rankine, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal), Part I: the paper prints no value of $K_S$. Type D (content of the paper).
 
 [^175-26]: Clausius, [*Annalen* Bd. 79 (1850)](https://archive.org/details/sim_annalen-der-physik_1850_79_4/page/518), No. 4, p. 518–520 (Table V) and p. 523. First printing, IMG. Type D.
 
@@ -3144,7 +3144,7 @@ because the factor $a + t_3 > 0$ cancels. This is the case $n = 2$ of the divisi
 
 [^176-16]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/261), Part II, art. XV, p. 261–288 (first printing; every page IMG). Type D.
 
-[^176-17]: *Trans. RSE* XX, volume title page "MDCCCLIII" (OCR only). Date of issue of Part II: not found. Type D (OCR only).
+[^176-17]: [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal), volume title page "MDCCCLIII" (OCR only). Date of issue of Part II: not found. Type D (OCR only).
 
 [^176-18]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/262), art. XV, §5, p. 262 (IMG). Type D.
 
@@ -3172,7 +3172,7 @@ because the factor $a + t_3 > 0$ cancels. This is the case $n = 2$ of the divisi
 
 [^176-30]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/269), art. XV, §20, p. 269–270, eq. (1), (2) (IMG). Type D.
 
-[^176-31]: Thomson, *Trans. RSE* XX, art. XV: no function of state and no word "energy" in the first printing. The note on "mechanical energy" at §20 is in the reprint of 1882 only (OCR), with a reference to a paper of 15 December 1851. Type D (content of the paper).
+[^176-31]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal), art. XV: no function of state and no word "energy" in the first printing. The note on "mechanical energy" at §20 is in the reprint of 1882 only (OCR), with a reference to a paper of 15 December 1851. Type D (content of the paper).
 
 [^176-32]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/270), art. XV, §21, p. 270 (IMG). Type D.
 
@@ -3188,7 +3188,7 @@ because the factor $a + t_3 > 0$ cancels. This is the case $n = 2$ of the divisi
 
 [^176-38]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/274), art. XV, §29, p. 274 (IMG; the fraction $772\frac29$ confirmed on a full-size crop). Type D.
 
-[^176-39]: J. P. Joule, "On the Mechanical Equivalent of Heat", [*Phil. Trans.* 140 (1850)](https://doi.org/10.1098/rstl.1850.0004), p. 61–82, as reprinted in Joule, [*The Scientific Papers*, vol. 1 (London 1884)](https://archive.org/details/scientificpapers01joul/page/328), p. 328 (IMG). Type D (reprint; the first printing in the *Phil. Trans.* was not opened). D15.4.
+[^176-39]: J. P. Joule, "On the Mechanical Equivalent of Heat", [*Phil. Trans.* 140 (1850)](https://doi.org/10.1098/rstl.1850.0004), p. 61–82, as reprinted in Joule, [*The Scientific Papers*, vol. 1 (London 1884)](https://archive.org/details/scientificpapers01joul/page/n363), p. 328 (IMG). Type D (reprint; the first printing in the *Phil. Trans.* was not opened). D15.4.
 
 [^176-40]: Thomson, [*Trans. RSE* XX](https://archive.org/details/transactionsofro20royal/page/277), art. XV, footnote † to §35, p. 277 (IMG). Type D.
 
@@ -3346,7 +3346,7 @@ because the factor $a + t_3 > 0$ cancels. This is the case $n = 2$ of the divisi
 
 [^178-23]: W. Thomson, "Second Note on the Effect of Fluid Friction in drying Steam which issues from a High-pressure Boiler into the open Air", [*Phil. Mag.* ser. 4, vol. 2](https://archive.org/details/londonedinburghd02lond/page/273), p. 273 (IMG, leaf 287). Type D. The month of the number: not read.
 
-[^178-24]: Printed exchange of 1851 (a dispute in print, not a personal tie): Clausius, *Annalen* Bd. 82 (note 178-4); Thomson, *Phil. Mag.* ser. 4, vol. 1, p. 474 (note 178-2); Clausius, *Phil. Mag.* ser. 4, vol. 2, p. 139 (note 178-22); Thomson, *Phil. Mag.* ser. 4, vol. 2, p. 273 (note 178-23): four documents in both directions, from May to autumn 1851; the month of the second note of Thomson was not read, so this book gives no month for the fourth document. The dispute is on the physics of steam, not on priority. The dispute on priority of 1856: *Phil. Mag.* ser. 4, vol. 11 (1856), Clausius p. 389 and Thomson p. 447 (IMG); the dates 20 March to 12 May 1856 are given for the exchange, but this book does not know which document carries which date, and the place of writing of the two documents was not found. Type D.
+[^178-24]: Printed exchange of 1851 (a dispute in print, not a personal tie): Clausius, *Annalen* Bd. 82 (note 178-4); Thomson, [*Phil. Mag.* ser. 4, vol. 1](https://archive.org/details/londonedinburghp01maga/page/474), p. 474 (note 178-2); Clausius, [*Phil. Mag.* ser. 4, vol. 2](https://archive.org/details/londonedinburghd02lond/page/139), p. 139 (note 178-22); Thomson, [*Phil. Mag.* ser. 4, vol. 2](https://archive.org/details/londonedinburghd02lond/page/273), p. 273 (note 178-23): four documents in both directions, from May to autumn 1851; the month of the second note of Thomson was not read, so this book gives no month for the fourth document. The dispute is on the physics of steam, not on priority. The dispute on priority of 1856: [*Phil. Mag.* ser. 4, vol. 11](https://archive.org/details/londonedinburghp11maga/page/389) (1856), Clausius p. 389 and Thomson p. 447 (IMG); the dates 20 March to 12 May 1856 are given for the exchange, but this book does not know which document carries which date, and the place of writing of the two documents was not found. Type D.
 
 [^178-25]: [Thompson, *Life*](https://archive.org/details/lifeofwilliamtho01thomuoft/page/231), vol. 1, p. 231 (IMG; the date line of the letter, p. 230, OCR). Type D (letter of 7 June 1852 printed in 1910). The dates 14 to 24 May 1852 are computed by this book from the letter.
 

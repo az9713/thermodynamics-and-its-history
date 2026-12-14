@@ -29,6 +29,8 @@ def page_after(text, end):
     return int(m.group(1)) if m else None
 def link(sid, pg):
     r = RANGE.get(sid)
+    if (sid, pg) in OVERRIDE:
+        return AO + sid + "/page/" + OVERRIDE[(sid, pg)]
     return AO + sid + (f"/page/{pg}" if r and pg and r[0] <= pg <= r[1] else "")
 def annalen(m, text):
     pg = page_after(text, m.end())
@@ -80,7 +82,17 @@ RULES = [
  (r"Tait, \"Memoir\" \(1881\)", url(AO + "miscellaneoussci00rank")),
  (r"Thompson, \*Life\*(?=, vol\. 1\b)", fixed("lifeofwilliamtho01thomuoft")),
 ]
-src = P.read_text(encoding="utf-8")
+# Corrections of 2026-12-14 (code/check_links_all.py): a link /page/P is right only when the page-number file of the item has the
+# page P. In scientificpapers01joul the file has no page 328 (it numbers leaves 360 to 367 as pp. 320 to 327 and leaf 373 as p. 331);
+# leaf 368 shows p. 328 (page image opened and read), and the viewer index of leaf 368 is 363 (same image, MD5). A link that has
+# an old target below is given the new one, so a second run changes nothing.
+OVERRIDE = {("scientificpapers01joul", 328): "n363"}
+CORRECT = {AO + "scientificpapers01joul/page/328": AO + "scientificpapers01joul/page/n363"}
+src = P.read_bytes().decode("utf-8")      # bytes in and out: the line ends of the file stay as they are
+corrected = 0
+for old, new in CORRECT.items():
+    corrected += src.count("](" + old + ")")
+    src = src.replace("](" + old + ")", "](" + new + ")")
 added = 0
 def do_note(line):
     global added
@@ -94,6 +106,6 @@ def do_note(line):
         line = "".join(out) + line[pos:]
     return line
 lines = [do_note(l) if l.startswith("[^17") else l for l in src.split("\n")]
-P.write_text("\n".join(lines), encoding="utf-8")
+P.write_bytes("\n".join(lines).encode("utf-8"))
 notes = [l for l in lines if l.startswith("[^17")]
-print(f"links added {added}; notes {len(notes)}; with a link {sum('](http' in l for l in notes)}")
+print(f"links corrected {corrected}; links added {added}; notes {len(notes)}; with a link {sum('](http' in l for l in notes)}")
