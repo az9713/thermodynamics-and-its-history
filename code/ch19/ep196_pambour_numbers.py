@@ -133,6 +133,11 @@ XII = B * ((e_ - ep) / e_ + sp.log(1 / e_)) - V_ * (1 - ep) * (b + p0s) - l_ * s
 chk("(XII) from (35) with V = v'/m and l = M/m", zero(sp.expand_log(sp.simplify(W_XII) - XII, force=True)))
 chk("(XII): dW/dV = -(1 - eps)(b + p0) < 0, so W is largest at the smallest V",
     zero(sp.diff(XII, V_) + (1 - ep) * (b + p0s)))
+# the range of V (premise P6, p2 <= p1): p2 = B/(e V) - b with V = v'/m, so p2 = p1 at V = B/(e (b + p1))
+Vmin = B / (e_ * (b + p1s))
+chk("(19.321) p2 = B/(eV) - b equals p1 at V = B/(e(b + p1))", zero(B / (e_ * Vmin) - b - p1s))
+chk("(19.321) p2 <= p1 exactly when V >= B/(e(b + p1)): p2 is a decreasing function of V",
+    sp.simplify(sp.diff(B / (e_ * V_) - b, V_)).is_negative is True or zero(sp.diff(B / (e_ * V_) - b, V_) + B / (e_ * V_ ** 2)))
 
 
 def XII_num(Bv, bv, ev, V, p0_kgm2):

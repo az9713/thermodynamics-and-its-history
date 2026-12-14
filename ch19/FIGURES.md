@@ -20,7 +20,7 @@ The chapter has 14 figures after W4: the 9 blocks of W3 (12 images from `ch19/im
 | 19.8 | none | fig-hirn-cases | fig/fig-hirn-cases.svg | 19.4 |
 | 19.9 | 19.6 | img-clausius | img/clausius-portrait-schafgans-commons.jpg and clausius-portrait-psm-1888.jpg | 19.5 |
 | 19.10 | none | fig-clausius-pambour | fig/fig-clausius-pambour.svg | 19.6 |
-| 19.11 | 19.7 | img-hirn-1858-title | img/hirn-recherches-1858-titlepage.jpg | 19.7 |
+| 19.11 | 19.7 | img-hirn-1858-title | img/hirn-recherches-1858-titlepage.jpg (a half-title: the caption says so; the file name is kept) | 19.7 |
 | 19.12 | 19.8 | img-hirn-1858-p138 | img/hirn-recherches-1858-p138-commission-report.jpg | 19.7 |
 | 19.13 | 19.9 | img-institution-p115 | img/institution-engineers-scotland-1858-p115-discussion.jpg | 19.8 |
 | 19.14 | none | fig-admiral-thetis | fig/fig-admiral-thetis.svg | 19.10 |
@@ -31,7 +31,7 @@ The text outside the captions cites only the plotted figures (Fig. 19.1, 19.6, 1
 
 `figures.py` draws them in the dark palette of ch18 (SVG, text as paths). Each number is a number printed in the chapter. The script asserts weekdays, day counts and arithmetic before it draws.
 
-- fig-timeline: 14 dated documents, 4 Feb 1850 to 22 Sep 1859. Asserts the weekdays and the counts 441, 1445, 461, 330, 110 (22 Mar to 10 Jul 1857, and 10 Jul to 28 Oct 1857) and 540. Two points of 1856 have a month and no day; they are open circles at mid-month.
+- fig-timeline: 14 dated documents, 4 Feb 1850 to 22 Sep 1859. Asserts the weekdays and the counts 441, 1445, 461, 330, 110 (22 Mar to 10 Jul 1857, and 10 Jul to 28 Oct 1857) and 540. Two points of 1856 have a month and no day; they are open circles at mid-month. The point of 31 March 1858 is dated by the place of the minute in the volume, not by p. 115; the caption of Fig. 19.1 says so (the SVG is not redrawn, and the script `figures.py` is not named in the caption).
 - fig-cycle: the four corner points of art. 44 (V and P from (19.127), (19.128)); asserts 32.25, 707,445.36, 171,484.75 and 0.2424. The paper prints no point of BC and DA, so those two are dashed straight lines on log-log axes. The caption says so. The figure does not show the area of the cycle.
 - fig-clausius-pambour: the two tables of Clausius 1856 (nine rows, six rows). Asserts every difference and percentage. The crossing at V = 0.84 is a straight line between two rows and is computed by the book.
 - fig-hirn-cases: printed delta q against printed q0 - q1 for the seven cases (they differ in 1C and 3A), and the quotients F/delta q (270.8 to 314.0; 193.7 and 319.1 with the other number), against the band 424 to 432.
@@ -56,6 +56,7 @@ Problem in ch18 (not changed by this stage): `code/ch18/add_links.py` uses `/pag
 - `render_check.py`: 0 wide, 0 MathJax errors, 0 bad images, 17 images; PASS.
 - `xref_check.py`, `symbol_scan.py` (0 undeclared uses), `problems.py` (80 checks): PASS.
 - No BOM and LF endings in all files written.
+- Repair after the reviews (2026-12-14, see `FIXES.md`): captions of Fig. 19.1, 19.9 and 19.11 changed in `chapter19.md` and in `add_figures.py` (Fig. 19.1 only); `add_figures.py` inserts nothing a second time.
 
 ## 6 Doubts left
 

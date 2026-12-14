@@ -257,8 +257,8 @@ chk("Thetis recomputed p2 - p3 = %.3f and %.3f against the printed 2.300 at both
     close(th_b["p2"] - 3.3, 2.373, 0.002) and close(th_t["p2"] - 4.0, 2.267, 0.002))
 chk("Thetis recomputed int v dp: 170,084 and 162,162 against the printed U1 - U2 of 170,151 and 162,726",
     close(th_b["I"], 170084, 2) and close(th_t["I"], 162162, 2))
-chk("Thetis recomputed v2(p2-p3) = U' - int v dp = 22,016 and 19,154",
-    close(th_b["U"] - th_b["I"], 22016, 3) and close(th_t["U"] - th_t["I"], 19154, 3))
+chk("Thetis recomputed v2(p2-p3) = U' - int v dp = 22,016 and 19,155",
+    close(th_b["U"] - th_b["I"], 22016, 3) and close(th_t["U"] - th_t["I"], 19155, 0.5))
 sb, st = engine(108.5 + 0.3, 3.3, 16, 122), engine(104.0 + 0.3, 4.0, 14, 122)
 chk("Thetis: a rise of 0.3 lb per sq in in p1 reproduces the printed v2 64.27 and 58.52 (computed)",
     close(sb["v2"], 64.27, 0.01) and close(st["v2"], 58.52, 0.01))

@@ -99,7 +99,7 @@ near("COMPUTED: V_D with the logarithm = 47.3", VD_ln, 47.31, 0.01)
 VC_print = v + (402.624 + L1 / tau1) / dP2
 VC_ln = v + (KL * ln_ratio + L1 / tau1) / dP2
 near("L1/412.5 = 1715.0", L1 / tau1, 1715.02, 0.01)
-near("p. 165 V_C = 258.1 against (72) with 402.624: 258.04", VC_print, 258.04, 0.01)
+near("p. 165 V_C = 258.1 against (72) with 402.624: 258.03", VC_print, 258.03, 0.005)
 near("COMPUTED: V_C with the logarithm = 256.26", VC_ln, 256.26, 0.01)
 chk("the printed V_C (258.1) is within 0.1 of the value with the printed 402.624 and 1.9 from the value with the logarithm",
     abs(258.1 - VC_print) < 0.1 and abs(258.1 - VC_ln) > 1.8)

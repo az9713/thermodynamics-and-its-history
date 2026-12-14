@@ -204,7 +204,7 @@ print(f"notes checked for working names and type letters: {n_notes}; lines with 
 # are all checked (HTML comments are removed first, so the references to scripts in comments stay).
 LEDGER_IDS = re.compile(
     r"\b\d{1,2}:(?:L-|A\d|T-?\d|T-V|E\d|lives)[\w-]*|\bT-V\d+|\bL-[A-Z]\d+-\d+|\bRow ids?\b|\b[Rr]ows?:? `|\bsaved code\b|"
-    r"\bearlier check of this chapter|\(\d+ checks\)|\bNumber checks:")
+    r"\bearlier check of this chapter|\(\d+ checks\)|\bNumber checks:|\b[\w/]+\.py\b|\bcode/ch\d\d/")
 n_ids = 0
 for i, line in enumerate(nocom.split("\n"), 1):
     for m in LEDGER_IDS.finditer(line):
