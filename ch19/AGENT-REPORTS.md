@@ -16,3 +16,19 @@ FIX AT ASSEMBLY:
 3. ch17/ep177.md [^177-28] "same Cornish engine": working file, unchanged; chapter 19 states the two engines.
 4. ch18 already prints "Thomson (J.)" for patent 2547 (ch18 W3); keep the same form in ch19.
 
+## W2 ep193 + ep194 (sonnet, 2026-12-13)
+
+ep193.md, ep193_rankine_cycle.py PASS 116; ep194.md, ep194_hirn.py PASS 110. Fixed numbers (19.181)-(19.196) kept in 19.4; extra blocks from (19.197). Rankine's reading of 19 Jan 1854 is 1445 days after 4 Feb 1850.
+
+Not read: Rankine pp. 136, 172-173; Hirn 1858 pp. 23-39 (p. 26 OCR only; Table D not legible); Hirn 1865 pp. 36-43, 53-55; Bulletin outside pp. 137-140. Hirn's reading date (25 Apr 1855) and his birth and death dates are not on any page read: labelled secondary. No year printed on Bulletin pp. 137-140, so Hirn's "en 1853" cannot be checked on the page it cites.
+
+Doubts: every flag prints the printed number beside the computed one; none corrected. Rankine 0.288 vs ln 1.32 = 0.2776 runs through V_D, V_C, 32.25, 0.177, 0.2189, 0.0235; 0.2424 and the duty unaffected.
+
+FIX AT ASSEMBLY (frame errors):
+1. Rankine's kappa is 2.1 in the p. 165 table, not 272.5; "this conclusion" on p. 166 is the liquefaction by expansion, not the efficiency.
+2. Rankine's area ALH printed 2,818 vs 2,825.5 computed; total printed 119,669 vs about 119,680.
+3. Hirn: coefficient 0.5 reproduces the printed q0 of 2B, 3A, 3B; frame and units.py sec. 7 flags resting on 0.44 must be revised.
+4. Hirn 1A prints Pi = 5,84004; the 1865 p. 46 text (0,24554) confirmed on the image; the 1865 definition dq = q1 - q0 has the opposite sign to the cases.
+5. The footnote on Bulletin p. 139 has no date on the page.
+6. 1/0.00262 = 381.7, not 381.2; 201.6/371.6 = 0.5425, not 0.542.
+
