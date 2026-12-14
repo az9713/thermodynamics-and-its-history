@@ -24,3 +24,15 @@ Frame errors: "written 1 Sept 1845" is only the end of the introduction (other d
 
 FIX AT ASSEMBLY: references to 20.5, 20.6, 20.9; letter-suffixed numbers (20.121a, 20.190a, 20.197a and others); "root mean square" is marked [modern] in (20.197): keep with the label or remove.
 
+## W2 ep205 + ep206 (sonnet, 2026-12-14)
+
+ep205.md (28 notes), ep205_kronig.py PASS 81; ep206.md (27 notes), ep206_pressure.py PASS 79. No BOM, LF, no banned words, every note has a body mark.
+
+Not found: the Hayn pamphlet of 1856; a minute of the reading of 30 May 1856 (date from list layout, H); the month of Annalen 99 No. 10; Fortschritte XII and XIII and the Giessen Jahresbericht read in OCR only (archive ids for XII and XIII not kept); key of the Fortschritte XII signatures ("Hm." = Helmholtz is inference); "28 August 1858" not found in the Jahresbericht copy read; Abhandlungen II p. 230 not read; Clausius's densities and the place for g; a Kronig portrait.
+
+Doubts: OCR "4n" on Kronig p. 317, the image shows one sixth of n; 235130 (p. 376) two readings: printed inputs give 235135.75, unrounded volume 235130.69; 1844 for hydrogen follows only from 485 and density 0.0692 (exact constant gives 1843); Clausius prints "m" with no unit of time.
+
+Frame errors: "see 20.4" should be 20.1; (5) is the force on one wall, not both; Kronig announces the dropped factor; Fortschritte XII review runs pp. 352-354, with "wo A eine Constante"; the 28 Aug 1858 notice belongs to the Giessen Jahresbericht, not Fortschritte XIII; print slips "v2 = v2" (Kronig p. 318) and "=" for "-" (p. 319).
+
+FIX AT ASSEMBLY: archive ids for Fortschritte XII and XIII in notes 205-18 and 205-19; confirm the 28 Aug 1858 issue date (20.322); confirm the Abhandlungen page (20.323); check the page of the "veranlassen" sentence (20.255a); licence of each scan at image time.
+
