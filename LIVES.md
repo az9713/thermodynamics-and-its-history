@@ -4464,3 +4464,207 @@ Tests: (a) licence or rights field read and a public-domain statement, (b) not `
 
 **Item 4 (optional, not reached):** Napier's ships (no image looked for); **item 5 (optional, not reached):** Colmar statue of Hirn by Bartholdi (a Commons subcategory exists: licence of the files not read).
 
+
+---
+
+# Chapter 20 persons (from `EVIDENCE.md` REPORT 24.4, copied by script, word for word)
+
+## Marks of the S6c agent (chapter 20)
+
+- The rows of earlier chapters are not rewritten. This chapter adds a **first sheet** for Krönig (A2), Waterston (A3), Herapath (A4) and Buijs-Ballot (A5), and **new years** for Clausius 1855 to 1859 (A1) and Joule 1848 to 1857 (A6). The join with chapter 19 (A7) and the decisions of the report are in `LEDGER.md` (chapter 20).
+- Dates and facts of the new sheets rest on secondary extracts (Wikipedia, the Dictionary of Scientific Biography as printed on encyclopedia.com, MacTutor, the KNAW biography): label SEC. Conflicts that stay open: Krönig's retirement (1861 or 1864) and the year in which he became editor of the yearbook (1852, 1853 or 1855); Waterston's death on 18 June 1883 (body not recovered, or drowned in a canal); Herapath's memoir (dated 23 May 1820 in the print, submitted 24 May 1820 by Brush); the day of the number of Annalen 103 No. 2 (Feb. 1858).
+- Ties found (decisions of 2026-12-14; plan section 4): Buijs-Ballot's letter to Clausius and Clausius's friendly answer, before Feb. 1858: a **tie by letters attested by one party in print** (Ann. 103 p. 240, IMG, singular "Brief"; Bonn 22 Sept. 1857, p. 164, OCR, plural "Briefe"); **the letters are not found**. Clausius and William Siemens: one conversation in Berlin, undated, reported by Clausius (Ann. 100 p. 354 fn. 1, IMG). **No tie found:** Clausius and Krönig (judgement in print, one direction), Clausius and Joule (printed exchange, 1857), Clausius and Waterston, Clausius and Herapath. A printed paper that answers another person (Buijs-Ballot 1858 and Clausius 1858; Waterston 1858) is a printed exchange or dispute, not a personal tie.
+- Images: see the lives report, part D (below). Excluded: the portrait of Waterston (CC BY 4.0 label on the file page), three Rijksmuseum files (CC0), the Mulder portrait (Gallica). No portrait of Krönig was found. W1b reads each licence.
+
+## A. New years and first sheets, 1855 to 1859 (lives report, part A; sections A1 to A6)
+
+### A1. Clausius, 1855 to 1859: only what is new
+
+Already held: the call to Zürich (Wed. 29 Aug. 1855) and the marriage (Sun. 13 Nov. 1859) are in `LIVES.md` lines 43 and 44; the work with Zeuner is in chapter 19; the gas paper (5 Jan. 1857) and the mean-path paper (14 Aug. 1858) are in `ch20-motion.md` and `ch20-path.md`. Nothing is added for those.
+
+| date | day | act | source and page | type | label | class |
+|---|---|---|---|---|---|---|
+| Thu. 12 Feb. 1857 | Thu | popular lecture "Ueber das Wesen der Wärme, verglichen mit Licht und Schall", given at Zürich; printed Zürich, Meyer & Zeller 1857, 31 pages, 21 cm, series "Akademische Vorträge von zürcherischen Dozenten" 1857 | e-rara.ch record (DOI 10.3931/e-rara-3717); swisscollections records 991046944409705501 and 991171260310805501; scan at MDZ `bsb10735550` (not opened) | D (title page as catalogued) | REC | act and date; 38 days after the date of the gas paper (`dates.py`) |
+| Fri. 17 and Sat. 18 Sept. 1858 | Sat | Section V (Physik) of the 34th meeting of the German naturalists and physicians at Karlsruhe: first session 17 Sept., **second session 18 Sept.: "Professor R. Clausius aus Zürich: Ueber die Molekularbewegungen in gasförmigen Körpern"** | Amtlicher Bericht, Karlsruhe 1858 (second part of `amtlicherbericht33gese`; item text only, CC BY-NC): heading "Zweite Sitzung am 18. September 1858", entry at OCR line 49923; a second, shorter account at line 80644 | D | OCR | **date of a reading of the mean-path paper before a congress**: 35 days after the date of the paper (14 Aug. 1858), before the October number |
+| 18 Sept. 1858 | Sat | the participant list: "Clausius, R., Professor. Zürich. Stephanienstr. 62." | same item, OCR line 78125 | D | OCR | **a place, not a tie** |
+| Sept. 1857 | | Bonn meeting (33rd): Clausius **not found** in the lists (8 hits for "Clausius": all in Buijs-Ballot's lecture or in the Karlsruhe part) | `congress.py` (PASS) | D | OCR | no visit or meeting found |
+| 1867 | | Clausius's own words on Krönig, Joule and others, in the notes of the *Abhandlungen*, Zweite Abtheilung (Braunschweig 1867; e-rara.ch, ETH-Bibliothek, pagetext ids 22290114 to 22290115 for p. 230): see B1 and B3 | e-rara pagetext (OCR) | D (text of 1857) and R (bracket notes of 1866 to 1867) | OCR | quotes in section F |
+
+**Not found.** (a) A reading of the gas paper (5 Jan. 1857) before a Zürich society: the Vierteljahrsschrift der Naturforschenden Gesellschaft in Zürich for 1857 and 1858 was not opened. (b) The text of the lecture of 12 Feb. 1857: not read (REC only). (c) A letter of Clausius to or from Krönig, Joule or Buijs-Ballot: none found (searches: Exa for "Clausius Krönig Briefwechsel", the Kalliope catalogue hit for Krönig lists only two letters of 1843 and 1845 to the Berlin Faculty).
+
+**Spelling of the Dutch name in the two prints.** Clausius 1858 (Ann. 105 p. 239): "Buijs-Ballot", letter-spaced (`ch20-path.md`, IMG). Clausius's reprint of 1867 (e-rara, p. 260, contents and section 1): "Buys-Ballot" (OCR). Buijs-Ballot's own print of 1858 (Ann. 103 p. 240): "Buijs-Ballot" (`ch20-path.md`, IMG).
+
+### A2. August Karl Krönig (first sheet in this book)
+
+Name forms: "Dr. A. Krönig" (head of the print, p. 315); "Kroenig, August Karl" (Caneva; catalogues); "Carl August Krönig" (Wikipedia).
+
+| date | act | source and page | type | label | note |
+|---|---|---|---|---|---|
+| 20 Sept. 1822 (Fri.) | born at Schildesche near Bielefeld; son of the pastor Gottlieb Kroenig | de.wikipedia "August Krönig" (extract) | R | SEC | the same page cites the Berlin death register (StA Berlin III, no. 541/1879); not opened. The usual statement "1822 to 1879" is supported (years also in Deutsche Biographie, GND 117579114, REC) |
+| 1839 to 1840 | three terms of oriental languages at Bonn, then physics, chemistry, mathematics at Berlin from 1840 | same | R | SEC | |
+| 5 Jul. 1843 and 18 Jan. 1845 | two letters of Kroenig to the Philosophical Faculty of the Friedrich-Wilhelms-Universität Berlin | Kalliope (Staatsbibliothek Berlin), Slg. Darmstaedter F1a 1856: Krönig, Bl. 4 to 7 | D (letters, not read) | REC | **the first dated documents of the person that I found**; contents not opened |
+| 1845 | doctorate at Berlin on chromic salts ("chromsaure Salze") | de.wikipedia | R | SEC | |
+| 1845 to 1851 | teacher at the Cöllnisches Realgymnasium; from 1851 at the Königliche Realschule beim Friedrich-Wilhelms-Gymnasium, Berlin | de.wikipedia | R | SEC | the usual statement "a teacher in Berlin" is supported by this one source |
+| 1851 | publishes at his own cost the *Journal für Physik und physikalische Chemie des Auslandes in vollständigen Übersichten*; one volume only | de.wikipedia | R | SEC | |
+| volume for 1852 (printed 1855) | title page of the *Fortschritte der Physik im Jahre 1852*: "Redigirt von Dr. A. Krönig" (OCR line 121 of `diefortschritte41gesegoog`); same words in the volumes for 1853 (printed 1856, `bub_gb_topBAAAAcAAJ`, line 35), 1854, 1855 (printed 1858) and 1856 (XII, printed 1859) | D (title pages) | OCR | **editor of the yearbook of the Berlin Physical Society**. Wikipedia says editor "from 1853"; the DSB and Ronge (S6a) say 1855. The earliest title page that I read says 1852 (printed 1855): the three do not agree. Not decided |
+| **Fri. 30 May 1856** | **reads "Grundzüge einer Theorie der Gase" before the Physical Society at Berlin** (the list of "Originaluntersuchungen" of the 12th year of the Society) | *Fortschritte der Physik im Jahre 1855*, XI, Berlin 1858, p. XIII (head "Nachrichten über die physikalische Gesellschaft"); `diefortschritte72gesegoog`, **leaf 18, IMG** | D | **IMG** | the date stands once for a group: "30. Mai. R. Hagen. Ueber allotrope Modificationen des Wasserstoffs. — Ueber Lactose." and then "Krönig. Grundzüge einer Theorie der Gase." with no date of its own. Test: all 22 session dates of this list that I checked fall on a Friday (`dates.py`), so the Society met on Fridays and 30 May 1856 was a Friday |
+| July 1856 | signs the paper "Berlin, im Juli 1856"; printed first as a pamphlet, "Berlin, Druck von A. W. Hayn", 8 pages, no title page | `ch20-forerunners.md` (p. 322, IMG); Caneva's bibliography ("Krönig 1856a ... 8 p. Dated July 1856"; SEC); the review in *Fortschritte* XII p. 352: "Berlin 1856. p. 1-8" (OCR); Clausius 1867 note: "Zuerst als besondere Schrift gedruckt in Berlin bei A. W. Hayn" (e-rara p. 230, OCR) | D | IMG / OCR / SEC | **the pamphlet is attested by four documents; no copy and no catalogue record found** (searches: Exa for the Hayn pamphlet; swisscollections not tried for it; archive.org advancedsearch for "Grundzüge einer Theorie der Gase": no item) |
+| Oct. 1856 | the same text in Poggendorff's Annalen 99, No. 10, pp. 315 to 322 | `ch20-forerunners.md` (IMG) | D | IMG | |
+| 20 Mar. 1857 (Fri.) | reads "Ueber Schemata für chemische Processe und eine leichte Berechnungsweise stöchiometrischer Aufgaben" at the Physical Society | Fortschritte XI, p. XIII (leaf 18) | D | IMG | his second reading in the list; 74 days after the date of Clausius's paper |
+| 1859 (printed) | the review of his paper in the yearbook that he edited (vol. XII, for 1856, pp. 352 to 354): "Hr. Krönig hat eine Hypothese über die Constitution der Gase ... aufgestellt, welche durch ihre Einfachheit sehr überrascht"; the reviewer (signed "Hm."; in the key of vols. VIII and XI "Hm." is Professor Dr. Helmholtz in Bonn) remarks that sound needs short paths | `diefortschritte36gesegoog`, OCR lines 20836 to 20940 | D | OCR | the key of vol. XII was not found by my search; the signature is read as in the other two keys: **inference**. See B1 |
+| 1861 or 1864 | retires from teaching for illness; Wikipedia: professor's title 1864, retired the same year; DSB and Ronge (S6a): 1861 | de.wikipedia (SEC); S6a recollection | R | SEC | conflict, not decided |
+| 5 Jun. 1879 (Thu.) | dies at Berlin | de.wikipedia | R | SEC | |
+
+**Other works.** Wikipedia: "various scientific and philosophical-theological writings"; no list of titles found (Poggendorff entry not found; ADB not found; the Berichte der Deutschen Chemischen Gesellschaft obituary not found: one search, no hit). Titles known from the documents above: the paper on schemata of 1857 (reading); "Ueber eine Probe für numerische Gleichungen" and "Neue Methode zur Vermeidung und Auffindung von Rechenfehlern" (listed under "Krönig" in the contents of the Fortschritte vol. for 1853, OCR lines 314 and 444; not the same as the gas paper).
+
+**Test of the idea that Krönig read an abstract of Waterston.** DSB (Brush) and Brush's chapter in the Italian encyclopedia (SEC) say that a Fortschritte abstract by Helmholtz "may have had some influence" on Krönig, citing Daub 1971. What I could read: the volume for 1852 (printed 1855) reviews Waterston only on the density of vapours (BA 1852; signed "Hm."); the volume for 1853 (printed 1856) reviews two Waterston papers (G-temperature and "On dynamical sequences in Kosmos"); the 1857 volume cites "Berl. Ber. 1850, 51" p. 592 for Joule's paper and the 1853 volume cites "Berl. Ber. 1850, 51. p. 593" for Waterston: **adjacent pages in the same earlier volume**. That volume (for 1850 and 1851) is not on archive.org by my search of 111 candidate items (`fortschritte.py`), so the abstract itself was not read. Verdict: not decided; the lead for the next reader is Fortschritte der Physik 1850 and 1851, pp. 592 to 593.
+
+### A3. John James Waterston
+
+The Waterston paper of 1845 and its print of 1892 are in `ch20-forerunners.md` (sections 7 and 5.3): written Mon. 1 Sept. 1845, received Thu. 11 Dec. 1845, read Thu. 5 Mar. 1846, printed 1892 (sheet footer 23 Mar. 1892), Rayleigh's introduction (IMG). Not repeated.
+
+| date | act | source and page | type | label | note |
+|---|---|---|---|---|---|
+| 1811 | born at Edinburgh; sixth of nine children; Edinburgh High School; pupil of Grainger and Miller, civil engineers; Edinburgh University (mathematics and physics under Leslie) | DSB "Waterston, John James" (Brush), encyclopedia.com extract; MacTutor | R | SEC | the usual "1811, Edinburgh" is supported by both extracts |
+| 1832 to 1835 | in London as a railway surveyor; associate of the Institution of Civil Engineers; then the Hydrographic Department of the Admiralty under Beaufort | DSB; MacTutor | R | SEC | |
+| 1839 | naval instructor to the East India Company's cadets at Bombay (Grant College); about 20 years there | DSB; MacTutor | R | SEC | usual statement supported |
+| 1843 | a book "Thoughts on the Mental Functions" with early kinetic results | Brush, *History of the Kinetic Theory of Gases* (Italian Encyclopedia chapter, English text on terpconnect.umd.edu) | H | SEC | "no evidence that any physical scientist read the book" (Brush's words); not opened further |
+| 1845 to 1846 | the manuscript: see `ch20-forerunners.md` | | D | IMG | referees named by the DSB extract: Baden Powell and Sir John William Lubbock; the DSB extract quotes Lubbock "The paper is nothing but nonsense, unfit even for reading before the Society" and Powell on the basic principle "very difficult to admit": **SEC only, the Royal Society's own record not found** |
+| 1851 | abstract printed in the British Association report (Athenaeum 1851, p. 776 per the DSB bibliography) and in the print of 1892, pp. 78 to 79 | `ch20-forerunners.md` (IMG, pp. 78, 79) | D | IMG | the volume of the Fortschritte that would review it (for 1850 and 1851) was not found |
+| 1852 | member of the Royal Astronomical Society (until 1878: two papers rejected, then resigned) | DSB extract | R | SEC | |
+| 1853 | BA paper "On dynamical sequences in Kosmos" (Athenaeum 1853 p. 1099); reviewed in *Fortschritte* IX (for 1853), signed "Hm." (OCR; read "Um.") | `bub_gb_topBAAAAcAAJ`, OCR lines 30970 to 31018 | D | OCR | **a document of the time that treats heat as motion and falling matter: names Mayer** |
+| Nov. 1855 | the experiment "in Bombay, in November 1855" on the limit of photographic power of the sun's light | MNRAS 17 no. 7, pp. 205 to 206 (`paper-doi-10_1093_mnras_17_7_205`, OCR): "The following is an account of an experiment I made in Bombay, in November 1855" | D | OCR | exposure "about one twenty-thousandth of a second" |
+| Fri. 8 May 1857 | date of the number (Crossref record of the item): "An Account of an Experiment on the Sun's Actinic Power, made by J. J. Waterston, Esq" | the item's metadata (`licenseurl` = Public Domain Mark; the description says "public domain in USA") | D | REC | title read as required; the item is **not an image source** (test d: its own text says "in USA") |
+| 1857 | returns to Scotland (resigns the post at Bombay) | DSB; MacTutor | R | SEC | usual statement supported |
+| Aug. to Sept. 1857 | Phil. Mag. (4) 14, pp. 279 to 288: "On the deviation from the primary laws of elastic fluids indicated by the experiments of Regnault and of Thomson and Joule"; the Fortschritte reviewer ("Im." = Hm.) writes: "Hätte Hr. Waterston die Abhandlung von Joule und Thomson ganz durchgelesen, so würde er gefunden haben ..." | Fortschritte XIII (for 1857, printed 1859), `bub_gb_uHoEAAAAYAAJ`, OCR lines 19860 to 19877 | D | OCR | **Waterston names Joule (with Thomson) in print in the same volume as Clausius's English print (Phil. Mag. 14)**; it does not name the gas paper |
+| 1858 | Phil. Mag. supplement to vol. 16: a paper on sound that names Herapath, Krönig and Clausius and says that his manuscript lies in the Royal Society's archive | `ch20-forerunners.md` (F-23; OCR, text only) | D | OCR | by reference |
+| 1878 | the Royal Astronomical Society rejects two papers; he resigns | DSB extract | R | SEC | |
+| 18 Jun. 1883 (Mon.) | dies near Edinburgh | DSB; MacTutor; Wikipedia | R | SEC | **conflict**: MacTutor: he walked along the waterfront, was never seen again and "his body, however, was never recovered"; Wikipedia: "drowned in a nearby canal". Not decided |
+| 1891 and 1892 | Rayleigh finds the manuscript through the sentence of 1858; printed 1892 | DSB; MacTutor; `ch20-forerunners.md` | R / D | SEC / IMG | |
+
+**Obituary.** The Monthly Notices of the Royal Astronomical Society, Feb. 1884 (vol. 44): the RAS obituary database page was listed by the search but not opened; the HathiTrust record shows vol. 44 as full view (not opened). Not read. The Dictionary of National Biography entry was not found by the search. "No more found" for the obituary.
+
+### A4. John Herapath
+
+The paper of 1821, the preface of 1847 and Joule's and Rankine's sentences on him are in `ch20-forerunners.md` (section 6). Not repeated.
+
+| date | act | source and page | type | label | note |
+|---|---|---|---|---|---|
+| Sun. 30 May 1790 | born at Bristol (the DSB extract says "Bristol"; the usual statement "near Bristol" is not what the extract says) | DSB "Herapath, John", encyclopedia.com; Wikipedia | R | SEC | |
+| 1816 | a preliminary notice in the Annals of Philosophy | DSB extract | R | SEC | |
+| 23 May 1820 | the memoir is dated (printed head of the paper of 1821) | `ch20-forerunners.md` (IMG, p. 273) | D | IMG | |
+| Wed. 24 May 1820 | the memoir "A Mathematical Inquiry into the Causes, Laws and Principal Phenomena of Heat, Gases, Gravitation, etc." is submitted to Davies Gilbert for the Philosophical Transactions | Brush, Notes and Records of the Royal Society 18 (1963) p. 161, abstract | H | SEC | one day later than the head of the print: not decided which date is the act |
+| Thu. 30 Nov. 1820 | Davy becomes President of the Royal Society; per Brush he "wrote several letters to Herapath concerning" the paper, and was "primarily responsible for the fate of the article" | same | H | SEC | **the usual story "Davy would not print it" is supported in outline by this extract; the letters are not read; the Royal Society's own record is not found**; chapter 8 holds Davy |
+| 1821 | withdraws it and prints it in the Annals of Philosophy, new series vol. 1, pp. 273 to 293, 340 to 351, 401 to 416 | `ch20-forerunners.md` (IMG) | D | IMG | the memoir was withdrawn after "upwards of nine months" (same report) |
+| 1826 | attacks Davy in The Times | DSB extract | R | SEC | |
+| 1835 to 1836 | editor of a railway magazine | DSB extract (no year in the extract) | R | SEC | **the year 1835 of the usual statement is not tested** |
+| 1847 | the two-volume *Mathematical Physics* (`mathematicalphys02herauoft`) | `ch20-forerunners.md` | D | IMG | |
+| 1860 | after Maxwell's first paper is reported in a British magazine, Herapath publishes a letter that calls attention to his own earlier work | Brush, Italian Encyclopedia chapter | H | SEC | the letter not opened |
+| Mon. 24 Feb. 1868 | dies at Lewisham | DSB extract | R | SEC | |
+
+No document was found of a meeting or a letter between Joule and Herapath (one search: Brush says Joule was "the only scientist known to have read Herapath's *Mathematical Physics* during the first few years", SEC); Joule's Scientific Papers vol. 1 names Herapath three times and no letter (`joulegrep.py`).
+
+### A5. Christophorus Henricus Diedericus Buijs Ballot
+
+**Spellings** (copy): his own print of 1858 and Clausius's reply of 1858: "Buijs-Ballot" (`ch20-path.md`, IMG); the Bonn report of 1857: "Buys-Ballot" (OCR); KNAW and KNMI: "Buys Ballot"; Clausius's reprint of 1867: "Buys-Ballot" (OCR).
+
+| date | act | source and page | type | label | note |
+|---|---|---|---|---|---|
+| Fri. 10 Oct. 1817 | born at Kloetinge, Zeeland; son of a Dutch Reformed minister | KNAW biography (dwc.knaw.nl, Berkel biographies p. 429); KNMI page | R | SEC | usual statement supported |
+| 1844 | doctorate at Utrecht (dissertation *De Synaphia et Prosaphia*); 1845 lecturer in mineralogy and geology; 1846 theoretical chemistry | KNAW biography | R | SEC | |
+| 1847 | professor extraordinarius of mathematics at Utrecht; **ordinarius 1857**; experimental physics from 1867 | same | R | SEC | usual statement "professor from 1847" holds for the extraordinary chair |
+| 1849 | *Schets eener physiologie van het onbewerktuigde rijk der natuur* (a theory of matter with attracting atoms and repelling ether); the KNAW text says it "was met with little interest" | same; cited by himself at Bonn (OCR line 10467) | D / R | SEC / OCR | |
+| 1 Dec. 1848 and 1854 | regular meteorological observations at Sonnenborgh with Krecke (1 Dec. 1848); founds the KNMI in 1854; member of the KNAW, Afd. Natuurkunde, 6 Apr. 1855 | KNAW biography; dwc.knaw.nl record | R | SEC | usual statement "founder 1854" supported |
+| Sept. 1857 | listed at the Bonn meeting: "Buys-Ballot, Dr., Direktor d. Kgl. Niederl. Meteorol. Instituts in Utrecht. Physik u. Meteorologie." | Amtlicher Bericht 33, OCR line 1383 | D | OCR | a place, not a tie; day president of the Thursday session (24 Sept. 1857, OCR line 11220) |
+| **Tue. 22 Sept. 1857** | **lectures at Bonn "über das Wesen der Electricität und Wärme"**, third session, p. 164 of the report; says the atoms move in gases "nicht aber geradlinig, wie ich wider Clausius und Krönig behaupten muss" and that Clausius "auf meine Briefe sehr verbindlich geantwortet hat"; p. 165 names Clausius's paper "Pogg. S. 355" as agreeing with his own work of 1849 | Amtlicher Bericht 33 (Bonn), OCR lines 10399 to 10433 and 10472 | D | OCR | **new: the objection is first spoken 132 to 159 days before the Annalen number of Feb. 1858 (22 Sept. 1857 to 1 or 28 Feb. 1858; the day of the number is not printed) and 260 days after the date of Clausius's paper; plural "Briefe"**. The year of printing of the report was not read |
+| Feb. 1858 | the paper in Poggendorff's Annalen 103, pp. 240 to 259 (objection pp. 250 to 251); p. 240: Clausius answered his letter | `ch20-path.md` (IMG) | D | IMG | singular "Brief" there |
+| Fri. 17 / Sat. 18 Sept. 1858 | Karlsruhe meeting: Buijs-Ballot **not found** in the lists (OCR) | `congress.py` (PASS) | D | OCR | no meeting at Karlsruhe found |
+| 1888 and 3 Feb. 1890 (Mon.) | retires from the chair in 1888; dies at Utrecht, director of the KNMI to his death | KNAW biography; KNMI page | R | SEC | usual statement supported |
+
+**Dictionary of Scientific Biography** (`dictionaryofscie0002hans`): the item exists; the metadata has `access-restricted-item: true`, collections `internetarchivebooks`, `universityofarizonalib`, `printdisabled`, `inlibrary`; no `licenseurl`, no `rights`. It is a lending item: **not opened, not quoted**. **Obituary** (Nature 1890; the Dutch biographical dictionary NNBW): not read; the KNAW biography extract was used.
+
+### A6. Joule, 1848 to 1857: only what bears on this chapter
+
+Reading of Tue. 3 Oct. 1848 at Manchester, the print in the Memoirs vol. 9 (title page 1851), and the reprint in Phil. Mag. (4) 14, p. 211 with the letter "Oakfield, Moss Side, Manchester, August 22, 1857" (Sat.): all in `ch20-forerunners.md` (section 5), IMG for the first, OCR for the reprint. Joule's letter answers Clausius's wish and is a use of the paper; it is addressed to the editors, not to Clausius.
+
+**Grep of the Scientific Papers vol. 1** (`scientificpapers01joul`, OCR; `joulegrep.py`, PASS): "Clausius" 3 hits (printed pp. 337, 350 and 471; none is on the gas paper); "Krönig" or "Kroenig" 0 hits; "Waterston" 0 hits; "Herapath" 3 hits (contents line 505, the abstract about p. 289, p. 294). Pages come from the running heads (OCR). **Joule does not name Krönig or Waterston in the volume.**
+
+**New document on the same acts: the Fortschritte der Physik, volume XIII (for 1857, Berlin 1859), pp. 282 to 286** (`bub_gb_uHoEAAAAYAAJ`, OCR lines 19562 to 19700): reviews Clausius's paper together with Joule's reprint; says "Die im Berl. Ber. 1856 (p. 352) besprochenen 'Grundzüge einer Theorie der Gase' von Krönig veranlassen Hrn. Clausius ... zu veröffentlichen"; says Joule's paper had been noticed already in the annual report "Berl. Ber. 1850, 51. p. 592"; says that Joule took the fundamental idea from Herapath's hypothesis ("den Grundgedanken der Hypothese von Herapath entnommen"), and that the priority of Herapath and Joule takes nothing from the German physicists "welche die Hypothese selbstständig von neuem aufgestellt und weiter ausgebildet haben". Judgement in print by a yearbook that Krönig edited; the reviewer's signature was not read on this page.
+
+## D. Public-domain image candidates (lives report, part D)
+
+Tests per candidate: (a) licence field; (b) not `jstor-*`; (c) not Gallica or BnF; (d) not PD-US-only; (e) no CC label. No image is kept; sizes are in pixels. The full table with URLs and test results is `ROOT/code/ch20/step6-checks/lives/images.csv` (made by `images.py`, PASS).
+
+### D0. What the manifests hold (by reference; nothing searched again)
+
+| person or object | held in | files |
+|---|---|---|
+| Bernoulli | `ch03/img/MANIFEST.md` sections F, H, I | portraits `bernoulli-huber-portrait.jpg` (1920 x 2446), `bernoulli-eth-portrait.jpg` (1920 x 2325), `bernoulli-rijksmuseum-1744.jpg` (1920 x 2967), `bernoulli-grooth-1790.jpg` (351 x 432), `bernoulli-haid-print.jpg` (613 x 1000); `bernoulli-hydrodynamica-1738-title-leaf.jpg` (1010 x 1250); `bernoulli-1738-sectio-x-p200.jpg` (1611 x 2000); `bernoulli-1738-tab-fig56.jpg` (1592 x 2000, the fold-out plate with Fig. 56, the vessel with a piston and the particles) |
+| Clausius | `ch17/img/MANIFEST.md`; `ch19/img/MANIFEST.md` rows 23 and 24 | ETH-Bibliothek portrait about 1865 (Commons `ETH-BIB-Clausius ... Portr_08873.png`); the Schafgans portrait (Commons `Rudolf_Clausius_01.jpg`); Popular Science Monthly 1888; the first page of the paper of 1850 (Annalen 79 p. 368) |
+| Joule | `ch15/img/MANIFEST.md` rows 20 to 24; `ch17/img/MANIFEST.md` | PSM 1874 engraving; Brothers c. 1875; Collier 1882 (caveat in that manifest); ETH c. 1870 engraving; NLW c. 1875 |
+| Zürich Polytechnic | `ch19/img/MANIFEST.md` | **none**: a grep for "Polytechni", "Zürich", "Zurich" and "Semper" finds only Clausius portrait rows |
+
+### D1. Portraits (new searches: Commons search with 4 s between calls, then `commons.py info`)
+
+| person | file (Commons) | licence | date of object | maker | size | verdict |
+|---|---|---|---|---|---|---|
+| **Krönig** | none found. Commons searches: "August Krönig", "Krönig physicist portrait": the hits are a photograph of a grave (CC BY-SA 4.0, and the file title does not say that the grave is of this man), pictures of Ralph Kronig (another man) and scans of the Fortschritte volumes. Deutsche Biographie shows no image. | | | | | **no portrait found** |
+| **Waterston** | `File:Waterston.jpg` (https://commons.wikimedia.org/wiki/File:Waterston.jpg), "Retrat de John James Waterston (1811-1883)"; source Curious Edinburgh (2016) | the file page carries **both** `{{cc-by-4.0}}` and `{{PD-old}}`; credit line "Under Creative Commons Attribution 4.0 International License" | "before 1883" | unknown | 240 x 240 | **excluded by test (e)**: a CC label is on the page |
+| **Herapath** | `File:John herapath.jpg` (https://commons.wikimedia.org/wiki/File:John_herapath.jpg), "Portrait of John Herapath. Destroyed in 1951." | `{{PD-old-70}}` | 1815 (Commons field) | unknown | 294 x 357 | **candidate**; tests a to e pass; the only source named is a Substack page, so provenance of the picture is weak; category John Herapath |
+| **Buijs-Ballot** | `File:Christophorus Henricus Diedericus Buys-Ballot.jpg` | `{{PD-old-100-1923}}` | "prior to 1 January 1923" | none named; source: Museum Boerhaave press-photo page (archived 2003) | 1024 x 1342 | **candidate** (tests pass); date vague |
+| Buijs-Ballot | `File:Buys-Ballot 1857.png` ("omstreeks 1857") | `{{PD-old}}` in the permission field | 1857, reproduced from a book of 1953 (dbnl.org) | unknown | 320 x 394 | **candidate**, small and from a reproduction; the only portrait that Commons dates to the 1850s |
+| Buijs-Ballot | `File:Christophorus Buys Ballot.jpg` | CC BY-SA 4.0 | 2022 | Idisto | 1676 x 1983 | **excluded** (e) |
+| Buijs-Ballot | Rijksmuseum `RP-P-1906-940` (1887), `RP-F-F03662` (1860 to 1880), `RP-F-2001-7-1347C-8` (c. 1893 to 1898) | CC0 | | Rijksmuseum | 3832 x 5846; 3928 x 6666; 5502 x 4186 | **excluded** (e): CC0 |
+| Buijs-Ballot | `File:Christophorus Henricus Didericus Buys Ballot - G.L. Mulder - btv1b84502538 (1 of 4).jpg` (1883) | Commons "Public domain" | 1883 | G. L. Mulder | 1544 x 2518 | **excluded** (c): the id `btv1b...` is a Gallica ark |
+| Clausius, Joule, Bernoulli | see D0 | | | | | by reference |
+
+Searches made: `commons.py search` for "August Krönig", "Krönig physicist portrait", "John James Waterston", "Waterston physicist 1811", "John Herapath", "Herapath mathematician", "Buys Ballot", "Christophorus Buys Ballot portrait" (all 8 returned; PASS). Portraits of the 1850s to 1880s: Buijs-Ballot "about 1857" (small), the rest undated or later.
+
+### D2. Heads and title pages (opened once for the listing; size from the item's scandata unless noted)
+
+| what | item and leaf | page rule | licence field | tests b, c, d, e | size |
+|---|---|---|---|---|---|
+| Clausius 1857, Annalen 100 p. 353 | `sim_annalen-der-physik_1857_100_3`, leaf 0 | page = leaf + 353 (scandata: leaf 0 type "Title", leaf 1 = p. 354) | none | pass | 1914 x 3012 |
+| Clausius 1858, Annalen 105 p. 239 | `sim_annalen-der-physik_1858_105_10`, leaf 78 | scandata pageNumber 239 | none | pass | 1829 x 2888 |
+| Krönig 1856, Annalen 99 p. 315 | `sim_annalen-der-physik_1856_99_10`, leaf 138 | scandata pageNumber 315 | none | pass | 1869 x 2929 |
+| Buijs-Ballot 1858, Annalen 103 p. 240 | `sim_annalen-der-physik_1858_103_2`, leaf 63 | scandata pageNumber 240 | none | pass | 1869 x 2976 |
+| Joule 1848, Memoirs of the Manchester Society vol. 9 p. 107 | `memoirsofliterar09lite`, leaf 121 | `ch20-forerunners.md` (IMG) | none (contributor: Natural History Museum Library, London) | pass | 1878 x 3242 (no scandata: size of the JPEG the service returned) |
+| Herapath 1821, Annals of Philosophy n.s. 1, p. 273 | `annalsofphilosop01lond`, leaf 297 | leaf = page + 24 | none | pass | 1127 x 1989 (no scandata: as above) |
+| Waterston 1892, Phil. Trans. 183 A, p. 1 | `philosophicaltra183roya`, leaf 29 | scandata pageNumber 1 | none | pass | 3744 x 5616 |
+| Waterston, volume title page of Phil. Trans. 183 | same item | read in `ch20-forerunners.md` (IMG) | none | pass | **leaf not recorded here: not reached** |
+| Bernoulli, title page | `ch03/img/bernoulli-hydrodynamica-1738-title-leaf.jpg` | by reference | | | 1010 x 1250 |
+
+All seven archive items carry no `licenseurl` and no `rights` (read from `https://archive.org/metadata/ID`); the contributor of none is Gallica or BnF; none is `jstor-*`. The `sim_*` items are scans of serials without a rights field: public domain by age (the authors died in 1888, 1879, 1890 and before 1900). For the Google-origin and BHL-origin items the usage note is a request, not a licence.
+
+### D3. Figures and plates
+
+| paper | result | label |
+|---|---|---|
+| Bernoulli, Sectio X | `bernoulli-1738-tab-fig56.jpg` (1592 x 2000), by reference to `ch03/img/MANIFEST.md`; Fig. 57 is illegible on the scan (`ch20-forerunners.md`) | by reference |
+| **Waterston 1892** | **two figures and two plates, new.** The volume contents list "Plates 1 and 2. — Mr. J. J. Waterston on the Physics of Media that are Composed of Free and Perfectly Elastic Molecules in a State of Motion" (OCR line 1684). The text has "Fig. 3." (Note B, Vapours, p. 43) and "Fig. 4." and cites "the accompanying large chart of vapours (Plate 1)" and "the accompanying chart (Plate 2)". The scandata of the item lists two foldouts after p. 79: leaf 109 and leaf 111 (5616 x 3744 each). **Leaf 109 read on the image: "Waterston. Phil. Trans. 1892. A. Plate 1." with the title "CHART OF VAPOURS" and an October date of the 1840s, printer "West, Newman lith."**; a chart of the vapour pressures of ether, alcohol, steam, mercury and others against absolute temperature, not a picture of molecules. Leaf 111: Plate 2 by the contents; not viewed. This corrects the guess "probably none" of the task. | IMG (leaf 109); OCR (the rest) |
+| Herapath 1821 | OCR of the three parts (lines 18010 to 19250, 22121 to 22800, 26015 to 26980 of `annalsofphilosop01lond`): no "Fig." and no "Plate" (the word "figure" occurs only in the sense of shape: "The figure of the vessel, in which a gas is contained, has no influence ..."); the leaves read in `ch20-forerunners.md` show no diagram. **No figure found.** | OCR; IMG for 7 pages |
+| Clausius 1857 | OCR lines 3 to 1600 of `sim_annalen-der-physik_1857_100_3`: no "Fig." or "Taf."; the first figure words ("Fig. 1 Taf. IV", a photometer) are at line 1608 in the next paper. **No figure.** | OCR; IMG in `ch20-motion.md` |
+| Clausius 1858 | OCR window 5427 to 6927 of `sim_annalen-der-physik_1858_105_10`: no figure word. **No figure.** | OCR; IMG in `ch20-path.md` |
+| Krönig 1856 | OCR window of 600 lines from the title: one hit "Tafel" in the next paper. **No figure.** | OCR |
+| Buijs-Ballot 1858 | OCR window 4359 to 5859 of `sim_annalen-der-physik_1858_103_2`: no figure word (the "Fig. 1 und 2, Taf. III" at line 3044 belongs to an electrometer paper). **No figure found.** | OCR |
+
+Script: `figures.py` (PASS) for the Waterston, Clausius 1857, Krönig windows; the other windows were checked by a scratch script with the same pattern.
+
+### D4. Places and objects, D5. Instruments (optional)
+
+**Not reached.** Reason: the required items took the time. Not searched: Utrecht observatory (Sonnenborgh), Somerset House 1845 to 1846, the Manchester Literary and Philosophical Society building, a plate of Buijs-Ballot's apparatus. Joule's apparatus: by reference to `ch15/img/MANIFEST.md` (the Science Museum file is CC BY-SA and rejected there).
+
+### D6. Excluded, with the reason
+
+| item | reason |
+|---|---|
+| `File:Waterston.jpg` | test (e): CC BY 4.0 label on the file page |
+| `File:Christophorus Buys Ballot.jpg` | test (e): CC BY-SA 4.0 |
+| three Rijksmuseum portraits of Buijs-Ballot | test (e): CC0 |
+| Mulder portrait of Buijs-Ballot (1883) | test (c): Gallica (`btv1b84502538`) |
+| `File:Grabstätte Prof. Dr. August Krönig und Familie.jpg` | test (e): CC BY-SA 4.0; also not a portrait |
+| `paper-doi-10_1093_mnras_17_7_205` | test (d): the item's own text says "public domain in USA" |
+| `amtlicherbericht33gese` (Bonn and Karlsruhe reports) | test (e): CC BY-NC 3.0 (BHL): text only |
+| Phil. Mag. volumes 12, 14 and 16 | test (e): CC BY-NC (BHL): text only |
+| `diefortschritte*` Google items and `bub_gb_*` | rights: the Public Domain Mark on `bub_gb_topBAAAAcAAJ`, `bub_gb_uHoEAAAAYAAJ`, `bub_gb_gssoZbv8rwUC`; the `diefortschritte*` items have no licence field; **not used as image sources here** (text only; the leaf 18 and leaf 20 of `diefortschritte72gesegoog` were read for the content, and could be candidates: no licence field, Google scan, Berlin 1858) |
+
