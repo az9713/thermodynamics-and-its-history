@@ -61,3 +61,20 @@ FIX AT ASSEMBLY:
 6. Confirm 24 Apr 1865 (cited for 18.10) and 27 Jan 1862 (for 18.9).
 7. Extra numbers: ep188 (18.426)-(18.429); ep187 (18.373)-(18.392).
 
+## W2 ep187 + ep188 (sonnet, 2026-12-13)
+
+ep187.md, ep187_clausius.py PASS 1429; ep188.md, ep188_letters.py PASS 35. Working-word grep: none. Every note has a body mark. No BOM, LF.
+
+Not found: day of reading or issue for Clausius 1854; text of Clausius 1850 that Thomson's 1851 words refer to; Regnault pages cited by Clausius p. 505; Clapeyron's own equation; German of Helmholtz's letter of 6 Aug 1855; text of patent No. 2547.
+
+Doubts: Clausius's (14) follows from (13a) only if Clapeyron's equation is Q_v = C dp/dt (inferred, not on the page); Thomson's "two years later" vs 1110 days (17 Apr 1851 to 1 May 1854), unresolved; Phil. Mag. 1856 "approximatively" vs Trans. RSE 21 p. 124 "approximately"; Annalen 93 pp. 483, 485, 490 OCR only; ep187 secs. 6 and 8 (N >= 0, Layer 2 proofs) are the book's derivations, labelled; patent title and page (Thompson vol. 2 p. 1275) not re-read; Reynolds, 1864 reprint, Thompson p. 349 OCR only.
+
+FIX AT ASSEMBLY:
+1. Frame "pp. 462 to 463" for Clausius's reply should be p. 463; also chapter-head note 180-1.
+2. Joule's note is pp. 385-386, not p. 385.
+3. Frame "first tie" must read "exchange".
+4. Phil. Mag. 11 is CC BY-NC: text only.
+5. Prints spell sharp s as "fs"; kept in quotations.
+6. Confirm 24 Apr 1865 (cited for 18.10) and 27 Jan 1862 (for 18.9).
+7. Extra numbers: ep188 (18.426)-(18.429); ep187 (18.373)-(18.392).
+
