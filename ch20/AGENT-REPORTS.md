@@ -12,3 +12,15 @@ Frame and plan errors: chapter 19 never names Herapath (CH20-PLAN line 185, CH20
 
 FIX AT ASSEMBLY: forward references to 20.3, 20.4, 20.6, 20.7, 20.9 and which section reads the English print; the join to 20.3; letter-suffixed line numbers.
 
+## W2 ep203 + ep204 (sonnet, 2026-12-14)
+
+ep203.md (203 lines, 20 notes), ep203_waterston.py PASS 101; ep204.md (142 lines, 18 notes), ep204_joule.py PASS 95. Working-word check clean except the quoted Rayleigh word "step" (ep203 line 95, inside a quotation).
+
+Not found: the Society's minutes and referees' reports; the 1848 BA Report (abstract read in the 1884 reprint); Fortschritte 1850, 1851; page images of Phil. Mag. 14 (those quotes OCR only); Waterston pp. 55, 25 (OCR only); the text of Joule's letter of Sept 1845.
+
+Doubts (flagged, not decided): Joule's speed at 61 F printed 6230.93 vs 6230.99; abstract quotient printed 1.5157 vs 1.5057; memoir row "Carbonic oxide" carries carbonic-acid numbers; Waterston factor 3 vs 6 and his zero (-448, -461, 491).
+
+Frame errors: "written 1 Sept 1845" is only the end of the introduction (other dates 15 and 24 Dec 1845, "Received February 19, 1846"); (20.125) says no reason printed, pp. 28-29 give one; (20.127) lists too few zero values, p. 15 has three misprints; 14.714 lb only in the abstract; memoir notes dated May and June 1851; Clausius's 485 m/s belongs to 20.6, not 20.1 (corrected in ep203); (20.193): the memoir says "I have myself endeavoured", and the ch15 text has no "centrifugal"; "1844 m/s on p. 377" taken from the frame, not re-read; (20.195) Berlin Society report on Hirn (10 July 1857) not read.
+
+FIX AT ASSEMBLY: references to 20.5, 20.6, 20.9; letter-suffixed numbers (20.121a, 20.190a, 20.197a and others); "root mean square" is marked [modern] in (20.197): keep with the label or remove.
+
