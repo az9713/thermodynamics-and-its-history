@@ -56,3 +56,17 @@ Frame errors: 19.7 memoir is on the mechanical equivalent of heat, not the steam
 
 FIX AT ASSEMBLY: none.
 
+## W2 ep199 + ep1910 (sonnet, 2026-12-13)
+
+ep199.md, ep199_manual.py PASS 48; ep1910.md, ep1910_engines.py PASS 70. UTF-8, no BOM, no CR; every note defined, used and typed; working-word scan clean.
+
+Not read: Manual pp. 231, 396, 400-403, art. 272, art. 278; Zeuner's first printing; title pages of Hirn 1862 and 1865; Hirn 1865 pp. 45-47; Clausius's reprint of 1864. No print compares Clausius's engine work with a measured engine; the Manual prints no number for the cycle of art. 265.
+
+Doubts: Thetis top-end mean pressure recomputed 21.46 vs printed 21.6 (rounding not found); printed p2 - p3 = 2.30 lb/sq in at both ends vs 2.37 and 2.27 recomputed; author of Hirn 1862 pp. 50 and 226 (Zeuner or Hirn) not printed on the pages read; "144 to 100" of Hirn p. 226 read as Centigrade from a page not read (Manual constants then give 44.81 cal vs his 44.92).
+
+Frame errors: preface prints "DU TREMBLEY", not "du Tremblay"; frame 0.1153 for ln(673.2/600) is 0.1151; frame 0.1151 for the approximation is 0.1150; art. 287 does not use the approximation; dH = tau dphi is on p. 310, not p. 309; Randolph, Elder & Co. made the Admiral's engines, Napier built the ship; several inputs marked TEST are printed; Hirn p. 50 speaks of Zeuner in the third person (not "Zeuner's text in French").
+
+FIX AT ASSEMBLY:
+1. Note 198-6 prints "decision D20"; ep198 text prints "(D20)" and "(D9)": remove.
+2. Note 194-6 gives the place of 424 and 432 as type H; Hirn 1865 p. 56 was read on the image, so type D.
+
