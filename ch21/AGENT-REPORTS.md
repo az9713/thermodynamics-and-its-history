@@ -24,3 +24,15 @@ Doubts: six printed numbers disagree with the weight and heat beside them: HgCl,
 
 FIX AT ASSEMBLY: renumber notes if ep212 note texts disagree with the page images; the relations table in 21.3 points to 21.4 for Gerhardt and Regnault.
 
+## W2 ep215 + ep216 (sonnet, 2026-12-14)
+
+ep215.md (about 11,400 words, (21.241)-(21.261), notes 215-1 to 215-9), ep215_regnault.py PASS 187; ep216.md (about 10,600 words, (21.301)-(21.325), notes 216-1 to 216-13; (21.326)-(21.360) free), ep216_kekule.py PASS 36,393 (most: the count 2n+2 on every labelled tree of 2 to 7 atoms).
+
+Not found: Regnault's Annales memoirs not opened; the 1840 notice has no table of 32 simple bodies in the pages read; 13 Apr 1840 from a search snippet; Kekule 1857: 16 of 22 pages, 1858: 24 of 31 pages not read on an image; OCR misses names the images show (Williamson p. 130, Laurent p. 143), so a zero hit for Couper or Cannizzaro is no proof of absence; issue day of Annalen 104 Heft 2; Annalen 110 editors' note OCR only.
+
+Doubts (both readings kept): Kekule's reply (CR 47 p. 379) blotted first subscript digit, 4 or 1, read 4; Lehrbuch p. 163 "Wasserstoffatomen" where the sense needs "Kohlenstoffatomen"; reply gives "novembre 1857", date line 15 Aug 1857; p. 378 inferred in the seance of 30 Aug 1858 (pp. 362-377 not read).
+
+Frame errors: 1840 prize text in the seance of 13 July 1840 (not 6 July); tome 13 is the seance of Tue 28 Dec 1841; NaCl and NaI are in the second notice's table; the notice prints three product errors (copper protochloride, magnesium chloride, silver bromide); OCR digit errors (51,9; 115 a 110,5; "38 a 4,"; 657,84) and lost exponents; "table scrambled" stale; first notice doubles carbon (CO2, CO3, CO4); the Wurtz sentence (p. 136) and editors' note (p. 143) are in the 1858 paper; the editors' note is about the vapour view, not carbon; Laurent named on p. 143 of 1858; 1857 paper prints "O = 16; C = 12" on p. 132, second "vieratomig" on p. 145; Lehrbuch table is the letter's scale only for some elements (P 31 vs 32; Ca, Ba, Zn half of the letter's).
+
+FIX AT ASSEMBLY: ep215 refers to (21.14), (12.190), (12.195); ep216 refers to (21.125), (21.126), the table of 21.4, (21.2).
+
