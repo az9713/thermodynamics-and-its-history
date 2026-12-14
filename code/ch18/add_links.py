@@ -5,7 +5,11 @@ is the leaf number read from the item's page-number file (ID_page_numbers.json, 
 rules of the notes (Edinburgh 20: page + 42; Edinburgh 21: +24; Annalen 93 No. 12: page - 481; Phil. Mag. 5, 30, 31: +14).
 Three page images of Thompson (vol. 1 p. 349, vol. 2 p. 1275) and Clausius, Abhandlung IV (p. 127 = leaf 152) were opened
 to check the leaf. Where the file has no number for a page (Thompson vol. 1 pp. 232 and 308), the link goes to the item.
-Usage: python code/ch18/add_links.py   (idempotent: a citation already inside [...](...) is skipped)
+Correction of 14 Dec 2026: the link of a page is /page/nN, where N is the VIEWER index, not the leaf. In some items the two
+differ by 1 to about 7, so the first form (N = leaf) opened a wrong page. TABLE maps (item, leaf) to N; code/ch18/check_links.py
+--table makes it (N = the index whose page image is the same file as the image of the leaf) and the plain run asserts it.
+Usage: python code/ch18/add_links.py   (idempotent: a link that has the right target is skipped; one with another target is
+corrected; a citation not yet linked is linked)
 Each rule: (note id, exact text of the note to link, archive identifier, leaf or None).
 """
 import re, pathlib
@@ -101,6 +105,56 @@ RULES = [
  ("1810-9", "*Sketch of Thermodynamics* (Edinburgh 1868), pp. 29, 100 and 102", TAIT, 41),
 ]
 
+# (item, leaf) -> viewer index N (None: the leaf is not shown in the viewer; the link goes to the item). Made by check_links.py --table.
+TABLE = {
+    ('abhandlungenber00claugoog', 152): 151,
+    ('kleinereschrifte00mayeuoft', 391): 390,
+    ('kleinereschrifte00mayeuoft', 393): 392,
+    ('lifeofwillthom01thomrich', 255): 252,
+    ('lifeofwillthom01thomrich', 266): None,
+    ('lifeofwillthom01thomrich', 349): 342,
+    ('lifeofwillthom01thomrich', 389): 382,
+    ('lifeofwillthom02thomrich', 727): 720,
+    ('londonedinburg4301865lond', 258): 257,
+    ('londonedinburg4301865lond', 421): 420,
+    ('londonedinburgh431186lond', 42): 41,
+    ('londonedinburghd05lond', 20): 19,
+    ('londonedinburghd05lond', 120): 119,
+    ('londonedinburghd12lond', 399): 398,
+    ('londonedinburghd12lond', 477): 476,
+    ('londonedinburghp04maga', 326): 317,
+    ('londonedinburghp04maga', 330): 319,
+    ('londonedinburghp04maga', 507): 494,
+    ('londonedinburghp11maga', 408): 401,
+    ('londonedinburghp11maga', 469): 460,
+    ('per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-socie_1851-1852_3_42', 17): 17,
+    ('per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-socie_1851-1852_3_42', 66): 66,
+    ('per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-socie_1851-1852_3_42', 68): 68,
+    ('per_proceedings-of-the-royal-society-of-edinburgh_proceedings-of-the-royal-socie_1861-1862_4_58', 71): 71,
+    ('philosophicaltra1431roya', 375): 374,
+    ('philosophicaltra1441roya', 135): 134,
+    ('philosophicaltra1441roya', 351): 348,
+    ('philosophicaltra1501roya', 371): 370,
+    ('philosophicaltra1521roya', 655): 652,
+    ('sim_annalen-der-physik_1853_89_8', 75): 75,
+    ('sim_annalen-der-physik_1854_91_2', 82): 82,
+    ('sim_annalen-der-physik_1854_93_12', 0): 0,
+    ('sim_annalen-der-physik_1862_116_5', 84): 84,
+    ('sim_annalen-der-physik_1863_120_11', 89): 89,
+    ('sim_annalen-der-physik_1865_125_7', 0): 0,
+    ('sketchofthermody00taitrich', 41): 40,
+    ('transactionsofro16roy', 602): 601,
+    ('transactionsofro20royal', 511): 510,
+    ('transactionsofro20royal', 595): 594,
+    ('transactionsofro20royal', 607): 606,
+    ('transactionsofro21royal', 147): 146,
+    ('transactionsofro23royal', 197): 196,
+}
+
+def url(sid, leaf):
+    n = TABLE[(sid, leaf)] if leaf is not None else None      # None: no page (the item has no viewer page for it)
+    return AO + sid + (f"/page/n{n}" if n is not None else "")
+
 def main():
     lines = P.read_bytes().decode("utf-8").split("\n")      # bytes in and out: LF stays LF on Windows
     idx = {}
@@ -108,14 +162,19 @@ def main():
         m = re.match(r"\[\^(\d+-\d+)\]:", l)
         if m:
             idx[m.group(1)] = i
-    added = skipped = 0
+    added = skipped = corrected = 0
     for nid, text, sid, leaf in RULES:
         i = idx[nid]
         line = lines[i]
-        url = AO + sid + (f"/page/n{leaf}" if leaf is not None else "")
-        linked = f"[{text}]({url})"
+        linked = f"[{text}]({url(sid, leaf)})"
         if linked in line:
             skipped += 1
+            continue
+        old = re.search(re.escape(f"[{text}](") + r"https://archive\.org/details/[^)\s]*\)", line)
+        if old:                                   # linked with another target (an earlier form): the target is replaced
+            assert line.count(f"[{text}](") == 1, (nid, text)
+            lines[i] = line.replace(old.group(0), linked, 1)
+            corrected += 1
             continue
         assert line.count(text) == 1, (nid, text, line.count(text))
         pos = line.index(text)
@@ -124,7 +183,7 @@ def main():
         added += 1
     P.write_bytes("\n".join(lines).encode("utf-8"))
     notes = [l for l in lines if re.match(r"\[\^\d+-\d+\]:", l)]
-    print(f"links added {added}; already present {skipped}; notes {len(notes)}; with a link {sum('](http' in l for l in notes)}")
+    print(f"links added {added}; target corrected {corrected}; already present {skipped}; notes {len(notes)}; with a link {sum('](http' in l for l in notes)}")
 
 if __name__ == "__main__":
     main()
