@@ -44,3 +44,15 @@ Frame and plan errors: Pambour's B and b are printed on p. 515 (not "not confirm
 
 FIX AT ASSEMBLY: none. 19.6 hands on to 19.7 only (the report signed 22 March 1857).
 
+## W2 ep197 + ep198 (sonnet, 2026-12-13)
+
+ep197.md (about 10,500 words, notes 197-1 to 197-9), ep197_hirn_report.py PASS 52; ep198.md (about 4,300 words, notes 198-1 to 198-7), ep198_glasgow_dates.py PASS 28. No BOM, LF, every note defined once and used, no working-file words.
+
+Not read on the image: Hirn 1858 pp. 127-129, 143-145; second series heading OCR only. Hirn 1858 p. 134: two entries of Hirn's column overprinted; row 1 of the 75% column and row 3 of the 70% column unreadable; 311 and 439 used because only they fit the printed means (427, 399, 413). Institution of Engineers in Scotland: preface, contents, 1857-58 office-bearers and the note on p. 114 OCR only. Commission of 7 Nov 1855 not seen; Phil. Mag. ser. 4 vol. 16 p. 238 not opened (Rankine's letter read through the 1873 notice only). Not found: any Rankine-Clausius letter, any reply of Clausius, any Thomson-Napier letter, a date of Napier's application; Cambridge MS Add. 7342 not opened.
+
+Doubts: the "President" of p. 115 is Rankine by inference from two other pages; the p. 115 minute is in indirect speech (not Rankine's own words); D2 (year Napier left the firm) open.
+
+Frame errors: 19.7 memoir is on the mechanical equivalent of heat, not the steam engine; the letter of 13 July 1857 was read on page images; the letter calls the 250 thalers "reward and indemnity", the report "prize" (book states both); Hirn's 1865 claim covers the experiment only, he credits the analysis to Clausius and Rankine; Clausius writes "multipliant" but the table divides by eta (flagged, no cause chosen); 19.8 the year 1857 of the "23rd of December" is read on p. iii of the notice (frame: second-hand).
+
+FIX AT ASSEMBLY: none.
+
