@@ -48,3 +48,15 @@ Frame errors: the reply's "Nous ne saurions..." is on p. 379 (not 378-379); the 
 
 FIX AT ASSEMBLY: (21.436) sits before (21.426) on purpose (five propositions before the Tuesday debate); place images; check each episode's first-line pickup; ep218 cites Greenberg and Clark's translation in Nye 1984 FROM MEMORY: main session decision: remove that citation at W3 unless a page of the print is read (a secondary book in copyright may be cited only from a page actually read).
 
+## W2 ep219 (sonnet, 2026-12-14)
+
+ep219.md (19 notes; LF, no BOM), ep219_later.py PASS 108 (also checks the episode contains its key figures). Images read: the 1883 memoir pp. 50-56, 72; Meyer (7 pages); Wurtz p. 231; Faraday Lecture pp. 941, 946, 947, 955.
+
+Not found: no Piria letter itself, only extracts printed 1883; no document of 1845-1847 on Pisa, none on 1849 or 1855; none showing copies of the Sunto handed out at Karlsruhe; none showing Cannizzaro learned the theory from Piria; 1883 title-page date OCR only.
+
+Doubts (all readings given): death 10 May 1910 (preface, OCR) vs 20 May 1910 (Zingales p. 83); Alessandria start Feb, Nov or end of 1851; Piria's death "two months" after 8 Apr 1865 (1883 print) vs 18 July 1865 (Zingales; 101 days); Meyer p. 33 selenium row off by 0.30; Meyer p. 106 0.89 vs mean 0.92 (flagged, not corrected).
+
+Frame errors: "forgotten" is not in the 1910 preface ("practically unrecognised"); it is in the 1872 lecture and Thorpe 1897 p. 512 (three texts, not two); the Sunto names Clausius once (It. p. 323), only Kronig is new in 1872; Meyer p. 42, not 41; Wurtz's "premiere fois en 1858" is about diatomic metals only; Thorpe's essay is the Nature notice of 6 May 1897; Zingales's death passage p. 83, not 80.
+
+FIX AT ASSEMBLY: ep218's last sentence says Cannizzaro distributed the pamphlet: both Treccani entries say Pavesi; ep218 note 218-16 says the Piria letters were not seen (extracts now read on the image); ep218 types Piria's 1865 sentence R (a quoted letter: D); ep218 uses "tie" in (21.434) (banned); (21.494) before (21.492) on purpose (date order).
+
