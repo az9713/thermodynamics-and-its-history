@@ -55,3 +55,8 @@ Review B:
 ## Scripts
 
 All run with `python -X utf8 -I` from ROOT. All PASS: `units.py` (705 checks), `ep181_partV.py` (55), `ep182_dissipation.py` (42), `ep183_supplement.py` (81), `ep184_plug.py` (165), `ep185_rankine.py`, `ep186_thomson.py`, `ep187_clausius.py`, `ep188_letters.py`, `ep189_clausius.py` (57), `ep1810_entropy.py` (27), `xref_check.py` (0 ledger ids, 0 event ids), `symbol_scan.py` (0 undeclared), `problems.py` (80 checks). Then in order: `add_links.py` (0 added, 76 present), `add_figures.py` (0 inserted, 20 figures, 37 images and 4 plots used once), `break_wide.py` (0 of 8 wrapped), `build_html.py` (`ch18/chapter18.html`, 540 591 bytes, 3413 math items), `render_check.py` on port 8800 (PASS, 0 wide blocks, 41 images). First failures on the way: `symbol_scan.py` (letters G, j, k of the new proof: a row added to N6), `problems.py` (my edit of Solution 18.1: undone), `add_links.py` (the rule for note 183-2 had no leaf: rule changed to leaf 266). I started no server and stopped no process.
+
+
+## Later corrections (2026-12-14)
+
+- OPEN (from ch19 W4): code/ch18/add_links.py builds links as `/page/n{leaf}`. For some items the archive.org viewer index differs from the leaf by 1 to about 7 (seen for Phil. Trans. 144 and Thomson vol. 1), so those ch18 links probably open the wrong page. Fix: check every ch18 link against the item's page images the way code/ch19/check_links.py does, correct the targets in chapter18.md, rebuild the HTML, run render_check. The note texts are not affected.
