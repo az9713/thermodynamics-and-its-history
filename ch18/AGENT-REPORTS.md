@@ -27,3 +27,20 @@ FIX AT ASSEMBLY:
 4. Re-verify quotes on images: p. 357, p. 321, p. 365, Part IV pp. 579 and 587 (not re-viewed after a context break).
 Doubts: authors' words on p. 329 group values not quoted (G6); not read: eq. (18), eq. (15), Regnault's compressibility data, value of Pi; Pi = 2117/144 and 14.7 lb per atmosphere are test inputs; Reynolds brewery passage, series 11 and "continued the research alone" are machine text only.
 
+## W2 ep185 + ep186 (sonnet, 2026-12-13; restarted once after a stream stall)
+
+ep185.md, ep185_rankine.py PASS 266; ep186.md, ep186_thomson.py PASS 270. Working-word grep: none ("absolute zero" only inside quotations).
+
+Chapter 16 debt paid in ep186 section 7: scale of 1848 vs 1854, Table II against the air thermometer; formula follows from sec. 99 for any pair of fixed readings; 273.7/373.7 instead of 273/373 (1881 note) moves a reading by at most 0.056 deg; Table II less the formula runs from -0.586 at 50 deg to +6.545 at 230 deg.
+
+Machine text only: Thomson pp. 129-134, 137-144, secs. 107-114, 120; Rankine p. 125, p. 583, the p. 123 axiom text, the 1.08 kappa value. Could not tell which paper ch16 means by "Part V"/"Part VI"; ep186 says so.
+Doubts: G1 (independence of parts of heat) open; sign convention for W in Thomson's eq. (2) not printed, ep186 states the book's choice and the reverse; the table of neutral points disagrees with the quoted sec. 131 on brass.
+
+FIX AT ASSEMBLY:
+1. Print misreadings: Thomson p. 136 "(18)" for (19); "n-2 engines" should be n-1.
+2. Frame errors listed in the agent's analysis section 4 (not in a file; check the frame against ep185/ep186).
+3. Extra numbers (18.251)-(18.257) in ep185; in ep186 (18.313) placed after (18.312); (18.308) is a bold label, not a displayed equation.
+4. Leaf rules in notes [^185-1], [^186-1] need checking; leaf = page + 24 used for the Edinburgh volume.
+5. Note [^186-2] has no reference mark in the body.
+6. Code comments follow ep184's format.
+
