@@ -88,3 +88,14 @@ All numbers with a letter after them were renumbered to the free numbers at the 
 - The numbers out of order (21) are listed in N5 and agree with `xref_check.py`.
 - The Layer 2 proofs were audited for named premises by spot reads (see section 3). The code file named in each comment recomputes the numbers of its proof (all scripts of `code/ch20` print PASS); `problems.py` recomputes 68 values.
 - Waterston's "6gn" against "3gn" (pp. 29 and 21) and the zero -448 against 491 are kept as flags in 20.3 and the head table of results.
+
+## 7. Stage W4 (2026-12-14): links, figures, HTML
+
+- Links: `code/ch20/add_links.py` (197 rules, 21 items) and `check_links.py`. N of each link is the viewer index found by MD5 match of the page image (the method of ch18). 83 (item, leaf) pairs and 94 link targets: PASS. Leaf offsets were checked on page headers (see `FIGURES.md`, section 3). The file of page numbers of `bub_gb_uHoEAAAAYAAJ` is wrong by one leaf at pp. 281 and 283 and was not used.
+- Closed: note 205-18 now names `diefortschritte36gesegoog` (Fortschritte XII, leaf = page + 80); note 205-19 names `bub_gb_uHoEAAAAYAAJ` (Fortschritte XIII, leaf = page + 43). Both FIX comments are removed. Identification: the text of the machine file and the page numbers on the images.
+- Closed (no change needed): the sequence of note 207-23. Its marker stands in the text between 207-10 and 207-11, as the text order requires; the definition is the last of the block. The list of "numbers out of order" in `xref_check.py` has only equation numbers, and note markers out of order are 201-13/201-7, 201-18/201-17, 202-10/202-9, 203-19/203-18, 203-20/203-17 and 207-23/207-11, all by text order.
+- Left open: the issue date 28 August 1858, the page of the Abhandlungen and the page of "veranlassen", the year of printing, and the other items of section 2 that need a scan not served. Reason: no short lookup closes them.
+- New fact, not applied to the text: the key of volume XII of the Fortschritte lists "Professor Dr. Helmholtz in Heidelberg. (Hm.)". This supports "Hm." = Helmholtz. The body and the notes 205-18, 716 and 746 of the text still call the key "not found". The main session may change them.
+- Figures: all 13 images viewed; each matches its caption and the manifest. `FIGURES.md` written. The 8 captions with "not looked at again after it was downloaded" are stale.
+- HTML: `build_html.py`, `render_check.py`, `break_wide.py` (14 wide display equations broken into lines). `chapter20.html` built; `render_check.py 8800`: PASS.
+- `xref_check.py`, `symbol_scan.py`, `problems.py`: PASS. `assemble.py` was not run.
