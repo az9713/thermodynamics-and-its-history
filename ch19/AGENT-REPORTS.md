@@ -32,3 +32,15 @@ FIX AT ASSEMBLY (frame errors):
 5. The footnote on Bulletin p. 139 has no date on the page.
 6. 1/0.00262 = 381.7, not 381.2; 201.6/371.6 = 0.5425, not 0.542.
 
+## W2 ep195 + ep196 (sonnet, 2026-12-13)
+
+ep195.md, ep195_clausius_cycle.py PASS 89; ep196.md, ep196_pambour_numbers.py PASS 130. No BOM, no CR, every note used and defined once, no working-file words, no untranslated German quote.
+
+Not read on the image: Annalen 97 No. 3 pp. 445-447, 450, 451, 455-458, 464, 465, 472; No. 4 pp. 521-527, 530-534, 537, 544; No. 4 table pp. 556-558 typed copy only (rows 40-56 compared with p. 555). Not read at all: the Helmholtz report, any Pambour page, the English print.
+
+Doubts: three condenser rows of Clausius's work differ from the recomputation by 16.5 to 56.5 kgm (flagged, no cause chosen); 10 of 13 recomputed rows agree within 6 kgm; p. 547 "133,33" is a digit error for 134,33 (p. 548 table and recomputation give 134,33); T = 273 + t and the laws of Mariotte and Gay-Lussac stated as the print's premises, not proved.
+
+Frame and plan errors: Pambour's B and b are printed on p. 515 (not "not confirmed"); eq. (29) is on p. 515, not p. 517; frame (19.316) puts Zeuner and Hirn 1862 in 19.9-19.10, the plan has the Manual and "Admiral and Thetis" there (frame item not used); frame Consequence "5 to 7 per cent lower than Pambour's own" is wrong: 16000 and 15200 are Clausius's calculation, and the two columns cross between V = 0,8 and 0,9; the plan's "IMG (Part 2 all pages)" is false; frame (19.314) and the (19.304) comparison with Pambour's 1839 and 1848 constants not used (no Pambour page).
+
+FIX AT ASSEMBLY: none. 19.6 hands on to 19.7 only (the report signed 22 March 1857).
+
