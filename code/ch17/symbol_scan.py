@@ -309,7 +309,7 @@ for pat in [r"\$[abcd] \\to", r"\$(ab|bc|cd|da|bk|ef|abcd)\$", r"\$(bk|ef) ="]:
 
 # the index of the proof of (17.112) is j, not k (k is c_p/c_v)
 k0 = text.index("Let $t_2 = u_0 < u_1")
-k1 = text.index("`ep176_algebra.py` checks that $q(t)", k0)
+k1 = text.index("This book's algebra check confirms that $q(t)", k0)   # consistency pass 2026-12-13: the file name was replaced by this wording
 for mm in MATH.finditer(text[k0:k1]):
     if "k" in tokens(mm.group(0)):
         FAIL.append("index k in the proof of (17.112): " + mm.group(0)[:60])

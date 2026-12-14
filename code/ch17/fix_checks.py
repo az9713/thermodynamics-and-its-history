@@ -236,7 +236,7 @@ ok(f"{257 * 0.001:.2f}" == "0.26", "item 12: sigma term 0.26")
 # ---------------------------------------------------------------- item 13
 absent(r"had computed $C$ from (17.62) with measured $r$, $s$ and $\frac{dp}{dt}$", 13)
 present(r"and estimated $s$ with the assumption that saturated steam follows the gas law", 13)
-present(r"quote [Q506-a] (the inputs of Clapeyron and of Thomson", 13)
+present(r"(the inputs of Clapeyron and of Thomson)", 13)
 
 # ---------------------------------------------------------------- item 14
 q389 = "as far as I am aware, it is usual, in determining questions of priority in scientific matters, only to admit such statements as have been *published*"
@@ -348,7 +348,7 @@ for hval, jpr in ((-2.029, 3241), (-1.524, 2541), (-1.186, 2071), (-0.961, 1759)
     # h is printed to 3 decimals: an error of 0.0005 in h moves J by 0.0005 * 423.55 / 0.305 = 0.69
     ok(abs((0.305 - hval) * 423.55 / 0.305 - jpr) <= 0.0005 * 423.55 / 0.305 + 0.5, f"2A-B3: row of Regnault's differences gives {jpr}")
 present(r"| $J$ at which $h$ would be 0, from Regnault's differences (row 2) (kg·m) | 3241 | 2541 | 2071 | 1759 | 1512 |", "2A-B3")
-present(r"not smaller than $451.6/0{\cdot}305 = 1480.7$ kg·m, that is 3.2 times the largest value of the record, 460; the computed minimum on a grid of 0.1° is 1508 kg·m, at 200° (3103 kg·m at 0°)", "2A-B3")
+present(r"not smaller than $451.6/0{\cdot}305 = 1480.7$ kg·m, that is 3.2 times the largest of these values, 460; the computed minimum on a grid of 0.1° is 1508 kg·m, at 200° (3103 kg·m at 0°)", "2A-B3")
 absent(r"From 0° to 200° the smallest value of this $J$ is 1512 kg·m", "2A-B3")
 
 # 2A-B4, 2A-N14: (17.153) is a statement at five rows
@@ -415,13 +415,13 @@ present("60. The object of the experiments of Joule and Thomson at Manchester in
 # 2B-B2: no "autumn" outside the quoted ledger phrase of note 178-24
 ok("autumn" not in BODY, "2B-B2: 'autumn' in the text")
 ok(sum("autumn" in l for l in NOTES) == 1 and any(l.startswith("[^178-24]") and "autumn" in l for l in NOTES), "2B-B2: only note 178-24 quotes the ledger")
-present("Thomson in a later number of volume 2 (the month was not read), are tie event E11", "2B-B2")
+present("Thomson in a later number of volume 2 (the month was not read), are a printed exchange of 1851", "2B-B2")
 
 # 2B-B3: notes adjacent to dated claims
 present("gave 0·1185 by observation against 0·2567 by Carnot's law.[^177-29]", "2B-B3")
 present("the flow through an orifice, (17.146).[^177-37][^177-36]", "2B-B3")
-present("the letter that records them does not say what they measured.[^178-25]", "2B-B3")
-present("to May 1852 and does not give their object.[^178-25]", "2B-B3")
+present("the letter that names them does not say what they measured.[^178-25]", "2B-B3")
+present("to May 1852 and do not give their object.[^178-25]", "2B-B3")
 absent("are the start of the measurement", "2B-B3")
 
 # 2B-B8: every note shows its type letter
@@ -434,7 +434,7 @@ for q in ["κ being a constant, which is the same for all substances in nature",
     ok(q in EVID and q in TEXT, "2B-N2: quote of 7 June 1851: " + q[:40])
 i_c7 = TEXT.index("## 17.7")
 i_c8 = TEXT.index("## 17.8")
-ok("A document of June 1851 cites the results of this episode" in TEXT[i_c7:i_c8], "2B-N2: in the Consequence of 17.7")
+ok("A document of June 1851 cites the results of this section" in TEXT[i_c7:i_c8], "2B-N2: in the Consequence of 17.7")
 
 # 2A-N1, 2A-N2, 2A-N5, 2A-N6, 2A-N9, 2A-N12, 2A-N13
 present("The force on a section is the pressure $p$ of that state; a normal stress of viscosity at a section is neglected.", "2A-N1")
@@ -442,7 +442,7 @@ absent(r"in its expansion and the work $p_2(s_2 - s_1)$ against the constant out
 present(r"$\int_{t_1}^{t_2} h\,dt - A\int_{s_1}^{s_2} p\,ds$ is that change", "2A-N2")
 present(r"If $c_{\rm r}$ depends on $T$ only (as in §17.7), then over a complete cycle $\oint c_{\rm r}\,dT = 0$", "2A-N5")
 present(r"If $m_0$ kg of the body in the cycle give $(Q_1, Q_2, W)$", "2A-N6")
-present("LEDGER.md E11 calls it \"a different note on p. 474, not re-read\"", "2A-N9")
+present("The footnote date \"December 1850\" was not read on the page image; it may belong to a different note on p. 474.", "2A-N9")
 ok("a different note on p. 474, not re-read" in LEDGER, "2A-N9: ledger phrase")
 present(r"each remainder $O(y_j^2) = O(\Delta_n^2)$ is $o(\Delta_n)$ uniformly in $j$, so the $n$ remainders are inside $n\,o(\Delta_n)$", "2A-N12")
 dn = sp.symbols("dn", positive=True)
@@ -468,7 +468,7 @@ present("the Fowey Consols engine of (17.118) (defined in §17.6, below)", "2B-N
 present("$M_{\\log} = \\mathrm{Log}\\,\\epsilon = 0.43429$", "2B-N5")
 ok(abs(math.log10(math.e) - 0.43429) < 5e-6, "2B-N5: Log e")
 absent("equal steps $\\Delta = 80°$", "2B-N5")
-present("The documents of the events are in the notes 172-2 (E8), 174-23 (E6), 175-3 (E7)", "2B-N7")
+present("The documents of the ties of this chapter are in the notes 172-2 (Poggendorff and Clausius), 174-23 (Thomson and Rankine, 15 August 1850), 175-3 (Poggendorff and Rankine)", "2B-N7")
 ok(BODY.count("No personal contact between Clausius and Rankine was found") <= 1
    and BODY.count("no personal contact between them was found") == 1, "2B-N8: said once in 17.1 and once in 17.8")
 present(r"(17.124) is $\frac{dr}{dt} + c_{\rm liq} - h = \frac{r}{a+t}$", "c_liq")
