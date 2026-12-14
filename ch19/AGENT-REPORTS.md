@@ -70,3 +70,7 @@ FIX AT ASSEMBLY:
 1. Note 198-6 prints "decision D20"; ep198 text prints "(D20)" and "(D9)": remove.
 2. Note 194-6 gives the place of 424 and 432 as type H; Hirn 1865 p. 56 was read on the image, so type D.
 
+## W3 assembly (main-session stage agent, 2026-12-14)
+
+`ch19/chapter19.md` built by `code/ch19/assemble.py` (114 edits, plain run, no --force): 98 notes, 90,456 words without comments, 12 images in 9 figure blocks. `xref_check.py`, `symbol_scan.py` and `problems.py` (80 checks) print PASS; a plain rerun of `assemble.py` prints "identical to the file". All FIX AT ASSEMBLY items and frame errors are listed with their disposition in `ch19/ASSEMBLY.md`. Open: `ch17/ep177.md` [^177-28] (other chapter, not changed); the proofs were audited for named premises by spot reads, not line by line.
+
