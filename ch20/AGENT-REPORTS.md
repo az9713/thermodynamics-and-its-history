@@ -36,3 +36,15 @@ Frame errors: "see 20.4" should be 20.1; (5) is the force on one wall, not both;
 
 FIX AT ASSEMBLY: archive ids for Fortschritte XII and XIII in notes 205-18 and 205-19; confirm the 28 Aug 1858 issue date (20.322); confirm the Abhandlungen page (20.323); check the page of the "veranlassen" sentence (20.255a); licence of each scan at image time.
 
+## W2 ep207 + ep208 (sonnet, 2026-12-14)
+
+ep207.md (139 lines, 23 notes, (20.361)-(20.382)), ep207_kh.py PASS 54; ep208.md (107 lines, 21 notes, (20.421)-(20.440)), ep208_buijsballot.py PASS 70 (adds the step length l = 4,52e-4 m and the heat-wave frequency spread). No BOM, no CR, every marker defined, no banned words.
+
+Not found: the Buijs-Ballot and Clausius letters (print "Brief", Bonn report "Briefe"); the Bonn report is OCR only, its year unknown; the day of issue of the Feb 1858 number. Not read on the image: Buijs-Ballot pp. 242, 246-249, 256, 257; Clausius 1858 p. 254 and the date line on the last page (OCR); Annalen 79; the 1889-91 book. Dulong's 1,421 has no printed source.
+
+Doubts: Buijs-Ballot p. 252 puts "welche die ganze ... Warme heisst" after "H-K"; the text reads it as H and says so. "Vor acht Jahren", "etwa zehn Jahren" and 1849 give 8, about 10, 9 years: all three given. 1,421 vs 1,410. The 5 m room and 120 s are TEST assumptions.
+
+Frame: "S. 377 sec. 19" vs the number on p. 380 resolved (sec. 19 begins p. 377, number on p. 380). Print typo "Gastheilcheu" in Clausius's quote.
+
+FIX AT ASSEMBLY: cross-references to 20.4-20.9 and to the ch11 and ch12 pages for the ratios; note 207-23 out of sequence; letter-suffixed numbers; image licences; year of the Bonn report; 20.9 must confirm the date "14 August 1858".
+
