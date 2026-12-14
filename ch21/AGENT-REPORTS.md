@@ -12,3 +12,15 @@ Errors in working files: sunto report "gli studii", print "i varii studii"; its 
 
 FIX AT ASSEMBLY: the missing "i" in "cioe che volumi eguali" (It. p. 321) against the Liber Liber text; re-read the 1910 date line on p. 55 (OCR garbles "12th"); a larger image of the It. p. 327 nitric oxide cell.
 
+## W2 ep213 + ep214 (sonnet, 2026-12-14)
+
+ep213.md (about 12.4k words, 15 notes, (21.121)-(21.141)), ep213_law.py PASS (92 rows, 68 sums, 24 multiples, Lemma L); ep214.md (about 11.1k words, 13 notes, (21.181)-(21.203)), ep214_heats.py PASS (37 products, spread 1.2087, Hg = 100 test, doubling identity, 1819 table, 3R, date). Structural check: one false positive, ep214 note 13 (type COMPUTED BY THIS BOOK, quotes no page).
+
+Frame errors: the print does say "piu piccola quantita" (It. 330); the print cites Dumas, Annales de Chimie et de Physique, Tom. 33, 1826 (It. 333); nitric oxide cell already 30 in 21.2; mercury argument split: 21.3 vapour density (It. 337-338, 340), 21.4 heats (It. 338-340); ch21_modern_values.py exists.
+
+Not found: observers, temperatures and heat units for the specific heats; the Woestyn and Garnier paper; the demonstration of the law of atoms; sources for densities and analyses; It. 354, 356-361, 363 not viewed.
+
+Doubts: six printed numbers disagree with the weight and heat beside them: HgCl, CuI, KBr, Au, and the weights of NaBr (10) and ZnCl2 (134); copper printed as 6, computed 5.99445; all stated side by side, none corrected. Blurred digits settled by row arithmetic and the 1910 image; HgI product two readings, 12,91323 and 12,91523.
+
+FIX AT ASSEMBLY: renumber notes if ep212 note texts disagree with the page images; the relations table in 21.3 points to 21.4 for Gerhardt and Regnault.
+
