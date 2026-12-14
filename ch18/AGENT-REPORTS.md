@@ -81,3 +81,6 @@ FIX AT ASSEMBLY:
 3. Mayer letters are in 18.9 (Work 7, note 189-22): check no repeat in another episode.
 4. Frame equation numbers differ from the episodes in 18.9 and 18.10.
 
+## W3 assembly (sonnet, 2026-12-13)
+
+chapter18.md built by code/ch18/assemble.py (147 edits, 64 notes, 82,211 words without comments; 16 figures with 37 images); xref_check, symbol_scan, problems (80 checks), units and ep181 to ep1810 numbers programs all PASS. Details and the list for the main session (the word tie in chapter 17, patent No. 2547): ch18/ASSEMBLY.md.
