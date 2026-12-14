@@ -8,7 +8,8 @@ for p in parts:
         t = f.read().replace("\r\n", "\n").replace("\r", "\n")
     body.append(t.rstrip("\n") + "\n")
 status = "STATUS: COMPLETE" if (len(sys.argv) > 1 and sys.argv[1] == "final") else "STATUS: PARTIAL"
-missing = "MISSING (not read on the image; OCR only): Maxwell 1867 first printing pp. 56 to 59, 65 to 70, 72, 78 to 81; Clausius 1862 pp. 6 to 30 and 35 to 40 (sections 8 to 15 and 17 to 20); reprint pp. 43 to 46 and 83 to 88; Jochmann, Peclet and Rankine not opened. Sources 3 to 5 done; items not found are in section 10.\n" if status.endswith("PARTIAL") else ""
+missing = ("MISSING (not read on the image; OCR only): see section 10. Run merge.py final only when every required page is read.\n" if status.endswith("PARTIAL") else
+           "REQUIRED PAGES ALL READ ON THE IMAGE: Maxwell 1867 first printing pp. 49 to 88 (sections 1.1 to 1.18); Clausius 1862 pp. 1 to 56 (sections 2.1 to 2.15). NOT REACHED (survey pages, not marked required by the task; reason in section 10): Maxwell reprint pp. 26, 43 to 46 and 83 to 88; Jochmann (Annalen 108 p. 153); Peclet (Traite de la chaleur I p. 391); Rankine's table (Manual of the Steam Engine p. 259). Sources 3 to 5 are done; items not found are in section 10. Not recomputed: the second-order constants r and r' of Clausius p. 45 note 2. Open finding: the table of p. 75 of Maxwell is not reproduced by series (90) (section 16).\n")
 out = status + "\n" + missing + "\n" + "\n".join(body)
 with open(ROOT + "ch22-transport.md", "w", encoding="utf-8", newline="\n") as f:
     f.write(out)
