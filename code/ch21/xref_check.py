@@ -191,7 +191,7 @@ for i, line in enumerate(prose.split("\n"), 1):
     n_notes += 1
     if line.count('"') % 2:
         fails.append(f"odd number of straight quotes in note {m.group(1)}, line {i}")
-    u = QUOTE.sub(" ", line)
+    u = re.sub(r"\]\(https?://[^)\s]*\)", "]", QUOTE.sub(" ", line))   # a link target is no prose (W4: zenodo.org/records/...)
     for mm in NOTE_INTERNAL.finditer(u):
         fails.append(f"working name in note {m.group(1)} [{mm.group(0)}], line {i}: ...{u[max(0, mm.start() - W):mm.end() + W - 10]}...")
     if not NOTE_TYPE.search(line):

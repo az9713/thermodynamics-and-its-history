@@ -14,9 +14,9 @@ Product: `ch21/chapter21.md`. A plain count with the HTML comments removed gives
 "Fixed" means that the assembly changed the text, a note or the head. "Left open" means that the item stays, with the reason.
 
 ep211
-- The missing "i" in "cioe che volumi eguali" (It. p. 321) against the Liber Liber text: left open. It needs a new look at the image; the stage W3 has no image tool.
-- The 1910 date line on p. 55 (OCR garbles "12th"): left open, the same reason. The text keeps the OCR reading and says so.
-- A larger image of the nitric oxide cell on It. p. 327: left open, the same reason.
+- The missing "i" in "cioe che volumi eguali" (It. p. 321) against the Liber Liber text: left open at W3; **settled in W4** (section 5, item 1): the print has no "i" and the chapter text already agrees.
+- The 1910 date line on p. 55 (OCR garbles "12th"): left open at W3; **settled in W4** (section 5, item 2): the image reads "12th March 1858".
+- A larger image of the nitric oxide cell on It. p. 327: left open at W3; **settled in W4** (section 5, item 3): the cell is 30.
 - The join with chapter 20: fixed. Section 21.1 states what chapter 20 ends with (155 and 190 days, "da Gay-Lussac a Clausius", the two meetings at Karlsruhe, the Italian p. 323 not opened). `xref_check.py` checks those words in `ch20/chapter20.md`.
 - Two earlier-chapter claims in the head (the memoirs of Avogadro, Ampère): fixed. The anchors are (10.140), (10.270) and (10.240) of chapter 10; the claim about chapter 14 (Regnault's later words about 1840 and 1841) is limited to what chapter 14 quotes.
 
@@ -54,10 +54,27 @@ Other
 
 ## 4. Left open, and points for the reviewers
 
-1. The three image items of ep211 (section 2 above) and the ep212 note order.
+1. The three image items of ep211 (section 2 above): settled in W4 (section 5). The ep212 note order is unchanged.
 2. The Orazione of 1863 is shown by its title page only; the text is not read in the chapter, and the caption says so.
 3. The studio link of the portrait of Meyer (Hornung) is doubtful in the manifest; the caption keeps the caveat.
 4. The Revue circular day (15 or 16 June 1860) and the month of the Nuovo Cimento 7 number (May or 1 December 1858) are not settled; both readings are given (N3, Not found).
 5. The 18 numbers out of order are on purpose; N5 lists them. A reviewer should check that no number in the list is out of order by mistake.
 6. The Problems use only numbers and dates that stand in the chapter; each date has its weekday checked by `problems.py`.
 7. The count "the 14 elements" and other loose phrases of the first problem drafts were replaced by the chapter's own numbers; a reviewer should read the nine Problems once against the text.
+
+## 5. Stage W4 (2026-12-14): the image items, links, HTML
+
+Four image items were read on the page images. `code/ch21/w4_fixes.py` applies the text changes (17 exact edits, each with an asserted count; a second run applies 0). `code/ch21/w4_images.py` holds the glyph check of item 3.
+
+1. "cioe che volumi eguali" (Italian p. 321, Google Books `VQOrAAAAIAAJ`, label PA321): the print reads "cioè che volumi eguali di essi" with no article "i" before "volumi". The chapter text already had this reading. No edit.
+2. The date line of the translation of 1910 (p. 55, leaf 63 of `b21687158`): the image reads "Genoa, 12th March 1858." The machine text reads the digit 1 as a backslash. The tags "translation p. 55, machine text only" became "translation p. 55, IMG" in 21.2 and 21.10; note 211-2 and note 211-10 now say the date line was read on the image.
+3. The nitric oxide cell (Italian p. 327): at the largest width of the service (1502 pixels) the first glyph of the cell has the shape of the 3 of "325" (correlation 0.88; against the 5 that ends "325": 0.61; against the 2: -0.02), so the cell is 30, and 14 + 16 = 30. The doubt is removed in the tag of (21.70), in its body, in the body paragraph that cites it, in the end-matter list, and in note 212-7. `w4_images.py` asserts the correlation and prints PASS.
+4. The day of the circular (Revue germanique p. 727, leaf 733): NOT settled. At eight-fold enlargement the second digit has a flat top bar, as a 5 has; the 6 of "1860" in the same type on p. 728 has a rounded top. This favours 15 June, and the translation of 1984 has 15 June, but the scan does not settle it. Both readings stay (note 218-2 and the head).
+
+Further changes found on the images in W4: (a) Chemical News p. 226 reads "a banquet laid for 120 persons"; its machine text reads "110". The three places that said "110, not checked on the image" (21.431, the end-matter list, the note on the sources) now give 120 on the image and name the machine text. (b) Fig. 21.5 (Meyer p. 106): the caption quoted "voneinander"; the print has "von einander" (two words). The alt text counted three footnotes; the page has six. Both repaired.
+
+Links: `add_links.py` added 260 links in 102 of the 137 notes (146 archive.org, 112 Google Books, 2 Zenodo); a second run adds 0 and corrects 0. `check_links.py`: 64 (item, leaf) page links (viewer index found by MD5 of the page images), 32 Google Books labels and 116 distinct link targets, PASS. Note text was not changed by the link scripts.
+
+HTML: `build_html.py` builds `ch21/chapter21.html` (559 math items). `render_check.py 8800` found 4 display equations wider than the column (tags 21.130, 21.136, 21.421, 21.484); `break_wide.py` breaks each into two lines (layout only); after it, 0 wide, 0 MathJax errors, 0 bad images, 14 images, PASS.
+
+Checks after the W4 edits: `xref_check.py` PASS (its note check now ignores the target of a link, so that the Zenodo URL `zenodo.org/records/...` is not read as the working word "records"); `symbol_scan.py` 0 undeclared uses, PASS; `problems.py` 72 checks, PASS. `chapter21.md`: no BOM, no CR. Details of the figures: `ch21/FIGURES.md`.
