@@ -48,3 +48,13 @@ Frame: "S. 377 sec. 19" vs the number on p. 380 resolved (sec. 19 begins p. 377,
 
 FIX AT ASSEMBLY: cross-references to 20.4-20.9 and to the ch11 and ch12 pages for the ratios; note 207-23 out of sequence; letter-suffixed numbers; image licences; year of the Bonn report; 20.9 must confirm the date "14 August 1858".
 
+## W2 ep209 (sonnet, 2026-12-14)
+
+ep209.md (about 16,100 words, 36 notes), ep209_path.py PASS 117. No BOM, no CR, notes matched, no working-file words, every non-English quote translated. "Zurich den 14. August 1858" confirmed on the image of p. 258 (a Saturday). All 20 pages (pp. 239-258) and Fortschritte pp. 324, 325 read on images. 61 lambda (p. 250) and 62 lambda (p. 251) both stand; quotient 62,035; Fortschritte prints 61 twice; English print and Karlsruhe report 62 (OCR only). Filling comparison: 1/975 for exactly 61 lambda, 1/999 for 62 lambda. The proof of 3/4 is this book's own, premises named; the print states it without proof.
+
+Not found: Clausius-Buijs-Ballot letters; day and month of issue; any word on whether Buijs-Ballot accepted the answer; any 1864 or 1867 note on 61 or 3/4; Hoppe's paper (not opened); the 1867 German collection. OCR only: Karlsruhe report, Phil. Mag. print (its "2 to 1" where the German has 3/4; image not seen), the 1889-91 book.
+
+Frame and plan: the Karlsruhe dates "15 to 17 Sept." are wrong: general sessions 16, 18, 22 Sept 1858, Section V 17 and 18 Sept; the episode uses "16 to 22 September 1858" (tell chapter 21). The frame's last sentence was replaced by the hand-on to chapter 21 (main-session instruction).
+
+FIX AT ASSEMBLY: optional pointer in 20.8: its TEST uses equal stretches (4,52e-4 m); the exponential law (5) halves it to 2,26e-4 m, as (20.498) shows.
+
