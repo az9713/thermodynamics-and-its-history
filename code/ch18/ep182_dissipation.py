@@ -136,6 +136,21 @@ near("G.4 TEST engine T for t = 0, 100", T_en, 46.12, 0.01)
 near("G.5 TEST effect per J c: printed 15.46, engine 7.76 degrees", (0 + 100 - 2 * T_pr), 15.46, 0.02)
 near("G.6 TEST effect per J c: engine", (0 + 100 - 2 * T_en), 7.76, 0.02)
 near("G.7 TEST ratio printed/engine", (100 - 2 * T_pr) / (100 - 2 * T_en), 1.99, 0.01)
+# ---------------------------------------------------------------- H n parts: one step of an engine between parts i and j (proof of the engine condition for n parts)
+ci, cj, xi, xj, dq, sg = sp.symbols("ci cj xi xj dq sg", positive=True)
+# part i (hotter, xi > xj) gives dq, part j receives r dq, r = xj/xi + sg, sg >= 0 (Carnot, (Q3)); d(sum c ln x) = ci dxi/xi + cj dxj/xj
+r_h = xj / xi + sg
+dsum = ci * (-dq / ci) / xi + cj * (r_h * dq / cj) / xj
+chk("H.1 d(sum c_k ln x_k) = dq (r/xj - 1/xi) = dq sg / xj", sp.simplify(dsum - dq * sg / xj) == 0)
+chk("H.2 conduction (r = 1) adds dq (1/xj - 1/xi), which is positive for xj < xi",
+    sp.simplify((1 * dq / xj - dq / xi) - dq * (xi - xj) / (xi * xj)) == 0)
+# three parts, perfect engines (sg = 0): the sum c ln x is constant and ends at the weighted geometric mean
+cs, xs = [1.0, 2.0, 3.0], [1.0, 2.0, 4.0]
+inv0 = sum(c * math.log(x) for c, x in zip(cs, xs))
+chk("H.3 the weighted geometric mean G of three parts: (sum c) ln G = sum c ln x", abs(sum(cs) * math.log(math.exp(inv0 / sum(cs))) - inv0) < 1e-12)
+Gm = math.exp(inv0 / sum(cs))
+chk("H.4 G lies between the least and the largest x (here 1 < G < 4), and G <= the arithmetic mean of x with weights c",
+    min(xs) < Gm < max(xs) and Gm <= sum(c * x for c, x in zip(cs, xs)) / sum(cs))
 for line in FLAGS:
     print("FLAG", line)
 print("PASS (%d checks)" % N)

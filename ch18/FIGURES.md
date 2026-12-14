@@ -60,8 +60,8 @@ The first render found 8 display equations wider than the 832-pixel column: (18.
 
 ## 6. Doubts left
 
-- Fig. 18.16 (Zurich print): licence is the uploader's tag; artist death date not read (W3 caveat kept).
-- Fig. 18.17 (Hirn): a statue; no second source for the date of the statue (W3 caveat kept).
+- Fig. 18.16 (Zurich print): licence tag is the uploader's; the artist's death date was not found, and a print dated 1865 makes a death after 1955 require an age above 105 years, so the caption says public domain by age (repair of review B).
+- Fig. 18.17 (Hirn): a statue; the date 1894 is from visit.alsace ("inaugurated just four years after Hirn's death, in 1894"), read in the repair of review B; the caption keeps "a statue and not a likeness of Hirn from life".
 - Fig. 18.4: the portrait of Joule by Collier (1882) is under copyright until 2035 in a term of life plus 100 years (caption kept).
 - The links were not opened one by one in a browser: each identifier was checked by the metadata API and each leaf by the page-number file, and 4 pages were opened on the image (Thompson vol. 1 leaves 389 and 382, vol. 2 leaf 727, Abhandlung IV leaf 152).
 - The *Phil. Mag.* vol. 4 and vol. 11 items carry the licence CC BY-NC. The links point to them; the book reproduces no image of them.

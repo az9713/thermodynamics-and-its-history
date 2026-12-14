@@ -58,7 +58,7 @@ RULES = [
  ("182-3", "*Phil. Mag.* p. 306", PM4, 330),
  ("182-3", "*Proc. Roy. Soc. Edinburgh* 3, p. 141", PR3, 68),
  ("183-1", "*Phil. Mag.* ser. 4, vol. 4, pp. 481 to 492", PM4, 507),
- ("183-2", "*The Life of Lord Kelvin*, vol. 1, p. 232", TH1, None),
+ ("183-2", "*The Life of Lord Kelvin*, vol. 1, p. 232", TH1, 266),
  ("183-3", "*Phil. Mag.* ser. 4, vol. 5, pp. 6 to 9", PM5, 20),
  ("184-1", "*Phil. Trans.* 143 (1853), pp. 357 to 365", PT143, 375),
  ("184-1", "*Memoir of James Prescott Joule* (1892)", REYN, None),

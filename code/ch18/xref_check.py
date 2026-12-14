@@ -232,6 +232,17 @@ for i, line in enumerate(nocom.split("\n"), 1):
         n_ids += 1
         fails.append(f"ledger id or working-file wording [{m.group(0)}], line {i}: ...{line[max(0, m.start() - W):m.end() + W - 10]}...")
 print(f"ledger ids and working-file wording in the text and notes: {n_ids}")
+# a ledger event id of the form E16 (review B of chapter 18, B4): not in quotations, not in HTML comments, not in math
+EVENT_ID = re.compile(r"\bE\d{1,3}\b")
+n_ev = 0
+for i, line in enumerate(prose.split("\n"), 1):
+    u = unquote(line)
+    if u is None:
+        continue
+    for m in EVENT_ID.finditer(u):
+        n_ev += 1
+        fails.append(f"ledger event id [{m.group(0)}], line {i}: ...{u[max(0, m.start() - W):m.end() + W - 10]}...")
+print(f"ledger event ids (E16 form) in the reader's text: {n_ev}")
 
 # ---------------------------------------------------------------- working-process phrases, body, captions and notes (repair of review B2)
 # A phrase that names the work done on the chapter (a reading "not read again", "the record's" or "per the record" for an earlier

@@ -74,7 +74,8 @@ def main():
             if u.startswith(folder + "/"):
                 assert (ROOT / "ch18" / u).exists(), u
     assert "It is a statue and not a likeness of Hirn from life" in s
-    assert "public domain by age is not confirmed" in s
+    assert "a death after 1955 would need an age above 105 years" in s
+    assert "inaugurated in 1894" in s
     nfig = s.count("<figure id=")
     print(f"inserted {n}; figures in file {nfig}; image files used once: {sum(u.startswith('img/') for u in used)}; plotted files: {sum(u.startswith('fig/') for u in used)} PASS")
 
