@@ -417,8 +417,13 @@ for _para in nocom.split("\n\n"):
 for _m in re.finditer(r"[^.\n]*Herapath[^.\n]*", re.sub(r"<!--.*?-->", "", _c19, flags=re.S)):
     fails.append("chapter 19 names Herapath: " + _m.group(0)[:80])
 _imgdir = ROOT / "ch20" / "img"
-_imgs = sorted(p.name for p in _imgdir.iterdir() if p.suffix.lower() in (".jpg", ".jpeg", ".png")) if _imgdir.is_dir() else []
+# Files kept in ch20/img and not placed, each with its reason (MANIFEST.md, FIGURES.md, FIXES.md).
+NOT_USED = {"buijs-ballot-portrait-pre1923.jpg": "licence: no maker named, public domain only by a date tag"}
+_imgs = sorted(p.name for p in _imgdir.iterdir() if p.suffix.lower() in (".jpg", ".jpeg", ".png") and p.name not in NOT_USED) if _imgdir.is_dir() else []
 _figs = re.findall(r'<img src="img/([^"]+)"', nocom)
+for _nu in NOT_USED:
+    if _nu in _figs:
+        fails.append(f"figures: {_nu} is marked not used ({NOT_USED[_nu]}) and stands in the text")
 if sorted(_figs) != _imgs:
     fails.append(f"figures: the folder has {len(_imgs)} images, the text places {len(_figs)}; missing {sorted(set(_imgs) - set(_figs))}, repeated or unknown {sorted(f for f in set(_figs) if _figs.count(f) > 1 or f not in _imgs)}")
 if len(re.findall(r"<figcaption><strong>Fig\. 20\.\d+\.</strong>", nocom)) != len(re.findall(r"<figure ", nocom)):

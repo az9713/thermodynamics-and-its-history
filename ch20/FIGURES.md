@@ -5,9 +5,9 @@ Order of the run: add_links, check_links, build_html, render_check. `code/ch20/a
 
 ## 1 Figures
 
-The chapter has 10 figure blocks, Fig. 20.1 to 20.10, with 13 images from `ch20/img/`. They were placed at assembly (stage W3) and carry the caveat of `img/MANIFEST.md` in the caption. There are no plots in this chapter: no `ch20/fig/` folder exists, and no figure was added in W4. `xref_check.py` asserts that each of the 13 files stands in exactly one `<img src>`.
+The chapter has 10 figure blocks, Fig. 20.1 to 20.10, with 12 images from `ch20/img/`; a 13th file is kept in the folder and is not placed (see the row of Fig. 20.9 (2)). They were placed at assembly (stage W3) and carry the caveat of `img/MANIFEST.md` in the caption. There are no plots in this chapter: no `ch20/fig/` folder exists, and no figure was added in W4. `xref_check.py` asserts that each of the 12 placed files stands in exactly one `<img src>` and that the file marked not used stands in none.
 
-All 13 files were opened and looked at in W4 (2026-12-14); 8 of them had not been viewed after the download. Each shows what its caption says.
+All 13 files were opened and looked at in W4 (2026-12-14); 8 of them had not been viewed after the download. Each shows what its caption said. The captions now say that the file was viewed.
 
 | Fig. | File | Section | What the image shows (seen in W4) | Maker | Date | Source | Rights statement |
 |---|---|---|---|---|---|---|---|
@@ -22,18 +22,18 @@ All 13 files were opened and looked at in W4 (2026-12-14); 8 of them had not bee
 | 20.7 | joule-memoirs-manchester-9-1851-p107-head.jpg | 20.4 | First page of "VII.--Some Remarks on Heat, and the Constitution of Elastic Fluids. By J. P. Joule, F.R.S., &c. Read October 3, 1848." | J. P. Joule (d. 1889); Literary and Philosophical Society of Manchester | volume of 1851; paper read 1848 | archive.org `memoirsofliterar09lite`, leaf 121 | Public domain by age; no licence field |
 | 20.8 | kroenig-annalen-99-1856-p315-head.jpg | 20.5 | Page 315 with the end of another article and the head "VII. Grundzüge einer Theorie der Gase; von Dr. A. Krönig. (Mitgetheilt vom Hrn. Verfasser.)" | A. K. Krönig; Annalen | 1856 | archive.org `sim_annalen-der-physik_1856_99_10`, leaf 138 | Public domain by age (published 1856); no licence field |
 | 20.9 (1) | buijs-ballot-annalen-103-1858-p240-head.jpg | 20.8 | Page 240 with the head "IV. Ueber die Art von Bewegung, welche wir Wärme und Elektricität nennen; von Buijs-Ballot" and section 1, which names Krönig and Clausius and a letter to Clausius | C. H. D. Buijs-Ballot (d. 1890); Annalen | 1858 | archive.org `sim_annalen-der-physik_1858_103_2`, leaf 63 | Public domain by age; no licence field |
-| 20.9 (2) | buijs-ballot-portrait-pre1923.jpg | 20.8 | Oval vignette portrait of an elderly man with white hair and side whiskers, a dark coat and a small badge; a printed signature at lower right, not legible | maker not named (source named by Commons: Museum Boerhaave press-photo page, archived 2003) | "prior to 1 January 1923" (Commons) | Wikimedia Commons `File:Christophorus_Henricus_Diedericus_Buys-Ballot.jpg` | Commons tag "Public domain" (PD-old-100-1923), the uploader's claim; maker unknown (caveat 3) |
+| not used (was 20.9 (2)) | buijs-ballot-portrait-pre1923.jpg | 20.8 | Oval vignette portrait of an elderly man with white hair and side whiskers, a dark coat and a small badge; a printed signature at lower right, not legible | maker not named (source named by Commons: Museum Boerhaave press-photo page, archived 2003) | "prior to 1 January 1923" (Commons) | Wikimedia Commons `File:Christophorus_Henricus_Diedericus_Buys-Ballot.jpg` | Commons tag "Public domain" (PD-old-100-1923), the uploader's claim; maker unknown (caveat 3) **Not used: licence** (decision of the main session after review A, B4). |
 | 20.10 | clausius-annalen-105-1858-p239-head.jpg | 20.9 | Page 239 with the head "IV. Ueber die mittlere Länge der Wege, welche bei der Molecularbewegung gasförmiger Körper von den einzelnen Molecülen zurückgelegt werden; nebst einigen anderen Bemerkungen über die mechanische Wärmetheorie; von R. Clausius", and section 1 on the paper of Buijs-Ballot | R. Clausius (d. 1888); Annalen | 1858 | archive.org `sim_annalen-der-physik_1858_105_10`, leaf 78 | Public domain by age; no licence field |
 
 The full source URLs, the licence reading of each page and the rejected candidates are in `ch20/img/MANIFEST.md`. No file is CC BY, CC BY-SA, CC BY-NC or CC0; no `jstor-*` scan; no file from Gallica or the BnF.
 
-Stale caption sentence: the captions of Fig. 20.1, 20.3, 20.5, 20.6 (Plate 1), 20.7, 20.8, 20.9 (1) and 20.10 say that the file "was not looked at again after it was downloaded". That was true at assembly. All 13 files were looked at in W4. W4 may not change caption text, so the sentences stay; the main session may remove them.
+Stale caption sentence: the captions of Fig. 20.1, 20.3, 20.5, 20.6 (Plate 1), 20.7, 20.8, 20.9 and 20.10 said that the file "was not looked at again after it was downloaded". That was true at assembly. All 13 files were looked at in W4. The repair after the reviews (see `FIXES.md`) changed the eight captions to "the file was viewed after it was downloaded and shows what this caption says".
 
 ## 2 Caveats that the reviewer must read
 
 1. Herapath portrait (`herapath-portrait-1815.jpg`, Fig. 20.4 (2)). The sitter, the date 1815 and the medium rest on the Commons file title and its description ("Portrait of John Herapath. Destroyed in 1951."). The only source that Commons names is a Substack page. The file is 294 x 357 pixels. The image gives no sign of its own about who the sitter is. Check it before print, or take the picture out.
 2. ETH-Bibliothek card of Clausius (`clausius-portrait-eth-c1886.jpg`, Fig. 20.2). The card has no printed date and no printed name of the sitter. The date (about 1886) and the identity come from the ETH record. The studio mark is Schafgans, Bonn. The photographer's death date was not read, so the public-domain tag is the uploader's claim. It was not compared pixel by pixel with the print of chapter 19 (`ch19/img/clausius-portrait-schafgans-commons.jpg`, credited there to Theo Schafgans).
-3. Buys Ballot portrait (`buijs-ballot-portrait-pre1923.jpg`, Fig. 20.9 (2)). The maker is unknown. The public-domain status rests on the date tag "prior to 1 January 1923" alone. The sitter's identity rests on the Commons file title. A printed signature at lower right is in the image and was not read.
+3. Buys Ballot portrait (`buijs-ballot-portrait-pre1923.jpg`, was Fig. 20.9 (2)). **Not used: licence.** The maker is unknown (the handwritten signature at the lower right is not legible at four times its size). The public-domain status rests on the date tag "prior to 1 January 1923" alone, a test of the United States. The figure, its caption sentence and its place in the chapter are removed; the file stays in `ch20/img/`. Fig. 20.9 keeps one image (the head of p. 240), so no figure is renumbered.
 
 ## 3 Links
 
@@ -59,11 +59,10 @@ The first run found 14 display equations wider than the column of 832 pixels (84
 
 - `add_links.py`: 197 links added in 158 of the 206 notes; a second run adds 0.
 - `check_links.py`: 83 (item, leaf) page links and 94 distinct link targets checked against archive.org: PASS.
-- `render_check.py 8800`: PASS.
+- `render_check.py 8800`: PASS (after the repair: 12 images, 0 wide blocks, 0 MathJax errors, 0 bad images).
 - `xref_check.py`: PASS. `symbol_scan.py`: 0 undeclared uses, PASS. `problems.py`: 68 checks, PASS.
 - `chapter20.md`: no BOM, no CR. With the 197 link wrappers removed, it equals the version of the last commit except the notes 205-18 and 205-19.
 
 ## 6 Doubts left
 
-- The caption sentences "not looked at again after it was downloaded" are stale (section 1).
-- The key of the reporters of the *Fortschritte* XII (page "Verzeichniss der Herren, welche für den vorliegenden Band Berichte geliefert haben", machine text of `diefortschritte36gesegoog`) lists "Professor Dr. Helmholtz in Heidelberg. (Hm.)". The body of 20.5, the "not found" paragraph and the list of open items still say that this key was not found and that "Hm." as Helmholtz is an inference. W4 did not change that text. See `ASSEMBLY.md`, section 7.
+- The stale caption sentences and the key of the *Fortschritte* XII are closed in the repair (see `FIXES.md`): the key (p. 826, leaf 908) lists "Professor Dr. Helmholtz in Heidelberg. (Hm.)", and the text now says so.
