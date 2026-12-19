@@ -82505,3 +82505,894 @@ Establish Gibbs's locations, teaching appointments, presentation and publication
 For the Clausius, Massieu, Helmholtz and Maxwell inputs give an evidence class for each relation. Record a timeline 1869 to 1892 and a separately dated life sheet. Seek an eligible Gibbs portrait, source figures from the two original academy papers, the original equilibrium leaves and the title page of Ostwald, Maxwell's published figure, and any museum image whose rights meet W1b. Provide source link, author, date, permission label, and distinction between an original cast and a later photograph.
 
 Output `ch27-lives.md` and incremental parts, date and timeline checks, and ledger rows prefixed `L27-V`.
+
+# PART 32. Step 6 reports for chapter 28
+
+Four original-source reports, the resolved print routes and six briefs.
+
+## REPORT 32.1 Thomson, Loschmidt and reversal (file ch28-reversal.md)
+
+STATUS: COMPLETE
+
+# Chapter 28. Reversal of motion and the gravity dispute
+
+Assigned results C:Thomson:R11, D:Loschmidt:R5–R6, D:Maxwell:R20. Ledger prefix L28-R. Tasks use the signed original pages of *Nature* and the original Vienna Academy prints in the Austrian Academy viewer. Scratch paths use the Chapter 28 folders sources and reversal. Printed numbers, one-based OEAW canvases and zero-based Internet Archive article leaves are different coordinates.
+
+## Summary for integration
+
+The signed April 1874 original confirms William Thomson’s byline on p. 444. Loschmidt’s reversal is on p. 139 of the first gravity paper, presented 27 January 1876. Boltzmann directly credits and reformulates it on pp. 67–69 in the January 1877 reply. The calendar and first-print pages separate the four gravity papers, with Part III starting on p. 287 and Part IV presented in 1877 in a volume dated 1878. Reversal follows from the equations of motion under time-reversal hypotheses. The canonical gravity calculation gives constant temperature and changed density. The same path pairing yields different conditional probabilities if the starting regions have different measures.
+
+Check script: code/ch28/step6-checks/reversal/reversal.py. It prints PASS for dates, force parities, analytical replay, Gaussian and crossing moments, hydrostatics, choice of initial region and the binomial approximations.
+
+## First prints and dated witnesses
+
+- **T (D, IMG).** William Thomson, “Kinetic Theory of the Dissipation of Energy,” *Nature* 9, 441–444, [9 April 1874](https://doi.org/10.1038/009441c0). The [four-leaf original *Nature* article](https://archive.org/details/paper-doi-10_1038_009441c0) supplies printed pp. 441–444 as leaves n0–n3. Each page was compared. The heading and date are on p. 441. The end of the appendix is signed WILLIAM THOMSON on [p. 444, leaf n3](https://archive.org/details/paper-doi-10_1038_009441c0/page/n3/mode/1up). This settles the byline left unresolved from the first two leaves in ch. 24. Within p. 442, the named Prof. James Thomson is a different person, credited specifically for the term “interface.” The article scan adds a publisher footer after the original page. The [RSE proceedings p. 325](https://doi.org/10.1017/S0370164600029680) need to be distinguished from the April *Nature* printing. The earlier meeting date 16 February 1874 is reported in [Marston (2017, H)](https://doi.org/10.1038/nphys3953).
+- **M (D, IMG).** J. Clerk-Maxwell, “On the Final State of a System of Molecules in Motion Subject to Forces of Any Kind,” *Nature* 8, 537–538, [23 October 1873](https://doi.org/10.1038/008537a0). Original [article leaf n0 p. 537](https://archive.org/details/paper-doi-10_1038_008537a0/page/n0/mode/1up) has the date, theorem setting and equations (1)–(21). [Leaf n1 p. 538](https://archive.org/details/paper-doi-10_1038_008537a0/page/n1/mode/1up) gives the closing comparison with Dalton and the signature J. CLERK-MAXWELL. See Eqs. (12)–(21) for arbitrary finite forces with scalar potentials, not arbitrary force laws.
+- **M2 (D, IMG).** Maxwell’s separate signed letter “On the Equilibrium of Temperature of a Gaseous Column subjected to Gravity,” same issue, [pp. 527–528, leaves n0–n1](https://archive.org/details/paper-doi-10_1038_008527b0) and [publisher record](https://doi.org/10.1038/008527b0). It names Principal Guthrie and cites Ludwig Boltzmann’s 8 October 1868 paper in its footnote. On p. 528 Maxwell acknowledges use of Boltzmann’s method in the latter part of his general investigation and reports submitting it in condensed form to the British Association on 20 September 1873. This witnesses the credited use of research and Maxwell’s account of submission, with no meeting between the authors implied. The letter’s two forward references print p. 535, whereas the substantive accompanying sketch with the stated title is at pp. 537–538. Cite its actual opening page rather than transplanting the forward reference. The pages 527–528 are a letter, separate from the arguments printed as equations on p. 537.
+
+Loschmidt, “Über den Zustand des Wärmegleichgewichtes eines Systems von Körpern mit Rücksicht auf die Schwerkraft,” *Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften*, mathematisch-naturwissenschaftliche Classe, Abteilung II (Vienna, K. K. Hof- und Staatsdruckerei, in Commission bei Carl Gerold’s Sohn). All endpoints and decisive pages below were inspected on images. The OEAW IIIF scans carry CC BY-SA 4.0. Use as text witnesses under the project’s public-domain-only image rule. The Masaryk bibliography and 1896 Hann bibliography are secondary guides to the originals, not the page authority.
+
+| Part | First-print range and dated witness | Selected viewer anchors and correction |
+|---|---|---|
+| I | 73 (volume title imprint 1876), pp. 128–142. Contents p. v and [session minutes p. 85 c94](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/94/) assign it to Thursday 27 January 1876. The minutes record Loschmidt presenting the paper there. The opening page is undated. | [Contents p. v, canvas 4](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/4/), [p. 128 c137](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/137/), p. 131 c148, [p. 137 c154](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/154/), [p. 139 c156](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/156/), [p. 140 c157](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/157/), and p. 142 c159. The plate insertion changes the page-to-canvas offset. |
+| II | Same volume, pp. 366–372. Heading itself says presented on Thursday 9 March 1876. | [P. 366 c383](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/383/), [p. 367 c384](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/384/), [p. 372 c389](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/389/). Formal article range and wording of the heading beat the undifferentiated catalogue abbreviation. |
+| III | 75 (title imprint 1877), pp. 287–298. Contents p. v and [session minutes p. 260 c265](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/265/) assign it to Thursday 8 February 1877. The minutes record Loschmidt presenting the third part there. The opening page is undated. | [Contents p. v c4](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/4/), [p. 287 c292](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/292/), p. 298 c303. Both the contents and first page say 287. [P. 267 c272](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/272/) is inside Exner’s paper on diffusion through liquid lamellae. |
+| IV | 76, pp. 209–225. Presented Thursday 5 July 1877 per heading and contents. The [bound-volume title c2](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/2/) gives 1878. | [Contents p. v c4](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/4/), [p. 209 c214](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/214/), [p. 225 c230](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/230/). P. 205 c210 is still Kachler’s article. The archive record name uses the 1877 session year. The 1878 print imprint is not a date of presentation or proof of release on a particular day. |
+
+- **B (D, IMG).** Boltzmann, “Bemerkungen über einige Probleme der mechanischen Wärmetheorie,” Vienna Academy II, 75 (1877), 62–100. See [11 January 1877 session p. 59, c63](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/63/), [article start p. 62, c66](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/66/), and [pp. 67–69, c71–73](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/71/). Session date and 1877 volume imprint are distinct evidence. The January reply follows the paper containing Loschmidt’s reversal and precedes Part III. The separated October counting paper is treated by the counting report.
+
+## The printed arguments
+
+### William Thomson on reversible motion and dissipation
+
+T p. 441 opens with “an instantaneous reversal of the motion of every moving particle of a system” and says each retraces its path with the same speed at corresponding positions. The mathematical statement is replacement of $t$ by $-t$. The opening distinguishes this ideal dynamics from the effective description of friction, viscous flow, thermal conduction, electrical losses and other dissipative processes. T p. 442 runs the argument to the universe as an explicitly speculative illustration, then turns to an elementary example, an insulated bar whose halves start at different uniform temperatures. The energy redistribution in the bar’s conduction description tends toward equality, which he says is not reached exactly at finite time. He switches to a gas to discuss what selectively sorted crossings would do. The “intelligent demons” on p. 442 control which particles cross an interface. Their selection is a different preparation from simultaneous velocity reversal. On p. 443 he supposes a finite perfectly elastic model has reached approximate temperature equalization, reverses all particle motions at that instant and says it returns after the same interval to the unequal temperature distribution. His sentence “the same velocity” is immediately qualified by the opposite directions. Read it as the same speed and opposite velocity. He then discusses imperfect reversal and spontaneous unequal distributions. His printed claims about how often extreme inequalities must occur or how the lifetime of an engineered reversal changes with particle count are historical claims, not consequences of the reversal identity. [T pp. 441–443](https://archive.org/details/paper-doi-10_1038_009441c0/page/n0/mode/1up).
+
+A print inconsistency to keep out of a naïve quotation is on p. 442, right column. After constructing low $T$ in $A$ and high $T$ in $B$ at equal pressure, the text also prints “equal temperature in A and B,” inconsistent with both its immediately preceding clauses and the stated purpose. The final sentence of that paragraph returns to equal pressure and different temperatures. Describe the reversible model from p. 443 and treat the hypothetical selective intervention separately. The probability appendix at pp. 443–444 treats a volume ratio $a/(a+b)$ as a probability under its dilute independent-placement model. On p. 444 a preliminary nitrogen-only display prints $2\times10^{12}$ where the combined display uses the intended nitrogen count $8\times10^{12}$. The exact event is all oxygen in the one-fifth subvolume and all nitrogen in the remainder, not an estimate of a waiting time. The product and the rounded inverse probability for exactly proportional occupancy are checked below. [T pp. 442–444](https://archive.org/details/paper-doi-10_1038_009441c0/page/n1/mode/1up).
+
+The undated pencilled Thomson note reproduced under Maxwell’s letter by Knott (1911), p. 214, is an additional Type R witness already examined in ch. 24. The date on the 11 December 1867 letter cannot be assigned to the note. The signed April 1874 public text establishes its date independently. The RSE publication is [*Proceedings* 8, 325–334, assigned 1875 by Cambridge](https://doi.org/10.1017/S0370164600029680), session 1873–74. The reading on 16 February 1874 is reported by Marston (2017, H); distinguish the meeting, the signed April publication, the longer proceedings issue, and the undated annotated letter. This report does not derive a priority claim or a transmission from Thomson to Loschmidt.
+
+### Loschmidt’s reversal within his criticism of a gravity calculation
+
+L I p. 137 explicitly objects to starting from a law derived without gravity and assuming it applies to precisely the problem of gravity. His footnote identifies equations (22) and (23), p. 187 of the Maxwell paper he is discussing, not the equation numbers of the separate 1873 *Nature* paper. On pp. 137–138 Fig. 9 shows $n$ equal-mass atoms in a prismatic vessel, gravity as the sole external force, elastic encounters, and one atom $m_1$ initially at rest at the upper boundary. The others are at rest at the bottom. He chooses the release point so that the falling atom meets $m_2$ off centre, transfers some of its kinetic energy $mgh$, and starts a sequence of encounters. P. 138 distinguishes a long-time kinetic average along an atom’s trajectory from an average over atoms passing through a particular horizontal plane. The printed sample is a set of crossings, not particles sampled from a thin slab at a uniform random time. The page also discusses a finite total available energy at the uppermost reachable region. Do not put a canonical fixed-height Gaussian in the mouth of this calculation. [L I pp. 137–139](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/154/).
+
+The reversal argument is on p. 139. After a time $\tau$ sufficient for the apparent stationary state, the printed phrase is “plötzlich die Geschwindigkeiten aller Atome in entgegengesetzter Richtung annehmen” (suddenly take the velocities of all atoms in the opposite direction). It says that the state will first still appear stationary, will then deteriorate, and after a further $\tau$ will have restored the initial energy concentration. At that endpoint $m_1$ is again at the top with kinetic energy converted to potential energy, while the other atoms lie still at their old places on the bottom. Here the original velocities were zero, so their reversal really is the same full initial phase point. The subsequent extension to every arbitrary system and all the atoms of the universe is rhetoric conditional on forces, interventions and degrees of freedom being reversible. No observation made this reversal happen. The claim is that a specially chosen new initial condition undoes the earlier motion. [L I p. 139](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/156/).
+
+P. 140 explicitly puts the proposed general law forward as a hypothesis, $T_z=T_0+az$, with $z$ counted **downward** from the upper boundary, $T_0$ its absolute temperature, and $a$ described as a constant depending on atomic weight. The paper doubts that the small differences could be disentangled experimentally from other terrestrial sources. Reversibility alone does not select $a$ or establish a gradient. L II p. 367 recalls the first proof criticism and says he now wants to reject even the asserted gas result, taking up S. H. Burbury’s argument against R. C. Nichols at *Nature* 12, no. 293, p. 107. This establishes Loschmidt’s printed use of Burbury’s work and his knowledge of that dispute, with no personal encounter inferred. L III p. 287 reopens the velocity-support objection at an atmosphere’s nominal upper bound, explains the kinetic-theory reply that the distribution has a high-speed tail, then refers back to his specially finite vessel. L IV p. 209 distinguishes the molecular arrangements in which he claims a gravity effect from gases, for which he says that demonstration has not yet succeeded. IV p. 225 challenges using identical velocity integration limits at all heights in a small isolated system and explicitly questions the collision-rate product $ff_1$ in the footnote, citing energy dependence among neighbouring molecules. This is a primary bridge back to ch. 24’s incoming-collision product. It is Loschmidt’s criticism, not a derivation of the modern statistical effect. [L I p. 140](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/157/), [L II p. 367](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/384/), [L III p. 287](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/292/), [L IV pp. 209, 225](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/214/), [IV p. 225](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/230/).
+
+### Boltzmann’s direct reply
+
+B p. 67 names Loschmidt and calls the thought “äusserst scharfsinnig erdacht” (exceptionally penetrating). It introduces the proposed universal integral sign $\int dQ/T\le0$, bodies as aggregations of points, and forces as functions of the relative configurations. P. 68 says positions AND velocities are needed to determine the motion. Start with a case for which the integral is nonpositive, then choose another set of initial conditions under the same force law. Pp. 68–69 together specify that every position equals its position at the original time $t_1$, all velocities have their directions reversed, and the integral changes sign along the retraced process. The p. 68 footnote, continued on p. 69, includes all directly or indirectly interacting bodies. P. 69 also explicitly makes an exception for force laws that do not meet the assumed reversibility. Preserve the two displayed signs as printed and avoid identifying the integral with the change of coarse-grained entropy of the entire system. At exact equality there is no strict sign change. [B pp. 67–69](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/71/).
+
+B pp. 70–71 then uses finitely many perfectly elastic balls in a closed vessel. A nearly uniform distribution can be reversed to become nonuniform. His lottery analogy compares a single draw of five ordinary numbers with the particular draw 1,2,3,4,5. The distinction is the size of the class of outcomes, and he proposes using the ratio of numbers of distributions to discuss equilibrium. This is a direct January 1877 statistical answer, complementary to the October count in the next report. His claims about eventual mixing and statements of vastly more outcomes do not supply a specified phase-space measure or establish time-dependent mixing from the force law. Quote the endorsed premise, not an inference that Boltzmann dismisses reversal altogether, when citing his p. 70 word “Sophisma.” [B pp. 70–71](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/74/).
+
+### Maxwell’s 1873 distribution with a potential
+
+M starts from elastic molecules of several species in a vessel with elastic sides. Each species experiences forces derived from a scalar potential, which may differ by species. Equations (4)–(5) give the stationary matching of incident and outgoing binary fluxes under the factored pair count. Equations (8)–(12) supply the local Gaussian coefficient $AM_i$ in the velocity exponent, treating finite external forces as negligible during an ideal instant of encounter. In (12) the constant $A$ is common to the species at a given position, before spatial constancy is shown. Equations (13)–(14) define particle displacement $d\mathbf r=\mathbf v\,dt$ and acceleration $d\mathbf v=-\nabla\psi_i\,dt$, so $\psi_i$ is the potential per unit mass. Taking the streaming derivative of $\log C_i(\mathbf r)+AM_i|\mathbf v|^2$ gives the cubic term $M_i|\mathbf v|^2\,\mathbf v\cdot\nabla A$ and the linear term $\mathbf v\cdot[\nabla\log C_i-2AM_i\nabla\psi_i]$. Requiring the expression to vanish at every velocity yields $\nabla A=0$ and $\nabla\log C_i=2AM_i\nabla\psi_i$. Equation (20) writes the resulting joint exponential as $\exp[AM_i(|\mathbf v|^2+2\psi_i+B_i)]$. Eq. (19) uses a factor of two outside the additive $B$ in the integrated logarithm, which can be absorbed into the definition of the species constant in (20). [M p. 537](https://archive.org/details/paper-doi-10_1038_008537a0/page/n0/mode/1up).
+
+The prose immediately under (20) prints $-3/(2A)$ for mean kinetic energy. Direct Gaussian normalization of (20) gives $-3/(4A)$ for $\langle M_i|\mathbf v|^2/2\rangle$. The printed expression happens to equal the mean of $M_i|\mathbf v|^2$. Eq. (21) prints $(-\pi/A)^{3/2}$, whereas the integral over the stated velocities gives $[-\pi/(AM_i)]^{3/2}$. This latter factor is independent of position for each species and can be absorbed into its normalization. Neither discrepancy changes the common temperature or the spatial dependence. The publisher’s heading “Forces of Any Kind” should be read through the potential requirement in the text. Momentum conservation in elastic binary collisions and frame choices are extra constraints that matter if one tries to prove uniqueness from only the paper’s squared-speed equation. The independent reconstruction below instead proves a stationary distribution and computes its conditional marginal. [M pp. 537–538](https://archive.org/details/paper-doi-10_1038_008537a0/page/n0/mode/1up).
+
+## Modern reconstruction and checks
+
+### Reversal at a specified time
+
+For a smooth solution on $[0,\tau]$ of the autonomous Newton equations $\dot q_i=p_i/m_i$, $\dot p_i=F_i(q)$ with positive constant masses, form
+$$q_i^{\mathrm r}(t)=q_i(\tau-t),\qquad p_i^{\mathrm r}(t)=-p_i(\tau-t).$$
+The minus sign in $\dot p_i^{\mathrm r}$ from the definition and the minus sign from the inner time derivative cancel. Thus
+$$\dot q_i^{\mathrm r}=-\dot q_i(\tau-t)=p_i^{\mathrm r}/m_i,\qquad
+\dot p_i^{\mathrm r}=\dot p_i(\tau-t)=F_i(q^{\mathrm r}).$$
+This comparison uses the same force law and assumes existence and uniqueness for the segment. Position-only forces need not be gradients for this result. The conservative case with $H(q,p)=\sum_i |p_i|^2/(2m_i)+V(q)$ is Hamiltonian. More generally a smooth autonomous Hamiltonian even in all canonical momenta satisfies $\partial_p H(q,-p)=-\partial_pH(q,p)$ and $\partial_q H(q,-p)=\partial_qH(q,p)$, proving the same result using Hamilton’s equations. The final state of the reversed segment is $(q(0),-p(0))$. It coincides with the initial phase point if $p(0)=0$, as in Loschmidt’s model, or after a second instantaneous momentum reversal. No intervention under the original dynamics alone has been proved. A wall or a binary impact in the ideal model can be included by applying specular reflection to the wall-normal velocity or relative normal velocity and using the inverse property of that reflection. Exclude singular contacts for which the continuation is not defined.
+
+For $F(q,v,t)$ the fixed protocol also has to obey $F(q,-v,t)=F(q,v,\tau-t)$ across the reversed interval. Autonomous forces even in velocity satisfy this. With a prescribed magnetic field the Lorentz term $e\,\mathbf v\times\mathbf B$ changes sign on changing $\mathbf v$ alone. Reversing the field along with the velocity gives the required parity of the magnetic force and canonical momentum must be transformed consistently with the potential. A drag law $-b\mathbf v$ is not invariant at fixed positive $b$. A driven boundary must trace its own reversed history, or be modeled as part of the closed mechanical system. A reversal of a reduced macroscopic dissipative equation has different assumptions from a reversal of all its underlying microscopic variables. If an observable $S_*(q,p)$ is even in momenta, its reversed endpoint increment is exactly minus the forward increment. A nonconstant such observable cannot be increasing on every trajectory of this class. This statement does not use an identity of $S_*$ with Boltzmann’s printed $\int dQ/T$ for an arbitrary microscopic path.
+
+### The conditional distribution in a gravity column
+
+Take a dilute classical ideal gas of one species of molecule of mass $m$, in a cylinder of constant area $A_c$ and height $L$, with static uniform gravity and a canonical equilibrium at constant $T>0$. Here $z$ is height above the bottom, opposite to Loschmidt’s positive direction in his conjectured law. Let $\beta=1/(k_BT)$. For $0\le z\le L$ the joint density with respect to $dz\,d^3v$ is proportional to
+$$F(z,\mathbf v)=C e^{-\beta m g z}e^{-\beta m|\mathbf v|^2/2}.$$
+This is stationary in streaming. Indeed $v_z\partial_zF-g\partial_{v_z}F=(-\beta mg v_z+\beta mg v_z)F=0$. It is even under specular wall reflection. At a local elastic encounter the product of the Gaussian factors stays the same because the sum of the kinetic energies stays the same. Thus this check proves the candidate’s stationarity under those assumptions. It does not prove convergence from all initial data.
+
+Normalize in velocity at fixed height. The spatial factor cancels:
+$$
+f(\mathbf v\mid z)
+ =\frac{F(z,\mathbf v)}{\int_{\mathbb R^3}F(z,\mathbf w)\,d^3w}
+ =\left(\frac{\beta m}{2\pi}\right)^{3/2}e^{-\beta m|\mathbf v|^2/2}.
+$$
+Hence $\langle\tfrac12 m v_j^2\rangle_z=1/(2\beta)$ for each Cartesian component, and the mean translational kinetic energy is $3/(2\beta)$ at every height. The integrated particle number density obeys $n(z)=n(0)e^{-\beta mgz}$, with $n(0)=N\beta mg/[A_c(1-e^{-\beta mgL})]$ for $g>0$ and the continuous zero-gravity limit $N/(A_cL)$. Then $p=n/\beta$ gives $dp/dz=-mgn$. For Maxwell's historical Eq. (20) set $\beta=-2A$ and $\psi=gz$, giving the same conditional distribution by factorization. Use $A_c$ for cylinder area to avoid confusion with Maxwell’s exponent $A$.
+
+In a finite isolated system with fixed total energy $E$ and zero potential at the bottom, a particle at $z$ must have $m|\mathbf v|^2/2\le E-mgz$ when the remaining energies are nonnegative. A position-independent velocity support cannot be inferred for that constrained ensemble. This answers the specific support distinction in Loschmidt IV p. 225 without proving his proposed gradient. Another exact distinction bears on the p. 138 procedure. For crossings of a level, the sampling measure for an otherwise Maxwellian gas has density proportional to $|v_z| f(\mathbf v\mid z)$ instead of $f(\mathbf v\mid z)$. The weighting arises from the crossing thickness $|v_z|dt$ during $dt$. Its $v_z^2$ moment is $2/(\beta m)$ instead of $1/(\beta m)$. The two horizontal moments remain $1/(\beta m)$, so a mean kinetic energy calculated per crossing is $2/\beta$, while the instantaneous conditional value is $3/(2\beta)$. Both lack a height dependence in the canonical column. This is an exact modern illustration of the difference in the samples, not a claim that Loschmidt adopted the canonical ensemble.
+
+### Why a bijection of paths does not give identical conditional probabilities
+
+Let $\Phi^t$ be a reversible Hamiltonian flow with conserved phase-space measure $\mu$ and $R(q,p)=(q,-p)$ its measure-preserving reversal. For macroscopically distinct regions $X,Y$ left invariant by $R$, the map $R\Phi^t$ sends every path start in $X\cap\Phi^{-t}Y$ to a start in $Y\cap\Phi^{-t}X$, bijectively and with the same measure. If conditioning the initial state uniformly on each region (relative to $\mu$), then
+$$
+\mu(X)\,P(Y\mid X;t)=\mu(Y)\,P(X\mid Y;t).
+$$
+The transitions are paired, but their normalizations differ. Selecting only reversed endings of paths from $X$ produces an ensemble inside $Y$ biased toward returning to $X$. Choosing all initial states in $Y$ with its conditional measure answers a different question. Equal conditional probabilities are not implied by the pairing. It also does not give the absolute forward probability or a relaxation time. Three distinct later ideas fit without confusion: selection of the ensemble of initial data, the factorization of incoming pairs, and counting the microscopic realizations of a macrostate.
+
+A finite calculation illustrates the denominators. Follow six equally spaced phase points on a harmonic-oscillator orbit for a sixth of a period, labeling them by angle indices $0$ through $5$. The forward step adds one modulo six and reversal sends $k$ to $-k$. Let $X=\{0\}$ and $Y$ be the other five points. There is precisely one forward trajectory from $X$ to $Y$ and one from $Y$ to $X$, but the respective probabilities are $1$ and $1/5$. This example is a reversible permutation sampled on a mechanical orbit. It displays a conditional frequency difference and has no mixing dynamics. In a real Boltzmann collision calculation, reversing an outgoing correlated pair interchanges it with an incoming pair. A product assumption imposed on the latter is an additional statistical condition and need not survive this reversal.
+
+### Thomson’s appendix under its own assumptions
+
+For two independent sets of positions with counts $N_O=2\times10^{12}$ and $N_N=8\times10^{12}$, the selected complete separation has $P=(1/5)^{N_O}(4/5)^{N_N}$. Thus $\log_{10}(1/P)= [10-26\log_{10}2]\times10^{12}=2173220112736.488924\ldots$, whose floor plus one is $2173220112737$ digits in the integer part. Thomson’s “about” $2173220000000$ is consistent at the quoted precision. For exact proportional occupancy, each species has the binomial mode at $n(1/5)$ for these particular $n$. The leading Stirling probability is $[2\pi (1/5)(4/5)\sqrt{N_ON_N}]^{-1}$, whose reciprocal is $4.02123859659\times10^{12}$, matching the printed $4021\times10^9$ at stated precision. Point probabilities depend on the placement assumptions and the specification of the event. Neither number supplies a time scale under deterministic collisions.
+
+## Ledger rows for integration
+
+| ID | Evidence and tier | Locator | Filing language and qualification |
+|---|---|---|---|
+| L28-R01 | D / IMG. William Thomson states reversal for abstract dynamics. | T p. 441 n0, byline signed at p. 444 n3. | Print 9 Apr. 1874. Every particle retraces at equal speed. Restrict to reversible force laws. |
+| L28-R02 | D / IMG. Thomson compares heat equalization in an insulated bar to molecular motion and reversal in a gas. | T pp. 442–443 n1–2. | The perfectly elastic model is reversed at approximate equalization, with equal elapsed time back to the original temperature distribution. The historical demons are a distinct sorting intervention. |
+| L28-R03 | D / IMG with recomputation. Thomson gives extreme and modal probability examples. | T pp. 443–444 n2–3. | Binomial count under dilute independent-placement hypotheses. Sign and time-sampling cautions in the report. First nitrogen-only display differs from the correct combined product. |
+| L28-R04 | D / IMG. Loschmidt presents first gravity paper and constructs Fig. 9. | L I vol. 73, session record p. 85 c94, article pp. 137–138 c154–155. | 27 Jan. 1876 is the presentation, not a date of issue. One atom is dropped from rest, the remaining atoms begin at rest, and the initial total mechanical energy above the bottom reference is $mgh$. |
+| L28-R05 | D / IMG. Loschmidt reverses every atomic velocity after $\tau$. | L I p. 139 c156. | The reverse endpoint after another $\tau$ is the original rest state. Separate the mechanics from the universal extrapolation and from actual spontaneous recurrence. |
+| L28-R06 | D / IMG. Loschmidt proposes a conjectural temperature law and later qualifies its demonstration. | L I p. 140 c157 and L IV p. 209 c214. | $T_z=T_0+az$, $z$ positive downward, is conjectural as a general law. Part IV says a demonstration for gases had not succeeded. |
+| L28-R07 | D / IMG. Part II uses Burbury’s work, and III and IV have verified first-print limits. | L II pp. 366–367 c383–384, III p. 287 c292, IV pp. 209 and 225 c214 and 230. | II presented 9 Mar. 1876, III presented 8 Feb. 1877, IV presented 5 July 1877, vol. 76 bound title dated 1878. Use of print, not a documented meeting. |
+| L28-R08 | D / IMG. Boltzmann explicitly credits and restates Loschmidt’s observation. | B pp. 67–69 c71–73, 11 Jan. 1877 session c63. | “äusserst scharfsinnig erdacht.” Reverse the original terminal velocities as new initial data. All interacting points enter. The printed integral reverses sign within his force-law assumptions. |
+| L28-R09 | D / IMG. Boltzmann replies with relative counts, later papers separate. | B pp. 70–71 c74–75. | Fewer choices give a markedly nonuniform distribution. A rare selected initial condition remains admissible. No dynamical relaxation time follows from this count. |
+| L28-R10 | D / IMG. Maxwell prints the common inverse-temperature parameter in a joint distribution and concludes uniform temperature. | M p. 537 n0, (12)–(21), p. 538 n1 signature. | 23 Oct. 1873, finite forces derived from scalar potentials. Keep the direct image readings of the factor of two in the mean energy and the mass missing from (21) distinct from the normalized form. |
+| L28-R11 | D / IMG. Maxwell explicitly acknowledges Boltzmann’s method in the same issue’s earlier letter. | M2 pp. 527–528 n0–1. | Letter signed J. CLERK-MAXWELL. Use of work and first-person report of 20 Sep. 1873 submission to British Association. No personal visit or contact inferred. |
+| L28-R12 | D / IMG. Loschmidt questions uniform velocity bounds and the incident pair product. | L IV p. 225 c230 and footnote. | Vol. 76 with 1878 bound title. His criticism names dependence of neighbouring kinetic energies. Scope of the modern check is finite energy support and the different measures of a fixed-height sample and a crossing sample. |
+
+## Decision and continuity for Chapter 28
+
+Use Thomson's stamped issue date and back-of-article signature to complete the handoff from ch. 24. This report has authenticated the full April issue article, not converted Knott's undated pencil note into an 1867 act. Read Maxwell's earlier isothermal prediction in the conservative-force model beside Loschmidt's gravity dispute. Attach the reversal to the precise point in Loschmidt's Part I, and connect the proof of the reversed trajectory to Boltzmann's January two-sided sign argument before deriving any probability. Connect the outgoing/incoming correlation distinction to ch. 24 and the conditioned-count calculation to the independent October 1877 combinatorics. Ch. 27's Gibbs equilibrium criteria explain how to recognize an equilibrium comparison of already specified states. The chapter 28 trajectory question asks which states a system is likely to visit from a specified class of initial conditions.
+
+## Unresolved or bounded by the evidence
+
+- Thomson's original undated pencil annotation and any connection from his printed argument to Loschmidt are unestablished here. Knott's period-later editorial print and Marston's account are identified separately. No original Thomson–Loschmidt correspondence was inspected. The Royal Society of Edinburgh named proceedings article was checked in its catalogue and opening text, while its original minutes date is cited here through Marston. No claim of priority over all earlier notes or texts follows.
+- The exact Vienna issue dates and whether individual offprints already circulated on any given day remain unestablished. Loschmidt II p. 367 calls the earlier paper “Sitzb. der k. Akad. Febr. 1876,” while the session minutes and Part I contents record presentation on 27 January. The former is a reference to the previous print and does not override the contemporary presentation record or prove an exact issue date. The separate Anzeiger notices reported in the Masaryk list were not imaged for this task.
+- The page 535 forward reference in Maxwell's letter was compared against the two signed article prints. The entire October issue was not mapped to reconstruct how that reference entered. The missing mass factor and mean-energy discrepancy were checked against the equations on the same page. No editorial correction in a later reprint is claimed.
+- Loschmidt's actual source citation at I p. 136 names Maxwell’s “Dynamical Theory of Gases,” *Philos. Magazine*, vol. XXXV (1868), p. 216. The same p. 136 sends the reader to p. 185 for the derivation, and the objection footnote on p. 137 sends the reader to p. 187 for (22) and (23). Neither should be attached to the 1873 Nature equation numbers. The precise magazine comparator for each page is outside the focused original-image sample here. Burbury’s 1875 paper is identified from Loschmidt’s citation, and no claim requiring the opened Burbury text is made.
+
+## REPORT 32.2 Boltzmann's reply, the finite urn and the continuum measure (file ch28-counting.md)
+
+STATUS: COMPLETE
+
+# Chapter 28. Boltzmann on reversal and the measure of permutability
+
+## Findings for Chapter 28
+
+S6b COUNTING. Ledger L28-P1 through L28-P19. Historical claims are IMG where the cited first printing was read. REC marks my reconstructions and computations. NO identifies unverified items. The two experiments with urns and the imagined gas examples are models, with no measured samples or error bars. No unverified verbatim quotation has been used.
+
+1. **D:Boltzmann:R10, confirmed with a qualification.** An Academy record on 11 January 1877 identifies the first paper. The reply to Loschmidt occupies II 75 §II, pp. 67–73. The Lotto comparison is on p. 71. Boltzmann concedes exceptional reverse starts and proposes comparing numbers of possibilities. Preserve his doubts on p. 73. The comparison needs a reference measure, and counting compatible endpoints alone gives no time to equilibrium.
+2. **R11, confirmed within a specified model.** The next paper is recorded on 11 October 1877, with bound volume dated 1878. Its first table counts equal energy steps. All 15 rows on p. 379 and the total 1716 pass. The alternative in p. 381 n. 1 changes even the winning row under equal sampling of surviving slips. Boltzmann himself changes to equal velocity volumes on p. 401 to get the three-dimensional law. The explicit limit order on pp. 407–408 matters.
+3. **R12, confirmed with a first-print correction.** P. 427 (61) integrates number density over position and velocity. The last unnumbered expression on that page prints $T^{2/3}$ inside the logarithm. Read $T^{3/2}$ there. Preserve the outer $2/3$ in (65) on p. 428. His $T$ is mean kinetic energy per molecule. Separate the reversible entropy calculation from the stronger proposed dynamical law.
+4. **Suggested episode.** Keep `7000000` and `0000007` side by side. The reader can test the p. 381 alternative before seeing its effect on the 15-row table. Then ask what replaces a slip in an actual three-dimensional gas. This takes the reader directly from the reference measure to p. 401 and (61).
+
+**Reproduction.** All five standard-library scripts in `code/ch28/step6-checks/counting/` passed when rerun with `python -B -X utf8`. `dates.py` checks the ordering and locators of transcribed records. `septets.py` tests every word and the urn laws. `optimizer.py` checks both worked modes and the approximations. `redistribution.py` tests the separate §IV urn. `measure.py` integrates the Maxwell form and checks the entropy coefficient. Scans consulted locally under `~/AppData/Local/Temp/claude/s/ch28/` in `sources/` and `counting/`. All article pages were obtained. The reading targets R10–R12, with no audit of unrelated sections or full collation against later editions.
+
+## D:Boltzmann:R10–R12. Witnesses and dates
+
+**IMG.** Vienna, *Sitzungsberichte der kaiserlichen Akademie der Wissenschaften*, mathematisch-naturwissenschaftliche Classe, zweite Abtheilung. First-print scans on the Austrian Academy viewer. In each article the one-based viewer canvas is the printed page plus four. No image reproduced. CC BY-SA scans consulted for text. The Academy's [1877 Anzeiger](https://archive.org/details/anzeigerderkaise141877kais) and [1878 Anzeiger](https://archive.org/details/anzeigerderkaise151878kais) are cited by issue, printed page and one-based image in the Internet Archive PDF. OCR served only to find pages.
+
+**P6.** Ludwig Boltzmann, *Bemerkungen über einige Probleme der mechanischen Wärmetheorie*, [75, II, 62–100](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/66/), canvases 66–104. [Issue 1](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/8/), January 1877. [Volume title](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/2/) Vienna 1877. [Meeting p. 59](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/63/) and *Anzeiger* 1877, II, pp. 9–10, PDF 35–36, session **11 January 1877**. The latter reports the paper sent by Ludwig Boltzmann in Graz and describes the inquiry into proofs of the second law. *Anzeiger* 1877, XVII, session 5 July, pp. 153 and 162, PDF 181 and 190, reports appearance of II 75, issues 1 and 2, January and February.
+
+**P7.** L. Boltzmann, *Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung, respective den Sätzen über das Wärmegleichgewicht*, [76, II, 373–435](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/377/), canvases 377–439. [Issue 8](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/362/), October 1877. [Volume title](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/2/) Vienna **1878**. [Meeting p. 359](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/363/) and *Anzeiger* 1877, XX, pp. 193 and 196, PDF 221 and 224, session **11 October 1877**. Boltzmann in Graz sent the paper, identified by title. *Anzeiger* 1878, X, session 4 April, pp. 75 and 81, PDF 97 and 103, reports appearance of II 76, issue 3, October 1877.
+
+**REC.** Issue 8 is the third of volume 76. The Academy's [75 manifest](https://viewer.acdh.oeaw.ac.at/viewer/api/v1/records/MN_2Abt_75_1877/manifest/) numbers issues 1–5 and the [76 manifest](https://viewer.acdh.oeaw.ac.at/viewer/api/v1/records/MN_2Abt_76_1877/manifest/) continues with 6–10. Use the two meeting dates for chapter joins. The Academy recorded the submissions on those dates. A speaker's physical attendance, postal dates, precise distribution days of issues and offprints remain **NO**. P7 p. 377 cites P6 p. 10 in a separate printing. Cite bound pages here. The Academy's notices report that issues had appeared and advertise separate printings generally. They do not date each offprint. `dates.py` checks the chronology and page offsets after transcription.
+
+**Reading basis.** Primary scans settle the wording here. All English renderings in this report are by this reviewer. No words taken from Sharp and Matschinsky, [2015 translation](https://doi.org/10.3390/e17041971), or from *Wissenschaftliche Abhandlungen* II. Where an error is flagged it belongs to the examined printing or to a specified mathematical reading. No emendation attributed to a later editor.
+
+## R10. The reply and the example of Lotto
+
+**IMG.** The direct reply is §II, [II 75, 67–73](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/71/), ending above §III on p. 73. The footnote about Clausius on p. 67 belongs to the preceding calculation on specific heat. On p. 67 Boltzmann names Loschmidt, praises the ingenuity of the objection, and says he will recast it. Cite these words as Boltzmann's account. The print supplies no dialogue.
+
+- **67–69.** He represents bodies by material points with forces depending on relative positions. Their actual paths require all initial positions and velocities. He tests a purported deduction of $\int dQ/T\le0$ independently of initial data. At time $t_1$ keep every position and reverse every velocity. The footnote spanning pp. 68–69 includes every direct and indirect interaction, ultimately the whole universe unless an isolated complex can be imagined. P. 69 qualifies the argument for other force laws. In his account the integral for the reversed history has the opposite sign, equality remaining equality.
+- **[70](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/74/).** He calls the tempting inference a sophism and moves to a finite, very large collection of perfectly elastic balls, immobile elastic walls and zero exterior force. More balls at the right than the left, or faster ones above and slower ones below, exemplify uneven arrangements. A reverse start from a nearly mixed state unmixes. Explicitly he concedes that absolute necessity of uniform mixing by a fixed time for every start cannot be established.
+- **[71](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/75/).** He compares an individual outcome to a particular five-number Lotto draw. He attributes the advantage of uniformity to vastly more ways of being uniform and argues there are far more starts giving a uniform than a nonuniform distribution after a specified long time. He also expects later mixing even in the exceptional case. He *proposes* calculating probabilities by relative numbers. The count is still to come. Avoid replacing this with a comparison of absolute numbers of exact paths between two fixed macrostates.
+- **[72–73](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/76/).** He says the sign connection has been established in some special cases. An oxygen and nitrogen mixture separating cleanly into lower and upper halves after a month is a thought experiment, hardly likely in practice but possible. He attributes a proof of the usual sign to probability, speculates symmetrically about a remote past and future and voices doubts about applying the law to the universe. P. 73 explicitly nuances the return as the opposite of the initial state.
+- **[II 76, 373–374](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/377/).** P7 recalls $E$ and revisits the Lotto passage with changes in wording, punctuation and number spacing. Use the P6 text for any January quotation. P7 proposes identifying thermal equilibrium with the most probable state. Its introductory language about entropy and probability must be read with the later logarithm and §§II, V.
+
+**REC.** For regular unique solutions of $M\ddot q=F(q)$, $q_R(s)=q(t_1-s)$ has the same acceleration law and ends at $(q(0),-\dot q(0))$. For ideal balls include reversible impact rules and exclude ambiguous multiple contacts. The thermodynamic sign reversal further presumes the heat increment reverses and the comparison temperature stays even. Preserve the printed unclosed integral as his formulation. The modern Clausius inequality with heat into a system has $\oint\delta Q/T\le0$ for cycles with boundary temperature suitably defined. It gives no general nonpositive bound on the heat integral along an arbitrary open process.
+
+For an invariant finite phase measure $\mu$, flow $\Phi_t$ and a measure-preserving reversal $R$ with $R\Phi_t=\Phi_{-t}R$, take sets $A,B$ even under reversal. The involution $R\Phi_t$ pairs $A\cap\Phi_{-t}B$ with $B\cap\Phi_{-t}A$. Their measures coincide. For positive-measure sets the respective conditional fractions satisfy $\mu(A)P_t(B\mid A)=\mu(B)P_t(A\mid B)$. A large mixed set permits a very small reverse *fraction* even when most of a small prepared set mixes. By itself a volume ratio cannot ensure that most do mix. For continuous data, replace a literal count of points or an asserted infinite ratio by a specified measure and resolution. P6 supplies neither a mixing theorem nor a recurrence time.
+
+## R11. What the slips count
+
+**IMG.** Vienna II 76, [377–378](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/381/), [379](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/383/), [380–381](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/384/), 382–386. Boltzmann explicitly brackets how a distribution came about. He tries a schematic gas with energies $0,\varepsilon,\ldots,p\varepsilon$ and maximum $P=p\varepsilon$. Its $n$ distinguishable places are the first molecule, second molecule, etc. A *Complexion* assigns a digit to each place. Allowed words have sum $\lambda$ and total kinetic energy $L=\lambda\varepsilon$. The sorted string records a *Zustandsvertheilung*. Its $w_j$ count the occurrences of digit $j$. Permuting positions within each group of identical digits changes nothing. Hence, in the notation of pp. 384–385 (1)–(3),
+
+$$
+\sum_{j=0}^p w_j=n,\qquad \sum_{j=0}^p j w_j=\lambda,\qquad
+\mathfrak P(w)=\frac{n!}{\prod_j w_j!},\qquad
+J=\sum_{\rm allowed\ w}\mathfrak P(w),\qquad W(w)=\mathfrak P(w)/J .
+$$
+
+The last equality for probability presupposes **equally likely allowed ordered assignments**. Upright-looking italic $P$ is an energy ceiling. Fraktur $\mathfrak P$ is permutability. The $W$ introduced on p. 384 is normalized. Multiplicity and probability give identical rankings on one fixed sample space, but $\log J$ can change when the constraints change.
+
+### A check of every printed line
+
+IMG p. 379 has $n=p=\lambda=7$, $L=P=7\varepsilon$. The printed entries are the sorted string and the count. The occupancy column and reduced probability are REC, independently checked by exhaustive enumeration in `septets.py`. Each digit in that column counts members of one energy class, starting at zero.
+
+| Row | Sorted string | $w_0\ldots w_7$ | $\mathfrak P$ | $W$ |
+|---:|:---:|:---:|---:|---:|
+|1|0000007|60000001|7|7/1716|
+|2|0000016|51000010|42|7/286|
+|3|0000025|50100100|42|7/286|
+|4|0000034|50011000|42|7/286|
+|5|0000115|42000100|105|35/572|
+|6|0000124|41101000|210|35/286|
+|7|0000133|41020000|105|35/572|
+|8|0000223|40210000|105|35/572|
+|9|0001114|33001000|140|35/429|
+|10|0001123|32110000|420|35/143|
+|11|0001222|31300000|140|35/429|
+|12|0011113|24010000|105|35/572|
+|13|0011122|23200000|210|35/286|
+|14|0111112|15100000|42|7/286|
+|15|1111111|07000000|1|1/1716|
+
+**Verdict.** No erroneous row. The note attached to row 15 explains ordering. The first worked list on p. 380 skips $w_1$ in the string of zeros for row 1. Supply $w_1=0$ explicitly, as six zeros and one seven already exhaust the seven places. The denominator on p. 380 is correct. Independently, $J=[z^\lambda](1+z+\cdots+z^p)^n$. When $p\ge\lambda$ this counts all weak compositions, so $J=\binom{n+\lambda-1}{n-1}=\binom{13}{6}=1716$. The first two rows have odds $7:42$. The unique mode, row 10, has $7!/(3!2!1!1!)=420$ orderings and probability below a quarter. An exactly equal share of the energy is the rarest row here.
+
+### P. 381. Rejecting a draw and pruning the urn answer different questions
+
+**IMG pp. 380–382.** Boltzmann puts infinitely many equal slips of each numeral in the urn, draws seven in sequence, returns the batch and repeats often. He discards entire batches whose total is wrong. He treats each admissible word as equally frequent before sorting. Read this as a limiting frequency. The note divides by the total number of septets, which must here mean the *retained* septets to agree with pp. 378, 380, 384.
+
+**REC.** Idealize as independent equiprobable digits. A rigorous version of the infinite supply starts with $m$ slips per numeral. Drawing within one batch without replacement gives word probability $\prod_j(m)_{w_j}/(8m)_7$, with falling factorials. It tends to $8^{-7}$ as $m\to\infty$. Finite supplies generally weight distinct histograms differently. In the limit the chance of acceptance is $1716/8^7=429/524288$. Conditioning divides out that factor, leaving $1/1716$ per accepted word. Equal one-place marginals alone would not suffice.
+
+**IMG [381 n. 1](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/385/).** In the alternative the author removes every slip making completion impossible, leaving all other slips unchanged. After a six, retain just zeros and ones. After six zeros, retain only sevens.
+
+**REC, a substantive defect in that alternative.** Under equiprobable surviving numerals, `7000000` has weight $1/8$, since a first seven forces all remaining places. `0000007` has weight $8^{-6}$, since each of the first six zeros is drawn from eight choices and the last seven is forced. The ratio is $8^5=32768$ within a single row. Summing over the place of the seven gives row 1 weight $\sum_{i=1}^6 8^{-i}+8^{-6}=18725/131072$, versus $7/1716$. Exhaustive rational addition changes even the mode to row 2, `0000016`, at $367213323/2202927104\approx0.16669$. Row 10 falls to about $0.08415$. The error leaves the main rejection procedure and the multinomial count intact.
+
+A modern repair, absent from this note, uses completion counts $C(k,r)=[z^r](1+z+\cdots+z^p)^k$ for $k$ unfilled positions and remaining sum $r$. Give feasible digit $d$ probability $C(k-1,r-d)/C(k,r)$. Their sum is one by conditioning on the first digit. Multiplication telescopes to $C(0,0)/C(n,\lambda)=1/J$. Here for $k>1$ use $\binom{r-d+k-2}{k-2}/\binom{r+k-1}{k-1}$, with the last digit forced.
+
+**IMG and REC.** The note also proposes averaging $w_j$ over *all complexions*. For $n\ge2$, $p\ge\lambda$ the mean is $n\binom{\lambda-j+n-2}{n-2}/J$ for $0\le j\le\lambda$, zero above. Fix one digit and count the remaining completions, then sum over positions. In this example the means start with $42/13,49/26,147/143$. They differ from the modal counts. With $\lambda/n\to\rho>0$, the zero-digit fraction tends to $1/(1+\rho)$ and the ratio of successive mean fractions $(\lambda-j)/(\lambda-j+n-2)$ tends to $\rho/(1+\rho)$ at fixed $j$. This gives a geometric law under these assumptions. It does not supply the three-dimensional velocity measure.
+
+### Two adjacent printing or argument cautions
+
+- **IMG [384](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/388/), REC.** In a digression about Oskar Emil Meyer, Boltzmann displays $\prod_i (kF_i)!/\prod_i F_i^{kF_i}$ as proportional to the chance of unordered counts, with a square-root product below. For normalized independent sampling probabilities $F_i$ and integral counts $kF_i$, the law is $k!\prod_i F_i^{kF_i}/\prod_i(kF_i)!$. The displayed ratio is inverted under that reading. With four draws the chances at their means for $(1/4,3/4)$ and $(1/2,1/2)$ are $27/64$ and $3/8$. The printed ratio reverses the order. The surrounding sampling from a much larger population would need a hypergeometric correction if done literally without replacement. This criticism concerns the subsidiary comparison as printed, independent of (3). No inference about Meyer's own text.
+- **IMG [385–386](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/389/).** The top of p. 386 says greatest for $M_1$, against the preceding and following minimizations. The denominator must be minimized. No claim here about compositor versus author.
+
+## R11 continued. From a finite maximum to a density
+
+### Which approximations can be used
+
+**IMG.** II 76 pp. 385–391. Minimize the log denominator $M=\sum l(w_j!)$ in (4). Extend factorials by $\Gamma(w_j+1)$ in (4a). Under the two constraints the interior conditions give $\psi(w_j+1)+h+kj=0$ with $\psi=(\log\Gamma)'$ in modern notation. The successive differences in (5) are constant. Neglecting the small corrections to $\log w_j$ at large occupancies gives the constant ratio (6c) and $w_j=w_0x^j$ (7), with (8)–(9) fixing the two parameters. The leading second variation of the denominator's logarithm on p. 391 is $\sum(\delta w_j)^2/w_j>0$ for a nonzero variation at positive entries. Neither continuous problem solves arbitrary integer cases by rounding.
+
+**IMG with REC corrections.**
+
+- [387](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/391/) (6a)–(6b) gives a negative half-log term for the stated remainder $\varphi(w)=\log\Gamma(w+1)-w(\log w-1)-\tfrac12\log(2\pi)$. It should be $+\tfrac12\log w+1/(12w)+O(w^{-3})$, with leading derivative $+1/(2w)$. Its continuous extension at zero is $-\tfrac12\log(2\pi)$. The large-$w$ expansion cannot be used there. Use $0!=1$ exactly. P. 388 says minimum for the ratio (3), which must be maximized. The leading geometric law survives.
+- [390 (14), detail](https://viewer.acdh.oeaw.ac.at/viewer/api/v1/records/MN_2Abt_76_1877/files/images/0038__00000018.tif/pct:2,69,92,16/1200,/0/default.jpg) prints $(1-x)^{p+1}$ in the denominator. Sum (8) or use (10) to obtain $w_0=n(1-x)/(1-x^{p+1})$. At $x=1$ use $n/(p+1)$ for mean digit $p/2$. The author's regime on p. 390 puts the mean well below that. For unbounded levels at fixed positive mean $\lambda/n=\rho$, $x=\rho/(1+\rho)$ and $w_j=n(1-x)x^j$ as in (15) on p. 391. His binomial for $J$ there applies with a nonbinding cap. For the further approximation $J\sim\lambda^{n-1}/(n-1)!$, expand the exact product $\prod_{j=1}^{n-1}(1+j/\lambda)$. Relative accuracy follows for $n^2/\lambda\to0$. The weaker $\lambda/n\to\infty$ need not give relative accuracy.
+- **[392–394](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/396/).** For $n=p=\lambda=7$, (16) is $6x^9-7x^8+2x-1=0$. Solve the mean equation before clearing denominators to avoid the spurious double root $1$. P. 393 gives $0.5088742\ldots$. One Newton step from his $0.5078125$ gives $0.5088724133$ and the converged root is $0.508873367694$. The printed decimals for $w_0,\ldots,w_7$ sum to seven with digit sum $6.9989$. Recomputed values are $3.453415,1.757351,0.894269,0.455070,0.231573,0.117841,0.059966,0.030515$. Independent nearest-integer rounding gives six places and four units. Raising $w_3$ from zero to one restores both constraints, yielding row 10, as p. 394 does. In the subsequent [unbounded example](https://viewer.acdh.oeaw.ac.at/viewer/api/v1/records/MN_2Abt_76_1877/files/images/0038__00000022.tif/pct:4,40,91,12/1200,/0/default.jpg) read $w_1=w_0/2=1.75$ for the printed $w_9/2$.
+- **394–395.** For $n=13,\lambda=19$ and unbounded levels, use $(169/32)(19/32)^j$. E.g. $w_2=1.8618469\ldots$, printed $1.86815$. Of 471 possible sorted strings the unique leader is `0000011122345` with 4,324,320 assignments. The next three counts are 3,603,600, 2,702,700 and 2,702,700 as implied by the four factorial calculations on p. 395. `optimizer.py` enumerates them.
+
+### Modern optimization and the order of limits
+
+**REC.** Take $K$ fixed cells with values $e_i$, positive weights $g_i$ and frequencies $q_i=w_i/n$. For an integer degeneracy $g_i$, splitting cell $i$ into that many equally weighted subcells contributes $g_i^{w_i}$. Arbitrary positive weights give the corresponding relative masses. Conditional on a feasible mean $\bar e$, the log weight per molecule, up to normalization common to all choices, is
+$$
+\frac1n\log\left(\frac{n!}{\prod_i w_i!}\prod_i g_i^{w_i}\right)
+=H_g(q)+O\!\left(\frac{K\log(n+1)}{n}\right),\qquad
+H_g(q)=-\sum_i q_i\log(q_i/g_i).
+$$
+This follows by summing $\log k!=k\log k-k+O(\log(k+1))$ for positive $k$, treating zeros exactly. Impose $\sum q_i=1$, $\sum e_i q_i=\bar e$. Setting the first variation to zero gives
+$$
+q_i^*=\frac{g_i e^{-\beta e_i}}{\sum_j g_j e^{-\beta e_j}}.
+$$
+For an interior mean and nonconstant energies, the mean decreases continuously with $\beta$, with derivative $-\operatorname{Var}_{q^*}(e)<0$, and sweeps between the extremes. At an extreme, restrict to that level and distribute in proportion to its weights. For every allowed $q$ at the interior mean, substitution yields $H_g(q^*)-H_g(q)=\sum q_i\log(q_i/q_i^*)\ge0$ by convexity of $s\log s$, with equality only at $q^*$. For $g_i=1$, $e_i=i\varepsilon$ this gives (7) with $x=e^{-\beta\varepsilon}$. This gives the leading exponential rate. The factorial identity remains necessary for exact finite counts.
+
+For equally spaced finite levels and a fixed interior mean, take feasible $n$ with integral total digit sum. Round the occupations for $j\ge2$ and solve the remaining two equations in $w_0,w_1$. Their errors are bounded for fixed $p$ and eventually both are positive. Thus feasible types approach $q^*$. More generally require a feasible approximating sequence, or use a mean window shrinking slowly enough to contain such types. Exact irrational constraints can obstruct approximation. Compactness gives a positive entropy gap outside any fixed neighborhood. The at most $(n+1)^K$ types cannot overcome exponential suppression. Thus maximizing types converge and the conditional measure concentrates on neighborhoods. This proves a static claim only.
+
+**IMG and REC.** [II 76, 396–400](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/400/), (19)–(29). First he keeps equal numbers of slips in equal **energy** intervals. Put $\mu=L/n$, $X=j\varepsilon$ and $x=\mu/(\mu+\varepsilon)$. As $\varepsilon\to0$ at fixed positive $\mu$ and $j\varepsilon\to X$, $(1-x)x^j/\varepsilon\to e^{-X/\mu}/\mu$. P. 397 sets $w_j=\varepsilon f(j\varepsilon)$. In (25)–(27) minimize $\int f\log f\,dX$ with $\int f=n,\int X f=L$ over $[0,\infty)$. Variation yields (28) $f=Ce^{-hX}$ with $h=1/\mu,C=n/\mu$. The second variation is $\int(\delta f)^2/f\,dX$. For a single molecule divide this density by $n$ even where the print calls it a probability. With $X=m\omega^2/2$, (29) supplies the factor $m\omega\,d\omega$. Boltzmann says this works for the plane, whereas space needs $\omega^2\,d\omega$.
+
+**IMG.** [401–403](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/405/), (30)–(36). Now each rectangular velocity cell of widths $\varepsilon,\zeta,\eta$ receives equal prior weight. A cell has occupancy $w_{abc}=\varepsilon\zeta\eta f(a\varepsilon,b\zeta,c\eta)$. In (31) the denominator is the product over all three indices. With $d^3c=du\,dv\,dw$ and $c^2=u^2+v^2+w^2$, the variational problem is
+$$
+\max \Omega=-\int_{\mathbb R^3} f\log f\,d^3c,\qquad
+\int f\,d^3c=n,\qquad \tfrac m2\int c^2f\,d^3c=L .
+$$
+P. 403 names this the permutability measure and refers back to earlier work for the solution. P. 404 warns that changing the urn changes the answer. On pp. 404–405 (41) motivates the measure by phase volume. In energy and angular variables the print includes $\sqrt X$ and an angular factor. P. 406 also considers a fixed center-of-mass velocity. Completing the square then gives a shifted Maxwellian, provided there is positive internal kinetic energy.
+
+**REC.** With Lebesgue velocity measure the maximizer is $f_*=n(a/\pi)^{3/2}e^{-ac^2}$ with $a=3m/(4\mu)$. The integrals are verified below. The entropy gap is $\int f\log(f/f_*)\,d^3c\ge0$ for compatible densities with finite entropy and second moment because $\log f_*$ is affine in $c^2$. This proves global optimality and uniqueness up to null sets. Spherical shells have volume $4\pi c^2dc=(4\pi\sqrt2/m^{3/2})\sqrt X\,dX$. Equal energy bins must therefore carry weights proportional to $\int_{\rm bin}\sqrt X\,dX$, including the bin at zero. The final interval wording on p. 405 about equal numbers between $x$ and $x+\sqrt x\,dx$ is unsafe if taken literally. A width proportional to $\sqrt x$ with equal weight would produce the inverse density. Use the Jacobian in the displayed transformation instead.
+
+For ordinary Hamiltonian motion the canonical field has zero divergence by cancellation of mixed derivatives. With fixed masses, momenta and Cartesian velocities differ by a constant Jacobian. Volume preservation holds for the full isolated system. It need not hold for a projected one-particle map through an interaction or for unrestricted forces such as velocity drag. It does not uniquely select a sampling law or imply approach to the most probable set.
+
+**IMG and REC.** [406–408](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/411/) expressly take $n$ and the occupancies large **first**, then shrink the widths and enlarge the index ranges. For a finite box and equal cell volume $\Delta$, write $f_i=w_i/\Delta$. To leading order
+$$
+\log\mathfrak P=n\log n-n\log\Delta-\sum_i\Delta f_i\log f_i+O(K\log(n+1)).
+$$
+For $F_i=f_i/n$ the per-particle expression is $-\log\Delta-\sum_i\Delta F_i\log F_i+o(1)$. Compare distributions at common resolution in fixed units. Removing $\log\Delta$ is essential for the continuum comparison. The constant multiplying $\log(2\pi)$ in the Stirling expansion on p. 407 also needs care. With $K=(2p+1)(2q+1)(2r+1)$ positive cells the net coefficient is $(1-K)/2$, whereas the page uses $-(p+q+r+1)$. It drops out at the fixed-grid leading order.
+
+A sufficient limiting prescription is to take the large-$n$ limit for each finite truncated grid, then refine on bounded boxes where $F,F\log F,c^2F$ have convergent Riemann sums, then remove the cutoff with uniformly negligible tails for all three. For the maximizers the discrete partition functions and energy numerators converge by those sums. On any compact positive inverse-temperature interval the Gaussian bounds, also after multiplication by $1+c^2$, control the tails. Bracket the unique positive limiting inverse temperature with two nearby values. The mean inequalities persist on sufficiently fine, large grids, forcing convergence of the fitted multiplier. A uniform prior over all unbounded velocities is a reference volume only. Arbitrarily fine cells at fixed particle number do not justify Stirling.
+
+**IMG.** Pp. 409–410, 413–415 extend the cell variables to generalized coordinates $p_i$ and associated momenta $q_i$ with species distinguished. Equation (49) uses a product over species, (51) an additive measure. P. 426 returns to one species. Do not carry over the auxiliary $N$ of p. 414 into p. 427, where $N$ counts molecules.
+
+### Another urn, another normalization
+
+**IMG and REC.** [422–426](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/426/). In this discarded example a ball now stands for a molecule. Give each of $\lambda$ successive energy units to an independently selected one of $n$ molecules with replacement. There are $n^\lambda$ equiprobable histories. For a sorted energy list with $w_j$ molecules receiving $j$ units, the number of labelings is $n!/\prod w_j!$. Each has $\lambda!/\prod(j!)^{w_j}$ histories. P. 425 counts $\lambda$ choices for which one molecule gets everything, where $n$ is required. P. 426 accordingly prints $\lambda!$ where the first numerator needs $n!$ and gives $(\lambda!)^2$ in the combined expression. Corrected probability is
+$$
+\frac{n!\lambda!}{n^\lambda\prod_j w_j!\prod_j(j!)^{w_j}} .
+$$
+As printed it sums to $\lambda!/n!$, masked by the choice $n=\lambda=7$ in the earlier example. `redistribution.py` finds sums $1/3,12,1$ respectively for $(3,2),(2,4),(7,7)$ as printed and one for all three corrected. Even correctly normalized, this distribution describes a different experiment from p. 379.
+
+## R12. Which integral, which temperature, which coefficient
+
+**IMG.** [II 76, p. 426](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/430/) opens §V with the force-free monatomic gas. Spatial uniformity had been taken for granted in the velocity calculation. Now include position. On [p. 427](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/431/) (61) reads, with $l$ denoting the natural logarithm as explained on p. 385,
+
+$$
+\Omega=-\int\!\!\int\!\!\int\!\!\int\!\!\int\!\!\int
+ f(x,y,z,u,v,w)\,l f(x,y,z,u,v,w)\,dx\,dy\,dz\,du\,dv\,dw .
+$$
+
+The [prose just below (61)](https://viewer.acdh.oeaw.ac.at/viewer/api/v1/records/MN_2Abt_76_1877/files/images/0038__00000055.tif/pct:5,12,88,14/1400,/0/default.jpg) prints $x$ in the last argument slot. The displayed equation, following list of variables, differential and equilibrium density all give $w$. Use $w$. The three position coordinates range over the vessel. Each velocity component ranges from $-\infty$ to $+\infty$. This is a one-molecule **number density** on six variables, integrating to $N$. The $N$-body ensemble would have a different domain. Here $T$ is mean kinetic energy per molecule, $m$ molecular mass and $V$ the volume. Put $c^2=u^2+v^2+w^2$.
+
+**IMG and REC.** The equilibrium form printed before (62) is
+$$
+ f_*=\frac{N}{V(4\pi T/3m)^{3/2}}\exp[-3mc^2/(4T)].
+$$
+With $a=3m/(4T)>0$, the velocity integral of the exponential is $(\pi/a)^{3/2}$. Its negative derivative with respect to $a$, divided by this integral, gives $\langle c^2\rangle=3/(2a)=2T/m$. Hence $\int f_* =N$, $\int (mc^2/2)f_*=NT$, and
+$$
+\Omega_*=\frac{3N}{2}+N l\!\left[V\left(\frac{4\pi T}{3m}\right)^{3/2}\right]-N lN. \tag{62}
+$$
+At fixed $N,m$, the print takes heat **into** the gas positive, $dQ=N\,dT+p\,dV$ (63) and $pV=2NT/3$ (64). Here $p$ is pressure. Direct differentiation gives the pair on [p. 428](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/432/),
+$$
+dQ=N\,dT+\frac{2N}{3V}T\,dV,\qquad
+d\Omega_* = +N\frac{dV}{V}+\frac{3N}{2}\frac{dT}{T}.
+$$
+
+**A first-print inconsistency.** The [last line of p. 427, enlarged](https://viewer.acdh.oeaw.ac.at/viewer/api/v1/records/MN_2Abt_76_1877/files/images/0038__00000055.tif/pct:5,84,88,13/1400,/0/default.jpg) prints $\int dQ/T=(2/3)N\,l(V\cdot T^{2/3})+C$. As printed its $dT/T$ coefficient is $4N/9$. Equations (62)–(64) and both differentials on p. 428 require $N$. Keep the outer $2/3$ and change the inner exponent to $3/2$ in a reconstruction. Say explicitly which line has been repaired. With the additive constant chosen at fixed $N$, p. 428 itself has the **correct**
+$$
+\int\frac{dQ}{T}=\frac23\Omega . \tag{65}
+$$
+The subsequent text specifies a reversible change, treated as equilibrium throughout or approached arbitrarily closely. In modern notation for two equilibrium endpoints,
+$$
+\int_1^2 \frac{\delta Q_{\rm rev}}{T}
+= N\log(T_2/T_1)+\frac{2N}{3}\log(V_2/V_1)
+=\frac23(\Omega_{*,2}-\Omega_{*,1}).
+$$
+At fixed volume a temperature doubling is a quick diagnostic. It gives $N\log2$, whereas the p. 427 line gives $(4N/9)\log2$. With modern absolute temperature $\Theta$ and $T=\tfrac32 k_{\rm B}\Theta$, this becomes $\Delta S=k_{\rm B}\Delta\Omega_*$. That unit conversion is REC. A fixed reference density inside the log changes (62) by a term proportional to $N$, harmless for these changes.
+
+**Scope.** IMG pp. 428–430. Boltzmann invokes the thermodynamic result for all participating bodies between equilibrium endpoints and also advances a stronger proposition for the permutability measure through unequilibrated states. He explicitly distinguishes the latter from situations in which he can compute thermodynamic entropy. He assumes the extension in formulating the general statement on p. 430. P. 435 treats its applicability to solids and liquids as probable and acknowledges mathematical difficulties. Neither the equilibrium calculation nor a static ordering of counts proves pathwise monotonicity for arbitrary reversible molecular data. Free expansion into the empty half on p. 430 illustrates the distinction. For unchanged $T$ the gas gains $N\log2$ in $\Omega_*$, even in a perfectly insulated idealization with zero heat input on that irreversible path. The reversible comparison gives $(2/3)N\log2$ in his entropy units.
+
+**Chapter 24 join, REC.** Chapter 24 (24.243), (24.246), (24.301)–(24.317) gives the 1872 $E$, II 66, p. 295 (17). Use $X=mc^2/2$ to avoid confusing the earlier energy with a position. In a homogeneous isotropic gas let $g(c)$ denote the new number density per unit volume and velocity volume, and $h(X)$ the old number density per unit volume and energy. Then
+$$
+h(X)\,dX=4\pi c^2g(c)\,dc,\qquad
+h(X)=A\sqrt X\,g(c),\quad A=4\pi\sqrt 2/m^{3/2}.
+$$
+Consequently, in fixed units,
+$$
+E=\int_0^\infty h(X)\left[\log\frac{h(X)}{\sqrt X}-1\right]dX,\qquad
+VE=-\Omega+N(\log A-1).
+$$
+At fixed volume and particle number, the signs are opposite. The 1872 nonincrease uses a product for incoming collision counts and the kernel symmetries of (13)–(14), under the regularity and integrability conditions in Chapter 24. A family of reversed outgoing pairs need not satisfy that product as incoming data. A bound and a derivative sign alone give no proof of convergence of the gas. P7 pp. 382–383 itself recalls the minimum of $E$. The equality of the new measure with a log count up to chosen additive terms is a limiting statement. Avoid identifying it with the log of a normalized probability across varying constraints. Reserve the formula $S=k\log W$ and the later meaning of its symbols for Chapter 34.
+
+**Check.** `measure.py` integrates over speed by Simpson quadrature in three unit systems and checks (62), (65), the 1872 sign relation, changes in $T,V$, and the failed exponent. At $N=7,V=3,T=2,m=1$ it obtains $7,14,26.8872859353,-13.7441010746$ for $\int f_*,\int X f_*,\Omega_*,VE$. Test data are invented for recomputation.
+
+## Ledger rows
+
+All locations below refer to the first-print edition and page map above. English translations are this reviewer's, with words divided across lines rejoined in the German. No tie found in the reply itself. Cataloguing a printed judgment separately leaves any independent evidence of a relationship for the lives report.
+
+### L28-P1
+- claim: The Academy recorded Boltzmann's P6 paper from Graz in the session of 11 January 1877. The January issue was reported as having appeared in the notice for 5 July. The bound title bears 1877.
+- class: document fact.
+- source: IMG, II 75, canvases 2, 8, 63, 66 and 104. Anzeiger 1877 II pp. 9–10 and XVII pp. 153, 162.
+- type: D.
+- note: Session date for the join. Precise release day NO. See `dates.py`.
+
+### L28-P2
+- claim: Boltzmann credits Loschmidt with the objection and praises its ingenuity.
+- class: judgement in print and use of work.
+- source: IMG, II 75 p. 67, §II opening, canvas 71.
+- type: D.
+- quote: “äusserst scharfsinnig erdacht”
+- translation: “conceived with exceptional acuity”
+- note: The praise concerns the objection. This is an explicit restatement in print, with no evidence here of a spoken exchange.
+
+### L28-P3
+- claim: P6 reverses velocities at fixed final positions under position-dependent forces, including all interacting bodies. The sign of the integral reverses.
+- class: model of the time.
+- source: IMG, II 75 pp. 67–69, canvases 71–73, including the continued footnote.
+- type: D.
+- note: The reversal argument presupposes reversible dynamics. His integral is printed without a circle.
+
+### L28-P4
+- claim: P6 tests the inference using finite elastic spheres and concedes exceptional initial conditions.
+- class: model of the time.
+- source: IMG, II 75 pp. 70–71, canvases 74–75.
+- type: D.
+- quote: “interessantes Sophisma”
+- translation: “interesting sophism”
+- note: His description of the inference. He explicitly allows unmixing under reversal.
+
+### L28-P5
+- claim: Boltzmann compares individual outcomes to Lotto and proposes using relative numbers to compute equilibrium probabilities.
+- class: historical claim.
+- source: IMG, II 75 p. 71, canvas 75. Compare II 76 pp. 373–374, canvases 377–378.
+- type: D.
+- quote: “wie im Lottospiele jede einzelne Quinterne ebenso unwahrscheinlich ist wie die Quinterne 1, 2, 3, 4, 5.”
+- translation: “as in Lotto every particular five-number combination is just as unlikely as the combination 1, 2, 3, 4, 5.”
+- note: First-print January wording. The October quotation varies. P6 supplies no counts here.
+
+### L28-P6
+- claim: P6 treats oxygen and nitrogen unmixing as possible and discusses the inferred past of an uneven gas and doubts about a universal extension.
+- class: historical claim.
+- source: IMG, II 75 pp. 72–73, canvases 76–77, above §III.
+- type: D.
+- note: Thought experiment and speculation. No measured finding.
+
+### L28-P7
+- claim: The Academy recorded Boltzmann's P7 paper from Graz at its session of 11 October 1877. The October issue is numbered 8 across the year and 3 in its volume. The volume title bears 1878. The notice for 4 April 1878 reports its appearance.
+- class: document fact.
+- source: IMG, II 76 canvases 2, 362, 363, 377, 439. Anzeiger 1877 XX pp. 193, 196 and 1878 X pp. 75, 81. Compare the two Academy manifests.
+- type: D.
+- note: Session date for the join. Exact day of issue and offprint NO. See `dates.py`.
+
+### L28-P8
+- claim: P7 recalls the minimum of the earlier E and sets up an equilibrium calculation independent of how the system reached its distribution.
+- class: historical claim.
+- source: IMG, II 76 pp. 373–374, 377, 382–383. Compare Chapter 24 (24.243), (24.246), (24.301)–(24.317).
+- type: D.
+- note: The comparison with the sign of the later measure is REC, subject to the density conventions in this report.
+
+### L28-P9
+- claim: Ordered energy assignments are counted by multinomial permutability. The normalized distribution probability is W. The example has 15 rows, J = 1716, and row 10 has 420 assignments.
+- class: definition and derivation.
+- source: IMG, II 76 pp. 377–381, 384–385 (1)–(3), 391. Table p. 379, canvas 383.
+- type: D.
+- note: Equal weights on admissible words. The worked first row omits a zero index on p. 380. All rows pass `septets.py`.
+
+### L28-P10
+- claim: The main urn argument discards completed batches with the wrong total and treats retained ordered outcomes as equally frequent.
+- class: model of the time.
+- source: IMG, II 76 pp. 380–382, canvases 384–386.
+- type: D.
+- quote: “jede Complexion gleich oft vorkommen”
+- translation: “each ordered assignment will occur equally often”
+- note: Interpreted in the idealized limit. See `septets.py`.
+
+### L28-P11
+- claim: A footnote proposes removing impossibilities after each draw and separately discusses averages over complexions.
+- class: model of the time.
+- source: IMG, II 76 p. 381 n. 1, canvas 385.
+- type: D.
+- quote: “alle andern Zettel unverändert in der Urne belassen”
+- translation: “leave all the other slips unchanged in the urn”
+- note: The bias, changed mode and repair by completion counts are REC. See `septets.py`.
+
+### L28-P12
+- claim: Boltzmann compares his sampling assumptions with those he attributes to Oskar Emil Meyer, distinguishing specified orders from unspecified orders.
+- class: judgement in print.
+- source: IMG, II 76 pp. 381–384, 415.
+- type: D.
+- note: The reciprocal check on p. 384 is REC. Meyer's text itself was outside this check.
+
+### L28-P13
+- claim: P7 relaxes the factorial problem using gamma functions, obtains a geometric approximation, returns to the seven-place example and considers thirteen places with nineteen units.
+- class: approximation.
+- source: IMG, II 76 pp. 385–396, (4)–(18).
+- type: D.
+- note: See the separate cautions on pp. 386–388, 390, 393–394. `optimizer.py` distinguishes exact counts from fitted values.
+
+### L28-P14
+- claim: Equal-width energy bins give an exponential in kinetic energy and the plane's speed factor. Equal velocity-volume cells supply the three-dimensional measure.
+- class: derivation in the historical model.
+- source: IMG, II 76 pp. 396–405, (19)–(41), especially pp. 400–401 and 403.
+- type: D.
+- note: The Jacobian and conditions for volume preservation are specified above. Treat the p. 405 interval wording with care.
+
+### L28-P15
+- claim: P7 discusses center-of-mass motion and takes large occupations before shrinking the velocity cells. Generalized coordinates and momenta enter the treatment of distinct species.
+- class: approximation and definition.
+- source: IMG, II 76 pp. 406–410, 413–415 (47)–(51).
+- type: D.
+- note: The proof with a finite grid, tail conditions and entropy gap is REC.
+
+### L28-P16
+- claim: In a different experiment Boltzmann draws molecules with replacement for successive energy units. He rejects this route to thermal equilibrium.
+- class: model of the time.
+- source: IMG, II 76 pp. 422–426 before §V.
+- type: D.
+- note: See the factorial correction and `redistribution.py`. It leaves the p. 379 table untouched.
+
+### L28-P17
+- claim: For a monatomic gas without exterior forces P7 introduces position and velocity in a six-variable number density and defines T by the mean kinetic energy of a molecule.
+- class: definition.
+- source: IMG, II 76 pp. 426–427, §V, (61)–(64), canvases 430–431.
+- type: D.
+- quote: “die mittlere lebendige Kraft eines Gasmoleküles”
+- translation: “the mean kinetic energy of a gas molecule”
+- note: The displayed density uses w in its final slot. The line of prose below (61) misprints x.
+
+### L28-P18
+- claim: At fixed N, with a choice of additive constant, equation (65) has the multiplier 2/3 for the reversible entropy comparison.
+- class: derivation in the historical model.
+- source: IMG, II 76 pp. 427–428, canvases 431–432.
+- type: D.
+- quote: “umkehrbare Zustandsänderung”
+- translation: “reversible change of state”
+- note: The outer coefficient survives. The exponent in the last line of p. 427 must be 3/2 by the following differentials. See `measure.py`.
+
+### L28-P19
+- claim: P7 distinguishes entropy at equilibrium endpoints from a stronger statement about increase of the measure away from equilibrium, illustrates with expansion and treats the extension to solids and liquids as probable.
+- class: historical claim.
+- source: IMG, II 76 pp. 428–430, 435, canvases 432–434 and 439.
+- type: D.
+- note: The proposed unrestricted dynamical conclusion goes beyond the calculation checked here.
+
+## REPORT 32.3 Sound measurements, heat ratios and Maxwell's ensemble (file ch28-heats.md)
+
+STATUS: COMPLETE
+
+# Heat ratios, mercury, and Maxwell’s fixed-energy systems
+
+## Witnesses
+
+| Key | Witness | Date and access |
+|---|---|---|
+| M75a | Maxwell, “On the Dynamical Evidence of the Molecular Constitution of Bodies,” [Nature 11, pp. 357–359](https://www.nature.com/articles/011357a0) | Issue of 4 March 1875. Original PDF images. |
+| M75b | Continued, [Nature 11, pp. 374–377](https://www.nature.com/articles/011374a0) | Issue of 11 March 1875 printed on p. 375. Original images, especially pp. 375–376. |
+| K75 | Kundt and Warburg, “Ueber die specifische Wärme des Quecksilbergases,” [Berichte 8(2), pp. 945–948](https://doi.org/10.1002/cber.18750080214) | July 1875 in Crossref. Bibliographic record and neighboring full article's citation. Exact meeting day unresolved. |
+| K76 | Kundt and Warburg, same title, [Annalen der Physik und Chemie 157, pp. 353–369](https://archive.org/details/sim_annalen-der-physik_1876_157_3/page/n0/mode/1up) | No. 3 of 1876, original images. DOI 10.1002/andp.18762330302, cumulative series vol. 233. P. 356 cites K75. Pp. 366–367 mark its seven determinations. |
+| B76 | Boltzmann, “Über die Natur der Gasmolecüle,” [Sitzungsberichte II 74, pp. 553–560](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_74_1876/556/) | Original images. P. 553 heading says presented 14 December 1876. Bound title leaf (canvas 2) reads Wien 1877. [Second scan](https://archive.org/details/sitzungsbericht138klasgoog/page/n568/mode/1up) has p. 553 at n568. |
+| M79 | Maxwell, “On Boltzmann’s Theorem on the average distribution of energy in a system of material points,” [Transactions of the Cambridge Philosophical Society 12, part III, pp. 547–570](https://books.google.com/books?id=Xf0IAAAAIAAJ&pg=PA547) | Original images read at pp. 547–550. P. 547 prints “Read May 6, 1878.” [Maxwell Foundation bibliography](https://www.clerkmaxwellfoundation.org/Bibliography.pdf#page=12) identifies journal publication as 1879. |
+| M90 | Maxwell, [Scientific Papers II (1890), pp. 713–741](https://archive.org/details/scientificpapers02maxwuoft/page/n745/mode/1up), Niven edition | Reprint, separate pagination. Pp. 714–715 agree in substance with original pp. 548–549 on the traversal premise and a sufficient steady ensemble. |
+
+M79 first-print images came from the Google Books standard page metadata for the cited volume and its corresponding public page links. Files maxfirst-p547.png through maxfirst-p570.png for selected pages are in the local sources cache. OEAW's scan has CC BY-SA terms. Use the scan as a reading witness and obtain any reproduced facsimile separately under the project’s public-domain rule. M90 is a possible figure witness with its reprint date explicit.
+
+## The predicted heat ratio
+
+M75b p. 375 counts three coordinates for the centre of mass and \(n-3\) for the configuration relative to it. The increments of translational kinetic, internal kinetic and potential energies are in the ratio \(3:(n-3):e\). His constant-volume specific heat contains \(n+e\) and the constant-pressure heat contains \(n+e+2\), with the same factor \(p_0v_0/(2J\,273^\circ)\) in both. Here \(v_0\) is the volume of unit mass, \(J\) reconciles dynamical and heat units and \(e\) is an unknown thermal increment ratio, positive under his potential-energy assumption. Solving \(1+2/(n+e)=1.408\) gives \(n+e=4.90196\). A point-particle gas gives 1.66, above those measurements, while a molecule with at least six available coordinates gives at most 1.33 under the same sign assumption, below them. Oxygen, nitrogen, carbonic oxide, nitrous oxide and hydrochloric acid are named. Maxwell calls this “the greatest difficulty yet encountered by the molecular theory.” Pp. 375–376 connect the additional motions to the evidence for vibration in spectra.
+
+B76 pp. 553–554 credits a generalization by Maxwell and Watson. \(m\) is the number of independent configuration variables. Define \(w\) as the translational increment per unit temperature. By the \(3:m\) partition the total kinetic increment is \(mw/3\). His \(k:1\) compares work against internal forces with the increment of the entire kinetic energy. Neglecting the inter-molecular potential-energy increment, \(C_V=(mw/3)(1+k)\). Expansion at constant pressure adds \(2w/3\). This gives the printed \(C_P/C_V=1+2/[m(1+k)]\). P. 555 acknowledges the mercury result and distinguishes five independent coordinates for a rigid body of revolution from six for an asymmetric rigid body. On pp. 558–559 a different quantity \(h\) for solids relates the heat increment to the kinetic increment. \(MV\) spans 5.22–6.9 for the cases stated before exclusions, and the inferred ratio spans 1.78–2.34. An approximately harmonic solid gives \(h=2\) from one kinetic and one potential square per independent coordinate. This comparison with published data is independent of the sound measurement.
+
+## Mercury and air from the observed lengths
+
+K76 p. 353 gives \(H/K=(2/3)/(k-1)\), with \(H\) the full increment and \(K\) the translational increment. Equation (1a) gives the differential version. The measurement uses the acoustic equation. Linearized mass conservation gives \(\partial_t\rho_1=-\rho_0\partial_xu_1\). Momentum balance gives \(\rho_0\partial_tu_1=-\partial_xp_1\). The adiabatic response \(p_1=(\partial p/\partial\rho)_s\rho_1\) then gives
+
+\[
+\partial_t^2\rho_1=c^2\partial_x^2\rho_1,\qquad c^2=(\partial p/\partial\rho)_s.
+\]
+
+For a calorically perfect ideal gas, \(0=ds=c_VdT/T-R_s\,d\rho/\rho\). Hence \(d\log T=(\gamma-1)d\log\rho\) and the ideal-gas pressure law yields \(c^2=\gamma R_sT\). The reference densities \(d,d'\) at a common \(p_0,T_0\) give \(R_s=p_0/(dT_0)\) and \(R'_s=p_0/(d'T_0)\), using the same density unit. Common sound frequency makes the speed ratio equal to the half-wave length ratio. Thus the quantity in K76 Eq. (5) is
+
+\[
+\frac{\gamma_\mathrm{Hg}}{\gamma_\mathrm{air}}
+=\left(\frac{l'}{l}\right)^2\frac{d'}{d}\frac{T}{T'}.
+\]
+
+K76 p. 361 assigns \(d'=6.9783\) to Dumas’s measured vapour density. Pp. 362–366 discuss density of humid air from a psychrometer, half-wave averaging, room-air temperature and the mercury temperature inferred with air thermometry. P. 366 names \(T'\) the principal error source. P. 367 gives the 16 inputs and outputs ([Internet Archive n14](https://archive.org/details/sim_annalen-der-physik_1876_157_3/page/n14/mode/1up)). The tabulated 9.99736 means \(\log_{10}d=-0.00264\). Trial 1 uses \(T=295.7\), \(T'=548.4\) from their 273 base, and \(l=35.14\), \(l'=19.78\) mm. The equation gives 1.199479 against the printed 1.1995. All 16 rows were transcribed into code/ch28/step6-checks/heats/mercury.csv.
+
+For apparatus I and II the ratios average 1.1865400 and 1.1859800. The sole apparatus III ratio is 1.1865. The print labels apparatus I and II saturated at 281 and 320 °C respectively and III supersaturated. The seven starred preliminary trials average 1.1899571, with sample SD 0.0040873. All 16 have mean 1.1863625, sample SD 0.0078032. A standard error under independent, same-mean trials would be 0.0019508 on the ratio. Shared apparatus effects and air calibration make this conditional and descriptive. A hypothetical +5 °C mercury temperature error lowers the inferred ratio by 0.788–0.904% across the table. This agrees with the authors’ “nahe 1 Proc.” estimate. Nominal recalculation of row 13 differs by +0.000973, versus at most 0.000095 for the rest. The displayed inputs in row 13 admit the printed ratio when each is varied within its last-digit rounding interval. The source figures are retained.
+
+P. 368 gives air calibrations 1.3945 (Regnault), 1.4130 (Moll and van Beek), and 1.405 (Röntgen), and printed mercury values 1.655, 1.676 and 1.666. The displayed 1.186 multiplied by those calibrations gives 1.653877, 1.675818 and 1.666330. The printed Regnault result 1.655 does not follow by literal multiplication and final rounding. It would follow from an underlying ratio in about [1.18645, 1.18716), whose lower end overlaps the interval for 1.186. The working value used for that result is unknown. With Röntgen's calibration the result agrees with \(5/3\) and is well separated from \(7/5\) even across the tested calibration and temperature differences. The apparent agreement at the third decimal is not an uncertainty bound. The authors also give \(c_V=0.1027\) per unit volume on their normalization \(c_{V,\mathrm{air}}=0.1690\). Their alternate plan to infer the hot temperature acoustically is discussed on pp. 368–369 and is not an independent calibration of the 16 entries.
+
+## Maxwell’s path premise and ensemble
+
+M79 pp. 547–548 describes Watson’s restrictions to brief, isolated encounters in the earlier gas treatment. Maxwell treats mutual forces at all distances consistent with conservation of energy. On p. 548 the stated dynamical premise is that one system will “pass through every phase which is consistent with the equation of energy.” He names counterconditions, including six extra momentum equations for a free system and periodic motions. Repeated encounters with irregular fixed walls motivate transition between paths without the restrictions of free momentum. They are not a general proof of traversal. In modern terms an energy surface of dimension greater than one is not literally traversed by a smooth one-dimensional path.
+
+At the bottom of p. 548 Maxwell introduces many systems with the same energy and different initial conditions. P. 549 defines a “steady” distribution by unchanged numbers in phase regions. The weight along each path is constant, with the possibility of different weights across disconnected path classes. Uniform initialization on the surface in the invariant measure gives one steady solution. P. 549 connects the kinetic shares to equality of temperature through an additional premise about the physical equilibrium. Conservation and invariance of Liouville measure give stationarity without proving time averages. Ergodicity is a separate hypothesis that can identify almost-everywhere time averages with ensemble expectations. Visiting every open neighbourhood alone does not establish the equality of those averages.
+
+For a quadratic momentum form \(K=\tfrac12p^\mathsf{T}A(q)p\) with positive definite \(A\), fix \(q\) and set \(p=\sqrt{2}A^{-1/2}z\). In the microcanonical conditional measure with radial density factor \(\delta(E-V(q)-K)\) and \(E>V(q)\), rotational invariance gives equal averages of \(z_i^2\). Their sum is \(E-V(q)\), so each averages \((E-V(q))/n\). The constant coordinate Jacobian cancels in the conditional ratio. For \(n>1\), the conditional fraction \(z_i^2/(E-V(q))\) has a beta distribution with parameters \(1/2,(n-1)/2\). Uniform directions have the law of normalized independent standard normals. One squared normal and the sum of the other squares are independent gamma variables with a common scale, giving the stated ratio. This fixed-energy check is a modern reconstruction.
+
+The canonical counterpart assumes \(\beta=(k_BT)^{-1}>0\), finite \(Z=\int e^{-\beta H}\,d\Gamma\), \(p_i\) ranging on the real line, \(p_ie^{-\beta H}\to0\) at each end for almost every value of the other coordinates, and integrable derivative terms. Integrating the derivative of \(p_i e^{-\beta H}\) gives
+
+\[
+0=\int (e^{-\beta H}-\beta p_i\,\partial_{p_i}H\,e^{-\beta H})\,d\Gamma.
+\]
+
+Division by \(Z\) gives \(\mathbb E[p_i\partial_{p_i}H]=1/\beta\). For a separated \(p_i^2/(2I_i)\) this is twice that term’s mean. A configuration coordinate on the real line with a positive quadratic potential and the corresponding boundary conditions also contributes \(k_BT/2\). A cyclic angle absent from the potential contributes no potential energy and does not meet the same boundary argument on a line. For \(N\) dilute ideal-gas molecules with \(f\) quadratic terms per molecule, \(U=fNk_BT/2\), \(C_V=fNk_B/2\), and \(C_P=C_V+Nk_B\) by differentiating \(U+PV\). Translation gives \(f=3,\gamma=5/3\). A linear rigid rotor adds two kinetic terms, giving \(f=5,\gamma=7/5\). A classical vibration adds one kinetic and one potential quadratic term, giving \(f=7,\gamma=9/7\). The mechanical coordinate counts are 3, 5 and 6. In Boltzmann’s convention the last case has \(m=6,k=1/6\), so \(m(1+k)=7\). The energy-scale explanation for incomplete vibrational participation belongs to the later specific-heat chapters.
+
+## Ledger
+
+| ID | Claim and class | Locator | Limit or calculation |
+|---|---|---|---|
+| L28-H01 | D / IMG. Maxwell publishes both installments and credits Boltzmann for the kinetic energy generalization. | M75a p. 357 head; M75b pp. 374–375. | Issue dates 4 and 11 March 1875. Credit in print is uptake. |
+| L28-H02 | D / IMG and computation. \(1+2/(n+e)\) and observed 1.408 imply \(n+e\simeq4.9\). | M75b p. 375 right column. | Keep 1.66 and 1.33 as model predictions. |
+| L28-H03 | D / IMG. Spectral vibrations make disagreement with heat-ratio measurements more acute. | M75b pp. 375–376. | Maxwell is referring to the then-sampled gases. The mercury test follows. |
+| L28-H04 | D / IMG. Boltzmann prints \(1+2/[m(1+k)]\), discusses five configuration variables and separately infers a solid ratio. | B76 pp. 553–555, 558–559, canvases 556–558, 561–562. | Presented 14 December 1876, bound imprint 1877. |
+| L28-H05 | D / REC and D / IMG. Preliminary and full article are distinct. | K75 pp. 945–948; K76 pp. 356, 366–367. | Seven starred measurements are identified by the full paper. |
+| L28-H06 | D / IMG and reconstruction. Mercury and humid air share frequency; Eq. (5) gives ratio \(k'/k\). | K76 pp. 356–357, 361, 366–367. | Absolute temperatures use 273 base. Dumas supplies relative density 6.9783. |
+| L28-H07 | D / IMG and arithmetic. Sixteen ratios give 1.186, with calibration-dependent conversion to the absolute mercury ratio. | K76 pp. 367–368. | Retain the printed row 13 and the Regnault product discrepancy. Quantify temperature sensitivity separately from random scatter. |
+| L28-H08 | D / IMG. Maxwell specifies a traversal condition, discusses exceptions and constructs a steady equal-energy ensemble. | M79 pp. 547–549, separately M90 pp. 713–715. | A wall motivates the dynamical assertion and steady ensembles have an independently defined sufficient condition. |
+| L28-H09 | Modern demonstration. Conditional fixed-energy quadratic variables share energy by symmetry. | Shell calculation above, after M79. | \(E>V\); beta law for \(n>1\). |
+| L28-H10 | Modern demonstration. Boundary-controlled canonical equipartition leads to \(5/3,7/5,9/7\). | Differentiation and heat-capacity checks above. | Distinguish count of coordinates and count of quadratic terms. |
+
+## Checks and limits
+
+Run code/ch28/step6-checks/heats/mercury.py for the digitization and uncertainty calculations and equipartition.py for shell and canonical checks. The exact issue day of M79 and the authors’ original mercury worksheets are unestablished. The K76 tables and discussion provide no covariance model that would support an overall precision interval.
+
+## REPORT 32.4 People, letters, chronology and visual witnesses (file ch28-lives.md)
+
+STATUS: COMPLETE
+
+# Chapter 28. People, letters and the chronology of the dispute
+
+**S6b LIVES.** The opening letter is in Rayleigh's 1924 biography, p. 47, dated Glenlair, 6 December 1870. Thomson chaired the Edinburgh meeting on 16 February 1874. His paper is item 9 and the signed *Nature* printing is dated 9 April. Boltzmann's 25 November 1875 letter to Loschmidt is attested by the edited inventory. Its subject is unknown. Their earlier experimental work is in Loschmidt's own 1870 paper, the friendship in Boltzmann's later memorial and the reversal response in the January 1877 paper. No reported conversation about reversal is needed.
+
+**Reading key.** IMG marks a page inspected, SEC a secondary source, REC a reconstruction or explicitly identified catalogue record, NO missing evidence. D denotes contemporary documentation, R retrospective testimony, H later history or editorial judgement. Each ledger row separates the text from the later edition where applicable. Translations are this reviewer's. The date table, check command and image register follow V18.
+
+## 1. Maxwell to John William Strutt. Direct letter, later published
+
+### L28-V1
+- claim: Maxwell wrote from Glenlair to J. W. Strutt on Tuesday 6 December 1870. The same letter treats simultaneous reversal, then a doorkeeper and a comparison with retrieving water from the sea. He thanks Strutt for two papers. In the postscript he identifies three changes made to his book on Strutt's advice and asks for more suggestions.
+- class: tie by letter, use of work, judgement in the letter.
+- source: IMG, Robert John Strutt, fourth Baron Rayleigh, *John William Strutt, Third Baron Rayleigh, O.M., F.R.S.* (London, Edward Arnold & Co., 1924), [title n6](https://archive.org/details/lifeofjohnwillia0000thir/page/n6/mode/1up), [p. 47 n66](https://archive.org/details/lifeofjohnwillia0000thir/page/n66/mode/1up) heading and text, [p. 48 n67](https://archive.org/details/lifeofjohnwillia0000thir/page/n67/mode/1up) signature and postscript. IA identifier lifeofjohnwillia0000thir, [PDF](https://archive.org/download/lifeofjohnwillia0000thir/lifeofjohnwillia0000thir.pdf), local `lives/strutt-pdf.pdf`. Count PDF page 67 from one for p. 47. The viewer counts from zero. EVIDENCE's leaf 67 needs this qualification. Also IMG, [P. M. Harman ed., *Scientific Letters and Papers of James Clerk Maxwell*, III, index](https://assets.cambridge.org/97805212/56278/index/9780521256278_index.pdf#page=16), p. 928, Strutt entry, cross-references 186n and 881n for this date.
+- type: D, enclosed letter in a later family edition. REC, modern index for date only.
+- quote: “GLENLAIR, Dec. 6th, 1870.” “DEAR STRUTT,—” “reverse the motion of every particle of it at the same instant” and “Many thanks for your two papers” (all p. 47, small capitals expanded).
+- translation: English original.
+- note: The antecedent is a purely dynamical world, the reversal simultaneous and accurate. Maxwell doubts the feasibility. The next proposal sorts fast molecules from A to B and slow ones from B to A at a small aperture. The doorkeeper is finite. The suggestion of self-action and the sea comparison are Maxwell's. The demon label on p. 48 belongs to his biographer's comment after the postscript. Neither an actual experiment nor evidence that Loschmidt saw the letter follows. No autograph inspected. The modern vol. II pp. 582–83 lead has not been collated. Quote this witness at 47.
+
+### L28-V2
+- claim: The recipient in 1870 was Strutt. He succeeded his father in 1873. The two men already exchanged letters on other questions.
+- class: document fact, tie by letter.
+- source: IMG, same, [p. 46 n65](https://archive.org/details/lifeofjohnwillia0000thir/page/n65/mode/1up), [pp. 48–49 nn67–68](https://archive.org/details/lifeofjohnwillia0000thir/page/n68/mode/1up) and [p. 64 n83](https://archive.org/details/lifeofjohnwillia0000thir/page/n83/mode/1up).
+- type: D, enclosed dated letters. R, the son's biography for succession.
+- quote: See L28-V1 for evidence of exchange.
+- translation: English original.
+- note: A Glenlair letter of 18 May 1870 precedes this one. On 14 February (1871, year in parentheses) Strutt writes from Trinity College about the new professorship. A Maxwell letter follows dated 15 March 1871. These establish reciprocal contact. Avoid inventing a response to the reversal argument or a first meeting. The son's story gives his grandfather's death on 14 June 1873 and identifies Strutt as Lord Rayleigh by autumn.
+
+## 2. Watson's working material and Maxwell's review
+
+### L28-V3
+- claim: Henry William Watson acknowledged access to Maxwell's manuscript notes. He followed parts of Boltzmann's treatment and identified his own changes. He communicated a difficulty to S. H. Burbury, who gave permission for use of a proof.
+- class: assistance acknowledged directly, use of work, stated purpose.
+- source: IMG, Watson, *A Treatise on the Kinetic Theory of Gases* (Oxford, Clarendon Press, 1876), [title n6](https://archive.org/details/treatiseonkineti00watsrich/page/n6/mode/1up), [preface [iii]–iv nn8–9](https://archive.org/details/treatiseonkineti00watsrich/page/n9/mode/1up), [p. 12 n25](https://archive.org/details/treatiseonkineti00watsrich/page/n25/mode/1up), California copy, local `treatiseonkineti00watsrich.pdf`. Use this edition for the 1870s.
+- type: D.
+- quote: “To Professor Clerk Maxwell I am indebted for much kind assistance, and especially for access to some of his manuscript notes” (iv).
+- translation: English original.
+- note: Preface signed at Berkswell Rectory, Coventry, Sunday **17 September 1876**. This dates the preface. Only a year is printed on the title. The aim on [iii] is to make the scattered work accessible in a connected treatment. Page iv cites Vienna vols. 63 and 66 (1871 and 1872), explains substituting a system with a specified number of degrees of freedom for mutually attracting particles, and describes difficulty following Boltzmann's argument on the second law. P. 12 introduces a proposition on conservative motion, credited to Boltzmann with modification by Maxwell. Watson uses lowercase p for coordinates, q for momenta and spells the name in the mechanics reference “Thompson” [sic]. These citations do not attest correspondence with Boltzmann. No inference of Maxwell's endorsement of every proof or of how the notes were transmitted.
+
+### L28-V4
+- claim: Separate records support correspondence with Maxwell during the book's preparation. Teaching, the Berkswell living and examining in the Mathematical Tripos were distinct posts.
+- class: personal exchange, retrospective career dates.
+- source: IMG, [Harman III, index p. 931](https://assets.cambridge.org/97805212/56278/index/9780521256278_index.pdf#page=19) under Watson, Henry William. IMG, S. H. B., [Royal Society obituary, pp. 266–269](https://mathshistory.st-andrews.ac.uk/RS/watson_henry_rs.pdf), folios 1, 3, 4 in St Andrews extract. The first-edition title calls Watson a former Fellow of Trinity.
+- type: D via editorial index for a letter's existence, R for the obituary.
+- quote: “He had the advantage, while preparing this work, of correspondence with Maxwell on many of the points arising.” (p. 268)
+- translation: English original.
+- note: Harman indexes a letter Watson to Maxwell of Friday **29 October 1875** at 478n and Maxwell's notes at 478n and 479n. Text of the letter itself NO. No exact question, reply date, loan date or visit established. P. 266 places Watson as second master at City of London School in 1854, subsequently mathematical lecturer at King's College London, then mathematical master at Harrow from 1857. It dates acceptance of the living of Berkswell to 1865, additional examining at Cambridge to 1877, and a representative governorship at King Edward VI School, Birmingham, to 1879. The obituary at p. 269 bears initials only. The 1876 signature in L28-V3 confirms the place contemporary with the book.
+
+### L28-V5
+- claim: Maxwell's public appraisal of Watson discussed Boltzmann's methods and drew a distinction between the ultimate average condition and the processes that bring it about.
+- class: judgement in print, use of work.
+- source: IMG, Maxwell, “The Kinetic Theory of Gases”, *Nature* **16**, [p. 242 n0](https://archive.org/details/paper-doi-10_1038_016242a0/page/n0/mode/1up) and [p. 246 n4](https://archive.org/details/paper-doi-10_1038_016242a0/page/n4/mode/1up), signature, [publisher](https://www.nature.com/articles/016242a0). [Harman III, list of texts xviii](https://assets.cambridge.org/97805212/56278/frontmatter/9780521256278_frontmatter.pdf#page=15) nos. 654 and 655, pp. 478 and 489 (editorial catalogue).
+- type: D for review, H for estimated composition.
+- quote: “Mr. Watson has conferred a great benefit on the students of the kinetic theory” (p. 242).
+- translation: English original.
+- note: Draft and review assigned approximately June 1877 by Harman. Publication Thursday **26 July 1877**. P. 242 leaves some proofs open to question while praising the arrangement into propositions. P. 246 discusses the difficulty of molecular vibrations and specific heats. Watson's acknowledgments and Maxwell's public assessment are separate witnesses.
+
+## 3. Tait, Thomson and the dates of the public arguments
+
+### L28-V6
+- claim: Maxwell wrote to Tait on Wednesday 11 December 1867 about a selective being. A pencilled comment on reversal attributed to William Thomson is undated. A separate catechism on demons also lacks a date.
+- class: tie by letter, reported annotation, later editorial dating.
+- source: IMG, C. G. Knott, *Life and Scientific Work of Peter Guthrie Tait* (Cambridge, 1911), [p. 213 n236](https://archive.org/details/cu31924064123148/page/n236/mode/1up) and [p. 214 n237](https://archive.org/details/cu31924064123148/page/n237/mode/1up), rechecked from ch24/img. IMG, [Harman III index p. 928](https://assets.cambridge.org/97805212/56278/index/9780521256278_index.pdf#page=16), and [Harman III, list of texts xiv](https://assets.cambridge.org/97805212/56278/frontmatter/9780521256278_frontmatter.pdf#page=11), item 547 p. 185.
+- type: D, text of Maxwell's letter. R, placement and attribution of pencilling, surviving originals NO. H, competing editorial estimates.
+- quote: “Another way is to reverse the motion of every particle of the Universe” (p. 214, part of the pencilled comment as printed).
+- translation: English original.
+- note: Knott places the separate undated catechism in the vicinity of the early letter by conjecture. Harman lists the note to Tait *Concerning Demons* as circa 1875. Keep both editorial estimates out of the dated sequence and never date the pencil comment from either. Distinguish the 1867 scheme (increase an existing temperature contrast) from L28-V1's uniform starting temperature.
+
+### L28-V7
+- claim: In August 1873, according to Knott, Maxwell wrote to Tait about the difficulty of reading Boltzmann. Maxwell discussed Boltzmann's research in print later that year.
+- class: tie to Tait by letter, judgement of Boltzmann's text, public credit.
+- source: IMG, [Knott p. 114 n135](https://archive.org/details/cu31924064123148/page/n135/mode/1up). IMG via ch23 and ch24, *Nature* 8, [p. 438 n1](https://archive.org/details/paper-doi-10_1038_008437a0/page/n1/mode/1up). IMG via ch28-reversal M2, [pp. 527–528](https://archive.org/details/paper-doi-10_1038_008527b0/page/n1/mode/1up), Thursday 23 October 1873.
+- type: D, letter in later edition and printed use. R for Knott's account of the setting.
+- quote: “By the study of Boltzmann I have been unable to understand him.” (p. 114)
+- translation: English original.
+- note: Knott gives a month. The dated 1 December 1873 letter begins lower on p. 114. Keep the two apart. Maxwell's printed account on p. 528 reports an abbreviated communication to the British Association on Saturday 20 September 1873. An exchange of views through print gives no evidence of the two men's meeting.
+
+### L28-V8
+- claim: The Royal Society of Edinburgh recorded Thomson's communication at its Monday 16 February 1874 meeting with Thomson himself presiding. This date now rests on the proceedings.
+- class: document fact, public act.
+- source: IMG, *Proceedings of the Royal Society of Edinburgh* VIII, 1873–74 session, no. 88. [Direct scan PDF, annual title PDF 7](https://archive.org/download/proceedingso818721875roya/proceedingso818721875roya.pdf#page=7), [no. 88 opens PDF 285](https://archive.org/download/proceedingso818721875roya/proceedingso818721875roya.pdf#page=285), [p. 289 PDF 315](https://archive.org/download/proceedingso818721875roya/proceedingso818721875roya.pdf#page=315), [pp. 325–334 from PDF 351](https://archive.org/download/proceedingso818721875roya/proceedingso818721875roya.pdf#page=351), [no. 89 and next meeting PDF 365](https://archive.org/download/proceedingso818721875roya/proceedingso818721875roya.pdf#page=365). Scandata leaves n315 and n351 correspond to printed 289 and 325. PDF page numbers here are one-based. [Journal](https://doi.org/10.1017/S0370164600029680).
+- type: D.
+- quote: “Monday, 16th February 1874.” “SIR W. THOMSON, President, in the Chair.” (p. 289), “The following Communications were read” (p. 325).
+- translation: English original.
+- note: The paper is item 9. The opening date of no. 88 is 2 February, a different session day. Item 10 follows the end of Thomson's paper and the next meeting is 2 March. The Edinburgh volume title reads 1875. No precise publication day for that part is inferred. Chapter 28 reversal T's previously secondary meeting date can now be upgraded to IMG.
+
+### L28-V9
+- claim: Thursday 9 April 1874 is the public *Nature* issue date. William Thomson there credits Maxwell and uses the demon label.
+- class: attribution in print.
+- source: IMG, *Nature* 9, [p. 442 n1](https://archive.org/details/paper-doi-10_1038_009441c0/page/n1/mode/1up), signed [p. 444 n3](https://archive.org/details/paper-doi-10_1038_009441c0/page/n3/mode/1up) as verified in ch28-reversal T. Also ch24/img/nature-9-1874-p442-demons.jpg.
+- type: D.
+- quote: “an army of Maxwell's ‘intelligent demons’” (p. 442).
+- translation: English original.
+- note: James Thomson is separately credited over vocabulary for the interface. The footnote defines the being by its capacities. This signed public use fixes a date independently of Knott's undated witnesses. It gives no transmission route to Loschmidt.
+
+### L28-V10
+- claim: The Cambridge Philosophical Society minutes record that Maxwell read the communication on Boltzmann's theorem on Monday 6 May 1878. Publication was deferred.
+- class: document fact, use of work.
+- source: IMG, *Proceedings of the Cambridge Philosophical Society* III, [title PDF 9](https://archive.org/download/proceedingscamb10socigoog/proceedingscamb10socigoog.pdf#page=9), [p. 161 PDF 195](https://archive.org/download/proceedingscamb10socigoog/proceedingscamb10socigoog.pdf#page=195). Cross-check [*Transactions* XII part III, p. 547](https://books.google.com/books?id=Xf0IAAAAIAAJ&pg=PA547) from ch28-heats M79.
+- type: D, minutes and paper heading. H for article publication year via M79 bibliography.
+- quote: “A communication was read by Prof. CLERK-MAXWELL” and “The publication of this paper is deferred for the present.” (p. 161)
+- translation: English original.
+- note: Professor Cayley chaired. The date above belongs to the reading. The article is assigned to 1879, and the volume of these minutes has title year 1880. The Niven reprint of 1890 is later again. The minutes supply no precise day of publication or explanation of the delay.
+
+## 4. The Vienna and Graz evidence
+
+### L28-V11
+- claim: Loschmidt acknowledged Boltzmann's help in preliminary diffusion trials years before their printed dispute.
+- class: personal tie by experimental assistance.
+- source: IMG, [Vienna *Sitzungsberichte* II 61 (1870), p. 373 n6](https://archive.org/details/sbaww_61_2_0367-0380/page/n6/mode/1up), immediately under the table. For the Academy date see ch23-loschmidt, Part I, and ch23-lives §B2.
+- type: D.
+- quote: “Bei diesen Vorversuchen hatte ich mich der thätigen Unterstützung des Hern Dr. L. Boltzmann zu erfreuen”
+- translation: “In these preliminary trials I had the benefit of Dr L. Boltzmann's active assistance.” (This reviewer. The print appears to have *Hern*.)
+- note: The meeting on Thursday 10 March 1870 dates the communication. No particular laboratory day is recorded here. Support concerns the preliminary runs.
+
+### L28-V12
+- claim: One item in a published correspondence catalogue attests Boltzmann to Loschmidt, from Vienna, Thursday **25 November 1875**. This was 63 days before the 27 January 1876 presentation of the first gravity paper.
+- class: tie by letter, metadata only.
+- source: REC, bibliographical record for no. 67, [Höflechner ed., *Ludwig Boltzmann. Leben und Briefe*, Graz 1994, publication 30 of the University Archives, correspSearch page 7](https://correspsearch.net/api/v2.0/tei-xml.xql?e=a55bb150-d056-4d74-ac9a-4159047d78cc&x=7) and [seven records for Loschmidt](https://correspsearch.net/api/v2.0/tei-xml.xql?e=a55bb150-d056-4d74-ac9a-4159047d78cc&s=http://d-nb.info/gnd/119550407). Data provider Zentrum für Informationsmodellierung, Universität Graz, via Berlin-Brandenburg Academy of Sciences and Humanities, CC BY 4.0. Local `br-7.xml` and `br-los.xml`.
+- type: D via edited inventory. Letter text and autograph NO.
+- quote: No quotation from this letter. Use L28-V11 and V13 for direct quotations establishing association.
+- translation: No text.
+- note: The catalogue identifies roles, place of origin and date. It gives no subject, receipt day, encounters or words exchanged. No grounds to assign reversal, a wager, a challenge or its wording to that letter. The other six records are from 1892 and 1894. No. 316 is dated Wednesday 26 October 1892 in Munich. The [Graz catalogue p. 49](https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf#page=49) quotes a personal letter of that month. In 1894 the inventory runs both ways, with two dates supplied as ranges. Neither the count nor the interval implies completeness.
+
+### L28-V13
+- claim: Boltzmann called Loschmidt one of his dearest friends and recalled a particular evening when Loschmidt drew his apparatus for him. This establishes personal recollection of an encounter.
+- class: friend, encounter recounted later.
+- source: IMG, Boltzmann, *Populäre Schriften* (Leipzig, Barth, 1905), no. 15 [p. [228], PDF 238](https://archive.org/download/populreschrifte00boltgoog/populreschrifte00boltgoog.pdf#page=238) and [p. 232 PDF 242](https://archive.org/download/populreschrifte00boltgoog/populreschrifte00boltgoog.pdf#page=242).
+- type: R, participant's own memorial address delivered Tuesday 29 October 1895, date from the footnote.
+- quote: “einem meiner teuersten Freunde” ([228]), “auf die Rückseite einer Zehnguldennote vorgezeichnet hatte” (232).
+- translation: “one of my dearest friends”, “had sketched it on the back of a ten-gulden note” (this reviewer).
+- note: The diagram was of the **diffusion apparatus**, one evening at the old Blumenstöckel. No day given. The ten gulden give the point of a joke attributed to Loschmidt in conversation with Stefan. The memoir supplies no scene for the 1876 objection.
+
+### L28-V14
+- claim: Boltzmann recalled working with Stefan and Loschmidt at Erdberg. In his tribute to Stefan he read a passage from a letter he identified as Maxwell to Loschmidt.
+- class: encounter recalled, third-person witness to a letter.
+- source: IMG, same, no. 7, [p. [92] PDF 102](https://archive.org/download/populreschrifte00boltgoog/populreschrifte00boltgoog.pdf#page=102), [pp. 100–102 PDF 110–112](https://archive.org/download/populreschrifte00boltgoog/populreschrifte00boltgoog.pdf#page=110), in accord with ch23-lives §B1.
+- type: R, address Sunday 8 December 1895, date from footnote. Underlying English original NO.
+- quote: “Dieser Brief ist allerdings an Loschmidt gerichtet” (p. 100).
+- translation: “This letter is indeed addressed to Loschmidt” (this reviewer).
+- note: Boltzmann states he has it before him and supplies a German translation on experimental teaching. Assigning the underlying praise chiefly to Stefan was his interpretation. There is no date or reply here. An English rendering of his German would be a retranslation. The letter to Lewis Campbell of Saturday 19 October 1872 is separate (ch23-lives §B1c, *Life* 383–384).
+
+### L28-V15
+- claim: Boltzmann's Vienna appointment was to mathematics. His second appointment at Graz was to general and experimental physics. Loschmidt held an ordinary professorship at Vienna by this interval.
+- class: appointments and teaching, documentary context.
+- source: SEC, IMG of Walter Höflechner ed., University of Graz [2006 exhibition catalogue pp. 17, 22 and 25](https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf#page=17), items 26 and 33 and list of student records. IMG, [*Almanach der kaiserlichen Akademie der Wissenschaften* 46 (1896), p. 261 n251](https://archive.org/details/bub_gb_F_saAAAAYAAJ/page/n251/mode/1up), ch23/img/hann-1896-p261-career.jpg.
+- type: H, later institutional catalogue. R, Academy necrology.
+- quote: No personal speech inferred.
+- translation: The catalogue identifies teaching in mechanical theory of heat in Vienna in summer 1874 and surviving records of the same subject in Graz in summer 1878.
+- note: Saturday 30 August 1873, Vienna. Friday 18 August 1876, Graz. These are catalogue dates, the original appointment decrees were not inspected. [Correspondence no. 11](https://correspsearch.net/api/v2.0/tei-xml.xql?e=a55bb150-d056-4d74-ac9a-4159047d78cc&x=2) and [no. 145](https://correspsearch.net/api/v2.0/tei-xml.xql?e=a55bb150-d056-4d74-ac9a-4159047d78cc&x=14) index letters from minister Stremayr dated 5 September 1873 and 28 August 1876, respectively. Contents NO. The Academy tribute places Loschmidt's extraordinary professorship in 1868, full Academy membership in 1870, ordinary professorship in 1872 and retirement in October 1891. Sharing a university by itself does not establish a conversation.
+
+### L28-V16
+- claim: Boltzmann's named response to Loschmidt is demonstrable in print. The Academy's minutes distinguish a communication from Graz from a personal appearance in Vienna.
+- class: use of work, judgement in print.
+- source: IMG, [II 75 p. 67 c71](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/71/), *Anzeiger* 1877 II 9–10 and XX 193, 196 as mapped in ch28-counting P6–P7. For the first gravity paper see ch28-reversal L I.
+- type: D.
+- quote: See L28-P2, §II opening of the January paper, for the exact German and translation.
+- translation: Boltzmann expressly praises the ingenuity of the objection before restating it.
+- note: A published reply can coexist with earlier help and friendship. Neither document licenses constructing a spoken exchange. The catalogue at p. 30 gives a broad 1875/76 date for the objection. The session heading fixes its presentation on Thursday 27 January 1876.
+
+**Search boundary.** In the [Graz edition](https://correspsearch.net/en/search.html?e=a55bb150-d056-4d74-ac9a-4159047d78cc), 17 batches of ten entries spanning 1868 into 1883 were checked for the names Maxwell, Thomson, Tait, Strutt, Watson, Warburg, Kundt and Loschmidt. Only the 1875 item above matched these surnames. [Maxwell's authority ID](https://www.deutsche-biographie.de/gnd11873220X.html) returned [zero records in that edition](https://correspsearch.net/api/v2.0/tei-xml.xql?e=a55bb150-d056-4d74-ac9a-4159047d78cc&s=http://d-nb.info/gnd/11873220X). Harman III index, Boltzmann entry p. 914, lists scientific topics, with no identified letters. No dated visit or correspondence between Maxwell and Boltzmann located. The chapter 24 lead about a supposed 1875 visit remains unsupported. No universal negative follows from omissions in these inventories.
+
+## 5. Kundt and Warburg
+
+### L28-V17
+- claim: August Kundt and Emil Warburg carried out the joint investigation. Their earlier instructional association and friendship are explicitly reported by other physicists in a later nomination.
+- class: collaboration, reported teaching and friendship, career dates.
+- source: IMG, [1876 *Annalen der Physik und Chemie* 157, no. 3, 353–369](https://archive.org/details/sim_annalen-der-physik_1876_157_3/page/n0/mode/1up) and [p. 356 n3](https://archive.org/details/sim_annalen-der-physik_1876_157_3/page/n3/mode/1up) for the earlier Berlin report. IMG of archival transcription, [Max Planck, nomination of Emil Warburg, Berlin, 30 May 1895](https://planck.bbaw.de/planckiana/downloads/II-III-31_83-84.pdf#page=1), BBAW Planckiana II-III-31, 83–84. SEC, [Stefan L. Wolff, *Deutsche Biographie*](https://www.deutsche-biographie.de/gnd117141550.html?language=de).
+- type: D, joint work. R, nomination of Thursday 30 May 1895. H, career synthesis.
+- quote: “in Gemeinschaft mit seinem Lehrer u. Freunde Kundt” (nomination, p. 1).
+- translation: “together with his teacher and friend Kundt” (this reviewer).
+- note: The nomination places Warburg in Strasbourg in 1872 and his move to Freiburg in 1876. Wolff gives early 1876, identifies Kundt's chair in Strasbourg and Warburg's extraordinary professorship, and describes an earlier connection in Berlin. [Brockhaus](https://brockhaus.de/ecs/enzy/article/warburg-emil) lists Strasbourg through 1875. Use the documented 1872 start and early 1876 move as reported, without a precise last teaching day. The 1895 nominators' allocation of theory and experiment is a retrospective appraisal. The joint 1876 paper cannot assign particular readings to either man. K75 in ch28-heats dates the initial [Berlin *Berichte* paper](https://doi.org/10.1002/cber.18750080214) to July 1875 by metadata, meeting day NO. The *Monatsberichte* are a different serial.
+
+### L28-V18
+- claim: The instrument plate for issue 3 is bound among the plates at the end of issue 4 in the available scan. It is schematic.
+- class: document fact, apparatus.
+- source: IMG, [p. 357](https://archive.org/details/sim_annalen-der-physik_1876_157_3/page/n4/mode/1up), [p. 358](https://archive.org/details/sim_annalen-der-physik_1876_157_3/page/n5/mode/1up), [p. 359](https://archive.org/details/sim_annalen-der-physik_1876_157_3/page/n6/mode/1up), Taf. VI [left n175](https://archive.org/details/sim_annalen-der-physik_1876_157_4/page/n175/mode/1up), [right n176](https://archive.org/details/sim_annalen-der-physik_1876_157_4/page/n176/mode/1up). Local PDFs of same IA identifiers.
+- type: D.
+- quote: “eine Reihe von etwa 50 Bunsen'schen Brennern. In der Figur sind der Deutlichkeit halber nur etwa 30 gezeichnet.” (359)
+- translation: “a row of about 50 Bunsen burners. For clarity only about 30 are drawn in the figure.” (this reviewer)
+- note: Fig. 1 depicts the tube at approximately one-sixth natural size and only a short piece of the long air tube. In Fig. 2 the glass air thermometer tube L is drawn below the sounding tube although it lay beside it at the same height. Fig. 3 is the heating enclosure in section and is intact on the right leaf. Figure 4's textual reference on p. 359 appears to read Taf. V. A corresponding slotted closure appears as 4 on VI, left. Avoid silently amending the printed cross-reference or using all other figures on the plate as theirs.
+
+## 6. Chronology and checks
+
+All days Gregorian. The rows without a day have only the stated precision. The witness codes refer to the rows above and the three other Chapter 28 reports.
+
+| Date | Act and basis |
+|---|---|
+| 14 Jun 1873 Sat | Strutt's father dies, succession in 1873, V2. |
+| Aug 1873, then 30 Aug Sat | Maxwell to Tait in an unspecified part of the month (V7). Boltzmann's appointment in mathematics in Vienna (V15). No order between the two inferred. |
+| 20 Sep Sat and 23 Oct Thu 1873 | Maxwell reports a prior communication and publishes an acknowledgment of Boltzmann's method (V7, reversal M2). |
+| 16 Feb Mon and 9 Apr Thu 1874 | Edinburgh reading and *Nature* printing 52 days apart (V8–V9). |
+| 4 and 11 Mar 1875 Thu | Maxwell's two *Nature* installments, heats M75a–b. |
+| Jul 1875 | Initial Kundt and Warburg report (V17, K75). |
+| 29 Oct Fri and 25 Nov Thu 1875 | Watson to Maxwell (V4) and Boltzmann to Loschmidt (V12), indexed dates. |
+| 27 Jan and 9 Mar 1876 Thu | Loschmidt gravity I and II presented, reversal L I–II. |
+| 1876 no. 3 | Kundt and Warburg full print, V17–18. |
+| 18 Aug Fri and 17 Sep Sun 1876 | Boltzmann's Graz appointment (V15). Watson's preface at Berkswell (V3). |
+| 14 Dec 1876 Thu | Boltzmann on molecules, heats B76. Bound title 1877. |
+| 11 Jan and 8 Feb 1877 Thu | Boltzmann's paper from Graz recorded (P1), then Loschmidt III (R07). |
+| 5 Jul 1877 Thu | Loschmidt IV, bound title 1878. The *Anzeiger* also reports appearance of the January issue (R07, P1). |
+| 26 Jul 1877 Thu | Maxwell's review in *Nature* (V5). |
+| 11 Oct 1877 Thu | Boltzmann's probability paper from Graz recorded (P7). The 4 Apr 1878 Thu notice reports the appearance of that October issue. |
+| 6 May 1878 Mon | Maxwell reads the paper in Cambridge (V10). |
+| 1879 | Print year assigned to Maxwell's paper (heats M79). No precise issue day used. |
+| 5 Nov 1879 Wed | Maxwell dies, [Deutsche Biographie life dates](https://www.deutsche-biographie.de/gnd11873220X.html) SEC. |
+
+Reproduction command from repository root, `python -B -X utf8 code/ch28/step6-checks/lives/dates.py`. Output `PASS 40 weekdays, chronology, two elapsed intervals`. The script checks weekdays and day counts independently of the source adjudication.
+
+## 7. Reproduction and provenance
+
+These are candidates for the book's image rules. Rule A requires a named maker dead before 1956. Rule B accepts a documented print before 1900. No CC-licensed, restricted, US-only or Gallica images selected. A Public Domain Mark is recorded separately. The scratch directory for the new scans is `~/AppData/Local/Temp/claude/s/ch28/lives/`. No image copied into chapter assets. Pixel sizes are those of the local image or principal embedded PDF scan. Hash prefixes identify files already in the book. The source manifests remain the provenance records for these.
+
+| Candidate and provenance | Selection and terms |
+|---|---|
+| `sim_annalen-der-physik_1876_157_4.pdf` PDF pages 176–177, 2568 × 3064 and 2776 × 3064. See V18. | Rule B, 1876 lithograph. No IA licence field. Use Fig. 3 on n176 alone for an intact cross section, or treat the pair as two halves, with Figs. 1–2 crossing the join. Keep the schematic cautions. |
+| `strutt-pdf.pdf` PDF 67, 1704 × 2888. V1. | Rule A for the printed letter, Maxwell died 1879, editor R. J. Strutt [died 1947 per Royal Society](https://makingscience.royalsociety.org/people/na7877/robert-john-strutt). The 1924 book has a reservation on its title, IA has no licence field or current usage statement. Flag for the book's final image check. Keep out the unrelated restricted Wellcome copy. |
+| `treatiseonkineti00watsrich.pdf` PDF 10, 2320 × 3918. V3. | Rule B, 1876. University of California copy via IA, licence field absent. Pencil underlining visible and unattributed. |
+| `paper-doi-10_1038_016242a0.pdf` PDF 1, 2196 × 3165. V5. | IA [Public Domain Mark 1.0](https://archive.org/metadata/paper-doi-10_1038_016242a0), Rule B. Later publisher footer visible. |
+| `proceedingso818721875roya.pdf` PDF 315 and 351, 2454 × 4053. V8. | 1875 Rule B for the print. Smithsonian Libraries via Biodiversity Heritage Library, IA metadata lacks a licence field. Hold the digital copy for separate BHL terms review. |
+| `proceedingscamb10socigoog.pdf` PDF 195, 2872 × 4818. V10. | 1880, Rule B. University of California, Google scan with usage request, IA licence field absent. Prefer the short transcription. |
+| `ch16/img/thomson-jeens-engraving-1876.jpg` 1200 × 1782, 640068728f8a | Per ch16 manifest, National Library of Wales via Commons, PD-old-100. C. H. Jeens after Fergus, *Nature* Thursday 7 September 1876, Rule B. Paper date only. |
+| `ch23/img/loschmidt-almanach-1896-plate.jpg` 2500 × 3913, 99479c9ed375 | A. Steininger, memorial plate, Rule B, [IA n248](https://archive.org/details/bub_gb_F_saAAAAYAAJ/page/n248/mode/1up), [Public Domain Mark 1.0](https://archive.org/metadata/bub_gb_F_saAAAAYAAJ) confirmed. Princeton copy, Google scan. Posthumous print. |
+| `ch24/img/boltzmann-bude-commons.jpg` 946 × 1500, ccac56be82c9 | Leopold Bude, Graz, 1870–85 range in ch24 manifest. Commons Public domain, Rule A, maker died 1907. No year within range assigned. Avoid the 1875 age-31 alternative of unknown maker and unverified first publication. |
+| `ch24/img/maxwell-frontispiece-life-1882.jpg` 2210 × 3880, 95dbf25a2169 | G. J. Stodart after Fergus of Greenock, 1882, Rule B. Reused from ch22 manifest. Date applies to printing. |
+| `ch24/img/knott-1911-p214-finite-being.jpg` 2107 × 2916, 8592a3229140, and p. 213, V6. | Cornell via IA, no licence field. Rule A, Knott died 1922. The pencilled annotation appears in type. |
+| `ch24/img/nature-9-1874-p442-demons.jpg` 2196 × 2975, 3dd0cdc4d510 | V9, [Public Domain Mark 1.0](https://archive.org/metadata/paper-doi-10_1038_009441c0) confirmed. 1874 Rule B. Publisher footer. |
+
+Excluded from image reuse are the OEAW viewer's CC BY-SA scans, the correspSearch CC BY data as images, the modern Cambridge index and the Graz exhibition catalogue. The catalogue, index and registry serve as textual finding aids. The old prints establish the quotations. No new portrait of Watson, Kundt or Warburg with independently cleared provenance was selected.
+
+## First-print access
+
+# Chapter 28 first-print recovery
+
+All three relevant original Vienna volume scans were opened on the Austrian Academy (OEAW) viewer. Its manifests identify the department as Abteilung II. The volume filename’s year is the volume/session year in the viewer, distinct from the dated title leaf. The IIIF links carry CC BY-SA 4.0, so use the pages as text witnesses under the project’s image rule. The files below are in `~/AppData/Local/Temp/claude/s/ch28/sources/`. The one-based viewer canvases are distinct from printed pages.
+
+| Witness | Print to viewer canvas | Decisive evidence read from images |
+|---|---|---|
+| Loschmidt, Bd. 73, *Über den Zustand des Wärmegleichgewichtes … I*, pp. 128–142, [OEAW volume](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/137/) | Heading p. 128 = 137, p. 131 = 148, p. 139 = 156. Inserts change the offset between p. 128 and p. 131. | P. 139 reverses every atom’s velocity after elapsed time $\tau$ and returns to the original concentrated-energy condition after the same time. Ends with the universal rhetorical thought experiment. Keep mechanical hypotheses distinct from the rhetorical extension. |
+| Boltzmann, Bd. 75, *Bemerkungen über einige Probleme der mechanischen Wärmetheorie*, pp. 62–100, [OEAW volume](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/66/) | Heading p. 62 = 66, p. 67 = 71, p. 68 = 72. Meeting of 11 January 1877 on printed p. 59 = 63. | P. 67 expressly names Loschmidt and calls his observation exceptionally penetrating. P. 68 says initial positions and velocities must be supplied, considers forces depending on relative positions, and sets up another set of initial conditions reversing the sign of the integral. Its footnote insists on including all interacting bodies. |
+| Boltzmann, Bd. 76, *Über die Beziehung zwischen dem zweiten Hauptsatze …*, pp. 373–435, [OEAW volume](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/377/) | P. 373 = 377, table p. 379 = 383, p. 380 = 384, p. 381 = 385, p. 428 = 432. Meeting of 11 October 1877 p. 359 = 363. | Printed example gives all 15 distributions and the $J=1716$ normalized count. P. 428 equation (65) gives $\int dQ/T=(2/3)\Omega$ after choosing the additive constant. The derivative in the same page is $d\Omega=N\,dV/V+(3N/2)\,dT/T$. |
+
+Local manifests are `MN_2Abt_73_1876.json`, `MN_2Abt_75_1877.json`, `MN_2Abt_76_1877.json`. Their public URLs follow `https://viewer.acdh.oeaw.ac.at/viewer/api/v1/records/RECORD/manifest/`. For a given canvas, take `images[0].resource.service['@id']` and append `/full/1300,/0/default.jpg`. The scans of the three volume title pages are `v73-c002.jpg`, `v75-c002.jpg`, `v76-c002.jpg`. Check the issue title on v76-c362-read.jpg as a separate witness.
+
+## Counting lead to preserve
+
+P. 381’s main procedure draws equally likely ordered septets and rejects those whose sum is not seven. Conditioning on the fixed sum then makes every accepted septet have the same weight. The footnote proposes an alternative in which after each draw one removes slips that would leave the final sum impossible. If each remaining numeral is drawn uniformly at that step, the alternative is biased. `7000000` has probability $1/8$ since zeros are forced after the first seven. `0000007` has probability $8^{-6}$ because all numerals remain feasible until the last draw, when seven is forced. Their ratio is $8^5$. These two septets have equal probability under the main rejection procedure. The distinction independently exposes why pruning without weighting cannot justify the printed normalization. Preserve the actual footnote as the historical proposal, with the probability calculation explicitly modern.
+
+The p. 379 strings transcribe as `0000007, 0000016, 0000025, 0000034, 0000115, 0000124, 0000133, 0000223, 0001114, 0001123, 0001222, 0011113, 0011122, 0111112, 1111111`. Printed weights are `7,42,42,42,105,210,105,105,140,420,140,105,210,42,1`. A direct stars-and-bars calculation gives $\binom{13}{6}=1716$. In p. 380’s explicit list for the first row, $w_1=0$ is implicit in the row and constraints, although that index is skipped in the printed prose. Check all rows before integration.
+
+## Chapter 28 source briefs
+
+### BRIEF-common.md
+
+# Chapter 28. Reversal and probability
+
+Read CHAPTER-LIST.md chapter 28, BOOK-SPEC.md §§6–7, CH24-PLAN.md and the published chapter 24 conditions on the collision-count assumption. EVIDENCE.md Part 4 holds the result identifiers. Chapter 23 covers Loschmidt's measurements and the contemporary evidence about his career. Chapters 18, 22 and 24 supply the dissipation criterion, Maxwell distribution and Boltzmann collision argument.
+
+| Task | Assigned results |
+|---|---|
+| reversal | C:Thomson:R11, D:Loschmidt:R5–R6, D:Maxwell:R20 |
+| counting | D:Boltzmann:R10–R12 |
+| heats | D:Boltzmann:R8–R9, D:Maxwell:R17, D:Maxwell:R19 |
+| lives | Letter, controversy, chronology and images |
+
+Give source labels IMG, OCR, REC, SEC or NO. Quotes in the chapter require reading the page image or safely describing the report with no unverified verbatim quotation. Keep author attribution and dates distinct from argument and printed year, particularly for the Vienna volumes. Use exact mathematical statements for the class of reversible systems, and label arguments within historical hypotheses.
+
+Use `.ignore/step6/ch28/ch28-<task>.md` and `parts-<task>/`, `code/ch28/step6-checks/<task>/`, and `~/AppData/Local/Temp/claude/s/ch28/<task>/`. One report per task with `STATUS: PARTIAL` until finished. Record source gaps by item and include source and checks for every dated personal act used.
+
+### BRIEF-paper.md
+
+# Paper report
+
+Use PIPELINE and EVIDENCE.md REPORT 8.1 for the report structure. Record first print edition, issue, page and viewer index, the claim as printed, assumptions or gaps, full chain on the historical terms, and modern reconstruction where needed. Save recomputations and date checks as runnable Python scripts that print PASS. Treat proposed limits and continuity separately from claims of finite-time recurrence. Date chapter joins from the primary document's meeting, submission or release date, with the reason recorded.
+
+For the Vienna Academy consult the first-print annual volume from Austrian Academy or BSB/MDZ and the contemporary Academy meeting abstracts, then *Wissenschaftliche Abhandlungen* II for comparison if blocked. Modern translations are reading aids, with their quotation and reproduction limits. Cite an authorized source for any reproduced image.
+
+### TASK-reversal.md
+
+# Mechanics and a column of gas
+
+C:Thomson:R11, D:Loschmidt:R5–R6, D:Maxwell:R20. Compare Thomson, *Nature* 9 (9 April 1874), pp. 441–444, with the chapter 24 p. 442 reference, including the byline, reversal and the elementary illustration. Maxwell, *Nature* 8 (1873), pp. 537–538 (DOI `10.1038/008537a0`), on the distribution under forces. Loschmidt's series *Über den Zustand des Wärmegleichgewichtes eines Systems von Körpern mit Rücksicht auf die Schwerkraft*, Vienna Academy II 73, pp. 128–142 and 366–372 (1876), parts III–IV of 1877–78. Check differing pagination in the contents and at the paper starts. Masaryk University catalogue [publications](https://loschmidt.chemi.muni.cz/biography/publications.html) gives p. 287 for part III; compare p. 267 cited in another record before deciding.
+
+Collect exact page and syntax of the reversal argument and its relation to the aim of showing an equilibrium temperature gradient. Reconstruct the sign change of the trajectory's momentum by the chain rule for a time-reversal-invariant Hamiltonian, distinguishing magnetic, dissipative, or other extra time-reversal assumptions where relevant. Derive the canonical gravitational-column velocity marginal by normalization at fixed position. State why changing which trajectories are counted can alter a statistical claim after reversal. Output `ch28-reversal.md`, check scripts and ledger prefix `L28-R`.
+
+### TASK-counting.md
+
+# Examples and the number of complexions
+
+D:Boltzmann:R10–R12. Obtain first-print Vienna Acad. II 75 (1877), pp. 62–100 (especially the reply around p. 67), and II 76, pp. 373–435 (the 11 October 1877 memoir on probability). Reprint in *Wissenschaftliche Abhandlungen* II and Sharp and Matschinsky's 2015 translation, DOI `10.3390/e17041971`, are comparison aids. The first issue may be dated separately from the volume and offprint. Verify one small printed energy occupancy/counting table combinatorially and recover the normalization. Explicitly state the equal-weight assumption for configurations. Give a modern constrained optimization of the entropy expression and match the historical limiting measure only under the conditions needed for each step. Verify whether he counts energy cells or velocity-space cells at the relevant steps. Compare printed coefficient, symbols and integration variables on p. 428. Distinguish the earlier H-theorem's function and sign from the paper's measure, and fence the later Planck formula to Chapter 34.
+
+Write `ch28-counting.md` with page map, precise correction of any table slip, numeric tests, and ledger prefix `L28-P`.
+
+### TASK-heats.md
+
+# Specific heats and a dynamical hypothesis
+
+D:Boltzmann:R8–R9, D:Maxwell:R17, D:Maxwell:R19. Find the 1876 Boltzmann paper and the exact heat-ratio derivation named in EVIDENCE.md Part 4, plus Maxwell's 1875 two-part lecture (Nature 11 pp. 357–359 and 374–377) and 1879 *Transactions of the Cambridge Philosophical Society* 12, pp. 547–570. Give the assumptions exactly as printed, separating phase-space ensembles from hypotheses about the motion of one system. Compare the reprint of 1890 only as a separate edition. Kundt and Warburg, “Ueber die specifische Wärme des Quecksilbergases”, *Annalen der Physik* series pagination 157 (1876), p. 353 onward, ADS identifier 1876AnP...233..353K. Separate preliminary communication, first full print and any later source. Transcribe representative tube measurements, temperature and reference-gas density or sound speeds. Derive the value of the heat ratio from its actual measured observables and separate random scatter, apparatus corrections, and effects for which the print gives no interval.
+
+Give a proof of equipartition in a normalizable ensemble with the boundary condition explicit. Calculate the ideal-gas $C_p/C_v$ for three translational quadratic terms, for a linear rigid rotor and with a classical vibration. Show which convention counts modes versus independent quadratic terms. Contrast observed mercury with the class of cases for which the 1875 lecture reports discrepancies. Output `ch28-heats.md`, checks and ledger prefix `L28-H`.
+
+### TASK-lives.md
+
+# Letters and working relationships
+
+Establish Maxwell's letter to J. W. Strutt listed in EVIDENCE.md near line 2533 with exact date, letter edition and short quote. Use the chapters 23–24 record for Boltzmann, Loschmidt, Thomson and Tait. Search for direct correspondence and recorded encounters, and separate any personal tie, direct reply in print, third-party account and later attribution. Dates 1873–79 for the main timeline. Record work-related facts for Kundt, Warburg and Watson as relevant. Exclude technical guesses about motives unless they are explicitly recorded. Locate Public Domain Mark or qualifying public-domain original prints, dated portraits, instrument plates and letter material. Check reproduction terms and local provenance for each candidate.
+
+Output `ch28-lives.md`, timeline and weekday checks, and ledger rows prefixed `L28-V`.

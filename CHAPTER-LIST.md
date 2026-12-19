@@ -448,6 +448,9 @@ This file is at chapter level. The episodes of a chapter are made in step 6, whe
 - visitor tie: Maxwell writes to Rayleigh on the second law, 1870 [quote]; Loschmidt and Boltzmann, the objection and the reply, 1876 to 1877 (quote from a secondary page).
 - gives: entropy as probability, to chapters 31, 34 and 35; the failure for specific heats, to chapters 34, 35 and 38.
 - sources: OCR (Thomson 1874; Boltzmann 1876; Maxwell 1875 and 1879). REC: Boltzmann's two papers of 1877 and Loschmidt 1876; step 6 must open them.
+- Corrected by step 6: Thomson's signed Nature print and Edinburgh minutes, Loschmidt's Vienna Parts I–IV, both 1877 Boltzmann papers and Maxwell's 1879 Cambridge print were opened. The Cambridge society read Maxwell's paper in 1878 and announced a deferral of its publication. The December 1876 Boltzmann submission on specific heats appears in the 1877 bound volume.
+- Corrected by step 6: the uniformly pruned urn of Boltzmann's p. 381 footnote changes the most probable seven-molecule grouping. The full table is correct under equal weighting of accepted draws. Page 427 needs the inner exponent \(3/2\), while p. 428's outer factor \(2/3\) is printed correctly. The full mercury table gives a ratio to air of 1.186, and the adopted air calibration gives the quoted 1.666. The 1875 preliminary communication and 1876 full paper have separate citations.
+- Corrected by step 6: the Maxwell–Strutt letter is dated 6 December 1870. The 1875 Boltzmann–Loschmidt letter has a documented catalogue date, with its contents unverified. The published January 1877 response explicitly names Loschmidt. The Chapter 28 evidence and life records are in EVIDENCE.md Part 32.
 
 ## Part V. Chemistry by the laws of heat; new gases (1884 to 1898)
 
