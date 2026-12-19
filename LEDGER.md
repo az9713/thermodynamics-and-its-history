@@ -34504,3 +34504,1651 @@ The report and the scripts give three numbers for the table of p. 75 of Maxwell 
 - **What is open.** Which calculation made the column. The decay rate that the early rows imply (0.19 to 0.21 per T in the middle rows, 0.66 at the first row) is not the 0.2303 of eq (91). I tried no other hypothesis for the cause (a different T, a different initial layer, a mis-summed series); I list none as found. The column is a smooth curve that tends to .1, and a worker who wants the diffusion constant D from it must not take T from the first rows.
 - **What the open point does not touch.** D = .0235 inch²/s is computed from eq (91) with a = 0.57 m and T = 500 s (check (N6) PASS); that computation does not use a cell of the table. Whether the print takes T = 500 s from the table or from another source I did not settle (the print says "T = 500 seconds nearly for a tube 0·57 metre long"). The ratio for carbonic acid ("only one third", check (N7)) uses D and not the table.
 
+
+---
+
+# Chapter 23, "The size of molecules and the number in a volume" (1865 to 1873)
+
+Copied by script (`code/ch23/ch23_copy_step6.py`), word for word, from the three step 6 reports (`EVIDENCE.md` Part 27). Cite a row of this chapter as `23:L23-1`, `23:M23-1`, `23:V23-1`.
+
+## Marks of the S6c agent (chapter 23; written by the integration agent, not by a step 6 agent)
+
+1. **What the S6c agent compared on the page image (4 items asked for; 5 page images in 4 items and one extra; all agree with the reports; the new findings are in (a), (b) and (e)).** Scratch folder `~/AppData/Local/Temp/claude/s/517899018286/scratchpad/c23/s6c/`; images `https://archive.org/download/ID/page/leafN_w1400.jpg` (or w1800). (a) **A number.** Maxwell, Nature 8 p. 300 (`paper-doi-10_1038_008298a0`, leaf 2 = p. 300; running head "300 NATURE [Aug. 14, 1873"): Table III "For Hydrogen 965, Oxygen 500, Carbonic Oxide 482, Carbonic Acid 430" tenth-metres at 0 degrees C and 760 B; Table IV "Hydrogen 5.8, Oxygen 7.6, Carbonic Oxide 8.3, Carbonic Acid 9.3 tenth-metres"; "b(O = 16) = 2.7"; "The mass of a molecule of hydrogen on this assumption is 4.6 x 10^-24 gramme"; "N = 19 x 10^18"; "N^(-1/3) = 37 tenth-metres"; signature "J. CLERK-MAXWELL." The print has "500" for oxygen and "430" for carbonic acid in Table III, as the maxwell report's flag 3 says (the lecture of Sept. has 560 and 379). **Asserted by the copy script:** 4861 / 482 = 10.09, the print's "about ten times the mean path of a molecule of carbonic oxide"; (1.9 x 10^19)^(-1/3) = 37.47 tenth-metres (the print has 37); eq. (7) with the printed s = 5.8 and l = 965 of hydrogen gives N = 6.9 x 10^18, and 19 x 10^18 is 2.74 times that (flag 2 of the maxwell report). The footnote to "M. Lorenz Meyer" reads "Annalen d. Chemie u Pharmacie V. Supp. bd. 2, Heft (1867)"; the page numbers 129 to 147 of the report come from a catalogue record and are not in the print. (b) **A quote.** Anzeiger 2 (1865) Nr. XXII, the abstract of Loschmidt's paper (`anzeigerderkaise21865kais`, leaf 183; leaf = page + 20): the running head is **"136" in print and "163" in a hand in the margin** (the volume's sequence gives p. 163; cite "p. 163, printed head 136"). Letter by letter: "für die atmosphärische Luft den Condensationscoefficienten 1/1155 und da die genauesten Untersuchungen für die mittlere Weglänge derselben den Werth 170 Millionstel-Millimeter gegeben haben, so erhalten wir schliesslich l = 1·17 Millionstel-Milli-meter, d. h. der Durchmesser eines Luftmolecüls beträgt ungefähr 1 Millionstel des Millimeters." and "Ein Cubikmillimeter Luft enthält 866 Billionen Molecüle; wäre aber die Luft zur Flüssigkeit condensirt, so würde diese Anzahl zur Trillion aufsteigen, und endlich haben wir im Trillionstel Milligramm die schickliche Gewichtseinheit für die Atome der Chemiker." The quote of the loschmidt report agrees letter by letter. New from the image: the print adds "Der berechnete Molekül-Durchmesser beträgt nur den 700sten Theil der Wellenlänge des rothen Lichts" (asserted: 7 x 10^-4 mm / 10^-6 mm = 700), and Faraday's gold leaf "von 1/100 Wellenlänge des Lichtes ... 3 bis 5 Goldmolecüle übereinander". Here the letter l is the diameter (the loschmidt report's symbol clash is on the page). (c) **A date.** The running head of Nature 8 p. 300 is "[Aug. 14, 1873" (Thu. 14 Aug. 1873, asserted); Maxwell's credit sentence on the same page dates the three earlier prints "Acad. Vienna, Oct. 12, 1865" (Thu., asserted), "Phil. Mag. Aug. 1868" (no day) and "Nature, March 31, 1870" (Thu., asserted). 2863 days from 12 Oct. 1865 to 14 Aug. 1873 (asserted). (d) **A tie quote.** Boltzmann, *Populäre Schriften* (1905), p. 100 (`populreschrifte00boltgoog`, leaf 110 = p. 100; leaf = page + 10; running head "Josef Stefan." and "100"): "Eine Stelle eines mir vorliegenden Briefes des schon erwähnten englischen Physikers James Clerk Maxwell lautet in wortgetreuer Übersetzung: „Ich bin sehr erfreut über die ausgezeichneten Arbeiten Ihrer Schüler; in England wurde bisher der Unterricht in der Experimentalphysik sehr vernachlässigt. Sir William Thomson hat in dieser Beziehung noch das meiste getan, aber Sie sind uns mit gutem Beispiele vorangegangen.“ Dieser Brief ist allerdings an Loschmidt gerichtet, doch bezieht sich das in den angeführten Worten enthaltene Lob hauptsächlich auf Stefan, da ja Loschmidt damals selbst kein Institut hatte und nur als Gast im Stefanschen Institute arbeitete." Agrees letter by letter with the lives report B1 (e). The page names no year, no place and no holder of the original; the same page speaks of Exner's article in the "Neuen Freien Presse" on Loschmidt and Doppler. (e) **Extra: the sentence that the loschmidt report's flag 8 left on OCR.** Maxwell, *Theory of Heat*, third edition (London 1872) (`theoryheat00maxwgoog`, a Google scan; title page by OCR "THIRD EDITION. LONDON: LONGMANS, GREEN, AND CO. 1872"; leaf 309 = p. 293, leaf 310 = p. 294; leaf = page + 16; running head of p. 294 "Molecular Theory."): "In this expression there are two quantities which have never been directly measured—the mass of a single molecule, and the number of molecules in unit of volume. But we have here to do with the product of these quantities, which is evidently the mass of the substance in unit of volume, or, in other words, its density." The expression is eq. (2) p = (1/3) M N v^2 with "M is the mass of each molecule, N is the number of molecules in unit of volume". **Now IMG, not OCR.** (Google scan: text and checking only.) The S6c agent compared no other row.
+2. **Decisions made by the S6c agent for this stage (2026-12-19; reversible; recorded in `CH23-PLAN.md` section 4.2 and `HANDOFF.md`).** (D1) **Loschmidt's chair.** The book does not state one subject as a fact. It may say that Boltzmann's text names both: p. 228 footnote (IMG) "Professor der Physik" and p. 237 (IMG) "1868 zum außerordentlichen und 1872 zum ordentlichen Professor der physikalischen Chemie ernannt"; Hann 1896 p. 261 (IMG) names the ranks and years and no subject. (D2) **Stefan portrait.** The Commons file "Jožef Stefan.jpg" (the photograph of the Almanach der Wiener Academie 1893; PD-1923 and PD-Austria; maker unknown); the second choice is "Jozef Stefan.jpg" (Schoenbauer engraving; the Smithsonian page asks for personal, research and study use). W1b opens both at full size and reads the licence field again; if the Commons file fails a test the engraving is used and the flag is stated. (D3) **No portrait of Stoney** (none passes the rule). (D4) **Gaps stay visible in the chapter where they matter** (section G of the lives report and section 10 of the two papers' reports): the OCR-only facts are marked OCR only in the chapter (Hann p. 258 and the birth date and "Puschirn", the Bradford day from the Report of 1873 [OCR, text only, type D], the reprint pages of 1890, Kopp's volumes, the page of Meyer's paper); no Stoney portrait; the original of the Maxwell letter; the erratum of 21 Aug. 1873. (D5) **Words.** "First in what I read" for the diameter (Maxwell's own words: "was the first to make this attempt", "the first estimate of the diameter of a molecule"); the first printed number per volume in what the reports read is the abstract of 12 Oct. 1865 (866 Billionen per mm^3, Anzeiger p. 163), not the paper; the name "Loschmidtsche Zahl" is proposed by Boltzmann in the second speech of Sun. 5 Nov. 1899 (p. 243), with "rund gleich 100 Trillionen" (10^20 per cm^3); no sentence calls any number of 1865 to 1873 "Loschmidt's number". (D6) **Order of the episodes:** Loschmidt 1865; Stoney 1868; Thomson 1870; Loschmidt's diffusion papers of 10 Mar. and 12 May 1870; Maxwell, Nature 14 Aug. 1873; the lecture at Bradford (Mon. 22 Sept. 1873; printed Thu. 25 Sept.); the account of the number (Boltzmann 1895 and 1899). Thomson (31 Mar. 1870) stands before Loschmidt's papers of 1870 although part I is 21 days older; the chapter says it and the order follows the maxwell report's proposal, because Maxwell uses the diffusion data directly. (D7) **The number 866 Billionen.** The print states no method; the cube cell gives 10^18 / 1155 = 8.658 x 10^14 per mm^3 (one molecule in a cube of side 1 Millionstel mm, condensed 1155 times); this reconstruction is by this book and carries that label. (D8) **The letter of Maxwell to Loschmidt:** type R (Boltzmann 1895, print of 1905, a German translation; no date; 1866 to 1879 by inference, "after the knighthood of Thomson of 10 Nov. 1866" if the word "Sir" stands in the original; original not located); the chapter quotes the passage with these limits and says that it is a tie by letter in one direction only. (D9) **Dates of Loschmidt's life:** the book uses Hann 1896 (Academy necrology), names Boltzmann's "von 1842 an" against Hann's "Im Jahre 1841 kam Loschmidt nach Wien" as a difference, and writes no date for the end of the saltpetre factory except as Hann's "(1850)". (D10) **Boltzmann p. 245** (Lothar Meyer and Stoney found a similar number; Kelvin did not know Loschmidt's work and later acknowledged his priority): type R, no source given; the first claim is not supported by a document read, the second is consistent with Thomson 1870, the third is not decided; the chapter says so. (D11) **Images** (hard rule 1): the Loschmidt portrait is the plate of the Almanach 1896 (Public Domain Mark; Google scan; Steininger engraving), the Kopp lithograph of 1856 is optional, the Maxwell and Thomson portraits are reused from chapters 22 and 16; the Nature pages of 1870 and 1873 (Public Domain Mark) are the figures for the papers; the Google scans of the Vienna Academy (BSB p. 395 and p. 408; `sbaww_61_2_0367-0380` pp. 367 and 374; the usage note is a request) are used only with a flag, as in earlier chapters; BHL Phil. Mag. (Stoney p. 132) and the Report of 1873 are text and checking only. (D12) **Entry line "visitor tie"** is replaced (mark 4). (D13) **Theory of Heat 1872:** the third edition is the one read; the first edition (1871) was not found and is not cited.
+3. **Where one report answers what another report says, and the checks of the S6c agent.** (a) The loschmidt report's flag 4 and episode C gave the name proposal to the first speech (29 Oct. 1895); the lives report's flag 1 corrects it to the second speech (5 Nov. 1899) and the correction is in the loschmidt report already (commit 4b37932). Stands: 5 Nov. 1899. (b) The maxwell report puts the lecture at Bradford "the day not printed ... not searched"; the lives report finds Mon. 22 Sept. 1873, 8.30 p.m., St. George's Hall, in the Report of the British Association for 1873 p. lxix (OCR; CC BY-NC: text only). Stands: Mon. 22 Sept. 1873; the print of the lecture is Thu. 25 Sept. 1873. (c) The brief's "Mr. G. Johnstone Stoney" is not in the print: Stoney's title line has no "Mr." (lives flag 3); "Mr. G. J. Stoney" is Maxwell's own wording (mark 1a above, p. 300; the S6c agent saw "Mr. G. J. Stoney" on the page image). (d) The maxwell report's reprint leaf rule is page + 24 for `scientificpapers02maxwuoft` at pp. 336 to 350 (flag 10), not the brief's page + 10. (e) The loschmidt report's flag 8 (Theory of Heat, OCR) is now IMG (mark 1e). (f) Lives flag 2: the only letter of Maxwell to Loschmidt that any print gives is Boltzmann p. 100, and p. 231 has no letter. (g) **Days and weekdays.** 24 dates and 24 day counts were asserted by the copy script by Python `datetime`; the counts of the reports hold. Counts used by the plan: 231 days from Thu. 12 Oct. 1865 to Thu. 31 May 1866; 1610 days from 12 Oct. 1865 to Thu. 10 Mar. 1870; 2863 days to Thu. 14 Aug. 1873; 2902 days to Mon. 22 Sept. 1873; 1006 days from 12 Oct. 1865 to Stoney's letter of Tue. 14 July 1868; 604 days from there to 10 Mar. 1870 and 625 days to 31 Mar. 1870; 21 days from 10 to 31 Mar. 1870; 42 days from 31 Mar. to Thu. 12 May 1870; 1232 days from 31 Mar. 1870 to 14 Aug. 1873; 299 days from Sat. 19 Oct. 1872 to 14 Aug. 1873; 7 days from 14 to Thu. 21 Aug. 1873 (the erratum); 34 days from 14 Aug. to Wed. 17 Sept. 1873; 5 days to Mon. 22 Sept.; 42 days from 14 Aug. to 25 Sept. 1873; 44 days from the Munich address of Fri. 22 Sept. 1899 to Sun. 5 Nov. 1899; Loschmidt was 44 years and 211 days old on 12 Oct. 1865 (born Thu. 15 Mar. 1821).
+4. **The classes of the rows, and the line "visitor tie" of the entry.** Maxwell and Loschmidt: **a tie by letter in one direction, type R** (the translated passage in Boltzmann 1905 p. 100, mark 1d; undated; original not located; no letter of Loschmidt to Maxwell and no reply found); a judgement in a private letter (Maxwell to Lewis Campbell, Glenlair, Sat. 19 Oct. 1872, Life pp. 383 to 384, IMG, the print of 1882: "the theory of gases is being experimented on by Profs. Loschmidt and Stefan of Vienna"); use of work in both directions (Loschmidt 1865 p. 397 and 1870 names Maxwell; Maxwell 1872 *Theory of Heat* names Loschmidt for diffusion; Maxwell 1873 uses the data of 10 Mar. 1870); a judgement in print (Maxwell 14 Aug. and 25 Sept. 1873: the credit sentence). Loschmidt and Stefan: a tie, by Boltzmann's testimony (type R: Loschmidt a guest in Stefan's institute; both at Erdberg) and by the first dated document, the thanks in Loschmidt's paper of Thu. 10 Mar. 1870 (p. 373: Boltzmann; part II: Wretschko and Vavrovsky, pupils of the institute). Loschmidt and Boltzmann: a tie (the thanks of 10 Mar. 1870; the sketch on a ten-gulden note, p. 232, OCR, type R). **No tie found:** Stoney with Maxwell, Thomson or Loschmidt (a printed judgement of Maxwell on Stoney in 1873 and a use of Maxwell's mean path by Stoney in 1868 are two separate documents five years apart, not an exchange); Thomson with Loschmidt or Stoney; Loschmidt with Kopp, Lothar Meyer, O. E. Meyer, Clausius or Graham (use of work only). **The line for the entry's visitor tie** is: "Maxwell and Loschmidt: one translated passage of a letter of Maxwell to Loschmidt, quoted by Boltzmann in 1895 (Populäre Schriften p. 100; type R; no date, 1866 to 1879; original not located), a private sentence of Sat. 19 Oct. 1872 (to Campbell, Life p. 383 to 384), the use of Loschmidt's data by Maxwell on Thu. 14 Aug. 1873 and a credit sentence in print (Nature 8 p. 300); Loschmidt names Maxwell in 1865 and 1870 as the source of the relation and of the dependence on the temperature. No letter of Loschmidt to Maxwell is found."
+5. **The words of the prints (rules that carry over).** Loschmidt writes "Luftmolecüle", "Condensationscoëfficient", "Diffusionsconstante", "Atom" for the chemists' unit and calls the diameter s in the paper and l in the abstract (symbol clash on the page). Maxwell writes "molecules", "mean path", "coefficient of condensation", "tenth-metres" (his own unit of 10^-10 m; Stoney's unit names are the eighth-metre, the ninth-metre and "unit-eighteen"); Thomson writes "atoms" in the title and "molecule" in the text and signs "W. T." The words "Avogadro's number", "Loschmidt constant", "Loschmidt number", "mean free path" and "kinetic theory" are not used as the words of the time: the name "Loschmidtsche Zahl" is Boltzmann's of 5 Nov. 1899; "kinetic theory of gases" is the print's own phrase in Thomson 1870 p. 552 and Maxwell 1873; the chapter quotes the words of each print and says which print.
+6. **Flags that stay open (printed against recomputed; none corrected).** (i) Loschmidt 1865: the closest packing "1 : 1.17" against pi / sqrt(18) giving 1 : 1.35; the air density 1.224 against 1.2167; N in N2O 65.45 per cent against 63.64; percentages sum 99.60; 400 atoms in a row against 314.98; the mean path 140 (paper) against 170 (abstract) Millionstel mm; the diameter 0.969 against 1.17 Millionstel mm; the method of the 866 Billionen not printed; the Kopp citation "CXXVIII. 139" not decided. (ii) Loschmidt 1870: T0 printed 252.0, used 253; the eight preliminary rows 0.24 per cent high with t = 0.5 h; part II dated 12 May 1870 on its head and 21 July 1870 in the contents (70 days). (iii) Maxwell 1873: Table III O 500 and CO2 430 do not follow from eq. (7) (560.3 and 379.2); eq. (6) is not an identity (5, 26 and 4 per cent); the printed s, l and N do not satisfy eq. (7) (ratio 2.74, mark 1a); b(O = 16) = 2.7 gives s(O) = 1.0 tenth-metres by the print's eq. (10) and (9), not 7.6; no inputs for the mass and N; the CO value of the Table of Diffusion 0.1748 against 0.1733; the erratum of 21 Aug. 1873 not read. (iv) Thomson 1870: "990 times" against 992.5; "1,130" against 1,132; 6 x 10^21 against 5.97 x 10^21. (v) Stoney 1868: footnote mean 7.3; the number "not fewer than something like 10^21 per cm^3" is 52.6 times Maxwell's N and below Thomson's bound; the issue number not read. (vi) Dates not found: the original date of Maxwell's letter to Loschmidt; the day of issue of Anzeiger Nr. XXII; the Bradford day only in OCR of a CC BY-NC scan; Stoney's death day in the OCR of Nature 87 ("July I"; DNB 5 July 1911); the year of the call of Stefan (1863 or 1866 in two secondary sources). (vii) Secondary conflicts: Loschmidt's chair (D1); 1841 against 1842; Hann p. 258 (OCR only: the scan is too faded). (viii) CC BY-NC scans (Phil. Mag. 36, the Report of 1873): text only.
+7. **Row ids (decision).** Cite a row as `23:L23-1` (loschmidt; 15 rows), `23:M23-1` (maxwell; 22 rows) or `23:V23-1` (lives; 22 rows). The ties and documents of the lives report are its parts B1 to B5 (headings of the report, not ledger rows).
+8. **Not done by the S6c agent.** Five page images were read (mark 1). The ledger rows and the lives rows were copied word for word; the S6c agent edited none, and the points where a report is superseded (mark 3) are recorded here and in `CH23-PLAN.md` and are not corrected in the copied reports. `EVIDENCE.md`, `LEDGER.md` and `LIVES.md` were only appended to. No modern value is computed in step 6 beyond the arithmetic of the prints and the scripts of the agents (`code/ch23/step6-checks/`); the modern value 2.687 x 10^19 per cm^3 used in the ratios of mark 3 and in the maxwell report is type SEC and was not read in a print of this task: W1a needs one cited table and a script for it. The page of Kopp's papers (Ann. 92, 94 to 96, 128), the paper of Lothar Meyer of 1867 and the erratum of 21 Aug. 1873 were not opened by any agent.
+
+## Rows from the loschmidt report (prefix L23; 15 rows)
+
+### L23-1
+- claim: On Thursday 12 Oct. 1865 Loschmidt laid the paper "Zur Grösse der Luftmolecüle" before the mathematical-natural-science class of the Vienna Academy.
+- class: date
+- source: Anzeiger der Kaiserlichen Akademie der Wissenschaften, math.-naturw. Classe, 2 (1865), Nr. XXII, p. 162; Sitzungsber. 52 (II), contents "XXII. Sitzung vom 12. October 1865" and p. 376; weekday by `dates.py`
+- type: D
+- quote: "Herr J. Loschmidt legt eine Abhandlung vor „Zur Grösse der Luftmolecüle“." (Anzeiger p. 162); "Herr J. Loschmidt legt eine Abhandlung: „Zur Grösse der Luftmolecüle“ vor." (Sitzungsber. 52 p. 376)
+- edition opened: `anzeigerderkaise21865kais` leaf 182, IMG; `bsb10535933` canvas 412 (p. 376), IMG (rights NoC-NC: image flagged, hard rule 1)
+- note: the session began with the report of the death on 11 Oct. 1865 of the corresponding member Hessler (Anzeiger). The head of p. 395 has no "Vorgelegt" line.
+
+### L23-2
+- claim: The relation 1 = (4/3) N π l s² is Maxwell's relation as Clausius modified it; Loschmidt took it from them.
+- class: use of work
+- source: Sitzungsber. 52 (II) p. 397, footnotes 1 (Phil. Mag. XIX p. 28) and 2 ("Ebendaselbst p. 434")
+- type: D
+- quote: "Wir benützen dazu eine Gleichung, welche von Maxwell aufgestellt wurde und von Clausius eine kleine Modification erfahren hat."
+- edition opened: `bsb10535933` canvas 433 (p. 397), IMG
+- note: a citation is not a tie: the print gives no letter, no meeting, no thanks to either man.
+
+### L23-3
+- claim: Loschmidt defined the condensation coefficient ε as the part of the unit volume that the molecules at rest fill, and derived s = 8 ε l.
+- class: content of a paper
+- source: Sitzungsber. 52 (II) p. 398
+- type: D
+- quote: "Wir bezeichnen das Verhältniss von Nπs³/6 zur Einheit mit ε und nennen zugleich ε den Condensationscoëfficienten des Gases."
+- edition opened: `bsb10535933` canvas 434, IMG
+- note: this corrects the brief, which defined ε as the ratio liquid volume to gas volume.
+
+### L23-4
+- claim: Loschmidt's value for the diameter of an air molecule is 0.000000969 mm, "in round figure" 1 Millionstel of a mm.
+- class: content of a paper
+- source: Sitzungsber. 52 (II) p. 404
+- type: D
+- quote: "s = 8×0·000866×0·000140 = 0·000000969mm oder in runder Zahl: 1 Millionstel des Millimeters für den Durchmesser eines Luftmoleküles."
+- edition opened: `bsb10535933` canvas 440, IMG
+- note: ε = 0.000866 is 1/1155 (script); the path 0.000140 mm is the mean of the work of O. E. Meyer, Bessel and Meyer's own, according to the paper.
+
+### L23-5
+- claim: Loschmidt calls the result only an approximation and says it is "certainly not ten times too large or too small".
+- class: quote
+- source: Sitzungsber. 52 (II) p. 404
+- type: D
+- quote: "Dieser Werth ist freilich nur als ungefähre Annäherung zu nehmen, er ist aber sicher nicht um das zehnfache zu gross oder zu klein"
+- edition opened: `bsb10535933` canvas 440, IMG
+
+### L23-6
+- claim: The full paper of 1865 prints no number of gas molecules per unit volume; the abstract of 12 Oct. 1865 prints 866 Billionen per mm³ of air.
+- class: content of a paper
+- source: Anzeiger 2 (1865) p. 163 (printed head "136"); Sitzungsber. 52 pp. 395-407 (searched on the images and by the IIIF text search of `bsb10535933` for "866", "Billion")
+- type: D
+- quote: "Ein Cubikmillimeter Luft enthält 866 Billionen Molecüle; wäre aber die Luft zur Flüssigkeit condensirt, so würde diese Anzahl zur Trillion aufsteigen"
+- edition opened: `anzeigerderkaise21865kais` leaf 183, IMG
+- note: 866×10^12 = 10^18/1155 within 0.002 (script). How the print found it is not stated. The abstract uses a path of 170 Millionstel mm; the paper 140.
+
+### L23-7
+- claim: The paper takes its volumes of liquids from Kopp.
+- class: use of work
+- source: Sitzungsber. 52 (II) p. 401 and p. 400 footnote
+- type: D
+- quote: "Mit wenigen Ausnahmen sind sie sämmtlich den Arbeiten von H. Kopp entnommen."
+- edition opened: `bsb10535933` canvas 437, IMG
+- note: footnote "Ann. der Chemie und Pharm. XCII. 1; XCIV. 257; XCV. 307; XCVI. 2, 330; CXXVIII. 139" (page of the last one does not match the list of Kopp's papers that I found: FLAG).
+
+### L23-8
+- claim: Loschmidt took O. E. Meyer's revision of Maxwell's path as his input.
+- class: use of work
+- source: Sitzungsber. 52 (II) p. 404 and footnote 1 ("Ann. der Phys. und Ch. v. Pogg. CXXV, 2.")
+- type: D
+- quote: "In der neuesten Zeit hat O. E. Meyer eine Revision der Maxwell'schen Arbeit vorgenommen, und ist in Folge verschiedener Correctionen zu einem erheblich grössern Werth gekommen."
+- edition opened: `bsb10535933` canvas 440, IMG
+
+### L23-9
+- claim: The paper counts atoms in a cube with the side of the distance of two Nobert lines (1/4000 mm): 64 million, "beiläufig 100 Millionen" at denser packing.
+- class: content of a paper
+- source: Sitzungsber. 52 (II) p. 405
+- type: D
+- quote: "Ein Würfel von der Seitenlänge dieses Abstandes enthält demnach 64 Millionen, oder bei gedrängterer Schichtung beiläufig 100 Millionen solcher Atome." (the 400 atoms in a row follow from the distance being "250mal grösser als der Durchmesser der Luftmolecüle" and the molecules being taken as double atoms)
+- edition opened: `bsb10535933` canvas 441, IMG
+- note: 400^3 = 64,000,000 (script); the 400 is not reproduced from 250×2^(1/3) = 314.98 (flag in script).
+
+### L23-10
+- claim: The two parts of the diffusion paper were presented on 10 Mar. 1870 and 12 May 1870 (both Thursdays); the contents list of vol. 62 puts part II under the session of 21 July 1870.
+- class: date
+- source: Sitzungsber. 61 (II) p. 367 "Vorgelegt in der Sitzung am 10. März 1870"; 62 (II) p. 468 "Vorgelegt in der Sitzung am 12. Mai 1870"; contents of 62 (II) "XX. Sitzung vom 21. Juli 1870"
+- type: D
+- quote: "Vorgelegt in der Sitzung am 12. Mai 1870"
+- edition opened: part I `sbaww_61_2_0367-0380` leaf 0, IMG; part II `bsb10535955` canvas 494 and contents canvas 12, IMG
+- note: the conflict of dates (70 days) is not resolved in the documents read.
+
+### L23-11
+- claim: In 1870 an assistant of the physical institute, Andreas Wretschko, worked "on the suggestion of Professor Loschmidt" on diffusion of gas mixtures and used Loschmidt's formula.
+- class: use of work
+- source: Sitzungsber. 62 (II) pp. 575 and 585
+- type: D
+- quote: "Ich habe auf Veranlassung des Herrn Professor Loschmidt Versuche über freie Diffusion von Gasgemengen unternommen, zum Theil in der Absicht, experimentelle Belege für gewisse Folgerungen zu liefern, zu welchen Herr Director Stefan auf theoretischem Wege ... gelangte."
+- edition opened: `bsb10535955` canvases 605 and 615, IMG
+- note: this is a tie in print between Loschmidt, Stefan and Wretschko (the printed exchange is "auf Veranlassung" and "Director"); for task `lives`.
+
+### L23-12
+- claim: In his second speech, at the unveiling of the Loschmidt monument on 5 Nov. 1899, Boltzmann proposed the name "Loschmidtsche Zahl" for the number of molecules in a volume unit and gave it as "rund 100 Trillionen" per cm³ of nitrogen at 0 °C and normal pressure.
+- class: quote
+- source: Boltzmann, *Populäre Schriften* (1905) p. 243 (second speech, 5 Nov. 1899; year by a monument site, SEC)
+- type: R
+- quote: "welche wir die Loschmidtsche Zahl nennen wollen, da Loschmidt der erste war, dem es gelang, diese Konstante zu berechnen"; "... rund gleich 100 Trillionen. Dies ist also die Loschmidtsche Zahl"
+- edition opened: `populreschrifte00boltgoog` leaf 253, IMG
+- note: the speech is thirty-four years after the paper; the print of 1905 is six years after the speech. (Corrected by task `lives`: the first version of this row gave 29 Oct. 1895.)
+
+### L23-13
+- claim: Boltzmann said in 1895 that all later calculations led to the number "first found by Loschmidt".
+- class: judgement in print
+- source: Boltzmann 1895, p. 229
+- type: R
+- quote: "Nur eines ist ihnen allen gemein, dass sie durchwegs auf die zuerst von Loschmidt gefundene Zahl führen"
+- edition opened: `populreschrifte00boltgoog` leaf 239, IMG
+
+### L23-14
+- claim: Boltzmann says that in 1865 Loschmidt presented his large paper to the Academy and later won Stefan's friendship.
+- class: tie
+- source: Boltzmann 1895, p. 236
+- type: R
+- quote: "besonders erwarb er sich die Freundschaft Stefans, der ihn zu Arbeiten in dem physikalischen Institute der Universität heranzog"
+- edition opened: `populreschrifte00boltgoog` leaf 246, IMG
+- note: first evidence of the Loschmidt-Stefan tie for task `lives`; the sentence is a recollection of 1895 (R).
+
+### L23-15
+- claim: Maxwell's *Theory of Heat*, third edition (1872), names Loschmidt for his diffusion measurements and says that the mass of a molecule and the number of molecules in unit of volume "have never been directly measured".
+- class: quote
+- source: Maxwell, *Theory of Heat*, 3rd ed. (London 1872), contents p. 258 and the text of p. 259; Chapter XXII (p. 294 by the running heads); Appendix
+- type: D (OCR only; to be checked on the image of the Google scan in step 6c)
+- quote (OCR): "The most valuable determinations of this kind are those of the coefficient of diffusion between pairs of simple gases made by Professor J. Loschmidt of Vienna"; "there are two quantities which have never been directly measured — the mass of a single molecule, and the number of molecules in unit of volume"
+- edition opened: `theoryheat00maxwgoog` OCR text only
+
+## Rows from the maxwell report (prefix M23; 22 rows)
+
+### M23-1
+- claim: Maxwell's paper "On Loschmidt's Experiments on Diffusion in relation to the Kinetic Theory of Gases" stands in Nature 8, issue of Thursday 14 Aug. 1873, pp. 298-300, signed J. Clerk-Maxwell.
+- class: date
+- source: Nature 8 pp. 298-300 (running head "[Aug. 14, 1873", signature p. 300); weekday by `dates.py`
+- type: D
+- quote: "ON LOSCHMIDT'S EXPERIMENTS ON DIFFUSION IN RELATION TO THE KINETIC THEORY OF GASES" / "J. CLERK-MAXWELL"
+- edition opened: `paper-doi-10_1038_008298a0` leaves 0-2, IMG (Public Domain Mark)
+- note: the Nature record says an erratum was published on 21 Aug. 1873 (p. 336); its text was not read (L-row M23-21).
+
+### M23-2
+- claim: Maxwell calls Loschmidt "the first to make this attempt" (to inquire into the actual size of the molecules) and names Stoney and Thomson as having made similar calculations independently.
+- class: judgement in print
+- source: Nature 8 p. 300 (first printing); Scientific Papers vol. 2 p. 348 (reprint, leaf 372)
+- type: D
+- quote: "Prof. Loschmidt himself, in his paper "Zur Grösse der Luftmoleclile" (Acad. Vienna, Oct. 12, 1865), was the first to make this attempt. Independently of him and of each other, Mr. G. J. Stoney (Phil. Mag. Aug. 1868), and Sir W. Thomson (Nature, March 31, 1870), have made similar calculations. We shall follow the track of Prof. Loschmidt."
+- edition opened: first printing `paper-doi-10_1038_008298a0` leaf 2, IMG; reprint `scientificpapers02maxwuoft` leaf 372, IMG
+- note: no volume or page is given for Stoney; no tie between Maxwell and any of the three is stated.
+
+### M23-3
+- claim: The paper prints a number of molecules per cubic centimetre (19 x 10^18 at 0 C and 760 mm) and a mass of a hydrogen molecule (4.6 x 10^-24 g) in its own voice and gives no input or formula for either.
+- class: content of a paper
+- source: Nature 8 p. 300 (after Table IV)
+- type: D
+- quote: "The mass of a molecule of hydrogen on this assumption is 4.6 x 10^-24 gramme. The number of molecules in a cubic centimetre of any gas at 0 C. and 760 mm. B. is N = 19 x 10^18. Hence the side of a cube which, on an average, would contain one molecule would be N^(-1/3) = 37 tenth-metres." (numbers read on the image; the words from the OCR of the same page, checked against the image)
+- edition opened: leaf 2, IMG
+- note: "on this assumption" is b(O = 16) = 2.7 (Kopp). Flagged in Source 1 section 6 (the printed s, l and N do not satisfy eq. (7), ratio 2.74). The paper credits no one with N.
+
+### M23-4
+- claim: Maxwell's Table III prints the mean path of oxygen as 500 and of carbonic acid as 430 tenth-metres; eq. (7) with Table I gives 560.3 and 379.2.
+- class: content of a paper
+- source: Nature 8 p. 300 (Table III); Scientific Papers vol. 2 p. 348 (oxygen 560, carbonic acid 430); Nature 8 p. 441 (Table of Molecular Data: 560 and 379)
+- type: D
+- quote: Table III as printed: "H 965, O 500, CO 482, CO2 430" (first printing, row values read on the image)
+- edition opened: first printing leaf 2; reprint leaf 372; "Molecules" leaf 4; all IMG
+- note: script `maxwell1873.py` FLAGs l(O) and l(CO2). The reprint changes 500 to 560 without a note.
+
+### M23-5
+- claim: Maxwell takes the diffusion data of Loschmidt of 10 March 1870 as "the most valuable hitherto obtained" for a molecular theory and does not follow Loschmidt's formula using the geometric mean of the atomic weights.
+- class: use of work
+- source: Nature 8 pp. 298-299
+- type: D
+- quote: "Professor Loschmidt, of Vienna, has recently made a series of most valuable and accurate experiments on the interdiffusion of gases in a vertical tube, from which he has deduced the co-efficient of diffusion of ten pairs of gases. These results I consider to be the most valuable hitherto obtained as data for the construction of a molecular theory of gases." / "I am unable to see any ground for this hypothesis in the kinetic theory, which in fact leads to a different result, involving the diameters of the molecules, as well as their masses."
+- edition opened: leaves 0 and 1, IMG
+- note: the second quote concerns the formula of Loschmidt by which the coefficient of diffusion varies inversely as the geometric mean of the atomic weights (OCR of the page, checked on the image). Maxwell adds that the numbers of Loschmidt "agree in a very remarkable manner with the formula derived from the kinetic theory".
+
+### M23-6
+- claim: "Molecules" is a lecture "delivered before the British Association at Bradford, by Prof. Clerk-Maxwell, F.R.S.", printed in Nature 8 on Thursday 25 Sept. 1873, pp. 437-441.
+- class: date
+- source: Nature 8 p. 437 (footnote), running head "Sept. 25, 1873]"; weekday by `dates.py`
+- type: D
+- quote: "* Lecture delivered before the British Association at Bradford, by Prof. Clerk-Maxwell, F.R.S."
+- edition opened: `paper-doi-10_1038_008437a0` leaf 0, IMG
+- note: the day of delivery at Bradford is not printed in the pages read (gap).
+
+### M23-7
+- claim: In the lecture Maxwell says Loschmidt "made the first estimate of the diameter of a molecule", and that Stoney (1868) and Thomson (1870) published results "of a similar kind", independently.
+- class: judgement in print
+- source: Nature 8 p. 440
+- type: D
+- quote: "In this way Loschmidt, in 1865, made the first estimate of the diameter of a molecule. Independently of him and of each other, Mr. Stoney in 1868, and Sir W. Thomson in 1870, published results of a similar kind, those of Thomson being deduced not only in this way, but from considerations derived from the thickness of soap bubbles, and from the electric properties of metals."
+- edition opened: leaf 3, IMG
+- note: Maxwell says "the electric properties of metals" here and "the electric action between zinc and copper" in the Britannica article of 1875.
+
+### M23-8
+- claim: The lecture prints the number of molecules per cubic centimetre and calls it conjectural.
+- class: quote
+- source: Nature 8 p. 440
+- type: D
+- quote: "In a cubic centimetre of any gas at standard pressure and temperature there are about nineteen million million million molecules. All these numbers of the third rank are, I need not tell you, to be regarded as at present conjectural."
+- edition opened: leaf 3, IMG
+- note: "the table, which I have calculated from Loschmidt's data" is the only attribution on the page: "According to the table, which I have calculated from Loschmidt's data, the size of the molecules of hydrogen is such that about two million of them in a row would occupy a millimetre, and a million million million million of them would weigh between four and five grammes."
+
+### M23-9
+- claim: Maxwell attributes to Loschmidt a proportion between the gas volume and the volume of the molecules and the mean path and one-eighth of the diameter.
+- class: use of work
+- source: Nature 8 pp. 439-440
+- type: D
+- quote: "Now Loschmidt has deduced from the dynamical theory the following remarkable proportion:--As the volume of a gas is to the combined volume of all the molecules contained in it, so is the mean path of a molecule to one-eighth of the diameter of a molecule."
+- edition opened: leaves 2-3, IMG
+- note: the form of the relation in the Aug. paper is eq. (8)-(9) with 6 sqrt2; the ratio 6 sqrt2/8 = 1.0607 (script).
+
+### M23-10
+- claim: Maxwell claims the priority for the dynamical theorem that molecules of different mass have the same mean energy, and says that Boltzmann has developed and improved its proof.
+- class: judgement in print
+- source: Nature 8 p. 438
+- type: D
+- quote: "The proof of this dynamical theorem, in which I claim the priority, has recently been greatly developed and improved by Dr. Ludwig Boltzmann."
+- edition opened: leaf 1, IMG
+- note: for chapter 24 (the law of speeds). The next sentence: "The most important consequence which flows from it is that a cubic centimetre of every gas at standard temperature and pressure contains the same number of molecules."
+
+### M23-11
+- claim: Stoney's letter "The Internal Motions of Gases compared with the Motions of Waves of Light" is dated Dublin, 14 July 1868 and stands in Phil. Mag. (4) 36 pp. 132-141.
+- class: date
+- source: Phil. Mag. (4) 36 p. 132; weekday by `dates.py` (Tuesday)
+- type: D
+- quote: "To the Editors of the Philosophical Magazine and Journal. GENTLEMEN, Dublin, July 14, 1868."
+- edition opened: `londonedinburg4361868lond`, image n145 (p. 132), IMG; scan is a library scan, BHL (check images only, hard rule 1)
+- note: the issue (August, by Maxwell's citation) is not on the page read.
+
+### M23-12
+- claim: Stoney prints a number of molecules per cubic millimetre of a gas at ordinary temperature and pressure: not fewer than something like 10^18.
+- class: quote
+- source: Phil. Mag. (4) 36 p. 141
+- type: D
+- quote: "It is therefore probable that there are not fewer than something like a unit-eighteen of molecules in each cubic millimetre of a gas at ordinary temperatures and pressures"
+- edition opened: image n154 (p. 141), IMG (check image)
+- note: the paper prints no diameter and no mass; it uses d = l/60 (Clausius) and Maxwell's mean path of air (7 eighth-metres); it names neither Loschmidt nor Kopp (images pp. 132, 137, 138, 140, 141; OCR of the whole paper).
+
+### M23-13
+- claim: Stoney takes the mean path of air from Maxwell (three values, 5.7, 6.5, 10.6 eighth-metres; mean 7.3) and the ratio d/l = 1/60 from Clausius.
+- class: use of work
+- source: Phil. Mag. (4) 36 pp. 138 and 140
+- type: D
+- quote: "Again, Professor Maxwell has deduced from observations on the viscosity of gases, and also from the rate of diffusion of olefiant gas into air, the mean length of the path which a molecule of air describes between successive collisions." / "Again, Clausius has shown that it is consistent with what we know of the most perfect gases to suppose d, the mean distance between the molecules, to be about 1/60 of l, the length of the mean excursion of a molecule between its collisions"
+- edition opened: images n151 (p. 138) and n153 (p. 140), IMG (check images)
+- note: no tie to Maxwell or Clausius; citations only.
+
+### M23-14
+- claim: Thomson's article "The Size of Atoms" appeared in Nature 1 on Thursday 31 March 1870, pp. 551-553, signed "W. T."
+- class: date
+- source: Nature 1 p. 551 (issue date line), p. 553 (initials); weekday by `dates.py`
+- type: D
+- quote: "THURSDAY MARCH 31, 1870" / "THE SIZE OF ATOMS" / "W. T."
+- edition opened: `paper-doi-10_1038_001551a0` leaves 0 and 2, IMG (Public Domain Mark)
+- note: the initials are identified as Sir W. Thomson only by Maxwell (M23-2, M23-7).
+
+### M23-15
+- claim: Thomson gives, from the kinetic theory of gases, an upper bound for the number of molecules in a cubic centimetre of a gas (6 x 10^21), a lower bound for the diameter (1/500,000,000 cm), and for liquids and solids 3 x 10^24 to 10^26 per cm^3.
+- class: quote
+- source: Nature 1 pp. 552-553
+- type: D
+- quote: "we conclude that the diameter of the gaseous molecule cannot be less than 1/500,000,000 of a centimetre; nor the number of molecules in a cubic centimetre of the gas (at ordinary density) greater than 6 x 10^21 (or six thousand million million million)." / "the number of molecules in a cubic centimetre may be from 3 x 10^24 to 10^26"
+- edition opened: leaf 2, IMG
+- note: the fractions are printed with a stroke; the script recomputes each (thomson1870.py). Thomson names neither Loschmidt nor Stoney.
+
+### M23-16
+- claim: Thomson ends by saying that four lines of argument jointly establish the mean distance of centres of contiguous molecules in liquids and solids as less than a hundred-millionth and more than a two thousand-millionth of a centimetre.
+- class: quote
+- source: Nature 1 p. 553
+- type: D
+- quote: "the mean distance between the centres of contiguous molecules is less than the hundred-millionth, and greater than the two thousand-millionth of a centimetre."
+- edition opened: leaf 2, IMG
+- note: the lower number is 1/(2 x 10^9) cm = 5 x 10^-10 cm.
+
+### M23-17
+- claim: Thomson's argument from the contact electricity of zinc and copper contains a count that the numbers do not give: "990 times ... 10 cent.".
+- class: content of a paper
+- source: Nature 1 p. 552 (top, left column)
+- type: D
+- quote: "It would therefore be 990 times as much as that required to warm the mass by 10 cent., which is very much more than can possibly be produced by zinc and copper in entering into molecular combination."
+- edition opened: leaf 0 (p. 551, end) and leaf 1 (p. 552), IMG; OCR agrees
+- note: recomputed 992.5 times the heat for 1 degree; 99.25 times for 10 degrees (script, FLAG). The conclusion that follows (a 1/300,000,000-cm plate) is not affected by the factor.
+
+### M23-18
+- claim: Maxwell cites, for the molecular volumes, the paper of L. Meyer in Annalen der Chemie und Pharmacie, Suppl. 5 (1867); L. Meyer in 1879 says that in it he calculated, with a relation of Maxwell, the molecular volumes of the 19 substances of Graham and compared them with Kopp's volumes.
+- class: use of work
+- source: Nature 8 p. 300 footnote; Meyer, Ann. Phys. N.F. 7 (1879) p. 497 ff. (footnotes and the first paragraph)
+- type: D (the Nature footnote); R (L. Meyer 1879 on his work of 1867)
+- quote: "Annalen d. Chemie u Pharmacie V. Supp. bd. 2, Heft (1867)" (Maxwell); "habe ich in einer vor zwölf Jahren veröffentlichten Abhandlung die Molecularvolumina der von Graham untersuchten 19 Stoffe berechnet" (Meyer 1879, OCR/clean text)
+- edition opened: Nature leaf 2, IMG; Meyer 1879 by web text, not on an image; the 1867 paper not opened
+- note: pp. 129-147 by a bookseller's record (REC) and 1879 footnote "Lieb. Ann. 5. Suppl.-Bd. p. 129. 1867." Naumann made a similar calculation in the same volume (p. 252, per Meyer 1879). The unit of Meyer's volumes was "noch willkürlich" in 1867 (1879 text).
+
+### M23-19
+- claim: In the Encyclopaedia Britannica article "Atom" (9th ed., vol. 3, 1875) Maxwell repeats the credit and takes from Loschmidt's paper the counts in the cube of a Nobert interval.
+- class: judgement in print
+- source: Encyclopaedia Britannica, 9th ed., vol. 3 (1875), "Atom" (pp. 36-49; page of the passage not fixed); Wikisource transcription (SEC), key sentences confirmed in the archive.org OCR (`encyclopediabrit03newyrich`)
+- type: D (print; text read as transcription and OCR)
+- quote: "The first numerical estimate of the diameter of a molecule was that made by Loschmidt in 1865 from the mean path and the molecular volume." (SEC/OCR)
+- edition opened: transcription and OCR only; no page image
+- note: the passage prints "about two millions of molecules of hydrogen in a row would occupy a millimetre, and about two hundred million million million of them would weigh a milligramme" and no number per cubic centimetre.
+
+### M23-20
+- claim: Maxwell's scientific papers of 1873 were reprinted in the Scientific Papers (vol. 2, 1890) as paper LIX (the paper of 14 Aug.) and LXII (the lecture).
+- class: use of work
+- source: Scientific Papers vol. 2, pp. 343-350 and 361-378 (head "[From Nature, Vol. VIII.]")
+- type: D
+- quote: "[From Nature, Vol. VIII.]"
+- edition opened: `scientificpapers02maxwuoft` leaves 372 and 374 (IMG), the rest OCR
+- note: the reprint has no editor's note in the OCR of paper LIX; the changes are listed in Source 1.
+
+### M23-21
+- claim: Nature 8 p. 336, issue of 21 Aug. 1873, has an "Erratum" that names Maxwell's paper of 14 Aug. 1873 and a second article (p. 307).
+- class: date
+- source: nature.com record 10.1038/008336a0 and the line "An Erratum to this article was published on 21 August 1873" on the record of 10.1038/008298a0
+- type: REC
+- quote: "The Original Article was published on 14 August 1873" (record of the erratum; two original articles named: 10.1038/008298a0 and 10.1038/008307a0)
+- edition opened: no; the text of the erratum was not found on archive.org and is behind the publisher's paywall
+- note: **not known which numbers it corrects** (gap).
+
+### M23-22
+- claim: Maxwell takes Stefan's measurement of the conductivity of air as agreeing with the theory.
+- class: use of work
+- source: Nature 8 p. 439 and p. 299
+- type: D
+- quote: "Prof. Stefan, of Vienna, has recently, by a very delicate method, succeeded in determining the conductivity of air, and he finds it, as he tells us, in striking agreement with the value predicted by the theory."
+- edition opened: leaf 2 (p. 439), IMG
+- note: for the chapter's later link with Stefan; tie between Stefan and Maxwell: none printed.
+
+## Rows from the lives report (prefix V23; 22 rows)
+
+### V23-1
+- claim: Loschmidt was born on 15 March 1821 at Putschirn near Karlsbad.
+- class: date
+- source: Boltzmann, *Populäre Schriften* (1905), p. 234
+- type: R
+- quote: "Josef Loschmidt wurde am 15. März 1821 zu Putschirn bei Karlsbad in Böhmen als Sohn armer Landleute geboren"
+- edition opened: `populreschrifte00boltgoog` leaf 244, IMG
+- note: second source Hann, Almanach 46 (1896) p. 258 (OCR only; the image of p. 258 is too faded to read: "am 15. März 1821 geboren", spelled "Puschirn" by the machine); weekday Thursday by `dates.py`.
+
+### V23-2
+- claim: Loschmidt died on 8 July 1895 (Monday).
+- class: date
+- source: Hann, Almanach 46 (1896) p. 261; Boltzmann 1905 p. 228 footnote
+- type: R
+- quote: "Sein am 8. Juli 1895 erfolgter Tod erlöste ihn von schweren Leiden."
+- edition opened: `bub_gb_F_saAAAAYAAJ` leaf 251, IMG; Boltzmann leaf 238, IMG
+- note: age at death 74 years and 115 days (`dates.py`); the necrology's author is named by NDB (REC): J. Hann. Nature 52 (1895), index: "Loschmidt (Prof. Josef), Death of, 335" (OCR of the index, archive.org `dli.ernet.534680`; REC; the notice on p. 335 was not found in the OCR text and no page image was opened). Wien Geschichte Wiki (SEC): died at the Sanatorium Loew, buried 10 July 1895 at the Zentralfriedhof.
+
+### V23-3
+- claim: Loschmidt was corresponding member of the Academy in 1867, honorary doctor and extraordinary professor in 1868, full member in 1870, ordinary professor in 1872; he retired in Oct. 1891.
+- class: date
+- source: Hann, Almanach 46 (1896) p. 261; Boltzmann 1905 p. 237
+- type: R
+- quote: "Im Jahre 1868 wurde er zum Ehrendoctor promovirt und zum ausserordentlichen Professor an der Wiener Universität ernannt, bald darauf, 1870, wurde er wirkliches Mitglied der Akademie und 1872 zum ordentlichen Professor befördert."
+- edition opened: `bub_gb_F_saAAAAYAAJ` leaf 251, IMG; Boltzmann leaf 247, IMG
+- note: the subject of the chair (Physik or physikalische Chemie) differs inside Boltzmann's book (flag 4); the brief's "full member 1877" is not supported.
+
+### V23-4
+- claim: Loschmidt taught at the Volks- und Unterrealschule in the Leopoldstadt from 1856 and laid the paper of 1865 before the Academy while a school teacher.
+- class: date
+- source: Hann p. 260 to 261; Boltzmann p. 236 to 237
+- type: R
+- quote: "Erst nach langem Warten und vielen vergeblichen Concurrenzen gelang es ihm (1856), eine Lehrerstelle an der Volks- und Unterrealschule in der Leopoldstadt (Jägerzeile) zu erlangen."
+- edition opened: Almanach leaves 250 and 251 (IMG, both pages)
+- note: Hann's necrology prints no post for 1865 beyond this; ÖBL (SEC) agrees on 1856.
+
+### V23-5
+- claim: Loschmidt worked as a guest in Stefan's Physical Institute.
+- class: tie
+- source: Boltzmann 1905 p. 100; p. 236 to 237
+- type: R
+- quote: "da ja Loschmidt damals selbst kein Institut hatte und nur als Gast im Stefanschen Institute arbeitete"
+- edition opened: leaf 110, IMG (p. 100); OCR (p. 236 to 237)
+- note: one direction of testimony (Boltzmann); the first dated document is Loschmidt's thanks of 10 Mar 1870 (p. 373, `ch23-loschmidt.md`).
+
+### V23-6
+- claim: Maxwell wrote a letter to Loschmidt that praised "the excellent works of your pupils".
+- class: tie
+- source: Boltzmann 1905 p. 100
+- type: R
+- quote: "Ich bin sehr erfreut über die ausgezeichneten Arbeiten Ihrer Schüler; in England wurde bisher der Unterricht in der Experimentalphysik sehr vernachlässigt. Sir William Thomson hat in dieser Beziehung noch das meiste getan, aber Sie sind uns mit gutem Beispiele vorangegangen."
+- edition opened: `populreschrifte00boltgoog` leaf 110, IMG
+- note: German translation of a letter not located; no date (1866 to 1879 by the printed limits); one direction; p. 231 has no letter (flag 2).
+
+### V23-7
+- claim: On 19 Oct 1872 Maxwell wrote to Lewis Campbell that Loschmidt and Stefan of Vienna were experimenting on the theory of gases.
+- class: judgement in print
+- source: *Life of James Clerk Maxwell* (1882) pp. 383 to 384
+- type: R
+- quote: "You will be glad to hear that the theory of gases is being experimented on by Profs. Loschmidt and Stefan of Vienna, and that the conductivity of air and hydrogen are within 2 per cent of the value calculated from my experiments on friction of gases, though the diffusion of one gas into another is "in erglanzender ubereinstimmung mit dp/dt-schen Theorie.""
+- edition opened: `lifeofjamesclerk00campuoft` leaves 423 and 424, IMG
+- note: the letter is a document of Sat 19 Oct 1872 (Glenlair); the text I hold is the print of 1882.
+
+### V23-8
+- claim: The name "Loschmidtsche Zahl" and the value "rund gleich 100 Trillionen" are proposed in Boltzmann's second speech, on Sunday 5 Nov. 1899.
+- class: date
+- source: Boltzmann 1905 pp. 240, 243
+- type: R
+- quote: "Eine zweite Gedenkrede wurde aus Anlaß der Enthüllung des Loschmidtdenkmals im Arkadenhofe der Wiener Universität gehalten. Diese fand am 5. November ... statt"
+- edition opened: leaf 250 (p. 240), IMG; p. 243 in `ch23-loschmidt.md`
+- note: the year 1899 is not printed on p. 240; it rests on the monuments site of the University of Vienna (SEC) and on "Naturforschertage in München ... etwa vor einem Monate". Replaces the date 29 Oct. 1895 of the earlier report.
+
+### V23-9
+- claim: Boltzmann (1899) says Lothar Meyer and Stoney found a similar number, that Kelvin did not know Loschmidt's work, and that Kelvin later acknowledged Loschmidt's priority.
+- class: judgement in print
+- source: Boltzmann 1905 p. 245
+- type: R
+- quote: "Nachdem schon Lothar Meyer und Stoney später auf ähnlichem Wege wie Loschmidt eine ähnliche Zahl gefunden hatten, veröffentlichte Lord Kelvin, ohne damals die Arbeit Loschmidts zu kennen, seine berühmte Arbeit über die Größe der Moleküle"
+- edition opened: leaf 255, IMG
+- note: no source named; no paper of L. Meyer with a number per volume found; the acknowledgement by Kelvin not reached.
+
+### V23-10
+- claim: Stoney's letter is dated "Dublin, July 14, 1868" and printed with the title line "By G. Johnstone Stoney, M.A., F.R.S."; the memoir was sent to the Royal Society in May 1867.
+- class: date
+- source: Phil. Mag. (4) 36 p. 132
+- type: D
+- quote: "XVIII. The Internal Motions of Gases compared with the Motions of Waves of Light. By G. Johnstone Stoney, M.A., F.R.S."
+- edition opened: IMG (task maxwell)
+- note: no "Mr." in the title line; Tuesday by `dates.py`.
+
+### V23-11
+- claim: In 1877 Stoney names Loschmidt first among those who determined the spacing of molecules.
+- class: judgement in print
+- source: Phil. Mag. (5) 4 (Sept. 1877), letter of 9 Aug. 1877
+- type: D
+- quote: "the determinations of the mean interval at which the molecules of gases are spaced, by Professor Loschmidt in 1865, by myself in 1867, and by Sir William Thomson in 1870"
+- edition opened: OCR (publisher's text, doi 10.1080/14786447708639326); no page image
+- note: Stoney's own earlier citations: Phil. Mag. (5) 1 (1876) pp. 177 and 305 (not opened).
+
+### V23-12
+- claim: Stefan was born on 24 March 1835 at St. Peter near Klagenfurt and died on 7 January 1893 in Vienna.
+- class: date
+- source: Boltzmann 1905 p. 92, footnote
+- type: R
+- quote: "Josef Stefan ist am 24. März 1835 in St. Peter bei Klagenfurt in Kärnten geboren und am 7. Jan. 1893 in Wien gestorben."
+- edition opened: leaf 102, IMG (p. 92); ÖBL Bd. 13 p. 132 (SEC)
+- note: the Almanach of 1896 lists "Stefan, Josef, 7. Jänner 1893" among the deaths (OCR).
+
+### V23-13
+- claim: Stefan became ordinary professor in 1863 and director of the Physical Institute in Oct. 1866.
+- class: date
+- source: Reiter and Feichtinger 2022 (OEAW Denkschriften 88); University of Vienna 650plus page; ÖBL
+- type: H
+- quote: "Nach der Pensionierung Ettingshausens übernahm Josef Stefan im Oktober 1866 die Direktion des Instituts, das er bis zu seinem Tod 1893 leitete."
+- edition opened: search extract (SEC), page image not opened
+- note: conflict with the state brochure "1866 zum o. Professor berufen" (flag 7).
+
+### V23-14
+- claim: Boltzmann's speech on Stefan was given at the unveiling of the Stefan monument on 8 Dec. 1895.
+- class: date
+- source: Boltzmann 1905 p. 92, footnote 1
+- type: R
+- quote: "Rede, gehalten bei der Enthüllung des Stefan-Denkmals am 8. Dez. 1895."
+- edition opened: leaf 102, IMG (the footnote stands on the first page of the essay, p. 92; the page has no printed number; the next page's running head prints 93)
+- note: Sunday by `dates.py`; "vor nahe drei Jahren" = 1065 days after 7 Jan. 1893.
+
+### V23-15
+- claim: Maxwell's inaugural lecture at Cambridge was in October 1871, after his appointment in the spring.
+- class: date
+- source: *Life* (1882), the chapter on the Cavendish Laboratory
+- type: R
+- quote: "commencing with October 1871, when he delivered his inaugural lecture"
+- edition opened: OCR (page 354 by the running head; `LIVES.md` gives p. 348 by the contents list: not decided)
+- note: date only.
+
+### V23-16
+- claim: Maxwell delivered the discourse "Molecules" at Bradford on Monday 22 Sept. 1873; Nature printed it on 25 Sept.
+- class: date
+- source: Report of the British Association for the Advancement of Science, 43rd meeting, Bradford 1873 (London 1874), p. lxix "General Meetings"; Trinity College Library catalogue of the offprint (REC)
+- type: D
+- quote: "On Monday Evening, September 22, at 8.30 p.m., in St. George's Hall, Prof. Clerk Maxwell, F.R.S., delivered a Discourse on " Molecules."" (OCR)
+- edition opened: `reportofbritisha74brit` (CC BY-NC: text only, never an image); OCR of the Report, the printed page head "lxix" read in the OCR; no page image opened
+- note: the same page says the meeting began "On Wednesday Evening, September 17, at 8 p.m." (Carpenter resigned the chair to A. W. Williamson) and ended "On Wednesday, September 24" with the concluding General Meeting; Report 1872 (`reportofbritisha73brit`, p. after the Address) announces "Wednesday, September 17, 1873". Petzold (SEC) says the discourse "does not appear in the BAAS Report": the Report prints the notice of the discourse on p. lxix but, in the part searched, no text of it; Maxwell's separate paper "On the Final State of a System of Molecules in Motion subject to Forces of any kind" is in the Report of the Sections (p. 29 by the index).
+
+### V23-17
+- claim: Garnett (1882) says the dimensions of molecules were first estimated by Loschmidt in 1865, then Stoney 1868, Thomson 1870.
+- class: judgement in print
+- source: *Life* p. 569 (Garnett's chapter)
+- type: R
+- quote: "The actual dimensions of molecules were first estimated by Loschmidt in 1865, then by Stoney in 1868, and by Thomson in 1870."
+- edition opened: OCR
+- note: follows the order of Maxwell's credit sentence of 1873.
+
+### V23-18
+- claim: A handbook of 1896 gives Loschmidt the first determination of the size of molecules (diameter), by the condensation coefficient, and a number N of about 21 Trillionen per cm^3 (without his name for it).
+- class: use of work
+- source: *Handbuch der Physik* III/1 (Breslau 1896), "Die kinetische Theorie der Gase", pp. 600 to 605
+- type: SEC
+- quote: "Wir erhalten also das zuerst von Loschmidt aufgefundene überraschende Resultat, dass uns die Möglichkeit gegeben ist, Aufschluss über die absolute Grösse der Molekeln zu erlangen"
+- edition opened: OCR in a search result (e-rara, ETH-Bibliothek); no page image
+- note: the footnote names "Wien. Ber. 52, pag. 395. 1865".
+
+### V23-19
+- claim: Boltzmann says that neither Stefan nor Loschmidt travelled abroad or entered close personal relations with foreign scholars.
+- class: tie
+- source: Boltzmann 1905 p. 102
+- type: R
+- quote: "Weder Stefan noch Loschmidt machten meines Wissens eine Reise außerhalb des österreichischen Vaterlandes ... traten nie mit fremden Gelehrten in innigere persönliche Beziehungen."
+- edition opened: leaf 112, IMG (the sentence stands wholly on p. 102; p. 101, leaf 111, holds the sentence that Stefan and Loschmidt "damals vereint dort wirkten" at the old Physical Institute at Erdberg, the tie of V23-5)
+- note: testimony against a meeting with Maxwell; Boltzmann prints a letter all the same (V23-6).
+
+### V23-20
+- claim: Loschmidt drew the sketch of the diffusion apparatus for Boltzmann on the back of a ten-gulden note.
+- class: tie
+- source: Boltzmann 1905 p. 232
+- type: R
+- quote: "er mir diese Skizze einmal abends beim alten Blumenstöckel in Ermangelung anderen Papieres auf die Rückseite einer Zehnguldennote vorgezeichnet hatte"
+- edition opened: OCR
+- note: undated.
+
+### V23-21
+- claim: The Vienna print of 1865 is Sitzungsber. 52, Abt. II, "Jahrgang 1865, Heft VI bis X", printed in 1866; its contents list names the session of 12 Oct. 1865 for Loschmidt's paper and the session of 3 Nov. 1865 for Stefan's.
+- class: date
+- source: Sitzungsberichte der mathematisch-naturwissenschaftlichen Classe der kaiserlichen Akademie der Wissenschaften, LII. Band, II. Abtheilung (Wien 1866), title page and contents pp. V to VII
+- type: D
+- quote: "LII. BAND. II. ABTHEILUNG. JAHRGANG 1865. - HEFT VI BIS X."; "XXII. Sitzung vom 12. October 1865: Uebersicht ... 376; Stricker, ... 379; Loschmidt, Zur Grösse der Luftmolecüle ... 395"; "XXIV. Sitzung vom 3. November 1865: Uebersicht ... 483; Stefan, Ueber die Farbenzerstreuung durch Drehung der Polarisationsebene in Zuckerlösungen ... 486"
+- edition opened: BSB `bsb10535933`, canvases 00007 (title), 00010 (p. VI), IMG (canvas = roman page + 4 at the contents; = arabic page + 36 in the text)
+- note: Hann's list prints "Sitzb. LII. 1866" (the imprint year) and Posch's list "(1866)"; the volume is Jahrgang 1865. Stefan is named as an author of the same volume, one session after Loschmidt's paper plus 22 days (12 Oct to 3 Nov 1865; `dates.py`).
+
+### V23-22
+- claim: The Bradford meeting of 1873 opened on Wed. 17 Sept. and Maxwell's discourse was on Mon. 22 Sept. (see V23-16).
+- class: date
+- source: Report of the British Association 1873, p. lxix; Report 1872
+- type: D
+- quote: "On Wednesday Evening, September 17, at 8 p.m., in St. George's Hall, Dr. W. B. Carpenter, LL.D., F.R.S., President, resigned the office of President to Professor Alexander W. Williamson"
+- edition opened: OCR (text only; CC BY-NC)
+- note: weekdays agree with `dates.py` (17 Sept. 1873 Wednesday; 22 Sept. Monday).
+
+## Flags of the lives report (part 0)
+
+1. **CORRECTION to `ch23-loschmidt.md` (made and committed in 4b37932):** Boltzmann's proposal of the name "Loschmidtsche Zahl" (p. 243) is in the SECOND speech (unveiling of the Loschmidt monument, Sunday 5 Nov. 1899), not in the first (29 Oct. 1895, in the chemisch-physikalische Gesellschaft). The two speeches are printed one after the other as one essay, pp. 228 to 240 and from p. 240 (IMG p. 240: "Eine zweite Gedenkrede wurde aus Anlaß der Enthüllung des Loschmidtdenkmals im Arkadenhofe der Wiener Universität gehalten. Diese fand am 5. November ... statt"). The year of the second speech is not printed on p. 240; 1899 rests on the University of Vienna monuments site (SEC) and on the sentence "Naturforschertage in München ... etwa vor einem Monate" of the speech (Munich address of 22 Sept. 1899: 44 days before 5 Nov.; `dates.py`).
+2. **The brief's "p. 231" test of the Maxwell letter: p. 231 holds no letter.** p. 231 holds Loschmidt's "winzige intelligente Wesen" (the demon, "nur in ein paar Zeilen einer Abhandlung angedeutet ... viel später in Maxwells Wärmetheorie vorgebracht", OCR) and p. 230 says that Lamé wrote letters to Loschmidt about the ether brochure. **The only passage with a letter of Maxwell to Loschmidt is p. 100** (IMG), in the speech of 8 Dec. 1895 on Stefan.
+3. **Stoney's title line has no "Mr.".** The print (Phil. Mag. (4) 36, p. 132, IMG) reads "XVIII. The Internal Motions of Gases compared with the Motions of Waves of Light. By G. Johnstone Stoney, M.A., F.R.S." The brief's "Mr. G. Johnstone Stoney" is not in the print. "Mr. G. J. Stoney" is Maxwell's own wording in Nature 8 p. 300 (`ch23-maxwell.md`).
+4. **Boltzmann's two dates for Loschmidt's chair differ inside one book:** p. 228 (footnote, IMG): "Er wirkte vom Jahre 1868 bis zum Jahre 1891 als Professor der Physik"; p. 237 (IMG): "1868 zum außerordentlichen und 1872 zum ordentlichen Professor der physikalischen Chemie ernannt". Hann 1896 (p. 261 IMG) says "ausserordentlichen Professor" 1868 and "ordentlichen Professor" 1872 with no name of the subject. ÖBL says physics; the monuments site and NDB (Priesner 1987: "1872-91 wirkte er als o. Professor für Physikalische Chemie", SEC) say physical chemistry. Not decided by the documents; the book may write "Professor" and keep the subject out.
+5. **Hann 1896 and Boltzmann: one real difference of date, one difference of detail (all four pages read on the image).** Arrival in Vienna: Hann p. 259 (IMG): "Im Jahre 1841 kam Loschmidt nach Wien"; Boltzmann p. 235 (IMG): "nach Absolvierung des Gymnasiums zuerst die Universität Prag, dann von 1842 an die Universität und das Polytechnikum zu Wien": 1841 against 1842, not decided. The factory at Atzgersdorf: Hann p. 260 (IMG): "der ungarische Krieg (1849) machten den Bezug der Pottasche unmöglich ... den Betrieb (1850) einstellen"; Boltzmann p. 236 (IMG): "Bis zum Jahre 1849 ging das Unternehmen recht gut; als aber in diesem Jahre der Krieg mit Ungarn ausbrach ... die Fabrik ging zugrunde" (no year for the end). These two do NOT contradict each other: 1849 is the year the trouble began in both, and only Hann names 1850 for the stop. An earlier version of this flag (written from OCR) called this a conflict; the images show it is not. The years after the factory differ in detail: Hann: a chemical works at Peggau, then several works, 1853 a works at Neuhaus for a consortium, the crisis of 1854; Boltzmann p. 236: a paper works at Peggau, then Neuhaus, then a consortium at Brünn (a saltpetre and Blutlaugensalz works), then Vienna with a post as Hofmeister, then 1856 the teacher's post. The book uses Hann's years and names Boltzmann's 1842 as a difference, or leaves the years out.
+6. **Two titles for the brochure of 1862:** Hann's list (p. 262, IMG) prints "Zur Constitution des Äthers. Wien 1862, im Selbstverlage. S. 1—16."; Boltzmann p. 230 (OCR) names "Über die Konstanten des Lichtäthers". The print itself was not found; the first dated document of Loschmidt is therefore Hann's list entry of 1862 (REC type).
+7. **Stefan's date of call to the institute's direction:** the Austrian state brochure (oesta.gv.at, SEC) says "1866 zum o. Professor berufen"; the University of Vienna page, ÖBL (SEC) and Reiter/Feichtinger 2022 (SEC) say ordinary professor 1863 and director of the Physical Institute from Oct. 1866. Boltzmann p. 236 (OCR) says Stefan "gerade berufen" to the leadership at the time of Loschmidt's work (1865): the year is not printed. For the relation "Loschmidt guest at Stefan's institute" the first dated document is the thanks of Loschmidt 1870 (p. 373, D; see B2), not 1865. Reiter/Feichtinger give Oct. 1866 for the directorship, which is after 12 Oct. 1865 (the paper of 1865 was written by a school teacher; the Academy printed it in a volume named 1866).
+8. **Stoney's death day:** DNB (1912 supplement) and Proc. Roy. Soc. A 86 say 5 July 1911; the OCR of Nature 87 p. 50 prints "July I" (OCR doubtful; image not opened). `dates.py`: 5 July 1911 is a Wednesday.
+
+## Timeline 1821 to 1899 (lives report, part C)
+
+The full table (32 dated rows: date, weekday, label, and the days between each pair of consecutive rows) and the day counts used in the text are printed by the script at the end of this report. The rows that carry the chapter:
+
+| Date | Weekday | Event | Days since the previous row of this list |
+|---|---|---|---|
+| 15 Mar 1821 | Thu | Loschmidt born | |
+| 14 Aug 1858 | Sat | Clausius (date as carried by `LIVES.md`; not reopened) | |
+| Jan 1860 | no day | Maxwell, "Illustrations of the Dynamical Theory of Gases. Part I", Phil. Mag. (4) 19, number of January 1860 (chapter 22, `LEDGER.md` line 30701; the day of issue was not found there) | no day |
+| Apr 1865 | no day | O. E. Meyer, "Ueber die innere Reibung der Gase", Pogg. Ann. 125 (1865); "April 1865" is the date named in the brief of this task; the month and day were not found in the chapter 22 ledger (Pogg. Ann. 125 is only the volume year) | no day |
+| 1865 (imprint 1866) | no day | Sitzungsber. 52, Abt. II: the title page (BSB canvas 00007, IMG) reads "LII. BAND. II. ABTHEILUNG. JAHRGANG 1865. - HEFT VI BIS X. (Mit 23 Tafeln.) WIEN ... 1866"; so the volume is the Jahrgang 1865 and was printed in 1866. Hann's list prints "Sitzb. LII. 1866" (the imprint year); the BSB catalogue says "52. 1865" | no day |
+| **12 Oct 1865** | **Thu** | **Loschmidt's paper laid before the class in Vienna** | |
+| 3 Nov 1865 | Fri | XXIV. Sitzung of the class: Stefan's paper, Sitzungsber. 52 II p. 486 (contents p. VI, IMG; the weekday is computed) | 22 |
+| 8 Feb 1866 | Thu | Maxwell's Bakerian lecture read (Phil. Trans. 156 p. 249 head: "Read February 8, 1866") | 119 after 12 Oct 1865 |
+| 31 May 1866 | Thu | Maxwell, Phil. Trans. 157, read | 112; **231 days after 12 Oct 1865** (22.490) |
+| 10 Nov 1866 | Sat | Thomson knighted | 163 |
+| 14 Jul 1868 | Tue | Stoney's letter | 612 |
+| 10 Mar 1870 | Thu | Loschmidt, diffusion paper part I | 604 |
+| 31 Mar 1870 | Thu | Thomson, "The Size of Atoms" | 21 |
+| 12 May 1870 | Thu | Loschmidt, part II | 42 |
+| 19 Oct 1872 | Sat | Maxwell to Campbell about Loschmidt and Stefan | 891 |
+| late Jul 1873 | | Maxwell's draft on Loschmidt's experiments (Harman) | no day |
+| 14 Aug 1873 | Thu | Maxwell, Nature 8 pp. 298-300 | 299 after 19 Oct 1872 |
+| 17 Sep 1873 | Wed | Bradford meeting of the British Association opens (Report 1873 p. lxix, OCR, text only; the Report for 1872 announces "Wednesday, September 17, 1873") | 34 after 14 Aug 1873 |
+| 22 Sep 1873 | Mon | Maxwell's discourse "Molecules" at Bradford: **D**, Report of the British Association for 1873 (`reportofbritisha74brit`, CC BY-NC: text only, OCR) p. lxix: "On Monday Evening, September 22, at 8.30 p.m., in St. George's Hall, Prof. Clerk Maxwell, F.R.S., delivered a Discourse on \" Molecules.\""; the concluding General Meeting was on Wed 24 Sept | 5 after 17 Sep; 39 after 14 Aug |
+| 25 Sep 1873 | Thu | Nature 8 pp. 437-441 | 3 |
+| 5 Nov 1879 | Wed | Maxwell dies | 2232 |
+| 8 Jul 1895 | Mon | Loschmidt dies | |
+| 29 Oct 1895 | Tue | Boltzmann's first speech | 113 |
+| 8 Dec 1895 | Sun | Boltzmann on Stefan (the Maxwell letter) | 40 |
+| 5 Nov 1899 | Sun | Boltzmann's second speech; "Loschmidtsche Zahl" | |
+
+Counts the chapter can state: 12 Oct 1865 to 10 Mar 1870 = 1610 days; 12 Oct 1865 to 14 Aug 1873 = 2863 days; 12 Oct 1865 to 22 Sep 1873 = 2902 days; 14 Jul 1868 to 10 Mar 1870 = 604 days; 10 to 31 Mar 1870 = 21 days; 19 Oct 1872 to 14 Aug 1873 = 299 days. The row "8 Feb 1866" is Maxwell's Bakerian lecture (Phil. Trans. 156 p. 249 head), 119 days after 12 Oct 1865; it is not an event of Vienna. Loschmidt was 44 years and 211 days old on 12 Oct 1865.
+
+## Not found, not reached (lives report, part G)
+
+| Item | Result | Searches or reason |
+|---|---|---|
+| The original of Maxwell's letter to Loschmidt | not found | B1 (e) item 7: Boltzmann's *Vorlesungen* II (OCR), the *Life* (OCR), search tool in two languages, Blackmore 1995 (extract), Harman vol. 2 (snippet of contents) |
+| A letter of Loschmidt to Maxwell, or any reply | not found | same |
+| The year in which Loschmidt got a laboratory ("kein Institut") | not found | monuments site (SEC) gives 1875 as head of the physical-chemical laboratory; no document read |
+| A portrait of Stoney in the public domain | not found | `images.csv` rows D1-stoney-* |
+| The Almanach 1893 (Stefan's necrology and portrait plate) | not found on archive.org | two searches |
+| Nature 1895 obituary of Loschmidt; Poggendorff entry | Nature 52 (1895): the volume index lists "Loschmidt (Prof. Josef), Death of, 335" (OCR of the index; the notice on p. 335 not found in the OCR, no page image opened: REC only). Poggendorff: vol. III (1898) holds A to K only in its first part; the L-Z volume was not found: not reached. The Almanach necrology (Hann) was read and covers the dates | `archive.org` search; Exa search for the Nature notice and Poggendorff |
+| Thomson's later acknowledgement of Loschmidt (Nature 28, 1883, named in the Handbuch of 1896) | not reached, reason: scope of the pass | |
+| Letters Maxwell to Thomson 1868 to 1873 | not reached, reason: Harman's full text is closed to me | |
+| Earlier estimates (Young, Waterston, Herapath) | not searched; the chapter says "first in what I read" | |
+| Optional images: places (item 4) | not reached, reason: scope | |
+| B5 optional pairs | named only | |
+
+## Questions for later stages (lives report, part H)
+
+1. The book must choose the subject of Loschmidt's chair (flag 4) or leave it out: reversible.
+2. The book must choose between "1841" and "1842" for the arrival in Vienna and between 1849 and 1850 for the end of the saltpetre factory (flag 5): reversible; the default is to use Hann (Academy necrology, 1896).
+3. The Stefan portrait: Commons file of the Almanach 1893 photograph or the Schoenbauer engraving (flag in `images.csv`).
+
+## Ties, printed exchanges and documents (lives report, parts B1 to B5)
+
+Classes (BRIEF-common.md): tie; printed exchange or dispute (not a tie); judgement in print; use of work. "No tie found" is a valid finding.
+
+### B1. Maxwell and Loschmidt
+
+| # | Document | Date | Direction | Class | Page and label | Sentence that names the other |
+|---|---|---|---|---|---|---|
+| a | Loschmidt, "Zur Grösse der Luftmolecüle", Sitzungsber. 52 II pp. 395-413 | read Thu 12 Oct 1865 | L names M | use of work | p. 397 and footnotes 1, 2 (IMG; `ch23-loschmidt.md`) | "eine Gleichung, welche von Maxwell aufgestellt wurde und von Clausius eine kleine Modification erfahren hat" |
+| a2 | same, p. 404 (IMG) | same | L names O. E. Meyer and Maxwell | use of work | p. 404 | "In der neuesten Zeit hat O. E. Meyer eine Revision der Maxwell'schen Arbeit vorgenommen" |
+| b | Loschmidt, diffusion papers, Sitzungsber. 61 II (10 Mar. 1870), 62 II (12 May 1870) | 1870 | L names M | use of work; judgement in print | p. 367, p. 379, p. 475 (IMG; `ch23-loschmidt.md`) | "Den ersteren Weg haben Maxwell und O. E. Meyer eingeschlagen"; "bereits Maxwell ... gefunden" (k proportional to T squared); Maxwell, Phil. Mag. XXXII (1866) |
+| b2 | Maxwell, *Theory of Heat*, 3rd ed. (1872) | 1872 | M names L | use of work | contents "Researches of Graham and Loschmidt 258" (OCR of `theoryheat00maxwgoog`; no page image) | "The most valuable determinations of this kind are those of the coefficient of diffusion between pairs of simple gases made by Professor J. Loschmidt of Vienna" (OCR; `ch23-loschmidt.md`) |
+| c | Maxwell to Lewis Campbell, Glenlair, 19 Oct 1872 | Sat 19 Oct 1872 | M names L and Stefan to a third person | judgement in a private letter | *Life* pp. 383 to 384 (leaves 423 and 424; IMG) | see below |
+| d | Maxwell, Nature 8 pp. 298-300 | Thu 14 Aug 1873 | M names L | judgement in print; use of work | p. 300 (IMG) | "Prof. Loschmidt himself, in his paper "Zur Grösse der Luftmoleclile" (Acad. Vienna, Oct. 12, 1865), was the first to make this attempt." (`ch23-maxwell.md`) |
+| d2 | Maxwell, draft "On Loschmidt's experiments on diffusion" | late July 1873 | M's own draft | none (draft of d) | Harman vol. 2 contents p. 890 (REC; Google Books snippet) | |
+| e | Maxwell to Loschmidt, quoted by Boltzmann | no date printed | M to L, one direction | tie by letter, **type R**, quote only through Boltzmann | Boltzmann 1905 p. 100 (leaf 110; IMG) | see below |
+
+**(c) The letter to Campbell (IMG, leaf 423 = p. 383, leaf 424 = p. 384; leaf = page + 40 tested at both).** Heading on the page: "To Professor Lewis Campbell." Place and date line: "Glenlair, Dalbeattie, 19th October 1872." Text (copied letter by letter from p. 383 to p. 384, in the print's spelling): "You will be glad to hear that the theory of gases is being experimented on by Profs. Loschmidt and Stefan of Vienna, and that the conductivity of air and hydrogen are within 2 per cent of the value calculated from my experiments on friction of gases, though the diffusion of one gas into another is "in erglanzender ubereinstimmung mit dp/dt-schen Theorie."" **Type:** the letter itself is a document (type D) of Sat 19 Oct 1872; the text we hold is the print of 1882 (Campbell and Garnett), so the label for what I read is R: a print of ten years later of a letter, with no sight of the manuscript. The German words of the quotation are as printed in 1882, in the print's spelling ("erglanzender ubereinstimmung", "dp/dt-schen Theorie"); not corrected; the source of the German phrase (a letter, a paper or a report of Loschmidt or Stefan) is not named and was not found. The sentence names **Loschmidt and Stefan together as men who experiment on the theory of gases**; the diffusion result belongs by its content to Loschmidt's work (the diffusion of one gas into another), the conduction result to Stefan's work (Reiter and Feichtinger 2022, SEC: Stefan's determinations of the heat conductivity of gases), and the sentence says that the conductivity of air and hydrogen is "within 2 per cent of the value calculated from my experiments on friction of gases". It shows that Maxwell knew by Oct. 1872 both experimenters and both results; it does not show a letter exchange. The OCR of the whole *Life* gives "Loschmidt" 3 hits (pp. 383 to 384; and two in Garnett's chapter, p. 569) and "Stefan" 1 hit (p. 384): no other letter of Maxwell names either.
+**Also in the Life (Garnett's chapter, p. 569, OCR):** "The actual dimensions of molecules were first estimated by Loschmidt in 1865, then by Stoney in 1868, and by Thomson in 1870. At his lecture "On Molecules," before the British Association at Bradford, Maxwell gave the following" and the Table of Molecular Data (pp. 569 to 570). This is a statement of 1882 by Garnett (R); it keeps the order of Maxwell's own credit sentence.
+
+**(e) The letter of Maxwell to Loschmidt that Boltzmann quotes (IMG, p. 100 = leaf 110; p. 101 = leaf 111; leaf = page + 10 tested at pp. 100, 228, 234, 237, 240, 245).** The speech is "Josef Stefan", given at the unveiling of the Stefan monument on Sun 8 Dec 1895 (footnote 1 on p. 92, the first page of the essay, IMG leaf 102: "Rede, gehalten bei der Enthüllung des Stefan-Denkmals am 8. Dez. 1895"); it is printed in *Populäre Schriften* (1905) pp. 92 to 103. The page before (p. 99 to 100) speaks of Exner's article in the *Neue Freie Presse* on Loschmidt and Doppler, of the institute at Erdberg and of "Stefans Verdienst". The introducing sentence and the passage, letter by letter (long s as s):
+
+"Eine Stelle eines mir vorliegenden Briefes des schon erwähnten englischen Physikers James Clerk Maxwell lautet in wortgetreuer Übersetzung: „Ich bin sehr erfreut über die ausgezeichneten Arbeiten Ihrer Schüler; in England wurde bisher der Unterricht in der Experimentalphysik sehr vernachlässigt. Sir William Thomson hat in dieser Beziehung noch das meiste getan, aber Sie sind uns mit gutem Beispiele vorangegangen." Dieser Brief ist allerdings an Loschmidt gerichtet, doch bezieht sich das in den angeführten Worten enthaltene Lob hauptsächlich auf Stefan, da ja Loschmidt damals selbst kein Institut hatte und nur als Gast im Stefanschen Institute arbeitete."
+
+(Translation by this book: "A passage of a letter before me by the English physicist James Clerk Maxwell, already named, reads in a word-for-word translation: "I am very glad of the excellent works of your pupils; in England the teaching of experimental physics has been very much neglected until now. Sir William Thomson has done most in this respect, but you have gone before us with a good example." This letter is addressed to Loschmidt, it is true, but the praise in the quoted words refers mainly to Stefan, since Loschmidt himself then had no institute and worked only as a guest in Stefan's institute.")
+
+What the page gives and what it does not (each point tested at the page):
+1. **Language:** a German translation ("in wortgetreuer Übersetzung") of a letter that was not German; the original language is not named ("englischen Physikers"); that it was English is an inference.
+2. **Who holds the original:** "mir vorliegenden" = Boltzmann had it before him in 1895. The owner is not named; no archive is named; the letter is not among the letters named in Harman's contents (partial snippet; a letter to Loschmidt is not seen in the visible entries; the book was not opened in full).
+3. **Date:** none is printed. Limits from the text: after 10 Nov. 1866 if "Sir" stands in the original and is not Boltzmann's addition (Thomson's knighthood; `LIVES.md` line 132); before 5 Nov. 1879 (Maxwell's death); "damals" Loschmidt had no institute of his own, and the monuments site (SEC) puts Loschmidt as head of the physical-chemical laboratory at 1875; the Academy printed Loschmidt from 1865 on; Hann says he became Ausserordentlicher in 1868. So **1866 to 1875 by inference (the word "damals" is read as "before 1875"), 1866 to 1879 by the printed limits.** The letter's theme (the neglect of experimental teaching in England; Thomson as the teacher who did most) fits the years of Maxwell's Cavendish chair (appointed spring 1871; inaugural lecture Oct. 1871: Life, OCR) but the page does not say so; **not decided.** The weekday and the day: no document.
+4. **The plural:** "Ihrer Schüler". The writer praises "the works of your pupils", addressed to Loschmidt, who by Boltzmann's own statement had no institute then. Boltzmann supplies the reading (praise "hauptsächlich auf Stefan"). The letter itself was not seen by me; the reading cannot be tested.
+5. **Boltzmann's other page that the brief names, p. 231:** no letter (flag 2).
+6. **Tie by letter?** A tie needs an act of each person, or a letter that reached the other. Here: one letter, from Maxwell to Loschmidt, which reached him by Boltzmann's account ("an Loschmidt gerichtet"); no letter of Loschmidt to Maxwell found; no reply found. **Class: tie by letter, one direction, type R (a recollection of 1895, with the letter said to be before the speaker; the translation his).**
+7. **Other places searched, all "not found":** the OCR of Boltzmann's *Vorlesungen über Gastheorie* part II (1898, `vorlesungenberg00boltgoog`): 3 hits for "Loschmidt" (§ 22: "die im § 12 des I. Theiles angeführte Loschmidt'sche Bestimmung der Grösse der Moleküle"), no letter and no "Stoney"; part I not opened (NO). Blackmore (ed.), *Ludwig Boltzmann: His Later Life and Philosophy 1900-1906* (Springer 1995): reprints or translates the same passage "from this period" (footnote 2; search extract SEC; not opened). The OCR of the *Life*: no letter to Loschmidt. A search tool (web, in English and German, "Maxwell Loschmidt letter", "Maxwell Brief Loschmidt Schüler Boltzmann"): the same passage in secondary texts, no archive record of the original. Harman's *Scientific Letters and Papers* vol. 2 (1862 to 1873): Google Books snippet of the contents lists "Draft of On Loschmidt's experiments on diffusion, late July 1873, p. 890"; the book is closed (full text not available); a letter to Loschmidt is not seen in the visible entries (the list was incomplete).
+8. **Verdict on the chapter entry "Maxwell writes to Loschmidt (type R, the report quotes a letter) [quote]":** **supported** (the quote is found at p. 100) with the limits above: type R; German translation; no date, 1866 to 1879; original not located.
+
+### B2. Loschmidt and Stefan; Loschmidt and Boltzmann
+
+Boltzmann is a witness of his own meetings: every sentence below is type R (speech of 1895, print of 1905), one direction of testimony. The documents of the time are the thanks in Loschmidt's own paper.
+
+| Date or period | Event | Source | Class | Label | Quote |
+|---|---|---|---|---|---|
+| after 1863, undated | Stefan draws Loschmidt into the Physical Institute | Boltzmann p. 236 to 237 | tie (teaching or helping: use of a room) | OCR (p. 236); IMG (p. 237: first half) | "besonders erwarb er sich die Freundschaft Stefans, der ihn zu Arbeiten in dem physikalischen Institute der Universität heranzog, zu dessen Leitung damals Stefan gerade berufen worden war." |
+| undated ("damals") | Loschmidt works as a guest in Stefan's institute | Boltzmann p. 100 (IMG) | tie | IMG | "da ja Loschmidt damals selbst kein Institut hatte und nur als Gast im Stefanschen Institute arbeitete" |
+| undated | Stefan and Loschmidt together at Erdberg; Boltzmann student, then assistant | Boltzmann p. 101 (leaf 111) and p. 102 (leaf 112), both IMG | tie | IMG | p. 101: "die Schatten der beiden großen Männer zu rufen vermöchte, die damals vereint dort wirkten: Stefan und Loschmidt" ("dort" = "im alten physikalischen Institute zu Erdberg"; no year printed); p. 102 (the sentence stands wholly on p. 102): "Weder Stefan noch Loschmidt machten meines Wissens eine Reise außerhalb des österreichischen Vaterlandes ... traten nie mit fremden Gelehrten in innigere persönliche Beziehungen." (the words are Boltzmann's; they bear on B1: a personal tie with Maxwell by visit is denied by Boltzmann; a letter is not excluded by it, and he prints one) |
+| undated (before the apparatus of 1870 was built) | Loschmidt shows Boltzmann a sketch of the diffusion apparatus, on the back of a ten-gulden note, in the tavern "beim alten Blumenstöckel"; tells Stefan that he got 10 gulden for the first sketch | Boltzmann p. 232 | tie (personal, Boltzmann and Loschmidt) | OCR | "er mir diese Skizze einmal abends beim alten Blumenstöckel in Ermangelung anderen Papieres auf die Rückseite einer Zehnguldennote vorgezeichnet hatte" |
+| Thu 10 Mar 1870 | thanks | Sitzungsber. 61 II p. 373 | tie (help with experiments) | IMG | "Hern Dr. L. Boltzmann" for help with the preliminary experiments (`ch23-loschmidt.md`) |
+| Thu 12 May 1870 | thanks in part II | Sitzungsber. 62 II p. 468 ff. | tie | IMG | Wretschko and Vavrovsky "Eleven des physikalischen Institutes" (`ch23-loschmidt.md`) |
+
+**First dated document of the tie Loschmidt and Stefan's institute: Thu 10 Mar 1870** (the thanks and the sentence about the "provisorische Locale des k. physikalischen Institutes", p. 370). The year in which the tie began is not printed by any document I read (flag 7); Boltzmann p. 236 to 237 names 1865 (the paper) and then, undated, "besonders erwarb er sich die Freundschaft Stefans", so the order in his sentence is after 1865 but without a year. Maxwell's letter of 19 Oct 1872 names the two together as experimenters; Boltzmann p. 100 says the Maxwell praise was meant for Stefan's school.
+
+### B3. Loschmidt and Kopp, L. Meyer, O. E. Meyer, Clausius, Graham (use of work)
+
+From `ch23-loschmidt.md` (not repeated in full):
+| Pair | Document | Class | Quote | Note |
+|---|---|---|---|---|
+| Loschmidt and Kopp | Sitzungsber. 52 II p. 400 footnote and p. 401; table pp. 408 to 413 | use of work | "Mit wenigen Ausnahmen sind sie sämmtlich den Arbeiten von H. Kopp entnommen" | no personal act found; Kopp's two papers of 1854 and 1855 are the source; the citation "CXXVIII. 139" does not match what I found (flag in `ch23-loschmidt.md`) |
+| Loschmidt and L. Meyer | Meyer 1864 (*Die modernen Theorien der Chemie*, `b22371333`, OCR only) §88 reports Kopp's rule V = 11.0 x + 5.5 y; the OCR search finds no "Loschmidt" in it | none | | no tie found |
+| Loschmidt and O. E. Meyer | p. 404 (IMG) | use of work | "In der neuesten Zeit hat O. E. Meyer eine Revision der Maxwell'schen Arbeit vorgenommen" | no tie found; chapter 22 holds Meyer's paper |
+| Loschmidt and Clausius | p. 397 (IMG) | use of work | "von Clausius eine kleine Modification erfahren hat" | no tie found |
+| Loschmidt and Graham | 1870 p. 367 and p. 380 | use of work | Graham's 1863 experiments "weder angestrebt ... noch zu erzielen" (`ch23-loschmidt.md`) | no tie found |
+| **O. E. Meyer and L. Meyer: brothers** | `EVIDENCE.md` line 155 | family fact | | **test:** Loschmidt cites Oskar Emil Meyer (Maxwell's path) and Kopp's volumes; Lothar Meyer 1864 is the book that reports Kopp's rule. The book names no letter or meeting among the three men and Loschmidt. Whether the brothers' tie bears on the chapter: no document found. |
+
+**Later use of Loschmidt's size paper (use of work, by others; one search made):** the *Handbuch der Physik* III/1 (Breslau 1896, ed. Winkelmann; e-rara, ETH-Bibliothek, OCR; author of the chapter not read), chapter "Die kinetische Theorie der Gase", p. 600 to 605: "Dieses Volumen nennt Loschmidt den Condensations- oder Verdichtungscoefficienten" with the footnote "Wien. Ber. 52, pag. 395. 1865", and "Wir erhalten also das zuerst von Loschmidt aufgefundene überraschende Resultat, dass uns die Möglichkeit gegeben ist, Aufschluss über die absolute Grösse der Molekeln zu erlangen, da ja d nichts anderes als der Durchmesser einer Molekel ist"; and p. 605: "Kennt man einmal den Durchmesser s einer Molekel, so ist es natürlich etwas Leichtes, die Zahl der Molekeln in der Volumeinheit zu berechnen ... ... etwa N = 21 Trillionen Molekeln" (the OCR of the formula is garbled and is not copied) in 1 cm^3 at one atmosphere (OCR of the text in a search result; label OCR; type SEC). The same chapter gives O. E. Meyer's *Gastheorie* of 1877 as its source for the cross-section table. This is SEC of 1896; it uses Loschmidt for the size and **not** for the number.
+
+### B4. Maxwell and Stoney; Maxwell and Thomson 1870 to 1873; Thomson and Stoney; Stoney and Loschmidt
+
+| Pair | Documents | Class | Searches made |
+|---|---|---|---|
+| Maxwell and Stoney | Nature 8 p. 300 (14 Aug 1873): "Independently of him and of each other, Mr. G. J. Stoney (Phil. Mag. Aug. 1868), and Sir W. Thomson (Nature, March 31, 1870), have made similar calculations." | judgement in print (M names S); the print gives no volume and no page | OCR search of the whole *Life* for "Stoney": 1 hit (p. 569, Garnett's chapter: the order Loschmidt, Stoney, Thomson). No letter of M to S or S to M in the *Life*. Harman vol. 2: not opened. **No tie found.** |
+| Stoney and Maxwell | Stoney 1868 (Phil. Mag. (4) 36 p. 138, IMG): "Professor Maxwell has deduced from observations on the viscosity of gases, and also from the rate of diffusion of olefiant gas into air, the mean length of the path which a molecule of air describes between successive collisions" (`ch23-maxwell.md`); the footnote names Stokes's viscosity | use of work (S uses M's path, 1868); Maxwell 1873 names Stoney (row above): judgement in print. **The two prints are five years apart and the later one does not answer the earlier: two separate documents, not a printed exchange.** | In 1877 Stoney names Loschmidt and Thomson, not Maxwell, in the sentence of A2. No printed answer to Maxwell's credit sentence found. |
+| Maxwell and Thomson 1870 to 1873 | Thomson's note of 31 Mar 1870 names neither Loschmidt nor Stoney nor Maxwell (`ch23-maxwell.md`); Maxwell 1873 names Thomson | judgement in print (M names T); no answer found | Chapters 18 and 22 hold their letters of 1865 and later; date only. Harman vol. 2: only the entry of the draft of July 1873 was seen (snippet); no list of letters of Maxwell to Thomson of 1868 to 1873 was read. **Not reached, with the reason:** Harman's full text is closed to me. |
+| Thomson and Stoney | none | | Thomson 1870 names neither; Stoney 1877 names Thomson (A2). No letter found. |
+| Stoney and Loschmidt | Stoney 1877 names Loschmidt (A2); Loschmidt 1870 names Stoney nowhere (`ch23-loschmidt.md`); Boltzmann 1899 p. 245: "Nachdem schon Lothar Meyer und Stoney später auf ähnlichem Wege wie Loschmidt eine ähnliche Zahl gefunden hatten" | judgement in print (S names L; B names S and L. Meyer) | no tie found; one search |
+
+**Boltzmann on the order (p. 245, IMG, second speech, 5 Nov. 1899; type R, no source given):** "Nachdem schon Lothar Meyer und Stoney später auf ähnlichem Wege wie Loschmidt eine ähnliche Zahl gefunden hatten, veröffentlichte Lord Kelvin, ohne damals die Arbeit Loschmidts zu kennen, seine berühmte Arbeit über die Größe der Moleküle ... Lord Kelvin hat übrigens die Priorität Loschmidts mit echt englischer Vorurteilslosigkeit später unbedingt anerkannt." Tests: (1) "Lothar Meyer ... eine ähnliche Zahl": no paper of L. Meyer with a number per volume was found (the OCR of Meyer 1864 has none; `ch23-loschmidt.md`): **not supported by a document read**. (2) "Kelvin ... ohne damals die Arbeit Loschmidts zu kennen": Thomson 1870 names no earlier work (`ch23-maxwell.md`): consistent, not proved. (3) "Lord Kelvin hat ... später ... anerkannt": the document is not named; Thomson's later paper (Nature 28, 1883, named in the Handbuch der Physik of 1896 as an author reference, "W. Thomson, Nature 28, pag. 203, 250, 274. 1883") was not opened: **not reached, with the reason: scope of the pass**. (4) The same sentence (like the first speech p. 229) puts Thomson's paper as the cause of the general recognition.
+
+### B5 (optional)
+
+Maxwell and Boltzmann: Boltzmann p. 96 to 97 (OCR): Stefan gave Boltzmann Maxwell's papers; date only (chapter 24). Loschmidt and Stefan's pupils (Exner, Lecher): none searched. Loschmidt and Maxwell's *Theory of Heat* (1872): the sentence in B1 b2 (OCR).
+
+## Extra items of the lives report (E1 to E4)
+
+### E1. Verdict table of the usual stories
+
+| # | Story | Documents found | Verdict | Where |
+|---|---|---|---|---|
+| 1 | "Loschmidt first computed the size of a molecule (1865)" | no claim of priority by Loschmidt is recorded in `ch23-loschmidt.md` for pp. 395 to 413 (the report was not searched for the word "erste"; the paper takes the relation of Maxwell and Clausius and cites no earlier size); Maxwell 1873: "was the first to make this attempt" (Nature 8 p. 300) and "the first estimate of the diameter of a molecule" (the lecture, p. 440); Stoney 1868 and Thomson 1870 name no earlier size; Boltzmann 1899 p. 243: "da Loschmidt der erste war, dem es gelang, diese Konstante zu berechnen" (R); Garnett in the *Life* p. 569: "first estimated by Loschmidt in 1865" (R) | **"first in what I read"**; supported by the print of Maxwell (1873) and later recollections; earlier estimates (Young, Waterston, Herapath: names only) were **not searched** | `ch23-loschmidt.md`; `ch23-maxwell.md`; B4 |
+| 2 | "Loschmidt computed Avogadro's number" or "the number in a cubic centimetre" | the paper of 1865 prints a diameter and the count in a cube of dense matter, no N per volume of gas; the abstract (Anzeiger 2 p. 163, printed head "136") prints "866 Billionen Molecüle" per mm^3; Boltzmann proposes the name "Loschmidtsche Zahl" on 5 Nov. 1899 and gives "rund gleich 100 Trillionen" (10^20 per cm^3, p. 243) | **not supported for the paper; supported for the abstract (a number per mm^3 in print, 12 Oct 1865); the name and the number 10^20 are Boltzmann's of 1899** | `ch23-loschmidt.md` flags 2 and 4 |
+| 3 | "Maxwell's number 19 x 10^18 is Loschmidt's number" | Maxwell 1873 credits Loschmidt with the diameter only ("the first to make this attempt") and prints N himself with no inputs; the chain from the printed s and l does not give 19 x 10^18 (it gives 6.9 x 10^18; ratio 2.74) | **not supported** | `ch23-maxwell.md` flags 1 and 2 |
+| 4 | "Loschmidt's diffusion measurements gave the mean path independent of viscosity" | the paper of 1870 states k only; no diameter, no path, no N; Maxwell 1873 takes the diffusion data (10 Mar. 1870) and derives the path | **not supported as a statement of the paper; Maxwell made that use** | `ch23-loschmidt.md` source 2 |
+| 5 | "Maxwell writes to Loschmidt" (the letter) | one translated passage, Boltzmann 1905 p. 100 | **supported, type R, no date (1866 to 1879), original not located** | B1 (e) |
+| 6 | "Stoney was independent of Loschmidt" | Stoney 1868 names no earlier size and not Loschmidt (`ch23-maxwell.md`); Stoney 1877 names Loschmidt first (1865), himself (1867), Thomson (1870) | **consistent with independence for 1868; no document says "independent" except Maxwell 1873 ("Independently of him and of each other")** | A2; B4 |
+| 7 | "Lord Kelvin did not know Loschmidt's work in 1870 and later acknowledged his priority" (Boltzmann 1899) | Thomson 1870 names no earlier size; no acknowledgement read | **not decided; type R; later paper not reached** | B4 |
+
+### E2. Quote bank (original letter by letter; translation by this book; page; label; class)
+
+| # | Original | Translation by this book | Page | Label | Class |
+|---|---|---|---|---|---|
+| 1 | "Eine Stelle eines mir vorliegenden Briefes des schon erwähnten englischen Physikers James Clerk Maxwell lautet in wortgetreuer Übersetzung: „Ich bin sehr erfreut über die ausgezeichneten Arbeiten Ihrer Schüler; in England wurde bisher der Unterricht in der Experimentalphysik sehr vernachlässigt. Sir William Thomson hat in dieser Beziehung noch das meiste getan, aber Sie sind uns mit gutem Beispiele vorangegangen."" | see B1 (e) | Boltzmann 1905 p. 100 | IMG | tie by letter (type R) |
+| 2 | "Dieser Brief ist allerdings an Loschmidt gerichtet, doch bezieht sich das in den angeführten Worten enthaltene Lob hauptsächlich auf Stefan, da ja Loschmidt damals selbst kein Institut hatte und nur als Gast im Stefanschen Institute arbeitete." | "This letter is addressed to Loschmidt, it is true, but the praise in the quoted words refers mainly to Stefan, since Loschmidt then had no institute himself and worked only as a guest in Stefan's institute." | p. 100 | IMG | tie (testimony) |
+| 3 | "You will be glad to hear that the theory of gases is being experimented on by Profs. Loschmidt and Stefan of Vienna, and that the conductivity of air and hydrogen are within 2 per cent of the value calculated from my experiments on friction of gases, though the diffusion of one gas into another is "in erglanzender ubereinstimmung mit dp/dt-schen Theorie."" | English; the German words are as printed | Life pp. 383 to 384 | IMG | judgement in a private letter (type R for the print of 1882) |
+| 4 | "Josef Loschmidt wurde am 15. März 1821 zu Putschirn bei Karlsbad in Böhmen als Sohn armer Landleute geboren" | "Josef Loschmidt was born on 15 March 1821 at Putschirn near Karlsbad in Bohemia, the son of poor country people" | Boltzmann p. 234 | IMG | date |
+| 5 | "Sein am 8. Juli 1895 erfolgter Tod erlöste ihn von schweren Leiden." | "His death, which took place on 8 July 1895, freed him from heavy suffering." | Hann p. 261 | IMG | date |
+| 6 | "Im Jahre 1868 wurde er zum Ehrendoctor promovirt und zum ausserordentlichen Professor an der Wiener Universität ernannt, bald darauf, 1870, wurde er wirkliches Mitglied der Akademie und 1872 zum ordentlichen Professor befördert." | "In 1868 he was made an honorary doctor and appointed extraordinary professor at the Vienna university; soon after, in 1870, he became a full member of the Academy, and in 1872 was promoted to ordinary professor." | Hann p. 261 | IMG | date |
+| 7 | "besonders erwarb er sich die Freundschaft Stefans, der ihn zu Arbeiten in dem physikalischen Institute der Universität heranzog, zu dessen Leitung damals Stefan gerade berufen worden war." | "above all he won the friendship of Stefan, who drew him into work in the university's Physical Institute, to the direction of which Stefan had then just been called." | Boltzmann p. 236 to 237 | OCR | tie (testimony) |
+| 8 | "Weder Stefan noch Loschmidt machten meines Wissens eine Reise außerhalb des österreichischen Vaterlandes ... traten nie mit fremden Gelehrten in innigere persönliche Beziehungen." | "Neither Stefan nor Loschmidt, to my knowledge, made a journey outside the Austrian fatherland ... never entered into closer personal relations with foreign scholars." | Boltzmann p. 102 (leaf 112; the sentence stands wholly on this page) | IMG | testimony against a personal meeting with Maxwell |
+| 9 | "er mir diese Skizze einmal abends beim alten Blumenstöckel in Ermangelung anderen Papieres auf die Rückseite einer Zehnguldennote vorgezeichnet hatte" | "he had once drawn this sketch for me in the evening at old Blumenstöckel's, for lack of other paper, on the back of a ten-gulden note" | Boltzmann p. 232 | OCR | tie (testimony) |
+| 10 | "Nachdem schon Lothar Meyer und Stoney später auf ähnlichem Wege wie Loschmidt eine ähnliche Zahl gefunden hatten, veröffentlichte Lord Kelvin, ohne damals die Arbeit Loschmidts zu kennen, seine berühmte Arbeit über die Größe der Moleküle" | "After Lothar Meyer and Stoney had later found a similar number by a similar way to Loschmidt, Lord Kelvin, without then knowing Loschmidt's work, published his famous work on the size of molecules" | Boltzmann p. 245 | IMG | judgement in print (R, 1899) |
+| 11 | "The actual dimensions of molecules were first estimated by Loschmidt in 1865, then by Stoney in 1868, and by Thomson in 1870." | English | Life p. 569 | OCR | judgement in print (1882) |
+| 12 | "the determinations of the mean interval at which the molecules of gases are spaced, by Professor Loschmidt in 1865, by myself in 1867, and by Sir William Thomson in 1870" | English | Phil. Mag. (5) 4 (Sept. 1877), letter of "August 9, 1877" | OCR (publisher's text) | judgement in print (S names L) |
+| 13 | "Ich selbst habe Loschmidt seiner äusseren Erscheinung nach nur mehr als einen gebrechlichen alten Mann gekannt" | "I myself knew Loschmidt in appearance only as a frail old man" | Hann p. 261 | IMG | testimony |
+| 14 | "Rede, gehalten bei der Enthüllung des Stefan-Denkmals am 8. Dez. 1895." | "Speech held at the unveiling of the Stefan monument on 8 Dec. 1895." | Boltzmann p. 92, footnote 1 (leaf 102) | IMG | date |
+
+### E3. Exchange table: documents of Maxwell and Loschmidt
+
+| Date | Place | Author names the other | Page | Sentence | Class |
+|---|---|---|---|---|---|
+| Thu 12 Oct 1865 | Vienna (the Academy) | Loschmidt names Maxwell and Clausius | Sitzungsber. 52 II p. 397 | "eine Gleichung, welche von Maxwell aufgestellt wurde und von Clausius eine kleine Modification erfahren hat" | use of work |
+| 1866 to 1879, no day | not printed | Maxwell names Loschmidt's pupils (letter to Loschmidt) | Boltzmann p. 100 | "die ausgezeichneten Arbeiten Ihrer Schüler" | tie by letter, type R |
+| Thu 10 Mar 1870 | Vienna | Loschmidt names Maxwell | Sitzungsber. 61 II p. 367 | "Den ersteren Weg haben Maxwell und O. E. Meyer eingeschlagen" | use of work |
+| 1872 | London | Maxwell's *Theory of Heat*, 3rd ed., names Loschmidt | contents p. 258 | "Researches of Graham and Loschmidt" | use of work (OCR) |
+| Sat 19 Oct 1872 | Glenlair | Maxwell names Loschmidt and Stefan to Campbell | Life p. 383 | "the theory of gases is being experimented on by Profs. Loschmidt and Stefan of Vienna" | judgement in a private letter |
+| Thu 14 Aug 1873 | place not printed in the pages read | Maxwell names Loschmidt | Nature 8 p. 300 | "was the first to make this attempt" | judgement in print |
+| Thu 25 Sept 1873 | printed from the discourse of Mon 22 Sept at Bradford | Maxwell names Loschmidt | Nature 8 p. 440 (`ch23-maxwell.md`) | "the first estimate of the diameter of a molecule" | judgement in print |
+
+Loschmidt's later papers were **not searched** for Maxwell's name (the later papers: Sitzungsber. 75 p. 287; 77 p. 209, named in the *Handbuch der Physik* of 1896 as the references "J. Loschmidt, Wien. Ber. 75, pag. 287; 77, pag. 209"; not opened). **There is no printed exchange: neither answers the other.**
+
+### E4. Episode proposals (built only from documents)
+
+**(a) Vienna, Thu 12 Oct 1865, and the teacher who counts the size of a molecule.** Documents: Hann 1896 pp. 259 to 261 (a teacher at the Leopoldstadt school since 1856, a former factory man); Anzeiger 2 p. 162 (IMG: "Herr J. Loschmidt legt eine Abhandlung vor „Zur Grösse der Luftmolecüle“." in the report of the session of 12 Oct.); the paper p. 397 (the relation of Maxwell and Clausius), p. 398 (epsilon), p. 404 (the paths: Maxwell, Meyer) and the abstract's "866 Billionen". Carrying sentence: a man of 44 years and 211 days, with no university post, takes the formula that Maxwell and Clausius wrote for the free path, adds the volume of the liquid, and gets a diameter. The join to chapter 22: 231 days later (31 May 1866) Maxwell reads his own paper. Not to say: that he was first without "in what I read"; that the paper prints N.
+**(b) 1870 and 1872: three men measure, and a letter names two of them.** Documents: Loschmidt 10 Mar 1870 (thanks to Boltzmann; the "provisorische Locale"); Thomson 31 Mar 1870 (21 days later; names neither Loschmidt nor Stoney); Loschmidt 12 May 1870 (Wretschko, Vavrovsky); Maxwell to Campbell Sat 19 Oct 1872 ("Profs. Loschmidt and Stefan of Vienna"). Carrying sentence: Thomson prints an upper bound of the number on a day when the Vienna paper is 21 days old and does not name it. The episode may add Boltzmann 1895 p. 100 (the translated letter) as a second view, with its limits (type R, no date).
+**(c) August and September 1873: Maxwell prints Loschmidt's diameter and a number; Bradford.** Documents: the draft of late July (REC); Nature 8 p. 298 to 300 (Thu 14 Aug); the credit sentence; Table IV; N = 19 x 10^18 per cm^3 with no inputs; the discourse on Mon 22 Sept (St. George's Hall, evening, per Petzold SEC); the Table of Molecular Data (p. 441, Thu 25 Sept). Carrying sentences: 2863 days after the paper of 12 Oct 1865; the number that the print calls Maxwell's own is not recomputed from the print's inputs (flag 2 of `ch23-maxwell.md`).
+
+The three episodes join by dates only: 12 Oct 1865, 10/31 Mar 1870, 14 Aug and 22 Sept 1873. Stoney's letter (Tue 14 Jul 1868, 604 days before the Vienna paper of 1870) and Boltzmann's two speeches (Tue 29 Oct 1895; Sun 5 Nov 1899) can be a closing note with the correction of the date of the name "Loschmidtsche Zahl".
+
+## Script outputs of the lives report
+
+### dates.py (exit 0)
+
+```
+1817-10-30  Thursday   Kopp born, Hanau (LIVES.md Kopp sheet; en.wikipedia SEC)
+1821-03-15  Thursday   Loschmidt born, Putschirn near Karlsbad (Boltzmann 1905 p. 234 IMG; Hann, Almanach 46 (1896) p. 258 OCR only: the scan of p. 258 is too faded to read)
+1826-02-15  Wednesday  Stoney born, Oakley Park (DNB 1912 supplement; Royal Society catalogue)
+1831-06-13  Monday     Maxwell born (LIVES.md sheet A1; the Life prints a conflicting month)
+1835-03-24  Tuesday    Stefan born, St. Peter near Klagenfurt (Boltzmann 1905 p. 92 footnote 1, IMG)
+1858-08-14  Saturday   Clausius, date as carried in LIVES.md / chapter 22 ledger (not reopened in this task)
+1861-06-06  Thursday   Stoney elected F.R.S. (Royal Society catalogue NA8284, SEC)
+1865-10-12  Thursday   session of the Vienna class: Loschmidt lays his paper before it (Anzeiger 2 p. 162; Sitzungsber. 52 II contents p. VI: 'XXII. Sitzung vom 12. October 1865', IMG)
+1865-11-03  Friday     XXIV. Sitzung of the class: Stefan, 'Ueber die Farbenzerstreuung durch Drehung der Polarisationsebene in Zuckerloesungen', Sitzungsber. 52 II p. 486 (contents p. VI, IMG; the weekday is computed, not printed)
+1866-02-08  Thursday   Maxwell's Bakerian lecture read (Phil. Trans. 156 p. 249 head: 'Read February 8, 1866'; chapter 22 manifest)
+1866-05-31  Thursday   reading of Maxwell's Phil. Trans. 157 paper (22.490 prints 231 days after 12 Oct 1865)
+1866-11-10  Saturday   Thomson knighted (LIVES.md line 132)
+1868-07-14  Tuesday    Stoney's letter, Phil. Mag. (4) 36 p. 132 (IMG); memoir sent to the Royal Society May 1867
+1870-03-10  Thursday   Loschmidt, diffusion paper part I presented (Sitzungsber. 61 II p. 367)
+1870-03-31  Thursday   Thomson, 'The Size of Atoms', Nature 1 pp. 551-553
+1870-05-12  Thursday   Loschmidt, diffusion paper part II presented (Sitzungsber. 62 II p. 468)
+1872-10-19  Saturday   Maxwell to Lewis Campbell, Glenlair: Loschmidt and Stefan experiment on the theory of gases (Life p. 383-384 IMG)
+1873-08-14  Thursday   Maxwell, 'On Loschmidt's experiments on diffusion', Nature 8 pp. 298-300
+1873-08-21  Thursday   Nature issue of the week after (control row; no claim rests on it)
+1873-09-17  Wednesday  Bradford meeting of the British Association opens (Report 1873 p. lxix, OCR, text only: 'On Wednesday Evening, September 17, at 8 p.m.'; Report 1872: 'appointed to take place on Wednesday, September 17, 1873')
+1873-09-22  Monday     Maxwell's discourse 'Molecules', Bradford (Report of the BA 1873 p. lxix, OCR, text only: 'On Monday Evening, September 22, at 8.30 p.m., in St. George's Hall, Prof. Clerk Maxwell, F.R.S., delivered a Discourse on Molecules'; Trinity College catalogue of the offprint)
+1873-09-24  Wednesday  Bradford meeting: concluding General Meeting (Report 1873 p. lxix, OCR)
+1873-09-25  Thursday   Nature 8 pp. 437-441 prints the discourse (Nature, 25 Sept. 1873)
+1879-11-05  Wednesday  Maxwell dies, Cambridge (Life p. 413 OCR; Nature 13 Nov. 1879)
+1892-02-20  Saturday   Kopp dies, Heidelberg (LIVES.md)
+1893-01-07  Saturday   Stefan dies, Vienna (Boltzmann 1905 p. 92 footnote 1, IMG; Almanach 1896 list of deaths)
+1895-07-08  Monday     Loschmidt dies, Vienna (Hann, Almanach 46 p. 261 IMG: 'Sein am 8. Juli 1895 erfolgter Tod')
+1895-10-29  Tuesday    Boltzmann, first Loschmidt speech (Populaere Schriften p. 228 footnote)
+1895-12-08  Sunday     Boltzmann, speech at the unveiling of the Stefan monument (Populaere Schriften p. 92 footnote 1, IMG)
+1899-09-22  Friday     Boltzmann's Munich address (heading of essay 14, OCR); the second speech says the Munich meeting was 'etwa vor einem Monate' (see the day count below)
+1899-11-05  Sunday     unveiling of the Loschmidt monument; second Boltzmann speech, where p. 243 proposes the name 'Loschmidtsche Zahl'
+1911-07-05  Wednesday  Stoney dies, London (DNB; Proc. Roy. Soc. A 86; Nature 87 p. 50 OCR prints 'July I')
+
+Days between consecutive dates of the table:
+1817-10-30 -> 1821-03-15: 1232 days
+1821-03-15 -> 1826-02-15: 1798 days
+1826-02-15 -> 1831-06-13: 1944 days
+1831-06-13 -> 1835-03-24: 1380 days
+1835-03-24 -> 1858-08-14: 8544 days
+1858-08-14 -> 1861-06-06: 1027 days
+1861-06-06 -> 1865-10-12: 1589 days
+1865-10-12 -> 1865-11-03: 22 days
+1865-11-03 -> 1866-02-08: 97 days
+1866-02-08 -> 1866-05-31: 112 days
+1866-05-31 -> 1866-11-10: 163 days
+1866-11-10 -> 1868-07-14: 612 days
+1868-07-14 -> 1870-03-10: 604 days
+1870-03-10 -> 1870-03-31: 21 days
+1870-03-31 -> 1870-05-12: 42 days
+1870-05-12 -> 1872-10-19: 891 days
+1872-10-19 -> 1873-08-14: 299 days
+1873-08-14 -> 1873-08-21: 7 days
+1873-08-21 -> 1873-09-17: 27 days
+1873-09-17 -> 1873-09-22: 5 days
+1873-09-22 -> 1873-09-24: 2 days
+1873-09-24 -> 1873-09-25: 1 days
+1873-09-25 -> 1879-11-05: 2232 days
+1879-11-05 -> 1892-02-20: 4490 days
+1892-02-20 -> 1893-01-07: 322 days
+1893-01-07 -> 1895-07-08: 912 days
+1895-07-08 -> 1895-10-29: 113 days
+1895-10-29 -> 1895-12-08: 40 days
+1895-12-08 -> 1899-09-22: 1384 days
+1899-09-22 -> 1899-11-05: 44 days
+1899-11-05 -> 1911-07-05: 4259 days
+
+12 Oct 1865 to 31 May 1866: 231 days (22.490 prints 231)
+12 Oct 1865 to 10 Mar 1870: 1610 days
+12 Oct 1865 to 14 Aug 1873: 2863 days
+12 Oct 1865 to 22 Sep 1873: 2902 days
+14 Jul 1868 to 10 Mar 1870: 604 days (Stoney's letter to Loschmidt's diffusion paper)
+14 Jul 1868 to 31 Mar 1870: 625 days (Stoney's letter to Thomson's Nature note)
+10 Mar 1870 to 31 Mar 1870: 21 days (Loschmidt part I to Thomson)
+19 Oct 1872 to 14 Aug 1873: 299 days (Campbell letter to the Nature note)
+14 Aug 1873 to 22 Sep 1873: 39 days
+22 Sep 1873 to 25 Sep 1873: 3 days (discourse to print)
+12 Oct 1865 to 3 Nov 1865: 22 days (Loschmidt's paper to Stefan's, both in vol. 52 II)
+17 Sep 1873 to 22 Sep 1873: 5 days (opening of the Bradford meeting to the discourse)
+7 Jan 1893 to 8 Dec 1895: 1065 days (Boltzmann: 'vor nahe drei Jahren')
+22 Sep 1899 to 5 Nov 1899: 44 days (the second speech says 'etwa vor einem Monate'; 44 days is about 1.5 months: consistent as a round figure, no proof of the year)
+15 Mar 1821 to 12 Oct 1865: Loschmidt's age at the paper: 44 years 211 days
+Loschmidt at death: 74 years and 115 days
+PASS
+```
+
+### images_check.py (exit 0)
+
+```
+rows 33 keep/reuse 19 excluded 10 not found or not reached 4
+PASS
+```
+
+### images.csv (id | verdict | licence or statement | size | source)
+
+| id | verdict | licence or statement | size px | source |
+|---|---|---|---|---|
+| D1-loschmidt-almanach | KEEP (flag: Google scan) | Public Domain Mark 1.0 (item field licenseurl) | 2500x3913 (leaf 248; scandata) | bub_gb_F_saAAAAYAAJ (Princeton copy, Google scan) |
+| D1-loschmidt-commons | EXCLUDED | Commons tag PD-old | 450x629 | Commons category Josef Loschmidt |
+| D1-loschmidt-grave | EXCLUDED | CC BY-SA 4.0 | 2304x3456 | Commons |
+| D1-loschmidt-relief | EXCLUDED | CC BY-SA 4.0 | 3777x5035 | Commons |
+| D1-stefan-almanach1893 | KEEP (flag: maker unknown; the Almanach 1893 plate itself was not found on archive.org) | Commons PD-1923 + PD-Austria (two tags) | 1115x1550 | Commons; Digital Library of Slovenia KHJCPOM4 |
+| D1-stefan-schoenbauer | KEEP as second choice (flag: SIL page asks for personal, research and study use) | Commons PD-1923 + PD-Austria | 843x996 | Smithsonian Libraries Scientific Identity (SIL14-S006-02a) |
+| D1-stoney-psm | EXCLUDED | Commons PD-US only | 1543x2213 | Popular Science Monthly 79 (archive.org popularsciencemo79newy) |
+| D1-stoney-cam | EXCLUDED | CC BY 4.0 | 1.77 MB (pixels not opened) | Cambridge University Library |
+| D1-stoney-rs | EXCLUDED | Copyright: The Royal Society | 125x100 mm negative | Royal Society catalogue |
+| D1-stoney-npg | EXCLUDED | licence by request ('Use this image') | 148x99 mm | NPG |
+| D1-stoney-early1890s | EXCLUDED | Commons PD-old (uploader's guess) | 466x631 | Commons |
+| D1-stoney-none | NOT FOUND (NO) | not opened |  | DNB 1912 supplement |
+| D1-kopp-1856 | KEEP (optional) | Commons PD-old-100 | 2538x3217 | Gleimhaus Halberstadt / Portraitindex |
+| D1-kopp-1866-89 | KEEP as second choice | Commons PD-old-70-1923 | 1141x1605 | Memorial lectures, Chemical Society 1901 p. 774 |
+| D1-maxwell-ch22 | REUSE by reference | see ch22/img/MANIFEST.md line 13 | 2210x3880 | lifeofjamesclerk00campuoft leaf 10 |
+| D1-thomson-ch16 | REUSE by reference | see ch16, ch17 MANIFEST.md |  |  |
+| D2-loschmidt1870-p367 | KEEP (flag: the item has no licence field; the page carries the grey banner '(c)Akademie d. Wissenschaften Wien; download unter www.biologiezentrum.at' as read in task loschmidt; scan origin not checked) | no licence field (uploader rdmpage; collection taxonomyarchive); grey banner of the Academy on the page | 2868x4488 | sbaww_61_2_0367-0380 |
+| D2-loschmidt1865-vienna | KEEP (flag: Google scan; statement is a request) | rights statement NoC-NC (Google digitisation) | 1678x2651 (canvas 00431; IIIF info.json) | bsb10535933 (BSB, Google scan) |
+| D2-nature8-p298 | KEEP | Public Domain Mark 1.0 | 2245x3130 | paper-doi-10_1038_008298a0 |
+| D2-nature8-p437 | KEEP | Public Domain Mark 1.0 | 2245x3130 | paper-doi-10_1038_008437a0 |
+| D2-nature1-p551 | KEEP | Public Domain Mark 1.0 | 2196x3166 | paper-doi-10_1038_001551a0 |
+| D3-maxwell-table-p441 | KEEP (flag: head letters of the table damaged on the scan) | Public Domain Mark 1.0 | 2245x3130 | paper-doi-10_1038_008437a0 |
+| D3-maxwell-table-p300 | KEEP | Public Domain Mark 1.0 | 2245x3130 | paper-doi-10_1038_008298a0 |
+| D3-loschmidt1865-table | KEEP (flag: Google scan; statement is a request) | rights statement NoC-NC (Google digitisation) | 1698x2664 (IIIF info.json) | bsb10535933 (BSB, Google scan) |
+| D3-loschmidt1870-table | KEEP (flag: no licence field; the grey banner of the Academy; scan origin not checked) | no licence field (uploader rdmpage; collection taxonomyarchive); grey banner of the Academy on the page | 2256x1484 (file as delivered; the page is scanned in landscape) | sbaww_61_2_0367-0380 |
+| D3-maxwell-reprint | NOT REACHED (page images not opened; page numbers come from the OCR running heads, label OCR) | collection polishpublicdomain; no licence field read; only the OCR text was opened | page images not opened | dbc.wroc.pl.017390 |
+| D3-thomson-none | NOT FOUND (the print has no figure) | Public Domain Mark (as the row D2-nature1-p551) | 2196x3166 (per leaf) | paper-doi-10_1038_001551a0 |
+| D3-stoney-1868-p132 | EXCLUDED as image (text and IMG-check only) | BHL scan (CC BY-NC per BRIEF): not used as an image |  | BHL |
+| D5-life-p383 | KEEP | pcs field NOT_IN_COPYRIGHT; no licence field | 2378x3952 | lifeofjamesclerk00campuoft |
+| D5-boltzmann-p100 | KEEP (flag: Google scan) | pcs field NOT_IN_COPYRIGHT; Google scan | 3036x5040 | populreschrifte00boltgoog |
+| D5-hann-p261 | KEEP (flag: Google scan) | Public Domain Mark 1.0 | 2500x3913 | bub_gb_F_saAAAAYAAJ |
+| D5-biostor | EXCLUDED | CC BY-NC |  | biostor-219620 |
+| D4-none | NOT REACHED | not searched |  |  |
+
+## Loschmidt report: head of the report (marks)
+
+Written 2026-12-19. Prefix of ledger rows: `L23-`. Result ids: D:Loschmidt:R1..R4. Scripts: `code/ch23/step6-checks/loschmidt/loschmidt1865.py`, `loschmidt1870.py`, `dates.py` (outputs printed at the end). Layout of this report: section 1 and 1a here; sections 2 to 7 are in the part for each source (source 1: pp. 395-413 and the abstract; source 2: the diffusion papers; sources 3 to 6: the inputs, Kopp and Meyer, Boltzmann 1895, other readers); sections 8 to 11 follow; the script outputs are last.
+
+## Loschmidt report: 1. Summary for the main agent
+
+**Source 1 (found).** The Vienna print of the paper is on the BSB scan `bsb10535933` (Sitzungsber. 52, Abt. II, pp. 395-413; canvas = page + 36); pp. 395-413 were read on page images (rights NoC-NC, a Google scan: IMG, flagged). The paper was laid before the class on Thursday 12 Oct. 1865. A second print of the same day, the abstract in the Anzeiger 2, Nr. XXII, pp. 162-164 (`anzeigerderkaise21865kais`, leaf = page + 20), was read on page images. **Source 2 (found, read):** parts I (pp. 367-380, presented 10 Mar. 1870) and II (pp. 468-478, presented 12 May 1870). **Source 3** (inputs): table in part 3. **Source 4** (Kopp, L. Meyer): found as records and OCR, no page image. **Source 5** (Boltzmann 1895): pp. 229, 236 and 243 on images. **Source 6** (other readers): survey, with five prints; the rest named.
+
+**Flags (each place where the print differs from the usual statement or from the brief):**
+1. **The brief's definition of ε is wrong.** The print defines ε = N π s³/6 (the part of the volume the molecules fill), p. 398; the factor 8 is Clausius's 4/3 with the sphere volume (ε = s/(8 l)); Maxwell's 6√2 is the same algebra with Maxwell's own relation l = 1/(√2 π N s²). 8 against 6√2 = 8.485 is not a packing factor.
+2. **The paper prints no number of gas molecules per volume. The abstract of the same day does: "Ein Cubikmillimeter Luft enthält 866 Billionen Molecüle"** (Anzeiger p. 163, printed head "136"). 866×10^12 = 10^18/1155 (script). The paper prints a count of atoms in a cube of side 1/4000 mm (64 million; p. 405) and the diameter, not N.
+3. **The abstract uses a path of 170 Millionstel mm and the paper 140**; the abstract's diameter is 1.17 and the paper's 0.969 Millionstel mm; the abstract names the diameter l and the paper s.
+4. **Boltzmann, second speech, 5 Nov. [1899] (not 29 Oct. 1895; corrected by task `lives`):** proposes "Loschmidtsche Zahl" (p. 243) and gives "rund gleich 100 Trillionen" = 10^20 per cm³ of nitrogen; this is 115 times the 866 Billionen of 1865 and 3.7 times the modern value.
+5. Printed numbers that do not recompute (script): closest packing "1 : 1.17" against π/√18 → 1 : 1.35; air density 1.224 against 1.2167; N in N2O 65.45 % against 63.64 %; percentages sum 99.60; the 400 atoms in a row against 250×2^(1/3) = 314.98.
+6. 1870: T0 in the T/T0 column is 253, not the printed 252.0; the 8 preliminary rows come out 0.24 % high with t = 0.5 h; part II is dated 12 May 1870 on its head and listed under 21 July 1870 in the contents (70 days).
+7. The step 5 rows read "NO" for N2O ("Stickoxydul") and omit the Nobert counts.
+8. Maxwell, *Theory of Heat* 1872: "never been directly measured — the mass of a single molecule, and the number of molecules in unit of volume" (OCR only: to check on the image).
+
+## Loschmidt report: 1a. Inventory extension (label | source and page | kind | content | gap | IMG or OCR)
+
+- L-1 | Sitzungsber. 52 p. 397 | model of the time | 1 = (4/3) N π l s² (Maxwell, modified by Clausius) | the derivation is not printed; held by chapter 22 | IMG
+- L-2 | p. 398 | definition | ε = N π s³/6; s = 8 ε l | none | IMG
+- L-3 | pp. 398-399 | model of the time | liquid = spheres in close contact with gaps; "gedrängteste Lagerung" 1 : 1.17 to 1.91 | closest packing flagged | IMG
+- L-4 | pp. 400-403 | measured finding of others | ε of water 0.00081, N2O 0.00154, NO2 0.00143, NH3 0.00102, CO2 0.00204; air 1/1155 from d = 1.224 | air density and N2O percentage flagged | IMG
+- L-5 | pp. 401-402, 408-413 | table | 115 rows of specific volumes (Kopp, Loschmidt) | rows read for H2O, N2O, NO2, NH3, HCN | IMG
+- L-6 | p. 404 | derivation | s = 8 × 0.000866 × 0.000140 mm = 0.000000969 mm | the mean 140 is Meyer's or Loschmidt's: not said | IMG
+- L-7 | p. 405 | count | 64 million atoms in a cube of side 1/4000 mm | the 400 not reproduced | IMG
+- L-8 | Anzeiger p. 163 | number per volume | 866 Billionen per mm³ | method not printed | IMG
+- L-9 | Sitzungsber. 61 pp. 367-380, 62 pp. 468-478 | measured finding | k of ten gas pairs in m²/h; formula p. 378 | none of the path or N | IMG
+- L-10 | Boltzmann p. 243 | recollection | name and number 100 Trillionen per cm³ | no derivation | IMG
+
+## Loschmidt report: 3. Symbol table (task-level; each source part gives the pages)
+
+| symbol | meaning in the print | unit | first page | note |
+|---|---|---|---|---|
+| N | number of molecules in the volume unit | per unit volume | 397 | never given a number in the paper |
+| l | mean path between two collisions | mm | 397 | in the abstract p. 163 the letter l is the DIAMETER |
+| s | diameter of a molecule | mm | 397 | abstract: "l = 1·17 Millionstel-Millimeter" |
+| ε | "Condensationscoëfficient" = N π s³/6 | none | 398 | the brief defined it otherwise |
+| k | "Diffusionsconstante" | m²/hour | 1870 p. 367ff | 1870 part I p. 378 |
+| H | length of the tube | 0.975 m | 1870 p. 370 | agent's check: constants of p. 378 follow from it |
+| S, D | sum and difference of the percentages of the gas in the two halves | per cent | 1870 p. 370 | |
+| T0 | reference temperature | K | 1870 p. 379 | printed 252.0, used 253 |
+
+## Loschmidt report: 6. Chain of each main result
+
+**R1 and R2 (the diameter).** Steps with pages: (1) the relation 1 = (4/3) N π l s² (p. 397: taken from Maxwell and Clausius; follows, given them); (2) the volume of a sphere π s³/6 (p. 398) gives ε = N π s³/6 and s = 8 ε l (follows: the script re-derives it); (3) liquid ≈ gas coefficient: "es ist aller Grund vorhanden anzunehmen" the molecules touch in the liquid (Anzeiger p. 162; paper pp. 398-399): an assumption with a stated range (1.17 to 1.91 times the ideal); gap: the factor of packing; (4) for air, which cannot be condensed, ε from calculated liquid volumes by Kopp's rule with Loschmidt's atomic volumes (pp. 401-403): follows only with the atomic volumes as Loschmidt fixes them (O = 11, H = 3.5, N = 13, C = 14); gap: the 1.224 is flagged; (5) the path 140 Millionstel mm (p. 404: Meyer's mean); (6) s = 0.000000969 mm. **The chain is not complete at the level asked: steps (3) and (4) are assumptions and choices, with the stated limit "nicht um das zehnfache" (p. 404).** The step from s to N is not in the paper; it is in the abstract (866 Billionen) without a stated method; the layer 2 proof is to fill it (cube cell: 10^18/1155; sphere cell 6/π times more; the relation with l and s: 1.0×10^15 to 1.8×10^15 per mm³).
+**R4 (diffusion).** Readings → k: the formula of p. 378 follows from the series of footnote p. 370 with the constants of H = 0.975 m (script); 24 table rows recompute to 5×10^-3; reduction from readings to k can be redone from what is printed, except the exact time of the eight preliminary rows (GAP: 30 min 4 s needed, 0.5 h printed).
+
+## Loschmidt report: 7. Inputs from other persons
+
+See the table in source 3 (part 3): Maxwell and Clausius (the relation), O. E. Meyer (the revision of Maxwell's path), Kopp (the volumes), Faraday (gold leaf), Nobert and Harting (the lines), Graham 1863 (earlier experiments, 1870), Maxwell (k ∝ T² and Phil. Mag. 1866), Bunsen and Mulder (analysis methods, 1870), Wretschko and Vavrovsky (thanks, 1870).
+
+## Loschmidt report: Source 1. Loschmidt, "Zur Grösse der Luftmolecüle" (part 1a: finding the print; pp. 395-399 read on image)
+
+**FOUND (S6b, 2026-12-19): the Vienna print is on the Bayerische Staatsbibliothek (MDZ) scan `bsb10535933`**: "Sitzungsberichte der Mathematisch-Naturwissenschaftlichen Classe der Kaiserlichen Akademie der Wissenschaften. II. Abtheilung ... 52. 1865, Abt. 2" (Wien: Tempsky [in Komm.]; BSB call number Acad. 127 fb,Math.nat.Kl.-52,2; URN urn:nbn:de:bvb:12-bsb10535933-7). IIIF manifest `https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10535933/manifest` (732 canvases); rights statement `https://rightsstatements.org/vocab/NoC-NC/1.0/` (no known copyright, non-commercial use: a Google-partnership scan; hard rule 1: usage note is a request, not a licence; image allowed only with this flag; no non-Google scan found yet). Images `https://api.digitale-sammlungen.de/iiif/image/v2/bsb10535933_NNNNN/full/full/0/default.jpg` (1698x2659).
+**Leaf rule:** canvas number NNNNN = printed page + 36 (tested: p. 395 = canvas 00431, label "395 (0431)"; p. 413 = 00449). Pages read: 395 to 399 (IMG).
+Also found: Boltzmann/Posch listing "SB 52 Abt. II (1866) S. 395-413 [12. 10. 1865]" (Phaidra univie `o:533785`, SEC); the Register zu den Bänden 1 bis 115 (`bub_gb_XIQAAAAAYAAJ`) lists "Loschmidt, Joseph: Zur Grösse der Luftmolecüle. LII. II. Abth. 395 bis 413" (OCR). Archive.org items `sitzungsberichte51kais`..`62kais` hold Abt. I only (checked title pages: "I. Abtheilung").
+
+**Head (IMG p. 395):** running head "Loschmidt. Zur Grösse der Luftmolecüle." Title "Zur Grösse der Luftmolecüle." "Von J. Loschmidt." No "Vorgelegt" line on p. 395 (the session date 12 Oct. 1865 is from the session list of vol. 52 Abt. I OCR: see S6a; the Abt. II print: to check at the session page and title page, canvas 5-12 read below). Footnote signs: 1) "Philosoph. Magazine XIX, p. 28." (Maxwell), 2) "Ebendaselbst p. 434." (Clausius) on p. 397.
+
+**p. 395 (IMG), opening, letter by letter (long s as s):** "Von jeher war man darüber einig, dass in den Gasen die Molecüle durch Distanzen von einander getrennt seien, gegen deren Grösse man den Durchmesser derselben in den meisten Fällen als verschwindend klein annehmen dürfe." Two views of motion: the older (molecules held at equidistant places by attraction and repulsion, oscillating), the newer "von Herapath und Krönig aufgestellt, durch die Arbeiten von Clausius, Maxwell, Rankine u. s. w. ausgebildet" (p. 395).
+**p. 396 (IMG):** collisions "ganz nach den Gesetzen des Stosses vollkommen elastischer Kugeln"; the theory allows "die Bestimmung der mittleren Geschwindigkeit der Molecüle für verschiedene Gase bei verschiedenen Temperaturen, die des Verhältnisses der gesammten lebendigen Kraft eines Gases zu der jener Geschwindigkeit entsprechenden — beide durch Clausius, ferner die der mittleren Weglänge der Luftmolecüle durch Maxwell und O. E. Meyer." Aim: "Es ist der Zweck der vorliegenden Arbeit auf dem Boden dieser Theorie für eine andere Constante eine vorläufige Annäherung zu gewinnen — nämlich für die Grösse des Durchmessers der Luftmolecüle. Dieser Grösse wird zwar von jeher eine ausserordentliche Kleinheit zuerkannt, die Frage aber ob man dabei auf Millionstel oder Billionstel des Millimeters, oder noch viel weiter hinabzusteigen habe, war bisher unerörtert geblieben." No claim of "first" in these words; he says the question "war bisher unerörtert geblieben" (not discussed before).
+**p. 397 (IMG):** "Wir benützen dazu eine Gleichung, welche von Maxwell aufgestellt wurde 1) und von Clausius eine kleine Modification erfahren hat 2). Mit letzterer heisst sie:  1 = (4/3) N π l s²." "In ihr bedeutet N die Anzahl der in der Volumeneinheit enthaltenen Luftmolecüle, l die mittlere Länge des Weges, welchen ein solches Molecül zwischen zwei auf einander folgenden Zusammenstössen durchläuft, und s den Durchmesser desselben." Rewritten: 1/N = 5⅓ · πls²/4. "molecuLares Gasvolumen" = 1/N; "molecuLares Wegvolumen" = πls²/4 (cylinder of central cross-section and height l). 
+**p. 398 (IMG):** "Das moleculare Gasvolumen ist 5⅓mal grösser als das moleculare Wegvolumen. Überdies ist auch das letztere für alle Gase gleich gross." "Da πs³/6 das Volumen eines Molecüles vorstellt, und 1 das Volumen, welches von N solchen Molecülen in Gasform occupirt wird, so ist N πs³/6 derjenige Theil der Raumeinheit, welchen die N Molecüle ruhend gedacht mit ihrer Masse wirklich ausfüllen. Wir bezeichnen das Verhältniss von Nπs³/6 zur Einheit mit ε und nennen zugleich ε den Condensationscoëfficienten des Gases. Dadurch geht die Gleichung über in:  s = 8εl  und heisst: „Der Durchmesser der Molecüle eines Gases ist gleich der achtfachen mittlern Weglänge, multiplicirt mit dem Condensationscoëfficienten“."
+**FINDING (corrects the brief):** ε here is DEFINED as N·πs³/6, the fraction of the unit volume of gas that the molecules themselves fill (the "ideal" coefficient). It is not defined as the ratio liquid volume/gas volume; Loschmidt uses the observed liquid volume as a stand-in and then argues the liquid is at most 1.17 to 1.91 times larger (p. 398 to 399). The factor 8 comes from Clausius's 4/3 (1 = (4/3)Nπls²) and the sphere volume πs³/6: ε = (πs³/6)/((4/3)πls²) = s/(8l). It is NOT a packing factor. Maxwell's 6√2 is the same algebra with Maxwell's own relation l = 1/(√2 π N s²): ε = s/(6√2 l). So 8 against 6√2 = 8.485 is the difference between Clausius's (4/3) and Maxwell's √2 (chapter 22.4 and the letter of Clausius of 25 Apr. 1860), not a difference of packing. (Exact: 4/3 vs 1/√2 ratio = 4√2/3 = 1.8856; 6√2/8 = 3√2/4 = 1.0607.)
+**p. 398 to 399 (IMG), the liquid:** in liquids molecules "in fortwährender Rotation begriffen" and "durchdrängen" each other slowly; in solids held at places; "Aber selbst unter der vereinfachenden Voraussetzung einer sphärischen Gestalt der Molecüle muss der Raum, welchen eine bestimmte Anzahl derselben als Flüssigkeit einnimmt, gegenüber jenem, den sie in der Gasform beanspruchten, merklich grösser sein als der ideale Condensationscoëfficient angibt; denn die Molecüle der Flüssigkeit lassen nothwendig kleine Räume zwischen sich unausgefüllt" (p. 398). p. 399: "Unsere sphärischen Molecüle nehmen in gedrängtester Lagerung einen nur wenig grössern Raum ein, als der Condensationscoëfficient anzeigt — wie 1 : 1·17 — während bei der lockersten Schichtung die Differenz sehr bedeutend wird — wie 1 : 1·91." (FLAG to test: the closest packing of equal spheres fills π/√18 = 0.7405, ratio 1 : 1.350, not 1 : 1.17; the loosest cubic packing fills π/6 = 0.5236, ratio 1 : 1.9099 = 1.91 OK.) Then: the interval might explain expansion by heat; "Hier aber, wo es sich blos um die Frage handelt, in welche Grössenclasse der Durchmesser eines Molecüles gehöre, ist das factisch beobachtete Condensationsverhältniss vollkommen ausreichend." Argument that the diameter in the gas is not smaller than in the liquid (low compressibility) and not much larger (the interval between onset of repulsion and the point where repulsion exceeds all usual forces is vanishingly small).
+
+**p. 400 (IMG):** "Wenn man die Temperatur 0 zu Grunde legt, geben die Beobachtungen folgende Condensationscoëfficienten: Für Wasser 0·00081, für Stickoxydul 0·00154, für Untersalpetersäure 0·00143, für Ammoniak 0·00102 und für Kohlensäure 0·00204." **FLAG against step 5/translation: the print's "Stickoxydul" is N2O (see p. 403: "Stickoxydul . . . . . N2O"), not NO (nitric oxide); "Untersalpetersäure" is NO2 (p. 403 "NO2").** Then: "Für die Luft, welche nicht condensirbar ist, kann leider das Condensationsverhältniss nicht direct gefunden werden, und sie ist gerade der einzige Körper, für welchen die mittlere Weglänge mit einiger Sicherheit bekannt ist. Glücklicher Weise hat H. Kopp 1) den Weg gezeigt, welcher uns von der chemischen Formel einer Substanz zur Kenntniss ihrer Dichte im flüssigen Zustande führt." Footnote 1 (Kopp): "Ann. der Chemie und Pharm. XCII. 1; XCIV. 257; XCV. 307; XCVI. 2, 330; CXXVIII. 139." (Kopp's papers, volume and page, IMG). Method: each atom fills an "unveränderlichen sphärischen Raum"; the empty gaps spoil the constancy; he derives "Volumzahlen" (atomic volumes) from observed densities of chosen compounds.
+**p. 401 (IMG):** "In der beigefügten Tabelle sind die specifischen Volumina ziemlich aller jener Flüssigkeiten zusammengestellt, für welche Beobachtungen vorliegen, und welche blos Sauerstoff, Wasserstoff, Stickstoff, Kohlenstoff, Schwefel, Chlor, Brom und Jod enthalten. Mit wenigen Ausnahmen sind sie sämmtlich den Arbeiten von H. Kopp entnommen." Columns 1 to 7: name, chemical formula, specific volume at 0, the same at the boiling point (both from observation), 5th = specific volumes at the boiling point calculated by Kopp's assumptions, 6th = by Loschmidt's assumptions (O = 11, H = 3·5, N = 13, C = 14, S = 26, Cl = 22·8, Br = 32·1, I = 43), 7th later. Kopp's own: C = 11, H = 5·5, O in radical = 12·2, O outside = 7·8, S in radical 28·6, S outside 22·6, N in volatile bases 2·3, N in "Untersalpetersäure" 8·6, N in cyanogen compounds 17; Cl 22·8, Br 27·8, I 37·5 (letters read from the image; the print uses a theta-like sign for O and a Gothic-like sign for C).
+**p. 402 (IMG):** discussion of Kopp's N values (2·3 to 17 "nicht zu vereinbaren" with the invariance of the atomic volume); column 7 calculated with C = 14 throughout, O = 11, O next to an O in the radical = 10, N in oxide compounds = 12, N in cyanogen compounds = 14; phenyl: in column 6 C6H6 = 72 instead of 84.
+**p. 403 (IMG):** "Nach diesen Principien berechnet sich die Dichte des condensirten Sauerstoffes zu 1·4545, die des condensirten Stickstoffes zu 1·16, und die der Luft als eines Gemenges von vier Theilen Stickstoff und einem Theil Sauerstoff zu 1·224." Comparison table: Untersalpetersäure NO2 "N 30·45% O 69·15% d = 1·50"; Stickoxydul N2O "65·45% 34·15% d = 1·30"; Atmosphär. Luft "77% 23% d = 1·224" ("also eine mit steigendem Stickstoffgehalt regelmässig abnehmende Dichte") (the percentages read from the image as printed; they sum to 99·60: to test against the true values 30·43/69·57 and 63·65/36·35 in the script: FLAG). "Da wir oben gefunden, dass sich der ideale Condensationscoëfficient zu dem erfahrungsmässig bei der Temperatur der grössten Dichte bestimmten verhält wie 1 : 1·17, so hätten wir statt 1·224, 1·43 zu nehmen. Aber die Zahl 1·224 würde sich auf den Siedepunkt der Luft beziehen, und wenn wir die Differenzen zwischen den Dichten einer Flüssigkeit für verschiedene Temperaturen erwägen, werden wir den Werth 1·5 für die ideale Luftdichte eher zu klein als zu gross ansehen müssen. Da die Luft in Gasform 770mal leichter ist als das Wasser, so haben wir schliesslich für den Werth des Condensationscoëfficienten der Luft  1/(770×1·5) = 1/1155 = 0·000866." (1.224 × 1.17 = 1.432 = "1·43" OK; the density of 1.5 is the paper's own estimate from the nitrogen oxides' trend, not a number of Kopp.) "Maxwell 1) hat zuerst mit Hilfe des von Stokes bestimmten Coëfficienten der innern Reibung der Luft für diese die mittlere Weglänge berechnet, und dabei 0·000062 Millimeter gefunden." (footnote 1: "In der oben cit. Abhandlung.") **Priority sentence: Loschmidt credits Maxwell with being first ("zuerst") to compute the mean path of air from Stokes's friction.**
+**p. 404 (IMG):** "In der neuesten Zeit hat O. E. Meyer 1) eine Revision der Maxwell'schen Arbeit vorgenommen, und ist in Folge verschiedener Correctionen zu einem erheblich grössern Werth gekommen. Derselbe hat ausserdem hieher gehörige Versuche von Bessel, die mit ausserordentlicher Schärfe durchgeführt sind, herbeigezogen, so wie eine Reihe eigener Beobachtungen unter allen erdenklichen Vorsichtsmassregeln ausgeführt. Alle diese Arbeiten gaben nahe übereinstimmende Zahlen, als deren Mittel sich 140 Millionstel des Millimeters herausstellte." Footnote 1: "Ann. der Phys. und Ch. v. Pogg. CXXV, 2." "Auf diesen Grundlagen haben wir endlich:  s = 8×0·000866×0·000140 = 0·000000969mm  oder in runder Zahl: 1 Millionstel des Millimeters für den Durchmesser eines Luftmoleküles." "Dieser Werth ist freilich nur als ungefähre Annäherung zu nehmen, er ist aber sicher nicht um das zehnfache zu gross oder zu klein, und wenn nicht in den Prämissen principielle Fehler enthalten sind, wird bei allen Correcturen, welche die mittlere Weglänge und der Condensationscoëfficient der Luft noch erfahren mögen, der Satz stehen bleiben: Für das Gebiet der Atome und Molecüle ist das passende Längenmass das Millionstel des Millimeters." "Dies ist ungefähr der siebenhundertste Theil der Wellenlänge des rothen Lichts ... Der Inhalt eines Kubikmillimeters solcher Molecüle würde hinreichen, einem Quadratmeter mit einer continuirlich zusammenhängenden Schichte von Materie zu überziehen." (R3: the print states a picture and no number per volume. Arithmetic: 1 mm^3 / (1 m^2 = 10^6 mm^2) = 10^-6 mm = the diameter: consistent with s = 1 millionth of a mm.) Faraday's gold leaf: footnote 2: "Phil. Trans. 1857, Part I. 145 u. Phil. Mag. [4] XIV. 401 u. 512."
+
+**p. 405 (IMG):** gold leaf of Faraday "nur mehr eine Dicke von 3-5 Molecülen"; "Nebenbei stellt sich für die Atomgewichte der Chemiker das Trillionstel des Milligrammes als passende Gewichtseinheit heraus." (a unit of weight for atomic weights; no value for the mass of a molecule printed). "So imposante Zifferreihen aber auch aus unserm Resultate hervorgehen, namentlich wo drei Dimensionen ins Spiel kommen, so ist doch nicht zu läugnen, dass sie entschieden zurückbleiben hinter den Erwartungen welche die Redensarten der Mikroskopiker von dem bodenlosen Abgrund des „unendlich Kleinen“ erregt haben. Ja es drängt sich die Befürchtung auf, dass die ganze Theorie, wenigstens in ihrer jetzigen Gestalt, an dieser Klippe scheitern könnte, wenn jene Unendlichkeit des Kleinen sich nicht beschränken lassen sollte." Nobert: "Nobert 1) zieht 4000 Linien auf der Breite eines Millimeters; ... Dieser Abstand ist 250mal grösser als der Durchmesser der Luftmolecüle. Da man aber Grund hat die Molecüle der einfachen Gase als Doppelatome zu betrachten, so wird die Zahl 400 nahebei die Anzahl von Atomen Sauerstoff oder Stickstoff darstellen, welche an einander gereiht, den Abstand zweier solcher Nobert'schen Linien ausfüllen. Ein Würfel von der Seitenlänge dieses Abstandes enthält demnach 64 Millionen, oder bei gedrängterer Schichtung beiläufig 100 Millionen solcher Atome." Footnote 1: "Specialkat. der Ausstellung des Zollvereins in der Londoner Ausstellung 1862, p. 83, und Harting: Das Mikroskop. Übersetzt von Theile, p. 881." Organic molecules "durchschnittlich mehr als je 50 Atome C, N, H und O": "Dies bringt den Inhalt unseres Würfels auf 2 Millionen Moleküle organischer Substanz herab." Organisms: half the weight is liquid, so about 1 million molecules remain (p. 406).
+**FINDING (corrects the translation's reading, R3):** the Vienna print DOES print numbers of atoms in a stated volume: a cube whose side is the distance of two Nobert lines (1/4000 mm = 0.00025 mm) holds "64 Millionen" atoms (400^3 = 64,000,000 exactly), "bei gedrängterer Schichtung beiläufig 100 Millionen" (p. 405). This is a count in a cube of solid/dense matter (not of a gas): converted, 64×10^6 per (2.5×10^-4 mm)^3 = 4.096×10^18 per mm^3 (= 4.096×10^21 per cm^3), 100×10^6 gives 6.4×10^18 per mm^3. It is not a number of gas molecules per cm^3, and it is not stated as a "number per volume". But it is a number of particles in a stated cube, printed on p. 405, 1865. The same arithmetic: 250 molecules per Nobert spacing from 0.00025/1e-6 mm; "400" atoms is the print's figure, from 250 molecules (diatomic, atom diameter smaller: the print does not show the step: GAP; exact 250×2^(1/3) = 314.98, not 400; FLAG).
+**p. 406 (IMG):** discussion that a million building blocks suffice for a simple cell membrane and not for an organism; "eine definitive Schranke gezogen"; the objection if gas molecules were larger aggregates (Avogadro's law would then require the same large number of chemical molecules in every gas molecule: "eine solche Annahme verstösst zu sehr gegen alle Wahrscheinlichkeit"); speculation on "Ätherhüllen" and life processes (p. 406 to 407).
+**p. 407 (IMG):** the text ends: "Über die Nothwendigkeit und den Werth einer solchen Erweiterung der Atomistik mögen die Thatsachen der Zukunft entscheiden." (no signature, no date). The verso of p. 407 shows through the table (print bleed-through).
+**pp. 408 to 413 (IMG, table, printed sideways; read after rotation):** "Specifisches Volum". Columns: name | formula | beobachtet: beim 0 Punkt; beim Siedepunkt | berechnet: Kopp; Loschmidt (two Loschmidt columns on some rows: col. 6 and col. 7). 19 rows on p. 408 (water to Ameisensaures Äthyl), about 24 rows on p. 409, 22 rows on p. 410, 24 rows on p. 411, 20 rows on p. 412, 6 rows on p. 413: about 115 rows. Rows read that bear on ε (IMG): **Wasser H2O: 0-point 18; Siedepunkt 18·8; Kopp 18·8; Loschmidt 18 | 18·6 (p. 408).** **Stickoxydul N2O: 0 Punkt 45·6 bei −6°; Siedepunkt 36·1; Kopp (blank); Loschmidt 37 | 35 (p. 411).** **Untersalpetersäure NO2: Siedepunkt 31·7–32·4 (15° unterm Siedep.); Kopp 33; Loschmidt 35 | 34 (p. 411).** **Ammoniak H3N: 0 Punkt 22·4 bei 10°; Kopp 18·8 bei 36°; Loschmidt 23·5 (p. 412).** Cyanwasserstoff CHN: 38·5; 33·5; 30·5 | 31·8 (p. 412). **No row for Kohlensäure (CO2) in pp. 408 to 413 of the print** (p. 403 names "Kohlensäure und dem Cyanwasserstoffe" among the larger deviations): the value 0·00204 has no table row (GAP). Not transcribed in full (about 115 rows of organic liquids; they bear on Kopp's atomic volumes, not on the chapter's numbers): the page images are saved in the scratch folder; every row used is above. FLAG for the script: ε × (gas volume) against these rows: water 0·00081 × 22,222 = 18·0; N2O 0·00154 × 22,222 = 34·2 (not a table value: the table has 45·6 at −6° and 36·1 at the boiling point); NO2 0·00143 × 22,222 = 31·8 (the table 31·7–32·4 at 15° under the boiling point); NH3 0·00102 × 22,222 = 22·7 (the table 22·4 at 10°). The gas volume 22,222 cm^3 is a back-calculation from water, not a printed number: the paper does not print the molar gas volume (GAP).
+**End of the paper:** the print has no summary after the table; the numbers are on pp. 400, 403, 404, 405.
+
+## Loschmidt report: SOURCE 2 — Loschmidt, "Experimental-Untersuchungen über die Diffusion von Gasen ohne poröse Scheidewände", Sitzungsber. Wien 61 (II) 367-380 (part I) and 62 (II) 468-478 (part II), 1870
+
+**Access (REC/IMG).** Part I: archive.org `sbaww_61_2_0367-0380` (Biologiezentrum/Akademie scan, text with a grey banner "©Akademie d. Wissenschaften Wien; download unter www.biologiezentrum.at"; leaf n = printed page 367 + n; all 14 pages 367-380 read on page images, IMG). Part II: BSB/MDZ `bsb10535955` ("Sitzungsberichte … II. Abtheilung … 62. 1870, Abt. 2", 1078 canvases; canvas = printed page + 26; Google scan, rights NoC-NC like the 1865 volume). Part II pages read on images: 468, 469, 473, 475, 476, 477, 478 (IMG); pp. 470 to 472, 474 not opened (NO; they hold apparatus text and tables of the same layout). The volume contents (canvas 12, p. VI of the front matter, IMG) list: "XX. Sitzung vom 21. Juli 1870 … Toldt … 445; Loschmidt, Experimental-Untersuchungen über die Diffusion von Gasen ohne poröse Scheidewände. II. [Preis: 15 kr. = 3 Ngr.] … 468". Part I title page (p. 367, IMG): "Von J. Loschmidt. (Vorgelegt in der Sitzung am 10. März 1870.)" (Thursday, checked in `dates.py`). Part II title (p. 468, IMG): "(Vorgelegt in der Sitzung am 12. Mai 1870.)" (Thursday). **FLAG:** the contents place part II under the session of 21 July 1870 while its own heading says 12 May 1870; the two dates are both printed, the gap is unexplained (the volume's own heading of that session list was not opened: GAP).
+Loschmidt's own 14-line summary in the Anzeiger 7 (1870) p. 60 (cited by the Brno Loschmidt site publications list, not opened): NO.
+
+**What part I says (IMG, pp. 367-380).**
+- p. 367: two routes to the mean free path "der Gasmolecüle": "über die innere Reibung der Gase und über Gasdiffusion". "Den ersteren Weg haben Maxwell und O. E. Meyer eingeschlagen. Die dabei erhaltenen Resultate stimmen wohl insoweit mit einander überein, daß sie einen Anhaltspunkt für die ungefähre Schätzung jener so wichtigen Constante liefern, für die schärfere Auswerthung derselben dagegen ist einerseits die Divergenz der einzelnen Versuche doch zu groß, und andererseits die Methode selbst mit so großen Schwierigkeiten behaftet, daß es gerathen schien auch den zweiten Weg zu versuchen." The method gives the diffusion constant k of du/dt = k d²u/dx²; "Aus dieser … Diffusionsconstante läßt sich dann die mittlere Weglänge ableiten." Only earlier experiments: Graham 1863, Phil. Mag. XXVI, 433 (a glass cylinder 0.57 m high, lower tenth CO2, 16 °C).
+- pp. 368-369: Graham's numbers (0.513 m, 5 min 0.4 and 0.32 %, 7 min 1.02 and 0.90 %, table up to 80 min 8.75 %); "daß eine besondere Genauigkeit weder angestrebt ward noch auch auf diesem Wege zu erzielen ist". Loschmidt's apparatus: vertical glass tube 975 mm long, 26 mm diameter, closed by plate glass with two Geissler stopcocks at each end, cut in the middle, a steel-sheet slide with a circular opening; position I closes the halves gas-tight, position II opens them; both halves filled over mercury with dried gases; 10 to 15 minutes at rest; slide opened; after half an hour to one hour closed again; contents analysed.
+- pp. 370-372: sources of error and the checks: slide motion (experiment 2: closed and opened again after 5 min; experiment 5: opened and closed 7 times, "im Mittel acht Secunden" per move: no noticeable difference); shocks ("das schlecht situirte provisorische Locale des k. physikalischen Institutes durch den fortwährenden Wagenverkehr" (p. 370); knocking and shaking gave no appreciable change, "Wider alle Erwartung", p. 371); moisture (6 to 8 mg water, ten times the usual, no significant change in k, experiments 6, 7, 8); temperature (the felt-lined wooden sleeve removed, tube handled: k rose to its highest value "ohne jedoch den nächst niedrigeren aus derselben Zeit, Mitte Juli, in nennenswerther Weise zu überschreiten"); a wooden box of about 18 litres filled with snow (0 °C) or with a salt-snow mixture of 1 part salt to 3 parts snow (-21 °C), which held -21 °C for 4 hours in a room at +8 °C by two thermometers; 25 minutes for a tube of the same diameter to reach -21 °C; 45 minutes from filling to closing.
+- p. 370 footnote 1 (IMG): the integral of the diffusion equation used: Diff./Summe = (8/π²){e^(-π²kt/H²) + (1/9)e^(-9π²kt/H²) + (1/25)e^(-25π²kt/H²) + …}, H = length of the tube, t in hours.
+- p. 373 (IMG): preliminary experiments with CO2 (from chalk and sulphuric acid after Bunsen; absorbed to within a half per mille by caustic potash) and air (dried, CO2 removed); CO2 determined by absorption in soda-lime "nach der von Mulder angewendeten Methode"; the balance to one fifth of a milligram. Table of 8 experiments, T 23.4 to 25.8 °C, k from 0.05893 to 0.06087 (columns Temperatur, Barometer, Differenz/Summe, k). **"Bei diesen Vorversuchen hatte ich mich der thätigen Unterstützung des Hern Dr. L. Boltzmann zu erfreuen, wofür ich demselben meinen wärmsten Dank ausspreche."** (R-tie: Loschmidt thanks Boltzmann in print, 10 March 1870; D.)
+- pp. 374-376 (IMG): the tables: I Kohlensäure-Luft (7 experiments), II Kohlensäure-Wasserstoff (3), III Wasserstoff-Sauerstoff (6, by explosion in a eudiometer). For each: volumes reduced to 0 °C and 1 m of mercury, the percentages q of the gas analysed in the upper (O) and lower (U) tube, q1+q2, and k. T from 17.8 °C to -21 °C. Experiment times 1 h, 1/2 h, 3/4 h.
+- p. 377 (IMG): explanation of the tables; the two tubes had volumes in the ratio 1 : 0.9939 and q is corrected; for part I the CO2 by Bunsen's potash balls; "Bei den Versuchen 4, 5 und 6 war das größere Rohr oben"; footnote: a small excess in CO2 determinations from moisture "welcher jedoch auf das Endresultat ohne erheblichen Einfluß sein dürfte".
+- p. 378 (IMG): the working formula: k = {0.2217814 [Log Summe − Log Diff.] − 0.02022862 + 0.05743 (Diff./Summe)^8} / (Zeit in Stunden). "Man kann nun versuchen aus den vorliegenden Werthen von k die Art der Abhängigkeit dieser Constanten von der Moleculargröße und der Temperatur der betreffenden Gase zu ermitteln. Was das erstere Verhältniß betrifft, so war im Vorhinein die Proportionalität von k mit der Quadratwurzel der reciproken Dichte wahrscheinlich." Quotients of k at 0 °C against √(ρ1/ρ2): CO2-H2 / CO2-air = 0.200/0.0505 = 3.96 (against 3.8 for H2/air); air-H2 / air-CO2 = 0.255/0.0505 = 5.05 (4.7 for H2/CO2); air-H2 / CO2-H2 = 0.255/0.200 = 1.27 (1.23 for air/CO2). (The ratios k_H2-air are taken as equal to k_H2-O2 "als vorläufige Näherung".)
+- p. 379 (IMG): "Die Übereinstimmung zwischen den Quotienten ist allerdings genügend um zu weiteren Versuchen in dieser Richtung anzutreiben, immerhin aber dürfte eine stricte Geltung dieses Gesetzes nicht zu erwarten sein, da dies die Unabhängigkeit des k von der Structur der Molecule involviren würde." Temperature: a table of k, T, k/k0, T/T0 and (T/T0)² for CO2-air (T 290.8 to 252.0), CO2-H2 (286.2 and 273.0), H2-O2 (286.0 to 252.0). "Ein Blick auf die Tabelle genügt, um die auffallende Übereinstimmung der Zahlen in der ersten und dritten Columne zu constatiren. **Dieses Gesetz theoretisch ganz unerwartet, hat bereits Maxwell bei seinen Versuchen über die innere Reibung der Gase gefunden, also auf einem Wege, der von dem hier eingeschlagenen durchaus verschieden ist.**" (credit to Maxwell for the T-dependence; D.)
+- p. 380 (IMG): "Ich habe die Absicht, die vorliegenden Untersuchungen sowohl hinsichtlich der Temperaturgrenzen als auch in Bezug auf die verschiedenen Gascombinationen weiter auszudehnen, und schließlich noch den Einfluß des Druckes auf die Diffusionsconstante zu untersuchen. Die Versuche wurden ausgeführt mit den Mitteln des kais. physikalischen Institutes."
+
+**What part II says (IMG, pp. 468-478).** p. 468: the same apparatus; the two tubes are now of equal volume (a small change made on one), so the correction of part I falls away. pp. 469 and 475-477: tables for CO2-O2, CO2-CO ("Kohlenoxyd"), CO2-marsh gas ("Sumpfgas"), CO2-N2O ("Stickoxydul"), SO2-H2, CO-O2, CO-H2 and four experiments at reduced pressure (p. 473: pressure reduced through a Wulff bottle with a mercury seal of 1 cm; gas pressure by a manometer tube in mm). p. 475: "Dieser Zusammenhang wurde bereits auf theoretischem Wege nachgewiesen von Maxwell: Phil. Mag. XXXII. 1866." the dependence of k on the gas pressure ("zwischen ihr und dem reciproken Werthe des Gasdruckes … eine genaue Proportionalität") and on temperature: k = k0 T²/p with T the absolute temperature, p the pressure; "In Betreff der Werthe von k0 bei verschiedenen Gascombinationen wurde in der ersten Abhandlung die Proportionalität mit den reciproken Werthen der Quadratwurzeln der Moleculargewichte als wahrscheinlich aufgestellt." p. 477 (table at the foot of the page): the ten gas pairs (k0 means: 0.05123, 0.2001, 0.2598, 0.05074, 0.05060, 0.05708, 0.03539, 0.1728, 0.06488, 0.2312) and k′ = k0/√(m1 m2) printed: 1.825, 1.877, 2.079, 1.904, 1.776, 1.514, 1.557, 1.955, 1.942, 1.730; "Daß eine vollkommene Übereinstimmung gar nicht zu erwarten sei, ward schon in der ersten Abhandlung bemerkt, da ja in k′ noch der gesammte Einfluß des Volumens und der Form der Gasmoleküle, so wie derjenige der Natur ihrer constituirenden Bestandtheile stecken müsse." p. 476 (text above the tables): "Die wenigen dort mitgetheilten Fälle schienen für eine allerdings nur näherungsweise Giltigkeit dieser Annahme zu sprechen. Aus dem hier vorliegenden reicheren Materiale ergibt sich die Bestätigung dieser angenäherten Proportionalität, insofern als die nach der Formel k′ = k0/√(m1 m2) berechneten Werthe von k′ einander ziemlich nahe kommen." pp. 477-478: gas-law form (3/2) p v = n m u²/2; with T = β m u²/2 the formula k = k′ T²/(p √(m1 m2)). **p. 478 (IMG): "so gelangt man zu der bemerkenswerthen Formel: k = e u1 u2 / N. Hierin bedeuten u1 und u2 die mittleren Geschwindigkeiten der Molecüle in beiden Gasen, N die Anzahl der Molecüle in der Volumseinheit und e einen constanten Factor."** (the closing paragraph thanks Wretschko and Vavrovsky, pupils of the physical institute, who did most of the calculations.) The paper ends here; there is **no number for the mean free path, none for the size of a molecule and none for N**; "e" is not evaluated.
+
+**Findings against the brief (task R4).**
+1. Neither part of 1870 prints a mean free path, a molecular diameter or a number of molecules per unit volume. The only statement about the use of k: part I p. 367 ("läßt sich dann die mittlere Weglänge ableiten"; D). The 1870 paper is a measurement of k and of its dependence on T, p and gas pair, with the formula k = e u1 u2/N on p. 478 of part II. Anything in the literature that gives Loschmidt's 1870 diffusion paper as the source of a number of molecules per cm³ is therefore not supported by these 14 + 11 pages (NOT FOUND in 1870).
+2. Credit lines in print: Graham 1863 (earlier experiments, "weder angestrebt … noch zu erzielen"); Maxwell and O. E. Meyer (route through friction, "Divergenz der einzelnen Versuche doch zu groß"); Maxwell's law k ∝ T² (p. 379: "bereits Maxwell … gefunden"); Maxwell 1866 Phil. Mag. XXXII for k ∝ T²/p (p. 475, part II); Bunsen's method, Mulder's soda-lime method; Boltzmann's help (p. 373).
+3. The k formula of p. 378 has constants that follow exactly from H = 0.975 m (see `loschmidt1870.py`: c1 = H² ln 10 / π² = 0.221781 against 0.2217814, c2 = (H²/π²) ln(8/π²) = -0.0202286 against -0.02022862): k is in m²/hour. The printed k = 0.0595 m²/h for CO2-air at 17.8 °C is 0.165 cm²/s (the script prints it): the same order as the modern value, but the book must say that this comparison is by this book and uses a modern figure from memory; no source for it is given here (GAP).
+4. Recomputed k for 24 table rows of part I and II (on the printed q values and the stated time) agree with the printed k to 5×10^-3 relative: all 24 ok (script). For the 8 preliminary experiments the printed k lies 0.24 % below the value for exactly half an hour: the time used is about 30 min 4 s; not printed (GAP).
+5. p. 379: the column "T/T0" is divided by 253.0 K (290.8/253 = 1.14941; 273/253 = 1.07905), not by the printed T0 = 252.0 K of the last row: an internal inconsistency of the print (FLAG; the script verifies both columns with 253). The exponents n in k/k0 = (T/T0)^n then run 1.53 to 2.34, not 2: Loschmidt's wording "auffallende Übereinstimmung" refers to columns 1 and 3 ("k/k0" and "(T/T0)²", 1.36439 against 1.32114 at the largest T difference, ratio 1.033; 1.12365 against 1.16435 at 273 K, ratio 0.965).
+6. Ties: Loschmidt thanks Boltzmann in print for help with the preliminary experiments (p. 373, 10 March 1870); in part II he thanks Wretschko and Vavrovsky ("Eleven des physikalischen Institutes"). The institute is the "k. physikalische Institut" in a "provisorische Locale" (p. 370).
+
+## Loschmidt report: SOURCE 1, addition A. The abstract of the same paper in the Anzeiger, session of 12 Oct. 1865 (a second print of 1865; IMG)
+
+**Found (S6b, 2026-12-19).** "Anzeiger der Kaiserlichen Akademie der Wissenschaften. Mathematisch-naturwissenschaftliche Classe. II. Jahrgang 1865. Nr. I-XXIX. Wien 1865. Druck von Carl Gerold's Sohn." archive.org item `anzeigerderkaise21865kais` (metadata field `possible-copyright-status`: NOT_IN_COPYRIGHT; no `licenseurl`; a library scan; leaf = printed page + 20, tested at p. 162 = leaf 182 and p. 164 = leaf 184; `page_numbers.json` gives p. 163 = leaf 183). The index of the volume (OCR) lists "Loschmidt, J.: Zur Grösse der Luftmoleküle. Nr. XXII, p. 162-164."
+**Pages 162, 163, 164 read on page images (IMG).** The head of Nr. XXII (OCR): "Sitzung der mathematisch-naturwissenschaftlichen Classe vom 12. October. Herr Regierungsrath Ritter v. Ettingshausen führt als Alterspräsident den Vorsitz. Der Secretär gibt Nachricht von dem am 11. October erfolgten Ableben des correspondirenden Mitgliedes der Classe, Herrn Dr. Ferdinand Hessler." Then Constantin v. Ettingshausen presents a paper; then p. 162 (IMG): "Herr J. Loschmidt legt eine Abhandlung vor „Zur Grösse der Luftmolecüle“." Then Stricker's paper (p. 164, IMG). The abstract is therefore a summary of the paper "as laid before the class"; the print gives no author line for the summary (the text is in the third person and unsigned: "Herr J. Loschmidt legt ... vor"; "wir meinen die Beiziehung der die Atome umgebenden Aetherhüllen": the plural "wir" is in the text of p. 163). NO date of issue of Nr. XXII is on the three pages.
+**Printing slip (IMG, p. 163):** the running head of leaf 183 reads "136" in print and "163" in a hand in the margin; the volume's page sequence (162, 164) shows 163. Cite the page as "p. 163 (printed head 136)".
+**The text (IMG, copied):**
+- p. 162: "Die Wissenschaft verdankt der neueren Gastheorie bereits viele wichtige Aufschlüsse in den interessantesten Fragen. So unter anderen die Kenntniss der mittleren Geschwindigkeit der Gastheilchen, so die ihrer mittleren Weglänge. Maxwell hat in seiner Arbeit über den letzteren Gegenstand eine Formel gefunden, welche eine merkwürdige Beziehung zwischen molecularem Wegvolumen und molecularem Raumvolumen festsetzt." Definitions of "molecular Raumvolumen" (volume per molecule) and "Wegvolumen" (cylinder, height mean path, cross-section central section of a molecule). "Die erwähnte Formel heisst nun: Das moleculare Gasvolumen ist 5⅓ mal grösser als das moleculare Wegvolumen. Beide sind überdies für alle Luftarten gleichgross." "Dieses Fundamental-Theorem bahnt den Weg zu einer annähernden Grössenbestimmung der Luftmolecüle." Then the Condensationscoefficient; "Nach dieser Umformung lautet dasselbe: Der Durchmesser eines Gasmolecüles ist gleich der achtfachen mittlern Weglänge multiplicirt mit dem Condensationscoefficienten." The liquid: "es ist aller Grund vorhanden anzunehmen, dass in den Flüssigkeiten die Molecüle einander berühren, oder genauer, dass die Mittelpunkte zweier nächstgelegener Molecüle in der Flüssigkeit sich sehr nahe in demselben Abstande von einander befinden, wie während des Zusammenstosses in der Dampfform." "Leider ist aber die Luft nicht condensirbar, und doch kennt man nur für sie die mittlere Weglänge! Glücklicherweise hat die Chemie in der letzten Zeit Mittel gefunden, die Dichte einer Flüssigkeit mit grosser Zuverlässigkeit aus ihrer Zusammensetzung zu berechnen."
+- p. 163 (printed head 136): "Diese Formeln liefern für die atmosphärische Luft den Condensationscoefficienten 1/1155 und da die genauesten Untersuchungen für die mittlere Weglänge derselben den Werth 170 Millionstel-Millimeter gegeben haben, so erhalten wir schliesslich l = 1·17 Millionstel-Millimeter, d. h. der Durchmesser eines Luftmolecüls beträgt ungefähr 1 Millionstel des Millimeters." (Here the letter l is the DIAMETER; the full paper uses s for the diameter and l for the path: **symbol clash between the two prints**.) "Der berechnete Molekül-Durchmesser beträgt nur den 700sten Theil der Wellenlänge des rothen Lichts, und er verhält sich zur Länge einer Linie ungefähr wie die Linie selbst zur deutschen Meile. Faraday hat durch ein sinnreiches Verfahren Goldhäutchen dargestellt, welche nur mehr eine Dicke von 1/100 Wellenlänge des Lichtes besassen, und demnach nur noch 3 bis 5 Goldmolecüle übereinander geschichtet enthielten. ... **Ein Cubikmillimeter Luft enthält 866 Billionen Molecüle; wäre aber die Luft zur Flüssigkeit condensirt, so würde diese Anzahl zur Trillion aufsteigen**, und endlich haben wir im Trillionstel Milligramm die schickliche Gewichtseinheit für die Atome der Chemiker." Then the microscopists: their best instruments show a structure of "nur mehr 2 Millionen Molecüle thierischer Materien, wie Albumin"; the gas molecule cannot be a group of many chemical molecules; "Aetherhüllen" suggested; p. 164: "Doch sind dies Speculationen, über deren Zulässigkeit wohl erst eine ferne Zukunft entscheiden wird und welche hier nur als Möglichkeiten angedeutet werden sollen."
+**FINDINGS (these change the account of the number per volume):**
+1. **The abstract of 12 Oct. 1865 prints a number of molecules per unit of volume: "Ein Cubikmillimeter Luft enthält 866 Billionen Molecüle" (p. 163, printed head 136). The full paper in Sitzungsber. 52 does not print it** (pp. 395-407 read on page images; the IIIF text search of `bsb10535933` for "866" has one hit, on canvas 38, outside the paper; no hit for "Billion"). Not stated in print: how 866 was found.
+2. **Recomputation (`loschmidt1865.py`, section 7):** 866 Billionen (long scale, 1 Billion = 10^12) = 8.66×10^14 per mm^3 = 8.66×10^17 per cm^3. This equals exactly 10^18/1155 = 8.658×10^14: one molecule in a cube of side 10^-6 mm (the diameter rounded to "1 Millionstel") gives 10^18 per mm^3 in the "Flüssigkeit" ("zur Trillion aufsteigen"), and ε = 1/1155 of that for air. **This reconstruction is by this book; the print states neither the cube nor the division.** A sphere-cell with the same diameter would give 6/π = 1.91 times more; and the relation 1 = (4/3) N π l s² with the abstract's own l = 170×10^-6 mm and s = 1.17×10^-6 mm gives 1.03×10^15 per mm^3 (1.03×10^18 per cm^3), with the full paper's l = 140×10^-6 mm and s = 0.969×10^-6 mm gives 1.82×10^15 per mm^3: **three values, from 0.87×10^15 to 1.8×10^15 per mm^3; the print states only the first.**
+3. **The abstract and the paper differ in an input:** the abstract uses "170 Millionstel-Millimeter" for the mean path of air ("die genauesten Untersuchungen"), the paper (p. 404) uses 140 (the mean of the work of O. E. Meyer, Bessel and Meyer's own observations; Maxwell's value as the paper quotes it, 0.000062 mm, is also named). So the abstract's diameter is 1.17 and the paper's is 0.969 Millionstel mm: the abstract rounds both to "1 Millionstel des Millimeters". The abstract names Maxwell and no one else; it does not name Clausius, O. E. Meyer, Kopp or any chemist.
+4. The two numbers in the abstract that the paper also holds: ε = 1/1155 (p. 403) and "700sten Theil der Wellenlänge des rothen Lichts" (p. 404, as "ungefähr der siebenhundertste Theil").
+5. Maxwell is credited with the relation in the form "5⅓" in both prints; the abstract does not state Clausius's 4/3 modification (the paper does, p. 397).
+Other prints of the paper of 1865 that I know only by title (no page read; NO): "Loschmidt, Zeitschrift für Mathematik und Physik 10, 511 (1865)" and "Oesterreichische Wochenschrift für Wissenschaft, Kunst und öffentliches Leben 6, 574 (1865)" (both from the reference list of Bachmayer and Schönfeld, Springer 2019, REC only); and the MDZ item `bsb10138582` ("Zur Grösse der Luftmolecüle vorgelegt in der Sitzung vom 12. October 1865", a separate print; not opened).
+
+## Loschmidt report: SOURCE 3. Inputs held by chapter 22 (survey; no new search). From the paper as read on page images, with the chapter 22 record
+
+| input | as the print states it | from whom | printed where | confirmation |
+|---|---|---|---|---|
+| relation 1 = (4/3) N π l s² | "eine Gleichung, welche von Maxwell aufgestellt wurde und von Clausius eine kleine Modification erfahren hat" | Maxwell, Phil. Mag. XIX p. 28; Clausius ibid. p. 434 | p. 397 and footnotes 1, 2 | Maxwell 1860 and Clausius 1858 in chapter 22 (`ch22-viscosity.md`, `ch22-law1860.md`): not reopened |
+| mean path of air | "Maxwell ... und O. E. Meyer"; 0.000062 mm (Maxwell, as Loschmidt quotes); 140 Millionstel mm (mean of Meyer's revision, Bessel's work and Meyer's observations) | O. E. Meyer, Pogg. Ann. 125 "CXXV, 2" (Heft 2; first page 177 from a modern reference list: REC) | p. 396, p. 404 and footnote 1 | the number 0.000062 mm is 1.091 times Maxwell's 1/447000 inch (5.682×10^-5 mm) and 0.992 times the "1/16 000 000 m" (6.25×10^-5 mm) that chapter 22 records for Clausius (script, section 7); I do not know whose rounding Loschmidt used: **gap, named** |
+| specific volumes of liquids | "Mit wenigen Ausnahmen sind sie sämmtlich den Arbeiten von H. Kopp entnommen" | Kopp, Ann. Chem. Pharm. "XCII. 1; XCIV. 257; XCV. 307; XCVI. 2, 330; CXXVIII. 139" | p. 400 footnote and p. 401 | see source 4 |
+| Faraday's gold leaf | "nur mehr eine Dicke von 3-5 Molecülen" | Faraday, Phil. Trans. 1857, Part I, 145; Phil. Mag. (4) XIV 401 and 512 | p. 404-405 footnote 2 | not opened (a measurement of Faraday: [historical claim]) |
+| Nobert's ruled lines (distance 1/4000 mm) | counts of atoms in a cube | Nobert (the instrument maker; Harting is named) | p. 405 | not opened |
+| the table of Kopp and of Loschmidt | 115 rows pp. 408-413 | Kopp and Loschmidt | see part 1a | rows read: H2O, N2O, NO2, NH3, HCN |
+
+**Reading of the table of inputs.** Loschmidt takes a path of Maxwell's, a revision of Meyer, volumes of Kopp and Faraday's gold leaf from four different men and puts them in one relation of Maxwell and Clausius. The paper does not give Meyer's value as a number of Meyer's: it says that Meyer's works "gaben nahe übereinstimmende Zahlen, als deren Mittel sich 140 Millionstel des Millimeters herausstellte"; the mean is Loschmidt's (or Meyer's: the sentence does not say; gap).
+
+## Loschmidt report: SOURCE 4. Kopp and Lothar Meyer: the data of the volume of liquids (survey; found, partly opened)
+
+- **Kopp 1854-1855 (the sources of the table).** H. Kopp, "Ueber die specifischen Volume flüssiger Verbindungen", Ann. Chem. Pharm. 92 (1854) 1-33 (DOI 10.1002/jlac.18540920102; OCR through a search service: "specifisches Volum des Wassers HO = 9.39", the C, H, O volumes); H. Kopp, "Beiträge zur Stöchiometrie der physikalischen Eigenschaften chemischer Verbindungen", Ann. 96 (1855) 1-36, 153-185, 303-333 (DOI 10.1002/jlac.18550960306; OCR: the observed specific volume of water, formula H2O2, at the boiling point "18,8"; C = 5.5, H = 5.5 of the 1855 revision). Also Ann. 94 (1855) 257 and Ann. 95 (1855) 307 (DOIs 10.1002/jlac.18550940302 and 10.1002/jlac.18550950116, REC only). **No page image opened; the volumes of the journal are not open on archive.org by the searches made (below).** Loschmidt's table row for water: "beim Siedepunkt 18·8; Kopp 18·8; Loschmidt 18 | 18·6" (p. 408, IMG): the observed value equals the OCR value of Kopp 1855 (18.8): consistent, not a confirmation of the page.
+- **The last citation does not match what I found:** the paper cites "CXXVIII. 139"; Thorpe's list of Kopp's papers (as found) gives Ann. 128 (1863) 193-200 "Zur Lehre von den specifischen Volumen". **FLAG: page 139 or 193: not decided.**
+- **L. Meyer 1864.** L. Meyer, *Die modernen Theorien der Chemie und ihre Bedeutung für die chemische Statik* (Breslau 1864), archive.org `b22371333` (OCR only; no page image opened). The OCR of § 88 "Molekular- und Atomvolume", pp. 130-131, reports Kopp's rule: V = 11.0 x + 5.5 y for C_x H_y at the boiling point (benzene 99 calculated, 96 observed at 80 °C), O adds 12.2 or 7.8, N adds 2.3 or 17.0; footnotes cite Ann. 92 (1854) 24 ff.; 96 (1855) 180; 97 (1856) 374. **Search of the whole OCR text: no hit for "Loschmidt", "Weglänge", "Durchmesser", "Zahl der Molec", "spec. Volum"; "Condensation" once (p. 39, on the condensation of a gas).** The book of 1864 prints no diameter and no number of molecules per volume, and does not name Loschmidt. Loschmidt's "N 2.3 to 17" discussion (p. 402) is Kopp's N and L. Meyer's book reproduces the same two values: the tie in print is **use of work** (Loschmidt takes Kopp's N values; Meyer is not named in the pages read), not a tie between Loschmidt and L. Meyer.
+- **L. Meyer 1867** (Ann. Chem. Pharm. Suppl. 5 (1867) 129) is listed after Loschmidt in a modern reference list as "subsequent work"; not opened; it may contain the first reader of Loschmidt in chemistry: NO.
+
+## Loschmidt report: SOURCE 5. Boltzmann 1895 on the circumstances (survey; found; pages 229, 236 and 243 read on page images)
+
+**Print.** L. Boltzmann, *Populäre Schriften* (Leipzig: Barth, 1905), archive.org `populreschrifte00boltgoog` (a Google scan; leaf = printed page + 10, tested at p. 229 = leaf 239, p. 236 = leaf 246, p. 243 = leaf 253). The essay "Zur Erinnerung an Josef Loschmidt" holds TWO speeches (**correction made when task `lives` read the whole essay**): the first, pp. 228-240, given on 29 Oct. 1895 in the chemisch-physikalische Gesellschaft in Vienna (OCR of the footnote on p. 228; Loschmidt died on 8 July 1895 in his 74th year; professor of physics at Vienna from 1868 to 1891). The second speech begins on p. 240 ("Eine zweite Gedenkrede wurde aus Anlaß der Enthüllung des Loschmidtdenkmals im Arkadenhofe der Wiener Universität gehalten. Diese fand am 5. November ... statt"): **p. 243, where the name is proposed, is in the second speech, not in the speech of 29 Oct. 1895.** The year of the second speech is not printed on the pages read; the monument was unveiled on 5 Nov. 1899 (University of Vienna monuments site, archive reference UAW Senat S 95.5; SEC), and the speech says that Boltzmann spoke "etwa vor einem Monate" at the Naturforschertag in Munich (22 Sept. 1899 by the heading of essay 14 of the same book, OCR). The book is of 1905: the first speech is a recollection ten weeks after the death and the print is ten years after it; the second is 34 years after the paper of 1865. Labels: R for statements about the past, with the date of the lecture.
+**Sentences (IMG unless marked OCR):**
+- p. 228-229 (IMG p. 229): "Später wurden noch die verschiedensten Berechnungen dieser Grösse nach den mannigfaltigsten Methoden ausgeführt, so dass ich selbst die Titel aller betreffenden Abhandlungen hier nicht aufzählen könnte. Nur eines ist ihnen allen gemein, dass sie durchwegs auf die zuerst von Loschmidt gefundene Zahl führen, wodurch dieselbe eine fast an Gewissheit grenzende Evidenz erhielt." Before it (p. 229, IMG): "... einige später von anderen ausgeführte ähnliche Berechnungen, welche aber erst durch Lord Kelvins berühmte Abhandlung „On the size of mulecules“ zu allgemeiner Anerkennung gelangten." (print: "mulecules").
+- p. 236 (IMG): "Im Jahre 1865 überreichte er der Wiener Akademie der Wissenschaften seine große Arbeit über die Größe der Luftmoleküle und im selben Jahre und später eine Reihe von anderen Arbeiten, deren Wert dort sofort anerkannt wurde; besonders erwarb er sich die Freundschaft Stefans, der ihn zu Arbeiten in dem physikalischen Institute der Universität heranzog, zu dessen Leitung damals ..." (continues on p. 237). The same page: Loschmidt was a co-owner of a saltpetre factory and later a teacher at the school of St. Johann in the Leopoldstadt, "im Jahre 1856" (a post he took after a test of teachers): for task `lives`.
+- p. 243 (IMG): "Die Berechnung der allerwichtigsten Konstante stand noch aus, nämlich der Größe des Bezirkes, innerhalb dessen ein Molekül erhebliche Wirkung auf ein anderes ausübt, wie man kurz sagt, der Größe eines Moleküls. Besser definiert ist diese Größe durch die Anzahl der Gasmoleküle in der Volumeneinheit, welche wir die Loschmidtsche Zahl nennen wollen, da Loschmidt der erste war, dem es gelang, diese Konstante zu berechnen. Er wies zuerst durch mühevolle Überlegungen nach, daß, wie man schon früher vermutet hatte, in allen Körpern, in denen die Moleküle ohne Unterbrechung aneinanderliegen, jedem derselben ein bestimmter Raum zukommt, der durch Druck, Temperaturveränderung usw. zwar etwas vergrößert oder verkleinert, aber dessen Größenordnung nicht total verändert werden kann, wofern nicht enorme, uns ganz unbekannte Kräfte wirksam sind. Diesen Raum definierte er als die Größe eines Moleküles. Ferner machte er wahrscheinlich, daß die Entfernungen, bis zu denen sich die Mittelpunkte zweier Gasmoleküle beim Zusammenstoße nähern, angenähert gleich den linearen Dimensionen dieses Raumes sind. Erst hierdurch war eine feste Basis zur Berechnung der Anzahl der Moleküle gegeben, und es ergab sich die Zahl der Moleküle, welche sich in einem Kubikzentimeter Stickstoff bei der Temperatur Null Grad Celsius und dem Normalbarometerstande befinden, rund gleich 100 Trillionen. Dies ist also die Loschmidtsche Zahl, nach deren ..." (continues on p. 244 (OCR)). Earlier on p. 243: "... die sogenannte mittlere Weglänge etwa gleich dem zehntausendsten Teil eines Millimeters ist" and "5000 Millionen Zusammenstöße jedes einzelnen Individuums im Zeitraume einer einzigen Sekunde" (the sentence before, on p. 242, names Maxwell: OCR, not re-read on the image).
+**Findings.**
+1. **The name "Loschmidtsche Zahl" is Boltzmann's proposal in his second speech, of 5 Nov. 1899 (not of 29 Oct. 1895): "welche wir die Loschmidtsche Zahl nennen wollen"** (p. 243, IMG; the verb is a proposal, not a report of a usage). In what I read, it is the first use of the name; no earlier print was searched exhaustively (Boltzmann's own earlier writings, the Gastheorie of 1896, are not opened: NO).
+2. **The number Boltzmann gives is a number per cubic centimetre of nitrogen at 0 °C and normal pressure, "rund gleich 100 Trillionen"** (p. 243): in the Austrian long scale a Trillion is 10^18, so 10^20 per cm^3 (script: 100 Trillionen = 1.00×10^20). It is 115.5 times the abstract's number of 1865 (8.66×10^17 per cm^3, section above) and 55 times the number from the paper's own l and s by the relation 1 = (4/3) N π l s² (1.82×10^18 per cm^3, script). **The print gives no derivation of the 100 Trillionen and does not say whether it comes from Loschmidt's paper of 1865, from his later work (the "Zur Theorie der Gase" of 1866 is not read) or from Boltzmann's own use of Loschmidt's method.** Modern value for comparison only (outside the sources): 2.687×10^19 per cm^3 at 0 °C and 1 atm (the ratio 3.7).
+3. **The lecture says Loschmidt "wies nach" that the space per molecule has a fixed order of size; it says nothing of the factor 8, the Condensationscoefficient, Kopp or Maxwell's relation.** It gives Loschmidt's step as a general reasoning (the liquid) and the number as its consequence: the step from "size" to "number per cm^3" is the one that the paper of 1865 does not print (the paper prints s, not N; the abstract prints a number per mm^3).
+4. p. 229 puts Kelvin's paper as the cause of "allgemeine Anerkennung" of the later similar calculations; the lecture does not name Stoney, Maxwell (for the number) or Kopp on that page.
+5. **Date check:** the first sentence of the first speech ("aus Anlaß seines Todes in letzter Zeit in den Zeitungen wieder viel besprochen") puts its occasion at the death, 8 July 1895; 29 Oct. 1895 is a Tuesday and 5 Nov. 1899 a Sunday (script `dates.py`).
+The "Maxwell-Loschmidt letter" quoted by Boltzmann (the task `lives`, pp. 100 and 231 of the same book) is not read in this task.
+
+## Loschmidt report: SOURCE 6. Other readers of the paper of 1865 up to Aug. 1873 (survey; partly opened)
+
+What each print before 14 Aug. 1873 says about a diameter, a path or a number per volume (only prints named below; each is "first in what I read"):
+
+1. **Anzeiger 2 (12 Oct. 1865) p. 163 [136], IMG:** "866 Billionen Molecüle" per mm^3 of air, diameter "ungefähr 1 Millionstel des Millimeters" (author's own abstract; see addition A).
+2. **Sitzungsber. 52 (1865-1866) pp. 395-407, IMG:** the diameter s = 0.000000969 mm "oder in runder Zahl: 1 Millionstel des Millimeters"; a count of atoms in a cube with the side of the distance of two lines of Nobert (64 Millionen; "bei gedrängterer Schichtung beiläufig 100 Millionen"); no number per volume of a gas (part 1a).
+3. **Sitzungsber. 61 (II) pp. 367-380 and 62 (II) pp. 468-478 (1870), IMG:** k only; no diameter, no path, no N (part 2).
+4. **Sitzungsber. 62 (II) pp. 575-585 (1870), Wretschko, IMG (canvases 605 and 615 of `bsb10535955`; the viewer index 605 = printed page 575, so in this part of the volume leaf = page + 30, while for pp. 468-478 it was page + 26: the plates and sheets change the offset; test again on each page):** "Ich habe auf Veranlassung des Herrn Professor Loschmidt Versuche über freie Diffusion von Gasgemengen unternommen, zum Theil in der Absicht, experimentelle Belege für gewisse Folgerungen zu liefern, zu welchen Herr Director Stefan auf theoretischem Wege mit Benützung der Ergebnisse über die Diffusion je zweier einfacher Gase gelangte." Footnote 1: "Experimental-Untersuchungen über die Diffusion von Gasen ohne poröse Scheidewände: Sitzungsb. d. Wiener Akad. LXI. p. 367, 1870." Author line: "Von Andreas Wretschko, Assistenten am k. k. physikalischen Institute." p. 585 prints Loschmidt's formula of p. 378 with the same constants (0·2217814, 0·02022862, 0·05743) and says that he left out the third term "wegen seiner Kleinheit" ("in der von Herrn Prof. Loschmidt angegebenen Formel ... das dritte Glied im Zähler wegen seiner Kleinheit gar nicht in Rechnung gezogen"). **A use of the work of Loschmidt in the same institute, in 1870; no diameter, no number.** Stefan is "Director" of the institute in this print (IMG); Wretschko is thanked in part II of Loschmidt (p. 478).
+5. **Maxwell, *Theory of Heat*, third edition (Longmans, London 1872), archive.org `theoryheat00maxwgoog` (OCR of a Google scan; title page "THIRD EDITION ... 1872"; no page image opened):** names Loschmidt only for diffusion: contents "Researches of Graham and Loschmidt 258"; text (OCR): "The most valuable determinations of this kind are those of the coefficient of diffusion between pairs of simple gases made by Professor J. Loschmidt of Vienna" with the footnote "Experimental-Untersuchungen über die Diffusion von Gasen ohne poröse Scheidewände. Sitzb. d. k. Akad. d. Wissensch. Bd. "Ui-" [OCR for the volume number; the volumes are LXI and LXII] (March and July 1870)"; the Appendix prints "Table of the Coefficients of Interdiffusion of Gases, from the Memoir of Professor Loschmidt (see p. 259), in square centimetres per second" (CO2-air 0.1423, H2-CO2 0.5614, O2 0.1409 [CO2-O2], CO2-marsh gas 0.1586, CO2-CO 0.1406, CO2-N2O 0.0982, O2-H2 0.7214, CO-H2 0.6422 (OCR), SO2-H2 0.4800 (OCR); the unit differs from the m^2/h of Loschmidt. Arithmetic by this book (`loschmidt1870.py`): the printed k of CO2-air at 17.8 °C is 0.0595 m²/h = 0.165 cm²/s, which is 1.16 times the 0.1423 of the table, and (290.8/273)^2 = 1.13; whether the table is at 0 °C is not said in the OCR: gap). **"Loschmidt's paper of 1865" is not named in the OCR; no diameter, no mean path in numbers, no number per volume.** On the number per volume the book says (OCR, p. 294 by the running heads "294 Molecular Theory"): "In this expression there are two quantities which have never been directly measured — the mass of a single molecule, and the number of molecules in unit of volume. But we have here to do with the product of these quantities, which is evidently the mass of the substance in unit of volume, or in other words its density." **This sentence is printed in 1872, seven years after the 866 Billionen of the Anzeiger. [OCR only; check on the image of the Google scan in step 6c: this is a candidate quotation for the episode.]** The first edition (1871) was not opened.
+6. **Not opened (NO), named so that a later task can open them:** the later Sitzungsber. 62 (II) pieces that name Loschmidt (viewer indexes 599, 614, 618, 714, 727 and 737 of `bsb10535955`: submissions of a continuation, a comparison with Loschmidt's values, Loschmidt and Wretschko); Anzeiger 7 (1870) p. 60 (Loschmidt's own abstract of the diffusion paper; cited by the Brno Loschmidt site); Loschmidt, "Zur Theorie der Gase", Sitzungsber. 54 (II) 646-662 (presented 29 Nov. 1866 [Boltzmann/Posch list]; Anzeiger 3, 232) and Z. Math. Phys. 10 (1865) 511; the Österreichische Wochenschrift 6 (1865) 574; O. E. Meyer, Pogg. Ann. 125 (1865) 177 and 127 (1866) 253 (the Meyer's revision named in the paper, and a later one); *Fortschritte der Physik* 1865 and 1866 (the review yearbooks); Clausius, *Abhandlungen* (1867), footnote on Loschmidt; Lothar Meyer, Ann. Chem. Pharm. Suppl. 5 (1867) 129. **Reason for the "not reached": the search cost; each is a named open item for the task `maxwell` (Stoney 1868, Thomson 1870 and Maxwell 1873 are to be read there) and for step 6c; the prints of 1865 to 1873 that I did read all print no number per volume except the abstract of 12 Oct. 1865.**
+
+## Loschmidt report: 9. Proposals for episodes (three)
+
+**Episode A: the paper of 12 Oct. 1865 and its inputs.** Situation: Thursday 12 Oct. 1865, the class of the Vienna Academy hears the report of Hessler's death (11 Oct.) and receives Loschmidt's paper (L23-1). Work: the relation of Maxwell as Clausius changed it (p. 397); the definition of ε as N π s³/6 and the step s = 8 ε l (p. 398); the liquid as spheres at close contact with gaps (pp. 398-399, with the two flagged numbers of the packing: 1 : 1.17 against π/√18 → 1 : 1.35); the inputs: Kopp's volumes (water 18.8, p. 408), Loschmidt's own atomic volumes (O = 11, H = 3.5, N = 13, C = 14), ε of air = 1/1155 from the density 1.224 (flag: 1.2167 recomputed), Meyer's mean 140 Millionstel mm; the result s = 0.000000969 mm; Loschmidt's own limit (L23-5). Every printed number goes through `loschmidt1865.py`. Consequence: the printed paper has no number per volume of gas; the abstract of the same day has 866 Billionen per mm³ (L23-6); the next dated acts: the session of 19 Oct. 1865 (XXIII. Sitzung) and, 231 days after 12 Oct., the reading of Maxwell's paper of 31 May 1866 that does not name him (22.490).
+**Join with 22.490:** 22.490 says that chapter 23 "begins with a paper of Loschmidt of 12 October 1865, a Thursday, 231 days before the reading of 31 May 1866. The paper of 1866 does not name him." The record here agrees: Thursday, 231 days (script `dates.py`).
+
+**Episode B: Loschmidt's diffusion experiment of 1870.** Situation: Thursday 10 Mar. 1870, part I presented; Thursday 12 May 1870, part II (L23-10; the contents list says 21 July: unresolved). Work: apparatus (tube 975 mm × 26 mm, a slide, two halves), reduction (formula p. 378 with constants from H = 0.975 m: `loschmidt1870.py`), tables I-III (24 rows recomputed to 5×10^-3), the k of 0.0595 m²/h = 0.165 cm²/s, the dependence on T (p. 379, exponents 1.53 to 2.34, the T0 = 253 not 252), the pairs of gases in part II; **neither part computes a path, a diameter or a number**. Consequence: Wretschko uses the apparatus "auf Veranlassung" of Loschmidt (L23-11) and Maxwell's 1872 book prints the table of the coefficients (L23-15); the next dated acts are in chapter 23's other tasks (Thomson, 31 Mar. 1870: 21 days after part I; Maxwell 14 Aug. 1873).
+
+**Episode C: the place of Loschmidt in the story of the number.** Situation: what each print before 14 Aug. 1873 prints about a number per volume, with each page: (1) the abstract of 12 Oct. 1865: 866 Billionen per mm³; (2) the paper of 1865: a diameter and the count in a cube of dense matter, no number per volume of gas; (3) the diffusion paper of 1870: none; (4) Maxwell, *Theory of Heat* 1872: "never been directly measured" (OCR); and then, outside the sources before 1873: Boltzmann's second speech of 5 Nov. 1899 (corrected from 29 Oct. 1895): "rund gleich 100 Trillionen" per cm³ (L23-12), which is 115 times the number of the abstract. Work: the arithmetic of the three values (0.87×10^15, 1.03×10^15 and 1.82×10^15 per mm³) from the relation, the abstract and the paper. Consequence: the hand-over to the task `maxwell` by dates only: Thomson 31 Mar. 1870, Maxwell 14 Aug. 1873. **Do not call any of these "Loschmidt's number" before the lecture of 29 Oct. 1895; "first in what I read" for the 866 Billionen.**
+
+## Loschmidt report: 10. Not found, not legible, not reached
+
+- The BSB print of 1865: the page images are Google scans with the usage note of a request (NoC-NC): use as IMG for checks, flagged; no image of it in the book without a decision of the main agent (rule 1).
+- Pages 470-472 and 474 of part II (1870): not opened (a table and its text; the rest of part II was read).
+- Source 4: no page image of Kopp 1854-1855, Ann. 94, 95, 96 and 128 (the volumes of the Annalen are not open on archive.org by the searches made; the advanced search service returned 0 results for every query); the page "CXXVIII. 139" not decided (Thorpe: 193-200).
+- Source 4: no Lothar Meyer page image; the OCR search found no "Loschmidt" in the book of 1864.
+- Source 5: the page images of pp. 228, 237, 242 and 244 of Boltzmann 1895 were not opened (OCR only); pp. 229, 236 and 243 were.
+- Source 6: the items of section 6 of source 6 (Anzeiger 7 p. 60; Z. Math. Phys. 10 p. 511; Österr. Wochenschrift 6 p. 574; O. E. Meyer 1865/66; Fortschritte der Physik; Clausius *Abhandlungen*; Maxwell first edition 1871) are named and not opened. Reason: scope of the pass; none is needed to state what the prints read print.
+- Loschmidt's "Zur Theorie der Gase", Sitzungsber. 54 (II) 646-662 (1866): not opened.
+- The date of issue of Anzeiger Nr. XXII: not on the pages read.
+- No letter between Maxwell and Loschmidt was searched in this task (task `lives`).
+- The Phaidra book (Loschmidt 1995) and chemteam translation: text only, not used for any quote.
+
+## Loschmidt report: 11. Sites and tools
+
+- Opened: BSB/MDZ IIIF (`api.digitale-sammlungen.de`: manifest, image and search services) for vols. 52 and 62 (II); archive.org (`sbaww_61_2_0367-0380`, `anzeigerderkaise21865kais`, `populreschrifte00boltgoog`, `theoryheat00maxwgoog`, `b22371333`) for images and OCR; the Exa search for Kopp and for the reference list of Bachmayer and Schönfeld.
+- Refused or failed: archive.org advanced search (0 results for every query); archive.org returned a 503 for two Maxwell item ids before the third id worked; Zobodat PDFs of the Sitzungsberichte not reached.
+- Scripts: `code/ch23/step6-checks/loschmidt/loschmidt1865.py`, `loschmidt1870.py`, `dates.py`; their output is printed in the next section.
+
+## Loschmidt report: Script outputs (python -X utf8 -I, run 2026-12-19)
+
+### loschmidt1865.py (exit 0)
+
+```
+eps from Clausius's relation = s/(8*l)  => s/(eps*l) = 8
+with Maxwell's l = 1/(sqrt2 pi N s^2): s/(eps*l) = 6*sqrt(2)
+6*sqrt2 = 8.48528137423857 ; 6*sqrt2/8 = 1.0606601717798212 ; 4*sqrt2/3 (ratio of the two N-relations) = 1.8856180831641267
+eps_air exact = 1/1155 = 0.0008658008658008658
+ok   eps_air = 1/(770*1.5) = 1/1155 printed 0.000866: printed 0.000866, recomputed 0.0008658009, last digit 1e-06
+ok   s = 8*0.000866*0.000140 mm (printed 0.000000969): printed 9.69e-07, recomputed 9.6992e-07, last digit 1e-09
+s with unrounded eps = 9.696969696969698e-07 mm
+ok   1.224 * 1.17 = 1.43 (p. 403): printed 1.43, recomputed 1.43208, last digit 0.01
+thickness of the layer from 1 mm^3 on 1 m^2 = 1e-06 mm (= the diameter 1e-6 mm: consistent)
+wavelength of red light / 1e-6 mm = 700e-6/1e-6 = 700 (p. 404 'siebenhundertste Theil')
+ok   loosest packing (cubic) 1 : 1.91: printed 1.91, recomputed 1.909859, last digit 0.01
+FLAG closest packing 1 : 1.17 (printed) against pi/sqrt18: printed 1.17, recomputed 1.350474, last digit 0.01
+closest packing fraction 0.7404804896930611 -> ratio 1.350474474235659 ; 1/1.17 = 0.8547008547008548 (no regular packing of equal spheres has this fraction)
+gas volume implied by water: 18/0.00081 = 22222.222222222223
+   water 0.00081: eps * 22222 = 18.00   [18 (0 Punkt)]
+   N2O 'Stickoxydul' 0.00154: eps * 22222 = 34.22   [table: 45.6 at -6 deg; 36.1 boiling]
+   NO2 'Untersalpetersaeure' 0.00143: eps * 22222 = 31.78   [table: 31.7-32.4 (15 deg under boiling)]
+   NH3 0.00102: eps * 22222 = 22.67   [table: 22.4 at 10 deg]
+   CO2 'Kohlensaeure' 0.00204: eps * 22222 = 45.33   [no row in the table pp. 408-413]
+   with the molar gas volume 22414 cm3 (modern, only for comparison): water 0.0008030695101275988
+FLAG air density 1.224 from N 1.16 and O 1.4545 (by weight 77/23): printed 1.224, recomputed 1.216659, last digit 0.001
+   by volume 4:1 (weights 112:32): 1.214652641682998
+N in NO2 (N=14, O=16): 30.434782608695656 printed 30.45;  O: 69.56521739130434 printed 69.15 (the printed pair sums to 99.60000000000001 )
+N in N2O: 63.63636363636363 printed 65.45; O: 36.36363636363637 printed 34.15 (sums to 99.6 )
+FLAG N in N2O 65.45 %: printed 65.45, recomputed 63.63636, last digit 0.01
+spacing / diameter = 250.0 (printed: 250mal)
+400^3 = 64000000 (printed 64 Millionen)
+250 molecules * 2^(1/3) = 314.9802624737183 atoms in a line if a diatomic molecule were two touching spheres of half volume (printed: 400): FLAG: not reproduced
+64e6 atoms in a cube of side 1/4000 mm: 4.096e+18 per mm^3 = 4.096e+21 per cm^3;  100e6: 6.4e+18 per mm^3
+ok   abstract s = 8*eps*170e-6 mm in Millionstel-mm (printed 1.17): printed 1.17, recomputed 1.177489, last digit 0.01
+   s with l = 140 (the full paper): 0.9696969696969697 Millionstel-mm (printed 0.969 in the Sitzungsber., 1 in the abstract's rounding)
+10^18/1155 per mm3 = 865800865800865.8 (printed 866 Billionen = 866e12 = 8.66e14)
+FLAG 866 Billionen per mm3: printed 866000000000000.0, recomputed 8.658009e+14, last digit 0.002
+   per cm3: 8.658008658008658e+17  (cube cell, s = 1e-6 mm)
+   N from 1=(4/3)N pi l s^2, abstract l=170e-6, s=1.17e-6: 1.026e+15 per mm3 = 1.026e+18 per cm3
+   N from 1=(4/3)N pi l s^2, full paper l=140e-6, s=0.969e-6: 1.816e+15 per mm3 = 1.816e+18 per cm3
+   N = 6 eps/(pi s^3) with s = 1e-6 mm: 1.654e+15 per mm3 (sphere cell); the abstract's 8.66e14 uses a cube cell: ratio 1.9098593171027443 = 6/pi = 1.909859317102744
+Boltzmann 1895: 100 Trillionen (long scale) = 100000000000000000000 per cm3; against the abstract's per cm3: 115.5 ; against the full-paper N: 55.063548952670075
+   (modern value, outside the sources and only for comparison: 2.687e19 per cm3 at 0 C, 1 atm)
+p. 405: 64e6 atoms in (1/4000 mm)^3 = 4.096e+21 per cm3 of condensed matter
+1/447000 inch = 5.6823266219239376e-05 mm; 1/16e6 m = 6.25e-05 mm; Loschmidt's 0.000062 mm; Meyer's 0.00014 mm / Maxwell's 1/447000 inch = 2.463779527559055
+ok   0.000062 mm against 1/16 000 000 m (Clausius's rendering): printed 6.2e-05, recomputed 6.25e-05, last digit 0.01
+FLAGS: ['closest packing 1 : 1.17 (printed) against pi/sqrt18', 'air density 1.224 from N 1.16 and O 1.4545 (by weight 77/23)', 'N in N2O 65.45 %', '866 Billionen per mm3']
+PASS
+```
+
+
+### loschmidt1870.py (exit 0)
+
+```
+c1 = H^2 ln10 / pi^2 = 0.22178142761080324  printed 0.2217814
+c2 = (H^2/pi^2) ln(8/pi^2) = -0.02022863042917321  printed -0.02022862
+ok   c1: printed 0.2217814, recomputed 0.221781
+ok   c2 (abs): printed 0.02022862, recomputed 0.0202286
+  D/S=0.3: exact kt (3 terms) 0.095740  printed formula 0.095740
+  D/S=0.45: exact kt (3 terms) 0.056778  printed formula 0.056779
+  D/S=0.6: exact kt (3 terms) 0.029867  printed formula 0.029938
+  D/S=0.75: exact kt (3 terms) 0.011662  printed formula 0.013230
+preliminary experiments, k*t_printed/ formula with t = 0.5 h:
+FLAG   prelim D/S=0.5993: printed 0.05994, recomputed 0.0600828
+FLAG   prelim D/S=0.60068: printed 0.05953, recomputed 0.0596752
+FLAG   prelim D/S=0.60179: printed 0.05921, recomputed 0.0593485
+FLAG   prelim D/S=0.5962: printed 0.06087, recomputed 0.0610041
+FLAG   prelim D/S=0.60277: printed 0.05893, recomputed 0.0590609
+FLAG   prelim D/S=0.59868: printed 0.05996, recomputed 0.0602664
+ok     prelim D/S=0.60343: printed 0.05891, recomputed 0.0588677
+FLAG   prelim D/S=0.60018: printed 0.05955, recomputed 0.0598227
+main tables (pp. 374-376):
+ok   I-1 an.1: printed 0.05951, recomputed 0.0595043
+ok   I-1 an.2: printed 0.059514, recomputed 0.059509
+ok   I-2 an.1: printed 0.059433, recomputed 0.0594327
+ok   I-2 an.2: printed 0.059124, recomputed 0.059115
+ok   I-3 an.1: printed 0.058026, recomputed 0.0580094
+ok   I-3 an.2: printed 0.058489, recomputed 0.0584735
+ok   I-4 an.1: printed 0.060058, recomputed 0.0600595
+ok   I-4 an.2: printed 0.059834, recomputed 0.0598338
+ok   I-4 an.3: printed 0.059555, recomputed 0.0595546
+ok   I-5: printed 0.050478, recomputed 0.0504795
+ok   I-6 an.1: printed 0.050582, recomputed 0.0505838
+ok   I-6 an.2: printed 0.049946, recomputed 0.0499451
+ok   I-7 (-21 C): printed 0.043618, recomputed 0.0436172
+ok   II-1 an.1: printed 0.221492, recomputed 0.221276
+ok   II-1 an.2: printed 0.221181, recomputed 0.220962
+ok   II-2: printed 0.220508, recomputed 0.220508
+ok   II-3 an.1: printed 0.202835, recomputed 0.202833
+ok   II-3 an.2: printed 0.197666, recomputed 0.197664
+ok   III-1: printed 0.296608, recomputed 0.296608
+ok   III-2: printed 0.28515, recomputed 0.285149
+ok   III-3: printed 0.282698, recomputed 0.282698
+ok   III-4: printed 0.25493, recomputed 0.254933
+ok   III-5: printed 0.224961, recomputed 0.224963
+ok   III-6: printed 0.228791, recomputed 0.228636
+p. 378 quotients: 3.9603960396039604 5.0495049504950495 1.275 (printed 3.96, 5.05, 1.27)
+sqrt(density) ratios (modern): 3.790129201634077 4.672296773842298 1.2327539577880045 (printed 3.8, 4.7, 1.23)
+T/T0 of the first row if T0 = 252.0: 1.153968253968254  if T0 = 253.0: 1.149407114624506 (printed 1.14941)
+ok   T/T0 first row uses T0 = 253: printed 1.14941, recomputed 1.14941
+ok   T/T0 second block row uses T0 = 253: printed 1.07905, recomputed 1.07905
+  CO2-air: T=290.8 k/k0=1.36439  exponent n (T0=253) = 2.231   (T0=252: 2.170)
+  CO2-air: T=290.3 k/k0=1.35903  exponent n (T0=253) = 2.231   (T0=252: 2.168)
+  CO2-air: T=289.6 k/k0=1.33562  exponent n (T0=253) = 2.142   (T0=252: 2.081)
+  CO2-air: T=289.5 k/k0=1.37136  exponent n (T0=253) = 2.343   (T0=252: 2.276)
+  CO2-air: T=273.0 k/k0=1.154  exponent n (T0=253) = 1.883   (T0=252: 1.789)
+  H2-O2: T=286.0 k/k0=1.30736  exponent n (T0=253) = 2.186   (T0=252: 2.118)
+  H2-O2: T=284.3 k/k0=1.25685  exponent n (T0=253) = 1.960   (T0=252: 1.896)
+  H2-O2: T=283.0 k/k0=1.24605  exponent n (T0=253) = 1.963   (T0=252: 1.896)
+  H2-O2: T=273.0 k/k0=1.12365  exponent n (T0=253) = 1.532   (T0=252: 1.457)
+ok   (T/T0)^2 at 290.8 with T0=253: printed 1.32114, recomputed 1.32114
+ok   (T/T0)^2 at 273.0 with T0=253: printed 1.16435, recomputed 1.16435
+ok   (T/T0)^2 at 286.0 with T0=253: printed 1.27788, recomputed 1.27788
+  CO2-air 290.8: k/k0 / (T/T0)^2 = 1.0327
+  CO2-air 273: k/k0 / (T/T0)^2 = 0.9911
+  H2-O2 286: k/k0 / (T/T0)^2 = 1.0231
+  H2-O2 273: k/k0 / (T/T0)^2 = 0.9650
+k printed 0.0595 m^2/h = 0.16527777777777777 cm^2/s (CO2-air, 17.8 C); modern value near 0.15-0.16 cm^2/s
+k CO2-air at 17.8 C: 0.1653 cm2/s; ratio to 0.1423: 1.161 ; (290.8/273)^2 = 1.135
+FLAGS: ['  prelim D/S=0.5993', '  prelim D/S=0.60068', '  prelim D/S=0.60179', '  prelim D/S=0.5962', '  prelim D/S=0.60277', '  prelim D/S=0.59868', '  prelim D/S=0.60018']
+PASS
+```
+
+
+### dates.py (exit 0)
+
+```
+1865-10-11  Wednesday  Hessler's death, reported in the session of 12 Oct 1865 (Anzeiger 2 Nr. XXII)
+1865-10-12  Thursday   session of 12 Oct 1865: Loschmidt 'legt eine Abhandlung vor' (Anzeiger 2 p. 162; Sitzungsber. 52 p. 376)
+1865-10-19  Thursday   XXIII. Sitzung, next session (Sitzungsber. 52 contents)
+1870-03-10  Thursday   diffusion paper part I presented (Sitzungsber. 61 Abt. 2 p. 367)
+1870-03-31  Thursday   Thomson, 'The Size of Atoms', Nature 1 pp. 551-553 (task maxwell)
+1870-05-12  Thursday   diffusion paper part II presented (Sitzungsber. 62 Abt. 2 p. 468)
+1870-07-21  Thursday   'XX. Sitzung vom 21. Juli 1870' under which the contents list part II (conflict with 12 May)
+1873-08-14  Thursday   Maxwell, Nature 8 pp. 298-300
+1873-09-25  Thursday   Maxwell, 'Molecules', Nature 8 pp. 437-441
+1895-07-08  Monday     Loschmidt's death (Boltzmann 1895 footnote, Populaere Schriften p. 228)
+1895-10-29  Tuesday    Boltzmann's first speech in the chemisch-physikalische Gesellschaft (footnote of the print, p. 228)
+1899-11-05  Sunday     unveiling of the Loschmidt monument; Boltzmann's second speech, where p. 243 proposes the name (print p. 240: "am 5. November"; year 1899 from monuments.univie.ac.at; see ch23-lives.md)
+12 Oct 1865 to 31 May 1866 (the reading of Maxwell Phil. Trans. 157, as 22.490 states): 231 days; 22.490 prints 231
+12 Oct 1865 to 14 Aug 1873: 2863 days = 7.84 years
+12 Oct 1865 to 10 Mar 1870: 1610 days
+12 May 1870 to 21 Jul 1870: 70 days
+31 Mar 1870 to 14 Aug 1873: 1232 days
+PASS
+```
+
+## Maxwell report: head of the report (marks)
+
+Written 2026-12-19. Prefix of ledger rows: `M23-`. Result ids: D:Maxwell:R13 (diameter, mass, N of the paper of 14 Aug. 1873), R14 (the credit), R15 (the Table of Molecular Data). Scripts: `code/ch23/step6-checks/maxwell/maxwell1873.py`, `thomson1870.py` (Stoney 1868 and Thomson 1870), `dates.py` (commit e13096a; outputs at the end). Layout: section 1 and 1a here; sections 2 to 7 are in the part for each source (Sources 1 to 6); the priority table, section 8 (ledger), 9 (episodes), 10, 11 follow. Rights: Maxwell 1873 and Thomson 1870 are on archive.org items with a Public Domain Mark (images usable as IMG and, if the main agent decides, as book images: not decided here); Stoney 1868 is a BHL/library scan (check images only, hard rule 1); the Scientific Papers (1890) scan is a library scan.
+
+## Maxwell report: 1. Summary for the main agent
+
+**Source 1 (Nature 8 pp. 298-300, Thu 14 Aug. 1873; read on images).** Maxwell takes Loschmidt's diffusion data (10 Mar. 1870), builds six D12 and the delta of Table I, the mean path (eq. 7; Table III), the diameters of Table IV through epsilon from L. Meyer and Kopp, the mass 4.6 x 10^-24 g and N = 19 x 10^18 per cm^3. **The credit (p. 300): Loschmidt "was the first to make this attempt"; Stoney and Thomson "have made similar calculations" independently. No one is credited with a number per volume; Maxwell prints N in his own voice.** Reprint of 1890 compared (images at leaves 372, 374). **Source 2 (Nature 8 pp. 437-441, Thu 25 Sept. 1873; five pages read on images):** the Bradford lecture; atom and molecule defined; the three ranks; "conjectural" for mass, diameter and N; the Table of Molecular Data; Loschmidt "made the first estimate of the diameter of a molecule". **Source 3 (Stoney, Phil. Mag. (4) 36 pp. 132-141; letter Tue 14 July 1868):** prints a number per volume, "not fewer than something like a unit-eighteen" per mm^3 (p. 141), from Maxwell's mean path and Clausius's d = l/60; **no diameter, no mass; Loschmidt not named.** **Source 4 (Thomson, Nature 1 pp. 551-553, Thu 31 Mar. 1870, signed "W. T."):** four arguments; an upper bound 6 x 10^21 per cm^3 for a gas, a lower bound 1/500,000,000 cm for its diameter; 3 x 10^24 to 10^26 for liquids and solids; **Loschmidt and Stoney not named.** **Source 5:** Maxwell's footnote is L. Meyer, Ann. Chem. Pharm. Suppl. 5 (1867) pp. 129-147 (records; not opened). **Source 6:** Britannica "Atom" (1875) repeats the credit; no reply to the paper found.
+
+**Flags (each place where the print differs from the usual statement, the brief, or itself):**
+1. **No number per volume is credited to Loschmidt by Maxwell.** The first printed number per volume in what I read is the abstract of 12 Oct. 1865 (866 Billionen per mm^3, `ch23-loschmidt.md`); then Stoney 1868 (10^18 per mm^3), Thomson 1870 (bounds), Maxwell 1873 (19 x 10^18 per cm^3). Maxwell's phrase is "the first estimate of the diameter".
+2. **Maxwell's chain from (l, s) to the printed N and m is not consistent**: the printed s, l and N do not satisfy eq. (7) (N from s and l is 6.9 x 10^18, the print says 19 x 10^18: ratio 2.74); b(O = 16) = 2.7 gives s(O) = 1.0 tenth-metres by the print's own eq. (10) and (9), not 7.6; the paper prints no inputs for the mass and N.
+3. **Table III of 14 Aug. (first printing): O 500 and CO2 430 do not follow from eq. (7)** (560.3 and 379.2). The reprint says O 560 with no note; the table of 25 Sept. says O 560, CO2 379. **An erratum of 21 Aug. 1873 (p. 336) names the paper; its text was not read.**
+4. Eq. (6) (diffusion from viscosity) is not an identity of (1), (4), (5): 5 %, 26 %, 4 % off for three pairs.
+5. The "calculated" momentum value for CO in the Table of Diffusion (0.1748) differs from the recomputed 0.1733 by 0.8 %.
+6. Thomson 1870: "990 times ... 10 cent." against the recomputed 992.5 (times the heat for one degree).
+7. Stoney's footnote mean 7.3 is reproduced only as (mean of two viscosity values + diffusion value)/2.
+8. **Stoney's "not fewer than something like 10^21 per cm^3" lies above Maxwell's N of 1.9 x 10^19 (ratio 52.6) and below Thomson's upper bound of 6 x 10^21**: Stoney and Thomson agree with each other; Stoney and Maxwell do not, and Maxwell does not mention the difference.
+9. The brief's step 5 line "560" for oxygen in the paper of 14 Aug. is wrong for the first printing (500); right for the reprint and the lecture.
+10. The brief said the reprint leaf = page + 10; for `scientificpapers02maxwuoft` at pp. 336-350 it is page + 24.
+
+## Maxwell report: 1a. Inventory extension (label | source and page | kind | content | gap | IMG or OCR)
+
+- M-1 | Nature 8 p. 299 | formula | D12 = (1/(2 sqrt(6 pi)))(V/N) sqrt(1/w1+1/w2)/s12^2 (eq. 1) | derivation not printed | IMG
+- M-2 | Nature 8 p. 299 | table | Table I, delta(H, O, CO, CO2) and six sigma12 calculated and observed | none | IMG
+- M-3 | Nature 8 p. 299 | formula | D12 = (mu1/rho1 + mu2/rho2)/2 (eq. 6) | not an identity of (1), (4), (5): FLAG | IMG
+- M-4 | Nature 8 p. 300 | table | Table II, viscosities of four gases, three columns | none | IMG
+- M-5 | Nature 8 p. 300 | formula | l = 1/(sqrt2 pi s^2 N) (eq. 7), footnote on the law of velocities (Clausius) | none | IMG
+- M-6 | Nature 8 p. 300 | table | Table III, mean paths | O 500 and CO2 430 FLAG | IMG
+- M-7 | Nature 8 p. 300 | formula | epsilon = (pi/6) N s^3 (eq. 8); s = 6 sqrt2 epsilon l (eq. 9); epsilon' = rho0 b (eq. 10), b defined | b for each gas not printed | IMG
+- M-8 | Nature 8 p. 300 | table | Table IV, four diameters; mass of H molecule; N; N^(-1/3) | no inputs for m and N: FLAG | IMG
+- M-9 | Nature 8 p. 300 | judgement | the credit sentence (M23-2) | none | IMG
+- M-10 | Scientific Papers 2 pp. 343-350 | reprint | differences list (O 560; "very" omitted; spelling) | no editor's note | IMG (leaves 372, 374) + OCR
+- M-11 | Nature 8 pp. 437-439 | definitions | atom, molecule; the three ranks; the three kinds of diffusion; names (Democritus ... Herapath, Krönig, Clausius, Joule, Boltzmann) | none | IMG
+- M-12 | Nature 8 p. 440 | number | N "about nineteen million million million"; "conjectural" | no input | IMG
+- M-13 | Nature 8 p. 441 | table | Table of Molecular Data (every row) and Table of Diffusion (every row) | CO digits damaged | IMG + reprint OCR
+- M-14 | Phil. Mag. 36 pp. 132-141 | paper | Stoney: l, d = l/60, N = 10^18 per mm^3 | no diameter; no mass | IMG (5 pages) + OCR
+- M-15 | Phil. Mag. 36 pp. 138-139 | nomenclature | the eighth-metre ... unit-nine, eleventh-second | none | IMG p. 138, OCR p. 139
+- M-16 | Nature 1 pp. 551-553 | paper | Thomson: four arguments, bounds, mean distance in liquids and solids | "990" FLAG | IMG
+- M-17 | Nature 8 p. 300 footnote; Meyer 1879 | citation | L. Meyer, Ann. Chem. Pharm. Suppl. 5, pp. 129-147 | paper not opened | REC and web text
+- M-18 | Britannica 9th ed. vol. 3 "Atom" | credit and numbers | same credit sentence; 2 million in a row; 2 x 10^20 per mg | page not fixed | SEC and OCR
+- M-19 | `dates.py` | dates | Tue 14 Jul 1868; Thu 31 Mar 1870; Thu 14 and 21 Aug and 25 Sept 1873 | the Bradford day | script
+- M-20 | priority table | summary | see section "The priority table" | no search before Oct. 1865 | arithmetic
+
+## Maxwell report: Source 1. Maxwell, "On Loschmidt's Experiments on Diffusion in relation to the Kinetic Theory of Gases", Nature 8 (14 Aug. 1873) pp. 298-300 (required; first printing read on page images; reprint compared)
+
+**2. Head.** Title as printed (small capitals): "ON LOSCHMIDT'S EXPERIMENTS ON DIFFUSION IN RELATION TO THE KINETIC THEORY OF GASES", p. 298 (running head "NATURE [Aug. 14, 1873"); pp. 298, 299, 300; signed "J. CLERK-MAXWELL" at the end of p. 300. The paper begins on p. 298 below the end of an unsigned column that is signed "C." (the series "The Endowment of Research", Nature's own contents of issue 198). Nature 8, issue 198, Thursday 14 Aug. 1873 (weekday by `dates.py`). Item `paper-doi-10_1038_008298a0` (archive.org, Public Domain Mark; leaf = page - 298; page images 2245 x 3130; pages carry a "(c) 1873 Nature Publishing Group" line added by the scan). The Nature web record says "An Erratum to this article was published on 21 August 1873": Nature 8 p. 336, DOI 10.1038/008336a0, which names two original articles (10.1038/008298a0 and 10.1038/008307a0, the second a piece of H. W. Chisholm on weights and measures); **the text of the erratum was not opened** (the Nature page is behind a paywall; archive.org has no item for it). No date of reading or reception is printed: it is a periodical article, not a read paper.
+
+**Footnotes of the print (IMG):** p. 298 "* Brande's Journal for 1829, pt. ii., p. 74, 'On the Mobility of Gases,' Phil. Trans., 1863." (Graham; the Nature record prints "1853"/"1863" in its own reference list: the page image reads 1863); "† Sitzb. d. k. Akad. d. Wissensch, 10 März. 1870." (Loschmidt); p. 299 "Sitzb. d. k. Akad., Feb. 22, 1872" (Stefan); p. 300 "* Annalen d. Chemie u Pharmacie V. Supp. bd. 2, Heft (1867)" (L. Meyer; no page) and a note on the difference from Clausius's relation.
+
+**3. Symbols (the print's own).** D12 coefficient of diffusion of gas 1 into gas 2; V the mean square velocity of hydrogen, V = sqrt(3p/rho) = 185,900 cm/s at 0 C and 760 mm (value as printed; the printed text says the number is "185,900 centimetres per second"; the lecture of 25 Sept. says 1,859 metres per second); N number of molecules in unit volume; w1, w2 molecular weights (hydrogen = 1: the table uses 1, 16, 14, 22); s12 the distance of centres at an encounter of molecules 1 and 2; s = a diameter "of a molecule" (the print uses d and delta for the quantities in the unit of Loschmidt: s12 = a sigma12, d = a delta, sigma12 = (delta1 + delta2)/2); a^2 = (1/(2 sqrt(6 pi))) (V/N); l the mean path (eq. 7); epsilon (eq. 8) "the ideal coefficient of condensation"; epsilon' = rho0 b (eq. 10) the "actual" coefficient from Kopp's volume b of the molecule at the boiling point; mu the viscosity (Table II).
+
+**4. Page map (IMG).**
+
+p. 298: opens the paper; Maxwell's footnote to Graham (see above); text: Graham's experiments on the mobility of gases; Loschmidt "has recently made a series of most valuable and accurate experiments" (footnote: Sitzb. 10 März 1870). "These results I consider to be the most valuable hitherto obtained as data for the construction of a molecular theory of gases." No tie: the paper gives no letter and no meeting.
+
+p. 299: Stefan of Vienna (footnote Feb. 22, 1872): "the first experimental determination of the conductivity of air" (Maxwell's sense: the sentence as read; paraphrase). Maxwell's own numbers of 1865 on viscosity; Stokes, Baily, O. E. Meyer named as sources of the viscosity values. He says he is "unable to see any ground" for the formula of Loschmidt that takes the geometric mean of atomic weights (gap of Loschmidt, stated by Maxwell as a judgement in print). Equations: (1) D12 = (1/(2 sqrt(6 pi))) (V/N) sqrt(1/w1 + 1/w2) (1/s12^2); (2)-(5) s12 = a sigma12, a^2 = (1/(2 sqrt(6 pi))) V/N, sigma12^2 = (1/D12) sqrt(1/w1 + 1/w2); (6) D12 = (1/2)(mu1/rho1 + mu2/rho2) (the relation of diffusion to viscosity); Table I (below). Note under Table I: the numbers are "multiplied by 0.6 ... from the (metre-hour) measure employed by Loschmidt" (script: sqrt(3600/10^4) = 0.6).
+
+p. 300: Table II (viscosities); eq. (7) l = 1/(sqrt2 pi s^2 N) = (sqrt12/(sqrt(pi) V)) (1/delta^2) with a footnote that the difference from Clausius's relation of 1858 "arises from his assuming that all the molecules have equal velocities, while I suppose the velocities to be distributed according to the 'law of errors.'" (wording of the sentence copied from the image, see L-rows); Table III (mean paths); the wave-length of the hydrogen ray F, 4,861 tenth-metres, "about ten times the mean path of a molecule of carbonic oxide"; the credit sentence (below); eq. (8) epsilon = (pi/6) N s^3; eq. (9) s = 6 sqrt2 epsilon l; L. Meyer's comparison of "molecular volumes" with s^3 (footnote); eq. (10) epsilon' = rho0 b; the remark that Kopp's volumes are "estimated at the boiling-points ... a very arbitrary condition"; Faraday's oxides of potassium; "the smallest molecular volume of oxygen given by Kopp as derived from a comparison of the volume of tin with that of its oxide": b(O = 16) = 2.7 (both printings); Table IV; the mass of a hydrogen molecule 4.6 x 10^-24 gramme; N = 19 x 10^18 per cm^3 at 0 C and 760 mm; N^(-1/3) = 37 tenth-metres.
+
+**5. Tables (every row; first printing, IMG).**
+
+Table I (p. 299): delta(H) 1.739, delta(O) 2.283, delta(CO) 2.461, delta(CO2) 2.775. Pairs (calculated (delta1 + delta2)/2 / observed sigma12): H-O 2.011/1.992; H-CO 2.100/2.116; H-CO2 2.257/2.260; O-CO 2.372/2.375; O-CO2 2.529/2.545; CO-CO2 2.618/2.599. All six calculated values recompute (script, tolerance 5 x 10^-4); observed against calculated: -0.9 %, +0.8 %, +0.1 %, +0.1 %, +0.6 %, -0.7 %.
+
+Table II (p. 300), viscosity mu (cm-g-s units; columns Loschmidt / O. E. Meyer / Maxwell): H 0.000116 / 0.000134 / 0.000097; O 0.000270 / 0.000306 / -; CO 0.000217 / 0.000266 / -; CO2 0.000214 / 0.000231 / 0.000161. The Loschmidt column recomputes from mu = rho sqrt(2/w)/(0.6 delta)^2 with modern gas densities (not printed) within 3 % (script).
+
+Table III (p. 300), mean path l in tenth-metres at 0 C and 760 mm B: H 965, O "500", CO 482, CO2 430 in the first printing. The script finds l(H) 965.68 and l(CO) 482.18 from eq. (7), l(O) 560.30 and l(CO2) 379.23. **FLAG, two rows**: the first printing's O (500) and CO2 (430) do not follow from eq. (7) and the delta of Table I. The reprint of 1890 prints O 560 (silent correction, IMG leaf 372); CO2 430 stays in both printings; the table of 25 Sept. 1873 prints O 560, CO2 379 (Source 2). The "Erratum" of 21 Aug. 1873 (Nature 8 p. 336) names this article: **it is not known whether it corrected 500 or 430** (text not opened).
+
+Table IV (p. 300), diameters s in tenth-metres: H 5.8, O 7.6, CO 8.3, CO2 9.3. Implied epsilon from eq. (9) with the printed l: H 7.08 x 10^-4, O 1.79 x 10^-3, CO 2.03 x 10^-3, CO2 2.55 x 10^-3. With rho0 = 8.99 x 10^-5 g/cm^3 (modern value; not printed in this paper) the implied b are 7.88, 19.9, 22.6, 28.4 cm^3. **FLAG:** the one b the paper prints, b(O = 16) = 2.7 (from Kopp's tin oxide), gives epsilon' = rho0 b = 2.43 x 10^-4 and s(O) = 6 sqrt2 epsilon' l = 1.03 tenth-metres, not 7.6; the b needed for 7.6 is 19.9, a ratio of 7.4. The paper does not print how the four epsilon values of Table IV follow from Kopp's volumes (gap).
+
+**6. Chain of R13 (diameter, mass, N).** (a) Diffusion data of Loschmidt (1870) give sigma12 (eq. 5) and with Table I the delta of each gas. Follows (Table I). (b) The mean path l from eq. (7) with V = 185,900 cm/s and the 0.6 factor: follows for H and CO, does not for O and CO2 in the first printing (FLAG above). (c) [The print defines b, p. 300: "The "molecular volume" of a substance here spoken of is the volume in cubic centimetres of as much of the substance in the liquid state as contains as many molecules as one gramme of hydrogen. Hence if rho0 denote the density of hydrogen, and b the molecular volume of a substance, the actual coefficient of condensation is epsilon' = rho0 b" (OCR of the page, checked on the image; and "on this assumption" in the mass sentence is b(O = 16) = 2.7). Under this definition the printed b(O = 16) = 2.7 gives epsilon' = 2.7 x 0.00008954 = 2.42 x 10^-4 with the density of hydrogen that the lecture of 25 Sept. prints (p. 438).] The diameter s = 6 sqrt2 epsilon l (eq. 9, the relation of Loschmidt in Maxwell's own form of l): epsilon from L. Meyer's comparison with Kopp's molecular volumes (footnote) and eq. (10): **gap** (b for hydrogen, nitrogen, carbon, only oxygen's b is named). (d) The mass 4.6 x 10^-24 g of a hydrogen molecule and N = 19 x 10^18 per cm^3: **the paper prints no formula and no inputs for these two numbers**; N = rho0/m with the density of hydrogen the lecture prints (0.00008954 g/cm^3) and m = 4.6 x 10^-24 g gives 1.95 x 10^19 (within 2.5 % of 19 x 10^18); from V = sqrt(3p/rho) with p = 76 cm Hg: 1.91 x 10^19. N^(-1/3) = 37.5 tenth-metres (printed 37, follows from N). (e) **FLAG: the printed s, l and N do not satisfy eq. (7).** N derived from the printed s and l: 6.93 x 10^18 for H (printed/derived 2.74), 7.79 x 10^18 O, 6.78 x 10^18 CO, 6.05 x 10^18 CO2; with the printed N and l(H), s(H) = 3.5 tenth-metres (not 5.8, ratio 1.66); with printed N and s(H), l = 352 (not 965); epsilon from eq. (8) with printed N and s(H) is 1.94 x 10^-3 against 7.08 x 10^-4 implied by eq. (9) (ratio 2.74). So **the paper contains no consistent path from (l, s) to the printed N and m.** (f) **FLAG, eq. (6):** D12 = (1/2)(mu1/rho1 + mu2/rho2) is not an identity of (1), (4), (5); it differs from (1) with (5) by 5.0 % (H,O), 26.3 % (H,CO2), 4.1 % (O,CO2) with w = 1, 16, 22. (g) **Table of 25 Sept. 1873** (Source 2): the same l, s, m, N, with the CO2 mean path corrected to 379.
+
+**7. Inputs from other persons.** Loschmidt: diffusion data (Sitzb. 10 Mar. 1870; the six D12 of the Table of Diffusion are the "observed" column) and the relation "as the volume of a gas is to the combined volume of the molecules" (as Maxwell words it in Source 2; in this paper eq. (8)-(9)); Graham (mobility of gases, transpiration), O. E. Meyer (viscosity), Stokes and Baily (pendulum), Stefan (conduction), Clausius (the mean path, with the difference on the law of velocities), L. Meyer and Kopp (molecular volumes), Faraday (potassium oxides). No person is named for a number per volume.
+
+**The credit sentence (R14; copied from the page image p. 300, and from leaf 372 of the reprint; class: judgement in print):** "Prof. Loschmidt himself, in his paper "Zur Grösse der Luftmoleclile" (Acad. Vienna, Oct. 12, 1865), was the first to make this attempt. Independently of him and of each other, Mr. G. J. Stoney (Phil. Mag. Aug. 1868), and Sir W. Thomson (Nature, March 31, 1870), have made similar calculations. We shall follow the track of Prof. Loschmidt." The antecedent of "this attempt" is "to inquire into the actual size of the molecules". The citations give no volume and no page for Stoney, and the date, not the number, for Thomson. **No number per volume is credited to anyone; Maxwell prints N himself.** The title of Loschmidt's paper is printed "Luftmoleclile" in the quotation (the letters "cu" of "Molecüle" read "cli" on the image; the quote above keeps the print's letters).
+
+**Reprint (Scientific Papers vol. 2, 1890, paper LIX, "[From Nature, Vol. VIII.]", pp. 343-350; `scientificpapers02maxwuoft`, leaf = page + 24 at pp. 336-350: tested at p. 336 = leaf 360, p. 348 = leaf 372, p. 350 = leaf 374; the rule "page + 10" of the chapter 22 note does not hold here).** Differences found (OCR comparison of the whole text, images at leaves 372 and 374): spelling (co-efficient to coefficient, show to shew); "appear to be very consistent" becomes "appear to be consistent" (the word "very" omitted); Table III oxygen 500 becomes 560 (silent: the reprint has no note); the credit sentence reads "Mr G. J. Stoney (Phil. Mag., Aug. 1868)" (punctuation of the citation changed); p. 350 b(O = 16) = 2.7, Table IV and N the same as the first printing. No editor's notes in the OCR of the paper (type R: none). A second reprint, Les Mondes 32 (1873) pp. 164-171, and the French reading are listed by the Clerk Maxwell Foundation bibliography; **not opened**.
+
+## Maxwell report: Source 2. Maxwell, "Molecules" (the lecture at Bradford), Nature 8 (25 Sept. 1873) pp. 437-441 (required; all five pages read on page images; reprint Scientific Papers vol. 2 pp. 361-378 compared on the table page)
+
+**2. Head.** "MOLECULES*" (italic capitals, p. 437, running head "Sept. 25, 1873] NATURE 437"); footnote on p. 437: "* Lecture delivered before the British Association at Bradford, by Prof. Clerk-Maxwell, F.R.S." The text is unsigned on p. 441 (no author line at the end; the author is named only by the footnote of p. 437 and the Nature record, "no creator" on archive.org). pp. 437-441; the lecture ends on p. 441 above the table and "FUEL*" (the lecture of Siemens, footnote "Lecture delivered before the British Association at Bradford, by Dr. Siemens"). Item `paper-doi-10_1038_008437a0` (leaf = page - 437). Thursday 25 Sept. 1873 (`dates.py`). **The date of delivery at Bradford is not printed on these pages** (the British Association met at Bradford in Sept. 1873: the dates of the meeting and of the lecture were not searched: gap). Other prints listed by the Clerk Maxwell Foundation bibliography: Phil. Mag. 46 (1873) pp. 453-469 ("A discourse on molecules"); Les Mondes 32 (1873) pp. 311-316, 409-420; Pharmaceutical Journal 4 (1874): **not opened**.
+
+**3. Symbols.** The lecture uses words, not letters. Units: tenth-metre (1 tenth-metre = 10^-10 m: the table title "Diameter, tenth-metre"; Stoney's "tenth-metre" nomenclature of 1868 is not named); "twenty-fifth grammes" (10^-25 g); velocities in metres per second at 0 C; "(hydrogen = 1)" for the molecular mass (H 1, O 16, CO 14, CO2 22: half the molecular weights of the chemists, as in Source 1).
+
+**4. Page map (IMG).**
+
+p. 437: definitions. "An atom is a body which cannot be cut in two. A molecule is the smallest possible portion of a particular substance. No one has ever seen or handled a single molecule. Molecular science, therefore, is one of those branches of study which deal with things invisible and imperceptible by our senses, and which cannot be subjected to direct experiment." Democritus, Anaxagoras (Homoiomereia), Johnson's Dictionary (the word molecule "does not occur"); "every atom is a molecule" (the definition that every substance has its own molecule, an atom being the molecule of an elementary substance: "Since, therefore, every molecule is not an atom, but every atom is a molecule, I shall use the word molecule as the more general term."); Lucretius; the old atomic theory; Daniel Bernoulli "first suspected"; Lesage of Geneva; Herapath, "Mathematical Physics" (the sentence continues on p. 438: published in 1847).
+
+p. 438: Herapath 1847; Joule "calculated the actual velocity of the molecules of hydrogen"; Krönig ("a paper by Krönig, which does not, however, so far as I can see, contain any improvement on what had gone before"); Clausius ("to him we owe a very large part of what has been since accomplished"); Boyle; "The proof of this dynamical theorem, in which I claim the priority, has recently been greatly developed and improved by Dr. Ludwig Boltzmann. The most important consequence which flows from it is that a cubic centimetre of every gas at standard temperature and pressure contains the same number of molecules. This is the dynamical explanation of Gay Lussac's law of the equivalent volumes of gases." (the theorem: equal mean energy of motion for molecules of different mass.) "A cubic centimetre of hydrogen, at the temperature of melting ice and at a pressure of one atmosphere, weighs 0.00008954 grammes ... This is the calculation which was first made by Dr. Joule, and the result is 1,859 metres per second." (rms hydrogen); "seventeen miles in a minute"; ammonia "velocity of six hundred metres per second"; Priestley, Dalton, Graham on diffusion; "Still more recently the rates of diffusion of gases into each other have been measured with great precision by Prof. Loschmidt of Vienna." (the sentence names no paper and no year here); description of Loschmidt's apparatus in the lecture's words (two vertical tubes, lighter gas above, a sliding valve, "an hour or so"); the bees' illustration of diffusion.
+
+p. 439: the three kinds of diffusion (matter, momentum, energy); Graham, Oscar Meyer and Maxwell on viscosity ("their absolute values have been deduced from experiments on the oscillation of discs by Oscar Meyer and myself"); Stefan of Vienna on the conduction of air "in striking agreement with the value predicted by the theory"; the mean path (Clausius "who first gave us precise ideas about the motion of agitation of molecules, calls this distance the mean path of a molecule. I have calculated, from Prof. Loschmidt's diffusion experiments, the mean path of the molecules of four well-known gases ... given in the table ... Roughly speaking, it is about the tenth part of the length of a wave of light"; "I have calculated the number of collisions which each must undergo in a second ... reckoned by thousands of millions"); liquids (copper sulphate; "The rate of diffusion of a solution of sugar has been carefully observed by Voit. Comparing his results with those of Loschmidt on gases, we find that about as much diffusion takes place in a second in gases as requires a day in liquids."); the three ranks: "To the first rank belong the relative masses of the molecules of different gases, and their velocities in metres per second. These data are obtained from experiments on the pressure and density of gases, and are known to a high degree of precision." "In the second rank we must place the relative size of the molecules of different gases, the length of their mean paths, and the number of collisions in a second. These quantities are deduced from experiments on the three kinds of diffusion. Their received values must be regarded as rough approximations till the methods of experimenting are greatly improved." "There is another set of quantities which we must place in the third rank, because our knowledge of them is neither precise, as in the first rank, nor approximate, as in the second, but is only as yet of the nature of a probable conjecture. These are the absolute mass of a molecule, its absolute diameter, and the number of molecules in a cubic centimetre."; "This conjecture has been put to the test by Lorenz Meyer, who has compared the densities of different liquids with the calculated relative densities of the molecules of their vapours, and has found a remarkable correspondence between them."; "Now Loschmidt has deduced from the dynamical theory the" (sentence continues p. 440).
+
+p. 440: "following remarkable proportion:--As the volume of a gas is to the combined volume of all the molecules contained in it, so is the mean path of a molecule to one-eighth of the diameter of a molecule." Then: "Assuming that the volume of the substance, when reduced to the liquid form, is not much greater than the combined volume of the molecules, we obtain from this proportion the diameter of a molecule. In this way Loschmidt, in 1865, made the first estimate of the diameter of a molecule. Independently of him and of each other, Mr. Stoney in 1868, and Sir W. Thomson in 1870, published results of a similar kind, those of Thomson being deduced not only in this way, but from considerations derived from the thickness of soap bubbles, and from the electric properties of metals." "According to the table, which I have calculated from Loschmidt's data, the size of the molecules of hydrogen is such that about two million of them in a row would occupy a millimetre, and a million million million million of them would weigh between four and five grammes." "In a cubic centimetre of any gas at standard pressure and temperature there are about nineteen million million million molecules. All these numbers of the third rank are, I need not tell you, to be regarded as at present conjectural. In order to warrant us in putting any confidence in numbers obtained in this way, we should have to compare together a greater number of independent data than we have as yet obtained, and to show that they lead to consistent results." Then the turn to the statistical method (Section F, the census, "the historical and the statistical method"), the molecule as a unit that is "absolutely unalterable", the hydrogen of the stars, the argument against evolution, the metre of the Archives at Paris, the double royal cubit of Karnac.
+
+p. 441 (top): the end of the lecture ("... but the materials of which heaven and earth consist."), then the Table of Molecular Data and the Table of Diffusion (right column), then "FUEL*".
+
+**5. Tables (every row; page image p. 441, zoom 2.6; reprint OCR for the digits that are damaged on the scan).**
+
+"Table of Molecular Data" (the print's head letters are damaged on the scan: "Table of Mol[e]cular D[a]ta"). Columns: Hydrogen, Oxygen, Carbonic oxide, Carbonic acid. Rows with the ranks as printed in the left margin: "Mass of molecule (hydrogen = 1)": 1, 16, 14, 22. Rank I: "Velocity (of mean square), metres per second at 0 C.": 1859, 465, 497, 396 (CO "4?7" and CO2 "39?" are damaged on the scan; the reprint OCR reads 497 and 396). Rank II: "Mean path, tenth-metres.": 965, 560, 482, 379; "Collisions in a second, (millions)": 17750, 7646, 9489, 9720 (the CO digits damaged on the scan; reprint OCR 9489). Rank III: "Diameter, tenth-metre": 5.8, 7.6, 8.3, 9.3; "Mass, twenty-fifth-grammes.": 46, 736, "64?" (reprint OCR: 644), 1012. The ranks as printed: Rank I opposite the first two rows, Rank II opposite mean path and collisions, Rank III opposite diameter and mass; the lecture's sentences define the ranks (p. 439, copied above); "conjectural" is the sentence of p. 440. **The table does not print the number per cubic centimetre**; it is given in the text only.
+
+"Table of Diffusion: (centimetre)^2/second measure." Columns "Calculated", "Observed." Rows: H & O 0.7086, 0.7214; H & CO 0.6519, 0.6422; H & CO2 0.5575, 0.5558; O & CO 0.1807, 0.1802; O & CO2 0.1427, 0.1409; CO & CO2 0.1386, 0.1406 (bracket: "Diffusion of matter observed by Loschmidt."); H 1.2990, 1.49; O 0.1884, 0.213; CO 0.1748, 0.212; CO2 0.1087, 0.117 (bracket: "Diffusion of momentum Graham and Meyer."); Air -, 0.256; Copper -, 1.077; Iron -, 0.183 (bracket: "Diffusion of temperature observed by Stefan."); "Cane sugar in water 0.00000365 / Diffusion in a day 0.3144" (bracket "Voit."); "Salt in water . . 0.00000116" ("Fick."). (Digits as read: copper 1.077 and iron 0.183 "0 183" on the scan.)
+
+**Recomputation (script `maxwell1873.py`, section 'Molecules').** v_rms = 1859/sqrt(w): ok to 0.09 %. Mean path = 965 (delta_H/delta_g)^2 from Table I: ok to 0.04 %. Mass = 46 w: ok (CO 644 against 641 not printed; the scan is damaged). Collisions = (mean speed sqrt(8/(3 pi)) v_rms)/l: ok to 1.0 % (the factor is not printed; the largest difference is CO2, 9720 against 9626). N = rho_H/m with 0.00008954 and 4.6 x 10^-24: 1.95 x 10^19 (2.5 % from 19 x 10^18). "About two million in a row": 1 mm/5.8 tenth-metres = 1.72 x 10^6 (14 % from 2 x 10^6; "about"). "Between four and five grammes": 10^24 x 4.6 x 10^-24 g = 4.6 g. The six "calculated" diffusion values recompute from sqrt(1/w1 + 1/w2)/(0.6 sigma12)^2 to 0.1 %. The four "calculated" momentum values recompute to 0.06 % for H, O and CO2; **FLAG: CO, 0.1748 printed against 0.1733 recomputed (0.83 %)**. The "observed" six matter-diffusion values are those that the Appendix of the *Theory of Heat* prints for Loschmidt (OCR).
+
+**6. Chain.** The lecture gives the chain in words: mean path from diffusion (Loschmidt), then the proportion of Loschmidt, then (with the liquid volume as the volume of the molecules) the diameter, then "calculated from Loschmidt's data" the size, the mass and N. **It prints no input for the mass or for N**; the chain is the one of Source 1, with the same flags (the printed s, l and N do not satisfy eq. (7); b(O = 16) = 2.7 does not give 7.6). The mean path of CO2 is 379 here and 430 in Nature of 14 Aug.; that of O is 560 here and 500 in the first printing of 14 Aug.
+
+**7. Inputs and names.** Named with a result: Loschmidt (diffusion data; the proportion; "the first estimate of the diameter of a molecule" in 1865), Stoney (1868) and Thomson (1870) (results "of a similar kind"), Joule (1,859 m/s), Boltzmann (the theorem on equal energy; "I claim the priority"), Clausius (mean path), Graham, O. Meyer, Stefan, Voit, Fick (diffusion rows), Lorenz Meyer (liquid and vapour densities: "Lorenz", as the print spells the name), Krönig, Herapath, Bernoulli, Lesage. No Kopp in this lecture. Maxwell prints no source for N; the sentence "calculated from Loschmidt's data" is the only attribution.
+
+**Words (extra rule E).** "atom", "molecule" (defined p. 437); the diameter of a molecule; "the first estimate of the diameter"; "conjectural" (p. 440: "to be regarded as at present conjectural"); the mean path (Clausius's word, p. 439); "Rank" (the table). No "Loschmidt'sche Zahl".
+
+**Reprint (Scientific Papers vol. 2, pp. 361-378, paper LXII "Molecules. A Lecture"; the Table of Molecular Data is on the last page of the paper, p. 378 by inference: the OCR head reads "MOLECULES." with the number as "178" and the paper ends at p. 378; the image of that page was not opened).** Compared: the OCR of the table page (digits above, CO mass 644, CO velocity 497, CO collisions 9489, CO2 mean path 379). The full text of the reprint was not compared word for word with the first printing (survey: table page only; reason: the brief names the table page; the lecture's text on pp. 437-441 of the first printing is the source for the quotations above).
+
+## Maxwell report: Source 3. Stoney, "The Internal Motions of Gases compared with the Motions of Waves of Light", Phil. Mag. (4) 36 (1868) pp. 132-141 (survey-plus: the whole paper read in OCR; pp. 132, 137, 138, 140 and 141 read on page images; BHL scan, text and checking images only)
+
+**Rights.** The scan is `londonedinburg4361868lond` (BHL/archive.org, no licence field in the metadata read; BHL's Phil. Mag. volumes are marked CC BY-NC in the brief): **text and checking images only; no image of it goes into the book** (hard rule 1). Leaf = page + 16 in `page_numbers.json`; the image URL index n = page + 13 (tested at pp. 132, 138, 140, 141, 142).
+
+**2. Head (IMG p. 132).** "[ 132 ]" / "XVIII. The Internal Motions of Gases compared with the Motions of Waves of Light. By G. Johnstone Stoney, M.A., F.R.S." / "To the Editors of the Philosophical Magazine and Journal." / "Gentlemen," "Dublin, July 14, 1868." (Tuesday: `dates.py`). Opening: "The following pages are a collateral inquiry in a memoir on the Constitution of the Atmospheres of the Sun and Stars, which was sent to the Royal Society in May of last year. They are now separated, as it has appeared desirable to shorten that memoir. Could you spare space for them in the Philosophical Magazine? Their aim is to make quantitative estimates in regard to the internal motions of gases, which, though rough, may suffice for a preliminary comparison of these motions with the motions of the waves of light." The paper is a letter to the editors; it has numbered sections 1 to 9 and ends on p. 141 (top of the page, nine lines and a footnote); the next paper (J. Croll) begins on p. 141. The number of the issue that holds it is not on the pages read; Maxwell (1873) cites "Phil. Mag. Aug. 1868"; the contents list of the volume gives the paper as number XVIII, p. 132 (OCR of the contents). The same volume's no. 245 is "Dec. 1868" (page 450 head, OCR).
+
+**3. Symbols.** d = "the mean distance at which the molecules are spaced" (section 2, p. 133); l = "the average length to which a molecule can travel before it becomes engaged with another molecule" (the mean path); the units are the author's own decimal nomenclature, defined in the footnote of p. 138-139: the n-th-metre = a metre divided by 10^n ("a fourth-metre meaning a metre divided by 10^4"), so that an eighth-metre = 10^-8 m, a ninth-metre = 10^-9 m = "the millionth part of a millimetre"; "unit-eighteen" = 10^18 ("a unit multiplied by 10^n": "unit-nine" = 10^9; "eleventh-second" = 10^-11 s); "metre-five" = 10^5 m.
+
+**4. Page map.**
+
+pp. 132-133 (IMG p. 132; OCR p. 133): the hypothesis that "the lines of motion within gaseous molecules are or resemble orbits"; the footnote on the dynamical theory of gases and a "negative proof" that no statical theory of gases is possible (pressure would vary as the square of the density); the reference for it "Proceedings of the Royal Irish Academy, vol. vi. (1858) p. 37". Section 1: gases "appear to consist of molecules moving about actively and irregularly in all directions"; "many facts in physics and chemistry lead irresistibly to the conclusion that the molecules are resolvable into simpler elements; and the probability distinctly is that each in most gases is a highly complex system".
+
+pp. 133-136 (OCR): sections 2 to 6 (the effect of temperature and expansion on d and l; the two kinds of molecular motion; the dilated spectral lines; "the number of molecules per cubic millimetre is known to be the same in all perfect gases when taken at the same temperature and pressure", section 6, p. 137). **The unit is the cubic millimetre.**
+
+p. 137 (IMG): section 7: "Very accurate measures have been effected of several of the minute magnitudes concerned in the phenomena of light; but these are the only determinations yet made in molecular physics upon which we can fully rely." Section 8: Clausius's mean velocity "485 sqrt(T/(273 rho)) metres per second", T the absolute temperature in Centigrade degrees, rho the specific gravity relative to air, with a footnote (OCR) that "the mean velocity so defined is not the arithmetic mean of the values of v, but the square root of the arithmetic mean of the [squares: OCR reads 'values of v'] ..." and "Phil. Mag. 1857, vol. xiv. p. 124".
+
+p. 138 (IMG): "Again, Professor Maxwell has deduced from observations on the viscosity of gases, and also from the rate of diffusion of olefiant gas into air, the mean length of the path which a molecule of air describes between successive collisions. It is, at the temperature of 15 C. and the pressure of an atmosphere, about 7 eighth-metres, using the term eighth-metre as a convenient abbreviation of the 1/10^8-th part of a metre." Footnote: "The length of the mean excursions of the molecules deduced by Maxwell from a determination of the coefficient of viscosity of air which Stokes obtained from Baily's pendulum-experiments is 5.7 VIIIth-metres (Phil. Mag. 1860, vol. xix. p. 32). From an experiment of Graham's on the rate of the diffusion of olefiant gas (a gas of nearly the same specific gravity as air) into air, he deduces the value 6.5 VIIIth-metres (Phil. Mag. 1860, vol. xx. p. 31). Recent experiments by Maxwell himself on the viscosity of air (Phil. Trans. 1866, p. 258) assign the value 10.6 VIIIth-metres. These determinations are very different; but even greater discrepancies would be of little moment where our object is merely to gain some insight into the order of magnitudes ... The mean of the values obtained by the two methods is 7.3 VIIIth-metres." (the last lines of the footnote read on OCR; the first three values on the image.) The script reproduces 7.3 as (mean of the two viscosity values + the diffusion value)/2 = 7.325; no other pairing gives 7.3.
+
+p. 139 (OCR): "This is about the ninth part of the wave-length of the ray D"; the path "is deflected about 7 unit-nines of times in a second" and "the mean duration of each of its little rectilinear excursions is about 14 eleventh-seconds"; "more than 50,000 times the vastly shorter period that suffices for a double vibration of red light, and ... 100,000 times the duration of a double vibration of the extreme violet ray" (script: 54,900 and 108,100). The long footnote on the nomenclature, with the mean distance of the sun as "14.74 metre-tens" and the parallax distance "3.04 m. XVI", and Foucault's velocity of light "29.8 m. VII" per second.
+
+p. 140 (IMG for sections 8-9): "we are forced to conclude that, on the average, something like from fifty to one hundred thousand of these little orbital revolutions are executed between two consecutive collisions." Section 9: "Again, Clausius has shown that it is consistent with what we know of the most perfect gases to suppose d, the mean distance between the molecules, to be about 1/60 of l, the length of the mean excursion of a molecule between its collisions; and it is, at all events, not likely that it is much more than 1/60 in the gases experimented on by Professor Maxwell." (the sentence runs over p. 140-141; the fraction 1/60 read on the image twice; the reference on p. 140 is "Pogg. Ann. 1858, vol. iii. p. 251; or Phil. Mag. 1859, vol. xvii. p. 89" as the image prints it.)
+
+p. 141 (IMG): "Hence the mean distance at ordinary temperatures and pressures is probably of the same order as a ninth-metre, which is the millionth part of a millimetre. It is therefore probable that there are not fewer than something like a unit-eighteen of molecules in each cubic millimetre of a gas at ordinary temperatures and pressures*." Footnote: "Hence we may see how entirely remote from a state of emptiness that which usually passes under the name of a vacuum chamber really is. If there be a unit-eighteen of molecules in every cubic millimetre of the air about us, there will remain a unit-XV in every cubic millimetre of the best vacuums of our ordinary air-pumps. The molecules are still closely packed, within about an eighth-metre of one another; i. e. there are about sixty of them in a wave-length of orange light." The text ends here.
+
+**5. Numbers (all the numbers that the paper prints about size and number).** Mean path of air 7 eighth-metres = 7 x 10^-8 m (5.7, 6.5, 10.6 as the three inputs of Maxwell). Mean distance d between molecules: "of the same order as a ninth-metre" = 10^-9 m = 10^-6 mm (from d = l/60 = 1.17 x 10^-9 m). **Number per volume: "not fewer than something like a unit-eighteen" per cubic millimetre = 10^18 per mm^3 = 10^21 per cm^3 (p. 141).** The paper prints **no diameter of a molecule, no mass of a molecule and no volume of a liquid**; it does not take the volume of the liquid (Loschmidt's step); it takes the spacing d/l = 1/60 from Clausius. Section 6 says that the number of molecules per cubic millimetre is the same for all perfect gases (the theorem), as a consequence of "the masses of the molecules are in most simple gases proportional to what chemists call their atomic weights".
+
+**6. Chain (script `thomson1870.py`, part 1).** l = 7 x 10^-8 m (follows from the footnote: 7.3 rounded) -> d = l/60 = 1.17 x 10^-9 m (the 1/60 is from Clausius, 1858, cited) -> d "of the same order as" 10^-9 m -> N = 1/d^3 with d = 10^-6 mm = 10^18 per mm^3. With d = l/60 itself N = 6.3 x 10^17 per mm^3 (not printed; the print rounds up to 10^18 and writes "not fewer than"). The velocity 498 m/s (formula at 15 C for air), the deflections per second 7.1 x 10^9 (print "about 7 unit-nines"), the excursion 14.05 eleventh-seconds (print 14): ok. The footnote of p. 141: 10^15 per mm^3 gives a spacing (mm^3/10^15)^(1/3) = 10^-5 mm = 10^-8 m "an eighth-metre"; sixty of them in 6 x 10^-7 m (orange): ok.
+
+**Comparison with the other prints (arithmetic only).** Stoney's N is 52.6 times Maxwell's of 1873 (19 x 10^18 per cm^3) and 1/6 of Thomson's upper bound (6 x 10^21 per cm^3); Stoney's number is 1,155 times the 866 x 10^12 per mm^3 of Loschmidt's abstract (the Anzeiger of 12 Oct. 1865; `ch23-loschmidt.md` reconstructs the 866 x 10^12 as 10^18/1155, so Stoney's gas figure equals the figure that the reconstruction attributes to Loschmidt's liquid at the same spacing of one millionth of a millimetre: a reconstruction, not a quotation). **The two bounds of the two prints disagree with Maxwell's N**: Stoney's "not fewer than" 10^21 per cm^3 lies above Maxwell's 1.9 x 10^19 per cm^3.
+
+**7. Inputs and names.** Clausius (the mean velocity; the d/l ratio; the dynamical theory), Maxwell (the mean path: three values with page references to Phil. Mag. 1860 and Phil. Trans. 1866), Stokes and Baily (viscosity of air, via Maxwell), Graham (olefiant gas diffusion), Lorenz and Riemann (light as an electrical phenomenon, p. 132), Plucker (spectrum of nitrogen, OCR footnote p. 137), Foucault (light speed, footnote p. 139). **Loschmidt: not named** (OCR search of the paper's pages 132-141, and the images of pp. 132, 137, 138, 140 and 141 read; pp. 133-136 and 139 by OCR only). **Kopp: not named. Thomson: not named** (the paper is of 1868; Thomson's print is of 1870). No tie of Stoney to Loschmidt is printed.
+
+**Words.** "molecule", "mean distance", "excursion", "perturbation", "vis viva"; "diameter": not used in sections 8-9; "atom" is used for a part of a molecule (p. 135: "an atom of the molecule"), contrary to Maxwell's 1873 usage in which an atom is the molecule of an element.
+
+## Maxwell report: Source 4. W. Thomson, "The Size of Atoms", Nature 1 (31 March 1870) pp. 551-553 (required; all three pages read on page images; archive.org item `paper-doi-10_1038_001551a0`, Public Domain Mark; leaf = page - 551; images 2196 x 3166)
+
+**2. Head.** p. 551: running head "NATURE" and the page number "551"; below it the issue date line "THURSDAY MARCH 31, 1870" (Thursday: `dates.py`); title "THE SIZE OF ATOMS" (italic capitals). The paper begins at the head of p. 551 and ends on p. 553 with the initials "W. T." (no name is printed); it is followed on the same page by a different item, "FRESENIUS'S ANALYSIS" (a review). **The initials are identified only by Maxwell**: "Sir W. Thomson (Nature, March 31, 1870)" (Source 1, p. 300; Source 2, p. 440); the Nature record gives "W. T." as the creator on archive.org. The paper is a signed article in a weekly, not a read paper; it states no date of reading and no source of its first experiments except that "By experiments on the contact electricity of metals made eight or ten years ago, and described in a letter to Dr. Joule, which was published in the Proceedings of the Literary and Philosophical Society of Manchester".
+
+**3. Symbols.** Words and fractions; units: centimetre, millimetre, gramme weight, centimetre-gramme (work), degree centigrade; "ten-thousand-millionths" etc. as printed. d = the diameter of a molecule defined on p. 553: "Having defined the radius of a gaseous molecule [as half the average shortest distance reached in a vast number of collisions] ... I call the double of the radius the diameter; and the volume of a globe of the same radius or diameter I call the volume of the molecule." (the text says the definition he adopts "is not precisely this, but is chosen so as to make as simple as possible the statement I have to make of a combination of the results of Clausius and Maxwell").
+
+**4. Page map and the four arguments (IMG).**
+
+**p. 551, opening.** "The idea of an atom has been so constantly associated with incredible assumptions of infinite strength, absolute rigidity, mystical actions at a distance, and indivisibility, that chemists and many other reasonable naturalists of modern times, losing all patience with it, have dismissed it to the realms of metaphysics, and made it smaller than 'anything we can conceive.' ..." The paper has **no reference to a print by Loschmidt or Stoney**.
+
+**Argument 1, optical dynamics (p. 551).** Cauchy's "sphere of sensible molecular action" is comparable with the wave-length of light; "contiguous cubes" of water of one thousandth of a centimetre breadth are alike, cubes of one ten-millionth of a centimetre "must be very sensibly different"; the brickwork illustration (two adjacent lengths of 20,000 centimetres contain 999 bricks and two half bricks, and 1,000 bricks; lengths of 40 centimetres, one brick and two half bricks, and two bricks). Conclusion: "optical dynamics leaves no alternative but to admit that the diameter of a molecule, or the distance from the centre of a molecule to the centre of a contiguous molecule in glass, water, or any other of our transparent liquids and solids, exceeds a ten-thousandth of the wave-length, or a two-hundred-millionth of a centimetre." (a **lower** bound: the script gives a wave-length of 5 x 10^-5 cm.)
+
+**Argument 2, contact electricity (pp. 551-552).** Measurements "published in the Proceedings of the Royal Society for 1860": the attraction between parallel plates of one metal held at a distance small against their diameters, connected with a galvanic element of about "three-quarters of the electro-motive force of a Daniel's element": "two ten-thousand-millionths of a gramme weight per area of the opposed surfaces equal to the square of the distance between them". Plates of zinc and copper of 1 cm^2 and 1/100,000 cm thick, at 1/100,000 cm apart: a force of 2 grammes weight, a work of two hundred-thousandths of a centimetre-gramme per pair; a pile of 50,001 zinc and 50,000 copper plates: 2 centimetre-grammes; "The whole mass of metal is eight grammes. Hence the amount of work is a quarter of a centimetre-gramme per gramme of metal. Now 4,030 centimetre-grammes of work, according to Joule's dynamical equivalent of heat is the amount required to warm a gramme of zinc or copper by one degree centigrade. Hence the work done by the electric attraction could warm the substance by only 1/16120 of a degree." With each piece a hundred-millionth of a centimetre thick: "The work would be increased a millionfold ... The heat equivalent would therefore be enough to raise the temperature of the material by 62 degrees." "This is barely, if at all, admissible, according to our present knowledge, or, rather, want of knowledge, regarding the heat of combination of zinc and copper." With four-hundred-millionth: sixteen-fold: "It would therefore be 990 times as much as that required to warm the mass by 10 cent., which is very much more than can possibly be produced by zinc and copper in entering into molecular combination." Conclusion (p. 552): "Hence plates of zinc and copper of a three-hundred-millionth of a centimetre thick, placed close together alternately, form a near approximation to a chemical combination, if indeed such thin plates could be made without splitting atoms." Script: the quarter centimetre-gramme, 1/16120, 62 degrees recompute. **FLAG: the printed "990 times ... 10 cent." against the recomputed 992.5 degrees, i.e. 992.5 times the heat for 1 degree and 99.25 times the heat for 10 degrees**: the printed count agrees with the number of degrees, not with the ratio to 10 degrees (the image prints "10 cent."). The paper's conclusion needs the thickness of 1/(3 x 10^8) cm; at that thickness the same scaling gives 558 degrees (not printed). **Not a number per volume and not a diameter in this argument.**
+
+**Argument 3, soap film (p. 552).** Capillary ascent of water gives a contractile force of "about sixteen milligrammes weight per millimetre of breadth"; "I have proved from the second law of thermodynamics that about half as much more energy, in the shape of heat, must be given to the film" (his article of April 1858 in the Proceedings of the Royal Society, cited); "the intrinsic energy of a mass of water in the shape of a film kept at constant temperature increases by twenty-four milligramme-millimetres for every square millimetre added to its area." A film of 1 mm thickness stretched 10,001 fold: 240,000 millimetre-milligrammes per milligramme; "more than half a degree centigrade" (script: 0.566 degrees with a J of 42,400 g-cm not printed); the film then 1/10,000 mm thick, as the black spot of a bubble; stretched to a twenty-millionth of a millimetre, 2,000 times more work, "1,130 times the quantity required to raise the temperature of the liquid by one degree centigrade". "The conclusion is unavoidable, that a water-film falls off greatly in its contractile force before it is reduced to a thickness of a twenty-millionth of a millimetre ... It is therefore probable that there are not several molecules in a thickness of a twenty-millionth of a millimetre of water." (an **upper** bound on the diameter, about 5 x 10^-9 cm = 50 tenth-metres: arithmetic of the print's own number.)
+
+**Argument 4, kinetic theory of gases (pp. 552-553).** "The kinetic theory of gases suggested a hundred years ago by Daniel Bernoulli has, during the last quarter of a century, been worked out by Herapath, Joule, Clausius, and Maxwell, to so great perfection that we now find in it satisfactory explanations of all non-chemical properties of gases." The theorem of Clausius, "that the average length of the free path of a particle from collision to collision bears to the diameter of each globe, the ratio of the whole space in which the globes move, to eight times the sum of the volumes of the globes. It follows that the number of the globes in unit volume is equal to the square of this ratio divided by the volume of a sphere whose radius is equal to that average length of free path." Then: hard elastic globes cannot be believed ("soft elastic solids ... more promising"); Maxwell's experiments on the variation of viscosity with temperature "prove that the mean time from collision to collision is independent of the velocity". The numbers: "By Joule, Maxwell, and Clausius we know that the average velocity of the molecules of oxygen or nitrogen or common air, at ordinary atmospheric temperature and pressure, is about 50,000 centimetres per second, and the average time from collision to collision a five-thousand-millionth of a second. Hence the average length of path of each molecule between collisions is about 1/100,000 of a centimetre." The experiments of Cagniard de la Tour, Faraday, Regnault and Andrews "do not allow us to believe that any of the ordinary gases could be made forty thousand times denser than at ordinary atmospheric pressure and temperature, without reducing the whole volume to something less than the sum of the volume of the gaseous molecules, as now defined. Hence, according to the grand theorem of Clausius quoted above, the average length of path from collision to collision cannot be more than five thousand times the diameter of the gaseous molecule; and the number of molecules in unit of volume cannot exceed 25,000,000 divided by the volume of a globe whose radius is that average length of path. Taking now the preceding estimate, 1/100,000 of a centimetre, for the average length of path from collision to collision, we conclude that the diameter of the gaseous molecule cannot be less than 1/500,000,000 of a centimetre; nor the number of molecules in a cubic centimetre of the gas (at ordinary density) greater than 6 x 10^21 (or six thousand million million million)." p. 553 (continued): "The densities of known liquids and solids are from five hundred to sixteen thousand times that of atmospheric air at ordinary pressure and temperature; and, therefore, the number of molecules in a cubic centimetre may be from 3 x 10^24 to 10^26 (that is, from three million million million million to a hundred million million million million). From this (if we assume for a moment a cubic arrangement of molecules), the distance from centre to nearest centre in solids and liquids may be estimated at from 1/140,000,000 to 1/460,000,000 of a centimetre." (printed exponent of the last number "10^26", the fractions "140000000" and "460000000": read on a zoom of the page.)
+
+**Conclusion (p. 553).** "The four lines of argument which I have now indicated, lead all to substantially the same estimate of the dimensions of molecular structure. Jointly they establish with what we cannot but regard as a very high degree of probability the conclusion that, in any ordinary liquid, transparent solid, or seemingly opaque solid, the mean distance between the centres of contiguous molecules is less than the hundred-millionth, and greater than the two thousand-millionth of a centimetre." Then the image of the rain drop or a globe of glass as large as a pea magnified to the size of the earth: "coarser grained than a heap of small shot, but probably less coarse grained than a heap of cricket-balls." Signed "W. T."
+
+**5. Chain and checks (script `thomson1870.py`, part 2).** Every relation recomputes: 1/10,000 of the wave-length = 1/(2 x 10^8) cm (wave-length 5 x 10^-5 cm); force 2 g; work 2 cm-g; 0.25 cm-g per g; 1/16120; 62.03 degrees; the film work 24, 240,000; 2,000; 1,132 (print 1,130); the path 10^-5 cm = 50,000 cm/s x 2 x 10^-10 s; the diameter bound 2 x 10^-9 cm = 1/(5 x 10^8); N = 25 x 10^6/((4/3) pi l^3) = 5.97 x 10^21 (print 6 x 10^21); 500 and 16,000 times: 2.98 x 10^24 and 9.55 x 10^25 (print 3 x 10^24, 10^26: within 4.6 %); N^(-1/3) = 6.95 x 10^-9 cm and 2.19 x 10^-9 cm (print 1/140,000,000 and 1/460,000,000: 2.8 % and 0.6 %). One FLAG (the "990"). **The relation of the paper's number per volume to its diameter bound**: with Clausius's ratio l/d <= 5,000 and l = 10^-5 cm, the bound N <= 6 x 10^21 per cm^3 and d >= 2 x 10^-9 cm are two statements of the one assumption (the gas cannot be compressed more than 40,000 times); they are not independent numbers.
+
+**What the fourth argument takes from the kinetic theory.** The mean velocity and the mean time between collisions are attributed to "Joule, Maxwell, and Clausius" without a citation; the mean path 1/100,000 cm is Thomson's own product of the two. It is not Maxwell's value for any named gas (Maxwell 1873: 9.65 x 10^-6 cm for hydrogen, 4.8 x 10^-6 for carbonic oxide); it is not Loschmidt's. **Loschmidt and Stoney are not named in any of the three pages** (OCR search of all three pages for "Loschmidt", "Stoney", "Kopp": no hit; page images read: no such name). Named: Cauchy, Joule, Maxwell, Clausius, Herapath, Bernoulli, Cagniard de la Tour, Faraday, Regnault, Andrews (and Dr. Joule as recipient of the letter). Thomson's paper answers no named print.
+
+**Comparison (arithmetic).** Thomson's upper bound for gases, 6 x 10^21 per cm^3, is 316 times Maxwell's N of 1873 (19 x 10^18) and 6 times Stoney's 10^21 per cm^3; his lower bound for a gas diameter, 2 x 10^-9 cm = 0.2 tenth-metres, is 29 to 46 times below Maxwell's diameters of Table IV (5.8 to 9.3 tenth-metres). He prints a mass of a molecule in no place.
+
+## Maxwell report: Source 5. Kopp and Lothar Meyer: the data of the volume of liquids that Maxwell uses (survey; found by a bibliographic record and by a text of 1879; the 1867 paper itself not opened). For the books and papers of Kopp and L. Meyer of 1864 and earlier see `ch23-loschmidt.md` Source 4 (not repeated).
+
+**The item that Maxwell cites.** Footnote of Source 1 (p. 300, image): "* Annalen d. Chemie u Pharmacie V. Supp. bd. 2, Heft (1867)." Identified as **Lothar Meyer, "Ueber die Molecularvolumina chemischer Verbindungen", Annalen der Chemie und Pharmacie, 5. Supplementband (Heidelberg: Winter, 1867), pp. 129-147** by two records: (1) an antiquarian description of the volume (REC: "Lothar Meyer: 'Ueber die Molecularvolumina chemischer Verbindungen' (S. 129-147)"; the same record names Graham's paper pp. 1-78 and Schiff's pp. 154-218 and gives 380 pp.); (2) L. Meyer's own later paper (Ann. Phys. N.F. 7 (1879) pp. 497-ff, DOI 10.1002/andp.18792430802, text read via a web fetch, OCR/clean text: type R, the author on his own paper twelve years later): "Mit Hülfe einer von J. C. Maxwell gefundenen Beziehung zwischen der Transpirationszeit (oder dem Reibungscoefficienten), dem Moleculargewichte, der Moleculargeschwindigkeit und dem Molecularquerschnitte habe ich in einer vor zwölf Jahren veröffentlichten Abhandlung [footnote: "Lieb. Ann. 5. Suppl.-Bd. p. 129. 1867."] die Molecularvolumina der von Graham untersuchten 19 Stoffe berechnet und gezeigt, dass für die meisten derselben die so berechneten Werthe der Räume, welche die Theilchen mit ihrer Masse wirklich erfüllen, mit einigen bestimmt anzugebenden Ausnahmen, sehr gut mit den Werthen übereinstimmen, welche sich nach den von H. Kopp aus den Beobachtungen abgeleiteten Regeln für die Raumerfüllung derselben Stoffe im tropfbaren Zustande ergeben." (translation by this book: "With the help of a relation found by J. C. Maxwell between the time of transpiration (or the friction coefficient), the molecular weight, the molecular speed and the molecular cross-section, I calculated, in a paper published twelve years ago, the molecular volumes of the 19 substances examined by Graham, and showed that for most of them the spaces that the particles actually fill with their mass agree very well, with a few exceptions to be stated, with the values that follow from the rules that H. Kopp derived from observation for the space filled by the same substances in the liquid state.") A footnote of 1879: "Eine ähnliche Berechnung stellte gleichzeitig Hr. Alex. Naumann an; a. a. O. p. 252." (the same supplement volume). The 1879 text states that the unit of the volumes of 1867 was "noch willkürlich" (still arbitrary; p. 534 of 1879, OCR). **What this means for Maxwell's chain:** the 1867 paper compares *relative* volumes with Kopp's volumes in an arbitrary unit; it does not by itself give the absolute epsilon that Table IV needs. The step from Meyer's relative volumes to the epsilon of Table IV is not on any page read (gap, as in Source 1 section 6).
+
+**Kopp.** Maxwell's text names Kopp only for the "molecular volume" of oxygen "derived from a comparison of the volume of tin with that of its oxide" (b = 2.7, Source 1) and for the volumes "estimated at the boiling-points"; no title and no page. The Kopp papers (Ann. Chem. Pharm. 92, 94-96, 128; Pogg. Ann.) were not opened: see `ch23-loschmidt.md`. A memorial lecture of Thorpe (J. Chem. Soc. Trans. 63 (1893) 775) lists Kopp's "Bemerkungen zur specifisches Gewicht des Benzols" in the same Supplementband 5, pp. 303-315 (REC, from a search result).
+
+**Not done in this source:** no page image of the 1867 paper; the page number of the "Heft 2" that Maxwell's footnote gives; the number for water, ammonia and carbonic acid in the book `b22371333` (see `ch23-loschmidt.md`, Source 4).
+
+## Maxwell report: Source 6. Other prints of 1873-1875 (survey)
+
+**Maxwell, "Atom", Encyclopaedia Britannica, 9th edition, vol. 3 (1875) pp. 36-49** (the page range is that of the Wikisource talk page; **the page of the passage is not fixed**; the text read on Wikisource as a transcription, SEC, and confirmed for the key sentences in the archive.org OCR of vol. 3, item `encyclopediabrit03newyrich`, OCR; no page image opened; a Public-Domain 1875 print by its date, the scan is from the National Library of Scotland or from another library: not checked). The passage on size and number: "The first numerical estimate of the mean path of a gaseous molecule was made by the present writer from data derived from the internal friction of air." (a claim of Maxwell about himself: type D as a statement, class judgement in print; the paper of 1860 is the print) "At the pressure of our atmosphere, and at the temperature of melting ice, the mean path of a molecule of hydrogen is about the 10,000th of a millimetre, or about the fifth part of a wave-length of green light." (965 tenth-metres = 9.65 x 10^-5 mm: consistent.) "The first numerical estimate of the diameter of a molecule was that made by Loschmidt in 1865 from the mean path and the molecular volume. Independently of him and of each other, Mr Stoney, in 1868, and Sir W. Thomson, in 1870, published results of a similar kind, those of Thomson being deduced not only in this way, but from considerations derived from the thickness of soap bubbles, and from the electric action between zinc and copper." "About two millions of molecules of hydrogen in a row would occupy a millimetre, and about two hundred million million million of them would weigh a milligramme. These numbers must be considered as exceedingly rough guesses ..." (2 x 10^20 per mg = 5 x 10^-24 g each, against 4.6 x 10^-24 g in 1873: 8.7 % apart.) Then: "Loschmidt illustrates these molecular measurements by a comparison with the smallest magnitudes visible by means of a microscope. Nobert, he tells us, can draw 4000 lines in the breadth of a millimetre ... A cube, whose side is the 4000th of a millimetre, ... would contain from 60 to 100 million molecules of oxygen or of nitrogen" (compare `ch23-loschmidt.md`: the paper of 1865 prints 64 millions of atoms and "beiläufig 100 Millionen" in that cube, p. 405; Maxwell prints "molecules", 60 to 100 million; arithmetic: for N = 19 x 10^18 per cm^3 the same cube of a gas holds 3.0 x 10^5 molecules, so Maxwell's count is for dense matter, as Loschmidt's). **The passage read prints no number per cubic centimetre or per cubic millimetre**; the whole article was not read (the page range is 14 pages; survey of the passage only). It prints the same ordering of credits as the lecture of 25 Sept. 1873 ("the first estimate of the diameter": Loschmidt) and attributes to Loschmidt, in this passage, the cube count (a use of work, 1875).
+
+**Other prints, 1873-1875, searched and found.** The Clerk Maxwell Foundation list (REC) gives other prints of the two papers: Les Mondes 32 (1873) pp. 164-171 (the Loschmidt paper), 311-316 and 409-420 (the lecture); Phil. Mag. (4) 46 (1873) pp. 453-469 ("A discourse on molecules"); Pharmaceutical Journal 4 (1874) pp. 404-405, 492-494, 511-513; "On the dynamical evidence of the molecular constitution of bodies", Nature 11 (1875) pp. 357-359, 374-377 (Chem. Soc. Journ. 13 (1875) pp. 493-508; Scientific Papers vol. 2 pp. 418-438); none opened.
+
+**A notice by another hand (Nature 21 Aug. 1873 or later):** the contents of issue 199 (21 Aug. 1873) were read (titles only): "Harmonic Echoes" (Rayleigh), a letter "Atoms and Ether" (A. J. Mott), the "Erratum" (p. 336), and notes; none is a notice of Maxwell's paper by title; the letter "Atoms and Ether" was not opened. **No reply to Maxwell's paper of 14 Aug. 1873 was found in the searches made** (two web searches; not a complete search of Nature 8-9, Phil. Mag. 46-47 or Proc. Roy. Soc.).
+
+**Thomson's lecture "The Size of Atoms" (Proc. Royal Institution, 1883): not reached; reason: the brief fences it (date only) and it is outside 1874.** A later piece that cites Maxwell's paper of 14 Aug. 1873: F. A. Paneth, "Avogadro's Number and Loschmidt's Number", Nature (1957) (named in the "cited by" list of the Nature page; not opened; type H, outside the period).
+
+## Maxwell report: The priority table (every number was read in the print named; "none" means that the pages named print none)
+
+All values are as printed; the column "in common units" is arithmetic of this report (1 tenth-metre = 10^-10 m = 10^-7 mm). Pages: Loschmidt from `ch23-loschmidt.md` (read there on page images).
+
+| | Loschmidt 1865 | Stoney 1868 | Thomson 1870 | Maxwell 1873 |
+|---|---|---|---|---|
+| Print | Sitzungsber. Wien 52 (II) pp. 395-413 (paper); Anzeiger 2 Nr. XXII pp. 162-164 (abstract) | Phil. Mag. (4) 36 pp. 132-141 | Nature 1 pp. 551-553 | Nature 8 pp. 298-300 (14 Aug.); Nature 8 pp. 437-441 (25 Sept.) |
+| Date (weekday) | laid before the class Thu 12 Oct. 1865 | letter dated Dublin Tue 14 July 1868; "Aug. 1868" by Maxwell 1873 | Thu 31 Mar. 1870 | Thu 14 Aug. 1873; Thu 25 Sept. 1873 |
+| Diameter printed | s = 0.000000969 mm "oder in runder Zahl: 1 Millionstel des Millimeters" (p. 404); abstract "1.17 Millionstel-Millimeter" (p. 163). In common units 9.69 and 11.7 tenth-metres, for air | **none** (a spacing d: "of the same order as a ninth-metre", p. 141; = 10 tenth-metres) | lower bound for a gas: "cannot be less than 1/500,000,000 of a centimetre" (p. 552) = 0.2 tenth-metres; liquids and solids: mean distance between centres between 1/100,000,000 and 1/2,000,000,000 cm (p. 553) | Table IV: H 5.8, O 7.6, CO 8.3, CO2 9.3 tenth-metres (Aug. p. 300; Sept. p. 441) |
+| Mass printed | **none** (a unit of atomic weight "das Trillionstel des Milligrammes", p. 405, is not a mass of a molecule) | **none** | **none** | H 4.6 x 10^-24 g (Aug. p. 300); "46 twenty-fifth grammes" (Sept. p. 441); "a million million million million of them weigh between four and five grammes" (Sept. p. 440) |
+| Number per volume printed | paper: **none**; abstract: "866 Billionen Molecüle" per mm^3 (p. 163) = 8.66 x 10^14 per mm^3 = 8.66 x 10^17 per cm^3 | "not fewer than something like a unit-eighteen of molecules in each cubic millimetre" (p. 141) = 10^18 per mm^3 = 10^21 per cm^3 | gas: "not ... greater than 6 x 10^21" per cm^3 (p. 552); liquids and solids "from 3 x 10^24 to 10^26" per cm^3 (p. 553) | "19 x 10^18 per cm^3" (Aug. p. 300); "about nineteen million million million" per cm^3 (Sept. p. 440) |
+| Kind of number | an estimate (abstract) | a lower-bound estimate ("not fewer than something like") | upper bound (gas); range (liquids and solids) | an estimate, "conjectural" (Sept. p. 440) |
+| Inputs | Maxwell's relation as Clausius modified it; l = 140 (paper) or 170 (abstract) Millionstel-mm; condensation coefficient 1/1155 from Kopp's volumes (paper) | Maxwell's mean path of air (7 eighth-metres, from three values) and Clausius's d = l/60 | 50,000 cm/s and 1/(5 x 10^9) s "by Joule, Maxwell, and Clausius"; 40,000-fold compression (Cagniard de la Tour, Faraday, Regnault, Andrews); Clausius's relation | Loschmidt's diffusion data (10 Mar. 1870); eq. (7), (9); L. Meyer and Kopp for epsilon; no inputs printed for m and N |
+| Priority sentence | none in the print | none in the print | none in the print | "Prof. Loschmidt himself ... was the first to make this attempt. Independently of him and of each other, Mr. G. J. Stoney ... and Sir W. Thomson ... have made similar calculations." (Aug. p. 300); "In this way Loschmidt, in 1865, made the first estimate of the diameter of a molecule. Independently of him and of each other, Mr. Stoney in 1868, and Sir W. Thomson in 1870, published results of a similar kind" (Sept. p. 440) |
+| Names Loschmidt? | (author) | not named | not named | named, with results |
+| Names Stoney / Thomson? | no | (author); Thomson not named | (author); Stoney not named | both named, no page for Stoney |
+
+**Reading of the table.** In what I read, **the first printed number per volume is the abstract of 12 Oct. 1865 (866 Billionen per mm^3)**; **Stoney's of 1868 is the second (10^18 per mm^3 as "not fewer than"), Thomson's of 1870 the third (an upper bound), Maxwell's of Aug. 1873 the fourth (19 x 10^18 per cm^3)**. The ratios (arithmetic): Stoney/abstract = 1,155; Maxwell (1.9 x 10^16 per mm^3)/abstract = 22; Stoney/Maxwell = 52.6 (in per cm^3 10^21 against 1.9 x 10^19); Thomson's bound/Maxwell = 316. The five numbers lie between 8.7 x 10^17 and 10^21 per cm^3 (a factor of 1,155) apart from the modern value 2.7 x 10^19 per cm^3 (the Loschmidt constant: a modern value, type SEC, **not read in any print of this task**), which lies between Maxwell's and Stoney's. **Maxwell credits Loschmidt with the diameter ("the first estimate of the diameter", "this attempt") and credits no one with a number per volume.** What the prints of 1873 say of the priority of Loschmidt over Stoney and Thomson is Maxwell's judgement; the prints of the other two do not name each other or Loschmidt. The words "first in what I read" apply to the abstract of 1865; the search for an earlier printed number was not exhaustive (no search of the volumes of Annalen, Phil. Mag. or Comptes rendus for a number per volume before Oct. 1865).
+
+## Maxwell report: 9. Proposals for episodes (three)
+
+**Episode M-A: Thursday 14 Aug. 1873, Maxwell takes up Loschmidt's experiment.** Situation: Loschmidt's diffusion paper (presented Thursday 10 Mar. 1870; part II Thursday 12 May 1870) is the data; the interval from the paper of 12 Oct. 1865 to this article is 2,863 days (7.84 years), from Thomson's article 1,232 days (`dates.py`). Work (pp. 298-300): the relation of the diffusion of two gases to the distance of centres (eq. 1-5; Table I), the relation to viscosity (eq. 6, with its flag), the mean path (eq. 7, Table III with the flags on O and CO2), epsilon (eq. 8-10), Table IV, the mass 4.6 x 10^-24 g and N = 19 x 10^18 per cm^3 (with no printed inputs), the credit sentence. Consequence: 7 days later (Thu 21 Aug.) an erratum naming the article; 42 days later (Thu 25 Sept.) the same numbers in the lecture. Joins `ch23-loschmidt.md` Episode B (the experiment) and 22.490 (the hand-over "by dates only").
+
+**Episode M-B: Thursday 25 Sept. 1873, the Table of Molecular Data.** Situation: the lecture at Bradford (the day not printed), printed 25 Sept. Work (pp. 437-441): the definition of atom and molecule; the three kinds of diffusion; the three ranks; the table of molecular data with its four columns; "conjectural"; the statistical method (the passage that ends the lecture is not for chapter 23 but for chapter 24). Consequence: the table is reprinted in Phil. Mag. 46 (1873) and in Scientific Papers 2 (1890). Joins the episode M-A and `ch23-loschmidt.md` Episode C.
+
+**Episode M-C: Stoney (Tue 14 July 1868) and Thomson (Thu 31 Mar. 1870), what each prints about a number per volume.** Situation: 1,006 days after Loschmidt's paper (Stoney) and 625 days after Stoney's letter (Thomson); Thomson's article comes 21 days after Loschmidt's diffusion paper was presented (10 Mar. 1870; the print of Thomson does not name it). Work: Stoney, a number per mm^3 from a spacing; Thomson, four arguments and bounds; each with the flags of Sources 3 and 4. Consequence: Maxwell names both in one sentence in Aug. 1873 and again in Sept. 1873. **Suggested order inside chapter 23 (for S6c; decision of the main agent):** Loschmidt 1865 (L-A), Stoney 1868 and Thomson 1870 (M-C, in date order), Loschmidt 1870 (L-B; 10 Mar. 1870 falls 21 days before Thomson), Maxwell Aug. and Sept. 1873 (M-A, M-B), and last the account of the number (L-C: Boltzmann 1895). The date order would otherwise put L-B between Stoney and Thomson in the middle of M-C; the tie between them is only by date.
+
+## Maxwell report: 10. Not found, not legible, not reached
+
+- The erratum of 21 Aug. 1873 (Nature 8 p. 336): found as a record, **text not read**.
+- The date of delivery of the lecture at Bradford (British Association meeting of Sept. 1873): not printed on the pages read; not searched.
+- The paper of L. Meyer (Ann. Chem. Pharm. Suppl. 5 (1867) 129-147) and of Naumann (p. 252): not opened; pages identified by records; the step from relative volumes to epsilon in Table IV is not found in any page read.
+- Kopp's volumes: no page opened (see `ch23-loschmidt.md`).
+- How the mass 4.6 x 10^-24 g and the epsilon of Table IV follow from Kopp's volumes: not stated in the paper (gap, not guessed).
+- Pages 133-136 and 139 of Stoney: read in OCR only; pp. 132, 137, 138, 140, 141 on images. The issue number of the August 1868 Phil. Mag. is not read.
+- Thomson: the keys to "W. T." other than Maxwell's attribution: not searched.
+- The Britannica "Atom" page number of the passage and page images: not opened; the transcription is SEC.
+- The reprint of the lecture (Scientific Papers vol. 2 pp. 361-378): only the table page's OCR was compared; no word-for-word comparison of the text; no image of the reprint page of the table.
+- Les Mondes, Phil. Mag. 46, Pharmaceutical Journal reprints: not opened.
+- A notice or reply by another hand (Nature, Phil. Mag. 1873-1875): none found in two searches; the letter "Atoms and Ether" (Mott, 21 Aug. 1873) not opened.
+- Thomson's lecture of 1883 and Treatise on Electricity and Magnetism 1873: not reached (outside the period or outside the subject).
+- The letter between Maxwell and Loschmidt (Boltzmann 1895 pp. 100 and 231): not searched in this task (task `lives`).
+- Prior numbers per volume before Oct. 1865: no systematic search.
+
+## Maxwell report: 11. Sites and tools
+
+- Opened: archive.org items `paper-doi-10_1038_008298a0`, `008437a0`, `001551a0` (page images and OCR); `scientificpapers02maxwuoft` (OCR and two page images); `londonedinburg4361868lond` (OCR, `page_numbers.json`, page images by the `/download/<id>/page/nN_w1400.jpg` route); `encyclopediabrit03newyrich` (OCR of the Britannica volume); nature.com record pages (title, DOI, references only); the Exa search and fetch tools with a generic client name for the Meyer 1879 text, the Wikisource transcription of "Atom", the Clerk Maxwell Foundation bibliography, the Nature issue contents.
+- Refused or failed: Nature's own PDF of the erratum (paywall; no archive.org item); one archive.org page-image request returned a non-image file (the erratum guess).
+- Scripts: `code/ch23/step6-checks/maxwell/maxwell1873.py`, `thomson1870.py`, `dates.py`, committed in e13096a; their output is printed in the next section.
+
+## Maxwell report: Script outputs (python -X utf8 -I, run 2026-12-19)
+
+### maxwell1873.py (exit 0)
+
+```
+Table I: calculated sigma12 = (delta1+delta2)/2 (eq. 4)
+ok     sigma12(H,O) calculated: printed 2.011, recomputed 2.011, rel diff 0, tolerance 0.0005 
+       observed 1.992; observed/calculated - 1 = -0.0094
+ok     sigma12(H,CO) calculated: printed 2.1, recomputed 2.1, rel diff 0, tolerance 0.0005 
+       observed 2.116; observed/calculated - 1 = +0.0076
+ok     sigma12(H,CO2) calculated: printed 2.257, recomputed 2.257, rel diff 0, tolerance 0.0005 
+       observed 2.26; observed/calculated - 1 = +0.0013
+ok     sigma12(O,CO) calculated: printed 2.372, recomputed 2.372, rel diff 0, tolerance 0.0005 
+       observed 2.375; observed/calculated - 1 = +0.0013
+ok     sigma12(O,CO2) calculated: printed 2.529, recomputed 2.529, rel diff 0, tolerance 0.0005 
+       observed 2.545; observed/calculated - 1 = +0.0063
+ok     sigma12(CO,CO2) calculated: printed 2.618, recomputed 2.618, rel diff 0, tolerance 0.0005 
+       observed 2.599; observed/calculated - 1 = -0.0073
+Note under Table I: factor 0.6 from metre-hour to centimetre-second for sigma ~ D^(-1/2):  sqrt(3600/1e4) = 0.6
+
+Table III from eq. (7) with V = 185,900 cm/s and delta x 0.6:
+ok     l(H) tenth-metres: printed 965, recomputed 965.683, rel diff 0.000708, tolerance 0.002 (printed last digit +-1)
+FLAG   l(O) tenth-metres: printed 500, recomputed 560.302, rel diff 0.121, tolerance 0.002 (printed last digit +-1)
+ok     l(CO) tenth-metres: printed 482, recomputed 482.182, rel diff 0.000377, tolerance 0.002 (printed last digit +-1)
+FLAG   l(CO2) tenth-metres: printed 430, recomputed 379.234, rel diff 0.118, tolerance 0.002 (printed last digit +-1)
+
+Table IV and eq. (9) s = 6 sqrt(2) eps l: the eps (coefficient of condensation) that each row implies, with l from Table III as printed:
+  H: implied eps = 0.0007083; with rho0 = 8.99e-05: b = eps/rho0 = 7.88 cm3 (molecular volume of eq. 10)
+  O: implied eps = 0.001791; with rho0 = 8.99e-05: b = eps/rho0 = 19.9 cm3 (molecular volume of eq. 10)
+  CO: implied eps = 0.002029; with rho0 = 8.99e-05: b = eps/rho0 = 22.6 cm3 (molecular volume of eq. 10)
+  CO2: implied eps = 0.002549; with rho0 = 8.99e-05: b = eps/rho0 = 28.4 cm3 (molecular volume of eq. 10)
+  printed b(O=16) = 2.7 gives eps' = rho0*b = 0.00024273000000000003 and s(O) = 6 sqrt2 eps' l = 1.0298161739844645 tenth-metres, not 7.6;  b needed = 19.925886307073636  ratio 7.379957891508754
+
+N, mass of a molecule, side of the cube:
+ok     N = rho0/m  [rho0 = 8.99e-5 (modern, not printed)] rho0=8.99e-05: printed 1.9e+19, recomputed 1.95435e+19, rel diff 0.0286, tolerance 0.05 (printed 19x10^18 has two figures: 5 %)
+ok     N = rho0/m  [rho0 from V = sqrt(3p/rho) = 185,900 with p = 76 cm Hg (13.596 g/cm3, g 980.6; none printed)] rho0=8.796e-05: printed 1.9e+19, recomputed 1.91215e+19, rel diff 0.00639, tolerance 0.05 (printed 19x10^18 has two figures: 5 %)
+ok     N^(-1/3) in tenth-metres: printed 37, recomputed 37.4756, rel diff 0.0129, tolerance 0.02 (printed 37; rounding of 37.48)
+
+Consistency of the three printed quantities through eq. (7): l = 1/(sqrt2 pi s^2 N)
+  H: N from printed s and l = 6.933e+18 per cm3 (printed N 1.9e19; ratio 2.74)
+  O: N from printed s and l = 7.794e+18 per cm3 (printed N 1.9e19; ratio 2.44)
+  CO: N from printed s and l = 6.778e+18 per cm3 (printed N 1.9e19; ratio 2.8)
+  CO2: N from printed s and l = 6.052e+18 per cm3 (printed N 1.9e19; ratio 3.14)
+  with printed N and l(H): s(H) = 3.5 tenth-metres (Table IV 5.8; ratio 1.66); with printed N and s(H): l = 352 tenth-metres (Table III 965)
+  eps (eq. 8) = pi/6 N s^3 with printed N and s(H) = 0.001941; implied by s = 6 sqrt2 eps l: 0.0007083; ratio 2.74
+  N from eq. (2) a^2 = V/(2 sqrt(6 pi) N) and s = a delta with delta(H) x 0.6 and s(H) = 5.8: 6.929e+18 (same as above)
+
+Table II (Loschmidt column) from eq. (5) with d = a delta:  mu = rho sqrt(2/w) / (0.6 delta)^2 ;  rho at 0 C (not printed; modern table, comparison only)
+ok     mu(H) Loschmidt column: printed 0.000116, recomputed 0.000116781, rel diff 0.00673, tolerance 0.03 (density input not printed)
+ok     mu(O) Loschmidt column: printed 0.00027, recomputed 0.000269261, rel diff 0.00274, tolerance 0.03 (density input not printed)
+ok     mu(CO) Loschmidt column: printed 0.000217, recomputed 0.000216758, rel diff 0.00112, tolerance 0.03 (density input not printed)
+ok     mu(CO2) Loschmidt column: printed 0.000214, recomputed 0.000215021, rel diff 0.00477, tolerance 0.03 (density input not printed)
+  note: w = 22 for CO2 and 14 for CO with hydrogen = 1 (H2 = unit: molecular weights 2,32,28,44 divided by 2)
+
+Eq. (6) D12 = 1/2 (mu1/rho1 + mu2/rho2) against eq. (1) and (5), with s12 = (d1+d2)/2 (eq. 4):
+  H,O: (1) gives 0.2549 a^2, (6) gives 0.2677 a^2, ratio (6)/(1) 1.0504
+  H,CO2: (1) gives 0.2007 a^2, (6) gives 0.2534 a^2, ratio (6)/(1) 1.2625
+  O,CO2: (1) gives 0.0514 a^2, (6) gives 0.0535 a^2, ratio (6)/(1) 1.0413
+  (6) holds exactly only for two equal gases: here (6) differs from (1) by 4 to 26 per cent (w as the paper states: hydrogen = 1), so it is not an identity; the paper says 'so that the following relation exists'.
+
+=== 'Molecules' (25 Sept. 1873) ===
+ok     v_rms(H) = 1859/sqrt(w): printed 1859, recomputed 1859, rel diff 0, tolerance 0.002 
+ok     mean path(H) from Table I delta: l_H (delta_H/delta_g)^2: printed 965, recomputed 965, rel diff 0, tolerance 0.002 
+ok     collisions(H) millions = vbar/l, vbar = sqrt(8/(3 pi)) v_rms (the factor is not printed): printed 17750, recomputed 17748.5, rel diff 8.48e-05, tolerance 0.012 
+ok     mass(H) = 46 w (1e-25 g): printed 46, recomputed 46, rel diff 0, tolerance 0.005 
+ok     v_rms(O) = 1859/sqrt(w): printed 465, recomputed 464.75, rel diff 0.000538, tolerance 0.002 
+ok     mean path(O) from Table I delta: l_H (delta_H/delta_g)^2: printed 560, recomputed 559.905, rel diff 0.000169, tolerance 0.002 
+ok     collisions(O) millions = vbar/l, vbar = sqrt(8/(3 pi)) v_rms (the factor is not printed): printed 7646, recomputed 7650.23, rel diff 0.000553, tolerance 0.012 
+ok     mass(O) = 46 w (1e-25 g): printed 736, recomputed 736, rel diff 0, tolerance 0.005 
+ok     v_rms(CO) = 1859/sqrt(w): printed 497, recomputed 496.839, rel diff 0.000325, tolerance 0.002 
+ok     mean path(CO) from Table I delta: l_H (delta_H/delta_g)^2: printed 482, recomputed 481.84, rel diff 0.000331, tolerance 0.002 
+ok     collisions(CO) millions = vbar/l, vbar = sqrt(8/(3 pi)) v_rms (the factor is not printed): printed 9489, recomputed 9499.89, rel diff 0.00115, tolerance 0.012 
+ok     mass(CO) = 46 w (1e-25 g): printed 644, recomputed 644, rel diff 0, tolerance 0.005 
+ok     v_rms(CO2) = 1859/sqrt(w): printed 396, recomputed 396.34, rel diff 0.000859, tolerance 0.002 
+ok     mean path(CO2) from Table I delta: l_H (delta_H/delta_g)^2: printed 379, recomputed 378.966, rel diff 8.91e-05, tolerance 0.002 
+ok     collisions(CO2) millions = vbar/l, vbar = sqrt(8/(3 pi)) v_rms (the factor is not printed): printed 9720, recomputed 9626.43, rel diff 0.00963, tolerance 0.012 
+ok     mass(CO2) = 46 w (1e-25 g): printed 1012, recomputed 1012, rel diff 0, tolerance 0.005 
+  Table of Molecular Data, Rank III: the mass 4.6e-24 g -> N = rho_H/m with the density printed on p. 438: 0.00008954 g/cm3
+ok     N = 8.954e-5 / 4.6e-24: printed 1.9e+19, recomputed 1.94652e+19, rel diff 0.0245, tolerance 0.05 (printed 'nineteen million million million')
+ok     two million molecules in a row in 1 mm: 1 mm / 5.8 tenth-metres: printed 2000000.0, recomputed 1.72414e+06, rel diff 0.138, tolerance 0.2 (printed 'about two million')
+  10^24 molecules x 4.6e-24 g = 4.6000000000000005 g (printed: 'between four and five grammes')
+
+  Table of Diffusion, 'calculated' column: D12 = sqrt(1/w1+1/w2)/(0.6 sigma12)^2 with sigma12 = (delta1+delta2)/2 of Table I
+ok     D(H,O) calculated: printed 0.7086, recomputed 0.708007, rel diff 0.000836, tolerance 0.002 
+ok     D(H,CO) calculated: printed 0.6519, recomputed 0.651989, rel diff 0.000137, tolerance 0.002 
+ok     D(H,CO2) calculated: printed 0.5575, recomputed 0.557554, rel diff 9.69e-05, tolerance 0.002 
+ok     D(O,CO) calculated: printed 0.1807, recomputed 0.180678, rel diff 0.000123, tolerance 0.002 
+ok     D(O,CO2) calculated: printed 0.1427, recomputed 0.142699, rel diff 8.44e-06, tolerance 0.002 
+ok     D(CO,CO2) calculated: printed 0.1386, recomputed 0.138559, rel diff 0.000297, tolerance 0.002 
+  momentum diffusion mu/rho = sqrt(2/w)/(0.6 delta)^2:
+ok     mu/rho(H) calculated: printed 1.299, recomputed 1.29901, rel diff 9.63e-06, tolerance 0.002 
+ok     mu/rho(O) calculated: printed 0.1884, recomputed 0.188426, rel diff 0.000138, tolerance 0.002 
+FLAG   mu/rho(CO) calculated: printed 0.1748, recomputed 0.173351, rel diff 0.00829, tolerance 0.002 
+ok     mu/rho(CO2) calculated: printed 0.1087, recomputed 0.108761, rel diff 0.000566, tolerance 0.002 
+  the 'observed' column of the six pairs is the same six numbers as Loschmidt's D in cm2/s in the Appendix of Theory of Heat (OCR): 0.7214, 0.6422, 0.5558, 0.1802, 0.1409, 0.1406
+
+  The relation attributed to Loschmidt on p. 440: 'As the volume of a gas is to the combined volume of all the molecules contained in it, so is the mean path of a molecule to one-eighth of the diameter of a molecule':
+   1/eps = l/(s/8)  ->  s = 8 eps l;  the paper of 14 Aug. 1873 has s = 6 sqrt2 eps l:  6 sqrt2 / 8 = 1.0606601717798214
+
+FLAGS: ['  l(O) tenth-metres', '  l(CO2) tenth-metres', 'b(O=16)=2.7 does not give s(O)=7.6 through eq. (10) and (9) with rho0 = 8.99e-5', 'l, s and N of the print do not satisfy eq. (7)', 'eq. (6) differs from (1) with (5) for H,O', 'eq. (6) differs from (1) with (5) for H,CO2', 'eq. (6) differs from (1) with (5) for O,CO2', '  mu/rho(CO) calculated']
+PASS
+```
+
+
+### thomson1870.py (exit 0)
+
+```
+=== part 1: Stoney 1868 ===
+ok     'the mean of the values obtained by the two methods' = (mean of the two viscosity values + diffusion value)/2: printed 7.3, recomputed 7.325, rel diff 0.00342, tol 0.005 (footnote, p. 138)
+  (mean of all three = 7.6 ; mean of 5.7 and 6.5 = 6.1 ; neither is 7.3)
+ok     mean path / wave-length of D (5.893e-7 m) = 'about the ninth part': printed 0.111111, recomputed 0.118785, rel diff 0.0691, tol 0.3 
+  Clausius velocity at 15 C for air: 498.1 m/s (formula as read on the image, p. 137)
+ok     deflections per second = v/l, 'about 7 unit-nines': printed 7e+09, recomputed 7.11637e+09, rel diff 0.0166, tol 0.05 
+ok     duration of one rectilinear excursion l/v, '14 eleventh-seconds' (1e-11 s): printed 14, recomputed 14.0521, rel diff 0.00372, tol 0.05 
+  ratio to a double vibration of red (25.6e-16 s) and extreme violet (13e-16 s): 54891, 108093  (printed: 'more than 50,000', '100,000')
+  d = l/60 = 1.17e-09 m = 1.17 ninth-metres (printed: 'same order as a ninth-metre = the millionth part of a millimetre')
+ok     N per mm3 = 1/d^3 with d = 1e-6 mm ('a unit-eighteen' = 1e18): printed 1e+18, recomputed 1e+18, rel diff 1.28e-16, tol 1e-09 
+  with d = l/60 itself: N = 6.3e+17 per mm3 (not printed)
+ok     footnote p. 141: vacuum of a unit-XV per mm3 -> spacing (mm3/1e15)^(1/3) = 1e-5 mm = 'an eighth-metre': printed 1e-08, recomputed 1e-08, rel diff 9.93e-16, tol 1e-09 (m)
+ok     footnote: molecules in a wave-length of orange light (about 6e-7 m) per eighth-metre: printed 60, recomputed 60, rel diff 1.18e-16, tol 1e-09 
+  Stoney's N = 1e18 per mm3 = 1e21 per cm3.  Maxwell 1873: 19e18 per cm3: ratio Stoney/Maxwell = 52.6.  Thomson's upper bound 6e21 per cm3: ratio to Stoney = 6.
+  Loschmidt, Anzeiger 12 Oct 1865: 866e12 per mm3; Stoney/Loschmidt = 1155 (ch23-loschmidt.md reconstructs 866e12 as 1e18/1155)
+  Stoney prints a number per volume and a spacing; he prints no diameter and no mass.
+
+=== part 2: Thomson 1870 ===
+ok     Cauchy: 1/10000 of a wave-length = 1/200,000,000 cm  -> wave-length cm: printed 5e-05, recomputed 5e-05, rel diff 0, tol 1e-09 
+ok     force between 1 cm2 plates at 1e-5 cm: printed 2, recomputed 2, rel diff 1.11e-16, tol 1e-09 (g weight)
+ok     work of the pile of 100,000 spaces (cm-g): printed 2, recomputed 2, rel diff 1.11e-16, tol 1e-09 
+  volume of 100,001 plates of 1 cm2 x 1e-5 cm = 1.00001 cm3; printed mass 8 g -> density 8.00 g/cm3 (Zn 7.1, Cu 8.9: mean about 8)
+ok     work per gramme (cm-g): printed 0.25, recomputed 0.25, rel diff 1.11e-16, tol 1e-09 
+ok     warming of the metal, 1/16120 of a degree: printed 6.20347e-05, recomputed 6.20347e-05, rel diff 2.18e-16, tol 0.001 
+ok     thickness 1e-8 cm instead of 1e-5: work x 1e6 -> degrees ('62 degrees'): printed 62, recomputed 62.0347, rel diff 0.00056, tol 0.001 
+  thickness one fourth of 1e-8 cm ('four-hundred-millionth'): x16 = 992.6 degrees; = 99.26 times the heat for 10 degrees, 993 times the heat for 1 degree.
+FLAG print: '990 times as much as that required to warm the mass by 10 cent.'  recomputed: 99.25 times that for 10 degrees, 992.5 times that for 1 degree
+  thickness one three-hundred-millionth cm (3.33e-9): warming = 558 degrees (not printed)
+ok     energy per mm2 added (mg-mm): 16 x 1.5: printed 24, recomputed 24, rel diff 0, tol 1e-09 
+ok     area x 10001 of a film 1 mm thick: work per mg of mass (mg-mm) 240,000: printed 240000, recomputed 240000, rel diff 0, tol 0.001 
+  heat equivalent of the film work: 0.566 degrees of water (print: 'more than half a degree'); J = 42,400 g-cm per degree is not printed
+ok     thickness 1/20,000,000 mm: work 2000 times more (area ratio 2e7 / 1e4): printed 2000, recomputed 2000, rel diff 0, tol 1e-09 
+ok     heat equivalent 1,130 times the heat for 1 degree: printed 1130, recomputed 1132.08, rel diff 0.00184, tol 0.01 
+ok     mean path = velocity x time between collisions = 1e-5 cm: printed 1e-05, recomputed 1e-05, rel diff 0, tol 1e-09 
+ok     Clausius: path <= 40000/8 = 5000 diameters -> diameter >= 1/(5e8) cm: printed 2e-09, recomputed 2e-09, rel diff 0, tol 1e-09 
+ok     N <= 25,000,000 / (4/3 pi l^3), 'greater than 6 x 10^21': printed 6e+21, recomputed 5.96831e+21, rel diff 0.00528, tol 0.01 (printed: 'cannot exceed' in the text, 'greater than' in the figure line)
+ok     liquids and solids 500 times air: '3 x 10^24': printed 3e+24, recomputed 2.98416e+24, rel diff 0.00528, tol 0.01 
+ok     liquids and solids 16,000 times air: '10^26': printed 1e+26, recomputed 9.5493e+25, rel diff 0.0451, tol 0.06 
+ok     cubic arrangement N^(-1/3) for 3e24: 1/140,000,000 cm: printed 7.14286e-09, recomputed 6.94586e-09, rel diff 0.0276, tol 0.03 
+ok     cubic arrangement N^(-1/3) for 1e26: 1/460,000,000 cm: printed 2.17391e-09, recomputed 2.18781e-09, rel diff 0.00639, tol 0.02 
+  Thomson's gas bound 6e21 per cm3 against Maxwell's 19e18: ratio 316; Thomson's diameter bound 2e-9 cm = 0.2 tenth-metres against Maxwell's 5.8-9.3 tenth-metres.
+  Thomson names Cauchy, Joule, Maxwell, Clausius, Herapath, Bernoulli, Cagniard de la Tour, Faraday, Regnault, Andrews; he names neither Loschmidt nor Stoney (OCR search and page images).
+
+FLAGS: ['990 times / 10 cent.']
+PASS
+```
+
+
+### dates.py (exit 0)
+
+```
+1865-10-12  Thursday   Loschmidt presents 'Zur Grösse der Luftmoleküle' (see ch23-loschmidt.md)
+1868-07-14  Tuesday    Stoney's letter 'Dublin, July 14, 1868' (Phil. Mag. (4) 36 p. 132, IMG); printed in the August 1868 number according to Maxwell 1873 (issue not read)
+1870-03-31  Thursday   Thomson, 'The Size of Atoms', Nature 1 pp. 551-553 (print head 'THURSDAY MARCH 31, 1870', IMG)
+1873-08-14  Thursday   Maxwell, 'On Loschmidt's Experiments ...', Nature 8 pp. 298-300 (head 'Aug. 14, 1873', IMG)
+1873-08-21  Thursday   Nature 8 p. 336, 'Erratum' naming this article (nature.com record; text not read)
+1873-09-25  Thursday   Maxwell, 'Molecules', Nature 8 pp. 437-441 (head 'Sept. 25, 1873', IMG)
+Loschmidt 12 Oct 1865 to Stoney's letter: 1006 days = 2.75 years
+Stoney's letter to Thomson 31 Mar 1870: 625 days = 1.71 years
+Loschmidt to Thomson: 1631 days = 4.47 years
+Thomson to Maxwell Nature 14 Aug 1873: 1232 days = 3.37 years
+Loschmidt to Maxwell 14 Aug 1873: 2863 days = 7.84 years
+Maxwell 14 Aug to the erratum: 7 days = 0.02 years
+Maxwell 14 Aug to 'Molecules' 25 Sept: 42 days = 0.11 years
+PASS
+```
+
