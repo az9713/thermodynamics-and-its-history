@@ -12,7 +12,8 @@ rows = [  # (date, weekday as the sources imply or None, label)
     (date(1873, 8, 14), "Thursday", "Maxwell, Nature 8 pp. 298-300"),
     (date(1873, 9, 25), "Thursday", "Maxwell, 'Molecules', Nature 8 pp. 437-441"),
     (date(1895, 7, 8), "Monday", "Loschmidt's death (Boltzmann 1895 footnote, Populaere Schriften p. 228)"),
-    (date(1895, 10, 29), None, "Boltzmann's lecture in the chemisch-physikalische Gesellschaft (footnote of the print)"),
+    (date(1895, 10, 29), "Tuesday", "Boltzmann's first speech in the chemisch-physikalische Gesellschaft (footnote of the print, p. 228)"),
+    (date(1899, 11, 5), "Sunday", "unveiling of the Loschmidt monument; Boltzmann's second speech, where p. 243 proposes the name (print p. 240: \"am 5. November\"; year 1899 from monuments.univie.ac.at; see ch23-lives.md)"),
 ]
 ok = True
 for d, want, label in rows:
