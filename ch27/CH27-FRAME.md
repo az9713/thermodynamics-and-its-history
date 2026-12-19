@@ -35,7 +35,7 @@ Chapter 18 gives the first-law differential on a homogeneous equilibrium branch.
 | $U,S,V$ | Energy, entropy and volume of the system | J, J/K and m³. Gibbs writes $\epsilon,\eta,v$. |
 | $u,s,v$ | Energy, entropy and volume per unit mass | J/kg, J/(kg K) and m³/kg in pure-substance figures. A worked scaled example is explicitly dimensionless. |
 | $T,p$ | Absolute temperature and pressure | K and Pa in modern formulas. Historical letter $t$ in Gibbs denotes absolute temperature. |
-| $m_i,n_i,x_i$ | Mass, amount and mole fraction of component $i$ | kg, mol and dimensionless. Unsubscripted $x$ can also denote a phase fraction. |
+| $m_i,n_i,x_i$ | Mass and amount of component $i$, and a fraction | kg, mol and dimensionless. $x_i$ is a phase mass fraction in §27.3 and a species mole fraction in §27.7. |
 | $F,G,H$ | Helmholtz energy $U-TS$, Gibbs energy $U-TS+pV$, enthalpy $U+pV$ | J. In pure-substance derivations $a,g,h$ denote the per-mass forms. Historical names and signs are cited in context. |
 | $\mu_i$ | Chemical potential in the stated amount coordinate | J/kg with Gibbs’s mass coordinate, J/mol with moles. Do not substitute one without converting the coordinate. |
 | $n,r$ | Number of independent components, number of phases | Dimensionless counts in the phase rule. $n_i$ in the mixing section denotes amount. |
