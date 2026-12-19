@@ -64,7 +64,7 @@ cols = [
     ["Babo (de)", "Balard", "Beketoff", "Boussingault", "Brodie", "Bunsen", "Bussy", "Cahours", "Cannizaro"],
     ["Deville. H.", "Dumas", "Engelhardt", "Erdmann (O. L.)", "Fehling (de)", "Frankland", "Fremy", "Fritzche",
      "Hofmann (A. W.)"],
-    ["Kekulé", "Kopp. H.", "Blasiwetz", "Liebig (J. de)", "Malaguti", "Marignac", "Mitscherlich", "Odling", "Pasteur"],
+    ["Kekulé", "Kopp. H.", "Hlasiwetz", "Liebig (J. de)", "Malaguti", "Marignac", "Mitscherlich", "Odling", "Pasteur"],
     ["Payen", "Pebal", "Peligot", "Pelouse", "Piria", "Regnault. V.", "Roscoë", "Schroetter (A.)", "Socoloff"],
     ["Staedeler", "Stas", "Strecker", "Weltzien. C.", "Will. H.", "Williamson (W.)", "Woehler. F.", "Wurtz. Ad.", "Zinin"],
 ]
