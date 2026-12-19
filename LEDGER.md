@@ -36152,3 +36152,1290 @@ Maxwell 14 Aug to 'Molecules' 25 Sept: 42 days = 0.11 years
 PASS
 ```
 
+
+---
+
+# Chapter 24, "Boltzmann: equilibrium and the H-theorem" (1867 to 1873)
+
+Copied by script (`code/ch24/ch24_copy_step6.py`), word for word, from the three step 6 reports (`EVIDENCE.md` Part 28). Cite a row of this chapter as `24:L-L24-E1`, `24:L24-H1`, `24:L-L24-L1`. The page maps of the early and htheorem reports are in `EVIDENCE.md` only.
+
+## Marks of the S6c agent (chapter 24; written by the integration agent, not by a step 6 agent)
+
+1. **What the S6c agent compared on the page image (4 items asked for; 5 page images; all agree with the reports).** Scratch folder `~/AppData/Local/Temp/claude/s/517899018286/scratchpad/c24s/`, route `https://archive.org/download/ID/page/leafN_w1300.jpg`. (a) **A number.** Boltzmann, Wien. Ber. 63 (II) p. 708 (item `sbaww_63_2_0679-0711`, leaf 29, which is page - 679): in the formula for dt_5 the numerator carries the exponent "3λ/2 - 1" and the denominator the exponent "3λ/1 - 1". The denominator print is the slip that the early report names (flag 8). The next formula (dt_6) has numerator exponent "3λ/2 - 1" in print. (b) **A quote.** The same volume, p. 707 (leaf 28), section 3: "Die grosse Unregelmässigkeit der Wärmebewegung und die Mannigfaltigkeit der Kräfte, welche von aussen auf die Körper wirken, macht es wahrscheinlich, dass die Atome derselben vermöge der Bewegung, die wir Wärme nennen, alle möglichen mit der Gleichung der lebendigen Kraft vereinbaren Positionen und Geschwindigkeiten durchlaufen, dass wir also die zuletzt entwickelten Gleichungen auf die Coordinaten und Geschwindigkeitscomponenten der Atome warmer Körper anwenden können." Agrees letter by letter with the early report; the heading of section 3 on the page reads "3. Ableitung des Wärmegleichgewichts zwischen Gasmolekülen aus dem zwischen einer endlichen Zahl materieller Punkte unter einer Hypothese." (c) **A date.** p. 679 (leaf 0): "Von Ludwig Boltzmann in Graz. (Mit 1 Holzschnitte.) (Vorgelegt in der Sitzung am 13. April 1871.)" The day is a Thursday (script). The 33 days to the signature of Boltzmann's priority note (Tue. 16 May 1871) are asserted. (d) **A tie quote.** Clausius, Ann. 144 p. 271 (item `sim_annalen-der-physik_1871_144_10`, leaf 110): "Hierüber schreibt er mir: »Das Glied μ(V̄ — V₁) fehlt meinen Gleichungen allerdings, da ich die Möglichkeit, dafs sich das Ergal ändere, nicht ausdrücklich erwähne. Doch sind alle meine Gleichungen so geschrieben, dafs sie auch für diesen Fall noch richtig bleiben. Das Verdienst, zuerst die Möglichkeit einer beliebigen Aenderung des Ergals ausgesprochen und hiedurch die zweite independente Variable im Differentialausdrucke δQ gewonnen zu haben, kann und werde ich Ihnen daher nicht abstreiten.«" (The print has "dafs" for "dass", as in the lives report; the glyph of "hiedurch" is blurred on the scan and the lives report reads it so.) Agrees with the lives report. On the same page Clausius prints the term as "μ(V₁ — V̄)" in his own sentence and the letter prints "μ(V̄ — V₁)"; the order is as printed. (e) **Extra.** Maxwell, *Theory of Heat* (item `theoryheat00maxwgoog`, the reprint of 1970; leaf 326 = page + 18), p. 308: the heading "LIMITATION OF THE SECOND LAW OF THERMODYNAMICS." and "But if we conceive a being whose faculties are so sharpened that he can follow every molecule in its course, such a being, whose attributes are still as essentially finite as our own, would be able to do what is at present impossible to us." Agrees; the word "demon" is not on the page. The leaf rule "+18" of the lives report (flag F2) holds at p. 306 (leaf 324) and p. 308 (leaf 326). Not compared: the OEAW pages of the 1872 paper (licence CC BY-SA 4.0), nor the BSB pages of 1868.
+
+2. **Decisions made by the S6c agent for this stage (2026-12-19; reversible; recorded in `CH24-PLAN.md` section 4 and `HANDOFF.md`).** (D1) **Licences.** The OEAW scan of the 1872 paper is CC BY-SA 4.0: the book reads it and prints text quotes of it with the citation; no image of it enters the book. The BSB scans of the Vienna Academy volumes of 1866 and 1868 are Google scans with a rights note "NoC-NC" (a request, not a licence): reading only; the volume of 1871 (archive.org items `sbaww_63_2_0397-0418` and `sbaww_63_2_0679-0711`, no licence field) may give plates by age with the flag. (D2) **The year 1873 is added to the years of the chapter** (Maxwell's sentence of Mon. 22 Sept. 1873, printed in the issue of Thu. 25 Sept. 1873, Nature 8 p. 438; chapter 23 hands it on in 23.428). (D3) **No sentence "minus E is the entropy" is printed in the paper of 1872.** The print says "proportional" and "bis auf einen constanten Factor und Addenden" (pp. 325, 367 to 370). The book writes E for the 1872 quantity and does not call it H; "H" belongs to chapter 31. (D4) **"Stosszahlansatz" is not a word of the print.** The paper does not say that the velocities before a collision are independent; for many atoms an assumption on the phases of the inner motion is stated in words (pp. 338, 340 to 341). (D5) **The word "demon"** is not in *Theory of Heat* (1871, 1872, 1904) nor in the letter of 11 Dec. 1867; the first print of "demons" found is Thomson, Nature 9, Thu. 9 Apr. 1874, p. 442 (chapter 28 owns that). The book writes "a finite being" and "a being" as the sources do. (D6) **The tie of the entry, Clausius and Boltzmann:** a printed priority exchange (Ann. 143 Heft 6 pp. 211 to 230; Ann. 144 Heft 10 pp. 265 to 274) and two letters of 1871 attested by Clausius's print; one fragment of Boltzmann's letter is quoted (p. 271, mark 1d). Class: tie by letters, type D through the print of Clausius; the letters themselves are not found. (D7) **Maxwell and Boltzmann:** citations only (Boltzmann cites Maxwell from 1868; Maxwell names Boltzmann in a letter to Tait of Aug. 1873 and in print on 25 Sept. 1873): not a tie; no letter, visit or meeting before 1874 found. (D8) **Maxwell and Tait:** letters of 11 Dec. 1867 and later, printed by Knott 1911 (type D in content, R as print of 1911, originals not seen); Thomson's pencilled note on the letter of 11 Dec. 1867 is undated.
+
+3. **Where one report answers what another report says, and the checks of the S6c agent.** (a) The task text said "Heidelberg and Berlin visits 1871": the lives report finds Heidelberg 1870 (a letter of 25 Jun. 1870, WEB) and Berlin from the autumn of 1871 (a letter of 1 Nov. 1871, WEB). The plan follows the sources. (b) The early report finds that the sign of chi differs between P1 p. 557 and P2 p. 413 and inside P3 (p. 690 against pp. 704 to 707); the chapter must state each sign as printed. (c) The early report finds that P1 already divides the vis viva into p equal parts (pp. 547 to 549); the htheorem report finds the device of discrete energies in 1872 (pp. 307 to 324). The chapter says that the 1868 print counts states of equal parts and that the 1872 print takes energies epsilon to p epsilon as a device with a limit. No sentence of any print read ties the device of 1872 to the energy element of 1900 (chapter 34 owns that question). (d) The early report gives the date of the session of P1 only through Maxwell 1879 p. 713 ("8 Oct. 1868", type R); the htheorem report gives Thu. 10 Oct. 1872 for the session of the paper of 1872; P2 has no session date in the print. (e) Both date checks: 22 Sept. 1873 (Monday, the discourse) and 25 Sept. 1873 (Thursday, the issue) are two events and the chapter must name both. (f) Dates, weekdays and day counts asserted by `code/ch24/ch24_copy_step6.py`: 16 weekdays and 11 day counts.
+
+4. **The classes of the rows.** Early: R1 and R2 are derivations under an assumption (P1 shows stationarity under collisions and a count for a finite number n; P2 takes f = A e^(-h phi) as a trial form and says the proof for collisions is "bis jetzt noch nicht gelungen", p. 415); R3 and R4 are a model of the time (P3 reaches e^(-h chi1) from F(sigma) = C [f(sigma)]^lambda under the hypothesis of p. 707; p. 711 says the hypothesis is not proved: "noch nicht geliefert"). Htheorem: R5 derivation under an assumption on the number of collisions (the point case p. 283 "verstehe sich von selbst"); R6 exact result of mechanics inside that assumption (dE/dt <= 0 "strenge bewiesen" p. 306); R7 a model (the device of discrete energies, "mathematische Fiction" p. 310). Lives: R11 (Maxwell's finite being) is a thought experiment in a letter and in a textbook.
+
+5. **The words of the prints (rules that carry over).** Boltzmann writes "Wärmegleichgewicht", "lebendige Kraft", "Kraftfunction", "Ergal" (Clausius's word, used in the exchange of 1871), "Entropie" (first on p. 325 of the paper of 1872), "Wahrscheinlichkeit" in several senses (the report lists them: section 5.2 of the htheorem report), "materielle Punkte", "Atome" for the points of a molecule. The 1872 paper writes E and f; it has no letter H. Maxwell writes "being" and "molecule", "the second law of thermodynamics".
+
+6. **Flags that stay open (printed against recomputed; none corrected).** (i) The sign of chi (see mark 3b). (ii) The factor h differs by 2 and by m between P1 section 1 and sections 2 and 3. (iii) P3 p. 708 slip (mark 1a), P3 p. 710 (a missing minus), P2 p. 418 (rounded 1.63 and 0.81). (iv) Boltzmann prints both "8 Februar 1866" and "6. Februar 1866" (Ann. 143 pp. 211 and 212). (v) The contents page of *Theory of Heat* says p. 307, the heading is on p. 308. (vi) The reading of P3 pp. 700 to 703 is OCR only. (vii) The p. 322 of the 1872 paper leaves the order of two limits open. (viii) Uniqueness of Maxwell's form is proved only for a two-atom model (pp. 361 to 366); P1 p. 559 claims uniqueness for independent variables.
+
+7. **Row ids (decision).** Cite a row as `24:L-L24-E1` (early; 20 rows), `24:L24-H1` (htheorem; 26 rows) or `24:L-L24-L1` (lives; 10 rows). The lives of Boltzmann are the rows `V24-B1` to `V24-B14` of the lives report section 6.1 (in `LIVES.md`); the inventory labels are E-n, H-n and V-n.
+
+8. **Not done by the S6c agent.** Five page images were read (mark 1). The ledger rows and the lives rows were copied word for word; the S6c agent edited none, and the points where a report is superseded (mark 3) are recorded here and in `CH24-PLAN.md`. The agent did not open the OEAW scan of the 1872 paper, the BSB scans of 1868, or any Commons image file. Not found by the three reports (their own lists): the session date of P2; a sentence naming Clausius, Krönig or least action in P1 or P3; the letters of Clausius and Boltzmann of 1871 (one fragment only); a scan of the Wissenschaftliche Abhandlungen I; Brush's translation; the Anzeiger of 1872 beyond a snippet; any letter, visit or meeting of Boltzmann and Maxwell before 1874; an image of the Academy or the Physical Institute before 1900.
+
+## Rows from the early report (prefix L-L24-E; 20 rows)
+
+### L-L24-E1
+- claim: P1 credits Maxwell with the solution of more general problems of the same kind, printed in the Philosophical Magazine of March 1868.
+- class: use of work
+- source: Boltzmann, "Studien über das Gleichgewicht der lebendigen Kraft zwischen bewegten materiellen Punkten", Wien. Ber. 58 (II), 1868, p. 517; first printing.
+- type: D
+- quote: "Ähnliche weit allgemeinere Probleme wurden zwar bereits von Maxwell (phil. mag. march. 1868) aufgelöst;"
+- translation: "Similar, far more general problems were indeed already solved by Maxwell (Phil. Mag., March 1868);" (translation by the agent)
+- edition opened: BSB bsb10535947, canvas 125, IMG.
+- note: a citation is not a tie.
+
+### L-L24-E2
+- claim: P1 calls Maxwell's deduction hard to follow and names a misprint in it.
+- class: judgement in print
+- source: same, pp. 517 and 524.
+- type: D
+- quote: "weil Maxwell's Deduction wegen ihrer großen Kürze schwer verständlich ist und durch einen Druckfehler (in den Formeln (20) und (21) soll es statt dV², dV heißen) noch schwerer verständlich wird"
+- translation: "because Maxwell's deduction is hard to understand on account of its great brevity and becomes still harder through a misprint (in formulas (20) and (21) it should read dV, not dV²)" (translation by the agent)
+- edition opened: BSB, canvas 125, IMG.
+- note: p. 524: Maxwell "bewerkstelligt die Coordinatentransformation in weit einfacherer Weise; ich habe jedoch absichtlich bei diesem einfachsten Beispiele den directen Weg gewählt." No answer by Maxwell found in this task.
+
+### L-L24-E3
+- claim: P1 says that all further problems of the same kind are contained in Maxwell's solution.
+- class: judgement in print
+- source: same, p. 526.
+- type: D
+- quote: "Da jedoch alle diese Aufgaben in vollkommen gleicher Weise wie die behandelte gelöst werden können und außerdem in der Lösung Maxwell's mit einbegriffen sind, so will ich sogleich zu einem neuen Probleme übergehen."
+- translation: "Since all these problems can be solved in exactly the same way as the one treated and are besides contained in Maxwell's solution, I shall pass at once to a new problem." (translation by the agent)
+- edition opened: BSB, canvas 134, IMG.
+- note: none.
+
+### L-L24-E4
+- claim: P1 claims that its general theorem shows that the distribution is the only one.
+- class: content of a paper
+- source: same, p. 559.
+- type: D
+- quote: "er zeigt nämlich nicht nur, daß für diese Vertheilung der Geschwindigkeiten Gleichgewicht der lebendigen Kraft stattfindet, sondern auch, daß dasselbe in keiner andern Weise möglich ist. Eine Ausnahme hievon tritt nur ein, wenn die Variabeln x1, y1, z1, x2 ... vn nicht von einander unabhängig sind."
+- translation: "it shows not only that for this distribution of the velocities there is equilibrium of vis viva, but also that this is possible in no other way. An exception occurs only if the variables ... are not independent of each other." (translation by the agent)
+- edition opened: BSB, canvas 167, IMG.
+- note: contrast P2 p. 415 (E-row 12).
+
+### L-L24-E5
+- claim: P1 names a case where the result fails, a periodic return without all values.
+- class: content of a paper
+- source: same, p. 560.
+- type: D
+- quote: "Als stabiles Gleichgewicht ist dieser Fall nur möglich, wenn das Punktesystem so beschaffen ist, daß die Variabeln für alle möglichen Anfangswerthe nach einer bestimmten Periode stets wieder zu den Anfangswerthen zurückkehren, ohne dabei alle mit dem Principe der lebendigen Kraft vereinbaren Werthe angenommen zu haben."
+- translation: "As stable equilibrium this case is possible only if the system of points is such that, for all possible initial values, the variables after a definite period always return to the initial values without having taken on all the values compatible with the principle of vis viva." (translation by the agent)
+- edition opened: BSB, canvas 168, IMG.
+- note: the print continues with the effect of walls or one free atom (see section 4).
+
+### L-L24-E6
+- claim: P1 refers to the author's own earlier paper on the second law for the equality of the mean vis viva of a gas atom and of the progressive motion of a molecule.
+- class: use of work
+- source: same, p. 559.
+- type: D
+- quote: "wie ich schon in meiner Abhandlung über die mechanische Bedeutung des zweiten Hauptsatzes gezeigt habe"
+- translation: "as I have already shown in my paper on the mechanical meaning of the second law" (translation by the agent)
+- edition opened: BSB, canvas 167, IMG.
+- note: no year or volume is printed in the quote.
+
+### L-L24-E7
+- claim: the print P1 has no date of reading; Maxwell gives 8 Oct. 1868 for the volume reference.
+- class: date
+- source: Maxwell, "On Boltzmann's Theorem on the average distribution of energy in a system of material points", Trans. Cambridge Phil. Soc. 12 (the page states only "From the Cambridge Philosophical Society's Transactions, Vol. XII."; the year 1879 comes from the task file), reprint in Scientific Papers II, 1890, p. 713.
+- type: R (eleven years after the print)
+- quote: "DR LUDWIG BOLTZMANN, in his “Studien über das Gleichgewicht der lebendigen Kraft zwischen bewegten materiellen Punkten” [Sitzb. d. k. Akad. Wien, Bd. LVIII., 8 Oct. 1868], has devoted his third section to the general solution of the problem of the equilibrium of kinetic energy among a finite number of material points."
+- translation: not needed (English).
+- edition opened: https://archive.org/details/scientificpapers02maxwuoft (leaf 745; viewer index n739), IMG. Reprint of 1890; the year of the Transactions paper is not on p. 713 (the head line says "Vol. XII.").
+- note: 8 Oct. 1868 is a Thursday (script). The print P1 has no "Vorgelegt" line. "his third section" = section III of P1 (pp. 555-560).
+
+### L-L24-E8
+- claim: Maxwell judges the method of Boltzmann's section III and says why it needs more examination.
+- class: judgement in print
+- source: same, p. 713.
+- type: R
+- quote: "His method of treatment is ingenious, and, as far as I can see, satisfactory, but I think that a problem of such primary importance in molecular science ought to be scrutinized and examined on every side, so that as many persons as possible may be enabled to follow the demonstration, and to know on what assumptions it rests. This is more especially necessary when the assumptions relate to the degree of irregularity to be expected in the motion of a system whose motion is not completely known."
+- edition opened: leaf 745, n739, IMG.
+- note: "the degree of irregularity" is Maxwell's phrase; P3 p. 707 has "Unregelmässigkeit der Wärmebewegung". The sentence does not name P2 or P3.
+
+### L-L24-E9
+- claim: Maxwell states the one assumption of the direct proof.
+- class: judgement in print
+- source: same, p. 714.
+- type: R
+- quote: "The only assumption which is necessary for the direct proof is that the system, if left to itself in its actual state of motion, will, sooner or later, pass through every phase which is consistent with the equation of energy."
+- edition opened: leaf 746, n740, IMG.
+- note: p. 721 (OCR): Boltzmann "defines the probability ... as the ratio of the aggregate time during which it is in that phase to the whole time of the motion"; Maxwell prefers "a great many systems".
+
+### L-L24-E10
+- claim: P2 credits Maxwell with the distribution for single-point molecules.
+- class: use of work
+- source: Boltzmann, "Über das Wärmegleichgewicht zwischen mehratomigen Gasmolekülen", Wien. Ber. 63 (II), 1871, p. 397; first printing.
+- type: D
+- quote: "Für den Fall, dass jedes Gasmolekül ein einziger materieller Punkt ist, hat Maxwell die Wahrscheinlichkeit der verschiedenen Zustände bestimmt (phil. mag. march. 1868)."
+- translation: "For the case that each gas molecule is a single material point, Maxwell has determined the probability of the different states (Phil. Mag., March 1868)." (translation by the agent)
+- edition opened: https://archive.org/details/sbaww_63_2_0397-0418, leaf 0, n0, IMG.
+- note: none.
+
+### L-L24-E11
+- claim: P2 says the form it finds is at least one possible distribution.
+- class: content of a paper
+- source: same, p. 400.
+- type: D
+- quote: "Werth für die Function f auffinden lässt, welcher durch die Bewegung der Moleküle während beliebiger Zeit nicht verändert wird und daher mindestens eine mögliche Vertheilungsweise der Zustände unter den Molekülen darstellt."
+- translation: "a value for the function f can be found which is not changed by the motion of the molecules during any time and therefore represents at least one possible way of distributing the states among the molecules." (translation by the agent)
+- edition opened: leaf 3, n3, IMG.
+- note: none.
+
+### L-L24-E12
+- claim: P2 claims a strict proof of stationarity and says that uniqueness is not yet proved.
+- class: judgement in print
+- source: same, p. 415.
+- type: D
+- quote: "Der Beweis dieses Satzes scheint mir vollkommen streng und von jeder Voraussetzung frei zu sein, die nicht auf mathematische Gewissheit, sondern blos auf grössere oder geringere Wahrscheinlichkeit Anspruch machen könnte. Dagegen ist mir der Beweis, dass diese Zustandsvertheilung die einzige ist, die durch die Zusammenstösse nicht verändert wird, bis jetzt noch nicht gelungen."
+- translation: "The proof of this theorem seems to me completely strict and free of every assumption that could not claim mathematical certainty but only greater or lesser probability. On the other hand I have not yet succeeded in proving that this distribution of states is the only one that is not changed by the collisions." (translation by the agent)
+- edition opened: leaf 18, n18, IMG.
+- note: contrast P1 p. 559 (row E4). The print's own words about the status of the hypothesis of P3: row E17.
+
+### L-L24-E13
+- claim: P2 cites Clausius for the argument from the ratio of specific heats.
+- class: use of work
+- source: same, p. 418.
+- type: D
+- quote: "woraus, wie Clausius zuerst nachwies, folgt, dass bei Luft, wenn man von innerer Arbeit absieht, die gesammte mittlere lebendige Kraft des Moleküls gleich der 1·63fachen mittleren lebendigen Kraft der progressiven Bewegung ist."
+- translation: "from which, as Clausius was the first to show, it follows that for air, if internal work is left out, the total mean vis viva of the molecule is 1.63 times the mean vis viva of the progressive motion." (translation by the agent)
+- edition opened: leaf 21, n21, IMG.
+- note: a citation, not a tie (fence: chapter 28 holds Clausius; "name only").
+
+### L-L24-E14
+- claim: P3 was read to the Academy on 13 April 1871.
+- class: date
+- source: Boltzmann, "Einige allgemeine Sätze über Wärmegleichgewicht", Wien. Ber. 63 (II), 1871, p. 679; first printing.
+- type: D
+- quote: "(Vorgelegt in der Sitzung am 13. April 1871.)"
+- translation: "(Presented in the session of 13 April 1871.)" (translation by the agent)
+- edition opened: https://archive.org/details/sbaww_63_2_0679-0711, leaf 0, n0, IMG.
+- note: 13 April 1871 was a Thursday (script). The date of P2 is not in its print.
+
+### L-L24-E15
+- claim: P3 says that its section 1 is closely tied to Jacobi's principle, and that its calculation is identical with section 1 of P2.
+- class: use of work
+- source: same, pp. 679 and 687.
+- type: D
+- quote: "steht im innigsten Zusammenhange mit einem Theoreme, dem man auf den ersten Blick wohl nichts weniger als Verwandtschaft mit der Gastheorie zuschreiben würde, nämlich mit dem Jacobi'schen Principe vom letzten Multiplicator." (p. 679) and "Die Rechnung, welche wir gegenwärtig geführt haben, war aber identisch mit der des 1. Abschnitts meiner Abhandlung: „über das Wärmegleichgewicht mehratomiger Gasmoleküle"." (p. 687)
+- translation: "stands in the closest connection with a theorem to which at first sight one would ascribe anything but kinship with gas theory, namely with Jacobi's principle of the last multiplier." and "The calculation that we have now carried out was identical with that of section 1 of my paper 'On the heat equilibrium of polyatomic gas molecules'." (translation by the agent)
+- edition opened: leaves 0 and 8, n0 and n8, IMG.
+- note: none.
+
+### L-L24-E16
+- claim: P3 refers to a paper of the Academy of 1868 for the formula (22)-based result and says that the assumption underlying it was made there.
+- class: use of work
+- source: same, p. 705.
+- type: D
+- quote: "Die letzte Formel fand ich bereits in einer der Akademie im Jahre 1868 vorgelegten Abhandlung, in welcher die dieser Formel zu Grunde liegende Voraussetzung gemacht wurde."
+- translation: "I already found the last formula in a paper presented to the Academy in the year 1868, in which the assumption that underlies this formula was made." (translation by the agent)
+- edition opened: leaf 26, n26, IMG.
+- note: no title or volume is printed; the paper of 1868 is P1 (by the context of the same author; not named). Inference.
+
+### L-L24-E17
+- claim: P3 states a hypothesis for warm bodies and says that it is not proved.
+- class: content of a paper
+- source: same, pp. 707 and 711.
+- type: D
+- quote: "Die grosse Unregelmässigkeit der Wärmebewegung und die Mannigfaltigkeit der Kräfte, welche von aussen auf die Körper wirken, macht es wahrscheinlich, dass die Atome derselben vermöge der Bewegung, die wir Wärme nennen, alle möglichen mit der Gleichung der lebendigen Kraft vereinbaren Positionen und Geschwindigkeiten durchlaufen" (p. 707) and "Da jedoch der Beweis, dass die im gegenwärtigen Abschnitte gemachte Hypothese bei warmen Körpern erfüllt, ja dass sie überhaupt erfüllbar ist, noch nicht geliefert ist, so habe ich in jener Abhandlung den weitläufigeren, aber von jeder Hypothese unabhängigen Weg eingeschlagen." (p. 711)
+- translation: "The great irregularity of the heat motion and the manifold of the forces that act on the bodies from outside make it probable that the atoms of the bodies, by virtue of the motion that we call heat, pass through all positions and velocities that are compatible with the equation of vis viva" and "Since, however, the proof that the hypothesis made in the present section is fulfilled for warm bodies, indeed that it is at all fulfillable, has not yet been given, I took in that paper the more lengthy way that is independent of every hypothesis." (translation by the agent)
+- edition opened: leaves 28 and 32, n28 and n32, IMG.
+- note: "jener Abhandlung" = the paper "über das Wärmegleichgewicht mehratomiger Gasmoleküle" (P2), named on p. 711 just above. Time and place of the dispute: none (this is the author's own statement; the dispute belongs to task `lives`).
+
+### L-L24-E18
+- claim: P3 says that, in the case of only the energy integral, this cannot happen with internal forces only.
+- class: content of a paper
+- source: same, p. 704.
+- type: D
+- quote: "also die Variabeln alle mit der Gleichung der lebendigen Kraft verträglichen Werthe durchlaufen, was natürlich bei blos inneren Kräften nicht der Fall sein könnte."
+- translation: "so that the variables pass through all values compatible with the equation of vis viva, which of course could not be the case with internal forces only." (translation by the agent)
+- edition opened: leaf 25, n25, IMG.
+- note: none.
+
+### L-L24-E19
+- claim: Maxwell, 25 Sept. 1873, says that the proof of the theorem on the equal energy of motion has recently been greatly developed and improved by Boltzmann, and claims priority.
+- class: judgement in print
+- source: Maxwell, "Molecules", Nature 8, 25 Sept. 1873, p. 438 (the page head prints "[Sept. 25, 1873"); first printing.
+- type: D
+- quote: "The proof of this dynamical theorem, in which I claim the priority, has recently been greatly developed and improved by Dr. Ludwig Boltzmann."
+- edition opened: https://archive.org/details/paper-doi-10_1038_008437a0, leaf 1, n1, IMG (crop at 300 dpi).
+- note: which print is meant is not stated (P1 1868, P2 or P3 1871 all fit "recently"; no volume given). The preceding sentence of the page: "The dynamical theory also tells us what will happen if molecules of different masses are allowed to knock about together. The greater masses will go slower than the smaller ones, so that, on an average, every molecule, great or small, will have the same energy of motion." The task file's date "22 Sept." does not agree with the page head (22 Sept. 1873 was a Monday).
+
+### L-L24-E20
+- claim: on the same page Maxwell says that Krönig's paper contains no improvement and that Clausius gave most of what has been accomplished.
+- class: judgement in print
+- source: same, p. 438.
+- type: D
+- quote: "The further development of the theory is generally supposed to have been begun with a paper by Krönig, which does not, however, so far as I can see, contain any improvement on what had gone before. It seems, however, to have drawn the attention of Prof. Clausius to the subject, and to him we owe a very large part of what has been since accomplished."
+- edition opened: leaf 1, n1, IMG.
+- note: a judgement, not a tie. Fences: chapters 28 and 31: date only.
+
+## Rows from the htheorem report (prefix L24-H; 26 rows)
+
+### L24-H1
+- claim: the paper was presented in the session of 10 October 1872 (a Thursday), in volume 66 (II), "Jahrgang 1872", pp. 275 to 370; title as printed; "Mit 4 Holzschnitten".
+- class: document fact. source: Boltzmann 1872 (P4). type: D.
+- quote: "Weitere Studien über das Wärmegleichgewicht unter Gasmolekülen." / "Von Ludwig Boltzmann in Graz." / "(Mit 4 Holzschnitten.)" / "(Vorgelegt in der Sitzung am 10. October 1872.)"
+- translation: Further studies on the thermal equilibrium among gas molecules. By Ludwig Boltzmann in Graz. (With 4 woodcuts.) (Presented in the session of 10 October 1872.)
+- edition: OEAW (above), canvas 284. leaf: p. 275, IMG. note: volume year 1872 (viewer label "Jahrgang 1872"); the title-page year of the volume was not read (the viewer record gives 1872); session date and volume year agree. The four woodcuts are on pp. 284, 290, 302, 339. Weekday by `dates.py`.
+
+### L24-H2
+- claim: the aim: the theory of heat is a problem of the calculus of probability, and the print asks for strict conclusions.
+- class: document fact (statement of aim). source: P4 pp. 275 to 276. type: D.
+- quote: "Die Bestimmung von Durchschnittswerthen ist Aufgabe der Wahrscheinlichkeitsrechnung. Die Probleme der mechanischen Wärmetheorie sind daher Probleme der Wahrscheinlichkeitsrechnung." (p. 275 to 276, line-end hyphen joined) and "Nur scheint es hier doppelt geboten, bei den Schlüssen mit der grössten Strenge zu verfahren." (p. 276)
+- translation: The determination of averages is a task of the calculus of probability. The problems of the mechanical theory of heat are therefore problems of the calculus of probability. ... Only it seems doubly necessary here to proceed with the greatest strictness in the conclusions.
+- edition: OEAW, canvas 284 to 285. leaf: pp. 275 to 276, IMG. note: the print's slip "Wämetheorie" on p. 276.
+
+### L24-H3 (R5)
+- claim: how the number of collisions is found in the point case: not derived on the page; the result is stated as proportional to the numbers of molecules in the two vis viva ranges and to τ, with a factor ψ; the velocities before the collision are not called independent.
+- class: derivation under an assumption (product form), stated as obvious. source: P4 p. 283. type: D.
+- quote: "Die Bestimmung dieser Zahl dn kann nur in recht weitläufiger Weise durch Betrachtung der relativen Geschwindigkeit beider Moleküle geschehen. Da diese Betrachtung ausser ihrer Weitläufigkeit nicht die mindeste Schwierigkeit, aber auch kein besonderes Interesse hat, und ihr Resultat so einfach ist, dass man fast sagen möchte, es verstehe sich von selbst, so will ich mich begnügen, hier dieses Resultat mitzutheilen." ... "Drittens ist dn proportional f(x',t)dx'; denn was von dem einen der zusammenstossenden Moleküle gilt, gilt natürlich auch vom andern." Eq. (2): "dn = τ . f(x,t)dx . f(x',t)dx' . dξ ψ(x,x',ξ)."
+- translation: The determination of this number dn can be done only in a rather long way by looking at the relative velocity of the two molecules. As this look has, apart from its length, not the least difficulty and also no special interest, and its result is so simple that one would almost say it is self-evident, I will content myself with stating the result here. ... Third, dn is proportional to f(x',t)dx'; for what holds for the one of the colliding molecules holds of course also for the other.
+- edition: OEAW, canvas 292. leaf: p. 283, IMG. note: the words "unabhängig", "Zufall", "Wahrscheinlichkeit" are not in the passage (reading of the image). No modern name is used. The "exacte Betrachtung" is not printed.
+
+### L24-H4 (R5)
+- claim: the equation for the change of f by collisions in the energy variable (point molecules).
+- class: derivation under an assumption (L24-H3 and the two restrictions of p. 281). source: P4 p. 292. type: D.
+- quote: "∂f(x,t)/∂t = ∫₀^∞ ∫₀^{x+x'} [f(ξ,t) f(x+x'−ξ,t) ψ(ξ, x+x'−ξ, x) − f(x,t) f(x',t) ψ(x,x',ξ)] dx' dξ." "Dies ist die gesuchte partielle Differentialgleichung, welche das Gesetz der Veränderung der Function f bestimmt."
+- translation: This is the partial differential equation sought, which determines the law of the change of the function f.
+- edition: OEAW, canvas 301. leaf: p. 292, IMG. note: the print writes the energy-only form here; the velocity-vector form is (44) on p. 324 (L24-H11).
+
+### L24-H5 (R5)
+- claim: the symmetry (14) of the collision factor is not proved in the print; it is taken from Maxwell and from the print's own earlier paper, with three conditions on the force.
+- class: exact result of mechanics, quoted without proof. source: P4 pp. 293 to 294. type: D.
+- quote: "Schwieriger ist der Beweis der Gleichung 14). Der Beweis dieser Gleichung wurde zuerst, freilich in etwas anderer Form, von Maxwell geliefert; dieselbe wurde dann von mir bedeutend verallgemeinert, wobei sie sich als specieller Fall des Jacobi'schen Princips des letzten Multiplicators erwies; ich glaube, mich daher mit dem Beweise dieser Gleichung hier nicht aufhalten zu sollen, dieselbe vielmehr als etwas bekanntes voraussetzen zu können."
+- translation: More difficult is the proof of equation 14). The proof of this equation was first given, in a somewhat different form, by Maxwell; it was then much generalised by me, whereby it proved to be a special case of Jacobi's principle of the last multiplier; I therefore believe I need not dwell here on the proof of this equation, but can presuppose it as something known.
+- edition: OEAW, canvas 302 to 303. leaf: pp. 293 to 294, IMG. note: the conditions named on p. 294: force a function of the distance, along the line of the two points, action equal to reaction.
+
+### L24-H6 (R6)
+- claim: the print states that the distribution of vis viva necessarily approaches Maxwell's, and calls this strictly proved.
+- class: derivation under an assumption, with named gaps (6.2). source: P4 p. 306. type: D.
+- quote: "Es ist somit strenge bewiesen, dass, wie immer die Vertheilung der lebendigen Kraft zu Anfang der Zeit gewesen sein mag, sie sich nach Verlauf einer sehr langen Zeit immer nothwendig der von Maxwell gefundenen nähern muss."
+- translation: It is thus strictly proved that, however the distribution of vis viva may have been at the start, after a very long time it must always necessarily approach the one found by Maxwell.
+- edition: OEAW, canvas 315. leaf: p. 306, IMG. note: no word "Wahrscheinlichkeit" on pp. 295 to 306. E is defined on p. 295 as (17) E = ∫ f (log(f/√x) − 1) dx.
+
+### L24-H7 (R6)
+- claim: the print calls the transformations "ein mathematischer Kunstgriff" and says E for many-atom systems agrees with the quantity of Wien. Ber. 63 for ∫dQ/T "bis auf einen constanten Factor".
+- class: claim without proof in this paper. source: P4 p. 307. type: D.
+- quote: "Das bisher Vorgenommene ist nun allerdings nichts weiter als ein mathematischer Kunstgriff, um einen Satz strenge zu beweisen, dessen exacter Beweis bisher nicht gelungen ist." ... "diese Grösse stimmt bis auf einen constanten Factor genau mit der von mir in der Abhandlung „Analyt. Beweis der 2. Haupts. etc.", Sitzungsb. d. Wiener Akad. Bd. 63, für das bekannte Integrale ∫dQ/T gefundenen Grösse überein."
+- translation: What has been done so far is, to be sure, nothing more than a mathematical device to prove strictly a theorem whose exact proof has not succeeded so far. ... this quantity agrees exactly, up to a constant factor, with the quantity found by me in the paper "Analyt. proof of the 2nd law etc.", Sitzungsb. d. Wiener Akad. vol. 63, for the well-known integral ∫dQ/T.
+- edition: OEAW, canvas 316. leaf: p. 307, IMG. note: "Entropie" is not printed on p. 307.
+
+### L24-H8 (R7)
+- claim: what the print says the discrete device is: a "mathematische Fiction", an aid for the calculation, which goes over to the physical problem in the limit.
+- class: model. source: P4 p. 310. type: D.
+- quote: "Denn zum Schlusse werden wir ja ε unendlich klein, pε unendlich gross setzen, wodurch sofort die unter 26) gegebene Reihe lebendiger Kräfte in eine continuirliche, unsere mathematische Fiction also in das früher behandelte physikalische Problem übergeht."
+- translation: For at the end we shall set ε infinitely small and pε infinitely large, whereby the series of vis viva given under 26) at once goes over into a continuous one, our mathematical fiction thus into the physical problem treated earlier.
+- edition: OEAW, canvas 319. leaf: p. 310, IMG. note: pp. 308 to 309 give the purpose "viel klarer und anschaulicher" and the models Lagrange (strings), Stefan and Beez, Riemann.
+
+### L24-H9 (R7)
+- claim: the passage to the limit has a named gap: the limit of the change of E can depend on whether ε/τ or τ/ε goes to zero; the print does not treat it.
+- class: derivation under an assumption (named gap). source: P4 p. 322. type: D.
+- quote: "ungleich ausfallen könnte, je nachdem ε/τ oder τ/ε verschwindet, würde mich jedoch hier zu weit führen."
+- translation: could turn out unequal, according as ε/τ or τ/ε vanishes, would however lead me too far here.
+- edition: OEAW, canvas 331. leaf: p. 322, IMG. note: the sentence is the end of a longer one with the formula "lim (ε/τ) [ f(ε,t+τ) log f(ε,t+τ) + ... − f(ε,t) log f(ε,t) − ... ]" (6.3 step 8).
+
+### L24-H10 (R7)
+- claim: what the print says the device achieves: all results again, simpler and more transparent; the molecule with finitely many energies is a "Übergangsstadium".
+- class: model. source: P4 p. 323. type: D.
+- quote: "wir erhalten also nach dieser Methode alle Resultate wieder, welche wir früher durch die Transformation der bestimmten Integrale gewannen, und sie hat den Vortheil, dass sie viel einfacher und durchsichtiger ist. Nur muss man sich dabei an die Abstraction, dass ein Molekül nur im Stande sei, eine endliche Anzahl lebendiger Kräfte anzunehmen, als Übergangsstadium gewöhnt haben."
+- translation: we thus obtain by this method all the results again which we earlier gained by the transformation of the definite integrals, and it has the advantage that it is much simpler and more transparent. Only one must have got used to the abstraction that a molecule can take only a finite number of vis viva, as a stage of transition.
+- edition: OEAW, canvas 332. leaf: p. 323, IMG. note: no claim that the device is stricter than the integral proof.
+
+### L24-H11 (R5, R6)
+- claim: the print says Maxwell's attempts to prove a priori that his solution is the only one "fehlschlagen mussten"; other stationary solutions exist but give no positive "Wahrscheinlichkeiten".
+- class: claim (priority and judgement). source: P4 pp. 323 to 324. type: D.
+- quote: "folgt am klarsten, dass Maxwell's Versuche, a priori zu beweisen, dass seine Lösung die einzige sei, fehlschlagen mussten. Sie ist nicht die einzige, sondern es kann nun bewiesen werden, dass sie allein lauter positive Wahrscheinlichkeiten liefert, dass sie also allein brauchbar ist."
+- translation: it follows most clearly that Maxwell's attempts to prove a priori that his solution is the only one had to fail. It is not the only one, but it can now be proved that it alone gives only positive probabilities, so that it alone is usable.
+- edition: OEAW, canvas 333. leaf: p. 324, IMG. note: p. 324 also opens part III with the velocity-vector equation (44), whose symbols are "wie in Maxwell's Abhandl. Phil. mag. 4. ser. vol. 35".
+
+### L24-H12 (R6)
+- claim: first print of "Entropie": E is "proportional" to the entropy of the gas (no sign, no factor).
+- class: claim (identification) without derivation on that page. source: P4 p. 325. type: D.
+- quote: "Ist das Gas von fixen Wänden umgeben, so folgt aus der Gleichung 44) wieder, dass E durch die Molecularbewegung nur abnehmen kann, wenn man setzt" "E = ∫∫∫∫∫∫ f log f dx dy dz dξ dη dζ," "welcher Ausdruck der Entropie des Gases proportional ist."
+- translation: If the gas is surrounded by fixed walls, it follows from equation 44) again that E can only decrease by the molecular motion if one puts E = ∫∫∫∫∫∫ f log f dx dy dz dξ dη dζ, which expression is proportional to the entropy of the gas.
+- edition: OEAW, canvas 334. leaf: p. 325, IMG. note: this is the second use of E over space and velocity; the entropy is not named on pp. 295 to 324 (reading). The word "−E" is never printed.
+
+### L24-H13 (R5)
+- claim: for many-atom molecules the collision number rests on an assumption on the inner motion: fast inner motion, rare collisions, so that a molecule runs through all phases many times between collisions; the time fraction is s dx/∫s dx.
+- class: derivation under an assumption (stated in words). source: P4 p. 338. type: D.
+- quote: "Wir wollen da die Annahme machen, die innere Bewegung der Moleküle sei sehr rasch, die Stösse dagegen geschehen so selten, dass ein Molekül von einem Zusammenstosse bis zum nächsten oftmal alle möglichen Bewegungsphasen durchläuft."
+- translation: We shall make the assumption that the inner motion of the molecules is very fast, and the collisions on the other hand happen so rarely, that a molecule between one collision and the next runs through all possible phases of motion many times.
+- edition: OEAW, canvas 347. leaf: p. 338, IMG. note: the sentence continues "daraus lässt sich beweisen, dass sich die Summe aller jener Zeitmomente ... zur ganzen Zeit Δt, wie s dx zu ∫ s dx verhält" (p. 338 to 339; the proof is not printed; the print refers to Jacobi's multiplier and to Wien. Ber. 63, p. 339).
+
+### L24-H14 (R5)
+- claim: the nearest sentence of the 1872 print to a "no correlation" assumption: the phases of the two partners are distributed in the time τ as in the time Δt; for commensurable periods this must be assumed as a property of the initial distribution.
+- class: derivation under an assumption (stated in words). source: P4 pp. 340 to 341. type: D.
+- quote: "Hiebei wurde vorausgesetzt, dass unter den Molekülen von der Beschaffenheit C) die verschiedenen Phasen während der Zeit τ gerade so vertheilt sind, wie während der Zeit Δt, dass also nicht immer die Phase D) gerade mit der Phase E) coïncidirt oder eben so wenig die Phase E) niemals oder besonders selten mit der D) gleichzeitig stattfindet." ... "so müsste dies als eine Eigenschaft der zu Anfang hergestellten Zustandsvertheilung vorausgesetzt werden, welche sich dann für alle folgenden Zeiten erhalten würde."
+- translation: It was presupposed here that among the molecules of the kind C) the different phases are distributed during the time τ just as during the time Δt, so that it is not the case that the phase D) always coincides with the phase E), or that the phase E) never or specially rarely occurs together with D). ... this would have to be presupposed as a property of the state distribution made at the start, which would then be kept for all later times.
+- edition: OEAW, canvas 349 to 350. leaf: pp. 340 to 341, IMG. note: the print says for incommensurable periods "so ist dies selbstverständlich". This is an assumption on phases of the inner motion. It is not a sentence that the velocities of two molecules before a collision are independent; no such sentence was found on pp. 275 to 370. No modern name is used.
+
+### L24-H15 (R6)
+- claim: the print states its own gap in the proof that the many-atom integral vanishes only for the vanishing integrand, and says E cannot increase; the limit of the state is assumed to exist.
+- class: derivation under an assumption (named gap). source: P4 pp. 347 and 351. type: D.
+- quote: "Allein hiemit ist noch nicht bewiesen, dass das Integral der linken Seite der Formel 60) nur verschwinden kann, wenn der Ausdruck unter dem Integralzeichen für alle Werthe der Variabeln verschwindet." (p. 347) and "nur abnehmen oder constant bleiben kann." ... "Es kann daher die Zustandsvertheilung nicht periodisch zwischen gewissen Grenzen hin und her schwanken, und für die Grenze, der sie sich mit wachsender Zeit nähert, muss der Ausdruck 69) allgemein verschwinden." (p. 351)
+- translation: But this does not yet prove that the integral of the left side of formula 60) can vanish only if the expression under the integral sign vanishes for all values of the variables. ... can only decrease or stay constant. ... The state distribution cannot therefore oscillate periodically between certain limits, and for the limit which it approaches with growing time the expression 69) must vanish everywhere.
+- edition: OEAW, canvas 356 and 360. leaf: pp. 347, 351, IMG. note: the print says that for the discrete sum "wie im Falle einatomiger Gasmoleküle ... veranschaulicht" (p. 351).
+
+### L24-H16 (R5)
+- claim: part V (few oscillations between collisions): the collision number is written as the product of the two cell numbers times g l² sin ϑ dϑ dω δt; the inner motion leaves the volume element and E unchanged.
+- class: derivation under an assumption (assumption not stated in words on pp. 355 to 358). source: P4 pp. 354 to 358. type: D.
+- quote: "Dann ist die Zahl der Zusammenstösse in der Volumeinheit während der Zeit δt, für welche im Momente des Beginnes die Variabeln ϑ und ω" "zwischen ϑ und ϑ+dϑ, ω und ω+dω," "ferner die Variabeln ξ₁ η₁ ..w_r für das eine stossende Molekül zwischen den Grenzen L), für das andere aber zwischen irgend welchen anderen Grenzen z. B." ... "f dξ₁ .. dw_r f' dξ₁' .. dw_r' g l² sin ϑ dϑ dω δt," (p. 356) and "Die Grösse E würde also ihren Werth gar nicht ändern, wenn sich die Atome der Moleküle ihren Bewegungsgleichungen gemäss bewegten, ohne dass die Moleküle unter einander zusammenstiessen." (p. 355)
+- translation: Then the number of collisions in the unit of volume during the time δt, for which at the moment of the start the variables ϑ and ω lie between ... [and the state variables of the two molecules lie between the given limits], is f dξ₁ .. dw_r f' dξ₁' .. dw_r' g l² sin ϑ dϑ dω δt. ... The quantity E would thus not change its value at all if the atoms of the molecules moved according to their equations of motion without the molecules colliding.
+- edition: OEAW, canvas 364 to 365. leaf: pp. 355 to 356, IMG. note: (72) the volume element is kept by the inner motion is quoted from the print's paper of 1871 (p. 354), a result of mechanics quoted without proof.
+
+### L24-H17 (R6)
+- claim: section VI is announced as the calculation of the entropy; the print says the uniqueness of φ = A e^{−hλ} is proved only for a two-atom model and is otherwise a conjecture.
+- class: model (two atoms as elastic spheres) with a conjecture for the general case. source: P4 pp. 361 and 366. type: D.
+- quote: "VI. Auflösung der Gleichung 81) und Berechnung der Entropie." (p. 361) and "Indem wir als sehr wahrscheinlich annehmen, dass für den Fall des Wärmegleichgewichts die Function φ immer die Form A e^{−hλ} haben muss, können wir jetzt die Grösse E für Körper berechnen, zwischen deren Atomen sich bereits das Wärmegleichgewicht hergestellt hat." (p. 366)
+- translation: VI. Solution of equation 81) and calculation of the entropy. ... Assuming as very probable that, in the case of heat equilibrium, the function φ must always have the form A e^{−hλ}, we can now calculate the quantity E for bodies between whose atoms heat equilibrium has already been established.
+- edition: OEAW, canvas 370 and 375. leaf: pp. 361, 366, IMG. note: "wahrscheinlich" here is the author's confidence in a conjecture. Before it (p. 366): "Doch weiss ich vorläufig kein anderes Mittel des Beweises, als dass man jedes Wirkungsgesetz speciell behandelt."
+
+### L24-H18 (R6)
+- claim: the entropy sentence of section VI: calling E the entropy would break additivity by a constant, so E* = ∬ f log(f/N) is taken; f* ds dσ is "die Wahrscheinlichkeit" as a fraction of time.
+- class: claim (choice of a constant for additivity) plus a definition of probability as a time fraction. source: P4 p. 367. type: D.
+- quote: "Würden wir denselben als Entropie bezeichnen, so hätte dies jedoch den Ubelstand, dass die Gesammtentropie zweier Körper durch eine Constante von der Summe der Entropie beider einzelnen verschieden wäre. Wir betrachten daher lieber folgenden, nur durch eine Constante vom Ausdrucke 79) verschiedenen:" and "Es ist f* ds dσ die Wahrscheinlichkeit, dass ein Molekül den Zustand S) hat (die Zeit, während der es ihn hat, dividirt durch die ganze Zeit, während der es sich bewegte)."
+- translation: If we were to call this the entropy, this would however have the inconvenience that the total entropy of two bodies would differ by a constant from the sum of the entropy of the two single ones. We therefore prefer to consider the following expression, which differs from expression 79) only by a constant: ... f* ds dσ is the probability that a molecule has the state S) (the time during which it has it, divided by the whole time during which it moved).
+- edition: OEAW, canvas 376. leaf: p. 367, IMG. note: "Ubelstand" is read with an U whose dots are not distinct at display size ("Übelstand" probable, not zoom-confirmed).
+
+### L24-H19 (R6)
+- claim: E* of a one-atom gas agrees with the entropy of one-atom gases up to a constant factor and addends; the second law is named in the form ∫dQ/T < 0; the effect of the phase is compensated by the large number of molecules; Clausius is named once.
+- class: claim of agreement (comparison done in the paper of 1871). source: P4 pp. 367 to 369. type: D.
+- quote: "was, da m und N constant sind, bis auf einen constanten Factor und Addenden mit dem Ausdrucke für die Entropie einatomiger Gase übereinstimmt." (p. 368) "Um die Beziehung der Grösse E* zum zweiten Hauptsatze in der Form ∫dQ/T < 0 zu erkennen" (p. 368) "(Eine ähnliche Ansicht hat bereits Clausius unlängst ausgesprochen.)" (p. 368) "Die der Entropie aller N Systeme A) proportionale Grösse E" (p. 369) "Nach lange fortgesetzter Wechselwirkung (für das Temperaturgleichgewicht) erlangt E* sein Minimum, was eintritt, wenn allgemein ff' = FF' ist." (p. 369)
+- translation: which, since m and N are constant, agrees with the expression for the entropy of one-atom gases up to a constant factor and addends. ... To see the relation of the quantity E* to the second law in the form ∫dQ/T < 0 ... (A similar view has already been expressed by Clausius lately.) ... The quantity E proportional to the entropy of all N systems A) ... After long continued interaction (for the equality of temperature) E* reaches its minimum, which happens when in general ff' = FF'.
+- edition: OEAW, canvas 377 to 378. leaf: pp. 368 to 369, IMG. note: the print gives no title for the "similar view" of Clausius.
+
+### L24-H20 (R6)
+- claim: the last sentence of the paper: the entropy of one system is proportional to E* (96), which agrees up to a constant factor and addends with the expression of the paper of 1871 (Gleichung 18).
+- class: claim of agreement. source: P4 p. 370. type: D.
+- quote: "Die Entropie eines einzigen Systems A) ist daher dem Nte Theil davon, also der Grösse" "E* = ∬ f* log f* ds dσ = log A − h ∫χ e^{−hχ} dσ / ∫ e^{−hχ} dσ − 3r/2," "proportional, was bis auf einen constanten Factor und Addenden mit dem von mir schon in der Abhandlung „Analytischer Beweis des zweiten Hauptsatzes aus den Sätzen über Wärmegleichgewicht" (s. dort Gleichung 18) gefundenen Ausdrucke übereinstimmt."
+- translation: The entropy of a single system A) is therefore the Nth part of it, thus proportional to the quantity E* = ... , which agrees, up to a constant factor and addends, with the expression already found by me in the paper "Analytical proof of the second law from the theorems on heat equilibrium" (see there equation 18).
+- edition: OEAW, canvas 379. leaf: p. 370, IMG. note: the paper ends here (no closing section, no signature).
+
+### L24-H21 (R)
+- claim: Boltzmann in 1896 cites section II of the 1872 print as the proof of the theorem without definite integrals, and calls the theorem the "H-Theorem" with the quantity H.
+- class: document fact. source: Boltzmann, Vorlesungen über Gastheorie I (1896), p. 34 footnote and §5 head. type: R.
+- quote (OCR): "Ganz ohne Einführung bestimmter Integrale wurde der Satz bewiesen Wiener Sitzungsber. Bd. 66. October 1872. Abschn. II."
+- translation: Entirely without the introduction of definite integrals the theorem was proved in Wiener Sitzungsber. vol. 66, October 1872, section II.
+- edition: https://archive.org/details/vorlesungenber01bolt (djvu text). leaf: p. 34 (running head, OCR), label OCR. note: ch. 31 fence: text only; "H" is not a print word of 1872.
+
+### L24-H22 (R)
+- claim: Boltzmann in 1896 reads the theorem as an approach of the velocity distribution to "der wahrscheinlichsten" when the state is "molekular ungeordnet".
+- class: document fact. source: Gastheorie I, §6, p. 39. type: R.
+- quote (OCR): "besagt also nichts Anderes, als dass durch die Zusammenstösse die Geschwindigkeitsvertheilung unter den Gasmolekülen sich immer mehr und mehr der wahrscheinlichsten nähert, sobald der Zustand molekular ungeordnet ist, also die Wahrscheinlichkeitsrechnung Platz greift."
+- translation: says nothing else than that by the collisions the velocity distribution among the gas molecules approaches more and more the most probable one, as soon as the state is molecularly disordered, so that the calculus of probability applies.
+- edition: same as L24-H21. leaf: p. 39 (OCR). note: not a sentence of 1872 (5.2).
+
+### L24-H23 (D)
+- claim: Maxwell in 1879 names only the paper of 1868 and judges its method "ingenious, and, as far as I can see, satisfactory".
+- class: document fact. source: Maxwell, Scientific Papers II, p. 713. type: D (1879).
+- quote (OCR): "His method of treatment is ingenious, and, as far as I can see, satisfactory, but I think that a problem of such primary importance in molecular science ought to be scrutinized and examined on every side"
+- translation: (English in the original.)
+- edition: https://archive.org/details/scientificpapers02maxwuoft (djvu text). leaf: p. 713 (running heads, OCR), label OCR. note: the paper of 1872 is not named on that page.
+
+### L24-H24 (D)
+- claim: Maxwell in 1879 describes Boltzmann's definition of probability as a time fraction.
+- class: document fact. source: Maxwell, Scientific Papers II, p. 721. type: D.
+- quote (OCR): "Boltzmann defines the probability of the system being in the phase (a b) as the ratio of the aggregate time during which it is in that phase to the whole time of the motion, the whole time being supposed to be very great."
+- translation: (English in the original.)
+- edition: as L24-H23. leaf: p. 721 (OCR). note: same definition as L24-H18 for the print of 1872.
+
+### L24-H25 (D)
+- claim: Maxwell in 1873 says the proof of the theorem on equal mean energy "has recently been greatly developed and improved by Dr Ludwig Boltzmann", and names no paper.
+- class: document fact. source: Maxwell, "Molecules" (Nature 8, 1873), Scientific Papers II p. 365 to 366. type: D.
+- quote (OCR): "The proof of this dynamical theorem, in which I claim the priority, has recently been greatly developed and improved by Dr Ludwig Boltzmann."
+- translation: (English in the original.)
+- edition: as L24-H23. leaf: pp. 365 to 366 (OCR, running head "366 MOLECULES"). note: relation row: the sentence does not say which paper; quote obtained, paper not named.
+
+### L24-H26 (SEC)
+- claim: the Academy's Anzeiger of 1872 lists the two papers of the session of 10 October 1872.
+- class: document fact (secondary snippet). source: Anzeiger der kaiserlichen Akademie 1872 (archive.org `anzeigerderkaise91872kais`). type: D.
+- quote (SEC, search snippet): "Boltzmann, Ludwig: Vorläufige Anzeige, in welcher zuerst der Beweis geliefert wird, dass die von Maxwell gefundene die einzig mögliche schliessliche Zustandsvertheilung unter einatomigen Gasmolekülen ist. Nr. V, p. 23 to 26." and "Weitere Studien ... Nr. XXI, p. 141."
+- translation: Boltzmann, Ludwig: Preliminary notice, in which the proof is first given that the distribution found by Maxwell is the only possible final distribution among one-atom gas molecules.
+- edition: not opened (snippet only). leaf: not applicable, label SEC. note: not used as a quote for the book until the item is opened.
+
+## Rows from the lives report (prefix L-L24-L; 10 rows)
+
+### L-L24-L1
+- claim: the passage of the being is on pp. 308 to 309 of *Theory of Heat* 1871 and 1872, under the heading "LIMITATION OF THE SECOND LAW OF THERMODYNAMICS."; the word is "a being", never "demon"
+- class: document of the time (print)
+- source: Maxwell, *Theory of Heat*, 3rd ed., London 1872, pp. 308 to 309; 1st ed. 1871, p. 308
+- type: D (print of Maxwell)
+- quote: "But if we conceive a being whose faculties are so sharpened that he can follow every molecule in its course, such a being, whose attributes are still as essentially finite as our own, would be able to do what is at present impossible to us."
+- translation: none (English)
+- edition opened: `theoryheat00maxwgoog` leaf 326 and 327, viewer n325 and n326, IMG; `theoryheat02maxwgoog` leaf 325, n324, IMG (heading and first sentence)
+- note: F1 (contents say 307); F2 (leaf rules); 0 true hits for "demon" in 1871, 1872, 1904.
+
+### L-L24-L2
+- claim: the print says what the being does and the consequence; it calculates nothing
+- class: document of the time (print)
+- source: same, p. 308 to p. 309
+- type: D
+- quote: "He will thus, without expenditure of work, raise the temperature of B and lower that of A, in contradiction to the second law of thermodynamics."
+- translation: none
+- edition opened: as L24-L1, IMG
+- note: smallest case in `demon_case.py` (PASS): means 3, 3 to 3/2, 9/2; no number of molecules, rate, work to observe, nor entropy of the being.
+
+### L-L24-L3
+- claim: Maxwell to Tait, 11 Dec 1867 (Wednesday): the first document read in which a "finite being" sorts molecules between two vessels; no "demon" in it
+- class: document in a later print (letter quoted by Knott)
+- source: Knott 1911 pp. 213 to 214
+- type: R (print of 1911; the letter is D in content; original not seen)
+- quote: "Now conceive a finite being who knows the paths and velocities of all the molecules by simple inspection but who can do no work except open and close a hole in the diaphragm by means of a slide without mass."
+- translation: none
+- edition opened: `cu31924064123148` leaf 236 and 237 (page + 23), viewer n236 and n237, IMG
+- note: F5, F6; the closing sentence is "Only we can't, not being clever enough."; Thomson's pencilled "Very good. Another way is to reverse the motion of every particle of the Universe and to preside over the unstable motion thus produced." is undated.
+
+### L-L24-L4
+- claim: the name "demon" is Thomson's, first in print 9 April 1874 (Thursday); Thomson ties the word to Maxwell's use
+- class: document of the time (print)
+- source: Thomson, Nature 9 p. 442
+- type: D
+- quote: "The definition of a "demon," according to the use of this word by Maxwell, is an intelligent being endowed with free will, and fine enough tactile and perceptive organisation to give him the faculty of observing and influencing individual molecules of matter."
+- translation: none
+- edition opened: `paper-doi-10_1038_009441c0` leaf 1, viewer n1, IMG (the body line and the footnote read on the image)
+- note: the page image carries "© 1874 Nature Publi[shing Group]" under the text; chapter 28 owns pp. 443 to 444; the Catechism of Knott p. 214 says "1. Who gave them this name? Thomson." (undated).
+
+### L-L24-L5
+- claim: Boltzmann claims the priority of the mechanical meaning of the second law (16 May 1871, Graz)
+- class: document of the time (print)
+- source: Boltzmann, Ann. 143 (1871) pp. 211 to 230
+- type: D
+- quote: "Ich denke hiemit meine Priorität der Entdeckung der mechanischen Bedeutung des zweiten Hauptsatzes nachgewiesen zu haben ..."
+- translation: "I think I have hereby shown my priority in the discovery of the mechanical meaning of the second law ..." (translation by the agent)
+- edition opened: `sim_annalen-der-physik_1871_143_6` leaf 50, 51, 69, viewer n50, n51, n69, IMG
+- note: F3 (8 or 6 Feb 1866).
+
+### L-L24-L6
+- claim: Clausius concedes the priority at once, on all points of agreement, and keeps two points of difference
+- class: document of the time (print)
+- source: Clausius, Ann. 144 (1871) p. 265
+- type: D
+- quote: "Es versteht sich nun von selbst, dafs ich Hrn. Boltzmann in allen Punkten, in welchen seine Abhandlung mit der meinigen übereinstimmt, unbedingt die Priorität zugestehe ..."
+- translation: "It goes without saying that I concede priority to Mr. Boltzmann without condition in all points in which his paper agrees with mine ..." (translation by the agent)
+- edition opened: `sim_annalen-der-physik_1871_144_10` leaf 104, viewer n104, IMG
+- note: F4 (Bd. 53 against OCR 59).
+
+### L-L24-L7
+- claim: a letter exchange of Clausius and Boltzmann in 1871 is attested; the letters are not found
+- class: tie by letters (attested in a print)
+- source: Clausius, Ann. 144 pp. 270 to 271
+- type: D (print quoting a letter fragment)
+- quote: "Das Verdienst, zuerst die Möglichkeit einer beliebigen Aenderung des Ergals ausgesprochen und hiedurch die zweite independente Variable im Differentialausdrucke δQ gewonnen zu haben, kann und werde ich Ihnen daher nicht abstreiten."
+- translation: "The merit of having first stated the possibility of an arbitrary change of the ergal, and of having thereby won the second independent variable in the differential expression δQ, I therefore cannot and will not dispute from you." (translation by the agent)
+- edition opened: leaf 109 and 110, viewer n109 and n110, IMG
+- note: dates of the letters not given.
+
+### L-L24-L8
+- claim: Maxwell names Boltzmann in print in Nature 8 (Sep 1873) and in a private letter to Tait (Aug 1873); a citation is not a tie
+- class: citation
+- source: Nature 8 p. 438 (from `ch24-early.md`; OCR by me); Knott 1911 p. 114
+- type: D (Nature); R (Knott)
+- quote: "The proof of this dynamical theorem, in which I claim the priority, has recently been greatly developed and improved by Dr. Ludwig Boltzmann." / "By the study of Boltzmann I have been unable to understand him."
+- translation: none
+- edition opened: Nature 8 OCR; Knott leaf 135, viewer n135, IMG
+- note: no Boltzmann–Maxwell letter, visit or meeting before 1874 found.
+
+### L-L24-L9
+- claim: Boltzmann's first citation of Maxwell found: P1 of 8 Oct 1868, citing "phil. mag. march. 1868"; the print of Phil. Trans. 157 is not cited by name
+- class: citation
+- source: Wien. Ber. 58 II p. 517 (`ch24-early.md`)
+- type: D (date by REC)
+- quote: "Ähnliche weit allgemeinere Probleme wurden zwar bereits von Maxwell (phil. mag. march. 1868) aufgelöst;"
+- translation: "Similar, far more general problems have indeed already been solved by Maxwell (Phil. Mag., March 1868);" (translation by the agent)
+- edition opened: taken from `ch24-early.md` (IMG there); 1866 paper p. 195 IMG by me
+- note: the 1866 paper not read after p. 195.
+
+### L-L24-L10
+- claim: Boltzmann career dates 1866 to 1873 rest on later histories (WEB) and on the heads of his own prints
+- class: lives
+- source: section 6
+- type: H and D
+- quote: "Graz, den 16. Mai 1871." / "Von Ludwig Boltzmann in Graz." / "Assistenten am k. k. physikalischen Institute."
+- translation: "Graz, 16 May 1871." / "By Ludwig Boltzmann in Graz." / "Assistant at the Imperial and Royal Physical Institute." (translation by the agent)
+- edition opened: IMG for the prints; WEB for Höflechner
+- note: F8, F9.
+
+## Early report: head of the report (marks)
+
+How quotes are written. All German quotes are copied letter by letter from the page image. The spelling of the print stays. Only line-end hyphens are joined. The long s is written "s". English quotes are word for word. A translation is marked "translation by the agent". Labels: IMG (compared with the page image), OCR (read from the OCR text only, not compared), REC, NO, SEC. The four prints are named: P1 = "Studien über das Gleichgewicht der lebendigen Kraft zwischen bewegten materiellen Punkten", Wien. Ber. 58 (II), pp. 517-560 (first printing in the Sitzungsberichte; no reprint, no translation seen). P2 = "Über das Wärmegleichgewicht zwischen mehratomigen Gasmolekülen", Wien. Ber. 63 (II), pp. 397-418 (first printing). P3 = "Einige allgemeine Sätze über Wärmegleichgewicht", Wien. Ber. 63 (II), pp. 679-711 (first printing). Scripts: `code/ch24/step6-checks/early/` (`boltzmann1868.py`, `boltzmann1871.py`, `dates.py`, `viewer_index.py`, `fetch_pages.py`). No page of this report is a licence for a book image: the BSB licence is `NoC-NC` (reading and IMG checks only).
+
+## Early report: 1. Summary (for the main agent)
+
+Work of each print.
+- P1 (pp. 517-560, 44 pages, all read on the image). Section I (§§1-5, pp. 517-544): infinitely many points. The probability of a state is a time fraction (p. 518). The criterion is that the numbers of collisions in the two directions between two sets of limits are equal, J = J' (p. 521). §1 circles: phi(c) = b c e^{-hc^2}, b = 2h. §2 (pp. 526-529) sphere M on a line with a potential, hit by spheres m: Phi(A) = B t(A) e^{-hA}. §§3-5 plane and space, forces that act at a distance (pp. 529-544). Section II (§§6-8, pp. 544-555): n points, "alle diese Fälle gleich wahrscheinlich" after a division of the total vis viva n kappa into p equal parts. The marginal for n = 3 is 2(3 kappa - k)/(3 kappa)^2. For n = infinity it is e^{-k/kappa}. Section III (pp. 555-560): general theorem. The time fraction f satisfies c_n f = constant. The probability of the positions is proportional to (n kappa - chi)^{(3n-2)/2}.
+- P2 (pp. 397-418, 22 pages). Model of r atoms (6r-3 variables). Free motion: f is a function of the integrals phi_k only (pp. 401-405). Collisions: (16)-(20), pp. 405-413. Then "Setzen wir daher: f = A e^{-hphi}" (p. 414). Equation (21) on pp. 414-415. Equal mean vis viva of each atom, 3/(2h) (pp. 416-417). Specific heats (p. 418).
+- P3 (pp. 679-711, 33 pages). Section 1 (pp. 679-689): Jacobi's last multiplier from a set of systems. Section 2 (pp. 690-707): finite number of points, time fraction F, formulas (16)-(27). Section 3 (pp. 707-711): hypothesis, then e^{-h chi1}.
+
+Flags.
+1. The factor e^{-h(chi + vis viva)}: in P1 it is not reached by a proof for the general case. P1 shows stationarity under collisions (J = J', pp. 521-528) and a counting result for a finite n (pp. 547-553). P2 p. 414 sets f = A e^{-hphi} as a trial ("Setzen wir daher"). P3 p. 710 reaches e^{-h chi1} from F(sigma) = C [f(sigma)]^lambda under the hypothesis of p. 707.
+2. Uniqueness: P1 p. 559 claims it ("in keiner andern Weise möglich") if the variables are independent. P2 p. 415 says the proof for collisions is "bis jetzt noch nicht gelungen". P3 p. 711 says that the hypothesis is "noch nicht geliefert".
+3. Sign of chi: P1 p. 557 has force = +d chi/dx (chi = minus potential energy). P2 p. 413 and P3 pp. 704-707 have chi + vis viva = constant (chi = potential energy). P3 p. 690 uses "Kraftfunction" a/r with force +grad (1868 sign). Two signs in one print (P3).
+4. h: P1 §1 e^{-hc^2} (b = 2h); P1 §§2-3 e^{-h m c^2/2} (mean 3/(2h)); factor 2 and m (script, exact). No sentence of the three prints relates h to a temperature scale; P2 p. 398 says "eine die Temperatur bestimmende Constante".
+5. The 1868 print already has the discretisation by p equal parts (pp. 547-549).
+6. P3 section 1 averages over a set of systems at one time, not over time (pp. 679-683). The time fraction appears in section 2 (pp. 691-699).
+7. Session dates: P1 has no "Vorgelegt" line. Maxwell 1879 p. 713 gives "8 Oct. 1868". P2: no date in the print; not found. P3: 13 April 1871 (Thursday).
+8. Printed slips (IMG): P3 p. 708 exponent "3 lambda/1 - 1"; P3 p. 710 e^{+...} sign; P3 p. 694 "s2' = s1 + S2 dt". P3 pp. 696-697 are printed turned 90 degrees.
+9. Task-file discrepancies: BSB manifest has 744 canvases (task: 494). Maxwell 1879 reprint: leaf = page + 32 (task: page + 10). Nature 8 p. 438 is dated "Sept. 25, 1873" in its head (task: 22 Sept.).
+10. Not reached: Clausius or Tait on the prints. Not compared on image: P3 pp. 700-703 (OCR only).
+
+## Early report: 1a. Inventory extension
+
+Form: `label | source and page | kind | one line | gap | label`.
+
+- E-1 | P1 pp. 517-526 §1 | derivation | Circles of equal mass in a plane; J = J' gives phi(c)/c . phi(ck)/ck = phi(c1')/c1' . phi(ck')/ck'; phi(c) = b c e^{-hc^2}, b = 2h | the print shows that J = J' is satisfied; it does not show that no other phi satisfies it | IMG
+- E-2 | P1 pp. 526-529 §2 | derivation | Sphere M on a line with potential chi, spheres m shot at it; Phi(A) = B t(A) e^{-hA}; position factor e^{h chi}, velocity factor e^{-h M C^2/2} | assumption: the time between two collisions is large against t(A) (p. 527) | IMG
+- E-3 | P1 pp. 529-534 §3 | derivation | Plane central force, spheres of mass 1; phi(c) = b c^2 e^{-hc^2/2}, b = sqrt(2h^3/pi); mean vis viva 3/(2h) | Jacobian sign argument in a footnote (p. 533) | IMG
+- E-4 | P1 pp. 535-538 §4 | derivation | Action not momentary but any function of the distance, beginning at l; the result is the same as for impact | "kleinere Entfernung als l ... vernachlässigt" | IMG
+- E-5 | P1 pp. 538-544 §5 | derivation | Same in space; 8 variables; invariance of c^2 a g l^2 sin P cos gamma sin lambda/rho dA da dr dc dlambda dzeta dP dQ (p. 543) | none found | IMG
+- E-6 | P1 pp. 544-550 §6 | derivation | n points in a closed plane region; all splits of the total vis viva n kappa into p equal parts equally probable; marginals 2(3k-k1)/(3 kappa)^2, 3(4k-k1)^2/(4 kappa)^3, (n-1)(n kappa-k)^{n-2}/(n kappa)^{n-1}; limit e^{-k/kappa} | "alle diese Fälle gleich wahrscheinlich" is an assumption | IMG
+- E-7 | P1 pp. 550-553 §7 | derivation | Space: Gamma(3n/2)/(Gamma(3/2)Gamma((3n-3)/2)) sqrt(k(n kappa-k)^{3n-5}/(n kappa)^{3n-2}) dk; limit 3 sqrt(3k/(2 pi kappa^3)) e^{-3k/(2 kappa)} | as E-6 | IMG
+- E-8 | P1 pp. 553-555 §8 | derivation | Free points plus bound points; the mean vis viva of all points is equal | none found | IMG
+- E-9 | P1 pp. 555-560 III | derivation | General theorem; time fraction f; c_n f = constant (p. 558); probability of positions proportional to (n kappa-chi)^{(3n-2)/2} (p. 559) | uses "im Allgemeinen von einander unabhängig" (p. 558) | IMG
+- E-10 | P1 p. 559 | claim | mean vis viva of a gas atom = that of the progressive motion of a molecule, "wie ich schon in meiner Abhandlung über die mechanische Bedeutung des zweiten Hauptsatzes gezeigt habe" | not in this print | IMG
+- E-11 | P1 p. 560 | limit case | periodic return without all values: "unendlich viele" kinds of heat balance; broken by elastic walls or one free atom | none | IMG
+- E-12 | P2 pp. 397-400 | model | r atoms, centre of mass as origin, 6r-3 variables; aim: "mindestens eine mögliche Vertheilungsweise" | not the only one | IMG
+- E-13 | P2 pp. 401-405 | derivation | f function of the integrals phi_k only is stationary under free motion; (3)-(9) | converse only in footnote 1 | IMG
+- E-14 | P2 pp. 405-413 | derivation | Collision count (16), dM (17), (18); omega, (19) Omega dP.. = omega dp.. | p. 412 calculation not shown; p. 408 product of the two numbers; p. 410 reversed collision "erhellt unmittelbar" | IMG
+- E-15 | P2 pp. 413-415 | derivation | (20) f f* = F F*; phi + phi* = Phi + Phi*; f = A e^{-hphi}; (21), (22) | f is a trial | IMG
+- E-16 | P2 p. 415 | judgement | proof "vollkommen streng"; uniqueness "noch nicht gelungen" | uniqueness not proved | IMG
+- E-17 | P2 pp. 416-417 | derivation | (23), (24); mean vis viva of each atom 3/(2h); equal for all atoms; centre-of-mass motion has the same mean | none | IMG
+- E-18 | P2 p. 418 | measured finding | gamma 1.33 (2 atoms) against 1.41 (air); 1.63; 0.81 | numbers agree with the script (rounding noted) | IMG
+- E-19 | P3 pp. 679-687 | derivation | Jacobi's last multiplier from dN = f(t,s)ds for a set of systems with no interaction; (1)-(15) | Z, (13): printed in two steps | IMG
+- E-20 | P3 pp. 688-689 | derivation | dN : M = dt : integral dt; (16) dt = const/Sigma± ds1; (17) dN = f(phi2..phin) ds1..dsn | time share = number share is a condition for stationarity | IMG
+- E-21 | P3 pp. 690-692 | definition | independent variables s1..sk; time fraction; example a/r; example a x^2 + b y^2; arcsin x = A arcsin y | existence of the fraction is stated, not proved | IMG
+- E-22 | P3 pp. 693-699 | derivation | (18)-(22): F = C/Q; the step from n-1 to n-k "ist bereits ersichtlich" (p. 698) | induction not written | IMG
+- E-23 | P3 pp. 699-704 | example | M, dN; example of a point under a/r^2 (OCR p. 700-703); molecules in a plane and in space; reduction of the determinant | pp. 700-703 OCR only | IMG (698-699, 704); OCR (700-703)
+- E-24 | P3 pp. 704-707 | derivation | (22) -> dt1, dt2, dt3 (Gamma coefficient), (24) dt4, (25) mean m1c1^2/2, (26), (27); a_n = mean chi + lambda m1/2 mean c1^2 | tested (script) | IMG
+- E-25 | P3 pp. 707-711 | derivation | hypothesis (p. 707); dt5, dt6 (p. 708); F(rho - chi1/lambda)/F(rho) (p. 709); F(sigma) = C[f(sigma)]^lambda; dt5 = C' e^{-h chi1}; with vis viva (p. 710) | continuity assumed; hypothesis "noch nicht geliefert" (p. 711) | IMG
+- E-26 | Maxwell 1879 (Trans. Cambridge Phil. Soc. 12; SP II pp. 713-714) | judgement, assumption | "ingenious, and, as far as I can see, satisfactory"; "the degree of irregularity"; "pass through every phase which is consistent with the equation of energy" | not about P2 or P3 by name | IMG
+- E-27 | Maxwell, Nature 8 p. 438 | judgement | "has recently been greatly developed and improved by Dr. Ludwig Boltzmann" | which print: not stated | IMG
+
+## Early report: 2. Head of each print
+
+### P1 (1868)
+- Title as copied (p. 517): "Studien über das Gleichgewicht der lebendigen Kraft zwischen bewegten materiellen Punkten." Author line: "Von Dr. Ludwig Boltzmann, Assistenten am k. k. physikalischen Institute." Then "(Mit 1 Tafel.)". Running head: "Boltzmann. Studien über das Gleichgewicht der lebendigen Kraft etc."
+- Journal: Sitzungsberichte der kaiserlichen Akademie der Wissenschaften, mathematisch-naturwissenschaftliche Classe, Bd. LVIII, II. Abtheilung (foot of p. 529 and p. 545: "Sitzb. d. mathem.-naturw. Cl. LVIII. Bd. II. Abth."). First page 517, last page 560 (a short page; no date, no signature line). Seen on images: pp. 517-560 (IMG).
+- Date read: the print has no "Vorgelegt" line on pp. 517-560. Place searched: all 44 page images. The date "8 Oct. 1868" comes from Maxwell 1879 p. 713 (IMG): "[Sitzb. d. k. Akad. Wien, Bd. LVIII., 8 Oct. 1868]". 8 Oct. 1868 was a Thursday (script). Type R for the date (Maxwell, 11 years later). Date printed or issued: not found.
+- Person who communicated it: none named. Thanks or footnotes naming a person: none found; Maxwell is named in the text (see section 7).
+- Scan: BSB `bsb10535947` (volume part b of Bd. 58, 1868; handwritten shelfmark "Acad. 127 fb Math. nat. Cl. (58,2b"; part b starts at p. 395). Manifest: 744 canvases (the task says 494; discrepancy). Rule: canvas = printed page - 392 (p. 517 = canvas 125; p. 560 = canvas 168; tested on p. 517 and p. 560). Licence field of the manifest: `https://rightsstatements.org/vocab/NoC-NC/1.0/` (not a public-domain mark: scans for reading and IMG checks only, never a book image).
+- Viewer index (hard rule 9): not applicable (BSB IIIF canvas, no archive.org viewer). Canvas of each cited page = page - 392.
+
+### P2 (1871)
+- Title as copied (p. 397): "Über das Wärmegleichgewicht zwischen mehratomigen Gasmolekülen." "Von Ludwig Boltzmann in Graz." No "Vorgelegt" line (pp. 397 and 418, IMG). Foot of p. 397: "d. mathem.-naturw. Cl. LXIII. Bd. II. Abth." and signature "27". First page 397, last page 418 (no date line, no closing signature). Seen: pp. 397-418 (IMG, 22 pages).
+- Date read: not found. Searched: p. 397 and p. 418 images; the archive.org item metadata (field `date`: "1871"); one web search (results: Zobodat PDF; no session date). The `Sitzung` list of the volume was not opened (not reached). Date of volume: 1871 (item metadata).
+- Communicator: none printed. Persons named: Maxwell (p. 397, 398), Clausius (p. 418).
+- Scan: https://archive.org/details/sbaww_63_2_0397-0418 (from Zobodat/Akademie; item metadata: no licence field; collection `taxonomyarchive`; public domain by age; each leaf carries the watermark "©Akademie d. Wissenschaften Wien; download unter www.biologiezentrum.at", so the scan is for reading and IMG checks, not a book image without a rights check).
+- Rule: leaf = page - 397 (leaf 0 = p. 397; tested on p. 397, p. 418 = leaf 21).
+- Viewer index of each cited page: leaf = viewer index n (n = leaf) for pp. 397, 398, 399, 408, 410, 412, 414, 415, 416, 417, 418 (script `viewer_index.py`, MD5 test).
+
+### P3 (1871)
+- Title as copied (p. 679): "Einige allgemeine Sätze über Wärmegleichgewicht." "Von Ludwig Boltzmann in Graz." "(Mit 1 Holzschnitte.)" "(Vorgelegt in der Sitzung am 13. April 1871.)" First page 679, last page 711 (a short page, then a rule, signature "47*"; no date, no signature of the author). Seen: pp. 679-711 (IMG; pp. 700-703 only as OCR).
+- Date read: 13 April 1871, stated on p. 679 (a Thursday, script). Date printed: not found.
+- Scan: https://archive.org/details/sbaww_63_2_0679-0711. Licence field: none; same watermark as P2. Rule: leaf = page - 679 (leaf 0 = p. 679). Viewer index = leaf for every cited page (pp. 679, 680, 683, 686, 687, 689, 690, 691, 693, 694, 698, 699, 704, 705, 707, 708, 710, 711) (script).
+- Figure: one woodcut (Fig. 1, p. 691: rosette orbit with O, A, B). Public-domain by age; the watermark is on the scan. Image use: not decided here.
+
+### Other items opened (source 4)
+- Maxwell, Nature 8, p. 438 ("MOLECULES", lecture; head of the page: "[Sept. 25, 1873"). Item https://archive.org/details/paper-doi-10_1038_008437a0: licence field `https://creativecommons.org/publicdomain/mark/1.0/`. PDF has 5 pages; p. 438 = PDF page 2 = leaf 1 = viewer index n1 (script; the page head "[Sept. 25, 1873" and the folio "438" were read on the render of that page). The scan carries the footer "© 1873 Nature Publishing Group" on each page (OCR text); the licence field of the item says public-domain mark; both are recorded, and the footer is a reason to ask before any image use.
+- Maxwell 1879 reprint: https://archive.org/details/scientificpapers02maxwuoft (item: `possible-copyright-status` NOT_IN_COPYRIGHT, no licence field). Rule tested: p. 713 = leaf 745 (leaf = page + 32; the task rule "leaf = page + 10" gives leaf 723 = printed p. 691, a different paper). Viewer index: p. 713 = n739; p. 714 = n740 (script).
+
+## Early report: 3. Symbol table (the print's letters)
+
+| Print | Symbol | Meaning in the words of the print | Page of first use | Changes |
+|---|---|---|---|---|
+| P1 | c, phi(c) | speed; "Wahrscheinlichkeit, daß c zwischen c und c+dc liegt" = time fraction | 518 | none |
+| P1 | h | constant of the factor; §1: e^{-hc^2} (vis viva c^2, mass 1); §2 e^{-h m c^2/2} | 523, 528 | factor 2 and m between §1 and §§2-3 |
+| P1 | chi | "Kraftfunction"/potential of the force: m du = (d chi/dx) dt (force = +d chi/dx) | 526-527, 557 | opposite sign to P2 chi |
+| P1 | A, a | A = M C^2/2 - chi (p. 527); a = double areal velocity (p. 530) | 527, 530 | a differs between sections |
+| P1 | kappa, k | n kappa = total vis viva of the system; k = m c^2/2 | 545-547 | vis viva with the factor 1/2 here |
+| P1 | f, c_n | time fraction; c_n a speed | 556-558 | none |
+| P2 | r, xi, u | number of atoms; relative coordinates; velocity components; 6r-3 variables | 398 | none |
+| P2 | f, A, h, phi | f(...) dxi.. = dN; A constant; h "eine die Temperatur bestimmende Constante"; phi = chi + sum m c^2/2 | 399, 414, 416 | h of Maxwell quote (p. 398, e^{-hc^2}) differs from h of (23) (e^{-h(chi + sum m c^2/2)}) |
+| P2 | chi | "Function, deren negativer Differentialquotient ... die Kraft liefert" | 413, 416 | = potential energy |
+| P3 | s_k, S_k, phi_k | state variables; ds_k/dt = S_k; integrals of motion | 679-682 | none |
+| P3 | Z, X | Z = e^{integral dt/X (dX/dt + sum dX_k/ds_k)} | 685 | none |
+| P3 | F, E, G | time fraction F(s1..sk) ds1..dsk; limits (E), (G) | 693-694 | none |
+| P3 | a_n, chi | a_n = total energy ("Arbeit"); a_n - chi = vis viva | 704-706 | chi = potential energy; p. 690 "Kraftfunction" a/r = minus potential energy |
+| P3 | rho, h | rho = a_n/lambda; h = f'(rho)/f(rho) | 708, 710 | h new meaning (defined here, not by temperature) |
+| agent | beta | total/progressive vis viva (script, p. 418 check) | - | agent's symbol |
+
+## Early report: 5. Tables
+
+No table is printed in P1, P2 or P3 (the print has formulas only). Two numerical lists are copied here with the agent's arithmetic.
+
+Table A. P2 p. 418 numbers (IMG), with the script `boltzmann1871.py`:
+
+| Print | Value in print | Agent's value | Comment |
+|---|---|---|---|
+| ratio of specific heats, 2-atom molecules | "1·33" | beta = 2/(3(gamma - 1)); gamma = 4/3 gives beta = 2; gamma = 1.33 gives 2.0202 | 1.33 is the rounded 4/3 |
+| ratio, air | "1·41" | beta = 2/(3 x 0.41) = 1.6260 | |
+| total vis viva of the molecule against progressive | "1·63fachen" | 1.6260 rounds to 1.63 | agrees |
+| each atom against progressive | "nur 0·81" | beta/2 = 0.8130 | agrees with the unrounded value; half of printed 1.63 is 0.815 |
+
+Table B. P1 pp. 548-549 marginals (IMG), with the script `boltzmann1868.py`:
+
+| n points | probability that point 1 has vis viva between k and k+dk (as printed) | script |
+|---|---|---|
+| 2 | uniform on [0, 2 kappa] | n = 2 sums to 1, mean p/n (exact) |
+| 3 | 2(3 kappa - k) dk/(3 kappa)^2 | p = 600: 0.44334 at k = kappa against 0.44444 |
+| 4 | 3(4 kappa - k)^2 dk/(4 kappa)^3 | mean kappa, exact |
+| n | (n-1)(n kappa - k)^{n-2} dk/(n kappa)^{n-1} | mean kappa, exact for n = 2, 3, 4, 7 |
+| infinity | e^{-k/kappa} | not tested (limit) |
+
+The mean "Die mittlere lebendige Kraft jedes Punktes ist kappa" holds for every n in the script.
+
+## Early report: 6. Chains of the main results
+
+### Chain R1 (P1, 1868): how the factor with "vis viva + potential" is reached, and what the print says it proves
+
+1. Probability = time fraction (p. 518, p. 556). IMG.
+2. Collisions: J = J' (equal numbers of collisions in the two directions between two sets of limits) is the criterion for a distribution that does not change (p. 521). IMG. Step: sufficient, not shown necessary. The print calls the solution of J = J' "die gesuchte".
+3. Circles in a plane: phi(c)/c . phi(ck)/ck = phi(c1')/c1' . phi(ck')/ck' with c1^2 + ck^2 = c1'^2 + ck'^2 gives phi(c) = b c e^{-hc^2}, b = 2h (pp. 523-524). Follows (differentiability unstated).
+4. Sphere M with a potential, spheres m shot at it: J = J' with the Jacobian dA' dc' dx' = -(C'/C) dA dc dx (p. 528) gives phi(c) = b e^{-h m c^2/2}, Phi(A) = B t(A) e^{-hA}; the time fraction has the factor e^{h[chi(x) - M C^2/2]} (p. 529). The sign of chi is the 1868 sign (force = +d chi/dx, p. 557); the exponent is minus h x (vis viva M C^2/2 - chi). The factor of vis viva is M C^2/2.
+5. §§3-5: same with a force at a distance; the result "haben daher allgemein denselben Werth" (p. 538). Jacobians are computed in the print; only the structure was read, not every determinant recomputed.
+6. Section II (finite n): all splits of n kappa equally probable (an assumption, p. 547: "alle diese Fälle gleich wahrscheinlich"). The marginal and the limit e^{-k/kappa}. The same answer as step 3 "genau die in der ersten Aufgabe gefundene Formel" (p. 549).
+7. Section III: time fraction f; c_n f = constant (p. 558) under the independence of the variables; probability of the positions ∝ (n kappa - chi)^{(3n-2)/2}; the limit n large for the velocity is written in §§6-7 (pp. 549, 553); a limit of the position factor of section III to e^{h chi} is not written on pp. 555-560 (Gap: not seen in the print).
+8. What the print says it proves (p. 559): "er zeigt nämlich nicht nur, daß für diese Vertheilung der Geschwindigkeiten Gleichgewicht der lebendigen Kraft stattfindet, sondern auch, daß dasselbe in keiner andern Weise möglich ist." Condition named in the print: independence of the variables; exceptions: the dependence of the variables (p. 559) and the periodic return (p. 560). Section III claims both properties (stationary and the only one), under that condition.
+9. Complete? For stationarity under collisions: complete in the smallest case (script, exact). For the general case of section III: c_n f = constant needs the independence of the variables (assumed). For the identification of "the time fraction" with the equal-weight measure on the energy shell: pp. 547-549 use "gleich wahrscheinlich" without derivation; p. 558 reaches the same through the time argument. A reader with PhD-level mathematics can check each formula but cannot check "unabhängig" from what is printed.
+
+### Chain R2 (P2, 1871): eq. (21) and its proof
+
+1. Model: r atoms, 6r-3 variables, f dxi.. = dN (pp. 398-399). IMG.
+2. Free motion in the molecule: Jacobian 1 (each term is zero), (8), (9) (pp. 401-404). A function of the integrals phi_k only is unchanged (p. 404). Follows.
+3. Collisions: counting pairs as dN x dN* (p. 408; independence of the two states unstated), reversed collision "erhellt unmittelbar" (p. 410; no proof), Jacobian sum "etwas weitläufige Rechnung" (p. 412; not shown), (19) Omega dP.. = omega dp.. (p. 413). Gaps: three.
+4. (20): f f* = F F* for all collisions is the condition (p. 413).
+5. Conservation phi + phi* = Phi + Phi* (p. 414); "Setzen wir daher: f = A e^{-h phi}" (p. 414). The form is chosen so that (20) holds. IMG. The print does not derive it from (20).
+6. (21) and (22) (pp. 414-415). The print's claim: "Der Beweis dieses Satzes scheint mir vollkommen streng und von jeder Voraussetzung frei zu sein, die nicht auf mathematische Gewissheit, sondern blos auf grössere oder geringere Wahrscheinlichkeit Anspruch machen könnte."
+7. Uniqueness: "Dagegen ist mir der Beweis, dass diese Zustandsvertheilung die einzige ist, die durch die Zusammenstösse nicht verändert wird, bis jetzt noch nicht gelungen." Factors e^{+-ku} and an exponential of the areal velocity could be added without disturbing equilibrium (p. 415).
+8. Each atom has the mean vis viva 3/(2h) (pp. 416-417): (m1/2) c1^2-bar = 3/(2h); equal for all atoms and equal to the mean vis viva of the progressive motion of the molecule (p. 417). Follows (Gaussian integrals; script, exact).
+9. Specific heats (p. 418): see table A. The print writes that the observed value for air, 1.41, "mit der Erfahrung in Widerspruch" stands against 1.33. Boltzmann says that he does not find it probable that another heat balance exists, and suggests the ether (p. 418).
+10. Stationarity of the factor: tested in the smallest case (script, exact). Uniqueness: not tested, not proved in the print. Complete for stationarity under the stated gaps (three); incomplete for uniqueness (print agrees).
+
+### Chain R3 and R4 (P3, 1871)
+
+R3 (section 1 and the link to section 2):
+1. A very large number of point systems that do not interact (pp. 679-680): "Man habe eine sehr grosse Anzahl von Systemen materieller Punkte". The distribution is a count dN = f(t, s) ds at a time t.
+2. f is constant along the motion if sum dS_k/ds_k = 0; then f is a function of the integrals phi (pp. 681-682). Follows.
+3. The Jacobian of the integrals is a function of the phi (p. 683). Then (7)-(9), the integrating factor 1/Sigma± (pp. 684-685).
+4. General case: Z and the multiplier (pp. 685-687). The print says that the calculation is identical to section 1 of P2 (p. 687) and that in the case of a molecule each dS_k/ds_k = 0.
+5. Link to time: p. 688-689, "dN : M = dt : ∫dt". Section 2: F = time fraction, (22) C ds/Sigma± (p. 699). The print's step is that the number share of systems and the time share of one system are equal when the distribution is stationary and the k variables are independent; that is a condition of the print, not a theorem of the print. Whether the average is over systems or over time: over systems in section 1 (pp. 679-683; "mit einem Punktesysteme zu thun", p. 683); over time in section 2 (pp. 691-699, "durchschnittlich"). The footnote on p. 693 moves from one to the other ("da phi_n, phi_{n-1} .. phi_{k+1} constant bleiben").
+6. Complete? Each formula can be checked. Gaps: p. 681 neglect of δt² terms ("überzeugt man sich leicht"), p. 698 induction ("Es ist bereits ersichtlich"), p. 700 to 703 not compared on the image (OCR).
+
+R4 (section 3, p. 707, and p. 711):
+1. Hypothesis, word for word (p. 707): "Von den zuletzt entwickelten Gleichungen können wir unter einer Hypothese, deren Anwendbarkeit auf warme Körper mir nicht unwahrscheinlich scheint, direct zum Wärmegleichgewicht mehratomiger Gasmoleküle, ja noch allgemeiner zum Wärmegleichgewicht eines beliebigen mit einer Gasmasse in Berührung stehenden Körpers gelangen. Die grosse Unregelmässigkeit der Wärmebewegung und die Mannigfaltigkeit der Kräfte, welche von aussen auf die Körper wirken, macht es wahrscheinlich, dass die Atome derselben vermöge der Bewegung, die wir Wärme nennen, alle möglichen mit der Gleichung der lebendigen Kraft vereinbaren Positionen und Geschwindigkeiten durchlaufen, dass wir also die zuletzt entwickelten Gleichungen auf die Coordinaten und Geschwindigkeitscomponenten der Atome warmer Körper anwenden können. Machen wir diese Hypothese, so brauchen wir, um aus diesen Formeln das Wärmegleichgewicht eines mit einem Gase in Berührung stehenden Körpers zu berechnen, blos vorauszusetzen, dass r von den angenommenen λ Atomen dem Körper, die übrigen der ihn umgebenden Gasmasse angehören." IMG.
+2. Words of the print: "Hypothese", "nicht unwahrscheinlich", "macht es wahrscheinlich", "durchlaufen", "alle möglichen mit der Gleichung der lebendigen Kraft vereinbaren Positionen und Geschwindigkeiten". The two reasons are the "grosse Unregelmässigkeit der Wärmebewegung" and the "Mannigfaltigkeit der Kräfte, welche von aussen auf die Körper wirken". The print uses none of the modern names.
+3. Next formulas: p. 708 dt5 and dt6 (time fractions of the r atoms); p. 709 (28) psi(rho, chi1) = F(rho - chi1/lambda)/F(rho); p. 710 F(sigma) = C[f(sigma)]^lambda; dt5 = C' e^{-h chi1}; with the velocities C'' e^{-h(chi1 + sum m c^2/2)} c1^2 .. c_r^2 dx1 .. dc_r. In this print h is named by "wenn man f'(rho)/f(rho) mit h bezeichnet" (p. 710). A step in the print is an assumption: dt5/dt6 is "endliche und stetige" for lambda large and rho, chi1/r "von der Ordnung der mittleren lebendigen Kraft eines Atoms" (p. 709).
+4. The sentence of p. 711, word for word: "Da jedoch der Beweis, dass die im gegenwärtigen Abschnitte gemachte Hypothese bei warmen Körpern erfüllt, ja dass sie überhaupt erfüllbar ist, noch nicht geliefert ist, so habe ich in jener Abhandlung den weitläufigeren, aber von jeder Hypothese unabhängigen Weg eingeschlagen." (Before it: "Wir gelangen also so in weit einfacherer Weise zu dem dort gefundenen.") IMG. The "jener Abhandlung" is P2 ("über das Wärmegleichgewicht mehratomiger Gasmoleküle"); compare P2 p. 415 ("von jeder Voraussetzung frei").
+5. The print says: the hypothesis is not proved to hold for warm bodies, and not proved to be satisfiable at all. This is the print's own statement of the status of the hypothesis (two cases: "erfüllt" and "erfüllbar").
+6. Related print statements, with pages. P3 p. 704 (IMG): the case of the energy integral alone "was natürlich bei blos inneren Kräften nicht der Fall sein könnte". P1 p. 560: periodic return without all values. P1 pp. 555-558: the independence of the variables.
+7. Clausius or the principle of least action in P3: none (OCR search of the whole print, plus the image of pp. 679-699 and 704-711). In P1: no Clausius or Krönig sentence seen when each page was read on the image; no full-text search of P1 was made (BSB OCR not used).
+
+## Early report: 7. Inputs from other persons
+
+| Print | What | From whom | As the print cites it | Page |
+|---|---|---|---|---|
+| P1 | solution for points, distribution of velocities | Maxwell | "phil. mag. march. 1868" | 517 |
+| P1 | his deduction hard to follow, misprint (20), (21) "dV², dV" | Maxwell | "Maxwell's Deduction wegen ihrer großen Kürze schwer verständlich" | 517, 524 |
+| P1 | the cases at a distance are in Maxwell's solution | Maxwell | "in der Lösung Maxwell's mit einbegriffen" | 526 |
+| P1 | mean vis viva of a gas atom = progressive vis viva of the molecule | Boltzmann (own) | "meiner Abhandlung über die mechanische Bedeutung des zweiten Hauptsatzes" | 559 |
+| P2 | distribution for single points | Maxwell | "phil. mag. march. 1868"; formula 4 sqrt(h^3/pi) N c^2 e^{-hc^2} dc | 397-398 |
+| P2 | the argument that observed gamma = 1.41 gives 1.63 | Clausius | "wie Clausius zuerst nachwies" | 418 |
+| P3 | principle of the last multiplicator | Jacobi | "Jacobi'sches Princip" | 679, 689, 693 |
+| P3 | own earlier prints | Boltzmann | "über das Wärmegleichgewicht mehratomiger Gasmoleküle" (pp. 679, 687, 689, 711); "einer der Akademie im Jahre 1868 vorgelegten Abhandlung" (p. 705) | as listed |
+| Maxwell 1879 | the 1868 print | Boltzmann | "Studien über das Gleichgewicht der lebendigen Kraft zwischen bewegten materiellen Punkten" [Sitzb. d. k. Akad. Wien, Bd. LVIII., 8 Oct. 1868] | 713 |
+| Nature 1873 | Boltzmann's proof | Boltzmann | "has recently been greatly developed and improved by Dr. Ludwig Boltzmann" | 438 |
+
+Class of each tie: none is a tie. Citations are citations. P2 p. 418 names Clausius as the author of an argument (use of work). The Maxwell sentences of 1868 are use of work.
+
+Maxwell 1879 on the first page names one print only (the print of 1868). The year and volume given: "Bd. LVIII., 8 Oct. 1868". The pages cited by Maxwell 1879 are not printed on p. 713. The prints P2 and P3 (1871) are not named on the first page (p. 713, p. 714 IMG); a full read of the 1879 paper was not done (only pp. 713 and 714; OCR of the later pages: Maxwell writes "Boltzmann defines the probability of the system being in the phase ... as the ratio of the aggregate time during which it is in that phase to the whole time of the motion ... I prefer to suppose that there are a great many systems", p. 721, OCR).
+
+## Early report: 8. Ledger rows
+
+Edition opened for P1: BSB `bsb10535947`, canvas = page - 392 (licence `NoC-NC`; viewer index not applicable). For P2 and P3: archive.org items `sbaww_63_2_0397-0418` (viewer index n = leaf = page - 397) and `sbaww_63_2_0679-0711` (n = leaf = page - 679). All three are first printings. Type D unless said.
+
+## Early report: 9. Proposals for episodes
+
+Proposal (a). The three prints of 1868 and 1871 and the factor.
+- Situation (dated acts): Maxwell's paper of March 1868 is cited in P1 p. 517 and in P2 p. 397 ("phil. mag. march. 1868"). P1 is the print of the Sitzungsberichte of 1868; its session date, 8 Oct. 1868 (Thursday), comes only from Maxwell 1879 p. 713 (type R). P3 is presented on 13 April 1871 (Thursday; print, p. 679, type D).
+- Work: P1 pp. 517-560 (stationarity under collisions J = J', counting on the energy shell, time fraction of section III). P2 pp. 397-418 (f = A e^{-h phi} as a trial, three gaps in the collision count, equal mean vis viva of the atoms, specific heats). P3 pp. 679-711 (Jacobi's multiplier for a set of systems, time fraction F for one system, hypothesis of section 3).
+- Consequence (next dated act): P3 p. 705 refers to "einer der Akademie im Jahre 1868 vorgelegten Abhandlung" and p. 711 to the paper of P2; Maxwell, Nature, 25 Sept. 1873 p. 438, says the proof "has recently been greatly developed and improved by Dr. Ludwig Boltzmann" (no print named).
+- Join to chapter 21: stated by dates only. I did not read the text of chapter 21. The earliest act here (March 1868) is later than the congress of Mon. 3 Sept. 1860 on which chapter 22 opens; the episode needs a bridge from the chapters that hold 1860 to 1868 (not in my sources).
+- Not to be used without a document: a motive for the three prints; a claim that P2 was read before or after P1's volume closed (the session date of P2 is not found).
+
+Proposal (b). The hypothesis that the path goes through all states.
+- Situation: P1 p. 560 (print of 1868) names the case of periodic return without all values "alle mit dem Principe der lebendigen Kraft vereinbaren Werthe"; P3 p. 704 and p. 707 (13 April 1871) state the assumption; p. 711 says the proof that it holds for warm bodies, and that it can be satisfied at all, "noch nicht geliefert ist".
+- Work: P3 pp. 704-711 (section 3), chain R4 above; P3 p. 711 names P2 as the way "von jeder Hypothese unabhängig".
+- Consequence: Maxwell 1879 pp. 713-714 names the 8 Oct. 1868 print and states the one assumption of the direct proof: the system "will, sooner or later, pass through every phase which is consistent with the equation of energy". Dispute material (Loschmidt, Zermelo, and others) belongs to other tasks; it is not in my sources.
+- Join to chapter 21: as (a).
+
+## Early report: 10. Not found, not legible
+
+1. Date of reading of P2 (Wien. Ber. 63 (II) pp. 397-418). Searched: p. 397 and p. 418 on the image (no "Vorgelegt" line); the item metadata (date "1871" only); one web search (Zobodat PDF found; no session date). Not searched: the contents page and the session list of the volume at BSB (volume of 1871) or Zobodat front matter.
+2. Date of reading of P1: none in the print (all 44 pages seen). Only Maxwell 1879 p. 713 gives "8 Oct. 1868" (type R). Not searched: the volume's front matter, the "Anzeiger" of the Academy.
+3. Clausius, Krönig or least-action sentences: none found in P3 pp. 679-711 (OCR search; images for all pages but 700-703) and none seen in P1 (read on the image; no text search). Clausius appears once in P2 (p. 418, as the author of the argument on specific heats). P1 and P2 do not name Krönig (page-by-page reading; P2 not searched by OCR).
+4. P3 pp. 700-703: OCR only, not compared with the image.
+5. P1 p. 559: the sentence on impossible positions ("daß Lagen unmöglich sein können, für welche chi < n kappa ist") not re-read at zoom.
+6. P3 p. 681 (formula (4) "1+δ(" against "1+δt(" on the line above) and p. 684 (numerator index "s2"): possible printed slips noted in the reading; not confirmed at zoom; not claimed.
+7. P3 p. 708: dt6 exponent "5 lambda/2 - 1" reads from a blurred glyph; only the dt5 slip "3 lambda/1 - 1" is stated as a finding.
+8. Maxwell 1879 (Trans. Cambridge Phil. Soc. 12): only pp. 713 and 714 read on the image; pp. 715 ff. not read (the OCR sentence of p. 721 is OCR only). The year of the Transactions paper is not on p. 713. The Boltzmann mentions in the SP II OCR at lines 18321, 20559, 21257, 21417, 21503-21543, 30226, 30336, 32283, 33425, 33484, 37419 of my OCR file (`sp2.txt`) were not read.
+9. Clausius or Tait on the prints: not reached (reason: time; the first task items took the pages).
+10. Not tested by script: the omega calculation of P2 p. 412 in general (only the 6x6 smallest case); the general Jacobian of P1 §§4-5; the limit of the position factor in P1 section III; omega/F(p) = b geometry of P2 (the script tests |det| = -1 and energy conservation at one rational normal only).
+11. The BSB manifest has 744 canvases (task file: 494). Maxwell reprint offset: leaf = page + 32 (task file: page + 10). Nature date: "Sept. 25, 1873" on the page (task file: 22 Sept.).
+12. The question whether the 1868 print was reprinted (Wissenschaftliche Abhandlungen, ed. Hasenöhrl) was not searched. Image rights for P1 (BSB `NoC-NC`): the scan is for IMG checks only.
+
+## Early report: 11. Sites and tools
+
+Opened: BSB IIIF (manifest and page images for bsb10535947; licence field read); archive.org (items `sbaww_63_2_0397-0418`, `sbaww_63_2_0679-0711`, `scientificpapers02maxwuoft`, `paper-doi-10_1038_008437a0`; metadata, page images, OCR text and the viewer index through `code/check_links_all.py`); WebSearch (one query, for the P2 date; no result with a date).
+Slow: BSB download of 44 pages exceeded the 120 s limit once; run again in the background and finished.
+Not used or failed: the MCP servers kb, bookmark-agent, anthropic-financial-services, financial-analysis mtnewswire (connection failed), fal (tools did not load). Zobodat was not fetched (only seen in a search result). No page of any item refused the download.
+Scripts (all in `code/ch24/step6-checks/early/`, each prints PASS on the last line): `dates.py`, `boltzmann1868.py`, `boltzmann1871.py`, `viewer_index.py`, `fetch_pages.py` (helper), `merge_report.py` (this report). Smallest-case checks: collision map determinant and conservation (1D and 6x6), stationarity of e^{-h(vis viva + potential)} for two spring molecules, normalisations of b and the Gamma coefficient, p. 418 numbers, arc-sine example (A = 2 gives y^2 = 4x^2(1-x^2) exactly), time fraction of x = sin t in [0.2, 0.5].
+
+## Htheorem report: head of the report (marks)
+
+How quotes are written. German quotes are copied letter by letter from the page image. The spelling of the print stays. Only line-end hyphens are joined. The long s is written "s". English quotes are word for word. A translation is marked "translation by the agent". Labels: IMG (compared with the page image), OCR (machine text only, not compared), REC (catalogue record), NO (not opened), SEC (extract of a secondary page, search snippet). The print is called P4 in this report (P1 to P3 are the prints of 1868 and 1871 in `ch24-early.md`). Scripts: `code/ch24/step6-checks/htheorem/`.
+
+## Htheorem report: 1. Summary
+
+Source 1 is complete: all 96 pages (pp. 275 to 370) were read on page images of the OEAW scan (CC BY-SA 4.0: reading only, no book image). The print has no text layer, so every reading is IMG; formulas were read at display size, zoom only where marked. Source 2: three scripts, each prints PASS. Source 3: Maxwell 1873 and 1879 and Gastheorie 1896 reached (archive.org OCR).
+
+1. R5. The point case gives the collision number without derivation (p. 283, "verstehe sich von selbst"). The print never calls the velocities before a collision independent. For many atoms an assumption on the phases of the inner motion is stated in words (pp. 338, 340 to 341). Equations: (12) p. 292, (44) p. 324. Symmetry (14) is quoted without proof (p. 294). This qualifies the brief's claim that an assumption is named only in 1895 to 1896.
+2. R6. E is defined by (17) p. 295; dE/dt <= 0 is "strenge bewiesen" (p. 306). "Entropie" first stands on p. 325 as "proportional". "−E is the entropy" is never printed; the print writes "proportional" and "bis auf einen constanten Factor und Addenden" (pp. 368, 370). Probability is a time fraction (p. 367). Uniqueness of Maxwell's form is proved only for a two-atom model (pp. 361 to 366).
+3. R7. Energies ε to pε (26), systems (36) and (37), limit ε to 0 (pp. 321 to 323). The print calls it a "mathematische Fiction" (p. 310) and leaves the order of two limits open (p. 322).
+
+Flags: 22 Sept. 1873 (ch. 23) against "Sept. 25, 1873" on the Nature page head (two events, not decided); printed slips (5.4). Session: Thursday 10 Oct. 1872; volume "Jahrgang 1872". Counts: 96 of 96 pages; 26 ledger rows; 3 scripts PASS.
+
+Not found: scan of Wissenschaftliche Abhandlungen I; text layer; Brush's translation (section 10).
+
+## Htheorem report: 1a. Inventory extension
+
+| id | item | label | note |
+|---|---|---|---|
+| H-1 | Boltzmann 1872, Wien. Ber. 66 (II), pp. 275 to 370 (P4), OEAW scan | IMG | read in full; CC BY-SA 4.0; viewer record `MN_2Abt_66_1872` |
+| H-2 | Anzeiger der kaiserlichen Akademie 1872, nos. V and XXI | SEC | search snippet only |
+| H-3 | Boltzmann, Vorlesungen über Gastheorie I (1896), §§5 and 6 | OCR (R) | `archive.org/details/vorlesungenber01bolt`; ch. 31 fence |
+| H-4 | Maxwell 1879, Scientific Papers II, no. XCIV, p. 713 and p. 721; Phil. Trans. 1879 (pp. about 689 to 691) | OCR | `archive.org/details/scientificpapers02maxwuoft` |
+| H-5 | Maxwell 1873, Nature 8 p. 438 / "Molecules" in Scientific Papers II | OCR (and ch24-early.md E-27) | page head of Nature not re-opened |
+| H-6 | Reprint 1970 (WTB) | SEC | not opened |
+| H-7 | Wissenschaftliche Abhandlungen I (1909) | NO | no scan found |
+| H-8 | Brush's translation (1966) | NO | not opened |
+| H-9 | HathiTrust volumes 65 to 66 | NO | listed only |
+
+## Htheorem report: 2. Head of print
+
+- Title: "Weitere Studien über das Wärmegleichgewicht unter Gasmolekülen." Author line: "Von Ludwig Boltzmann in Graz." Subline: "(Mit 4 Holzschnitten.)" Date line: "(Vorgelegt in der Sitzung am 10. October 1872.)" (p. 275, canvas 284, IMG).
+- Foot of p. 275: "Sitzb. d. mathem.-naturw. Cl. LXVI. Bd. II. Abth." Paper: pp. 275 to 370 (96 pages); the rest of p. 370 is blank and the next item starts on canvas 380.
+- Session date: Thursday 10 October 1872 (`dates.py`). Volume: 66, department II, "Jahrgang 1872" (viewer record). Title-page year of the volume: not read (see section 10).
+- Edition: OEAW digital copy, record `MN_2Abt_66_1872`; page URL form `https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_66_1872/<canvas>/`; canvas = printed page + 9 (p. 275 is canvas 284, p. 370 is canvas 379). Licence CC BY-SA 4.0: reading only, never a book image.
+- The Academy's Anzeiger of 1872 (SEC): preliminary notice no. V pp. 23 to 26 and "Weitere Studien" no. XXI p. 141; the session of 10 Oct. "Herr Prof. L. Boltzmann überreicht zwei Abhandlungen".
+
+## Htheorem report: 3. Symbol table (symbols as the print writes them; the paper writes E, not H)
+
+| symbol | meaning in the print | where |
+|---|---|---|
+| x = m v²/2 | vis viva of a molecule (point case) | pp. 280 to 283 |
+| f(x,t)dx | number of molecules with vis viva between x and x+dx at time t, per unit volume | p. 281 |
+| τ | a short time | p. 283 |
+| ψ(x,x',ξ) | collision factor; dn = τ f dx f' dx' dξ ψ | p. 283, (2) |
+| ξ, x+x'−ξ | vis viva after the collision | p. 283 |
+| E | E = ∫ f (log(f/√x) − 1) dx | p. 295, (17) |
+| ε, p | energy element and number of levels; energies ε, 2ε, ..., pε | p. 310, (26) |
+| w_k, u_k | number of molecules with energy kε; w_k = √k u_k | pp. 312 to 315 |
+| B^{kl}_{mn} | rate coefficient of the collision (k,l) → (m,n) | p. 312 |
+| E₁, γ, a, b, C, h | E of the sum, root of (42), number and vis viva sums, constants of the limit (43) | pp. 316 to 323 |
+| V, b, φ, ω₁ | symbols of the collision term of (44), after Maxwell, Phil. Mag. 4th ser. vol. 35 | p. 324 |
+| r, ξ_k η_k ζ_k u_k v_k w_k | many-atom molecule: number of atoms and the coordinates and velocities of the atoms (part IV) | pp. 333 to 337 |
+| c_k, a_i, A_i, φ_i | constants of the inner motion, state variables before and after a collision; φ is the many-atom distribution | pp. 337 to 351 |
+| ρ = 6r − 4 | number of variables of the inner state | p. 337; p. 362 (ρ = 8 for two atoms) |
+| l, ϑ, ω, s, g | collision geometry; s the functional determinant (time-fraction weight); g relative speed | pp. 338 to 356 |
+| F, f, L, M, N, P, Q, R, S, T | cells and states of part V | pp. 353 to 360 |
+| χ, λ | potential energy of the atoms of a molecule; force function | pp. 359 to 366 |
+| T = 3/(2h) | temperature, in the print's units | p. 368 |
+| f*, N, dσ, ds, E* | normalised distribution; number of molecules; elements of the inner and the translational variables; E* of p. 367 | pp. 367 to 370 |
+
+Letters not used by the print for this theorem: H, S (as entropy), k (as Boltzmann constant). The book must not write "H" or "Stosszahlansatz" as a print word for 1872.
+
+## Htheorem report: 5. Tables
+
+### 5.1 Every place where the print writes "Entropie" (reading of pp. 275 to 370, IMG; "word not printed" is a reading, not a text search, because the text layer was refused)
+
+| page | what is printed | sign and factor named? |
+|---|---|---|
+| 307 | not printed; the print writes "∫dQ/T" and says E agrees with the quantity of Wien. Ber. 63 "bis auf einen constanten Factor" | factor not named |
+| 325 | "E = ∫∫∫∫∫∫ f log f dx dy dz dξ dη dζ, welcher Ausdruck der Entropie des Gases proportional ist." | no sign, no factor |
+| 361 | heading of section VI: "Auflösung der Gleichung 81) und Berechnung der Entropie." | not applicable |
+| 367 | "Würden wir denselben als Entropie bezeichnen, so hätte dies jedoch den Ubelstand, dass die Gesammtentropie zweier Körper durch eine Constante von der Summe der Entropie beider einzelnen verschieden wäre." Then E* = ∬ f log(f/N) is taken "nur durch eine Constante vom Ausdrucke 79) verschieden". | reason for the constant: additivity; no sign, no factor |
+| 367 to 368 | for a one-atom gas E* "bis auf einen constanten Factor und Addenden mit dem Ausdrucke für die Entropie einatomiger Gase übereinstimmt" | "constanten Factor", no value |
+| 368 | "Um die Beziehung der Grösse E* zum zweiten Hauptsatze in der Form ∫dQ/T < 0 zu erkennen" | not applicable |
+| 369 | "Die der Entropie aller N Systeme A) proportionale Grösse E" | "proportional", no sign |
+| 370 | "Die Entropie eines einzigen Systems A) ist daher dem Nte Theil davon, also der Grösse E* ... (96) proportional, was bis auf einen constanten Factor und Addenden mit dem von mir schon in der Abhandlung „Analytischer Beweis des zweiten Hauptsatzes aus den Sätzen über Wärmegleichgewicht" (s. dort Gleichung 18) gefundenen Ausdrucke übereinstimmt." | "constanten Factor", no value |
+
+Result for the chapter: the print does **not** print "−E is the entropy" and does not print "S = −E" or a Boltzmann constant. It prints "proportional" (pp. 325, 369, 370) and "bis auf einen constanten Factor und Addenden" (pp. 368, 370). The brief of chapter 24 says "−E is the entropy": the print supports "E is proportional to the entropy (the sign and the factor are not named)". From the formulas of p. 367 (E* contains −N log[V(…)T^{3/2}…]) the agent reads that E* has the opposite sign to the entropy of an ideal gas; that is a reading by the agent, not a sentence of the print.
+
+### 5.2 The senses of "Wahrscheinlichkeit" in the print (IMG)
+
+| page | sentence part | sense |
+|---|---|---|
+| 275 to 276 | "Die Bestimmung von Durchschnittswerthen ist Aufgabe der Wahrscheinlichkeitsrechnung" | the calculus of probability as the method for averages; the print calls its theorems "nothwendige Consequenz gewisser Prämissen" (p. 276) |
+| 310 | "gleich wahrscheinlich" | each direction of a velocity equally likely (model assumption) |
+| 323 to 324 | "Wahrscheinlichkeiten" | the numbers f(x) or w_k taken as weights; only Maxwell's solution gives positive ones |
+| 334 | "wahrscheinlich" | a guess about the nature of the molecule (author's opinion) |
+| 352 | "Es müsste ja sonst ein Zusammenstoss die Wahrscheinlichkeit Null haben" | probability of a collision (the discrete weight D) |
+| 366 | "nicht wahrscheinlich", "sehr wahrscheinlich" | author's confidence in the conjecture that φ = A e^{−hλ} is the only solution |
+| 367 | "f* ds dσ die Wahrscheinlichkeit, dass ein Molekül den Zustand S) hat (die Zeit, während der es ihn hat, dividirt durch die ganze Zeit, während der es sich bewegte)" | the fraction of time of one molecule in a cell (time definition) |
+| 369 | "Die Wahrscheinlichkeit, dass ein System A) ... mit einem Systeme B) ... in Wechselwirkung tritt, ist wieder durch einen der Formel 52) ganz analogen Ausdruck gegeben" | probability of an interaction, the collision number |
+| 369 | "f* ds dσ die Wahrscheinlichkeit ist, dass ein System A) den Zustand S) hat" | again the time fraction (for the copy of a system) |
+
+Not found in the print: "wahrscheinlichste" Vertheilung, "unwahrscheinlich" for a state of the gas; no statement that the distribution of Maxwell is "the most probable". (Boltzmann 1896, Gastheorie, p. 39, says the theorem on H means "dass durch die Zusammenstösse die Geschwindigkeitsvertheilung ... sich immer mehr und mehr der wahrscheinlichsten nähert": label R, ch. 31 fence; the 1872 print has no such sentence.) The word "unabhängig" is printed only for the independence of a distribution from place (p. 336) and for independent variables; the word "Zufall" was not found.
+
+### 5.3 Persons and papers named in the print (IMG)
+
+| name | page | what the print does |
+|---|---|---|
+| Maxwell | intro (pp. 276 to 280), 294, 295, 307, 323, 324, 325 to 332 | his proofs judged incomplete (intro); (14) "zuerst ... von Maxwell geliefert" (p. 294); (16a) "Dies und nichts anderes ist von Maxwell bewiesen worden" (p. 295); "Maxwell's Versuche, a priori zu beweisen, dass seine Lösung die einzige sei, fehlschlagen mussten" (p. 324); symbols "wie in Maxwell's Abhandl. Phil. mag. 4. ser. vol. 35" (p. 324); friction results "genau, wie sie schon Maxwell gefunden hat"; heat conduction constant 3/2 times Maxwell's by a "Versehen Maxwell's bei Ableitung seiner Gleichung 43) aus 39)" (p. 332) |
+| Lagrange | 309 | "Saitenschwingungen durch Lagrange in den Miscellanea taurinensia" as model of the device; p. 312 "Lagrange'schen Methode" |
+| Stefan | 309, 333 | Wien. Ber. 47 (diffusion, heat conduction by sum method); experimental heat conduction constant |
+| Beez, Riemann | 309 | Beez on the same method; Riemann "Ber. d. Götting. Ges. d. Wiss. Bd. 8" |
+| Jacobi | 339 | "Jacobi's Princip des letzten Multiplicators" for (48) and in the proof of p. 294 |
+| Taylor | 327 | Taylor's theorem (not a person of the argument) |
+| Clausius | 368 | one sentence: "(Eine ähnliche Ansicht hat bereits Clausius unlängst ausgesprochen.)", no title |
+| Boltzmann 1871 | 307, 334, 339, 346, 357, 360, 361, 368, 370 | "Analyt. Beweis der 2. Haupts. etc.", Wien. Ber. 63 (p. 307); "Über d. Wärmegleichgewicht zw. mehratom. Gasmol." S. 11 (p. 334); "Einige allgemeine Sätze über Wärmegleichgewicht", Anmerkung S. 15 (p. 339); "Gleichung 19)" (pp. 346, 360); 2. Abschnitt (p. 357); "Analytischer Beweis des zweiten Hauptsatzes aus den Sätzen über Wärmegleichgewicht", Gleichung 18 (p. 370) |
+| Boltzmann 1868 | | no page found that names the paper of 1868 by title (reading); p. 307 and p. 339 name only the papers of volume 63 |
+| not found | | Loschmidt, Tait, Thomson, Kirchhoff, Watson, Lorentz, Burbury |
+
+### 5.4 Slips of the print found (IMG at display size unless "zoom-confirmed")
+
+p. 276 "Wämetheorie" (r missing); p. 277 "Jede Molekül"; p. 278 "Glasmolekülen"; p. 290 eq. (9) (zoom-confirmed); p. 297 an extra ")"; p. 301 "18a)" for 18b); p. 304 a formula; p. 308 "34) auf Seite 39" against p. 314 (page of the paper counted from p. 275, 275 = 1, so 39 = p. 313); p. 314 dw_p/dt numerator (zoom-confirmed); p. 315 "Differentialgleichung 18)" for 16); p. 316 first line of dE/dt (zoom-confirmed); pp. 318, 319; p. 321 footnote mark "2" for "e" (zoom-confirmed); p. 333 "seit daher" for "seitdem"; p. 337 a sentence on "addiren ... erstere ... subtrahiren ... letztere" that reads with reversed sign (flag; not used as a result); p. 348 "Gleichung 13)" where (60) is meant; p. 354 footnote lim with δt in the denominator (reading, not zoom-confirmed); p. 355 "Hier ist die Grösse rechts der Werth des E zur Zeit t+δt, die links der Werth des E zur Zeit t" with the formula above printed in the other order; p. 366 "v¹", "u − u₁" in (93) (reading). Formula indices were read at display size (about 1500 by 2460 px); only the items marked "zoom-confirmed" were read at higher zoom. The brief asks for zoom 2 to 3 for each formula; that was not done for each formula; the claims about formulas therefore carry label IMG at display size.
+
+### 5.5 Index of the numbered formulas used (printed numbers)
+
+point case: (1) p. 282; (2) p. 283; (3) p. 284; (5) p. 286; (12) p. 292; (13) p. 293; (14) p. 294 (not proved); (16) and (16a) pp. 294 to 295; (17) p. 295; (18) to (25) pp. 296 to 306. Device: (26) p. 310; (33) p. 313; (34) p. 314; (35) p. 315; (36) p. 316; (37) p. 318; (38) to (42) pp. 319 to 321; (43) p. 322. Velocity vector: (44) p. 324; (45) to (47) pp. 325 to 329. Many atoms: (48) p. 339; (51) p. 341; (54) to (58) pp. 343 to 345; (59) p. 346; (60) p. 346; (63) p. 348; (66) to (68) p. 350; (69) p. 351; (71) p. 353. Part V: (72) p. 354 (the volume element is kept); (73) p. 354; (74), (75) p. 355; (76), (77) p. 357; (78), (79) p. 359; (80) p. 360. Part VI: (81), (82) p. 361; (83) to (92) pp. 363 to 365; (93) p. 366; (94) p. 367; (95) p. 368; (96) p. 370.
+
+### 5.6 Script results (all print PASS on the last line)
+
+`dates.py`: 10 Oct. 1872 Thursday; 8 Oct. 1868 Thursday; 13 Apr. 1871 Thursday; 11 Dec. 1867 Wednesday; 25 Sept. 1873 Thursday; 22 Sept. 1873 Monday (FLAG printed: two dates for two events). `htheorem_discrete.py`: smallest cases, the print's systems (36) and (37), random general systems, the limit, E* of p. 367 and (95), the check 5/(16h²…) = 5p²/(4ρ²…): see 6.4. `htheorem_collision.py`: see 6.5. All three print PASS. Date of the runs: 2026-12-19.
+
+## Htheorem report: 6. Chains (each step marked "follows" or "gap"; label IMG; class of the whole chain at the end)
+
+### 6.1 R5: the equation for the change of the distribution by collisions, and how the collision number is found
+
+Point case, energy variable x = m v²/2 (pp. 280 to 295):
+1. Model and restrictions (pp. 277 to 281): molecules are points, forces act between two of them along their line, depending on the distance (p. 294), the gas is uniform in space and every direction is equally likely; the state is f(x,t)dx. The print says these two conditions then hold "auch für alle folgende Zeit" (p. 281: "Es ist klar"). **Gap:** not argued.
+2. A collision is classified by the vis viva of the two molecules before (x, x') and after (ξ, x+x'−ξ); (1) x+x' = ξ+ξ' (p. 282): follows from the conservation of vis viva; momentum is not used on that page.
+3. **Collision number (p. 283, sentence quoted in row L24-H3):** dn = τ f(x,t)dx f(x',t)dx' dξ ψ(x,x',ξ), (2). The print says the exact determination "kann nur in recht weitläufiger Weise durch Betrachtung der relativen Geschwindigkeit beider Moleküle geschehen", that this is not difficult, and that the result "so einfach ist, dass man fast sagen möchte, es verstehe sich von selbst". Reasons given: dn is proportional to τ; to f(x,t)dx; to f(x',t)dx' "denn was von dem einen der zusammenstossenden Moleküle gilt, gilt natürlich auch vom andern". **The velocities before a collision are not called independent in any word of the print; "unabhängig", "Zufall", "Wahrscheinlichkeit" are not in the passage.** Class: assumption (product form), presented as obvious.
+4. ∫dn (3) p. 284, loss term p. 285 (higher-order collisions dropped, footnote 3): follows.
+5. Gain term ∫dν pp. 286 to 291, by exchange of the letters of scheme A and scheme B: follows given step 3.
+6. (12) p. 292 (energy variable), with the two properties of ψ: (13) ψ(x,x',ξ) = ψ(x',x,x+x'−ξ), proved p. 293 by relabelling (follows, with continuity of ψ assumed); (14) √(xx')ψ(x,x',ξ) = √(ξ(x+x'−ξ))ψ(ξ,x+x'−ξ,x), **not proved** (p. 294), attributed to Maxwell and to the print's own Jacobi-multiplier paper, with the conditions: force a function of the distance, along the line, action = reaction.
+7. (16) p. 294 and (16a): f = C√x e^{−hx} makes the bracket vanish: follows (script: bracket 0).
+8. Velocity-vector form (pp. 324 to 325): (44) with the collision term ∫dω₁∫b db∫dφ V (f f₁ − f' f₁'), symbols "wie in Maxwell's Abhandl. Phil. mag. 4. ser. vol. 35"; p. 325: "wie man leicht sieht, wenn man ein Volumelement sich ... fortbewegt denkt und erwägt, wie sich ... die Zustandsvertheilung durch die Zusammenstösse verändert": no derivation, no independence word.
+9. Many atoms (part IV): the collision number needs an assumption on the inner motion, stated in words on pp. 338 and 340 to 341 (quoted in rows L24-H12 and L24-H13): the inner motion is so fast and the collisions so rare that a molecule "oftmal alle möglichen Bewegungsphasen durchläuft", the time fractions are s dx/∫s dx (48), and the phases of the two partners are distributed in the time τ as in the time Δt ("nicht immer die Phase D) gerade mit der Phase E) coïncidirt"); for commensurable periods the print says it "müsste ... als eine Eigenschaft der zu Anfang hergestellten Zustandsvertheilung vorausgesetzt werden, welche sich dann für alle folgenden Zeiten erhalten würde". This is the nearest sentence of the 1872 print to a "no correlation" assumption; it is an assumption on phases of the inner motion, not a sentence on the independence of velocities. The reversal of a collision (p. 344) is said to be "klar" without proof; the relation (59) of the measures is taken from the paper of 1871 (p. 346).
+10. Part V (pp. 353 to 358): with few oscillations the print writes dn as the product of the two cell numbers times g l² sin ϑ dϑ dω δt (p. 356) with no time fractions and no sentence of assumption on that page.
+
+Class: derivation under an assumption on the collision number (point case: product form, stated as obvious; many atoms: assumption on phases stated with its words), with one relation, (14), quoted without proof.
+
+### 6.2 R6: the definition of E, the proof that dE/dt <= 0, the symmetry, the zero case, entropy and probability
+
+Point case (pp. 295 to 307), steps as in part06 of this report:
+1. E = ∫ f (log(f/√x) − 1) dx, (17) p. 295: definition.
+2. dE/dt = ∫ log(f/√x) ∂f/∂t dx (p. 296): follows; footnote 6 (p. 297) names a condition for differentiating under the integral and claims a proof not printed (gap).
+3. Insert (16): (18); three changes of variable give (20), (22), (23); the symmetries used are (a) the exchange of the two colliding molecules (13), (b) the exchange of "before" and "after" (14), and the change of variable w = u+v−x; the sum of the four forms divided by 4 gives (24) (pp. 296 to 306): follows given (13) and (14); (14) has no proof (6.1 step 6).
+4. Sign: log(ss'/σσ')(σσ'−ss') <= 0 (log and the difference have opposite signs), ψ > 0 (p. 306): follows (the elementary inequality is written in words; script (a) proves it).
+5. dE/dt = 0 only if ss' = σσ' for all x, x', ξ, (25), which gives f = C√x e^{−hx}: "wie sich leicht zeigen lässt" (p. 306; script (16): the bracket vanishes; the converse is the print's functional equation f(x)/√x · f(x')/√x' = f(ξ)/√ξ · f(x+x'−ξ)/√(x+x'−ξ)). Gap: the step from "the integral is 0" to "the integrand is 0 everywhere" needs a continuous integrand of one sign; the print says "nothwendig negativ" and does not state continuity.
+6. E has a lower bound: for the device pp. 317 to 322 (u log u >= −1/e, (39); the limit value finite, p. 322); for the continuous point case the print says "wie wir später sehen werden" and the device is where it does so.
+7. Conclusion p. 306: "Es ist somit strenge bewiesen, dass, wie immer die Vertheilung der lebendigen Kraft zu Anfang der Zeit gewesen sein mag, sie sich nach Verlauf einer sehr langen Zeit immer nothwendig der von Maxwell gefundenen nähern muss." Gap: that the limit exists and that dE/dt → 0 along the motion are assumed (the print p. 351 says for many atoms: "Es kann daher die Zustandsvertheilung nicht periodisch zwischen gewissen Grenzen hin und her schwanken, und für die Grenze, der sie sich ... nähert, muss der Ausdruck 69) allgemein verschwinden").
+8. p. 307: the print calls the step "nichts weiter als ein mathematischer Kunstgriff, um einen Satz strenge zu beweisen, dessen exacter Beweis bisher nicht gelungen ist" and says E "bis auf einen constanten Factor genau" agrees with the quantity found for ∫dQ/T in Wien. Ber. 63.
+9. Many-atom E (pp. 347 to 353): (63) E = ∬ φ ∫s dx log φ da; the print states its own gap on p. 347 ("Allein hiemit ist noch nicht bewiesen, dass das Integral ... nur verschwinden kann, wenn der Ausdruck ... für alle Werthe der Variabeln verschwindet"), which is why E is used; (66) to (68), the sum of four forms divided by 4: "niemals positiv" (p. 350); "nur abnehmen oder constant bleiben" (p. 351). Part V p. 358 repeats the algebra with F, f, G.
+10. Entropy and probability: see 5.1 and 5.2. Entropy: E is "proportional" (p. 325); E* chosen for additivity (p. 367); agreement with the entropy of a one-atom gas "bis auf einen constanten Factor und Addenden" (p. 368); second law "∫dQ/T < 0" named p. 368; E* has a minimum at ff' = FF' (p. 369). Probability: f* ds dσ "die Wahrscheinlichkeit, dass ein Molekül den Zustand S) hat (die Zeit, während der es ihn hat, dividirt durch die ganze Zeit...)" (p. 367).
+
+Class: the inequality dE/dt <= 0: derivation under the assumptions of 6.1 (exact given them). The approach to Maxwell's form after a long time: derivation with named gaps (existence of the limit; (14)). The identification with the entropy: a claim of proportionality for equilibrium states (E* at equilibrium), with the comparison done in the paper of 1871; it is not shown in the 1872 print for a process.
+
+### 6.3 R7: the device of discrete energies
+
+1. Purpose (what the print says): p. 308 the sum device makes "alles bisher Vorgetragene viel klarer und anschaulicher"; p. 309 the method "wegen der Allgemeinheit, die sie erzielt, namentlich aber wegen der grösseren Anschaulichkeit"; p. 310 "mathematische Fiction", "Hilfsmittel ... um uns die Berechnung des physikalischen Vorganges zu erleichtern", "nicht mit einem reellen physikalischen Probleme"; p. 323 "alle Resultate wieder, welche wir früher durch die Transformation der bestimmten Integrale gewannen, und sie hat den Vortheil, dass sie viel einfacher und durchsichtiger ist. Nur muss man sich dabei an die Abstraction ... als Übergangsstadium gewöhnt haben."
+2. Model: a molecule has only the energies ε, 2ε, ..., pε (26); w_k molecules have kε.
+3. Collision number (28): the number of collisions (k,l) → (m,n) in the time τ is proportional to τ w_k w_l (with the coefficient B^{kl}_{mn} that does not depend on the w): the same product form as 6.1 step 3, now stated for classes of energy, with the coefficient written out.
+4. Loss and gain of w₁ (33), the system (34), the factor 2 explained (p. 315), w_k = √k u_k gives (35); the three-state system (36) and the four-state system (37) are written out.
+5. E = Σ √k u_k log u_k (p. 316); for p = 3: dE/dt = B^{13}_{22}(u₂² − u₁u₃) log(u₁u₃/u₂²) <= 0 (p. 317); for p = 4 three terms (p. 318); general (p. 319): follows (script (c): exact algebra for p = 3 and p = 4, random rates for p = 3, 4, 5, 8).
+6. Lower bound of E by u log u >= −1/e, (39): follows (positivity of the u "selbstverständlich": gap, assumption on the solution).
+7. Stationary state: the print says one positive γ is found from (38), (40), (41) "einen einzigen positiven Werth" from (38), (40), (41) (p. 322) and, on pp. 320 to 321, an argument on the polynomial (42): its coefficient of γ^{p−1} is positive and its constant term negative, so it has a positive root, and only one "weil die Reihe der Coëfficienten nur einen Zeichenwechsel hat" (the print's words; Descartes is not named); script: the coefficients √k(k − κ) have exactly one change of sign for 1 < κ < p, so exactly one positive root: follows.
+8. Limit (pp. 321 to 323): ε = dx, kε = x, γ = e^{−hε}, u₁/ε^{3/2} = C (43); E' = a log C − bh = ½√(π/h³) C (log C − 3/2): script confirms with exact Gamma values and numerically (errors 0.0409, 0.0157, 0.0057, 0.0021, 0.0007 for ε = 0.4, 0.2, 0.1, 0.05, 0.025). The passage assumes: f continuous (Riemann sums); p ε → ∞ with a finite tail; B^{kl}_{mn} tends to the kernel of (16); and the exchange of the two limits ε → 0 and τ → 0, on which the print says (p. 322): "ungleich ausfallen könnte, je nachdem ε/τ oder τ/ε verschwindet, würde mich jedoch hier zu weit führen". Gap: named by the print, not treated.
+9. p. 324: the print draws from the device the consequence that other stationary solutions exist, but have negative or imaginary f, so only Maxwell's is usable; "Maxwell's Versuche, a priori zu beweisen, dass seine Lösung die einzige sei, fehlschlagen mussten"; "Wahrscheinlichkeiten" are positive only for Maxwell's solution.
+10. Many-atom device (p. 351): "wie im Falle einatomiger Gasmoleküle durch Zerlegung des Integrals in eine Summe veranschaulicht": the print's word is "veranschaulicht".
+
+Class: model (a gas whose molecules have only discrete energies, called a "mathematische Fiction" in the print) with an exact theorem for the model, and a limit statement that the print marks as incompletely treated.
+
+### 6.4 Smallest case (a): three energies, one collision type (script `htheorem_discrete.py`, exact algebra with SymPy)
+
+Occupation numbers f₁, f₂, f₃ at the energies 1, 2, 3 (units ε); one collision type (1,3) ↔ (2,2) with sum 4. Net rate n = K(f₁f₃ − f₂²). Equations: df₁/dt = −n, df₂/dt = +2n, df₃/dt = −n. Number f₁+f₂+f₃ and energy f₁+2f₂+3f₃ are constant (sums −1+2−1 = 0 and −1+4−3 = 0). E = Σ f log f. dE/dt = Σ (log f_k + 1) df_k/dt = n(−log f₁ + 2 log f₂ − log f₃) = −K (x−y)(log x − log y) with x = f₁f₃, y = f₂²: the +1 terms drop because the number is constant. Proof of (x−y)(log x − log y) >= 0: log x − log y = ∫_y^x dt/t = (x−y)/ξ with ξ between y and x, so the product is (x−y)²/ξ >= 0 (the script checks the integral symbolically and 20,000 random pairs numerically). Stationary: x = y, f_k = f₁γ^{k−1}; the mean energy (1+2γ+3γ²)/(1+γ+γ²) rises from 1 to 3 as γ goes from 0 to ∞, so given number and energy there is exactly one stationary state. Trajectory (RK4, step 0.01, 4000 steps from (0.7, 0.05, 0.25)): E falls from −0.74603 to −0.94041, monotonically; f₁f₃ − f₂² → 0 (below 1e-6). Result: PASS. The same structure is the print's (36) with the weights √k (6.3 step 5). Follows at every step.
+
+### 6.5 Smallest case (b): two equal hard disks, 2D velocity (script `htheorem_collision.py`)
+
+Collision along a normal n (not unit; c = g·n/n·n): a' = a − c n, b' = b + c n, g = a − b. Exact fractions (500 random cases, normals (3,4), (4,3), (5,12), (12,5), (1,0), (0,1), (8,15), (7,24)): momentum and vis viva are equal before and after; the map is an involution (the reverse collision is the same map); |g·n| is the same for the reverse collision (so the weight of the collision sum is the same for both). The map (a,b) → (a',b') has matrix [[I−P, P],[P, I−P]] with P = n nᵀ/(nᵀn); its determinant has modulus 1 and its square is the identity (symbolic): the case of the print's theorem on the measures (p. 357). Collision sum on the 49 integer velocities of [−3,3]², normals (1,0), (0,1), (1,1), (1,−1), weight |g·n|, 5320 ordered events (every event has its reverse with equal weight): with rational f the sums of df/dt, of v df/dt and of |v|² df/dt are exactly 0. For the two-bump f = exp(−((vₓ−2)²+v_y²)) + 0.8 exp(−((vₓ+2)²+(v_y−1)²)) + 0.001: dE/dt from the collision sum = −299.655957; from (1/4) Σ W (f'f₁' − f f₁) log(f f₁/(f' f₁')) = −299.655957 (equal; no FLAG). Equilibrium f = C exp(−h|v|²): collision term 0 for every cell. An anisotropic f = exp(−0.2vₓ² − 0.8v_y²): E falls in 400 Euler steps from −7.08311 to −8.54043, never rising. Check of (16): the bracket f(ξ)/√ξ · f(x+x'−ξ)/√(x+x'−ξ) − f(x)/√x · f(x')/√x' is 0 for f = C√x e^{−hx} (symbolic). Result: PASS. Caveat: the grid sum is a discrete model (finite velocity set); it shows the structure of the proof (symmetry of the weights, involution), not the continuous integral.
+
+### 6.6 Smallest case (c): the print's device, tested (script `htheorem_discrete.py`)
+
+The systems (36) (p = 3) and (37) (p = 4) were entered as printed (u-form): the number Σ √k u_k and the vis viva Σ k√k u_k are exactly constant; dE/dt equals the printed expressions B(u₂²−u₁u₃) log(u₁u₃/u₂²) and the three-term form of p. 318 (exact algebra); for random symmetric rates and p = 3, 4, 5, 8 (200 trials each) number and vis viva are constant to 1e-9 and dE/dt <= 1e-12. The limit ε → 0: see 6.3 step 8. E* of p. 367: with f* the normalised Maxwell form with ⟨u²+v²+w²⟩ = 2T/m the integral gives −N log[V(4πT/3m)^{3/2}] − (3/2)N, equal to (95) with χ = 0, r = 1, h = 3/(2T) (exact). E* − E = −N log N by log(f/N) = log f − log N. The identity 5/(16h²T A₂k₁) = 5p²/(4ρ²T A₂k₁) with p/ρ = 1/(2h) (p. 332) holds. What the passage from sum to integral assumes: 6.3 step 8.
+
+## Htheorem report: 7. Inputs from others (Source 3, survey; label OCR for the archive.org text, no leaf compared with an image)
+
+All three items were reached. Source: `scientificpapers02maxwuoft` (Maxwell, Scientific Papers II, Cambridge 1890), the djvu text of archive.org, downloaded to the scratch folder (HTTP 200, 1,939,099 bytes), and `vorlesungenber01bolt` (Boltzmann, Vorlesungen über Gastheorie I, Leipzig 1896), the djvu text (HTTP 200, 440,219 bytes). The OCR has errors; the quotes below are only the passages whose letters are clean; the page numbers come from the running heads in the text layer (OCR, not compared with the image).
+
+**7.1 Maxwell 1873 (Nature 8, p. 438; reprinted in Scientific Papers II, "Molecules", running head "366 MOLECULES").** OCR text: "The proof of this dynamical theorem, in which I claim the priority, has recently been greatly developed and improved by Dr Ludwig Boltzmann." The sentence follows "every molecule, great or small, will have the same energy of motion" (molecules of different masses have the same mean energy). **Which paper? The sentence names none.** The theorem it speaks of is the equality of the mean vis viva of molecules of different masses, not the theorem on E. The page head of Nature 8 p. 438 prints "Sept. 25, 1873" (ch24-early.md, E-27); ch. 23 gives the discourse as Monday 22 Sept. 1873 (see `dates.py`: two dates for two events). No Boltzmann paper before Sept. 1873 can be fixed by this sentence alone; the papers of 1868, 1871 and 1872 are all candidates (agent's reading).
+
+**7.2 Maxwell 1879, "On Boltzmann's Theorem on the average distribution of energy in a system of material points", Trans. Cambridge Phil. Soc. 12; Scientific Papers II, no. XCIV, first page p. 713 (OCR).** The first page names one Boltzmann paper: "Studien über das Gleichgewicht der lebendigen Kraft zwischen bewegten materiellen Punkten" [Sitzb. d. k. Akad. Wien, Bd. LVIII., 8 Oct. 1868] (the OCR garbles two words of the German title; the title as printed in ch24-early.md is the reference). Text (OCR, clean part): "has devoted his third section to the general solution of the problem of the equilibrium of kinetic energy among a finite number of material points. His method of treatment is ingenious, and, as far as I can see, satisfactory, but I think that a problem of such primary importance in molecular science ought to be scrutinized and examined on every side ... This is more especially necessary when the assumptions relate to the degree of irregularity to be expected in the motion of a system whose motion is not completely known." Then Maxwell names H. W. Watson's Treatise (1876). **The paper of 1872 is not named on that page and the page says nothing on a theorem on E (that quantity is not in the paper).** On p. 721 (OCR): "Boltzmann defines the probability of the system being in the phase (a b) as the ratio of the aggregate time during which it is in that phase to the whole time of the motion, the whole time being supposed to be very great. I prefer to suppose that there are a great many systems the properties of which are the same, and that each of these is set in motion with a different set of values ... The motion of each system is of course independent of the other systems." This is Maxwell's description of Boltzmann's definition of 1868; it is the same time-fraction definition as p. 367 of the print of 1872 (f* ds dσ, row L24-H18). Maxwell also writes, in "On stresses in rarified gases arising from inequalities of temperature" (Phil. Trans. 1879; Scientific Papers II, section (2) "Number of Encounters in Unit of Time", running heads about pp. 689 to 691, page numbers derived from the heads): "Boltzmann has shewn that the function f must satisfy the equation (8)" (no title given), and "We shall suppose, however, with Boltzmann, that in a medium in which there are inequalities of temperature and of velocity ..." (p. 691): the equation named is the transport equation of the print of 1872 or of Boltzmann's later papers; the page does not say which (label: not decided).
+
+**7.3 Boltzmann's later account, Vorlesungen über Gastheorie I (1896), label R, text only (ch. 31 owns the content).** OCR; the page numbers are the running heads.
+- p. 32 to 33, §5 "Beweis, dass die Maxwell'sche Geschwindigkeitsvertheilung die einzig mögliche ist" (the "H-Theorem"): "Da nun derselbe eine, wie mir scheint, nicht uninteressante Beziehung zum Entropieprincipe hat, so will ich ihn hier in der Form, die ihm durch H. A. Lorentz gegeben wurde, wiedergeben." The quantity is called "H" ("Wir wollen nun die Summe H aller Werthe der Logarithmusfunction berechnen", then equation 28; the formula of 28 is garbled in the OCR and is not quoted). The 1872 print writes E; the first print of "H" is therefore not in the print of 1872 (test only; ch. 31 owns it).
+- p. 34, footnote: "Ganz ohne Einführung bestimmter Integrale wurde der Satz bewiesen Wiener Sitzungsber. Bd. 66. October 1872. Abschn. II." Boltzmann points to section II of the 1872 print (the device of discrete energies, R7) as the proof of the theorem without definite integrals (OCR, clean).
+- p. 38 to 39, §6 "Mathematische Bedeutung der Grösse H": "Das Theorem des vorigen Paragraphen, dass H durch die Zusammenstösse abnimmt, besagt also nichts Anderes, als dass durch die Zusammenstösse die Geschwindigkeitsvertheilung unter den Gasmolekülen sich immer mehr und mehr der wahrscheinlichsten nähert, sobald der Zustand molekular ungeordnet ist, also die Wahrscheinlichkeitsrechnung Platz greift." With a reference to Wien. Ber. Bd. 76, 11 Oct. 1877, and then Loschmidt's remark. This sentence ("molekular ungeordnet") is not in the print of 1872; the print of 1872 has no word "wahrscheinlichste" (5.2).
+- The word "Stosszahlansatz" does not occur in the text of §§5 and 6 (OCR search of 81,841 to 110,000 characters); "unabhängig" does not occur there either. The sections on the number of collisions (§§3 and 4, before char. 81,841) were not read here (fence: ch. 31).
+- Edition: https://archive.org/details/vorlesungenber01bolt (OCR text: https://archive.org/download/vorlesungenber01bolt/vorlesungenber01bolt_djvu.txt).
+
+**7.4 Notice of the Academy (SEC, search snippet only).** The Anzeiger der kaiserlichen Akademie 1872 (archive.org `anzeigerderkaise91872kais`) lists: "Boltzmann, Ludwig: Vorläufige Anzeige, in welcher zuerst der Beweis geliefert wird, dass die von Maxwell gefundene die einzig mögliche schliessliche Zustandsvertheilung unter einatomigen Gasmolekülen ist. Nr. V, p. 23 to 26." and "Weitere Studien ... Nr. XXI, p. 141". The session of 10 October 1872 (a Thursday): "Herr Prof. L. Boltzmann überreicht zwei Abhandlungen...". The full text of the Anzeiger was not opened (not reached: the search snippet is enough for the date; opening it would add the abstract of the paper). Date check: the print says "Vorgelegt in der Sitzung am 10. October 1872" (p. 275), which agrees with the Anzeiger snippet.
+
+**7.5 Other inputs not opened.** Reprint 1970 (WTB, "Kinetische Theorie II", SEC); Wissenschaftliche Abhandlungen I, 316 to 402 (1909: no scan found); HathiTrust v. 65 to 66 (listed, not opened); Brush's translation (1966, not opened).
+
+## Htheorem report: 8. Ledger rows
+
+Fields: claim; class (exact result of mechanics / derivation under an assumption / model; or "document fact"); source; type (D = document of the time, R = retrospective by an actor, H = history); quote (copied from the page image, label IMG; for R/D items of Source 3 the label is OCR); translation (by the agent); edition opened with URL; leaf and label; note. Edition for every row of the print: OEAW digital copy "Sitzungsberichte der mathematisch-naturwissenschaftlichen Classe ... 2Abt-66. Band (Jahrgang 1872)", viewer URL `https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_66_1872/<canvas>/`, licence CC BY-SA 4.0 (reading only; no image of it in the book); leaf = printed page, canvas = page + 9.
+
+## Htheorem report: 9. Episodes (three sections proposed)
+
+How they join: chapter 22 ends at 22.490 with the years of chapters 23 and 24 (1867, 1868, 1871, 1872), after Maxwell's law of speeds of 1860 and the second paper of 1866 with the "equal mean vis viva" of two kinds of particles. Chapter 23 ends by handing on Maxwell's sentence of 1873 ("has recently been greatly developed and improved by Dr. Ludwig Boltzmann", 23.308) and the hand-over 23.428. Chapter 21 (the atoms of the chemists; the machine-text notes show Avogadro and Cannizzaro) was not read for this task: no link to it is proposed (not reached: the task needs the end of ch. 22 only). The papers of 1868 and 1871 are in `ch24-early.md`.
+
+**Episode A. The equation for the change of f, and its assumption on the collision number (pp. 281 to 295; velocity form p. 324; many atoms pp. 337 to 346; part V pp. 353 to 358).**
+- Join: chapter 22 gives Maxwell's stationary distribution and its proof by a functional equation; here the print asks for the time evolution and writes the loss and gain of the cells of vis viva (12), after Maxwell's solution is shown to be stationary (16a, p. 295: "Dies und nichts anderes ist von Maxwell bewiesen worden").
+- What the reader sees: the collision number on p. 283, with the print's own reasons and the sentence "es verstehe sich von selbst"; no word on independence; the three conditions on the force and the unproved (14) (p. 294); for many atoms the assumption on phases in words (pp. 338, 340 to 341). The chapter must say that "Stosszahlansatz" is not a word of the print (the name is Ehrenfest's of 1911 per the brief; not checked here) and must not write "independent velocities" as a print sentence.
+- Smallest case: script (b) (two equal hard disks) for the collision sum and its symmetries.
+
+**Episode B. The theorem on E and its proof (pp. 295 to 307; many atoms pp. 347 to 353; section VI pp. 361 to 370).**
+- Join: after Maxwell's equal mean vis viva (chapter 22) and before the entropy of chapter 18 (Clausius's "Die Entropie der Welt strebt einem Maximum zu", per the brief): the print defines E = ∫ f (log(f/√x) − 1) dx (p. 295), proves dE/dt <= 0 by four equal forms (p. 306), calls it "strenge bewiesen" and a "mathematischer Kunstgriff" (p. 307).
+- What the reader sees: "Entropie" first at p. 325 as "proportional"; the choice of E* with N for additivity (p. 367); agreement with the entropy up to "einen constanten Factor und Addenden" (pp. 368, 370); the print never writes "−E". Probability as a time fraction (p. 367). Persons: Maxwell (p. 324 on his failed a priori proofs), Clausius once (p. 368).
+- Smallest case: script (a) (three levels) with the proof of (x−y)(log x − log y) >= 0.
+- Caution for the chapter: ch. 31 owns the later "H" and the reversal objection; the 1872 print writes E and has no "wahrscheinlichste Vertheilung".
+
+**Episode C. The device of discrete energies (pp. 307 to 324; many atoms p. 351).**
+- Join: the print's own models are Lagrange's strings (Miscellanea Taurinensia), Stefan and Beez (p. 309); chapter 22 ends with Maxwell's integral proofs, so the device is a second proof by sums (the print: "viel einfacher und durchsichtiger", p. 323).
+- What the reader sees: energies ε, 2ε, ..., pε (26); the number w_k, the collision number τ w_k w_l (28); the systems (36) and (37); E = Σ √k u_k log u_k; the proof for p = 3, p = 4, general p; the one positive root; the limit ε → 0 with the caveat of p. 322 ("würde mich jedoch hier zu weit führen"). The print calls the molecule with finitely many energies a "mathematische Fiction" (p. 310) and a "Übergangsstadium" (p. 323). Fence: chapter 34 may take "name only" for this device; no claim that the device led to the energy element.
+- Smallest case: script (c) with the limit ε → 0 and its assumptions (6.3 step 8).
+
+## Htheorem report: 10. Not found
+
+- Source 1 as a text layer: the OEAW text layer returned HTTP 403; there was no OCR of the print; every statement on the print is a reading of the page images (IMG). A statement that a word is "not printed" is a reading of the images, not a proof; it is not a full-text search. This applies to "Stosszahlansatz", "unabhängig", "Zufall", "Wahrscheinlichkeit" (where listed), "wahrscheinlichste", "Loschmidt", "Tait".
+- Formula reading: at display size (about 1500 by 2460 px); zoom 2 to 3 was used only for the items marked "zoom-confirmed" in 5.4. The brief asked for zoom 2 to 3 for every formula. The slips listed in 5.4 that are not zoom-confirmed are readings.
+- Wissenschaftliche Abhandlungen I (1909), pp. 316 to 402: no scan found; the reprint 1970 (WTB) and the Springer and De Gruyter chapters are SEC and in copyright (not opened). HathiTrust volumes 65 to 66 were listed and not opened (search only). Zobodat PDF: refused (HTTP 404, Exa SOURCE_NOT_AVAILABLE). BSB: volumes 63 to 66 of department II not in the ids tried (probe of 26 manifests). archive.org `sitzungsberichte66kais` is department I.
+- Brush's English translation (1966) and any modern edition: not opened.
+- The title-page year of the volume: the viewer record says "Jahrgang 1872"; the title page of the volume was not read.
+- The paper of 1868 by title inside the print of 1872: not found (reading).
+- Which Boltzmann paper Maxwell means in 1873: not named in his sentence (row L24-H25).
+- The Anzeiger (SEC snippet): not opened.
+- Images for the book: none. The woodcuts of the print (pp. 284, 290, 302, 339) are in a CC BY-SA scan; they cannot be used (hard rule 1); public-domain copies of the woodcuts were not looked for in this task.
+- Part-by-part proof of (14) and of the relation (59) (Jacobi multiplier; Wien. Ber. 63): not in this print; in the paper of 1871 (ch24-early.md).
+
+## Htheorem report: 11. Sites and tools (Source 1 search record, every route)
+
+Result in one line: **the first printing was found as page images**, in the digital copy of the Austrian Academy of Sciences (OEAW, Goobi viewer), record `MN_2Abt_66_1872`. It is the volume "Sitzungsberichte der mathematisch-naturwissenschaftlichen Classe der Kaiserlichen Akademie der Wissenschaften, Wien, 2Abt-66. Band, (Jahrgang 1872)". The paper starts on printed p. 275 on canvas 284 (IMG: p. 275 seen on canvas 284; canvas = printed page + 9).
+
+| # | route | query or id | answer |
+|---|---|---|---|
+| 1 | Exa web search | title of the paper with "Sitzungsberichte Wien 66 1872 pdf" | Hits: abstractopedia citation page (names an old Zobodat link `https://www.zobodat.at/pdf/SBAWW_66_2_0275-0370.pdf`); Huntington library record (offprint 1872); `archive.org/details/sitzungsberichte66kais`; `anzeigerderkaise91872kais` (the Anzeiger of 1872, a PDF); Springer chapter `10.1007/978-3-322-84986-1_3` (reprint 1970, WTB, in copyright); De Gruyter chapter `10.1515/9783112596760-011` (same reprint, licensed); HathiTrust records 003086684, 012323250, 008968282 (Hathi closed, not opened); eoht.info; a viaLibri offprint listing; a Zotero forum thread (2024-04-17) that names `https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_66_1872/284/`. SEC for all. |
+| 2 | Exa fetch | `https://www.zobodat.at/pdf/SBAWW_66_2_0275-0370.pdf` | `SOURCE_NOT_AVAILABLE` |
+| 3 | curl | same Zobodat PDF URL | HTTP 404, body 1 byte (refused or absent) |
+| 4 | Exa fetch | MDZ search page `https://www.digitale-sammlungen.de/en/search?query=Sitzungsberichte+Mathematisch-Naturwissenschaftliche+Classe+66` | `SOURCE_NOT_AVAILABLE` |
+| 5 | curl | the same MDZ search URL | HTTP 200, 27,522 bytes, a JavaScript shell with no result list ("doesn't work properly without JavaScript") |
+| 6 | BSB IIIF manifests | `bsb10535955` to `bsb10535980` (`probe_bsb.py`) | `bsb10535955` has 1078 canvases (label begins "Akademie der Wissenschaften in Wien. Mathematisch-Naturwissenschaftliche Klasse: Sitzungsberichte der Mathemat..."); `bsb10535956` to `bsb10535980` are all the Philosophisch-Historische Klasse, Bd 1 (1848) to Bd 25 (1857/58). **No volume 63 to 66 of department II in the ids after the range of Bd 62.** |
+| 7 | BSB search service | `https://api.digitale-sammlungen.de/iiif/services/search/v1/bsb10535955?q=Wärmegleichgewicht` | HTTP 200, an empty annotation list |
+| 8 | BSB OPAC | `https://opacplus.bsb-muenchen.de/search?query=...` | HTTP 404 |
+| 9 | archive.org `advancedsearch` | `sitzungsberichte AND date:1872` (145 hits) | Items for 1872: `sitzungsberichte65kais`, `sitzungsberichte66kais` (Bd. 66), `biostor-2199xx` (session notices, CC BY-NC), `sbaww_66_0115-0118` ("XXI. Sitzung vom 10. October 1872"), `sbaww_65_*`, `sbaww_66_*`; Google scans such as `sitzungsbericht65unkngoog`, `sitzungsbericht270klasgoog` (volume 65). No `sbaww_66_2_*` item in the hit list. |
+| 10 | archive.org phrase search | `"Wärmegleichgewicht unter Gasmolekülen"` | 1 hit: `sitzungsberichte66kais` (the match is on the record, not on its text; see 11). |
+| 11 | archive.org | `sitzungsberichte66kais_djvu.txt` (455,631 bytes) | OCR read: no hit for "Wärmegleichgewicht" or "Gasmolekül". The item is department I (the BHL list of contents of the Bd.66 item, read in a search snippet, runs from "XVI. Sitzung vom 6. Juni 1872" to "XXIX. Sitzung vom 19. December 1872" and lists botany papers). **Not the print.** OCR. |
+| 12 | archive.org metadata | `/metadata/sbaww_66_2_0275-0370` | `{}` (the record is empty) |
+| 13 | archive.org full-text API | `services/search/beta/page_production` with `index=web_archive_fts` | HTTP 400, "unsupported request parameter" |
+| 14 | Zobodat record | `publikation_articles.php?id=367329` (a guess of the id) | HTTP 200, an unrelated article (a cave bulletin); no result |
+| 15 | HathiTrust (through the search snippets only) | catalog records 003086684, 012323250, 008968282 | Full-view volumes listed for v.65-66 (1872): Cornell, Harvard, Iowa, Michigan, Purdue, Minnesota, Princeton Bd.65. **Hathi was not opened** (closed in earlier steps). |
+| 16 | **OEAW Goobi viewer (IIIF)** | `https://viewer.acdh.oeaw.ac.at/viewer/api/v1/records/MN_2Abt_66_1872/manifest/` | HTTP 200, JSON, 869,048 bytes, 499 canvases, license field `https://creativecommons.org/licenses/by-sa/4.0/`. Structure: "Titelseite" canvas 2; "Inhaltsverzeichnis" canvas 4; "8. Heft" from canvas 235; an "Artikel" begins at canvas 284. |
+| 17 | OEAW images | `…/files/images/0037__00000001.tif/full/1700,/0/default.jpg` (canvas 284) | HTTP 200, 884,358 bytes; shows p. 275 with the head of the paper (IMG). |
+| 18 | OEAW text layer | `…/files/plaintext/0037__00000001.txt`, `…/alto/…xml` | HTTP 403 ("Access to fulltext file not allowed"). **No machine text for this print: every item is read on the image, no OCR label is possible for P4.** |
+
+Not tried (reason): Google Books and HathiTrust (closed in earlier steps, task file route d); the Biodiversity Heritage Library item for department II (the BHL item found, 34262 / `sitzungsberichte66kais`, is department I). Wikisource: not searched for this paper (not needed after route 16).
+
+**Licence of the scan.** The manifest license field is CC BY-SA 4.0. Hard rule 1 of the brief: no CC BY-SA image in the book. **The OEAW scan is a source for reading and for IMG checks only; never for a figure or a page image in the book.** The paper has "Mit 4 Holzschnitten" (4 woodcuts, p. 275 head, IMG): the woodcuts are not available as a book image from this scan; the Wissenschaftliche Abhandlungen of 1909 (Hasenöhrl) was not found as a scan (route not searched again here; the early report holds the same finding).
+
+**Other findings from the search (SEC unless stated).**
+- The Anzeiger der kaiserlichen Akademie 1872 (`anzeigerderkaise91872kais`, archive.org, a PDF of the Harvard MCZ copy; snippet only, SEC) lists "Boltzmann, Ludwig: Vorläufige Anzeige, in welcher zuerst der Beweis geliefert wird, dass die von Maxwell gefundene die einzig mögliche schliessliche Zustandsvertheilung unter einatomigen Gasmolekülen ist. Nr. V, p. 23—26." and "— Weitere Studien über das Wärmegleichgewicht unter Gasmolekülen. Nr. XXI, p. 141." and, in the report of the session of 10 October ("Nr. XXI. Sitzung der mathematisch-naturwissenschaftlichen Classe vom 10. October."): "Herr Prof. L. Boltzmann überreicht zwei Abhandlungen. Ueber den Inhalt der ersten: „Weitere Studien über das Wärmegleichgewicht unter Gasmolekülen“ wurde bereits in einer früheren Sitzung berichtet." (SEC; to be read on the page image in section 8 if the PDF can be read.) This is a preliminary notice (Nr. V) that precedes the paper.
+- The Zotero forum post says the title page of the paper reads "Vorgelegt in der Sitzung am 10. October 1872." (confirmed on the image, IMG, canvas 284).
+
+### 11.x Source 2 and Source 3 tools and routes (added at the end)
+- Scripts, all in `code/ch24/step6-checks/htheorem/`, each run with `python -X utf8 -I`, each prints PASS on its last line: `htheorem_discrete.py` (SymPy, fractions; about 2.6 s), `htheorem_collision.py` (fractions, SymPy, NumPy), `dates.py` (weekdays; prints one FLAG for 22 and 25 Sept. 1873). Helper scripts of the search: `probe_bsb.py`, `ia_search.py`, `ia_list.py`, `ia_heads.py`, `fetch_oeaw.py`, `crop.py`; the merge script is `merge_report.py`.
+- Source 1 route that worked: the IIIF manifest of the OEAW viewer, page images (98 files, canvases 284 to 379 and two neighbours) downloaded one by one to the scratch folder and read one at a time.
+- Source 3 route that worked: archive.org djvu text of `scientificpapers02maxwuoft` (1,939,099 bytes) and `vorlesungenber01bolt` (440,219 bytes); read with a Python search of the text (label OCR).
+- Routes that failed: Zobodat PDF (404), Exa fetch of Zobodat and MDZ (SOURCE_NOT_AVAILABLE), BSB OPAC (404), archive.org full-text search (HTTP 400), OEAW text layer (403); MCP servers kb, bookmark-agent, anthropic-financial-services, mtnewswire and fal did not connect (not needed).
+
+## Lives report: head of the report (marks)
+
+Result id of this task: `D:Maxwell:R11` only. Ledger prefix `L24-L`, lives prefix `V24-`, inventory labels `V-n`. Run date 2026-12-19 (Saturday). Agent worked alone, no helper started, no git command that changes anything.
+
+**Reading rules (said once).** German quotes are copied letter by letter from the page image; the long s is written "s" and line-end hyphens are joined. English quotes are word for word. Translations are marked "translation by the agent". Labels: IMG = compared with the page image; OCR = machine text only; REC = recollection printed later; NO = not opened; SEC = secondary statement. For facts from web pages I add WEB = a search-result excerpt of a web page that I did not open in full (a lead, not a document). Types: D = document of the time; R = recollection or print of a later time about the time; H = historian's statement. A citation is never a tie. A name on a list is a place, not a tie. Weekdays are by `dates.py` (PASS).
+
+## Lives report: 1. Summary and flags
+
+Sources 1 to 3 are read. Lives, timeline, ties and images are done to the extent stated in sections 6 to 8.
+
+**What was found.**
+1. *Theory of Heat*, passage "Limitation of the Second Law of Thermodynamics", is on pp. 308 to 309 in the 1871 first edition and in the 1872 third edition (same text, same pages). The print says "a being"; the word "demon" is not in it (OCR search of the whole text of 1871, 1872 and 1904: only "demon-stration"). 
+2. Letter of Maxwell to Tait, 11 Dec 1867 (Wednesday), in Knott 1911 pp. 213 to 214, read on the page image: "a finite being who knows the paths and velocities of all the molecules by simple inspection". The word "demon" is in Knott's own sentence (1911) and in an undated "Catechism" printed after the letter. It is not in the letter text.
+3. First print of "demons" in the documents read: Thomson, Nature 9, 9 April 1874 (Thursday), p. 442, with the footnote that defines "demon" "according to the use of this word by Maxwell".
+4. Priority dispute 1871: both prints read on the page image. Boltzmann signs at Graz on 16 May 1871 (Tuesday); Clausius (Bonn) concedes priority on every point of agreement in the first lines of his answer. Clausius quotes a letter of Boltzmann to him (undated) in the same print. The letters themselves are not found.
+5. Boltzmann 1866 paper (Wien. Ber. 53 II, pp. 195 to 220): head read on the image (p. 195); the contents page prints "8. Februar 1866"; Boltzmann's print of 1871 prints "8 Februar 1866" on p. 211 and "6. Februar 1866" on p. 212.
+6. First citation of Maxwell by name found in a Boltzmann print: P1, 8 Oct 1868 (date from Maxwell 1879, REC), "phil. mag. march. 1868" (taken from `ch24-early.md`). **Scope:** the 1866 paper was searched (p. 195 on the image; the BSB text search of the whole paper, canvases 209 to 234: 0 hits for "Maxwell", while "Clausius" has 6 hits inside the same range, so the text layer covers the paper); Boltzmann's prints of 1867 were not searched. "First found" means first in the prints of 1866 and 1868 to 1872. Maxwell names Boltzmann in print in Nature 8 p. 438 (25 Sep 1873, per `ch24-early.md`) and in a letter to Tait of Aug 1873 (Knott 1911 p. 114, read on the image).
+7. No letter, visit or meeting of Boltzmann and Maxwell before 1874 found.
+
+**Flags (conflicts and traps).**
+- F1. The contents list of *Theory of Heat* (1872, OCR) says "Limitation of the Second Law of Thermodynamics . . . 307". The heading is printed on p. 308 (IMG).
+- F2. Leaf rule of `theoryheat00maxwgoog` is page + 18 near pp. 306 to 309; the rule "+16" of ch23 holds near p. 294 only. The 1871 copy `theoryheat02maxwgoog` is page + 17 (p. 308 = leaf 325). Record the leaf rule at each page.
+- F3. Boltzmann 1871, p. 211 "8 Februar 1866", p. 212 "6. Februar 1866" (both IMG); contents of Wien. Ber. 53 II: "V. Sitzung vom 8. Februar 1866".
+- F4. Clausius's footnote 1 (Ann. 144 p. 265) reads "Bd. 53" on the image; the OCR reads "Bd. 59". The image decides.
+- F5. Knott dates the "Catechism" "about this time" (Dec 1867) but its answer 1 reads "Who gave them this name? Thomson." and the first print of the name is Thomson 1874. Thomson's footnote says "according to the use of this word by Maxwell". The date of the Catechism is not decided by any document read.
+- F6. Knott p. 213 calls the letter "probably the first occasion on which he put in writing his conception" of the beings (Knott, 1911, REC). The letter is the first document read; no earlier one was searched for beyond Knott.
+- F7. Phil. Mag. (4) 35 (Feb 1868) footnote (OCR): "read May 1, 1866"; Phil. Trans. 157 head (ch22 and Scientific Papers II p. 26, OCR): "Read May 31, 1866". OCR conflict, not opened on the image.
+- F8. Dates of Boltzmann's early career differ between sources: Privatdozent "1867" (ÖBL, WEB) against 7 and 19 March 1868 (Höflechner, WEB); Heidelberg "March 1870" (WEB, Graz history page) against "Sommersemester 1870" (WEB, Höflechner 2006) and a letter from Heidelberg of 25 Jun 1870 (WEB, correspSearch). The task text says "Heidelberg and Berlin visits 1871"; the sources give Heidelberg 1870 and Berlin from autumn 1871 (letter from Berlin, 1 Nov 1871).
+- F9. Boltzmann is "Assistenten am k. k. physikalischen Institute" on the head of P1 (8 Oct 1868, D, IMG in `ch24-early.md`), after the March 1868 venia of the historians. The head names the post held, not the venia.
+- F10. Wiley uses "219" and "220" in the DOI of the Annalen papers 143 / 144 of 1871 (`10.1002/andp.18712190606` and `…18712201007`). One volume, two numbers; I saw only the Wiley DOIs, not the archive.org metadata for this.
+- F11. `theoryheat00maxwgoog` is not a copy of 1872 in the library sense: its archive.org metadata reads date "1970", publisher "Westport, Conn., Greenwood Press", description "Reprint of the 1872 ed" and "Book digitized by Google from the library of Oxford University". The scan is a Greenwood reprint of 1970 of the 1872 text. The title page (leaf 7, IMG) is the title page of 1872: "THIRD EDITION" and "LONDON: LONGMANS, GREEN, AND CO. 1872." Plate rights: the reprint may carry its own claim; the leaf shows none, but ask at stage W1b before a plate of this scan.
+- F12. Leaf numbers of `cu31924064123148` (Cornell, Kirtas) do not transfer to `lifescientificwo00knotuoft`, the item of the Tait plate in ch23 (there leaf 10 is the portrait). Each cited leaf here is for `cu31924064123148`.
+
+## Lives report: 1a. Inventory extension (V-n)
+
+| label | item | what | rights (as read) | use |
+|---|---|---|---|---|
+| V-1 | archive.org `theoryheat00maxwgoog` | *Theory of Heat*, 3rd ed., Longmans 1872, as a Greenwood Press reprint of 1970 (F11), Google scan, 336 images, Oxford (Radcliffe) stamp on leaf 8 | metadata: "possible-copyright-status NOT_IN_COPYRIGHT", no licence field | text, IMG, page images (flag Google scan) |
+| V-2 | archive.org `theoryheat02maxwgoog` | *Theory of Heat*, 1st ed. 1871 (title page OCR "LONDON: LONGMANS, GREEN, AND CO. 1871"), Google scan, 335 images | no licence field | text, IMG |
+| V-3 | archive.org `theoryheat01maxwgoog` | 10th ed. 1904 (Rayleigh), OCR search only | no licence field | word search |
+| V-4 | archive.org `cu31924064123148` | Knott, *Life and Scientific Work of Peter Guthrie Tait*, CUP 1911, Cornell copy, 410 images | no licence field; author d. 1922 | text, IMG, page images |
+| V-5 | archive.org `paper-doi-10_1038_009441c0` | Thomson, Nature 9 pp. 441 to 444, 9 Apr 1874, 4 images | Public Domain Mark 1.0 | text, IMG, page images |
+| V-6 | archive.org `sim_annalen-der-physik_1871_143_6` (Heft 6) | Boltzmann, Ann. 143 pp. 211 to 230 | no licence field; print of 1871 | IMG, page images (public domain by age) |
+| V-7 | archive.org `sim_annalen-der-physik_1871_144_10` (Heft 10) | Clausius, Ann. 144 pp. 265 to 274 | as V-6 | IMG, page images |
+| V-8 | archive.org `sim_annalen-der-physik_1871_142_3` | Clausius, Ann. 142 p. 433 | as V-6 | OCR read; IMG not done |
+| V-9 | BSB `bsb10535935` | Wien. Ber. 53 (1866), Abt. 2, 778 canvases; p. 195 = canvas 209 | rights `NoC-NC` (a request, not a licence) | reading and IMG only; never a book image |
+| V-10 | archive.org `londonedinburg4351868lond` | Phil. Mag. (4) 35 (1868), OCR only | no licence field | OCR check of Maxwell's pages 129 and 185 |
+| V-11 | archive.org `populreschrifte00boltgoog` | Boltzmann, *Populäre Schriften* (1905), leaf = page + 10 | NOT_IN_COPYRIGHT (as in ch23) | OCR search for Heidelberg, Graz, Assistent |
+| V-12 | web: `static.uni-graz.at` Katalog LB 2006 (Höflechner), `gams.uni-graz.at/o:phs.p.boltzmann`, ÖBL `biographien.ac.at/oebl_1/100.pdf`, MacTutor | dated facts of Boltzmann's career | in copyright (Höflechner 2006); excerpts via a search tool | label WEB, type H, leads only |
+| V-13 | web: correspSearch list of Höflechner (ed.), *Ludwig Boltzmann. Leben und Briefe* (Graz 1994) | list of letters with dates and places, 8 entries read | edition in copyright, closed | WEB, a list of dates only |
+
+## Lives report: 2. Source 1: Maxwell's finite being
+
+### 2.1 *Theory of Heat*, 1872 (3rd ed.) and 1871 (1st ed.)
+
+- Item V-1 `theoryheat00maxwgoog` (a Greenwood reprint of 1970 of the 1872 edition: F11). Title page (leaf 7, IMG, viewed 2026-12-19; the author lines and "THIRD EDITION" and the imprint "LONDON: LONGMANS, GREEN, AND CO. 1872." read on the image; the "THEORY OF HEAT" line is above the part I cropped, so it is OCR): "THEORY OF HEAT. BY J. CLERK MAXWELL, M.A. LL.D. Edin., F.R.SS. L. & E. Honorary Fellow of Trinity College and Professor of Experimental Physics in the University of Cambridge, THIRD EDITION. LONDON: LONGMANS, GREEN, AND CO. 1872." Leaf 8 is a library-stamp page; leaf 9 is the preface (IMG).
+- Item V-2 `theoryheat02maxwgoog`: title page OCR "LONDON: LONGMANS, GREEN, AND CO. 1871". The first edition carries the passage on the same pages (p. 308 = leaf 325, IMG for the heading and the first sentence; the right margin is cut by the scanner; the rest read on OCR, text equal to 1872).
+- Leaf rules tested on page images: V-1 p. 306 = leaf 324, p. 308 = leaf 326, p. 309 = leaf 327 (page + 18); viewer index n325 and n326 for leaves 326 and 327 (`viewer_index.py`). V-2 p. 308 = leaf 325 (page + 17), viewer index n324.
+- Heading as printed on p. 308 (IMG): "LIMITATION OF THE SECOND LAW OF THERMODYNAMICS." Running heads: p. 308 "308 Molecular Theory."; p. 309 "Statistical Knowledge of Bodies. 309". Next section heading p. 310 (OCR): "NATURE AND ORIGIN OF MOLECULES".
+- Position: the section closes the chapter "Molecular Theory" (heads p. 306 and p. 308), after "MOLECULAR THEORY OF RADIATION" (p. 306). The section runs from p. 308 to p. 309 (the next heading is on p. 310).
+
+**Passage, p. 308 (IMG, copied):** "Before I conclude, I wish to direct attention to an aspect of the molecular theory which deserves consideration. One of the best established facts in thermodynamics is that it is impossible in a system enclosed in an envelope which permits neither change of volume nor passage of heat, and in which both the temperature and the pressure are everywhere the same, to produce any inequality of temperature or of pressure without the expenditure of work. This is the second law of thermodynamics, and it is undoubtedly true as long as we can deal with bodies only in mass, and have no power of perceiving or handling the separate molecules of which they are made up. But if we conceive a being whose faculties are so sharpened that he can follow every molecule in its course, such a being, whose attributes are still as essentially finite as our own, would be able to do what is at present impossible to us. For we have seen that the molecules in a vessel full of air at uniform temperature are moving with velocities by no means uniform, though the mean velocity of any great number of them, arbitrarily selected, is almost exactly uniform. Now let us suppose that such a vessel is divided into two portions, A and B, by a division in which there is a small hole, and that a being, who can see the individual molecules, opens and closes this hole, so as to allow only the swifter molecules to pass from A to B, and only the slower ones to pass from B to A. He will thus, without expenditure of work, raise the tem-"
+
+**p. 309 (IMG, copied):** "perature of B and lower that of A, in contradiction to the second law of thermodynamics. This is only one of the instances in which conclusions which we have drawn from our experience of bodies consisting of an immense number of molecules may be found not to be applicable to the more delicate observations and experiments which we may suppose made by one who can perceive and handle the individual molecules which we deal with only in large masses. In dealing with masses of matter, while we do not perceive the individual molecules, we are compelled to adopt what I have described as the statistical method of calculation, and to abandon the strict dynamical method, in which we follow every motion by the calculus. It would be interesting to enquire how far those ideas about the nature and methods of science which have been derived from examples of scientific investigation in which the dynamical method is followed are applicable to our actual knowledge of concrete things, which, as we have seen, is of an essentially statistical nature, because no one has yet discovered any practical method of tracing the path of a molecule, or of identifying it at different times. I do not think, however, that the perfect identity which we observe between different portions of the same kind of matter can be explained on the statistical principle of the stability of the averages of large numbers of quantities each of which may differ from the mean. For if of the molecules of some substance such as hydrogen, some were of slightly greater mass than others, we have the means of producing a separation between molecules of different masses, and in this way we should be able to produce two kinds of hydrogen, one of which would be somewhat denser than the other. As this cannot be done, we must admit that the equality which we assert to exist between the molecules of hydrogen applies to each individual molecule, and not merely to the average of groups of millions of molecules."
+
+Translation: none (English).
+
+**Word search "demon".** OCR of V-1 (1872), V-2 (1871) and V-3 (1904, Rayleigh): the only hits are "demon-stration" and "demon-strated" (line-end hyphen of "demonstration"). 0 true hits in 3 editions. "Whole chapter": the chapter was searched by OCR word search over the whole book, not read page by page; pp. 306 to 309 were read on the images; the earlier statistical passage (pp. 288 to 289, OCR) uses "if our faculties and instruments were so sharpened that we could detect and lay hold of each molecule" (OCR, not compared). The words used in the print for the actor are "a being" (p. 308 twice) and "one who can perceive and handle the individual molecules" (p. 309). OCR of V-1 for "Boltzmann": 0 hits.
+
+**The smallest case (script `demon_case.py`, PASS).** Two chambers A and B, two molecules each, mass 1, energy v²/2, temperature = mean energy.
+- Print of 1871/1872 (the swifter pass A to B, the slower pass B to A): A = {1, 5}, B = {2, 4} (v²), both with mean v² = 3. The being passes the swifter molecule of A (v² = 5) to B and the slower molecule of B (v² = 2) to A. After: A = {1, 2}, mean 3/2; B = {4, 5}, mean 9/2; numbers 2 and 2; total energy 3 + 3 = 6 before and 3/2 + 9/2 = 6 after (energy v²/2 summed over the chamber). B is warmer than A, "without expenditure of work", as p. 308 to 309 say.
+- Letter of 11 Dec 1867 (A hotter than B; a molecule of A with v² below the mean of B goes to B; a molecule of B with v² above the mean of A goes to A): A = {2, 6} mean 4, B = {1, 5} mean 3. Pass 2 (below 3) to B and 5 (above 4) to A. After: A = {6, 5}, mean 11/2; B = {1, 2}, mean 3/2. Hot 4 to 11/2, cold 3 to 3/2, numbers equal, total energy kept, as the letter says.
+- **Rule undefined in the letter.** The means in the rule are not said to be fixed at the start or recomputed after each pass. With means recomputed after the first pass the second pass finds no molecule in this smallest case (A = {6}, mean 6; no molecule of B above 6). The letter and the print do not say which reading holds.
+- **What the print does not calculate:** the number of molecules passed, the size of the temperature change for a given number of passes, the rate of passes against the rate of collisions, the work or energy needed to see a molecule and to move the slide (the letter says only "no work ... except open and close a hole ... by means of a slide without mass"), any entropy of the being. The print gives no number for the being. The letter gives "the number of molecules in A and B are the same as at first" and no more.
+
+### 2.2 Letter of Maxwell to Tait, 11 Dec 1867 (Wednesday)
+
+Source: Knott, *Life and Scientific Work of Peter Guthrie Tait* (Cambridge, 1911), V-4 `cu31924064123148`. Leaf rule tested on page images: p. 213 = leaf 236, p. 214 = leaf 237 (page + 23); p. 114 = leaf 135 (page + 21, tested on the image; viewer index n135 for leaf 135). Type: R (print of 1911 about a letter of 1867; the letter is D in content, the original letter was not seen; Knott gives no archive). Label IMG for pp. 213 to 214 (upper parts) and p. 114; OCR for p. 215.
+
+Knott p. 213 (IMG): "When Tait was preparing his *Thermodynamics* for the press he asked Maxwell for some hints. Maxwell's reply of date Dec. 11, 1867, was very characteristic and of great interest as being probably the first occasion on which he put in writing his conception of those fine intelligences—Maxwell's Demons as Kelvin nicknamed them—who operating on the individual molecules of a gas could render nugatory the second law of thermodynamics. He wrote:" Then the letter, which opens (p. 213, IMG): "I do not know in a controversial manner the history of thermodynamics ..." and goes on, "To pick a hole—say in the 2nd law of ΘΔcs., that if two".
+
+p. 214 (IMG, copied): "things are in contact the hotter cannot take heat from the colder without external agency. / "Now let A and B be two vessels divided by a diaphragm and let them contain elastic molecules in a state of agitation which strike each other and the sides. / "Let the number of particles be equal in A and B but let those in A have the greatest energy of motion. Then even if all the molecules in A have equal velocities, if oblique collisions occur between them their velocities will become unequal, and I have shown that there will be velocities of all magnitudes in A and the same in B, only the sum of the squares of the velocities is greater in A than in B. / "When a molecule is reflected from the fixed diaphragm CD no work is lost or gained. / "If the molecule instead of being reflected were allowed to go through a hole in CD no work would be lost or gained, only its energy would be transferred from the one vessel to the other. / "Now conceive a finite being who knows the paths and velocities of all the molecules by simple inspection but who can do no work except open and close a hole in the diaphragm by means of a slide without mass. / "Let him first observe the molecules in A and when he sees one coming the square of whose velocity is less than the mean sq. vel. of the molecules in B let him open the hole and let it go into B. Next let him watch for a molecule of B, the square of whose velocity is greater than the mean sq. vel. in A, and when it comes to the hole let him draw the slide and let it go into A, keeping the slide shut for all other molecules. / "Then the number of molecules in A and B are the same as at first, but the energy in A is increased and that in B diminished, that is, the hot system has got hotter and the cold colder and yet no work has been done, only the intelligence of a very observant and neat-fingered being has been employed. / "Or in short if heat is the motion of finite portions of matter and if we can apply tools to such portions of matter so as to deal with them separately, then we can take advantage of the different motion of different proportions to restore a uniformly hot system to unequal temperatures or to motions of large masses. / "Only we can't, not being clever enough.""
+
+Then (IMG): "To this is appended a pencilled annotation by Thomson: "Very good. Another way is to reverse the motion of every particle of the Universe and to preside over the unstable motion thus produced."" Date of the annotation: none printed.
+
+Then (IMG): "In an undated letter, which must have been written about this time, Maxwell constructed the following Catechism: "Concerning Demons. "1. Who gave them this name? Thomson. "2. What were they by nature? Very small BUT lively beings incapable of doing work but able to open and shut valves which move without friction or inertia." Rest on p. 215 (OCR only): "3. What was their chief end? To show that the 2nd Law of Thermodynamics has only a statistical certainty. 4. Is the production of an inequality of temperature their only occupation? No, for less intelligent demons can produce a difference in pressure ..." (OCR; the rest not read). Maxwell's letter of 23 Dec 1867 (Monday), acknowledging Tait's pamphlets, follows on p. 215 (OCR). Knott p. 213 also says: Tait's *Sketch of Thermodynamics* (OCR; first two chapters printed privately in 1867, the book in 1868; not compared).
+
+**Test of the usual story "Maxwell's demon, 1867".** The letter of 11 Dec 1867 (as printed in 1911) uses "finite being", never "demon". The word is first in Knott's sentence of 1911 and in the Catechism, which has no date. Translation: none.
+
+### 2.3 Thomson, Nature 9 (9 April 1874, Thursday), pp. 441 to 444 (chapter 28 owns the rest; date and the sentence only)
+
+Item V-5 `paper-doi-10_1038_009441c0` (Public Domain Mark 1.0; 4 images; leaf 0 = p. 441, leaf 1 = p. 442; viewer indexes in `viewer_index.py` output, section 10). Title as read: "Kinetic Theory of the Dissipation of Energy"; the head of p. 441 prints "April 9, 1874" (IMG). p. 442, left column (IMG on a wider crop, whole lines read on the image): "This process of diffusion could be perfectly prevented by an army of Maxwell's "intelligent demons"* stationed at the surface, or interface as we may call it with Prof. James Thomson, separating the hot from the cold part of the bar." Footnote (IMG, at the foot of the left column, copied): "* The definition of a "demon," according to the use of this word by Maxwell, is an intelligent being endowed with free will, and fine enough tactile and perceptive organisation to give him the faculty of observing and influencing individual molecules of matter." Also p. 442 (OCR): "the ideal "demon"". The image of p. 442 carries the line "© 1874 Nature Publi[shing Group]" below the text (a notice of the scan; the Public Domain Mark is in the metadata): flag for a plate. Type D (a print of 9 April 1874, by the namer). Interval 11 Dec 1867 to 9 Apr 1874: 2311 days (`dates.py`).
+
+**Result of source 1 (three prints, one date order):** 11 Dec 1867 letter ("finite being"); 1871 and 1872 print ("a being"); 9 Apr 1874 Thomson ("Maxwell's intelligent demons", "according to the use of this word by Maxwell"). The Catechism says the name was given by Thomson; Thomson says the word is Maxwell's use. The two statements are not reconciled by any document read.
+
+## Lives report: 3. Source 2: the priority exchange of Clausius and Boltzmann, 1871
+
+### 3.1 Heads of the four prints
+
+| print | head and place | date in the print | what it says of the other's date |
+|---|---|---|---|
+| A. Boltzmann, Wien. Ber. 53 (II), pp. 195 to 220 (V-9, canvas = page + 14; p. 195 = canvas 209, IMG) | running head "Boltzmann. Über die mechanische Bedeutung des zweiten Hauptsatzes etc. 195"; title "Über die mechanische Bedeutung des zweiten Hauptsatzes der Wärmetheorie. Von Ludwig Boltzmann."; no "Vorgelegt" line on p. 195 | contents page of the volume (canvas 9, IMG): "V. Sitzung vom 8. Februar 1866"; Boltzmann 195, v. Hauer 221, so pp. 195 to 220 | none (written before Clausius's paper of 1870) |
+| B. Clausius, Ann. 142, p. 433 (V-8, leaf 96; OCR; the task names pp. 433 to 461 for this paper; pp. 434 to 461 not read) | "VI. Ueber die Zurückführung des zweiten Hauptsatzes der mechanischen Wärmetheorie auf allgemeine mechanische Principien; von R. Clausius." Head note (OCR, garbled): "Aus d. Schriften d. Niederrhein. Gesells. f. Natur- u. Heilkunde vom Hrn. Verf. übersandt." | no date in the head as read; Boltzmann (print C) says reading on 7 Nov 1870 (Monday) | does not name Boltzmann (0 OCR hits); footnote 1 cites his virial paper "Ann. Bd. 141, S. 124" |
+| C. Boltzmann, Ann. 143 (Heft 6), p. 211 (V-6, leaf 50, IMG; leaf rule: p. 211 = 50, p. 212 = 51, p. 230 = 69, page - 161) | "V. Zur Priorität der Auffindung der Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und dem Principe der kleinsten Wirkung; von Ludwig Boltzmann." | signature p. 230 (IMG): "Graz, den 16. Mai 1871." (Tuesday) | see 3.2 |
+| D. Clausius, Ann. 144 (Heft 10), p. 265 (V-7, leaf 104, IMG; p. 270 = 109 and p. 271 = 110, IMG; p. 274 = leaf 115 by OCR only, not seen on an image; the offset moves from 161 to 159 between p. 271 and p. 274, so a leaf is inserted: test before use) | "VI. Bemerkungen zu der Prioritätsreclamation des Hrn. Boltzmann; von R. Clausius." | no date line in the head as read; issue month not found | see 3.3 |
+
+### 3.2 Print C, Boltzmann, first pages (IMG)
+
+p. 211: "Hr. Clausius hat in einer am 7. November 1870 in der niederrheinischen Gesellschaft für Natur und Heilkunde vorgetragenen, und in diesen Annalen Bd. 142 S. 433 abgedruckten Abhandlung nachgewiesen, dafs sich der zweite Hauptsatz der mechanischen Wärmetheorie aus den Principien der analytischen Mechanik beweisen läfst und dafs die bezüglichen Rechnungen identisch sind mit den Rechnungen, die man beim Beweise des Princips der kleinsten Wirkung auszuführen pflegt. Ich habe nun dieselbe Sache bereits in einer der Wiener Akademie der Wissenschaften am 8 Februar 1866 überreichten Abhandlung, die in den 53. Band ihrer Sitzungsberichte aufgenommen wurde und den Titel hat »über die mechanische Bedeutung des zweiten Hauptsatzes der Wärmetheorie«, behandelt;" Translation by the agent: "Mr. Clausius has shown, in a paper read on 7 November 1870 in the Lower Rhine Society for Natural and Medical Science and printed in these Annalen vol. 142 p. 433, that the second law of the mechanical theory of heat can be proved from the principles of analytical mechanics, and that the calculations are identical with those that are carried out in the proof of the principle of least action. Now I have treated the same thing already in a paper handed to the Vienna Academy of Sciences on 8 February 1866 ... "
+
+p. 212 (OCR; second part IMG): "und ich glaube behaupten zu können, dafs der vierte Abschnitt meiner mehr als vier Jahre früher publicirten Abhandlung den Resultaten nach gröfstentheils identisch mit der ebengenannten Abhandlung des Hrn. Clausius ist. Offenbar hatte daher derselbe sowohl meine als auch den betreffenden Theil einer späteren Abhandlung Loschmidt's ganz übersehen. Man braucht blofs in meinen Formeln die Bezeichnungen Hrn. Clausius einzuführen ... Um diese Behauptung zu beweisen, lasse ich hier den vierten Abschnitt meiner Abhandlung vom 6. Februar 1866 wörtlich folgen". Translation by the agent: "and I believe I can claim that the fourth section of my paper, published more than four years earlier, is for the most part identical in its results with the paper of Mr. Clausius just named. Evidently he had therefore overlooked both mine and the corresponding part of a later paper of Loschmidt's. One need only introduce Mr. Clausius's notations into my formulae ... To prove this claim I here reproduce the fourth section of my paper of 6 February 1866 word for word." (Flag F3: "8 Februar" on p. 211, "6. Februar" on p. 212.)
+
+p. 230 (IMG, the end): "Ich denke hiemit meine Priorität der Entdeckung der mechanischen Bedeutung des zweiten Hauptsatzes nachgewiesen zu haben und kann schliefslich nur meine Freude darüber aussprechen, wenn eine Autorität vom Rufe des Hrn. Clausius zur Verbreitung der Kenntnifs meiner Arbeiten über mechanische Wärmetheorie beiträgt. Graz, den 16. Mai 1871." Translation by the agent: "I think I have hereby shown my priority in the discovery of the mechanical meaning of the second law, and in closing I can only express my pleasure when an authority of the standing of Mr. Clausius contributes to the spread of knowledge of my works on the mechanical theory of heat."
+
+### 3.3 Print D, Clausius, first pages (IMG; viewer indexes in section 10)
+
+p. 265, opening, with footnotes: "Im sechsten Hefte dieser Ann. S. 211 macht Hr. Boltzmann geltend, dafs er in einer schon i. J. 1866 erschienenen Abhandlung 1) den zweiten Hauptsatz der mechanischen Wärmetheorie in ähnlicher Weise auf allgemeine mechanische Principien zurückgeführt habe, wie es in einer kürzlich von mir publicirten Abhandlung 2) geschehen ist. Er schliefst ganz richtig, dafs ich seine Abhandlung vollständig übersehen habe, was ich mir nur daraus erklären kann, dafs ich seit 1866 zweimal meinen Wohnsitz und Wirkungskreis gewechselt habe, wodurch natürlich meine Aufmerksamkeit und Thätigkeit in ganz ungewöhnlicher Weise in Anspruch genommen und mir ein regelmäfsiges Verfolgen der literarischen Erscheinungen zur Unmöglichkeit gemacht wurde. Ich bedauere dieses Uebersehen um so mehr, als ich mich jetzt nachträglich von dem grofsen Werthe der betreffenden Abhandlung überzeugt habe. / Es versteht sich nun von selbst, dafs ich Hrn. Boltzmann in allen Punkten, in welchen seine Abhandlung mit der meinigen übereinstimmt, unbedingt die Priorität zugestehe, und es handelt sich nur noch darum, den Grad der Uebereinstimmung zu constatiren." Footnote 1: "Ueber die mechanische Bedeutung des zweiten Hauptsatzes der Wärmetheorie, Wiener Sitzungsber. Bd. 53." (the OCR reads "Bd. 59": flag F4; the image says 53). Footnote 2: "Ueber die Zurückführung des zweiten Hauptsatzes der mechanischen Wärmetheorie auf allgemeine mechanische Principien. Sitzungsber. der Niederrhein. Gesellsch. für Natur- und Heilkunde 1870, und diese Ann. Bd. 142."
+
+Translation by the agent: "In the sixth Heft of these Annalen p. 211 Mr. Boltzmann asserts that in a paper already published in 1866 he had traced the second law of the mechanical theory of heat back to general mechanical principles in a similar way as is done in a paper I published recently. He concludes quite rightly that I had overlooked his paper completely, which I can explain to myself only by the fact that since 1866 I have changed my residence and sphere of work twice, whereby my attention and activity were taken up in a quite unusual way and a regular following of the literature became impossible. I regret this oversight the more as I have now convinced myself of the great value of the paper in question. / It goes without saying that I concede priority to Mr. Boltzmann without condition in all points in which his paper agrees with mine, and it remains only to determine the degree of agreement."
+
+Clausius then (pp. 265 to 266) grants the same expressions of disgregation and entropy "bis auf zwei Punkte" and says Boltzmann's general mechanical equation is "nur ein specieller Fall" of his own. pp. 266 to 273: the argument (variation method; the term μ(V̄ − V₁) missing in Boltzmann's equations). p. 274 (OCR, not compared): the two points of difference (time per period; definition of temperature), the "Prioritätsfrage", and a footnote that his own expressions needed a change; his virial theorem is put outside the question ("Dieser Satz ist, soviel ich weifs, vor mir von Niemand aus[gesprochen]", OCR).
+
+**A letter found, in print (IMG).** p. 270: "Hr. Boltzmann, dem ich meine Ansicht über die Unvollständigkeit seiner Gleichungen brieflich mitgetheilt habe, nimmt in seiner Antwort für ε eine erweiterte Bedeutung in Anspruch, welche gleichzeitig lebendige Kraft der Bewegung und Arbeit umfasse, ..." p. 271: "Hierüber schreibt er mir: »Das Glied μ( V̄ — V₁) fehlt meinen Gleichungen allerdings, da ich die Möglichkeit, dafs sich das Ergal ändere, nicht ausdrücklich erwähne. Doch sind alle meine Gleichungen so geschrieben, dafs sie auch für diesen Fall noch richtig bleiben. Das Verdienst, zuerst die Möglichkeit einer beliebigen Aenderung des Ergals ausgesprochen und hiedurch die zweite independente Variable im Differentialausdrucke δQ gewonnen zu haben, kann und werde ich Ihnen daher nicht abstreiten.«" Translation by the agent: "Mr. Boltzmann, to whom I communicated my view of the incompleteness of his equations by letter, claims in his answer a wider meaning for ε, which covers living force of motion and work at the same time, ... About this he writes to me: 'The term μ(V̄ − V₁) is indeed missing in my equations, since I do not mention explicitly the possibility that the ergal changes. But all my equations are written so that they stay correct for this case too. The merit of having first stated the possibility of an arbitrary change of the ergal, and of having thereby won the second independent variable in the differential expression δQ, I therefore cannot and will not dispute from you.'"
+
+**Letters: found or not found.** There was a letter of Clausius to Boltzmann (his view of the equations) and an answer of Boltzmann, both before print D and after print C (print D says "brieflich mitgetheilt" and "in seiner Antwort"). Both are attested by print D (type D for the print of 1871; the letters themselves are not seen; one fragment of Boltzmann's answer is quoted, p. 271). Dates of the letters: not given. Letter texts: **no letter found** in a source I could open. Searches: (1) OCR and image read of prints C and D; (2) web search for Clausius–Boltzmann letters 1871 and Höflechner (ed.), *Ludwig Boltzmann. Leben und Briefe*, Graz 1994 (in copyright, closed): the correspSearch list gives 8 entries from 19 Mar 1868 to 19 Nov 1872 (Lorenz, Hasner, Stefan twice, Toepler, Katharina Boltzmann, Helmholtz twice) and none with Clausius or Maxwell; the full list of 685 entries was not opened. Label: WEB for the list.
+
+**Class of the pair.** A printed priority exchange, one print each way within the same volume pair (Annalen vol. 143 Heft 6, vol. 144 Heft 10), plus a letter exchange between the two men attested by print D. Under the rule "not a tie unless a personal act is shown": a personal act is shown (two letters in 1871; type D through print D; letters not seen). The tone, from the prints: Clausius concedes priority on every point of agreement (p. 265); Boltzmann ends with "meine Freude" (p. 230) and writes in the letter "kann und werde ich Ihnen daher nicht abstreiten" (p. 271). The record read shows two points of disagreement about equations, no personal charge. Month and day of issue of Heft 6 (vol. 143) and Heft 10 (vol. 144): not found. Searches: OCR of the two Hefte and of vol. 142 Heft 3 for "Ausgegeben" and "Geschlossen am" (0 hits); the Wiley pages give "1871-01-01", a year placeholder. One lower bound from inside Heft 10 (OCR): another article of the same Heft carries a signature "Berlin im Juli 1871" and the text "Am 31. August 1871 Nachmittags 2 Uhr entlud sich über" (a thunderstorm article), so Heft 10 was printed after 31 Aug 1871 (Thursday per `dates.py`).
+
+## Lives report: 4. Source 3: prints that join Boltzmann and Maxwell, 1866 to 1873
+
+**(a) Boltzmann cites Maxwell.**
+- 1866 paper (Wien. Ber. 53 II, pp. 195 to 220): p. 195 read on the image: no "Maxwell". IIIF text search of the whole volume (V-9, 778 canvases): "Maxwell" 0 hits; "Clausius" hits on canvases 214, 221, 223, 224, 228, 233. The search runs on the BSB text layer, so a miss is a lead, not a proof; pp. 196 to 220 were not read page by page. Result: first citation of Maxwell in the 1866 paper **not found**.
+- First citation by name found: P1, Wien. Ber. 58 II p. 517 ff., date 8 Oct 1868 (Thursday; date from Maxwell 1879 p. 713, REC; the print has no date line; all taken from `ch24-early.md`): "Ähnliche weit allgemeinere Probleme wurden zwar bereits von Maxwell (phil. mag. march. 1868) aufgelöst; allein theils der Vollständigkeit halber, theils auch, weil Maxwell's Deduction wegen ihrer großen Kürze schwer verständlich ist und durch einen Druckfehler (in den Formeln (20) und (21) soll es statt dV², dV heißen) noch schwerer verständlich wird, soll dieses einfachste aller hiehe[r gehörigen Probleme] ..." (p. 517, IMG there). Translation by the agent: "Similar, far more general problems have indeed already been solved by Maxwell (Phil. Mag., March 1868); but partly for completeness, partly because Maxwell's deduction is hard to understand on account of its great brevity and is made harder by a misprint (in formulae (20) and (21) it should read dV, not dV²), this simplest of all the problems belonging here shall ..." Also pp. 524 and 526 (same source).
+- The paper of Maxwell named by "phil. mag. march. 1868": Phil. Mag. (4) 35, "XV. On the Dynamical Theory of Gases. By J. Clerk Maxwell", pp. 129 to 145 (No. 235, Feb. 1868), and "XXII ... [Concluded from p. 145]", pp. 185 to 217 (March number) (V-10, OCR only). Boltzmann therefore cites the **Phil. Mag. reprint** of Maxwell's second paper of 1866 (Phil. Trans. 157, read 31 May 1866, Thursday, ch22), not the Phil. Trans. print. A citation of Phil. Trans. 157 by name in a Boltzmann print before 1874: **not found.** Flag F7 (read "May 1" in the OCR footnote of Phil. Mag. against "May 31" in Phil. Trans.).
+- Later in the series (from `ch24-early.md` and `ch24-htheorem.md`, cited, not re-read): P2 1871 pp. 397 to 398 cites "phil. mag. march. 1868"; the 1872 paper p. 324 cites "Maxwell's Abhandl. Phil. mag. 4. ser. vol. 35"; pp. 277 to 279: "Der erste Beweis jedoch, den Maxwell für diese Formel gab, wird von ihm selbst als unrichtig bezeichnet..."; Maxwell is named on many pages of the 1872 paper; Clausius once (p. 368); Stefan on pp. 309 and 333.
+
+**(b) Maxwell names Boltzmann before 1874.**
+- Nature 8 p. 438 (the sentence is taken from `ch24-early.md`; my own OCR of `paper-doi-10_1038_008437a0` by me: 1 hit "Boltzmann"; also Clausius 3, Loschmidt 5, Stefan 2, Thomson 2; no Tait; no "demon"): "The proof of this dynamical theorem, in which I claim the priority, has recently been greatly developed and improved by Dr. Ludwig Boltzmann." Date of the discourse: Monday 22 Sep 1873 (ch23); date at the head of p. 437: 25 Sep 1873 (Thursday), as given in `ch24-early.md`. Type D. This is a print of Maxwell that names Boltzmann: a **citation, not a tie**. Scope: the search covered *Theory of Heat* 1872, Nature 8 pp. 437 to 441, the Life and Knott; Maxwell's *Treatise* and his other papers of 1866 to 1873 were not searched for "Boltzmann".
+- *Theory of Heat* 1872 (V-1, OCR): 0 hits "Boltzmann".
+- Maxwell to Tait, August 1873, Knott p. 114 (V-4, leaf 135, IMG; viewer index n135): "If we may judge from a letter written to him by Maxwell as early as August 1873, Tait had been seeking enlightenment years before he himself thought of tackling the problem. Maxwell's letter consists of a set of numbered paragraphs, 1, 3, 7, 5, evidently in answer to a set of corresponding questions put by Tait. Paragraph (5) runs thus: "By the study of Boltzmann I have been unable to understand him. He could not understand me on account of my shortness, and his length was and is an equal stumbling-block to me. Hence I am very much inclined to join the glorious company of supplanters and to put the whole business in about six lines."" Then (IMG): "Maxwell then gave the conclusion of his paper on the Final State of a System of Molecules in motion subject to forces of any kind (*Nature*, Vol. VIII, 1873: *Scientific Papers*, Vol. II, pp. 351-4) and continued: ..." and "A few months later (Dec. 1, 1873) Maxwell returned to the subject evidently in reply again to Tait." Type R (print of 1911 about a letter of 1873; letter D in content). My inference, not a statement of any document: "my shortness" matches P1 p. 517, where Boltzmann writes that Maxwell's deduction is hard to understand "wegen ihrer großen Kürze", so the letter can be read as an answer to a printed text, not to any contact. Note: the print says "his length was and is", the Boltzmann text "He could not understand me" is Maxwell's judgement on a printed text, not a record of contact between the two men.
+- The Life of Maxwell (Campbell and Garnett 1882, `lifeofjamesclerk00campuoft`, leaf = page + 40): Boltzmann on pp. 569 and 648 and the index "Boltzmann, 569" (OCR); the pages are later than 1873 (Maxwell's paper "On Boltzmann's Theorem ... read May 6, 1878", p. 569, OCR): **date only, after 1873**.
+
+**(c) A visit, letter or meeting of Boltzmann and Maxwell before 1874.** **None found.** Searches: OCR of Nature 8 pp. 437 to 441; OCR of *Theory of Heat* 1872 for "Boltzmann"; OCR of Campbell and Garnett, *Life of Maxwell* (Boltzmann: 6 text positions, all of the later period); OCR of Knott's Tait (pp. 111 to 115 read, 213 to 215); the list of the 1994 edition of Boltzmann's letters, first 8 entries (no Maxwell); one web search. Boltzmann's account of his visit in 1875 belongs to chapter 28: date only (1875). In the print of Boltzmann's speech on Stefan (V-11, pp. 92 to 102) Maxwell is named, but I did not read the passage for a visit (ch23 holds the speech by reference).
+
+**(d) Boltzmann and Stefan; Boltzmann and Tait.**
+- Boltzmann and Stefan: personal acts (assistant at the Physical Institute, Erdberg; the head of P1 of 1868 reads "Assistenten am k. k. physikalischen Institute", D, IMG in `ch24-early.md`; Boltzmann's speech of 8 Dec 1895 on Stefan, held in ch23 by reference). Boltzmann on Stefan and Loschmidt in his own later speech (V-11, near p. 101 to 104, OCR, REC): "Obwohl zuerst Student und dann jahrelang Assistent, hörte ich von ihnen nie ein anderes Wort, als es der Freund zum Freunde spricht" (translation by the agent: "Although first a student and then for years an assistant, I never heard from them any word other than that which a friend speaks to a friend"). The same speech (OCR): "So ist das damals in Erdberg untergebrachte physikalische Institut ein Beweis, daß in schlechten Räumen Bedeutendes geleistet werden kann" and "Erdberg blieb mir mein ganzes Leben hindurch das Symbol ernster, durchgeistigter experimenteller Tätigkeit". Letters of Boltzmann to Stefan: 25 Jun 1870 (Heidelberg) and 1 Feb 1872 (WEB, list only). Stefan named in the 1872 paper pp. 309 and 333 (`ch24-htheorem.md`). Type: tie by personal act (teacher and assistant), documents of the time: the head of 1868 (D) and the letters (WEB).
+- Boltzmann and Tait: no personal act before 1873 found. Tait on Boltzmann in print is later (Knott pp. 111 to 114, 1886 and after; chapter 28: date only). Boltzmann names Tait in the *Populäre Schriften* (V-11, 4 OCR hits; the one read is in the speech on Kirchhoff, near p. 65 by the running head, OCR: Boltzmann says that Tait in his book on recent advances in physics vents his annoyance that no Englishman made the spectral discovery; a mention of a book, REC, no contact).
+
+## Lives report: 5. Ties (chapter 24, before 1874)
+
+| pair | what is shown | type | class |
+|---|---|---|---|
+| Maxwell and Tait | letters of 11 Dec 1867 (Wednesday) and 23 Dec 1867 (Monday), Aug 1873 (day not given) and 1 Dec 1873 (Monday per `dates.py`), printed in Knott 1911 pp. 213 to 215 and 114 to 115; the two men were also at the same school (Edinburgh Academy) and competed for the same chair in 1860 (Knott pp. 5 to 7 and 15 to 16, OCR) | D in content, R as print of 1911; originals not seen | **tie by letters** (printed correspondence, one side seen) |
+| Boltzmann and Clausius | print C and print D (1871), plus two letters of 1871 attested by print D | D | **tie by letters**, plus a printed exchange |
+| Boltzmann and Stefan | assistant to teacher; Boltzmann's own speech | D (head 1868), R (speech 1895) | tie by a post and by letters (WEB) |
+| Boltzmann and Maxwell | Boltzmann cites Maxwell in 1868, 1871 and 1872; Maxwell names Boltzmann in print in Sep 1873 and in a letter to Tait in Aug 1873 | D, R | **citation only; not a tie.** No letter, visit or meeting found before 1874 |
+| Tait and Boltzmann | none before 1873 | | **no tie found** |
+| Thomson and Maxwell | Thomson's pencilled annotation on the letter of 11 Dec 1867 (Knott p. 214, IMG; undated); Thomson names the demon in print 9 Apr 1874 | R (Knott); D (Nature 1874) | Thomson's annotation is a personal act on Maxwell's letter (undated); the footnote of 1874 is a printed act. Tie shown, in two documents |
+
+## Lives report: 7. Timeline, 1 Jan 1866 to 31 Dec 1873
+
+| date | event | source |
+|---|---|---|
+| 8 Feb 1866 (Thu) | Boltzmann's paper handed in to the Vienna Academy (same day as Maxwell's Bakerian reading, ch22) | contents Wien. Ber. 53 II (IMG) |
+| 31 May 1866 (Thu) | Maxwell's second paper of 1866 read (Phil. Trans. 157) | ch22; flag F7 |
+| 19 Dec 1866 (Wed) | Boltzmann promoted Dr. phil. | Höflechner (WEB) |
+| 11 Dec 1867 (Wed) | Maxwell to Tait: "a finite being" | Knott p. 213 to 214 (IMG) |
+| 23 Dec 1867 (Mon) | Maxwell to Tait, thanks for pamphlets | Knott p. 215 (OCR) |
+| 8 Feb 1868 (Sat) | Boltzmann's habilitation colloquium | Höflechner (WEB) |
+| 7 Mar 1868 (Sat) | faculty admits Boltzmann as Privatdozent | Höflechner (WEB) |
+| 19 Mar 1868 (Thu) | ministry confirms the venia | Höflechner (WEB) |
+| Feb to Mar 1868 | Maxwell's "On the Dynamical Theory of Gases" in Phil. Mag. (4) 35 pp. 129 to 145 and 185 to 217 | OCR |
+| 8 Oct 1868 (Thu) | Boltzmann's P1 (date by REC) | `ch24-early.md` |
+| 17 Jun 1869 (Thu) | Boltzmann ordinary professor at Graz | Höflechner (WEB) |
+| 25 Jun 1870 (Sat) | Boltzmann writes from Heidelberg | correspSearch (WEB) |
+| 7 Nov 1870 (Mon) | Clausius reads his paper before the Lower Rhine Society for Natural and Medical Science (place of the Society not named in the quote; Clausius lived at Bonn from 1869) | Boltzmann 1871 p. 211 (IMG) |
+| 13 Apr 1871 (Thu) | Boltzmann's P3 presented | `ch24-early.md` |
+| 16 May 1871 (Tue) | Boltzmann signs the priority note | Ann. 143 p. 230 (IMG) |
+| 1871 (Heft 6, then Heft 10) | Annalen 143 p. 211 (Boltzmann), then 144 p. 265 (Clausius) | IMG; issue dates not found |
+| 1871 | *Theory of Heat*, first edition, with the passage "a being" on pp. 308 to 309 | `theoryheat02maxwgoog` |
+| 1 Nov 1871 (Wed) | Boltzmann writes from Berlin | correspSearch (WEB) |
+| 26 Jan 1872 (Fri) | Boltzmann speaks in Berlin | Höflechner (WEB) |
+| 10 Oct 1872 (Thu) | Boltzmann's 1872 paper presented ("H-theorem") | `ch24-htheorem.md` |
+| 19 Oct 1872 (Sat) | Maxwell to Lewis Campbell (names Loschmidt and Stefan, not Boltzmann) | ch23 |
+| 1872 | *Theory of Heat*, 3rd edition, same passage | `theoryheat00maxwgoog` |
+| Aug 1873 | Maxwell to Tait: "By the study of Boltzmann I have been unable to understand him" | Knott p. 114 (IMG) |
+| 30 Aug 1873 (Sat) | Boltzmann appointed in Vienna | Höflechner (WEB) |
+| 22 Sep 1873 (Mon) | Maxwell's discourse at Bradford | ch23 |
+| 25 Sep 1873 (Thu) | head date of Nature 8 p. 437; p. 438 names Boltzmann | `ch24-early.md`, OCR |
+| 1 Dec 1873 (Mon) | Maxwell to Tait | Knott p. 114 (IMG) |
+| (9 Apr 1874, Thu) | outside the range: Thomson prints "Maxwell's intelligent demons" | Nature 9 p. 442 (IMG) |
+
+The letter of Maxwell to Campbell of 19 Oct 1872 names Loschmidt and Stefan: "the theory of gases is being experimented on by Profs. Loschmidt and Stefan of Vienna" (ch23, p. 384 of the Life, IMG in ch23). It does not name Boltzmann.
+
+## Lives report: 10. Viewer indexes (hard rule 9; script `viewer_index.py`, PASS)
+
+| item | printed page | leaf | viewer index |
+|---|---|---|---|
+| `theoryheat00maxwgoog` | 308, 309 | 326, 327 | n325, n326 |
+| `theoryheat02maxwgoog` | 308 | 325 | n324 |
+| `cu31924064123148` | 114, 213, 214 | 135, 236, 237 | n135, n236, n237 |
+| `paper-doi-10_1038_009441c0` | 441, 442 | 0, 1 | n0, n1 |
+| `sim_annalen-der-physik_1871_143_6` | 211, 212, 230 | 50, 51, 69 | n50, n51, n69 |
+| `sim_annalen-der-physik_1871_144_10` | 265, 270, 271 | 104, 109, 110 | n104, n109, n110 |
+
+BSB pages are canvases (`bsb10535935` canvas 209 = p. 195, canvas 9 = contents); the BSB viewer index is not an archive.org viewer index.
+
+## Lives report: 11. Verdict table of the usual stories
+
+Stories 4 and 5 of `BRIEF-common.md` ("Priority and usual stories") are the first two rows. Stories 1 to 3 belong to the sister tasks (`ch24-early.md`, `ch24-htheorem.md`) and were not tested here. The other rows are mine.
+
+| story | verdict | evidence |
+|---|---|---|
+| Story 4: "Maxwell's demon appears in 1871" | **not supported as worded:** the being is printed in 1871 and 1872 (pp. 308 to 309), the word "demon" is not; the letter of 11 Dec 1867 (Knott's print, label IMG, not a SEC page) also says "finite being" | L24-L1; 0 true OCR hits in 3 editions |
+| "Maxwell used the word 'demon' in 1867" | not shown by a document of 1867: the printed letter says "finite being" | L24-L3; Knott's sentence of 1911 and the undated Catechism carry the word |
+| "Thomson coined 'demon'" | supported by the Catechism (undated) and by Thomson's own print of 9 Apr 1874; Thomson's footnote says "the use of this word by Maxwell" | L24-L4; F5 |
+| "The being was meant to refute the second law" | the print says the result is "in contradiction to the second law" for this case, and the Catechism gives the aim "To show that the 2nd Law of Thermodynamics has only a statistical certainty" (undated, OCR p. 215) | L24-L2 |
+| Story 5: "Boltzmann and Clausius quarrelled over priority in 1871" | two prints and two letters; in print D Clausius concedes the priority on the first page; Boltzmann writes "meine Freude" and "kann und werde ich Ihnen daher nicht abstreiten" | L24-L5 to L24-L7 |
+| "Boltzmann and Maxwell met or wrote to each other in the 1860s or by 1873" | not found: citations of 1868, 1871, 1872 and a citation by Maxwell in Sep 1873 only | L24-L8, L24-L9 |
+| "Boltzmann went to Vienna in 1873 as professor of physics" | professor of mathematics, appointed 30 Aug 1873 (WEB, Höflechner) | section 6.1 V24-B14 |
+| "Boltzmann was Privatdozent from 1867" | application Dec 1867; admitted 7 Mar 1868; venia confirmed 19 Mar 1868 (WEB) | F8 |
+| "Maxwell ignored Boltzmann until 1873" | citation in print Sep 1873 and a letter of Aug 1873; before that, no print of Maxwell that names Boltzmann was found (*Theory of Heat* 1872: 0 hits) | L24-L8 |
+
+## Lives report: 12. Quote bank (for the writing stage)
+
+1. "Now conceive a finite being who knows the paths and velocities of all the molecules by simple inspection but who can do no work except open and close a hole in the diaphragm by means of a slide without mass." (Knott p. 214, IMG)
+2. "Only we can't, not being clever enough." (Knott p. 214, IMG)
+3. "if we conceive a being whose faculties are so sharpened that he can follow every molecule in its course, such a being, whose attributes are still as essentially finite as our own, would be able to do what is at present impossible to us" (*Theory of Heat* p. 308, IMG)
+4. "This process of diffusion could be perfectly prevented by an army of Maxwell's "intelligent demons"* stationed at the surface" (Thomson, Nature 9 p. 442)
+5. "Es versteht sich nun von selbst, dafs ich Hrn. Boltzmann in allen Punkten, in welchen seine Abhandlung mit der meinigen übereinstimmt, unbedingt die Priorität zugestehe" (Clausius, Ann. 144 p. 265)
+6. "kann schliefslich nur meine Freude darüber aussprechen, wenn eine Autorität vom Rufe des Hrn. Clausius zur Verbreitung der Kenntnifs meiner Arbeiten über mechanische Wärmetheorie beiträgt." (Boltzmann, Ann. 143 p. 230)
+7. "By the study of Boltzmann I have been unable to understand him. He could not understand me on account of my shortness, and his length was and is an equal stumbling-block to me." (Maxwell to Tait, Aug 1873, Knott p. 114)
+8. "Hence I am very much inclined to join the glorious company of supplanters and to put the whole business in about six lines." (same)
+9. "Very small BUT lively beings incapable of doing work but able to open and shut valves which move without friction or inertia." (Catechism, Knott p. 214, IMG, undated)
+10. "Erdberg blieb mir mein ganzes Leben hindurch das Symbol ernster, durchgeistigter experimenteller Tätigkeit." (Boltzmann, speech, V-11, OCR)
+
+## Lives report: 13. Episode proposals (lives report; one to three)
+
+1. **A being at a hole, 11 Dec 1867 (Wednesday).** Scene: Maxwell writes to Tait, who asks for hints for his book on thermodynamics; the letter sets out two vessels and one being, and ends "Only we can't, not being clever enough." Thomson writes "Very good" on it. Join: the smallest case with exact fractions (`demon_case.py`); the print of 1871 says "a being"; the name "demon" arrives with Thomson on 9 Apr 1874, 2311 days later. Stakes: what the rule of the being leaves undefined (fixed or recomputed means).
+2. **Who saw it first, May 1871.** Scene: Boltzmann in Graz signs on Tuesday 16 May 1871 a note that claims the paper he handed in on 8 Feb 1866; Clausius in Bonn answers on the first page that he conceded all points of agreement. Join: the letters in between (one fragment quoted, p. 271); the two points of difference stay.
+3. **"His length ... my shortness", Aug 1873.** Scene: Maxwell in a letter to Tait on Boltzmann, then a print on 25 Sep 1873 that names "Dr. Ludwig Boltzmann". Join: the citation chain 1868, 1871, 1872; no meeting before 1874.
+
+## Lives report: 14. Not found, and the searches made
+
+- The Clausius–Boltzmann letters of 1871: only one fragment in print D. Date of the letters: not given. Searches: image reading of C and D; web search (correspSearch list of the 1994 edition, first 8 entries; no Clausius). The edition is in copyright and closed.
+- A Boltzmann–Maxwell letter, visit or meeting before 1874: none. Searches: OCR of Nature 8, *Theory of Heat* 1872, the Life of Maxwell, Knott's Tait; the correspSearch entries; one web search.
+- A citation of Phil. Trans. 157 by Boltzmann before 1874: none found; 1866 paper read for p. 195 only; IIIF text search 0 hits for "Maxwell" in canvases 209 to 234 (the text layer covers the paper: "Clausius" has 6 hits in the same range); Boltzmann's prints of 1867 not searched.
+- A document of 1867 with the word "demon": none. The date of the Catechism: none.
+- The original letters of 1867 and 1873 (Knott quotes them; no archive named).
+- Issue dates (month, day) of Annalen vol. 143 Heft 6 and vol. 144 Heft 10 and of vol. 142: OCR search for "Ausgegeben" and "Geschlossen am" 0 hits; lower bound for Heft 10 only (after 31 Aug 1871).
+- The whole chapter of *Theory of Heat* read page by page (only OCR word search and pp. 306 to 309 on the image; the title page of 1872 was seen on the image, leaf 7).
+- Tait's election day in 1860; Tait's act toward Boltzmann before 1873.
+- Images of the Academy and the Physical Institute at Erdberg (two Commons searches, 0 files).
+- Boltzmann's pp. 196 to 220 of 1866, and print C pp. 213 to 229, print D pp. 266 to 269 and p. 272 to 274 on the image (OCR or not read).
+
+## Lives report: 15. Sites and tools
+
+- archive.org: opened (OCR text, `djvu.xml`, page images by leaf); `curl -sL` needed (without `-L` the files are empty).
+- BSB IIIF image and search service (`api.digitale-sammlungen.de`): opened; rights `NoC-NC`.
+- Wikimedia Commons API: opened for licence fields (categories and 3 searches).
+- Exa web search: 2 searches worked (Boltzmann biography; Clausius–Boltzmann letters). The pages of `static.uni-graz.at`, `gams.uni-graz.at`, `biographien.ac.at`, Wiley and correspSearch were seen as search-result excerpts only.
+- Failed: none refused. The MCP servers `kb` and `bookmark-agent` were not connected in this session; I did not use them. My first `ia_locate.py` matched whole words and found nothing; fixed to match substrings.
+- Scripts in `code/ch24/step6-checks/lives/`: `dates.py` (PASS), `demon_case.py` (PASS), `viewer_index.py` (PASS), `merge_report.py`; helpers `ia_search.py`, `probe_bsb.py`, `bsb_search.py`, `ia_locate.py` (each PASS).
+

@@ -5149,3 +5149,87 @@ All candidates, with the tests (a) licence field or usage statement, (b) not `js
 **Not reached (optional item 4, places):** the Vienna Academy building, the Physical Institute at Erdberg, the Cavendish Laboratory in the 1870s: not searched (reason: scope of the pass; the portraits and documents above cover the required items 1 to 3).
 **The Almanach plate of Stefan (1893, volume 43):** the volume was not found on archive.org (two searches of the title and the date range); the Commons copy stands in for it.
 
+
+---
+
+# Chapter 24 persons (from `EVIDENCE.md` REPORT 28.3, copied by script, word for word)
+
+## Marks of the S6c agent (chapter 24)
+
+- The rows of earlier chapters are not rewritten. This chapter adds the dated events of Boltzmann to 31 Dec. 1873 (6.1) and a reuse list for persons who have a sheet (6.2). No new sheet is made for Maxwell, Clausius or Tait.
+- Dates of Boltzmann's career rest on web leads (WEB: Austrian biographical lexicon, Höflechner 2006, correspSearch) and on the heads of his prints (IMG). Each row carries its label. A row that carries only WEB is a lead, not a fact of the book.
+- Images: see section 8 of the lives report (below). The S6c agent compared nothing in section 8; W1b decides, public domain only.
+
+## 6. Lives to 31 Dec. 1873 (lives report section 6)
+
+Columns: id | date (weekday) | event, place, post | source and page | type | label | note. Web items (WEB) are leads: the pages are search-result excerpts; the underlying Höflechner edition is in copyright and closed. Where I could not tie a fact to a document of the time, the type is H or R and the note says so.
+
+### 6.1 Boltzmann (1844 to 1873; nothing after 1873)
+
+| id | date | event | source | type | label | note |
+|---|---|---|---|---|---|---|
+| V24-B1 | 20 Feb 1844 (Tue) | born in Vienna | ÖBL `oebl_1/100.pdf`: "Wien, 20. 2. 1844" | H | WEB | task text agrees; no document of the time read |
+| V24-B2 | 8 Feb 1866 (Thu) | paper presented to the Academy: Wien. Ber. 53 II pp. 195 to 220 | contents page of the volume, canvas 9 (IMG); print C p. 211 | D | IMG | F3: p. 212 prints "6. Februar" |
+| V24-B3 | 19 Dec 1866 (Wed) | promoted Doctor of Philosophy, Vienna | Höflechner, Katalog LB 2006 | H | WEB | ÖBL: "1866 Dr.phil."; the Graz history page prints "Dezember 1966" (a typing error for 1866) |
+| V24-B4 | Dec 1867 to Oct 1868 (documents) | assistant of Stefan at the Physical Institute (Erdberg) | head of P1: "Von Dr. Ludwig Boltzmann, Assistenten am k. k. physikalischen Institute." (8 Oct 1868 print, `ch24-early.md`, IMG there); Boltzmann's speech (V-11 near pp. 101 to 104, OCR): "zuerst Student und dann jahrelang Assistent" | D (head 1868); R (speech) | IMG/OCR | The start year of the assistant post: Höflechner (WEB) says he was Stefan's assistant when he applied for the venia in Dec 1867; the start date is not found |
+| V24-B5 | Dec 1867 to 19 Mar 1868 | application for the venia (Dec 1867); colloquium Sat 8 Feb 1868; trial lecture Thu 27 Feb 1868; faculty admits him Sat 7 Mar 1868; ministry confirms Thu 19 Mar 1868 | Höflechner, Katalog LB 2006 | H | WEB | F8: ÖBL "1867 Priv. Doz."; gams page "März 1968 [sic, 1868] bis Juli 1869" as Privatdozent. The task's "Privatdozent 1867" is not supported by the dated steps read; the application is of 1867 |
+| V24-B6 | 8 Oct 1868 (Thu) | P1 printed, head "Assistenten" (see B4) | `ch24-early.md` | D | IMG | date is R (Maxwell 1879) |
+| V24-B7 | 17 Jun 1869 (Thu) | named ordinary professor of mathematical physics, Graz, "unter der gleichzeitigen Verpflichtung zur regelmäßigen Abhaltung von Vorträgen über die Elemente der höheren Mathematik" | Höflechner, Katalog LB 2006 | H | WEB | ÖBL: "1869 o. Prof. der mathematischen Physik in Graz"; the gams page says "Nachfolger von Ernst Mach", the Katalog says Boltzmann filled the extraordinariat for theoretical physics made in the Toepler affair, and that the older extraordinary professorship of physics (since 1864) had been held by Lang (1864 to 1865) and Mach (1866 to 1867) |
+| V24-B8 | 25 Jun 1870 (Sat) | Boltzmann in Heidelberg (letter to Stefan) | correspSearch list of Höflechner 1994, Brief Nr. 3 | H | WEB | F8: Heidelberg in summer 1870 or "March 1870" by the pages read; to Kirchhoff, Bunsen, Koenigsberger |
+| V24-B9 | 13 Apr 1871 (Thu) | P3 presented, "Von Ludwig Boltzmann in Graz" | `ch24-early.md`, head p. 679 | D | IMG | weekday by `dates.py` |
+| V24-B10 | 16 May 1871 (Tue) | signs the priority note at Graz | Ann. 143 p. 230 | D | IMG | |
+| V24-B11 | 1 Nov 1871 (Wed) | Boltzmann in Berlin (letter to Toepler); winter 1871 to 1872 at Helmholtz's laboratory | correspSearch Nr. 4; Höflechner Katalog | H | WEB | the task says "Berlin visit 1871": supported as autumn 1871 |
+| V24-B12 | 26 Jan 1872 (Fri) | talk in the Berlin Physikalische Gesellschaft on thermal equilibrium among gas molecules | Höflechner, Katalog LB 2006 | H | WEB | Katalog: he felt that nobody but Helmholtz understood him |
+| V24-B13 | 10 Oct 1872 (Thu) | 1872 paper presented, "Von Ludwig Boltzmann in Graz" | `ch24-htheorem.md` (p. 275 IMG) | D | IMG | |
+| V24-B14 | 30 Aug 1873 (Sat) | appointed professor of mathematics, Vienna | Höflechner, Katalog LB 2006 | H | WEB | ÖBL: "1873 Prof. der Mathematik in Wien"; the task says "return to Vienna 1873" and the post is mathematics, not physics |
+
+### 6.2 Reuse from earlier chapters (by reference; no new reading)
+
+| person | dates and posts to 1873 | where it is held |
+|---|---|---|
+| Maxwell | born 13 Jun 1831 (Mon); Aberdeen chair 1856; Bakerian read 8 Feb 1866 (Thu); Phil. Trans. 157 read 31 May 1866 (Thu); Glenlair from 1865; letter of 19 Oct 1872 (Sat) to Lewis Campbell; Bradford discourse Mon 22 Sep 1873; the title page of the 1871 first edition names him "Professor of Experimental Physics in the University of Cambridge" (OCR; the 1872 title page the same, OCR) | `LIVES.md` section A1 and ch22/ch23 |
+| Clausius | born 2 Jan 1822; Zürich 1855; Würzburg 1867; Bonn 1869 (Riecke p. 30, IMG); in print D (p. 265, IMG) he says he changed residence and post twice since 1866 | `LIVES.md` (Clausius sheet), ch18/ch20 |
+| Stefan | born 24 Mar 1835 (Tue); died 7 Jan 1893 (Sat) | ch23 |
+| Tait | born 28 Apr 1831 (Thu), Dalkeith (Knott pp. 2 to 3, OCR by running heads); Chair of Natural Philosophy, Edinburgh, 1860 (the chair became vacant on the retirement of J. D. Forbes; the other candidates included Maxwell, Routh, Fuller; Knott pp. 15 to 16, OCR by running heads; day and month of the election not printed in the passage read); held 41 years (Knott p. 39 to 41, OCR); died Thursday 4 Jul 1901 (Knott: "Thursday, July 4, 1901", OCR; `dates.py` confirms the weekday) | Knott 1911 (V-4) |
+
+**Tait's act joining him to Maxwell and to Boltzmann before 1873.** To Maxwell: the letters of 11 Dec 1867 and 23 Dec 1867 (Knott pp. 213 to 215) in answer to Tait's request for hints for his *Thermodynamics*; the letters of Aug 1873 and 1 Dec 1873 (Knott pp. 114 to 115). Maxwell and Tait were at the Edinburgh Academy and in Edinburgh University at the same time (Knott pp. 5 to 7, OCR). To Boltzmann: **none found.**
+
+## 8. Public-domain image candidates (lives report section 8)
+
+Tests applied to each candidate: (1) the licence text of the item or file is read and copied; (2) not a `jstor-*` item; (3) not Gallica or BnF; (4) not a US-only public-domain claim; (5) no CC BY, BY-SA, BY-NC or CC0 label (CC0 = text only). A Commons "Public domain" label is read from the Commons API (`LicenseShortName`, `Copyrighted`, credit, date; run 2026-12-19, client "book-research-client/1.0"). For test 4 I read the templates and categories of I1, I2, I4 and I7 by the API: I1 (Bude): category `PD-old-100-expired`, `CC-PD-Mark`; I4 (Weierstrass album): `PD-old-100-expired`, `CC-PD-Mark`; I7 (Reid): templates `PD-Art`, `PD-old-X-expired`, `PD-old-auto-expired`, `PD-US-expired-text`, category `PD-old-100-expired`: all three rest on the age of the maker, not on a US-only rule. I2 (`Boltzmann age24.jpg`): templates `PD-old`, `Unknown`, category `PD Old` and `Template Unknown (author)`: author unknown, so the age of the maker is not shown: **test 4 not passed for I2 and I3 (same type of label, I3 not queried)**. The page text of the licence boxes was not read; repeat at stage W1b.
+
+### 8.1 Candidates that pass the first test
+
+| id | file or item | what | maker, date | licence text read | rule that makes it usable | note |
+|---|---|---|---|---|---|---|
+| I1 | Commons `File:Ludwig Boltzmann by Leopold Bude (Kunstbibliothek Berlin).jpg` (946 x 1500) | carte de visite photograph of Boltzmann | Leopold Bude; "1870–1885"; credit Staatliche Museen zu Berlin, Digitale Sammlungen 1817303 (`id.smb.museum/object/1817303`) | LicenseShortName "Public domain"; Copyrighted False | photograph of the 19th century, maker's death not read | best candidate: size fits a plate; the date range is wide (Boltzmann is under 41 in 1885); not tied to 1866 to 1873 |
+| I2 | Commons `File:Boltzmann age24.jpg` (211 x 268 px) | portrait of Boltzmann at 24 (1869 per Commons) | unknown author; "1869"; credit Universität Graz | "Public domain"; Copyrighted False | author unknown (`PD-old`, `Unknown`): rule not shown, test 4 open | too small for a plate (211 x 268 px); the date of 1869 is by Commons only |
+| I3 | Commons `File:Boltzmann age31.jpg` (645 x 875) | portrait at 31 (1875 per Commons) | unknown author; "1875"; credit Universität Wien | "Public domain" | as I2 | later than 1873: for chapter 28, date only |
+| I4 | Commons `File:Das Fotoalbum für Weierstraß 040 (Ludwig Boltzmann).jpg` (809 x 1214) | photograph in a Weierstrass album | "between 1870 and 1885"; scan from Bölling (1994), "self-scanned" | "Public domain" | 19th-century photograph; the scan comes from a modern book | flag: the Commons page credits a book of 1994; do not use without reading the file page |
+| I5 | Commons `File:Ludwig Boltzmann 1898.jpg` | lithograph | Rudolf Fenzl (1867 to 1908), 1898 | "Public domain" | maker d. 1908 | later than 1873: chapter 31 to 35 |
+| I6 | Knott 1911 frontispiece of Tait, "tait-1870-knott1911-photograph.jpg" | photograph of Tait, c. 1870 | held in ch23 `img/MANIFEST.md` (item `lifescientificwo00knotuoft`, leaf 10) | as read in ch23 | reuse by reference (ch23) | no new work; F12: the leaf numbers of `cu31924064123148` differ |
+| I7 | Commons `File:George Reid ... Peter Guthrie Tait (1831–1901) ... PG 600 ... National Galleries of Scotland.jpg` | oil portrait of Tait, 1883 | Sir George Reid (1841 to 1913), 1883 | "Public domain" | painter d. 1913 | candidate for Tait; 1883 is later than 1873 |
+| I8 | Maxwell: ch22 plate `maxwell-frontispiece-life-1882.jpg` (engraving by G. J. Stodart after a photograph by Fergus of Greenock) | portrait | print of 1882 | ch22 manifest | by reference | no new work |
+| I9 | Clausius: ch20 `clausius-portrait-eth-c1886.jpg` | carte de visite | ch20 manifest | by reference | no new work |
+| I10 | Stefan: ch23 `stefan-1893-commons.jpg` | portrait | ch23 manifest: Commons "Public domain" | by reference | no new work |
+
+### 8.2 Page images of the prints
+
+| item | licence text read | use |
+|---|---|---|
+| `paper-doi-10_1038_009441c0` Nature 9 pp. 441 to 444 | "Public Domain Mark 1.0" (archive.org metadata); the page image of p. 442 carries "© 1874 Nature Publi[shing Group]" | usable as plates after a crop that removes the notice; flag |
+| `sim_annalen-der-physik_1871_143_6`, `_144_10`, `_142_3` | no licence field; print of 1871; the pages are photographed double spreads with dark edges | usable by age (public domain by age), after a crop; flag "no licence field" |
+| `theoryheat00maxwgoog` (1872 text; archive.org metadata: Greenwood Press reprint of 1970, F11), `theoryheat02maxwgoog` (1871) | metadata "possible-copyright-status NOT_IN_COPYRIGHT"; Google scan; no licence field | the 1871 scan is the safer plate (no reprint); the 1872 reprint of 1970 only after the rights question of F11 is settled |
+| `bub_gb_Z23vxaOhW0sC` (Theory of Heat, 1872) | "Public Domain Mark" per the first look; metadata not re-read | candidate for a clean page of p. 308; not opened by me beyond the metadata |
+| `cu31924064123148` Knott 1911 | no licence field; Knott d. 1922 | pp. 213 to 214 usable (UK author died 1922; publication 1911) |
+| BSB `bsb10535935` (Wien. Ber. 53 II) | rights `NoC-NC` | **reading only**; no book image; the 1866 paper is not a plate from this source |
+| `populreschrifte00boltgoog` | NOT_IN_COPYRIGHT (ch23 reading) | text and plates (ch23 already holds two) |
+
+### 8.3 Excluded
+
+`File:Ludwig Boltzmann (Wiener Univerzitat).jpg` (CC BY-SA 3.0); `File:Ludwig Boltzmann at U Vienna.JPG` (CC BY-SA 3.0); `File:Ludwig Boltzmann colorized.jpg` (CC BY-SA 4.0); `File:Boltzmann (427167382).jpg` (CC BY-SA 2.0); `File:Information Shannon Boltzmann Darwin.jpg` (CC BY 3.0); `File:Portrait of Ludwig Boltzmann.jpg` (American Institute of Physics; the licence label is empty in the API: not usable until read); both Wellcome mezzotint and etching files of Tait (CC BY 4.0). Rule: a CC label excludes.
+
+### 8.4 Not reached
+
+Academy building and Physical Institute Erdberg: two Commons searches (a search for "Erdberg Physikalisches Institut Wien Stefan" and one for "Akademie der Wissenschaften Wien Universitätsgebäude Alte Aula") returned 0 files. No pre-1900 print found. Title-page image of the 1872 *Theory of Heat* (the OCR title page only): not viewed. Portrait of Clausius, Maxwell, Tait by Commons for a plate: held in earlier chapters by reference.
+
