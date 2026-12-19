@@ -434,7 +434,8 @@ print(f"forms checked: {len(FORMS)}")
 _imgdir = ROOT / "ch23" / "img"
 NOT_USED = {}
 _imgs = sorted(p.name for p in _imgdir.iterdir() if p.suffix.lower() in (".jpg", ".jpeg", ".png") and p.name not in NOT_USED) if _imgdir.is_dir() else []
-_figs = re.findall(r'<img src="img/([^"]+)"', nocom)
+# a page printed sideways is shown turned: fig/NAME-turned.jpg stands for img/NAME.jpg (made by w4_figures.py)
+_figs = [f.replace("-turned.jpg", ".jpg") for f in re.findall(r'<img src="(?:img|fig)/([^"]+)"', nocom)]
 for _nu in NOT_USED:
     if _nu in _figs:
         fails.append(f"figures: {_nu} is marked not used ({NOT_USED[_nu]}) and stands in the text")
