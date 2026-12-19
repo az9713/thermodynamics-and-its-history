@@ -38030,3 +38030,325 @@ Letopis = R. B. Dobrotin, N. G. Karpilo, L. S. Kerova and D. N. Trifonov, *Ле�
 | Others | No pre-1887 act with Newlands or de Chancourtois located. Odling via V14 only. The medals do not demonstrate joint work. The 1860 list alone is a place | No ties inferred from references, priority or attendance |
 
 **Correction to the task’s reference.** The [2020 paper, pp. 8–15](https://acshist.scs.illinois.edu/bulletin_open_access/v45-1/v45-1%20pp8-15.pdf#page=5) is Charles S. Weinert’s. His p. 12 supports 26 February for the letter from St Petersburg. Sztejnberg’s 2022 paper supplies text for the letter in the opposite direction. The Letopis bibliography, pp. 18–19 OCR, also identifies T. V. Volkova, Uspekhi khimii 13 (1944), 317–337, letters **to** Mendeleev including Lecoq, Winkler and Nilson. Article not retrieved. A collection of incoming letters cannot establish a specific outgoing density correction.
+
+# Chapter 26, "The continuity of gas and liquid"
+
+Cite the rows below with prefix `26:`. See `EVIDENCE.md` Part 30 for the full witnesses and their limitations.
+
+## The virial, van der Waals's thesis, and Maxwell's review
+
+### L-E26-1
+- claim: Clausius presented the mechanical theorem on 13 June 1870 and communicated the paper himself.
+- class: act and date.
+- source: Clausius, Annalen 141 (1870), p. 124, leaf 141, IMG, first print.
+- type: D.
+- quote fragment: “am 13. Juni 1870 und mitgetheilt vom Hrn. Verf.”
+- translation: “on 13 June 1870 and communicated by the author” (agent).
+
+### L-E26-2
+- claim: Clausius stated the mean kinetic energy equality after defining the virial as a time mean.
+- class: paper content.
+- source: Clausius, Annalen 141 (1870), p. 125, leaf 142, IMG.
+- type: D.
+- quote: “Die mittlere lebendige Kraft des Systems ist gleich seinem Virial.”
+- translation: “The mean kinetic energy of the system equals its virial” (agent).
+
+### L-E26-3
+- claim: The internal and uniform-pressure external virials are combined on p. 128.
+- class: paper content.
+- source: Clausius, Annalen 141 (1870), pp. 126–128, leaves 143–145, IMG.
+- type: D.
+- note: The positive sign of φ for attraction is on p. 126; the external term and combined equation are on p. 128, not p. 126.
+
+### L-E26-4
+- claim: For a full period the boundary term vanishes; for bounded irregular motion it is negligible on a sufficiently long window.
+- class: paper content.
+- source: Clausius, Annalen 141 (1870), pp. 129–130, leaves 146–147, IMG.
+- type: D.
+- note: Exact long-time reading conditions given above.
+
+### L-E26-5
+- claim: The 1873 thesis title schedules Van der Waals's defence on 14 June, at Leiden.
+- class: date and act.
+- source: Van der Waals, *Over de continuiteit*, first printing, 1873, unnumbered title, Leiden PDF 7, IMG.
+- type: D.
+- note: Scheduled, not itself proof of completed defence.
+
+### L-E26-6
+- claim: Van der Waals thanked his promoter Rijke and said his teaching awakened his love of physics.
+- class: tie.
+- source: Van der Waals, *Over de continuiteit*, Voorrede p. VI, Leiden PDF 10, IMG.
+- type: D.
+- quote: “RIJKE, Hooggeachte Promotor! wiens onderwijs liefde voor de Physica in mij wist te wekken”
+- translation: “Rijke, esteemed promoter, whose teaching succeeded in awakening my love of physics” (agent).
+- note: Historical statements about writer's own earlier training.
+
+### L-E26-7
+- claim: The thesis writes the equation with 1+αt and states the dilute range of its four-volume correction.
+- class: paper content.
+- source: Van der Waals, *Over de continuiteit*, pp. 52, 55–56, Leiden PDF pp. 64, 67–68, IMG.
+- type: D.
+
+### L-E26-8
+- claim: Van der Waals directly acknowledges the use of the pictorial continuation by James Thomson via Maxwell.
+- class: use of work.
+- source: Van der Waals, *Over de continuiteit*, p. 81 and foldout, Leiden PDF 93, 149, IMG.
+- type: D.
+- note: Text credits *Theory of Heat*, p. 125, and British Association 1871, p. 30.
+
+### L-E26-9
+- claim: Van der Waals applies the cubic's triple-root condition and compares its CO₂ critical values with Andrews's results.
+- class: paper content and use of work.
+- source: Van der Waals, *Over de continuiteit*, pp. 84 and 86, Leiden PDF 96 and 98, IMG.
+- type: D.
+- note: 61 atm computed vs ca. 70 inferred, with suspected but insufficient air correction.
+
+### L-E26-10
+- claim: The thesis identifies the three-root secant as the location problem for saturation and leaves its placement open.
+- class: paper content.
+- source: Van der Waals, *Over de continuiteit*, pp. 121–122, Leiden PDF 133–134, IMG.
+- type: D.
+- quote fragment: “waar die lijn door de isotherme zal moeten getrokken worden”
+- translation: “where that line should be drawn through the isotherm” (agent).
+
+### L-E26-11
+- claim: Van der Waals adapts Clausius's 1870 theorem to relate mean kinetic energy to molecular attraction.
+- class: use of work.
+- source: Van der Waals, *Over de continuiteit*, p. 3, Leiden PDF 15, IMG.
+- type: D.
+- note: Footnote “Pogg. Ann. CXLI pag. 124.” The thesis's gloss on Clausius's aim is Van der Waals's characterization. Clausius's 1870 head and argument should speak for themselves.
+
+### L-E26-12
+- claim: Maxwell reviewed Van der Waals's thesis in Nature's 15 October 1874 issue.
+- class: date and act.
+- source: Maxwell, Nature 10, pp. 477 and 480, original issue, IMG PDF 1 and 4.
+- type: D.
+
+### L-E26-13
+- claim: Maxwell says the thesis prompted him to study the virial more closely while exploring continuity.
+- class: use of work.
+- source: Maxwell, Nature 10, p. 480, IMG PDF 4.
+- type: D.
+- quote fragment: “the suggestions which led me to examine the theory of virial more carefully”
+- note: Do not promote to an event between the men.
+
+### L-E26-14
+- claim: Maxwell objects to treating the measured wall pressure and vessel volume in Clausius's theorem as quantities to correct.
+- class: judgement in print.
+- source: Maxwell, Nature 10, pp. 479–480, IMG PDF 3–4.
+- type: D.
+- note: Explicitly distinguishes his repulsion-only virial calculation from adopting the thesis's effective volume. Reports empirical success separately.
+
+### L-E26-15
+- claim: Maxwell's review gives 30°.92 C. as the transition threshold for carbonic acid and speculates that hydrogen will never be liquefied.
+- class: paper content.
+- source: Maxwell, Nature 10, p. 479, IMG PDF 3.
+- type: D.
+- note: Distinguish Maxwell's digits and dated forecast from Andrews's own print and any later outcomes.
+
+## Andrews, James Thomson, and the equal-area rule
+
+### L-C26-1
+- claim: Andrews's Bakerian paper was received 14 June and read 17 June 1869.
+- class: act and date.
+- source: Andrews, Phil. Trans. 159, p. 575, Notre Dame PDF 1, IMG original print.
+- type: D.
+- quote: “Received June 14,—Read June 17, 1869.”
+
+### L-C26-2
+- claim: In 1869 Andrews reprinted part of a private experimental account previously conveyed to Miller.
+- class: tie and chronology.
+- source: Andrews, Phil. Trans. 159, pp. 575–576, Notre Dame PDF 1–2, IMG original print.
+- type: D for printed acknowledgement, R for account of earlier work.
+- quote fragment: “a private letter addressed by me to Dr. Miller”
+- note: Separate independent letter/date not reached; citation is Miller's 1863 third edition p. 328, reported by Andrews.
+
+### L-C26-3
+- claim: The first pressure apparatus was constructed for Andrews by J. Cumine of Belfast, who supplied him technical suggestions.
+- class: tie.
+- source: Andrews, Phil. Trans. 159, p. 578 note, Notre Dame PDF 4, IMG original print.
+- type: D.
+- quote fragment: “The first apparatus was constructed for me by Mr. J. Cumine, of Belfast”
+
+### L-C26-4
+- claim: Andrews gave 30.92°C from three trials and distinguished visual separation below from smooth volume reduction just above.
+- class: measured finding.
+- source: Andrews, Phil. Trans. 159, pp. 583–585, Notre Dame PDF 9–11, IMG original print.
+- type: D.
+
+### L-C26-5
+- claim: With a warm compression followed by cooling, Andrews's account describes access to liquid without crossing a visible gas–liquid boundary.
+- class: paper content.
+- source: Andrews, Phil. Trans. 159, pp. 586–589, Notre Dame PDF 12–15, IMG original print.
+- type: D.
+
+### L-C26-6
+- claim: Andrews credits James Thomson with the pressure dependence of the freezing point and William Thomson with the experimental verification.
+- class: use of work and judgement in print.
+- source: Andrews, Phil. Trans. 159, p. 589, Notre Dame PDF 15, IMG original print.
+- type: D.
+- note: Reuse Chapter 16. Andrews treats extension to a continuous liquid–solid transition as unresolved.
+
+### L-C26-7
+- claim: In Nature's contemporary account James Thomson proposed reflex continuations at the Edinburgh meeting on 3 August 1871.
+- class: act, content and date.
+- source: Nature 4, 10 August 1871, p. 291, Wrocław issue scan PDF 11, IMG.
+- type: D.
+- quote fragment: “curved reflex junctions of the curves shown by Dr. Andrews”
+
+### L-C26-8
+- claim: In the Royal Society paper, James Thomson drew dotted extensions of two Andrews isotherms and separated the tentative unstable portion from the observed curves.
+- class: paper content and use of work.
+- source: James Thomson, *Collected Papers*, 1912 reprint pp. 281–282, leaves 393–394, IMG. Original source DOI 10.1098/rspl.1871.0002, REC.
+- type: D for original document reprinted, H for 1912 historical footnote (not original).
+- note: Plot axes reverse Maxwell's 1875. The equal-area note is in 1912 brackets only.
+
+### L-C26-9
+- claim: The 1912 edition pictures dated labels of James Thomson's two wooden phase-surface models and says Andrews showed a model at the Royal Institution.
+- class: act and research objects.
+- source: James Thomson, *Collected Papers* pp. 276–277, leaves 388–389, IMG.
+- type: H editorial statement, with quoted artefact labels reproduced.
+- note: 1862 marked construction range and 1869 exact date are transcribed by the editors. Andrews's own account to be checked separately.
+
+### L-C26-10
+- claim: Maxwell's Nature paper prints his 18 February Chemical Society lecture in installments of 4 and 11 March 1875.
+- class: act and dates.
+- source: Maxwell, Nature 11, pp. 357 and 374, footnotes, first-print PDFs 1 of each, IMG.
+- type: D.
+
+### L-C26-11
+- claim: Maxwell explicitly calls the homogeneous intermediate curve from C to E unrealizable and uses it on a hypothetical cycle to derive equal areas.
+- class: paper content.
+- source: Maxwell, Nature 11, p. 359, first print PDF 3, IMG.
+- type: D.
+- quote fragments: “states which are essentially unstable, and which cannot therefore be realised”; “cuts off equal areas from the curve above and below”.
+
+### L-C26-12
+- claim: Maxwell credits Andrews's experimental critical point and discusses van der Waals's thesis.
+- class: use of work and judgement in print.
+- source: Maxwell, Nature 11, p. 359, first print PDF 3, IMG.
+- type: D.
+- note: His curved sketch has its own labels, and the original paper gives no formula or numerical saturation calculation.
+
+## Heated liquids, gas normalization, and Boyle's law
+
+### L-C26-30
+- claim: Mendeleev measured liquid expansion well past ordinary boiling in closed calibrated glass in his Heidelberg work printed in 1861.
+- class: experimental method and date.
+- source: original German pp. 1–7 and closing p. 11, Google IA leaves 12–18 and 22, IMG.
+- type: D.
+- number: 300 mm length, 4 mm bore and 2 mm wall (about), p. 2. Water result 130.8°C and corrected volume 1.9793 cm³, p. 6.
+
+### L-C26-31
+- claim: In his 1861 German paper Mendeleev defined an “absolute boiling temperature” at which a cohesion quantity and latent heat vanished.
+- class: definition and numerical estimates.
+- source: original German pp. 10–11, IA leaves 21–22, IMG.
+- type: D.
+- quote fragment: “absolute Siedetemperatur der Flüssigkeit” (absolute boiling temperature of the liquid).
+- note: Ethyl ether near 190° on Wolff's observations. Cagniard de Latour, Wolff and Drion are named predecessors. Distinguish measured liquid volumes from theoretical extrapolations and attributed estimates. Earlier Russian work known through the 1870 quotation and later first-person accounts.
+
+### L-C26-32
+- claim: Mendeleev tested consistency against Kopp by extrapolating Kopp's formula and comparing against his measured volume ratios.
+- class: experiment and interpretation.
+- source: original German pp. 8–10, IA leaves 19–21, IMG.
+- type: D.
+- note: His water row at 156.8° prints −.0002 for the difference 1.1016−1.1014. The ratios need only be approximate to his rounded figures. Separate his measurement errors from extrapolation uncertainty.
+
+### L-C26-33
+- claim: Mendeleev answered Andrews in print by distinguishing earlier work beginning with liquid from Andrews's experimental approach beginning with gas and by challenging Andrews's reading of continuity.
+- class: published exchange.
+- source: original German pp. 618–626, especially 619, 622–624, IA leaves 137–145, IMG.
+- type: D for exchange, R for his account of the 1860 work.
+- note: Andrews's .92 is rounded here. The approximately 74 atm is Mendeleev's report of the work and should never be cited as a precision measurement of critical pressure on Andrews p. 583. No personal encounter documented by either paper.
+
+### L-C26-34
+- claim: Mendeleev anticipated a role for stronger cooling in gases such as O₂, N₂ and H₂ whose liquefaction by the experimental conditions then discussed had proved elusive.
+- class: prospective judgment.
+- source: original German pp. 623–625, IA leaves 142–144, IMG.
+- type: D.
+- note: Possible counterpoint to Maxwell's 1874 comment on hydrogen, Nature p. 479. Use 1908 helium only with its own documented later setting and distinguish hydrogen as an earlier liquefaction.
+
+### L-C26-35
+- claim: The Russian Chemical and Physical Societies heard Mendeleev on a general gas formula in September 1874.
+- class: dates and records.
+- source: Russian joint journal vol. 6, no. 7, section I, chemical p. 208 and physical p. 121 (original images NO); later record locator and rendering cited above.
+- type: D via later transcripts, no source-image quote.
+- date: 12 and 17 Sept OS, 24 and 29 Sept NS.
+
+### L-C26-36
+- claim: Mendeleev's *On the Elasticity of Gases* §20 distinguishes the normalized gas constant from gas-specific and amount-dependent coefficients and conditions the invariance on the ideal gas laws.
+- class: formula, definition and date.
+- source: 1875 book, part 1 chapter II §20, original fragments IMG through Gallica-derived digest pp. 22 (PDF 21), corroborated by Golooshkin 1951 pp. 618–619. Gallica first-copy leaves not accessed.
+- type: D.
+- equation: K₀ Aᵢ P V = M(C₀+T).
+- note: Histories and bibliographies may give dates for talks, the 1875 book or the 1877 international account. Separate the witnesses.
+
+### L-C26-37
+- claim: Horstmann wrote the equivalent law relative to a molecular weight in the special case of a gaseous dissociation product in 1873.
+- class: parallel formulation.
+- source: 1873 Annalen 170 pp. 192 and 198–199, original bound image, IMG.
+- type: D.
+- equation: up=RT, u molecular volume and R given in relation to it, T absolute.
+
+### L-C26-38
+- claim: Mendeleev described his years of experiments with Kirpitcheff and Bogusski, including differing reported deviations from Boyle's law, in his 1877 international report.
+- class: collaboration, instrument precision, dated recollection.
+- source: *Nature* 15, pp. 455–457 and pp. 498–500, original IMG, with co-workers and conditions on pp. 498–500.
+- type: D for the author reporting, R for his retrospective account of experiments.
+- note: Research tie grounded in co-worker names and first-person trial account. No grounds for inferring personal contact with Andrews from Mendeleev's citations.
+
+### L-C26-39
+- claim: The second installment of the 1877 Nature letter prints a single gas-normalized numerical coefficient and explicitly treats the relation as approximate.
+- class: formula and physical scope.
+- source: *Nature* 15, p. 499 right column, Wrocław PDF p. 15, first print IMG.
+- type: D.
+- equation and quote fragment: “apv = 845 (273 + t) m,” and “only a first approximation”.
+- note: The word “atomic” is printed below the display, with “molecular weight” immediately above. Show the normalized units and explain the historical kg-force pressure convention when necessary.
+
+## Lives, ties, chronology, and documentary images
+
+### L-C26-50
+- claim: Andrews and Maxwell exchanged information and questions about CO₂ and nitrogen, with Maxwell referring back to Belfast in his letter of November 1874.
+- class: personal tie, reported conversation, letter.
+- source: Tait and Crum Brown, 1889 *Scientific Papers of the Late Thomas Andrews*, Memoir pp. liv–lv, direct images [leaf 63](https://archive.org/details/cu31924012212019/page/n63/mode/1up) and [leaf 64](https://archive.org/details/cu31924012212019/page/n64/mode/1up), IMG.
+- type: D by later print excerpt for words, H for editorial date and inferred specific meeting.
+- quote: “What you told us at Belfast about the properties of a mixture of carbonic acid and nitrogen has been often in my thoughts”.
+- note: News of the meeting opening in [*Nature* 10 p. 308, 20 Aug. 1874](https://archive.org/details/paper-doi-10_1038_010308a0), original IMG, says opening was yesterday. The [closing account, 3 Sept.](https://doi.org/10.1038/010361a0) says Wednesday 26th (publisher excerpt). [Campbell and Garnett's *Life*](https://jimonlight.com/wp-content/uploads/2010/06/maxbio.pdf#page=194) links Maxwell to the 1874 BA Belfast meeting. The memoir labels the letter only by month and year in the editorial paragraph. Maxwell's Belfast words plausibly refer to the 19–26 Aug. meeting, with no exact day or contemporary session transcript reached. The papers on mixed gases were not all presented formally at Belfast. This is separate from the later 1876 letter excerpt and the paper read as the 1876 Bakerian Lecture.
+
+### L-C26-51
+- claim: Andrews's letter to James Thomson on 5 February 1874 gives evidence of early active reading of the Dutch thesis in Belfast and describes the passage of Andrews's apparatus to other sites.
+- class: letter, tie, reading, experimental replication.
+- source: J. Larmor and J. T. Bottomley, eds., *Collected Papers in Physics and Engineering by James Thomson* (Cambridge, 1912), biographical sketch p. lxxi, IA [direct n76](https://archive.org/download/collectedpapersi00thomrich/page/n76/mode/1up), Commons PDF 77, IMG.
+- type: D, later printed letter.
+- quote fragment: “Bessy and I are hard at work on Diderik van der Waals!”
+- note: The text opens by acknowledging a prior letter from the 28th and the *Glasgow Herald* notice of Thomson's Greenock Watt Lecture. Andrews is glad the experiments worked and Bottomley showed liquefaction to the Natural Philosophy class. Cumine had two Edinburgh orders and was expected to execute the order from “your brother” (James's brother William). Andrews's health and Cumine's family bereavement appear in the letter but do not supply a date for a second visit. This is a documentary tie between Andrews and Thomson and evidence they circulated ideas and apparatus. Reference to van der Waals documents engagement with his work without evidence of a personal meeting. Bessy's relationship to Andrews is not labelled in the letter; keep her as “Bessy” unless independently established.
+
+### L-C26-52
+- claim: In April 1874 Andrews wrote to James Thomson on acetic acid results and a test, and immediately afterward described his reading of the Dutch paper and being occupied with his results.
+- class: personal correspondence and exchange of apparatus.
+- source: *Collected Papers in Physics and Engineering by James Thomson* biographical sketch, 1912 pp. lxxii–lxxiii, IA direct n77–78, Commons [PDF 78–79](https://upload.wikimedia.org/wikipedia/commons/f/f4/Collected_papers_in_physics_and_engineering_%28IA_collectedpapersi00thomrich%29.pdf#page=78), IMG.
+- type: D, later printed letters.
+- quote fragment: 16 April, “I am deep in the Dutch paper”.
+- note: 15 April compares what Regnault got with what Andrews and Thomson got and requests the apparatus before mid-June or early July. 16 April gives a second date before Maxwell's 15 Oct. review. The appendix has at least two material models, and the 1912 editors also mention a model at a London exhibition in 1876 (p. lxxiv IMG). Keep Thomson's model, Andrews's exhibited model, and Maxwell's fancy surface separate pending full provenance.
+
+### L-C26-53
+- claim: Kamerlingh Onnes explicitly credits van der Waals's theory for the first planned determination of helium isotherms and reports identifying liquid helium in the evening of 10 July 1908.
+- class: use of work, experimental act and date.
+- source: Onnes, “The liquefaction of helium,” Physical Laboratory at Leiden Comm. No. 108, *Proceedings* XI pp. 168, 179 and 181, [file](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=192), original English proceedings images PDF 192, 203, 205.
+- type: D; contemporary translation.
+- quote fragment: “As a first step on the road towards the liquefaction of helium the theory of van der Waals indicated the determination of its isotherms”.
+- note: Header dated June 1908 at the top of p. 168 is the end of the previous article (Smits), never Onnes's date. P. 179 says the team began preparing hydrogen on the 10th at 5:45 a.m., p. 181 identifies helium by reflection at 7:30 p.m. on that run and names Kuenen. It explicitly compares appearance with carbonic acid in a Cagniard de la Tour tube. The inference about corresponding states uses the lived apparatus story from the report rather than conflating the original formula with the 1880 reduction. The relationship between the physicists is independently attested by a labelled photograph with competing dates, and by Onnes's near-contemporaneous Nature obituary of 1923. Kox quotes a 1919 personal letter but the manuscript/day were not reached.
+
+### L-C26-54
+- claim: Van der Waals's title specified a public defense at three in the afternoon on 14 June 1873 and its preface gives direct evidence of his student tie to Rijke.
+- class: event, relationship and contemporaneous motive.
+- source: Leiden first print [PDF 7 and 10](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=7), IMG. [Leiden doctoral record](https://www.lorentz.leidenuniv.nl/history/explosion/HAL_tree.html) confirms act and adviser.
+- type: D (thesis) and REC.
+- note: Chapter can pair with van der Waals's later first-person recollection about Clausius (Nobel Lecture Dec. 12 1910, PDF p. 1, R, IMG). It is not proof of a meeting or a substitute for the contemporary account.
+
+### L-C26-55
+- claim: Maxwell refereed Andrews's further work on the gaseous state of matter for the Royal Society in 1876.
+- class: documented reviewing act.
+- source: [Royal Society RR/7/434](https://makingscience.royalsociety.org/items/rr_7_434/referees-report-by-james-clerk-maxwell-on-a-paper-on-the-gaseous-state-of-matter-by-thomas-andrews), REC digital catalogue, corroborated by QUB MS2 catalogue. Manuscript not compared.
+- type: D via official catalogue, no direct quotation.
+- note: This is a separate archival act from the letter excerpt about hearing about a mixture. There is also a separate 1876 memoir letter excerpt, with no verified link between those two acts.

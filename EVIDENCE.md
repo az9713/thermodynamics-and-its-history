@@ -81105,3 +81105,701 @@ Timeline from 1 Jan. 1862 to 31 Dec. 1886: each dated fact of the prints and the
 
 The form of ch23 `TASK-lives.md`. Scripts: `dates.py` (the weekday of each date used, both calendars; PASS) and `timeline.py` (the timeline sorted by NS date; PASS).
 
+
+# PART 30. Step 6 reports for chapter 26
+
+The four complete source reports and their six briefs follow, copied from `.ignore/step6/ch26/`. Chapter ledger references begin with `26:L-`.
+
+## REPORT 30.1 The virial, van der Waals's thesis, and Maxwell's review (file `ch26-equation.md`)
+
+STATUS: COMPLETE
+
+# Chapter 26. The virial and the equation of state
+
+## Summary
+
+Clausius's first printing gives exact bounded-motion virial derivation, separates the pair and external terms, and identifies how the boundary term vanishes over a period or in the long-time approximation. The seven pages are all checked on first-print images. The external term is on p. 128. On p. 126 the work differential appears to have Xdy for Ydy.
+
+The first Dutch printing gives the separate corrections with their modelling assumptions. It makes the four-physical-volume correction explicit and warns against extrapolating it below eight physical volumes. The actual equation printed on p. 56 is (p+a/v²)(v−b)=R(1+αt). Image-checked critical-point argument in pp. 84–86 derives triple root, estimates CO₂ 32.5° and 61 atm, compares Andrews values and identifies missing air correction. P. 81 names James Thomson and uses Maxwell's 1871 presentation of his curve. Pp. 121–122 state that the model requires a secant and leaves its placement open. P. 77 separates mixture rows from the homogeneous volume fit and has a one-digit disagreement with p. 81.
+
+Maxwell's original 1874 review praises empirical agreement, objects to substituting effective pressure and volume into the mechanical identity itself, and supplies a different repulsion-only formula. All four pages checked on images. Direct expansions of its printed expression and the no-attraction van der Waals form differ in the linear coefficient (16 vs 4 under the density-ratio-as-volume-fraction reading).
+
+## Inventory extension
+
+| ID | Source | Class | Content | Evidence |
+|---|---|---|---|---|
+| D:Clausius:R9 | Clausius pp. 124–125, 128–130 | Exact theorem under time-limit condition | K̄ equals Clausius's virial | IMG |
+| D:Clausius:R10 | Clausius pp. 126–128 | Exact specialization | Unordered central pair virial; actual pressure contribution | IMG |
+| vdw-model | Thesis pp. 9–10, 14–15, 51–56 | Model | Boundary attraction, inverse square in v, collision correction and temperature assumption | IMG key equations |
+| vdw-test | Thesis pp. 74–79 | Reanalysis of measurements | Regnault constants converted to Andrews scale; temperature/volume table | IMG |
+| vdw-critical | Thesis pp. 79–86 | Derivation within a model | Instability and cubic triple root with numerical limits | IMG key pp., some OCR |
+| vdw-gap | Thesis pp. 121–122 | Unresolved | Cannot locate the horizontal coexistence line | IMG |
+| D:Maxwell:R18 | Nature pp. 478–480 | Review and derivation claim | Actual pressure and volume in mechanical virial theorem, repulsive alternative | IMG |
+
+## Access confirmed
+
+- Clausius first printing in Annalen 141, IA sim_annalen-der-physik_1870_141_9. Leaf = printed page + 17 across the seven pages confirmed.
+- Van der Waals Leiden PDF fetched successfully, 154 pages. The PDF text locator puts the unnumbered title at PDF p. 7 (one-based), preface at pp. 9–10, contents at pp. 11–12, and printed p. 1 at PDF p. 13. The ETH copy's holding page gives Public Domain Mark; shell DNS failed to reach the ETH manifest. Both copies are identified separately.
+- Maxwell Nature review original-issue article PDF fetched successfully from IA paper-doi-10_1038_010477a0. Item metadata gives Public Domain Mark. Nature's record gives 15 October 1874, pp. 477–480.
+
+## Proposed joins and limitations
+
+Clausius's dated theorem provides the mechanical tool; the 1873 title gives the next dated scene. Van der Waals's own recorded acknowledgements link the result to prior Clausius, Maxwell, James Thomson, and Andrews. End the thesis episode with the undetermined secant, preserved in pp. 121–122. The October 1874 review makes a printable bridge to Maxwell and Andrews at Belfast, then the 1875 result. For the chapters prior to this one, van der Waals's closing paragraph cites William Thomson's 1871 aspiration to count molecules; keep Chapter 23's numbers distinct from the finite volume fitted here.
+
+Code ch26/step6-checks/equation/equation.py printed PASS with product rule, pair sign, double derivative and cubic, numeric comparisons, Maxwell expansions and three weekdays checked. Python values use printed displayed inputs; figures differ by round-off or unstated intermediates as listed. No independent row-by-row pressure reconstruction of thesis p. 77 because the adjusted air comparator values or exact interpolation rule are missing there. Supplementary chapters IV,V,IX–XI and most other numeric tables were surveyed by contents/OCR only. Full comparison with Maxwell's 1890 reprint not reached because the supplied IA short ID gave no metadata; the first print was complete. The ETH copy rights record opened via web, and its manifest gave local shell DNS failure; Leiden PDF was the image-comparison copy. Each gap and access label is recorded with the relevant source below.
+
+## Source records
+
+The following sections reproduce parts-equation/01-clausius.md, 02-thesis.md and 03-maxwell.md.
+
+
+## Clausius 1870 (D:Clausius:R9–R10)
+
+R. Clausius, “Ueber einen auf die Wärme anwendbaren mechanischen Satz”, *Annalen der Physik und Chemie*, Poggendorff 141 (1870), art. IX, pp. 124–130. IMG each page in [first printing](https://archive.org/details/sim_annalen-der-physik_1870_141_9), leaf = printed p. + 17, downloaded via /page/leafN_w1200.jpg. The archive item's licence field was absent. On p. 124 Clausius is both the presenter and communicator. Paper date in the printed head 13 June 1870 (Monday) at the Niederrheinische Gesellschaft für Natur- und Heilkunde. Issue publication year 1870, exact issue day unverified.
+
+| Page / leaf | Evidence (IMG) |
+|---|---|
+| 124/141 | Reprises the effective force of heat of his 1862 paper as proportional to absolute temperature, citing Pogg. Ann. 116 p. 73 and Abhandlungen I p. 242. Defines “stationäre Bewegung” by positions within a bounded space and velocities within bounds. Planets and elastic oscillations illustrate periodic motion; thermal motion introduces the irregular case (continues p. 125). |
+| 125/142 | Coordinates x,y,z, time t, forces X,Y,Z, masses m and speeds v. “lebendige Kraft” is explicitly Σmv²/2. Names the time mean of −(1/2)Σ(Xx+Yy+Zz) after Latin *vis*. The theorem states that the mean kinetic energy is equal to the virial. Overbars cover each mean. |
+| 126/143 | For two masses at separation r, φ(r) is positive for attraction. One-axis sum Xx+X′x′=−φ(r)(x′−x)²/r. Summation of axes and unordered pairs gives −(1/2)Σ_i F_i·r_i=(1/2)Σ_{i<j}r_ijφ(r_ij). Means then yield the pair virial. Introduces Φ(r)=∫φ(r)dr. FLAG: the work differential prints “Xdy” where the earlier component definitions and dimensional pairing require Ydy: image confirms −Σ(Xdx+Xdy+Zdz)=dΣΦ(r). |
+| 127/144 | Calls the quantity whose differential is minus the work *Ergal*, from ἔργον. Side-by-side statements: kinetic energy + Ergal constant (conservative case), mean kinetic energy = virial. Then separates internal and external contributions. |
+| 128/145 | To approximate the summed internal virial by an instantaneous many-pair value, supposes essentially similar circumstances and simultaneous occurrence of all phases. This sampling statement is extra to the exact theorem. Uniform pressure p normal to the surface of volume v gives external virial (3/2)pv, stated without derivation. h labels kinetic energy of internal thermal motions, h=(1/2)Σrφ(r)+(3/2)pv. Newton equations close the page. |
+| 129/146 | Product rule for d²(x²)/dt², multiply by m/4, insert X=m ẍ. Integrate from 0 to t and divide by t. Bounded terminal derivative over t is the term to control. Time means are taken over a period or time much longer than the runs of same-direction motion and treated as sufficiently stable. |
+| 130/147 | Endpoint derivative recurs after one period; bounded irregular derivative divided by t tends to zero. Writes 1D equality, sums axes and masses. Explicitly claims the statement also holds per point and direction. |
+
+Modern checks to carry forward. Set I=Σm|r|². Exact finite-time identity is K̄ = −(1/2) overline(ΣF·r) + [I′(t)−I′(0)]/(4t). Periodicity makes second term exactly zero for a full period; if r and ṙ are bounded the two averages have equal limits whenever either finite limit exists. Boundedness alone does not prove existence of a limiting mean. With uniform wall traction −p n, use divergence theorem ∫∂V r·n dA = 3V; the half factor gives (3/2)pV. Absence of a proof of this surface statement in the print is a separate gap.
+
+### L-E26-1
+- claim: Clausius presented the mechanical theorem on 13 June 1870 and communicated the paper himself.
+- class: act and date.
+- source: Clausius, Annalen 141 (1870), p. 124, leaf 141, IMG, first print.
+- type: D.
+- quote fragment: “am 13. Juni 1870 und mitgetheilt vom Hrn. Verf.”
+- translation: “on 13 June 1870 and communicated by the author” (agent).
+
+### L-E26-2
+- claim: Clausius stated the mean kinetic energy equality after defining the virial as a time mean.
+- class: paper content.
+- source: Clausius, Annalen 141 (1870), p. 125, leaf 142, IMG.
+- type: D.
+- quote: “Die mittlere lebendige Kraft des Systems ist gleich seinem Virial.”
+- translation: “The mean kinetic energy of the system equals its virial” (agent).
+
+### L-E26-3
+- claim: The internal and uniform-pressure external virials are combined on p. 128.
+- class: paper content.
+- source: Clausius, Annalen 141 (1870), pp. 126–128, leaves 143–145, IMG.
+- type: D.
+- note: The positive sign of φ for attraction is on p. 126; the external term and combined equation are on p. 128, not p. 126.
+
+### L-E26-4
+- claim: For a full period the boundary term vanishes; for bounded irregular motion it is negligible on a sufficiently long window.
+- class: paper content.
+- source: Clausius, Annalen 141 (1870), pp. 129–130, leaves 146–147, IMG.
+- type: D.
+- note: Exact long-time reading conditions given above.
+
+## Van der Waals 1873
+
+Johannes Diderik van der Waals, *Over de continuiteit van den gas- en vloeistoftoestand*, academisch proefschrift, Leiden, A. W. Sijthoff, 1873. [Leiden University PDF](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf), first print. Title IMG PDF 7, preface V–VI IMG PDF 9–10, contents VII–VIII IMG PDF 11–12. Printed Arabic page +12 = one-based PDF page, tested at pp. 9, 52, 56, 77, 84, 86 and 128. Main text pp. 1–128 followed by propositions and unnumbered folded plate, IMG PDF 149. [ETH-Bibliothek's copy](https://doi.org/10.3931/e-rara-85734) expressly carries Public Domain Mark. This report read the Leiden copy, whose individual online rights record was not found. Use the ETH scan for images when its manifest is reachable. The title schedules public defence for 3 pm Saturday 14 June 1873; evidence of the actual act is a separate life-task question. The title calls him Leiden-born and gives rector M. de Vries.
+
+### Symbols and argument
+
+| Pages | Evidence and checks |
+|---|---|
+| V–VI | The preface singles out Laplace's molecular pressure in capillarity as a measure of cohesion. Van der Waals says he saw no experimental route to its magnitude and that working on it led him to recognize continuity, whose existence he later learned had been suspected. Thanks Rijke by name as promoter and teacher. All IMG. |
+| 3–10 | Chapter I connects Clausius's 1870 theorem to molecular attraction (p. 3 IMG). Chapter II uses external normal pressure N, enclosing volume v, molecular masses m and speeds V. Eq. (9), p. 9 IMG: ΣmV²/2=Σfρ/2+3Nv/2, where f is a pair force and ρ its separation; a distinct use of ρ from Maxwell 1874. Proof of the pressure term is explicit here: p. 9 uses 1/2 N∫∂(r²)/∂n ds=1/2 N∫Δ(r²) dk=3Nv, with citation to Aug. Beer, *Einleitung in die Electrostatik* p. 15. P. 10 gives geometric alternative by signed pyramids with apex at the origin and negligible intermolecular attraction for gas as first approximation, eq. (10). |
+| 12–16 | P. 12 IMG: near-neighbour forces act within the liquid but their bulk net result is taken to cancel; boundary particles in a layer of radius of attraction have missing neighbours outside and a net inward force. The flat surface is taken as the equilibrium shape absent external fields. P. 14 eq. (13) gives ΣmV²/2=(3/2)(N+N₁)v for vapours, equating boundary attraction to added pressure. P. 15 says this equation holds without modification only for point molecules and requires finite-size and pressure corrections. P. 16 begins Laplace-style integration of molecular pressure, locates *Mécanique céleste* IV p. 599, and points to Fig. 1. These are model steps, not consequences of the mechanical theorem alone. |
+| 48–53 | Chapter VI starts p. 48 (contents IMG). P. 51 IMG takes s as centre separation at contact (diameter), b₁ as total physical volume of the molecules; with two central collisions l₂/l₁=(v−8b₁)/v. Pp. 51–52 treat collision point uniformly over the facing hemisphere, taking average axial distance s/2. That hypothesized measure is surface area, explicitly contrasted with equal area in the equatorial projection. In the modern dilute straight-line collision flux model the latter is the natural measure of impact parameter, so this historical mean-free-path rationale does not establish the correct leading thermodynamic coefficient. P. 52 sets l₃/l₁=(v−4b₁)/v; warns it is impossible for v<4b₁ and already to be abandoned for v<8b₁ because doubly central encounters cannot occur. Lower-v factor is anticipated to be less than 4 and unspecified. Defines b=4b₁ in range and less beyond it. Eq. (β): ΣmV²/2=(3/2)(N′+N₁′)(v−b). P. 53 uses the inverse relation between collision frequency and free path to justify changing pressure by v/(v−b). |
+| 54–56 | In the thin boundary layer, mean attraction from mass inside is proportional to bulk density and number of molecules acted on is proportional to density, hence a/v² (includes a density-independent effective force integral). Eq. (γ), p. 55 IMG, is (p+a/v²)(v−b)=ΣmV²/3. p is external pressure, v enclosing volume for a specified quantity, a specific attraction, b a multiple of molecular volume. Takes translational kinetic energy proportional to 1+αt, t centigrade from water freezing point; α defined by fractional gain per degree through range 0–100. P. 56 distinguishes the v-independence assumption of translational kinetic energy at fixed t from the stronger unproven claim of fixed ratio to total kinetic energy. Eq. (δ) reads (p+a/v²)(v−b)=R(1+αt), with R the constant for the chosen amount and units; in modern fixed-amount notation one can set T=t+1/α and absorb α into the coefficient. |
+| 74–79 | P. 74 from Regnault data chooses a=0.0115, b=0.003, with mercury-column metre as pressure unit; p. 75 cites Andrews in Pogg. Ann. Ergänzungsband V, Stück I, p. 64. Andrews's air comparator requires correction, and van der Waals says he used a correction intermediate between Regnault's empirical and his own for this suite; no row-by-row correction equation here. Dataset ranges beyond 110 atm and 500× density against Regnault upper 27 atm. Convert v unit to CO₂ at 0° and 1 atm and p to atm: a becomes 0.0115×0.76=0.00874 and b becomes 0.003×0.76=0.00228→0.0023. P. 76 prints right-hand prefactor 1.00646, whereas displayed rounded a,b give 1.006419898 by (1+a)(1−b); even unrounded b alone would give 1.0064400728, so retain printed value and flag small discrepancy. For each v, using fixed a and pressure from air manometer, computes b=v−R(1+αt)/(p+a/v²); p. 77 table below. Pt mixture excluded from homogeneous fit; p. 78 claims near constant b at fixed t for v>0.0046 and decreasing b as v decreases below 0.0046. With α=0.00368 for worked v, t=13.2°, compression ratio 76.16, p. 78–79 prints CO₂ v=.013767, v−b=.01148, corrected pressure=91.9 atm, a/v²=46 atm, external p=45.9 atm. Air t=10.8°, ratio 47.5, prints v=.0219, v−b=.019926, numerator=1.040, corrected p=52.2 atm, adhesion correction=6 atm, external p=46.2 atm. P. 79 explicitly claims one formula for gas and liquid, allowing v-dependent b under the dense-regime caveat. |
+| 79–86 | P. 79 fixes t and draws p(v) with C=(1+a)(1−b)(1+αt). P. 80 locates the third root in a homogeneous branch of dp/dv>0, unstable at constant externally imposed pressure. P. 81 credits James Thomson's conjectured continuation, cites Maxwell *Theory of Heat* p. 125 and British Association 1871 p. 30, and says figs. 7, 8 are reproduced from Maxwell, fig. 6 his own model. Writes dp/dv=−C/(v−b)²+2a/v³. P. 82 gives approximate turning volumes .0085/.0056 at 13.1° and discusses superheated liquid via Donny. P. 84 triple-root analysis, not an assumed fitted inflection: v³−[b+C/p]v²+(a/p)v−ab/p=0, identify coefficients with (v−x)³ to derive x=3b, p=a/(27b²), C=8a/(27b). Credits Andrews for naming critical temperature (p. 84) and discovery in this connection (p. 85), identifies Faraday's prior insight in a footnote. P. 85 notes Regnault's reported CO₂ vapour pressures above 40° and conjectures absence of visual access because of metal vessels. Defines critical volume and pressure as limits as saturation is approached. |
+| 86 | From .00874 and .0023 gives critical t=32.5° (modern computation 32.443635° using printed α approximation .00366), p≈61 atm vs inferred Andrews ~70 atm, and Andrews reference v≈.0066 (his raw basis 1/169 of 1 atm volume at 31.1°C), hence b≈.0022. Predictive v_c=3b=.0069, distinct from .0066 observed authority. Van der Waals speculates about dissolved air as a contributor to discrepancy and acknowledges its presence seems insufficient to explain the full difference. The model's critical-point ratio in absolute temperature notation is p_cv_c/C_c = 3/8, modern check and not a quote. |
+| 120–128 | Chapter XII saturation starts p. 120 (contents IMG). Pp. 121–122 IMG: saturation pressure requires a secant crossing three roots; he cannot find where to draw it and doubts the isotherm can determine it on its own, citing curvature dependence of vapour pressure. At 0° the model maximum is 43 atm versus Regnault's saturation 36 atm; at −25.5°, 34 versus 17 atm. P. 122 proposes instead a differential heat relation r/u=AT dp/dt, with empirical latent heat r. P. 128 IMG: lists heats and relation of constants among unresolved tasks; refers to James Thomson, then quotes William Thomson's BA 1871 hope of measuring absolute atomic weights, count, and motions. This is a useful backward join to ch23 (numbers of atoms). |
+| Plate, PDF 149 | IMG, displays Figs. 1–8. The model loop is Fig. 6 and the reproduced contemporary figures are 7–8. The illustrated paper at ETH is the rights-safe target if the plate is also present there. |
+
+### P. 77 table, IMG
+
+The columns are t=13°1, 21.5, 32.5, 35.5. Entries below are v,b pairs from the printed table. Commas within an original decimal have been rendered as decimal points. Mixed rows and blank cells are distinguished here; the table prints a vertical quotation mark for repeated mixtures.
+
+| 13.1° | 21.5° | 32.5° | 35.5° |
+|---|---|---|---|
+| .013764,.00242 | .016044,.00241 | .013038,.00251 | .01367,.0025 |
+| .013036,.00234 | mixture | .0079777,.00254 | .012716,.0025 |
+| .012933,.00239 | mixture | .0071736,.00252 | .01173,.0027 |
+| mixture | mixture | .006999,.002513 | .0106,.0025 |
+| mixture | mixture | .006277,.00248 | .00955,.00244 |
+| mixture | .002935,.001924 (liquid) | .0038415,.002157 | .00837,.00254 |
+| mixture | .0024526,.001734 | .003188,.00199 | .007016,.0025 |
+| blank | .0024288,.001719 | .00289,.00190 | .00496,.00234 |
+| .0022647,.001663 (liquid) | blank | blank | .00321,.0020 |
+| .0022234,.001643 | blank | blank | .003026,.00195 |
+| .0021822,.001627 | blank | blank | .00275,.00184 |
+| .0020937,.001585 | blank | blank | .002629,.001798 |
+| .0020527,.001565 | blank | blank | blank |
+
+FLAG p. 81 prints .012333 for the vapour endpoint cited from the preceding table, which has .012933 in the last row above the mixtures. Use both as printed pending a close re-check. The table gives fit outputs with mixed-state exclusions rather than uncertainty estimates. Cannot recompute every b independently without original air-pressure corrections, which the thesis does not tabulate with these numbers.
+
+### L-E26-5
+- claim: The 1873 thesis title schedules Van der Waals's defence on 14 June, at Leiden.
+- class: date and act.
+- source: Van der Waals, *Over de continuiteit*, first printing, 1873, unnumbered title, Leiden PDF 7, IMG.
+- type: D.
+- note: Scheduled, not itself proof of completed defence.
+
+### L-E26-6
+- claim: Van der Waals thanked his promoter Rijke and said his teaching awakened his love of physics.
+- class: tie.
+- source: Van der Waals, *Over de continuiteit*, Voorrede p. VI, Leiden PDF 10, IMG.
+- type: D.
+- quote: “RIJKE, Hooggeachte Promotor! wiens onderwijs liefde voor de Physica in mij wist te wekken”
+- translation: “Rijke, esteemed promoter, whose teaching succeeded in awakening my love of physics” (agent).
+- note: Historical statements about writer's own earlier training.
+
+### L-E26-7
+- claim: The thesis writes the equation with 1+αt and states the dilute range of its four-volume correction.
+- class: paper content.
+- source: Van der Waals, *Over de continuiteit*, pp. 52, 55–56, Leiden PDF pp. 64, 67–68, IMG.
+- type: D.
+
+### L-E26-8
+- claim: Van der Waals directly acknowledges the use of the pictorial continuation by James Thomson via Maxwell.
+- class: use of work.
+- source: Van der Waals, *Over de continuiteit*, p. 81 and foldout, Leiden PDF 93, 149, IMG.
+- type: D.
+- note: Text credits *Theory of Heat*, p. 125, and British Association 1871, p. 30.
+
+### L-E26-9
+- claim: Van der Waals applies the cubic's triple-root condition and compares its CO₂ critical values with Andrews's results.
+- class: paper content and use of work.
+- source: Van der Waals, *Over de continuiteit*, pp. 84 and 86, Leiden PDF 96 and 98, IMG.
+- type: D.
+- note: 61 atm computed vs ca. 70 inferred, with suspected but insufficient air correction.
+
+### L-E26-10
+- claim: The thesis identifies the three-root secant as the location problem for saturation and leaves its placement open.
+- class: paper content.
+- source: Van der Waals, *Over de continuiteit*, pp. 121–122, Leiden PDF 133–134, IMG.
+- type: D.
+- quote fragment: “waar die lijn door de isotherme zal moeten getrokken worden”
+- translation: “where that line should be drawn through the isotherm” (agent).
+
+### L-E26-11
+- claim: Van der Waals adapts Clausius's 1870 theorem to relate mean kinetic energy to molecular attraction.
+- class: use of work.
+- source: Van der Waals, *Over de continuiteit*, p. 3, Leiden PDF 15, IMG.
+- type: D.
+- note: Footnote “Pogg. Ann. CXLI pag. 124.” The thesis's gloss on Clausius's aim is Van der Waals's characterization. Clausius's 1870 head and argument should speak for themselves.
+
+## Maxwell's first review (D:Maxwell:R18)
+
+J. Clerk-Maxwell, “Van der Waals on the Continuity of the Gaseous and Liquid States”, *Nature* 10 no. 259, 15 October 1874, pp. 477–480. IMG pp. 477–480 from [IA article item](https://archive.org/details/paper-doi-10_1038_010477a0), PDF pages 1–4; signed on p. 480. The head says Oct. 15, 1874; Thursday calculated. The item metadata says Public Domain Mark. The rendered PDF has a modern Nature Publishing Group footer added in digitization. Avoid a modern footer in published reproduction. [Publisher record](https://www.nature.com/articles/010477a0) corroborates the date and pages; use the journal image for the actual title, since the metadata title is a faulty transcription of the Dutch imprint.
+
+| Page | IMG paper map |
+|---|---|
+| 477 | States coexistence of liquid and gas at the same temperature and pressure, then introduces the problem of dynamical theory of liquid. Head gives Dutch thesis title, author, Leiden imprint. |
+| 478 | Distinguishes encounters from free motion, and relative concurrence of close encounters in dense gases. Experimental inputs: p,V,t studies of Regnault and Andrews; heat capacity, latent heat of expansion, porous plugs; diffusion of matter, momentum (“visible motion”) and heat. Praises originality and describes some applications of borrowed results as erroneous. Says the thesis starts from Clausius's stationary-motion theorem, then explains it for his readership. |
+| 479 | Defines stationary motion by sum of moments of inertia about perpendicular axes through centre of mass varying little around a constant. Prints (1/2)Σ(m overline(v²))=(3/2)pV+(1/2)ΣΣ(Rr), positive R for attraction. Double summation is described as taking every pair into account (i.e. distinct unordered pairs for the given 1/2 system factor, as confirmed by Clausius p. 126). Pairs may be within one molecule. External p,V actual. The kinetic-temperature link is justified here for dilute gases with pair encounters, and treated as a hasty assumption if imposed on all material. Then *for the present* assumes molecule mean kinetic energy sets T, interprets deviations from Boyle with Andrews data: attraction dominated on initial compression, pressure plateau during condensation, repulsion upon further compression. Gives “30°.92 C.” Below it means this change occurs, above it no sudden liquefaction. Praises Boltzmann's work as a possible route for more complicated bodies. Invokes Boscovich centres and says hydrogen will probably never liquefy, a dated prediction only; later experimental result must be sourced separately. |
+| 480 | Writes (p+a/V²)(V−b)=R(1+αt), a/V² attractive pressure, b four physical molecular volumes, RHS gas-specific R times scaled absolute temperature. Praises empirical fit to Regnault and Andrews but rejects the replacement of actual p and V within Clausius's wall term. Proposes calculating repulsive virial directly, with attractive force neglected. Cites the thesis's Bosscha tobacco-smoke surface phenomenon as another suggested test; Maxwell's alternative here is a judgement in print and use of work, not correspondence. |
+
+### Maxwell's repulsive equation
+
+P. 480 IMG zoom crop. Prints
+
+    pV = (1/3) Σ(m overline(v²)) { 1 − 2 log.(1 − 8ρ/σ + 17ρ²/σ² − &c.) }.
+
+Defines σ density of the molecules and ρ mean density of the medium. The derivation is not printed in the review. In the natural volume-fraction reading η=ρ/σ, its shown terms expand as 1+16η+30η²+O(η³) versus 1+4η+16η²+O(η³) from van der Waals's 1/(1−4η) with attraction set to zero. The mismatch is an algebraic observation about these printed forms. A comparison with the exact dilute hard-sphere coefficient can use the excluded-distance ball of diameter contact separation s, its volume 8 times a physical sphere of radius s/2, and pair symmetry or the second virial integral's factor 1/2. It yields 4 physical sphere volumes. This does not identify the reason Maxwell's expression differs, and his unpublished intermediate steps were not found. Maxwell additionally predicts diminished attraction contribution with higher T and a repulsive virial rising with T if the force acts over a finite distance.
+
+### L-E26-12
+- claim: Maxwell reviewed Van der Waals's thesis in Nature's 15 October 1874 issue.
+- class: date and act.
+- source: Maxwell, Nature 10, pp. 477 and 480, original issue, IMG PDF 1 and 4.
+- type: D.
+
+### L-E26-13
+- claim: Maxwell says the thesis prompted him to study the virial more closely while exploring continuity.
+- class: use of work.
+- source: Maxwell, Nature 10, p. 480, IMG PDF 4.
+- type: D.
+- quote fragment: “the suggestions which led me to examine the theory of virial more carefully”
+- note: Do not promote to an event between the men.
+
+### L-E26-14
+- claim: Maxwell objects to treating the measured wall pressure and vessel volume in Clausius's theorem as quantities to correct.
+- class: judgement in print.
+- source: Maxwell, Nature 10, pp. 479–480, IMG PDF 3–4.
+- type: D.
+- note: Explicitly distinguishes his repulsion-only virial calculation from adopting the thesis's effective volume. Reports empirical success separately.
+
+### L-E26-15
+- claim: Maxwell's review gives 30°.92 C. as the transition threshold for carbonic acid and speculates that hydrogen will never be liquefied.
+- class: paper content.
+- source: Maxwell, Nature 10, p. 479, IMG PDF 3.
+- type: D.
+- note: Distinguish Maxwell's digits and dated forecast from Andrews's own print and any later outcomes.
+
+## REPORT 30.2 Andrews, James Thomson, and the equal-area rule (file `ch26-coexistence.md`)
+
+STATUS: COMPLETE
+
+# Chapter 26. Andrews's isotherms, James Thomson's continuation, and Maxwell's equal areas
+
+One assigned inventory result, D:Maxwell:R16. Andrews 1869, James Thomson 1870 and 1871–1872 papers, and Maxwell 1875.
+
+## Access
+
+Andrews's first printing is represented by the Notre Dame PDF of Phil. Trans. 159, pp. 575–590; confirm page and scan provenance before reuse. The Internet Archive guessed PDF path for jstor-109009 returned 404. Memoir and collected papers of Andrews accessed as OCR. Nature first printings of James Thomson's 1870 paper and the two Maxwell 1875 papers acquired via IA article PDFs. James Thomson 1912 reprint acquired as OCR.
+
+## Summary and inventory
+
+The original Andrews paper (all pp. 575–590, plate IMG) gives 30.92°C from 3 optical trials, without individual readings, and explicitly treats compressed-air readings as pressure proxies. The 1869 paper uses the words critical point on p. 583. It says finite samples at 31.1° change rapidly but continuously through 73–75 atm, and distinguishes this from a two-phase boundary. The 50°C/150-atm then cool path is an example, under repeated unquantified exposures, separate from the tabulated series. The worked row recomputes. All six principal tables and appendix are preserved as 83 CSV rows. There are two graph-ordinate arithmetic discrepancies exceeding 0.1, Table I rows with 1/δ=48.89 and 49.00. P. 582's “no change of volume” appears inconsistent with expected horizontal saturation pressure and surrounding wording.
+
+James Thomson summarized Andrews in August 1870 without the later reflex loop. A first-print 10 August 1871 *Nature* report confirms he discussed it on 3 August in Edinburgh. The later 1912 reprint of the Royal Society first paper shows the dotted loop p. 281 IMG; the first-print access routes failed. The same 1912 edition pictures his two labelled physical models (1862 flat-sided and 1869 horned) and a model demonstration at Edinburgh. August 1871 oral, bound-report imprint 1872, Royal Society reported November, and Belfast 1871 meeting/1873 printing are separate.
+
+Maxwell gives equal areas first-print p. 359 on 4 March from a lecture on 18 February 1875. He openly calls his loop hypothetical, specifically cites its unstable portion, and supposes a homogeneous cycle. A modern common-tangent proof and computational example are provided. The second installment is mapped and reserved for other chapters.
+
+| Result | Source | Class | Evidence |
+|---|---|---|---|
+| Andrews data and optical threshold | pp. 575–590, in particular 580–585 | measured finding | IMG |
+| Andrews continuous path | pp. 586–589 | experimentally informed construction | IMG |
+| James Thomson's models and dotted curves | *Nature* 4 p. 291, *Collected Papers* pp. 276–282 and 290 | use of work and model | IMG, reprint status documented |
+| D:Maxwell:R16 | *Nature* 11 pp. 358–359 | derivation, hypothetical cycle is a premise; modern equivalence in report | IMG |
+
+## Episode joins and open points
+
+Start with Andrews's chapter-coloured CO₂ tubes and the measured threshold, then juxtapose the predicted smooth curve and the drawing where James Thomson puts dotted edges past the empirical abrupt change. Reuse the actual letter of the visitor tie after the 1874 review (lives task) and advance to the Chemical Society lecture with a single unresolved question from Van der Waals's thesis p. 121: where to place the line. Maxwell p. 359 names Gibbs's model. This gives a primary document for the continuity join to Chapter 27 without projecting the modern proof backwards.
+
+Missing: original Royal Society 1871 pages and their exact publication date; Edinburgh abstract pp. 30–33, Belfast 1871/1873 and Brighton original pages; optical individual critical temperature trial values; Herschel and Graham referee images; independent clearance for the Notre Dame scan; Miller 1863 p. 328 original. Listed attempts and substitutes appear in the source records. James Thomson 1912 reprint has been checked on the specific page images indicated below as well as the OCR. `coexistence.py` printed PASS (83 table rows, flags, worked case, equal areas and eight dates).
+
+## Source records
+
+These sections reproduce parts-coexistence/01-andrews.md, 02-thomson.md and 03-maxwell.md.
+
+
+## Andrews, 1869
+
+Thomas Andrews, M.D., F.R.S., Vice-President of Queen’s College, Belfast, “The Bakerian Lecture.—On the Continuity of the Gaseous and Liquid States of Matter”, *Philosophical Transactions of the Royal Society of London* 159 (1869), XVIII pp. 575–590 and Plate LXIII. Original journal images in [Notre Dame PDF](https://www3.nd.edu/~powers/ame.20231/andrews1869.pdf) pp. 1–17, p. −574 mapping, IMG all. The Notre Dame page supplies no reuse status for its scan. [Royal Society catalogue](https://catalogues.royalsociety.org/CalmView/Record.aspx?id=RR%2F6%2F14&src=CalmView.Catalog) records Herschel's 15 July referee report as recommending publication and asking for origins of values, with technical suggestions; records relation to Graham's 19 July report. Manuscripts unopened. Google/IA JSTOR route may be used for text but not illustrations. Figure p. 583 and plate p. PDF 17 both present. Plate footer W. H. Wesley lith., W. West imp.
+
+| pp. | IMG map and handles |
+|---|---|
+| 575–576 | Head “Received June 14,—Read June 17, 1869.” Monday and Thursday from date script. Gives Cagniard de la Tour 1822, Faraday (1823 and 1826 in print), Thilorier's solid CO₂, Regnault and Pouillet on compression, Natterer up to 2790 atm. His own brief 1861 BA notice cited at report p. 76: O₂, H₂, N₂, CO and NO did not visibly liquefy below 1/500 ordinary volume under the treatment used. 1863 third ed. of Miller's *Chemical Physics* p. 328 extracted a private letter: partial liquefaction, gradual heating to 88°F = 31.111…°C, boundary fades, flattens and disappears. Above this no separation at 300–400 atm. Flickering striae follow pressure drop or slight cooling; not an observed stationary two-phase boundary. First apparatus has CO₂ capillary with bore varying above larger sections (about 2.5 and 1.25 mm). Potash absorbs CO₂ for purity check; remainder 1/500 to 1/1000 of the volume, present despite 24 h of flushing. |
+| 577–578 | Reference volume (0°C, 760 mm Hg) determined twice by filling to marks d,e under measured pressures and weighed mercury capacities. About 10 mm between marks; U-tube limb 600×11 mm. Usual agreement better than 1/1000. Capillary calibration from mercury mass per measured length: 1 mm in air and CO₂ tubes corresponds to .00002477 and .00003376 cm³ mean respectively. Seal-tip correction 0.5 mm. A 180×4 mm screw with 0.5 mm thread spacing compresses enclosing water, passing pressure via movable Hg columns to both air and gas; apparatus pressure rating 400 atm or greater. Brass water jackets with glass backs and fronts maintain temperatures, copper vessel encloses both legs. Note p. 578 says maker J. Cumine, of Belfast, made first apparatus and supplied suggestions, documentary tie. Cathetometer reading certainty “less than 0·05 millim.”, p. 578. CO₂ thermometer one of four calibrated against one another; direct uncertainty in critical temperature unprinted. |
+| 579–580 | Capacity formula C=W(1+0.000154t)(1.00012)/13.596. Ref. V=C[(h−d)/760]/(1+αt), α=.00366 for air and .0037 for CO₂; h, d reduced to 0°C and latitude 45°. Read compressed volumes via calibrated meniscus heights. Use air's compression as approximate pressure; explicitly does not apply unknown air nonideality and vessel dilation corrections. Regnault ≳¼ atm error at 20 atm and Natterer ≈1 atm at 107 as context, neither directly transferable at all pressures. Pressure on CO₂ lower because its Hg column is higher, so subtract column difference (rarely over 200 mm) and include capillary depression discrepancy 7 mm. Example p. 580 already net 178 mm (do not subtract 7 again). |
+| 581–582 | Table I 13.1° and II 21.5° transcribed. Optical minimum visible amount was equivalent to 2–3 mm of gas column; onset 48.89 atm inferred from data taken 0.2–0.3° above and calculated cooling contraction. At 13.1° pressure rises 48.89→49.15 during first two thirds of condensation. P. 582 states “no change of volume” expected although argument, graph, and context call for no change of pressure for pure material, flag as a possible misprint rather than silently correct. About 1/500 air explains sloping near-plateau, with complete absorption in liquid by 50.4 atm. |
+| 583–584 | Plot abscissa practical atmosphere scale, ordinate CO₂ reference l; dashed ideal-gas curves separate purely hypothetical comparison from solid CO₂ curves. 31.1° series Table III above the critical point. 30.92°C / 87.7°F from 3 trials, individual trials and thermometer temperature calibration uncertainty unprinted. Visible surface and displaced line behind tube below; none above, despite steep decrease in volume under compression near 73–75 atm and flickering fluctuations. The “critical point” phrase already appears on p. 583 (also p. 588). Distinguish the convention for threshold from critical pressure, which is not separately established by reduced calibrated readings on this page. |
+| 585–586 | Tables IV 32.5°, V 35.5°, VI 48.1°. Larger T gives smoother compression. At 31.1°, fall through a still continuous curve; beyond 77 atm comparatively little compression. At 35.5°, 107 atm approaches volume estimated by expanding liquid; at 48.1°, tube burst by ~109 atm. Above 48.1° no quantified isotherm. |
+| 586–587 | Illustrative path above critical region: gas at ≥50°C, compress to 150 atm, cool at pressure to room temperature without an abrupt alteration of volume or heat, then depressurize to reveal liquid via ebullition. The example accompanies his statement of repeated exposures at higher pressure without precise measurements; do not turn 150 atm into a measured point of the isotherm table. For joint compression and cooling, suggests ≥76 atm when cooled to 31°. |
+| 588–590 | At 35.5° 108 atm, volume 1/430 of one-atmosphere reference. P. 588 cautiously interprets resisting and attractive internal forces, mentions Cagniard de la Tour. Other critical behaviours in N₂O, HCl, ammonia, sulphuric ether and carbon disulphide; paraffin or oil-of-vitriol bath for high temperatures. P. 589 proposes vapour/gas distinguished by being below/above the critical temperature, closes with experimental conclusion of continuously accessible gas and liquid, mentions James and William Thomson's freezing result (reuse ch16). Appendix p. 590, 16 additional observations, no l column. |
+
+### Readings, inference and uncertainty
+
+The CSV `code/ch26/step6-checks/coexistence/andrews1869.csv` holds the first print's six principal tables (67 rows) and 16-row appendix, IMG. Original headings δ, t, ε, t′, l; table shows reciprocals 1/δ and 1/ε carried in the CSV as denominators. The dry-air reference is normalized at its own t and 1 atm; CO₂ reference ε at t′ and 1 atm; l normalizes to 17,000 reference volumes of CO₂ at 0°C and 760 mm. Thus l=17000(1+.0037t′)ε. This conversion verifies printed volume reduction from ε and t′ and includes two-phase volumes when labelled as such by the text. Closely matched Δ readings in the p. 580 example are distinct from first table row (Table I uses 47.50 and 76.16, not 47.81 and 77.09). α correction uses 0.00366 air and 0.0037 CO₂, with the worked example printing its already rounded temperature factors.
+
+For the 13.22° example, mean reference volumes are .3123 cm³ air and .3095 cm³ CO₂. Cathetometer: 272.9 mm air→.006757 cm³, 124.6 mm CO₂→.004211 cm³. Corrected air pressure proxy 1/δ = .3123×1.0394/.006757−178/760 ≈47.8055 atm (p. 580 47.81). CO₂ 1/ε=.3095×1.0489/.004211≈77.090 and l=231.3 (p. 581 note). Use numerical script. The printed thermometer result 30.92°C uses three trials but no readings to estimate their scatter. A half-unit bound conditional on rounding applies to printed decimal precision only; use the source's experimental repeat agreement for initial volume and cathetometer limit for lengths, with impurity and air proxy systematic error separate. A measured pressure at the critical point in modern absolute terms is unsupported here.
+
+### L-C26-1
+- claim: Andrews's Bakerian paper was received 14 June and read 17 June 1869.
+- class: act and date.
+- source: Andrews, Phil. Trans. 159, p. 575, Notre Dame PDF 1, IMG original print.
+- type: D.
+- quote: “Received June 14,—Read June 17, 1869.”
+
+### L-C26-2
+- claim: In 1869 Andrews reprinted part of a private experimental account previously conveyed to Miller.
+- class: tie and chronology.
+- source: Andrews, Phil. Trans. 159, pp. 575–576, Notre Dame PDF 1–2, IMG original print.
+- type: D for printed acknowledgement, R for account of earlier work.
+- quote fragment: “a private letter addressed by me to Dr. Miller”
+- note: Separate independent letter/date not reached; citation is Miller's 1863 third edition p. 328, reported by Andrews.
+
+### L-C26-3
+- claim: The first pressure apparatus was constructed for Andrews by J. Cumine of Belfast, who supplied him technical suggestions.
+- class: tie.
+- source: Andrews, Phil. Trans. 159, p. 578 note, Notre Dame PDF 4, IMG original print.
+- type: D.
+- quote fragment: “The first apparatus was constructed for me by Mr. J. Cumine, of Belfast”
+
+### L-C26-4
+- claim: Andrews gave 30.92°C from three trials and distinguished visual separation below from smooth volume reduction just above.
+- class: measured finding.
+- source: Andrews, Phil. Trans. 159, pp. 583–585, Notre Dame PDF 9–11, IMG original print.
+- type: D.
+
+### L-C26-5
+- claim: With a warm compression followed by cooling, Andrews's account describes access to liquid without crossing a visible gas–liquid boundary.
+- class: paper content.
+- source: Andrews, Phil. Trans. 159, pp. 586–589, Notre Dame PDF 12–15, IMG original print.
+- type: D.
+
+### L-C26-6
+- claim: Andrews credits James Thomson with the pressure dependence of the freezing point and William Thomson with the experimental verification.
+- class: use of work and judgement in print.
+- source: Andrews, Phil. Trans. 159, p. 589, Notre Dame PDF 15, IMG original print.
+- type: D.
+- note: Reuse Chapter 16. Andrews treats extension to a continuous liquid–solid transition as unresolved.
+
+## James Thomson, 1870–1872
+
+- First-print *Nature* 2, pp. 278–281, Thurs. 4 Aug. 1870, “The Continuity of the Gaseous and Liquid States of Matter”, signed James Thomson p. 281. [IA article PDF](https://archive.org/details/paper-doi-10_1038_002278a0), one-based pp. 1–4 all IMG. It is an abridged essay on Andrews. Pp. 278–279 reproduce apparatus and CO₂ curves; pp. 280–281 explain and quote Andrews, including the 50°C/150 atm route and 30.92°C, without the dotted theoretical loops shown in later figures. Use of work and judgement.
+- Earliest dated model evidence in this search: 1912 *Collected Papers* p. 277 drawings/captions IMG (IA leaf 389), with labels giving 6–9 June 1862 for a flat-sided p,V,T model, annotated with a question about undercutting, and “Cut 9th May 1869” for the horned model. P. 276 IMG (leaf 388) has later editors’ account (H), says Andrews exhibited a model at Royal Institution lecture in 1871 (cites Andrews, *Scientific Papers* p. 340) and that a large-scale copy of the first was exhibited in 1876. Original models and manuscript notes not physically inspected. Treat date labels as transcribed documentary evidence with 1912 mediation.
+- *Nature* 4, 10 Aug. 1871 p. 291, [bound-issue scan](https://dbc.wroc.pl/Content/3106/PDF/3173.pdf#page=11) p. 11, IMG. The Section A notice for Thurs. 3 Aug. 1871, Edinburgh, gives James Thomson’s “Speculations on the Continuity of the Fluid State of Matter” and summarizes his partly stable/attainable, partly unstable “curved reflex junctions”; calls the point of three coexisting states the “triple point”. It refers the reader to the August 1870 plain Andrews curves and says a paper has already been submitted to the Royal Society. This is first print among items verified to state the reflex proposal. It does not print the drawn loop in the notice itself.
+- James Thomson, “Considerations on the Abrupt Change at Boiling or Condensing in Reference to the Continuity of the Fluid State of Matter”, *Proc. R. Soc. Lond.* XX (1871–1872), pp. 1–8, DOI [10.1098/rspl.1871.0002](https://doi.org/10.1098/rspl.1871.0002), JSTOR record 113088. First-print PDF routes: Royal 403, JSTOR 429, IA item has no metadata files. Read reprint *Collected Papers* (1912) pp. 278–286, key pp. 278, 281–282 IMG (leaves p.+112). Head gives 16 Nov. 1871; a *Nature* 5 abridgement online text p. 124 gives apparent “Nov. 10” (could be OCR). Retain 16 Nov. from reprint head, first-print and conflicting entry not inspected as images. P. 281 shows actual dotted continuation at 13.1° and 21.5° on p-horizontal/V-vertical axes (dotted overhang e–f, metastable liquid a–b and gas c–d), separates them from solid experimental curves and substitutes an upright line and sharp junction from Andrews. 1912 editorial footnote adds Maxwell's equal-area information; it cites Nature p. 358, which contains figure, while explicit rule is p. 359. Do not attribute editorial footnote to James. P. 282 explains how he used Andrews's isotherms as templates to pare down a wooden surface model.
+- “Speculations on the Continuity of the Fluid State of Matter, and on Relations between the Gaseous, the Liquid, and the Solid States”, British Association Section A, Edinburgh, 1871 meeting, pp. 30–33 first publication in report with 1872 imprint (title imprint seen separately via BGS period copy of report title; these pages not reached). Reprint pp. 286–291, checks IMG pp. 286, 290–291 (leaves 398, 402–403), other pages OCR. Fig. 2 described on p. 290, refers by editorial note to the reprint p. 281. Shows same partly unrealizable continuation, references superheated-liquid work of Donny and Dufour, and records his demonstrated p,V,T model. P. 287 sets out a p,T coexistence line ending at E, with paths around E and with T denoting triple point.
+- Belfast lecture dated Wed. 29 Nov. 1871 in collected reprint p. 291 IMG, Belfast society 1871–2 session published 1873 according to [National Library of Ireland record](https://sources.nli.ie/Record/PS_UR_093963), first print pp. 24–36 unopened. Editor flags a third-note passage omitted from reprint as an antecedent to subsequent work.
+- Brighton 1872, “On Relations between the Gaseous, the Liquid, and the Solid States of Matter”, British Association Section A pp. 24–30, reprint pp. 297–306, p. 297 IMG (leaf 409). Separate development of how the boiling and sublimation curves cross at triple point. First print not found in this pass. Later Nature first-print record 19 March 1874 p. 392 names both the Edinburgh and Brighton communications.
+
+### L-C26-7
+- claim: In Nature's contemporary account James Thomson proposed reflex continuations at the Edinburgh meeting on 3 August 1871.
+- class: act, content and date.
+- source: Nature 4, 10 August 1871, p. 291, Wrocław issue scan PDF 11, IMG.
+- type: D.
+- quote fragment: “curved reflex junctions of the curves shown by Dr. Andrews”
+
+### L-C26-8
+- claim: In the Royal Society paper, James Thomson drew dotted extensions of two Andrews isotherms and separated the tentative unstable portion from the observed curves.
+- class: paper content and use of work.
+- source: James Thomson, *Collected Papers*, 1912 reprint pp. 281–282, leaves 393–394, IMG. Original source DOI 10.1098/rspl.1871.0002, REC.
+- type: D for original document reprinted, H for 1912 historical footnote (not original).
+- note: Plot axes reverse Maxwell's 1875. The equal-area note is in 1912 brackets only.
+
+### L-C26-9
+- claim: The 1912 edition pictures dated labels of James Thomson's two wooden phase-surface models and says Andrews showed a model at the Royal Institution.
+- class: act and research objects.
+- source: James Thomson, *Collected Papers* pp. 276–277, leaves 388–389, IMG.
+- type: H editorial statement, with quoted artefact labels reproduced.
+- note: 1862 marked construction range and 1869 exact date are transcribed by the editors. Andrews's own account to be checked separately.
+
+## Maxwell's two 1875 first prints, D:Maxwell:R16
+
+J. Clerk-Maxwell, “On the Dynamical Evidence of the Molecular Constitution of Bodies”, *Nature* 11, pp. 357–359 (4 March) and 374–377 (11 March 1875). IA items [first](https://archive.org/details/paper-doi-10_1038_011357a0) and [second](https://archive.org/details/paper-doi-10_1038_011374a0), article PDFs pp. 1–3 and 1–4, IMG all. Authors' signatures on 359 and 377. Footnotes pp. 357, 374 say the lecture was delivered at the Chemical Society on 18 February; all three dates are Thursdays. IMG digital copy has modern Nature footer. Rights check the IA metadata before reuse and keep figure citation to historical paper.
+
+| Page | Evidence |
+|---|---|
+| 357 | Talks about varieties of explanation, mathematical dynamics versus speculating about hidden machinery, and introduces Clausius's mechanical tool, pV=(2/3)T−(2/3)ΣΣ(½Rr). T here is kinetic energy, not temperature; R attraction, r distance. |
+| 358 | Cautions that a purely repulsive static theory satisfying a pressure independent of vessel size cannot simply use 1/r force so every pair contributes the same value. Dilute no-force limit pV=(1/3)Mc²; prose sets c² as mean square speed despite shorthand “c is the mean square”, flag if quoting. At small densities the number of neighbours near a molecule scales with density, giving p=(1/3)ρc²−(2/3)Aρ², with A nearly constant at small density. Repulsion at high density gives descending branches with rising part between E and C. Figure p(V), horizontal volume and vertical pressure, reverses orientation of Andrews's p-horizontal figure. Labels A (large v), B (vapour endpoint), C (local max), D (middle crossing), E (local min), F (liquid endpoint), G (small v). The curve B→C→D→E→F is proposed homogeneous path, straight B→F describes heterogeneous mixture. Densities can vary in vessel, so it cannot enforce homogeneity by total volume alone. He believes FE attainable with liquid protected from vapour, BC perhaps attainable with vapour protected from condensation. |
+| 359 | C→E is expressly unrealizable because unstable. Supposes B→F along hypothetical curve while homogeneous and return on F→B as mixture. Since coordinate temperature remains constant he excludes conversion of heat into work, so integrated signed work must vanish. Describes horizontal line as cutting off equal areas between it and the loop; credits Andrews at critical point, names Van der Waals's thesis and says his final result is incomplete as a representation of real molecules. Notes Gibbs's geometric method (Chapter 27). No credit to James Thomson in this passage; document Thomson's independent contribution from his own 1871 papers, Maxwell's *Theory of Heat* and the Dutch thesis p. 81. |
+| 374 | Second installment: dilute gas speeds O 461, N 492, H 1844 m/s at 0°C; mean path from Clausius, Maxwell's earlier distribution and Boltzmann's refinement; scatter diagram of velocities. Numbers and distribution belong to earlier chapters. |
+| 375–377 | Chemical interpretation of equal kinetic energy, difficulties of degrees of freedom and specific heats (Chapter 28), Boltzmann factors (Chapter 24), optics and molecular size, heat and radiation distinction, aether speculation. Area rule is in the first installment, no second derivation in pp. 374–377. |
+
+### Original and modern argument
+
+On Maxwell's imagined isothermal cycle, the net work is the integral of the homogeneous model p(V) along the loop less that along the constant-pressure coexistence segment traversing the same endpoint volume interval, up to the sign determined by cycle orientation. The obstruction is the very homogeneous unstable region he has said cannot be physically realized. A derivation requiring a physical reversible path through that piece needs an additional argument and cannot be taken as proved by the imagined operation.
+
+For a fixed substance and temperature with one mole normalization, let f(v) represent a differentiable homogeneous-model Helmholtz free energy and `p(v) = −f′(v)`. Under equal external pressure p_s, the two stable endpoints v_l,v_g minimize f(v)+p_s v with equal values. Subtract minima: f(v_g)−f(v_l)+p_s(v_g−v_l)=0. Integrating f′ between them gives ∫[p(v)−p_s]dv=0. If these are coexisting endpoints, this is the common-tangent condition. If the two candidate stable branches give equal minima for the physical system and exhaust other phase candidates, distinct v values between the endpoints are realized as mixtures by weighting of amounts, not by a stable homogeneous phase. No reversible homogeneous traversal is invoked in this mathematical construction. For the simple van der Waals model and T_r=.9, the scripted solution gives v_r=.60340190, 1.09052663 (unstable), and 2.34884238, p_r=.64699835 and dimensionless area .06175265 on each side. These are agent calculations, not numbers in Maxwell.
+
+### L-C26-10
+- claim: Maxwell's Nature paper prints his 18 February Chemical Society lecture in installments of 4 and 11 March 1875.
+- class: act and dates.
+- source: Maxwell, Nature 11, pp. 357 and 374, footnotes, first-print PDFs 1 of each, IMG.
+- type: D.
+
+### L-C26-11
+- claim: Maxwell explicitly calls the homogeneous intermediate curve from C to E unrealizable and uses it on a hypothetical cycle to derive equal areas.
+- class: paper content.
+- source: Maxwell, Nature 11, p. 359, first print PDF 3, IMG.
+- type: D.
+- quote fragments: “states which are essentially unstable, and which cannot therefore be realised”; “cuts off equal areas from the curve above and below”.
+
+### L-C26-12
+- claim: Maxwell credits Andrews's experimental critical point and discusses van der Waals's thesis.
+- class: use of work and judgement in print.
+- source: Maxwell, Nature 11, p. 359, first print PDF 3, IMG.
+- type: D.
+- note: His curved sketch has its own labels, and the original paper gives no formula or numerical saturation calculation.
+
+## REPORT 30.3 Heated liquids, gas normalization, and Boyle's law (file `ch26-mendeleev.md`)
+
+STATUS: COMPLETE
+
+# Chapter 26 S6b — Mendeleev
+
+Inventory B:Mendeleev:R4–R5. First German prints and both Nature installments checked against images, plus original 1875 formula and six-row table through a derivative. The two 1874 meeting records are located through later witnesses and their original pages remain open. Numerical checks: `python code/ch26/step6-checks/mendeleev/mendeleev.py` (PASS).
+
+## Mendeleev's measurements from the liquid side
+
+D. Mendelejeff, “Ueber die Ausdehnung der Flüssigkeiten beim Erwärmen über ihren Siedepunkt,” *Annalen der Chemie und Pharmacie* 119, first issue (1861), pp. 1–11. [Original issue, Internet Archive](https://archive.org/details/annalenderchemi26liebgoog/page/n12/mode/1up), Google scan of public-domain source. In this copy leaf = printed p. + 11. Original page images compared for all eleven pages. [Publisher DOI](https://doi.org/10.1002/jlac.18611190102). The signature on p. 11 gives Heidelberg, January 1861, distinct from journal issue date. The reference to an earlier Russian paper is first-person in the 1870 account. Its first print was not compared.
+
+| Pages | Original-print sequence |
+|---|---|
+| 1–2 | Connects thermal expansion over the ordinary boiling point to cohesion and the mechanical theory of heat, referring to his own *Comptes rendus* L, 52 and LI, 97 observations. Uses glass tubes about 300 mm long, 4 mm bore and 2 mm wall. Applies the glass-expansion coefficient .0000277 to the capacity. Tube capacity changes by less than .00025 in the pressure test given 0.05/220, with pressure difference about 5.5 atm. Reports glass kept ether at 157°C and to higher temperature without bursting in the trials described. |
+| 3–4 | Compression correction is `v[1+(f−1)k]`, where f is saturation pressure in atmospheres from Regnault and ether k is approximated by .00013+.00000145t from coefficients at 0° and 13.8°. Uses Perreaux of Orne's cathetometer, thermometer accuracy 0.02° through 100° and 0.10° above, and vapour baths made from alcohol, water, amyl alcohol and turpentine. Reads bottom and height of curved meniscus. Water films and drops require attention. |
+| 5–7 | A calibration by displacement of mercury supplies volume at 11.46 mm = 1.8493 cm³, 44.09 mm = 2.2353, 62.49 mm = 2.4527 and 83.68 mm = 2.7043. Prints the water reading of 21.43 mm and meniscus height 1.43 mm at 130.8°. The worked additive term 0.00565 cm³ and cylinder minus half-ellipsoid geometry give πr²l/3, with r=.1942 cm and l=.143 cm. The symbol r in the displayed original on pp. 5–6 appears without a superscript. Interpolation plus meniscus gives 1.9729 cm³, then glass-expansion and liquid-compression corrections give 1.9793. For liquid mass, gravimetric contents P are reduced by estimated mass of vapour p, approximately `p=(V−v)e d H′/[760(1+αt)]` in the document's symbols (air e=.00129 grams per cm³ and α=.00367, H′ saturation pressure in mm Hg, d vapour density relative to air). Here P and p are masses, distinct from pressure in a gas equation. |
+| 8–10 | Two ether trials report densities .6085 and .6082 after subtracting estimated vapour from the mass. Maximum reported difference in repeat determinations is .0006 and author gives maximum whole experimental error ±.0020 (volume), with volume potentially biased low by omitted tube dilation. P. 9 prints the raw temperature/density readings and reduced volumes. P. 10 compares his measured expansion with Kopp's interpolations and argues that at sufficiently high temperature the relative expansion coefficient of the liquid can exceed the gas value. Water 156.8° comparison prints 1.1016 against 1.1014 and a difference −.0002, a printed sign anomaly. |
+| 11 | Names “absolute Siedetemperatur” and couples it to cohesion quantity a² and latent heat of vaporization vanishing. Gives ether near 190°, silicon chloride near 230°, ethyl chloride near 170°, and conjectural alcohol and water near 250° and 580°. Credits Cagniard de Latour, Wolff and Drion. His comparison and language concern the loss of the distinctive liquid condition; translate and contextualize before using as a modern critical-point statement. The capillary a² is unrelated to van der Waals's pressure parameter a. |
+
+Numerical checks are in `code/ch26/step6-checks/mendeleev/mendeleev.py`. Near 130.8°, Δh=9.97 mm relative to the 1.8493 cm³ mark, and the calibration multiplier is 0.01183 cm³ per mm. Differentiating Kopp's volume expansion for ether gives modern relative expansivity `(dV/dt)/V` of .002908 K⁻¹ at 133°C and .003601 K⁻¹ at 190°C. The unnormalized slopes relative to the 0°C volume are about .00384 and .00574. The historical essay p. 11 claims the crossover at 133° and .0054 near 190°. Preserve these as historical estimates since exact reproduction from the displayed polynomial depends on convention and the approximate temperature.
+
+### L-C26-30
+- claim: Mendeleev measured liquid expansion well past ordinary boiling in closed calibrated glass in his Heidelberg work printed in 1861.
+- class: experimental method and date.
+- source: original German pp. 1–7 and closing p. 11, Google IA leaves 12–18 and 22, IMG.
+- type: D.
+- number: 300 mm length, 4 mm bore and 2 mm wall (about), p. 2. Water result 130.8°C and corrected volume 1.9793 cm³, p. 6.
+
+### L-C26-31
+- claim: In his 1861 German paper Mendeleev defined an “absolute boiling temperature” at which a cohesion quantity and latent heat vanished.
+- class: definition and numerical estimates.
+- source: original German pp. 10–11, IA leaves 21–22, IMG.
+- type: D.
+- quote fragment: “absolute Siedetemperatur der Flüssigkeit” (absolute boiling temperature of the liquid).
+- note: Ethyl ether near 190° on Wolff's observations. Cagniard de Latour, Wolff and Drion are named predecessors. Distinguish measured liquid volumes from theoretical extrapolations and attributed estimates. Earlier Russian work known through the 1870 quotation and later first-person accounts.
+
+### L-C26-32
+- claim: Mendeleev tested consistency against Kopp by extrapolating Kopp's formula and comparing against his measured volume ratios.
+- class: experiment and interpretation.
+- source: original German pp. 8–10, IA leaves 19–21, IMG.
+- type: D.
+- note: His water row at 156.8° prints −.0002 for the difference 1.1016−1.1014. The ratios need only be approximate to his rounded figures. Separate his measurement errors from extrapolation uncertainty.
+
+## Mendeleev's response to Andrews
+
+D. Mendelejeff, “Ueber die absolute Siedetemperatur der Flüssigkeiten,” *Annalen der Physik und Chemie* (Poggendorff), 141 (1870), pp. 618–626. [Original issue](https://archive.org/details/sim_annalen-der-physik_1870_141_12/page/n137/mode/1up). IA leaf = printed p. −481, checked nine original pages. [Publisher DOI](https://doi.org/10.1002/andp.18702171218). The closing dateline is St. Petersburg, November 1870.
+
+| Pages | Original-print sequence |
+|---|---|
+| 618–619 | Quotes Andrews for CO₂ at 30.9°C and pressure around 74 atmospheres, refers to Andrews in *Philosophical Magazine* 39 p. 150 and German *Annalen* supplement V p. 64. Argues for a sharp distinction where he considers it warranted. Starts two lines of discussion, priority for the earlier liquid-side approach and criticism of the proposed continuity. |
+| 620–622 | Reprints an 1860 Russian argument, taking a²=A−Bt by extending low-temperature cohesion data. For water a²=15.33−.0282t on 8°–80° measurements, printed extrapolated zero 543°, root about 543.62°. For ether Brunner's 5.35−.0280t gives about 191°, and for alcohol the printed estimate is 249° without coefficients here. Cites Wolf (single f in the 1870 citation, cf. “Wolff” 1861) and Drion. Silicon tetrachloride linear extrapolation about 212° and sealed-tube estimate 235–240° arise from different operations. Quotes his earlier German p. 11 estimate near 230°. Credits Andrews with valuable experiments starting from gas, contrasts earlier work from liquid. |
+| 623–626 | Expects requisite stronger cooling may allow liquefaction of O₂, N₂ and H₂. Opposes introducing a distinct, intermediate kind between the liquid and gaseous states and defends a sharp distinction while considering whether gases at very high pressures have limiting volumes. Considers two approaches, high pressure and low temperature, and allows an extrapolation could miss phenomena. Treat this as a published counterreading, distinct from personal contact or present-day interpretation. |
+
+### L-C26-33
+- claim: Mendeleev answered Andrews in print by distinguishing earlier work beginning with liquid from Andrews's experimental approach beginning with gas and by challenging Andrews's reading of continuity.
+- class: published exchange.
+- source: original German pp. 618–626, especially 619, 622–624, IA leaves 137–145, IMG.
+- type: D for exchange, R for his account of the 1860 work.
+- note: Andrews's .92 is rounded here. The approximately 74 atm is Mendeleev's report of the work and should never be cited as a precision measurement of critical pressure on Andrews p. 583. No personal encounter documented by either paper.
+
+### L-C26-34
+- claim: Mendeleev anticipated a role for stronger cooling in gases such as O₂, N₂ and H₂ whose liquefaction by the experimental conditions then discussed had proved elusive.
+- class: prospective judgment.
+- source: original German pp. 623–625, IA leaves 142–144, IMG.
+- type: D.
+- note: Possible counterpoint to Maxwell's 1874 comment on hydrogen, Nature p. 479. Use 1908 helium only with its own documented later setting and distinguish hydrogen as an earlier liquefaction.
+
+## Gas normalization, 1873–1877
+
+### 1874 society communications and 1875 report
+
+The meeting citations are Russian Chemical Society, 12 September 1874 Old Style, vol. 6, chemical part, issue 7, section I, p. 208, and Russian Physical Society, 17 September 1874 Old Style, vol. 6, physical part, issue 7, section I, p. 121. The joint journal was then *Журнал Русского химического общества и Физического общества*. [Golooshkin 1951 original print](https://ufn.ru/ufn51/ufn51_12/Russian/r5112_c.pdf#page=6), p. 621 refs 3–4, corroborated by [Collected Works VI contents](https://www.publ.lib.ru/ARCHIVES/M/MENDELEEV_Dmitriy_Ivanovich/_Mendeleev_D.I..html), later reprint pp. 211–212, and [journal history](https://www.spsl.nsc.ru/download/History-JRFHO.pdf#page=11). 12 and 17 Sept OS mean 24 and 29 Sept NS, Thursday and Tuesday. No date of printing verified. The society extracts remain NO as first-print images. GPNTB Siberian archive reports a linked physical run 1874–1878 but request for the exhibit returns a restricted/failed page. The MSU holdings show that the runs exist. An AvidReaders derivative URL returned 404; the ZIP of the Soviet Academy's reprint did not complete. Editorial apparatus to Mendeleev's [“List of my works,” note 78](https://ru.wikisource.org/wiki/Список_моих_сочинений_(Менделеев)) gives a text transcript of the physical society protocol. [Gelfer, history of thermodynamics](https://www.eduspb.com/public/books/hist_phys/gelfer_ja.m._istorija_termodinamiki_i_statisticheskoj_fiziki.pdf#page=122) gives separate transcriptions/discussion for both (SEC); check the printed symbol against original before quoting the chemists' formula.
+
+The 17 September physics transcript gives APV=KM(C+T), K near 62 and C near 273. A is molecular weight with H atom=1, P measures metres of Hg at 0°C, V litres, M kg, T Celsius. The later transcription has “К” for the prose description of volume where the equation plainly uses V. Compared with PV=R(C+T) for a given gas and charge, the invariant K is the pressure–volume per kilomole per degree, if M/A is expressed in kilomoles. K=62 gives approximately 8.266 J mol⁻¹ K⁻¹ using present pressure-unit conversion. The transcript explicitly conditions the simplification on the three empirical laws (Boyle–Mariotte, Gay-Lussac, Avogadro/Ampère–Gerhardt). The transcript's wording is a discovery route, with source image required for quotations.
+
+D. I. Mendeleev, *Объ упругости газовъ*, part 1, St. Petersburg, Kotomin, 1875. [Gallica catalogue/exemplar](https://gallica.bnf.fr/ark:/12148/bpt6k95208b/f63.image); direct page requests failed. [First edition bibliographic and title image lead](https://www.litfund.ru/auction/161/51/) and [modern inventory](https://elib.spbstu.ru/dl/2/s16-84.pdf/download/s16-84.pdf#page=2). [A reproduction of original-print cropped portions](https://premisrecerca.uvic.cat/sites/default/files/webform/tr_constants_uvic.pdf#page=21) compared visually, local PDF p. 21 (printed 22 in the host digest), figures 14–15, with the historic header “ГЛАВА II. О СТЕПЕНИ ТОЧНОСТИ ОПРЕДѢЛЕНІЙ. § 20.” Mendeleev's equation in the original graphic is K₀ Aᵢ P V = M(C₀+T), with a gas-labelled A and the normalization in the reciprocal orientation relative to the Physics Society transcript. IMG of original fragment through a secondary carrier. The digest mislabels this image as 1874 and its explanatory unit conversions are inconsistent, so rely on §20 older orthography, provenance bibliography which links Gallica leaf 63, and Golooshkin pp. 618–619 refs 9–10 which identify the same §20 as the 1875 first part. The paragraph under the displayed equation states the form expresses the properties of a perfect gas and limits constant K₀ and C₀ under changing gas, pressure, volume, mass and temperature to the case where cited laws are exact. Full page number, footnotes and precise units passage remain unchecked in direct first print. W1b excludes Gallica and the modern digest.
+
+The §20 table has pressure .76, volume 1 and T=0 for all six entries, and gives study/handbook values consistent with metres Hg, litres, and gas masses in milligrams. The page fragment above the table cites Regnault's data. CO entry in the original crop reads 1251,7 with an asterisk (OCR says 1261,7). Printed pairs (C₀, K₀) H₂ (273.15,16098), N₂ (272.5,16085), O₂ (272.5,16020), CO (272.6,16032), CO₂ (269.5,15939), air (272.5,16079). Here `K₀=M(C₀+T)/(AᵢPV)`. The numbers are internally consistent with the reconstruction to about 2.5 units in K₀ (most within one). On a diagnostic conversion treating that table's units as stated above, K₀=16000 means modern R about 8.333 J mol⁻¹ K⁻¹, and taking the mean of the six printed K₀ gives R≈8.310. Interpret these as approximate from the historical units and inputs. They are estimates testing the normalization, distinct from an exact constant or an experimental determination of universal scope based on new data for all six gases. Chapter claim can use the original formula and the argument, without relying on dates attached only to the derivative captions.
+
+### Horstmann and the meaning of priority
+
+A. Horstmann, “Theorie der Dissociation,” *Justus Liebig's Annalen der Chemie und Pharmacie* 170 (1873), 192–210, [original at IA](https://archive.org/details/justusliebigsan01unkngoog/page/n615/mode/1up), printed p. 199, bound scan leaf p.+416 in vol. 170 on the direct image route. Article head states received 11 October 1873. He defines u as the volume of one molecular weight of the gas, T absolute on the preceding page, and R as the Gay-Lussac–Mariotte law constant relative to a molecular volume, writing up=RT. It occurs in the entropy-equilibrium treatment of dissociation and credits Clausius for a disgregation result. [Jensen, 2003](https://homepages.uc.edu/~jensenwb/reprints/100.%20Gas%20Constant.pdf) distinguishes this molar use from earlier specific uses of R. Recognize the 1874–1875 Mendeleev treatment without an exclusive-priority claim. Attribution for an earlier Russian expression in 1865 calls for separate work and is unnecessary for the chapter.
+
+### The Nature letter
+
+D. de Mendeleef, “Mendeleef's Researches on Mariotte's Law,” *Nature* 15 (1877), two installments [22 March, pp. 455–457](https://archive.org/details/paper-doi-10_1038_015455b0) (original article slides IMG, IA metadata PDM) and [5 April, pp. 498–500](https://dbc.wroc.pl/Content/14890/PDF/16745.pdf#page=14) (original IMG, article begins on PDF p. 14 and ends on p. 16, reuse terms for second scan unverified). First print DOIs 10.1038/015455b0 and 10.1038/015498a0. The letter ends “St. Petersburg, January 1”, with day/month only, calendar unspecified. The heading dates are both Thursdays. The writer recalls his motives, earlier reading and first work, confirms Russian-only publication of the book as of the letter, and explains work with Kirpitcheff (also spelled Kirpitchoff in part II), Hemilian, Bogusski and Kaiander. P. 500 specifically associates Kaiander with an air expansion coefficient .003683 (near atmospheric pressure, with his stated boiling-water reference). He uses the sign of the variation of pv with p at fixed temperature to characterize deviations from Boyle–Mariotte. His “positive compressibility” is (d(pv)/dp>0) in this usage, distinct from modern isothermal compressibility −(1/V)(∂V/∂p)ₜ. P. 499 invokes Andrews's CO₂ data above 31° and prints the universal normalization explicitly as apv=845(273+t)m. The sentence before it says molecular weight and the sentence below calls a “atomic weight (H = 1)”, a terminology difference within the text. His dimensions there are pressure in kg-force/m² (his words “kilograms per square metre”), volume in m³, mass in kg and temperature in Celsius. With m/a in kilogram-molecules, 845×9.80665/1000≈8.287 J mol⁻¹ K⁻¹ in current units. He calls this a first approximation and states further pressure- and gas-dependent terms are needed. Use p. 499 as an independently IMG first-person witness to the treatment, alongside the distinct 1874–1875 chronology.
+
+### L-C26-35
+- claim: The Russian Chemical and Physical Societies heard Mendeleev on a general gas formula in September 1874.
+- class: dates and records.
+- source: Russian joint journal vol. 6, no. 7, section I, chemical p. 208 and physical p. 121 (original images NO); later record locator and rendering cited above.
+- type: D via later transcripts, no source-image quote.
+- date: 12 and 17 Sept OS, 24 and 29 Sept NS.
+
+### L-C26-36
+- claim: Mendeleev's *On the Elasticity of Gases* §20 distinguishes the normalized gas constant from gas-specific and amount-dependent coefficients and conditions the invariance on the ideal gas laws.
+- class: formula, definition and date.
+- source: 1875 book, part 1 chapter II §20, original fragments IMG through Gallica-derived digest pp. 22 (PDF 21), corroborated by Golooshkin 1951 pp. 618–619. Gallica first-copy leaves not accessed.
+- type: D.
+- equation: K₀ Aᵢ P V = M(C₀+T).
+- note: Histories and bibliographies may give dates for talks, the 1875 book or the 1877 international account. Separate the witnesses.
+
+### L-C26-37
+- claim: Horstmann wrote the equivalent law relative to a molecular weight in the special case of a gaseous dissociation product in 1873.
+- class: parallel formulation.
+- source: 1873 Annalen 170 pp. 192 and 198–199, original bound image, IMG.
+- type: D.
+- equation: up=RT, u molecular volume and R given in relation to it, T absolute.
+
+### L-C26-38
+- claim: Mendeleev described his years of experiments with Kirpitcheff and Bogusski, including differing reported deviations from Boyle's law, in his 1877 international report.
+- class: collaboration, instrument precision, dated recollection.
+- source: *Nature* 15, pp. 455–457 and pp. 498–500, original IMG, with co-workers and conditions on pp. 498–500.
+- type: D for the author reporting, R for his retrospective account of experiments.
+- note: Research tie grounded in co-worker names and first-person trial account. No grounds for inferring personal contact with Andrews from Mendeleev's citations.
+
+### L-C26-39
+- claim: The second installment of the 1877 Nature letter prints a single gas-normalized numerical coefficient and explicitly treats the relation as approximate.
+- class: formula and physical scope.
+- source: *Nature* 15, p. 499 right column, Wrocław PDF p. 15, first print IMG.
+- type: D.
+- equation and quote fragment: “apv = 845 (273 + t) m,” and “only a first approximation”.
+- note: The word “atomic” is printed below the display, with “molecular weight” immediately above. Show the normalized units and explain the historical kg-force pressure convention when necessary.
+
+## REPORT 30.4 Lives, ties, chronology, and documentary images (file `ch26-lives.md`)
+
+STATUS: COMPLETE
+
+# Chapter 26 S6b — Lives, ties and images
+
+Lives and dates, verified ties, a bounded Belfast chronology, and documentary image candidates. Check: `python -X utf8 code/ch26/step6-checks/lives/lives.py` (PASS).
+
+## Van der Waals, Andrews, Thomson and Kamerlingh Onnes
+
+### Johannes Diderik van der Waals (1837–1923)
+
+| Time | Life and technical anchor | Witness |
+|---|---|---|
+| Thu 23 Nov. 1837 | Born at Leiden, son of a carpenter, in a family for which his higher education required a path through paid teaching and qualifications. Counts of siblings differ in secondary accounts, so omit a head count. | Dutch [National Archives personal record](https://actorenregister.nationaalarchief.nl/actor-persoon/waals-sr-prof-dr-jd-van-der-te-amsterdam), [KNAW biography](https://dwc.knaw.nl/wp-content/berkelbio/60.vanderwaals.pdf), H/REC. |
+| 1850s–1865 | Trained and worked as a schoolteacher, took teaching qualifications and attended university classes, with mathematics, astronomy and eventually physics under Pieter Leonard Rijke. The language requirement had barred the direct route to exams. Took a position teaching at a higher civic school in Deventer in 1865, then moved to The Hague, where he eventually headed a school. | A. J. Kox [biography](https://www.dbnl.org/tekst/kox_001vans01_01/kox_001vans01_01_0014.php), [historical study of Bosscha and the dissertation](https://research.vu.nl/ws/portalfiles/portal/787998/309823.pdf), SEC. |
+| 1865, 1881 | Married Anna Magdalena Smit, with three daughters and a son. Smit died in 1881. Biographers report that he withdrew from publication for years after her death, a reasonable life stake. Do not infer an unpublished interval with absolute endpoints from these biographies, or invent a letter in her voice. | Kox and [UvA history of physics](https://staff.fnwi.uva.nl/j.deboer/master/websites/history.php), H. |
+| 1871–Sat 14 June 1873 | Qualified to take the university examinations under the dispensation route and earned doctorate at Leiden under Rijke. The thesis title schedules public defense at 3 p.m. on the 14th; Leiden's record confirms the act and date. Preface mentions interest in molecular pressure and directly thanks Rijke. | Thesis title and pp. V–VI, [Leiden first print](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=7), D/IMG, and [Leiden PhD tree](https://www.lorentz.leidenuniv.nl/history/explosion/HAL_tree.html), REC. |
+| 1875, 1877 | Academy membership in 1875 and chair of physics at the newly constituted University of Amsterdam in 1877, after years working as a teacher. The 1877 institutional opening follows the 1876 act. | KNAW biography and [UvA institutional history](https://www.uva.nl/en/about-the-university/history), H/REC. |
+| 1880 onward | Corresponding states, followed by theories of binary mixtures (1891 in Amsterdam history) and capillarity (1893 in the same source). See field use in Kamerlingh Onnes's original reports, not an inference from the prize biography. | [Historical Amsterdam account](https://staff.fnwi.uva.nl/j.deboer/master/websites/history.php) and Kox, H; see L-C26-53 for contemporary cryogenic citation. |
+| 1908 | Retired in Amsterdam. His son Johannes Diderik Jr. held theoretical physics after a split of the chair. The Amsterdam physics institutional history supplies the split, distinct from institutional claims of replacement. | [Institute for Theoretical Physics history](https://iop.uva.nl/itfa/history), H/REC. |
+| Mon 12 Dec. 1910 | Nobel lecture, “The equation of state for gases and liquids.” Looks back on reading Clausius's 1857 piece on thermal motion, and feels the reasoning should apply through compression and to liquid matter. Both the lecture and the thesis can sustain description of his scientific motive with their separate dates. Prize citation for this work. | [Nobel English print PDF](https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf#page=1), R/IMG in translated edition. |
+| Thu 8 March 1923 | Died in Amsterdam at 85. Kamerlingh Onnes wrote his notice, published 5 May that year. | Dutch National Archives, and [Nature 111 pp. 609–610](https://doi.org/10.1038/111609a0), D through publisher record/abstract; first-print image of notice not found. |
+
+The equation report preserves the exact thesis preface source and wording. The later lecture's first paragraph of part (1) names Clausius 1857 as the first incentive. Use this as a recollection recorded in 1910, with the 1873 interest in capillary molecular pressure contemporaneous. No correspondence between Clausius and van der Waals is documented in these witnesses.
+
+### Thomas Andrews (1813–1885)
+
+Born Sun 19 Dec. 1813 at 3 Donegall Square, Belfast, to linen merchant Thomas John Andrews and Elizabeth Stevenson. Studied locally, learned practical chemistry with Thomas Thomson in Glasgow, studied in Paris and at Trinity College Dublin, qualified in medicine at Edinburgh (1835) and practised in Belfast. Became vice-president and professor of chemistry at Queen's College (appointed 1845, college opened 1849). Received a Royal Medal in 1844 from the Royal Society, elected fellow in 1849. He and Queen's colleague Peter Guthrie Tait studied ozone, and their collaboration can be carried over from the earlier lives record. Ill health brought retirement by 1879; died in Belfast Thu 26 Nov. 1885, 71. The Irish biography prints 25/6 Nov.; the 1889 memoir, QUB collections and Royal Society authority use 26 Nov. Contemporary obituary [Nature 33, 157](https://doi.org/10.1038/033157a0) mentions chemistry with Thomas Thomson and transition from medical practice. [Dictionary of Irish Biography](https://www.dib.ie/biography/andrews-thomas-a0165) and [Royal Society authority record](https://catalogues.royalsociety.org/CalmView/Record.aspx?id=NA5916&src=CalmView.Persons) supply these anchor dates (SEC/REC). Distinguish leadership of the British Association in 1867 from local assistance in the 1874 Belfast meeting presided over nationally by Tyndall.
+
+1889 *The Scientific Papers of the Late Thomas Andrews*, ed. P. G. Tait and A. Crum Brown, is a period memoir (H with quoted D papers and correspondence). [Memoir pp. liv–lv](https://archive.org/details/cu31924012212019/page/n63/mode/1up), IMG. [QUB manuscript catalog](https://www.qub.ac.uk/directorates/InformationServices/TheLibrary/SpecialCollections/FileStore/Filetoupload%2C677749%2Cen.pdf) lists working drawings of Andrews's apparatus and CO₂ curves and a copy of Maxwell's 1876 referee report. The copies of 1869 and 1876 research pages and apparatus provenance are not evidence of every letter's autograph.
+
+### James Thomson (1822–1892)
+
+Born Sat 16 Feb. 1822 in Belfast, mathematician James Thomson's son and William Thomson's older brother. Studied at Glasgow, apprenticed under William Fairbairn and worked as a civil and mechanical engineer. At Queen's College Belfast 1857–1873, moved to Glasgow in 1873 to succeed W. J. M. Rankine, retired 1889 with failing eyesight and died Sun 8 May 1892. [Royal Society authority record](https://catalogues.royalsociety.org/CalmView/Record.aspx?id=NA6472&src=CalmView.Persons), [Dictionary of Irish Biography](https://www.dib.ie/index.php/biography/thomson-james-a8540), and [Nature obituary](https://doi.org/10.1038/046129a0), period print record. See Chapter 16 for the brotherly and experimental ice-pressure arc and earlier route into phase-change curves. The 1870 Nature paper and the 1871 Edinburgh discussion belong together as successive printed stages of the research. The 1871–74 apparatus, model and letters show an engineer and a chemist exchanging more than judgments printed after the fact.
+
+### Heike Kamerlingh Onnes (1853–1926)
+
+Born Wed 21 Sept. 1853 in Groningen, educated there and at Heidelberg. Obtained doctorate in Groningen in 1879, became professor at Leiden in 1882 and developed a low-temperature laboratory. His doctoral thesis was Groningen, unlike van der Waals's Rijke-supervised thesis at Leiden. “Pupil” used as an honorific description in the 1910 prize ceremony is not evidence of doctoral supervision. His own Com. 108 gives a direct acknowledgment of the intellectual source and describes work of the Leiden group. It dates the preparation to Fri 10 July 1908 from 5.45 a.m. (p. 179) and positive observation of the reflective liquid surface by 7.30 p.m. (p. 181). The surface was visible where the wires pierced it, and he reports comparison to carbonic acid in a Cagniard de la Tour tube. Kuenen is documented arriving at that observation. Nobel Prize 1913 and Nobel lecture 11 Dec. 1913, died Sun 21 Feb. 1926 in Leiden. [KNAW life notice](https://dwc.knaw.nl/DL/levensberichten/PE00001186.pdf), [Nobel archive](https://www.nobelprize.org/prizes/physics/1913/onnes/facts/), and [Com. 108 in Proceedings vol. XI](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=192). English Proceedings translation at time of publication, pp. 168–185, with 24-page offset only between p. 168 and p. 185, then plates. IMG checked p. 168 step using van der Waals, p. 179 start and p. 181 identification; apparatus photo plate I PDF 209. Earlier 1873–1875 continuity question receives an experimentally useful descendant here. The application used more than the equation, including careful isotherms, calibrated cryogenics and materials work, and the later principle of corresponding states.
+
+Prior lives retained without duplication: Clausius in Chapters 14 and 20 (and ch24 recent papers), Maxwell in Chapters 17 and 22, Mendeleev in Chapter 25. Four central persons serve identifiable roles. Skip ambient scenery unless source supports it.
+
+## Encounters, letters and material traces
+
+### L-C26-50
+- claim: Andrews and Maxwell exchanged information and questions about CO₂ and nitrogen, with Maxwell referring back to Belfast in his letter of November 1874.
+- class: personal tie, reported conversation, letter.
+- source: Tait and Crum Brown, 1889 *Scientific Papers of the Late Thomas Andrews*, Memoir pp. liv–lv, direct images [leaf 63](https://archive.org/details/cu31924012212019/page/n63/mode/1up) and [leaf 64](https://archive.org/details/cu31924012212019/page/n64/mode/1up), IMG.
+- type: D by later print excerpt for words, H for editorial date and inferred specific meeting.
+- quote: “What you told us at Belfast about the properties of a mixture of carbonic acid and nitrogen has been often in my thoughts”.
+- note: News of the meeting opening in [*Nature* 10 p. 308, 20 Aug. 1874](https://archive.org/details/paper-doi-10_1038_010308a0), original IMG, says opening was yesterday. The [closing account, 3 Sept.](https://doi.org/10.1038/010361a0) says Wednesday 26th (publisher excerpt). [Campbell and Garnett's *Life*](https://jimonlight.com/wp-content/uploads/2010/06/maxbio.pdf#page=194) links Maxwell to the 1874 BA Belfast meeting. The memoir labels the letter only by month and year in the editorial paragraph. Maxwell's Belfast words plausibly refer to the 19–26 Aug. meeting, with no exact day or contemporary session transcript reached. The papers on mixed gases were not all presented formally at Belfast. This is separate from the later 1876 letter excerpt and the paper read as the 1876 Bakerian Lecture.
+
+### L-C26-51
+- claim: Andrews's letter to James Thomson on 5 February 1874 gives evidence of early active reading of the Dutch thesis in Belfast and describes the passage of Andrews's apparatus to other sites.
+- class: letter, tie, reading, experimental replication.
+- source: J. Larmor and J. T. Bottomley, eds., *Collected Papers in Physics and Engineering by James Thomson* (Cambridge, 1912), biographical sketch p. lxxi, IA [direct n76](https://archive.org/download/collectedpapersi00thomrich/page/n76/mode/1up), Commons PDF 77, IMG.
+- type: D, later printed letter.
+- quote fragment: “Bessy and I are hard at work on Diderik van der Waals!”
+- note: The text opens by acknowledging a prior letter from the 28th and the *Glasgow Herald* notice of Thomson's Greenock Watt Lecture. Andrews is glad the experiments worked and Bottomley showed liquefaction to the Natural Philosophy class. Cumine had two Edinburgh orders and was expected to execute the order from “your brother” (James's brother William). Andrews's health and Cumine's family bereavement appear in the letter but do not supply a date for a second visit. This is a documentary tie between Andrews and Thomson and evidence they circulated ideas and apparatus. Reference to van der Waals documents engagement with his work without evidence of a personal meeting. Bessy's relationship to Andrews is not labelled in the letter; keep her as “Bessy” unless independently established.
+
+### L-C26-52
+- claim: In April 1874 Andrews wrote to James Thomson on acetic acid results and a test, and immediately afterward described his reading of the Dutch paper and being occupied with his results.
+- class: personal correspondence and exchange of apparatus.
+- source: *Collected Papers in Physics and Engineering by James Thomson* biographical sketch, 1912 pp. lxxii–lxxiii, IA direct n77–78, Commons [PDF 78–79](https://upload.wikimedia.org/wikipedia/commons/f/f4/Collected_papers_in_physics_and_engineering_%28IA_collectedpapersi00thomrich%29.pdf#page=78), IMG.
+- type: D, later printed letters.
+- quote fragment: 16 April, “I am deep in the Dutch paper”.
+- note: 15 April compares what Regnault got with what Andrews and Thomson got and requests the apparatus before mid-June or early July. 16 April gives a second date before Maxwell's 15 Oct. review. The appendix has at least two material models, and the 1912 editors also mention a model at a London exhibition in 1876 (p. lxxiv IMG). Keep Thomson's model, Andrews's exhibited model, and Maxwell's fancy surface separate pending full provenance.
+
+### L-C26-53
+- claim: Kamerlingh Onnes explicitly credits van der Waals's theory for the first planned determination of helium isotherms and reports identifying liquid helium in the evening of 10 July 1908.
+- class: use of work, experimental act and date.
+- source: Onnes, “The liquefaction of helium,” Physical Laboratory at Leiden Comm. No. 108, *Proceedings* XI pp. 168, 179 and 181, [file](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=192), original English proceedings images PDF 192, 203, 205.
+- type: D; contemporary translation.
+- quote fragment: “As a first step on the road towards the liquefaction of helium the theory of van der Waals indicated the determination of its isotherms”.
+- note: Header dated June 1908 at the top of p. 168 is the end of the previous article (Smits), never Onnes's date. P. 179 says the team began preparing hydrogen on the 10th at 5:45 a.m., p. 181 identifies helium by reflection at 7:30 p.m. on that run and names Kuenen. It explicitly compares appearance with carbonic acid in a Cagniard de la Tour tube. The inference about corresponding states uses the lived apparatus story from the report rather than conflating the original formula with the 1880 reduction. The relationship between the physicists is independently attested by a labelled photograph with competing dates, and by Onnes's near-contemporaneous Nature obituary of 1923. Kox quotes a 1919 personal letter but the manuscript/day were not reached.
+
+### L-C26-54
+- claim: Van der Waals's title specified a public defense at three in the afternoon on 14 June 1873 and its preface gives direct evidence of his student tie to Rijke.
+- class: event, relationship and contemporaneous motive.
+- source: Leiden first print [PDF 7 and 10](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=7), IMG. [Leiden doctoral record](https://www.lorentz.leidenuniv.nl/history/explosion/HAL_tree.html) confirms act and adviser.
+- type: D (thesis) and REC.
+- note: Chapter can pair with van der Waals's later first-person recollection about Clausius (Nobel Lecture Dec. 12 1910, PDF p. 1, R, IMG). It is not proof of a meeting or a substitute for the contemporary account.
+
+### L-C26-55
+- claim: Maxwell refereed Andrews's further work on the gaseous state of matter for the Royal Society in 1876.
+- class: documented reviewing act.
+- source: [Royal Society RR/7/434](https://makingscience.royalsociety.org/items/rr_7_434/referees-report-by-james-clerk-maxwell-on-a-paper-on-the-gaseous-state-of-matter-by-thomas-andrews), REC digital catalogue, corroborated by QUB MS2 catalogue. Manuscript not compared.
+- type: D via official catalogue, no direct quotation.
+- note: This is a separate archival act from the letter excerpt about hearing about a mixture. There is also a separate 1876 memoir letter excerpt, with no verified link between those two acts.
+
+## Images for W1b
+
+| Visual and location | Holder and claimed status | Constraint or caption detail |
+|---|---|---|
+| Thomas Andrews frontispiece, including signature, 1889 Scientific Papers | [Commons image](https://commons.wikimedia.org/wiki/File:Andrews_Thomas.jpg) PDM; [Royal Society portrait catalogue](https://catalogues.royalsociety.org/CalmView/Record.aspx?id=IM%2F000102&src=CalmView.Catalog), record IM/000102 confirms 1889 frontispiece. Original leaf also verified in IA book early leaves. | Book editors Tait and Crum Brown are not photographers; known source 1889, photographer undetermined in cited item. |
+| James Thomson portrait and optional signature in 1912 volume | [Commons portrait](https://commons.wikimedia.org/wiki/File:JamesThomson(1822-1892).JPG), PDM with country-of-origin note. [Original book](https://archive.org/details/collectedpapersi00thomrich), IMG first leaves. | James the engineer, not father James, brother William, or J. J. Thomson. Use book frontispiece if higher scan quality and name it in caption. |
+| Van der Waals individual portrait | [Rijksmuseum RP-F-00-6834](https://id.rijksmuseum.nl/200704908) explicitly Public domain. Attributed photographer Johannes Diderik van der Waals (1873–1971), elder sitter is named in title but subject identifier carries conflicting dates. | Follow collection's attributed maker, date 1904–1910 and public domain notice if the image view checks the sitter. Website subject dates and youth make it a weaker route than the pair or period young portrait. [Commons Nobel-source portrait](https://commons.wikimedia.org/wiki/File:Van_der_Waals.jpg) also carries PD, tiny 280×396 and unknown actual photographer. Larger [Commons encyclopaedia portrait](https://commons.wikimedia.org/wiki/File:Johannes_Diderik_van_der_Waals.jpg) has US-only tag on its face and should be skipped under current W1b rule despite an unverified Dutch alternative. |
+| Van der Waals and Kamerlingh Onnes with apparatus in Leiden | [Commons original scan](https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_and_Johannes_Diderik_van_der_Waals.jpg), PD by age, layer dates 1908. [UvA](https://staff.fnwi.uva.nl/j.deboer/master/websites/history.php) 1908. [Leiden lab archive image 095](https://www.lorentz.leidenuniv.nl/history/KOL_archive/photographs/pages/page_98.html) 1911 and [Linda Hall](https://www.lindahall.org/about/news/scientist-of-the-day/heike-kamerlingh-onnes/) 1909. | Caption “early twentieth century” or list date discrepancy if the archive thumbnail matches precisely. No evidence the pair is pictured on the day of the 1908 run. |
+| Gas-liquefaction apparatus directly documented by Onnes and abstract capillary view | [English Royal Academy *Proceedings* XI, 1908, Plate I](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=209), original 1908 plate IMG, signed by report author, photographer unknown, PD by period, institutional scan. | Photo is apparatus, not proof of precise moment. Prefer date wording as contemporary publication and keep with epilogue. Leiden archive image 098 is described as a photo taken next day, rights at that URL still to be checked if used. |
+| Public thesis title, equation and diagram sheet | [ETH-Bibliothek Zürich Rar 24694, e-rara](https://doi.org/10.3931/e-rara-85734), PDM. IIIF manifest [here](https://www.e-rara.ch/i3f/v20/24374531/manifest). Text compared in original Leiden PDF p. 7 title, printed p. 56 equation, diagram p. PDF 149. | Prefer ETH manifest for image. Print identifies date/time. Plate contains eight figures including Thomson comparison. The ETH PDF uses different offsets. |
+| Reflex construction and gas–liquid model | James Thomson 1912 Cambridge *Collected Papers*, [n393 for printed p. 281](https://archive.org/download/collectedpapersi00thomrich/page/n393/mode/1up), reprint of 1871/72 curve, and [n389 for p. 277](https://archive.org/download/collectedpapersi00thomrich/page/n389/mode/1up), images of models from 1862 and 1869. PD by age, University of California holding, IA scan and [Commons container](https://commons.wikimedia.org/wiki/File:Collected_papers_in_physics_and_engineering_(IA_collectedpapersi00thomrich).pdf). | Label the 1871 presentation vs reprint, and distinguish the separate models. |
+| Andrews isotherms and apparatus | [1869 first-print Notre Dame PDF](https://www3.nd.edu/~powers/ame.20231/andrews1869.pdf), p. 583/PDF 9 plot and Plate LXIII/PDF 17 apparatus, scan rights unstated. [1889 collected original text and plates](https://archive.org/details/cu31924012212019), period PD alternate, portrait PDM separately. | Use an eligible public domain non-JSTOR scan for plot and plate. Modern redraw of the 83 recorded rows is separately possible and source scale is air-pressure proxy. |
+| Maxwell's equal-area figure | *Nature* 11 p. 358, [1875 original PDM IA item](https://archive.org/details/paper-doi-10_1038_011357a0). | Use researched page and reader-scale redraw if desired. P. 359 carries the prescription. |
+| Clausius formula and Mendeleev original 1861/1870 | [Annalen 1870 Clausius original](https://archive.org/details/sim_annalen-der-physik_1870_141_9) and original copies in the Mendeleev report. Use eligible period scans if terms checked. Existing prior chapter portraits for Clausius, Maxwell and Mendeleev can be picked from local manifests. | 1875 Gallica/Digest and JSTOR are text support only under W1b. Book pages should serve a content purpose, such as the printed virial or the liquid calculation. |
+| Queen's College Belfast and Leiden place views | No verified eligible pre-1926 image selected in this search. | Candidate route subsequent campus histories / period books with public-domain scans. The experiment needs the apparatus more than a modern campus view. |
+
+## Timeline
+
+Use the January dateline with day unset on Mendeleev's German 1861 article. Andrews received Mon 14 and read Thu 17 June 1869. Clausius dated 1870, James Thomson’s August 1870 Nature discussion, Mendeleev’s November 1870 response, Andrews’s 2 June 1871 discourse and Thomson’s Edinburgh report discussed elsewhere. Sat 14 June 1873 Leiden. Thu 5 Feb. and Thu 16 April 1874 early Belfast thesis reading. Wed 19–Wed 26 Aug. 1874 bound the meeting, with the exact day of the mixture discussion open. Thu 24 and Tue 29 Sept. NS Russian presentations from the later records. Thu 15 Oct. Maxwell review. November letter dated only by memoir. Thu 18 Feb. 1875 Chemical Society lecture and Thu 4, 11 March installments. Onnes 10 July 1908 and van der Waals 12 Dec. 1910 retrospective belong to the epilogue if used.
+
+## BRIEFS of the chapter 26 step 6 agents
+
+### BRIEF-common.md
+
+# Chapter 26. The continuity of gas and liquid
+
+S6a. Model of form: chapter 3 briefs and REPORT 8.1 in EVIDENCE.md, adapted with chapter 23. CHAPTER-LIST.md gives order key 1870, work from 1861 to 1875, and question: Are gas and liquid one state, and what do the forces between molecules do? Core: van der Waals (home chapter), Clausius, Maxwell, Mendeleev. Supporting: Andrews, James Thomson, Kamerlingh Onnes. Inputs: chapters 14, 18, 20, 22. Mendeleev's fluid studies supply a cross-over. James Thomson is William Thomson's brother.
+
+| Task | Assigned inventory IDs |
+|---|---|
+| equation | D:Clausius:R9, D:Clausius:R10, D:Maxwell:R18 |
+| coexistence | D:Maxwell:R16 |
+| mendeleev | B:Mendeleev:R4, B:Mendeleev:R5 |
+| lives | None |
+
+Sources: EVIDENCE.md 2593–2599 (visitor tie), 3013–3023 and 3115 (Mendeleev, Andrews), 4029–4031 (Clausius), 4072–4077 (Maxwell), 4283–4285 (thesis). Each task owns temporary downloads under ~/AppData/Local/Temp/claude/s/ch26/<task>/. Preserve progress in .ignore/step6/ch26 and only scripts and data in code/ch26/step6-checks/<task>/. Start each report as STATUS: PARTIAL, mark STATUS: COMPLETE when accounted for. S6a/S6b only.
+
+Labels: IMG (compared with page image), OCR (scan text), REC (record), NO (unopened), SEC (secondary). State edition and volume and confirmed page/leaf mapping. Tie/motive require image-verified original words, plus translation when applicable. Classify D (document of the time), R (later recollection), H (historical argument). Separate tie, printed exchange, judgement and use of work. Compute weekdays, keep reading, receipt and printing separate. Treat Imperial Russian dates as OS where supported; show conversion.
+
+Image candidates require PD by age or PDM, with holder URL and terms. CC BY/SA/NC, CC0, JSTOR, Gallica and US-only labels fail W1b. Prefer non-Google PD scan, Google scans of public-domain works remain eligible under W1b. Restricted scans may support text. Record title, owner, licence evidence, caveats and exact location.
+
+Traps: sign and factor of two in the virial; bounded boundary term vs equilibrium; molar versus per-particle volumes; leading dilute hard-sphere correction extrapolated to dense states; supercritical continuity versus coexistence; meniscus disappearance versus density and opalescence; location and dates of Thomson curves and Maxwell's unstable-loop reasoning; gas constant normalization versus historical priority. Gibbs's 1875 surface belongs to Chapter 27 beyond the tie. Boltzmann 1898 belongs later. Onnes's 1908 helium is a dated consequence.
+
+Routes:
+- ETH-Bibliothek original Dutch thesis, https://doi.org/10.3931/e-rara-85734, title 24374531, https://www.e-rara.ch/i3f/v20/24374531/manifest, Public Domain Mark. Leiden copy https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf.
+- Clausius IA sim_annalen-der-physik_1870_141_9; Maxwell IA paper-doi-10_1038_010477a0, paper-doi-10_1038_011357a0, paper-doi-10_1038_011374a0, or bound Nature volumes. Maxwell reprint IA scientificpapers02maxw.
+- Andrews original IA jstor-109009 text-only for W1b, Phil. Trans. 159 pp. 575–590 and plates. Memoir and reprint IA cu31924012212019.
+- Thomson Nature 2, DOI 10.1038/002278a0 (1870). IA collectedpapersi00thomrich (1912), pp. 276–325. NLI PS_UR_093963 records Belfast 1871–2 communication pp. 24–36 as printed 1873.
+- Mendeleev original German DOI 10.1002/jlac.18611190102 (1861) and 10.1002/andp.18702171218 (1870). 1874/75 originals from references in Collected Works VI (1939) pp. 211, 212, 221 ff.; Nature 15 pp. 455–457 (1877) DOI 10.1038/015455b0.
+
+### BRIEF-paper.md
+
+# Chapter 26 paper briefs
+
+Read BRIEF-common and task. Check required first-edition pages on images or document precisely what the search could not verify. Use image-transcribed equations and tables. Required headings follow chapter 3 REPORT 8.1 and chapter 23 BRIEF-paper: summary, inventory extension, heads, symbols, page maps, tables, proof chains and gaps, inputs from others, ledger, episodes and joins, gaps, access. Allocate L-E26, L-C26, L-M26, L-V26 IDs. Record exact page URL and leaf. Use Spanish, German, Dutch or Russian original text as applicable, and mark translations. Compute dates and key arithmetic in scripts. Retain printed and computed values separately; flag discrepancies.
+
+State source argument and explicit assumptions. For modern checks identify boundary condition for long-time virial, domain of excluded-volume approximation and endpoint free-energy assumptions for area equality. For measured findings record measurement equation, readings, inference and uncertainty using author statement, scatter, instrument, or printed digits, in order. Mark source gaps. Collect parts early.
+
+### TASK-equation.md
+
+# S6b equation
+
+D:Clausius:R9–R10, D:Maxwell:R18. Read first-print Clausius 1870 pp. 124–130, 1873 Dutch thesis, then first-print Maxwell 1874 pp. 477–480. Verify all Clausius and Maxwell pages; thesis heads, preface, contents, formulas, both corrections, critical calculations and plates. Record scope, derivation stages and assumptions, who is named, compare values and the two volume corrections. Distinguish a time mean from a mechanical instantaneous identity. Report ch26-equation.md and parts-equation. Script folder equation.
+
+### TASK-coexistence.md
+
+# S6b coexistence
+
+D:Maxwell:R16. First-print Andrews Bakerian Lecture pp. 575–590 and plates; apparatus, calibration, CO2 isotherms and inferred critical value. Track James Thomson 1870 and 1871 original communications plus 1912 reprint pp. 276–325 as search route; identify the first rising curve read and distinguish presentation and printing. Maxwell 1875 both installments, argument and sources; no specific-heats treatment here. Reproduce representative readings and area condition, note assumptions and rounding. Report ch26-coexistence.md and parts-coexistence. Script folder coexistence.
+
+### TASK-mendeleev.md
+
+# S6b Mendeleev
+
+B:Mendeleev:R4–R5. First 1861 German pp. 1–11, inspect exact definition, formulas, experimental data, meaningful checks, and credits. German response to Andrews 1870 pp. 618–626. Find two original 1874 Russian meeting notes and 1875 book, use Collected Works VI if needed. Check units, uniform gas constant, date, Horstmann comparison if accessible and Nature 1877 scope. Record attempts and precision of fallback. Report ch26-mendeleev.md and parts-mendeleev. Script folder mendeleev.
+
+### TASK-lives.md
+
+# S6b lives
+
+Van der Waals full life from dated sources, supporting lives Andrews, James Thomson and Kamerlingh Onnes. Reuse preceding chapters for Clausius, Maxwell and Mendeleev. Check contemporary University Leiden and Amsterdam documents, autobiographical material and Nobel lecture, period obituaries. Study Maxwell–Andrews letter in 1889 Memoir pp. liv–lv, find Belfast meeting dates and test its association with the letter. Seek another dated tie and exact evidence for Rijke, van der Waals and Onnes. Record image eligibility for portraits, places, historical publications, apparatus and curves. Compute weekdays and joins. Report ch26-lives.md and parts-lives. Script folder lives.
