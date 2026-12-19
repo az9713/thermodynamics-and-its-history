@@ -30,7 +30,7 @@ Chapter 25 (Mendeleev, order key 1869) is in stage S6b (source search). Three of
 | `table` | DONE | `ch25-table.md`, STATUS: COMPLETE | `table/table1869.py`, `table/dates.py` |
 | `predict` | DONE | `ch25-predict.md`, STATUS: COMPLETE | `predict/predict1871.py`, `predict/dates.py` |
 | `forerunners` | DONE | `ch25-forerunners.md`, STATUS: COMPLETE | `forerunners/forerunners.py`, `forerunners/dates.py` (output: `out_forerunners.txt`) |
-| `lives` | STARTED, NO RESULT SAVED | none: no report, no `parts-lives/` | none |
+| `lives` | STARTED, NO RESULT SAVED | none: no report; `parts-lives/` is empty | none |
 
 - Verified at the pause: line 1 of the three reports says COMPLETE, and the main session ran all six scripts (exit code 0, last line PASS). Not verified: the main session did not compare the reports with the page images.
 - `lives` was stopped about 3 minutes after its start. It left three downloads in the scratch folder `~/AppData/Local/Temp/claude/s/ch25/lives/`: `rs34.txt`, `rs34pn.json`, `rs34_p329.jpg` (by the names, probably Proc. Royal Society vol. 34, for the Davy Medal of 1882; not checked). Treat `lives` as not started.
