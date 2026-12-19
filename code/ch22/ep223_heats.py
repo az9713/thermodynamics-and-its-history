@@ -119,4 +119,8 @@ ok(sp.simplify(be - 2 / (3 * (cp / cv - 1))) == 0)
 
 # (22.126) the conduction ratio
 ok(abs(10000000 / 7000 - 1428.6) < 0.05, 10000000 / 7000)
+# (22.66e) p. 32 of Part II: q = (3/4) beta p l v (T'-T)/(J T x), x in inches, with the printed inputs; and 40000/0.0040
+_c = 0.75 * 1.634 * 2116 * (1 / 400000 / 12) * 1505 / (772 * 522)
+ok(abs(1 / (_c * 12) - 41303) < 1, 1 / (_c * 12))
+ok(abs(40000 / 0.0040 - 1e7) < 1)
 print("PASS (%d checks)" % N)

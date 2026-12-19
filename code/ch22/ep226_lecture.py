@@ -237,4 +237,8 @@ ok(abs(0.00014 / (25.4 / 447000) - 2.46) < 0.01)                          # Meye
 ok(abs(0.0003 / 1.064e-4 - 2.82) < 0.01)
 for tc, mv in [(8.3, 0.000333), (21.5, 0.000323), (34.4, 0.000366)]:
     ok(abs(mv / (0.01878 * (1 + 0.00365 * tc) / 100) - {8.3: 1.721, 21.5: 1.595, 34.4: 1.731}[tc]) < 0.003)
+# ---- stage R (reviewer A, N3, N8, N9): Meyer's factor, the exponent of the pressure, the exponent of the temperature
+ok(abs(math.log(1.0278) / math.log(25.58 / 0.56) - 0.0072) < 0.0001 and abs(25.58 / 0.56 - 45.7) < 0.05)
+ok(abs(math.log(1.2624) / math.log(646 / 512) - 1.0023) < 0.00005)
+ok(abs(2.66 / 1.046 - 2.54) < 0.005)
 print("PASS (%d checks)" % N_)

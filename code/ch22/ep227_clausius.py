@@ -64,4 +64,7 @@ ok(abs(447000 / 400000 - 1.1175) < 1e-4 and abs(400000 / 389000 - 1.0283) < 1e-4
 ok(abs(11 * 3600 / 4e6 - 0.0099) < 1e-9 and abs(14 / 0.0099 - 1414.1) < 0.1)
 ok(abs(1e7 / 7000 - 1428.6) < 0.1 and abs(7000 / 1400 - 5.0) < 1e-9)
 ok(abs(0.4536 - 0.45359237) < 2e-5 and 4356 != 4536 and sorted(str(4356)) == sorted(str(4536)))   # "4356" of the machine text and .4536 of the print: same digits
+# ---- stage R: p. 32 of Part II (the table of resistances) against the note of Niven
+ok(abs(0.0198 / 0.0040 - 4.95) < 1e-9 and abs(1400 * 0.0198 / 0.0040 - 6930) < 1e-6)
+ok(abs(1e7 / (3600 * 0.4536) - 6124) < 0.5 and abs(40000 / (0.0198 * 3600 * 0.4536) - 1237) < 0.5)
 print("PASS (%d checks)" % N_)

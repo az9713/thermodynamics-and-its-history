@@ -159,7 +159,7 @@ nfun = sp.solve(sp.Eq((n + 3) / (2 * (n - 1)), s), n)[0]
 ok(sp.simplify(nfun - (2 * s + 3) / (2 * s - 1)) == 0)
 ok(sp.diff(nfun, s).subs(s, 1) == -8)
 s_est = math.log(1.2624) / math.log(646 / 512)               # the viscosity ratio and the temperature ratio of episode 22.6
-ok(abs(s_est - 1.0025) < 0.001, s_est)
+ok(abs(s_est - 1.0023) < 0.0001, s_est)
 n_est = (2 * s_est + 3) / (2 * s_est - 1)
 ok(abs(n_est - 4.98) < 0.01, n_est)
 ds_1pc = math.log(1.01) / math.log(646 / 512)
