@@ -395,14 +395,14 @@ This file is at chapter level. The episodes of a chapter are made in step 6, whe
 - question: Do the atomic weights put the elements in one order?
 - persons: core: Mendeleev. supporting: L. Meyer, Newlands, de Chancourtois, Odling. brief: Lecoq de Boisbaudran, Winkler, Nilson.
 - fields: chemist; cross-over: none
-- main results: (1) The table of 17 February 1869 and the eight conclusions [regularity with no derivation; stays as data]. (2) The predictions of 1871 for three elements [regularity used for a prediction].
+- main results: (1) The table attributed to 17 February 1869 OS and the eight conclusions [regularity with no derivation; stays as data]. (2) The predictions of 1871 for three elements [regularity used for a prediction]. Corrected by step 6 (`CH25-PLAN.md`): the circulating sheet, meeting of 6 March OS and paper/abstract of 1869 are separately dated witnesses. The later prediction is available in the German volume dated 1872 and its 1895 reprint.
 - main authors: Mendeleev
 - inputs, parallels, tests: the tests of the predictions in 1875, 1879 and 1886 (Lecoq de Boisbaudran, Nilson, Winkler) [measured findings of other persons]; de Chancourtois 1862; Odling 1864; Newlands 1863 to 1866; L. Meyer's curve of atomic volumes, 1870.
 - results: B:Mendeleev:R1-R3
 - depends on: 12, 21
-- visitor tie: none found with a core person of a different chapter. Mendeleev and L. Meyer, dispute in print (same chapter). Mendeleev heard Cannizzaro at Karlsruhe; that is not a tie.
+- visitor tie: Corrected by step 6 (`CH25-PLAN.md`): the 1984 *Letopis* places Kekulé with Mendeleev in Paris (1867, p. 90) and reports Cannizzaro's introductions (1879, p. 190). Type H. It also reports that Meyer sent an offprint (p. 226), a distinct act from Meyer's published acknowledgment and the joint Davy award. Karlsruhe attendance supplies no evidence of a personal act there.
 - gives: a place with no element, to chapter 32.
-- sources: OCR (the German abstract of 1869, p. 405; the paper of 1871 in a reprint). NO: the sheet of 17 February 1869 and the Russian papers.
+- sources: Corrected by step 6 (`CH25-PLAN.md`): IMG for *Zeitschrift für Chemie* 1869 pp. 405–406, the Russian Chemical Society minutes p. 35 and selected pages of the 1869 paper, the undated sheet facsimile, and selected pages of Seubert's 1895 reprint of the German 1872 publication. Selected first-print *Annalen* Suppl. VII and VIII pages OCR. See the plan for the first-print limits and discovery records.
 
 ### Chapter 26. The continuity of gas and liquid
 - years: 1870; 1861, 1869, 1871, 1873, 1874, 1875

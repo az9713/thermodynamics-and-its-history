@@ -18,7 +18,15 @@ This file gives the current state and the next step. It does not repeat the evid
 4. Evidence standard, taken from the Carroll project ("Similarity does not prove influence"): each relation needs one source and one short quote, with a label. The labels are: document of the time, later recollection, historian's argument.
 5. **The episodes of a chapter must not read as disjointed.** The user wrote on 2026-12-09, when accepting the plan of chapter 17: "do not make the 8 episodes read like disjointed." The design for it (6 rules and 1 check; the main agent's interpretation) is `CH17-PLAN.md` section 10. Apply it to each chapter.
 
-## PAUSED 2026-12-19 12:42 on the user's request: START HERE
+## Resumed 2026-12-19: start here
+
+The user asked Codex to finish all 39 chapters with subagents. Chapters 1–24 were verified at the prior handoff. Chapter 25 is the first unfinished chapter. The earlier pause below records what survived the previous run.
+
+- Chapter 25 S6a–S6c are complete. All four source reports are copied to `EVIDENCE.md` Part 29 (line 79204), with 67 ledger rows from line 37443 of `LEDGER.md` and life sheets, timeline and images from line 5237 of `LIVES.md`. `ch25_copy_step6.py` and all eight S6b checks PASS. The 1984 *Letopis* adds attributed evidence for a Kekulé meeting, Cannizzaro's introductions, correspondence with Cleve and Nilson, and a telegram to Winkler. The minutes p. 35, Russian conclusion p. 76, German abstract pp. 405–406, Meyer reprint pp. 10–11 and 16, Davy address p. 329, Winkler p. 183 and Lecoq pp. 1105, 612–613 were independently compared with page images. Lecoq used the same combined gallium sample for the post-treatment density 5.956.
+- `CH25-PLAN.md`, `ch25/BRIEF.md`, `ch25/CH25-FRAME.md`, and checked drafts 25.3–25.6 are written. Episodes 25.1–25.2 and 25.7–25.8 have assigned writers. W1b is in progress. Then assemble, add figures and links, render HTML, run independent reviews and repairs, and repeat chapter checks. Never use `assemble.py --force`.
+- Chapter 26 source briefs are complete under `.ignore/step6/ch26/`; source reports are in progress. It has an original Dutch thesis scan in ETH e-rara, DOI `10.3931/e-rara-85734`. Use `PIPELINE.md` for Chapter 26 and onward. Integrate shared evidence one chapter at a time. Keep the final chapters' sources and handoff limited to this book's 1911 endpoint.
+
+## Previous pause 2026-12-19 12:42
 
 **The user paused all work on chapter 25. All agents are stopped. Start again only when the user asks.** Chapters 1 to 24 are DONE. This block is newer than the text below it.
 

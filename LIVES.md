@@ -5233,3 +5233,185 @@ Tests applied to each candidate: (1) the licence text of the item or file is rea
 
 Academy building and Physical Institute Erdberg: two Commons searches (a search for "Erdberg Physikalisches Institut Wien Stefan" and one for "Akademie der Wissenschaften Wien Universitätsgebäude Alte Aula") returned 0 files. No pre-1900 print found. Title-page image of the 1872 *Theory of Heat* (the OCR title page only): not viewed. Portrait of Clausius, Maxwell, Tait by Commons for a plate: held in earlier chapters by reference.
 
+
+# Chapter 25 persons
+
+Extracts from `EVIDENCE.md` REPORT 29.4. See the full report for limitations.
+
+## V-1. Royal Society of London. An award to two people
+
+D, IMG. Proceedings of the Royal Society of London XXXIV, anniversary meeting, pp. 301 and 329. First journal printing. London imprint 1883 (title leaf OCR). NS. Item per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34, sim_microfilm, no licence or rights field. Each index below independently matched by the MD5 of the leaf and n-index JPEG at nominal width 1000. Printed p. + 21 = leaf = viewer number in both tests.
+
+- [p. 301, leaf 322](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34/page/n322/mode/1up) opens the meeting. “November 30, 1882.” Thursday NS. “THE PRESIDENT in the Chair.”
+- [p. 329, leaf 350](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34/page/n350/mode/1up) *President’s Address*. “The Davy Medal has been awarded to Dimitri Ivanovitch Mendeleeff and Lothar Meyer.” It says that chemists already knew many relations and that these two “have laid the foundation of a general system of classification of the elements.” It illustrates the periodic return by a series after hydrogen, then by curves of atomic volume and melting point. No adjudication between the two. No joint work, meeting of the two or attendance of either inferred. Date of announcement only.
+- Untitled illustration, p. 329 IMG. No unit or column heads specified. The third column below is my subtraction, right less left.
+
+| First printed column | Second printed column | Difference |
+|---|---|---:|
+| Lithium 7 | Sodium 23 | 16 |
+| Beryllium 9·4 | Magnesium 24 | 14.6 |
+| Boron 11 | Aluminium 27·4 | 16.4 |
+| Carbon 12 | Silicon 28 | 16 |
+| Nitrogen 14 | Phosphorus 31 | 17 |
+| Oxygen 16 | Sulphur 32 | 16 |
+| Fluorine 19 | Chlorine 35·5 | 16.5 |
+| | Potassium 39 | |
+
+Seven plus eight gives the stated fifteen. Down the first column then down the second the weights strictly increase. The paired differences vary. The address claims recurrence of differences of **property**, not equality of these weight increments. See timeline.py for exact checks.
+
+## C. Timeline
+
+Day-precision events, ordered by NS date within each group. L plus page means Letopis (V-2), H. Interpret a date only together with the source limits above. Where the original day is missing, see the month or year in the life sheets and exchange table. An empty OS field means that the source or the relevant technical report already gives NS. Each group starts a new count.
+
+### Main register
+
+| NS | Day | OS source | Days since preceding row | Event |
+|---|---|---|---:|---|
+| 1862-04-07 | Mon |  |  | de Chancourtois CR 54, 757 |
+| 1862-04-14 | Mon |  | 7 | Deville CR 54, F4 |
+| 1862-04-21 | Mon |  | 7 | de Chancourtois CR 54, 840 |
+| 1862-05-05 | Mon |  | 14 | de Chancourtois CR 54, 967 |
+| 1863-02-07 | Sat |  | 278 | Newlands CN 7, 70 reprint |
+| 1864-01-13 | Wed | 1864-01-01 | 340 | Technological Institute chair (R) |
+| 1864-01-13 | Wed | 1864-01-01 | 0 | University staff docent (R) |
+| 1864-07-30 | Sat |  | 199 | Newlands CN 10, 59 reprint |
+| 1864-08-08 | Mon |  | 9 | Newlands letter CN 10, 94 reprint |
+| 1864-08-20 | Sat |  | 12 | CN 10, 94 issue |
+| 1865-03-11 | Sat | 1865-02-27 | 203 | Election in physical chemistry (R) |
+| 1865-08-08 | Tue |  | 150 | Newlands letter CN 12, 83 |
+| 1865-08-18 | Fri |  | 10 | CN 12, 83 issue |
+| 1865-08-25 | Fri |  | 7 | CN 12, 94 issue |
+| 1866-01-12 | Fri | 1865-12-31 | 140 | Technical chemistry (R) |
+| 1866-03-01 | Thu |  | 48 | Chemical Society, Newlands |
+| 1866-03-09 | Fri |  | 8 | CN 13, 113 report |
+| 1866-03-14 | Wed |  | 5 | Newlands reply signed |
+| 1866-03-16 | Fri |  | 2 | CN 13, 130 issue |
+| 1867-04-15 | Mon |  | 395 | Paris, Kekulé L90 |
+| 1867-10-30 | Wed | 1867-10-18 | 198 | Transfer to chemistry chair (R) |
+| 1868-02-13 | Thu | 1868-02-01 | 106 | Draft statutes read L107 |
+| 1868-02-27 | Thu | 1868-02-15 | 14 | Founders approve statutes L107 |
+| 1868-11-07 | Sat | 1868-10-26 | 254 | Society statutes approved L108 |
+| 1868-11-18 | Wed | 1868-11-06 | 11 | First meeting L108 |
+| 1869-01-21 | Thu | 1869-01-09 | 64 | Printer contract meeting, minutes p. 35 |
+| 1869-02-22 | Mon | 1869-02-10 | 32 | Permission for journal, minutes p. 35 |
+| 1869-02-27 | Sat | 1869-02-15 | 5 | Leave application L109 |
+| 1869-03-01 | Mon | 1869-02-17 | 2 | Intended start of leave L109 |
+| 1869-03-01 | Mon | 1869-02-17 | 0 | Manuscript date per L109 |
+| 1869-03-13 | Sat | 1869-03-01 | 12 | Alleged circulation L110, disputed |
+| 1869-03-13 | Sat | 1869-03-01 | 0 | Leaves for inspection L110 |
+| 1869-03-18 | Thu | 1869-03-06 | 5 | Society meeting, minutes p. 35 |
+| 1869-03-24 | Wed | 1869-03-12 | 6 | Returns to Petersburg L110 |
+| 1869-04-01 | Thu | 1869-03-20 | 8 | Dairy report L110 |
+| 1869-04-09 | Fri | 1869-03-28 | 8 | Printer bill, Druzhinin via table |
+| 1869-04-15 | Thu | 1869-04-03 | 6 | Savchenkov on Odling L110 |
+| 1869-04-17 | Sat | 1869-04-05 | 2 | Russian paper footnote p. 76 |
+| 1869-05-20 | Thu | 1869-05-08 | 33 | Publication upper bound per Druzhinin |
+| 1869-09-04 | Sat | 1869-08-23 | 107 | Moscow congress per table |
+| 1875-08-27 | Fri |  | 2183 | Lecoq observation CR 81, 493 |
+| 1875-08-29 | Sun |  | 2 | Date inferred from day before yesterday, predict |
+| 1875-08-30 | Mon |  | 1 | Sealed note entered |
+| 1875-09-20 | Mon |  | 21 | Note opened CR 81, 493 |
+| 1875-11-22 | Mon |  | 63 | Mendeleev CR 81, 969 |
+| 1875-12-06 | Mon |  | 14 | Lecoq CR 81, 1105 |
+| 1876-03-06 | Mon |  | 91 | Lecoq note deposited CR 82, 1037 |
+| 1876-05-01 | Mon |  | 56 | Gallium density CR 82 |
+| 1876-09-18 | Mon |  | 140 | Gallium density CR 83 |
+| 1877-09-06 | Thu |  | 353 | Conversation including Cleve L167 |
+| 1879-01-23 | Thu | 1879-01-11 | 504 | Samples from Lecoq shown L189 |
+| 1879-03-24 | Mon |  | 60 | Arrival in Rome L190 |
+| 1879-03-24 | Mon |  | 0 | Nilson, CR 88, 645 |
+| 1879-03-25 | Tue |  | 1 | Cannizzaro introductions L190 |
+| 1879-08-18 | Mon |  | 146 | Cleve, CR 89, 419 |
+| 1879-08-19 | Tue |  | 1 | Cleve to Mendeleev L191 |
+| 1879-09-12 | Fri | 1879-08-31 | 24 | Reply draft L199 |
+| 1880-04-16 | Fri | 1880-04-04 | 217 | Mendeleev priority reply written L205 |
+| 1880-04-30 | Fri |  | 14 | Meyer, Chemical News 41, 203 via Gordin n. 45 |
+| 1882-11-30 | Thu |  | 944 | Royal Society anniversary meeting 301, 329 |
+| 1883-01-11 | Thu |  | 42 | Meyer portrait on mount ch21 |
+| 1884-04-17 | Thu |  | 462 | Nilson on beryllium L242 |
+| 1884-04-28 | Mon | 1884-04-16 | 11 | Reply L242 |
+| 1884-05-23 | Fri |  | 25 | Nilson asks return of sample L243 |
+| 1884-09-26 | Fri | 1884-09-14 | 126 | Answer to Nilson L243 |
+| 1886-02-06 | Sat |  | 498 | Germanium discovery L248 |
+| 1886-02-25 | Thu |  | 19 | Richter to Winkler JPC 182 |
+| 1886-02-26 | Fri | 1886-02-14 | 1 | Mendeleev to Winkler per Winkler JPC 183 |
+| 1886-02-26 | Fri |  | 0 | Winkler to Mendeleev L248 |
+| 1886-02-27 | Sat |  | 1 | Meyer to Winkler JPC 183 |
+| 1886-02-27 | Sat | 1886-02-15 | 0 | Cadmium analogy letter per L248, date flag |
+| 1886-03-01 | Mon | 1886-02-17 | 2 | Telegram to Winkler L249 |
+| 1886-03-05 | Fri |  | 4 | Winkler on argyrodite L249 |
+| 1886-03-12 | Fri | 1886-02-28 | 7 | Thanks for argyrodite L249 |
+| 1886-03-19 | Fri | 1886-03-07 | 7 | Argyrodite shown L249 |
+| 1886-04-17 | Sat |  | 29 | Winkler, further properties L250 |
+| 1886-04-21 | Wed | 1886-04-09 | 4 | Reply on sulfides L250 |
+| 1886-05-20 | Thu |  | 29 | Newlands, Chemical Society, JPC 196 |
+| 1886-11-14 | Sun |  | 178 | de Chancourtois, death (H) |
+
+### Earlier dates
+
+| NS | Day | OS source | Days since preceding row | Event |
+|---|---|---|---:|---|
+| 1820-01-20 | Thu |  |  | de Chancourtois, birth (H) |
+| 1829-09-05 | Sat |  | 3516 | Odling, birth (H) |
+| 1830-08-19 | Thu |  | 348 | Meyer, birth (H) |
+| 1834-02-08 | Sat | 1834-01-27 | 1269 | Mendeleev, birth (R) |
+| 1837-11-26 | Sun |  | 1387 | Newlands, birth (H) |
+| 1838-04-18 | Wed |  | 143 | Lecoq, birth (H) |
+| 1838-12-26 | Wed |  | 252 | Winkler, birth (H) |
+| 1840-05-27 | Wed |  | 518 | Nilson, birth (H) |
+| 1856-10-22 | Wed | 1856-10-10 | 5992 | Mendeleev, St Petersburg master’s degree (R) |
+| 1857-01-21 | Wed | 1857-01-09 | 91 | Mendeleev, docent (R) |
+| 1859-01-21 | Fri | 1859-01-09 | 730 | Overseas assignment (R) |
+| 1859-05-22 | Sun |  | 121 | Heidelberg arrival L59 |
+| 1860-09-03 | Mon |  | 470 | Karlsruhe opens (chapter 21) |
+| 1860-09-05 | Wed |  | 2 | Karlsruhe ends (chapter 21) |
+| 1860-09-19 | Wed | 1860-09-07 | 14 | Letter to Voskresenskii (Gordin n. 15) |
+| 1861-02-19 | Tue |  | 153 | Leaves Heidelberg L73 |
+
+### Evidence written later
+
+| NS | Day | OS source | Days since preceding row | Event |
+|---|---|---|---:|---|
+| 1889-06-04 | Tue |  |  | Faraday lecture retrospective |
+| 1906-09-15 | Sat | 1906-09-02 | 6311 | Autobiographical notes begun, 13 day offset |
+
+## D. Image register
+
+I searched all earlier ch*/img/MANIFEST.md files. Reuse Meyer in chapter 21. The other hits (e.g. a St Petersburg imprint) do not depict the persons or the institution wanted. Each retained row passes tests b–e individually. Source is neither jstor-* nor Gallica/BnF, status does not rest on US publication alone and no CC licence or CC0 applies. Test a is shown in the last column. A means original nineteenth-century print, no licence or rights field in metadata, age rule. G means Google, NOT_IN_COPYRIGHT, age rule, Google use request flagged. PDM means Public Domain Mark 1.0. K68 = Seubert’s 1895 reprint, not the Annalen. Read the article and page identifications with the three technical reports. Each IA leaf and viewer pair independently matched byte for byte here at nominal width 1000. The numbers after the colon are actual pixels of those files. Local copies are under the chapter scratch directory, lives/ID_leafN.jpg.
+
+| Maker, subject, print, printed page | IA id and viewer | leaf / n : pixels | test a |
+|---|---|---|---|
+| Newlands, Octaves, CN 12 (1865), 83 | [chemicalnewsand00sgoog](https://archive.org/details/chemicalnewsand00sgoog/page/n403/mode/1up) | 404 / 403 : 2040×2823 | G |
+| Chemical Society proceedings, CN 13 (1866), 113 | [chemicalnewsand48unkngoog](https://archive.org/details/chemicalnewsand48unkngoog/page/n123/mode/1up) | 124 / 123 : 2063×2831 | G |
+| Mendeleev, German abstract (1869), 405 | [bub_gb_tRI0AAAAIAAJ](https://archive.org/details/bub_gb_tRI0AAAAIAAJ/page/n411/mode/1up) | 411 / 411 : 1533×2500 | PDM, Google |
+| Mendeleev, conclusions (1869), 406 | [bub_gb_tRI0AAAAIAAJ](https://archive.org/details/bub_gb_tRI0AAAAIAAJ/page/n412/mode/1up) | 412 / 412 : 1531×2500 | PDM, Google |
+| Meyer, text of 1870, reprint K68 (1895), 10 | [dasnatrlichesys00seubgoog](https://archive.org/details/dasnatrlichesys00seubgoog/page/n12/mode/1up) | 13 / 12 : 2844×4502 | G |
+| Meyer, table of 1870, K68 (1895), 11 | [dasnatrlichesys00seubgoog](https://archive.org/details/dasnatrlichesys00seubgoog/page/n13/mode/1up) | 14 / 13 : 2844×4502 | G |
+| Mendeleev, historical note, K68 (1895), 45 | [dasnatrlichesys00seubgoog](https://archive.org/details/dasnatrlichesys00seubgoog/page/n47/mode/1up) | 48 / 47 : 2844×4502 | G |
+| Mendeleev, predictions, K68 (1895), 95 | [dasnatrlichesys00seubgoog](https://archive.org/details/dasnatrlichesys00seubgoog/page/n97/mode/1up) | 98 / 97 : 2856×4502 | G |
+| Odling, QJS (1864), 643 | [sim_journal-of-science_1864-10_1_4](https://archive.org/details/sim_journal-of-science_1864-10_1_4/page/n56/mode/1up) | 56 / 56 : 1040×1596 | A |
+| Meyer, six-family table (1864), 137 | [b22371333](https://archive.org/details/b22371333/page/n142/mode/1up) | 145 / 142 : 1093×1966 | PDM |
+| de Chancourtois, CR (1862), 757 | [comptes-rendus-hebdomadaires-academie-des-sciences_1862-04-07_54_13](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1862-04-07_54_13/page/n8/mode/1up) | 9 / 8 : 1134×1530 | A |
+| Winkler, the letters, J. prakt. Chem. (1886), 183 | [sim_journal-fuer-praktische-chemie-1834_1886_34](https://archive.org/details/sim_journal-fuer-praktische-chemie-1834_1886_34/page/n192/mode/1up) | 192 / 192 : 1371×2154 | A |
+| Lecoq, CR (1875), 493 | [comptes-rendus-hebdomadaires-academie-des-sciences_1875-09-20_81_12](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-09-20_81_12/page/n8/mode/1up) | 9 / 8 : 1322×1794 | A |
+| Lecoq, reply, CR (1875), 1105 | [comptes-rendus-hebdomadaires-academie-des-sciences_1875-12-06_81_23](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-12-06_81_23/page/n40/mode/1up) | 41 / 40 : 1384×1798 | A |
+| Royal Society, President’s Address of 1882, 329 | [per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34/page/n350/mode/1up) | 350 / 350 : 1223×1961 | A |
+
+Portrait and facsimile candidates. Same b–e tests. Dimensions are from the Commons file records where the original file returned 429, marked REC. The modern text licence in the site footer never supplies the licence for an object.
+
+| Candidate | Date, maker, source | Ruling |
+|---|---|---|
+| [Mendeleev](https://commons.wikimedia.org/wiki/File:Medeleeff_by_repin.jpg) 836×1000 | Ilya Repin, 1885, d. 1930 per file. Faithful reproduction, PD-Art, PD-old-95-expired and PDM | Retain. Successful retry through Special:FilePath, lives/sMedeleeff_by_repin.jpg |
+| [Meyer](https://commons.wikimedia.org/wiki/File:Lothar_Meyer_1883.jpg) 693×1033 | Wilhelm Hornung, Tübingen 11 Jan 1883, PD-old-100, PDM | Reuse ch21/img/meyer-portrait-hornung-1883.jpg |
+| [1869 sheet](https://commons.wikimedia.org/wiki/File:1869-periodic-table.jpg) 1067×1312 | Mendeleev, reproduction from unidentified book. File itself marked PD-old-100-expired and PDM | Retain **as reproduction only**. See table, P-S. No visible date. Do not assign the day from the reproduction |
+| [Newlands](https://commons.wikimedia.org/wiki/File:John_Alexander_Reina_Newlands.jpg) 240×330 REC | PD-old, PDM, photographer unknown. The date is the 2007 upload. | Hold. No original source or firm date. The file’s life dates also disagree with ODNB |
+| [de Chancourtois](https://commons.wikimedia.org/wiki/File:Alexandre-Emile_Béguyer_de_Chancourtois.jpg) 250×352 REC | PD-old and PDM, no maker or date verified | Hold for reliable identification |
+| [Odling](https://commons.wikimedia.org/wiki/File:WilliamOdling.jpg) 261×404 | Unknown photographer, before 1905 per file, source Twitter, PD-Art, PD-old-70, PDM | Hold. No demonstrated date before 1900 |
+| [Lecoq](https://commons.wikimedia.org/wiki/File:Lecoq_de_Boisbaudran.jpg) 200×230 | Unknown maker, before 1912 per file, public domain in country of origin, PDM | Hold for same reason |
+| [Nilson](https://commons.wikimedia.org/wiki/File:Nilson_Lars_Fredrik.jpg) 386×469 REC | JCS 77 plate between 1276 and 1277, 1900, attributed to Otto Petterson | Exclude, US-only mark and print too late |
+| [Winkler](https://commons.wikimedia.org/wiki/File:Winkler_Clemens.jpg) 189×259 REC | Edgar Fahs Smith collection, c. 1895, maker absent | Exclude, PD-US only |
+| [Twelve Collegia](https://commons.wikimedia.org/wiki/File:HallwayTwelveCollegiaJune2009.JPG) 3264×2448 REC | M. A. Wilson, 2009, PD-self | Exclude, modern. Commons searches on Imperial university and embankment photochrom found no reliable pre-1900 depiction of his workplace |
+| [Mendeleev in 1885](https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev_in_1885.jpg) 429×510 REC | Pixel 17, 2021 version | Exclude, CC BY-SA 2.0 |
+| Journal of the Russian Chemical Society, 1869, pp. 35, 60 and 70, PDF indices 45, 70, 80 (table P-R) | Society and Mendeleev, third-party Google PDF on cdn.infourok.ru, no verified source identifier | Hold, reading copies only. For the German print use pp. 405–406 above |
+
+The 1871 paper is represented by K68. The Hathi first-print text does not supply a plate. The Repin and Hornung portraits and the sheet have different evidentiary functions. The first two identify the sitters years later. The last illustrates the arrangement only.

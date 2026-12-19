@@ -79200,3 +79200,1908 @@ Images (public domain only; hard rule 1): portraits of Boltzmann (before 1900; W
 The form of ch23 `TASK-lives.md`. Scripts: `dates.py` (the weekday of each date used), `demon_case.py` (the smallest case of source 1: exact fractions; PASS).
 
 
+
+# PART 29. Step 6 reports for chapter 25
+
+The four reports and six task and shared brief files are copied from `.ignore/step6/ch25/`. Each report begins with `STATUS: COMPLETE`. Rows can be cited as `25:L-L25-T1`, `25:L-L25-P1`, `25:L-L25-F1` and by the row identifiers printed in the lives report. See `CH25-PLAN.md` for the source comparisons and publication decisions.
+
+## REPORT 29.1 The sheet, Russian paper and German abstract of 1869 (file `ch25-table.md`)
+
+STATUS: COMPLETE
+
+# ch25 table (S6b): Mendeleev's table of 1869, the abstract and the paper
+
+## 1 Summary
+
+Task `table`, chapter 25 (Mendeleev, order key 1869). Result ids `B:Mendeleev:R1`, `B:Mendeleev:R2`. All numbers below were copied from page images (IMG) unless a label says OCR, SEC (secondary text), REC (recomputed) or NO (not read). Dates: Russian prints use OS (12 days behind NS); Zeitschrift für Chemie uses NS. The weekdays come from `dates.py`.
+
+- **Source 1 (required) done.** The German abstract (Z. Chem. 12 = N.F. 5, 1869, pp. 405-406) is read on the page images of a Google scan (item `bub_gb_tRI0AAAAIAAJ`, leaf = page + 6). It prints one table (19 lines, 66 cells, 63 symbols, 4 bare "?" cells) and 8 numbered conclusions. It has no date, no author's place, no names of Cannizzaro, Meyer, de Chancourtois, Newlands or Odling, and none of the words "Periode", "periodisch", "Gesetz". "stufenweise" occurs once (conclusion 1). Source line: "(Russ. chem. Ges. 1, 60.)".
+- **Source 2 partly done.** First print of the Russian paper (ЖРХО 1 (1869) pp. 60-77) and the minutes (p. 35) read on images of a third-party copy of a Google scan. The sheet "Опыт системы элементов" is seen only in a Commons facsimile: **no date is visible on it**. The date 17 Feb 1869 OS is attested only in secondary texts (SEC). Printer, number of copies, addressees: no primary document found (only Druzhinin 2019, SEC).
+- **Source 3 partly done.** (a) Meyer's footnote read in Seubert's 1895 reprint (IMG), not in Annalen Suppl. VII (not found). (b) Faraday Lecture read on the scan (pp. 634-636); Principles preface 1891 read (English translation). (c) Minutes found (p. 35).
+
+**R1** (the sheet and the paper of 1869 with the eight conclusions): the table and eight conclusions are documented in three prints that differ (Russian "периодичность" against German "stufenweise"; Russian 8 "уранъ" against German "Bo (?)"; German omits the Cannizzaro/Gerhardt/Regnault sentence). **R2** (the abstract and its numbers): 66 cells, 63 symbols, 3 order exceptions in columns (Te/J, Hg/Au, Bi/Tl); the abstract names only Te.
+
+**FLAGS.** (1) Faraday Lecture 1889 says "in the very words I used" but its eight items differ from the 1869 Russian print in items 3, 4, 7, 8. (2) German print "Bo (?)" and "Bo" for uranium. (3) Russian p. 67 prints Cl = 35,3 against 35,5 in the tables, and "Cd = 40". (4) Russian p. 70 prints "Pl" and "Bi=210" without "?". (5) The date "1 марта 1869" in Mendeleev's 1899 list has no calendar tag: 1 March OS = 13 March NS (Saturday), 1 March NS = 17 Feb OS (Monday). (6) The 1926 retyping shifts the Ca/Sr/Ba/Pb line one column right. (7) K-Rb-Cs increments 46.4 and 47.6 are not equal. Scripts: `table1869.py` PASS, `dates.py` PASS.
+
+## 1a Inventory extension
+
+Format: label | source and page | kind | one line | gap | label.
+
+- T-1 | Z. Chem. 12 (N.F. 5) 1869 pp. 405-406 | print, abstract | Table, 8 conclusions, heading "Ueber die Beziehungen der Eigenschaften zu den Atomgewichten der Elemente. Von D. Mendelejeff." | issue number and date not printed | IMG
+- T-2 | ЖРХО 1 (1869) p. 35 | print, minutes | 6 March: Menshutkin communicates "от имени Д. Менделеева" the "опыт системы элементов"; discussion postponed | calendar tag not printed; only p. 35 read | IMG
+- T-3 | ЖРХО 1 (1869) pp. 60-77 | print, paper | "Соотношение свойств с атомным весом элементов", table p. 70, 8 conclusions pp. 76-77, footnote 5 April | pp. 61-65, 68, 71-75 read only as OCR or in part | IMG, OCR
+- T-4 | Commons `1869-periodic-table.jpg` | facsimile of the sheet | Title "ОПЫТЪ СИСТЕМЫ ЭЛЕМЕНТОВЪ, основанной на ихъ атомномъ вѣсѣ и химическомъ сходствѣ", signature "Д. Менделѣевъ"; no date visible | provenance of the file unknown; scan of a reproduction | IMG
+- T-5 | 1926 reprint (Классики естествознания 15), leaf 11 | retyped sheet with editor's caption | "(Разослано Д. И. Менделеевым в феврале 1869 года некоторым из химиков)" | text only; retyping differs from facsimile | REC (1926)
+- T-6 | Seubert 1895 (Ostwalds Klassiker 68), p. 10 and pp. 18-19 | reprint | Meyer's footnote "Zeitschr. für Chem. 1869, Nr. 13, S. 405" and reprint of the abstract with Seubert's notes | Annalen Suppl. VII not opened | IMG (reprint)
+- T-7 | J. Chem. Soc. 55 (1889) pp. 634-636 | print, lecture | "It was in March, 1869 ..."; eight conclusions "in the very words I used" | translator not seen; pp. 637-656 not read | IMG
+- T-8 | Principles of Chemistry (1891), vol. 1, p. x | translation of 5th ed. preface | "which I first saw in its entirety in the year 1869" | Russian preface not seen | IMG (low zoom), translation
+- T-9 | Mendeleev, "Список моих сочинений" (1899), entries 40, 42, 43 | list | sheet no. 43 "Марта 1" and "1 марта 1869 г. был послан многим ученым" | text read in ru.wikisource and az.lib.ru, not in the manuscript | SEC
+- T-10 | Druzhinin, Загадка «Таблицы Менделеева» (2019) | modern book | 150 Russian + 50 French copies, bill 28 March, no printer name | not verified at a document | SEC
+- T-11 | Seubert 1895 notes on pp. 18-19 | editor notes | "fälschlich »Tl«" and "statt Bo (?) Ur heissen muss" | | IMG (reprint)
+
+## 2 Head of each print
+
+**P-Z. Zeitschrift für Chemie.** Title page (leaf 5, IMG): "ZEITSCHRIFT FÜR CHEMIE. UNTER MITWIRKUNG VON W. LOSSEN UND K. BIRNBAUM ... HERAUSGEGEBEN VON F. BEILSTEIN [IN ST. PETERSBURG], R. FITTIG UND H. HÜBNER [IN GÖTTINGEN]. ZWÖLFTER JAHRGANG. — NEUE FOLGE V. BAND. LEIPZIG VERLAG VON QUANDT & HÄNDEL. 1869." The archive.org metadata field "publisher" says "Dieterich'schen Buchhandlung": it differs from the title page (the title page counts). Item `bub_gb_tRI0AAAAIAAJ`, Google scan, metadata licenseurl PD Mark 1.0 (flag: Google scan). Leaf rule: leaf = page + 6, tested on four pages (leaf 7 = p. 1, leaf 391 = p. 385, leaf 411 = p. 405, leaf 412 = p. 406) and by `_page_numbers.json`. Viewer-index test: MD5 of `leaf411_w1000.jpg` equals MD5 of `n411_w1000.jpg` (56b55b3c311e92409aae71d3d2782195); `leaf412` equals `n412` (d3a7da16...). So viewer index n = leaf number here. Gathering signature "25" at the foot of p. 385. The pages 385 and 405 print no "Nr. 13" and no date; "Nr. 13" comes only from Meyer's footnote.
+
+Heading on p. 405 (IMG), after the end of a different article ("(Ann. Ch. Pharm. 149, 343.)"):
+
+> Ueber die Beziehungen der Eigenschaften zu den Atomgewichten der Elemente. Von D. Mendelejeff. — Ordnet man Elemente nach zunehmenden Atomgewichten in verticale Reihen so, dass die Horizontalreihen analoge Elemente enthalten, wieder nach zunehmendem Atomgewicht geordnet, so erhält man folgende Zusammenstellung, aus der sich einige allgemeinere Folgerungen ableiten lassen.
+
+Translation (agent): "On the relations of the properties to the atomic weights of the elements. By D. Mendelejeff. — If one orders elements by increasing atomic weights in vertical columns so that the horizontal rows contain analogous elements, again ordered by increasing atomic weight, one obtains the following arrangement, from which some more general conclusions can be derived." End line (IMG): "(Russ. chem. Ges. 1, 60.)". Who wrote the abstract: not printed; not found.
+
+**P-R. Журнал Русского химического общества, vol. 1, 1869.** File `jrxo1869.pdf` (31,945,282 bytes) downloaded from `cdn.infourok.ru` (third-party host). Producer "Google Books PDF Converter"; every page carries "Digitized by Google" (IMG, p. 76). Google Books id and licence of this copy: not recorded (flag: usable as a reading aid; image rights not established). Title in the PDF metadata "Журнал Русскаго физико-химическаго общества при Императорском С.-Петерсбургском университетѣ"; printed by "Общественная польза"; contents page: "Протоколы засѣданій 6 февраля и 6 марта 1869 г. . . 33" and "Соотношеніе свойствъ съ атомнымъ вѣсомъ элементовъ; Д. Менделѣева . . 60"; the volume was edited by Н. Меншуткинъ. Leaf rule: PDF index (0-based) = printed page + 10, tested on p. 35, 60, 70, 76, 77. Paper head p. 60 (IMG): title "Соотношеніе свойствъ съ атомнымъ вѣсомъ элементовъ." and "Д. Менделѣева." No date line and no "read by" line in the head of the paper.
+
+**P-S. The sheet.** Wikimedia Commons file `1869-periodic-table.jpg` (1067 x 1312). Commons gives template PD-old-100-1923, upload 2007-02-15 without a real source, and says it is a scan of a reproduction in a book. I saw: title "ОПЫТЪ СИСТЕМЫ ЭЛЕМЕНТОВЪ, основанной на ихъ атомномъ вѣсѣ и химическомъ сходствѣ." and signature "Д. Менделѣевъ". No date, no printer's name, no place visible. Image use: not cleared (the provenance is unknown); do not use.
+
+**P-26. 1926 reprint** `mendeleev_periodic` (Д. И. Менделеев, Периодический закон, Классики естествознания 15; archive.org metadata PD Mark 1.0). Leaf = page + 8 (page 1 = leaf 9). Text only: Menshutkin's death year not found, so no image use.
+
+**P-M. Seubert 1895** (Ostwalds Klassiker der exakten Wissenschaften Nr. 68, Engelmann, Leipzig 1895), item `dasnatrlichesys00seubgoog` (Google scan, metadata "NOT_IN_COPYRIGHT"; flag: Google scan). Leaf = page + 3 (leaf 13 = p. 10; contact sheet of leaves 16-27 shows pp. 13-24). Meyer's text there is a reprint of Annalen der Chemie und Pharmacie, VII. Supplementband (1870) pp. 354-364, "Carlsruhe, im December 1869" (text of the reprint). It is not the first printing.
+
+**P-F. Faraday Lecture.** Item `sim_journal-of-the-chemical-society-transactions_1889_55` (SIM scan, no licence field). Leaf = page + 15 (p. 634 = leaf 649, p. 635 = leaf 650, p. 636 = leaf 651). Head (IMG, p. 634): "(Faraday Lecture delivered before the Fellows of the Chemical Society in the Theatre of the Royal Institution, on Tuesday, June 4th, 1889.)" and the title above it "By Professor Mendeléeff"; running head p. 636 "MENDELÉEFF: THE PERIODIC LAW".
+
+**P-P. Principles of Chemistry** vol. 1, London: Longmans 1891, "translated from the Russian (fifth edition) by George Kamensky, edited by A. J. Greenaway". Item `principlesofchem0001dmen`. Leaf 16 = p. x (leaf = page + 6, tested on p. x and xi). Text read at low zoom (IMG) and in OCR.
+
+## 3 Symbol table
+
+| Print | Symbol as printed | Meaning here | Note |
+|---|---|---|---|
+| Z. Chem. | J | iodine | Russian print "I" |
+| Z. Chem. | Pd | palladium (Pd=106,6) | Russian p. 70 prints "Pl" in that cell |
+| both | Ur | uranium (Ur=116) | German conclusion 8 prints "Bo (?)" for it |
+| both | Di | didymium (Di=95) | |
+| both | ?Er, ?Yt, ?In | hypothetical erbium, yttrium, indium cells | weights 56, 60, 75,6 |
+| both | ? (bare) | empty cell with weight | 180, 68, 70, 45 |
+| Z. Chem. | Tl | thallium (Tl=204) | in the table, Tl=204 |
+| Z. Chem. | "S und T?" in conclusion 5 | tellurium | last letter damaged in my scan; Seubert's note says the print reads "Tl" (reprint note, IMG at low zoom) |
+| both | Ni = Co = 59 | one cell, two symbols, one weight | counts as 2 symbols |
+| both | "?" after the number | Au 197?, Bi 210?, Te 128?, Th 118? | Russian p. 70: Bi=210 without "?" |
+| Z. Chem. | comma | decimal sign | "9,4" |
+
+Conclusion 5 in the German print: see the row above. The reading "Te" is by sense; I did not resolve the glyph on the image.
+
+## 4 Page map
+
+| Print | Pages and what I did | Scan, leaf |
+|---|---|---|
+| Z. Chem. | p. 405 (head, table, conclusions 1-5) IMG at zoom; p. 406 (conclusions 5-8, source line) IMG; p. 385 (gathering signature) IMG | bub_gb_tRI0AAAAIAAJ leaf 411, 412, 391; title page leaf 5 |
+| ЖРХО | p. 35 minutes IMG; p. 60 head IMG; p. 67 IMG; p. 69 IMG; p. 70 table and second attempt IMG; p. 76 and p. 77 conclusions and footnote IMG; pp. 61-65, 66, 68, 71-75 OCR only (names search) | PDF idx 45, 70, 77, 79, 80, 86, 87 |
+| Commons sheet | whole image IMG | file above |
+| 1926 | leaves 11 ff. IMG for the caption | mendeleev_periodic |
+| Seubert | p. 10 IMG at zoom (footnote); pp. 18-19 IMG at low zoom | dasnatrlichesys00seubgoog leaf 13, 21, 22 |
+| JCS 55 | pp. 634, 635, 636 IMG; pp. 637-656 NO | leaf 649, 650, 651 |
+| Principles | p. x IMG low zoom; xi IMG low zoom; OCR search of the full text for "1869" (7 hits) | principlesofchem0001dmen leaf 16, 17 |
+
+## 5 Tables
+
+### 5.1 The German table (Z. Chem. 12 (1869) p. 405), cell by cell
+
+Layout: 19 printed lines, 6 column slots (0 to 5) set by the horizontal position of the cells in the print. The slot numbers are mine (REC); Seubert's reprint adds the numerals I-VI "vom Herausgeber" and is not the first print. Cell = symbol = weight; "?" as printed.
+
+| Line | slot 0 | slot 1 | slot 2 | slot 3 | slot 4 | slot 5 |
+|---|---|---|---|---|---|---|
+| 1 |  |  |  | Ti=50 | Zr=90 | ?=180 |
+| 2 |  |  |  | V=51 | Nb=94 | Ta=182 |
+| 3 |  |  |  | Cr=52 | Mo=96 | W=186 |
+| 4 |  |  |  | Mn=55 | Rh=104,4 | Pt=197,4 |
+| 5 |  |  |  | Fe=56 | Ru=104,4 | Ir=198 |
+| 6 |  |  |  | Ni=Co=59 | Pd=106,6 | Os=199 |
+| 7 | H=1 |  |  | Cu=63,4 | Ag=108 | Hg=200 |
+| 8 |  | Be=9,4 | Mg=24 | Zn=65,2 | Cd=112 |  |
+| 9 |  | B=11 | Al=27,4 | ?=68 | Ur=116 | Au=197? |
+| 10 |  | C=12 | Si=28 | ?=70 | Sn=118 |  |
+| 11 |  | N=14 | P=31 | As=75 | Sb=122 | Bi=210? |
+| 12 |  | O=16 | S=32 | Se=79,4 | Te=128? |  |
+| 13 |  | F=19 | Cl=35,5 | Br=80 | J=127 |  |
+| 14 | Li=7 | Na=23 | K=39 | Rb=85,4 | Cs=133 | Tl=204 |
+| 15 |  |  | Ca=40 | Sr=87,6 | Ba=137 | Pb=207 |
+| 16 |  |  | ?=45 | Ce=92 |  |  |
+| 17 |  |  | ?Er=56 | La=94 |  |  |
+| 18 |  |  | ?Yt=60 | Di=95 |  |  |
+| 19 |  |  | ?In=75,6 | Th=118? |  |  |
+
+Counts (`table1869.py`, REC): 66 cells; per slot 2, 7, 12, 19, 15, 11; 62 cells carry a symbol; 4 cells carry a bare "?" (180, 68, 70, 45); 63 symbols if Ni and Co count separately; 11 cells carry a "?" (7 before the symbol, 4 after the number: Au, Bi, Te, Th). The task names "63" as the usual figure: it equals the symbol count, not the cell count. Druzhinin (2019, SEC) writes "63 известных элемента и 4 предсказанных", which matches 63 symbols plus 4 bare cells.
+
+Order tests (REC). Each of the 19 lines ascends from left to right. Slots ascend downward except three places: Te=128 above J=127 (slot 4), Hg=200 above Au=197 (slot 5), Bi=210 above Tl=204 (slot 5). Rh=104,4 and Ru=104,4 are equal. The abstract states an exception only for Te (conclusion 7); the Hg/Au and Bi/Tl order is not mentioned in the abstract.
+
+### 5.2 Differences between the German table and the Russian p. 70 table (IMG)
+
+| Cell | German p. 405 | Russian p. 70 | Commons sheet |
+|---|---|---|---|
+| palladium cell | Pd = 106,6 | Pl = 106,6 | Pl = 106,6 (as in the Russian print; the image is a reproduction) |
+| bismuth cell | Bi = 210? | Bi = 210 (no "?") | Bi = 210? |
+| iodine cell | J = 127 | I = 127 | I = 127 |
+| strontium cell | Sr = 87,6 | one digit damaged ("[?]7,6") | not checked |
+| all other weights | as in 5.1 | same layout and weights | same weights |
+
+I compared the cells that I could read. A cell-by-cell check of the whole Russian table at full zoom was done on the right-hand slots only in part (weights 50 to 210 read; the left-hand slots H, Be-F, Li, Na read as listed in 5.1).
+
+### 5.3 Russian p. 67, the first attempt (IMG, 250 dpi)
+
+Printed as: "Li = 7; Be = 9,4; B = 1[damaged]; C = 12; N = 14; O = 16; F = 19. / Na = 23; Mg = 24; Al = 27,4; Si = 28; P = 31; S = 32; Cl = 35,3 / K = 39; Cd = 40; — Ti = 50; V = 51; —". Then: "Ag = 108; Cd = 112; Ur = 116; Sn = 118; Sb = 122; Te = 128; J = 127." FLAG: Cl = 35,3 here, 35,5 in both tables (difference 1/5). FLAG: "Cd = 40" where the later tables have Ca = 40. Copied as printed.
+
+### 5.4 Russian p. 70, the second tabular attempt (IMG, 250 dpi)
+
+Seven lines of symbols, then one line of numbers. Symbols: "Li Na K Cu Rb Ag Cs — Tl"; "Be Mg Ca Zn Sr Cd Ba — Pb"; "B Al — — — Ur — — Bi?"; "C Si Ti — Zr Sn — — —"; "N P V As Nb Sb — Ta —"; "O S — Se — Te — W —"; "F Cl — Br — J — — —". Printed numbers under the columns: "7 23 39 63,4 85,4 108 133 [none] 204" for the first line (the digits 3 and 8 are hard to tell apart in the scan: "23" and "39" read as "28" and "89" at first sight, not confirmed) and, as bottom line: "19  35,5  58  80  190  127  160  190  220." FLAG: "190" stands under the Zr/Nb column (first table: Zr = 90, Nb = 94) and again under the W column (W = 186). "58" stands under the Ti/V column (Ti = 50, V = 51). I copy these as printed and do not correct them.
+
+### 5.5 The eight conclusions side by side (IMG; originals in section 8)
+
+| No. | German abstract (1869) | Russian paper (1869, pp. 76-77) | Faraday Lecture (1889, pp. 635-636) |
+|---|---|---|---|
+| 1 | "stufenweise Abänderung in den Eigenschaften" | "явственную периодичность свойствъ" | "an evident periodicity of properties" |
+| 2 | analogues have equal weights (Pt, Ir, Os) or equal increments (K, Rb, Cs) | same pairs; adds that earlier observers missed the regularity because they did not use the conclusions of Gerhardt, Regnault, Cannizzaro and others; footnote sign (*) | same pairs; no sentence on earlier observers |
+| 3 | order matches "Werthigkeit" and "bis zu einem gewissen Grade" chemical difference, "Li, Be, B, C, N, O, F" | "атомности" and "до нѣкоторой степени" chemical character, "Li, Be, B, C, N, O, F и повторяется въ другихъ рядахъ" | valencies; series "lithium, beryllium, barium, carbon, nitrogen, oxygen and iron" |
+| 4 | widespread elements have small weights; "typische Elemente"; H as scale | same content | "The elements which are the most widely diffused have small atomic weights." only |
+| 5 | magnitude of the weight determines the properties; S and Te, Cl and J differ | same, with the molecule comparison "какъ величина частицы" | magnitude of weight against magnitude of molecule; no S/Te, Cl/J |
+| 6 | "Analoge des Si und Al mit Atomgewichten von 65 75" | "сходныхъ съ Al и Si, элементовъ съ паемъ 65 – 75" | "analogous to aluminium and silicon ... between 65 and 75" |
+| 7 | "Te ... 123—126", no "?" | "пай Те долженъ быть не 128, а 123—126?" with "?" | "must lie between 123 and 126, and cannot be 128", no "?" |
+| 8 | "Bo (?)" as analogue of "Bo und Al", "schon längst experimentell festgesetzt" | "уранъ ... аналогомъ бора и алюминія" and "оправдывается сличеніемъ ихъ соединеній" | "Certain characteristic properties of the elements can be foretold from their atomic weights." |
+
+Conclusion 3 and 4 of the Russian print were read at 220 dpi on p. 76. Conclusion 4 of the Faraday text stops after the first sentence in the scan (p. 636).
+
+## 6 Chains
+
+### Chain A. The table as data
+
+Each link gives what the document says and who says it. Steps marked "agent" are my computations (REC).
+
+1. **Sheet.** Title "Опыт системы элементов, основанной на их атомном весе и химическом сходстве", signature "Д. Менделѣевъ"; the facsimile shows no date (IMG). A manuscript dated "17 февраля 1869 г." with notes to compositors is reported by prlib.ru and by Druzhinin (SEC; no document seen). 17 Feb 1869 OS = Monday 1 March 1869 NS (agent, `dates.py`). Mendeleev in 1899: the sheet (no. 43) "1 марта 1869 г. был послан многим ученым" (R, SEC text of the list). 1 March read as NS equals 17 Feb OS; read as OS equals Saturday 13 March NS. The text of the list does not say which. The 1926 caption says "Разослано ... в феврале 1869 года" (R 1926); that agrees with 1 March read as NS (= 17 Feb OS), and does not agree with 1 March read as OS (= 13 March NS). Who made each statement: Mendeleev (R 1899), B. N. Menshutkin as editor of the 1926 volume (R 1926), Druzhinin and prlib.ru (SEC).
+2. **Meeting.** Minutes p. 35 (IMG): the meeting of "6-го марта 1869 г." (no calendar tag; OS by the Russian practice, my inference). Menshutkin reports "отъ имени Д. Менделѣева, опытъ системы элементовъ"; "За отсутствіемъ Д. Менделѣева обсужденіе этаго сообщенія отложено до слѣдующаго засѣданія." 6 March 1869 OS = Thursday 18 March 1869 NS (agent).
+3. **Paper.** ЖРХО 1, pp. 60-77 (IMG): the table on p. 70 has the same 66 cells as the German table except the three differences in 5.2. Date of the issue: not printed on the pages I saw; Druzhinin (SEC) says early May OS, not later than 8 May OS (= Thursday 20 May NS). The footnote on p. 76 is signed "5 Апрѣля 1869 года. Д. М." (IMG) = Saturday 17 April 1869 NS (agent). So the paper's text was in proof or in print after 5 April OS; the footnote tells that the subject "сообщенъ былъ въ мартовскомъ засѣданіи".
+4. **Abstract.** Z. Chem. 12 (1869) pp. 405-406 (IMG): the table has the same weights; the German abstract is the only form of the table that Meyer knew in 1869 (Seubert 1895 note 41, SEC; Girolami and Mainz 2019, SEC).
+5. **Reuse.** Meyer's text of Dec 1869: "Vor Kurzem hat Mendelejeff gezeigt†)" and the footnote to "Zeitschr. für Chem. 1869, Nr. 13, S. 405" (IMG, reprint p. 10). His table is "im Wesentlichen identisch mit der von Mendelejeff gegebenen" (IMG at low zoom).
+
+Data content (agent, `table1869.py`): 66 cells in 19 lines; weights from 1 to 210; 63 symbols; 4 bare "?"; the rows ascend, the columns ascend except 3 places. The table has no derivation: no count of properties, no formula, no word "Gesetz" in the German abstract.
+
+### Chain B. The eight conclusions, each by class
+
+Classes: count / claim of regularity / prediction / correction of a weight. Step "agent" is the recomputation from the table of the German print.
+
+| No. | Class | What the table gives (agent) | Agent's step |
+|---|---|---|---|
+| 1 | claim of regularity | 62 cells ordered by weight along the columns; 3 exceptions of order | counted exceptions; no property data are in the abstract, so "stufenweise" cannot be tested from the abstract |
+| 2 | claim of regularity (equal weights or equal increments) | Pt, Ir, Os = 197,4; 198; 199 (differences 3/5 and 1). K, Rb, Cs = 39; 85,4; 133 (46,4 and 47,6, ratio 1,026). Li, Na, K: 16 and 16 | the increments for K-Rb-Cs are not exactly equal: FLAG |
+| 3 | claim of regularity (valency) | Li, Be, B, C, N, O, F = 7; 9,4; 11; 12; 14; 16; 19 (differences 2,4; 1,6; 1; 2; 2; 3) | valencies are not in the abstract; the abstract states the claim only |
+| 4 | claim (empirical, about abundance) | no number in the table tests it | none; nothing to recompute |
+| 5 | claim of regularity (magnitude of weight determines properties) | Te - S = 96; J - Cl = 91,5 | differences computed; no property data in the abstract |
+| 6 | prediction | two bare cells ?68 and ?70 in the lines of Al and Si; Zn = 65,2 above, As = 75 below; ?In = 75,6 lies outside 65-75 | checked that 68 and 70 lie in the range and in the Al and Si lines |
+| 7 | correction of a weight | Sb = 122 above Te and J = 127 below; mean of 122 and 127 = 124,5, inside 123-126; the table prints Te = 128 | the mean is my check; the abstract gives the interval without derivation |
+| 8 | claim of regularity (analogy by position) | Ur = 116 stands in the line of B and Al; the German prints "Bo (?)" | line position tested; the abstract's remark "schon längst experimentell festgesetzt" is not tested |
+
+Classes (agent): claim of regularity 1, 2, 3, 5, 8; empirical claim 4; prediction 6; correction of a weight 7; count: none of the eight. The Be = 9,4 correction named in the task is not stated in the abstract: the table prints Be = 9,4, and beryllium appears in the eight conclusions only in the series of no. 3.
+
+## 7 Inputs from other persons
+
+- **N. A. Menshutkin**: reads the communication on behalf of Mendeleev on 6 March; secretary of the Society and editor of the volume (IMG p. 35; contents page).  (B. N. Menshutkin, the 1926 editor, is another person.)
+- **F. N. Purgold**: chairs the meeting of 6 March in the absence of the president (IMG p. 35).
+- **Ф. Н. Савченков (Savchenkov)**: told Mendeleev "въ апрѣльскомъ собраніи" that Odling printed a similar table in the "Курсъ Практической Химіи" (Savchenkov's translation, 1867, p. 224). Mendeleev's note (IMG p. 76, 5 April 1869) says the table was "до сихъ вовсе неизвѣстна" to him and that Odling "ничего не говоритъ о смыслѣ своей таблицы". Mendeleev's own statement.
+- **W. Odling**: named only in the Russian footnote (p. 76), not in the German abstract (searched: 0 hits in the abstract).
+- **Gerhardt, Regnault, Cannizzaro**: named in conclusion 2 of the Russian paper (IMG p. 76) as those who "установившими истинную величину атомнаго вѣса"; the German omits the sentence. OCR of p. 66 gives "Жераръ и Канницаро" (OCR only). The German abstract does not name Cannizzaro.
+- **Lenssen, Pettenkofer, Dumas, Kremers, Sokolov**: names found by OCR on pp. 64-66 of the Russian paper (OCR only, not read on images).
+- **Beilstein** (editor "in St. Petersburg" on the title page of Z. Chem.). I found no statement that links him to the abstract. The author of the abstract is not printed.
+- **L. Meyer**: cites the abstract in Dec 1869 (see Source 3). He was in Karlsruhe (footer, reprint text).
+- **K. Seubert (1895)**: his notes "K. S." in the reprint: "A. a. O. fälschlich »Tl«" and "statt Bo (?) Ur heissen muss". **Fehrmann** translated the full Russian paper for the 1895 volume (heading on leaf 21, IMG at low zoom).
+- **P. A. Druzhinin (2019)**, **Yu. I. Solovyov**, **N. A. Figurovsky**, **I. S. Dmitriev**, **A. A. Makarenya**: modern historians as reported in Druzhinin (SEC; their works not opened).
+- **Girolami and Mainz (2019)** (SEC): Meyer learned of Mendeleev's work through the abstract.
+
+## 8 Ledger rows
+
+Type: D = statement in the document itself (1869 print); R = retrospective statement by the author; H = historian or editor. Russian quotes: original letter by letter (old orthography kept, final ъ kept), then a transliteration (agent; final ъ dropped, ѣ = ě, ѳ = f), then a translation (agent).
+
+### L-L25-T1
+- claim: The German abstract prints one table and eight numbered conclusions under the heading "Ueber die Beziehungen der Eigenschaften zu den Atomgewichten der Elemente."
+- class: other (provenance)
+- source: Z. Chem. 12 (N.F. 5) 1869, pp. 405-406; source line "(Russ. chem. Ges. 1, 60.)"
+- type: D
+- quote: "Ordnet man Elemente nach zunehmenden Atomgewichten in verticale Reihen so, dass die Horizontalreihen analoge Elemente enthalten, wieder nach zunehmendem Atomgewicht geordnet, so erhält man folgende Zusammenstellung, aus der sich einige allgemeinere Folgerungen ableiten lassen."
+- translation (agent): "If one orders elements by increasing atomic weights in vertical columns so that the horizontal rows contain analogous elements, again ordered by increasing atomic weight, one obtains the following arrangement, from which some more general conclusions can be derived."
+- edition opened: `bub_gb_tRI0AAAAIAAJ` leaf 411-412, IMG, first printing (Google scan)
+- note: no date, no issue number, no author of the abstract printed.
+
+### L-L25-T2
+- claim: Conclusion 1 of the abstract speaks of "stufenweise Abänderung", not of periodicity.
+- class: claim of regularity
+- source: Z. Chem. 1869 p. 405 (end), conclusion 1
+- type: D
+- quote: "Die nach der Grösse des Atomgewichts geordneten Elemente zeigen eine stufenweise Abänderung in den Eigenschaften."
+- translation (agent): "The elements ordered by the size of the atomic weight show a step-by-step change in the properties."
+- edition opened: leaf 411, IMG
+- note: the words "Periode", "periodisch", "Gesetz" do not occur in the abstract (read on the page images; OCR search of the abstract agrees). "stufenweise" occurs once.
+
+### L-L25-T3
+- claim: Conclusion 6 predicts new elements, analogues of Si and Al, weights 65 to 75.
+- class: prediction
+- source: Z. Chem. 1869 p. 406, conclusion 6
+- type: D
+- quote: "Es lässt sich die Entdeckung noch vieler *neuen* Elemente vorhersehen, z. B. Analoge des Si und Al mit Atomgewichten von 65 75."
+- translation (agent): "The discovery of many more new elements can be foreseen, for example analogues of Si and Al with atomic weights of 65 75."
+- edition opened: leaf 412, IMG
+- note: the print has a gap and no dash between 65 and 75 (the Russian prints "65 – 75"). The table has bare cells ?68 and ?70 in the lines of Al and Si (REC).
+
+### L-L25-T4
+- claim: Conclusion 7 corrects the weight of tellurium to 123 to 126.
+- class: correction of a weight
+- source: Z. Chem. 1869 p. 406, conclusion 7
+- type: D
+- quote: "Einige Atomgewichte werden voraussichtlich eine Correction erfahren, z. B. Te kann nicht das Atomgewicht 128 haben, sondern 123—126."
+- translation (agent): "Some atomic weights will presumably experience a correction, for example Te cannot have the atomic weight 128 but 123—126."
+- edition opened: leaf 412, IMG
+- note: Russian print: "Такъ, пай Те долженъ быть не 128, а 123—126?" with a question mark (p. 77, IMG). The table prints Te = 128? with a question mark in both prints.
+
+### L-L25-T5
+- claim: Conclusion 8 of the German abstract names "Bo (?)" as analogue of "Bo" and Al; the Russian paper names uranium.
+- class: claim of regularity (analogy)
+- source: Z. Chem. 1869 p. 406; ЖРХО 1 p. 77
+- type: D
+- quote (German): "Aus obiger Tabelle ergeben sich neue Analogien zwischen Elementen. So erscheint Bo (?) als ein Analoges von Bo und Al, was bekanntlich schon längst experimentell festgesetzt ist."
+- translation (agent): "New analogies between elements follow from the table above. Thus Bo (?) appears as an analogue of Bo and Al, which, as is known, was established experimentally long ago."
+- quote (Russian): "Нѣкоторыя аналогіи элементовъ открываются по величинѣ вѣса ихъ атома. Такъ уранъ оказывается аналогомъ бора и алюминія, что и оправдывается сличеніемъ ихъ соединеній."
+  - transliteration (agent): "Někotoryâ analogii èlementov otkryvaûtsâ po veličině věsa ih atoma. Tak uran okazyvaetsâ analogom bora i alûminiâ, čto i opravdyvaetsâ sličeniem ih soedinenij."
+- translation (agent): "Some analogies of elements are revealed by the size of the weight of their atom. Thus uranium turns out to be an analogue of boron and aluminium, which is also justified by a comparison of their compounds."
+- edition opened: leaf 412 (IMG); ЖРХО PDF idx 87 (IMG)
+- note: FLAG. Seubert 1895 footnote (reprint, IMG low zoom): "Die Vergleichung mit der russischen Abhandlung, welche diesem Referat zu Grunde liegt, ergiebt, dass es statt Bo (?) Ur heissen muss. K. S." I copy the German as printed. The Seubert reprint text (search extract, SEC) reads "festgestellt" where the first print reads "festgesetzt" (my reading, IMG), and "Maassstab" where the first print has "Massstab": the reprint changed spelling and one word, so it is not a source for quotes.
+
+### L-L25-T6
+- claim: Conclusion 1 of the Russian paper says "periodicity of properties"; conclusion 2 names Gerhardt, Regnault, Cannizzaro; the German omits that sentence.
+- class: claim of regularity
+- source: ЖРХО 1 (1869) p. 76, conclusions 1 and 2
+- type: D
+- quote: "1. Элементы, расположенные по величинѣ ихъ атомнаго вѣса, представляютъ явственную періодичность свойствъ."
+  - transliteration (agent): "1. Èlementy, raspoložennye po veličině ih atomnago věsa, predstavlâût âvstvennuû periodičnostʹ svojstv."
+- translation (agent): "1. Elements arranged by the size of their atomic weight show a distinct periodicity of properties."
+- quote (part of 2): "п. ч они при своихъ сличеніяхъ не воспользовались выводами Жерара, Реньо, Канницаро и др., установившими истинную величину атомнаго вѣса элементовъ."
+  - transliteration (agent): "p. č oni pri svoih sličeniâh ne vospolʹzovalisʹ vyvodami Žerara, Renʹo, Kannicaro i dr., ustanovivšimi istinnuû veličinu atomnago věsa èlementov."
+- translation (agent): "because in their comparisons they did not use the conclusions of Gerhardt, Regnault, Cannizzaro and others, who established the true size of the atomic weight of the elements."
+- edition opened: PDF idx 86 (p. 76) at 220 dpi, IMG; third-party copy of a Google scan
+- note: the print reads "п. ч" as shown (my reading of the abbreviation). In the sentence, the footnote sign (*) follows "предшествовавшихъ наблюдателей".
+
+### L-L25-T7
+- claim: The Society heard the communication on 6 March 1869 from Menshutkin on behalf of Mendeleev, who was absent; discussion was postponed.
+- class: other (provenance)
+- source: ЖРХО 1 (1869) p. 35, minutes of 6 March
+- type: D
+- quote: "1. Н. Меншуткинъ сообщаетъ отъ имени Д. Менделѣева, опытъ системы элементовъ, основанной на ихъ атомномъ вѣсѣ и химическомъ сходствѣ. За отсутствіемъ Д. Менделѣева обсужденіе этаго сообщенія отложено до слѣдующаго засѣданія."
+  - transliteration (agent): "1. N. Menšutkin soobŝaet ot imeni D. Mendelěeva, opyt sistemy èlementov, osnovannoj na ih atomnom věsě i himičeskom shodstvě. Za otsutstviem D. Mendelěeva obsuždenie ètago soobŝeniâ otloženo do slěduûŝago zasědaniâ."
+- translation (agent): "1. N. Menshutkin communicates, in the name of D. Mendeleev, an attempt at a system of the elements based on their atomic weight and chemical similarity. In the absence of D. Mendeleev the discussion of this communication is postponed to the next meeting."
+- edition opened: PDF idx 45, IMG
+- note: 6 March 1869 OS = Thursday 18 March 1869 NS (`dates.py`). The minutes print no calendar tag. Same page: the Society had permission since 10 February (OS) for its journal and began the first issue.
+
+### L-L25-T8
+- claim: Mendeleev learned in April of Odling's table (Savchenkov's translation 1867, p. 224) and says it was unknown to him.
+- class: other (priority)
+- source: ЖРХО 1 (1869) p. 76, footnote signed "5 Апрѣля 1869 года. Д. М."
+- type: D
+- quote: "Предметъ этой статьи сообщенъ былъ въ мартовскомъ засѣданіи Химическаго Общества, а въ апрѣльскомъ собраніи Ѳ. Н. Савченковъ сообщилъ мнѣ, что Одлингъ помѣстилъ въ своемъ «Курсѣ Практической Химіи», переводъ Савченкова 1867 г. на стр. 224, таблицу подобную моей."
+  - transliteration (agent): "Predmet ètoj statʹi soobŝen byl v martovskom zasědanii Himičeskago Obŝestva, a v aprělʹskom sobranii F. N. Savčenkov soobŝil mně, čto Odling poměstil v svoem «Kursě Praktičeskoj Himii», perevod Savčenkova 1867 g. na str. 224, tablicu podobnuû moej."
+- translation (agent): "The subject of this paper was communicated at the March meeting of the Chemical Society, and at the April meeting F. N. Savchenkov told me that Odling had placed in his 'Course of Practical Chemistry', Savchenkov's translation of 1867, on p. 224, a table similar to mine."
+- edition opened: PDF idx 86, IMG
+- note: 5 April 1869 OS = Saturday 17 April 1869 NS. The Odling table is not opened by me (Odling's course not searched).
+
+### L-L25-T9
+- claim: In 1899 Mendeleev dates the sending of the sheet to "1 марта 1869".
+- class: other (dating)
+- source: Менделеев, "Список моих сочинений" (Feb 1899), entries 40 and 43
+- type: R
+- quote: "Первые мысли о периодичности вложены мною в листок № 43, который 1 марта 1869 г. был послан многим ученым."
+  - transliteration (agent): "Pervye mysli o periodičnosti vloženy mnoû v listok № 43, kotoryj 1 marta 1869 g. byl poslan mnogim učenym."
+- translation (agent): "The first thoughts on periodicity are put by me into sheet no. 43, which was sent to many scholars on 1 March 1869."
+- edition opened: text on ru.wikisource and az.lib.ru (two copies of the same text, Exa search extracts); manuscript NO. Label SEC for the text.
+- note: no calendar tag. 1 March NS = Monday = 17 Feb OS; 1 March OS = Saturday 13 March NS. Entry 43 reads "1869. Марта 1. «Essai d'une système des éléments d'après leurs poids atomiques et functions chimiques»" (French title as the list prints it).
+
+### L-L25-T10
+- claim: The 1926 editor says the sheet was sent in February 1869 to some chemists.
+- class: other (dating)
+- source: Менделеев, Периодический закон, Классики естествознания 15 (1926), leaf 11
+- type: H
+- quote: "(Разослано Д. И. Менделеевым в феврале 1869 года некоторым из химиков)"
+  - transliteration (agent): "(Razoslano D. I. Mendeleevym v fevrale 1869 goda nekotorym iz himikov)"
+- translation (agent): "(Sent by D. I. Mendeleev in February 1869 to some of the chemists)"
+- edition opened: `mendeleev_periodic` leaf 11, IMG of a retyped page; reprint (1926)
+- note: the retyping puts the Ca/Sr/Ba/Pb line one column to the right of the facsimile (FLAG); retyping is not the sheet.
+
+### L-L25-T11
+- claim: Meyer's text cites the abstract as "Zeitschr. für Chem. 1869, Nr. 13, S. 405" and says Mendeleev has shown a single series ordering.
+- class: other (reception)
+- source: L. Meyer, "Die Natur der chemischen Elemente als Function ihrer Atomgewichte", Ann. Chem. Pharm. Suppl. VII (1870) pp. 354-364, in Seubert 1895 p. 10
+- type: D (reprint)
+- quote: "Vor Kurzem hat Mendelejeff gezeigt†), dass man eine solche Anordnung schon dadurch erhält, dass man die Atomgewichte aller Elemente ohne willkürliche Auswahl einfach nach der Grösse ihrer Zahlenwerthe in eine einzige Reihe ordnet, diese Reihe in Abschnitte zerlegt und diese in ungeänderter Folge an einander fügt." Footnote: "†) Zeitschr. für Chem. 1869, Nr. 13, S. 405."
+- translation (agent): "Recently Mendelejeff has shown that one obtains such an arrangement simply by ordering the atomic weights of all elements, without arbitrary selection, by the size of their numerical values in one single series, cutting this series into sections and joining these in unchanged sequence."
+- edition opened: `dasnatrlichesys00seubgoog` leaf 13, IMG at zoom; a reprint of 1895, not the Annalen
+- note: Annalen Suppl. VII not found (see section 10). The sentence is part of Meyer's text as reprinted; spelling in the Annalen first print not checked.
+
+### L-L25-T12
+- claim: In 1889 Mendeleev says that in March 1869 he gave the Russian Chemical Society his conclusions "in the very words I used" and prints eight items that differ from the 1869 Russian print.
+- class: other (retrospective), claim of regularity
+- source: J. Chem. Soc. 55 (1889) pp. 635-636
+- type: R
+- quote: "It was in March, 1869, that I ventured to lay before the then youthful Russian Chemical Society the ideas upon the same subject, which I had expressed in my just written “Principles of Chemistry.” Without entering into details, I will give the conclusions I then arrived at, in the very words I used:—" and item 8: "Certain characteristic properties of the elements can be foretold from their atomic weights."
+- translation (agent): not needed (English print).
+- edition opened: `sim_journal-of-the-chemical-society-transactions_1889_55` leaves 650-651, IMG
+- note: FLAG. Item 8 differs from the Russian print (uranium sentence). Item 3 names "lithium, beryllium, barium, carbon, nitrogen, oxygen and iron" where the Russian print has "Li, Be, B, C, N, O, F". Item 4 stops after one sentence. Item 7 has no "?". Whether the lecture text is Mendeleev's own English or a translation: not seen on the pages read.
+
+### L-L25-T13
+- claim: In 1891 (5th Russian edition, English translation) Mendeleev says he first saw the periodic law "in its entirety" in 1869 while writing the first edition.
+- class: other (retrospective)
+- source: Principles of Chemistry, vol. 1 (1891), author's preface, p. x
+- type: R
+- quote: "... the palpable advantages gained by the application of the periodic law, which I first saw in its entirety in the year 1869 when I was engaged in writing the first edition of this book, in which, indeed, the law was first enunciated."
+- translation (agent): not needed (English translation by G. Kamensky).
+- edition opened: `principlesofchem0001dmen` leaf 16, IMG at low zoom; OCR text (reads "first aT") differs from my image reading "first edition"
+- note: translation of the 5th edition; the Russian preface not opened. The 1869 preface (via Druzhinin, SEC) says the table is "на оборотѣ этого листка"; not verified.
+
+### L-L25-T14
+- claim: The table has 66 cells and 63 symbols; four cells are bare "?".
+- class: count
+- source: Z. Chem. 1869 p. 405 (the table)
+- type: agent (REC)
+- quote: (cells as in 5.1)
+- translation (agent): none
+- edition opened: `table1869.py` PASS, from leaf 411 IMG
+- note: Druzhinin 2019 (SEC) states "63 известных элемента и 4 предсказанных"; my count agrees with 63 + 4 (cells with symbol: 62; Ni and Co counted as 2).
+
+### L-L25-T15
+- claim: The Russian sheet carried no printer's name; 150 Russian and 50 French copies were printed; the printer "Общественная польза" billed 28 March for them.
+- class: other (provenance)
+- source: P. A. Druzhinin, Загадка «Таблицы Менделеева» (NLO 2019); rutlib.com/book/41915 (search extract)
+- type: H
+- quote: bill "28 марта 1869 г." as quoted by Druzhinin (SEC; bill not seen)
+- translation (agent): not needed
+- edition opened: NO (search extract only)
+- note: if the bill date is OS, it is Friday 9 April 1869 NS, which is later than 17 Feb OS and 6 March OS: Druzhinin reads this as evidence for a later date of printing (his thesis, not verified). Contradiction with Mendeleev's "1 марта" is stated in the same book (SEC).
+
+## 9 Proposals for episodes
+
+### E1. The sheet and the paper of 1869 with the eight conclusions (R1)
+
+What the book can state from documents I read on images: Mendeleev's name on a sheet titled "Опыт системы элементов, основанной на их атомном весе и химическом сходстве" (facsimile, undated); the meeting of 6 March 1869 OS (Thursday 18 March NS) at which Menshutkin read the communication and the discussion was put off because Mendeleev was absent (minutes p. 35); the paper in ЖРХО 1, pp. 60-77, with the table on p. 70, eight numbered conclusions on pp. 76-77, and the footnote of 5 April 1869 OS (Saturday 17 April NS) on Odling's table. What the book can state only with a label: the date 17 Feb 1869 OS (manuscript; SEC), the sending on "1 марта" (Mendeleev 1899, R; calendar not stated), and the numbers of copies and the printer (Druzhinin, SEC, not verified). The two readings of "1 марта" differ by 12 days: Monday 1 March NS or Saturday 13 March NS. The Faraday Lecture of 1889 gives its own eight items "in the very words I used"; they differ from the 1869 print (items 3, 4, 7, 8). A safe sentence for the book: Mendeleev first put the table and eight conclusions before the Russian Chemical Society through a reader, in March 1869 OS, in his absence. Images: none cleared. The Commons facsimile has no known source; the ЖРХО copy is a Google scan of unrecorded licence; use a drawn table or a licence-checked image later.
+
+### E2. The abstract and its numbers (R2)
+
+What the book can state: a German abstract of 1869 (Z. Chem. 12, pp. 405-406, "Russ. chem. Ges. 1, 60") prints the table and eight conclusions in a shorter form than the Russian paper; it never names Cannizzaro, Odling or Meyer, and does not use "Periode", "periodisch" or "Gesetz"; its conclusion 1 says "stufenweise Abänderung" where the Russian says "periodičnost'"; it prints "Bo (?)" in conclusion 8 where the Russian has uranium. Meyer, writing in December 1869, cites it as "Zeitschr. für Chem. 1869, Nr. 13, S. 405" and says his table is "im Wesentlichen identisch". Numbers (REC): 66 cells, 62 with a symbol, 63 symbols, 4 bare "?" cells (180, 68, 70, 45), 3 order exceptions in columns (Te/J, Hg/Au, Bi/Tl); Te correction 123-126 against the neighbour mean 124,5; the K-Rb-Cs increments 46,4 and 47,6. Images: the German pages are a Google scan flagged PD Mark; a clearance check by the main agent is needed before use.
+
+## 10 Not found
+
+- **Meyer's first print** (Annalen der Chemie und Pharmacie, Supplementband VII (1870) pp. 354-364): searches on archive.org (advancedsearch, queries on the title and on "Supplementband" with the date 1870) returned 0 results; Exa search found only the Seubert 1895 reprint, the Ostwald Klassiker text on agentaeum.ai and Boeck and Rocke 2022 (Springer, in copyright, not read). Google Books, HathiTrust, Zenodo: not searched. The footnote is read only in the reprint.
+- **A dated copy of the sheet**: no image with a printed date seen. Searched: Commons, the 1926 reprint, search extracts of prlib.ru, nplus1.ru, Druzhinin. The 1934 collected works (publ.lib.ru djvu), reported to hold a photoreproduction, were not downloaded.
+- **Printer, number of copies, addressees, by a primary document**: not found. Only Druzhinin 2019 (SEC) and search extracts; the bill No. 530 was not seen.
+- **Date of the issue of ЖРХО that holds pp. 60-77**: not printed on the pages I read (only SEC: early May OS).
+- **Calendar tag of the minutes of 6 March 1869**: none printed on p. 35. Other pages of the minutes (pp. 33-36, other than p. 35): not read.
+- **Date and issue of the Z. Chem. abstract**: "Nr. 13" only from Meyer's footnote; the issue date is not printed on pp. 385 and 405. The viewer of the Google scan holds no issue wrapper.
+- **Odling's table** (Course of Practical Chemistry, translation by Savchenkov 1867, p. 224): not searched.
+- **Russian preface of the Principles (1869) and the table on its back**: not opened; only the 1891 English preface read. The 1869 wording is from Druzhinin (SEC).
+- **Faraday Lecture pp. 637-656**: not read.
+- **Names Newlands, de Chancourtois, Meyer in the Russian paper**: OCR of pp. 70-87 found none; pp. 61-65 and 68, 71-75 read by OCR only.
+- **Kedrov, Giunta, Jensen**: not opened (text-only aids in any case).
+- **Who wrote the German abstract**: not printed, not found.
+
+## 11 Sites and tools
+
+- archive.org: `bub_gb_tRI0AAAAIAAJ` (Z. Chem. 1869), `dasnatrlichesys00seubgoog` (Seubert 1895), `sim_journal-of-the-chemical-society-transactions_1889_55` (JCS 55), `principlesofchem0001dmen` (Principles vol. 1), `mendeleev_periodic` (1926). Page images from `https://archive.org/download/ID/page/leafN_w1800.jpg`; leaf rules tested on known pages (section 2). Viewer index tested by MD5 on the Z. Chem. item.
+- cdn.infourok.ru: `jrxo1869.pdf` (third-party copy of a Google Books PDF; `curl` gave code 000, Python `urllib` worked; the WebFetch tool refused files over 10 MB). Rendered with PyMuPDF (`fitz`) at 220 to 300 dpi; crops with PIL.
+- Wikimedia Commons: `File:1869-periodic-table.jpg`.
+- Exa web search and fetch: search extracts for Druzhinin, prlib.ru, nplus1.ru, ru.wikisource and az.lib.ru (the list of writings), agentaeum.ai (Ostwald Klassiker 68), Springer (Boeck and Rocke). All SEC.
+- Python scripts in `code/ch25/step6-checks/table/`: `table1869.py` (PASS, last line) and `dates.py` (PASS, last line); run with `python -X utf8 -I`.
+- Downloads and crops live in `~/AppData/Local/Temp/claude/s/ch25/table/`. No image was saved into ROOT. User-Agent for scripted downloads: "book-research-client/1.0". No personal data was sent to any service.
+
+
+## REPORT 29.2 The 1871 paper, gallium, scandium and germanium (file `ch25-predict.md`)
+
+STATUS: COMPLETE
+
+# ch25 predict (S6b): Mendeleev's paper of 1871 and the three tests (gallium 1875-76, scandium 1879, germanium 1886)
+
+## 1 Summary and flags
+
+Task `predict`, chapter 25 (Mendeleev, order key 1871). Labels: IMG = number or text copied from a page image; OCR = read from OCR text only; REC = recomputed by script; SEC = secondary text; NO = not read. Prints: "first print" = Annalen Suppl. VIII (1872); "reprint" = Seubert 1895 (Ostwalds Klassiker 68, item `dasnatrlichesys00seubgoog`, Google scan, leaf = page + 3, called K68 below). Dates: Russian prints use OS (12 days behind NS in 1800-1900); the Western prints use NS. Weekdays and OS/NS come from `dates.py` (PASS).
+
+**Access to the first print (read this first).** The only scan of Annalen Suppl. VIII that I found is HathiTrust `uiug.30112018225695` (Google-digitized, marked Public Domain, Univ. of Illinois copy). `curl` is blocked there by Cloudflare. The text-only view gave me OCR of one page per call (page = seq - 402 for pp. 133-200; the scan repeats pp. 200-201 at seq 604-605, so pp. 202 ff. are seq - 404). One browser visit showed page 149 (Table I) at low zoom; a direct image URL then answered "Page Blocked". I stopped and did not retry. **So the first print is read as OCR only. Both tables and the Eb/Ea/Es paragraphs are copied from the page images of the reprint K68 (label IMG, reprint) and checked against the first-print OCR.** archive.org has no scan of Suppl. VIII (searches in section 11).
+
+**Source 1 (R3), result.**
+- The paper is "Die periodische Gesetzmässigkeit der chemischen Elemente; von D. Mendelejeff (Aus dem Russischen von Felix Wreden)", Annalen der Chemie und Pharmacie, VIII. Supplementband, zweites Heft, pp. 133 to 229 (OCR). The contents page of the volume (Hathi seq 401, OCR) gives "Seite 133" for the paper and "230" for the next paper. **Giunta's "133 to 239" is not supported; 133 to 229 is.**
+- **Year 1872 on the title page of Suppl. VIII** (Hathi seq 399, OCR: "VIII. SUPPLEMENTBAND. LEIPZIG UND HEIDELBERG. C. F. WINTER'SCHE VERLAGSHANDLUNG, 1872."). Winkler cites "Ann. Chem. Suppl. 8, 200. (1872.)" (J. prakt. Chem. [2] 34, p. 196, OCR). K68 p. 41 heads the reprint "(1871)". The Russian paper is ЖРХО 3 (1871) pp. 25-56 (SEC, Lewis 2014; Russian print not read). Mendeleev himself writes "in 1871, I described to the Russian Chemical Society" (Faraday Lecture p. 648, IMG). So: 1871 for the Russian paper, 1872 for the German print.
+- The prediction of Eb, Ea, Es sits on pp. 197-203 of the first print (OCR: Eb pp. 197-199, Ea and Es pp. 200-203; K68 pp. 92-97 IMG). All three predictions are in the German print. **The German print gives Ea only one short paragraph (p. 200: weight 68, density 6,0, volume 11,5, oxide Ea²O³, sulphide); the long property list for Ea (39 and 61 per cent, density 5,9, oxide 5,5, alum) is in the French note of Nov 1875, which cites the Russian paper ЖРХО 3 (1871) p. 47, not read.**
+- The rule "mean of the neighbours" is stated in words (p. 200, "in der Mitte", "Mittelstelle"). The print gives no arithmetic. By exact fractions (agent's step): Eb 44 = (Ca 40 + Ti 48)/2 exactly; Ea 68 against the means 70 (Zn, As), 70.15 (Al, In), 68.5 (Zn, Es); Es 72 against 71.5 (Ea, As) and 73 (Si, Sn).
+
+**Source 2, result (one line each).**
+- **(a) Gallium.** Lecoq de Boisbaudran, CR 81 (1875) p. 493 (session of 20 Sep 1875): sealed note of Friday 27 Aug 1875, entered 30 Aug (no. 2942). Mendeleev, CR 81 pp. 969-972 (22 Nov 1875), first in what I read to say the new metal is probably eka-aluminium. Lecoq, CR 82 p. 1037 (1 May 1876): density 4,7 (64 mg). Lecoq, CR 83 pp. 612-613 (18 Sep 1876): density 5,935 (mean of 5,90 and 5,97), second piece 5,956. Predicted 6,0 (German 1871) and 5,9 (French 1875): difference -1.3 and -0.065 in the German case (ratios 0.78333 and 0.98917). Atomic weight 68 against Lecoq's: not found in CR 81-83.
+- **(b) Scandium.** Nilson, CR 88 (1879) p. 645 (session of 24 Mar 1879, OCR): proposes a tetravalent ScO² between Sn and Th, weight 160-180, and does not mention Eb. **Cleve, CR 89 (18 Aug 1879) pp. 419-422 (IMG for pp. 421-422): first in what I read to name the identity with Eb:** 44 against 45, oxide density 3,5 against 3,8. Nilson's own Berichte 12 (1879) and CR 91 (1880): not found.
+- **(c) Germanium.** Winkler, J. prakt. Chem. [2] 34 (1886) pp. 177-228 (IMG for pp. 183, 201, 212, 224): 72 against 72,32; density 5,5 against 5,469; oxide 4,7 against 4,703; EsCl⁴ boils near 100° against 86°; chloride density 1,9 against 1,887; volume 113 against 113,3. Letters named on p. 182-183: V. v. Richter, Breslau, 25 Feb 1886 (first to claim the identity, by Winkler's own words); Mendeleev, St Petersburg, "(14.) 26. Febr. 1886" (volatility argues against it); Lothar Meyer, Tübingen, 27 Feb 1886. Winkler's own paper date and Berichte 19 (1886): not found.
+
+**Source 3 (survey).** Faraday Lecture, J. Chem. Soc. 55 (1889), lecture pp. 634-656 (ends p. 656, IMG). Sentences with a number or date on the three tests: p. 648 (three cases; "in 1871"), p. 651 (scandium "in Nilson's hands, confirmed the existence of the eka-boron"), p. 656 (oxide "about 4·7", found "4·703"). The OCR of pp. 634-656 was searched for the words gallium, scandium, germanium, eka-, Lecoq, Nilson, Winckler, Cleve (hits only on pp. 648-651 and 656); read as image: pp. 648 and 656; read as OCR: pp. 649-651. Pp. 637-647, 652-654 were not read in full.
+
+**FLAGS (each one is in the scripts or in the text below).**
+1. Giunta's page range 239 against 229 (print: 229). Year: K68 head says 1871; the title page of Suppl. VIII says 1872. The year on Giunta's heading was not read.
+2. 1871 German print says Ea density "6,0"; the French note of 1875 says "5,9"; 68/11.5 = 5.913 (REC). Lecoq quotes 5,9 (IMG, CR 83 p. 612). The OCR of that page reads "5,0".
+3. Mendeleev's CR note cites "Liebig suppl., Bd VIII, p. 171" for Es; the first-print Es text is on pp. 200-203, and Winkler and Cleve cite p. 200/201 and p. 133.
+4. The French note of 1875 (CR 81 p. 970, IMG) prints changed weights that differ from the 1871 Table II: Th 232 (1871: 231), Yt 90 (88), Er 171 (178).
+5. K68 p. 45 (IMG) reads "Seit 1858, wo die erste Lieferung meines Werkes »Grundzüge der Chemie« erschienen ist"; the first-print OCR (Hathi seq 540, p. 138) reads "1868". The first-print image was not seen.
+6. Te is "125?" in Table I and "125" in Table II (K68). The note on p. 55 says 125? and not 128.
+7. Es volume: mean of Si 11 and Sn 16 is 13.5; the print says 13. EbCl³: (44+106.5)/78 = 1.93; the print says 2,0.
+8. OCR of CR 83 p. 612 reads the mean melting point "30°,19"; the image shows "30°,15"; the six values give 30.1517.
+9. Nilson does not identify scandium with Eb: he proposes ScO² and a place between Sn and Th (CR 88 p. 648, OCR). Cleve names the identity.
+10. Winkler, p. 196 footnote (OCR): Newlands said on 20 May 1886 that he had pointed out in Chemical News of 30 July 1864 a missing element of weight 73 in the C-Si-Ti-Sn group. Not checked at Chemical News.
+11. Erratum list of Suppl. VIII (Hathi seq 402, OCR, partly garbled) corrects p. 149 (Table I) at "Er 178?", p. 190 "44,5" to "46", p. 206 "Atomgewicht" to "Gewicht", and others (section 10).
+
+Scripts: `code/ch25/step6-checks/predict/predict1871.py` PASS (11 FLAGS printed); `.../dates.py` PASS.
+
+## 1a Inventory extension
+
+Format: label | source and page | kind | one line | gap | label.
+
+- P-1 | Annalen Suppl. VIII (1872) pp. 133-229 | first print, German translation by Felix Wreden | the paper; Hathi `uiug.30112018225695` seq 535-633 | pp. read: 133, 135-140, 149, 151, 169-172, 194-203; no page image seen | OCR
+- P-2 | Annalen Suppl. VIII, title page and contents (Hathi seq 399, 401) | first print | year 1872; paper 133 to 229 | none for these two | OCR
+- P-3 | Seubert 1895, Ostwalds Klassiker 68, pp. 41-118 | reprint | whole paper in modern type; Tables I and II on pp. 54 and 56; Eb/Ea/Es on pp. 92-97 | Seubert's notes pp. 119 ff. not read | IMG (pp. 45, 54-56, 92-97 viewed), OCR for the rest
+- P-4 | Comptes rendus 81 (1875) pp. 493-495 | print | Lecoq, sealed note of 27-30 Aug 1875 (gallium) | pp. 494-495 not viewed | IMG p. 493, OCR
+- P-5 | CR 81 pp. 969-972 | print | Mendeleev, "Remarques à propos de la découverte du gallium" | p. 969 and 972 not viewed | IMG pp. 970-971, OCR
+- P-6 | CR 81 pp. 1100-1105 | print | Lecoq, "Sur quelques propriétés du gallium"; reply to Mendeleev | not viewed | OCR
+- P-7 | CR 82 (1876) pp. 1036-1039 | print | Lecoq, density 4,7; sealed note of 6 March 1876 | p. 1037 viewed | IMG p. 1037
+- P-8 | CR 83 (1876) pp. 611-613 | print | Lecoq, "Sur les propriétés physiques du gallium", densities 5,935, 5,956 | pp. 611-613 viewed | IMG
+- P-9 | CR 88 (1879) pp. 645-648 | print | Nilson, "Sur le scandium, élément nouveau" with Thalén's spectrum | not viewed | OCR
+- P-10 | CR 89 (1879) pp. 419-422 | print | Cleve, "Sur le scandium"; table ékabor against scandium | p. 420 not viewed | IMG pp. 421-422, OCR p. 420
+- P-11 | J. prakt. Chem. [2] 34 (1886) pp. 177-228 | print | Winkler, "Mittheilungen über das Germanium" | pp. 177-182, 184-200, 202-211, 213-223, 225-228 read only as OCR or not read | IMG pp. 183, 201, 212, 224; OCR
+- P-12 | J. Chem. Soc. 55 (1889) pp. 634-656 | print | Faraday Lecture | pp. 637-647, 652-655 searched only in OCR | IMG pp. 648, 656; OCR
+- P-13 | Giunta, `web.lemoyne.edu/~giunta/Mendeleev1871.pdf` | modern translation (Farber), text only | heading "pp. 133-239" | licence unknown; not used for any number | SEC (heading only)
+
+## 2 Head of each print
+
+- **First print, p. 133 (OCR, Hathi seq 535):** "ANNALEN DER CHEMIE UND PHARMACIE. VIII. Supplementbandes zweites Heft. Die periodische Gesetzmäßigkeit der chemischen Elemente; von D. Mendelejeff. (Aus dem Russischen von Felix Wreden.)" Foot: "Annal. d. Chem. u. Pharm. VIII. Supplementbd. 2. Heft. 10". Volume title page (seq 399, OCR): "ANNALEN DER CHEMIE UND PHARMACIE. HERAUSGEGEBEN UND REDIGIRT VON F. WÖHLER, J. LIEBIG, H. KOPP, E. ERLENMEYER, J. VOLHARD. VIII. SUPPLEMENTBAND. LEIPZIG UND HEIDELBERG. C. F. WINTER'SCHE VERLAGSHANDLUNG, 1872."
+- **Reprint, K68 p. 41 (OCR of the head):** "Die periodische Gesetzmässigkeit der chemischen Elemente von D. Mendelejeff. Aus dem Russischen von Felix Wreden. Annalen der Chemie und Pharmacie, VIII. Supplementband (1871), S. 133—229."
+- **CR 81 p. 493 (IMG, leaf 9 of issue 81_12):** "CHIMIE. — Caractères chimiques et spectroscopiques d'un nouveau métal, le Gallium, découvert dans une blende de la mine de Pierrefitte, vallée d'Argelès (Pyrénées). Note de M. Lecoq de Boisbaudran, présentée par M. Wurtz." Foot: "C. R., 1875, 2e Semestre. (T. LXXXI, No 12.)"
+- **CR 81 p. 969-970 (OCR, IMG p. 970):** "CHIMIE GÉNÉRALE. — Remarques à propos de la découverte du gallium ; par M. D. Mendeleeff."
+- **CR 82 p. 1037 and CR 83 p. 611:** "CHIMIE. — Sur les propriétés physiques du gallium. Note de M. Lecoq de Boisbaudran, présentée par M. Wurtz." (CR 83 p. 611, IMG.)
+- **CR 88 p. 645 (OCR):** "CHIMIE. — Sur le scandium, élément nouveau. Note de M. L.-F. Nilson, présentée par M. Berthelot."
+- **CR 89 p. 419 (OCR, text confirmed on IMG p. 421):** "CHIMIE. — Sur le scandium. Note de M. P. Cleve, présentée par M. Wurtz." Foot of p. 421 (IMG): "C. R., 1879, 2e Semestre. (T. LXXXIX, No 7.)"
+- **J. prakt. Chem. [2] 34, running head (IMG, p. 183, 201, 212, 224):** "Winkler: Mittheilungen über das Germanium." Page 183.
+- **Faraday Lecture (from the table task, IMG p. 634):** "(Faraday Lecture delivered before the Fellows of the Chemical Society in the Theatre of the Royal Institution, on Tuesday, June 4th, 1889.)" By Professor Mendeléeff. Running head p. 648: "MENDELÉEFF: THE PERIODIC LAW".
+
+## 3 Symbol table
+
+| Symbol | Meaning in the 1871 print | Where | Label |
+|---|---|---|---|
+| Eb | Ekabor, unknown element of group III, row 4, weight about 44, oxide Eb²O³ | first print pp. 197-199; K68 pp. 92-94 | IMG (reprint) |
+| Ea | Ekaaluminium, group III, row 5 (between Zn 65 and As 75), weight about 68, oxide Ea²O³ | first print p. 200; K68 pp. 94-95 | IMG (reprint) |
+| Es | Ekasilicium, group IV, row 5, weight about 72, oxide EsO² (a Seubert footnote at "Es*)" on K68 p. 96 reads "Lies EsO₂. K. S.") | first print pp. 200-203; K68 pp. 95-97 | IMG (reprint) |
+| El | Ekaaluminium, used instead of Ea in the French note of 1875 (CR 81 p. 970) | CR 81 pp. 970-971 | IMG |
+| Ec, Dc | Ekacäsium Ec = 175, Dwicäsium Dc = 220 (first group, no number for other cases) | K68 p. 92 | IMG |
+| Dwibor | name for the element above Ekabor in the same group; "Dwibor oder Yttrium" | K68 p. 93 | IMG |
+| eka, dwi, tri, tschatur | "sanskritisches Zahlwort" added to the name of the next lower analogue "von den paaren oder unpaaren Elementen derselben Gruppe" | K68 p. 92 | IMG |
+| R | any element in the group formulas R²O, RO, R²O³, RO², R²O⁵, RO³, R²O⁷, RO⁴ (Table II heads) | K68 p. 56 | IMG |
+| X | acid residue in salts EbX³, ElX³ | K68 p. 92; CR 81 p. 970 | IMG |
+| Ae | ethyl in EsAe⁴ ("Ae" printed; the print gives no key) | K68 p. 96 | IMG; meaning of "Ae" is the agent's reading (ethyl, from "Aethyl") |
+| ? before a symbol | element cannot yet be placed exactly, "wegen mangelhafter Untersuchungen" | K68 p. 55 | IMG |
+| ? after a weight | "die vorliegenden Data über die Grösse des Atomgewichtes Zweifel zulassen" | K68 p. 55 | IMG |
+| Es, Ea, Eb in Winkler | Winkler writes "Es" and "EsO," etc. in his quotation of the 1871 text | J. prakt. Chem. 34 p. 196-198 | OCR |
+
+Note on "=": the print writes "Eb = 44" for the atomic weight (H = 1); unit not stated.
+
+## 4 Page map
+
+First print (Hathi seq = printed page + 402 for pp. 133-200; + 404 from p. 202; the scan repeats pp. 200-201):
+
+| Printed pages | Content | Read |
+|---|---|---|
+| 133-140 | title, introduction, section 1 "Das Wesen des periodischen Gesetzes", and the word "periodisch" (p. 139; I did not search for an earlier use) | OCR pp. 133, 135-140 |
+| 149, 151 | Table I (p. 149, rotated, 2 pages) and Table II (p. 151) | OCR pp. 149, 151; Table I seen at low zoom once (p. 149) |
+| 169-172 | Tl, Hg, Pb proportion; start of section 3 "Anwendung des periodischen Gesetzes zur Bestimmung der Atomgewichte" (p. 171) | OCR |
+| 173-193 | changed weights: In, U, Ce, La, Di, Th, and others | not read in first print (K68 OCR only) |
+| 194-195 | Yt and Er | OCR |
+| 196-199 | section 4 "Ueber die Anwendung des periodischen Gesetzes zur Bestimmung der Eigenschaften noch nicht entdeckter Elemente"; names Ec, Dc; Eb | OCR |
+| 200-203 | Ea, Es; Ti atomic weights; Mendeleev's own TiCl⁴ test | OCR |
+| 204-229 | rest of the paper | not read |
+
+Reprint K68 (leaf = page + 3): paper pp. 41-118; p. 43 (names of Laurent, Gerhardt, Regnault, Rose, Cannizzaro, text OCR); p. 44-45 (list of Gladstone, Cooke, Pettenkofer, Kremers, Dumas, Lenssen, Odling; IMG on p. 45); p. 54 Table I; p. 55 remarks; p. 56 Table II; pp. 92-97 Eb, Ea, Es (IMG pp. 92-97). K68 pp. 98-118 and the notes from p. 119 not read as images.
+
+Other prints and leaf rules:
+
+| Print | Leaf rule | Pages used |
+|---|---|---|
+| CR 81 issue 12 (1875-09-20) | leaf = page - 484 (p. 493 = leaf 9) | 493 |
+| CR 81 issue 21 (1875-11-22) | leaf = page - 908 (p. 970 = leaf 62) | 970, 971 |
+| CR 82 issue 18 (1876-05-01) | leaf = page - 1006 (p. 1037 = leaf 31) | 1037 |
+| CR 83 issue 12 (1876-09-18) | leaf = page - 582 (p. 613 = leaf 31) | 611, 612, 613 |
+| CR 88 issue 12 (1879-03-24) | leaf = page - 624 (p. 646 = leaf 22) | 645-648 OCR only |
+| CR 89 issue 7 (1879-08-18) | leaf = page - 388 (p. 420 = leaf 32) | 421, 422 IMG; 419-420 OCR |
+| J. prakt. Chem. [2] 34, item `sim_journal-fuer-praktische-chemie-1834_1886_34` | leaf = page + 9 (p. 183 = leaf 192; tested on printed numbers 183, 201, 212, 224) | 183, 201, 212, 224 IMG |
+| J. Chem. Soc. 55, item `sim_journal-of-the-chemical-society-transactions_1889_55` | leaf = page + 15 | 648, 656 IMG |
+
+The CR rules come from the item's `_page_numbers.json` and were tested on the printed page number of the image I viewed (all agreed). Archive ids for the CR items: `comptes-rendus-hebdomadaires-academie-des-sciences_<date>_<vol>_<no>`.
+
+## 5 Tables
+
+### 5.1 Table I of the 1871 paper (first print p. 149; read on K68 p. 54, IMG, reprint)
+
+The reprint prints Table I rotated, with 17 rows (the print's own row numbers as I count them from the top) and 7 blocks of columns. Cells as read (a gap is a blank cell; "?" and "," as printed):
+
+| Row | Typical | Na-block | K-block | Rb-block | Cs-block | Er-La-Ta-W block | Th-U block |
+|---|---|---|---|---|---|---|---|
+| 1 | | | K=39 | Rb=85 | Cs=133 | | |
+| 2 | | | Ca=40 | Sr=87 | Ba=137 | | |
+| 3 | | | | ?Yt=88? | ?Di=138? | Er=178? | |
+| 4 | | | Ti=48? | Zr=90 | Ce=140? | ?La=180? | Th=231 |
+| 5 | | | V=51 | Nb=94 | | Ta=182 | |
+| 6 | | | Cr=52 | Mo=96 | | W=184 | U=240 |
+| 7 | | | Mn=55 | | | | |
+| 8 | | | Fe=56 | Ru=104 | | Os=195? | |
+| 9 | | | Co=59 | Rh=104 | | Ir=197 | |
+| 10 | | | Ni=59 | Pd=106 | | Pt=198? | |
+| 11 | H=1, Li=7 | Na=23 | Cu=63 | Ag=108 | | Au=199? | |
+| 12 | Be=9,4 | Mg=24 | Zn=65 | Cd=112 | | Hg=200 | |
+| 13 | B=11 | Al=27,3 | | In=113 | | Tl=204 | |
+| 14 | C=12 | Si=28 | | Sn=118 | | Pb=207 | |
+| 15 | N=14 | P=31 | As=75 | Sb=122 | | Bi=208 | |
+| 16 | O=16 | S=32 | Se=78 | Te=125? | | | |
+| 17 | F=19 | Cl=35,5 | Br=80 | J=127 | | | |
+
+Check against the first-print OCR of p. 149 (Hathi seq 551): same symbols and weights. The printed errata of the volume (Hathi seq 402, OCR, garbled) correct "149 Tabelle" at "Er 178?". I read Er = 178? in both. Limit: Table I is printed rotated and small; a cell I mark without "?" could carry a "?" that I did not see. Ten cells carry a printed "?" in my reading (Ti 48?, ?Yt 88?, ?Di 138?, Er 178?, Ce 140?, ?La 180?, Os 195?, Pt 198?, Au 199?, Te 125?).
+
+### 5.2 Table II (first print p. 151; K68 p. 56, IMG, reprint)
+
+Group heads: Gruppe I to VIII with the formulas R²O, RO, R²O³, RO², R²O⁵, RO³, R²O⁷ and (group VIII) RO⁴. Rows 1 to 12 as read:
+
+| Row | I | II | III | IV | V | VI | VII | VIII |
+|---|---|---|---|---|---|---|---|---|
+| 1 | H=1 | | | | | | | |
+| 2 | Li=7 | Be=9,4 | B=11 | C=12 | N=14 | O=16 | F=19 | |
+| 3 | Na=23 | Mg=24 | Al=27,3 | Si=28 | P=31 | S=32 | Cl=35,5 | |
+| 4 | K=39 | Ca=40 | —=44 | Ti=48 | V=51 | Cr=52 | Mn=55 | Fe=56, Co=59, Ni=59, Cu=63 |
+| 5 | Cu=63 | Zn=65 | —=68 | —=72 | As=75 | Se=78 | Br=80 | |
+| 6 | Rb=85 | Sr=87 | ?Yt=88 | Zr=90 | Nb=94 | Mo=96 | —=100 | Ru=104, Rh=104, Pd=106, Ag=108 |
+| 7 | Ag=108 | Cd=112 | In=113 | Sn=118 | Sb=122 | Te=125 | J=127 | |
+| 8 | Cs=133 | Ba=137 | ?Di=138 | ?Ce=140 | | | | |
+| 9 | | | | | | | | |
+| 10 | | | ?Er=178 | ?La=180 | Ta=182 | W=184 | | Os=195, Ir=197, Pt=198, Au=199 |
+| 11 | Au=199 | Hg=200 | Tl=204 | Pb=207 | Bi=208 | | | |
+| 12 | | | | Th=231 | | U=240 | | |
+
+Four cells carry a number and no symbol: —=44 (Eb), —=68 (Ea), —=72 (Es), —=100. Table II has 12 rows and 58 cells with a weight in groups I-VII (script).
+
+**Tests (predict1871.py).** (a) In each row the weights do not decrease from group I to group VII (PASS, 12 rows); group VIII is in order in each row. (b) In each group the weights increase down the rows (PASS). Exceptions I name: Co = Ni = 59 and Ru = Rh = 104 (equal weights); Cu 63, Ag 108, Au 199 each stand twice (group VIII of one row and group I of the next row). Row 9 has no entry. (c) Neighbour rule: see 5.3.
+
+### 5.3 The neighbour rule, exact (agent's step; the print gives words, no arithmetic)
+
+The print's own sentence (first print p. 200; K68 p. 95, IMG): "Das Ekaaluminium mit dem Oxyde Ea²O³ steht in der Mitte zwischen Zn und Es einerseits, sowie zwischen Al und In andererseits; das Ekasilicium mit dem Oxyde EsO² nimmt die Mittelstelle zwischen Ea und As einerseits, sowie zwischen Si und Sn andererseits ein." Translation (agent): "Ekaaluminium, with the oxide Ea²O³, stands midway between Zn and Es on the one side and between Al and In on the other; ekasilicium, with the oxide EsO², takes the middle place between Ea and As on the one side and between Si and Sn on the other."
+
+Formula (agent's step): w(X) = (w(left) + w(right))/2 for a row neighbour pair, and the same for a column pair. Result with the weights of Table II:
+
+| Number in the print | Pair | Mean (exact) | Mean minus print |
+|---|---|---|---|
+| Eb = 44 | Ca 40, Ti 48 | 44 | 0 |
+| Ea = 68 | Zn 65, As 75 | 70 | +2 |
+| Ea = 68 | Al 27,3, In 113 | 1403/20 = 70.15 | +43/20 |
+| Ea = 68 | Zn 65, Es 72 | 137/2 = 68.5 | +1/2 |
+| Es = 72 | Ea 68, As 75 | 143/2 = 71.5 | -1/2 |
+| Es = 72 | Si 28, Sn 118 | 73 | +1 |
+
+Reading: only Eb equals its mean. Ea = 68 is 2 below the row mean 70 and 2.15 below the column mean 70.15. Es = 72 lies between 71.5 and 73. The print says "ungefähr" (about) for Ea and Es. The rule as a plain mean does not give 68; the print states no other rule, and it does not say which pair it used. The print's own volume arithmetic: Ea volume 11,5 = (9 + 14)/2 exact (Zn 9, As 14); Es volume 13 against the mean 13,5 of Si 11 and Sn 16 (FLAG); density Ea 6,0 against 68/11,5 = 5.913 (FLAG; the French note says 5,9).
+
+### 5.4 Changed weights, with the print's reason (K68 OCR for the text; Table I/II for the number; first-print OCR for Yt and Er)
+
+| Element | Old | 1871 table | Reason as printed | Where | Label |
+|---|---|---|---|---|---|
+| In | 75 (InO) | 113 (In²O³) | "Das Aequivalent desselben ist nach den Bestimmungen von Winkler = 37,8, folglich muss das Atomgewicht = 113 (bis jetzt wurde R = 75 und die Oxydformel InO angenommen) ... angenommen werden"; place: "das einzig mögliche Atomgewicht desselben = 114" by the group scheme | K68 OCR offset 163586; first print not read | OCR (reprint) |
+| U | 120 | 240 | the whole section on uranium compounds, with "U = 240" and a comparison of formulas for U = 120 and U = 240 | K68 OCR (offsets 172888-180442) | OCR (reprint) |
+| Ce | 92 (CeO) | 138 (Ce²O³; CeO²) | atomic volume: "Wenn also das gewöhnliche Oxydul zu CeO angenommen wird, so ist Ce = 92 und das Atomvolumen = 17; ... Ce = 138 und das Atomvolumen = 25"; "In solchem Falle ist das Atomgewicht von Ce = 138 (3·46)" | K68 OCR offsets 183005, 184924 | OCR (reprint) |
+| Th | 116 (CR 81 p. 970) | 231 (Table I and II) | not read | table only | IMG (reprint) |
+| Yt | 60 (YO; CR 81 p. 970) | 88 (Yt²O³) | group III, row 6, before Zr = 90; equivalent 29,3 against 30,85 of Bunsen and Bahr (summary of the OCR; words not copied) | first print pp. 194-195 | OCR |
+| Er | 114 (ErO; CR 81 p. 970) | 178 (Er²O³) | group III, row 10, before La = 180; equivalent 59,3 against 56,3 of Bunsen (summary of the OCR; words not copied) | first print p. 195 | OCR |
+| La, Di | about 92 | La = 180? (Table I: "?La=180?"), Di = 138? | K68 OCR offset 192505: "Die zweite Stelle ... Gruppe IV, Reihe 10 vor Ta = 182 in Atomanalogie mit Ce=140? und Th = 231. Dieses Element muss das annähernde Atomgewicht 180 ... besitzen" | OCR (reprint) |
+| Te | 128 (Berzelius) | 125? | K68 p. 55 (IMG): "so steht beim Tellur in Uebereinstimmung mit dem periodischen Gesetze 125?, und nicht 128, nach Berzelius u. A." | IMG (reprint) |
+
+The 1875 French note gives the second list of changed weights (CR 81 p. 970, IMG): In 75 InO to 113 In²O³; U 120 U²O³ to 240 UO³; Ce 92 CeO (Ce³O⁴) to 138 Ce²O³ (CeO²); Th 116 ThO to 232 ThO²; Y 60 YO to 90 Y²O³; Er 114 ErO to 171 Er²O³; "Didyme? ou Lanthane?" about 92 RO to 138 R²O³. The Faraday Lecture p. 651 (OCR) says "the thorium proved to be quadrivalent, and Th = 232" and speaks of U = 120 into U = 240. These later texts differ from Table II (Th 231, Yt 88, Er 178): FLAG 4. I did not read the names that the 1875 note may give for these changes.
+
+### 5.5 Printed prediction (1871) / printed finding (exact; script output)
+
+All numbers in this table are copied from the print; the differences and ratios are exact fractions (REC). Units are as printed (density relative to water, atomic weight H = 1, boiling point in degrees Celsius).
+
+| Test | Quantity | Predicted (print) | Found (print) | Found minus predicted | Found / predicted |
+|---|---|---|---|---|---|
+| Ga/Ea | atomic weight | 68 | not found | | |
+| Ga/Ea | metal density, German 1871 prediction | 6,0 | 4,7 (CR 82 p. 1037, 1 May 1876) | -13/10 = -1.3 | 47/60 = 0.78333 |
+| Ga/Ea | same | 6,0 | 5,935 (CR 83 p. 613, 18 Sep 1876) | -13/200 = -0.065 | 1187/1200 = 0.98917 |
+| Ga/Ea | metal density, French 1875 prediction | 5,9 | 4,7 | -6/5 = -1.2 | 47/59 = 0.79661 |
+| Ga/Ea | same | 5,9 | 5,935 | 7/200 = +0.035 | 1187/1180 = 1.00593 |
+| Ga/Ea | same | 5,9 | 5,956 | 7/125 = +0.056 | 1489/1475 = 1.00949 |
+| Sc/Eb | atomic weight | 44 | 45 (Cleve; his measures 44.91 and 45.12, OCR p. 420) | 1 | 45/44 = 1.02273 |
+| Sc/Eb | oxide density | 3,5 | 3,8 (Cleve p. 422) | 3/10 = +0.3 | 38/35 = 1.08571 |
+| Ge/Es | atomic weight | 72 | 72,32 (Winkler p. 224; "Mittel 72,32" p. 203, OCR) | 8/25 = +0.32 | 226/225 = 1.00444 |
+| Ge/Es | metal density | 5,5 | 5,469 (p. 201) | -31/1000 = -0.031 | 5469/5500 = 0.99436 |
+| Ge/Es | oxide density | 4,7 | 4,703 (p. 212) | 3/1000 = +0.003 | 4703/4700 = 1.00064 |
+| Ge/Es | boiling point of chloride | 100 (print: "wahrscheinlich etwas niedriger") | 86 (p. 224) | -14 | 43/50 = 0.86 |
+| Ge/Es | density of chloride | 1,9 at 0° | 1,887 at 18,0° (p. 224) | -13/1000 = -0.013 | 1887/1900 = 0.99316 |
+| Ge/Es | volume of chloride | 113 | 113,3 (p. 224) | 3/10 = +0.3 | 1133/1130 = 1.00265 |
+
+Added numbers (REC, from Winkler's own figures): Ge atomic volume 72.32/5.469 = 13.22 against "annähernd 13"; GeO² volume (72.32+31.92)/4.703 = 22.16 against "ungefähr 22". Gallium melting point: six samples 30,14 to 30,16, printed mean 30,15 (IMG, CR 83 p. 612); the 1871 and 1875 texts give no number ("fusible à une température assez basse"). Lecoq's first value: melting "vers 29°,5" (CR 82 p. 1036, OCR). Mendeleev wrote that the metal would be "presque fixe"; Lecoq (CR 82 p. 1037, IMG) writes "tandis que l'extrême fusibilité est un fait complètement inattendu". Not tested in Winkler's paper: EsAe⁴ (boils at 160°, density 0,96 predicted); Winkler says compounds "mit Fluor oder mit Aethyl" were not yet made (p. 197, OCR). Atomic weight of Ge by Lecoq de Boisbaudran from spectrum lines: 72,28 (Winkler p. 204, OCR).
+
+### 5.6 The paragraphs on Eb, Ea and Es word for word
+
+Source: K68 pp. 92-97 (IMG, reprint; leaves 95-100). First print pp. 197-203 (OCR): the numbers and the words I compared are the same; I saw no difference in the text compared. Line-end hyphens are joined; "ſ" is written "s"; the footnote numbers 70) 71) 72) 73) in the text point to notes that I did not read. Seubert's own insertions are marked.
+
+**Eb (K68 p. 92 from "Uebrigens", pp. 93, 94 to "ungefähr 7.")**
+
+"Uebrigens kommt hier bloss ein unbekanntes Element in der dritten Gruppe, Ekabor, Eb 70) vor. Da dasselbe auf K = 39, Ca = 40 folgt und vor Ti = 48, V = 51 steht, so wird sein Atomgewicht ungefähr Eb = 44 sein; das Oxyd muss die Zusammensetzung Eb²O³ und nicht besonders scharf ausgeprägte Eigenschaften besitzen; es wird in allen Beziehungen den Uebergang von CaO zu TiO² bilden. In den Oxydsalzen EbX³ wird das Aequivalent des Metalles gegen 15 = 44/3 sein, daher nicht den Aequivalenten der bis jetzt bekannten Basen nachstehen, und zwar zwischen den Aequivalenten von Mg = 12 und Ca = 20. In dieselben Gruppen gehören, wie wir im vorhergehenden Capitel gesehen haben, Yt = 88?, Di = 138? und Er = 178?, doch ist die Stellung des letzteren noch unsicher und sind die Elemente zu wenig untersucht, daher können die Eigenschaften des Eb bloss nach Atomanalogie mit den Elementen Ca und Ti aus der vierten Reihe bestimmt werden. Folglich liegt für dieses Element ein complicirterer Fall, als für andere unbekannte Elemente vor. In Erwägung dessen, dass Ca und Ti bloss je eine an der Luft beständige Oxydationsstufe geben, ist anzunehmen, dass auch das Eb bloss ein beständiges basisches Oxyd liefern wird, Eb²O³. In den Eigenschaften muss dieses Oxyd zu Al²O³ in demselben Verhältniss stehen, wie CaO zu MgO, oder TiO² zu SiO²; folglich muss es eine energischere Base als Thonerde sein und zugleich mit derselben nicht bloss in den Formen entsprechender Verbindungen, sondern auch in vielen Fällen in den Eigenschaften übereinstimmen. So wird das schwefelsaure Salz Eb²(SO⁴)³ kein so leicht löslicher Körper wie Al²(SO⁴)³ sein, weil das schwefelsaure Calcium schwerer löslich ist, als das schwefelsaure Magnesium. Da Ca eine schwächere Base als Na liefert, und TiO² eine schwächere Base als Al²O³ ist, so wird auch das Eb²O³ eine schwächere Base als MgO sein. Daher wird Eb²O³ in vielen Beziehungen zwischen Al²O³ und MgO in der Mitte stehen; in diesem Umstande werden viele Reactionen ihre Erklärung finden. Dwibor oder Yttrium giebt ein in allen Beziehungen energischeres basisches Oxyd, wie entsprechend Sr eine deutlichere Base als Ca liefert; doch wird jedenfalls, wie zwischen Ca und Sr, Ti und Zr eine grosse Uebereinstimmung herrscht, auch zwischen Eka- und Dwibor (Yttrium?) viel Aehnlichkeit zu finden sein. Wenn daher das Yttrium wirklich Dwibor sein und vom Ekabor begleitet werden sollte, so wird die Trennung des Ekabors vom Yttrium eine schwierige sein; sie wird auf Grund sozusagen feiner Unterschiede bloss möglich sein; z. B. auf Grund geringer Unterschiede in den Löslichkeitsverhältnissen verschiedener Salze, oder in der verschiedenen Energie der basischen Oxyde und dergleichen mehr. Das Ekaboroxyd wird natürlich in Alkalien unlöslich sein; zweifelhaft ist, ob dasselbe Ammoniak aus Salmiak entwickeln wird. Das kohlensaure Salz wird in Wasser unlöslich sein und zwar als basisches Salz, nach den MgO- und Al²O³-Salzen zu urtheilen, niederfallen. Die Salze werden farblos sein und mit KHO, K²CO³, HNa²PO⁴ u. s. w. gallertartige Niederschläge liefern. Das schwefelsaure Kalium wird mit Eb²(SO⁴)³ ein alaunartiges Doppelsalz liefern, welches schwerlich mit Alaun isomorph sein wird. Wenige Salze des Ekabors werden gut krystallisirt zu erhalten sein, und zwar bloss einige von den Doppelsalzen. Der Grad von Flüchtigkeit von EbCl³ wird von der Molecularformel dieser Verbindung abhängen: EbCl³ wird flüchtig sein, Eb²Cl⁶ und höhere Molecüle werden nicht flüchtig sein. Wahrscheinlich wird das Ekaborchlorid schwerer flüchtig sein, als Aluminiumchlorid, weil sowohl TiCl⁴ höher siedet, als SiCl⁴, als auch CaCl² schwerer flüchtig ist, als MgCl². Uebrigens lässt sich voraussetzen, dass die Ekaborsalze noch genügend flüchtig sein werden, um auf spectralanalytischem Wege entdeckt werden zu können. Das Ekaborchlorid wird natürlich ein fester Körper sein, die wasserfreie Verbindung wird durch Wasser unter HCl-Entwickelung leichter zersetzbar sein, als MgCl². — Da das Volum von CaCl² = 49 ist und von TiCl⁴ = 109, so wird das Volum von EbCl³ ungefähr 78 und seine Dichte ungefähr 2,0 sein. — Das Ekaboroxyd wird an und für sich ein unschmelzbares Pulver vorstellen, welches geglüht in Säuren wenn auch schwer sich lösen wird; dem Wasser wird es noch alkalische Reaction ertheilen, doch solche Säuren wie HCl, H²SO⁴, HNO³ nicht vollständig bis zum Verschwinden der Lackmusreaction sättigen. Das spec. Gewicht des Oxyds wird ungefähr 3,5 sein, das Volum ungefähr 39, weil das Volum von K²O = 35, Cu²O² = 36, sowie Ti²O⁴ = 40, Cr²O⁶ = 72.*) Als einfacher Körper wird das Ekabor ein leichtes, nicht flüchtiges, schwer schmelzbares Metall sein, welches Wasser bloss beim Erwärmen und unvollständig zersetzen wird, in Säuren aber unter Wasserstoffentwickelung löslich sein wird, das spec. Gewicht desselben wird ungefähr 3,0 sein (wahrscheinlich höher), weil das Volum gegen 15 sein muss; denn die Volume der Metalle in den paaren Reihen von der ersten Gruppe angefangen nehmen beständig ab; so sind die Volume von K = 50, von Ca = 25, von Ti und V ungefähr 9, von Cr, Mn, Fe ungefähr 7."
+
+Footnote *) (K68 p. 94): "Das Oxyd von Dwibor (vielleicht Yttrium) muss auf Grund einer ähnlichen Betrachtung das annähernde spec. Gewicht = 4,8 besitzen (siehe vorhergehende Bemerkung)."
+
+Translation (agent), key points only: Ekaboron, Eb, is the one unknown element in the third group. It follows K = 39, Ca = 40 and stands before Ti = 48, V = 51, so its atomic weight will be about 44; its oxide Eb²O³ will be a weaker base than MgO and a stronger base than alumina; the equivalent of the metal about 15 = 44/3, between Mg = 12 and Ca = 20; chloride EbCl³ volume about 78, density about 2.0; oxide density about 3.5, volume about 39; metal density about 3.0 (probably higher), volume about 15. Separation from yttrium (dwiboron) will be hard, by small differences of solubility.
+
+**Ea and Es, first part (K68 p. 94 from "Bedeutend", p. 95 to "unterwerfen.")**
+
+"Bedeutend schärfere Kennzeichen müssen die in der fünften Reihe fehlenden zwei Elemente (aus der dritten und vierten Gruppe) besitzen. Sie kommen in dieser Reihe zwischen Zn = 65 und As = 75 zu stehen und werden sich mit Al und Si atomanalog verhalten; daher wollen wir das eine Ekaaluminium 71) und das andere Ekasilicium 72) benennen. Da sie zu einer unpaaren Reihe gehören, so werden sie flüchtige metallorganische und Chlorverbindungen (wasserfrei) geben, jedoch mehr saure Eigenschaften besitzen, als ihre Analoga aus der vierten Reihe, Eb und Ti. Die Metalle müssen leicht zu erhalten sein, durch Reduction mit Kohle oder Natrium. Ihre Schwefelverbindungen werden in Wasser unlöslich sein und Ea²S³ wird durch Schwefelammonium gefällt werden, während EsS² in demselben wahrscheinlich löslich sein wird. Das Atomgewicht des Ekaaluminiums wird ungefähr Ea = 68 sein, dasjenige des Ekasiliciums Es = 72. Die spec. Gewichte werden ungefähr Ea = 6,0, Es = 5,5 sein, oder die Volume annähernd Ea = 11,5, Es = 13, weil die Volume von Zn = 9, As = 14, Se = 18 sind. Dieselben Zahlen erhält man, wenn man für Ea die Volume von Al, In, Tl und für Es von Si, Sn und Pb vergleicht, weil dieselben Atomanaloga von Ea und Es sind. So ist das Volum von Si = 11, von Sn = 16, folglich von Es = 13. Ueberhaupt sind in vorliegendem Fall Atomanaloga nach allen Seiten hin aufzuweisen und folglich ist die Möglichkeit, die Eigenschaften genauer als für Eb zu bestimmen, gegeben. Diese Bestimmungen lassen sich aus folgenden Atomanalogieen folgern: Das Ekaaluminium mit dem Oxyde Ea²O³ steht in der Mitte zwischen Zn und Es einerseits, sowie zwischen Al und In andererseits; das Ekasilicium mit dem Oxyde EsO² nimmt die Mittelstelle zwischen Ea und As einerseits, sowie zwischen Si und Sn andererseits ein. Da alle diese Verhältnisse auf eine nothwendige Aehnlichkeit zwischen Ea und Eb, sowie zwischen Es und Ti hinweisen, so will ich, um rascher zu einem klaren Bilde von den Eigenschaften dieser Elemente zu gelangen, nur das Es einer vergleichenden Betrachtung mit Ti unterwerfen."
+
+Translation (agent): The two elements missing in the fifth row (third and fourth group) will have much sharper marks. They stand between Zn = 65 and As = 75, are atom-analogues of Al and Si, and are named ekaaluminium and ekasilicium. They belong to an unpaired row, so they give volatile organometallic and (anhydrous) chlorine compounds, with more acid properties than Eb and Ti. The metals are easy to get by reduction with carbon or sodium. Their sulphides are insoluble in water; Ea²S³ is precipitated by ammonium sulphide, EsS² is probably soluble in it. Atomic weights about Ea = 68, Es = 72; densities about Ea = 6.0, Es = 5.5, or volumes about Ea = 11.5, Es = 13, because the volumes of Zn, As, Se are 9, 14, 18. The same numbers follow from the volumes of Al, In, Tl (for Ea) and Si, Sn, Pb (for Es); Si 11, Sn 16, so Es 13. Ea stands midway between Zn and Es and between Al and In; Es takes the middle place between Ea and As and between Si and Sn.
+
+**Es, second part (K68 pp. 95-96)**
+
+"Das Ekasilicium wird aus EsO² oder EsK²F⁶ durch Einwirkung von Na zu erhalten sein; es wird Wasserdampf nur schwierig zersetzen, auf Säuren nur schwach einwirken, leichter auf Alkalien. Dasselbe wird ein schwer schmelzbares dunkelgraues Metall vorstellen, welches beim Glühen in pulverförmiges schwer schmelzbares Oxyd EsO² übergehen wird. Das spec. Gewicht des Oxyds wird gegen 4,7 sein*), entsprechend dem Volum, welches nach den Volumen von SiO² und SnO² zu urtheilen ungefähr = 22 sein wird. Im äusseren Ansehen, wahrscheinlich auch in den Krystallformen, in den Eigenschaften und in den Reactionen wird dasselbe TiO² nahe stehen. Da die sauren Eigenschaften sowohl in TiO² als auch SnO² nur schwach, wenn auch deutlich zu bemerken sind, so wird auch Es*) denselben Charakter besitzen und zwar eine deutlichere Säure als TiO² sein. In diesem und ähnlichen Fällen kommt folgende Proportion zu Hülfe: Es : Ti = Zn : Ca = As : V, nach welcher die basischen Eigenschaften in EsO² noch schwächer vertreten sein werden als in TiO² und SnO², jedoch deutlicher als in SiO². Daher steht ein in Säuren lösliches Hydrat von EsO² zu erwarten, obgleich eine solche Lösung leichte Zersetzbarkeit unter Abscheidung eines unlöslichen Metahydrates besitzen wird. Wie man sieht, entsprechen diese Eigenschaften auch TiO². Doch wird EsO² aus sauren Lösungen leichter abzuscheiden sein als TiO², aus alkalischen schwieriger. Es unterliegt keinem Zweifel, dass Es eine Reihe mit entsprechenden Salzen von Si, Ti, Zr und Sn isomorpher Fluordoppelsalze K²EsF⁶ liefern wird; das Kaliumdoppelsalz wird grössere Löslichkeit, als das entsprechende Si-Salz besitzen. Das Fluorekasilicium wird natürlich in Uebereinstimmung mit TiF⁴, ZrF⁴, SnF⁴ nicht gasförmig sein, was wie bei den anderen erwähnten Fluorsalzen wahrscheinlich durch polymere Uebergänge bedingt sein wird. Die Zusammensetzung und Grösse des Moleculs von Fluorkiesel ist SiF⁴, von Fluortitan wahrscheinlich Ti²Fl⁸. Das Ekasiliciumchlorid EsCl⁴ wird dagegen eine bei 100° siedende (wahrscheinlich etwas niedriger) flüchtige Flüssigkeit sein, weil SiCl⁴ bei 57° und SnCl⁴ bei 115° sieden. In dieser Eigenschaft wird ein praktisches Mittel zur Trennung des Ekasiliciums von Ti gegeben sein, denn TiCl⁴ siedet bei 136°. In den übrigen Eigenschaften wird EsCl⁴ mit TiCl⁴ übereinstimmen, d. h. es wird den Charakter eines Säurechloranhydrids besitzen. Die Dichte von EsCl⁴ wird ungefähr 1,9 (bei 0°) sein, das Volum 113, weil die Volume von SiCl⁴ = 112 und SnCl⁴ = 115 sind (das spec. Gewicht von TiCl⁴ = 1,76). Ein scharfer Unterschied zwischen Es und Ti wird darin bestehen, dass Es wie Si und Sn flüchtige metallorganische Verbindungen, z. B. EsAe⁴, wird liefern können, während Ti als aus einer unpaaren Reihe des Systems keine solchen Verbindungen giebt. Nach den Eigenschaften von Sn und Si zu urtheilen, wird EsAe⁴ bei 160° sieden und eine Dichte von ungefähr 0,96 besitzen. Die erwähnte Eigenschaft wird bei der Trennung von Es von Ti, Zr, Nb, falls dasselbe von letzteren begleitet werden sollte, zu benutzen sein."
+
+Footnotes (K68 pp. 95-96): "*) Kokscharoff hat unter dem Namen Ilmenorutil einen dem Rutil ähnlichen Körper beschrieben, welcher aber das spec. Gew. 4,8 (gewöhnlicher Rutil hat die Dichte = 4,2) besitzt; dasselbe entspricht der Dichte des Ekasiliciumoxyds." and, at "Es*)" on p. 96, "*) Lies EsO₂. K. S." (Seubert's correction).
+
+Translation (agent), key points only: Es is got from EsO² or K²EsF⁶ with sodium; a dark-grey metal, hard to melt; the oxide EsO² has density near 4.7 and volume about 22; close to TiO², a stronger acid than TiO²; K²EsF⁶ more soluble than the Si salt. EsCl⁴ boils near 100° (probably a little lower), because SiCl⁴ boils at 57° and SnCl⁴ at 115°; TiCl⁴ at 136°; density about 1.9 at 0°, volume 113; EsAe⁴ would boil at 160° with density about 0.96. The text goes on (K68 p. 97, IMG): Mendeleev reports a test on TiCl⁴ that found "keinen Gehalt von unter 135° siedenden Körpern"; he advises searching for Es first in the "zahlreichen und doch ungenügend untersuchten Mineralien von complicirter Zusammensetzung, welche Ti, Zr und Nb enthalten", and gives the Ti atomic weights of Rose (48,08 to 48,48, mean 48,26), Pierre (50,34 to 49,55, mean 50,0) and Demoly (57,3 to 55,9, mean 56,8).
+
+The first-print OCR of pp. 197-203 gives the same numbers (Eb 44, 3,5, 39, 3,0; Ea 68, 6,0, 11,5; Es 72, 5,5, 13, 4,7, 22, 100°, 1,9, 113, 160°, 0,96). I did not compare the first-print wording sentence by sentence.
+
+Check of this section: my typed text was compared by script (letters only, numbers and superscripts dropped) with the OCR of K68 pp. 92-97. Twelve sentences scored below 0.85 because of OCR dropouts (for example "nnlöslich", missing digits); I read these twelve against the OCR by eye and saw no difference in wording. The script is not stored as a file. Superscripts and the notes 70) to 72) follow the reprint images (IMG; images of pp. 92 and 97 viewed in this task, pp. 93-96 as listed in section 1a P-3).
+
+## 6 Chains
+
+**Chain A (how a number is found, as the print states it).**
+- Eb = 44: "Da dasselbe auf K = 39, Ca = 40 folgt und vor Ti = 48, V = 51 steht, so wird sein Atomgewicht ungefähr Eb = 44 sein" (p. 197; K68 p. 92). Rule not stated; (Ca+Ti)/2 = 44 exactly (agent's step).
+- Eb equivalent "gegen 15 = 44/3" and "zwischen den Aequivalenten von Mg = 12 und Ca = 20": 44/3 = 14.67 (REC); 12 < 14.67 < 20.
+- Eb volumes: "Da das Volum von CaCl² = 49 ist und von TiCl⁴ = 109, so wird das Volum von EbCl³ ungefähr 78": the mean of 49 and 109 is 79 (REC; the print says 78). Oxide: "Volum ungefähr 39, weil das Volum von K²O = 35, Cu²O² = 36, sowie Ti²O⁴ = 40, Cr²O⁶ = 72" (no rule; 3,5 = 136/39 = 3.487 REC). Metal: "ungefähr 3,0 ... weil das Volum gegen 15 sein muss; denn die Volume der Metalle in den paaren Reihen von der ersten Gruppe angefangen nehmen beständig ab; so sind die Volume von K = 50, von Ca = 25, von Ti und V ungefähr 9, von Cr, Mn, Fe ungefähr 7" (44/15 = 2.93 REC).
+- Ea, Es: weight by "Mittelstelle"; volumes "Zn = 9, As = 14, Se = 18" and "Si = 11, Sn = 16"; density = weight/volume; chlorides by volumes of SiCl⁴ 112 and SnCl⁴ 115, TiCl⁴ density 1,76; boiling point from SiCl⁴ 57°, SnCl⁴ 115°, TiCl⁴ 136°.
+
+**Chain B (gallium).** 27 Aug 1875 (Friday), Lecoq finds the line near 417 in a blende of Pierrefitte (CR 81 p. 493; sealed note, entered 30 Aug, opened 20 Sep 1875) → Mendeleev, CR 81 pp. 969-972 (22 Nov 1875): the properties of eka-aluminium "font présumer que ce nouveau métal n'est que l'ekaaluminium" (p. 971, IMG) → Lecoq, CR 81 pp. 1100-1105 (6 Dec 1875, OCR): "j'ignorais la description faite par M. Mendeleeff des propriétés supposées de son métal hypothétique: j'ajouterai même que cette ignorance m'a probablement été favorable" → Lecoq, CR 82 p. 1037 (1 May 1876): density 4,7 "ainsi la densité confirme les prévisions théoriques" (IMG) → CR 83 p. 612-613 (18 Sep 1876): a re-measure gives 5,935; Lecoq writes the "calculs établis par M. Mendeleef ... conduisaient au nombre 5,9" and "l'extrême importance qui s'attache à la confirmation des vues théoriques de M. Mendeleef concernant la densité du nouvel élément" (IMG). Lecoq writes that in May 1876 he measured a 6-centigram sample and got 4,7 (IMG p. 612); the 5,935 value comes from a 58-centigram sample (IMG p. 613).
+
+**Chain C (scandium).** 24 Mar 1879 Nilson reports a new element "scandium", proposes ScO² and a place between Sn and Th (CR 88 p. 647-648, OCR; "Upsala, le 11 mars 1870" printed under Thalén's note, OCR, probably for 1879: FLAG) → Cleve, 18 Aug 1879, says that the oxide is Sc²O³, Sc = 45, and prints a two-column table "Caractères supposés de l'ékabor / Caractères observés du scandium" with the first print cited as "Ann. der Chemie und Pharmacie, Supplement, B. VIII, p. 133" (IMG p. 421-422) → Faraday Lecture 1889 p. 651: "the discovery of scandium, which, in Nilson's hands, confirmed the existence of the eka-boron" (OCR).
+
+**Chain D (germanium).** Winkler's first notice with a suggestion that Ge be "Ekaantimon" (p. 182, OCR) → letters of 25, 26 (OS 14), 27 Feb 1886 (p. 182-183 IMG) → Winkler's atomic weight: first 72,75, later mean 72,32 (pp. 202-203, OCR) → paper pp. 177-228; the prediction is quoted at pp. 196-198 with "Ann. Chem. Suppl. 8, 200. (1872.)" → density 5,469 "also übereinstimmend mit Mendelejeff's Berechnung, derzufolge es ungefähr 5,5 betragen sollte" (p. 201, IMG) → Faraday Lecture p. 656: "germanium oxide, actually obtained by Winckler, proved, in fact, to have the relative density 4·703" (IMG).
+
+## 7 Inputs from others
+
+- From task `table` (read, not re-run): Seubert reprint item and leaf rule; Faraday Lecture item and leaf rule; the FLAGS: the Faraday Lecture says "in the very words I used" and items 3, 4, 7, 8 differ from the 1869 print; the 1869 German table has "Bo (?)" for uranium; the K68 Seubert footnote on Z. Chem. (K68 p. 10) is not Mendeleev's text.
+- For task `lives` (the Mendeleev-Meyer dispute): the first print p. 138 has a footnote (OCR, Hathi seq 540) and K68 p. 45 (IMG) the same text: "Ueber einige historische und polemische Bemerkungen zu dieser Frage vgl. Berichte der deutschen chemischen Gesellschaft 1871, 348." Berichte 4, 348 was not opened.
+- Names in the paper, each with the page and the sentence (the 1871 paper as far as read; Meyer, Newlands and de Chancourtois do not occur in the text of the paper in the K68 OCR; they occur only in Seubert's notes from p. 119. The first print was not searched on all pages):
+  - Laurent, Gerhardt, Regnault, Rose, Cannizzaro: K68 p. 43 (OCR; first print p. 136, OCR): the Avogadro and Ampère laws, "sowie durch die Bemühungen von Laurent, Gerhardt, Regnault, Rose und Cannizzaro eine solche unerschütterliche Festigkeit erlangt".
+  - Gladstone, Cooke, Pettenkofer, Kremers, Dumas, Lenssen, Odling: K68 p. 45 (IMG; first print p. 138, OCR): "später beobachteten mehrere Forscher, besonders Gladstone, Cooke, Pettenkofer, Kremers, Dumas, Lenssen, Odling u. A., dass die Atomgewichte der einzelnen Glieder dieser Gruppen in einem einfachen regelmässigen Verhältniss zu einander stehen." **Odling is named once in the part of the paper that I read (this sentence).** The print names no table of Odling's in the pages read.
+  - Strecker (1859): first print p. 139 (OCR).
+  - Claus, Marignac: first print p. 140 (OCR); the sentence was not copied.
+  - Bunsen, Rose, Pierre, Demoly, Kokscharoff, Winkler (for In 37,8): in K68 OCR (Kokscharoff, Rose, Pierre, Demoly on K68 pp. 95-97, IMG).
+- Others about Mendeleev's 1871 text, outside the paper: Lothar Meyer says Germanium is eka-silicon "von Anfang an", with his atomic-volume curve against Mendeleev's guess (Winkler p. 183, IMG). V. v. Richter claims the identity (letter of 25 Feb 1886, p. 182, OCR). Newlands (Winkler p. 196 footnote, OCR).
+
+## 8 Ledger rows
+
+Prefix L25-P. Class values are from the ch23 brief (act | date | tie | printed exchange | judgement in print | use of work | motive | quote | content of a paper | cross-over). Type: D document of the time, R later recollection, H historian's argument. "Edition opened" gives the item, leaf and label. Non-English quotes are letter by letter from the page (IMG) or from OCR (marked); every translation is marked "translation (agent)".
+
+### L-L25-P1
+- claim: The paper "Die periodische Gesetzmässigkeit der chemischen Elemente" runs from p. 133 to p. 229 of Annalen Suppl. VIII (not to p. 239).
+- class: content of a paper
+- source: Annalen der Chemie und Pharmacie, VIII. Supplementband, contents page; first print.
+- type: D
+- quote: "Die periodische Gesetzmäſsigkeit der chemischen Elemente; von D. Mendelejeff 133" and, on the next line, "Ueber dolomitische Quellen des Frankenjura; von E. v. Gorup-Besanez 230" (OCR, letters as OCR gives them).
+- translation (agent): "The periodic regularity of the chemical elements; by D. Mendelejeff, page 133" and "On dolomitic springs of the Franconian Jura; by E. v. Gorup-Besanez, page 230".
+- edition opened: HathiTrust `uiug.30112018225695`, seq 401, text view; OCR; first print.
+- note: the next paper begins at 230, so 229 is the last page of the paper (agent's step). Giunta's "133-239" is not supported by this page. Bull. Hist. Chem. 39(1) (2014) and bookseller lists give 133-229 (SEC, not opened as documents). K68 p. 41 head also says "S. 133-229" (IMG, reprint).
+
+### L-L25-P2
+- claim: The volume that holds the paper is dated 1872 on its title page; the reprint head says 1871; the Russian paper is of 1871.
+- class: date
+- source: Annalen der Chemie und Pharmacie, VIII. Supplementband, title page; first print. Seubert (ed.), Ostwalds Klassiker 68, 1895, p. 41 (head). Winkler, J. prakt. Chem. [2] 34 (1886) p. 196 (footnote).
+- type: D (title page, Winkler) and a later reprint (K68)
+- quote: "VIII. SUPPLEMENTBAND. LEIPZIG UND HEIDELBERG. C. F. WINTER'SCHE VERLAGSHANDLUNG, 1872." (OCR); "Annalen der Chemie und Pharmacie, VIII. Supplementband (1871), S. 133—229." (K68 p. 41, OCR of the head); "Ann. Chem. Suppl. 8, 200. (1872.)" (Winkler, OCR).
+- translation (agent): "Annals of Chemistry and Pharmacy, 8th supplement volume, Leipzig and Heidelberg, C. F. Winter publishing house, 1872."
+- edition opened: Hathi seq 399 (OCR); K68 `dasnatrlichesys00seubgoog` leaf 44 (head, OCR; leaf = page + 3); J. prakt. Chem. 34 (OCR).
+- note: the title page date is the date of the volume; a part (Heft) can be earlier. Date of the second part: not printed on the pages read. Russian paper: ЖРХО 3 (1871) pp. 25-56 per Lewis 2014 (SEC); not read.
+
+### L-L25-P3
+- claim: The German text is a translation from the Russian by Felix Wreden.
+- class: act
+- source: Annalen Suppl. VIII, p. 133 (head), first print.
+- type: D
+- quote: "(Aus dem Russischen von Felix Wreden.)" (OCR).
+- translation (agent): "(From the Russian by Felix Wreden.)"
+- edition opened: Hathi seq 535 (p. 133), OCR; first print.
+- note: who asked for the translation and whether Mendeleev read it: not found. The Russian text was not read, so I cannot say how closely the German follows it.
+
+### L-L25-P4
+- claim: Mendeleev says that in 1871 he told the Russian Chemical Society the properties of the three elements.
+- class: quote
+- source: Mendeléeff, The Periodic Law of the Chemical Elements (Faraday Lecture), J. Chem. Soc. 55 (1889) p. 648; translated text.
+- type: R (18 years later)
+- quote: "When, in 1871, I described to the Russian Chemical Society the properties, clearly defined by the periodic law, which such elements ought to possess, I never hoped that I should live to mention their discovery to the Chemical Society of Great Britain as a confirmation of the exactitude and the generality of the periodic law."
+- translation (agent): not needed (English print; the translator is not named on the page I saw).
+- edition opened: `sim_journal-of-the-chemical-society-transactions_1889_55` leaf 663 (p. 648), IMG; leaf = page + 15.
+- note: the last words are on p. 649 (OCR). The Russian paper of 1871 was not read; the German print is the one I read, 1872.
+
+### L-L25-P5
+- claim: The paper gives a naming rule for unknown elements: the Sanskrit numeral eka, dwi, tri, tschatur is added to the name of the next lower analogue.
+- class: content of a paper
+- source: D. Mendelejeff, Annalen Suppl. VIII, p. 197 (first print; OCR); Seubert 1895, p. 92 (IMG, reprint).
+- type: D
+- quote: "Um in die Wissenschaft keine neuen Benennungen für unbekannte Elemente einzuführen, werde ich dieselben nach dem nächsten niederen Analogon von den paaren oder unpaaren Elementen derselben Gruppe benennen, indem der Benennung desselben ein sanskritisches Zahlwort (eka, dwi, tri, tschatur u. s. w.) angehängt wird."
+- translation (agent): "So as not to put new names for unknown elements into science, I will name them after the nearest lower analogue among the paired or unpaired elements of the same group, by adding to its name a Sanskrit numeral (eka, dwi, tri, tschatur and so on)."
+- edition opened: K68 leaf 95 (p. 92), IMG, reprint.
+- note: the same page gives "Ekacäsium, Ec = 175, Dwicäsium Dc = 220".
+
+### L-L25-P6
+- claim: The print predicts Ekabor, Eb, with atomic weight about 44, oxide Eb²O³, oxide density about 3,5, chloride volume about 78 and density about 2,0.
+- class: content of a paper
+- source: Annalen Suppl. VIII, pp. 197-199 (first print, OCR); K68 pp. 92-94 (IMG, reprint).
+- type: D
+- quote: "Da dasselbe auf K = 39, Ca = 40 folgt und vor Ti = 48, V = 51 steht, so wird sein Atomgewicht ungefähr Eb = 44 sein; das Oxyd muss die Zusammensetzung Eb²O³ und nicht besonders scharf ausgeprägte Eigenschaften besitzen" (section 5.6 has the whole paragraph).
+- translation (agent): "Since it follows K = 39, Ca = 40 and stands before Ti = 48, V = 51, its atomic weight will be about Eb = 44; the oxide must have the composition Eb²O³ and properties that are not especially sharp."
+- edition opened: K68 leaves 95-97 (pp. 92-94), IMG; first print Hathi seq 599-601, OCR.
+- note: (Ca+Ti)/2 = 44 exactly (agent's step; the print states no arithmetic). The print adds that the elements of the same groups are "zu wenig untersucht" and gives a harder case than for other unknown elements ("complicirterer Fall").
+
+### L-L25-P7
+- claim: The print predicts Ekaaluminium, Ea, weight about 68, density about 6,0, volume 11,5; and Ekasilicium, Es, weight about 72, density about 5,5, volume 13, oxide EsO² density 4,7, EsCl⁴ boiling near 100° with density 1,9 and volume 113.
+- class: content of a paper
+- source: Annalen Suppl. VIII, pp. 200-203 (first print, OCR); K68 pp. 94-96 (IMG, reprint).
+- type: D
+- quote: "Das Atomgewicht des Ekaaluminiums wird ungefähr Ea = 68 sein, dasjenige des Ekasiliciums Es = 72. Die spec. Gewichte werden ungefähr Ea = 6,0, Es = 5,5 sein, oder die Volume annähernd Ea = 11,5, Es = 13"; "Das Ekasiliciumchlorid EsCl⁴ wird dagegen eine bei 100° siedende (wahrscheinlich etwas niedriger) flüchtige Flüssigkeit sein".
+- translation (agent): "The atomic weight of ekaaluminium will be about Ea = 68, that of ekasilicium Es = 72. The specific weights will be about Ea = 6.0, Es = 5.5, or the volumes about Ea = 11.5, Es = 13." "Ekasilicium chloride EsCl⁴ will be a volatile liquid boiling at 100° (probably a little lower)."
+- edition opened: K68 leaves 97-99 (pp. 94-96), IMG, reprint.
+- note: the neighbour rule is in words; the mean does not give 68 (70 and 70.15) and gives 71.5 and 73 for Es (section 5.3; script).
+
+### L-L25-P8
+- claim: The paper changes the atomic weight of indium, uranium and cerium (and sets Yt 88, Er 178, Th 231) and gives a reason from the group scheme.
+- class: content of a paper
+- source: Annalen Suppl. VIII, pp. 173-195 (first print; not read except pp. 194-195, OCR); K68 pp. 41-118 (OCR; the page of each argument not recorded).
+- type: D
+- quote: "Das Aequivalent desselben ist nach den Bestimmungen von Winkler = 37,8, folglich muss das Atomgewicht = 113 ... angenommen werden" (K68 OCR; shortened with "...").
+- translation (agent): "Its equivalent, by the determinations of Winkler, is 37.8; therefore the atomic weight must be taken as 113."
+- edition opened: K68 `dasnatrlichesys00seubgoog` OCR; Table I and II on IMG (K68 pp. 54, 56).
+- note: the first print pages with these arguments (173-193) were not read. Reason as printed for each weight is in section 5.4. In the 1875 note the same list has Th 232, Y 90, Er 171; the 1871 tables have Th 231, Yt 88, Er 178.
+
+### L-L25-P9
+- claim: The paper names earlier authors of regularities among atomic weights, among them Odling.
+- class: judgement in print (named, no answer found in the paper)
+- source: Annalen Suppl. VIII, p. 138 (first print, OCR); K68 p. 45 (IMG, reprint).
+- type: D
+- quote: "später beobachteten mehrere Forscher, besonders Gladstone, Cooke, Pettenkofer, Kremers, Dumas, Lenssen, Odling u. A., dass die Atomgewichte der einzelnen Glieder dieser Gruppen in einem einfachen regelmässigen Verhältniss zu einander stehen"
+- translation (agent): "later several researchers, above all Gladstone, Cooke, Pettenkofer, Kremers, Dumas, Lenssen, Odling and others, observed that the atomic weights of the single members of these groups stand in a simple regular relation to one another."
+- edition opened: K68 leaf 48 (p. 45), IMG, reprint.
+- note: this is the only sentence in the paper pages I read that names Odling. Meyer, Newlands and de Chancourtois: not named in the K68 OCR text of the paper; they appear in Seubert's notes (K68 pp. 119-120; not Mendeleev's text). The first print was read on 23 of its 97 pages (133, 135-140, 149, 151, 169-172, 194-203), so "not named" holds for the K68 text and for those 23 pages only.
+
+### L-L25-P10
+- claim: A footnote of the paper sends the reader to a "historical and polemical" exchange on the question in the Berichte of 1871.
+- class: printed exchange or dispute (pointer only; the exchange not read)
+- source: K68 p. 45, footnote.
+- type: D (reprint of the footnote)
+- quote: "*) Ueber einige historische und polemische Bemerkungen zu dieser Frage vgl. Berichte der deutschen chemischen Gesellschaft 1871, 348."
+- translation (agent): "On some historical and polemical remarks on this question see Berichte der deutschen chemischen Gesellschaft 1871, 348."
+- edition opened: K68 leaf 48 (p. 45), IMG, reprint.
+- note: Berichte 4 (1871) p. 348 not opened. The same note appears in Seubert's reprint only; the first-print footnote was not seen. For task `lives`.
+
+### L-L25-P11
+- claim: Lecoq de Boisbaudran found signs of a new element on Friday 27 Aug 1875 between 3 and 4 p.m. in a blende from Pierrefitte; the sealed note had been entered on 30 Aug (no. 2942) and was opened on 20 Sep 1875.
+- class: date
+- source: Comptes rendus 81 (1875) p. 493.
+- type: D
+- quote: "M. Wurtz prie l'Académie, au nom de M. Lecoq de Boisbaudran, de vouloir bien ouvrir un pli cacheté qu'il lui a adressé et qui a été inscrit, dans la séance du 30 août 1875, sous le numéro 2942." "Avant-hier, vendredi 27 août 1875, entre 3 et 4 heures du soir, j'ai trouvé des indices de l'existence probable d'un nouveau corps simple, dans les produits de l'examen chimique d'une blende provenant de la mine de Pierrefitte, vallée d'Argelès (Pyrénées)."
+- translation (agent): "M. Wurtz asks the Academy, in the name of M. Lecoq de Boisbaudran, to open a sealed packet he sent, entered in the session of 30 August 1875 under number 2942." "The day before yesterday, Friday 27 August 1875, between 3 and 4 in the evening, I found signs of the probable existence of a new simple body in the products of the chemical examination of a blende from the Pierrefitte mine, valley of Argelès (Pyrenees)."
+- edition opened: `comptes-rendus-hebdomadaires-academie-des-sciences_<date>_81_12`, leaf 9, IMG (leaf rule in section 4).
+- note: the session date 20 Sep 1875 comes from the archive.org item id; the session date on the first page of the issue was not viewed (FLAG in dates.py). "Avant-hier" counts from the day of writing (29 Aug, Sunday: agent's step). Weekday checks in `dates.py`.
+
+### L-L25-P12
+- claim: Mendeleev says, on 22 Nov 1875, that Lecoq's new metal may be his ekaaluminium and gives the properties and the source of 1871.
+- class: use of work (by Mendeleev, of his own earlier paper) and priority statement
+- source: Comptes rendus 81 (1875) pp. 969-972, "Remarques à propos de la découverte du gallium"; session of 22 Nov 1875 (issue id).
+- type: D
+- quote: "Son poids atomique sera El = 68; son oxyde aura la formule El²O³" ... "sa densité sera 5,9; par suite, son volume atomique sera 11,5" ... "Ces caractères de l'ekaaluminium étaient obtenus (Journ. de la Soc. chimique russe, 1871, t. III, p. 47) en considérant sa place dans le système périodique des éléments." ... "font présumer que ce nouveau métal n'est que l'ekaaluminium. Si les recherches ultérieures confirment l'identité des propriétés que je viens d'indiquer pour l'ekaaluminium avec celles du gallium, ce sera un exemple instructif de l'utilité de la loi périodique."
+- translation (agent): "Its atomic weight will be El = 68; its oxide will have the formula El²O³." "its density will be 5.9; so its atomic volume will be 11.5." "These characters of ekaaluminium were obtained (Journal of the Russian Chemical Society, 1871, vol. III, p. 47) by considering its place in the periodic system of the elements." "make one suppose that this new metal is only ekaaluminium. If further research confirms the identity of the properties that I have just given for ekaaluminium with those of gallium, it will be an instructive example of the usefulness of the periodic law."
+- edition opened: issue 81_21 leaves 62-63 (pp. 970-971), IMG; p. 972 OCR only.
+- note: the note says 5,9 for the density; the German print says 6,0 (FLAG). The note cites the Russian paper at p. 47 and the German print at "p. 171" (the Es page differs: FLAG). The statement "Le métal ... fusible à une température assez basse" gives no number. Date check in `dates.py`: 22 Nov 1875 is a Monday.
+
+### L-L25-P13
+- claim: Lecoq says he did not know Mendeleev's description before his own work.
+- class: quote (printed exchange: Lecoq's answer to Mendeleev's note of 22 Nov 1875)
+- source: Comptes rendus 81 (1875) pp. 1100-1105, session of 6 Dec 1875.
+- type: D
+- quote: "j'ignorais la description faite par M. Mendeleeff des propriétés supposées de son métal hypothétique: j'ajouterai même que cette ignorance m'a probablement été favorable" (OCR only).
+- translation (agent): "I did not know the description made by M. Mendeleeff of the supposed properties of his hypothetical metal; I will even add that this ignorance was probably favourable to me."
+- edition opened: issue 81_23, OCR; no image viewed.
+- note: label OCR. The exact page of the sentence within pp. 1100-1105: not recorded.
+
+### L-L25-P14
+- claim: On 1 May 1876 Lecoq gives the density of gallium as 4,7 (64 mg sample) and says that the density confirms the theoretical forecast, while the easy melting is unexpected.
+- class: content of a paper
+- source: Comptes rendus 82 (1876) p. 1037, session of 1 May 1876.
+- type: D
+- quote: "La densité du métal (déterminée approximativement sur un échantillon pesant 64 milligrammes) est 4,7 à 15 degrés et relativement à l'eau à 15 degrés. La moyenne des densités de l'aluminium et de l'indium est 4,8 à zéro. Ainsi la densité confirme les prévisions théoriques, tandis que l'extrême fusibilité est un fait complètement inattendu."
+- translation (agent): "The density of the metal (determined approximately on a sample weighing 64 milligrams) is 4.7 at 15 degrees, relative to water at 15 degrees. The mean of the densities of aluminium and indium is 4.8 at zero. So the density confirms the theoretical forecasts, while the extreme fusibility is a wholly unexpected fact."
+- edition opened: issue 82_18 leaf 31 (p. 1037), IMG.
+- note: the image was viewed for the numbers 64, 4,7, 15 and 4,8. The predicted 6,0 (German) or 5,9 (French) is not quoted in this note; the "forecast" here is the mean of Al and In (4,8). So the 4,7 does not test 5,9 or 6,0; it is a test against 4,8. Weekday of 1 May 1876: Monday (dates.py). The sealed note of 6 March 1876 was opened at this session (OCR).
+
+### L-L25-P15
+- claim: On 18 Sep 1876 Lecoq reports density 5,935 (mean of 5,90 and 5,97) and 5,956 for a second sample, and states the earlier 4,7 and the number 5,9 of Mendeleev.
+- class: content of a paper
+- source: Comptes rendus 83 (1876) pp. 611-613, session of 18 Sep 1876.
+- type: D
+- quote: "En mai 1876, j'essayai de mesurer la densité du gallium sur un échantillon de 6 centigrammes; j'obtins 4,7 à 15 degrés" ... "Cependant les calculs établis par M. Mendeleef pour un corps hypothétique, qui semble correspondre au gallium (du moins d'après plusieurs de ses propriétés), conduisaient au nombre 5,9." ... "1re expérience 5,90; 2e 5,97; Moyenne 5,935" ... "Il n'est pas besoin d'insister, je crois, sur l'extrême importance qui s'attache à la confirmation des vues théoriques de M. Mendeleef concernant la densité du nouvel élément."
+- translation (agent): "In May 1876 I tried to measure the density of gallium on a sample of 6 centigrams; I obtained 4.7 at 15 degrees." "However the calculations made by M. Mendeleef for a hypothetical body, which seems to correspond to gallium (at least by several of its properties), led to the number 5.9." "1st experiment 5.90; 2nd 5.97; mean 5.935." "It is not necessary to insist, I think, on the extreme importance that attaches to the confirmation of the theoretical views of M. Mendeleef concerning the density of the new element."
+- edition opened: issue 83_12 leaves 29-31 (pp. 611-613), IMG; leaf = page - 582.
+- note: in the May note the sample is "64 milligrammes" (L-L25-P14); here "6 centigrammes" (60 mg): the two are close but not the same number (FLAG, small). The OCR reads 5,0 and 6,956; the image has 5,9 and 5,956. Melting points 30,14 / 30,16 / 30,14 / 30,15 / 30,16 / 30,16 (IMG).
+
+### L-L25-P16
+- claim: Nilson, announcing scandium on 24 Mar 1879, does not name ekabor and puts the new element between tin and thorium with a weight of 160 to 180.
+- class: content of a paper
+- source: Comptes rendus 88 (1879) pp. 645-648, "Sur le scandium, élément nouveau", session of 24 Mar 1879.
+- type: D
+- quote: "Sa place sera ainsi entre l'étain et le thorium, et son poids atomique, compris entre 160 et 180" (OCR only).
+- translation (agent): "Its place will thus be between tin and thorium, and its atomic weight between 160 and 180."
+- edition opened: issue 88_12, OCR; images of pp. 646 and 648 downloaded, not viewed.
+- note: label OCR. A word search for "Mendel", "ékabor", "ekabor" in the OCR of pp. 645-648: no hit (the search was a letters-only regex; no hit means none in the OCR text, not none in the print). Thalén's spectrum note is dated "Upsala, le 11 mars 1870" in the OCR (probably 1879; FLAG, not viewed).
+
+### L-L25-P17
+- claim: Cleve (note of 18 Aug 1879) says the existence of the new metal was announced beforehand by Mendeleev as ekabor, with atomic weight 44, and sets 44 against 45 and oxide density 3,5 against 3,8.
+- class: use of work
+- source: Comptes rendus 89 (1879) pp. 419-422, "Sur le scandium. Note de M. P. Cleve", session of 18 Aug 1879.
+- type: D
+- quote: "Ce qui rend la découverte du scandium intéressante, c'est que son existence a été annoncée d'avance. Dans son Mémoire sur la loi de périodicité, M. Mendeleeff (¹) a prévu l'existence d'un métal à poids atomique 44. Il l'appelle ékabor. Les caractères de l'ékabor correspondent assez bien à ceux de scandium." Footnote (¹): "Ann. der Chemie und Pharmacie, Supplement, B. VIII, p. 133." Table: "Poids atomique, 44" / "Poids atomique, 45"; "La densité de l'oxyde est environ 3,5" / "La densité de l'oxyde est égale à 3,8."
+- translation (agent): "What makes the discovery of scandium interesting is that its existence was announced beforehand. In his memoir on the law of periodicity M. Mendeleeff foresaw the existence of a metal of atomic weight 44. He calls it ekabor. The characters of ekabor correspond fairly well to those of scandium." Footnote: "Annals of Chemistry and Pharmacy, Supplement, vol. VIII, p. 133." "Atomic weight 44" / "Atomic weight 45"; "The density of the oxide is about 3.5" / "The density of the oxide is equal to 3.8."
+- edition opened: issue 89_7 leaves 33-34 (pp. 421-422), IMG; p. 420 OCR (44,91 and 45,12; "On peut donc prendre 45").
+- note: first in what I read to name the identity. The "Mémoire" cited is the German print (p. 133 is the first page of the paper). Date 18 Aug 1879 is a Monday (dates.py). Nilson's own words after this note (Berichte 12, 1879; CR 91, 1880): not found.
+
+### L-L25-P18
+- claim: Winkler says that V. v. Richter stated first ("zuerst", p. 182, OCR), in a letter of 25 Feb 1886, that germanium is Mendeleev's ekasilicium; that Mendeleev, in a letter of 26 Feb 1886 NS (14 Feb OS), doubted it because of the volatility; and that Lothar Meyer, in a letter of 27 Feb 1886, called it ekasilicium from the beginning.
+- class: act (letters) and judgement
+- source: Winkler, "Mittheilungen über das Germanium", J. prakt. Chem. [2] 34 (1886) pp. 182-183.
+- type: D (Winkler's text in the same year); the letters themselves not read
+- quote: "nichts Anderes, als das vor fünfzehn Jahren von Mendelejeff prognosticirte 'Ekasilicium'" (p. 182, OCR); "Fast gleichzeitig äusserte sich Mendelejeff¹), der verdienstvolle Schöpfer des periodischen Systems, dahin, dass zwar mehrere der von mir angegebenen Eigenschaften des Germaniums an diejenigen des Ekasiliciums gemahnten, dass aber die beobachtete Flüchtigkeit des Elementes auf die Möglichkeit hindeute, es an anderer Stelle in das periodische System einreihen zu müssen." Footnotes: "¹) D. Mendelejeff, Brief, St. Petersburg, d. (14.) 26. Febr. 1886. ²) Lothar Meyer, Brief, Tübingen, d. 27. Februar 1886." (p. 183, IMG)
+- translation (agent): "nothing other than the 'ekasilicium' forecast by Mendelejeff fifteen years ago". "Almost at the same time Mendelejeff, the deserving creator of the periodic system, said that several of the properties of germanium that I gave did recall those of ekasilicium, but that the observed volatility of the element pointed to the possibility that it had to be put in another place in the periodic system." "Letter, St Petersburg, 14 (OS) / 26 Feb 1886." "Letter, Tübingen, 27 February 1886."
+- edition opened: `sim_journal-fuer-praktische-chemie-1834_1886_34` leaf 192 (p. 183), IMG; p. 182 OCR; leaf = page + 9.
+- note: "fünfzehn Jahren" counts from 1871 (15 years), as in dates.py. The Richter letter text (25 Feb 1886: Thursday) is cited in a footnote at p. 182 (OCR). The OS date 14 Feb 1886 equals 26 Feb NS (dates.py). The letters were not read.
+
+### L-L25-P19
+- claim: Winkler's measured numbers for germanium agree with the prediction: atomic weight 72,32 against 72; density 5,469 against 5,5; oxide 4,703 against 4,7; GeCl₄ boils at 86° against 100°, density 1,887 against 1,9, volume 113,3 against 113.
+- class: content of a paper
+- source: Winkler, J. prakt. Chem. [2] 34 (1886) pp. 201, 203-204, 212, 224.
+- type: D
+- quote: "Das spec. Gew. bestimmte Herr P. Mann bei 20,4° zu 5,469, also übereinstimmend mit Mendelejeff's Berechnung, derzufolge es ungefähr 5,5 betragen sollte." (p. 201, IMG) "Ihr Siedepunkt liegt bei 86°" (p. 224, IMG) and "von Mendelejeff das specifische Gewicht von EsCl₄ zu ungefähr 1,9, das Volumen zu 113, der Siedepunkt als wahrscheinlich etwas unter 100° liegend vorausberechnet worden war." (p. 224, IMG). "mit der von Mendelejeff für Ekasilicium berechneten so nahe überein, dass die Identität des Germaniums mit letzterem nicht zu bezweifeln ist." (p. 204, OCR)
+- translation (agent): "Mr P. Mann found the specific weight at 20.4° to be 5.469, so in agreement with Mendelejeff's calculation, by which it should be about 5.5." "Its boiling point lies at 86°." "Mendelejeff had calculated the specific weight of EsCl₄ as about 1.9, the volume as 113, the boiling point as probably a little under 100°." "agrees so closely with the value calculated by Mendelejeff for ekasilicium that the identity of germanium with it cannot be doubted."
+- edition opened: J. prakt. Chem. 34 leaves 210, 221, 233 (pp. 201, 212, 224), IMG; pp. 203-204 OCR.
+- note: the boiling point is 14 degrees below the 100 predicted; the print says "etwas unter 100°" and still counts it as agreement. Computed differences in section 5.5.
+
+### L-L25-P20
+- claim: Winkler's footnote says Newlands stated at the Chemical Society on 20 May 1886 that he had pointed out in 1864 a missing element of weight 73 in the C-Si-Ti-Sn group.
+- class: judgement in print (priority claim by a third person)
+- source: Winkler, J. prakt. Chem. [2] 34 (1886) p. 196, footnote.
+- type: D (Winkler reports Newlands)
+- quote: not copied word for word (OCR of a footnote with an English passage; the phrase "Chemical News of 30 July 1864" and the number 73 are in the OCR; "Chem. Ztg. 1886, 677" cited).
+- translation (agent): not applicable (no quote).
+- edition opened: J. prakt. Chem. 34, OCR only.
+- note: Chemical News 1864 and the Chemical Society meeting were not opened. 20 May 1886 is a Thursday (dates.py). For task `lives`.
+
+### L-L25-P21
+- claim: Mendeleev names the three successes in 1889 and the one oxide density.
+- class: quote
+- source: Faraday Lecture, J. Chem. Soc. 55 (1889) pp. 648, 651, 656.
+- type: R
+- quote: "We now know three cases of elements whose existence and properties were foreseen by the instrumentality of the periodic law. I need but mention the brilliant discovery of gallium, which proved to correspond to eka-aluminium of the periodic law, by Lecoq de Boisbaudran; of scandium, corresponding to eka-boron, by Nilson; and of germanium, which proved to correspond in all respects to eka-silicon, by Winckler." And (p. 656): "The above relations were precisely those which made it possible for me to be certain that the relative density of eka-silicon oxide would be about 4·7; germanium oxide, actually obtained by Winckler, proved, in fact, to have the relative density 4·703."
+- translation (agent): not needed (English print).
+- edition opened: JCS 55 leaves 663 (p. 648) and 671 (p. 656), IMG.
+- note: the lecture credits Nilson for scandium and names Cleve elsewhere (OCR p. 649); the 1879 notes show that Cleve, not Nilson, names the identity (FLAG). The lecture gives no density for gallium and no atomic weight for any of the three. The lecture ends on p. 656.
+
+### L-L25-P22
+- claim: The first-print year of the sentence on "Grundzüge der Chemie" is 1868 in the first-print OCR and 1858 in the reprint image.
+- class: date
+- source: Annalen Suppl. VIII, p. 138 (first print, OCR); K68 p. 45 (IMG).
+- type: D
+- quote: "Seit 1858, wo die erste Lieferung meines Werkes »Grundzüge der Chemie« erschienen ist, bin ich bemüht gewesen, diese Aufgabe zu lösen." (K68 p. 45, IMG); first-print OCR "1868".
+- translation (agent): "Since 1858, when the first part of my work 'Grundzüge der Chemie' appeared, I have tried to solve this task."
+- edition opened: K68 leaf 48, IMG; Hathi seq 540, OCR.
+- note: the true first-print year is not settled; the first-print image was not seen. I did not check the date of the first part of the book (not searched).
+
+### L-L25-P23
+- claim: The 1875 note cites "Liebig suppl., Bd VIII, p. 171" for ekasilicium; the first-print text on ekasilicium is on pp. 200-203.
+- class: date (page citation)
+- source: Comptes rendus 81 (1875) p. 971-972 (OCR for p. 972).
+- type: D
+- quote: "dont les propriétés présumées sont décrites dans le Journal de Liebig (suppl., Bd VIII, p. 171)"
+- translation (agent): "whose presumed properties are described in Liebig's Journal (suppl., vol. VIII, p. 171)".
+- edition opened: issue 81_21 p. 972, OCR; p. 971 IMG.
+- note: p. 171 of the first print (Hathi seq 573, OCR) holds the start of the section on weight determinations, not the Es text (agent's reading of OCR). Winkler cites p. 200/201; Cleve cites p. 133. FLAG.
+
+## 9 Two proposed episodes
+
+Both episodes use only claims that the ledger supports. A claim that rests on OCR only carries the label.
+
+### 9a The paper of 1871 (German print 1872)
+
+Beats, in order, each with its ledger row:
+1. The paper is a translation. The German text is "Aus dem Russischen von Felix Wreden", in Annalen Suppl. VIII, pp. 133-229 (L-L25-P1, P3). The Russian paper is ЖРХО 3 (1871), pp. 25-56 (SEC; not read). Mendeleev himself dates the talk to the Russian Chemical Society to 1871 (L-L25-P4); the volume that holds the German text is dated 1872 (L-L25-P2). The chapter must give both years and say which text it quotes.
+2. Two tables (Table I rotated, 17 rows by 7 blocks; Table II, 12 rows by 8 groups) with four numbered gaps: 44, 68, 72 and 100 (section 5). Ten weights carry a printed "?" in Table I.
+3. The naming rule: "eka, dwi, tri, tschatur" added to the name of the lower analogue (L-L25-P5). The three names are Ekabor Eb 44, Ekaaluminium Ea 68, Ekasilicium Es 72.
+4. The print gives the numbers and a rule in words ("in der Mitte", "Mittelstelle"), not arithmetic. The exact mean gives 44 for Eb; it gives 70 (row) and 70.15 (column) for Ea, which the print rounds down to 68; for Es it gives 71.5 and 73 against 72 (section 5.3). This is a count on the printed numbers (agent's step), not a statement of the print. The chapter can say: the one rule the print states is a mean of neighbours; applied to its own table it matches one of the three numbers exactly.
+5. The paragraph on Eb is long and speaks of a harder case: the neighbours of Eb (Yt, Di, Er) are "zu wenig untersucht" (L-L25-P6). The paragraphs on Ea and Es are shorter and sharper ("Bedeutend schärfere Kennzeichen", L-L25-P7); the German print gives Ea only a short passage, while the French note of 1875 gives a longer property list for it (L-L25-P12).
+6. The print also changes weights (In 75 to 113, U 120 to 240, Ce 92 to 138; Yt, Er, Th) with a reason from the group scheme (L-L25-P8). The 1875 note and the 1889 lecture print Th 232, Y 90, Er 171; the 1871 tables print Th 231, Yt 88, Er 178.
+7. Names: the paper names Gladstone, Cooke, Pettenkofer, Kremers, Dumas, Lenssen and Odling as earlier observers of regular atomic weights (L-L25-P9); a footnote sends the reader to a dispute in the Berichte of 1871 (L-L25-P10). The paper pages that I read do not name Meyer, Newlands or de Chancourtois.
+
+Do not write: "the year was 1869 or 1871 for these numbers" (the numbers are in the 1871/72 paper only); "the print says Ea is the mean of its neighbours" (it says "in der Mitte"); "the print gives density 5,9 for Ea" (it gives 6,0 in German, 5,9 in French 1875).
+
+### 9b The three tests
+
+Beats, in order:
+1. Gallium. Lecoq's sealed note, entered 30 Aug 1875, records the find of Friday 27 Aug 1875 (L-L25-P11). Mendeleev's note of 22 Nov 1875 says the new metal is probably ekaaluminium (L-L25-P12); Lecoq answers on 6 Dec 1875 that he did not know the description (L-L25-P13, OCR). The first density, 4,7 on 1 May 1876 (64 mg), lies about 22 per cent below 6,0 (47/60) and about 20 per cent below 5,9 (47/59) (L-L25-P14); the second, 5,935 on 18 Sep 1876 (58 cg), lies 1.1 per cent below 6,0 and 0.6 per cent above 5,9 (L-L25-P15; section 5.5). Intervals: 248 days from the find to 1 May 1876; 140 days from 1 May to 18 Sep 1876 (dates.py).
+2. Scandium. Nilson's note of 24 Mar 1879 gives a different place for the element (between Sn and Th, weight 160 to 180; L-L25-P16, OCR). Cleve's note of 18 Aug 1879, 147 days later, gives Sc = 45 and the oxide density 3,8, and puts the two columns side by side: ekabor 44 and 3,5 against scandium 45 and 3,8 (L-L25-P17). The ratio of the weights is 45/44 = 1.0227; of the oxide densities 38/35 = 1.0857.
+3. Germanium. Winkler's paper of 1886 gives 72,32, 5,469, 4,703, 86°, 1,887 and 113,3 against 72, 5,5, 4,7, 100°, 1,9 and 113 (L-L25-P19). Three letters of 25, 26 (OS 14) and 27 Feb 1886 bear on the identity: Richter claims it, Mendeleev doubts it on the volatility, Meyer calls it ekasilicium from the beginning (L-L25-P18). Winkler counts "vor fünfzehn Jahren" back to the prediction; 1886 minus 1871 is 15.
+4. 1889: Mendeleev lists the three successes (L-L25-P21); the only number he gives for them in the passages I read is the oxide density of germanium, 4,703 against 4,7.
+
+Do not write: "gallium's density was confirmed at once" (the first value was 4,7, 20 to 22 per cent low, and Lecoq's own text at that point compares it with 4,8, the mean of Al and In); "Nilson recognised scandium as ekabor" (Cleve names the identity in the text I read; Nilson's later words not found); "Mendeleev predicted the boiling point of germanium chloride" without the 14-degree difference (100 against 86).
+
+## 10 Not found / not legible
+
+- The Russian paper ЖРХО 3 (1871) pp. 25-56: not found, not read. Searches: archive.org advancedsearch and full-text search for the journal (no item opened); Exa search not repeated for it.
+- Page images of the first print (Annalen Suppl. VIII, 1872): not seen. HathiTrust `uiug.30112018225695` answers curl with a Cloudflare 403 and a later image URL with "Page Blocked"; I did not retry. archive.org: no scan of Suppl. VIII found. Searches: advancedsearch with the title "annalen der chemie und pharmacie"; a metadata crawl of items named `annalenderchemi*`; full-text search.
+- First-print pages not read: 134, 141-148, 150, 152-168, 173-193, 204-229 (74 of 97 pages). Pages read as OCR: 133, 135-140, 149, 151, 169-172, 194-203.
+- First-print year of the sentence on "Grundzüge der Chemie": 1868 (OCR) against 1858 (K68 image); not settled.
+- Lecoq's atomic weight of gallium in CR 81-83: not found. Search: regular expressions on "poids atomique", "Ga =" and "69," in the OCR of the issues I downloaded (CR 81 nos. 12, 21, 23; CR 82 no. 18; CR 83 no. 12).
+- Nilson, Berichte 12 (1879), and Nilson, CR 91 (1880): not found / not opened. Searches: archive.org advancedsearch for the Berichte item gave no usable id; 1880 CR issues not downloaded.
+- Winkler, Berichte 19 (1886), first notice (cited near p. 210 of the Berichte): not found; the archive.org Berichte item was not found.
+- Mendeleev's letter of 26 Feb 1886 (NS), Richter's letter of 25 Feb 1886, Meyer's letter of 27 Feb 1886: known only from Winkler's footnotes.
+- CR 81 p. 972 and pp. 1100-1105: OCR only; no image seen. CR 88 pp. 645-648: OCR only (images of pp. 646 and 648 downloaded, not viewed). CR 89 p. 420: OCR only.
+- Faraday Lecture pp. 637-647 and 652-655: not read in full (OCR searched for the three element names and the discoverers' names only). Pp. 649-651 read as OCR.
+- Winkler, J. prakt. Chem. 34: the paper begins at p. 177 (running heads); p. 177 and pp. 178-182, 184-200, 202-211, 213-223, 225-228 not viewed as images.
+- Chemical News of 30 July 1864 (Newlands): not opened.
+- Giunta's PDF (`web.lemoyne.edu/~giunta/Mendeleev1871.pdf`): the heading "133-239" was taken from the brief; the PDF was not used for any number; its licence and status unknown.
+- Thalén's date "11 mars 1870" in CR 88 p. 646 (OCR): not checked on the image.
+
+## 11 Sites and tools
+
+- archive.org: page images `https://archive.org/download/ID/page/leafN_w1800.jpg`, `_djvu.txt` OCR, `_page_numbers.json` for leaf rules; `curl` with User-Agent "book-research-client/1.0"; items `dasnatrlichesys00seubgoog` (Google scan), `sim_journal-fuer-praktische-chemie-1834_1886_34`, `sim_journal-of-the-chemical-society-transactions_1889_55`, and the Comptes rendus issues `comptes-rendus-hebdomadaires-academie-des-sciences_<date>_<vol>_<issue>` for vol. 81 (issues 12, 21, 23), 82 (issue 18), 83 (issue 12), 88 (issue 12), 89 (issue 7). Images stayed in the scratch folder `~\AppData\Local\Temp\claude\s\ch25\predict\`; none in ROOT.
+- HathiTrust `babel.hathitrust.org` via the Exa text fetch of `cgi/ssd?id=uiug.30112018225695;seq=N` (OCR text only). Direct access: Cloudflare 403; one browser view of p. 149 at low zoom; image URL "Page Blocked"; stopped. Hathi scans are for reading and IMG checks only, not for a book image.
+- Exa web search and fetch: for Bull. Hist. Chem. 39(1) (2014) and booksellers' page lists (SEC).
+- Scripts in ROOT: `code/ch25/step6-checks/predict/dates.py` (PASS), `code/ch25/step6-checks/predict/predict1871.py` (PASS; 11 FLAGS printed). Run as `python -X utf8 -I`.
+- Scratch helpers: `getleaf.py`, `fts.py`, `dl76.py`, `dl83.py`; OCR dumps `seubert_djvu.txt`, `jpc34.txt`, `jcs55.txt`, `cr75/`, `cr76/`, `cr79/`, `cr83/`.
+- Licence: all prints are before 1900 (public domain in the country of print); the Google scan `dasnatrlichesys00seubgoog` is flagged (Google scan, usable but flagged); the Hathi scan: reading only. No book image from Gallica, Hathi or Zenodo was saved. Any image for the book: not decided here; no source image was chosen in this task.
+
+
+## REPORT 29.3 De Chancourtois, Newlands, Odling and Meyer (file `ch25-forerunners.md`)
+
+STATUS: COMPLETE
+
+# Chapter 25, task forerunners: de Chancourtois 1862, Newlands 1863-66, Odling 1864, L. Meyer 1864 and 1870, who names whom
+
+Agent S6b. Scratch: `~\AppData\Local\Temp\claude\s\ch25\forerunners\`. Scripts: `code/ch25/step6-checks/forerunners/forerunners.py` and `dates.py` (both end with PASS). No git. No image saved in ROOT.
+
+Labels: IMG = compared with the page image. OCR = read from the scan text only. REC = reprint or secondary text. NO = looked for, not found. SEC = secondary source. Ledger classes: tie, printed exchange, judgement in print, use of work. A citation is never a tie.
+
+## 1. Summary and flags
+
+**Result in one line each.**
+
+- **de Chancourtois 1862.** Three Comptes rendus prints (7 April, 21 April, 5 May 1862) were found and opened. The first print (7 April, pp. 757-761) has no figure and no table of weights. The first print already uses "1/16 de la spire" (p. 758, IMG). The words "divisez sa base en 16 parties égales" appear only in the third print (5 May, p. 967, IMG), and the author says the diagram is lithographed apart. The weights are the old equivalents, halved for 11 named elements. I found no prediction of a missing element in pp. 757-761.
+- **Newlands.** First prints of 1865 (CN 12 p. 83) and 1866 (CN 13 pp. 113 and 130) were opened and read on the image. The first prints of 1863 (CN 7 p. 70) and 1864 (CN 10 pp. 59-60 and 94) were NOT found as scans. They were read only in Newlands's own reprint of 1884 (OCR). The "missing element of weight 73" is in that reprint and in the reprint's preface. I did not see it in a first print.
+- **Odling 1864.** Quarterly Journal of Science 1, pp. 642-648, opened. The table of p. 643, the two difference tables of p. 644 and the table of p. 645 were read on the image. Odling marks empty places with a ditto mark. His text says that finding intermediate elements for some or all of the pairs "is not by any means improbable" (p. 644, IMG). Under the second table of p. 644 he writes "At present there seems no reason to anticipate the existence of an intermediate term between any one of these pairs of elements." (IMG). He prints no weight for an element not yet found. His text names no person; a footnote on niobium (p. 646, OCR) names H. Rose, Deville and Troost as authors of weights.
+- **Meyer 1864.** First edition of *Die modernen Theorien der Chemie*, p. 137 table read on the image (six families, 4-, 3-, 2-, 1-, 1-, 2-werthig). All 22 printed differences recompute. I found no sentence that states a gap or predicts an element in pp. 136-139 (OCR). The table leaves "—" places and a half-difference 44,55 printed twice at the empty place between Si and Sn.
+- **Meyer 1870.** The FIRST PRINT was found and read: Annalen, Supplementband VII, pp. 354-364 (HathiTrust `uiug.30112018225695`, volume "v.7-8 (1870-1872)", text view, one page per call, OCR only). I also read the reprint (Ostwalds Klassiker 68, Seubert 1895, pp. 9-17) with the table (p. 11) and the indium paragraph (p. 16) on the image. The two OCR texts agree on the table, on the names and on every number I compared. The text has no atomic-volume table. It has plate III (a curve), which is at Hathi seq 398; its image was not viewable (page-image access blocked), only OCR words of the plate ("Taf. III", "Streng flüssig", "Leicht flüssig", Rh Pd Ag Cd, W). I recomputed four volumes from the text (In 5,1; In 10,2; In 15,3; U 9,8). They agree. The task expected a paragraph that names Mendeleev, Newlands and de Chancourtois. That paragraph is NOT in Meyer's text, in the first print (OCR) or in the reprint (OCR). The text names Mendeleev (with the citation "Zeitschr. f. Chem. 1869, Nr. 13, S. 405"), Prout, Pettenkofer, Dumas, Gmelin, Avogadro, Dulong and Petit, Reich and Richter, Winkler, Peligot, Regnault and Wöhler. The paragraph that names Newlands and de Chancourtois is in Seubert's notes (1895, K68 pp. 119-122).
+- **Who names whom.** Table in section 5.4. The first naming of de Chancourtois and Newlands by Mendeleev that I found is the Faraday Lecture, 1889, p. 638 (IMG). It names "Strecker, De Chancourtois and Newlands". Not found before 1889 in the Mendeleev prints I opened.
+
+**FLAGS (printed against computed; 11 flags, all printed by `forerunners.py`).**
+
+1. FLAG Odling p. 644 (IMG): the first difference table prints "Au - Ag: 296·5 - 108 = 88·5". The weight of gold in the p. 643 table is 196·5. 296 - 108 would be 188·5.
+2. FLAG Odling p. 644 (IMG): the second table prints "W - V: 184 - 137 = 48". The difference is 47.
+3. FLAG Odling: Se is 79·5 in the p. 643 table and 80 in the difference tables of pp. 644 and 645 (IMG). With 79·5, Mo - Se is 16,5, not 16.
+4. FLAG Odling: Sn is 118 in the p. 643 table and 118·5 in the p. 644 difference table (both IMG). Pb - Sn = 88·5 and Sn - Si = 90·5 use 118·5.
+5. FLAG Odling p. 643 (IMG, full-size crop): column 4 prints "Pt 106·5" beside Ro 104 and Ru 104. Odling's p. 644 table prints "Os - Pd = 199 - 106·5". Copied as printed.
+6. FLAG Newlands 1863 (reprint 1884, OCR): Sr 43,8 is called the mean of Ca 20 and Ba 68,5. The mean is 44,25.
+7. FLAG Newlands 1863 (reprint 1884, OCR): Zn 32,6 is called the mean of Mg 12 and Cd 56. The mean is 34,0.
+8-11. FLAG Meyer 1870, K68 p. 11 (IMG): the print gives "88 bis 92" for the differences VI to VIII and VII to IX. Four recomputed pairs lie outside it: W - Mo 87,9; Ir - Rh 92,6; Os - Ru 95,1; Bi - Sb 85,4. Six pairs lie inside.
+
+NOTES (no computed error): (a) Newlands 1865 text says "between nitrogen and phosphorus there are 7 elements". The table numbers are N 6 and P 13. Seven is the number difference; six elements stand strictly between. The same wording holds for 14, 14, 14. (b) The Comptes rendus p. 757 running foot says "T. LIV, N° 15" and the archive metadata for the issue of the 7 April sitting says "Iss 13". Not resolved. (c) Seubert (1895, K68 p. 119, OCR) writes that de Chancourtois lectured "in den Jahren 1862 und 1863". I found 1862 only. (d) The first print of Meyer 1870 reads "nimmt das Atomvolumen regelmäfsig ab und zu"; the reprint (OCR) reads "nimmt das Atomvolumen ab und zu". The reprint also adds editor's notes and "(s. oben S. 4)". The numbers agree.
+
+**Doubts.** (a) Newlands 1863 and 1864 first prints not seen. (b) CR leaf rules were tested on images for the pages named, not by the viewer index. (c) The family test for the octave count is my own classification (section 5.2): it puts Zn and Cd with the Mg group and Zr and Sn with carbon. A different list gives a different count. (d) Faraday Lecture date "4 June 1889" comes from earlier tasks; the lecture head was not re-read here. (e) Odling pp. 642, 645-648 beyond the tables: OCR only. (f) Meyer 1870: the negative on Newlands and de Chancourtois rests on OCR of two scans (Hathi first print and Google reprint). OCR can mangle italic names, but both scans agree and the names Prout, Pettenkofer, Dumas, Mendelejeff came through in both. (g) The Faraday footnote "Erz. Bd. vii" for Meyer (p. 652) is OCR; the print may read "Erg.".
+
+## 1a. Inventory extension (labels F-n)
+
+| F | Print | Item (archive.org id) and leaf rule | Opened as |
+|---|---|---|---|
+| F-1 | de Chancourtois, CR 54, 7 Apr 1862, pp. 757-761 | `comptes-rendus-hebdomadaires-academie-des-sciences_1862-04-07_54_13`; leaf = page - 748 | IMG pp. 757, 758, 761; OCR pp. 759-760 |
+| F-2 | same, CR 54, 21 Apr 1862, pp. 840-843 | `..._1862-04-21_54_15`; leaf = page - 804 | OCR (leaf 36 = p. 840 tested) |
+| F-3 | same, CR 54, 5 May 1862, pp. 967-971 | `..._1862-05-05_54_17`; leaf = page - 940 | IMG p. 967; OCR pp. 968-971 |
+| F-4 | Deville in CR 54, issue of 14 Apr 1862 | `..._1862-04-14_54_14` | OCR; page number not checked |
+| F-5 | Odling, QJ Science 1, Oct 1864, pp. 642-648 | `sim_journal-of-science_1864-10_1_4`; leaf = page - 587 | IMG pp. 643, 645; OCR rest |
+| F-6 | Newlands, CN 12 p. 83, 18 Aug 1865 | `chemicalnewsand00sgoog`; leaf = page + 321 (the json said otherwise) | IMG |
+| F-7 | Newlands, CN 13 p. 113, 9 Mar 1866 (meeting of 1 Mar) | `chemicalnewsand48unkngoog`; leaf = page + 11 | IMG (table cropped) |
+| F-8 | Newlands, CN 13 p. 130, 16 Mar 1866 | same item, leaf 141 | IMG |
+| F-9 | Newlands, CN 12 p. 94, 25 Aug 1865 | `chemicalnewsjour1112londuoft` and the 1884 reprint | OCR |
+| F-10 | Newlands, *On the Discovery of the Periodic Law*, London 1884 (reprint by the author, with 1863, 1864 papers) | `ondiscoveryperi00newlgoog` | OCR (REC) |
+| F-11 | Meyer, *Die modernen Theorien der Chemie*, 1st ed., Breslau 1864, pp. 136-139 | `b22371333` (Public Domain Mark 1.0); leaf = page + 8 | IMG p. 137 (leaf 145); OCR pp. 136, 138, 139 |
+| F-12 | Meyer 1870, reprint in Ostwalds Klassiker 68 (Seubert 1895), pp. 9-17 | `dasnatrlichesys00seubgoog` (Google scan, not in copyright); leaf = page + 3 | IMG pp. 10 (footnote, earlier task), 11, 16; OCR rest |
+| F-12a | Meyer 1870, FIRST PRINT: Annalen der Chemie und Pharmacie, Supplementband VII, pp. 354-364 and Tafel III | HathiTrust `uiug.30112018225695` ("Public Domain, Google-digitized", v.7-8, 1870-1872); `babel.hathitrust.org/cgi/ssd?id=...;seq=N`; seq = page + 12 (seq 366 = p. 354, seq 376 = p. 364; plate III = seq 398) | OCR text of all 11 pages (via a text-fetch tool, one page per call); plate image not viewed |
+| F-13 | Mendeleev abstract, Z. f. Chemie 1869, in K68 p. 18 | same item, leaf 21 | IMG (table, p. 18) |
+| F-14 | Seubert notes, K68 pp. 119-125 | same item | OCR |
+| F-15 | Mendeleev, Faraday Lecture, J. Chem. Soc. 55 (1889), pp. 634-656 | `sim_journal-of-the-chemical-society-transactions_1889_55`; leaf = page + 15 | IMG p. 638; OCR p. 652 and word search of the whole lecture |
+
+
+
+## 2. Head of each print
+
+**F-1, 7 April 1862 (IMG p. 757).** Running foot: "C. R., 1862, 1er Semestre. (T. LIV, N° 15.)". Heading of the sitting: "SÉANCE DU LUNDI 7 AVRIL 1862", "PRÉSIDENCE DE M. DUHAMEL". Under "MÉMOIRES PRÉSENTÉS": "CHIMIE GÉNÉRALE. — *Mémoire sur un classement naturel des corps simples ou radicaux appelé* vis tellurique; *par* M. BEGUYER DE CHANCOURTOIS. (Extrait par l'auteur.)" "(Commissaires, MM. de Senarmont, Delafosse, Daubrée.)" Opening: "« Des études géologiques poursuivies dans la voie que M. Élie de Beaumont a définitivement ouverte par sa Note sur les émanations volcaniques et métallifères, m'ont conduit, pour l'achèvement d'un Mémoire de lithologie en cours de rédaction, à un classement naturel des corps simples ou radicaux par un système graphiquement *hélicoïdal* reposant sur l'emploi de nombres que j'appelle *nombres caractéristiques* ou *caractères numériques*." Translation (agent): "Geological studies, followed in the way that M. Élie de Beaumont opened for good with his Note on volcanic and metal-bearing emanations, led me, while finishing a memoir on lithology, to a natural classification of the simple bodies or radicals by a graphically helical system that rests on numbers that I call characteristic numbers or numerical characters."
+
+**F-2, 21 April 1862 (OCR, pp. 840-843).** Title: "Sur un classement des corps simples ou radicaux appelé vis tellurique : addition au Mémoire présenté à la séance du 7 avril". It thanks Deville and says the classification began "en octobre dernier" in geology (Aix, Monnetier, Dana's *System of Mineralogy*).
+
+**F-3, 5 May 1862 (IMG p. 967).** Under "MÉMOIRES LUS", "Addition au Mémoire présenté à la séance du 7 avril". It says the first sketch of the "vis tellurique développée" is being lithographed ("que je fais lithographier").
+
+**F-5, Odling (IMG p. 643, header).** "1864.] ODLING on the Proportional Numbers of the Elements. 643". The article: "ON THE PROPORTIONAL NUMBERS OF THE ELEMENTS. By William Odling, M.B., F.R.S.", pp. 642-648, issue "[Oct., 1864.]". Printing: the journal issue, first print.
+
+**F-6, Newlands 1865 (IMG).** CN 12 p. 83, issue Friday 18 August 1865. Heading "On the Law of Octaves." "To the Editor of the Chemical News." Signed "JOHN A. R. NEWLANDS, F.C.S." "Laboratory, 19, Great St. Helen's, E.C., August 8, 1865." First print.
+
+**F-7, Newlands 1866 (IMG).** CN 13 p. 113, issue Friday 9 March 1866. "PROCEEDINGS OF SOCIETIES. CHEMICAL SOCIETY. Thursday, March 1. Professor A. W. Williamson, Ph.D., F.R.S., Vice-President, in the Chair." First print of the report.
+
+**F-8, Newlands 1866 reply (IMG).** CN 13 p. 130, issue Friday 16 March 1866. "On the 'Law of Octaves.'" Signed JOHN A. R. NEWLANDS, F.C.S. "Laboratory, 19, Great St. Helens, E.C., March 14".
+
+**F-10, Newlands 1884 (OCR).** Reprint by the author. Source heads in it: "From the 'Chemical News' vol. vii. p. 70, Feb. 7, 1863" (title "On relations among the equivalents"); "vol. x. p. 59, July 30, 1864" (title "Relations between equivalents"); "vol. x. p. 94" (appendix of 20 Aug 1864).
+
+**F-11, Meyer 1864.** Archive item date 1864, publisher "Breslau : Maruschke & Berendt". The edition is the first: Remele's note in K68 cites "Mod. Theorien, 1. Aufl., p. 137 und 138". The title page of the item was read in chapter 21 (`ch21/img`). On the image of leaf 145 the printed number is 137 (IMG). The table is printed sideways (rotated 90 degrees).
+
+**F-12a, Meyer 1870, first print (Hathi OCR, p. 354).** Page head "354 Meyer, die Natur der chemischen Elemente". Before it, the last lines of another paper end "Giefsen, d. 29. Jan. 1870." Then: "Die Natur der chemischen Elemente als Function ihrer Atomgewichte; von Lothar Meyer. (Hierzu Tafel III.)" The first line of the text: "Daſs die bis jetzt unzerlegten chemischen Elemente absolut unzerlegbare Stoffe seien, ist gegenwärtig mindestens sehr unwahrscheinlich." The signature at the end (p. 364): "Carlsruhe, im December 1869." The plate head (seq 398, OCR): "... der Chemie u. Pharm. Suppl. Bd. VII. Taf. III." The Hathi volume title page for v.8 reads "VIII. SUPPLEMENTBAND ... 1872". The first print has no editor's notes and no table-footnote marks.
+
+**F-12, Meyer 1870 (K68).** Head (OCR): "Die Natur der chemischen Elemente als Function ihrer Atomgewichte von Lothar Meyer. Annalen der Chemie und Pharmacie, VII. Supplementband (1870), S. 354-364. Mit einer Tafel (III)." End (OCR, p. 17): "Carlsruhe, im December 1869." The printing opened is a reprint (Seubert, Ostwalds Klassiker Nr. 68, 1895), not the first print. Page numbers inside the reprint are those of the reprint; Seubert marks the original pages in the text as "S. 356 (11)" (original p. 356 = reprint p. 11).
+
+**F-13, Mendeleev abstract in K68 (IMG, p. 18).** "Ueber die Beziehungen der Eigenschaften zu den Atomgewichten der Elemente von D. Mendelejeff. Zeitschrift für Chemie 12. Jhrg. (Neue Folge, V. Bd.) (1869), S. 405 u. 406." Footnote of the editor: "Diese Zahlen sind der Uebersichtlichkeit halber vom Herausgeber beigesetzt worden." (the column numbers I to VI).
+
+**F-15, Faraday Lecture (IMG p. 638).** Page head "638 MENDELÉEFF: THE PERIODIC LAW". Journal of the Chemical Society, Transactions, vol. 55 (1889). First print.
+
+Concordance first print to reprint (the table text is the same): Annalen p. 354 = K68 p. 9; p. 356 = K68 p. 11 (table); p. 357 = p. 12; p. 359 = p. 14; p. 363 = p. 16 (indium, uranium, cerium); p. 364 = p. 17. Seubert gives the original pages as "S. 356 (11)".
+
+## 3. Symbol table (as printed; no change)
+
+| Print | Symbols and spellings that differ from today |
+|---|---|
+| de Chancourtois 1862 | No symbols found in the text read. Words: "équivalents", "nombres proportionnels", "caractères numériques". Oxygen = 100 series and hydrogen = 1 series. |
+| Newlands 1865-66 (IMG) | H, Li, G (glucinum), Bo (boron), C, N, O, F, Na, Mg, Al, Si, P, S, Cl, K, Ca, Cr, Ti, Mn, Fe, Co, Ni, Cu, Zn, Y, In, As, Se, Br, Rb, Sr, Ce, La, Zr, Di, Mo, Ro (rhodium), Ru, Pd, Ag, Cd, U, Sn, Sb, Te, I, Cs, Ba, V, Ta, W, Nb, Au, Pt, Ir, Os, Hg, Tl, Pb, Bi, Th. In the 1865 and 1866 tables 62 symbols stand in 56 numbered places. The six places with two symbols: Co & Ni 22, Ce & La 33, Di & Mo 34, Ro & Ru 35, Ba & V 45, Pt & Ir 50. 1866 text: "Cannizzarro" (two z). |
+| Odling 1864 (IMG p. 643) | H, L (lithium), G (glucinum), B, C, N, O, F, Na, Mg, Al, Si, P, S, Cl, K, Ca, Ti, Cr, Mn, Fe, Co, Ni, Cu, Zn, As, Se, Br, Rb, Sr, Zr, Ce, Mo, Ro, Ru, "Pt 106·5" (see FLAG 5), Ag, Cd, U, Sn, Sb, Te, I, Cs, Ba, Ta, V, W, Pt, Ir, Os, Au, Hg, Tl, Pb, Bi, Th. Decimal point is a raised dot ("27·5"). "„" is the ditto mark. |
+| Meyer 1864 (IMG p. 137) | Li, Be, C, N, O, Fl (fluorine), Na, Mg, Si, P, S, Cl, K, Ca, As, Se, Br, Rb, Sr, Sn, Sb, Te, J (iodine), Cs, Ba, Tl, Pb, Bi. Decimal comma. "werthig" = valence. |
+| Meyer 1870, K68 p. 11 (IMG) | B, Al, C, Si, N, P, O, S, F, Cl, Ti, V, Cr, Mn, Fe, Co, Ni, Cu, Zn, As, Se, Br, Rb, Sr, Zr, Nb, Mo, Ru, Rh, Pd, Ag, Cd, In, Sn, Sb, Te, J, Cs, Ba, Ta, W, Os, Ir, Pt, Au, Hg, Tl, Pb, Bi, Li, Na, K, Be, Mg, Ca. Text (OCR) also "Eb", "Jg (Jargonium)". Decimal comma. |
+
+## 4. Page map
+
+| Item | Printed page | Leaf | What is on it | Label |
+|---|---|---|---|---|
+| CR 7 Apr | 757 | 9 | Title, opening, weights rule (halving) | IMG |
+| CR 7 Apr | 758 | 10 | Helix at 45 degrees, "1/16 de la spire", fundamental proposition | IMG |
+| CR 7 Apr | 759-760 | 11-12 | Prout, Dumas, specific heats, prime numbers, divisibility by 4 | OCR |
+| CR 7 Apr | 761 | 13 | End: "vis tellurique" | IMG |
+| CR 21 Apr | 840-843 | 36-39 | Addition (geology origin, generators) | OCR |
+| CR 5 May | 967 | 27 | "divisez sa base en 16 parties égales", lithograph | IMG |
+| CR 5 May | 968-971 | 28-31 | Tableaux 1-3, rubidium, "récurrences d'analogie" | OCR |
+| Odling | 642 | 55 | Elements in weight order, exceptions | OCR |
+| Odling | 643 | 56 | Table of 5 columns, "84·5 to 97" | IMG |
+| Odling | 644 | 57 | Two difference tables; intermediate elements sentence | IMG |
+| Odling | 645 | 58 | Table of differences of 16 | IMG |
+| Odling | 646-648 | 59-61 | Differences 4, 8, 12, 16; end sentence | OCR |
+| Newlands | CN 12 p. 83 | 404 | Law of octaves, table | IMG |
+| Newlands | CN 13 p. 113 | 124 | Chemical Society, Table II, discussion | IMG |
+| Newlands | CN 13 p. 130 | 141 | Reply | IMG |
+| Meyer 1864 | 136 | 144 | Gmelin, Pettenkofer, Dumas; "sechs ... Gruppen" | OCR |
+| Meyer 1864 | 137 | 145 | Six-family table | IMG |
+| Meyer 1864 | 138-139 | 146-147 | Differences 16, 46, 87-90; "Gesetzmässigkeit" | OCR |
+| K68 | 10 | 13 | Mendeleev footnote | IMG (earlier task) |
+| K68 | 11 | 14 | Meyer table | IMG |
+| K68 | 12-17 | 15-20 | Text, volumes, In, U, Ce, date | OCR; p. 16 In paragraph IMG |
+| K68 | 18 | 21 | Mendeleev abstract table | IMG |
+| Annalen Suppl. VII (first print) | 354-364 | Hathi seq 366-376 | whole Meyer paper; table p. 356, gaps p. 357, volumes pp. 359-363, date p. 364 | OCR |
+| Annalen Suppl. VII | Taf. III | Hathi seq 398 | plate of atomic volumes (image page) | OCR words only |
+| K68 | 119-125 | 122-128 | Seubert notes | OCR |
+| Faraday | 638 | 653 | Names de Chancourtois, Newlands | IMG |
+| Faraday | 652 | 667 | Names L. Meyer | OCR |
+
+## 5. Tables
+
+### 5.1 Newlands, "Table II" of 1 March 1866 (CN 13 p. 113, IMG; column heads damaged on the scan and not read)
+
+Read by row, left to right. Each cell is "symbol number" as printed. "&" cells share one number.
+
+| Row | col 1 | col 2 | col 3 | col 4 | col 5 | col 6 | col 7 | col 8 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | H 1 | F 8 | Cl 15 | Co & Ni 22 | Br 29 | Pd 36 | I 42 | Pt & Ir 50 |
+| 2 | Li 2 | Na 9 | K 16 | Cu 23 | Rb 30 | Ag 37 | Cs 44 | Os 51 |
+| 3 | G 3 | Mg 10 | Ca 17 | Zn 24 | Sr 31 | Cd 38 | Ba & V 45 | Hg 52 |
+| 4 | Bo 4 | Al 11 | Cr 19 | Y 25 | Ce & La 33 | U 40 | Ta 46 | Tl 53 |
+| 5 | C 5 | Si 12 | Ti 18 | In 26 | Zr 32 | Sn 39 | W 47 | Pb 54 |
+| 6 | N 6 | P 13 | Mn 20 | As 27 | Di & Mo 34 | Sb 41 | Nb 48 | Bi 55 |
+| 7 | O 7 | S 14 | Fe 21 | Se 28 | Ro & Ru 35 | Te 43 | Au 49 | Th 56 |
+
+Text (IMG): "Starting from the atomic weights on Cannizzarro's system, the author arranges the known elements in order of succession, beginning with the lowest atomic weight (hydrogen) and ending with thorium (= 231·5); placing, however, nickel and cobalt, platinum and iridium, cerium and lanthanum, &c., in positions of absolute equality or in the same line. The fifty-six elements so arranged are said to form the compass of eight octaves ..." Script check: 56 distinct numbers 1 to 56, 56 cells, 62 symbols, six two-symbol cells.
+
+**Rows not in number order (named, `forerunners.py`).** Expected number of a cell = 7 x (column - 1) + row. Eight cells differ: Cr 19 (expected 18) and Ti 18 (19); Ce & La 33 (32) and Zr 32 (33); U 40 (39) and Sn 39 (40); Te 43 (42) and I 42 (43). Each is a swap of two neighbours. The swaps put Te in the oxygen row and I in the halogen row, Ti in the carbon row, Zr in the carbon row, U in the rare-earth place.
+
+**1865 table (CN 12 p. 83, IMG)** differs from the 1866 table in two columns. Col 4 rows 3 and 4: Zn 25, Y 24 (1866: Zn 24, Y 25). Col 8 top to bottom: Pt & Ir 50, Tl 53, Pb 54, Th 56, Hg 52, Bi 55, Os 51 (1866: Pt & Ir 50, Os 51, Hg 52, Tl 53, Pb 54, Bi 55, Th 56). In 1865 fifteen cells differ from the expected number; in 1866, eight.
+
+**The "law of octaves" sentences (CN 12 p. 83, IMG).** "SIR,—With your permission, I would again call attention to a fact pointed out in a communication of mine, inserted in the Chemical News for August 20, 1864. If the elements are arranged in the order of their equivalents, with a few slight transpositions, as in the accompanying table, it will be observed that elements belonging to the same group usually appear on the same horizontal line. It will also be seen that the numbers of analogous elements generally differ either by 7 or by some multiple of seven; in other words, members of the same group stand to each other in the same relation as the extremities of one or more octaves in music. Thus, in the nitrogen group, between nitrogen and phosphorus there are 7 elements; between phosphorus and arsenic, 14; between arsenic and antimony, 14; and lastly, between antimony and bismuth, 14 also. This peculiar relationship I propose to provisionally term the 'Law of Octaves.'" Table note: "(NOTE.—Where two elements happen to have the same equivalent, both are designated by the same number.)"
+
+### 5.2 Count of the pairs at distance 7 (`forerunners.py`, 1866 table)
+
+A pair is two cells in one row, in neighbouring columns. The table has 7 rows and 7 neighbour steps: 49 pairs.
+
+- **Number difference exactly 7: 37 pairs.** Number difference 6: 6 pairs (Pd-I, Cr-Y, U-Ta, In-Zr, Te-Au, Si-Ti). Number difference 8: 6 pairs (I-Pt/Ir, Al-Cr, Ti-In, Sn-W, Ro/Ru-Te, Y-Ce/La). 37 + 6 + 6 = 49. For the 1865 table: 30 pairs differ by exactly 7; the others differ by 2, 5, 6, 8, 9 or 10.
+- **Family test (my own classification, not from a print; the class list is in `forerunners.py`).** Of the 49 pairs, 17 are alike, 29 are not alike, 3 have no family partner (H-F, Ba/V-Hg, Ta-Tl). The 17 alike pairs: F-Cl, Li-Na, Na-K, G-Mg, Mg-Ca, Ca-Zn, Zn-Sr, Sr-Cd, Cd-Ba/V, Bo-Al, Y-Ce/La, Ce/La-U, C-Si, Si-Ti, Zr-Sn, N-P, O-S. Row 1 (H, F, Cl, Co/Ni, Br, Pd, I, Pt/Ir): only F-Cl is alike. Row 7 (O, S, Fe, Se, Ro/Ru, Te, Au, Th): only O-S is alike. Row 6 holds the nitrogen group of the 1865 text: N 6, P 13 (neighbours, difference 7), then As 27, Sb 41, Bi 55 in columns 4, 6 and 8 (steps of 14: two columns each). The cells between them (Mn, Di/Mo, Nb) are not nitrogen-group members. So the count of 49 neighbour pairs includes six pairs of row 6 that are not alike (P-Mn, Mn-As, As-Di/Mo, Di/Mo-Sb, Sb-Nb, Nb-Bi) although the text counts the 14-steps as the octave relation. A count by "number difference 7 or a multiple of 7" would add those steps; this task did not compute it.
+- **Print's own words on exceptions.** 1865: "with a few slight transpositions"; analogous elements "usually appear on the same horizontal line"; the numbers "generally differ either by 7 or by some multiple of seven". 1866 reply (CN 13 p. 130, IMG): "The numbers of analogous elements, when not consecutive, differ by 7, or by some multiple of 7." and "I readily grant 'that any arrangement may present occasional coincidences;' but, at the same time, take leave to observe that the coincidences which I have pointed out are the rule, and not the exception." Gladstone (p. 113): the "last few years had brought forth thallium, indium, cæsium, and rubidium, and now the finding of one more would throw out the whole system." Newlands (p. 130): "far from thinking that the discovery of new elements (or the revision of the atomic weights of those already known) will upset, for any length of time, the existence of a simple relation among the elements".
+- **Nitrogen group counts of the 1865 text** (6 to 13, 13 to 27, 27 to 41, 41 to 55): the differences are 7, 14, 14, 14. They match the numbers in the text; the text calls these "elements between" (NOTE a).
+- **"Laughed at".** NOT in the print. The report (CN 13 p. 113, IMG) says: "Professor G. F. FOSTER humorously inquired of Mr. Newlands whether he had ever examined the elements according to the order of their initial letters? For he believed that any arrangement would present occasional coincidences, but he condemned one which placed so far apart manganese and chromium, or iron from nickel and cobalt." Newlands's answer in the report: "he had tried several other schemes before arriving at that now proposed. One founded upon the specific gravity of the elements had altogether failed, and no relation could be worked out of the atomic weights under any other system than that of Cannizzarro."
+
+### 5.3 Other tables
+
+**Newlands 1863 and 1864 (reprint 1884, OCR; first prints NOT found).** 1863, "old equivalent numbers": Li 7, Na 23, K 39, Rb 85, Cs 123, Tl 204; "1 of lithium + 4 of potassium = 163, the equivalent of a metal not yet discovered" (script: 7 + 4 x 39 = 163, OK). Mg 12, Ca 20, Sr 43,8, Ba 68,5 ("strontium is the mean of calcium and barium": FLAG 6). Cr 26,7, Mn 27,6, Fe 28, Co 29,5, Ni 29,5, Cu 31,7, Zn 32,6, Cd 56 (FLAG 7). 1864 (30 July): "Silicon and tin stand to each other as the extremities of a triad. Titanium ... central term or mean of the triad, which is at present wanting; thus (Si 28 + Sn 118)/2 = 73, mean of triad, and (Si 28 + mean of triad 73)/2 = 50·5, the eq. of Ti being 50." Script: both sums are exact. This is the "73" sentence. It is in the 1884 reprint only. Winkler (1886, p. 196 footnote, OCR, earlier task) reports Newlands's claim of 20 May 1886 that he had pointed out the element of weight 73 in CN of 30 July 1864. 1884 preface (OCR): "It was also pointed out that in the group containing carbon, silicon, titanium, and tin, there was an element wanting having an atomic weight of 73, being, in fact, the same missing element which M. Mendelejeff has recently predicted under the name of eka-silicium." 20 Aug 1864 (reprint of p. 94, OCR): "the eighth element starting from a given one is a kind of repetition of the first, like the eighth note of an octave in music"; N, P, As, Sb, Bi separated by "seven elements ... 13 ... 14 ... 14".
+
+**Odling 1864 p. 643 (IMG), five columns, top to bottom.** "„" is a ditto mark in an empty place. Row: col 1 / col 2 / col 3 / col 4 / col 5.
+1: — / — / — / Ro 104 / Pt 197. 2: Ru 104 / Ir 197. 3: "Pt 106·5" / Os 199 (braces join Ro, Ru, "Pt 106·5"). 4: H 1 / „ / „ / Ag 108 / Au 196·5. 5: „ / „ / Zn 65 / Cd 112 / Hg 200. 6: L 7 / „ / „ / „ / Tl 203. 7: G 9 / „ / „ / „ / Pb 207. 8: B 11 / Al 27·5 / „ / U 120 / „. 9: C 12 / Si 28 / „ / Sn 118 / „. 10: N 14 / P 31 / As 75 / Sb 122 / Bi 210. 11: O 16 / S 32 / Se 79·5 / Te 129 / „. 12: F 19 / Cl 35·5 / Br 80 / I 127 / „. 13: Na 23 / K 39 / Rb 85 / Cs 133 / „. 14: Mg 24 / Ca 40 / Sr 87·5 / Ba 137 / „. 15: — / Ti 50 / Zr 89·5 / Ta 138 / Th 231·5. 16: — / „ / Ce 92 / „ / —. 17: — / Cr 52·5 / Mo 96 / V 137 / —. 18: — / Mn 55 / — / W 184 (V and W in one brace). Then Fe 56, Co 59, Ni 59, Cu 63·5 in column 2 (brace on Mn to Cu). Dotted lines join H, L, F, Na; B, C, N; and Hg, Pb, Sn, Te, Ba, Th, V. Text above the table (IMG): "in the first three columns of which the numerical sequence is perfect, while in the other two the irregularities are but very few and trivial". Text below (IMG): "a difference in atomic weight ranging from 84·5 to 97". The script checks the 18 rows of the first difference table of p. 644 (IMG): printed differences run from 84·5 (V - Cr) to 97 (Te - S, Ba - Ca). Two printed lines do not recompute: "Au - Ag 296·5 - 108 = 88·5" (FLAG 1) and, in the second table of p. 644 (17 rows, differences about 48), "W - V 184 - 137 = 48" (FLAG 2). The 16 other rows of that table recompute. Under the second table (IMG): "At present there seems no reason to anticipate the existence of an intermediate term between any one of these pairs of elements." Script check of the p. 643 table: in columns 1 to 3 no cell is lower than the cell above (the text says the sequence is "perfect"); in column 4 three cells are lower (Sn 118 below U 120, I 127 below Te 129, V 137 below Ta 138); in column 5 one (Au 196·5 below Os 199). Does Odling leave a gap? The ditto marks stand at empty places in columns 2 and 3 (rows 4 to 7 and 8 to 9) and column 5; the print does not say what the ditto mark means (agent's reading: "no element here"). In the text (IMG p. 644): "In about one-half of the above instances, the two elements associated with one another, are known to be the first and third terms respectively of certain triplet families; and the discovery of intermediate elements in the case of some or all of the other pairs, is not by any means improbable." No weight is printed for any element not yet found. End (OCR p. 648): "Doubtless some of the arithmetical relations exemplified in the foregoing tables and remarks are simply accidental; but taken altogether, they are too numerous and decided not to depend upon some hitherto unrecognized general law."
+
+**Meyer 1864 p. 137 (IMG; table printed sideways).** Columns: 4-, 3-, 2-, 1-, 1-, 2-werthig. Rows with the "Differenz" line after each:
+
+| | 4 werthig | 3 werthig | 2 werthig | 1 werthig | 1 werthig | 2 werthig |
+|---|---|---|---|---|---|---|
+| row 1 | — | — | — | — | Li = 7,03 | (Be = 9,3?) |
+| Differenz | — | — | — | — | 16,02 | (14,7) |
+| row 2 | C = 12,0 | N = 14,04 | O = 16,00 | Fl = 19,0 | Na = 23,05 | Mg = 24,0 |
+| Differenz = | 16,5 | 16,96 | 16,07 | 16,46 | 16,08 | 16,0 |
+| row 3 | Si = 28,5 | P = 31,0 | S = 32,07 | Cl = 35,46 | K = 39,13 | Ca = 40,0 |
+| Differenz = | 89,1/2 = 44,55 | 44,0 | 46,7 | 44,51 | 46,3 | 47,6 |
+| row 4 | — | As = 75,0 | Se = 78,8 | Br = 79,97 | Rb = 85,4 | Sr = 87,6 |
+| Differenz = | 89,1/2 = 44,55 | 45,6 | 49,5 | 46,8 | 47,6 | 49,5 |
+| row 5 | Sn = 117,6 | Sb = 120,6 | Te = 128,3 | J = 126,8 | Cs = 133,0 | Ba = 137,1 |
+| Differenz = | 89,4 = 2.44,7 | 87,4 = 2.43,7 | — | — | (71 = 2.35,5) | — |
+| row 6 | Pb = 207,0 | Bi = 208,0 | — | — | (Tl = 204?) | — |
+
+The glyph after "45,6" is damaged on the scan (a stroke follows it); read 45,6. Script: all 22 printed differences recompute (the half differences 44,55, 44,7, 43,7, 35,5 are exact halves). The "—" places in the 4-werthig column between Si and Sn (row 4) is the place where the half difference is printed twice. No weight is printed for it. Printed words of p. 138 (OCR): "Man sieht, dass die erste (resp. die erste und zweite) Differenz in jeder Verticalreihe überall ungefähr 16 ist, ausser zwischen dem noch sehr unsicher bekannten Atomgewichte des Berylliums und dem des Magnesiums. Die beiden folgenden Differenzen schwanken um 46 etwa; die letzte ist annährend doppelt so gross, nämlich 87 - 90 ..." Translation (agent): "One sees that the first (or the first and second) difference in each vertical column is everywhere about 16, except between the weight of beryllium, still very uncertainly known, and that of magnesium. The two following differences vary around 46; the last is nearly twice as large, namely 87 to 90 ..." p. 139 (OCR): "Es ist wohl nicht zu bezweifeln, dass eine bestimmte Gesetzmässigkeit in den Zahlenwerthen der Atomgewichte waltet. Indessen ist es doch ziemlich unwahrscheinlich, dass dieselbe so einfach sei ... und ganz sicherlich ist man nicht berechtigt, wie das nur zu oft geschehen ist, um einer vermeintlichen Gesetzmässigkeit willen die empirisch gefundenen Atomgewichte willkürlich zu corrigiren und zu verändern, ehe das Experiment genauer bestimmte Werthe an ihre Stelle gesetzt hat." Translation (agent): "It is hardly to be doubted that a definite regularity governs the numerical values of the atomic weights. Yet it is rather improbable that it is as simple as it appears ... and certainly one is not entitled, as has happened only too often, to correct and alter the empirically found atomic weights arbitrarily for the sake of a supposed regularity, before experiment has put more exactly determined values in their place." Sentence on gaps: NO (searched pp. 136-139 OCR for "Lücke", "fehlt", "noch nicht", "Differenz"): the only "Lücke" hit of the book is on another page (OCR line about the rule on the smallest ...), not in this passage. p. 136 intro (OCR): "Nachstehende Tabelle giebt solche Relationen für sechs als zusammengehörig wohl charakterisirte Gruppen von Elementen." Translation (agent): "The following table gives such relations for six groups of elements that are well characterised as belonging together."
+
+**Meyer 1870, K68 p. 11 (IMG, table printed sideways, 9 columns I to IX).** Lines in order of the image, with the column of each element: B = 11,0 (II), Al = 27,3 (III), In = 113,4 with a question mark before In (VII), Tl = 202,7 (IX); C = 11,97 (II), Si = 28 (III), Sn = 117,8 (VII), Pb = 206,4 (IX); Ti = 48 (IV), Zr = 89,7 (VI); N = 14,01, P = 30,9, As = 74,9 (V), Sb = 122,1, Bi = 207,5; V = 51,2 (IV), Nb = 93,7 (VI), Ta = 182,2 (VIII); O = 15,96, S = 31,98, Se = 78 (V), Te = 128 with a question mark (VII); Cr = 52,4, Mo = 95,6, W = 183,5; F = 19,1, Cl = 35,38, Br = 79,75, J = 126,5; Mn = 54,8, Ru = 103,5, Os = 198,6 with a question mark; Fe = 55,9, Rh = 104,1, Ir = 196,7; Co = Ni = 58,6, Pd = 106,2, Pt = 196,7; Li = 7,01 (I), Na = 22,99, K = 39,04, Rb = 85,2, Cs = 132,7; Cu = 63,3, Ag = 107,66, Au = 196,2; Be = 9,3 with a question mark (I), Mg = 23,9, Ca = 39,9, Sr = 87,0, Ba = 136,8; Zn = 64,9, Cd = 111,6, Hg = 199,8. Empty places are "—". Under it: "Differenz von I zu II und von II zu III ungefähr = 16. Differenz von III zu V, IV zu VI, V zu VII schwankend um 46. Differenz von VI zu VIII, von VII zu IX = 88 bis 92." Script: Na - Li = 15,98; K - Na = 16,05; Rb - K = 46,16; Cs - Rb = 47,5; Tl - Cs = 70,0. The print's last line says "VI zu VIII, von VII zu IX = 88 bis 92". Recomputed pairs (VI to VIII and VII to IX): Ta - Nb 88,5; W - Mo 87,9; Pt - Pd 90,5; Ir - Rh 92,6; Os - Ru 95,1; Au - Ag 88,54; Hg - Cd 88,2; Tl - In 89,3; Pb - Sn 88,6; Bi - Sb 85,4. Four lie outside 88 to 92 (W - Mo, Ir - Rh, Os - Ru, Bi - Sb): FLAGS 8 to 11. The print does not claim that all pairs lie in the range. Os has a question mark in the print.
+
+**Meyer 1870, first print versus reprint (OCR against OCR).** Compared: the table (every atomic weight), the three lines of differences, the paragraph on gaps, the indium and uranium numbers (In 37,8; density 7,42; 5,1; 75,6; 10,2; 113,4; 15,3; U density 18,4; 180; 9,8), the Cer figures (46, 8,4; 92, 16,7) and the date. They are the same. Differences in wording: first print "nimmt das Atomvolumen regelmäfsig ab und zu" (Annalen p. 359), reprint "nimmt das Atomvolumen ab und zu"; first print footnote "Die modernen Theorien der Chemie S. 137", reprint adds "(s. oben S. 4)"; first print "Ann. Chem. Pharm. 1867, Supplem. 129 ff.", reprint "Supplem. V, 129 ff.". The first print keeps the page marker of the table as "die Tabelle S. 356". Names in the first print, pp. 354-364: Prout, Pettenkofer, Dumas, Gmelin, Avogadro, Dulong and Petit, Mendelejeff, Reich and Richter, Cl. Winkler, Peligot, Regnault, Wöhler. Not named: Newlands, de Chancourtois, Odling. (Clausius is named in the paper before Meyer's, p. 354, not by Meyer.)
+
+**Meyer 1870, atomic volumes (text; no table; plate III located, image not seen).** Text p. 14 (OCR): "Als Einheiten sind das Atomgewicht des Wasserstoffs und die Dichte des Wassers genommen." Volumes are "Quotienten aus Atomgewicht und Dichte". Script, from the figures of p. 16 (IMG for indium and the density 18,4 of uranium): In equivalent 37,8 / density 7,42 = 5,094 (printed 5,1); In 75,6 / 7,42 = 10,189 (printed 10,2); In 113,4 / 7,42 = 15,283 (printed 15,3; 3 x 37,8 = 113,4 exact); U 180 / 18,4 = 9,783 (printed 9,8, OCR). Cerium (OCR): 46 gives 8,4 and 92 gives 16,7; one density between 5,493 and 5,509 gives both; no density value is printed in the text I read (Wöhler's, OCR "Wöhler").
+
+**Meyer 1870, gaps (OCR p. 12).** "Es fehlen ausser H nur Y, Eb, (Tb?), Ce, La, Di, Th, U, Jg (Jargonium), für welche alle das Atomgewicht, für einige sogar das Aequivalentgewicht unbekannt ist. Diese Elemente werden voraussichtlich später, z. Th. wenigstens, die Lücken ausfüllen, welche sich in der Tabelle jetzt noch finden. Andere Lücken werden möglicherweise durch später zu entdeckende Elemente ausgefüllt werden; vielleicht auch wird durch künftige Entdeckungen das eine oder andere Element aus seiner Stelle verdrängt und durch ein besser hinein passendes ersetzt werden." Translation (agent): "Besides H only Y, Eb, (Tb?), Ce, La, Di, Th, U, Jg (jargonium) are missing, for all of which the atomic weight, for some even the equivalent weight, is unknown. These elements will probably later fill, at least in part, the gaps that the table still has. Other gaps may be filled by elements to be discovered later; perhaps also future discoveries will push one or another element out of its place and replace it by one that fits better." No weight is predicted for a gap. The same paragraph says the table has "im Ganzen 56 Elemente".
+
+Meyer 1870 and Mendeleev (reprint IMG p. 10 footnote, earlier task; the first print, Annalen p. 355, OCR, has the same sentence and the footnote "+) Zeitschr. f. Chem. 1869, Nr. 13, S. 405."): "Vor Kurzem hat Mendelejeff gezeigt†), dass man eine solche Anordnung schon dadurch erhält, dass man die Atomgewichte aller Elemente ohne willkürliche Auswahl einfach nach der Grösse ihrer Zahlenwerthe in eine einzige Reihe ordnet, diese Reihe in Abschnitte zerlegt und diese in ungeänderter Folge an einander fügt. Die nachstehende Tabelle ist im Wesentlichen identisch mit der von Mendelejeff gegebenen." Footnote: "†) Zeitschr. für Chem. 1869, Nr. 13, S. 405." Translation (agent): "Recently Mendeleev has shown that one gets such an arrangement simply by ordering the atomic weights of all elements, without arbitrary selection, by the size of their numerical values in one single row, cutting this row into sections and joining the sections unchanged one after another. The table below is essentially identical with the one Mendeleev gave." Also (OCR, p. 10): "Schon 1864 konnte ich die bis dahin in verschiedenen Familien chemischer Elemente gefundenen Regelmässigkeiten unter ein und dasselbe Schema bringen", with footnote "Die modernen Theorien der Chemie S. 137 (s. oben S. 4)". And (OCR, p. 12): "Ich will den Bemerkungen, welche Mendelejeff zu seiner Tabelle macht, hier nur die eine hinzufügen, dass die in den Verticalreihen IV, VI und VIII stehenden Elemente mit denen der nächst vorhergehenden Horizontalreihe vielfach durch Isomorphismus verbunden sind".
+
+### 5.4 Who names whom, before 1872 (and the later claims)
+
+| Name | Print | Page | Short quote or fact | Label |
+|---|---|---|---|---|
+| Deville names de Chancourtois | CR 54, issue of 14 Apr 1862 | not checked | "M. Béguyer de Chancourtois a présenté dans la dernière séance..." | OCR |
+| de Chancourtois names Dumas, Prout, Regnault, Deville, Élie de Beaumont, Dana | CR 54 | 757, 759, 840-843 | "le résumé des travaux de M. Dumas"; thanks Deville; says he did not know Deville's table | IMG p. 757; OCR rest |
+| de Chancourtois names Newlands, Odling, Meyer | CR 54 | 757-761, 840-843, 967-971 | not named (not yet printed) | OCR word search |
+| Odling names anyone | QJ Sci 1, Oct 1864 | 642-648 | in the text: no hit for Newlands, Cannizzaro, Gerhardt, de Chancourtois, Meyer, Dumas, Pettenkofer, Gladstone, Cooke, Kremers, Lenssen, Strecker, Gmelin, Prout. In a footnote on niobium (p. 646): H. Rose, Deville and Troost (weights) | OCR |
+| Newlands names Cannizzaro; Gladstone and Foster speak | CN 13 | 113 | "atomic weights on Cannizzarro's system"; Gladstone, Foster, Williamson in the chair | IMG |
+| Newlands names Foster's remark | CN 13 | 130 | "'that any arrangement may present occasional coincidences;'" | IMG |
+| Newlands 1884 names Mendeleev | reprint, preface | - | "the same missing element which M. Mendelejeff has recently predicted under the name of eka-silicium" | OCR (REC) |
+| Meyer 1864 names Gmelin, Pettenkofer, Dumas | Mod. Theorien | 136 (footnote) | "S. besonders L. Gmelin's Handbuch ...; M. Pettenkofer ...; J. Dumas, Compt. rend. 1857 ..." | OCR |
+| Meyer 1870 names Mendeleev | K68 | 10 | "Vor Kurzem hat Mendelejeff gezeigt" + "Zeitschr. für Chem. 1869, Nr. 13, S. 405" | IMG |
+| Meyer 1870 names Newlands, de Chancourtois, Odling | first print pp. 354-364 and K68 pp. 9-17 | - | NOT named | OCR of both scans, read through |
+| Mendeleev, Russian paper 1869 | ЖРХО 1 | 76 fn | names Odling (earlier task) | earlier task |
+| Mendeleev abstract (German) | Z. f. Chem. 1869 | 405-406 | names none of Cannizzaro, Meyer, de Chancourtois, Newlands, Odling (earlier task) | IMG table |
+| Mendeleev, Annalen Suppl. VIII (1871 paper) | K68 | 45 | "Gladstone, Cooke, Pettenkofer, Kremers, Dumas, Lenssen, Odling u. A." (earlier task) | IMG |
+| Mendeleev, Faraday Lecture 1889 | J. Chem. Soc. 55 | 638 | "neither the *vis tellurique* of De Chancourtois, nor the *law of octaves* of Newlands, could secure anybody's attention. And yet both De Chancourtois and Newlands, like Dumas and Strecker, more than Lenssen and Pettenkofer, had made an approach to the periodic law and had discovered its germs." and "I now see clearly that Strecker, De Chancourtois and Newlands stood foremost in the way towards the discovery of the periodic law, and that they merely wanted the boldness necessary to place the whole question at such a height that its reflection on the facts could be clearly seen." Footnote: "To judge from J. A. R. Newlands' work, On the Discovery of the Periodic Law, London, 1884, p. 149; "On the Law of Octaves" (from the Chemical News, 12, 83, August 18, 1865)." | IMG |
+| Same | same | 652 | "Professor Lothar Meyer, in his well-known paper, studied the same subject in more detail, and thus contributed to spread information about the periodic law." Footnote "Liebig's Annalen, Erz. Bd. vii, 1870." | OCR |
+| Same, Odling | same | - | not found in the lecture pages (OCR word search of the volume text: the name occurs in the volume only in lists of officers of other items) | OCR |
+| Winkler 1886 reports Newlands | J. prakt. Chem. 34 | 196 fn | Newlands said on 20 May 1886 that he had pointed out the missing element of weight 73 (30 July 1864) (earlier task) | OCR |
+| Seubert 1895 | K68 notes | 119-120, 122 | "die Vorträge eines Beguyer de Chancourtois ... fast dreissig Jahre der Vergessenheit anheimfallen"; Hartog Nature 41, 186; Lecoq de Boisbaudran and de Lapparent CR 112, 77; Newlands "Prioritätsansprüche" Chem. News 25, 252 (1872); "Einen wirklichen Antheil an der Begründung des periodischen Systems haben aber weder de Chancourtois noch Newlands ... genommen" | OCR (SEC, 1895) |
+| Remele in Seubert 1895 | K68 notes | (note to the 1868 table) | Meyer "im Juli 1868 in Eberswalde übergeben"; regretted on 29 May 1893 that he had not published it "vor den Publicationen von Mendelejeff" | OCR (REC, 1895) |
+
+The first naming of de Chancourtois or Newlands by Mendeleev in the prints opened here is the Faraday Lecture of 1889. The Mendeleev prints opened before 1872 do not name them.
+
+## 6. Chains (dates by `dates.py`; weekdays computed)
+
+**A. de Chancourtois.** Mon 7 Apr 1862: note read at the sitting (CR 54 pp. 757-761; commissaires Senarmont, Delafosse, Daubrée). Mon 14 Apr: Deville's communication names him (OCR). Mon 21 Apr: first addition (pp. 840-843). Mon 5 May: second addition (pp. 967-971), "divisez sa base en 16 parties égales", diagram lithographed apart. Not found again in prints opened here until Seubert's note of 1895 (he names Hartog 1889 and Lecoq de Boisbaudran and de Lapparent 1891). Mendeleev names him in 1889.
+
+**B. Newlands.** Sat 7 Feb 1863 (reprint head; CN 7 p. 70). Sat 30 Jul 1864 (reprint head; CN 10 p. 59). Sat 20 Aug 1864 (CN 10 p. 94; the reprint dates the letter "August 8, 1864", a Monday). Fri 18 Aug 1865 (CN 12 p. 83, IMG; letter of Tue 8 Aug 1865). Fri 25 Aug 1865 (CN 12 p. 94). Thu 1 Mar 1866 meeting. Fri 9 Mar 1866 report (CN 13 p. 113, IMG). Wed 14 Mar 1866 letter, Fri 16 Mar 1866 print (CN 13 p. 130, IMG). 1884 book. Thu 20 May 1886 (Winkler, p. 196, earlier task). 1889 Faraday Lecture. Weekday of the issues: Saturday in 1863 and 1864, Friday in 1865 and 1866. All computed, none assumed.
+
+**C. Odling.** Oct 1864: QJ Science 1 pp. 642-648. 1867: "Cursus der praktischen Chemie" p. 224 holds a similar table (stated by Mendeleev, Russian paper p. 76 footnote, "5 Апрѣля 1869 года. Д. М." = 17 Apr 1869 NS, a Saturday; earlier task). Mendeleev says Odling "ничего не говоритъ о смыслѣ своей таблицы" (earlier task).
+
+**D. Meyer.** 1864: first edition, p. 137 table. July 1868: the "Entwurf eines Systems der Elemente von 1868" given to Remele (Remele's note of 29 May 1893, REC 1895; the 1868 sheet itself is printed in K68 pp. 6-7; not read here). 17 Feb 1869 OS (Mon 1 Mar 1869 NS): Mendeleev's table; Z. f. Chem. 1869 Nr. 13 pp. 405-406. December 1869: Meyer's text signed "Carlsruhe, im December 1869". 1870: Annalen Suppl. VII pp. 354-364 (first print read in Hathi OCR; the paper before it is dated "Giefsen, d. 29. Jan. 1870"). 1871 (title page 1872): Mendeleev Suppl. VIII.
+
+## 7. Inputs from other persons
+
+- **Gladstone, Foster, Williamson** at the Chemical Society, Thu 1 Mar 1866 (CN 13 p. 113, IMG): objection on undiscovered elements; the initial-letters question; Williamson in the chair.
+- **"Studiosus"** (1864, reprint 1884, OCR): a correspondent who had called attention to a law of multiples of eight; Newlands answers (CN 10 p. 59).
+- **Sainte-Claire Deville**: his table; de Chancourtois says he did not know it (21 Apr 1862, OCR).
+- **Savchenkov**: told Mendeleev about Odling's table (earlier task).
+- **Remele**: owner of Meyer's 1868 sheet; his note in K68 (REC 1895).
+- **Seubert**: editor of K68 (1895); the notes are his judgement (SEC).
+- **Winkler**: reports Newlands's 1886 claim (earlier task).
+
+## 8. Ledger rows
+
+Classes: tie, printed exchange, judgement in print, use of work. A citation is not a tie. No tie was found among these persons before 1872.
+
+| ID | From to | Class | Where | Content | Label |
+|---|---|---|---|---|---|
+| L-L25-F1 | Deville to de Chancourtois | judgement in print | CR 54, issue of 14 Apr 1862 | names him; page not checked | OCR |
+| L-L25-F2 | de Chancourtois and Deville | printed exchange | CR 54, 14 and 21 Apr 1862 | Deville's note; the addition thanks Deville and says he did not know Deville's table | OCR |
+| L-L25-F3 | de Chancourtois to Dumas, Prout, Regnault | use of work | CR 54 p. 759 | table "offre à certains égards le résumé des travaux de M. Dumas"; Prout's principle; Regnault's specific heats | OCR |
+| L-L25-F4 | Gladstone and Foster with Newlands | printed exchange | CN 13 pp. 113, 130 | objection, question, answer, reply letter | IMG |
+| L-L25-F5 | Newlands to Cannizzaro | use of work | CN 13 p. 113 | "atomic weights on Cannizzarro's system" | IMG |
+| L-L25-F6 | Newlands and "Studiosus" | printed exchange | CN 10 p. 59 (reprint) | answer to a correspondent | OCR, REC |
+| L-L25-F7 | Odling to H. Rose, Deville, Troost | use of work | QJ Sci 1 p. 646 footnote | niobium weights ("the mean being 184"); no other person named in pp. 642-648 | OCR |
+| L-L25-F8 | Meyer 1864 to Gmelin, Pettenkofer, Dumas | use of work | p. 136 footnote | list of earlier authors | OCR |
+| L-L25-F9 | Meyer 1870 to Mendeleev | use of work and judgement in print | K68 p. 10 | "im Wesentlichen identisch"; cites Z. f. Chem. 1869 Nr. 13 S. 405 | IMG |
+| L-L25-F10 | Meyer 1870 to Meyer 1864 | use of work (own) | K68 p. 10 | "Schon 1864 konnte ich ... unter ein und dasselbe Schema bringen" | OCR |
+| L-L25-F11 | Mendeleev 1889 to de Chancourtois, Newlands, Strecker | judgement in print | J. Chem. Soc. 55 p. 638 | "stood foremost in the way towards the discovery of the periodic law" | IMG |
+| L-L25-F12 | Mendeleev 1889 to Meyer | judgement in print | p. 652 | "his well-known paper" | OCR |
+| L-L25-F13 | Newlands 1884 to Mendeleev | judgement in print | preface | priority claim, "eka-silicium" | OCR, REC |
+| L-L25-F14 | Mendeleev 1869 (Russian) to Odling | use of work | ЖРХО 1 p. 76 fn | earlier task | earlier task |
+| L-L25-F15 | Seubert 1895 to de Chancourtois, Newlands | judgement in print | K68 pp. 119-122 | "weder de Chancourtois noch Newlands" had a real share | OCR, SEC |
+
+## 9. Episode proposals
+
+### 9.1 The forerunners of 1862 to 1866
+
+Beats that the prints support (each with its label):
+
+1. **Mon 7 April 1862, Paris.** A geologist, Béguyer de Chancourtois, reads an extract at the Academy. The note has no figure and no table of weights (IMG pp. 757-761). It rests on "nombres caractéristiques" taken from equivalents, with 11 elements halved. The helix has "1/16 de la spire" as a unit. The name is "vis tellurique" (IMG p. 761). The first print holds no prediction of an element (OCR search of pp. 757-761).
+2. **21 April and 5 May 1862.** Two additions. The "16 parties égales" appear on 5 May (IMG p. 967); the diagram is lithographed apart and is not in the Comptes rendus. Rubidium is called a "confirmation capitale" (OCR pp. 968-971).
+3. **Oct 1864, London.** Odling prints five columns of weights (IMG p. 643) and differences of 84,5 to 97, of 16 and of about 48. His table has empty places and no weight for them. The sentence on intermediate elements (OCR p. 644) is the nearest to a gap. He leaves no name in the text.
+4. **1865 to 1866, London.** Newlands prints the law of octaves (IMG 18 Aug 1865). On Thu 1 March 1866 he reads it to the Chemical Society. Foster's question is in the report (IMG). The text says "humorously inquired", not "laughed at".
+5. **The three do not cite each other** in the prints opened (section 5.4). The one tie of persons is Deville (14 and 21 April 1862).
+
+Facts not to state: "Newlands predicted germanium in 1864" rests on the reprint of 1884 and on Newlands's claim of 1886 (Winkler); the first print was not seen. "De Chancourtois had a figure in the Comptes rendus": no. "Foster laughed": no.
+
+### 9.2 Meyer 1864 and 1870
+
+1. **1864, Breslau.** *Die modernen Theorien der Chemie*, first edition, p. 137: six families, differences about 16, 46 and 87 to 90; all 22 printed differences recompute. Text p. 139: a regularity is "wohl nicht zu bezweifeln", but weights must not be changed for it. No gap is stated.
+2. **July 1868.** Meyer hands a fuller table to Remele (REC 1895; the sheet is in K68, not read here).
+3. **December 1869.** Meyer signs his paper at Karlsruhe ("Carlsruhe, im December 1869", Annalen Suppl. VII p. 364, OCR). It cites Mendeleev's abstract (reprint IMG; first print OCR) and calls his own table "im Wesentlichen identisch" with Mendeleev's. It states periods 16, about 46 and 88 to 92 (first print p. 358, OCR; four recomputed pairs fall outside 88 to 92, FLAGS 8 to 11).
+4. **Atomic volumes.** Plate III (not seen) draws the curve. The text corrects weights from volumes (In 113,4 gives 15,3; U 180 gives 9,8; all recompute). Gaps: "Lücken", with no weight predicted (OCR p. 12).
+5. **Mendeleev in 1889** calls the Meyer paper "well-known" (p. 652, OCR).
+
+## 10. Not found (with the searches made)
+
+- **CN 7 (1863) p. 70 and CN 10 (1864) pp. 59-60, 94: first prints.** Searches: archive.org advancedsearch on titles "chemical news" with dates 1863 to 1866; `identifier:chemicalnews*` (about 120 items); heads of about 25 candidate Google items (first volumes dated 1859 to 1883, none vol. 7 or 10); guessed Toronto ids `chemicalnewsjour07`, `08`, `10`, `0708`, `0910`, `1314`, `13`, `910`, `78`, `1011londuoft` (empty metadata). HathiTrust: the catalog search page answers 403 to `curl` and to the text-fetch tool; the catalog API needs an id or an OCLC number, which I did not have for Chemical News; not completed. Not searched: Google Books, Wikisource. Used: the 1884 reprint (OCR, REC).
+- **Plate III image (Annalen Suppl. VII, Hathi seq 398).** Located, but the image was not viewable (the page-image URL is blocked for `curl`; the text view gives OCR words only). The reprint pages opened (K68 leaves 13-22, pp. 10-19) do not hold the plate. The first print of the paper itself was FOUND (Hathi `uiug.30112018225695`), after archive.org searches that returned nothing (this task: three advancedsearch queries, 72, 0 and 104 hits, none dated 1869-1872 and none with "Supplement" in title or volume; earlier task: 0 results and Exa found reprints only). Not searched: Google Books, Zenodo, Gallica.
+- **Newlands, CN 25 p. 252 (1872); Hartog, Nature 41, 186 (1889); Lecoq de Boisbaudran and de Lapparent, CR 112, 77 (1891).** Named by Seubert; not opened.
+- **De Chancourtois 1863 lectures** (Seubert: "1862 und 1863"). Not searched.
+- **Deville's note in CR 54 of 14 April 1862**: only the sentence naming de Chancourtois was read; the page number was not checked.
+- **Mendeleev names Odling after 1871; Faraday Lecture pp. 637-647 other than 638**: the whole lecture was word-searched in OCR (Chancourt, Newland, Odling, Meyer, Beguyer, octave, predecessor). Odling: no hit in the lecture.
+- **A sentence of Meyer 1864 on a gap or a prediction**: not found in pp. 136-139 (OCR).
+- **A sentence in Meyer 1870 that names Newlands or de Chancourtois**: not found (first print pp. 354-364 and K68 pp. 9-17, OCR of both). The task text expected one; it is in Seubert's notes (1895), not in Meyer.
+- **"Laughed at" for Foster**: not found; the print says "humorously inquired".
+- **Viewer-index (MD5) test of the Comptes rendus leaf rules**: not done.
+
+## 11. Sites and tools
+
+- HathiTrust: `catalog.hathitrust.org/api/volumes/brief/htid/uiug.30112018225695.json` answers with `curl` (it showed that the item is "v.7-8(1870-1872)", Full view). `babel.hathitrust.org` page URLs answer 403 to `curl`. The text-only view (`.../cgi/ssd?id=uiug.30112018225695;seq=N`) can be read through the Exa fetch tool, one page per call; seq = printed page + 12 for Suppl. VII pp. 354-364.
+- archive.org: `curl -L` with User-Agent "book-research-client/1.0". Page images `.../download/ID/page/leafN_w1800.jpg`. OCR `ID_djvu.txt`. `_page_numbers.json` was wrong for `chemicalnewsand00sgoog` (it said leaf 402 = p. 83; the image shows leaf 404 = p. 83). Leaf rules were tested on images each time.
+- `chemicalnewsjour1112londuoft` (Toronto) lacks pp. 83-84 of vol. 12; `chemicalnewsand00sgoog` (Google) has them.
+- Scripts (Python 3, `-X utf8 -I`): `forerunners.py` (tables as dicts, exact fractions, octave count, FLAG lines, last line PASS) and `dates.py` (weekdays; PASS). Output of the first saved as `out_forerunners.txt` in the same folder.
+- The Read tool for images; PIL for rotation and crops (all crops stay in the scratch folder). No claude-in-chrome tools, no git, no process killed.
+
+
+## REPORT 29.4 Lives, ties, chronology and documentary images (file `ch25-lives.md`)
+
+STATUS: COMPLETE
+
+# Chapter 25. Lives, correspondence, chronology, plates
+
+## 1. Summary and inventory extension
+
+- V-1. Proceedings of the Royal Society XXXIV 301 and 329 IMG. The address awards one medal to two recipients. No inference of joint research.
+- V-2. The 1984 Russian chronicle preserves evidence missed at the planning stage. It reports a meeting with Kekulé in 1867 and introductions from Cannizzaro in 1879, a shipment from Lecoq and letters from Cleve, Nilson and Winkler. The pages are legible, the personal acts largely secondhand. The Cleve letter and a reply draft are excerpted there.
+- V-3. A new first-print image pins Lecoq’s claim of prior ignorance to p. 1105. Winkler’s own article gives 14/26 February for an outgoing Mendeleev letter. The 26 February incoming letter is a separate document. The 2020 reference names Weinert. The 2022 paper by Sztejnberg gives a translated letter.
+- V-4. Mendeleev’s autobiographical notes separate his two posts in 1864 from later transfers. See A for all lives, B for customary stories, C for conversions, D for the image register. L-L25-V1 to V14 supply the ledger. Each group of claims carries its own source limitation.
+- Technical cross-references F, P and T are to the three COMPLETE reports. German and French line-end hyphens are joined, long s is transcribed as s. English translations and Russian transliterations in these rows are mine. R = retrospective testimony, H = historian, D = contemporary document. A letter excerpt in a later work is never a claim that the autograph was seen.
+
+## V-1. Royal Society of London. An award to two people
+
+D, IMG. Proceedings of the Royal Society of London XXXIV, anniversary meeting, pp. 301 and 329. First journal printing. London imprint 1883 (title leaf OCR). NS. Item per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34, sim_microfilm, no licence or rights field. Each index below independently matched by the MD5 of the leaf and n-index JPEG at nominal width 1000. Printed p. + 21 = leaf = viewer number in both tests.
+
+- [p. 301, leaf 322](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34/page/n322/mode/1up) opens the meeting. “November 30, 1882.” Thursday NS. “THE PRESIDENT in the Chair.”
+- [p. 329, leaf 350](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34/page/n350/mode/1up) *President’s Address*. “The Davy Medal has been awarded to Dimitri Ivanovitch Mendeleeff and Lothar Meyer.” It says that chemists already knew many relations and that these two “have laid the foundation of a general system of classification of the elements.” It illustrates the periodic return by a series after hydrogen, then by curves of atomic volume and melting point. No adjudication between the two. No joint work, meeting of the two or attendance of either inferred. Date of announcement only.
+- Untitled illustration, p. 329 IMG. No unit or column heads specified. The third column below is my subtraction, right less left.
+
+| First printed column | Second printed column | Difference |
+|---|---|---:|
+| Lithium 7 | Sodium 23 | 16 |
+| Beryllium 9·4 | Magnesium 24 | 14.6 |
+| Boron 11 | Aluminium 27·4 | 16.4 |
+| Carbon 12 | Silicon 28 | 16 |
+| Nitrogen 14 | Phosphorus 31 | 17 |
+| Oxygen 16 | Sulphur 32 | 16 |
+| Fluorine 19 | Chlorine 35·5 | 16.5 |
+| | Potassium 39 | |
+
+Seven plus eight gives the stated fifteen. Down the first column then down the second the weights strictly increase. The paired differences vary. The address claims recurrence of differences of **property**, not equality of these weight increments. See timeline.py for exact checks.
+
+## V-2. Personal acts. Ledger and quotation bank
+
+Letopis = R. B. Dobrotin, N. G. Karpilo, L. S. Kerova and D. N. Trifonov, *Летопись жизни и деятельности Д. И. Менделеева* (Letopis’ zhizni i deyatel’nosti D. I. Mendeleeva, Chronicle of the life and work of D. I. Mendeleev, translation by the agent), ed. A. V. Storonkin, Leningrad, Nauka, 1984. [PDF](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf). H even where its pages are IMG. H means “the editors report”, not an eyewitness. Short quotations of documents transmitted by them are explicitly marked. No reproduction rights assumed. In the sections used, PDF index starting at 1 equals printed page plus one. [PDF 60 n. 2](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=60) IMG explicitly marks New Style dates with an asterisk. Unstarred Russian dates taken OS, checked by the dual dates there and on pp. 109, 189 and 191. Weekdays and elapsed days in the timeline below.
+
+### L-L25-V1
+- claim: The President announced the award to Mendeleev and Meyer at the Thursday 30 November 1882 meeting.
+- class: act
+- source: Royal Society, President’s Address, Proceedings XXXIV, 329, meeting date on p. 301.
+- type: D
+- quote: The Davy Medal has been awarded to Dimitri Ivanovitch Mendeleeff and Lothar Meyer.
+- translation (agent): English original.
+- edition opened: https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34/page/n350/mode/1up IMG, leaf 350. See V-1.
+- note: A joint attribution, no joint personal act.
+
+### L-L25-V2
+- claim: The chronicle places a meeting with Kekulé in the German section of the Paris exhibition on 15 April 1867 NS.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 90
+- type: H
+- quote: В немецком отделе встретил А. Кекуле.
+- translation (agent): V nemetskom otdele vstretil A. Kekule. In the German section he met A. Kekulé.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=91 IMG, text only
+- note: No topic recorded. The notebook reference on a different entry is not given as evidence for this sentence.
+
+### L-L25-V3
+- claim: On 25 March 1879 NS, the day after the recorded arrival at Rome, Cannizzaro gave Mendeleev introductions for Sicily.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 190
+- type: H
+- quote: Менделеев получил от него рекомендательные письма к ученым и инженерам Сицилии.
+- translation (agent): Mendeleev poluchil ot nego rekomendatel’nye pis’ma k uchenym i inzheneram Sitsilii. Mendeleev received from him letters of introduction to scientists and engineers in Sicily.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=191 IMG, text only
+- note: Preceding sentence names S. Cannizzaro. This is the editors’ report. The letters were not seen. No retrojection to Karlsruhe.
+
+### L-L25-V4
+- claim: Mendeleev showed samples from Lecoq at the Russian society on 11 January 1879 OS.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 189
+- type: H
+- quote: полученные от П. Лекока де Буабодрана
+- translation (agent): poluchennye ot P. Lekoka de Buabodrana. Received from P. Lecoq de Boisbaudran.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=190 IMG, text only
+- note: Gallium and its compounds. No date of transfer. No private letter about remeasuring density inferred.
+
+### L-L25-V5
+- claim: Cleve wrote to Mendeleev on 19 August 1879 NS, the day after the Paris communication.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 199
+- type: D quoted in H
+- quote: Ваш элемент экабор выделен. Это — скандий
+- translation (agent): Vash element ekabor vydelen. Eto — skandii. Your element eka-boron has been isolated. It is scandium.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=200 IMG, text only
+- note: Date also p. 191, IMG. Letter quoted in Russian, original language unverified. Archive НАМ ЛГУ (NAM LGU), I-В-1-1-66 per note 3. No autograph seen.
+
+### L-L25-V6
+- claim: Mendeleev’s reply of 31 August 1879 OS speaks conditionally and points to the element still missing.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 199
+- type: D draft quoted in H
+- quote: если скандий — экабор
+- translation (agent): esli skandii — ekabor. If scandium is eka-boron.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=200 IMG, text only
+- note: The reply names eka-silicon. Surviving draft according to the editors, NAM LGU I-А-15-1-13 per note 4. No claim of delivery.
+
+### L-L25-V7
+- claim: Nilson asked for the return of scandium compounds on 23 May 1884 NS. A reply is listed on 14 September OS.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 243
+- type: H
+- quote: Менделеев ответил на письмо Л. Нильсона от *23 мая.
+- translation (agent): Mendeleev otvetil na pis’mo L. Nil’sona ot *23 maya. Mendeleev answered L. Nilson’s letter of 23 May.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=244 IMG, text only
+- note: Editors’ narrative only. Also p. 242 IMG, Nilson wrote on beryllium chloride on 17 April NS, reply on 16 April OS. Different calendars explain the order.
+
+### L-L25-V8
+- claim: Meyer sent Mendeleev an offprint in the 1880 priority controversy according to the Russian editors.
+- class: act
+- source: Dobrotin et al., Letopis (1984), p. 226
+- type: H
+- quote: Оттиск своей статьи Л. Мейер послал Менделееву
+- translation (agent): Ottisk svoei stat’i L. Meier poslal Mendeleevu. L. Meyer sent an offprint of his article to Mendeleev.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=227 IMG, text only
+- note: The editors connect this to the response. No dated covering letter or independent receipt located here. Keep distinct from the printed dispute and award. The page is unnumbered, first leaf of commentary after p. 225.
+
+### L-L25-V9
+- claim: On 17 February OS 1886 Mendeleev answered Winkler’s 26 February NS letter by telegram.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 249
+- type: H quoting telegram
+- quote: что германий есть экасилиций
+- translation (agent): chto germanii est’ ekasilitsii. That germanium is eka-silicon.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=250 IMG, text only
+- note: Words in quotation marks in the editors’ account of the telegram. See V-3 on the two directions and date discrepancy. No manuscript seen.
+
+## V-3. Exchange table and supplementary ledger
+
+### L-L25-V10
+- claim: Lecoq says ignorance of the prediction probably helped him.
+- class: printed exchange
+- source: Lecoq de Boisbaudran, CR 81 no. 23, 6 Dec 1875, 1105, first print.
+- type: D
+- quote: j’ignorais la description faite par M. Mendeleeff des propriétés supposées de son métal hypothétique
+- translation (agent): I did not know M. Mendeleeff’s description of the supposed properties of his hypothetical metal.
+- edition opened: https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-12-06_81_23/page/n40/mode/1up IMG, leaf 41.
+- note: Improves P13 from OCR to IMG. He says he would have looked “dans les précipités formés par l’ammoniaque, et non, comme je l’ai fait, dans les solutions ammoniacales” (in the precipitates formed by ammonia and not, as I did, in the ammoniacal solutions). Also read his footnote on solubility and sensitivity. This is his counterfactual, not independent proof.
+
+### L-L25-V11
+- claim: Winkler sent Mendeleev an offprint with his letter dated 26 February 1886.
+- class: tie
+- source: Winkler to Mendeleev, quoted by Sztejnberg, Rev. CENIC Cienc. Quím. 53 special issue (2022), 103–119, pp. 110–111 after Makarenya (1966), p. 55.
+- type: D in H, indirect
+- quote: Позвольте мне препроводить Вам при сем отдельный оттиск
+- translation (agent): Pozvol’te mne preprovodit’ Vam pri sem otdel’nyi ottisk. Allow me to forward you herewith a separate impression.
+- edition opened: https://www.researchgate.net/publication/360608674 SEC, transcription. The salutation is not addressed to royalty, despite the English rendering.
+- note: Russian translation as reproduced. See also Letopis p. 248 IMG for date NS and enclosure, p. 249 for acknowledgment by telegram. No German manuscript read.
+
+### L-L25-V12
+- claim: The chroniclers distinguish the requested start of leave, 17 February OS 1869, from the journey.
+- class: date
+- source: Dobrotin et al., Letopis (1984), p. 109
+- type: H
+- quote: Отпуск был отсрочен.
+- translation (agent): Otpusk byl otsrochen. The leave was deferred.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=110 IMG, text only
+- note: Footnote 1 to 15 February. Their proposed departure is 1 March OS, p. 110. Contrast the table report on the separate date of printing.
+
+### L-L25-V13
+- claim: In the editors’ account Mendeleev left St Petersburg on 1 March OS 1869 and returned on 12 March OS.
+- class: act
+- source: Dobrotin et al., Letopis (1984), p. 110
+- type: H
+- quote: Выехал из Петербурга для обследования сыроварен.
+- translation (agent): Vyekhal iz Peterburga dlya obsledovaniya syrovaren. Left Petersburg to inspect cheese dairies.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=111 IMG, text only
+- note: This period includes the Society meeting on 6 March OS. The cause of his absence is not in the minutes. Do not infer a postal date from this reconstruction.
+
+### L-L25-V14
+- claim: The chronicle assigns news of Odling’s table to Savchenkov at the Society on 3 April OS 1869.
+- class: act
+- source: Dobrotin et al., Letopis (1984), p. 110
+- type: H
+- quote: узнал от Ф. Н. Савченкова
+- translation (agent): uznal ot F. N. Savchenkova. Learned from F. N. Savchenkov.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=111 IMG, text only
+- note: See also the dated addition 5 April OS. No personal act between Odling and Mendeleev. Check the original initials in the Russian proof if naming him.
+
+| Direction and date | Act and source | Classification |
+|---|---|---|
+| Meyer → Mendeleev, Karlsruhe, Dec 1869, in print 1870 | Annalen Suppl. VII 355 OCR, K68 pp. 10–11 IMG via F9. “im Wesentlichen identisch” (essentially identical, translation by agent) refers to the arrangement. Cites Zeitschrift p. 405 | D, use and judgement |
+| Mendeleev → Meyer, 1871 | The polemic belongs to [Berichte 4, 348–352](https://doi.org/10.1002/cber.187100401120). Letopis pp. 118 and 123 OCR assign writing to March and list the issue in December. The day and actual issue date are unconfirmed. [Gordin, n. 34](https://static1.squarespace.com/static/5275adb7e4b0298e6ac6bc86/t/52c0803de4b092fc88b7c7ef/1388347453259/Gordin-2012-MendeleevMeyer.pdf) locates the objection to relying on the German rendering at p. 351. First print not read | H SEC, printed dispute. Do not present as direct quotation |
+| Annalen Suppl. VIII, volume 1872, p. 138 | Cross-reference to Berichte 1871, 348. See P10 and K68 p. 45 IMG. Predict §7 and P10 disagree on whether the first-print note was read. Use K68 only | D via 1895 reprint. No named attack on Meyer in the note itself |
+| Meyer and Mendeleev, 1880 | K68 editorial note to p. 119 OCR points to Berichte 13, 259, 1796 and 2043. Letopis pp. 205 OCR and 226 IMG give 4 April OS for composition of Mendeleev’s reply and identify his pp. 1796–1804. [Publisher record](https://onlinelibrary.wiley.com/doi/10.1002/cber.188001302136/abstract). Gordin n. 34 locates Meyer’s response on the difficulty of checking Russian in Chemical News 43 (1881), 15 | H SEC and REC. No immediate rejoinder by Meyer in 1871–72 located. Separate offprint report V8 |
+| Lecoq → Academy, Paris, 20 Sept 1875, Mendeleev → Academy, 22 Nov, Lecoq → Academy, 6 Dec | CR 81 pp. 493, 971 and 1105 IMG (P11, P12, V10). Mendeleev suspects eka-aluminium before the 1876 density measurement | D, printed exchange. [Balarew p. 40](https://d-nb.info/1321554257/34#page=4) SEC reports a letter. No such text found. V4 is later |
+| Richter → Winkler, Breslau 25 Feb 1886, Mendeleev → Winkler, Petersburg 26 Feb NS, Meyer → Winkler, Tübingen 27 Feb | P18, Winkler 1886 pp. 182–183 OCR/IMG. “D. Mendelejeff, Brief, St. Petersburg, d. (14.) 26. Febr. 1886.” (letter, St Petersburg, 14/26 February, translation by agent). Volatility is the reservation. A recipient’s printed account | D concerning receipt and content. Neither manuscript nor literal text of this outward letter located. Letopis 248 dates a possible cadmium analogy letter 15 Feb OS, one day later. Do not conflate |
+| Winkler → Mendeleev, 26 Feb NS, reply by telegram 17 Feb OS | V11 and V9. A separate incoming letter on the same Gregorian day as the date in Winkler’s footnote | Tie by letter and acknowledgment through published accounts. Sequence alone is no evidence that either letter of the 26th answers the other |
+| Winkler → Mendeleev, 5 Mar NS, reply 28 Feb OS | Letopis 249 IMG reports dispatch of argyrodite and thanks, then 7 Mar OS public display of samples | H, material exchange |
+| Others | No pre-1887 act with Newlands or de Chancourtois located. Odling via V14 only. The medals do not demonstrate joint work. The 1860 list alone is a place | No ties inferred from references, priority or attendance |
+
+**Correction to the task’s reference.** The [2020 paper, pp. 8–15](https://acshist.scs.illinois.edu/bulletin_open_access/v45-1/v45-1%20pp8-15.pdf#page=5) is Charles S. Weinert’s. His p. 12 supports 26 February for the letter from St Petersburg. Sztejnberg’s 2022 paper supplies text for the letter in the opposite direction. The Letopis bibliography, pp. 18–19 OCR, also identifies T. V. Volkova, Uspekhi khimii 13 (1944), 317–337, letters **to** Mendeleev including Lecoq, Winkler and Nilson. Article not retrieved. A collection of incoming letters cannot establish a specific outgoing density correction.
+
+## A. Life sheets
+
+V-4. [Mendeleev, Биографические заметки о Д. И. Менделееве](https://ru.wikisource.org/wiki/Биографические_заметки_о_Д._И._Менделееве_(Менделеев)) (Biograficheskie zametki o D. I. Mendeleeve, Biographical notes on D. I. Mendeleev, translation by agent), begun 2 September 1906 OS. R, SEC, year headings in a digital transcription of his own notes. No manuscript or first printed edition checked. The unstarred domestic dates taken OS, like the birth date checked against [the Academy archives](https://virtmus.arran.ru/?id=24D48C1F-89AC-4C09-9472-C51B5304F11E&q=ru%2Fpage). [Moscow State University](https://www.chem.msu.ru/rus/mendeleevia/04_bio/autobio.html) also transcribes the date in the list of siblings. V-2 supplies the extra dates marked H. The main register and its supplement give the weekdays and conversions of every day used.
+
+### V25-1. Dmitri Ivanovich Mendeleev
+
+| Date | Event | Source | Type | Read | Note |
+|---|---|---|---|---|---|
+| Sat 8 Feb 1834 NS (27 Jan OS) | Born, Tobolsk | V-4 family list and Academy archives | R + H | SEC | Place from Academy, date corroborated |
+| 1849 to 1855 | From Tobolsk via Moscow to Petersburg. Completed course at Main Pedagogical Institute in 1855 | V-4 sections 1846–50 and 1855–59 | R | SEC | Do not describe his institute as the university |
+| 10 Oct 1856 OS, 9 Jan 1857 OS, 1857/58 | Master’s degree at Petersburg, then docent. Taught organic chemistry | V-4 sections 1855–59, 1857/58 | R | SEC | Separate the qualification, appointment and teaching |
+| 9 Jan 1859 OS to 1861 | Sent abroad, then returned | V-4 section 1857/58 | R | SEC | Heidelberg arrival Sun 22 May 1859 NS, departure Tue 19 Feb 1861 NS, L59 IMG and L73 OCR, H. Not a continuous stay |
+| Wed 13 Jan 1864 NS (1 Jan OS) | Professor at the Technological Institute, staff docent of the university | V-4 1864 | R | SEC | “С 1 января профессор Технологического института.” S 1 yanvarya professor Tekhnologicheskogo instituta. From 1 January professor at the Technological Institute (translation by agent) |
+| 27 Feb and 31 Dec 1865 OS | Election as extraordinary professor of physical chemistry, then professor of technical chemistry | V-4 1865 | R | SEC | Avoid an undifferentiated first university professorship in 1867 |
+| Wed 30 Oct 1867 NS (18 Oct OS) | Transfer to chair of chemistry | V-4 1867 | R | SEC | He uses “кафедру химии” (kafedru khimii, chair of chemistry, translation by agent) |
+| 1868 | Russian Chemical Society. Draft read 1 Feb, founders’ assent 15 Feb, approval 26 Oct, first meeting 6 Nov, all OS | L107–108 | H | OCR | Editors report his election to the journal commission at the first meeting. No single foundation date substituted |
+| 1869 | Communication through Menshutkin and dated addition on Odling | Table T-3 and minutes p. 35 | D | IMG via table | The manuscript date and trip are separately evaluated below |
+
+### V25-2 to V25-8. Other persons
+
+First column of evidence in the notes identifies the contemporary record. Career dates supplied only by H are retained as research controls. Do not silently promote them into documentary scenes. No original appointment letters found in this search.
+
+| Person and date | Event | Source | Type | Read | Note |
+|---|---|---|---|---|---|
+| V25-2. Julius Lothar Meyer, born Varel 19 Aug 1830 | Karlsruhe Polytechnic 1868, Tübingen 1876 | [Deutsche Biographie, NDB and Bredig’s ADB](https://www.deutsche-biographie.de/118733419.html) | H | SEC | Add to ch21. D OCR signature, Annalen Suppl. VII, 364, Karlsruhe Dec 1869. D IMG, Hornung mount Tübingen 1883 |
+| V25-3. John Alexander Reina Newlands, born Southwark 26 Nov 1837 | Consulting analyst in London from 1864, chief chemist in James Duncan’s sugar refinery, Victoria docks, from 1868 | [ODNB](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581443053) | H | SEC | D IMG via F7, CN 13, 113 on meeting Thu 1 Mar 1866. Chemical Society speaker, no office inferred |
+| V25-4. Alexandre-Émile Béguyer de Chancourtois, born 20 Jan 1820 | Topography at École des Mines, Paris, geology chair 1875, died 14 Nov 1886 | [Annales des Mines archive](https://www.annales.org/archives/x/chancourtois.html) | H | SEC | Two notices differ on 1852/1862. Omit the disputed start date and use the signature form from F1, CR 54, 757 D IMG |
+| V25-5. William Odling, born Southwark 5 Sept 1829 | Studied at Guy’s Hospital, chemistry demonstrator in 1850. Waynflete Professor, Oxford 1872 | [ODNB](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581524035), [Darwin Correspondence](https://www.darwinproject.ac.uk/view/nameregs/nameregs_6453) | H | SEC | D via F5, QJS Oct 1864 pp. 642–648 IMG/OCR |
+| V25-6. Paul-Émile Lecoq de Boisbaudran, born Cognac 18 Apr 1838 | Spectroscopy of gallium, 1875 | [CTHS](https://cths.fr/an/savant.php?id=115362), V10, P11 | H then D | SEC then IMG | No chair assigned. His own account identifies the method |
+| V25-7. Lars Fredrik Nilson, 1840 | Extraordinary professor of analytical chemistry, Uppsala from 1878 | [NE](https://www.ne.se/uppslagsverk/encyklopedi/l%C3%A5ng/lars-fredrik-nilson) | H | SEC | 27 May in [secondary lead only](https://en.wikipedia.org/wiki/Lars_Fredrik_Nilson). D via predict, CR 88, 645–648 OCR. No inference that he first made the identification |
+| V25-8. Clemens Alexander Winkler, born Freiberg 26 Dec 1838 | Professor of chemistry at the Bergakademie, Freiberg, 1873 | [TU Freiberg](https://tu-freiberg.de/universitaet/geschichte/persoenlichkeiten-der-geschichte-der-bergakademie/clemens-alexander-winkler) | H | SEC | D IMG via P18, J. prakt. Chem. 34, 183, on the correspondence |
+
+## B. The stories tested
+
+| Account | Earliest attribution located or limit of search | Verdict |
+|---|---|---|
+| A train for the dairies on the table day | [Jensen, Bull. Hist. Chem. 32 (2007), 104](https://homepages.uc.edu/~jensenwb/reprints/143.%20Flu%20or%20Cheese.pdf), H SEC, traces scheduling to Kedrov 1957, English 1967, 28 and 32, and the explanation of absence to Kedrov 1974, 288. The illness version goes back at least to Menshutkin’s son, reported in 1908 and in Nature 133 (1934), 946 | L109–110, V12–13, defer the leave. They give 17 Feb OS = 1 Mar NS for work on the table, then **1 Mar OS** for departure and **12 Mar OS** for return. The two March dates are unstarred in this edition. No parenthesis reading 1 (12) March there. The trip would straddle the meeting, contrary to Jensen’s reading of the earlier account. Neither motive nor departure on the day of the table is supported by the 1869 minutes |
+| The table in a dream | [MSU account, n. 31](https://www.chem.msu.ru/rus/sirius/mendeleev-stamps.pdf) H SEC identifies A. A. Inostrantsev’s recollection, worked on in 1919, citing *Vospominaniya*, St Petersburg 1998, 144. This is a date of recollection and a located edition, not proof of a first print in either year | No contemporary corroboration found. Not supported by a print of 1869 |
+| Sorting written slips, or a game of patience | [Secondary attribution to Principles II (1905)](https://www.stem.org.uk/system/files/elibrary-resources/2016/02/Cat%2016.2%20pages.pdf) is unconfirmed. A search for “cards” in [Gutenberg vol. II](https://www.gutenberg.org/cache/epub/54210/pg54210-images.html) found no match. [Engeström](https://lchc.ucsd.edu/mca/Paper/Engestrom/Learning-by-Expanding.html) discusses Kedrov’s reconstruction. L129 OCR adopts the patience account. [Scerri](https://blog.oup.com/2012/08/how-exactly-did-mendeleev-discover-his-periodic-table-of-1869/) reports no surviving set | A set of written slips and playing an actual card game are different claims. First print unresolved, neither supported by a print of 1869 |
+| Karlsruhe supplied the idea | Gordin n. 15, H SEC, identifies the letter of 7 Sept OS 1860 to Voskresenskii and the later Faraday lecture. L70 OCR makes a strong claim about common weights contradicted by the contemporary record in ch21 | No contemporary testimony of forming the arrangement at Karlsruhe found. The 1879 introductions establish a different act. No tie inferred from the list in ch21 |
+
+Other priority tests use the detailed tables of F, P and T. A signed manuscript day is not automatically the day of distribution. The three named predictions are later than the first gaps. A classmate in a table can be chosen by properties, as the Te and I ordering shows. Do not assign sole priority from the joint award. For the actual response to Newlands use the meeting report, F7. A later discovery can require a revised assignment. No prediction of a noble gas read in the 1869 or 1871 texts.
+
+## C. Timeline
+
+Day-precision events, ordered by NS date within each group. L plus page means Letopis (V-2), H. Interpret a date only together with the source limits above. Where the original day is missing, see the month or year in the life sheets and exchange table. An empty OS field means that the source or the relevant technical report already gives NS. Each group starts a new count.
+
+### Main register
+
+| NS | Day | OS source | Days since preceding row | Event |
+|---|---|---|---:|---|
+| 1862-04-07 | Mon |  |  | de Chancourtois CR 54, 757 |
+| 1862-04-14 | Mon |  | 7 | Deville CR 54, F4 |
+| 1862-04-21 | Mon |  | 7 | de Chancourtois CR 54, 840 |
+| 1862-05-05 | Mon |  | 14 | de Chancourtois CR 54, 967 |
+| 1863-02-07 | Sat |  | 278 | Newlands CN 7, 70 reprint |
+| 1864-01-13 | Wed | 1864-01-01 | 340 | Technological Institute chair (R) |
+| 1864-01-13 | Wed | 1864-01-01 | 0 | University staff docent (R) |
+| 1864-07-30 | Sat |  | 199 | Newlands CN 10, 59 reprint |
+| 1864-08-08 | Mon |  | 9 | Newlands letter CN 10, 94 reprint |
+| 1864-08-20 | Sat |  | 12 | CN 10, 94 issue |
+| 1865-03-11 | Sat | 1865-02-27 | 203 | Election in physical chemistry (R) |
+| 1865-08-08 | Tue |  | 150 | Newlands letter CN 12, 83 |
+| 1865-08-18 | Fri |  | 10 | CN 12, 83 issue |
+| 1865-08-25 | Fri |  | 7 | CN 12, 94 issue |
+| 1866-01-12 | Fri | 1865-12-31 | 140 | Technical chemistry (R) |
+| 1866-03-01 | Thu |  | 48 | Chemical Society, Newlands |
+| 1866-03-09 | Fri |  | 8 | CN 13, 113 report |
+| 1866-03-14 | Wed |  | 5 | Newlands reply signed |
+| 1866-03-16 | Fri |  | 2 | CN 13, 130 issue |
+| 1867-04-15 | Mon |  | 395 | Paris, Kekulé L90 |
+| 1867-10-30 | Wed | 1867-10-18 | 198 | Transfer to chemistry chair (R) |
+| 1868-02-13 | Thu | 1868-02-01 | 106 | Draft statutes read L107 |
+| 1868-02-27 | Thu | 1868-02-15 | 14 | Founders approve statutes L107 |
+| 1868-11-07 | Sat | 1868-10-26 | 254 | Society statutes approved L108 |
+| 1868-11-18 | Wed | 1868-11-06 | 11 | First meeting L108 |
+| 1869-01-21 | Thu | 1869-01-09 | 64 | Printer contract meeting, minutes p. 35 |
+| 1869-02-22 | Mon | 1869-02-10 | 32 | Permission for journal, minutes p. 35 |
+| 1869-02-27 | Sat | 1869-02-15 | 5 | Leave application L109 |
+| 1869-03-01 | Mon | 1869-02-17 | 2 | Intended start of leave L109 |
+| 1869-03-01 | Mon | 1869-02-17 | 0 | Manuscript date per L109 |
+| 1869-03-13 | Sat | 1869-03-01 | 12 | Alleged circulation L110, disputed |
+| 1869-03-13 | Sat | 1869-03-01 | 0 | Leaves for inspection L110 |
+| 1869-03-18 | Thu | 1869-03-06 | 5 | Society meeting, minutes p. 35 |
+| 1869-03-24 | Wed | 1869-03-12 | 6 | Returns to Petersburg L110 |
+| 1869-04-01 | Thu | 1869-03-20 | 8 | Dairy report L110 |
+| 1869-04-09 | Fri | 1869-03-28 | 8 | Printer bill, Druzhinin via table |
+| 1869-04-15 | Thu | 1869-04-03 | 6 | Savchenkov on Odling L110 |
+| 1869-04-17 | Sat | 1869-04-05 | 2 | Russian paper footnote p. 76 |
+| 1869-05-20 | Thu | 1869-05-08 | 33 | Publication upper bound per Druzhinin |
+| 1869-09-04 | Sat | 1869-08-23 | 107 | Moscow congress per table |
+| 1875-08-27 | Fri |  | 2183 | Lecoq observation CR 81, 493 |
+| 1875-08-29 | Sun |  | 2 | Date inferred from day before yesterday, predict |
+| 1875-08-30 | Mon |  | 1 | Sealed note entered |
+| 1875-09-20 | Mon |  | 21 | Note opened CR 81, 493 |
+| 1875-11-22 | Mon |  | 63 | Mendeleev CR 81, 969 |
+| 1875-12-06 | Mon |  | 14 | Lecoq CR 81, 1105 |
+| 1876-03-06 | Mon |  | 91 | Lecoq note deposited CR 82, 1037 |
+| 1876-05-01 | Mon |  | 56 | Gallium density CR 82 |
+| 1876-09-18 | Mon |  | 140 | Gallium density CR 83 |
+| 1877-09-06 | Thu |  | 353 | Conversation including Cleve L167 |
+| 1879-01-23 | Thu | 1879-01-11 | 504 | Samples from Lecoq shown L189 |
+| 1879-03-24 | Mon |  | 60 | Arrival in Rome L190 |
+| 1879-03-24 | Mon |  | 0 | Nilson, CR 88, 645 |
+| 1879-03-25 | Tue |  | 1 | Cannizzaro introductions L190 |
+| 1879-08-18 | Mon |  | 146 | Cleve, CR 89, 419 |
+| 1879-08-19 | Tue |  | 1 | Cleve to Mendeleev L191 |
+| 1879-09-12 | Fri | 1879-08-31 | 24 | Reply draft L199 |
+| 1880-04-16 | Fri | 1880-04-04 | 217 | Mendeleev priority reply written L205 |
+| 1880-04-30 | Fri |  | 14 | Meyer, Chemical News 41, 203 via Gordin n. 45 |
+| 1882-11-30 | Thu |  | 944 | Royal Society anniversary meeting 301, 329 |
+| 1883-01-11 | Thu |  | 42 | Meyer portrait on mount ch21 |
+| 1884-04-17 | Thu |  | 462 | Nilson on beryllium L242 |
+| 1884-04-28 | Mon | 1884-04-16 | 11 | Reply L242 |
+| 1884-05-23 | Fri |  | 25 | Nilson asks return of sample L243 |
+| 1884-09-26 | Fri | 1884-09-14 | 126 | Answer to Nilson L243 |
+| 1886-02-06 | Sat |  | 498 | Germanium discovery L248 |
+| 1886-02-25 | Thu |  | 19 | Richter to Winkler JPC 182 |
+| 1886-02-26 | Fri | 1886-02-14 | 1 | Mendeleev to Winkler per Winkler JPC 183 |
+| 1886-02-26 | Fri |  | 0 | Winkler to Mendeleev L248 |
+| 1886-02-27 | Sat |  | 1 | Meyer to Winkler JPC 183 |
+| 1886-02-27 | Sat | 1886-02-15 | 0 | Cadmium analogy letter per L248, date flag |
+| 1886-03-01 | Mon | 1886-02-17 | 2 | Telegram to Winkler L249 |
+| 1886-03-05 | Fri |  | 4 | Winkler on argyrodite L249 |
+| 1886-03-12 | Fri | 1886-02-28 | 7 | Thanks for argyrodite L249 |
+| 1886-03-19 | Fri | 1886-03-07 | 7 | Argyrodite shown L249 |
+| 1886-04-17 | Sat |  | 29 | Winkler, further properties L250 |
+| 1886-04-21 | Wed | 1886-04-09 | 4 | Reply on sulfides L250 |
+| 1886-05-20 | Thu |  | 29 | Newlands, Chemical Society, JPC 196 |
+| 1886-11-14 | Sun |  | 178 | de Chancourtois, death (H) |
+
+### Earlier dates
+
+| NS | Day | OS source | Days since preceding row | Event |
+|---|---|---|---:|---|
+| 1820-01-20 | Thu |  |  | de Chancourtois, birth (H) |
+| 1829-09-05 | Sat |  | 3516 | Odling, birth (H) |
+| 1830-08-19 | Thu |  | 348 | Meyer, birth (H) |
+| 1834-02-08 | Sat | 1834-01-27 | 1269 | Mendeleev, birth (R) |
+| 1837-11-26 | Sun |  | 1387 | Newlands, birth (H) |
+| 1838-04-18 | Wed |  | 143 | Lecoq, birth (H) |
+| 1838-12-26 | Wed |  | 252 | Winkler, birth (H) |
+| 1840-05-27 | Wed |  | 518 | Nilson, birth (H) |
+| 1856-10-22 | Wed | 1856-10-10 | 5992 | Mendeleev, St Petersburg master’s degree (R) |
+| 1857-01-21 | Wed | 1857-01-09 | 91 | Mendeleev, docent (R) |
+| 1859-01-21 | Fri | 1859-01-09 | 730 | Overseas assignment (R) |
+| 1859-05-22 | Sun |  | 121 | Heidelberg arrival L59 |
+| 1860-09-03 | Mon |  | 470 | Karlsruhe opens (chapter 21) |
+| 1860-09-05 | Wed |  | 2 | Karlsruhe ends (chapter 21) |
+| 1860-09-19 | Wed | 1860-09-07 | 14 | Letter to Voskresenskii (Gordin n. 15) |
+| 1861-02-19 | Tue |  | 153 | Leaves Heidelberg L73 |
+
+### Evidence written later
+
+| NS | Day | OS source | Days since preceding row | Event |
+|---|---|---|---:|---|
+| 1889-06-04 | Tue |  |  | Faraday lecture retrospective |
+| 1906-09-15 | Sat | 1906-09-02 | 6311 | Autobiographical notes begun, 13 day offset |
+
+## D. Image register
+
+I searched all earlier ch*/img/MANIFEST.md files. Reuse Meyer in chapter 21. The other hits (e.g. a St Petersburg imprint) do not depict the persons or the institution wanted. Each retained row passes tests b–e individually. Source is neither jstor-* nor Gallica/BnF, status does not rest on US publication alone and no CC licence or CC0 applies. Test a is shown in the last column. A means original nineteenth-century print, no licence or rights field in metadata, age rule. G means Google, NOT_IN_COPYRIGHT, age rule, Google use request flagged. PDM means Public Domain Mark 1.0. K68 = Seubert’s 1895 reprint, not the Annalen. Read the article and page identifications with the three technical reports. Each IA leaf and viewer pair independently matched byte for byte here at nominal width 1000. The numbers after the colon are actual pixels of those files. Local copies are under the chapter scratch directory, lives/ID_leafN.jpg.
+
+| Maker, subject, print, printed page | IA id and viewer | leaf / n : pixels | test a |
+|---|---|---|---|
+| Newlands, Octaves, CN 12 (1865), 83 | [chemicalnewsand00sgoog](https://archive.org/details/chemicalnewsand00sgoog/page/n403/mode/1up) | 404 / 403 : 2040×2823 | G |
+| Chemical Society proceedings, CN 13 (1866), 113 | [chemicalnewsand48unkngoog](https://archive.org/details/chemicalnewsand48unkngoog/page/n123/mode/1up) | 124 / 123 : 2063×2831 | G |
+| Mendeleev, German abstract (1869), 405 | [bub_gb_tRI0AAAAIAAJ](https://archive.org/details/bub_gb_tRI0AAAAIAAJ/page/n411/mode/1up) | 411 / 411 : 1533×2500 | PDM, Google |
+| Mendeleev, conclusions (1869), 406 | [bub_gb_tRI0AAAAIAAJ](https://archive.org/details/bub_gb_tRI0AAAAIAAJ/page/n412/mode/1up) | 412 / 412 : 1531×2500 | PDM, Google |
+| Meyer, text of 1870, reprint K68 (1895), 10 | [dasnatrlichesys00seubgoog](https://archive.org/details/dasnatrlichesys00seubgoog/page/n12/mode/1up) | 13 / 12 : 2844×4502 | G |
+| Meyer, table of 1870, K68 (1895), 11 | [dasnatrlichesys00seubgoog](https://archive.org/details/dasnatrlichesys00seubgoog/page/n13/mode/1up) | 14 / 13 : 2844×4502 | G |
+| Mendeleev, historical note, K68 (1895), 45 | [dasnatrlichesys00seubgoog](https://archive.org/details/dasnatrlichesys00seubgoog/page/n47/mode/1up) | 48 / 47 : 2844×4502 | G |
+| Mendeleev, predictions, K68 (1895), 95 | [dasnatrlichesys00seubgoog](https://archive.org/details/dasnatrlichesys00seubgoog/page/n97/mode/1up) | 98 / 97 : 2856×4502 | G |
+| Odling, QJS (1864), 643 | [sim_journal-of-science_1864-10_1_4](https://archive.org/details/sim_journal-of-science_1864-10_1_4/page/n56/mode/1up) | 56 / 56 : 1040×1596 | A |
+| Meyer, six-family table (1864), 137 | [b22371333](https://archive.org/details/b22371333/page/n142/mode/1up) | 145 / 142 : 1093×1966 | PDM |
+| de Chancourtois, CR (1862), 757 | [comptes-rendus-hebdomadaires-academie-des-sciences_1862-04-07_54_13](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1862-04-07_54_13/page/n8/mode/1up) | 9 / 8 : 1134×1530 | A |
+| Winkler, the letters, J. prakt. Chem. (1886), 183 | [sim_journal-fuer-praktische-chemie-1834_1886_34](https://archive.org/details/sim_journal-fuer-praktische-chemie-1834_1886_34/page/n192/mode/1up) | 192 / 192 : 1371×2154 | A |
+| Lecoq, CR (1875), 493 | [comptes-rendus-hebdomadaires-academie-des-sciences_1875-09-20_81_12](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-09-20_81_12/page/n8/mode/1up) | 9 / 8 : 1322×1794 | A |
+| Lecoq, reply, CR (1875), 1105 | [comptes-rendus-hebdomadaires-academie-des-sciences_1875-12-06_81_23](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-12-06_81_23/page/n40/mode/1up) | 41 / 40 : 1384×1798 | A |
+| Royal Society, President’s Address of 1882, 329 | [per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34/page/n350/mode/1up) | 350 / 350 : 1223×1961 | A |
+
+Portrait and facsimile candidates. Same b–e tests. Dimensions are from the Commons file records where the original file returned 429, marked REC. The modern text licence in the site footer never supplies the licence for an object.
+
+| Candidate | Date, maker, source | Ruling |
+|---|---|---|
+| [Mendeleev](https://commons.wikimedia.org/wiki/File:Medeleeff_by_repin.jpg) 836×1000 | Ilya Repin, 1885, d. 1930 per file. Faithful reproduction, PD-Art, PD-old-95-expired and PDM | Retain. Successful retry through Special:FilePath, lives/sMedeleeff_by_repin.jpg |
+| [Meyer](https://commons.wikimedia.org/wiki/File:Lothar_Meyer_1883.jpg) 693×1033 | Wilhelm Hornung, Tübingen 11 Jan 1883, PD-old-100, PDM | Reuse ch21/img/meyer-portrait-hornung-1883.jpg |
+| [1869 sheet](https://commons.wikimedia.org/wiki/File:1869-periodic-table.jpg) 1067×1312 | Mendeleev, reproduction from unidentified book. File itself marked PD-old-100-expired and PDM | Retain **as reproduction only**. See table, P-S. No visible date. Do not assign the day from the reproduction |
+| [Newlands](https://commons.wikimedia.org/wiki/File:John_Alexander_Reina_Newlands.jpg) 240×330 REC | PD-old, PDM, photographer unknown. The date is the 2007 upload. | Hold. No original source or firm date. The file’s life dates also disagree with ODNB |
+| [de Chancourtois](https://commons.wikimedia.org/wiki/File:Alexandre-Emile_Béguyer_de_Chancourtois.jpg) 250×352 REC | PD-old and PDM, no maker or date verified | Hold for reliable identification |
+| [Odling](https://commons.wikimedia.org/wiki/File:WilliamOdling.jpg) 261×404 | Unknown photographer, before 1905 per file, source Twitter, PD-Art, PD-old-70, PDM | Hold. No demonstrated date before 1900 |
+| [Lecoq](https://commons.wikimedia.org/wiki/File:Lecoq_de_Boisbaudran.jpg) 200×230 | Unknown maker, before 1912 per file, public domain in country of origin, PDM | Hold for same reason |
+| [Nilson](https://commons.wikimedia.org/wiki/File:Nilson_Lars_Fredrik.jpg) 386×469 REC | JCS 77 plate between 1276 and 1277, 1900, attributed to Otto Petterson | Exclude, US-only mark and print too late |
+| [Winkler](https://commons.wikimedia.org/wiki/File:Winkler_Clemens.jpg) 189×259 REC | Edgar Fahs Smith collection, c. 1895, maker absent | Exclude, PD-US only |
+| [Twelve Collegia](https://commons.wikimedia.org/wiki/File:HallwayTwelveCollegiaJune2009.JPG) 3264×2448 REC | M. A. Wilson, 2009, PD-self | Exclude, modern. Commons searches on Imperial university and embankment photochrom found no reliable pre-1900 depiction of his workplace |
+| [Mendeleev in 1885](https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev_in_1885.jpg) 429×510 REC | Pixel 17, 2021 version | Exclude, CC BY-SA 2.0 |
+| Journal of the Russian Chemical Society, 1869, pp. 35, 60 and 70, PDF indices 45, 70, 80 (table P-R) | Society and Mendeleev, third-party Google PDF on cdn.infourok.ru, no verified source identifier | Hold, reading copies only. For the German print use pp. 405–406 above |
+
+The 1871 paper is represented by K68. The Hathi first-print text does not supply a plate. The Repin and Hornung portraits and the sheet have different evidentiary functions. The first two identify the sitters years later. The last illustrates the arrangement only.
+
+## 9. Proposed episodes
+
+1. Begin with the distinction left open by 24.8. L109 distinguishes the proposed journey and the dating of the work on the table. Use the 1869 record for what Menshutkin actually did.
+2. Carry the gallium comparison to p. 1105. Show the precipitate/solution choice. Change from an analogy about an unmeasured density to the question which oxide formula justifies the scandium comparison. Let the reader hear Cleve’s reported confidence and Mendeleev’s conditional draft.
+3. Put the President’s 1882 example of seven positions between scandium and Winkler’s letters. The medal account rewards classification. The subsequent correspondence exposes uncertainty in assigning a new substance.
+
+## 10–11. Not found, exclusions and routes
+
+- Searches in the 1984 PDF through the relevant entries (Russian stems for Kekulé, Cannizzaro, Boltzmann, Maxwell, Clausius, Newlands, de Chancourtois, Odling, Cleve, Lecoq, Nilson and Winkler), and English searches on visits and correspondence. No supported act found for Boltzmann, Maxwell or Clausius with Mendeleev by 1886. A negative word search is fallible. No direct proof of a period-law discussion with Kekulé or Cannizzaro.
+- Berichte 1871 and 1872 searches by title and year at IA returned empty. The 1871 DOI failed to open in the web reader. Digitization catalogue hits did not provide a readable original. Gordin and the editorial note are used for the dispute, no unauthenticated German quotation. The supposed immediate reply of Meyer, first printing of the dream or patience stories and private density correction remain unverified. No autograph of the 1886 correspondence. The 2020 DOI did not open directly, journal PDF found independently.
+- IA metadata, OCR, numbered page and leaf JPEGs, the full Russian chronicle via imwerden, the authors’ hosted papers and file descriptions on Commons worked. Several original image requests returned 429 after retry. The 1885 portrait opened via Commons Special:FilePath. The third-party Russian journal and all later historical papers are text only. Dates are computed in dates.py, with independent Julian day checks. timeline.py sorts events and checks the President’s table. Neither script proves the accuracy of a historical attribution.
+
+
+## BRIEFS of the chapter 25 step 6 agents
+
+### BRIEF-common.md
+
+# Common brief for the step 6 work (chapter 25, "Mendeleev: the periodic law", order key 1869; also 1862, 1864, 1865, 1870, 1871, 1875, 1879, 1886)
+
+Written by S6a on 2026-12-19. Model of form: the files of chapter 24 (`.ignore/step6/ch24/BRIEF-common.md`, `BRIEF-paper.md`, `TASK-*.md`) and of chapter 23. **This file governs where it differs from them.** Work one task at a time. Read "25" for "24", "ch25" for "ch24", ledger prefix `L25-`, lives prefix `V25-`.
+
+**Parts of the chapter 23 brief that apply unchanged (read them first, in pieces of about 150 lines):** `.ignore/step6/ch23/BRIEF-common.md` sections "Hard rules" (1 to 11), "Labels", "The four classes that join two persons", "General rules", "Format of a ledger row", "Access route"; and `.ignore/step6/ch23/BRIEF-paper.md` (the report form, the extra rules, the page map, the symbol table). Not unchanged: the lists "What S6a found", "Traps", "Priority", "Fences" and the ids (below). Also read `.ignore/step6/ch24/BRIEF-common.md` for the order of work; its chapter 24 content is not for you.
+
+**What S6a opened.** No page image. S6a called `https://archive.org/advancedsearch.php` for 10 queries on 2026-12-19 (client name "book-research-client/1.0") and read the entry of the chapter, the step 5 rows and the end of chapter 24. Send no personal data in any request.
+
+## The chapter (`CHAPTER-LIST.md` lines 393 to 405)
+
+Question: do the atomic weights put the elements in one order? Years: 1869; also 1862, 1864, 1865, 1870, 1871, 1875, 1879, 1886. Persons: core Mendeleev; supporting L. Meyer, Newlands, de Chancourtois, Odling; brief Lecoq de Boisbaudran, Winkler, Nilson. Depends on chapters 12 (Dulong and Petit: the heat of atoms) and 21 (Cannizzaro and the congress of Karlsruhe). Gives: a place with no element, to chapter 32 (argon). Main results of the entry: (1) the table of 17 February 1869 and the eight conclusions [regularity with no derivation; stays as data]; (2) the predictions of 1871 for three elements [regularity used for a prediction]. Inputs, parallels, tests: the tests of the predictions in 1875, 1879 and 1886 (Lecoq de Boisbaudran, Nilson, Winkler) [measured findings of other persons]; de Chancourtois 1862; Odling 1864; Newlands 1863 to 1866; L. Meyer's curve of atomic volumes, 1870. Result ids (entry): `B:Mendeleev:R1`, `R2`, `R3` (3 ids). R4 and R5 of Mendeleev (absolute boiling temperature; the gas equation) belong to chapter 26 (fence). Visitor tie of the entry: none with a core person of a different chapter; Mendeleev and L. Meyer: dispute in print (same chapter); Mendeleev heard Cannizzaro at Karlsruhe: not a tie. Sources line of the entry: OCR (the German abstract of 1869, p. 405; the paper of 1871 in a reprint); NO (the sheet of 17 February 1869, the Russian papers): **step 6 must open them or say "not found" with the searches.**
+
+### The step 5 rows (claims of one agent; test each at the page; `EVIDENCE.md` lines 3004 to 3030 and 3095 to 3110)
+
+- P1 sheet, dated 17 Feb. 1869 OS (1 March NS), "Опыт системы элементов, основанной на их атомном весе и химическом сходстве": one printed sheet [R]; no scan found by step 5.
+- P2 the Russian paper, read 6 March 1869 OS (18 March NS) by N. Menshutkin [R], "Соотношение свойств с атомным весом элементов", Журнал Русского химического общества 1 (1869) pp. 60 to 77 [C Giunta]; no scan found.
+- P3 the German abstract, "Ueber die Beziehungen der Eigenschaften zu den Atomgewichten der Elemente", Zeitschrift für Chemie 12 (N.F. 5) (1869) pp. 405 to 406 [S: `bub_gb_tRI0AAAAIAAJ`; K68]. R1: the table by rising weight in vertical rows; lines seen: Ti = 50, Zr = 90, ? = 180; V = 51, Nb = 94, Ta = 182; Cr = 52, Mo = 96, W = 186; Be = 9.4, Mg = 24, Zn = 65.2, Cd = 112; Al = 27.4, ? = 68. "? = 45" in the K68 reprint; Giunta's transcription gives "? = 70" after Si: **test at the page**. R2: conclusion 1 ("zeigen eine stufenweise Abänderung in den Eigenschaften") and conclusion 6 ("die Entdeckung noch vieler neuen Elemente ... von 65-75"). The German says "stufenweise" where the Russian has the word for "periodic" [R]: test.
+- P4 1871, "Die periodische Gesetzmässigkeit der chemischen Elemente", Annalen der Chemie und Pharmacie, VIII. Supplementband, pp. 133 to 229 ("Aus dem Russischen von Felix Wreden"); step 5 saw it only in the reprint K68 (Ostwald's Klassiker 68, 1895, ed. Seubert: test its id and its status). R3: the name "periodic"; Eb (eka-boron, "ungefähr Eb = 44"), Ea (eka-aluminium, 68), Es (eka-silicon, 72) with the properties of oxides and chlorides; changes of the weights of In, U, Ce. The range "133 to 229" against "133 to 239" in Giunta's heading: test.
+- P5 1871, the Russian paper "Естественная система элементов и применение её к указанию свойств неоткрытых элементов", Журнал Русского химического общества 3: pages not found.
+- Other persons (step 5 `[C]`/`[R]`): de Chancourtois, Comptes rendus 54 (1862) pp. 757 to 761, 840 to 843, 967 to 971 (the "vis tellurique"; `comptes-rendus-hebdomadaires-academie-des-sciences_1862-...` issues exist on archive.org: see the id pattern below); Newlands, Chemical News 7, 70 to 72 (1863); 10, 59 to 60 (30 July 1864); 12, 83 (18 Aug. 1865, "Law of Octaves"); 13, 130 (1866); Odling, Quarterly Journal of Science 1 (1864) pp. 642 to 648; L. Meyer, *Die modernen Theorien der Chemie* (Breslau 1864: chapter 21 holds pp. 33, 42, 52, 106 and a photograph) and Annalen, VII. Supplementband (1870) pp. 354 to 364, plate III (atomic volume against atomic weight) [S: K68]; Lecoq de Boisbaudran, gallium, Comptes rendus 81 (1875); Nilson, scandium (1879, Berichte der Deutschen Chemischen Gesellschaft, and Comptes rendus); Winkler, germanium (J. prakt. Chem. 34 (1886) and Berichte 19 (1886)): all `[R]`, none read.
+
+## What earlier chapters hold (reuse; do not reopen) and what chapter 24 hands on
+
+- **Chapter 24** ends (24.8, Consequence) on Boltzmann, Maxwell and the next chapter: it says that the date 17 February 1869 is "of the old or the new style, which chapter 25 must state", and that no tie between a person of chapter 24 and Mendeleev was found. Take no fact of chapter 24 into chapter 25 beyond that hand-over.
+- **Chapter 21** (`ch21/chapter21.md`): Cannizzaro's Sunto (1858), the congress of 3 to 5 Sept. 1860 (Mendeleev and L. Meyer are names on the attendance list: a place, not a tie; the prints of 1860 do not name them: 21.433), Lothar Meyer's book of 1864 (pp. 33, 42, 52, 106; section 21.8 part 3; a photograph of Meyer, Fig. 21.6, `ch21/img`), and the Faraday Lecture of 1872 (Cannizzaro). The words "peso atomico", the unit of half a molecule of hydrogen, the weights of the metals by specific heat. Chapter 21 says that no document of the time says that the congress fixed one set of weights: do not say it in chapter 25.
+- **Chapter 12** (`ch12/chapter12.md`): Dulong and Petit (1819): the product of the weight and the specific heat; Berzelius's weights as their data. Reuse by reference.
+- **Chapters 9, 10, 14:** Dalton's weights, Avogadro's hypothesis, Regnault's heats. Reuse by reference when the weights of 1869 need them.
+
+## Fences (do not read, do not search; take a date from `CHAPTER-LIST.md` and write "chapter N: date only")
+
+- Chapter 26 (Mendeleev's "absolute boiling temperature" of 1861 and the gas equation of 1874: "chapter 26: name only"; Andrews 1869). Chapter 32 (argon; Ramsay; Mendeleev's view of argon as N3 in 1895; the groups of the noble gases: "chapter 32: date only"). Chapter 30 (ions) and chapter 36 to 38 (atomic structure, Moseley 1913: not in this book beyond chapter 39's date).
+- Later periodic tables (Mendeleev's table of 1871 in the Annalen is in this chapter; the long form, Werner 1905, Moseley 1913, atomic number): not sources. Mendeleev's *Principles of Chemistry* (1868 to 1871; the English translation 1891, `principlesofchem0001dmen`) is a source only for a sentence of Mendeleev on his own table (label R, and say so).
+- Do not write the life of Mendeleev beyond 1860 to 1887 (dates only from his own text or a document).
+
+## Decisions of S6a (2026-12-19; pipeline rule 8)
+
+1. **Four tasks.** `table` (R1, R2: the sheet, the Russian paper of 1869, the German abstract, the eight conclusions), `predict` (R3: the paper of 1871 and the three tests of 1875, 1879, 1886), `forerunners` (de Chancourtois, Newlands, Odling, L. Meyer 1864 and 1870: the papers of other persons that the entry lists as inputs), `lives` (lives, timeline, ties, the dispute of Mendeleev and Meyer, images). Each result id is in exactly one task.
+2. **Two calendars.** Russian prints of 1869 use the Julian calendar (OS), 12 days behind the Gregorian (NS) in the 19th century. For each date: write the date as printed with "OS" or "NS" (state which the print uses and how you know), the NS date, and the weekday computed by Python from the NS date. S6a computed (to be checked): 17 Feb. 1869 OS = Monday 1 March 1869 NS; 6 March 1869 OS = Thursday 18 March 1869 NS; 27 Jan. 1834 OS = Saturday 8 Feb. 1834 NS [R]. A Western print (Zeitschrift für Chemie, Comptes rendus, Annalen) uses NS: do not shift its dates.
+3. **The first printing is the print of the time.** The German abstract (1869) is a print of the time (Berlin); the sheet and the Russian paper are the first Russian prints. A later reprint (K68, 1895; Kedrov 1958; Giunta's web transcriptions; translations in English) is a reprint or a translation: use text only for what the first print does not give, label SEC or R, and say so. Giunta's pages (web.lemoyne.edu) and Jensen's translations are in copyright or of unknown status: text only, short pieces, never an image.
+4. **"Periodic" is not in the first print of the table.** Test it. The abstract of 1869 has "stufenweise Abänderung"; the name "periodische Gesetzmässigkeit" is in the title of 1871. Record where each word first stands in each print and say "not found" for what the print does not use.
+5. **A table is data.** The entry classes the table as "regularity with no derivation". For each statement of the print (each conclusion), class it: a count (an arithmetic fact about numbers printed in the table), a claim of regularity, a prediction, a correction of a weight. Test each count by exact arithmetic on the numbers printed (the differences of weights in a row or a column; the mean of the neighbours).
+
+## Traps of 1862 to 1886 (each can make a number, a word or a date wrong)
+
+1. **Calendar** (decision 2). 2. **Atomic weights of 1869.** The print's weights are not the modern ones, and some are not Cannizzaro's (the equivalent-weights of the older practice: Be = 9.4 or 14, Y, In, U, Ce, Cu = 63.4, Ag = 108, Te = 128 in the table against 123 to 126 in the text): copy each weight as printed with its element symbol; record the units (H = 1, O = 16?). 3. **The symbols.** Mendeleev's 1869 table uses "?" and numbers; the 1871 table uses empty cells with "-" and the names Eb, Ea, Es (written "Ekabor", "Ekaaluminium", "Ekasilicium"): copy as printed. 4. **Words.** "Atomgewicht", "Aequivalent", "Gruppe", "Reihe", "Periode", "Familie", "Analogie", "stufenweise", "periodisch": record the first print in which each is used and the thing it means. 5. **Order exceptions.** Te and I (the weight of Te above that of I), Co and Ni, Ar and K (later): the 1869 print shows what it does with Te and I: copy it. 6. **Predicted values and found values.** Take the predicted value from the first print that gives it (1871; for the weight 1869), and the found value from the paper of the finder, with its page, its date and its unit; the later table of "predicted against found" in textbooks is not a source. 7. **Who said what first.** The story "Lecoq did not know the prediction, and Mendeleev corrected his density of gallium" (4.7 then 5.935 against 5.9): test at the prints of 1875 (Comptes rendus 81); record who wrote to whom, the dates and the numbers. 8. **Forerunners.** Newlands's "octaves" (1865; the Chemical Society's meeting of March 1866) and de Chancourtois's helix (1862): copy the numbers and the words of each print; a citation is never a tie; say what each print does not contain (a gap, a prediction, a correction of a weight). 9. **Priority dispute.** Mendeleev and Meyer, 1869 to 1872: each side is a print (Meyer in the Annalen 1870; Mendeleev in the Annalen 1871 and Berichte): find the prints, the dates and what each claims; a dispute in print is a printed exchange, not a tie. 10. **Weekdays.** Compute each by Python (decision 2).
+
+## Priority and usual stories (test each at a document; report "not supported" when the document does not say it)
+
+1. "Mendeleev made the table of the elements on 17 February 1869 (OS) and predicted three elements." Test: the date on the sheet (does the sheet carry a date? a catalogue date is not a print), what the abstract says in conclusion 6 (the weights 65 to 75, not three named elements), and the three predictions with numbers in 1871 only.
+2. "The table is ordered by atomic weight, and the exceptions are decided by chemical properties." Test: the print's own sentence on Te and I; the order of the columns.
+3. "Meyer had the table first / at the same time." Test: Meyer 1864 (six families; the table of p. 137 of the book of chapter 21: the numbers), Meyer 1870 (the curve), and each side's first citation of the other.
+4. "Newlands's octaves were laughed at." Test: the minutes of the Chemical Society, March 1866 (Chemical News 13, p. 113?): copy the sentence; if not found, "not found".
+5. "Gallium, scandium and germanium confirmed the predictions with density and weight." Test: the prints of the finders: the numbers as printed; whether each finder names Mendeleev; who first says that the new element is the predicted one (the finder or Mendeleev).
+6. "Mendeleev left gaps and corrected weights: the table predicted the noble gases." Test only to say what the table of 1869 and 1871 has in place of a noble gas: nothing (chapter 32: date only).
+
+## Page links and archive ids tested by S6a (metadata only)
+
+- Zeitschrift für Chemie 1869: `bub_gb_tRI0AAAAIAAJ` (a Google scan; metadata says "Zeitschrift für Chemie", 1869; test the volume and p. 405; the abstract is in "Nr. 13", 1869).
+- Comptes rendus of 1862: issues on archive.org with ids `comptes-rendus-hebdomadaires-academie-des-sciences_1862-MM-DD_54_N` (found: 54, 7 on 1862-02-24; 54, 9 on 1862-03-10; 54, 12 on 1862-03-31; 54, 13 on 1862-04-07; 54, 16 on 1862-04-28; 55, 17 on 1862-10-27; 55, 19 on 1862-11-10): the pages 757 to 761, 840 to 843 and 967 to 971 of vol. 54 are in the issues of April and May 1862 (find by the printed page; test). Comptes rendus of 1875: `..._1875-07-12_81_2`, `1875-07-26_81_4`, `1875-08-23_81_8`, `1875-08-30_81_9`, `1875-10-04_81_14` (vol. 81, July to Dec. 1875: gallium is of Aug. to Nov. 1875: find the issues; test).
+- Chemical News: `chemicalnewsand06croogoog` is vol. 11 (1865) only; find vols. 7 (1863), 10 (1864), 12 (1865), 13 (1866). Quarterly Journal of Science 1864: `sim_journal-of-science_1864_1_contents` (contents only: find the volume). The Annalen der Chemie und Pharmacie Supplementbände VII (1870) and VIII (1871): not found by title search; try Wikisource, Gallica (text only, never an image), Zenodo copies, Google scans by Exa. Mendeleev's *Principles of Chemistry*: `principlesofchem0001dmen`, `principleschemi01lawsgoog`.
+- Zobodat and Gallica: image use forbidden (hard rule 1: Gallica/BnF and Zenodo CC0 are text only); the Russian journals: try the Exa fetch tool, ru.wikisource, the Russian State Library, archive.org full-text search.
+- Scratch folder: `~/AppData/Local/Temp/claude/s/ch25/<name>/` (make it). Scripts: `code/ch25/step6-checks/<name>/`. Reports: `.ignore/step6/ch25/ch25-<name>.md`, part files in `.ignore/step6/ch25/parts-<name>/`.
+
+
+### BRIEF-paper.md
+
+# Brief for the paper tasks of chapter 25 (tasks `table`, `predict`, `forerunners`; task `lives` reads it for its paper items)
+
+The brief for the paper tasks of chapter 23 applies unchanged: `.ignore/step6/ch23/BRIEF-paper.md` (all of it; read it in pieces of about 150 lines, then `BRIEF-common.md` of this folder). Read "25" for "23" and "ch25" for "ch23". Changes for chapter 25:
+
+1. **The results are tables of data, a count and a prediction by interpolation; no derivation, no experiment of Mendeleev's own.** For each statement the print makes, class it (BRIEF-common decision 5) and test each count on the numbers printed, by exact arithmetic (Python `fractions`). Where a rule is stated as a rule (for example "the weight of a member is the mean of the weights of its neighbours in the row and in the column"), write the rule as a formula, apply it to the printed numbers, and give the result next to the print's own number and the found value. Mark the steps that the print does not give "agent's step".
+2. **The table is copied cell by cell.** For each table (the sheet of 1869, the abstract of 1869, the table of 1871, the tables of the forerunners): the layout (rows and columns as printed), each cell as printed (symbol, weight, "?"), the order, the empty places. Read each cell on the page image at zoom 2 to 3 (a scan of the Annalen or of the Zeitschrift is often poor): OCR of a number is never a source; write "not read" and the page where a cell cannot be read. Give the table as a Markdown table in the report and as a `dict` or list in the script (each script asserts that each row is in order or names the exception).
+3. **Atomic weights are printed numbers, not values.** Never replace a printed weight with the modern one in a table. A table of "printed against modern" is allowed as a separate test, with the modern value from a named source (label WEB or R) and the difference; it is never the text of the chapter.
+4. **Two calendars** (BRIEF-common decision 2) and **three languages** (Russian, German, French, English): copy each non-English quote letter by letter in the original, with a translation of yours marked "translation (agent)"; for Russian give the transliteration too.
+5. **A poor scan.** If the only scan is a Google or Biodiversity scan with damaged tables, say so; read each number at zoom; write "not read" when a digit cannot be read.
+6. **Form of the report.** Sections 1 to 11 of ch23 BRIEF-paper.md. Section 9 (episodes): propose the sections of the chapter (the plan is in the main session): for `table`, two (the sheet and the paper of 1869 with the eight conclusions; the abstract and its numbers), for `predict` two (the paper of 1871 and the three predictions; the three tests of 1875, 1879, 1886), for `forerunners` one or two.
+7. **Scripts** in the script folder: one `.py` for each task that recomputes each count, rule and date of the report (exact fractions), and a `dates.py` that prints the weekday of each date used (with OS and NS). Each prints PASS on its last line; a difference between a printed number and a computed number is a `FLAG`.
+
+
+### TASK-table.md
+
+# Task `table` (chapter 25) (read BRIEF-common.md of this folder first, all of it, then the sections named in it of `.ignore/step6/ch23/BRIEF-common.md`, then `BRIEF-paper.md` of this folder and the ch23 one)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch25/ch25-table.md`
+Part files: `~/Downloads/my_history_book/.ignore/step6/ch25/parts-table/` (merge after each part; `STATUS: PARTIAL` on line 1 until the last merge; LF only; no BOM)
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch25/table/`
+Script folder: `~/Downloads/my_history_book/code/ch25/step6-checks/table/`
+Prefix of the ledger rows: `L25-T` (example: `L-L25-T 1`). Labels of the inventory extension: `T-n`.
+
+Result ids of this task: `B:Mendeleev:R1`, `B:Mendeleev:R2` (and no other id).
+
+**Write the report in parts as you go** (hard rule 6). `STATUS: COMPLETE` only when sources 1 to 3 are done (read on the page images, or marked "not found" with the searches made).
+
+## Source 1. The German abstract of 1869 (R1, R2; required; the only scan that step 5 found)
+
+"Ueber die Beziehungen der Eigenschaften zu den Atomgewichten der Elemente", Zeitschrift für Chemie, 12. Jahrgang (Neue Folge, Band 5), 1869, pp. 405 to 406 (`bub_gb_tRI0AAAAIAAJ`; test the volume, find the leaf of p. 405 and the leaf rule; the footnote of Meyer 1870 cites it as "Zeitschr. für Chem. 1869, Nr. 13, S. 405"). Read both pages on the page images at zoom 2 to 3. Copy: the heading and the byline (is the author named "Mendelejeff"? the place and the date of the Russian meeting if the print gives them: copy), the introductory sentences, **the table cell by cell** (R1; the layout; every weight and symbol; each "?" with its number: test "? = 45", "? = 68", "? = 70", "? = 180" against the page), the eight conclusions (the print numbers them: copy each letter by letter with the number as printed; R2 is conclusions 1 and 6; say how many the print gives and whether they number eight). For each conclusion: class it (count; regularity; prediction; correction of a weight), and for each count recompute it from the printed table (the differences of weights along a row and down a column; "the weights of the neighbours"; the corrections Te = 123 to 126, Be = 9.4 and so on: which weights the print changes and what it says).
+Test the sentences of the usual story: does the abstract name Cannizzaro, Meyer, de Chancourtois, Newlands, Odling or any forerunner? (0 hits or the sentence.) Does it use "Periode", "periodisch"? Does it say "Gesetz"? Where is the word "stufenweise"? How many elements has the table (count the cells; compare "63" as the usual number)?
+
+## Source 2. The Russian paper and the sheet (required to search; "not found" is valid with the searches)
+
+P2: "Соотношение свойств с атомным весом элементов", Журнал Русского химического общества 1 (1869), pp. 60 to 77 (read on 6 March 1869 OS by Menshutkin: test the date: the minutes in the same volume). P1: the sheet of 17 February 1869 OS "Опыт системы элементов, основанной на их атомном весе и химическом сходстве": test whether the sheet carries a date in its print (the date "17 February 1869" may stand only in the catalogue and the later story: say which), who printed it, how many copies, to whom it was sent (copy each statement and say who made it: Mendeleev, a document of 1869, or a book of the 20th century). Routes: archive.org (full text search on the Russian title), the ru.wikisource and ru.wikipedia pages for the sheet (a facsimile on Wikimedia Commons: the licence text of each file), the Russian State Library and the Mendeleev Museum pages, Google Books scans (text only), the Exa fetch tool. If a scan or a facsimile of the sheet is found, copy the table cell by cell from the image; if only a modern retyping is found (Giunta, Kedrov), record it as a retyping (SEC) and give the cells that differ from the German abstract (the "? = 70" against "? = 68" case).
+
+## Source 3. Readers of the table 1869 to 1871 (survey, short)
+
+One search each: (a) Meyer's footnote of 1870 (Annalen, VII. Supplementband, p. 354 ff.) that cites the abstract: copy the sentence and the page if a scan is found (task `forerunners` owns the rest of Meyer); (b) Mendeleev's own later account (the Faraday Lecture, J. Chem. Soc. 55 (1889) pp. 634 to 656: the passage on the first table and on the date; if no scan, "not found") and the preface of the *Principles of Chemistry* (`principlesofchem0001dmen`; the passage on the table: label R, say so); (c) the minutes of the Russian Chemical Society for 1869 (the meeting of 6 March OS: who read the paper; copy the entry if found). "Not reached, with the reason" is valid.
+
+## The report
+
+The form of ch23 BRIEF-paper.md sections 1 to 11 with these changes: section 6 (chains) for R1 and R2 (two chains: the table as data; the eight conclusions, each class); section 9: propose **two** sections. Scripts in the script folder: `table1869.py` (the table as a dict from the page; each row and column in the order of weights, with the printed exceptions; the counts and means; exact fractions; PASS) and `dates.py` (OS and NS and the weekday of each date used).
+
+
+### TASK-predict.md
+
+# Task `predict` (chapter 25) (read BRIEF-common.md of this folder first, all of it, then the sections named in it of `.ignore/step6/ch23/BRIEF-common.md`, then `BRIEF-paper.md` of this folder and the ch23 one)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch25/ch25-predict.md`
+Part files: `~/Downloads/my_history_book/.ignore/step6/ch25/parts-predict/` (merge after each part; `STATUS: PARTIAL` on line 1 until the last merge; LF only; no BOM)
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch25/predict/`
+Script folder: `~/Downloads/my_history_book/code/ch25/step6-checks/predict/`
+Prefix of the ledger rows: `L25-P` (example: `L-L25-P 1`). Labels of the inventory extension: `P-n`.
+
+Result id of this task: `B:Mendeleev:R3` (and no other id). The tests of 1875, 1879 and 1886 are inputs of the entry ("measured findings of other persons"); this task owns them.
+
+`STATUS: COMPLETE` only when sources 1 to 3 are done (read on the page images, or marked "not found" with the searches made).
+
+## Source 1. The paper of 1871 (R3; required)
+
+"Die periodische Gesetzmässigkeit der chemischen Elemente" (from the Russian, by Felix Wreden), Annalen der Chemie und Pharmacie, VIII. Supplementband (1871), pp. 133 to 229 (test the range against "133 to 239" in Giunta's heading and the Russian "Естественная система элементов и применение её к указанию свойств неоткрытых элементов", Журнал РХО 3 (1871)). Find the print: archive.org (the Supplementbände of the Annalen: try the ids `annalenderchemi` and `annalenderchem` with "Supplementband" and "1872", Google Books scans via Exa), Wikisource, the reprint K68 (Ostwald's Klassiker der exakten Wissenschaften Nr. 68, 1895: find its archive.org id and its status; the reprint is a reprint: label S as step 5 did, and say so). Record the year on the title page and the year of the paper (the Supplementband VIII is dated 1871 or 1872: test). Read the sections that carry the numbers: the table(s) (copy each cell as printed; the 1871 table has gaps: list them), the section on the properties of the unknown elements (copy **word for word** the paragraphs on Eb, Ea and Es: the atomic weight, the density, the formulas and properties of the oxide and the chloride: the numbers), the way each number is found (the mean of neighbours; say whether the print states the rule and where), the changes of the weights of In, U, Ce and any other (which weights, from what to what, the reason that the print gives), the passage on the "periodic" name and on the earlier prints (does the print name Meyer, de Chancourtois, Newlands, Odling? copy each sentence with its page). Work the rule of the neighbours yourself on the printed table (exact fractions) and give the computed value next to each printed predicted number; mark "agent's step" where the print gives no rule.
+
+## Source 2. The tests of the predictions (required to search)
+
+(a) Gallium: Lecoq de Boisbaudran, Comptes rendus 81 (1875): the first note (the issue of Monday 30 August 1875 or the date that the print gives: find it in the issues `..._1875-08-23_81_8`, `..._1875-08-30_81_9`, the following issues and the contents), the density, the atomic weight, the later notes of 1875 and 1876 with the second density (4.7 then 5.935 [R]); and Mendeleev's note in the Comptes rendus (late 1875: find it in the contents of vol. 81 under "Mendeleeff"): copy each number and each sentence in which one names the other; who first says that gallium is Ea? (b) Scandium: L. F. Nilson, Berichte der Deutschen Chemischen Gesellschaft 12 (1879) and the Comptes rendus 91 (1880), and P. T. Cleve's note (1879) that names the identity with Eb: copy the numbers (atomic weight, oxide) and the sentence that names Mendeleev or "Ekabor". (c) Germanium: Clemens Winkler, Journal für praktische Chemie [2] 34 (1886) and Berichte der Deutschen Chemischen Gesellschaft 19 (1886): the name, the weight, the density, and the sentence that names Mendeleev or "Ekasilicium"; the exchange with Mendeleev (Winkler's letter of 26 Feb. 1886 [R], quoted by a secondary text): the print or "not found". For each: date of the print, place, numbers, unit, and the line of Mendeleev's prediction for the same quantity. Make a table "printed prediction (1871) / printed finding" by quantity and compute each difference and ratio exactly; no value from a textbook.
+
+## Source 3. Mendeleev's own later statements (survey, short)
+
+The Faraday Lecture of 1889 (J. Chem. Soc. 55, pp. 634 to 656) on the three predictions and their tests: copy only the sentences that give a number or a date. If no scan, "not found".
+
+## The report
+
+The form of ch23 BRIEF-paper.md sections 1 to 11; section 6 (chains) for R3 (the rule of the neighbours; the changed weights); section 9: propose **two** sections (the paper of 1871; the three tests). Scripts: `predict1871.py` (the printed table; the rule of the neighbours by exact fractions; the table of predicted against found; PASS) and `dates.py`.
+
+
+### TASK-forerunners.md
+
+# Task `forerunners` (chapter 25) (read BRIEF-common.md of this folder first, all of it, then the sections named in it of `.ignore/step6/ch23/BRIEF-common.md`, then `BRIEF-paper.md` of this folder and the ch23 one)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch25/ch25-forerunners.md`
+Part files: `~/Downloads/my_history_book/.ignore/step6/ch25/parts-forerunners/` (merge after each part; `STATUS: PARTIAL` on line 1 until the last merge; LF only; no BOM)
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch25/forerunners/`
+Script folder: `~/Downloads/my_history_book/code/ch25/step6-checks/forerunners/`
+Prefix of the ledger rows: `L25-F` (example: `L-L25-F 1`). Labels of the inventory extension: `F-n`.
+
+Result ids of this task: none (the papers of other persons are the inputs of the entry: de Chancourtois 1862; Newlands 1863 to 1866; Odling 1864; L. Meyer 1864 and 1870). The same rules: each print opened or "not found" with the searches.
+
+`STATUS: COMPLETE` only when sources 1 to 4 are done.
+
+## Source 1. De Chancourtois, 1862
+
+"Vis tellurique, classement naturel des corps simples ou radicaux", Comptes rendus 54 (1862), pp. 757 to 761 (the issue of Monday 7 April 1862 or the date that the print gives), 840 to 843 and 967 to 971 (archive.org ids in BRIEF-common; find the issues by the printed page; test). Copy: the date and the author's title, the rule (a helix on a cylinder, the elements placed by atomic weight, the circumference divided into 16 parts: test the numbers), the lines of similar elements, the weights used (copy the numbers), the statement on what the arrangement predicts, and whether the first print had the figure (the diagram was omitted in the Comptes rendus: test). Say which weights are used (the older equivalents or Cannizzaro's) as the print gives them.
+
+## Source 2. Newlands, 1863 to 1866, and Odling, 1864
+
+Newlands: Chemical News 7 (1863) pp. 70 to 72; 10 (1864) pp. 59 to 60 (30 July 1864); 12 (1865) p. 83 (18 Aug. 1865, "On the Law of Octaves"); 13 (1866) p. 130; and the meeting of the Chemical Society of 1 March 1866 (Chemical News 13, p. 113 [R]; the sentence of the discussion about the order of the initial letters: copy or "not found"). Copy each table (the numbers 1 to 56 against the elements and the weights as printed) and the sentence that states the "law of octaves". Test on the printed list of 1865: which pairs of elements at distance 7 are alike, which are not (exact count; the print's own words on the exceptions). Odling: Quarterly Journal of Science 1 (1864) pp. 642 to 648 (`sim_journal-of-science_1864_1_contents` gives the contents; find the volume): the table of elements in groups with weights, the gaps (does it leave a gap? copy it).
+
+## Source 3. L. Meyer, 1864 and 1870
+
+1864: chapter 21 holds the pages 33, 42, 52 and 106 of *Die modernen Theorien der Chemie*; **read the page with the table of six families (p. 137 [R]: test)** on the page image (the book is `lothar meyer modernen theorien` on archive.org: chapter 21's `ch21/img/MANIFEST.md` has the id; reuse it; the leaf rule is in `ch21/BRIEF.md`): copy the table (the families, the weights, the differences that the print gives) and the sentence on gaps (did Meyer leave a gap and say what to expect? copy). 1870: Annalen, VII. Supplementband, pp. 354 to 364, plate III ("Die Natur der chemischen Elemente als Function ihrer Atomgewichte"): the table of atomic volumes (weight, density, volume: copy the numbers as printed), the curve, the footnote that cites Mendeleev's abstract (copy the whole footnote and its sentence), and the paragraph in which Meyer names Mendeleev, Newlands and de Chancourtois (copy each). K68 holds a reprint: label S; the first print is the Supplementband. Recompute three atomic volumes (weight divided by density) from the printed numbers and compare the printed volumes.
+
+## Source 4. Who names whom (survey)
+
+A table "name / print / page / short quote" for each citation among these persons before 1872: Mendeleev names (in the abstract of 1869, 1871: from task `table` and `predict`: leave blank if not yet written); Meyer names; Newlands and Odling and de Chancourtois name (each other? "none"); Mendeleev's Faraday Lecture of 1889 naming de Chancourtois and Newlands: the sentence with page, or "not found". A citation is never a tie (hard rule).
+
+## The report
+
+The form of ch23 BRIEF-paper.md sections 1 to 11; section 9: propose **two** sections (the forerunners of 1862 to 1866; Meyer 1864 and 1870). Scripts: `forerunners.py` (the tables as dicts; the octave count on Newlands's list; the atomic volumes of Meyer; PASS) and `dates.py`.
+
+
+### TASK-lives.md
+
+# Task `lives` (chapter 25) (read BRIEF-common.md of this folder first, all of it, then the sections named in it of `.ignore/step6/ch23/BRIEF-common.md`, then `BRIEF-paper.md` of this folder and the ch23 one)
+
+Report file: `~/Downloads/my_history_book/.ignore/step6/ch25/ch25-lives.md`
+Part files: `~/Downloads/my_history_book/.ignore/step6/ch25/parts-lives/` (merge after each part; `STATUS: PARTIAL` on line 1 until the last merge; LF only; no BOM)
+Scratch folder: `~/AppData/Local/Temp/claude/s/ch25/lives/`
+Script folder: `~/Downloads/my_history_book/code/ch25/step6-checks/lives/`
+Prefix of the ledger rows: `L25-V` (example: `L-L25-V 1`). Labels of the inventory extension: `V-n`.
+
+Result ids of this task: none. This task covers the lives, the timeline, the ties and the images; the form is that of `.ignore/step6/ch24/TASK-lives.md` and `.ignore/step6/ch23/TASK-lives.md`. `STATUS: COMPLETE` only when the lives, the timeline, the ties and the images are done or marked "not reached, with the reason".
+
+## Lives (to 1887 only; reuse the earlier chapters by reference)
+
+Mendeleev (born Tobolsk, 27 Jan. 1834 OS = 8 Feb. 1834 NS [R]: test; student and teacher at St Petersburg; Heidelberg 1859 to 1861 [R]; the posts: professor of the Technological Institute 1864 [R], of the university 1867 [R], the date of each; the time of the table: the journey on or about 17 Feb. 1869 OS to a cheese factory in Tver province [R: a story told later: find who tells it and when; label it so]; the Russian Chemical Society (founded 1868 [R])). Lothar Meyer (reuse ch21: born Varel 1830; Karlsruhe 1868; Tübingen 1876 [R: test]). Newlands (John Alexander Reina Newlands; the Chemical Society; his post), de Chancourtois (Alexandre-Émile Béguyer de Chancourtois; École des mines), Odling (William Odling; Guy's Hospital; Oxford 1872 [R]), Lecoq de Boisbaudran (Cognac; the spectroscopist), Nilson (Lars Fredrik Nilson; Uppsala), Winkler (Clemens Winkler; Freiberg). For each: dates with weekday (both calendars for a Russian date), places, posts, each fact with a source, type D, R or H and the label IMG, OCR, REC, NO or SEC. Only what a document of the time or the person's own text states.
+The usual stories about Mendeleev's life (the cheese-factory journey and the dream of the table; the playing cards; the Karlsruhe congress as the origin of the idea): for each, find who first tells it, in what print and what year, and say "not supported by a print of 1869" when that is so. Mendeleev heard Cannizzaro at Karlsruhe in Sept. 1860: ch21 holds the attendance list (a place, not a tie): record only a document that shows a personal act.
+
+## Ties (one source, one short quote, one label; a citation is never a tie)
+
+(a) Mendeleev and Meyer: the prints of 1870 to 1872 (task `forerunners` has Meyer 1870; find Mendeleev's reply in the Annalen of 1871 and any note of Meyer after it: the page, the date, the claim of each, what each says of the other); the Davy Medal of the Royal Society of 1882, given to both (the Royal Society's record: copy the citation or "not found"). A printed exchange is not a tie; a joint act of a third body is not a tie. (b) Mendeleev and Lecoq de Boisbaudran: the exchange of 1875 in the Comptes rendus (task `predict` has the numbers): the dates and the persons; a private letter of Mendeleev to Lecoq [R: Balarew]: find the text or "not found". (c) Mendeleev and Winkler: the letters of 1886 [R: Sztejnberg, `https://doi.org/10.70359/bhc2020v045p008`]: a letter is a tie only if its text is quoted with a date: find it or class "secondary report". (d) Mendeleev and Nilson, Cleve: a citation only unless a letter is found. (e) Newlands, Odling and de Chancourtois with Mendeleev: "none found" unless a document of a personal act. (f) The visitor tie of the entry: none with a core person of a different chapter (test: Mendeleev and any of Boltzmann, Maxwell, Clausius, Cannizzaro, Kekulé before 1887: a letter, a meeting, a joint paper; "none found" with the searches).
+
+## Timeline and images
+
+Timeline from 1 Jan. 1862 to 31 Dec. 1886: each dated fact of the prints and the lives, one line each, with weekday and the calendar. Images (public domain only; hard rule 1): Mendeleev (a photograph or portrait before 1900; Wikimedia Commons: the licence text of each file; maker and date), the sheet of 1869 or its table if a facsimile of the print is found (the licence of the facsimile itself), a page of each print of 1869 (the abstract in `bub_gb_tRI0AAAAIAAJ`: a Google scan: usable but flagged), 1871 (K68 or the Annalen), the pages of Newlands, Odling, de Chancourtois, Meyer (`ch21/img` holds a photograph of Meyer: reuse by reference), portraits of Newlands, de Chancourtois, Odling, Lecoq de Boisbaudran, Nilson, Winkler (before 1900), the University of St Petersburg or the Menshutkin and Mendeleev laboratory if a print before 1900 is found. List each candidate with its source, maker, date, licence text, and the rule that makes it usable. No CC BY, BY-SA, BY-NC or CC0 file as a plate (hard rule 1).
+
+## The report
+
+The form of ch23 `TASK-lives.md`. Scripts: `dates.py` (the weekday of each date used, both calendars; PASS) and `timeline.py` (the timeline sorted by NS date; PASS).
+

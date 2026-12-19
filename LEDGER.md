@@ -37439,3 +37439,594 @@ Stories 4 and 5 of `BRIEF-common.md` ("Priority and usual stories") are the firs
 - Failed: none refused. The MCP servers `kb` and `bookmark-agent` were not connected in this session; I did not use them. My first `ia_locate.py` matched whole words and found nothing; fixed to match substrings.
 - Scripts in `code/ch24/step6-checks/lives/`: `dates.py` (PASS), `demon_case.py` (PASS), `viewer_index.py` (PASS), `merge_report.py`; helpers `ia_search.py`, `probe_bsb.py`, `bsb_search.py`, `ia_locate.py` (each PASS).
 
+
+# Chapter 25, "Mendeleev: the periodic law"
+
+The source texts and page maps are in `EVIDENCE.md` Part 29. A citation records use or judgment in print. A personal tie needs a documented act.
+
+## The sheet, Russian paper and German abstract of 1869
+
+### 8 Ledger rows
+
+Type: D = statement in the document itself (1869 print); R = retrospective statement by the author; H = historian or editor. Russian quotes: original letter by letter (old orthography kept, final ъ kept), then a transliteration (agent; final ъ dropped, ѣ = ě, ѳ = f), then a translation (agent).
+
+### L-L25-T1
+- claim: The German abstract prints one table and eight numbered conclusions under the heading "Ueber die Beziehungen der Eigenschaften zu den Atomgewichten der Elemente."
+- class: other (provenance)
+- source: Z. Chem. 12 (N.F. 5) 1869, pp. 405-406; source line "(Russ. chem. Ges. 1, 60.)"
+- type: D
+- quote: "Ordnet man Elemente nach zunehmenden Atomgewichten in verticale Reihen so, dass die Horizontalreihen analoge Elemente enthalten, wieder nach zunehmendem Atomgewicht geordnet, so erhält man folgende Zusammenstellung, aus der sich einige allgemeinere Folgerungen ableiten lassen."
+- translation (agent): "If one orders elements by increasing atomic weights in vertical columns so that the horizontal rows contain analogous elements, again ordered by increasing atomic weight, one obtains the following arrangement, from which some more general conclusions can be derived."
+- edition opened: `bub_gb_tRI0AAAAIAAJ` leaf 411-412, IMG, first printing (Google scan)
+- note: no date, no issue number, no author of the abstract printed.
+
+### L-L25-T2
+- claim: Conclusion 1 of the abstract speaks of "stufenweise Abänderung", not of periodicity.
+- class: claim of regularity
+- source: Z. Chem. 1869 p. 405 (end), conclusion 1
+- type: D
+- quote: "Die nach der Grösse des Atomgewichts geordneten Elemente zeigen eine stufenweise Abänderung in den Eigenschaften."
+- translation (agent): "The elements ordered by the size of the atomic weight show a step-by-step change in the properties."
+- edition opened: leaf 411, IMG
+- note: the words "Periode", "periodisch", "Gesetz" do not occur in the abstract (read on the page images; OCR search of the abstract agrees). "stufenweise" occurs once.
+
+### L-L25-T3
+- claim: Conclusion 6 predicts new elements, analogues of Si and Al, weights 65 to 75.
+- class: prediction
+- source: Z. Chem. 1869 p. 406, conclusion 6
+- type: D
+- quote: "Es lässt sich die Entdeckung noch vieler *neuen* Elemente vorhersehen, z. B. Analoge des Si und Al mit Atomgewichten von 65 75."
+- translation (agent): "The discovery of many more new elements can be foreseen, for example analogues of Si and Al with atomic weights of 65 75."
+- edition opened: leaf 412, IMG
+- note: the print has a gap and no dash between 65 and 75 (the Russian prints "65 – 75"). The table has bare cells ?68 and ?70 in the lines of Al and Si (REC).
+
+### L-L25-T4
+- claim: Conclusion 7 corrects the weight of tellurium to 123 to 126.
+- class: correction of a weight
+- source: Z. Chem. 1869 p. 406, conclusion 7
+- type: D
+- quote: "Einige Atomgewichte werden voraussichtlich eine Correction erfahren, z. B. Te kann nicht das Atomgewicht 128 haben, sondern 123—126."
+- translation (agent): "Some atomic weights will presumably experience a correction, for example Te cannot have the atomic weight 128 but 123—126."
+- edition opened: leaf 412, IMG
+- note: Russian print: "Такъ, пай Те долженъ быть не 128, а 123—126?" with a question mark (p. 77, IMG). The table prints Te = 128? with a question mark in both prints.
+
+### L-L25-T5
+- claim: Conclusion 8 of the German abstract names "Bo (?)" as analogue of "Bo" and Al; the Russian paper names uranium.
+- class: claim of regularity (analogy)
+- source: Z. Chem. 1869 p. 406; ЖРХО 1 p. 77
+- type: D
+- quote (German): "Aus obiger Tabelle ergeben sich neue Analogien zwischen Elementen. So erscheint Bo (?) als ein Analoges von Bo und Al, was bekanntlich schon längst experimentell festgesetzt ist."
+- translation (agent): "New analogies between elements follow from the table above. Thus Bo (?) appears as an analogue of Bo and Al, which, as is known, was established experimentally long ago."
+- quote (Russian): "Нѣкоторыя аналогіи элементовъ открываются по величинѣ вѣса ихъ атома. Такъ уранъ оказывается аналогомъ бора и алюминія, что и оправдывается сличеніемъ ихъ соединеній."
+  - transliteration (agent): "Někotoryâ analogii èlementov otkryvaûtsâ po veličině věsa ih atoma. Tak uran okazyvaetsâ analogom bora i alûminiâ, čto i opravdyvaetsâ sličeniem ih soedinenij."
+- translation (agent): "Some analogies of elements are revealed by the size of the weight of their atom. Thus uranium turns out to be an analogue of boron and aluminium, which is also justified by a comparison of their compounds."
+- edition opened: leaf 412 (IMG); ЖРХО PDF idx 87 (IMG)
+- note: FLAG. Seubert 1895 footnote (reprint, IMG low zoom): "Die Vergleichung mit der russischen Abhandlung, welche diesem Referat zu Grunde liegt, ergiebt, dass es statt Bo (?) Ur heissen muss. K. S." I copy the German as printed. The Seubert reprint text (search extract, SEC) reads "festgestellt" where the first print reads "festgesetzt" (my reading, IMG), and "Maassstab" where the first print has "Massstab": the reprint changed spelling and one word, so it is not a source for quotes.
+
+### L-L25-T6
+- claim: Conclusion 1 of the Russian paper says "periodicity of properties"; conclusion 2 names Gerhardt, Regnault, Cannizzaro; the German omits that sentence.
+- class: claim of regularity
+- source: ЖРХО 1 (1869) p. 76, conclusions 1 and 2
+- type: D
+- quote: "1. Элементы, расположенные по величинѣ ихъ атомнаго вѣса, представляютъ явственную періодичность свойствъ."
+  - transliteration (agent): "1. Èlementy, raspoložennye po veličině ih atomnago věsa, predstavlâût âvstvennuû periodičnostʹ svojstv."
+- translation (agent): "1. Elements arranged by the size of their atomic weight show a distinct periodicity of properties."
+- quote (part of 2): "п. ч они при своихъ сличеніяхъ не воспользовались выводами Жерара, Реньо, Канницаро и др., установившими истинную величину атомнаго вѣса элементовъ."
+  - transliteration (agent): "p. č oni pri svoih sličeniâh ne vospolʹzovalisʹ vyvodami Žerara, Renʹo, Kannicaro i dr., ustanovivšimi istinnuû veličinu atomnago věsa èlementov."
+- translation (agent): "because in their comparisons they did not use the conclusions of Gerhardt, Regnault, Cannizzaro and others, who established the true size of the atomic weight of the elements."
+- edition opened: PDF idx 86 (p. 76) at 220 dpi, IMG; third-party copy of a Google scan
+- note: the print reads "п. ч" as shown (my reading of the abbreviation). In the sentence, the footnote sign (*) follows "предшествовавшихъ наблюдателей".
+
+### L-L25-T7
+- claim: The Society heard the communication on 6 March 1869 from Menshutkin on behalf of Mendeleev, who was absent; discussion was postponed.
+- class: other (provenance)
+- source: ЖРХО 1 (1869) p. 35, minutes of 6 March
+- type: D
+- quote: "1. Н. Меншуткинъ сообщаетъ отъ имени Д. Менделѣева, опытъ системы элементовъ, основанной на ихъ атомномъ вѣсѣ и химическомъ сходствѣ. За отсутствіемъ Д. Менделѣева обсужденіе этаго сообщенія отложено до слѣдующаго засѣданія."
+  - transliteration (agent): "1. N. Menšutkin soobŝaet ot imeni D. Mendelěeva, opyt sistemy èlementov, osnovannoj na ih atomnom věsě i himičeskom shodstvě. Za otsutstviem D. Mendelěeva obsuždenie ètago soobŝeniâ otloženo do slěduûŝago zasědaniâ."
+- translation (agent): "1. N. Menshutkin communicates, in the name of D. Mendeleev, an attempt at a system of the elements based on their atomic weight and chemical similarity. In the absence of D. Mendeleev the discussion of this communication is postponed to the next meeting."
+- edition opened: PDF idx 45, IMG
+- note: 6 March 1869 OS = Thursday 18 March 1869 NS (`dates.py`). The minutes print no calendar tag. Same page: the Society had permission since 10 February (OS) for its journal and began the first issue.
+
+### L-L25-T8
+- claim: Mendeleev learned in April of Odling's table (Savchenkov's translation 1867, p. 224) and says it was unknown to him.
+- class: other (priority)
+- source: ЖРХО 1 (1869) p. 76, footnote signed "5 Апрѣля 1869 года. Д. М."
+- type: D
+- quote: "Предметъ этой статьи сообщенъ былъ въ мартовскомъ засѣданіи Химическаго Общества, а въ апрѣльскомъ собраніи Ѳ. Н. Савченковъ сообщилъ мнѣ, что Одлингъ помѣстилъ въ своемъ «Курсѣ Практической Химіи», переводъ Савченкова 1867 г. на стр. 224, таблицу подобную моей."
+  - transliteration (agent): "Predmet ètoj statʹi soobŝen byl v martovskom zasědanii Himičeskago Obŝestva, a v aprělʹskom sobranii F. N. Savčenkov soobŝil mně, čto Odling poměstil v svoem «Kursě Praktičeskoj Himii», perevod Savčenkova 1867 g. na str. 224, tablicu podobnuû moej."
+- translation (agent): "The subject of this paper was communicated at the March meeting of the Chemical Society, and at the April meeting F. N. Savchenkov told me that Odling had placed in his 'Course of Practical Chemistry', Savchenkov's translation of 1867, on p. 224, a table similar to mine."
+- edition opened: PDF idx 86, IMG
+- note: 5 April 1869 OS = Saturday 17 April 1869 NS. The Odling table is not opened by me (Odling's course not searched).
+
+### L-L25-T9
+- claim: In 1899 Mendeleev dates the sending of the sheet to "1 марта 1869".
+- class: other (dating)
+- source: Менделеев, "Список моих сочинений" (Feb 1899), entries 40 and 43
+- type: R
+- quote: "Первые мысли о периодичности вложены мною в листок № 43, который 1 марта 1869 г. был послан многим ученым."
+  - transliteration (agent): "Pervye mysli o periodičnosti vloženy mnoû v listok № 43, kotoryj 1 marta 1869 g. byl poslan mnogim učenym."
+- translation (agent): "The first thoughts on periodicity are put by me into sheet no. 43, which was sent to many scholars on 1 March 1869."
+- edition opened: text on ru.wikisource and az.lib.ru (two copies of the same text, Exa search extracts); manuscript NO. Label SEC for the text.
+- note: no calendar tag. 1 March NS = Monday = 17 Feb OS; 1 March OS = Saturday 13 March NS. Entry 43 reads "1869. Марта 1. «Essai d'une système des éléments d'après leurs poids atomiques et functions chimiques»" (French title as the list prints it).
+
+### L-L25-T10
+- claim: The 1926 editor says the sheet was sent in February 1869 to some chemists.
+- class: other (dating)
+- source: Менделеев, Периодический закон, Классики естествознания 15 (1926), leaf 11
+- type: H
+- quote: "(Разослано Д. И. Менделеевым в феврале 1869 года некоторым из химиков)"
+  - transliteration (agent): "(Razoslano D. I. Mendeleevym v fevrale 1869 goda nekotorym iz himikov)"
+- translation (agent): "(Sent by D. I. Mendeleev in February 1869 to some of the chemists)"
+- edition opened: `mendeleev_periodic` leaf 11, IMG of a retyped page; reprint (1926)
+- note: the retyping puts the Ca/Sr/Ba/Pb line one column to the right of the facsimile (FLAG); retyping is not the sheet.
+
+### L-L25-T11
+- claim: Meyer's text cites the abstract as "Zeitschr. für Chem. 1869, Nr. 13, S. 405" and says Mendeleev has shown a single series ordering.
+- class: other (reception)
+- source: L. Meyer, "Die Natur der chemischen Elemente als Function ihrer Atomgewichte", Ann. Chem. Pharm. Suppl. VII (1870) pp. 354-364, in Seubert 1895 p. 10
+- type: D (reprint)
+- quote: "Vor Kurzem hat Mendelejeff gezeigt†), dass man eine solche Anordnung schon dadurch erhält, dass man die Atomgewichte aller Elemente ohne willkürliche Auswahl einfach nach der Grösse ihrer Zahlenwerthe in eine einzige Reihe ordnet, diese Reihe in Abschnitte zerlegt und diese in ungeänderter Folge an einander fügt." Footnote: "†) Zeitschr. für Chem. 1869, Nr. 13, S. 405."
+- translation (agent): "Recently Mendelejeff has shown that one obtains such an arrangement simply by ordering the atomic weights of all elements, without arbitrary selection, by the size of their numerical values in one single series, cutting this series into sections and joining these in unchanged sequence."
+- edition opened: `dasnatrlichesys00seubgoog` leaf 13, IMG at zoom; a reprint of 1895, not the Annalen
+- note: Annalen Suppl. VII not found (see section 10). The sentence is part of Meyer's text as reprinted; spelling in the Annalen first print not checked.
+
+### L-L25-T12
+- claim: In 1889 Mendeleev says that in March 1869 he gave the Russian Chemical Society his conclusions "in the very words I used" and prints eight items that differ from the 1869 Russian print.
+- class: other (retrospective), claim of regularity
+- source: J. Chem. Soc. 55 (1889) pp. 635-636
+- type: R
+- quote: "It was in March, 1869, that I ventured to lay before the then youthful Russian Chemical Society the ideas upon the same subject, which I had expressed in my just written “Principles of Chemistry.” Without entering into details, I will give the conclusions I then arrived at, in the very words I used:—" and item 8: "Certain characteristic properties of the elements can be foretold from their atomic weights."
+- translation (agent): not needed (English print).
+- edition opened: `sim_journal-of-the-chemical-society-transactions_1889_55` leaves 650-651, IMG
+- note: FLAG. Item 8 differs from the Russian print (uranium sentence). Item 3 names "lithium, beryllium, barium, carbon, nitrogen, oxygen and iron" where the Russian print has "Li, Be, B, C, N, O, F". Item 4 stops after one sentence. Item 7 has no "?". Whether the lecture text is Mendeleev's own English or a translation: not seen on the pages read.
+
+### L-L25-T13
+- claim: In 1891 (5th Russian edition, English translation) Mendeleev says he first saw the periodic law "in its entirety" in 1869 while writing the first edition.
+- class: other (retrospective)
+- source: Principles of Chemistry, vol. 1 (1891), author's preface, p. x
+- type: R
+- quote: "... the palpable advantages gained by the application of the periodic law, which I first saw in its entirety in the year 1869 when I was engaged in writing the first edition of this book, in which, indeed, the law was first enunciated."
+- translation (agent): not needed (English translation by G. Kamensky).
+- edition opened: `principlesofchem0001dmen` leaf 16, IMG at low zoom; OCR text (reads "first aT") differs from my image reading "first edition"
+- note: translation of the 5th edition; the Russian preface not opened. The 1869 preface (via Druzhinin, SEC) says the table is "на оборотѣ этого листка"; not verified.
+
+### L-L25-T14
+- claim: The table has 66 cells and 63 symbols; four cells are bare "?".
+- class: count
+- source: Z. Chem. 1869 p. 405 (the table)
+- type: agent (REC)
+- quote: (cells as in 5.1)
+- translation (agent): none
+- edition opened: `table1869.py` PASS, from leaf 411 IMG
+- note: Druzhinin 2019 (SEC) states "63 известных элемента и 4 предсказанных"; my count agrees with 63 + 4 (cells with symbol: 62; Ni and Co counted as 2).
+
+### L-L25-T15
+- claim: The Russian sheet carried no printer's name; 150 Russian and 50 French copies were printed; the printer "Общественная польза" billed 28 March for them.
+- class: other (provenance)
+- source: P. A. Druzhinin, Загадка «Таблицы Менделеева» (NLO 2019); rutlib.com/book/41915 (search extract)
+- type: H
+- quote: bill "28 марта 1869 г." as quoted by Druzhinin (SEC; bill not seen)
+- translation (agent): not needed
+- edition opened: NO (search extract only)
+- note: if the bill date is OS, it is Friday 9 April 1869 NS, which is later than 17 Feb OS and 6 March OS: Druzhinin reads this as evidence for a later date of printing (his thesis, not verified). Contradiction with Mendeleev's "1 марта" is stated in the same book (SEC).
+
+## The 1871 paper, gallium, scandium and germanium
+
+### 8 Ledger rows
+
+Prefix L25-P. Class values are from the ch23 brief (act | date | tie | printed exchange | judgement in print | use of work | motive | quote | content of a paper | cross-over). Type: D document of the time, R later recollection, H historian's argument. "Edition opened" gives the item, leaf and label. Non-English quotes are letter by letter from the page (IMG) or from OCR (marked); every translation is marked "translation (agent)".
+
+### L-L25-P1
+- claim: The paper "Die periodische Gesetzmässigkeit der chemischen Elemente" runs from p. 133 to p. 229 of Annalen Suppl. VIII (not to p. 239).
+- class: content of a paper
+- source: Annalen der Chemie und Pharmacie, VIII. Supplementband, contents page; first print.
+- type: D
+- quote: "Die periodische Gesetzmäſsigkeit der chemischen Elemente; von D. Mendelejeff 133" and, on the next line, "Ueber dolomitische Quellen des Frankenjura; von E. v. Gorup-Besanez 230" (OCR, letters as OCR gives them).
+- translation (agent): "The periodic regularity of the chemical elements; by D. Mendelejeff, page 133" and "On dolomitic springs of the Franconian Jura; by E. v. Gorup-Besanez, page 230".
+- edition opened: HathiTrust `uiug.30112018225695`, seq 401, text view; OCR; first print.
+- note: the next paper begins at 230, so 229 is the last page of the paper (agent's step). Giunta's "133-239" is not supported by this page. Bull. Hist. Chem. 39(1) (2014) and bookseller lists give 133-229 (SEC, not opened as documents). K68 p. 41 head also says "S. 133-229" (IMG, reprint).
+
+### L-L25-P2
+- claim: The volume that holds the paper is dated 1872 on its title page; the reprint head says 1871; the Russian paper is of 1871.
+- class: date
+- source: Annalen der Chemie und Pharmacie, VIII. Supplementband, title page; first print. Seubert (ed.), Ostwalds Klassiker 68, 1895, p. 41 (head). Winkler, J. prakt. Chem. [2] 34 (1886) p. 196 (footnote).
+- type: D (title page, Winkler) and a later reprint (K68)
+- quote: "VIII. SUPPLEMENTBAND. LEIPZIG UND HEIDELBERG. C. F. WINTER'SCHE VERLAGSHANDLUNG, 1872." (OCR); "Annalen der Chemie und Pharmacie, VIII. Supplementband (1871), S. 133—229." (K68 p. 41, OCR of the head); "Ann. Chem. Suppl. 8, 200. (1872.)" (Winkler, OCR).
+- translation (agent): "Annals of Chemistry and Pharmacy, 8th supplement volume, Leipzig and Heidelberg, C. F. Winter publishing house, 1872."
+- edition opened: Hathi seq 399 (OCR); K68 `dasnatrlichesys00seubgoog` leaf 44 (head, OCR; leaf = page + 3); J. prakt. Chem. 34 (OCR).
+- note: the title page date is the date of the volume; a part (Heft) can be earlier. Date of the second part: not printed on the pages read. Russian paper: ЖРХО 3 (1871) pp. 25-56 per Lewis 2014 (SEC); not read.
+
+### L-L25-P3
+- claim: The German text is a translation from the Russian by Felix Wreden.
+- class: act
+- source: Annalen Suppl. VIII, p. 133 (head), first print.
+- type: D
+- quote: "(Aus dem Russischen von Felix Wreden.)" (OCR).
+- translation (agent): "(From the Russian by Felix Wreden.)"
+- edition opened: Hathi seq 535 (p. 133), OCR; first print.
+- note: who asked for the translation and whether Mendeleev read it: not found. The Russian text was not read, so I cannot say how closely the German follows it.
+
+### L-L25-P4
+- claim: Mendeleev says that in 1871 he told the Russian Chemical Society the properties of the three elements.
+- class: quote
+- source: Mendeléeff, The Periodic Law of the Chemical Elements (Faraday Lecture), J. Chem. Soc. 55 (1889) p. 648; translated text.
+- type: R (18 years later)
+- quote: "When, in 1871, I described to the Russian Chemical Society the properties, clearly defined by the periodic law, which such elements ought to possess, I never hoped that I should live to mention their discovery to the Chemical Society of Great Britain as a confirmation of the exactitude and the generality of the periodic law."
+- translation (agent): not needed (English print; the translator is not named on the page I saw).
+- edition opened: `sim_journal-of-the-chemical-society-transactions_1889_55` leaf 663 (p. 648), IMG; leaf = page + 15.
+- note: the last words are on p. 649 (OCR). The Russian paper of 1871 was not read; the German print is the one I read, 1872.
+
+### L-L25-P5
+- claim: The paper gives a naming rule for unknown elements: the Sanskrit numeral eka, dwi, tri, tschatur is added to the name of the next lower analogue.
+- class: content of a paper
+- source: D. Mendelejeff, Annalen Suppl. VIII, p. 197 (first print; OCR); Seubert 1895, p. 92 (IMG, reprint).
+- type: D
+- quote: "Um in die Wissenschaft keine neuen Benennungen für unbekannte Elemente einzuführen, werde ich dieselben nach dem nächsten niederen Analogon von den paaren oder unpaaren Elementen derselben Gruppe benennen, indem der Benennung desselben ein sanskritisches Zahlwort (eka, dwi, tri, tschatur u. s. w.) angehängt wird."
+- translation (agent): "So as not to put new names for unknown elements into science, I will name them after the nearest lower analogue among the paired or unpaired elements of the same group, by adding to its name a Sanskrit numeral (eka, dwi, tri, tschatur and so on)."
+- edition opened: K68 leaf 95 (p. 92), IMG, reprint.
+- note: the same page gives "Ekacäsium, Ec = 175, Dwicäsium Dc = 220".
+
+### L-L25-P6
+- claim: The print predicts Ekabor, Eb, with atomic weight about 44, oxide Eb²O³, oxide density about 3,5, chloride volume about 78 and density about 2,0.
+- class: content of a paper
+- source: Annalen Suppl. VIII, pp. 197-199 (first print, OCR); K68 pp. 92-94 (IMG, reprint).
+- type: D
+- quote: "Da dasselbe auf K = 39, Ca = 40 folgt und vor Ti = 48, V = 51 steht, so wird sein Atomgewicht ungefähr Eb = 44 sein; das Oxyd muss die Zusammensetzung Eb²O³ und nicht besonders scharf ausgeprägte Eigenschaften besitzen" (section 5.6 has the whole paragraph).
+- translation (agent): "Since it follows K = 39, Ca = 40 and stands before Ti = 48, V = 51, its atomic weight will be about Eb = 44; the oxide must have the composition Eb²O³ and properties that are not especially sharp."
+- edition opened: K68 leaves 95-97 (pp. 92-94), IMG; first print Hathi seq 599-601, OCR.
+- note: (Ca+Ti)/2 = 44 exactly (agent's step; the print states no arithmetic). The print adds that the elements of the same groups are "zu wenig untersucht" and gives a harder case than for other unknown elements ("complicirterer Fall").
+
+### L-L25-P7
+- claim: The print predicts Ekaaluminium, Ea, weight about 68, density about 6,0, volume 11,5; and Ekasilicium, Es, weight about 72, density about 5,5, volume 13, oxide EsO² density 4,7, EsCl⁴ boiling near 100° with density 1,9 and volume 113.
+- class: content of a paper
+- source: Annalen Suppl. VIII, pp. 200-203 (first print, OCR); K68 pp. 94-96 (IMG, reprint).
+- type: D
+- quote: "Das Atomgewicht des Ekaaluminiums wird ungefähr Ea = 68 sein, dasjenige des Ekasiliciums Es = 72. Die spec. Gewichte werden ungefähr Ea = 6,0, Es = 5,5 sein, oder die Volume annähernd Ea = 11,5, Es = 13"; "Das Ekasiliciumchlorid EsCl⁴ wird dagegen eine bei 100° siedende (wahrscheinlich etwas niedriger) flüchtige Flüssigkeit sein".
+- translation (agent): "The atomic weight of ekaaluminium will be about Ea = 68, that of ekasilicium Es = 72. The specific weights will be about Ea = 6.0, Es = 5.5, or the volumes about Ea = 11.5, Es = 13." "Ekasilicium chloride EsCl⁴ will be a volatile liquid boiling at 100° (probably a little lower)."
+- edition opened: K68 leaves 97-99 (pp. 94-96), IMG, reprint.
+- note: the neighbour rule is in words; the mean does not give 68 (70 and 70.15) and gives 71.5 and 73 for Es (section 5.3; script).
+
+### L-L25-P8
+- claim: The paper changes the atomic weight of indium, uranium and cerium (and sets Yt 88, Er 178, Th 231) and gives a reason from the group scheme.
+- class: content of a paper
+- source: Annalen Suppl. VIII, pp. 173-195 (first print; not read except pp. 194-195, OCR); K68 pp. 41-118 (OCR; the page of each argument not recorded).
+- type: D
+- quote: "Das Aequivalent desselben ist nach den Bestimmungen von Winkler = 37,8, folglich muss das Atomgewicht = 113 ... angenommen werden" (K68 OCR; shortened with "...").
+- translation (agent): "Its equivalent, by the determinations of Winkler, is 37.8; therefore the atomic weight must be taken as 113."
+- edition opened: K68 `dasnatrlichesys00seubgoog` OCR; Table I and II on IMG (K68 pp. 54, 56).
+- note: the first print pages with these arguments (173-193) were not read. Reason as printed for each weight is in section 5.4. In the 1875 note the same list has Th 232, Y 90, Er 171; the 1871 tables have Th 231, Yt 88, Er 178.
+
+### L-L25-P9
+- claim: The paper names earlier authors of regularities among atomic weights, among them Odling.
+- class: judgement in print (named, no answer found in the paper)
+- source: Annalen Suppl. VIII, p. 138 (first print, OCR); K68 p. 45 (IMG, reprint).
+- type: D
+- quote: "später beobachteten mehrere Forscher, besonders Gladstone, Cooke, Pettenkofer, Kremers, Dumas, Lenssen, Odling u. A., dass die Atomgewichte der einzelnen Glieder dieser Gruppen in einem einfachen regelmässigen Verhältniss zu einander stehen"
+- translation (agent): "later several researchers, above all Gladstone, Cooke, Pettenkofer, Kremers, Dumas, Lenssen, Odling and others, observed that the atomic weights of the single members of these groups stand in a simple regular relation to one another."
+- edition opened: K68 leaf 48 (p. 45), IMG, reprint.
+- note: this is the only sentence in the paper pages I read that names Odling. Meyer, Newlands and de Chancourtois: not named in the K68 OCR text of the paper; they appear in Seubert's notes (K68 pp. 119-120; not Mendeleev's text). The first print was read on 23 of its 97 pages (133, 135-140, 149, 151, 169-172, 194-203), so "not named" holds for the K68 text and for those 23 pages only.
+
+### L-L25-P10
+- claim: A footnote of the paper sends the reader to a "historical and polemical" exchange on the question in the Berichte of 1871.
+- class: printed exchange or dispute (pointer only; the exchange not read)
+- source: K68 p. 45, footnote.
+- type: D (reprint of the footnote)
+- quote: "*) Ueber einige historische und polemische Bemerkungen zu dieser Frage vgl. Berichte der deutschen chemischen Gesellschaft 1871, 348."
+- translation (agent): "On some historical and polemical remarks on this question see Berichte der deutschen chemischen Gesellschaft 1871, 348."
+- edition opened: K68 leaf 48 (p. 45), IMG, reprint.
+- note: Berichte 4 (1871) p. 348 not opened. The same note appears in Seubert's reprint only; the first-print footnote was not seen. For task `lives`.
+
+### L-L25-P11
+- claim: Lecoq de Boisbaudran found signs of a new element on Friday 27 Aug 1875 between 3 and 4 p.m. in a blende from Pierrefitte; the sealed note had been entered on 30 Aug (no. 2942) and was opened on 20 Sep 1875.
+- class: date
+- source: Comptes rendus 81 (1875) p. 493.
+- type: D
+- quote: "M. Wurtz prie l'Académie, au nom de M. Lecoq de Boisbaudran, de vouloir bien ouvrir un pli cacheté qu'il lui a adressé et qui a été inscrit, dans la séance du 30 août 1875, sous le numéro 2942." "Avant-hier, vendredi 27 août 1875, entre 3 et 4 heures du soir, j'ai trouvé des indices de l'existence probable d'un nouveau corps simple, dans les produits de l'examen chimique d'une blende provenant de la mine de Pierrefitte, vallée d'Argelès (Pyrénées)."
+- translation (agent): "M. Wurtz asks the Academy, in the name of M. Lecoq de Boisbaudran, to open a sealed packet he sent, entered in the session of 30 August 1875 under number 2942." "The day before yesterday, Friday 27 August 1875, between 3 and 4 in the evening, I found signs of the probable existence of a new simple body in the products of the chemical examination of a blende from the Pierrefitte mine, valley of Argelès (Pyrenees)."
+- edition opened: `comptes-rendus-hebdomadaires-academie-des-sciences_<date>_81_12`, leaf 9, IMG (leaf rule in section 4).
+- note: the session date 20 Sep 1875 comes from the archive.org item id; the session date on the first page of the issue was not viewed (FLAG in dates.py). "Avant-hier" counts from the day of writing (29 Aug, Sunday: agent's step). Weekday checks in `dates.py`.
+
+### L-L25-P12
+- claim: Mendeleev says, on 22 Nov 1875, that Lecoq's new metal may be his ekaaluminium and gives the properties and the source of 1871.
+- class: use of work (by Mendeleev, of his own earlier paper) and priority statement
+- source: Comptes rendus 81 (1875) pp. 969-972, "Remarques à propos de la découverte du gallium"; session of 22 Nov 1875 (issue id).
+- type: D
+- quote: "Son poids atomique sera El = 68; son oxyde aura la formule El²O³" ... "sa densité sera 5,9; par suite, son volume atomique sera 11,5" ... "Ces caractères de l'ekaaluminium étaient obtenus (Journ. de la Soc. chimique russe, 1871, t. III, p. 47) en considérant sa place dans le système périodique des éléments." ... "font présumer que ce nouveau métal n'est que l'ekaaluminium. Si les recherches ultérieures confirment l'identité des propriétés que je viens d'indiquer pour l'ekaaluminium avec celles du gallium, ce sera un exemple instructif de l'utilité de la loi périodique."
+- translation (agent): "Its atomic weight will be El = 68; its oxide will have the formula El²O³." "its density will be 5.9; so its atomic volume will be 11.5." "These characters of ekaaluminium were obtained (Journal of the Russian Chemical Society, 1871, vol. III, p. 47) by considering its place in the periodic system of the elements." "make one suppose that this new metal is only ekaaluminium. If further research confirms the identity of the properties that I have just given for ekaaluminium with those of gallium, it will be an instructive example of the usefulness of the periodic law."
+- edition opened: issue 81_21 leaves 62-63 (pp. 970-971), IMG; p. 972 OCR only.
+- note: the note says 5,9 for the density; the German print says 6,0 (FLAG). The note cites the Russian paper at p. 47 and the German print at "p. 171" (the Es page differs: FLAG). The statement "Le métal ... fusible à une température assez basse" gives no number. Date check in `dates.py`: 22 Nov 1875 is a Monday.
+
+### L-L25-P13
+- claim: Lecoq says he did not know Mendeleev's description before his own work.
+- class: quote (printed exchange: Lecoq's answer to Mendeleev's note of 22 Nov 1875)
+- source: Comptes rendus 81 (1875) pp. 1100-1105, session of 6 Dec 1875.
+- type: D
+- quote: "j'ignorais la description faite par M. Mendeleeff des propriétés supposées de son métal hypothétique: j'ajouterai même que cette ignorance m'a probablement été favorable" (OCR only).
+- translation (agent): "I did not know the description made by M. Mendeleeff of the supposed properties of his hypothetical metal; I will even add that this ignorance was probably favourable to me."
+- edition opened: issue 81_23, OCR; no image viewed.
+- note: label OCR. The exact page of the sentence within pp. 1100-1105: not recorded.
+
+### L-L25-P14
+- claim: On 1 May 1876 Lecoq gives the density of gallium as 4,7 (64 mg sample) and says that the density confirms the theoretical forecast, while the easy melting is unexpected.
+- class: content of a paper
+- source: Comptes rendus 82 (1876) p. 1037, session of 1 May 1876.
+- type: D
+- quote: "La densité du métal (déterminée approximativement sur un échantillon pesant 64 milligrammes) est 4,7 à 15 degrés et relativement à l'eau à 15 degrés. La moyenne des densités de l'aluminium et de l'indium est 4,8 à zéro. Ainsi la densité confirme les prévisions théoriques, tandis que l'extrême fusibilité est un fait complètement inattendu."
+- translation (agent): "The density of the metal (determined approximately on a sample weighing 64 milligrams) is 4.7 at 15 degrees, relative to water at 15 degrees. The mean of the densities of aluminium and indium is 4.8 at zero. So the density confirms the theoretical forecasts, while the extreme fusibility is a wholly unexpected fact."
+- edition opened: issue 82_18 leaf 31 (p. 1037), IMG.
+- note: the image was viewed for the numbers 64, 4,7, 15 and 4,8. The predicted 6,0 (German) or 5,9 (French) is not quoted in this note; the "forecast" here is the mean of Al and In (4,8). So the 4,7 does not test 5,9 or 6,0; it is a test against 4,8. Weekday of 1 May 1876: Monday (dates.py). The sealed note of 6 March 1876 was opened at this session (OCR).
+
+### L-L25-P15
+- claim: On 18 Sep 1876 Lecoq reports density 5,935 (mean of 5,90 and 5,97) and 5,956 for a second sample, and states the earlier 4,7 and the number 5,9 of Mendeleev.
+- class: content of a paper
+- source: Comptes rendus 83 (1876) pp. 611-613, session of 18 Sep 1876.
+- type: D
+- quote: "En mai 1876, j'essayai de mesurer la densité du gallium sur un échantillon de 6 centigrammes; j'obtins 4,7 à 15 degrés" ... "Cependant les calculs établis par M. Mendeleef pour un corps hypothétique, qui semble correspondre au gallium (du moins d'après plusieurs de ses propriétés), conduisaient au nombre 5,9." ... "1re expérience 5,90; 2e 5,97; Moyenne 5,935" ... "Il n'est pas besoin d'insister, je crois, sur l'extrême importance qui s'attache à la confirmation des vues théoriques de M. Mendeleef concernant la densité du nouvel élément."
+- translation (agent): "In May 1876 I tried to measure the density of gallium on a sample of 6 centigrams; I obtained 4.7 at 15 degrees." "However the calculations made by M. Mendeleef for a hypothetical body, which seems to correspond to gallium (at least by several of its properties), led to the number 5.9." "1st experiment 5.90; 2nd 5.97; mean 5.935." "It is not necessary to insist, I think, on the extreme importance that attaches to the confirmation of the theoretical views of M. Mendeleef concerning the density of the new element."
+- edition opened: issue 83_12 leaves 29-31 (pp. 611-613), IMG; leaf = page - 582.
+- note: in the May note the sample is "64 milligrammes" (L-L25-P14); here "6 centigrammes" (60 mg): the two are close but not the same number (FLAG, small). The OCR reads 5,0 and 6,956; the image has 5,9 and 5,956. Melting points 30,14 / 30,16 / 30,14 / 30,15 / 30,16 / 30,16 (IMG).
+
+### L-L25-P16
+- claim: Nilson, announcing scandium on 24 Mar 1879, does not name ekabor and puts the new element between tin and thorium with a weight of 160 to 180.
+- class: content of a paper
+- source: Comptes rendus 88 (1879) pp. 645-648, "Sur le scandium, élément nouveau", session of 24 Mar 1879.
+- type: D
+- quote: "Sa place sera ainsi entre l'étain et le thorium, et son poids atomique, compris entre 160 et 180" (OCR only).
+- translation (agent): "Its place will thus be between tin and thorium, and its atomic weight between 160 and 180."
+- edition opened: issue 88_12, OCR; images of pp. 646 and 648 downloaded, not viewed.
+- note: label OCR. A word search for "Mendel", "ékabor", "ekabor" in the OCR of pp. 645-648: no hit (the search was a letters-only regex; no hit means none in the OCR text, not none in the print). Thalén's spectrum note is dated "Upsala, le 11 mars 1870" in the OCR (probably 1879; FLAG, not viewed).
+
+### L-L25-P17
+- claim: Cleve (note of 18 Aug 1879) says the existence of the new metal was announced beforehand by Mendeleev as ekabor, with atomic weight 44, and sets 44 against 45 and oxide density 3,5 against 3,8.
+- class: use of work
+- source: Comptes rendus 89 (1879) pp. 419-422, "Sur le scandium. Note de M. P. Cleve", session of 18 Aug 1879.
+- type: D
+- quote: "Ce qui rend la découverte du scandium intéressante, c'est que son existence a été annoncée d'avance. Dans son Mémoire sur la loi de périodicité, M. Mendeleeff (¹) a prévu l'existence d'un métal à poids atomique 44. Il l'appelle ékabor. Les caractères de l'ékabor correspondent assez bien à ceux de scandium." Footnote (¹): "Ann. der Chemie und Pharmacie, Supplement, B. VIII, p. 133." Table: "Poids atomique, 44" / "Poids atomique, 45"; "La densité de l'oxyde est environ 3,5" / "La densité de l'oxyde est égale à 3,8."
+- translation (agent): "What makes the discovery of scandium interesting is that its existence was announced beforehand. In his memoir on the law of periodicity M. Mendeleeff foresaw the existence of a metal of atomic weight 44. He calls it ekabor. The characters of ekabor correspond fairly well to those of scandium." Footnote: "Annals of Chemistry and Pharmacy, Supplement, vol. VIII, p. 133." "Atomic weight 44" / "Atomic weight 45"; "The density of the oxide is about 3.5" / "The density of the oxide is equal to 3.8."
+- edition opened: issue 89_7 leaves 33-34 (pp. 421-422), IMG; p. 420 OCR (44,91 and 45,12; "On peut donc prendre 45").
+- note: first in what I read to name the identity. The "Mémoire" cited is the German print (p. 133 is the first page of the paper). Date 18 Aug 1879 is a Monday (dates.py). Nilson's own words after this note (Berichte 12, 1879; CR 91, 1880): not found.
+
+### L-L25-P18
+- claim: Winkler says that V. v. Richter stated first ("zuerst", p. 182, OCR), in a letter of 25 Feb 1886, that germanium is Mendeleev's ekasilicium; that Mendeleev, in a letter of 26 Feb 1886 NS (14 Feb OS), doubted it because of the volatility; and that Lothar Meyer, in a letter of 27 Feb 1886, called it ekasilicium from the beginning.
+- class: act (letters) and judgement
+- source: Winkler, "Mittheilungen über das Germanium", J. prakt. Chem. [2] 34 (1886) pp. 182-183.
+- type: D (Winkler's text in the same year); the letters themselves not read
+- quote: "nichts Anderes, als das vor fünfzehn Jahren von Mendelejeff prognosticirte 'Ekasilicium'" (p. 182, OCR); "Fast gleichzeitig äusserte sich Mendelejeff¹), der verdienstvolle Schöpfer des periodischen Systems, dahin, dass zwar mehrere der von mir angegebenen Eigenschaften des Germaniums an diejenigen des Ekasiliciums gemahnten, dass aber die beobachtete Flüchtigkeit des Elementes auf die Möglichkeit hindeute, es an anderer Stelle in das periodische System einreihen zu müssen." Footnotes: "¹) D. Mendelejeff, Brief, St. Petersburg, d. (14.) 26. Febr. 1886. ²) Lothar Meyer, Brief, Tübingen, d. 27. Februar 1886." (p. 183, IMG)
+- translation (agent): "nothing other than the 'ekasilicium' forecast by Mendelejeff fifteen years ago". "Almost at the same time Mendelejeff, the deserving creator of the periodic system, said that several of the properties of germanium that I gave did recall those of ekasilicium, but that the observed volatility of the element pointed to the possibility that it had to be put in another place in the periodic system." "Letter, St Petersburg, 14 (OS) / 26 Feb 1886." "Letter, Tübingen, 27 February 1886."
+- edition opened: `sim_journal-fuer-praktische-chemie-1834_1886_34` leaf 192 (p. 183), IMG; p. 182 OCR; leaf = page + 9.
+- note: "fünfzehn Jahren" counts from 1871 (15 years), as in dates.py. The Richter letter text (25 Feb 1886: Thursday) is cited in a footnote at p. 182 (OCR). The OS date 14 Feb 1886 equals 26 Feb NS (dates.py). The letters were not read.
+
+### L-L25-P19
+- claim: Winkler's measured numbers for germanium agree with the prediction: atomic weight 72,32 against 72; density 5,469 against 5,5; oxide 4,703 against 4,7; GeCl₄ boils at 86° against 100°, density 1,887 against 1,9, volume 113,3 against 113.
+- class: content of a paper
+- source: Winkler, J. prakt. Chem. [2] 34 (1886) pp. 201, 203-204, 212, 224.
+- type: D
+- quote: "Das spec. Gew. bestimmte Herr P. Mann bei 20,4° zu 5,469, also übereinstimmend mit Mendelejeff's Berechnung, derzufolge es ungefähr 5,5 betragen sollte." (p. 201, IMG) "Ihr Siedepunkt liegt bei 86°" (p. 224, IMG) and "von Mendelejeff das specifische Gewicht von EsCl₄ zu ungefähr 1,9, das Volumen zu 113, der Siedepunkt als wahrscheinlich etwas unter 100° liegend vorausberechnet worden war." (p. 224, IMG). "mit der von Mendelejeff für Ekasilicium berechneten so nahe überein, dass die Identität des Germaniums mit letzterem nicht zu bezweifeln ist." (p. 204, OCR)
+- translation (agent): "Mr P. Mann found the specific weight at 20.4° to be 5.469, so in agreement with Mendelejeff's calculation, by which it should be about 5.5." "Its boiling point lies at 86°." "Mendelejeff had calculated the specific weight of EsCl₄ as about 1.9, the volume as 113, the boiling point as probably a little under 100°." "agrees so closely with the value calculated by Mendelejeff for ekasilicium that the identity of germanium with it cannot be doubted."
+- edition opened: J. prakt. Chem. 34 leaves 210, 221, 233 (pp. 201, 212, 224), IMG; pp. 203-204 OCR.
+- note: the boiling point is 14 degrees below the 100 predicted; the print says "etwas unter 100°" and still counts it as agreement. Computed differences in section 5.5.
+
+### L-L25-P20
+- claim: Winkler's footnote says Newlands stated at the Chemical Society on 20 May 1886 that he had pointed out in 1864 a missing element of weight 73 in the C-Si-Ti-Sn group.
+- class: judgement in print (priority claim by a third person)
+- source: Winkler, J. prakt. Chem. [2] 34 (1886) p. 196, footnote.
+- type: D (Winkler reports Newlands)
+- quote: not copied word for word (OCR of a footnote with an English passage; the phrase "Chemical News of 30 July 1864" and the number 73 are in the OCR; "Chem. Ztg. 1886, 677" cited).
+- translation (agent): not applicable (no quote).
+- edition opened: J. prakt. Chem. 34, OCR only.
+- note: Chemical News 1864 and the Chemical Society meeting were not opened. 20 May 1886 is a Thursday (dates.py). For task `lives`.
+
+### L-L25-P21
+- claim: Mendeleev names the three successes in 1889 and the one oxide density.
+- class: quote
+- source: Faraday Lecture, J. Chem. Soc. 55 (1889) pp. 648, 651, 656.
+- type: R
+- quote: "We now know three cases of elements whose existence and properties were foreseen by the instrumentality of the periodic law. I need but mention the brilliant discovery of gallium, which proved to correspond to eka-aluminium of the periodic law, by Lecoq de Boisbaudran; of scandium, corresponding to eka-boron, by Nilson; and of germanium, which proved to correspond in all respects to eka-silicon, by Winckler." And (p. 656): "The above relations were precisely those which made it possible for me to be certain that the relative density of eka-silicon oxide would be about 4·7; germanium oxide, actually obtained by Winckler, proved, in fact, to have the relative density 4·703."
+- translation (agent): not needed (English print).
+- edition opened: JCS 55 leaves 663 (p. 648) and 671 (p. 656), IMG.
+- note: the lecture credits Nilson for scandium and names Cleve elsewhere (OCR p. 649); the 1879 notes show that Cleve, not Nilson, names the identity (FLAG). The lecture gives no density for gallium and no atomic weight for any of the three. The lecture ends on p. 656.
+
+### L-L25-P22
+- claim: The first-print year of the sentence on "Grundzüge der Chemie" is 1868 in the first-print OCR and 1858 in the reprint image.
+- class: date
+- source: Annalen Suppl. VIII, p. 138 (first print, OCR); K68 p. 45 (IMG).
+- type: D
+- quote: "Seit 1858, wo die erste Lieferung meines Werkes »Grundzüge der Chemie« erschienen ist, bin ich bemüht gewesen, diese Aufgabe zu lösen." (K68 p. 45, IMG); first-print OCR "1868".
+- translation (agent): "Since 1858, when the first part of my work 'Grundzüge der Chemie' appeared, I have tried to solve this task."
+- edition opened: K68 leaf 48, IMG; Hathi seq 540, OCR.
+- note: the true first-print year is not settled; the first-print image was not seen. I did not check the date of the first part of the book (not searched).
+
+### L-L25-P23
+- claim: The 1875 note cites "Liebig suppl., Bd VIII, p. 171" for ekasilicium; the first-print text on ekasilicium is on pp. 200-203.
+- class: date (page citation)
+- source: Comptes rendus 81 (1875) p. 971-972 (OCR for p. 972).
+- type: D
+- quote: "dont les propriétés présumées sont décrites dans le Journal de Liebig (suppl., Bd VIII, p. 171)"
+- translation (agent): "whose presumed properties are described in Liebig's Journal (suppl., vol. VIII, p. 171)".
+- edition opened: issue 81_21 p. 972, OCR; p. 971 IMG.
+- note: p. 171 of the first print (Hathi seq 573, OCR) holds the start of the section on weight determinations, not the Es text (agent's reading of OCR). Winkler cites p. 200/201; Cleve cites p. 133. FLAG.
+
+## De Chancourtois, Newlands, Odling and Meyer
+
+### 8. Ledger rows
+
+Classes: tie, printed exchange, judgement in print, use of work. A citation is not a tie. No tie was found among these persons before 1872.
+
+| ID | From to | Class | Where | Content | Label |
+|---|---|---|---|---|---|
+| L-L25-F1 | Deville to de Chancourtois | judgement in print | CR 54, issue of 14 Apr 1862 | names him; page not checked | OCR |
+| L-L25-F2 | de Chancourtois and Deville | printed exchange | CR 54, 14 and 21 Apr 1862 | Deville's note; the addition thanks Deville and says he did not know Deville's table | OCR |
+| L-L25-F3 | de Chancourtois to Dumas, Prout, Regnault | use of work | CR 54 p. 759 | table "offre à certains égards le résumé des travaux de M. Dumas"; Prout's principle; Regnault's specific heats | OCR |
+| L-L25-F4 | Gladstone and Foster with Newlands | printed exchange | CN 13 pp. 113, 130 | objection, question, answer, reply letter | IMG |
+| L-L25-F5 | Newlands to Cannizzaro | use of work | CN 13 p. 113 | "atomic weights on Cannizzarro's system" | IMG |
+| L-L25-F6 | Newlands and "Studiosus" | printed exchange | CN 10 p. 59 (reprint) | answer to a correspondent | OCR, REC |
+| L-L25-F7 | Odling to H. Rose, Deville, Troost | use of work | QJ Sci 1 p. 646 footnote | niobium weights ("the mean being 184"); no other person named in pp. 642-648 | OCR |
+| L-L25-F8 | Meyer 1864 to Gmelin, Pettenkofer, Dumas | use of work | p. 136 footnote | list of earlier authors | OCR |
+| L-L25-F9 | Meyer 1870 to Mendeleev | use of work and judgement in print | K68 p. 10 | "im Wesentlichen identisch"; cites Z. f. Chem. 1869 Nr. 13 S. 405 | IMG |
+| L-L25-F10 | Meyer 1870 to Meyer 1864 | use of work (own) | K68 p. 10 | "Schon 1864 konnte ich ... unter ein und dasselbe Schema bringen" | OCR |
+| L-L25-F11 | Mendeleev 1889 to de Chancourtois, Newlands, Strecker | judgement in print | J. Chem. Soc. 55 p. 638 | "stood foremost in the way towards the discovery of the periodic law" | IMG |
+| L-L25-F12 | Mendeleev 1889 to Meyer | judgement in print | p. 652 | "his well-known paper" | OCR |
+| L-L25-F13 | Newlands 1884 to Mendeleev | judgement in print | preface | priority claim, "eka-silicium" | OCR, REC |
+| L-L25-F14 | Mendeleev 1869 (Russian) to Odling | use of work | ЖРХО 1 p. 76 fn | earlier task | earlier task |
+| L-L25-F15 | Seubert 1895 to de Chancourtois, Newlands | judgement in print | K68 pp. 119-122 | "weder de Chancourtois noch Newlands" had a real share | OCR, SEC |
+
+## V-2. Personal acts. Ledger and quotation bank
+
+Letopis = R. B. Dobrotin, N. G. Karpilo, L. S. Kerova and D. N. Trifonov, *Летопись жизни и деятельности Д. И. Менделеева* (Letopis’ zhizni i deyatel’nosti D. I. Mendeleeva, Chronicle of the life and work of D. I. Mendeleev, translation by the agent), ed. A. V. Storonkin, Leningrad, Nauka, 1984. [PDF](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf). H even where its pages are IMG. H means “the editors report”, not an eyewitness. Short quotations of documents transmitted by them are explicitly marked. No reproduction rights assumed. In the sections used, PDF index starting at 1 equals printed page plus one. [PDF 60 n. 2](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=60) IMG explicitly marks New Style dates with an asterisk. Unstarred Russian dates taken OS, checked by the dual dates there and on pp. 109, 189 and 191. Weekdays and elapsed days in the timeline below.
+
+### L-L25-V1
+- claim: The President announced the award to Mendeleev and Meyer at the Thursday 30 November 1882 meeting.
+- class: act
+- source: Royal Society, President’s Address, Proceedings XXXIV, 329, meeting date on p. 301.
+- type: D
+- quote: The Davy Medal has been awarded to Dimitri Ivanovitch Mendeleeff and Lothar Meyer.
+- translation (agent): English original.
+- edition opened: https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34/page/n350/mode/1up IMG, leaf 350. See V-1.
+- note: A joint attribution, no joint personal act.
+
+### L-L25-V2
+- claim: The chronicle places a meeting with Kekulé in the German section of the Paris exhibition on 15 April 1867 NS.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 90
+- type: H
+- quote: В немецком отделе встретил А. Кекуле.
+- translation (agent): V nemetskom otdele vstretil A. Kekule. In the German section he met A. Kekulé.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=91 IMG, text only
+- note: No topic recorded. The notebook reference on a different entry is not given as evidence for this sentence.
+
+### L-L25-V3
+- claim: On 25 March 1879 NS, the day after the recorded arrival at Rome, Cannizzaro gave Mendeleev introductions for Sicily.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 190
+- type: H
+- quote: Менделеев получил от него рекомендательные письма к ученым и инженерам Сицилии.
+- translation (agent): Mendeleev poluchil ot nego rekomendatel’nye pis’ma k uchenym i inzheneram Sitsilii. Mendeleev received from him letters of introduction to scientists and engineers in Sicily.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=191 IMG, text only
+- note: Preceding sentence names S. Cannizzaro. This is the editors’ report. The letters were not seen. No retrojection to Karlsruhe.
+
+### L-L25-V4
+- claim: Mendeleev showed samples from Lecoq at the Russian society on 11 January 1879 OS.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 189
+- type: H
+- quote: полученные от П. Лекока де Буабодрана
+- translation (agent): poluchennye ot P. Lekoka de Buabodrana. Received from P. Lecoq de Boisbaudran.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=190 IMG, text only
+- note: Gallium and its compounds. No date of transfer. No private letter about remeasuring density inferred.
+
+### L-L25-V5
+- claim: Cleve wrote to Mendeleev on 19 August 1879 NS, the day after the Paris communication.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 199
+- type: D quoted in H
+- quote: Ваш элемент экабор выделен. Это — скандий
+- translation (agent): Vash element ekabor vydelen. Eto — skandii. Your element eka-boron has been isolated. It is scandium.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=200 IMG, text only
+- note: Date also p. 191, IMG. Letter quoted in Russian, original language unverified. Archive НАМ ЛГУ (NAM LGU), I-В-1-1-66 per note 3. No autograph seen.
+
+### L-L25-V6
+- claim: Mendeleev’s reply of 31 August 1879 OS speaks conditionally and points to the element still missing.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 199
+- type: D draft quoted in H
+- quote: если скандий — экабор
+- translation (agent): esli skandii — ekabor. If scandium is eka-boron.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=200 IMG, text only
+- note: The reply names eka-silicon. Surviving draft according to the editors, NAM LGU I-А-15-1-13 per note 4. No claim of delivery.
+
+### L-L25-V7
+- claim: Nilson asked for the return of scandium compounds on 23 May 1884 NS. A reply is listed on 14 September OS.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 243
+- type: H
+- quote: Менделеев ответил на письмо Л. Нильсона от *23 мая.
+- translation (agent): Mendeleev otvetil na pis’mo L. Nil’sona ot *23 maya. Mendeleev answered L. Nilson’s letter of 23 May.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=244 IMG, text only
+- note: Editors’ narrative only. Also p. 242 IMG, Nilson wrote on beryllium chloride on 17 April NS, reply on 16 April OS. Different calendars explain the order.
+
+### L-L25-V8
+- claim: Meyer sent Mendeleev an offprint in the 1880 priority controversy according to the Russian editors.
+- class: act
+- source: Dobrotin et al., Letopis (1984), p. 226
+- type: H
+- quote: Оттиск своей статьи Л. Мейер послал Менделееву
+- translation (agent): Ottisk svoei stat’i L. Meier poslal Mendeleevu. L. Meyer sent an offprint of his article to Mendeleev.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=227 IMG, text only
+- note: The editors connect this to the response. No dated covering letter or independent receipt located here. Keep distinct from the printed dispute and award. The page is unnumbered, first leaf of commentary after p. 225.
+
+### L-L25-V9
+- claim: On 17 February OS 1886 Mendeleev answered Winkler’s 26 February NS letter by telegram.
+- class: tie
+- source: Dobrotin et al., Letopis (1984), p. 249
+- type: H quoting telegram
+- quote: что германий есть экасилиций
+- translation (agent): chto germanii est’ ekasilitsii. That germanium is eka-silicon.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=250 IMG, text only
+- note: Words in quotation marks in the editors’ account of the telegram. See V-3 on the two directions and date discrepancy. No manuscript seen.
+
+## V-3. Exchange table and supplementary ledger
+
+### L-L25-V10
+- claim: Lecoq says ignorance of the prediction probably helped him.
+- class: printed exchange
+- source: Lecoq de Boisbaudran, CR 81 no. 23, 6 Dec 1875, 1105, first print.
+- type: D
+- quote: j’ignorais la description faite par M. Mendeleeff des propriétés supposées de son métal hypothétique
+- translation (agent): I did not know M. Mendeleeff’s description of the supposed properties of his hypothetical metal.
+- edition opened: https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-12-06_81_23/page/n40/mode/1up IMG, leaf 41.
+- note: Improves P13 from OCR to IMG. He says he would have looked “dans les précipités formés par l’ammoniaque, et non, comme je l’ai fait, dans les solutions ammoniacales” (in the precipitates formed by ammonia and not, as I did, in the ammoniacal solutions). Also read his footnote on solubility and sensitivity. This is his counterfactual, not independent proof.
+
+### L-L25-V11
+- claim: Winkler sent Mendeleev an offprint with his letter dated 26 February 1886.
+- class: tie
+- source: Winkler to Mendeleev, quoted by Sztejnberg, Rev. CENIC Cienc. Quím. 53 special issue (2022), 103–119, pp. 110–111 after Makarenya (1966), p. 55.
+- type: D in H, indirect
+- quote: Позвольте мне препроводить Вам при сем отдельный оттиск
+- translation (agent): Pozvol’te mne preprovodit’ Vam pri sem otdel’nyi ottisk. Allow me to forward you herewith a separate impression.
+- edition opened: https://www.researchgate.net/publication/360608674 SEC, transcription. The salutation is not addressed to royalty, despite the English rendering.
+- note: Russian translation as reproduced. See also Letopis p. 248 IMG for date NS and enclosure, p. 249 for acknowledgment by telegram. No German manuscript read.
+
+### L-L25-V12
+- claim: The chroniclers distinguish the requested start of leave, 17 February OS 1869, from the journey.
+- class: date
+- source: Dobrotin et al., Letopis (1984), p. 109
+- type: H
+- quote: Отпуск был отсрочен.
+- translation (agent): Otpusk byl otsrochen. The leave was deferred.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=110 IMG, text only
+- note: Footnote 1 to 15 February. Their proposed departure is 1 March OS, p. 110. Contrast the table report on the separate date of printing.
+
+### L-L25-V13
+- claim: In the editors’ account Mendeleev left St Petersburg on 1 March OS 1869 and returned on 12 March OS.
+- class: act
+- source: Dobrotin et al., Letopis (1984), p. 110
+- type: H
+- quote: Выехал из Петербурга для обследования сыроварен.
+- translation (agent): Vyekhal iz Peterburga dlya obsledovaniya syrovaren. Left Petersburg to inspect cheese dairies.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=111 IMG, text only
+- note: This period includes the Society meeting on 6 March OS. The cause of his absence is not in the minutes. Do not infer a postal date from this reconstruction.
+
+### L-L25-V14
+- claim: The chronicle assigns news of Odling’s table to Savchenkov at the Society on 3 April OS 1869.
+- class: act
+- source: Dobrotin et al., Letopis (1984), p. 110
+- type: H
+- quote: узнал от Ф. Н. Савченкова
+- translation (agent): uznal ot F. N. Savchenkova. Learned from F. N. Savchenkov.
+- edition opened: https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=111 IMG, text only
+- note: See also the dated addition 5 April OS. No personal act between Odling and Mendeleev. Check the original initials in the Russian proof if naming him.
+
+| Direction and date | Act and source | Classification |
+|---|---|---|
+| Meyer → Mendeleev, Karlsruhe, Dec 1869, in print 1870 | Annalen Suppl. VII 355 OCR, K68 pp. 10–11 IMG via F9. “im Wesentlichen identisch” (essentially identical, translation by agent) refers to the arrangement. Cites Zeitschrift p. 405 | D, use and judgement |
+| Mendeleev → Meyer, 1871 | The polemic belongs to [Berichte 4, 348–352](https://doi.org/10.1002/cber.187100401120). Letopis pp. 118 and 123 OCR assign writing to March and list the issue in December. The day and actual issue date are unconfirmed. [Gordin, n. 34](https://static1.squarespace.com/static/5275adb7e4b0298e6ac6bc86/t/52c0803de4b092fc88b7c7ef/1388347453259/Gordin-2012-MendeleevMeyer.pdf) locates the objection to relying on the German rendering at p. 351. First print not read | H SEC, printed dispute. Do not present as direct quotation |
+| Annalen Suppl. VIII, volume 1872, p. 138 | Cross-reference to Berichte 1871, 348. See P10 and K68 p. 45 IMG. Predict §7 and P10 disagree on whether the first-print note was read. Use K68 only | D via 1895 reprint. No named attack on Meyer in the note itself |
+| Meyer and Mendeleev, 1880 | K68 editorial note to p. 119 OCR points to Berichte 13, 259, 1796 and 2043. Letopis pp. 205 OCR and 226 IMG give 4 April OS for composition of Mendeleev’s reply and identify his pp. 1796–1804. [Publisher record](https://onlinelibrary.wiley.com/doi/10.1002/cber.188001302136/abstract). Gordin n. 34 locates Meyer’s response on the difficulty of checking Russian in Chemical News 43 (1881), 15 | H SEC and REC. No immediate rejoinder by Meyer in 1871–72 located. Separate offprint report V8 |
+| Lecoq → Academy, Paris, 20 Sept 1875, Mendeleev → Academy, 22 Nov, Lecoq → Academy, 6 Dec | CR 81 pp. 493, 971 and 1105 IMG (P11, P12, V10). Mendeleev suspects eka-aluminium before the 1876 density measurement | D, printed exchange. [Balarew p. 40](https://d-nb.info/1321554257/34#page=4) SEC reports a letter. No such text found. V4 is later |
+| Richter → Winkler, Breslau 25 Feb 1886, Mendeleev → Winkler, Petersburg 26 Feb NS, Meyer → Winkler, Tübingen 27 Feb | P18, Winkler 1886 pp. 182–183 OCR/IMG. “D. Mendelejeff, Brief, St. Petersburg, d. (14.) 26. Febr. 1886.” (letter, St Petersburg, 14/26 February, translation by agent). Volatility is the reservation. A recipient’s printed account | D concerning receipt and content. Neither manuscript nor literal text of this outward letter located. Letopis 248 dates a possible cadmium analogy letter 15 Feb OS, one day later. Do not conflate |
+| Winkler → Mendeleev, 26 Feb NS, reply by telegram 17 Feb OS | V11 and V9. A separate incoming letter on the same Gregorian day as the date in Winkler’s footnote | Tie by letter and acknowledgment through published accounts. Sequence alone is no evidence that either letter of the 26th answers the other |
+| Winkler → Mendeleev, 5 Mar NS, reply 28 Feb OS | Letopis 249 IMG reports dispatch of argyrodite and thanks, then 7 Mar OS public display of samples | H, material exchange |
+| Others | No pre-1887 act with Newlands or de Chancourtois located. Odling via V14 only. The medals do not demonstrate joint work. The 1860 list alone is a place | No ties inferred from references, priority or attendance |
+
+**Correction to the task’s reference.** The [2020 paper, pp. 8–15](https://acshist.scs.illinois.edu/bulletin_open_access/v45-1/v45-1%20pp8-15.pdf#page=5) is Charles S. Weinert’s. His p. 12 supports 26 February for the letter from St Petersburg. Sztejnberg’s 2022 paper supplies text for the letter in the opposite direction. The Letopis bibliography, pp. 18–19 OCR, also identifies T. V. Volkova, Uspekhi khimii 13 (1944), 317–337, letters **to** Mendeleev including Lecoq, Winkler and Nilson. Article not retrieved. A collection of incoming letters cannot establish a specific outgoing density correction.
