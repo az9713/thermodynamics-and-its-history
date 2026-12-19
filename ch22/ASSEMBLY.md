@@ -22,9 +22,9 @@ Product: `ch22/chapter22.md`. A plain count with the HTML comments removed gives
 
 ## 3. Figures
 
-Not placed. 22 images are in `ch22/img` (`xref_check.py` prints "figures: 0 placed of 22"). Stage W4 places each once with its manifest caveats.
+Placed in stage W4 (2026-12-19): 17 figure blocks with all 22 images, links in the notes, 4 wide equations broken; see `ch22/FIGURES.md`. Stage W4 changed `chapter22.md` only by inserting figures and links and line breaks, and by writing `\mathbf\Omega` for `\boldsymbol\Omega` (10 places; the MathJax of `vendor/` has no `boldsymbol` extension). `assemble.py` and `ep223.md` hold the old form, so a plain run of `assemble.py` now says "differs from the file"; never `--force`.
 
 ## 4. Left open, and points for the reviewers
 
 The gaps of section W2 stay in the text and in "Not found" (9 groups). The main ones: the value of $Q$ of case 2 and experiment 80 of Table IV (22.6); the diffusion table of p. 75 (two printed series differ and the tube model is not fully read); the input that gives 3525 for iron; carbonic acid 7/9 not recomputed; the "4356" of Niven (machine text only); a report of Thomson on the paper of 1866 and Maxwell's letters to Thomson (not found); the second-order constants $r$ and $r'$ of Clausius p. 45 (not recomputed); the derivation of (143) from (75), (77) and (54) (not repeated).
-Checks (2026-12-19): `xref_check.py` PASS, `symbol_scan.py` PASS (0 undeclared), `problems.py` PASS (60 checks), `assemble.py` "identical to the file". Not yet run: W4 checks (links, figures, `render_check`).
+Checks (2026-12-19): `xref_check.py` PASS, `symbol_scan.py` PASS (0 undeclared), `problems.py` PASS (60 checks), `assemble.py` "identical to the file". W4 checks: see `ch22/FIGURES.md` section 5.
