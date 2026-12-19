@@ -1,0 +1,96 @@
+N1866 cells 56 distinct numbers 56 symbols 62 shared-number cells [22, 33, 34, 35, 45, 50]
+N1865 cells 56 distinct numbers 56 symbols 62 shared-number cells [22, 33, 34, 35, 45, 50]
+N1866 cells whose number differs from 7*col+row+1 (symbol, printed, expected): [('Cr', 19, 18), ('Ti', 18, 19), ('Ce/La', 33, 32), ('Zr', 32, 33), ('U', 40, 39), ('Sn', 39, 40), ('Te', 43, 42), ('I', 42, 43)]
+N1865 exceptions: [('Cr', 19, 18), ('Ti', 18, 19), ('Zn', 25, 24), ('Y', 24, 25), ('Ce/La', 33, 32), ('Zr', 32, 33), ('U', 40, 39), ('Sn', 39, 40), ('Te', 43, 42), ('I', 42, 43), ('Tl', 53, 51), ('Pb', 54, 52), ('Th', 56, 53), ('Hg', 52, 54), ('Os', 51, 56)]
+N1866 pairs 49 number difference exactly 7: 37 other differences: [6, 8]
+   no family (H, Tl or Hg is alone) 3
+      [('H', 'F', 7), ('Ba/V', 'Hg', 7), ('Ta', 'Tl', 7)]
+   alike (same family) 17
+      [('F', 'Cl', 7), ('Li', 'Na', 7), ('Na', 'K', 7), ('G', 'Mg', 7), ('Mg', 'Ca', 7), ('Ca', 'Zn', 7), ('Zn', 'Sr', 7), ('Sr', 'Cd', 7), ('Cd', 'Ba/V', 7), ('Bo', 'Al', 7), ('Y', 'Ce/La', 8), ('Ce/La', 'U', 7), ('C', 'Si', 7), ('Si', 'Ti', 6), ('Zr', 'Sn', 7), ('N', 'P', 7), ('O', 'S', 7)]
+   not alike 29
+      [('Cl', 'Co/Ni', 7), ('Co/Ni', 'Br', 7), ('Br', 'Pd', 7), ('Pd', 'I', 6), ('I', 'Pt/Ir', 8), ('K', 'Cu', 7), ('Cu', 'Rb', 7), ('Rb', 'Ag', 7), ('Ag', 'Cs', 7), ('Cs', 'Os', 7), ('Al', 'Cr', 8), ('Cr', 'Y', 6), ('U', 'Ta', 6), ('Ti', 'In', 8), ('In', 'Zr', 6), ('Sn', 'W', 8), ('W', 'Pb', 7), ('P', 'Mn', 7), ('Mn', 'As', 7), ('As', 'Di/Mo', 7), ('Di/Mo', 'Sb', 7), ('Sb', 'Nb', 7), ('Nb', 'Bi', 7), ('S', 'Fe', 7), ('Fe', 'Se', 7), ('Se', 'Ro/Ru', 7), ('Ro/Ru', 'Te', 8), ('Te', 'Au', 6), ('Au', 'Th', 7)]
+N1865 pairs 49 number difference exactly 7: 30 other differences: [2, 5, 6, 8, 9, 10]
+   no family (H, Tl or Hg is alone) 3
+   alike (same family) 17
+   not alike 29
+nitrogen group N P number difference 7 printed text says 7 elements between; OK
+nitrogen group P As number difference 14 printed text says 14 elements between; OK
+nitrogen group As Sb number difference 14 printed text says 14 elements between; OK
+nitrogen group Sb Bi number difference 14 printed text says 14 elements between; OK
+N 6, P 13: elements strictly between = 6
+1863: Li + 4K = 163
+1863: mean of Ca and Ba = 44.25 printed Sr 43.8
+FLAG Newlands 1863 (reprint 1884, OCR): Sr printed 43.8, mean of Ca 20 and Ba 68.5 is 44.25
+1863: mean of Mg and Cd = 34.0 printed Zn 32.6
+FLAG Newlands 1863 (reprint 1884, OCR): Zn printed 32.6, mean of Mg 12 and Cd 56 is 34.0
+1864 (reprint): (28+118)/2 = 73 ; (28+73)/2 = 50.5
+FLAG Odling p.644 (IMG): Au - Ag: 296.5 - 108 = 188.5, printed 88.5
+   note: printed minuend Au 296.5 differs from the p.643 table value 196.5
+   note: printed subtrahend Sn 118.5 differs from the p.643 table value 118.0
+   note: printed minuend Sn 118.5 differs from the p.643 table value 118.0
+FLAG Odling 1864: Sn is 118 in the p.643 table and 118.5 in the p.644 difference table (both IMG); Pb - Sn = 88.5 and Sn - Si = 90.5 use 118.5
+FLAG Odling 1864 p.643 (IMG, full-size crop) prints 'Pt 106.5' in column 4 beside Ro and Ru; p.644 (IMG) has 'Os - Pd = 199 - 106.5'. Copied as printed.
+Odling p.644 first table: 18 rows; printed differences min 84.5 max 97.0
+FLAG Odling p.644 (IMG): W - V: 184 - 137 = 47.0, printed 48
+Odling p.644 second table: 17 rows checked
+Odling p.643 cells lower than the cell above: [[], [], [], ['Sn', 'I', 'V'], ['Au']]
+  16-step Cl F 16.5 printed 16.5 OK (p.645 IMG)
+  16-step K Na 16.0 printed 16 OK (p.645 IMG)
+  16-step Na L 16.0 printed 16 OK (p.645 IMG)
+  16-step Mo Se 16.0 printed 16 OK (p.645 IMG)
+  16-step S O 16.0 printed 16 OK (p.645 IMG)
+  16-step Ca Mg 16.0 printed 16 OK (p.645 IMG)
+  16-step Mg G 15.0 printed 15 OK (p.645 IMG)
+  16-step P N 17.0 printed 17 OK (p.645 IMG)
+  16-step Al B 16.5 printed 16.5 OK (p.645 IMG)
+  16-step Si C 16.0 printed 16 OK (p.645 IMG)
+  Mo - Se with the p.643 table value Se 79.5: 16.5
+FLAG Odling 1864: Se is 79.5 in the p.643 table and 80 in the p.644 and p.645 difference tables (IMG). With 79.5, Mo - Se = 16.5, not 16.
+Meyer 1864 Na - Li / 1 = 16.02 printed 16.02 OK
+Meyer 1864 Mg - Be / 1 = 14.7 printed 14.7 OK
+Meyer 1864 Si - C / 1 = 16.5 printed 16.5 OK
+Meyer 1864 P - N / 1 = 16.96 printed 16.96 OK
+Meyer 1864 S - O / 1 = 16.07 printed 16.07 OK
+Meyer 1864 Cl - Fl / 1 = 16.46 printed 16.46 OK
+Meyer 1864 K - Na / 1 = 16.08 printed 16.08 OK
+Meyer 1864 Ca - Mg / 1 = 16.0 printed 16.0 OK
+Meyer 1864 As - P / 1 = 44.0 printed 44.0 OK
+Meyer 1864 Se - S / 1 = 46.73 printed 46.7 OK
+Meyer 1864 Br - Cl / 1 = 44.51 printed 44.51 OK
+Meyer 1864 Rb - K / 1 = 46.27 printed 46.3 OK
+Meyer 1864 Sr - Ca / 1 = 47.6 printed 47.6 OK
+Meyer 1864 Sn - Si / 2 = 44.55 printed 44.55 OK
+Meyer 1864 Sb - As / 1 = 45.6 printed 45.6 OK
+Meyer 1864 Te - Se / 1 = 49.5 printed 49.5 OK
+Meyer 1864 J - Br / 1 = 46.83 printed 46.8 OK
+Meyer 1864 Cs - Rb / 1 = 47.6 printed 47.6 OK
+Meyer 1864 Ba - Sr / 1 = 49.5 printed 49.5 OK
+Meyer 1864 Pb - Sn / 2 = 44.7 printed 44.7 OK
+Meyer 1864 Bi - Sb / 2 = 43.7 printed 43.7 OK
+Meyer 1864 Tl - Cs / 2 = 35.5 printed 35.5 OK
+Meyer 1864: Si 28.5 + 44.55 = 73.05 (not printed; the print leaves '-')
+Meyer 1870 cells lower than the cell above: [('VII', 'J'), ('VIII', 'Ir'), ('VIII', 'Au')]
+Meyer 1870 atomic volumes (weight / density):
+   In (equivalent 37.8) = 5.0943 printed 5.1 IMG OK
+   In (75.6, divalent) = 10.1887 printed 10.2 IMG OK
+   In (113.4) = 15.283 printed 15.3 IMG OK
+   U (180) = 9.7826 printed 9.8 OCR value 9,8; density 18,4 IMG OK
+   Ce 46 -> 8.4 and Ce 92 -> 16.7 (OCR): density range that gives both: 5.493 to 5.509
+Meyer 1870 table K68 p.11 (IMG): Na - Li = 15.98 ; K - Na = 16.05 ; Rb - K = 46.16 ; Cs - Rb = 47.5 ; Tl - Cs = 70.0
+   Meyer 1870 VI-VIII / VII-IX: Ta - Nb = 88.5
+   Meyer 1870 VI-VIII / VII-IX: W - Mo = 87.9
+FLAG Meyer 1870 K68 p.11 (IMG): W - Mo = 87.9, outside the printed range 88 to 92
+   Meyer 1870 VI-VIII / VII-IX: Pt - Pd = 90.5
+   Meyer 1870 VI-VIII / VII-IX: Ir - Rh = 92.6
+FLAG Meyer 1870 K68 p.11 (IMG): Ir - Rh = 92.6, outside the printed range 88 to 92
+   Meyer 1870 VI-VIII / VII-IX: Os - Ru = 95.1
+FLAG Meyer 1870 K68 p.11 (IMG): Os - Ru = 95.1, outside the printed range 88 to 92
+   Meyer 1870 VI-VIII / VII-IX: Au - Ag = 88.54
+   Meyer 1870 VI-VIII / VII-IX: Hg - Cd = 88.2
+   Meyer 1870 VI-VIII / VII-IX: Tl - In = 89.3
+   Meyer 1870 VI-VIII / VII-IX: Pb - Sn = 88.6
+   Meyer 1870 VI-VIII / VII-IX: Bi - Sb = 85.4
+FLAG Meyer 1870 K68 p.11 (IMG): Bi - Sb = 85.4, outside the printed range 88 to 92
+de Chancourtois: halved elements 11 ; 1/16 spire in 7 Apr print; '16 parties egales' in 5 May print
+FLAGS: 11
+PASS
