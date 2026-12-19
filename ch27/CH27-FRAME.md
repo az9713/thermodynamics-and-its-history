@@ -41,6 +41,7 @@ Chapter 18 gives the first-law differential on a homogeneous equilibrium branch.
 | $n,r$ | Number of independent components, number of phases | Dimensionless counts in the phase rule. $n_i$ in the mixing section denotes amount. |
 | $R$ | Molar gas constant | J/(mol K). Specific gas constants are labeled by component. |
 | $Q,E$ | Reversible heat entering the system, and electromotive force | J and V. State sign of work and charge before using the cell equations. |
+| $d,\delta,\Delta$ | Differential, virtual variation or path increment, and finite change | The form of the increment is specified alongside each balance. |
 
 ### Notes of the chapter head
 

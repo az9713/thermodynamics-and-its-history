@@ -12,16 +12,16 @@ REFERENCE = runpy.run_path(str(ROOT / "code/ch25/xref_check.py"))
 SYMBOLS = runpy.run_path(str(ROOT / "code/ch25/symbol_scan.py"))
 
 
-def check_structure(text):
+def check_structure(text, chapter_number=26):
     sections = list(REFERENCE["SECTION"].finditer(text))
-    assert [item[1] for item in sections] == [f"26.{i}" for i in range(1, 9)]
+    assert [item[1] for item in sections] == [f"{chapter_number}.{i}" for i in range(1, 9)]
     all_tags = REFERENCE["TAG"].findall(text)
     assert len(all_tags) == len(set(all_tags))
     for episode, start in enumerate(sections, 1):
         end = sections[episode].start() if episode < len(sections) else len(text)
         tags = REFERENCE["TAG"].findall(text, start.end(), end)
-        assert tags and all(tag.startswith("26.") for tag in tags)
-        values = [int(re.match(r"26\.(\d+)", tag)[1]) for tag in tags]
+        assert tags and all(tag.startswith(f"{chapter_number}.") for tag in tags)
+        values = [int(re.match(r"\d+\.(\d+)", tag)[1]) for tag in tags]
         assert values == sorted(values)
         assert all(60 * (episode - 1) < value <= 60 * episode for value in values)
 
@@ -30,12 +30,12 @@ def check_structure(text):
     missing = set(REFERENCE["REF"].findall(prose)) - set(all_tags)
     for ref in sorted(missing):
         number = int(ref.split(".")[0])
-        if number < 26 and ref in REFERENCE["earlier_reference_data"](number)[0]:
+        if number < chapter_number and ref in REFERENCE["earlier_reference_data"](number)[0]:
             continue
         raise AssertionError(f"Unresolved equation reference ({ref})")
     for ref in set(re.findall(r"§(\d{1,2}\.\d+)", prose)):
         number = int(ref.split(".")[0])
-        targets = [item[1] for item in sections] if number == 26 else REFERENCE["earlier_reference_data"](number)[1]
+        targets = [item[1] for item in sections] if number == chapter_number else REFERENCE["earlier_reference_data"](number)[1]
         assert ref in targets, ref
 
     definitions = REFERENCE["DEFINITION"].findall(text)
@@ -43,7 +43,7 @@ def check_structure(text):
     uses = set(re.findall(r"\[\^([^\]\n]+)\](?!:)", text))
     assert set(definition_counts) == uses, (uses - definition_counts.keys(), definition_counts.keys() - uses)
     for key, definition in definitions:
-        assert re.fullmatch(r"26[0-8]-\d+", key) and definition_counts[key] == 1, key
+        assert re.fullmatch(rf"{chapter_number}[0-8]-\d+", key) and definition_counts[key] == 1, key
         assert REFERENCE["TYPE"].search(definition) or "Types D and H" in definition, key
     problems, solutions = text.split("## Problems\n", 1)[1].split("## Solutions\n", 1)
     solutions = re.split(r"^\[\^", solutions, maxsplit=1, flags=re.M)[0]
@@ -52,7 +52,7 @@ def check_structure(text):
     print(f"8 episodes, {len(all_tags)} equations, {len(definitions)} notes and 8 solutions: PASS")
 
 
-def check_symbols(text):
+def check_symbols(text, chapter_number=26):
     def used(fragment):
         fragment = re.sub(r"\{\\rm\s+[^{}]*\}", "", fragment)
         return {key for expression in SYMBOLS["MATH"].findall(fragment) for key in SYMBOLS["symbols"](expression)}
@@ -64,20 +64,20 @@ def check_symbols(text):
         if row.startswith("| "):
             declared.update(used(row.split("|")[1]))
     local = defaultdict(set)
-    for key, symbols in re.findall(r"^\| (26\.\d+|Problems|Solutions) \| (.*?) \|", text, re.M):
+    for key, symbols in re.findall(rf"^\| ({chapter_number}\.\d+|Problems|Solutions) \| (.*?) \|", text, re.M):
         local[key].update(used(symbols))
     errors = {}
     sections = re.split(r"^## (.+)$", text, flags=re.M)
     for title, body in zip(sections[1::2], sections[2::2]):
         key = title.split()[0]
-        if not (key.startswith("26.") or key in {"Problems", "Solutions"}):
+        if not (key.startswith(f"{chapter_number}.") or key in {"Problems", "Solutions"}):
             continue
         body = re.sub(r"^\[\^.*$", "", body, flags=re.M)
         unknown = used(body) - declared - local[key]
         if unknown:
             errors[key] = sorted(unknown)
     assert not errors, f"Undeclared symbols: {errors}"
-    print("Chapter 26 notation and local symbols: PASS")
+    print(f"Chapter {chapter_number} notation and local symbols: PASS")
 
 
 def main():
