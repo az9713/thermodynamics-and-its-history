@@ -10,11 +10,11 @@ An atomic weight is a number assigned to an element. A place in a chemical famil
 
 ### Results used from earlier chapters
 
-Chapter 12 follows the use of atomic heats in choosing among weights. Chapter 21 makes the distinction between a combining weight and an atomic weight and follows Cannizzaro's means of establishing a common scale. Those two strands help explain why rearranging the elements became a different problem after the earlier weights were reconsidered.
+Sections 12.5–12.6 follow the use of atomic heats in choosing among weights. Sections 21.2–21.5 distinguish a combining weight from an atomic weight and follow Cannizzaro's means of establishing a common scale. Section 21.8 places those arguments alongside the Karlsruhe congress. Those strands help explain why rearranging the elements became a different problem after the earlier weights were reconsidered.
 
 ### Status of the results
 
-The periodic law as stated in the nineteenth-century papers is an empirical regularity. The tables supply evidence about its range. The chapter proves the consequences of precise mathematical rules applied to those tables and reconstructs the measurements used in the tests. The properties of the empty place depend on chemical analogies and approximations whose limits appear in the lecture and in the discovery papers.
+**Measured finding.** The periodic law as stated in the nineteenth-century papers is an empirical regularity. The tables supply evidence about its range. The chapter proves the consequences of precise mathematical rules applied to those tables and reconstructs the measurements used in the tests. The properties of the empty place depend on chemical analogies and approximations whose limits appear in the lecture and in the discovery papers.
 
 ### Notation and units
 
@@ -29,7 +29,7 @@ The periodic law as stated in the nineteenth-century papers is an empirical regu
 | $p$ | Increment of that variable per full turn. |
 | $r,h$ | Cylinder radius and axial pitch. |
 | $k$ | Ordinal or count, distinguished by context from a weight. |
-| $M$ | Mass per amount of chemical substance in a stated scale. |
+| $M$, $M_{\rm H}$ | Mass of a stated common amount of the substance and mass of the same amount of hydrogen atoms. |
 | $V$ | Volume, with amount and reference specified. |
 | $m$ | Mass of a sample. |
 | $\rho$, $d$ | Mass density and relative density against the stated reference. |
@@ -361,6 +361,8 @@ Gladstone's objection reaches farther than the choice of seven places. Inserting
 
 There was a place in Newlands's order for elements to move when another was discovered. Odling's alignment allowed a reader to see a missing term beside the known terms. In St Petersburg, an announced paper asked whether the assigned weights themselves could tell a chemist where to leave a place.
 
+Mendeleev recalled in 1899 that he began *Principles of Chemistry* in 1868 after taking over the university’s inorganic chemistry course from Aleksandr Voskresensky. He had found no textbook he wanted to recommend to his students. He credited the work of writing his own with leading him to the periodicity of the elements.[^253-7]
+
 The Russian Chemical Society entered the following heading on p. 35 of the minutes. “Засѣданіе 6-го марта 1869 г.” The translation is “Meeting of 6 March 1869.” Purgold presided in the president's absence. Nikolai Menshutkin first reported that permission for the journal had been received. In the scientific communications that followed, he gave the society the proposed arrangement “отъ имени Д. Менделѣева”, “on behalf of D. Mendeleev.” The minutes record that discussion was postponed because Mendeleev was absent.[^253-1]
 
 There is another object to date. The surviving reproduction of a sheet with Mendeleev's name calls itself an attempt at a system based on atomic weight and chemical resemblance. The reproduction has no visible date. The Russian Presidential Library dates the submission of the manuscript to the printer to 17 February Old Style. The journal's printed paper has its own title and pagination, and its footnote is dated in April. The reproduced sheet, the reported submission, the communication and the printed paper therefore need individual citations.[^253-2]
@@ -382,7 +384,7 @@ $$\begin{aligned}
 5\ \text{Apr OS}&\longmapsto 17\ \text{Apr NS}.
 \end{aligned}\tag{25.121}$$
 
-The submission date so read falls on Monday, the meeting on Thursday, and the footnote on Saturday. A second date problem remains. In his 1899 list of works Mendeleev wrote “1 марта”, 1 March, in connection with sending the sheet. The text consulted gives no calendar for that entry. If Gregorian it gives the same day as 17 February Old Style. If Julian it converts to Saturday 13 March. The elapsed time from those two possible March dates to the meeting differs by 12 days. The meeting-to-footnote interval is $(31-18)+17$ days.[^253-3]
+The submission date so read falls on Monday, the meeting on Thursday, and the footnote on Saturday. In his 1899 list of works Mendeleev wrote “1 марта”, 1 March, in connection with mailing printed copies. The date has no calendar tag. If Gregorian it gives the same day as 17 February Old Style. If Julian it converts to Saturday 13 March. The editors of the later Russian chronicle distinguish sending the manuscript to the printer on 17 February Old Style from mailing copies to chemists on 1 March Old Style. The elapsed time from the two possible March dates to the meeting differs by 12 days. The meeting-to-footnote interval is $(31-18)+17$ days.[^253-3]
 
 $$18-1=17,\qquad 18-13=5,\qquad (31-18)+17=30.\tag{25.122}$$
 
@@ -390,8 +392,8 @@ The precision of the conversion is arithmetic. It supplies no precision about an
 
 
 <figure id="fig25-7" class="fig gallery">
-<a href="img/mendeleev-1869-sheet.jpg"><img src="img/mendeleev-1869-sheet.jpg" alt="Russian sheet with Mendeleev signature, as reproduced"></a>
-<figcaption><strong>Fig. 25.7.</strong> Russian sheet with Mendeleev signature, as reproduced. D. I. Mendeleev, reproduction maker unknown, 1869 arrangement, reproduction undated. Image from an unidentified reproduction. No printed date visible. Do not caption as the original imprint. Public-domain basis in the image record (PD-old-100-expired and PDM). <a href="https://commons.wikimedia.org/wiki/File:1869-periodic-table.jpg">Commons</a>.</figcaption>
+<a href="img/mendeleev-1869-sheet.jpg"><img src="img/mendeleev-1869-sheet.jpg" alt="Russian sheet showing Mendeleev’s arrangement and his name in type"></a>
+<figcaption><strong>Fig. 25.7.</strong> Russian sheet showing Mendeleev’s arrangement and his name in type. D. I. Mendeleev, reproduction maker unknown, 1869 arrangement, reproduction undated. The source of this undated reproduction is unidentified. Public-domain basis in the image record (PD-old-100-expired and PDM). <a href="https://commons.wikimedia.org/wiki/File:1869-periodic-table.jpg">Commons</a>.</figcaption>
 </figure>
 #### Two operations on the weights
 
@@ -410,13 +412,13 @@ The other operation is to align what the paper regards as chemically comparable.
 
 $$35.5-19=16.5,\qquad 80-35.5=44.5,\qquad 127-80=47.\tag{25.124}$$
 
-These are differences in dimensionless relative weights. The recurrence of the halogen family does not require the three differences to match. The line with C, Si and Sn has a dash between Si and Sn. Moving downward through the right side gives the historical weight order Sn, Sb, Te and J with numbers $118,122,128,127$. Horizontally, tellurium is with sulfur and selenium while iodine is with chlorine and bromine. Taken together, the row membership and vertical comparison produce a question about one of the inputs. They also show how a table dominated by increasing weights could allow an inversion for reasons of chemical comparison.[^253-4]
+**Exact comparison of printed inputs.** These are differences in dimensionless relative weights. The recurrence of the halogen family does not require the three differences to match. The line with C, Si and Sn has a dash between Si and Sn. Reading up from the foot of the rightmost column on p. 67 gives Sn, Sb, Te and J with weights $118,122,128,127$. The full tables on Russian p. 70 and German p. 405 list these entries in the same sequence when read down the page. Horizontally, tellurium is with sulfur and selenium while iodine is with chlorine and bromine. Taken together, the row membership and vertical comparison produce a question about one of the inputs.[^253-4]
 
-The logic can be made precise without assuming that every chemical property is described by one number. Let $w:E\to\mathbb R$ assign positive weights to the elements under comparison. Let $\mathcal F$ be the specified collection of horizontal families. An ordered row imposes inequalities on successive members of a chosen family. A column imposes inequalities on successive entries from several families. If the measured values for one adjacent vertical pair give $w(a)>w(b)$ in a column that calls for $a$ above $b$, at least one of the placement, the measured numbers, and the assumed direction of column order must give. In formal terms, the conjunction of the assigned numbers and $w(a)\leq w(b)$ implies $w(a)\leq w(b)<w(a)$, a contradiction. The contradiction alone does not identify which premise failed. In 1869 Mendeleev proposed revising the weight of tellurium. His reason came from the alignment and the analogies that it encoded.
+The logic can be made precise without assuming that every chemical property is described by one number. Let $w:E\to\mathbb R$ assign positive weights to the elements under comparison. Let $\mathcal F$ be the specified collection of horizontal families. An ordered row imposes inequalities on successive members of a chosen family. A column imposes inequalities on successive entries in the chosen direction of traversal. If $a$ precedes $b$ in that traversal but the supplied weights give $w(a)>w(b)$, at least one of the placement, the supplied numbers and the assumed order must give. Requiring $w(a)\leq w(b)$ would imply $w(a)\leq w(b)<w(a)$, a contradiction. The contradiction alone does not identify which premise failed. In 1869 Mendeleev proposed revising the weight of tellurium. His reason came from the alignment and the analogies it encoded.
 
 #### Eight conclusions, three kinds of claim
 
-At the head of the list on p. 76, Mendeleev wrote “явственную періодичность свойствъ”, “a manifest periodicity of properties.” The table was evidence for the statement. It did not supply a physical law from which the properties could be deduced. The conclusions make empirically different commitments:[^253-5]
+**Measured finding.** At the head of the list on p. 76, Mendeleev wrote “явственную періодичность свойствъ”, “a manifest periodicity of properties.” The finding combines measured weights with comparisons of chemical character. Alongside that evidence the paper makes further historical claims, some of which give the experimenter numerical targets.[^253-5]
 
 | No. | Claim of the Russian paper | What the paper puts at risk |
 |---|---|---|
@@ -520,7 +522,7 @@ Lothar Meyer signed his paper at Karlsruhe in December 1869. It appeared in the 
 
 In Meyer's new table the columns carry Roman numerals I to IX. The lower lines give differences of roughly 16, differences fluctuating around 46, and a range of 88 to 92 for two classes of comparisons. Taking actual entries around the three bands, the Li to Na and Na to K differences are $22.99-7.01=15.98$ and $39.04-22.99=16.05$. The K to Rb difference is $85.2-39.04=46.16$, and Rb to Cs gives $132.7-85.2=47.50$. Some of the long differences lie in the suggested range: $182.2-93.7=88.5$ for Ta versus Nb. Others do not: $183.5-95.6=87.9$ for W versus Mo and $207.5-122.1=85.4$ for Bi versus Sb. Os, with a questioned weight of 198.6, gives $198.6-103.5=95.1$ if compared with Ru. The computed departures keep the band an empirical summary.[^254-4]
 
-Meyer's other comparison uses a physical quantity, the “atomic volume”. To see what the ordinate means, let $M_{\rm H}$ be the mass of a fixed amount of hydrogen atoms, in a common mass unit, and $M$ the mass of that amount of atoms of the element. Then $A=M/M_{\rm H}$ on the stated relative scale. Write $d=\rho/\rho_{\rm water}$ for the ratio of mass densities. The volume of the fixed amount of atoms in the specimen is $V=M/\rho$. In the volume unit $M_{\rm H}/\rho_{\rm water}$ the numerical value is
+**Exact consequence of the definitions.** Meyer's other comparison uses a physical quantity, the “atomic volume”. Let $M_{\rm H}$ be the mass of a fixed amount of hydrogen atoms and $M$ the mass of the same amount of atoms of the element. Then $A=M/M_{\rm H}$ on the stated relative scale. Write $d=\rho/\rho_{\rm water}$ for the ratio of mass densities. The volume of that amount of atoms in the specimen is $V=M/\rho$. In the volume unit $M_{\rm H}/\rho_{\rm water}$ the numerical value is
 
 $$\frac{V}{M_{\rm H}/\rho_{\rm water}}
 =\frac{(M/\rho)\rho_{\rm water}}{M_{\rm H}}
@@ -533,7 +535,7 @@ Meyer put the mass per equivalent of indium at 37.8 and reported a metal density
 
 $$\begin{aligned}
 A_1&=37.8, & A_1/d&=37.8/7.42=5.0943\ldots,\\
-A_2&=75.6, & A_2/d&=75.6/7.42=10.1887\ldots,\\
+A_2&=75.6, & A_2/d&=75.6/7.42=10.1886\ldots,\\
 A_3&=113.4, & A_3/d&=113.4/7.42=15.2830\ldots .
 \end{aligned}\tag{25.185}$$
 
@@ -546,6 +548,8 @@ $$\frac{A+a}{d+e}-\frac{A}{d}
 =\frac{da-Ae}{d(d+e)}.\tag{25.186}$$
 
 The sign and magnitude depend on both displacements. With a fixed assigned weight ($a=0$), a denser estimate ($e>0$) lowers the volume. In (25.185) the significant change is a different integer assignment, so it would be misleading to treat the separation between the candidates as a quoted statistical uncertainty. Meyer's judgment uses the curve and chemical placement together, with the volume formula making his argument numerically inspectable. His text points to plate III. This comparison uses his descriptions of the curve and his stated values. The first-print plate was located in the catalogue but its image was unavailable in the copy consulted.[^254-5]
+
+**Conditional rounding bound.** If 37.8 and 7.42 were rounded to the nearest displayed digit, the half-steps are 0.05 and 0.005. The smallest quotient pairs the smallest numerator with the largest denominator. The largest uses the reverse pair. For a fixed positive multiplier $z$ the bounds are $z(37.75)/7.425$ and $z(37.85)/7.415$. At $z=3$ they are $15.252525\ldots$ and $15.313553\ldots$. These cover final-digit rounding; other measurement errors are unquantified.
 
 
 <figure id="fig25-10" class="fig gallery">
@@ -562,7 +566,7 @@ Meyer's case started from a material already known and assigned it a proposed we
 
 Meyer had used an existing sample's density and a suspected equivalent to choose an atomic weight. Mendeleev took the other direction. The table already gave the place. The quantity to be determined lay in a mineral or compound nobody had yet identified. In the developed paper the labels Eb, Ea and Es belong to places that can be specified even while the corresponding sample is absent.
 
-The German version, translated by Felix Wreden, is headed “Die periodische Gesetzmässigkeit der chemischen Elemente”. Its title page is in the supplement dated 1872. The 1895 reprint describes the original as 1871 and reprints the German text. That distinction accounts for the date labels below. The numerical rows and the prediction paragraphs have been read on images of the reprint. The available first-print text view was used to compare selected pages.[^255-1]
+The German version, translated by Felix Wreden, is headed “Die periodische Gesetzmässigkeit der chemischen Elemente”. The bound supplement containing the German translation is dated 1872 in the catalogue text. Seubert’s 1895 reprint labels the German supplement 1871, as does Mendeleev in his 1899 list. The date of the separately released issue remains unresolved. The numerical rows and predictions come from images of the reprint, with selected pages compared against first-print OCR.[^255-1]
 
 ### Work
 
@@ -635,7 +639,7 @@ Together they are consistent with rounding to 68 and 72. The group-wise midpoint
 
 #### Turning the weights into predicted observations
 
-Group III leads to Eb₂O₃ and Ea₂O₃. Group IV leads to EsO₂. In the historical numerical scale with $A_{\rm O}=16$, these give the formula weights $2(44)+3(16)=136$, $2(68)+3(16)=184$, and $72+2(16)=104$. Applying (25.184) to the predicted volumes gives the following independent arithmetic on the inputs. All volumes are in the same relative units as the corresponding densities.
+**Conditional reconstruction.** Group III leads to Eb₂O₃ and Ea₂O₃. Group IV leads to EsO₂. In the historical numerical scale with $A_{\rm O}=16$, these give the formula weights $2(44)+3(16)=136$, $2(68)+3(16)=184$, and $72+2(16)=104$. The table applies (25.184) to the predicted numbers. Multiplying the numerical volume in units of $M_{\rm H}/\rho_{\rm water}$ by the relative density yields the relative atomic or formula weight. The products therefore check the consistency of the predictions under a common water reference.
 
 | Predicted substance | Formula or atomic weight used here | Approximate volume in the text | Quotient calculated here | Relative density in the text |
 |---|---:|---:|---:|---:|
@@ -677,16 +681,16 @@ In November Mendeleev wrote that the observations suggested the metal was his ek
 </figure>
 #### Where the line appeared
 
-The dated sealed note reports tests on successive fractions of the ore products. Lecoq followed spectral evidence in amounts too small for dependable weighing by ordinary chemical analysis. An emission line supplies a wavelength and shows that an emitting constituent is present under the conditions of the observation. The observation by itself contains no mass, volume or atomic-weight measurement. If two fractions are prepared from the same ore and a line becomes more prominent in one, its intensity can guide isolation, subject to controls for changes in excitation and matrix. The published observations supply no intensity calibration from which a concentration error bar can be recovered.[^256-1]
+**Measured finding.** In zinc chloride fractions excited by a spark, Lecoq reported a narrow violet line near 417 and a very weak line near 404. The scale-to-wavelength conversion depends on instrument calibration. Page 494 supplies neither its units nor a calibration uncertainty. The nominal separation is 13 scale units. If the two positions were rounded to the nearest displayed unit, each rounding error is at most 0.5 and the separation lies between 12 and 14 from rounding alone. If two fractions are prepared from the same ore and a line becomes stronger in one, its intensity can guide isolation subject to changes in excitation and matrix. Wavelength precision and sensitivity to concentration answer different questions. The printed account supplies no intensity calibration for a concentration error bar.[^256-1]
 
 The December note answers the claim of identification. Lecoq wrote “j'ignorais la description faite par M. Mendeleeff”, “I did not know the description made by M. Mendeleev”. He then said that assuming all the predicted properties held would have induced him to look in the precipitates formed by ammonia. He had followed the trace in the ammoniacal solution. His footnote treats the apparent solubility with caution because the amount was extremely small and the spectral reaction sensitive.[^256-3]
 
-The chemical distinction in that statement can be tested without asserting that either phase contains all the material. Write $m_{\rm s}$ for the mass of the compound's gallium in the solution and $m_{\rm p}$ for that in the precipitate. In a model of complete recovery, $m_{\rm s}+m_{\rm p}=m_{\rm total}$. A sufficiently sensitive positive identification in the solution implies $m_{\rm s}>0$ under the same model. It does not imply $m_{\rm p}=0$. Lecoq's reported decision was about which fraction to follow, and the fact that both chemical comparison and a line observation remained open to interpretation is visible in this exchange.
+**Conditional inference.** Write $m_{\rm s}$ for the mass of gallium in the solution and $m_{\rm p}$ for that in the precipitate. In a model of complete recovery, $m_{\rm s}+m_{\rm p}=m_{\rm total}$. If the line was correctly identified, the observation in the solution implies $m_{\rm s}>0$ and leaves the precipitate’s content undetermined. Tracing the positive signal back to the ore also requires excluding introduction during processing. Lecoq's account records his decision about which fraction to follow.
 
 
 <figure id="fig25-14" class="fig gallery">
 <a href="img/mendeleev-1875-p971.jpg"><img src="img/mendeleev-1875-p971.jpg" alt="Mendeleev on gallium, CR (1875), 971"></a><a href="img/lecoq-1875-p1105.jpg"><img src="img/lecoq-1875-p1105.jpg" alt="Lecoq, reply, CR (1875), 1105"></a>
-<figcaption><strong>Fig. 25.14.</strong> Mendeleev on gallium, CR (1875), 971. Mendeleev, 1875. Element assignment precedes density measurements. Public-domain basis in the image record (B, no licence or rights field). <a href="https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-11-22_81_21/page/n62/mode/1up">leaf 63, n62</a>. Lecoq, reply, CR (1875), 1105. Lecoq, 1875. Complete page. Public-domain basis in the image record (B, no licence or rights field). <a href="https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-12-06_81_23/page/n40/mode/1up">leaf 41, n40</a>.</figcaption>
+<figcaption><strong>Fig. 25.14.</strong> Mendeleev on gallium, CR (1875), 971. Mendeleev, 1875. The identification was published before Lecoq’s published density determinations. Public-domain basis in the image record (B, no licence or rights field). <a href="https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-11-22_81_21/page/n62/mode/1up">leaf 63, n62</a>. Lecoq, reply, CR (1875), 1105. Lecoq, 1875. Complete page. Public-domain basis in the image record (B, no licence or rights field). <a href="https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-12-06_81_23/page/n40/mode/1up">leaf 41, n40</a>.</figcaption>
 </figure>
 #### The small sample
 
@@ -698,7 +702,7 @@ $$\rho=\frac{m}{V},\qquad d=\frac{\rho}{\rho_{\rm w}(T_{\rm w})}
 =\frac{m}{V\rho_{\rm w}(T_{\rm w})},\qquad
 V\rho_{\rm w}(T_{\rm w})=\frac{m}{d}.\tag{25.301}$$
 
-The last product is the mass of water that would occupy the sample's volume at the reference temperature. The May entries imply $64/4.7=640/47=13.6170\ldots$ milligrams of reference water. That is an inference from the printed pair of values, independent of how Lecoq determined the volume. Neither the underlying displacement determinations nor the calibration results are printed on p. 1037. The density is explicitly approximate. A repeatability interval cannot be inferred from this single value.
+The last product is the mass of water that would occupy the sample's volume at the reference temperature. The May entries imply $64/4.7=640/47=13.6170\ldots$ milligrams of reference water. If 64 mg and 4.7 were rounded to the nearest displayed digits, the half-steps are 0.5 mg and 0.05. The limiting quotients give $63.5/4.75\simeq13.3684$ mg and $64.5/4.65\simeq13.8710$ mg. This calculation leaves the size of any cavity error open. The density is explicitly approximate, and p. 1037 supplies neither the individual displacement readings nor calibration results.
 
 For two numerical values on the same scale, write the signed difference as $d_{\rm f}-d_{\rm p}$ and relative difference as $(d_{\rm f}-d_{\rm p})/d_{\rm p}$. The May density misses 4.8 by 0.1, or $-0.1/4.8=-1/48=-2.0833\ldots$ percent, before reconciling the temperature difference. Against Mendeleev's two published values the direct numerical discrepancies are larger:
 
@@ -718,20 +722,26 @@ Those correspond to $-21.67$ percent and $-20.34$ percent. These comparisons use
 
 In September Lecoq returned to the same May determination and described the original sample as 6 centigrams, or 60 milligrams. The values 64 mg and 60 mg are consistent with a coarser description and differ by 4 mg as written. He proposed that the first material might have held cavities containing air or water, with the contribution of other errors unresolved. To see why a cavity matters, suppose that the outside volume includes an empty fraction $\phi$ and the rest has bulk density $\rho_*$, with the cavity mass negligible. The sample mass in that case is $m=(1-\phi)V\rho_*$. Division by $V$ gives $\rho=(1-\phi)\rho_*$. If one attributed the entire change from 4.7 to 5.935 to this effect and treated reference conditions as identical, $\phi$ would be $(5.935-4.7)/5.935=247/1187$, about 20.81 percent. The assumption gives a diagnostic comparison, not a measured void fraction. Water-filled cavities would also contribute mass, and the two experiments were carried out at different temperatures.[^256-5]
 
-Lecoq describes densities from 5.5 to 6.2 while the test portions remained only a few centigrams. He later combined six preparations. At 23 °C, with water as reference at the same temperature, two experiments on 58 centigrams gave 5.90 and 5.97. The arithmetic mean is $(5.90+5.97)/2=5.935$. The two observations span 0.07 and lie 0.035 on either side of the mean. The spread reports variation between the two determinations. Systematic uncertainty and a population confidence interval would require more information than that pair of observations.[^256-5]
+Lecoq describes densities from 5.5 to 6.2 while the test portions remained only a few centigrams. He later combined six preparations. At 23 °C, with water as reference at the same temperature, two experiments on 58 centigrams gave 5.90 and 5.97. The arithmetic mean is $(5.90+5.97)/2=5.935$. The two observations span 0.07 and lie 0.035 on either side of the mean.[^256-5]
 
 $$\begin{aligned}
  5.935-6.0&=-0.065, & (5.935-6.0)/6.0&=-13/1200,\\
  5.935-5.9&=+0.035, & (5.935-5.9)/5.9&=7/1180 .
 \end{aligned}\tag{25.303}$$
 
-The discrepancies are now $-1.08$ and $+0.59$ percent. The relative density 5.956 printed below this pair is for the same gallium after further treatment, measured at 24.45 °C relative to water at 24.45 °C. It differs from 5.935 by 0.021. Preparation and measurement temperature changed together, which precludes attributing the difference to one of them by subtraction alone. At 23 °C the effective water mass from (25.301) and the 580 mg sample is $580/5.935=116000/1187=97.7253\ldots$ mg. The sample mass had risen by a factor $580/64=9.0625$ relative to the mass in the May note.
+The discrepancies are now $-1.08$ and $+0.59$ percent. The relative density 5.956 printed below this pair is for the same gallium after further treatment, measured at 24.45 °C relative to water at 24.45 °C. Its rounding half-step is 0.0005 if rounded to the nearest last digit. It differs from 5.935 by 0.021. Preparation and measurement temperature changed together. At 23 °C the effective water mass from (25.301) and the 580 mg sample is $580/5.935=116000/1187=97.7253\ldots$ mg. The sample mass had risen by a factor $580/64=9.0625$ relative to the mass in the May note.
 
 The 1876 interval was 140 days: the 31 days from 1 May to 1 June, 30 to 1 July, 31 to 1 August, 31 to 1 September, and 17 more days to 18 September.
 
 $$31+30+31+31+17=140.\tag{25.304}$$
 
-The later note also lists six melting points, 30.14, 30.16, 30.14, 30.15, 30.16 and 30.16 °C. Their sum is 180.91 °C and their mean is $180.91/6=30.1516\ldots$ °C, which rounds to the printed 30.15 °C. Their span is 0.02 °C over preparations successively electrolysed from the same solution. The spread describes those determinations, with common preparation and calibration possible. Mendeleev's French note expects melting at a fairly low temperature and gives no numerical melting point. The six results cannot supply an error for a quantitative prediction on that property.[^256-5]
+**Conditional repeatability.** For $n$ independent readings of the same quantity with the same variance, the centered sum of squares loses one degree of freedom because the deviations sum to zero. The sample variance $s^2$ therefore divides that sum by $n-1$. Independence makes the variance of their mean one $n$th of the variance of a single reading. Using $s^2$ in its place gives the estimated standard error.
+
+$$s^2=\frac{\sum_{i=1}^n(q_i-\bar q)^2}{n-1},\qquad s_{\bar q}=\frac{s}{\sqrt n}.\tag{25.305}$$
+
+For the two readings on the combined sample the sample standard deviation is $\sqrt{2(0.035)^2}\simeq0.04950$ and the conditional standard error is 0.035. Neither quantity accounts for a bias shared by the two determinations.
+
+The later note also lists six melting points, 30.14, 30.16, 30.14, 30.15, 30.16 and 30.16 °C. Their sum is 180.91 °C and their mean is $180.91/6=30.1516\ldots$ °C, which rounds to the printed 30.15 °C. The observed range is 0.02 °C. Equation (25.305) gives a sample standard deviation of about 0.00983 °C and, conditional on comparable independent readings, a standard error of about 0.00401 °C. The samples were successively electrolysed from one solution and may share preparation and calibration errors. Mendeleev expected a fairly low melting point and gave no numerical target.[^256-5]
 
 
 <figure id="fig25-16" class="fig gallery">
@@ -752,6 +762,8 @@ In the gallium experiments the quantity that changed was the density of a metal.
 
 On Monday 24 March 1879 the Paris Academy heard of a new element. Lars Fredrik Nilson named it for Scandinavia. He was prepared to name it while still unable to separate its oxide completely from ytterbia. The reason occupied much of the printed notice. Robert Thalén had put two spectra one over the other in the field of his instrument. He could distinguish lines belonging to the new body. His account, embedded in Nilson’s, ends “Upsala, le 11 mars 1879.” The Tuesday on which he signed it preceded the announcement in Paris.[^257-1]
 
+On the day of the Paris announcement Mendeleev arrived in Rome. The editors of his 1984 chronicle record a meeting with Stanislao Cannizzaro the next day, Tuesday 25 March. “Менделеев получил от него рекомендательные письма к ученым и инженерам Сицилии.” Mendeleev received from him letters of introduction to scientists and engineers in Sicily. Cannizzaro’s work on atomic weights had helped establish the scale on which the two new assignments would be compared.[^257-10]
+
 Nilson then went further. “Sa place sera ainsi entre l’étain et le thorium”, its place will thus be between tin and thorium. He put the weight between 160 and 180. In August Per Teodor Cleve would set the same element beside a prediction for a weight of 44. Both investigators published the weights of their specimens. The distance separating the two positions can be followed through those weighings.[^257-2]
 
 
@@ -770,7 +782,7 @@ $$\frac{m_{\mathrm O}}{m_{\mathrm{Sc}}}=\frac{3\cdot16}{2A},
 =8\frac{2A}{48}=\frac A3 .
 \tag{25.361}$$
 
-One can already state the test as Cleve eventually put it on facing sides of a printed column. The supposed metal and scandium have weights 44 and 45. Their **oxides** have predicted and reported densities about 3.5 and 3.8. These are the historical density numbers. Cleve’s account describes the latter as approximate. With the prediction in the denominator the two differences are
+**Historical comparison.** Cleve set the predicted weight of 44 beside his adopted weight of 45 for scandium. Their **oxides** have predicted and reported densities of about 3.5 and 3.8. Cleve calls 3.8 approximate. The final printed digit would give a half-step of 0.05 if rounded to the nearest tenth. With the prediction in the denominator the two differences are
 
 $$\begin{aligned}
 \Delta A&=45-44=1, &
@@ -825,6 +837,8 @@ Nilson’s table gives the number of the preceding decomposition, the amount of 
 | 20 | 0.53 | 0.5129 | 0.8765 | 112.85 | 112.8493 |
 | 21 | 0.35 | 0.3298 | 0.5791 | 105.83 | 105.8323 |
 
+The two operation 13 values, 127.62 and 127.66, give 127.64 and a standard error of 0.020 if treated as comparable independent readings. The later operations sample fractions of changing composition, so pooling all six would mix chemical change with repeatability.
+
 Nilson compares the last number with 132 for ytterbia. The change after successive partial decompositions of nitrates told him that the fractions were changing composition. He used the ease with which the new nitrate decomposed, and a comparison of basicities and weights among the other earths, to argue against both $\mathrm{ScO}$ and $\mathrm{Sc}_2\mathrm O_3$. That left him with $\mathrm{ScO}_2$ and a tetratomic metal. If we apply his formula to the last weighing,
 
 $$Q=\frac{80(0.3298)}{0.5791-0.3298}=105.8323\ldots,
@@ -853,7 +867,9 @@ A_2&=\frac{120(0.4479)}{1.2255-0.4479}-24
 \simeq45.1204 .
 \end{aligned}\tag{25.368}$$
 
-Both round to Cleve’s figures, 44.91 and 45.12, at two decimal places. He took 45. The spread of the two reported values is 0.21. There is no calibration or weighing uncertainty here from which to assign that spread a confidence level. A change of formula alone could never have carried Nilson all the way to 45. Holding his last $Q$ fixed and changing $b/a$ from 2 to $3/2$ would still have left $A$ above 130. Cleve’s first $Q$ is only 45.94.
+Both round to Cleve’s figures, 44.91 and 45.12, at two decimal places. Their mean is 45.015, and (25.305) would give a standard error of 0.105 if the two were comparable independent repeats. Cleve changed the preparation between weighings and adopted 45. The printed data cannot establish the precision of that choice.
+
+**Conditional rounding bounds.** Both $80x/(y-x)$ and $120x/(y-x)-24$ increase with oxide mass $x$ and decrease with sulfate mass $y$ for $0<x<y$. Pair the smallest oxide with the largest sulfate for the lower bound and reverse the pair for the upper bound. With half-steps of 0.00005 g for the four-decimal masses and 0.0005 g for the printed 1.451 g, the outward-rounded interval for operation 21’s $Q$ is $[105.7738,105.8909]$. The bounds for Cleve’s two $A$ estimates are $[44.8641,44.9595]$ and $[45.1037,45.1370]$. Their separation survives final-digit rounding. Holding Nilson’s last $Q$ fixed and reducing $b/a$ from 2 to $3/2$ still leaves $A$ above 130. Cleve’s first $Q$ is 45.94.
 
 #### How much scandia had Nilson weighed?
 
@@ -871,7 +887,7 @@ f&=\frac{1/Q-1/Q_y}{1/Q_s-1/Q_y}
 \simeq 0.1320 .
 \end{aligned}\tag{25.370}$$
 
-The reciprocal weighting follows from the extra sulfate mass per gram of oxide. Ordinary linear interpolation of the formula weights would answer a different question. The denominator is positive because the pure scandia takes up more sulfate per gram. The measured reciprocal lies between the two endpoints, so this reconstruction gives a physically possible mass fraction.
+The reciprocal weighting follows from the extra sulfate mass per gram of oxide. The measured reciprocal lies between the two endpoints, so this conditional reconstruction gives a physically possible mass fraction. In that range, the fraction rises with either endpoint weight and falls with $Q$. Taking half-steps 0.005, 0.5 and 0.005 for 105.83, 132 and 45.94 gives $0.13018<f<0.13381$ from rounding alone. The use of pure end members and additive uptake remains an assumption.
 
 At 0.3298 g this is about 0.04353 g of scandia. Cleve gives barely 0.043 g. His other description, seven to eight times its mass in ytterbia, is rougher. The reconstructed ratio $(1-f)/f$ is about 6.58. Even taking 0.043 g literally gives $(0.3298-0.043)/0.043\simeq6.67$. The binary model explains the scale of the estimate. Its numerical success cannot exclude a third constituent.[^257-6]
 
@@ -904,7 +920,7 @@ Three footnotes give the speed with which others intervened.
 - Friday 26 February, St Petersburg, 14 February Old Style. Several properties reminded Mendeleev of eka-silicon. In Winkler’s account the obstacle was “die beobachtete Flüchtigkeit des Elementes”, the observed volatility of the element. It might have to go elsewhere.
 - Saturday 27 February, Tübingen. Lothar Meyer identified it with eka-silicon “von Anfang an”, from the outset. He appealed to his atomic-volume curve. In Winkler’s account Meyer expected a body easily melted and probably easily vaporized. Winkler says the compact metal had yet to be prepared when this judgment was made.[^258-2]
 
-A letter also travelled in the other direction. On 26 February New Style Winkler wrote to Mendeleev enclosing an offprint. The later Russian text of his letter describes the change from the antimony family to eka-silicon. Three days later, on Monday 1 March New Style, Mendeleev’s telegram thanked him for the news “что германий есть экасилиций”, “that germanium is eka-silicon”. These are the words quoted in the Russian chronicle. The two documents dated the 26th cannot securely be arranged as question and answer. The editors separately list a letter considering a cadmium analogy one day later than the date in Winkler’s footnote.[^258-3]
+A letter also travelled in the other direction. According to the editors of the Russian chronicle, on 26 February New Style Winkler sent Mendeleev an offprint and identified germanium with eka-silicon in his letter. The editors identify Mendeleev’s Monday 1 March telegram as a reply and quote his thanks for the news “что германий есть экасилиций”, “that germanium is eka-silicon”. The order of the two letters dated the 26th remains unknown. The editors separately list a letter considering a cadmium analogy one day later than the date in Winkler’s footnote.[^258-3]
 
 To write *eka-silicon* on a piece of paper now meant accepting a cluster of numerical commitments. Winkler had to get a weight out of material whose compounds had already frustrated several attempts at analysis.
 
@@ -917,7 +933,7 @@ To write *eka-silicon* on a piece of paper now meant accepting a cluster of nume
 
 #### The extent of the agreement
 
-Begin with the results that would eventually appear in his long paper. On the left of each comparison stand the estimates published before the discovery. On the right stand Winkler’s reported values. For the metal, P. Mann’s specific gravity was measured at $20.4\,^\circ\mathrm C$. For the oxide, the determination was made in a pycnometer with ether at $18.0\,^\circ\mathrm C$. Use the specific-gravity numbers on the authors’ scales. There are no matched temperatures for both sides of these comparisons.[^258-4]
+**Measured inputs and prior estimates.** Begin with the results that would eventually appear in Winkler’s long paper. P. Mann measured the metal's specific gravity at $20.4\,^\circ\mathrm C$. For the oxide, the determination was made in a pycnometer with ether at $18.0\,^\circ\mathrm C$. Use the specific-gravity numbers on the authors’ scales. The temperatures are unmatched. Each relative density in the paper, 5.469, 4.703 and 1.887, has a rounding half-step of 0.0005 if rounded to the nearest displayed digit. The corresponding half-step for the reported boiling point of 86 °C is 0.5 °C. Calibration, temperature and reference-liquid errors require additional evidence.[^258-4]
 
 $$\begin{aligned}
 \Delta A&=72.32-72=0.32,&
@@ -930,7 +946,7 @@ $$\begin{aligned}
 
 The right column gives differences in per cent. The precision of the subtraction can be misleading. Rounded to the one decimal place of the oxide estimate, the last pair would coincide.
 
-Winkler gives $2\mathrm O=31.92$ on his own weight scale and uses $\mathrm{GeO}_2$ for the oxide. To reproduce his numbers retain that choice. If $d$ is the density relative to the chosen water standard, a mass $M$ expressed in the corresponding gram units has numerical volume $M/d$ when the standard has numerical density one. For the elemental amount and for the formula amount of oxide respectively,
+**Calculated volumes.** Winkler gives $2\mathrm O=31.92$ on his own weight scale and uses $\mathrm{GeO}_2$ for the oxide. Retain that choice. The reference-water mass relation (25.301) gives $V\rho_{\rm water}=M/d$ for the chosen common amount. Divide by $M_{\rm H}$ to obtain the numerical volume $A/d$ in units $M_{\rm H}/\rho_{\rm water}$, using the stated water reference where available. For the elemental amount and for the formula amount of oxide respectively,
 
 $$\begin{aligned}
 V_{\rm Ge}&=\frac{72.32}{5.469}\simeq13.224,\\
@@ -1016,6 +1032,8 @@ All four **percentages** give the published weights to two decimal places throug
 $$\frac{72.31+72.41+72.27+72.29}{4}=72.32 .
 \tag{25.429}$$
 
+The squared deviations in that printed column sum to 0.0116. The sample standard deviation is about 0.06218 and the conditional standard error is 0.03109 by (25.305). These describe scatter within the published weight column as given. The first weighing remains inconsistent with the corresponding percentage.
+
 Following the four **mass pairs** instead gives a mean of about 68.460. Using just the last three pairs gives 72.3271, or 72.33 at two decimal places. The last calculation is a test of dependence on the disputed row. It is not a recovered observation or a reason to erase the first line. It shows that the case for a weight near 72 survives removal of that line.[^258-8]
 
 The reader who turns to p. 224 finds the percentage of chlorine calculated and found both given as 66.17. There is no mystery about this close agreement. The average of the four printed percentages is 66.17325. On using the atomic weight deduced from those percentages, the calculated value is
@@ -1023,7 +1041,7 @@ The reader who turns to p. 224 finds the percentage of chlorine calculated and f
 $$100\frac{141.48}{72.32+141.48}\simeq66.17 .
 \tag{25.430}$$
 
-The two columns reuse the same information. A separate analysis on p. 212 makes a useful contrast. For the oxide, the calculated germanium percentage is $100(72.32/104.24)\simeq69.38$. The observed column says 70.38. The corresponding oxygen percentages are 30.62 and 29.62. Each difference has magnitude one percentage point even though the density in (25.421) is strikingly close to the prediction. Agreement of two densities could never guarantee a quantitative recovery of oxygen in a different operation.[^258-9]
+The two columns reuse the same information. In a separate determination on p. 212 Winkler oxidized germanium with nitric acid, evaporated the liquid and ignited the residue. If conversion and recovery were complete, the germanium percentage would be $100m_{\rm Ge}/m_{\rm oxide}$, where the two masses refer to the starting germanium and recovered oxide. The oxygen percentage would be its complement to 100. The page gives no underlying masses. For the oxide, the calculated germanium percentage is $100(72.32/104.24)\simeq69.38$. The observed column says 70.38. The corresponding oxygen percentages are 30.62 and 29.62. The observed numbers have a conditional rounding half-step of 0.005 percentage point, with equal and opposite errors. The one-point discrepancy therefore counts as one test. It coexists with the close density comparison in (25.421).[^258-9]
 
 
 <figure id="fig25-23" class="fig gallery">
@@ -1064,7 +1082,7 @@ On Tuesday 4 June 1889 Mendeleev took stock in his Faraday Lecture in London. He
 
 What did those years decide? An ordering by weight alone left choices unresolved even among known elements. The comparisons of compounds gave a way to decide some of them. They also exposed the choices to experiment. The density of gallium changed when a better specimen could be weighed. The apparent molecular weight of scandia changed when Cleve separated the earth, and his inference about the atomic weight depended on the formula. The chloride of germanium yielded enough information to check both a prediction and the arithmetic of the paper that tested it. In each case the argument can be followed back to a particular substance in a vessel.
 
-There remains a question about the word *substance*. The table asks which differences of property require a distinct element. In another laboratory a single substance could show two appearances separated by a visible boundary. If that boundary disappeared, what would become of the distinction? To put that question to experiment we return to the year of the first table and to Thomas Andrews.
+There remains a question about the word *substance*. The table asks which differences of property require a distinct element, a question that returns in chapter 32. In another laboratory a single substance could show two appearances separated by a visible boundary. If that boundary disappeared, what would become of the distinction? Chapter 26 takes that question back to 1869 and to Thomas Andrews.
 
 ## Symbols used in individual sections
 
@@ -1075,7 +1093,7 @@ There remains a question about the word *substance*. The table asks which differ
 | 25.3 | $\mathcal F,\mathbb R,a,b,i,\delta,w$ | Collection of families, real numbers, two entries in an ordered pair, sequence index, constant spacing, and assigned weight. In this section $E$ also denotes the set of entries. |
 | 25.4 | $N,a,e,i,j,w$ | Grid counts, shifts in assigned weight and relative density, indices of entries, and assigned weight. |
 | 25.5 | $R,a,b,c,f,g,n,u,v,x,y$ | Element occupying a formula position, endpoints, curvature coefficient, affine and perturbed functions, oxygen subscript, intercept and slope, and interpolation coordinate or two proposed weights. Here $m$ in a formula is the metal subscript. |
-| 25.6 | $\phi$ | Fraction of the outside-volume estimate occupied by an idealized cavity. |
+| 25.6 | $\phi,i,n,q,\bar q,s,s_{\bar q}$ | Idealized cavity fraction, index, count and generic reading, mean, sample standard deviation and estimated standard error of the mean. |
 | 25.7 | $Q,a,b,f,u,x,y$ | Oxide weight per oxygen, metal and oxygen subscripts, scandia mass fraction, proportionality factor, and masses of oxide and sulfate. |
 | 25.8 | $C,P,\beta,c,n,x,y$ | Weight of four chlorine atoms, numerical chlorine percentage, average volumetric expansion coefficient, common concentration of titration solutions, amount of chloride, and masses of chloride sample and its chlorine. |
 | Solutions | $a,c,f,n,x,y$ | Weight shift, curvature coefficient, metal mass fraction, oxygen subscript, and two interpolated weights. The mass-fraction formula uses $m$ as the metal subscript. |
@@ -1097,7 +1115,7 @@ The symbols $\pi$ and $\Delta$ have their usual meanings, the circle constant an
 3. If the March meeting of the Russian Chemical Society takes place on 6 March OS, find the interval after a document dated 17 February OS in 1869. How would reading a 1 March date as OS rather than NS change the interval to the meeting?
 4. For Meyer, compute the volume ordinate for a proposed atomic weight of 113.4 and density 7.42. Holding the weight fixed, compute the exact change if the relative density were 7.52. How would the alternative weight of 75.6 compare at the original density?
 5. Use Zn = 65 and As = 75 as the outer numbers of a span containing two evenly spaced vacancies. Solve for both estimates. If a quadratic term vanishes at the two ends but changes their common middle by half a weight unit, find a coefficient that does this when the interval is normalized to $[0,1]$.
-6. Given the 1876 later readings 5.90 and 5.97, calculate their mean, range and each deviation from the mean. Compare the mean with 5.9, and derive what volume-mass product those readings and a mass of 580 mg imply when the mean is used.
+6. Given the 1876 readings 5.90 and 5.97, calculate their mean, range and each deviation from the mean. Compare the mean with 5.9. If the sample mass is 580 mg, find the mass of reference water that would occupy the same volume, using the mean relative density.
 7. For a hypothetical oxide formula with two atoms of a metal and three oxygen atoms, find its metal mass fraction at weights 44 and 45, with oxygen at 16. Compute the found-to-expected ratios for metal mass fraction and for oxide densities 3.5 and 3.8. Explain why changing the oxide formula changes the inference from the mass fraction.
 8. Compare the predicted and observed weights of ekasilicium and germanium, 72 and 72.32, and the predicted and observed oxide densities 4.7 and 4.703. Rank the relative discrepancies. Can the chloride density difference $1.887-1.9$ measure prediction error without an additional physical model?
 
@@ -1118,7 +1136,7 @@ The symbols $\pi$ and $\Delta$ have their usual meanings, the circle constant an
 
 [^251-2]: Type D. De Chancourtois, “Sur un classement des corps simples ou radicaux appelé vis tellurique. Addition au Mémoire présenté à la séance du 7 avril”, *Comptes rendus* 54 (1862), pp. 840–843, sitting of 21 April. First print, p. 840 on image for the friendship and the teaching appointment, p. 841 for the derivation of the graphic arrangement and the earlier table. [First addition](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1862-04-21_54_15/page/n35/mode/1up).
 
-[^251-3]: Type D. Charles Sainte-Claire Deville, “Essai sur la répartition des corps simples dans les substances naturelles”, *Comptes rendus* 54 (1862), pp. 782–783 for the discussion here, sitting of 14 April. First-print text of the printed comparison of methods. The direct personal evidence is De Chancourtois's statement in note 2. [Deville’s response](https://fr.wikisource.org/wiki/Comptes_rendus_de_l%E2%80%99Acad%C3%A9mie_des_sciences/Tome_54%2C_1862/14_avril).
+[^251-3]: Type D. Charles Sainte-Claire Deville, “Essai sur la répartition des corps simples dans les substances naturelles”, *Comptes rendus* 54 (1862), sitting of 14 April, [pp. 782–783](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1862-04-14_54_14/page/n9/mode/1up), first-print images, and [transcription](https://fr.wikisource.org/wiki/Comptes_rendus_de_l%E2%80%99Acad%C3%A9mie_des_sciences/Tome_54%2C_1862/14_avril). The direct personal evidence is De Chancourtois's statement in note 2.
 
 [^251-4]: Not a claim about the past. The modular arithmetic, angular distance and numerical test cases are reconstructions. Their angle convention gives positive angular change in the direction of the winding.
 
@@ -1128,7 +1146,7 @@ The symbols $\pi$ and $\Delta$ have their usual meanings, the circle constant an
 
 [^252-1]: Type D. J. A. R. Newlands, “On the Law of Octaves”, *Chemical News* 12 (1865), p. 83, 18 August issue, letter signed 8 August. First-print page image for the rule, numbers and grid. The 1865 glyph at 38 appears as Bd on the consulted scan. The 1866 table identifies the corresponding entry as Cd. [1865 page](https://archive.org/details/chemicalnewsand00sgoog/page/n403/mode/1up).
 
-[^252-2]: Type D. “Proceedings of Societies. Chemical Society”, *Chemical News* 13 (1866), p. 113, issue of 9 March, meeting dated Thursday 1 March. First-print page image. The chair line, report of the reading, Table II and the objections appear together. The report spells Cannizzaro's name “Cannizzarro”. [Meeting report](https://archive.org/details/chemicalnewsand48unkngoog/page/n123/mode/1up).
+[^252-2]: Type D. “Proceedings of Societies. Chemical Society”, *Chemical News* 13 (1866), p. 113, issue of 9 March, meeting dated Thursday 1 March. First-print page image. The report spells Cannizzaro's name “Cannizzarro” and gives Foster's initials as “G. F.” [Meeting report](https://archive.org/details/chemicalnewsand48unkngoog/page/n123/mode/1up).
 
 [^252-3]: Not a claim about the past. The adjacent-pair tally and family sets are reconstructions. The match rule applies to a cell and its neighbour counting each pair once. A different assignment of mixed cells or of the zinc and titanium sets can alter the family tally without altering the rank tally.
 
@@ -1144,13 +1162,15 @@ The symbols $\pi$ and $\Delta$ have their usual meanings, the circle constant an
 
 [^253-2]: Type D for the textual objects. The undated facsimile is [“1869-periodic-table.jpg”](https://commons.wikimedia.org/wiki/File:1869-periodic-table.jpg), with the sheet's longer Russian title. Mendeleev, “Соотношеніе свойствъ съ атомнымъ вѣсомъ элементовъ”, *Журнал Русскаго Химическаго Общества* 1 (1869), pp. 60–77, has its own title. Type H for the attributed submission date in the [Presidential Library's account](https://www.prlib.ru/node/619066). The facsimile and the published minutes establish distinct documentary facts.
 
-[^253-3]: Type R for the later dating language, D. I. Mendeleev, [“Список моих сочинений”](https://ru.wikisource.org/wiki/Список_моих_сочинений_(Менделеев)), entry 43, electronic transcription consulted. The conversions and elapsed times in (25.121)–(25.122) are arithmetic by the book.
+[^253-3]: Type R for the dating language. D. I. Mendeleev, [“Список моих сочинений”](https://ru.wikisource.org/wiki/Список_моих_сочинений_(Менделеев)), prose around no. 40 and entry 43, electronic transcription. Type H for the chronology distinguishing manuscript and copies. Dobrotin and colleagues, *Letopis’ zhizni i deyatel’nosti D. I. Mendeleeva* (1984), [pp. 109–110](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=110), images. The conversions and elapsed times in (25.121)–(25.122) are arithmetic by the book.
 
 [^253-4]: Type D. Mendeleev, “Соотношеніе свойствъ съ атомнымъ вѣсомъ элементовъ”, pp. 67, 70, Google-digitized volume, local page images. Capital J and I are historical renderings of the iodine symbol. The p. 67 image has J in the upper right-hand calculation and in the line of halogens.
 
 [^253-5]: Type D. Ibid., pp. 76–77, Russian images. The table above is a paraphrase and analysis of the conclusions. The German and 1889 versions are treated as additional witnesses with wording of their own.
 
 [^253-6]: Type D. Ibid., footnote on p. 76, image under the line beginning “Предметъ этой статьи”. The translation of the date retains the printed day and month. His statement is evidence of what he reported, and the footnote is evidence of the intervention.
+
+[^253-7]: Type R. D. I. Mendeleev, [“Список моих сочинений”](https://ru.wikisource.org/wiki/Список_моих_сочинений_(Менделеев)) (1899), prose before entry 39, electronic transcription.
 
 [^254-1]: Type D. D. Mendelejeff, “Ueber die Beziehungen der Eigenschaften zu den Atomgewichten der Elemente”, *Zeitschrift für Chemie* 12, Neue Folge 5 (1869), pp. 405–406, [page 405](https://archive.org/details/bub_gb_tRI0AAAAIAAJ/page/n411/mode/1up) and [page 406](https://archive.org/details/bub_gb_tRI0AAAAIAAJ/page/n412/mode/1up), first print, Google-digitized page images. The counting and order tests are calculations by this book, with decimal points substituted for printed commas.
 
@@ -1162,7 +1182,7 @@ The symbols $\pi$ and $\Delta$ have their usual meanings, the circle constant an
 
 [^254-5]: Type D. Meyer, first print, pp. 359–362, OCR, and Seubert, Ostwalds Klassiker 68, pp. 14–17, especially [p. 16](https://archive.org/details/dasnatrlichesys00seubgoog/page/n18/mode/1up), image. The definition of the reference units comes from the text of p. 14 in the reprint. The indium passage and its cited inputs come from p. 16. Equations (25.184) and (25.186) are derivations by the book.
 
-[^255-1]: Type D for the first printing's volume heading and the paper. D. Mendelejeff, “Die periodische Gesetzmässigkeit der chemischen Elemente”, translated by Felix Wreden, *Annalen der Chemie und Pharmacie*, Supplementband VIII, second issue, Leipzig and Heidelberg, C. F. Winter (volume title dated 1872), pp. 133–229. [HathiTrust copy](https://babel.hathitrust.org/cgi/pt?id=uiug.30112018225695), selected first-print text views including sequences 399 and 535. Seubert (ed.), *Das natürliche System der chemischen Elemente*, Ostwalds Klassiker 68 (1895), p. 41, reprint heading giving 1871.
+[^255-1]: Type D. D. Mendelejeff, “Die periodische Gesetzmässigkeit der chemischen Elemente”, translated by Felix Wreden, *Annalen der Chemie und Pharmacie*, Supplementband VIII, second issue, Leipzig and Heidelberg, C. F. Winter, pp. 133–229. [HathiTrust copy](https://babel.hathitrust.org/cgi/pt?id=uiug.30112018225695), first-print OCR including its 1872 volume title. Seubert (ed.), *Das natürliche System der chemischen Elemente*, Ostwalds Klassiker 68 (1895), [p. 41](https://archive.org/details/dasnatrlichesys00seubgoog/page/n43/mode/1up), reprint heading giving 1871. Type R. Mendeleev’s [list of works](https://ru.wikisource.org/wiki/Список_моих_сочинений_(Менделеев)), nos. 46–47, lists the Russian paper and the German translation separately, dating the latter 1871.
 
 [^255-2]: Type D. Mendelejeff, first print pp. 149, 151, OCR. Seubert, Ostwalds Klassiker 68, pp. 54–56, including [Table II, p. 56](https://archive.org/details/dasnatrlichesys00seubgoog/page/n58/mode/1up), image. The printed parenthetical Cu, Ag and Au in group I repeat the same weights printed in group VIII of the previous rows.
 
@@ -1174,7 +1194,7 @@ The symbols $\pi$ and $\Delta$ have their usual meanings, the circle constant an
 
 [^255-6]: Type D. Ibid., pp. 94 and [96](https://archive.org/details/dasnatrlichesys00seubgoog/page/n98/mode/1up) for the chlorides, images. The text gives 0 °C for the prediction of the Es chloride density and describes its boiling point as “wahrscheinlich etwas niedriger”, probably somewhat lower. Translation by this book.
 
-[^256-1]: Type D. P. É. Lecoq de Boisbaudran, “Caractères chimiques et spectroscopiques d'un nouveau métal, le Gallium, découvert dans une blende de la mine de Pierrefitte, vallée d'Argelès (Pyrénées)”, *Comptes rendus* 81 (1875), pp. 493–495, [p. 493](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-09-20_81_12/page/n8/mode/1up), image. The minute specifies the entry date and number. The opening date is also in the catalogue of the issue.
+[^256-1]: Type D. P. É. Lecoq de Boisbaudran, “Caractères chimiques et spectroscopiques d'un nouveau métal, le Gallium, découvert dans une blende de la mine de Pierrefitte, vallée d'Argelès (Pyrénées)”, *Comptes rendus* 81 (1875), [p. 493](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-09-20_81_12/page/n8/mode/1up) and [p. 494](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-09-20_81_12/page/n9/mode/1up), images. The minute specifies the entry date and number. Page 494 gives the two approximate line positions.
 
 [^256-2]: Type D. D. Mendeleeff, “Remarques à propos de la découverte du gallium”, *Comptes rendus* 81 (1875), pp. 969–972, issue dated 22 November 1875, [pp. 970–971](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-11-22_81_21/page/n62/mode/1up), images. Mendeleev cites the Russian paper, vol. III (1871), p. 47. The earlier German-language number is in the Seubert reprint p. 95, image.
 
@@ -1188,13 +1208,13 @@ The symbols $\pi$ and $\Delta$ have their usual meanings, the circle constant an
 
 [^257-1]: Type D. L.-F. Nilson, “Sur le scandium, élément nouveau”, *Comptes rendus* 88 (1879), pp. 645–648. See [p. 646](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1879-03-24_88_12/page/n21/mode/1up) for the decision to rely on the spectrum, [p. 647](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1879-03-24_88_12/page/n22/mode/1up) for Thalén’s apparatus, date and signature and Nilson’s choice of name. The image reads 1879. Cleve gives the March session date on p. 419 of his August note.
 
-[^257-2]: Type D. Nilson, [p. 648](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1879-03-24_88_12/page/n23/mode/1up), image. He gives tin 118 and thorium 234. Translation by this book. The application of the formula to his last mixed fraction in (25.367) is the book’s calculation.
+[^257-2]: Type D. Nilson, [p. 648](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1879-03-24_88_12/page/n23/mode/1up), image. He gives tin 118 and thorium 234. The parenthesis after “l’ytterbine” prints “formule Sc²O³” even though the paragraph distinguishes ytterbia from scandia and argues against a corresponding formula for scandia. The application of his eventual formula to the last mixed fraction in (25.367) is the book’s calculation.
 
 [^257-3]: Type D. P. Cleve, “Sur le scandium”, *Comptes rendus* 89 (1879), pp. 419–422, especially [p. 420](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1879-08-18_89_7/page/n31/mode/1up) and pp. 421–422, images. Compare Mendeleev, German translation in Seubert’s 1895 reprint, pp. 92–94. The tables of prediction and observation give no matched reference temperature for the two oxide densities.
 
 [^257-4]: Type D. Nilson, p. 646, image. The table preserves the masses and the last published digit in each entry. The convention O = 16 and S = 32 reproduces the whole column. The reduction and its purity assumptions are made explicit here.
 
-[^257-5]: Type D. Cleve, [p. 419](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1879-08-18_89_7/page/n30/mode/1up), “Atomicité”, and p. 420. His words there about Thalén are “l’examen spectral, que M. Thalén a eu l’obligeance de faire”, “the spectral examination which Mr Thalén was kind enough to make”. Translation by this book. A personal service recorded by its recipient.
+[^257-5]: Type D. Cleve, [p. 419](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1879-08-18_89_7/page/n30/mode/1up), “Atomicité”, and [p. 420](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1879-08-18_89_7/page/n31/mode/1up). His words on p. 420 are “l’examen spectral, que M. Thalén a eu l’obligeance d’exécuter”, “the spectral examination that Mr Thalén was kind enough to carry out”. Translation by this book. A personal service recorded by its recipient.
 
 [^257-6]: Type D. Cleve, pp. 419 n. 1 and 420, and Nilson, p. 646. The model (25.369)–(25.370) is this book’s reconstruction. The two numerical descriptions being tested occur on different pages of Cleve’s note.
 
@@ -1204,11 +1224,13 @@ The symbols $\pi$ and $\Delta$ have their usual meanings, the circle constant an
 
 [^257-9]: Type D. *Proceedings of the Royal Society of London* 34, [p. 301](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34/page/n322/mode/1up) and President’s Address, [p. 329](https://archive.org/details/per_proceedings-of-the-royal-society-of-london_proceedings-o_april-20-1882-january-25-1883_34/page/n350/mode/1up). The columns read 7, 9.4, 11, 12, 14, 16, 19 and 23, 24, 27.4, 28, 31, 32, 35.5, 39. They illustrate the award. They do not document collaboration between its recipients.
 
+[^257-10]: Type H. Dobrotin and colleagues, *Letopis’*, [p. 190](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=191), image. The asterisks indicate New Style under the convention on [p. 59 n. 2](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=60). The quotation is from the editors. The letters of introduction were unavailable for direct comparison.
+
 [^258-1]: Type D. Clemens Winkler, “Mittheilungen über das Germanium”, *Journal für praktische Chemie*, second series, 34 (1886), [p. 182](https://archive.org/details/sim_journal-fuer-praktische-chemie-1834_1886_34/page/n191/mode/1up), image. Winkler describes his earlier suggestion and the difficulty created by the natural antimony compounds. Translation by this book.
 
 [^258-2]: Type D. Winkler, p. 182 n. 1, “V. v. Richter, Brief, Breslau, d. 25. Februar 1886.” On [p. 183](https://archive.org/details/sim_journal-fuer-praktische-chemie-1834_1886_34/page/n192/mode/1up), nn. 1–2, “D. Mendelejeff, Brief, St. Petersburg, d. (14.) 26. Febr. 1886.” and “Lothar Meyer, Brief, Tübingen, d. 27. Februar 1886.” Each is identified as a letter. The German words in the text are the recipient’s account of the judgments. Translations by this book.
 
-[^258-3]: Type H transmitting a Type D excerpt. Dobrotin and colleagues, *Letopis’*, [pp. 248–249](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=249), images. The entries give 26 February New Style for Winkler’s letter with the offprint, 15 February Old Style for the discussion of a possible analogy with cadmium, and 17 February Old Style for the telegram. The latter two convert to 27 February and 1 March. Translation by this book from the quoted Russian. The chronicle supplies a fragment of the telegram, not a facsimile of it.
+[^258-3]: Type H for the editors’ summary and its transmission of a Type D telegram excerpt. Dobrotin and colleagues, *Letopis’*, [p. 248](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=249) and [p. 249](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=250), images. The entries give 26 February New Style for Winkler’s letter with the offprint, 15 February Old Style for the discussion of a possible analogy with cadmium, and 17 February Old Style for the telegram. The latter two convert to 27 February and 1 March. The telegram fragment is translated here from the editors’ printed Russian.
 
 [^258-4]: Type D. Mendeleev in Seubert’s 1895 reprint, [p. 95](https://archive.org/details/dasnatrlichesys00seubgoog/page/n97/mode/1up), image. Winkler, [p. 201](https://archive.org/details/sim_journal-fuer-praktische-chemie-1834_1886_34/page/n210/mode/1up), “Das spec. Gew. bestimmte Herr P. Mann bei 20,4° zu 5,469”, “Mr P. Mann determined the specific gravity at 20.4° as 5.469”. Translation by this book. For the oxide see [p. 212](https://archive.org/details/sim_journal-fuer-praktische-chemie-1834_1886_34/page/n221/mode/1up), image.
 
@@ -1222,4 +1244,4 @@ The symbols $\pi$ and $\Delta$ have their usual meanings, the circle constant an
 
 [^258-9]: Type D. Winkler, pp. 212 and 224, images, columns “berechn.” and “gefund.” (calculated and found). The reported chloride analysis on p. 224 is expressly linked to the determinations used for the atomic weight.
 
-[^258-10]: Type R for Mendeleev’s recollection and Type D for his assessment in 1889. Professor Mendeléeff, “The Periodic Law of the Chemical Elements”, *Journal of the Chemical Society* 55 (1889), pp. 634–656, [p. 648](https://archive.org/details/sim_journal-of-the-chemical-society-transactions_1889_55/page/n663/mode/1up), image. His comparison of predictive reach and causal understanding belongs to his lecture. The judgments on the independence of the numerical tests are this book’s.
+[^258-10]: Type R for Mendeleev’s recollection and Type D for his assessment in 1889. Professor Mendeléeff, “The Periodic Law of the Chemical Elements”, *Journal of the Chemical Society* 55 (1889), pp. 634–656, [p. 634](https://archive.org/details/sim_journal-of-the-chemical-society-transactions_1889_55/page/n649/mode/1up) for the date and venue and [p. 648](https://archive.org/details/sim_journal-of-the-chemical-society-transactions_1889_55/page/n663/mode/1up) for his assessment, images. The judgments on the independence of the numerical tests are this book’s.
