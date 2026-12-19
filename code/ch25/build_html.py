@@ -8,7 +8,7 @@ import markdown
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
-def build(src):
+def build(src, title="Chapter 25. Mendeleev: the periodic law"):
     store = []
     def keep(tex, display):
         store.append((tex, display))
@@ -32,7 +32,7 @@ def build(src):
 
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="dark"><title>Chapter 25. Mendeleev: the periodic law</title>
+<meta name="color-scheme" content="dark"><title>{html.escape(title)}</title>
 <style>
 body{{background:#0f172a;color:#e2e8f0;font:17px/1.65 Georgia,'Times New Roman',serif;max-width:52rem;margin:2rem auto;padding:0 1.2rem}}
 h1,h2,h3{{font-family:system-ui,sans-serif;color:#fb923c;line-height:1.25}} h2{{border-top:1px solid #334155;padding-top:1.2rem;margin-top:2.5rem}}
