@@ -47,6 +47,7 @@ form = lambda n, k, kap=1.0: (n - 1) * (n * kap - k) ** (n - 2) / (n * kap) ** (
 d600 = dens(3, 600, 200); f3 = form(3, 1.0)
 assert abs(d600 - 0.44334) < 5e-6 and abs(f3 - 4 / 9) < 1e-12 and abs(f3 - 0.44444) < 5e-6
 assert abs(dens(3, 6000, 2000) - f3) < abs(d600 - f3) / 5            # the difference falls with p
+assert abs(2 * 400 / (600 * 601) * 200 - 0.44370) < 5e-6                    # the count of the print (positive intervals), 2q/(p(p+1)) with q = 400, in units of 1/kappa
 print("2 stars and bars: marginal exact for n = 2..7, p = 10, 40, 120 (sum 1, mean p/n); n = 3, p = 600, k = kappa: %.5f against %.5f" % (d600, f3))
 
 # ---------------------------------------------------------------- 3 the continuous marginal (uniform density on the simplex k1 + ... + kn = n kappa)

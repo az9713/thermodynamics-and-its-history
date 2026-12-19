@@ -238,7 +238,7 @@ PHRASES = re.compile(
     r"not read again|did not read again|were not read again|not opened again|read again|"
     r"\bthe record's|\bthe record\b(?= (?:gives|reads|read|viewed|searched|cites|takes|took|attributes|adds|lists|says|quotes)\b)|"
     r"\b(?:per|by|from|as) the record\b|\bThe record (?:gives|reads|read|viewed|searched|cites|takes|took|attributes|adds|lists|says|quotes)\b|"
-    r"[Tt]he brief\b|\b[Mm]anifest\b|sheets of chapter|Record only")
+    r"[Tt]he brief\b|\b[Mm]anifest\b|sheets of chapter|Record only|\b[Mm]ark [0-9][a-z]\b")
 n_phr = 0
 for i, line in enumerate(prose.split("\n"), 1):
     u = unquote(line)

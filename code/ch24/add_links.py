@@ -13,7 +13,7 @@ import re, pathlib, sys
 P = pathlib.Path(__file__).resolve().parents[2] / "ch24" / "chapter24.md"
 AO = "https://archive.org/details/"
 BSB = "https://www.digitale-sammlungen.de/en/view/"
-ITEMS = ["paper-doi-10_1038_009441c0", "paper-doi-10_1038_008437a0", "cu31924064123148", "theoryheat02maxwgoog",
+ITEMS = ["paper-doi-10_1038_009441c0", "paper-doi-10_1038_008437a0", "cu31924064123148", "theoryheat02maxwgoog", "theoryheat00maxwgoog",
          "scientificpapers02maxwuoft", "sbaww_63_2_0397-0418", "sbaww_63_2_0679-0711", "sim_annalen-der-physik_1871_143_6",
          "sim_annalen-der-physik_1871_144_10", "lifeofjamesclerk00campuoft"]
 BSBS = ["bsb10535947"]

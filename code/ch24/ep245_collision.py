@@ -58,6 +58,16 @@ assert sum(d) == 0
 assert sum(V[k][0] * d[k] for k in range(len(V))) == 0 and sum(V[k][1] * d[k] for k in range(len(V))) == 0
 assert sum((V[k][0]**2 + V[k][1]**2) * d[k] for k in range(len(V))) == 0
 print("s3 %d ordered events on %d integer velocities; closed under reverse and under exchange; sums of df/dt, v df/dt, |v|^2 df/dt are exactly 0" % (len(events), len(V)))
+# s3b: the coefficient of (24.254). For ANY q (kept or not): sum_v q_v df_v/dt = (1/4) sum_events W (q_a+q_b-q_a'-q_b') (F'-F), with F = f_a f_b, F' = f_a' f_b'.
+# One factor 1/2 comes from the closure under exchange of the two molecules, one from the closure under the reverse event; it is not 1/2.
+random.seed(11)
+for _ in range(5):
+    q = [Fr(random.randint(-9, 9)) for _ in V]
+    lhs = sum(q[k] * d[k] for k in range(len(V)))
+    s = sum(w * (q[a] + q[b] - q[a2] - q[b2]) * (f[a2] * f[b2] - f[a] * f[b]) for a, b, a2, b2, w in events)
+    assert lhs == s / 4
+    assert lhs != 0 and lhs != s / 2
+print("s3b for random integer q (not kept): sum q df/dt = (1/4) sum W (q_a+q_b-q_a'-q_b')(F'-F) exactly (5 trials); the factor 1/2 fails")
 
 # s4: energies 1, 2, 3; the rate of (1,3) -> (2,2) is n = K (f1 f3 - f2^2) when the pair counts are products
 f1, f2, f3, K = sp.symbols('f1 f2 f3 K', positive=True)
