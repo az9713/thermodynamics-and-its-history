@@ -81803,3 +81803,705 @@ B:Mendeleev:R4–R5. First 1861 German pp. 1–11, inspect exact definition, for
 # S6b lives
 
 Van der Waals full life from dated sources, supporting lives Andrews, James Thomson and Kamerlingh Onnes. Reuse preceding chapters for Clausius, Maxwell and Mendeleev. Check contemporary University Leiden and Amsterdam documents, autobiographical material and Nobel lecture, period obituaries. Study Maxwell–Andrews letter in 1889 Memoir pp. liv–lv, find Belfast meeting dates and test its association with the letter. Seek another dated tie and exact evidence for Rijke, van der Waals and Onnes. Record image eligibility for portraits, places, historical publications, apparatus and curves. Compute weekdays and joins. Report ch26-lives.md and parts-lives. Script folder lives.
+
+# PART 31. Step 6 reports for chapter 27
+
+The four reviewed source reports and six briefs follow from `.ignore/step6/ch27/`. The chapter’s intake rows use the prefix `27:` in project references.
+
+## REPORT 31.1 State diagrams, reciprocal relations and the common plane (file `ch27-surfaces.md`)
+
+STATUS: COMPLETE
+
+# Chapter 27 surfaces, D:Gibbs:R1–R2 and D:Maxwell:R12
+
+# First-print volume and article boundaries
+
+Primary volume: *Transactions of the Connecticut Academy of Arts and Sciences*, volume II, Internet Archive `transactionsconn02conn`. Local `gibbs-academy2-page-numbers.json` maps the four inspected pages with leaf = printed page + 34. The matching viewer indexes still need a leaf-to-n comparison before building links. `gibbs-academy2-item.json` records the item metadata. The page images have been downloaded under `~/AppData/Local/Temp/claude/s/ch27/surfaces/`.
+
+| Paper | Verified start and end by image | Consequential material on images |
+|---|---|---|
+| “Graphical Methods in the Thermodynamics of Fluids”, by J. Willard Gibbs | Article XI, 309–342, leaves 343 and 376 | The heading and initial quantity list name volume v, pressure p, absolute temperature t, energy ε, entropy η, work done W and heat received H. His footnote specifies work done by the body as positive, heat given out as negative, spatially uniform temperature, pressure uniform in magnitude and directions. P. 342 gives the derivative read along an isentrope using pairs of isometrics and isopiestics. The final argument depends on two independent variations of the body's state. |
+| “A Method of Geometrical Representation of the Thermodynamic Properties of Substances by Means of Surfaces”, by J. Willard Gibbs | Article XIV, 382–404, leaves 416 and 438 | Opening eq. (1) dε = t dη − p dv; (2) p = −(dε/dv) at fixed η; (3) t = (dε/dη) at fixed v. Eq. (1) points back to p. 310. The second footnote on p. 382 names Prof. J. Thomson and explicitly differentiates his volume/pressure/temperature coordinates from the energy/entropy/volume coordinates of the body under study. P. 404 says the point of tangent contact is its final state in the associated availability construction. The final footnote extends the volume–entropy–energy construction to a general material system by treating equilibrium states of dissipated energy as the boundary, with uniform temperature and surface pressure. Distinguish Gibbs's single-substance homogeneous-in-substance premise from a single phase. |
+
+Images `graphical-head.jpg`, `graphical-end.jpg`, `surface-head.jpg`, `surface-end.jpg` opened on the source. Do not assume the IA text file is suitable by ordinary case-insensitive grep: its OCR breaks some of the headings. Continue with p. 310 and pp. 383 onward, and compare edition of Maxwell, to complete the task.
+
+## First-print pages independently compared
+
+Archive leaf numbering is distinct from the downloaded PDF's zero-based page index. The PDF `gibbs-academy2-main.pdf` in the same scratch folder has verified index = printed page + 25 across both papers. `gibbs-relevant.txt` extracts both page ranges from that PDF, with each printed page number and PDF index prefixed to the OCR. The first image of the graph paper is therefore PDF 334 and Archive leaf 343. The first surface page is PDF 407 and Archive leaf 416.
+
+| Printed page | Verified content |
+|---|---|
+| 310 | Equations (a)–(c): `dW=αp dv`, `dε=βdH−dW`, `dη=dH/t`. A superscript star next to the numerator of (c) leads to the footnote, confirmed on `gibbs-p310-equations.png`. He chooses α=β=1 and then (1) dε=dH−dW, (2) dW=p dv, (3) dH=t dη, (4) dε=t dη−p dv. The text explicitly takes two independent variations and uses partial slopes −p and t. The footnote adopts Clausius's entropy and explicitly distinguishes Tait's usage. It also gives Rankine's thermodynamic function. |
+| 383 | v increases rightward, η forward and ε upward. The pressure inclination is measured upwards in the direction of decreasing v. Temperature is measured upwards with increasing η. Arbitrary additives in ε and η shift the corresponding zero planes. Physical statements should survive permissible axis changes. |
+| 386 | The combined state lies at a mass-weighted center of gravity on the chord joining the two homogeneous states. The footnote resolves the common tangent plane into p′=p″, t′=t″ and equality of ε−tη+pv. Three states require all three equalities across the group. The same footnote cites Andrews's way to bring a mass of carbonic acid from a normally liquid state to a normally gaseous one along an experimental path without losing homogeneity. This is an explicit chapter 26 join. |
+| 392 | If any part of the surface is below the fixed tangent plane, he calls the equilibrium unstable to an allowed discontinuous change. More than one point of meeting and none below gives neutral equilibrium. An upward curvature near the initial point can still give stability with respect to continuous changes despite a lower branch elsewhere. Finite perturbation, infinitesimal perturbation and global phase stability are separate tests. |
+| 395 | The two points of contact of the rolling double tangent plane coincide at the critical point. Mentions limit of essential instability, and footnote attributes the same result with Thomson's surface. Printer's footer “Dec., 1873.” This supports the issue date separately from the bound volume. |
+
+# Gibbs's two contacts in a worked energy surface
+
+This is a mathematical reconstruction with scaled variables, independent of Gibbs's graphical figures and Andrews's measurements. It makes the volume and entropy of the two pure phases distinct at the same temperature and pressure.
+
+At fixed total mass use per-unit-mass variables, and take the primitive homogeneous branch
+
+```text
+u(s,v) = 20 s − 10 v + 7 + [s − (2 + v/2)]² + (v−1)²(v−3)².
+```
+
+Both residual terms are squares. The plane `u = 20s − 10v + 7` is therefore a global supporting plane; equality requires both residuals to vanish. This happens at `(s,v)=(5/2,1)` and `(7/2,3)`. A weighted average of those extensive states, after fixing total mass, gives every point on the segment joining them as candidate equilibrium coexistence states. With interface energy excluded, their weighted energy attains the supporting lower bound, proving they are minimizers for those intermediate extensive coordinates. A homogeneous state on the primitive branch at their midpoint has `(s,v)=(3,2)` and `u=48`, while the coexisting mixture has `u=47`.
+
+Both endpoints have `u_s=20`, `u_v=−10`, and `u−20s+10v=7`, because both derivative contributions from the two squares vanish there. In this example the latent heat per mass at coexistence is `TΔs=20` on the scaled units. Holding temperature at 20 minimizes `u−20s` with respect to `s`. The strictly positive coefficient of the entropy square makes `s=2+v/2` the unique minimizing entropy. Thus the homogeneous-branch Helmholtz function is
+
+```text
+a(20,v) = −10v + 7 + (v−1)²(v−3)².
+p(20,v) = 10 − 4(v−1)(v−2)(v−3).
+```
+
+The first relation follows by evaluating the minimum. The second follows by writing the square as `[(v−1)(v−3)]²`, taking its derivative, and reversing the sign of `da/dv`. Integrating `p−10` from 1 to 3 gives minus the endpoint difference of `(v−1)²(v−3)²`, hence zero. That is the equal-area criterion in this example. The support at `v=1` and `v=3` checks equilibrium globally. The stationary homogeneous branch at `v=2` instead has `a''(20,2)=−4`, and its isothermal derivative of pressure is positive. The endpoint curvatures of the homogeneous branch are each 8. These tests distinguish a negative local curvature from the global test that a different homogeneous state can lie above a convexified mixture.
+
+For the historical correspondence, Gibbs's p. 386 gives the common plane conditions as equality of `p`, `t`, and `ε−tη+pv`. P. 392 discusses the distinction between perturbations that stay near a state and a change that exploits a different state below a local tangent plane. This constructed example supplies the exact algebra, and does not assign the polynomial to Gibbs or to a real substance.
+
+# Modern derivations and their historical limits
+
+## Common tangent at fixed total mass, entropy and volume
+
+Let energies be additive and disregard interface energy. Use a single chemical constituent and smooth homogeneous branches with per-unit-mass energies $u_i(s_i,v_i)$. With mass fraction $0<x<1$, the two-phase energy is $u=(1-x)u_1+xu_2$ subject to $(1-x)s_1+xs_2=s$ and $(1-x)v_1+xv_2=v$. Subtract Lagrange multipliers times the two constraints, writing the volume multiplier as $-p_0$. Differentiating in $s_1,s_2$ gives $u_{1,s}=u_{2,s}=T_0$ and differentiating in $v_1,v_2$ gives $u_{1,v}=u_{2,v}=-p_0$. Differentiation in $x$ gives equality of the intercepts $g_i=u_i-T_0s_i+p_0v_i$. Divide by the nonzero weights only in the interior $0<x<1$. The three equalities characterize an affine plane tangent at both smooth points. This is a stationary test. If the plane lies globally below every admissible homogeneous branch, it bounds their weighted energies from below and the two contacts attain the bound throughout their segment. The energy after allowing separation is the lower convex envelope, the infimum over such mixtures. At a contact without global support the tangent can still give a local minimum. This proves in modern notation the distinction made in Gibbs's pp. 386 and 392.
+
+On a differentiable homogeneous branch the matrix of second variations of $u$ in $(s,v)$ is
+
+$$H_u=\begin{pmatrix} T_s|_v&T_v|_s\\-p_s|_v&-p_v|_s\end{pmatrix}.$$
+
+The entries off the diagonal agree because $u_{sv}=u_{vs}$ if $u$ is $C^2$. Positive definite curvature supplies a strict local supporting plane, a negative quadratic direction rules it out, and at a zero eigenvalue the quadratic test is inconclusive. For $u_{ss}>0$, eliminating $s$ at fixed $T$ gives $a_{vv}|_T=u_{vv}-u_{sv}^2/u_{ss}$, by differentiating $u_s(s(T,v),v)=T$ and then $a_v=u_v$. Thus positive definiteness at such a smooth branch agrees with $-p_v|_T>0$. Positive local curvature does not establish global equilibrium. In the constructed example, $u_{ss}=2$, $u_{sv}=-1$, $u_{vv}=1/2+q''$ with $q(v)=(v-1)^2(v-3)^2$; the Schur complement is $q''$, and the Hessian determinants at the two contacts and the midpoint respectively are 16, 16 and −8. The fit is algebraic, without material parameter values.
+
+## Area identity on the hypothetical continuation at fixed temperature
+
+Fix $T_0$ and let $a(T,v)=u(s(T,v),v)-Ts(T,v)$ for a smooth branch, with $u_s=T$ wherever followed, choosing the stable entropy minimizer if more than one entropy is available. The chain rule gives $a_v|_T=u_v=-p$ and $a_T|_v=-s$. Therefore $g_2-g_1=[a(T_0,v_2)+p_0v_2]-[a(T_0,v_1)+p_0v_1]=\int_{v_1}^{v_2}(p_0-p(T_0,v))\,dv$. The endpoint equality $p(T_0,v_1)=p(T_0,v_2)=p_0$ enforces tangency and the zero integral enforces equality of intercepts. Equilibrium still needs a supporting line. Integrating a branch through an unstable segment is a mathematical comparison between endpoint potentials, as in Maxwell's 1875 argument in chapter 26. It does not describe a reversible laboratory manipulation through unstable homogeneous states. The separate fixed-$s$ identity follows from $u_v|_s=-p$: it compares $u(s,v)+p_0v$ at fixed $s$ and is not an isothermal coexistence condition. The polynomial example gives the same phase temperatures at different entropies.
+
+## Four reciprocal relations
+
+Fix the mass and composition. Where the relevant local changes of variables exist and the potentials are $C^2$, the paired exact differentials of $u$, $h=u+pv$, $a=u-Ts$, and $g=u+pv-Ts$ are respectively $T\,ds-p\,dv$, $T\,ds+v\,dp$, $-s\,dT-p\,dv$, and $-s\,dT+v\,dp$. Equating the mixed partials gives
+
+| Potential | Differentiation in natural variables |
+|---|---|
+| $u(s,v)$ | $(\partial T/\partial v)_s=-(\partial p/\partial s)_v$ |
+| $h(s,p)$ | $(\partial T/\partial p)_s=(\partial v/\partial s)_p$ |
+| $a(T,v)$ | $(\partial s/\partial v)_T=(\partial p/\partial T)_v$ |
+| $g(T,p)$ | $(\partial s/\partial p)_T=-(\partial v/\partial T)_p$ |
+
+These derivations use whichever state coordinates are locally independent. They cannot cross a coexistence facet with $(T,p)$ as coordinates for every state, because those coordinates are constant across that facet. The historical derivation belongs to Maxwell's cycles; the potential proof is a reconstruction. `code/ch27/step6-checks/surfaces/surfaces.py` reproduces the example and the four identities from the energy Hessian and Jacobian determinants independently of that presentation.
+
+# Maxwell's two editions, D:Maxwell:R12 and use of Gibbs
+
+## 1871 first edition, Chapter IX
+
+J. Clerk Maxwell, *Theory of Heat* (London: Longmans, Green and Co., 1871), title and pp. 163–167, 186 on image. The [Commons PDF](https://commons.wikimedia.org/wiki/File:J._Clerk_Maxwell._Theory_of_Heat_(1871).pdf) starts with a New York Public Library research-library cover and an unnumbered 1871 Longmans title leaf (PDF page 2). Page 163 is PDF page 176; p. 164 is PDF page 177; p. 167 is PDF page 180 (zero-based index equals printed page + 12 in this range). The cover's physical provenance and the title leaf were examined. Commons labels it worldwide public domain by maker's death and PDM 1.0. The upload source field identifies a non-library mirror; an alternative 1871 volume is [Google Books DqAAAAAAMAAJ](https://books.google.com/books?id=DqAAAAAAMAAJ). One often cited Archive identifier `theoryofheat00maxwrich` actually supplies 1908, so it should not stand behind the chapter's 1871 claims.
+
+Page 163 lays an infinitesimal parallelogram between two isothermals and two adiabatics. Page 164, Fig. 24, shows pressure increasing upward and volume horizontally to the right. He constructs four equal products `AK·Ak`, `AL·Al`, `AM·Am`, `AN·An`, identifies them with the area of the parallelogram and puts them equal to unity on the chosen scale. Page 165 specifies that the isothermals are one temperature degree apart and that the reversible heat between the adiabatics has numerical value `T` along the isothermal step. The four prose relations run through p. 167. The first-edition p. 167 footnote prints the calculus equations, including their signs, labels `θ` absolute temperature and calls `φ` “thermodynamic function”. Written with the order and fixed quantities of that footnote, the equations are:
+
+| No. | Historical symbols, as read | Modern equivalent in p03 |
+|---|---|---|
+| 1 | `(dv/dθ) at p = −(dφ/dp) at θ` | $g(T,p)$ |
+| 2 | `(dv/dφ) at p = (dθ/dp) at φ` | $h(s,p)$ |
+| 3 | `(dp/dθ) at v = (dφ/dv) at θ` | $a(T,v)$ |
+| 4 | `(dp/dφ) at v = −(dθ/dv) at φ` | $u(s,v)$ |
+
+At fixed temperature the reversible heat per unit change of the thermodynamic function is that temperature. Thus the area of a reversible Carnot cell is the product of its temperature and function intervals in coherent mechanical units. To first order the plotted four corners form a parallelogram. The equalities of its rectangle products are geometric. The unit value comes from normalizing both intervals using the Carnot scale. The distinct modern derivation in p03 obtains the same relations from exact differentials. Maxwell expressly says the four identities are mutually dependent. His p. 186 “Definition of Entropy” uses Tait's suggestion for available mechanical work in the stipulated insulated, fixed-total-volume process and misdescribes Clausius's convention. It is not the thermodynamic function in his p. 167 footnote. Gibbs's directly checked 1873 surface paper p. 402 fn. (continues p. 403) says Maxwell uses the word “as synonymous with available energy” and corrects the dimensional distinction, citing *Theory of Heat*, pp. 186 and 188. Gibbs p. 310 earlier credited Clausius and said Rankine called the same quantity the thermodynamic function. This is a named judgment about printed wording, not a letter or debate in person.
+
+## 1875 fourth edition, Chapter XII
+
+*Theory of Heat*, **fourth edition**, title page with London, Longmans, Green and Co., 1875, checked on image. [Internet Archive item](https://archive.org/details/theory-of-heat), PDM 1.0, Google page scan. [Title, PDF page 8](https://archive.org/download/theory-of-heat/Theory_of_Heat.pdf#page=8). Use PDF 1-based page = printed page + 17 from p. 193 through p. 208. The 1871 reciprocal-relations chapter and the 1875 discussion of Gibbs are separate placements and dates. The 1875 surface section begins on p. 195 and the model figure and legend are pp. 206–208.
+
+| Printed page | Evidence and reading |
+|---|---|
+| [195](https://archive.org/download/theory-of-heat/Theory_of_Heat.pdf#page=212) | Names Gibbs of Yale and footnotes *Transactions* vol. II. Measures volume east, entropy north, **energy downward**. Gibbs p. 383 puts energy upward. The signed slope of physical energy remains negative in volume at fixed entropy, positive in entropy at fixed volume. |
+| [197–198](https://archive.org/download/theory-of-heat/Theory_of_Heat.pdf#page=214) | Equal pressure/temperature entails parallel normals, so the corresponding planes may be separate. The sunshine prescription traces a grazing-light boundary with the rays constrained to the volume–energy plane for isopiestics and entropy–energy plane for isothermals. Sections produce isometrics, isentropics and isenergics. The printed method is D evidence that Maxwell describes the procedure; separately consult the 1875 letters before claiming how or when he did it. |
+| [206–207](https://archive.org/download/theory-of-heat/Theory_of_Heat.pdf#page=223) | Legend and Fig. 26d “Thermodynamic Surface.” Axes `OV`, `Oφ`, `Oe`; `P₁…P₆`, `T₁…T₆` label equal pressure and equal temperature. `C` is the liquid–gas critical point. The branches of node-couple and spinode curves are labelled. The legended statement “Above this curve” is the drawing direction, with energy increasing downward. Between the named curves the printed text says the substance is stable only if it remains homogeneous. No identification as measured water is warranted by the figure. |
+| [208](https://archive.org/download/theory-of-heat/Theory_of_Heat.pdf#page=225) | Triangle `SLG` represents the three phases at equal pressure and temperature. Lines `SG/EF`, `GL/KH`, `SL/RM/QN` join two-phase positions. Maxwell says the dissipated-energy surface “lies above the primitive thermodynamic surface” in his inverted drawing. This is the **lower** physical-energy envelope in the usual upward plot. |
+
+For an image, cite Maxwell p. 207 and put the downward energy axis into the caption. His text on p. 195 gives the access trail to Gibbs. Fourth-edition title and figure are good candidates under W1b by pre-1900 printed period work and the archive record, with the Google watermark caveat. The initial discussion of heat as (T,ds) uses a reversible state displacement. An adiabatic irreversible process need not keep entropy fixed.
+
+# Original page citations, book plan and ledger
+
+For the two Gibbs papers use the [Academy II bound volume item](https://archive.org/details/transactionsconn02conn) and cite the PDF with page anchors where the scan's `n` index was not matched. The Ernst Mayr Library/Harvard copy has no item licence or rights field, with public-domain basis of 1873 print and author death in 1903. The PDF page number in a `#page=` link starts at 1. Mentions of `INDEX` in local OCR start at 0. [First-paper heading p. 309](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=335), [equations p. 310](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=336), [surface heading p. 382](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=408), [common plane p. 386](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=412), [stability p. 392](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=418), [critical point p. 395](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=421), [entropy footnote p. 402](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=428). First-paper printer dates are April 1873 on p. 315 and May 1873 on p. 339 (both IMG); surface p. 395 has Dec. 1873 (IMG). These date sheets. Gibbs's 11 December 1891 letter to Ostwald says the half-volume containing both papers was published December 1873 and the private Graphical Methods edition was distributed six months before the volume. Mark this as a reported interval, not an exact issue or distribution day. [Letter in modern transcription, *Bull. Hist. Chem.* 27 (2002), p. 124](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/Vol27-2.pdf#page=46).
+
+The Fig. 24 of the 1871 *Theory of Heat* shows an idealized local Carnot cell, not the 1875 drawing. The 1875 model figure is not the physical plaster cast, and contemporary records refer to a fanciful working substance. For the visitor act use the separate `ch27-lives.md`. The chapter 26 handoff is explicit in Gibbs's p. 386 footnote citing Andrews and its phase-bypassing path. The area identity connects to Chapter 26, but write Maxwell's 1875 equal-area construction and Gibbs's 1873 surface as distinct arguments. Cite both the shared slopes and the intercept to explain a common tangent.
+
+| ID | Type/class and claim | Witness and locator | Quotation or exact feature | Edition/access |
+|---|---|---|---|---|
+| L27-S01 | D content. Gibbs defines the differential conventions in a two-variable setting. | *Graphical Methods*, pp. 309–310. | No. (4) `dε=t dη−p dv`; Eq. (c) and footnote on Clausius, Tait and Rankine. | Academy II, IMG. |
+| L27-S02 | D act/content. Graphical Methods uses different coordinate scales for cycle work/heat. | Ibid., p. 315 eqs. (7)–(10) and p. 342. | `δW=δH=δA/γ` with local area coefficient; integrate the weighted infinitesimal area. Ending tests twinned families of curves. | Academy II, IMG. |
+| L27-S03 | D use of work/comparison. Gibbs identifies a coordinate distinction from James Thomson. | *Method*, pp. 382–383. | Footnote on the volume-pressure-temperature surface. Eq. (2) uses minus the slope in volume. | Academy II, IMG. No personal act inferred. |
+| L27-S04 | D content. The common tangent demands shared pressure, temperature and intercept. | Ibid., p. 386 footnote. | “cut the axis of ε at the same point”; `ε−tη+pv`; Andrews's experiments cited in the same note with Phil. Trans. vol. 159, p. 575. | Academy II, IMG. |
+| L27-S05 | D content. Local and global stability tests are distinct. | Ibid., pp. 392, 395. | “unstable in regard to discontinuous changes”; rolling double tangent meets at critical point. | Academy II, IMG. |
+| L27-S06 | D judgment/use of printed work. Gibbs distinguishes Maxwell's 1871 available energy from Clausius's entropy. | Ibid., pp. 402–403 fn.; Maxwell, *Theory of Heat*, London 1871 p. 186. | “as synonymous with available energy”. | Academy II and 1871 first-edition image. No letter in this witness. |
+| L27-S07 | D content. Maxwell gives four related identities from the same small cycle and prints signs and constraints. | Maxwell, *Theory of Heat*, 1871 Chapter IX, pp. 163–167, Fig. 24 and p. 167 fn. | “These four relations are not independent of each other”; φ “thermodynamic function.” | 1871 first-edition IMG. |
+| L27-S08 | D use of work. Maxwell credits Gibbs and adapts axes to show the surface in a model. | Maxwell, *Theory of Heat*, fourth ed., pp. 195, 197–198, 206–208. | “the energy measured downwards”; Fig. 26d and explanatory legend. | 1875 fourth-edition IMG. No date of mailing here. |
+| L27-S09 | D letter with R retrospect; bibliographic dates in author's reply. | Gibbs to Ostwald, New Haven 11 December 1891, 2002 transcription p. 124. | Separately gives private distribution, volume publication and date closed for printing. | Modern transcription, no autograph opened. |
+
+## Episodes and open points
+
+1. Introduce the local reciprocal relations through the very small pressure–volume cycle in Maxwell's 1871 book. Let Gibbs explain the state differential in his 1873 paper and keep the historical meanings of the two uses of “entropy” explicit.
+2. A second episode can take the two points and three conditions through Gibbs's geometric and analytic arguments, with Andrews returning as cited evidence rather than as collaborator. Fit the worked scaled polynomial into the transition from contact to global stability. Keep the signs of the lower energy envelope independent of plotting orientation.
+3. A later part of the surface episode may use the November 1874 clay model and July/1875 witnesses from the lives report. The printed great figure marks the change from a formal representation to a model that can be examined by moving it in sunlight. Chapter 26 already owns Maxwell's 18 February 1875 equal-area lecture and its first print. Use that chapter reference for the endpoint-area comparison.
+
+The image check targeted the pages in the source table. The whole two-part Academy volume and every example in the graphical diagrams were not independently transcribed. No premise that the polynomial represents a real substance has been used. The PDF anchor path controls display; IA viewer n-index equivalence was not verified for the Academy II volume. Matching n-index hashes failed over the tested window (leaf through leaf-5), so do not infer an offset merely from a PDF page index. `python code/ch27/step6-checks/surfaces/surfaces.py` prints PASS for the exact reconstructed example, its stability matrix and all four reciprocal identities.
+
+## REPORT 31.2 Variations, potentials, phase count and electrical work (file `ch27-equilibrium.md`)
+
+STATUS: COMPLETE
+
+# Chapter 27. Equilibrium, the functions and the count of phases
+
+D:Gibbs:R3–R7. Ledger prefix L27-E. Source cache under ~/AppData/Local/Temp/claude/s/ch27/equilibrium/. The saved arithmetic and dates belong to code/ch27/step6-checks/equilibrium/equilibrium.py. IMG denotes inspection of an image. The page indexes here are **one-based PDF image numbers** counting the covers and blanks in the linked files. REC identifies a later reprint or catalogue. A reprint can be IMG for its own text.
+
+## 1. Witnesses and variants
+
+**G, IMG.** J. Willard Gibbs, “On the Equilibrium of Heterogeneous Substances”, *Transactions of the Connecticut Academy of Arts and Sciences* III, Article V, pp. 108–248 and 343–524. [Original volume](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=128), cache t-vol3-main.pdf. At all points below the PDF image equals the printed page plus 20. The signature lines on pp. 113, 137, 145, 153, 241, 343 and 519 (images 133, 157, 165, 173, 261, 363 and 539) give October 1875, November 1875, January 1876, January 1876, May 1876, May 1877 and July 1878 respectively. Thus (86)–(98) stand between November and January signatures, while p. 152 precedes the next January mark. The date of a signature cannot establish a day of distribution. Cite the two parts under 1876 and 1878. A volume or offprint catalogue year of 1874 does not date these papers.
+
+**R, REC/IMG.** *The Scientific Papers of J. Willard Gibbs*, Vol. I, *Thermodynamics*, Longmans, Green, and Co., 1906, title on image 7. [Reprint](https://archive.org/download/bub_gb_-neYVEbAm4oC/bub_gb_-neYVEbAm4oC.pdf#page=10), cache gpapers-main.pdf. Preface p. vi (image 10) says changes in Gibbs's copies and corrections of obvious misprints were incorporated “without comment”. It does not specify whose hand corrected any particular equation. R p. 55 (image 85) gives Oct. 1875–May 1876 and May 1877–July 1878 for the respective parts.
+
+| Formula | Original G | Reprint R | Editorial reading |
+|---|---|---|---|
+| (88) | [142, image 162](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=162), $+m_2\,dm_2$ | [87, image 117](https://archive.org/download/bub_gb_-neYVEbAm4oC/bub_gb_-neYVEbAm4oC.pdf#page=117), $+\mu_2\,dm_2$ | Keep the first reading in a source note. The second follows from (86) and (87), as the dimensions require. |
+| (98) | 143, image 163, terminal $=0$ after the expression for $dp$ | 88, image 118, ends at $(m_n/v)d\mu_n$ | Drop the extra equality in the derivation. Formula (97) gives a vanishing sum which already includes $-v\,dp$. |
+| Errata | 248, image 268 | — | The list changes $m$ to $\mu$ in (168)–(169) on p. 167 and $C/t$ to $C/(a_2t)$ in (333) on p. 239. Neither (88) nor (98) is listed. G p. 524, image 544, finishes the contents. There is no second errata list on that page. |
+
+## 2. Inventory and notation
+
+| Result | G page / PDF image, IMG | Status and argument |
+|---|---|---|
+| R3 | 108–110 / 128–130 | Clausius epigraph and heat integral on p. 108. The two first-order criteria (1)–(2) are on p. **109**. Higher orders and possible variations on p. 110, (3)–(8). Historical thermodynamic criterion, with a consistency argument for equivalence. |
+| R4 | 116–120 / 136–140, 141 / 161 | (11) gives the fixed-material case. (12) extends it and defines the coefficients. (13)–(22) apply constraints and one-sided tests. (86) repeats (12) on p. **141**, one page earlier than the inventory suggested. |
+| R5 | 142 / 162, 145–147 / 165–167 | Definitions (87), (89), (91) and differentials (88), (90), (92). The Massieu note belongs to p. 142. Work and equilibrium tests follow in (106)–(117). |
+| R6 | 141–143 / 161–163 | Scaling premise, integration to (93)–(96), product rule and cancellation to (97)–(98). Exact within the homogeneous bulk model. |
+| R7 | 152–153 / 172–173, 157 / 177 | Count, extension to other component sets, examples, then the sufficient stability test (133). The rank qualification below is a modern supplement. |
+
+G uses $\epsilon,\eta,v,t,p$ for energy, entropy, volume, absolute temperature and pressure. Modern letters are $U,S,V,T,p$. His $m_i$ are the quantities of independent substances $S_i$. The general convention is “measured by weight or mass” (G pp. 117–118). He allows separate units, including chemical equivalents. His $\mu_i$ is the “potential” for $S_i$ (p. 119), energy per component mass on the mass convention. For modern mole numbers $N_i$ and constant molar masses $M_i$, $m_i=M_iN_i$ gives $\mu_i\,dm_i=(M_i\mu_i)\,dN_i$. The molar coefficient is therefore $M_i\mu_i$.
+
+The independent components span the permitted composition changes. On G p. 117 an actual component admits either sign of change, even when the chosen coordinate happens to vanish. A possible component in his narrower sense admits addition only. This distinction matters more than a test on the printed value of $m_i$. The component count need not equal a count of elements.
+
+The earlier terminology dispute belongs to Gibbs, “A Method of Geometrical Representation of the Thermodynamic Properties of Substances by Means of Surfaces”, *Transactions* II (1873), pp. 382–404, [p. 402, PDF image 428](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=428), IMG. In the footnote he attributes the positive sign $dS=dQ/T$ to Clausius and criticises Maxwell's *Theory of Heat*, pp. 186 and 188, for “entropy as synonymous with available energy”. That is Gibbs's printed judgment. In G p. 108 Gibbs cites Clausius's *Poggendorffs Annalen* 125 (1865), p. 400 and *Mechanische Wärmetheorie*, Abh. IX, p. 44. The motto does not itself prove the constrained variation tests. Neither a personal tie nor a debt for the later transformations follows from these citations.
+
+## 3. Massieu in 1869, before the comparison in Gibbs
+
+**M, IMG.** F. Massieu, *Comptes rendus hebdomadaires des séances de l’Académie des sciences* 69 (1869), [original volume](https://archive.org/download/comptesrendusheb69acad/comptesrendusheb69acad.pdf#page=864), cache cr69-1869.pdf. Printed page plus 6 gives the PDF image here.
+
+- “Sur les fonctions caractéristiques des divers fluides”, pp. 858–862, images 864–868. Author's extract under *Mémoires présentés*. The session heading on p. 841, image 847, reads Monday 18 October. It is confirmed by the retrospective opening of the second item.
+- “Addition au précédent Mémoire sur les fonctions caractéristiques”, [pp. 1057–1061](https://archive.org/download/comptesrendusheb69acad/comptesrendusheb69acad.pdf#page=1063), images 1063–1067, presented by Combes. Session heading on p. 1037, image 1043, Monday 22 November. The two meetings were 35 days apart. Treat the acts as presentation and printed communication. No separate publication day established.
+
+**Original model.** M p. 858 takes one kilogram, pressure $p$, volume $v$, centigrade $t$, absolute $T=273+t$ in his convention, $A=1/424$ converting his mechanical work to heat units, internal energy $U$ in heat units and $S$ the entropy. The work term is therefore $Ap\,dv$. For reversible paths (1) gives $T\,dS=dU+Ap\,dv$. Page 859 (2)–(3) takes $v,t$ independent. With subscripts indicating partial derivatives, equality of mixed derivatives of $S$ requires
+
+$$
+\partial_v(U_t/T)=\partial_t[(U_v+Ap)/T].
+$$
+
+Expanding gives $U_{tv}/T=U_{vt}/T-U_v/T^2+\partial_t(Ap/T)$. Thus $\partial_t(Ap/T)=\partial_v(U/T^2)$, his (4). On a smooth local patch with $T>0$, the characteristic function of (5) satisfies
+
+$$
+d\psi_M=\frac{U}{T^2}\,dt+\frac{Ap}{T}\,dv.
+$$
+
+An explicit primitive is $S-U/T$. Its derivative is $dS-dU/T+U\,dt/T^2$, giving both coefficients. Thus $U=T^2(\psi_M)_t$, $Ap=T(\psi_M)_v$ and $S=\psi_M+T(\psi_M)_t$. The last identity also follows by differentiating $T\psi_M$. Use consistent zero choices. The denominator of the derivative in the middle member of (7) on p. 859 looks like $T$ alone. The right member and the explicit $dt$ on p. 1058 settle the operation.
+
+Page 860 introduces **both the other variables and the other function already in October**. Set $U'=U+Apv$ and use $p,t$. The product rule gives $dU'=T\,dS+Av\,dp$. Formula (8) then gives
+
+$$
+d\psi'_M=\frac{U'}{T^2}\,dt-\frac{Av}{T}\,dp,
+\qquad \psi'_M=S-\frac{U'}{T}.
+$$
+
+Indeed $d(S-U'/T)=dS-dU'/T+U'\,dt/T^2$. Inverting the two coefficients yields $U'=T^2(\psi'_M)_t$ and $Av=-T(\psi'_M)_p$. The November note makes the primitives explicit. See pp. 1058 (1)–(3), 1059 (1 bis)–(3 bis) and 1060. At the same state, $\psi_M-\psi'_M=Apv/T$. It is constant in the ideal gas example. The order here matters for the sign.
+
+**Test from M p. 1059.** With constant heat capacities $k,k'$ at fixed pressure and volume respectively, take the reference state $v_0,T_0$. His gas example first reaches $\Theta=T_0v/v_0$ along the initial isobar, then $T$ at constant $v$. In heat units,
+
+$$
+\begin{aligned}
+S-S_0&=k\log(\Theta/T_0)+k'\log(T/\Theta)\\
+ &=k'\log(T/T_0)+(k-k')\log(v/v_0),\\
+U-U_0&=k'(T-T_0).
+\end{aligned}
+$$
+
+With $U_0=S_0=0$, subtracting $U/T$ adds $-k'+k'T_0/T$ to the entropy difference. Differentiation gives back $U$ and $Ap=(k-k')T/v$. The volume logarithm therefore supplies the pressure law. M pp. 1059–1061 also treat a liquid–vapour mixture in the first variables and superheating in the second. Those pages do not furnish a table of observed points for this argument.
+
+**Textual caution.** M p. 860 begins successive paragraphs with the same “Pour les vapeurs surchauffées” (“For superheated vapours”). The first paragraph says $p,t$ are linked, the next treats them as independent. Saturation in the first paragraph is the natural reading from its position, the preceding formula and the later examples. It is a proposed emendation. The volume's errata index on PDF image 1406 and the later correction notices on images 910, 1226, 1270, 1338 and 1397 yielded no relevant correction in OCR. Keep the printed distinction and the inference separate.
+
+**Gibbs's reading.** G p. 142 footnote cites both opening pages and says Massieu showed how fluid properties could be deduced “from a single function”. Gibbs identifies fixed quantity and fixed composition. With all energies expressed in one system of units, his two translations are $\psi_M=-\psi_G/t_G$ and $\psi'_M=-\zeta_G/t_G$, where $t_G=T$. This follows from $\psi_G=\epsilon-t_G\eta$ and $\zeta_G=\epsilon-t_G\eta+pv$. In Massieu's original heat units the $pv$ must first be multiplied by $A$. The common glyph $\psi$ conceals a change in sign, dimensions and temperature factor. Gibbs credits a result. The footnote contains no explicit priority superlative and documents no personal contact. Drop “first” from the provisional inventory unless supported separately.
+
+## 4. What the allowable variations establish
+
+**R3, historical criterion and modern check.** Use Gibbs's signs. In an isolated system his tests are $(\delta\eta)_\epsilon\le0$ or $(\delta\epsilon)_\eta\ge0$ for every possible variation. Subscripts denote a constraint. At fixed energy any admissible increase in entropy would, after sufficient cooling of the varied state, give the old entropy at lower energy. Conversely an energy decrease at fixed entropy would, with heating back to the original energy, give greater entropy. Heating and cooling are comparison operations between neighbouring states. The experiment on the isolated system is not imagined to supply heat from outside.
+
+Here is the missing local hypothesis in explicit form. Write $U=U(S,x)$ where $x$ denotes all other permitted variables. On a differentiable branch with $T=U_S>0$ and a local interval of thermal adjustment at each trial $x$, an admissible variation at fixed $U$ has $0=T\,dS+U_x\cdot dx$. At fixed $S$ the same $dx$ gives $dU=U_x\cdot dx$. Thus $(dS)_U=-(dU)_S/T$. For finite nearby comparisons integrate $U_S>0$ from $S_0$ to the trial entropy $S'$ at $x'$. If $U(S',x')=U(S_0,x_0)$, the sign of $S'-S_0$ is opposite to the sign of $U(S_0,x')-U(S_0,x_0)$. Monotonicity supplies the implication both ways wherever those states exist.
+
+G pp. 109–110 neglect higher orders for $\delta$ and retain them for $\Delta$. In (3) a strict local decrease of entropy at fixed energy, or increase of energy at fixed entropy, is stable. Equations (4)–(5) allow equality in some changes with no adverse changes, the neutral case. In (6)–(8) the first-order test may hold yet the full change have the adverse sign, the unstable case. Admissibility excludes, for example, transport across a finite unconnected gap on p. 110. Modern illustration on an unconstrained scalar coordinate about $x=0$ at fixed entropy, $U-U_0=x^2,0,-x^2$ give the same first derivative and respectively strict, neutral and unstable behaviour. More generally the quadratic term $\frac12 dx^\mathsf{T}Hdx$ of the energy restricted to the constraint manifold suffices for a strict minimum when positive definite at a stationary interior point. A negative direction rules out a minimum. A zero direction can require higher terms, as $x^4$ and $-x^4$ show.
+
+**R4, exact within the model.** In the bulk fluid problem neglect surface contributions as on G p. 116, with no external field term. Reversible heat input is $t\,d\eta$ and expansion work delivered is $p\,dv$. At fixed composition and amount the first law gives $d\epsilon=t\,d\eta-p\,dv$. For independently variable $m_i$ the total differential acquires each term $\mu_i\,dm_i$, with $\mu_i=(\partial\epsilon/\partial m_i)_{\eta,v,m_{j\ne i}}$. Thus (12) and (86) are
+
+$$d\epsilon=t\,d\eta-p\,dv+\sum_i\mu_i\,dm_i.$$
+
+The differential relates equilibrium states. It entails no replacement of actual irreversible heat by $t\,d\eta$.
+
+For two homogeneous parts $a,b$ the totals of entropy, volume and each independent substance are fixed in the energy test. Each change in $b$ is the negative of that in $a$. Substitution into (15) leaves
+
+$$
+(t_a-t_b)\delta\eta_a+(p_b-p_a)\delta v_a+
+\sum_i(\mu_{ia}-\mu_{ib})\delta m_{ia}\ge0.
+$$
+
+Test each coordinate alone. If both signs are available, a nonzero coefficient would give a negative value for one sign. Conversely equality of the coefficients across the parts makes every term vanish. Pair each other part with the first to obtain (19)–(21). For a substance admitted only into $a$ we have $\delta m_{ia}\ge0$, and $\mu_{ia}\ge\mu_{ib}$ suffices as in (22). A blocked exchange supplies no equality. These conclusions concern first-order equilibrium between existing parts.
+
+## 5. Changing variables and using scale
+
+**R5, definitions and conditional coordinate changes.** Write $B=\sum_i\mu_i\,dm_i$ as a differential form. By the product rule,
+$$
+\begin{aligned}
+\psi &=\epsilon-t\eta,&d\psi &= (t\,d\eta-p\,dv+B)-t\,d\eta-\eta\,dt=-\eta\,dt-p\,dv+B,\\
+\chi &=\epsilon+pv,&d\chi &= (t\,d\eta-p\,dv+B)+p\,dv+v\,dp=t\,d\eta+v\,dp+B,\\
+\zeta &=\psi+pv,&d\zeta &= (-\eta\,dt-p\,dv+B)+p\,dv+v\,dp=-\eta\,dt+v\,dp+B.
+\end{aligned}
+$$
+These are (87)–(92) with the documented repair of (88). The modern names Helmholtz energy $F$, enthalpy $H$ and Gibbs energy $G$ respectively are editorial identifications. In the relevant passage Gibbs calls an equation containing the full information a *fundamental equation*. “Legendre transformation” describes the operation for a present reader. There is no documentary claim here about his use of Legendre's work.
+
+At fixed masses and on a smooth branch the substitution of $t$ for $\eta$ requires a local solution for $\eta$ from $t=\epsilon_\eta$. A nonzero $\epsilon_{\eta\eta}$ suffices. For $p$ in place of $v$ use $p=-\epsilon_v$, with $\epsilon_{vv}\ne0$ sufficient. For both simultaneously the Jacobian determinant is $-\epsilon_{\eta\eta}\epsilon_{vv}+\epsilon_{\eta v}^2$. Require a nonsingular local chart. For instance, given $\zeta(t,p,m)$, read $\eta=-\zeta_t$, $v=\zeta_p$, $\mu_i=\zeta_{m_i}$, then recover $\epsilon=\zeta+t\eta-pv$. Similarly, $-\psi_t=\eta$, $-\psi_v=p$, $\chi_\eta=t$ and $\chi_p=v$ recover the replaced coordinates. Mixed partials of $\psi$ yield $(\partial\eta/\partial v)_{t,m}=(\partial p/\partial t)_{v,m}$, a connection to the reciprocal relations. The algebra still holds along a branch where a global inversion would fail. With more than one phase at the same $t,p$, choosing the minimum appropriate to the constraints requires comparing branches.
+
+For the simple reversible comparison in G p. 145 (106)–(110), $\epsilon_1-\epsilon_2=W-Q$ and $Q=t(\eta_2-\eta_1)$ give $\psi_1-\psi_2=W$. Here $W$ is work delivered. The fixed-$t$ test (111) is $(\delta\psi)_t\ge0$ when applied to the permitted changes. On pp. 146–147 Gibbs returns to the uniform-temperature hypothesis. Product differentiation gives $\delta\psi+\eta\,\delta t=\delta\epsilon-t\,\delta\eta$ (112). Pure thermal adjustments make this combination vanish (113). If such adjustments preserve the other constraints and can cancel either temperature or entropy change, tests (114)–(115) agree. At uniform $t,p$ where form and position do not matter he prints $(\delta\zeta)_{t,p}\ge0$ (117).
+
+A modern check uses an ideal reservoir at $T_0>0,p_0$. For a closed sample with only boundary work, $\Delta U=Q-p_0\Delta V$. The reservoir entropy change is $-Q/T_0$. Multiplication of the total entropy change by $-T_0$ therefore gives $\Delta(U-T_0S+p_0V)$. At common endpoint temperature and pressure this is $\Delta G$. With a rigid boundary the work term vanishes and at common endpoint temperature the expression becomes $\Delta F$. A nonnegative total entropy production thus bounds the direction of spontaneous change. A system which minimises the relevant function has no admissible descent. A stationary point alone needs a stability check.
+
+**R6, scaling theorem.** On G p. 141 a homogeneous bulk sample at unchanged nature and state scales in all extensive coordinates. For $X=(\eta,v,m_1,\ldots,m_n)$ state the hypothesis as $\epsilon(\lambda X)=\lambda\epsilon(X)$ for $\lambda>0$. Differentiating in $X$ gives $\lambda\nabla\epsilon(\lambda X)=\lambda\nabla\epsilon(X)$. Thus $t,p,\mu_i$ remain constant on a ray, and $\psi,\chi,\zeta$ scale like $\epsilon$. Gibbs integrates (86) from zero amount at unchanged nature and state. Equivalently differentiate the scaling law in $\lambda$ at one, avoiding any derivative at zero amount. With $C=\sum_i\mu_i m_i$ the results (93)–(96) are
+
+$$
+\epsilon=t\eta-pv+C,\qquad
+\psi=-pv+C,\qquad \chi=t\eta+C,\qquad \zeta=C.
+$$
+
+The last three follow by subtracting $t\eta$, adding $pv$ or doing both. On varying the state, the derivative of (93) is
+$$
+d\epsilon=t\,d\eta-p\,dv+B+\eta\,dt-v\,dp+\sum_i m_i\,d\mu_i.
+$$
+Subtract (86) and put the pressure term first. For $v>0$ divide through by $v$ to obtain $dp$ as a function of the other differentials.
+$$
+-v\,dp+\eta\,dt+\sum_i m_i\,d\mu_i=0,\qquad
+dp=\frac{\eta}{v}\,dt+\sum_i\frac{m_i}{v}\,d\mu_i.
+$$
+These are (97) and the corrected (98). “Gibbs–Duhem” is a later identifier. At fixed $t,p$ the weighted sum of the changes of potential vanishes. For one component of positive mass, $d\mu$ consequently vanishes at fixed $t,p$. At varying pressure it need not. Terms such as interfacial energy that scale differently from bulk amount invalidate this Euler argument unless separately included.
+
+**Stability beyond equality.** G p. 157, (133), uses $\epsilon-T\eta+Pv-\sum_i M_i m_i$, with $M_i$ here prescribed potentials, unrelated to the modern molar masses above. By (93) this expression vanishes in a reference phase for $T=t,P=p,M_i=\mu_i$. If it is nonnegative for every candidate homogeneous phase, addition gives the same bound for any bulk assemblage. At fixed totals of entropy, volume and each component the linear terms cancel against the reference. The energy cannot then be lower. Strict positivity for every distinct phase suffices for strict preference. Extra zeros require asking whether a competing combination has those totals. This global comparison adds information absent from the first-order equalities.
+
+## 6. The count and its hypotheses
+
+**R7, historical argument.** In G pp. 152–153 a phase is distinguished by composition and thermodynamic state, irrespective of amount and shape. Coexistence here takes plane dividing surfaces and equilibrium independent of passive resistances. One phase with $n$ independently variable components has $n+1$ independent changes of phase after removing its scale. For $r$ coexisting phases with the same $n$ independent components, the common $t,p,\mu_1,\ldots,\mu_n$ have one condition (97) per phase. Gibbs subtracts $r$ from $n+2$. At $r=n+2$ he gives the solid, liquid and gaseous triad for one component and salt solution, water vapour and two sorts of salt crystal for two. His language about exceeding this count is cautious. When different component sets are needed, p. 153 introduces $n+h$ potentials subject to $h$ further relations. With independence the count is $n+h+2-r-h=n+2-r$.
+
+**Modern proof A, direct count.** Use smooth local functions of the same two coordinates $T,p$ and $n-1$ independent mass fractions per phase. The remaining fraction is one minus their sum. There are $2+r(n-1)$ coordinates. Each of the $r-1$ other phases must match each of the first phase's $n$ potentials. At full row rank of this difference Jacobian the implicit function theorem removes $n(r-1)$ coordinates. Hence
+$$
+F=2+r(n-1)-n(r-1)=n+2-r.
+$$
+This counts variations of intensive states. The amounts of phases in a vessel can still vary or be fixed by balance equations.
+
+**Modern proof B, rank of (97).** Divide each phase equation by its positive total mass. Write $s_\alpha,w_\alpha$ for entropy and volume per mass, $x_{i\alpha}$ for mass fractions. For $dy=(dT,dp,d\mu_1,\ldots,d\mu_n)$ the row
+$$
+W_\alpha=(s_\alpha,-w_\alpha,x_{1\alpha},\ldots,x_{n\alpha})
+$$
+gives $W_\alpha dy=0$. Assume each phase maps regularly from its $n+1$ local parameters into this common space, giving a smooth hypersurface. Its tangent space is exactly the kernel of this nonzero row because both have dimension $n+1$. At a transverse intersection the $r$ rows are independent. The joint kernel then has dimension $n+2-r$, and the implicit function theorem gives the same dimension for the actual intersection. In a singular case the kernel dimension alone is only a linearised count.
+
+**Constructed tests, in chosen units.** Let $\tau=T-T_*$, $\pi=p-p_*$ with fixed positive reference $T_*,p_*$. Take pure phases with potentials $\mu_\alpha=\mu_* -s_\alpha\tau+w_\alpha\pi$ and $(s_\alpha,w_\alpha)=(1,1),(2,3),(4,4)$ successively. These local linear models test rank only.
+
+| $n,r$ | Test | Result |
+|---|---|---|
+| 1,1 | One potential is determined by $T,p$. One nonzero row in three columns. | $F=2$ |
+| 1,2 | $\mu_1=\mu_2$ requires $\tau-2\pi=0$. Thus $dp/dT=1/2$ in the model. Two independent rows. | $F=1$ |
+| 1,3 | Add $3\tau-3\pi=0$. The minor $1(-3)-(-2)3=3$ forces $\tau=\pi=0$. All three rows independent. | $F=0$ |
+| 2,2 | Two phase compositions and two common coordinates minus two independent matching equations. | $F=2$ |
+
+For the binary test, use $x=m_1/(m_1+m_2)$ and free energy per mass $g_\alpha=\mu_*-s_\alpha\tau+w_\alpha\pi+2(x-b_\alpha)^2$, with the first two entropy and volume pairs above and $b_a=1/4,b_b=3/4$. Differentiating $(m_1+m_2)g_\alpha$ and using $(m_1+m_2)\,dx=(1-x)\,dm_1-x\,dm_2$ gives $\mu_1=g+(1-x)g_x$ and $\mu_2=g-xg_x$. At the reference point $x_\alpha=b_\alpha$ all four potentials coincide. Composition derivatives are $4(1-x),-4x$. For differences $a-b$ in the two potentials the composition block of the Jacobian is
+$$
+\begin{pmatrix}3&-1\\-1&3\end{pmatrix}.
+$$
+Its determinant is $8$. The two rows of $W$ are independent as well, since their last two columns form a matrix with determinant $(1-9)/16=-1/2$.
+
+At an absent component the allowed composition directions may be one-sided. At a disappearing phase count the surviving phases afresh. With dependent reactions remove redundant composition coordinates or explicitly impose the independent reaction conditions. Constraints from barriers, fixed fields, imposed $T$ or $p$, and curved interfaces require the corresponding balances and a new independence check. Repeated rows arise for coincident phases. If two pure branches differ only by a quadratic term $\tau^2+\pi^2$ their matching equation has zero gradient at the origin, yet its real zero set consists of that single point. This demonstrates why subtracting a deficient rank need not yield an actual dimension. A negative generic count rules out a regular intersection of that many independent conditions.
+
+## 7. Electrical work in Gibbs and Helmholtz
+
+**Return to Gibbs, 1878.** G pp. 508–510 and [520](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=540), images 528–530 and 540, IMG, supply an exact bridge to the later comparison. On p. 508 he specifies a perfect electrochemical apparatus by reversibility upon reversal of the current and the absence of changes apart from passage of current. Let $E=V''-V'$ and let $de$ denote his charge increment. With $dW_G,dW_P$ work **on** the cell by gravity and external pressure, (691)–(693) give
+
+$$
+d\epsilon=-E\,de+dQ+dW_G+dW_P,\qquad dQ=t\,d\eta.
+$$
+
+At fixed $t$ subtract $t\,d\eta$ to get (697), $E\,de=-d\psi+dW_G+dW_P$. If the enclosure is rigid and gravity negligible the last two terms disappear. At constant uniform pressure with negligible gravity, $dW_P=-p\,dv$ instead. Since $d\zeta=d\psi+p\,dv$ here, (699) reads $E=-d\zeta/de$. In the irreversible case $dQ\le t\,d\eta$ changes the work equalities to upper bounds on $E\,de$, (695)–(696), (698), (700). Avoid dividing an inequality by a charge increment of unknown sign.
+
+At p. 510 Gibbs objects to discarding heat just because temperature is fixed. The idealised Grove gas battery with hydrogen and nitrogen gives his case in which the entropy term supplies the work. He relates the expansion comparison directly to the mixture relations on p. 217. This links R8 to the work test without importing a molecular resolution.
+
+**H, first printing, IMG.** H. Helmholtz, “Die Thermodynamik chemischer Vorgänge”, *Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin* 1882, VI, first half, pp. 22–39, [Berlin Academy scan](https://digilib.bbaw.de/digitallibrary/digilib.html?fn=%2Fsilo10%2FBibliothek.tiff%2F10-sitz%2F1882-1%2Ftif%2F&pn=37). Use the viewer parameter pn equal to page plus 15. The [session minutes](https://digilib.bbaw.de/digitallibrary/digilib.html?fn=%2Fsilo10%2FBibliothek.tiff%2F10-sitz%2F1882-1%2Ftif%2F&pn=36) immediately preceding the article, image 36, establish reading on Thursday 2 February 1882. Images 37–54 give all eighteen article pages. The title has *Die*, the running heads have *Zur*. Local berlin36.jpg through berlin54.jpg are the server's PNG images with .jpg filenames.
+
+**K, REC/IMG.** *Abhandlungen zur Thermodynamik*, H. Helmholtz, edited by Max Planck, Ostwald's Klassiker 124, Leipzig, Wilhelm Engelmann, 1902. [Klagenfurt scan](https://ubdocs.aau.at/open/voll/altbestand/AC04129603.pdf#page=22), cache h-ostw.pdf. Title image 6. Reprint pp. 17–36 (images 22–41), next contribution p. 37 (42) recalls 2 February. Planck's notes pp. 78–79 (83–84) are separate editorial evidence. In particular the *Nachträglicher Zusatz* on K p. 36 is absent at the end of H p. 39. It stipulates that changing temperature with the parameters fixed involves no work. K note 29 illustrates the restriction by choosing the volume for gas expansion. Adopt that hypothesis explicitly in the modern derivation.
+
+### Overlap and limits
+
+H p. 23 calls the two parts “die freie und die gebundene Energie” (“free and bound energy”). On pp. 28–33 he uses absolute temperature $\vartheta$, independent parameters $p_a$, generalised forces $P_a$, internal energy $U$, entropy $S$, the mechanical equivalent of heat printed in blackletter (transcribed $J$) and free energy $\mathfrak F$. In the general argument, $S$ has heat per temperature units. Put $S_E=JS$. For reversible changes the general energy and entropy equations on H pp. 29–30 give
+
+$$
+dU=\vartheta\,dS_E-\sum_a P_a\,dp_a,\qquad
+\mathfrak F=U-\vartheta S_E \quad (1\mathrm e).
+$$
+
+Substitute into the product rule for the second equation. The two $\vartheta\,dS_E$ terms cancel, giving
+$$
+d\mathfrak F=-S_E\,d\vartheta-\sum_a P_a\,dp_a.
+$$
+Thus $P_a=-\mathfrak F_{p_a}$, $S_E=-\mathfrak F_\vartheta$ and $U=\mathfrak F-\vartheta\mathfrak F_\vartheta$, (1f)–(1h), H pp. 30–31. At fixed parameters differentiation gives $U_\vartheta=-\vartheta\mathfrak F_{\vartheta\vartheta}=J\Gamma$ in (1i), with $\Gamma$ the heat capacity in heat units. Positive heat capacity implies concavity in temperature. There is no such conclusion about every parameter. His parameter variation $\delta$ on p. 34 holds temperature fixed. The work delivered is $dW=-\delta\mathfrak F=-d\mathfrak F-JS\,d\vartheta$. For an isothermal reversible change it integrates to $\mathfrak F_1-\mathfrak F_2$ (p. 37). On pp. 37–38 the spontaneous direction in the absence of external work input and the test $\delta\mathfrak F\ge0$ concern those permitted parameter variations.
+
+The overlap with Gibbs is $\mathfrak F=\psi$ in common units for the same system, variables and references. Setting a single $p_a=v$ gives $P_a=p_{\rm pressure}$ in the simple work case. For electrical work at constant external pressure account for displacement separately as in Gibbs (699). Calling the Helmholtz function $\zeta$ would add a pressure–volume term without that change of constraint. H p. 24 points back to his own communication of 26 November 1877. I found no citation of Gibbs or Massieu in H pp. 22–39. Correspondence of the mathematics alone cannot establish transmission or independence.
+
+**Variant notes.** H p. 29, image 44, prints an extra $d\vartheta$ after $dQ/\vartheta$ in the reversible cyclic integral. Planck explicitly suppresses it (K p. 25, note 30 on p. 78). The work formula on H p. 34 has the designation (1k), already used on p. 32 for a quadrature. In K p. 31 the work formula is (1m). H p. 35 and K p. 32 print $dW=d\mathfrak F-J\,d\sigma$ in the special case $S=d\sigma/d\vartheta$. The preceding general formula requires $-d\mathfrak F-J\,d\sigma$, consistent with the endpoint subtraction lower on the same page. The closed integral is zero with either sign, so that test alone misses the slip.
+
+### A measured finding and its reduction
+
+On H pp. 24–27, images 39–42 (K pp. 19–23), $p$ is a **potential difference**, $\varepsilon$ charge passed, $\vartheta$ absolute temperature. The experimental question is how the electromotive force varies with temperature in a reversible cell. For vanishingly small current the quadratic Joule contribution is set aside and the external electrical work is $p\,d\varepsilon$. The entropy in the introductory cell calculation on H p. 25 already includes $J$. Hold other work coordinates fixed and write $S_E$ throughout in energy per temperature units. Then
+$$
+\begin{aligned}
+J\,dQ &= U_\vartheta\,d\vartheta+(U_\varepsilon+p)\,d\varepsilon,\\
+(S_E)_\vartheta &= U_\vartheta/\vartheta,\qquad
+(S_E)_\varepsilon=(U_\varepsilon+p)/\vartheta.
+\end{aligned}
+$$
+Equate mixed derivatives. Cancelling $U_{\varepsilon\vartheta}/\vartheta$ gives
+$0=p_\vartheta/\vartheta-(U_\varepsilon+p)/\vartheta^2$.
+Thus at fixed temperature the heat received satisfies $J\,dQ=\vartheta p_\vartheta\,d\varepsilon$. The signed ratio to work delivered is $\vartheta p_\vartheta/p$. For $p>0$ decreasing with temperature, the heat **released** per unit positive work has the opposite sign. Measurements estimate the fractional slope by $\Delta p/(p\,\Delta\vartheta)$ over a narrow temperature interval. The individual voltages and repeat readings are absent from the displayed comparison.
+
+[H p. 26, image 41](https://digilib.bbaw.de/digitallibrary/digilib.html?fn=%2Fsilo10%2FBibliothek.tiff%2F10-sitz%2F1882-1%2Ftif%2F&pn=41) attributes a fall of 0.06 percent per degree to L. Clark. Helmholtz reports a magnitude of 0.08 percent with powdered zinc salt at both locations described there, falling to 0.03 on strong dilution. In a different Daniell comparison on the same page he reports little perceptible temperature dependence near specific gravity 1.04 of the zinc solution with concentrated copper solution. These observations differ in preparation. Averaging them as repeats would have no basis.
+
+Helmholtz gives the positive ratio $1:4.2$ for heat given off compared with electrical work in the most concentrated case. The expression printed alongside it lacks the minus sign needed for a positive release when $p_\vartheta<0$. [Planck's note 28](https://ubdocs.aau.at/open/voll/altbestand/AC04129603.pdf#page=83) supplies $\vartheta=273+25=298$ for the calculation. The magnitude is $298(0.08/100)=0.2384=1/4.19463087\ldots$, hence $1:4.2$ to the stated precision. Planck's equality is rounded. Label the 25-degree substitution as editorial. The original comparison does not identify it as the temperature of an individual observation.
+
+**Uncertainty method (d), bound from the printed digits.** Assuming nearest rounding gives half a final digit, 0.005 percentage point per degree for each of the three magnitudes and 0.005 for the approximate specific gravity. At the illustrative 298 held fixed, the extremes for the magnitude are $298(0.075/100)=0.2235$ and $298(0.085/100)=0.2533$. These quantify the effect of rounding the input only. No raw voltage series, thermometer scale division or calibration uncertainty for these observations was located in this article. A printed percentage cannot establish the precision of a differential slope.
+
+## Ledger rows
+
+The source keys above include original titles and dates. Locations below give page and image respectively. All marked IMG readings are from those images. The translations here are this report's. Type D describes the documented act. A mathematical reconstruction has no status as a personal tie.
+
+### L27-E1
+
+- **Massieu's memoir.** M pp. 841, 858–862 / 847, 864–868, IMG, D. The Academy record of 18 October 1869 prints the author's extract, under “Extrait par l’Auteur” (“extract by the author”). One kilogram, the heat conversion factor, the reversible entropy differential and both pairs of variables are in print. The two definitions are (5) on p. 859 and (8) on p. 860. Preserve the repeated word for superheated vapours in the textual note.
+
+### L27-E2
+
+- **Addition and presenter.** M pp. 1037, 1057–1061 / 1043, 1063–1067, IMG, D. The second session is 22 November. The heading says “présentée par M. Combes” (“presented by Mr Combes”). That establishes presentation of Massieu's note. No private meeting is inferred. The two formulas $S-U/T$ and $S-U'/T$ are visible on pp. 1058 and 1060 respectively. Page 1059 gives the gas example.
+
+### L27-E3
+
+- **Terminology.** Gibbs, *Transactions* II (1873), p. 402 / 428, IMG, D, printed judgment about Maxwell and use of Clausius. The words “entropy as synonymous with available energy” are part of Gibbs's criticism. His references there are to *Theory of Heat*, pp. 186 and 188, and Clausius's entropy equation. No tie found in this citation.
+
+### L27-E4
+
+- **Publication evidence.** G signature lines pp. 113, 137, 145, 153, 241, 343 and 519 / 133, 157, 165, 173, 261, 363 and 539, IMG, D. The two parts run from October 1875 to May 1876 and May 1877 to July 1878 as collated in R p. 55 / 85, REC/IMG. Neither witness gives individual release days for these equations.
+
+### L27-E5
+
+- **Clausius and the isolated system.** G pp. 108–110 / 128–130, IMG, D, explicit citation and R3. The epigraph says “Die Energie der Welt ist constant. Die Entropie der Welt strebt einem Maximum zu.” (“The energy of the world is constant. The entropy of the world tends towards a maximum.”) Gibbs names Clausius, with two references at the foot of p. 108. He gives (1) and (2) on the following page. Page 110 distinguishes equilibrium from stability. No tie found in the epigraph.
+
+### L27-E6
+
+- **Components and coefficients.** G pp. 116–120 / 136–140, IMG, D, R4. Equations (11)–(12) use positive work by the expanding phase. Pages 117–118 introduce independent quantities and allow chemical equivalents as alternative units. Actual and possible components differ by allowed signs. The equality tests for existing parts are (19)–(21), and (22) supplies the one-sided restriction.
+
+### L27-E7
+
+- **Fundamental equation.** G pp. 141–143 / 161–163, IMG, D, R4–R6. The unchanged-state scaling premise precedes (86) on p. 141. The three definitions on p. 142 are followed by the four integrated equations on p. 143. Equation (97) follows by subtracting (86) from the derivative of (93).
+
+### L27-E8
+
+- **Gibbs on Massieu.** G p. 142 / 162, footnote, IMG, D, use of work. The note cites both pages, gives the negative ratios to temperature and says “from a single function”. Its subject is a fluid of fixed composition. This establishes explicit credit. No personal tie found.
+
+### L27-E9
+
+- **Original and later readings.** G pp. 142–143, 248, 524 / 162–163, 268, 544, IMG, D. R pp. vi, 87–88 / 10, 117–118, REC/IMG. The first reading in (88) is $m_2\,dm_2$ and in (98) the extra $=0$ appears. R prints $\mu_2\,dm_2$ and omits the final equality respectively. The change of print is documented. Its individual author is unresolved.
+
+### L27-E10
+
+- **Work and constraints.** G pp. 145–147 / 165–167, IMG, D, R5. Equations (106)–(110) identify the reversible isothermal work as the decrease in $\psi$. Conditions (111) and (117) distinguish fixed temperature from fixed temperature and pressure.
+
+### L27-E11
+
+- **Coexistent phases.** G pp. 152–153 / 172–173, IMG, D, R7. At plane interfaces without dependence on passive resistance Gibbs uses (97) once for each phase. His $n+2-r$ counts variation of phase. The extension on p. 153 uses additional potential relations and includes examples with three and four phases. The explicit Jacobian tests in §6 are modern.
+
+### L27-E12
+
+- **Stability.** G p. 157 / 177, IMG, D. Gibbs uses (133), its additivity and its sign in competing homogeneous phases to test the energy of a proposed fluid at given entropy, volume and component totals.
+
+### L27-E13
+
+- **Electromotive force.** G pp. 508–510, 520 / 528–530, 540, IMG, D. A perfect cell, the reversible entropy term and the hydrogen–nitrogen example precede the work formulas (697)–(700). The latter use both $\psi$ and $\zeta$ with their respective restrictions.
+
+### L27-E14
+
+- **Berlin reading.** H, minutes image 36 and pp. 22–24 / 37–39, IMG, D. On 2 February 1882 “Hr. Helmholtz las die umstehend abgedruckte Abhandlung.” (“Mr Helmholtz read the paper printed overleaf.”) Page 24 references his 26 November 1877 communication. The first paper as printed runs to p. 39.
+
+### L27-E15
+
+- **Electrical observations.** H pp. 24–27 / 39–42, IMG, D. Voltage variation is used to infer the reversible heat term. On p. 26 the 0.06 percent value is attributed to Clark. Helmholtz gives his own 0.08 percent and the dilution comparison 0.03. The printed ratio $1:4.2$ compares released heat to work. The signed discrepancy and the conditional precision are discussed in §7.
+
+### L27-E16
+
+- **Helmholtz's function.** H pp. 23, 28–39 / 38, 43–54, IMG, D. The terminology of free and bound energy on p. 23 and the definition (1e) on p. 30 accompany the force derivatives and the equilibrium condition on p. 38. The comparison with Gibbs is mathematical. No tie found in the papers.
+
+### L27-E17
+
+- **Editorial changes.** K title / 6, pp. 22, 25, 31–32, 36–37, 78–79 / 27, 30, 36–37, 41–42, 83–84, REC/IMG. Planck's 1902 note 28 supplies the arithmetic at 298. Notes 29–30 identify the choice of independent variables and the removed differential. Distinguish these editorial statements and the additional paragraph on p. 36 from the first printing.
+
+## Episode proposal and limits
+
+Start with an exchange that can occur in either direction and one that can occur in only one direction. Establish which coefficients must match. Introduce Massieu through the problem of recovering the state from a function. Gibbs's change of variables then has a precise purpose, and scaling supplies the one additional relation per phase. Compare a regular triple point with coincident branches before counting a binary system. The cell on G p. 510 takes the story back to the entropy of mixing. The 1882 cell calculation makes the choice of the work term experimentally consequential.
+
+No required source remains at OCR for its principal equations. The list of later correction notices in M was searched in OCR. Unresolved points are listed in §§1, 3 and 7. No historical graph or numerical data table occurs in the selected derivations. The cell observations are printed in prose. Use G pp. 109, 142–143, 152, 520, M pp. 859, 1058 and H pp. 26, 30 as candidate page images only after the separate W1b rights check. This report confers no reproduction permission.
+
+The offline check equilibrium.py (Python with SymPy) passed the dates and intervals, image offsets, scaling and differential identities, pressure counterexample, two rank tests for each chosen case, the Massieu reductions, electrical signs and rounding bounds. The observations remain historical data. The constructed examples in §§4–6 have no experimental status.
+
+## REPORT 31.3 Mixing of ideal gases (file `ch27-mixing.md`)
+
+STATUS: COMPLETE
+
+# Chapter 27, task mixing: Gibbs's ideal-gas mixing argument
+
+Assigned result: D:Gibbs:R8. First printing compared on images of *Transactions of the Connecticut Academy of Arts and Sciences* III in Internet Archive item `transactionsconn03conn`. Direct images are in `~/AppData/Local/Temp/claude/s/ch27/equilibrium/`. The full first-part range is pp. 108–248; the present result is on pp. 217 and 227–229. The sheet containing p. 217 says “April, 1876.” No day has been established for the mixing pages. Checked with `code/ch27/step6-checks/mixing/mixing.py`, PASS.
+
+## Inventory and symbols
+
+| Result or source | Page and image mapping | Claim, proof status and limits |
+|---|---|---|
+| D:Gibbs:R8 premise | p. 217, leaf 237 IMG | Equation (277) writes pressure as the sum of components' partial pressures. Equation (278) writes the entropy of the ideal mixture at $t,v$ as the sum of its components' separate-gas entropies evaluated at the same $t,v$. |
+| D:Gibbs:R8 equal amounts | p. 227, leaf 247 IMG | Two distinct ideal gases at equal initial temperature and pressure, each occupying half of $V$: entropy gain $(pV/t)\log 2$, eq. (297). |
+| D:Gibbs:R8 distinction | p. 228, leaf 248 IMG | Mixing the same gas under otherwise similar circumstances gives zero change. Distinguish restoring a macroscopic state by separation from tracking every particle's earlier position. Gibbs says the thought experiment can make two gases alike in all their relevant gaseous properties while they differ in their affinity for some other substance. |
+| D:Gibbs:R8 general count | p. 229, leaf 249 IMG | Equation (298) gives an entropy increase in terms of particle counts $r_i$, with $r_i=Cm_i a_i$. Near the top Gibbs describes reversal of separation as an issue of improbability. |
+
+In Gibbs's notation $eta$ is entropy, $t$ absolute temperature, $m_i$ component mass, $a_i$ gas constant per mass, $c_i$ the component's heat-capacity coefficient in (278), $H_i$ the integration constant, $v_i$ its initial volume and $V$ their sum. The subscript visibly printed next to $Sigma$ in (277)–(278) designates the component being summed; write $sum_i$ in modern notation. $r_i$ denotes molecule count, and $C$ is its proportionality to $m_i a_i$ in (298). The two occurrences of $V$ in the equal-volume calculation refer to the common accessible final volume.
+
+## Derivation chain
+
+First-print eq. (278), p. 217, is
+
+```
+η = Σ_i [m_i H_i + m_i c_i log t + m_i a_i log(v/m_i)].
+```
+
+The separate-gas terms in the initial state have the same form with $v_i$, and the final mixture terms use $V$. Holding temperature and individual masses fixed makes the $H_i$, $log t$ and $log m_i$ contributions cancel on subtraction. With natural logarithms the result is $Deltaeta=sum_i m_i a_ilog(V/v_i)$. Equality of the initial $p,t$ makes $m_i a_i=pv_i/t$. Hence the sum of all $m_i a_i$ is $pV/t$. At $v_1=v_2=V/2$ both logarithms are $log 2$, giving eq. (297). The final total pressure is $(t/V)sum_i m_i a_i=p$, so the stipulated pressure agrees for the initial and final equilibrium states. This does not assert that a transient field of pressure during diffusion is everywhere uniform.
+
+For unequal initial volumes define $x_i=v_i/V$, all positive before taking limits. Let $M=sum_i r_i$. Then $m_i a_i/sum_jm_j a_j=x_i=r_i/M$. Thus
+
+```
+Δη = (1/C) Σ_i r_i log(M/r_i)
+    = (1/C) [ M log M − Σ_i r_i log r_i ].
+```
+
+This is eq. (298). A modern notation with $n_i$ moles has $m_i a_i=n_i R$ and gives $-Rsum_i n_ilog x_i$. Equivalently, for a reversible comparison in which a selective partition allows component $i$ to expand isothermally and independently, compute $Delta S_i=int_{v_i}^{V}(n_i R/v)dv$. Integrating gives $n_iRlog(V/v_i)$. This constructed path is a way to compare state functions; the printed derivation itself uses (278) and does not require the actual diffusion to be reversible.
+
+For $n_1=1$, $n_2=2$ with volumes in ratio 1:2, the result is $R[log3+2log(3/2)]=Rlog(27/4)$, about $1.90954R$. For equal $n_1=n_2=1$ it is $2Rlog 2$. The final partial pressures in the unequal example are $p/3$ and $2p/3$.
+
+## Identical gases and the scope of the argument
+
+For the same ideal gas on both sides at equal pressure and temperature, $v_1/m_1=v_2/m_2=V/(m_1+m_2)$. Write the one-component expression of (278) for the final mass, and the separate one-component expressions for the two initial parts. The common terms have equal mass-weighted sums and the argument of the volume logarithm is the same for all three. Direct subtraction gives zero. Inserting an entropy term for mixing color labels would add an observable composition variable. Gibbs's argument on p. 228 explicitly makes restoration of a previous record depend on the properties by which states are distinguished. It does not appeal to quantum indistinguishability in 1876.
+
+The finite contribution $-Rsum n_ilog x_i$ assumes separately identifiable components, ideal-gas behavior and equal initial $p,t$. For a component of amount approaching zero at fixed total amount, $-xlog x → 0$ and the formula's contribution goes to zero. Varying a physical interaction that makes two still distinguishable components similar does not change their positive $x_i$ or this ideal expression. Changing from two species variables to one is a different operation, the contrast identified on pp. 228–229.
+
+## Ledger rows
+
+### L27-M1
+
+- Claim: In the ideal mixture Gibbs uses an additive entropy evaluated at the common final volume and temperature.
+- Type/class: D, printed model.
+- Source: *Transactions of the Connecticut Academy* III, p. 217 eq. (278), leaf 237, IMG.
+- Reading: Footer “April, 1876”; the paragraph below (278) explicitly compares its additive entropy principle with the additive pressure principle of (277).
+
+### L27-M2
+
+- Claim: Gibbs computes $(pV/t)log 2$ for equal volumes of distinct gases.
+- Type/class: D, printed derivation under ideal-gas and common condition assumptions.
+- Source: ibid. p. 227, eq. (297), leaf 247, IMG.
+- Reading: He cites (278) and explicitly assumes constant temperature and pressure in the comparison.
+
+### L27-M3
+
+- Claim: The same-kind comparison gives no entropy gain at common conditions; for distinctly observable masses it can.
+- Type/class: D, printed conclusion and operational comparison.
+- Source: ibid. pp. 228–229, leaves 248–249, IMG.
+- Reading: He explains the difference in terms of which states count as the same in their sensible properties. The sentence about no entropy increase concerns portions of the same kind of gas.
+
+### L27-M4
+
+- Claim: Gibbs gives a particle-count formula and characterizes an uncompensated entropy decrease as improbable in this setting.
+- Type/class: D, printed arithmetic and historical interpretation.
+- Source: ibid. p. 229, leaf 249, IMG, eq. (298) and the prose above it.
+- Quote: “the impossibility of an uncompensated decrease of entropy seems to be reduced to improbability.”
+- Reading: This is a statement in the argument about mixtures, with no full dynamical measure of the actual reversal probability given on the page.
+
+## Episode and limits
+
+Link Gibbs's common-potential criterion with the controlled two-gas comparison. First compute the change from the printed model and then read his contrast between distinct and identical gases. The distinction hands a statistical question to later chapters. The 1878 *American Journal of Science* abstract was not opened for this result. Planck's later expression and Gibbs's 1902 generic/specific phases belong to subsequent chapters. The chapter may cite the first printing directly for all four rows above. No archived viewer index was checked against the direct leaf for this task.
+
+## REPORT 31.4 Lives, casts, letters, publication and documentary images (file `ch27-lives.md`)
+
+STATUS: COMPLETE
+
+# Chapter 27 lives, from New Haven to Cambridge
+
+## V1. Gibbs's appointments, papers and reception
+
+H. A. Bumstead, “Josiah Willard Gibbs,” in *The Scientific Papers of J. Willard Gibbs*, vol. I, Longmans, Green and Co., 1906, an expanded reprint of a biographical sketch. IA item `bub_gb_-neYVEbAm4oC`, Google scan, PDM. [P. xiv](https://archive.org/download/bub_gb_-neYVEbAm4oC/bub_gb_-neYVEbAm4oC.pdf#page=16), [p. xvi](https://archive.org/download/bub_gb_-neYVEbAm4oC/bub_gb_-neYVEbAm4oC.pdf#page=18), [bibliography p. xxvii](https://archive.org/download/bub_gb_-neYVEbAm4oC/bub_gb_-neYVEbAm4oC.pdf#page=29), all IMG. Treat Bumstead as later close-colleague testimony (R/H), especially on temperament and events before his time at Yale. It is independent of the 1873 publications for the life narrative.
+
+| Date | Event and evidence |
+|---|---|
+| 11 February 1839 and Yale education | Born in New Haven, son of Josiah Willard Gibbs, Yale's professor of sacred literature, and Mary Anna Van Cleve. Yale entrance 1854, degree 1858. Source for birth/parents and roles [Yale finding aid, p. 4](https://ead-pdfs.library.yale.edu/584.pdf#page=4), SEC/REC. Bumstead p. xiv IMG confirms the undergraduate years and Latin and mathematics prizes. |
+| 1863–1866 | Yale PhD in 1863 and three years as tutor. He taught Latin for the first two and natural philosophy in the third (Bumstead p. xiv IMG). Distinguish academic title of the degree from the engineering subject of the dissertation. |
+| 1866–1869 | Travelled with his sisters. Winter 1866–67 in Paris, following year Berlin, then Heidelberg in 1868. Bumstead places Kirchhoff and Helmholtz at Heidelberg. He expressly names Magnus as a lecturer heard in Berlin and says less about Gibbs's individual relationship with Helmholtz. |
+| June 1869–1871 | Returned to New Haven in June 1869 and became Professor of Mathematical Physics at Yale in 1871. Appointment title through his death supported by Bumstead p. xiv and Yale's finding aid. Exact appointment day and original appointment letter not established here. |
+| 1873–1878 | Gibbs's own 1891 letter places private distribution of *Graphical Methods* about six months before December 1873, when Part 2 of the Academy volume with both 1873 papers was issued. He gives June 1876 and July 1878 for the publication of the Academy parts containing “Equilibrium.” See V4. Bumstead p. xiv says 1876 and 1878 in his narrative, while p. xxvii prints 1875–1878 across the equilibrium work. The comparison requires printer's folio dates, bounds for individual circulation, and collected part dates. |
+| June 1874 | A June Connecticut Academy talk on applying thermodynamics to equilibrium is reported by Martin J. Klein, “The Physics of J. Willard Gibbs in His Time,” citing R. G. Osterweis (*Transactions* 38, 103, 1949), [Klein, PDF pages 6, 8](https://terpconnect.umd.edu/~cjarzyns/CHEM-CHPH-PHYS_703_Spr_20/resources/Physics-of-Gibbs-in-his-time.pdf#page=6). Type H, not a reading-date entry in Academy minutes. Do not date this by the later 1874 vol. III part-title claim. |
+
+## V2. What the witnesses prove about the model and delivery
+
+| Evidence by stage | Source and words | Limit |
+|---|---|---|
+| Clay model known by November 1874 | Tait and Crum Brown (eds.), *Scientific Papers of the Late Thomas Andrews* (1889), Memoir [p. liv](https://archive.org/details/cu31924012212019/page/n63/mode/1up) dates an extract from Maxwell to Andrews to November 1874. [P. lv](https://archive.org/details/cu31924012212019/page/n64/mode/1up): “I have just finished a clay model of a fancy surface”. The following lines specify solid, liquid and gas, continuity, and absent heat data for CO₂. Both pages IMG. | Type D letter excerpt transmitted by H period editors. The excerpt supplies no exact day, no plaster material, no Gibbs name in the model paragraph, and no mailing. Do not label it an exact CO₂ model. |
+| Public use of Gibbs, February–March 1875 | Maxwell's Chemical Society lecture, 18 February, printed in *Nature* 11 (1875), p. 359, [first installment](https://archive.org/details/paper-doi-10_1038_011357a0). Credited Gibbs of Yale and said the surface aided problems that had long resisted him and others. The title, dated footnote and printed credit were read in Chapter 26 and are reused as technical crossover. | Type D published use of work. No shipping event. |
+| Sketch to James Thomson, 8 July 1875 | [Harman vol. 3 front matter, plate list, letter no. 564](https://assets.cambridge.org/97805212/56278/frontmatter/9780521256278_frontmatter.pdf#page=22) identifies the dated manuscript sketch and diagram in QUB [Thomson papers](https://www.qub.ac.uk/directorates/InformationServices/TheLibrary/SpecialCollections/FileStore/Filetoupload%2C786085%2Cen.pdf#page=24), MS 13/22h and 22i. [Commons plate IV](https://commons.wikimedia.org/wiki/File:Maxwell%27s_letters_plate_IV.jpg) supplies a surrogate of the drawing. | REC for scholarly editor and catalogue. A secondary transcription says imaginary substance and an enclosed sketch, pp. 230–231. Full manuscript letter was not read. Hold the quotation out of reader text unless source is read. |
+| Plaster exists by 15 July 1875, sketch to Andrews | 15 July 1875 letter to Andrews, Harman no. 567. [Harman plate V](https://assets.cambridge.org/97805212/56278/frontmatter/9780521256278_frontmatter.pdf#page=22) identifies the dated drawing in QUB Physics. Garber, Brush and Everitt, *Maxwell on Heat and Statistical Mechanics*, p. 248, quoted in open secondary references, reports that after obtaining a plaster cast he used grazing sunlight and sent a sketch. Maxwell's independent printed description of sunshine is on 1875 fourth ed. pp. 197–198, IMG. | Evidence for a plaster cast by July via later transcription/quotation. No proof from this letter of the first casting day or whether one specific cast already went to Gibbs. Plate/copyright distinction: the 1875 drawing is an old work, but Harman's photography/editorial presentation is modern. |
+| Actual casting and location | Campbell and Garnett, *Life of James Clerk Maxwell* (1882), [p. 575](https://archive.org/download/lifeofjamesclerk00camprich/lifeofjamesclerk00camprich.pdf#page=617), IMG. The account says Maxwell modeled Gibbs's surface in clay at the Cavendish, that several plaster casts were made, and that he used grazing sunlight to mark the outlines in watercolours. | R/H. The later technical account is distinct from the November 1874 letter. Yale and NMS records independently establish later object custody; see V3. |
+| Clay work explicitly named for Gibbs, Christmas 1876 | Maxwell to Lewis Campbell, Glenlair, [Campbell and Garnett, *Life*, 1882, pp. 396–397](https://archive.org/download/lifeofjamesclerk00camprich/lifeofjamesclerk00camprich.pdf#page=430), IMG. The letter says “I have also been making a clay model of Prof. W. Gibb’s thermodynamic surface”, followed by a description of the solid, liquid and gaseous states and paths between them. | Type D through a period edition. “Christmas 1876” is the printed date. The passage does not identify this with the 1874 clay object, say how many versions there were, or date a dispatch. |
+| Sending to Gibbs and its date | Bumstead p. xvi IMG: “a cast of which, very shortly before his death, he sent to Professor Gibbs”. W. B. Boynton, [*Nature* 61 (1 March 1900), 414–415](https://archive.org/details/paper-doi-10_1038_061414a0/page/n0/mode/1up), p. 414 IMG. Boynton says “I have been told” of a Cambridge and a Yale cast, and reports seeing only the Clark copy. | Bumstead R/H supports the act and his approximate impression, not an exact date. Boynton gives hearsay for Yale and personal observation for Clark. Maxwell died 5 November 1879 (see chapter 24). A cast made by 1875 could have been shipped later. Production dates do not prove an earlier shipment; keep Bumstead’s late association and the common 1874/75 object chronology separate. Neither an exact contradiction in documents about shipment nor a direct corroboration of his ‘very shortly’ was established. No bill of shipment or receipt found. |
+
+Reader-safe visitor passage: Maxwell reported the finished clay model in the 1874 Andrews letter and in 1875 published the diagram and instructions for the light and shadow. Bumstead later recorded that he sent a cast to Gibbs. The edition and letters do not date the gift. Yale Physics's object is counted as corroborating later custody rather than shipping evidence. The 1875 fourth edition describes the model with a downward energy axis, a figure rather than an image of the original plaster cast.
+
+## V3. Objects, holders and image permission
+
+- [Yale Peabody Museum curator report](https://peabodyhsi.wordpress.com/2020/07/15/3d-scanning-the-famous-maxwell-gibbs-thermodynamic-model/) (H, 2020, updated 2024) says the cast Maxwell sent is with Yale Physics. HST.290012 is a **1909 copy by Frederick E. Beach**. The Peabody [digital model](https://sketchfab.com/3d-models/ypm-hst290012-9c6392fede6a416ab0f15e3b34be94a4) is of that copy, not of the gift cast; no assumption of a W1b-eligible licence for the modern 3D file or photograph.
+- [National Museums Scotland catalogue article](https://www.nms.ac.uk/discover-catalogue/uncovering-the-history-of-a-thermodynamic-model-by-james-clerk-maxwell) (H/REC) locates another at Cavendish, another said to have been sent to Andrews in Belfast, and two at NMS. One belonged to Tait (the museum reports sent in 1878) and another to George Chrystal, later Alexander Crum Brown (T.1999.301). The catalogue photos are modern. Do not substitute photographs of Tait’s or Chrystal’s cast for a view of the gift to Gibbs or infer reproduction permission from the historical dates. [Cambridge CUDL lead PH-CAVENDISH-P-00094](https://cudl.lib.cam.ac.uk/view/PH-CAVENDISH-P-00094/1) blocked direct retrieval at read time; Cambridge's artefact is also listed in the Harman plate register, plate III. The privately printed/sculpted original and scans of it are different objects for reuse.
+
+## V4. Ostwald and Gibbs use the post and the proofs
+
+Carl E. Moore, Alfred von Smolinski, and Bruno Jaselskis, “The Ostwald–Gibbs Correspondence,” *Bulletin for History of Chemistry* 27, no. 2 (2002), p. 114 onwards. The PDF pages below were checked visually. They show modern transcriptions of Gibbs’s originals and English translations of Ostwald’s German. The letters are primary evidence by content. Access was through the edition; no autograph images were inspected. The [Yale papers finding aid](https://ead-pdfs.library.yale.edu/584.pdf#page=7), GEN MSS 1175, lists Gibbs drafts and photostats in b.1 f.20 and f.21; the edition’s [archival references](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/Vol27-2.pdf#page=49) additionally identify the Ostwald archive and particular manuscripts.
+
+| Letter | Evidence by recipient and act |
+|---|---|
+| 88, Ostwald to Gibbs, Riga, 26 April 1887 | Invited Gibbs to write in the journal he was publishing with J. H. van ’t Hoff, urged a revised and more accessible reprint, and offered to handle a publisher and translation if Gibbs chose a German edition. Explicit proposal of German publication is already here. [P. 115](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/Vol27-2.pdf#page=37). |
+| 89, Gibbs to Ostwald, New Haven, 3 August 1887 | Expressed interest in the journal and said he could make no commitments. [P. 116](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/Vol27-2.pdf#page=38). |
+| 90–91, Gibbs to Ostwald, 26 October 1888; Ostwald to Gibbs, 14 November 1888 | Gibbs explained that his separate copies of the equilibrium treatise were exhausted and advised ordering Academy vol. III from the secretary. Ostwald reported that he had sent the specified $6 and explicitly sought Gibbs’s permission to publish his translation. These are dated efforts by two men to obtain and translate the work, independent of later fame. [P. 117](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/Vol27-2.pdf#page=39). |
+| 101–102, Ostwald to Gibbs, 9 August 1891; Gibbs to Ostwald, Goshen, Massachusetts, 16 August 1891 | Requested review of the first galley and reported the bulk of the translation near completion. Gibbs replied that he had corrected typographical errors, requested italic variable symbols for legibility, and noted an omitted verb. This is evidence of active author participation in the printed edition. [P. 122](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/Vol27-2.pdf#page=44). |
+| 103–104, Ostwald to Gibbs, after 16 August and 23 November 1891 | Acknowledged the corrections to sheets 2–4, described the planned typesetting change, requested the publication dates and a portrait. In November he repeated his request for the portrait and asked for dates in lieu of a foreword. [P. 123](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/Vol27-2.pdf#page=45). |
+| 105, Gibbs to Ostwald, New Haven, 11 December 1891 | Declined the portrait, said Ostwald’s foreword would suffice, and supplied separate publication dates for the bound parts, the privately circulated Graphical Methods and the sheets. Gibbs remembered providing advance sheets of Equilibrium to several people and noted that Maxwell had referred to it in May 1876, before the June issue. This is retrospective first-person evidence of publication practice. [P. 124](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/Vol27-2.pdf#page=46). |
+
+The [1892 edition catalogue](https://ci.nii.ac.jp/ncid/BA29129975) records *Thermodynamische Studien*, translated by W. Ostwald with the author's participation (“unter Mitwirkung des Verfassers”), Leipzig, Wilhelm Engelmann, 1892. The [*Nature* review, 46, 245, 14 July 1892](https://archive.org/download/sim_nature-uk_1892-07-14_46_1185/sim_nature-uk_1892-07-14_46_1185.pdf#page=5), IMG, acknowledges all three papers and cites the comparatively difficult access to the original printing as a reason for translation. The reviewer would have preferred an English edition but expects the German one to help many who knew the work indirectly. The author’s correspondence, the imprint and the contemporary notice establish these distinct acts. The correspondence shows that Gibbs's separate copies of *Equilibrium* had run out by October 1888; the author's own reference to early circulation and the dated Maxwell acknowledgment establish contemporary readers. The 1892 title-leaf scan itself has not been established. The modern catalogue entries at [CiNii](https://ci.nii.ac.jp/ncid/BA29129975) and [Huntington](https://www.huntington.org/collections/lib-709910) establish bibliographic details, not appearance or reuse rights.
+
+## V5. Evidentiary classification of the ties
+
+| People | Evidence and class | Boundary |
+|---|---|---|
+| Gibbs and Clausius | D, citation, terminology and technical use. Gibbs states the first/second-law combination and acknowledges Clausius’s terminology in [1873 p. 310](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=336), and returns to the meaning of entropy [pp. 402–403](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=428). The *Equilibrium* opening quotes Clausius in German, including the phrase “Die Entropie der Welt strebt einem Maximum zu” (the entropy of the world tends to a maximum). [Original vol. III, p. 108](https://upload.wikimedia.org/wikipedia/commons/b/b0/Transactions_%28IA_transactions03conn%29.pdf#page=128). | Use and quotation are attested. No meeting or private exchange is inferred from the printed citations. |
+| Gibbs and Massieu | D, citation and technical comparison. Gibbs [p. 142 fn.](https://upload.wikimedia.org/wikipedia/commons/b/b0/Transactions_%28IA_transactions03conn%29.pdf#page=162) relates the mass-normalized quantities `−ψ/t` and `−ζ/t` to Massieu’s characteristic functions. He cites *Comptes rendus* 69 (1869), pp. 858 and 1057. This is an explicit connection with earlier work under a fixed-composition comparison. | No evidence here of personal contact. Original Massieu page images were outside this comparison. |
+| Gibbs and Helmholtz | R/H, overlap of place; H, later scientific comparison. Bumstead places Gibbs in Heidelberg where Helmholtz was then working. Helmholtz's 1882 “Die Thermodynamik chemischer Vorgänge” supplies a separate technical comparison of reversible work/free energy. [English edition extract to locate the paper](https://www.informationphilosopher.com/solutions/scientists/helmholtz/Helmholtz_Free_Energy.pdf). | Shared location and comparable ideas are the supported claims. A specific lecture Gibbs attended, mentorship, or transmission cannot be inferred from them. |
+| Maxwell and Gibbs | D, credited use in the February 1875 lecture and fourth-edition book; R/H, sending attested by Bumstead and subsequent Yale object history. Gibbs’s 1873 printed distinction of entropy from availability is also D use of Maxwell’s 1871 book. | Separate a published use, a related clay or plaster object, and an eventual gift. No direct Maxwell–Gibbs letter or dispatch record was opened. |
+| Ostwald and Gibbs | D, reciprocal correspondence, translation proposal and proof correction, including receipt of corrections. D, publication and its contemporary notice. | Two-way involvement is supported by named, dated letters; the portrait correspondence does not establish that the eventual book carried a portrait. |
+
+## V6. Timeline and possible plates
+
+| Date | Verifiable act |
+|---|---|
+| 1869 | Gibbs returns to New Haven in June (Bumstead p. xiv IMG). Massieu’s two notices appear in *Comptes rendus* vol. 69, as Gibbs later cites. |
+| 1871 | Gibbs becomes Professor of Mathematical Physics at Yale (Bumstead p. xiv). Maxwell's *Theory of Heat* supplies a distinct published treatment, including the four reciprocal equations, first-edition pp. 163–167. |
+| 1873 | *Graphical Methods* has April and May folio dates. Gibbs retrospectively says his private edition of that paper was distributed some six months before the December issued part. The second 1873 paper is also in that bound part, with its December folio. For exact pages, see the surfaces report. |
+| 1874 | Klein reports the June Connecticut Academy talk, with a later Academy history as witness. Maxwell reports a completed clay model to Andrews in November. |
+| 1875 | Maxwell's lecture of 18 February names Gibbs and appears in *Nature* in two March installments. He writes to James Thomson on 8 July and to Andrews on 15 July. Fourth-edition *Theory of Heat* includes Gibbs's surface as Fig. 26d. A plaster cast is known by July through the later transmission of the Andrews letter. |
+| 1876 | In his December 1891 letter Gibbs recalls Maxwell’s use of an advance equilibrium sheet at South Kensington in May, before the Academy part was issued that June. The [Maxwell Foundation bibliography, printed p. 18](https://clerkmaxwellfoundation.org/Bibliography.pdf#page=18) dates the South Kensington item to 24 May; exact day REC. Maxwell’s Christmas 1876 letter to Campbell again describes clay work and names Gibbs. |
+| 1878 | Gibbs dates issue of the second equilibrium part to July (letter 105). NMS dates the Tait cast gift to 1878 (institutional catalogue narrative). |
+| 1879 | Maxwell dies 5 November. Bumstead's later “very shortly before” describes dispatch in relation to the death and does not fix a year or day. |
+| 1882 | Campbell and Garnett publish the Christmas letter and a technical description of making the model at the Cavendish. Helmholtz publishes the later free-energy comparison. |
+| 1887–1892 | Ostwald invites Gibbs in 1887, follows up in 1888, and accepts Gibbs’s proof corrections and dates in 1891. The Leipzig edition is noticed in *Nature* on 14 July 1892. The book’s issue day remains unresolved. |
+
+| Candidate | Locator and image identity | W1b intake |
+|---|---|---|
+| Josiah Willard Gibbs, photographic portrait | [Science History Institute item](https://digital.sciencehistory.org/works/ywkj3wc), Meisenbach Riffarth & Co. and Wilhelm Engelmann, Leipzig, date not identified in record. A matching maker/publisher credit appears on the [1906 frontispiece](https://archive.org/download/bub_gb_-neYVEbAm4oC/bub_gb_-neYVEbAm4oC.pdf#page=6), IMG. | SHI marks public domain. Caption as undated from SHI or cite the image as reproduced in 1906. Neither a publisher credit nor the 1891–1895 letters establishes printing in the 1892 volume. |
+| *Graphical Methods* diagrams | Gibbs, Academy II, 1873. [P. 319, Figs. 3 and 4](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=345), IMG. Temperature–entropy cycle plots. [P. 341, Fig. 14](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=367), IMG, local relative slopes in a stability argument. | Harvard/Ernst Mayr historical book scan via IA. Item has no licence field; PD basis of historical print, author died 1903. Record that basis if selected and credit Gibbs and scan holder. |
+| *Method* surface diagrams | Gibbs, Academy II, 1873. [P. 394, Fig. 2](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=420), IMG. Horizontal projection of surface with (S,L,V) triple plane. [P. 402, Fig. 3](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=428), IMG. | Same copy and PD basis. Fig. 2 is a projection, so a caption should not call this a perspective view of Maxwell’s cast. |
+| *Equilibrium* leaves | Gibbs, Academy III, 1876–1878. [Opening p. 108](https://upload.wikimedia.org/wikipedia/commons/b/b0/Transactions_%28IA_transactions03conn%29.pdf#page=128) names the treatise, gives both Clausius sentences and introduces its graphical predecessors. [P. 142](https://upload.wikimedia.org/wikipedia/commons/b/b0/Transactions_%28IA_transactions03conn%29.pdf#page=162) includes the Massieu footnote; coordinate additional leaves with the equilibrium specialist’s first-print register. | PD basis of historical print and author death. Use verified figure/page links from the original volume, apart from where a collected edition is the chosen subject. |
+| Maxwell’s printed Fig. 26d | Maxwell, *Theory of Heat*, fourth edition, Longmans, 1875. [P. 207 and Fig. 26d](https://archive.org/download/theory-of-heat/Theory_of_Heat.pdf#page=224), IMG. Diagram, with energy measured downward. | IA Google scan label PDM 1.0. Credit the author, edition and printed page. |
+| Ostwald title and object photographs | 1892 first-edition title known by catalogue, original title image unresolved. Yale, NMS, and Cambridge object records distinguish copies, casts and modern media. | No eligible museum image of the Gibbs gift or title-leaf scan established. The earliest verified print figure and the SHI portrait support the scene and the biographical inset. |
+
+## V7. Compact evidence ledger
+
+| ID | Type and act or content | Locator and evidence feature | Access |
+|---|---|---|---|
+| L27-V01 | R/H life. Yale teaching and study years through mathematical physics appointment. | Bumstead xiv; Yale GEN MSS 1175 biographical note. Latin and natural philosophy precede the Europe years. | IMG/R and REC. |
+| L27-V02 | D plus R recollection of 1873 and 1876–1878 publication. | Gibbs to Ostwald, 11 Dec. 1891, no. 105, p. 124. Author distinguishes print completion dates, private copies, advance sheets, and collected parts. | Edition transcription; original identified. |
+| L27-V03 | H report of June 1874 Academy presentation. | Klein cites Osterweis. | SEC, contemporary minutes unresolved. |
+| L27-V04 | D clay model reported to Andrews, November 1874. | 1889 Andrews memoir pp. liv–lv. “a clay model of a fancy surface”. | IMG of edited letter, no autograph or day. |
+| L27-V05 | D public use of Gibbs. | 18 Feb. 1875 Chemical Society lecture, *Nature* p. 359; fourth edition pp. 195, 197–198, 206–208. | IMG first publishings. |
+| L27-V06 | D correspondence and diagrams. | 8 July 1875 Maxwell to James Thomson, MS 13/22h and 22i; 15 July to Andrews, Harman no. 567 and plate V. | REC diagrams, later quoted editions, no full autograph text read. |
+| L27-V07 | D letter about clay at Christmas 1876; R/H casts at Cavendish. | Campbell and Garnett, pp. 396–397, 575. Clay credited to Gibbs in letter; multiple casts described in memoir. | Period edition. Treat the two genres separately. |
+| L27-V08 | R/H sending, custody and cast identity. | Bumstead xvi; Boynton p. 414; Yale Peabody account. Gibbs gift belongs to Yale Physics; curator’s digital scan depicts Beach's copy. | Two earlier printed IMG; modern SEC/REC for custody. No date of dispatch or receipt established. |
+| L27-V09 | D use of Clausius, comparison with Massieu. H later comparison with Helmholtz. | Gibbs II pp. 310, 402–403, III pp. 108, 142; for Helmholtz Heidelberg overlap Bumstead xiv and later free-energy paper. | First-print and Bumstead IMG. Published technical parallels alone cannot establish personal ties. |
+| L27-V10 | D proposals, order and proof corrections. | Ostwald–Gibbs letters 88–91 and 101–105, 1887–1891. Ostwald acknowledges corrections to proofs. | Modern transcription/translation, pp. 115–117, 122–124 IMG of edition. |
+| L27-V11 | D 1892 publication and reception. | *Thermodynamische Studien*, 1892 catalogue; *Nature* notice p. 245, 14 July 1892. | REC of book and IMG contemporary notice. |
+| L27-V12 | REC image identity and rights. | SHI photographic portrait, matching 1906 frontispiece imprint; Academy II original diagrams; Maxwell Fig. 26d. | See V6. Do not date the portrait by Ostwald's 1892 publication. |
+
+Run `python code/ch27/step6-checks/lives/timeline.py` for dates, intervals and edition sequence. That calculation does not independently verify the existence of an event. Date claims in this report retain the access tier of the named source. Quotation checks target the named pages. Retain the gap between production and dispatch and the difference between individual sheets and collected publication.
+
+## BRIEFS of the Chapter 27 step 6 agents
+
+### BRIEF-common.md
+
+# Chapter 27. The equilibrium of heterogeneous substances
+
+Read the Chapter 27 entry in CHAPTER-LIST.md, PIPELINE S6a and S6b, and BOOK-SPEC §§6–7. EVIDENCE.md lines 4171–4193 hold Gibbs's inventory, and line 2563 begins the Maxwell–Gibbs visitor tie. Chapter 18 supplies the Clausius entropy criterion, thermodynamic potentials and the distinction between reversible variations and real processes. Chapter 26 supplies the coexistence and equal-area case. Use it when its chapter has passed assembly.
+
+| Task | Result identifiers |
+|---|---|
+| surfaces | D:Gibbs:R1–R2, D:Maxwell:R12 |
+| equilibrium | D:Gibbs:R3–R7 |
+| mixing | D:Gibbs:R8 |
+| lives | Live records, publication and translation, letters and plates |
+
+Use source labels IMG for page image compared, OCR for machine text, REC for catalogue or reprint when specified, SEC for secondary, NO for unresolved. Dates of receipts, issues and whole volumes may differ. Mark calendar conversions where needed. Classify each tie with named source, exact short quote, translation and Type D/R/H, with the content and act separated. A reference in a paper is evidence of citation. A named recipient, a delivery, and a date each require appropriate evidence. Images must meet PIPELINE W1b.
+
+The three major traps are confusing the convex energy surface with a plotting convention, counting degrees of freedom without an independence assumption, and treating the entropy of mixing as a continuous function of an unspecified parameter of similarity. Check the exact types of variation available to Gibbs, his composition variables by mass, and his historical distinction between identical and different gases.
+
+Working files go in `.ignore/step6/ch27/parts-<task>/`, with combined `ch27-<task>.md`. Put source downloads in `~/AppData/Local/Temp/claude/s/ch27/<task>/`, and runnable checks in `code/ch27/step6-checks/<task>/`. Save source parts incrementally. `STATUS: COMPLETE` applies when the assigned questions have evidence or specifically recorded gaps.
+
+### BRIEF-paper.md
+
+# Paper report form
+
+Use EVIDENCE.md REPORT 8.1 for form. Give source headers, edition/year and exact page and image index pairs, symbols as printed, equation and page map, all relevant tables and figures, the chain of each assigned result, compact ledger rows, episode proposal, and source-access limits. Quote briefly from the specified primary page image. Text-only sources remain usable with their label and without direct quotation in reader prose. Preserve historical typography in observations and use a separate modern-symbol column. Numerically reproduce the smallest informative cases with a saved script, including dates and day differences. End each successful checker with PASS.
+
+First scan routes: Connecticut Academy vol. II `transactionsconn02conn`; vol. III `transactionsconn03conn` and `11368713bsb`; the Smithsonian offprint in IA `Onequilibriumhe00GibbA`. The Smithsonian and Open Library catalogue year 1874 is insufficient to date the parts. Read sheet lines and bound title separately. The 1906 Scientific Papers reprint, vol. I, `bub_gb_-neYVEbAm4oC`, preserves earlier publications with new pagination and editor's date notes. Label that witness correctly.
+
+### TASK-surfaces.md
+
+# Surfaces: 1871–75
+
+Assigned results: D:Gibbs:R1–R2, D:Maxwell:R12. Read both 1873 Gibbs papers in Transactions of the Connecticut Academy 2, pp. 309–342 and 382–404. Record original variables, choice of axes, tie-line and tangent-plane constructions, critical condition, stable/metastable/unstable distinctions, reference to James Thomson, and the wording of the Maxwell entropy footnote. Check which sign of `p` belongs to the tangent slope with Gibbs's choice of variables. Maxwell's *Theory of Heat* 1871 for reciprocal relations, then 1875 fourth edition for Gibbs's surface and the printed figure. Search first editions before relying on later editions. Keep relations and surface distinct.
+
+For the modern comparison derive equivalence of a common tangent in an extensive thermodynamic description and the coexistence conditions for a pair of simple compressible phases. Derive the area identity used to compare two points on an isotherm in its natural thermodynamic potential. Use one reproducible pair of example states. Explicitly track fixed $T$, or fixed $S$, and the potential appropriate to each restriction. Record the local stability matrix and the relevant convex envelope as modern reconstructions. Output `ch27-surfaces.md`, `surfaces.py` and date or source checks as needed. Ledger prefix `L27-S`.
+
+### TASK-equilibrium.md
+
+# Equilibrium, Legendre transforms and phase count
+
+Assigned results: D:Gibbs:R3–R7. First printing *On the Equilibrium of Heterogeneous Substances*, with p. 108 for the isolated criterion, pp. 141–143 or actual locations for eqs. (86)–(97), and the coexistent-phases section at p. 152 and following. Transcribe the original sign and intensive/extensive conventions with small quotations. Scan the equation and the surrounding derivation, and applicable errata. Trace Maxwell/Clausius references and Massieu's two 1869 *Comptes rendus* notes, vol. 69 pp. 858 and 1057, including what variables he chose and what Gibbs says he did. Read Helmholtz, “Die Thermodynamik chemischer Vorgänge”, Berlin Sitzungsberichte 1882 pp. 22–39 (2 February), or clearly labelled contemporary reprint in Ostwald's Klassiker, for the exact overlap in free energy and its experimental use. The current potential names may follow later.
+
+Work each differential and Euler identity, specifying extensivity as an explicit hypothesis and showing whether Gibbs uses mass rather than mole numbers. Derive the phase count with both direct dimension counting and the rank of equilibrium constraints. Include a one-component one-phase, two-phase and triple-point test and a binary two-phase test, with boundary and degeneracy caveats. Attach dates and image indexes. Report `ch27-equilibrium.md`, code `equilibrium.py`, ledger prefix `L27-E`.
+
+### TASK-mixing.md
+
+# Ideal-gas mixing and the discontinuity
+
+Assigned result: D:Gibbs:R8. Read Gibbs's first printing of *On the Equilibrium of Heterogeneous Substances* pp. 228–229 and enough prior pages to establish the entropy form and assumptions. Locate the language about separation, what makes a difference observable, and the statement on improbability. Compare the 1878 *American Journal of Science* abstract if it states the result. Later treatments in Gibbs 1902, Chapter XV, and Boltzmann's *Gastheorie* preface may be used to verify the handoff to Chapter 35, without replacing the historical argument or supplying a later resolution to the earlier print.
+
+Reconstruct reversible isothermal mixing using selectivity or semipermeable partitions if that is the argument actually used. Account for final partial pressures, volumes, and total constraints with several steps of algebra. Derive the equal-$T,p$ value in mole fractions, the zero result for identical gas under the same initial conditions, and a compact unequal-amount worked example. State when the stated formula ceases to apply. Print both sides of the comparison for the same initial macroscopic volumes. Report `ch27-mixing.md`, `mixing.py`, rows with prefix `L27-M`.
+
+### TASK-lives.md
+
+# Lives, cast, reception and image register
+
+Establish Gibbs's locations, teaching appointments, presentation and publication acts through 1878, with a short extension for Ostwald's 1892 translation. Open Bumstead's 1906 biographical sketch p. xvi and his list. Compare with Maxwell to Andrews in the Andrews memoir 1889 pp. liv–lv, the July 1875 letters to Andrews and James Thomson as available, and the catalogue/physical artifacts in Yale, Cambridge and National Museums Scotland. The 1900 Nature letter “Gibbs's Thermodynamical Model”, DOI 10.1038/061414a0, may establish provenance or custody. Distinguish earliest clay model, first casting, recipient's receipt and later recollection of sending. Resolve what can be resolved, retain the reported conflict about the sending date. The 1892 printed translation, correspondence and Nature's contemporary notice DOI 10.1038/046245a0 supply evidence of reception and translation.
+
+For the Clausius, Massieu, Helmholtz and Maxwell inputs give an evidence class for each relation. Record a timeline 1869 to 1892 and a separately dated life sheet. Seek an eligible Gibbs portrait, source figures from the two original academy papers, the original equilibrium leaves and the title page of Ostwald, Maxwell's published figure, and any museum image whose rights meet W1b. Provide source link, author, date, permission label, and distinction between an original cast and a later photograph.
+
+Output `ch27-lives.md` and incremental parts, date and timeline checks, and ledger rows prefixed `L27-V`.

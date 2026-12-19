@@ -431,9 +431,9 @@ This file is at chapter level. The episodes of a chapter are made in step 6, whe
 - inputs, parallels, tests: Maxwell's four relations (Theory of Heat, 1871); Massieu 1869; Helmholtz's free energy of 1882.
 - results: D:Gibbs:R1-R8, D:Maxwell:R12
 - depends on: 18, 26
-- visitor tie: Maxwell sends Gibbs a cast of the surface (type R; the date does not agree with the letters of 1874 to 1875) [quote].
+- visitor tie: Maxwell writes to Andrews about a clay model in November 1874 and to Campbell about clay work on Gibbs’s surface at Christmas 1876 (type D in edited letters); Bumstead reports the gift to Gibbs without a dispatch or receipt date (type R). Ostwald writes to Gibbs about the translation and acknowledges proof corrections (type D in a modern edition of the letters).
 - gives: the potentials, to chapters 29, 30 and 38.
-- sources: OCR (the Transactions of the Connecticut Academy). The date of the cast is open.
+- sources: IMG (Academy II and III original papers; Maxwell 1871 and 1875; Massieu 1869; Helmholtz 1882); Gibbs’s letter of 11 December 1891 distinguishes private distribution, folio dates and collected publication. The date of dispatch of the gift is open.
 
 ### Chapter 28. Reversal and probability
 - years: 1874; 1873, 1875, 1876, 1877, 1879
