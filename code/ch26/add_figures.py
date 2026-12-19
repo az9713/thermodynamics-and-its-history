@@ -44,7 +44,7 @@ PLACEMENTS = (
 CAPTIONS = {
     "andrews-portrait.jpg": "Thomas Andrews, from the frontispiece published in 1889 with a reproduction of his signature. The photographer is unlisted.",
     "andrews-apparatus.jpg": "W. H. Wesley's lithograph from the 1869 Bakerian Lecture. Fig. 6 shows the compound pressure apparatus. Andrews credited the Belfast maker J. Cumine for constructing the first apparatus and for his suggestions. The Notre Dame teaching copy reproduces the period print.",
-    "andrews-isotherms.jpg": "Andrews's original comparison, as reprinted in 1889. The pressure axis across the page uses the compressed-air comparator. The dashed curves show his perfect-gas comparison.",
+    "andrews-isotherms.jpg": "Andrews's original comparison, as reprinted in 1889. The reprint turns the diagram sideways compared with the 1869 first print, so the compressed-air comparator scale marked ATM runs up the displayed page. The dashed curves show the perfect-gas comparison.",
     "andrews-pressure-proxy.png": "The 67 readings in Andrews's six main series, plotted in order using the published pressure proxy and volume ordinate. The lines join the tabulated points. The chapter table also reproduces the 16 appendix readings, for which Andrews did not print this ordinate.",
     "mendeleev-1861-p11.jpg": "Mendeleev's 1861 definition of absolute boiling temperature and his Heidelberg dateline. He relates the limiting temperature to vanishing cohesion and latent heat. The next article begins below his signature.",
     "clausius-1870-p128.jpg": "Clausius's 1870 expression for kinetic energy as the sum of the internal virial and the wall contribution. He states the conditions for his molecular sampling argument independently of the mechanical identity.",
@@ -63,7 +63,7 @@ CAPTIONS = {
     "maxwell-1875-equal-areas.jpg": "Maxwell's lettered isotherm diagram in the first printed installment of his 1875 lecture. His equal-area prescription is printed on the next page.",
     "maxwell-coexistence.png": "Reduced van der Waals isotherm at a reduced temperature of 0.9. The coexistence pressure is 0.64699835 on the reduced scale. The signed regions above and below the line have equal magnitude, 0.06175265. The two diamonds mark the spinodals, the turning points of the homogeneous curve.",
     "onnes-1908-apparatus.jpg": "Plate I in Kamerlingh Onnes's 1908 report shows the helium apparatus at Leiden.",
-    "onnes-and-van-der-waals.jpg": "Kamerlingh Onnes, seated, and van der Waals beside the helium apparatus. Leiden Lab Archive 095 dates this photograph to 1911. The University of Amsterdam source gives 1908 and the Linda Hall Library gives 1909. The experiment's time comes from Onnes's report.",
+    "onnes-and-van-der-waals.jpg": "Kamerlingh Onnes, seated, and van der Waals beside the helium apparatus. Leiden Lab Archive 095 dates this photograph to 1911, Commons to 1908, and the Linda Hall Library to 1909. Onnes's written report dates the experiment.",
 }
 
 

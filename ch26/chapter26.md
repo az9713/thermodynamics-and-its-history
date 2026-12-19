@@ -14,6 +14,13 @@ The periodic table compared different substances. Thomas Andrews put one substan
 
 The chapter starts from those measurements and asks three questions about the curves. Clausius's virial theorem relates average kinetic energy to the forces at the vessel walls and between particles. Van der Waals gives separate terms for attraction and molecular size, and asks where a single temperature and pressure unite the roots of his equation. Maxwell determines the pressure at which the gas and liquid occupy the same vessel in equilibrium. The coexistence rule requires an equilibrium condition even when the equation of state is specified.[^260-3]
 
+### Results used from earlier chapters
+
+- §§14.2, 14.3, 14.6 and 14.7 give Regnault’s thermometry, vapour-pressure measurements and tests of Boyle–Mariotte.
+- §§18.4, 18.6, 18.7 and 18.9 give throttling measurements, the absolute temperature scale and the energy and entropy balances used here.
+- §§20.6, 20.7, 20.9, 22.1 and 22.8 give the kinetic pressure, mean free path and classical equilibrium results.
+- §25.8 passes from differences between elements to the visible boundary between two phases of one substance.
+
 ### Results
 
 | Result | Status | Episode |
@@ -99,11 +106,11 @@ The paper uses $\alpha_{\rm air}=0.00366$ and $\alpha_{\rm CO_2}=0.0037$ per Cel
 $$
  \begin{aligned}
  \frac{p_{\rm air}}{p_0}&=\frac{0.3123(1.0394)}{0.006757}
- =48.03975,\\
- \frac{p_{\rm proxy}}{p_0}&=48.03975-\frac{178}{760}
- =47.80554,\\
+ \simeq48.03975,\\
+ \frac{p_{\rm proxy}}{p_0}&=\frac{p_{\rm air}}{p_0}-\frac{178}{760}
+ \simeq47.80554,\\
  \frac{1}{\epsilon}&=\frac{0.3095(1.0489)}{0.004211}
- =77.09203,\qquad l=17000\,\frac{0.004211}{0.3095}\simeq231.3.
+ \simeq77.09203,\qquad l=17000\,\frac{0.004211}{0.3095}\simeq231.3.
  \end{aligned}
  \tag{26.4}
 $$
@@ -124,7 +131,7 @@ This is in units of $p_0$. The reciprocal sensitivity to the observed reference-
 
 <figure id="fig26-2" class="fig gallery">
 <a href="img/andrews-isotherms.jpg"><img src="img/andrews-isotherms.jpg" alt="Andrews&#x27;s CO₂ isotherms" width="1411" height="2402"></a>
-<figcaption><strong>Fig. 26.2.</strong> Andrews&#x27;s original comparison, as reprinted in 1889. The pressure axis across the page uses the compressed-air comparator. The dashed curves show his perfect-gas comparison. <a href="https://archive.org/download/cu31924012212019/page/n393/mode/1up" style="display:inline">1889 *Scientific Papers*, p. 308, direct n393</a>.</figcaption>
+<figcaption><strong>Fig. 26.2.</strong> Andrews&#x27;s original comparison, as reprinted in 1889. The reprint turns the diagram sideways compared with the 1869 first print, so the compressed-air comparator scale marked ATM runs up the displayed page. The dashed curves show the perfect-gas comparison. <a href="https://archive.org/download/cu31924012212019/page/n393/mode/1up" style="display:inline">1889 *Scientific Papers*, p. 308, direct n393</a>.</figcaption>
 </figure>
 #### What changed across the six isotherms
 
@@ -220,7 +227,7 @@ At about 13.1°C, from printed readings 48.89 to 49.15, the volume ordinate fall
 
 In Table I, (26.3) recomputes ordinates of 220.15 and 168.30 for the rows at 48.89 and 49.00, against the published 220.3 and 168.2. These are the two discrepancies larger than 0.1 when the printed temperatures and reciprocals are used. The underlying reduction sheets would be needed to decide between rounding during reduction and transcription in the original table. Their sizes do not affect identification of the substantial volume decrease.[^261-4]
 
-At about 31.1°C the volume decreases from 108.7 to 60.9 between two measurements at 73.83 and 75.40 on the same pressure scale. The temperatures in the two rows are 31.08°C and 31.06°C. The change is large, nearly 44 percent of the former volume. In the vicinity of these readings Andrews could find no surface separating gas from liquid; the steep curve was continuous to the resolution of the apparatus and the observed undulations were transient. He fixed the threshold for the visible separation in three trials at 30.92°C. That value converts to 87.656°F, which rounds to the printed 87.7°F. His one-degree scale comparison and the visible threshold are evidence for what he measured. The three individual readings and their scatter are absent, as is a comparable calibration of the critical pressure. At 32.5°C, 35.5°C and 48.1°C the change is less concentrated in a narrow pressure interval. At the highest of these temperatures a tube burst before an isotherm could be carried farther.[^261-4][^261-8]
+At about 31.1°C the volume decreases from 108.7 to 60.9 between two measurements at 73.83 and 75.40 on the same pressure scale. The temperatures in the two rows are 31.08°C and 31.06°C. The change is nearly 44 percent of the former volume. In the vicinity of these readings Andrews could find no surface separating gas from liquid. The steep curve was continuous to the resolution of the apparatus and the observed undulations were transient. He reported a threshold of 30.92°C from three optical trials. That value converts to 87.656°F, which rounds to the printed 87.7°F. He describes close agreement after converting the readings of a thermometer with an arbitrary scale to degrees for comparison with the others. If 30.92°C was rounded to the nearest hundredth, rounding contributes at most 0.005°C. The three individual readings, thermometer uncertainty and absolute calibration of the critical pressure remain unavailable. At 32.5°C, 35.5°C and 48.1°C the change is less concentrated in a narrow pressure interval. At the highest of these temperatures a tube burst before an isotherm could be carried farther.[^261-4][^261-8]
 
 The contrast prompted Andrews to sketch a path. Heat the gas to 50°C or higher, compress it to 150 practical atmospheres, then cool it under pressure to ordinary temperature. He describes bringing it to a state that shows the character of the liquid upon release of pressure, without crossing an observable gas–liquid boundary on the path used to reach it. The numbers belong to his illustrative path. The six tables supply the measured isotherms, not a table of pressure and volume along that path.[^261-5]
 
@@ -238,10 +245,10 @@ Andrews had started with gas. Dmitri Mendeleev's Heidelberg work, signed January
 $$
  \begin{aligned}
  \Delta V_{\rm m}
- &=\frac{\pi(0.1942)^2(0.143)}3=0.00565\ {\rm cm^3},\\
+ &=\frac{\pi(0.1942)^2(0.143)}3\simeq0.00564759\ {\rm cm^3},\\
  V_{\rm raw}
- &=1.8493+9.97(0.01183)+0.00565
- \simeq 1.9729\ {\rm cm^3},\\
+ &=1.8493+9.97(0.01183)+\Delta V_{\rm m}
+ \simeq 1.97289269\ {\rm cm^3},\\
  V_{\rm red}
  &=V_{\rm raw}\,[1+0.0000277(130.8-15.2)]
             [1+1.74(0.00004)]
@@ -250,16 +257,16 @@ $$
  \tag{26.6}
 $$
 
-For the density, if the total mass is $M$ and the estimated vapour mass is $M_{\rm vap}$, divide $M-M_{\rm vap}$ by the reduced liquid volume. Mendeleev took the vapour correction from its approximate gas-law density, saturation pressure and the volume above the meniscus. Two determinations for ether near 100°C, with very different proportions of liquid and vapour, yield
+In (26.6), 1.74 atm is the difference between the saturated vapour pressure of 2.74 atm and the normalization pressure of 1 atm, and 0.00004 per atmosphere is Mendeleev’s compressibility value. The calculation carries the raw volume without intermediate rounding. To obtain the density, divide the total mass $M$ less the estimated vapour mass $M_{\rm vap}$ by the reduced liquid volume. Mendeleev took the vapour correction from its approximate gas-law density, saturation pressure and the volume above the meniscus. His two ether trials at 99.3°C and 99.90°C give
 
 $$
- \rho_1=\frac{1.6364-0.0011}{2.6873}=0.60853\ {\rm g/cm^3},
+ \rho_1=\frac{1.6364-0.0011}{2.6873}\simeq0.60853\ {\rm g/cm^3},
  \qquad
- \rho_2=\frac{1.0813-0.0156}{1.7523}=0.60817\ {\rm g/cm^3}.
+ \rho_2=\frac{1.0813-0.0156}{1.7523}\simeq0.60817\ {\rm g/cm^3}.
  \tag{26.7}
 $$
 
-These round to 0.6085 and 0.6082. The approximately 0.00036 g/cm³ difference is a check from comparable trials, with each kept at its printed temperature. Mendeleev reported a maximum repeated-density difference of 0.0006 and estimated an overall volume error of up to 0.0020 in the normalized units. In addition, an unaccounted dilation of the glass by pressure would bias his reduced liquid volumes downward. These are reported checks and limitations of the apparatus and reduction.[^261-6][^261-8]
+These round to 0.6085 and 0.6082, with a calculated difference of about 0.00036 g/cm³. Separately Mendeleev reports a maximum difference of 0.0006 between repeated volume determinations and estimates an overall volume error of up to 0.0020 in the units of his comparison. Unaccounted dilation of the glass by pressure would bias the reduced volumes downward.[^261-6][^261-8]
 
 Mendeleev called the limiting temperature the *absolute Siedetemperatur* (“absolute boiling temperature”). The definition brought together vanishing cohesion, expressed by his capillary measure $a^2$, vanishing latent heat of vaporization, and loss of the liquid condition as he described it. His p. 11 gives about 190°C for ether on Wolff's work. That is distinct from the observed volumes through 157°C and from Andrews's procedure of watching an interface of carbonic acid fade under changed temperature and pressure. Mendeleev's earliest conditions and numerical estimates belong to his liquid experiment and the extrapolations he made from it.[^261-7]
 
@@ -439,7 +446,7 @@ The wall term applied on every side of Andrews's comparison apparatus. Clausius'
 
 The pressure term in Clausius’s theorem had the same definition whether the vessel held vapour or liquid. In Andrews’s tables the relation between pressure and volume still changed enormously when liquid appeared. On his diagram a portion of the low-temperature curve gave a large interval of volume at nearly one pressure. The temptation was to read that portion as the response of a homogeneous substance. The liquid seen in the tube was already evidence against that reading.
 
-James Thomson had worked on the effect of pressure on the freezing point before he became Andrews’s colleague at Queen’s College, Belfast. In August 1870 he published an account of Andrews’s results, with a drawing of the apparatus and a reproduction of the measured curves. The following August in Edinburgh he proposed what the contemporary report called “curved reflex junctions”. These were continuations of the curves into a region that Andrews had not traced with a single phase. James asked what a single phase would do if it could persist there.[^263-1]
+James Thomson had worked on the effect of pressure on the freezing point before he became Andrews’s colleague at Queen’s College, Belfast. In August 1870 he published an account of Andrews’s results, with a drawing of the apparatus and a reproduction of the measured curves. On 2 June 1871 Andrews returned to the continuity of gaseous and liquid states in a Royal Institution discourse. That August in Edinburgh Thomson proposed what the contemporary report called “curved reflex junctions”. These were continuations of the curves into a region that Andrews had not traced with a single phase. James asked what a single phase would do if it could persist there.[^263-1]
 
 Mendeleev approached the problem from the opposite end. In November 1870 he dated a reply from St Petersburg. He quoted Andrews’s temperature near 30.9 °C, discussed the pressure near 74 atmospheres, and credited the value of starting with a gas. He defended his own earlier route from a heated liquid. His objection concerned what the passage meant. He was unwilling to insert a distinct intermediate kind of matter between the gas and liquid. He also wanted to know whether strong cooling could yield liquids in cases where high pressures had failed.[^263-2]
 
@@ -453,7 +460,7 @@ Mendeleev approached the problem from the opposite end. In November 1870 he date
 </figure>
 #### Two directions to read a figure
 
-The 1912 edition of Thomson’s papers reproduces the drawing from the communication to the Royal Society. In it the horizontal coordinate is pressure and the vertical coordinate is volume. Two dotted paths extend the measured curves at 13.1 °C and 21.5 °C. The vertical segment comes from Andrews’s transition between gas and liquid. On the dotted curve the single gas or liquid can extend beyond its ordinary limit of appearance before reaching the reflex. The central part changes in the opposite direction. Thomson also explains how to cut a wooden surface with the isotherms as templates. The construction keeps the curves from different temperatures in one object.[^263-3]
+Thomson’s Royal Society paper gives a drawing with pressure horizontally and volume vertically, as did Andrews’s 1869 first print. The 1912 edition reproduces the drawing shown here. Two dotted paths extend the measured curves at 13.1 °C and 21.5 °C. The vertical segment comes from Andrews’s transition between gas and liquid. On the dotted curve the single gas or liquid can extend beyond its ordinary limit of appearance before reaching the reflex. The central part changes in the opposite direction. Thomson also explains how to cut a wooden surface with the isotherms as templates. The construction keeps the curves from different temperatures in one object.[^263-3]
 
 In the usual modern diagram with pressure plotted vertically, a homogeneous isotherm that contracts under increased pressure has negative slope. This description uses the derivative along the branch. At fixed absolute temperature $T$, the fractional volume response to applied pressure defines the isothermal compressibility $\kappa_T$. For a one-to-one differentiable part of the curve with nonzero slope,
 
@@ -469,7 +476,12 @@ The minus sign assigns positive compressibility to ordinary contraction. A dotte
 </figure>
 #### The test at a prescribed pressure
 
-**Exact local test for the model.** Let $f(v,T)$ be a smooth molar free energy for homogeneous states of a fixed pure substance. At a prescribed external pressure $p_0$ define $g(v)=f(v,T)+p_0v$. For the homogeneous state the reversible work identity of chapter 18 at fixed temperature gives $f_v=-p(v,T)$. A small change in $v$ changes the sum of the free energy and external-pressure term. Differentiating gives
+**Exact local test for the model.** Take one mole in thermal contact with a bath at $T>0$, working against a constant load $p_0$ with only pressure work. Let $u$ and $s$ be its molar energy and entropy and $f=u-Ts$. For two endpoints at the bath temperature, the first law gives heat received $\Delta u+p_0\Delta v$. The bath loses that heat and the ideal work store carries no entropy. The total entropy change is
+
+$$\Delta S_{\rm total}=\Delta s-\frac{\Delta u+p_0\Delta v}{T}
+=-\frac{\Delta(f+p_0v)}{T}.\tag{26.121a}$$
+
+Equilibrium maximizes total entropy among the admissible states of the composite system, locally for the stability test and globally for the equilibrium comparison. Thus with the specified constraints it minimizes $g(v)=f(v,T)+p_0v$. At fixed temperature $f_v=-p(v,T)$ follows from $du=T\,ds-p\,dv$, as shown in (26.362). Differentiating gives
 
 $$g'(v)=p_0-p(v,T),\qquad g''(v)=-\left(\frac{\partial p}{\partial v}\right)_T .\tag{26.122}$$
 
@@ -512,7 +524,7 @@ The drawing made the distinction precise enough to raise a sharper question. Wha
 
 ### Situation
 
-The title page of Johannes Diderik van der Waals’s thesis advertised a public defence at three in the afternoon on Saturday 14 June 1873. He had worked and qualified as a schoolteacher while studying mathematics and physics. Restrictions on university examinations had delayed his route to a doctorate. At Leiden he studied with Pieter Leonard Rijke. “RIJKE, Hooggeachte Promotor! wiens onderwijs liefde voor de Physica in mij wist te wekken”, he wrote in the preface, thanking the teacher whose instruction had awakened his love of physics. Leiden’s record gives the same day as the advertised defence for his doctorate.[^264-1]
+The title page of Johannes Diderik van der Waals’s thesis advertised a public defence at three in the afternoon on Saturday 14 June 1873. He had qualified as a schoolteacher while studying mathematics and physics and took a teaching post in Deventer in 1865. Restrictions on university examinations had delayed his route to a doctorate. At Leiden he studied with Pieter Leonard Rijke. “RIJKE, Hooggeachte Promotor! wiens onderwijs liefde voor de Physica in mij wist te wekken”, he wrote in the preface, thanking the teacher whose instruction had awakened his love of physics. Leiden’s record gives the same day as the advertised defence for his doctorate.[^264-1]
 
 He started his preface from the pressure attributed to molecular attraction in Laplace’s capillary theory. He had seen no route to measuring its size directly. A shape like Thomson’s reflex would give attraction another consequence to examine. Van der Waals opened the thesis with Clausius’s mechanical theorem, and then asked how a molecule bounded by others, and a molecule next to a surface, would enter its sum of forces.[^264-2]
 
@@ -546,9 +558,14 @@ The sign has a measurable consequence under stated conditions. At fixed $K$ and 
 
 #### The finite volume correction
 
-The thesis measures separation at contact by a diameter and the total physical volume of all molecules by $b_1$. Van der Waals reasoned from the free paths between collisions. For two central collisions he subtracted $8b_1$ from the enclosing volume. With a collision point uniform in area over the facing hemisphere, he halved the axial shortening and obtained $4b_1$. Equal area on the hemisphere and equal area in the projected disk are different sampling rules. For a uniform set of dilute straight-line encounters, the impact parameter has the disk-area measure. His historical averaging therefore does not establish the exact coefficient for pressure. He also warned that even his own argument cannot apply as the volume drops below $8b_1$, where the two central encounters used in it are no longer available in the proposed calculation.[^264-5]
+Van der Waals took the contact diameter $d$ and the total physical particle volume $b_1=N\pi d^3/6$. In his use of Clausius’s path estimate the reference path is $\ell_1=3V/(4\pi Nd^2)$ for $N$ molecules in volume $V$. The relative length lost in the two central encounters of his argument is $d/\ell_1=8b_1/V$. For a collision point sampled uniformly over the facing hemisphere, let $\theta$ be the angle between the axis of approach and the outward normal at contact. The projected distance is $d\cos\theta$, and the fractional area of the ring from $\theta$ to $\theta+d\theta$ is $\sin\theta\,d\theta$. Its integral over a hemisphere is one. The mean axial loss is therefore
 
-His equations (β) and (γ) use the corrected volume and corrected pressure together. Then equation (δ) on p. 56 takes the following form, with the printed $R$ applying to his chosen quantity of fluid and $t$ measured from the freezing point of water.
+$$d\int_0^{\pi/2}\cos\theta\sin\theta\,d\theta=\frac d2,\qquad
+\frac{\ell_3}{\ell_1}=1-\frac{4b_1}{V}.\tag{26.182a}$$
+
+Here $\ell_3$ is the adjusted path in the thesis. Equal area on the hemisphere and equal area in the projected disk are different sampling rules. Dilute straight-line collision flux has the disk-area measure. Van der Waals also warned that his construction must be abandoned below $8b_1$ because the two central encounters used to obtain the correction are no longer available in his argument.[^264-5]
+
+The thesis next assumes that the effective pressure sum varies inversely with the free path. With $b=4b_1$ this multiplies the old pressure sum by $V/(V-b)$. In his equation (13) the kinetic energy was $3/2$ times that old sum times $V$. In equation (β) the same expression is $K=3(N'+N'_1)(V-b)/2$, with $N'+N'_1$ the new pressure sum in his notation. Setting that sum to $p+a/V^2$ gives his equation (γ), $(p+a/V^2)(V-b)=2K/3$. These steps give a historical model of the wall pressure and the inward force. Equation (δ) expresses it as follows, with the author’s $R$ applying to a specified quantity and $t$ measured from the freezing point of water.
 
 $$\left(p+\frac{a}{v^2}\right)(v-b)=R(1+\alpha t).\tag{26.183}$$
 
@@ -561,11 +578,11 @@ Here the approximation from collisions is in $b$ and the mean force argument is 
 
 #### Why a dilute gas of hard spheres gives four
 
-**Modern calculation at low density.** Consider a classical equilibrium fluid of number density $\varrho=N/V$ with a short-ranged central pair potential $u(r)$. Put $\beta=1/(k_{\rm B}T)$. At leading order in density the relative probability for two specified particles at separation $r$ is multiplied by $e^{-\beta u(r)}$. This is the two-particle Boltzmann weight. The dilute approximation uses a density low enough that the probability of a third particle in the interaction region tends to zero. Write $G(r)$ for the bulk pair distribution relative to the ideal-gas pair density, so $G(r)=e^{-\beta u(r)}+o(1)$ in this dilute limit. The pressure correction will be of order $\varrho^2$, since it counts unordered pairs. This calculation assumes a thermodynamic limit with negligible boundary fraction and sufficient decay to integrate the force moment.
+**Modern calculation at low density.** Consider a classical equilibrium fluid of number density $\varrho=N/V$ with a short-ranged central pair potential $u(r)$. Put $\beta=1/(k_{\rm B}T)$. At leading order in density the relative probability for two specified particles at separation $r$ is multiplied by $e^{-\beta u(r)}$. The dilute approximation uses a density low enough that the probability of a third particle in the interaction region tends to zero. Write $G_\varrho(r)$ for the bulk pair distribution relative to the ideal-gas pair density. Assume $G_\varrho(r)\to e^{-\beta u(r)}$ as density tends to zero at fixed positive temperature. For smooth potentials also assume that $|r^3u'(r)G_\varrho(r)|$ has a density-independent integrable bound at sufficiently low densities. This permits replacing the pair distribution under the force integral by its low-density limit. The pressure correction has order $\varrho^2$ because it counts unordered pairs. The bulk description uses a thermodynamic limit with negligible boundary fraction.
 
-For a differentiable potential the inward scalar is $u'(r)$. The number of unordered pairs with separation in a shell of thickness $dr$ is $\tfrac12 N\varrho G(r)4\pi r^2dr$ in the bulk approximation. Inserting that count in (26.182), dividing by $3V/2$ and using classical translational kinetic energy $\langle K\rangle=3Nk_{\rm B}T/2$ gives
+For a differentiable potential the signed inward force is $u'(r)$. The number of unordered pairs with separation in a shell of thickness $dr$ is $\tfrac12 N\varrho G_\varrho(r)4\pi r^2dr$ in the bulk approximation. Inserting that count in (26.182), dividing by $3V/2$ and using classical translational kinetic energy $\langle K\rangle=3Nk_{\rm B}T/2$ gives
 
-$$p=\varrho k_{\rm B}T-\frac{2\pi}{3}\varrho^2\int_0^\infty r^3u'(r)G(r)\,dr .\tag{26.184}$$
+$$p=\varrho k_{\rm B}T-\frac{2\pi}{3}\varrho^2\int_0^\infty r^3u'(r)G_\varrho(r)\,dr .\tag{26.184}$$
 
 The common kinetic term enters from the three translational quadratic degrees of freedom. At low density substitute the two-particle weight in the integrand. If $F(r)=e^{-\beta u(r)}-1$, then $F'(r)=-\beta u'(r)e^{-\beta u(r)}$. With $r^3F(r)$ vanishing at zero and infinity, integration by parts gives $\int r^3F'(r)dr=-3\int r^2F(r)dr$. The leading coefficient of $\varrho^2$ in $p/(k_{\rm B}T)$ is consequently
 
@@ -679,7 +696,7 @@ Even comparing two pure gases required some care. The coefficient on the right o
 
 #### A constant for a specified number of molecules
 
-In St Petersburg Mendeleev brought the gas laws before the Russian Chemical Society on 12 September and the Physical Society on 17 September 1874, Old Style. Adding twelve days gives Thursday 24 and Tuesday 29 September in the calendar used in Belfast. The two meetings have separate entries in the journal. A later transcription of the physicists’ record preserves the equation we can reconstruct from the three laws Mendeleev invoked.[^266-4]
+Goloushkin’s history places Mendeleev’s presentation of the gas laws before the Russian Chemical Society on 12 September and the Physical Society on 17 September 1874, Old Style. Those dates convert to Thursday 24 and Tuesday 29 September in the calendar used in Belfast. Mendeleev’s own later list gives 7 September for the physical entry, which would convert to 19 September on the same reckoning. The original protocols remain unavailable for comparison. A later transcription of the physicists’ record preserves the equation we can reconstruct from the three laws Mendeleev invoked.[^266-4]
 
 **Reconstruction under the perfect-gas assumptions.** For one charge of gas, Boyle–Mariotte gives the same product $PV$ at all pressures at a given temperature. At one fixed pressure write the Gay-Lussac expansion law as $V(t)=V(0)(1+t/C)$, with a common $C$ near 273 and $t$ in Celsius degrees. Then $PV/(C+t)=PV(0)/C$ at that pressure. By Boyle–Mariotte we may change the pressure independently at each temperature. The quotient therefore depends only on the gas and how much of it we took.
 
@@ -769,7 +786,7 @@ Let the mass of carbon dioxide be $m_c$. Take a temperature where liquid and vap
 $$V\ge\frac{m_c}{\rho_*},\qquad\text{or equivalently}\qquad
 \frac{m_c}{V}\le\rho_* .\tag{26.312}$$
 
-Remove the nitrogen while keeping $m_c$, $V$ and temperature fixed. Neither side of the inequality changes. If a mixture initially all gas now gave a drop of liquid carbon dioxide, the assumed independence would fail. Maxwell asked Andrews for the numerical results when published. The letter gives us the proposed test and leaves its outcome open.
+Remove the nitrogen while keeping $m_c$, $V$ and temperature fixed. Neither side of the inequality changes. If a mixture initially all gas now gave a drop of liquid carbon dioxide, the assumed independence would fail. Maxwell asked Andrews to let him know when the experiments were published in full. He said the numbers could distinguish competing explanations. The letter gives the proposed test and leaves its outcome open.[^266-10]
 
 In the same letter he reported making “a clay model of a fancy surface” joining the solid, liquid and gaseous states. To build even a carbon dioxide surface to scale he still wanted specific heats and latent heats.[^266-10]
 
@@ -865,7 +882,7 @@ When the substance had yet to be turned into a visible liquid, even an approxima
 
 ### Situation
 
-Seven years after his Leiden dissertation, van der Waals was teaching in Amsterdam. He returned to the two volumes his model gave for a saturated liquid and its vapour. In his 1880 paper for the Royal Academy, he credited Maxwell and Clausius with the pressure construction. He also recorded why he had held back a calculation of the whole boundary. He trusted the equation at volumes greater than $2b$, so he could use it with greater confidence on the liquid side near the critical point than farther down. Could he still compare the boundaries of different substances without calculating each from scratch? He proposed an isotherm with the pressure, volume and absolute temperature all expressed in fractions of their critical values. In that equation, he wrote, “het specifieke, is weggevallen”, the features peculiar to the individual substance have dropped out.[^268-1]
+Van der Waals took his Amsterdam appointment in 1877. In 1880 he returned to the two volumes his model gave for a saturated liquid and its vapour. In his paper for the Royal Academy, he credited Maxwell and Clausius with the pressure construction. He also recorded why he had held back a calculation of the whole boundary. He trusted the equation at volumes greater than $2b$, so he could use it with greater confidence on the liquid side near the critical point than farther down. Could he still compare the boundaries of different substances without calculating each from scratch? He proposed an isotherm with the pressure, volume and absolute temperature all expressed in fractions of their critical values. In that equation, he wrote, “het specifieke, is weggevallen”, the features peculiar to the individual substance have dropped out.[^268-1]
 
 ### Work
 
@@ -906,14 +923,14 @@ The endpoint pressure equations and this integral contain only reduced quantitie
 
 Heike Kamerlingh Onnes had a hydrogen liquefier at Leiden and needed to determine whether a related process would give enough cooling to liquefy helium. His report names van der Waals’s theory as the reason to begin with “the determination of its isotherms”, especially at temperatures attainable with liquid hydrogen. He reported that the isotherms obtained in 1907 first indicated a helium critical temperature of about 5–6 K. The lowest curves, however, pointed to a lower value than the higher curves. These were extrapolations from compression data, with a possible failure of corresponding states precisely where the experiment needed it most. At the design stage he considered 5 and 7 atmospheres as estimates of helium's critical pressure. The compressor's 100 atmosphere ceiling then represented roughly 14 to 20 of those estimated critical pressures. This informed the choice of apparatus. The pressure in its coil would not itself be a measurement of the critical pressure.[^268-4]
 
-The liquid hydrogen brought the compressed helium to about 15 K. Onnes needed further cooling from the helium itself. A throttling valve does negligible shaft work. If there is negligible heat exchange at the valve and the changes in bulk kinetic and potential energy can be neglected, inlet and outlet molar enthalpies are equal. Which way the temperature moves can be read from the isotherms. For a single equilibrium phase of fixed composition, $dh=T\,ds+v\,dp$. The identity $ds=(C_p/T)dT-(\partial v/\partial T)_p\,dp$ follows from $dg=-s\,dT+v\,dp$, with $C_p=T(\partial s/\partial T)_p$ the molar heat capacity. Thus
+The liquid hydrogen brought the compressed helium to about 15 K. Onnes needed further cooling from the helium itself. Consider a steady single stream through the valve with no accumulation in it. Per mole, the inlet does work $p_1v_1$ on the stream and the stream must do work $p_2v_2$ at the outlet. If heat exchange, shaft work and changes in bulk kinetic and potential energy are negligible, the energy balance is $u_2-u_1=p_1v_1-p_2v_2$. Hence the molar enthalpy $h=u+pv$ is equal at the two ends. For a smooth single-phase equilibrium branch of fixed composition, $dh=T\,ds+v\,dp$. From $dg=-s\,dT+v\,dp$ comes $ds=(C_p/T)dT-(\partial v/\partial T)_p\,dp$, with $C_p=T(\partial s/\partial T)_p$. Thus $dh=C_p\,dT+[v-T(\partial v/\partial T)_p]dp$. Setting $dh=0$ and taking finite $C_p>0$ gives the local test.
 
 $$
 \left(\frac{\partial T}{\partial p}\right)_h
 =\frac{T(\partial v/\partial T)_p-v}{C_p} .\tag{26.424}
 $$
 
-The numerator has units of molar volume and the ratio units K/Pa. For a stable gas with a positive ratio, a pressure drop cools it. The ideal gas gives $T(\partial v/\partial T)_p=v$ and zero cooling in this limit. In the Leiden cycle the returning gas cooled the incoming compressed gas through the walls of the regenerator. This allowed the small temperature drops to build on one another. Onnes judged the measured isotherms and the available hydrogen temperature together. He credited Dewar for the hydrogen liquefaction, the silvered vacuum glasses and the cold charcoal method used to remove other gases. He credited G. J. Flim with supervising construction and helping direct the operations.[^268-5]
+The numerator has units of molar volume and the ratio units K/Pa. For a stable gas with a positive ratio, a pressure drop cools it. The ideal gas gives $T(\partial v/\partial T)_p=v$ and zero cooling in this limit. In the Leiden cycle the returning gas cooled the incoming compressed gas through the walls of the regenerator. This allowed the small temperature drops to build on one another. Onnes judged the measured isotherms and the available hydrogen temperature together. He credited Dewar for the hydrogen liquefaction, the silvered vacuum glasses and the cold charcoal method used to remove other gases. He also credited the chemists who had collaborated on preparing the helium with G. J. Flim, whom he called “chief of the technical department of the cryogenic laboratory”.[^268-5]
 
 <figure id="fig26-16" class="fig gallery">
 <a href="img/onnes-1908-apparatus.jpg"><img src="img/onnes-1908-apparatus.jpg" alt="Leiden helium apparatus, plate I in English Proceedings" width="988" height="1540"></a>
@@ -924,16 +941,16 @@ On Friday 10 July the Leiden group started preparing liquid hydrogen at 5:45 a.m
 
 <figure id="fig26-17" class="fig gallery">
 <a href="img/onnes-and-van-der-waals.jpg"><img src="img/onnes-and-van-der-waals.jpg" alt="Onnes seated left, van der Waals standing at the helium apparatus" width="691" height="980"></a>
-<figcaption><strong>Fig. 26.17.</strong> Kamerlingh Onnes, seated, and van der Waals beside the helium apparatus. Leiden Lab Archive 095 dates this photograph to 1911. The University of Amsterdam source gives 1908 and the Linda Hall Library gives 1909. The experiment&#x27;s time comes from Onnes&#x27;s report. <a href="https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_and_Johannes_Diderik_van_der_Waals.jpg" style="display:inline">Commons</a>. <a href="https://www.lorentz.leidenuniv.nl/history/KOL_archive/photographs/pages/page_98.html" style="display:inline">Leiden Lab Archive 095</a>.</figcaption>
+<figcaption><strong>Fig. 26.17.</strong> Kamerlingh Onnes, seated, and van der Waals beside the helium apparatus. Leiden Lab Archive 095 dates this photograph to 1911, Commons to 1908, and the Linda Hall Library to 1909. Onnes&#x27;s written report dates the experiment. <a href="https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_and_Johannes_Diderik_van_der_Waals.jpg" style="display:inline">Commons</a>. <a href="https://www.lorentz.leidenuniv.nl/history/KOL_archive/photographs/pages/page_98.html" style="display:inline">Leiden Lab Archive 095</a>. <a href="https://www.lindahall.org/about/news/scientist-of-the-day/heike-kamerlingh-onnes/" style="display:inline">Linda Hall Library</a>.</figcaption>
 </figure>
 
-The report distinguishes several quantities. When the level had already fallen, an observed 60 cm³ remained in the vessel, with considerably more already drawn off. Gas evaporated from that sample was separately collected; density and spectroscopy were among the checks on its identity. Onnes reported a boiling-point reading of about 4.3 on his constant-volume helium thermometer. At fixed amount and bulb volume the ideal gas relation would give $T/T_{\rm ref}=p_{\rm bulb}/p_{\rm ref}$ for a calibrated pressure reference. For a nonideal gas the right-hand side must be multiplied by $Z_{\rm ref}/Z$, where $Z=p_{\rm bulb}v/(RT)$. He allowed a correction of a few tenths in going to the absolute scale and gave roughly 4.5 K as a possibility. Neither that boiling-point estimate nor the time of recognition supplies a direct measurement of the helium critical point.[^268-7]
+The report distinguishes several quantities. When the level had already fallen, an observed 60 cm³ remained in the vessel, with considerably more already drawn off. Gas evaporated from that sample was separately collected, and density and spectroscopy were among the checks on its identity. Onnes reported a boiling-point reading of about 4.3 on his constant-volume helium thermometer. At fixed amount and bulb volume the ideal gas relation would give $T/T_{\rm ref}=p_{\rm bulb}/p_{\rm ref}$ for a calibrated pressure reference. For a nonideal gas the right-hand side must be multiplied by $Z_{\rm ref}/Z$, where $Z=p_{\rm bulb}v/(RT)$. He allowed a correction of a few tenths in going to the absolute scale and gave roughly 4.5 K as a possibility. From the liquid data he inferred a larger $b$ and conjectured a critical pressure of 2 or 3 atmospheres in place of his higher design estimates. The numbers describe different inferences from the original experiment.[^268-7]
 
 ### Consequence
 
 In his Nobel lecture of 12 December 1910, van der Waals recalled that Clausius's 1857 treatment of heat as motion had suggested to him that the same molecules should remain in motion as the gas was compressed and even when it became liquid. The lecture also returned to the quantitative reservation that mattered in 1880. Of the equation with constant $a$ and $b$, he wrote that he had “never expected this equation” to agree numerically with experiment in that form. He pointed to the changing effective $b$ in his 1873 comparison with Andrews. The helium experiment gave the method a use commensurate with that reservation. A common curve helped decide which isotherms to measure and how to cool the gas. The separate liquid surface and the analysis of the recovered gas established what the apparatus had made.[^268-8]
 
-Andrews could pass from gas to liquid continuously by going round the end of the coexistence line. Onnes crossed into coexistence and watched a boundary form. In both cases the substance stayed the same. At a fixed temperature the two volumes of a pure substance can coexist when the two phases share a pressure and the same molar $f+p_sv$. A mixture allows the amounts of its constituents to vary independently. The next chapter asks which further conditions follow from being able to move each constituent from one phase to another.
+Andrews could pass from gas to liquid continuously by going round the end of the coexistence line. Onnes entered coexistence and recognized the liquid by the boundary already present when he saw it. In both cases the substance stayed the same. At a fixed temperature the two volumes of a pure substance can coexist when the phases share a pressure and the same molar $f+p_sv$. A mixture allows the amounts of its constituents to vary independently. The next chapter asks which further conditions follow from being able to move each constituent from one phase to another.
 
 ## Symbols used in individual sections
 
@@ -941,12 +958,12 @@ Andrews could pass from gas to liquid continuously by going round the end of the
 |---|---|---|
 | 26.1 | $A,C,H,M,h,l,\alpha,\delta,\epsilon,\rho$ | Area, comparison capacity, reference pressure, specimen mass, level difference, graph ordinate, expansion coefficient, compressed-volume ratios and densities. |
 | 26.2 | $i,j,m,s,x,y,z,X,Y,Z,P,L,U,A,\omega,C,F,u,M,c$ | Particle indices, mass, time, Cartesian coordinates and force components, period, bounds on position and speed, oscillator amplitude, frequency, energy coefficient, force and pair potential, total mass and mass-weighted speed. $A$ also denotes area and $U$ external potential energy in the force derivation. |
-| 26.3 | $p_0,\kappa_T,x,A,B,a^2$ | Applied pressure, compressibility, gas mole fraction, and the intercept, slope parameter and capillary quantity in Mendeleev’s fit. |
-| 26.4 | $i,j,m,C,F,u,G,\alpha,\beta,\gamma,\delta,\rho,\varrho,k_{\rm B},N_{\rm A}$ | Pair indices, mass, historical thermal coefficient, Boltzmann-factor difference, pair energy, pair distribution, historical expansion coefficient and equation labels, historical distance, bulk number density, Boltzmann constant and Avogadro constant. |
+| 26.3 | $p_0,\kappa_T,x,A,B,a^2,S,u,s$ | Applied pressure, compressibility, gas mole fraction, intercept, slope parameter and capillary quantity in Mendeleev’s fit, total entropy, and molar energy and entropy. |
+| 26.4 | $i,j,m,C,F,u,G,\ell,\theta,\alpha,\beta,\gamma,\delta,\rho,\varrho,k_{\rm B},N_{\rm A}$ | Pair indices, mass, historical thermal coefficient, Boltzmann-factor difference, pair energy, pair distribution, free path, angle of contact, historical expansion coefficient and equation labels, historical distance, bulk number density, Boltzmann constant and Avogadro constant. |
 | 26.5 | $C,x,\alpha$ | Temperature-dependent numerator in the pressure model, repeated root and historical expansion coefficient. |
-| 26.6 | $A,B,C,M,P,u,w,i,m,x,\alpha,\eta,\rho,\sigma$ | Constants, molecular weight, mass and amounts in the historical notation, pressure and volume, index, expansion variable and coefficient, packing fraction, density and sphere diameter. |
+| 26.6 | $A,B,C,M,P,u,w,i,m,x,\alpha,\eta,\rho,\sigma$ | Constants, molecular weight, mass and amounts in the historical notation, pressure and volume, index, expansion variable and coefficient, packing fraction, gas mass density and density of the sphere material. |
 | 26.7 | $U,S,u,s,W,x,H,J,P$ | Energy and entropy, their molar forms, cycle work, gas mole fraction, primitive of the reduced pressure, signed excess area and trial reduced pressure. |
-| 26.8 | $u,s,h,C,Z,\rho$ | Molar energy, entropy, enthalpy, isobaric heat capacity, compression factor and density. |
+| 26.8 | $u,s,h,C_p,Z,\rho$ | Molar energy, entropy, enthalpy, isobaric heat capacity, compression factor and density. |
 | Solutions | $x,C,I,K,p,v,\tau$ | Mixture fraction, thermal numerator, moment of inertia, kinetic energy, pressure, volume and averaging time. |
 
 The symbols $\pi$, $\Delta$, $\partial$ and $e$ denote the circle constant, a finite difference, a partial derivative and the base of the natural logarithm. $O$ denotes a bounded-order remainder and $o$ a remainder of smaller order in the stated limit.
@@ -954,7 +971,7 @@ The symbols $\pi$, $\Delta$, $\partial$ and $e$ denote the circle constant, a fi
 ## Not found
 
 - Andrews gave a critical temperature from three trials. The original individual results and a modern absolute-pressure calibration of the entire air-comparator series were unavailable.
-- The initial journal printing of James Thomson's reflex diagram was unavailable in the copies consulted. Its 1912 reprint and the report of the Edinburgh presentation preserve different parts of the evidence. The date of the Belfast mixture conversation within the 1874 meeting and the exact day of Maxwell’s letter remain unresolved.
+- The date of the Belfast mixture conversation within the 1874 meeting and the exact day of Maxwell’s letter remain unresolved. The original print of Thomson’s dotted diagram and its 1912 reprint agree on the two labelled isotherms.
 - Van der Waals did not supply all the individual corrections used in his fitted table. A few numbers in the thesis disagree at the precision displayed. The separately printed 1874 Russian meeting records and the complete 1875 book of Mendeleev were unavailable for direct comparison.
 - The three catalogue datings of the photograph with Kamerlingh Onnes and van der Waals disagree. The identification of liquid helium is based on the printed experiment and its recorded time.
 
@@ -1016,11 +1033,11 @@ The symbols $\pi$, $\Delta$, $\partial$ and $e$ denote the circle constant, a fi
 
 [^262-6]: Type D. Clausius, [p. 128](https://archive.org/download/sim_annalen-der-physik_1870_141_9/page/leaf145_w1200.jpg) image, external term and the separate appeal to simultaneous phases under similar circumstances. The explicit wall integral is the book's derivation of Clausius's pressure term. Van der Waals later derives the same term in the thesis, pp. 9–10, with his own notation. The pressure decomposition uses the gas and wall for the boundary descriptions given in the text.
 
-[^263-1]: Type D. James Thomson, [“The Continuity of the Gaseous and Liquid States of Matter”](https://archive.org/details/paper-doi-10_1038_002278a0), *Nature* 2, 4 August 1870, pp. 278–281, first-print images. [Edinburgh proceedings report](https://dbc.wroc.pl/Content/3106/PDF/3173.pdf#page=11), *Nature* 4, 10 August 1871, p. 291, item under Thursday 3 August, image. The report gives the words quoted here and the distinction between the parts of the curve. It does not reproduce the dotted construction. For James Thomson’s earlier freezing result see chapter 16 and Andrews’s acknowledgment in the original lecture p. 589.
+[^263-1]: Type D. James Thomson, [“The Continuity of the Gaseous and Liquid States of Matter”](https://archive.org/details/paper-doi-10_1038_002278a0), *Nature* 2, 4 August 1870, pp. 278–281, first-print images. For Andrews’s 2 June 1871 discourse, see the [contemporary report](https://www.nature.com/articles/004186a0), pp. 186–188. The [Edinburgh proceedings report](https://dbc.wroc.pl/Content/3106/PDF/3173.pdf#page=11), *Nature* 4, 10 August 1871, p. 291, gives the words quoted here under Thursday 3 August. For Thomson’s earlier freezing result see chapter 16 and Andrews’s acknowledgment on p. 589 of the original Bakerian lecture.
 
 [^263-2]: Type D for the published response to Andrews, and R for the account of his earlier work. D. Mendelejeff, “Ueber die absolute Siedetemperatur der Flüssigkeiten”, *Annalen der Physik und Chemie* 141 (1870), [pp. 618–626](https://archive.org/details/sim_annalen-der-physik_1870_141_12/page/n137/mode/1up), images. The dateline is on p. 626. His pressure value summarizes Andrews’s work and supplies no independent pressure measurement. His treatment of cooling and of an intermediate condition occurs on pp. 623–626.
 
-[^263-3]: Type D in reprint. James Thomson, “Considerations on the Abrupt Change at Boiling or Condensing in Reference to the Continuity of the Fluid State of Matter”, *Proc. R. Soc.* 20 (1871–1872), pp. 1–8, reprinted in *Collected Papers in Physics and Engineering* (1912), pp. 278–286. [P. 281](https://archive.org/details/collectedpapersi00thomrich/page/n393/mode/1up) shows the curve and [p. 282](https://archive.org/details/collectedpapersi00thomrich/page/n394/mode/1up) describes the model. The editorial bracket about Maxwell is from the 1912 edition. Equations (26.121)–(26.123) are modern reconstruction.
+[^263-3]: Type D. James Thomson, “Considerations on the Abrupt Change at Boiling or Condensing in Reference to the Continuity of the Fluid State of Matter”, *Proc. R. Soc.* 20 (1871–1872), pp. 1–8, first-print images [p. 4](https://archive.org/download/proceedingso20187172roya/page/n21/mode/1up) for the figure and [p. 7](https://archive.org/download/proceedingso20187172roya/page/n24/mode/1up) for the unstable part. Reprinted in *Collected Papers in Physics and Engineering* (1912), [p. 281](https://archive.org/details/collectedpapersi00thomrich/page/n393/mode/1up) for the curve and [p. 282](https://archive.org/details/collectedpapersi00thomrich/page/n394/mode/1up) for the model. The bracket about Maxwell is editorial in the 1912 edition. Equations (26.121)–(26.123) are modern reconstruction.
 
 [^263-4]: Type D for the measurements and calculations as given on [pp. 620–622](https://archive.org/details/sim_annalen-der-physik_1870_141_12/page/n139/mode/1up) of Mendeleev (1870), also R for the earlier Russian account embedded there. The first Russian version was not compared directly. The last-digit calculation in (26.125) is this book’s.
 
@@ -1028,7 +1045,7 @@ The symbols $\pi$, $\Delta$, $\partial$ and $e$ denote the circle constant, a fi
 
 [^264-1]: Type D. Van der Waals, *Over de continuiteit van den gas- en vloeistoftoestand* (Leiden, 1873), [title page](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=7) and [preface p. VI](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=10), images. Translation by this book. Type H for the teaching route and admission history, [A. J. Kox’s biography](https://www.dbnl.org/tekst/kox_001vans01_01/kox_001vans01_01_0014.php). The date of attainment is in the [Leiden doctorate record](https://www.lorentz.leidenuniv.nl/history/explosion/HAL_tree.html).
 
-[^264-2]: Type D. Van der Waals, [preface pp. V–VI](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=9) and [p. 3](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=15). The preface gives his own account of what prompted the research. The early pages directly cite Clausius 1870. James Thomson is credited in the thesis on p. 81 when the model curve is compared with previous drawings.
+[^264-2]: Type D. Van der Waals, [preface pp. V–VI](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=9) and [p. 3](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=15). He calls his research “het gevolg van den wensch om een grootheid te kennen”, the result of the wish to know a quantity, which he then identifies as the molecular pressure in Laplace’s theory. The early pages directly cite Clausius 1870. James Thomson is credited on p. 81.
 
 [^264-3]: Type D. Thesis [pp. 9–10](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=21), image, original eqs. (9) and (10). Equations (26.181)–(26.182) use the book's sign and pair conventions.
 
@@ -1058,11 +1075,11 @@ The symbols $\pi$, $\Delta$, $\partial$ and $e$ denote the circle constant, a fi
 
 [^266-1]: Type D. Andrews to James Thomson, 5 February 1874, printed by J. Larmor and J. T. Bottomley, eds., *Collected Papers in Physics and Engineering by James Thomson* (Cambridge, 1912), biographical sketch [p. lxxi](https://upload.wikimedia.org/wikipedia/commons/f/f4/Collected_papers_in_physics_and_engineering_%28IA_collectedpapersi00thomrich%29.pdf#page=77). The letter names Bessy without stating her relationship to Andrews. Type H for the editors’ account of the Greenock lecture on the same page. 26:L-C26-51.
 
-[^266-2]: Type D. Andrews to James Thomson, 15 and 16 April 1874, same edition, [pp. lxxii–lxxiii](https://upload.wikimedia.org/wikipedia/commons/f/f4/Collected_papers_in_physics_and_engineering_%28IA_collectedpapersi00thomrich%29.pdf#page=78). Andrews gives Regnault’s results at second hand. 26:L-C26-52.
+[^266-2]: Type D. Andrews to James Thomson, 15 and 16 April 1874, same edition, [pp. lxxii–lxxiii](https://upload.wikimedia.org/wikipedia/commons/f/f4/Collected_papers_in_physics_and_engineering_%28IA_collectedpapersi00thomrich%29.pdf#page=78). “Let me have the apparatus” is from the first letter. Andrews gives Regnault’s results at second hand. 26:L-C26-52.
 
 [^266-3]: Types D and H. [*Nature* 10, p. 308, 20 August 1874](https://archive.org/details/paper-doi-10_1038_010308a0), opening, and [3 September, p. 361](https://doi.org/10.1038/010361a0), publisher’s extract on the close. Campbell and Garnett, [*The Life of James Clerk Maxwell*](https://jimonlight.com/wp-content/uploads/2010/06/maxbio.pdf#page=194), original p. 372, p. 182 of the electronic edition, on the meeting. For Maxwell’s account of Belfast see the letter cited below. 26:L-C26-50.
 
-[^266-4]: Type D through a later transcription, [editorial note 78 to Mendeleev’s list of writings](https://ru.wikisource.org/wiki/Список_моих_сочинений_%28Менделеев%29), physical communication. Type H for the chronology and locations, V. N. Goloushkin, [*Uspekhi fizicheskikh nauk* 45 (1951), pp. 617–619, 621](https://ufn.ru/ufn51/ufn51_12/Russian/r5112_c.pdf#page=2), refs. 3–4. The joint journal of the Russian Chemical and Physical Societies, vol. 6, no. 7, section I, has separate pagination for chemistry, p. 208, and physics, p. 121. The first-print minutes have not been examined. The dates are for the presentations. 26:L-C26-35.
+[^266-4]: Type D through a later transcription, [editorial note 78 to Mendeleev’s list of writings](https://ru.wikisource.org/wiki/Список_моих_сочинений_%28Менделеев%29), for the physical communication and its equation. Type R for Mendeleev’s own entry 78 in the list, which gives 7 September and a different or incomplete page number. Type H for the chronology and locators, V. N. Goloushkin, [*Uspekhi fizicheskikh nauk* 45 (1951), pp. 617–619, 621](https://ufn.ru/ufn51/ufn51_12/Russian/r5112_c.pdf#page=2), refs. 3–4. Goloushkin gives 12 and 17 September and distinguishes the separately paginated chemistry and physics sections of the joint journal, vol. 6, no. 7, section I, pp. 208 and 121 respectively. The first-print minutes have not been examined. 26:L-C26-35.
 
 [^266-5]: Type D. D. I. Mendeleev, *Объ упругости газовъ*, part I (St Petersburg, 1875), ch. II, [§20, original equation and table reproduced as figs. 14–15](https://premisrecerca.uvic.cat/sites/default/files/webform/tr_constants_uvic.pdf#page=21), p. 22 of the reproduction. Type H. [Goloushkin, pp. 618–619, 621](https://ufn.ru/ufn51/ufn51_12/Russian/r5112_c.pdf#page=3), refs. 9–10, identifies §20 with the 1875 volume. The reproduction’s caption dates it to 1874. Original folio number and full unit definitions remain unchecked. 26:L-C26-36.
 
@@ -1092,7 +1109,7 @@ The symbols $\pi$, $\Delta$, $\partial$ and $e$ denote the circle constant, a fi
 
 [^268-4]: Type D. H. Kamerlingh Onnes, “The liquefaction of helium”, Physical Laboratory at Leiden Communication No. 108, English proceedings translation in *Proceedings of the Royal Academy of Sciences at Amsterdam* 11 (1908), [p. 168, §1](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=192), [pp. 170–171](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=194) and [p. 173](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=197). The English quotation is from the contemporary translation. The 100 atmospheres relate to the compressor/coil; the two critical-pressure estimates are conditional on different values of $b$.
 
-[^268-5]: Type D. Onnes, [pp. 169–170](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=193), [pp. 175–177](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=199), [p. 182](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=206) and [Plate I](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=209). The photograph of the apparatus is the published report's plate. Equation (26.424) is a modern derivation of the gas-phase temperature derivative. A positive derivative at one point is only a local result.
+[^268-5]: Type D. Onnes, [pp. 169–170](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=193), [pp. 175–178](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=199) and [Plate I](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=209). Page 175 names Dewar’s contributions. Page 178 names the chemists who collaborated with Flim and acknowledges their share in preparing the helium. Equation (26.424) is a modern derivation of the gas-phase temperature derivative. A positive derivative at one point is only a local result.
 
 [^268-6]: Type D. Onnes, [pp. 179–181](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=203), §4, for times, illumination, the appearance and Kuenen. Type H for the date assigned to the joint photograph by the [Leiden laboratory archive](https://www.lorentz.leidenuniv.nl/history/KOL_archive/photographs/pages/page_98.html). The [Commons description](https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_and_Johannes_Diderik_van_der_Waals.jpg) dates it 1908, and a [Linda Hall Library caption](https://www.lindahall.org/about/news/scientist-of-the-day/heike-kamerlingh-onnes/) dates it 1909. The independently dated identification of liquid helium comes from the written report.
 
