@@ -64,7 +64,7 @@ INCH_MM = 25.4
 assert near(INCH_MM / 447000, 5.682e-5, 1e-3) and near(1e3 / 16e6, 6.25e-5, 1e-9)
 assert near(0.000140 / (INCH_MM / 447000), 2.464, 1e-3)
 s_paper = 8 * 0.000866 * 0.000140
-assert near(s_paper, 9.696e-7, 1e-3)
+assert near(s_paper, 9.699e-7, 1e-4)
 s140 = float(8 * F(1, 1155) * 140); s170 = float(8 * F(1, 1155) * 170)
 assert near(s140, 0.9697, 1e-3) and near(s170, 1.1775, 1e-3)
 assert near(s140 * 1e-9 / 1e-10, 9.697, 1e-3)                    # tenth-metres

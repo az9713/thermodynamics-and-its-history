@@ -45,11 +45,11 @@ assert near(1e21 / N_max_cm3, 52.6, 1e-3) and near(1e21 / N_modern_cm3, 37.2, 2e
 r = 60
 s_over_d_cl = math.sqrt(3 / (4 * math.pi * r))                    # from l = 3/(4 pi N s^2), N = 1/d^3
 s_over_d_mx = math.sqrt(1 / (math.sqrt(2) * math.pi * r))         # from l = 1/(sqrt2 pi N s^2)
-assert near(s_over_d_cl, 0.0631, 2e-3) and near(s_over_d_mx, 0.0613, 5e-3)
+assert near(s_over_d_cl, 0.0631, 2e-3) and near(s_over_d_mx, 0.0612, 5e-3)
 s_cl, s_mx = s_over_d_cl * d, s_over_d_mx * d
 assert near(s_cl / 1e-10, 0.767, 5e-3) and near(s_mx / 1e-10, 0.745, 5e-3)
 eps_cl = math.pi / 6 * s_over_d_cl**3
-assert near(eps_cl, 1.31e-4, 0.01) and near(1 / eps_cl, 7650, 0.01)
+assert near(eps_cl, 1.31e-4, 0.01) and near(1 / eps_cl, 7610, 0.002)
 assert near(1155 / (1 / eps_cl), 1 / 6.6, 0.01) and near((1 / eps_cl) / 1155, 6.6, 0.01)
 # check by the direct route: N s^2 from l, s from N, d from N
 N = 1 / d**3
@@ -68,7 +68,7 @@ n15 = P0 / (KB * 288.15)
 lam = 6.6317e-8
 d_mod = n15 ** (-1 / 3)
 assert near(d_mod, 3.40e-9, 5e-3) and near(d_mod / lam, 0.0513, 5e-3) and near(lam / d_mod, 19.5, 5e-3)
-assert near((lam / d_mod) / 60, 0.325, 0.01)                                                    # 1/60 is 0.31 of 1/19.5
+assert near((lam / d_mod) / 60, 0.325, 0.01)                                                    # 1/60 is 0.325 of 1/19.5
 assert near(d_mod / d, 2.79, 5e-3)
 
 # (23.74) the footnote of p. 141: 1e15 per mm3

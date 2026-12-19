@@ -9,7 +9,7 @@ d65, d14, d17, d22, d25 = date(1865, 10, 12), date(1873, 8, 14), date(1873, 9, 1
 assert (d17.weekday(), d22.weekday(), d25.weekday()) == (2, 0, 3)                 # Wednesday, Monday, Thursday
 assert (d17 - d14).days == 34 and (d22 - d17).days == 5 and (d25 - d14).days == 42 and (d25 - d22).days == 3
 assert (d22 - d65).days == 2902
-assert date(1873, 9, 19).weekday() == 4 and (d22 - date(1873, 9, 19)).days == 3      # the jar "standing here since Friday"
+assert date(1873, 9, 19).weekday() == 4 and (d22 - date(1873, 9, 19)).days == 3      # the jar "It has been standing here since Friday" (Nature 8 p. 439)
 
 # (23.310) the speed of hydrogen, p. 438
 rho0 = 0.00008954                                            # g/cm3 as printed

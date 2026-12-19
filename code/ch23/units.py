@@ -96,7 +96,7 @@ assert near(1 / (math.pi / math.sqrt(18)), 1.3505, 1e-3) and near(6 / math.pi, 1
 eps_air = F(1, 770) / F(3, 2)
 assert eps_air == F(1, 1155) and near(float(eps_air), 0.000866, 1e-3)
 s_paper = 8 * 0.000866 * 0.000140                              # mm
-assert near(s_paper, 9.696e-7, 1e-3)                           # print 0.000000969 (the print cuts the last digit; computed 0.000000970 when rounded)
+assert near(s_paper, 9.699e-7, 1e-4)                           # print 0.000000969 (the print cuts the last digit; computed 0.000000970 when rounded)
 s140 = float(8 * eps_air * 140); s170 = float(8 * eps_air * 170)
 assert near(s140, 0.9697, 1e-3) and near(s170, 1.1775, 1e-3)    # Millionstel mm; print 0.969 and 1.17
 assert near(1.224 * 1.17, 1.43, 5e-3)

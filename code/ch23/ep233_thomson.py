@@ -88,7 +88,7 @@ assert near(N_liq_lo, 2.98e24, 2e-3) and near(N_liq_hi, 9.55e25, 2e-3)
 sp_lo, sp_hi = N_liq_lo ** (-1 / 3), N_liq_hi ** (-1 / 3)
 assert near(sp_lo, 6.95e-9, 2e-3) and near(sp_hi, 2.19e-9, 2e-3)
 assert near(1 / 140e6, 7.143e-9, 1e-3) and near(1 / 460e6, 2.174e-9, 1e-3)
-assert near(sp_lo / (1 / 140e6), 0.973, 2e-3) and near(sp_hi / (1 / 460e6), 1.007, 3e-3)
+assert near(sp_lo / (1 / 140e6), 0.972, 2e-3) and near(sp_hi / (1 / 460e6), 1.006, 3e-3)
 assert near(3e24 / N_liq_lo, 1.0053, 1e-3) and near(1e26 / N_liq_hi, 1.0472, 1e-3)
 assert near(5e-10 * 1.0, 5e-10, 1e-12)                          # two thousand-millionth of a cm
 
