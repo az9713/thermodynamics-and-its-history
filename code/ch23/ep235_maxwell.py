@@ -61,7 +61,7 @@ for n, Nexp in (("H", 6.93e18), ("O", 7.79e18), ("CO", 6.78e18), ("CO2", 6.05e18
     assert near(N, Nexp, 3e-3)
 N_print = 19e18
 assert near(N_print / 6.933e18, 2.74, 3e-3)
-assert near(N_print ** (-1 / 3) * 1e8, 37.47, 1e-3)
+assert near(N_print ** (-1 / 3) * 1e8, 37.48, 1e-3)
 s_from_N = math.sqrt(1 / (math.sqrt(2) * math.pi * N_print * 965e-8)) * 1e8
 assert near(s_from_N, 3.5, 1e-2) and near(5.8 / s_from_N, 1.66, 5e-3)
 eps_8 = math.pi / 6 * N_print * (5.8e-8) ** 3

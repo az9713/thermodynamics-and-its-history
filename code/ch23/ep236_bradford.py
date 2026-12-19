@@ -19,7 +19,7 @@ assert near(v_calc, 1842.5, 5e-4) and near(1859 / v_calc, 1.0090, 5e-4)
 assert near((1859 / v_calc) ** 2, 1.018, 2e-3)               # the density or pressure that would give 1859 differs by 1.8 per cent
 w = {"H": 1, "O": 16, "CO": 14, "CO2": 22}
 assert near(1859 / math.sqrt(w["O"]) * 60 / 1609.344, 17.3, 3e-3)       # "about seventeen miles in a minute", for the speed of oxygen
-assert near(1859 / math.sqrt(17 / 2), 637.8, 2e-3)           # ammonia, molecular weight 17 -> w = 8.5 ("six hundred metres per second")
+assert near(1859 / math.sqrt(17 / 2), 637.6, 1e-4)           # ammonia, molecular weight 17 -> w = 8.5 ("six hundred metres per second")
 
 # (23.311) Table of Molecular Data
 delta = {"H": 1.739, "O": 2.283, "CO": 2.461, "CO2": 2.775}
