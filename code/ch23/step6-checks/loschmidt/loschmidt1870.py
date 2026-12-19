@@ -88,5 +88,10 @@ for g, a, b in [("CO2-air 290.8", 1.36439, 1.32114), ("CO2-air 273", 1.15400, 1.
     print(f"  {g}: k/k0 / (T/T0)^2 = {a/b:.4f}")
 # modern comparison, only to flag: 1 m^2/h = 2.778 cm^2/s
 print("k printed 0.0595 m^2/h =", 0.0595 * 1e4 / 3600, "cm^2/s (CO2-air, 17.8 C); modern value near 0.15-0.16 cm^2/s")
+
+# 8. Maxwell's Theory of Heat (3rd ed. 1872, Appendix) prints Loschmidt's CO2-air coefficient 0.1423 cm^2/s (OCR); the printed k at 17.8 C is 0.0595 m^2/h
+k_cm2s = 0.0595 * 1e4 / 3600
+print("k CO2-air at 17.8 C:", round(k_cm2s, 4), "cm2/s; ratio to 0.1423:", round(k_cm2s / 0.1423, 3), "; (290.8/273)^2 =", round((290.8/273)**2, 3))
+
 print("FLAGS:", flags)
 print("PASS")

@@ -75,5 +75,35 @@ print("400^3 =", 400**3, "(printed 64 Millionen)")
 print("250 molecules * 2^(1/3) =", 250 * 2 ** (1 / 3), "atoms in a line if a diatomic molecule were two touching spheres of half volume (printed: 400): FLAG: not reproduced")
 cube = float(spacing) ** 3
 print("64e6 atoms in a cube of side 1/4000 mm:", 64e6 / cube, "per mm^3 =", 64e6 / cube * 1e3, "per cm^3;  100e6:", 100e6 / cube, "per mm^3")
+
+# 7. Anzeiger 2 (1865) Nr. XXII pp. 162-164 (12 Oct 1865, leaves 182-184 of archive.org anzeigerderkaise21865kais): the abstract
+#    prints eps = 1/1155, a mean path 170 Millionstel-mm, "l = 1.17" (the diameter s), 866 Billionen molecules per mm^3 of air,
+#    "Trillion" if condensed. Recompute each with exact fractions. German long scale: Billion = 10^12, Trillion = 10^18.
+eps = F(1, 1155)
+flag("abstract s = 8*eps*170e-6 mm in Millionstel-mm (printed 1.17)", 1.17, float(8*eps*170), 0.01)
+print("   s with l = 140 (the full paper):", float(8*eps*140), "Millionstel-mm (printed 0.969 in the Sitzungsber., 1 in the abstract's rounding)")
+N_liq_mm3 = 10**18                    # one molecule per cube of side 1e-6 mm  ("Trillion")
+N_air_mm3 = F(N_liq_mm3) * eps         # = 8.658e14
+print("10^18/1155 per mm3 =", float(N_air_mm3), "(printed 866 Billionen = 866e12 = 8.66e14)")
+flag("866 Billionen per mm3", 866e12, float(N_air_mm3), 2e-3)
+print("   per cm3:", float(N_air_mm3)*1000, " (cube cell, s = 1e-6 mm)")
+# the same count from the relation 1 = (4/3) N pi l s^2 with the abstract's own numbers and with the full paper's numbers
+import math
+for lbl, l_mm, s_mm in (("abstract l=170e-6, s=1.17e-6", 170e-6, 1.17e-6), ("full paper l=140e-6, s=0.969e-6", 140e-6, 0.969e-6)):
+    N = 3 / (4 * math.pi * l_mm * s_mm**2)
+    print(f"   N from 1=(4/3)N pi l s^2, {lbl}: {N:.4g} per mm3 = {N*1000:.4g} per cm3")
+Neps = 6 * float(eps) / (math.pi * (1e-6)**3)
+print("   N = 6 eps/(pi s^3) with s = 1e-6 mm:", f"{Neps:.4g} per mm3 (sphere cell); the abstract's 8.66e14 uses a cube cell: ratio", Neps / float(N_air_mm3), "= 6/pi =", 6/math.pi)
+# Boltzmann 1895 (Populaere Schriften p. 243): "rund gleich 100 Trillionen" per cm3 of nitrogen at 0 C and normal pressure
+B = 100 * 10**18
+print("Boltzmann 1895: 100 Trillionen (long scale) =", B, "per cm3; against the abstract's per cm3:", B / (float(N_air_mm3)*1000), "; against the full-paper N:", B/(3/(4*math.pi*140e-6*0.969e-6**2)*1000))
+print("   (modern value, outside the sources and only for comparison: 2.687e19 per cm3 at 0 C, 1 atm)")
+# the cube of side 1/4000 mm (p. 405) as a number per cm3 of condensed matter
+print("p. 405: 64e6 atoms in (1/4000 mm)^3 =", 64e6 / (1/4000)**3 * 1000, "per cm3 of condensed matter")
+# Maxwell's 1/447000 inch and the 1/16,000,000 m of Clausius against Loschmidt's 0.000062 mm
+inch_mm = F(254, 10)
+print("1/447000 inch =", float(inch_mm/447000), "mm; 1/16e6 m =", 1e3/16e6, "mm; Loschmidt's 0.000062 mm; Meyer's 0.00014 mm / Maxwell's 1/447000 inch =", 0.00014/float(inch_mm/447000))
+flag("0.000062 mm against 1/16 000 000 m (Clausius's rendering)", 0.000062, 1e3/16e6, 1e-2)
+
 print("FLAGS:", flags)
 print("PASS")
