@@ -1032,7 +1032,7 @@ z
    </g>
    <g id="text_16">
     <!-- $\bar n=0.1$ -->
-    <g style="fill: #e2e8f0" transform="translate(239.30167 69.927565) scale(0.1 -0.1)">
+    <g style="fill: #e2e8f0" transform="translate(275.60167 88.927565) scale(0.1 -0.1)">
      <use xlink:href="#DejaVuSans-304" transform="translate(57.609375 1.484375)"/>
      <use xlink:href="#DejaVuSans-Oblique-6e" transform="translate(0 0.265625)"/>
      <use xlink:href="#DejaVuSans-3d" transform="translate(82.861328 0.265625)"/>
@@ -1041,7 +1041,7 @@ z
      <use xlink:href="#DejaVuSans-31" transform="translate(281.542969 0.265625)"/>
     </g>
     <!-- 0.953 -->
-    <g style="fill: #e2e8f0" transform="translate(242.287608 81.125378) scale(0.1 -0.1)">
+    <g style="fill: #e2e8f0" transform="translate(275.60167 100.125378) scale(0.1 -0.1)">
      <use xlink:href="#DejaVuSans-30"/>
      <use xlink:href="#DejaVuSans-2e" x="63.623047"/>
      <use xlink:href="#DejaVuSans-39" x="95.410156"/>

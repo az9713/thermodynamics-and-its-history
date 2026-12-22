@@ -1231,7 +1231,7 @@ L 318.312539 3.00024
    </g>
    <g id="line2d_56">
     <path d="M 116.671192 287.603822 
-L 116.671192 3.00024 
+L 116.671192 71.3051 
 " clip-path="url(#p2a9bf44727)" style="fill: none; stroke-dasharray: 1,1.65; stroke-dashoffset: 0; stroke: #94a3b8"/>
    </g>
    <g id="patch_3">
@@ -1415,7 +1415,7 @@ z
    </g>
    <g id="text_16">
     <!-- wavelength -->
-    <g style="fill: #94a3b8" transform="translate(53.118358 85.426387) scale(0.1 -0.1)">
+    <g style="fill: #94a3b8" transform="translate(121.9709 119.088005) scale(0.1 -0.1)">
      <use xlink:href="#DejaVuSans-77"/>
      <use xlink:href="#DejaVuSans-61" x="81.787109"/>
      <use xlink:href="#DejaVuSans-76" x="143.066406"/>
@@ -1428,7 +1428,7 @@ z
      <use xlink:href="#DejaVuSans-68" x="519.140625"/>
     </g>
     <!-- 0.24 cm -->
-    <g style="fill: #94a3b8" transform="translate(70.688671 96.624199) scale(0.1 -0.1)">
+    <g style="fill: #94a3b8" transform="translate(121.9709 130.285817) scale(0.1 -0.1)">
      <use xlink:href="#DejaVuSans-30"/>
      <use xlink:href="#DejaVuSans-2e" x="63.623047"/>
      <use xlink:href="#DejaVuSans-32" x="95.410156"/>

@@ -53,8 +53,8 @@ def two_laws():
     ax.text(green * 0.8, 4e-18, "wavelength\n0.5 µm", ha="right", va="bottom", color=MUTED, fontsize=10)
     onepercent = 0.020 * k * T / h  # h nu/kT = 0.020: the two laws differ by 1 percent
     assert abs(c / onepercent - 0.245) < 3e-3 and abs(np.expm1(0.020) / 0.020 - 1.01) < 1e-3
-    ax.axvline(onepercent, color=MUTED, lw=1, ls=":")
-    ax.text(onepercent * 0.8, 2e-16, "wavelength\n0.24 cm", ha="right", va="bottom", color=MUTED, fontsize=10)
+    ax.axvline(onepercent, ymax=0.76, color=MUTED, lw=1, ls=":")  # ends below the legend
+    ax.text(onepercent * 1.25, 1e-17, "wavelength\n0.24 cm", ha="left", va="bottom", color=MUTED, fontsize=10)
     ax.set_xlim(1e10, 1e15)
     ax.set_ylim(1e-23, 1e-12)
     ax.set_xlabel(r"frequency $\nu$ (1/s)")
@@ -106,9 +106,9 @@ def eight_octants():
     assert view @ point > 0
     ax.plot([], [], "o", ms=10, color=ORANGE, label="all three numbers positive: counts")
     ax.plot([], [], "s", ms=8, mfc=style.BG, mec=TEAL, mew=1.8, label="seven images, the same vibration (faint: far side)")
-    ax.legend(loc="upper center", bbox_to_anchor=(0.5, 0.04))
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, 0.14))
     ax.set_xlim(-1.6, 1.6)
-    ax.set_ylim(-1.45, 1.5)
+    ax.set_ylim(-1.85, 1.5)  # room between the axis, the legend and the mark below
     save(fig, "eight-octants.svg")
 
 
@@ -124,7 +124,7 @@ def smooth_and_jump():
     fig, ax = figure(4.6)
     ax.semilogy(x, jump, color=ORANGE, ls="--", lw=2, label=r"force with a jump: $1/(1+\omega^2\tau^2)$")
     ax.semilogy(x, smooth, color=TEAL, lw=2.2, label=r"smooth force: $\pi^2e^{-2\omega\tau}$")
-    ax.axvline(10, color=MUTED, lw=1, ls=":")
+    ax.axvline(10, ymax=0.77, color=MUTED, lw=1, ls=":")  # ends below the legend
     ax.plot([10, 10], [d["kink"], d["smooth"]], "o", color=TEXT, ms=6)
     ax.text(9.75, 1.8e-2, "$9.9\\times10^{-3}$", ha="right", va="bottom", fontsize=10)
     ax.text(9.75, d["smooth"], "$2.0\\times10^{-8}$", ha="right", va="top", fontsize=10)
@@ -150,9 +150,10 @@ def volume_slope():
         assert abs(xi - at) < 6e-3 and abs(ratio(nbar) - value) < 6e-4
         ax.plot(xi, ratio(nbar), "o", color=TEXT, ms=7)
         below = nbar >= 1
-        ax.annotate(rf"$\bar n={nbar:g}$" + f"\n{value:.3f}", (xi, ratio(nbar)),
-                    xytext=(9, -4) if below else (-12 if nbar == 0.1 else 2, -13), textcoords="offset points",
-                    ha="left" if below else "center", va="top", fontsize=10)
+        offset = (9, -4) if below else (7, -32) if nbar == 0.1 else (2, -13)  # 0.1: clear of the curve
+        ax.annotate(rf"$\bar n={nbar:g}$" + f"\n{value:.3f}", (xi, ratio(nbar)), xytext=offset,
+                    textcoords="offset points", ha="left" if below or nbar == 0.1 else "center", va="top",
+                    fontsize=10)
     ax.set_xlim(0.05, 8)
     ax.set_ylim(0, 1.15)
     ax.set_xticks([0.1, 0.3, 1, 3, 8], ["0.1", "0.3", "1", "3", "8"])
