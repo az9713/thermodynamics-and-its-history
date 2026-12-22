@@ -69,3 +69,5 @@ Item = review file, then item number.
 - A1 B4, addition: the last two sentences (larger errors for a few data) are a judgment of this book, with no assertion; the paper does not say which row used which author.
 - Departures from proposals: B1 N11, second sentence starts "It was"; the boric acid sentence of 30.3 is rewritten and follows the bounds; B2 B1, "his theory" written "the theory".
 - B3 other items (N18 and N13a done above; N17 only the 304 form) belong to 30.5 to 30.8 (ch30-fix-2 owns them).
+- B1 N20, later change: the replacement clause repeated the sentence two paragraphs above ("no absolute value"), so the claim "never computed" is removed with no replacement.
+- Final REVIEW-B3 (19 non-blocking): its items for the head and 30.1 to 30.4 are N13(a), N17 (304) and N18, all done; N19 (image rights) is for the lead. Join check: no run of nine words is told twice except formula (30.3), recalled in 30.2 on purpose.
