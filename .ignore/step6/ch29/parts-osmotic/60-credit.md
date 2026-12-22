@@ -8,7 +8,7 @@
 
 ### Extending the cycle to equilibrium
 
-[Z `IX–X pp. 498–502, fig. 5](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n503/mode/1up). Compare two equilibria A, B at the same temperature. Transfer the first stoichiometric system into A while removing the second. Adjust each separated component of the second system to its pressure in B. Carry out the reverse conversion in B and readjust the first system to A. Each species has an ideal selectively permeable wall and piston. For fixed stoichiometric amounts and constant $i_j$, a constant-pressure transfer of component $j$ costs or produces $a_j i_j RT$, independent of the concentration. Opposite transfers cancel pairwise. For readjustment use $\int p_j\,dV_j=-a_j i_j RT\ln(p_{j,B}/p_{j,A})$ from A to B. Take $\nu_j$ positive in the second system and negative in the first. The return changes have the opposite sign. Zero net work gives
+[Z §§IX–X pp. 498–502, fig. 5](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n503/mode/1up). Compare two equilibria A, B at the same temperature. Transfer the first stoichiometric system into A while removing the second. Adjust each separated component of the second system to its pressure in B. Carry out the reverse conversion in B and readjust the first system to A. Each species has an ideal selectively permeable wall and piston. For fixed stoichiometric amounts and constant $i_j$, a constant-pressure transfer of component $j$ costs or produces $a_j i_j RT$, independent of the concentration. Opposite transfers cancel pairwise. For readjustment use $\int p_j\,dV_j=-a_j i_j RT\ln(p_{j,B}/p_{j,A})$ from A to B. Take $\nu_j$ positive in the second system and negative in the first. The return changes have the opposite sign. Zero net work gives
 $$
  \sum_j\nu_j i_j\ln(p_{j,B}/p_{j,A})=0,\qquad
  \sum_j\nu_j i_j\ln(c_j/c^\circ)=\text{constant}
@@ -24,7 +24,7 @@ If $i_j$ varies, even the first cancellation can fail. Also $d(i\ln(c/c^\circ))=
 | Case | Calculated from his $i$ values | Printed comparison |
 |---|---|---|
 | 1. Alkali carbonate and sulphate | $2.26/2.11=1.0711$ for K, $2.18/1.91=1.1414$ for Na | 1.07 and 1.14 compared with unit coefficients |
-| 2, 5. Carbonates | Reciprocal bicarbonate coefficients $1/2.56=0.390625$, $1/2.66=0.37594$, $1/2.64=0.37879$ for Ca, Ba and Mg | 0.37866, 0.38045 and 0.371 reported respectively |
+| 2, 5. Carbonates | Reciprocal bicarbonate coefficients $1/2.56=0.390625$, $1/2.66=0.37594$, $1/2.64=0.37879$ for Ca, Ba and Mg | Z prints the calculated values as 0.39, 0.376 and 0.379. The reported values are 0.37866, 0.38045 and 0.37 respectively |
 | 3. Thomsen | First form magnitudes $(1.91,1.94,1.88,1.82)/1.82$ give $(1.0495,1.0659,1.0330,1)$. Second form $(1.91,3.88,2.06,3.64)/1.91$ gives $(1,2.0314,1.0785,1.9058)$. | Z prints 1.06 and 1.07 in two places where nearest hundredths give 1.07 and 1.08. These are comparisons with alternative coefficient choices. |
 | 4. ZnS and HCl | $r=2(1.98)/(1.04+2.53)\simeq1.11$. Starting with fixed acid amount and excess ZnS, acid scales as $(1-x)/V$ and both products as $x/V$. Absorb fixed stoichiometric factors into the constant. Rearrangement gives $xV^{r-1}/(1-x)^r$. | At $V=1,2,4,8$ and printed conversions the rounded exponent gives 0.04306, 0.04281, 0.04178, 0.04130. For sulphuric acid $r=2.06/(1.04+0.98)\simeq1.02$ and the corresponding values are 0.02473 to 0.02612. These are approximate fits. |
 | 6. Ammonium and copper sulphates | $0.98/2=0.49$ | 0.438 reported |

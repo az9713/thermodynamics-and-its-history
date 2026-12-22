@@ -26,7 +26,7 @@ Chapter 22 gives the molecular speed density and the ideal-gas relation between 
 
 ### Notes of the chapter head
 
-[^280-1]: Chapter 27 §§27.2 and 27.4 give the energy and entropy comparisons at fixed bulk constraints. Chapter 24 gives the collision balance and its assumption on the incident-pair distribution.
+[^280-1]: Chapter 27 §§27.2 and 27.4 give the energy and entropy comparisons at fixed bulk constraints. Chapter 24 gives the collision balance and its assumption on the incident-pair distribution. Not a claim about the past.
 
 [^280-2]: Type D for Maxwell to Strutt, William Thomson’s printed argument, Loschmidt’s fig. 9 and Boltzmann’s two 1877 papers. Each textual witness is identified in the section where the act or argument occurs. The order of the figures and equations follows that argument.
 

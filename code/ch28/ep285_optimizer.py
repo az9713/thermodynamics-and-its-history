@@ -1,7 +1,7 @@
 """Independent numerical checks for Chapter 28, §28.5."""
 
 from collections import Counter
-from math import comb, exp, factorial, fsum, isclose, lgamma, log, log1p, pi, prod, sqrt
+from math import comb, erf, exp, factorial, fsum, isclose, lgamma, log, log1p, pi, prod, sqrt
 
 
 def sorted_assignments(count, total, minimum=0):
@@ -150,8 +150,131 @@ def check_continuum():
     print("Velocity multiplier by expanding box:", [round(value, 10) for value in fitted])
 
 
+def check_stirling_bounds():
+    """0 >= ln W - nH >= -K(1 + ln(n)/2), used with every type of a small sample."""
+    def rest(k):
+        return lgamma(k + 1) - (k * log(k) - k if k else 0)
+    assert rest(0) == 0
+    assert all(0 < rest(k) <= 1 + 0.5 * log(k) + 1e-13 for k in range(1, 20000))
+    worst = 0.0
+    for row in sorted_assignments(13, 19):
+        counts = [Counter(row).get(j, 0) for j in range(20)]
+        gap = log(multiplicity(row)) - 13 * entropy([w / 13 for w in counts], [1] * 20)
+        assert -20 * (1 + 0.5 * log(13)) <= gap <= 1e-12
+        worst = min(worst, gap)
+    # the inequality used for the squared distance
+    for i in range(1, 4000):
+        z = i / 400
+        assert (2 * z + 4) * (z * log(z) - z + 1) - 3 * (z - 1)**2 >= -1e-12
+    print("Largest deficit ln W - nH among the 471 types:", round(worst, 6))
+
+
+def check_thirteen():
+    ranked = sorted(((multiplicity(r), r) for r in sorted_assignments(13, 19)), reverse=True)
+    total = comb(31, 12)
+    print("13 places, sum 19: words", total, "top fraction", ranked[0][0] / total)
+    for weight, row in ranked[:5]:
+        print("  ", "".join(map(str, row)), weight)
+    # Boltzmann's competitors on p. 395
+    for row in ("0000011122345", "0000111222334", "0000111122335", "0000111122344"):
+        digits = tuple(map(int, row))
+        assert (len(digits), sum(digits)) == (13, 19)
+        print("   p. 395", row, multiplicity(digits))
+    print("   occupations", [round(169 / 32 * (19 / 32)**j, 5) for j in range(7)])
+    print("   seven places: first iterate", 0.5 + 3.5 * 0.5**8 - 3 * 0.5**9,
+          "w4..w7 at 0.5088742:", [round(7 * (1 - x) / (1 - x**8) * x**j, 4)
+                                  for x in (0.5088742,) for j in range(4, 8)])
+
+
+def check_word_number():
+    """Boltzmann's asymptotic number of words, pp. 391-392."""
+    for n, lam in ((7, 7), (7, 7000), (100, 10**6), (1000, 10**8)):
+        exact = lgamma(lam + n) - lgamma(lam + 1) - lgamma(n)
+        printed_j = -0.5 * log(2 * pi) + (n - 1) * log(lam) + n - 1 - (n - 0.5) * log(n - 1)
+        without = n * log(lam / n) + n - log(lam) + 0.5 * log(n) - 0.5 * log(2 * pi)
+        print(f"ln J n={n} lambda={lam}: exact {exact:.6f}, from J {printed_j:.6f}, "
+              f"printed log {without - 1:.6f}, without -1 {without:.6f}, "
+              f"bound n(n-1)/(2 lam) {n*(n-1)/(2*lam):.2e}")
+    assert abs(exact - without) < 0.006 and abs(exact - (without - 1)) > 0.99
+
+
+def check_concentration():
+    cap, delta = 7, 0.1
+    reference = finite_geometric(cap, ratio_for_mean(cap, 1.0))
+    # rounding errors: theta_j in [0,1) for j>=2
+    bound1, bound0 = cap * (cap + 1) / 2 - 1, cap * (cap - 1) / 2
+    constant = bound0**2 / reference[0] + bound1**2 / reference[1] + fsum(
+        1 / q for q in reference[2:])
+    print("rounding constant B =", round(constant, 1))
+    cells = cap + 1
+    for n in (10**4, 10**5, 10**6):
+        exponent = ((cells - 2) * log(n + 1) + cells * (1 + 0.5 * log(n))
+                    + constant / n - n * delta**2 / 2)
+        print(f"  n={n}: exponent {exponent:.2f}, log10 {exponent / log(10):.2f}")
+
+    # exact distribution of the number of zeros, cap 7, total = n
+    def words_without_zero(places, total):
+        if places == 0:
+            return int(total == 0)
+        return sum((-1)**i * comb(places, i) * comb(total - cap * i - 1, places - 1)
+                   for i in range(places + 1) if total - cap * i >= places)
+    for n in (20, 100, 500, 1000):
+        weights = [comb(n, k) * words_without_zero(n - k, n) for k in range(n + 1)]
+        total = sum(weights)
+        far = sum(w for k, w in enumerate(weights) if abs(k / n - reference[0]) >= 0.05)
+        top = max(weights)
+        print(f"  n={n}: Pr(|w0/n-q0*|>=0.05) = {far / total:.6e}, "
+              f"largest single value of w0 {weights.index(top)} prob {top / total:.4f}")
+
+
+def check_limits():
+    # E = 1, mu = 2: ratio of cell density to limit lies between the two bounds
+    for width in (0.1, 0.01):
+        ratio = exp(-(1 / width + 1) * log1p(width / 2) + 0.5)
+        assert exp(-width / 2) <= ratio <= exp(width / 8)
+    # all molecules alone in their cells: ln n! against n ln n
+    for n in (10, 1000, 10**6):
+        print(f"  singletons n={n}: (n ln n - ln n!)/n = {1 - lgamma(n + 1) / n / 1 + log(n) - 1:.6f}")
+    # Gaussian with unit variance per component: grid entropy against (3/2) ln(2 pi e)
+    target = 1.5 * log(2 * pi * exp(1))
+    for radius, width in ((4, 1.0), (4, 0.5), (6, 1.0), (6, 0.5), (6, 0.25)):
+        cells = round(2 * radius / width)
+        x = [-radius + (i + 0.5) * width for i in range(cells)]
+        # multiplier fixing the mean square per component at one
+        low, high = 0.2, 4.0
+        for _ in range(80):
+            b = (low + high) / 2
+            z = fsum(exp(-b * u * u / 2) for u in x)
+            if fsum(u * u * exp(-b * u * u / 2) for u in x) / z > 1:
+                low = b
+            else:
+                high = b
+        grid = 3 * (log(width * z) + b / 2)
+        count = cells**3
+        print(f"  radius {radius} width {width}: K={count}, beta={b:.8f}, grid-limit={grid - target:+.3e},",
+              "K(1+ln n/2)/n at n=1e6,1e9,1e12:",
+              [f"{count * (1 + 0.5 * log(n)) / n:.2e}" for n in (1e6, 1e9, 1e12)])
+        # the one-dimensional bounds with c = b/2
+        c = b / 2
+        i0 = width * fsum(exp(-c * u * u) for u in x)
+        i2 = width * fsum(u * u * exp(-c * u * u) for u in x)
+        tail = exp(-c * radius**2)
+        assert abs(i0 - sqrt(pi / c)) <= 2 * width + tail / (c * radius)
+        assert abs(i2 - sqrt(pi) / (2 * c**1.5)) <= (
+            4 * width / (exp(1) * c) + (radius / c + 1 / (2 * c * c * radius)) * tail)
+    print("  target (3/2)ln(2 pi e) =", round(target, 6))
+    # molecules with less than a tenth of the mean energy: energy slips, velocity slips
+    slow = erf(sqrt(0.15)) - 2 * sqrt(0.15 / pi) * exp(-0.15)
+    print("  below mu/10: energy slips", round(1 - exp(-0.1), 4), "velocity slips", round(slow, 4))
+
+
 if __name__ == "__main__":
     check_historical_examples()
     check_fixed_grid()
     check_continuum()
-    print("PASS: finite modes, entropy gap, fixed-grid rate, and velocity-shell limit")
+    check_stirling_bounds()
+    check_thirteen()
+    check_word_number()
+    check_concentration()
+    check_limits()
+    print("PASS: finite modes, entropy gap, explicit rates, concentration, and velocity-shell limit")

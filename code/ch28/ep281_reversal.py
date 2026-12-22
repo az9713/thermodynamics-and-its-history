@@ -98,7 +98,42 @@ def check_binomial():
               mp.nstr(leading, 19))
 
 
+def check_claims():
+    # demons' orders: equal totals keep equal pressure in equal volumes
+    n0, m, r, t0 = 1000, 130, 7, Fraction(300)
+    na = n0 + r * (m - 100)
+    nb = 2 * n0 - na
+    assert na + nb == 2 * n0 and t0 * n0 / na < t0 < t0 * n0 / nb
+    assert na * (t0 * n0 / na) == nb * (t0 * n0 / nb)
+    with mp.workdps(40):
+        for x in (mp.mpf("0.01"), 1, 3, 12):
+            assert mp.cosh(x) <= mp.exp(mp.mpf(x)**2 / 2)
+    chi = sp.symbols("chi", positive=True)
+    pdf = sp.sqrt(chi) * sp.exp(-chi / 2) / sp.sqrt(2 * sp.pi)
+    m1 = sp.integrate(chi / 2 * pdf, (chi, 0, sp.oo))
+    m2 = sp.integrate((chi / 2)**2 * pdf, (chi, 0, sp.oo))
+    assert (sp.simplify(m1), sp.simplify(m2)) == (sp.Rational(3, 2), sp.Rational(15, 4))
+    assert sp.simplify(m1**2 / m2 / 2) == sp.Rational(3, 10)
+    for delta, rate, at_10000 in ((0.8, 0.192, 1920), (0.2, 0.012, 120)):
+        assert abs(0.3 * delta**2 - rate) < 1e-12 and round(rate * 10**4) == at_10000
+    # exact check of the tail bound by enumeration for unequal energies
+    energies = [1, 2, 2, 3, 5, 7, 8, 9, 11, 13, 4, 6]
+    total, square = sum(energies), sum(e * e for e in energies)
+    diffs = [0]
+    for e in energies:
+        diffs = [d + s * e for d in diffs for s in (1, -1)]
+    for delta in (0.2, 0.4, 0.8):
+        share = sum(abs(d) > delta * total for d in diffs) / len(diffs)
+        assert share <= 2 * mp.exp(-(delta * total)**2 / (2 * square))
+    for p in (Fraction(1, 10**6), Fraction(1, 10**9)):
+        for k in (1, 2, 1000):
+            q = 1 - (1 - p)**k
+            assert k * p - comb(k, 2) * p * p <= q <= k * p
+    print("demons' bookkeeping, tail bound and union bounds: PASS")
+
+
 if __name__ == "__main__":
+    check_claims()
     check_paths()
     check_bar()
     check_binomial()

@@ -1,0 +1,34 @@
+## Ledger
+
+- **L29-M01 [D, R7]**. Pfeffer measured 1 % cane sugar in three cells at 6.8 to 36.0°: 50.5 to 56.7 cm Hg. Class: measurement, document of the time. Locator: P p. 85, Table 12. "Versuche mit 1procentiger Rohrzuckerlösung" (experiments with 1 percent cane sugar solution). Access: IMG. Limitation: three of seven entries are means of runs.
+- **L29-M02 [D, R7]**. Pfeffer states a reading bound of about 3 mm Hg at 1 atm, nearly 8 mm at 4 atm. Class: author's error statement. Locator: P p. 25. "einen Fehler von etwa 3 Millim." (an error of about 3 mm). Access: IMG. Limitation: excludes cell and membrane effects.
+- **L29-M03 [D, R7]**. Results from different cells need reduction to a common unit; 1 % sugar gave 53.5 and 47.2 cm. Class: measurement and author's caution. Locator: P pp. 80-81, 110. "nur unter sich vergleichbar" (comparable only among themselves). Access: IMG. Limitation: the two cells were not at identical temperatures (13.6 to 16.1°).
+- **L29-M04 [D, R7]**. Pfeffer claims a small rise with temperature, not a law. Class: author's conclusion. Locator: P p. 85. "steigt die Druckhöhe ein wenig mit der Temperatur" (the head rises a little with temperature). Access: IMG. Limitation: none.
+- **L29-M05 [D, R7]**. Cell liquids carried membrane-forming salts. Class: apparatus. Locator: P pp. 25-27, 110. "bei Gegenwart der Membranogene" (in the presence of the membrane formers). Access: IMG. Limitation: balance is Pfeffer's argument and test (48.9 against 49.8 cm).
+- **L29-M06 [D, R7]**. Van 't Hoff converted the seven readings to atm and set them beside a gas-law column. Class: comparison; technical use of published data. Locator: Z p. 493. "vollkommen der Spannkraft eines Gases gleich" (completely equal to the pressure of a gas). Access: IMG. Limitation: agreement -1.6 to +2.9 %; not a personal tie.
+- **L29-M07 [D, R7]**. 505 mm is the correct reading; "50.5 mm" is a units slip. Class: textual correction. Locator: P p. 85; A p. 272; Z p. 482 (the 50.5 mm reading). "50,5 Ctm.". Access: IMG. Limitation: none.
+- **L29-M08 [D, R7]**. De Vries fixes KNO3 = 3 and states ratios of isotonic concentrations. Class: definition. Locator: V p. 431. "Wir setzen also die Anziehung eines Molecüles Kalisalpeters zum Wasser in verdünnter Lösung = 3" (we set ... = 3). Access: IMG. Limitation: ratios only, no pressure.
+- **L29-M09 [D, R7]**. Cane sugar: 1.81 plasmolytic, 1.95 transport, mean 1.88, errors acknowledged. Class: measurement. Locator: V pp. 453, 479, 512. "die möglichen Beobachtungsfehler hier für noch etwas grösser" (I hold the possible observation errors here to be still somewhat larger). Access: IMG. Limitation: 2 is a rounded group value.
+- **L29-M10 [D, R7]**. Six other substances are near cane sugar (1.88 to 2.02). Class: measurement. Locator: V pp. 512-513. "Uebersichtstabelle der isotonischen Coëfficienten" (survey table). Access: IMG. Limitation: plant cells as indicator.
+- **L29-M11 [D, R7]**. Van 't Hoff cites de Vries for equal osmotic pressure of those substances. Class: citation; technical. Locator: Z p. 493. "bei gleichem Molekülgehalt der Lösungen denselben osmotischen Druck zeigen" (show the same osmotic pressure at equal molecular content). Access: IMG. Limitation: a citation is not a relation.
+- **L29-M12 [D, R7]**. Raoult: 13 solutes in ether give K 0.67 to 0.74, mean 0.71. Class: measurement. Locator: R86 p. 1127. "très voisines de la moyenne 0,71" (very close to the mean 0.71). Access: IMG. Limitation: pressures to 0.1 mm.
+- **L29-M13 [D, R7]**. Raoult: 12 solvents, K/M' near 0.0105, at 4 to 5 mol per 100 mol. Class: measurement and normalization by Raoult. Locator: R87 pp. 1431-1433. "voisines de la moyenne 0,0105" (close to the mean 0.0105). Access: IMG. Limitation: no uncertainty for K.
+- **L29-M14 [D, R7]**. Z reprints the K values, rounds the law to 1/100 and misprints ethyl bromide. Class: comparison. Locator: Z p. 495. "etwa ein Hundertstel davon" (about one hundredth of it). Access: IMG. Limitation: none.
+- **L29-M15 [D, R7]**. Raoult: lowering determinable to 1/200°. Class: author's precision statement. Locator: R84 p. 68. "à 1/200 de degré près" (to within 1/200 degree). Access: IMG. Limitation: reading precision, not total.
+- **L29-M16 [D, R7]**. Raoult calls 18.5 in water the abnormal value and 37 the normal one. Class: historical interpretation by the measurer. Locator: R84 pp. 85-86, 88. "l'abaissement moléculaire anormal 18,5" (the abnormal molecular lowering 18.5). Access: IMG. Limitation: reverses in van 't Hoff's account.
+- **L29-M17 [D, R7]**. The freezing means 38.6, 27.7, 50, 70.7 are van 't Hoff's averages of Raoult's data. Class: normalization, stated by the author. Locator: S p. 48. "La valeur moyenne, évaluée d'après les données de M. Raoult" (the mean value, evaluated from Raoult's data). Access: IMG. Limitation: only 27.7 and 70.7 recomputed.
+- **L29-M18 [D, R7]**. t = 0.02 T²/W agrees with five solvent means within 1 to 6 %. Class: comparison. Locator: Z p. 497. "eine höchst befriedigende Bestätigung" (a most satisfactory confirmation). Access: IMG. Limitation: W from others, not opened; selection of normal values.
+- **L29-M19 [D, R7]**. Heats of fusion are credited to Berthelot and Pettersson (acetic and formic to both). Class: attribution. Locator: Z p. 497 notes. "Berthelot. Essai de mécanique chimique.". Access: NO (sources); IMG (note). Limitation: originals not opened.
+- **L29-M20 [D, R7]**. Raoult 1878 measured freezing and vapour pressure of salt solutions. Class: measurement. Locator: R78 pp. 167-169. "à un vingtième près" (to within a twentieth). Access: IMG (table p. 169), OCR (quote). Limitation: page images not read.
+- **L29-M21 [D, R7]**. Z's 16 December / XLIV / (6) XI references are faulty. Class: textual. Locator: R87 p. 1431; Z pp. 494, 497. "Comptes rendus LXXXVII, 167; XLIV, 1431". Access: IMG. Limitation: "XI to II" is my identification from matching counts.
+
+## Not found, not done, open
+
+- No uncertainty from van 't Hoff for any of the three comparisons; none from Raoult for K or for the means; none from de Vries except the sugar remark.
+- Berthelot's and Pettersson's heats of fusion, and the source of W = 79 for water: not opened.
+- Acetic mean 38.6 and benzene mean 50: not recomputed (long tables, R84 pp. 71-72, 75-76).
+- Raoult's C. R. 94 to 101 notes and *Ann.* (5) 28: not read (18.5 is taken from R84's own restatement).
+- R78: OCR only.
+- A Pfeffer sugar preparation recipe that fixes the meaning of "1 Proc." was not found.
+- Whether the isotonic divisor should be 1.88 or 2 is a conflict with the osmotic draft's wording ("De Vries's isotonic coefficient assigns sucrose 2"): 2 is A's and V's rounded value, 1.88 is V's measured one. The osmotic file was not edited.
+- Handoff to episodes: the 505 mm correction, the two-cell spread, Raoult's opposite reading of 18.5, and van 't Hoff's own averaging.

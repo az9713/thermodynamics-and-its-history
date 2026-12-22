@@ -112,10 +112,44 @@ def exponents():
     print("Equilibrium exponents, zinc sulphide fits and Jellett product OK")
 
 
+def report_constants():
+    # Remaining numbers quoted in the report text.
+    check(2 / 0.08958, 22.326412, 5e-7)
+    check(2 / 0.08956, 22.331398, 5e-7)
+    check(100 * (2 - 845.05 / 423) / 2, 0.112, 0.0005)
+    check(50.5 / 760, 1 / 15, 0.0005)
+    check(10333 / 760, 13.6, 0.005)
+    check(101 / 18, 5.6, 0.05)
+    check(1 * 18 / 100, 0.18)              # 100 K = i M1 with i = 1, M1 = 18
+    check(5.6 * 58.5 * 0.00604, 1.979, 0.0005)
+    check(round(0.556 * 505 / 279.8, 3), 1.004)
+    check(round(0.556 * 50.5 / 279.8, 4), 0.1004)
+    check(2 * 1.98 / (1.04 + 2.53), 1.11, 0.005)
+    check(2.06 / (1.04 + 0.98), 1.02, 0.005)
+    check(0.01976 * 280.92**2 / 117.9, 13.2, 0.05)
+    # Z p. 505-508: calculated coefficients as printed.
+    for i, printed, places in [(2.56, 0.39, 2), (2.66, 0.376, 3), (2.64, 0.379, 3)]:
+        check(round(1 / i, places), printed)
+    # A p. 272 and S1 p. 23: printed table of i from Pfeffer's pressures.
+    for t_c, p, printed in [(6.8, 505, 1.00), (13.7, 525, 1.02), (14.2, 510, 0.99),
+                            (15.5, 520, 1.00), (22, 548, 1.03), (32, 544, 0.99),
+                            (36, 567, 1.02)]:
+        value = 0.556 * p / (273 + t_c)
+        print(f"sucrose t={t_c} p={p}: i={value:.4f}, printed {printed if t_c != 13.7 else 1.01}")
+        check(round(value, 2), printed)  # 13.7: 1.0181, although 1,01 is printed
+    check(273 + 7.92, 280.92)
+    check(273 + 13.7, 286.7)
+    check(round(0.02 * 273**2 / 79, 1), 18.9)
+    check(round(2.06 / 1.91, 2), 1.08)
+    # Printed source values quoted, not calculated: 0.37866 0.38045 0.438 1.60 1.89 18.5 18.7 100.6.
+    print("Report constants OK")
+
+
 if __name__ == "__main__":
     calibration()
     two_cylinders()
     solvent_limit()
     empirical_factor()
     exponents()
+    report_constants()
     print("PASS")

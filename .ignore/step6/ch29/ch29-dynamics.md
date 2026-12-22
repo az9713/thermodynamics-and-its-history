@@ -1,6 +1,6 @@
-# Chapter 29 dynamics, independent Step 6b
-
 STATUS: COMPLETE
+
+# Chapter 29 dynamics, independent Step 6b
 
 Read the Amsterdam 1884 first-print scans for E:vantHoff:R1–R5. The report distinguishes van ’t Hoff’s observations, results credited by him to earlier experimenters, first-print variants and independent mathematical reconstruction. The local cache is under TEMP/claude/s/ch29/dynamics. The source PDF has 238 pages. For the numbered main matter in this scan, printed page p corresponds to one-based PDF page p+16. The title is PDF page 9 and the dedication is PDF page 11. The linked Arrhenius 1889 scan uses one-based PDF page p−225. The linked Berlin 1882 second half-year uses PDF pages 271 and 273 for printed pages 823 and 825. [First print](https://archive.org/details/etudesdedynamiqu00hoff), [Utrecht catalogue](https://dbc.library.uu.nl/handle/20.500.14918/319162), [Arrhenius](https://zenodo.org/records/1749766).
 

@@ -20,13 +20,20 @@ This file gives the current state and the next step. It does not repeat the evid
 
 ## RESUMED 2026-12-21: read this block first
 
-The user asked to complete chapters 28 and 29 ("spin up at most 5 agents", "continue until chapters 28 and 29 are complete"). The pause below is ended for these two chapters only. The agent table and stop points below are history.
+The user asked to complete chapters 28 and 29 ("continue until chapters 28 and 29 are complete"). Later: "you can spin up more than 5 agents. use approprate model,effort like sonnet or haiku." The pause below is ended for these two chapters only. The agent table and stop points below are history.
 
-- The drafts and the chapter 29 source files are in git since `a3415a7`. `.ignore/step6/ch29/` is force-added.
-- Five agents in total, reused for all stages: `ch28-proofs` (opus; 28.3, 28.5, 28.6, 28.8), `ch28-story` (sonnet; 28.1, 28.2, 28.4, 28.7), `ch29-osmotic`, `ch29-measure`, `ch29-lives` (sonnet; one S6b report each).
+State at 17:15:
+
+- **Chapter 28:** the eight episodes and `END-MATTER.md` are written. `ch28-ep6` edits the chapter (joins, one notation, order of the equations in 28.6). Then `ch28-end` corrects the symbol tables, `ch28-build` assembles and renders. Then V-A and V-B, one repair pass, `FIXES.md`.
+- **Chapter 29:** the four source reports are COMPLETE. `CH29-PLAN.md`, the frame and the tools exist. S6c is NOT done: `ch29-osmotic` must run `code/ch29/ch29_copy_step6.py` (EVIDENCE Part 33). Writers: 29.1 `ch28-story`, 29.2 and 29.3 `ch29-w23`, 29.4 and 29.5 `ch29-w45`, 29.6 `ch29-osmotic`, 29.7 `ch29-measure`, 29.8 `ch29-lives`. End matter `ch28-end`, figures `ch28-build`, images `ch29-images`.
+- An agent does not survive the end of the session. In a new session, read the files, find what is missing, and start new agents (sonnet or haiku).
+
+Decisions:
+
 - Depth: the long form of chapters 1 to 24 (decision of the main session; the user did not choose). No text only for length.
-- Reviews are crossed: chapter 29 agents review chapter 28, chapter 28 agents review chapter 29.
-- Only the main session commits and edits this file. S6c of chapter 29 runs after its four reports are COMPLETE. Join 28.8 to 29.1 after 28.8 is final.
+- Reviewers are new agents that wrote no part of the chapter. Two questions for V-A of chapter 28: does Maxwell 1879, p. 569, lose a factor of 3 in an exponent; does 28.8 state that its proof is exact for flat walls only.
+- `ch28/ep286.md` and `ep287.md` can carry an `<!-- OWNER ... -->` line. Remove it before assembly.
+- Only the main session commits and edits this file. Join 28.8 to 29.1 after 28.8 is final.
 - Reader text of both chapters has no working names, ledger ids or "program ... PASS". New pages must fit a 390 px screen.
 
 ## Resumed 2026-12-19: start here
