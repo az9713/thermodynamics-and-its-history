@@ -14,6 +14,8 @@ Below 1,000 px on the longest side: `karlsruhe-view`, `karlsruhe-kaiserstrasse`,
 
 ## Rejected or not used
 
+- Einstein at a desk (ETH Portr_05937): attribution to Chavan not documented, no year of publication; rejected as in Chapters 35 and 36.
+- Berlin, the university, photochrom: already in the book, ch33/img/university-berlin-1890s.jpg; name it for a reference.
 - Sitzungsber. 1910 p. 248 (calorimeter figure), papers V and L10: co-authors Lindemann (died 1957) and Koref (died 1969).
 - Koref thesis (Koref died 1969).
 - Einstein portrait by Langhans 1912 (IAS): the IAS server refused the request (HTTP 403); not fetched by another route.
@@ -29,8 +31,6 @@ Below 1,000 px on the longest side: `karlsruhe-view`, `karlsruhe-kaiserstrasse`,
 
 | File (pixels) | What it shows | Maker (death year), year | Source | Ground for public domain | Caption |
 |---|---|---|---|---|---|
-| Einstein at a desk (ETH Portr_05937) | The attribution to Chavan is not documented and there is no year of publication; rejected as in Chapters 35 and 36 (main session, 2026-12-22). |
-| Berlin, the university, photochrom | Already in the book: ch33/img/university-berlin-1890s.jpg; name it for a reference. |
 | weber-zipfel-c1890.jpg (1078 × 1600) | H. F. Weber, oval portrait | Ludwig (Louis) Zipfel (1887), 1887 or earlier (photographer active in Zurich 1870 to 1887) | [Commons](https://commons.wikimedia.org/wiki/File:ETH-BIB-Weber,_Heinrich_Friedrich_(1843-1912)-Portrait-Portr_00930.tif) | PD by age; death year from Wikidata Q106448791 | Heinrich Friedrich Weber, photographed in or before 1887. |
 | hohenheim-renz-1845.jpg (721 × 1024) | Coloured lithograph of the academy at Hohenheim; 721 x 1024 is the source size | Jakob Heinrich Renz (1868), about 1845 | [Commons](https://commons.wikimedia.org/wiki/File:JH_Renz_-_Königlich-Würtembergisches_Land-_und_Forstwirthschaftliches_Institut_Hohenheim_(kol_Litho_1845).jpg) | PD by age; death year from Wikidata Q72054765 | The agricultural and forestry academy at Hohenheim, where Weber taught, as drawn about 1845. |
 | weber-1875-p367.jpg (912 × 1600) | Ann. Phys. 154, p. 367: first page of the paper; the end of the article before it is blanked | H. F. Weber (1912), 1875 | [sim_annalen-der-physik_1875_154_3, leaf 46](https://archive.org/details/sim_annalen-der-physik_1875_154_3/page/n46) | PD by age | The first page of Weber's paper on carbon, boron and silicon (Annalen der Physik, 1875). |
