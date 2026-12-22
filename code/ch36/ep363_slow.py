@@ -52,6 +52,8 @@ print("smooth/jump at 10:", smooth / kink)
 # the example at 0.5 micron, tau = 1e-13 s
 wt = 2 * pi * 3e10 / 0.5e-4 * 1e-13
 assert round(wt) == 377
+assert abs(10 ** (-2 * wt / log(10) + 328) - 3.5) < 0.1
+assert 4.5e5 < kink / smooth < 5.5e5
 lg = -2 * wt / log(10)
 assert round(lg, 1) == -327.5
 print("omega tau", wt, "log10 exp(-2 omega tau)", lg)
