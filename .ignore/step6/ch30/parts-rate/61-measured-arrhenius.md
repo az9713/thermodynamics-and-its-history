@@ -24,7 +24,7 @@ Citation as printed: Hood, Phil. Mag. (5) 20, 1885. Measured by: Hood. Constants
 | 30 | 6.04 | 6.04 | 5.92 | 6.015 | +0.0 |
 | 32 | 7.15 | 7.11 | 7.07 | 7.105 | +0.6 |
 
-A from the two bracketed points (14°, 28°): -7694 (printed 7695). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 7716 ± 31 (one standard error). rms of ln(beob/ber.1): 0.0092. rms of ln(beob/ber.2): 0.0229.
+A from the two bracketed points (14°, 28°): 7694 (printed 7695). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 7716 ± 31 (one standard error). rms of ln(beob/ber.1): 0.0092. rms of ln(beob/ber.2): 0.0229.
 
 ### 2. Natronlauge on ethyl acetate (saponification) (p. 227–228)
 
@@ -48,7 +48,7 @@ Citation as printed: Warder, Berl. Ber., 14, 1365 (1881). Measured by: Warder. C
 | 35.0 | 11.69 | 11.6 | 11.46 | 11.58 | +0.8 |
 | 37.7 | 13.41 | 13.59 | 13.52 | 13.56 | -1.3 |
 
-A from the two bracketed points (7.2°, 34.0°): -5579 (printed 5579). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 5602 ± 51 (one standard error). rms of ln(beob/ber.1): 0.0246. rms of ln(beob/ber.2): 0.0228.
+A from the two bracketed points (7.2°, 34.0°): 5579 (printed 5579). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 5602 ± 51 (one standard error). rms of ln(beob/ber.1): 0.0246. rms of ln(beob/ber.2): 0.0228.
 
 ### 3a. Inversion of cane sugar (p. 228)
 
@@ -62,7 +62,7 @@ Citation as printed: Urech, Berl. Ber. 16, 765; 17, 2175 (1884). Measured by: Ur
 | 30 | 4.3 | (4.3) | 4.296 | +0.0 |
 | 40 | 14.6 | 16.5 | 16.56 | -11.5 |
 
-A from the two bracketed points (10°, 30°): -12804 (printed 12800). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 12804 ± 211 (one standard error). rms of ln(beob/ber.1): 0.0778.
+A from the two bracketed points (10°, 30°): 12804 (printed 12800). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 12804 ± 211 (one standard error). rms of ln(beob/ber.1): 0.0778.
 
 ### 3b. Inversion of cane sugar (p. 228)
 
@@ -76,7 +76,7 @@ Citation as printed: Spohr, diese Zeitschr., 2, 195 (1888). Measured by: Spohr. 
 | 50 | 268 | (268) | 270.1 | +0.0 |
 | 55 | 491 | 491 | 494.6 | +0.0 |
 
-A from the two bracketed points (25°, 50°): -12790 (printed 12820). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 12794 ± 87 (one standard error). rms of ln(beob/ber.1): 0.0210.
+A from the two bracketed points (25°, 50°): 12790 (printed 12820). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 12794 ± 87 (one standard error). rms of ln(beob/ber.1): 0.0210.
 
 ### 4. Ethyl alcoholate on methyl iodide (p. 228–229)
 
@@ -91,7 +91,7 @@ Citation as printed: Hecht und Conrad, diese Zeitschrift 3, 473 (1889). Measured
 | 24 | 3010 | (3010) | 3024 | 3008 | +0.0 |
 | 30 | 6250 | 5807 | 6237 | 5801 | +7.6 |
 
-A from the two bracketed points (6°, 24°): -9853 (printed 9850). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 9920 ± 138 (one standard error). rms of ln(beob/ber.1): 0.0363. rms of ln(beob/ber.2): 0.0175.
+A from the two bracketed points (6°, 24°): 9853 (printed 9850). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 9920 ± 138 (one standard error). rms of ln(beob/ber.1): 0.0363. rms of ln(beob/ber.2): 0.0175.
 
 ### 5. Decomposition of monochloroacetic acid in water (p. 229)
 
@@ -106,7 +106,7 @@ Citation as printed: van't Hoff, Etudes de dynamique chimique, p. 114. Measured 
 | 120 | 105 | 102 | 102.2 | +2.9 |
 | 130 | 237 | (237) | 236.3 | +0.0 |
 
-A from the two bracketed points (80°, 130°): -13289 (printed 13280). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 13366 ± 95 (one standard error). rms of ln(beob/ber.1): 0.0270.
+A from the two bracketed points (80°, 130°): 13289 (printed 13280). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 13366 ± 95 (one standard error). rms of ln(beob/ber.1): 0.0270.
 
 ### 6. NaCH2ClCOO with NaOH (p. 229)
 
@@ -122,11 +122,11 @@ Citation as printed: van't Hoff, Etudes, p. 113. Measured by: Schwab. Constants 
 | 120 | 857 | (857) | 856 | 855.2 | +0.0 |
 | 130 | 2170 | 1950 | 2170 | 1951 | +11.3 |
 
-A from the two bracketed points (80°, 120°): -13067 (printed 13060). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 12854 ± 358 (one standard error). rms of ln(beob/ber.1): 0.1201. rms of ln(beob/ber.2): 0.0487.
+A from the two bracketed points (80°, 120°): 13067 (printed 13060). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 12854 ± 358 (one standard error). rms of ln(beob/ber.1): 0.1201. rms of ln(beob/ber.2): 0.0487.
 
 ### 7. Decomposition of dibromosuccinic acid with water (p. 229–230)
 
-Citation as printed: van't Hoff, Etudes, p. 112. Measured by: Schwab by Arrhenius's account; the book names no one at p. 112. Constants as printed: t0 = 50; ρ0 = 108; A = 11110. Empirical formula as printed: log10 ρ = 0·0412 t − 6·02219.
+Citation as printed: van't Hoff, Etudes, p. 112. Measured by: Schwab (Arrhenius p. 229, IMG: "Die Messungen sind von Schwab in van't Hoffs Laboratorium ausgeführt"); Études p. 112 names no one. Constants as printed: t0 = 50; ρ0 = 108; A = 11110. Empirical formula as printed: log10 ρ = 0·0412 t − 6·02219.
 
 | t | ρ beob. | ρ ber.1 | ρ ber.2 | agent (1) | resid. % |
 |---|---|---|---|---|---|
@@ -139,7 +139,7 @@ Citation as printed: van't Hoff, Etudes, p. 112. Measured by: Schwab by Arrheniu
 | 89.4 | 4540 | (4540) | 4580 | 4545 | +0.0 |
 | 101 | 13800 | 11800 | 13800 | 1.176e+04 | +16.9 |
 
-A from the two bracketed points (50°, 89.4°): -11107 (printed 11110). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 10234 ± 391 (one standard error). rms of ln(beob/ber.1): 0.0918. rms of ln(beob/ber.2): 0.0542.
+A from the two bracketed points (50°, 89.4°): 11107 (printed 11110). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 10234 ± 391 (one standard error). rms of ln(beob/ber.1): 0.0918. rms of ln(beob/ber.2): 0.0542.
 
 ### Classification of each difference
 
@@ -152,7 +152,7 @@ A from the two bracketed points (50°, 89.4°): -11107 (printed 11110). Least-sq
 - 3b: the agent values differ from the print by 0.4 to 0.8 % (printed ber.1 from a less exact exponential): rounding.
 - All other ber.1 and ber.2 entries agree with the agent's values within 0.6 %.
 
-### Test of the statement of p. 230
+### Test of the statement of p. 230 (see also the flag on Hood's anchor point in the Hood section)
 
 Hood: formula (1) rms 0.0092 against Hood's formula 0.0229: (1) is better, as stated. Note that (1) here has two constants taken from data points (14°, 28°) and Hood's formula one constant and the 10° point. Warder: (1) 0.0246 against Warder's formula 0.0228: the statement that (1) is better is not confirmed; the two are about equal. Sets 4, 6, 7: the empirical exponential fits better (rms 0.0175, 0.0487, 0.0542 against 0.0363, 0.1201, 0.0918), as Arrhenius concedes for 4, 6 and 7.
 

@@ -38,7 +38,7 @@ Main sources (short names used below):
 | Dec 1904 | Both at Stockholm; they travel home together | "Last night Ramsay and I dined at the palace" | Strutt pp. 313-314 | D, OCR |
 
 Further ties from the paper task (read on page images by the ch32-nitrogen agent, not reopened here):
-- Ammonia method: *Nature* 46, 29 Sept 1892, p. 512, "suggested to me by Prof. Ramsay" (D). *Proc. R. Soc.* 55 (1894) p. 340 calls it "Lupton's method" and does not name Ramsay. The 1895 Royal Institution lecture (*Sci. Papers* 4, p. 188) says it "originated with Mr Vernon Harcourt, of Oxford". This confirms the Ramsay suggestion from a document of 1892.
+- Ammonia method: *Nature* 46, 29 Sept 1892, p. 512, "suggested to me by Prof. Ramsay" (D). *Proc. R. Soc.* 55 (1894) p. 340 calls it "Lupton's method" and does not name Ramsay. The 1895 Royal Institution lecture (first printing *Notices of the Proceedings of the Royal Institution* 14, p. 524, see ch32-nitrogen.md; reprint *Sci. Papers* 4, p. 188) says it "originated with Mr Vernon Harcourt, of Oxford". This confirms the Ramsay suggestion from a document of 1892.
 - Replies to the 1892 letter: the lecture (p. 189) speaks of "Several persons who wrote to me privately" and names none. No printed reply found by OCR word search of *Nature*, 6 Oct 1892 to 26 Jan 1893.
 - Gordon (Rayleigh's assistant): *Proc. R. Soc.* 50 (1892) p. 463, "Mr. Gordon, who has assisted me throughout"; *Phil. Trans.* A 204 (1905) p. 356, "the late Mr. Gordon, who also took a large part in the observations". The argon paper (p. 237) thanks Gordon, Kellas, Matthews and Percy Williams.
 - Thorpe suggested the urea experiments (argon paper, p. 187).

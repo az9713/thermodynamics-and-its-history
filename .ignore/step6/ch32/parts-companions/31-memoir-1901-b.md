@@ -2,7 +2,7 @@
 
 - pp. 59-60: ~120 l of light air gave ~800 c.c. argon rich in neon; fractional solution in liquid N2 then O2 at -205. Trees of fractions 36-66 (p. 59 figure; p. 60 figure with densities: 61: 7.24; 62: 7.52; 63: 8.27; 56: 8.57). Solubility in O2 at -205 about 80 vol per 100; diffusion (Proc. 62, 318): densities 8.90 heaviest, 6.24 lightest; then 9.18, "a minimum density for neon" (p. 61).
 - p. 61: separation finally by liquid hydrogen (apparatus built by M.W.T. with J. Holding, Phil. Mag. 1901, vol. 1, p. 411). Helium taken off as gas; neon solidifies (vapour pressure of few mm).
-- p. 62: pure neon, determined independently: bulb 32.038 c.c. both. W.R.: 0.01100 g, 306.5 mm, 292.05 K, D = 9.99. M.W.T.: 0.01120 g, 313.8 mm, 292.2 K, D = 9.94.
+- p. 62: pure neon, determined independently: bulb 32.038 c.c. both. W.R.: 0.01100 g, 306.5 mm, 292.05 K, D = 9.99. M.W.T.: 0.01120 g, 313.8 mm, 292.2 K, D = 9.94. CHECK: the printed data give 10.19 and 10.14 (+2.0 % each); image p. 62 compared, data as printed.
   Krypton and xenon: residues of liquid air used for refrigeration; O2 burnt with H2 on platinised asbestos; N2 with lime + Mg (Maquenne).
 - p. 63: first krypton sample density 22.5; on refractionation the density FELL, because the pumping left xenon (density 64) in the bulb under the liquid-air jacket. Once the jacket was removed the residue had a new spectrum: named "xenon". Krypton true density 40.8 (not 22.5); more than twelve fractionations and 24 density determinations. Residue from >= 30 litres of air.
 - pp. 63-65: fraction trees (p. 64: 24 D=32.07; 25 lost; 27+28 D=47.55; 29 D=56.04; p. 65: 24 -> D=36.6, 27+28 -> 41.44, 29 -> 61.7; 34 D=40.82; 35 D=40.73). Fraction 25 lost by accident.
