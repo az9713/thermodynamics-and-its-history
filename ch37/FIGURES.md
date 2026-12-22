@@ -1,6 +1,6 @@
 # Chapter 37 figures
 
-12 drawn figures. No historical image has a place yet: `img/MANIFEST.md` did not exist when this list was made. Each drawing is a modern reconstruction and carries that mark; the simulated ones say so in the caption.
+12 drawn figures. The [source manifest](img/MANIFEST.md) records source, maker and rights of each historical image; all 42 that are not rejected have a place. Each drawing is a modern reconstruction and carries that mark; the simulated ones say so in the caption.
 
 The [plotting program](../code/ch37/figures.py) takes the data from the section scripts (37.10: from the section table) and checks each take; [add_figures.py](../code/ch37/add_figures.py) holds captions, text alternatives and places. Each output was rendered at 390 px width and looked at.
 
@@ -18,3 +18,11 @@ The [plotting program](../code/ch37/figures.py) takes the data from the section 
 | [chance-law.svg](fig/chance-law.svg) | 37.8, `5. The charge` (before) | Modern reconstruction. Above, the ten single minutes of the print beside the law of chance with the mean 3.5. Below, the density (37.430) of the gaps at that rate; it is the law, not a measurement. | Above, bars of the number of minutes with each count of particles: the ten printed minutes are bunched at 3 and 4, the bars expected by the law of chance are spread from 0 to 9. Below, a falling exponential curve for the gap between two particles. | `ep378_alpha.py`: the ten counts, the Poisson values, ν = 3.5/60 |
 | [bancelin-rows.svg](fig/bancelin-rows.svg) | 37.9, `Consequence` (before) | Modern plot of Bancelin's seven printed rows, with lines of slopes 1, 2.5 and 2.7 through the value 0.01016 poise of water. | Seven measured points of viscosity against the volume share of the grains, up to 2.11 percent. Lines of slopes 2.5 and 2.7 pass close to the points; the line of slope 1 runs far below. | `ep379_factor.py`: the seven rows; free-line slope 2.70 checked |
 | [all-values.svg](fig/all-values.svg) | 37.10, `6. What the values share` (before) | Modern plot of the values in the table above, in the order of their dates. One error bar: Perrin, May 1911, printed with the charge as probably below 2 percent. No bar is drawn where no uncertainty of the number is printed. | A list of values of the number of molecules in a gram-molecule from 1900 to May 1911, each as a point on one scale. They run from 2.1 to 7.15 times 10 to the 23; after 1906 they lie between 5.4 and 7.15. | the table “| date | who and method |” in `ep3710.md`, read by the program |
+
+## Source images without a place
+
+None. `rutherford-mcgill-1905.jpg` is rejected in the manifest (anonymous; first documented publication 1939) and is not placed.
+
+## Rights
+
+The manifest marks some placed images as DOUBTFUL: photochroms and pictures with an anonymous maker. The main session decided to use them. Reader captions do not discuss copyright.

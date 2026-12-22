@@ -14,9 +14,9 @@ In September 1909 Jean Perrin printed in Paris a memoir of 110 pages with the ti
 
 Chapter 36 ended in September 1909 with a mirror that light pushes to and fro. This chapter goes back four years, to the same author and the same volume of the *Annalen*, and to pushes that a microscope can show. The idea is short. If heat is motion, then a grain has the same mean kinetic energy as a molecule. The grain is large enough to be seen and small enough to be moved. It stands between the two worlds, and what it does depends on the number of molecules in a gram-molecule.
 
-There are several roads from this idea to the number, and each road has its own premises. Grains spread out in a liquid as the square root of the time. Grains thin out with height as the air does. Dissolved sugar makes water flow less easily and spreads through it. A fourth road does not use the equal share of energy: alpha particles and drops of oil carry an electric charge, and the charge of a gram-equivalent was known from electrolysis. The people of the chapter work in Bern, Melbourne, Lemberg, Paris, Manchester, Zurich and Chicago. Some of them write to one another. Others know one another only from print.
+There are several roads from this idea to the number, and each road has its own premises. Grains spread out in a liquid as the square root of the time. Grains thin out with height as the air does. Dissolved sugar makes water flow less easily and spreads through it. A fourth road does not use the equal share of energy: alpha particles and drops of oil carry an electric charge, and the charge of a gram-equivalent was known from electrolysis. The people of the chapter work in Bern, Melbourne, Lemberg, Paris, Manchester, Berlin, Zurich and Chicago. Some of them write to one another. Others know one another only from print.
 
-One of the roads has a mistake in it. In the thesis of 1905 a derivative is wrong, and the number of molecules comes out too small. In 1910 a measurement in Paris does not fit, a letter goes to Zurich, and Ludwig Hopf finds the error.
+One of the roads has a mistake in it. In the thesis of 1905 a derivative is wrong, and the number of molecules comes out too small. A measurement in Paris does not fit, a letter goes to Zurich, and at the turn of 1910 to 1911 Ludwig Hopf finds the error.
 
 The numbers do not come out equal. Those printed in 1911 run from 59 to 70, in units of $10^{22}$. The last section asks what such an agreement shows, and what it does not show.
 
@@ -36,7 +36,7 @@ A letter that a section uses in another sense is listed after the last section.
 | $\Gamma$ | Friction coefficient, force divided by speed; $6\pi\eta a$ for a sphere | As in §36.9. Einstein 1905: $B=1/\Gamma$ (mobility). Smoluchowski: $S$. Chapter 30: $f=N_A\Gamma$. |
 | $D$ | Diffusion coefficient | In the thesis $D$ is also a potential; in the paper of December 1905 also a torque. |
 | $x$, $\langle x^2\rangle$ | Displacement along one line in the time $t$; its mean square | Einstein: $\lambda_x$ for $\sqrt{\langle x^2\rangle}$. Perrin: $\xi^2$ for $\langle x^2\rangle$, $E^2$ for the mean square in space, $\tau$ for the time. Smoluchowski: $\Lambda=\sqrt{3\langle x^2\rangle}$ for one second. |
-| $\tau$ | A short interval of time | See 37.2. In Perrin: the time between two points. In Smoluchowski: a relaxation time. |
+| $\tau$ | A short interval of time | See §37.2. In Perrin: the time between two points. In Smoluchowski: a relaxation time. |
 | $\vartheta$ | Angle of rotation about one axis in the time $t$ | Perrin: $\alpha$. Einstein: $\Delta$ or $\Delta_r$. |
 | $n$, $n(h)$ | Grains or molecules in a unit of volume; at the height $h$ | Perrin: $n$, $n_0$. |
 | $\rho_g$, $\rho_l$ | Density of the grain; of the liquid | Perrin: $\Delta$, $\delta$. |

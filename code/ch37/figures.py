@@ -292,7 +292,7 @@ def finer_marks():
         ax.set_xlabel("µm")
         ax.set_ylabel("µm")
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="outside lower center", ncols=2)
+    fig.legend(handles, labels, loc="outside upper center", ncols=2)
     save(fig, "finer-marks.svg")
 
 

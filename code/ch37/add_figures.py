@@ -21,11 +21,74 @@ engine.__file__ = str(_path)
 exec(compile(_source, str(_path), "exec"), engine.__dict__)
 
 # Reader captions that replace the proposed captions of the manifest. No remarks on rights.
-engine.CAPTIONS = {}
+engine.CAPTIONS = {
+    "melbourne-from-exhibition-dome-1908.jpg": "A view of Melbourne in 1908.",
+    "lwow-university-1904.jpg": "The university in Lemberg, from a city album of 1904.",
+    "paris-pantheon-photochrom.jpg": "A view of Paris near the Sorbonne, photochrom of the 1890s.",
+    "zurich-bahnhofplatz-polytechnikum-photochrom.jpg": "A view of Zurich, photochrom of the 1890s.",
+    "chicago-state-street-photochrom.jpg": "A street in Chicago about 1900.",
+    "manchester-physics-lecture-theatre-1906.jpg": "A lecture room of the physics department at Manchester in 1906.",
+    "ostwald-cattell-beals-1904.jpg": "Wilhelm Ostwald, left, in 1904.",
+    "annalen-1905-p560-einstein.jpg": "The end of the paper of May 1905, with the wish that a researcher may soon decide the question, signed in Bern (p. 560).",
+    "annalen-1905-p559-einstein.jpg": "The mean displacement grows as the square root of the time: 0.8 µm in one second in the printed example (p. 559).",
+    "annalen-1906-p306-einstein.jpg": "The result of 1906: a molecular radius and N = 4.15·10²³, signed in Bern in January 1906 (p. 306).",
+    "annalen-1906-p762-smoluchowski.jpg": "Smoluchowski's answer to Nägeli, with the comparison to a gambler (p. 762).",
+    "annalen-1911-p592-einstein.jpg": "The factor 2.5 and the new value N = 6.56·10²³ (p. 592).",
+    "cracow-collegium-novum-lepszy-1906.jpg": "The Collegium Novum, the main building of the university in Cracow, from a book of 1906.",
+    "perrin-leon-1918.jpg": "Jean Perrin in 1918, in the uniform of a commandant, in a color photograph by Auguste Léon.",
+    "manchester-physical-laboratories-1906.jpg": "An architect's drawing of the physical laboratories at Manchester, printed in 1906.",
+    "chicago-ryerson-laboratory-1916.jpg": "The physics laboratory of the University of Chicago, from a history of the university printed in 1916.",
+    "annalen-1911-p591-einstein.jpg": "The correction of 1911, as printed: it names Bancelin (here “Bacelin”), who worked at Perrin’s prompting, and Hopf, who found the error (p. 591).",
+    "dunedin-harbour-jackson-1895.jpg": "The harbor of Dunedin at sunset, photographed by W. H. Jackson in 1895.",
+    "ostwald-outlines-1912-title.jpg": "The title page of the English translation of Ostwald's Outlines of General Chemistry, 1912.",
+}
 
 # Where each source image goes, inside the section that the manifest names.
 # "### Heading": after that line. "<### Heading": before it. "~words": before the paragraph that begins so.
-engine.ANCHORS = {}
+engine.ANCHORS = {
+    "annalen-1905-p549-einstein.jpg": "#### 1. The results, and their premises",
+    "annalen-1905-p554-einstein.jpg": "#### 5. A balance of force and diffusion",
+    "dunedin-harbour-jackson-1895.jpg": "~The relation (37.1) stands in two further prints",
+    "dunedin-report-1904-title.jpg": "#### 9. Sutherland: the same relation, and a sliding surface",
+    "dunedin-report-1904-p119-sutherland.jpg": "~In June 1905",
+    "melbourne-from-exhibition-dome-1908.jpg": "~Sutherland was born",
+    "annalen-1905-p559-einstein.jpg": "#### 7. The numbers of the paper",
+    "annalen-1905-p560-einstein.jpg": "#### 9. Solving for the number",
+    "annalen-1906-p289-einstein.jpg": "<### Work",
+    "annalen-1906-p296-einstein.jpg": "#### 4. The heat in a large ball",
+    "annalen-1906-p306-einstein.jpg": "#### 8. The numbers of April 1905 and January 1906",
+    "annalen-1906-p371-einstein.jpg": "<### Work",
+    "annalen-1906-p376-einstein.jpg": "#### 4. Grains at different heights",
+    "annalen-1906-p379-einstein.jpg": "#### 7. Progress and rotation",
+    "annalen-1906-p756-smoluchowski.jpg": "### Situation",
+    "lwow-university-1904.jpg": "~Marian Smoluchowski was born",
+    "smoluchowski-1913.jpg": "~Later than this section",
+    "cracow-collegium-novum-lepszy-1906.jpg": "~The question of the paper is mechanical",
+    "annalen-1906-p762-smoluchowski.jpg": "#### 2. The gambler",
+    "annalen-1906-p772-smoluchowski.jpg": "#### 9. The judgment on Einstein",
+    "perrin-leon-1918.jpg": "#### 1. Perrin until 1908",
+    "paris-pantheon-photochrom.jpg": "### Situation",
+    "comptes-rendus-1908-p967-perrin.jpg": "#### 2. The note of May 1908",
+    "perrin-grains-fig3.jpg": "<#### 5. Counting the layers",
+    "perrin-paths-fig6.jpg": "#### 7. The drawn paths",
+    "comptes-rendus-1909-p549-perrin.jpg": "#### 9. Large spheres: translation and rotation",
+    "prsa-1908-p141-rutherford-geiger.jpg": "### Situation",
+    "manchester-physics-lecture-theatre-1906.jpg": "<### Work",
+    "manchester-physical-laboratories-1906.jpg": "~Rutherford, born in Nelson",
+    "prsa-1908-p143-rutherford-geiger.jpg": "#### 2. Too small to see",
+    "prsa-1908-p171-rutherford-geiger.jpg": "#### 8. The number of atoms",
+    "zurich-bahnhofplatz-polytechnikum-photochrom.jpg": "### Situation",
+    "annalen-1911-p591-einstein.jpg": "#### 3. The place of the error",
+    "annalen-1911-p592-einstein.jpg": "#### 8. What the corrected law gives",
+    "chicago-state-street-photochrom.jpg": "### Situation",
+    "millikan-1912.jpg": "~At the University of Chicago Robert",
+    "chicago-ryerson-laboratory-1916.jpg": "<### Work",
+    "physrev-1911-p352-millikan.jpg": "#### 1. One drop",
+    "physrev-1911-p377-millikan.jpg": "#### 4. The result and its four items",
+    "ostwald-1905.jpg": "#### 9. Ostwald's preface",
+    "ostwald-cattell-beals-1904.jpg": "~The chemist Wilhelm Ostwald wrote",
+    "ostwald-outlines-1912-title.jpg": "<### Consequence",
+}
 
 _position = engine.position
 

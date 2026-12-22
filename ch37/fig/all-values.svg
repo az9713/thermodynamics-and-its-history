@@ -792,7 +792,7 @@ z
    </g>
    <g id="line2d_27">
     <g clip-path="url(#pe327f5c75e)">
-     <use xlink:href="#m290226f647" x="213.015733" y="179.828566" style="fill: #fb923c; stroke: #fb923c"/>
+     <use xlink:href="#m290226f647" x="214.803099" y="179.828566" style="fill: #fb923c; stroke: #fb923c"/>
     </g>
    </g>
    <g id="line2d_28">
@@ -1597,11 +1597,12 @@ z
     </g>
    </g>
    <g id="text_17">
-    <!-- 6.2 -->
+    <!-- 6.24 -->
     <g style="fill: #e2e8f0" transform="translate(273.339332 182.449973) scale(0.095 -0.095)">
      <use xlink:href="#DejaVuSans-36"/>
      <use xlink:href="#DejaVuSans-2e" x="63.623047"/>
      <use xlink:href="#DejaVuSans-32" x="95.410156"/>
+     <use xlink:href="#DejaVuSans-34" x="159.033203"/>
     </g>
    </g>
    <g id="text_18">
