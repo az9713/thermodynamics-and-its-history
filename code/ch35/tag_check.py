@@ -1,9 +1,8 @@
 """Chapter 35 equation tags (35.1) to (35.540). Read only.
 Gibbs's own numbers, as "(205), p. 72", have no chapter part and are not read as references.
 
-Lists duplicate tags, tags outside the range of their section, tags out of reading order, references
-without a tag and references
-without a tag. A display of another section may be cited by number.
+Lists duplicate tags, tags outside the range of their section, tags out of reading order and
+references without a tag. A display of another section may be cited by number.
 """
 
 from pathlib import Path
