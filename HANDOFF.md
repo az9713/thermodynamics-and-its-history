@@ -35,6 +35,7 @@ State at 01:30 on 2026-12-22:
 - S6a is complete for all ten chapters (2026-12-21, 19:50): briefs in `.ignore/step6/chNN/`.
 - **State at 03:30 on 2026-12-22.** Source reports of 30, 31 and 32: all twelve COMPLETE. 33: `lives`, `laws`, `planck` COMPLETE; `wien` in work (`ch33-wien`). 34 to 39: not started.
 - Chapter 30: S6c and plan done (`CH30-PLAN.md`, `ch30/BRIEF.md`, `ch30/CH30-FRAME.md`; EVIDENCE Part 34). Writers: `ch30-w1` (30.1, then perhaps end matter), `ch30-w23` (30.2 done, 30.3 in work), `ch30-w45` (30.4, 30.5), `ch30-w67` (30.6, 30.7), `ch30-w8` (30.8). `ch30-src88` writes `ch30-zpc1888.md` for 30.5; `ch30-images` fills `ch30/img/`. After that: end matter, assembly (model: `code/ch29/`), one review by new agents, repair, build.
+- Before the assembly of 30: renumber the equation tags in reading order in all `ch30/ep30?.md` and in their references, scripts and `CH30-FRAME.md`. The tags fixed in the frame stand between local tags (30.4: 1 step back, 30.6: 3). Chapters 28 and 29 have none.
 - Do not rebuild the reports of 30 from `parts-lives`, `parts-rate`, `parts-nernst`: these parts are older than the corrected reports.
 - Chapter 31: `ch31-plan` does S6c and the plan (`CH31-PLAN.md`, `ch31/`; EVIDENCE Part 35). Then its writing. Chapter 32: S6c and plan after 31 (EVIDENCE Part 36).
 - For the planner of 32: the ratio 1.66 of argon is the theoretical 5/3; measured were 1.644, 1.61 and later up to 1.659. "One atom" also needs a premise on rotation, and weight 40 also needs the density.
