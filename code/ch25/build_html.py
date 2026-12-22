@@ -41,7 +41,7 @@ table{{border-collapse:collapse;margin:1rem 0;font-size:.9em;display:block;overf
 blockquote{{background:#1e293b;border-left:3px solid #fb923c;margin:1rem 0;padding:.5rem 1rem}}
 .footnote{{font-size:.88em;color:#94a3b8;border-top:1px solid #334155;margin-top:3rem}} code{{color:#fbbf24}}
 mjx-container[display="true"]{{min-width:0!important;max-width:100%;overflow-x:auto;overflow-y:hidden}}
-@media(max-width:600px){{mjx-container:not([display]){{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}}}}
+@media(max-width:600px){{mjx-container[display="true"]{{font-size:85%!important}}mjx-container:not([display]){{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}}}}
 figure{{margin:1.8rem 0;text-align:center}} figure img{{max-width:100%;height:auto;border-radius:4px}} figure.gallery{{display:flex;flex-wrap:wrap;max-width:100%;justify-content:center;align-items:flex-end;gap:.6rem}} figure.gallery a{{display:block;flex:1 1 0;min-width:0}} figure.gallery a img{{width:100%;max-width:480px}} figure.gallery img{{width:0;min-width:0;height:auto;max-height:420px;object-fit:contain}} figure.gallery img:only-of-type{{max-width:480px}} figure.gallery figcaption{{flex-basis:100%}}
 figcaption{{font-size:.88em;color:#94a3b8;text-align:left;margin-top:.5rem;line-height:1.5}}
 </style>
