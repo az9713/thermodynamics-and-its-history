@@ -45502,3 +45502,1395 @@ The reports with each claim's access level are in EVIDENCE.md Part 43.
 - translation: "on 2 July 1909 to Alwin Mittasch as the representative of BASF" (translation by the agent)
 - edition opened: https://www.deutsche-biographie.de/gnd118699814.html , SEC
 - note: Johnson ch. 12 agrees and adds Kranz.
+
+# Chapter 39, "Brussels, 1911"
+
+The reports with each claim's access level are in EVIDENCE.md Part 44.
+
+## Radiation at Brussels, Planck's second theory, Poincaré
+
+### L39-R01
+- claim: Planck read the new radiation hypothesis to the German Physical Society on 3 February 1911.
+- class: date
+- source: M. Planck, "Eine neue Strahlungshypothese", Verh. Dtsch. Phys. Ges. 13, 1911 (read 3 February 1911); first printing; p. 138 (leaf 155).
+- type: D
+- quote: "Vorgetragen in der Sitzung vom 3. Februar 1911."
+- translation: "Read at the sitting of 3 February 1911." (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-13, p. 138 (leaf 155), IMG
+- note: Issue date of the number not seen.
+
+### L39-R02
+- claim: Planck's note on quantum emission belongs to the Berlin Academy sitting of 13 July 1911.
+- class: date
+- source: M. Planck, "Zur Hypothese der Quantenemission", Sitzungsber. Berlin, 1911 (sitting of 13 July 1911); first printing; p. 724 (leaf 20).
+- type: D
+- quote: "Gesammtsitzung vom 13. Juli 1911"
+- translation: "Plenary sitting of 13 July 1911." (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1911deutsch, p. 724 (leaf 20), IMG
+- note: Running head. Issue date not seen.
+
+### L39-R03
+- claim: Planck signed the Annalen memoir in Berlin in December 1911; the journal received it on 14 January 1912.
+- class: date
+- source: M. Planck, "Über die Begründung des Gesetzes der schwarzen Strahlung", Ann. Phys. (4) 37, 1912; first printing; p. 656 (leaf 59).
+- type: D
+- quote: "Berlin, Dezember 1911. / (Eingegangen 14. Januar 1912.)"
+- translation: "Berlin, December 1911. (Received 14 January 1912.)" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1912_37_4, p. 656 (leaf 59), IMG
+- note: none
+
+### L39-R04
+- claim: An extract of that memoir was presented to the German Physical Society on 12 January 1912.
+- class: date
+- source: M. Planck, "Über die Begründung des Gesetzes der schwarzen Strahlung", Ann. Phys. (4) 37, 1912; first printing; p. 642 (leaf 45).
+- type: D
+- quote: "Im Auszug vorgelegt in der Deutschen Physikalischen Gesellschaft, Sitzung vom 12. Januar 1912."
+- translation: "Presented in extract at the sitting of 12 January 1912." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1912_37_4, p. 642 (leaf 45), IMG
+- note: The presentation date is two days before the printed receipt date.
+
+### L39-R05
+- claim: Poincaré's note on the quanta belongs to the Academy sitting of 4 December 1911.
+- class: date
+- source: H. Poincaré, "Sur la théorie des quanta", Comptes rendus 153, 1911 (sitting of 4 December 1911); first printing; p. 1103 (leaf 1113).
+- type: D
+- quote: "SÉANCE DU LUNDI 4 DÉCEMBRE 1911."
+- translation: "Sitting of Monday 4 December 1911." (translation by the agent)
+- edition opened: https://archive.org/details/comptesrendusheb153acad, p. 1103 (leaf 1113), IMG
+- note: The chapter entry names 1912 only.
+
+### L39-R06
+- claim: Poincaré's long memoir was printed in the January 1912 number.
+- class: date
+- source: H. Poincaré, "Sur la théorie des quanta", J. de Phys. (5) 2, January 1912; first printing; p. 17 (PDF page 13).
+- type: D
+- quote: "J. de Phys., 5e série, t. II. (Janvier 1912.)"
+- translation: "J. de Phys., 5th series, vol. II (January 1912)." (translation by the agent)
+- edition opened: https://henripoincarepapers.univ-nantes.fr/chp/hp-pdf/hp1912jp.pdf, p. 17 (PDF page 13), IMG
+- note: Signature line. Day of issue not seen.
+
+### L39-R07
+- claim: Planck names Lorentz's criticism in particular as a ground of the new hypothesis.
+- class: motive
+- source: M. Planck, "Eine neue Strahlungshypothese", Verh. Dtsch. Phys. Ges. 13, 1911 (read 3 February 1911); first printing; p. 139 (leaf 156).
+- type: D
+- quote: "Ich habe mir dieselbe gebildet zum Teil auf Grund der von anderen Forschern an meiner Theorie geübten Kritiken, von denen ich hier besonders die jüngste von H. A. Lorentz hervorhebe"
+- translation: "I formed it partly on the basis of criticisms of my theory by other researchers, of which I single out the recent one by H. A. Lorentz." (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-13, p. 139 (leaf 156), IMG
+- note: Use of work (Phys. ZS. 11, 1248, 1910; not opened). Not a tie.
+
+### L39-R08
+- claim: In February 1911 Planck judged that absorption must be treated as continuous.
+- class: content of a paper
+- source: M. Planck, "Eine neue Strahlungshypothese", Verh. Dtsch. Phys. Ges. 13, 1911 (read 3 February 1911); first printing; p. 142 (leaf 159).
+- type: D
+- quote: "Diese Erwägungen legen, wie mir scheint, die Auffassung nahe, den Vorgang der Absorption doch als einen vollkommen stetig verlaufenden anzusehen"
+- translation: "These considerations suggest, it seems to me, that absorption be regarded as completely continuous." (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-13, p. 142 (leaf 159), IMG
+- note: Quote is the start of a longer sentence.
+
+### L39-R09
+- claim: In February 1911 Planck states that the residual energy h nu/2 stays at absolute zero.
+- class: content of a paper
+- source: M. Planck, "Eine neue Strahlungshypothese", Verh. Dtsch. Phys. Ges. 13, 1911 (read 3 February 1911); first printing; p. 145 (leaf 162).
+- type: D
+- quote: "Denn für T = 0 wird U nicht gleich 0, sondern gleich hν/2. Diese Restenergie verbleibt einem Oszillator im Mittel auch noch beim absoluten Nullpunkt der Temperatur."
+- translation: "For T = 0, U does not become 0 but h nu/2. On average this residual energy stays with an oscillator even at absolute zero." (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-13, p. 145 (leaf 162), IMG
+- note: Model of the time. Keep apart from the modern zero-point energy.
+
+### L39-R10
+- claim: Planck states that specific heats cannot decide between the old and the new expression for U.
+- class: content of a paper
+- source: M. Planck, "Eine neue Strahlungshypothese", Verh. Dtsch. Phys. Ges. 13, 1911 (read 3 February 1911); first printing; p. 146 (leaf 163).
+- type: D
+- quote: "Die Messung der spezifischen Wärme liefert aber keine Entscheidung zwischen den Formeln 11) und 19)"
+- translation: "Measurement of specific heat gives no decision between formulas 11) and 19)." (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-13, p. 146 (leaf 163), IMG
+- note: none
+
+### L39-R11
+- claim: Planck says in July 1911 that he cannot see how the oscillator of the first hypothesis absorbs at low temperature.
+- class: content of a paper
+- source: M. Planck, "Zur Hypothese der Quantenemission", Sitzungsber. Berlin, 1911 (sitting of 13 July 1911); first printing; p. 723 (leaf 19).
+- type: D
+- quote: "Indes scheinen mir der Durchführung dieser Hypothese unüberwindliche Schwierigkeiten entgegenzustehen"
+- translation: "Insuperable difficulties seem to me to stand against carrying out this hypothesis." (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1911deutsch, p. 723 (leaf 19), IMG
+- note: none
+
+### L39-R12
+- claim: The July 1911 assumptions do not give the radiation law without a further hypothesis.
+- class: content of a paper
+- source: M. Planck, "Zur Hypothese der Quantenemission", Sitzungsber. Berlin, 1911 (sitting of 13 July 1911); first printing; p. 731 (leaf 27).
+- type: D
+- quote: "Eine solche läßt sich aber aus den bisher gemachten Annahmen nicht ableiten, sondern muß durch eine neue physikalische Hypothese eingeführt werden."
+- translation: "Such a relation cannot be derived from the assumptions made so far; a new physical hypothesis must introduce it." (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1911deutsch, p. 731 (leaf 27), IMG
+- note: Supplied in the January 1912 memoir.
+
+### L39-R13
+- claim: Planck states that the old derivation contains an evident contradiction.
+- class: content of a paper
+- source: M. Planck, "Über die Begründung des Gesetzes der schwarzen Strahlung", Ann. Phys. (4) 37, 1912; first printing; p. 643 (leaf 46).
+- type: D
+- quote: "Der Widerspruch der beiden Betrachtungsweisen ist evident"
+- translation: "The contradiction between the two ways of treatment is evident." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1912_37_4, p. 643 (leaf 46), IMG
+- note: Statement about Planck's own earlier derivation.
+
+### L39-R14
+- claim: In January 1912 Planck gives the h nu/2 residue inertial and ponderable mass and makes it the source of radioactive effects.
+- class: content of a paper
+- source: M. Planck, "Über die Begründung des Gesetzes der schwarzen Strahlung", Ann. Phys. (4) 37, 1912; first printing; p. 653 (leaf 56).
+- type: D
+- quote: "welche nicht zur Wärmekapazität, wohl aber zur trägen (und ponderablen) Masse beiträgt und auch die Quelle der radioaktiven Wirkungen bildet."
+- translation: "which does not add to the heat capacity, but does add to inertial (and ponderable) mass and is also the source of radioactive effects." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1912_37_4, p. 653 (leaf 56), IMG
+- note: A model claim of 1912, later dropped or changed; date of change not researched.
+
+### L39-R15
+- claim: Planck says in the report that no theoretical interpretation of the radiation laws so far is satisfactory.
+- class: quote
+- source: M. Planck, "La loi du rayonnement noir et l'hypothèse des quantités élémentaires d'action", same volume, 1912; first printing of the French text; p. 114 (leaf 130).
+- type: D
+- quote: "Si l'on considère le résultat général des efforts tentés jusqu'ici pour interpréter théoriquement les lois du rayonnement, on ne peut, en aucune façon, le considérer comme satisfaisant."
+- translation: "If one considers the general result of the efforts so far to interpret the radiation laws, one can in no way regard it as satisfactory." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 114 (leaf 130), IMG
+- note: none
+
+### L39-R16
+- claim: The report credits Rayleigh, then Lorentz, then Jeans for the classical law.
+- class: content of a paper
+- source: M. Planck, "La loi du rayonnement noir et l'hypothèse des quantités élémentaires d'action", same volume, 1912; first printing of the French text; p. 94 (leaf 110).
+- type: D
+- quote: "donnée d'abord par Lord Rayleigh, puis démontrée par H.-A. Lorentz pour les grandes longueurs d'onde, et par J.-H. Jeans pour toutes les longueurs d'onde"
+- translation: "given first by Lord Rayleigh, then proved by H. A. Lorentz for long waves and by J. H. Jeans for all wavelengths." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 94 (leaf 110), IMG
+- note: Use of work.
+
+### L39-R17
+- claim: Lorentz reports a factor in the free-electron calculation that they could not explain.
+- class: quote
+- source: H.-A. Lorentz, "Sur l'application au rayonnement du théorème de l'équipartition de l'énergie" and its discussion, in La théorie du rayonnement et les quanta (Langevin, de Broglie, eds.), Paris, Gauthier-Villars, 1912; first printing; p. 38 (leaf 54).
+- type: D
+- quote: "Le facteur 5/4, par lequel le résultat se distingue de cette valeur, provient probablement d'une erreur de calcul, mais il m'a été impossible de la trouver."
+- translation: "The factor 5/4 by which the result differs from that value probably comes from a calculation error, but I could not find it." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 38 (leaf 54), IMG
+- note: The agent's location of the error (eq. 39) was tested by a second route on 2026-12-22 (part A, "Second check"): the coefficient is confirmed as 5 times too large; where the error entered is not known.
+
+### L39-R18
+- claim: Warburg concludes that the measurements do not disagree with Planck's formula and do not fully verify it.
+- class: content of a paper
+- source: E. Warburg, "Vérification expérimentale de la formule de Planck pour le rayonnement du corps noir", same volume, 1912; first printing; p. 85 (leaf 101).
+- type: D
+- quote: "les recherches effectuées jusqu'ici ne sont pas en désaccord avec la formule de Planck mais qu'elles n'en ont pas fourni non plus une vérification complète"
+- translation: "the studies so far do not disagree with Planck's formula but have not fully verified it either." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 85 (leaf 101), IMG
+- note: c varies between 14200 and 14600.
+
+### L39-R19
+- claim: Rubens states that the long-wave data support the quantum theory less than Wien's formula was supported at small lambda T.
+- class: content of a paper
+- source: H. Rubens, "Vérification de la formule du rayonnement de Planck dans le domaine des grandes longueurs d'onde", same volume, 1912; first printing; p. 91 (leaf 107).
+- type: D
+- quote: "On ne peut cependant pas tirer de là, comme l'a fait remarquer M. Warburg, dans son Rapport, des conclusions aussi favorables à la théorie des quanta"
+- translation: "One cannot, however, draw from this, as Mr Warburg remarked, conclusions as favourable to the quantum theory." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 91 (leaf 107), IMG
+- note: Quote is the start of a longer sentence.
+
+### L39-R20
+- claim: Van der Waals junior told Lorentz privately of an objection to the statistical proof.
+- class: tie
+- source: H.-A. Lorentz, "Sur l'application au rayonnement du théorème de l'équipartition de l'énergie" and its discussion, in La théorie du rayonnement et les quanta (Langevin, de Broglie, eds.), Paris, Gauthier-Villars, 1912; first printing; p. 29 (leaf 45).
+- type: D
+- quote: "M. van der Waals junior a eu l'obligeance, il y a déjà quelque temps, de me faire observer que"
+- translation: "Mr van der Waals junior was kind enough, some time ago, to point out to me that" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 29 (leaf 45), IMG
+- note: Date of the remark not given.
+
+### L39-R21
+- claim: Lorentz had earlier discussed with Langevin a mechanism with moving electrons that Langevin had also thought of.
+- class: tie
+- source: H.-A. Lorentz, "Sur l'application au rayonnement du théorème de l'équipartition de l'énergie" and its discussion, in La théorie du rayonnement et les quanta (Langevin, de Broglie, eds.), Paris, Gauthier-Villars, 1912; first printing; p. 40 (leaf 56).
+- type: D
+- quote: "L'auteur en a parlé autrefois avec M. Langevin qui avait eu la même idée. Mais cela n'aboutit à rien."
+- translation: "The author once spoke of it with Mr Langevin, who had had the same idea. But it leads nowhere." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 40 (leaf 56), IMG
+- note: Date not given. 'L'auteur' is Lorentz.
+
+### L39-R22
+- claim: Rayleigh wrote to Nernst, for the conference, that he did not like Planck's solution.
+- class: tie
+- source: Lord Rayleigh, "Lettre de Lord Rayleigh" and its discussion, same volume, 1912; first printing of this French text; p. 49 (leaf 65).
+- type: D
+- quote: "Mais je dois avouer que je n'aime pas cette solution de la difficulté."
+- translation: "But I must confess that I do not like this solution of the difficulty." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 49 (leaf 65), IMG
+- note: Letter headed 'Cher Professeur Nernst', no date. It answers an invitation.
+
+### L39-R23
+- claim: Nernst answered Rayleigh's question about very slow equilibrium with specific-heat and mineral evidence; Rayleigh was absent.
+- class: content of a paper
+- source: Lord Rayleigh, "Lettre de Lord Rayleigh" and its discussion, same volume, 1912; first printing of this French text; p. 51 (leaf 67).
+- type: D
+- quote: "c'est bien peu probable"
+- translation: "that is very improbable." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 51 (leaf 67), IMG
+- note: Answer to the letter, not an exchange in person. Short quote; argument in part B.
+
+### L39-R24
+- claim: Poincaré asked Warburg's session whether the newest Planck formula reduces the discrepancies, and Planck answered that the two give the same predictions.
+- class: tie
+- source: E. Warburg, "Vérification expérimentale de la formule de Planck pour le rayonnement du corps noir", same volume, 1912; first printing; p. 86 (leaf 102).
+- type: D
+- quote: "Ces divergences seraient-elles atténuées en prenant la dernière formule de M. Planck? / Il n'y a aucune différence entre les résultats expérimentaux prévus par les deux formules."
+- translation: "Would these discrepancies be reduced with Mr Planck's latest formula? / There is no difference between the experimental results predicted by the two formulas." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 86 (leaf 102), IMG
+- note: Poincaré - Planck, in person.
+
+### L39-R25
+- claim: Wien says that Wien prompted Baisch's measurement at small lambda T.
+- class: act
+- source: E. Warburg, "Vérification expérimentale de la formule de Planck pour le rayonnement du corps noir", same volume, 1912; first printing; p. 86 (leaf 102).
+- type: D
+- quote: "j'ai provoqué ce travail"
+- translation: "I prompted this work." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 86 (leaf 102), IMG
+- note: Tie Wien - Baisch (Baisch worked in Wien's laboratory, p. 82).
+
+### L39-R26
+- claim: Lorentz answered Brillouin, and Poincaré added that all classical theories lead to the same result.
+- class: tie
+- source: H.-A. Lorentz, "Sur l'application au rayonnement du théorème de l'équipartition de l'énergie" and its discussion, in La théorie du rayonnement et les quanta (Langevin, de Broglie, eds.), Paris, Gauthier-Villars, 1912; first printing; p. 41 (leaf 57).
+- type: D
+- quote: "Les anciennes théories sont, par définition, celles qui admettent sans restriction les équations de Hamilton; le raisonnement de M. Lorentz montre qu'elles conduisent toutes au même résultat."
+- translation: "The old theories are by definition those that admit Hamilton's equations without restriction; Mr Lorentz's reasoning shows that they all lead to the same result." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 41 (leaf 57), IMG
+- note: Poincaré - Brillouin - Lorentz.
+
+### L39-R27
+- claim: Langevin asked whether two of Lorentz's formulas were published; Lorentz had not published them.
+- class: tie
+- source: H.-A. Lorentz, "Sur l'application au rayonnement du théorème de l'équipartition de l'énergie" and its discussion, in La théorie du rayonnement et les quanta (Langevin, de Broglie, eds.), Paris, Gauthier-Villars, 1912; first printing; p. 44 (leaf 60).
+- type: D
+- quote: "M. LORENTZ n'a pas publié ces calculs. Il espère revenir sur cette question."
+- translation: "Mr Lorentz has not published these calculations. They hope to return to this question." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 44 (leaf 60), IMG
+- note: Printed in the third person.
+
+### L39-R28
+- claim: Einstein said that neither Langevin's nor Planck's considerations solve the question of the free electron.
+- class: tie
+- source: H.-A. Lorentz, "Sur l'application au rayonnement du théorème de l'équipartition de l'énergie" and its discussion, in La théorie du rayonnement et les quanta (Langevin, de Broglie, eds.), Paris, Gauthier-Villars, 1912; first printing; p. 48 (leaf 64).
+- type: D
+- quote: "A mon avis, et sur ce terrain, ni les considérations de M. Langevin, ni celles de M. Planck ne résolvent la question."
+- translation: "In my opinion, on this ground, neither Mr Langevin's considerations nor Mr Planck's solve the question." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 48 (leaf 64), IMG
+- note: In person.
+
+### L39-R29
+- claim: Einstein objected that Planck used a probability without a physical definition.
+- class: tie
+- source: Discussion of Planck's report, same volume, 1912; edited text; first printing; p. 115 (leaf 131).
+- type: D
+- quote: "Il paraît un peu choquant d'appliquer l'équation de Boltzmann comme M. Planck le veut, en introduisant une probabilité W sans en donner une définition physique."
+- translation: "It seems a little shocking to apply Boltzmann's equation as Mr Planck wishes, introducing a probability W without giving a physical definition of it." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 115 (leaf 131), IMG
+- note: Step-5 quote confirmed.
+
+### L39-R30
+- claim: Planck answered Einstein that no generally valid physical definition can yet be given.
+- class: tie
+- source: Discussion of Planck's report, same volume, 1912; edited text; first printing; p. 115 (leaf 131).
+- type: D
+- quote: "Il serait sans doute désirable qu'on puisse donner de la probabilité thermodynamique une définition physique valable dans tous les cas, mais il n'est effectivement pas possible d'en trouver une dans l'état actuel de nos connaissances."
+- translation: "It would no doubt be desirable to give thermodynamic probability a physical definition valid in all cases, but it is in fact not possible to find one in the present state of our knowledge." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 115 (leaf 131), IMG
+- note: Step-5 quote confirmed.
+
+### L39-R31
+- claim: Jeans asked Planck whether the theory needs an element of action for the ether, and Planck answered no for propagation and yes for absorption and emission.
+- class: tie
+- source: Discussion of Planck's report, same volume, 1912; edited text; first printing; p. 118 (leaf 134).
+- type: D
+- quote: "La théorie n'exige-t-elle pas l'existence d'un élément d'action pour l'éther aussi bien que pour la matière? / [p. 119] la question de cette existence doit être résolue par la négative. Mais si elle signifie que cet élément d'action intervient dans les lois de l'absorption ou de l'émission du rayonnement électromagnétique par la matière, on doit répondre affirmativement."
+- translation: "Does the theory not require an element of action for the ether as well as for matter? / the question must be answered in the negative. But if it means that this element acts in the laws of absorption or emission by matter, one must answer yes." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 118 (leaf 134), IMG
+- note: Planck's answer is on leaf 135.
+
+### L39-R32
+- claim: Poincaré added a note that in Planck's use the probability is zero except at isolated points.
+- class: content of a paper
+- source: Discussion of Planck's report, same volume, 1912; edited text; first printing; p. 118 (leaf 134).
+- type: D
+- quote: "la probabilité est nulle partout, sauf en certains points isolés; elle est la même en ces divers points isolés et il y a un seul point dans chaque domaine. (Note de M. Poincaré.)"
+- translation: "the probability is zero everywhere except at certain isolated points; it is the same at these points, and there is one point in each cell." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 118 (leaf 134), IMG
+- note: Added note; time of writing not stated.
+
+### L39-R33
+- claim: Poincaré objected that the quanta cannot hold on any axes for a resonator with three degrees of freedom, and Planck answered that no such hypothesis existed yet.
+- class: tie
+- source: Discussion of Planck's report, same volume, 1912; edited text; first printing; p. 120 (leaf 136).
+- type: D
+- quote: "cela est impossible. / Une hypothèse des quanta pour plusieurs degrés de liberté n'a pas encore été formulée, mais je ne crois nullement impossible d'y parvenir."
+- translation: "that is impossible. / A quantum hypothesis for several degrees of freedom has not yet been formulated, but I do not think it at all impossible to reach one." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 120 (leaf 136), IMG
+- note: In person.
+
+### L39-R34
+- claim: Wien and Planck disagreed on whether coupled oscillators can remove the accumulation-time difficulty.
+- class: tie
+- source: Discussion of Planck's report, same volume, 1912; edited text; first printing; p. 126 (leaf 142).
+- type: D
+- quote: "on ne peut pas dire que le développement de cette théorie soit impossible / Je ne pense pas qu'il soit possible d'éviter la difficulté de l'absorption d'un quantum d'énergie tout entier"
+- translation: "one cannot say that the development of this theory is impossible / I do not think it possible to avoid the difficulty of the absorption of a whole quantum of energy." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 126 (leaf 142), IMG
+- note: The first quote is Wien, the second Planck.
+
+### L39-R35
+- claim: Marie Curie asked whether emission is instantaneous, and Lorentz answered that it can last many vibrations.
+- class: tie
+- source: Discussion of Planck's report, same volume, 1912; edited text; first printing; p. 128 (leaf 144).
+- type: D
+- quote: "M. Planck suppose-t-il que l'émission d'un élément d'énergie se fait de manière instantanée? / L'émission peut avoir lieu pendant un grand nombre de vibrations."
+- translation: "Does Mr Planck suppose that an element of energy is emitted instantaneously? / Emission can take place during a large number of vibrations." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 128 (leaf 144), IMG
+- note: In person.
+
+### L39-R36
+- claim: Nernst asked Planck whether the new hypothesis gives solids a vapour pressure at absolute zero, and Planck answered no.
+- class: tie
+- source: Discussion of Planck's report, same volume, 1912; edited text; first printing; p. 129 (leaf 145).
+- type: D
+- quote: "La nouvelle hypothèse de M. Planck ne rendrait-elle pas nécessaire que les atomes soient encore en mouvement au zéro absolu / La tension de vapeur devrait être nulle au zéro absolu, même si les atomes conservent de l'énergie"
+- translation: "Would Mr Planck's new hypothesis not require the atoms still to move at absolute zero / The vapour pressure should be zero at absolute zero, even if the atoms keep energy." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 129 (leaf 145), IMG
+- note: Step-5 quote confirmed (leaf 145).
+
+### L39-R37
+- claim: Kamerlingh Onnes said that the predicted vanishing of mercury's resistance would be hard to explain with the new formula.
+- class: quote
+- source: Discussion of Planck's report, same volume, 1912; edited text; first printing; p. 130 (leaf 146).
+- type: D
+- quote: "Le phénomène serait difficile à expliquer avec la nouvelle formule."
+- translation: "The phenomenon would be hard to explain with the new formula." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 130 (leaf 146), IMG
+- note: Page range of the remark 129-130.
+
+### L39-R38
+- claim: Lorentz and Planck agreed in principle that h may follow from e and the speed of light or the reverse.
+- class: tie
+- source: Discussion of Planck's report, same volume, 1912; edited text; first printing; p. 131 (leaf 147).
+- type: D
+- quote: "Je ne puis, en principe, qu'être d'accord sur ce point"
+- translation: "In principle I can only agree on this point." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, p. 131 (leaf 147), IMG
+- note: Planck's words, answering Lorentz.
+
+### L39-R39
+- claim: Nernst's suggestions at Brussels made Poincaré undertake the work.
+- class: motive
+- source: H. Poincaré, "Sur la théorie des quanta", J. de Phys. (5) 2, January 1912; first printing; p. 5 (PDF page 1).
+- type: D
+- quote: "Ce sont ces suggestions de M. Nernst qui m'ont déterminé à entreprendre ce travail, et je dois dire tout de suite que j'ai été conduit à répondre négativement à la question posée par l'éminent physicien."
+- translation: "It is these suggestions of Mr Nernst that made me undertake this work, and I must say at once that I was led to answer No to the question put by the eminent physicist." (translation by the agent)
+- edition opened: https://henripoincarepapers.univ-nantes.fr/chp/hp-pdf/hp1912jp.pdf, p. 5 (PDF page 1), IMG
+- note: Also a tie in person Nernst - Poincaré ("lors du récent Congrès de Bruxelles, M. Nernst m'avait communiqué certaines suggestions").
+
+### L39-R40
+- claim: Poincaré states that he looked for other hypotheses giving Planck's law and found a negative result.
+- class: act
+- source: H. Poincaré, "Sur la théorie des quanta", Comptes rendus 153, 1911 (sitting of 4 December 1911); first printing; p. 1103 (leaf 1113).
+- type: D
+- quote: "J'ai donc cherché, si l'on ne pouvait pas rendre compte de la loi de Planck par d'autres hypothèses et je suis arrivé à un résultat négatif."
+- translation: "So I looked for whether Planck's law could not be explained by other hypotheses, and I reached a negative result." (translation by the agent)
+- edition opened: https://archive.org/details/comptesrendusheb153acad, p. 1103 (leaf 1113), IMG
+- note: The note does not name Nernst.
+
+### L39-R41
+- claim: Poincaré states that the quantum hypothesis is the only one that leads to Planck's law.
+- class: content of a paper
+- source: H. Poincaré, "Sur la théorie des quanta", Comptes rendus 153, 1911 (sitting of 4 December 1911); first printing; p. 1107 (leaf 1117).
+- type: D
+- quote: "L'hypothèse des quanta est donc la seule qui conduise à la loi de Planck."
+- translation: "The quantum hypothesis is therefore the only one that leads to Planck's law." (translation by the agent)
+- edition opened: https://archive.org/details/comptesrendusheb153acad, p. 1107 (leaf 1117), IMG
+- note: Exact theorem under assumptions P1-P4.
+
+### L39-R42
+- claim: Poincaré states that a finite total radiation forces discontinuities like those of the quantum hypothesis.
+- class: content of a paper
+- source: H. Poincaré, "Sur la théorie des quanta", J. de Phys. (5) 2, January 1912; first printing; p. 29 (PDF page 25).
+- type: D
+- quote: "Donc, quelle que soit la loi du rayonnement, si l'on suppose que le rayonnement total est fini, on sera conduit à une fonction w présentant des discontinuités analogues à celles que donne l'hypothèse des quanta."
+- translation: "So, whatever the radiation law, if one supposes the total radiation finite, one is led to a function w with discontinuities like those of the quantum hypothesis." (translation by the agent)
+- edition opened: https://henripoincarepapers.univ-nantes.fr/chp/hp-pdf/hp1912jp.pdf, p. 29 (PDF page 25), IMG
+- note: Also under Wien's law and Planck's relation u = K nu^2 Y.
+
+### L39-R43
+- claim: Poincaré judged Planck's second theory less well confirmed than the first by this analysis.
+- class: content of a paper
+- source: H. Poincaré, "Sur la théorie des quanta", Comptes rendus 153, 1911 (sitting of 4 December 1911); first printing; p. 1108 (leaf 1118).
+- type: D
+- quote: "Cette seconde théorie est donc moins bien confirmée que la première par l'analyse qui précède."
+- translation: "This second theory is therefore less well confirmed than the first by the preceding analysis." (translation by the agent)
+- edition opened: https://archive.org/details/comptesrendusheb153acad, p. 1108 (leaf 1118), IMG
+- note: Judgement in print; no printed answer was looked for.
+
+## The reports of Jeans, Knudsen, Perrin, Nernst and Einstein
+
+### L39-M01
+- claim: Perrin's report sets counts of atoms from unlike phenomena in one table on p.249.
+- class: content of a paper
+- source: J. Perrin, Les preuves de la réalité moléculaire, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.249; first printing.
+- type: D (report, printed text)
+- quote: "On est saisi d'admiration devant le miracle de concordances aussi précises à partir de phénomènes si différents." (p.249)
+- translation: One is seized with admiration at the miracle of such precise agreements from such different phenomena.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 265, IMG
+- note: the printed table has no names or dates.
+
+### L39-M02
+- claim: Perrin proposes N = 67 x 10^22 and e = 4,3 x 10^-10, to 3 per cent.
+- class: quote
+- source: J. Perrin, Les preuves de la réalité moléculaire, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.248; first printing.
+- type: D (report, printed text)
+- quote: "Je suppose qu'on pourrait raisonnablement admettre N = 67.10^22 à peu près égale à la moyenne brute des déterminations qui peuvent prétendre à de la précision" (p.248)
+- translation: I suppose one could reasonably accept N = 67 x 10^22, about the plain mean of the determinations that can claim precision.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 264, IMG
+- note: modern N = 6,022 x 10^23; 3 per cent does not cover the 11 per cent difference.
+
+### L39-M03
+- claim: The radiation-diffusion formula on p.250 is printed with one factor inverted.
+- class: content of a paper
+- source: J. Perrin, Les preuves de la réalité moléculaire, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.250; first printing.
+- type: D (report, printed text)
+- quote: E(λ,T) = (8πch/λ^5) / (e^((ch/λT)(6πaζD/θ)) - 1) (p.250)
+- translation: none (formula).
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 266, IMG
+- note: the agent's derivation gives θ/(6πaζD).
+
+### L39-M04
+- claim: Perrin calls the reasoning of the diffusion measurement incomplete.
+- class: quote
+- source: J. Perrin, Les preuves de la réalité moléculaire, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.213; first printing.
+- type: D (report, printed text)
+- quote: "Il faudra perfectionner ce raisonnement, mais je pense que le résultat ne changera pas." (p.213, footnote)
+- translation: This reasoning will have to be improved, but I think the result will not change.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 229, IMG
+- note: see p3.
+
+### L39-M05
+- claim: Einstein told Perrin of Weiss's measurements during the discussion.
+- class: tie
+- source: J. Perrin, Les preuves de la réalité moléculaire, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.252; first printing.
+- type: D (discussion, printed text)
+- quote: "C'est ce que j'ai dit à M. Einstein il y a un instant quand il m'a informé en particulier des mesures si intéressantes de M. Weiss." (p.252)
+- translation: That is what I told Mr Einstein a moment ago when he informed me privately of Mr Weiss's very interesting measurements.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 268, IMG
+- note: Einstein's remark on Weiss is on p.251.
+
+### L39-M06
+- claim: Einstein pointed out Keesom's work to Perrin at the meeting.
+- class: tie
+- source: J. Perrin, Les preuves de la réalité moléculaire, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.221; first printing.
+- type: D (report, printed text)
+- quote: "Le travail de Keesom m'a été signalé en séance par M. Einstein, auquel j'attribuais tout le progrès fait depuis Smoluchowski." (p.221, footnote)
+- translation: Mr Einstein, to whom I attributed all the progress made since Smoluchowski, pointed out Keesom's work to me in session.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 237, IMG
+- note: the footnote was added after the session.
+
+### L39-M07
+- claim: Einstein cites Perrin's distribution experiments as a test of Boltzmann's relation.
+- class: cross-over
+- source: A. Einstein, L'état actuel du problème des chaleurs spécifiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.439; first printing.
+- type: D (discussion, printed text)
+- quote: "C'est la loi de répartition que M. Perrin a vérifiée dans ses expériences." (p.439)
+- translation: This is the distribution law that Mr Perrin verified in his experiments.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 455, IMG
+- note: use of work; Perrin does not speak.
+
+### L39-M08
+- claim: Nernst presents his two-term formula as found empirically.
+- class: content of a paper
+- source: W. Nernst, Application de la théorie des quanta à divers problèmes physico-chimiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.264; first printing.
+- type: D (report, printed text)
+- quote: "Nous avons trouvé empiriquement que la formule" (p.264)
+- translation: We have found empirically that the formula ...
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 280, IMG
+- note: with Lindemann.
+
+### L39-M09
+- claim: Nernst states that all properties of a solid become independent of temperature near absolute zero.
+- class: content of a paper
+- source: W. Nernst, Application de la théorie des quanta à divers problèmes physico-chimiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.283; first printing.
+- type: D (report, printed text)
+- quote: "Dans ce domaine toutes les propriétés, le volume par exemple, doivent devenir indépendantes de la température." (p.283)
+- translation: In this range all properties, volume for example, must become independent of temperature.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 299, IMG
+- note: none.
+
+### L39-M10
+- claim: Nernst calls his theorem a special case of a quantum law.
+- class: quote
+- source: W. Nernst, Application de la théorie des quanta à divers problèmes physico-chimiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.286; first printing.
+- type: D (report, printed text)
+- quote: "Ceci n'est autre chose que le théorème énoncé par moi il y a déjà six ans, et qui apparaît ici comme un cas particulier d'une loi plus générale dérivant de la théorie des quanta." (p.286)
+- translation: This is nothing other than the theorem that I stated six years ago, and which appears here as a special case of a more general law from quantum theory.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 302, IMG
+- note: none.
+
+### L39-M11
+- claim: Einstein denied that vanishing specific heats prove Nernst's theorem, and Nernst answered.
+- class: tie
+- source: W. Nernst, Application de la théorie des quanta à divers problèmes physico-chimiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.302; first printing.
+- type: D (discussion, printed text)
+- quote: Einstein: "on ne peut pas déduire le théorème de Nernst du fait que les chaleurs spécifiques disparaissent près du zéro absolu" (p.302). Nernst: "répond qu'il ne peut comprendre pourquoi on met en doute la possibilité d'appliquer la théorie habituelle de l'énergie potentielle" (p.303, third person).
+- translation: One cannot deduce Nernst's theorem from the vanishing of specific heats near absolute zero. / Answers that he cannot understand why the use of the usual theory of potential energy is doubted.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 318, IMG
+- note: Lorentz agrees with Einstein and withdraws a proof.
+
+### L39-M12
+- claim: Einstein judged the Nernst-Lindemann formula empirical.
+- class: quote
+- source: W. Nernst, Application de la théorie des quanta à divers problèmes physico-chimiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.299; first printing.
+- type: D (discussion, printed text)
+- quote: "je suis d'avis qu'on ne devrait pas la regarder comme autre chose qu'une formule empirique" (p.299)
+- translation: My view is that it should be regarded as nothing more than an empirical formula.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 315, IMG
+- note: Lindemann answers.
+
+### L39-M13
+- claim: Before the report, Einstein had a personal communication from Eucken and Nernst.
+- class: tie
+- source: A. Einstein, L'état actuel du problème des chaleurs spécifiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.420; first printing.
+- type: D (report, printed text)
+- quote: "D'après une communication personnelle de Eucken et Nernst" (p.420)
+- translation: According to a personal communication from Eucken and Nernst.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 436, IMG
+- note: no date.
+
+### L39-M14
+- claim: Einstein wrote that Nernst does not share their view that thermal oscillations have a range of frequencies.
+- class: tie
+- source: A. Einstein, L'état actuel du problème des chaleurs spécifiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.415; first printing.
+- type: D (report, printed text)
+- quote: "Par exemple Nernst, qui a beaucoup fait pour présenter ces questions sous une forme concrète, ne partage pas mon sentiment." (p.415, footnote)
+- translation: For example Nernst, who has done much to put these questions in concrete form, does not share my view.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 431, IMG
+- note: cites Sitzungsberichte Berl. Akad. 1911 (not opened).
+
+### L39-M15
+- claim: Einstein states that the confirmed relation gives no conclusion on the quantum hypothesis.
+- class: quote
+- source: A. Einstein, L'état actuel du problème des chaleurs spécifiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.412; first printing.
+- type: D (report, printed text)
+- quote: "de la confirmation expérimentale de la formule (1), on ne peut rien conclure quant à l'exactitude de l'hypothèse des quanta." (pp.412-413)
+- translation: From the experimental confirmation of formula (1) nothing can be concluded about the correctness of the quantum hypothesis.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 428, IMG
+- note: formula (1) links resonator energy and radiation density.
+
+### L39-M16
+- claim: Einstein puts radiation and thermal properties in one open question.
+- class: quote
+- source: A. Einstein, L'état actuel du problème des chaleurs spécifiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.419; first printing.
+- type: D (report, printed text)
+- quote: "comment doit-on modifier la Mécanique pour la mettre d'accord avec la loi du rayonnement et avec les propriétés thermiques de la matière?" (p.419)
+- translation: How must mechanics be changed to agree with the radiation law and with the thermal properties of matter?
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 435, IMG
+- note: none.
+
+### L39-M17
+- claim: Einstein names the same puzzle in radiation and in solids.
+- class: quote
+- source: A. Einstein, L'état actuel du problème des chaleurs spécifiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.428; first printing.
+- type: D (report, printed text)
+- quote: "Nous nous heurtons ici à une énigme comme nous l'avons fait à propos des mouvements thermiques dans les solides." (p.428)
+- translation: Here we meet an enigma, as we did with thermal motion in solids.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 444, IMG
+- note: none.
+
+### L39-M18
+- claim: Einstein said that all agree that quantum theory is not yet a theory in the ordinary sense.
+- class: quote
+- source: A. Einstein, L'état actuel du problème des chaleurs spécifiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.436; first printing.
+- type: D (discussion, printed text)
+- quote: "Nous sommes tous d'accord que la théorie des quanta, sous sa forme actuelle, peut être d'un emploi utile, mais ne constitue pas véritablement une théorie au sens ordinaire du mot" (p.436)
+- translation: We all agree that quantum theory in its present form can be used with profit, but is not really a theory in the ordinary sense of the word.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 452, IMG
+- note: "all agree" is Einstein's claim.
+
+### L39-M19
+- claim: Planck answered Einstein on the general validity of Boltzmann's relation.
+- class: tie
+- source: A. Einstein, L'état actuel du problème des chaleurs spécifiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.444; first printing.
+- type: D (discussion, printed text)
+- quote: "je ne crois pas qu'il y ait une définition absolument générale de la probabilité dont on puisse se servir ainsi en dehors de la dynamique classique" (p.444)
+- translation: I do not believe there is an absolutely general definition of probability that can be used in this way outside classical dynamics.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 460, IMG
+- note: an earlier exchange (p.115) is in EVIDENCE.md.
+
+### L39-M20
+- claim: Lorentz recalled an earlier talk with Einstein on a slowly shortened pendulum, and accepted Einstein's answer.
+- class: tie
+- source: A. Einstein, L'état actuel du problème des chaleurs spécifiques, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.450; first printing.
+- type: D (discussion, printed text)
+- quote: "M. Lorentz se rappelle une conversation qu'il eut avec M. Einstein il y a déjà quelque temps" ... "Ce résultat est très curieux et fait disparaître la difficulté." (p.450)
+- translation: Mr Lorentz recalls a conversation he had with Mr Einstein some time ago ... This result is very curious and removes the difficulty.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 466, IMG
+- note: the earlier talk has no date.
+
+### L39-M21
+- claim: Einstein answered Nernst in the Knudsen discussion that Maxwell's law holds for free flight although mechanics fails for oscillation.
+- class: tie
+- source: M. Knudsen, report, discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.147; first printing.
+- type: D (discussion, printed text)
+- quote: "S'il paraît certain que notre mécanique ne s'applique pas aux mouvements calorifiques oscillatoires de l'atome, il est difficile de mettre en doute la validité de la loi de partage de Maxwell pour le mouvement de progression des molécules gazeuses" (p.147)
+- translation: If it seems certain that our mechanics does not apply to the oscillatory heat motion of the atom, it is hard to doubt Maxwell's partition law for the travel of gas molecules.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 163, IMG
+- note: Nernst's remark is printed in the third person.
+
+### L39-M22
+- claim: Poincaré objected that a theory must not add one constant for each fact.
+- class: quote
+- source: J.-H. Jeans, La théorie cinétique de la chaleur spécifique, report and discussion; in La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p.77; first printing.
+- type: D (discussion, printed text)
+- quote: "Elles ne doivent pas introduire autant de constantes arbitraires qu'il y a de phénomènes à expliquer" (p.77)
+- translation: They must not introduce as many arbitrary constants as there are phenomena to explain.
+- edition opened: https://archive.org/details/lathoriedurayo00inst , leaf 93, IMG
+- note: said of Jeans's reservoirs.
+
+## The meeting, the other reports and the conclusions
+
+### L39-O01
+- claim: Solvay said at the opening that Nernst had the first idea of the meeting.
+- class: act
+- source: Solvay, Allocution, p. 1, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "c'est lui qui eut l'idée première de ce « Conseil »"
+- translation: "it is he who first had the idea of this 'Council'" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 17, label IMG
+- note: Three printed statements differ on who had the idea (Part 1.5).
+
+### L39-O02
+- claim: Nernst said at the opening that the idea came in a conversation with Solvay.
+- class: tie
+- source: Nernst, Discours, p. 10, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "l'idée de ce Conseil est venue au cours d'une conversation que j'ai eu l'honneur et le plaisir d'avoir avec M. Solvay, il y a à peu près seize mois"
+- translation: "the idea of this Council came up in a conversation that I had the honour and pleasure of having with Mr Solvay, about sixteen months ago" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 26, label IMG
+- note: No date is printed for the conversation; 'à peu près seize mois' is Nernst's count.
+
+### L39-O03
+- claim: Lorentz said that Solvay's initiative brought the meeting about.
+- class: act
+- source: Lorentz, Discours d'ouverture, p. 8, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "M. Solvay, dont la généreuse initiative a provoqué cette réunion"
+- translation: "Mr Solvay, whose generous initiative brought about this meeting" (translation by the agent where the original is French)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 24, label IMG
+- note: Competes with Solvay p. 1 and Nernst p. 10.
+
+### L39-O04
+- claim: The list of the Council has 18 members present, 3 secretaries and 2 collaborators; Rayleigh and van der Waals are members by name only.
+- class: act
+- source: 'Conseil de physique' list, unnumbered page, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: H
+- quote: "none (list)"
+- translation: "none" (translation by the agent where the original is French)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 15, label IMG
+- note: Count made by the agent from the list.
+
+### L39-O05
+- claim: Solvay closed the meeting with an address dated 3 November 1911 and said that the general difficulties were not settled.
+- class: quote
+- source: Solvay, Allocution finale, p. 455-456, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "vous n'aurez pas tranché les difficultés générales"
+- translation: "you will not have settled the general difficulties" (translation by the agent where the original is French)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaves 471-472, label IMG
+- note: Not in the chapter entry.
+
+### L39-O06
+- claim: Solvay reported a general wish to meet again in 1913 and said that he would invite.
+- class: act
+- source: Solvay, Allocution finale, p. 455-456, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "conformément à un vœu général qui existe, je pense, nous pourrons nous réunir à nouveau en 1913 et [p. 456] je me ferai un plaisir de vous y inviter"
+- translation: "in line with a general wish that exists, I think, we shall be able to meet again in 1913, and I shall be pleased to invite you" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaves 471-472, label IMG
+- note: A wish, not yet a fixed meeting.
+
+### L39-O07
+- claim: Lorentz thanked the secretaries for a difficult task and declared the meeting closed; the volume does not define the task.
+- class: act
+- source: Lorentz, p. 456, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "MM. les Secrétaires qui ont eu à remplir et à mener à bien une tâche difficile"
+- translation: "the Secretaries, who had a difficult task to fill and to complete" (translation by the agent where the original is French)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 472, label IMG
+- note: No editors' note states who wrote the discussions, who translated or who revised. Do not say that the secretaries wrote them down.
+
+### L39-O08
+- claim: Brillouin said that physics and chemistry would certainly have to take in a discontinuity.
+- class: quote
+- source: Conclusions générales, p. 451-452, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "Il semble désormais bien certain qu'il faudra introduire dans nos conceptions physiques et chimiques une discontinuité"
+- translation: "It now seems quite certain that we must bring a discontinuity into our physical and chemical conceptions" (translation by the agent where the original is French)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaves 467-468, label IMG
+- note: One speaker's view; no vote.
+
+### L39-O09
+- claim: Poincaré added a footnote after his return to Paris: his calculations gave a negative result.
+- class: act
+- source: Poincaré, note, p. 453, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "J'ai, à mon retour à Paris, essayé des calculs dans cette direction : ils m'ont conduit à un résultat négatif."
+- translation: "On my return to Paris I tried calculations in this direction: they led me to a negative result." (translation by the agent where the original is French)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 469, label IMG
+- note: Proof that the printed discussion holds later text. The note has no date.
+
+### L39-O10
+- claim: Onnes reported that the resistance of mercury falls very fast, almost a discontinuity, a little below the boiling point of helium.
+- class: content of a paper
+- source: Kamerlingh Onnes, Sur les résistances électriques, p. 309, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "diminution très rapide et presque une discontinuité"
+- translation: "a very rapid decrease, almost a discontinuity" (translation by the agent where the original is French)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 325, label IMG
+- note: The word 'superconductivity' is not used.
+
+### L39-O11
+- claim: In the discussion Langevin asked whether other properties change too, and Onnes answered that he could not yet say; Onnes's printed paper of 25 November 1911 names this exchange and dates it 2 November 1911.
+- class: tie
+- source: Kamerlingh Onnes, KNAW Proc. 14 II, Comm. 124c, p. 818-821 (communicated 25 November 1911); discussion pp. 310-312 of the French volume
+- type: D
+- quote: "During the discussion initiated by the communication of these results to the Brussels “Conseil Solvay” (2 Nov. 1911) M. LANGEVIN asked"
+- translation: "(English original of the translated Proceedings)" (translation by the agent where the original is French)
+- edition opened: https://archive.org/details/p2proceedingsofs14akad leaves 272-277, label IMG
+- note: The experiments were planned when the effect was seen; do not say that Langevin caused them.
+
+### L39-O12
+- claim: Einstein objected to Sommerfeld that T - U is not zero for a free particle; Sommerfeld answered that he did not want to state a principle for all cases.
+- class: tie
+- source: Discussion, p. 373-374, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "Je suis très éloigné de vouloir énoncer un principe applicable dans tous les cas."
+- translation: "I am very far from wanting to state a principle that applies in all cases." (translation by the agent where the original is French)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaves 389-390, label IMG
+- note: Both pages compared with the images.
+
+### L39-O13
+- claim: Lorentz said that Sommerfeld's idea would meet difficulties if applied generally.
+- class: quote
+- source: Discussion, p. 375, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "on rencontrerait des difficultés si l'on voulait appliquer l'idée fondamentale de M. Sommerfeld d'une manière générale"
+- translation: "one would meet difficulties if one wanted to apply Mr Sommerfeld's basic idea generally" (translation by the agent where the original is French)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 391, label IMG
+- note: none
+
+### L39-O14
+- claim: Langevin said that Planck's and Sommerfeld's statements seemed to him deeply different.
+- class: quote
+- source: Discussion, p. 375-376, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "les deux choses me semblent profondément différentes"
+- translation: "the two things seem to me deeply different" (translation by the agent where the original is French)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 392, label IMG
+- note: Sommerfeld agreed about the difficulty (p. 376).
+
+### L39-O15
+- claim: Einstein showed another route to Sommerfeld's X-ray result, so that agreement with experiment would not be taken as support for the hypothesis.
+- class: quote
+- source: Discussion, p. 381-382, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "pour qu'on ne croie pas trouver directement dans l'accord avec l'expérience une justification de l'hypothèse"
+- translation: "so that no one thinks that agreement with experiment directly justifies the hypothesis" (translation by the agent where the original is French)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 397, label IMG
+- note: none
+
+### L39-O16
+- claim: Marie Curie said that the Council's discussions showed links between the molecular phenomena and that radioactivity is a world apart.
+- class: quote
+- source: Discussion, p. 385, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "Les phénomènes radioactifs forment un monde à part"
+- translation: "Radioactive phenomena form a world apart" (translation by the agent where the original is French)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 401, label IMG
+- note: Full passage in Part 7.2.
+
+### L39-O17
+- claim: Langevin's discussion: Wien, Einstein and Hasenöhrl put points and Langevin answered each.
+- class: tie
+- source: Discussion, p. 405-406, in Langevin and M. de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912; first printing.
+- type: D
+- quote: "Il serait intéressant d'appliquer le calcul précédent au cas d'un électron seul dans le champ magnétique." (Einstein)
+- translation: "It would be interesting to apply the preceding calculation to the case of a single electron in the magnetic field." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaves 421-422, label IMG
+- note: Edited text.
+
+### L39-O18
+- claim: Solvay founded the Institut international de physique on 1 May 1912.
+- class: date
+- source: Atomes et électrons (third Council), Paris, Gauthier-Villars, 1923; first printing
+- type: D
+- quote: "l'Institut international de Physique fondé par Ernest Solvay, le 1er mai 1912"
+- translation: "the International Institute of Physics founded by Ernest Solvay on 1 May 1912" (translation by the agent where the original is French)
+- edition opened: https://solvayinstitutes.be/wp-content/uploads/2025/10/Proceedings-Physics-1921.pdf front pages, label OCR
+- note: Also Berends 2015 and Marage and Wallenborn (secondary).
+
+### L39-O19
+- claim: A German edition edited by A. Eucken was printed at Halle in 1914, with additions by Sommerfeld dated July 1913.
+- class: act
+- source: Deutsche Nationalbibliothek, table of contents of Die Theorie der Strahlung und der Quanten, Halle, Knapp, 1914
+- type: R
+- quote: "Zusätze zur deutschen Ausgabe (Juli 1913)"
+- translation: "Additions to the German edition (July 1913)" (translation by the agent where the original is French)
+- edition opened: https://d-nb.info/365613061/04, label IMG
+- note: Table of contents only; the text was not read. Do not quote German text.
+
+### L39-O20
+- claim: Lorentz credited the hypothesis of energy elements first to Planck and named Einstein and Nernst as appliers.
+- class: quote
+- source: Lorentz, Discours d'ouverture, p. 7, in La théorie du rayonnement et les quanta, 1912; first printing.
+- type: D
+- quote: "la belle hypothèse des éléments d'énergie, émise pour la première fois par M. Planck et appliquée à de nombreux phénomènes par M. Einstein, M. Nernst et d'autres"
+- translation: "the fine hypothesis of energy elements, put forward for the first time by Mr Planck and applied to many phenomena by Mr Einstein, Mr Nernst and others" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 23, label IMG
+- note: none.
+
+### L39-O21
+- claim: In the closing discussion Poincaré agreed with Nernst's proposal to try a changed mechanics first.
+- class: tie
+- source: Conclusions générales, p. 453, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "il vaudra mieux essayer de la voie proposée par M. Nernst"
+- translation: "it will be better to try the way proposed by Mr Nernst" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 469, label IMG
+- note: Poincaré's note on the same page reports a negative result (O09).
+
+### L39-O22
+- claim: Brillouin answered that the discontinuity is real and new, after Poincaré wished to try Nernst's way before admitting it.
+- class: tie
+- source: Conclusions générales, p. 453-454, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "Je crois bien que c'est réellement une discontinuité nouvelle qui s'impose à nos réflexions."
+- translation: "I do believe that it is really a new discontinuity that forces itself on our thought." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaves 469-470, label IMG
+- note: That Brillouin replies to Poincaré is read from the order and content; no name is printed in the reply.
+
+### L39-O23
+- claim: Langevin said that electromagnetic theory already holds a change of mass like the one Nernst proposes.
+- class: tie
+- source: Conclusions générales, p. 454, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "Dans la théorie électro-magnétique, il intervient déjà une variation de la masse analogue à celle que propose M. Nernst."
+- translation: "In electromagnetic theory there is already a change of mass like the one Mr Nernst proposes." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 470, label IMG
+- note: none.
+
+### L39-O24
+- claim: Poincaré put three questions to Sommerfeld and Sommerfeld answered them.
+- class: tie
+- source: Discussion, p. 373-374, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "Comment ce choix doit-il être fait?"
+- translation: "How is this choice to be made?" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaves 389-390, label IMG
+- note: The question is about the constant in U.
+
+### L39-O25
+- claim: Brillouin asked with respect to which axes the kinetic energy is counted and Sommerfeld answered.
+- class: tie
+- source: Discussion, p. 375, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "par rapport à quels axes doit-elle être évaluée?"
+- translation: "with respect to which axes is it to be evaluated?" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 391, label IMG
+- note: none.
+
+### L39-O26
+- claim: Sommerfeld agreed with Langevin that his hypothesis is hard to reconcile with Planck's.
+- class: tie
+- source: Discussion, p. 376, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "Je suis complètement d'accord avec M. Langevin"
+- translation: "I agree completely with Mr Langevin" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 392, label IMG
+- note: none.
+
+### L39-O27
+- claim: Lorentz and Langevin raised the theory of impact and Sommerfeld answered in a signed note.
+- class: tie
+- source: Discussion, p. 376-377, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "la durée du choc de deux sphères élastiques diminue à mesure que la vitesse de rencontre augmente"
+- translation: "the duration of the impact of two elastic spheres falls as the speed of meeting rises" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaves 392-393, label IMG
+- note: Lorentz's words are IMG; Sommerfeld's note p. 377 was read in machine text.
+
+### L39-O28
+- claim: Rutherford asked for the lowest voltage that gives X-rays and Sommerfeld answered with Dember's 250 volts.
+- class: tie
+- source: Discussion, p. 377-378, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "M. Dember (Deutsche physik. Gesellsch., 13 juillet 1911) a pu observer des rayons de Röntgen très mous produits par l'arrêt de rayons cathodiques émis sous 250 volts."
+- translation: "Mr Dember was able to observe very soft X-rays produced by stopping cathode rays emitted at 250 volts." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaves 393-394, label IMG
+- note: Compare the number with the page image before use.
+
+### L39-O29
+- claim: Marie Curie and Poincaré exchanged on circulating electrons and radiation.
+- class: tie
+- source: Discussion, p. 385, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "Si les électrons sont animés d'un mouvement circulaire avant d'être expulsés, pourquoi ne produisent-ils pas de radiation?"
+- translation: "If the electrons move in circles before being expelled, why do they produce no radiation?" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 401, label IMG
+- note: Marie Curie answers on the same page.
+
+### L39-O30
+- claim: Rutherford and Marie Curie discussed how beta particles lose speed, and Sommerfeld answered in a note.
+- class: tie
+- source: Discussion, p. 387, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "Comme Mme Curie l'a remarqué, les particules bêta éprouvent certainement une diminution graduelle de vitesse"
+- translation: "As Madame Curie remarked, beta particles certainly undergo a gradual loss of speed" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 403, label IMG
+- note: Greek letter written out.
+
+### L39-O31
+- claim: Einstein, Planck and Lorentz discussed Sommerfeld's photoelectric theory and Sommerfeld answered Lorentz on the sign of the action.
+- class: tie
+- source: Discussion, p. 390-391, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "Ai-je eu raison de comprendre que les résultats trouvés plus tard pour les cas n > n0 et n < n0 dépendent en partie de ce choix du signe algébrique de l'action ?"
+- translation: "Was I right to understand that the results found later for n > n0 and n < n0 depend in part on this choice of the algebraic sign of the action?" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaves 406-407, label IMG
+- note: none.
+
+### L39-O32
+- claim: Lindemann, a secretary, spoke in the discussion and proposed a route from Thomson's atom; Sommerfeld answered.
+- class: tie
+- source: Discussion, p. 391-392, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "M. Lindemann remarque que la formule [...] peut être déduite aussi du modèle d'atome de Thomson."
+- translation: "Mr Lindemann remarks that the formula can also be derived from Thomson's model of the atom." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaves 407-408, label OCR
+- note: Shows that a secretary also spoke.
+
+### L39-O33
+- claim: Nernst asked whether the law applies to the impact of two atoms; Sommerfeld said he was in doubt.
+- class: tie
+- source: Discussion, p. 392, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "Je suis jusqu'à présent dans le doute à ce sujet."
+- translation: "So far I am in doubt on this." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 408, label OCR
+- note: none.
+
+### L39-O34
+- claim: Wien answered Poincaré's action-reaction question with electromagnetic momentum.
+- class: tie
+- source: Discussion, p. 374, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "serait sauvegardé en tenant compte des quantités de mouvement électromagnétiques"
+- translation: "would be saved by taking account of the electromagnetic momenta" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 390, label IMG
+- note: none.
+
+### L39-O35
+- claim: Hasenöhrl asked whether the formula from statistical mechanics must be changed with an action element, and Langevin answered; Poincaré added a remark.
+- class: tie
+- source: Discussion de Langevin, p. 405-406, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "en introduisant l'élément d'action, ne faut-il pas retoucher la formule ?"
+- translation: "in bringing in the element of action, must the formula not be revised?" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaves 421-422, label IMG
+- note: Edited text.
+
+### L39-O36
+- claim: Wien proposed Planck's energy elements in place of Sommerfeld's form, and Langevin answered.
+- class: tie
+- source: Discussion de Langevin, p. 405, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "il me semble plus simple d'adopter, au lieu de l'interprétation de Sommerfeld, celle des éléments d'énergie de Planck"
+- translation: "it seems to me simpler to take Planck's energy elements instead of Sommerfeld's reading" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 421, label IMG
+- note: Agent's check: the two do not give the same size (factor 12).
+
+### L39-O37
+- claim: Sommerfeld said that E. Meyer let him use unpublished fluctuation results on gamma rays.
+- class: cross-over
+- source: Sommerfeld, report, p. 336, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "je lui suis très reconnaissant de m'avoir autorisé à utiliser ici ses résultats"
+- translation: "I am very grateful to him for allowing me to use his results here" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 352, label OCR
+- note: Credit.
+
+### L39-O38
+- claim: Sommerfeld said that he and Debye would publish a work on the photoelectric effect.
+- class: tie
+- source: Sommerfeld, report, p. 345, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "Mon ami P. Debye et moi nous sommes placés à ce point de vue dans un travail qui sera publié prochainement."
+- translation: "My friend P. Debye and I have taken this point of view in a work to be published soon." (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 361, label IMG
+- note: Credit.
+
+### L39-O39
+- claim: Sommerfeld said that the meeting caused him to publish his ideas early.
+- class: quote
+- source: Sommerfeld, report, p. 320, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "la réunion actuelle n'avait provoqué leur publication prématurée"
+- translation: "(had not) the present meeting caused their premature publication" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 336, label IMG
+- note: Statement of the author about the date of his work.
+
+### L39-O40
+- claim: Sommerfeld said that his earlier Munich paper set E_k tau equal to h.
+- class: act
+- source: Sommerfeld, report, p. 329, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "j'employais le produit de E_k par tau et je le posais égal à h"
+- translation: "I used the product of E_k and tau and set it equal to h" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 345, label IMG
+- note: Earlier view of the author.
+
+### L39-O41
+- claim: Sommerfeld proposed to see the existence of molecules as a consequence of the action element.
+- class: quote
+- source: Sommerfeld, report, p. 363, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "en considérant l'existence des molécules comme une conséquence de l'existence d'un élément d'action"
+- translation: "by seeing the existence of molecules as a consequence of the existence of an element of action" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaf 379, label IMG
+- note: His proposal; not agreed by the meeting.
+
+### L39-O42
+- claim: Onnes's report names earlier measurements made with Clay.
+- class: tie
+- source: Kamerlingh Onnes, Sur les résistances électriques, p. 304-306, in La théorie du rayonnement et les quanta, Paris, 1912; first printing.
+- type: D
+- quote: "avec la collaboration de M. Clay"
+- translation: "with the collaboration of Mr Clay" (translation by the agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst, leaves 320-322, label IMG
+- note: Credit; Comm. of Leiden not opened.
+
+## The organisation, lives, ties and images
+
+### L39-V01
+- claim: Nernst told the Council that the idea of it came in a conversation with Solvay about sixteen months before.
+- class: act
+- source: W. Nernst, speech, in Langevin and de Broglie (eds.), La théorie du rayonnement et les quanta, Paris, Gauthier-Villars, 1912, p. 10; first printing.
+- type: D
+- quote: "Je voudrais rappeler que l’idée de ce Conseil est venue au cours d’une conversation que j’ai eu l’honneur et le plaisir d’avoir avec M. Solvay, il y a à peu près seize mois"
+- translation: "I would like to recall that the idea of this Council came in the course of a conversation that I had the honour and pleasure to have with Mr Solvay, about sixteen months ago" (agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst leaf 26, IMG
+- note: compare V12.
+
+### L39-V02
+- claim: Planck wrote to Nernst on 11 June 1910 that for ten years nothing in physics had excited him as the quanta of action had.
+- class: quote
+- source: letter Planck to Nernst, 11 June 1910, copy by J. Pelseneer (p. 7), quoted by G. Bacciagaluppi and A. Valentini, Quantum Theory at the Crossroads, ch. 1, footnote.
+- type: D (copy)
+- quote: "dass mich seit 10 Jahren im Grunde nichts in der Physik so ununterbrochen an-, er-, und aufregt wie diese Wirkungsquanten"
+- translation: "that for ten years basically nothing in physics has stirred me, excited me and agitated me so without interruption as these quanta of action" (agent)
+- edition opened: https://arxiv.org/abs/quant-ph/0609184 (PDF p. 23), SEC
+- note: the original letter is lost.
+
+### L39-V03
+- claim: In the same letter Planck judged that the time was early, because few physicists took the question seriously.
+- class: quote
+- source: Planck to Nernst, 11 June 1910, French translation in P. Marage and G. Wallenborn, note 10 (from Pelseneer pp. 2-3).
+- type: D (translation)
+- quote: "l'urgence et l'importance de ces questions sont loin d'être suffisamment reconnues. [...] Il n'y a, je pense, sauf nous, qu'Einstein, Lorentz, W. Wien et Larmor qui s'intéressent sérieusement à la chose."
+- translation: "the urgency and importance of these questions are far from sufficiently recognised. [...] There is, I think, apart from ourselves, only Einstein, Lorentz, W. Wien and Larmor who take a serious interest in the matter." (agent)
+- edition opened: https://pierre.marage.web.ulb.be/Conseils%20Solvay%20-%20Hist.%20Sc.%20Bq.pdf, SEC
+- note: German not obtained.
+
+### L39-V04
+- claim: Nernst first met Solvay on the plan early in July 1910 at Robert Goldschmidt's house in Brussels.
+- class: date
+- source: F. A. Berends and F. Lambert, "Einstein's witches' sabbath", Europhysics News 42/5 (2011) 15-17.
+- type: H
+- quote: quote not obtained word for word; the ULB exhibit says "une première rencontre entre Solvay et Nernst début juillet 1910, dans la maison de Robert Goldschmidt"
+- translation: "a first meeting between Solvay and Nernst at the beginning of July 1910, in Robert Goldschmidt's house" (agent)
+- edition opened: http://ladigitheque.ulb.ac.be/exhibits/show/sommet/origines/philanthrope, SEC
+- note: the same exhibit says Nernst had known Solvay for about ten years.
+
+### L39-V05
+- claim: On 26 July 1910 Nernst sent Solvay the plan with an invitation letter that Solvay had only to sign, and asked not to be named as the initiator.
+- class: act
+- source: Berends and Lambert 2011; ULB items/show/704 (letter, German).
+- type: H
+- quote: quote not obtained (the letter PDF was not opened)
+- translation: none
+- edition opened: https://www.europhysicsnews.org/articles/epn/pdf/2011/05/epn2011425p15.pdf, SEC
+- note: A. Schirrmacher, Physik Journal 11 (2012) 1, quotes from the letter: "dass das Konzil, [...] einen Markstein in der Geschichte der Wissenschaft bedeuten wird".
+
+### L39-V06
+- claim: The invitation of 15 June 1911 announces that Solvay will open the Council with a summary of his own study of gravity.
+- class: content of a paper
+- source: E. Solvay, "Invitation à un Conseil scientifique international ...", Brussels, 15 June 1911, confidential; copy sent to Poincaré.
+- type: D
+- quote: "ayant fait de longue date une étude générale de la gravité en vue d'en tirer des conséquences sur la constitution de la matière et de l'énergie, je me propose d'en communiquer un résumé à la séance d'ouverture"
+- translation: "having long made a general study of gravity in order to draw from it consequences on the constitution of matter and energy, I propose to communicate a summary of it at the opening session" (agent)
+- edition opened: https://www.numericana.com/fame/invitation.htm, SEC (transcription)
+- note: a copy is in ULB, Fonds Langevin, items/show/1612 (not opened).
+
+### L39-V07
+- claim: Solvay offered each member 1000 francs for travel, and replies went to Nernst in Berlin.
+- class: act
+- source: the same invitation.
+- type: D
+- quote: "j'offre à chacun d'eux une indemnité de 1000 francs pour frais de voyage"
+- translation: "I offer each of them an allowance of 1000 francs for travel expenses" (agent)
+- edition opened: https://www.numericana.com/fame/invitation.htm, SEC
+- note: none.
+
+### L39-V08
+- claim: Rayleigh and van der Waals are printed as official members who did not attend.
+- class: act
+- source: proceedings, page "Conseil de physique".
+- type: D
+- quote: "Lord Rayleigh, de Londres, et le professeur J.-D. van der Waals, d’Amsterdam, ont également participé officiellement au Conseil, mais sans y assister."
+- translation: "Lord Rayleigh, of London, and Professor J. D. van der Waals, of Amsterdam, also took part officially in the Council, but without attending it." (agent)
+- edition opened: https://archive.org/details/lathoriedurayo00inst leaf 15, IMG
+- note: Larmor, Schuster and J. J. Thomson were invited and did not take part (EPN 2011, H).
+
+### L39-V09
+- claim: Rayleigh's letter to Nernst is printed in the proceedings without a date and without a reason for his absence.
+- class: tie
+- source: proceedings, pp. 49-50.
+- type: D
+- quote: "Ayant eu l’honneur d’être invité à faire partie de la Conférence de Bruxelles, le moins que je puisse faire est de communiquer mon opinion, bien que je craigne de ne pouvoir ajouter que peu de chose à ce qui a déjà été dit sur le sujet."
+- translation: "Having had the honour of being invited to take part in the Brussels conference, the least I can do is to communicate my opinion, although I fear that I can add little to what has already been said on the subject." (agent)
+- edition opened: leaves 65-66, IMG
+- note: the language reason is Lambert and Berends (H, their source not seen).
+
+### L39-V10
+- claim: The members stayed at the Hotel Metropole as Solvay's guests and met there, except one meeting at the Institute of Physiology.
+- class: act
+- source: E. Rutherford, "Conference on the Theory of Radiation", Nature 88 (16 November 1911) 82-83; first printing.
+- type: D
+- quote: "The members were the guests of Mr. Solvay at the Hotel Metropole, and with the exception of one meeting at the Physiological Institute, founded by Mr. Solvay, the meetings took place in one of the reception-rooms of the hotel."
+- translation: none
+- edition opened: https://archive.org/details/sim_nature-uk_1911-11-16_88_2194 leaf 13, IMG
+- note: none.
+
+### L39-V11
+- claim: Rutherford reported that the members dined together and that the talk led to a much clearer understanding of the points at issue.
+- class: quote
+- source: the same report, p. 83.
+- type: D
+- quote: "all the members were staying at the same hotel and dined together. The interchange of views on many problems of modern physics was a feature of the occasion, and led to a much clearer understanding of the points at issue."
+- translation: none
+- edition opened: leaf 14, IMG
+- note: compare V17 and V19.
+
+### L39-V12
+- claim: Rutherford's printed report gives the inception of the Council to Solvay.
+- class: motive
+- source: the same report.
+- type: D
+- quote: "The inception of this \"conseil scientifique\" was due to Mr. Ernest Solvay"
+- translation: none
+- edition opened: leaf 13, IMG
+- note: compare V01. A public report; the invitation does not name Nernst as initiator either.
+
+### L39-V13
+- claim: At the close Solvay invited the members to meet again in Brussels in 1913.
+- class: act
+- source: the same report, p. 83.
+- type: D
+- quote: "At the close of the meetings, Mr. Solvay invited the conference to meet again in Brussels in 1913."
+- translation: none
+- edition opened: leaf 14, IMG
+- note: the second council met in 1913.
+
+### L39-V14
+- claim: Einstein wrote on 7 November 1911 that Lorentz chaired with incomparable tact.
+- class: quote
+- source: Einstein to H. Zangger, 7 November 1911, quoted by C. Beenakker (Leiden).
+- type: D (translation)
+- quote: "H. A. Lorentz chaired the meeting with incomparable tact and unbelievable virtuosity. He speaks all three languages equally well and has a unique scientific acumen."
+- translation: the page's
+- edition opened: https://lorentz.leidenuniv.nl/history/Solvay/solvay.html, SEC
+- note: Collected Papers vol. 5, Doc. 303, not opened.
+
+### L39-V15
+- claim: Einstein called Lorentz a living work of art and judged Lorentz the most intelligent theorist present.
+- class: quote
+- source: Einstein to Zangger, 15 November 1911, German as quoted by N. Straumann, arXiv:1109.3785.
+- type: D
+- quote: "ein Wunder von Intelligenz und feinem Takt. Ein lebendiges Kunstwerk. Er ist nach meiner Meinung immer noch der intelligendeste unter den anwesenden Theoretikern gewesen"
+- translation: "a marvel of intelligence and fine tact. A living work of art. In my opinion he was still the most intelligent among the theorists present" (agent)
+- edition opened: https://arxiv.org/abs/1109.3785, SEC
+- note: spelling "intelligendeste" as quoted there.
+
+### L39-V16
+- claim: Einstein wrote that Planck held to wrong preconceptions and that Poincare was negative and showed little grasp of the situation.
+- class: quote
+- source: Einstein to Zangger, 15 November 1911, English in Straumann.
+- type: D (translation)
+- quote: "Planck stuck stubbornly to some undoubtedly wrong preconceptions" / "Poincaré was simply negative in general, and, all his acumen notwithstanding, he showed little grasp of the situation"
+- translation: Straumann's source
+- edition opened: https://arxiv.org/abs/1109.3785, SEC
+- note: a private letter; German not obtained. Marage gives 16 November.
+
+### L39-V17
+- claim: Einstein wrote to Besso that the congress resembled lamentations on the ruins of Jerusalem and that nothing positive came out of it.
+- class: quote
+- source: Einstein to M. Besso, 26 December 1911 (Collected Papers vol. 5, Doc. 331), English in Straumann.
+- type: D (translation)
+- quote: "the congress in Brussels resembled the lamentations on the ruins of Jerusalem" / "nothing positive came out of it"
+- translation: Straumann's
+- edition opened: https://arxiv.org/abs/1109.3785, SEC
+- note: German not opened.
+
+### L39-V18
+- claim: Einstein wrote to Marie Curie on 23 November 1911 that he was lucky to have met her at Brussels, and greeted Langevin and Perrin.
+- class: tie
+- source: Einstein to M. Curie, Prague, 23 November 1911, translation by B. Schwarzschild, Physics Today (2005).
+- type: D (translation)
+- quote: "I consider myself lucky to have made your personal acquaintance in Brussels."
+- translation: Schwarzschild
+- edition opened: https://physicstoday.aip.org/letters/albert-einstein-to-marie-curie-1, SEC
+- note: German not opened.
+
+### L39-V19
+- claim: Lindemann wrote on 4 November 1911 that the meeting left the field deeper in the mire, and that Einstein had made the most impression on him except perhaps Lorentz.
+- class: quote
+- source: F. A. Lindemann to his father, 4 November 1911, quoted by C. Beenakker.
+- type: D
+- quote: "The discussions were most interesting but the result is that we seem to be getting deeper into the mire than ever. On every side there seem to be contradictions. [..] I got on very well with Einstein, who made the most impression on me here except perhaps Lorentz."
+- translation: none
+- edition opened: https://lorentz.leidenuniv.nl/history/Solvay/solvay.html, SEC
+- note: printed in R. W. Clark's Einstein biography (not opened).
+
+### L39-V20
+- claim: Rutherford wrote to W. H. Bragg that the continental physicists did not seem interested in a physical idea of the basis of Planck's theory.
+- class: quote
+- source: Rutherford to Bragg, late 1911, printed in A. S. Eve, Rutherford (1939), p. 208, quoted by H. Kragh, RePoSS 9.
+- type: D
+- quote: "I was rather struck in Brussels by the fact that the continental people do not seem to be in the least interested to form a physical idea of the basis of Planck's theory."
+- translation: none
+- edition opened: https://css.au.dk/fileadmin/reposs/reposs-009.pdf, SEC
+- note: Eve not opened.
+
+### L39-V21
+- claim: Poincare recommended Einstein to Pierre Weiss in November 1911 as one of the most original minds he had known.
+- class: quote
+- source: Poincare to P. Weiss, November 1911 (date queried), Archives Henri Poincare no. 1895.
+- type: D (copy)
+- quote: "M. Einstein est un des esprits les plus originaux que j'aie connus"
+- translation: "Mr Einstein is one of the most original minds that I have known" (agent)
+- edition opened: https://perso.ens-lyon.fr/pierre.lescanne/TEXTS/pensees.html, SEC
+- note: record https://henripoincarepapers.univ-nantes.fr/corresphp/ajax.php?id=1895 (REC).
+
+### L39-V22
+- claim: Marie Curie recommended Einstein to Weiss on 17 November 1911 and cited what she had seen at Brussels.
+- class: quote
+- source: M. Curie to P. Weiss, 17 November 1911, ETH-Bibliothek Hs 304:1101 (transcript).
+- type: D (translation)
+- quote: "In Brussels, where I participated in a scientific conference in which Mr. Einstein also took part, I was able to appreciate the clarity of his mind, the extent of his documentation and the depth of his knowledge."
+- translation: on the page, translator not named
+- edition opened: https://hezhigang.github.io/2022/07/17/recommendation-letters-for-Albert-Einstein/ , SEC
+- note: the French original not opened; ETH short portrait confirms the letter and its date.
+
+### L39-V23
+- claim: Lorentz wrote to Solvay on 4 January 1912 that exchange of ideas among research workers is very fruitful.
+- class: quote
+- source: Lorentz to Solvay, 4 January 1912, quoted by C. Beenakker.
+- type: D (translation)
+- quote: "the exchange of ideas among those who practice research is very fruitful"
+- translation: the page's
+- edition opened: https://lorentz.leidenuniv.nl/history/Solvay/solvay.html, SEC
+- note: none.
+
+### L39-V24
+- claim: Poincare presented his note on the theory of quanta to the Academy on 4 December 1911, four weeks and three days after the Council ended.
+- class: date
+- source: H. Poincaré, "Sur la théorie des quanta", Comptes rendus 153 (1911) 1103-1108; first printing.
+- type: D
+- quote: "L’hypothèse des quanta est donc la seule qui conduise à la loi de Planck."
+- translation: "The hypothesis of quanta is therefore the only one that leads to Planck's law." (agent)
+- edition opened: https://henripoincarepapers.univ-nantes.fr/chp/hp-pdf/hp1911crb.pdf, pp. 1103 and 1107, IMG
+- note: p. 1103 also: "J’ai donc cherché, si l’on ne pouvait pas rendre compte de la loi de Planck par d’autres hypothèses et je suis arrivé à un résultat négatif." The mathematics belongs to the paper tasks.
+
+### L39-V25
+- claim: The group photograph of 1911 was made by Benjamin Couprie (born 1875, died 1962).
+- class: act
+- source: Wikimedia Commons Creator page and file page; FOMU Directory of Belgian photographers.
+- type: H
+- quote: quote not obtained (record fields only)
+- translation: none
+- edition opened: https://commons.wikimedia.org/wiki/Creator:Benjamin_Couprie, REC
+- note: protected in the EU until the end of 2032; the book cannot use it.
+
+### L39-V26
+- claim: Solvay's head in the published photograph was added afterwards.
+- class: act
+- source: Straumann, arXiv:1109.3785, caption note; Lambert and Berends (2019), Fig. 1 caption.
+- type: H
+- quote: "Solvay was not present at the time the photo was taken; his photo was pasted onto this one for the official release"
+- translation: none
+- edition opened: https://arxiv.org/abs/1109.3785, SEC
+- note: "not present" and "retouched to seat him" are the two wordings; no document of 1911 seen.
+
+### L39-V27
+- claim: The newspaper attack on Marie Curie began on 4 November 1911, while the members were still in Brussels.
+- class: date
+- source: AIP, Marie Curie exhibit, "scandal", on Le Journal of 4 November 1911.
+- type: H
+- quote: quote not obtained
+- translation: none
+- edition opened: https://history.aip.org/exhibits/curie/scandal1.htm, SEC
+- note: one row only; no private detail is needed.
+
+### L39-V28
+- claim: Hasenoehrl was killed on 7 October 1915 at Folgaria on the Italian front.
+- class: date
+- source: University of Vienna archive, "650 plus", Fritz Hasenoehrl.
+- type: H
+- quote: "Fritz Hasenöhrl, der leider 1915 an der italienischen Front gefallen ist"
+- translation: "Fritz Hasenoehrl, who unfortunately fell in 1915 on the Italian front" (agent)
+- edition opened: https://geschichte.univie.ac.at/en/persons/fritz-hasenoehrl, SEC
+- note: dates on the same page: 30.11.1874-07.10.1915.
+
+### L39-V29
+- claim: Einstein, aged 32, was the youngest member; the secretary Lindemann, aged 25, was younger.
+- class: act
+- source: proceedings member list (leaf 15) with birth years from reference works.
+- type: H
+- quote: quote not obtained (computed)
+- translation: none
+- edition opened: leaf 15, IMG for the list
+- note: Einstein born 14 March 1879; Lindemann born 1886.
+
+### L39-V30
+- claim: Einstein answered the invitation by writing to Nernst that Nernst was the heart and soul of the undertaking.
+- class: tie
+- source: Einstein to Nernst, date not given in the extract; French translation in F. Lambert and F. Berends, Vous avez dit : sabbat de sorcières ?, EDP, 2019, ch. 1, note 24.
+- type: D (translation)
+- quote: "Je trouve l'entreprise extrêmement intéressante ; il n'y a aucun doute dans mon esprit que vous en êtes le cœur et l'âme."
+- translation: "I find the undertaking extremely interesting; there is no doubt in my mind that you are its heart and soul." (agent)
+- edition opened: https://api.pageplace.de/preview/DT0400.9782759824045_A42783876/preview-9782759824045_A42783876.pdf, SEC
+- note: German not obtained.
+
+### L39-V31
+- claim: Before the meeting Einstein wrote to Besso that it was a "witches' sabbath" and that the report for it weighed on him.
+- class: quote
+- source: Einstein to M. Besso, before the Council (21 October 1911 in the secondary works), English in N. Straumann, arXiv:1109.3785.
+- type: D (translation)
+- quote: "the witch’s Sabbath" / "My twaddle for the Brussels conference weighs down on me."
+- translation: Straumann's
+- edition opened: https://arxiv.org/abs/1109.3785, SEC
+- note: document number conflicts: Straumann cites Collected Papers vol. 5, Doc. 283; Lambert and Berends / EPN Doc. 296. Not opened.

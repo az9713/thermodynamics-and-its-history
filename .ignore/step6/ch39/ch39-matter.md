@@ -18,7 +18,7 @@ Source for all pages: La théorie du rayonnement et les quanta (Paris 1912), htt
 2. p.250: the formula joining radiation and diffusion prints one factor inverted.
 3. Diffusion value 69 rests on an approximate step (exact factor 8/π = 2,55). No photographed area is printed, so the effect on 69 cannot be decided.
 4. The report gives three preferred values: 68,2; 68,5; 67. Table mean: 65,7.
-5. Einstein, pp.412-413: confirmed specific heats conclude nothing about the quantum hypothesis. Nernst, p.283, calls a similar test a verification of it.
+5. Einstein, pp.412-413: from the confirmation of formula (1) (p. 409: Planck's relation between the mean energy of an oscillator and the radiation density) nothing can be concluded on the correctness of the quantum hypothesis; "En général, la confirmation de (1) ne peut conduire à d'autres conclusions concernant la mécanique que celles qui découlent de la loi du rayonnement combinée avec l'équation (2)" (p. 413; (2) = equal shares, p. 410). The premise: the radiation density is taken from measurement. This is no contradiction to (36.309), (36.310): that theorem assumes the canonical law with weights that do not depend on T, and the mean energy at all temperatures. Nernst, p.283, calls the test by melting points a verification of the quantum hypothesis. Formula (1) is printed with "énergie cinétique moyenne"; the factor 3 (three degrees of freedom) belongs to the whole mean energy.
 6. Nernst's report does not compute frequencies from elasticity; Einstein's does (pp.413-414).
 7. Nernst §VI adds to 1906: specific heats go to zero (1906: 1,5 cal), and the theorem becomes a case of a quantum law.
 8. The printed texts were changed after the meeting (p.221, p.268, p.300 note of February 1912, p.447-449).
@@ -354,7 +354,7 @@ p.265: "il me semble difficile d'admettre qu'il s'agit uniquement d'une heureuse
 
 | Table, T | Printed | Recomputed | Remark |
 |---|---|---|---|
-| Cu, Einstein, p.260, 22,5 K | calc 0,023 | 0,016 | |
+| Cu, Einstein, p.260, 22,5 K | calc 0,023 | 0,016 | page image read again on 2026-12-22: 22,5. The source of Chapter 38 prints 23,5 K with the same 0,223 and 0,023, and the formula gives 0,023 at 23,5 K: probably a misprint for 23,5 |
 | KCl p.266, Cv at 26,9 K | 0,70 | 0,95 | neighbours 0,61 and 1,23: the printed value is wrong |
 | AgI p.272, calc at 79,8 K | 11,10 | 10,05 | the printed value is wrong by 1,05; observed 10,17 |
 | AgCl p.272, calc at 207,5 K | 12,24 | 12,06 | |
@@ -836,7 +836,7 @@ Volume edited by P. Langevin and M. de Broglie. Translations by the agent.
 2. **The theorem.** Situation: Nernst presents §VI (pp.283-286). Work: Einstein's objection, pp.302-303; Lorentz withdraws a proof. Consequence: Nernst's printed note of February 1912 (p.300, on hydrogen) - it is on gas rotation, not on the theorem; do not present it as a reply.
 3. **One problem.** Situation: Einstein's report, pp.407-435. Work: the two fluctuation formulas (pp.422, 427). Consequence: the discussion of pp.436-450, ending with the pendulum answer.
 
-The meeting dates (30 October to 3 November 1911) come from EVIDENCE.md, not from my pages.
+The meeting dates (30 October to 3 November 1911) stand on the title page of the proceedings (leaf 13, read by task room), not on my pages.
 
 ## Not opened, not found, doubts
 

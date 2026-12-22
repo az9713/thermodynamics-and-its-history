@@ -26,7 +26,7 @@ Source: French proceedings, 1912, https://archive.org/details/lathoriedurayo00in
 5. Institute founded 1 May 1912: confirmed.
 6. German edition (Halle 1914): no readable copy; table of contents only. It adds Sommerfeld "Zusätze" dated July 1913. The chapter cannot claim we read it.
 7. Three different printed statements on who had the idea of the meeting.
-8. Nernst's "about sixteen months" points to the end of June 1910; step 5 has Planck's answer on 11 June 1910 (secondary). Lives task must settle it.
+8. Nernst's "about sixteen months" points to the end of June 1910; step 5 has Planck's answer on 11 June 1910 (secondary). Settled as far as documents go (integration, 2026-12-22): no document read dates the conversation. Planck's answer of 11 June 1910 and the meeting of early July 1910 are both known from secondary works. State each; do not join them.
 9. Print errors: Onnes p. 308 resistance ratio upside down; fig. 12/13 captions seem exchanged; Langevin p. 404 m/(Me) for M e/m, and 1080 where his inputs give 1068.
 10. Sommerfeld p. 328: "good agreement" is h = 10,6 against 6,55 x 10^-27, a factor 1,6.
 
@@ -38,7 +38,7 @@ Source: French proceedings, 1912, https://archive.org/details/lathoriedurayo00in
 | Lorentz, Discours d'ouverture | 6-9 (22-25) | none | yes |
 | Nernst, Discours | 10-11 (26-27) | none | yes |
 | Kamerlingh Onnes, Sur les résistances électriques, and discussion | 304-312 (320-328) | none | yes |
-| Sommerfeld, Application de la théorie de l'élément d'action, and discussion | 313-392 (329-408) | none | pp. 313-320, 325, 327-329, 345, 362, 363, 367, 368, 372-377, 381-383, 385, 387, 391; rest machine text |
+| Sommerfeld, Application de la théorie de l'élément d'action, and discussion | 313-392 (329-408) | none | pp. 313-320, 325, 327-329, 345, 362, 363, 367, 368, 372-377, 381-383, 385, 387, 391; rest machine text: no quotation before the page image is read |
 | Langevin, La théorie cinétique du magnétisme, and discussion | 393-406 (409-422) | none | yes |
 | Conclusions générales; Solvay, Allocution finale; closure | 451-456 (467-472) | 3 November 1911 (the final address) | yes |
 
@@ -60,6 +60,7 @@ Scan: https://archive.org/details/lathoriedurayo00inst . Page rule: leaf = print
 
 ### 1.0 Title, verso, printing
 - Title page (leaf 13): "LA THÉORIE DU RAYONNEMENT ET LES QUANTA. RAPPORTS ET DISCUSSIONS DE LA Réunion tenue à Bruxelles, du 30 octobre au 3 novembre 1911. SOUS LES AUSPICES DE M. E. SOLVAY. Publiés par MM. P. LANGEVIN et M. de BROGLIE. PARIS, GAUTHIER-VILLARS ... 1912."
+- Front wrapper (leaf 7, page image read in the integration, 2026-12-22): same words, dated 1912.
 - Verso (leaf 14), whole text: "Tous droits de traduction, de reproduction et d'adaptation réservés pour tous pays."
 - Printer's line (leaves 12 and 478): "49460 PARIS. — IMPRIMERIE GAUTHIER-VILLARS, Quai des Grands-Augustins, 55."
 - The bound-in back wrapper (leaf 482) is a later publisher's list (Louis de Broglie as "Secrétaire perpétuel", prices in hundreds of francs). Inference (agent): sheets of the 1912 printing (same printer's number front and back) in a later wrapper. The chapter must not use the wrapper as a 1912 object.
@@ -119,7 +120,7 @@ Nous devons espérer aussi que notre réunion exercera ultérieurement une influ
 ### 1.5 Flags from pp. 1-11
 1. Who had the idea. Solvay, p. 1: Nernst "eut l'idée première". Nernst, p. 10: the idea came "au cours d'une conversation" with Solvay, and would not have arisen without Solvay's interest. Lorentz, p. 8: Solvay's "généreuse initiative". Quote the three; do not reduce them to one.
 2. Date of Nernst's speech: not printed. It says "hier et aujourd'hui", and Solvay's address is dated 30 October. Do not date it 30 October.
-3. "à peu près seize mois" before about 31 October 1911 = about the end of June 1910 (agent's count). Step 5 has Planck's answer to Nernst on the planned conference dated 11 June 1910 (Klein 1966, secondary). "À peu près" covers the gap of a few weeks, but the lives task must give the date from a document, not from "seize mois".
+3. "à peu près seize mois" before about 31 October 1911 = about the end of June 1910 (agent's count). Step 5 has Planck's answer to Nernst on the planned conference dated 11 June 1910 (Klein 1966, secondary). "À peu près" covers the gap of a few weeks, but no document read by the four tasks dates the conversation. Do not give a date for it.
 4. Karlsruhe: compare with Chapter 21 before reuse; Nernst's date (3 September 1860), count (140) and the wish on barred symbols are his statements of 1911, a later recollection of an event he did not attend (born 1864).
 
 ## Part 2. Conclusions générales and the close (pp. 451-456, leaves 467-472). All IMG. A printed discussion is edited text, not a transcript.

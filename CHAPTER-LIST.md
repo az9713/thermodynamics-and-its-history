@@ -709,10 +709,21 @@ This file is at chapter level. The episodes of a chapter are made in step 6, whe
 - main authors: Planck, Perrin, Einstein, Nernst
 - inputs, parallels, tests: the reports of Lorentz and of Jeans on the partition of energy; Poincaré's proof of 1912 that the quantum is necessary (after the meeting).
 - results: E:Planck:R10
-- depends on: 34, 35, 36, 37, 38
+- depends on: 33, 34, 35, 36, 37, 38
 - visitor tie: Planck and Einstein, and Planck and Nernst, discussion in person at Brussels, 1911 [quote].
 - gives: the end of the book. The other book continues with the atom of 1913.
 - sources: IMG (title page and contents of the proceedings, pp. 457 to 461). The reports and the discussions were not read.
+- Corrected by step 6 (2026-12-22; `CH39-PLAN.md`): question: the question stays; the answer has a limit. The meeting took no vote and passed no resolution (proceedings, pp. 8, 451 to 456). "Agree" means here: said by a named person, with the page, and what others answered. No document makes the disagreement one of chemists against physicists.
+- Corrected by step 6 (2026-12-22; `CH39-PLAN.md`): main result (1): the Brussels report (p. 111) states the mean energy with h nu / 2 and does not derive it. The derivations are of 3 February 1911, 13 July 1911 and January 1912 (signed December 1911), with three laws of emission. The chapter derives February and July before the meeting, and January 1912 after it. E:Planck:R10 is read on page images.
+- Corrected by step 6 (2026-12-22; `CH39-PLAN.md`): main result (2): the table stands on p. 249, not on p. 248. Thirteen numbers and one lower limit. Perrin's preferred value is 67 x 10^22 (p. 248).
+- Corrected by step 6 (2026-12-22; `CH39-PLAN.md`): main result (3): Einstein's report pp. 407 to 435, discussion pp. 436 to 450; Nernst's report pp. 254 to 290, discussion pp. 291 to 303.
+- Corrected by step 6 (2026-12-22; `CH39-PLAN.md`): inputs: Poincaré's proof was printed first on 4 December 1911 (Comptes rendus 153, pp. 1103 to 1108), then in the memoir of January 1912 (J. de Phys. (5) 2, pp. 5 to 34). Both are after the meeting. The step on the uniqueness of the weights is the theorem of section 36.6 (tag (36.309)); new here are the reduction to that theorem and the theorem on a finite total, which gives a point weight at zero energy only.
+- Corrected by step 6 (2026-12-22; `CH39-PLAN.md`): inputs: Lorentz's coefficient in (39), p. 37, is five times too large (two derivations of this book). Warburg's and Rubens's reports on the constant of the radiation law (pp. 78 to 92) are added.
+- Corrected by step 6 (2026-12-22; `CH39-PLAN.md`): persons: Langevin, Sommerfeld, Knudsen and Kamerlingh Onnes give inputs only. brief: add Hasenöhrl.
+- Corrected by step 6 (2026-12-22; `CH39-PLAN.md`): visitor tie: add Nernst with Einstein and Lorentz (pp. 302 to 303), Perrin with Einstein (p. 252), Poincaré with Planck (pp. 116 to 128), and Nernst with Poincaré (memoir of 1912, p. 5: motive of the proof).
+- Corrected by step 6 (2026-12-22; `CH39-PLAN.md`): depends on: 33 (Wien's law) is added to the line "depends on" (2026-12-22).
+- Corrected by step 6 (2026-12-22; `CH39-PLAN.md`): boundaries: Chapter 34 owns the law of 1900 and h, k; 36 the equal share for the ether (36.3, 36.7), whole multiples (36.6) and the two terms (36.8, 36.9); 37 Perrin's experiments and the table of 37.10; 38 the heats, the two-term formula and the heat theorem. This chapter cites them and proves none of them again.
+- Corrected by step 6 (2026-12-22; `CH39-PLAN.md`): sources: IMG for the proceedings (all pages of the reports of Lorentz, Jeans, Warburg, Rubens, Planck, Perrin, Nernst and Einstein, their discussions, the speeches and the conclusions; Sommerfeld in part, the rest machine text), Planck 1911 and 1912, Poincaré 1911 and 1912, Kamerlingh Onnes's Communication 124c, and Rutherford in Nature (16 November 1911). Letters: secondary pages only. NO: the German edition of 1914 (contents list only). The line "sources" above is of step 5.
 
 ## Result rows that no chapter uses
 

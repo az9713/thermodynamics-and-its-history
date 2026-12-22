@@ -4,7 +4,7 @@ STATUS: COMPLETE
 
 ## 1. Summary
 
-**The meeting.** Nernst had the idea and wrote the plan; Solvay paid, hosted and added a lecture on a theory of gravity of Solvay's own. Nernst's printed speech dates the decisive conversation "about sixteen months" before; secondary works date the first meeting on the plan to early July 1910. The invitation is dated 15 June 1911. The members stayed at the Hotel Metropole from 29 October to 4 November; the sessions ran 30 October to 3 November; all but one sitting was in a room of the hotel. Lorentz presided.
+**The meeting.** Who had the idea: the documents differ (Solvay, p. 1: Nernst; Nernst, p. 10: a conversation with Solvay; Rutherford, Nature: Solvay). Nernst wrote the plan (SEC); Solvay paid, hosted and added a lecture on a theory of gravity of Solvay's own. Nernst's printed speech puts the conversation "about sixteen months" before; no document read here dates it. Planck had answered Nernst on a planned conference on 11 June 1910 (SEC); secondary works date the first meeting of Nernst and Solvay to early July 1910. The invitation is dated 15 June 1911. The members stayed at the Hotel Metropole from 29 October to 4 November; the sessions ran 30 October to 3 November; all but one sitting was in a room of the hotel. Lorentz presided.
 
 **Findings that change or sharpen the chapter entry.**
 1. Poincare's first publication on the quanta is 4 December 1911 (Comptes rendus 153, 1103-1108; page images read), not only 1912.
@@ -39,7 +39,7 @@ Labels: IMG = page image read by this task; SEC = secondary page, transcription 
 | 31 May 1911 | Nernst to Goldschmidt: annoyed that Goldschmidt leaves for the Congo; wants to stay unnamed | ULB exhibit (caption) | D | SEC (letter NO) |
 | 9 June or 15 June 1911 | invitations sent. The letter is dated 15 June; the ULB exhibit text says 9 June (**conflict**; use the date of the letter) | numericana.com/fame/invitation.htm (copy sent to Poincare, private collection); ULB items/show/1612 (copy in Fonds Langevin, ESPCI) | D | SEC |
 | 19 June 1911; 15 July 1911 | Planck accepts as reporter; Rutherford accepts (letters to Solvay) | ULB exhibit (captions) | D | SEC (letters NO) |
-| 29 October to 4 November 1911 | dates of the invitation and of Rutherford's report; the sessions are 30 October to 3 November (title page) | proceedings, title leaf 7 (IMG); Nature 88, 82 (IMG) | D | IMG |
+| 29 October to 4 November 1911 | dates of the invitation and of Rutherford's report; the sessions are 30 October to 3 November (title page) | proceedings, front wrapper leaf 7 and title page leaf 13 (IMG); Nature 88, 82 (IMG) | D | IMG |
 | 3 November 1911 | private meeting at the end at which a programme of subsidies is raised | Lambert and Berends, cairn ch. 3 note 35 | H | SEC |
 
 Not in the list of invited: Poincare was left out of the May list of Nernst and added (numericana, H, SEC; not tested).
@@ -53,7 +53,7 @@ Nernst, at the meeting (proceedings, p. 10, leaf 26, IMG; French print, D):
 
 Translation by the agent: "I would like to recall that the idea of this Council came in the course of a conversation that I had the honour and pleasure to have with Mr Solvay, about sixteen months ago; and this idea would certainly not have been born if I had not noticed Mr Solvay's deep interest in all questions of pure science."
 
-Sixteen months before the end of October 1911 is about the end of June 1910. This agrees with "early July 1910".
+Sixteen months before the end of October 1911 is about the end of June 1910. This does not contradict "early July 1910" (secondary), and it does not date the conversation: no document read here does. Planck's letter of 11 June 1910 (secondary) shows that Nernst had written to Planck about a conference before the July meeting with Solvay. State each document with its date; do not join them into one story.
 
 Planck to Nernst, 11 June 1910, the end of the sentence in German (Bacciagaluppi and Valentini, footnote; the dots are theirs):
 > "dass mich seit 10 Jahren im Grunde nichts in der Physik so ununterbrochen an-, er-, und aufregt wie diese Wirkungsquanten"
@@ -383,13 +383,13 @@ Marks for the brief persons: only W; S, C, K not looked for.
 The exchanges in the printed discussions belong to tasks radiation, matter and room. The two entries "Planck - Einstein: discussion at Brussels" and "Planck - Nernst: discussion at Brussels" are already in EVIDENCE.md (~2645-2680): do not add them again.
 
 ### Nernst - Solvay: the conversation and the proposal
-- Event: about July 1910, Brussels. Nernst's idea of the Council comes up in a conversation; on 26 July he sends a written proposal.
+- Event: a conversation of Nernst and Solvay, not dated by a document (Nernst: "about sixteen months" before the meeting; secondary works: early July 1910, Brussels); on 26 July 1910 Nernst sends a written proposal (SEC).
 - Class check: tie (conversation, letter).
 - Source: proceedings p. 10 (IMG); EPN 42/5 (2011) 15-17; ULB exhibit.
 - Type: D (speech as printed), H (dates).
 - Quote: "l'idée de ce Conseil est venue au cours d'une conversation que j'ai eu l'honneur et le plaisir d'avoir avec M. Solvay, il y a à peu près seize mois". Translation by the agent: "the idea of this Council came in the course of a conversation that I had the honour and pleasure to have with Mr Solvay, about sixteen months ago".
 - Quote status: compared with page image, leaf 26.
-- Competing accounts: Rutherford (Nature, 16 Nov 1911) gives the inception to Solvay alone. Ledger V01, V12.
+- Competing accounts: Rutherford (Nature, 16 Nov 1911) gives the inception to Solvay alone. Solvay (proceedings p. 1) says that Nernst "eut l'idée première". Ledger V01, V12, O01 (room).
 
 ### Planck - Nernst: letter of 11 June 1910 (already in EVIDENCE.md; new item: German words)
 - Event, class, source as in EVIDENCE.md.
@@ -457,7 +457,7 @@ The exchanges in the printed discussions belong to tasks radiation, matter and r
 - Einstein - Rutherford, Einstein - Jeans: no letter or later document found (not searched further).
 - Planck - Wien, Planck - Rutherford: no document outside the printed discussions was looked for.
 - Knudsen, Warburg, Rubens, Sommerfeld, Jeans, Hasenoehrl, Goldschmidt: no document outside the list of members and the discussions joins them to a core person, except Warburg-Planck-Rubens-Nernst (proposal of 1913, NDB).
-- Perrin - Einstein: letters of 1909 and January 1911 exist (ch37-lives). Brussels is the first meeting that the book documents (CHAPTER-LIST line 672). The only document of the meeting found here is the greeting of 23 November.
+- Perrin - Einstein: letters of 1909 and January 1911 exist (ch37-lives). Brussels is the first meeting that the book documents (CHAPTER-LIST line 672). The print of 1912 has two exchanges in person: Einstein gives Perrin information in the discussion of Perrin's report (p. 252; task matter), and Perrin's report names Einstein's correction (pp. 221, 234 notes). The greeting of 23 November is the only letter found here.
 - Kamerlingh Onnes - Nernst: none found.
 
 ## 7. Ledger entries
@@ -794,7 +794,7 @@ Licence and fields read by the Commons API on 2026-12-22; nothing was downloaded
 | Solvay | File:Ernest_Solvay.jpg; File:Ernest_Solvay_ULB.jpg; File:Ernest Solvay 1900s.jpg | no author | PD | FAIL: no maker. **No usable Solvay portrait found** |
 | Rubens, Sommerfeld, Langevin, Jeans, Knudsen | Commons categories read | only the Couprie group, anonymous or agency views, or much later | | **none found** in the categories read (Jeans: de Laszlo painting 1924, d. 1937, is in Category:James Hopwood Jeans) |
 | Hotel Metropole | File:Place Brouckère Albert postcard.jpg (Category:Hotel Métropole, Brussels, 35 files; others 1920s or later, anonymous) | anonymous, before 1914 | public domain | HOLD: no maker; hotel visibility not checked |
-| proceedings title page | archive.org lathoriedurayo00inst leaf 7 | Paris, Gauthier-Villars, 1912 | | HOLD, lead decides: published 1912, but editor M. de Broglie died 1960 (life+70 ends 31 Dec 2030). The page is plain type |
+| proceedings title page | archive.org lathoriedurayo00inst leaf 13 (leaf 7 is the printed front wrapper, dated 1912) | Paris, Gauthier-Villars, 1912 | | HOLD, lead decides: published 1912, but editor M. de Broglie died 1960 (life+70 ends 31 Dec 2030). The page is plain type |
 | participant page | same, leaf 15 | 1912 | | HOLD, same reason |
 | Rutherford's report | Nature 88, 82-83, archive.org sim_nature-uk_1911-11-16_88_2194 | E. Rutherford (1937) | | PASS (not a jstor scan) |
 
@@ -816,12 +816,12 @@ Maker: Benjamin Couprie, at the Hotel Metropole. Date: **31 October 1911** (Lamb
 ## 10. Not found (or not opened)
 
 - The letters on the ULB server (Nernst to Solvay 26 July 1910; Solvay to Nernst May and 7 December 1910; the Goldschmidt, Herzen, Planck, Rutherford letters of 1911): **not opened** (the server did not connect to the script; only the exhibit pages were read). No refusal page; no other route was used.
-- Collected Papers of Einstein, vol. 5 (Docs 296, 303, 305, 313, 318, 322, 331): not opened (rule on archive copies).
+- Collected Papers of Einstein, vol. 5 (Docs 296, 303, 305, 313, 318, 322, 331): not opened (rule on archive copies). No text of this report was read in an archive copy (web.archive.org). The letters V14 to V18 and V31 are quoted from live secondary pages; mark each quotation "as quoted by" that page.
 - German original of Planck's 11 June 1910 letter beyond one sentence: not obtained.
 - Rayleigh's reason for absence in Rayleigh's own words: not obtained.
 - French original of Marie Curie's letter to Weiss: not opened.
 - Pelseneer's manuscript; Eve 1939; Lambert and Berends beyond the publisher's preview: not opened.
-- A document of the Perrin - Einstein meeting written at Brussels: none found.
+- A letter or diary written at Brussels on the meeting of Perrin and Einstein: none found. The printed discussion, p. 252, has the exchange (task matter).
 
 ## 11. Sites and tools
 
