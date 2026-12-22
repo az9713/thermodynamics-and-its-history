@@ -26,10 +26,6 @@ for N in (4, 10, 50):
     for k in (0, N // 2, N):
         # h[i] = mean steps from i to k; birth-death recursion
         def down_time(i):  # mean time i -> i-1, i > k
-            t = F(N, i)
-            for m in range(N - 1, i - 1, -1):
-                pass
-            s = F(1) / F(N, N)
             t = F(1)  # at i = N
             for m in range(N - 1, i - 1, -1):
                 t = (1 + F(N - m, N) * t) / F(m, N)
@@ -62,4 +58,7 @@ for steps in product((-1, 1), repeat=4):
         assert prob(path) == prob(path[::-1])
 print("N=100, k=100: mean return steps 2^100 =", float(2**100))
 print("N=100, k=75 : P(peak)=9/16, P(trough)=1/16, P(slope)=6/16")
+# mean return to the macrostate N/2 (= 2^N / C(N, N/2)) is close to sqrt(pi N / 2)
+from math import comb, pi, sqrt
+assert abs(2**100 / comb(100, 50) - sqrt(pi * 100 / 2)) < 0.05
 print("PASS")

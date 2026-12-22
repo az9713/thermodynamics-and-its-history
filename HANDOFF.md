@@ -35,9 +35,10 @@ State at 18:10:
 - Rule: when a site refuses a request, do not go around it with another fetch tool. The agents of 30 to 32 started with an older brief; check in their reports how each source was opened.
 - `ch28/REVIEW-B.md` comes from `ch28-rev-b` (restarted after an API error); then `ch28-ep6` repairs, then `ch28-build` rebuilds. Run `render_check.py` three times: one run printed "FAIL: desktop", five repeats passed, cause unknown.
 - Chapter 29: only 29.8 is open (`ch29-lives`), then edit, last symbol table, assembly, review.
-- State at 21:35: the Claude service answers slowly, and agents stop with "API Error: No response from API". A stopped agent keeps its parts on disk. After a second stop, end it and give the rest to a new agent.
-- Complete: `ch30-lives`, `ch31-lives`. Replaced: `ch31-planck2`, `ch32-nitrogen2`. Ended and waiting for a new agent: `ch31-gastheory` and `ch32-companions` (read `parts-gastheory/` and `parts-companions/` first).
-- Chapter 28: `REVIEW-B1.md` (28.1 to 28.4) is complete and `ch28-fix-b` repairs it; `REVIEW-B2.md` (28.5 to 28.8) is in work by `ch28-rev-b2`. Chapter 29: `ch29-w8` finishes 29.8.
+- State at 22:30: the Claude service answers slowly, and agents stop with "API Error: No response from API". A stopped agent keeps its parts on disk. After a second stop, end it and give the rest to a new agent.
+- Source reports complete: `ch30-lives`, `ch31-lives`. In work: `ch30-rate`, `ch30-nernst`, `ch31-recurrence`, `ch32-argon`, `ch32-lives`, `ch32-nitrogen2`. Stopped, start again when Chapter 28 is built and Chapter 29 is in review: `ch30-dissociation` (six parts, to be joined), `ch31-planck2` (done: 1887 and the Kirchhoff dispute), `ch31-gastheory`, `ch32-companions`. A new agent reads `parts-<name>/` first.
+- Chapter 28: Review B1 repaired. `ch28-fix-b` applies B2 (28.5 to 28.7). Open: `REVIEW-B3.md` (28.8, join, captions; `ch28-rev-b3`) and the Problems and Solutions (`ch28-rev-b2`). Then `ch28-build` makes the final `chapter28.md` and `.html` with the nine portraits.
+- Chapter 29: text, edit, end matter and symbol tables complete. `ch28-build` assembles it. Then new reviewers with two or three sections each, one repair pass, final build.
 - Next: S6b in waves, about four sonnet agents for each chapter, chapters 30, 31 and 32 first. Source research does not depend on the text of earlier chapters. S6c runs for one chapter at a time, in the order of the numbers.
 - Writing follows the "depends on" lines of `CHAPTER-LIST.md`: 30, 31 and 32 can be written in parallel after 28 and 29; then 33; then 34 and 35; then 36, 37 and 38; then 39.
 

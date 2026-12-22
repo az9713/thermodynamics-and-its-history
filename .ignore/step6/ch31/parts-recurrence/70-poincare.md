@@ -37,6 +37,3 @@ Exact conclusion: SOME trajectories from r_0 cross r_0 infinitely often. No time
 ### Use by Zermelo
 - Theorem with bounded coordinates AND velocities, forces from position only; reproved by Zermelo (his pp. 486-488). Zermelo states it for "im allgemeinen" all states (that is the corollary, not Theorem I alone).
 - 1896 reply: the volume definition of probability, Acta p. 71.
-
-### Cited by Zermelo, not opened
-- Poincaré, Comptes rendus 108 (1889), pp. 550-552 (see "Not found").

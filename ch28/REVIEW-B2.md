@@ -1,3 +1,4 @@
+<!-- OWNER (team lead, 22:22): this reviewer covers 28.5, 28.6, 28.7 and the Problems and Solutions. 28.8, the join to Chapter 29 and the captions are with another reviewer (REVIEW-B3.md). -->
 Sections covered so far: 28.5.
 
 # Chapter 28, review B2 (28.5 to 28.8, end matter, captions): history, sources, prose

@@ -91,25 +91,25 @@ A letter can change its meaning from one section to another.
 
 | Symbols | Meaning in this section |
 |---|---|
-| $i$, $i_j$, $i_1$, $i_2$ | Van 't Hoff's factor: $\Pi V/(n_2RT)$; subscript for a body of a reaction or a solution. Dimensionless. |
-| $\Pi$, $\Pi_j$, $V$, $V_j$, $R$, $T$ | Osmotic pressure; volume of solution or of cylinder; gas constant; absolute temperature. Unit: Pa, m³, J mol⁻¹ K⁻¹, K. |
-| $n_1$, $n_2$ | Amounts of solvent and of solute (computed from mass and formula weight). Unit: mol. |
-| $\delta$ | Relative lowering of vapour pressure, 1 part of solute to 100 of water (the memoir prints $\Delta$). Dimensionless. |
-| $M$ | Molecular weight (the memoir prints $m$). Unit: g mol⁻¹. |
-| $t_{\rm R}$ | Raoult's molecular lowering of the freezing point. Unit: K (1 g per 100 g, times $M$). |
-| $c$, $c_j$, $c_{jA}$, $c_{jB}$, $c_1$, $c_2$, $c^\circ$, $c_0$ | Concentrations; values in vessels $A$, $B$; standard and reference concentration. $c_2=n_2/V$ in subsection 4. Unit: mol m⁻³ (only ratios enter logarithms). |
-| $a$, $\nu_j$, $j$ | Molecular number; signed stoichiometric number; index of a body. Dimensionless. |
-| $C_{\rm I}$, $C_{\rm II}$, $C_1$ to $C_4$, $a_{\rm I}$, $a_{\rm II}$, $P_{\rm I}$, $P_{\rm II}$, $K$ | The memoir's concentrations, molecular numbers, pressures at unit concentration and equilibrium constant. Unit: his units (kg, m³); $K$ depends on the reaction. |
+| $i$, $i_j$, $i_1$, $i_2$ | Van 't Hoff's factor: $\Pi V/(n_2RT)$; subscript for a body of a reaction or a solution. |
+| $\Pi$, $\Pi_j$, $V$, $V_j$, $R$, $T$ | Osmotic pressure; volume of solution or of cylinder; gas constant; absolute temperature. |
+| $n_1$, $n_2$ | Amounts of solvent and of solute (computed from mass and formula weight). |
+| $\delta$ | Relative lowering of vapour pressure, 1 part of solute to 100 of water (the memoir prints $\Delta$). |
+| $M$ | Molecular weight (the memoir prints $m$). |
+| $t_{\rm R}$ | Raoult's molecular lowering of the freezing point. It refers to 1 g per 100 g, times $M$. |
+| $c$, $c_j$, $c_{jA}$, $c_{jB}$, $c_1$, $c_2$, $c^\circ$, $c_0$ | Concentrations; values in vessels $A$, $B$; standard and reference concentration. $c_2=n_2/V$ in subsection 4. Only ratios enter logarithms. |
+| $a$, $\nu_j$, $j$ | Molecular number; signed stoichiometric number; index of a body. |
+| $C'$, $C''$, $C_1$ to $C_4$, $a'$, $a''$, $P'$, $P''$, $K$ | The memoir's concentrations, molecular numbers, pressures at unit concentration and equilibrium constant. His units (kg, m³); $K$ depends on the reaction. |
 | $A$, $B$ | Two vessels (also the two ends of an integral). |
-| ${\cal K}(T)$, $K(T)$ | Constant of the logarithmic law (29.429); equilibrium constant in activities. Dimensionless. |
-| $p_0$, $x$ (subsection 4), $\bar V_1$, $\mu_1$, $\mu_1^*$, $\mu_2$, $\mu_j$, $\mu_j^\circ$, $a^{\rm act}_j$ | Outer pressure; mole fraction of solute; molar volume of solvent; chemical potentials; activity. Unit: Pa, 1, m³ mol⁻¹, J mol⁻¹, 1. |
-| $\alpha$, $g$ | Split fraction and number of particles per split unit (model). Dimensionless. |
-| $\kappa$, $\Sigma\kappa\,lC={\rm K}$, $l$ | Fitted exponents of Guldberg and Waage; natural logarithm in the print. Dimensionless. |
-| $Q$, $Q_1$, $x$ (case 1) | Quantities of potassium carbonate and sulphate put in; part converted. Unit: molecular quantities per molecular quantity of barium sulphate. |
-| $x$, $V$ (case 4) | Fraction of acid converted; volume that holds a fixed amount of acid. $x$ therefore has two meanings in this section. Unit: 1; litre. |
-| $r$, $C$ (case 4) | Ratio of exponents; the memoir's number in $xV^{C}/(1-x)^{1+C}$. Dimensionless. |
-| $x$, $\gamma$, $k$ (cases 2, 5) | Pressure of carbonic acid; dissolved carbonate; constant. Unit: as printed. |
-| $P_{,}$, $P_{,,}$, $C_{,}$, $C_{,,}$, $a_{,}$, $a_{,,}$, $i_{,}$, $i_{,,}$ | The 1887 paper's pressures, concentrations, molecular numbers and factors of the two systems. Unit: his units; $a$, $i$: 1. |
+| ${\cal K}(T)$, $K(T)$ | Constant of the logarithmic law (29.429); equilibrium constant in activities. |
+| $p_0$, $x$ (subsection 4), $\bar V_1$, $\mu_1$, $\mu_1^*$, $\mu_2$, $\mu_j$, $\mu_j^\circ$, $a^{\rm act}_j$ | Outer pressure; mole fraction of solute; molar volume of solvent; chemical potentials; activity. |
+| $\alpha$, $g$ | Split fraction and number of particles per split unit (model). |
+| $\kappa$, $\Sigma\kappa\,lC={\rm K}$, $l$ | Fitted exponents of Guldberg and Waage; natural logarithm in the print. |
+| $Q$, $Q_1$, $x$ (case 1) | Quantities of potassium carbonate and sulphate put in; part converted. Counted per molecular quantity of barium sulphate. |
+| $x$, $V$ (case 4) | Fraction of acid converted; volume that holds a fixed amount of acid. $x$ has four uses in this section: subsection 4, case 1, case 4, and cases 2 and 5. $V$ in litres. |
+| $r$, $C$ (case 4) | Ratio of exponents; the memoir's number in $xV^{C}/(1-x)^{1+C}$. |
+| $x$, $\gamma$, $k$ (cases 2, 5) | Pressure of carbonic acid; dissolved carbonate; constant. Units as printed. |
+| $P_{,}$, $P_{,,}$, $C_{,}$, $C_{,,}$, $a_{,}$, $a_{,,}$, $i_{,}$, $i_{,,}$ | The 1887 paper's pressures, concentrations, molecular numbers and factors of the two systems. His units. |
 | $d$ | Differential. |
 | $W_1$ to $W_6$ | Works of the six strokes of the cycle of 1887. |
 

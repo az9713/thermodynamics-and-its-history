@@ -41,6 +41,22 @@ for a, b, obs in (("H", "K", .0215), ("H", "Na", .0265), ("H", "Li", .0299),
     th = RTF * log((U[a] + 54) / (U[b] + 54))
     print(f"Tab VI {a}|{b}: formula {th:.5f} obs {obs:.4f} obs/formula {obs/th:.2f}")
 
+# Planck 1890 p.575 footnote 2: conversion of the HCl rows from 0.086 n to 0.1 n.
+# HCl|KCl: small linear extrapolation of the p.166 values at 0.086 n (0.0215 V) and 0.098 n (0.0275 V).
+ext = 0.0275 + (0.0275 - 0.0215) / (0.098 - 0.086) * (0.100 - 0.098)
+assert abs(ext - 0.0285) < 5e-5
+frac = ext / 0.0215                      # HCl|NaCl, HCl|LiCl: raised by the same fraction
+print(f"Planck conversion: HCl|KCl {ext:.4f}, factor {frac:.3f}, HCl|NaCl {0.0265*frac:.4f}, HCl|LiCl {0.0299*frac:.4f}")
+assert abs(0.0265 * frac - 0.035) < 2e-4 and abs(0.0299 * frac - 0.040) < 5e-4
+
+# Henderson mixture formula (later knowledge) : does 0.086 -> 0.098 n explain 0.0215 -> 0.0275 V?
+def henderson(c1, c2=0.1):
+    U1, V1, U2, V2 = 272 * c1, 54 * c1, 52 * c2, 54 * c2
+    return RTF * ((U1 - V1) - (U2 - V2)) / ((U1 + V1) - (U2 + V2)) * log((U1 + V1) / (U2 + V2))
+h = [henderson(c) for c in (0.086, 0.098, 0.100)]
+print("Henderson HCl|KCl 0.1: c=0.086 %.5f, 0.098 %.5f, 0.100 %.5f; 0.098/0.086 = %.3f; observed 0.0275/0.0215 = %.3f"
+      % (*h, h[1] / h[0], 0.0275 / 0.0215))
+
 # Tab. II absolute values (not printed by Nernst): 0.860e-4*291*ln10*column III
 for name, col, obs in (("KCl,HCl", .688, .0357), ("KCl,HNO3", .719, .0378), ("KCl,HC9", .902, .0469)):
     th = 0.860e-4 * 291 * log(10) * col
