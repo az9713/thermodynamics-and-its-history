@@ -1,6 +1,6 @@
 # Chapter 32 figures
 
-The [source manifest](img/MANIFEST.md) records source, maker and rights of each historical image (29 images); [add_figures.py](../code/ch32/add_figures.py) holds their captions and places. 8 drawn figures are added. All figures are numbered in reading order.
+The [source manifest](img/MANIFEST.md) records source, maker and rights of each historical image (29 images); [add_figures.py](../code/ch32/add_figures.py) holds their captions and places. 9 drawn figures are added. All figures are numbered in reading order.
 
 The [plotting program](../code/ch32/figures.py) takes the data from the section scripts and checks each take. Each output was rendered at 390 px width and looked at.
 
@@ -15,7 +15,7 @@ The [plotting program](../code/ch32/figures.py) takes the data from the section 
 | 32.5 γ against the share of rigid pairs | drawn, with γ against β; a second figure shows the sound column |
 | 32.6 atomic weights from chlorine to calcium with argon | drawn, as weight against share of pairs |
 | 32.7 weights of the five gases | drawn, between halogens and alkali metals |
-| 32.8 ρRT/p against p | **open**: the section and its script were absent |
+| 32.8 ρRT/p against p | drawn, relative to oxygen as 32 |
 
 ## [globe-dummy.svg](fig/globe-dummy.svg) (§32.1, '#### 1. A globe and its dummy')
 
@@ -81,8 +81,14 @@ The [plotting program](../code/ch32/figures.py) takes the data from the section 
 
 **Data.** `ep327_companions.py`: `printed`; the halogen and alkali rows are read from the two `diffs([...])` lines of the source.
 
-## Places that wait or are provisional
+## [pressure-limit.svg](fig/pressure-limit.svg) (§32.8, '#### 4. The limit')
 
-Section 32.8 had no text. These two images have standard headings only in `engine.ANCHORS`: `rayleigh-1905-apparatus-fig1-p354.jpg`, `ramsay-ward-vanity-fair-1908.jpg`.
+**Text alternative.** Two panels of apparent molecular weight against pressure. Above, carbon dioxide and nitrous oxide fall from about 44.27 at one atmosphere to 44.01 and 44.00 at zero. Below, nitrogen rises from 28.005 to 28.016 and carbonic oxide from 28.000 to 28.003.
 
-The places in sections 32.4 and 32.6 (images and drawn figures) are provisional: the two sections were still being written. A heading of 32.4 changed during this work.
+**Caption.** Modern reconstruction of Rayleigh’s reduction of 1905. Each curve is ρRT/p relative to oxygen as 32, taking pv as a straight line in p. Filled marks: the values at one atmosphere. Open marks: the limit at very small pressure, labeled with the values that Rayleigh printed. The coefficients come from measurements between half and one atmosphere; the part below is carried on by the assumption of the line.
+
+**Data.** `ep328_limits.py`: `atm`, `lim`, `pr`, `aO`, `T`.
+
+## Provisional places
+
+All image rows have a place. The places in sections 32.4, 32.6 and 32.8 (images and drawn figures) are provisional: these sections were written during this work. A heading of 32.4 changed once. Run add_figures.py on the assembled chapter; it names each heading that is not found.

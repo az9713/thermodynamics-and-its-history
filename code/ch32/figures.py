@@ -267,7 +267,35 @@ def group_places():
     save(fig, "group-places.svg")
 
 
-DRAW = (globe_dummy, two_nitrogens, one_equation, pipe_enrichment, sound_column, gamma_share, argon_window, group_places)
+def pressure_limit():
+    d = section("ep328_limits")
+    atm, lim, a_O, table = d["atm"], d["lim"], d["aO"], d["T"]
+    printed = d["pr"]
+    assert all(abs(lim[g] - printed[g]) < 0.0015 for g in atm)
+    apparent = lambda gas, p: lim[gas] * (1 + a_O * p) / (1 + table[gas][3] * p)    # rho RT/p, oxygen = 32
+    assert all(abs(apparent(g, 1) - atm[g]) < 1e-9 for g in atm)
+    fig, axes = figure(7.2, 2)
+    panels = ((("CO2", "carbon dioxide", "o", ORANGE, "-"), ("N2O", "nitrous oxide", "s", TEAL, "-")),
+              (("N2", "nitrogen", "o", ORANGE, "-"), ("CO", "carbonic oxide", "s", TEAL, "-")))
+    for ax, rows, limits in zip(axes, panels, ((43.95, 44.34), (27.996, 28.022))):
+        for gas, name, marker, color, _ in rows:
+            high, low = np.linspace(0.5, 1, 50), np.linspace(0, 0.5, 50)
+            ax.plot(high, apparent(gas, high), color=color, lw=2)
+            ax.plot(low, apparent(gas, low), color=color, lw=2, ls="--")
+            ax.plot(1, atm[gas], marker, color=color, ms=8, label=f"{name}: {atm[gas]:.3f} at 1 atm")
+            ax.plot(0, lim[gas], marker, color=color, mfc="none", ms=8, mew=1.6, clip_on=False)
+            ax.annotate(f"{printed[gas]:.3f}", (0, lim[gas]), (9, 0), textcoords="offset points", va="center",
+                        fontsize=9.5, color=color,
+                        bbox=dict(fc=style.BG, ec="none", pad=1))
+        ax.set_xlim(0, 1.03)
+        ax.set_ylim(*limits)
+        ax.set_ylabel("ρRT/p, oxygen = 32")
+        ax.legend(loc="upper left", fontsize=9.5)
+    axes[1].set_xlabel("pressure p (atm)\nsolid: range of B; dashed: line carried to 0")
+    save(fig, "pressure-limit.svg")
+
+
+DRAW = (globe_dummy, two_nitrogens, one_equation, pipe_enrichment, sound_column, gamma_share, argon_window, group_places, pressure_limit)
 
 
 def main():

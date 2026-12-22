@@ -46,7 +46,6 @@ engine.CAPTIONS = {
 
 # Where each source image goes, inside the section that the manifest names.
 # "### Heading": after that heading line. "<### Heading": before it.
-# Section 32.8: change the standard headings to the headings of the text when it exists.
 engine.ANCHORS = {
     "rayleigh-self-portrait-1870.jpg": "### Situation",
     "rayleigh-john-james-terling-conservatory-1865.jpg": "<### Work",
@@ -75,12 +74,15 @@ engine.ANCHORS = {
     "ramsay-1895-helium-p83-apparatus.jpg": "#### 1. A mineral and a yellow line",
     "ramsay-1895-helium-argon-lines-p87.jpg": "#### 1. A mineral and a yellow line",
     "nature-1897-p380-ramsay-undiscovered-gas.jpg": "#### 4. A place by differences",
-    "rayleigh-1905-apparatus-fig1-p354.jpg": "### Work",
-    "ramsay-ward-vanity-fair-1908.jpg": "### Consequence",
+    "rayleigh-1905-apparatus-fig1-p354.jpg": "#### 3. Densities at half an atmosphere",
+    "ramsay-ward-vanity-fair-1908.jpg": "#### 8. Lithium, and four lives",
 }
 
 # name: (section, anchor, alternative text, caption)
 engine.DRAWN = {
+    "pressure-limit.svg": (8, "#### 4. The limit",
+        "Two panels of apparent molecular weight against pressure. Above, carbon dioxide and nitrous oxide fall from about 44.27 at one atmosphere to 44.01 and 44.00 at zero. Below, nitrogen rises from 28.005 to 28.016 and carbonic oxide from 28.000 to 28.003.",
+        "Modern reconstruction of Rayleigh’s reduction of 1905. Each curve is ρRT/p relative to oxygen as 32, taking pv as a straight line in p. Filled marks: the values at one atmosphere. Open marks: the limit at very small pressure, labeled with the values that Rayleigh printed. The coefficients come from measurements between half and one atmosphere; the part below is carried on by the assumption of the line."),
     "globe-dummy.svg": (1, "#### 1. A globe and its dummy",
         "A balance with a working globe and a dummy globe of the same outside volume, drawn twice: exhausted with more added weights, and full of gas with fewer. Arrows show equal lift of the air on both globes.",
         "Modern reconstruction, a schematic, not to scale. The lift of the outside air on the two globes is equal and cancels. The added weights hang on the side of the working globe; the full globe needs fewer. One term stays: the exhausted globe shrinks."),
