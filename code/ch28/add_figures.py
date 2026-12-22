@@ -52,19 +52,19 @@ DRAWN = {
     "timeline.svg": (0, "<### Starting quantities",
         "Vertical timeline of the chapter from 1870 to 1879, from Maxwell’s letter to Strutt to the printing of his Cambridge paper.",
         "Modern reconstruction. The dated acts of this chapter. Entries known only to the year are drawn as bars across that year. Positions are to scale in time; the labels are spread to stay legible."),
-    "two-atom-reversal.svg": (2, "@28.86",
+    "two-atom-reversal.svg": (2, "<### Consequence",
         "Heights and vertical velocities of two atoms against time. At time 1.5 all velocities are reversed and each height curve retraces itself as a mirror image.",
         "Modern reconstruction of the two-atom run of §28.2: two point centres in a plane with g = 1, m = 1, a contact distance D = 127/1800 and an elastic floor, computed from free fall and one collision, (28.85)–(28.86). Momenta are reversed at t = 1.5. The upper atom is back at rest at height 74/125 at t = 3."),
     "seven-molecules.svg": (4, "<#### How to draw the words",
         "Horizontal bars for the 15 sorted septets: probability under equal weight of words and under the pruned draw. The largest moves from 0001123 to 0000016.",
         "Modern reconstruction. Probabilities of the 15 rows for N = λ = 7. The first bar weights each of the 1716 words equally; the largest is 420/1716. The second follows the pruned draw of the footnote on p. 381 with equal weight for each surviving numeral."),
-    "finite-optimum.svg": (5, "@28.245",
+    "finite-optimum.svg": (5, "<#### From energy steps to a density",
         "Occupation numbers of levels 0 to 7: the winning integer row, the continuous optimum with a cap, and the geometric law without a cap.",
         "Modern reconstruction for n = λ = 7. Integer row 0001123, the continuous optimum (28.245) with cap p = 7 (x = 0.50887), and the law without a cap (x = 1/2)."),
-    "mercury-ratios.svg": (7, "#### From the ratio to mercury",
+    "mercury-ratios.svg": (7, "<#### A question left open in the hot tube",
         "Sixteen mercury heat ratios scattered about their mean near 1.667, with reference lines at 5/3, 7/5 and 4/3.",
         "Modern reconstruction. Kundt and Warburg’s 16 printed ratios γ(Hg)/γ(air), each multiplied by Röntgen’s value 1.405 for air, the calibration the authors favour. The mean is compared with the classical ratios 5/3, 7/5 and 4/3. The scatter is that of the trials only and is not a total uncertainty."),
-    "shell-density.svg": (8, "@28.423",
+    "shell-density.svg": (8, "<#### A bath in place of a fixed energy",
         "Densities of one quadratic coordinate on an energy shell for 3, 5, 10 and 50 coordinates, approaching a Gaussian curve.",
         "Modern reconstruction. Density of one coordinate x, in units of its root mean square, when n quadratic coordinates share a fixed energy (uniform measure on a sphere of radius √n). It is flat for n = 3 and approaches the Gaussian of the canonical ensemble as n grows. The variance is 1 for every n, as (28.423) requires."),
 }
@@ -113,7 +113,7 @@ def figure(number, name, records, folder):
         box = ET.parse(folder / path).getroot().attrib["viewBox"].split()
         width = 600
         height = round(600 * float(box[3]) / float(box[2]))
-    sources = " ".join(f'<a href="{escape(url)}">{escape(label)}</a>.' for label, url in links)
+    sources = " ".join(f'<a href="{escape(url)}">{escape(re.sub(r", n[0-9]+$", "", label))}</a>' for label, url in links)
     return (f'\n<figure id="fig{NUMBER}-{number}" class="{group}">\n'
             f'<a href="{path}"><img src="{path}" alt="{escape(alt)}" width="{width}" height="{height}"></a>\n'
             f'<figcaption><strong>Fig. {NUMBER}.{number}.</strong> {inline(caption)} {sources}</figcaption>\n</figure>\n')
@@ -182,7 +182,10 @@ def main():
     new, images = place(text, folder)
     assert place(new, folder)[0] == new, "placement must be idempotent"
     on_disk = {p.name for p in (folder / "img").glob("*") if p.suffix.lower() in (".jpg", ".jpeg", ".png")}
-    assert on_disk == set(manifest(folder)), f"img/ and manifest differ: {on_disk ^ set(manifest(folder))}"
+    listed = set(manifest(folder))
+    assert listed <= on_disk, f"manifest names files that img/ lacks: {listed - on_disk}"
+    for name in sorted(on_disk - listed):
+        print(f"note: img/{name} is not in the manifest yet and is not placed")
     if args.check:
         assert new == text, "figures need placement"
     elif new != text:

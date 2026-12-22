@@ -19,6 +19,8 @@ ROENTGEN = 1.405
 # p. 365: mercury-thermometer reading Q for trials 1..16
 Q = [286.0, 290.2, 295.5, 333.5, 335.0, 330.5, 342.0, 342.5,
      338.8, 350.5, 341.5, 328.3, 338.5, 338.0, 346.5, 340.5]
+LQ365 = [-10.6, 2.9, 4.8, -3.1, 2.8, 9.9, -1.0, 0.4,
+         4.6, 5.8, -8.5, 6.1, -2.6, -0.4, -2.2, -0.2]
 K365 = [1.685, 1.668, 1.653, 1.664, 1.669, 1.651, 1.671, 1.673,
         1.662, 1.675, 1.678, 1.644, 1.664, 1.665, 1.681, 1.667]
 
@@ -89,7 +91,7 @@ def main():
     humid = [1 - 10 ** (v[4] - 10) for v in inputs]
     print(f"  1-d over the 16 rows: {pct(min(humid)):.2f}% to {pct(max(humid)):.2f}%")
 
-    print("4. Row recomputation (check 1) and printed digits (check 3)")
+    print("4. Row recomputation (check 1) and printed digits (check 2)")
     steps = (0.05, 0.005, 0.05, 0.005, 0.000005)
     residual, ok, half = [], [], []
     for i, (v, p) in enumerate(zip(inputs, printed), 1):
@@ -110,9 +112,12 @@ def main():
     need = inputs[12][3] * sqrt(printed[12] / ratio(*inputs[12]))
     print(f"  row 13: l' alone would have to be {need:.3f} mm")
     print(f"  rows whose digit interval admits the printed value: {len(ok)} of 16")
+    wlo, whi = (kprime[12] - 0.00005) / ROENTGEN, (kprime[12] + 0.00005) / ROENTGEN
+    print(f"  row 13 witness: k'={kprime[12]:.4f} / 1.405 gives {wlo:.5f}..{whi:.5f}; 1.405*{printed[12]}={ROENTGEN * printed[12]:.5f}")
+    assert not wlo <= ratio(*inputs[12]) <= whi
     assert len(ok) == 16 and others < 0.0001 and isclose(residual[12], 0.000973, abs_tol=2e-6)
 
-    print("5. Scatter between runs (check 2)")
+    print("5. Scatter between runs (check 3)")
     m1 = stats("apparatus I", printed[:10])[0]
     m2 = stats("apparatus II", printed[10:15])[0]
     ma, sa = stats("all 16", printed)
@@ -143,6 +148,7 @@ def main():
         print(f"  {i:2d} Q={q:.1f} L={v[2]:.1f} L-Q={d:+.1f} k'={k:.3f}")
     print(f"  |L-Q|>=8 trials: {[i for i, d in enumerate(lq, 1) if abs(d) >= 8]}; "
           f"mean |L-Q|={mean(map(abs, lq)):.2f}")
+    assert lq == LQ365  # the printed L-Q column equals L minus Q
     slope, r = slope_and_r(lq, printed)
     expected = -mean(p / (273 + v[2]) for p, v in zip(printed, inputs))
     print(f"  slope of ratio on L-Q: {slope:.6f} per K; r={r:.3f}; "
@@ -192,6 +198,11 @@ def main():
     print(f"  chosen t'={tprime}, formula returns {back:.6f}")
     assert isclose(back, tprime)
     print(f"  v/V: {pct(3.69 / 346):.2f}% and {pct(5.31 / 340):.2f}%")
+
+    print("12. Rounded forms used in the text")
+    print(f"  1.186*1.3945={1.186 * 1.3945:.3f}; 9/7={9 / 7:.2f}; starred SD={s_st:.4f}; SD with Q={sq:.5f}")
+    print(f"  slope={slope:.5f}; r={r:.3f}; full-error slope={expected:.5f}; 2/T max={pct(max(2 / (273 + v[0]) for v in inputs)):.2f}%")
+    print(f"  1.186*1.405={1.186 * ROENTGEN:.5f}")
 
     print("PASS")
 

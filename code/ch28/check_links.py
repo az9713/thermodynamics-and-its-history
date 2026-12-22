@@ -5,6 +5,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import runpy
+from time import sleep
 from urllib.parse import unquote, urldefrag, urlsplit
 
 from add_figures import CHAPTER, DRAWN, NUMBER, manifest
@@ -53,14 +54,29 @@ def main():
     sources = check_html(args.html)
     if args.online:
         documents = sorted({urldefrag(url).url for url in sources})
-        with ThreadPoolExecutor(max_workers=6) as pool:
-            failures = [(u, why) for u, why in pool.map(SHARED["probe"], documents) if why]
-        for url, why in failures:
-            print(f"Source unavailable to the automated probe ({why}): {url}")
-        print(f"{len(documents) - len(failures)}/{len(documents)} remote source documents reachable")
-        if failures:
-            raise SystemExit(1)
+        hosts = {}
+        for url in documents:
+            hosts.setdefault(urlsplit(url).netloc, []).append(url)
 
+        def probe_host(urls):  # one request at a time per host, 1 s apart
+            results = []
+            for url in urls:
+                results.append(SHARED["probe"](url))
+                sleep(1)
+            return results
+
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            results = [item for group in pool.map(probe_host, hosts.values()) for item in group]
+        refused = [(u, why) for u, why in results if why in ("HTTP 401", "HTTP 403", "HTTP 429")]
+        failed = [(u, why) for u, why in results if why and (u, why) not in refused]
+        for url, why in failed:
+            print(f"FAILURE ({why}): {url}")
+        for url, why in refused:
+            print(f"Refuses automated requests ({why}): {url}")
+        print(f"{len(documents) - len(failed) - len(refused)}/{len(documents)} reachable on {len(hosts)} hosts; "
+              f"{len(refused)} refused; {len(failed)} failed")
+        if failed:
+            raise SystemExit(1)
 
 if __name__ == "__main__":
     main()

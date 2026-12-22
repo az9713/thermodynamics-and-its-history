@@ -26,6 +26,18 @@ def working_names(text):
     return found
 
 
+EQ_OR_NUMBER = re.compile(
+    r"(Eqs?\.\s*(?:\(\d+\.\d+[a-z]?\)(?:\s*(?:–|-|,|and|to)\s*)?)+)|\((\d+\.\d+[a-z]?)\)")
+
+
+def table_numbers(text):
+    """In a table row a bracketed number is data, not a reference, unless "Eq." stands before it.
+    (A number that is an existing tag would pass the reference test in any case.)"""
+    return "\n".join(
+        EQ_OR_NUMBER.sub(lambda m: m[1] or m[2], line) if line.startswith("|") else line
+        for line in text.split("\n"))
+
+
 def local_rows(text, number=28):
     """Give END-MATTER's per-section symbol tables the row form that check_symbols reads."""
     table = text.split("## Symbols used in individual sections\n", 1)
@@ -65,7 +77,7 @@ def main(number=28):
 
     checks = (
         controls,
-        lambda: shared["check_structure"](numbered(text, number), number),
+        lambda: shared["check_structure"](table_numbers(numbered(text, number)), number),
         lambda: shared["check_symbols"](
             local_rows(text, number).replace("### Starting quantities", "### Notation and units"), number),
         names,

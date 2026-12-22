@@ -14,6 +14,7 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $N_A,U_A,E_1,E_2,m,N_0,T_0$ | Molecules and energy in part $A$, energies exchanged, number of molecules entering in one exchange, and initial values. |
 | $e_a,\sigma_a,D,\delta,t,\chi$ | Energy of molecule $a$, sign of its half, energy difference of the halves, fraction of the total energy, a free parameter and a sum of three squared normal variables. |
 | $\mathsf X,\mathsf A,\mathsf B,\mathcal T,\mu,p,k$ | States at the given energy, two subsets, the motion over a fixed time, its invariant measure, chance in one period and number of periods. |
+| $c,T_c,j$ | Subscript of the colder temperature; summation index in the factorial estimate. |
 
 ### §28.2
 
@@ -26,6 +27,7 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $\omega_N,a,\Gamma,B,\alpha,\gamma$ | Shell weight of $N$ atoms, its one-atom constant, gamma and beta integrals and their arguments. |
 | $K,W,u,\rho,\zeta,T_0,a$ | Kinetic energy, $E-mgz$, the ratio $K/W$, one-atom density, depth below the level $E/(mg)$, and, in the proposed temperature law, the top temperature and gradient. The last two letters have these meanings from that point on. |
 | $\delta,D,\mathbf n,j$ | In the two-atom run: hop height, distance of centres at contact, line of centres and exchanged velocity component. |
+| $\epsilon,s,t,w,x,y$ | Energy of the last atom; substitution variables; velocity integration variable; horizontal coordinates, later $x=mgz/(k_BT)$ and $y=2x/(5N)$. |
 
 ### §28.3
 
@@ -36,6 +38,7 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $\mu,A,B,E_{A\to B},J_\tau$ | Invariant probability, two macroscopic sets of states, the starts that pass between them and the map $\mathcal R\Phi_\tau$. |
 | $\mathcal N,\mathcal U,f_\Theta,\Theta,c,G$ | Nonuniform and uniform states, fraction of the time $\Theta$ spent in $\mathcal N$, a threshold and the starts that reach it. |
 | $x,v,t,\sigma_t,k$ | In the ring model: cell, velocity, number of ticks, chance of being in the left half and number of balls there. |
+| $\delta,a,n,y$ | Heat increment in $\delta Q$; threshold for the change of $S$; number of balls in the ring model; vertical velocity component in the two-ball example. |
 
 ### §28.4
 
@@ -44,8 +47,9 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $N,j_a,b,\lambda,\varepsilon,L,p$ | Number of molecules, level of molecule $a$, cap, total index, energy step, total energy and last level. |
 | $w_j,N_j,W,J,z$ | Occupation of level $j$, places still free, assignments in a row, all admissible words and a counting variable. |
 | $m,(m)_w,s,r,d,C(s,r)$ | Slips of each numeral, falling product, places left, sum still required, next digit and number of completions. |
-| $\bar w_j,\mu$ | Mean occupation over all words and the limit of $\lambda/N$. |
+| $\bar w_j,\rho$ | Mean occupation over all words and the limit of $\lambda/N$, the mean number of steps per molecule. |
 | $F_i,k,\mathsf p,a,t,F_0$ | Source fractions, sample size, chance of the sample, a multiplier, the ratio of two multipliers and the zero-energy fraction. |
+| $i,n$ | Summation and class index; argument of the factorial estimate. |
 
 ### §28.5
 
@@ -57,6 +61,7 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $w^\circ,B,\delta,J,E,\varepsilon,u$ | Approximating row and its error constant, a distance, number of all words, energy, energy step and $\varepsilon/\mu$. |
 | $\mathbf v,c,u,v,w,F,f,\Delta,\Delta_0,\Omega$ | Velocity, speed, components, normalized density, number density, cell volume, reference volume and measure of permutability. |
 | $a,s,F_*,p_E,\mathbf V,\zeta,\eta,w_{abc}$ | From the passage on the two limits onward: half-side and cell side of the velocity box, maximizing density, energy density, mean velocity, two further cell sides and the occupation of a cell. |
+| $\alpha,\beta,\gamma,\theta_j,h,i,j$ | Components of the mean velocity in Boltzmann's letters; rounding remainders; $h(z)$, the auxiliary function of the inequality (also his exponent coefficient); indices. |
 
 ### §28.6
 
@@ -67,13 +72,14 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $\Omega,\Omega_*,K,\Delta_6,w_i,W$ | Measure and its equilibrium value, number of six-dimensional cells, their volume, occupations and number of labelings. |
 | $U,P,p,dQ,\delta Q_{\rm rev},C,S,k_B,R$ | Internal energy, pressure (printed $p$), heat, reversible heat, additive constant, entropy and gas constants. |
 | $N',\Delta\Omega_{\rm sur}$ | Molecules of the surrounding gas and the change of its measure. |
+| $E^*,F_*,I(a),\theta,i,j,l,\mathbf r,r,s,t,u,v,w,x,y,z$ | One-atom quantity of Chapter 24; equilibrium velocity density; Gaussian integral; polar angle; indices; natural logarithm in Boltzmann's letters; position; polar radius; time in $dt$; integration variable on a line and, with $v,w$, velocity components; coordinates, and $z=f/f_*$. |
 
 ### §28.7
 
 | Symbols | Meaning |
 |---|---|
 | $n,e,K_{\rm tr},U,J,\theta,p_0,V_0$ | Maxwell's number of variables and potential share, translational kinetic energy, energy, Joule's equivalent, absolute temperature and reference pressure and volume. |
-| $m,w,\kappa,\gamma,C_P,C_V$ | Boltzmann's number of variables, heat for the translational energy per degree, internal-work ratio, heat ratio and heat capacities. |
+| $m_{\rm c},w,\kappa,\gamma,C_P,C_V$ | Boltzmann's number of variables, heat for the translational energy per degree, internal-work ratio, heat ratio and heat capacities. |
 | $H,K,k,\varphi,\tau,R,\varepsilon,n$ | In Kundt and Warburg's argument: total and translational energy, heat ratio, potential energy, absolute temperature, gas constant, potential term and number of atoms. |
 | $u_1,\rho_1,p_1,\rho_0,x,t,s,U_{\rm s},R_s,c_V,c_P,c,B,\lambda,\nu$ | Small disturbances, still density, coordinates, entropy and energy per unit mass, gas and heat constants per unit mass, sound speed, amplitude, wavelength and frequency. |
 | $l,l',d,d',k,k',T,T',r$ | Half wavelengths, densities relative to air, printed heat ratios of air and mercury vapor, absolute temperatures and the ratio $k'/k$. |
@@ -81,6 +87,7 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $Q,L$ | Mercury-thermometer and air-thermometer temperatures in the comparison table. |
 | $c_{\rm Hg},c_{\rm air},R$ | Heats per unit volume and the molar gas constant. |
 | $m_1,m_2,M,\mu,\mathbf X,\mathbf r,r,\theta,\phi,a,k_{\rm s},f$ | Two-atom molecule: masses, total and reduced mass, center of mass, relative position and its polar coordinates, rest separation, bond stiffness and number of squared terms. |
+| $E,\delta$ | Energies of the two-atom molecule; small relative change. |
 
 ### §28.8
 
@@ -95,6 +102,7 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $\beta,Z,T,k_B,x,x_\pm,I_i,\kappa,h,\vartheta,\chi,I$ | Canonical parameter, partition integral, temperature, a coordinate and its limits, moments of inertia, spring constant, pendulum energy scale, rotor angles and rotor inertia. |
 | $N,f,U,P,V,C_V,C_P,\gamma$ | Molecules, quadratic terms, energy, pressure, volume, heat capacities and their ratio. |
 | $A_\Theta,U_t,\bar\varphi,\mathcal I,\mathcal D,\chi,\psi,C(s),\delta$ | Time average, evolution of functions, projection onto invariant functions, the two sets of functions, functions, correlation and a tolerance. |
+| $\alpha,b,i,u$ | Gamma-function argument; upper limit of integration; coordinate index; velocity before the wall impact. |
 
 ## Not found
 
