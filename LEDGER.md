@@ -43730,6 +43730,35 @@ The reports with each claim's access level are in EVIDENCE.md Part 41.
 - edition opened: https://library.ethz.ch/en/collections-and-archives/platforms/einstein-online/ausserordentlicher-professor-an-der-universitaet-zuerich-profes.html , SEC
 - limits: decree not read.
 
+### L36-V14
+- claim: Stark in 1907 used the relation of energy and frequency for canal rays and says in a footnote that Einstein's similar line of thought on the photoelectric rays was found afterwards.
+- class: use of work
+- source: J. Stark, "Beziehung des Doppler-Effektes bei Kanalstrahlen zur Planckschen Strahlungstheorie", Phys. Z. 8, 1907, from p. 913.
+- type: D
+- quote: none taken.
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1907-12-15_25 , machine text
+- limits: footnote not read on the page image.
+
+### L36-V15
+- claim: Stark in 1908 called the canal ray observations a first direct experimental confirmation of the hypothesis of light quanta, "it seems", and named Planck and Einstein.
+- class: use of work
+- source: J. Stark, "Neue Beobachtungen an Kanalstrahlen in Beziehung zur Lichtquantenhypothese", Phys. Z. 9, 1908, pp. 768, 771.
+- type: D
+- quote: "Durch die vorliegenden Beobachtungen scheint eine erste direkte experimentelle Bestätigung der Lichtquantenhypothese gewonnen zu sein."
+- translation: "A first direct experimental confirmation of the hypothesis of light quanta seems to have been gained by the present observations."
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-11-01_22 , IMG
+- limits: p. 768 holds that a discontinuous structure of the radiant energy in the ether need not be postulated.
+
+### L36-V16
+- claim: Stark concluded in a paper printed on 1 September 1909 that X rays consist of single quanta with single directions, by another way than Einstein.
+- class: use of work
+- source: J. Stark, "Über Röntgenstrahlen und die atomistische Konstitution der Strahlung", Phys. Z. 10, No. 17, pp. 579-586, here p. 583; received 23 July 1909.
+- type: D
+- quote: "komme ich auf einem anderen Wege als Einstein, der vielleicht übersichtlicher und kürzer ist, zu derselben Folgerung wie Einstein"
+- translation: "I come, by another way than Einstein, which is perhaps clearer and shorter, to the same conclusion as Einstein"
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-09-01_17 , IMG
+- limits: the paper proposes a test and leaves the decision to experiment.
+
 # Chapter 37, "The atoms counted"
 
 The reports with each claim's access level are in EVIDENCE.md Part 42.

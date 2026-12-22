@@ -102339,7 +102339,7 @@ Lorentz, Jeans, Ritz (use of work; judgement in print; Ritz named with "im Gegen
 - quote: "die interessante Anwendung, die Herr Stark von der Lichtquantentheorie gemacht hat"
 - translation: "the interesting application that Mr Stark has made of the light quantum theory" (translation by the agent)
 - edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n6, IMG
-- limits: Stark 1908 not opened
+- limits: Stark 1908 not opened for this claim (opened later: LEDGER.md L36-V15)
 
 ### L36-F11
 - claim: Ritz replied in print to Einstein's January paper and rejected the view on retarded and advanced solutions.
