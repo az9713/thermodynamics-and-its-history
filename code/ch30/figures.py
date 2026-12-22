@@ -74,7 +74,7 @@ def two_columns():
     both = data["both"]
     assert len(both) == 86
     fig, ax = figure(5.6)
-    ax.plot([0.75, 2.85], [0.75, 2.85], color=MUTED, lw=1.1, label="equal values")
+    ax.plot([0.65, 2.85], [0.65, 2.85], color=MUTED, lw=1.1, label="equal values")
     for code, label, marker, colour in (("S", "salts", "o", ORANGE), ("A", "acids", "s", TEAL),
                                         ("B", "bases", "^", TEXT), ("N", "non-conductors", "x", MUTED)):
         rows = [r for r in both if r["c"] == code]
@@ -87,8 +87,9 @@ def two_columns():
         ax.annotate(text, (r["ic"], r["tf"]), offset, textcoords="offset points", fontsize=10, ha=side)
     ax.set_xlabel("i from conductivity")
     ax.set_ylabel("i from freezing point")
-    ax.set_xlim(0.75, 2.85)
-    ax.set_ylim(0.75, 3.35)
+    ax.set_xlim(0.65, 2.85)
+    ax.set_ylim(0.65, 3.35)
+    assert all(0.7 < r["ic"] < 2.8 and 0.7 < r["tf"] < 2.85 for r in both)     # no marker on an edge, none under the legend
     ax.set_aspect("equal", adjustable="box")
     ax.legend(loc="upper left", ncols=2, fontsize=9.5, handletextpad=0.3, columnspacing=0.8)
     save(fig, "two-columns.svg")
@@ -188,15 +189,19 @@ def rate_temperature():
     data = section("ep308_rate")
     T, hood_t, hood_k = data["T"], data["HT"], data["HR"]
     name, _, t0, k0, A, rows = data["S"][6]
+    _, _, h0, hk, hA, _ = data["S"][0]
+    formula, hood = data["arr1"], data["hood_f"]
+    factor = round(hood(11) / hood(10), 3)
     assert len(hood_t) == 19 and name.startswith("6") and A == 13060 and len(rows) == 7
     fig, (top, middle, bottom) = figure(8.4, 3, gridspec_kw={"height_ratios": [1.35, 1.35, 1]})
     t = np.linspace(10, 32, 100)
     inverse = [1000 / T(x) for x in t]
-    top.plot(inverse, [log(1.46) + 7695 * (x - 14) / (T(14) * T(x)) for x in t], color=TEAL, label="formula, A = 7695 K")
-    top.plot(inverse, [log(1.093) * (x - 10) for x in t], color=TEXT, ls="--", label="Hood: 1.093 per degree")
+    top.plot(inverse, [log(formula(x)) for x in t], color=TEAL, label=f"formula, A = {hA} K")
+    top.plot(inverse, [log(hood(x)) for x in t], color=TEXT, ls="--", label=f"Hood: {factor} per degree")
     top.plot([1000 / T(x) for x in hood_t], [log(k) for k in hood_k], "o", color=ORANGE, mfc="none", ms=5,
              label="Hood, 19 rows")
     top.set_ylabel("ln k (relative)")
+    top.set_xlabel("1000 / T  (1/K)")
     top.legend(loc="upper right", fontsize=9.5)
 
     x = np.array([1000 / T(c) for c, _ in rows])

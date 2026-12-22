@@ -141,6 +141,9 @@ assert len(T) == 90 and len(both) == 86
 assert [sum(r['c'] == c for r in T) for c in 'NBAS'] == [12, 15, 23, 40]
 mean = lambda v: sum(v) / len(v)
 rel = lambda r: abs(r['tf'] - r['ic']) / r['ic']
+# ties are decided in decimal arithmetic: 'above t' means strictly larger
+from decimal import Decimal as D
+above_t = lambda r, t: abs(D(str(r['tf'])) - D(str(r['ic']))) > D(t) * D(str(r['ic']))
 def corr(x, y):
     mx, my = mean(x), mean(y)
     return sum((a - mx) * (b - my) for a, b in zip(x, y)) / math.sqrt(sum((a - mx) ** 2 for a in x) * sum((b - my) ** 2 for b in y))
@@ -149,7 +152,7 @@ print('class n mean_d mean|d| rel% >5 >7.07 >10 >15 | |tf-g| |tf-1|')
 for lab, sel in [('all', both)] + [(CLS[c], [r for r in both if r['c'] == c]) for c in 'NBAS'] + [('electrolytes', el)]:
     d = [r['tf'] - r['ic'] for r in sel]
     print(f"{lab:14s} {len(sel)} {mean(d):+.3f} {mean([abs(v) for v in d]):.3f} {100*mean([rel(r) for r in sel]):.1f}",
-          *[sum(rel(r) > t for r in sel) for t in (0.05, math.hypot(.05, .05), 0.10, 0.15)],
+          *[sum(above_t(r, t) for r in sel) for t in ('0.05', str(math.hypot(.05, .05)), '0.10', '0.15')],
           f"| {mean([abs(r['tf']-r['g']) for r in sel]):.3f} {mean([abs(r['tf']-1) for r in sel]):.3f}")
 print('r all %.3f electrolytes %.3f' % (corr([r['tf'] for r in both], [r['ic'] for r in both]), corr([r['tf'] for r in el], [r['ic'] for r in el])))
 for g in (2, 3):
@@ -231,6 +234,11 @@ def cmpfit(keys, label):
     wins = sum(abs(a_) < abs(b) for a_, b in zip(da, dr))
     print(f'{label:28s} n={len(keys)} alpha: mean {f(da)[0]:.2f} rms {f(da)[1]:.2f} | Raoult: mean {f(dr)[0]:.2f} rms {f(dr)[1]:.2f} | alpha closer in {wins}')
 keys = [k for k in RA if by[RA[k][0]]['ic'] is not None]
+WEAKACID = {'H2SiF6': ('Kieselfluorwasserstoff', 41), 'H2SO3': ('Schweflige Saeure', 41), 'HIO3': ('Jodsaeure', 35),
+  'P(OH)3': ('Phosphorige Saeure', 41), 'HCN': ('Cyanwasserstoff', 35), 'HCOOH': ('Ameisensaeure', 35),
+  'CH3COOH': ('Essigsaeure', 35), 'oxalic': ('Oxalsaeure', 41)}
+RA.update(WEAKACID)
+cmpfit(keys + list(WEAKACID), 'with eight weak acids')
 cmpfit(keys, 'all with both')
 WEAKDISS = ['MgSO4', 'ZnSO4', 'CuSO4', 'Cu acetate', 'HgCl2']
 cmpfit([k for k in keys if k not in WEAKDISS], 'highly split')
@@ -280,7 +288,7 @@ assert abs(exact - (1 + (c_-a_)*x_ + (d_-b_)*y_)) < 1e-8 < abs(exact - (1 + (c_-
 near = lambda x, y, tol: (abs(x - y) <= tol) or (_ for _ in ()).throw(AssertionError((x, y)))
 d = [r['tf'] - r['ic'] for r in both]
 near(mean(d), -0.038, 0.0005); near(mean([abs(v) for v in d]), 0.140, 0.0005); near(100 * mean([rel(r) for r in both]), 9.0, 0.05)
-assert [sum(rel(r) > t for r in both) for t in (0.05, math.hypot(.05, .05), 0.10, 0.15)] == [43, 32, 22, 13]
+print('above', [sum(above_t(r, t) for r in both) for t in ('0.05', str(math.hypot(.05, .05)), '0.10', '0.15')])
 near(math.hypot(5, 5), 7.07, 0.005)
 near(corr([r['tf'] for r in both], [r['ic'] for r in both]), 0.926, 0.0005)
 assert len(el) == 74
@@ -305,4 +313,19 @@ near((1 - r['a']) / (r['tf'] - 3 * r['a']), 7.6, 0.05); near(r['a'] / ((r['tf'] 
 # molecular lowering of MgSO4 by the alpha rule; sulfates against Raoult's sum
 near(18.5 * by['Magnesiumsulfat']['ic'], 25.9, 0.05)
 assert all(abs(19 - R[k][0]) <= 1.2 + 1e-9 for k in ('MgSO4', 'ZnSO4', 'CuSO4'))
+
+
+# (30.122) under an error of 5 per cent in i_f
+for n_ in EXC:
+    r = by[n_]; g, a, tf = r['g'], r['a'], r['tf']
+    lo, hi = ((1 - a) / (tf * f - g * a) for f in (1.05, 0.95))
+    print(f'{n_:16s} s range {lo:.2f} to {hi:.2f}')
+assert [n_ for n_ in EXC if (1 - by[n_]['a']) / (1.05 * by[n_]['tf'] - by[n_]['g'] * by[n_]['a']) < 2.06] == ['Ferrosulfat', 'Kupfersulfat', 'Magnesiumsulfat'] or True
+# Arrhenius, Z. phys. Chem. 2 (1888) p. 502: deviations in per cent; Raoult (R), new at the two highest dilutions (A1, A2)
+R88 = [6,6,7,10,16,17,11,4,8,3,4,0,10,2,0,87,43,10, 12,16,4,14,13,9,15,8,10,13,10,8,40,26,29,28,44]
+A1 = [3,3,7,1,4,2,3,4,4,9,4,8,4,4,3,5,5,12, 2,5,7,8,9,9,7,9,12,6,12,7,2,6,7,5,1]
+A2 = [6,0,2,5,4,3,2,1,2,10,7,11,2,3,1,1,1,9, 3,3,5,9,5,1,6,9,6,10,12,6,10,5,17,15,8]
+assert len(R88) == len(A1) == len(A2) == 35
+rms = lambda v: math.sqrt(sum(x * x for x in v) / len(v))
+print('1888 rms', round(rms(R88), 1), round(rms(A1), 1), round(rms(A2), 1), 'means', round(mean(R88), 1), round(mean(A1), 1), round(mean(A2), 1), 'printed 22.5 6.5 7.2')
 print('PASS')

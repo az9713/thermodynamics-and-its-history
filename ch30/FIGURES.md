@@ -8,7 +8,7 @@ The [plotting program](../code/ch30/figures.py) takes the data from the section 
 
 **Text alternative.** A vessel in three parts with silver electrodes. Silver ions cross each boundary toward the cathode and nitrate ions toward the anode. The salt falls at the cathode, is unchanged in the middle and rises at the anode.
 
-**Caption.** Modern reconstruction. Transport of ions in silver nitrate between silver electrodes, for one mole of charge. The shares 0.474 for silver and 0.526 for nitrate are the mean of five values that Hittorf measured in 1853 on dilute solutions. No uncertainty is printed.
+**Caption.** Modern reconstruction. Transport of ions in silver nitrate between silver electrodes, for one mole of charge. The shares 0.474 for silver and 0.526 for nitrate are this book’s mean of five values that Hittorf measured in 1853 on dilute solutions, subtracted from 1 for nitrate. No uncertainty is printed.
 
 **Data.** `ep301_active.py`, list `five` (Hittorf's five dilute values).
 
@@ -48,6 +48,6 @@ The [plotting program](../code/ch30/figures.py) takes the data from the section 
 
 **Text alternative.** Three graphs against 1000 over T. Hood's nineteen rate values lie near a straight line. A second set, sodium chloroacetate, lies near a straight line too, but its distances from the line are positive at both ends and negative in the middle.
 
-**Caption.** Modern reconstruction. Above: Hood’s 19 values of 1885, the formula of 1889 with A = 7695 K, and Hood’s own rule of a factor 1.093 per degree. Middle and below: the sodium chloroacetate set from the paper of 1889 with its least-squares straight line, and the distance of each point from the line. That distance bends upward, so this set is not a straight line in 1/T. The observers print no uncertainties.
+**Caption.** Modern reconstruction. Above: Hood’s 19 values of 1885, the formula of 1889 with A = 7695 K, and Hood’s own rule of a factor 1.093 per degree. Middle and below: the sodium chloroacetate set from the paper of 1889 with its least-squares straight line, and the distance of each point from the line. The points lie above the line at both ends and below it between them. The observers print no uncertainties.
 
 **Data.** `ep308_rate.py`, `HT`, `HR` and set 6 of `S`.

@@ -96,15 +96,15 @@ engine.ANCHORS = {
     "philmag-1885-p326-hood-curves.jpg": "#### Nineteen temperatures",
     "zpc-1889-p227-arrhenius-hood.jpg": "#### One formula for eight tables",
     "zpc-1892-p330-arrhenius.jpg": "#### Stockholm and Berlin, 1892",
-    "zpc-1892-p636-planck.jpg": "#### What each kind of evidence supports",
-    "arrhenius-bergh-1911.jpg": "<### Notes",
+    "zpc-1892-p636-planck.jpg": "<#### What each kind of evidence supports",
+    "arrhenius-bergh-1911.jpg": "#### What each kind of evidence supports",
 }
 
 # name: (section, anchor, alternative text, caption)
 engine.DRAWN = {
     "transport-cell.svg": (1, "#### 2. What Hittorf's experiment measures",
         "A vessel in three parts with silver electrodes. Silver ions cross each boundary toward the cathode and nitrate ions toward the anode. The salt falls at the cathode, is unchanged in the middle and rises at the anode.",
-        "Modern reconstruction. Transport of ions in silver nitrate between silver electrodes, for one mole of charge. The shares 0.474 for silver and 0.526 for nitrate are the mean of five values that Hittorf measured in 1853 on dilute solutions. No uncertainty is printed."),
+        "Modern reconstruction. Transport of ions in silver nitrate between silver electrodes, for one mole of charge. The shares 0.474 for silver and 0.526 for nitrate are this book’s mean of five values that Hittorf measured in 1853 on dilute solutions, subtracted from 1 for nitrate. No uncertainty is printed."),
     "two-columns.svg": (3, "#### 3. How close the columns come",
         "Scatter plot of i from freezing points against i from conductivity for 86 substances, with the line on which the two values are equal. Most points lie near the line; phosphoric acid and hydrofluosilicic acid lie far above it.",
         "Modern reconstruction. The two columns of 1887 for the 86 substances that have both values, out of 90 listed. On the line the two methods agree. No uncertainties are printed."),
@@ -119,7 +119,7 @@ engine.DRAWN = {
         "Modern reconstruction. Computed voltages at 18 °C: a silver cell with silver nitrate 0.1 and 0.01 mol/L and a nitrate transport number 0.527, and a calomel cell with hydrochloric acid in the ratio 10 to 1 and the mobilities of 1889. The two electrode voltages are shown only as their sum, which does not contain the unknown solution tension. The junction has the sign of the electrode part in both cells and adds 3.1 and 38.6 mV to it."),
     "rate-temperature.svg": (8, "#### How much the fits test",
         "Three graphs against 1000 over T. Hood's nineteen rate values lie near a straight line. A second set, sodium chloroacetate, lies near a straight line too, but its distances from the line are positive at both ends and negative in the middle.",
-        "Modern reconstruction. Above: Hood’s 19 values of 1885, the formula of 1889 with A = 7695 K, and Hood’s own rule of a factor 1.093 per degree. Middle and below: the sodium chloroacetate set from the paper of 1889 with its least-squares straight line, and the distance of each point from the line. That distance bends upward, so this set is not a straight line in 1/T. The observers print no uncertainties."),
+        "Modern reconstruction. Above: Hood’s 19 values of 1885, the formula of 1889 with A = 7695 K, and Hood’s own rule of a factor 1.093 per degree. Middle and below: the sodium chloroacetate set from the paper of 1889 with its least-squares straight line, and the distance of each point from the line. The points lie above the line at both ends and below it between them. The observers print no uncertainties."),
 }
 
 engine.PLACEMENTS = engine.placements()

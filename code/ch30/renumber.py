@@ -6,7 +6,7 @@ Section k owns the tags (30.60k-59) to (30.60k); they are numbered in the order 
 commands in ch30/ep30k.md. References are changed in ch30/ep30k.md (comments included),
 ch30/CH30-FRAME.md and code/ch30/ep30k_*.py (comments and strings only). Forms that change:
 \\tag{30.n}, (30.n), (30.n)-(30.m), (30.n-m), (30.n, 30.m), "eq. 30.n, 30.m".
-Any other bare 30.n that is also a tag number is listed and left alone.
+Any other bare 30.n whose number moves is listed and left alone.
 
 --check    print the plan, write nothing
 --partial  allow missing sections and references to tags that do not exist
@@ -131,7 +131,7 @@ def main():
         for start, stop in regions(path, text):
             for match in BARE.finditer(text, start, stop):
                 n = int(match[1])
-                if (n in mapping and not any(s <= match.start() < t for s, t in covered)
+                if (mapping.get(n, n) != n and not any(s <= match.start() < t for s, t in covered)
                         and not SKIP_BARE.search(text[max(0, match.start() - 24):match.start()])):
                     bare.append(f"{where(path, text, match.start())}: bare 30.{n} "
                                 f"(would be 30.{mapping[n]}), not changed")
