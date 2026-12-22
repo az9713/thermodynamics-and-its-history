@@ -121,6 +121,16 @@ corrected = K * 291 * 2 * tp("NH4", "OH") * ln(.305 * itp(.305) / (.032 * itp(.0
 print(f"NH4OH column V recomputed {corrected:.4f} (printed 0.0188)")
 near(corrected, .0161, 2e-4)
 
+# the same, interpolated linearly in both logarithms (review repair)
+def itp_loglog(m):
+    lo = max(k for k in lam if k <= m); hi = min(k for k in lam if k >= m)
+    w = ln(m / lo) / ln(hi / lo)
+    return math.exp(ln(lam[lo]) + w * (ln(lam[hi]) - ln(lam[lo])))
+loglog = K * 291 * 2 * tp("NH4", "OH") * ln(.305 * itp_loglog(.305) / (.032 * itp_loglog(.032)))
+print(f"NH4OH column V, log-log {loglog:.4f}")
+near(loglog, .0148, 5e-5)
+assert v["Ac"] == 26 and u["Ag"] == 42
+
 # junction/electrode ratios, pp.161-162
 near((272 - 54) / 326, .67, .005)
 near((143 - 24) / 167, .72, .01)
@@ -233,4 +243,15 @@ near(w / 1000, 9.30, .02)
 # Grid of the ions: fraction moved
 print(f"t_H {t_H:.3f} t_Cl {1-t_H:.3f}")
 near(t_H, .834, .001)
+# combined cell with the junction of equal splitting, (30.370) at 0.0091 (review repair)
+j3 = planck("H", "K")
+total = e1 + .0394 + j3
+print(f"combined with (30.370): {e1:.4f} + 0.0394 + {j3:.4f} = {total:.4f}, {100*(total/.118-1):+.1f}%")
+near(j3, .0282, 5e-5)
+near(round(e1, 4) + .0394 + round(j3, 4), .1283, 5e-5)
+near(total, .128, 5e-4)
+near(100 * (total / .118 - 1), 9, 0.5)
+assert T6["KCl"] == .0215
+# anion transport numbers of the liquid chains, read in (30.362) with 1 = chlorate, 2 = benzenesulfonate
+near(-rt(291) * ((1 - 2 * n1) - (1 - 2 * n2)) * ln10, .0183, 1e-4)
 print("PASS")

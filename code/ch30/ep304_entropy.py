@@ -32,18 +32,36 @@ chk("rms printed differences", rms, 0.0115, 5e-5)
 chk("rms of the ten rows not used for the constants",
     math.sqrt(sum(r * r for r in res) / 10), 0.0126, 5e-5)
 
-# this book's least-squares constants (grid refinement, unweighted in x)
+# the constants follow from x = 0.8923 (p. 201), not from the 0.8922 of the table (p. 202)
+def two_rows(x2):
+    T1, T2 = 273.4 + 26.7, 273.4 + 100.1
+    A, B = (math.log10((1 - x * x) / x ** 2 * T / P) for x, T in ((0.1996, T1), (x2, T2)))
+    lb = (A - B) / (1 / T1 - 1 / T2)
+    return A - lb / T1, lb
+chk("log10 a from x = 0.8923", two_rows(0.8923)[0], LA, 5e-4)
+chk("log10 b from x = 0.8923", two_rows(0.8923)[1], LB, 0.5)
+chk("x = 0.8922 does not give log10 a", float(abs(two_rows(0.8922)[0] - LA) > 0.0015), 1, 0)
+
+# this book's least-squares constants (nested golden-section search, unweighted in x)
 def rms_of(la, lb):
     return math.sqrt(sum((obs - x_of(273.4 + t, la=la, lb=lb)) ** 2 for t, _, obs in ROWS) / len(ROWS))
-la, lb, step_a, step_b = LA, LB, 0.2, 60.0
-for _ in range(60):
-    best = min((rms_of(la + i * step_a, lb + j * step_b), la + i * step_a, lb + j * step_b)
-               for i in range(-3, 4) for j in range(-3, 4))
-    _, la, lb = best
-    step_a *= 0.7; step_b *= 0.7
+def gold(f, lo, hi):
+    g = (math.sqrt(5) - 1) / 2
+    for _ in range(80):
+        c, d = hi - g * (hi - lo), lo + g * (hi - lo)
+        if f(c) < f(d):
+            hi = d
+        else:
+            lo = c
+    return (lo + hi) / 2
+best_la = lambda lb: gold(lambda la: rms_of(la, lb), -12, -6)
+lb = gold(lambda b: rms_of(best_la(b), b), 2500, 3500)
+la = best_la(lb)
 print(f"    fitted log a = {la:.4f}, log b = {lb:.1f}, rms = {rms_of(la, lb):.5f}")
+chk("fitted log10 a", la, -8.945, 5e-4)
+chk("rms with the constants of the text", rms_of(-8.945, 2998), 0.0071, 5e-5)
 chk("rms with fitted constants", rms_of(la, lb), 0.0071, 5e-5)
-chk("fitted log10 b", lb, 2993, 1)
+chk("fitted log10 b", lb, 2998, 0.5)
 chk("x at 101 mm, 22.5 C", x_of(273.4 + 22.5, p=101), 0.428, 0.001)
 chk("observed - that value", 0.390 - x_of(273.4 + 22.5, p=101), -0.038, 0.001)
 

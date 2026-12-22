@@ -161,4 +161,16 @@ for hi,lo,n,pr in ((869,654.8,3,1.099),(654.8,551.2,2,1.090),(551.2,465.3,2,1.08
     assert abs((hi/lo)**(1/n)-pr)<0.0015
 assert round(4.2/1.65,1)==2.5 and round(4.2/3.6,2)==1.17 and (12820-12790)*2==60
 assert abs(0.1531/0.00168-91)<2
+# review repair: Hood's two reagents in equivalent amounts (mmol of electrons)
+fe, clo3 = 0.5637/55.845*1000, 6*0.2057/122.55*1000
+print(f"Hood: Fe(II) {fe:.2f} mmol, chlorate {clo3:.2f} mmol of electrons")
+assert abs(fe-10.1) < 0.05 and abs(clo3-10.1) < 0.05
+# curvature of sets 3a (1 C value with the decimal corrected) and 3b
+for i, want, werr in ((2, -2.6, 0.6), (3, 1.5, 0.5)):
+    c3, se3 = quad(*zip(*S[i][5])); print(f"set {S[i][0]} curvature {c3:.2f} +- {se3:.2f}")
+    assert abs(c3-want) < 0.05 and abs(se3-werr) < 0.05
+# per cent per degree over the eight tables
+ends = [100*(math.exp(A/T(t)-A/T(t+1))-1) for *_, A, rows in S for t in (min(r[0] for r in rows), max(r[0] for r in rows))]
+print(f"per degree, all tables {min(ends):.1f}-{max(ends):.1f} %")
+assert abs(min(ends)-5.9) < 0.05 and abs(max(ends)-18.5) < 0.05
 print("PASS")

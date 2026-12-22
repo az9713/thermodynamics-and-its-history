@@ -1,0 +1,62 @@
+# Chapter 30 repair pass 1: sections 30.1 to 30.4
+
+Item = review file, then item number.
+
+- A1 A1: done, ep303.md:193
+- A1 A2: done, ep303.md:296
+- A1 A4 (30.2): done, ep302.md:140
+- A1 A4 (30.3): done, ep303.md:227
+- A1 A5: done, ep301.md:147
+- A1 A6: done, CH30-FRAME.md:9
+- A1 B3 (-8.945, not -8.94: the pair -8.94, 2998 gives rms 0.0072): done, ep304.md:88
+- A1 B4: done, ep303.md:167
+- A1 B5: done, ep301.md:87
+- A1 B6 (u): done, ep301.md:63
+- A1 B6 (B_w, B_j, B): done, ep304.md:106
+- A1 B7: done, ep304.md:23
+- A1 B8: done, ep304.md:162
+- A1 B9: done, ep303.md:218
+- A1 B10 (US spelling judgment): done, ep303.md:252
+- A1 B11 (two places): done, ep303.md:193
+- A1 B12: done, ep301.md:129
+- A1 B12: done, ep302.md:108
+- A1 B13: done, ep301.md:137
+- A1 B14: done, ep303.md:193
+- A1 B16 (pages 201 and 202 opened: p. 201 prints 0.8923, the table 0.8922; both stated): done, ep304.md:71
+- A1 point 5 (tag 30.201 kept): done, ep304.md:164
+- B1 H1: done, CH30-FRAME.md:9
+- B1 B1 (blocking): done, ep302.md:21
+- B1 N1: done, ep301.md:155
+- B1 N2: done, ep301.md:157
+- B1 N3: done, ep301.md:153
+- B1 N4: done, ep301.md:119
+- B1 N5: done, ep301.md:149
+- B1 N6 (p. 87 and p. 89 opened; "on the same page" removed from the text): done, ep301.md:221
+- B1 N7 (eight places): done, ep301.md:35
+- B1 N8: done, ep301.md:169
+- B1 N9: done, ep302.md:194
+- B1 N10: done, ep302.md:196
+- B1 N11: done, ep302.md:27
+- B1 N12 (with the wording of B3 N18): done, ep302.md:39
+- B1 N13: done, ep302.md:206
+- B1 N14: done, ep302.md:156
+- B1 N20: done, ep302.md:13
+- B1 N15 (adapted: the 100 cm3 fit is already in the sentence before): done, ep303.md:25
+- B1 N16: done, ep303.md:35
+- B1 N17: done, ep303.md:171
+- B1 N18: done, ep303.md:210
+- B1 N19: done, ep303.md:318
+- B1 D2: done, ep303.md:346
+- B2 B1 (blocking): done, ep304.md:240
+- B2 4a: done, ep304.md:192
+- B2 4b: done, ep304.md:240
+- B3 N13(a): done, ep302.md:9
+- B3 N17 (304 form only): done, ep304.md:53
+- B3 N18: done, ep302.md:39
+
+- B1 C1, C2 (captions, add_figures.py): not done here, sent to ch30-fix-2.
+- B1 D1 (ep306.md): not done here, sent to ch30-fix-2.
+- A1 A7, B1, B2, B15 and the symbol rows of B6 and point 5 (END-MATTER.md): not done here, sent to ch30-fix-2.
+- B1 point 1 and 2 (scholarship; Ostwald recollection stays in 30.2): no change needed.
+- A1 B4, addition: one more sentence limits the conclusion, because the paper allows 10 to 15 percent for Grotrian and Klein data.
+- Scripts: ep301, ep302, ep303, ep304 PASS. code/ch30/tag_check.py does not exist; the tag lists of the four sections equal those of HEAD.

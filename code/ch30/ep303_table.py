@@ -334,4 +334,14 @@ A2 = [6,0,2,5,4,3,2,1,2,10,7,11,2,3,1,1,1,9, 3,3,5,9,5,1,6,9,6,10,12,6,10,5,17,1
 assert len(R88) == len(A1) == len(A2) == 35
 rms = lambda v: math.sqrt(sum(x * x for x in v) / len(v))
 print('1888 rms', round(rms(R88), 1), round(rms(A1), 1), round(rms(A2), 1), 'means', round(mean(R88), 1), round(mean(A1), 1), round(mean(A2), 1), 'printed 22.5 6.5 7.2')
+# rows beyond the bounds (section 30.3, subsection 5); boric acid is counted apart
+out = [r for r in el if (r['tf'] > r['g'] or r['tf'] < 1) and r['n'] != 'Borsaeure']
+assert len(out) == 10
+assert len([r for r in out if abs(r['tf'] - (r['g'] if r['tf'] > 1 else 1)) <= 0.05 * (r['g'] if r['tf'] > 1 else 1)]) == 6
+flu = [r for r in el if r['tf'] == 2.46]
+assert len(flu) == 1 and flu[0]['g'] == 2 and 1 <= flu[0]['tf'] <= 3
+# size of the disagreement against errors of 5 per cent in each column
+assert sum(above_t(r, '0.10') for r in both) == 21
+assert sum(above_t(r, '0.14') for r in both) == 14 == sum(above_t(r, str(2 * math.hypot(.05, .05))) for r in both)
+near(len(both) * math.erfc(2 / math.sqrt(2)), 4, 0.1)
 print('PASS')

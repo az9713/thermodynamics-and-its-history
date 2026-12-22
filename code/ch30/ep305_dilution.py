@@ -190,4 +190,10 @@ chk("exercise sqrt ratio", sqrt(1.78e-3)/a, 1.021, 5e-4)
 chk("exercise c at alpha .5", 2*1.78e-5, 3.56e-5, 1e-9)
 chk("exercise factor", (2-a)/(1-a), 2.04, 0.005)
 
+# review repair: butyric entry at 8 liters, Amsterdam limit at 25 C, size of a 1 per cent error in alpha
+chk("butyric C at v=8 from mu 3.870", C_of(100*3.870/360, 8), 0.1460, 5e-5)
+chk("its distance from printed 0.1475 %", (0.1475/C_of(100*3.870/360, 8)-1)*100, 1.0, 0.05)
+chk("Amsterdam limit carried to 25 C", 316+(335-316)*(25-14.1)/5, 357, 0.5)
+chk("1 per cent of the smallest alpha of the NaCl rows", 0.01*(NaCl[-1][1]-1), 0.0074, 5e-5)
+chk("1 per cent of the largest alpha of the NaCl rows", 0.01*(NaCl[0][1]-1), 0.0088, 5e-5)
 print("FAIL " + str(bad) if bad else "PASS")

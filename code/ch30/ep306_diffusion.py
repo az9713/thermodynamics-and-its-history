@@ -114,7 +114,7 @@ near(100 * half, 93, 0.5)
 near(4 / (3 * math.sqrt(3)) / 2, 0.385, 5e-4)
 # rivals (rule 3): other means of the two speeds, k = C * mean(u, v)
 means = {"harmonic (theory)": lambda u, v: 2 * u * v / (u + v), "geometric": lambda u, v: math.sqrt(u * v),
-         "arithmetic": lambda u, v: (u + v) / 2, "slower ion, 2*min": lambda u, v: min(u, v)}
+         "arithmetic": lambda u, v: (u + v) / 2, "slower ion alone": lambda u, v: min(u, v)}
 C_TH = 0.04768 / 2
 for lab, f in means.items():
     x = [f(U[c], V[a]) for _, c, a, *_ in T3]
@@ -124,6 +124,8 @@ for lab, f in means.items():
     r = [xx / yy for xx, yy in zip(x, y)]
     Cf = sum(r) / sum(q * q for q in r)
     fit = sum(abs(yy / (Cf * xx) - 1) for xx, yy in zip(x, y)) / 20
+    if lab == "slower ion alone":
+        near(100 * fixed, 25, 0.5)
     print(f"  {lab:20s} fixed factor {100*fixed:5.1f}%   fitted factor {100*fit:5.1f}% (C/C_th {Cf/C_TH:.3f})")
 
 # potassium salts and the other printed slips
