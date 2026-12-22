@@ -27,3 +27,16 @@ Form of a life sheet: dated rows (date, event, source, page, label, type D/R/H) 
 ## Images
 
 Public domain only (rules of `PIPELINE.md` W1b: no CC BY, CC BY-SA, CC0, no jstor or Gallica scans, no US-only PD): portraits of Planck about 1900, Rubens, Kurlbaum, the Reichsanstalt, the Berlin Physics Institute, title page and first page of the Verhandlungen of 14 December 1900, a figure of the residual-ray apparatus, the plate of measured curves. For each: identity, date, maker, holder, URL, licence, basis, caveat.
+
+## Step 5 material for this task (copied; claims of one agent: test each)
+
+(EVIDENCE.md line 2632, word for word)
+
+### Planck – Boltzmann: Boltzmann's letter of agreement
+- Event: c. 1900–1901 (no date in the source). Planck sent his paper to Boltzmann. Boltzmann answered by letter and agreed in principle.
+- Class check: a paper sent and a letter in answer.
+- Source: M. Planck, "Die Entstehung und bisherige Entwicklung der Quantentheorie" (Nobel lecture, 1920), reprint in *Vorträge, Reden, Erinnerungen* (Springer 2001), p. 30 of that reprint (the page numbers are at the foot of the page). `[S]` https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen
+- Type: R (Planck, 20 years later). The letter itself: not found.
+- Quote: "daß Ludwig Boltzmann in dem Briefe, mit dem er die Zusendung meines Aufsatzes beantwortete, sein Interesse und sein grundsätzliches Einverständnis […] zu erkennen gab." Translation by the agent: "that Ludwig Boltzmann, in the letter with which he answered the sending of my paper, showed his interest and his agreement in principle."
+- Quote status: seen on the page of the source (compared with the page scan: leaf 31 = p. 30).
+- Competing accounts: none found.

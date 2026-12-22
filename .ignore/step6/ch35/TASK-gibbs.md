@@ -18,6 +18,10 @@ Labels of step 5: [S] seen on the page image; [S-ocr] machine text only; [C] cat
 - **D:Gibbs:R13** (EVIDENCE.md line 4194): R13 | from P4, Chapter XV, p. 187–193 | Generic and specific phases: two phases that differ only by the exchange of like particles are one generic phase. Grand ensembles (number of particles not fixed) and petit ensembles. With generic phases the entropy of mixing of like gases is zero. | definition or model | The division by the number of permutations is a choice made to agree with thermodynamics; Gibbs gives no dynamical reason. | [S] for terms and pages, [R] for the last sentence
 - **D:Gibbs:R14** (EVIDENCE.md line 4195): R14 | from P4, preface, p. x | The theory gives six degrees of freedom to a diatomic gas; the experiments on specific heat account for no more than five. Gibbs: one is "building on an insecure foundation" who rests his work on hypotheses about the constitution of matter. He makes no statement about real molecules. | regularity with no derivation | The gap is the stated result: equipartition disagrees with the specific heats. | [S]
 
+### The publications that the P numbers name
+
+- **D:Gibbs P4** (EVIDENCE.md line 4189): P4 | 1902 (preface dated New Haven, December 1901) | Elementary Principles in Statistical Mechanics, developed with especial reference to the rational foundation of thermodynamics | New York: Charles Scribner's Sons; London: Edward Arnold, 1902 (Yale Bicentennial Publications). Chapters I, IV, X, XII, XIV, XV | https://archive.org/details/elementaryprinci00gibbrich | [S] OCR
+
 ## Persons
 
 Gibbs; the authors Gibbs names (Maxwell, Boltzmann, Clausius, Liouville if named).

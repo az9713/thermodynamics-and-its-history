@@ -15,7 +15,7 @@ Form of a life sheet: dated rows (date, event, source, page, label, type D/R/H),
 
 ## Persons
 
-- **Wilhelm Wien (1864 to 1928)**, core, home chapter: whole life in depth (family estate in East Prussia, studies, Helmholtz, Reichsanstalt, Aachen, Giessen, Wuerzburg, Munich, Nobel 1911, death). Sources: the Nobel biography; obituaries of 1928 and 1929; his "Ein Rueckblick" / "Aus dem Leben und Wirken eines Physikers" (1930: check copyright; SEC if closed).
+- **Wilhelm Wien (1864 to 1928)**, core, home chapter: whole life in depth (family estate in East Prussia, studies, Helmholtz, Reichsanstalt, Aachen, Giessen, Würzburg, Munich, Nobel 1911, death). Sources: the Nobel biography; obituaries of 1928 and 1929; his "Ein Rueckblick" / "Aus dem Leben und Wirken eines Physikers" (1930: check copyright; SEC if closed).
 - **Planck:** home chapter is 31 (another agent has his entrance). Record only dated events of 1894 to 1899 and check `.ignore/step6/ch31/`.
 - **Boltzmann:** home chapter is 24, with later events in chapters 28 and 31 (grep `LEDGER.md` and `LIVES.md`). Record only events of 1884 and 1897 to 1898 for this chapter.
 - Supporting, short sheets (5 to 10 rows): **Kirchhoff, Stefan, Paschen, Lummer, Pringsheim, Bartoli.** Kirchhoff and Stefan can exist in `LIVES.md` already: grep first and record only what is new.

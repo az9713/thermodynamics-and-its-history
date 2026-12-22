@@ -1,5 +1,92 @@
 ## Symbols used in individual sections
 
+A letter can change its meaning from one section to another.
+
+### §29.1
+
+| Symbols | Meaning in this section |
+|---|---|
+| $C$, $C_0$, $C_a$, $C_b$, $C_i$, $\bar C$ | Concentrations; $\bar C$ is the mean of the two ends of an interval. |
+| $k_{10}$, $k_{\rm app}$, $\bar k$ | Constant with common logarithms; instantaneous and averaged constant of a mixture. |
+| $x$, $u$, $Y$, $Y_1$, $Y_2$, $\alpha$ | Fraction changed; unchanged fraction; titre; titres at chosen times; baryta per equivalent. |
+| $n$, $v$, $V$, $P$, $P_1$, $\delta$, $f$, $g$, $d$ | Order; speed; volume; pressure; initial pressure; error or difference; correction factor or rate function; time function; differential. |
+| $m$, $A$, $k_s$ | Order on a wall; wall area (also the substance $A$ of the two-step example); surface rate constant. |
+| $s$, $w_i$ | Share of the slow acid, also an integration variable; mass share of component $i$. |
+| $c_A$, $c_I$, $z$, $I$, $P$ | Concentrations of $A$ and of the intermediate $I$; a shifted concentration; the intermediate; the product. |
+
+### §29.2
+
+| Symbols | Meaning in this section |
+|---|---|
+| $C'$, $C''$, $n'$, $n''$, $k'$, $k''$ | His concentrations of the two systems, numbers of molecules and rate constants. |
+| $r_+$, $r_-$, $a$, $\lambda$ | Rates per volume; index of a reaction step (not an activity); $\sqrt{k_+^2+16k_+k_-c_0}$. |
+| $y$, $y_{\rm e}$, $y_{\rm m}$, $s$, $w$ | Concentration converted and the two roots; a function of time; integration variable. |
+| $\theta_C$, $\alpha$, $\beta$, $X$, $Y$ | Celsius temperature; two positive numbers; two driving substances. |
+| $u_j$, $s_j^\circ$, $j$, $d$ | Molar energy and entropy of gas $j$; substance index; differential. |
+
+### §29.3
+
+| Symbols | Meaning in this section |
+|---|---|
+| $C'$, $C''$, $c_1$, $c_2$, $D$, $M$, $x$ | His and molar concentrations; vapour density relative to air; molar mass; fraction of N₂O₄ decomposed, in the 1885 proof the units of the second system. |
+| $J$, $A$, $R_{\rm h}$, $Q$, $Q'$, $Q_{\rm in}$, $P$, $l$ | In the 1885 proof: his $A$ and $R$; heats (not the concentration quotient); heat taken in; pressure; his natural logarithm. |
+| $n'$, $n''$, $\Lambda$, $\Sigma a'i'$, $\Sigma a''i''$ | Numbers of molecules; $n''/x+n'/(1-x)$; weighted numbers for dissolved bodies. |
+| $\tau$, $W$, $C_{\rm I}$, $C_{\rm II}$, $X$, $h$ | Running temperature; work of the strokes; heat capacities of the two states; any quantity in $[X]$. |
+| $u_j$, $s_j^\circ$, $s_j^p$, $f_j$, $g_j$, $h_j$, $j$ | Molar energy, entropies, Helmholtz energy, Gibbs energy and enthalpy of gas $j$. |
+| $\theta_C$, $a$, $b$, $c$, $a_0$, $a_1$, $w$, $d$ | Celsius temperature; his three parts of a heat; two constants of an example; $1/T$; differential. |
+
+### §29.4
+
+| Symbols | Meaning in this section |
+|---|---|
+| $A$, $B$, $A'$, $A''$, $B'$, $B''$ | The two fitted quantities of $d\log k/dT$, forward and back. Local to this section. |
+| $\gamma$, $h$, $D$, $\theta$, $\varphi$ | Integration constant; arbitrary common function; difference used in the proof; integration temperature; one assumed common slope. |
+| $l$, $u$, $d$, $\theta_C$ | His common logarithm; any positive number; differential; Celsius temperature. |
+| $C'$, $C''$, $n'$, $n''$ | His concentrations and numbers of molecules of the two systems. |
+| $N$, $\delta_{ij}$, $j$ | Number of all molecules; 1 if $i=j$ and 0 otherwise; substance index. |
+| $a$, $b$, $M_{ab}$, $U_a$ | Reaction indices (not activities); matrix of second derivatives of $F$; $\partial U/\partial\xi_a$. |
+
+### §29.5
+
+| Symbols | Meaning in this section |
+|---|---|
+| $D$, $S$, $S_e$, $S_z$, $S'$, $S''$ | His letter for the osmotic pressure $\Pi$; vapour tensions (in subsections 1 and 8, $S$ is entropy). |
+| $A$, $B$ | The two water compartments of his trough; $A$ is also his letter for the work $W$ in the quoted sentence. |
+| $C$, $C'$, $C''$, $q'$, $q''$ | Vapour concentrations and heats of the two hydrates. |
+| $Q$, $W_{\rm out}$, $W_{\rm el}$, $z$ | Heat taken in; all the work done; electrical work; moles of electrons. |
+| $P$ | His letter for $T_{\rm tr}$. |
+| $b$, $u$, $\theta$, $d$ | Slope of a linear heat; $T_{\rm tr}/T-1$; integration temperature; differential. |
+| $r$, $m$ | Indices for rhombic and monoclinic sulphur. |
+| $\Delta_{\rm f}$, $V_1^*$, $n_1$ | Depression of the freezing point; volume of a mole of liquid water; kilogram-molecules of water vapour. |
+
+### §29.6
+
+| Symbols | Meaning in this section |
+|---|---|
+| $\Sigma F$, $\Sigma Q$, $Q_1$, $q_{ab}$, $A$ | Total work of a cycle; heat taken in (not the concentration quotient); heat of one stroke; his letter for $J$. |
+| $a$, $b$, $c$, $d$, $AB$, $af$ | Points and lengths of the diagram of the narrow cycle. |
+| $A$, $B$, $C'$, $C''$, $c$, $C$, $C_i$, $r$ | Two vessels; concentrations of gas and solution; the common ratio of two concentrations. $C$ is also the concentration in per cent in Pfeffer's table. |
+| $P$, $p$, $v$, $V$, $l$ | His pressures of solution or gas; volumes per unit weight; his natural logarithm. |
+| $p_{\rm sol}$, $P_{\rm ext}$, $\Lambda$, $\varepsilon$, $c_{\rm in}$, $c_{\rm fin}$ | Pressure in the solution; excess load; constant of the wall; pressure difference; initial and final concentrations. |
+| $\Omega$, $S'$, $E'$, $\beta$, $\phi$ | Potential and entropy of the open contents; its energy account; a constant; an unknown function. |
+| $V_1$, $V_2$, $\Pi_1$, $V_1^*$ | Initial and final volumes of the solution and pressure at $V_1$ (subsection 3); in subsection 9, $V_1^*$ is the molar volume of the pure solvent and $\bar V_1$, $\bar V_2$ are partial molar volumes. |
+| $k_{\rm P}$ | Constant of Henry's law for a vapour pressure. |
+| $\theta_0$, $\theta_{C1}$, $\theta_{C2}$ | His constant 273 as fitted; Celsius temperatures of two runs. |
+| $W_1$ to $W_6$ | The six works of the paper's cycle. |
+| $f$, $y$, $k_{\rm H}$, $\rho$, $\alpha_1$, $\kappa_T$, $u$, $d$ | Correction function of the solute; integration variable; Henry constant; volume ratio; expansion coefficient of the solvent; compressibility; integration variable; differential. |
+
+### §29.7
+
+| Symbols | Meaning in this section |
+|---|---|
+| $J$, $\rho$, $A$, $R_{\rm h}$, $\sigma$ | Heat units per work; density of hydrogen; his sign for $J$; his gas constant; specific gravity. |
+| $\theta_C$, $\alpha$, $h_{\rm b}$, $h_{\rm d}$, $h_{\rm c}$, $v$, $v^0$, $V_{\rm f}$, $D$, $S$, $O$ | Pfeffer's reduction: temperatures, expansion coefficient of air, barometer, level and capillary terms, air volumes, final-to-filling ratio, sum of corrections, osmotic head. |
+| $r$, $p$, $c_{\rm iso}$, $C_{\rm KNO_3}$ | Relative difference; head in millimetres in the table of $i$; isotonic coefficient; limit concentration. |
+| $\delta$, $M$, $M_1$, $P_{\rm s}$, $K_{\rm R}$, $f$, $f'$ | Relative lowering of vapour pressure; molecular weights of solute and solvent; grams of solute per 100 g; Raoult's molecular lowering; two vapour pressures. |
+| $a_1$, $n_1$, $n_2$, $u$, $\bar V_1$, $V_1$, $p_0$, $p_{\rm v}$, $p_{\rm s}$, $p^*$ | Solvent activity; amounts; integration variable; partial and pure molar volume; pressures. |
+| $\Delta_{\rm f}$, $t_{\rm R}$, $\ell_{\rm f}$, $A_{\rm R}$, $T_f$, $T'$, $d$ | Freezing depression; molecular lowering; heat of fusion per mass; lowering per gram; freezing point of the solvent; integration variable; differential. |
+| $s$, $v_{\rm v}$, $v_{\rm c}$, $s_{\rm v}$, $s_{\rm c}$, $L$, $C_p$ | Molar entropy and volume of the two phases; molar heat of a transition; heat capacity. |
+
 ## Not found
 
 - **Heat of a hydrate.** The computed and the printed values of the work for the salt hydrate differ more at the high temperature than at the low one. The cause remains open.

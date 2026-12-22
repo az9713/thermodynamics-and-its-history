@@ -27,3 +27,16 @@ Form of a life sheet: dated rows (date, event, source, page, label, type D/R/H) 
 ## Images
 
 Public domain only (rules of `PIPELINE.md` W1b: no CC BY, CC BY-SA, CC0, no jstor or Gallica scans, no US-only PD): Einstein 1905 to 1909 (check the maker), Lorentz, Jeans, Lenard, Laub, Stark, the Salzburg meeting of 1909, first pages of the 1905 paper and of Rayleigh's letter in Nature. For each: identity, date, maker, holder, URL, licence, basis, caveat.
+
+## Step 5 material for this task (copied; claims of one agent: test each)
+
+(EVIDENCE.md line 2641, word for word)
+
+### Planck – Einstein: letter on light quanta
+- Event: 6 July 1907. Planck writes to Einstein and states where he puts the quantum of action.
+- Class check: a letter from one person to the other.
+- Source: *The Collected Papers of Albert Einstein*, vol. 5 (Princeton 1993), Doc. 47 `[R]` for the document number. The Einstein Papers web site returned only a start page. German text not obtained.
+- Type: D.
+- Quote (English only): "I do not seek the meaning of the quantum of action (light quantum) in the vacuum but at the sites of absorption and emission, and assume that processes in vacuum are described exactly by Maxwell's equations."
+- Quote status: copied from a secondary page (A. D. Stone, *Einstein and the Quantum*, Princeton 2013, ch. 10, first page, on degruyterbrill.com). Translator not named there.
+- Competing accounts: none found.

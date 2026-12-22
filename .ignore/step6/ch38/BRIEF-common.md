@@ -70,6 +70,7 @@ Boundary with chapter 39: the reports of Einstein and of Nernst at Brussels and 
 - The Read tool cannot open PDF pages here: render with PyMuPDF (`import fitz`).
 - Gallica: `https://openapi.bnf.fr/iiif/image/v3/ark:/12148/ARK/fV/full/1000,/0/default.jpg` (V = view number) works. `gallica.bnf.fr` HTML pages answered 403. Gallica files may be read, but no Gallica file goes into the book as an image.
 - The Exa search and fetch tools: load with ToolSearch `select:mcp__claude_ai_Exa__web_search_exa,mcp__claude_ai_Exa__web_fetch_exa`.
+- When a site refuses a request, do not go around the refusal with another fetch tool: look for the item in another library, or record it as not opened.
 
 ## Ledger entry format
 

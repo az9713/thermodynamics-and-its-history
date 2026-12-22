@@ -8,6 +8,8 @@ One book on the history and the science of heat, steam and atoms, from 1662 to 1
 
 ROOT = `~/Downloads/my_history_book`. **No chapter text is written in this step.** You open the sources and make working records. A later step writes the chapter from your report with no second look at the pages. Thus your report holds each equation, table, number and quote that the chapter can need.
 
+For the form of a life sheet and of a tie event, the model is `.ignore/step6/ch24/ch24-lives.md`.
+
 ## The chapter (entry of `CHAPTER-LIST.md`, word for word)
 
 ### Chapter 34. Planck 1900: the energy element and the count of atoms
@@ -47,7 +49,7 @@ Boundaries: chapter 33 has Planck's radiation theory up to 1900 (the resonator r
 
 ## Rules
 
-- Try to refute each usual statement and each step 5 row at the page. "Not found" (with the places searched) is an acceptable answer. Invent no page, date, equation, number or quote. A number from your memory is not evidence. The task files write German titles in ASCII (ae, oe, ue for the umlauts): take each title and quote from the page, with its own spelling.
+- Try to refute each usual statement and each step 5 row at the page. "Not found" (with the places searched) is an acceptable answer. Invent no page, date, equation, number or quote. A number from your memory is not evidence. A title in a task file is from a catalogue or a brief writer: take each title and quote from the page, with its own spelling, and search machine text with more than one spelling.
 - Copy equations and tables from the page image. Define each symbol on first use. Make no unit conversion from recollection: give the source of each conversion factor, or label it "modern, not from the source".
 - Record separately: date of reading or session, date of receipt, date of the author's signature, date of issue.
 - Modern editions in copyright are closed (for example the letter volumes of the Collected Papers of Albert Einstein, unless a page opens legally on the publisher's free site). Record "closed" or "SEC" and go on.
