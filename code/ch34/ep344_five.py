@@ -176,4 +176,22 @@ for n, v in (("Planck", 1.5), ("LJ", 0.0)):
     if n == "Planck":
         show("quartz Planck rms", r, v, .2)
 show("quartz Thiesen 800 (printed 53,4)", col("Thiesen", QUARTZ, 800), 52.1, .1)
+# added at the repair pass: Wien on Table III, the factors, free constants, printed quartz cells
+wien = lambda l, T: l**-5 * exp(-14700 / (l * T))
+show("Wien on Table III, c = 14700", med(wien), 22.2, .05)
+for c, v in ((14700, 3.6), (4.965 * 2940, 4.1), (14000, 5.8)):
+    show(f"Wien median over Planck median, c = {c:.0f}", med(wien) / med(planck(c)), v, .05)
+fits = {c: med(planck(c)) for c in range(11000, 18001, 10)}
+best = min(fits, key=fits.get)
+show("Planck, constant of the smallest median", best, 13370, 0)
+show("Planck, smallest median", fits[best], 2.2, .05)
+show("lambda_m T of that constant", best / 4.965, 2690, 5)
+true("Planck median is above 3.0 percent for some c between 13,135 and 13,291, so no single range 13,000 to 13,800 holds",
+     any(v > 3.0 for c, v in fits.items() if 13135 < c < 13291) and fits[13040] < 3.0 and fits[13800] < 3.0)
+lj = lambda c: (lambda l, T: T * l**-4 * exp(-c / (l * T)**1.3))
+show("LJ, smallest median with a free constant", min(med(lj(c)) for c in range(60000, 160001, 100)), 2.0, .05)
+show("quartz 800, printed observed minus printed Planck", OBS_Q[800] - 50.3, 3.2, 1e-9)
+show("quartz 1100, printed observed minus printed Planck", OBS_Q[1100] - 99.8, 2.2, 1e-9)
+show("quartz 800, observed minus recomputed Planck", OBS_Q[800] - col("Planck", QUARTZ, 800), 2.8, .05)
+show("quartz 1100, observed minus recomputed Planck", OBS_Q[1100] - col("Planck", QUARTZ, 1100), 1.4, .05)
 print("PASS" if ok else "FAIL")

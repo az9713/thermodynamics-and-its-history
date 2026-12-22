@@ -144,5 +144,43 @@ chk("angle of the two lines, degrees", 45 - __import__("math").degrees(__import_
 chk("k 1% lambda", (1.01**3 - 1) * 100, 3.03, .01)
 chk("h 1% lambda", (1.01**4 - 1) * 100, 4.06, .01)
 chk("density of 1 K, emission", c * u1 / 4 * D, 7.31e5, 1)
+# (34.363): the projected area F, the print's closed form, and a diaphragm that is not a point
+
+
+def strip_integral(dx=0.0, dy=0.0, n=200):
+    """Integral of e^2/(e^2+x^2+y^2)^2 over the strip of B2, seen from (dx, dy) in the diaphragm (midpoint rule)."""
+    wx, wy = 3.533 / n, 3.196 / n
+    q = 18.94**2
+    return wx * wy * sum(q / (q + ((i + .5) * wx - 3.533 / 2 - dx)**2 + ((j + .5) * wy - 3.196 / 2 - dy)**2)**2
+                         for i in range(n) for j in range(n))
+
+
+def phi_print(u, v, q=18.94):
+    """The function of p. 750: F = f + phi(a, b) + phi(b, a)."""
+    from math import asin, sqrt
+    R1sq = q**2 + u**2 / 4 + v**2 / 4
+    return (R1sq / sqrt(q**2 + u**2 / 4) * asin(v / (2 * sqrt(R1sq))) - v / 2) * u
+
+
+f_strip = a * b
+F_int = r1sq * strip_integral()
+chk("F/f from the integral", F_int / f_strip, 1.0052, .00005)
+chk("F/f from the print's formula", (f_strip + phi_print(a, b) + phi_print(b, a)) / F_int, 1.0, 1e-5)
+chk("F/f first order", 1 + (a * a + b * b) / (12 * e * e), 1.0053, .00005)
+# the diaphragm as a disk of radius 1.993/2 cm: mean over rings of equal area
+ring = [(1.993 / 2) * ((i + .5) / 6)**.5 for i in range(6)]
+angles = [2 * pi * j / 16 for j in range(16)]
+from math import cos, sin
+disk = sum(strip_integral(rho * cos(t), rho * sin(t), 40) for rho in ring for t in angles) / (len(ring) * len(angles))
+chk("disk against point, percent less", (1 - disk / strip_integral(n=40)) * 100, .27, .005)
+chk("disk, leading term r2^2/e^2 percent", (1.993 / 2 / e)**2 * 100, .277, .0005)
+# last digits of the text
+chk("u1 to three decimals", u1 * 1e15, 7.062, .0005)
+chk("u1 cut, as printed", float(int(u1 * 1e18)), 7061, 0)
+chk("present emission, watt/cm2", sm * D / 1e7, .07826, .000005)
+chk("0.0731 below 5.32 value %", (1 - .0731 / (5.32e-12 * D)) * 100, .45, .005)
+chk("0.0731 below calorie value %", (1 - .0731 / (.01763 / .240)) * 100, .49, .005)
+chk("h/b from printed b", h / 6.885e-27, .9511, .00005)
+chk("(r/a)^4 from printed a", (r / .4818e-10)**4, 1.0403, .00005)
 print(f"sigma Planck input {c*u1/4:.4e}; h {h:.6e} k {k:.6e}")
 print("PASS" if ok else "FAIL")

@@ -1,5 +1,5 @@
 """Section 34.6: every number and identity of the text. Ends with PASS."""
-from math import log, exp, pi, sqrt, comb, factorial
+from math import log, exp, pi, sqrt, comb, factorial, lgamma
 from itertools import combinations_with_replacement
 
 ok = True
@@ -102,5 +102,14 @@ check("15 strings", len(strings) == 15 == factorial(6) // (factorial(2) * factor
 N, P = 10, 100
 lhs = (N + P) ** (N + P) * exp(-(N + P)) / (N**N * exp(-N) * P**P * exp(-P))
 check("cancel", abs(lhs / ((N + P) ** (N + P) / (N**N * P**P)) - 1) < 1e-9)
+
+# repair pass: what N!=N^N leaves out; an element nu*q(U/nu) also gives a function of U/nu
+for n in (100, 1000, 10000):
+    ratio = exp(lgamma(n + 1) - n * log(n) + n)
+    check("left-out factor grows as sqrt N", abs(ratio / sqrt(2 * pi * n) - 1) < 1 / n)
+q = lambda y: 1 + y * y
+for y in (0.3, 2.0, 7.0):
+    a, b = S(y * 1.0, 1.0 * q(y)), S(y * 5.0, 5.0 * q(y))
+    check("element nu q(U/nu)", abs(a - b) < 1e-12)
 
 print("PASS" if ok else "FAILED")

@@ -1,6 +1,6 @@
 ## Chapter 34. The energy element and the count of atoms
 
-In March 1900 Max Planck had a relation, a rule and a gap. The relation gives the density of cavity radiation of one frequency from the mean energy $U$ of a small resonator of that frequency (33.421). The rule is the definition of temperature: $1/T$ is the slope $dS/dU$ of the entropy of the resonator. The gap is the entropy $S(U)$ itself. The second law asks that it be concave and does not say more (§33.9).
+In October 1900 Max Planck had a relation, a rule and a gap. The relation gives the density of cavity radiation of one frequency from the mean energy $U$ of a small resonator of that frequency (33.421). The rule is the definition of temperature: $1/T$ is the slope $dS/dU$ of the entropy of the resonator. The gap is the entropy $S(U)$ itself. The second law asks that it be concave and does not say more. In March 1900 Planck had fixed it with a further premise on $n$ resonators, and on 19 October Planck put that premise in doubt (§33.9).
 
 One function was in use. It leads to the distribution formula of 1896 (33.241), and in Charlottenburg this formula drifted as the waves grew longer (§33.6). In June 1900 the *Philosophical Magazine* printed two pages by Lord Rayleigh on the same formula. Seen from the side of theory, he wrote, it was hardly more than a guess.[^340-1]
 
@@ -8,9 +8,9 @@ A resonator is not the only body with an entropy. Boltzmann had found in 1877 th
 
 > **Question.** Which entropy of a resonator gives the measured spectrum, and what does it count?
 
-The answer comes in the opposite order. In October 1900 Planck chooses a second derivative of the entropy that passes into Wien's form at small energies and into the form for long waves at large ones, and a formula of two constants follows. In December Planck finds a count that leads to the same formula. The count needs equal parts of energy of a finite size, and it needs a hypothesis on what is equally probable. In January 1901 the size of the parts follows from the displacement law.
+The answer comes with the formula first and the count after it. In October 1900 Planck chooses a second derivative of the entropy that passes into Wien's form at small energies and into the form for long waves at large ones, and a formula of two constants follows. In December Planck presents a count that leads to the same formula. The count needs equal parts of energy of a finite size, and it needs a hypothesis on what is equally probable. In January 1901 the size of the parts follows from the displacement law.
 
-The two constants then get numbers from two measurements on black bodies. One of them stands in the entropy of the resonators where a gas has the gas constant for one molecule. So a measurement of heat and wavelength gives the mass of an atom. The last section compares that number, and the charge that follows from it, with the numbers that others had found.
+The two constants get numbers from two measurements on black bodies, already in the talk of December. One of the two constants stands in the entropy of the resonators where the entropy of a gas has the gas constant for one molecule. If this constant is the gas constant for one molecule, a measurement of heat and wavelength gives the mass of an atom. The last section compares the number of molecules that follows, and the charge that follows from it, with the numbers that others had found.
 
 ### Starting quantities
 
@@ -64,13 +64,13 @@ u_\lambda\propto T\,\lambda^{-4},\\
 \end{gathered}\tag{34.1}
 $$
 
-where $U$ is the mean energy of a resonator of the frequency $c/\lambda$ in this radiation, and $c$ is the speed of light.
+where $U$ is the mean energy of a resonator of the frequency $c/\lambda$ in this radiation, and $c$ is the speed of light. The factor in $U\propto T$ is the same for all frequencies.
 
 *Premises.* Each mode of vibration of the radiation has the same mean energy, proportional to $T$. The modes of radiation in a cube with reflecting walls are counted like the vibrations of a cubical mass of air. The side of the cube is long against the wavelength. The equal division holds for the slowest modes, those of long wavelength, although it fails in general. The last premise is a hope of the print and not a theorem, and so (34.1) is not a theorem either. The note of June writes $\theta$ for the temperature. It prints the first relation of (34.1) as a proportionality, with no constant; the form $U\propto T$ is this book's, by way of (33.421).
 
 #### 2. January: the equal division
 
-The paper of January is a defense of Maxwell's deduction of equal partition, in the form that Maxwell gave it in 1879 (§28.8). It opens with the disagreement: no two writers, it says, are fully agreed.[^341-1] The strongest objections Rayleigh assigns to Lord Kelvin, who had written that the reduction of the kinetic energy to a sum of squares leaves the parts of a system with no correspondence to any defined set of variables. Rayleigh had answered in 1892, and the paper of 1900 takes that answer further.[^341-1]
+The paper of January is a defense of Maxwell's deduction of equal partition, in the form that Maxwell gave it in 1879 (§28.8). It opens with the disagreement. It would hardly be too much to say, the paper states, that no two writers are fully agreed.[^341-1] The strongest objections Rayleigh assigns to Lord Kelvin, who had written that the reduction of the kinetic energy to a sum of squares leaves the parts of a system with no correspondence to any defined set of variables. Rayleigh had answered in 1892, and the paper of 1900 takes that answer further.[^341-1]
 
 The core of the argument is the one of §28.8. Fix the configuration of the system, and choose the momenta $p_1,\dots,p_n$ so that the kinetic energy is $\tfrac12\sum p_r^2$. For a given total energy the momenta lie on a sphere, and over the systems that pass through this configuration, in the steady distribution that Maxwell chose, every $p_r^2$ has the same mean. That is (28.423). It is a statement about many systems at one instant. To make it a statement about one system over a long time, a premise is needed. Rayleigh states it sharply:[^341-2]
 
@@ -84,7 +84,7 @@ $$
 \overline{E_{\rm pot}}=\overline{E_{\rm kin}},\qquad\overline{E}=2\,\overline{E_{\rm kin}}.
 $$
 
-If every mode has the same mean kinetic energy, proportional to $T$, then every mode has the same mean energy, proportional to $T$. This step is this book's. The premises are harmonic modes and a time long against $1/\omega$.
+If every mode has the same mean kinetic energy, proportional to $T$, then every mode has the same mean energy, proportional to $T$. This step is this book's. The premises are harmonic modes, a time long against $1/\omega$, and an energy and a phase of each mode that stay the same during that time.
 
 #### 3. January: the difficulty
 
@@ -125,7 +125,7 @@ What does this objection rest on? A radiation of one wavelength that stops growi
 <figcaption><strong>Fig. 34.3.</strong> The graver modes and the factor θλ⁻⁴ (p. 540). <a href="https://archive.org/details/londonedinburgh549190lond/page/n555">Internet Archive</a></figcaption>
 </figure>
 
-For the new form the note turns to the doctrine of equal shares, which “for some reason not yet explained” fails in general, and supposes that “it may apply to the graver modes”, that is, to the slowest.[^341-8] Take first a stretched string. Its frequencies are as $1, 2, 3,\dots$, so an equal share for each mode puts equal energy into equal intervals of frequency, once the frequency is high enough for many modes to fall in one interval. In a cube of air the frequencies belong to three whole numbers. The print measures frequency by $k$, the reciprocal of the wavelength; this book writes $q$ for it, since $k$ is Planck's constant in this chapter, and writes $m_1,m_2,m_3$ for the three whole numbers that the print calls $p,q,r$. Then, in suitable units, the square of the frequency is $m_1^2+m_2^2+m_3^2$.
+For the new form the note turns to the doctrine of equal shares, which “for some reason not yet explained” fails in general, and says that “it seems possible that it may apply to the graver modes”, that is, to the slowest.[^341-8] Take first a stretched string. Its frequencies are as $1, 2, 3,\dots$, so an equal share for each mode puts equal energy into equal intervals of frequency, once the frequency is high enough for many modes to fall in one interval. In a cube of air the frequencies belong to three whole numbers. The print measures frequency by $k$, the reciprocal of the wavelength; this book writes $q$ for it, since $k$ is Planck's constant in this chapter, and writes $m_1,m_2,m_3$ for the three whole numbers that the print calls $p,q,r$. Then, in suitable units, the square of the frequency is $m_1^2+m_2^2+m_3^2$.
 
 The modern form of this statement is the following. In a cube of side $L$ with rigid walls, the pressure of a standing sound wave is proportional to $\cos(\pi m_1x/L)\cos(\pi m_2y/L)\cos(\pi m_3z/L)\cos 2\pi\nu t$, and the wave equation holds if $\nu=c_s|m|/2L$, where $|m|^2=m_1^2+m_2^2+m_3^2$ and $c_s$ is the speed of sound. That these products make up every standing wave of the cube is the theorem on Fourier cosine series, used here as known. With $q=\nu/c_s$ a mode has $|m|=2Lq$. To count modes is to count points with whole coordinates in a shell. The print says that their number, “proportional to the volume of the corresponding spherical shell”, may be represented by $q^2\,dq$.[^341-8] It gives no proof, and the proof is short.
 
@@ -189,7 +189,7 @@ The pages of June put one new power of the wavelength beside Wien's law, with a 
 
 > “Whether (6) represents the facts of observation as well as (2) I am not in a position to say. It is to be hoped that the question may soon receive an answer at the hands of the distinguished experimenters who have been occupied with this subject.”
 
-The (6) and (2) of the print are (34.5) and Wien's law. A footnote dated 1902, which Rayleigh added to the reprint of the note in the collected papers of 1903, says that the anticipation was confirmed very shortly afterwards by the researches of Rubens and Kurlbaum, and that the formula of Planck, given about the same time, “seems best to meet the observations”.[^341-11] That is a later judgment; §34.4 sets (34.5) against the readings. What did the experimenters find at long waves? Lummer and Pringsheim reported in September what their prisms showed (§34.2).
+The (6) and (2) of the print are (34.5) and Wien's law. A footnote dated 1902, which Rayleigh added to the reprint of the note in the collected papers of 1903, is attached to the words “when $\lambda\theta$ is great”, that is, to the form (34.4) for long waves and not to (34.5) with its factor. “This is what I intended to emphasize”, it begins. It says that this anticipation was confirmed very shortly afterwards by the researches of Rubens and Kurlbaum, and that the formula of Planck, given about the same time, “seems best to meet the observations”.[^341-11] That is a later judgment; §34.4 sets (34.5) against the readings. What did the experimenters find at long waves? Lummer and Pringsheim reported in September what their prisms showed (§34.2).
 
 ## 34.2 Aachen, 18 September 1900. The formula that failed at long waves
 
@@ -224,7 +224,7 @@ $$c=\frac{\mu}{\nu}\,(\lambda_mT)^{\nu}$$
 | Formula | $\mu$ | $\nu$ | $c$ for $\lambda_mT=2940$ |
 |---|---|---|---|
 | Wien | 5 | 1 | 14,700 |
-| Thiesen | 4.5 | 1 | 13,230 |
+| M. Thiesen, earlier in 1900 | 4.5 | 1 | 13,230 |
 | Rayleigh, June 1900 (§34.1) | 4 | 1 | 11,760 |
 | Lummer and Jahnke, the pair chosen in this paper | 4 | 1.3 | 99,300 |
 
@@ -318,8 +318,8 @@ One computed cell does not follow from its own formula. At 700 degrees and 16.5 
 
 
 <figure id="fig34-5" class="fig gallery">
-<a href="img/vdpg-1900-p171-observed-computed.jpg"><img src="img/vdpg-1900-p171-observed-computed.jpg" alt="Observed and computed intensities part (p. 171)." width="1002" height="1500"></a>
-<figcaption><strong>Fig. 34.5.</strong> Observed and computed intensities part (p. 171). <a href="https://archive.org/details/verhandlungende01goog/page/n181">Internet Archive</a></figcaption>
+<a href="img/vdpg-1900-p171-observed-computed.jpg"><img src="img/vdpg-1900-p171-observed-computed.jpg" alt="Table II: at the highest temperature, Wien&#x27;s formula falls short of the observed intensities by 40 to 50 percent of their value (p. 171)." width="1002" height="1500"></a>
+<figcaption><strong>Fig. 34.5.</strong> Table II: at the highest temperature, Wien's formula falls short of the observed intensities by 40 to 50 percent of their value (p. 171). <a href="https://archive.org/details/verhandlungende01goog/page/n181">Internet Archive</a></figcaption>
 </figure>
 #### 5. A test that needs no scale
 
@@ -430,7 +430,7 @@ For Wien's pair this is the constant $c$. For any pair with $\mu<5$ the first te
 | Rayleigh | 15,290 | 29,350 |
 | (4; 1.3) | 14,660 | 24,470 |
 
-The pair $(4;\,1.3)$ starts near Wien's value and rises; its local constant increases for every $\lambda T$ above 3380 μ·degree, and the data begin at 3530. Between 1193 and 1638 degrees it gives by (34.64) the values 24,070, 25,230, 27,420, 29,330 and 31,120 for the five wavelengths. The printed values of Table II, read from the observed curves, are 24800, 25300, 28600, 30400 and 31700: the largest difference is 4 percent. So the drift that had been found wavelength by wavelength is what one formula with fixed constants produces when its readings are forced into Wien's form. This is a check of consistency, not an independent test, since the exponents were chosen with these observations in view.
+The pair $(4;\,1.3)$ starts near Wien's value and rises; its local constant increases for every $\lambda T$ above 3380 μ·degree, and the data begin at 3530. Between 1193 and 1638 degrees it gives by (34.64) the values 24,070, 25,230, 27,420, 29,330 and 31,120 for the five wavelengths. The printed values of Table II, read from the observed curves, are 24800, 25300, 28600, 30400 and 31700: the largest difference is 4 percent. So the rise of $c$ in Table II, from 12.3 to 17.9 μ, is what one formula with fixed constants produces when its readings are forced into Wien's form. This is a check of consistency, not an independent test, since the exponents were chosen with these observations in view. The pair does not account for the values of 1899 at short waves: with it, (34.70) gives no local constant below about 14,660 at any wavelength and temperature (this book), but 13,510 had been found at 1.21 μ.
 
 #### 8. What an isochromate can show
 
@@ -445,9 +445,9 @@ The authors state the limit of their own method:
 
 (But even if an equation renders the form of the isochromates correctly, it need not yet be the right spectral equation, if the observed range of wavelengths is a limited one. For from the form of an isochromate only negative and no positive conclusions can be drawn on the validity of the spectral equation. This book's translation.)[^342-22]
 
-The logic can be made exact (this book's proof). Grant the displacement law, $E=T^5\psi(\lambda T)$. The observations between 12.3 and 17.9 μ and between 287 and 1772 degrees involve $\psi(x)$ only for $x$ between about 3500 and 31,700 μ·degree. Let $\psi$ agree with all of them. Take a smooth function $g\ge0$ that is zero for $x\ge3500$ and positive somewhere below. Then $\psi\,(1+g)$ agrees with the same observations, and it is a different law. A rejection therefore holds, if the readings and the premises are right; a fit leaves infinitely many laws open. The restriction to a family with two exponents narrows the choice, but it is an assumption of the search and not a result of the measurement.
+The logic can be made exact (this book's proof). Grant the displacement law, $E=T^5\psi(\lambda T)$. The observations between 12.3 and 17.9 μ and between 287 and 1772 degrees, with the reference at 85 degrees that (34.62) subtracts, involve $\psi(x)$ only for $x$ between about 1000 and 31,700 μ·degree. Let $\psi$ agree with all of them. Take a smooth function $g\ge0$ that is zero for $x\ge1000$ and positive somewhere below. Then $\psi\,(1+g)$ agrees with the same observations, and it is a different law. A rejection therefore holds, if the readings and the premises are right; a fit leaves infinitely many laws open. The restriction to a family with two exponents narrows the choice, but it is an assumption of the search and not a result of the measurement.
 
-How well do the named members fit the observed values of the third table? The paper compares by eye and by its own absolute scale. The following numbers are this book's: each formula was given one free factor, fitted to all 35 observed values, with $\lambda_mT=2940$, and the deviation is formula over observed value, minus 1.
+How well do the named members fit the observed values of the third table? The paper compares by eye and by its own absolute scale. The following numbers are this book's: each formula was given one free factor, chosen so that the median of the ratio of formula to observed value over all 35 values is 1, with $\lambda_mT=2940$, and the deviation is formula over observed value, minus 1.
 
 | pair | median size of the deviation | range |
 |---|---|---|
@@ -456,7 +456,7 @@ How well do the named members fit the observed values of the third table? The pa
 | Rayleigh | 15 % | −41 to +24 % |
 | Wien | 22 % | −30 to +56 % |
 
-So the chosen pair is the best of the four on these values. Its margin over Thiesen's formula is under 1 percent in the median, smaller than the limits that the authors name.
+So by this measure the chosen pair is the best of the four on these values. Its margin over Thiesen's formula is under 1 percent in the median, smaller than the limits that the authors name. The order also depends on the method. With the factor from least squares on the intensities themselves, the medians are 3.5 percent for Thiesen's pair and 4.2 percent for $(4;\,1.3)$.
 
 ### Consequence
 
@@ -470,7 +470,7 @@ The paper gives no theory for either exponent. It states why $\mu=4$, $\nu=1.3$ 
 
 On Sunday, 7 October 1900, Heinrich Rubens paid Planck a visit. This is known here from an account that G. Hettner printed 22 years later, in an article on the part that the work of Rubens had in Planck's formula. Hettner names no source for the visit and does not claim to have been there.
 
-The entropy of a resonator was then an open function. Planck's paper of March had obtained Wien's distribution law from a premise on $n$ resonators (§33.9). The same section showed that the function $\Phi=\gamma/U^2$, with a positive constant $\gamma$, obeys the second law and breaks the premise; which spectrum it gives was left open. By then Lummer and Pringsheim had found that Wien's formula fails at long waves and high temperatures (§34.2). Rubens and Ferdinand Kurlbaum were measuring much longer waves, those that are left after repeated reflection from crystals. By Hettner's account,[^343-1]
+Planck's paper of March had obtained Wien's distribution law from a premise on $n$ resonators (§33.9). The same section showed that the function $\Phi=\gamma/U^2$, with a positive constant $\gamma$, obeys the second law and breaks the premise, and that the spectrum that belongs to it has an infinite total energy. By October the law that Planck had derived was in doubt: Lummer and Pringsheim had found that Wien's formula fails at long waves and high temperatures (§34.2). Rubens and Ferdinand Kurlbaum were measuring much longer waves, those that are left after repeated reflection from crystals. By Hettner's account,[^343-1]
 
 > “Als am Sonntag, dem 7. Oktober 1900, Rubens mit seiner Frau bei Planck einen Besuch machte, kam das Gespräch auch auf die Messungen, mit denen Rubens beschäftigt war.”
 
@@ -513,7 +513,7 @@ Here $\alpha$ and $\beta$ are constants with $\alpha<0$ and $\beta>0$, $E$ is th
 
 The print of 19 October contains the first equation and the third, with $c$ in place of $c_2$. The signs of $\alpha$ and $\beta$, the second equation and the two integrations are not in it. The parts below give the steps in this order: what the long waves ask of $S$, what Wien's formula asks, the choice, the two integrations, the displacement law, and two tests of what the choice costs.
 
-#### 2. The long waves, and the question left open in March
+#### 2. The long waves, and the second function of §33.9
 
 Take first the function of §33.9, $\Phi=\gamma/U^2$. By (33.487) $\Phi$ stands for $-\tfrac35S''$, where a prime means a derivative with respect to $U$. So
 
@@ -538,7 +538,7 @@ u_\lambda=u_\nu\,\frac{c}{\lambda^2}=A\,c^3\,\frac{T}{\lambda^4}.
 \end{gathered}\tag{34.122}
 $$
 
-This is the form (34.1). It is the spectrum of the function that §33.9 left without one. It cannot be the law at all wavelengths: at a fixed temperature the measured intensity rises with the wavelength to a greatest value and falls again, and $T\lambda^{-4}$ only falls. It can be a limit.
+This is the form (34.1). It is the case of the spectrum of part 7 of §33.9 in which the temperature rises without limit as the energy does. It cannot be the law at all wavelengths: at a fixed temperature the measured intensity rises with the wavelength to a greatest value and falls again, and $T\lambda^{-4}$ only falls. It can be a limit.
 
 #### 3. Wien's limit, and the choice
 
@@ -614,7 +614,7 @@ $$
 
 This function rises with the energy, since $1/T>0$, and it is concave, since (34.123) is negative. It is a logarithmic function of $U$, as the first ground asks. §34.5 obtains a function of this form from a count, (34.249).
 
-The theorem of §33.9, part 4, asks only that $S$ be concave and differentiable for positive energies. So for this entropy of the resonator, with the entropy of the rays defined from it by (33.486), the total entropy never decreases, whatever the intensities of the rays in the natural field of that section. The print says that its expressions seem to satisfy the requirements. For this one requirement the theorem, which is this book's, turns "seem" into a proof.
+The theorem of §33.9, part 4, asks only that $S$ be concave and differentiable for positive energies. So for this entropy of the resonator, with the entropy of the rays defined from it by (33.486), the total entropy never decreases, for all rays of the natural field of that section whose intensities lie between two positive bounds. The print says that its expressions seem to satisfy the requirements. For this one requirement the theorem, which is this book's, turns “seem” into a proof.
 
 #### 6. The displacement law
 
@@ -704,13 +704,13 @@ On Friday, 19 October 1900, the German Physical Society met in Berlin with Emil 
 
 > “Bei der sich an diesen Vortrag anschliessenden lebhaften Discussion spricht Hr. M. Planck über eine Verbesserung der Wien'schen Spectralgleichung.”
 
-In this book's translation: in the lively discussion that followed this talk, Mr. M. Planck spoke on an improvement of Wien's spectral equation. Planck's text is thus a contribution to a discussion. It begins with the results that Kurlbaum had just reported. They had, it says, emphatically confirmed the assertion first made by Lummer and Pringsheim that Wien's law does not have the general meaning that had been ascribed to it from several sides, and has at most the character of a limiting law. A footnote adds that Friedrich Paschen, too, had written to Planck of noticeable departures from that law which Paschen had found lately.[^343-10]
+In this book's translation: in the lively discussion that followed this talk, M. Planck spoke on an improvement of Wien's spectral equation. Planck's text is thus a contribution to a discussion. It begins with the results that Kurlbaum had just reported. They had, it says, emphatically confirmed the assertion first made by Lummer and Pringsheim that Wien's law does not have the general meaning that had been ascribed to it from several sides, and has at most the character of a limiting law, whose very simple form comes only from a restriction to short wavelengths or low temperatures. A footnote adds that Friedrich Paschen, too, had written to Planck of noticeable departures from that law which Paschen had found lately. Planck then states what Planck had held before: “Da ich selber die Ansicht von der Notwendigkeit des Wien'schen Gesetzes auch an dieser Stelle vertreten habe” (since I myself have maintained, before the Society also, the view that Wien's law is necessary, in this book's translation; §33.9).[^343-10]
 
 For the new formula the claim was limited:[^343-11]
 
 > “welche, soweit ich augenblicklich sehen kann, den Gang der seither publicirten Beobachtungszahlen ebenso befriedigend wiedergiebt, wie die besten bisher aufgestellten Spectralgleichungen, nämlich die von Thiesen, die von Lummer-Jahnke und die von Lummer-Pringsheim. (Wird an einigen Zahlen erläutert.)”
 
-In this book's translation: which, as far as I can see at the moment, reproduces the course of the observed numbers published so far as satisfactorily as the best spectral equations set up until now, namely those of Thiesen, of Lummer and Jahnke and of Lummer and Pringsheim. (Illustrated by some numbers.) The numbers are not printed. The claim is equality with the best formulas, not superiority. The other formulas belong to the family (34.61). Planck closes by calling the new formula the simplest, next to Wien's, from the standpoint of the electromagnetic theory of radiation. The text of 19 October has no constant $h$ or $k$, no element of energy and no count.
+In this book's translation: which, as far as I can see at the moment, reproduces the course of the observed numbers published so far as satisfactorily as the best spectral equations set up until now, namely those of Thiesen, of Lummer and Jahnke and of Lummer and Pringsheim. (Illustrated by some numbers.) The numbers are not printed. The claim is equality with the best formulas, not superiority. The other formulas belong to the family (34.61). For the last of the three the footnote cites p. 174 of the September paper (§34.2). That page gives the name of Lummer and Jahnke to the pair $(4;\,1.2)$ and introduces the pair $(4;\,1.3)$ as related to it; p. 178 of the same paper calls the formula with $(4;\,1.3)$ that of Lummer and Jahnke. Planck closes by calling the new formula the simplest, next to Wien's, from the standpoint of the electromagnetic theory of radiation. The text of 19 October has no constant $h$ or $k$, no element of energy and no count.
 
 Hettner gives the same order of events at the end: on that Friday Kurlbaum reported on the measurements, and Planck followed with the formula and showed by some numerical examples that it agreed with the observations.[^343-12] Planck's own recollection, printed in 1943, has another day for the comparison. By it, Rubens called on Planck on the morning after the session and said that in the night after its close Rubens had compared the formula closely with the measured data and had found satisfactory agreement everywhere.[^343-13] Hettner places a report of agreement one or two days after 7 October, before the session; Planck places one on the morning after the session. Each account stands on its teller.
 
@@ -775,7 +775,7 @@ $$\left(\frac{r_1}{r_2}\right)^{n},\tag{34.182}$$
 
 which grows without limit as $n$ grows, while the band itself loses light only as $r_1^n$. What is left are the **residual rays** (Reststrahlen). Fluorite gives a band with two maxima, at 24.0 and 31.6 μ; four surfaces are enough. The authors treat the band as two sharp wavelengths, and give the second a weight of $1.2^4$, which they print as 2.0, because each surface reflects it nearly 1.2 times as well. Rock salt gives a band with a mean wavelength of 51.2 μ.[^344-7]
 
-The rock salt band is weak against the total radiation of the source, and here the purification met a limit. With five surfaces the stray heat was still 10 percent of the reading at a source temperature of 600 °C; a sixth surface reduced it to about a twentieth, as printed, but at 1474 °C it was again nearly 8 percent. The authors did not add a further surface. They measured the stray part with a plate of rock salt, which absorbs the residual rays entirely and passes 90 percent of the rest, and subtracted it. With fluorite the stray part at 1472 °C was 2.5 percent, and was measured and subtracted in the same way. Their remark on why it grows is worth a formula. The stray heat is composed nearly like the total radiation and so grows as $T^4$, while the residual rays grow about as $T$. Their ratio therefore grows as
+The rock salt band is weak against the total radiation of the source, and here the purification met a limit. With five surfaces the stray heat was still 10 percent of the reading at a source temperature of 600 °C; a sixth surface reduced it to “etwa 1/20”, as printed, without saying of what, but at 1474 °C it was again nearly 8 percent. The authors did not add a further surface. They measured the stray part with a plate of rock salt, which absorbs the residual rays entirely and passes 90 percent of the rest, and subtracted it. With fluorite the stray part at 1472 °C was 2.5 percent, and was measured and subtracted in the same way. Their remark on why it grows is worth a formula. The stray heat is composed nearly like the total radiation and so grows as $T^4$, while the residual rays grow about as $T$. Their ratio therefore grows as
 
 $$\frac{\text{stray}}{\text{band}}\;\propto\;T^{3}.\tag{34.183}$$
 
@@ -931,7 +931,7 @@ The two tables of 25 October are printed again without change in 1901. The colum
 | +1500 | 1773 | +196.8 | +147.5 | +175 | +202 | +198 | +200 |
 | ∞ | ∞ | — | +194 | +∞ | +∞ | +∞ | +∞ |
 
-This book recomputed the columns from the formulas with (34.185). Most cells agree with the print within 1.5 units. Two do not. Rayleigh's value for fluorite at 1523 degrees is printed 174.5 and computes as 169.8; Wien's value for rock salt at 773 is printed 96 and computes as 98.3. Both cells stand unchanged in 1901, where a third table, for quartz at 8.85 μ, has another, 53,4 where the formula gives 52.1. The pages do not decide between a misprint and a slip of computation.[^344-18]
+This book recomputed the columns from the formulas with (34.185). Most cells agree with the print within about 1.5 units. Two do not. Rayleigh's value for fluorite at 1523 degrees is printed 174.5 and computes as 169.8; Wien's value for rock salt at 773 is printed 96 and computes as 98.3. Both cells stand unchanged in 1901, where a third table, for quartz at 8.85 μ, has another, 53,4 where the formula gives 52.1. The pages do not decide between a misprint and a slip of computation.[^344-18]
 
 One statement of the paper the recomputation does not bear out fully. The authors say that with the single band at 24 μ in place of the two bands the curves would change by less than 1 mm above 0 °C. This book finds differences of up to 2.0 units for Wien's formula, 1.3 for Thiesen's, 1.5 for Rayleigh's and less than 1 for those of Lummer and Jahnke and of Planck; the units of the tables are about millimeters of rock salt deflection.[^344-19] Nothing in the comparison of the five turns on it.
 
@@ -942,7 +942,7 @@ One statement of the paper the recomputation does not bear out fully. The author
 <figcaption><strong>Fig. 34.18.</strong> Modern reconstruction. Rubens and Kurlbaum, rock salt: the readings (circles) and the five formulas as this book recomputes them, on a scale with 132 at 1273 degrees. Below, the three closest formulas minus the readings. Wien's curve differs by up to 88 and Thiesen's by up to 21, outside the lower panel. </figcaption>
 </figure>
 
-The authors compare by the figures. The following numbers are this book's: each formula was recomputed by (34.185) and compared with the seven observed values of each table other than the two fixed points. The table gives the root of the mean squared difference, in the units of the tables.
+The authors compare by the figures and the tables. In the print of October the figures draw the formulas of Wien, Thiesen and Rayleigh and, in part, that of Lummer and Jahnke; Planck's is left out because it nearly coincides with the curve through the points. The figures shown here are from the print of 1901, which draws Planck's formula and leaves out that of Lummer and Jahnke.[^344-29] The following numbers are this book's: each formula was recomputed by (34.185) and compared with the seven observed values of each table other than the two fixed points. The table gives the root of the mean squared difference, in the units of the tables.
 
 | formula | fluorite | rock salt |
 |---|---|---|
@@ -954,7 +954,7 @@ The authors compare by the figures. The following numbers are this book's: each 
 
 The authors read the figures in this order: none of the formulas of Wien, Thiesen and Rayleigh renders the observations within the errors; Rayleigh's comes closest of the three and Wien's lies farthest off; the formula of Lummer and Jahnke departs very little, beyond the errors only at very low temperatures; and Planck's renders them well at all temperatures.[^344-20] The low temperatures separate the last two. For rock salt at 85 and 193 degrees the observed values are smaller than the recomputed ones of Lummer and Jahnke by 18 and 11 percent, and smaller than Planck's by 8 and 4 percent. The authors give the first difference as up to 20 percent.[^344-20]
 
-With the quartz series of 1901 there is one more reservation: there the authors find small deviations from Planck's formula between 0 and 1000 °C, which appear to be systematic. By this book's recomputation the observed value exceeds Planck's by 2.8 units at 800 degrees and by 1.4 at 1100.[^344-21]
+With the quartz series of 1901 there is one more reservation: there the authors find small deviations from Planck's formula between 0 and 1000 °C, which appear to be systematic. In the printed table the observed value exceeds Planck's by 3.2 units at 800 degrees absolute and by 2.2 at 1100; by this book's recomputation, by 2.8 and 1.4.[^344-21]
 
 
 <figure id="fig34-19" class="fig gallery">
@@ -967,7 +967,7 @@ The constant $c$ of the table was fixed from the maximum. A defender of Wien's f
 
 $$R(u)=\frac{E_{\rm tab}(T)}{132}=\frac{e^{u\beta_T}-1}{e^{u\beta_{1273}}-1}.\tag{34.191}$$
 
-For $T>293$ this ratio is monotone in $u$, so an observed value fixes at most one $c$. *Proof* (this book's). The derivative of $\ln R$ in $u$ is $p(\beta_T)-p(\beta_{1273})$, with $p(z)=z/(1-e^{-uz})$. The function $p$ rises with $z>0$, since the numerator of its derivative is $1-(1+uz)e^{-uz}>0$. So the sign of the derivative of $\ln R$ is the sign of $\beta_T-\beta_{1273}$: $R$ falls for $T<1273$ and rises for $T>1273$. ∎
+For $T>293$ and $T\ne1273$ this ratio is monotone in $u$, so an observed value fixes at most one $c$. *Proof* (this book's). The derivative of $\ln R$ in $u$ is $p(\beta_T)-p(\beta_{1273})$, with $p(z)=z/(1-e^{-uz})$. The function $p$ rises with $z>0$, since the numerator of its derivative is $1-(1+uz)e^{-uz}>0$. So the sign of the derivative of $\ln R$ is the sign of $\beta_T-\beta_{1273}$: $R$ falls for $T<1273$ and rises for $T>1273$. ∎
 
 Solved for the observed values of rock salt, (34.191) gives:
 
@@ -986,7 +986,7 @@ The wavelength number is another input. With Lummer and Pringsheim's $\lambda_mT
 
 The equation is (34.184) with (34.185). The data are Tables I and II, the series of figures for fluorite and rock salt, and, in 1901, the quartz series. The inference is (34.181): above 0 °C the readings grow as the difference of temperature, within the limit of error; so a formula for black radiation must give an intensity proportional to $T$ for very large wavelengths and temperatures, as those of Rayleigh, Lummer and Jahnke and Planck do. The authors state no error as a number. They state corrections for stray heat of 2.5 percent for fluorite and nearly 8 percent for rock salt at the highest temperatures, and say that the readings with body IV are much less exact than the others. By the table of this section the difference between Planck's formula and the readings has a root mean square of 1.1 to 1.3 percent of the value at 1000 °C (this book).[^344-23]
 
-The finding does not decide the absolute intensity, since the scale was fitted. It does not decide between a law with a constant offset and one whose offset dies away, beyond what the low temperatures show. It does decide against every formula whose isochromate levels off or grows as $\sqrt T$ at these wavelengths.
+The finding does not decide the absolute intensity, since the scale was fitted. It does not decide between a law with a constant offset and one whose offset dies away, beyond what the low temperatures show. It does decide against Wien's formula and Thiesen's, with their constants taken from the maximum, and, by part 8, against Wien's with any constant.
 
 ### Consequence
 
@@ -997,7 +997,7 @@ The finding does not decide the absolute intensity, since the scale was fitted. 
 
 The verdict of 25 October has two parts. Of the three formulas with an intensity proportional to $T$, Rayleigh's cannot be the law, since Lummer and Pringsheim had shown that it fails at short wavelengths, and it also departs systematically from the readings of the authors. Of the other two the paper says: “Zur Wiedergabe der Lummer-Pringsheim'schen Beobachtungen, sowie der unserigen, sind die Gleichungen (4ᵃ und 5) beide wohl geeignet, doch verdient die Planck'sche, falls sie dasselbe leistet, ihrer grösseren Einfachheit wegen den Vorzug.” (Both equations (4a) and (5) are well suited to render the observations of Lummer and Pringsheim as well as ours, but Planck's deserves preference for its greater simplicity, if it achieves the same. This book's translation.)[^344-24]
 
-The condition in that sentence is real. On 25 October the authors had compared Planck's formula with their own readings, not with those of Lummer and Pringsheim. This book has made that comparison with Table III of §34.2, one free scale for each formula. The median deviation of Planck's form from the observed values is 6.1 percent with $c=14{,}700$, five times 2940, and 3.9 percent with a lower trial value, $c=14{,}000$; with the constant of its own maximum, $4.965\cdot2940$, it is 5.4 percent. The formula of Lummer and Jahnke reaches 3.0 percent. So on the data of the prisms Planck's formula is, at each of these three constants, a little farther from the readings than the other, and nearer than Wien's by a factor of about four or more. In 1943 Planck recalled that Lummer and Pringsheim had at first believed to have found deviations and had soon withdrawn the objection, Pringsheim having told Planck that the deviations came from an error of computation.[^344-25]
+The condition in that sentence is real. On 25 October the authors had compared Planck's formula with their own readings, not with those of Lummer and Pringsheim. This book has made that comparison with Table III of §34.2, one free factor for each formula, chosen as in §34.2. The median deviation of Planck's form from the observed values is 6.1 percent with $c=14{,}700$, five times 2940, and 3.9 percent with a lower value chosen for this book, $c=14{,}000$; with the constant of its own maximum, $4.965\cdot2940$, it is 5.4 percent. The formula of Lummer and Jahnke reaches 3.0 percent, and Wien's, with $c=14{,}700$, 22.2 percent. So on the data of the prisms Planck's formula is, at each of these three constants, a little farther from the readings than that of Lummer and Jahnke, and nearer than Wien's by factors of 3.6 to 5.8. The order depends on the constants. The smallest median of Planck's form, 2.2 percent, is at $c$ near 13,370, a constant chosen to fit these values; it would put the maximum at $\lambda_mT$ near 2690, short of the measured 2940. If the constant of each formula is chosen freely, the median is 2.2 percent for Planck's and 2.0 percent for that of Lummer and Jahnke. These values from the prisms do not separate the two formulas. In 1943 Planck recalled that Lummer and Pringsheim had at first believed to have found deviations and had soon withdrawn the objection, Pringsheim having told Planck that the deviations came from an error of computation.[^344-25]
 
 The version of the paper received on 10 February 1901 drops the condition. Its last sentence on the two says that both render the observations of the authors well, and that Planck's deserves preference for its greater simplicity. A footnote adds that Planck has meanwhile derived the formula with the help of the electromagnetic theory of radiation and the calculus of probability.[^344-26] Rayleigh's footnote of 1902 to the note of June 1900, given in §34.1, records their confirmation and names Planck's formula.[^344-27]
 
@@ -1022,11 +1022,11 @@ Its starting thought is stated in one sentence:[^345-3]
 
 In this book's translation: entropy requires disorder, and I believed I had to see this disorder in the irregularity with which the vibrations of the resonator change their amplitude and phase even in a perfectly steady field of radiation. The changes are slow against one period of vibration and fast against the time of a measurement. The constant energy of a steadily vibrating resonator is therefore a mean over time. Planck adds that it comes to the same thing to take the mean, at one instant, of the energies of a large number of like resonators in the same field, far enough apart not to act on each other directly.[^345-4]
 
-The second reading gives something to count. If the entropy of one resonator depends on how energy is shared at one moment among many resonators, then it is a property of a distribution, and Ludwig Boltzmann had shown what a distribution has to do with the second law (§§28.4 to 28.6). Planck says that this was the conjecture, to bring into the electromagnetic theory of radiation those considerations of probability[^345-4]
+The second reading gives something to count. If the entropy of one resonator depends on how energy is shared at one moment among many resonators, then it is a property of a distribution, and Ludwig Boltzmann had shown what a distribution has to do with the second law (§§28.4 to 28.6). Planck says that this led to a conjecture: that the entropy of a resonator could be calculated by introducing into the electromagnetic theory of radiation those considerations of probability[^345-4]
 
 > “deren Bedeutung für den zweiten Hauptsatz der Thermodynamik Hr. L. Boltzmann zuerst aufgedeckt hat”,
 
-whose meaning for the second law of thermodynamics Mr. L. Boltzmann had been the first to uncover (this book's translation). The footnote names Boltzmann's paper of 1877, from its page 373. The conjecture, Planck continues, has been confirmed, at the price of a somewhat wider form of the hypothesis of natural radiation (§33.7).
+whose importance for the second law of thermodynamics Mr. L. Boltzmann had been the first to uncover (this book's translation). The footnote names Boltzmann's paper of 1877, from its page 373. The conjecture, Planck continues, has been confirmed, at the price of a somewhat wider form of the hypothesis of natural radiation (§33.7).
 
 Planck did not give the whole deduction. The talk promised instead “ein neues, ganz elementares Verfahren” (“a new, quite elementary procedure”, this book's translation), which, with no knowledge of any spectral formula or theory, gives with one constant of nature the share of each color in a given amount of energy, and with a second constant the temperature. The listeners were warned that much in it would seem arbitrary and laborious. Planck put no weight here on showing that the rules are necessary or easy to carry out, and put weight on their being clear and unambiguous.[^345-5]
 
@@ -1095,7 +1095,7 @@ The quotient $E/\varepsilon$ need not be a whole number. The print disposes of t
 
 If the quotient so calculated is not a whole number, take for $P$ a whole number lying near it (this book's translation). If the number taken is one of the two neighbors of the quotient, the elements per resonator, $x=P/N$, change by less than $1/N$, which tends to zero as $N$ grows.
 
-The words of the rule should be kept as they stand. They say that the energy of a *group* of resonators of one frequency is taken as a whole number of elements, and that the number is rounded if the division does not come out. They say nothing on the energies that one vibrating resonator can have.
+The words of the rule should be kept as they stand. They say that the energy of a *group* of resonators of one frequency is taken as a whole number of elements, and that the number is rounded if the division does not come out. They state no rule on the energies that one vibrating resonator can have, although the picture of a complexion writes a whole number of elements under each resonator. Historians disagree on what that number means (§34.6, part 7).
 
 #### 3. The complexions
 
@@ -1114,7 +1114,7 @@ Here $N=10$ and $P=100$. The lower row adds to 100. The number of complexions is
 
 $$
 \begin{gathered}
-\frac{N(N+1)(N+2)\cdots(N+P-1)}{1\cdot2\cdot3\cdots P}\\
+\frac{N(N+1)\cdots(N+P-1)}{1\cdot2\cdots P}\\
 =\frac{(N+P-1)!}{(N-1)!\,P!}.
 \end{gathered}\tag{34.245}
 $$
@@ -1138,7 +1138,7 @@ The premise on the elements carries weight. Suppose that the elements had number
 
 The count (34.241) had stood in print since 1877. In the model of §28.4 there are $N$ molecules that share $\lambda$ units of kinetic energy, $\lambda$ being here a whole number and not a wavelength. The number of all complexions, $J$ in (28.183), is $\binom{\lambda+N-1}{N-1}$ when no upper limit on the units of one molecule takes effect. With $\lambda=P$ this is (34.241). Boltzmann writes that one easily finds that $J$ has the value of this binomial coefficient.[^345-11] Planck's print cites Boltzmann's paper for the role of probability and for the word, and it gives no page for the number. That the two numbers are equal is a fact of arithmetic; it does not show that one was taken from the other.
 
-The use differs. Boltzmann sorts the complexions into rows, each row a list $w_0,w_1,w_2,\ldots$ of how many molecules have 0, 1, 2, $\ldots$ units, and counts the complexions $W(\mathbf w)$ of each row. $J$ is the sum,
+The use differs. Boltzmann's unit of energy is an aid to the count, and at the end it is made to tend to zero (§28.5); Planck's element keeps a finite size. Boltzmann sorts the complexions into rows, each row a list $w_0,w_1,w_2,\ldots$ of how many molecules have 0, 1, 2, $\ldots$ units, and counts the complexions $W(\mathbf w)$ of each row. $J$ is the sum,
 
 $$
 \begin{gathered}
@@ -1277,7 +1277,10 @@ The numbers $N_i$ have dropped out. With (33.421) this is (34.242). ∎
 *The error of the continuous variable.* With whole numbers the slope is a difference, and it can be computed exactly from (34.241):
 
 $$
-\ln\mathfrak R(P+1)-\ln\mathfrak R(P)=\ln\frac{N+P}{P+1}.\tag{34.253}
+\begin{gathered}
+\ln\mathfrak R(P+1)-\ln\mathfrak R(P)\\
+=\ln\frac{N+P}{P+1}.
+\end{gathered}\tag{34.253}
 $$
 
 It differs from the continuous slope $\ln[(N+P)/P]$ by $\ln(1+1/P)$, about $1/P$. The replacement of premise (iv) is therefore good when each class holds many elements. That is more than the print's condition that each $N$ is large. At $\lambda=0.5\,\mu$ and 1000 degrees, with the printed $h$ and $k$, $\varepsilon/kT=29.2$ and $U/\varepsilon=2.1\times10^{-13}$: one element among about $4.8\times10^{12}$ resonators. A class of this color must have far more than $10^{13}$ resonators before it holds many elements. In the model the number of resonators is free, so the premise can be met; it is a premise all the same.
@@ -1291,14 +1294,14 @@ At long waves the elements are plentiful. With $\lambda=51.2\,\mu$, $\nu=5.86\ti
 <figcaption><strong>Fig. 34.26.</strong> Modern reconstruction, this book's step. The probability Pr(n) with 10 elements a resonator on average: the exact values (34.254) for N = 10, P = 100 (dots) and the limit (34.255) (staircase). </figcaption>
 </figure>
 
-The prints do not ask with what probability one resonator has a given number of elements. The count answers it, if one premise is added: that the figure under a resonator in the picture of §3 is a property of that resonator, so that it makes sense to ask for the probability that it is $n$.
+The prints do not ask with what probability one resonator has a given number of elements. The count answers it if the figure under a resonator in the picture of §3, which the print calls the number of elements that fall to it, is taken as a property of that resonator, so that it makes sense to ask for the probability that it is $n$.
 
 *Claim.* With all complexions equally probable and $N\ge2$, the probability that resonator 1 has $n$ elements, $0\le n\le P$, is
 
 $$
 \begin{gathered}
 \Pr(n)=\\
-\binom{N+P-n-2}{N-2}\bigg/\binom{N+P-1}{N-1}.
+\frac{\dbinom{N+P-n-2}{N-2}}{\dbinom{N+P-1}{N-1}}.
 \end{gathered}\tag{34.254}
 $$
 
@@ -1312,7 +1315,7 @@ $$
 
 *Proof.* From (34.254), $\Pr(0)=(N-1)/(N+P-1)\to1/(1+x)$, and $\Pr(n+1)/\Pr(n)=(P-n)/(N+P-n-2)\to x/(1+x)$. ∎
 
-The probabilities fall in equal ratios, a geometric staircase. For $x=10$ the limit gives $\Pr(0)=1/11=0.091$, and each further probability is $10/11$ of the one before. For $N=10$ and $P=100$ the exact value of $\Pr(0)$ is $9/109=0.083$. This is the form $w_j=w_0x^j$ that Boltzmann's most probable row takes (§28.5), and here it comes out with no search for a largest row. Its mean is $x$. A short calculation gives for it
+The probabilities fall in equal ratios, a geometric staircase. For $x=10$ the limit gives $\Pr(0)=1/11=0.091$, and each further probability is $10/11$ of the one before. For $N=10$ and $P=100$ the exact value of $\Pr(0)$ is $9/109=0.083$. This is the form $w_j=w_0q^j$ that Boltzmann's most probable row takes (§28.5, where the ratio $q$ is written $x$), here with $q=x/(1+x)$, and it comes out with no search for a largest row. Its mean is $x$. A short calculation gives for it
 
 $$
 \begin{gathered}
@@ -1321,17 +1324,17 @@ $$
 \end{gathered}
 $$
 
-the entropy per resonator of (34.249) in units of $k$. The step shows what has to be added to the print before one can speak of one resonator that holds $n$ elements.
+the entropy per resonator of (34.249) in units of $k$. The talk writes a number of elements under each resonator (§3). Whether Planck meant that number as the energy that the resonator has is a question on which historians disagree (§34.6, part 7).
 
 #### 9. What the talk says it rests on
 
-After the formula, which the print says agrees exactly with the spectral formula given before, $E_\lambda\,d\lambda=c_1\lambda^{-5}\,d\lambda/(e^{c_2/\lambda\vartheta}-1)$, Planck turns to the question whether the deduction is necessary. That the element of a class of resonators must be proportional to the frequency can, the print says, be inferred at once from Wien's displacement law. The inference is named and not carried out. The relation between $u$ and $U$ is one of the basic equations of the electromagnetic theory of radiation. For the rest the whole deduction rests on one theorem, that the entropy of a system of resonators of given energy is proportional to the logarithm of the total number of complexions that are possible with that energy.[^345-15]
+After the formula, which the print says agrees exactly with the spectral formula given before, $E_\lambda\,d\lambda=c_1\lambda^{-5}\,d\lambda/(e^{c_2/\lambda\vartheta}-1)$, Planck turns to the question whether the deduction is necessary. That the element of a class of resonators must be proportional to the frequency can, the print says, be inferred at once from Wien's displacement law. The inference is named and not carried out. The relation between $u$ and $U$ is one of the basic equations of the electromagnetic theory of radiation. For the rest the whole deduction rests on one theorem, that the entropy of a system of resonators of given energy is proportional to the logarithm of the total number of complexions that are possible with that energy.[^345-15] The theorem speaks of the total number. Read as the sum over all divisions among the frequencies, it is more than the $\mathfrak R_0$ of part 6, which is the largest term of that sum. This book's remark: let the number $m$ of classes stay fixed, and let the numbers of resonators and the energy $E_0$ grow in proportion to one number $N$. Each class but the last then has at most a multiple of $N$ possible numbers of elements, and the last takes what is left. So the number of divisions is at most a multiple of $N^{m-1}$. The sum is at least its largest term and at most that term times the number of divisions. So the logarithm of the total exceeds $\ln\mathfrak R_0$ by at most a multiple of $\ln N$, and per resonator the two agree in the limit.
 
-The theorem is then split in two: (1) the entropy of the system in a given state is proportional to the logarithm of the probability of that state, and (2) the probability of each state is proportional to the number of its complexions, or in other words, any one definite complexion is as probable as any other. The two halves are not of one kind. Of the first the print says that for radiation it comes to no more than a definition of the probability of a state, since there is no other means to define it than the determination of the entropy, and that this is one of the differences from the kinetic theory of gases. Of the second:[^345-16]
+The theorem is then split in two: (1) the entropy of the system in a given state is proportional to the logarithm of the probability of that state, and (2) the probability of each state is proportional to the number of its complexions, or in other words, any one definite complexion is as probable as any other. The two halves are not of one kind. Of the first the print says that for radiation it probably comes to no more than a definition of the probability of a state, since there is no other means to define it than the determination of the entropy, and that this is one of the differences from the kinetic theory of gases. Of the second:[^345-16]
 
 > “Der 2. Satz bildet den Kernpunkt der ganzen vorliegenden Theorie; sein Beweis kann in letzter Linie nur durch die Erfahrung geliefert werden.”
 
-The second proposition is the core of the whole theory; its proof can in the last resort be given only by experience (this book's translation). Planck adds that it can also be taken as a sharper form of the hypothesis of natural radiation, and in a footnote answers Wilhelm Wien, whose report to the Paris congress of 1900 had found the theory unsatisfying because it did not show that this hypothesis is the only one that leads to irreversibility:[^345-17]
+The second proposition is the core of the whole theory; its proof can in the last resort be given only by experience (this book's translation). Planck adds that it can also be taken as a sharper form of the hypothesis of natural radiation, and in a footnote answers Wilhelm Wien, whose report to the Paris congress of 1900, as the footnote gives it, had found the theory unsatisfying because it did not show that this hypothesis is the only one that leads to irreversibility:[^345-17]
 
 > “Denn wenn man die Hypothese beweisen könnte, so wäre es eben keine Hypothese mehr”.
 
@@ -1341,17 +1344,17 @@ The talk closed with an announcement: the considerations that had here only been
 
 ### Consequence
 
-The talk of 14 December put a number of arrangements where October had a guessed second derivative. The count (34.241) is exact arithmetic. The law (34.242) follows from it with four premises, of which the print states the two on probability as its underlying theorem, lays down $\varepsilon=h\nu$ as a rule, and takes (33.421) from a theory in which the energy of a resonator varies continuously. The calculation from the count to the law was not printed. The minutes print no discussion after the two talks.[^345-1] In 1922 G. Hettner wrote that it was no wonder that this physical theory, unheard-of in its novelty, met at first with a very divided reception, but that Rubens spoke in agreement at once; no one of the divided is named.[^345-18]
+The talk of 14 December put a number of arrangements where October had a guessed second derivative. The count (34.241) is exact arithmetic. The law (34.242) follows from it with the four premises of part 1 and the relation (33.421). The print states the two premises on probability as its underlying theorem, lays down $\varepsilon=h\nu$ as a rule, and takes (33.421) from a theory in which the energy of a resonator varies continuously. The calculation from the count to the law was not printed. The minutes print no discussion after the two talks.[^345-1] In 1922 G. Hettner wrote that it was no wonder that this physical theory, unheard-of in its novelty, met at first with a very divided reception, but that Rubens spoke in agreement at once; Hettner names none of those who were divided.[^345-18]
 
 The announced account reached the *Annalen der Physik* on 7 January 1901. There the calculation is printed, and there the element is not prescribed (§34.6). On the evening of 14 December two things stood open in the print. The equal probability of the complexions could be tested only by experience. And the size of the element, $h\nu$, was a rule whose ground, the displacement law, was named and not shown. Why must the element be proportional to the frequency?
 
-## 34.6 Berlin, 7 January 1901. The entropy of one resonator
+## 34.6 Berlin, January 1901. The entropy of one resonator
 
 ### Situation
 
 <figure id="fig34-27" class="fig gallery">
-<a href="img/annalen-1901-p553-planck.jpg"><img src="img/annalen-1901-p553-planck.jpg" alt="Planck&#x27;s law in the Annalen (January 1901)." width="961" height="1500"></a>
-<figcaption><strong>Fig. 34.27.</strong> Planck's law in the Annalen (January 1901). <a href="https://archive.org/details/sim_annalen-der-physik_1901_4_3/page/n130">Internet Archive</a></figcaption>
+<a href="img/annalen-1901-p553-planck.jpg"><img src="img/annalen-1901-p553-planck.jpg" alt="The first page of Planck&#x27;s paper on the law of distribution in the Annalen (p. 553; received 7 January 1901)." width="961" height="1500"></a>
+<figcaption><strong>Fig. 34.27.</strong> The first page of Planck's paper on the law of distribution in the Annalen (p. 553; received 7 January 1901). <a href="https://archive.org/details/sim_annalen-der-physik_1901_4_3/page/n130">Internet Archive</a></figcaption>
 </figure>
 
 On 7 January 1901 the *Annalen der Physik* received Planck's paper “Ueber das Gesetz der Energieverteilung im Normalspectrum”, the longer account that the talk of 14 December had announced (§34.5).[^346-1] It begins with the measurements of Lummer and Pringsheim and of Rubens and Kurlbaum, which had shown that Wien's law, derived also by Planck, does not hold generally. The foundations of the theory, natural radiation among them, stand. What must be found is the one link of the chain that can be changed.[^346-2]
@@ -1381,7 +1384,7 @@ $$
 
 with $g(x)=(1+x)\ln(1+x)-x\ln x$ as in (34.249), and $g(0)=0$. From it follows the radiation law (34.242).
 
-*Premises.* (i) $N$ equal resonators, far enough apart not to act on each other directly, share the energy $U_N=NU$, and their entropy is $S_N=NS$. (ii) $S_N=k\ln W+$ const, where $W$ is the probability that the $N$ resonators have the energy $U_N$. (iii) The energy $U_N$ is a whole number $P$ of equal elements $\varepsilon$, and $N$ and $P$ are large. (iv) All complexions are equally probable. (v) The displacement law (33.181) and the relation (33.421). The constant $h$ does not enter as a premise: that $\varepsilon=h\nu$ is now a conclusion.
+*Premises.* (i) $N$ equal resonators, far enough apart not to act on each other directly, share the energy $U_N=NU$, and their entropy is $S_N=NS$. (ii) $S_N=k\ln W+$ const, where $W$ is the probability that the $N$ resonators have the energy $U_N$. (iii) The energy $U_N$ is a whole number $P$ of equal elements $\varepsilon$, of a size that depends on the frequency only, and $N$ and $P$ are large. (iv) All complexions are equally probable. (v) The displacement law (33.181) and the relation (33.421). The constant $h$ does not enter as a premise: that $\varepsilon=h\nu$ is now a conclusion.
 
 #### 2. A definition and a hypothesis
 
@@ -1403,9 +1406,9 @@ $$
 U_N=P\,\varepsilon.\tag{34.303}
 $$
 
-Here $P$ is a whole number, “im allgemeinen grosse”, large in general, and the value of $\varepsilon$ is for the moment left open. In December the element had been $h\nu$ from the first line; here it has no value yet. The December rule for a quotient that does not come out is gone, since (34.303) takes $P$ whole from the start.
+Here $P$ is a whole number, “im allgemeinen grosse”, large in general, and the value of $\varepsilon$ is for the moment left open. In December the element had been $h\nu$ from the start of the count; here it has no value yet. The December rule for a quotient that does not come out is gone, since (34.303) takes $P$ whole from the start.
 
-The complexions are counted as in December, with the same picture of ten resonators and a hundred elements, and give $\mathfrak R=(N+P-1)!/(N-1)!\,P!$, which is (34.241).[^346-8] For the large numbers the paper uses “Stirling's theorem” in the first approximation, $N!=N^N$, and so reaches $\mathfrak R=(N+P)^{N+P}/N^NP^P$. The formula $N!=N^N$ leaves out a factor close to $e^{-N}$. Put the factor in: the numerator gets $e^{-(N+P)}$ and the denominator $e^{-N}e^{-P}$, and the factors cancel. The bounds (34.248) say how good the result is: the logarithm for one resonator is exact in the limit.
+The complexions are counted as in December, with the same picture of ten resonators and a hundred elements, and give $\mathfrak R=(N+P-1)!/(N-1)!\,P!$, which is (34.241).[^346-8] For the large numbers the paper uses “Stirling's theorem” in the first approximation, $N!=N^N$, and so reaches $\mathfrak R=(N+P)^{N+P}/N^NP^P$. The formula $N!=N^N$ leaves out the factor $e^{-N}$ and a factor that grows only as $\sqrt N$. The powers of $e$ cancel between numerator and denominator. The bounds (34.248) say how good the result is: the logarithm for one resonator is exact in the limit.
 
 Then comes the premise that carries the count:[^346-9]
 
@@ -1421,7 +1424,8 @@ With the constant chosen suitably,
 
 $$
 \begin{gathered}
-S_N=k\ln\mathfrak R=k\bigl[(N+P)\ln(N+P)\\
+S_N=k\ln\mathfrak R\\
+=k\bigl[(N+P)\ln(N+P)\\
 {}-N\ln N-P\ln P\bigr].
 \end{gathered}\tag{34.304}
 $$
@@ -1441,7 +1445,7 @@ So $S$ is concave, as §33.9 asked. The curvature has the form (34.121) that Pla
 
 <figure id="fig34-28" class="fig drawn">
 <a href="fig/entropy-scaling.svg"><img src="fig/entropy-scaling.svg" alt="Above, the entropy of one resonator against its energy for three frequencies: three separate rising curves. Below, the same entropy against energy divided by frequency: points of all three frequencies lie on one curve." width="600" height="875"></a>
-<figcaption><strong>Fig. 34.28.</strong> Modern reconstruction. The entropy (34.304) with ε = hν, at the frequencies ν₀, 2ν₀ and 3ν₀, against U (above) and against U/ν (below). </figcaption>
+<figcaption><strong>Fig. 34.28.</strong> Modern reconstruction. The entropy (34.301) of one resonator, at the frequencies ν₀, 2ν₀ and 3ν₀, against U (above) and against U/ν (below). </figcaption>
 </figure>
 
 The element is still free. Wien's displacement law fixes it. A footnote of 19 October had already put that law in a form for one resonator and left the account for later (§34.3). The paper calls this law the most valuable part of the firmly founded theory of heat radiation and takes it in the form that M. Thiesen had given in 1900. With $E\,d\lambda$ the energy per volume of black radiation between $\lambda$ and $\lambda+d\lambda$,[^346-11]
@@ -1460,9 +1464,9 @@ $$
 
 where $F$ is again one function of one argument, with constants that do not depend on $c$. (The paper writes $f$, and says that $f$ is a new function each time.)
 
-The step from $c^{-3}$ to (34.306) has a premise that the paper does not state: the function $\psi$ can be different in different media. If $\psi$ were one function for all media, then $uc^3=T^5c^4\psi(cT/\nu)/\nu^2$ would be independent of $c$ only if $\psi(z)$ were proportional to $z^{-4}$, and that is no law of black radiation. With a $\psi_c$ for each medium the argument goes through, and it is this: at given $\nu$ and $T$, $uc^3$ is the same in every medium, so $\psi_c(cz)\,c^4$, with $z=T/\nu$, is one function of $z$. It needs, besides, a speed $c$ that does not depend on the frequency in the range used, since $\lambda=c/\nu$ was differentiated with $c$ fixed.
+The step from $c^{-3}$ to (34.306) has a premise that the paper does not state: the function $\psi$ can be different in different media. If $\psi$ were one function for all media, then $uc^3=T^5c^4\psi(cT/\nu)/\nu^2$ would be independent of $c$ only if $\psi(z)$ were proportional to $z^{-4}$, and that is the long-wave limit (34.1), not the law at all wavelengths. With a $\psi_c$ for each medium the argument goes through, and it is this: at given $\nu$ and $T$, $uc^3$ is the same in every medium, so $\psi_c(cz)\,c^4$, with $z=T/\nu$, is one function of $z$. It needs, besides, a speed $c$ that does not depend on the frequency in the range used, since $\lambda=c/\nu$ was differentiated with $c$ fixed.
 
-The paper then turns to the resonator. From an equation of 1900 for the intensity of one polarized ray, $\mathfrak K=\nu^2U/c^2$, and the known relation $u=8\pi\mathfrak K/c$, it has (33.421), $u=8\pi\nu^2U/c^3$.[^346-12] Set this against (34.306): $U=\nu\,F(T/\nu)/8\pi$, in which $c$ no longer occurs. Turned round, $T=\nu\times$ a function of $U/\nu$. So $dS/dU=1/T$ is $1/\nu$ times a function of $U/\nu$, and integration gives[^346-12]
+The paper then turns to the resonator. From an equation of 1900 for the intensity of one polarized ray, $\mathfrak K=\nu^2U/c^2$, and the known relation $u=8\pi\mathfrak K/c$, it has (33.421), $u=8\pi\nu^2U/c^3$.[^346-12] Set this against (34.306): $U=\nu\,F(T/\nu)/8\pi$, in which $c$ no longer occurs. Turned round, where $F$ rises strictly, $T=\nu\times$ a function of $U/\nu$. So $dS/dU=1/T$ is $1/\nu$ times a function of $U/\nu$, and integration gives[^346-12]
 
 $$
 S=\Sigma\!\left(\frac{U}{\nu}\right).\tag{34.307}
@@ -1548,9 +1552,9 @@ For $h\nu=kT$, $U/kT=0.582$, against 1 for the small-element limit and 0.368 for
 
 The last two rows stand beside the third. The relation between $u_\nu$ and $U$ was derived for a resonator whose energy takes every value, and the count uses equal parts of a finite size. No sentence on the pages of 1900 and 1901 read for this section discusses the two together.
 
-What do the prints say about the energies of one resonator? They say that the energy of the whole group of resonators of one frequency is a whole number of elements. The talk of December rounds the number if the division does not come out. The paper of 1901 takes it as a whole number from the start and writes a whole number of elements under each resonator in the picture of a complexion. No page of 1900 or 1901 read here says what energies a single vibrating resonator can have at a moment. The book of 1906 goes further in one direction and speaks of regions (part 8).
+What do the prints say about the energies of one resonator? They say that the energy of the whole group of resonators of one frequency is a whole number of elements. The talk of December rounds the number if the division does not come out. The paper of 1901 takes it as a whole number from the start. Both write a whole number of elements under each resonator in the picture of a complexion. No page of 1900 or 1901 read here states a rule on the energies that a single vibrating resonator can have at a moment. Whether the number under a resonator is meant as the energy that it has is open between historians. The book of 1906 goes further in one direction and speaks of regions (part 8).
 
-**Historians.** Historians have disagreed on what Planck assumed in 1900. O. Darrigol, in a preprint of 2000, tabulates the positions.[^346-15] At one end stands discontinuity: M. J. Klein, among others, holds that the derivation of 1900 required the energy of a resonator to be a multiple of a unit. At the other end stands continuity: Kuhn holds that a restriction of the energy of a resonator played no part in Planck's thought of that time. Between the two, H. Kangro, Needell and P. Galison hold that the sources do not fix an answer, or that the question was not central for Planck. Darrigol, who takes part in the dispute, agrees with Kuhn that Planck did not intend to restrict the energy to discrete values in 1900–01. C. A. Gearhart, in 2002, finds the arguments that Planck could not have meant discrete energies “hard to defend”, and on the question whether Planck had already thought about their physical meaning writes that “We don't know.”[^346-16] This book takes no side and states only what the pages print.
+**Historians.** Historians have disagreed on what Planck assumed in 1900. O. Darrigol, in a preprint of 2000, tabulates the positions.[^346-15] At one end stands discontinuity: M. J. Klein, among others, holds that the derivation of 1900 required the energy of a resonator to be a multiple of a unit. At the other end stands continuity: Thomas Kuhn holds that a restriction of the energy of a resonator played no part in Planck's thought of that time. Between the two, H. Kangro, Allan Needell and P. Galison hold that Planck had not settled the point, or that it was not central to Planck's concerns. Darrigol, who takes part in the dispute, agrees with Kuhn that Planck did not intend to restrict the energy to discrete values in 1900–01. C. A. Gearhart, in 2002, finds the arguments that Planck could not have meant discrete energies “hard to defend”, and on the question whether Planck had already thought about their physical meaning writes that “We don't know.”[^346-16] This book takes no side and states only what the pages print.
 
 #### 8. The book of 1906
 
@@ -1561,7 +1565,7 @@ What do the prints say about the energies of one resonator? They say that the en
 
 Planck's lectures on the theory of heat radiation, with a preface dated Easter 1906, take up the argument again.[^346-17] Three things in them change the picture.
 
-**The logarithm is derived.** The 1901 paper set $S_N=k\ln W+$ const and called it a definition. The book starts from a theorem, that the entropy of a system in a given state depends only on the probability of that state, $S=f(W)$. For two systems that are independent, a body on the earth, say, and a cavity on Sirius, the probabilities multiply, $W=W_1W_2$, and the entropies add. So[^346-18]
+**The logarithm is derived from a proposition about entropy and probability.** The 1901 paper set $S_N=k\ln W+$ const and called it a definition. The book puts at the head a proposition of which it says that it will not attempt a general proof: the entropy of a system in a given state depends only on the probability of that state, $S=f(W)$. For two systems that are independent, a body on the earth, say, and a cavity on Sirius, the probabilities multiply, $W=W_1W_2$, and the entropies add. So[^346-18]
 
 $$
 f(W_1W_2)=f(W_1)+f(W_2).\tag{34.310}
@@ -1582,7 +1586,10 @@ I would like to call it elementary quantum of action or element of action, becau
 The book then gives a second route to $\varepsilon=h\nu$, which does not use the energy as the thing counted but the state of the resonator.[^346-21] The state is given by the moment $f$ of the dipole and its rate $\dot f$. Areas in the plane of $f$ and $\dot f$ are not in general a measure of probability, the book says; they are one if the ordinate is the *impulse* $p=L\dot f$ (the book writes $g$), with $U=\tfrac12Kf^2+p^2/2L$ and $K/L=4\pi^2\nu^2$ as in (33.423). The curve of constant $U$ is then an ellipse with half axes $\sqrt{2U/K}$ and $\sqrt{2UL}$, and its area is
 
 $$
-\pi\sqrt{\frac{2U}{K}}\cdot\sqrt{2UL}=2\pi U\sqrt{\frac LK}=\frac{U}{\nu}.\tag{34.311}
+\begin{gathered}
+\pi\sqrt{\frac{2U}{K}}\cdot\sqrt{2UL}\\
+=2\pi U\sqrt{\frac LK}=\frac{U}{\nu}.
+\end{gathered}\tag{34.311}
 $$
 
 The probability that the energy lies between $U$ and $U+\Delta U$ is measured by the area between the two ellipses, $\Delta U/\nu$. Cut the plane into rings of equal area. They correspond to equal probabilities, and their widths in energy are the energy elements. Setting the common area equal to $h$ gives $\varepsilon=h\nu$, “ohne daß wir das Wiensche Verschiebungsgesetz herangezogen haben” (without having called on Wien's displacement law, this book's translation). Now $h$ is the size of an elementary region in the plane of states of a resonator, valid for every frequency.[^346-21]
@@ -1605,9 +1612,9 @@ The book states at once what hangs on the finite size: with $h$ taken as infinit
 <figcaption><strong>Fig. 34.32.</strong> h receives its name (1906, p. 154). <a href="https://archive.org/details/uberdietheoewarm00planrich/page/n169">Internet Archive</a></figcaption>
 </figure>
 
-With the paper received on 7 January 1901 the argument had its parts in print. The theorem on $N$ resonators was withdrawn. A definition of probability and a hypothesis of equal probability stood in its place. The count of complexions gave the entropy (34.304), the displacement law gave $\varepsilon=h\nu$, and the calculation from there to the law was printed. The relation (33.421) came from a theory with continuous energy, and the pages read did not discuss that. In 1906 the logarithm was derived from additivity, $h$ received a name, and the elements were read as equal regions of a plane of states.
+The paper that the *Annalen* received on 7 January 1901, and printed in the third issue of that year's volume 4, set out the parts of the argument. The theorem on $N$ resonators was withdrawn. A definition of probability and a hypothesis of equal probability stood in its place. The count of complexions gave the entropy (34.304), the displacement law gave $\varepsilon=h\nu$, and the calculation from there to the law was printed. The relation (33.421) came from a theory with continuous energy, and the pages read did not discuss that. In 1906 the logarithm was derived from that proposition and the additivity of entropy, $h$ received a name, and the elements were read as equal regions of a plane of states.
 
-Two constants stand in the result, $h$ and $k$, the paper's “universelle Constante”. The argument gives them no numbers. The paper takes them from two measurements on black bodies, and so did the talk of December. How do two measured numbers give $h$ and $k$, and how well?
+Two constants stand in the result, $h$ and $k$, the paper's “universelle Constante”. The argument gives them no numbers. The paper takes them from two measurements on black bodies, and so did the talk of December. The next section follows those two measurements.
 
 ## 34.7 Charlottenburg and Berlin, June 1898 to January 1901. Two numbers, two constants
 
@@ -1658,16 +1665,18 @@ $$
 
 This is the paper's equation (1).[^347-5]
 
-Next, $s$ must be turned into the emission of the source. Write $M$ for the energy that 1 cm² of a black surface sends into the half space each second. A black surface follows the cosine law of Lambert: into a small solid angle $d\Omega$ at the angle $\theta$ to the normal it sends the power $M\cos\theta\,d\Omega/\pi$ per unit area. Let the diaphragm, of radius $r_2$, be small against its distance from the strip, and let the strip, of area $f$, face it almost squarely. The diaphragm then acts as a point source of area $\pi r_2^2$, and the strip fills the solid angle $f/r_1^2$, where $r_1$ is the distance from the center of the diaphragm to the corners of the strip. So $s=M r_2^2 f/r_1^2$, or
+Next, $s$ must be turned into the emission of the source. Write $M$ for the energy that 1 cm² of a black surface sends into the half space each second. A black surface follows the cosine law of Lambert: into a small solid angle $d\Omega$ at the angle $\theta$ to its normal it sends the power $M\cos\theta\,d\Omega/\pi$ per unit area. Let the diaphragm, of radius $r_2$, be small against its distance from the strip, so that it acts as a point source of area $\pi r_2^2$. Then $s=Mr_2^2\int\cos\theta\,d\Omega$, the integral over the directions from the diaphragm to the strip. Draw the sphere about the center of the diaphragm that passes through the four corners of the strip, and let $r_1$ be its radius. Carry the strip onto this sphere along straight lines from the center, and project the patch so obtained onto the plane of the diaphragm. An element $r_1^2\,d\Omega$ of the sphere projects to the area $r_1^2\cos\theta\,d\Omega$. So the projection has the area $F=r_1^2\int\cos\theta\,d\Omega$, and $s=Mr_2^2F/r_1^2$, or
 
 $$
 \begin{gathered}
-M=s\,\frac{r_1^2}{f\,r_2^2},\\
+M=s\,\frac{r_1^2}{F\,r_2^2},\\
 r_1^2=e^2+\frac{a^2}{4}+\frac{b^2}{4},
 \end{gathered}\tag{34.363}
 $$
 
-with $e$ the distance of the strip from the diaphragm and $a$, $b$ the sides of the strip. Kurlbaum uses in place of $f$ a projected area $F$ that is 1/2 percent larger.[^347-5] The derivation above is this book's, in modern form; the print states the ratio $f:\pi r_1^2$ and cites the cosine law.
+with $e$ the distance of the strip from the diaphragm and $a$, $b$ the sides of the strip. With (34.362) put in for $s$, this is the paper's equation (2). The print first states the ratio $f:\pi r_1^2$, with $f=ab$, as an approximation. It then says that strictly the projected area $F$ must replace $f$, that for its data $F$ is 1/2 percent larger, and it gives $F$ in closed form.[^347-5] For the second bolometer that form gives $F=1.0052\,f$, the same as an integral over the strip (this book's numbers). The derivation above is this book's, in modern form.
+
+The print also says that to take the diaphragm as a point causes an error of less than one part in a thousand, which it neglects.[^347-5] An integral over the strip and the whole diaphragm, taken as a disk that radiates uniformly by the cosine law, does not confirm that bound; the integral is this book's. At $e=18.94$ cm the strip takes up 0.27 percent less than it would from a point source of the same area, and so (34.363) gives $M$ too small by 0.27 percent. The page does not show how the bound was found.
 
 The strip radiates as well as receives, and it has its own temperature. What the measurement gives is a net quantity, $M$ at the temperature of the body less $M$ at the temperature of the strip. Kurlbaum wrote $S$ for this emission; it is not an entropy. The law of Stefan, $M=\sigma T^4$ for a black surface, then turns one run into one value of the constant:
 
@@ -1707,7 +1716,7 @@ $$
 
 > “Es ist noch nicht genau untersucht, wie weit das Bolometer absolut schwarz ist. Wenn Platinmoor auch innerhalb der sichtbaren Strahlen angenähert ebensoviel wie ein schwarzer Körper absorbirt, so kann doch in dem Gebiet der hier in Betracht kommenden langen Wellen leicht eine Abweichung von einigen Procenten vorhanden sein.”
 
-In this book's translation: it has not yet been examined exactly how far the bolometer is absolutely black; even if platinum black absorbs in the visible rays approximately as much as a black body, in the region of the long waves in question here a deviation of some percent can easily be present. A strip that takes up less than all of the radiation makes $\sigma$ come out too small. The source, by another estimate of the paper, came within about 1 percent of an ideal black body.[^347-11]
+In this book's translation: it has not yet been examined exactly how far the bolometer is absolutely black; even if platinum black absorbs in the visible rays approximately as much as a black body, in the region of the long waves in question here a deviation of some percent can easily be present. A strip that takes up less than all of the radiation makes $\sigma$ come out too small. The source, by another estimate of the paper, came within about 1 percent of an ideal black body.[^347-11] The pages on the sources of error name further ones. The temperature inside a strip of the bolometer is spread differently according to whether radiation or the current heats it; the paper reports from experiments that the difference between interior and surface is in any case less than 1 percent of the difference between bolometer and surroundings. It calls absorption by the carbon dioxide of the room air negligible. A change of the distance showed no noticeable diffuse reflection from the diaphragms.[^347-20]
 
 #### 3. One constant in two units
 
@@ -1725,7 +1734,7 @@ M_{100}-M_0=0{,}0731\ \frac{\mathrm{watt}}{\mathrm{cm^2}},
 \end{gathered}\tag{34.366}
 $$
 
-where $\sigma$ is per cm² and fourth power of the degree. The two printed numbers do not agree with each other. The first gives $5.32\cdot10^{-12}\,(373^4-273^4)=0.07343$ watt per cm². The calorie value (34.365) with the factor 0.240 gives $0.01763/0.240=0.07346$. The printed 0,0731 is smaller than either by 0.45 percent. The page does not decide between a misprint and a slip of arithmetic, and no printed correction of this figure was found. Planck took 0,0731, in December 1900 and in January 1901.[^347-13] The number is kept here as printed, since the constants of 1900 were computed from it. With 0.07343 in its place $k$ would be $1.352\cdot10^{-16}$ and $h$ would be $6.578\cdot10^{-27}$, each 0.45 percent above the values from 0,0731; these are this book's numbers.
+where $\sigma$ is per cm² and fourth power of the degree. The two printed numbers do not agree with each other. The first gives $5.32\cdot10^{-12}\,(373^4-273^4)=0.07343$ watt per cm². The calorie value (34.365) with the factor 0.240 gives $0.01763/0.240=0.07346$. The printed 0,0731 is smaller than these by 0.45 and 0.49 percent. The page does not decide between a misprint and a slip of arithmetic, and no printed correction of this figure was found. Planck took 0,0731, in December 1900 and in January 1901.[^347-13] The number is kept here as printed, since the constants of 1900 were computed from it. With 0.07343 in its place $k$ would be $1.352\cdot10^{-16}$ and $h$ would be $6.578\cdot10^{-27}$, each 0.45 percent above the values from 0,0731; these are this book's numbers.
 
 #### 4. The second number: the place of the maximum
 
@@ -1776,12 +1785,12 @@ Let $u_1$ be the density at 1 degree, so that $u=u_1T^4$. Then $M_{100}-M_0=\fra
 $$
 \begin{gathered}
 u_1=\frac{4\cdot7.31\cdot10^5}{3\cdot10^{10}\,(373^4-273^4)}\\
-=7.061\cdot10^{-15},\\
+=7.062\cdot10^{-15},\\
 \frac{k^4}{h^3}=\frac{u_1c^3}{48\pi\,\zeta(4)}=1.1682\cdot10^{15}
 \end{gathered}\tag{34.371}
 $$
 
-in units of erg, cm, second and degree. The print has both numbers, the second as its equation (14).[^347-17]
+in units of erg, cm, second and degree. The print has 7,061 for the first number, the same value cut after the third decimal, and 1,1682 for the second, as its equation (14).[^347-17]
 
 #### 6. The second equation: the maximum
 
@@ -1839,7 +1848,7 @@ The whole chain fits in one table.
 |---|---|---|
 | $M_{100}-M_0$ | $7{,}31\cdot10^5$ erg/(cm²·s) | Kurlbaum, p. 759 |
 | $\lambda_mT$ | 0,294 cm·degree | Lummer and Pringsheim |
-| $u_1$ | $7.061\cdot10^{-15}$ erg/(cm³·degree⁴) | (34.371) |
+| $u_1$ | $7.062\cdot10^{-15}$ erg/(cm³·degree⁴) | (34.371) |
 | $k^4/h^3$ | $1.1682\cdot10^{15}$ | (34.371) |
 | $h/k$ | $4.8658\cdot10^{-11}$ s·degree | (34.374) |
 | $h$ | $6.5485\cdot10^{-27}$ erg·s | (34.375) |
@@ -1869,7 +1878,7 @@ The present values give a modern yardstick. Since 2019 the International System 
 
 | Input | Value used in 1900 | Present value | Input differs by | Factor in $k$ | Factor in $h$ |
 |---|---|---|---|---|---|
-| $M_{100}-M_0$, watt/cm² | 0.0731 | 0.07827 | −6.60 % | 0.9340 | 0.9340 |
+| $M_{100}-M_0$, watt/cm² | 0.0731 | 0.07826 | −6.60 % | 0.9340 | 0.9340 |
 | $\lambda_mT$, cm·degree | 0.2940 | 0.28978 | +1.46 % | 1.0444 | 1.0596 |
 | $c$, cm/s | $3\cdot10^{10}$ | $2.99792\cdot10^{10}$ | +0.069 % | 0.9993 | 0.9986 |
 | product | | | | 0.9748 | 0.9883 |
@@ -1900,9 +1909,11 @@ and division gives
 $$
 \begin{gathered}
 \frac hb=\frac1{\zeta(4)}\cdot\frac{(\Delta M)_{1900}}{(\Delta M)_{1899}}\cdot\Bigl(\frac ra\Bigr)^4\\
-=0.9239\cdot0.9896\cdot1.0400=0.9509.
+=0.9239\cdot0.9896\cdot1.0400\\=0.9509.
 \end{gathered}\tag{34.378}
 $$
+
+Here $a$ is computed from the printed $c_2=14455$; the rounded $a$ and $b$ printed in 1899 give 0.9511.
 
 | Factor | What changed | Printed reason |
 |---|---|---|
@@ -1910,7 +1921,7 @@ $$
 | 0.9896 | Kurlbaum's number: 0,0731 watt of p. 759 in place of 0,01763 calories of p. 754 | none |
 | 1.0400 | the second number: $4.9651\cdot2940$ in place of Paschen's $c_2=14455$ | none |
 
-The second factor has two parts. One, 0.9951, is the discrepancy of 0.45 percent between Kurlbaum's two units. The other, 0.9944, is a difference of conversion: Kurlbaum's factor 0,240 means $416.7\cdot10^5$ erg to the calorie, and Planck had used $419\cdot10^5$ in 1899.
+The second factor has two parts. One, 0.9951, is the discrepancy of 0.49 percent between Kurlbaum's two units. The other, 0.9944, is a difference of conversion: Kurlbaum's factor 0,240 means $416.7\cdot10^5$ erg to the calorie, and Planck had used $419\cdot10^5$ in 1899.
 
 The third factor also has two parts. One, $(4.9651/5)^4=0.9724$, comes from the new law, which puts the maximum at another $x$. The other, $(2940/2891)^4=1.0695$, comes from the change of the measurement: Paschen's 14455 was five times a product $\lambda_mT=2891$. No print says why Planck passed to the number of Lummer and Pringsheim. What can be said from the formulas is this book's: a product $\lambda_mT$ is read from the curves without choice of a law, while $c_2=14455$ is tied to Wien's law; under the new law Paschen's product would give $c_2=4.9651\cdot2891=14354$. With Paschen's product in place of 2940, the constants of 1900 would have been $h=6.123\cdot10^{-27}$ and $k=1.280\cdot10^{-16}$, both this book's numbers, 7.6 and 7.3 percent below the present values.
 
@@ -1945,7 +1956,7 @@ Planck's passage on the subject was printed twice. It closes the talk of Decembe
 Let $\omega$ be the mass of one molecule divided by the mass of a gram-molecule of the same substance, so that $1/\omega$ is the number of molecules in a gram-molecule, later written $N_{\rm A}$. Then
 
 $$
-\omega=\frac kR,\qquad\frac1\omega=\frac Rk=6{,}175\cdot10^{23}.\tag{34.421}
+\begin{gathered}\omega=\frac kR,\\\frac1\omega=\frac Rk=6{,}175\cdot10^{23}.\end{gathered}\tag{34.421}
 $$
 
 *Premises.* A gas of single atoms in which the forces between atoms can be neglected, so that $pV=n\omega RT$ for $n$ molecules at pressure $p$ and volume $V$. The constant $k$ of the resonators is the one that radiation fixes, (34.361), and $R=8{,}31\cdot10^7$ erg/degree. Gas and resonators can stand in one thermal equilibrium, at one absolute temperature $T$. The last premise is a rule that joins the two counts; Planck's rule is in part 3, and a proof from another rule in part 4. The number in (34.421) is Planck's,[^348-4] and it follows from the unrounded $k$ of (34.375).
@@ -1973,7 +1984,7 @@ $$
 Then $dQ/T=\tfrac32\,\omega R\,dQ/\mu$, and by (34.422)
 
 $$
-\int\frac{dQ}{T}=\frac32\,\omega R\cdot\frac23\ln\mathfrak P=\omega R\ln\mathfrak P.\tag{34.424}
+\begin{gathered}\int\frac{dQ}{T}=\frac32\,\omega R\cdot\frac23\ln\mathfrak P\\=\omega R\ln\mathfrak P.\end{gathered}\tag{34.424}
 $$
 
 The factor $2/3$ cancels. It was the price of measuring temperature by the mean kinetic energy. The talk of December writes the result as $\omega R\log\mathfrak P_0$, where $\mathfrak P_0$ is the number of complexions of the most probable distribution of velocities, the “Permutabilität”. It calls $R$ the known gas constant, $8{,}31\cdot10^7$ for $O=16$.[^348-6] The logarithm is the natural one.
@@ -2015,8 +2026,8 @@ The following proof is this book's and is modern in form. It does not assume an 
 
 *Premises.*
 
-1. The system is a vessel of fixed volume that holds $n$ atoms of an ideal gas and the resonators. Its energy $E$ is fixed and is the sum $E_g+E_r$ of the energy of the gas and that of the resonators; the energy of their interaction is neglected.
-2. A complexion of the whole is a pair, one complexion of the velocities and one of the resonators. All pairs that belong to the energy $E$ are equally probable. The number of pairs for one division of the energy is then $\mathfrak P_0(E_g)\,\mathfrak R_0(E_r)$.
+1. The system is a vessel of fixed volume that holds $n$ atoms of an ideal gas and the resonators. Its energy $E$ is fixed and is the sum $E_g+E_r$ of the energy of the gas and that of the resonators; the energy of their interaction is neglected. The energy of the radiation in the vessel is held apart.
+2. A complexion of the whole is a pair, one complexion of the velocities and one of the resonators. All pairs that belong to the energy $E$ are equally probable. The numbers of atoms and of resonators of each frequency are large, and the energies are treated as continuous variables. For one division of the energy, $E_g$ to the gas and $E_r$ to the resonators, the logarithm of the number of pairs is then taken to be $\ln\mathfrak P_0(E_g)+\ln\mathfrak R_0(E_r)$. For the resonators this is the leading form (34.249), and among the frequencies the largest division stands for all of them (§34.5, part 9). For the gas the largest distribution of the velocities stands for all of them; this proof assumes that and does not prove it.
 3. The state that the system takes up is the division with the largest number of pairs.
 4. For the gas, $\ln\mathfrak P_0=\tfrac{3n}2\ln E_g+{\rm const}$ at fixed $n$ and volume. This is the energy dependence of (28.310).
 5. The gas is the thermometer: $E_g=\tfrac32n\,\omega RT$, which is (34.423) for $n$ atoms.
@@ -2051,7 +2062,7 @@ The constant of the radiation is the gas constant for one molecule. The result d
 
 <figure id="fig34-36" class="fig drawn">
 <a href="fig/chain-k-to-e.svg"><img src="fig/chain-k-to-e.svg" alt="A chain of boxes. From k, divided by the gas constant R, comes the mass ratio omega. From omega come the molecules in a gram-molecule, the mass of a hydrogen atom, the molecules in a cubic centimeter and the elementary charge. A separate branch from k gives alpha. Each arrow names its outside input." width="600" height="950"></a>
-<figcaption><strong>Fig. 34.36.</strong> Modern reconstruction. From the k of radiation to the constants of atoms, with the input that each step takes from outside radiation. </figcaption>
+<figcaption><strong>Fig. 34.36.</strong> Modern reconstruction. From the k of radiation to the constants of atoms, with the input that each step takes from outside radiation. The print does not give the charge of a gram-ion; 9654 is supplied in this book. </figcaption>
 </figure>
 
 With $\omega=k/R$ the rest is multiplication and division. The talk of December goes on:[^348-4]
@@ -2130,7 +2141,7 @@ A trillion there is $10^{18}$, as the line before on the same page shows, where 
 
 **Drude.** The print gives two numbers from Paul Drude's electron theory of metals: $n_0=2{,}1\cdot10^{19}$ and $\alpha=2{,}65\cdot10^{-16}$. Drude's theory gives the quotient of the heat conductivity and the electric conductivity of a metal in terms of $\alpha/e$ and the temperature. From silver at 18 °C Drude obtains $\alpha/e=4{,}42\cdot10^{-7}$. To get $\alpha$ alone, Drude takes the charge $e=6\cdot10^{-10}$ found by J. J. Thomson, and then gets $n_0$ from the gas laws.[^348-14] So both numbers contain Thomson's charge. They are also one comparison and not two: for an ideal gas $p=n_0\cdot\tfrac23\alpha\,T$, so $n_0\,\alpha=3p/2T$ is fixed by the pressure and the temperature. Drude's product and Planck's agree to the rounding, as they must.
 
-The quotient $\alpha/e$ needs no charge of Thomson's. Planck's numbers give $4.31\cdot10^{-7}$, 2.6 percent below Drude's measured $4{,}42\cdot10^{-7}$; Planck does not print this comparison. It has a limit that is easy to miss. By (34.429),
+The quotient $\alpha/e$ needs no charge of Thomson's. Planck's numbers give $4.30\cdot10^{-7}$, 2.6 percent below the $4{,}42\cdot10^{-7}$ that Drude computes from the measurements of Jaeger and Diesselhorst on silver; Planck does not print this comparison. It has a limit that is easy to miss. By (34.429),
 
 $$
 \begin{gathered}
@@ -2152,7 +2163,7 @@ The constant $k$ has dropped out. The quotient follows from the gas constant and
 | Richarz, $e$ | $1{,}29\cdot10^{-10}$ | an assumed $10^{20}$ molecules per cm³ | 72 % below |
 | Thomson, $e$ | $6{,}5\cdot10^{-10}$ | a cloud of drops | 39 % above |
 
-As determinations independent of Planck's $k$, the printed numbers are Meyer's from gas theory and Thomson's charge; the two of Drude inherit the latter. All of them lie 24 percent or more from Planck's. The present values lie within 3 percent. The test by “more direct methods” that the print asks for had not been made.
+As determinations independent of Planck's $k$, the printed numbers are Meyer's from gas theory, Richarz's from an assumed number of molecules and Thomson's charge; the two of Drude inherit the latter. All of them lie 24 percent or more from Planck's. The present values lie within 3 percent. The print asks for a test by “more direct methods” and does not name them.
 
 
 <figure id="fig34-40" class="fig gallery">
@@ -2166,7 +2177,7 @@ As determinations independent of Planck's $k$, the printed numbers are Meyer's f
 <figcaption><strong>Fig. 34.41.</strong> Boltzmann and Planck on one list (May 1901). <a href="https://archive.org/details/verhandlungende02goog/page/n75">Internet Archive</a></figcaption>
 </figure>
 
-What is known of Boltzmann's view of the work comes from Planck. Twenty years later, in the lecture on the origin of quantum theory of June 1920, Planck recalled an answer to a paper that Planck had sent. After the combinatorial procedure for the resonators, the lecture says:[^348-17]
+What is known of Boltzmann's view of the work comes from Planck. Twenty years later, in the Nobel lecture of 2 June 1920 on the origin of quantum theory, Planck recalled an answer to a paper that Planck had sent. After the combinatorial procedure for the resonators, the lecture says:[^348-17]
 
 > “und es gewährte mir eine besonders wertvolle Genugtuung für manche durchgemachte Enttäuschung, daß Ludwig Boltzmann in dem Briefe, mit dem er die Zusendung meines Aufsatzes beantwortete, sein Interesse und sein grundsätzliches Einverständnis mit dem von mir eingeschlagenen Gedankengang zu erkennen gab.”
 
@@ -2174,16 +2185,16 @@ In this book's translation: and it gave me a particularly valuable satisfaction,
 
 A record of the two names side by side is dated. On 3 May 1901 the German Physical Society elected its board by acclamation: “Hr. L. Boltzmann, Vorsitzender” (chairman), and among the others “Hr. M. Planck, Rechnungsführer” (treasurer).[^348-19] The minute shows no act of one toward the other.
 
-The same lecture of 1920 adds a later remark on the constant $k$: it is often called Boltzmann's constant, “obwohl Boltzmann selber sie meines Wissens niemals eingeführt hat” (although Boltzmann, so far as Planck knows, never introduced it, in this book's translation). And it says that since then a whole number of methods have been found to measure the mass of a single molecule with almost the same accuracy as that of a planet.[^348-20] Those methods and their numbers are the subject of Chapter 37.
+The same lecture of 1920 adds a later remark on the constant $k$: it is often called Boltzmann's constant, “obwohl Boltzmann selber sie meines Wissens niemals eingeführt hat” (although Boltzmann, so far as Planck knows, never introduced it, in this book's translation). The sentence goes on to explain this, as probable: from occasional remarks, Boltzmann seems not to have thought at all that an exact measurement of the constant could be carried out. And it says that since then a whole number of methods have been found to measure the mass of a single molecule with almost the same accuracy as that of a planet.[^348-20] Those methods and their numbers are the subject of Chapter 37.
 
 ### Consequence
 
 <figure id="fig34-42" class="fig gallery">
-<a href="img/annalen-1901-p564-constants.jpg"><img src="img/annalen-1901-p564-constants.jpg" alt="The atomic numbers in the Annalen (p. 564)." width="961" height="1500"></a>
-<figcaption><strong>Fig. 34.42.</strong> The atomic numbers in the Annalen (p. 564). <a href="https://archive.org/details/sim_annalen-der-physik_1901_4_3/page/n141">Internet Archive</a></figcaption>
+<a href="img/annalen-1901-p564-constants.jpg"><img src="img/annalen-1901-p564-constants.jpg" alt="The first page of Planck&#x27;s paper on the elementary quanta in the Annalen, with Boltzmann&#x27;s relation and the gas constant (p. 564)." width="961" height="1500"></a>
+<figcaption><strong>Fig. 34.42.</strong> The first page of Planck's paper on the elementary quanta in the Annalen, with Boltzmann's relation and the gas constant (p. 564). <a href="https://archive.org/details/sim_annalen-der-physik_1901_4_3/page/n141">Internet Archive</a></figcaption>
 </figure>
 
-A measurement of the emission of a black surface and of the place of a maximum gives the number of molecules in a gram-molecule, and with the atomic weight the mass of an atom: $1{,}64\cdot10^{-24}$ g for hydrogen. The route has three links: the radiation law fixes $k$; one entropy, or one most probable division of energy, makes $k$ the gas constant for one molecule; the gas laws then give the count. The charge of the electron follows from electrolysis. The numbers were given in the talk of 14 December 1900, and the present values differ from them by less than 3 percent. In the print the agreement was claimed with a number that had been misread.
+A measurement of the emission of a black surface and of the place of a maximum gives the number of molecules in a gram-molecule, and with the atomic weight the mass of an atom: $1{,}64\cdot10^{-24}$ g for hydrogen. The route has three links: the radiation law fixes $k$; one entropy, or one most probable division of energy, makes $k$ the gas constant for one molecule; the gas laws then give the count. The charge of the electron follows from electrolysis. The numbers were given in the talk of 14 December 1900, and the present values differ from them by less than 3 percent. On the evidence of the English translation of Meyer's book and of Kangro's note, the agreement claimed in the print rested on a number that had been misread.
 
 What holds the chain together is the premise that one relation between entropy and probability serves atoms and resonators alike. The paper of January 1901 states it as a condition: the relation has a physical meaning only if it holds generally. A premise for all systems cannot be drawn from two examples. Can the laws of heat be derived for any mechanical system? Chapter 35 takes up this question.
 
@@ -2202,7 +2213,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $q$, $m_1$, $m_2$, $m_3$, $\lvert m\rvert$ | Reciprocal of the wavelength (1/cm; the print has $k$); the three whole numbers of a mode (print: $p$, $q$, $r$) and their length. |
 | $L$, $V$, $c_s$, $x$ | Side (cm) and volume (cm³) of the cube; speed of sound; a point in the space of the whole numbers. |
 | $N(R)$, $R$, $h$, $dN$ | Number of triples; radius and thickness of the shell, in units of the lattice ($h$ is not Planck's constant here); number of modes in a band. |
-| $\psi$, $c_1$, $c_2$, $x$ | Function of (33.181); constants of the forms of Wien and Rayleigh ($c_2$ in cm·degree); variable of the integral (34.6). |
+| $\psi$, $c_1$, $c_2$, $x$ | Function of (33.181); constants of the forms of Wien and Rayleigh ($c_2$ in μ·degree where a number is given); variable of the integral (34.6). |
 | $d$, $t$, $p$, $q$, $r$, $\mu$ | Sign of a differential; time (s); in the print, the three whole numbers of a mode; after a number, the micrometer. |
 
 ### §34.2
@@ -2251,7 +2262,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $\mathfrak R$, $\mathfrak R_0$, $\mathfrak R_i$, $\vartheta$ | Numbers of complexions; absolute temperature as printed. |
 | $\lambda$, $J$, $W(\mathbf w)$, $w_j$, $M$, $Y$, $p(P)$, $s$ | In part 4, $\lambda$ is Boltzmann's number of energy units; total number of complexions; number of one row; occupation numbers; the largest $W$; number of rows; number of partitions; an auxiliary number. |
 | $C$, $g(x)$, $F$, $\kappa$ | $\binom{N+P}{N}$; $(1+x)\ln(1+x)-x\ln x$; the function to be made largest; the common slope (1/erg). |
-| $\Pr(n)$, $n$, $c_1$, $c_2$ | Probability that one resonator has $n$ elements; constants of the formula of October. |
+| $\Pr(n)$, $n$, $q$, $c_1$, $c_2$ | Probability that one resonator has $n$ elements; $q=x/(1+x)$, the ratio of successive probabilities for many resonators; constants of the formula of October. |
 | $d$, $i$, $j$, $\mu$ | Sign of a differential; summation indices; after a number, the micrometer. |
 
 ### §34.6
@@ -2299,8 +2310,8 @@ A letter can change its meaning from one section to another. Subscripts name a p
 - **The formula of 19 October.** The postcard of 7 October is known from Hettner's article alone. The numbers with which Planck illustrated the formula are not printed. Planck's account of 1943 was read in the machine text of a reprint.
 - **Fifty-one microns.** Beckmann's dissertation was not opened. The authors state no error as a number. Three printed cells of the tables do not recompute, and the pages do not decide why.
 - **14 December 1900.** The calculation from the count to the law is not printed, and the minutes print no discussion. On the one scan read, two exponents on p. 242 look like the figure 8. The Paris reports of Wien and Lummer were not opened.
-- **January 1901.** No page of 1900 or 1901 read here says what energies a single resonator can have, or discusses the element beside the continuous theory behind (33.421). The works of Klein, Kuhn, Needell and Galison on this question, and Kangro's book of 1970, were not opened.
-- **The constants.** No printed correction of Kurlbaum's 0,0731 was found, and no printed reason for the change from Paschen's number to that of Lummer and Pringsheim. Planck prints no uncertainty for $h$ or $k$.
+- **January 1901.** No page of 1900 or 1901 read here states a rule on the energies that a single vibrating resonator can have at a moment, or discusses the element beside the continuous theory behind (33.421). Whether the number that the prints write under a resonator is meant as the energy that it has is open between historians (§34.6, part 7). The works of Klein, Kuhn, Needell and Galison on this question, and Kangro's book of 1970, were not opened.
+- **The constants.** No printed correction of the arithmetic behind Kurlbaum's 0,0731 was found (the correction of 1912 concerns the blackness of the bolometer, §34.7), and no printed reason for the change from Paschen's number to that of Lummer and Pringsheim. Planck prints no uncertainty for $h$ or $k$.
 - **The atoms.** The German p. 337 of Meyer's book was not opened. The print gives no source for $R$, for the atomic weight of hydrogen or for the pressure of one atmosphere. No text and no date of Boltzmann's letter was found; the edition of Boltzmann's letters infers it from Planck's words.
 
 ## Problems
@@ -2429,11 +2440,11 @@ With $X=k^4/h^3$ and $r=h/k$ one has $k=Xr^3$ and $h=kr$. So $k=1.385\cdot10^{-1
 [^343-11]: Type D. The same paper, p. 204. The footnotes there cite Thiesen, the same volume, p. 67; Lummer and Jahnke, *Annalen der Physik* (4) 3, 1900, p. 288; Lummer and Pringsheim, the same volume, p. 174.
 [^343-12]: Type R. Hettner, p. 1036.
 [^343-13]: Type R. M. Planck, “Zur Geschichte der Auffindung des physikalischen Wirkungsquantums”, *Die Naturwissenschaften* 31, 1943, read in the machine text of the reprint in *Vorträge, Reden, Erinnerungen*, Springer 2001, p. 20. The passage is given here in paraphrase.
-[^343-14]: Type D. H. Rubens and F. Kurlbaum, *Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin*, 1900, pp. 929–941, on p. 931: “nachdem unsere Versuche bereits abgeschlossen waren”. The version of 1901 in the *Annalen* has “im wesentlichen bereits abgeschlossen” (§34.4).
+[^343-14]: Type D. H. Rubens and F. Kurlbaum, [*Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin*](https://digilib.bbaw.de/digilib/Scaler?fn=/silo10/Bibliothek.tiff/10-sitz/1900-2/tif/&dw=1100&pn=230), 1900, pp. 929–941, on p. 931: “nachdem unsere Versuche bereits abgeschlossen waren”. The version of 1901 in the *Annalen* has “im wesentlichen bereits abgeschlossen” (§34.4).
 [^343-15]: Type D. O. Lummer and E. Pringsheim, [*Verhandlungen der Deutschen Physikalischen Gesellschaft* 3](https://archive.org/details/verhandlungende02goog), 1901, p. 39.
 
 [^344-1]: Type D. H. Rubens and F. Kurlbaum, “Über die Emission langwelliger Wärmestrahlen durch den schwarzen Körper bei verschiedenen Temperaturen”, [*Sitzungsberichte* of the Berlin Academy 1900](https://digilib.bbaw.de/digilib/Scaler?fn=/silo10/Bibliothek.tiff/10-sitz/1900-2/tif/&dw=1100&pn=228), pp. 929–941. The presentation is recorded on p. 927, the day of issue, “Ausgegeben am 1. November”, on p. 961. Kohlrausch's forename is as in §30.2.
-[^344-2]: Type H. H. Kant, “Rubens, Heinrich”, [*Neue Deutsche Biographie* 22](https://www.deutsche-biographie.de/gnd116669187.html), 2005, pp. 154–155, and the Catalogus Professorum of the Technische Universität Berlin for the date 15 May 1900; W. Fritz, “Kurlbaum, Ferdinand”, [*Neue Deutsche Biographie* 13](https://www.deutsche-biographie.de/gnd117555266.html), 1982, pp. 323–324. Read in extracts of a search, not as whole articles.
+[^344-2]: Type H. H. Kant, “Rubens, Heinrich”, [*Neue Deutsche Biographie* 22](https://www.deutsche-biographie.de/gnd116669187.html), 2005, pp. 154–155, and the Catalogus Professorum of the Technische Universität Berlin for the date 15 May 1900; W. Fritz, “Kurlbaum, Ferdinand”, [*Neue Deutsche Biographie* 13](https://www.deutsche-biographie.de/gnd117555266.html), 1982, pp. 323–324. Only extracts of these entries were seen, not the whole articles.
 [^344-3]: Type D. *Sitzungsberichte* 1900, p. 931: “nachdem unsere Versuche bereits abgeschlossen waren”. H. Rubens and F. Kurlbaum, “Anwendung der Methode der Reststrahlen zur Prüfung des Strahlungsgesetzes”, [*Annalen der Physik* (4) 4](https://archive.org/details/sim_annalen-der-physik_1901_4_4), 1901, pp. 649–666, at p. 652: “nachdem unsere Versuche im wesentlichen bereits abgeschlossen waren”.
 [^344-4]: Type D. *Annalen* (4) 4, p. 649, note 2, on the results for fluorite.
 [^344-5]: Type D. *Sitzungsberichte* 1900, pp. 932–933. Beckmann's dissertation, Tübingen 1898, was not opened; G. Hettner, *Die Naturwissenschaften* 10, 1922, p. 1035, says that it was made at the suggestion and under the direction of Rubens (type R). The comparison of 14,500 with 26,000 is on p. 933.
@@ -2452,7 +2463,7 @@ With $X=k^4/h^3$ and $r=h/k$ one has $k=Xr^3$ and $h=kr$. So $k=1.385\cdot10^{-1
 [^344-18]: Type D. The quartz table is Table III of the *Annalen* paper of 1901, the value 53,4 standing at 800 degrees absolute in Thiesen's column. The recomputations are this book's.
 [^344-19]: Type D. *Sitzungsberichte* 1900, pp. 939–940.
 [^344-20]: Type D. *Sitzungsberichte* 1900, p. 940. The root mean squares and the percentages from the recomputed columns are this book's.
-[^344-21]: Type D. *Annalen* (4) 4, p. 666: “zwischen 0° und 1000° geringe Abweichungen von der Planck'schen Formel, welche systematisch zu sein scheinen”.
+[^344-21]: Type D. *Annalen* (4) 4, Table III, p. 665, and p. 666: “zwischen 0° und 1000° geringe Abweichungen von der Planck'schen Formel, welche systematisch zu sein scheinen”.
 [^344-22]: Type D. *Sitzungsberichte* 1900, p. 933, note 1. Equation (34.191) and the values are this book's.
 [^344-23]: Type D. *Sitzungsberichte* 1900, pp. 934–935 for the corrections, p. 937 for body IV, p. 938 for the limit of error.
 [^344-24]: Type D. *Sitzungsberichte* 1900, p. 941.
@@ -2460,6 +2471,7 @@ With $X=k^4/h^3$ and $r=h/k$ one has $k=Xr^3$ and $h=kr$. So $k=1.385\cdot10^{-1
 [^344-26]: Type D. *Annalen* (4) 4, p. 666 and note 1; the receipt is printed there.
 [^344-27]: Type R. Lord Rayleigh, [*Scientific Papers* 4](https://archive.org/details/scientificpapers04rayliala), 1903, No. 260, p. 485, in a footnote dated 1902.
 [^344-28]: Type D. M. Planck, [*Verhandlungen der Deutschen Physikalischen Gesellschaft* 2](https://archive.org/details/verhandlungende01goog), 1900, p. 237, note 2: “Inzwischen haben die Herren H. Rubens und F. Kurlbaum (Sitzungsber. d. k. Akad. d. Wissensch. zu Berlin vom 25. October 1900, p. 929) für sehr lange Wellen eine directe Bestätigung gegeben.”
+[^344-29]: Type D. *Sitzungsberichte* 1900, p. 939, on Figs. 2 and 3; *Annalen* (4) 4, p. 663, on Figs. 2 to 4.
 
 [^345-1]: Type D. Minutes of the session of 14 December 1900, [*Verhandlungen der Deutschen Physikalischen Gesellschaft* 2](https://archive.org/details/verhandlungende01goog), 1900, No. 17, p. 235. The minutes do not print who was in the chair during Planck's talks, and they print no discussion after them.
 [^345-2]: Type D. M. Planck, “Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum”, presented in the session of 14 December 1900, same volume, pp. 237–245, p. 237 and footnote 2. The footnote cites H. Rubens and F. Kurlbaum, *Sitzungsberichte* of the Berlin Academy, 25 October 1900, p. 929.
@@ -2480,7 +2492,7 @@ With $X=k^4/h^3$ and $r=h/k$ one has $k=Xr^3$ and $h=kr$. So $k=1.385\cdot10^{-1
 [^345-17]: Type D. The same paper, p. 243, footnote 1, which cites W. Wien's Paris report, II, p. 38, 1900.
 [^345-18]: Type R. G. Hettner, “Die Bedeutung von Rubens Arbeiten für die Plancksche Strahlungsformel”, [*Die Naturwissenschaften* 10](https://zenodo.org/records/2441107), 1922, pp. 1033–1038, p. 1036: “Es ist nicht zu verwundern, daß diese unerhört neuartige physikalische Theorie zunächst sehr geteilte Aufnahme fand, aber Rubens äußerte sich sogleich zustimmend.” Written 22 years after the event.
 
-[^346-1]: Type D. M. Planck, “Ueber das Gesetz der Energieverteilung im Normalspectrum”, [*Annalen der Physik* (4) 4](https://archive.org/details/sim_annalen-der-physik_1901_4_3), 1901, pp. 553–563; the date of receipt stands on p. 563.
+[^346-1]: Type D. M. Planck, “Ueber das Gesetz der Energieverteilung im Normalspectrum”, [*Annalen der Physik* (4) 4](https://archive.org/details/sim_annalen-der-physik_1901_4_3), 1901, pp. 553–563, in No. 3 of the volume; the date of receipt stands on p. 563.
 [^346-2]: Type D. The same paper, p. 553.
 [^346-3]: Type D. The same paper, p. 554.
 [^346-4]: Type D. The same paper, pp. 554–555, with footnote 1 on p. 555, which names W. Wien, report to the Paris congress, 2, p. 40, 1900, and O. Lummer, the same collection, 2, p. 92, 1900.
@@ -2510,7 +2522,7 @@ With $X=k^4/h^3$ and $r=h/k$ one has $k=Xr^3$ and $h=kr$. So $k=1.385\cdot10^{-1
 
 [^347-4]: Type D. Kurlbaum's paper, pp. 747–748 and 751.
 
-[^347-5]: Type D. The same paper, pp. 748–749: the two halves of the procedure, the neglect of the change of $W_1$, equation (1), the premise on the proportional warming, the cosine law, the ratio $f:\pi r_1^2$, the area $F$ and the expression for $r_1$.
+[^347-5]: Type D. The same paper, pp. 748–750: the two halves of the procedure, the neglect of the change of $W_1$, equation (1), the premise on the proportional warming, the cosine law, the ratio $f:\pi r_1^2$, the area $F$ with its closed form, the expression for $r_1$, the error from taking the diaphragm as a point and equation (2).
 
 [^347-6]: Type D. The same paper, pp. 750 and 754.
 
@@ -2539,6 +2551,8 @@ With $X=k^4/h^3$ and $r=h/k$ one has $k=Xr^3$ and $h=kr$. So $k=1.385\cdot10^{-1
 [^347-18]: Type D. The same paper, § 12, p. 563, with equations (15) and (16).
 
 [^347-19]: Type D. F. Kurlbaum, “Über die Konstante des Stefan-Boltzmannschen Gesetzes”, [*Verhandlungen der Deutschen Physikalischen Gesellschaft* 14](https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-14), 1912, pp. 576–580, on p. 580; the date of receipt and pp. 576–579 read in the machine text of the scan.
+
+[^347-20]: Type D. The same paper, pp. 754–755, under “Fehlerquellen” (sources of error). It says that the first two of these sources are discussed more fully in another place, which was not opened for this book.
 
 [^348-1]: Type D. M. Planck, “Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum”, [*Verhandlungen der Deutschen Physikalischen Gesellschaft* 2](https://archive.org/details/verhandlungende01goog), 1900, pp. 237–245, on p. 244.
 
@@ -2572,7 +2586,7 @@ With $X=k^4/h^3$ and $r=h/k$ one has $k=Xr^3$ and $h=kr$. So $k=1.385\cdot10^{-1
 
 [^348-16]: Type D. J. J. Thomson, “On the Charge of Electricity carried by the Ions produced by Röntgen Rays”, [*Philosophical Magazine* (5) 46](https://archive.org/details/londonedinburgh5461898lon), 1898, pp. 528–545; the value for air and the table for hydrogen are on p. 543.
 
-[^348-17]: Type R. M. Planck, “Die Entstehung und bisherige Entwicklung der Quantentheorie”, lecture of 2 June 1920, in [*Physikalische Rundblicke*](https://archive.org/details/bub_gb_NsnPAAAAMAAJ), Leipzig, 1922, pp. 155–156. Written twenty years after the event.
+[^348-17]: Type R. M. Planck, “Die Entstehung und bisherige Entwicklung der Quantentheorie”, lecture of 2 June 1920, in [*Physikalische Rundblicke*](https://archive.org/details/bub_gb_NsnPAAAAMAAJ), Leipzig, 1922, pp. 155–156; the head of the lecture, on p. 148, names it as the Nobel lecture and gives the date. Written twenty years after the event.
 
 [^348-18]: Type H. W. Höflechner (ed.), *Ludwig Boltzmann. Leben und Briefe*, Graz, 1994, Part II, No. 570, p. II 342, read on the page image of the [web edition](https://austria-forum.org/web-books/boltzmannludwig30de1994kfu/000750). The edition prints no text of the letter. It states that the letter can be inferred from Planck's words; the date and the title of the paper that it gives are the editor's inferences.
 

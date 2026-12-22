@@ -133,7 +133,7 @@ engine.DRAWN = {
         "Modern reconstruction, this book's step. The probability Pr(n) with 10 elements a resonator on average: the exact values (34.254) for N = 10, P = 100 (dots) and the limit (34.255) (staircase)."),
     "entropy-scaling.svg": (6, '#### 4. The displacement law for a resonator',
         'Above, the entropy of one resonator against its energy for three frequencies: three separate rising curves. Below, the same entropy against energy divided by frequency: points of all three frequencies lie on one curve.',
-        'Modern reconstruction. The entropy (34.304) with ε = hν, at the frequencies ν₀, 2ν₀ and 3ν₀, against U (above) and against U/ν (below).'),
+        'Modern reconstruction. The entropy (34.301) of one resonator, at the frequencies ν₀, 2ν₀ and 3ν₀, against U (above) and against U/ν (below).'),
     "rings-1906.svg": (6, '<### Consequence',
         'Four concentric circles around the origin in the plane of the moment and the impulse, bounding rings of equal area. The boundaries are labeled U equal to 1, 2, 3 and 4 times h nu.',
         'Modern reconstruction of the construction of § 150 of the book of 1906, not of 1900 or 1901. The curves U = nhν in the plane of the moment f and the impulse p, with the axes scaled so that the ellipses are circles. Each ring has the area h.'),
@@ -142,7 +142,7 @@ engine.DRAWN = {
         'Modern reconstruction. The emission fixes k⁴/h³ (solid line) and the maximum fixes h/k (dashed line). The scales give equal lengths to equal ratios, so the lines cross at 8.1 degrees and a small shift of one line moves the crossing far. The diamond marks the present values.'),
     "chain-k-to-e.svg": (8, '#### 5. The arithmetic',
         'A chain of boxes. From k, divided by the gas constant R, comes the mass ratio omega. From omega come the molecules in a gram-molecule, the mass of a hydrogen atom, the molecules in a cubic centimeter and the elementary charge. A separate branch from k gives alpha. Each arrow names its outside input.',
-        'Modern reconstruction. From the k of radiation to the constants of atoms, with the input that each step takes from outside radiation.'),
+        'Modern reconstruction. From the k of radiation to the constants of atoms, with the input that each step takes from outside radiation. The print does not give the charge of a gram-ion; 9654 is supplied in this book.'),
 }
 
 engine.PLACEMENTS = engine.placements()

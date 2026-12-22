@@ -81,7 +81,7 @@ The [plotting program](../code/ch34/figures.py) takes the data from the section 
 
 **Text alternative.** Above, the entropy of one resonator against its energy for three frequencies: three separate rising curves. Below, the same entropy against energy divided by frequency: points of all three frequencies lie on one curve.
 
-**Caption.** Modern reconstruction. The entropy (34.304) with ε = hν, at the frequencies ν₀, 2ν₀ and 3ν₀, against U (above) and against U/ν (below).
+**Caption.** Modern reconstruction. The entropy (34.301) of one resonator, at the frequencies ν₀, 2ν₀ and 3ν₀, against U (above) and against U/ν (below).
 
 **Data.** `ep346_element.py`: `g`.
 
@@ -111,7 +111,7 @@ The [plotting program](../code/ch34/figures.py) takes the data from the section 
 
 **Text alternative.** A chain of boxes. From k, divided by the gas constant R, comes the mass ratio omega. From omega come the molecules in a gram-molecule, the mass of a hydrogen atom, the molecules in a cubic centimeter and the elementary charge. A separate branch from k gives alpha. Each arrow names its outside input.
 
-**Caption.** Modern reconstruction. From the k of radiation to the constants of atoms, with the input that each step takes from outside radiation.
+**Caption.** Modern reconstruction. From the k of radiation to the constants of atoms, with the input that each step takes from outside radiation. The print does not give the charge of a gram-ion; 9654 is supplied in this book.
 
 **Data.** `ep348_atoms.py`: `k`, `R`, `w`, `n0`, `al`, `e`.
 

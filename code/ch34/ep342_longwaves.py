@@ -141,10 +141,31 @@ def med(mu, nu):
     return 100 * median(map(abs, d)), 100 * min(d), 100 * max(d)
 
 
-for name, m, lo, hi in (("LJ", 2.99, -8.3, 8.8), ("Thiesen", 3.72, -4.9, 22.9), ("Wien", 22.2, -37.0, 32.2), ("Rayleigh", 15.1, -41.3, 23.8)):
+for name, m, lo, hi in (("LJ", 2.99, -8.3, 8.8), ("Thiesen", 3.72, -10.2, 13.8), ("Wien", 22.2, -29.6, 56.1), ("Rayleigh", 15.1, -41.3, 23.8)):
     got = med(*FAM[name])
     print(f"     {name}: median {got[0]:.3g}, deviation (formula over observed) {got[1]:+.1f} to {got[2]:+.1f} percent")
     show(f"{name} median", got[0], m, .1)
+    show("  low end of range", got[1], lo, .1)
+    show("  high end of range", got[2], hi, .1)
+
+
+# the same with the factor from least squares on the intensities
+def med_lsq(mu, nu):
+    p = [(E(mu, nu, l, T), o) for T in TS for l, o in zip(LAM, OBS[T])]
+    s = sum(a * o for a, o in p) / sum(a * a for a, _ in p)
+    return 100 * median(abs(s * a / o - 1) for a, o in p)
+
+
+show("Thiesen median, least squares", med_lsq(*FAM["Thiesen"]), 3.5, .05)
+show("(4;1.3) median, least squares", med_lsq(*FAM["LJ"]), 4.2, .05)
+# short waves: smallest local constant of (4;1.3) over all lambda T, against 13,510 at 1.21 mu (1899)
+xmin = 1.2**(1 / 1.3) * LMT
+show("LJ: smallest local constant", cloc(*FAM["LJ"], xmin), 14660, 5)
+true("it is a minimum", all(cloc(*FAM["LJ"], xmin * f) > cloc(*FAM["LJ"], xmin) for f in (.1, .5, .99, 1.01, 2, 10)))
+true("above 13510", cloc(*FAM["LJ"], xmin) > 13510)
+# limited range: x = lambda T of all readings, with the reference at 85 degrees
+true("lowest x above 1000", 1000 < 12.3 * 85)
+show("highest x", 17.9 * 1772, 31700, 50)
 
 # printed cell 700 K, 16.5 mu of the (4; 1,3) column
 r = [log(TAB[i][1][j] / E(4, 1.3, l, T)) for i, T in enumerate(TS) for j, l in enumerate(LAM)]

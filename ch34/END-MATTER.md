@@ -13,7 +13,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $q$, $m_1$, $m_2$, $m_3$, $\lvert m\rvert$ | Reciprocal of the wavelength (1/cm; the print has $k$); the three whole numbers of a mode (print: $p$, $q$, $r$) and their length. |
 | $L$, $V$, $c_s$, $x$ | Side (cm) and volume (cm³) of the cube; speed of sound; a point in the space of the whole numbers. |
 | $N(R)$, $R$, $h$, $dN$ | Number of triples; radius and thickness of the shell, in units of the lattice ($h$ is not Planck's constant here); number of modes in a band. |
-| $\psi$, $c_1$, $c_2$, $x$ | Function of (33.181); constants of the forms of Wien and Rayleigh ($c_2$ in cm·degree); variable of the integral (34.6). |
+| $\psi$, $c_1$, $c_2$, $x$ | Function of (33.181); constants of the forms of Wien and Rayleigh ($c_2$ in μ·degree where a number is given); variable of the integral (34.6). |
 | $d$, $t$, $p$, $q$, $r$, $\mu$ | Sign of a differential; time (s); in the print, the three whole numbers of a mode; after a number, the micrometer. |
 
 ### §34.2
@@ -62,7 +62,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $\mathfrak R$, $\mathfrak R_0$, $\mathfrak R_i$, $\vartheta$ | Numbers of complexions; absolute temperature as printed. |
 | $\lambda$, $J$, $W(\mathbf w)$, $w_j$, $M$, $Y$, $p(P)$, $s$ | In part 4, $\lambda$ is Boltzmann's number of energy units; total number of complexions; number of one row; occupation numbers; the largest $W$; number of rows; number of partitions; an auxiliary number. |
 | $C$, $g(x)$, $F$, $\kappa$ | $\binom{N+P}{N}$; $(1+x)\ln(1+x)-x\ln x$; the function to be made largest; the common slope (1/erg). |
-| $\Pr(n)$, $n$, $c_1$, $c_2$ | Probability that one resonator has $n$ elements; constants of the formula of October. |
+| $\Pr(n)$, $n$, $q$, $c_1$, $c_2$ | Probability that one resonator has $n$ elements; $q=x/(1+x)$, the ratio of successive probabilities for many resonators; constants of the formula of October. |
 | $d$, $i$, $j$, $\mu$ | Sign of a differential; summation indices; after a number, the micrometer. |
 
 ### §34.6
@@ -110,8 +110,8 @@ A letter can change its meaning from one section to another. Subscripts name a p
 - **The formula of 19 October.** The postcard of 7 October is known from Hettner's article alone. The numbers with which Planck illustrated the formula are not printed. Planck's account of 1943 was read in the machine text of a reprint.
 - **Fifty-one microns.** Beckmann's dissertation was not opened. The authors state no error as a number. Three printed cells of the tables do not recompute, and the pages do not decide why.
 - **14 December 1900.** The calculation from the count to the law is not printed, and the minutes print no discussion. On the one scan read, two exponents on p. 242 look like the figure 8. The Paris reports of Wien and Lummer were not opened.
-- **January 1901.** No page of 1900 or 1901 read here says what energies a single resonator can have, or discusses the element beside the continuous theory behind (33.421). The works of Klein, Kuhn, Needell and Galison on this question, and Kangro's book of 1970, were not opened.
-- **The constants.** No printed correction of Kurlbaum's 0,0731 was found, and no printed reason for the change from Paschen's number to that of Lummer and Pringsheim. Planck prints no uncertainty for $h$ or $k$.
+- **January 1901.** No page of 1900 or 1901 read here states a rule on the energies that a single vibrating resonator can have at a moment, or discusses the element beside the continuous theory behind (33.421). Whether the number that the prints write under a resonator is meant as the energy that it has is open between historians (§34.6, part 7). The works of Klein, Kuhn, Needell and Galison on this question, and Kangro's book of 1970, were not opened.
+- **The constants.** No printed correction of the arithmetic behind Kurlbaum's 0,0731 was found (the correction of 1912 concerns the blackness of the bolometer, §34.7), and no printed reason for the change from Paschen's number to that of Lummer and Pringsheim. Planck prints no uncertainty for $h$ or $k$.
 - **The atoms.** The German p. 337 of Meyer's book was not opened. The print gives no source for $R$, for the atomic weight of hydrogen or for the pressure of one atmosphere. No text and no date of Boltzmann's letter was found; the edition of Boltzmann's letters infers it from Planck's words.
 
 ## Problems

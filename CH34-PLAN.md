@@ -20,7 +20,7 @@ Stage W1, 2026-12-22. Sources: EVIDENCE.md PART 40 (REPORT 40.1 formula, 40.2 el
 
 ## 2. Story line
 
-1. **Chapter head.** It starts where §33.9 ends: in March 1900 the entropy $S(U)$ is open again, and a formula drifts at long waves. It does not repeat the quotation of 19 October 1900 on $n$ resonators that closes §33.9.
+1. **Chapter head.** It starts where §33.9 ends: on 19 October 1900 Planck puts the premise of March in doubt, so the entropy $S(U)$ is open again, and a formula drifts at long waves. It does not repeat the quotation of 19 October 1900 on $n$ resonators that closes §33.9.
 2. **34.1** (January to June 1900). Rayleigh, who works on the partition of energy, doubts Wien's formula and gives another form for long waves.
 3. **34.2** (18 September 1900). Lummer and Pringsheim report that Wien's formula fails between 12 and 18 μ at high temperatures. They fit the data with a formula of two free exponents and give no theory for it.
 4. **34.3** (7 to 19 October 1900). Rubens tells Planck what the longest waves show (a recollection of 1922). Planck chooses a second derivative of the entropy and gets a formula with two constants.
@@ -46,7 +46,7 @@ Stage W1, 2026-12-22. Sources: EVIDENCE.md PART 40 (REPORT 40.1 formula, 40.2 el
 - all other content of Verh. DPG 2, 202–204;
 - Verh. DPG 2, Nr. 12a, 163–180 (Lummer and Pringsheim), with the words "vollständig versagt" (p. 179), and the forms of Thiesen and of Lummer and Jahnke;
 - Rayleigh, January and June 1900;
-- the one thing that §33.9 left open on purpose: which spectrum the second function $\Phi=\gamma/U^2$ gives. 34.3 answers it.
+- the second function $\Phi=\gamma/U^2$ of §33.9. Part 7 of §33.9 prints its spectrum, $g(y)=8\pi k/[c^3(y-\kappa)]$ with $\kappa\le0$, of infinite total energy. 34.3 uses the case $\kappa=0$.
 
 34.6 owns the printed withdrawal of the premise (Ann. 4, 554–555). The minutes of 2 February 1900 are in §33.9; 34.2 names them only.
 
@@ -131,7 +131,7 @@ Chapter head: notes 340-n. Scripts: `code/ch34/`.
 **Content.** The visit of Sunday 7 October and the postcard, told as Hettner's account. The session of Friday 19 October: Kurlbaum reports, Planck speaks in the discussion. The words "ganz willkürlich". The three grounds for the choice (p. 204): the simplest that gives $S$ as a logarithmic function of $U$; the calculus of probability suggests a logarithm; Wien's expression for small $U$. "Wird an einigen Zahlen erläutert": the numbers are not printed. Planck's own account of the next morning. Lummer and Pringsheim in March 1901: "Auf Grund unserer Versuche".
 
 **Proofs and premises.** Every step.
-1. Answer to §33.9, part 7: $S''=-\frac{5\gamma}{3U^2}$ gives $1/T=\frac{5\gamma}{3U}$, so $U\propto T$. With (33.421) and (33.181), $\gamma$ does not depend on $\nu$ and $u_\nu\propto\nu^2T$: the form of 34.1. The integration constant is zero, because $1/T\to0$ as $U\to\infty$.
+1. The function of §33.9, part 7, in the case $1/T\to0$ as $U\to\infty$: $S''=-\frac{5\gamma}{3U^2}$ gives $1/T=\frac{5\gamma}{3U}$, so $U\propto T$. With (33.421) and (33.181), $\gamma$ does not depend on $\nu$ and $u_\nu\propto\nu^2T$: the form of 34.1. The integration constant is zero, because $1/T\to0$ as $U\to\infty$.
 2. Wien's formula has $S''=-\frac{1}{a\nu U}$. So the reciprocal of $S''$ goes as $U$ in one limit and as $U^2$ in the other. The choice $S''=\frac{\alpha}{U(\beta+U)}$ adds the two reciprocals. This way of saying it is this book's; the print says "ganz willkürlich".
 3. First integration by partial fractions; the constant from $1/T\to0$ as $U\to\infty$ (gap of the print).
 4. $U=\beta/(e^{-\beta/\alpha T}-1)$. Signs: $\beta>0$, $\alpha<0$ (not stated in the print).

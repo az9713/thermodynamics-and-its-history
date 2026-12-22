@@ -2,7 +2,7 @@
 
 ## Chapter 34. The energy element and the count of atoms
 
-In March 1900 Max Planck had a relation, a rule and a gap. The relation gives the density of cavity radiation of one frequency from the mean energy $U$ of a small resonator of that frequency (33.421). The rule is the definition of temperature: $1/T$ is the slope $dS/dU$ of the entropy of the resonator. The gap is the entropy $S(U)$ itself. The second law asks that it be concave and does not say more (§33.9).
+In October 1900 Max Planck had a relation, a rule and a gap. The relation gives the density of cavity radiation of one frequency from the mean energy $U$ of a small resonator of that frequency (33.421). The rule is the definition of temperature: $1/T$ is the slope $dS/dU$ of the entropy of the resonator. The gap is the entropy $S(U)$ itself. The second law asks that it be concave and does not say more. In March 1900 Planck had fixed it with a further premise on $n$ resonators, and on 19 October Planck put that premise in doubt (§33.9).
 
 One function was in use. It leads to the distribution formula of 1896 (33.241), and in Charlottenburg this formula drifted as the waves grew longer (§33.6). In June 1900 the *Philosophical Magazine* printed two pages by Lord Rayleigh on the same formula. Seen from the side of theory, he wrote, it was hardly more than a guess.[^340-1]
 
@@ -10,9 +10,9 @@ A resonator is not the only body with an entropy. Boltzmann had found in 1877 th
 
 > **Question.** Which entropy of a resonator gives the measured spectrum, and what does it count?
 
-The answer comes in the opposite order. In October 1900 Planck chooses a second derivative of the entropy that passes into Wien's form at small energies and into the form for long waves at large ones, and a formula of two constants follows. In December Planck finds a count that leads to the same formula. The count needs equal parts of energy of a finite size, and it needs a hypothesis on what is equally probable. In January 1901 the size of the parts follows from the displacement law.
+The answer comes with the formula first and the count after it. In October 1900 Planck chooses a second derivative of the entropy that passes into Wien's form at small energies and into the form for long waves at large ones, and a formula of two constants follows. In December Planck presents a count that leads to the same formula. The count needs equal parts of energy of a finite size, and it needs a hypothesis on what is equally probable. In January 1901 the size of the parts follows from the displacement law.
 
-The two constants then get numbers from two measurements on black bodies. One of them stands in the entropy of the resonators where a gas has the gas constant for one molecule. So a measurement of heat and wavelength gives the mass of an atom. The last section compares that number, and the charge that follows from it, with the numbers that others had found.
+The two constants get numbers from two measurements on black bodies, already in the talk of December. One of the two constants stands in the entropy of the resonators where the entropy of a gas has the gas constant for one molecule. If this constant is the gas constant for one molecule, a measurement of heat and wavelength gives the mass of an atom. The last section compares the number of molecules that follows, and the charge that follows from it, with the numbers that others had found.
 
 ### Starting quantities
 
@@ -56,10 +56,10 @@ The reader does not see this part.
 |---|---|---|---|
 | 34.1 | The *Philosophical Magazine*, January to June 1900. The graver modes | (34.1)–(34.60) | Picks up the head. No constant of the modes. Ends with Rayleigh's hope for an answer of the experimenters. |
 | 34.2 | Aachen, 18 September 1900. The formula that failed at long waves | (34.61)–(34.120) | Prisms, 12 to 18 μ. Ends with a fit that has no reason. |
-| 34.3 | Berlin, 7 to 19 October 1900. A second derivative | (34.121)–(34.180) | Answers what §33.9 left open on $\gamma/U^2$. Ends with two constants and a rival. |
+| 34.3 | Berlin, 7 to 19 October 1900. A second derivative | (34.121)–(34.180) | Takes up the $\gamma/U^2$ of §33.9: its spectrum with $1/T\to0$ is the long-wave form. Ends with two constants and a rival. |
 | 34.4 | Berlin, 25 October 1900. Fifty-one microns | (34.181)–(34.240) | Residual rays, five formulas. Ends with two formulas that fit. |
 | 34.5 | Berlin, 14 December 1900. A hundred elements among ten resonators | (34.241)–(34.300) | Count and law; $\varepsilon=h\nu$ prescribed. Ends with a hypothesis that only experience can test. |
-| 34.6 | Berlin, 7 January 1901. The entropy of one resonator | (34.301)–(34.360) | $\varepsilon=h\nu$ derived; what is assumed; the book of 1906 at the end. Ends with two constants that have no numbers yet in this argument. |
+| 34.6 | Berlin, January 1901. The entropy of one resonator | (34.301)–(34.360) | $\varepsilon=h\nu$ derived; what is assumed; the book of 1906 at the end. Ends with two constants that have no numbers yet in this argument. |
 | 34.7 | Charlottenburg and Berlin, June 1898 to January 1901. Two numbers, two constants | (34.361)–(34.420) | Goes back in its first sentence. Ends with the place of $k$ in an entropy. |
 | 34.8 | Berlin, 14 December 1900 to 3 May 1901. A count of molecules from radiation | (34.421)–(34.480) | Goes back in its first sentence. Ends with a premise that must hold for all systems: the hand-over to Chapter 35. |
 

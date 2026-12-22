@@ -127,4 +127,28 @@ nu2 = c / 0.5e-4
 y = h * nu2 / (k * 1000)
 print("0.5 mu, 1000: eps", h * nu2, "eps/k theta", y, "x", 1 / (exp(y) - 1), "1/x", exp(y) - 1)
 
+# repair pass: q = x/(1+x); the largest division against the sum over all divisions
+qq = x / (1 + x)
+check("ratio q", all(abs(geo[n + 1] / geo[n] - qq) < 1e-12 for n in range(50)))
+check("row w0 q^j has mean x", abs(qq / (1 - qq) - x) < 1e-12)
+for N in (10, 40, 120):
+    for m in (2, 3):
+        # classes i = 1..m of N resonators, element i units, total 5N units
+        ways = {0: 1}
+        best = {0: 1}
+        nd = {0: 1}
+        for i in range(1, m + 1):
+            w2, b2, n2 = {}, {}, {}
+            for used in ways:
+                for P in range((5 * N - used) // i + 1):
+                    e = used + P * i
+                    J = comb(N + P - 1, P)
+                    w2[e] = w2.get(e, 0) + ways[used] * J
+                    b2[e] = max(b2.get(e, 0), best[used] * J)
+                    n2[e] = n2.get(e, 0) + nd[used]
+            ways, best, nd = w2, b2, n2
+        E = 5 * N
+        check("sum between largest and number times largest", best[E] <= ways[E] <= nd[E] * best[E])
+        check("number of divisions", nd[E] <= (5 * N + 1) ** (m - 1))
+        print("divisions m", m, "N", N, "(ln total - ln largest)/N", (log(ways[E]) - log(best[E])) / N)
 print("PASS" if ok else "FAILED")

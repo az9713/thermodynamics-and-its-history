@@ -80,6 +80,10 @@ chk("Planck alpha/e /1e-7", al / 4.69e-10 * 1e7, 4.305, .001)
 chk("3R/2 gi", 1.5 * R / gi / 1e-7, 4.305, .001)
 chk("alpha/e modern", alm / em * 1e7, 4.312, .001)
 chk("Drude ratio over Planck %", (4.42e-7 / (al / 4.69e-10) - 1) * 100, 2.7, .1)
+chk("Planck alpha/e, two decimals", al / 4.69e-10 * 1e7, 4.30, .005)
+chk("3R/2 gi with 9654, two decimals", 1.5 * R / (9654 * c) / 1e-7, 4.30, .005)
+chk("below Drude %", (1 - 4.30e-7 / 4.42e-7) * 100, 2.7, .05)
+chk("unrounded below Drude %", (1 - al / 4.69e-10 / 4.42e-7) * 100, 2.6, .05)
 # alpha/e does not depend on k
 for kk in (1e-16, 3e-16):
     chk("alpha/e independent of k", 1.5 * kk / (gi * kk / R), 1.5 * R / gi, 1e-20)
