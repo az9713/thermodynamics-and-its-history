@@ -143,4 +143,9 @@ x = (lo + hi) / 2
 assert all(0.2 < (x + n * alpha) % 1.0 < 0.3 for n in Ns)
 assert Ns == sorted(set(Ns))
 print("return steps built by the repair:", Ns)
+# 8. Ages and intervals named in the text.
+import datetime as dt
+born = dt.date(1871, 7, 27)
+assert 1895 - born.year == 24 and dt.date(1895, 12, 1) > born.replace(year=1895)
+assert 1895 - 1889 == 6
 print("PASS")
