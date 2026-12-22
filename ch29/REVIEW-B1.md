@@ -1,4 +1,4 @@
-# Chapter 29, review B1. Sections covered so far: chapter head, 29.1 to 29.4 ("Not found" to follow). 0 blocking, 9 non-blocking
+# Chapter 29, review B1. Sections covered: chapter head, 29.1, 29.2, 29.3, 29.4, "Not found" (complete). 1 blocking (B1), 11 non-blocking (H1, 1a-1f, 2a, 4a, 4b, N1)
 
 Paths are relative to the book root. "Image" means I opened the page image in this review.
 
@@ -22,14 +22,16 @@ H1. ch29/CH29-FRAME.md:9. "It leaves out the proof of the temperature law" rests
 
 1e. ch29/ep291.md:35. The quotation “La quantité transformée est indépendante du volume occupé par ce qui se transforme” carries no note. It is on p. 17 (image), word for word. Put [^291-6] after the translation as well, or add the page to note [^291-6]: "The conclusion on volume is on the same page."
 
+1f. ch29/ep291.md:13 and the paragraph under "Arsine: the number of molecules read from the course", "the third part of the book". The page that opens the method (p. 83, image) is headed “Marche de la transformation chimique. Troisième partie. Applications.” It is the third part of the first division; the book numbers its parts again in the later divisions (p. 118 opens another "Troisième partie", on the temperature of ignition). Replacement in line 13: "and the third part of the study of the course of change turns the argument round". Replacement under the Arsine heading: "In the third part of that study van 't Hoff reverses the question."
+
 ### Checked and found correct
 
-- Opened on the image: dedication page; *Études* pp. 3, 14, 17, 86, 88, 89, 90, 95, 97; Cohen pp. 23–26; Kolbe p. 474.
+- Opened on the image: dedication page; *Études* pp. 3, 14, 17, 83, 86, 88, 89, 90, 95, 97; Cohen pp. 23–26; Kolbe p. 474.
 - All quotations of 29.1 on those pages are word for word, with the page numbers of the notes: the dedication, p. 3, p. 17, p. 86, p. 88, p. 95, p. 97, Cohen p. 23 and Kolbe p. 474. The Pegasus remark is on p. 474, the same page.
 - Brandowski and Petri are spelled as on p. 14. The titres, 50.28 per cent and the neglected excess agree with p. 14.
 - The two titre tables of Reicher, 1.87, the footnote with the minus sign (p. 90) and the text's account of it agree.
 - The join with 28.8 works: 28.8 ends with a laboratory where a composition shifts with temperature.
-- Not opened on the image: pp. 5 to 13, 15, 16, 83 to 85, 91 to 94, 96; Cohen pp. 2 and 7; Walker (stored source report).
+- Not opened on the image: pp. 5 to 13, 15, 16, 84, 85, 91 to 94, 96; Cohen pp. 2 and 7; Walker (stored source report).
 
 ## 29.2
 
@@ -90,3 +92,25 @@ None.
 - pp. 170 and 174: water near 1000 degrees, the limit at absolute zero and the remark for a variable $q$ agree.
 - Arrhenius's conclusion (no definite solution; a new hypothesis is needed) is on p. 231. No priority or "first" claim stands in 29.4.
 - Not opened on the image: *Études* pp. 112, 114, 162–164, 168; Arrhenius p. 229 (stored source report).
+
+## "Not found" in ch29/END-MATTER.md (the same list stands in ch29/chapter29.md)
+
+### Blocking
+
+B1. ch29/END-MATTER.md:130 (and ch29/chapter29.md:2470), "**Arrhenius's letter.** The original was not searched for. Its date and wording are unknown." The second sentence is not true as written. The source report of this chapter (EVIDENCE.md:84256, row A2; also LIVES.md:5860 and ledger row L29-V07) records a letter of Arrhenius to van 't Hoff dated 30 March 1887, from Würzburg, with one sentence quoted, on the authority of R. E. van den Berg's study of 2021 (type H, seen as a search extract only, no page). What is not established is that this is the letter meant on p. 501 of the 1887 paper. The reader must not be told that nothing is known; the letter of p. 501 must still not be dated. Replacement:
+
+"- **Arrhenius's letter.** The sentence of 1887 that reports it gives no date and none of its wording, and the original was not opened. Later literature quotes a letter from Arrhenius of that spring; it was not checked at first hand, and it was not established that it is the letter the sentence means. No date is therefore given for it."
+
+(The stored copies of the van den Berg chapters that I looked at are web pages without the text, so I could not check the report.)
+
+### Non-blocking
+
+N1. ch29/END-MATTER.md, "Means not recomputed": "Raoult's earlier notes and memoir were not read" does not say which; 29.7 reads notes of 1878, 1886 and 1887 and the memoir of 1884. The source report (EVIDENCE.md:84166) names what was not read. Replacement for the last clause: "and Raoult's notes in volumes 94 to 101 of the *Comptes rendus* and his memoir in volume (5) 28 of the *Annales de chimie et de physique* were not read."
+
+### Checked and found correct
+
+- Dates for Thomsen (1853, 1883) and Berthelot (1867): as quoted on pp. 171 and 172 (image).
+- Raoult's uncertainty: 29.7 reports his 1/200 degree as a precision of reading of the lowering and not as an uncertainty of the molecular lowering, so the entry "Uncertainties" stands. The de Vries remark on sugar is in 29.7.
+- Heats of fusion, Pettersson's publication, the averages of acetic acid and benzene, the 1 per cent recipe: each agrees with what 29.7 itself says.
+- Wiedemann: note [^295-9] says the cited papers were not opened.
+- The entries on the hydrate, the repeated readings, the printed values without a correction and the order of the two publications were compared with the text only where 29.5 to 29.7 state them; I did not search again for the items.

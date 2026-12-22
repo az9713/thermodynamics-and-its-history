@@ -124,10 +124,10 @@ A letter can change its meaning from one section to another.
 - **Repeated readings.** No raw replicate readings were found for the 1884 measurements used for the heats and the hydrate.
 - **Uncertainties.** No uncertainty from van 't Hoff was found for the comparisons of the pressure of sugar, the vapour pressure and the freezing point. None was found from Raoult for the molecular lowering or its means, and none from de Vries apart from a remark on sugar. None is printed for any value of the factor $i$.
 - **Sources behind the heats of fusion.** Berthelot's and Pettersson's measurements of the heats of fusion and the source of the value 79 calories per gram for water were not opened. Pettersson's own publication of the heat of fusion of ethylene dibromide was not searched for.
-- **Means not recomputed.** The mean lowerings used for acetic acid and benzene were not recomputed from Raoult's tables, and Raoult's earlier notes and memoir were not read.
+- **Means not recomputed.** The mean lowerings used for acetic acid and benzene were not recomputed from Raoult's tables, and Raoult's notes in volumes 94 to 101 of the *Comptes rendus* and his memoir in volume (5) 28 of the *Annales de chimie et de physique* were not read.
 - **The meaning of "1 per cent".** No recipe was found that fixes how Pfeffer prepared a 1 per cent sugar solution.
 - **Printed values that do not follow.** No printed correction was found for the density of hydrogen (0.08956 against 0.08958), for the figure 846.05, or for the table entry 1.01 for sugar.
-- **Arrhenius's letter.** The original was not searched for. Its date and wording are unknown.
+- **Arrhenius's letter.** The sentence of 1887 that reports it gives no date and none of its wording, and the original was not opened. Later literature quotes a letter from Arrhenius of that spring; it was not checked at first hand, and it was not established that it is the letter the sentence means. No date is therefore given for it.
 - **Order of two publications.** The circulation days of the Dutch article and of the Stockholm memoir were not found, so no order of priority between them is claimed.
 
 ## Problems

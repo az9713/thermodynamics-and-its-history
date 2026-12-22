@@ -62,7 +62,7 @@ The scripts of §§29.1 to 29.4 and `solutions.py` pass. `chapter_checks.py` pas
 
 # Review B1 (history: head and §§29.1 to 29.4)
 
-0 blocking and 9 non-blocking items. All 9 were confirmed and applied; 1d and 4b were adapted.
+The complete review has 1 blocking item (B1) and 11 non-blocking items. All 12 were confirmed and applied; 1d, 1f and 4b were adapted.
 
 | Item | Checked against | Repair |
 |---|---|---|
@@ -70,10 +70,15 @@ The scripts of §§29.1 to 29.4 and `solutions.py` pass. `chapter_checks.py` pas
 | 1a | The old sentence has no source. | Replacement first sentence in §29.1. |
 | 1b | Scan text of Cohen's dedication. | Added to note [^291-2]. |
 | 1c | Research record of the edition opened (*Memorial Lectures 1901–1913*, 1914). | Publication named in note [^291-2]. |
-| 1d | Cohen pp. 14, 16 and 17, page images. | Note [^291-3]. Pages changed from the review's "12–14 and 23" to 14 (date of 5 September 1874) and 16 (May 1875); p. 17 added for Kolbe at Leipzig. |
+| 1d | Cohen pp. 14, 16 and 17, page images. | Note [^291-3]. Pages changed from the review's "12–14 and 23" to 14 (date of 5 September 1874) and 16 (May 1875); p. 17 added for Kolbe at Leipzig. The title page of *J. prakt. Chem.* (2) 15 was opened and added for Kolbe as editor. |
 | 1e | *Études* p. 17 image. | Note marker after the quotation and a sentence in note [^291-6]. |
+| 1f | *Études* pp. 83 and 118 images. | "the third part of the study of the course of change"; under the Arsine heading "his study", so that the phrase has an antecedent. |
+| B1 (blocking) | Research record: a letter of 30 March 1887 is reported by a later study, seen as an extract only. | "Arrhenius's letter" entry of the "Not found" list replaced. No date is given. |
+| N1 | Research record of what was not read; the Raoult citations of §29.7. | The volumes are named. |
 | 2a | *Études* p. 126 image. | "holds only at weak concentrations". |
 | 4a | *Études* p. 127 image: "problable". | Quotation as printed. |
 | 4b | *Études* pp. 115 to 118 and 127 images; Arrhenius p. 231 image. | Both replacements. |
 
-Not covered by any note: that Kolbe was the editor of the *Journal für praktische Chemie*. No title page of the journal was opened.
+## Checks after B1
+
+The scripts of §§29.1 to 29.4 and `solutions.py` pass. `chapter_checks.py` passes on a preview of 2,770 lines. No script changed for B1. The part of review B1 on "Not found" arrived during the work and is included.
