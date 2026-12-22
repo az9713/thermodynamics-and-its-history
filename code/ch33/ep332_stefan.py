@@ -128,4 +128,24 @@ R = [(T4(ti) - T4(0)) / (a ** ti - 1) for ti in t]
 sp = 100 * (max(R) - min(R)) / (sum(R) / len(R))
 print("p392 ratio of the two laws varies by %.1f %%" % sp)
 assert 3.5 < sp < 5.0
+
+# all quotients by a^delta - 1 with a^100 = 2.146, pp. 407-410: (excess, difference, printed)
+def four(x):
+    while x < 1000:
+        x *= 10
+    return x
+rows = [(e, d, round(q * 1000)) for e, d, q in zip(exc, diff, q_dp)]
+rows += [(t_ - 14.7, d, p) for t_, d, p in [
+    (75.1, .03640, 6212), (96.86, .05442, 6236), (108.6, .06633, 6327), (121.884, .08075, 6373),
+    (136.584, .09881, 6432), (63.57, .03084, 6818), (108.58, .07351, 7014), (121.77, .08992, 7109),
+    (108.58, .10864 - .04346, 6220), (121.77, .12960 - .05078, 6231), (48.18, .02049, 7044),
+    (55.55, (.02593 + .02605 + .02605) / 3, 7105), (80.98, (.04820 + .04769) / 2, 7277)]]
+calc = [four(d / (a100 ** (e / 100) - 1)) for e, d, _ in rows]
+off = [(p, round(c_)) for (_, _, p), c_ in zip(rows, calc) if abs(c_ - p) > 8]
+print("quotients:", len(rows), "off:", off)
+assert len(rows) == 19 and off == [(7044, 7034)]
+c6 = [d / (a100 ** (e / 100) - 1) for e, d in zip(exc, diff)]
+print("p407 recomputed", ["%.3f" % v for v in c6])
+assert [abs(v - q) < 0.002 for v, q in zip(c6, q_dp)] == [True, False, True, True, True, True]
+assert abs(c6[1] - 1.973) < 0.0006
 print("PASS")
