@@ -48,6 +48,10 @@ seconds = stars * planets * people * years * 3.156e7
 print("stars comparison %.1e s, %d digits" % (seconds, int(log10(seconds)) + 1))
 assert int(log10(seconds)) + 1 == 45
 assert isclose(z * 1e-8, 40)
+assert len(str(int(digits))) == 19                      # the count of digits has 19 digits
+assert 30.5 < digits / half < 31                        # "about 31 times"
+assert 2.0e17 < digits / 45 < 2.1e17                    # ratio to the 45-digit number
+assert len(str(120**100)) == 208                        # ring of 12 cells, 100 balls
 
 # --- 2. the urn ---
 def chain(N):
@@ -124,6 +128,22 @@ for lam in (10, 25, 40):
     if lam == 25:
         print("N=100: chance |k-50|>=25 is %.1e, bound %.2f" % (tail, 100 / (4 * lam**2)))
 print("bound for n=1e18, eps=0.001: %.1e" % (1 / (4 * 1e-3**2 * n)))
+
+# the bound (31.362) for a rotation: arc 0.01, step (sqrt5-1)/2; first returns
+alpha, eps = (5**0.5 - 1) / 2, 0.01
+late = total = 0
+M = 100000
+for i in range(M):                                      # sample the arc
+    x = (i + 0.5) / M * eps
+    y, k = (x + alpha) % 1.0, 1
+    while y >= eps:
+        y, k = (y + alpha) % 1.0, k + 1
+    late += k > 100
+    total += 1
+    if i == 0:
+        assert k in (55, 89, 144)
+print("share with first return above 100 steps: %.1f percent" % (100 * late / total))
+assert abs(100 * late / total - 31.6) < 0.2
 
 # --- 3. the lottery of 1898 ---
 def counts(w, M):
