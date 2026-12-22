@@ -30,7 +30,11 @@ State at 18:10:
 
 **Chapters 30 to 39 (the user, 2026-12-21: "can you start on ch30 and beyond").** The pause is ended for them too.
 
-- Now: stage S6a. `briefs-30-32`, `briefs-33-36` and `briefs-37-39` (sonnet) write the briefs in `.ignore/step6/chNN/`.
+- S6a is complete for all ten chapters (2026-12-21, 19:50): briefs in `.ignore/step6/chNN/`.
+- S6b runs for 30, 31 and 32: twelve sonnet agents `ch30-*`, `ch31-*`, `ch32-*`. Not started: 33 to 39. A stopped agent leaves its parts in `parts-<name>/`.
+- Rule: when a site refuses a request, do not go around it with another fetch tool. The agents of 30 to 32 started with an older brief; check in their reports how each source was opened.
+- `ch28/REVIEW-B.md` comes from `ch28-rev-b` (restarted after an API error); then `ch28-ep6` repairs, then `ch28-build` rebuilds. Run `render_check.py` three times: one run printed "FAIL: desktop", five repeats passed, cause unknown.
+- Chapter 29: only 29.8 is open (`ch29-lives`), then edit, last symbol table, assembly, review.
 - Next: S6b in waves, about four sonnet agents for each chapter, chapters 30, 31 and 32 first. Source research does not depend on the text of earlier chapters. S6c runs for one chapter at a time, in the order of the numbers.
 - Writing follows the "depends on" lines of `CHAPTER-LIST.md`: 30, 31 and 32 can be written in parallel after 28 and 29; then 33; then 34 and 35; then 36, 37 and 38; then 39.
 
