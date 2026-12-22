@@ -28,8 +28,16 @@ State at 18:10:
 - **Chapter 29:** S6c is done (commit `fea6673`). 29.1, 29.2, 29.3, 29.6 and 29.7 are final; 29.4 and 29.8 are drafts; 29.5 is in work (`ch29-measure`). `ch29-w23` edits the chapter and writes `~/AppData/Local/Temp/claude/s/ch29/symbols-final.md`. Then: symbol tables (`ch28-end`), assembly (`ch28-build`), three new reviewers, one repair pass. The 1885 proof of d ln K/dT is in the Stockholm memoir, pp. 19 and 20; `CH29-PLAN.md` still says that the proofs are ours.
 - An agent does not survive the end of the session. In a new session, read the files, find what is missing, and start new agents (sonnet or haiku).
 
+**Chapters 30 to 39 (the user, 2026-12-21: "can you start on ch30 and beyond").** The pause is ended for them too.
+
+- Now: stage S6a. `briefs-30-32`, `briefs-33-36` and `briefs-37-39` (sonnet) write the briefs in `.ignore/step6/chNN/`.
+- Next: S6b in waves, about four sonnet agents for each chapter, chapters 30, 31 and 32 first. Source research does not depend on the text of earlier chapters. S6c runs for one chapter at a time, in the order of the numbers.
+- Writing follows the "depends on" lines of `CHAPTER-LIST.md`: 30, 31 and 32 can be written in parallel after 28 and 29; then 33; then 34 and 35; then 36, 37 and 38; then 39.
+
 Decisions:
 
+- Do not run or force `code/ch29/ch29_copy_step6.py` again. It stops with "Existing ... block is different in EVIDENCE.md", because Part 33 has dated additions of 2026-12-21 (the 1885 proof, the divisor 1.88).
+- For chapter 30, from the 29.8 writer: full splitting predicts the coefficient 1 for BaSO4/K2CO3 (the printed weighting gives 1.07), and 1/3 for calcium bicarbonate (weighting 0.391, found 0.379). Check both before use.
 - Depth: the long form of chapters 1 to 24 (decision of the main session; the user did not choose). No text only for length.
 - Reviewers are new agents that wrote no part of the chapter. Two questions for V-A of chapter 28: does Maxwell 1879, p. 569, lose a factor of 3 in an exponent; does 28.8 state that its proof is exact for flat walls only.
 - `ch28/ep286.md` and `ep287.md` can carry an `<!-- OWNER ... -->` line. Remove it before assembly.

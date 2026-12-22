@@ -470,7 +470,7 @@ This file is at chapter level. The episodes of a chapter are made in step 6, whe
 - Corrected by step 6 (2026-12-21; `CH29-PLAN.md`): the 1884 footnote to Helmholtz should read p. 825.
 - Corrected by step 6 (2026-12-21; `CH29-PLAN.md`): Pfeffer p. 85 prints 50,5 cm; "50.5 mm" in van 't Hoff's 1885 and 1887 texts is a units error.
 - Corrected by step 6 (2026-12-21; `CH29-PLAN.md`): the German paper p. 493 merges three of Pfeffer's cells and omits one that gave 47.2 cm against 53.5 cm.
-- Corrected by step 6 (2026-12-21; `CH29-PLAN.md`): de Vries measured sucrose 1.81 and 1.95 and took the mean 1.88; 2 is the rounded group value used as divisor.
+- Corrected by step 6 (2026-12-21; `CH29-PLAN.md`): de Vries measured sucrose 1.81 and 1.95 and took the mean 1.88; the Dutch article states a divisor of 2 (p. 273) but its table (p. 277) divides by 1.88.
 - Corrected by step 6 (2026-12-21; `CH29-PLAN.md`): the mean freezing constants are van 't Hoff's averages of Raoult's data; Raoult calls 18.5 abnormal and 37 normal.
 - visitor tie: Arrhenius works with van 't Hoff, 1888 (map, type H); a letter of Arrhenius gives the explanation of i (named in the paper of 1887).
 - gives: the factor i, to chapter 30; the rate equation, to chapter 30.

@@ -62,42 +62,35 @@ EXPECTED = {
     },
     4: {
         'K_c350': '0.07010',
-        'I 300 k+': '0.01',
-        'I 300 k-': '2.5',
-        'I 300 y_e': '0.031127',
-        'I 300 1/lambda': '1.581',
-        'I 350 k+': '0.31073',
-        'I 350 k-': '4.4327',
-        'I 350 y_e': '0.123909',
-        'I 350 1/lambda': '0.2125',
-        'II 300 k+': '1',
-        'II 300 k-': '250',
-        'II 300 y_e': '0.031127',
-        'II 300 1/lambda': '0.01581',
-        'II 350 k+': '173.21',
-        'II 350 k-': '2471',
-        'II 350 y_e': '0.123909',
-        'II 350 1/lambda': '0.0003813',
-        'time ratio 350': '557',
-        'h(350)/h(300), B=2': '1.3611',
+        'root 300': '63.253',
+        'k+ 300': '0.0099996',
+        'k- 300': '2.4999',
+        'root 350': '15.141',
+        'k+ 350': '0.31081',
+        'k- 350': '4.4338',
+        'A forward': '3134.3',
+        'A back': '522.6',
+        'A difference': '2611.7',
+        'q/(R ln10)': '2611.7',
+        'K_c325': '0.018695',
+        'k+325 1/T': '0.063627',
+        'tau325 1/T': '0.5369',
+        'k+325 t': '0.055749',
+        'tau325 t': '0.6128',
+        'tau ratio': '1.141',
     },
     5: {
-        'W(300)': '243.62',
-        'linear(300)': '250.00',
-        'q(300)': '3800',
-        'emf(300) mV': '1.2625',
-        'W(310)': '123.42',
-        'linear(310)': '125.00',
-        'q(310)': '3900',
-        'emf(310) mV': '0.6396',
-        'W(330)': '-126.55',
-        'linear(330)': '-125.00',
-        'q(330)': '4100',
-        'emf(330) mV': '-0.6558',
-        'q0-dc Ttr': '800',
-        'term1': '50.00',
-        'term2': '193.62',
-        'slope at Ttr': '-12.500',
+        'W1': '243.62',
+        'W2': '123.42',
+        'slope': '-12.020',
+        'Ttr const': '320.27',
+        'q const': '3850',
+        'Ttr linear': '320.00',
+        'q0 linear': '4000',
+        'bracket300': '-6.384',
+        'W330 linear': '-126.6',
+        'W330 const': '-117.0',
+        'emf330 mV': '-0.656',
     },
     6: {
         'n1': '55.5093',
@@ -237,43 +230,75 @@ def problem3():
 
 
 def problem4():
-    du, k300 = 50000.0, 4.00e-3
-    k350 = k300 * math.exp(du / R * (1 / 300 - 1 / 350))
-    show("K_c350", k350, ".5f")
-    for label, kp300, ep in (("I", 0.01, 60000.0), ("II", 1.0, 90000.0)):
-        em, km300 = ep - du, kp300 / k300
-        for T in (300, 350):
-            f = 1 / 300 - 1 / T
-            kp = kp300 * math.exp(ep / R * f)
-            km = km300 * math.exp(em / R * f)
-            near(kp / km, k300 if T == 300 else k350)
-            lam = math.sqrt(kp * kp + 16 * kp * km * 1.0)
-            ye = (-kp + lam) / (8 * km)
-            show(f"{label} {T} k+", kp, ".5g")
-            show(f"{label} {T} k-", km, ".5g")
-            show(f"{label} {T} y_e", ye, ".6f")
-            show(f"{label} {T} 1/lambda", 1 / lam, ".4g")
-    show("time ratio 350", 0.2125 / 0.0003813, ".0f")
-    show("h(350)/h(300), B=2", (350 / 300) ** 2, ".4f")
+    q, K300, c0 = 50000.0, 4.00e-3, 1.0
+    K350 = K300 * math.exp(q / R * (1 / 300 - 1 / 350))
+    show("K_c350", K350, ".5f")
+    kp, km = [], []
+    for T, K, tau in ((300, K300, 1.581), (350, K350, 0.2125)):
+        root = math.sqrt(1 + 16 * c0 / K)
+        kp.append(1 / (tau * root))
+        km.append(kp[-1] / K)
+        near(math.sqrt(kp[-1] ** 2 + 16 * kp[-1] * km[-1] * c0), 1 / tau)
+        show(f"root {T}", root, ".3f")
+        show(f"k+ {T}", kp[-1], ".5g")
+        show(f"k- {T}", km[-1], ".5g")
+    d = 1 / 300 - 1 / 350
+    Af, Ab = math.log10(kp[1] / kp[0]) / d, math.log10(km[1] / km[0]) / d
+    show("A forward", Af, ".1f")
+    show("A back", Ab, ".1f")
+    show("A difference", Af - Ab, ".1f")
+    show("q/(R ln10)", q / (R * math.log(10)), ".1f")
+    inv = kp[0] * 10 ** (Af * (1 / 300 - 1 / 325))
+    lin = kp[0] * (kp[1] / kp[0]) ** 0.5
+    K325 = K300 * math.exp(q / R * (1 / 300 - 1 / 325))
+    show("K_c325", K325, ".6f")
+    for name, k in (("1/T", inv), ("t", lin)):
+        tau = 1 / (k * math.sqrt(1 + 16 * c0 / K325))
+        show(f"k+325 {name}", k, ".5g")
+        show(f"tau325 {name}", tau, ".4f")
+    show("tau ratio", (inv / lin), ".3f")
 
 
 def problem5():
-    q0, ttr, dc = 4000.0, 320.0, 10.0
+    z, b = 2, 10.0
+    T1, T2, E1, E2 = 300.0, 310.0, 1.2625e-3, 0.6396e-3
+    W1, W2 = z * FARADAY * E1, z * FARADAY * E2
+    show("W1", W1, ".2f")
+    show("W2", W2, ".2f")
+    slope = (W2 - W1) / (T2 - T1)
+    Ttr = T2 - W2 / slope
+    q = -slope * Ttr
+    near(q, z * FARADAY * (E1 - T1 * (E2 - E1) / (T2 - T1)))
+    near(q * (1 - T1 / Ttr), W1)
+    show("slope", slope, ".3f")
+    show("Ttr const", Ttr, ".2f")
+    show("q const", q, ".0f")
+
+    def bracket(T, Ttr):
+        return b * T * (math.log(Ttr / T) + 1 - Ttr / T)
+
+    def q0_from(Ttr, T, W):
+        return (W - bracket(T, Ttr)) / (1 - T / Ttr)
+
+    lo, hi = 315.0, 325.0
+    for _ in range(100):
+        mid = (lo + hi) / 2
+        if (q0_from(lo, T1, W1) - q0_from(lo, T2, W2)) * (q0_from(mid, T1, W1) - q0_from(mid, T2, W2)) <= 0:
+            hi = mid
+        else:
+            lo = mid
+    q0 = q0_from(lo, T1, W1)
+    show("Ttr linear", lo, ".2f")
+    show("q0 linear", q0, ".0f")
 
     def w(T):
-        return (q0 - dc * ttr) * (1 - T / ttr) + dc * T * math.log(ttr / T)
+        return q0 * (1 - T / lo) + bracket(T, lo)
 
-    for T in (300.0, 310.0, 330.0):
-        near(w(T), T * midpoint(lambda th: (q0 + dc * (th - ttr)) / th**2, T, ttr), 1e-6)
-        linear = q0 * (ttr - T) / ttr
-        show(f"W({T:.0f})", w(T), ".2f")
-        show(f"linear({T:.0f})", linear, ".2f")
-        show(f"q({T:.0f})", q0 + dc * (T - ttr), ".0f")
-        show(f"emf({T:.0f}) mV", 1000 * w(T) / (2 * FARADAY), ".4f")
-    show("q0-dc Ttr", q0 - dc * ttr, ".0f")
-    show("term1", (q0 - dc * ttr) * (1 - 300 / ttr), ".2f")
-    show("term2", dc * 300 * math.log(ttr / 300), ".2f")
-    show("slope at Ttr", (w(ttr + 1e-4) - w(ttr - 1e-4)) / 2e-4, ".3f")
+    near(w(330), 330 * midpoint(lambda th: (q0 + b * (th - lo)) / th**2, 330, lo))
+    show("bracket300", bracket(T1, lo), ".3f")
+    show("W330 linear", w(330), ".1f")
+    show("W330 const", q * (1 - 330 / Ttr), ".1f")
+    show("emf330 mV", 1000 * w(330) / (z * FARADAY), ".3f")
 
 
 def problem6():

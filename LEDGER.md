@@ -38999,6 +38999,12 @@ The reports with each claim's access level are in EVIDENCE.md Part 33.
 - Quote: "am 14. October 1885 in französischer Sprache vorgelegt worden" (presented in French on 14 October 1885).
 - Limit: B is a later edited translation.
 
+### L29-O24
+- Claim: the Stockholm memoir proves d ln K/dT = q/(ART^2) from relation (5) by a small cycle on the equilibrium mixture, without selective walls; announced on p. 4. Class D; result R6. IMG, 2026-12-21.
+- Locator: S pp. 4 (footnote), 6-7, 19-20 (section VI).
+- Quote: "La démonstration, théorique comme expérimentale, de la relation citée se trouve aussi dans les pages qui vont suivre." (The proof of the relation cited, theoretical as well as experimental, is also found in the pages that follow.)
+- Limit: pages 4, 19 and 20 read for this entry; details in section 29.3.
+
 ## The osmotic-pressure comparisons
 
 - **L29-M01 [D, R7]**. Pfeffer measured 1 % cane sugar in three cells at 6.8 to 36.0°: 50.5 to 56.7 cm Hg. Class: measurement, document of the time. Locator: P p. 85, Table 12. "Versuche mit 1procentiger Rohrzuckerlösung" (experiments with 1 percent cane sugar solution). Access: IMG. Limitation: three of seven entries are means of runs.
