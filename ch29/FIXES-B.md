@@ -33,7 +33,7 @@ Last run, after the two A1 items: ep295_affinity.py and every chapter_checks.py 
 
 ## Review B2 (history): §§29.5, 29.8 and image captions
 
-No blocking items. All 18 non-blocking items were applied; two replacements differ from the review.
+No blocking items. All 18 non-blocking items were applied; five replacements (5b, 5c, 5f, 8a, C4) were adapted.
 
 | Item | Decision | Repair |
 |---|---|---|
@@ -54,3 +54,5 @@ US spelling (vapor, sulfur, liter, meter, behavior, judgment and related forms) 
 Checks: the four section scripts and solutions.py pass; on a new preview add_figures.py places 21 source images and 7 drawn figures, and chapter_checks.py passes.
 
 Outside my files: ch29/img/MANIFEST.md (row pfeffer-1877-fig5-p22.jpg) says "constant-temperature water bath with three manometers"; code/ch29/figures.py has British spellings in figure text or code; ep291.md to ep294.md have British spellings.
+
+The heat sentence of §29.5 (the first law in the change at T) now states the neglect of p(V1 - V2), in agreement with §29.5.8. The script of §29.8 asserts the 1.88 divisor. Not done: §29.6 (not yet in REVIEW-B2.md) and §29.7 (REVIEW-B3.md).

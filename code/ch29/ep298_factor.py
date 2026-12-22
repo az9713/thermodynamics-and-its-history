@@ -41,6 +41,9 @@ pct = {k: 100 * (c / f - 1) for k, (c, f) in comp.items()}
 for k in comp:
     print(k, round(comp[k][0], 3), comp[k][1], f"{pct[k]:+.1f} %")
 assert [round(pct[k]) for k in comp] == [3, -1, 2, 12, -11]
+# memoir p. 26: isotonic values of malic and tartaric acid are quotients by 1.88, not by 2
+assert [round(x / 1.88, 2) for x in (1.98, 2.02)] == [1.05, 1.07]
+assert [round(x / 2, 2) for x in (1.98, 2.02)] == [0.99, 1.01]
 assert [round(x / 1.82, 2) for x in (1.91, 1.94, 1.88, 1.82)] == [1.05, 1.07, 1.03, 1.0]
 assert [round(x / 1.91, 2) for x in (1.91, 3.88, 2.06, 3.64)] == [1.0, 2.03, 1.08, 1.91]
 assert max(1.94 / 1.82, 2.06 / 1.91, abs(3.88 / 1.91 - 2) / 2 + 1, abs(3.64 / 1.91 - 2) / 2 + 1) < 1.09

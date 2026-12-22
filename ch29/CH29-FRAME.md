@@ -10,7 +10,7 @@ His book of 1884 sets two opposite rates against each other, states from the law
 
 ### Starting quantities
 
-Chapter 10 gives Avogadro's hypothesis, and Chapter 13 (§13.6) the law of ideal gases in Clapeyron's form $pv=R(267+t)$, with $R$ taken for the weight considered. Chapter 18 gives reversible heat, work and entropy. Chapter 27 gives the chemical potential, the condition of equilibrium among substances that can change into one another, and the electrical work of a cell. Van 't Hoff's own units are kilogram-calories, kilogram-force metres and a quantity of substance equal to its molecular weight in kilograms; each section states the conversion where it uses them.
+Chapter 10 gives Avogadro's hypothesis, and Chapter 13 (§13.6) the law of ideal gases in Clapeyron's form $pv=R(267+t)$, with $R$ taken for the weight considered. Chapter 18 gives reversible heat, work and entropy. Chapter 27 gives the chemical potential, the condition of equilibrium among substances that can change into one another, and the electrical work of a cell. Van 't Hoff's own units are kilogram-calories, kilogram-force meters and a quantity of substance equal to its molecular weight in kilograms; each section states the conversion where it uses them.
 
 | Symbol | Quantity | Meaning or units |
 |---|---|---|
@@ -30,7 +30,7 @@ Chapter 10 gives Avogadro's hypothesis, and Chapter 13 (§13.6) the law of ideal
 | $T_{\rm tr}$ | Transition temperature | K; he prints $P$. |
 | $\mathcal E$, $\mathsf F$ | Electromotive force, Faraday constant | V; C/mol. |
 | $\Pi$, $V$ | Osmotic pressure; volume of solution | Pa; m³. He prints $P$, $V$. |
-| $p$, $p^*$ | Vapour pressure of a solution and of the pure solvent | Pa. |
+| $p$, $p^*$ | Vapor pressure of a solution and of the pure solvent | Pa. |
 | $R$ | Gas constant | J/(mol K). His 845.05 kgf m per kilogram-molecule per degree is written $R_{\rm h}$. |
 | $J$ | Heat units in one unit of work | He prints $A=1/423$ or $1/423.55$. |
 | $i$ | Van 't Hoff's factor | $\Pi V/(n_2RT)$ with $n_2$ counted from the formula weight. An index on $i$ labels the substance. |
@@ -52,9 +52,9 @@ In sections that count substances in a reaction, the running index is $j$, so th
 | 29.2 | (29.61)–(29.120) | Paired rates, detailed balance, the constant from chemical potentials. Ends with its temperature dependence. |
 | 29.3 | (29.121)–(29.180) | The derivative of $\ln K$: the 1885 proof, the modern proof in both standard states, N₂O₄ two ways. Ends with the individual rates. |
 | 29.4 | (29.181)–(29.240) | Rate fits and their freedom, mobile equilibrium, heat rules. Ends with the question of work. |
-| 29.5 | (29.241)–(29.300) | Work of affinity, hydrates, sulphur, electrical work. Ends with a reversible path for a dissolved substance. |
+| 29.5 | (29.241)–(29.300) | Work of affinity, hydrates, sulfur, electrical work. Ends with a reversible path for a dissolved substance. |
 | 29.6 | (29.301)–(29.360) | The wall, temperature law, two cylinders, solvent chemical potential. Ends with the value of the constant. |
-| 29.7 | (29.361)–(29.420) | Calibration, sugar, vapour and freezing. Ends with the salts. |
+| 29.7 | (29.361)–(29.420) | Calibration, sugar, vapor and freezing. Ends with the salts. |
 | 29.8 | (29.421)–(29.480) | The factor $i$, the letter, the weighted law and its tests. Ends with the two open questions of Chapter 30: why $i$ exceeds one, and what fixes a rate. |
 
 Every episode has its own numbered notes, beginning with its opening evidence. Declare local uses of a symbol in the paragraph and in the final symbol table. Eight worked exercises cover reaction order, the paired-rate equilibrium, the temperature derivative, the freedom of the rates, maximum work near a transition, osmotic pressure from the chemical potential, freezing-point depression, and the weighted equilibrium law.

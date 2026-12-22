@@ -84,7 +84,7 @@ engine.DRAWN = {
         "Pfeffer’s seven osmotic pressures of 1 per cent cane sugar solution against temperature, beside the gas-law line.",
         "Modern reconstruction. Pfeffer’s seven readings (cm of mercury divided by 76) and the gas-law line for the same number of molecules, computed from 1 g sugar in 100.6 cm³ and hydrogen at 0.08956 g per liter. No uncertainties are known."),
     "seven-comparisons.svg": (8, "<### Consequence",
-        "Coefficients computed from the i values for six of the seven comparisons, beside the coefficients found or, in cases 1 and 3, the coefficient of Guldberg and Waage’s formula, and the near-constant quantities of Ostwald’s zinc sulphide runs.",
+        "Coefficients computed from the i values for six of the seven comparisons, beside the coefficients found or, in cases 1 and 3, the coefficient of Guldberg and Waage’s formula, and the near-constant quantities of Ostwald’s zinc sulfide runs.",
         "Modern reconstruction of the seven comparisons of 1887 (pp. 505–508). Above: coefficient computed from the i values beside the one found. Cases 1 and 3 compare with the coefficient of Guldberg and Waage’s formula, not with a measurement. Below: case 4, where the test is that a quantity stays constant on dilution."),
 }
 

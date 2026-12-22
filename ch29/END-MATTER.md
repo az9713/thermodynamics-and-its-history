@@ -30,7 +30,7 @@ A letter can change its meaning from one section to another.
 
 | Symbols | Meaning in this section |
 |---|---|
-| $C'$, $C''$, $c_1$, $c_2$, $D$, $M$, $x$ | His and molar concentrations; vapour density relative to air; molar mass; fraction of N₂O₄ decomposed, in the 1885 proof the units of the second system. |
+| $C'$, $C''$, $c_1$, $c_2$, $D$, $M$, $x$ | His and molar concentrations; vapor density relative to air; molar mass; fraction of N₂O₄ decomposed, in the 1885 proof the units of the second system. |
 | $J$, $A$, $R_{\rm h}$, $Q$, $Q'$, $Q_{\rm in}$, $P$, $l$ | In the 1885 proof: his $A$ and $R$; heats (not the concentration quotient); heat taken in; pressure; his natural logarithm. |
 | $n'$, $n''$, $\Lambda$, $\Sigma a'i'$, $\Sigma a''i''$ | Numbers of molecules; $n''/x+n'/(1-x)$; weighted numbers for dissolved bodies. |
 | $\tau$, $W$, $C_{\rm I}$, $C_{\rm II}$, $X$, $h$ | Running temperature; work of the strokes; heat capacities of the two states; any quantity in $[X]$. |
@@ -122,7 +122,7 @@ A letter can change its meaning from one section to another.
 - **Original records of the heats.** The run records of Deville and Troost, the thermal data of Berthelot and Ogier, and Wiedemann's two versions of the hydrate measurements were not reopened. Their numbers are used as van 't Hoff prints them.
 - **Dates attributed to others.** The dates for Thomsen and Berthelot are those that van 't Hoff quotes.
 - **Repeated readings.** No raw replicate readings were found for the 1884 measurements used for the heats and the hydrate.
-- **Uncertainties.** No uncertainty from van 't Hoff was found for the comparisons of the pressure of sugar, the vapour pressure and the freezing point. None was found from Raoult for the molecular lowering or its means, and none from de Vries apart from a remark on sugar. None is printed for any value of the factor $i$.
+- **Uncertainties.** No uncertainty from van 't Hoff was found for the comparisons of the pressure of sugar, the vapor pressure and the freezing point. None was found from Raoult for the molecular lowering or its means, and none from de Vries apart from a remark on sugar. None is printed for any value of the factor $i$.
 - **Sources behind the heats of fusion.** Berthelot's and Pettersson's measurements of the heats of fusion and the source of the value 79 calories per gram for water were not opened. Pettersson's own publication of the heat of fusion of ethylene dibromide was not searched for.
 - **Means not recomputed.** The mean lowerings used for acetic acid and benzene were not recomputed from Raoult's tables, and Raoult's notes in volumes 94 to 101 of the *Comptes rendus* and his memoir in volume (5) 28 of the *Annales de chimie et de physique* were not read.
 - **The meaning of "1 per cent".** No recipe was found that fixes how Pfeffer prepared a 1 per cent sugar solution.

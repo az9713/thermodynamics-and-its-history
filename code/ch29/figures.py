@@ -102,7 +102,7 @@ def hydrate():
     ax.axhline(0, color=MUTED, lw=1)
     ax.axvline(50.4, color=MUTED, lw=1, ls=(0, (3, 3)))
     ax.plot(celsius, line, color=TEAL, label="q(1 − T/P)")
-    ax.plot(*zip(*points), "o", color=ORANGE, ms=7, label="from vapour tensions")
+    ax.plot(*zip(*points), "o", color=ORANGE, ms=7, label="from vapor tensions")
     for c, w in points:
         ax.annotate(f"{w:+.0f}" if round(w) else "0", (c, w), (8, 6), textcoords="offset points", color=ORANGE, fontsize=10)
     ax.text(50.8, 62, "50.4 °C", fontsize=10)
@@ -184,8 +184,8 @@ def comparisons():
         ("2  Ca bicarbonate", 1 / 2.56, 0.37866), ("2  Ba bicarbonate", 1 / 2.66, 0.38045),
         ("3  Na₂SO₄", 1.91 / 1.82, 1), ("3  HNO₃", 1.94 / 1.82, 1), ("3  NaHSO₄", 1.88 / 1.82, 1),
         ("3′ 2 HNO₃", 3.88 / 1.91, 2), ("3′ H₂SO₄", 2.06 / 1.91, 1), ("3′ 2 NaNO₃", 3.64 / 1.91, 2),
-        ("5  Mg bicarbonate", 1 / 2.64, 0.37), ("6  Cu sulphate", 0.98 / 2, 0.438),
-        ("7  Hg sulphate", 2 * 2.06 / (3 * 0.98), 1.58),
+        ("5  Mg bicarbonate", 1 / 2.64, 0.37), ("6  Cu sulfate", 0.98 / 2, 0.438),
+        ("7  Hg sulfate", 2 * 2.06 / (3 * 0.98), 1.58),
     ]
     fig, (top, bottom) = figure(7.4, 2, gridspec_kw={"height_ratios": [2.6, 1]})
     y = np.arange(len(rows))
