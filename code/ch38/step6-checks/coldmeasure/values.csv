@@ -1,0 +1,185 @@
+element,T,unit,atomic_heat,source,page,note
+Pb,0,C,6.27,II,268,block 362.6 g
+Pb,-80,C,6.07,II,268,block 362.6 g
+Pb,-71,C,6.23,II,268,block 327.65 g
+Pb,-75,C,6.27,II,268,block 327.65 g
+Pb,-172,C,5.75,II,268,block 327.65 g
+Pb,-180,C,5.72,II,268,block 327.65 g
+Pb,-183,C,5.79,II,268,block 327.65 g
+Pb,-185,C,5.80,II,268,block 327.65 g
+Pb,-191,C,5.66,II,269,block 396.3 g
+Pb,-195,C,5.67,II,269,block 396.3 g
+Pb,-197,C,5.73,II,269,block 396.3 g
+Pb,-206,C,5.70,II,269,block 396.3 g
+Pb,-208,C,5.67,II,269,block 396.3 g
+Pb,-210,C,5.65,II,269,block 396.3 g
+Pb,-212,C,5.61,II,269,block 396.3 g
+Ag,-65,C,5.92,II,269,block 293.4 g
+Ag,-73,C,5.73,II,269,block 293.4 g
+Ag,-187,C,4.29,II,269,block 293.4 g
+Ag,-187,C,4.40,II,269,block 293.4 g
+Ag,-189,C,4.43,II,269,block 293.4 g
+Ag,-207,C,3.75,II,269,block 276.6 g
+Ag,-209,C,3.72,II,269,block 276.6 g
+Pb,23.0,K,2.96,III,307,block 392.25 g
+Pb,28.3,K,3.93,III,307,block 392.25 g
+Pb,36.5,K,4.13,III,307,block 392.25 g
+Pb,37.9,K,4.67,III,307,block 392.25 g
+Pb,38.1,K,4.45,III,307,block 392.25 g
+Pb,42.7-66.2,K,5.30,III,307,interval
+Pb,85.5,K,5.62,III,307,block 392.25 g
+Pb,90.2,K,5.61,III,307,block 392.25 g
+Cu,88,K,3.38,V,494,Table I and III
+Cu,87,K,3.33,V,496,Table III
+Cu,33.4,K,0.538,V,494,Table I and III
+Cu,27.7,K,0.324,V,496,Table III
+Cu,23.5,K,0.223,V,494,Table I and III
+Al,88.3,K,2.62,V,496,Table IV
+Al,86.0,K,2.52,V,496,Table IV
+Al,83.0,K,2.41,V,496,Table IV
+Al,35.1,K,0.33,V,496,Table IV
+Al,32.4,K,0.25,V,496,Table IV
+Ag,77.0,K,4.07,V,497,Table V
+Ag,53.8,K,2.90,V,497,Table V
+Ag,51.4,K,2.81,V,497,Table V
+Ag,45.5,K,2.47,V,497,Table V
+Ag,42.9,K,2.26,V,497,Table V
+Ag,39.1,K,1.90,V,497,Table V
+Ag,35.0,K,1.58,V,497,Table V
+Pb,90.2,K,5.61,V,497,Table VI
+Pb,85.5,K,5.62,V,497,Table VI
+Pb,38.1,K,4.45,V,497,Table VI
+Pb,36.8,K,4.40,V,497,Table VI
+Pb,28.3,K,3.92,V,497,Table VI
+Pb,23.0,K,2.96,V,497,Table VI
+C,1169,K,5.45,V,498,Table VII Weber
+C,413,K,2.66,V,498,Table VII Weber
+C,358,K,2.12,V,498,Table VII Weber
+C,331,K,1.84,V,498,Table VII Weber
+C,306,K,1.58,V,498,Table VII Weber
+C,284,K,1.35,V,498,Table VII Weber
+C,262,K,1.14,V,498,Table VII Weber
+C,232,K,0.86,V,498,Table VII Koref
+C,222,K,0.76,V,498,Table VII Weber
+C,220,K,0.72,V,498,Table VII Nernst
+C,209,K,0.66,V,498,Table VII Nernst
+C,205,K,0.62,V,498,Table VII Nernst
+C,92,K,0.03,V,498,Table VII Nernst
+C,88,K,0.03,V,498,Table VII Nernst
+C,42,K,0.00,V,498,Table VII Nernst
+C,30,K,0.00,V,498,Table VII Nernst
+KCl,86,K,4.36,V,498,Table VIII
+KCl,76.6,K,4.11,V,498,Table VIII
+KCl,70.0,K,3.79,V,498,Table VIII
+KCl,63.2,K,3.36,V,498,Table VIII
+KCl,57.6,K,3.06,V,498,Table VIII
+KCl,52.8,K,2.80,V,498,Table VIII
+KCl,48.3,K,2.85,V,498,Table VIII
+KCl,39.0,K,1.83,V,498,Table VIII
+KCl,33.7,K,1.25,V,498,Table VIII
+KCl,30.1,K,0.98,V,498,Table VIII
+KCl,26.9,K,0.76,V,498,Table VIII
+KCl,22.8,K,0.58,V,498,Table VIII
+NaCl,83.4,K,3.75,V,499,Table IX
+NaCl,81.4,K,3.54,V,499,Table IX
+NaCl,69.0,K,3.13,V,499,Table IX
+NaCl,67.5,K,3.06,V,499,Table IX
+NaCl,28.0,K,0.40,V,499,Table IX
+NaCl,25.5,K,0.31,V,499,Table IX
+NaCl,25.0,K,0.29,V,499,Table IX
+Pb,273,K,6.27,A,409,block 362.6 g
+Pb,193,K,6.07,A,409,block 362.6 g
+Pb,202,K,6.23,A,409,block 327.65 g
+Pb,198,K,6.27,A,409,block 327.65 g
+Pb,101,K,5.75,A,409,block 327.65 g
+Pb,93,K,5.72,A,409,block 327.65 g
+Pb,90,K,5.79,A,409,block 327.65 g
+Pb,88,K,5.80,A,409,block 327.65 g
+Pb,82,K,5.66,A,409,block 396.3 g
+Pb,78,K,5.67,A,409,block 396.3 g
+Pb,76,K,5.73,A,409,block 396.3 g
+Pb,67,K,5.70,A,409,block 396.3 g
+Pb,65,K,5.60,A,409,block 396.3 g
+Pb,63,K,5.54,A,409,block 396.3 g
+Pb,61,K,5.50,A,409,block 396.3 g
+Pb,90.2,K,5.61,A,410,block 392.25 g
+Pb,85.5,K,5.62,A,410,block 392.25 g
+Pb,42.7-66.2,K,5.30,A,410,block 392.25 g
+Pb,38.1,K,4.45,A,410,block 392.25 g
+Pb,37.9,K,4.67,A,410,block 392.25 g
+Pb,36.5,K,4.13,A,410,block 392.25 g
+Pb,28.3,K,3.93,A,410,block 392.25 g
+Pb,23.0,K,2.96,A,410,block 392.25 g
+Ag,208,K,5.92,A,410,block 293.4 g
+Ag,200,K,5.73,A,410,block 293.4 g
+Ag,86,K,4.29,A,410,block 293.4 g
+Ag,86,K,4.40,A,410,block 293.4 g
+Ag,84,K,4.43,A,410,block 293.4 g
+Ag,66,K,3.66,A,410,block 276.6 g
+Ag,64,K,3.63,A,410,block 276.6 g
+Ag,77,K,4.07,A,411,block 267 g
+Ag,53.8,K,2.90,A,411,block 267 g
+Ag,51.4,K,2.81,A,411,block 267 g
+Ag,45.5,K,2.47,A,411,block 267 g
+Ag,42.9,K,2.26,A,411,block 267 g
+Ag,39.1,K,1.90,A,411,block 267 g
+Ag,35.0,K,1.58,A,411,block 267 g
+Cu,88,K,3.38,A,411,block 294.6 g
+Cu,87,K,3.36,A,411,block 294.6 g
+Cu,87,K,3.30,A,411,block 294.6 g
+Cu,33.4,K,0.538,A,411,block 294.6 g
+Cu,27.7,K,0.324,A,411,block 294.6 g
+Cu,23.5,K,0.223,A,411,block 294.6 g
+Al,88.3,K,2.62,A,411,block 52.16 g
+Al,86.0,K,2.52,A,411,block 52.16 g
+Al,83.0,K,2.41,A,411,block 52.16 g
+Al,35.1,K,0.33,A,411,block 52.16 g
+Al,32.4,K,0.25,A,411,block 52.16 g
+Zn,33.1,K,1.25,A,412,Nernst
+Zn,34.3,K,1.32,A,412,
+Zn,36.3,K,1.71,A,412,
+Zn,41.0,K,1.60,A,412,
+Zn,43.7,K,2.17,A,412,
+Zn,61.8,K,3.25,A,412,
+Zn,64,K,3.51,A,412,
+Zn,68,K,3.59,A,412,Pollitzer
+Zn,75,K,3.95,A,412,
+Zn,80,K,4.17,A,412,
+Zn,85,K,4.24,A,412,
+Zn,89,K,4.39,A,412,
+Zn,89.3,K,4.32,A,412,
+Zn,94,K,4.55,A,412,
+Zn,207,K,5.83,A,412,
+Zn,274,K,5.90,A,412,
+Zn,290,K,6.03,A,412,Gaede
+Zn,366,K,6.20,A,412,Gaede
+Zn,395,K,6.28,A,412,Magnus
+C,23.3-40.4,K,0.00,A,418,interval
+C,38.95-46.2,K,0.00,A,418,interval
+C,86.5,K,0.03,A,418,
+C,92,K,0.03,A,418,
+C,205,K,0.62,A,418,
+C,209,K,0.66,A,418,
+C,220,K,0.72,A,418,
+KCl,290,K,6.02,A,419,block 34.42 g
+KCl,86,K,4.36,A,419,block 34.42 g
+KCl,76.6,K,4.11,A,419,block 34.42 g
+KCl,70.0,K,3.79,A,419,block 34.42 g
+KCl,63.2,K,3.36,A,419,block 34.42 g
+KCl,57.6,K,3.06,A,419,block 34.42 g
+KCl,52.8,K,2.80,A,419,block 34.42 g
+KCl,48.3,K,2.85,A,419,block 34.42 g
+KCl,33.7,K,1.25,A,419,block 34.42 g
+KCl,30.1,K,0.98,A,419,block 34.42 g
+KCl,26.9,K,0.76,A,419,block 34.42 g
+KCl,22.8,K,0.58,A,419,block 34.42 g
+KCl,39.0,K,1.83,A,419,control run 20.0 g silver vessel
+KCl,82.5,K,4.23,A,419,control run 20.0 g silver vessel
+NaCl,25.0,K,0.29,A,420,silver vessel 20.15 g
+NaCl,25.5,K,0.31,A,420,silver vessel 20.15 g
+NaCl,28.0,K,0.40,A,420,silver vessel 20.15 g
+NaCl,67.5,K,3.06,A,420,silver vessel 20.15 g
+NaCl,69.0,K,3.13,A,420,silver vessel 20.15 g
+NaCl,81.4,K,3.54,A,420,silver vessel 20.15 g
+NaCl,83.3,K,3.73,A,420,silver vessel 20.15 g
+NaCl,83.8,K,3.82,A,420,silver vessel 20.15 g
