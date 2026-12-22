@@ -52,9 +52,9 @@ Line numbers are in the section files after the repair. "fix-2" means: the item 
 
 | Item | Status | Line |
 |---|---|---|
-| N1 reason for the silence at Oxford | Done, note 324-40 | ep324.md 11, 268 |
-| N15 six densities told twice | No change in 32.4 (kept there); the cut in 32.6 is fix-2's | |
-| N17 note type | Done for 324-2 (H). 326-19 and 326-20: fix-2 | ep324.md 192 |
+| N1 reason for the silence at Oxford | Done, note 324-40 (type R, as the final review has it) | ep324.md 11, 268 |
+| N17 (final numbering) six densities told twice | No change in 32.4 (kept there); the cut in 32.6 is fix-2's | |
+| N19 (final numbering) note types | Done for 324-2 (H). 326-19 and 326-20 (now D): fix-2 | ep324.md 192 |
 
 ## REVIEW-B3 (items that touch the head and 32.1 to 32.4)
 
