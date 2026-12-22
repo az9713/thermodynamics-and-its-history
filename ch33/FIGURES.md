@@ -1,5 +1,7 @@
 # Chapter 33 figures
 
+The [source manifest](img/MANIFEST.md) records source, maker and rights of each historical image; 34 are placed. Not placed: `stewart-engraving-1877.jpg`, because the text of §33.1 does not name Stewart. 9 drawn figures are added.
+
 The [plotting program](../code/ch33/figures.py) takes the data from the section scripts and checks each take; [add_figures.py](../code/ch33/add_figures.py) holds captions and places. Each output was rendered at 390 px width and looked at. No figure uses a source of October 1900 or later, and no curve of a later law is drawn.
 
 ## Figures of the plan
@@ -11,7 +13,7 @@ The [plotting program](../code/ch33/figures.py) takes the data from the section 
 | 33.3 cylinder with two pistons | drawn |
 | 33.4 ray and receding mirror; one curve at three temperatures | drawn, two figures |
 | 33.5 the two maxima | drawn |
-| 33.6 c against the wavelength, February 1899 | OPEN: §33.6 and its script not yet written |
+| 33.6 c against the wavelength, February 1899 | drawn |
 | 33.7 wave and resonator in the sphere | drawn |
 | 33.8 S(U) and its slope | drawn |
 | 33.9 | the plan names none |
@@ -75,6 +77,16 @@ The [plotting program](../code/ch33/figures.py) takes the data from the section 
 **Data.** `ep335_distribution.py`: `c2` (14455), `T` (1500), `lw`; checked 1.93 and 3.21 μ.
 
 **Spectrum.** Upper panel per unit wavelength, lower panel per unit frequency; both against wavelength.
+
+## [drift-of-c.svg](fig/drift-of-c.svg) (§33.6, '#### 7. One constant or many?')
+
+**Text alternative.** Five values of the constant c against wavelength: 13510 at 1.21 micrometers, 13810, 14240, 14800, and 16510 at 4.96. A dotted line marks the level of the first value.
+
+**Caption.** Modern plot of the five printed values of February 1899, from lines of constant wavelength of one measured series (Lummer and Pringsheim). The formula of 1896 requires one value of c at all wavelengths; the values rise by 22 percent. The authors left open whether errors of observation cause the rise.
+
+**Data.** `ep336_measurements.py`: `T2` (Verh. DPG 1, 1899, p. 36, Table II).
+
+**Spectrum.** No spectrum: a constant fitted on lines of fixed wavelength.
 
 ## [reversed-wave.svg](fig/reversed-wave.svg) (§33.7, '#### 6. The oversight, 3 March 1898')
 

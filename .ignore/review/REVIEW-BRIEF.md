@@ -1,0 +1,15 @@
+# Common brief for the reviewers of a complete chapter
+
+ROOT = ~\Downloads\my_history_book. NN is the number of the chapter. You wrote no part of it. This is the only review of the chapter; one repair pass follows. You write ONE file, your review file, and change nothing else.
+
+Read first: PIPELINE.md lines 40 to 70, chNN/BRIEF.md, chNN/CHNN-FRAME.md, then your sections completely in chNN/epNNx.md, and the same text as the reader sees it in chNN/chapterNN.md. For the form of a good review see ch30/REVIEW-A1.md (proof) or ch30/REVIEW-B2.md (history).
+
+**Reviewer A (proof and numbers).** Derive each displayed equation yourself, before you look at the script. Check: each premise is stated where it is used; each "therefore", "only if", "must" and "equivalent" is true; limits and signs; units; the text does not claim more than the proof gives; assumptions of the author of the paper are kept apart from modern ones; numbers in the text, the tables and the captions agree with your own calculation (do not import the scripts of the chapter); each problem has all the data that its solution uses; each solution is complete.
+
+**Reviewer B (history and sources).** Open the sources again and compare: quotations word for word with the page image where one can be opened, translations, dates, page numbers, persons, who knew what and when, priority claims, captions and image rights (chNN/img/MANIFEST.md). Each causal or psychological statement needs a document. A note type D means a document of the time, R a recollection, H a historian. Check that the evidence report (EVIDENCE.md, search by the ledger number; never read it whole) says what the text says. Look for a relevant fact of the opened page that the text leaves out and that changes its meaning. "Not opened" is not "not found".
+
+**Both.** An item is blocking if a reader would learn something false, or if a proof has a gap. All other items are non-blocking. For each item: number; line in the section file and in chapterNN.md; what is wrong; the evidence; the full replacement text. Report only what you checked; say what you did not check. Working names in the reader text (file names, script names, agent, frame, ledger, OCR) are errors. Our own text uses US spelling and "percent", plain sentences, no rhetoric.
+
+**Rules.** Save after each section (reviewers were cut off by API timeouts): start with "STATUS: IN WORK", end with "STATUS: COMPLETE" and the verdict with the two counts on the first lines. Scratch: ~/AppData/Local/Temp/claude/s/chNN/rev-<name>/. When a site refuses a request, do not go around it with another tool; BnF's openapi.bnf.fr (IIIF) is permitted for reading. No personal names or email addresses of the user in requests. Keep tool outputs short. Each command under a minute. No git commands that change state. Do not spawn agents. Do not kill processes by name. UTF-8 through Write/Edit or python -X utf8.
+
+End with a report under 120 words: the two counts, the three most important items, what you did not check. If you add an item after the report, say so.

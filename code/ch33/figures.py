@@ -170,7 +170,7 @@ def receding_mirror():
         ax.text(hit[0] + r * np.cos(np.radians(label)), hit[1] + r * np.sin(np.radians(label)), name,
                 ha="center", va="center", fontsize=13)
     ax.text(start[0], start[1] - 0.25, "comes in:\nfrequency $\\nu$", va="top", color=ORANGE)
-    ax.text(end[0], end[1] + 0.25, "goes back:\nfrequency $\\nu'$, lower", va="bottom", color=TEAL)
+    ax.text(end[0] - 0.8, end[1] + 0.25, "goes back:\nfrequency $\\nu'$, lower", va="bottom", color=TEAL)
     arrow(ax, (7.45, 2.2), (9.2, 2.2), lw=2)
     ax.text(8.35, 2.5, "$v$", ha="center", fontsize=13)
     ax.text(8.4, 1.75, "recedes", ha="center", va="top", fontsize=10)
@@ -189,7 +189,9 @@ def scaled_curve():
         ax.plot(1 / T, T ** 5, "o", color=color, ms=6)
         assert abs(lam[np.argmax(T ** 5 * psi(lam * T))] * T - 1) < 0.01
         name = {1.0: "$T_0$", 1.2: "1.2 $T_0$", 1.4: "1.4 $T_0$"}[T]
-        ax.text(1 / T + 0.12, T ** 5 + 0.05, name, color=color, va="bottom")
+        left = T == 1.2  # right of this peak runs the next curve
+        ax.text(1 / T + (-0.07 if left else 0.12), T ** 5 + (0.15 if left else 0.05), name, color=color,
+                va="bottom", ha="right" if left else "left")
     top = np.linspace(0.69, 1.12, 100)
     ax.plot(top, top ** -5.0, color=MUTED, lw=1, ls="-.")
     ax.text(1.55, 4.0, "peaks: $\\lambda_m T$ is constant,\nheight goes as $T^5$", fontsize=10)
@@ -220,7 +222,7 @@ def two_maxima():
         assert abs(lam[np.argmax(y)] - peak) < 0.02
         ax.plot(lam, y, color=color, ls=style_, lw=2)
         ax.axvline(peak, color=MUTED, lw=1, ls=":")
-        ax.text(peak + 0.25, 1.02, f"peak at {peak:.2f} μm\n{unit}", va="top", fontsize=10)
+        ax.text(5.6, 1.02, f"peak at {peak:.2f} μm\n{unit}", va="top", fontsize=10)
         ax.set_title(title, fontsize=11, color=color)
         ax.set_ylim(0, 1.12)
         ax.set_yticks([0, 0.5, 1])
@@ -228,6 +230,30 @@ def two_maxima():
     axes[1].set_xlim(0, 10)
     axes[1].set_xlabel("wavelength  (μm),  at 1500 degrees absolute")
     save(fig, "two-maxima.svg")
+
+
+def drift_of_c():
+    """33.6: c of the isochromatic lines, Lummer and Pringsheim, February 1899 (Verh. DPG 1, p. 36, Table II)."""
+    data = section("ep336_measurements")["T2"]
+    lam, c = [row[0] for row in data], [row[1] for row in data]
+    assert lam == [1.21, 1.96, 2.20, 3.63, 4.96] and c == [13510, 13810, 14240, 14800, 16510]
+    rise = 100 * (c[-1] / c[0] - 1)
+    assert round(rise) == 22
+    fig, ax = figure(4.8)
+    ax.axhline(c[0], color=MUTED, lw=1, ls=":")
+    ax.plot(lam, c, "o-", color=ORANGE, lw=1, ms=7)
+    for x, y, offset, side in zip(lam, c, ((6, -14), (8, -13), (-8, 6), (-8, 7), (-8, 0)),
+                                  ("left", "left", "right", "right", "right")):
+        ax.annotate(f"{y}", (x, y), offset, textcoords="offset points", ha=side, fontsize=10)
+    ax.text(5.3, c[0] - 80, "if $c$ were constant,\nas the formula of 1896 says", ha="right", va="top",
+            fontsize=10, color=MUTED)
+    ax.text(0.2, 16300, f"from {lam[0]} to {lam[-1]} μm\n$c$ rises by {rise:.0f} per cent".replace("per cent", "percent"),
+            fontsize=10, va="top")
+    ax.set_xlim(0, 5.4)
+    ax.set_ylim(13000, 16900)
+    ax.set_xlabel("wavelength  (μm)")
+    ax.set_ylabel("constant $c$  (μm × degree)")
+    save(fig, "drift-of-c.svg")
 
 
 def reversed_wave():
@@ -288,7 +314,7 @@ def entropy_slope():
     save(fig, "entropy-slope.svg")
 
 
-FIGURES = (two_cavities, two_cooling_laws, cylinder, receding_mirror, scaled_curve, two_maxima, reversed_wave, entropy_slope)
+FIGURES = (two_cavities, two_cooling_laws, cylinder, receding_mirror, scaled_curve, two_maxima, drift_of_c, reversed_wave, entropy_slope)
 
 if __name__ == "__main__":
     ARGS.output.mkdir(parents=True, exist_ok=True)

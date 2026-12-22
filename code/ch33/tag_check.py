@@ -10,7 +10,11 @@ import re
 ROOT = Path(__file__).resolve().parents[2]
 FIXED = {1, 121, 181, 241, 421}
 TAG = re.compile(r"\\tag\{33\.(\d+)\}")
-REF = re.compile(r"\(33\.(\d+)\)(?:\s*[–-]\s*\(33\.(\d+)\))?")
+# the reference forms of renumber.py
+MORE = r"(?:\s*(?:,|and|to)\s*33\.\d+|\s*(?:[–-]|--)\s*(?:33\.)?\d+)*"
+REF = re.compile(rf"\(33\.\d+\)(?:\s*[–-]\s*\(33\.\d+\))?|\(33\.\d+{MORE}\)"
+                 rf"|\b(?:[Ee]qs?\.|[Ee]quations?)(?:\s+after)?\s+33\.\d+{MORE}")
+NUMBER = re.compile(r"(?<=33\.)\d+|(?<=[–-])\d+(?![\d.])")
 
 
 def owner(n):
@@ -46,17 +50,17 @@ def main():
             line = TAG.sub("", line)
             line = re.sub(r"(EXERCISE|[Ee]xercise|Solution|Problem)\s*\(?33\.\d\)?", "", line)
             for match in REF.finditer(line):
-                a, b = int(match[1]), int(match[2] or match[1])
-                if (a % 60 == 1 and b == a + 59):
+                numbers = [int(n) for n in NUMBER.findall(match[0])]
+                if len(numbers) == 2 and numbers[0] % 60 == 1 and numbers[1] == numbers[0] + 59:
                     continue  # the allocation of a section
-                for n in sorted({a, b}):
+                ranged = len(numbers) == 2 and re.search(r"[–-]|\bto\b", match[0])
+                for n in sorted(set(numbers)):
                     where = f"{path.name}:{number}: (33.{n})"
                     if n not in tags:
                         (waiting if owner(n) in absent else faults).append(f"{where} has no tag")
-                    elif k and owner(n) != k and n not in FIXED and not match[2]:
-                        faults.append(f"{where} is a number of another section that is not fixed")
                     elif k and owner(n) != k and n not in FIXED:
-                        faults.append(f"{where} is in a range of another section")
+                        faults.append(f"{where} is in a range of another section" if ranged else
+                                      f"{where} is a number of another section that is not fixed")
 
     print(f"{len(tags)} tags; sections absent: {', '.join(f'33.{k}' for k in absent) or 'none'}")
     for title, items in (("faults", faults), ("references into absent sections", waiting)):
