@@ -77,27 +77,27 @@ The section named first proves the result and prints it in this form. The other 
 | (31.2) | $\sum_iS_i$ does not decrease; it is constant only for a reversible process | (31.1) with no heat from outside; entropy additive over all bodies that take part |
 | (31.61) | number of collisions of one kind in $dt$ and unit volume: $f(\mathbf v)\,f(\mathbf v_1)\,\sigma^2g\cos\vartheta\,d\lambda\,d^3v\,d^3v_1\,dt$ | molecular disorder; uniform in space; hard spheres; $\vartheta$ is the angle of $\mathbf g$ with the line of centers, $d\lambda$ the element of solid angle. For unlike molecules $f(\mathbf v)F(\mathbf v_1)$. For like molecules an integral over all pairs counts each collision twice |
 | (31.62) | $ff_1=f'f_1'$ | $f$ steady; $f(\mathbf v)=f(-\mathbf v)$, so that the reversed gas is in the same steady state; (31.61) for the collisions of that one state. Reversal of a steady motion turns each collision into its inverse, so both kinds are equally frequent |
-| (31.121) | $y=(A/n-1)^2$, window of $6n$ throws with $A$ ones | definition (the dice of 1895) |
-| (31.122) | $E[A\text{ after a shift of }6v\text{ throws}\mid A=2n]=2n-v$, forward and backward | independent throws; $0\le v\le n$ |
-| (31.123) | slope of $y$ at the expected $A$: $-\tfrac13$ for small $v/n$, in both directions | (31.122); $x=$ (number of the throw)$/n$ |
-| (31.181) | $\partial f/\partial t=\int(f'f_1'-ff_1)\,\sigma^2g\cos\vartheta\,d\lambda\,d^3v_1$ | (31.61) at all times; no force; uniform; one kind of molecule |
-| (31.182) | $H=\int f\ln f\,d^3v$ | definition; $f>0$; finite integral |
-| (31.183) | $\dfrac{dH}{dt}=-\dfrac14\int(f'f_1'-ff_1)\ln\dfrac{f'f_1'}{ff_1}\,\sigma^2g\cos\vartheta\,d\lambda\,d^3v\,d^3v_1\le0$ | (31.181); convergence; derivative under the integral |
-| (31.184) | the same for two kinds of molecule, with ½ for the unlike pairs and ¼ for each like pair | as (31.183) |
-| (31.185) | $H(f)-H(M)=\int f\ln(f/M)\,d^3v\ge0$ | $M$ is the Maxwell law with the number, momentum and energy of $f$ |
-| (31.186) | $\varphi+\varphi_1=\varphi'+\varphi_1'$ for all collisions $\Rightarrow\varphi=a+\mathbf b\cdot\mathbf v+c\,v^2$ | $\varphi$ with a continuous gradient; every direction of $\mathbf g'$ occurs; two or three dimensions |
-| (31.187) | $S=-k_{\rm B}VH+\text{const}$ | ideal monatomic gas in equilibrium; fixed $N$ |
+| (31.127) | $y=(A/n-1)^2$, window of $6n$ throws with $A$ ones | definition (the dice of 1895) |
+| (31.129) | $E[A\text{ after a shift of }6v\text{ throws}\mid A=2n]=2n-v$, forward and backward | independent throws; $0\le v\le n$ |
+| (31.130) | slope of $y$ at the expected $A$: $-\tfrac13$ for small $v/n$, in both directions | (31.129); $x=$ (number of the throw)$/n$ |
+| (31.190) | $\partial f/\partial t=\int(f'f_1'-ff_1)\,\sigma^2g\cos\vartheta\,d\lambda\,d^3v_1$ | (31.61) at all times; no force; uniform; one kind of molecule |
+| (31.191) | $H=\int f\ln f\,d^3v$ | definition; $f>0$; finite integral |
+| (31.193) | $\dfrac{dH}{dt}=-\dfrac14\int(f'f_1'-ff_1)\ln\dfrac{f'f_1'}{ff_1}\,\sigma^2g\cos\vartheta\,d\lambda\,d^3v\,d^3v_1\le0$ | (31.190); convergence; derivative under the integral |
+| (31.188) | the same for two kinds of molecule, with ½ for the unlike pairs and ¼ for each like pair | as (31.193) |
+| (31.196) | $H(f)-H(M)=\int f\ln(f/M)\,d^3v\ge0$ | $M$ is the Maxwell law with the number, momentum and energy of $f$ |
+| (31.194) | $\varphi+\varphi_1=\varphi'+\varphi_1'$ for all collisions $\Rightarrow\varphi=a+\mathbf b\cdot\mathbf v+c\,v^2$ | $\varphi$ with a continuous gradient; every direction of $\mathbf g'$ occurs; two or three dimensions |
+| (31.197) | $S=-k_{\rm B}VH+\text{const}$ | ideal monatomic gas in equilibrium; fixed $N$ |
 | (31.241) | $\oint p\,dV=nR(T_2-T_1)\ln r\ne0$ | ideal gas, Carnot cycle, isothermal volume ratio $r$, $n$ in mol |
-| (31.301) | $\mu(\Phi_tA)=\mu(A)$ | (28.421): autonomous equations with zero divergence. Hard spheres need a separate proof |
-| (31.302) | of the regions $r_0,\Phi_\tau r_0,\dots,\Phi_{m\tau}r_0$ two overlap in positive volume if $(m+1)v_0>\mu(\Gamma)$ | (31.301); all regions stay in $\Gamma$; $0<v_0$, $\mu(\Gamma)<\infty$ |
-| (31.303) | almost every point of a measurable set $A$ returns to $A$ infinitely often | $\mu(\Gamma)<\infty$; (31.301) for the step $\tau$ |
-| (31.304) | a continuous $S$ on the states with $S(\Phi_tx)\ge S(x)$ for all $x$ and all $t\ge0$ is constant along almost every history | (31.303) and return near the start |
+| (31.303) | $\mu(\Phi_tA)=\mu(A)$ | (28.421): autonomous equations with zero divergence. Hard spheres need a separate proof |
+| (31.304) | of the regions $r_0,\Phi_\tau r_0,\dots,\Phi_{m\tau}r_0$ two overlap in positive volume if $(m+1)v_0>\mu(\Gamma)$ | (31.303); all regions stay in $\Gamma$; $0<v_0$, $\mu(\Gamma)<\infty$ |
+| (31.308) | almost every point of a measurable set $A$ returns to $A$ infinitely often | $\mu(\Gamma)<\infty$; (31.303) for the step $\tau$ |
+| (31.310) | a continuous $S$ on the states with $S(\Phi_tx)\ge S(x)$ for all $x$ and all $t\ge0$ is constant along almost every history | (31.308) and return near the start |
 | (31.361) | $N_{\rm cell}=\dfrac{\pi^{d/2}a^d}{\Gamma_{\rm E}(d/2+1)}$ in units of the cell, $d=3(N-1)$ | cells of side 1 m/s; energy fixed, so $a^2$ is the sum of the squared speeds; the last molecule takes the rest |
-| (31.362) | some states of $r_0$ return to $r_0$ within a time $\le\tau\mu(\Gamma)/v_0$ | (31.302); $\Phi_\tau r_0$ does not overlap $r_0$. Not a bound for one given state |
-| (31.363) | urn: $P(k\to k-1)=k/N$, $P(k\to k+1)=(N-k)/N$, $\pi_k=2^{-N}\binom Nk$ | later model; steady chain |
-| (31.364) | chance that a visit to $k$ is a peak, both neighbors lower: $(k/N)^2$ | (31.363), $k>N/2$, steady chain |
-| (31.365) | mean number of steps from $k$ back to $k$: $1/\pi_k$ | (31.363) |
-| (31.421) | $E[k_{t\pm m}\mid k_t=k]-\tfrac N2=\bigl(1-\tfrac2N\bigr)^m\bigl(k-\tfrac N2\bigr)$ | (31.363), steady chain; both signs |
+| (31.363) | some states of $r_0$ return to $r_0$ within a time $\le\tau\mu(\Gamma)/v_0$ | (31.304); $\Phi_\tau r_0$ does not overlap $r_0$. Not a bound for one given state |
+| (31.364) | urn: $P(k\to k-1)=k/N$, $P(k\to k+1)=(N-k)/N$, $\pi_k=2^{-N}\binom Nk$ | later model; steady chain |
+| (31.367) | chance that a visit to $k$ is a peak, both neighbors lower: $(k/N)^2$ | (31.364), $k>N/2$, steady chain |
+| (31.369) | mean number of steps from $k$ back to $k$: $1/\pi_k$ | (31.364) |
+| (31.421) | $E[k_{t\pm m}\mid k_t=k]-\tfrac N2=\bigl(1-\tfrac2N\bigr)^m\bigl(k-\tfrac N2\bigr)$ | (31.364), steady chain; both signs |
 | (31.422) | $\mu(\Phi_t^{-1}\mathcal N)=\mu(\mathcal N)$: a rare set is as rare at each time | (28.126); a weight of the starts that the motion preserves |
 
 $\Gamma_{\rm E}$ is Euler's gamma function; $\Gamma$ alone is the set of states. The symbol $\mathcal N$ is the set of nonuniform states of §28.3.

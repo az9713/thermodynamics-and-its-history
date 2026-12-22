@@ -111,7 +111,7 @@ seq = [hm + d + math.exp(-t_) for t_ in range(60)]
 assert all(a > b for a, b in zip(seq, seq[1:])) or seq[-1] - seq[-2] == 0
 assert abs(seq[-1] - (hm + d)) < 1e-12 and seq[-1] - hm >= d - 1e-12
 
-# 6. (31.187): -k V H has the T and V derivatives of the monatomic ideal gas entropy.
+# 6. (31.197): -k V H has the T and V derivatives of the monatomic ideal gas entropy.
 T, Vol, Nm, k, c0 = sp.symbols("T V N k c0", positive=True)
 H = (Nm / Vol) * (sp.log(Nm / Vol) - sp.Rational(3, 2) * sp.log(T) + c0)
 S = -k * Vol * H

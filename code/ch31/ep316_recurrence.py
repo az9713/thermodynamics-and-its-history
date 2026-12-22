@@ -19,7 +19,7 @@ for _ in range(100):
     ja = [a[2], a[3], [-x for x in a[0]], [-x for x in a[1]]]
     assert abs(sum(ja[i][i] for i in range(4))) < 1e-12
 
-# 2. Overlap count (31.302): smallest m with (m+1) v0 > mu(Gamma).
+# 2. Overlap count (31.304): smallest m with (m+1) v0 > mu(Gamma).
 def m_overlap(v0, mu=1.0):
     m = 0
     while not (m + 1) * v0 > mu + 1e-12:

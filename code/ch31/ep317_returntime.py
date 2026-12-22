@@ -134,10 +134,10 @@ assert abs(float(tail25) / 5.6e-7 - 1) < 0.02
 # Ehrenfest 1907, eq. (7), at Delta/N = 1/2: peaks : up : down : troughs
 r = F(100 + 50, 100 - 50)
 assert [x * F(3, 1) for x in (r, 1, 1, 1 / r)] == [9, 3, 3, 1]
-# arc 1/10 turned by 1/10: return after exactly 10 steps (equality in 31.362)
+# arc 1/10 turned by 1/10: return after exactly 10 steps (equality in 31.363)
 assert min(k for k in range(1, 20) if F(k, 10) % 1 == 0) == 10
 
-# the bound (31.362) for a rotation: arc 0.01, step (sqrt5-1)/2; first returns
+# the bound (31.363) for a rotation: arc 0.01, step (sqrt5-1)/2; first returns
 alpha, eps = (5**0.5 - 1) / 2, 0.01
 late = total = 0
 M = 100000

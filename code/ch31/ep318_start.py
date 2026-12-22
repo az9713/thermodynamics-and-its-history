@@ -4,7 +4,7 @@ from math import comb, log10, isclose
 
 
 def chain(N):
-    """One-step matrix of the Ehrenfest urn, (31.363)."""
+    """One-step matrix of the Ehrenfest urn, (31.364)."""
     P = [[F(0)] * (N + 1) for _ in range(N + 1)]
     for k in range(N + 1):
         if k > 0:
@@ -36,7 +36,7 @@ E = lambda m: N / 2 + (1 - 2 / N) ** m * (k - N / 2)
 print("E(10) = %.2f, E(100) = %.2f" % (E(10), E(100)))
 assert round(E(10), 1) == 70.4 and round(E(100), 1) == 53.3
 
-# shapes around a visit to 75 (31.364)
+# shapes around a visit to 75 (31.367)
 top, bottom, through = F(k, N) ** 2, F(N - k, N) ** 2, F(k, N) * F(N - k, N)
 assert (top, bottom, through) == (F(9, 16), F(1, 16), F(3, 16)) and top + bottom + 2 * through == 1
 

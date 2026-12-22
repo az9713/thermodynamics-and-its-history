@@ -13,7 +13,7 @@ def check(name, ok):
     print(("ok   " if ok else "FAIL ") + name)
 
 
-# ---- 1. Reversal: (31.124)-(31.125) on a small reversible system ----
+# ---- 1. Reversal: (31.121)-(31.122) on a small reversible system ----
 # States (position on a ring of L sites, direction). Motion: one step along the
 # direction. Reversal flips the direction. Uniform measure; H depends on position.
 random.seed(3)
@@ -62,7 +62,7 @@ b = 0.25 * sphere_int(lambda th, ph: h(math.sin(th) * math.cos(ph), math.sin(th)
 check(f"isotropy identity {a:.6f} = {b:.6f}", abs(a - b) / b < 1e-4)
 
 
-# ---- 3. dH/dt: one-sided sum against the symmetric form (31.129) ----
+# ---- 3. dH/dt: one-sided sum against the symmetric form (31.126) ----
 # A finite set of directions with uniform outgoing weight stands for the sphere.
 for trial in range(5):
     F = [math.exp(random.uniform(-3, 3)) for _ in range(60)]
@@ -168,7 +168,7 @@ m = sum(a_ * p for a_, p in ex.items())
 r1 = float(((Fr(m, 100) - 1) ** 2 - 1) / Fr(60, 100))
 r2_ = float((sum((Fr(a_, 100) - 1) ** 2 * p for a_, p in ex.items()) - 1) / Fr(60, 100))
 var = float(sum((a_ - m) ** 2 * p for a_, p in ex.items()))
-print(f"     exercise: E[A]={m} ratio(31.123)={r1:.4f} Var={var:.2f} ratio(31.132)={r2_:.4f}")
+print(f"     exercise: E[A]={m} ratio(31.130)={r1:.4f} Var={var:.2f} ratio(31.132)={r2_:.4f}")
 check("exercise numbers", m == 190 and round(r1, 4) == -0.3167 and round(var, 2) == 20.35 and round(r2_, 4) == -0.3133)
 
 print("PASS" if all(checks) else "FAIL")
