@@ -6,10 +6,10 @@ No motive is asserted for any of these.
 
 ## 10. Not found, open, and failures
 - Sitzungsberichte of the Bavarian Academy, 1894: not opened; the Annalen reprints are the witnesses.
-- Issue dates of Ann. 15 (1882) and Ann. 57 (1896): not found in the scans.
+- Issue date of Ann. 15, number 3 (1882): not found in the scan.
 - Clausius vol. 3: Sections I-IV not read line by line; the factor 1400 of § 22 not recomputed; the Hirn translation is not assigned to an editor.
 - Halle lecture: pp. 650-654 read by OCR only. No answer by Boltzmann or others was searched.
-- 1887, second and third memoirs: a search of ch30-rate.md gave no statement of the second law; the memoirs were not read again for this task.
+- 1887, second and third memoirs: taken from ch30-rate.md (see the 1887 block); not read again for this task.
 - 1882: only pp. 446, 474, 475 read. Maxwell's German editions cited in the footnote not checked.
 - Planck-Ostwald letters (Körber 1961, in copyright): not opened.
 - Berlin personnel lists and Chronik 1895-1897: not opened.

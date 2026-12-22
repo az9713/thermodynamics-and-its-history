@@ -17,7 +17,7 @@
 - type: D
 - quote: "Ein vollkommenes Gas kann nicht ohne Compensation bei gleichbleibender Temperatur sein Volumen verkleinern."
 - translation: "An ideal gas cannot, without compensation, reduce its volume at constant temperature." (translation by the agent)
-- edition opened: the same URL, PDF pages 7-8, IMG
+- edition opened: the same URL, PDF page 7, IMG
 - limits: none
 
 ### L31-P03
@@ -209,3 +209,23 @@
 - translation: "1894-97 he was assistant to Max Planck" (translation by the agent)
 - edition opened: https://www.deutsche-biographie.de/sfz143025.html, SEC
 - limits: Ebbinghaus 2007 gives December 1894 to September 1897 and quotes Zermelo to Klein, 19 July 1897.
+
+### L31-P22
+- claim: In the third volume Clausius wrote that the conclusions of the first volume rest on general propositions that need no assumption on the nature of heat.
+- class: content of a paper
+- source: R. Clausius, Die kinetische Theorie der Gase, 1889-1891, p. 1.
+- type: D
+- quote: "Alle dort gezogenen Schlüsse beruhen auf einigen allgemeinen Sätzen, die man als richtig anerkennen kann, ohne eine bestimmte Annahme über die Natur der Wärme zu machen."
+- translation: "All conclusions drawn there rest on some general propositions that can be accepted as right without a definite assumption on the nature of heat." (translation by the agent)
+- edition opened: https://archive.org/details/diemechanischew04claugoog, PDF index 23, IMG
+- limits: Says nothing on whether the second law is exact.
+
+### L31-P23
+- claim: Clausius judged that Maxwell's 1860 viscosity formula rested on an oversight in the averaging.
+- class: cross-over
+- source: the same, p. 98.
+- type: D
+- quote: "Maxwell aber hat das Versehen gemacht, dass er diesen Bruch überhaupt nicht in solcher Weise bildet"
+- translation: "But Maxwell made the oversight of not forming this fraction in such a way at all" (translation by the agent)
+- edition opened: the same, PDF index 120, IMG
+- limits: Judgement in print; no answer searched.

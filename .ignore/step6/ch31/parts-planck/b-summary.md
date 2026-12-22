@@ -28,10 +28,10 @@ Result ids: E:Planck:R1, D:Clausius:R11. Access marks: IMG, OCR, REC, SEC, NO. G
 1. Planck row "section and page not found": § 116 p. 80 and § 133 p. 93. The dissertation "not located" is open at the Humboldt University repository.
 2. The axiom differs between 1879, 1887 and 1897. 1897 does not write out the general case (§ 132).
 3. R11, "section III was left with errors in the drafts": the preface (p. IX) reports inconsistencies, repetitions and references to unwritten passages, and calls the content complete. The tested coefficients are correct.
-4. R11, "virial": not in Sections I-IV. No second-law statement in Sections I-IV. No preface by Clausius.
+4. R11, "virial": not in Sections I-IV. An equation of Section III rests on a derivation in the editors' note (p. 87). No second-law statement in Sections I-IV. No preface by Clausius.
 5. Years: add 1882 and 1891.
 6. The 1896 paper names no Ostwald, Helm, Boltzmann or Mach.
 7. The Planck-Boltzmann dispute is a tie proved in both directions from May 1894; Planck conceded the objection.
 8. The Zermelo assistantship now has Neue Deutsche Biographie 28 (2024) and Ebbinghaus (SEC).
 
-**Errors in prints.** 1887 pp. 570 and 578: factor 1/ϑ printed as ϑ. 1897 p. 214: "u" for "du", as the scan reads. 1879 Section II accepts constant heat capacities: an error of the model of the time.
+**Errors in prints.** 1887 pp. 570 and 578: factor 1/ϑ printed as ϑ, corrected by Planck in Ann. 31, p. 189. 1897 p. 214: "u" for "du", as the scan reads. 1879 Section II accepts constant heat capacities: an error of the model of the time.
