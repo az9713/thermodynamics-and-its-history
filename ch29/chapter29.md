@@ -1572,7 +1572,7 @@ The print gives the means 234 for sugar, 259 for tartrate and 247 overall. The l
 
 The 1887 paper turns the test around and predicts the colder reading from the warmer by $P_1=P_2\,(273+\theta_{C1})/(273+\theta_{C2})$. It prints 512, 529, 1443 and 907 mm against observed 510, 520.5, 1431.6 and 908 mm. The third prediction computes to 1446 mm with the printed temperature of 36°·6; 1443 mm is what the figures give for 37°·3, the temperature of the fourth run. With either number the difference from the observation is below 1.1 per cent.[^296-13]
 
-The same paper adds Soret's observation that a salt solution held warm at the top and cool at the bottom of a tube becomes more dilute where it is warm. It computes the warm concentration by setting the osmotic pressure $\propto cT$ equal at both ends. For copper sulfate that holds 17.332 per cent at 20°, it prints a prediction of 14.3 per cent at 80° (the figures give 14.39) against 14.03 found; for 29.867 per cent it predicts 24.8 against 23.871. The arithmetic is $c_{80}=c_{20}\times293/353$. A tube with a temperature difference across it, however, is not in equilibrium: heat flows through it. No law used so far says that the osmotic pressure must be equal at both ends. This is an analogy with a gas, and it lies outside the proof.[^296-14]
+The 1887 paper keeps Soret's observation, already in the Stockholm memoir (p. 11), that a salt solution held warm at the top and cool at the bottom of a tube becomes more dilute where it is warm. It computes the warm concentration by setting the osmotic pressure $\propto cT$ equal at both ends. For copper sulfate that holds 17.332 per cent at 20°, it prints a prediction of 14.3 per cent at 80° (the figures give 14.39) against 14.03 found; for 29.867 per cent it predicts 24.8 against 23.871. The paper adds that Soret's older experiments gave less favorable results, which in its view should not count for much because the observations are difficult. The arithmetic is $c_{80}=c_{20}\times293/353$. A tube with a temperature difference across it, however, is not in equilibrium: heat flows through it. No law used so far says that the osmotic pressure must be equal at both ends. This is an analogy with a gas, and it lies outside the proof.[^296-14]
 
 #### 6. A dissolved gas. The first argument
 
@@ -1729,7 +1729,7 @@ The German paper prints the inputs in one line: “$P=10333,\ V=2/0{\cdot}08956,
 
 $$\rho=0.08958:\ R_{\rm h}=845.0506;\qquad \rho=0.08956:\ R_{\rm h}=845.24. \tag{29.363}$$
 
-This book therefore reads 845.05 as computed from 0.08958.[^297-3] The two densities differ by 2 parts in 9000, or 0.022 per cent. The difference does not touch any comparison below. No source for either density is named at the places read here, and no uncertainty is given for it. This step is a conversion of a known gas law into a unit of amount; it is not a measurement by van 't Hoff.
+This book therefore reads 845.05 as computed from 0.08958.[^297-3] The two densities differ by 2 parts in 9000, or 0.022 per cent. The difference does not touch any comparison below. No source for either density is named in the passages cited here, and no uncertainty is given for it. This step is a conversion of a known gas law into a unit of amount; it is not a measurement by van 't Hoff.
 
 In modern units, with $1\,{\rm kgf}=9.80665$ N, and with the kilogram-molecule equal to 1000 mol,
 
@@ -2084,7 +2084,7 @@ printed 13.2. Van 't Hoff then wrote: “j'ai prié M. Pettersson de vouloir bie
 
 **Measurement equation and uncertainty.** The method and the equation of Pettersson's measurement are not given on the page, and no publication of it was searched for. The three values have mean 12.94 and a standard error of the mean of 0.055 (a modern estimate from the reported values). The mean lies 0.26 below the predicted 13.2, which is 2 per cent.
 
-**Inference and limits.** This is the one number in these comparisons that was stated before it was measured. The test was not blind: Pettersson knew the expected value. The letter is known here only from the printed extract. The German paper repeats the result, saying that the expected figure was found, “im Mittel 12·94” (“on average 12.94”, this book's translation).
+**Inference and limits.** This is the one number in these comparisons that was stated before it was measured. The test was not blind: Pettersson knew the expected value. The letter is known here only from the printed extract. The German paper repeats the result, saying that the expected figure was found, “im Mittel 12·94” (“on average 12.94”, this book's translation); there the predicted value is printed as 13, not 13.2.
 
 ### Consequence
 

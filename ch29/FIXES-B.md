@@ -85,3 +85,12 @@ The 1 blocking and 2 non-blocking items were confirmed and applied.
 | 6b | Page image of leaf n532 (title page). | The title-page link now ends in n532. |
 
 Last run: ep296_wall.py, solutions.py, add_figures.py and chapter_checks.py pass on a new preview.
+
+## Review B2, items added after the first repair (applied by the team lead)
+
+| Item | Decision | Repair |
+|---|---|---|
+| 6c | Not opened again; rests on the reviewer's image of Stockholm p. 11. | As proposed. |
+| 6d | Confirmed on the image of *Zeitschrift* p. 488. | As proposed. |
+| 7a | Confirmed on the image of *Zeitschrift* p. 497. | As proposed. |
+| 7b | Confirmed. | As proposed. |
