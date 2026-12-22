@@ -367,7 +367,7 @@ The numbers of exercises 1 to 6 and 8 were computed for this plan. The writers c
 
 ## 9. Gaps and decisions
 
-**Not opened (the item exists; no agent of this chapter read it).** Bartoli's memoir of 1876 (only copy found at HathiTrust, which refuses scripts; read in the reprint of 1884). Kirchhoff's note in the Monatsberichte, December 1859 (read in the reprint of 1898). Maxwell's *Treatise*, Art. 792 (cited as Boltzmann cites it). W. A. Michelson 1887; H. F. Weber 1888; Wüllner's textbook; Beckmann's dissertation of 1898; Rubens 1899; Thiesen 1900 after p. 66; Planck's papers on resonators of 1895 and 1896, on which the relation $u_\nu=8\pi\nu^2U/c^3$ is built. Boltzmann's third note was read in the reprint of 1909.
+**Not opened (the item exists; no agent of this chapter read it).** Bartoli's memoir of 1876 (only copy found at HathiTrust, which refuses scripts; read in the reprint of 1884). Kirchhoff's note in the Monatsberichte, December 1859 (read in the reprint of 1898). Maxwell's *Treatise*, Art. 792 (cited as Boltzmann cites it). W. A. Michelson 1887; H. F. Weber 1888; Wüllner's textbook; Beckmann's dissertation of 1898; Rubens 1899; Thiesen 1900 after p. 66; Planck's papers on resonators of 1895 and 1896 (opened since then, see `ch33-late.md` section 1: they give the resonator and its damping; the relation $u_\nu=8\pi\nu^2U/c^3$ is built in 1899). Boltzmann's third note was read in the reprint of 1909.
 
 **Known only from the prints.** The letters of Wien and Paschen of 1896: both authors report them; the letters were not opened.
 
