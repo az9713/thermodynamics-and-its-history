@@ -124,6 +124,34 @@ def one_equation():
     save(fig, "one-equation.svg")
 
 
+def pipe_enrichment():
+    d = section("ep324_separation")
+    pipe, ex = d["pipe"], d["ex"]
+    twelve, eight = ex[:4], ex[4:]
+    assert abs(mean(twelve) - 2.62) < 0.005 and abs(mean(eight) - 3.475) < 0.001 and len(ex) == 6
+    assert abs(pipe(0.019)[2] - 9.9) < 0.05 and abs(pipe(1)[2]) < 1e-9
+    fig, ax = figure(5.0)
+    f = np.logspace(np.log10(0.012), 0, 200)
+    ax.semilogx(f, [pipe(v)[2] for v in f], color=ORANGE, lw=2)
+    for values, style_, color, text, va in ((eight, "--", TEAL, "eight pipes: mean", "bottom"),
+                                            (twelve, ":", TEXT, "twelve pipes: mean", "top")):
+        ax.axhline(mean(values), color=color, ls=style_, lw=1.3)
+        ax.text(0.95, mean(values) + (0.12 if va == "bottom" else -0.12), f"{text} {mean(values):.4g} mg",
+                ha="right", va=va, fontsize=9.5, color=color)
+    # the runs did not measure the fraction left: they stand at the margin, not on the curve
+    for values, marker, color in ((twelve, "o", TEXT), (eight, "s", TEAL)):
+        ax.plot([0.0135] * len(values), values, marker, color=color, mfc="none", ms=7, mew=1.4)
+    ax.text(0.015, 6.3, "six measured\nexcesses (their\nfraction left was\nnot measured)", fontsize=9.5, va="bottom")
+    ax.plot(0.019, pipe(0.019)[2], "D", color=ORANGE, ms=8)
+    ax.text(0.022, pipe(0.019)[2], "ideal pores, 2 per cent\nof the air collected: 9.9 mg", fontsize=9.5, va="center")
+    ax.set_xlim(0.012, 1)
+    ax.set_ylim(0, 11)
+    ax.set_xticks([0.02, 0.1, 0.5, 1], ["0.02", "0.1", "0.5", "1"])
+    ax.set_xlabel("fraction f of the nitrogen left in the pipe (log scale)")
+    ax.set_ylabel("excess of weight in one globe  (mg)")
+    save(fig, "pipe-enrichment.svg")
+
+
 def sound_column():
     d = section("ep325_sound")
     l_air, l_ar = 19.60, mean(d["readings"])
@@ -239,7 +267,7 @@ def group_places():
     save(fig, "group-places.svg")
 
 
-DRAW = (globe_dummy, two_nitrogens, one_equation, sound_column, gamma_share, argon_window, group_places)
+DRAW = (globe_dummy, two_nitrogens, one_equation, pipe_enrichment, sound_column, gamma_share, argon_window, group_places)
 
 
 def main():
