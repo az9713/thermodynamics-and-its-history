@@ -24,6 +24,15 @@ v = dict(Cl=54, Br=55, I=55, NO3=48, ClO3=43, Ac=26, OH=143)
 # junction of 1:1 salt, (t+ - t-) RT/F ln
 tp = lambda a, b: u[a] / (u[a] + v[b])
 
+# p0 at 0 C and the p.139 ceiling (1 n against 1/1000 n, (u-v)/(u+v) = 1)
+near(K * 273, .02347, 2e-5)
+near(K * 273 * ln(1000), .162, 5e-4)
+near(K * 291 * ln(1000), .173, 5e-4)
+near(1000 * rt(291), 25.08, .005)
+near(100 * .001 / .0069, 14, .5)
+near(100 * .001 / .0027, 37, .1)
+near(K * 291 * 2 * .527 * 2.302, .06072, 5e-6)
+
 # liquid chains, pp.142-145: E = (RT/F)(2(n2 - n1)) ln(p1/p2) with anion transport numbers n
 n1, n2 = 0.505, 0.346                           # AgClO3, AgO3SC6H5
 for p1p2, obs, pred_print in ((10, .0146, .0183), (5, .0101, .0128)):

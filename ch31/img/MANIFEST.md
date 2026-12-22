@@ -2,7 +2,7 @@
 
 Portraits, a town map, title pages, figures and printed pages. Each file is a JPEG, quality 85, longest side 1,900 px or less, not upscaled. Each file was opened and compared with its row on 2026-12-22. Page numbers are printed page numbers. "Leaf" is the number in the archive.org page address.
 
-The "sim_" items (Internet Archive, from microfilm) carry no rights statement. Their basis is the death year of the author, or the year of publication. Black film margins were cut off; no other change was made except the size.
+The "sim_" items (Internet Archive, from microfilm) carry no rights statement. Their basis is the death year of the author, or the year of publication. Black film margins were cut off. On the two *Nature* pages and on p. 72 of the *Annalen* a strip of the facing page was also cut. No other change was made except the size.
 
 ## 31.1 Halle, 1891
 
@@ -10,13 +10,14 @@ The "sim_" items (Internet Archive, from microfilm) carry no rights statement. T
 |---|---|---|---|---|
 | zpc-1891-p647-planck-halle.jpg (1252 × 1900) | p. 647: the title of Planck's lecture and the line that dates it, Halle, 24 September 1891. | [archive.org `sim_zeitschrift_physikalische_chemie_1891_8`, leaf 654](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1891_8) | M. Planck (1947), *Z. phys. Chem.* 8, 1891. | PD by age (since 2018). No rights field. |
 | clausius-vol3-1889-title.jpg (1258 × 1900) | Title page of vol. 3 of Clausius's *Mechanische Wärmetheorie*: "herausgegeben von Dr. Max Planck und Dr. Carl Pulfrich", 1889–1891. | [archive.org `diemechanischew04claugoog`, leaf 9](https://archive.org/details/diemechanischew04claugoog) | R. Clausius (1888); editors M. Planck (1947), C. Pulfrich (1927); 1889–1891. | Item: NOT_IN_COPYRIGHT. Google scan (allowed by W1b). |
+| planck-mueller-1885.jpg (800 × 1230) | Planck, head and shoulders, October 1885, aged 27. A card from the album given to Weierstrass. Name of the sitter: the Commons file title and Wikidata Q106580730. | [Commons, File:Das Fotoalbum für Weierstraß 032 (Max Planck).jpg](https://commons.wikimedia.org/wiki/File:Das_Fotoalbum_f%C3%BCr_Weierstra%C3%9F_032_(Max_Planck).jpg) | Friedrich Müller, Munich (Wikidata Q106580730 quotes the card: "Friedr. Müller. MÜNCHEN."; death year 1917 from the Commons tag). October 1885. | PD-old-auto-expired, deathyear 1917. Source is 800 px wide. The studio name is not visible on the crop. The full album page on Commons names no author. Scanned from a book of 1994. |
 
 ## 31.2 Munich and Berlin, 1894 to 1895
 
 | File (size) | What the reader must see | Source | Maker (death year) and date | Licence stated / basis, caveat |
 |---|---|---|---|---|
 | kirchhoff-waerme-1894-title.jpg (1198 × 1900) | Title page of Kirchhoff's *Vorlesungen über die Theorie der Wärme*, "herausgegeben von Dr. Max Planck", Leipzig 1894. The library stamps and pencil notes are on the scanned copy. | [archive.org `rcin.org.pl.WA35_14012_5266_Vorlesungen_73731`, leaf 6](https://archive.org/details/rcin.org.pl.WA35_14012_5266_Vorlesungen_73731) | G. Kirchhoff (1887); ed. M. Planck (1947); 1894. | Item rights field: "Public Domain". The image carries the mark "www.rcin.org.pl"; it was not removed. No other terms of the holder were read. |
-| kirchhoff-waerme-1894-p145.jpg (1191 × 1900) | p. 145: the probability that two molecules are in a region G of the 12 variables, written as a product of f with f. This is the step that the dispute is about. | [archive.org `rcin.org.pl.WA35_14012_5266_Vorlesungen_73731`, leaf 158](https://archive.org/details/rcin.org.pl.WA35_14012_5266_Vorlesungen_73731) | G. Kirchhoff (1887); ed. M. Planck (1947); 1894. | As above. |
+| kirchhoff-waerme-1894-p145.jpg (1191 × 1900) | p. 145: the probability that two molecules are in a region G of the 12 variables, written as a product of f with f. This is the start of the derivation of pp. 145–148 that the dispute is about. The page is about a pair before its collision. | [archive.org `rcin.org.pl.WA35_14012_5266_Vorlesungen_73731`, leaf 158](https://archive.org/details/rcin.org.pl.WA35_14012_5266_Vorlesungen_73731) | G. Kirchhoff (1887); ed. M. Planck (1947); 1894. | As above. |
 | annalen-1895-p221-planck-admission.jpg (1142 × 1900) | p. 221: Planck writes "Den Boltzmann'schen Einwand habe ich mir seinerzeit ebenfalls gemacht". | [archive.org `sim_annalen-der-physik_1895_55_5`, leaf 220](https://archive.org/details/sim_annalen-der-physik_1895_55_5) | M. Planck (1947), 1895. | PD by age (since 2018). |
 
 ## 31.3 Oxford, Dublin and Vienna, 1894 to 1895
@@ -24,13 +25,14 @@ The "sim_" items (Internet Archive, from microfilm) carry no rights statement. T
 | File (size) | What the reader must see | Source | Maker (death year) and date | Licence stated / basis, caveat |
 |---|---|---|---|---|
 | nature-1894-p617-culverwell-question.jpg (1280 × 1866) | p. 617, 25 October 1894: the letter of Edw. P. Culverwell, Trinity College, Dublin, with the question "Will some one say exactly what the H-theorem proves?" (left column foot and right column). | [archive.org `sim_nature-uk_1894-10-25_50_1304`, leaf 4](https://archive.org/details/sim_nature-uk_1894-10-25_50_1304) | E. P. Culverwell (1931, from the dates 1855–1931 on a Commons book record); 1894. | PD by age (since 2002). Other letters on the same page are by other writers. |
+| dublin-meyers-map-1890.jpg (1900 × 1247) | Plan of Dublin, 1:120000. The legend lists Trinity College, from which Culverwell wrote. It shows the town, not the college buildings. | [Commons, File:Dublin MKL Bd. 5 1890 (128667576).jpg](https://commons.wikimedia.org/wiki/File:Dublin_MKL_Bd._5_1890_(128667576).jpg) | Not named; *Meyers Konversations-Lexikon*, vol. 5, 1890. | Commons: "Public domain" (the file list; same series as the Lübeck plan). Publication year documented. |
 | nature-1895-p415-boltzmann-schuetz.jpg (1336 × 1873) | p. 415, 28 February 1895: the dice, and the paragraph that begins "I will conclude this paper with an idea of my old assistant, Dr. Schuetz". Signed Ludwig Boltzmann. | [archive.org `sim_nature-uk_1895-02-28_51_1322`, leaf 6](https://archive.org/details/sim_nature-uk_1895-02-28_51_1322) | L. Boltzmann (1906), 1895. | PD by age. |
 
 ## 31.4 Vienna, 1895
 
 | File (size) | What the reader must see | Source | Maker (death year) and date | Licence stated / basis, caveat |
 |---|---|---|---|---|
-| boltzmann-stockmann.jpg (791 × 1298) | Portrait of Boltzmann on a studio card "N. Stockmann, Wien, IX Währingerstr. 18". A handwritten line reads "Ludwig Boltzmann geboren in Wien 1844"; the writer of the line is not known. Name of the sitter: the line on the card and the Turin Academy record on Commons. | [Commons, File:Ludwig Boltzmann, da 1855 a 1900 - Accademia delle Scienze di Torino 0137.jpg](https://commons.wikimedia.org/wiki/File:Ludwig_Boltzmann,_da_1855_a_1900_-_Accademia_delle_Scienze_di_Torino_0137.jpg) | Nikolaus Stockmann (1905, from the Commons licence tag). Date not established (Commons: "1855 to 1900"). | PD-old-auto-expired. Source is 791 px wide. Not the Bude card of ch24 or the Fenzl print of ch28. |
+| boltzmann-stockmann.jpg (791 × 1298) | Portrait of Boltzmann on a studio card "N. Stockmann, Wien, IX Währingerstr. 18". A handwritten line reads "Ludwig Boltzmann geboren in Wien 1844"; the writer of the line is not known. Name of the sitter: the line on the card and the Turin Academy record on Commons. | [Commons, File:Ludwig Boltzmann, da 1855 a 1900 - Accademia delle Scienze di Torino 0137.jpg](https://commons.wikimedia.org/wiki/File:Ludwig_Boltzmann,_da_1855_a_1900_-_Accademia_delle_Scienze_di_Torino_0137.jpg) | Nikolaus Stockmann (1905, from the Commons licence tag). Date not established (Commons: "1855 to 1900"). | PD-old-auto-expired. Source is 791 px wide. **Doubt:** the Fenzl lithograph of 1898 in ch28 shows the same pose, face and coat, and looks drawn after this photograph (compared by eye). A different object, the same picture; the lead decides. |
 | gastheorie-1896-title.jpg (1183 × 1900) | Title page of *Vorlesungen über Gastheorie*, I. Theil, Leipzig, Barth, 1896. | [Commons, File:Boltzmann, Ludwig – Theorie der Gase mit einatomigen Molekülen, deren Dimensionen gegen die mittlere weglänge Verschwinden, 1896 – BEIC 10990650.jpg](https://commons.wikimedia.org/wiki/File:Boltzmann,_Ludwig_–_Theorie_der_Gase_mit_einatomigen_Molekülen,_deren_Dimensionen_gegen_die_mittlere_weglänge_Verschwinden,_1896_–_BEIC_10990650.jpg) | L. Boltzmann (1906), 1896; scan BEIC. | Commons: "Public domain". |
 | gastheorie-1896-p21.jpg (1183 × 1900) | p. 21: the definition of "molekular-ungeordnet" and the passage to disorder "höchst wahrscheinlich" in a short time. | [archive.org `vorlesungenber01bolt`, leaf 33](https://archive.org/details/vorlesungenber01bolt) | L. Boltzmann (1906), 1896. | Item: NOT_IN_COPYRIGHT. |
 
@@ -43,7 +45,7 @@ The "sim_" items (Internet Archive, from microfilm) carry no rights statement. T
 | zpc-1895-p305-ostwald-lecture.jpg (1287 × 1900) | p. 305: Ostwald, "Die Ueberwindung des wissenschaftlichen Materialismus", Lübeck, 20 September 1895. | [archive.org `sim_zeitschrift_physikalische_chemie_1895_18`, leaf 314](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1895_18) | W. Ostwald (1932), 1895. | PD by age (since 2003). |
 | ostwald-1903.jpg (1163 × 1900) | Ostwald seated at a desk, with the printed line "Verlag von Wilhelm Engelmann, Leipzig" and the signature. The portrait is of 1903, eight years after Lübeck. | [Commons, File:Wilhelm Ostwald 01.jpg](https://commons.wikimedia.org/wiki/File:Wilhelm_Ostwald_01.jpg) | Not named; published in *Z. phys. Chem.* 46, 1903 (Commons). | Commons: "PD-old". Anonymous with a documented publication year; the volume was not opened here to check that it holds this plate. Name of the sitter: signature and Commons. |
 | annalen-1896-p39-boltzmann-energetik.jpg (1162 × 1900) | p. 39: Boltzmann, "Ein Wort der Mathematik an die Energetik". | [archive.org `sim_annalen-der-physik_1896_57_1`, leaf 50](https://archive.org/details/sim_annalen-der-physik_1896_57_1) | L. Boltzmann (1906), 1896. | PD by age. |
-| annalen-1896-p72-planck-energetik.jpg (1238 × 1900) | p. 72: Planck, "Gegen die neuere Energetik". | [archive.org `sim_annalen-der-physik_1896_57_1`, leaf 83](https://archive.org/details/sim_annalen-der-physik_1896_57_1) | M. Planck (1947), 1896. | PD by age (since 2018). |
+| annalen-1896-p72-planck-energetik.jpg (1151 × 1900) | p. 72: Planck, "Gegen die neuere Energetik". | [archive.org `sim_annalen-der-physik_1896_57_1`, leaf 83](https://archive.org/details/sim_annalen-der-physik_1896_57_1) | M. Planck (1947), 1896. | PD by age (since 2018). |
 
 ## 31.6 Paris and Berlin, 1889 to 1895
 
@@ -80,11 +82,10 @@ The "sim_" items (Internet Archive, from microfilm) carry no rights statement. T
 | Register I1 (Fenzl), I2 (Bude), I9 (van 't Hoff and Ostwald) | Already in ch28, ch24, ch29. The Weierstrass album crop of Boltzmann is the Bude card. |
 | Register I3, I5, I6, I12, I14 | Anonymous; plan section 9, decision 5. |
 | Planck, Dührkoop, about 1910 | Already in ch30 (`planck-duhrkoop-1910.jpg`). |
-| Planck, October 1885, Weierstrass album (File:Das Fotoalbum für Weierstraß 032 (Max Planck).jpg) | Photographer not named; no printed publication before 1994. The crop's tag gives "deathyear 1917", the full page's file names no author. The lead may decide otherwise (see decision 5). |
 | Planck, Bain News Service (LoC) | United States basis only. |
 | Helmholtz portraits | Printed in earlier chapters. |
 | Ostwald-Klamroth.jpg (311 px) | Small; the 1903 plate is used. |
-| Photochroms: University of Vienna (LCCN2002708401), Trinity College Dublin (LCCN2002717401) | Publisher's print, no exact year; the Dublin file is tagged PD-1923 (United States). |
+| Photochroms: University of Vienna (LCCN2002708401), Trinity College Dublin (LCCN2002717401) | Publisher's print, no exact year (Detroit catalogue 1905); both file pages carry PD-1923 (United States). |
 | Lübeck photographs of the Norwegian National Library, 1895 to 1898 | Photographer not named, no publication year; tag PD-Norway50. |
 | Map "Vienna MKL Bd. 16 1890" | Environs of Vienna; does not show the institute. |
 | Lübeck hall (Haupt-Turnhalle) | From the lives report: no maker, no publication year. |
@@ -93,4 +94,4 @@ The "sim_" items (Internet Archive, from microfilm) carry no rights statement. T
 
 ## Not found
 
-Searched on Wikimedia Commons only (file search and, for Planck, Poincaré, Ostwald, the category lists): no family picture of any person of the chapter with a named maker; no portrait of Zermelo, Culverwell or Burbury that can be used; no period picture of the institute in Türkenstrasse, of Halle 1891, of Oxford 1894 or of Lincoln's Inn that names a maker and fits. No Planck portrait of the 1890s that meets the rules. This is not proof that none exists.
+Searched on Wikimedia Commons only (file search and some category lists): no family picture of a person of the chapter with a named maker; no portrait of Zermelo (category read: two files, one with a Getty credit, one of 1914), Culverwell or Burbury that can be used; no period picture of the institute in Türkenstrasse, of Halle 1891, of Oxford 1894 or of Lincoln's Inn that names a maker and fits. The search server answered "too busy" to some queries, and errors were not shown in the first runs, so an empty result there is weak. This is not proof that no image exists.
