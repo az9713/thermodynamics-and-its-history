@@ -4,7 +4,7 @@
 
 In March 1900 Max Planck had a relation, a rule and a gap. The relation gives the density of cavity radiation of one frequency from the mean energy $U$ of a small resonator of that frequency (33.421). The rule is the definition of temperature: $1/T$ is the slope $dS/dU$ of the entropy of the resonator. The gap is the entropy $S(U)$ itself. The second law asks that it be concave and does not say more (§33.9).
 
-One function was in use. It leads to the distribution formula of 1896 (33.241), and in Charlottenburg this formula drifted as the waves grew longer (§33.6). In June 1900 the *Philosophical Magazine* printed two pages by Lord Rayleigh on the same formula: “viewed from the theoretical side the result appears to me to be little more than a conjecture.”[^340-1]
+One function was in use. It leads to the distribution formula of 1896 (33.241), and in Charlottenburg this formula drifted as the waves grew longer (§33.6). In June 1900 the *Philosophical Magazine* printed two pages by Lord Rayleigh on the same formula. Seen from the side of theory, he wrote, it was hardly more than a guess.[^340-1]
 
 A resonator is not the only body with an entropy. Boltzmann had found in 1877 that the entropy of a gas goes with the logarithm of a number of arrangements (§§28.4 to 28.6). A gas has molecules to arrange. For a resonator in a field of radiation it is not evident what there is to count.
 

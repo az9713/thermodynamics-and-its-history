@@ -14,6 +14,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $L$, $V$, $c_s$, $x$ | Side (cm) and volume (cm³) of the cube; speed of sound; a point in the space of the whole numbers. |
 | $N(R)$, $R$, $h$, $dN$ | Number of triples; radius and thickness of the shell, in units of the lattice ($h$ is not Planck's constant here); number of modes in a band. |
 | $\psi$, $c_1$, $c_2$, $x$ | Function of (33.181); constants of the forms of Wien and Rayleigh ($c_2$ in cm·degree); variable of the integral (34.6). |
+| $d$, $t$, $p$, $q$, $r$, $\mu$ | Sign of a differential; time (s); in the print, the three whole numbers of a mode; after a number, the micrometer. |
 
 ### §34.2
 
@@ -24,6 +25,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $C$, $c$, $\mu$, $\nu$ | Constants of (34.61); $c$ is not the speed of light; $\mu$ and $\nu$ are two exponents, and $\nu$ is not a frequency. After a number, μ is the micrometer. |
 | $D$, $G$, $\alpha(\lambda)$, $w(\lambda)$ | Deflection of the galvanometer; a constant of scale; correction for absorption in the prism; factor to unit wavelength. |
 | $x$, $y$, $s$, $\psi$, $g$, $\Gamma$, $c_{\rm loc}$ | $x=\lambda T$; $y=c/(\lambda T)^\nu$; $s=1/T$; a function of $x$; an auxiliary function; Euler's Gamma function; the local constant of (34.70). |
+| $d$, $\theta$ | Sign of a differential; in the product $\lambda\theta$, Rayleigh's letter for the temperature. |
 
 ### §34.3
 
@@ -35,6 +37,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $u_\nu$, $u_\lambda$, $g$, $A$, $E$, $C$, $c_1$, $c_2$ | Energy densities; function of (33.181); constant of (34.122); intensity on a free scale and its constant; constant of Hettner's formula; constant of the exponent (cm·degree). |
 | $z$, $y$, $\Sigma$ | $z=\beta/\kappa T$ in part 4; $y=U/\beta$ in part 5 and $U/\nu$ in part 6; function of $U/\nu$. |
 | $p$, $q$, $F_p$, $w$, $x$, $M$ | Exponents, functions and variables of the comparison family in part 9. |
+| $d$, $f$ | Sign of a differential; a function, in $S=f(U/\nu)$. |
 
 ### §34.4
 
@@ -47,6 +50,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $C$, $c$, $\mu$, $\nu$, $\psi$ | Constants of a formula ($c$ is that of the exponent, μ·degree); exponents 4 and 1.3; function of the displacement law. |
 | $x$, $u$, $g$, $h$ | $x=c/\lambda T$ or $\lambda T$; $u=x/2$, and in (34.191) $u=c/\lambda$; two auxiliary functions of the proof of (34.188). |
 | $\beta_T$, $R(u)$, $p(z)$ | $1/293-1/T$; ratio of (34.191); an auxiliary function. |
+| $d$, $\delta$ | Sign of a differential; in Solution 34.4, a small remainder (degrees). |
 
 ### §34.5
 
@@ -59,6 +63,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $\lambda$, $J$, $W(\mathbf w)$, $w_j$, $M$, $Y$, $p(P)$, $s$ | In part 4, $\lambda$ is Boltzmann's number of energy units; total number of complexions; number of one row; occupation numbers; the largest $W$; number of rows; number of partitions; an auxiliary number. |
 | $C$, $g(x)$, $F$, $\kappa$ | $\binom{N+P}{N}$; $(1+x)\ln(1+x)-x\ln x$; the function to be made largest; the common slope (1/erg). |
 | $\Pr(n)$, $n$, $c_1$, $c_2$ | Probability that one resonator has $n$ elements; constants of the formula of October. |
+| $d$, $i$, $j$, $\mu$ | Sign of a differential; summation indices; after a number, the micrometer. |
 
 ### §34.6
 
@@ -71,6 +76,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $a$, $b$ | Planck's constants of May 1899, and in the proof on whole numbers of complexions two whole numbers. |
 | $f(W)$, $n$, $m$ | Entropy as a function of the probability; whole numbers. |
 | $f$, $\dot f$, $p$, $K$, $L$, $\sigma$ | Dipole moment and its rate; impulse $L\dot f$ (print: $g$); constants of (33.423); logarithmic decrement. |
+| $d$, $g$, $x$ | Sign of a differential; $g(x)=(1+x)\ln(1+x)-x\ln x$ of §34.5; its variable. |
 
 ### §34.7
 
@@ -83,6 +89,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $u_\nu$, $u$, $u_1$, $\zeta(4)$, $x$, $y$ | Densities per unit frequency, in all, and at 1 degree; the sum $\sum n^{-4}$; $h\nu/kT$ or $c_2/\lambda T$; variable of a Fourier series. |
 | $E_\lambda$, $c_2$, $g$, $\varphi$, $x_m$ | Intensity per wavelength; $ch/k$; $x^5/(e^x-1)$; $(1-x/5)e^x$; its root 4.965114. |
 | $X$, $r$, $\Delta_4$, $a$, $b$ | $k^4/h^3$; $h/k$; $373^4-273^4$; in part 10, Planck's constants of 1899. |
+| $B_1$, $B_2$, $n$ | Kurlbaum's two bolometers; index of a sum. |
 
 ### §34.8
 
@@ -94,6 +101,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $\mathfrak P$, $\mathfrak P_0$, $\mathfrak R_0$, $\Omega$ | Numbers of complexions of velocities and of resonators; $\Omega=\ln\mathfrak P$. |
 | $E$, $E_g$, $E_r$, $T_r$, $F$, $\kappa$ | Energy in all, of the gas and of the resonators; temperature in the radiation law; the function to be made largest; $d\ln\mathfrak R_0/dE_r$. |
 | $N$, $m_{\rm H}$, $M$, $\lambda_m$ | In the quotation from Meyer's book a number of molecules in 1 cm³; mass of the hydrogen atom; emission of §34.7; wavelength of the maximum. |
+| $d$ | Sign of a differential. |
 
 ## Not found
 

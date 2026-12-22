@@ -25,8 +25,8 @@ engine.ANCHORS = {
     'vdpg-1900-p170-curves.jpg': '#### 4. The failure',
     'vdpg-1900-p171-observed-computed.jpg': '<#### 5. A test that needs no scale',
     'charlottenburg-hochschule-1892-front.jpg': '### Situation',
-    'charlottenburg-hochschule-1892-hall.jpg': '### Work',
-    'warburg-pape-study-c1903.jpg': '### Situation',
+    'charlottenburg-hochschule-1892-hall.jpg': '### Situation',
+    'warburg-pape-study-c1903.jpg': '~On Friday, 19 October 1900',
     'vdpg-1900-p181-minute-19-october.jpg': '### Consequence',
     'vdpg-1900-p202-planck-formula-paper.jpg': '#### 1. The result, and its premises',
     'vdpg-1900-p204-formula.jpg': '#### 5. The second integration',
@@ -44,9 +44,6 @@ engine.ANCHORS = {
     'annalen-1901-p561-energy-element.jpg': '#### 5. Why the element is proportional to the frequency',
     'planck-1906-title.jpg': '#### 8. The book of 1906',
     'planck-1906-p154.jpg': '### Consequence',
-    'guttstadt-1886-p137-institute-site-plan.jpg': '### Situation',
-    'guttstadt-1886-p146-institute-floor-plans.jpg': '### Work',
-    'guttstadt-1886-p148-institute-section.jpg': '<#### 3. One constant in two units',
     'annalen-1898-p759-kurlbaum.jpg': '#### 3. One constant in two units',
     'vdpg-1900-p244-molecules.jpg': "#### 3. Planck's step: one factor",
     'vdpg-1900-p245-elementary-charge.jpg': '#### 6. How accurate?',
@@ -56,8 +53,10 @@ engine.ANCHORS = {
     'thomson-electrician-1896.jpg': "<#### 8. Boltzmann's answer",
     'vdpg-1901-p76-election.jpg': "#### 8. Boltzmann's answer",
 }
-# In img/ and in the manifest, but to be placed only if the text names the person.
-UNPLACED = set()
+# In img/ and in the manifest, but not placed: no section names the university physics institute
+# on the Reichstagufer or work done in it.
+UNPLACED = {"guttstadt-1886-p137-institute-site-plan.jpg", "guttstadt-1886-p146-institute-floor-plans.jpg",
+            "guttstadt-1886-p148-institute-section.jpg"}
 
 # An anchor "~words" means: before the one paragraph that begins with these words.
 _position = engine.position
@@ -75,7 +74,8 @@ engine.position = position
 NAME = engine.NAME
 # The manifest's link labels name archive files; the reader gets the name of the collection.
 HOSTS = (("archive.org/", "Internet Archive"), ("commons.wikimedia.org/", "Wikimedia Commons"),
-         ("loc.gov/", "Library of Congress"))
+         ("loc.gov/", "Library of Congress"),
+         ("digilib.bbaw.de/", "BBAW digital library"))
 
 
 def manifest(folder=None):

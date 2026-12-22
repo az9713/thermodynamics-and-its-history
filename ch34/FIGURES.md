@@ -120,3 +120,7 @@ The [plotting program](../code/ch34/figures.py) takes the data from the section 
 ## Open
 
 - The 34.1 figure shows the count with two whole numbers, not the solid octant of the plan: a solid drawing of the points cannot be read at 390 px.
+
+## Images not placed
+
+The three plans of the Berlin university physics institute (Guttstadt 1886: `guttstadt-1886-p137-institute-site-plan.jpg`, `guttstadt-1886-p146-institute-floor-plans.jpg`, `guttstadt-1886-p148-institute-section.jpg`) are not in the chapter. No section names that institute or work done in it. The files and their manifest rows stay.
