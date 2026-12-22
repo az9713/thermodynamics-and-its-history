@@ -18,6 +18,17 @@ This file gives the current state and the next step. It does not repeat the evid
 4. Evidence standard, taken from the Carroll project ("Similarity does not prove influence"): each relation needs one source and one short quote, with a label. The labels are: document of the time, later recollection, historian's argument.
 5. **The episodes of a chapter must not read as disjointed.** The user wrote on 2026-12-09, when accepting the plan of chapter 17: "do not make the 8 episodes read like disjointed." The design for it (6 rules and 1 check; the main agent's interpretation) is `CH17-PLAN.md` section 10. Apply it to each chapter.
 
+## RESUMED 2026-12-21: read this block first
+
+The user asked to complete chapters 28 and 29 ("spin up at most 5 agents", "continue until chapters 28 and 29 are complete"). The pause below is ended for these two chapters only. The agent table and stop points below are history.
+
+- The drafts and the chapter 29 source files are in git since `a3415a7`. `.ignore/step6/ch29/` is force-added.
+- Five agents in total, reused for all stages: `ch28-proofs` (opus; 28.3, 28.5, 28.6, 28.8), `ch28-story` (sonnet; 28.1, 28.2, 28.4, 28.7), `ch29-osmotic`, `ch29-measure`, `ch29-lives` (sonnet; one S6b report each).
+- Depth: the long form of chapters 1 to 24 (decision of the main session; the user did not choose). No text only for length.
+- Reviews are crossed: chapter 29 agents review chapter 28, chapter 28 agents review chapter 29.
+- Only the main session commits and edits this file. S6c of chapter 29 runs after its four reports are COMPLETE. Join 28.8 to 29.1 after 28.8 is final.
+- Reader text of both chapters has no working names, ledger ids or "program ... PASS". New pages must fit a 390 px screen.
+
 ## Resumed 2026-12-19: start here
 
 **The user paused all book work. All three agents active at the time were interrupted. Resume only when the user asks.** Chapters 1–27 are complete through review and repair. The latest book commit pushed to `origin/main` was `cd0a370`. The current stop points below supersede the older chapter 25 pause and next-task notes.
