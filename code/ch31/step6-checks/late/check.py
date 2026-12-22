@@ -105,4 +105,14 @@ dS = Rg * log((v + dv) / v)
 assert abs(temp * dS - Rg * temp / v * dv) < 1e-11
 # --- p.52: the analogous conclusion s = dp/dT = R/v is not the entropy cv ln T + R ln v
 assert abs((cv * log(temp) + Rg * log(v)) - Rg / v) > 0.1
+# --- Ehrenfest 1907, p.313: urn with N balls, D = |P - Q|
+from math import comb
+from fractions import Fraction as F
+N = 100
+w = lambda D: comb(N, (N + D) // 2)
+for D in (2, 20, 80, 96):
+    assert F(w(D), w(D + 2)) == F(N + D + 2, N - D)            # eq. (8)
+    pd, pu = F(N + D, 2 * N), F(N - D, 2 * N)                  # eq. (6)
+    assert (pd*pd)/(pd*pu) == F(N + D, N - D) and (pu*pu)/(pd*pu) == F(N - D, N + D)   # eq. (7)
+assert F(w(96), w(98)) == F(198, 4)
 print("PASS")

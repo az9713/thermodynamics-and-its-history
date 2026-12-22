@@ -58,9 +58,27 @@ for _ in range(100):
     out = Mx @ np.r_[v, w]
     assert np.isclose((out[:3] - out[3:]) @ n, -((v - w) @ n))
 
+# unequal masses: the map is its own inverse, so |det| = 1; momentum and energy are kept
+for _ in range(100):
+    n = rng.normal(size=3)
+    n /= np.linalg.norm(n)
+    N = np.outer(n, n)
+    m, m1 = rng.uniform(0.1, 10, size=2)
+    k, k1 = 2 * m1 / (m + m1), 2 * m / (m + m1)
+    Mx = np.block([[np.eye(3) - k * N, k * N], [k1 * N, np.eye(3) - k1 * N]])
+    assert np.allclose(Mx @ Mx, np.eye(6)) and abs(abs(np.linalg.det(Mx)) - 1) < 1e-9
+    v, w = rng.normal(size=3), rng.normal(size=3)
+    out = Mx @ np.r_[v, w]
+    assert np.allclose(m * out[:3] + m1 * out[3:], m * v + m1 * w)
+    assert np.isclose(m * out[:3] @ out[:3] + m1 * out[3:] @ out[3:], m * v @ v + m1 * w @ w)
+
 # 4. Collision invariants. In one dimension equal masses only exchange velocities,
 #    so every function is an invariant; in two dimensions v**4 is not.
-assert abs((math.exp(1.3) + math.sin(-0.4)) - (math.sin(-0.4) + math.exp(1.3))) < 1e-15
+a_, b_, x_, y_ = sp.symbols("a_ b_ x_ y_", real=True)
+roots = sp.solve([x_ + y_ - a_ - b_, x_**2 + y_**2 - a_**2 - b_**2], [x_, y_])
+assert set(roots) == {(a_, b_), (b_, a_)}  # nothing but no change or exchange
+# October 1872 to September 1895
+assert 22.5 < (1895 + 9 / 12) - (1872 + 10 / 12) < 23
 v, w, v1, w1 = (1, 0), (-1, 0), (0, 1), (0, -1)  # head-on, turned by 90 degrees
 assert sum(q * q for q in v + w) == sum(q * q for q in v1 + w1)
 assert v[0] ** 4 + w[0] ** 4 + v[1] ** 4 + w[1] ** 4 == 2
