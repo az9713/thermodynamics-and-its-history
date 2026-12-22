@@ -10,11 +10,11 @@ On 24 September 1892 Lord Rayleigh wrote to the weekly *Nature* from Terling Pla
 
 The answer takes a physicist and a chemist, William Ramsay, a little more than two years. It needs several kinds of evidence, and each has its own premises. A balance shows that a difference exists. A separation shows that the heavier gas is a mixture. A second weighing gives the density of the part that was hidden. The speed of sound in it tells how the gas shares out heat among the motions of its molecules, and from this the two authors conclude that its molecule is a single atom. On 31 January 1895 they present the gas under the name argon. With one atom in the molecule its atomic weight is about 40, and the table of the elements in Chapter 25 has no place for that number.
 
-The second half of the chapter follows the gas into that difficulty and out of a part of it. Helium is obtained from a mineral in 1895, neon, krypton and xenon are taken from liquid air in 1898, and they stand with argon as a group. One more announced element has to be taken back. At the end two weighings test the method itself: one asks what a density means when a gas does not obey the simple gas law, the other weighs a gas of which there is hardly any.
+The second half of the chapter follows the gas into that difficulty and out of a part of it. Helium is obtained from a mineral in 1895, neon, krypton and xenon are taken from liquid air in 1898, and they stand with argon as a group. One more announced element has to be taken back. At the end two weighings test the method itself: one asks what a density means when a gas does not obey the simple gas law, the other weighs a gas of which there is hardly any. The same last section reports helium that appears in a sealed tube with radium.
 
 ### Starting quantities
 
-Chapter 6 gives Cavendish's experiment. Chapter 10 gives the rule, used in Chapter 21, that equal volumes of gases at one temperature and pressure hold equal numbers of molecules. Chapter 25 gives the periodic table and its reversed pair, tellurium and iodine. Section 20.7 gives the share of heat that goes to the translation of molecules (20.370). Section 28.7 gives the speed of sound in a gas (28.364), the dust-tube formula (28.365) and the measurement on mercury vapor. Section 28.8 gives $\gamma=1+2/f$ (28.425).
+Chapter 6 gives Cavendish's experiment. Chapter 10 gives the rule, used in Chapter 21, that equal volumes of gases at one temperature and pressure hold equal numbers of molecules. Chapter 25 gives the periodic table and its reversed pair, tellurium and iodine. Section 22.1 gives the mean speed of molecules (22.37). Section 20.7 gives the share of heat that goes to the translation of molecules (20.370). Section 28.7 gives the speed of sound in a gas (28.364), the dust-tube formula (28.365) and the measurement on mercury vapor. Section 28.8 gives $\gamma=1+2/f$ (28.425).
 
 | Symbol | Quantity | Meaning or units |
 |---|---|---|
@@ -29,12 +29,12 @@ Chapter 6 gives Cavendish's experiment. Chapter 10 gives the rule, used in Chapt
 | $l$, $l'$ | Half wavelength of sound in air; in the gas under test | mm. |
 | $\gamma$ | Ratio of specific heats, $c_p/c_v$ | A pure number. Air is taken as 1·408 in the paper. |
 | $\beta$ | Share of the heat, given at constant volume, that goes to translation | A pure number. Clausius's $K/H$. |
-| $f$ | Number of squared terms in the energy of a molecule | A pure number. In §32.1 only, the share of nitrogen that comes from ammonia is written $f_{\rm am}$. |
+| $f$ | Number of squared terms in the energy of a molecule | A pure number. In §32.4 $f$ is the fraction of nitrogen left in a pipe. The share of nitrogen that comes from ammonia is $f_{\rm am}$ (§32.1 and §32.2). |
 | $x$ | Share of molecules that are rigid pairs of atoms | A pure number. |
 | $z$ | Atoms in a molecule | 1, 2 or 3. |
 | $M$, $A$ | Molecular weight; atomic weight | On the scale with $\mathrm{O_2}=32$. |
 | $B$, $\kappa_p$ | $pv$ at half an atmosphere divided by $pv$ at one; its coefficient of pressure | A pure number; 1/atm. The paper of 1905 prints $\alpha$ for the second. |
-| $p$, $V$, $T$, $R$ | Pressure, volume, absolute temperature, gas constant | As in the earlier chapters. |
+| $p$, $V$, $T$, $R$ | Pressure, volume, absolute temperature, gas constant | As in the earlier chapters. In part 9 of §32.5, $R$ is $pv/T$ of one thermometer filling. |
 
 Three words need care. **Atmospheric nitrogen** is what stays when oxygen, water and carbonic acid are taken out of air. **Chemical nitrogen** is nitrogen made from a compound. **Monatomic** is said of a molecule with one atom; in this chapter it is always an inference, never a reading.
 

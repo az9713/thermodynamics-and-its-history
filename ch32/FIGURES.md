@@ -1,6 +1,6 @@
 # Chapter 32 figures
 
-The [source manifest](img/MANIFEST.md) records source, maker and rights of each historical image (29 images); [add_figures.py](../code/ch32/add_figures.py) holds their captions and places. 9 drawn figures are added. All figures are numbered in reading order.
+The [source manifest](img/MANIFEST.md) records source, maker and rights of each historical image (30 images); [add_figures.py](../code/ch32/add_figures.py) holds their captions and places. 9 drawn figures are added. All figures are numbered in reading order.
 
 The [plotting program](../code/ch32/figures.py) takes the data from the section scripts and checks each take. Each output was rendered at 390 px width and looked at.
 
@@ -37,7 +37,7 @@ The [plotting program](../code/ch32/figures.py) takes the data from the section 
 
 **Text alternative.** A falling curve of the share of the unknown gas against its density. Marked points: 24 May, the London bound of 4 August, the Terling residue of 6 August, Cavendish’s bound and the later density 19.9.
 
-**Caption.** Modern reconstruction. The share of 3.4 per cent on 24 May is this book’s number; Ramsay estimated 3 per cent. One weighing fixes only the product a(D − 1) = 0.0049, where D is the density in units of that of chemical nitrogen. London’s density is a lower bound, so the share is bounded from above. The Terling point takes the whole residue for the unknown gas. Cavendish’s bound rests on the premise that the bubble held all of it.
+**Caption.** Modern reconstruction. The share of 3.4 percent on 24 May is this book’s number; Ramsay estimated 3 percent. One weighing fixes only the product a(D − 1) = 0.0049, where D is the density in units of that of chemical nitrogen. London’s density is a lower bound, so the share is bounded from above. The Terling point takes the whole residue for the unknown gas. Cavendish’s bound rests on the premise that the bubble held all of it.
 
 **Data.** `ep323_mixture.py`: `delta`, `share`, `d_N`, `D_low`, `a_R`, `Dc`, `D19`. The point of 24 May uses D = 16/14, as the section does.
 
@@ -59,7 +59,7 @@ The [plotting program](../code/ch32/figures.py) takes the data from the section 
 
 ## [gamma-share.svg](fig/gamma-share.svg) (§32.5, '#### 6. Pairs among single atoms')
 
-**Text alternative.** Above, a straight line of the ratio of specific heats against the share of heat in translation, with air low and five argon values near the top. Below, the ratio against the share of rigid pairs, falling from 5/3, with the five argon values from 1.7 to 14 per cent.
+**Text alternative.** Above, a straight line of the ratio of specific heats against the share of heat in translation, with air low and five argon values near the top. Below, the ratio against the share of rigid pairs, falling from 5/3, with the five argon values from 1.7 to 14 percent.
 
 **Caption.** Modern reconstruction. Above: Clausius’s relation between the ratio and the share of heat in translation; the air value is assumed, not measured here. Below: the share of rigid pairs among single atoms that each argon ratio allows. The points lie on the curve by construction; only the ratios are measured.
 
@@ -67,7 +67,7 @@ The [plotting program](../code/ch32/figures.py) takes the data from the section 
 
 ## [argon-window.svg](fig/argon-window.svg) (§32.6, '#### 5. Pairs among single atoms')
 
-**Text alternative.** The atomic weight that follows from density 19.900 falls from 39.8 as the share of pairs grows. It lies between chlorine and potassium for shares from 1.8 to 12.1 per cent.
+**Text alternative.** The atomic weight that follows from density 19.900 falls from 39.8 as the share of pairs grows. It lies between chlorine and potassium for shares from 1.8 to 12.1 percent.
 
 **Caption.** Modern reconstruction. If the gas is single atoms with a share of pairs of the same element, the atomic weight is 2 × 19.900 / (1 + share). The weights of chlorine and potassium are those printed in the argon paper; that of calcium, 40·1, is from Ramsay’s table of 1898.
 

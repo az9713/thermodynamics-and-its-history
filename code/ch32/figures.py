@@ -108,11 +108,11 @@ def one_equation():
     ax.text(16.7, 3.2, "$a\\,(D-1) = %.4f$\nevery pair on the curve\ngives the same weighing" % delta,
             fontsize=10, va="top")
     May = 16 / 14
-    points = ((May * d_N, share(May), "o", "24 May: density 16 needs\n3.4 per cent (Ramsay\nestimated 3)", (20, -8)),
-              (d_low, a_low, ">", "London, 4 August: density\nat least 19.075,\nso at most 1.34 per cent", (38, 46)),
-              (d_R, a_R, "s", "Terling, 6 August: 0.76\nper cent, so density 23.0", (-16, -58)),
+    points = ((May * d_N, share(May), "o", "24 May: density 16 needs\n3.4 percent (Ramsay\nestimated 3)", (20, -8)),
+              (d_low, a_low, ">", "London, 4 August: density\nat least 19.075,\nso at most 1.34 percent", (38, 46)),
+              (d_R, a_R, "s", "Terling, 6 August: 0.76\npercent, so density 23.0", (-16, -58)),
               (Dc * d_N, a_C, "v", "Cavendish’s 1/120 as a bound:\ndensity at least 22.2", (6, 34)),
-              (D19 * d_N, a_19, "*", "density 19.9 (later):\n1.16 per cent", (-72, -66)))
+              (D19 * d_N, a_19, "*", "density 19.9 (later):\n1.16 percent", (-72, -66)))
     for px, a, marker, text, offset in points:
         ax.plot(px, 100 * a, marker, color=TEXT, mfc="none", ms=12 if marker == "*" else 8, mew=1.5)
         ax.annotate(text, (px, 100 * a), offset, textcoords="offset points", fontsize=9.5,
@@ -120,7 +120,7 @@ def one_equation():
     ax.set_xlim(15.6, 28)
     ax.set_ylim(0, 3.8)
     ax.set_xlabel("density of the unknown gas (oxygen = 16)")
-    ax.set_ylabel("share a of the atmospheric nitrogen  (per cent)")
+    ax.set_ylabel("share a of the atmospheric nitrogen  (percent)")
     save(fig, "one-equation.svg")
 
 
@@ -141,9 +141,9 @@ def pipe_enrichment():
     # the runs did not measure the fraction left: they stand at the margin, not on the curve
     for values, marker, color in ((twelve, "o", TEXT), (eight, "s", TEAL)):
         ax.plot([0.0135] * len(values), values, marker, color=color, mfc="none", ms=7, mew=1.4)
-    ax.text(0.015, 6.3, "six measured\nexcesses (their\nfraction left was\nnot measured)", fontsize=9.5, va="bottom")
+    ax.text(0.015, 0.15, "six measured\nexcesses (their\nfraction left was\nnot measured)", fontsize=9.5, va="bottom")
     ax.plot(0.019, pipe(0.019)[2], "D", color=ORANGE, ms=8)
-    ax.text(0.022, pipe(0.019)[2], "ideal pores, 2 per cent\nof the air collected: 9.9 mg", fontsize=9.5, va="center")
+    ax.text(0.022, pipe(0.019)[2], "ideal pores, 2 percent\nof the air collected: 9.9 mg", fontsize=9.5, va="center")
     ax.set_xlim(0.012, 1)
     ax.set_ylim(0, 11)
     ax.set_xticks([0.02, 0.1, 0.5, 1], ["0.02", "0.1", "0.5", "1"])
@@ -208,7 +208,7 @@ def gamma_share():
         rigid.annotate(label, (px, g), (5, 3), textcoords="offset points", fontsize=9.5)
     rigid.set_xlim(0, 17)
     rigid.set_ylim(1.595, 1.675)
-    rigid.set_xlabel("molecules that are rigid pairs  (per cent)")
+    rigid.set_xlabel("molecules that are rigid pairs  (percent)")
     rigid.set_ylabel("ratio of specific heats γ")
     save(fig, "gamma-share.svg")
 
@@ -230,12 +230,12 @@ def argon_window():
     ax.annotate("all single\natoms: 39.8", (0, weight(D, 0)), (0.4, 36.6), fontsize=9.5,
                 arrowprops=dict(arrowstyle="->", color=MUTED))
     ax.plot(5, weight(D, 0.05), "s", color=TEXT, mfc="none", ms=7)
-    ax.text(5.4, weight(D, 0.05) + 0.1, "5 per cent pairs:\n37.9", fontsize=9.5, va="bottom")
+    ax.text(5.4, weight(D, 0.05) + 0.1, "5 percent pairs:\n37.9", fontsize=9.5, va="bottom")
     ax.text(100 * (lo + hi) / 2 + 1, 41.0, "hatched: weight between\nchlorine and potassium", ha="center",
             va="top", fontsize=9.5)
     ax.set_xlim(0, 17)
     ax.set_ylim(34, 41.2)
-    ax.set_xlabel("molecules that are pairs  (per cent)")
+    ax.set_xlabel("molecules that are pairs  (percent)")
     ax.set_ylabel("atomic weight A  (density 19.900)")
     save(fig, "argon-window.svg")
 

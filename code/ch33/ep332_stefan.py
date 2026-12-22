@@ -123,4 +123,9 @@ assert abs(corr(2.84) - 760) < 2 and abs(corr(2.80) - 660) < 3 and abs(corr(2.90
 # pp. 425-427, Sun
 for H0, T in [(0.4, 5586), (0.04, 10147)]:
     assert abs(273 * (84888 / H0) ** 0.25 - 273 - T) < 10
+# ratio of the two laws over the range of the p. 392 table (shell 0 C)
+R = [(T4(ti) - T4(0)) / (a ** ti - 1) for ti in t]
+sp = 100 * (max(R) - min(R)) / (sum(R) / len(R))
+print("p392 ratio of the two laws varies by %.1f %%" % sp)
+assert 3.5 < sp < 5.0
 print("PASS")

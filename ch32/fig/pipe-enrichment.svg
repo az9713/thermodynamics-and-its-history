@@ -1240,7 +1240,7 @@ z
    </g>
    <g id="text_15">
     <!-- six measured -->
-    <g style="fill: #e2e8f0" transform="translate(53.802455 102.72222) scale(0.095 -0.095)">
+    <g style="fill: #e2e8f0" transform="translate(53.802455 277.554221) scale(0.095 -0.095)">
      <defs>
       <path id="DejaVuSans-75" d="M 544 1381 
 L 544 3500 
@@ -1305,7 +1305,7 @@ z
      <use xlink:href="#DejaVuSans-64" x="606.929688"/>
     </g>
     <!-- excesses (their -->
-    <g style="fill: #e2e8f0" transform="translate(53.802455 113.360141) scale(0.095 -0.095)">
+    <g style="fill: #e2e8f0" transform="translate(53.802455 288.192143) scale(0.095 -0.095)">
      <use xlink:href="#DejaVuSans-65"/>
      <use xlink:href="#DejaVuSans-78" x="59.773438"/>
      <use xlink:href="#DejaVuSans-63" x="117.203125"/>
@@ -1323,7 +1323,7 @@ z
      <use xlink:href="#DejaVuSans-72" x="714.224609"/>
     </g>
     <!-- fraction left was -->
-    <g style="fill: #e2e8f0" transform="translate(53.802455 123.998063) scale(0.095 -0.095)">
+    <g style="fill: #e2e8f0" transform="translate(53.802455 298.830065) scale(0.095 -0.095)">
      <use xlink:href="#DejaVuSans-66"/>
      <use xlink:href="#DejaVuSans-72" x="35.205078"/>
      <use xlink:href="#DejaVuSans-61" x="76.318359"/>
@@ -1343,7 +1343,7 @@ z
      <use xlink:href="#DejaVuSans-73" x="752.742188"/>
     </g>
     <!-- not measured) -->
-    <g style="fill: #e2e8f0" transform="translate(53.802455 134.635985) scale(0.095 -0.095)">
+    <g style="fill: #e2e8f0" transform="translate(53.802455 309.467987) scale(0.095 -0.095)">
      <use xlink:href="#DejaVuSans-6e"/>
      <use xlink:href="#DejaVuSans-6f" x="63.378906"/>
      <use xlink:href="#DejaVuSans-74" x="124.560547"/>
@@ -1360,7 +1360,7 @@ z
     </g>
    </g>
    <g id="text_16">
-    <!-- ideal pores, 2 per cent -->
+    <!-- ideal pores, 2 percent -->
     <g style="fill: #e2e8f0" transform="translate(79.820209 32.239602) scale(0.095 -0.095)">
      <defs>
       <path id="DejaVuSans-2c" d="M 750 794 
@@ -1391,11 +1391,10 @@ z
      <use xlink:href="#DejaVuSans-70" x="709.761719"/>
      <use xlink:href="#DejaVuSans-65" x="773.238281"/>
      <use xlink:href="#DejaVuSans-72" x="834.761719"/>
-     <use xlink:href="#DejaVuSans-20" x="875.875"/>
-     <use xlink:href="#DejaVuSans-63" x="907.662109"/>
-     <use xlink:href="#DejaVuSans-65" x="962.642578"/>
-     <use xlink:href="#DejaVuSans-6e" x="1024.166016"/>
-     <use xlink:href="#DejaVuSans-74" x="1087.544922"/>
+     <use xlink:href="#DejaVuSans-63" x="873.625"/>
+     <use xlink:href="#DejaVuSans-65" x="928.605469"/>
+     <use xlink:href="#DejaVuSans-6e" x="990.128906"/>
+     <use xlink:href="#DejaVuSans-74" x="1053.507812"/>
     </g>
     <!-- of the air collected: 9.9 mg -->
     <g style="fill: #e2e8f0" transform="translate(79.820209 42.877524) scale(0.095 -0.095)">
