@@ -72,4 +72,12 @@ print("== exercise 8")
 print(f"28.005*(1-0.00056)/(1-0.00094) = {28.005*(1-.00056)/(1-.00094):.4f}")
 print(f"with alpha at room temperature: {28.005*(1-.00030)/(1-.00076):.4f}")
 assert abs(mean-223) < .5
+print("== ratios and shares quoted in the text")
+print(f"CO2 one part in {44.014/(44.268-44.014):.0f}; N2O one part in {43.996/(44.285-43.996):.0f}; N2O correction {100*(44.285-43.996)/43.996:.2f} %; spread of niton {100*9/mean:.1f} %")
+print(f"Stas gap / two-route spread = {(14.05-14.008)/(14.008-13.998):.1f}")
+chap = 28.005*(1-.00043)/(1-.00094)/2
+print(f"N with Chappuis kappa: {chap:.3f}")
+nr, n0 = 28.005*(1-.00030)/(1-.00076)/2, 28.005*(1-.00056)/(1-.00094)/2
+print(f"room-temperature kappa: N {nr:.3f}; shift {nr-n0:.4f}, one part in {n0/(nr-n0):.0f}; Stas gap / shift {(14.05-n0)/(nr-n0):.0f}")
+print(f"xenon with 130: {.0977*130/32*1.429*1000:.0f} umg")
 print("PASS")
