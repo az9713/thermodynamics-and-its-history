@@ -797,8 +797,8 @@ z
     </g>
    </g>
    <g id="text_18">
-    <!-- Rubens: $\phi&lt;1$ -->
-    <g style="fill: #e2e8f0" transform="translate(52.524626 36.100057) scale(0.1 -0.1)">
+    <!-- Rubens: -->
+    <g style="fill: #e2e8f0" transform="translate(52.524626 33.175324) scale(0.1 -0.1)">
      <defs>
       <path id="DejaVuSans-52" d="M 2841 2188 
 Q 3044 2119 3236 1894 
@@ -898,6 +898,18 @@ L 750 2516
 L 750 3309 
 z
 " transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSans-52"/>
+     <use xlink:href="#DejaVuSans-75" x="64.982422"/>
+     <use xlink:href="#DejaVuSans-62" x="128.361328"/>
+     <use xlink:href="#DejaVuSans-65" x="191.837891"/>
+     <use xlink:href="#DejaVuSans-6e" x="253.361328"/>
+     <use xlink:href="#DejaVuSans-73" x="316.740234"/>
+     <use xlink:href="#DejaVuSans-3a" x="368.839844"/>
+    </g>
+    <!-- $\phi&lt;1$ -->
+    <g style="fill: #e2e8f0" transform="translate(52.524626 44.375011) scale(0.1 -0.1)">
+     <defs>
       <path id="DejaVuSans-3c" d="M 4684 3150 
 L 1459 2003 
 L 4684 863 
@@ -909,17 +921,9 @@ L 4684 3150
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#DejaVuSans-52" transform="translate(0 0.015625)"/>
-     <use xlink:href="#DejaVuSans-75" transform="translate(69.482422 0.015625)"/>
-     <use xlink:href="#DejaVuSans-62" transform="translate(132.861328 0.015625)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(196.337891 0.015625)"/>
-     <use xlink:href="#DejaVuSans-6e" transform="translate(257.861328 0.015625)"/>
-     <use xlink:href="#DejaVuSans-73" transform="translate(321.240234 0.015625)"/>
-     <use xlink:href="#DejaVuSans-3a" transform="translate(373.339844 0.015625)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(407.03125 0.015625)"/>
-     <use xlink:href="#DejaVuSans-Oblique-3d5" transform="translate(438.818359 0.015625)"/>
-     <use xlink:href="#DejaVuSans-3c" transform="translate(524.267578 0.015625)"/>
-     <use xlink:href="#DejaVuSans-31" transform="translate(627.539062 0.015625)"/>
+     <use xlink:href="#DejaVuSans-Oblique-3d5" transform="translate(0 0.015625)"/>
+     <use xlink:href="#DejaVuSans-3c" transform="translate(85.449219 0.015625)"/>
+     <use xlink:href="#DejaVuSans-31" transform="translate(188.720703 0.015625)"/>
     </g>
    </g>
    <g id="text_19">

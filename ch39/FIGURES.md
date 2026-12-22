@@ -1,6 +1,6 @@
 # Chapter 39 figures
 
-The [source manifest](img/MANIFEST.md) records source, maker and rights of each historical image. In [add_figures.py](../code/ch39/add_figures.py), 28 images and 18 drawings have a place. The captions of the images are the manifest's text. Each drawing is a modern reconstruction and carries that mark.
+The [source manifest](img/MANIFEST.md) records source, maker and rights of each historical image. In [add_figures.py](../code/ch39/add_figures.py), 28 images and 18 drawings have a place. The captions of the images are the manifest's text. Three captions are replaced in `add_figures.py` (Planck's figure of July 1911, the page on probability, and p. 453), and the script prints a straight apostrophe and "the council". Each drawing is a modern reconstruction and carries that mark.
 
 The [plotting program](../code/ch39/figures.py) takes the data from the section scripts. Where a script does not hold them, it reads a section file (39.1, the table of acts; 39.6, the method names; 39.9, the table of questions) or the script of 37.10 (the values of May 1911). Each output was rendered at 390 px width and looked at.
 
@@ -40,10 +40,7 @@ The [plotting program](../code/ch39/figures.py) takes the data from the section 
 - The comment of 39.9 asks for the table of p. 249 beside Boyle's tube at the end. The table has its one place in 39.6; the figure of Chapter 1 is not copied.
 - Images that a closing comment wants and the manifest does not have: proceedings pp. 213 (39.6), 265, 309 (figure 14), 412 (figure 21), 450 (39.7); Comptes rendus 153 p. 1103 and Annalen 37 p. 645 (39.8).
 - Not drawn: the copper curves of the closing comment of 39.7. A two-term curve with θ = 240 and θ/2 gives 0.487 cal at 23.5 K against 0.223 measured, and 1.235 against 0.538 at 33.4 K. Chapter 38 has the drawing with 240 (one term) and 320 (two terms), `ch38/fig/copper-two-terms.svg`.
-- `tag_check.py` reports FAIL for one line only, ep396.md:237, display `D_{(39.305)}/D_exact`: a reference used as a subscript, not a formula number.
-- `chapter_checks.py`: note [^393-17] of ep393.md has no "Type" label, and the check stops there. The later checks of notes, Problems and Solutions have not run. The symbol check needs END-MATTER.md.
 - `chapter_checks.py` now lets a section have no tag, because §39.1 has no numbered display.
-- `check_links.py`: the link to ladigitheque.ulb.ac.be in ep391.md is http, and the check refuses it.
 
 ## Letters that change their meaning (for the end matter)
 

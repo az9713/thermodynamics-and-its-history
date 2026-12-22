@@ -17,8 +17,14 @@ _manifest_part = ("NAME = engine.NAME" + _text.split("NAME = engine.NAME")[1].sp
                   ).replace(r"## 33\.", r"## 39\.")
 assert '("loc.gov/", "Library of Congress"))' in _manifest_part
 
-# The captions of the manifest are used as they stand.
-engine.CAPTIONS = {}
+# The captions of the manifest are used as they stand, except these three.
+engine.CAPTIONS = {
+    "planck-1911-sitzber-p725.jpg": "Planck's figure of July 1911: an oscillator gains energy steadily, and it can emit, by chance, "
+                                    "only when it holds a whole number of elements.",
+    "s12-p115-discussion-probability.jpg": "Einstein and Lorentz ask what probability means in Planck's proof.",
+    "s12-p453-nernst-poincare.jpg": "Poincaré agrees to try Nernst's way first; the note at the foot of the page adds that the "
+                                    "calculation failed.",
+}
 
 # Where each source image goes, inside the section that names what it shows.
 engine.ANCHORS = {
@@ -56,6 +62,9 @@ UNPLACED = {"brussels-grand-place-photochrom.jpg", "brussels-boulevard-du-nord-p
             "brussels-exhibition-1910-facade.jpg", "curie-pierre-marie-laboratory.jpg"}
 
 exec(compile(_anchor_part + _manifest_part, str(_ch33), "exec"), globals())
+# the manifest has typographic apostrophes and "the Council"; the book prints a straight one and "the council"
+_read = engine.manifest
+engine.manifest = lambda folder=None: {name: (caption.replace("’", "'").replace("The Council", "The council").replace("the Council", "the council").replace("Brussels Council", "Brussels council"), links, k) for name, (caption, links, k) in _read(folder).items()}
 
 
 # name: (section, anchor, alternative text, caption)

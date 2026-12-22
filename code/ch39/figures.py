@@ -38,8 +38,8 @@ TEXT, ORANGE, TEAL, MUTED, GRID, BG = style.TEXT, style.ORANGE, style.TEAL, styl
 @cache
 def section(name):
     """The names that a section script defines; its printed output is dropped."""
-    space = {"__name__": "older"}
     path = HERE.parent / f"{name}.py"
+    space = {"__name__": "older", "__file__": str(path)}
     with redirect_stdout(StringIO()):
         exec(compile(path.read_text(encoding="utf-8"), str(path), "exec"), space)
     return space
@@ -252,7 +252,7 @@ def slope_factor():
     ax.axvspan(8, 29, color=MUTED, alpha=0.14, lw=0)
     for edge in (8, 29):
         ax.axvline(edge, color=MUTED, lw=1, ls="--")
-    ax.text(1.4, 27, r"Rubens: $\phi<1$", fontsize=10)
+    ax.text(1.4, 26, "Rubens:\n$\\phi<1$", fontsize=10)
     ax.text(18.5, 5, "Warburg: $\\phi$ from 8 to 29", ha="center", fontsize=10, bbox=dict(fc=BG, ec="none", pad=2))
     ax.set_xlim(0, 30)
     ax.set_ylim(0, 31)

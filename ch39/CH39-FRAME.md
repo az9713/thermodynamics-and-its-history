@@ -14,9 +14,11 @@ The same speech says what the new theories lack. Whatever principles they use, �
 
 Chapter 38 ended with two failures of one rule. The rule gives each square in the energy the mean value $\tfrac12kT$. It is a theorem with stated premises (Chapter 35), and grains that can be seen obey it (Chapter 37). The radiation in a hollow body does not obey it, and neither do the atoms of a solid in the cold. In both cases Planck's constant $h$ gives formulas that come near to the measurements. In neither case does anybody derive $h$ from mechanics.
 
+Chapter 38 ended with a question about the second case. A formula for the heats that agrees with experiment may be read as news about quanta, or as the radiation law over again. What does its success tell about the quantum hypothesis itself? The reports of Nernst and Einstein at Brussels answer in two ways (§39.7).
+
 The chapter goes through the meeting by its questions and not by its days, because the printed reports and discussions have no dates. First come the invitation, and the theory that Planck changed in the months before. Then the old mechanics is applied to matter and ether together. The next question is how well the measurements fix the constant of radiation, and then what “probable” means in Planck's proof. Perrin puts thirteen values of one number side by side. Nernst and Einstein read the same heats of solids in two ways.
 
-One proof came after the meeting. Henri Poincaré went home to Paris with a question that Nernst had asked, and on 4 December 1911 the academy of sciences there had the answer. The chapter shows what this proof assumes, and how much less follows if one asks only that the total radiation is finite.
+One proof came after the meeting. At Brussels Walther Nernst passed on a suggestion for escaping the quanta, and Henri Poincaré later wrote that it had decided the work (§39.8). On 4 December 1911 the academy of sciences in Paris received a note with the answer: under stated premises, no other hypothesis gives Planck's law. The chapter shows what this proof assumes, and how much less follows if one asks only that the total radiation is finite.
 
 The last section closes the chapter and the book. It returns to the questions of the thirty-eight chapters before this one, and says which are answered, by which result, and which are open at the end of 1911.
 
@@ -48,6 +50,7 @@ A letter that a section uses in another sense is listed after the last section.
 | $N$ | Number of molecules in one gram-molecule | Printed as a multiple of $10^{22}$. |
 | $e$ | Charge of the electron, in electrostatic units | |
 | $R$, $T$ | Gas constant; absolute temperature | |
+| $d$, $\partial$ | Signs of a differential | In §39.3 and in Problem 39.3 $d$ also names a coefficient of the kinetic energy. |
 | $D$, $\xi$, $\zeta$ | Constant of diffusion; displacement of a grain along one axis; viscosity | |
 | $C$ | Heat capacity of one gram-atom, in cal per degree | |
 
@@ -88,7 +91,7 @@ The section that owns the range prints these results as its **first numbered dis
 | (39.62) | $P_n=\eta(1-\eta)^n$, $n=0,1,2,\dots$, with $U$ uniform in $[n\varepsilon,(n+1)\varepsilon)$ | July 1911: constant absorption; at each passage of $U=n\varepsilon$, $n\ge1$, the whole energy leaves with probability $\eta$, independently |
 | (39.181) | $e=\dfrac{\sigma c_2^3\cdot9654}{6{,}4938\cdot2\pi R}$, so $e\propto\sigma c_2^3$ (electrostatic units; the speed of light cancels) | Planck's law for the whole spectrum; (34.361); $\sigma$ = constant of the total radiation; $c_2$ in centimeter-degrees |
 | (39.421) | $\Phi(\alpha)=\displaystyle\int_{0}^{\infty}w(\eta)\,e^{-\alpha\eta}\,d\eta,\qquad\bar\eta=-\dfrac{\Phi'(\alpha)}{\Phi(\alpha)},\qquad\alpha=\dfrac1{kT}$ | $w\ge0$, does not depend on $T$; exchange by collisions with many atoms whose weight is constant; only the total energy is conserved. $w$ can have point weights |
-| (39.422) | $\displaystyle\int_0^\infty u\,d\nu<\infty\ \Rightarrow\ \lim_{\alpha\to\infty}\Phi(\alpha)=w(\{0\})>0$ | (39.421); Wien's scaling, $\Phi$ a function of $\alpha\nu$; $u=K\nu^2\bar\eta$; energy in $u$ counted from zero |
+| (39.422) | $\displaystyle u=\int_0^\infty K\nu^2Y\,d\nu=\frac{Kh'}{(\alpha h')^4}\int_0^\infty q^3\,y(q)\,dq$ | P1 to P5; $q=\alpha h'\nu$, $Y=h'\nu\,y(q)$. Theorem 2 (no tag of its own): with $\varphi(q)$ finite for every $q>0$ and energy in $u$ counted from zero, a finite total gives $\mu(\{0\})>0$ |
 
 Cited from finished chapters, not numbered again: (33.421), (34.184)–(34.191), (34.242), (34.249), (34.252), (34.255), (34.311), (34.361)–(34.376), (34.421)–(34.431), (35.61), (36.121)–(36.129), (36.301), (36.307)–(36.310), (36.361)–(36.366), (36.421), (36.427), (36.434), (36.483), (38.62), (38.181), (38.361), (38.362), (38.421).
 
