@@ -24,11 +24,11 @@ exec(compile(_source, str(_path), "exec"), engine.__dict__)
 engine.CAPTIONS = {
     "melbourne-from-exhibition-dome-1908.jpg": "A view of Melbourne in 1908.",
     "lwow-university-1904.jpg": "The university in Lemberg, from a city album of 1904.",
-    "paris-pantheon-photochrom.jpg": "A view of Paris near the Sorbonne, photochrom of the 1890s.",
+    "paris-pantheon-photochrom.jpg": "The Panthéon, in the quarter of the Sorbonne, photochrom of the 1890s.",
     "zurich-bahnhofplatz-polytechnikum-photochrom.jpg": "A view of Zurich, photochrom of the 1890s.",
     "chicago-state-street-photochrom.jpg": "A street in Chicago about 1900.",
     "manchester-physics-lecture-theatre-1906.jpg": "A lecture room of the physics department at Manchester in 1906.",
-    "ostwald-cattell-beals-1904.jpg": "Wilhelm Ostwald, left, in 1904.",
+    "ostwald-cattell-beals-1904.jpg": "Wilhelm Ostwald, left, and J. McKeen Cattell at St. Louis in 1904.",
     "annalen-1905-p560-einstein.jpg": "The end of the paper of May 1905, with the wish that a researcher may soon decide the question, signed in Bern (p. 560).",
     "annalen-1905-p559-einstein.jpg": "The mean displacement grows as the square root of the time: 0.8 µm in one second in the printed example (p. 559).",
     "annalen-1906-p306-einstein.jpg": "The result of 1906: a molecular radius and N = 4.15·10²³, signed in Bern in January 1906 (p. 306).",
@@ -38,7 +38,7 @@ engine.CAPTIONS = {
     "perrin-leon-1918.jpg": "Jean Perrin in 1918, in the uniform of a commandant, in a color photograph by Auguste Léon.",
     "manchester-physical-laboratories-1906.jpg": "An architect's drawing of the physical laboratories at Manchester, printed in 1906.",
     "chicago-ryerson-laboratory-1916.jpg": "The physics laboratory of the University of Chicago, from a history of the university printed in 1916.",
-    "annalen-1911-p591-einstein.jpg": "The correction of 1911, as printed: it names Bancelin (here “Bacelin”), who worked at Perrin’s prompting, and Hopf, who found the error (p. 591).",
+    "annalen-1911-p591-einstein.jpg": "The correction of 1911, as printed: it names Bancelin (here “Bacelin”), says that Bancelin worked at Perrin's prompting, and says that Hopf found the error (p. 591).",
     "dunedin-harbour-jackson-1895.jpg": "The harbor of Dunedin at sunset, photographed by W. H. Jackson in 1895.",
     "ostwald-outlines-1912-title.jpg": "The title page of the English translation of Ostwald's Outlines of General Chemistry, 1912.",
 }
@@ -167,7 +167,7 @@ engine.DRAWN = {
         "Modern plot of Bancelin's seven printed rows, with lines of slopes 1, 2.5 and 2.7 through the value 0.01016 poise of water."),
     "all-values.svg": (10, "<#### 6. What the values share",
         "A list of values of the number of molecules in a gram-molecule from 1900 to May 1911, each as a point on one scale. They run from 2.1 to 7.15 times 10 to the 23; after 1906 they lie between 5.4 and 7.15.",
-        "Modern plot of the values in the table above, in the order of their dates. One error bar: Perrin, May 1911, printed with the charge as probably below 2 percent. No bar is drawn where no uncertainty of the number is printed."),
+        "Modern plot of the values in the table above, in the order of their dates. The plot counts in $10^{23}$, the table in $10^{22}$. One error bar: Perrin, May 1911, printed with the charge as probably below 2 percent. No bar is drawn where no uncertainty of the number is printed."),
 }
 
 engine.PLACEMENTS = engine.placements()

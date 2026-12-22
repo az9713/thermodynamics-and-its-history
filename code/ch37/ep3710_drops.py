@@ -44,6 +44,18 @@ corr = mean * (1 - .0006) * (1 - .0014)
 print("mean of 25 = %.4f; corrected %.4f" % (mean, corr))
 near(mean, 4.901, .001); near(corr, 4.891, .001)
 
+# the eight drops left out, Table XIV rows 1-4 and 30-33 (l/a, e1), with A = 0.817
+EIGHT = [(.3020, 7.384), (.2172, 6.864), (.1993, 6.142), (.1230, 5.605),
+         (.0177, 4.980), (.0157, 5.060), (.0154, 5.033), (.0144, 4.911)]
+e8 = [e1 / (1 + A * la) ** 1.5 for la, e1 in EIGHT]
+print("eight:", " ".join("%.2f" % v for v in e8))
+assert ["%.2f" % v for v in e8] == "5.30 5.37 4.90 4.86 4.87 4.96 4.94 4.83".split()
+again = [e1 / (1 + A * la) ** 1.5 - e for la, e1, e in R]
+assert max(map(abs, again)) < 0.0125  # the formula returns the 25 printed values
+all33 = (sum(r[2] for r in R) + sum(e8)) / 33
+print("mean of 33 = %.3f, %+.2f %% from 4.901" % (all33, 100 * (all33 / 4.901 - 1)))
+near(all33, 4.926, .0002); near(all33 / 4.901 - 1, .005, .03)
+
 # least squares line e1^(2/3) = e^(2/3) (1 + A l/a)
 x = [r[0] for r in R]; y = [r[1] ** (2 / 3) for r in R]
 mx, my = sum(x) / 25, sum(y) / 25

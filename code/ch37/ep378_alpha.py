@@ -221,6 +221,7 @@ E_R = 0.000377 / 3.935e5
 print("Regener E = %.4g, e = %.3g" % (E_R, E_R / 2))
 near(E_R, 9.58e-10, 0.001); near(E_R / 2, 4.79e-10, 0.001)
 near((4.84 + 4.54) / 2, 4.69, 0.001)
+near((4.84 - 4.54) / 4.69, 0.064, 0.01)  # "about 6 percent"
 modern = 4.80320e-10
 for name, v in (("Planck", 4.69e-10), ("R-G", 4.65e-10), ("Regener", 4.79e-10), ("Perrin", 4.11e-10)):
     print("%-8s %.2f: %+.1f percent from the modern value" % (name, v * 1e10, 100 * (v / modern - 1)))

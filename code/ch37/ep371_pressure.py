@@ -126,4 +126,7 @@ assert isclose(wall, 4e-5, rel_tol=0.01) and isclose(wall / 1.01325e6, 4e-11, re
 radius_ratio = rad / 1e-7
 assert 100 < radius_ratio < 1000
 
+# egg albumin, Sutherland 1905, eqs (5), (6): 10^6 B^(1/3) D = 21 for large molecules, D = 7e-7 cm^2/s
+assert isclose(27000 ** (1 / 3), 30, rel_tol=1e-9) and isclose(21e-6 / 30, 7e-7, rel_tol=1e-9)
+
 print("PASS")

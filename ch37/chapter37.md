@@ -1,22 +1,22 @@
 ## Chapter 37. The atoms counted
 
-In May 1905 Albert Einstein signed a paper in Bern on small bodies in a liquid at rest. Its first sentence says that bodies “von mikroskopisch sichtbarer Größe”, of a size that a microscope shows, must move because of the molecular motion of heat, and that the movements can easily be seen with the microscope. The next sentence is careful: “Es ist möglich, daß die hier zu behandelnden Bewegungen mit der sogenannten „Brownschen Molekularbewegung“ identisch sind; die mir erreichbaren Angaben über letztere sind jedoch so ungenau, daß ich mir hierüber kein Urteil bilden konnte.” In this book's translation: “It is possible that the movements to be treated here are identical with the so-called ‘Brownian molecular motion’; the information about the latter that I could reach is, however, so inexact that I could form no judgment on this.”[^370-1] The paper ends with a formula for the number of molecules in a gram-molecule, and with the wish that a researcher may soon decide the question.
+In May 1905 Albert Einstein signed a paper in Bern on small bodies in a liquid at rest. Its first sentence says that, according to the molecular-kinetic theory of heat, bodies “von mikroskopisch sichtbarer Größe”, of a size that a microscope shows, suspended in a liquid must move so much that the movements can easily be shown with the microscope. The next sentence is careful. In this book's translation: “It is possible that the movements to be treated here are identical with the so-called ‘Brownian molecular motion’; the information about the latter that I could reach is, however, so inexact that I could form no judgment on this.” §37.1 gives the German.[^370-1] The paper ends with a formula for the number of molecules in a gram-molecule, and with the wish that a researcher may soon decide the question.
 
 In September 1909 Jean Perrin printed in Paris a memoir of 110 pages with the title “Mouvement brownien et réalité moléculaire”. Its author had counted 13 000 grains of a yellow resin at four heights in a layer of water. The count gave $70{,}5\cdot10^{22}$ molecules in a gram-molecule. Of the agreement of its first five series the memoir says: “il devient assez difficile de nier la réalité objective des molécules”, it becomes rather difficult to deny the objective reality of molecules.[^370-2]
 
 > **Question.** Can the motion of a visible particle give the number of molecules?
 
-Chapter 36 ended in September 1909 with a mirror that light pushes to and fro. This chapter goes back four years, to the same author and the same volume of the *Annalen*, and to pushes that a microscope can show. The idea is short. If heat is motion, then a grain has the same mean kinetic energy as a molecule. The grain is large enough to be seen and small enough to be moved. It stands between the two worlds, and what it does depends on the number of molecules in a gram-molecule.
+Chapter 36 ended in September 1909 with a mirror that light pushes to and fro. This chapter goes back four years, to the same author, and to the volume of the *Annalen* in which Chapter 36 began. The chapter is about pushes that a microscope can show. The idea is short. If heat is motion, then a grain has the same mean kinetic energy of translation as a molecule. The grain is large enough to be seen and small enough to be moved. It stands between the two worlds, and what it does depends on the number of molecules in a gram-molecule.
 
-There are several roads from this idea to the number, and each road has its own premises. Grains spread out in a liquid as the square root of the time. Grains thin out with height as the air does. Dissolved sugar makes water flow less easily and spreads through it. A fourth road does not use the equal share of energy: alpha particles and drops of oil carry an electric charge, and the charge of a gram-equivalent was known from electrolysis. The people of the chapter work in Bern, Melbourne, Lemberg, Paris, Manchester, Berlin, Zurich and Chicago. Some of them write to one another. Others know one another only from print.
+There are several roads from this idea to the number, and each road has its own premises. Grains spread out in a liquid as the square root of the time. Grains thin out with height as the air does. Dissolved sugar makes water flow less easily and spreads through it. A fourth road does not use the equal share of energy: alpha particles and drops of oil carry an electric charge, and the charge of a gram-equivalent was known from electrolysis. The people of the chapter work in Bern, Melbourne, Lemberg (in Polish Lwów, today Lviv in Ukraine), Paris, Manchester, Berlin, Zurich and Chicago. Some of them write to one another. Others know one another only from print.
 
-One of the roads has a mistake in it. In the thesis of 1905 a derivative is wrong, and the number of molecules comes out too small. A measurement in Paris does not fit, a letter goes to Zurich, and at the turn of 1910 to 1911 Ludwig Hopf finds the error.
+One of the roads has a mistake in it. In the thesis of 1905 there is a mistake of differentiation, and the number of molecules comes out too small. A measurement in Paris does not fit, a letter goes to Zurich, and at the turn of 1910 to 1911 Ludwig Hopf finds the error.
 
 The numbers do not come out equal. Those printed in 1911 run from 59 to 70, in units of $10^{22}$. The last section asks what such an agreement shows, and what it does not show.
 
 ### Starting quantities
 
-Chapter 23 has the numbers of molecules that the theory of gases gave. Chapter 24 gives the exponential law in a field of force (24.138). Chapter 29 gives van 't Hoff's law $\Pi V=RT$ for one mole of dissolved substance (29.361). Chapter 30 gives Nernst's balance of osmotic force and friction, (30.302) to (30.304). Chapter 34 gives Planck's $N$ (34.421) and $e$ (34.429) from radiation. Chapter 35 gives the canonical law (35.61).
+Chapter 23 has the numbers of molecules that the theory of gases gave. Chapter 24 gives the exponential law in a field of force (24.138). Chapter 29 gives van 't Hoff's law $\Pi V=RT$ for a dissolved substance, (29.361), written there for one kilogram-molecule. Chapter 30 gives Nernst's balance of osmotic force and friction, (30.302) to (30.304). Chapter 34 gives Planck's $N$ (34.421) and $e$ (34.429) from radiation. Chapter 35 gives the canonical law (35.61).
 
 A letter that a section uses in another sense is listed after the last section.
 
@@ -188,7 +188,7 @@ $$
 \left(\frac{kT}{\Gamma}-D\right)\frac{dn}{dx}=0.
 $$
 
-Where $K$ is not zero, $dn/dx$ is not zero, and $D=kT/\Gamma$. The force has canceled. That is the first equality of (37.1). The premises used are three: the drift under $K$ and the diffusion add; $D$ is a property of the grains and the liquid that the force does not change; and the law (37.4) holds locally, where $n$ changes little over the distance between grains.
+The number $n$ is positive, so by (37.5) $dn/dx$ is not zero where $K$ is not zero, and $D=kT/\Gamma$. The force has canceled. That is the first equality of (37.1). The premises used are three: the drift under $K$ and the diffusion add; $D$ is a property of the grains and the liquid that the force does not change; and the law (37.4) holds locally, where $n$ changes little over the distance between grains.
 
 The force $K$ is thus a device of the proof. No one need apply it. It may be gravity on a grain, an electric field on an ion, or a force that exists in thought. With $\Gamma$ written for one mole, $f=N_A\Gamma$, the result is Nernst's $D=RT/f$, (30.304). What Einstein's paper adds to (30.304) is the use of the relation for a body of microscopic size, with the friction of (37.2), and an argument that such a body has the osmotic pressure.[^371-6]
 
@@ -286,7 +286,7 @@ Nor is the flow steady for every motion of a grain. The liquid needs a time of t
 
 <figure id="fig37-5" class="fig gallery">
 <a href="img/dunedin-report-1904-title.jpg"><img src="img/dunedin-report-1904-title.jpg" alt="The report of the Australasian Association meeting at Dunedin in 1904." width="1029" height="1600"></a>
-<figcaption><strong>Fig. 37.5.</strong> The report of the Australasian Association meeting at Dunedin in 1904. <a href="https://archive.org/details/ReportTenthMeet00Thom/page/n5">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 37.5.</strong> The report of the Australasian Association meeting at Dunedin in 1904. <a href="https://archive.org/details/ReportTenthMeet00Thom/page/n4">Internet Archive</a></figcaption>
 </figure>
 
 
@@ -305,7 +305,7 @@ No number of molecules per gram-molecule stands in this formula. If $c$ counted 
 
 <figure id="fig37-7" class="fig gallery">
 <a href="img/dunedin-report-1904-p119-sutherland.jpg"><img src="img/dunedin-report-1904-p119-sutherland.jpg" alt="Sutherland&#x27;s relation between the diffusion coefficient and the radius of a molecule, equation (6) of p. 119." width="1028" height="1600"></a>
-<figcaption><strong>Fig. 37.7.</strong> Sutherland's relation between the diffusion coefficient and the radius of a molecule, equation (6) of p. 119. <a href="https://archive.org/details/ReportTenthMeet00Thom/page/n155">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 37.7.</strong> Sutherland's relation between the diffusion coefficient and the radius of a molecule, equation (6) of p. 119. <a href="https://archive.org/details/ReportTenthMeet00Thom/page/n154">Internet Archive</a></figcaption>
 </figure>
 In June 1905 the *Philosophical Magazine* printed a second paper, signed Melbourne, March 1905.[^371-9] It opens by naming the Dunedin paper, where, in its words, “a purely dynamical theory of diffusion was outlined”. It now writes $C$ for the number of molecules in a gram-molecule, keeps $N$ for the number in a cubic centimeter, and lets the liquid slide on the molecule with a coefficient $\beta$ of sliding friction. Its formula (3) is
 
@@ -315,14 +315,14 @@ $$
 
 Without sliding, $\beta=\infty$, the second factor is 1 and (37.11) is (37.1). With perfect sliding, $\beta=0$, the factor is $3/2$ and the number 6 in the denominator becomes 4. The paper reasons that a large molecule among small ones probably slides little, and that a small molecule among large ones behaves as if it slid. Problem 37.1, at the end of the chapter, proves the limit $4\pi\eta aU$ of the drag.
 
-The two authors used the relation for different ends. Sutherland wanted the mass of a large molecule. Sutherland's second paper assigns albumin, from its diffusion, a mass of 32814, and does not solve for $C$.[^371-10] Einstein's § 5 solves for $N_A$ (§37.2). The pages read show no letter or citation between the two. The dates printed are these: Sutherland's paper listed for January 1904 and printed in 1905; the second signed in March and printed in June 1905; Einstein's paper signed and received in May 1905. This book draws no conclusion on priority beyond them.
+The two authors had different ends. Sutherland wanted the mass of a large molecule. For albumin the second paper does not use (37.11). It lists measured products $B^{1/3}D$, where $B$ is the volume of a gram-molecule, so that $B^{1/3}$ grows as the radius. The product falls, irregularly, as $B$ grows. Its author fits the values with an empirical formula and takes from it, for large molecules, $10^6B^{1/3}D=21$. With a diffusion coefficient that Stefan had computed from Graham's data, $7\cdot10^{-7}$ cm²/s, this gives $B=27\,000$ cm³, and from $B$ and the composition of albumin the molecular mass 32814. The paper does not solve for $C$.[^371-10] Einstein's § 5 solves for $N_A$ (§37.2). The pages read show no letter or citation between the two. The dates printed are these: Sutherland's paper listed for January 1904 and printed in 1905; the second signed in March and printed in the June number of 1905; Einstein's paper signed and received in May 1905 and issued by the *Annalen* on 18 July 1905.[^371-15] This book draws no conclusion on priority beyond them.
 
 
 <figure id="fig37-8" class="fig gallery">
 <a href="img/melbourne-from-exhibition-dome-1908.jpg"><img src="img/melbourne-from-exhibition-dome-1908.jpg" alt="A view of Melbourne in 1908." width="1600" height="1574"></a>
 <figcaption><strong>Fig. 37.8.</strong> A view of Melbourne in 1908. <a href="https://www.loc.gov/pictures/item/2019630107/">Library of Congress</a></figcaption>
 </figure>
-Sutherland was born at Glasgow on 24 August 1859, came with the family to Australia in 1864, took degrees at Melbourne and London, and lived in Melbourne by coaching, examining and later newspaper writing.[^371-11] A later fact, outside the story of these papers: Sutherland died at Kew, Melbourne, on 5 October 1911.[^371-11]
+Sutherland was born at Glasgow on 24 August 1859, came with the family to Australia in 1864, took degrees at Melbourne and London, and lived in Melbourne by coaching, examining, two temporary university posts and later newspaper writing.[^371-11] A later fact, outside the story of these papers: Sutherland died at Kew, Melbourne, on 5 October 1911.[^371-11]
 
 ### Consequence
 
@@ -495,7 +495,7 @@ The first part tends to zero by the premise. For a Gaussian $\langle|G|^3\rangle
 
 The same bound, applied to smooth functions that enclose the indicator of an interval from above and below, gives that the probability of finding the grain in the interval tends to the integral of $P$ over it.
 
-$P$ solves (37.63): the time derivative of $\ln P$ is $-1/2t+x^2/4Dt^2$, and $(\partial^2P/\partial x^2)/P=x^2/4D^2t^2-1/2Dt$, which times $D$ is the same. So (37.63) is the limit of the walk, and the two expansions of the original are justified under the condition on the third moment. The condition is not idle. Let each interval bring no motion with probability $1-p$ and a jump $\pm L$, with equal chances, with probability $p=\tau/\tau_0$, where $L$ and $\tau_0$ are fixed. Then $\sigma^2/\tau=L^2/\tau_0$ is constant and (37.65) holds, but $\langle|\Delta|^3\rangle/\tau=L^3/\tau_0$ does not go to zero. The limit is not Gaussian: a grain makes a random number of jumps, on average $t/\tau_0$. With $L=2$ and $t=\tau_0$, the mean of $\cos x$ tends to 0.243, where the Gaussian of the same variance gives 0.135. The mean square does not tell the two laws apart. The paper's assumption that $\varphi$ differs from zero only for very small $\Delta$ excludes such jumps.
+$P$ solves (37.63): the time derivative of $\ln P$ is $-1/2t+x^2/4Dt^2$, and $(\partial^2P/\partial x^2)/P=x^2/4D^2t^2-1/2Dt$, which times $D$ is the same. So (37.63) is the limit of the walk, and the result of the two expansions of the original holds under the condition on the third moment. The condition is not idle. Let each interval bring no motion with probability $1-p$ and a jump $\pm L$, with equal chances, with probability $p=\tau/\tau_0$, where $L$ and $\tau_0$ are fixed. Then $\sigma^2/\tau=L^2/\tau_0$ is constant and (37.65) holds, but $\langle|\Delta|^3\rangle/\tau=L^3/\tau_0$ does not go to zero. The limit is not Gaussian: a grain makes a random number of jumps, on average $t/\tau_0$. With $L=2$ and $t=\tau_0$, the mean of $\cos x$ tends to 0.243, where the Gaussian of the same variance gives 0.135. The mean square does not tell the two laws apart. The paper's assumption that $\varphi$ differs from zero only for very small $\Delta$ excludes such jumps.
 
 
 <figure id="fig37-10" class="fig drawn">
@@ -536,7 +536,7 @@ What an experimenter must supply is the time $t$, the mean square of many displa
 
 ### Consequence
 
-The paper has turned the question of whether molecules exist into a question of what a grain does. If heat is the motion of molecules, then on the premises of (37.61), with $N_A=6\cdot10^{23}$ and $\eta=0.011$, a grain of 1 µm diameter in water has along any line a root mean square displacement of 0.88 µm in one second, and a mean square that grows in proportion to the time. The opposite view, of a liquid as continuous matter at rest, supplies no fluctuating force on a body in it. Its displacements are then all zero, and there is nothing to add up.
+The paper has turned the question of whether molecules exist into a question of what a grain does. If heat is the motion of molecules, then on the premises of (37.61), with $N_A=6\cdot10^{23}$, $T=290$ K and $\eta=0.011$, a grain of 1 µm diameter in water has along any line a root mean square displacement of 0.88 µm in one second, and a mean square that grows in proportion to the time. The opposite view, of a liquid as continuous matter at rest, supplies no fluctuating force on a body in it. Its displacements are then all zero, and there is nothing to add up.
 
 The paper claims no observation. Its last lines ask for one:[^372-7]
 
@@ -591,7 +591,7 @@ $$
 
 where $R$ is the gas constant, $T$ the absolute temperature and $D$ the diffusion coefficient of the dissolved substance.
 
-**The print of 1905 and 1906 has $c=1$. That is wrong.** The right value is $c=\tfrac52$. The mistake is in one derivative on one page; it was found and corrected in January 1911, and §37.9 shows it and gives the right calculation. This section follows the thesis as far as the mistake, and gives the numbers that stood in print for five years.
+**The print of 1905 and 1906 has $c=1$. That is wrong.** The right value is $c=\tfrac52$. The mistake is one of differentiation, on one page, and it spoils two of the stresses; it was found and corrected in January 1911, and §37.9 shows it and gives the right calculation. This section follows the thesis as far as the mistake, and gives the numbers that stood in print for five years.
 
 *Premises of the two results.* The molecules are rigid spheres. The solvent is an incompressible liquid without structure, which needs molecules of the solvent that are small against those of the dissolved substance. The liquid sticks to the surface of the sphere (no slip). The motion is slow enough that the inertia of the liquid can be neglected. The solution is so dilute that each sphere is disturbed by the imposed strain alone and not by the other spheres. The dissolved substance does not split into parts, and obeys van 't Hoff's law (29.361). One radius serves in both experiments. None of these is proved in the thesis; each is an assumption about sugar.
 
@@ -644,7 +644,7 @@ It vanishes for all points of the sphere and all strains only if $\beta=-a^5/2$ 
 
 *The solution is the only one* among flows whose disturbance falls at least as $1/r^2$, with its derivatives as $1/r^3$ and the disturbance of the pressure as $1/r^3$. That decay is a premise. The difference $w_i$ of two such solutions vanishes on $r=a$ and satisfies (37.123) with a pressure $q$. Multiplying by $w_i$, summing and integrating by parts between $r=a$ and $r=L$ leaves $\eta\int\sum(\partial w_i/\partial x_j)^2\,dV$ equal to two integrals over the outer sphere, each of which falls as $1/L^3$. So all derivatives of $w_i$ vanish, and with $w_i=0$ on $r=a$ so does $w_i$. This is the argument of §37.1, applied to a strain. The thesis sketches it through the heat produced, and leaves the proof at that.[^373-7]
 
-In the print the general formula, its equation (6) on p. 294, has a misplaced bracket; the Bern printing has the bracket right.[^373-8]
+In the print the general formula, its equation (6) on p. 294, has a misplaced bracket; the Bern printing has the bracket right and one exponent wrong.[^373-8]
 
 
 <figure id="fig37-14" class="fig drawn">
@@ -703,7 +703,52 @@ $$
 \langle e_{ij}\rangle=E_i\,\delta_{ij}\Big(1-\frac{\Phi}{V}\Big),\tag{37.132}
 $$
 
-with $\delta_{ij}=1$ for $i=j$ and 0 otherwise. ∎ Adding the spheres as before gives, to first order in $\varphi$,
+with $\delta_{ij}=1$ for $i=j$ and 0 otherwise. ∎
+
+*A sphere anywhere in the ball gives the same.* Measure $\mathbf x$ and $r$ from the center of the sphere, let the center of the ball be at the point $\mathbf b$ in these coordinates, with $b=|\mathbf b|$, and let the whole sphere lie inside the ball. Write $\partial_i$ for $\partial/\partial x_i$, and $E_{kl}=E_k\delta_{kl}$. The disturbance can be written with derivatives. First,
+
+$$
+\begin{gathered}
+\frac{x_iM}{r^5}=\frac13\sum_{kl}E_{kl}\,\partial_i\partial_k\partial_l\,r\\
+{}-\frac23\,E_i\,\partial_i\frac1r.
+\end{gathered}
+$$
+
+Second, the two terms in $a^5$ together are $-\tfrac12a^5\,\partial_i(M/r^5)$, where $M/r^5=\tfrac13\sum_{kl}E_{kl}\,\partial_k\partial_l(1/r)$. So the whole of $u'_i$ consists of derivatives of $r$ and of $1/r$.
+
+Let $f$ be $r$ or $1/r$, and let $I_f(\mathbf b)$ be the integral of $f$ over the ball. A shift of the variable of integration shows that the derivative of $I_f$ by $b_j$ is the integral of $\partial_jf$ over the ball. Gauss's theorem, which holds for these two functions in spite of their singular point, turns it into $\oint f\,n_j\,dS$ over the surface of the ball. The surface does not pass through the singular point, so further derivatives by $\mathbf b$ may be taken under the surface integral. For example,
+
+$$
+\begin{gathered}
+\oint(\partial_i\partial_k\partial_lf)\,n_j\,dS\\
+=\frac{\partial^4I_f}{\partial b_i\,\partial b_j\,\partial b_k\,\partial b_l}.
+\end{gathered}
+$$
+
+The two ball integrals are
+
+$$
+\begin{gathered}
+I_r=\pi\Big(R^4+\tfrac23R^2b^2-\tfrac1{15}b^4\Big),\\
+I_{1/r}=2\pi\Big(R^2-\tfrac13b^2\Big).
+\end{gathered}
+$$
+
+With $\nabla_b^2$ for the Laplace operator in $\mathbf b$, they follow from $\nabla_b^2I_{1/r}=-4\pi$ and $\nabla_b^2I_r=2I_{1/r}$, and from their values $2\pi R^2$ and $\pi R^4$ at $b=0$. The fourth derivatives of $I_{1/r}$ vanish, so the terms in $a^5$ give no flux. For the other term one needs two things. The second derivative of $I_{1/r}$ by $b_i,b_j$ is $-(4\pi/3)\,\delta_{ij}$. The fourth derivative of $b^4$ by $b_i,b_j,b_k,b_l$ is $8(\delta_{ij}\delta_{kl}+\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk})$, and $\sum_kE_{kk}=0$. Therefore
+
+$$
+\begin{gathered}
+\oint\frac{x_iM}{r^5}\,n_j\,dS\\
+=\Big(-\frac{16\pi}{45}+\frac{8\pi}{9}\Big)E_i\,\delta_{ij}\\
+=\frac{8\pi}{15}\,E_i\,\delta_{ij}
+\end{gathered}
+$$
+
+for every $\mathbf b$. Multiplied by $-\tfrac52a^3$ this is $-\Phi E_i\,\delta_{ij}$. So the flux is the same as for the sphere at the center, and the mixed terms vanish again. ∎
+
+If the sphere is also far from the surface of the ball compared with $a$, (37.497) of §37.9 applies, and with this mean strain it gives the heat $2\eta\,\delta^2(V+\tfrac12\Phi)$ for a sphere away from the center, up to terms of order $a^6$.
+
+Now add the spheres of the ball, as before. Each whole sphere adds the same flux, wherever it is. The order of the steps is this. First the sum is taken over the spheres in the ball. Then the ball is taken large against the distance between spheres, so that the spheres cut by its surface can be left out. Last, the terms of order $\varphi^2$ are dropped. This gives
 
 $$
 \begin{gathered}
@@ -720,7 +765,7 @@ $$
 \rho_{\rm s}(\lambda)=\frac{15}{4}\,\frac{\lambda^2}{(1+\lambda^2)^{3/2}}.\tag{37.134}
 $$
 
-(The symbol $\rho_{\rm s}$ is local and marks a number that depends on the shape.) For a ball the number in its place is 1. For $\lambda=1$ it is 1.33, for $\lambda=10$ it is 0.37, and for $\lambda=0.1$ it is 0.037. For a flat cylinder and for a long one the correction along the axis almost vanishes. Choosing the ball therefore looks like choosing the answer. What saves the calculation is that the heat (37.127) to (37.128) is a surface integral over the *same* sample, and depends on the shape too. §37.9 proves that the two dependences cancel: for a sample of any shape, the heat exceeds $2\eta\,\delta^{*2}V$ by the same amount. The ball is then a permitted choice, provided heat and mean strain are both taken on it.
+(The symbol $\rho_{\rm s}$ is local and marks a number that depends on the shape.) For a ball the number in its place is 1. For $\lambda=1$ it is 1.33, for $\lambda=10$ it is 0.37, and for $\lambda=0.1$ it is 0.037. As $\lambda$ grows or falls further, the correction along the axis goes to zero. Choosing the ball therefore looks like choosing the answer. What saves the calculation is that the heat is a surface integral over the *same* sample, and depends on the shape too. §37.9 proves that the two dependences cancel: for a sample of any shape, the heat exceeds $2\eta\,\delta^{*2}V$ by the same amount. The ball is then a permitted choice, provided heat and mean strain are both taken on it.
 
 With the print's heat, (37.129) and (37.133) give $2\eta^*\delta^2(1-2\varphi)=2\eta\,\delta^2(1-\varphi)$, and to first order
 
@@ -732,7 +777,7 @@ The thesis states it as a theorem: if very small rigid spheres are suspended in 
 
 #### 6. The volume of a sugar molecule
 
-The thesis applies the formula to cane sugar in water. From measurements by Burkhard, taken from the tables of Landolt and Börnstein, a solution of 1 percent has $\eta^*/\eta=1{,}0245$ at 20°. With $c=1$ this gives $\varphi=0.0245$ for very nearly 0.01 g of sugar in 1 cm³: 1 g of dissolved sugar acts as rigid spheres with the volume 2,45 cm³. But 1 g of solid sugar has the volume 0,61 cm³, and the density of the solution shows that sugar takes up this same volume when dissolved.[^373-12] The effect on the viscosity is therefore four times what suspended solid sugar would give. The thesis draws a conclusion: the result can hardly be read in molecular theory other than by assuming that the dissolved molecule hinders the water next to it, “so daß ein Quantum Wasser, dessen Volumen ungefähr das Dreifache des Volums des Zuckermoleküls ist, an das Zuckermolekül gekettet ist” (so that a quantity of water, whose volume is about three times that of the sugar molecule, is chained to it, this book's translation).[^373-13] The picture of bound water rests on the factor 1. §37.9 returns to it.
+The thesis applies the formula to cane sugar in water. From measurements by Burkhard, taken from the tables of Landolt and Börnstein, a solution of 1 percent has $\eta^*/\eta=1{,}0245$ at 20°. With $c=1$ this gives $\varphi=0.0245$ for very nearly 0.01 g of sugar in 1 cm³: 1 g of dissolved sugar acts as rigid spheres with the volume 2,45 cm³. But 1 g of solid sugar has the volume 0,61 cm³, and the density of the solution shows that sugar takes up this same volume when dissolved.[^373-12] The effect on the viscosity is therefore four times what suspended solid sugar would give. The thesis draws a conclusion: the result can hardly be read in molecular theory other than by assuming that the dissolved molecule hinders the water next to it, “so daß ein Quantum Wasser, dessen Volumen ungefähr das Dreifache des Volums des Zuckermoleküls ist, an das Zuckermolekül gekettet ist” (so that a quantity of water, whose volume is about three times that of the sugar molecule, is chained to it, this book's translation).[^373-13] The amount of this water rests on the factor 1. With the factor $\tfrac52$ the volume falls from 2,45 to 0,98 cm³, which is still more than the 0,61 cm³ of solid sugar; §37.9 returns to it.
 
 #### 7. A second equation from diffusion
 
@@ -785,9 +830,9 @@ N_A=4{,}15\cdot10^{23}.
 \end{gathered}\tag{37.139}
 $$
 
-The print does not give the viscosity of water that turns 0,000 25 into a ratio. With 0.0105, this book's interpolation at 18.5° from Thorpe and Rodger's values in the same tables, one gets $X=194$, $Y=3.20\cdot10^{16}$, $a=7.8\cdot10^{-8}$ cm, which is the printed radius, and $N_A=4.11\cdot10^{23}$, 0.9 percent below the printed number. *Uncertainty:* none is stated. This book's check of the table shows how much the interpolation matters. Between solutions of 1 and 5 percent the increase per percent is 0.00028; between water and the 1 percent solution it is 0.00014 with Hosking's values for water and 0.00020 with Thorpe and Rodger's. The supplement does not say how it interpolated. Increases of 0.00028 and 0.00020 in place of 0.00025 would give $3.9\cdot10^{23}$ and $4.6\cdot10^{23}$.[^373-20]
+The print does not give the viscosity of water that turns 0,000 25 into a ratio. With 0.0105, this book's interpolation at 18.5°, linear in the logarithm of the viscosity, from Thorpe and Rodger's values in the same tables, one gets $X=194$, $Y=3.20\cdot10^{16}$, $a=7.8\cdot10^{-8}$ cm, which is the printed radius, and $N_A=4.11\cdot10^{23}$, 0.9 percent below the printed number. *Uncertainty:* none is stated. This book's check of the table shows how much the interpolation matters. Between solutions of 1 and 5 percent the increase per percent is 0.00028; between water and the 1 percent solution it is 0.00014 with Hosking's values for water and 0.00020 with Thorpe and Rodger's. The supplement does not say how it interpolated. Increases of 0.00028 and 0.00020 in place of 0.00025 would give $3.9\cdot10^{23}$ and $4.6\cdot10^{23}$.[^373-20]
 
-The second number is 1.98 times the first. The factor comes from the data and not from the theory, which is the same. $Y$ rose from 2.08 to 3.20 (in units of $10^{16}$), mainly through the new diffusion coefficient, and by (37.137) that raises $N_A$ by a factor 1.9. $X$ changed by 3 percent.
+The second number is 1.98 times the first. The factor comes from the data and not from the theory, which is the same. $Y$ rose from 2.08 to 3.20 (in units of $10^{16}$), and by (37.137) that raises $N_A$ by a factor 1.9. Three changes enter $Y=RT/6\pi\eta D$: the temperature (a factor 1.032), the viscosity of water (1.286) and the diffusion coefficient (1.164). The first two belong to the higher temperature of the new measurement. Graham's 0,384, carried from 9,5° to 18,5° with $D$ proportional to $T/\eta$, would be 0.51, against Thovert's 0,33. So at one temperature the two diffusion data differ by about the whole factor in $Y$. $X$ changed by 3 percent.
 
 ### Consequence
 
@@ -795,7 +840,7 @@ Two measurements on a sugar solution had become a size and a number: a sugar mol
 
 The argument as printed leaves four gaps. The value $c=1$ is wrong. The integral of part 5 is conditionally convergent, and the print does not argue the choice of its outer surface. The independence of the spheres limits the result to the first order in $\varphi$. The uniqueness of the flow is sketched and not proved.
 
-In January 1906 the number stood in print as $4{,}15\cdot10^{23}$, with the factor 1. Planck's value from radiation, $6{,}175\cdot10^{23}$ (34.421), is 1.49 times as large. The error stayed for five years, until a measurement on emulsions in Paris disagreed with (37.135) (§37.9). Before that supplement was signed, on 19 December 1905, the *Annalen* had received a further paper of Einstein on grains large enough to be seen.[^373-21] Does one law govern their spreading, their turning and their thinning out with height?
+The supplement signed in January 1906 put the number in print as $4{,}15\cdot10^{23}$, with the factor 1. Planck's value from radiation, $6{,}175\cdot10^{23}$ (34.421), is 1.49 times as large. The error stayed for five years, until a measurement on emulsions in Paris disagreed with (37.135) (§37.9). Before that supplement was signed, on 19 December 1905, the *Annalen* had received a further paper of Einstein on grains large enough to be seen.[^373-21] Does one law govern their spreading, their turning and their thinning out with height?
 
 ## 37.4 Bern, December 1905. One law for every parameter
 
@@ -813,7 +858,7 @@ The paragraph goes on:[^374-3]
 
 In this book's translation: not only the qualitative properties of Brownian motion but also the order of magnitude of the paths traveled by the particles agree entirely with the results of the theory. I will not compare here the meager experimental material at my disposal with the results of the theory, but will leave this comparison to those who treat the subject by experiment.
 
-The work that follows has a different task. It is to supplement the May paper on three points: the rotation of a suspended sphere as well as its progress from place to place; the shortest time of observation for which the May result holds; and a more general method, partly to show how Brownian motion is connected with the foundations of the molecular theory of heat.[^374-4] The method starts from any observable quantity α of a system in equilibrium of temperature, such that the system is in neutral equilibrium at every value of α. Classical thermodynamics, which distinguishes in principle between heat and the other forms of energy, then expects no spontaneous change of α. The molecular theory expects one. The paper asks by what laws it must happen, and names two cases: α is a coordinate of the center of a small sphere in a liquid without gravity, or the angle of rotation of such a sphere about a diameter.[^374-5]
+The work that follows has a different task. It is to supplement the May paper on three points: the rotation of a suspended sphere as well as its progress from place to place; the shortest time of observation for which the May result holds; and a more general method, partly to show how Brownian motion is connected with the foundations of the molecular theory of heat, partly to derive the formulas for both motions in one investigation.[^374-4] The method starts from any observable quantity α of a system in equilibrium of temperature, such that the system is in neutral equilibrium at every value of α. Classical thermodynamics, which distinguishes in principle between heat and the other forms of energy, then expects no spontaneous change of α. The molecular theory expects one. The paper asks by what laws it must happen, and names two cases: α is a coordinate of the center of a small sphere in a liquid without gravity, or the angle of rotation of such a sphere about a diameter.[^374-5]
 
 > **Question.** By what laws must an observable quantity change of itself, if heat is the motion of molecules?
 
@@ -834,7 +879,7 @@ $$
 \langle\Delta^2\rangle=\frac{2kT}{\Gamma_\alpha}\,t .\tag{37.181}
 $$
 
-*Premises.* (i) The system is in equilibrium at the temperature $T$, and its states have the canonical density. (ii) Under a force, $\alpha$ drifts with the speed (force)$/\Gamma_\alpha$, with $\Gamma_\alpha$ independent of $\alpha$. (iii) The change in the time $t$ is the drift plus a thermal step, and the step has a law that is even, does not depend on $\alpha$ or on the force, and has a finite mean square. (iv) The time $t$ is long against the time in which a velocity of $\alpha$ is forgotten, and short against the time in which the force changes along the path. For a displacement of a sphere of radius $a$ in a liquid of viscosity $\eta$, $\Gamma_\alpha=6\pi\eta a$ (§37.1); for a rotation about one axis, $\Gamma_\alpha=8\pi\eta a^3$ (part 7).
+*Premises.* (i) The system is in equilibrium at the temperature $T$, its states have the canonical density, and every value of $\alpha$ has the same weight $A$ (part 2). (ii) Under a force, $\alpha$ drifts with the speed (force)$/\Gamma_\alpha$, with $\Gamma_\alpha$ independent of $\alpha$. (iii) The change in the time $t$ is the drift plus a thermal step, and the step has a law that is even, does not depend on $\alpha$ or on the force, and has a finite mean square. (iv) The time $t$ is long against the time in which a velocity of $\alpha$ is forgotten, and short against the time in which the force changes along the path. For a displacement of a sphere of radius $a$ in a liquid of viscosity $\eta$, $\Gamma_\alpha=6\pi\eta a$ (§37.1); for a rotation about one axis, $\Gamma_\alpha=8\pi\eta a^3$ (part 7).
 
 The second result is the distribution of equal grains with height. With $n(h)$ grains in a unit of volume at the height $h$, a grain of radius $a$ and density $\rho_g$ in a liquid of density $\rho_l$ has
 
@@ -865,7 +910,7 @@ $$
 F(\alpha)=\frac{A(\alpha)\,e^{-\Phi(\alpha)/kT}}{\int A\,e^{-\Phi/kT}\,d\alpha}.\tag{37.183}
 $$
 
-*Premises.* The integral in the denominator is finite, and $\Phi$ depends on the state through $\alpha$ alone. The paper's form, with $A$ left out, holds when $A$ is constant. A sufficient condition is that the energy does not change when $\alpha$ is shifted and the other variables are carried along, as for the coordinate $x$ of a grain far from the walls of a liquid without gravity, or for the angle of a sphere turning about a fixed diameter. The condition can fail. If $\alpha$ is the distance $r$ of the grain from a fixed point, then $A(r)$ grows as $r^2$, the area of the sphere of radius $r$, and the factor must stay. In a field of force, (37.183) is the law (24.138) for the single quantity $\alpha$.
+*Premises.* The integral in the denominator is finite, and $\Phi$ depends on the state through $\alpha$ alone. The paper's form, with $A$ left out, holds when $A$ is constant. A sufficient condition is that a map of the state variables raises $\alpha$ by any chosen amount, keeps the volume element $d^np$ and leaves the energy unchanged. Such a map carries one slice of equal $\alpha$ onto another, with the same volume and the same energies, so the two slices have the same weight. Take the coordinate $x$ of a grain in a liquid without gravity, in a box whose opposite faces are identified (§37.1). The shift of the grain together with all the molecules is such a map. For the angle of a sphere turning about a fixed diameter, the turn of the sphere and of all the liquid about that diameter is one, if the vessel keeps its shape under every such turn. The condition can fail. Let $\alpha$ be the distance $r$ of the grain from a fixed point, and shift grain and molecules by $s$ along the line from the point to the grain. The energy does not change, but the volume element is multiplied by $(1+s/r)^2$. So $A(r)$ grows as $r^2$, the area of the sphere of radius $r$, and the factor must stay. In a field of force, (37.183) is the law (24.138) for the single quantity $\alpha$.
 
 #### 3. A body held by a spring
 
@@ -882,8 +927,8 @@ One page later the same law serves a remark on radiation. A charged body of this
 #### 4. Grains at different heights
 
 <figure id="fig37-18" class="fig gallery">
-<a href="img/annalen-1906-p376-einstein.jpg"><img src="img/annalen-1906-p376-einstein.jpg" alt="The distribution of suspended particles with height, and the start of the treatment of any parameter (p. 376)." width="983" height="1600"></a>
-<figcaption><strong>Fig. 37.18.</strong> The distribution of suspended particles with height, and the start of the treatment of any parameter (p. 376). <a href="https://archive.org/details/sim_annalen-der-physik_1906_19_2/page/n169">Internet Archive</a></figcaption>
+<a href="img/annalen-1906-p376-einstein.jpg"><img src="img/annalen-1906-p376-einstein.jpg" alt="The distribution of suspended particles with height, and the start of § 3, on the thermal changes of a parameter (p. 376)." width="983" height="1600"></a>
+<figcaption><strong>Fig. 37.18.</strong> The distribution of suspended particles with height, and the start of § 3, on the thermal changes of a parameter (p. 376). <a href="https://archive.org/details/sim_annalen-der-physik_1906_19_2/page/n169">Internet Archive</a></figcaption>
 </figure>
 
 A grain heavier than the liquid sinks, unless the thermal motion keeps it up. To ask how small it must be, the paper puts into its law the potential of a grain of volume $v$ and density $\rho_g$ at the height $h$ above the bottom (printed $x$), in a liquid of density $\rho_l$ (printed $\rho_0$):[^374-13]
@@ -902,7 +947,7 @@ $$
 h_0=\frac{kT}{m'g}=\frac{3kT}{4\pi a^3(\rho_g-\rho_l)g}.\tag{37.185}
 $$
 
-This book takes, as an example that is not in the paper, $a=0.5$ µm, $\rho_g-\rho_l=0.1$ g/cm³, $T=290$ and $N_A=4\cdot10^{23}$. Then $h_0$ is 11.7 µm, about 12 times the diameter of the grain. For a grain ten times larger in radius, $h_0$ is a thousand times smaller, about 12 nm, much less than the grain itself: a grain of 5 µm lies on the bottom. A law of this form for grains in a liquid thus stands in print in December 1905. §37.6 takes up the counts.
+This book takes, as an example that is not in the paper, $a=0.5$ µm, $\rho_g-\rho_l=0.1$ g/cm³, $T=290$ and $N_A=4\cdot10^{23}$. Then $h_0$ is 11.7 µm, about 12 times the diameter of the grain. For a grain ten times larger in radius, $h_0$ is a thousand times smaller, about 12 nm, much less than the grain itself: a grain of 5 µm radius lies on the bottom. A law of this form for grains in a liquid thus stands in a paper signed in December 1905 and printed in 1906. §37.6 takes up the counts.
 
 #### 5. Drift and thermal steps
 
@@ -945,11 +990,11 @@ $$
 
 This is equation (II) of the paper, and (37.181) with $B=1/\Gamma_\alpha$. The force, introduced to make the argument, drops out of the result; and $\psi$ was not allowed to depend on it.
 
-Where is the gap? The expansion of $F$ is cut after the first order, and the paper says only that $\Delta$ is infinitely small. The terms left out are of order $\langle|\Delta|^3\rangle$. For them to be small against the term kept, the thermal steps must be small against the length over which $\Phi$ changes by $kT$. The drift must be short against the time in which $\Phi'$ changes along its path. The argument also takes drift and step as additive, and takes it that no steady current runs round the line, which holds for a line closed at its ends and for a potential that has one value at each angle.
+Where is the gap? The expansion of $F$ is cut after the first order, and the paper says only that $\Delta$ is infinitely small. In $n_2-n_3$ the terms with $F''$ cancel, so the first term left out there is $-F'''(\alpha_0)\,\langle\Delta^4\rangle/24$, if that mean is finite. The count $n_1$ is also cut, at the first order in $t$. For the terms left out of $n_2-n_3$ to be small against the term kept, the thermal steps must be small against the length over which $\Phi$ changes by $kT$. The drift must be short against the time in which $\Phi'$ changes along its path. The argument also takes drift and step as additive, and takes it that no steady current runs round the line, which holds for a line closed at its ends and for a potential that has one value at each angle.
 
 #### 6. Modern form: the law for a diffusion
 
-*This part is later than the paper.* The expansion can be replaced by one premise: $\alpha$ moves as a diffusion with drift, so that its density $P(\alpha,t)$ obeys
+*This part is later than the paper.* With $A$ constant, as before, the expansion can be replaced by one premise: $\alpha$ moves as a diffusion with drift, so that its density $P(\alpha,t)$ obeys
 
 $$
 \frac{\partial P}{\partial t}=\frac{\partial}{\partial\alpha}\Big[\frac{\Phi'}{\Gamma_\alpha}P+D\,\frac{\partial P}{\partial\alpha}\Big].\tag{37.190}
@@ -970,7 +1015,7 @@ $$
 \langle x^2\rangle=\frac{RT}{N_A}\,\frac{t}{3\pi\eta a}.
 $$
 
-This is (37.61). For rotation about a diameter the friction coefficient is the torque per unit angular speed. The paper takes it from Kirchhoff: a torque $D$ turns the sphere with the angular speed $\psi=D/8\pi kP^3$, so that $B=1/8\pi kP^3$.[^374-19] (Here $D$ is a torque and $\psi$ an angular speed.) The value is proved as follows. Let a rigid sphere of radius $a$ turn with the angular velocity $\boldsymbol\omega$ in a liquid at rest at infinity, with slow steady flow ($\rho_l\,\omega a^2/\eta\ll1$) and no slip. The flow
+This is (37.61). For rotation about a diameter the friction coefficient is the torque per unit angular speed. The paper cites Kirchhoff for it: a torque $D$ turns the sphere with the angular speed $\psi=D/8\pi kP^3$, so that $B=1/8\pi kP^3$.[^374-19] (Here $D$ is a torque and $\psi$ an angular speed.) The value is proved as follows. Let a rigid sphere of radius $a$ turn with the angular velocity $\boldsymbol\omega$ in a liquid at rest at infinity, with slow steady flow ($\rho_l\,\omega a^2/\eta\ll1$) and no slip. The flow
 
 $$
 \mathbf u=\boldsymbol\omega\times\mathbf r\;\frac{a^3}{r^3},\qquad p=\text{const},\tag{37.191}
@@ -1073,7 +1118,7 @@ One thing is left out. A sphere that changes its speed also sets the liquid arou
 </figure>
 ### Consequence
 
-The December paper gives the law for any parameter of a body in equilibrium: the exponential law (37.183) for where it stands under a force, and (37.189) for how far it moves in the time $t$. The two together need the canonical law and a friction coefficient. Applied to a grain they give a distribution in height, a law for the progress, a law for the rotation and a shortest time. Each of the four is something that an observer could measure, and each contains $N_A$. The paper does not make the comparison. It gives the order of magnitude as agreeing and leaves the rest to “diejenigen ... welche das Thema experimentell behandeln”, those who treat the subject by experiment.[^374-3]
+The December paper gives the law for any parameter of a body in equilibrium: the exponential law (37.183) for where it stands under a force, and (37.189) for how far it moves in the time $t$. They need the canonical law, a friction coefficient, and, for the distance moved, a constant $A$ and a drift and a thermal step that add, over times that are neither too short nor too long. Applied to a grain they give a distribution in height, a law for the progress, a law for the rotation and a shortest time. Each of the four is something that an observer could measure, and each contains $N_A$. The paper does not make the comparison. It gives the order of magnitude as agreeing and leaves the comparison “denjenigen ..., welche das Thema experimentell behandeln”, to those who treat the subject by experiment.[^374-3]
 
 The paper reasons from the canonical law and does not follow a single collision. In Lemberg a paper on the same subject, laid before the Cracow Academy on 9 July 1906, went the other way.[^374-25] It asked how millions of small pushes, coming from all sides, can move a grain at all, and whether they do not cancel.
 
@@ -1092,7 +1137,7 @@ Smoluchowski opens with Einstein. The question of what the movement is, the pape
 
 > “Die Ergebnisse derselben stimmen nun vollkommen mit einigen Resultaten überein, welche ich vor mehreren Jahren in Verfolgung eines ganz verschiedenen Gedankenganges erhalten hatte, und welche ich seither als gewichtiges Argument für die kinetische Natur dieses Phänomens ansehe.”
 
-In this book's translation: their results now agree completely with some results which I had obtained several years ago by following a quite different line of thought, and which I have since regarded as a weighty argument for the kinetic nature of this phenomenon. Smoluchowski had meant to test the consequences by experiment and had not been able to. The paper was published now to help clear up the question, and because its method seemed to its author “direkter, einfacher und darum vielleicht auch überzeugender zu sein scheint als jene Einsteins” (in this book's translation: more direct, simpler and therefore perhaps also more convincing than Einstein's).[^375-2] The words “several years ago” are the author's own. This book has found no document of those results from an earlier date.
+In this book's translation: their results now agree completely with some results which I had obtained several years ago by following a quite different line of thought, and which I have since regarded as a weighty argument for the kinetic nature of this phenomenon. Smoluchowski had meant to test the consequences by experiment and had not been able to. The paper was published now to help clear up the question, and because, in the author's words, the method seemed “direkter, einfacher und darum vielleicht auch überzeugender” (in this book's translation: more direct, simpler and therefore perhaps also more convincing) than Einstein's.[^375-2] The words “several years ago” are the author's own. This book has found no document of those results from an earlier date.
 
 
 <figure id="fig37-22" class="fig gallery">
@@ -1111,7 +1156,7 @@ Later than this section: the university at Cracow elected Smoluchowski rector in
 
 <figure id="fig37-24" class="fig gallery">
 <a href="img/cracow-collegium-novum-lepszy-1906.jpg"><img src="img/cracow-collegium-novum-lepszy-1906.jpg" alt="The Collegium Novum, the main building of the university in Cracow, from a book of 1906." width="1600" height="1057"></a>
-<figcaption><strong>Fig. 37.24.</strong> The Collegium Novum, the main building of the university in Cracow, from a book of 1906. <a href="https://archive.org/details/krakauleps00leps/page/n97">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 37.24.</strong> The Collegium Novum, the main building of the university in Cracow, from a book of 1906. <a href="https://archive.org/details/krakauleps00leps/page/n96">Internet Archive</a></figcaption>
 </figure>
 The question of the paper is mechanical. A grain that can be seen under the microscope is struck from all sides by molecules whose mass, for a grain of diameter $10^{-4}$ cm, is about $10^{-10}$ of its own. How can such pushes move it, and why do they not cancel?
 
@@ -1265,7 +1310,7 @@ $$
 \frac{S}{S'}=\frac{2/3}{9/32}=\frac{64}{27}.\tag{37.253}
 $$
 
-The paper then tests a rougher method on the same grain. Let the grain's velocity simply die away as $V=Ce^{-t/\tau}$ with $\tau=M/S$, and treat the grain as a molecule of a gas with the free path $\lambda=C\tau$. For such a molecule, with $1/\tau$ free paths in a second, gas theory gives $\Lambda=\lambda\sqrt{2/\tau}$ (the 2 is the mean square of a path length that is spread exponentially about the mean $\lambda$, divided by $\lambda^2$; this book's gloss). The result is $\Lambda=c\sqrt{2m/S}$, the paper's (18), that is, $\Lambda^2=6kT/S$.[^375-16] This is (37.252) for one second, with $S$ in place of $S'$. Smoluchowski calls the method approximate. It takes the distance $C\tau$, although the grain has covered $C\tau(1-e^{-1})$ at the end of the time $\tau$; on the other side it leaves out the velocity that still persists then. The order of magnitude, the paper says, is not affected.[^375-16] In fact, for the fading velocity of §37.4 the two errors cancel at long times (this book's remark): the whole distance $\int_0^\infty Ce^{-s/\tau}ds$ is $C\tau$, and (37.197) gives $6kTt/S$ exactly when $t\gg\tau$.
+The paper then tests a rougher method on the same grain. Let the grain's velocity simply die away as $V=Ce^{-t/\tau}$ with $\tau=M/S$, and treat the grain as a molecule of a gas with the free path $\lambda=C\tau$. For such a molecule, with $1/\tau$ free paths in a second, gas theory gives $\Lambda=\lambda\sqrt{2/\tau}$ (the 2 is the mean square of a path length that is spread exponentially about the mean $\lambda$, divided by $\lambda^2$; this book's gloss). The result is $\Lambda=c\sqrt{2m/S}$, the paper's (18), that is, $\Lambda^2=6kT/S$.[^375-16] This is (37.252) for one second, with $S$ in place of $S'$. Smoluchowski calls the method approximate. It takes the distance $C\tau$, although the grain has covered $C\tau(1-e^{-1})$ at the end of the time $\tau$; on the other side it leaves out the velocity that still persists then. The order of magnitude, the paper says, is not affected.[^375-16] In fact, for the fading velocity of §37.4 the two errors cancel at long times (this book's remark): the whole distance $\int_0^\infty Ce^{-s/\tau}ds$ is $C\tau$, and (37.197), taken for three directions, is $6kT/S$ times $t-\tau(1-e^{-t/\tau})$, so that its ratio to $6kTt/S$ tends to 1 for $t\gg\tau$.
 
 With $S=\tfrac23\nu m$ the rough method gives $\Lambda=c\sqrt{3/\nu}$, its (21), where the walk gave $\tfrac83c/\sqrt\nu$. The paper notes that the two differ only in the numerical factor, and then:[^375-17]
 
@@ -1301,13 +1346,13 @@ The collisions number $\nu=\pi a^2n_{\rm m}\bar c$ in a second, so the friction 
 
 #### 8. The test against Exner
 
-For water at 20° and a grain of diameter $10^{-4}$ cm the paper finds from its large-grain formula $\Lambda=1{,}8\cdot10^{-4}$ cm in a second.[^375-20] With $\eta=0.010$ g per cm and second and $T=293$ K, this book finds $2.5\cdot10^{-4}$ cm from (37.254), and $1.6\cdot10^{-4}$ cm from Einstein's law. The paper does not state the values of $c$ and $m$ that it put in, so the cause of the difference cannot be decided. The measured speeds cannot be compared with $\Lambda$ directly, Smoluchowski explains, because they depend on how finely the observer can follow the bends of the path. The paper adds: “Ich vermute, daß das soeben angeführte Beispiel die Genauigkeitsgrenze der Exnerschen Methode charakterisiert und daß man seine Zahlen (mit Rücksicht auf § 9) durch $\pi\sqrt{10}/4$ dividieren müsse, um den mittleren Sekundenweg zu erhalten” (in this book's translation: I suppose that the example just given marks the limit of accuracy of Exner's method, and that his numbers would have to be divided by $\pi\sqrt{10}/4$, with regard to § 9, to give the mean path in a second).[^375-20] The divisor is about 2.48, and Exner's three speeds become $1.1$ to $1.5\cdot10^{-4}$ cm.
+For water at 20° and a grain of diameter $10^{-4}$ cm the paper finds from its large-grain formula $\Lambda=1{,}8\cdot10^{-4}$ cm in a second.[^375-20] With $\eta=0.010$ g per cm and second and $T=293$ K, this book finds $2.5\cdot10^{-4}$ cm from (37.254), and $1.6\cdot10^{-4}$ cm from Einstein's law. The paper does not state the values of $c$ and $m$ that it put in, so the cause of the difference cannot be decided. The measured speeds cannot be compared with $\Lambda$ directly, Smoluchowski explains, because they depend on how finely the observer can follow the bends of the path. The paper adds: “Ich vermute, daß das soeben angeführte Beispiel die Genauigkeitsgrenze der Exnerschen Methode charakterisiert und daß man seine Zahlen (mit Rücksicht auf § 9) durch $\pi\sqrt{10}/4$ dividieren müsse, um den mittleren Sekundenweg zu erhalten” (in this book's translation: I suppose that the example just given marks the limit of accuracy of Exner's method, and that his numbers would have to be divided by $\pi\sqrt{10}/4$, with regard to § 9, to give the mean path in a second).[^375-20] The divisor has two parts. The $\sqrt{10}$ is the paper's example: pictures taken every tenth of a second give a summed path $\sqrt{10}$ times as long as the straight steps from second to second.[^375-20] The $\pi/4$ comes from § 9: what is seen is only the projection of a motion in space, so that measured lengths are to be multiplied by $4/\pi$.[^375-10] The divisor is about 2.48, and Exner's three speeds become $1.1$ to $1.5\cdot10^{-4}$ cm.
 
 The paper concludes that the value so found lies close to the theoretical one, so that the gap in order of magnitude, brought forward as the main objection to the kinetic theory, turns into an argument for it.[^375-21] It adds further agreements. The movement does not depend on the mass of the grain. It grows as the grain shrinks, though Exner's numbers follow a lower power of the diameter than the theory and Wiener's a higher one. From 20° to 71° Exner's numbers rise in the ratio 1,6, where the formula gives 1,8. And the movement is small in viscous liquids. More exact measurements are needed, it says,[^375-21]
 
 > “aber soweit unsere gegenwärtigen Kenntnisse reichen, sind wir wohl berechtigt, das Brownsche Phänomen als einen augenscheinlichen Beweis unserer molekular-kinetischen Hypothesen anzusehen.”
 
-In this book's translation: but as far as our present knowledge reaches, we are surely justified in regarding the Brownian phenomenon as a visible proof of our molecular-kinetic hypotheses. The agreement in order of magnitude carries that conclusion. It does not choose between two formulas whose displacements differ by a factor 1.54, when the comparison passes through a supposed divisor of 2.48.
+In this book's translation: but as far as our present knowledge reaches, we are surely justified in regarding the Brownian phenomenon as an evident proof of our molecular-kinetic hypotheses. The agreement in order of magnitude carries that conclusion. It does not choose between two formulas whose displacements differ by a factor 1.54, when the comparison passes through a supposed divisor of 2.48.
 
 #### 9. The judgment on Einstein
 
@@ -1338,9 +1383,9 @@ For the question of orders of magnitude that is so. For a count of molecules it 
 
 ### Consequence
 
-The two papers reached one law, $\overline{x^2}$ proportional to $t$ and to $1/\eta a$, by different roads: Einstein from pressure, diffusion and equilibrium, Smoluchowski from the collisions. In 1906 they disagreed by the factor $64/27$ in the mean square. Within Smoluchowski's paper that factor is the quotient of two estimates of one friction (37.253), carried from small grains to large ones by assumption. The derivations of §37.2 and §37.4 do not contain it. The paper also states the law of distribution with height, with a reference to Einstein, and remarks that for grains visible in the microscope it would be noticeable only in exceptional cases.[^375-25]
+The two papers reached one law, $\overline{x^2}$ proportional to $t$ and to $1/\eta a$, by different roads: Einstein from pressure, diffusion and equilibrium, Smoluchowski from the collisions. In 1906 they disagreed by the factor $64/27$ in the mean square. Within Smoluchowski's paper that factor is the quotient of two estimates of one friction (37.253), carried from small grains to large ones by assumption. The derivations of §37.2 and §37.4 do not contain it. The paper also states the law of distribution with height, with a reference to Einstein, and concludes from it that a lasting stability of a suspension, with grains held up against gravity, would be noticeable for grains visible in the microscope only in exceptional cases.[^375-25]
 
-Einstein and Smoluchowski were in touch by 1908. On 11 June of that year Einstein wrote to Smoluchowski: “I am sending you those of my papers that might still be of interest. At the same time, I wish to ask you to send me your papers, for I would like to study them more thoroughly” (the English of a modern study).[^375-26] A draft letter of Smoluchowski to Perrin, dated 24 January 1909, states that its writer had worked on the subject since 1900, and it grants Einstein the formula: “I indulge in recording that the priority is due Einstein (1905a, b)”. It is a draft. Whether a letter was sent is not known to this book.[^375-27]
+Einstein and Smoluchowski were in touch by 1908. On 11 June of that year Einstein wrote to Smoluchowski: “I am sending you those of my papers that might still be of interest. At the same time, I wish to ask you to send me your papers, for I would like to study them more thoroughly” (the English of a modern study).[^375-26] A draft letter of Smoluchowski to Perrin, dated 24 January 1909, states that its writer had worked on the subject since 1900, and it grants Einstein the formula: “I indulge in recording that the priority is due Einstein (1905a, b)”. The same draft adds that the paper of 1906 began with a general analysis of the experimental data on Brownian motion, to be compared with theory, “the problem, which Einstein did not consider at all”. It is a draft. Whether a letter was sent is not known to this book.[^375-27]
 
 In Paris, by then, Perrin had begun to count grains under the microscope.[^375-28]
 
@@ -1349,8 +1394,8 @@ In Paris, by then, Perrin had begun to count grains under the microscope.[^375-2
 ### Situation
 
 <figure id="fig37-28" class="fig gallery">
-<a href="img/paris-pantheon-photochrom.jpg"><img src="img/paris-pantheon-photochrom.jpg" alt="A view of Paris near the Sorbonne, photochrom of the 1890s." width="1178" height="1600"></a>
-<figcaption><strong>Fig. 37.28.</strong> A view of Paris near the Sorbonne, photochrom of the 1890s. <a href="https://www.loc.gov/pictures/item/2017660002/">Library of Congress</a></figcaption>
+<a href="img/paris-pantheon-photochrom.jpg"><img src="img/paris-pantheon-photochrom.jpg" alt="The Panthéon, in the quarter of the Sorbonne, photochrom of the 1890s." width="1178" height="1600"></a>
+<figcaption><strong>Fig. 37.28.</strong> The Panthéon, in the quarter of the Sorbonne, photochrom of the 1890s. <a href="https://www.loc.gov/pictures/item/2017660002/">Library of Congress</a></figcaption>
 </figure>
 
 On 11 May 1908 J. Violle presented to the Academy of Sciences in Paris a note by Jean Perrin with the title “L'agitation moléculaire et le mouvement brownien”. A small particle in a liquid at equilibrium moves without pause and irregularly, the more quickly the smaller it is. This is the Brownian motion. The note credits Gouy with showing that the agitation belongs to fluids as such and with proposing that it is a visible consequence of the molecular blows on the particle. Perrin called this hypothesis brilliant and not yet established, not even as to the order of magnitude, and set the aim in one sentence:[^376-1]
@@ -1359,7 +1404,7 @@ On 11 May 1908 J. Violle presented to the Academy of Sciences in Paris a note by
 
 In this book's translation: I hope to prove, by the experiments that will be summarized, that molecular agitation is really the cause, and the only cause, of the Brownian motion.
 
-The law that the experiments were to use was already in print. In December 1905 Einstein had given the distribution of suspended particles over height, the formula (37.182) of §37.4, for particles that are not held where they reach the bottom. Smoluchowski cited the page in 1906. Perrin's note of May 1908 derives the law anew and does not mention this print.[^376-2]
+The law that the experiments were to use was already in print. In a paper signed in December 1905 and printed in 1906, Einstein had given the distribution of suspended particles over height, the formula (37.182) of §37.4, for particles that are not held where they reach the bottom. Smoluchowski cited the page in 1906. Perrin's note of May 1908 derives the law anew and does not mention this print.[^376-2]
 
 The molecular theory makes a claim about these particles that a count can test. If a grain is a very heavy molecule, its mean kinetic energy is that of a molecule of the water around it. Then a column of grains must thin out upward as the air does, and the height over which it thins out fixes the number $N_A$ of molecules in a gram-molecule.
 
@@ -1380,7 +1425,7 @@ The École normale supérieure admitted Perrin in 1890; Perrin entered in 1891, 
 
 In 1898 Perrin was charged with a course of physical chemistry at the Sorbonne, and from 1900 also taught at the École normale supérieure de Sèvres. Research stopped. By Perrin's later account, a visit to foreign laboratories came first, then the new teaching and the fitting of a small laboratory, in which G. Urbain worked on the rare earths and Debierne found actinium; steady research began again only in 1903. A book on the principles of thermodynamics came out of the course.[^376-5] In the years of the Dreyfus affair Perrin was on Dreyfus's side from early on.[^376-6]
 
-One more matter was at stake for Perrin. There were physicists and chemists who held that atoms were a hypothesis that science should do without. Perrin wrote in 1923:[^376-7]
+Perrin had also taken a side in a dispute. There were physicists and chemists who held that atoms were a hypothesis that science should do without. Perrin wrote in 1923, looking back:[^376-7]
 
 > “A diverses reprises, en ce temps où les énergétistes des écoles d'Ostwald ou de Duhem s'élevaient contre ces hypothèses qu'ils déclaraient inutiles et sans fondement, j'avais été de ceux qui persistaient à défendre les conceptions atomistiques.”
 
@@ -1390,7 +1435,7 @@ In this book's translation: several times, in the days when the energeticists of
 
 <figure id="fig37-30" class="fig gallery">
 <a href="img/comptes-rendus-1908-p967-perrin.jpg"><img src="img/comptes-rendus-1908-p967-perrin.jpg" alt="The start of Perrin&#x27;s note on molecular agitation and Brownian motion, 11 May 1908. The figure above it belongs to the note before." width="1203" height="1600"></a>
-<figcaption><strong>Fig. 37.30.</strong> The start of Perrin's note on molecular agitation and Brownian motion, 11 May 1908. The figure above it belongs to the note before. <a href="https://archive.org/details/comptesrendusheb146acad/page/n983">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 37.30.</strong> The start of Perrin's note on molecular agitation and Brownian motion, 11 May 1908. The figure above it belongs to the note before. <a href="https://archive.org/details/comptesrendusheb146acad/page/n980">Internet Archive</a></figcaption>
 </figure>
 
 The grains were gamboge, the yellow resin of water colors. Rubbed up in water, a stick of it gives an emulsion full of spheres in lively motion. Spun in a centrifuge, the emulsion keeps only grains too small to be seen as spheres but visible in light from the side, all of nearly the same brightness and so, the note argues, of nearly the same size. Perrin put a diluted drop into a flat preparation about 0,12 mm thick, waited some hours for the permanent state, and counted the grains seen at several depths with a microscope of small depth of field, in several thousand readings. Where the concentration is called 100 at one level, at 25, 50, 75 and 100 microns lower it was[^376-8]
@@ -1413,9 +1458,11 @@ The note turned the comparison around: if the grain has exactly the energy of a 
 
 > “Leur nombre N par molécule-gramme, déduit de l'égalité précédente, supposée rigoureuse, est $6{,}7\cdot10^{23}$.”
 
-In this book's translation: their number $N$ per gram-molecule, deduced from the preceding equality, taken as exact, is $6{,}7\cdot10^{23}$. The grains acted as visible molecules of a perfect gas with a molecular weight of about $3\cdot10^9$. The equal mean energy of grain and molecule, the note says, is the hypothesis that Einstein and Langevin had named as equivalent to Gouy's.[^376-10]
+In this book's translation: their number $N$ per gram-molecule, deduced from the preceding equality, taken as exact, is $6{,}7\cdot10^{23}$. The grains acted as visible molecules of a perfect gas with a molecular weight of about $3\cdot10^9$ (the note prints “3 milliards (3,3.10⁹)”). The equal mean energy of grain and molecule, the note says, is the hypothesis that Einstein and Langevin had named as equivalent to Gouy's.[^376-10]
 
-The arithmetic holds. A halving over 100 microns gives $k=359.6\cdot10^{-16}$; the radius that follows from the mass and the density is 0.120 µm, and Stokes's law applied to the fall of 0,97 mm per day with a viscosity of 0.01 gives 0.121 µm. The number 343 implies a temperature of 288.6 K, and $RT/k$ at that temperature is $6.68\cdot10^{23}$. One printed quantity does not fit: the note says that $49{,}586$ cm³ of the emulsion contained 49,299 g of water and 0,287 g of gamboge, and $49.299+0.287$ is 49.586 exactly, so the figure given as a volume appears to be the total mass.[^376-11]
+The note's mass of $9{,}80\cdot10^{-15}$ g times its number $N$ of $6{,}7\cdot10^{23}$ is $6.6\cdot10^9$ by this book's computation, twice the printed figure. The mass of the grain divided by the mass of one hydrogen molecule (2.016 g over the note's $N$) is $3.3\cdot10^9$. The page does not say how its figure was formed.
+
+The other arithmetic of the note holds. A halving over 100 microns gives $k=359.6\cdot10^{-16}$; the radius that follows from the mass and the density is 0.120 µm, and Stokes's law applied to the fall of 0,97 mm per day with a viscosity of 0.01 gives 0.121 µm. The number 343 implies a temperature of 288.6 K, and $RT/k$ at that temperature is $6.68\cdot10^{23}$. One more printed quantity does not fit: the note says that $49{,}586$ cm³ of the emulsion contained 49,299 g of water and 0,287 g of gamboge, and $49.299+0.287$ is 49.586 exactly, so the figure given as a volume appears to be the total mass.[^376-11]
 
 #### 3. The law, its premises, and what it rests on
 
@@ -1486,8 +1533,8 @@ The largest difference between counting and Stokes's law is 14 against 15, about
 
 
 <figure id="fig37-31" class="fig gallery">
-<a href="img/perrin-grains-fig3.jpg"><img src="img/perrin-grains-fig3.jpg" alt="Perrin&#x27;s drawing of the granules fixed inside one square of the microscope field." width="960" height="975"></a>
-<figcaption><strong>Fig. 37.31.</strong> Perrin's drawing of the granules fixed inside one square of the microscope field. <a href="https://archive.org/details/brownianmovement00perr/page/n45">Internet Archive</a></figcaption>
+<a href="img/perrin-grains-fig3.jpg"><img src="img/perrin-grains-fig3.jpg" alt="Perrin&#x27;s drawing of the granules fixed inside one square of the microscope field, from the English translation of the memoir, 1910." width="960" height="975"></a>
+<figcaption><strong>Fig. 37.31.</strong> Perrin's drawing of the granules fixed inside one square of the microscope field, from the English translation of the memoir, 1910. <a href="https://archive.org/details/brownianmovement00perr/page/n44">Internet Archive</a></figcaption>
 </figure>
 #### 5. Counting the layers
 
@@ -1509,7 +1556,7 @@ Perrin answered on 7 September. Stokes's law, the note recalls, assumes a contin
 
 In this book's translation: as J. Duclaux said in a friendly and thorough criticism of my work, one is then fully justified in finding the applications of Stokes's law very risky. I therefore tried a direct experimental check. The check was the comparison of the three radii described above, for four emulsions, with the density now put at 1,207, correcting the first measurements. The radii by counting, by rows and by Stokes's law agreed, and Perrin concluded that the law holds for radii near a tenth of a micron.[^376-23] The numbers of this note differ a little from those of the memoir's table above.
 
-On 21 September came the first values after the correction. For the first emulsion, “toutes rectifications faites”, with all corrections made, $k=42{,}5\cdot10^{-15}$ and $N=5{,}7\cdot10^{23}$. Duclaux had rightly observed the error in the density, Perrin wrote, without giving, “je crois”, the exact reason. A second emulsion, with grains about 8 times heavier, gave $6{,}0\cdot10^{23}$; a third, with grains about 27 times heavier than the first, gave $5{,}4\cdot10^{23}$.[^376-24] At 20 °C the three printed values of $k$ give $5.74$, $6.03$ and $5.54$ (in units of $10^{23}$). The third does not follow to the last digit; the note does not print the temperature of that series. Also, the change of density from 1,35 to 1,207 alone, with the same fall and counts, would turn $360\cdot10^{-16}$ into $468\cdot10^{-16}$, while the note has $425\cdot10^{-16}$; the other corrections are not listed.
+On 21 September came the first values after the correction. For the first emulsion, “toutes rectifications faites”, with all corrections made, $k=42{,}5\cdot10^{-15}$ and $N=5{,}7\cdot10^{23}$. Duclaux had rightly observed the error in the density, Perrin wrote, without giving, “je crois”, the exact reason. A second emulsion, with grains about 8 times heavier, gave $k=40{,}4\cdot10^{-15}$ and $6{,}0\cdot10^{23}$; a third, with grains about 27 times heavier than the first, gave $k=44\cdot10^{-15}$ and $5{,}4\cdot10^{23}$.[^376-24] At 20 °C the three printed values of $k$ give $5.74$, $6.03$ and $5.54$ (in units of $10^{23}$). The third does not follow to the last digit; the note does not print the temperature of that series. Also, the change of density from 1,35 to 1,207 alone, with the same fall and counts, would turn $360\cdot10^{-16}$ into $468\cdot10^{-16}$, while the note has $425\cdot10^{-16}$; the other corrections are not listed.
 
 The note of 21 September has one more number to read with care. It reports counts for grains of radius 0,21 µm at the levels $h$, $h+40\,$µm, $h+80\,$µm and $h+120\,$µm.[^376-24] The memoir gives the same four numbers, 100, 47, 22,6 and 12, for planes 30 microns apart, and the note of 5 October also has $h=30\,$µm. With (37.304) the steps of 30 microns lead to $N_A$ near $71\cdot10^{22}$, steps of 40 microns to $53\cdot10^{22}$; the 40 is a slip or misprint, on this book's inference from the recomputation.
 
@@ -1532,7 +1579,7 @@ The memoir of 1909 brings together five series and a sixth.[^376-26]
 |---|---|---|---|---|---|
 | 1 | gamboge, poorly washed | about 0,14 | | about 3000 grains | 50 to 80 |
 | 2 | gamboge, not very uniform | about 0,30 | 0,21 | about 3000 grains | 75 |
-| 3 | gamboge, impure | 0,29 | 0,30 | photographs | 65 |
+| 3 | gamboge, impure | 0,29 | 0,30 | about 3000 grains, photographs | 65 |
 | 4 | gamboge | 0,45 | 0,21 | about 4000 grains | 72 |
 | 5 | mastic, with Dabrowski | 0,52 | 0,063 | about 7500, 12 photographs | 70 |
 | 6 | gamboge | 0,212 | 0,2067 | 13 000 grains | 70,5 |
@@ -1578,7 +1625,7 @@ The memoir draws the conclusion after the first five series. Before the experime
 
 In this book's translation: it becomes rather difficult to deny the objective reality of molecules.
 
-The statement is measured: the series give values from about 50 to 80, and the memoir does not claim more than a mean departure below 15 percent. The largest grains behave like molecules of a perfect gas whose gram-molecule would weigh 200 000 tonnes, in emulsions that contained at most a thousandth of resin and whose osmotic pressure stayed below a thousand-millionth of an atmosphere.[^376-35] At the end of the memoir Perrin thanked Chaudesaigues for most of the readings of displacements in gamboge, Dabrowski for a friendly insistence that Perrin repeat on mastic what had first been done on gamboge, and Dastre for the centrifuge.[^376-36]
+The statement is measured: the series give values from about 50 to 80, and the memoir does not claim more than a mean departure below 15 percent. The memoir says that the largest grains behave like molecules of a perfect gas whose gram-molecule would weigh 200 000 tonnes; it gives no radius at this place. By this book's computation, with $N_A=70{,}5\cdot10^{22}$, a gram-molecule of the mastic grains of radius 0,52 µm would weigh about 440 000 tonnes, and one of the gamboge grains of radius 0,45 µm about 325 000 tonnes. Neither radius gives the printed figure, and the page does not say how it was found. The emulsions of these measurements contained at most a thousandth of resin, and their osmotic pressure stayed below a thousand-millionth of an atmosphere.[^376-35] At the end of the memoir Perrin thanked Chaudesaigues for most of the readings of displacements in gamboge, Dabrowski for a friendly insistence that Perrin repeat on mastic what had first been done on gamboge, and Dastre for the centrifuge.[^376-36]
 
 The equal share of energy rests here on the positions of many grains at one time. It predicts also what one grain does in a given time. Ten months before the memoir, in November 1908, a student in Perrin's laboratory had printed a first set of readings of single grains. Do they go as far as the theory says?
 
@@ -1600,9 +1647,13 @@ Perrin's memoir of September 1909 states the two formulas in its own letters and
 
 Perrin names two premises that go beyond the irregularity of the motion.[^377-4] One is Stokes's law under a constant force for grains in Brownian motion, which the memoir regards as established by its own experiment on falling grains (§37.6). The other is that the mean energy of a granule equals the molecular energy, and through this premise $N_A$ enters. The memoir then writes, with $\zeta$ for the viscosity, $\tau$ for the time and $\xi^2$ for the mean square of the projection on a horizontal axis, $\xi^2=\tau\,(RT/N)(1/3\pi a\zeta)$. This book writes $\eta$ for $\zeta$, $\langle x^2\rangle$ for $\xi^2$ and $N_A$ for $N$, and keeps $\xi$ when it reports Perrin's tables. For the turning of a sphere about one axis the memoir prints $\alpha^2=\tau\,(RT/N)(1/4\pi\zeta a^3)$, the mean square (37.193) that §37.4 derives, with $\alpha$ for this book's $\vartheta$.[^377-5]
 
-#### 2. Two tests that did not support the formula
+#### 2. Earlier comparisons
 
-Perrin's memoir reports two comparisons of the formula with grains made before the work in Perrin's laboratory.
+Perrin's memoir reports three comparisons of the formula with observations of grains made before the work in Perrin's laboratory. The first used observations on grains of gamboge that Felix Exner had published in 1900, before the formula; Perrin calls their meaning very uncertain (“bien incertaine”). Exner said that the speed of a grain is nearly multiplied by 1,6 from 20° to 71°. Perrin argues that the ratio of such apparent speeds may be close to the ratio of the displacements in equal times, finds that Einstein's formula requires 1,7 for that ratio, and concludes:[^377-47]
+
+> “On peut voir là au moins une présomption de vérification partielle de la formule en question.”
+
+In this book's translation: one can see in this at least a presumption of partial verification of the formula in question. (Smoluchowski had set the same 1,6 against 1,8, §37.5.) The other two comparisons did not support the formula.
 
 The Swedish chemist Theodor Svedberg had the formula and, in Perrin's words, “crut obtenir une vérification satisfaisante” (believed that a satisfactory verification had been obtained).[^377-6] Perrin rejects that reading: this part of Svedberg's work “ne me paraît pas justifier les conclusions optimistes qu'il en tire et laisse sans réponse la question posée” (does not seem to me to justify the optimistic conclusions that are drawn from it, and leaves the question unanswered).[^377-7] The observed displacements were 4 to 6 times larger than those that would verify the formula. Since $\langle x^2\rangle$ goes as $1/a$, a displacement that is larger by 5 needs a radius 25 times smaller. Perrin goes on to the number of grains: for the same weight of substance this means about 12000 times more grains in a given volume, and Svedberg had counted the grains in a known volume.[^377-7] (The cube of 25 is 15 600; 12000 is the cube of 23. This remark is this book's.) With a better value of $N_A$ than the $4\cdot10^{23}$ that Svedberg used, the displacements were more than 7 times too large. Perrin concludes:[^377-7]
 
@@ -1612,7 +1663,7 @@ In this book's translation: the obvious conclusion from Svedberg's experiments w
 
 The method was a flow. Svedberg moved the emulsion past the eye fast enough for each grain to draw a bright track, took the zigzags of the track for waves, and estimated a wavelength and an amplitude against a scale in the eyepiece. Perrin's judgment is that the track of a Brownian grain cannot be a regular wave, that its author was “évidemment victime d'une illusion” (evidently the victim of an illusion), and that the quantities estimated in this way are not the $\xi$ and $\tau$ of the formula.[^377-8] So, by Perrin's account, the disagreement does not count against the formula, and the agreement that Svedberg claimed does not count for it. Einstein, writing to Perrin in November 1909, said of this work (in the English of the paper that quotes the letter) that a small correction had been written “which seemed to me to correct the worst errors, because I could not resolve to impair for Herr S(vedberg) the great pleasure in his work.”[^377-9]
 
-The second test was harder to set aside, because its method was sound in principle. Victor Henri filmed the Brownian motion of grains of rubber latex and marked the successive places of each grain on the pictures; the results went to the *Comptes rendus* on 18 May and 6 July 1908.[^377-10] The grains were estimated, from the size of their images, to be about 1 µm in diameter. The mean displacement grew closely as the square root of the time. But in neutral water it was almost 3 times larger than the formula required, which could be reconciled only if the diameter were 8 times smaller. Traces of acid or alkali, too small to change the viscosity or to clump the grains, slowed the motion greatly. In faintly acid water the mean displacement was about 9 times smaller than in neutral water. For grains that look alike this would need a diameter 80 times larger than in neutral water.[^377-10] No theory in which the liquid acts on the grain through its viscosity alone can give such a change.
+The test by films was harder to set aside, because its method was sound in principle. Victor Henri filmed the Brownian motion of grains of rubber latex and marked the successive places of each grain on the pictures; the results went to the *Comptes rendus* on 18 May and 6 July 1908.[^377-10] The grains were estimated, from the size of their images, to be about 1 µm in diameter. The mean displacement grew closely as the square root of the time. But in neutral water it was almost 3 times larger than the formula required, which could be reconciled only if the diameter were 8 times smaller. (Henri's note of May says “plus de quatre fois”, more than four times, and prints 0,62 µm observed against 0,16 µm calculated for 1/20 s, a ratio of 3.9. The first is a length in the horizontal plane; the second, from (37.61), belongs to one axis. With the factor $\sqrt{\pi/2}$ of (37.363) (part 4) between the two, this book gets about 3, as Perrin has it.) Traces of acid or alkali, too small to change the viscosity or to clump the grains, slowed the motion greatly. In faintly acid water the mean displacement was about 9 times smaller than in neutral water. For grains that look alike this would need a diameter 80 times larger than in neutral water.[^377-10] No theory in which the liquid acts on the grain through its viscosity alone can give such a change.
 
 Perrin records the response among the French physicists who followed the question, as far as conversation showed it: it struck Perrin how little credit is in the end given to theories, and how much they are taken as instruments of discovery rather than demonstrations. Then:[^377-11]
 
@@ -1628,7 +1679,7 @@ Victor Henri had only estimated the diameter of the grains, and had expressed re
 
 In this book's translation: a student who was working in my laboratory, Mr. Chaudesaigues, was good enough to take on these measurements. For lack of a film camera, Chaudesaigues marked the place of a grain every half minute, through a camera lucida, which lays the image of the drawing paper over the image in the microscope. The note of November says that one grain was followed at 0, 30, 60, 90 and 120 seconds, and then another.[^377-13] From the first readings it became clear, “contrairement à ce qu'on pouvait attendre” (contrary to what might have been expected), that the displacements agreed at least roughly with Einstein's equation.[^377-14] At the same time Perrin checked that traces of acid did not appreciably change the motion of grains far from the walls, though they reverse the electric charge that the grains take from water. Perrin concluded that some unknown complication or systematic error had spoiled Victor Henri's results.[^377-14]
 
-Chaudesaigues's note reports three comparisons that need no value of $N_A$.[^377-15] Grains of radius 0,45 µm and 0,213 µm, with a ratio of radii of 2,1, had mean squares in the inverse ratio 2,0. In the third series the mean displacements after 30, 60, 90 and 120 seconds were 6,7, 9,3, 11,8 and 13,95 µm, against 6,7, 9,46, 11,6 and 13,4 for exact proportion to the square root of the time. Between liquids of different viscosity the mean displacements were in the ratio 1,8 where, the note says, the ratio of the square roots of the viscosities is “sensiblement 2” (sensibly 2). The sentence does not name the two series. (Between the liquids 1,2 and 4,6 times as viscous as water the ratio of the square roots is 1.96, by this book's arithmetic.) Then the note states what these three comparisons cannot decide:[^377-16]
+Chaudesaigues's note reports three comparisons that need no value of $N_A$.[^377-15] Grains of radius 0,45 µm and 0,213 µm, with a ratio of radii of 2,1, had mean squares in the inverse ratio 2,0. For its third series, in the strongly sugared liquid, the note prints mean displacements of 6,7, 9,3, 11,8 and 13,95 µm after 30, 60, 90 and 120 seconds, against 6,7, 9,46, 11,6 and 13,4 for exact proportion to the square root of the time. These four numbers are also, within 0.04 µm, the square roots of the four mean squares that the memoir later prints for its second series (viscosity 0,012): 45, 86,5, 140 and 195 (this book's computation; part 5). This book infers that the note took them from that series. Between liquids of different viscosity the mean displacements were in the ratio 1,8 where, the note says, the ratio of the square roots of the viscosities is “sensiblement 2” (sensibly 2). The sentence does not name the two series. (Between the liquids 1,2 and 4,6 times as viscous as water the ratio of the square roots is 1.96, by this book's arithmetic.) Then the note states what these three comparisons cannot decide:[^377-16]
 
 > “Toutes ces vérifications subsisteraient si la formule d'Einstein n'était vraie qu'à un facteur près.”
 
@@ -1675,7 +1726,7 @@ $$
 N_A=\frac{RT\,\tau}{3\pi a\,\eta\,\langle x^2\rangle}.\tag{37.364}
 $$
 
-Here $a$ enters to the first power, while in the law of heights it enters as $a^3$ (37.182). A radius that is 2 percent too large lowers $N_A$ by about 2 percent here and by about 6 percent there. So two values of $N_A$ from the same grains that agree also limit the error of the radius, provided that both laws hold.
+Here $a$ enters to the first power, while in the law of heights it enters as $a^3$ (37.182). A radius that is 2 percent too large lowers $N_A$ by about 2 percent here and by about 6 percent there. So two values of $N_A$ from the same grains that agree also limit the error of the radius, provided that both laws hold and that the viscosity and the temperature are right.
 
 One error of reading has a fixed sign, and the memoir names it: each pointing is a little off, like a shot at a target, and this acts like a second Brownian motion added to the true one.[^377-19] *Premises:* the errors $e_0$ and $e_1$ of the two pointings, along the axis, have mean zero and variance $s^2$, and are independent of each other and of the true displacement $x$. The measured displacement is $x+e_1-e_0$, the cross terms average to zero, and
 
@@ -1704,7 +1755,7 @@ The main series used the grains of radius 0,212 µm that had served for the most
 
 The printed means are $73\cdot10^{22}$ for the first series and $68\cdot10^{22}$ for the second. This book recomputes the last column from (37.364) with $R=8{,}32\cdot10^7$, the value that Chaudesaigues prints, and $T=290$ K for both series. Six rows agree with the print within 2 percent. Two do not. For the first series at 120 s the printed $\xi^2$ of 144 gives 91, while the printed 89 follows from 147, which is the value that the mean $\bar r=15{,}2$ gives by (37.363). For the second series at 90 s the printed values give 65; the printed 71 follows with the viscosity 0,011 in place of 0,012.
 
-In a third series the liquid was strongly sugared, nearly 5 times as viscous as water. The mean displacement in 30 s fell to 4,7 µm, and the series gave $56\cdot10^{22}$.[^377-22] The note of November prints 6,7 µm at 30 s for its strongly sugared third series. This book's check: with 4,6 times a viscosity of 0,0100 poise and $T=293$ K, neither printed for this series, 4,7 µm gives $57\cdot10^{22}$ and 6,7 µm would give $28\cdot10^{22}$. The memoir's figure fits its own $N$; this book has found no way to make the two prints agree.
+In a third series the liquid was strongly sugared, nearly 5 times as viscous as water. The mean displacement in 30 s fell to 4,7 µm, and the series gave $56\cdot10^{22}$.[^377-22] The note of November prints 6,7 µm at 30 s for its strongly sugared third series. This book's check: with 4,6 times a viscosity of 0,0100 poise and $T=293$ K, neither printed for this series, 4,7 µm gives $57\cdot10^{22}$ and 6,7 µm would give $28\cdot10^{22}$. The note's four numbers match the square roots of the second-series mean squares in the table above, and the second-series mean of 8,4 µm divided by 4,7 µm is 1.79, near the 1,8 that the note states between two viscosities. This book infers that 4,7 µm is the figure for the sugared series and that the note's four numbers belong to the second series.
 
 The memoir then forms the mean:[^377-22]
 
@@ -1730,15 +1781,15 @@ The entries are $N\cdot10^{-22}$. A third series of 200 grains, one displacement
 *The test of the displacement.* The four parts of the measurement are these.
 
 1. The equation: (37.364), which is (37.61) solved for $N_A$.
-2. The data: the two series of 50 gamboge grains of radius 0,212 µm in the table of part 5, with viscosity 0,011 and 0,012, and the mastic series with radius 0,52 µm; about 3000 displacements in all, by Perrin's count.[^377-28]
+2. The data: the four gamboge series of part 5 (the preliminary readings on grains of radius 0,45 and 0,50 µm; the two series of 50 grains of radius 0,212 µm, with viscosity 0,011 and 0,012; the sugared series) and the three mastic series with radius 0,52 µm; about 3000 displacements in all, by Perrin's count.[^377-28]
 3. The inference: $N_A=71{,}5\cdot10^{22}$, which the memoir sets beside the value $70{,}5\cdot10^{22}$ from the heights and calls in good agreement with it, the latter probably a little more accurate.[^377-28] The number 71,5 is half the sum of 70 (gamboge) and 73 (mastic); the note of 6 September says that the different series were given equal weight.[^377-24]
-4. The uncertainty: the print states none for $N_A$ from displacements. Chaudesaigues's note of November did not claim one tenth.[^377-16] This book's sampling estimate for 3000 independent segments is 1.8 percent, which leaves out the errors of radius, viscosity and temperature and of the pointing (37.365).
+4. The uncertainty: the print states none for $N_A$ from displacements. Chaudesaigues's note of November did not claim one tenth.[^377-16] This book's sampling estimate for 3000 independent segments in a plane is 1.8 percent. That is a lower bound: the longer intervals of the tables reuse the pointings of the shorter ones and add no independent segments. The estimate also leaves out the errors of radius, viscosity and temperature and of the pointing (37.365).
 
 #### 7. The drawn paths
 
 <figure id="fig37-33" class="fig gallery">
-<a href="img/perrin-paths-fig6.jpg"><img src="img/perrin-paths-fig6.jpg" alt="Perrin&#x27;s recorded positions of grains at equal intervals, joined by straight lines." width="1600" height="1242"></a>
-<figcaption><strong>Fig. 37.33.</strong> Perrin's recorded positions of grains at equal intervals, joined by straight lines. <a href="https://archive.org/details/brownianmovement00perr/page/n76">Internet Archive</a></figcaption>
+<a href="img/perrin-paths-fig6.jpg"><img src="img/perrin-paths-fig6.jpg" alt="Perrin&#x27;s recorded positions of grains at equal intervals, joined by straight lines, from the English translation of 1910." width="1600" height="1242"></a>
+<figcaption><strong>Fig. 37.33.</strong> Perrin's recorded positions of grains at equal intervals, joined by straight lines, from the English translation of 1910. <a href="https://archive.org/details/brownianmovement00perr/page/n75">Internet Archive</a></figcaption>
 </figure>
 
 The memoir shows three drawings of one mastic grain marked every 30 s. One of them holds 50 successive positions.[^377-29] The half of the mean square of such segments is what verifies the formula. The lines themselves are not the path:[^377-29]
@@ -1755,7 +1806,7 @@ $$
 \end{gathered}\tag{37.366}
 $$
 
-For $n=30$ the factor is 5.5. A drawing with more points is never shorter than the coarse one, since a polygon through the intermediate points is at least as long as the chord between its ends. The mean length grows as $\sqrt n$ without limit, and in the model a path between two looks has no finite length. The model stops before that. It holds only for intervals long against $m/\Gamma$, the time in which friction removes a velocity (§37.4). For a mastic grain of radius 0,52 µm in water this book gets $m/\Gamma\approx6\cdot10^{-8}$ s, with a density of 1,063 and a viscosity of 0,010. Below that time the grain keeps its velocity, and the path has a direction. Perrin draws the mathematical conclusion:[^377-29]
+For $n=30$ the factor is 5.5. A drawing with more points is never shorter than the coarse one, since a polygon through the intermediate points is at least as long as the chord between its ends. The mean length grows as $\sqrt n$ without limit, and in the model a path between two looks has no finite length. The model stops before that. It holds only for intervals long against $m/\Gamma$, the time in which friction removes a velocity (§37.4). For a mastic grain of radius 0,52 µm in water this book gets $m/\Gamma\approx6\cdot10^{-8}$ s, with a density of 1,063 and a viscosity of 0,010. In water the model fails already at a longer time. By this book's estimate the liquid round the grain needs about $a^2\rho_l/\eta\approx3\cdot10^{-7}$ s ($\rho_l$ is the density of the liquid) to take up a change of its motion, a delay that §37.4 names. At times short enough the grain keeps its velocity, and the path has a direction. Perrin draws the mathematical conclusion:[^377-29]
 
 > “On saisit sur de tels exemples combien les mathématiciens sont restés près de la réalité en se refusant par instinct logique à admettre les prétendues démonstrations géométriques où l'on regarde comme une évidence expérimentale l'existence d'une tangente en chaque point d'une courbe.”
 
@@ -1807,7 +1858,7 @@ The memoir adds a third check. The mean length $\varepsilon$ should be $\rho\sqr
 
 <figure id="fig37-35" class="fig gallery">
 <a href="img/comptes-rendus-1909-p549-perrin.jpg"><img src="img/comptes-rendus-1909-p549-perrin.jpg" alt="Perrin&#x27;s note on the rotation of the grains, September 1909." width="1223" height="1600"></a>
-<figcaption><strong>Fig. 37.35.</strong> Perrin's note on the rotation of the grains, September 1909. <a href="https://archive.org/details/comptesrendusheb149acad/page/n555">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 37.35.</strong> Perrin's note on the rotation of the grains, September 1909. <a href="https://archive.org/details/comptesrendusheb149acad/page/n554">Internet Archive</a></figcaption>
 </figure>
 
 A rotation can be measured only on a grain large enough to show a mark and slow enough to be followed. The memoir says that for a sphere of 1 µm diameter the formula gives a mean rotation of about 100° in one second.[^377-33] (This book gets 81° with 0,011, Perrin's viscosity for water at 17°, and Perrin's $N_A=70{,}5\cdot10^{22}$; the 107° of §37.4 rests on $4\cdot10^{23}$.) For spheres of 10 to 15 µm it is a few degrees in a minute.
@@ -1842,17 +1893,17 @@ On 20 December 1909 the Academy gave Perrin the Gaston Planté prize. The report
 
 In this book's translation: from this hand-to-hand struggle with a formidable problem Perrin emerges, this time again, gloriously victorious.
 
-In 1910 Perrin became professor of physical chemistry at the Faculty of Sciences of Paris, and in the same year, by Perrin's own list of 1923, received the Vallauri prize of the Turin Academy (the Nobel biography puts that prize in 1912).[^377-43] The belief in atoms was now a result that Perrin's laboratory defended with numbers. In 1923 Perrin wrote that the chance to test Einstein's theory had come when Langevin made it known.[^377-44]
+In 1910 Perrin became professor of physical chemistry at the Faculty of Sciences of Paris, and in the same year, by Perrin's own list of 1923, received the Vallauri prize of the Turin Academy (the Nobel biography has “the Vallauri Prize of Bologna in 1912”).[^377-43] In 1923 Perrin wrote that the chance to test Einstein's theory had come when Langevin made it known.[^377-44]
 
 > “Je me suis donc trouvé en état de tenter ce contrôle, lorsque, grâce à M. Langevin, j'ai eu connaissance de cette théorie.”
 
-In this book's translation: I was thus in a position to attempt this test when, thanks to Mr. Langevin, I learned of this theory. Perrin was a member of the Solvay Council of 1911; that meeting and the later life belong to Chapter 39.
+In this book's translation: I was thus in a position to attempt this test when, thanks to Mr. Langevin, I learned of this theory. Perrin was a member of the Solvay Council of 1911;[^377-48] that meeting and the later life belong to Chapter 39.
 
 ### Consequence
 
 The grain goes as far as (37.61) says, within the errors of these measurements, and its displacements follow the Gaussian shape along one line and in the plane. The rotation agrees to the order of magnitude and, by the printed calculation, to a few percent. The opposite view, a liquid as continuous matter at rest, gives no displacement and no rotation at all. A view in which grains moved by some cause unrelated to the energy of molecules would have no reason to give, for grains of different sizes, resins and liquids, numbers near the number of molecules in a gram-molecule. What the measurements do not show is the path itself: they show the ends of chords.
 
-The evidence also has its weak places, and the memoir does not hide all of them. Single values run from 56 to 94. Two earlier experiments had not agreed. One of them, by a sound method, had found displacements almost 3 times too large in neutral water and about 9 times smaller with traces of acid. The explanation offered is an unknown complication or systematic error, not identified.[^377-14] Some printed numbers of the reduction, among them the mean for mastic, the weighted mean and the two calculated values for the large spheres, cannot be reproduced from the printed data.
+The evidence also has its weak places, and the memoir does not hide all of them. Single values run from 56 to 94. Two of the three earlier comparisons had not supported the formula. One of the two, by a sound method, had found displacements almost 3 times too large in neutral water and about 9 times smaller with traces of acid. The explanation offered is an unknown complication or systematic error, not identified.[^377-14] Some printed numbers of the reduction, among them the mean for mastic, the weighted mean and the two calculated values for the large spheres, cannot be reproduced from the printed data.
 
 On 11 November 1909 Einstein wrote to Perrin, after studying the memoir:[^377-45]
 
@@ -2031,7 +2082,7 @@ $$
 
 It is largest at $s=0$: short gaps are the most frequent ones. The same law holds for the gap after a particle, because the premise of independence makes the arrival of that particle irrelevant for what follows. At the 3.5 particles a minute of the table of p. 145, the mean gap is 17 s, and 6 percent of the gaps are shorter than 1 s.[^378-5]
 
-The paper prints a curve of the number of particles against the time between successive ones. Its Fig. 4 starts near zero, rises to one maximum and falls off. It has no numbers on either axis. The text calls it “similar in general shape to the probability-curve of distribution in time” and says that further experiments are in progress.[^378-13] If the ordinate counts the gaps in equal steps of time, the law (37.430) puts the highest point at the first step, and the drawn curve does not have this shape. Pairs less than 1 s apart could not be separated, which removes some short gaps; the figure has no scale, so the page does not decide whether that explains its left side. The paper cites experiments of Kohlrausch, of Meyer and Regener, and of Geiger as having shown fluctuations of the size expected.[^378-12] It makes no numerical test of the law of chance on its own counts.
+The paper prints a curve of the number of particles against the time between successive ones. Its Fig. 4 starts near zero, rises to one maximum and falls off. It has no numbers on either axis. The text calls it “similar in general shape to the probability-curve of distribution in time” and says that further experiments are in progress.[^378-13] If the ordinate counts the gaps in equal steps of time, the law (37.430) puts the highest point at the first step, and the drawn curve does not have this shape. Pairs less than 1 s apart could not be separated, which removes some short gaps; the figure has no scale, so the page does not decide whether that explains its left side. The paper cites experiments of Kohlrausch, of Meyer and Regener, and of Geiger as having shown fluctuations of the size expected.[^378-12] It makes no numerical test of the law of chance on its own counts. Of its comparison of counts with the law it says: “It is not easy to compare accurately theory and experiment in this way, but there is no doubt that the observed variations are of the same order of magnitude as those to be anticipated from the laws of probability” (p. 160).[^378-13]
 
 A test with the printed numbers is possible for the ten minutes of p. 145 (this book's computation).[^378-5] If $M$ counts $k_i$ are independent, each with mean and variance $z$, and $\bar k$ is their mean, then
 
@@ -2149,17 +2200,17 @@ At the foot of p. 171 the authors add:[^378-20]
 
 > “It is of interest to note that Planck deduced a value of $e=4{\cdot}69\times10^{-10}$ E.S. unit from a general optical theory of the natural temperature-radiation.”
 
-Planck's $e$ of 1901 is (34.429) of §34.8, and the $N_A=6.175\cdot10^{23}$ of the same section is (34.421). The two values of $e$ differ by 0.9 percent. The roads share little. Planck took the constants of heat radiation and the gas constant, found $N_A$, and then got $e$ by dividing the charge of a gram-ion by it. Rutherford and Geiger got $e$ without the charge of a gram-ion, from counted particles and a measured charge, with the factor 2; only their $N_A$ uses electrolysis. Both values lie below the modern one, Planck's by 2.4 percent.
+Planck's $e$ of 1901 is (34.429) of §34.8, and the $N_A=6.175\cdot10^{23}$ of the same section is (34.421). The two values of $e$ differ by 0.9 percent. The roads share little. Planck took the constants of heat radiation and the gas constant, found $N_A$, and then got $e$ by dividing the charge of a gram-ion by it. Rutherford and Geiger got $e$ without the charge of a gram-ion, from counted particles and a measured charge with the factor 2; the charge of a gram-ion enters their $N_A$, and also one ground for the factor 2, (37.437). Both values lie below the modern one, Planck's by 2.4 percent.
 
 ### Consequence
 
-The counting and the charge were soon measured again by another method. On 22 July 1909 the Berlin Academy received, through Rubens, a paper by Erich Regener: a count of the scintillations made by the alpha particles of polonium, together with a measurement of the charge that they carry in a vacuum. The quotient was $E=9{,}58\cdot10^{-10}$ esu. “Nimmt man wieder die Ladung des α-Teilchens zu zwei Elementarquanten an”, if one again takes the charge of the particle as two elementary quanta, then $e=4{,}79\cdot10^{-10}$. Regener named the agreement with Rutherford and Geiger's 4.65 and with Planck's 4,69, and judged the value so:[^378-23]
+The counting and the charge were soon measured again by another method. On 22 July 1909 the Berlin Academy received, through Rubens, a paper by Erich Regener: a count of the scintillations made by the alpha particles of polonium, together with a measurement of the charge that they carry in a vacuum. The quotient was $E=9.58\cdot10^{-10}$ esu. “Nimmt man wieder die Ladung des α-Teilchens zu zwei Elementarquanten an”, if one again takes the charge of the particle as two elementary quanta, then $e=4.79\cdot10^{-10}$. Regener named the agreement with Rutherford and Geiger's 4.65 and with Planck's 4.69, and judged the value so:[^378-23]
 
 > “Es kann also der angegebene Wert des Elementarquantums schätzungsweise auf 3 Prozent genau sein.”
 
-In this book's translation: the stated value of the elementary quantum may therefore be accurate to about 3 percent, as an estimate. The factor 2 stands here again as an assumption. The two measurements differ in the source and in the detector, and share this assumption.
+In this book's translation: the stated value of the elementary quantum may therefore be accurate to about 3 percent, as an estimate. A footnote on the same page works out the two counting series separately, with a decay constant that the paper cites earlier, and gets $4.84\cdot10^{-10}$ and $4.54\cdot10^{-10}$, two values that differ by about 6 percent, with the mean $4.69\cdot10^{-10}$.[^378-23] The factor 2 stands here again as an assumption. The two measurements differ in the source and in the detector, and share this assumption.
 
-The values of $e$ now in print were not one value. The grain counts of Perrin, which §37.6 follows, led in September 1909 to $e=4{,}11\cdot10^{-10}$.[^378-24] Set beside it, 4.65 is 13 percent higher and Planck's 4,69 is 14 percent higher. Each rests on premises that the others do not share, and the pages read give no uncertainty for any of the three values. §37.9 begins on 11 November 1909, when Einstein writes to Perrin that the difference between Planck's number of molecules and Perrin's seems questionable, and proposes to test it by the viscosity of a suspension. What would that test find?
+The values of $e$ now in print were not one value. The grain counts of Perrin, which §37.6 follows, led in September 1909 to $e=4{,}11\cdot10^{-10}$.[^378-24] Set beside it, 4.65 is 13 percent higher and Planck's 4,69 is 14 percent higher. Each rests on premises that the others do not share, and the pages read give no uncertainty for any of the three values. §37.9 takes up the test by viscosity that Einstein proposed to Perrin in November 1909 (§37.7). What would that test find?
 
 ## 37.9 Paris and Zurich, November 1909 to May 1911. The factor 2.5
 
@@ -2170,9 +2221,9 @@ The values of $e$ now in print were not one value. The grain counts of Perrin, w
 <figcaption><strong>Fig. 37.42.</strong> A view of Zurich, photochrom of the 1890s. <a href="https://www.loc.gov/pictures/item/93506994/">Library of Congress</a></figcaption>
 </figure>
 
-On 11 November 1909 Einstein, by then an associate professor at Zurich, wrote to Perrin about the memoir on Brownian motion of §37.6 and §37.7, in the letter that §37.7 quotes. The letter is known to this book through later authors. It compares two numbers. Planck's radiation theory gave $61\cdot10^{22}$ molecules in a gram-molecule, the memoir about $70\cdot10^{22}$, and the letter calls the difference questionable. It proposes a check: a measurement of the viscosity of a suspension would give the volume that the suspended substance takes up in the liquid, with any water that it holds, and the letter refers Perrin to the thesis of 1905 for the formula.[^379-1] The formula there was (37.135), which §37.3 reaches, with the factor 1.
+On 11 November 1909 Einstein, by then an associate professor at Zurich, wrote to Perrin about the memoir on Brownian motion of §37.6 and §37.7, in the letter that §37.7 quotes, with its doubt about the numbers of Planck and Perrin and its proposal of a test by viscosity. The letter is known to this book through later authors. For the formula of that test it refers Perrin to the thesis of 1905.[^379-1] The formula there was (37.135), which §37.3 reaches, with the factor 1.
 
-A measurement of this kind was made in Perrin's laboratory by M. Bancelin, whose note of 1911 begins from the thesis in its printing of 1906 and says: “J'ai entrepris la vérification expérimentale de cette formule.” (I have undertaken the experimental verification of this formula, this book's translation.) What set the work going is told in two ways. Einstein wrote in 1911 that Bancelin had carried it out at Perrin's prompting. Perrin wrote in 1913 that Bancelin, who worked in the laboratory, wished to verify the formula. No document read for this book joins the proposal of November 1909 to Bancelin's experiments.[^379-2]
+A measurement of this kind was made in Perrin's laboratory by Jacques Bancelin, whose note of 1911 begins from the thesis in its printing of 1906 and says: “J'ai entrepris la vérification expérimentale de cette formule.” (I have undertaken the experimental verification of this formula, this book's translation.) What set the work going is told in two ways. Einstein wrote in 1911 that Bancelin had carried it out at Perrin's prompting. Perrin wrote in 1913 that Bancelin, who worked in the laboratory, wished to verify the formula. No document read for this book joins the proposal of November 1909 to Bancelin's experiments.[^379-2]
 
 Bancelin found that the emulsions resisted more than the formula said:
 
@@ -2239,8 +2290,8 @@ With the signs and letters of the print, the line $i=j=x$ is $-2kA+10kP^3A\xi^2/
 #### 3. The place of the error
 
 <figure id="fig37-43" class="fig gallery">
-<a href="img/annalen-1911-p591-einstein.jpg"><img src="img/annalen-1911-p591-einstein.jpg" alt="The correction of 1911, as printed: it names Bancelin (here “Bacelin”), who worked at Perrin’s prompting, and Hopf, who found the error (p. 591)." width="1007" height="1600"></a>
-<figcaption><strong>Fig. 37.43.</strong> The correction of 1911, as printed: it names Bancelin (here “Bacelin”), who worked at Perrin’s prompting, and Hopf, who found the error (p. 591). <a href="https://archive.org/details/sim_annalen-der-physik_1911_34_3/page/n218">Internet Archive</a></figcaption>
+<a href="img/annalen-1911-p591-einstein.jpg"><img src="img/annalen-1911-p591-einstein.jpg" alt="The correction of 1911, as printed: it names Bancelin (here “Bacelin”), says that Bancelin worked at Perrin&#x27;s prompting, and says that Hopf found the error (p. 591)." width="1007" height="1600"></a>
+<figcaption><strong>Fig. 37.43.</strong> The correction of 1911, as printed: it names Bancelin (here “Bacelin”), says that Bancelin worked at Perrin's prompting, and says that Hopf found the error (p. 591). <a href="https://archive.org/details/sim_annalen-der-physik_1911_34_3/page/n218">Internet Archive</a></figcaption>
 </figure>
 
 The error is on p. 296 of the paper of 1906, in the second and third of its four lines for the stresses; the Bern printing of 1905 has it too.[^379-8] The print reads, and (37.485) requires,
@@ -2353,7 +2404,7 @@ $$
 W-2\eta V\,\mathsf E^*{:}\mathsf E^*=5\eta\,\Phi\,\delta^2,\tag{37.497}
 $$
 
-for any such shape, up to terms of order $a^6$. ∎ For the ball, $\mathsf F=-\Phi\,\mathsf E$ and (37.497) gives back $W=2\eta\delta^2(V+\tfrac12\Phi)$. For a very flat cylinder, in the limit where its height is small against its radius and both are large against $a$, the mean strain has no correction and the heat is $2\eta\delta^2(V+\tfrac52\Phi)$. In both, $W=2\eta^*\,\mathsf E^*{:}\mathsf E^*\,V$ with $\eta^*=\eta(1+\tfrac52\Phi/V)$.
+for any such shape, up to terms of order $a^6$. ∎ For the ball, $\mathsf F=-\Phi\,\mathsf E$ and (37.497) gives back $W=2\eta\delta^2(V+\tfrac12\Phi)$. For a very flat cylinder with its axis along a principal axis of the strain, in the limit where its height is small against its radius and both are large against $a$, the mean strain has no correction and the heat is $2\eta\delta^2(V+\tfrac52\Phi)$. In both, $W=2\eta^*\,\mathsf E^*{:}\mathsf E^*\,V$ with $\eta^*=\eta(1+\tfrac52\Phi/V)$.
 
 #### 8. What the corrected law gives
 
@@ -2382,7 +2433,7 @@ Above 3 percent the viscosity rises faster. Emulsions in a mixture of water and 
 
 *Inference:* Bancelin found $\kappa=2{,}9$ “en moyenne” (on the average) over the experiments. This book's line through the point of water fits the seven rows with $\kappa=2.67$, and a line with a free starting point with $\kappa=2.70$. *Uncertainty:* none is stated. One unit in the last printed place of the row 0,24 changes the value of $\kappa$ from that row alone by 0.4.
 
-The measured number stayed above the corrected theory. The letter of 12 January to Perrin says that the gap is now smaller, that the theory can practically be taken to have no further error, and that there is probably an error in the experiment too. It asks whether the grains might be swollen, as colloids are.[^379-6] A measured factor of 3.9, the figure in that letter, against 2.5 would need a volume 1.56 times as large, which is a radius 1.16 times as large. Bancelin's note also uses the formula in the other direction: from the viscosity of a 1 percent sugar solution, with the factor found by experiment, it gives $N=70\cdot10^{22}$, which it calls practically identical with the value $68{,}5\cdot10^{22}$ of Perrin and Roux.[^379-13] This book observes that $6{,}56\cdot10^{23}\sqrt{2{,}9/2{,}5}=7.07\cdot10^{23}$, within 1 percent of that number; the note does not print the numbers that went into its calculation.
+The measured number stayed above the corrected theory. The letter of 12 January to Perrin says that the gap is now smaller, that the theory can practically be taken to have no further error, and that there is probably an error in the experiment too. It asks whether the grains might be swollen, as colloids are.[^379-6] A measured factor of 3.9, the figure in that letter, against 2.5 would need a volume 1.56 times as large, which is a radius 1.16 times as large. The note of May gives 2,9, where the letters of December and January have 3.8 and 3.9. The note says only that Bancelin had gone on with the experiments in the meantime (p. 1383); it gives no cause for the change. With 2,9 the volume would need to be 1.16 times as large, which is a radius 1.05 times as large. Bancelin's note also uses the formula in the other direction: from the viscosity of a 1 percent sugar solution, with the factor found by experiment, it gives $N=70\cdot10^{22}$, which it calls practically identical with the value $68{,}5\cdot10^{22}$ of Perrin and Roux.[^379-13] This book observes that $6{,}56\cdot10^{23}\sqrt{2{,}9/2{,}5}=7.07\cdot10^{23}$, within 1 percent of that number; the note does not print the numbers that went into its calculation.
 
 
 <figure id="fig37-45" class="fig drawn">
@@ -2420,7 +2471,7 @@ At the University of Chicago Robert Andrews Millikan had worked on the charge ca
 
 <figure id="fig37-48" class="fig gallery">
 <a href="img/chicago-ryerson-laboratory-1916.jpg"><img src="img/chicago-ryerson-laboratory-1916.jpg" alt="The physics laboratory of the University of Chicago, from a history of the university printed in 1916." width="1600" height="987"></a>
-<figcaption><strong>Fig. 37.48.</strong> The physics laboratory of the University of Chicago, from a history of the university printed in 1916. <a href="https://archive.org/details/historyofunivers00good/page/n277">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 37.48.</strong> The physics laboratory of the University of Chicago, from a history of the university printed in 1916. <a href="https://archive.org/details/historyofunivers00good/page/n274">Internet Archive</a></figcaption>
 </figure>
 ### Work
 
@@ -2470,7 +2521,7 @@ The charge is therefore proportional to $\eta^{3/2}$.[^3710-4]
 
 Let $e_1=e_n/n$ be the charge of one unit as (37.543) gives it. If the premises were right, $e_1$ would be the same for all drops. It is not. It is near $5.0\cdot10^{-10}$ for large, fast drops and rises as the drops get smaller, to $7.4\cdot10^{-10}$ for the slowest of the 33 drops of the main table.[^3710-6]
 
-The reason proposed is that a drop of this size is not large against the mean free path $\ell$ of the air molecules, the mean distance between two of their collisions. The air slips along the surface of the drop, and the friction is smaller than $6\pi\eta av$. The paper assumes that the friction is $6\pi\eta av/(1+A\ell/a)$, with a pure number $A$ to be found by experiment. This is an assumed form, the first term of a series in $\ell/a$.[^3710-7]
+The reason proposed is that a drop of this size is not large against the mean free path $\ell$ of the air molecules, the mean distance between two of their collisions. The air slips along the surface of the drop, and the friction is smaller than $6\pi\eta av$. The paper assumes that the friction is $6\pi\eta av/(1+A\ell/a)$, with a pure number $A$ to be found by experiment. This is an assumed form, the first term of a series in $\ell/a$.[^3710-7] In its account of the kinetic theory of this slip, the paper refers to Cunningham's paper of 1910 for the corresponding correction of Stokes's law.[^3710-21]
 
 *What follows for the charge.* The fall now gives $v_1$ equal to the Stokes speed times $(1+A\ell/a)$, with the true radius $a$. Stokes's law without the correction would assign to the same speed a radius $a_0$ with $a_0^2=a^2(1+A\ell/a)$. Equation (37.541) does not contain the law of friction, and $m$ is proportional to the cube of the radius used. Hence $e_1/e=(a_0/a)^3$, or
 
@@ -2492,7 +2543,7 @@ So $e_1^{2/3}$, plotted against $\ell/a$, is a straight line. Its height at $\el
 
 *Equations.* (37.541) and (37.544).
 
-*Data.* The main table holds 33 drops, with speeds of fall from 0.001315 to 0.4735 cm/s. The paper says that it contains all drops studied through 47 consecutive days except three, which gave values of $e_1$ 2 to 4 percent too low for the smooth curve, and which the paper takes, as probable, for two drops stuck together. It also says that between 100 and 200 drops were observed between December 1909 and May 1910. Their results, and the values of the three, are not printed.[^3710-8] The mean is taken over 25 drops; the four slowest and the four fastest are left out “solely because of the experimental uncertainties involved” in such drops.[^3710-9]
+*Data.* The main table holds 33 drops, with speeds of fall from 0.001315 to 0.4735 cm/s. The paper says that it contains all drops studied through 47 consecutive days except three, which gave values of $e_1$ 2 to 4 percent too low for the smooth curve, and which the paper takes, as probable, for two drops stuck together. It also says that between 100 and 200 drops were observed between December 1909 and May 1910. Their results are not printed, and the paper prints no values for the three as such.[^3710-8] It says that after dust was removed not more than one drop in ten was irregular, and it calls the drop of its Table I, the drop of part 1, perhaps the best illustration of such a case. The mean is taken over 25 drops. The four slowest and the four fastest are left out, the paper says, “not because their introduction would change the final value of e, which as a matter of fact is not appreciably affected thereby, but solely because of the experimental uncertainties involved” in work on such drops.[^3710-9] This book computes $e$ for these eight from the numbers that Table XIV prints, with $A=0.817$. The two slowest give $5.30\cdot10^{-10}$ and $5.37\cdot10^{-10}$ esu, and the simple mean of all 33 drops is $4.926\cdot10^{-10}$, which is 0.5 percent above 4.901. For the eight the table gives a largest error of observation of 1 to 6 percent.
 
 *Inference.* The mean of the 25 values is $4.901\cdot10^{-10}$. A footnote lowers it by 0.06 percent for a new calibration of the voltmeter and by 0.14 percent because the mass in (37.541) had been taken as the real and not as the apparent mass, and gives $e=4.891\cdot10^{-10}$. With the charge of one gram-equivalent of ions, 9655 absolute electromagnetic units, the paper finds[^3710-10]
 
@@ -2511,7 +2562,9 @@ where $N_A$ is the number of molecules in one gram-molecule and $\mathsf F$ the 
 
 Millikan did not measure that constant in this paper. The value used is chosen from measurements by others, and the paper says that it cannot well be wrong by more than 0.5 percent.[^3710-11] By (37.543) an error of 0.5 percent in $\eta$ is an error of 0.75 percent in $e$ (this book's computation). No single total uncertainty is printed. The modern value of $e$, $4.803\cdot10^{-10}$, lies 1.8 percent below the result, which is outside both stated figures. The pages read for this book give no cause.
 
-The paper compares its value with Regener's $4{,}79\cdot10^{-10}$, “in perfect agreement”, and cites Rutherford's experiments for the double charge of the alpha particle. The names of Planck and Perrin do not occur in it.[^3710-12]
+Not every observer agreed. The paper names recent papers of Ehrenhaft and of Przibram as the only other investigations that appear to yield results in any way adverse to its conclusions. Ehrenhaft, it reports, found results so irregular as to conclude that any elementary charge is much smaller than this one. The paper answers that the failure of Stokes's law and the Brownian movements explain the irregularities.[^3710-22]
+
+The paper compares its value with Regener's $4.79\cdot10^{-10}$, “in perfect agreement”, and cites Rutherford's experiments for the double charge of the alpha particle. The names of Planck and Perrin do not occur in it.[^3710-12]
 
 #### 5. The numbers, one by one
 
@@ -2527,7 +2580,7 @@ The table is this book's compilation of the values of the sections of this chapt
 | September 1908 | Perrin, heights, three emulsions | 57; 60; 54 | – | none | density corrected |
 | October 1908 | Perrin, heights | 71 | – | none | radius 0,212 µm |
 | November 1908 | Chaudesaigues, displacements | 64 | – | not claimed to reach one tenth | radius of gamboge grains, viscosity of water; recomputed in 1909 |
-| July 1909 | Regener, alpha particles | – | 4,79 | about 3 percent, estimate | factor 2 |
+| July 1909 | Regener, alpha particles | – | 4.79 | about 3 percent, estimate | factor 2 |
 | September 1909 | Perrin, heights (memoir) | 70,5 | 4,11 | none | radius 0,212 µm, $\mathsf F$ for $e$ |
 | September 1909 | Perrin and coworkers, displacements | 71,5 | – | none | radius, viscosity of water |
 | September 1909 | Perrin, rotation | 65 | – | none | radius, viscosity of the solution |
@@ -2542,19 +2595,19 @@ Four remarks belong to the table. First, the 71,5 of September 1909 is half the 
 
 <figure id="fig37-51" class="fig drawn">
 <a href="fig/all-values.svg"><img src="fig/all-values.svg" alt="A list of values of the number of molecules in a gram-molecule from 1900 to May 1911, each as a point on one scale. They run from 2.1 to 7.15 times 10 to the 23; after 1906 they lie between 5.4 and 7.15." width="600" height="1125"></a>
-<figcaption><strong>Fig. 37.51.</strong> Modern plot of the values in the table above, in the order of their dates. One error bar: Perrin, May 1911, printed with the charge as probably below 2 percent. No bar is drawn where no uncertainty of the number is printed. </figcaption>
+<figcaption><strong>Fig. 37.51.</strong> Modern plot of the values in the table above, in the order of their dates. The plot counts in $10^{23}$, the table in $10^{22}$. One error bar: Perrin, May 1911, printed with the charge as probably below 2 percent. No bar is drawn where no uncertainty of the number is printed. </figcaption>
 </figure>
 #### 6. What the values share
 
 The rows are not independent witnesses.
 
-*A radius and a law of friction.* The values of §37.6 and §37.7 rest on grains. The law of heights (37.304) contains the cube of the radius, so that by (37.306) an error of 1 percent in the radius is an error of 3 percent in $N_A$. The radius came from Stokes's law in the values of 1908 and from a count of grains, which agrees with that law, in the value of the memoir. The displacements, (37.364), use Stokes's friction $6\pi\eta a$ with the same radius, and there $N_A$ is proportional to $a^{-1}\eta^{-1}$. The rotation, (37.368), uses the friction of a turning sphere, and $N_A$ is proportional to $a^{-3}\eta^{-1}$. So the three results of one laboratory share one hydrodynamics and one way of preparing and measuring grains, and the heights and the gamboge displacements share the radius of 0,212 µm. Their agreement tests the statistical laws of the motion against each other, and it cannot find an error that all three carry.[^3710-15]
+*A radius and a law of friction.* The values of §37.6 and §37.7 rest on grains. The law of heights (37.304) contains the cube of the radius, so that by (37.306) an error of 1 percent in the radius is an error of 3 percent in $N_A$. The radius came from Stokes's law in the value of May 1908; the memoir rests it on a count of grains, which agrees with that law. The displacements, (37.364), use Stokes's friction $6\pi\eta a$, and there $N_A$ is proportional to $a^{-1}\eta^{-1}$. The rotation, (37.368), uses the friction of a turning sphere, on larger spheres made in another way, and $N_A$ is proportional to $a^{-3}\eta^{-1}$. So the displacements and the rotation share one hydrodynamics, which the law of heights does not use, and the heights and the gamboge displacements share the grains and the radius of 0,212 µm. An error of that radius enters the heights with the power $-3$ and the displacements with the power $-1$, so that their agreement limits it, provided that the viscosity and the temperature are right. An error that changes all three results in the same ratio cannot be found by comparing them.[^3710-15]
 
 *A viscosity.* The sugar values use (37.481), $\eta^*=\eta(1+\tfrac52\varphi)$, the friction of spheres in a continuous liquid. By §37.3 the number grows as the root of the factor. With the factor 1 the data of January 1906 give $4{,}15\cdot10^{23}$, and with 2.5 they give (37.482), $6{,}56\cdot10^{23}$: the change of 58 percent came from a mistake of differentiation, and no measurement entered. Bancelin's 70 uses the same sugar with another factor, and it is not a second witness beside Einstein's 65.6.[^3710-16] The drops use Stokes's law again, for oil in air, with a correction fitted to the drops themselves. Their $N_A=\mathsf F/e$ is proportional to $\eta^{-3/2}$.
 
-*The charge of electrolysis.* Each step from $e$ to $N_A$ or back uses $\mathsf F=N_Ae$. It enters the $N_A$ of the alpha particles and of the drops and the $e$ of Planck and of Perrin. An error in $\mathsf F$ would move all of these together. The gas constant $R$ enters Planck's value and each value from grains and sugar.
+*The charge of electrolysis.* Each step from $e$ to $N_A$ or back uses $\mathsf F=N_Ae$. It enters the $N_A$ of the alpha particles and of the drops and the $e$ of Planck and of Perrin, and it enters one ground for the factor 2 of the alpha particles, (37.437). An error in $\mathsf F$ would move all of these together. The gas constant $R$ enters Planck's value and each value from grains and sugar.
 
-*One standard of comparison.* The values are often set against Planck's. Einstein's letter of 11 November 1909 sets 61 against 70,6; Rutherford and Geiger and Regener set their charges against 4,69. These are comparisons with one measurement, made several times, and not several confirmations of it.[^3710-17]
+*One standard of comparison.* The values are often set against Planck's. Einstein's letter of §37.7 sets Perrin's number against it; Rutherford and Geiger and Regener set their charges against 4,69. These are comparisons with one measurement, made several times, and not several confirmations of it.[^3710-17]
 
 *What is separate.* Planck's value uses no grain, no viscosity and no radium. The value from Boltwood's datum uses the count of alpha particles per gram of radium of §37.8, so it is not independent of the alpha row. The alpha count uses no viscosity and no radiation law; its own premises are the radium standard, the equal emission and the factor 2 of §37.8. The drops share with the grains the law of Stokes, though in air and not in water, and with a correction of their own.
 
@@ -2568,7 +2621,7 @@ In this book's translation: I think I must make reservations about the value $4{
 
 > “nettement inférieure à celle qu'on tendait à admettre dans ces derniers temps par suite des concordances, je crois accidentelles, qui se faisaient autour de la valeur de 4,8.10$^{-10}$”
 
-that is, clearly below the value that had tended to be accepted lately because of agreements around $4{,}8\cdot10^{-10}$ that Perrin believed accidental. Three weeks later, with 4,2, Perrin wrote of an error “probablement inférieure à 2 pour 100”, probably below 2 percent, without giving how the figure was found.[^3710-19] The modern value, $4.803\cdot10^{-10}$, lies 14 percent above 4,2. It lies inside the group that Perrin called accidental. This is later knowledge. In May 1911 the reserve named a premise, Stokes's law for a liquid drop, that could be tested. The next note in the same volume, by Jules Roux, takes up that test, and Perrin's note of 22 May says that charged solid spheres give the same result as the grains.[^3710-19]
+that is, clearly below the value that had tended to be accepted lately because of agreements around $4{,}8\cdot10^{-10}$ that Perrin believed accidental. Three weeks later, with 4,2, Perrin wrote of an error “probablement inférieure à 2 pour 100”, probably below 2 percent, without giving how the figure was found.[^3710-19] The modern value, $4.803\cdot10^{-10}$, lies 14 percent above 4,2. It lies inside the group that Perrin called accidental. This is later knowledge. In May 1911 the reserve named a premise, Stokes's law for a liquid drop, that could be tested. The next note in the same volume, by Jules Roux, takes up that test, on a question that Perrin had pointed out to Roux, and Perrin's note of 22 May says that charged solid spheres give the same result as the grains.[^3710-19]
 
 #### 8. What the nearness shows
 
@@ -2589,8 +2642,8 @@ The two paragraphs that follow are this book's judgment.
 
 
 <figure id="fig37-53" class="fig gallery">
-<a href="img/ostwald-cattell-beals-1904.jpg"><img src="img/ostwald-cattell-beals-1904.jpg" alt="Wilhelm Ostwald, left, in 1904." width="1265" height="1600"></a>
-<figcaption><strong>Fig. 37.53.</strong> Wilhelm Ostwald, left, in 1904. <a href="https://www.loc.gov/pictures/item/2010651184/">Library of Congress</a></figcaption>
+<a href="img/ostwald-cattell-beals-1904.jpg"><img src="img/ostwald-cattell-beals-1904.jpg" alt="Wilhelm Ostwald, left, and J. McKeen Cattell at St. Louis in 1904." width="1265" height="1600"></a>
+<figcaption><strong>Fig. 37.53.</strong> Wilhelm Ostwald, left, and J. McKeen Cattell at St. Louis in 1904. <a href="https://www.loc.gov/pictures/item/2010651184/">Library of Congress</a></figcaption>
 </figure>
 The chemist Wilhelm Ostwald wrote a preface for a new edition of a textbook, dated November 1908. In the English translation of 1912:[^3710-20]
 
@@ -2598,16 +2651,18 @@ The chemist Wilhelm Ostwald wrote a preface for a new edition of a textbook, dat
 
 The preface names two pieces of evidence: first the isolation and counting of gas ions, with the work of J. J. Thomson, and second the agreement of the Brownian movements with the kinetic hypothesis, “most conclusively by J. Perrin”. Its date is earlier than Perrin's long memoir of September 1909, and earlier than Millikan's measurements on oil drops.[^3710-20]
 
+The next paragraph of the preface limits the change. From the point of view of stoichiometry, the study of combining weights, Ostwald still called the atomic theory “merely a convenient mode of representation”, and made little use of it in that part of the book.[^3710-20]
+
 
 <figure id="fig37-54" class="fig gallery">
 <a href="img/ostwald-outlines-1912-title.jpg"><img src="img/ostwald-outlines-1912-title.jpg" alt="The title page of the English translation of Ostwald&#x27;s Outlines of General Chemistry, 1912." width="1037" height="1600"></a>
-<figcaption><strong>Fig. 37.54.</strong> The title page of the English translation of Ostwald's Outlines of General Chemistry, 1912. <a href="https://archive.org/details/outlinesgeneral00taylgoog/page/n9">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 37.54.</strong> The title page of the English translation of Ostwald's Outlines of General Chemistry, 1912. <a href="https://archive.org/details/outlinesgeneral00taylgoog/page/n8">Internet Archive</a></figcaption>
 </figure>
 ### Consequence
 
 The answer to the question has two parts. The methods share inputs: a law of friction for small spheres, a measured radius, the charge of electrolysis, a radium standard. What remains separate still includes radiation constants, grains, alpha counts and drops, and these give one order of magnitude. The second figure was in dispute in May 1911, between Perrin's 4,2 and Millikan's 4,9, and the dispute was about a premise that experiment could reach.
 
-The equal share of energy, the mean $\tfrac12kT$ for each square term, on which the laws of §§37.4 to 37.7 rest, has passed its test on grains. The same share fails for the heat of solids in the cold. Chapter 38 takes up those heats: what do they tell about the energy of an atom?
+The equal share of energy, the mean $\tfrac12kT$ for each square term, on which this chapter's laws for grains rest, has passed its test on grains. The same share fails for the heat of solids in the cold. Chapter 38 takes up those heats: what do they tell about the energy of an atom?
 
 ## Symbols used in individual sections
 
@@ -2628,7 +2683,7 @@ A letter can change its meaning from one section to another. The letters that ho
 | $K$, $f$, $\delta x$, $S$ | Force on one grain (dyn); friction for one gram-molecule; a small displacement; entropy. |
 | $\mathbf u$, $\sigma_{ij}$, $\mathbf n$, $\phi$, $\mathbf v$ | Velocity of the liquid; stress; unit vector $\mathbf x/r$; the potential $(\mathbf U\cdot\mathbf x)/r^3$; one part of the flow. |
 | $\mathbf w$, $q$, $e_{ij}$, $s_{ij}$, $\mathbf c$, $\boldsymbol\Omega$, $R$ | In the lemma: differences of two solutions, their strain and stress, a rigid motion, and the radius of a large sphere. |
-| $\beta$, $C$, $c$, $N$ | Sutherland's letters: coefficient of sliding friction; molecules per gram-molecule; concentration; molecules in 1 cm³. |
+| $\beta$, $C$, $c$, $N$, $V$, $B$ | Sutherland's letters: coefficient of sliding friction; molecules per gram-molecule; concentration; molecules in 1 cm³; $V$ (speed of the molecule); in the paper of 1905, $B$ (volume of a gram-molecule). |
 | $d$, $u$, $w$, $r$, $y$, $X$, $P$, $m$ | Sign of a differential; components of $\mathbf u$ and $\mathbf w$; distance from the center; a coordinate; grain centers; the print's letter for a radius; mass of a grain. |
 
 ### §37.2
@@ -2641,19 +2696,21 @@ A letter can change its meaning from one section to another. The letters that ho
 | $P(x,t)$, $g$, $M$, $G_j$, $S$, $h$, $r$ | Gaussian density; a test function and the bound of its third derivative; Gaussian steps; letters of the proof of the limit. |
 | $p$, $L$, $\tau_0$, $s$ | Chance, length and time of rare jumps; length of a fixed step. |
 | $d$, $i$, $m$, $y$, $z$ | Sign of a differential; number of an interval; mass of a grain; the other two coordinates. |
+| $\theta$, $\epsilon_i$ | In Solution 37.2: a weight, and independent terms that make correlated steps. |
 
 ### §37.3
 
 | Symbols | Meaning in this section |
 |---|---|
 | $E_i$, $A$, $B$, $C$, $x_i$, $r$, $M$ | Rates of strain (1/s), with sum zero; the print's letters for them; coordinates from the center; distance; $\sum E_jx_j^2$. |
-| $u_i$, $p$, $p_0$, $\Delta$, $\alpha$, $\beta$ | Velocity and pressure; a constant; the Laplace operator; coefficients of two elementary flows. |
+| $u_i$, $u'$, $u'_i$, $p$, $p_0$, $\Delta$, $\alpha$, $\beta$ | Velocity, its disturbance by the sphere, and pressure; a constant; the Laplace operator; coefficients of two elementary flows. |
 | $R$ | In parts 4 and 5 the radius of a large ball (cm); elsewhere the gas constant. |
 | $W$, $W_0$, $W^*$, $\delta^2$, $\Phi$, $\varphi$, $V$ | Heat per second, without and with the sphere, and per volume; $\sum E_i^2$; volume of one sphere; part of the volume filled; volume of the ball. |
 | $\eta^*$, $E_i^*$, $\delta^{*2}$, $e_{ij}$, $\delta_{ij}$ | Viscosity of the mixture and its mean rates of strain; 1 if $i=j$, else 0. |
 | $S$, $H$, $\lambda$, $\rho_{\rm s}$ | Radius and half length of a cylinder, their ratio, and the number that depends on the shape. |
 | $\rho$, $\mathcal M$, $c$, $n$, $X$, $Y$ | Grams of substance in 1 cm³ (in the Bern printing $\rho$ is also the distance $r$); mass of one gram-molecule; the number in $\eta^*=\eta(1+c\varphi)$; spheres in 1 cm³, and in one formula a whole number; $N_Aa^3$ and $N_Aa$. |
 | $w_i$, $q$, $L$ | Letters of the uniqueness argument. |
+| $\mathbf b$, $b$, $E_{kl}$, $f$, $I_f$, $\nabla_b^2$, $b_j$, $\partial_i$, $n_j$, $dS$ | Sphere away from the center: center of the ball seen from the sphere, and its distance; $E_k\delta_{kl}$; $r$ or $1/r$; its integral over the ball; Laplace operator in $\mathbf b$; components of $\mathbf b$; $\partial/\partial x_i$; components of the unit normal; surface element. |
 | $i$, $j$, $y$, $z$, $m$, $K$, $P$, $d$ | Numbers of the axes; coordinates; the print's letter for $\mathcal M$; a large ball; the print's letter for $a$; sign of a differential. |
 
 ### §37.4
@@ -2706,6 +2763,7 @@ A letter can change its meaning from one section to another. The letters that ho
 | $\vartheta$, $\alpha$, $\zeta$ | Angle about one axis; Perrin's letters for the angle and the viscosity. |
 | $N$, $D$, $m$, $\Gamma$ | Perrin's number per gram-molecule; diffusion coefficient; mass and friction coefficient of a grain. |
 | $t$, $d$ | Time; sign of a differential. |
+| $\rho_l$ | Density of the liquid (g/cm³). |
 
 ### §37.8
 
@@ -2748,27 +2806,33 @@ A letter can change its meaning from one section to another. The letters that ho
 
 | Symbols | Meaning |
 |---|---|
-| Problems | The letters of the section that each problem names; also $q$ in Problem 37.2 (correlation of neighboring steps), and in Problem 37.4 $\mathcal R$, $q$, $\mathcal V$, $L$ (resistance, charge, electromotive force, inductance; SI units). |
+| Problems | The letters of the section that each problem names; also $q$ in Problem 37.2 (correlation of neighboring steps), and in Problem 37.4 $\mathcal R$, $q$, $\mathcal V$, $L$ (resistance, charge, electromotive force, inductance; SI units); in Solution 37.9 $r$, $A$, $B$ (relative rise of viscosity; value at zero and slope of the fitted line, both in poise); in Solution 37.10 $x$, $y$, $q$. |
 
 ## Not found
 
 - **Lectures of Kirchhoff.** Sutherland's and Einstein's formulas of drag and rotation rest, in Einstein's prints, on Kirchhoff's lectures on mechanics. The lectures were not opened; the proofs in §37.1, §37.3 and §37.4 are modern.
 - **Letters.** The letters of Einstein, Smoluchowski and Perrin are read in the works of others. The edition of Einstein's papers and the manuscripts were not seen. Whether the draft letter of 24 January 1909 was sent is not known.
 - **Regener.** The pages 949 to 963 of the paper of 1909 were not read on page images.
-- **Other prints not opened.** Gouy's paper of 1888, Nägeli's argument, Langevin's paper of 1908, Boltwood's paper of 1908, the works of Graham and Stefan, and the German print of Ostwald's preface were not opened. V. Henri's films are reported here from Perrin's memoir and Chaudesaigues's note.
+- **Other prints not opened.** Gouy's paper of 1888, Nägeli's argument, Langevin's paper of 1908, Boltwood's paper of 1908, the works of Graham and Stefan, and the German print of Ostwald's preface were not opened, nor the papers of Cunningham, Ehrenhaft and Przibram that Millikan cites. V. Henri's films are reported here from Perrin's memoir and Chaudesaigues's note.
 - **Sutherland and Einstein.** The month in which the Dunedin volume was printed, and whether Sutherland was at the meeting, are not known. No letter or citation between the two was found.
 - **Smoluchowski's earlier results.** No document of the results of “several years ago” from an earlier date was found.
-- **Printed numbers that do not follow from the printed data.** Among them: Perrin's mean for mastic, the weighted mean 68,7 and the two calculated values for large spheres; the 4,7 against 6,7 µm of the memoir; the geometry factor of Rutherford and Geiger; the source of the difference in Smoluchowski's $1{,}8\cdot10^{-4}$ cm.
+- **Printed numbers that do not follow from the printed data.** Among them: Perrin's mean for mastic, the weighted mean 68,7 and the two calculated values for large spheres; the geometry factor of Rutherford and Geiger; the source of the difference in Smoluchowski's $1{,}8\cdot10^{-4}$ cm.
 - **A viscosity.** Why Einstein's paper of May 1905 takes 0,0135 for water at 17° is not said in it.
 - **Causes.** Why Perrin's 70,5 lies 17 percent above the modern value, and why Millikan's charge lies 1.8 percent above it, is not decided by the pages read.
 - **Dates of persons.** No dates of birth or death were found for Chaudesaigues or Bancelin.
-- **Drops.** Millikan's values for the three drops left out, and the results of the 100 to 200 drops observed, are not printed. The preliminary account in *Science* of 1910 was not opened.
+- **Drops.** Values that Millikan's paper marks as those of the three drops left out, and the results of the 100 to 200 drops observed, were not found in it. The preliminary account in *Science* of 1910 was not opened.
 
 ## Problems
 
 Each problem states its data and assumptions. Where a problem takes a formula from a section, it says so. Numbers that are not from a section or from a print are set for the exercises; they are not measurements and are not claims about the past.
 
-**Problem 37.1. A sphere that slides (§37.1).** A rigid sphere of radius $a$ moves with the velocity $\mathbf U$ through a liquid at rest far away, in slow steady flow, $\nabla p=\eta\nabla^2\mathbf u$, $\nabla\cdot\mathbf u=0$. The liquid slides on the sphere without friction: on $r=a$ the normal velocity of the liquid equals that of the sphere, $\mathbf u\cdot\mathbf n=\mathbf U\cdot\mathbf n$, and the force per area $\boldsymbol\sigma\mathbf n$ has no part along the surface. For any field, $\boldsymbol\sigma\mathbf n=-p\,\mathbf n+\eta\,[\partial_r\mathbf u+\nabla(\mathbf u\cdot\mathbf n)-(\mathbf u-(\mathbf u\cdot\mathbf n)\,\mathbf n)/r]$. (a) Show that $\mathbf u=(a/2r)(\mathbf U+(\mathbf U\cdot\mathbf n)\,\mathbf n)$, $p=(\eta a/r^2)\,\mathbf U\cdot\mathbf n$ solves the equations and both conditions. (b) Find the force. (c) Which number changes in the relation (37.1), if the other premises stay?
+**Problem 37.1. A sphere that slides (§37.1).** A rigid sphere of radius $a$ moves with the velocity $\mathbf U$ through a liquid at rest far away, in slow steady flow, $\nabla p=\eta\nabla^2\mathbf u$, $\nabla\cdot\mathbf u=0$. The liquid slides on the sphere without friction: on $r=a$ the normal velocity of the liquid equals that of the sphere, $\mathbf u\cdot\mathbf n=\mathbf U\cdot\mathbf n$, and the force per area $\boldsymbol\sigma\mathbf n$ has no part along the surface. For any field,
+
+$$
+\begin{aligned}\boldsymbol\sigma\mathbf n={}&-p\,\mathbf n+\eta\,[\partial_r\mathbf u+\nabla(\mathbf u\cdot\mathbf n)\\&-(\mathbf u-(\mathbf u\cdot\mathbf n)\,\mathbf n)/r].\end{aligned}
+$$
+
+(a) Show that $\mathbf u=(a/2r)(\mathbf U+(\mathbf U\cdot\mathbf n)\,\mathbf n)$, $p=(\eta a/r^2)\,\mathbf U\cdot\mathbf n$ solves the equations and both conditions. (b) Find the force. (c) Which number changes in the relation (37.1), if the other premises stay?
 
 **Problem 37.2. Steps with a memory (§37.2).** The displacements $\Delta_i$ in successive intervals of length $\tau$ have mean zero and the variance $\sigma^2$. Neighboring steps are correlated, $\langle\Delta_i\Delta_{i+1}\rangle=q\sigma^2$ for every $i$, and steps farther apart are not correlated. (a) Find $\langle x_\nu^2\rangle$ for the sum of $\nu$ steps. (b) Find $D=\lim\langle x^2\rangle/2t$. (c) When does (37.61) hold with this $D$? (d) Which values can $q$ have?
 
@@ -2790,19 +2854,43 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 ## Solutions
 
-**Solution 37.1.** (a) The field is the first part of (37.8) with $a/2$ in place of $3a/4$. The computation of §37.1 then gives $\nabla\cdot\mathbf u=0$ and $\eta\nabla^2\mathbf u=\nabla\bigl(\eta a\,\mathbf U\cdot\mathbf x/r^3\bigr)=\nabla p$. On $r=a$, $\mathbf u\cdot\mathbf n=(a/r)\,\mathbf U\cdot\mathbf n=\mathbf U\cdot\mathbf n$. In the formula for the force per area, $\partial_r\mathbf u=-(1/2a)(\mathbf U+(\mathbf U\cdot\mathbf n)\mathbf n)$, $\nabla(\mathbf u\cdot\mathbf n)=(1/a)(\mathbf U-2(\mathbf U\cdot\mathbf n)\mathbf n)$, and the last term is $-(1/2a)(\mathbf U-(\mathbf U\cdot\mathbf n)\mathbf n)$. Their sum is $-(2/a)(\mathbf U\cdot\mathbf n)\mathbf n$. With the pressure, $\boldsymbol\sigma\mathbf n=-(3\eta/a)(\mathbf U\cdot\mathbf n)\,\mathbf n$, which has no part along the surface. (b) Over the sphere the mean of $n_in_j$ is $\delta_{ij}/3$, so the force is $-(3\eta/a)\,4\pi a^2\,\mathbf U/3=-4\pi\eta a\,\mathbf U$. (c) The pressure and the balance of §37.1 are unchanged, and $\Gamma=4\pi\eta a$: the 6 in (37.1) becomes 4.
+**Solution 37.1.** (a) The field is the first part of (37.8) with $a/2$ in place of $3a/4$. The computation of §37.1 then gives $\nabla\cdot\mathbf u=0$ and $\eta\nabla^2\mathbf u=\nabla\bigl(\eta a\,\mathbf U\cdot\mathbf x/r^3\bigr)=\nabla p$. On $r=a$, $\mathbf u\cdot\mathbf n=(a/r)\,\mathbf U\cdot\mathbf n=\mathbf U\cdot\mathbf n$. In the formula for the force per area, $\partial_r\mathbf u=-(1/2a)(\mathbf U+(\mathbf U\cdot\mathbf n)\mathbf n)$, $\nabla(\mathbf u\cdot\mathbf n)=(1/a)(\mathbf U-2(\mathbf U\cdot\mathbf n)\mathbf n)$, and the last term is $-(1/2a)(\mathbf U-(\mathbf U\cdot\mathbf n)\mathbf n)$. Their sum is $-(2/a)(\mathbf U\cdot\mathbf n)\mathbf n$. With the pressure, $\boldsymbol\sigma\mathbf n=-(3\eta/a)(\mathbf U\cdot\mathbf n)\,\mathbf n$, which has no part along the surface. It is the only solution. Let $\mathbf w$ and $q$ be the difference of two solutions that falls off as in the lemma of §37.1. On $r=a$, $\mathbf w\cdot\mathbf n=0$, and the force per area of the difference is along $\mathbf n$, so $w_is_{ij}n_j=0$. The identity of the lemma then gives $e_{ij}=0$, so $\mathbf w=\mathbf c+\boldsymbol\Omega\times\mathbf x$. Since $\mathbf w$ goes to zero far away, $\mathbf c=0$ and $\boldsymbol\Omega=0$, and then $q=0$. (b) Over the sphere the mean of $n_in_j$ is $\delta_{ij}/3$, so the force is $-(3\eta/a)\,4\pi a^2\,\mathbf U/3=-4\pi\eta a\,\mathbf U$. (c) The pressure and the balance of §37.1 are unchanged, and $\Gamma=4\pi\eta a$: the 6 in (37.1) becomes 4.
 
-**Solution 37.2.** (a) $\langle x_\nu^2\rangle=\sum_i\langle\Delta_i^2\rangle+2\sum_{i<\nu}\langle\Delta_i\Delta_{i+1}\rangle=\sigma^2\,[\nu(1+2q)-2q]$. (b) With $t=\nu\tau$, $D=(\sigma^2/2\tau)(1+2q)$, and $\langle x^2\rangle=2Dt-2q\sigma^2$. (c) For $q>-\tfrac12$ the relation holds when the last term is small against the first, $t\gg\tau\,|2q|/(1+2q)$. For $q=-\tfrac12$ the mean square stays $\sigma^2$ and $D=0$. (d) $\langle x_\nu^2\rangle\ge0$ for every $\nu$ gives $q\ge-\tfrac12$. The alternating sum $\Delta_1-\Delta_2+\dots$ has the mean square $\sigma^2\,[\nu-2(\nu-1)q]\ge0$, which gives $q\le\tfrac12$. A memory of this kind changes the constant $D$ and not the law at long times.
+**Solution 37.2.** (a)
 
-**Solution 37.3.** $X=N_Aa^3=3\mathcal M(\eta^*/\eta-1)/(4\pi c\rho)=3\times342\times0.0245/(4\pi\times0.01\,c)=200/c$ cm³. $Y=N_Aa=RT/6\pi\eta D$, with $RT=2.348\cdot10^{10}$ erg, $D=0.384/86400=4.444\cdot10^{-6}$ cm²/s and $6\pi\eta D=1.131\cdot10^{-6}$, so $Y=2.08\cdot10^{16}$ cm. Then $a=\sqrt{X/Y}$ and $N_A=\sqrt{Y^3/X}$. For $c=1$: $a=9.8\cdot10^{-8}$ cm and $N_A=2.12\cdot10^{23}$. For $c=\tfrac52$: $X=80$, $a=6.2\cdot10^{-8}$ cm and $N_A=3.35\cdot10^{23}$. The two numbers stand in the ratio $\sqrt{5/2}=1.58$. The value for $c=\tfrac52$ is this book's and uses the data of April 1905; the corrected $6{,}56\cdot10^{23}$ rests on those of January 1906.
+$$
+\begin{aligned}\langle x_\nu^2\rangle&=\sum_i\langle\Delta_i^2\rangle+2\sum_{i<\nu}\langle\Delta_i\Delta_{i+1}\rangle\\&=\sigma^2\,[\nu(1+2q)-2q].\end{aligned}
+$$
+
+(b) With $t=\nu\tau$, $D=(\sigma^2/2\tau)(1+2q)$, and $\langle x^2\rangle=2Dt-2q\sigma^2$. (c) For $q>-\tfrac12$ the relation holds when the last term is small against the first, $t\gg\tau\,|2q|/(1+2q)$. For $q=-\tfrac12$ the mean square stays $\sigma^2$ and $D=0$. (d) $\langle x_\nu^2\rangle\ge0$ for every $\nu$ gives $q\ge-\tfrac12$. The alternating sum $\Delta_1-\Delta_2+\dots$ has the mean square $\sigma^2\,[\nu-2(\nu-1)q]\ge0$, which gives $q\le\tfrac12$. Every value between occurs: $\Delta_i=\epsilon_i+\theta\epsilon_{i-1}$, with independent $\epsilon_i$ of mean zero and equal variance, gives $q=\theta/(1+\theta^2)$, which runs from $-\tfrac12$ to $\tfrac12$ as $\theta$ runs from $-1$ to 1. A memory of this kind changes the constant $D$ and not the law at long times.
+
+**Solution 37.3.**
+
+$$
+\begin{aligned}X&=N_Aa^3=\frac{3\mathcal M(\eta^*/\eta-1)}{4\pi c\rho}\\&=\frac{3\times342\times0.0245}{4\pi\times0.01\,c}=\frac{200}{c}\ \text{cm}^3.\end{aligned}
+$$
+
+$Y=N_Aa=RT/6\pi\eta D$, with $RT=2.348\cdot10^{10}$ erg, $D=0.384/86400=4.444\cdot10^{-6}$ cm²/s and $6\pi\eta D=1.131\cdot10^{-6}$, so $Y=2.0757\cdot10^{16}$ cm, which is carried to five digits into the next step. Then $a=\sqrt{X/Y}$ and $N_A=\sqrt{Y^3/X}$. For $c=1$: $a=9.8\cdot10^{-8}$ cm and $N_A=2.11\cdot10^{23}$. For $c=\tfrac52$: $X=80$, $a=6.2\cdot10^{-8}$ cm and $N_A=3.34\cdot10^{23}$. The two numbers stand in the ratio $\sqrt{5/2}=1.58$. The value for $c=\tfrac52$ is this book's and uses the data of April 1905; the corrected $6{,}56\cdot10^{23}$ rests on those of January 1906.
 
 **Solution 37.4.** The quantity is $q$. The electromotive force has the potential $\Phi=-\mathcal Vq$, and the drift speed of $q$ is force divided by $\mathcal R$, so $\Gamma_\alpha=\mathcal R$. No value of $q$ is preferred. Then (37.181) gives $\langle q^2\rangle=2kTt/\mathcal R=8.0\cdot10^{-27}$ C². The root is $8.9\cdot10^{-14}$ C, about $5.6\cdot10^5$ elementary charges.
 
-**Solution 37.5.** (a) With unit vectors $u_i$ along the stretches and $p=\cos\varepsilon$, the average over the azimuths gives $\overline{u_i\cdot u_j}=p^{|i-j|}$ (37.245). So $\overline{\Lambda^2}=l^2[N+2\sum_{k=1}^{N-1}(N-k)p^k]$, which is (37.246), $l^2[N(1+p)/(1-p)-2p(1-p^N)/(1-p)^2]$. (b) With $\delta=1-p$ the first term is $N(2-\delta)/\delta$, and the second stays below $2/\delta^2$. For $N\delta$ large and $\delta$ small, $\overline{\Lambda^2}=2Nl^2/\delta$. (c) $2Nl^2/\delta=2C^2t/(\nu\delta)=2c^2(m/M)\,t/(\nu\cdot\tfrac9{32}m/M)=\tfrac{64}{9}\,c^2t/\nu$. (d) $6kTt/S=2mc^2t/(\tfrac23\nu m)=3c^2t/\nu$. The quotient is $\tfrac{64}{27}$.
+**Solution 37.5.** (a) With unit vectors $u_i$ along the stretches and $p=\cos\varepsilon$, the average over the azimuths gives $\overline{u_i\cdot u_j}=p^{|i-j|}$ (37.245). So $\overline{\Lambda^2}=l^2[N+2\sum_{k=1}^{N-1}(N-k)p^k]$, which is (37.246), $l^2[N(1+p)/(1-p)-2p(1-p^N)/(1-p)^2]$. (b) With $\delta=1-p$ the first term is $N(2-\delta)/\delta$, and the second stays below $2/\delta^2$. For $N\delta$ large and $\delta$ small, $\overline{\Lambda^2}=2Nl^2/\delta$. (c)
 
-**Solution 37.6.** (a) With heights in µm the mean height is 50, and $\ln n$ is 4.605, 3.850, 3.118 and 2.485. The sum of $(h-50)(\ln n-3.515)$ is $-106.39$, the sum of $(h-50)^2$ is 4500, so the slope is $-0.02364$ per µm, or $-236.4$ per cm. A grain has the volume $v=3.991\cdot10^{-14}$ cm³. From (37.304), $N_A=RT\times236.4/[v\,(\rho_g-\rho_l)\,g]=7.12\cdot10^{23}$. (b) The volume grows by $1.01^3$, so $N_A=6.91\cdot10^{23}$, 2.9 percent less.
+$$
+\begin{aligned}\frac{2Nl^2}{\delta}&=\frac{2C^2t}{\nu\delta}\\&=\frac{2c^2(m/M)\,t}{\nu\cdot\tfrac9{32}m/M}=\frac{64}{9}\,\frac{c^2t}{\nu}.\end{aligned}
+$$
 
-**Solution 37.7.** (a) By (37.366) with 30 parts, $\sqrt{30}=5.48$ times. (b) With $n$ parts the factor is $\sqrt n$, which passes every number. The premise of independent Gaussian parts fails for parts shorter than about $m/\Gamma$, with $m=4\pi a^3\rho/3$ and $\Gamma=6\pi\eta a$, so $m/\Gamma=2a^2\rho/9\eta=6.4\cdot10^{-8}$ s. Down to that time the factor grows to about $\sqrt{30/6.4\cdot10^{-8}}=2\cdot10^4$. Below it the grain moves with nearly constant velocity. (c) By (37.365) the measured mean square is $50+2s^2$. For $s=0.5$ µm it is 50.5, and $N_A$ is $50/50.5=0.990$ of the true value. For $s=1$ µm the factor is $50/52=0.962$.
+(d) $6kTt/S=2mc^2t/(\tfrac23\nu m)=3c^2t/\nu$. The quotient is $\tfrac{64}{27}$.
+
+**Solution 37.6.** (a) With heights in µm the mean height is 50, and $\ln n$ is 4.605, 3.850, 3.118 and 2.485. The sum of $(h-50)(\ln n-3.515)$ is $-106.39$, the sum of $(h-50)^2$ is 4500, so the slope is $-0.02364$ per µm, or $-236.4$ per cm. A grain has the volume $v=3.991\cdot10^{-14}$ cm³. From (37.304),
+
+$$
+N_A=\frac{RT\times236.4}{v\,(\rho_g-\rho_l)\,g}=7.12\cdot10^{23}.
+$$
+
+(b) The volume grows by $1.01^3$, so $N_A=6.91\cdot10^{23}$, 2.9 percent less.
+
+**Solution 37.7.** (a) By (37.366) with 30 parts, $\sqrt{30}=5.48$ times. (b) With $n$ parts the factor is $\sqrt n$, which passes every number. The premise of independent Gaussian parts fails for parts shorter than about $m/\Gamma$, with $m=4\pi a^3\rho/3$ and $\Gamma=6\pi\eta a$, so $m/\Gamma=2a^2\rho/9\eta=6.4\cdot10^{-8}$ s. Down to that time the factor grows to about $\sqrt{30/6.4\cdot10^{-8}}=2\cdot10^4$. Below it the grain moves with nearly constant velocity. In water the premise already fails near $3\cdot10^{-7}$ s, where the delay of the liquid begins to count, so $2\cdot10^4$ is a figure of the model only. (c) By (37.365) the measured mean square is $50+2s^2$. For $s=0.5$ µm it is 50.5, and $N_A$ is $50/50.5=0.990$ of the true value. For $s=1$ µm the factor is $50/52=0.962$.
 
 **Solution 37.8.** (a) The counts add to 35, so the mean is 3.5. Eight minutes depart by 0.5 and two by 1.5, so the sum of squares is $8\times0.25+2\times2.25=6.5$. (b) $(10-1)\times3.5=31.5$, 4.8 times the observed sum. (c) $P_0$ to $P_5$ are 0.0302, 0.1057, 0.1850, 0.2158, 0.1888 and 0.1322. The sum from 2 to 5 is 0.722, so one minute falls outside with the chance 0.278, and all ten fall inside with the chance $0.722^{10}=0.038$. (d) The spread of these ten minutes is smaller than the law of chance gives. One short table that its authors chose to show the character of the observations is not a test of the law. A needle that needs seconds to return could make entries close together harder to count; the print gives no measurement of this.
 
@@ -2822,11 +2910,12 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^371-7]: Type D. *Report of the Tenth Meeting of the Australasian Association for the Advancement of Science, held at Dunedin, 1904* (Wellington: John Mackay, Government Printer, 1905), [title, imprint and contents, p. iv](https://archive.org/details/ReportTenthMeet00Thom). The list shows the day for which the paper was entered; whether the author was present is not known.
 [^371-8]: Type D. W. Sutherland, “The Measurement of Large Molecular Masses”, in the volume of note 7, [pp. 117–121](https://archive.org/details/ReportTenthMeet00Thom); equations (4) to (6) on p. 119.
 [^371-9]: Type D. W. Sutherland, “A Dynamical Theory of Diffusion for Non-Electrolytes and the Molecular Mass of Albumin”, [*Philosophical Magazine* (6) 9, June 1905](https://zenodo.org/records/1430774), pp. 781–785; signed p. 785; the quotation p. 781; equations (1) to (4) pp. 781–782.
-[^371-10]: Type D. Sutherland, June 1905, [pp. 784–785](https://zenodo.org/records/1430774). Egg albumin: molecular mass 32814 from a diffusion coefficient of $7\cdot10^{-7}$ cm²/s.
+[^371-10]: Type D. Sutherland, June 1905, [pp. 783–785](https://zenodo.org/records/1430774), equations (5) and (6): $10^6B^{1/3}D=21$ for large molecules in water at 16°; egg albumin: $D=7\cdot10^{-7}$ cm²/s, $B=27\,000$, molecular mass 32814.
 [^371-11]: Type H. R. W. Home, “Sutherland, William (1859–1911)”, [*Australian Dictionary of Biography*](https://adb.anu.edu.au/biography/sutherland-william-8719).
 [^371-12]: Type D. A. Einstein, “Eine neue Bestimmung der Moleküldimensionen”, [*Annalen der Physik* (4) 19, 1906](https://archive.org/details/sim_annalen-der-physik_1906_19_2), p. 305: “P = 9,9 . 10^-8 cm”.
 [^371-13]: Type D. Einstein, supplement of January 1906 to the paper of note 12, [p. 306](https://archive.org/details/sim_annalen-der-physik_1906_19_2): Thovert's value for sugar at 18,5 °C, 0,33 cm² per day.
 [^371-14]: Type D. Einstein, May 1905, [p. 552](https://archive.org/details/sim_annalen-der-physik_1905_17_3): “wobei $J$ von $dx_1dy_1$ etc., sowie von $V^*$, d. h. von der Lage der semipermeabeln Wand, unabhängig ist.” The same page takes the total volume of the dissolved molecules or bodies to be small against $V^*$.
+[^371-15]: Type D. Cover of *Annalen der Physik* (4) 17, Heft 3, 1905: “Ausgegeben am 18. Juli 1905.”, [first leaf of the scan](https://archive.org/details/sim_annalen-der-physik_1905_17_3/page/n0).
 
 [^372-1]: Type D. A. Einstein, “Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen”, *Annalen der Physik* (4) 17, 1905, § 4, [p. 556](https://archive.org/details/sim_annalen-der-physik_1905_17_3); the paper is signed “Bern, Mai 1905” and marked “Eingegangen 11. Mai 1905”, p. 560.
 [^372-2]: Type D. Einstein, May 1905, [pp. 557–558](https://archive.org/details/sim_annalen-der-physik_1905_17_3). The sentence on the terms reads: “während von dem ersten, dritten, fünften etc. Gliede jedes folgende gegen das vorhergehende sehr klein ist.”
@@ -2849,7 +2938,7 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^373-11]: Type D. *Annalen* 19, pp. 300–301: “Werden in einer Flüssigkeit sehr kleine starre Kugeln suspendiert, so wächst dadurch der Koeffizient der inneren Reibung um einen Bruchteil, der gleich ist dem Gesamtvolumen der in der Volumeneinheit suspendierten Kugeln, vorausgesetzt, daß dieses Gesamtvolumen sehr klein ist.”
 [^373-12]: Type D. *Annalen* 19, p. 301; the density used there is 1,00388 at 17,5° for a solution of 1 percent. The Bern printing, p. 17, adds that the effect of the osmotic pressure of the dissolved sugar on the viscosity of the solvent is neglected; this sentence is not in the *Annalen*. The edition of the tables from which the value of Burkhard was taken was not found.
 [^373-13]: Type D. *Annalen* 19, p. 302.
-[^373-14]: Type D. *Annalen* 19, p. 304, footnote 1, citing *Annalen* (4) 17, p. 549. The text is dated 30 April 1905 and the paper of volume 17 was received on 11 May, so the footnote, which gives a page number, was added after the date of the text. This is an inference from the two printed dates.
+[^373-14]: Type D. *Annalen* 19, p. 304, footnote 1, and the Bern printing, p. 20, citing *Annalen* (4) 17, p. 549. The text is dated 30 April 1905 and the paper of volume 17 was received on 11 May, so the footnote, which gives a page number, was added after the date of the text, in both printings. This is an inference from the printed dates.
 [^373-15]: Type D. *Annalen* 19, pp. 302–304. On p. 304 the volume of a sphere in the viscosity formula is misprinted with 1/3 for 4/3; the equation that follows from it is correct.
 [^373-16]: Type D. *Annalen* 19, pp. 304–305.
 [^373-17]: Type D. *Annalen* 19, p. 305. The works of Graham and Stefan were not opened.
@@ -2937,7 +3026,7 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^376-22]: Type D. J. Duclaux, “Pression osmotique et mouvement brownien”, [*Comptes rendus* 147](https://archive.org/details/comptesrendusheb147acad), 1908, pp. 131–132, meeting of 13 July 1908, presented by E. Roux; the praise and the objections on p. 132.
 [^376-23]: Type D. J. Perrin, “La loi de Stokes et le mouvement brownien”, *Comptes rendus* 147, 1908, pp. 475–476, meeting of 7 September 1908.
 [^376-24]: Type D. J. Perrin, “L'origine du mouvement brownien”, *Comptes rendus* 147, 1908, pp. 530–532, meeting of 21 September 1908: the counts on p. 530, the value of $k$ for the first emulsion on p. 531, the second and third emulsions on p. 532.
-[^376-25]: Type D. Notes of 11 May (*Comptes rendus* 146, p. 970), 21 September (147, pp. 531–532) and 5 October 1908 (147, p. 595); the memoir, p. 64.
+[^376-25]: Type D. Notes of 11 May (*Comptes rendus* 146, p. 970), 21 September (147, pp. 531–532) and 5 October 1908 (J. Perrin, “Grandeur des molécules et charge de l'électron”, 147, from p. 594, the value on p. 595); the memoir, p. 64.
 [^376-26]: Type D. The memoir, pp. 59–60 and 63–64.
 [^376-27]: Type D. The memoir, pp. 60–61; the printed mean of the five series, 69, on p. 63.
 [^376-28]: Type D. The memoir, p. 56 (third series) and p. 58 (mastic, four photographs).
@@ -2960,7 +3049,7 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 [^377-5]: Type D. The memoir, pp. 68–70. On p. 68 the print names $\xi$, not $\xi^2$, as the mean square of the projection.
 
-[^377-6]: Type D. The memoir, p. 72, with its footnote citing Svedberg's *Studien zur Lehre von den kolloiden Lösungen*, Uppsala, 1907.
+[^377-6]: Type D. The memoir, p. 72, with its footnote citing Svedberg's *Studien zur Lehre von den kolloiden Lösungen*, Uppsala, 1907. Forename and nationality as in J. Škvarla (note 377-9), section 3.2.
 
 [^377-7]: Type D. The memoir, pp. 72–73.
 
@@ -2968,7 +3057,7 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 [^377-9]: Type D, secondary. Einstein to Perrin, 11 November 1909, as translated by J. Škvarla, “Einstein-Perrin dilemma on the Brownian motion (Avogadro's number) resolved?”, [*Archive for History of Exact Sciences* 78](https://d-nb.info/1353387542/34), 2024, pp. 833–881, sections 3.2 and 3.3. This book has not seen the letter.
 
-[^377-10]: Type D. The memoir, pp. 74–75, with its reference to V. Henri's notes in the *Comptes rendus* of 18 May and 6 July 1908. Chaudesaigues's note, p. 1044, gives a diameter 6 times smaller for neutral water and 13 µm for acidified water; the ratio of the two diameters is near 80 in both accounts.
+[^377-10]: Type D. The memoir, pp. 74–75, with its reference to V. Henri's notes in the *Comptes rendus* of 18 May and 6 July 1908 ([*Comptes rendus* 146](https://archive.org/details/comptesrendusheb146acad), pp. 1024–1026, and [147](https://archive.org/details/comptesrendusheb147acad), pp. 62–65). Chaudesaigues's note, p. 1044, gives a diameter 6 times smaller for neutral water and 13 µm for acidified water; the ratio of the two diameters is near 80 in both accounts.
 
 [^377-11]: Type D. The memoir, p. 75.
 
@@ -3034,13 +3123,17 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 [^377-42]: Type D. J. Violle, report on the Gaston Planté prize, *Comptes rendus* 149, 1909, pp. 1207–1210, meeting of 20 December 1909; the passage on the formula and the last sentence on p. 1210.
 
-[^377-43]: Type R and H. Académie des sciences, [inventory of the Jean Perrin papers](https://www.academie-sciences.fr/pdf/dossiers/fonds_pdf/Fonds_Perrin.pdf) (the chair); J. Perrin, [*Notice sur les travaux scientifiques*](https://www.academie-sciences.fr/pdf/dossiers/Perrin/Perrin_pdf/Perrin_oeuvre.pdf), Toulouse, 1923 (the chair and the Vallauri prize). The *Notice* dates the Planté prize 1910; the report in the *Comptes rendus* is of December 1909.
+[^377-43]: Type R and H. Académie des sciences, [inventory of the Jean Perrin papers](https://www.academie-sciences.fr/pdf/dossiers/fonds_pdf/Fonds_Perrin.pdf) (the chair); J. Perrin, [*Notice sur les travaux scientifiques*](https://www.academie-sciences.fr/pdf/dossiers/Perrin/Perrin_pdf/Perrin_oeuvre.pdf), Toulouse, 1923 (the chair and the Vallauri prize); the [Nobel biography](https://www.nobelprize.org/prizes/physics/1926/perrin/biographical/) (secondary), for its entry on that prize. The *Notice* dates the Planté prize 1910; the report in the *Comptes rendus* is of December 1909.
 
 [^377-44]: Type R. Perrin, *Notice*, p. 41.
 
 [^377-45]: Type D, secondary. The German sentence as quoted by J. Renn, [*Annalen der Physik* 14, Supplement](https://www.physik.uni-augsburg.de/theo1/hanggi/History/Renn.pdf), 2005, pp. 23–37, note 48.
 
 [^377-46]: Type D, secondary. The English of Škvarla (note 377-9), section 3.3.
+
+[^377-47]: Type D. The memoir, pp. 71–72; the footnote cites *Annalen der Physik* 2, 1900, p. 843, and prints the initial “E.”; the forename Felix is as in M. von Smoluchowski, *Annalen* 21 (1906), p. 757.
+
+[^377-48]: Type R. Perrin, *Notice* of 1923, the list of dates, under 1911; the retypeset copy.
 
 [^378-1]: Type D. E. Rutherford and H. Geiger, “An Electrical Method of Counting the Number of α-Particles from Radio-active Substances”, [*Proceedings of the Royal Society of London* A 81](https://archive.org/details/in.ernet.dli.2015.7543), 1908, pp. 141–161; p. 141, “Read June 18; MS. received July 17, 1908”, with the titles of the authors and the earlier estimates, for which the page cites Rutherford in the *Philosophical Magazine* of August 1905 and October 1906. The second paper, “The Charge and Nature of the α-Particle”, pp. 162–173, carries the same dates.
 [^378-2]: Type D. Rutherford and Geiger, first paper, pp. 141–142.
@@ -3068,7 +3161,7 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^378-24]: Type D. J. Perrin, “Mouvement brownien et réalité moléculaire”, [*Annales de chimie et de physique* (8) 18](https://gallica.bnf.fr/ark:/12148/bpt6k96034900), 1909, p. 64.
 
 [^379-1]: Type D, secondary. Einstein to Perrin, 11 November 1909, *Collected Papers*, vol. 5, document 186, in the English of J. Škvarla, “Einstein–Perrin dilemma on the Brownian motion (Avogadro's number) resolved?”, *Archive for History of Exact Sciences* 78, 2024, pp. 833–881, [DOI](https://doi.org/10.1007/s00407-024-00337-1), read in [this copy](https://d-nb.info/1353387542/34). The proposal of a viscosity measurement is given here after that article. The volume was not opened for this book. The number that the letter gives for Perrin is $70.6\cdot10^{22}$; the memoir prints $70{,}5\cdot10^{22}$.
-[^379-2]: Type D. Bancelin, “La viscosité des émulsions”, [*Comptes rendus* 152](https://archive.org/details/comptesrendusheb152acad), 22 May 1911, p. 1382; A. Einstein, “Berichtigung”, note 7, p. 591. Type R, secondary: J. Perrin, *Les Atomes*, Paris, 1913, chapter IV, read in the [transcription on Wikisource](https://fr.wikisource.org/wiki/Les_Atomes/IV): “M. Bancelin, qui travaillait dans mon laboratoire, désira vérifier la formule”.
+[^379-2]: Type D. Bancelin, “La viscosité des émulsions”, [*Comptes rendus* 152](https://archive.org/details/comptesrendusheb152acad), 22 May 1911, p. 1382; A. Einstein, “Berichtigung”, note 7, p. 591. Type R, secondary: J. Perrin, *Les Atomes*, Paris, 1913, chapter IV, read in the [transcription on Wikisource](https://fr.wikisource.org/wiki/Les_Atomes/IV): “M. Bancelin, qui travaillait dans mon laboratoire, désira vérifier la formule”. The forename is from Škvarla's article (note 1).
 [^379-3]: Type D. Bancelin, *Comptes rendus* 152, p. 1383.
 [^379-4]: Type H, secondary. A. W. Quick, “Hopf, Ludwig”, [*Neue Deutsche Biographie* 9](https://www.deutsche-biographie.de/gnd127215972.html), 1972, p. 608, which calls Hopf Einstein's assistant in Zurich and names the two papers in *Annalen der Physik* 33; [page of the Goethe-Institut Ireland](https://www.goethe.de/ins/ie/en/kul/sup/deutsche-spuren-in-irland/26356380.html), according to which Sommerfeld introduced Hopf to Einstein at the 81st meeting in 1909. The printed correction says “Hrn. Hopf”, and the letter of note 6 “a friend of mine, Dr Hopf”.
 [^379-5]: Type D, secondary. Einstein to L. Hopf, 27 December 1910, and to J. Laub, 28 December 1910, *Collected Papers*, vol. 5, documents 239 and 240, in the English of Škvarla (note 1).
@@ -3090,15 +3183,17 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^3710-6]: Type D. Millikan, pp. 366–377, Tables III to XIII.
 [^3710-7]: Type D. Millikan, pp. 376–382, equations (5) to (9) and Fig. 3.
 [^3710-8]: Type D. Millikan, pp. 375–376.
-[^3710-9]: Type D. Millikan, pp. 382–383.
+[^3710-9]: Type D. Millikan, pp. 382–383. The values of $e$ for the eight drops and the mean of 33 are this book's, from $\ell/a$ and $e_1$ in Table XIV, p. 384.
 [^3710-10]: Type D. Millikan, p. 384, Table XIV and footnote, and p. 396.
 [^3710-11]: Type D. Millikan, pp. 385–387.
 [^3710-12]: Type D. Millikan, pp. 391–392; the absence of the two names is this book's finding on the pp. 349–397.
 [^3710-13]: Type R. Planck: §34.8, (34.421) and (34.429). Einstein: §37.3 and §37.9, (37.482). Perrin, Chaudesaigues and Dabrowski of 1908 and 1909: §37.6 and §37.7. Rutherford and Geiger and Regener: §37.8. Bancelin and the values of 22 May 1911: §37.9. The value from Boltwood's datum: J. Perrin, “Mouvement brownien et réalité moléculaire”, [*Annales de chimie et de physique* (8) 18](https://gallica.bnf.fr/ark:/12148/bpt6k96034900), 1909, p. 107; the table of methods on p. 111.
 [^3710-14]: Type R. §37.7, parts 5 and 6, from the memoir, pp. 77–80 and 91–92.
-[^3710-15]: Type R. §37.6 and §37.7, with the formulas (37.304), (37.306), (37.364) and (37.368). The remark on the shared radius is this book's.
+[^3710-15]: Type R. §37.6 and §37.7, parts 5 and 9, with the formulas (37.304), (37.306), (37.364) and (37.368). The comparison of what the three results share is this book's.
 [^3710-16]: Type R. §37.3 and §37.9, with the formulas (37.481) and (37.482); Bancelin, [*Comptes rendus* 152](https://archive.org/details/comptesrendusheb152acad), 1911, p. 1383.
-[^3710-17]: Type R. Einstein's letter in §37.9; the footnote of Rutherford and Geiger and Regener's comparison in §37.8.
+[^3710-17]: Type R. Einstein's letter in §37.7; the footnote of Rutherford and Geiger and Regener's comparison in §37.8.
 [^3710-18]: Type D. J. Perrin, “Les déterminations des grandeurs moléculaires”, *Comptes rendus* 152, 1911, pp. 1165–1168, presented on 1 May 1911; the quotations on pp. 1165, 1167 and 1168.
 [^3710-19]: Type D. J. Perrin, “Les grandeurs moléculaires (nouvelles mesures)”, *Comptes rendus* 152, 1911, pp. 1380–1382, 22 May 1911; the quotation on p. 1382. The note of Jules Roux, “La charge de l'électron”, begins on p. 1168 of the same volume.
 [^3710-20]: Type D. W. Ostwald, [*Outlines of General Chemistry*](https://archive.org/details/outlinesgeneral00taylgoog), translated by W. W. Taylor, London, Macmillan, 1912, pp. v–vi, a translation of the fourth German edition. The German print was not opened for this book.
+[^3710-21]: Type D. Millikan, p. 377, footnote 1, which cites Cunningham, *Proceedings of the Royal Society* 83, 1910. Cunningham's paper was not opened for this book.
+[^3710-22]: Type D. Millikan, pp. 392–396. The papers of Ehrenhaft and Przibram were not opened for this book.

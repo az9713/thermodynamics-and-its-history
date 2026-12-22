@@ -147,7 +147,7 @@ Short names: E05 = Einstein, Ann. d. Phys. (4) 17, 549–560. T06 = Ann. d. Phys
 
 **Numbers.** 1905: $NP^3=200$, $NP=2{,}08\cdot10^{16}$, $P=9{,}9\cdot10^{-8}$ cm, $N=2{,}1\cdot10^{23}$. 1906: $P=0{,}78\cdot10^{-6}$ mm, $N=4{,}15\cdot10^{23}$. The factor 1.98 between them comes from the data, not from the theory. Hosking's slope: this book gets 0.00014 to 0.00028 against the printed 0,000 25; the print does not say how it was interpolated.
 
-**Ends with.** January 1906: $4{,}15\cdot10^{23}$ stands in print with the factor 1. The error stays until January 1911 (37.9).
+**Ends with.** The supplement signed in January 1906 and printed in 1906: $4{,}15\cdot10^{23}$, with the factor 1. The error stays until January 1911 (37.9).
 
 **Do not claim.** An error estimate of the prints (there is none). That the two values of $N$ agree with the later ones. That the Annalen text has the dedication.
 
@@ -376,7 +376,7 @@ Page images of prints are the base. Each candidate below is a page that a task h
 
 - That the motion of grains was discovered, or named, in May 1905.
 - Priority for $D=RT/(6\pi\eta aN_A)$ beyond the printed dates; priority for the displacement law except in the words of the documents.
-- That Perrin's counts came before the height law in print (E06, p. 376, December 1905).
+- That Perrin's counts came before the height law was in print (E06, p. 376; signed December 1905, printed 1906).
 - One number for the thesis: there are three, with their dates.
 - One number, or a mean, for Perrin: use the series and its date.
 - "In agreement within the errors" where no error is stated.

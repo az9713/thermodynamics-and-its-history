@@ -80,6 +80,78 @@ for lam, shown in ((1.0, 1.33), (10.0, 0.37), (0.1, 0.037)):
     near(f"cylinder S/H={lam}: quadrature", num, shown, 0.01)
     near("  formula (37.134)", 15 / 4 * lam**2 / (1 + lam**2)**1.5, num, 2e-3)
 
+# --- sphere away from the center of the ball (a = 1), x measured from the sphere, ball center at b ---
+def ball_points(b, R):                          # surface points, outward normal, weights
+    return b + R * N, N, W * R**2
+
+
+for b, R in (((0.0, 0.0, 0.0), 10.0), ((2.0, -3.0, 1.0), 10.0), ((5.0, 4.0, -3.0), 10.0)):
+    P, n_, w_ = ball_points(np.array(b), R)
+    flux = np.einsum("ij,ijk,ijl->kl", w_, dist(P), n_)
+    print(f"sphere at distance {np.linalg.norm(b):.2f} from the center: flux/(-Phi E) =",
+          np.round(np.diag(flux) / (-Phi * EV), 9))
+    assert np.allclose(flux, -Phi * np.diag(EV), atol=1e-6), "off-center flux, mixed components included"
+
+# the two ball integrals of |x| and 1/|x|, by quadrature over directions from the sphere's center
+for b, R in (((0.0, 0.0, 0.0), 1.0), ((0.3, -0.2, 0.1), 1.0), ((1.0, 2.0, -0.5), 3.0)):
+    b = np.array(b)
+    nb = N @ b                                  # ray length l from the origin to the sphere |x - b| = R
+    l = nb + np.sqrt(nb**2 + R**2 - b @ b)
+    b2 = b @ b
+    near("ball integral of |x|", (W * l**4 / 4).sum(), pi * (R**4 + 2 / 3 * R**2 * b2 - b2**2 / 15), 1e-8)
+    near("ball integral of 1/|x|", (W * l**2 / 2).sum(), 2 * pi * (R**2 - b2 / 3), 1e-8)
+
+# derivative form of the disturbance, and the constant 8 pi/15
+Es = sp.diag(e1, e2, -e1 - e2)
+d_ = lambda f, *k: sp.diff(f, *[X[i] for i in k])
+for i in range(3):
+    T3 = sum(Es[k, k] * d_(r, i, k, k) for k in range(3))
+    assert zero(x0 := X[i] * M / r**5 - (T3 / 3 - sp.Rational(2, 3) * E[i] * d_(1 / r, i)))
+    T5 = -sp.Rational(1, 2) * d_(M / r**5, i)
+    assert zero(-E[i] * X[i] / r**5 + sp.Rational(5, 2) * X[i] * M / r**7 - T5)
+assert zero(M / r**5 - sum(Es[k, k] * d_(1 / r, k, k) for k in range(3)) / 3)
+b1, b2_, b3, Rs = sp.symbols("b1 b2 b3 Rs")
+B = (b1, b2_, b3)
+bb = b1**2 + b2_**2 + b3**2
+I_r = sp.pi * (Rs**4 + sp.Rational(2, 3) * Rs**2 * bb - bb**2 / 15)
+I_inv = 2 * sp.pi * (Rs**2 - bb / 3)
+for i in range(3):
+    for j in range(3):
+        F_ij = (sum(Es[k, k] * sp.diff(I_r, B[i], B[j], B[k], B[k]) for k in range(3)) / 3
+                - sp.Rational(2, 3) * E[i] * sp.diff(I_inv, B[i], B[j]))
+        assert sp.expand(F_ij - (sp.Rational(8, 15) * sp.pi * E[i] if i == j else 0)) == 0
+        assert sp.expand(sum(Es[k, k] * sp.diff(I_inv, B[i], B[j], B[k], B[k]) for k in range(3))) == 0
+# the parts of the constant, and the two facts from which the ball integrals follow
+lapb = lambda f: sum(sp.diff(f, q, 2) for q in B)
+assert sp.simplify(lapb(I_inv) + 4 * sp.pi) == 0 and sp.expand(lapb(I_r) - 2 * I_inv) == 0
+at0 = {b1: 0, b2_: 0, b3: 0}
+assert sp.expand(I_inv.subs(at0) - 2 * sp.pi * Rs**2) == 0 and sp.expand(I_r.subs(at0) - sp.pi * Rs**4) == 0
+for i in range(3):
+    for j in range(3):
+        dij = int(i == j)
+        part1 = sum(Es[k, k] * sp.diff(I_r, B[i], B[j], B[k], B[k]) for k in range(3)) / 3
+        part2 = -sp.Rational(2, 3) * E[i] * sp.diff(I_inv, B[i], B[j])
+        assert sp.expand(sp.diff(I_inv, B[i], B[j]) + sp.Rational(4, 3) * sp.pi * dij) == 0
+        assert sp.expand(part1 + sp.Rational(16, 45) * sp.pi * E[i] * dij) == 0
+        assert sp.expand(part2 - sp.Rational(8, 9) * sp.pi * E[i] * dij) == 0
+print("derivative form: flux of x_i M/r^5 is 8 pi/15 E_i delta_ij for every center; a^5 terms give 0")
+
+# heat of a sphere away from the center, far from the surface: W - 2 eta delta^2 V = eta delta^2 Phi
+e1v, e2v = 1.0, -0.3
+full = [c.subs({a: 1, e1: e1v, e2: e2v}) for c in u]
+pf = p.subs({a: 1, eta: 1, e1: e1v, e2: e2v})
+up = [full[i] - [e1v, e2v, -e1v - e2v][i] * X[i] for i in range(3)]
+fun = sp.lambdify(X, up + [sp.diff(up[i], X[j]) for i in range(3) for j in range(3)] + [pf], "numpy")
+P, n_, w_ = ball_points(np.array((60.0, -50.0, 40.0)), 200.0)
+val = fun(P[..., 0], P[..., 1], P[..., 2])
+upv = np.stack(val[:3], -1)
+G = np.stack(val[3:12], -1).reshape(P.shape[:2] + (3, 3))
+sig = G + np.swapaxes(G, -1, -2) - val[12][..., None, None] * np.eye(3)      # sigma', eta = 1
+tb = np.einsum("...ij,...j->...i", sig, n_)                                   # sigma' n
+Sn = 2 * EV * n_                                                              # Sigma n, p0 = 0
+extra = (w_ * ((EV * P * tb).sum(-1) + (upv * Sn).sum(-1) + (upv * tb).sum(-1))).sum()
+near("heat off center: (W - 2 delta^2 V)/(delta^2 Phi)", extra / ((EV**2).sum() * Phi), 1.0, 1e-4)
+
 # --- sugar, April 1905 --------------------------------------------------------------------------
 Rg = 8.31e7
 X5 = 3 / (4 * pi) * 342 * 2.45
@@ -125,8 +197,20 @@ near("Planck over 4,15", 6.175 / 4.15, 1.49, 0.002)
 near("1 percent in D, percent in N", (1.01**1.5 - 1) * 100, 1.5, 0.01)
 
 # --- exercise 3 -----------------------------------------------------------------------------------
-for c, N_text, a_text in ((1.0, 2.12e23, 9.8e-8), (2.5, 3.35e23, 6.2e-8)):
+for c, N_text, a_text in ((1.0, 2.11, 9.8e-8), (2.5, 3.34, 6.2e-8)):
     Xc = X5 / c
-    near(f"exercise c={c}: N", sqrt(Y5**3 / Xc), N_text, 0.01)
+    N_ex = sqrt(Y5**3 / Xc) / 1e23
+    print(f"exercise c={c}: N = {N_ex:.4f}e23 (text {N_text}e23)")
+    assert round(N_ex, 2) == N_text
     near(f"exercise c={c}: a", sqrt(Xc / Y5), a_text, 0.01)
+# --- bound water with c = 5/2, and the three factors in Y from April to January -----------------
+near("volume of 1 g of sugar with c = 5/2, cm^3", 2.45 / 2.5, 0.98, 1e-9)
+fT, feta, fD = (273 + 18.5) / (273 + 9.5), 0.0135 / 0.0105, 0.384 / 0.33
+near("factor from T", fT, 1.032, 5e-4)
+near("factor from the viscosity of water", feta, 1.286, 5e-4)
+near("factor from D", fD, 1.164, 5e-4)
+near("product against 3.20/2.08", fT * feta * fD, 3.20 / 2.08, 0.01)
+near("Graham's 0,384 carried to 18.5 deg", 0.384 * fT * feta, 0.51, 0.005)
+rs = lambda l_: 15 / 4 * l_**2 / (1 + l_**2)**1.5
+assert rs(1e3) < 0.01 and rs(1e-3) < 1e-5
 print("PASS")

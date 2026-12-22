@@ -39,6 +39,9 @@ def problem2():
         total += sum((xi[i + 1] + c * xi[i]) / math.sqrt(1 + c * c) for i in range(nu)) ** 2
     q = c / (1 + c * c)
     assert math.isclose(total / 2 ** (nu + 1), nu * (1 + 2 * q) - 2 * q)
+    # q = theta/(1+theta^2) for theta from -1 to 1 rises from -1/2 to 1/2
+    qs = [t / 100 / (1 + (t / 100) ** 2) for t in range(-100, 101)]
+    assert qs[0] == -0.5 and qs[-1] == 0.5 and all(u < v for u, v in zip(qs, qs[1:]))
 
 
 def problem3():
@@ -48,13 +51,14 @@ def problem3():
     near(d, "4.444e-6")
     near(6 * math.pi * 0.0135 * d, "1.131e-6")
     y = rt / (6 * math.pi * 0.0135 * d)
-    near(y, "2.08e16")
-    y = 2.08e16  # the solution goes on with the rounded value, as section 37.3 does
-    for c, x_print, a_print, n_print in ((1, "200", "9.8e-8", "2.12e23"), (2.5, "80", "6.2e-8", "3.35e23")):
+    near(y, "2.0757e16")  # Solution 37.3 carries five digits
+    for c, x_print, a_print, n_print in ((1, "200", "9.8e-8", "2.11e23"), (2.5, "80", "6.2e-8", "3.34e23")):
         x = 3 * 342 * 0.0245 / (4 * math.pi * c * 0.01)
         near(x, x_print)
         near(math.sqrt(x / y), a_print)
         near(math.sqrt(y ** 3 / x), n_print)
+        near(math.sqrt(2.0757e16 ** 3 / int(x_print)), n_print)  # from the printed numbers
+        near(math.sqrt(int(x_print) / 2.0757e16), a_print)
     near(math.sqrt(2.5), "1.58")
 
 
@@ -106,6 +110,7 @@ def problem7():
     relax = 2 * 0.52e-4 ** 2 * 1.063 / (9 * 0.010)
     near(relax, "6.4e-8")
     near(math.sqrt(30 / relax), "2e4")
+    near(0.52e-4 ** 2 * 1.0 / 0.010, "3e-7")  # liquid round the grain, a^2 rho_l / eta
     near(50 / 50.5, "0.990")
     near(50 / 52, "0.962")
 

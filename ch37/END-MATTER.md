@@ -17,7 +17,7 @@ A letter can change its meaning from one section to another. The letters that ho
 | $K$, $f$, $\delta x$, $S$ | Force on one grain (dyn); friction for one gram-molecule; a small displacement; entropy. |
 | $\mathbf u$, $\sigma_{ij}$, $\mathbf n$, $\phi$, $\mathbf v$ | Velocity of the liquid; stress; unit vector $\mathbf x/r$; the potential $(\mathbf U\cdot\mathbf x)/r^3$; one part of the flow. |
 | $\mathbf w$, $q$, $e_{ij}$, $s_{ij}$, $\mathbf c$, $\boldsymbol\Omega$, $R$ | In the lemma: differences of two solutions, their strain and stress, a rigid motion, and the radius of a large sphere. |
-| $\beta$, $C$, $c$, $N$ | Sutherland's letters: coefficient of sliding friction; molecules per gram-molecule; concentration; molecules in 1 cm³. |
+| $\beta$, $C$, $c$, $N$, $V$, $B$ | Sutherland's letters: coefficient of sliding friction; molecules per gram-molecule; concentration; molecules in 1 cm³; $V$ (speed of the molecule); in the paper of 1905, $B$ (volume of a gram-molecule). |
 | $d$, $u$, $w$, $r$, $y$, $X$, $P$, $m$ | Sign of a differential; components of $\mathbf u$ and $\mathbf w$; distance from the center; a coordinate; grain centers; the print's letter for a radius; mass of a grain. |
 
 ### §37.2
@@ -30,19 +30,21 @@ A letter can change its meaning from one section to another. The letters that ho
 | $P(x,t)$, $g$, $M$, $G_j$, $S$, $h$, $r$ | Gaussian density; a test function and the bound of its third derivative; Gaussian steps; letters of the proof of the limit. |
 | $p$, $L$, $\tau_0$, $s$ | Chance, length and time of rare jumps; length of a fixed step. |
 | $d$, $i$, $m$, $y$, $z$ | Sign of a differential; number of an interval; mass of a grain; the other two coordinates. |
+| $\theta$, $\epsilon_i$ | In Solution 37.2: a weight, and independent terms that make correlated steps. |
 
 ### §37.3
 
 | Symbols | Meaning in this section |
 |---|---|
 | $E_i$, $A$, $B$, $C$, $x_i$, $r$, $M$ | Rates of strain (1/s), with sum zero; the print's letters for them; coordinates from the center; distance; $\sum E_jx_j^2$. |
-| $u_i$, $p$, $p_0$, $\Delta$, $\alpha$, $\beta$ | Velocity and pressure; a constant; the Laplace operator; coefficients of two elementary flows. |
+| $u_i$, $u'$, $u'_i$, $p$, $p_0$, $\Delta$, $\alpha$, $\beta$ | Velocity, its disturbance by the sphere, and pressure; a constant; the Laplace operator; coefficients of two elementary flows. |
 | $R$ | In parts 4 and 5 the radius of a large ball (cm); elsewhere the gas constant. |
 | $W$, $W_0$, $W^*$, $\delta^2$, $\Phi$, $\varphi$, $V$ | Heat per second, without and with the sphere, and per volume; $\sum E_i^2$; volume of one sphere; part of the volume filled; volume of the ball. |
 | $\eta^*$, $E_i^*$, $\delta^{*2}$, $e_{ij}$, $\delta_{ij}$ | Viscosity of the mixture and its mean rates of strain; 1 if $i=j$, else 0. |
 | $S$, $H$, $\lambda$, $\rho_{\rm s}$ | Radius and half length of a cylinder, their ratio, and the number that depends on the shape. |
 | $\rho$, $\mathcal M$, $c$, $n$, $X$, $Y$ | Grams of substance in 1 cm³ (in the Bern printing $\rho$ is also the distance $r$); mass of one gram-molecule; the number in $\eta^*=\eta(1+c\varphi)$; spheres in 1 cm³, and in one formula a whole number; $N_Aa^3$ and $N_Aa$. |
 | $w_i$, $q$, $L$ | Letters of the uniqueness argument. |
+| $\mathbf b$, $b$, $E_{kl}$, $f$, $I_f$, $\nabla_b^2$, $b_j$, $\partial_i$, $n_j$, $dS$ | Sphere away from the center: center of the ball seen from the sphere, and its distance; $E_k\delta_{kl}$; $r$ or $1/r$; its integral over the ball; Laplace operator in $\mathbf b$; components of $\mathbf b$; $\partial/\partial x_i$; components of the unit normal; surface element. |
 | $i$, $j$, $y$, $z$, $m$, $K$, $P$, $d$ | Numbers of the axes; coordinates; the print's letter for $\mathcal M$; a large ball; the print's letter for $a$; sign of a differential. |
 
 ### §37.4
@@ -95,6 +97,7 @@ A letter can change its meaning from one section to another. The letters that ho
 | $\vartheta$, $\alpha$, $\zeta$ | Angle about one axis; Perrin's letters for the angle and the viscosity. |
 | $N$, $D$, $m$, $\Gamma$ | Perrin's number per gram-molecule; diffusion coefficient; mass and friction coefficient of a grain. |
 | $t$, $d$ | Time; sign of a differential. |
+| $\rho_l$ | Density of the liquid (g/cm³). |
 
 ### §37.8
 
@@ -137,27 +140,33 @@ A letter can change its meaning from one section to another. The letters that ho
 
 | Symbols | Meaning |
 |---|---|
-| Problems | The letters of the section that each problem names; also $q$ in Problem 37.2 (correlation of neighboring steps), and in Problem 37.4 $\mathcal R$, $q$, $\mathcal V$, $L$ (resistance, charge, electromotive force, inductance; SI units). |
+| Problems | The letters of the section that each problem names; also $q$ in Problem 37.2 (correlation of neighboring steps), and in Problem 37.4 $\mathcal R$, $q$, $\mathcal V$, $L$ (resistance, charge, electromotive force, inductance; SI units); in Solution 37.9 $r$, $A$, $B$ (relative rise of viscosity; value at zero and slope of the fitted line, both in poise); in Solution 37.10 $x$, $y$, $q$. |
 
 ## Not found
 
 - **Lectures of Kirchhoff.** Sutherland's and Einstein's formulas of drag and rotation rest, in Einstein's prints, on Kirchhoff's lectures on mechanics. The lectures were not opened; the proofs in §37.1, §37.3 and §37.4 are modern.
 - **Letters.** The letters of Einstein, Smoluchowski and Perrin are read in the works of others. The edition of Einstein's papers and the manuscripts were not seen. Whether the draft letter of 24 January 1909 was sent is not known.
 - **Regener.** The pages 949 to 963 of the paper of 1909 were not read on page images.
-- **Other prints not opened.** Gouy's paper of 1888, Nägeli's argument, Langevin's paper of 1908, Boltwood's paper of 1908, the works of Graham and Stefan, and the German print of Ostwald's preface were not opened. V. Henri's films are reported here from Perrin's memoir and Chaudesaigues's note.
+- **Other prints not opened.** Gouy's paper of 1888, Nägeli's argument, Langevin's paper of 1908, Boltwood's paper of 1908, the works of Graham and Stefan, and the German print of Ostwald's preface were not opened, nor the papers of Cunningham, Ehrenhaft and Przibram that Millikan cites. V. Henri's films are reported here from Perrin's memoir and Chaudesaigues's note.
 - **Sutherland and Einstein.** The month in which the Dunedin volume was printed, and whether Sutherland was at the meeting, are not known. No letter or citation between the two was found.
 - **Smoluchowski's earlier results.** No document of the results of “several years ago” from an earlier date was found.
-- **Printed numbers that do not follow from the printed data.** Among them: Perrin's mean for mastic, the weighted mean 68,7 and the two calculated values for large spheres; the 4,7 against 6,7 µm of the memoir; the geometry factor of Rutherford and Geiger; the source of the difference in Smoluchowski's $1{,}8\cdot10^{-4}$ cm.
+- **Printed numbers that do not follow from the printed data.** Among them: Perrin's mean for mastic, the weighted mean 68,7 and the two calculated values for large spheres; the geometry factor of Rutherford and Geiger; the source of the difference in Smoluchowski's $1{,}8\cdot10^{-4}$ cm.
 - **A viscosity.** Why Einstein's paper of May 1905 takes 0,0135 for water at 17° is not said in it.
 - **Causes.** Why Perrin's 70,5 lies 17 percent above the modern value, and why Millikan's charge lies 1.8 percent above it, is not decided by the pages read.
 - **Dates of persons.** No dates of birth or death were found for Chaudesaigues or Bancelin.
-- **Drops.** Millikan's values for the three drops left out, and the results of the 100 to 200 drops observed, are not printed. The preliminary account in *Science* of 1910 was not opened.
+- **Drops.** Values that Millikan's paper marks as those of the three drops left out, and the results of the 100 to 200 drops observed, were not found in it. The preliminary account in *Science* of 1910 was not opened.
 
 ## Problems
 
 Each problem states its data and assumptions. Where a problem takes a formula from a section, it says so. Numbers that are not from a section or from a print are set for the exercises; they are not measurements and are not claims about the past.
 
-**Problem 37.1. A sphere that slides (§37.1).** A rigid sphere of radius $a$ moves with the velocity $\mathbf U$ through a liquid at rest far away, in slow steady flow, $\nabla p=\eta\nabla^2\mathbf u$, $\nabla\cdot\mathbf u=0$. The liquid slides on the sphere without friction: on $r=a$ the normal velocity of the liquid equals that of the sphere, $\mathbf u\cdot\mathbf n=\mathbf U\cdot\mathbf n$, and the force per area $\boldsymbol\sigma\mathbf n$ has no part along the surface. For any field, $\boldsymbol\sigma\mathbf n=-p\,\mathbf n+\eta\,[\partial_r\mathbf u+\nabla(\mathbf u\cdot\mathbf n)-(\mathbf u-(\mathbf u\cdot\mathbf n)\,\mathbf n)/r]$. (a) Show that $\mathbf u=(a/2r)(\mathbf U+(\mathbf U\cdot\mathbf n)\,\mathbf n)$, $p=(\eta a/r^2)\,\mathbf U\cdot\mathbf n$ solves the equations and both conditions. (b) Find the force. (c) Which number changes in the relation (37.1), if the other premises stay?
+**Problem 37.1. A sphere that slides (§37.1).** A rigid sphere of radius $a$ moves with the velocity $\mathbf U$ through a liquid at rest far away, in slow steady flow, $\nabla p=\eta\nabla^2\mathbf u$, $\nabla\cdot\mathbf u=0$. The liquid slides on the sphere without friction: on $r=a$ the normal velocity of the liquid equals that of the sphere, $\mathbf u\cdot\mathbf n=\mathbf U\cdot\mathbf n$, and the force per area $\boldsymbol\sigma\mathbf n$ has no part along the surface. For any field,
+
+$$
+\begin{aligned}\boldsymbol\sigma\mathbf n={}&-p\,\mathbf n+\eta\,[\partial_r\mathbf u+\nabla(\mathbf u\cdot\mathbf n)\\&-(\mathbf u-(\mathbf u\cdot\mathbf n)\,\mathbf n)/r].\end{aligned}
+$$
+
+(a) Show that $\mathbf u=(a/2r)(\mathbf U+(\mathbf U\cdot\mathbf n)\,\mathbf n)$, $p=(\eta a/r^2)\,\mathbf U\cdot\mathbf n$ solves the equations and both conditions. (b) Find the force. (c) Which number changes in the relation (37.1), if the other premises stay?
 
 **Problem 37.2. Steps with a memory (§37.2).** The displacements $\Delta_i$ in successive intervals of length $\tau$ have mean zero and the variance $\sigma^2$. Neighboring steps are correlated, $\langle\Delta_i\Delta_{i+1}\rangle=q\sigma^2$ for every $i$, and steps farther apart are not correlated. (a) Find $\langle x_\nu^2\rangle$ for the sum of $\nu$ steps. (b) Find $D=\lim\langle x^2\rangle/2t$. (c) When does (37.61) hold with this $D$? (d) Which values can $q$ have?
 
@@ -179,19 +188,43 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 ## Solutions
 
-**Solution 37.1.** (a) The field is the first part of (37.8) with $a/2$ in place of $3a/4$. The computation of §37.1 then gives $\nabla\cdot\mathbf u=0$ and $\eta\nabla^2\mathbf u=\nabla\bigl(\eta a\,\mathbf U\cdot\mathbf x/r^3\bigr)=\nabla p$. On $r=a$, $\mathbf u\cdot\mathbf n=(a/r)\,\mathbf U\cdot\mathbf n=\mathbf U\cdot\mathbf n$. In the formula for the force per area, $\partial_r\mathbf u=-(1/2a)(\mathbf U+(\mathbf U\cdot\mathbf n)\mathbf n)$, $\nabla(\mathbf u\cdot\mathbf n)=(1/a)(\mathbf U-2(\mathbf U\cdot\mathbf n)\mathbf n)$, and the last term is $-(1/2a)(\mathbf U-(\mathbf U\cdot\mathbf n)\mathbf n)$. Their sum is $-(2/a)(\mathbf U\cdot\mathbf n)\mathbf n$. With the pressure, $\boldsymbol\sigma\mathbf n=-(3\eta/a)(\mathbf U\cdot\mathbf n)\,\mathbf n$, which has no part along the surface. (b) Over the sphere the mean of $n_in_j$ is $\delta_{ij}/3$, so the force is $-(3\eta/a)\,4\pi a^2\,\mathbf U/3=-4\pi\eta a\,\mathbf U$. (c) The pressure and the balance of §37.1 are unchanged, and $\Gamma=4\pi\eta a$: the 6 in (37.1) becomes 4.
+**Solution 37.1.** (a) The field is the first part of (37.8) with $a/2$ in place of $3a/4$. The computation of §37.1 then gives $\nabla\cdot\mathbf u=0$ and $\eta\nabla^2\mathbf u=\nabla\bigl(\eta a\,\mathbf U\cdot\mathbf x/r^3\bigr)=\nabla p$. On $r=a$, $\mathbf u\cdot\mathbf n=(a/r)\,\mathbf U\cdot\mathbf n=\mathbf U\cdot\mathbf n$. In the formula for the force per area, $\partial_r\mathbf u=-(1/2a)(\mathbf U+(\mathbf U\cdot\mathbf n)\mathbf n)$, $\nabla(\mathbf u\cdot\mathbf n)=(1/a)(\mathbf U-2(\mathbf U\cdot\mathbf n)\mathbf n)$, and the last term is $-(1/2a)(\mathbf U-(\mathbf U\cdot\mathbf n)\mathbf n)$. Their sum is $-(2/a)(\mathbf U\cdot\mathbf n)\mathbf n$. With the pressure, $\boldsymbol\sigma\mathbf n=-(3\eta/a)(\mathbf U\cdot\mathbf n)\,\mathbf n$, which has no part along the surface. It is the only solution. Let $\mathbf w$ and $q$ be the difference of two solutions that falls off as in the lemma of §37.1. On $r=a$, $\mathbf w\cdot\mathbf n=0$, and the force per area of the difference is along $\mathbf n$, so $w_is_{ij}n_j=0$. The identity of the lemma then gives $e_{ij}=0$, so $\mathbf w=\mathbf c+\boldsymbol\Omega\times\mathbf x$. Since $\mathbf w$ goes to zero far away, $\mathbf c=0$ and $\boldsymbol\Omega=0$, and then $q=0$. (b) Over the sphere the mean of $n_in_j$ is $\delta_{ij}/3$, so the force is $-(3\eta/a)\,4\pi a^2\,\mathbf U/3=-4\pi\eta a\,\mathbf U$. (c) The pressure and the balance of §37.1 are unchanged, and $\Gamma=4\pi\eta a$: the 6 in (37.1) becomes 4.
 
-**Solution 37.2.** (a) $\langle x_\nu^2\rangle=\sum_i\langle\Delta_i^2\rangle+2\sum_{i<\nu}\langle\Delta_i\Delta_{i+1}\rangle=\sigma^2\,[\nu(1+2q)-2q]$. (b) With $t=\nu\tau$, $D=(\sigma^2/2\tau)(1+2q)$, and $\langle x^2\rangle=2Dt-2q\sigma^2$. (c) For $q>-\tfrac12$ the relation holds when the last term is small against the first, $t\gg\tau\,|2q|/(1+2q)$. For $q=-\tfrac12$ the mean square stays $\sigma^2$ and $D=0$. (d) $\langle x_\nu^2\rangle\ge0$ for every $\nu$ gives $q\ge-\tfrac12$. The alternating sum $\Delta_1-\Delta_2+\dots$ has the mean square $\sigma^2\,[\nu-2(\nu-1)q]\ge0$, which gives $q\le\tfrac12$. A memory of this kind changes the constant $D$ and not the law at long times.
+**Solution 37.2.** (a)
 
-**Solution 37.3.** $X=N_Aa^3=3\mathcal M(\eta^*/\eta-1)/(4\pi c\rho)=3\times342\times0.0245/(4\pi\times0.01\,c)=200/c$ cm³. $Y=N_Aa=RT/6\pi\eta D$, with $RT=2.348\cdot10^{10}$ erg, $D=0.384/86400=4.444\cdot10^{-6}$ cm²/s and $6\pi\eta D=1.131\cdot10^{-6}$, so $Y=2.08\cdot10^{16}$ cm. Then $a=\sqrt{X/Y}$ and $N_A=\sqrt{Y^3/X}$. For $c=1$: $a=9.8\cdot10^{-8}$ cm and $N_A=2.12\cdot10^{23}$. For $c=\tfrac52$: $X=80$, $a=6.2\cdot10^{-8}$ cm and $N_A=3.35\cdot10^{23}$. The two numbers stand in the ratio $\sqrt{5/2}=1.58$. The value for $c=\tfrac52$ is this book's and uses the data of April 1905; the corrected $6{,}56\cdot10^{23}$ rests on those of January 1906.
+$$
+\begin{aligned}\langle x_\nu^2\rangle&=\sum_i\langle\Delta_i^2\rangle+2\sum_{i<\nu}\langle\Delta_i\Delta_{i+1}\rangle\\&=\sigma^2\,[\nu(1+2q)-2q].\end{aligned}
+$$
+
+(b) With $t=\nu\tau$, $D=(\sigma^2/2\tau)(1+2q)$, and $\langle x^2\rangle=2Dt-2q\sigma^2$. (c) For $q>-\tfrac12$ the relation holds when the last term is small against the first, $t\gg\tau\,|2q|/(1+2q)$. For $q=-\tfrac12$ the mean square stays $\sigma^2$ and $D=0$. (d) $\langle x_\nu^2\rangle\ge0$ for every $\nu$ gives $q\ge-\tfrac12$. The alternating sum $\Delta_1-\Delta_2+\dots$ has the mean square $\sigma^2\,[\nu-2(\nu-1)q]\ge0$, which gives $q\le\tfrac12$. Every value between occurs: $\Delta_i=\epsilon_i+\theta\epsilon_{i-1}$, with independent $\epsilon_i$ of mean zero and equal variance, gives $q=\theta/(1+\theta^2)$, which runs from $-\tfrac12$ to $\tfrac12$ as $\theta$ runs from $-1$ to 1. A memory of this kind changes the constant $D$ and not the law at long times.
+
+**Solution 37.3.**
+
+$$
+\begin{aligned}X&=N_Aa^3=\frac{3\mathcal M(\eta^*/\eta-1)}{4\pi c\rho}\\&=\frac{3\times342\times0.0245}{4\pi\times0.01\,c}=\frac{200}{c}\ \text{cm}^3.\end{aligned}
+$$
+
+$Y=N_Aa=RT/6\pi\eta D$, with $RT=2.348\cdot10^{10}$ erg, $D=0.384/86400=4.444\cdot10^{-6}$ cm²/s and $6\pi\eta D=1.131\cdot10^{-6}$, so $Y=2.0757\cdot10^{16}$ cm, which is carried to five digits into the next step. Then $a=\sqrt{X/Y}$ and $N_A=\sqrt{Y^3/X}$. For $c=1$: $a=9.8\cdot10^{-8}$ cm and $N_A=2.11\cdot10^{23}$. For $c=\tfrac52$: $X=80$, $a=6.2\cdot10^{-8}$ cm and $N_A=3.34\cdot10^{23}$. The two numbers stand in the ratio $\sqrt{5/2}=1.58$. The value for $c=\tfrac52$ is this book's and uses the data of April 1905; the corrected $6{,}56\cdot10^{23}$ rests on those of January 1906.
 
 **Solution 37.4.** The quantity is $q$. The electromotive force has the potential $\Phi=-\mathcal Vq$, and the drift speed of $q$ is force divided by $\mathcal R$, so $\Gamma_\alpha=\mathcal R$. No value of $q$ is preferred. Then (37.181) gives $\langle q^2\rangle=2kTt/\mathcal R=8.0\cdot10^{-27}$ C². The root is $8.9\cdot10^{-14}$ C, about $5.6\cdot10^5$ elementary charges.
 
-**Solution 37.5.** (a) With unit vectors $u_i$ along the stretches and $p=\cos\varepsilon$, the average over the azimuths gives $\overline{u_i\cdot u_j}=p^{|i-j|}$ (37.245). So $\overline{\Lambda^2}=l^2[N+2\sum_{k=1}^{N-1}(N-k)p^k]$, which is (37.246), $l^2[N(1+p)/(1-p)-2p(1-p^N)/(1-p)^2]$. (b) With $\delta=1-p$ the first term is $N(2-\delta)/\delta$, and the second stays below $2/\delta^2$. For $N\delta$ large and $\delta$ small, $\overline{\Lambda^2}=2Nl^2/\delta$. (c) $2Nl^2/\delta=2C^2t/(\nu\delta)=2c^2(m/M)\,t/(\nu\cdot\tfrac9{32}m/M)=\tfrac{64}{9}\,c^2t/\nu$. (d) $6kTt/S=2mc^2t/(\tfrac23\nu m)=3c^2t/\nu$. The quotient is $\tfrac{64}{27}$.
+**Solution 37.5.** (a) With unit vectors $u_i$ along the stretches and $p=\cos\varepsilon$, the average over the azimuths gives $\overline{u_i\cdot u_j}=p^{|i-j|}$ (37.245). So $\overline{\Lambda^2}=l^2[N+2\sum_{k=1}^{N-1}(N-k)p^k]$, which is (37.246), $l^2[N(1+p)/(1-p)-2p(1-p^N)/(1-p)^2]$. (b) With $\delta=1-p$ the first term is $N(2-\delta)/\delta$, and the second stays below $2/\delta^2$. For $N\delta$ large and $\delta$ small, $\overline{\Lambda^2}=2Nl^2/\delta$. (c)
 
-**Solution 37.6.** (a) With heights in µm the mean height is 50, and $\ln n$ is 4.605, 3.850, 3.118 and 2.485. The sum of $(h-50)(\ln n-3.515)$ is $-106.39$, the sum of $(h-50)^2$ is 4500, so the slope is $-0.02364$ per µm, or $-236.4$ per cm. A grain has the volume $v=3.991\cdot10^{-14}$ cm³. From (37.304), $N_A=RT\times236.4/[v\,(\rho_g-\rho_l)\,g]=7.12\cdot10^{23}$. (b) The volume grows by $1.01^3$, so $N_A=6.91\cdot10^{23}$, 2.9 percent less.
+$$
+\begin{aligned}\frac{2Nl^2}{\delta}&=\frac{2C^2t}{\nu\delta}\\&=\frac{2c^2(m/M)\,t}{\nu\cdot\tfrac9{32}m/M}=\frac{64}{9}\,\frac{c^2t}{\nu}.\end{aligned}
+$$
 
-**Solution 37.7.** (a) By (37.366) with 30 parts, $\sqrt{30}=5.48$ times. (b) With $n$ parts the factor is $\sqrt n$, which passes every number. The premise of independent Gaussian parts fails for parts shorter than about $m/\Gamma$, with $m=4\pi a^3\rho/3$ and $\Gamma=6\pi\eta a$, so $m/\Gamma=2a^2\rho/9\eta=6.4\cdot10^{-8}$ s. Down to that time the factor grows to about $\sqrt{30/6.4\cdot10^{-8}}=2\cdot10^4$. Below it the grain moves with nearly constant velocity. (c) By (37.365) the measured mean square is $50+2s^2$. For $s=0.5$ µm it is 50.5, and $N_A$ is $50/50.5=0.990$ of the true value. For $s=1$ µm the factor is $50/52=0.962$.
+(d) $6kTt/S=2mc^2t/(\tfrac23\nu m)=3c^2t/\nu$. The quotient is $\tfrac{64}{27}$.
+
+**Solution 37.6.** (a) With heights in µm the mean height is 50, and $\ln n$ is 4.605, 3.850, 3.118 and 2.485. The sum of $(h-50)(\ln n-3.515)$ is $-106.39$, the sum of $(h-50)^2$ is 4500, so the slope is $-0.02364$ per µm, or $-236.4$ per cm. A grain has the volume $v=3.991\cdot10^{-14}$ cm³. From (37.304),
+
+$$
+N_A=\frac{RT\times236.4}{v\,(\rho_g-\rho_l)\,g}=7.12\cdot10^{23}.
+$$
+
+(b) The volume grows by $1.01^3$, so $N_A=6.91\cdot10^{23}$, 2.9 percent less.
+
+**Solution 37.7.** (a) By (37.366) with 30 parts, $\sqrt{30}=5.48$ times. (b) With $n$ parts the factor is $\sqrt n$, which passes every number. The premise of independent Gaussian parts fails for parts shorter than about $m/\Gamma$, with $m=4\pi a^3\rho/3$ and $\Gamma=6\pi\eta a$, so $m/\Gamma=2a^2\rho/9\eta=6.4\cdot10^{-8}$ s. Down to that time the factor grows to about $\sqrt{30/6.4\cdot10^{-8}}=2\cdot10^4$. Below it the grain moves with nearly constant velocity. In water the premise already fails near $3\cdot10^{-7}$ s, where the delay of the liquid begins to count, so $2\cdot10^4$ is a figure of the model only. (c) By (37.365) the measured mean square is $50+2s^2$. For $s=0.5$ µm it is 50.5, and $N_A$ is $50/50.5=0.990$ of the true value. For $s=1$ µm the factor is $50/52=0.962$.
 
 **Solution 37.8.** (a) The counts add to 35, so the mean is 3.5. Eight minutes depart by 0.5 and two by 1.5, so the sum of squares is $8\times0.25+2\times2.25=6.5$. (b) $(10-1)\times3.5=31.5$, 4.8 times the observed sum. (c) $P_0$ to $P_5$ are 0.0302, 0.1057, 0.1850, 0.2158, 0.1888 and 0.1322. The sum from 2 to 5 is 0.722, so one minute falls outside with the chance 0.278, and all ten fall inside with the chance $0.722^{10}=0.038$. (d) The spread of these ten minutes is smaller than the law of chance gives. One short table that its authors chose to show the character of the observations is not a test of the law. A needle that needs seconds to return could make entries close together harder to count; the print gives no measurement of this.
 

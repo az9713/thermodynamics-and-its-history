@@ -105,4 +105,25 @@ tm = 2 * 1.063 * (0.52e-4) ** 2 / (9 * 0.0100)
 print("m/Gamma mastic %.1e s; sqrt(30 s / that) %.1e" % (tm, sqrt(30 / tm)))
 s1 = sqrt(2 * 50.2 / 50.2)
 print("exercise: s=1 um, 30 s, xi^2=50: N factor %.3f" % (50 / 52))
+# The note's four numbers of 30 Nov 1908 against the second series of the memoir
+for m2_, printed in zip((45, 86.5, 140, 195), (6.7, 9.3, 11.8, 13.95)):
+    assert abs(sqrt(m2_) - printed) < 0.04, (m2_, printed)
+assert abs(8.4 / 4.7 - 1.79) < 0.005 and abs(sqrt(4.6 / 1.2) - 1.96) < 0.005
+# The inference 71,5 and all its data; the sampling figure for 3000
+preliminary = (94 + 66) / 2                      # radius 0,45 um (94) and 0,50 um (66), memoir p. 77
+gamboge = {"preliminary": preliminary, "first, 0.212 um": 73, "second, 0.212 um": 68, "sugared": 56}  # pp. 77, 78
+gamboge_printed, mastic_printed = 70, 73          # "exactement 70" (p. 78), "environ 73" (p. 80, three series)
+assert preliminary == 80 and abs(sum(gamboge.values()) / 4 - gamboge_printed) < 1
+assert (gamboge_printed + mastic_printed) / 2 == 71.5
+assert abs(100 / sqrt(3000) - 1.8) < 0.03
+# Delay of the liquid against m/Gamma, mastic grain in water
+tl = (0.52e-4) ** 2 * 1.0 / 0.0100
+assert 2.5e-7 < tl < 3.0e-7 and 4 < tl / tm < 4.5
+# Exner's two temperatures, as Perrin computes them
+assert abs(sqrt((273 + 71) / (273 + 20) * 0.010 / 0.004) - 1.71) < 0.01
+# V. Henri, note of 18 May 1908: calculated 0,16 um (printed data), observed 0,62 um
+dh = sqrt(8.31e7 * 290 / 7e23 * 0.05 / (3 * pi * 0.013 * 0.5e-4)) * 1e4
+print("Henri calc %.3f um; ratios %.2f %.2f %.2f" % (dh, 0.62 / 0.16, 0.62 / (sqrt(pi / 2) * 0.16), 0.62 / (sqrt(pi / 2) * dh)))
+assert 0.16 < dh < 0.175 and abs(0.62 / 0.16 - 3.9) < 0.05 and 2.9 < 0.62 / (sqrt(pi / 2) * dh) < 3.1 and abs(0.62 / (sqrt(pi / 2) * 0.16) - 3.09) < 0.01
+
 print("PASS")

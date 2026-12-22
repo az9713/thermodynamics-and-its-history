@@ -48,7 +48,7 @@ Do not edit the reports in `.ignore/step6/ch37/`; the copy script then refuses t
 - **Bancelin's start.** Two accounts: Einstein 1911 (at Perrin's prompting) and Perrin 1913 (Bancelin wished to verify). Do not join Einstein's proposal of 1909 to Bancelin's work.
 - **Smoluchowski's factor.** Smoluchowski over Einstein: 64/27 for $D$ and for the mean square, $\sqrt{64/27}=1.54$ for the displacement. The print has the inverse, $\sqrt{27/64}$, for the displacement. Say each time which quantity stands over which.
 - **Mean square.** $\langle x^2\rangle$ along one line, $2\langle x^2\rangle$ in the plane, $3\langle x^2\rangle$ in space. Perrin's $\xi^2$ is the first; Smoluchowski's $\Lambda^2$ is the third.
-- **The height law.** In print in December 1905 (p. 376), before the counts. Perrin: "J'ai su depuis" concerns this law only. The note of May 1908 names Einstein and Langevin for the equal share.
+- **The height law.** In a paper signed in December 1905 and printed in 1906 (p. 376), before the counts. Perrin: "J'ai su depuis" concerns this law only. The note of May 1908 names Einstein and Langevin for the equal share.
 - **Perrin's sequence.** 67; 57 (first emulsion corrected), 60, 54 (two others); 71; 70,5; in 1911 68,3 and 68,8. 70,5 is one series, no mean, no stated uncertainty.
 - **Printed values that do not follow.** Memoir pp. 77, 78, 80, 90, 91, 94 and 107; the note of September 1908 has 40 µ for 30. Give both numbers; do not guess a cause.
 - **64, 70, 68,7.** November 1908 prints 64. The joint note of September 1909 has 70. The memoir, p. 78, has 70 as plain mean and 68,7 weighted.

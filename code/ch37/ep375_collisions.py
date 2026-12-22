@@ -119,4 +119,7 @@ div = pi * sqrt(10) / 4
 print("divisor", round(div, 3), "Exner/divisor:", [f"{v / div:.2e}" for v in (2.7e-4, 3.3e-4, 3.8e-4)])
 ratio_T = sqrt((344 / 293) * (1.002 / 0.40))
 print("71 C over 20 C from (25):", round(ratio_T, 2))
+# The divisor of section 18: sqrt(10) from the time steps, pi/4 from the projection (p. 764, 4/pi)
+assert abs(pi * sqrt(10) / 4 - sqrt(10) / (4 / pi)) < 1e-12 and 2.47 < pi * sqrt(10) / 4 < 2.49
+
 print("PASS")

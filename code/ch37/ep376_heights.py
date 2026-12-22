@@ -156,4 +156,14 @@ chi = sum(m * (v - ym + bw * (h - hw)) ** 2 for m, h, v in zip(M, H, y))
 show("weighted residual sum, 2 degrees of freedom", chi, 0, 15)
 show("unweighted slope (1/cm)", s, 232, 242)
 
+# 12. The molecular weight of May 1908: mass of a grain times the note's own N ------------
+M_note = 9.80e-15 * 6.7e23
+show("May 1908: mass times N (1e9)", M_note / 1e9, 6.55, 6.6)
+show("  over the printed 3,3e9", M_note / 3.3e9, 1.95, 2.05)
+show("May 1908: grain mass over the mass of one H2 molecule (1e9)", 9.80e-15 / (2.016 / 6.7e23) / 1e9, 3.2, 3.3)
+
+# 13. The gram-molecule of the largest grains, N = 70.5e22 (tonnes) -----------------------
+show("mastic, a = 0.52 um, density 1.063", vol(.52) * 1.063 * 70.5e22 / 1e6, 4.35e5, 4.45e5)
+show("gamboge, a = 0.45 um, density 1.207", vol(.45) * 1.207 * 70.5e22 / 1e6, 3.2e5, 3.3e5)
+
 print("PASS")

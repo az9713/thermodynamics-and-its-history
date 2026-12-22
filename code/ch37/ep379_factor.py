@@ -210,6 +210,14 @@ near("below 6,56, percent", (1 - sqrt(3.2044e16**3 / (194.4 / 2.5)) / 6.56e23) *
 near("6,56 above modern, percent", (6.56 / 6.02214 - 1) * 100, 8.9, 0.01)
 near("3,9/2,5", 3.9 / 2.5, 1.56, 1e-3)
 near("radius factor", 1.56**(1 / 3), 1.16, 0.002)
+near("2,9/2,5", 2.9 / 2.5, 1.16, 1e-3)
+near("radius factor for 2,9", (2.9 / 2.5)**(1 / 3), 1.05, 0.002)
+# flat cylinder, faces z = +-h: F_xz of the far field x (x.Ex)/r^5 does not vanish unless E_xz = 0; F_zz does
+rho, h, Exz, Ezz = sp.symbols("rho h E_xz E_zz", positive=True)
+ring = 2 * sp.pi * rho / (rho**2 + h**2)**sp.Rational(5, 2)
+Fxz = sp.integrate(2 * h * Exz * rho**2 / 2 * ring, (rho, 0, sp.oo))
+Fzz = sp.integrate(h * (-Ezz * rho**2 / 2 + Ezz * h**2) * ring, (rho, 0, sp.oo))
+assert sp.simplify(Fxz - 4 * sp.pi * Exz / 3) == 0 and sp.simplify(Fzz) == 0
 near("6,56 sqrt(2.9/2.5), 10^23", 6.56 * sqrt(2.9 / 2.5), 7.07, 0.002)
 
 c = np.array([0, .24, .33, .53, .66, 1.05, 2.11]) / 100

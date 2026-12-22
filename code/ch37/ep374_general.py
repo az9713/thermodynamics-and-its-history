@@ -17,6 +17,27 @@ h = top / n
 diff = sum((F(a0 - (i + .5) * h) - F(a0 + (i + .5) * h)) * chi((i + .5) * h) for i in range(n)) * h
 near(diff, -0.5 * (-1.7 * F(a0)) * s * s, 1e-4)
 
+# 1b. first term left out of n2 - n3: minus the third derivative of F at a0, times <D^4>/24 (Gaussian step, <D^4> = 3 s^4)
+s1b = 0.1
+chi1 = lambda d: 0.5 * erfc(d / (s1b * sqrt(2)))
+top1 = 10 * s1b; h1 = top1 / n
+diff1 = sum((F(a0 - (i + .5) * h1) - F(a0 + (i + .5) * h1)) * chi1((i + .5) * h1) for i in range(n)) * h1
+rest = diff1 - (-0.5 * (-1.7 * F(a0)) * s1b ** 2)
+near(rest, -((-1.7) ** 3 * F(a0)) * 3 * s1b ** 4 / 24, 1e-2)
+
+# 1c. A(r) for the distance r: the radial shift X -> X (1 + s/r) keeps no volume element
+def jac(f, X, e=1e-6):
+    m_ = []
+    for j in range(3):
+        P = list(X); M_ = list(X); P[j] += e; M_[j] -= e
+        m_.append([(p_ - q_) / (2 * e) for p_, q_ in zip(f(P), f(M_))])
+    (a1, a2, a3), (b1, b2, b3), (c1, c2, c3) = m_
+    return a1 * (b2 * c3 - b3 * c2) - a2 * (b1 * c3 - b3 * c1) + a3 * (b1 * c2 - b2 * c1)
+X0, sh = (0.4, -1.1, 0.7), 0.3
+r0 = sqrt(sum(c * c for c in X0))
+near(jac(lambda P: [c * (1 + sh / sqrt(sum(d * d for d in P))) for c in P], X0), (1 + sh / r0) ** 2, 1e-7)
+near(jac(lambda P: [c + d for c, d in zip(P, (sh, 0.2, -0.5))], X0), 1.0, 1e-7)
+
 # 2. body on a spring, p. 374: stiffness for rms 1e-4 cm at T = 300
 for NN in (4e23, 5e23, 6e23):
     print("spring stiffness, N=%.0e: %.2e dyn/cm" % (NN, R / NN * 300 / 1e-8))
