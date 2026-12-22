@@ -22,7 +22,7 @@ You own **E:Planck:R10** (step 5: recollection).
 | Item | Scan | Leaf rule (tested 2026-12-21) |
 |---|---|---|
 | La théorie du rayonnement et les quanta, ed. P. Langevin and M. de Broglie (Paris, Gauthier-Villars, 1912) | archive.org `lathoriedurayo00inst` (also `bwb_Y0-AAH-210`, a second scan) | leaf = page + 16 (p. 12 = 28, p. 49 = 65, p. 93 = 109, p. 248 = 264) |
-| Die Theorie der Strahlung und der Quanten, ed. A. Eucken (Halle, Knapp, 1914; Abhandlungen der Deutschen Bunsen-Gesellschaft 7; xii + 405 pp.) | HathiTrust `mdp.39015066936702` (public domain in the US only; refused curl with 403); table of contents at `https://d-nb.info/365613061/04` | the room task owns the search for a readable copy; use its result |
+| Die Theorie der Strahlung und der Quanten, ed. A. Eucken (Halle, Knapp, 1914; Abhandlungen der Deutschen Bunsen-Gesellschaft 7; xii + 405 pp.) | not opened (`REC`); HathiTrust refused an automated request (403): do not request it by any tool; table of contents at `https://d-nb.info/365613061/04` | the room task owns the search for a readable copy; use its result |
 | Planck, "Eine neue Strahlungshypothese", Verh. Dtsch. Phys. Ges. 13, 138-148 (read 3 February 1911) | archive.org `verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-13` (Google scan) | p. 138 = leaf 155 (seen) |
 | Planck, "Zur Hypothese der Quantenemission", Sitzungsber. Berlin 1911, 723-731 | `sitzungsberichte1911deutsch` | p. 723 = leaf 19 (seen) |
 | Planck, "Über die Begründung des Gesetzes der schwarzen Strahlung", Ann. Phys. (4) 37, 642 ff. (1912; summary read 12 January 1912) | `sim_annalen-der-physik_1912_37_4` | p. 642 = leaf 45 (seen) |

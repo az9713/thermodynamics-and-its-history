@@ -1,0 +1,18 @@
+### pp. 232–234: "active" cane sugar (the hypothesis, step by step)
+
+Access: IMG, leaves 245–247.
+
+1. One real reactant is the H ion of the acid. Its amount at fixed acid content changes very little with temperature; for strong acids "nimmt sie etwas (ungefähr um 0·05% pro Grad bei 25°) ab" (from his paper, this Zeitschrift 4, 99. 1889). So the H ion cannot be the cause (p. 233).
+2. So the other real reactant is not cane sugar (its amount does not change with temperature) but "ein anderer hypothetischer Körper ..., welcher aus Rohrzucker wieder entsteht, sobald er durch die Inversion beseitigt wird" (p. 233).
+3. Quote (p. 233, IMG): "Dieser hypothetische Körper, nennen wir ihn „aktiven Rohrzucker“, muss mit zunehmender Temperatur sehr schnell zunehmen (um etwa 12 Prozent pro Grad) auf Kosten des gewöhnlichen „inaktiven“ Rohrzuckers. Er muss also unter Wärmeverbrauch (von q Calorien) aus Rohrzucker sich bilden."
+4. Assumption "also nehmen wir an": the absolute amount is "verschwindend klein" against the inactive sugar at all temperatures used, so M_i does not depend on temperature. Reason that he gives: sugar solutions do not change their properties much on heating.
+5. At fixed temperature the rate is about proportional to the amount of sugar, so M_a is about proportional to M_i: [p233-6] M_a = k·M_i (his (6)). From the form of (6): one molecule of inactive gives one of active, "entweder durch Umlagerung der Atome oder durch Eintritt von Wasser" (water is in constant amount, so it does not appear).
+6. [p234-7] d log.nat k/dT = q/2T² (his (7)), with k = M_a/M_i. This is van 't Hoff's equilibrium law with 2 cal/(mol·K) for R. Integrated (q constant): k_{t1} = k_{t0} e^{q(T1−T0):2T0T1}.
+7. "Nehmen wir weiter an, dass die Reaktionsgeschwindigkeit nur proportional den Mengen von wirksamen Körpern ist, so wird für konstante Menge von wirksamer Säure auch die Reaktionsgeschwindigkeit (ρ) einer ähnlichen Gleichung unterworfen sein:" ρ_{t1} = ρ_{t0} e^{q(T1−T0):2T0T1}, "welche Gleichung wir oben als Gleichung (1) gegeben ... haben. (Die Konstante A in (1) ist gleich q/2)."
+8. Two non-conductors (Hecht and Conrad): q + r in the exponent. Small deviations: A, "die halbe Umsetzungswärme von der aktiven Modifikation in die inaktive", is in general a function of temperature, constant only to first approximation.
+
+**Why A = q/2.** The exponent of the integral of q/(RT²) is q/R · (1/T0 − 1/T1). With R = 2 cal/(mol·K), q/R = q/2 kelvin. With R = 1.987, q = 1.987·A cal/mol. Hence for inversion (A = 12820): q = 25,640 cal by the paper's R = 2 (25,474 cal with 1.987).
+
+**What the argument assumes** (list of the agent): (a) a species M_a exists; (b) it is in equilibrium with M_i during the reaction; (c) M_a ≪ M_i; (d) van 't Hoff's equilibrium law holds for this pair in solution, with q constant; (e) rate = c·M_a·[H], with c INDEPENDENT OF TEMPERATURE; (f) [H] independent of temperature; (g) water constant. Assumption (e) carries the result and is the one stated least: it is inside the words "nur proportional den Mengen von wirksamen Körpern". If c has a factor T^n or e^{−b/T}, then A ≠ q/2. No measurement in the paper determines M_a or q apart from the rate itself. So A = q/2 is not a test of the hypothesis (p. 231: he calls such a hypothesis "gewissermassen eine Umschreibung der gefundenen Thatsachen").
+
+Words not in the paper: "activation energy", "Aktivierungswärme", "Boltzmann", "E", the letter for a frequency factor. Read on all 23 pages. The words that are printed: "aktiven Rohrzucker" (p. 233), "aktiven Modifikation" (p. 234), "Aktivirung des Rohrzuckers durch das Jon Br" (p. 247, about the effect of ions on the amount of active sugar, not about temperature).

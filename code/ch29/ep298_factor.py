@@ -39,21 +39,42 @@ assert [round(x / 1.82, 2) for x in (1.91, 1.94, 1.88, 1.82)] == [1.05, 1.07, 1.
 assert [round(x / 1.91, 2) for x in (1.91, 3.88, 2.06, 3.64)] == [1.0, 2.03, 1.08, 1.91]
 assert max(1.94 / 1.82, 2.06 / 1.91, abs(3.88 / 1.91 - 2) / 2 + 1, abs(3.64 / 1.91 - 2) / 2 + 1) < 1.09
 
-# case 4: zinc sulphide
-for r, first, xs, label in [(3.96 / 3.57, 1, [0.0411, 0.038, 0.0345, 0.0317], "HCl"),
-                            (2.06 / 2.02, 2, [0.0238, 0.0237, 0.0240, 0.0241], "H2SO4")]:
-    r = round(r, 2)
-    w = [x * (first * 2**j) ** (r - 1) / (1 - x) ** r for j, x in enumerate(xs)]
-    u = [x / (1 - x) for x in xs]
-    sw, su = max(w) / min(w) - 1, max(u) / min(u) - 1
-    print(label, [f"{v:.4f}" for v in w], [f"{v:.4f}" for v in u], f"spreads {sw:.3f} {su:.3f}")
-    if label == "HCl":
-        assert [round(v, 4) for v in w] == [0.0431, 0.0428, 0.0418, 0.0413]
-        assert [round(v, 4) for v in u] == [0.0429, 0.0395, 0.0357, 0.0327]
-        assert round(100 * sw) == 4 and round(100 * su) == 31
-    else:
-        assert round(min(w), 4) == 0.0247 and round(max(w), 4) == 0.0261
-        assert round(100 * sw) == 6 and round(100 * su) == 2
+# case 1, Stockholm p. 30: Q, Q1, x, printed quotient without and with the factor
+runs = [(3.5, 0, .719, 3.87, 4.16), (2.5, 0, .5, 4, 4.2), (2, 0, .395, 4.07, 4.2), (1, 0, .176, 4.68, 4.62),
+        (2, .25, .2, 4, 4.17), (2.5, .25, .3, 4, 4.23), (3, .25, .408, 3.94, 4.21),
+        (3.8, .25, .593, 3.8, 4.13), (2, .5, 0, 4, 4.2)]
+for k, col in ((1, 3), (1.07, 4)):
+    v = [(r[0] - r[2]) ** k / (r[1] + r[2]) for r in runs]
+    for value, r in zip(v, runs):
+        near(value, r[col], 0.0101)
+    rest = [value for value, r in zip(v, runs) if r[0] != 1]
+    spread = (round(max(v) / min(v), 2), round(max(rest) / min(rest), 2))
+    print("BaCO3", k, spread)
+    assert spread == ((1.23, 1.07) if k == 1 else (1.12, 1.02))
+
+# case 4: zinc sulphide, hydrochloric acid; every i = 1 gives x/(1-x) = const
+xs = [0.0411, 0.038, 0.0345, 0.0317]
+r = round(3.96 / 3.57, 2)
+w = [x * 2 ** (j * (r - 1)) / (1 - x) ** r for j, x in enumerate(xs)]
+u = [x / (1 - x) for x in xs]
+assert [round(v, 4) for v in w] == [0.0431, 0.0428, 0.0418, 0.0413]
+assert [round(v, 4) for v in u] == [0.0429, 0.0395, 0.0357, 0.0327]
+assert round(100 * (max(w) / min(w) - 1)) == 4 and round(100 * (max(u) / min(u) - 1)) == 31
+
+# case 4: sulphuric acid; 1 acid gives 2 bodies, every i = 1 gives x/sqrt((1-x)V) = const
+V, xs = [2, 4, 8, 16], [0.0238, 0.0237, 0.0240, 0.0241]
+r = round(2.06 / 2.02, 2)
+w = [x * v ** (r - 1) / (1 - x) ** r for v, x in zip(V, xs)]
+u = [x / ((1 - x) * v) ** 0.5 for v, x in zip(V, xs)]
+print("H2SO4", [f"{a:.5f}" for a in u], [f"{a:.4f}" for a in w], max(u) / min(u), max(w) / min(w))
+assert [round(a, 4) for a in w] == [0.0247, 0.0250, 0.0256, 0.0261]
+assert [round(u[0], 4), round(u[1], 4), round(u[2], 5), round(u[3], 4)] == [0.0170, 0.0120, 0.00859, 0.0061]
+assert round(max(u) / min(u), 1) == 2.8 and round(100 * (max(w) / min(w) - 1)) == 6
+assert max(xs) / min(xs) < 1.02
+
+# every i = 1 against the found coefficients (cases 2, 2, 5, 6, 7)
+assert [round(1 / f, 1) for f in (0.37866, 0.38045, 0.37, 0.438)] == [2.6, 2.6, 2.7, 2.3]
+assert round((2 / 3) / 1.58, 2) == 0.42
 
 # cycle with variable i: equilibria defined by sum nu int V dPi = 0, V = 1/c (per mole)
 def i_of(c, a, b):
