@@ -2378,7 +2378,7 @@ Each problem states its data and assumptions. Where a problem takes values from 
 
 [^303-3]: Type D. [*Zeitschrift* 1, p. 633](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n638/mode/1up).
 
-[^303-4]: Type D. F.-M. Raoult, *Annales de chimie et de physique* (6) 2 (1884), [pp. 100–101](https://archive.org/details/s696id13665450/page/n100/mode/1up) (acids) and pp. 82–83 (bases and some salts); (6) 4 (1885), [pp. 402–403](https://archive.org/details/s696id13665470/page/n404/mode/1up) and 407 (salts).
+[^303-4]: Type D. F.-M. Raoult, *Annales de chimie et de physique* (6) 2 (1884), [pp. 100–101](https://archive.org/details/s696id13665450/page/n99/mode/1up) (acids) and pp. 82–83 (bases and some salts); (6) 4 (1885), [pp. 402–403](https://archive.org/details/s696id13665470/page/n403/mode/1up) and 407 (salts).
 
 [^303-5]: Type D. F. Kohlrausch, *Annalen der Physik und Chemie* 26 (1885), Table IV, [pp. 195–196](https://archive.org/details/sim_annalen-der-physik_1885_26_10/page/n34/mode/1up); concentrations there are gram-equivalents per liter. The interpolation, linear in the logarithm of the concentration, is this book's.
 
@@ -2675,11 +2675,11 @@ Each problem states its data and assumptions. Where a problem takes values from 
 
 [^308-2]: Type D. [*Zeitschrift* 4, p. 226](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4/page/n239/mode/1up).
 
-[^308-3]: Type D. John J. Hood, “On the Influence of Heat on the Rate of Chemical Change”, [*Philosophical Magazine* (5) 20](https://archive.org/details/londonedinburg5201885lond/page/n337/mode/1up) (1885), 323–328; the number is that of October 1885. The author is given as “John J. Hood, D.Sc. (Lond.)”.
+[^308-3]: Type D. John J. Hood, “On the Influence of Heat on the Rate of Chemical Change”, [*Philosophical Magazine* (5) 20](https://archive.org/details/londonedinburg5201885lond/page/n336/mode/1up) (1885), 323–328; the number is that of October 1885. The author is given as “John J. Hood, D.Sc. (Lond.)”.
 
-[^308-4]: Type D. [*Philosophical Magazine* (5) 20, p. 325](https://archive.org/details/londonedinburg5201885lond/page/n339/mode/1up).
+[^308-4]: Type D. [*Philosophical Magazine* (5) 20, p. 325](https://archive.org/details/londonedinburg5201885lond/page/n338/mode/1up).
 
-[^308-5]: Type D. [*Philosophical Magazine* (5) 20, pp. 326–328](https://archive.org/details/londonedinburg5201885lond/page/n340/mode/1up): Table I for $a$ and $b$, p. 327 for the formula, p. 328 for the sentence quoted. The derivation of the rate constant from $y(a+t)=b$ is this book's.
+[^308-5]: Type D. [*Philosophical Magazine* (5) 20, pp. 326–328](https://archive.org/details/londonedinburg5201885lond/page/n339/mode/1up): Table I for $a$ and $b$, p. 327 for the formula, p. 328 for the sentence quoted. The derivation of the rate constant from $y(a+t)=b$ is this book's.
 
 [^308-6]: Type D. [*Zeitschrift* 4, p. 227](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4/page/n240/mode/1up).
 
