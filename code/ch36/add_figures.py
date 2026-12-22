@@ -100,7 +100,7 @@ engine.DRAWN = {
         "Modern reconstruction. The density per frequency at 300 degrees absolute: the classical law (36.1) and Planck's law."),
     "eight-octants.svg": (2, "<#### 4. “The total energy would be infinite”",
         "A sphere in the space of three whole numbers with one eighth of its surface shaded. One point lies in the shaded part; seven squares are its mirror images in the other seven parts.",
-        "Modern reconstruction. Changing the signs of the three numbers gives eight points and one standing vibration of the cube; only one octant of the lattice counts."),
+        "Modern reconstruction. Changing the signs of the three numbers gives eight points and one standing-wave pattern of the cube, which has two directions of polarization; only one octant of the lattice counts."),
     "smooth-and-jump.svg": (3, "<#### 2. Jeans's argument",
         "Final energy of an oscillator against omega tau on a logarithmic scale. The line for the smooth force falls straight and steeply; the curve for the force with a jump falls slowly. At 10 they stand at 2.0 times 10 to the minus 8 and 9.9 times 10 to the minus 3.",
         "Modern reconstruction. The energy given to an oscillator at rest by a smooth push and by a push that starts with a jump, both of duration about $\\tau$."),
@@ -115,13 +115,13 @@ engine.DRAWN = {
         "Modern reconstruction. The weights of one resonator (36.307) at whole multiples of $\\varepsilon=h\\nu$, beside the continuous exponential of the classical law. Vertical lines mark the two means."),
     "two-temperatures.svg": (7, "<#### 8. Leiden, 19 July",
         "Density of radiation per wavelength against wavelength on logarithmic scales, at 300 and 1700 degrees. The dashed lines of equal shares fall straight and lie a fixed factor apart. The solid curves of Planck's law follow them at long waves and drop steeply at short waves, the colder one first, before the visible band.",
-        "Modern reconstruction with the constants of today. With equal shares a body at 300 degrees would give, at a visible wavelength, 0.18 of the density at 1700 degrees; Planck's law gives about $5\\cdot10^{-35}$."),
+        "Modern reconstruction with the constants of today. With equal shares a body at 300 degrees would give, at 0.5 µm, 0.18 of the density at 1700 degrees; Planck's law gives about $5\\cdot10^{-35}$ (the text finds $2\\cdot10^{-35}$ with the constants of (34.361))."),
     "mirror-faces.svg": (9, "<#### 4. Putting in Planck's law",
         "A plate seen edge on moves to the right. Thin arrows of radiation strike its back face from the left, thick arrows strike its front face from the right. An arrow below, to the left, is the net force.",
         "Modern reconstruction, a schematic of (36.484) for Planck's law: the moving plate takes more momentum on its front face than on its back face. The arrows are not to scale."),
     "two-terms.svg": (8, "<#### 8. Both terms from the modes",
         "Two falling curves on a logarithmic scale against h nu/kT. The second term lies above the first at small values and below it at large values; they cross at ln 2.",
-        "Modern reconstruction. The two terms of (36.421) for one mode: they are equal where $\\bar n=1$."),
+        "Modern reconstruction. For one mode, the two terms of (36.421) are equal when the mode holds one quantum on the average."),
 }
 
 engine.PLACEMENTS = engine.placements()

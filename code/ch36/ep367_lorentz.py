@@ -83,4 +83,11 @@ pl = (exp(x1700) - 1) / (exp(x300) - 1)
 assert round(x300) == 97 and round(x1700, 1) == 17.2 and round(x300 - x1700) == 80
 assert 1e-35 < pl < 2.5e-35 and round(300 / 1700, 2) == 0.18 and round(1473 / 288, 2) == 5.11
 print("Planck ratio 300/1700 at 0.5 micron", pl, "equal shares", 300 / 1700)
+
+# the same ratio with the constants of today, as in Fig. 36.32
+h0, k0, c0 = 6.62607015e-34, 1.380649e-23, 2.99792458e8
+y300, y1700 = (h0 * c0 / (0.5e-6 * k0 * temp) for temp in (300, 1700))
+today = (exp(y1700) - 1) / (exp(y300) - 1)
+assert 4.5e-35 < today < 5.5e-35
+print("with the constants of today", today)
 print("PASS")

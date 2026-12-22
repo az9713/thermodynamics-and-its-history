@@ -9,9 +9,9 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $d$, $z$ | Sign of a differential; the direction of the component $Z$. |
 | $u_\nu$, $\varrho_\nu$, $T$, $c$, $L$, $R$, $N$, $k$ | Density of radiation per volume and unit frequency (erg s/cm³; the print writes $\varrho_\nu$); absolute temperature; speed of light (the print writes $L$); gas constant for one gram-molecule; molecules per gram-molecule; $k=R/N$. |
 | $\bar E$, $\bar E_\nu$, $U$, $U_f$ | Mean energy of one linear vibration of a resonator (erg); in the model of part 6 also the mean energy in the field alone, $U_f$. |
-| $\nu$, $\nu_m$, $\nu_i$ | Frequency (1/s); upper end of the range of resonators; in footnote 2 of the print, an index of the Fourier components. |
+| $\nu$, $\nu_m$ | Frequency (1/s); upper end of the range of resonators; in footnote 2 of the print also the index of the Fourier components. |
 | $m$, $x$, $v$, $\omega$, $A$, $p$, $q$ | Mass (g), displacement (cm), velocity, $2\pi\nu$ (1/s), amplitude of a free vibration; momentum and coordinate of part 3. |
-| $Z$, $\mathsf T$, $A_\nu$, $\alpha_\nu$, $f$, $F_\nu$, $f_\nu$ | Footnote 2 of the print: a component of the electric force, a long time (s), amplitudes and phases, probability densities. These $A$ and $\alpha$ are not those of the radiation formula. |
+| $Z$, $\mathsf T$, $A_\nu$, $\alpha_\nu$, $f$, $F_i$, $f_i$ | Footnote 2 of the print: a component of the electric force, a long time (s), amplitudes and phases, probability densities. These $A$ and $\alpha$ are not those of the radiation formula. |
 | $\alpha$, $\beta$ | Constants of the formula in the print of 1905 (erg s⁴/cm³ and s degree). |
 | $W$, $V$, $g$, $n$, $n'$, $M$ | Part 5: total energy in the closed box (erg, not a probability); volume; number with mean energy of matter $gkT$; molecules per cm³; number of molecules; an arbitrary number. |
 | $\gamma_g$, $\gamma_r$, $\Gamma$, $F_g$, $F_r$, $F$, $C$, $D_g$, $D_r$, $D$, $G$, $s$, $t$, $P$ | The model of part 6: damping rates (1/s), forces (dyn), correlation of a force and half its integral, response of the velocity, times, and the power from gas to field (erg/s; not the work of §36.5). |
@@ -37,9 +37,9 @@ A letter can change its meaning from one section to another. Subscripts name a p
 
 | Symbols | Meaning in this section |
 |---|---|
-| $d$, $i$, $\mu$ | Sign of a differential; the imaginary unit, also an index; $\mu$ in a wavelength is the micrometre. |
+| $d$, $i$, $\mu$ | Sign of a differential; the imaginary unit, also an index; $\mu$ in a wavelength is the micrometer. |
 | $m$, $x$, $\omega$, $F$, $F_0$, $\tau$, $t$, $s$, $z$ | Model oscillator: mass, displacement, angular frequency, force (dyn) and its size, duration of the force, times, $z=\dot x+i\omega x$. |
-| $\mathcal E$, $\sigma$, $\sigma'$, $M$ | Final energy (erg); half width of a strip around the real time axis (s); integral of $\lvert F\rvert$ along a line. |
+| $\mathcal E$, $\sigma$, $\sigma'$, $M(\sigma')$ | Final energy (erg); half width of a strip around the real time axis (s); integral of $\lvert F\rvert$ along the line $\operatorname{Im}t=-\sigma'$. |
 | $T_p$, $n$, $f$, $p$ | Period (s); number of periods; Jeans's force between matter and ether and angular frequency. |
 | $\lambda$, $l$, $N$, $R$ | Wavelength; side of a cube; molecules; Jeans's constant $R=k$. |
 | $E$, $E_0$, $p$, $k$, $A$, $\theta$ | Jeans's letters in (36.125): energy per volume inside and outside, angular frequency, rate of a leak (1/s; not Boltzmann's constant), a constant, a short time. |
@@ -50,12 +50,12 @@ A letter can change its meaning from one section to another. Subscripts name a p
 
 | Symbols | Meaning in this section |
 |---|---|
-| $v$, $v_0$, $\mu$ | The print's letters for the two volumes; micrometre. |
+| $v$, $v_0$, $\mu$ | The print's letters for the two volumes; micrometer. |
 | $E$, $V_0$, $V$, $S$, $S_0$, $d\nu$, $u_\nu$ | Energy of the radiation in a band; whole volume and part; entropies; width of the band; density. |
 | $\varphi$, $\varphi_1$, $\varphi_2$, $\lambda$, $dE$, $\delta u_\nu$ | Entropy of radiation per volume and frequency; in part 4 entropy as a function of a probability; in part 2 a multiplier, not a wavelength. |
 | $\alpha$, $\beta$, $a$, $b$ | Constants of Wien's formula in the print; constants of (33.430), with $a=\beta$, $b=h$. |
 | $W$, $W_1$, $W_2$, $C$, $K$, $g$, $s$, $t$, $r$, $r'$, $r''$, $x$, $y$, $m$ | Relative probability; constant of Boltzmann's principle; the letters of the proof of (36.187). |
-| $n$, $p$, $p_i$, $q$, $x_i$, $A$, $A_i$, $I$, $G$ | Number of points; pressure ($pV=nkT$); in part 7 densities, positions, sets of volume and the letters of the proof. |
+| $n$, $p$, $q$, $x_i$, $A$, $A_i$, $I$, $G$ | Number of points; pressure ($pV=nkT$); in part 7 densities, positions, sets of volume and the letters of the proof. |
 | $Z$, $Z_1$, $\bar n$, $q$, $M$, $P$, $j$, $x$, $z$, $m$ | Parts 8 and 9: vibrations in the band and in the part; mean quanta in one vibration; numbers of quanta; a probability; $x=e^{-h\nu/kT}$; variable of a generating function. |
 | $g(x)$ | $(1+x)\ln(1+x)-x\ln x$. |
 | $\lg$, $\delta$ | The print's logarithm, natural; variation. |
@@ -73,6 +73,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $\nu_0$, $\Phi_e$, $\Phi_c$, $V$, $e$ | Threshold frequency; work per electron of the two electrodes; applied voltage; charge of the electron in SI units. |
 | $J_a$, $\eta$, $n_e$ | Power delivered (erg/s); fraction of quanta that release an electron; electrons per second. |
 | $J$, $A$, $j$ | Work to ionize per gram-equivalent; light absorbed (erg); gram-molecules ionized. |
+| $U$, $E$ | In part 1 also the names of the lit plate and the second electrode. |
 | $c$, $\lambda$ | Speed of light; wavelength. |
 
 ### §36.6
@@ -109,7 +110,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $i$, $d$ | Index; sign of a differential. |
 | $V_0$, $V$, $E$, $\bar E$, $\Delta E$, $E_0$, $\eta_0$, $v$, $\varepsilon$ | Whole volume and part; energy of the band in the part, its mean and deviation; total energy; the print writes $\eta_0$, $v$ and $\varepsilon$ for mean, volume and deviation. |
 | $R$, $N$ | Gas constant; molecules per gram-molecule. |
-| $S$, $S_V$, $S_R$, $\sigma$, $\Sigma$, $W$, $\Theta$, $\tau_n$, $A_n$, $l$ | Entropies of the whole, the part and the rest; a share of time; a long time of observation (s); time spent in the state $A_n$; number of states. |
+| $S$, $S_V$, $S_R$, $\sigma$, $\Sigma$, $W$, $\Theta$, $\tau_n$, $A_n$, $l$ | Entropies of the whole, the part and the rest; a share of time; a long time of observation (s; in part 6, $\Theta=kT$ as in Chapter 35); time spent in the state $A_n$; number of states. |
 | $M$, $\bar M$, $Z$, $n$, $\bar n$, $q$ | Number of quanta in the part; number of modes; quanta in one mode and their mean; $q=e^{-h\nu/kT}$. |
 | $\sigma$, $\lambda$, $d\lambda$ | In part 7 the energy per volume and unit wavelength (erg/cm⁴). |
 | $x$, $y$, $s$, $U$, $\bar U$, $\Delta U$, $p$, $m$ | Parts of the amplitude of a mode and their mean square; energy of one mode; in part 9 a probability and a mean energy. |
@@ -135,11 +136,11 @@ A letter can change its meaning from one section to another. Subscripts name a p
 
 ## Not found
 
-- **The number $6{,}5\cdot10^7$.** The Salzburg text prints it twice. It does not follow from the data printed with it, and its origin is not known.
-- **The wavelength 1,9·10⁻⁵ cm.** Einstein's §9 gives this wavelength for air as Lenard's. The page of Lenard with the number was not traced.
+- **The number $6.5\cdot10^7$.** The Salzburg text prints it twice. It does not follow from the data printed with it, and its origin is not known.
+- **The wavelength 1.9·10⁻⁵ cm.** Einstein's §9 gives this wavelength for air as Lenard's. The page of Lenard with the number was not traced.
 - **Historians.** The works of M. J. Klein, T. S. Kuhn, O. Darrigol and J. Stachel on these years were not opened. H. Weyl's two papers of 1912 are known from catalog records only.
 - **Letters.** The letters of Lenard and Einstein, of Planck to Einstein, and of Lorentz, Wien and Einstein in 1908 and 1909 are read in the works of others. Their manuscripts and the edition of Einstein's papers were not seen; Lorentz's answer to Wien of 6 June 1908 was not opened.
-- **Other printings.** The corrected printings of Lorentz's Rome lecture, and Stark's book of 1902 that Einstein cites, were not opened.
+- **Other printings.** The Rome printing of 1908 and the corrected printings of Lorentz's Rome lecture, and Stark's book of 1902 that Einstein cites, were not opened. Nor were Lorentz's earlier paper on the emission of a metal plate and Jeans's paper of 1901 (*Phil. Trans.* 196).
 - **Wien's work in Einstein's §3.** The page calls it a famous work and gives no title.
 - **Editing of the discussion.** The print of the Salzburg discussion does not say who edited the remarks.
 - **The friction of the mirror.** Neither print of 1909 gives a derivation; the one in §36.9 is this book's.
@@ -148,7 +149,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 
 Each problem states its data and assumptions. Where a problem takes a formula from a section, it says so. Numbers that are not from a section are set for the exercises; they are not measurements and are not claims about the past.
 
-**Problem 36.1. A printed exponent (§36.1).** A paper prints $N=6{,}17\cdot10^{23}$, $\alpha=6{,}10\cdot10^{-56}$ and $\beta=4{,}866\cdot10^{-11}$. By (36.13), $N=(\beta/\alpha)\,8\pi R/c^3$. Take $R=8.31\cdot10^{7}$ erg per degree and $c=3\cdot10^{10}$ cm/s. Find $\alpha$ from $N$, $\beta$, $R$ and $c$. Which exponent of $\alpha$ agrees with the printed $N$, and what value of $N$ does the printed exponent give?
+**Problem 36.1. A printed exponent (§36.1).** A paper prints $N=6.17\cdot10^{23}$, $\alpha=6.10\cdot10^{-56}$ and $\beta=4.866\cdot10^{-11}$. By (36.13), $N=(\beta/\alpha)\,8\pi R/c^3$. Take $R=8.31\cdot10^{7}$ erg per degree and $c=3\cdot10^{10}$ cm/s. Find $\alpha$ from $N$, $\beta$, $R$ and $c$. Which exponent of $\alpha$ agrees with the printed $N$, and what value of $N$ does the printed exponent give?
 
 **Problem 36.2. Counting modes (§36.2).** In a cube of side $\ell$ with conducting walls, a triple of whole numbers $n_1,n_2,n_3\ge0$ gives vibrations of the frequency (36.66), $\nu=(c/2\ell)\sqrt{n_1^2+n_2^2+n_3^2}$. A triple with all three numbers positive carries two vibrations, a triple with exactly one zero carries one, and a triple with two or three zeros carries none. Count the vibrations with $2\ell\nu/c\le3$ and compare with $\pi R^3/3$ for $R=3$.
 

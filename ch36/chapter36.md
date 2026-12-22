@@ -10,7 +10,7 @@ Chapter 35 left one question open: is a space full of radiation a system to whic
 
 The answers have different reach. Within the range of Wien's formula, Einstein finds that the entropy of radiation depends on the volume as if the energy consisted of independent parts of the size $h\nu$. The words “as if” belong to the result. In 1906 energies in whole multiples of $h\nu$, with equal weights, are shown to be sufficient for Planck's law. In 1908 Hendrik Antoon Lorentz accepts Planck's theory. In 1909 Planck's law gives a fluctuation with two terms, one like that of particles and one like that of waves. At Salzburg, in September of that year, Planck and Einstein agree that quanta are needed. They do not agree on the place where they are needed.
 
-The chapter begins with the first two numbered sections of Einstein's paper, follows the letters in *Nature* and Planck's answer to Jeans, and then returns to the same paper of March 1905. Its last section ends with a mirror that trembles in a box of light.
+The chapter begins with the first two numbered sections of Einstein's paper, follows the letters in *Nature* and Planck's answer to Jeans, and then returns to the same paper of March 1905. Its last section treats a mirror that moves in a box of radiation.
 
 ### Starting quantities
 
@@ -55,7 +55,7 @@ Five words need care. A **mode** is one independent standing vibration of the fi
 
 On 17 March 1905 Albert Einstein put the place and the date, Bern, under a paper of seventeen printed pages. The *Annalen der Physik* received it on 18 March and issued it in a number dated 9 June.[^361-1] In a later recollection Einstein wrote that the post at the Swiss Patent Office in Bern had freed him from worry about a living in the years 1902 to 1909.[^361-2] The title speaks of a “heuristic point of view” on the production and transformation of light. After the introduction, the first numbered section, § 1, states a difficulty in the theory of black radiation: “Über eine die Theorie der „schwarzen Strahlung“ betreffende Schwierigkeit.” In this book's translation: on a difficulty concerning the theory of “black radiation”.[^361-3]
 
-Three things were in print when Einstein wrote. Planck had related the mean energy of a small oscillator, a resonator, to the radiation around it; this is (33.421). Planck had also given a formula for the spectrum of black radiation, (34.242), which the paper calls the formula that satisfies all experience so far.[^361-13] And the kinetic theory of gases assigned to each molecule a mean energy of motion proportional to the absolute temperature. Chapter 35 ended by asking whether a space full of radiation is a system of the kind to which such statistical laws apply. Einstein's § 1 applies the law of gases to a resonator, applies Planck's relation to the same resonator, and reads off what the radiation must be.
+The argument of § 1 uses three things that were in print when Einstein wrote. Planck had related the mean energy of a small oscillator, a resonator, to the radiation around it; this is (33.421). Planck had also given a formula for the spectrum of black radiation, (34.242), which the paper calls the formula that satisfies all experience so far.[^361-13] And the kinetic theory of gases assigned to each molecule a mean energy of motion proportional to the absolute temperature. Chapter 35 ended by asking whether a space full of radiation is a system of the kind to which such statistical laws apply. Einstein's § 1 applies the law of gases to a resonator, applies Planck's relation to the same resonator, and reads off what the radiation must be.
 
 > **Question.** If a resonator shares energy with gas molecules as they share it among themselves, and if the same resonator is in balance with the radiation, how much energy does the radiation hold?
 
@@ -79,7 +79,7 @@ $$
 
 *Premises.* (i) At every frequency there are resonators, electrons bound by forces proportional to their displacement. (ii) Each linear vibration of a resonator has the mean energy $kT$ that the classical law of equal shares gives to it in contact with a gas. It keeps this mean although the resonator also sends out and takes up radiation. (iii) The relation (33.421) between a resonator and the field holds, which rests on Maxwell's equations, on damping by radiation alone, and on a disordered field. (iv) The radiation is in equilibrium at every frequency. (v) The total is the sum over all frequencies, with no upper limit.
 
-The first line is a spectrum that grows as the square of the frequency. The second line says that no finite energy fills a cavity at a temperature above zero. One of the premises is therefore false, if the calculation is right. The section states what each premise is, proves what can be proved, and does not decide which premise fails.
+The first line is a spectrum that grows as the square of the frequency. The second line says that no finite energy fills a cavity at a temperature above zero. If a cavity at a temperature above zero holds a finite energy, and the calculation is right, then one of the premises is false. The section states what each premise is, proves what can be proved, and does not decide which premise fails.
 
 #### 2. The box
 
@@ -112,7 +112,7 @@ $$
 \end{gathered}\tag{36.3}
 $$
 
-The free vibration is a premise here. Part 6 proves the same equality for a vibration that is hit and damped. ∎
+The free vibration is a premise here. Part 6 proves the same equality in a model of a vibration that is hit and weakly damped. ∎
 
 In the language of Chapter 35 the result is two lines long. If the resonator is a system in the canonical state (35.61), with the modulus $\Theta=kT$ as §35.7 identifies it, its energy is $p^2/2m+\tfrac12m\omega^2q^2$, and each of the two squares has the Gaussian mean
 
@@ -172,7 +172,7 @@ Given any number $M$, the right side exceeds $M$ as soon as $\nu_m^3>3c^3M/8\pi 
 
 The order of the limits matters. The temperature and the equilibrium come first, at a fixed $\nu_m$; then $\nu_m$ grows.
 
-The sentence on ether and matter says more than that a number is infinite, and this book's step makes it explicit. Give the closed box a fixed total energy $W$ and the volume $V$. Let the mean energy of all matter in it, molecules, electrons and resonators, be $gkT$, where the number $g$ may grow with $\nu_m$ as resonators are added. For $n'$ monatomic molecules and nothing else, $g=\tfrac32n'$. Suppose that $g/\nu_m^3\to0$; this is sufficient for what follows, and it holds if the number of resonators is fixed. In equilibrium, under the premises of (36.1),
+The sentence on ether and matter says more than that a number is infinite, and this book's step makes it explicit. Give the closed box a fixed total energy $W$ and the volume $V$. Let the mean energy of all matter in it, molecules, electrons and resonators, be $gkT$, where the number $g$ may grow with $\nu_m$ as resonators are added. For $n'$ monatomic molecules and nothing else, $g=\tfrac32n'$. Suppose that $g/\nu_m^3\to0$; this is sufficient for what follows, and it holds, for example, if the number of resonators grows more slowly than $\nu_m^3$. In equilibrium, under the premises of (36.1),
 
 $$
 \begin{gathered}
@@ -195,9 +195,9 @@ At 300 degrees absolute the comparison with the measured law is as follows, with
 </figure>
 #### 6. The gap, and this book's step
 
-The print gets two conditions from one resonator by looking at each exchange with the other switched off. In the stationary state of the whole box this is not automatic. A resonator could take energy from the gas and hand it on to the radiation at a constant rate; then its mean energy would be constant, and neither exchange would vanish. What forbids this is a statement about the radiation: if the radiation of frequency $\nu$ exchanges energy with nothing but the resonators of that frequency, a steady flow into it cannot go on in a stationary state. The print's condition that the radiation energy be neither diminished nor increased is this statement. The following model turns it into a proof.
+The print gets two conditions from one resonator by looking at each exchange with the other switched off. In the stationary state of the whole box this is not automatic. A resonator could take energy from the gas and hand it on to the radiation at a constant rate; then its mean energy would be constant, and neither exchange would vanish. What forbids this is a statement about the radiation: if the radiation of frequency $\nu$ exchanges energy with nothing but the resonators of that frequency, a steady flow into it cannot go on in a stationary state. The print's condition that the radiation energy be neither diminished nor increased is this statement. The following model turns it into a proof, within the premises of the model.
 
-*Premises of the model* (this book's, modern). (a) The resonator is a linear oscillator of mass $m$ and frequency $\nu=\omega/2\pi$. (b) The gas acts on it by a friction $-m\gamma_g\dot x$ and a random force $F_g$; the radiation acts by a damping and a random force $F_r$. The damping by radiation is taken as a friction $-m\gamma_r\dot x$, as in (33.422) for weak damping. (c) $\gamma_g>0$ and $\gamma_r>0$. (d) The two forces are stationary, have mean zero, are independent of each other, and have the correlations $\langle F(t)F(t-s)\rangle=C(s)$, even in $s$, confined to times short against $1/\omega$ and $1/(\gamma_g+\gamma_r)$, with $\int_{-\infty}^\infty C\,ds=2D_g$ and $2D_r$. All results below are in the limit of zero correlation time. (e) The motion is stationary, with finite mean squares. The equation of motion is
+*Premises of the model* (this book's, modern). (a) The resonator is a linear oscillator of mass $m$ and frequency $\nu=\omega/2\pi$. (b) The gas acts on it by a friction $-m\gamma_g\dot x$ and a random force $F_g$; the radiation acts by a damping and a random force $F_r$. The damping by radiation is taken as a friction $-m\gamma_r\dot x$, as in (33.422) for weak damping. (c) $\gamma_g>0$ and $\gamma_r>0$. (d) The two forces are stationary, have mean zero and are independent of each other. The damping is weak, $\gamma_g+\gamma_r\ll\omega$. A weakly damped resonator answers strongly to a narrow band of frequencies around $\omega$. The model takes the values that the spectrum of each force and its friction have in that band, and uses them as constants at all frequencies. Each force is therefore replaced by one with the correlation $\langle F(t)F(t-s)\rangle=C(s)$, even in $s$ and confined to times short against $1/\omega$ and $1/(\gamma_g+\gamma_r)$, with $\int_{-\infty}^\infty C\,ds=2D_g$ for the gas and $2D_r$ for the radiation. Here $D_g$ and $D_r$ give the strength of the true forces near $\omega$. The true radiation field is not such a force at all frequencies, since its spectrum vanishes at frequency zero. The results below are proved for the model, in the limit of zero correlation time. That they hold for the true forces to leading order in $(\gamma_g+\gamma_r)/\omega$ is assumed here, not proved. (e) The motion is stationary, with finite mean squares. The equation of motion is
 
 $$
 \begin{gathered}
@@ -210,7 +210,7 @@ $$
 
 Stationarity now gives two identities. First, $\langle xv\rangle$ is half the time derivative of $\langle x^2\rangle$, hence zero, and its own derivative vanishes: $0=\langle v^2\rangle+\langle x(F/m-\Gamma v-\omega^2x)\rangle=\langle v^2\rangle-\omega^2\langle x^2\rangle$. So kinetic and potential energy have equal means, and the mean energy is $U=m\langle v^2\rangle$. Second, the mean energy is constant: $0=\langle Fv\rangle-m\Gamma\langle v^2\rangle=D/m-\Gamma U$. Hence $U=D/m\Gamma$.
 
-Now apply this to each partner alone, which fixes $D_g$ and $D_r$. With the gas alone the resonator has the energy of (36.2), so $D_g=m\gamma_gkT$. With the field alone it has Planck's value $U_f=c^3u_\nu/8\pi\nu^2$ from (36.5), so $D_r=m\gamma_rU_f$. With both,
+Now apply this to each partner alone, which fixes $D_g$ and $D_r$. With the gas alone the resonator has the energy of (36.2), so $D_g=m\gamma_gkT$. With the field alone it has the value $U_f=c^3u_\nu/8\pi\nu^2$ of Planck's relation (36.5), so $D_r=m\gamma_rU_f$. With both,
 
 $$U=\frac{\gamma_g\,kT+\gamma_r\,U_f}{\gamma_g+\gamma_r}.\tag{36.10}$$
 
@@ -223,11 +223,11 @@ P_{\text{gas}\to\text{field}}\\
 \end{gathered}\tag{36.11}
 $$
 
-By the premise that the radiation at $\nu$ has no other partner, a stationary radiation requires $P=0$; with more than one resonator of this frequency each term has the sign of $kT-U_f$, so each must vanish. Since both couplings are positive, $U_f=kT$, and then by (36.10) $U=kT$. Both conditions of the print follow from one. ∎
+By the premise that the radiation at $\nu$ has no other partner, a stationary radiation requires $P=0$; with more than one resonator of this frequency each term has the sign of $kT-U_f$, so each must vanish. Since both couplings are positive, $U_f=kT$, and then by (36.10) $U=kT$. In the model, both conditions of the print follow from one. ∎
 
-The weights in (36.10) drop out of the final state. However weak the coupling of a resonator to the gas, the steady state has $U_f=kT$. The size of $\gamma_g$ and $\gamma_r$ decides how long the box takes to reach that state, which the steady equations do not contain. §36.3 takes up a view in which the time is the whole point.
+In the model the weights in (36.10) drop out of the final state. However weak the coupling of a resonator to the gas, the steady state has $U_f=kT$. The size of $\gamma_g$ and $\gamma_r$ decides how long the box takes to reach that state, which the steady equations do not contain. §36.3 takes up a view in which the time is the whole point.
 
-The gap is narrower now but not closed. Premise (ii) of (36.1) is still the law of equal shares, taken from the theory of gases. And the premise that the radiation at $\nu$ exchanges energy with resonators alone is a choice of model: free electrons that collide also send out radiation. A treatment that includes them has to count the vibrations of the field itself, without resonators. §36.2 does that count.
+The gap is narrower now but not closed. Premise (d) puts simpler forces in place of the true ones. Premise (ii) of (36.1) is still the law of equal shares, taken from the theory of gases. And the premise that the radiation at $\nu$ exchanges energy with resonators alone is a choice of model: free electrons that collide also send out radiation. A treatment that includes them has to count the vibrations of the field itself, without resonators. §36.2 does that count.
 
 #### 7. The same law read backward
 
@@ -294,7 +294,7 @@ On 13 April 1905 *Nature* printed a short letter from Lord Rayleigh under the ti
 
 The *æther* is the medium that was then supposed to carry light. The same letter added that the energy of its vibrations, “corresponding to a given volume and temperature, is not infinite or even proportional to the temperature. For some reason the higher modes fail to assert themselves.” A footnote referred to the note of June 1900, in which Rayleigh had counted the slow modes and obtained a law $T\lambda^{-4}$ without its constant (§34.1).[^362-1]
 
-James Hopwood Jeans, born in 1877, had written *The Dynamical Theory of Gases* in the rest that tuberculosis forced on its author in 1902 and 1903, according to a biography.[^362-2] Two weeks after Rayleigh's letter, on 27 April, Jeans answered that the passage from the observed state to the final one is too slow to be seen.[^362-3] The next section follows that answer. This one follows the question that Rayleigh took up first: how much energy the ether must hold if the law is applied to it.
+James Hopwood Jeans, born in 1877, had worked on *The Dynamical Theory of Gases* in the rest that tuberculosis forced on its author in 1902 and 1903, according to a biography.[^362-2] Jeans answered in the number of 27 April; §36.3 follows that answer.[^362-3] This section follows the question of the letter of 13 April: how much energy the ether must hold if the law is applied to it.
 
 > **Question.** How many vibrations can the ether in a box carry, and how much energy does the law of equal shares give to them?
 
@@ -316,7 +316,7 @@ d\mathcal N=\frac{8\pi V\nu^2}{c^3}\,d\nu .
 \end{gathered}\tag{36.61}
 $$
 
-*Premises.* The walls are perfect conductors. Inside is empty space, where Maxwell's equations hold. The field is smooth up to the walls. Each mode may have two polarizations. The symbol $O(\nu^2)$ stands for an error that is at most a constant times $\nu^2$ for large $\nu$. The second form is for a band of width $d\nu$ that is narrow against $\nu$ and still holds many modes; the sufficient condition is $c/\ell\ll d\nu\ll\nu$, which needs a wavelength short against the side.
+*Premises.* The walls are perfect conductors. Inside is empty space, where Maxwell's equations hold. The field is smooth up to the walls. Two directions of polarization are counted as two modes; part 5 proves how many modes each triple of whole numbers carries. The symbol $O(\nu^2)$ stands for an error that is at most a constant times $\nu^2$ for large $\nu$. The second form is for a band of width $d\nu$ that is narrow against $\nu$ and still holds many modes; the sufficient condition is $c/\ell\ll d\nu\ll\nu$, which needs a wavelength short against the side.
 
 Each mode is one oscillator, with a kinetic square and a potential square. If each mode has the mean energy of the law of equal shares, $kT$, the energy per unit volume and unit frequency is $u_\nu=8\pi\nu^2kT/c^3$. This is (36.1) again, now with no resonator in the derivation. Its integral over all frequencies has no finite value.
 
@@ -377,24 +377,24 @@ Rayleigh also said why the two results could not be compared on the spot: “not
 
 <figure id="fig36-8" class="fig drawn">
 <a href="fig/eight-octants.svg"><img src="fig/eight-octants.svg" alt="A sphere in the space of three whole numbers with one eighth of its surface shaded. One point lies in the shaded part; seven squares are its mirror images in the other seven parts." width="600" height="612"></a>
-<figcaption><strong>Fig. 36.8.</strong> Modern reconstruction. Changing the signs of the three numbers gives eight points and one standing vibration of the cube; only one octant of the lattice counts. </figcaption>
+<figcaption><strong>Fig. 36.8.</strong> Modern reconstruction. Changing the signs of the three numbers gives eight points and one standing-wave pattern of the cube, which has two directions of polarization; only one octant of the lattice counts. </figcaption>
 </figure>
 #### 4. “The total energy would be infinite”
 
 <figure id="fig36-9" class="fig gallery">
-<a href="img/nature-1905-p55-rayleigh.jpg"><img src="img/nature-1905-p55-rayleigh.jpg" alt="“Eight times as large as that found by Planck” (Nature, 18 May 1905, p. 55)." width="977" height="1500"></a>
-<figcaption><strong>Fig. 36.9.</strong> “Eight times as large as that found by Planck” (<em>Nature</em>, 18 May 1905, p. 55). <a href="https://archive.org/details/sim_nature-uk_1905-05-18_72_1855/page/n6">Internet Archive</a></figcaption>
+<a href="img/nature-1905-p55-rayleigh.jpg"><img src="img/nature-1905-p55-rayleigh.jpg" alt="“Eight times as large as that found by Planck” (Nature, 18 May 1905, p. 55). A letter of another author below it is blanked." width="977" height="1500"></a>
+<figcaption><strong>Fig. 36.9.</strong> “Eight times as large as that found by Planck” (<em>Nature</em>, 18 May 1905, p. 55). A letter of another author below it is blanked. <a href="https://archive.org/details/sim_nature-uk_1905-05-18_72_1855/page/n6">Internet Archive</a></figcaption>
 </figure>
 
 Then comes the consequence that does not depend on the constant:[^362-8]
 
 > “According to (15), if it were applicable to all wave-lengths, the total energy of radiation at a given temperature would be infinite, and this is an inevitable consequence of applying the law of equipartition to a uniform structureless medium.”
 
-(The print's (15) is (36.63) with $e$ written out.) The words “uniform structureless” name the premise that fails in a gas of balls. There, the letter says, energy would be converted into ever finer vibrations, but an atomic structure sets a smallest part; a structureless medium has none. Rayleigh then asked whether slowness could save the law, and rejected that escape with an aperture and a thermopile (§36.3). The conclusion is in the letter signed 6 May:[^362-8]
+(The print's (15) is (36.63) with $e$ written out.) The words “uniform structureless” name the premise that fails in a gas of balls. There, the letter says, energy would be converted into ever finer vibrations, but an atomic structure sets a smallest part; a structureless medium has none. Rayleigh then asked whether the law could be saved by supposing that equal shares take a long time to be established, and rejected that escape, for the ether, with an aperture and a thermopile (§36.3). For the specific heats of gases the same letter accepts the appeal to a long time. Jeans's answer speaks of millions of years (§36.3). Even if minutes were substituted for years, Rayleigh wrote, “we must admit, I think, that the law of equipartition is reconciled with all that is absolutely proved by our experiments upon specific heat”.[^362-4] The conclusion is in the letter signed 6 May:[^362-8]
 
 > “It seems to me that we must admit the failure of the law of equipartition in these extreme cases. If this is so, it is obviously of great importance to ascertain the reason.”
 
-The sentence says *failure*, and it is limited to *these extreme cases*. It does not say which step of the reasoning fails.
+The sentence says *failure*, and it is limited to *these extreme cases*. The letter does not say that it has found the step which fails. It recalls a doubt of 1900, about “the way in which great potential energy is dealt with in the general theory leading to the law of equipartition”.[^362-8]
 
 #### 5. The modes of a conducting cube
 
@@ -419,9 +419,9 @@ $$
 
 This is Rayleigh's formula for the cube.
 
-**Are these all the fields?** A smooth component $E_x$ with the wall conditions can be expanded in the products $\cos\sin\sin$ of (36.65), by the theorem on multiple Fourier series, used here as known (§34.1 used the cosine series in the same way); and so for $E_y$ and $E_z$. Project the wave equation $\ddot{\mathbf E}=c^2\nabla^2\mathbf E$ and the equation $\nabla\cdot\mathbf E=0$ on these products. The boundary terms vanish: on the faces $y=0,\ell$ and $z=0,\ell$ both $E_x$ and the product are zero, and on the faces $x=0,\ell$ the fields $E_y$ and $E_z$ are zero everywhere, so $\nabla\cdot\mathbf E=0$ gives $\partial E_x/\partial x=0$ there. The same holds for the other two components. So each coefficient obeys the oscillator equation above, and the three coefficients of one $\mathbf n$ obey $\mathbf k\cdot\mathbf a=0$. A field that does not change with time is not among these vibrations: wherever $\mathbf u$ does not vanish, $\kappa>0$.
+**Are these all the fields?** A smooth component $E_x$ with the wall conditions can be expanded in the products $\cos\sin\sin$ of (36.65), by the theorem on multiple Fourier series, used here as known (§34.1 used the cosine series in the same way); and so for $E_y$ and $E_z$. Project each component of the wave equation $\ddot{\mathbf E}=c^2\nabla^2\mathbf E$ on its products, and the equation $\nabla\cdot\mathbf E=0$ on the products $\sin k_1x\,\sin k_2y\,\sin k_3z$. The boundary terms vanish. For $E_x$ in the wave equation: on the faces $y=0,\ell$ and $z=0,\ell$ both $E_x$ and the product are zero. On the faces $x=0,\ell$ the derivative of the product along $x$ is zero. There $E_y$ and $E_z$ are zero at all points of the face, so their derivatives along the face vanish, and $\nabla\cdot\mathbf E=0$ gives $\partial E_x/\partial x=0$. The same holds for the other two components. In the divergence equation the product of sines is zero on all six faces, and integration by parts moves the derivatives onto it. If all three $n_i$ are positive, what remains is $-\tfrac18V\,\mathbf k\cdot\mathbf a$, where $\mathbf a$ now stands for the three coefficients of the field. If one $n_i$ is zero, the product of sines is zero everywhere and gives no condition. So each coefficient obeys the oscillator equation above, and the three coefficients of one $\mathbf n$ obey $\mathbf k\cdot\mathbf a=0$ (with one $n_i$ zero only one coefficient is left, and its field has zero divergence with no condition, as shown next). A field that does not change with time is not among these vibrations: wherever $\mathbf u$ does not vanish, $\kappa>0$.
 
-**How many vibrations has one triple?** If all three $n_i$ are positive, $\mathbf k\cdot\mathbf a=0$ leaves a plane of vectors $\mathbf a$, two independent ones: the two polarizations. If exactly one is zero, say $n_1=0$, then $\mathbf u=(a_1\sin k_2y\,\sin k_3z,0,0)$ and $\mathbf k\cdot\mathbf a=0$ holds by itself: one vibration. If two or three are zero, each component of $\mathbf u$ contains a sine of zero: none. And what of negative numbers? Replacing $n_i$ by $-n_i$ changes the sign of some of the sines, which the constants $a$ absorb. The field is the same field. A triple and its mirror images are one standing wave.
+**How many vibrations has one triple?** If all three $n_i$ are positive, $\mathbf k\cdot\mathbf a=0$ leaves a plane of vectors $\mathbf a$, two independent ones: the two polarizations. If exactly one is zero, say $n_1=0$, then $\mathbf u=(a_1\sin k_2y\,\sin k_3z,0,0)$ and the divergence vanishes by itself, because $\sin k_1x=0$: one vibration. If two or three are zero, each component of $\mathbf u$ contains a sine of zero: none. And what of negative numbers? Replacing $n_i$ by $-n_i$ changes the sign of some of the sines, which the constants $a$ absorb. The field is the same field. A triple and its mirror images give the same standing waves.
 
 This is the point at which Rayleigh's factor enters. The count of the letter is over all eight sign choices of $(\xi,\eta,\zeta)$, and it gives each standing wave about eight times.
 
@@ -444,7 +444,7 @@ $$
 \mathcal N=2P(R)+3Q(R).\tag{36.68}
 $$
 
-By (34.2), $\frac\pi6(R-\sqrt3)^3\le P(R)\le\frac\pi6R^3$ for $R\ge\sqrt3$. The unit squares $(m_1-1,m_1]\times(m_2-1,m_2]$ of the counted pairs do not overlap and lie in a quarter of the disc of radius $R$, so $Q(R)\le\pi R^2/4$. The upper bound of $\mathcal N$ is $\frac\pi3R^3+\frac{3\pi}{4}R^2$. For the lower one, drop $Q$ and use $(R-\sqrt3)^3=R^3-3\sqrt3R^2+9R-3\sqrt3\ge R^3-3\sqrt3R^2$. Together,
+By (34.2), $\frac\pi6(R-\sqrt3)^3\le P(R)\le\frac\pi6R^3$ for $R\ge\sqrt3$. The unit squares $(m_1-1,m_1]\times(m_2-1,m_2]$ of the counted pairs do not overlap and lie in a quarter of the disc of radius $R$, so $Q(R)\le\pi R^2/4$. The upper bound of $\mathcal N$ is $\frac\pi3R^3+\frac{3\pi}{4}R^2$. For the lower one, drop $Q$ and use $(R-\sqrt3)^3=R^3-3\sqrt3R^2+9R-3\sqrt3\ge R^3-3\sqrt3R^2$. Together, for $R\ge\sqrt3$,
 
 $$
 \begin{gathered}
@@ -459,7 +459,7 @@ For small radius the count can be made by hand. For $R=3$, seven triples have al
 
 A remark without proof of the rest: the leading parts of order $R^2$ cancel between the two kinds of triples. $P$ falls short of $\pi R^3/6$ by about $3\pi R^2/8$, $Q$ is about $\pi R^2/4$, and $2(\pi R^3/6-3\pi R^2/8)+3\pi R^2/4=\pi R^3/3$.
 
-Later knowledge, stated without proof: for a cavity of any shape with sufficiently regular conducting walls the leading term is the same, a theorem that Weyl proved in 1912.[^362-9]
+Later knowledge, stated without proof: for a cavity of any shape with sufficiently regular conducting walls the leading term is the same. Weyl published two papers on the question in 1912.[^362-9]
 
 #### 7. Equal shares
 
@@ -474,7 +474,7 @@ $$
 
 The first line is (36.1); the second follows with $u_\lambda\,d\lambda=u_\nu\,|d\nu|$ and $\nu=c/\lambda$. Premises for the density: the side is long against the wavelength. No resonator and no property of the walls, beyond conduction, has entered.
 
-The infinite total does not need the second line. Every mode has a mean energy of $kT>0$, and there are infinitely many modes. The energy of the modes with frequency up to $\nu$ is $\mathcal N(\nu)\,kT$, which grows as $\nu^3$ without bound. Treating all modes at once, and not a finite set, is a further step; Lorentz took it in 1908 as a limit; this is (36.363) in §36.7.
+The infinite total does not need the second line. Every mode has a mean energy of $kT>0$, and there are infinitely many modes. The energy of the modes with frequency up to $\nu$ is $\mathcal N(\nu)\,kT$, which grows as $\nu^3$ without bound. Treating all modes at once, and not a finite set, is a further step; Lorentz stated in 1908 what the limit gives, without proving the passage to it; §36.7 computes it in (36.363).
 
 #### 8. 7 June and 7 July: the factor found
 
@@ -483,13 +483,13 @@ The infinite total does not need the second line. Every mode has a mean energy o
 <a href="img/cambridge-trinity-photochrom.jpg"><img src="img/cambridge-trinity-photochrom.jpg" alt="Great Court of Trinity College, Cambridge; Jeans is named as a Fellow of the college in 1905. Photochrom of about 1890 to 1900." width="1500" height="1097"></a>
 <figcaption><strong>Fig. 36.10.</strong> Great Court of Trinity College, Cambridge; Jeans is named as a Fellow of the college in 1905. Photochrom of about 1890 to 1900. <a href="https://www.loc.gov/pictures/item/2002696464/">Library of Congress</a></figcaption>
 </figure>
-Rayleigh had not seen why the factor 8 was there. Jeans answered on 20 May, in a letter printed on 1 June, with the same power $\theta\lambda^{-4}d\lambda$ for the slow vibrations, but with no coefficient and no count.[^362-10] The count came in the *Philosophical Magazine* for July. Its author, named there as a Fellow of Trinity College, had written the main text in March, as a footnote says, and added a postscript dated 7 June. A biography has Jeans as professor at Princeton from 1905.[^362-11][^362-2]
+Rayleigh had not seen why the factor 8 was there. Jeans answered on 20 May, in a letter printed on 1 June, with the same power $\theta\lambda^{-4}d\lambda$ for the slow vibrations, but with no coefficient and no count.[^362-10] The count came in the *Philosophical Magazine* for July. Its author, named there as a Fellow of Trinity College, says in a footnote that the paper was written in March and was sent to the journal immediately after the appearance of Rayleigh's first letter; the postscript is dated 7 June. The main text already counts the vibrations of a cube with positive whole numbers. A biography has Jeans as professor at Princeton from 1905.[^362-11][^362-2]
 
 The postscript counts *degrees of freedom*: each square of the energy is one, with the mean $\tfrac12RT$, where Jeans's $R$ is Boltzmann's constant $k$ (not the lattice radius $R$ of part 6), and a mode has two. For angular frequencies below $k=2\pi\nu$, the number of squares in a cube of edge $l$ is printed as $\frac23l^3k^3/\pi^2V^2$, with $V$ the speed of light. The power of $V$ must be 3, as the formula for the energy on the next page shows. With $V^3$ the number is $2\mathcal N$ by (36.61). Then the energy per cubic centimeter in the wavelengths from $\lambda$ to $\lambda+d\lambda$ is “8πRTλ⁻⁴dλ”, the second line of (36.70). The postscript then says:[^362-11]
 
 > “This is one-eighth of the amount found by Lord Rayleigh (‘Nature,’ May 16th), but agrees exactly with that given by Planck (Drude's Annalen, iv. p. 553) for large values of λ. It seems to me that Lord Rayleigh has introduced an unnecessary factor 8 by counting negative as well as positive values of his integers ξ, η, ζ.”
 
-(The date May 16th is an error of the print; the letter appeared on 18 May.) The diagnosis agrees with part 5: not the polarizations, which were counted rightly, but the signs of the integers.
+(The paper gives the date of Rayleigh's letter as May 16th, here and on p. 91; the number of *Nature* is of 18 May.) The diagnosis agrees with part 5: not the polarizations, which were counted rightly, but the signs of the integers.
 
 
 <figure id="fig36-11" class="fig gallery">
@@ -506,11 +506,9 @@ By July the two men agreed on the number. The energy of the slow modes of a box 
 
 They did not agree on what the number means. Rayleigh held that the law of equal shares fails for the short waves and that the reason was still to be found. The letter of 7 July says “some limitation”, not that the law is false. The letter does not adopt Planck's theory; it asks whether Planck's ideas and those of Jeans have something in common.
 
-Two routes now led to the same law. Einstein's paper, signed on 17 March and issued on 9 June, takes resonators and the relation (33.421) (§36.1). These letters count the vibrations of the space. The paper and the letters do not cite each other in the pages read, and this book draws no order of priority from their dates. Lorentz was to reach the same formula by a third route in 1908, which ends in (36.362).
+Two routes of 1905 now led to the same law. Einstein's paper, signed on 17 March and issued on 9 June, takes resonators and the relation (33.421) (§36.1). These letters count the vibrations of the space. The paper and the letters do not cite each other in the pages read, and this book draws no order of priority from their dates. Another route is that of Lorentz. In 1908 Lorentz recalled a calculation made some years before: for long waves, the emission and absorption of a thin metal plate by its free electrons give the same formula.[^362-13] In the same lecture Lorentz derived it by the method of Gibbs, which ends in (36.362).
 
-Jeans, however, held that the law is true. Then the infinite total must be explained by saying that the box never reaches it, and that is a claim about time.
-
-> **Question.** Can the law of equal shares be true, and the infinite total still never be seen?
+Jeans, however, held that the law is true. Then the reason why no infinite total is seen must lie in the time that the box needs to reach it. How long is that time?
 
 ## 36.3 London, 27 April 1905, to Munich, Easter 1906. Slow exchange and h = 0
 
@@ -525,7 +523,7 @@ On 27 April 1905 *Nature*, printed in London, carried J. H. Jeans's answer to Ra
 
 > “the transition from the ratio (2) to the ratio (1) is very slow—if my calculations are accurate, millions of years would hardly suffice for any perceptible change—so that, although (1) may be the true final ratio, it is quite impossible to obtain experimental evidence of it.”
 
-Here (1) is the ratio $5:\infty$ of the energy of five ordinary degrees of freedom of the molecules to all the rest, and (2) is the observed $5:0$. The argument keeps the law of equal shares and gives up something else: that the matter and the radiation in the box have reached equilibrium. In the next twelve months the question drew a chain of letters from Rayleigh and Jeans, a paper by Jeans in the *Philosophical Magazine*, two papers at the Royal Society, and a reply in a book by Max Planck.
+Here (1) is the ratio $5:\infty$ of the energy of five ordinary degrees of freedom of the molecules to all the rest, and (2) is the observed $5:0$. The argument keeps the law of equal shares and gives up something else: that the matter and the radiation in the box have reached equilibrium. The conclusion that the ether takes the whole energy in the end was not new in 1905. Jeans's own paper of 1901, quoted in the July paper, had drawn from Boltzmann's theorem, applied to gas and ether together, the conclusion that no steady state is possible “until all the energy of the gas has been dissipated by radiation into the æther”, and had left open whether that application is legitimate.[^363-4] Rayleigh, in the number of 13 April, wrote of the view that the ether only brings in new modes, each with a claim to its share: “I believe that this view of the matter was somewhere expressed, or hinted, by Maxwell.”[^363-15] In the next twelve months the question drew a chain of letters from Rayleigh and Jeans, a paper by Jeans in the *Philosophical Magazine*, two papers at the Royal Society, and a reply in a book by Max Planck.
 
 > **Question.** Can the law of equal shares be true and the infinite total still never be seen?
 
@@ -559,12 +557,12 @@ $$
 
 *Proof of the integral.* The integrand $\tau^2e^{-i\omega t}/\bigl((t-i\tau)(t+i\tau)\bigr)$ is analytic in the lower half plane except at $t=-i\tau$, and there $e^{-i\omega t}$ becomes small far down. Closing the path below the real axis, clockwise, gives $-2\pi i$ times the residue $\tau^2e^{-\omega\tau}/(-2i\tau)$, that is $\pi\tau e^{-\omega\tau}$. ∎
 
-The exponential does not belong to this one shape. It is enough that $F$ is analytic in a strip $|\operatorname{Im}t|<\sigma$ around the real axis, that the integral of $|F|$ along each line $\operatorname{Im}t=-\sigma'$ with $\sigma'<\sigma$ is a finite number $M$, and that $F$ tends to zero at both ends of the strip, uniformly. Then the path can be moved down to that line, and
+The exponential does not belong to this one shape. It is enough that $F$ is analytic in a strip $|\operatorname{Im}t|<\sigma$ around the real axis, that the integral of $|F|$ along each line $\operatorname{Im}t=-\sigma'$ with $\sigma'<\sigma$ is a finite number $M(\sigma')$, which may grow without bound as $\sigma'$ approaches $\sigma$, and that $F$ tends to zero at both ends of the strip, uniformly. Then the path can be moved down to that line, and
 
 $$
 \begin{gathered}
 \left|\int F(t)\,e^{-i\omega t}dt\right|\\
-\le M\,e^{-\omega\sigma'} .
+\le M(\sigma')\,e^{-\omega\sigma'} .
 \end{gathered}\tag{36.123}
 $$
 
@@ -574,7 +572,7 @@ $$
 \mathcal E=\frac{F_0^2\tau^2}{2m\,(1+\omega^2\tau^2)},\tag{36.124}
 $$
 
-which falls only as $1/\omega^2$. At $\omega\tau=10$ the smooth pulse (36.122) has the factor $\pi^2e^{-20}=2.03\cdot10^{-8}$ and the force with a jump has $1/101=9.9\cdot10^{-3}$, about half a million times more. So the slowness argument needs a force between matter and ether with no jumps and no corners, and this is a premise about the collision.
+which falls only as $1/\omega^2$. At $\omega\tau=10$ the smooth pulse (36.122) has the factor $\pi^2e^{-20}=2.03\cdot10^{-8}$ and the force with a jump has $1/101=9.9\cdot10^{-3}$, about half a million times more. So the exponential smallness in the slowness argument needs a force between matter and ether that is analytic in a strip. The absence of jumps and corners is not enough: the force $F_0(1-t^2/\tau^2)^2$ for $|t|<\tau$, zero outside, has neither, and the peaks of its energy fall only as $1/\omega^6$. This is a premise about the collision.
 
 
 <figure id="fig36-14" class="fig drawn">
@@ -592,7 +590,7 @@ Jeans used the general form of this statement. The paper read to the Royal Socie
 
 > “If the time of change in the external agency is $n$ times the period of the vibration, where $n$ is large, then the ultimate change in the energy of the vibration vanishes to the same order as $e^{-n}$, a quantity which soon becomes negligible as $n$ increases.”
 
-For the proof the paper refers to chapter 9 of Jeans's book of 1904; the part of that chapter from § 236 on treats the slow exchange between the motion of gas molecules and their internal vibrations, not the ether. The letter of 20 May had written the transfer to a vibration per collision as a multiple of the square of the integral $\int f(t)e^{ipt}dt$, where $p$ is the vibration's frequency and $f$ a force between matter and ether. The square is that of (36.121). The letter added: “I rely entirely on the largeness of $p$, because calculation shows this to be adequate.” In the model of part 1 the exponent for the energy is $-2\omega\tau=-4\pi n$ with $n=\tau/T_p$ periods; “the same order” is a statement about the exponential form, and the constant in the exponent depends on the shape of the force.[^363-3]
+For the proof the paper refers to chapter 9 of Jeans's book of 1904; the part of that chapter from § 236 on treats the slow exchange between the motion of gas molecules and their internal vibrations, not the ether.[^363-14] The letter of 20 May had written the transfer to a vibration per collision as a multiple of the square of the integral $\int f(t)e^{ipt}dt$, where $p$ is the vibration's frequency and $f$ a force between matter and ether. The square is that of (36.121). The letter added: “I rely entirely on the largeness of $p$, because calculation shows this to be adequate.” In the model of part 1 the exponent for the energy is $-2\omega\tau=-4\pi n$ with $n=\tau/T_p$ periods; “the same order” is a statement about the exponential form, and the constant in the exponent depends on the shape of the force.[^363-3]
 
 How large is the effect for visible light? Jeans's value for the mean duration of a collision in air at 15 °C is of the order of $10^{-13}$ s.[^363-4] For light of $\lambda=0.5\ \mu$ and $\tau=10^{-13}$ s, $\omega\tau=377$, and the factor in (36.122) is $e^{-754}=3.5\cdot10^{-328}$. The pulse and its strength are this book's choice; the number shows the size of an exponent, not a measured rate. The letters themselves give no rate in years for visible light, only the words quoted above.
 
@@ -642,7 +640,7 @@ The same paper states the price plainly. The “radiation corresponding to a giv
 <figcaption><strong>Fig. 36.18.</strong> “A Comparison between Two Theories of Radiation” (<em>Nature</em>, 27 July 1905). <a href="https://archive.org/details/sim_nature-uk_1905-07-27_72_1865/page/n4">Internet Archive</a></figcaption>
 </figure>
 
-Rayleigh's letters of May and July had asked for a comparison of Planck's theory with the count of modes. Jeans gave one on 27 July, “with the greatest hesitation” toward “so distinguished a physicist”.[^363-9] The letter first objects to Planck's probability $W$: “The function W, as at present defined, seems to me to have no meaning.” Then it takes Planck's entropy of resonators and writes the result as a relation between temperature and mean energy,
+Rayleigh's letters of May and July had asked for a comparison of Planck's theory with the count of modes. Jeans gave one in the number of 27 July, “with the greatest hesitation” toward “so distinguished a physicist”.[^363-9] The letter first objects to Planck's probability $W$: “The function W, as at present defined, seems to me to have no meaning.” Then it takes Planck's entropy of resonators and writes the result as a relation between temperature and mean energy,
 
 $$
 \begin{gathered}
@@ -651,7 +649,7 @@ $$
 \end{gathered}\tag{36.126}
 $$
 
-The first line is the print's (1) with natural logarithm; solved for $U$ it is $U=\varepsilon/(e^{\varepsilon/kT}-1)$, Planck's mean energy (34.252). The second is the print's (2), the law of equal shares. The letter calls $\varepsilon$ “a sort of indivisible atom of energy, introduced to simplify the calculations”, and holds that one may legitimately remove it by passing to the limit. Planck instead sets $\varepsilon=h\nu$ with a fixed $h$. In Jeans's reading statistical mechanics “gives us the further information that the true value of h is h=0”. The letter admits the consequence:[^363-9]
+The first line is the print's (1) with natural logarithm; solved for $U$ it is $U=\varepsilon/(e^{\varepsilon/kT}-1)$, Planck's mean energy (34.252). The second is the print's (2), the law of equal shares. The letter also joins the second line to Planck's relation (33.421) and obtains $8\pi kT\lambda^{-4}d\lambda$, the law counted from the modes, now by way of resonators.[^363-9] The letter calls $\varepsilon$ “a sort of indivisible atom of energy, introduced to simplify the calculations”, and holds that one may legitimately remove it by passing to the limit. Planck instead sets $\varepsilon=h\nu$ with a fixed $h$. In Jeans's reading statistical mechanics “gives us the further information that the true value of h is h=0”. The letter admits the consequence:[^363-9]
 
 > “Of course, I am aware that Planck's law is in good agreement with experiment if h is given a value different from zero, while my own law, obtained by putting h=0, cannot possibly agree with experiment. This does not alter my belief that the value h=0 is the only value which it is possible to take, my view being that the supposition that the energy of the ether is in equilibrium with that of matter is utterly erroneous in the case of ether vibrations of short wave-length under experimental conditions.”
 
@@ -685,7 +683,7 @@ $$
 
 #### 5. What the two views need, and Planck's answer
 
-Jeans holds two things at once: the law of equal shares, and no equilibrium in the box. If there is no equilibrium, the spectrum depends on how long the box has been closed, as Rayleigh noted on 6 May, and on its shape and size, as Jeans wrote. Then there is no universal function of wavelength and temperature, and Kirchhoff's argument, which rests on equilibrium, has nothing to stand on (§33.1).
+Jeans holds two things at once: the law of equal shares, and that the box, under experimental conditions, is not in equilibrium. If there is no equilibrium, the spectrum depends on how long the box has been closed, as Rayleigh noted on 6 May, and on its shape and size, as Jeans wrote. Then the observed spectrum is no universal function of wavelength and temperature, and Kirchhoff's argument, which rests on equilibrium, does not apply to it (§33.1).
 
 
 <figure id="fig36-19" class="fig gallery">
@@ -696,7 +694,7 @@ Planck made this the reply, in the lectures on heat radiation whose preface is d
 
 > “Einer solchen Annahme kann ich mich aber nicht anschließen.”
 
-In this book's translation: but I cannot agree to such an assumption. The grounds are two. All the thermodynamic consequences drawn so far in the theory of heat radiation, Kirchhoff's law among them, rest on the existence of an absolute state of equilibrium, “und ihnen allen würde der Boden entzogen, wenn man jene Annahme fallen ließe” (in this book's translation: and the ground would be cut from under all of them if that assumption were dropped). And, the pages add, no consequence of that theorem has been found to contradict experience, while the simple fact that radiation can warm a body without compensation would be hard to reconcile with the second law from Jeans's standpoint.[^363-12]
+In this book's translation: but I cannot agree to such an assumption. The grounds are two. All the thermodynamic consequences drawn so far in the theory of heat radiation, Kirchhoff's law among them, rest on the existence of an absolute state of equilibrium, “und ihnen allen würde der Boden entzogen, wenn man jene Annahme fallen ließe” (in this book's translation: and the ground would be cut from under all of them if that assumption were dropped). And, the pages add, no consequence of the proposition that such a final state exists has been found to contradict experience, while the simple fact that radiation can warm a body without compensation would be hard to reconcile with the second law from Jeans's standpoint.[^363-12]
 
 Which premise then fails? For Planck, one premise of the theorem of equal shares: that the probability of a state is proportional to the size of the small region in which it lies, however small the region is taken. For the stationary radiation this is not so:[^363-12]
 
@@ -712,7 +710,7 @@ In this book's translation: of course the element of action $h$ must also have a
 
 ### Consequence
 
-By Easter 1906 there were four answers in print to the infinite total. Rayleigh held that the law of equal shares fails in these extreme cases. Jeans held that it is true, that the ether never comes into equilibrium with matter, and that $h=0$. Planck held that equilibrium exists and that $h$ is finite, with a meaning still to be found. The fourth had been signed on 17 March 1905, four weeks before Rayleigh's first letter, by Einstein in Bern, whose paper takes the law of experiment as given and asks what its entropy says about light (§36.4).
+By Easter 1906 there were four answers in print to the infinite total. Rayleigh held that the law of equal shares fails in these extreme cases. Jeans held that it is true, that under experimental conditions the short waves of the ether are not in equilibrium with matter, and that $h=0$. Planck held that equilibrium exists and that $h$ is finite, with a meaning still to be found. The fourth had been signed on 17 March 1905, four weeks before Rayleigh's first letter appeared, by Einstein in Bern, whose paper takes the law of experiment as given and asks what its entropy says about light (§36.4).
 
 > **Question.** If the element of action has a meaning in electrodynamics, what is it, and what does the measured law say about the radiation itself?
 
@@ -757,7 +755,7 @@ $$
 
 Here $\beta$ is the constant in the exponent of Wien's formula, $k$ is the gas constant for one molecule, and $h$ is Planck's constant. The print writes $v$ and $v_0$ for the volumes, lg for the logarithm (the equations show that it is the natural one), $R/N$ for $k$, and gives only the first of the two forms. The second form is this book's identification: with $h=R\beta/N$ one has $\beta=h/k$. With $h=6.55\times10^{-27}$ erg s and $k=1.346\times10^{-16}$ erg per degree of (34.361), $h/k=4.866\times10^{-11}$ s degree, which is the $\beta$ that the paper quotes from Planck.[^364-5]
 
-*Premises.* (i) The observable properties of the radiation are fixed by the density $u_\nu$ at each frequency. (ii) The entropy is a sum over frequencies and over the parts of the volume. (iii) The density and the temperature lie in the range of Wien's formula, in $V_0$ and in $V$. (iv) The energy $E$, the frequency and the width of the band are the same in the two states. (v) $V$ is large against the cube of the wavelength, so that an entropy per unit volume has a meaning.
+*Premises.* (i) The observable properties of the radiation are fixed by the density $u_\nu$ at each frequency. (ii) The entropy is a sum over frequencies and over the parts of the volume. (iii) The density and the temperature lie in the range of Wien's formula, in $V_0$ and in $V$. (iv) The energy $E$, the frequency and the width of the band are the same in the two states. (v) $V$ is large against the cube of the wavelength, so that an entropy per unit volume has a meaning. (vi) Black radiation has the largest entropy for its energy, its entropy changes by $dE/T$ on reversible heating, and $\varphi$ is zero where $u_\nu$ is zero.
 
 Two of these premises limit the use of (36.181) more than their short form shows. By (iv) the passage from $V_0$ to $V$ is no compression by moving walls: a mirror that moves shifts the frequency of what it reflects, and the band would not stay at $\nu$. The two states are two equilibria that are compared, and nothing is said about a process that leads from one to the other. By (iii) the formula cannot be pushed to small $V$. At fixed energy the density in $V$ is $V_0/V$ times the density in $V_0$. In the terms of Planck's law, the mean number $\bar n$ of quanta in one vibration of the field grows in the same ratio. If $\bar n=0.001$ in $V_0$, then in a part of $V_0/10\,000$ it is 10, far outside Wien's range, where $\bar n$ is small against 1.
 
@@ -840,13 +838,13 @@ Section 5 of the paper remarks that in molecular theory the word “probability�
 
 In this book's translation: if it makes sense to speak of the probability of a state of a system, and if further each increase of entropy can be understood as a passage to a more probable state, then the entropy $S_1$ of a system is a function of the probability $W_1$ of its state at the moment.
 
-Take two systems that do not act on each other, with $S_1=\varphi_1(W_1)$ and $S_2=\varphi_2(W_2)$. Taken as one system they have $S=S_1+S_2=\varphi(W)$. Their states are independent events, so $W=W_1W_2$. (The letter $\varphi$ now names a function of a probability, as in the print, and no longer the entropy density of (36.182).) The print concludes that each of the three functions is $C\ln W$ plus a constant of its own, with one constant $C$:
+Take two systems that do not act on each other, with $S_1=\varphi_1(W_1)$ and $S_2=\varphi_2(W_2)$. Taken as one system they have $S=S_1+S_2=\varphi(W)$. Their states are independent events, so $W=W_1W_2$. (The letter $\varphi$ now names a function of a probability, as in the print, and no longer the entropy density of (36.182).) The print concludes that each of the three functions is $C\ln W$ plus a constant of its own, with one constant $C$, which is $k$ (below):
 
 $$
 \begin{gathered}
 \varphi(W_1W_2)\\
 =\varphi_1(W_1)+\varphi_2(W_2)\\
-\Longrightarrow\quad S-S_0=k\ln W .
+\Longrightarrow\quad S-S_0=C\ln W .
 \end{gathered}\tag{36.187}
 $$
 
@@ -889,8 +887,8 @@ that is, one need make no assumption about the law by which the molecules move.
 #### 6. The comparison
 
 <figure id="fig36-20" class="fig gallery">
-<a href="img/annalen-1905-p143-einstein.jpg"><img src="img/annalen-1905-p143-einstein.jpg" alt="Radiation of low density behaves “so, wie wenn” it consisted of independent quanta (p. 143)." width="927" height="1500"></a>
-<figcaption><strong>Fig. 36.20.</strong> Radiation of low density behaves “so, wie wenn” it consisted of independent quanta (p. 143). <a href="https://archive.org/details/sim_annalen-der-physik_1905_17_1/page/n154">Internet Archive</a></figcaption>
+<a href="img/annalen-1905-p143-einstein.jpg"><img src="img/annalen-1905-p143-einstein.jpg" alt="Monochromatic radiation of low density, in the range of Wien&#x27;s formula, behaves in its thermodynamics “so, wie wenn” it consisted of independent quanta (p. 143)." width="927" height="1500"></a>
+<figcaption><strong>Fig. 36.20.</strong> Monochromatic radiation of low density, in the range of Wien's formula, behaves in its thermodynamics “so, wie wenn” it consisted of independent quanta (p. 143). <a href="https://archive.org/details/sim_annalen-der-physik_1905_17_1/page/n154">Internet Archive</a></figcaption>
 </figure>
 
 Section 6 writes (36.181), in the print's letters, as
@@ -915,7 +913,7 @@ The sentence has three limits in it. It concerns small density, inside Wien's ra
 
 #### 7. What the comparison proves, and what it does not
 
-**What is proved**, under the premises (i) to (v): the number $(S-S_0)/k$, as a function of $V/V_0$, is the same as the logarithm of the probability that $E/h\nu$ independent points, each placed by chance in $V_0$, are all found in $V$.
+**What is proved**, under the premises (i) to (vi): the number $(S-S_0)/k$, as a function of $V/V_0$, is the same as the logarithm of the probability that $E/h\nu$ independent points, each placed by chance in $V_0$, are all found in $V$.
 
 **What is not proved** is listed here, with the premise that each step would need.
 
@@ -1012,7 +1010,7 @@ In this book's translation: if now monochromatic radiation (of sufficiently smal
 
 The words “so liegt es nahe” mark the place where a result on entropy ends and a hypothesis about single acts of emission and absorption begins. The hypothesis is not deduced from the result. It can be tested only by what it says about those acts.
 
-Historians differ on the strength of the argument. John D. Norton (2006) takes § 6 to be the center of the paper and reads its argument as a strong inductive one for light quanta at high frequencies; the cautious wording of § 6 Norton takes to be, presumably, temporary, since the introduction asserts the quanta outright.[^364-21] Enric Pérez and Antonio Gil, in a preprint of 2026, argue that the reasoning is ambiguous: it can be read as a statement about a fluctuation or as a comparison between equilibrium states, and they report no consensus on whether it is valid.[^364-22] The two readings that they separate are the premise named under “The reading of $W$” above.
+Historians differ on the strength of the argument. John D. Norton (2006) takes § 6 to be the center of the paper and reads its argument as a strong inductive one for light quanta at high frequencies; the cautious wording of § 6 Norton takes to be, presumably, temporary, since the introduction asserts the quanta outright; a footnote of Norton's adds that the caution may also reflect that the inference is inductive, so that a system not made of independent quanta could possibly, though not likely, show the same dependence of the entropy on the volume.[^364-21] Enric Pérez and Antonio Gil, in a preprint of 2026, argue that the reasoning is ambiguous: it can be read as a statement about a fluctuation or as a comparison between equilibrium states, and they report no consensus on whether it is valid.[^364-22] The two readings that they separate are the premise named under “The reading of $W$” above.
 
 Later in the chapter, Planck's law gives a fluctuation of the energy with two terms (36.421). The first of them is the one that independent quanta would give, and it is the one that remains in Wien's range.
 
@@ -1060,7 +1058,7 @@ The observed quantity is the charge per second as a function of $X$, divided by 
 | $-1{,}20$ | $-0{,}00138$ | $-0{,}91$ | $-0{,}000136$ |
 | $-2{,}50$ | $-0{,}00609$ | $-2{,}5$ | $-0{,}00463$ |
 
-A linear interpolation between neighboring lines (this book's) puts the change of sign near $-1{,}11$ volts for the carbon arc and near $-0{,}90$ volts for the zinc arc. These voltages are not the largest velocities. The curve becomes negative, so that charge flows the wrong way, and Lenard explains why: part of the light is reflected from the plate, falls on the second electrode, and drives electrons out of that one too.
+A linear interpolation between neighboring lines (this book's) puts the change of sign near $-1.11$ volts for the carbon arc and near $-0.90$ volts for the zinc arc. These voltages are not the largest velocities. The curve becomes negative, so that charge flows the wrong way, and Lenard explains why: part of the light is reflected from the plate, falls on the second electrode, and drives electrons out of that one too.
 
 The correction for reflected light is short, and it can be derived here in full. Let $Y(X)$ be what would be observed if no light were reflected. Lenard assumes that the reflected light produces at the other electrode the same effect in the reverse direction, weaker by a factor $\alpha$. A field that holds back the electrons of one plate drives on those of the other, so the reverse effect at potential $X$ is $\alpha$ times the direct effect at $-X$. Writing this for $X$ and for $-X$ gives
 
@@ -1082,7 +1080,7 @@ Y(X)\\
 \end{gathered}\tag{36.243}
 $$
 
-For a very strong retarding field $Y(-\infty)=0$ and $Y(+\infty)=1$, so (36.242) gives $U(-\infty)=-\alpha$. The last line of each table therefore measures $\alpha$: $0{,}00609$ for soot in the light of the carbon arc and $0{,}00463$ in the light of the zinc arc.[^365-5] The premise of (36.243) is that the second electrode responds like the first one. It is an assumption about the apparatus, and it is the reason why the small tail of the curve carries less weight than its main part.
+For a very strong retarding field $Y(-\infty)=0$ and $Y(+\infty)=1$, so (36.242) gives $U(-\infty)=-\alpha$. If the curve has reached these limits at $-2.5$ and $+2.5$ volts (this book's premise), the last line of each table measures $\alpha$: $0.00609$ for soot in the light of the carbon arc and $0.00463$ in the light of the zinc arc.[^365-5] If either limit is not yet reached there, the number in the last line, $-U(-2.5)=\alpha\,Y(+2.5)-Y(-2.5)$, is smaller than $\alpha$ and gives only a lower bound. The premise of (36.243) is that the second electrode responds like the first one. It is an assumption about the apparatus, and it is the reason why the small tail of the curve carries less weight than its main part.
 
 With this correction Lenard reads off the distribution of velocities. A definite largest velocity cannot be given, Lenard writes, but velocities above “2 Volt” hardly appear in any noticeable number in these experiments, while smaller velocities are found in very rapidly increasing proportion.[^365-6] Lenard's Table XVIII sorts the electrons released by the carbon arc from soot (C), platinum (Pt) and aluminum (Al) into classes of velocity, in units of $10^{7}$ cm/sec.[^365-7]
 
@@ -1094,7 +1092,7 @@ With this correction Lenard reads off the distribution of velocities. A definite
 | set free only with an accelerating force | 0,28 | 0,21 | 0,35 |
 | total as printed | 1,00 | 1,00 | 1,00 |
 
-The printed columns add to $0{,}999$, $1{,}015$ and $0{,}995$ (this book's addition). With $\varepsilon/\mu\approx10^{7}$, the value Lenard uses, the limits 4, 8 and 12 in (36.241) correspond to about $0{,}8$, $3{,}2$ and $7{,}2$ volts (this book's conversion).
+The printed columns add to $0.999$, $1.015$ and $0.995$ (this book's addition). With $\varepsilon/\mu\approx10^{7}$, the value Lenard uses, the limits 4, 8 and 12 in (36.241) correspond to about $0.8$, $3.2$ and $7.2$ volts (this book's conversion).
 
 #### 2. The finding about intensity
 
@@ -1102,7 +1100,7 @@ The result on which the later argument turns is in paragraph 25 of Lenard's pape
 
 *The measurement equation.* The voltage at which the electrometer stays at rest although light falls on the plate is read off; it is the point where the charge leaving $U$ is balanced by the charge arriving. Its value depends only on the shape of the curve $U(X)$. If all velocities grew with the intensity, this point would move.
 
-*The data.* Table X varies the intensity of the carbon arc by changing its current and its distance. The charge per second with a strong field, which serves as the measure of intensity, runs from $2{,}76\cdot10^{-10}$ down to $0{,}041\cdot10^{-10}$ coulomb per second, a ratio of 67; Lenard says about 70 to 1. The zero point goes from $-1{,}07$ to $-1{,}06$ volts and, in Lenard's words, is “nicht um 1 Proc. geändert”, not changed by 1 percent. With aluminum plates the intensity was varied about 1000 to 1 with no noticeable change. Lenard adds that the share of electrons with velocity above $1{,}06$ volts, only $0{,}0057$ of the total, is not raised by 5 percent when the intensity is multiplied by seventy.[^365-9]
+*The data.* Table X varies the intensity of the carbon arc by changing its current and its distance. The charge per second with a strong field, which serves as the measure of intensity, runs from $2.76\cdot10^{-10}$ down to $0.041\cdot10^{-10}$ coulomb per second, a ratio of 67; Lenard says about 70 to 1. The zero point goes from $-1.07$ to $-1.06$ volts and, in Lenard's words, is “nicht um 1 Proc. geändert”, not changed by 1 percent. With aluminum plates the intensity was varied about 1000 to 1 with no noticeable change. Lenard adds that the share of electrons with velocity above $1.06$ volts, only $0.0057$ of the total, is not raised by 5 percent when the intensity is multiplied by seventy.[^365-9]
 
 *The inference.* The distribution of velocities does not depend on the intensity of the light within the range tested.
 
@@ -1117,6 +1115,8 @@ Lenard draws a conclusion from the independence, and it is the opposite of the o
 In this book's translation: the sizes of the initial velocities are independent of the intensity of the light, and this latter result suggests that in the process of emission the light plays only a releasing role for motions which must then be present within the atoms of the body, permanently and at full speed.[^365-11]
 
 The reasoning is given in paragraph 28. If the light set a part of the atom swinging by resonance until an electron flew off, the excess energy of the electron would be gathered in the last half or whole swing. A stronger wave exerts a stronger force, so that excess, Lenard argues, “müsste also mit der Lichtintensität steigen”, would have to grow with the intensity. Since it does not, a simple resonance does not suffice. There remain, Lenard writes, more complicated conditions of motion inside the body, and besides them “die bis auf weiteres näher scheinende Vorstellung”, the idea that for the present seems closer to hand, that the velocities do not come from the energy of the light at all.[^365-12] In a wave theory the force of the wave grows as the square root of its intensity, so a 67-fold intensity means a force about 8 times as large. That factor is this book's illustration of the premise, and what it does to the velocity depends on the model of the atom.
+
+Paragraph 28 gives a second reason, from the size of the velocities. Velocities of “3 Volt”, which Lenard names for aluminum, contradict the assumption that they come from half a light oscillation, or from several, of ordinary intensity, because “Spannungsdifferenzen von 3 Volt kommen in solchem Licht nicht vor”, potential differences of 3 volts do not occur in such light (this book's translation).[^365-12] Lenard adds that the velocity component normal to the plate was not found clearly changed when the component of the light's electric force in that direction was reduced to zero. Pages 169 and 170 are the pages that Einstein cites in 1905 for the difficulties of the continuous picture (part 6).
 
 Lenard's reading is a coherent answer to the data. It explains why intensity does not matter: the speed is decided inside the atom before the light arrives. What it does not give by itself is a rule for how the speed depends on the light that releases it.
 
@@ -1164,13 +1164,13 @@ Why the first exception needs intense light can be made precise (modern). Let qu
 
 $$1-e^{-r\tau}\le r\tau ,\tag{36.247}$$
 
-the inequality following from $e^{-x}\ge 1-x$. The rate of first absorptions is proportional to $r$, so the rate of acts that use two quanta is at most $r\cdot r\tau$. It grows with the square of the intensity and is small against the one-quantum rate when $r\tau\ll1$. This is a consequence of the model of random independent arrivals; the paper states the exception without it.
+the inequality following from $e^{-x}\ge 1-x$. The rate of first absorptions is proportional to $r$, so the rate of acts that use two quanta is at most $r\cdot r\tau$. When $r\tau\ll1$ it is close to $r^2\tau$: it then grows with the square of the intensity and is small against the one-quantum rate. This is a consequence of the model of random independent arrivals; the paper states the exception without it.
 
 #### 6. Light that drives electrons out of a solid
 
 Section 8 opens with the difficulty that the usual picture meets. The assumption that the energy of light is spread continuously over the space it passes through runs into especially great difficulties, Einstein writes, when one tries to explain the photoelectric phenomena, and these difficulties are set out “in einer bahnbrechenden Arbeit von Hrn. Lenard”, in a pioneering paper by Mr. Lenard.[^365-16] The quanta of light enter the surface layer of the body, and their energy turns at least in part into kinetic energy of electrons. The simplest picture, the paper says, is that a light quantum gives its whole energy to a single electron; “wir wollen annehmen, daß dies vorkomme”, let us assume that this happens. It is not excluded that electrons take up only a part.
 
-Now count the energy of one electron. It starts inside the body and receives $h\nu$. On its way to the surface it may lose some energy, $L\ge0$. To get out it must do a certain work, and the least work needed, which is characteristic of the body, is called $P$. Its kinetic energy outside is $h\nu-L-W$ with $W\ge P$, and therefore never more than
+Now count the energy of one electron. It starts inside the body and receives $h\nu$. Its own energy before that, the thermal motion inside the body, is neglected; this is this book's premise, and the paper of 1906 sets that energy aside in a footnote (§36.6). On its way to the surface it may lose some energy, $L\ge0$. To get out it must do a certain work, $W$. The paper speaks of a work $P$, characteristic of the body, that each electron has to do; here $P$ is taken to be the least such work (this book's reading). Its kinetic energy outside is $h\nu-L-W$ with $W\ge P$, and therefore never more than
 
 $$K_{\max}=h\nu-P.\tag{36.248}$$
 
@@ -1184,13 +1184,13 @@ The smallest potential that just stops every electron is therefore given by
 
 $$\varepsilon\,\Pi=h\nu-P.\tag{36.250}$$
 
-The premises are these. One quantum goes to one electron, and at the surface it goes over whole. $P$ is the least work needed to get out. The electrodes are such that only the perpendicular motion matters. $\Pi$ is the whole potential difference that the electron passes, including any difference between the two surfaces themselves. And no electron takes up two quanta, which is the condition of part 5 again. No property of the wave enters, and in particular no intensity.
+The premises are these. One quantum goes to one electron, and at the surface it goes over whole. The electron has no energy of its own that counts before it takes up the quantum. $P$ is the least work needed to get out. The electrodes are such that only the perpendicular motion matters. $\Pi$ is the whole potential difference that the electron passes, including any difference between the two surfaces themselves. And no electron takes up two quanta, which is the condition of part 5 again. No property of the wave enters, and in particular no intensity.
 
 Einstein prefers the formula per gram-equivalent of electricity. Multiply (36.250) by the number $N$ of molecules in a gram-molecule, write $F=N\varepsilon$ for the charge of one gram-equivalent, which the paper calls $E$, and $P'=NP$. Since $Nh\nu=R\beta\nu$,
 
 $$\Pi\,F=R\beta\nu-P'.\tag{36.251}$$
 
-With $F=9{,}6\cdot10^{3}$ in electromagnetic c.g.s. units, “so ist $\Pi\,.\,10^{-8}$ das Potential in Volts”, $\Pi\cdot10^{-8}$ is the potential in volts that the body takes on when lit in a vacuum.[^365-17]
+With $F=9.6\cdot10^{3}$ in electromagnetic c.g.s. units, “so ist $\Pi\,.\,10^{-8}$ das Potential in Volts”, $\Pi\cdot10^{-8}$ is the potential in volts that the body takes on when lit in a vacuum.[^365-17]
 
 #### 7. The straight line
 
@@ -1204,13 +1204,13 @@ $$\nu_0=\frac{P}{h},\tag{36.253}$$
 
 and light of lower frequency sets no electron free by this mechanism, however intense it is, as long as one electron takes one quantum. Einstein states the first part of this: “Ist die abgeleitete Formel richtig, so muß $\Pi$, als Funktion der Frequenz des erregenden Lichtes in kartesischen Koordinaten dargestellt, eine Gerade sein, deren Neigung von der Natur der untersuchten Substanz unabhängig ist.”[^365-18] In this book's translation: if the formula derived is right, $\Pi$, shown in Cartesian coordinates as a function of the frequency of the exciting light, must be a straight line whose slope does not depend on the nature of the substance examined.
 
-This is a prediction of 1905. The paper brings no measurement that tests it. With the constants printed in the paper, the slope $R\beta/F$ is $4{,}21\cdot10^{-15}$ volt seconds. The value of $h/e$ fixed today is $4{,}136\cdot10^{-15}$ volt seconds, which is smaller by a factor $1{,}018$ (later knowledge).
+This is a prediction of 1905. The paper brings no measurement that tests it. With the constants printed in the paper, the slope $R\beta/F$ is $4.21\cdot10^{-15}$ volt seconds. The value of $h/e$ fixed today is $4.136\cdot10^{-15}$ volt seconds, which is smaller by a factor $1.018$ (later knowledge).
 
-One point about the intercept is better understood now (later knowledge). The voltage that the experimenter applies is not the potential difference $\Pi$ between the points just outside the two surfaces. Two different metals in contact acquire a potential difference of their own, equal to the difference of their works $\Phi$ per electron. Let $\Phi_e$ belong to the lit plate and $\Phi_c$ to the collecting electrode. The electron climbs $e\Pi=eV+\Phi_c-\Phi_e$, where $V$ is the applied retarding voltage, and (36.250) with $P=\Phi_e$ gives
+One point about the intercept is better understood now (later knowledge). The voltage that the experimenter applies is not the potential difference $\Pi$ between the points just outside the two surfaces. Two different metals in contact acquire a potential difference of their own, equal to the difference of their works $\Phi$ per electron divided by the charge $e$. Let $\Phi_e$ belong to the lit plate and $\Phi_c$ to the collecting electrode. The electron climbs $e\Pi=eV+\Phi_c-\Phi_e$, where $V$ is the applied retarding voltage, and (36.250) with $P=\Phi_e$ gives
 
 $$eV=h\nu-\Phi_c.\tag{36.254}$$
 
-The work of the emitting metal has dropped out, and the measured intercept belongs to the collector. The slope is untouched. The relation (36.254) presumes that the applied voltage is measured between the two metals by a circuit joining them, and it neglects the thermal spread of the electrons inside the metal, which at room temperature blurs the cut by amounts of the order of $kT$, about $0{,}03$ electron volt.
+The work of the emitting metal has dropped out, and the measured intercept belongs to the collector. The slope is untouched. The relation (36.254) presumes that the applied voltage is measured between the two metals by a circuit joining them, and it neglects the thermal spread of the electrons inside the metal, which at room temperature blurs the cut by amounts of the order of $kT$, about $0.03$ electron volt.
 
 
 <figure id="fig36-25" class="fig drawn">
@@ -1219,19 +1219,19 @@ The work of the emitting metal has dropped out, and the measured intercept belon
 </figure>
 #### 8. The one number
 
-The paper gives one numerical check. “Um zunächst zu sehen, ob die abgeleitete Beziehung der Größenordnung nach mit der Erfahrung übereinstimmt”, to see first whether the relation agrees with experience in order of magnitude, Einstein sets $P'=0$, takes $\nu=1{,}03\cdot10^{15}$, “corresponding to the limit of the solar spectrum toward the ultraviolet”, and $\beta=4{,}866\cdot10^{-11}$. “Wir erhalten $\Pi\,.\,10^{7}=4{,}3$ Volt, welches Resultat der Größenordnung nach mit den Resultaten von Hrn. Lenard übereinstimmt.” The result, 4,3 volts, agrees in order of magnitude with Lenard's results.[^365-19]
+The paper gives one numerical check. “Um zunächst zu sehen, ob die abgeleitete Beziehung der Größenordnung nach mit der Erfahrung übereinstimmt”, to see first whether the relation agrees with experience in order of magnitude, Einstein sets $P'=0$, takes $\nu=1.03\cdot10^{15}$, “corresponding to the limit of the solar spectrum toward the ultraviolet”, and $\beta=4.866\cdot10^{-11}$. “Wir erhalten $\Pi\,.\,10^{7}=4{,}3$ Volt, welches Resultat der Größenordnung nach mit den Resultaten von Hrn. Lenard übereinstimmt.” The result, 4,3 volts, agrees in order of magnitude with Lenard's results.[^365-19]
 
-The printed $10^{7}$ is a slip for $10^{-8}$. The arithmetic (this book's), with $R=8{,}31\cdot10^{7}$, is
+The printed $10^{7}$ is a slip for $10^{-8}$. The arithmetic (this book's), with $R=8.31\cdot10^{7}$, is
 
 $$
 \begin{gathered}
 \Pi\cdot10^{-8}\\
-=\frac{\begin{gathered}8{,}31\cdot10^{7}\times4{,}866\cdot10^{-11}\\ \times1{,}03\cdot10^{15}\end{gathered}}{9{,}6\cdot10^{3}}\times10^{-8}\\
-=4{,}34\ \text{volts}.
+=\frac{\begin{gathered}8.31\cdot10^{7}\times4.866\cdot10^{-11}\\ \times1.03\cdot10^{15}\end{gathered}}{9.6\cdot10^{3}}\times10^{-8}\\
+=4.34\ \text{volts}.
 \end{gathered}
 $$
 
-How close is this to the experiments? Since $P'$ has been set to zero, $4{,}34$ volts is the largest stopping potential that light of this frequency can give; a real metal gives less. Lenard's zero points lie near 1 volt and velocities above “2 Volt” hardly appear. The computed bound is therefore about 2 times the second figure and about 4 times the first, which is agreement in the power of ten and no more. Lenard's Table XVIII has a small share, $0{,}004$ for aluminum, in the class from $3{,}2$ to $7{,}2$ volts, and the table does not say whether any of those electrons exceed $4{,}34$ volts. Moreover the frequency in (36.251) is not one that Lenard measured. The comparison tests an order of magnitude. It does not test the straight line.
+How close is this to the experiments? Since $P'$ has been set to zero, $4.34$ volts is the largest stopping potential that light of this frequency can give; a real metal gives less. Lenard's zero points lie near 1 volt, and on the curve for the carbon arc velocities above “2 Volt” hardly appear; for aluminum Lenard names velocities of “3 Volt”.[^365-12] The computed bound is therefore about 4 times the first figure, 2 times the second and $1.4$ times the third, which is agreement in the power of ten and no more. Lenard's Table XVIII has a small share, $0.004$ for aluminum, in the class from $3.2$ to $7.2$ volts, and the table does not say whether any of those electrons exceed $4.34$ volts. Moreover the frequency in (36.251) is not one that Lenard measured. The comparison tests an order of magnitude. It does not test the straight line.
 
 #### 9. Intensity and number
 
@@ -1264,7 +1264,7 @@ The paper turns the argument around. When electrons strike a body and make it sh
 
 $$\Pi F+P'\ge R\beta\nu ,\tag{36.257}$$
 
-where $\Pi$ is now the voltage through which the electrons have been accelerated. For the substances that Lenard had studied, Einstein notes, $\Pi F$ (the print has “PE”, a slip for “$\Pi E$”) is always much larger than $R\beta\nu$, since the voltage needed to produce just visible light amounts in some cases to several hundred and in others to thousands of volts; so the energy of one electron is used to make many quanta.[^365-21] The table that the paper cites runs from 300 volts to about 6000 volts.[^365-22] For visible light of $6\cdot10^{14}$ vibrations a second the right side of (36.257) corresponds to about $2{,}5$ volts, so even the smallest threshold is about 120 times as large (this book's numbers). The inequality is satisfied with a wide margin, and for that reason it tests little.
+where $\Pi$ is now the voltage through which the electrons have been accelerated. For the substances that Lenard had studied, Einstein notes, $\Pi F$ (the print has “PE”, a slip for “$\Pi E$”) is always much larger than $R\beta\nu$, since the voltage needed to produce just visible light amounts in some cases to several hundred and in others to thousands of volts; so the energy of one electron is used to make many quanta.[^365-21] The table that the paper cites runs from 300 volts to about 6000 volts.[^365-22] For visible light of $6\cdot10^{14}$ vibrations a second the right side of (36.257) corresponds to about $2.5$ volts, so even the smallest threshold is about 120 times as large (this book's numbers). The inequality is satisfied with a wide margin, and for that reason it tests little.
 
 #### 11. Ionization of a gas
 
@@ -1277,9 +1277,9 @@ In section 9 the premise is that each absorbed quantum of ultraviolet light ioni
 
 $$R\beta\nu\ge J.\tag{36.258}$$
 
-Lenard had found the longest wavelength that still acts on air to be about $1{,}9\cdot10^{-5}$ cm. This gives $R\beta\nu=6{,}4\cdot10^{12}$ erg, or $6{,}65$ volts (the second figure is this book's). So $J$ is at most $6{,}4\cdot10^{12}$. Einstein obtains a second upper limit from the voltages at which dilute gases become ionized. According to J. Stark, the smallest measured for air, at platinum anodes, is about 10 volts, which gives for $J$ the upper limit $9{,}6\cdot10^{12}$, “welche nahezu gleich der eben gefundenen ist”, nearly equal to the one just found. A footnote adds that inside the gas the ionization voltage for negative ions is five times larger.[^365-23]
+According to measurements of Lenard, writes Einstein, the longest wavelength that still acts on air is about $1.9\cdot10^{-5}$ cm. This gives $R\beta\nu=6.4\cdot10^{12}$ erg, or $6.65$ volts (the second figure is this book's). So $J$ is at most $6.4\cdot10^{12}$. Einstein obtains a second upper limit from the voltages at which dilute gases become ionized. According to J. Stark, the smallest measured for air, at platinum anodes, is about 10 volts, which gives for $J$ the upper limit $9.6\cdot10^{12}$, “welche nahezu gleich der eben gefundenen ist”, nearly equal to the one just found. A footnote adds that inside the gas the ionization voltage for negative ions is five times larger.[^365-23]
 
-It is worth seeing exactly what this comparison shows. Both numbers are upper limits on $J$. Any value of $J$ up to $6{,}4\cdot10^{12}$ satisfies both at once, and two upper limits that differ by a factor $1{,}50$ cannot confirm or refute each other (this book's remark). The sharp test is the one that the paper proposes next and says it holds to be of great importance. Let $A$ be the amount of light absorbed, in ergs, and $j$ the number of gram-molecules ionized. If each absorbed quantum ionizes one molecule, then $A/h\nu$ molecules are ionized, and dividing by $N$,
+It is worth seeing exactly what this comparison shows. Both numbers are upper limits on $J$. Any value of $J$ up to $6.4\cdot10^{12}$ satisfies both at once, and two upper limits that differ by a factor $1.50$ cannot confirm or refute each other (this book's remark). The sharp test is the one that the paper proposes next and says it holds to be of great importance. Let $A$ be the amount of light absorbed, in ergs, and $j$ the number of gram-molecules ionized. If each absorbed quantum ionizes one molecule, then $A/h\nu$ molecules are ionized, and dividing by $N$,
 
 $$j=\frac{A}{R\beta\nu}.\tag{36.259}$$
 
@@ -1289,9 +1289,9 @@ The relation must hold, the paper says, for every gas that at that frequency has
 
 The three sections turn one premise into three kinds of relation. For excited light it yields the known rule of Stokes and its exceptions. For electrons it yields a formula with no intensity in it, which agrees with what Lenard had found about intensity and with the size of the velocities in order of magnitude, and it yields a straight line, stated as a prediction and not drawn from data. For gases it yields a count, one molecule per quantum, offered as a test. None of these establishes that light in free space consists of quanta. Each concerns the act in which light is absorbed or emitted, and a theory could put the portions into the matter and leave the light a wave.
 
-Lenard's reading was available to anyone who preferred it, and Lenard kept a distance from Einstein's. The two men exchanged letters. On 16 November 1905 Einstein thanked Lenard for a paper, studied, Einstein wrote, “mit demselben Gefühl der Bewunderung”, with the same feeling of admiration as the earlier works. On 5 June 1909 (one historian gives 5 May) Lenard wrote from Heidelberg that the letter of 1905 still lay on Lenard's desk, and, about their “verschiedenen Auffassungen über die lichtelektrischen Geschwindigkeiten”, their different views of the photoelectric velocities: “Ich glaube nämlich, wir haben beide in gewissem Sinne recht”, I believe that we are both right in a certain sense.[^365-25] One later fact, from outside the time of this section, is documented: Lenard, in the words of the biography on the Nobel Prize site, “became a convinced member of Hitler's National Socialist Party and maintained unreserved adherence to it”.[^365-26]
+The paper of 1905 did not remove Lenard's reading, in which the light only releases motions that are already there. Einstein and Lenard exchanged letters. On 16 November 1905 Einstein thanked Lenard for a paper, studied, Einstein wrote, “mit demselben Gefühl der Bewunderung”, with the same feeling of admiration as the earlier works. On 5 June 1909 (one historian gives 5 May) Lenard wrote from Heidelberg that the letter of 1905 still lay on Lenard's desk, and, about their “verschiedenen Auffassungen über die lichtelektrischen Geschwindigkeiten”, their different views of the photoelectric velocities: “Ich glaube nämlich, wir haben beide in gewissem Sinne recht”, I believe that we are both right in a certain sense.[^365-25] One later fact, from outside the time of this section, is documented: Lenard, in the words of the biography on the Nobel Prize site, “became a convinced member of Hitler's National Socialist Party and maintained unreserved adherence to it”.[^365-26]
 
-The formula traveled to other experiments. Johannes Stark, whose figure for air the paper had used, applied the elementary relation between energy and frequency to the light of fast-moving atoms in discharge tubes, and in a footnote of 1907 says to have found afterwards that Einstein had applied a similar line of thought to the photoelectric rays. In 1908 Stark wrote: “Durch die vorliegenden Beobachtungen scheint eine erste direkte experimentelle Bestätigung der Lichtquantenhypothese gewonnen zu sein.” A first direct experimental confirmation of the hypothesis of light quanta seems to have been gained by the present observations (this book's translation). In the same paper Stark credits the hypothesis to Planck and holds that one need not postulate a discontinuous structure for the radiant energy that streams through the ether.[^365-27] That is a reading of the portions as a property of the emitting matter, the reading that the three sections of 1905 cannot by themselves exclude. In a paper printed on 1 September 1909, before the meeting at Salzburg, Stark took the further step for X rays: if energy passes to single electrons by the quantum law, the paper argues, then X rays consist of single quanta that travel in single directions. It proposes a test and leaves the decision to experiment.[^365-28]
+The same relation appears in other experiments. Johannes Stark, whose figure for air the paper had used, applied the elementary relation between energy and frequency to the light of fast-moving atoms in discharge tubes, and in a footnote of 1907 says to have found afterwards that Einstein had applied a similar line of thought to the photoelectric rays. In 1908 Stark wrote: “Durch die vorliegenden Beobachtungen scheint eine erste direkte experimentelle Bestätigung der Lichtquantenhypothese gewonnen zu sein.” A first direct experimental confirmation of the hypothesis of light quanta seems to have been gained by the present observations (this book's translation). In the same paper Stark credits the hypothesis to Planck, adds that Einstein had early pointed out its theoretical and experimental importance in several papers, and holds that one need not postulate a discontinuous structure for the radiant energy that streams through the ether.[^365-27] That is a reading of the portions as a property of the emitting matter, the reading that the three sections of 1905 cannot by themselves exclude. In a paper printed on 1 September 1909, before the meeting at Salzburg, Stark took the further step for X rays and came, as the paper says, by another way to the same conclusion as Einstein: if energy passes to single electrons by the quantum law, the radiation itself is made of separate quanta. The paper then sets this hypothesis, in which each quantum travels in one direction, beside that of waves in the ether, proposes a test and leaves the decision to experiment.[^365-28]
 
 The premises of part 4 leave one matter open. They use the portion $h\nu$ that the radiation law supplies, while the theory from which Planck's constant came had treated the energy of the resonator, not of the light. The next section returns to that theory a year later, in March 1906, and asks what it must assume.
 
@@ -1385,7 +1385,7 @@ $$
 
 With (33.421) this is (36.1). ∎
 
-The small deficit, the factor $(n-1)/n$, belongs to the shell formula; the canonical integral of the print's (4) gives $\bar H=nkT$ for every $n$.
+The small deficit, the factor $(n-1)/n$, belongs to the shell formula; the canonical integral, the first formula of part 3 (the print's (4)), gives $\bar H=nkT$ for every $n$.
 
 *From the print's (4) to the shell* (this book's proof for resonators). The print passes from the first formula of part 3 to the second with the words that one easily sees it. For $n$ resonators the two can be compared exactly. In the variables $E_\alpha$, and up to constant factors that are the same in both, the integral in (4) is $(kT)^n$ and $\bar H=nkT$, so
 
@@ -1475,7 +1475,7 @@ The argument before the word “müssen” runs in one direction. It shows that 
 
 *Theorem* (modern). Suppose that the states of one resonator have a weight $\mu$, a positive measure on the energies $E\ge E_{\min}$ that does not depend on the temperature; that at temperature $T$ the chance of an energy is proportional to $e^{-E/kT}d\mu(E)$; that $Z(s)=\int e^{-sE}d\mu(E)$ is finite for every $s>0$; and that the mean energy is $E_0+\varepsilon/(e^{\varepsilon s}-1)$, with $s=1/kT$ and a constant $E_0$, for every $s>0$. Then $\mu$ consists of equal weights at the energies $E_0+n\varepsilon$, $n=0,1,2,\dots$, and of nothing else.
 
-*Proof.* For $s>0$ the integral may be differentiated under the sign, because $\mu$ lives on energies bounded below, and the mean energy is $-d\ln Z/ds$. Integrating $-d\ln Z/ds=E_0+\varepsilon/(e^{\varepsilon s}-1)$ gives $\ln Z=-E_0s-\ln(1-e^{-\varepsilon s})+\ln C$ with a constant $C>0$. So
+*Proof.* For $s>0$ the integral may be differentiated under the sign, because $\mu$ lives on energies bounded below and $Z$ is finite also at $s/2$; the mean energy is $-d\ln Z/ds$. Integrating $-d\ln Z/ds=E_0+\varepsilon/(e^{\varepsilon s}-1)$ gives $\ln Z=-E_0s-\ln(1-e^{-\varepsilon s})+\ln C$ with a constant $C>0$. So
 
 $$
 \begin{aligned}
@@ -1505,17 +1505,17 @@ The restriction, the paper goes on, involves a second assumption, because it con
 
 In this book's translation: although Maxwell's theory is not applicable to elementary resonators, the *mean* energy of an elementary resonator in a space of radiation is nevertheless equal to the one that is calculated by means of Maxwell's theory of electricity.
 
-This would be plausible without more, the paper says, if $\varepsilon$ were small against $\bar E_\nu$ in all observed parts of the spectrum, and it is not: in Wien's range the element exceeds the mean energy many times.[^366-5] The balance of the two couplings in §36.1, (36.10), was proved for a resonator whose energy takes all values and obeys an equation of motion. A resonator that jumps has no such equation here. The paper keeps the relation as a postulate. It does not remove the contradiction.
+This would be plausible without more, the paper says, if $\varepsilon$ were small against $\bar E_\nu$ in all observed parts of the spectrum, and it is not: in Wien's range the element exceeds the mean energy many times.[^366-5] The balance of the two couplings in §36.1, (36.10), was proved in a model of a resonator whose energy takes all values and obeys an equation of motion. A resonator that jumps has no such equation here. The paper keeps the relation as a postulate. It does not remove the contradiction.
 
 Its verdict is not that Planck's theory is false:[^366-7]
 
 > “Die vorstehenden Überlegungen widerlegen nach meiner Meinung durchaus nicht die Plancksche Theorie der Strahlung; sie scheinen mir vielmehr zu zeigen, daß Hr. Planck in seiner Strahlungstheorie ein neues hypothetisches Element — die Lichtquantenhypothese — in die Physik eingeführt hat.”
 
-In this book's translation: the foregoing considerations do not, in my opinion, at all refute Planck's theory of radiation; they seem to me rather to show that Planck introduced into physics, in this theory of radiation, a new hypothetical element, the hypothesis of light quanta. What the sentence names by that word is what the paper has just stated: energies of resonators in whole multiples, changed by absorption and emission. It does not assert that light in empty space consists of separate quanta.
+In this book's translation: the foregoing considerations do not, in my opinion, at all refute Planck's theory of radiation; they seem to me rather to show that Planck introduced into physics, in this theory of radiation, a new hypothetical element, the hypothesis of light quanta. What the paper means by that word it says on its first page: light of frequency $\nu$ can be absorbed and emitted only in such quanta; for Planck's resonators this is the condition just stated. That definition speaks of absorption and emission. It does not say how light is made up on its way through empty space.
 
 #### 8. A prediction about two metals
 
-Section 2 draws a consequence that can be measured. The metals, ordered by their sensitivity to the photoelectric effect, form Volta's series of contact potentials, the more electropositive the more sensitive.[^366-8] The paper assumes that the forces that make the contact potential sit at the surface between metal and gas, not between metal and metal. If $V_1$ and $V_2$ are the potential differences of two metals against the gas, then in contact the two metals show the Volta difference $V_1-V_2$ between the points of the gas next to them.[^366-9] To take the unit of negative electricity out of a metal into the gas costs a work equal to $V$.
+Section 2 draws a consequence that can be measured. The metals, ordered by their sensitivity to the photoelectric effect, form Volta's series of contact potentials, the more electropositive the more sensitive.[^366-8] The paper assumes that the forces that make the contact potential sit at the surface between metal and gas, not between metal and metal. If $V_1$ and $V_2$ are the potential differences of two metals against the gas, then in contact the two metals show the Volta difference $V_1-V_2$ between the points of the gas next to them.[^366-9] The formula below writes $V_{12}$ for $V_2-V_1$, the same difference with the opposite sign. To take the unit of negative electricity out of a metal into the gas costs a work equal to $V$.
 
 With the light quantum hypothesis a light can then remove an electron, of charge $\varepsilon$, only if its “Lichtquant” is at least $V\varepsilon$: $V\varepsilon\le(R/N)\beta\nu$, or $V\le(R/A)\beta\nu$, where $A$ is the charge of one gram-molecule of a univalent ion.[^366-10] (On these pages $\varepsilon$ is a charge, not the energy element.) The paper adds an assumption that it calls very plausible: that some of the absorbing electrons can leave as soon as the quantum exceeds $V\varepsilon$. A footnote sets the thermal energy of the electrons aside. Then $V=(R/A)\beta\nu$ with $\nu$ the lowest frequency that acts, and for two metals[^366-11]
 
@@ -1541,7 +1541,9 @@ A letter of July 1907 shows where Planck then stood. To Einstein, on 6 July 1907
 
 > “Ich suche die Bedeutung des elementaren Wirkungsquantums nicht im Vakuum, sondern an der Stelle der Absorption u. Emission, und nehme an, dass die Vorgänge im Vakuum durch die Maxwell'schen Gleichungen *genau* dargestellt werden.”
 
-In this book's translation: I look for the meaning of the elementary quantum of action not in the vacuum but at the place of absorption and emission, and assume that the processes in the vacuum are represented exactly by Maxwell's equations. The letter and the paper of 1906 agree that a quantum appears at absorption and emission. They differ about the space between: the paper of 1905 had supposed quanta there too, and Planck assumes that Maxwell's equations hold there exactly. Two years later they speak in one room (§36.9). Before that, Lorentz tries the other way: with the most general mechanics then available, and without any element, what law must the radiation obey?
+In this book's translation: I look for the meaning of the elementary quantum of action not in the vacuum but at the place of absorption and emission, and assume that the processes in the vacuum are represented exactly by Maxwell's equations. In a second printing the passage goes on: “Wenigstens sehe ich noch keinen zwingenden Grund, von dieser Annahme, die mir einstweilen die einfachste scheint … abzugehen.” At least I see as yet no compelling reason to give up this assumption, which for the time being seems to me the simplest (this book's translation).[^366-12]
+
+The letter and the paper of 1906 agree that a quantum appears at absorption and emission. They differ about the space between: the paper of 1905 had supposed quanta there too, and Planck assumes that Maxwell's equations hold there exactly. Two years later they speak in one room (§36.9). Before that, Lorentz tries the other way: with general mechanics, and without any element, what law must the radiation obey?
 
 ## 36.7 Rome, 8 April, to Leiden, 19 July 1908. The only tenable theory
 
@@ -1552,7 +1554,7 @@ In this book's translation: I look for the meaning of the elementary quantum of 
 <figcaption><strong>Fig. 36.29.</strong> Rome, where Lorentz spoke in April 1908: the Forum, not the hall of the congress. Photochrom of the 1890s. <a href="https://www.loc.gov/pictures/item/2001700944/">Library of Congress</a></figcaption>
 </figure>
 
-On 8 April 1908 Hendrik Antoon Lorentz addressed the Fourth International Congress of Mathematicians in Rome. Lorentz, born at Arnhem on 18 July 1853, had held a chair of theoretical physics at Leiden since 1878.[^367-1] The subject in Rome was the partition of energy between ponderable matter and the ether, as far as it is brought about by the emission and absorption of heat radiation and light. The printed lecture appeared in the proceedings of the congress in 1909.[^367-2]
+On 8 April 1908 Hendrik Antoon Lorentz addressed the Fourth International Congress of Mathematicians in Rome. Lorentz, born at Arnhem on 18 July 1853, had held a chair of theoretical physics at Leiden since 1878.[^367-1] The subject in Rome was the partition of energy between ponderable matter and the ether, as far as it is brought about by the emission and absorption of heat radiation and light. The lecture was printed at Rome in 1908 and, with an added note, in the proceedings of the congress, dated 1909.[^367-2]
 
 The field had two laws. Planck's formula fit the measurements and rested on elements of energy. The law of equal shares, $8\pi kT\lambda^{-4}$, followed from the count of modes, (36.70); it agreed with experiment at long waves only, and gave no finite total. Jeans held that it is nevertheless the true law of equilibrium, and that no experiment on short waves has reached equilibrium (§36.3). Jeans had already applied statistical mechanics to matter and ether together. Matter contains electrons, which emit and absorb, and one might hope that a closer account of them would change the result. Does the law still follow when molecules, electrons and ether are treated as one system, with the electron theory written out?
 
@@ -1560,8 +1562,8 @@ The field had two laws. Planck's formula fit the measurements and rested on elem
 
 
 <figure id="fig36-30" class="fig gallery">
-<a href="img/lorentz-1898.jpg"><img src="img/lorentz-1898.jpg" alt="Hendrik Antoon Lorentz in 1898." width="670" height="958"></a>
-<figcaption><strong>Fig. 36.30.</strong> Hendrik Antoon Lorentz in 1898. <a href="https://commons.wikimedia.org/wiki/File:Hendrik_Lorentz_-_Onze_Hoogleeraren_(1898).jpg">Wikimedia Commons</a></figcaption>
+<a href="img/lorentz-1898.jpg"><img src="img/lorentz-1898.jpg" alt="Hendrik Antoon Lorentz, from a book of 1898." width="670" height="958"></a>
+<figcaption><strong>Fig. 36.30.</strong> Hendrik Antoon Lorentz, from a book of 1898. <a href="https://commons.wikimedia.org/wiki/File:Hendrik_Lorentz_-_Onze_Hoogleeraren_(1898).jpg">Wikimedia Commons</a></figcaption>
 </figure>
 ### Work
 
@@ -1612,7 +1614,7 @@ F(\lambda,T)=\frac{16\pi\alpha T}{3\lambda^4}\\
 \end{gathered}\tag{36.362}
 $$
 
-The first form is the print's (16). The second is the law of §36.2.
+The first form is the print's (16). The second is the law of §36.2. For long waves, Lorentz's own earlier calculation with the free electrons in a thin metal plate had given the same formula (§36.2).[^367-22]
 
 *Premises.* The canonical ensemble describes the single body and its ether. The system can be given Hamilton's form. The box is large compared with the wavelength. The magnetic energy of the free ether equals its electric energy; this step is needed because the magnetic terms mix the velocities of field and electrons, so that (36.361) was applied to the electric terms only.
 
@@ -1702,12 +1704,12 @@ Only the absorption of the cold body enters. For soot, with $A$ near 1, a body a
 
 *Premises.* Kirchhoff's law holds at the visible wavelengths with the function of equal shares. The absorption $A$ is the one observed with the body cold; that soot absorbs visible light almost wholly is common observation. The measured value 0.99999 belongs to another body, the black body of the Breslau experiments, and serves against Lorentz's defense. The first premise is what an escape of Jeans's kind denies: if matter and ether are not in equilibrium at visible wavelengths, the function of equal shares need not govern what a body emits. So (36.365), taken alone, decides against equal shares in equilibrium. Whether slow exchange can carry the explanation is the next question (part 8).
 
-The size of the gap can be stated with the constants (34.361) and $c=3\cdot10^{10}$ cm/s. At 0.5 µ, $h\nu/kT$ is 97 at 300 degrees and 17.2 at 1700. Planck's formula gives for the ratio of the two black-body values about $e^{-80}$, that is $2\cdot10^{-35}$, where equal shares give 0.18.
+The size of the gap can be stated with the constants (34.361) and $c=3\cdot10^{10}$ cm/s. At 0.5 µ, $h\nu/kT$ is 97 at 300 degrees and 17.2 at 1700. Planck's formula gives for the ratio of the two black-body values about $e^{-80}$, that is $2\cdot10^{-35}$ (with the constants of today $5\cdot10^{-35}$, as in the figure), where equal shares give 0.18.
 
 
 <figure id="fig36-32" class="fig drawn">
 <a href="fig/two-temperatures.svg"><img src="fig/two-temperatures.svg" alt="Density of radiation per wavelength against wavelength on logarithmic scales, at 300 and 1700 degrees. The dashed lines of equal shares fall straight and lie a fixed factor apart. The solid curves of Planck&#x27;s law follow them at long waves and drop steeply at short waves, the colder one first, before the visible band." width="600" height="625"></a>
-<figcaption><strong>Fig. 36.32.</strong> Modern reconstruction with the constants of today. With equal shares a body at 300 degrees would give, at a visible wavelength, 0.18 of the density at 1700 degrees; Planck's law gives about $5\cdot10^{-35}$. </figcaption>
+<figcaption><strong>Fig. 36.32.</strong> Modern reconstruction with the constants of today. With equal shares a body at 300 degrees would give, at 0.5 µm, 0.18 of the density at 1700 degrees; Planck's law gives about $5\cdot10^{-35}$ (the text finds $2\cdot10^{-35}$ with the constants of (34.361)). </figcaption>
 </figure>
 #### 8. Leiden, 19 July
 
@@ -1716,7 +1718,7 @@ The size of the gap can be stated with the constants (34.361) and $c=3\cdot10^{1
 <figcaption><strong>Fig. 36.33.</strong> Leiden, where Lorentz dated his note of July 1908: the town hall, not the university. Photochrom of the 1890s. <a href="https://www.loc.gov/pictures/item/2001699511/">Library of Congress</a></figcaption>
 </figure>
 
-On 17 May Wien had written to Lorentz. “Ich fürchte daher,” Wien wrote, as quoted by the historian A. J. Kox, “dass ein längeres Sträuben und Festhalten an zu einfachen Vorstellungen hemmend auf den Fortschritt der Wissenschaft wirken kann.” (in this book's translation: I fear therefore that a longer resistance and holding to too simple ideas may act as a check on the progress of science.) Lorentz answered on 6 June.[^367-16] The public answer was signed in Leiden on 19 July. It begins:[^367-17]
+On 17 May Wien had written to Lorentz. “Ich fürchte daher,” Wien wrote, as quoted by the historian A. J. Kox, “dass ein längeres Sträuben und Festhalten an zu einfachen Vorstellungen hemmend auf den Fortschritt der Wissenschaft wirken kann.” (in this book's translation: I fear therefore that a longer resistance and holding to too simple ideas may act as a check on the progress of science.) Lorentz answered on 6 June. As the historian reports the letter, Lorentz there admits the mistake, thanks Wien, and is convinced that the bodies of the experiments are close enough to black to disprove the law of equal shares.[^367-16] The public answer was signed in Leiden on 19 July. It begins:[^367-17]
 
 > “Die Herren Lummer und Pringsheim haben vollkommen recht in den Bemerkungen, zu welchen mein auf dem Mathematikerkongreß in Rom gehaltener Vortrag sie veranlaßt hat; in meiner Besprechung der Jeansschen Strahlungsformel hatte ich übersehen, daß man die Abweichung derselben von der Erfahrung nicht durch die Annahme eines (was die kürzeren Wellen betrifft) sehr langsamen Energieaustausches erklären kann, ohne mit bekannten Tatsachen in Widerspruch zu geraten.”
 
@@ -1753,11 +1755,11 @@ A black body at 1200 °C glows brightly, and a fiftieth of that should be visibl
 </figure>
 #### 9. The spring of 1909
 
-On 13 April 1909 Einstein wrote to Lorentz. “Ich muss Ihnen meine Bewunderung ausdrücken über die Schönheit Ihrer Ableitung des Jeans'schen Gesetzes.” (in this book's translation: I must express to you my admiration for the beauty of your derivation of Jeans's law.) The admiration was for a derivation of a law that Einstein did not hold to be true. On 6 May Lorentz wrote to Einstein of being hardly able to join the view that light quanta keep an individuality while they travel, as if one had to do with point-like amounts of energy, or amounts concentrated in very small spaces.[^367-20] Planck's theory, then, was the only tenable one for Lorentz, and the independent quanta of light were not part of it.
+On 13 April 1909 Einstein wrote to Lorentz, in a letter that the same historian quotes. “Ich muss Ihnen meine Bewunderung ausdrücken über die Schönheit Ihrer Ableitung des Jeans'schen Gesetzes.” (in this book's translation: I must express to you my admiration for the beauty of your derivation of Jeans's law.) The admiration was for a derivation of a law that Einstein did not hold to be true. On 6 May Lorentz wrote to Einstein of being hardly able to join the view that light quanta keep an individuality while they travel, as if one had to do with point-like amounts of energy, or amounts concentrated in very small spaces.[^367-20] Planck's theory, then, was the only tenable one for Lorentz, and the independent quanta of light were not part of it.
 
 ### Consequence
 
-The most general mechanics of the time, applied to electrons, matter and ether together, gives equal shares. The measured spectrum does not follow from it, and the failure cannot be put down to waiting too short a time: the measured absorption of the Breslau body closes that way out, so long as Kirchhoff's law holds. Lorentz's conclusion was that a foundation must change. On 12 April 1909 Lorentz wrote to Wien:[^367-21]
+General mechanics, applied to electrons, matter and ether together, gives equal shares. The measured spectrum does not follow from it, and the failure cannot be put down to waiting too short a time: the measured absorption of the Breslau body closes that way out, so long as Kirchhoff's law holds. Lorentz's conclusion was that a foundation must change. On 12 April 1909 Lorentz wrote to Wien:[^367-21]
 
 > “Ich zweifle jetzt gar nicht mehr daran, dass man nur mit Planck's Hypothese der Energieelemente (die man übrigens noch in verschiedener Weise auffassen kann) zu der richtigen Strahlungsformel gelangt.”
 
@@ -1778,7 +1780,7 @@ On 23 January 1909 the *Physikalische Zeitschrift* received a paper from Bern wi
 
 The author then worked at the Patent Office, where the post lasted until October 1909, and had held the right to teach at a university for less than a year. The road to that right had a setback. An application of 17 June 1907 for the right to teach at the University of Bern came without the thesis that the rules asked for, and on 28 October 1907 the faculty put it off until one was handed in. A trial lecture followed on 27 February 1908, and the right to teach was granted on 28 February. In the spring of 1908 J. Laub spent some weeks in Bern, and two joint papers of Einstein and Laub are dated there on 29 April and 7 May.[^368-2]
 
-By January 1909 Lorentz had derived the law of equal shares from very general mechanics in Rome, and in a note in the same journal, dated 19 July 1908, had accepted Planck's formula (§36.7). Jeans held that the formula of equal shares is the true law of equilibrium (§36.3). The paper of 1909 sides with neither. It states first that electromagnetic theory and statistical mechanics together give
+By January 1909 Lorentz had derived the law of equal shares from very general mechanics in Rome, and in a note in the same journal, dated 19 July 1908, had accepted Planck's formula (§36.7). Jeans held that the formula of equal shares is the true law of equilibrium (§36.3). The paper of 1909 agrees with Lorentz that the present theory leads of necessity to this law, and holds against Jeans that the law does not agree with the facts. It states first that electromagnetic theory and statistical mechanics together give
 
 $$
 u_\nu=\frac{8\pi\nu^2}{c^3}\,kT,
@@ -1810,7 +1812,7 @@ $$
 
 Here $\langle\ \rangle$ is the mean over a long time, $h$ is Planck's constant and $c$ the speed of light.
 
-*Premises.* (i) The spectrum is Planck's law (34.242). (ii) The radiation in $V$ has an entropy of its own, the same function of its energy and volume as for a space in equilibrium, and the entropy of the whole is the sum of this and the entropy of the rest. (iii) The probability of a value of $E$ is proportional to $e^{S/k}$, where $S$ is that total entropy. (iv) $V$ is small against $V_0$. (v) $V$ is large against the cube of the wavelength, and the expansion may stop at the second order. To these the book adds one that the print does not state: the band $d\nu$ is narrow against $\nu$ and wide enough for $V^{1/3}d\nu/c$ to be large, so that the part holds many independent vibrations.
+*Premises.* (i) The spectrum is Planck's law (34.242). (ii) The radiation in $V$ has an entropy of its own, the same function of its energy and volume as for a space in equilibrium, and the entropy of the whole is the sum of this and the entropy of the rest. (iii) The probability of a value of $E$ is proportional to $e^{S/k}$, where $S$ is that total entropy. (iv) $V$ is small against $V_0$. (v) $V$ is large against the cube of the wavelength, and the expansion may stop at the second order. To these the book adds two that the print does not state. First, the deviation is small against the mean energy; a large $V$ alone does not give this, since a part that holds less than one quantum on the average has deviations larger than its mean, however many cubes of the wavelength it contains. Second, the band $d\nu$ is narrow against $\nu$ and wide enough for $V^{1/3}d\nu/c$ to be large, so that the part holds many independent vibrations.
 
 The print writes the result as follows, with $\eta_0$ for $\bar E$, $v$ for the volume of the part and $\overline{\varepsilon^2}$ for the mean square of the deviation:[^368-4]
 
@@ -1959,7 +1961,7 @@ $$
 
 The second form uses $\lambda=c/\nu$, $d\lambda=c\,d\nu/\nu^2$ (in magnitude) and $\sigma=u_\nu\nu^2/c$. The argument fixes the term up to a number, which the paper puts at the order of 1. The number is $1/8\pi$.[^368-12]
 
-*The second term with its number.* The following proof is this book's, in modern terms. Premises: the field of one mode has an amplitude $x+iy$, where $x$ and $y$ are independent normal variables with mean zero and the same mean square $s^2$; the energy $U$ of the mode is proportional to $x^2+y^2$; different modes are independent. These are the amplitudes that the classical canonical distribution gives to a vibration with two squares in its energy. Since $\langle x^4\rangle=3s^4$,
+*The second term with its number.* The following proof is this book's, in modern terms. Premises: the field of one mode has an amplitude $x+iy$, where $x$ and $y$ are independent normal variables with mean zero and the same mean square $s^2$; the energy $U$ of the mode is proportional to $x^2+y^2$; different modes are independent; and the band in the part is taken to be $Z=8\pi\nu^2V\,d\nu/c^3$ such modes, as for a cavity of the volume $V$ (a part with open boundaries is not exactly such a set). The normal amplitudes of this premise are those that the classical canonical distribution gives to a vibration with two squares in its energy. Since $\langle x^4\rangle=3s^4$,
 
 $$
 \begin{gathered}
@@ -1975,7 +1977,7 @@ So one mode has $\langle(\Delta U)^2\rangle=\bar U^2$. For $Z$ independent modes
 
 <figure id="fig36-37" class="fig drawn">
 <a href="fig/two-terms.svg"><img src="fig/two-terms.svg" alt="Two falling curves on a logarithmic scale against h nu/kT. The second term lies above the first at small values and below it at large values; they cross at ln 2." width="600" height="575"></a>
-<figcaption><strong>Fig. 36.37.</strong> Modern reconstruction. The two terms of (36.421) for one mode: they are equal where $\bar n=1$. </figcaption>
+<figcaption><strong>Fig. 36.37.</strong> Modern reconstruction. For one mode, the two terms of (36.421) are equal when the mode holds one quantum on the average. </figcaption>
 </figure>
 #### 8. Both terms from the modes
 
@@ -2026,7 +2028,7 @@ The terms are equal where $\bar n=1$, that is $h\nu=kT\ln2$. At 1700 degrees tha
 
 A numerical example (this book's). Take $V=1$ mm³, $\nu=6\cdot10^{14}$ per second, a band of one hundredth of $\nu$, and 1700 degrees. The part holds $2.0\cdot10^9$ modes and, on average, 70 quanta. The root mean square of $\Delta E/\bar E$ is 0.12 from the first term and $2.2\cdot10^{-5}$ from the second. A theory that keeps only the second term gives a root mean square smaller by a factor of about 5400. The paper puts the point this way: the first term, which for the visible radiation around us gives a far larger contribution than the second, is not compatible with the present theory.[^368-13]
 
-What is the theory that is excluded? It has two assumptions: the field obeys Maxwell's linear equations, and in equilibrium its amplitudes are distributed as classical statistical mechanics says. With both, (36.431) holds and the first term is absent. The linear equations alone do not exclude it. Here is an example of this book's. Let the energy of each mode be zero with probability $1-p$, and otherwise drawn from an exponential distribution with mean $m$, with $p=2\bar n/(2\bar n+1)$ and $pm=\bar U$. A classical wave can have such intensities. The mean square of the deviation is $2pm^2-\bar U^2=\bar U^2(2/p-1)=\bar U^2+h\nu\,\bar U$, the value of (36.433). Nothing in classical statistical mechanics gives these weights, and they depend on the constant $h$. The example shows only that the premise that fails must include the statistics of the amplitudes, not the wave equation by itself.
+What is the theory that is excluded? It has two assumptions: the field obeys Maxwell's linear equations, and in equilibrium its amplitudes are distributed as classical statistical mechanics says. With both, (36.431) holds and the first term is absent. The linear equations alone do not exclude it. Here is an example of this book's. Let the energy of each mode be zero with probability $1-p$, and otherwise drawn from an exponential distribution with mean $m$, with $p=2\bar n/(2\bar n+1)$ and $pm=\bar U$. A classical wave can have such intensities. The mean square of the deviation is $2pm^2-\bar U^2=\bar U^2(2/p-1)=\bar U^2+h\nu\,\bar U$, the value of (36.433). Nothing in classical statistical mechanics gives these weights, and they depend on the constant $h$. The example shows only that the linear wave equation can be kept, at least for this mean square, if the weights of the amplitudes are changed. It does not show which premise fails in nature.
 
 The paper's own words on the reach of the argument are careful:[^368-14]
 
@@ -2044,7 +2046,7 @@ The paper then treats a mirror that moves in a cavity and finds for the fluctuat
 
 The paper draws its conclusion in one sentence: from the last two arguments it follows, in the author's opinion irrefutably, “daß die Konstitution der Strahlung eine andere sein muß, als wir gegenwärtig meinen” (that the constitution of radiation must be other than we at present think).[^368-15] It does not say what that constitution is.
 
-It does say where to look. Experiments on the single elementary act, the paper holds, are among the most important tasks of the experimental physics of the day: Stokes's rule and its exceptions, the speed of the electrons that light sets free, the number of acts that a given energy of light produces. The last relation, the paper says of its own statement of 1905, “ist leider bisher unbeachtet geblieben” (has unfortunately so far remained unnoticed). The list also names the use that J. Stark had made of light quanta to explain the shape of a spectral line of canal rays.[^368-16]
+It does say where to look. The experimental study of the consequences of the theory of light quanta, the paper holds, is one of the most important tasks of the experimental physics of the day: Stokes's rule and its exceptions, the speed of the electrons that light sets free, the number of acts that a given energy of light produces. The last relation, the paper says of its own statement of 1905, “ist leider bisher unbeachtet geblieben” (has unfortunately so far remained unnoticed). The list also names the use that J. Stark had made of light quanta to explain the shape of a spectral line of canal rays.[^368-16]
 
 Then comes an argument of dimensions, taken in a changed form from Jeans. Let the law of radiation be built from the mean energy of a molecule, the speed of light, the frequency and the elementary charge $\varepsilon$. Then, up to pure numbers, $h$ is $\varepsilon^2/c$. The numbers are $h=6\cdot10^{-27}$ and $\varepsilon^2/c=7\cdot10^{-30}$. “Es fehlt ja hier um 3 Dezimalen” (three decimal places are missing here), the paper writes, and supposes that this comes from the unknown pure numbers. It reads the relation as a hint that the change of theory that yields the elementary charge will also yield the quantum structure of radiation.[^368-17]
 
@@ -2081,13 +2083,13 @@ The 81st meeting of German scientists and physicians was held at Salzburg in Sep
 <a href="img/physz-1909-p817-einstein.jpg"><img src="img/physz-1909-p817-einstein.jpg" alt="The opening of the Salzburg lecture (1909)." width="1206" height="1500"></a>
 <figcaption><strong>Fig. 36.40.</strong> The opening of the Salzburg lecture (1909). <a href="https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22/page/n40">Internet Archive</a></figcaption>
 </figure>
-The text begins with the ether. Its first part argues that the ether hypothesis must be regarded as superseded, and that the principle of relativity changes the theory of light; this book does not take up that part. Then comes a sentence that states where the talk is going. A large group of facts, it says, shows that light has properties that are far easier to understand from Newton's emission theory than from the wave theory:[^369-3]
+The text begins with the ether: the ether hypothesis, it says, must now be regarded as superseded. At once it states where the talk is going. A large group of facts about radiation, it says, shows that light has properties that are far easier to understand from Newton's emission theory than from the wave theory:[^369-3]
 
 > “Deshalb ist es meine Meinung, daß die nächste Phase der Entwicklung der theoretischen Physik uns eine Theorie des Lichtes bringen wird, welche sich als eine Art Verschmelzung von Undulations- und Emissionstheorie des Lichtes auffassen läßt.”
 
 In this book's translation: therefore it is my opinion that the next phase in the development of theoretical physics will bring us a theory of light that can be understood as a kind of fusion of the wave theory and the emission theory of light.
 
-The facts come next, as questions. Why does it depend on the color of light, and not on its intensity, whether a certain photochemical reaction takes place? Why is the speed of the electrons that light sets free independent of the intensity? A second argument concerns the elementary act. A spherical wave that runs outward from an oscillating ion has no inverse among the elementary processes, while the collisions of molecules do. From X rays and the electrons that they release, the talk concludes: “Der Elementarvorgang der Strahlungsemission scheint gerichtet zu sein” (the elementary process of the emission of radiation appears to be directed).[^369-4]
+A long part on the ether and on the principle of relativity follows; this book does not take it up. Then the facts come, as questions. Why does it depend on the color of light, and not on its intensity, whether a certain photochemical reaction takes place? Why is the speed of the electrons that light sets free independent of the intensity? A second argument concerns the elementary act. A spherical wave that runs outward from an oscillating ion has no inverse among the elementary processes, while the collisions of molecules do. From X rays and the electrons that they release, the talk concludes: “Der Elementarvorgang der Strahlungsemission scheint gerichtet zu sein” (the elementary process of the emission of radiation appears to be directed).[^369-4]
 
 Then comes Planck's theory. The talk repeats the objection that at a wavelength of 0.5 µm and 1700 degrees the element $h\nu$ is not small against the mean energy of a resonator but very large, so that the complexions that Planck counts leave out almost all distributions of the energy. “Die Plancksche Theorie annehmen heißt nach meiner Meinung geradezu die Grundlagen unserer Strahlungstheorie verwerfen” (to accept Planck's theory means, in my opinion, nothing less than to reject the foundations of our theory of radiation). The theory cannot be refused for that reason, the text adds: its value of the elementary charge, $4{,}69\cdot10^{-10}$, lies between the values found by counting α particles, $4{,}65\cdot10^{-10}$ by Rutherford and Geiger and $4{,}79\cdot10^{-10}$ by Regener.[^369-5] And if a resonator can take only multiples of $h\nu$, it is natural to assume that radiation is emitted and absorbed only in such quanta. This is the light quantum hypothesis. Could Planck's formula be true and yet follow from an assumption that looks less monstrous than Planck's, one that keeps the equations for the propagation of radiation? To answer this, the talk goes the other way round: take the formula as correct and ask what follows about radiation. Of two arguments that the speaker had carried out, only one is sketched, the one that is especially convincing to its author because it is easy to picture.[^369-6]
 
@@ -2111,7 +2113,7 @@ $$
 \end{gathered}\tag{36.481}
 $$
 
-*Premises.* (i) The radiation that the plate reflects has, on both faces, the spectrum of Planck's law (34.242). (ii) The plate has the mean kinetic energy $kT/2$ of one degree of freedom. (iii) The momentum that the radiation gives after a given instant is uncorrelated with the momentum that the plate has at that instant. (iv) The forces of the gas and of the radiation are independent of each other. (v) The time $\tau$ is long against the time over which the force is correlated, which is at least of the order of $1/d\nu$, and short against the time $m/\Gamma$ in which the friction would stop the plate, $m$ being its mass and $\Gamma$ the coefficient of friction. (vi) The plate is slow, $w\ll c$ for its speed $w$, and large against the square of the wavelength.
+*Premises.* (i) The radiation that reaches both faces is isotropic and has the spectrum of Planck's law (34.242). (ii) The plate has the mean kinetic energy $kT/2$ of one degree of freedom. (iii) The momentum that the radiation gives after a given instant is uncorrelated with the momentum that the plate has at that instant. (iv) The forces of the gas and of the radiation are independent of each other. (v) The time $\tau$ is long against the time over which the force is correlated, which is at least of the order of $1/d\nu$, and short against the time $m/\Gamma$ in which the friction would stop the plate, $m$ being its mass and $\Gamma$ the coefficient of friction. (vi) The plate is slow, $w\ll c$ for its speed $w$, and large against the square of the wavelength.
 
 The talk prints (36.481) with $\varrho$ for $u_\nu$ and $f$ for $A$, without a derivation.[^369-7] The paper of January prints the same formula for the mirror of its argument, with the steps of the balance and without the calculation of the friction.[^369-8]
 
@@ -2205,7 +2207,7 @@ $$
 
 To see it, put $x=h\nu/kT$. Then $\nu\,du_\nu/d\nu=u_\nu\big[3-xe^x/(e^x-1)\big]$, and $e^x/(e^x-1)=1+1/(e^x-1)=1+c^3u_\nu/8\pi h\nu^3$. Insert (36.488) into (36.484) and the result into (36.483). The temperature cancels, and (36.481) follows. ∎
 
-The same steps with Wien's formula (33.241), where $u_\nu-\tfrac\nu3u'_\nu=h\nu u_\nu/3kT$, give the first term alone. With the law of equal shares (36.1), where the bracket of (36.484) is $u_\nu/3$, they give the second term alone. So the two terms of (36.481) are, as in (36.421), the pushes of independent portions of energy and of random waves.
+The same steps with Wien's formula (33.241), where $u_\nu-\tfrac\nu3u'_\nu=h\nu u_\nu/3kT$, give the first term alone. With the law of equal shares (36.1), where the bracket of (36.484) is $u_\nu/3$, they give the second term alone. So the first term of (36.481) has the form that Wien's spectrum alone gives, and the second the form that the law of equal shares alone gives. As in (36.421), this does not show that two separate causes act in Planck's radiation.
 
 The bracket in (36.481) is the bracket of the energy fluctuation (36.421). The two derivations are different. The energy formula came from the entropy of a part of a space and a meaning of probability (§36.8). The momentum formula comes from the balance of a moving plate and an electrodynamic friction. Neither uses (35.121). Of the two, the talk prints the momentum formula, and says in one sentence that another argument, on the distribution of the energy in space, gives corresponding results.[^369-12] The formula for the energy is in the paper of January and not in the talk.
 
@@ -2261,7 +2263,7 @@ Then came an objection to the argument of the mirror. It concludes from the moti
 
 In later terms, (36.489) supplies part of what was missing: it follows the pushes from the radiation to the plate. It still assumes what one quantum does to a mirror, premise (c), and takes the statistics of the free field as given. So it answers the objection only in part.
 
-H. Ziegler proposed a model of primordial atoms of matter that move with the speed of light, which would build the bridge that Planck missed. The print gives no reply.[^369-17] Stark granted that Planck saw no reason yet for the consequence that free radiation is concentrated, and said that Stark too had once thought that one could confine oneself to the action of resonators. But one phenomenon forced the step: the radiation of an X-ray tube can act in concentrated form on a single electron at distances up to 10 meters. Rubens, whose work has appeared in Chapter 34, proposed a test: if the view is right, γ rays and X rays should produce scintillations on a fluorescent screen as α and β rays do.[^369-17]
+H. Ziegler proposed a model of primordial atoms of matter that move with the speed of light, which would build the bridge that Planck missed. The print gives no reply.[^369-17] Stark granted that Planck saw no reason yet for the consequence that free radiation is concentrated, and said that Stark too had once thought that one could confine oneself to the action of resonators. But one phenomenon, Stark held, led to that consequence and gave reason to take up the question: the radiation of an X-ray tube can act in concentrated form on a single electron at distances up to 10 meters. Rubens, whose work has appeared in Chapter 34, proposed a test: if the view is right, γ rays and X rays should produce scintillations on a fluorescent screen as α and β rays do.[^369-17]
 
 Planck was cautious about X rays and set against Stark's fact another one, interference at path differences of hundreds of thousands of wavelengths: a quantum that interferes with itself would have to extend over hundreds of thousands of wavelengths, and that too is a difficulty. For waves of 0.5 µm, $10^5$ wavelengths are 5 cm (this book's figure). Stark hoped that with more good will toward the quantum hypothesis an explanation would be found, and noted that the experiments on interference were made with very dense radiation; with very thin radiation the phenomena might be different.[^369-18]
 
@@ -2273,11 +2275,11 @@ This answer and the independent complexes of section 5 are not the same picture.
 
 The talk ends without one. As far as its author knew, no mathematical theory had yet been set up that does justice both to the wave structure and to the quantum structure that follows from the first term. The difficulty, the text says, is that the fluctuation properties of radiation, as the formula expresses them, give few formal points of support for building such a theory. Suppose diffraction and interference were still unknown, and one knew only that the pressure fluctuates as the second term says, with $\nu$ a parameter of unknown meaning that fixes the color: who would have imagination enough to build the wave theory of light on that basis?[^369-20]
 
-What the talk offers instead is a picture: fields of light tied to singular points, as electrostatic fields are tied to electrons, each point with a field like a plane wave whose amplitude falls off with the distance. Its author gives the picture no value as long as it does not lead to an exact theory. Its purpose is to show that the two structures that Planck's formula ascribes to radiation need not be regarded as incompatible.[^369-21]
+What the talk offers instead is a picture, which for the present seems to its author the most natural one: fields of light tied to singular points, as electrostatic fields are tied to electrons, each point with a field like a plane wave whose amplitude falls off with the distance. Its author gives the picture no value as long as it does not lead to an exact theory. Its purpose is to show that the two structures that Planck's formula ascribes to radiation need not be regarded as incompatible.[^369-21]
 
 The two speakers who opened and closed the discussion agreed that quanta are needed. Planck put them in the interaction between matter and radiation and kept Maxwell's equations for the vacuum. Einstein held that radiation itself has a structure that those equations do not give. The calculations of this section do not decide between the two. They follow from Planck's law and their stated premises, and the premises about the radiation in a part of a space, or about what a quantum does to a mirror, are the ones on which the two views differ.
 
-The motions of the mirror, in the words of a footnote of January, are “durchaus analog” (entirely analogous) to the Brownian motion of suspended particles.[^369-22] The footnote states the analogy and gives no figure for a mirror. Can such pushes be seen, and can they count the molecules? Chapter 37 begins with those particles.
+The motions of the mirror, in the words of a footnote of January, are “durchaus analog” (entirely analogous) to the Brownian motion of suspended particles.[^369-22] The footnote states the analogy and gives no figure for a mirror. Can such pushes be seen, and can they count the molecules? Chapter 37 goes back to May 1905 and begins with those particles.
 
 ## Symbols used in individual sections
 
@@ -2290,9 +2292,9 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $d$, $z$ | Sign of a differential; the direction of the component $Z$. |
 | $u_\nu$, $\varrho_\nu$, $T$, $c$, $L$, $R$, $N$, $k$ | Density of radiation per volume and unit frequency (erg s/cm³; the print writes $\varrho_\nu$); absolute temperature; speed of light (the print writes $L$); gas constant for one gram-molecule; molecules per gram-molecule; $k=R/N$. |
 | $\bar E$, $\bar E_\nu$, $U$, $U_f$ | Mean energy of one linear vibration of a resonator (erg); in the model of part 6 also the mean energy in the field alone, $U_f$. |
-| $\nu$, $\nu_m$, $\nu_i$ | Frequency (1/s); upper end of the range of resonators; in footnote 2 of the print, an index of the Fourier components. |
+| $\nu$, $\nu_m$ | Frequency (1/s); upper end of the range of resonators; in footnote 2 of the print also the index of the Fourier components. |
 | $m$, $x$, $v$, $\omega$, $A$, $p$, $q$ | Mass (g), displacement (cm), velocity, $2\pi\nu$ (1/s), amplitude of a free vibration; momentum and coordinate of part 3. |
-| $Z$, $\mathsf T$, $A_\nu$, $\alpha_\nu$, $f$, $F_\nu$, $f_\nu$ | Footnote 2 of the print: a component of the electric force, a long time (s), amplitudes and phases, probability densities. These $A$ and $\alpha$ are not those of the radiation formula. |
+| $Z$, $\mathsf T$, $A_\nu$, $\alpha_\nu$, $f$, $F_i$, $f_i$ | Footnote 2 of the print: a component of the electric force, a long time (s), amplitudes and phases, probability densities. These $A$ and $\alpha$ are not those of the radiation formula. |
 | $\alpha$, $\beta$ | Constants of the formula in the print of 1905 (erg s⁴/cm³ and s degree). |
 | $W$, $V$, $g$, $n$, $n'$, $M$ | Part 5: total energy in the closed box (erg, not a probability); volume; number with mean energy of matter $gkT$; molecules per cm³; number of molecules; an arbitrary number. |
 | $\gamma_g$, $\gamma_r$, $\Gamma$, $F_g$, $F_r$, $F$, $C$, $D_g$, $D_r$, $D$, $G$, $s$, $t$, $P$ | The model of part 6: damping rates (1/s), forces (dyn), correlation of a force and half its integral, response of the velocity, times, and the power from gas to field (erg/s; not the work of §36.5). |
@@ -2318,9 +2320,9 @@ A letter can change its meaning from one section to another. Subscripts name a p
 
 | Symbols | Meaning in this section |
 |---|---|
-| $d$, $i$, $\mu$ | Sign of a differential; the imaginary unit, also an index; $\mu$ in a wavelength is the micrometre. |
+| $d$, $i$, $\mu$ | Sign of a differential; the imaginary unit, also an index; $\mu$ in a wavelength is the micrometer. |
 | $m$, $x$, $\omega$, $F$, $F_0$, $\tau$, $t$, $s$, $z$ | Model oscillator: mass, displacement, angular frequency, force (dyn) and its size, duration of the force, times, $z=\dot x+i\omega x$. |
-| $\mathcal E$, $\sigma$, $\sigma'$, $M$ | Final energy (erg); half width of a strip around the real time axis (s); integral of $\lvert F\rvert$ along a line. |
+| $\mathcal E$, $\sigma$, $\sigma'$, $M(\sigma')$ | Final energy (erg); half width of a strip around the real time axis (s); integral of $\lvert F\rvert$ along the line $\operatorname{Im}t=-\sigma'$. |
 | $T_p$, $n$, $f$, $p$ | Period (s); number of periods; Jeans's force between matter and ether and angular frequency. |
 | $\lambda$, $l$, $N$, $R$ | Wavelength; side of a cube; molecules; Jeans's constant $R=k$. |
 | $E$, $E_0$, $p$, $k$, $A$, $\theta$ | Jeans's letters in (36.125): energy per volume inside and outside, angular frequency, rate of a leak (1/s; not Boltzmann's constant), a constant, a short time. |
@@ -2331,12 +2333,12 @@ A letter can change its meaning from one section to another. Subscripts name a p
 
 | Symbols | Meaning in this section |
 |---|---|
-| $v$, $v_0$, $\mu$ | The print's letters for the two volumes; micrometre. |
+| $v$, $v_0$, $\mu$ | The print's letters for the two volumes; micrometer. |
 | $E$, $V_0$, $V$, $S$, $S_0$, $d\nu$, $u_\nu$ | Energy of the radiation in a band; whole volume and part; entropies; width of the band; density. |
 | $\varphi$, $\varphi_1$, $\varphi_2$, $\lambda$, $dE$, $\delta u_\nu$ | Entropy of radiation per volume and frequency; in part 4 entropy as a function of a probability; in part 2 a multiplier, not a wavelength. |
 | $\alpha$, $\beta$, $a$, $b$ | Constants of Wien's formula in the print; constants of (33.430), with $a=\beta$, $b=h$. |
 | $W$, $W_1$, $W_2$, $C$, $K$, $g$, $s$, $t$, $r$, $r'$, $r''$, $x$, $y$, $m$ | Relative probability; constant of Boltzmann's principle; the letters of the proof of (36.187). |
-| $n$, $p$, $p_i$, $q$, $x_i$, $A$, $A_i$, $I$, $G$ | Number of points; pressure ($pV=nkT$); in part 7 densities, positions, sets of volume and the letters of the proof. |
+| $n$, $p$, $q$, $x_i$, $A$, $A_i$, $I$, $G$ | Number of points; pressure ($pV=nkT$); in part 7 densities, positions, sets of volume and the letters of the proof. |
 | $Z$, $Z_1$, $\bar n$, $q$, $M$, $P$, $j$, $x$, $z$, $m$ | Parts 8 and 9: vibrations in the band and in the part; mean quanta in one vibration; numbers of quanta; a probability; $x=e^{-h\nu/kT}$; variable of a generating function. |
 | $g(x)$ | $(1+x)\ln(1+x)-x\ln x$. |
 | $\lg$, $\delta$ | The print's logarithm, natural; variation. |
@@ -2354,6 +2356,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $\nu_0$, $\Phi_e$, $\Phi_c$, $V$, $e$ | Threshold frequency; work per electron of the two electrodes; applied voltage; charge of the electron in SI units. |
 | $J_a$, $\eta$, $n_e$ | Power delivered (erg/s); fraction of quanta that release an electron; electrons per second. |
 | $J$, $A$, $j$ | Work to ionize per gram-equivalent; light absorbed (erg); gram-molecules ionized. |
+| $U$, $E$ | In part 1 also the names of the lit plate and the second electrode. |
 | $c$, $\lambda$ | Speed of light; wavelength. |
 
 ### §36.6
@@ -2390,7 +2393,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $i$, $d$ | Index; sign of a differential. |
 | $V_0$, $V$, $E$, $\bar E$, $\Delta E$, $E_0$, $\eta_0$, $v$, $\varepsilon$ | Whole volume and part; energy of the band in the part, its mean and deviation; total energy; the print writes $\eta_0$, $v$ and $\varepsilon$ for mean, volume and deviation. |
 | $R$, $N$ | Gas constant; molecules per gram-molecule. |
-| $S$, $S_V$, $S_R$, $\sigma$, $\Sigma$, $W$, $\Theta$, $\tau_n$, $A_n$, $l$ | Entropies of the whole, the part and the rest; a share of time; a long time of observation (s); time spent in the state $A_n$; number of states. |
+| $S$, $S_V$, $S_R$, $\sigma$, $\Sigma$, $W$, $\Theta$, $\tau_n$, $A_n$, $l$ | Entropies of the whole, the part and the rest; a share of time; a long time of observation (s; in part 6, $\Theta=kT$ as in Chapter 35); time spent in the state $A_n$; number of states. |
 | $M$, $\bar M$, $Z$, $n$, $\bar n$, $q$ | Number of quanta in the part; number of modes; quanta in one mode and their mean; $q=e^{-h\nu/kT}$. |
 | $\sigma$, $\lambda$, $d\lambda$ | In part 7 the energy per volume and unit wavelength (erg/cm⁴). |
 | $x$, $y$, $s$, $U$, $\bar U$, $\Delta U$, $p$, $m$ | Parts of the amplitude of a mode and their mean square; energy of one mode; in part 9 a probability and a mean energy. |
@@ -2416,11 +2419,11 @@ A letter can change its meaning from one section to another. Subscripts name a p
 
 ## Not found
 
-- **The number $6{,}5\cdot10^7$.** The Salzburg text prints it twice. It does not follow from the data printed with it, and its origin is not known.
-- **The wavelength 1,9·10⁻⁵ cm.** Einstein's §9 gives this wavelength for air as Lenard's. The page of Lenard with the number was not traced.
+- **The number $6.5\cdot10^7$.** The Salzburg text prints it twice. It does not follow from the data printed with it, and its origin is not known.
+- **The wavelength 1.9·10⁻⁵ cm.** Einstein's §9 gives this wavelength for air as Lenard's. The page of Lenard with the number was not traced.
 - **Historians.** The works of M. J. Klein, T. S. Kuhn, O. Darrigol and J. Stachel on these years were not opened. H. Weyl's two papers of 1912 are known from catalog records only.
 - **Letters.** The letters of Lenard and Einstein, of Planck to Einstein, and of Lorentz, Wien and Einstein in 1908 and 1909 are read in the works of others. Their manuscripts and the edition of Einstein's papers were not seen; Lorentz's answer to Wien of 6 June 1908 was not opened.
-- **Other printings.** The corrected printings of Lorentz's Rome lecture, and Stark's book of 1902 that Einstein cites, were not opened.
+- **Other printings.** The Rome printing of 1908 and the corrected printings of Lorentz's Rome lecture, and Stark's book of 1902 that Einstein cites, were not opened. Nor were Lorentz's earlier paper on the emission of a metal plate and Jeans's paper of 1901 (*Phil. Trans.* 196).
 - **Wien's work in Einstein's §3.** The page calls it a famous work and gives no title.
 - **Editing of the discussion.** The print of the Salzburg discussion does not say who edited the remarks.
 - **The friction of the mirror.** Neither print of 1909 gives a derivation; the one in §36.9 is this book's.
@@ -2429,7 +2432,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 
 Each problem states its data and assumptions. Where a problem takes a formula from a section, it says so. Numbers that are not from a section are set for the exercises; they are not measurements and are not claims about the past.
 
-**Problem 36.1. A printed exponent (§36.1).** A paper prints $N=6{,}17\cdot10^{23}$, $\alpha=6{,}10\cdot10^{-56}$ and $\beta=4{,}866\cdot10^{-11}$. By (36.13), $N=(\beta/\alpha)\,8\pi R/c^3$. Take $R=8.31\cdot10^{7}$ erg per degree and $c=3\cdot10^{10}$ cm/s. Find $\alpha$ from $N$, $\beta$, $R$ and $c$. Which exponent of $\alpha$ agrees with the printed $N$, and what value of $N$ does the printed exponent give?
+**Problem 36.1. A printed exponent (§36.1).** A paper prints $N=6.17\cdot10^{23}$, $\alpha=6.10\cdot10^{-56}$ and $\beta=4.866\cdot10^{-11}$. By (36.13), $N=(\beta/\alpha)\,8\pi R/c^3$. Take $R=8.31\cdot10^{7}$ erg per degree and $c=3\cdot10^{10}$ cm/s. Find $\alpha$ from $N$, $\beta$, $R$ and $c$. Which exponent of $\alpha$ agrees with the printed $N$, and what value of $N$ does the printed exponent give?
 
 **Problem 36.2. Counting modes (§36.2).** In a cube of side $\ell$ with conducting walls, a triple of whole numbers $n_1,n_2,n_3\ge0$ gives vibrations of the frequency (36.66), $\nu=(c/2\ell)\sqrt{n_1^2+n_2^2+n_3^2}$. A triple with all three numbers positive carries two vibrations, a triple with exactly one zero carries one, and a triple with two or three zeros carries none. Count the vibrations with $2\ell\nu/c\le3$ and compare with $\pi R^3/3$ for $R=3$.
 
@@ -2499,17 +2502,18 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^362-6]: Type D. The same letter, pp. 54–55, expressions (6) to (9).
 [^362-7]: Type D. The same letter, p. 55, expressions (10) to (15) and the text after them.
 [^362-8]: Type D. The same letter, p. 55.
-[^362-9]: Type H. H. Weyl, 1912, two papers on the frequencies of a cavity, known here from catalog records only (*Mathematische Annalen* 71, p. 441; *Journal für die reine und angewandte Mathematik* 141, p. 163); not opened.
+[^362-9]: Type D. H. Weyl, 1912, two papers on the frequencies of a cavity, known here from catalog records only (*Mathematische Annalen* 71, p. 441; *Journal für die reine und angewandte Mathematik* 141, p. 163); not opened.
 [^362-10]: Type D. J. H. Jeans, “The Dynamical Theory of Gases and of Radiation”, [*Nature* 72](https://archive.org/details/sim_nature-uk_1905-06-01_72_1857), 1 June 1905, pp. 101–102; dated “May 20.”
-[^362-11]: Type D. J. H. Jeans, “On the Partition of Energy between Matter and Æther”, [*Philosophical Magazine* (6) 10](https://archive.org/details/londonedinburghd610190lon), July 1905, pp. 91–98: the footnote on p. 91, the postscript on pp. 97–98.
+[^362-11]: Type D. J. H. Jeans, “On the Partition of Energy between Matter and Æther”, [*Philosophical Magazine* (6) 10](https://archive.org/details/londonedinburghd610190lon), July 1905, pp. 91–98: the footnote on p. 91, the count in the main text on p. 96, the postscript on pp. 97–98.
 [^362-12]: Type D. Lord Rayleigh, “The Constant of Radiation as Calculated from Molecular Data”, [*Nature* 72](https://archive.org/details/sim_nature-uk_1905-07-13_72_1863), 13 July 1905, pp. 243–244; dated “Terling Place, Witham, July 7.”
+[^362-13]: Type R. H. A. Lorentz, “Le partage de l'énergie entre la matière pondérable et l'éther”, [*Atti del IV Congresso internazionale dei matematici*](https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1908.1/ICM1908.1.ocr.pdf) (Rome, 1909), vol. 1, p. 161: “il y a déjà quelques années”, and “En me bornant à de grandes longueurs d'onde, j'ai trouvé une formule identique à celle que nous venons de déduire au moyen de la méthode de GIBBS” (in this book's translation: confining myself to long wavelengths, I found a formula identical with the one that we have just derived by the method of Gibbs). The earlier paper was not opened.
 
 
 
 [^363-1]: Type D. J. H. Jeans, “The Dynamical Theory of Gases”, [*Nature* 71](https://archive.org/details/sim_nature-uk_1905-04-27_71_1852), 27 April 1905, p. 607.
 [^363-2]: Type D. J. H. Jeans, “On the Application of Statistical Mechanics to the General Dynamics of Matter and Ether”, [*Proceedings of the Royal Society of London* A 76](https://archive.org/details/philtrans05123316), 1905, pp. 296–311, received 19 May, read 8 June; the principle is on p. 305, with a footnote to *The Dynamical Theory of Gases*, chapter 9. An abstract is in *Nature* 72, 13 July 1905, pp. 261–262.
 [^363-3]: Type D. J. H. Jeans, “The Dynamical Theory of Gases and of Radiation”, [*Nature* 72](https://archive.org/details/sim_nature-uk_1905-06-01_72_1857), 1 June 1905, pp. 101–102; dated “May 20.”
-[^363-4]: Type D. J. H. Jeans, “On the Partition of Energy between Matter and Æther”, [*Philosophical Magazine* (6) 10](https://archive.org/details/londonedinburghd610190lon), July 1905: the duration of a collision and the estimate, p. 96; the three stages, p. 97; the constant $R$, p. 97. The main text was written in March (footnote, p. 91).
+[^363-4]: Type D. J. H. Jeans, “On the Partition of Energy between Matter and Æther”, [*Philosophical Magazine* (6) 10](https://archive.org/details/londonedinburghd610190lon), July 1905: the duration of a collision and the estimate, p. 96; the three stages, p. 97; the constant $R$, p. 97. The main text was written in March (footnote, p. 91). The quotation of Jeans's paper of 1901 (*Philosophical Transactions* 196, p. 397; not opened) is given on p. 91.
 [^363-5]: Type D. Lord Rayleigh, “The Dynamical Theory of Gases and of Radiation”, [*Nature* 72](https://archive.org/details/sim_nature-uk_1905-05-18_72_1855), 18 May 1905, p. 55.
 [^363-6]: Type D. Jeans, *Proceedings* A 76, p. 306, section 15.
 [^363-7]: Type D. The same paper, p. 306, section 14.
@@ -2519,14 +2523,16 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^363-11]: Type D. The same book, p. 177, § 166, with footnote on J. H. Jeans, *Proc. Roy. Soc.* 76 A, pp. 296 and 545.
 [^363-12]: Type D. The same book, p. 178.
 [^363-13]: Type D. The same book, p. 179. The name “Rayleighschen Strahlungsgesetz” is on the same page.
+[^363-14]: Type D. J. H. Jeans, [*The Dynamical Theory of Gases*](https://archive.org/details/dynamicaltheoryo00jeanrich) (Cambridge, 1904), §§ 236–249; the ether inside perfectly reflecting walls is taken up separately, at § 254. Read in the machine text of the scan.
+[^363-15]: Type D. Lord Rayleigh, “The Dynamical Theory of Gases”, [*Nature* 71](https://archive.org/details/sim_nature-uk_1905-04-13_71_1850), 13 April 1905, p. 559.
 
 
 
-[^364-1]: Type D. A. Einstein, “Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt”, [*Annalen der Physik* (4) 17](https://archive.org/details/sim_annalen-der-physik_1905_17_1), 1905, pp. 132–148; signed and received, p. 148; issued 9 June 1905, cover of the number. Lord Rayleigh, [*Nature* 71, p. 559](https://archive.org/details/sim_nature-uk_1905-04-13_71_1850), 13 April 1905, and [*Nature* 72, pp. 54–55](https://archive.org/details/sim_nature-uk_1905-05-18_72_1855), 18 May 1905; J. H. Jeans, [*Nature* 71, p. 607](https://archive.org/details/sim_nature-uk_1905-04-27_71_1852), 27 April 1905.
+[^364-1]: Type D. A. Einstein, “Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt”, [*Annalen der Physik* (4) 17](https://archive.org/details/sim_annalen-der-physik_1905_17_1), 1905, pp. 132–148; signed and received, p. 148; issued 9 June 1905, cover of the number. Lord Rayleigh, [*Nature* 71, p. 559](https://archive.org/details/sim_nature-uk_1905-04-13_71_1850), 13 April 1905, and [*Nature* 72, pp. 54–55](https://archive.org/details/sim_nature-uk_1905-05-18_72_1855), 18 May 1905; J. H. Jeans, [*Nature* 71, p. 607](https://archive.org/details/sim_nature-uk_1905-04-27_71_1852), 27 April 1905, and [*Nature* 72, pp. 101–102](https://archive.org/details/sim_nature-uk_1905-06-01_72_1857), 1 June 1905.
 [^364-2]: Type D. Einstein 1905, p. 132.
 [^364-3]: Type D. Einstein 1905, p. 133.
 [^364-4]: Type D. Einstein 1905, p. 137, last sentence of § 2.
-[^364-5]: Type D. Einstein 1905, p. 136 ($\beta=4{,}866\cdot10^{-11}$ in Planck's formula), p. 139 (the formula for $S-S_0$). The values of $h$ and $k$ are those of (34.361).
+[^364-5]: Type D. Einstein 1905, p. 136 ($\beta=4.866\cdot10^{-11}$ in Planck's formula), p. 139 (the formula for $S-S_0$). The values of $h$ and $k$ are those of (34.361).
 [^364-6]: Type D. Einstein 1905, p. 137, opening of § 3.
 [^364-7]: Type D. Einstein 1905, p. 137 and footnote 1.
 [^364-8]: Type D. Einstein 1905, pp. 138–139.
@@ -2542,14 +2548,14 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^364-18]: Type D. Einstein 1905, p. 143.
 [^364-19]: Type D. Einstein 1905, p. 143.
 [^364-20]: Type D. Einstein 1905, pp. 143–144.
-[^364-21]: Type R. J. D. Norton, “Atoms, entropy, quanta: Einstein's miraculous argument of 1905”, [*Studies in History and Philosophy of Modern Physics* 37](https://sites.pitt.edu/~jdnorton/papers/miraculous.pdf), 2006, pp. 71–100, here pp. 72–73 and 88; read in the machine text of the file.
-[^364-22]: Type R. E. Pérez and A. Gil, “Between equilibrium and fluctuation: Einstein's heuristic argument and Boltzmann's principle”, [preprint arXiv:2602.10738v1](https://arxiv.org/abs/2602.10738), 11 February 2026, pp. 1–2; read in the machine text of the file.
+[^364-21]: Type H. J. D. Norton, “Atoms, entropy, quanta: Einstein's miraculous argument of 1905”, [*Studies in History and Philosophy of Modern Physics* 37](https://sites.pitt.edu/~jdnorton/papers/miraculous.pdf), 2006, pp. 71–100, here pp. 72–73 and 88–89; read in the machine text of the file.
+[^364-22]: Type H. E. Pérez and A. Gil, “Between equilibrium and fluctuation: Einstein's heuristic argument and Boltzmann's principle”, [preprint arXiv:2602.10738v1](https://arxiv.org/abs/2602.10738), 11 February 2026, pp. 1–2; read in the machine text of the file.
 
 
 
 [^365-1]: Type D. A. Einstein, “Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt”, [*Annalen der Physik* (4) 17](https://archive.org/details/sim_annalen-der-physik_1905_17_1), 1905, pp. 132–148; §§ 7–9 on pp. 144–148.
 
-[^365-2]: Type D. P. Lenard, “Ueber die lichtelektrische Wirkung”, [*Annalen der Physik* (4) 8](https://archive.org/details/sim_annalen-der-physik_1902_8_1), 1902, pp. 149–198; signature and date of receipt on p. 198.
+[^365-2]: Type D. P. Lenard, “Ueber die lichtelektrische Wirkung”, [*Annalen der Physik* (4) 8](https://archive.org/details/sim_annalen-der-physik_1902_8_1), 1902, pp. 149–198; signature and date of receipt on p. 198. Lenard's appointment at Kiel in 1898: [NobelPrize.org, biography of Philipp Lenard](https://www.nobelprize.org/prizes/physics/1905/lenard/biographical/).
 
 [^365-3]: Type D. Lenard 1902, p. 164, footnote 2.
 
@@ -2589,19 +2595,19 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 [^365-21]: Type D. Einstein 1905, p. 147.
 
-[^365-22]: Type D. P. Lenard, [*Annalen der Physik* (4) 12](https://archive.org/details/sim_annalen-der-physik_1903_12), 1903, p. 469, Table XXV.
+[^365-22]: Type D. P. Lenard, [*Annalen der Physik* (4) 12](https://archive.org/details/sim_annalen-der-physik_1903_12_3), 1903, p. 469, Table XXV.
 
-[^365-23]: Type D. Einstein 1905, pp. 147–148. The book by Stark that the paper cites for the voltage, *Die Elektrizität in Gasen* (Leipzig 1902), p. 57, was not opened for this book.
+[^365-23]: Type D. Einstein 1905, pp. 147–148. The book by Stark that the paper cites for the voltage, *Die Elektrizität in Gasen* (Leipzig 1902), p. 57, was not opened for this book. Lenard's page for the wavelength that acts on air was not traced for this book.
 
 [^365-24]: Type D. Einstein 1905, p. 148.
 
-[^365-25]: Type H, secondary. The letters are quoted from A. Kleinert and C. Schönbeck, “Lenard und Einstein. Ihr Briefwechsel und ihr Verhältnis vor der Nauheimer Diskussion von 1920”, [*Gesnerus* 35](https://doi.org/10.1163/22977953-0350304010), 1978. The date 5 May 1909 is given by B. R. Wheaton (1978).
+[^365-25]: Type D, secondary. The letters are quoted as reported from A. Kleinert and C. Schönbeck, “Lenard und Einstein. Ihr Briefwechsel und ihr Verhältnis vor der Nauheimer Diskussion von 1920”, [*Gesnerus* 35](https://doi.org/10.1163/22977953-0350304010), 1978; the article was not seen in full, and page numbers were not obtained. As reported from it, the letter of 1905 goes on to spectral lines, not to the photoelectric effect. The date 5 May 1909 is given by B. R. Wheaton, “Philipp Lenard and the Photoelectric Effect, 1889–1911”, [*Historical Studies in the Physical Sciences* 9](https://doi.org/10.2307/27757381), 1978, pp. 299–322, which was not opened for this book.
 
-[^365-26]: Type H. NobelPrize.org, biography of Philipp Lenard, reprinted from *Nobel Lectures, Physics 1901–1921*.
+[^365-26]: Type H. [NobelPrize.org, biography of Philipp Lenard](https://www.nobelprize.org/prizes/physics/1905/lenard/biographical/), reprinted from *Nobel Lectures, Physics 1901–1921*.
 
-[^365-27]: Type D. J. Stark, *Physikalische Zeitschrift* 8, 1907, from p. 913 (footnote read in the machine text of the scan); and “Neue Beobachtungen an Kanalstrahlen in Beziehung zur Lichtquantenhypothese”, *Physikalische Zeitschrift* 9, 1908, from p. 767; the sentence quoted is on p. 771, the remarks on Planck and on the ether on p. 768.
+[^365-27]: Type D. J. Stark, “Beziehung des Doppler-Effektes bei Kanalstrahlen zur Planckschen Strahlungstheorie”, [*Physikalische Zeitschrift* 8](https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1907-12-15_25), 1907, from p. 913 (footnote read in the machine text of the scan); and “Neue Beobachtungen an Kanalstrahlen in Beziehung zur Lichtquantenhypothese”, [*Physikalische Zeitschrift* 9](https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-11-01_22), 1908, from p. 767; the sentence quoted is on p. 771, the remarks on Planck and on the ether on p. 768.
 
-[^365-28]: Type D. J. Stark, “Über Röntgenstrahlen und die atomistische Konstitution der Strahlung”, [*Physikalische Zeitschrift* 10](https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-09-01_17), No. 17, 1 September 1909, pp. 579–586, received 23 July; the argument on p. 583, the last sentence on p. 586.
+[^365-28]: Type D. J. Stark, “Über Röntgenstrahlen und die atomistische Konstitution der Strahlung”, [*Physikalische Zeitschrift* 10](https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-09-01_17), No. 17, 1 September 1909, pp. 579–586, received 23 July; the argument on p. 583, the two hypotheses on p. 584, the last sentence on p. 586.
 
 
 
@@ -2616,12 +2622,12 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^366-9]: Type D. Einstein 1906, [p. 204](https://archive.org/details/sim_annalen-der-physik_1906_20/page/n209/).
 [^366-10]: Type D. Einstein 1906, [p. 205](https://archive.org/details/sim_annalen-der-physik_1906_20/page/n210/).
 [^366-11]: Type D. Einstein 1906, pp. 205–206 ([p. 206](https://archive.org/details/sim_annalen-der-physik_1906_20/page/n211/)). The print writes $-V_{12}=V_1-V_2=(R/A)\beta(\nu_1-\nu_2)$; (36.311) is the same with the sign moved. The numbers 4,2 and $10^{-15}$ are the print's.
-[^366-12]: Type D, secondary. Planck to Einstein, 6 July 1907, as quoted by N. Straumann, “Lichtquanten und Moleküle”, [arXiv:physics/0507118](https://arxiv.org/abs/physics/0507118), 2005, p. 8 of the file; the italics are those of that page. Another printing of the passage, K. Hentschel, [“‘Lichtquanten’ bzw. ‘Photonen’”](https://biblioscout.net/book/chapter/10.3813/9783777633497/00004), has “an den Stellen” for “an der Stelle” and adds the word “Lichtquants” in brackets after “Wirkungsquantums”. Neither the manuscript nor the edition of Einstein's papers was seen.
+[^366-12]: Type D, secondary. Planck to Einstein, 6 July 1907, as quoted by N. Straumann, “Lichtquanten und Moleküle”, [arXiv:physics/0507118](https://arxiv.org/abs/physics/0507118), 2005, p. 8 of the file, which gives the date and does not name the recipient; the italics are those of that page. The recipient is named by K. Hentschel, [“‘Lichtquanten’ bzw. ‘Photonen’”](https://biblioscout.net/book/chapter/10.3813/9783777633497/00004), p. 70 and note 35, whose printing of the passage has “an den Stellen” for “an der Stelle”, adds the word “Lichtquants” in brackets after “Wirkungsquantums” and continues it; the ellipsis in the continuation is that of this printing. Neither the manuscript nor the edition of Einstein's papers was seen.
 
 
 
 [^367-1]: Type H. Biography of Lorentz, [NobelPrize.org](https://www.nobelprize.org/prizes/physics/1902/lorentz/biographical/), from *Nobel Lectures, Physics 1901–1921*.
-[^367-2]: Type D. H. A. Lorentz, “Le partage de l'énergie entre la matière pondérable et l'éther”, [*Atti del IV Congresso internazionale dei matematici*](https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1908.1/ICM1908.1.ocr.pdf) (Rome, 1909), vol. 1, pp. 145–165. A corrected version was to appear in *Il Nuovo Cimento* and in the *Revue générale des sciences*, as Lorentz wrote in July 1908; those versions were not opened. All page numbers below are of the *Atti*.
+[^367-2]: Type D. H. A. Lorentz, “Le partage de l'énergie entre la matière pondérable et l'éther”, [*Atti del IV Congresso internazionale dei matematici*](https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1908.1/ICM1908.1.ocr.pdf) (Rome, 1909), vol. 1, pp. 145–165. The date of the address is in the program of the same volume, pp. 24 and 31. The Rome printing of 1908 is listed among Lorentz's works in the article of note 16; it was not opened. A corrected version was to appear in *Il Nuovo Cimento* and in the *Revue générale des sciences*, as Lorentz wrote in July 1908; those versions were not opened. All page numbers below are of the *Atti*.
 [^367-3]: Type D. *Atti*, p. 155, equation (11), and p. 156, equation (15).
 [^367-4]: Type D. *Atti*, p. 156, equations (12) and (13); p. 157 for Hamilton's form.
 [^367-5]: Type D. *Atti*, pp. 151–152.
@@ -2635,12 +2641,13 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^367-13]: Type D. *Atti*, p. 163.
 [^367-14]: Type D. O. Lummer and E. Pringsheim, “Über die Jeans-Lorentzsche Strahlungsformel”, [*Physikalische Zeitschrift* 9](https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-07-15_14), issue of 15 July 1908, p. 449; dated “Breslau, Physikalisches Institut der Universität, Mai 1908”, received 1 June.
 [^367-15]: Type D. The same note, p. 450. In quoting Lorentz it has “pour les ondes courtes” where the *Atti*, p. 163, has “pour les ondes les plus courtes”.
-[^367-16]: Type H, quoting letters. A. J. Kox, “Hendrik Antoon Lorentz's struggle with quantum theory”, [*Archive for History of Exact Sciences* 67](https://www.einstein.caltech.edu/documents/27040/Kox-HistExactSci2013.pdf), 2013, pp. 149–170. The answer of 6 June was not opened.
+[^367-16]: Type H, quoting letters. A. J. Kox, “Hendrik Antoon Lorentz's struggle with quantum theory”, [*Archive for History of Exact Sciences* 67](https://www.einstein.caltech.edu/documents/27040/Kox-HistExactSci2013.pdf), 2013, pp. 149–170; here pp. 157–158. The letter of 6 June was not opened; its content is Kox's report on p. 158.
 [^367-17]: Type D. H. A. Lorentz, “Zur Strahlungstheorie”, [*Physikalische Zeitschrift* 9](https://ilorentz.org/IL-publications/sources/Lorentz_PZ_1908.pdf), No. 17, 1908, p. 562; dated “Leiden, den 19. Juli 1908”, received 21 July.
 [^367-18]: Type D. The same note, pp. 562–563.
 [^367-19]: Type D. *Atti*, p. 164, “Note additionnelle”. The quotient 51.1 is this book's.
-[^367-20]: Type H, quoting letters. Kox, the article of note 16. On 20 August 1908 Lorentz had written to P. Zeeman of having been, in Kox's English, “very unfortunate in a certain respect with my Rome lecture”.
-[^367-21]: Type H, quoting a letter. Kox, the article of note 16.
+[^367-20]: Type H, quoting letters. Kox, the article of note 16; Einstein, p. 159; Lorentz, 6 May, p. 160. On 20 August 1908, as quoted there on p. 158, Lorentz had written to P. Zeeman of having been, in Kox's English, “very unfortunate in a certain respect with my Rome lecture”.
+[^367-21]: Type H, quoting a letter. Kox, the article of note 16, p. 160.
+[^367-22]: Type D. *Atti*, p. 161.
 
 
 
@@ -2670,7 +2677,7 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 
 [^369-1]: Type D. Program in [*Physikalische Zeitschrift* 10](https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22/page/n1/), No. 22, 10 November 1909, p. 778: “3. Sitzung, Dienstag, den 21. September, nachmittags 3 Uhr. Vorsitzender: Voigt (Göttingen).” The talk: A. Einstein, pp. 817–825, “Eingegangen 14. Oktober 1909” (p. 825); the discussion, pp. 825–826. The heading on p. 777 dates the meeting 21 to 25 September, the contents box on that page 19 to 25.
-[^369-2]: Type H. [library.ethz.ch](https://library.ethz.ch), Einstein Online, page on the associate professorship: appointed 7 May 1909 from 15 October.
+[^369-2]: Type H. [library.ethz.ch](https://library.ethz.ch/en/collections-and-archives/platforms/einstein-online/ausserordentlicher-professor-an-der-universitaet-zuerich-profes.html), Einstein Online, page on the associate professorship: appointed 7 May 1909 from 15 October.
 [^369-3]: Type D. Einstein, Salzburg, [p. 817](https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22/page/n40/).
 [^369-4]: Type D. Einstein, Salzburg, [pp. 820–821](https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22/page/n43/); the quotation, p. 821, is printed in spaced type.
 [^369-5]: Type D. Einstein, Salzburg, [p. 822](https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22/page/n45/). The charges are in electrostatic units, as printed.

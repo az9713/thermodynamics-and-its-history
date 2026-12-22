@@ -89,6 +89,12 @@ close(sqrt(Z / N), 5400, 1e-2)
 close(1700 * log(2) / h_k, 2.42e13, 2e-3)
 print("energy", N * h * nu0, "erg", "V/lambda^3", V / (c / nu0)**3, "V^(1/3) dnu/c", V**(1/3) * dnu / c)
 
+# premise (v): V large against lambda^3 does not give small deviations. Data above, V = 0.01 mm^3.
+small = 1e-5
+assert abs(small / (c / nu0)**3 / 8e7 - 1) < 0.01
+few = Z * (small / V) * nbar
+assert few < 1 and 1 / sqrt(few) > 1   # root mean square deviation larger than the mean
+
 # 9. the sign of the print: sigma'' < 0, so exp(-sigma''e^2/(2k)) grows
 s2d = -k / (B(6e14, planck(6e14, 1700)) * V * dnu)
 assert s2d < 0 and -0.5 * s2d / k > 0

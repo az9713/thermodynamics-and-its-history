@@ -105,7 +105,7 @@ def eight_octants():
     assert min(gaps) > 0.12, min(gaps)
     assert view @ point > 0
     ax.plot([], [], "o", ms=10, color=ORANGE, label="all three numbers positive: counts")
-    ax.plot([], [], "s", ms=8, mfc=style.BG, mec=TEAL, mew=1.8, label="seven images, the same vibration (faint: far side)")
+    ax.plot([], [], "s", ms=8, mfc=style.BG, mec=TEAL, mew=1.8, label="seven images, the same pattern (faint: far side)")
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, 0.14))
     ax.set_xlim(-1.6, 1.6)
     ax.set_ylim(-1.85, 1.5)  # room between the axis, the legend and the mark below
