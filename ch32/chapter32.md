@@ -451,8 +451,8 @@ One premise hides in the first line of this part: that the chemical gas is the p
 #### 2. London: hot magnesium
 
 <figure id="fig32-10" class="fig gallery">
-<a href="img/ramsay-tilden-1918-frontispiece.jpg"><img src="img/ramsay-tilden-1918-frontispiece.jpg" alt="William Ramsay in a portrait later than 1894, the frontispiece of Tilden’s Sir William Ramsay, 1918. The book calls him “Sir William Ramsay when President of the Chemical Society” and names no photographer." width="1213" height="1900"></a>
-<figcaption><strong>Fig. 32.10.</strong> William Ramsay in a portrait later than 1894, the frontispiece of Tilden’s <em>Sir William Ramsay</em>, 1918. The book calls him “Sir William Ramsay when President of the Chemical Society” and names no photographer. <a href="https://archive.org/details/sirwilliamramsay00tilduoft">Internet Archive, sirwilliamramsay00tilduoft</a> <a href="https://commons.wikimedia.org/wiki/File:William_Ramsay.jpg">File:William Ramsay.jpg</a></figcaption>
+<a href="img/ramsay-tilden-1918-frontispiece.jpg"><img src="img/ramsay-tilden-1918-frontispiece.jpg" alt="William Ramsay, the frontispiece of Tilden’s Sir William Ramsay, 1918. The book does not name the photographer. Wikimedia Commons credits what looks like the same photograph to the firm Elliott &amp; Fry." width="1213" height="1900"></a>
+<figcaption><strong>Fig. 32.10.</strong> William Ramsay, the frontispiece of Tilden’s <em>Sir William Ramsay</em>, 1918. The book does not name the photographer. Wikimedia Commons credits what looks like the same photograph to the firm Elliott &amp; Fry. <a href="https://archive.org/details/sirwilliamramsay00tilduoft">Internet Archive, sirwilliamramsay00tilduoft</a> <a href="https://commons.wikimedia.org/wiki/File:William_Ramsay.jpg">File:William Ramsay.jpg</a></figcaption>
 </figure>
 
 Red-hot magnesium takes up nitrogen and forms a solid nitride. What does not combine stays behind. The argon paper says of the first trial that “this first experiment was to a great extent carried out by Mr. Percy Williams”.[^323-6]

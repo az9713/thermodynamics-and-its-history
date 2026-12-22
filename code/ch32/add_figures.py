@@ -20,7 +20,7 @@ engine.CAPTIONS = {
     "rayleigh-burne-jones-1921.jpg": "Lord Rayleigh at a bench with flasks and test tubes. Painting by Philip Burne-Jones, 1921, made after Rayleigh’s death.",
     "nature-1892-p512-rayleigh-letter.jpg": "The letter “Density of Nitrogen” in *Nature*, 29 September 1892, pp. 512–513, dated Terling Place, 24 September. Two columns are joined here.",
     "rayleigh-1894-two-nitrogens-p343.jpg": "Page 343 of the *Proceedings*, 1894: the weights of nitrogen from compounds, near 2·299 g, above the weights of nitrogen from air, near 2·310 g.",
-    "ramsay-tilden-1918-frontispiece.jpg": "William Ramsay in a portrait later than 1894, the frontispiece of Tilden’s *Sir William Ramsay*, 1918. The book calls him “Sir William Ramsay when President of the Chemical Society” and names no photographer.",
+    "ramsay-tilden-1918-frontispiece.jpg": "William Ramsay, the frontispiece of Tilden’s *Sir William Ramsay*, 1918. The book does not name the photographer. Wikimedia Commons credits what looks like the same photograph to the firm Elliott & Fry.",
     "cavendish-1785-plate.jpg": "Cavendish’s plate of 1785: the bent tube between two glasses of mercury (Fig. 1) and the tubes for filling it (Figs. 2 and 3).",
     "argon-1895-title-p187.jpg": "First page of the argon paper in the *Philosophical Transactions*: received and read on 31 January 1895, with the two sets of weights of nitrogen.",
     "argon-1895-fig1-sparks-p198.jpg": "Fig. 1 of the argon paper: an inverted test tube of gas over alkali, with two wires for the sparks.",
