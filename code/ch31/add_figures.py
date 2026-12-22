@@ -60,9 +60,9 @@ engine.CAPTIONS = {
     "comptes-rendus-1889-p550-poincare.jpg": 'Page 550 of the *Comptes rendus*, 1889. Poincaré’s note on mechanical explanations of thermodynamics begins in the lower half.',
     "acta-1890-p69-theorem.jpg": 'Page 69 of the memoir in *Acta Mathematica*, 1890: Theorem I and its proof by the volumes of the regions.',
     "annalen-1896-p485-zermelo.jpg": 'Page 485 of the *Annalen*, 1896: the opening of Zermelo’s paper, with the theorem in italics.',
-    "annalen-1896-p783-boltzmann-number.jpg": 'Page 783 of the *Annalen*, 1896: Boltzmann’s integral for the number of combinations, and his remark that it has many “Trillionen” of digits, a trillion being 10¹⁸ here.',
+    "annalen-1896-p783-boltzmann-number.jpg": 'Page 783 of the *Annalen*, 1896: Boltzmann’s integral for the number of combinations, and the remark that the time for all of them to be passed through has many “Trillionen” of digits, a trillion being 10¹⁸ here.',
     "annalen-1896-p793-zermelo-reply.jpg": 'Page 793 of a later volume of the *Annalen*, 1896: the opening of Zermelo’s answer to Boltzmann.',
-    "annalen-1897-p392-boltzmann-assumption.jpg": 'Page 392 of the *Annalen*, 1897: Boltzmann’s reply, with the assumption A that he calls naturally unprovable.',
+    "annalen-1897-p392-boltzmann-assumption.jpg": 'Page 392 of the *Annalen*, 1897: Boltzmann’s reply, with his assumption A.',
     "annalen-1897-p398-h-curve.jpg": 'Page 398 of the same reply: the printed figure of the H-curve, which the text says is to be taken with much caution. Dated Vienna, 16 December 1896.',
     "planck-thermodynamik-1897-title.jpg": 'Title page of Planck’s *Vorlesungen über Thermodynamik*, Leipzig, 1897.',
     "planck-thermodynamik-1897-p95.jpg": 'Page 95 of the same book: § 136 begins at the foot, with the question of the limits of the second law.',
@@ -112,7 +112,7 @@ engine.ANCHORS = {
 engine.DRAWN = {
     "dice-curve.svg": (3, "#### 5. The dice",
         "Above, the mean ordinate falls from 1 on both sides of the starting point, near a dashed line of slope one third. Below, three bars: the ordinate rises with probability 1/9, stays with 11/18 and falls with 5/18.",
-        "Modern reconstruction. Above: the mean of y, computed exactly for n = 30, after and before a place where the window of 180 throws holds 60 ones. It falls in both directions. Below: what one step of one throw does when n is large. These are probabilities for independent throws of a die, not for a gas."),
+        "Modern reconstruction. Above: the mean of y, computed exactly for n = 30, after and before a place where the window of 180 throws holds 60 ones. It falls in both directions. Below: what one step of one throw does. These are probabilities for independent throws of a die, not for a gas."),
     "reversed-gas.svg": (4, "#### 8. The reversed gas",
         "H against time. It falls until the velocities are reversed, climbs back to its starting value and falls again. A run with slightly turned velocities stays low.",
         "Modern reconstruction, this book’s computation with 400 disks in a square, not Boltzmann’s spheres. H is taken over rings in the velocity plane. All velocities are reversed at t = 0.2. The values return to the start at t = 0.4 and then fall again. When each reversed velocity is also turned by a random angle of about 0.01 rad, the value at t = 0.4 stays low."),
@@ -125,12 +125,12 @@ engine.DRAWN = {
     "closed-balls.svg": (6, "#### 4. The step that needs closed sets",
         "Above, open intervals from 0 to 1/j with no common point. Below, three stages of closed intervals, each magnified, each chosen inside the overlap of the one before with its image.",
         "Modern reconstruction. Above: nested open intervals need not have a common point. Below: the repair on the circle of the text. Each closed interval K is the middle half of the overlap W found for the one before. Each row is magnified to the width of its own K."),
-    "urn-returns.svg": (7, "#### 8. An urn of 1907: the curve made into theorems",
-        "Mean return time against number of balls on a logarithmic scale. The state with all balls in one urn climbs along a straight line to 1.27·10³⁰ steps; the even split stays below 13 steps.",
-        "Modern reconstruction. The urn model, not a gas: the mean number of steps until a state returns, 1/π, for the state with all balls in one urn and for the even split, computed for N from 4 to 100."),
     "urn-peak.svg": (7, "#### 8. An urn of 1907: the curve made into theorems",
         "Above, the mean number of balls before and after a visit to 75 falls toward 50 on both sides, inside a band. Below, the chance that a visit to a height is a top rises with the height and is 9/16 at 75.",
         "Modern reconstruction. The steady urn model with 100 balls, not a gas. Above: mean and range from 10% to 90% at each step before and after a visit to k = 75, computed exactly. The two sides are mirror images. Below: the chance that a visit to height k is a top, a bottom or a point on a slope."),
+    "urn-returns.svg": (7, "#### 8. An urn of 1907: the curve made into theorems",
+        "Mean return time against number of balls on a logarithmic scale. The state with all balls in one urn climbs along a straight line to 1.27·10³⁰ steps; the even split stays below 13 steps.",
+        "Modern reconstruction. The urn model, not a gas: the mean number of steps until a state returns, 1/π, for the state with all balls in one urn and for the even split, computed for N from 4 to 100."),
 }
 
 engine.PLACEMENTS = engine.placements()

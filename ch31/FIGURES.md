@@ -10,7 +10,7 @@ The plan asks for the time of return in 31.7. It is drawn for the urn model (bal
 
 **Text alternative.** Above, the mean ordinate falls from 1 on both sides of the starting point, near a dashed line of slope one third. Below, three bars: the ordinate rises with probability 1/9, stays with 11/18 and falls with 5/18.
 
-**Caption.** Modern reconstruction. Above: the mean of y, computed exactly for n = 30, after and before a place where the window of 180 throws holds 60 ones. It falls in both directions. Below: what one step of one throw does when n is large. These are probabilities for independent throws of a die, not for a gas.
+**Caption.** Modern reconstruction. Above: the mean of y, computed exactly for n = 30, after and before a place where the window of 180 throws holds 60 ones. It falls in both directions. Below: what one step of one throw does. These are probabilities for independent throws of a die, not for a gas.
 
 **Data.** `ep313_letters.py`: `dist_after(30, v)` for v = 0 to 10; `down`, `up` (one throw).
 
@@ -46,14 +46,6 @@ The plan asks for the time of return in 31.7. It is drawn for the urn model (bal
 
 **Data.** `ep316_recurrence.py`: `alpha`, `Ns`, final `lo`, `hi`. The script keeps only these; `figures.py` repeats its rule and checks that it reproduces them.
 
-## [urn-returns.svg](fig/urn-returns.svg) (§31.7, '#### 8. An urn of 1907: the curve made into theorems')
-
-**Text alternative.** Mean return time against number of balls on a logarithmic scale. The state with all balls in one urn climbs along a straight line to 1.27·10³⁰ steps; the even split stays below 13 steps.
-
-**Caption.** Modern reconstruction. The urn model, not a gas: the mean number of steps until a state returns, 1/π, for the state with all balls in one urn and for the even split, computed for N from 4 to 100.
-
-**Data.** `ep317_returntime.py`: `chain(N)`, `hitting`.
-
 ## [urn-peak.svg](fig/urn-peak.svg) (§31.7, '#### 8. An urn of 1907: the curve made into theorems')
 
 **Text alternative.** Above, the mean number of balls before and after a visit to 75 falls toward 50 on both sides, inside a band. Below, the chance that a visit to a height is a top rises with the height and is 9/16 at 75.
@@ -61,3 +53,11 @@ The plan asks for the time of return in 31.7. It is drawn for the urn model (bal
 **Caption.** Modern reconstruction. The steady urn model with 100 balls, not a gas. Above: mean and range from 10% to 90% at each step before and after a visit to k = 75, computed exactly. The two sides are mirror images. Below: the chance that a visit to height k is a top, a bottom or a point on a slope.
 
 **Data.** `ep317_returntime.py`: `chain(100)`; the laws at m steps are its powers.
+
+## [urn-returns.svg](fig/urn-returns.svg) (§31.7, '#### 8. An urn of 1907: the curve made into theorems')
+
+**Text alternative.** Mean return time against number of balls on a logarithmic scale. The state with all balls in one urn climbs along a straight line to 1.27·10³⁰ steps; the even split stays below 13 steps.
+
+**Caption.** Modern reconstruction. The urn model, not a gas: the mean number of steps until a state returns, 1/π, for the state with all balls in one urn and for the even split, computed for N from 4 to 100.
+
+**Data.** `ep317_returntime.py`: `chain(N)`, `hitting`.

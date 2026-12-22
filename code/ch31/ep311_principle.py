@@ -67,6 +67,10 @@ F = c1*sp.log(1 - Q/(c1*t1)) + c2*sp.log(1 + Q/(c2*t2))
 assert sp.simplify(sp.diff(F, Q) - (1/(t2 + Q/c2) - 1/(t1 - Q/c1))) == 0
 assert sp.simplify(sp.diff(F, Q).subs(Q, c1*c2*(t1 - t2)/(c1 + c2))) == 0
 
+# equal heat capacities: at the second zero the temperatures are exchanged
+f, Qm, Tf, top, Q0, Ta, Tb = two_bodies(100, 100, 400, 300)
+assert abs(Q0 - 10000) < 1e-6 and abs(Ta - 300) < 1e-6 and abs(Tb - 400) < 1e-6
+
 # worked exercise: C1=200, C2=100, T1=500, T2=200
 f, Qm, Tf, top, Q0, Ta, Tb = two_bodies(200, 100, 500, 200)
 x = (9 - math.sqrt(21))/10

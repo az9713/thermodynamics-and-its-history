@@ -1059,7 +1059,7 @@ L 340.730968 270.538545
    </g>
    <g id="line2d_18">
     <path d="M 150.111787 301.667885 
-L 150.111787 7.113269 
+L 150.111787 86.643015 
 " clip-path="url(#p7498220905)" style="fill: none; stroke: #334155; stroke-width: 1.2; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
@@ -1073,8 +1073,8 @@ L 340.730968 301.667885
 " style="fill: none; stroke: #334155; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_16">
-    <!-- Maxwell law -2.506 -->
-    <g style="fill: #94a3b8" transform="translate(242.414008 283.367624) scale(0.095 -0.095)">
+    <!-- Maxwell law −2.506 -->
+    <g style="fill: #94a3b8" transform="translate(237.880727 283.367624) scale(0.095 -0.095)">
      <defs>
       <path id="DejaVuSans-4d" d="M 628 4666 
 L 1569 4666 
@@ -1141,13 +1141,6 @@ L 1184 0
 L 269 3500 
 z
 " transform="scale(0.015625)"/>
-      <path id="DejaVuSans-2d" d="M 313 2009 
-L 1997 2009 
-L 1997 1497 
-L 313 1497 
-L 313 2009 
-z
-" transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#DejaVuSans-4d"/>
      <use xlink:href="#DejaVuSans-61" x="86.279297"/>
@@ -1161,12 +1154,12 @@ z
      <use xlink:href="#DejaVuSans-61" x="465.185547"/>
      <use xlink:href="#DejaVuSans-77" x="526.464844"/>
      <use xlink:href="#DejaVuSans-20" x="608.251953"/>
-     <use xlink:href="#DejaVuSans-2d" x="640.039062"/>
-     <use xlink:href="#DejaVuSans-32" x="676.123047"/>
-     <use xlink:href="#DejaVuSans-2e" x="739.746094"/>
-     <use xlink:href="#DejaVuSans-35" x="771.533203"/>
-     <use xlink:href="#DejaVuSans-30" x="835.15625"/>
-     <use xlink:href="#DejaVuSans-36" x="898.779297"/>
+     <use xlink:href="#DejaVuSans-2212" x="640.039062"/>
+     <use xlink:href="#DejaVuSans-32" x="723.828125"/>
+     <use xlink:href="#DejaVuSans-2e" x="787.451172"/>
+     <use xlink:href="#DejaVuSans-35" x="819.238281"/>
+     <use xlink:href="#DejaVuSans-30" x="882.861328"/>
+     <use xlink:href="#DejaVuSans-36" x="946.484375"/>
     </g>
    </g>
    <g id="text_17">

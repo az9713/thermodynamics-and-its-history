@@ -40,6 +40,7 @@ assert abs(per - digits / n) < 0.001
 positions = n * log10(1.0 / 1e-21)                      # 1 cm^3 in cubes of side 1e-7 cm
 print("position digits = %.2e, ratio %.2f" % (positions, positions / digits))
 assert isclose(positions, 2.1e19)
+assert abs(positions / digits - 2.3) < 0.05
 half = n * log10(2)
 print("digits of 2^n = %.2e" % half)
 assert 3.0e17 < half < 3.02e17
@@ -127,7 +128,14 @@ for lam in (10, 25, 40):
     assert tail <= F(100, 4 * lam**2)
     if lam == 25:
         print("N=100: chance |k-50|>=25 is %.1e, bound %.2f" % (tail, 100 / (4 * lam**2)))
-print("bound for n=1e18, eps=0.001: %.1e" % (1 / (4 * 1e-3**2 * n)))
+assert isclose(1 / (4 * 1e-3**2 * n), 2.5e-13)
+tail25 = sum(chain(100)[1][j] for j in range(101) if abs(j - 50) >= 25)
+assert abs(float(tail25) / 5.6e-7 - 1) < 0.02
+# Ehrenfest 1907, eq. (7), at Delta/N = 1/2: peaks : up : down : troughs
+r = F(100 + 50, 100 - 50)
+assert [x * F(3, 1) for x in (r, 1, 1, 1 / r)] == [9, 3, 3, 1]
+# arc 1/10 turned by 1/10: return after exactly 10 steps (equality in 31.362)
+assert min(k for k in range(1, 20) if F(k, 10) % 1 == 0) == 10
 
 # the bound (31.362) for a rotation: arc 0.01, step (sqrt5-1)/2; first returns
 alpha, eps = (5**0.5 - 1) / 2, 0.01
@@ -166,7 +174,7 @@ points = 2 * F(M - w + 1, 2**w)
 humps = 2 * (F(1, 2**w) + F(M - w, 2 ** (w + 1)))
 assert abs(points - 4000) < 1e-9 and abs(humps - 2000) < 1e-9
 print("lottery: points %.1f, separate humps %.1f" % (float(points), float(humps)))
-# mean of the signed ordinate 1 - 2a/w after l shifts, exact by enumeration
+# mean of the signed ordinate 1 - 2a/w after l shifts: algebra for all a, l
 w = 8
 for a0 in range(w + 1):
     for l in range(w + 1):

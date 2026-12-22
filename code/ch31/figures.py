@@ -61,7 +61,7 @@ def dice_curve():
     one.set_yticks(range(3), [r[0] for r in rows])
     one.invert_yaxis()
     one.set_xlim(0, 0.75)
-    one.set_xlabel("probability (large n)")
+    one.set_xlabel("probability")
     save(fig, "dice-curve.svg")
 
 
@@ -70,8 +70,6 @@ def reversed_gas():
     forward, backward, t1 = data["forward"], data["backward"], data["T1"]
     maxwell, disturbed = data["H_maxwell"], data["H_disturbed"]
     table = [0, -1.367, -1.947, -2.257, -2.357, -2.257, -1.947, -1.367, 0.000, -1.357, -2.372]
-    values = forward + backward[1:]
-    times = [t1 * i / 4 for i in range(5)] + [t1 + t1 * i / 4 for i in (1, 2, 3, 4, 5, 8)]
     values = forward + [backward[i] for i in (1, 2, 3, 4, 5, 8)]
     assert max(abs(a - b) for a, b in zip(values, table)) < 5e-4 and abs(disturbed + 2.410) < 5e-4
     all_times = [t1 * i / 4 for i in range(13)]
@@ -82,8 +80,8 @@ def reversed_gas():
     ax.plot(all_times[4:], all_values[4:], "s--", color=TEAL, mfc="none", label="velocities reversed")
     ax.plot(2 * t1, disturbed, "D", color=TEXT, ms=8, label="reversed, each turned ≈0.01 rad")
     ax.axhline(maxwell, color=MUTED, lw=1, ls=":")
-    ax.text(0.6, maxwell - 0.08, f"Maxwell law {maxwell:.3f}", ha="right", va="top", fontsize=9.5, color=MUTED)
-    ax.axvline(t1, color=GRID, lw=1.2)
+    ax.text(0.6, maxwell - 0.08, f"Maxwell law −{-maxwell:.3f}", ha="right", va="top", fontsize=9.5, color=MUTED)
+    ax.axvline(t1, ymax=0.73, color=GRID, lw=1.2)
     ax.text(t1, 0.12, "reversal", ha="center", va="bottom", fontsize=10)
     ax.set_xlim(-0.015, 0.615)
     ax.set_ylim(-2.95, 1.25)
@@ -147,7 +145,7 @@ def region_images():
             first = j
             (s, e), = common
             ax.add_patch(plt.Rectangle((s, j - 0.3), e - s, 0.6, fc=style.BG, ec=TEAL, hatch="////", lw=1.6))
-            ax.annotate("common part", (e, j), (e + 0.09, j), va="center", fontsize=10, color=TEAL,
+            ax.annotate("first common part", (e, j), (e + 0.09, j), va="center", fontsize=10, color=TEAL,
                         arrowprops=dict(arrowstyle="->", color=TEAL))
     assert first == 5
     ax.set_xlim(0, 1)
