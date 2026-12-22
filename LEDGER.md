@@ -44681,3 +44681,795 @@ The reports with each claim's access level are in EVIDENCE.md Part 42.
 - translation: translation by the agent: Mr Bancelin, who worked in my laboratory, wished to verify the formula.
 - edition opened: https://fr.wikisource.org/wiki/Les_Atomes/IV , SEC
 - note: after the end year; a later account.
+
+# Chapter 38, "Specific heats and the heat theorem"
+
+The reports with each claim's access level are in EVIDENCE.md Part 43.
+
+## Nernst 1906 and the ammonia dispute, 1906 to 1908
+
+### L38-T01
+- claim: Nernst's memoir on the heat theorem was presented to the Göttingen society on 23 December 1905; it is printed in the volume for 1906.
+- class: date
+- source: Nernst, "Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen", Nachr. Ges. Wiss. Göttingen, math.-phys. Kl. 1906, Heft 1, pp.1-40; first printing.
+- type: D (document of the time)
+- quote: "Vorgelegt in der Sitzung am 23. Dezember 1905."
+- translation: "Presented at the meeting of 23 December 1905." (translation by the agent)
+- edition opened: https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000007/full/1000,/0/default.jpg, leaf 7 (p.1), IMG
+- note: Date of issue not seen.
+
+### L38-T02
+- claim: Nernst states a new hypothesis on the free and total energy of reactions between pure solids or liquids at absolute zero.
+- class: content of a paper
+- source: Nernst, "Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen", Nachr. Ges. Wiss. Göttingen, math.-phys. Kl. 1906, Heft 1, pp.1-40; first printing.
+- type: D (document of the time)
+- quote: "... daß die Kurven der freien und der gesamten Energie chemischer Reaktionen zwischen lauter festen oder flüssigen Körpern sich beim absoluten Nullpunkt der Temperatur tangieren."
+- translation: "... that the curves of the free and of the total energy of chemical reactions between nothing but solid or liquid bodies touch each other at the absolute zero." (translation by the agent)
+- edition opened: https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000045/full/1000,/0/default.jpg, leaf 45 (p.39), IMG
+- note: Eq.(8), p.5, prints the equality of the two limits of dA/dT and dQ/dT, not their value.
+
+### L38-T03
+- claim: Nernst says that after he had finished the calculation he found the problem formulated by Le Chatelier in 1888 and that Le Chatelier had probably sensed the way to solve it.
+- class: content of a paper
+- source: Nernst, "Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen", Nachr. Ges. Wiss. Göttingen, math.-phys. Kl. 1906, Heft 1, pp.1-40; first printing.
+- type: D (document of the time)
+- quote: "... wohl auch (vergl. besonders auch S. 204) den Weg zur Lösung desselben geahnt."
+- translation: "... probably also sensed (see especially p.204) the way to its solution." (translation by the agent)
+- edition opened: https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000013/full/1000,/0/default.jpg, leaf 13 (p.7), IMG
+- note: Judgement in print. Full passage begins "Nach Abschluß der obigen Rechnung fand ich". Le Chatelier's book not opened.
+
+### L38-T04
+- claim: Nernst credits Haber's book of 1905 with a clear statement of the problem and states a difference on the integration constant.
+- class: content of a paper
+- source: Nernst, "Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen", Nachr. Ges. Wiss. Göttingen, math.-phys. Kl. 1906, Heft 1, pp.1-40; first printing.
+- type: D (document of the time)
+- quote: "... daß Haber in seinem kürzlich erschienenen sehr bemerkenswerten Werke „Thermodynamik technischer Gasreaktionen“ ebenfalls das hier behandelte Problem deutlich formuliert und, wenigstens für einzelne Fälle, den Versuch einer Lösung gemacht hat."
+- translation: "... that Haber, in his very noteworthy recent work, also clearly formulates the problem and, at least for single cases, has attempted a solution." (translation by the agent)
+- edition opened: https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000014/full/1000,/0/default.jpg, leaf 14 (p.8), IMG
+- note: Judgement in print. Same judgement in English in the Silliman lectures, pp.56-57.
+
+### L38-T05
+- claim: Already the memoir puts Haber and van Oordt's ammonia point at 893 K by the new formula against their 1293 K.
+- class: content of a paper
+- source: Nernst, "Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen", Nachr. Ges. Wiss. Göttingen, math.-phys. Kl. 1906, Heft 1, pp.1-40; first printing.
+- type: D (document of the time)
+- quote: "... daß einem Werte von x = 1,2·10^-4 eine absolute Temperatur von 893 entspricht, während Haber 1293 dafür bestimmt hat."
+- translation: "... that to x = 1.2e-4 corresponds an absolute temperature of 893, while Haber determined 1293 for it." (translation by the agent)
+- edition opened: https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000034/full/1000,/0/default.jpg, leaf 34 (p.28), IMG
+- note: The printed formula gives 871 K (check script).
+
+### L38-T06
+- claim: Nernst calls his solution provisional in 1906.
+- class: quote
+- source: Nernst, "Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen", Nachr. Ges. Wiss. Göttingen, math.-phys. Kl. 1906, Heft 1, pp.1-40; first printing.
+- type: D (document of the time)
+- quote: "... doch nur eine mehr provisorische und jedenfalls der weiteren Prüfung dringend bedürftige Lösung der Frage geglückt."
+- translation: "... only a rather provisional solution of the question, in any case urgently in need of further testing." (translation by the agent)
+- edition opened: https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000028/full/1000,/0/default.jpg, leaf 28 (p.22), IMG
+- note: none
+
+### L38-T07
+- claim: Nernst writes that his measurements used in the gas tests were made in recent years by him or his pupils.
+- class: tie
+- source: Nernst, "Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen", Nachr. Ges. Wiss. Göttingen, math.-phys. Kl. 1906, Heft 1, pp.1-40; first printing.
+- type: D (document of the time)
+- quote: "ich sah mich fast ausschließlich auf Messungen angewiesen, die in den letzten Jahren von mir oder meinen Schülern ausgeführt worden sind."
+- translation: "I found myself dependent almost entirely on measurements carried out in recent years by me or my pupils." (translation by the agent)
+- edition opened: https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000030/full/1000,/0/default.jpg, leaf 30 (p.24), IMG
+- note: Tie (teaching, joint work). Named there: v. Wartenberg (joint paper, Gött. Nachr. 1905, Heft 1; not opened). Dolezalek is cited for a cell (p.27): use of work, no tie shown here.
+
+### L38-T08
+- claim: In the Yale lectures (delivered October-November 1906, printed 1907) Nernst says he and Jellinek have begun to study the ammonia equilibrium because of the discrepancy with Haber's one value.
+- class: tie
+- source: Nernst, Experimental and Theoretical Applications of Thermodynamics to Chemistry, New York 1907 (Silliman lectures); first printing.
+- type: D (document of the time)
+- quote: "I was astonished at this difference, and since Haber only determined the equilibrium at one temperature, Dr. Jellinek, my assistant, and I have begun to investigate this equilibrium."
+- translation: original in English
+- edition opened: https://archive.org/details/experimentaltheo00nernuoft/page/n109, p.93, leaf 109, IMG
+- note: Tie with Jellinek (employment, joint work).
+
+### L38-T09
+- claim: Nernst reports that Richards had A = Q at absolute zero and tied the sign of A - Q above zero to the change of heat capacity.
+- class: content of a paper
+- source: Nernst, Experimental and Theoretical Applications of Thermodynamics to Chemistry, New York 1907 (Silliman lectures); first printing.
+- type: D (document of the time)
+- quote: "... in which he pointed out very clearly that the question whether A > Q or Q > A above absolute zero (where A = Q), depends upon whether the heat capacity is increased or decreased by the chemical process"
+- translation: original in English
+- edition opened: https://archive.org/details/experimentaltheo00nernuoft/page/n72, p.56, leaf 72, IMG
+- note: Judgement in print on T. W. Richards, Proc. Am. Acad. 38 (1902) 293 (not opened). The Göttingen memoir does not name Richards (on the pages read).
+
+### L38-T10
+- claim: Nernst leaves open whether the theorem is approximate or exact.
+- class: quote
+- source: Nernst, Experimental and Theoretical Applications of Thermodynamics to Chemistry, New York 1907 (Silliman lectures); first printing.
+- type: D (document of the time)
+- quote: "To decide the question whether the theorem represents only an approximate principle or an exact law of nature similar to the first and second laws of thermodynamics will, however, necessitate many further investigations."
+- translation: original in English
+- edition opened: https://archive.org/details/experimentaltheo00nernuoft, Preface pp.vii-viii, OCR
+- note: none
+
+### L38-T11
+- claim: Haber and Le Rossignol say the immediate occasion of their new study was a letter from Nernst in autumn 1906 reporting yields 3 to 4 times smaller than expected.
+- class: tie
+- source: Haber, Le Rossignol, "Über das Ammoniak-Gleichgewicht", Ber. 40 (1907) 2144-2154; first printing.
+- type: D (document of the time)
+- quote: "Den unmittelbaren Anlass zu unserer Untersuchung gab eine briefliche Mitteilung von Hrn. Nernst im Herbst 1906"
+- translation: "The immediate occasion for our study was a communication by letter from Mr. Nernst in autumn 1906" (translation by the agent)
+- edition opened: p.2144; https://doi.org/10.1002/cber.190704002129, no leaf, OCR (machine text served by Exa; spelling restored by the agent)
+- note: Tie (letter). The letter itself not seen.
+
+### L38-T12
+- claim: Haber repeats in the English edition of his book that Nernst's private information caused the new study.
+- class: tie
+- source: Haber, Thermodynamics of Technical Gas-Reactions, tr. Lamb, London 1908, p.202; translation with additions.
+- type: D (document of the time)
+- quote: "a new investigation was carried out, especially because Nernst privately informed the author that experiments with high pressures gave him comparatively lower figures."
+- translation: original in English
+- edition opened: https://archive.org/details/thermodynamicsof00haberich/page/n224, p.202, leaf 224, IMG
+- note: none
+
+### L38-T13
+- claim: At Hamburg Nernst said the equilibrium lies further toward small yield than Haber's numbers had led people to assume.
+- class: quote
+- source: Nernst, "Über das Ammoniakgleichgewicht" (with discussion), Z. Elektrochem. 13 (1907) Nr.32, 521-524; first printing.
+- type: D (document of the time)
+- quote: "Es ist sehr bedauerlich, dass das Gleichgewicht nach der Seite der viel geringeren Bildung mehr verschoben ist, als man nach den stark unrichtigen Zahlen Habers bisher angenommen hat"
+- translation: "It is very regrettable that the equilibrium is shifted more toward the side of much smaller formation than had been assumed from Haber's very incorrect numbers" (translation by the agent)
+- edition opened: p.524; https://doi.org/10.1002/bbpc.19070133205, no leaf, OCR (machine text served by Exa; spelling restored by the agent)
+- note: Printed after revision by at least Haber (Johnson, SEC, letter to Abegg). Meeting dates 9-12 May 1907 from Johnson (SEC).
+
+### L38-T14
+- claim: Haber answered that with Nernst's apparatus the equilibrium is reached from one side only.
+- class: quote
+- source: Nernst, "Über das Ammoniakgleichgewicht" (with discussion), Z. Elektrochem. 13 (1907) Nr.32, 521-524; first printing.
+- type: D (document of the time)
+- quote: "Man erreicht mit dem Apparate von Herrn Geheimrat Nernst das Gleichgewicht nur von der einen Seite, während ich es gleichzeitig von beiden Seiten erreiche."
+- translation: "With Privy Councillor Nernst's apparatus one reaches the equilibrium only from the one side, while I reach it from both sides at once." (translation by the agent)
+- edition opened: p.524; https://doi.org/10.1002/bbpc.19070133205, no leaf, OCR (machine text served by Exa; spelling restored by the agent)
+- note: Both directions of the dispute are in print: tie (dispute in print).
+
+### L38-T15
+- claim: Nernst's 1907 ammonia measurements were made by Jost in the winter 1906-07, after trials with Jellinek in the summer of 1906.
+- class: tie
+- source: Nernst, "Über das Ammoniakgleichgewicht" (with discussion), Z. Elektrochem. 13 (1907) Nr.32, 521-524; first printing.
+- type: D (document of the time)
+- quote: "Versuche, die ich im Laufe des vorigen Sommers gemeinsam mit Dr. Jellinek anstellte"
+- translation: "Experiments that I made last summer together with Dr. Jellinek" (translation by the agent)
+- edition opened: p.521; https://doi.org/10.1002/bbpc.19070133205, no leaf, OCR (machine text served by Exa; spelling restored by the agent)
+- note: Jost: "Ueber diese Messungen, die im Laufe des vergangenen Winters ausgefuhrt wurden, teilt Herr Jost folgendes mit". Tie (joint work).
+
+### L38-T16
+- claim: In 1908 Haber and Le Rossignol concluded that Nernst's runs never reached equilibrium.
+- class: content of a paper
+- source: Haber, Le Rossignol, "Bestimmung des Ammoniakgleichgewichtes unter Druck", Z. Elektrochem. 14 (1908) 181-196; first printing.
+- type: D (document of the time)
+- quote: "... so dass wir schliessen müssen, dass bei diesen Bestimmungen das Gleichgewicht in keinem Fall erreicht worden ist."
+- translation: "... so that we must conclude that in these determinations equilibrium was in no case reached." (translation by the agent)
+- edition opened: p.181; https://doi.org/10.1002/bbpc.19080141502, no leaf, OCR (machine text served by Exa; spelling restored by the agent)
+- note: Jost replied (Z. Elektrochem. 14 (1908) 373-375, issued 10 July 1908; machine text; L38-T21) that equilibrium was also reached from the side of decomposition. Open: no later judgement was read.
+
+### L38-T17
+- claim: In the same article they concede that their results differ much less from Nernst's calculation than the 1905 estimate did.
+- class: content of a paper
+- source: Haber, Le Rossignol, "Bestimmung des Ammoniakgleichgewichtes unter Druck", Z. Elektrochem. 14 (1908) 181-196; first printing.
+- type: D (document of the time)
+- quote: "Mit Recht bemerkt Herr Nernst, dass unsere Resultate ein Ergebnis liefern, welches von seinen Rechnungen viel weniger abweicht, als der Wert, den Haber und van Oordt nach ihren Beobachtungen geschätzt haben."
+- translation: "Mr. Nernst rightly remarks that our results give an outcome which deviates much less from his calculations than the value that Haber and van Oordt estimated from their observations." (translation by the agent)
+- edition opened: pp.195-196; https://doi.org/10.1002/bbpc.19080141502, no leaf, OCR (machine text served by Exa; spelling restored by the agent)
+- note: Nernst's remark: where he made it is not identified.
+
+### L38-T18
+- claim: Nernst thanks K. George Falk for help with the correction of the proofs of the Silliman lectures.
+- class: tie
+- source: Nernst, Experimental and Theoretical Applications of Thermodynamics to Chemistry, New York 1907, Preface; first printing.
+- type: D (document of the time)
+- quote: "correction of the proofs, I have been assisted by Dr. K. George Falk"
+- translation: original in English
+- edition opened: https://archive.org/details/experimentaltheo00nernuoft, Preface, OCR
+- note: Tie (assistance with a book); nothing on the research.
+
+### L38-T19
+- claim: Nernst cites a comparison made jointly with v. Wartenberg.
+- class: tie
+- source: Nernst, memoir in Nachr. Ges. Wiss. Göttingen 1906, p.24; first printing.
+- type: D (document of the time)
+- quote: "von v. Wartenberg und mir"
+- translation: "by v. Wartenberg and me" (translation by the agent)
+- edition opened: https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000030/full/1000,/0/default.jpg, leaf 30, IMG
+- note: Tie (joint work; joint paper in Gött. Nachr. 1905, Heft 1, not opened). The five-word quote is as recorded in the agent's notes; verify on the leaf before quoting.
+
+### L38-T20
+- claim: Jost reports the 1907 measurements in Nernst's paper in Jost's own words.
+- class: tie
+- source: Nernst, "Über das Ammoniakgleichgewicht", Z. Elektrochem. 13 (1907) 521-524; first printing.
+- type: D (document of the time)
+- quote: "Ueber diese Messungen, die im Laufe des vergangenen Winters ausgeführt wurden, teilt Herr Jost folgendes mit"
+- translation: "On these measurements, carried out in the past winter, Mr. Jost reports the following" (translation by the agent)
+- edition opened: p.521; https://doi.org/10.1002/bbpc.19070133205, no leaf, OCR (machine text served by Exa; spelling restored by the agent)
+- note: Tie (joint work).
+
+### L38-T21
+- claim: In 1908 Jost says the measurements were undertaken at Nernst's instance and that equilibrium was reached from the decomposition side too.
+- class: content of a paper
+- source: Jost, "Über die Lage des Ammoniakgleichgewichtes", Z. Elektrochem. 14 (1908) 373-375; first printing.
+- type: D (document of the time)
+- quote: "Gleichzeitig unternahm ich es auf Veranlassung von Herrn Nernst, genaue Versuche anzustellen"
+- translation: "At the same time I undertook, at Mr. Nernst's instance, to make exact experiments" (translation by the agent)
+- edition opened: p.373; https://doi.org/10.1002/bbpc.19080142802, no leaf, OCR (machine text served by Exa; spelling restored by the agent)
+- note: Tie Jost-Nernst. Answers F; the decomposition-side statement is quoted in part 4b.
+
+### L38-T22
+- claim: In the 1908 English edition Haber calls Nernst's hypothesis unproved and allowable as a working hypothesis.
+- class: content of a paper
+- source: Haber, Thermodynamics of Technical Gas-Reactions, tr. Lamb, 1908, p.84.
+- type: D (document of the time)
+- quote: "Since, however, Nernst's fundamental hypothesis is a very simple one, it appears allowable to accept it as a working hypothesis."
+- translation: original in English
+- edition opened: https://archive.org/details/thermodynamicsof00haberich/page/n106, p.84, leaf 106, IMG
+- note: Judgement in print. p.101 (leaf 123, IMG): "It is certain that Nernst's system is the most interesting and comprehensive in this field."
+
+### L38-T23
+- claim: In December 1911 Planck states the theorem as zero entropy of every pure condensed substance at absolute zero.
+- class: content of a paper
+- source: Planck, "Über neuere thermodynamische Theorien", Ber. 45 (1912) 5-23, lecture of 16 December 1911; first printing.
+- type: D (document of the time)
+- quote: "die Entropie eines kondensierten (d. h. festen oder flüssigen) chemisch einheitlichen Stoffes beim Nullpunkt der absoluten Temperatur den Wert Null besitzt"
+- translation: "the entropy of a condensed (solid or liquid) chemically homogeneous substance has the value zero at absolute zero" (translation by the agent)
+- edition opened: https://doi.org/10.1002/cber.19120450103, no leaf, OCR (machine text served by Exa; spelling restored by the agent), search extract
+- note: The 3rd edition of 1911 was not opened.
+
+## Weber 1875, Einstein 1907 and 1911
+
+### L38-H01
+- claim: Weber did most of the measurements in Berlin from December 1872 to July 1873 and the rest at Hohenheim and Stuttgart.
+- class: date
+- source: H. F. Weber, "Die specifischen Wärmen der Elemente Kohlenstoff, Bor und Silicium", Pogg. Ann. 154 (1875), p. 376; reprint from the programme of the academy (p. 367).
+- type: D
+- quote: "Der größere Theil der folgenden Untersuchungen ist in der Zeit vom December 1872 bis zum Juli 1873 im physikalischen Institut der Berliner Universität ausgeführt worden; der übrige Theil entstand im Laufe des letzten Jahres hier in Hohenheim (einiges in Stuttgart)."
+- translation: "The larger part of the following investigations was done from December 1872 to July 1873 in the physics institute of the Berlin university; the rest came into being in the last year here at Hohenheim (some at Stuttgart)." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1875_154_3 , leaf 55, IMG
+- note: none.
+
+### L38-H02
+- claim: Weber says that he was Helmholtz's assistant for 2 1/2 years and that Helmholtz gave him the use of the Berlin institute.
+- class: tie
+- source: as L38-H01, p. 376.
+- type: D
+- quote: "Hr. Geh. Rath Helmholtz, in dessen Laboratorium ich 2½ Jahre als Assistent thätig war, gestattete mir die unbeschränkteste Benutzung aller Hülfsmittel des Berliner physikalischen Instituts"
+- translation: "Privy Councillor Helmholtz, in whose laboratory I worked for 2 1/2 years as assistant, permitted me the fullest use of all the means of the Berlin physics institute" (translation by the agent)
+- edition opened: leaf 55, IMG
+- note: none.
+
+### L38-H03
+- claim: Rammelsberg, Tschermak and Rose lent Weber the material of the investigation.
+- class: tie
+- source: as L38-H01, p. 376.
+- type: D
+- quote: "Die HH. Professor Rammelsberg in Berlin, Prof. Tschermak in Wien und der jüngst verstorbene Prof. Rose in Berlin liehen mir in liberalster Weise das z. Th. sehr kostbare Untersuchungsmaterial."
+- translation: "Professor Rammelsberg in Berlin, Prof. Tschermak in Vienna and the lately deceased Prof. Rose in Berlin lent me most liberally the material, in part very costly." (translation by the agent)
+- edition opened: leaf 55, IMG
+- note: the sentence covers all materials; which person lent which diamond is in pp. 394 and 401 (B.3).
+
+### L38-H04
+- claim: Weber concluded in 1875 that the exceptions to the law of Dulong and Petit are removed, because carbon, boron and silicon reach atomic heats of 5,5 to 5,8 at high temperature.
+- class: content of a paper
+- source: as L38-H01, p. 575.
+- type: D
+- quote: "Die drei merkwürdigen Ausnahmen des Dulong-Petit'schen Gesetzes, denen man bisher rathlos gegenüberstand, sind hierdurch beseitigt"
+- translation: "The three remarkable exceptions to the law of Dulong and Petit, before which one stood helpless until now, are removed by this" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1875_154_4 , leaf 94, IMG
+- note: none.
+
+### L38-H05
+- claim: Weber's "true" specific heat printed for 247,0 degC belongs to 257,0 degC.
+- class: content of a paper
+- source: as L38-H01, p. 400.
+- type: D
+- quote: "247,0 ... 0,3026" (the row of the printed table)
+- translation: "not needed"
+- edition opened: leaf 79, IMG
+- note: agent's inference from the printed limits 232,0 and 282,0. The value passes to Landolt-Börnstein (247,0) and to Einstein (520,0 K for 530 K).
+
+### L38-H06
+- claim: Einstein's paper on specific heats is signed Bern, November 1906, and was received on 9 November 1906.
+- class: date
+- source: A. Einstein, "Die Plancksche Theorie der Strahlung und die Theorie der spezifischen Wärme", Ann. Phys. (4) 22, p. 190.
+- type: D
+- quote: "Bern, November 1906. (Eingegangen 9. November 1906.)"
+- translation: "Bern, November 1906. (Received 9 November 1906.)" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1907_22_1 , leaf 199, IMG
+- note: issue: January 1907 (p. 800).
+
+### L38-H07
+- claim: Einstein states that the formula cannot be exact and that a frequency independent of the energy is without doubt not permissible.
+- class: quote
+- source: as L38-H06, p. 188.
+- type: D
+- quote: "Endlich aber ist die Annahme, daß die in Betracht kommenden Elementargebilde eine von der Energie (Temperatur) unabhängige Schwingungsfrequenz besitzen, ohne Zweifel unzulässig."
+- translation: "Finally, the assumption that the elementary structures in question have a vibration frequency independent of the energy (temperature) is without doubt not permissible." (translation by the agent)
+- edition opened: leaf 197, IMG
+- note: none.
+
+### L38-H08
+- claim: Einstein took H. F. Weber's diamond data from the tables of Landolt and Börnstein.
+- class: content of a paper
+- source: as L38-H06, p. 190.
+- type: D
+- quote: "Ich benutze die Beobachtungsresultate von H. F. Weber, die ich den Tabellen von Landolt und Börnstein entnahm (vgl. nachstehende Tabelle)."
+- translation: "I use the observations of H. F. Weber, which I took from the tables of Landolt and Börnstein (see the table below)." (translation by the agent)
+- edition opened: leaf 199, IMG
+- note: class of the relation in this paper: use of work. No other tie with Weber was tested here (task lives).
+
+### L38-H09
+- claim: Einstein derived lambda = 11,0 um for diamond from the point T = 331,3 K, c = 1,838.
+- class: content of a paper
+- source: as L38-H06, p. 190.
+- type: D
+- quote: "Für T = 331,3 ist c = 1,838; hieraus folgt nach der angegebenen Methode λ = 11,0 μ."
+- translation: "For T = 331,3, c = 1,838; from this follows by the stated method lambda = 11,0 um." (translation by the agent)
+- edition opened: leaf 199, IMG
+- note: beta = 4,86.10^-11 gives beta nu = 1325 K (agent). No "1300 K" is printed. Exact inversion gives 11,09 um.
+
+### L38-H10
+- claim: A correction received on 3 March 1907 withdraws the unconditional prediction of an absorption of diamond at 11 um.
+- class: act
+- source: A. Einstein, "Berichtigung zu meiner Arbeit: Die Plancksche Theorie der Strahlung etc.", Ann. Phys. (4) 22, p. 800.
+- type: D
+- quote: "Es ist also nach der Theorie zu erwarten, daß der Diamant entweder bei λ = 11 μ ein Absorptionsmaximum aufweist, oder daß derselbe überhaupt keine optisch nachweisbare ultrarote Eigenfrequenz besitzt."
+- translation: "By the theory it is therefore to be expected that diamond either shows an absorption maximum at lambda = 11 um, or has no optically detectable infrared eigenfrequency at all." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1907_22_4 , leaf 193, IMG
+- note: none.
+
+### L38-H11
+- claim: Sutherland's paper of October 1910 found calculated mechanical wavelengths of four alkali halides about 8 times the measured ones.
+- class: content of a paper
+- source: W. Sutherland, "The Mechanical Vibration of Atoms", Phil. Mag. (6) 20, p. 659; signed Melbourne, June 1910.
+- type: D
+- quote: "The mean value of the ratio is 8·00."
+- translation: "not needed"
+- edition opened: https://archive.org/details/londonedinburg6201910lond , leaf 723, IMG
+- note: none.
+
+### L38-H12
+- claim: Eduard Riecke presented Madelung's paper on the relation between elastic constants and the infrared frequency of two-atom crystals to the Göttingen society on 29 January 1910.
+- class: date
+- source: E. Madelung, "Molekulare Eigenschwingungen", Phys. Z. 11, p. 898, footnote; reprint from the Göttingen Nachrichten 1910.
+- type: D
+- quote: "Vorgelegt von Eduard Riecke in der Sitzung d. Ges. vom 29. Jan. 1910."
+- translation: "Presented by Eduard Riecke at the session of the Society of 29 January 1910." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1910-10-15_20 , leaf 25, IMG
+- note: Einstein's note cites also a communication of 20 February 1909: not opened.
+
+### L38-H13
+- claim: Einstein's first paper of 1911 was received on 30 November 1910.
+- class: date
+- source: A. Einstein, "Eine Beziehung zwischen dem elastischen Verhalten und der spezifischen Wärme ...", Ann. Phys. (4) 34, p. 174.
+- type: D
+- quote: "(Eingegangen 30. November 1910.)"
+- translation: "(Received 30 November 1910.)" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1911_34_1 , leaf 185, IMG
+- note: none.
+
+### L38-H14
+- claim: Zangger drew Einstein's attention to Sutherland's remark.
+- class: tie
+- source: as L38-H13, p. 170.
+- type: D
+- quote: "Mein Kollege, Hr. Prof. Zangger, machte mich auf eine wichtige Bemerkung aufmerksam, die Sutherland neulich publizierte."
+- translation: "My colleague, Prof. Zangger, drew my attention to an important remark which Sutherland published recently." (translation by the agent)
+- edition opened: leaf 181, IMG
+- note: the print gives no date for the act. The footnote mark after "Sutherland" is left out of the quote.
+
+### L38-H15
+- claim: Einstein judged the agreement of 73 um and 90 um for silver as truly surprising.
+- class: quote
+- source: as L38-H13, p. 174.
+- type: D
+- quote: "Diese nahe Übereinstimmung ist wahrhaft überraschend."
+- translation: "This close agreement is truly surprising." (translation by the agent)
+- edition opened: leaf 185, IMG
+- note: the ratio of the two wavelengths is 1,23.
+
+### L38-H16
+- claim: In a note received on 30 January 1911 Einstein gave the priority for the relation to Madelung.
+- class: act
+- source: A. Einstein, "Bemerkung zu meiner Arbeit ...", Ann. Phys. (4) 34, p. 590.
+- type: D
+- quote: "Es war mir entgangen, daß E. Madelung zuerst auf diesen fundamental wichtigen Zusammenhang aufmerksam gemacht hat."
+- translation: "It had escaped me that E. Madelung was the first to draw attention to this fundamentally important connection." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1911_34_3 , leaf 217, IMG
+- note: class of the relation: judgement in print. Letters between the two were not searched in an archive; CPAE vol. 5 was not opened.
+
+### L38-H17
+- claim: Einstein's second paper of 1911 is signed Prague, May 1911, and was received on 4 May 1911.
+- class: date
+- source: A. Einstein, "Elementare Betrachtungen über die thermische Molekularbewegung in festen Körpern", Ann. Phys. (4) 35, p. 694.
+- type: D
+- quote: "Prag, Mai 1911. (Eingegangen 4. Mai 1911.)"
+- translation: "Prague, May 1911. (Received 4 May 1911.)" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1911_35_9 , leaf 81, IMG
+- note: a "Nachtrag zur Korrektur" follows on the page.
+
+### L38-H18
+- claim: Einstein writes that the measurements of Nernst and his students show a systematic difference from the theoretical law.
+- class: quote
+- source: as L38-H17, p. 679.
+- type: D
+- quote: "Die Untersuchungen Nernsts und seiner Schüler haben nun ergeben, daß die spezifische Wärme zwar im ganzen das aus der Strahlungstheorie gefolgerte Verhalten zeigt, daß aber das wahre Gesetz der spezifischen Wärme von dem theoretisch gefundenen systematisch abweicht."
+- translation: "The investigations of Nernst and his students have now shown that the specific heat does show on the whole the behaviour that follows from radiation theory, but that the true law of specific heat differs systematically from the one found by theory." (translation by the agent)
+- edition opened: leaf 66, IMG
+- note: none.
+
+### L38-H19
+- claim: Nernst sent Einstein the proof sheet of the paper of Nernst and Lindemann while Einstein was working on the same problem.
+- class: tie
+- source: as L38-H17, p. 685.
+- type: D
+- quote: "Während ich mich ziemlich resultatlos mit der Durchführung dieses Planes quälte, erhielt ich von Nernst den Korrekturbogen einer Arbeit zugesandt, in welcher eine überraschend brauchbare vorläufige Lösung der Aufgabe enthalten ist."
+- translation: "While I was struggling with the execution of this plan, with little result, Nernst sent me the proof sheet of a work which contains a surprisingly usable preliminary solution of the problem." (translation by the agent)
+- edition opened: leaf 72, IMG
+- note: no date for the sending is printed.
+
+### L38-H20
+- claim: Einstein concludes that each atom must have a frequency range of the order of the frequency itself.
+- class: content of a paper
+- source: as L38-H17, p. 685.
+- type: D
+- quote: "Wir haben also jedem Atom nicht eine bestimmte Frequenz, sondern einen Frequenzbereich Δν zuzuschreiben, der von derselben Größenordnung wie die Frequenz selber ist."
+- translation: "We must therefore ascribe to each atom not a definite frequency but a frequency range which is of the same order as the frequency itself." (translation by the agent)
+- edition opened: leaf 72, IMG
+- note: none.
+
+### L38-H21
+- claim: Einstein writes that Lindemann's formula seems to agree much better than his own.
+- class: quote
+- source: as L38-H17, p. 689.
+- type: D
+- quote: "Die Lindemannsche Formel scheint sogar viel besser zu stimmen als meine auf weniger gewagter Grundlage ruhende Formel."
+- translation: "Lindemann's formula even seems to agree much better than my formula, which rests on a less daring basis." (translation by the agent)
+- edition opened: leaf 76, IMG
+- note: judgement in print.
+
+### L38-H22
+- claim: Einstein states that neither mechanics nor energy quanta explain Eucken's thermal conductivity of insulators.
+- class: content of a paper
+- source: as L38-H17, p. 692.
+- type: D
+- quote: "Wir müssen daraus schließen, daß die Mechanik nicht imstande ist, die thermische Leitfähigkeit der Nichtleiter zu erklären. Es ist hinzuzufügen, daß auch die Annahme von einer quantenhaften Verteilung der Energie zur Erklärung von Euckens Resultaten nichts beiträgt."
+- translation: "We must conclude from this that mechanics cannot explain the thermal conductivity of non-conductors. It is to be added that the assumption of a quantum distribution of energy also contributes nothing to the explanation of Eucken's results." (translation by the agent)
+- edition opened: leaf 79, IMG
+- note: none.
+
+### L38-H23
+- claim: Weber judged his high-temperature results more correct than Dewar's, because of the way the temperature of the sample was fixed.
+- class: quote
+- source: as L38-H01, p. 422.
+- type: D
+- quote: "aus diesem Grunde halte ich die Resultate meiner Versuche für die richtigeren."
+- translation: "for this reason I hold the results of my experiments to be the more correct ones." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1875_154_3 , leaf 101, OCR
+- note: judgement in print. An answer from Dewar was not searched.
+
+## Nernst, Eucken, Koref and Lindemann, 1909 to 1911
+
+### L38-M01
+- claim: Eucken worked out the electric method at Nernst's suggestion (received 28 July 1909).
+- class: tie
+- source: A. Eucken, "Über die Bestimmung spezifischer Wärmen bei tiefen Temperaturen", Physik. Zeitschr. 10, 586-589 (1909); first printing.
+- type: D
+- quote: "regte mich Herr Professor Nernst gütigst an, einige Versuche anzustellen zur Ausarbeitung folgender Methode" (p. 586); "Herrn Prof. Nernst möchte ich auch an dieser Stelle für seine liebenswürdige Beihilfe bei dieser Arbeit meinen aufrichtigen Dank sagen." (p. 589)
+- translation: Professor Nernst kindly prompted me to make experiments to work out the following method; I thank Professor Nernst for his kind help. (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-09-01_17, leaves 17 and 20, IMG
+- note: none.
+
+### L38-M02
+- claim: Nernst began platinum-wire measurements with Pollitzer's help on Eucken's method (lecture 17 February 1910).
+- class: tie
+- source: W. Nernst, "Untersuchungen ... II", Sitzungsber. Berlin 1910, 262; first printing.
+- type: D
+- quote: "Eine solche Methode hat nun kürzlich auf meinen Vorschlag Hr. Dr. EUCKEN ausgearbeitet, und so habe ich, von meinem Privatassistenten Hrn. Dr. POLLITZER mit Eifer und Verständnis unterstützt, zunächst auf diesem Wege in obiger Richtung zu arbeiten begonnen."
+- translation: Dr. Eucken recently worked out such a method at my suggestion, and, supported with zeal and understanding by my private assistant Dr. Pollitzer, I began to work this way. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1910deut, leaf 304, IMG
+- note: none.
+
+### L38-M03
+- claim: Nernst, Koref and Lindemann published a joint paper on a copper vacuum calorimeter; Koref proposed its envelope.
+- class: tie
+- source: Nernst, Koref, Lindemann, "Untersuchungen ... I", Sitzungsber. 1910, 247-261; first printing.
+- type: D
+- quote: "Diese sehr einfache und praktische Vorrichtung schlug uns Hr. Koref vor." (p. 249)
+- translation: Mr. Koref proposed this very simple and practical device to us. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1910deut, leaf 291, IMG
+- note: none.
+
+### L38-M04
+- claim: In February 1910 Nernst said Lindemann and Magnus were working out the comparison with Einstein's theory, with which the data agreed only qualitatively.
+- class: content of a paper
+- source: Nernst II, p. 276.
+- type: D
+- quote: "Dies ist qualitativ im Einklang mit der von Hrn. EINSTEIN entwickelten Theorie; mit der quantitativen Bearbeitung des Beobachtungsmaterials nach dieser Richtung sind die HH. LINDEMANN und MAGNUS beschäftigt."
+- translation: This agrees qualitatively with the theory developed by Mr. Einstein; Messrs. Lindemann and Magnus are occupied with the quantitative treatment. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1910deut, leaf 318, IMG
+- note: none.
+
+### L38-M05
+- claim: Lindemann derived the frequency formula from the melting point and thanked Nernst for continued interest (received 25 June 1910).
+- class: tie
+- source: F. A. Lindemann, "Über die Berechnung molekularer Eigenfrequenzen", Physik. Zeitschr. 11, 609-612 (1910); first printing.
+- type: D
+- quote: "Zum Schluß sei mir gestattet, Herrn Professor Nernst für sein stetes förderndes Interesse an dieser Arbeit meinen tiefsten Dank auszusprechen." (p. 612)
+- translation: Allow me to express my deepest thanks to Professor Nernst for his constant helpful interest in this work. (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1910-07-15_14, leaf 3, IMG
+- note: p. 612 footnote announces a Berlin dissertation by Lindemann; it does not name a supervisor.
+
+### L38-M06
+- claim: On 26 January 1911 Nernst told the Academy that the measurements were undertaken to test his heat theorem, for which specific heats at low temperature were lacking.
+- class: motive
+- source: Nernst, "Über neuere Probleme der Wärmetheorie", Sitzungsber. 1911, 74-75; first printing.
+- type: D (statement of the author about 5 years earlier)
+- quote: "nunmehr eine andere dringendere Aufgabe an mich heran, nämlich die möglichst genaue Prüfung des neuen Wärmesatzes"
+- translation: another, more urgent task now came to me, namely the most exact possible test of the new heat theorem. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1911deut, leaves 90-91, IMG
+- note: agrees with M12. p. 75 adds that the missing data were "lediglich in der Bestimmung spezifischer Wärmen bis zu möglichst tiefen Temperaturen hinab" (only specific heats down to the lowest temperatures).
+
+### L38-M07
+- claim: In the same lecture Nernst credited Lindemann, one of his co-workers, with the melting-point formula.
+- class: quote
+- source: as M06, p. 84.
+- type: D
+- quote: "Aber Hrn. LINDEMANN, einem meiner Mitarbeiter, der sich auf meine Veranlassung mit Messungen der spezifischen Wärme beschäftigt, gelang es ganz kürzlich in sehr einfacher und origineller Weise, diese Schwingungszahl aus dem Schmelzpunkt Ts, dem Atomgewicht m und dem Atomvolum V des betreffenden Elementes zu berechnen."
+- translation: Mr. Lindemann, one of my co-workers, who at my instance is occupied with measurements of specific heat, very recently succeeded in a very simple and original way in calculating this frequency from the melting point, atomic weight and atomic volume. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1911deut, leaf 100, IMG
+- note: "ganz kürzlich", although the Phys. Zeitschr. paper was received in June 1910.
+
+### L38-M08
+- claim: In January 1911 Nernst reported that near the boiling point of hydrogen the fall seemed weaker than Einstein's formula requires, and proposed several frequencies as a possible cause.
+- class: content of a paper
+- source: as M06, p. 84.
+- type: D
+- quote: "allerdings scheint es, als ob bei sehr tiefen Temperaturen, etwa bei derjenigen des siedenden Wasserstoffs, die Abnahme nicht ganz so stark ist, als es die Formel EINSTEINS verlangen würde."
+- translation: it does seem that at very low temperatures, about that of boiling hydrogen, the decrease is not quite as strong as Einstein's formula would require. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1911deut, leaf 100, IMG
+- note: none.
+
+### L38-M09
+- claim: Professor Wiener and Dr. Lilienfeld supplied liquid hydrogen from a Leipzig plant for runs on lead and copper.
+- class: tie
+- source: Nernst, "Untersuchungen ... III", Sitzungsber. 1911, 306; first printing.
+- type: D
+- quote: "ich möchte auch hier Hrn. Prof. WIENER und Hrn. Dr. LILIENFELD für ihr großes Entgegenkommen vielmals danken."
+- translation: here too I thank Prof. Wiener and Dr. Lilienfeld very much for their great helpfulness. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1911deut, leaf 336, IMG
+- note: the date of the supply is not printed.
+
+### L38-M10
+- claim: Pollitzer helped with the experiments and apparatus of paper III.
+- class: tie
+- source: Nernst III, p. 315.
+- type: D
+- quote: "Bei den vorstehend mitgeteilten häufig recht schwierigen experimentellen Arbeiten wurde ich von meinem Privatassistenten Hrn. Dr. POLLITZER wiederum aufs eifrigste unterstützt"
+- translation: in the often quite difficult experiments reported above my private assistant Dr. Pollitzer again supported me most zealously. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1911deut, leaf 345, IMG
+- note: none.
+
+### L38-M11
+- claim: Nernst told Lindemann the resistance relations before publication and suggested the electron-theory reading of paper IV.
+- class: tie
+- source: F. A. Lindemann, "Untersuchungen ... IV", Sitzungsber. 1911, 316; first printing.
+- type: D
+- quote: "Hr. Prof. NERNST teilte mir schon vor der Publikation die oben bebeschriebenen interessanten Beziehungen zwischen der elektrischen Leitfähigkeit der Metalle und ihrem Energieinhalte mit; auf seine Anregung befaßte ich mich daraufhin mit der Deutung dieser Gesetze im Sinne der Elektronentheorie"
+- translation: Prof. Nernst told me, before publication, the relations described above; at his suggestion I then took up their interpretation in electron theory. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1911deut, leaf 346, IMG
+- note: "bebeschriebenen" as printed.
+
+### L38-M12
+- claim: Nernst wrote that quantum theory was not the occasion of the investigation; its preparations were more than 5 years old and its aim was the test of his heat theorem.
+- class: motive
+- source: Nernst, "Der Energieinhalt fester Stoffe", Ann. Phys. (4) 36, 395 (1911); first printing.
+- type: D (own statement about earlier work)
+- quote: "Doch war dies nicht der spezielle Anlaß zu der vorliegenden Untersuchung, zu der die Vorarbeiten schon mehr als 5 Jahre zurückliegen. Um das von mir aufgestellte Wärmetheorem einer genauen Prüfung zu unterziehen, mußte der Verlauf der Atomwärmen fester und flüssiger Stoffe bei sehr tiefen Temperaturen bekannt sein"
+- translation: Yet this was not the particular occasion of the present investigation, whose preparations go back more than 5 years. To test my heat theorem exactly, the course of the atomic heats of solids and liquids at very low temperatures had to be known. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1911_36_12, leaf 190, IMG
+- note: refutes "to test a formula of Einstein" as the motive.
+
+### L38-M13
+- claim: Nernst and Lindemann found the two-term formula by trial (lecture 6 April, issued 4 May 1911).
+- class: quote
+- source: Nernst and Lindemann, "Untersuchungen ... V", Sitzungsber. 1911, 496; first printing.
+- type: D
+- quote: "Die erste Aufgabe löst folgende von uns durch Probieren gefundene Formel:"
+- translation: the first problem is solved by the following formula, which we found by trial. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1911deut, leaf 544, IMG
+- note: see M14.
+
+### L38-M14
+- claim: The authors offered half-size quanta for the potential energy and said neither the old nor the new hypothesis follows from mechanics.
+- class: content of a paper
+- source: as M13, p. 500.
+- type: D
+- quote: "Aus den Prinzipien der Mechanik läßt sich natürlich weder die alte noch die neue Hypothese ableiten"
+- translation: from the principles of mechanics neither the old nor the new hypothesis can of course be derived. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1911deut, leaf 548, IMG
+- note: the derivation referred to (Z. Elektrochem. 17, 268) is not opened.
+
+### L38-M15
+- claim: The court jeweller Marcus lent about 22 g of diamonds for the measurements.
+- class: tie
+- source: Ann. Phys. 36, 418; also V p. 497.
+- type: D
+- quote: "Hr. Hofjuwelier Marcus stellte mir für diesen Zweck mit größter Freundlichkeit, wofür ich auch an dieser Stelle danken möchte, 21,95 g schöner klarer Steine zur Verfügung"
+- translation: Mr. Marcus, court jeweller, very kindly placed 21.95 g of fine clear stones at my disposal for this purpose, for which I thank him here. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1911_36_12, leaf 213, IMG
+- note: none.
+
+### L38-M16
+- claim: Nernst stated in August 1911 (date of receipt) that his 1910 values for lead and silver were too high at the lowest temperatures because the platinum coefficient below 70 K was not then known.
+- class: act
+- source: Ann. Phys. 36, 411.
+- type: D
+- quote: "Die in der früheren Mitteilung (l. c. p. 269) für Blei und Silber gegebenen Zahlen waren bei den tiefsten Temperaturen etwas zu hoch, weil damals der starke Abfall des Temperaturkoeffizienten des Platins unterhalb 70° abs. (vgl. p. 405) noch nicht bekannt war."
+- translation: the numbers for lead and silver in the earlier paper were somewhat too high at the lowest temperatures, because the strong fall of the temperature coefficient of platinum below 70 abs. was not yet known. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1911_36_12, leaf 206, IMG
+- note: paper signed July 1911, received 17 August 1911.
+
+### L38-M17
+- claim: Nernst called the first part of his theorem an experimental fact and the second part only supported.
+- class: content of a paper
+- source: Ann. Phys. 36, 435.
+- type: D
+- quote: "Damit ist aber der erste Teil meines Wärmetheorems, nämlich der Ansatz (6) lim dU/dT = 0 (bei T = 0) eine experimentelle Tatsache geworden."
+- translation: with this the first part of my heat theorem has become an experimental fact. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1911_36_12, leaf 230, IMG
+- note: second part (7) lim dA/dT = lim dU/dT: "erbringt diese Untersuchung mancherlei neues Material." (same page).
+
+### L38-M18
+- claim: Pollitzer supported the Annalen work as Nernst's private assistant for two years, with suggestions of his own.
+- class: tie
+- source: Ann. Phys. 36, 439.
+- type: D
+- quote: "hat mich mein Privatassistent Herr Dr. Pollitzer nicht nur durch seine unermüdliche Hingabe bei der Bewältigung der häufig großen und aufreibenden Schwierigkeiten, sondern auch durch eigene Vorschläge und selbstständige Initiative während der letzten beiden Jahre fortdauernd unterstützt."
+- translation: my private assistant Dr. Pollitzer supported me throughout the last two years, not only by untiring devotion but also by his own proposals and independent initiative. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1911_36_12, leaf 234, IMG
+- note: none.
+
+### L38-M19
+- claim: Nernst and Lindemann praised Einstein's formula while replacing it.
+- class: quote
+- source: V p. 495.
+- type: D
+- quote: "man wird trotz der numerischen Diskrepanz dem glücklichen genialen Griff Einsteins die Bewunderung nicht versagen dürfen."
+- translation: despite the numerical discrepancy one cannot refuse admiration to Einstein's fortunate stroke of genius. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1911deut, leaf 543, IMG
+- note: judgement in print, not a tie.
+
+## People, ties and images
+
+### L38-V01
+- claim: In March 1910, before the 16th, Nernst visited Einstein, and Einstein reported it in a letter from Zurich of 16 March.
+- class: tie
+- source: Einstein an J. Laub, Zürich, 16 March 1910, in M. Eckert and W. Pricha, Phys. Bl. 40 (1984), note [27], https://doi.org/10.1002/phbl.19840400202 (machine text); print of a copy made by the recipient. Day: ETH catalogue (REC).
+- type: D
+- quote: "Nernst, der eben bei mir war, und Rubens sind eifrig mit der experimentellen Prüfung beschäftigt, so daß man bald darüber orientiert sein wird."
+- translation: "Nernst, who was just with me, and Rubens are busy with the experimental test, so that one will soon know about it." (translation by the agent)
+- edition opened: https://doi.org/10.1002/phbl.19840400202 , OCR (umlauts restored). Also CPAE vol. 5, Doc. 199, https://einsteinpapers.press.princeton.edu/vol5-doc/232 (Wayback copy), leaf 282: HOLD: archive copy
+- note: Buchwald et al. 2013 say Rubens came too. CPAE n. 9, the way to Lausanne: HOLD: archive copy. No document states a purpose of the visit.
+
+### L38-V02
+- claim: In March 1910 Nernst wrote to Arthur Schuster about the meeting and called Einstein a Boltzmann redivivus.
+- class: quote
+- source: Nernst to Schuster, March 1910; English in Berends and Lambert, Europhysics News 42/5 (2011), from Barkan 1993.
+- type: D (quoted in translation)
+- quote: "It was for me an extremely stimulating and interesting encounter."
+- translation: published English; original language not obtained
+- edition opened: https://doi.org/10.1051/epn/2011502 , SEC
+- note: Huebener (electrochem.org) gives 10 March. The day 17 March and the shelfmark Royal Society Sc. 130 come from CPAE 5 p. 233 n. 9: HOLD: archive copy. Print "March 1910".
+
+### L38-V03
+- claim: Einstein held in March 1910 that the quantum theory was settled for him and that specific heats seemed to confirm his predictions.
+- class: quote
+- source: as L38-V01
+- type: D
+- quote: "Die Quantentheorie steht mir fest. Meine Voraussagen inbetreff der spezifischen Wärmen scheinen sich glänzend zu bestätigen."
+- translation: "For me the quantum theory is settled. My predictions on specific heats seem to be confirmed splendidly." (translation by the agent)
+- edition opened: as L38-V01, OCR
+- note: "glänzend" is Einstein's word. Nernst's printed word of 17 February 1910 is "qualitativ im Einklang".
+
+### L38-V04
+- claim: Nernst told Haber by letter, before May 1907, that he found ammonia contents three to four times smaller than Haber's value implied.
+- class: tie
+- source: Haber's remarks in the discussion of W. Nernst, "Über das Ammoniakgleichgewicht", Z. Elektrochem. 13 (1907); first printing.
+- type: D
+- quote: "Eine briefliche Verständigung mit unserem Herrn Präsidenten, der mir mitteilte, dass er Ammoniakgehalte finde, die drei- bis viermal kleiner seien"
+- translation: "An exchange of letters with our President, who told me that he found ammonia contents three to four times smaller" (translation by the agent)
+- edition opened: https://doi.org/10.1002/bbpc.19070133205 , publisher's machine text, OCR
+- note: the letter itself not found; Haber and Le Rossignol print the date "im Herbst 1906" (Ber. 40 (1907) 2144; theorem task).
+
+### L38-V05
+- claim: At Hamburg Nernst called Haber's earlier figures very incorrect and said the yields were about three times smaller than expected.
+- class: quote
+- source: as L38-V04
+- type: D
+- quote: "nach den stark unrichtigen Zahlen Habers"
+- translation: "after Haber's very incorrect figures" (translation by the agent)
+- edition opened: as L38-V04; Johnson 2022, pdf p. 136, note 40; OCR
+- note: the speakers revised the printed text.
+
+### L38-V06
+- claim: After the meeting Haber wrote to Abegg that the row with Nernst had taken such a form that he wanted a sentence of praise struck from the printed discussion.
+- class: tie
+- source: Haber to R. Abegg, undated, Archiv der MPG, Va Rep. 0005, HS 848, quoted by Johnson 2022, pdf p. 139, note 49.
+- type: D (quoted by H)
+- quote: "Der Krach mit Nernst hat Formen angenommen, die das erwünscht machen."
+- translation: "The row with Nernst has taken forms that make this desirable." (translation by the agent)
+- edition opened: https://library.oapen.org/bitstream/handle/20.500.12657/54417/1/978-3-030-85532-1.pdf , SEC
+- note: date disputed: summer 1907 (Johnson) or December 1907 (Stoltzenberg, Zott).
+
+### L38-V07
+- claim: Einstein praised Weber's lectures on heat in February 1898. HOLD: archive copy.
+- class: tie
+- source: Einstein an M. Marić, 16 February 1898, CPAE vol. 1, Doc. 39, p. 212.
+- type: D
+- quote: "Weber las über die Wärme (Temperatur, Wärmemengen, Wärmebewegung, dynamische Gastheorie) mit großer Meisterschaft."
+- translation: "Weber lectured on heat with great mastery." (translation by the agent; bracket omitted)
+- edition opened: https://einsteinpapers.press.princeton.edu/vol1-doc/280 (Wayback), OCR
+- note: HOLD: archive copy. Do not quote until the user decides.
+
+### L38-V08
+- claim: In 1901 Einstein believed that Weber worked against his applications.
+- class: motive
+- source: Einstein an M. Grossmann, 14 April 1901, CPAE vol. 1, Doc. 100, in the transcription of the ETH.
+- type: D
+- quote: "wenn Weber nicht ein falsches Spiel gegen mich spielte"
+- translation: "if Weber were not playing a false game against me" (translation by the agent)
+- edition opened: https://www.e-manuscripta.ch/zuthsa/content/pagetext/3798499 , SEC
+- note: a belief of one side; no evidence of what Weber did. The letter to Marić of 27 March 1901 (Doc. 94) says the same: HOLD: archive copy.
+
+### L38-V09
+- claim: Koref's dissertation thanks Nernst as teacher for suggesting the work.
+- class: tie
+- source: F. Koref, Dissertation, Berlin 1910, p. 30.
+- type: D
+- quote: "meinem hochverehrten Lehrer, Herrn Prof. W. Nernst für die Anregung zu dieser Arbeit"
+- translation: "my highly esteemed teacher, Prof. W. Nernst, for suggesting this work" (translation by the agent)
+- edition opened: https://archive.org/details/IA41533914_0137 , leaf 30, IMG
+- note: subject is carbon disulphide equilibrium.
+
+### L38-V10
+- claim: Koref was born at Hanau on 12 December 1884 and passed the doctoral examination on 18 November 1909.
+- class: date
+- source: Koref, Dissertation, Lebenslauf.
+- type: D
+- quote: "Ich wurde am 12. Dezember 1884 zu Hanau a. Main geboren"; "Die Promotionsprüfung bestand ich am 18. November 1909."
+- translation: "I was born on 12 December 1884 at Hanau on the Main"; "I passed the doctoral examination on 18 November 1909." (translation by the agent)
+- edition opened: https://archive.org/details/IA41533914_0137 , leaf 31, IMG
+- note: none.
+
+### L38-V11
+- claim: Lindemann entered Nernst's Berlin institute and took the doctorate there.
+- class: tie
+- source: G. P. Thomson, Biogr. Mem. Fell. R. Soc. 4 (1958) 45, abstract.
+- type: R (later source; the papers opened do not state the doctorate)
+- quote: "was accepted by Nernst into his Physikalisch Chemisches Institut in Berlin, where he took his Ph.D. in 1910"
+- translation: none needed
+- edition opened: https://royalsocietypublishing.org/rsbm/article/doi/10.1098/rsbm.1958.0005/89125 , SEC
+- note: library records print the thesis in 1911; thesis not opened.
+
+### L38-V12
+- claim: Nernst's Berlin institute was renamed in April 1905 and nearly doubled in size by the opening of 9 January 1909.
+- class: act
+- source: W. Nernst and J. Sand, "Das physikalisch-chemische Institut", in M. Lenz, Geschichte der Universität Berlin, 1910.
+- type: D
+- quote: "Durch die beiden zweistöckigen Anbauten ... gewann in zwei Stockwerken fast eine Verdoppelung seines bisherigen Umfangs."
+- translation: "Through the two two-storey wings ... it gained on two floors almost a doubling of its former size." (translation by the agent)
+- edition opened: http://nernst.de/pci-berlin/pci-berlin1910.htm , SEC
+- note: the ellipsis joins two sentences of the original: print the second only.
+
+### L38-V13
+- claim: Haber's demonstration of liquid ammonia to BASF was on 2 July 1909.
+- class: date
+- source: E. and J. Jaenicke, "Haber", NDB 7 (1966).
+- type: H
+- quote: "am 2.7.1909 Alwin Mittasch als dem Vertreter der Badischen Anilin- und Sodafabrik"
+- translation: "on 2 July 1909 to Alwin Mittasch as the representative of BASF" (translation by the agent)
+- edition opened: https://www.deutsche-biographie.de/gnd118699814.html , SEC
+- note: Johnson ch. 12 agrees and adds Kranz.

@@ -507,7 +507,7 @@ pp. 690-693: k = alpha (9/13) nu v^{-1/3} N^{-2/3} dW/dT; KCl 0,0007 alpha again
 
 ### G.7 Nernst and Lindemann form, as Einstein reads it
 
-p. 686: half the time nu, half nu/2. An empirical form. No derivation in Einstein's text. Task coldmeasure owns the form.
+p. 686: half the time nu, half nu/2. Einstein gives no derivation. Nernst and Lindemann say that the form was found by trial (Sitzungsber. Berlin 1911, p. 496) and then give an argument with half quanta (p. 500). Task coldmeasure owns the form.
 
 ## 6. Inputs from other persons
 

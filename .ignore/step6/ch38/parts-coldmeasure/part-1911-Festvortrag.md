@@ -1,0 +1,23 @@
+## Festvortrag: Nernst, "Über neuere Probleme der Wärmetheorie" (26 January 1911)
+
+### Head
+- Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften 1911, pp. 65-90, "Öffentliche Sitzung vom 26. Januar 1911" (the Emperor's birthday session, p. 89). First printing. Scan archive.org sitzungsberichte1911deut, leaf = page + 16. Access: page images pp. 74, 75, 79, 84, 86, 88 (IMG); the rest in machine text (OCR), read through p. 90.
+- A public lecture for a general audience: the best single narrative source for the chapter.
+
+### Page map
+- pp. 65-70 [OCR]. Method of a laboratory; Waterston; heat as motion; absolute zero −273.09°; iridium vessels, explosion method (Pier); gas laws.
+- p. 71 [OCR]. How the theorem arose from gas equilibria: "so vermutete ich denn, daß noch ein dritter Satz ganz allgemeiner Natur existieren müßte". Planck has treated it.
+- pp. 72-74 [OCR; p. 74 IMG]. Statement: at low temperature A and U become tangent, and the common tangent is parallel to the temperature axis; Fig. 1 (Pb + 2AgCl).
+- p. 74 [IMG]. "Als ich das erwähnte Wärmetheorem vor 5 Jahren aufstellte" ... a satisfactory exact test was possible only in isolated cases, because specific heats down to low temperature "kaum für irgendein Beispiel vollständig genug gemessen worden" [this is the motive for the measurements].
+- p. 75 [OCR]. Quote: "so entstand jetzt die Aufgabe, umgekehrt möglichst nahe zum absoluten Nullpunkt der Temperatur herabzugehen". A new field of work had to be opened; the wish to use liquid helium later.
+- p. 76 [OCR]. Money: liquid air is for sale in Berlin; "durch die Stiftung eines thermodynamischen Fonds von privaten Seiten die letztgenannten Arbeiten eine große Unterstützung erfuhren". [No donor is named.] Electric method in short words; list of 10 reactions tested.
+- pp. 77-78 [OCR]. Kinetic theory; Boltzmann.
+- p. 79 [IMG]. Quote: "obwohl von mir, soweit es sich lediglich um die Prüfung meines Wärmesatzes handelte, die theoretische Deutung der spezifischen Wärmen hätte außer Betracht gelassen werden können, so eröffnete sich doch anderseits die Aussicht, auf diesem Wege zu einem tieferen Einblick in das Wesen jenes Satzes zu gelangen." **The quantum interpretation was not needed for the test; it came in second.**
+- pp. 80-81 [OCR]. Boltzmann's failures; Planck's quanta.
+- pp. 81-82 [OCR]. Quote (p. 81): "Wenige Jahre darauf (1907) verallgemeinerte Einstein die Plancksche Anschauung dahin, daß sie auf jedes schwingende Atom ... anzuwenden sei". Fig. 2 (3RT against E). Extension to glasses and rotation.
+- p. 84 [IMG]. Lindemann: "Aber Hrn. Lindemann, einem meiner Mitarbeiter, der sich auf meine Veranlassung mit Messungen der spezifischen Wärme beschäftigt, gelang es ganz kürzlich in sehr einfacher und origineller Weise, diese Schwingungszahl aus dem Schmelzpunkt Ts, dem Atomgewicht m und dem Atomvolum V des betreffenden Elementes zu berechnen." Formula printed: ν = const. · sqrt(Ts/(m V^(2/3))). [judgement in print + use of work]
+  On the test, quote: "mindestens in erster Annäherung der Verlauf der spezifischen Wärme durch sie wiedergegeben werden kann; allerdings scheint es, als ob bei sehr tiefen Temperaturen, etwa bei derjenigen des siedenden Wasserstoffs, die Abnahme nicht ganz so stark ist, als es die Formel Einsteins verlangen würde." His proposed cure in January 1911: several frequencies (not yet half quanta).
+- p. 85 [OCR]. Dulong and Petit explained; diamond and graphite high because of high melting point and small atomic weight; lead falls to about half at the boiling point of hydrogen.
+- p. 86 [IMG]. Story: with a home-built apparatus, a thermocouple on the hydrogen expansion valve showed a slow and then rapid fall, because the thick copper spiral has almost no heat capacity there; copper at boiling hydrogen has less than a twentieth of its room value. [IMG p. 86: compared. EPISODE CANDIDATE.] "Zur Zeit ist die Quantentheorie wesentlich eine Rechnungsregel, und zwar eine solche, wie man wohl sagen kann, sehr seltsamer, ja grotesker Beschaffenheit".
+- pp. 87-88 [OCR/IMG]. Quantum theory as limit of mechanics. p. 88 [IMG]: the meaning of the theorem: all solids near zero differ very little from their state at zero, so total and free energy curves must practically coincide and touch ("tangieren müssen"). [Agent: this is a stronger claim than the mathematics gives; see the step in the Annalen part.] Quote: "die Theorie der Strahlung aufdeckte, und ich, als ich die Beziehungen zwischen chemischer Energie und Wärme zu enträtseln mich bemühte, nunmehr [p. 89] in das gleiche Endresultat eingemündet sind."
+- pp. 89-90 [OCR]. Closing: Keller quotation; instrument makers, industry; Kaiser Wilhelm Institutes.

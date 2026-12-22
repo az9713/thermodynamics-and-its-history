@@ -21,7 +21,7 @@ STATUS: COMPLETE
 5. **Lead is a weak case against Einstein:** 7 percent above at 23 K with an anchored fit; copper is 8.5 times above.
 6. **Printed error in V Table VIII:** KCl at 26.9 K, calculated 0.70; the formula gives 0.95 (observed 0.76). Do not reprint 0.70 without a note.
 7. **Theorem.** C → 0 gives dU/dT → 0 only. dA/dT → 0 is a separate postulate. II p. 276 argues it physically; that argument is not a proof (agent's step). Nernst in A p. 435 calls only the first part a fact.
-8. **Lindemann as "doctoral student":** not confirmed by the opened sources.
+8. **Lindemann as "doctoral student":** not confirmed by the papers opened in this task. The lives task has later sources only (Thomson 1958, library catalogue).
 9. **Smaller faults:** III p. 307 difference column (+4, is +6 percent); III iodine frequency (1.4, formula gives 1.25); II p. 269 WC entries of one run (misprint); I p. 261 lead 0.3003 for 0.03003; IV cites page 509 for 609.
 
 ### Sources not opened
@@ -136,7 +136,7 @@ Results A at T = 273 (calc / obs, cal): CuSO4 hydration 4487 / 4247; K4Fe(CN)6 4
   Recomputed: atomic heats agree with WC korr/(392.25/207.1). Difference column: at 36.5 K (4.38 − 4.13)/4.13 = +6 percent, printed +4: author's arithmetic.
 - p. 307 foot - 308: Ag, Zn, Cu, Al, KCl, mercurous chloride measured; KCl 9 runs T = 23 to 86, values midway between the Ag and Zn curves; iodine a little below Pb.
   Uncertainty, p. 308: "Bei den einzelnen Messungen können zuweilen wegen Veränderungen des Vakuums und wegen des häufig erforderlichen raschen Arbeitens Fehler bis zu mehreren Prozenten unterlaufen; die den ausgeglichenen Kurven zu entnehmenden Werte aber dürften kaum Fehler enthalten, die 1—2 Prozent übersteigen."
-  Figure p. 308 (leaf 338): atomic heat 0-6 against T 0-100 K; heavy curves observed Pb, Ag, Zn, Cu, Al, diamond (dashed = extrapolated), thin curves Einstein with βν = 60, 80, 150, 167, 190, 220, 250, 260, 300, 1330. GOOD PICTURE CANDIDATE (public domain print).
+  Figure p. 308 (leaf 338): atomic heat 0-6 against T 0-100 K; heavy curves observed Pb, Ag, Zn, Cu, Al, diamond (dashed = extrapolated), thin curves Einstein with βν = 60, 80, 150, 167, 190, 220, 250, 260, 300, 1330. GOOD PICTURE CANDIDATE (by Nernst alone, d. 1941).
 - p. 309 conclusions:
   1. six metals, KCl and diamond follow one function f(T/T0); mercurous chloride does not. Diamond values are DEWAR's (Proc. Roy. Soc. A 76, 325 (1905)), not Nernst's here.
   2. Einstein's formula, printed 3R e^{βν/T}(βν/T)² / (e^{βν/T} − 1)². Quote: "dieselbe stimmt (wie übrigens schon EINSTEIN beim Diamant a. a. O. konstatierte) in allen Fällen dort gut, wo es sich um eine Abnahme der Atomwärme von etwa 5.6 bis auf 2—3 handelt; bei tieferen Temperaturen aber fällt letztere merklich langsamer ab, als die Formel verlangt." Then: at very low T the atomic heat will even touch the temperature axis (dotted continuation). Footnote: βν = 1330° curve is for diamond after Einstein.
@@ -594,4 +594,4 @@ All values are in `code/ch38/step6-checks/coldmeasure/values.csv` (element, T, u
 - Opened: archive.org (metadata, machine text, page images of 2 Sitzungsberichte volumes, Annalen 36, 3 issues of Physikalische Zeitschrift); Exa search and fetch (found the HathiTrust record).
 - Refused: HathiTrust page-image server, HTTP 403 (not tried another way); Google Books API, HTTP 429 with daily quota 0.
 - Script: `code/ch38/step6-checks/coldmeasure/check_coldmeasure.py` (under 1 s, ends PASS, writes nothing); data `values.csv`.
-- Picture candidates (public domain prints): A p. 398 figs. 1-3 (leaf 193); Eucken p. 586 fig. 1; III p. 308 curve figure (leaf 338); paper I p. 248 figs. 1-2 (leaf 290); Festvortrag p. 82 fig. 2.
+- Picture candidates (public domain prints): A p. 398 figs. 1-3 (leaf 193); Eucken p. 586 fig. 1; III p. 308 curve figure (leaf 338); Festvortrag p. 82 fig. 2. NOT cleared for the book: paper I p. 248 figs. 1-2 (leaf 290), because of the co-authors Lindemann (d. 1957) and Koref (d. 1969).

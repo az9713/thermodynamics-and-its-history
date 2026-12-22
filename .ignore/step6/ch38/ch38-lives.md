@@ -4,16 +4,18 @@ STATUS: COMPLETE
 
 ## 1. Summary
 
-1. **The visit is proved at documents.** Einstein to Laub, 16 March 1910 (CPAE 5, Doc. 199): "Nernst, der eben bei mir war" and "Die Quantentheorie steht mir fest". Nernst to Schuster, 17 March 1910 (Royal Society): "Boltzmann redivivus" (English only; original language not obtained). One secondary source gives 10 March.
-2. **Do not write that Nernst went to Zurich to test the formula.** His agreement with Einstein was in a paper submitted on 17 February. CPAE says the visit was on the way to Lausanne.
+1. **The visit is proved at documents.** Einstein to Laub, 16 March 1910 (open printing: M. Eckert and W. Pricha, Phys. Bl. 40 (1984), note [27], https://doi.org/10.1002/phbl.19840400202 (machine text); date: ETH catalogue): "Nernst, der eben bei mir war" and "Die Quantentheorie steht mir fest". Nernst to Schuster, March 1910: "Boltzmann redivivus" (English only, SEC; original language not obtained). The day is 10 March in Huebener and 17 March in the note of the Princeton edition (HOLD: archive copy): print "March 1910".
+2. **Do not write that Nernst went to Zurich to test the formula.** His paper read on 17 February 1910 (Sitzungsber. Berlin 1910, p. 262 and p. 276, issued 10 March) already calls the fall of the heats "qualitativ im Einklang" with the theory of Einstein. The visit did not start the measurements. Einstein's own word in March is "glänzend"; keep the two wordings apart. The way to Lausanne: HOLD: archive copy.
 3. **Nernst against Haber is a tie with letters in print.** Haber says in the Hamburg discussion that Nernst wrote to him. Nernst speaks of "den stark unrichtigen Zahlen Habers". Haber later writes of a "Krach". "Humiliation" is disputed.
-4. **Weber-Einstein** has documents on both moods: praise of the heat lectures (1898) and the charge that Weber worked against him (1901). Only Einstein's side.
+4. **Weber-Einstein:** the charge that Weber worked against Einstein (14 April 1901, ETH transcription) is usable. The praise of the heat lectures (1898) and the letter of 27 March 1901: HOLD: archive copy. Only Einstein's side.
 5. **Koref** is documented by the dissertation (IMG): born Hanau 12 December 1884; thanks to Nernst as "hochverehrten Lehrer". Koref is Jewish by the Lebenslauf's own words, and later emigrated.
 6. **Lindemann** as doctoral student holds on later sources; the thesis was not opened; the year is 1910 or 1911.
 7. **Stakes and setbacks** are mostly empty. The price of the Nernst lamp patent was not found.
 8. **Images** are few: Nernst 1906 (Perscheid) and 1912 (Liebermann), Einstein 1912 (Langhans), the Einstein 1907 pages. No cleared portrait of Haber, Lindemann, Eucken, Koref or Debye. The calorimeter figure of 1910 fails the death-plus-70 test because of its co-authors.
 
 Labels: CPAE texts are machine text of the edition (OCR), not page images.
+
+**HOLD: archive copy** (added by the integration, 2026-12-22). A text with this mark was read only on a web.archive.org copy of the Princeton edition. Until the user decides, the book does not quote it and no plan depends on it.
 
 ## 2. Nernst (1864-1941), core. Home chapter 30; events 1905 to 1911 only
 
@@ -30,8 +32,8 @@ Labels: IMG page image; OCR machine or publisher text; REC record; SEC secondary
 | 1907 | buys the estate Rittergut Rietz near Treuenbrietzen | nernst.de chronology | H | SEC |
 | spring 1907 to October 1908 | two new wings, "fast eine Verdoppelung" of the institute; chronology page says March 1907 to August 1908 | Nernst and Sand (1910) | D | SEC |
 | 9 January 1909 (Saturday) | enlarged institute opened; Nernst announces a private capital of 25000 Mk for a thermodynamic department | Nernst and Sand (1910) | D | SEC |
-| 17 February 1910 | submits the paper that finds qualitative accordance with Einstein's theory | CPAE 5 p. 233 n. 9 | H | OCR |
-| early March 1910 | visits Einstein in Zurich (section 7) | CPAE 5 Doc. 199 | D | OCR |
+| 17 February 1910 | reads the paper that finds qualitative accordance with Einstein's theory (issued 10 March) | Sitzungsber. Berlin 1910, 262 and 276 | D | IMG (coldmeasure task) |
+| before 16 March 1910 | visits Einstein in Zurich (section 7) | Einstein to Laub, in Eckert and Pricha 1984, note [27] | D | OCR |
 | 1 April 1910 | lectures in Paris on theorem, measurements and Einstein's formula (J. de Physique 9 (1910) 48) | Berends and Lambert 2011 | H | SEC; lecture NO |
 | July 1910 | proposes the conference to Solvay (chapter 39) | Berends and Lambert 2011 | H | SEC |
 | 30 Oct to 3 Nov 1911 | Brussels (chapter 39) | carried | | |
@@ -51,7 +53,7 @@ Carried: ch35-lives.md V35-E1..E39, ch36 V-E1..V-E12, ch37 V37-E1..E10. Relevant
 | date | event | source | type | label |
 |---|---|---|---|---|
 | early March 1910 | Nernst visits him | section 7 | D | OCR |
-| 16 March 1910 (Wednesday) | writes to Laub that the quantum theory is settled for him and that Nernst and Rubens test his predictions | CPAE 5 Doc. 199 | D | OCR |
+| 16 March 1910 (Wednesday) | writes to Laub that the quantum theory is settled for him and that Nernst and Rubens test his predictions | Eckert and Pricha 1984, note [27]; day: ETH catalogue (REC) | D | OCR |
 | 1911 | leaves Zurich for Prague; Debye succeeds him at Zurich | ETH Library, portrait of Debye | H | SEC |
 
 Four marks for this chapter: change (patent office to chair, carried); setback, stakes: **empty** for 1906 to 1911 as far as this chapter goes.
@@ -141,7 +143,7 @@ Scan: https://archive.org/details/IA41533914_0137. Marks: whole life filled; set
 
 | date | event |
 |---|---|
-| 1875 | Weber at Zurich; specific heats of carbon, boron, silicon (Ann. 154) |
+| 1872 to 1875 | Weber measures in Berlin (Dec 1872 to July 1873) and Hohenheim; signs in October 1874; the paper on carbon, boron and silicon is printed in 1875 (Ann. 154; heats task). The call to Zurich came in 1875, after this work |
 | April 1905 | Nernst in Berlin |
 | 23 Dec 1905 | Nernst's heat theorem presented |
 | autumn 1906 | Nernst writes to Haber on ammonia |
@@ -156,7 +158,7 @@ Scan: https://archive.org/details/IA41533914_0137. Marks: whole life filled; set
 | early March 1910 | Nernst visits Einstein |
 | 9 March 1910 | Koref's promotion |
 | 16 March 1910 | Einstein to Laub |
-| 17 March 1910 | Nernst to Schuster |
+| March 1910 | Nernst to Schuster (10 March, Huebener; 17 March, HOLD: archive copy) |
 | 1 April 1910 | Nernst lectures in Paris |
 | July 1910 | Nernst's proposal to Solvay |
 | 21 Jan 1911 | Eucken's habilitation |
@@ -166,16 +168,16 @@ Scan: https://archive.org/details/IA41533914_0137. Marks: whole life filled; set
 ## 7. Tie events
 
 ### Nernst - Einstein: the visit to Zurich, March 1910
-- Event: early March 1910, Nernst visits Einstein in Zurich (on the way to Lausanne, CPAE note; Buchwald, Renn and Schlögl 2013: with Heinrich Rubens, first week of March, and Geneva to see Ph.-A. Guye).
+- Event: March 1910, before the 16th, Nernst visits Einstein in Zurich (on the way to Lausanne, CPAE note, HOLD: archive copy; Buchwald, Renn and Schlögl 2013: with Heinrich Rubens, first week of March, and Geneva to see Ph.-A. Guye).
 - Class check: visit in person, and Einstein's own letter of the same month. Tie.
-- Source: (a) Einstein to Jakob Laub, Zurich, 16 March 1910, CPAE 5, Doc. 199, pp. 231-232. Text = transcription made by the recipient (TTrL, ETH Bibliothek Hs. 304:58). (b) Walther Nernst to Arthur Schuster, 17 March 1910 (CPAE 5 p. 233 n. 9; holder: "UkLRS, Sc. 130", Royal Society).
+- Source: (a) Einstein to Jakob Laub, Zurich, 16 March 1910, in M. Eckert and W. Pricha, Phys. Bl. 40 (1984), note [27], https://doi.org/10.1002/phbl.19840400202 (machine text); date and kind of copy: ETH catalogue, https://eth.swisscovery.slsp.ch/discovery/fulldisplay/alma99117437683805503/41SLSP_ETH:ETH (REC). The same letter: CPAE 5, Doc. 199, pp. 231-232 (HOLD: archive copy). Text = transcription made by the recipient (TTrL, ETH Bibliothek Hs. 304:58). (b) Walther Nernst to Arthur Schuster, 17 March 1910 (CPAE 5 p. 233 n. 9; holder: "UkLRS, Sc. 130", Royal Society; day and shelfmark HOLD: archive copy).
 - Type: D (a: copy of a letter).
-- Quote (Einstein): "Die Quantentheorie steht mir fest. Meine Voraussagungen inbetreff der spezifischen Wärmen scheinen sich glänzend zu bestätigen. Nernst, der eben bei mir war und Rubens sind eifrig mit der experimentellen Prüfung beschäftigt, sodass man bald darüber orientiert sein wird."
+- Quote (Einstein, wording of the open printing): "Die Quantentheorie steht mir fest. Meine Voraussagen inbetreff der spezifischen Wärmen scheinen sich glänzend zu bestätigen. Nernst, der eben bei mir war, und Rubens sind eifrig mit der experimentellen Prüfung beschäftigt, so daß man bald darüber orientiert sein wird." (umlauts and ß restored from the machine text; the archive copy has "Voraussagungen" and "sodass".)
 - Translation by the agent: "For me the quantum theory is settled. My predictions on specific heats seem to be confirmed splendidly. Nernst, who was just with me, and Rubens are busy with the experimental test, so that one will soon know about it."
 - Quote (Nernst, English only): "It was for me an extremely stimulating and interesting encounter. I believe that, as regards the development of physics, we can be very happy to have such an original young thinker, a 'Boltzmann redivivus'; the same certainty and speed of thought; great boldness in theory, which however cannot harm, since the most intimate contact with experiment is preserved. Einstein's 'quantum hypothesis' is probably among the most remarkable thought constructions ever; if it is correct, then it indicates completely new paths both for the so-called 'physics of the ether' and for molecular theories; is it false, well, then it will remain for all times a 'beautiful memory'." (Berends and Lambert, Europhysics News 42/5 (2011), from D. K. Barkan, Science in Context 6 (1993) 62.) The first two words of the German original are not quoted anywhere opened: original language NOT OBTAINED (it is not even shown whether Nernst wrote in German or English).
-- Quote status: (a) Einstein: machine text of the CPAE 5 page (Wayback copy of the Princeton database page, leaf 282 = p. 232); page image not available (404), so label OCR, not IMG. The same sentences, in an independent printing, in M. Eckert and W. Pricha, Phys. Bl. 40 (1984), note [27] (machine text). (b) SEC, English.
-- Competing accounts: date of the Schuster letter: 17 March 1910 (CPAE editors, with archive shelfmark) against 10 March 1910 (R. P. Huebener, electrochem.org, citing Barkan 1999). Use 17 March. Companion: CPAE note names only Nernst; Buchwald et al. add Rubens. Einstein's sentence says Nernst "was just with me" and joins Rubens to the testing, not to the visit.
-- Visit against measurement: the paper that reports agreement with Einstein's formula was submitted 17 February 1910 (Nernst 1910; CPAE 5 p. 233 n. 9), before the visit. The visit did not start the test.
+- Quote status: (a) Einstein: machine text of the open printing, label OCR. The page of the Princeton edition (Wayback copy, leaf 282 = p. 232) was also read: HOLD: archive copy. (b) SEC, English.
+- Competing accounts: date of the Schuster letter: 17 March 1910 (CPAE editors, with archive shelfmark) against 10 March 1910 (R. P. Huebener, electrochem.org, citing Barkan 1999). Print "March 1910"; the 17th is HOLD: archive copy. Companion: CPAE note (HOLD: archive copy) names only Nernst; Buchwald et al. add Rubens. Einstein's sentence says Nernst "was just with me" and joins Rubens to the testing, not to the visit.
+- Visit against measurement: the paper that finds the fall of the heats "qualitativ im Einklang" with Einstein's theory was read on 17 February 1910 (Sitzungsber. Berlin 1910, 262 and 276). The visit did not start the test.
 
 ### Nernst - Haber: letters of autumn 1906 and the debate at Hamburg, May 1907
 - Event: autumn 1906, Nernst writes to Haber that he finds ammonia contents 3 to 4 times smaller than Haber's 1905 value implies; 9 to 12 May 1907, 14th main meeting of the Deutsche Bunsen-Gesellschaft, Hamburg: Nernst lectures, Haber answers, they argue in the printed discussion.
@@ -191,21 +193,21 @@ Scan: https://archive.org/details/IA41533914_0137. Marks: whole life filled; set
 - Further acts (H, Johnson pdf pp. 137): September 1906, Nernst signs an agreement with Griesheim-Elektron on ammonia synthesis; in 1908 in Berlin Nernst himself tells Haber of it.
 
 ### Weber - Einstein: student and teacher, 1896 to 1901
-- Event: 1896 to 1900 Einstein attends Weber's courses and writes his diploma thesis in the section; 1898 he praises the heat lectures; 1901 he blames Weber for the failed applications.
+- Event: 1896 to 1900 Einstein attends Weber's courses and writes his diploma thesis in the section; 1898 he praises the heat lectures (HOLD: archive copy); 1901 he blames Weber for the failed applications.
 - Class check: teaching (tie).
-- Source: Einstein to Mileva Marić, 16 February 1898, CPAE 1, Doc. 39, p. 212; to Marić, 27 March 1901, CPAE 1, Doc. 94; to Marcel Grossmann, 14 April 1901, CPAE 1, Doc. 100 (autograph transcription at https://www.e-manuscripta.ch/zuthsa/content/pagetext/3798499).
+- Source: Einstein to Mileva Marić, 16 February 1898, CPAE 1, Doc. 39, p. 212 (HOLD: archive copy); to Marić, 27 March 1901, CPAE 1, Doc. 94 (HOLD: archive copy); to Marcel Grossmann, 14 April 1901, CPAE 1, Doc. 100 (autograph transcription at https://www.e-manuscripta.ch/zuthsa/content/pagetext/3798499).
 - Type: D.
-- Quote (1898): "Weber las über die Wärme (Temperatur, Wärmemengen, Wärmebewegung, dynamische Gastheorie) mit großer Meisterschaft. Ich freue mich bei ihm von einem Kolleg aufs andere." Translation by the agent: "Weber lectured on heat (temperature, quantities of heat, thermal motion, dynamic theory of gases) with great mastery. With him I look forward from one lecture to the next."
-- Quote (27 March 1901): "Rieckes Absage hat mich nicht überrascht, auch bin ich ganz fest überzeugt, daß Weber schuld ist." Translation by the agent: "Riecke's refusal did not surprise me, and I am quite firmly convinced that Weber is to blame."
+- Quote (1898; HOLD: archive copy): "Weber las über die Wärme (Temperatur, Wärmemengen, Wärmebewegung, dynamische Gastheorie) mit großer Meisterschaft. Ich freue mich bei ihm von einem Kolleg aufs andere." Translation by the agent: "Weber lectured on heat (temperature, quantities of heat, thermal motion, dynamic theory of gases) with great mastery. With him I look forward from one lecture to the next."
+- Quote (27 March 1901; HOLD: archive copy): "Rieckes Absage hat mich nicht überrascht, auch bin ich ganz fest überzeugt, daß Weber schuld ist." Translation by the agent: "Riecke's refusal did not surprise me, and I am quite firmly convinced that Weber is to blame."
 - Quote (14 April 1901): "Ich hätte schon längst eine solche gefunden, wenn Weber nicht ein falsches Spiel gegen mich spielte." Translation by the agent: "I would long since have found such a post if Weber were not playing a false game against me."
-- Quote status: 1898 and March 1901: machine text of the CPAE 1 pages (Wayback copy), OCR. April 1901: transcription of the autograph by ETH (B. Benz), SEC; the e-manuscripta heading says "vermutlich 14. April 1902" beside the pencil note "[1900/01]"; CPAE dates it 1901.
+- Quote status: 1898 and March 1901: machine text of the CPAE 1 pages (Wayback copy), OCR; HOLD: archive copy. April 1901: transcription of the autograph by ETH (B. Benz), SEC; the e-manuscripta heading says "vermutlich 14. April 1902" beside the pencil note "[1900/01]"; CPAE dates it 1901.
 - Competing accounts: the charge is Einstein's belief. No Weber document found.
 
 ### Nernst - Lindemann: teacher, laboratory and joint papers, 1908 to 1914
 - Event: Lindemann works in Nernst's laboratory from 1908, takes the doctorate there and signs papers with Nernst (1910 I, 1911 V, Z. Elektrochem. 17).
 - Class check: teaching and joint work (tie).
 - Source: papers (coldmeasure task); Thomson 1958; Nuffield catalogue.
-- Type: D (joint signature), H (doctorate).
+- Type: D (joint signature), R and H (doctorate: later sources only; the papers opened by the coldmeasure task do not state it).
 - Quote: "Here also he distinguished himself and was accepted by Nernst into his Physikalisch Chemisches Institut in Berlin, where he took his Ph.D. in 1910." (Thomson, abstract.)
 - Quote status: SEC (OCR text on the Royal Society page). A document of the time in Lindemann's or Nernst's words: quote not obtained.
 - Competing accounts: PhD year 1910 or 1911.
@@ -233,7 +235,7 @@ Scan: https://archive.org/details/IA41533914_0137. Marks: whole life filled; set
 
 ### Judgements in print (not ties)
 - Einstein on Weber's diamond data (1907): use of work (heats task).
-- Nernst on Einstein's formula: judgement and use in print (coldmeasure task); CPAE 5 p. 233 n. 9 quotes "glänzende Bestätigung" (Nernst 1911, p. 310).
+- Nernst on Einstein's formula: judgement and use in print (coldmeasure task); "glänzende Bestätigung" stands in Sitzungsber. Berlin 1911, p. 310 (coldmeasure task). The word of February 1910 is "qualitativ im Einklang" (p. 276).
 
 ### No tie found
 - Einstein - Haber before 1911: none found. A relation is documented from 1914 (einstein-website, SEC). Haber's NDB and the pages searched show no earlier letter; CPAE 5 was not read through (only pages 204, 232-233 and the first pages of a scan). Do not write "they had no contact".
@@ -242,34 +244,34 @@ Scan: https://archive.org/details/IA41533914_0137. Marks: whole life filled; set
 ## 8. Ledger entries
 
 ### L38-V01
-- claim: In early March 1910 Nernst visited Einstein in Zurich, and Einstein reported it in a letter of 16 March.
+- claim: In March 1910, before the 16th, Nernst visited Einstein, and Einstein reported it in a letter from Zurich of 16 March.
 - class: tie
-- source: Einstein an J. Laub, Zürich, 16 March 1910, CPAE vol. 5, Doc. 199, p. 232; reprint of a copy made by the recipient.
+- source: Einstein an J. Laub, Zürich, 16 March 1910, in M. Eckert and W. Pricha, Phys. Bl. 40 (1984), note [27], https://doi.org/10.1002/phbl.19840400202 (machine text); print of a copy made by the recipient. Day: ETH catalogue (REC).
 - type: D
-- quote: "Nernst, der eben bei mir war und Rubens sind eifrig mit der experimentellen Prüfung beschäftigt, sodass man bald darüber orientiert sein wird."
+- quote: "Nernst, der eben bei mir war, und Rubens sind eifrig mit der experimentellen Prüfung beschäftigt, so daß man bald darüber orientiert sein wird."
 - translation: "Nernst, who was just with me, and Rubens are busy with the experimental test, so that one will soon know about it." (translation by the agent)
-- edition opened: https://einsteinpapers.press.princeton.edu/vol5-doc/232 (Wayback copy), leaf 282, OCR
-- note: CPAE n. 9: the visit was on the way to Lausanne; Buchwald et al. 2013 say Rubens came too.
+- edition opened: https://doi.org/10.1002/phbl.19840400202 , OCR (umlauts restored). Also CPAE vol. 5, Doc. 199, https://einsteinpapers.press.princeton.edu/vol5-doc/232 (Wayback copy), leaf 282: HOLD: archive copy
+- note: Buchwald et al. 2013 say Rubens came too. CPAE n. 9, the way to Lausanne: HOLD: archive copy. No document states a purpose of the visit.
 
 ### L38-V02
-- claim: On 17 March 1910 Nernst wrote to Arthur Schuster about the meeting and called Einstein a Boltzmann redivivus.
+- claim: In March 1910 Nernst wrote to Arthur Schuster about the meeting and called Einstein a Boltzmann redivivus.
 - class: quote
-- source: Nernst to Schuster, 17 March 1910, Royal Society, Sc. 130; English in Berends and Lambert, Europhysics News 42/5 (2011), from Barkan 1993.
+- source: Nernst to Schuster, March 1910; English in Berends and Lambert, Europhysics News 42/5 (2011), from Barkan 1993.
 - type: D (quoted in translation)
 - quote: "It was for me an extremely stimulating and interesting encounter."
 - translation: published English; original language not obtained
 - edition opened: https://doi.org/10.1051/epn/2011502 , SEC
-- note: Huebener (electrochem.org) gives 10 March; CPAE gives 17 March. Use 17.
+- note: Huebener (electrochem.org) gives 10 March. The day 17 March and the shelfmark Royal Society Sc. 130 come from CPAE 5 p. 233 n. 9: HOLD: archive copy. Print "March 1910".
 
 ### L38-V03
 - claim: Einstein held in March 1910 that the quantum theory was settled for him and that specific heats seemed to confirm his predictions.
 - class: quote
 - source: as L38-V01
 - type: D
-- quote: "Die Quantentheorie steht mir fest. Meine Voraussagungen inbetreff der spezifischen Wärmen scheinen sich glänzend zu bestätigen."
+- quote: "Die Quantentheorie steht mir fest. Meine Voraussagen inbetreff der spezifischen Wärmen scheinen sich glänzend zu bestätigen."
 - translation: "For me the quantum theory is settled. My predictions on specific heats seem to be confirmed splendidly." (translation by the agent)
 - edition opened: as L38-V01, OCR
-- note: the same text in Eckert and Pricha, Phys. Bl. 40 (1984).
+- note: "glänzend" is Einstein's word. Nernst's printed word of 17 February 1910 is "qualitativ im Einklang".
 
 ### L38-V04
 - claim: Nernst told Haber by letter, before May 1907, that he found ammonia contents three to four times smaller than Haber's value implied.
@@ -279,7 +281,7 @@ Scan: https://archive.org/details/IA41533914_0137. Marks: whole life filled; set
 - quote: "Eine briefliche Verständigung mit unserem Herrn Präsidenten, der mir mitteilte, dass er Ammoniakgehalte finde, die drei- bis viermal kleiner seien"
 - translation: "An exchange of letters with our President, who told me that he found ammonia contents three to four times smaller" (translation by the agent)
 - edition opened: https://doi.org/10.1002/bbpc.19070133205 , publisher's machine text, OCR
-- note: the letter itself not found; Johnson dates it to autumn 1906.
+- note: the letter itself not found; Haber and Le Rossignol print the date "im Herbst 1906" (Ber. 40 (1907) 2144; theorem task).
 
 ### L38-V05
 - claim: At Hamburg Nernst called Haber's earlier figures very incorrect and said the yields were about three times smaller than expected.
@@ -302,24 +304,24 @@ Scan: https://archive.org/details/IA41533914_0137. Marks: whole life filled; set
 - note: date disputed: summer 1907 (Johnson) or December 1907 (Stoltzenberg, Zott).
 
 ### L38-V07
-- claim: Einstein praised Weber's lectures on heat in February 1898.
+- claim: Einstein praised Weber's lectures on heat in February 1898. HOLD: archive copy.
 - class: tie
 - source: Einstein an M. Marić, 16 February 1898, CPAE vol. 1, Doc. 39, p. 212.
 - type: D
 - quote: "Weber las über die Wärme (Temperatur, Wärmemengen, Wärmebewegung, dynamische Gastheorie) mit großer Meisterschaft."
 - translation: "Weber lectured on heat with great mastery." (translation by the agent; bracket omitted)
 - edition opened: https://einsteinpapers.press.princeton.edu/vol1-doc/280 (Wayback), OCR
-- note: none.
+- note: HOLD: archive copy. Do not quote until the user decides.
 
 ### L38-V08
 - claim: In 1901 Einstein believed that Weber worked against his applications.
 - class: motive
-- source: Einstein an M. Grossmann, 14 April 1901, CPAE vol. 1, Doc. 100; also to Marić 27 March 1901, Doc. 94.
+- source: Einstein an M. Grossmann, 14 April 1901, CPAE vol. 1, Doc. 100, in the transcription of the ETH.
 - type: D
 - quote: "wenn Weber nicht ein falsches Spiel gegen mich spielte"
 - translation: "if Weber were not playing a false game against me" (translation by the agent)
 - edition opened: https://www.e-manuscripta.ch/zuthsa/content/pagetext/3798499 , SEC
-- note: a belief of one side; no evidence of what Weber did.
+- note: a belief of one side; no evidence of what Weber did. The letter to Marić of 27 March 1901 (Doc. 94) says the same: HOLD: archive copy.
 
 ### L38-V09
 - claim: Koref's dissertation thanks Nernst as teacher for suggesting the work.
@@ -345,7 +347,7 @@ Scan: https://archive.org/details/IA41533914_0137. Marks: whole life filled; set
 - claim: Lindemann entered Nernst's Berlin institute and took the doctorate there.
 - class: tie
 - source: G. P. Thomson, Biogr. Mem. Fell. R. Soc. 4 (1958) 45, abstract.
-- type: R
+- type: R (later source; the papers opened do not state the doctorate)
 - quote: "was accepted by Nernst into his Physikalisch Chemisches Institut in Berlin, where he took his Ph.D. in 1910"
 - translation: none needed
 - edition opened: https://royalsocietypublishing.org/rsbm/article/doi/10.1098/rsbm.1958.0005/89125 , SEC
@@ -387,7 +389,7 @@ Scan: https://archive.org/details/IA41533914_0137. Marks: whole life filled; set
 | item | reason |
 |---|---|
 | Weber, ETH-BIB Portr 16191-071 (c. 1886) and Portr 00930 (c. 1890), Zipfel | Commons/ETH say Public domain; death year of Louis (Ludwig) Zipfel not found. Active in Zurich in the 1870s and 1880s; decide whether age is enough |
-| Calorimeter figure, Sitzungsber. 1910, Figs 1 and 2, p. 248 (leaf 290 of sitzungsberichte1910deutsch) | US public domain by date; co-authors Lindemann (d. 1957; life+70 ends 31 Dec 2027) and Koref (d. 1969; 2039). Does not meet the brief's two-part rule. Take a figure from a paper by Nernst alone (Part II, p. 263 ff., leaf 305) if it has one |
+| Calorimeter figure, Sitzungsber. 1910, Figs 1 and 2, p. 248 (leaf 290 of sitzungsberichte1910deut) | US public domain by date; co-authors Lindemann (d. 1957; life+70 ends 31 Dec 2027) and Koref (d. 1969; 2039). Does not meet the brief's two-part rule. Take a figure from a paper by Nernst alone (Part II, p. 263 ff., leaf 305) if it has one |
 | Eucken, "File:Arnold Eucken.jpg" (c. 1905) | maker unknown |
 | Haber portraits (Karlsruhe 1906, 1891, Nobel 1918, BASF c. 1914) | maker unknown; Bundesarchiv CC BY-SA |
 | Debye ETH-BIB 00836 (Schmelhaus, CC BY-SA), 11793 (unknown, c. 1930) | licence or maker |
@@ -402,9 +404,9 @@ Not found: Lindemann or Koref portrait; a photograph of the Berlin institute (Bu
 | story | result |
 |---|---|
 | "Haber was humiliated by Nernst in 1907" | The sharp words are in print ("stark unrichtig"). Haber answered in the same discussion and could revise it. Haber's letter speaks of a "Krach". "Humiliation" is a reading of historians; Johnson (2022) disputes it. Write the words, not the feeling. |
-| "Nernst went to Zurich to test Einstein's formula" | Not supported as a motive. The agreement was in a paper submitted 17 February 1910, before the visit. No document states a purpose. CPAE: visit on the way to Lausanne. "Goes to see him in 1910" holds. |
-| "Lindemann was Nernst's student" | Supported (R/H): Thomson, Jones, catalogue. The thesis was not opened. CHAPTER-LIST "doctoral student" holds at that level. |
-| "Weber held Einstein back" | Einstein's belief in 1901 letters only. |
+| "Nernst went to Zurich to test Einstein's formula" | Not supported as a motive. The qualitative agreement was in a paper read on 17 February 1910. No document states a purpose. CPAE, visit on the way to Lausanne: HOLD: archive copy. "Goes to see him in 1910" holds. |
+| "Lindemann was Nernst's student" | Supported (R/H): Thomson, Jones, catalogue. The thesis was not opened. CHAPTER-LIST "doctoral student" holds only at that level; the papers of 1910 and 1911 do not state it. |
+| "Weber held Einstein back" | Einstein's belief in a letter of April 1901 only (a second letter: HOLD: archive copy). |
 | "Nernst was rich from the lamp" | Patent sold to AEG in 1898; sum not found. |
 | "Nernst was the first to take Einstein's specific heats seriously" | not tested. |
 

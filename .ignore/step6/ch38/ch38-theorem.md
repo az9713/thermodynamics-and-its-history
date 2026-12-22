@@ -10,7 +10,7 @@ STATUS: COMPLETE
 
 **Flags, against the usual statement, the chapter entry and the R4 row.**
 1. Source state: the 1906 memoir is now IMG (entry says REC). The R4 "text not opened" mark can go for the memoir; Planck 1911 stays not opened.
-2. Eq.(8) p.5 prints the equality of two limits, not "= 0". Zero follows only with the power series, which p.4 leaves open.
+2. Eq.(8) p.5 prints the equality of two limits, not "= 0". That both limits are zero follows from (8) and the two laws, without the power series of p.4, if A and U also meet at zero (integration, 2026-12-22; proof in 5.3).
 3. A = U at absolute zero is not the new content: it follows from the two laws (agent's step), and Nernst reports that Richards had it. The postulate is about the slopes.
 4. The chapter question ("Why does the heat of an atom go to zero in the cold?") does not follow from the 1906 memoir. There the atomic heat of every solid at T = 0 is 1.5 cal. Vanishing specific heats do not imply the theorem either (chain 5.5). Nernst suggests zero in print by February 1910; the first statement is open.
 5. Domain in 1906: pure solids and liquids (mixtures on p.38); Nernst calls the solution provisional.
@@ -111,7 +111,7 @@ STATUS: COMPLETE
 - quote: "die Regel von Kopp, daß die Molekularwärmen additiv sind, würde also streng beim absoluten Nullpunkte gelten, und zwar sowohl für flüssige (amorphe) wie feste Körper."
 - then dU/dT → 0 by (12),(13), and by (8) dA/dT → 0, so eq.(14) J = Σνi.
 - quote (spaced type): "die jeder einzelnen Substanz eigentümlich sind und durch an jeder einzelnen Substanz auszuführende Messungen ermittelt werden können."
-- gap: the step "dA/dT and dU/dT both go to zero" uses the power series (5), which p.4 leaves open. "Same limit" alone, with a ln T term absent, gives B = Σνα_0 = 0 (agent check).
+- gap: the step "dA/dT and dU/dT both go to zero" is made in the memoir with the power series (5), which p.4 leaves open; 5.3 has a proof without the series. "Same limit" alone, with a ln T term absent, gives B = Σνα_0 = 0 (agent check).
 
 ### p.7 (leaf 13)
 - dA/dT = -2TΣνβ_0, dU/dT = +2TΣνβ_0: both go to 0 and A, U run symmetrically near T=0. follows.
@@ -349,7 +349,7 @@ Quotes marked MT have their spelling, umlauts and split words restored by the ag
 - Haber: "Man erreicht mit dem Apparate von Herrn Geheimrat Nernst das Gleichgewicht nur von der einen Seite, während ich es gleichzeitig von beiden Seiten erreiche."
 - Nernst: "Da ist doch keine Schwierigkeit! Man kann in meinem Apparat Ammoniak zersetzen, so viel man will." Haber: "Erlaubt die Abdichtung das?" Nernst: "Ja, warum nicht?"
 - Haber: a hundredth of a milligram of ammonia is enough for his titration; the earlier scatter came from the lack of precision apparatus then.
-- Nernst: "Es ist sehr bedauerlich, dass das Gleichgewicht nach der Seite der viel geringeren Bildung mehr verschoben ist, als man nach den stark unrichtigen Zahlen Habers bisher angenommen hat, denn man hatte wirklich daran denken können, Ammoniak synthetisch herzustellen aus Wasserstoff und Stickstoff. Aber jetzt liegen die Verhältnisse sehr viel ungünstiger, die Ausbeuten sind ungefähr dreimal kleiner als zu erwarten war."
+- Nernst: "Es ist sehr bedauerlich, dass das Gleichgewicht nach der Seite der viel geringeren Bildung mehr verschoben ist, als man nach den stark unrichtigen Zahlen Habers bisher angenommen hat, denn man hätte wirklich daran denken können, Ammoniak synthetisch herzustellen aus Wasserstoff und Stickstoff. Aber jetzt liegen die Verhältnisse sehr viel ungünstiger, die Ausbeuten sind ungefähr dreimal kleiner als zu erwarten war."
 
 **1908 (F).** 30 atm, both sides (974 C formation only, minimum values), heated from outside. Opening: "Zwischen Herrn Nernst und uns ist die Frage strittig, welches die genaue Lage des Gleichgewichtes der Reaktion: N2 + 3 H2 = 2 NH3 ist." Verdict: Nernst's values "sind alle von der Stickstoff-Wasserstoffseite her ermittelt und liegen alle tiefer als unsere Zahlen, so dass wir schliessen müssen, dass bei diesen Bestimmungen das Gleichgewicht in keinem Fall erreicht worden ist." Their values exceed Nernst's by nearly one half at 1000 C and about one quarter at 700 C. They also traced low yields with commercial gas to carbon dioxide in the nitrogen (water forms and takes up ammonia). Kp . 1e4: 700 C 6.80; 801 C 3.56; 901 C 2.13; 974 C > 1.48 (second group 1.56).
 
@@ -427,7 +427,7 @@ Words and formula: part p2 (p.5). Eq.(8): lim dA/dT = lim dQ/dT for T = 0, for r
 
 Steps: (i) If a ≠ 0, dA/dT grows like -a ln T while dU/dT tends to a; the limits cannot agree. So a = 0 (memoir eq.(13)). (ii) Then dU/dT → 0 and dA/dT → B; (8) gives B = 0, that is J = Σνi (eq.(14)). (iii) So the unknown constant of a gas equilibrium is a sum of constants, one per substance, each found from that substance's vapour pressure.
 
-Gap: (i) uses the series (5) down to T = 0, which p.4 leaves open. Without the series the printed postulate states only that the two limits are equal; "both are zero" also needs U'(T) → 0.
+Gap: (i) uses the series (5) down to T = 0, which p.4 leaves open. The series is not necessary (integration, 2026-12-22). Let D = A - U = T A'. Then D' = A' - U'. If D → 0 and D' → 0 for T → 0, then A' = D/T → 0 by the mean value theorem, and U' = A' - D' → 0. So the equality of the slopes, with the meeting of A and U, makes both slopes zero. The premise D → 0 holds if A stays bounded: D' → 0 gives D a limit D0, and D0 ≠ 0 would make A grow like D0 ln T. This says that the difference ΔC goes to zero. It does not say that the heat of each body goes to zero.
 
 Route from the condensed reaction to the gas (pp.5-6): each reactant evaporates reversibly; the vapours react in an equilibrium box; the products condense. This gives eq.(9), A = RT(Σν ln ξ - ln K), ξ = vapour concentration. Inserting the integrated forms of ln ξ (7a) and ln K (7) gives (11).
 
@@ -647,7 +647,7 @@ From (1), A - U = T dA/dT. If T dA/dT → 0, then A → U. This holds even with 
 - quote: "... so dass wir schliessen müssen, dass bei diesen Bestimmungen das Gleichgewicht in keinem Fall erreicht worden ist."
 - translation: "... so that we must conclude that in these determinations equilibrium was in no case reached." (translation by the agent)
 - edition opened: p.181; https://doi.org/10.1002/bbpc.19080141502, no leaf, OCR (machine text served by Exa; spelling restored by the agent)
-- note: Jost's reply of 1908 not opened.
+- note: Jost replied (Z. Elektrochem. 14 (1908) 373-375, issued 10 July 1908; machine text; L38-T21) that equilibrium was also reached from the side of decomposition. Open: no later judgement was read.
 
 ### L38-T17
 - claim: In the same article they concede that their results differ much less from Nernst's calculation than the 1905 estimate did.
