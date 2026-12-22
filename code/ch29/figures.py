@@ -137,7 +137,7 @@ def cylinders():
         scheme.text(*at, label, ha="center", va="center", fontsize=9.5)
 
     arrow((3.1, 5.6), (6.9, 5.6), "3: expand the free gas", (5, 6.1), ORANGE)
-    arrow((6.9, 3.6), (3.1, 3.6), "6: take water out, 2V to V", (5, 3.1), TEAL)
+    arrow((6.9, 3.6), (3.1, 3.6), "6: take water out,\n2V to V", (5, 2.8), TEAL)
     scheme.text(1.6, 7.5, "1–2: release gas\nat fixed concentration", ha="center", va="center", fontsize=9.5)
     scheme.text(8.4, 7.5, "4–5: redissolve gas\nat fixed concentration", ha="center", va="center", fontsize=9.5)
     scheme.text(5, 1.0, "releasing and redissolving cancel", ha="center", fontsize=9.5, color=MUTED)

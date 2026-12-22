@@ -700,8 +700,8 @@ L 141.131015 119.941813
 " style="fill: none; stroke: #2dd4bf; stroke-width: 1.4; stroke-linecap: round"/>
    </g>
    <g id="text_8">
-    <!-- 6: take water out, 2V to V -->
-    <g style="fill: #e2e8f0" transform="translate(127.88605 138.302034) scale(0.095 -0.095)">
+    <!-- 6: take water out, -->
+    <g style="fill: #e2e8f0" transform="translate(146.704214 141.106362) scale(0.095 -0.095)">
      <defs>
       <path id="DejaVuSans-36" d="M 2113 2584 
 Q 1688 2584 1439 2293 
@@ -791,14 +791,16 @@ z
      <use xlink:href="#DejaVuSans-75" x="755.066406"/>
      <use xlink:href="#DejaVuSans-74" x="818.445312"/>
      <use xlink:href="#DejaVuSans-2c" x="857.654297"/>
-     <use xlink:href="#DejaVuSans-20" x="889.441406"/>
-     <use xlink:href="#DejaVuSans-32" x="921.228516"/>
-     <use xlink:href="#DejaVuSans-56" x="984.851562"/>
-     <use xlink:href="#DejaVuSans-20" x="1053.259766"/>
-     <use xlink:href="#DejaVuSans-74" x="1085.046875"/>
-     <use xlink:href="#DejaVuSans-6f" x="1124.255859"/>
-     <use xlink:href="#DejaVuSans-20" x="1185.4375"/>
-     <use xlink:href="#DejaVuSans-56" x="1217.224609"/>
+    </g>
+    <!-- 2V to V -->
+    <g style="fill: #e2e8f0" transform="translate(171.642456 151.744284) scale(0.095 -0.095)">
+     <use xlink:href="#DejaVuSans-32"/>
+     <use xlink:href="#DejaVuSans-56" x="63.623047"/>
+     <use xlink:href="#DejaVuSans-20" x="132.03125"/>
+     <use xlink:href="#DejaVuSans-74" x="163.818359"/>
+     <use xlink:href="#DejaVuSans-6f" x="203.027344"/>
+     <use xlink:href="#DejaVuSans-20" x="264.208984"/>
+     <use xlink:href="#DejaVuSans-56" x="295.996094"/>
     </g>
    </g>
    <g id="text_9">
