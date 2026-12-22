@@ -34,6 +34,12 @@ for t1, p1, t2, p2, mine, printed in tests:
 for pair, mean in [((254, 214), 234), ((239, 278), 259), ((234, 259), 247)]:
     assert half_up(sum(pair) / 2) == mean
 
+# Pfeffer's single runs (p. 114) behind 14.15 / 510 and 15.5 / 520.5
+close((13.5 + 14.8) / 2, 14.15, 1e-9)
+close((51.1 + 50.9) / 2 * 10, 510, 1e-9)
+close((15.9 + 15.1) / 2, 15.5, 1e-9)
+close((52.1 + 52.0) / 2 * 10, 520.5, 1e-9)
+
 # Predictions of the 1887 paper (p. 487)
 pred = lambda p2, t1, t2: p2 * (u.T0_H + t1) / (u.T0_H + t2)
 for args, printed in [((544, 14.15, 32), 512), ((567, 15.5, 36), 529), ((983, 13.3, 37.3), 907)]:

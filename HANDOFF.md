@@ -22,10 +22,10 @@ This file gives the current state and the next step. It does not repeat the evid
 
 The user asked to complete chapters 28 and 29 ("continue until chapters 28 and 29 are complete"). Later: "you can spin up more than 5 agents. use approprate model,effort like sonnet or haiku." The pause below is ended for these two chapters only. The agent table and stop points below are history.
 
-State at 17:15:
+State at 18:10:
 
-- **Chapter 28:** the eight episodes and `END-MATTER.md` are written. `ch28-ep6` edits the chapter (joins, one notation, order of the equations in 28.6). Then `ch28-end` corrects the symbol tables, `ch28-build` assembles and renders. Then V-A and V-B, one repair pass, `FIXES.md`.
-- **Chapter 29:** the four source reports are COMPLETE. `CH29-PLAN.md`, the frame and the tools exist. S6c is NOT done: `ch29-osmotic` must run `code/ch29/ch29_copy_step6.py` (EVIDENCE Part 33). Writers: 29.1 `ch28-story`, 29.2 and 29.3 `ch29-w23`, 29.4 and 29.5 `ch29-w45`, 29.6 `ch29-osmotic`, 29.7 `ch29-measure`, 29.8 `ch29-lives`. End matter `ch28-end`, figures `ch28-build`, images `ch29-images`.
+- **Chapter 28:** assembled in `ch28/chapter28.md` and `.html` (commit `6917a67`); all checks pass. Three reviewers read it: `ch28-rev-a1` (`ch28/REVIEW-A1.md`, 28.1 to 28.4), `ch28-rev-a2` (`REVIEW-A2.md`, 28.5 to 28.8), `ch28-rev-b` (`REVIEW-B.md`). Next: one repair pass in the chapter and the episode files, the 9 new portraits of `ch28/img/MANIFEST.md` placed, rebuild, all checks, `ch28/FIXES.md`. No second review.
+- **Chapter 29:** S6c is done (commit `fea6673`). 29.1, 29.2, 29.3, 29.6 and 29.7 are final; 29.4 and 29.8 are drafts; 29.5 is in work (`ch29-measure`). `ch29-w23` edits the chapter and writes `~/AppData/Local/Temp/claude/s/ch29/symbols-final.md`. Then: symbol tables (`ch28-end`), assembly (`ch28-build`), three new reviewers, one repair pass. The 1885 proof of d ln K/dT is in the Stockholm memoir, pp. 19 and 20; `CH29-PLAN.md` still says that the proofs are ours.
 - An agent does not survive the end of the session. In a new session, read the files, find what is missing, and start new agents (sonnet or haiku).
 
 Decisions:

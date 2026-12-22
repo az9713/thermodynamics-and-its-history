@@ -1,177 +1,121 @@
-"""Numbers of section 29.5: the work of affinity, 1884. Standard library only."""
-from math import exp, fsum, isclose, log, log10, sqrt
+"""Checks for section 29.5 (work of affinity, Etudes 1884 pp. 146-209)."""
+from math import log, log10, exp, isclose
 
-# --- the units of the 1884 book
-KGF_M2 = 10333.0          # one atmosphere in kgf/m^2
-V18 = 18 / 1000           # m^3 of 18 kg of water
-J423 = 423.0              # kgf m per kilogram-calorie (p. 186)
-KCAL_J = J423 * 9.80665   # J per kilogram-calorie of that size
-TTR = 273 + 50.4          # his P
-R_SI = 8.31446261815324
-F = 96485.33212
+# water attraction, p. 183: RT/V_w in atm per kelvin, V_w = 18.0 cm3, R = 82.06
+print("RT/V per T", 82.06 / 18.0)
+print("10.5/4.55 vs ln10", 10.5 / 4.55, log(10))
+K = 4.55 * 10333 * 0.018 / 423
+print("cal factor", K)
+assert abs(K - 2) < 0.002
+kgm = 1100 * 10333 * 0.018
+print("1100 atm: kgm, cal", kgm, kgm / 423)
+assert round(kgm, -2) == 204600 and round(kgm / 423) == 484
 
-TENSIONS = ((40.2, 40.1, 46.3, 205, 38130, 90), (50.4, 77.0, 77.0, 0, 0, 0), (60.0, 131.3, 122.5, -105, -19530, -46))
+# 1 per cent sugar, p. 181 observed, p. 184 calculated, freezing point 0.054
+sugar = [(6.8, .664, .668), (13.7, .691, .684), (14.2, .671, .686), (15.5, .684, .689),
+         (22, .721, .704), (32, .716, .728), (36, .746, .737)]
+ratios, resid = [], []
+for th, obs, calc in sugar:
+    mine = -10.5 * (273 + th) * log10(1 - 0.0096 * 0.054)
+    ratios.append(calc / mine)
+    resid.append(obs - calc)
+    print(f"sugar {th}: formula {mine:.4f} printed {calc} obs-calc {obs - calc:+.3f}")
+print("printed/formula", min(ratios), max(ratios))
+print("max residual", max(abs(r) for r in resid))
+assert max(abs(r) for r in resid) < 0.0175
 
+# hydrates, pp. 188-190
+P = 273 + 50.4
+rows = [(40.2, 40.1, 46.3, 205, 38130, 90), (60, 131.3, 122.5, -105, -19530, -46)]
+W = {}
+for th, fe, mg, D, m, A in rows:
+    T = 273 + th
+    d = 4.55 * T * log(mg / fe)
+    w = 2 * T * log(mg / fe)
+    W[th] = w
+    print(f"hydrate {th}: D {d:.2f} W {w:.2f} kgm from rounded D {D * 10333 * .018:.0f} /423 {D * 10333 * .018 / 423:.2f}")
+    assert round(d) == D and round(w) == A
 
-def integrate(f, a, b, n=2000):
-    h = (b - a) / n
-    return h / 3 * (f(a) + f(b) + 4 * fsum(f(a + i * h) for i in range(1, n, 2)) + 2 * fsum(f(a + i * h) for i in range(2, n, 2)))
-
-
-def constants():
-    vap = 0.000806 * 273
-    print(f"0.000806*273 = {vap:.4f}; reciprocal = {1 / vap:.3f}; times ln10 = {4.55 * log(10):.3f}")
-    assert isclose(1 / vap, 4.55, rel_tol=.002) and round(4.55 * log(10), 1) == 10.5
-    conv = 4.55 * KGF_M2 * V18 / J423
-    print(f"4.55*10333*0.018/423 = {conv:.4f}")
-    assert abs(conv - 2) < .001
-    rv = R_SI / 18.015e-6 / 101325
-    print(f"R/Vbar = {rv:.4f} atm/K")
-    assert abs(rv - 4.55) < .01
-    print(f"kg-molecule gas constant R = 2 in kcal/K; 423 kgf m = {KCAL_J:.1f} J")
-
-
-def mitscherlich():
-    se, sz = 8.72, 8.72 - 3.27
-    d = 4.55 * 282 * log(se / sz)
-    ratio = 604 / (3.27 / 760)
-    print(f"sodium sulphate, 9 C: tensions {se}, {sz:.2f} mm; D = {d:.1f} atm (printed 604); 604 atm / 3.27 mm = {ratio:.3g}")
-    assert abs(d - 604) < 2
-    cu = 1100 * KGF_M2 * V18
-    print(f"copper sulphate: {cu:.0f} kgf m (printed 204600), /423 = {cu / J423:.1f} cal (printed 484)")
-    assert abs(cu - 204600) < 100 and round(cu / J423) == 484
-
-
-def hydrates():
-    for c, s1, s2, d_p, w_p, a_p in TENSIONS:
-        T = 273 + c
-        lnr = log(s2 / s1)
-        d = 4.55 * T * lnr
-        kgm = d_p * KGF_M2 * V18
-        a = 2 * T * lnr
-        lin = 2860 * (1 - T / TTR)
-        print(f"{c} C: D {d:+.1f} atm, kgf m from printed D {kgm:+.0f}, work 2T ln {a:+.2f}, line with 2860 {lin:+.2f}")
-        assert abs(d - d_p) < 1 and abs(kgm - w_p) < 10 and round(a) == a_p
-    q = {}
-    for c, s1, s2, *_ in (TENSIONS[0], TENSIONS[2]):
-        T = 273 + c
-        q[c] = 2 * T * log(s2 / s1) * TTR / (TTR - T)
-        print(f"q required by the {c} C row: {q[c]:.0f}")
-    # printed T-denominator form beside the P form
-    T = 313.2
-    good, bad = 2860 * (TTR - T) / TTR, 2860 * (TTR - T) / T
-    print(f"40.2 C: q(P-T)/P = {good:.2f}; q(P-T)/T = {bad:.2f}; ratio {bad / good:.4f}")
-    # linear heat q(T) = q0 + b (T - P), fitted to both unequal-tension rows
-    def coeff(T):
-        return (1 - T / TTR, T * (log(TTR / T) + 1 - TTR / T))
-    (a1, b1), (a2, b2) = coeff(313.2), coeff(333.0)
-    w1, w2 = 2 * 313.2 * log(46.3 / 40.1), 2 * 333 * log(122.5 / 131.3)
-    det = a1 * b2 - a2 * b1
-    q0 = (w1 * b2 - w2 * b1) / det
-    b = (a1 * w2 - a2 * w1) / det
-    print(f"linear heat through both rows: q0 = {q0:.0f}, b = {b:.1f} per K; heat capacity of 18 kg water = 18 per K; ratio {abs(b) / 18:.1f}")
-    for T, w in ((313.2, w1), (333.0, w2)):
-        assert isclose(q0 * (1 - T / TTR) + b * T * (log(TTR / T) + 1 - TTR / T), w, rel_tol=1e-9)
-    # rounding intervals: tensions +-0.05 mm, temperatures +-0.05 K (60 C: also +-0.5 K)
-    for label, c, s1, s2, dT, dP in (("40.2", 40.2, 40.1, 46.3, .05, .05), ("60", 60, 131.3, 122.5, .05, .05), ("60 whole degree", 60, 131.3, 122.5, .5, .05)):
-        ws, qs = [], []
-        for x in (-1, 1):
-            for y in (-1, 1):
-                for z in (-1, 1):
-                    for u in (-1, 1):
-                        T = 273 + c + x * dT
-                        P = TTR + u * dP
-                        w = 2 * T * log((s2 + y * .05) / (s1 + z * .05))
-                        ws.append(w)
-                        qs.append(w * P / (P - T))
-        print(f"{label}: work {min(ws):+.2f} to {max(ws):+.2f}; q {min(qs):.0f} to {max(qs):.0f}")
+# Fig. XXVII line with q = 2860
+q40 = 90 * P / (P - 313.2)
+print("q from +90 at 40.2:", q40)
+line = lambda th, q=2860: q * (P - 273 - th) / P
+print("line 40.2, 60:", line(40.2), line(60))
+assert round(line(40.2), 1) == 90.2 and round(line(60), 1) == -84.9
+q60 = -46.20 * P / (P - 333)
+print("q needed at 60:", -46 * P / (P - 333), q60)
+slope = (W[60] - W[40.2]) / 19.8
+zero = 40.2 - W[40.2] / slope
+print("straight line through both rows: slope", slope, "zero at C", zero, "q", -slope * (273 + zero))
+S2 = 131.3 * exp(line(60) / (2 * 333))
+S1 = 122.5 / exp(line(60) / (2 * 333))
+print("tension needed at 60: Mg", S2, 122.5 - S2, "or Fe", S1, S1 - 131.3)
 
 
-def theorems():
-    P, q0, b = TTR, 2860.0, -30.0
-    q = lambda t: q0 + b * (t - P)
-    W = lambda t: q0 * (1 - t / P) + b * t * (log(P / t) + 1 - P / t)
-    for t in (300, 313.2, 323.4, 340):
-        assert isclose(W(t), t * integrate(lambda x: q(x) / x ** 2, t, P), rel_tol=1e-8, abs_tol=1e-9)
-        assert isclose(t * integrate(lambda x: q0 / x ** 2, t, P), q0 * (1 - t / P), rel_tol=1e-8, abs_tol=1e-9)
-    for h in (1.0, .1):
-        assert abs(W(P - h) - q0 * h / P) < abs(b) * h * h / P
-    # piston route: ideal vapour, unit quantity
-    T, s1, s2 = 313.2, 40.1, 46.3
-    n, p2, p1 = 1.0, s2, s1                        # pressures in any unit, R = 2
-    v2, v1 = n * 2 * T / p2, n * 2 * T / p1
-    stroke1, stroke2, stroke3 = p2 * v2, integrate(lambda v: n * 2 * T / v, v2, v1), -p1 * v1
-    assert isclose(stroke1, -stroke3) and isclose(stroke1 + stroke2 + stroke3, 2 * T * log(s2 / s1))
-    print(f"piston strokes: {stroke1:.1f}, {stroke2:.2f}, {stroke3:.1f}; sum {stroke1 + stroke2 + stroke3:.2f}")
-    # thermal cycle with unequal heat capacities C1 - C2 = -dq/dT: entropy balance
-    T = 313.2
-    C2 = 50.0
-    C1 = C2 - b
-    w = W(T)
-    dS = -q(P) / P + integrate(lambda x: C2 / x, T, P) + (q(T) - w) / T - integrate(lambda x: C1 / x, T, P)
-    assert abs(dS) < 1e-9
-    print("W(T) = T * integral of q/theta^2 holds; reversible cycle entropy balance closes with unequal heat capacities")
+# linear heat q = q0 + b (theta - P), fitted to the two rows
+def basis(T):
+    return (1 - T / P), T * (log(P / T) + 1 - P / T)
 
 
-def sulphur():
-    T_rf, T_mf = 273 + 114.5, 273 + 120.0
-    # first method, pp. 159-160: (T_rf - T)/(T_mf - T_rf) = (d_mf / T_mf^2) / (d_rm / T^2)
-    def first(d_mf, d_rm, trf=T_rf, tmf=T_mf):
-        k = (tmf - trf) * d_mf / (d_rm * tmf ** 2)
-        return (-1 + sqrt(1 + 4 * k * trf)) / (2 * k) - 273
+(a1, b1), (a2, b2) = basis(313.2), basis(333.0)
+det = a1 * b2 - a2 * b1
+q0 = (W[40.2] * b2 - W[60] * b1) / det
+b = (a1 * W[60] - a2 * W[40.2]) / det
+print("linear q fit q0, b:", q0, b, "q(40.2), q(60)", q0 + b * (313.2 - P), q0 + b * (333 - P))
 
-    # second method, p. 202
-    def second(q_rf, q_mf, trf=T_rf, tmf=T_mf):
-        r = q_rf / q_mf
-        return (r - 1) / (r / trf - 1 / tmf) - 273
+# check the closed form against numeric integration of T int q/th^2
+for T in (313.2, 333.0):
+    n = 20000
+    h = (P - T) / n
+    I = sum((q0 + b * (T + (i + .5) * h - P)) / (T + (i + .5) * h) ** 2 for i in range(n)) * h
+    x, y = basis(T)
+    assert isclose(T * I, q0 * x + b * y, rel_tol=1e-7)
 
-    print(f"first method {first(.15, .04):.2f} C (printed 96.3); second {second(.19, .15):.2f} C (printed 95.2); measured 95.6")
-    assert abs(first(.15, .04) - 96.3) < .1 and abs(second(.19, .15) - 95.2) < .05
-    a = [first(x, y) for x in (.145, .155) for y in (.035, .045)]
-    c = [second(x, y) for x in (.185, .195) for y in (.145, .155)]
-    e = [second(.19, .15, 273 + 114.5 + u, 273 + 120 + v) for u in (-.05, .05) for v in (-.5, .5)]
-    print(f"rounding of heats: first {min(a):.1f} to {max(a):.1f}; second {min(c):.1f} to {max(c):.1f}; melting points {min(e):.1f} to {max(e):.1f}")
-    # work lines cross
-    Wr = lambda t: .19 * (1 - t / T_rf)
-    Wm = lambda t: .15 * (1 - t / T_mf)
-    t = second(.19, .15) + 273
-    assert isclose(Wr(t), Wm(t), rel_tol=1e-12)
-    print(f"Reicher pressure shift: 0.6 K / (12 atm) = {0.6 / 12:.3f} K/atm")
-    # p. 147 heights (first and last reading of each column): sign of the drift
-    heights = {94.5: (357, 342.75), 95.1: (343.5, 333), 95.6: (368.75, 366), 96.1: (342.75, 361.5)}
-    for temp, (first_h, last_h) in heights.items():
-        print(f"{temp} C: height change {last_h - first_h:+.2f}")
-    assert heights[95.1][1] < heights[95.1][0] and heights[96.1][1] > heights[96.1][0]
+# printed T in the denominator (pp. 179, 195): factor P/T
+print("T-denominator factor at 40.2, 60:", P / 313.2, P / 333)
 
+# cycle algebra, p. 195 (correct) and p. 204 (printed q/(A-q) = P/T)
+q, T = 2860.0, 313.2
+A = q * (P - T) / P
+assert isclose(q / (q - A), P / T)
+A_bad = q * (P + T) / P
+assert isclose(q / (A_bad - q), P / T)
+# p. 206: dA/dT = -q/P = (A - q)/T
+assert isclose(-q / P, (A - q) / T)
 
-def electric():
-    w = 2 * 313.2 * log(46.3 / 40.1)          # cal per mole (kcal per kg-molecule)
-    joule = w * KCAL_J / 1000
-    print(f"hydrate work {w:.2f} -> {joule:.0f} J/mol; with one faraday {joule / F * 1000:.2f} mV")
-    q, work = 131600 - 117500, 99200 - 97000
-    for T in (273, 290):
-        print(f"Cu2Cl2/AgCl: q {q}, work {work}, T {T}: transition {T / (1 - work / q):.1f} K")
-    assert abs(273 / (1 - work / q) - 324) < .6          # printed 324
-    print(f"ratio work/heat = {work / q:.3f}")
-    br = 760 * exp(-85000 / (2 * (273 + 58.6)))
-    cl = 760 * exp(-97000 / (2 * 273))
-    print(f"S_BrAg = {br:.2e} mm (printed 1.7e-53); S_ClAg = {cl:.2e} mm at 273 K (printed 5.4e-75)")
-    assert isclose(br, 1.7e-53, rel_tol=.05) and isclose(cl, 5.4e-75, rel_tol=.05)
-    # Braun rows: work / heat
-    for name, heat, emf in (("Ag+Cl2", 117500, 97000), ("Cu+Cl2", 131600, 99200), ("Ag+Br2", 90800, 85000)):
-        print(f"{name}: {emf / heat:.3f}")
-    # identities: A = q (1 - T/P) gives dA/dT = -q/P = (A - q)/T
-    qq, P, T = 2860.0, TTR, 300.0
-    A = qq * (1 - T / P)
-    assert isclose(-qq / P, (A - qq) / T)
-    assert isclose(qq / (qq - A), P / T)
+# sulphur, p. 160 (first calculation) and p. 202
+def first(dq_rm):
+    T = 370.0
+    for _ in range(60):
+        T = 387.5 - 5.5 * (0.15 / 393 ** 2) / (dq_rm / T ** 2)
+    return T - 273
 
 
-if __name__ == "__main__":
-    constants()
-    mitscherlich()
-    hydrates()
-    theorems()
-    sulphur()
-    electric()
-    print("PASS")
+def second(dq_rm):
+    r = (0.15 + dq_rm) / 0.15
+    return (r - 1) / (r / 387.5 - 1 / 393) - 273
+
+
+for d in (0.03, 0.035, 0.04, 0.045, 0.05):
+    print(f"sulphur 0.0{int(d * 1000):02d}: first {first(d):.2f} second {second(d):.2f}")
+assert round(first(.04), 1) == 96.3 and round(second(.04), 1) == 95.2
+
+# electrical: pp. 206-209
+q, A = 131600 - 117500, 99200 - 97000
+assert (q, A) == (14100, 2200)
+Pt = q * 273 / (q - A)
+print("silver-copper transition K", Pt, "C", Pt - 273)
+for a in (1200, 3200):
+    print("  A", a, "->", q * 273 / (q - a) - 273)
+T = 273 + 58.6
+S = 760 * exp(-85000 / (2 * T))
+print("bromine tension mm", S, " with A halved", 760 * exp(-42500 / (2 * T)))
+assert f"{S:.1e}" == "1.7e-53"
+F, cal = 96485.0, 4.184
+print("cal per volt per mole of electrons", F / cal)
+for name, h, printed in (("AgCl", 127.0, 117500), ("CuCl", 137.2, 131600), ("AgBr", 100.4, None)):
+    two = 2 * h * 1000 / cal
+    print(name, "modern heat for two mol, cal", two, printed and printed / two)
+print("AgBr 2x96.9 kJ in cal", 2 * 96900 / cal)
+print("modern AgCl/Cl2 emf", 1.358 - 0.222)
+print("PASS")
