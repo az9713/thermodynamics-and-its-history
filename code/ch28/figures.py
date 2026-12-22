@@ -279,7 +279,7 @@ def mercury():
     ax.set_ylim(1.29, 1.73)
     ax.set_xticks([1, 4, 8, 12, 16])
     ax.set_xlabel("trial")
-    ax.set_ylabel("γ of mercury vapour")
+    ax.set_ylabel("γ of mercury vapor")
     ax.legend(loc="center right")
     save(fig, "mercury-ratios.svg")
 

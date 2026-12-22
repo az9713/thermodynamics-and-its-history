@@ -72,7 +72,7 @@ DRAWN = {
         "Modern reconstruction. The dated acts of this chapter. Entries known only to the year are drawn as bars across that year. Positions are to scale in time; the labels are spread to stay legible."),
     "two-atom-reversal.svg": (2, "<### Consequence",
         "Heights and vertical velocities of two atoms against time. At time 1.5 all velocities are reversed and each height curve retraces itself as a mirror image.",
-        "Modern reconstruction of the two-atom run of §28.2: two point centres in a plane with g = 1, m = 1, a contact distance D = 127/1800 and an elastic floor, computed from free fall and one collision, (28.85)–(28.86). Momenta are reversed at t = 1.5. The upper atom is back at rest at height 74/125 at t = 3."),
+        "Modern reconstruction of the two-atom run of §28.2: two point centers in a plane with g = 1, m = 1, a contact distance D = 127/1800 and an elastic floor, computed from free fall and one collision, (28.85)–(28.86). Momenta are reversed at t = 1.5. The upper atom is back at rest at height 74/125 at t = 3."),
     "seven-molecules.svg": (4, "<#### How to draw the words",
         "Horizontal bars for the 15 sorted septets: probability under equal weight of words and under the pruned draw. The largest moves from 0001123 to 0000016.",
         "Modern reconstruction. Probabilities of the 15 rows for N = λ = 7. The first bar weights each of the 1716 words equally; the largest is 420/1716. The second follows the pruned draw of the footnote on p. 381 with equal weight for each surviving numeral."),

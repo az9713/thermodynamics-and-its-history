@@ -448,7 +448,7 @@ The energy of the two atoms makes the earlier sampling results concrete. The str
 
 <figure id="fig28-10" class="fig drawn">
 <a href="fig/two-atom-reversal.svg"><img src="fig/two-atom-reversal.svg" alt="Heights and vertical velocities of two atoms against time. At time 1.5 all velocities are reversed and each height curve retraces itself as a mirror image." width="600" height="700"></a>
-<figcaption><strong>Fig. 28.10.</strong> Modern reconstruction of the two-atom run of §28.2: two point centres in a plane with g = 1, m = 1, a contact distance D = 127/1800 and an elastic floor, computed from free fall and one collision, (28.85)–(28.86). Momenta are reversed at t = 1.5. The upper atom is back at rest at height 74/125 at t = 3. </figcaption>
+<figcaption><strong>Fig. 28.10.</strong> Modern reconstruction of the two-atom run of §28.2: two point centers in a plane with g = 1, m = 1, a contact distance D = 127/1800 and an elastic floor, computed from free fall and one collision, (28.85)–(28.86). Momenta are reversed at t = 1.5. The upper atom is back at rest at height 74/125 at t = 3. </figcaption>
 </figure>
 ### Consequence
 

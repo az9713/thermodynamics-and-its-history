@@ -601,8 +601,8 @@ z
      </g>
     </g>
     <g id="text_16">
-     <!-- γ of mercury vapour -->
-     <g style="fill: #e2e8f0" transform="translate(11.358521 187.209063) rotate(-90) scale(0.11 -0.11)">
+     <!-- γ of mercury vapor -->
+     <g style="fill: #e2e8f0" transform="translate(11.358521 183.723438) rotate(-90) scale(0.11 -0.11)">
       <defs>
        <path id="DejaVuSans-3b3" d="M 1128 2950 
 L 1894 788 
@@ -832,8 +832,7 @@ z
       <use xlink:href="#DejaVuSans-61" x="726.558594"/>
       <use xlink:href="#DejaVuSans-70" x="787.837891"/>
       <use xlink:href="#DejaVuSans-6f" x="851.314453"/>
-      <use xlink:href="#DejaVuSans-75" x="912.496094"/>
-      <use xlink:href="#DejaVuSans-72" x="975.875"/>
+      <use xlink:href="#DejaVuSans-72" x="912.496094"/>
      </g>
     </g>
    </g>
