@@ -33,11 +33,15 @@ State at 01:30 on 2026-12-22:
 **Chapters 30 to 39 (the user, 2026-12-21: "can you start on ch30 and beyond").** The pause is ended for them too.
 
 - S6a is complete for all ten chapters (2026-12-21, 19:50): briefs in `.ignore/step6/chNN/`.
-- **State at 03:30 on 2026-12-22.** Source reports of 30, 31 and 32: all twelve COMPLETE. 33: `lives`, `laws`, `planck` COMPLETE; `wien` in work (`ch33-wien`). 34 to 39: not started.
-- Chapter 30: S6c and plan done (`CH30-PLAN.md`, `ch30/BRIEF.md`, `ch30/CH30-FRAME.md`; EVIDENCE Part 34). Writers: `ch30-w1` (30.1, then perhaps end matter), `ch30-w23` (30.2 done, 30.3 in work), `ch30-w45` (30.4, 30.5), `ch30-w67` (30.6, 30.7), `ch30-w8` (30.8). `ch30-src88` writes `ch30-zpc1888.md` for 30.5; `ch30-images` fills `ch30/img/`. After that: end matter, assembly (model: `code/ch29/`), one review by new agents, repair, build.
-- Before the assembly of 30: renumber the equation tags in reading order in all `ch30/ep30?.md` and in their references, scripts and `CH30-FRAME.md`. The tags fixed in the frame stand between local tags (30.4: 1 step back, 30.6: 3). Chapters 28 and 29 have none.
+- **State at 04:15 on 2026-12-22.** Source reports of 30, 31 and 32: all COMPLETE. 33: `lives`, `laws`, `planck` COMPLETE; `wien` in work (`ch33-wien`). 34 to 39: not started.
+- Chapter 30: all eight `ch30/ep30k.md` have text and scripts that print PASS. Reported finished: 30.2, 30.4, 30.5, 30.6, 30.8. In work: 30.1 (`ch30-w1`), 30.3 (`ch30-w23`), 30.7 (`ch30-w67`). Images complete (27, `ch30/img/MANIFEST.md`; three need a caveat in the caption: Wuerzburg group, Arrhenius c. 1895, Hood). `ch30-build` makes `figures.py`, the build scripts and `renumber.py`. Then: renumber, end matter, assembly, one review by new agents, repair, build.
+- Questions for the reviewers of 30: sign slip in Annalen 32, p. 502 against p. 498; acetic acid K 1.30e-5 (Leipzig) against 1.78e-5 (Amsterdam); NaCl and the fitted limit in 30.5; do not call Planck's conductivity formula of 1888 a one-constant law (it has a and b).
+- `ch30-zpc1888.md` (and later `ch31-late.md`) are not in EVIDENCE.md: add them as dated additions when no planner edits the shared files.
+- Before the assembly of 30 and 31: run `code/chNN/renumber.py` (equation tags in reading order; the fixed tags stand between local tags). Chapters 28 and 29 have no step back.
 - Do not rebuild the reports of 30 from `parts-lives`, `parts-rate`, `parts-nernst`: these parts are older than the corrected reports.
-- Chapter 31: `ch31-plan` does S6c and the plan (`CH31-PLAN.md`, `ch31/`; EVIDENCE Part 35). Then its writing. Chapter 32: S6c and plan after 31 (EVIDENCE Part 36).
+- Chapter 31: S6c and plan done (`CH31-PLAN.md`, `ch31/`; EVIDENCE Part 35). Finished drafts: 31.2, 31.6. In work: `ch31-w18` (31.1; 31.8 waits for 31.3 and 31.7, tell this agent), `ch31-w23` (31.3), `ch31-w4` (31.4), `ch31-w5` (31.5), `ch31-w67` (31.7), `ch31-src` (`ch31-late.md`), `ch31-images`.
+- Chapter 32: `ch32-plan` does S6c and the plan (`CH32-PLAN.md`, `ch32/`; EVIDENCE Part 36). Do not commit the shared files before it reports.
+- A push with images can take more than 60 s: run it in the background.
 - For the planner of 32: the ratio 1.66 of argon is the theoretical 5/3; measured were 1.644, 1.61 and later up to 1.659. "One atom" also needs a premise on rotation, and weight 40 also needs the density.
 - Rule: when a site refuses a request, do not go around it with another fetch tool.
 - When an agent stops with "API Error: No response from API": restart it once with a message; after a second stop, give the rest to a new agent that reads `parts-<name>/` or the saved file first.
