@@ -39067,3 +39067,635 @@ The reports with each claim's access level are in EVIDENCE.md Part 33.
 | L29-V32 | professor at 25, not 26 | REC | birth date and June 1878 | — | REC | Walker p. 264 prints 26 |
 | L29-V33 | no tie found with Pfeffer | H | searches above | — | NO | absence in what was searched |
 | L29-V34 | no tie found with Helmholtz | H | searches above | — | NO | absence in what was searched |
+
+# Chapter 30, "Ions"
+
+The reports with each claim's access level are in EVIDENCE.md Part 34.
+
+## Arrhenius 1884 and 1887 and the dilution law
+
+### L30-D01
+- claim: Arrhenius's memoir in two parts was presented to the Stockholm Academy on 6 June 1883 and printed in 1884.
+- class: date
+- source: Arrhenius, Recherches sur la conductibilité galvanique des électrolytes, Bihang 8, N:o 13 and 14, title pages; first printing.
+- type: D
+- quote: "Mémoire présenté à l'Acad. R. des Sciences de Suède le 6 juin 1883."
+- translation: "Memoir presented to the Royal Swedish Academy of Sciences on 6 June 1883." (translation by the agent)
+- edition opened: https://archive.org/details/recherchessurla00arrhgoog, leaves 6 and 72, IMG
+- limits: none
+
+### L30-D02
+- claim: Edlund gave Arrhenius access to the Academy's physics institute and procured instruments and materials.
+- class: tie
+- source: same, part 1, p. 4.
+- type: D
+- quote: "M. le Professeur Edlund, qui non seulement nous a accordé l'entrée à l'institution physique de l'Académie des Sciences à Stockholm, mais aussi procuré les instruments et les matériaux nécessaires."
+- translation: "Professor Edlund, who not only granted us entry to the physical institution of the Academy of Sciences in Stockholm but also procured the necessary instruments and materials." (translation by the agent)
+- edition opened: same, leaf 9, IMG
+- limits: none
+
+### L30-D03
+- claim: Arrhenius recast and enlarged part 2 largely on the urging of S. O. Pettersson.
+- class: tie
+- source: same, part 2, p. 3, footnote 1.
+- type: D
+- quote: "En grande partie à l'exhortation de M. S. O. Pettersson, professeur à l'université de Stockholm, des conseils éclairés et encourageants duquel nous rendons des grâces sincères et respectueuses."
+- translation: "In large part at the urging of Mr S. O. Pettersson, professor at the university of Stockholm, for whose enlightened and encouraging advice we give sincere and respectful thanks." (translation by the agent)
+- edition opened: same, leaf 74, IMG
+- limits: none
+
+### L30-D04
+- claim: The 1884 activity coefficient is defined as a ratio of numbers of ions.
+- class: content of a paper
+- source: same, part 2, pp. 5-6.
+- type: D
+- quote: "Le coëfficient d'activité d'un électrolyte est le nombre exprimant le rapport du nombre d'iones qu'il y a réellement dans l'électrolyte, au nombre d'iones qui y seraient renfermés, si l'électrolyte était totalement transformé en molécules électrolytiques simples."
+- translation: "The activity coefficient of an electrolyte is the number expressing the ratio of the number of ions really in the electrolyte to the number it would contain if wholly converted into simple electrolytic molecules." (translation by the agent)
+- edition opened: same, leaves 76-77, IMG
+- limits: none
+
+### L30-D05
+- claim: The 1884 theory rests on the Williamson-Clausius hypothesis of freely mobile ions.
+- class: quote
+- source: same, part 2, p. 6 (the quote ends on p. 6; the sentence runs to p. 7).
+- type: D
+- quote: "Cette hypothèse admet, comme on le sait bien, qu'une molécule électrolytique dans une solution soit divisée en ses deux iones librement mobiles"
+- translation: "This hypothesis admits, as is well known, that an electrolytic molecule in a solution is divided into its two freely mobile ions" (translation by the agent)
+- edition opened: same, leaf 77, IMG
+- limits: the ions exchange partners; no permanent splitting of a fixed share is claimed.
+
+### L30-D06
+- claim: In 1884 Arrhenius did not compute the absolute value of the activity coefficient.
+- class: content of a paper
+- source: same, part 2, p. 16.
+- type: D
+- quote: "En raison de ce que la valeur absolue du coëfficient d'activité n'a pu être calculée jusqu'ici, nous avons posé ce coëfficient égal à la conductibilité moléculaire (λ)"
+- translation: "Since the absolute value of the activity coefficient could not be computed so far, we have set this coefficient equal to the molecular conductivity" (translation by the agent)
+- edition opened: same, leaf 87, IMG
+- limits: none
+
+### L30-D07
+- claim: Arrhenius wrote in 1884 that he found his mass-action formulas without knowing those of Guldberg and Waage.
+- class: quote
+- source: same, part 2, p. 87, footnote 1.
+- type: D
+- quote: "nous ignorions complètement celles de MM. Guldberg et Waage"
+- translation: "we were wholly unaware of those of Messrs Guldberg and Waage" (translation by the agent)
+- edition opened: same, leaf 158, IMG
+- limits: the author's own statement
+
+### L30-D08
+- claim: In 1887 Arrhenius gave i = 1 + (k − 1)α.
+- class: content of a paper
+- source: Arrhenius, Über die Dissociation der in Wasser gelösten Stoffe, Z. phys. Chem. 1, 1887, p. 633, formula (1).
+- type: D
+- quote: "i = 1 + (k − 1) α"
+- translation: "the same"
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 638, IMG
+- limits: none
+
+### L30-D09
+- claim: The 1887 paper prints that its figures assume 1 g of substance in 1 litre of water; the data it uses are for 100 g of water.
+- class: content of a paper
+- source: same, p. 633; Raoult, Ann. chim. phys. (6) 4, 1885, pp. 402, 403, 407, footnote.
+- type: D
+- quote: "1 g des untersuchten Körpers in 1 l Wasser gelöst worden ist." Raoult: "Pour 1gr de sel dans 100gr d'eau."
+- translation: "1 g of the body examined was dissolved in 1 l of water." / "For 1 g of salt in 100 g of water." (translation by the agent)
+- edition opened: leaf 638 (Arrhenius), IMG; https://archive.org/details/s696id13665470, leaves 404-405 and 409, IMG
+- limits: the factor 10 is the agent's finding
+
+### L30-D10
+- claim: Arrhenius saw a marked parallelism between the two columns of i.
+- class: quote
+- source: same paper, p. 637.
+- type: D
+- quote: "ein besonders stark ausgeprägter Parallelismus"
+- translation: "an especially marked parallelism" (translation by the agent)
+- edition opened: leaf 642, IMG
+- limits: 43 of 86 rows differ by more than 5 per cent (agent)
+
+### L30-D11
+- claim: Arrhenius expected from chemists mainly the objections already made against Clausius.
+- class: quote
+- source: same paper, p. 637.
+- type: D
+- quote: "Die Einwendungen, die von chemischer Seite wahrscheinlich hervorgehoben werden können, sind hauptsächlich dieselben, die gegen Clausius' Hypothese erfunden worden sind"
+- translation: "The objections that chemists will probably raise are mainly those invented against Clausius's hypothesis" (translation by the agent)
+- edition opened: leaf 642, IMG
+- limits: none
+
+### L30-D12
+- claim: Ostwald answered in print in 1888 the objection that potassium atoms cannot swim free in water.
+- class: content of a paper
+- source: Ostwald, Über die Dissociationstheorie der Elektrolyte, Z. phys. Chem. 2, 1888, pp. 270-273.
+- type: D
+- quote: "es müssen jederzeit überall in der Lösung freie Jonen vorhanden sein, oder der Elektrolyt in der Lösung muss dissociiert sein."
+- translation: "free ions must at all times be present everywhere in the solution, or the electrolyte in the solution must be dissociated." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 285 (p. 272), IMG
+- limits: the objector is not named
+
+### L30-D13
+- claim: Arrhenius wrote in 1884 that in perfectly active electrolytes the ions are completely free in their movements around one another.
+- class: quote
+- source: Arrhenius, Recherches, part 2, p. 72.
+- type: D
+- quote: "Les iones sont complètement libres dans leurs mouvements les uns autour des autres"
+- translation: "The ions are completely free in their movements around one another" (translation by the agent)
+- edition opened: https://archive.org/details/recherchessurla00arrhgoog, leaf 143, IMG
+- limits: no statement found that a free ion counts as a separate particle
+
+### L30-D14
+- claim: Arrhenius asked Professor Hammarsten of Uppsala about an application of the theory to stomach acid, and Hammarsten answered.
+- class: tie
+- source: same, part 2, p. 31, footnote 1.
+- type: D
+- quote: "A notre demande sur la valeur de cette explication, M. Hammarsten, professeur à l'université d'Upsala, nous répondit"
+- translation: "On our asking about the value of this explanation, Mr Hammarsten, professor at the university of Uppsala, answered us" (translation by the agent)
+- edition opened: same, leaf 102, IMG
+- limits: form of the answer (letter or talk) not stated
+
+### L30-D15
+- claim: van 't Hoff wrote in a paper dated September 1887 that the deviation from Avogadro's law can be computed from conductivity on Arrhenius's assumption.
+- class: content of a paper
+- source: van 't Hoff, Die Rolle des osmotischen Druckes in der Analogie zwischen Lösungen und Gasen, Z. phys. Chem. 1, 1887, p. 501.
+- type: D
+- quote: "da bei Arrhenius' Annahme die Abweichung von Avogadros Satz aus der Leitungsfähigkeit berechenbar ist."
+- translation: "since on Arrhenius's assumption the deviation from Avogadro's law can be computed from the conductivity." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 506, IMG
+- limits: dateline of p. 508 "Amsterdam, September 1887"
+
+### L30-D16
+- claim: The German paper of 1887 states that it comes from the Stockholm Academy's Öfversigt of 8 June and 9 November 1887.
+- class: date
+- source: Arrhenius, Z. phys. Chem. 1, 1887, p. 631.
+- type: D
+- quote: "(Aus dem Öfversigt der Stockholmer Akademie der Wissenschaften vom 8. Juni und 9. November 1887.)"
+- translation: "(From the Öfversigt of the Stockholm Academy of Sciences of 8 June and 9 November 1887.)" (translation by the agent)
+- edition opened: same item, leaf 636, IMG
+- limits: the Swedish text was not opened
+
+### L30-D17
+- claim: Ostwald gave the dilution law for binary electrolytes in a paper dated January 1888.
+- class: content of a paper
+- source: Ostwald, Zur Theorie der Lösungen, Z. phys. Chem. 2, 1888, pp. 36-37.
+- type: D
+- quote: "Daraus folgt als für alle binären Elektrolyte gültiges Verdünnungsgesetz"
+- translation: "From this follows, as a dilution law valid for all binary electrolytes" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaves 47-48, IMG
+- limits: preliminary note without data; dateline "Leipzig, II. chem. Laboratorium. Jan. 1888."
+
+## Arrhenius 1889 on rates and Planck 1887
+
+### L30-R01
+- claim: Hood published in 1885 rates of the oxidation of ferrous sulphate by potassic chlorate at 19 temperatures from 10° to 32° C and represented them by an exponential in the Celsius temperature.
+- class: content of a paper
+- source: John J. Hood, "On the Influence of Heat on the Rate of Chemical Change", Phil. Mag. (5) 20 (1885), pp. 323–328, p. 327.
+- type: D
+- quote: "ρ = (1·093)^{θ−10°}"
+- translation: "rho = (1.093) to the power (theta minus 10 degrees)" (translation by the agent)
+- edition opened: https://archive.org/details/londonedinburg5201885lond, leaf 341, IMG
+- limits: The formula is stated for this reaction only; no date of submission is printed.
+
+### L30-R02
+- claim: Arrhenius stated that the rates of the reactions then examined at ordinary temperature obey ρ₁ = ρ₀·exp[A(T₁−T₀)/(T₀T₁)].
+- class: content of a paper
+- source: S. Arrhenius, "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren", Z. phys. Chem. 4 (1889), p. 227.
+- type: D
+- quote: "Diejenigen, welche bei gewöhnlicher Temperatur untersucht sind, sind einer Relation unterworfen von der Form"
+- translation: "Those that were examined at ordinary temperature obey a relation of the form" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 240, IMG
+- limits: An empirical form at this place; data of other persons.
+
+### L30-R03
+- claim: Arrhenius's rate paper is dated Leipzig, July 1889, and was issued on 20 August 1889 in Heft 2 of volume 4, the number that also holds Nernst's paper on the electromotive activity of ions.
+- class: date
+- source: S. Arrhenius, "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren", Z. phys. Chem. 4 (1889), p. 248, and contents p. III.
+- type: D
+- quote: "Leipzig, zweites (physikalisch-)chemisches Laboratorium. Juli 1889."
+- translation: "Leipzig, second (physical) chemical laboratory. July 1889." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 261 (dateline) and n2, n3 (contents: "Ausgegeben am 20. August 1889"), IMG
+- limits: No date of receipt is printed.
+
+### L30-R04
+- claim: Arrhenius objected to van 't Hoff's form of the temperature law that the common term B could be any function of the temperature.
+- class: quote
+- source: S. Arrhenius, "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren", Z. phys. Chem. 4 (1889), p. 231.
+- type: D
+- quote: "Es ist aber leicht einzusehen, dass B eine beliebige Funktion von F(T), von der Temperatur, sein könnte"
+- translation: "But it is easy to see that B could be an arbitrary function F(T) of the temperature" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 244, IMG
+- limits: A judgement in print; no answer of van 't Hoff was searched by this agent. Chapter 29 already uses the passage.
+
+### L30-R05
+- claim: Arrhenius introduced a hypothetical "active cane sugar" formed from ordinary sugar with uptake of heat.
+- class: content of a paper
+- source: S. Arrhenius, "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren", Z. phys. Chem. 4 (1889), p. 233.
+- type: D
+- quote: "Dieser hypothetische Körper, nennen wir ihn „aktiven Rohrzucker“, muss mit zunehmender Temperatur sehr schnell zunehmen"
+- translation: "This hypothetical body, let us call it "active cane sugar", must increase very rapidly with rising temperature" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 246, IMG
+- limits: A hypothesis; no measurement in the paper determines its amount.
+
+### L30-R06
+- claim: Planck concluded from Raoult's freezing data that most mineral substances are decomposed in water, many of them into two molecules.
+- class: content of a paper
+- source: M. Planck, "Über die molekulare Konstitution verdünnter Lösungen", Z. phys. Chem. 1 (1887), p. 581.
+- type: D
+- quote: "d. h. sie erleiden in der Lösung eine Zersetzung, indem sich jedes Molekül in 2 spaltet."
+- translation: "that is, they undergo a decomposition in the solution, each molecule splitting into 2" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 586, IMG
+- limits: No ions, charge or conductivity are named in this paper.
+
+### L30-R07
+- claim: Planck's paper on the molecular constitution of dilute solutions is dated Kiel, October 1887, and was issued on 27 December 1887 in the same double number (Heft 11 u. 12) as Arrhenius's paper on dissociation.
+- class: date
+- source: M. Planck, "Über die molekulare Konstitution verdünnter Lösungen", Z. phys. Chem. 1 (1887), p. 582, and contents p. VI.
+- type: D
+- quote: "Kiel, Oktober 1887."
+- translation: "Kiel, October 1887." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 587 (dateline) and n5 (contents: "Ausgegeben am 27. Dezember 1887"), IMG
+- limits: Date of receipt not printed.
+
+### L30-R08
+- claim: In the memoir dated Kiel, July 1887, Planck wrote that his conclusion on decomposition agrees with the views of L. Meyer, W. Ostwald and S. Arrhenius and goes one step further, citing Arrhenius, Z. phys. Chem. 1, p. 297.
+- class: cross-over
+- source: M. Planck, "Ueber das Princip der Vermehrung der Entropie. Dritte Abhandlung", Ann. Phys. Chem. N. F. 32 (1887), pp. 502–503, footnote 3 on p. 503.
+- type: D
+- quote: "Diese Auffassung schliesst sich übrigens gut den von L. Meyer, W. Ostwald, S. Arrhenius über die Beschaffenheit der Molecüle gelöster Stoffe entwickelten Ansichten an, indem sie nur noch um einen Schritt weitergeht und die Stufe des Zersetzungsgrades numerisch feststellt."
+- translation: "This conception agrees well with the views developed by L. Meyer, W. Ostwald and S. Arrhenius on the nature of the molecules of dissolved substances, in that it only goes one step further and fixes the degree of decomposition numerically." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1887_32_11, leaves 165–166, IMG
+- limits: Class of relation: judgement in print. Planck's equations take nothing from Arrhenius. No document shows when he read the cited page.
+
+### L30-R09
+- claim: Arrhenius had written in April 1887 that the active molecules are in fact to be regarded as dissociated into ions, on the page that Planck cites.
+- class: content of a paper
+- source: S. Arrhenius, "Über die innere Reibung verdünnter wässeriger Lösungen", Z. phys. Chem. 1 (1887), p. 297; dated Graz, 20 April 1887; issued 4 July 1887 (Heft 6).
+- type: D
+- quote: "die aktiven Moleküle sind faktisch als dissociiert anzusehen."
+- translation: "the active molecules are in fact to be regarded as dissociated" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 302, IMG
+- limits: Only pp. 285, 297, 298 were read.
+
+### L30-R10
+- claim: Planck wrote that van 't Hoff's paper in the 9th number reached him shortly after he had sent off his own, and that van 't Hoff had developed a quite similar proposition from other considerations.
+- class: cross-over
+- source: M. Planck, "Über die molekulare Konstitution verdünnter Lösungen", Z. phys. Chem. 1 (1887), p. 578, footnote.
+- type: D
+- quote: "Übrigens ersehe ich aus dem 9. Heft dieser Zeitschr., das mir kurz nach der Absendung dieser Arbeit zuging, dass van't Hoff, von anderen Betrachtungen ausgehend, einen ganz ähnlichen Satz entwickelt hat"
+- translation: "Moreover I see from the 9th number of this journal, which reached me shortly after this work had been sent off, that van't Hoff, starting from other considerations, has developed a quite similar proposition" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 583, IMG
+- limits: Use of work and judgement in print; the 9th number was issued on 21 October 1887.
+
+### L30-R11
+- claim: Ostwald, as editor, added a footnote to Planck's paper that referred the reader to van 't Hoff.
+- class: act
+- source: M. Planck, "Über die molekulare Konstitution verdünnter Lösungen", Z. phys. Chem. 1 (1887), p. 577, footnote 1.
+- type: D
+- quote: "Vgl. indessen J. H. van't Hoff, diese Zeitschr. S. 496 und die S. 481 angeführten älteren Schriften desselben Verfassers. Der Herausgeber W. O."
+- translation: "Compare however J. H. van 't Hoff, this journal p. 496, and the older writings of the same author cited on p. 481. The editor W. O." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 582, IMG
+- limits: No letter between Ostwald and Planck on this note was seen.
+
+### L30-R12
+- claim: Planck wrote that the apparent deviations from the Guldberg–Waage theory had recently led van 't Hoff to give that theory a modified form, and he derived the unmodified form from the entropy principle.
+- class: cross-over
+- source: M. Planck, "Ueber das Princip der Vermehrung der Entropie. Dritte Abhandlung", Ann. Phys. Chem. N. F. 32 (1887), p. 463.
+- type: D
+- quote: "die bekanntlich vor kurzem van't Hoff veranlasst haben, jener Theorie eine wesentlich modificirte Gestalt zu geben"
+- translation: "which, as is known, recently led van 't Hoff to give that theory an essentially modified form" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1887_32_11, leaf 126, IMG
+- limits: Judgement in print; no answer searched.
+
+### L30-R13
+- claim: Planck's second memoir on the entropy principle (Kiel, February 1887) derives the dissociation law for perfect gases only.
+- class: content of a paper
+- source: M. Planck, Ann. Phys. Chem. N. F. 31 (1887), pp. 189–203.
+- type: D
+- quote: "Gesetze der Dissociation gasförmiger Verbindungen."
+- translation: "Laws of the dissociation of gaseous compounds." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1887_31_6, leaves 44–58, IMG
+- limits: Says nothing on solutions.
+
+### L30-R14
+- claim: Arrhenius attributes the three high-temperature series in his paper to Schwab, working in van 't Hoff's laboratory.
+- class: content of a paper
+- source: S. Arrhenius, "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren", Z. phys. Chem. 4 (1889), p. 229.
+- type: D
+- quote: "Die Messungen sind von Schwab in van't Hoffs Laboratorium ausgeführt"
+- translation: "The measurements were carried out by Schwab in van 't Hoff's laboratory" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 242, IMG
+- limits: Études (1884) names Schwab for two series (ledger L29-D09).
+
+## Diffusion, liquid junctions and concentration cells
+
+### L30-N01
+- claim: Nernst dated the diffusion paper July 1888 at the physical-chemical laboratory in Leipzig; the issue with it was given out on 11 September 1888.
+- class: date
+- source: W. Nernst, "Zur Kinetik der in Lösung befindlichen Körper. I. Theorie der Diffusion", Zeitschrift für physikalische Chemie 2 (1888) 613–637, first printing, p. 637.
+- type: D
+- quote: "Leipzig, Physikalisch-chemisches Laboratorium. Juli 1888."
+- translation: "Leipzig, physical-chemical laboratory. July 1888." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 652, IMG
+- limits: The date of issue is read by OCR on the contents leaf of the volume, not on an image.
+
+### L30-N02
+- claim: The diffusion paper of 1888 already prints the potential difference between two solutions of one salt at two concentrations, 0.0235 (u−v)/(u+v) log. p1/p2 volt.
+- class: content of a paper
+- source: W. Nernst, "Zur Kinetik der in Lösung befindlichen Körper. I. Theorie der Diffusion", Zeitschrift für physikalische Chemie 2 (1888) 613–637, first printing, p. 635, section 8.
+- type: D
+- quote: "wir finden somit für den Potentialunterschied E zweier Lösungen desselben Salzes aber verschiedener Konzentration"
+- translation: "thus we find for the potential difference E of two solutions of the same salt but of different concentration" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 650, IMG
+- limits: Earliest printing that this search found; the constant holds at 0 degrees C.
+
+### L30-N03
+- claim: Nernst wrote that the diffusion theory drew on the hypotheses of van 't Hoff and Arrhenius and that they held up well.
+- class: content of a paper
+- source: W. Nernst, "Zur Kinetik der in Lösung befindlichen Körper. I. Theorie der Diffusion", Zeitschrift für physikalische Chemie 2 (1888) 613–637, first printing, p. 637.
+- type: D
+- quote: "hierbei mussten, um von anschaulichen Vorstellungen geleitet zu werden, die van't Hoffsche Hypothese vom osmotischen Druck und die Arrheniussche Hypothese von der elektrolytischen Dissociation herangezogen werden; dieselben schienen in der That sich auch hier auf das Beste zu bewähren."
+- translation: "here, to be guided by clear pictures, van 't Hoff's hypothesis of osmotic pressure and Arrhenius's hypothesis of electrolytic dissociation had to be drawn on; they indeed seemed to prove themselves here too in the best way." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 652, IMG
+- limits: A use of work, not a meeting.
+
+### L30-N04
+- claim: In 1888 Nernst named Hall, von Ettingshausen and the author as observers of effects in metals that have an analogue in electrolytes.
+- class: cross-over
+- source: W. Nernst, "Zur Kinetik der in Lösung befindlichen Körper. I. Theorie der Diffusion", Zeitschrift für physikalische Chemie 2 (1888) 613–637, first printing, p. 637.
+- type: D
+- quote: "mit den von Hall, von v. Ettingshausen und mir an Metallen, die von einem galvanischen oder Wärmestrome durchflossen und der Einwirkung eines Elektromagnets ausgesetzt sind, beobachteten Erscheinungen in einer überraschenden Analogie stehen."
+- translation: "stand in a surprising analogy to the phenomena observed by Hall, by von Ettingshausen and by me on metals that carry a galvanic or heat current and are exposed to an electromagnet." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 652, IMG
+- limits: The paper does not say where or when the work on metals was done.
+
+### L30-N05
+- claim: On 17 January 1889 Helmholtz presented an extract of Nernst's cell theory to the Berlin Academy.
+- class: act
+- source: Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, 1889, p. 13, minute of the Gesammtsitzung of 17 January.
+- type: D
+- quote: "Hr. von Helmholtz legte vor eine Abhandlung von Hrn. Dr. Nernst in Leipzig zur Theorie umkehrbarer galvanischer Elemente."
+- translation: "Mr von Helmholtz presented a paper by Dr Nernst of Leipzig on the theory of reversible galvanic elements." (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1889deut, leaf 33, IMG
+- limits: The act does not show that Nernst was in Berlin or that the two met.
+
+### L30-N06
+- claim: Ostwald communicated unpublished observations on zinc to Nernst, and Nernst inferred from them a lower bound of the solution tension of zinc.
+- class: tie
+- source: W. Nernst, "Zur Theorie umkehrbarer galvanischer Elemente", Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, 1889, 83–95, first printing, p. 89.
+- type: D
+- quote: "Wie ich mir von Hrn. Ostwald gütigst mitgetheilten, noch nicht publicirten Beobachtungen entnehme, ladet sich Zink in seinen Salzen"
+- translation: "As I take from observations, not yet published, that Mr Ostwald kindly communicated to me, zinc in its salts becomes charged" (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1889deut, leaf 111, IMG
+- limits: The sentence continues with the salts, the concentrations and the sign (negative).
+
+### L30-N07
+- claim: Nernst left the physical meaning of the solution tension open and used it as a quantity of work.
+- class: content of a paper
+- source: W. Nernst, "Die elektromotorische Wirksamkeit der Jonen", Zeitschrift für physikalische Chemie 4 (1889) 129–181, first printing, p. 153.
+- type: D
+- quote: "mit dem Begriff der „elektrolytischen Lösungstension" operieren darf, wenn man über seine physikalische Deutung auch noch im Unklaren ist."
+- translation: "one may operate with the concept of electrolytic solution tension, even if one is still unclear about its physical meaning." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 166, IMG
+- limits: The earliest printing found of the name "elektrolytische Lösungstension" is the extract of January 1889.
+
+### L30-N08
+- claim: Nernst thanked Ostwald as chief for much stimulation and J. Wagner for titrated solutions.
+- class: tie
+- source: W. Nernst, "Die elektromotorische Wirksamkeit der Jonen", Zeitschrift für physikalische Chemie 4 (1889) 129–181, first printing, p. 181.
+- type: D
+- quote: "Zum Schlusse dieser Arbeit erfülle ich die angenehme Pflicht, meinem hochverehrten Chef, Herrn Professor W. Ostwald, für die vielfache Anregung bei Ausführung dieser Arbeit meinen herzlichsten Dank auszusprechen. Auch meinem verehrten Kollegen, Herrn Dr. J. Wagner, bin ich für die freundliche Überlassung titrierter Lösungen grossen Dank schuldig."
+- translation: "To close this work I fulfil the pleasant duty of expressing to my much honoured chief, Professor W. Ostwald, my most cordial thanks for the manifold stimulation in carrying out this work. I also owe great thanks to my esteemed colleague Dr J. Wagner for kindly letting me have titrated solutions." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 194, IMG
+- limits: none
+
+### L30-N09
+- claim: The 1889 memoir does not determine the constants that characterise the electrodes and gives no standard potential.
+- class: content of a paper
+- source: W. Nernst, "Die elektromotorische Wirksamkeit der Jonen", Zeitschrift für physikalische Chemie 4 (1889) 129–181, first printing, p. 181.
+- type: D
+- quote: "welche die umkehrbaren Elektroden charakterisieren, im absoluten Masse zu ermitteln, einen wesentlichen Fortschritt in der Beantwortung der Fragen versprechen dürfen"
+- translation: "[methods] to determine in absolute measure [the quantities] that characterise the reversible electrodes may promise an essential advance in answering the questions" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 194, IMG
+- limits: The sentence begins on p. 180. The absence of a standard potential is a finding from a reading of the whole memoir and an OCR search.
+
+### L30-N10
+- claim: For concentration cells with mercury salt electrodes, Nernst wrote in 1888 that measurements had been in progress for some time.
+- class: act
+- source: W. Nernst, "Zur Kinetik der in Lösung befindlichen Körper. I. Theorie der Diffusion", Zeitschrift für physikalische Chemie 2 (1888) 613–637, first printing, p. 635.
+- type: D
+- quote: "Ich bin seit längerer Zeit damit beschäftigt, die Konzentrationsströme in Säuren und solchen Salzen, deren Metalle als Elektroden nicht verwendet werden können, in der Weise zu messen"
+- translation: "I have been occupied for some time with measuring the concentration currents in acids and in such salts whose metals cannot be used as electrodes, in the following way" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 650, IMG
+- limits: No numbers are printed in 1888.
+
+### L30-N11
+- claim: By May 1890 Nernst had sent Planck by letter the HCl observations recalculated from 0.086 to 0.1 normal.
+- class: tie
+- source: M. Planck, "Ueber die Potentialdifferenz zwischen zwei verdünnten Lösungen binärer Electrolyte", Annalen der Physik und Chemie 40 (1890) 561–576, first printing, p. 575.
+- type: D
+- quote: "die drei ersten verdanke ich einer gütigen brieflichen Mittheilung des Hrn. Nernst, welcher seine Beobachtungen, die mit einer HCl-Lösung vom Gehalte 0,086 normal angestellt wurden, auf den Gehalt 0,1 normal umgerechnet hat."
+- translation: "the first three I owe to a kind written communication from Mr Nernst, who has recalculated the observations, made with an HCl solution of 0.086 normal, to 0.1 normal." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1890_40_8, leaf 14, IMG
+- limits: The date of the letter is not printed; the letter was not found.
+
+### L30-N12
+- claim: Planck described the theory in 1890 as set up by Nernst and then founded more strictly by Planck.
+- class: content of a paper
+- source: M. Planck, "Ueber die Potentialdifferenz zwischen zwei verdünnten Lösungen binärer Electrolyte", Annalen der Physik und Chemie 40 (1890) 561–576, first printing, p. 561.
+- type: D
+- quote: "Die von Nernst aufgestellte und dann von mir strenger begründete Theorie der Electricitätserregung in verdünnten electrolytischen Lösungen"
+- translation: "The theory of the excitation of electricity in dilute electrolytic solutions, set up by Nernst and then founded more strictly by me" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1890_40_8, leaf 0, IMG
+- limits: This is Planck's own account of the relation; a judgement in print.
+
+### L30-N13
+- claim: Nernst compared the diffusion cell with a process that Boltzmann devised to get the maximum work from the diffusion of two gases.
+- class: content of a paper
+- source: W. Nernst, "Die elektromotorische Wirksamkeit der Jonen", Zeitschrift für physikalische Chemie 4 (1889) 129–181, first printing, p. 168.
+- type: D
+- quote: "so werden wir auf die von Herrn Boltzmann zu dem Zweck ersonnenen Prozesse hingewiesen, um die bei der Diffusion zweier Gase unter gleichem Druck in maximo zu gewinnende Arbeit zu erhalten."
+- translation: "so we are referred to the processes that Mr Boltzmann devised to obtain the maximum work that can be gained in the diffusion of two gases at equal pressure." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 181, IMG
+- limits: A use of work (Wien. Sitzungsber. 78, 1878); it does not show that Nernst worked in Boltzmann's laboratory.
+
+## People, ties, printed disputes and images
+
+### L30-V01
+- claim: Ostwald says that he resolved in 1884 to meet Arrhenius in person and visited him at Uppsala.
+- class: act
+- source: W. Ostwald, Lebenslinien, Part I, p. 220, 1926; first printing.
+- type: R
+- quote: "beschloß ich alsbald, der brieflichen Bekanntschaft mit dem merkwürdigen Schweden die persönliche folgen zu lassen"
+- translation: "I soon resolved to follow the acquaintance by letter with the remarkable Swede with a personal one" (translation by the agent)
+- edition opened: http://www.zeno.org/Naturwissenschaften/M/Ostwald,+Wilhelm/Lebenslinien, transcription with page markers, OCR
+- limits: written over 40 years later.
+
+### L30-V02
+- claim: Ostwald says that he found Arrhenius at Graz in 1887, working in the physics institute, where Boltzmann was professor.
+- class: act
+- source: Lebenslinien, Part I, p. 255.
+- type: R
+- quote: "Von Wien ging ich nach Graz, wo ich Arrhenius vorfand, der dort im physikalischen Institut arbeitete."
+- translation: "From Vienna I went to Graz, where I found Arrhenius, who was working there in the physics institute." (translation by the agent)
+- edition opened: zeno.org transcription, OCR
+- limits: shows no joint work with Boltzmann.
+
+### L30-V03
+- claim: Ostwald says that Arrhenius, a friend of Nernst, brought Nernst into their circle.
+- class: tie
+- source: Lebenslinien, Part I, p. 256.
+- type: R
+- quote: "Eine andere folgenreiche Bekanntschaft vermittelte Arrhenius, der sich mit Dr. Walter Nernst als Alters- und Fachgenossen angefreundet und ihn in unseren Gedankenkreis eingeführt hatte."
+- translation: "Arrhenius brought about another acquaintance with great consequences: he had made friends with Dr. Walter Nernst, of his own age and subject, and introduced him to our circle of ideas." (translation by the agent)
+- edition opened: zeno.org transcription, OCR
+- limits: recollection.
+
+### L30-V04
+- claim: Nernst's dissertation of 1887 thanks Kohlrausch for the use of the Würzburg laboratory.
+- class: tie
+- source: W. Nernst, Inaugural-Dissertation, Würzburg, 1887, p. 4.
+- type: D
+- quote: "wozu Hr. Prof. F. Kohlrausch mir gütigst Gelegenheit gab"
+- translation: "for which Professor F. Kohlrausch most kindly gave me the opportunity" (translation by the agent)
+- edition opened: https://archive.org/details/IA41549819_0210, leaf 4, IMG
+- limits: none.
+
+### L30-V05
+- claim: Nernst calls v. Ettingshausen his teacher and says that he was Ettingshausen's collaborator.
+- class: tie
+- source: the same, p. 3.
+- type: D
+- quote: "bei welcher ich die Ehre hatte, Mitarbeiter meines hochverehrten Lehrers sein zu dürfen"
+- translation: "in which I had the honour to be the collaborator of my much revered teacher" (translation by the agent)
+- edition opened: same, leaf 3, IMG
+- limits: none.
+
+### L30-V06
+- claim: Arrhenius wrote in print in 1892 that Planck had overrated the part played by his own method.
+- class: tie
+- source: S. Arrhenius, Z. phys. Chem. 9 (1892), p. 330, dated Stockholm, February 1892.
+- type: D
+- quote: "Dabei hat Herr Planck jedoch, nach meiner Ansicht, die Mitwirkung der von ihm repräsentierten Arbeitsmethode nicht unbedeutend überschätzt"
+- translation: "In doing so, however, Mr Planck has in my view considerably overrated the contribution of the method of work that he represents" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1892_9, leaf 341, IMG
+- limits: none.
+
+### L30-V07
+- claim: Planck answered in print that the objection did not hold.
+- class: tie
+- source: M. Planck, Z. phys. Chem. 9 (1892), p. 636, dated Berlin, May 1892.
+- type: D
+- quote: "Dieser Einwand ist jedoch nicht stichhaltig."
+- translation: "This objection, however, is not sound." (translation by the agent)
+- edition opened: same, leaf 647, IMG
+- limits: none.
+
+### L30-V08
+- claim: Planck wrote that Nernst had told him by letter that Nernst's measurements confirmed one of his formulae.
+- class: tie
+- source: M. Planck, Wissenschaftliche Selbstbiographie, 2001 reprint, p. 59.
+- type: R
+- quote: "welche, wie mir Nernst brieflich mitteilte, durch seine Messungen bestätigt wurde"
+- translation: "which, as Nernst told me by letter, was confirmed by his measurements" (translation by the agent)
+- edition opened: https://archive.org/details/max-planck.-vortrage-reden-erinnerungen, leaf 60, IMG
+- limits: letter undated and not seen; in copyright, quote only.
+
+### L30-V09
+- claim: Walker says that the thesis received the fourth class and the defence the third.
+- class: content of a paper
+- source: J. Walker, Arrhenius Memorial Lecture 1928, Smithsonian Report 1928, p. 724; reprint.
+- type: H
+- quote: "his dissertation was awarded a fourth class (non sine laude approbatur) and his defense a third (cum laude approbatur)"
+- translation: not needed
+- edition opened: https://archive.org/details/b30626985, leaf 14, IMG
+- limits: no university record found.
+
+### L30-V10
+- claim: Arrhenius printed that Kohlrausch prompted him to measure the viscosity of normal solutions and lent the solutions.
+- class: tie
+- source: S. Arrhenius, Z. phys. Chem. 1 (1887), p. 295.
+- type: D
+- quote: "veranlasste mich Herr Prof. Kohlrausch dazu"
+- translation: "Professor Kohlrausch prompted me to" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 300, IMG
+- limits: none.
+
+### L30-V11
+- claim: Arrhenius dated a paper at Graz on 20 April 1887.
+- class: act
+- source: S. Arrhenius, Z. phys. Chem. 1 (1887), p. 298.
+- type: D
+- quote: "Graz, den 20. April 1887."
+- translation: "Graz, 20 April 1887." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 303, IMG
+- limits: the date follows a later added remark.
+
+### L30-V12
+- claim: Ostwald reports Arrhenius saying that without the visit of 1884 it would not have worked out.
+- class: tie
+- source: Ostwald, Lebenslinien I, p. 223.
+- type: R
+- quote: "Ohne deinen damaligen Besuch wäre es nicht gegangen."
+- translation: "Without your visit then it would not have worked." (translation by the agent)
+- edition opened: zeno.org transcription, OCR
+- limits: words as remembered by Ostwald.
+
+### L30-V13
+- claim: Ostwald says Arrhenius had earlier clashed with Thalén.
+- class: tie
+- source: Ostwald, Lebenslinien I, p. 221.
+- type: R
+- quote: "Schon früher war er mit dem Physiker Thalén zusammengestoßen"
+- translation: "Earlier already he had clashed with the physicist Thalén" (translation by the agent)
+- edition opened: zeno.org transcription, OCR
+- limits: no document of 1884.
+
+### L30-V14
+- claim: Ostwald says Cleve doubted that sodium atoms swim separately in a salt solution.
+- class: tie
+- source: Ostwald, Lebenslinien I, p. 222.
+- type: R
+- quote: "Also Sie glauben, daß dort im Becherglas mit Chlornatriumlösung die Natriumatome so einzeln herumschwimmen?"
+- translation: "So you believe that in that beaker of sodium chloride solution the sodium atoms swim about singly like that?" (translation by the agent)
+- edition opened: zeno.org transcription, OCR
+- limits: wording doubtful: a late recollection. Ostwald says that the theory was not yet stated in 1884; the memoir of 1884 does state freely mobile ions and raises the like objection for potassium (part 2, p. 6 and footnote 2, IMG), but it does not count each ion as a particle.
+
+### L30-V15
+- claim: Arrhenius's memoir of 1884 thanks Edlund.
+- class: tie
+- source: S. Arrhenius, Recherches sur la conductibilité galvanique des électrolytes, 1884, introduction.
+- type: D
+- quote: "M. le Professeur Edlund, qui non seulement nous a accordé l'entrée à l'institution physique"
+- translation: "Professor Edlund, who not only admitted us to the physics institute" (translation by the agent)
+- edition opened: https://archive.org/details/recherchessurla00arrhgoog, leaf 9, OCR; read on the image for `ch30-dissociation.md`
+- limits: none.
+
+### L30-V16
+- claim: Planck wrote that he did not want to claim a priority not due to him.
+- class: tie
+- source: M. Planck, Z. phys. Chem. 9 (1892), p. 637.
+- type: D
+- quote: "ich wolle eine Priorität in Anspruch nehmen, die mir nicht gebührt"
+- translation: "that I wished to claim a priority that is not mine" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1892_9, leaf 648, IMG
+- limits: none.
+
+### L30-V17
+- claim: Planck later called the objection rather unfriendly.
+- class: tie
+- source: Planck, Selbstbiographie, 2001 reprint p. 57.
+- type: R
+- quote: "Arrhenius bestritt in ziemlich unfreundlicher Weise die Zulässigkeit meiner Beweisführung"
+- translation: "Arrhenius disputed in a rather unfriendly way the admissibility of my proof" (translation by the agent)
+- edition opened: https://archive.org/details/max-planck.-vortrage-reden-erinnerungen, leaf 58, IMG
+- limits: late recollection; in copyright.
+
+### L30-V18
+- claim: Planck wrote that an extensive correspondence with Ostwald developed from the dissociation problems.
+- class: tie
+- source: the same, p. 59.
+- type: R
+- quote: "entwickelte sich bald auch ein ausgedehnter Briefwechsel mit Wilhelm Ostwald in Leipzig"
+- translation: "there soon developed an extensive correspondence with Wilhelm Ostwald in Leipzig" (translation by the agent)
+- edition opened: same, leaf 60, IMG
+- limits: letters not opened.

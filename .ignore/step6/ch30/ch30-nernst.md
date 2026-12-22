@@ -848,7 +848,7 @@ Kohlrausch 1879 (Wied. Ann. 6); Loeb and Nernst, ZPC 2, 948/956 (transport numbe
 - quote: "mit dem Begriff der „elektrolytischen Lösungstension" operieren darf, wenn man über seine physikalische Deutung auch noch im Unklaren ist."
 - translation: "one may operate with the concept of electrolytic solution tension, even if one is still unclear about its physical meaning." (translation by the agent)
 - edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 166, IMG
-- limits: The name "elektrolytische Lösungstension" appears first in the extract of January 1889.
+- limits: The earliest printing found of the name "elektrolytische Lösungstension" is the extract of January 1889.
 
 ### L30-N08
 - claim: Nernst thanked Ostwald as chief for much stimulation and J. Wagner for titrated solutions.

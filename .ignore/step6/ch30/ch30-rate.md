@@ -812,7 +812,7 @@ The Erste Abhandlung (Ann. 30, 562–582; chapter 31, E:Planck:R1) supplies the 
 | R6: A = half the heat of conversion; no theory of the factor | Holds; the needed assumption is a T-independent rate coefficient of the active sugar |
 | Entry, main result 2: "van 't Hoff printed the differential form in 1884" | Holds, with a term B that formula (1) lacks |
 | Entry, sources: "1889, p. 227" and "NO: Planck 1887" | Now all of pp. 226–248, and Planck 1887 (Ann. 31, Ann. 32, ZPC 1), read on images |
-| `ch30-lives.md`, ties: no Planck–Arrhenius relation before 1892 | Add the July 1887 citation (judgement in print). Also Ostwald's editor footnote on Planck's paper (ZPC 1, p. 577), ledger L30-R11 |
+| `ch30-lives.md`, ties: no Planck–Arrhenius relation before 1892 | Settled at integration (2026-12-22); the lives report now has it. Added: the July 1887 citation (judgement in print). Also Ostwald's editor footnote on Planck's paper (ZPC 1, p. 577), ledger L30-R11 |
 
 ## 8. Ledger entries
 
@@ -969,7 +969,7 @@ The Erste Abhandlung (Ann. 30, 562–582; chapter 31, E:Planck:R1) supplies the 
 - A letter between Planck and Arrhenius or Ostwald before 1892 on this subject: not found (only the print of 1892 and the late recollection, `ch30-lives.md`).
 - When Planck first read Arrhenius p. 297, or whether he had the 8 June 1887 paper: not found. No claim on influence is possible.
 - Original papers of Warder, Urech, Spohr, Hecht and Conrad, Ostwald, Raoult, Pettersson and the gas data: not opened; their numbers are as reprinted by Arrhenius or Planck.
-- Hood: pp. 324, 325, 328 read as OCR only. No dateline on the paper.
+- Hood: all six pages 323–328 read on the images (pp. 324, 325 and 328 compared again at integration, 2026-12-22). No dateline on the paper.
 - Arrhenius 1887 viscosity paper: only pp. 285, 297, 298 read.
 - A printed answer of van 't Hoff to p. 231 (1889) or to Planck: not searched.
 - Sites: no refusal met.

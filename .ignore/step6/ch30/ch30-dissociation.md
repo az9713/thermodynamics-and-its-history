@@ -13,7 +13,7 @@ STATUS: COMPLETE
 2. Step 5 row R1: the printed definition counts ions, not molecules.
 3. 1884 does not put α = λ/λ∞ with numbers (p. 16).
 4. p. 633 says 1 g in 1 litre and one gramme-molecule in 1 litre. Both are wrong by a factor of 10: Raoult's footnote says 100 g of water, and the printed α reproduce from Kohlrausch at 1 g per 100 cm³ (mean difference 0.013 over 20 substances; 0.134 at 1 g per litre).
-5. The table: 86 rows with both values; 43 differ by more than 5 per cent, though each column is stated to be good to about 5 per cent. Largest: H3PO4 2·32 against 1·24, not discussed; the number is Raoult's (42,9).
+5. The table: 86 rows with both values; 43 differ by more than 5 per cent, though each column is stated to be good to about 5 per cent. Largest: H3PO4 2·32 against 1·24, not discussed in the 1887 paper (in June 1888 Arrhenius ascribes it to a wrong determination of the content, Z. phys. Chem. 2, p. 503, OCR); the number is Raoult's (42,9).
 6. All 55 freezing rows compared with Raoult agree (one rounding). Arrhenius drew on two Raoult lists: Tableau VI of 1884 (pp. 82-83) for CaCl2, SrCl2, CuCl2, Ca(NO3)2 and bases, the tables of pp. 100-101 and of 1885 for others; the two lists differ (CaCl2 49,9 against 46,6).
 7. The dilution law: the 1888 papers claim it for strong acids too; no strong acid is tabulated; no statement of 1887-1889 that it fails was found.
 8. Chapter 29 notes: coefficient 1 and 1/3 confirmed; the page prints 0·39, not 0·391.
@@ -566,6 +566,8 @@ Law as m²/(v(1 − m)) = K; μ∞ taken from the sodium salts; acids: acetic (1
 - The 1884 text: not read line by line; OCR for most pages; tables of part 1 not transcribed (except p. 36 in part); the thermochemical sections of part 2 not read.
 - Weak-acid conductivities (J. prakt. Chem.), Rüdorff, Grotrian, Klein: not opened.
 - A statement of 1887-1889 that the dilution law fails for strong electrolytes: not found.
+- Added at integration (2026-12-22; all OCR of Z. phys. Chem. 2, no page compared with an image). Planck, Wied. Ann. 34, 139-154 (1888), is NOT opened. Van 't Hoff and Reicher (p. 777) give the law to Ostwald (2, 36 and 270) and "kurz nachher" ("shortly afterwards") to Planck (Wied. Ann. 34, 147). Ostwald's abstract no. 156 of Planck's paper says that Planck gives a law of equilibrium and an expression for i for a binary electrolyte split into two ions (the formulas are damaged in the machine text; none is copied here), and that Planck left the use on conductivity because of Ostwald's note (2, 36). So do not call the law Ostwald's alone.
+- Added at integration (OCR): E. Wiedemann, Erlangen, March 1888, objects to the dissociation (Z. phys. Chem. 2, 241-242); Ostwald answers (243-244); Planck answers from Kiel, April 1888 (343). Arrhenius, Leipzig, June 1888 (491-505), measures freezing points again: his mean deviation falls to less than a third of the old one; salts deviate more as the concentration grows, and for LiCl, CaCl2, SrCl2 and MgCl2 the molecular lowering rises where the theory asks for a fall (p. 503). This is a printed admission of a departure for strong electrolytes in 1888, for freezing points and not for the dilution law.
 - A printed attack by a named opponent before 1890: not searched beyond the two papers.
 - Printed acknowledgment that the thesis was sent to Clausius, Ostwald or van 't Hoff: none in the two texts.
 - No site refused a request.

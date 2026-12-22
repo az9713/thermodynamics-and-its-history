@@ -47,7 +47,7 @@ Usual story tested: "the low grade". Supported by Walker (H). No university prot
 
 "Original letter on ions": the English text of the 30 March 1887 letter is in Walker (H, translation). The original (German or other) was not found.
 
-The Cleve anecdote (LL I p. 222, R): Cleve asked "Also Sie glauben, daß dort im Becherglas mit Chlornatriumlösung die Natriumatome so einzeln herumschwimmen?" Ostwald says on the same page that the dissociation theory was not yet stated then, so the wording is a late recollection and may not be the words of 1884.
+The Cleve anecdote (LL I p. 222, R): Cleve asked "Also Sie glauben, daß dort im Becherglas mit Chlornatriumlösung die Natriumatome so einzeln herumschwimmen?" Ostwald says on the same page that the dissociation theory was not yet stated then, so the wording is a late recollection and may not be the words of 1884. Correction at integration (2026-12-22): the statement that the theory was not yet stated needs a limit. The memoir of 1884 states the Williamson-Clausius hypothesis with "deux iones librement mobiles" (part 2, p. 6, IMG), and footnote 2 of the same page (IMG) raises the objection itself: "pourquoi ce potassium libre ne décompose-t-il pas l'eau entourante, comme le ferait le potassium métallique?" What 1884 lacks is the count of each ion as a separate particle and an absolute split fraction. Ostwald printed a like objection of "colleagues" in 1888 (Z. phys. Chem. 2, p. 270; `ch30-dissociation.md`). So the objection is documented for 1884, and Cleve's words are not.
 ## Ties
 
 | Pair | Document | Type, access | Verdict |
@@ -60,22 +60,25 @@ The Cleve anecdote (LL I p. 222, R): Cleve asked "Also Sie glauben, daß dort im
 | Ettingshausen - Nernst | same, p. 3 (leaf 3): "bei welcher ich die Ehre hatte, Mitarbeiter meines hochverehrten Lehrers sein zu dürfen"; joint note Wien. Anz. 16 May 1886 | D, IMG | tie (joint work) |
 | Cleve - Arrhenius | Walker: chemistry under Cleve; LL I p. 222 Cleve's doubt | H / R | tie (teaching; judgement by recollection) |
 | Thalén - Arrhenius | LL I p. 221: "Schon früher war er mit dem Physiker Thalén zusammengestoßen"; Walker: Thalén did not encourage independent work | R / H | tie by recollection; no document of 1884 |
-| Edlund - Arrhenius | thesis, printed thanks (leaf 9) | D, OCR | tie |
+| Edlund - Arrhenius | thesis, part 1, printed thanks (leaf 9) | D, IMG (read on the image for `ch30-dissociation.md`) | tie |
+| Pettersson - Arrhenius | thesis, part 2, p. 3, footnote 1 (leaf 74): advice to enlarge part 2 | D, IMG (`ch30-dissociation.md`) | tie (advice) |
+| Hammarsten - Arrhenius | thesis, part 2, p. 31, footnote 1 (leaf 102): answered a question on stomach acid | D, IMG (`ch30-dissociation.md`) | tie (question and answer) |
 | Kohlrausch - Arrhenius, Würzburg 1886 | Walker; LL | H; photograph captioned Feb 1887 (images X1) | tie (work in his laboratory, H); no dateline or printed thanks found by this agent |
 | Kohlrausch - Arrhenius, printed | Arrhenius, "Über die innere Reibung verdünnter wässeriger Lösungen", Z. phys. Chem. 1 (1887), p. 295: "veranlasste mich Herr Prof. Kohlrausch dazu, einige Normallösungen ... zu prüfen, und stellte dieselben Lösungen ... zu meiner Verfügung" | D, IMG (leaf 300) | tie (work suggested, materials lent): proved |
 | Kohlrausch - Ostwald | LL I pp. 262-265 (Kohlrausch telegraphed for the Leipzig appointment) | R | tie |
-| Planck - Arrhenius, 1892 | printed quarrel, below | D, IMG | tie (quarrel): new |
-| Planck - Ostwald | Planck, Selbstbiographie, 2001 reprint p. 59: "ein ausgedehnter Briefwechsel mit Wilhelm Ostwald" (quote only, in copyright); dispute on energetics 1896 (EVIDENCE.md near line 2690) | R / D | tie |
-| Planck - Nernst | same page: a formula "welche, wie mir Nernst brieflich mitteilte, durch seine Messungen bestätigt wurde" | R, IMG | tie (letter). The letter is undated; Planck was in Berlin and Nernst in Göttingen as told, so 1890 or later: inference |
+| Planck - Arrhenius, 1887 to 1892 | July 1887: Planck cites Arrhenius (Wied. Ann. 32, p. 503, n. 3; `ch30-rate.md`, L30-R08, R09). June 1888: Arrhenius rejects in print a conjecture of Planck on slow dissociation (Z. phys. Chem. 2, p. 503, OCR). 1892: printed quarrel, below | D, IMG (1887, 1892), OCR (1888) | judgements in print from 1887; quarrel in print 1892; no meeting or letter found |
+| Planck - Ostwald | Planck, Selbstbiographie, 2001 reprint p. 59: "ein ausgedehnter Briefwechsel mit Wilhelm Ostwald" (quote only, in copyright); dispute on energetics 1896 (EVIDENCE.md near line 2690); editor's footnote "Der Herausgeber W. O." on Planck's paper of October 1887 (Z. phys. Chem. 1, p. 577, IMG; L30-R11) | R / D | tie |
+| Planck - Nernst | same page: a formula "welche, wie mir Nernst brieflich mitteilte, durch seine Messungen bestätigt wurde" | R, IMG | tie (letter). The letter is undated; Planck was in Berlin and Nernst in Göttingen as told, so 1890 or later: inference. A second document is firmer: Planck, Ann. d. Phys. 40 (1890), p. 575, thanks Nernst for a letter with recalculated values for hydrochloric acid (D; `ch30-nernst.md`, L30-N11). That the two letters are one letter is not established |
 
 ### The printed exchange of 1892
 1. S. Arrhenius, "Über die Gültigkeit des Beweises von Herrn Planck für das van't Hoffsche Gesetz", Z. phys. Chem. 9 (1892) 330 ff., dated "Stockholm, Februar 1892" (https://archive.org/details/sim_zeitschrift_physikalische_chemie_1892_9, p. 330 = leaf 341, p. 334 = leaf 345). p. 330: "Dabei hat Herr Planck jedoch, nach meiner Ansicht, die Mitwirkung der von ihm repräsentierten Arbeitsmethode nicht unbedeutend überschätzt" (IMG). p. 331 (OCR): Arrhenius's first calculation was printed in the May 1887 circular of the British Association electrolysis committee, before Planck's (July 1887); the Zeitschrift paper went to the Swedish Academy 8 June 1887. p. 334 (IMG): "Man ist wohl berechtigt zu hoffen, dass die noch etwas mangelhaften Prämissen des höchst interessanten Beweises von Herrn Planck in der Zukunft als exakt bewiesen werden."
 2. M. Planck, "Erwiderung auf einen von Herrn Arrhenius erhobenen Einwand", Z. phys. Chem. 9 (1892) 636-637, dated "Berlin, Mai 1892" (leaves 647, 648, IMG): "Dieser Einwand ist jedoch nicht stichhaltig." and p. 637: "Endlich bedaure ich sehr, dass eine andere Bemerkung von mir Herrn Arrhenius zu der Vermutung veranlasst hat, ich wolle eine Priorität in Anspruch nehmen, die mir nicht gebührt".
+3. The substance of the exchange (added at integration, 2026-12-22; p. 637 compared with the image, leaf 648; pp. 331-332 OCR). Arrhenius attacks one premise: that the energy of a dilute solution is linear in the numbers of molecules, U = nu + n1u1 + n2u2 + ..., with u independent of the composition. He says that the range where this holds could be too small to be observed (p. 332). He also says that Planck assumes an ordinary dissociation and not an electrolytic one, and that an ordinary one cannot be made to agree with the facts of diffusion (p. 331). Planck answers that the range can be settled only by experience, and that the dissociation follows "nicht aus den beiden Hauptsätzen der Wärmetheorie an und für sich, sondern aus der Annahme gewisser idealer Prozesse" ("not from the two laws of the theory of heat in themselves, but from the assumption of certain ideal processes"), that this way shows nothing about the nature of the molecules, chemical or electrical, and that the method has "keine beweisende Kraft, sondern nur eine heuristische Bedeutung" ("no power of proof, but only a heuristic meaning"; translations by the agent) (p. 637).
 Planck's own late account (Selbstbiographie p. 57, IMG, R): "Denn Arrhenius bestritt in ziemlich unfreundlicher Weise die Zulässigkeit meiner Beweisführung".
 
 ## No tie found / not proved
 - Arrhenius - Boltzmann: no joint paper, letter or thanks seen (only Z. phys. Chem. 1 and 2 searched by text).
-- Planck - Arrhenius before 1892: Planck says in the reply that he did not know the British Association paper when he finished Wied. Ann. 32, 462 (1887).
+- Planck - Arrhenius before 1892: no letter or meeting found. There ARE judgements in print (1887 and 1888; see the table of ties). Planck says in the reply that he did not know the British Association paper when he finished Wied. Ann. 32, 462 (1887).
 - "The ionists' war" and "Mendeleev against ions": no document taken from modern accounts; not used.
 ## Planck (1858-1947), whole-life sheet (chapter 31 reuses it)
 
@@ -337,7 +340,7 @@ Looked for and not found on Commons: childhood or family pictures of Arrhenius, 
 - quote: "Also Sie glauben, daß dort im Becherglas mit Chlornatriumlösung die Natriumatome so einzeln herumschwimmen?"
 - translation: "So you believe that in that beaker of sodium chloride solution the sodium atoms swim about singly like that?" (translation by the agent)
 - edition opened: zeno.org transcription, OCR
-- limits: wording doubtful: the theory was not yet stated in 1884.
+- limits: wording doubtful: a late recollection. Ostwald says that the theory was not yet stated in 1884; the memoir of 1884 does state freely mobile ions and raises the like objection for potassium (part 2, p. 6 and footnote 2, IMG), but it does not count each ion as a particle.
 
 ### L30-V15
 - claim: Arrhenius's memoir of 1884 thanks Edlund.
@@ -346,7 +349,7 @@ Looked for and not found on Commons: childhood or family pictures of Arrhenius, 
 - type: D
 - quote: "M. le Professeur Edlund, qui non seulement nous a accordé l'entrée à l'institution physique"
 - translation: "Professor Edlund, who not only admitted us to the physics institute" (translation by the agent)
-- edition opened: https://archive.org/details/recherchessurla00arrhgoog, leaf 9, OCR
+- edition opened: https://archive.org/details/recherchessurla00arrhgoog, leaf 9, OCR; read on the image for `ch30-dissociation.md`
 - limits: none.
 
 ### L30-V16

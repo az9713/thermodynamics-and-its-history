@@ -84511,3 +84511,3157 @@ Own `ch29-lives.md`, `parts-lives/`, and `code/ch29/step6-checks/lives/`. Use le
 Seek event-level documents for van 't Hoff–Ostwald's journal and personal contacts, Arrhenius's letter explaining i and work with van 't Hoff in 1888, and any confirmed visit, reply, assistance, disagreement or appointment among these people. Do not merge parallel stereochemistry with collaboration, printed measurement use with a meeting, or 1887 letter acknowledgment with a manuscript dated by inference. If Kolbe's attack enters, separate his statements from reception and the text of a verified reply. Check the 1877, 1882, 1884–88 dates, including separate presentation/issue witnesses for Stockholm and the Archives, and give a source-backed exit and handoff.
 
 Propose at least a portrait, first-print title and device or experiment document. Give maker, actual date or uncertainty, archive and page, PD/PDM basis and caveat per candidate. Keep images and downloads outside ROOT at this stage.
+
+# PART 34. Step 6 reports for chapter 30
+
+Four original-source reports and the six briefs. The briefs were written before the research. One line of BRIEF-common.md is wrong: Arrhenius did not define the activity coefficient of 1884 without ions. Part 2, pp. 5-6, defines it as a ratio of two numbers of ions, and p. 6 speaks of freely mobile ions (REPORT 34.1).
+
+## REPORT 34.1 Arrhenius 1884 and 1887 and the dilution law (file ch30-dissociation.md)
+
+STATUS: COMPLETE
+
+# Chapter 30, report "dissociation": the thesis of 1884 and the paper of 1887 (E:Arrhenius:R1-R4), Ostwald 1888 as input
+
+## 1. Summary for the main agent
+
+**1884** (Bihang 8, N:o 13, pp. 3-63, and N:o 14, pp. 3-89; presented 6 June 1883). Part 1 measures the resistance of very dilute solutions of 45 bodies with a hand-turned commutator ("dépolarisateur"). Part 2 builds a chemistry of mass action on two parts of an electrolyte, active (conducting) and inactive, and on the Williamson-Clausius hypothesis of ions that exchange partners. The activity coefficient is a ratio of numbers of ions; its absolute value is not computed (conductivity itself is used in its place).
+
+**1887** (ZPC 1, 631-648; German version of two Öfversigt items of 8 June and 9 November 1887). Premises: van 't Hoff's law for all bodies; active molecules are split into ions that each count as a particle; α = conductivity / limiting conductivity; no association. Result: i = 1 + (k − 1)α, set against t/18·5 for 90 substances. Additive properties (pp. 640-648) as further support.
+
+**Flags (where the pages differ from the usual statement, the step 5 row or the chapter entry)**
+1. Step 5 and the usual statement "1884 does not speak of free ions": wrong as worded. Part 2 p. 6 states the hypothesis with "deux iones librement mobiles" and calls it the base of the whole theory; p. 13 defines the active molecules by that motion. P. 72 says that in perfectly active electrolytes the ions are completely free among one another. What was not found in 1884: that each free ion counts as a separate particle.
+2. Step 5 row R1: the printed definition counts ions, not molecules.
+3. 1884 does not put α = λ/λ∞ with numbers (p. 16).
+4. p. 633 says 1 g in 1 litre and one gramme-molecule in 1 litre. Both are wrong by a factor of 10: Raoult's footnote says 100 g of water, and the printed α reproduce from Kohlrausch at 1 g per 100 cm³ (mean difference 0.013 over 20 substances; 0.134 at 1 g per litre).
+5. The table: 86 rows with both values; 43 differ by more than 5 per cent, though each column is stated to be good to about 5 per cent. Largest: H3PO4 2·32 against 1·24, not discussed in the 1887 paper (in June 1888 Arrhenius ascribes it to a wrong determination of the content, Z. phys. Chem. 2, p. 503, OCR); the number is Raoult's (42,9).
+6. All 55 freezing rows compared with Raoult agree (one rounding). Arrhenius drew on two Raoult lists: Tableau VI of 1884 (pp. 82-83) for CaCl2, SrCl2, CuCl2, Ca(NO3)2 and bases, the tables of pp. 100-101 and of 1885 for others; the two lists differ (CaCl2 49,9 against 46,6).
+7. The dilution law: the 1888 papers claim it for strong acids too; no strong acid is tabulated; no statement of 1887-1889 that it fails was found.
+8. Chapter 29 notes: coefficient 1 and 1/3 confirmed; the page prints 0·39, not 0·391.
+9. Chapter entry: the line "The thesis of 1884: title pages only" is now out of date; part 2 ends on p. 89.
+
+**Ties in the print:** Edlund (laboratory, instruments), Pettersson (advice to enlarge part 2), Hammarsten of Uppsala (answered a question on the stomach acid). Cleve and Thalén: not named (OCR search). Van 't Hoff (ZPC 1, p. 501, September 1887) announces the conductivity test and credits a letter of Arrhenius.
+
+## The thesis of 1884 (P1)
+
+### Head
+- Title (IMG, leaf 6 and leaf 72): "Recherches sur la conductibilité galvanique des électrolytes", par Svante Arrhenius. "Mémoire présenté à l'Acad. R. des Sciences de Suède le 6 juin 1883." Première partie: "La conductibilité des solutions aqueuses extrêmement diluées déterminée au moyen du dépolarisateur. Avec une planche." Seconde partie: "Théorie chimique des électrolytes."
+- Bihang till K. Svenska Vet.-Akad. Handlingar, Band 8, N:o 13 (part 1) and N:o 14 (part 2). Stockholm, 1884, Kongl. Boktryckeriet, P. A. Norstedt & Söner. Part 1: text pp. 3-63 (first and last page heads in the OCR; p. 61 IMG). Part 2: pp. 3-89; p. 89 is the last page (IMG, leaf 160, closing rule). The end page of part 2, "not found" in step 5, is 89.
+- Scan: https://archive.org/details/recherchessurla00arrhgoog (160 leaves). Rule from page_numbers.json: part 1 leaf = page + 5; part 2 leaf = page + 71. Tested on images: part 1 p. 61 = leaf 66; part 2 p. 5 = leaf 76, p. 89 = leaf 160.
+- Access: images of leaves 6, 9 (lower part), 41, 66, 72, 74, 76, 77, 84, 87 (lower part), 158, 160 (IMG). The rest is machine-read text (OCR), read in the passages named below and searched whole by keyword. The whole text was NOT read line by line. OCR damages the French and the formulas.
+
+### Part 1: what was measured (OCR except p. 36)
+- p. 3: experiments undertaken in the winter 1882-83; the only published data on very dilute solutions were Lenz's; Kohlrausch had announced but not published work.
+- pp. 5-7: apparatus: a differential galvanometer (P. M. Sørensen, Stockholm; coils of 310 and 294 ohms) and a "dépolarisateur" (Sørensen; an instrument already described by Edlund, Pogg. Ann. 1875), a drum turned by hand in time with a metronome, which sends short currents of alternating direction through the liquid. The unknown resistance is replaced by a known one until the galvanometer deflection is zero.
+- p. 62 (résumé): the chapter II data are "des solutions très étendues de 45 corps différents". Tables give observed resistance (ohms), temperature (°C) and the ratio of resistances between successive dilutions.
+- p. 34 (OCR, leaf 39): the quantity a, defined in § 9 (proposition 9), is called "exposant de dilution de la résistance ou tout simplement exposant de dilution". Tab. B (p. 35) holds Arrhenius's exponents, its columns headed by conductivities; Tab. B' (p. 36, IMG leaf 41) is NOT his measurement: it was "calculé après les nombres de M. Lenz" (p. 34). The tables are not transcribed.
+- p. 61, proposition 13 (IMG, leaf 66): "La limite, à laquelle tend à s'approcher la complexité d'un sel normal dissous à une atténuation extrême, est d'un même degré pour tous les sels normaux. Probablement cette limite ne sera pas atteinte, avant que les sels ne se soient divisés en molécules simples, représentées par la formule chimique moléculaire." (The limit that the complexity of a normal salt in extreme dilution tends to approach is of one degree for all normal salts. Probably it will not be reached before the salts have divided into simple molecules, represented by the chemical molecular formula. Translation by the agent.) NOTE: simple MOLECULES here, not ions.
+
+### Part 2: the theory
+- p. 3 (IMG, leaf 74): the theory was at first meant as an appendix to part 1; it was recast and much enlarged and detached, "En grande partie à l'exhortation de M. S. O. Pettersson, professeur à l'université de Stockholm, des conseils éclairés et encourageants duquel nous rendons des grâces sincères et respectueuses." (footnote 1)
+- pp. 3-4 (OCR): ammonia: its weak conductivity is explained by a small quantity of AzH4OH that grows on dilution (proposition 14).
+- p. 5, proposition 15 (IMG, leaf 76): "La solution aqueuse d'un hydrate quelconque se compose, hors l'eau, de deux parties, l'une active (électrolytique), l'autre inactive (non-électrolytique). Ces trois parties constituantes, l'eau, l'hydrate actif, et l'hydrate inactif, forment un équilibre chimique, tel qu'à une dilution la partie active augmente et la partie inactive diminue."
+- p. 5 (IMG): "A quel égard ces deux parties diffèrent, reste à élucider. Probablement (comme pour l'ammoniaque), la partie active est un composé de la partie inactive et du dissolvant. Ou bien l'inactivité peut être causée par une complexité moléculaire [...]. Ou bien la différence entre les parties active et inactive peut consister en des propriétés purement physiques". So in 1884 three explanations are left open.
+- p. 5-6, definition (IMG, leaves 76-77): "Le coëfficient d'activité d'un électrolyte est le nombre exprimant le rapport du nombre d'iones qu'il y a réellement dans l'électrolyte, au nombre d'iones qui y seraient renfermés, si l'électrolyte était totalement transformé en molécules électrolytiques simples." (The activity coefficient of an electrolyte is the number expressing the ratio of the number of ions really in the electrolyte to the number of ions it would contain if it were wholly converted into simple electrolytic molecules. Translation by the agent.) The definition counts IONS; the step 5 form "(number of active molecules)/(number of all molecules)" is a paraphrase, not the printed definition.
+- p. 6 (IMG, leaf 77), § 3 "Hypothèse de Williamson et de Clausius": "Cette hypothèse admet, comme on le sait bien, qu'une molécule électrolytique dans une solution soit divisée en ses deux iones librement mobiles, bien qu'aucun courant ne passe à travers la solution." (end of the sentence on p. 7, OCR.) Footnote 2: this is the hypothesis "sur laquelle toute la théorie suivante est fondée"; it names as principal objections Hittorf's and the question why free potassium does not decompose water.
+- p. 7 (OCR): the ions of different molecules meet, unite and exchange partners; this makes "courants circulaires".
+- p. 13 (IMG, leaf 84): "à chaque paire d'iones correspond une molécule électrolytique, qui peut participer à un courant circulaire, c'est-à-dire les iones de laquelle sont doués du mouvement prétendu par l'hypothèse citée." If only a fraction 1/n can take part in such motion, the activity coefficient is 1/n; "Il ne faut donc pas qu'une différence chimique existe entre les parties active et inactive."
+- p. 16 (IMG, leaf 87): the absolute value was not computed: "En raison de ce que la valeur absolue du coëfficient d'activité n'a pu être calculée jusqu'ici, nous avons posé ce coëfficient égal à la conductibilité moléculaire (λ), selon la proposition 22. Cela n'est absolument conforme à la réalité qu'à des dilutions extrêmement grandes". 1884 has NO α = λ/λ∞ with values; only relative values are used. The tables of pp. 14-16 print λ in units of 10⁻⁸ (from Kohlrausch; OCR, e.g. KCl 911, HCl 284·10⁻⁷, acetic acid 1,26·10⁻⁷).
+- p. 87-88 (p. 87 IMG, p. 88 OCR), résumé: electrolytes occur in an active and an inactive form, the active fraction fixed at given temperature and dilution; "La partie active conduit l'électricité"; only active parts take part in the circular currents; on this a chemical theory with formulas "très conformes à celles proposées par MM. Guldberg et Waage", found, says footnote 1, without knowing theirs until Lothar Meyer's book came to hand. p. 88: "Comme une approximation (provisoire), nous avons supposé le coefficient d'activité égal à la conductibilité moléculaire."
+- Chief chemical results (OCR): mass action between electrolytes with active masses α·(amount) (prop. 32, pp. 35-36: at equilibrium the product of the active masses of the two conjugate electrolytes equals that of the two opposed ones); water is a weak electrolyte (p. 12); acid strength follows activity (props 21-22, 34); heats of neutralisation (later sections, not read).
+- p. 89 (IMG): the claim of superiority over Guldberg and Waage and the conceded limit: valid only for electrolytes.
+
+### Does 1884 speak of free ions? (test of the step 5 statement)
+- Refuted in part. The 1884 text rests on the Williamson-Clausius hypothesis, which it states with "deux iones librement mobiles" (p. 6), and it defines the active part by that motion (p. 13).
+- p. 72 (IMG, leaf 143), on perfectly active electrolytes: "Les iones sont complètement libres dans leurs mouvements les uns autour des autres, de sorte qu'ils ne s'unissent pas de préférence à l'un des iones (de signe contraire) plutôt qu'aux autres." And: "l'activité consiste en un mouvement des iones, mais avant que ce mouvement puisse avoir lieu, il faut désagréger la molécule électrolytique composée de ces deux iones. Cela pour les hydrates. Chez les sels, l'inactivité est fondée sur la complexité des molécules". So for a perfectly active electrolyte 1884 does call the ions completely free among one another.
+- What was not found: a statement that each free ion counts as a separate particle (no osmotic or freezing-point count in the sense of 1887), or a value of the split fraction. Searched: OCR of both parts for "dissoci-"; all OCR hits of "libre" and "indépendant" in part 2 that stand near "ione"; § 7 (pp. 28-32) read in the OCR. "dissoci-" occurs on part 2 p. 76 (calcium carbonate), p. 88 ("les phénomènes de la dissociation") and part 1 p. 24 (hydrolysis, after Berthelot). The "division" of salts in § 7 (props 29-31: "Un sel se divise totalement, si la quantité d'eau dissolvante devient infinie") is hydrolysis into acid and base, not splitting into ions.
+- The 1887 retrospective (p. 632: in the earlier work "molecules whose ions move independently" were called active) matches p. 13 of part 2; it leaves out the alternatives of p. 5. It also says he stressed the probability that at extreme dilution all inactive molecules become active; the 1887 footnote cites 2. Tl. p. 5 and 13 and 1. Tl. p. 61. Page 61 speaks of simple molecules.
+- Result id E:Arrhenius:R1, corrected wording: "1884: an electrolyte in water has an active part, which conducts, and an inactive part; the activity coefficient is the ratio of ions actually present to the ions of complete conversion to simple electrolytic molecules; the active molecules are those whose ions have the Clausius-Williamson motion (in perfectly active electrolytes the ions are completely free among one another, p. 72); its absolute value is not computed."
+
+### Persons thanked or tied in the print
+- Edlund, part 1 p. 4 (IMG, leaf 9): "les grandes obligations que nous avons envers M. le Professeur Edlund, qui non seulement nous a accordé l'entrée à l'institution physique de l'Académie des Sciences à Stockholm, mais aussi procuré les instruments et les matériaux nécessaires." Class: tie (laboratory, instruments).
+- S. O. Pettersson, part 2 p. 3 (IMG, leaf 74): quoted above. Class: tie (advice).
+- Hammarsten, part 2 p. 31, footnote 1 (IMG, leaf 102): "A notre demande sur la valeur de cette explication, M. Hammarsten, professeur à l'université d'Upsala, nous répondit, qu'il serait avantageux pour la chimie physiologique qu'en ce point la théorie développée ici fût acceptée. Nous lui rendons des grâces sincères de ce rensiegnement important." [sic] Class: tie (question and answer; Uppsala).
+- Cleve and Thalén: no hit in a keyword search of the OCR of both parts. No thanks to them in the thesis was found.
+- No printed line in the thesis or the 1887 paper says to whom copies were sent (the lives task owns that).
+
+## Head of the 1887 paper (P2)
+
+- Title (p. 631, IMG, leaf 636): "Über die Dissociation der in Wasser gelösten Stoffe." Von Svante Arrhenius.
+- Under the title (IMG): "(Aus dem Öfversigt der Stockholmer Akademie der Wissenschaften vom 8. Juni und 9. November 1887.)" (from the Öfversigt of the Stockholm Academy of 8 June and 9 November 1887). The German print is thus a second witness of a Swedish text. The Öfversigt text was NOT opened.
+- Z. phys. Chem. 1, 631-648 (first and last page seen; the article ends on p. 648 with a rule). No dateline at the end. Date of issue: chapter 29 (L29) records Heft 11-12, issued 27 December 1887; not re-checked here.
+- Scan: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1 ; rule leaf = page + 5 (tested: p. 631 = leaf 636, p. 648 = leaf 653, page heads read). Image URL: https://archive.org/download/sim_zeitschrift_physikalische_chemie_1887_1/page/leaf636_w1400.jpg
+- Access: every page 631-648 read on the image (IMG).
+
+## Page map of the 1887 paper (all IMG)
+
+| p. | content | step status |
+|---|---|---|
+| 631 | van 't Hoff's memoir presented 14 October 1885 (footnote 1: Une propriété générale de la matière diluée p. 43, Sv. Vet.-Ak. Handlingar 21, Nr. 17, 1886; also Archives néerlandaises for 1885). The law is quoted: the pressure of a gas equals the osmotic pressure exerted by "der Mehrzahl der Körper". Many aqueous solutions are exceptions with a larger pressure. Gases with such a deviation are said to be dissociated (Cl, Br, I at high temperature). | premise: van 't Hoff's law |
+| 632 | Clausius (footnote: Pogg. Ann. 101, 347 (1857); Wiedemann's Elektrizität 2, 941): part of the molecules of an electrolyte is dissociated into ions with independent motion. Kinetic picture of pressure: a dissociated molecule presses on the wall as its ions would if free. Retrospective on the 1884 memoir: molecules with independent ions = active; the others = inactive; probability that at extreme dilution all inactive molecules become active (footnote 2: Bihang 8, Nr. 13 u. 14, 2. Tl. p. 5 u. 13; 1. Tl. p. 61). Definition of the activity coefficient (footnote 3: l.c. 2. Tl. p. 5). Taken as 1 at infinite dilution. | HYPOTHESIS (dissociation; a free ion counts as one particle for the pressure) |
+| 632-633 | For not too concentrated solutions ("disturbing circumstances, such as internal friction etc., negligible") the activity coefficient is set equal to (actual molecular conductivity)/(upper limit at increasing dilution). | ASSUMPTION (identification of alpha with the conductivity ratio) |
+| 633 | i = ratio of the real osmotic pressure to the pressure if all molecules were inactive. i = (number of inactive molecules + number of ions)/(total number). m inactive, n active, k ions per active molecule: i = (m + k.n)/(m + n). alpha = n/(m+n), so (1) i = 1 + (k - 1) alpha. Footnote: Lodge, On Electrolysis, Rep. of Brit. Ass. Aberdeen 1885 p. 756 ("dissociation ratio"). | derivation: counting; exact once the hypothesis is granted |
+| 633-634 | Second route: i = t/18.5, t = lowering of the freezing point of water (Celsius) by one gramme-molecule. See the unit flag below. | measured finding of Raoult; 18.5 = van 't Hoff's normal value |
+| 634-636 | Table, 90 substances in four classes. | see table section |
+| 636 | Sources of the two columns; accuracy estimates; CuCl2 and tetramethylammonium hydrate listed with a related body. | |
+| 637 | H2SiF6 excluded; temperatures differ (freezing: slightly below 0 C; conductivity of acids and bases, Ostwald: 25 C; others 18 C); "besonders stark ausgeprägter Parallelismus"; the two assumptions stated; objections of chemists. | |
+| 638 | Difference from ordinary dissociation (the ions carry opposite charges and cannot be separated without large energy); molecular-weight method (Raoult Ann. (6) 8, 317 (1886); Paternò and Nasini, Berl. Ber. 1886, 2527); (1) links i and alpha; tacit assumption that inactive molecules do not associate. | ASSUMPTION stated: no association |
+| 639-640 | Exceptions: MgSO4, FeSO4, CuSO4, ZnSO4, CdSO4 and CdI2; association (Hittorf, Pogg. Ann. 106, 547, 551 (1859)); answer to L. Meyer. | |
+| 640-648 | Additive properties: heat of neutralisation, specific gravity and volume change, refraction, capillarity, conductivity, freezing point. | |
+
+Quotes (German, word for word, IMG; translations by the agent):
+
+- p. 632: "Mit Clausius muss man für die Erklärung der elektrolytischen Erscheinungen annehmen, dass ein Teil der Moleküle eines Elektrolytes in seine Jonen dissociiert ist, welche eine voneinander unabhängige Bewegung besitzen." (With Clausius one must assume, to explain the electrolytic phenomena, that part of the molecules of an electrolyte is dissociated into its ions, which move independently of one another.)
+- p. 632: "In einer früheren Arbeit „sur la conductibilité galvanique des électrolytes“ habe ich solche Moleküle, deren Jonen in ihren Bewegungen voneinander unabhängig sind, aktiv, die übrigen Moleküle, deren Jonen miteinander fest verbunden sind, inaktiv genannt. Ebenso habe ich die Wahrscheinlichkeit hervorgehoben, dass in äusserster Verdünnung alle inaktiven Moleküle eines Elektrolytes in aktive verwandelt werden." (In an earlier work I called those molecules whose ions move independently of one another active, and the other molecules, whose ions are firmly bound together, inactive. I also stressed the probability that at extreme dilution all inactive molecules of an electrolyte are converted into active ones.) NOTE: this is Arrhenius's reading of 1887 of the 1884 text; see the thesis section for what 1884 prints.
+- p. 632-633: "kann ... für nicht allzu konzentrierte Lösungen (d. h. Lösungen, in welchen störende Umstände, wie innere Reibung etc. vernachlässigt werden können) dem Verhältnis zwischen dem thatsächlichen molekularen Leitungsvermögen der Lösung und dem oberen Grenzwerte, welchem das molekulare Leitungsvermögen derselben Lösung mit zunehmender Verdünnung sich nähert, gleich gesetzt werden."
+- p. 637: "Doch dürfte ohne Zweifel bei einer Vergleichung der Ziffern der beiden letzten Kolumnen ein besonders stark ausgeprägter Parallelismus zwischen denselben hervorleuchten." (Yet on comparing the figures of the last two columns an especially marked parallelism between them should without doubt shine out.) Footnote: the salts that make clear exceptions are treated on p. 639.
+- p. 637, the two assumptions: "1) Dass van't Hoffs Gesetz nicht nur für die Mehrzahl, sondern für alle Körper gültig ist, auch für diejenigen, die früher als Ausnahmen betrachtet worden sind (Elektrolyte in wässeriger Lösung). 2) Dass jeder Elektrolyt (in wässeriger Lösung) teils aus (in elektrolytischer und chemischer Beziehung) aktiven, teils aus inaktiven Molekülen besteht, welche letztere jedoch bei Verdünnung sich in aktive umsetzen, so dass in unendlich verdünnten Lösungen nur aktive Moleküle vorkommen."
+- p. 638: "so ist doch die Dissociation, die hier in Frage kommt, nicht völlig gleich mit derjenigen, die z. B. bei dem Zerfallen eines Ammoniumsalzes bei höherer Temperatur vorkommt. Im ersten Falle sind nämlich die Produkte der Dissociation (die Jonen) mit sehr grossen Quantitäten Elektrizität von untereinander entgegengesetzter Art geladen, wodurch gewisse Bedingungen (die Incompressibilität der Elektrizität) auftreten, aus denen folgt, dass die Jonen nicht ohne sehr grossen Aufwand von Energie in merkbarem Grade voneinander getrennt werden können."
+
+## 1887: the concentration sentence, the objections, the symbols, the page check
+
+### The unit flag (p. 633, IMG, leaf 638)
+- t: "Die durch Auflösung eines Grammmoleküles des gegebenen Körpers in einem Liter Wasser entstandene Erniedrigung (t) der Gefriertemperatur (in Celsius-Graden) des Wassers wird durch 18·5 geteilt."
+- α: "Alle unten gegebenen Ziffern sind unter der Annahme berechnet, dass (wie thatsächlich in den Versuchen von Raoult) 1 g des untersuchten Körpers in 1 l Wasser gelöst worden ist." (All figures below are computed on the assumption that, as was in fact the case in Raoult's experiments, 1 g of the body was dissolved in 1 litre of water.)
+- FLAG: the sentence is wrong by a factor of 10; see the section "Primary data behind the 1887 table" (Raoult's A is per 100 g of water; the printed α fit 1 g per 100 cm³). The chapter may quote the sentence only with that correction.
+
+### The objections that the paper names (IMG, pp. 637-639, leaves 642-644)
+- p. 637: "Die Einwendungen, die von chemischer Seite wahrscheinlich hervorgehoben werden können, sind hauptsächlich dieselben, die gegen Clausius' Hypothese erfunden worden sind, und welche ich früher als vollkommen unhaltbar darzustellen gesucht habe." (The objections that chemists will probably raise are mainly those invented against Clausius's hypothesis, which I tried earlier to show as wholly untenable.) Footnote 2: "l. c. 2. Tl. S. 6 und 31" (thesis part 2: p. 6, footnote 2, on Hittorf's objection and on free potassium in water; pp. 31-32, the answer in § 7). He expects objections; he names no person who had raised one against this paper.
+- p. 638: the new point he answers: the osmotic pressure acts "als ob er in seinen Jonen teilweise dissociiert wäre", but unlike the splitting of an ammonium salt by heat, the ions carry large opposite charges and cannot be separated without great work (l. c. 2. Tl. S. 8).
+- p. 638: the assumption made "stillschweigend": inactive molecules are simple, not joined in complexes.
+- p. 639: exception: MgSO4, FeSO4, CuSO4, ZnSO4, CdSO4 and CdI2: inactive molecules partly joined (Hittorf, Pogg. Ann. 106, 547 and 551 (1859)); answer to the chemists who assume molecular complexes to keep valence constant (L. Meyer, Moderne Theorien, pp. 319, 360; Ostwald, Lehrbuch 1, 811).
+- Objections in print against the theory before 1890, outside this paper: only the one that Ostwald reports in 1888 (p. 270, part 60). No printed attack by a named author was opened.
+
+### Symbols of 1887
+| symbol | meaning in the paper | unit | first page | book |
+|---|---|---|---|---|
+| α | "Aktivitätskoeffizient" (Lodge's "dissociation ratio"): share of active molecules, set equal to molecular conductivity / its limit | 1 | 633 | degree of dissociation; NOT the modern activity coefficient |
+| i | van 't Hoff's coefficient: actual osmotic pressure / pressure if all molecules were inactive | 1 | 633 | i |
+| m, n | number of inactive, of active molecules | count | 633 | |
+| k | number of ions per active molecule | 1 | 633 | g of ch. 29 |
+| t | lowering of the freezing point for one gramme-molecule in one litre of water | °C | 633 | molecular lowering |
+| 18·5 | van 't Hoff's normal molecular lowering | °C (per the t above) | 633 | |
+
+The k of the table rows is not printed; the agent took it from the formula (number of ions; see `table1887.py`, which holds the k of each of the 90 rows).
+
+### Page check by the second agent (4 rows, p. 634, leaf 639, IMG)
+Ba(OH)2: 0·84, 2·69, 2·67. H2SiFl6: 0·75, 2·46, 1·75. H3PO4: 0·08, 2·32, 1·24. H2SO3: 0·14, 1·03, 1·28. All four agree with `table1887.py`. The printed formula of the silicofluoric acid is H2SiFl6.
+
+## The comparison table (pp. 634-636, IMG) and its recomputation
+
+Script: `code/ch30/step6-checks/dissociation/table1887.py` (holds all 90 rows as read on the image; prints PASS).
+
+Heads as printed: "Substanz | Formel | α | i = t | 18·5 | i = 1 + (k − 1) α". The third column is "der Wert des Aktivitätskoeffizienten (Lodges Dissociation ratio)". k is NOT a printed column; the k used below is the agent's (number of ions from the formula), with examples of p. 633 (KCl 2; BaCl2, K2SO4 3).
+
+Counts (agent's count): 90 substances: non-conductors 12, bases 15, acids 23, salts 40. Rows with both i values: 86 (tetramethyl- and tetraethylammonium hydrate share one bracket, one column each; CuCl2 and ZnCl2 likewise).
+
+### The column i = 1 + (k − 1)α
+75 rows reproduce exactly from the printed α; 13 differ by 0.01: Ba(OH)2 2.67 (2.68), Ca(OH)2 2.59 (2.60), H2SO4 2.19 (2.20), H2SeO4 2.31 (2.32), oxalic 1.49 (1.50), tartaric 1.11 (1.12), malic 1.07 (1.08), K2SO4 2.33 (2.34), (NH4)2SO4 2.17 (2.18), Ba(NO3)2 2.13 (2.14), Sr(NO3)2 2.23 (2.24), Ca(NO3)2 2.33 (2.34), HgCl2 1.05 (1.06). All 13 have k = 3 and lie within the rounding of a two-decimal α. So: rounding (α carried with more places), not misprint. No row fails.
+
+### The column i = t/18.5
+The table prints no t. The column cannot be recomputed from the paper itself. See the unit flag and the sample check against Raoult.
+
+### Sources of the columns (p. 636, IMG)
+- Freezing: Raoult, Ann. de ch. et de phys. [5] 28, 133 (1883); [6] 2, 66, 99, 115 (1884); [6] 4, 401 (1885). "Die drei letzten Ziffern in der vorletzten Kolumne" (CdI2 0.94, Cd(NO3)2 2.32, CdSO4 0.75) are NOT Raoult's but Rüdorff's older data, taken from Ostwald's Lehrbuch 1, 414; Rüdorff used very large quantities, so these three "nicht allzugrosse Genauigkeit beanspruchen können".
+- α: Kohlrausch, Wied. Ann. 6, 1 and 145 (1879); 26, 161 (1885); Ostwald (acids and bases), J. f. prakt. Ch. [2] 32, 300 (1885); [2] 33, 352 (1886); Z. phys. Chem. 1, 74 and 97 (1887); a few from Grotrian, Wied. Ann. 18, 177 (1883) and Klein, Wied. Ann. 27, 151 (1886). Arrhenius computed α (who averaged: Arrhenius).
+- CuCl2 and tetramethylammonium hydrate had no conductivity data; α of ZnCl2 and of tetraethylammonium hydrate are set beside them (pp. 636-637).
+
+### Uncertainty, as the author states it (p. 636, IMG)
+α from Ostwald: errors of i "dürften nicht mehr als 5 Prozent erreichen"; from Kohlrausch somewhat less sure (the limit of the molecular conductivity is hard to compute); from Grotrian and Klein: 10 to 15 per cent in unfavourable cases; Raoult: hard to estimate, "Fehler von 5 Prozent (oder sogar etwas mehr) nicht unwahrscheinlich".
+Temperatures (p. 637): freezing values slightly below 0 °C; conductivity of acids and bases (Ostwald) at 25 °C, the others at 18 °C.
+
+### Agreement, computed by the agent (not in the paper)
+d = i(freezing) − i(conductivity); relative value = |d| / i(conductivity).
+
+| set | n | mean d | mean abs d | rms d | mean relative | rows > 10 % | rows > 15 % |
+|---|---|---|---|---|---|---|---|
+| all rows with both values | 86 | −0.038 | 0.140 | 0.224 | 9.0 % | 22 | 13 |
+| non-conductors | 12 | −0.057 | 0.063 | 0.074 | 6.3 % | 1 | 1 |
+| bases | 13 | −0.012 | 0.068 | 0.090 | 4.7 % | 2 | 1 |
+| acids | 23 | +0.043 | 0.174 | 0.304 | 11.8 % | 7 | 5 |
+| salts | 38 | −0.090 | 0.169 | 0.230 | 9.7 % | 12 | 6 |
+| electrolytes without his 7 named exceptions (H2SiF6, MgSO4, FeSO4, CuSO4, ZnSO4, CdSO4, CdI2) | 67 | −0.009 | 0.118 | 0.191 | 7.0 % | 14 | 5 |
+
+Pearson correlation of the two columns: 0.926 (86 rows), 0.905 (74 electrolyte rows).
+The stated 5 per cent for each column does not cover the spread: 43 of 86 rows differ by more than 5 per cent. The non-conductor rows are not a test of dissociation (α = 0 gives i = 1 by construction); they test the value 18.5.
+
+### Rows with |d| ≥ 0.15 (agent's list) and what Arrhenius says
+| substance | freezing | conductivity | d | in the paper |
+|---|---|---|---|---|
+| H3PO4 | 2.32 | 1.24 | +1.08 (+87 %) | NOTHING (the largest disagreement in the table; p. 641 lists H3PO4 only as weakly dissociated) |
+| H2SiF6 | 2.46 | 1.75 | +0.71 | p. 637: excluded; it breaks into 6 HF and SiO2 (Ostwald) |
+| CdI2 | 0.94 | 1.56 | −0.62 | p. 639: exception; association (Hittorf); Rüdorff datum |
+| CdSO4 | 0.75 | 1.35 | −0.60 | p. 639: exception; association; Rüdorff datum |
+| HIO3 | 1.30 | 1.73 | −0.43 | NOTHING |
+| ZnSO4, CuSO4, MgSO4, FeSO4 | 0.98, 0.97, 1.04, 1.00 | 1.38, 1.35, 1.40, 1.35 | −0.35 to −0.40 | p. 639: exception; association |
+| Na2SO4 | 1.91 | 2.24 | −0.33 | nothing |
+| Ca(NO3)2 | 2.02 | 2.33 | −0.31 | nothing |
+| AgNO3 | 1.60 | 1.86 | −0.26 | nothing |
+| SrCl2, MgCl2, CaCl2 | 2.76, 2.64, 2.70 | 2.50, 2.40, 2.50 | +0.26, +0.24, +0.20 | nothing |
+| H2SO3, oxalic | 1.03, 1.25 | 1.28, 1.49 | −0.25, −0.24 | nothing |
+| LiCl, LiOH | 1.99, 2.02 | 1.75, 1.83 | +0.24, +0.19 | nothing |
+| K2SO4, H2SeO4, (NH4)2SO4 | 2.11, 2.10, 2.00 | 2.33, 2.31, 2.17 | −0.22, −0.21, −0.17 | nothing |
+| aniline, phenol | 0.83, 0.84 | 1.00, 1.00 | −0.17, −0.16 | nothing |
+| P(OH)3 | 1.29 | 1.46 | −0.17 | nothing |
+
+## Primary data behind the 1887 table (IMG; arithmetic `primary1887.py`, PASS)
+
+### Raoult (freezing)
+- F.-M. Raoult, Ann. chim. phys. (6) 2 (1884), acids, table pp. 100-101 (https://archive.org/details/s696id13665450, leaf = page); (6) 4 (1885), salts, pp. 402-403 and 407 (https://archive.org/details/s696id13665470, leaf = page + 2). Tableau VI of (6) 2, pp. 82-83 (IMG, leaves 82-83) is a second list of M × A; Arrhenius used it for some rows (bases; CaCl2 49,9; SrCl2 51,1; CuCl2 47,8; Ca(NO3)2 37,4) and not for others (HCl: 39,1 there, printed 1·98 follows 36,7 of p. 100).
+- Column heads p. 100: "Poids moléculaires. M. | Abaissements du point de congélation par gramme d'acide, dans 100gr d'eau. A. | Abaissements moléculaires. M × A." Footnote of the salt tables, pp. 402, 403, 407: "Pour 1gr de sel dans 100gr d'eau."
+- So the t of Arrhenius is Raoult's M × A: per gramme-molecule in 100 g of water, computed from the lowering per gramme. Raoult measured and reduced; Arrhenius divided by 18·5.
+- Of 55 rows compared, 54 agree with M × A / 18·5 to the printed figure and 1 is a rounding (KNO3: 30,8 gives 1·665; unrounded 101 × 0,305 = 30,805; printed 1·67). No row disagrees. They include the worst ones: H3PO4 42,9 (2·32), H2SiF6 45,6 (2·46), HIO3 24,0 (1·30), MgSO4 19,2 (1·04), ZnSO4 18,2 (0·98), CuSO4 18,0 (0·97), Na2SO4 35,4 (1·91), AgNO3 29,6 (1·60). So the large H3PO4 disagreement is Raoult's printed number, not a slip of Arrhenius.
+- The two Raoult lists differ for some salts (CaCl2 46,6 in 1885 against 49,9 in 1884; SrCl2 50,7 against 51,1). With the 1885 value the CaCl2 row would differ from the conductivity value 2·50 by 0·02 instead of 0·20 (agent).
+- CdI2, CdSO4, Cd(NO3)2 are Rüdorff's (paper p. 636); not opened.
+- p. 101 (Raoult): the acids fall into two groups, a normal one near 40 and one near 20 ("l'abaissement normal moitié du précédent"); H3PO4 (42,9) is in the normal group, HIO3 (24,0) in the anomalous one.
+
+### Kohlrausch (conductivity)
+- F. Kohlrausch, Wied. Ann. 26 (1885), Tabelle IV "Abgerundete Tabellen für das specifische moleculare Leitungsvermögen k/m", pp. 195-196 (https://archive.org/details/sim_annalen-der-physik_1885_26_10, leaves 34-35): 10⁸ k/m for m = 0,00001 to 10 (gramme-equivalents per litre, relative to mercury).
+- Agent's test: α = k/m at the concentration / the largest value in the column (the agent's rule for the limit; Arrhenius's own rule is not printed). For 20 substances (HCl, HNO3, H2SO4, KOH and 16 salts), at 1 g per 100 cm³ the mean difference from the printed α is 0.013 (HCl 0.898 against 0·90; H2SO4 0.599 against 0·60; MgSO4 0.406 against 0·40). At 1 g per litre it is 0.134.
+- CONCLUSION: the printed α belong to about 1 g in 100 cm³ (or 100 g of water), the same concentration as Raoult's A. The sentence of p. 633, "1 g ... in 1 l Wasser", and the definition of t for one gramme-molecule "in einem Liter Wasser" are both wrong by a factor of 10 (errors of the author or of the print; the Swedish text was not opened). This replaces the "not proven" flag of the section on p. 633.
+- The limit rule is the agent's, so the fit for α is strong evidence and not a printed statement; the factor 10 for t rests on Raoult's own footnote. The paper names Ostwald, not Kohlrausch, as its source for acids and bases; Ostwald's values were not opened. Not checked: Ostwald's values for the weak acids (J. prakt. Chem. 30-33 not opened; Ostwald's ZPC 1 papers, pp. 74 and 97, give measurements from v = 32 l upward, seen on the first pages only).
+
+## The failure of the dilution law for strong electrolytes: search record
+OCR keyword search ("Verdünnungsgesetz" with nicht / stark / Abweichung / Salz) of ZPC 2 (1888) and ZPC 3 and 4 (1889). No statement by Ostwald, Arrhenius or van 't Hoff that the law fails for strong acids or salts was found (OCR; a search, not a reading). ZPC 4 has a sentence on organic BASES that do not follow it (atropine and others): a different matter. Gap.
+
+## The two notes of chapter 29: verdict
+1. BaSO4/K2CO3: RIGHT. Full splitting gives the coefficient 1; van 't Hoff prints 1·07.
+2. Calcium bicarbonate: RIGHT as to 1/3. One correction: the page prints 0·39 (0·391 is 1/2·56 computed again); "found" 0·37866. No α for a bicarbonate exists in the 1887 paper.
+
+## Additive properties (pp. 640-648, all IMG). Arithmetic: `additive1887.py` (PASS)
+
+The argument (p. 641): if a salt is completely split, most of its properties must be sums of ion properties; the law "property(KCl) − property(NaCl) = property(KNO3) − property(NaNO3)" tests it. Arrhenius says the reasoning is not strictly valid because complete dissociation is never reached in the solutions studied; for salts 80 or 90 % dissociated (nearly all salts of strong bases with strong acids) the error is not large. A second group (HgCl2, CdJ2, CdSO4, FeSO4, MgSO4, ZnSO4, CuSO4, Cu(C2H3O2)2, weak bases and acids) is far from complete dissociation. p. 642: several researchers were led to complete dissociation by additive properties (Valson 1871, 1872; Favre and Valson 1872; Raoult Ann. (6) 4, 426); chemists resisted, "nicht ohne eine gewisse Berechtigung", because at the dilutions used dissociation is never complete.
+
+### 1. Heat of neutralisation (p. 642 equations, p. 643 table "nach Thomsen und Berthelot")
+Equations (1)-(4), p. 642: (NaOH) + ½(H2SO4) − (H2O) − [Na] − ½[SO4] (1); (NaOH) + (HCl) − (H2O) − [Na] − [Cl] (2); (KOH) + ½(H2SO4) − (H2O) − [K] − ½[SO4] (3); (KOH) + (HCl) − (H2O) − [K] − [Cl] (4). Round brackets: energies of bodies whether ions or not; square brackets: energies of ions. "Offenbar ist (1) − (2) = (3) − (4), unter Annahme von vollkommener Dissociation der Salze." Exact algebra (both sides = ½(H2SO4) − (HCl) − ½[SO4] + [Cl]). Assumption: complete dissociation of all four salts (and no heat of dilution).
+
+Table "Bildungswärmen einiger Salze in verdünnter Lösung" (heads: HCl, HBr oder HJ | HNO3 | C2H4O2 | CH2O2 | ½(CO2H)2 | ½H2SO4 | ½H2S | HCN | ½CO2; brackets = difference from the chloride column). No unit printed.
+
+| base | chloride | HNO3 | C2H4O2 | CH2O2 | ½(CO2H)2 | ½H2SO4 | ½H2S | HCN | ½CO2 |
+|---|---|---|---|---|---|---|---|---|---|
+| NaOH | 13.7 | 13.7 (0.0) | 13.3 (−0.4) | 13.4 (−0.3) | 14.3 (+0.6) | 15.8 (+2.1) | 3.8 (−9.9) | 2.9 (−10.8) | 10.2 (−3.5) |
+| KON [sic] | 13.7 | 13.8 (+0.1) | 13.3 (−0.4) | 13.4 (−0.3) | 14.3 (+0.6) | 15.7 (+2.0) | 3.8 (−9.9) | 3.0 (−10.7) | 10.1 (−3.6) |
+| NH3 | 12.4 | 12.5 (+0.1) | 12.0 (−0.4) | 11.9 (−0.5) | 12.7 (+0.3) | 14.5 (+2.0) | 3.1 (−9.3) | 1.3 (−11.1) | 5.3 (−7.1) |
+| ½Ca(OH)2 | 14.0 | 13.9 (−0.1) | 13.4 (−0.6) | 13.5 (−0.5) | — | — | 3.9 (−10.1) | — | — |
+| ½Ba(OH)2 | 13.8 | 13.9 (+0.1) | 13.4 (−0.4) | 13.5 (−0.3) | — | — | — | — | — |
+| ½Sr(OH)2 | 14.1 | 13.9 (−0.2) | 13.3 (−0.8) | 13.5 (−0.6) | — | — | — | — | — |
+
+Checks: 34 bracket values; 33 correct; NH3 with ½H2SO4: 14.5 − 12.4 = 2.1, printed +2.0 (rounding of unrounded data or slip; not decided). "KON" is a misprint for KOH (checked at full size). Arrhenius (p. 643): each column is "einigermassen konstant" if the last columns are neglected; salts of weak bases and weak acids are probably partly decomposed by water. Column spreads of the bracket values (agent): HNO3 0.3, acetic 0.4, formic 0.3, oxalic 0.3, H2SO4 0.1, H2S 0.8, HCN 0.4, CO2 3.6.
+
+### 2. Specific volume and weight (pp. 643-644)
+x, y = small added quantities of the two ions; volume ≈ (1 + ax + by) litre; weight (1 + cx + dy) kilo; specific weight "1 + (c − a) x + (b − d) y". MISPRINT (agent's check): first-order expansion of (1+cx+dy)/(1+ax+by) is 1 + (c − a)x + (d − b)y; the page prints (b − d)y and calls (c − a) and (b − d) the ion constants. No data (the constants a, b are not determined). Valson found additivity. Volume change at neutralisation: additive; for salts from 19 acids "relativ genau konstante Zahlen" (Ostwalds Lehrbuch 1, 388); no table printed.
+
+### 3. Molecular refraction equivalents (p. 645, from Ostwalds Lehrbuch p. 443; Gladstone's investigations)
+Rule used (p. 644): P·(n − 1)/d is additive (n index, d density, P weight).
+
+| salt | Kalium | Natrium | Wasserstoff | K−Na | K−H |
+|---|---|---|---|---|---|
+| Chlorid | 18.44 | 15.11 | 14.44 | 3.3 | 4.0 |
+| Bromid | 25.34 | 21.70 | 20.63 | 3.6 | 4.7 |
+| Jodid | 35.33 | 31.59 | 31.17 | 3.7 | 4.2 |
+| Nitrat | 21.80 | 18.66 | 17.24 | 3.1 | 4.5 |
+| Sulfat | 30.55 | — | 22.45 | — | 2×4.1 |
+| Hydrat | 12.82 | 9.21 | 5.95 | 3.6 | 6.8 |
+| Formiat | 19.93 | 16.03 | 13.40 | 3.9 | 6.5 |
+| Acetat | 27.65 | 24.05 | 21.20 | 3.6 | 6.5 |
+| Tartrat | 57.60 | 50.39 | 45.18 | 2×3.6 | 2×6.2 |
+
+Checks: all differences agree to the last figure except Hydrat K−H (12.82 − 5.95 = 6.87, printed 6.8) and Nitrat K−H (4.56, printed 4.5): truncation, no effect on the argument. Inference (p. 645): K−Na is about equal everywhere (all salts highly dissociated); K−H is about equal for strong acids and larger for weakly dissociated acids (water, formic, acetic, tartaric).
+
+### 4. Capillarity (p. 645): Valson's additivity follows from that of specific weight; not treated.
+
+### 5. Conductivity (pp. 645-647)
+Kohlrausch's values for dilute solutions, as printed (no unit printed; p. 645): K=48, NH4=47, Na=31, Li=21, Ag=40, H=278, Cl=49, Br=53, J=53, CN=50, OH=141, Fl=30, NO3=46, ClO3=40, C2H3O2=23, ½Ba=29, ½Sr=28, ½Ca=26, ½Mg=23, ½Zn=20, ½Cu=29. They hold only for salts of monobasic acids and strong acids and bases. For sulphates and carbonates of univalent metals (p. 646): K=40, NH4=37, Na=22, Li=11, Ag=32, H=166, ½SO4=40, ½CO3=36. For sulphates of the magnesium series: ½Mg=14, ½Zn=12, ½Cu=12, ½SO4=22.
+So the law of independent migration works only for the most dissociated salts; with the activity coefficient it can be carried through for all (p. 647). Cited difficulties: Cu acetate; mercury salts (Grotrian); potassium antimonyl tartrate conducts more than 5 times worse than KCl in 0.001-normal solution (Bouty, Ann. (6) 3, 472 (1884)), where Kohlrausch's law asks for at least half.
+
+### 6. Freezing point (pp. 647-648)
+Raoult (Ann. (6) 4, 416 (1885)), ion values of the molecular lowering: monovalent negative ions 20 (Cl, Br, OH, NO3); divalent negative 11 (SO4, CrO4); monovalent positive 15 (H, K, Na, NH4); divalent or polyvalent positive 8 (Ba, Mg, Al2).
+Footnote 6 (pp. 647-648), IMG: by Arrhenius's view every ion should have 18.5; Raoult "hat ... diese Körper in das allgemeine Gesetz von der Additivität der Gefrierpunktserniedrigung künstlich hineingezwungen" (forced these bodies artificially into the general law of additivity) by giving smaller values to ions of less dissociated salts; dissociation is smaller the higher the valence of the ions.
+
+p. 648 table ("Es giebt aber sehr viele Ausnahmen ... ungewöhnlich kleine Dissociation"), ber. = computed from Raoult's ion values, gef. = found (molecular lowering):
+
+| body | ber. | gef. | body | ber. | gef. |
+|---|---|---|---|---|---|
+| Schwache Säuren | 35 | 19 | Bleiacetat | 48 | 22.2 |
+| Cu(C2H3O2)2 | 48 | 31.1 | Aluminiumacetat | 128 | 84.0 |
+| Kaliumstibiotartrat | 41 | 18.4 | Ferriacetat | 128 | 58.1 |
+| Quecksilberchlorid | 48 | 20.4 | Platinchlorid | 88 | 29.0 |
+
+All "ber." values reproduce from 20, 11, 15, 8 (agent). CHECK OF THE t COLUMN: gef/18.5 gives Cu acetate 31.1/18.5 = 1.68 and HgCl2 20.4/18.5 = 1.10; the main table prints 1.68 and 1.11. So the t of the main table is Raoult's molecular lowering.
+
+End (p. 648): vapour-pressure lowering, osmotic pressure, isotonic coefficient are proportional to the freezing-point lowering (Guldberg, Compt. rend. 70, 1349 (1870); van 't Hoff l.c. p. 20; de Vries, Pringsheims Jahrbücher 14, 519 [1883 as printed]) and are not treated. NOTE: chapter 29 cites the de Vries paper as 1884; Arrhenius prints 1883.
+
+## The two van 't Hoff items of BRIEF-common (van 't Hoff, Z. phys. Chem. 1, 498-508; all pages IMG, leaves 503-513, rule leaf = page + 5). Script `vanthoff_tests.py` (PASS)
+
+Paper: "Die Rolle des osmotischen Druckes in der Analogie zwischen Lösungen und Gasen", dateline p. 508 "Amsterdam, September 1887". p. 503 (XI): 18·5 is the molecular lowering of cane sugar, which obeys Avogadro (i = 1); for other bodies i is the lowering divided by 18·5. p. 501: law APV = 2iT. p. 502-503: equilibrium law Σ(a″i″ lC″ − a′i′ lC′) = const., written Σ a i l C = K (1).
+
+p. 501 (IMG), beyond what chapter 29 recorded: after the sentence on Arrhenius's letter, van 't Hoff writes "thatsächlich sind, soweit untersucht, die dem Gesetz von Avogadro gehorchenden Lösungen Nichtleiter, was auf das Nichtgespaltensein in Jonen hinweist, und eine weitere experimentelle Prüfung steht für die andern Lösungen aus, da bei Arrhenius' Annahme die Abweichung von Avogadros Satz aus der Leitungsfähigkeit berechenbar ist." (In fact, as far as examined, the solutions that obey Avogadro's law are non-conductors, which indicates that they are not split into ions; a further experimental test remains for the other solutions, because on Arrhenius's assumption the deviation from Avogadro's law can be computed from the conductivity.) So the conductivity test is announced in a paper dated September 1887, before Arrhenius's German paper (p. 631; Swedish Öfversigt dates 8 June and 9 November 1887).
+
+### Item 1: BaCO3 + K2SO4 ⇌ BaSO4 + K2CO3 (p. 505, IMG)
+Printed: Guldberg and Waage found l C(K2SO4) − l C(K2CO3) = K; van 't Hoff: a = 1, i = 2·11 and a = 1, i = 2·26, so l C(SO4K2) − 1·07 l C(CO3K2) = K. Sodium salts: i = 1·91 and 2·18, coefficient 1·14. (The four i are the freezing values of Arrhenius's table.)
+- Full splitting (both k = 3): coefficient 3/3 = 1. Confirmed. It is Guldberg and Waage's value.
+- With Arrhenius's i = 1 + 2α: K pair 2·38/2·33 = 1·021 (from the unrounded-α form (2.38)/(2.34) = 1·017); Na pair 2·22/2·24 = 0·991.
+- Modern (agent): with ions, K+ is common to both salts; the solids fix [SO4(2−)]/[CO3(2−)] = K (ratio of solubility products, activity coefficients of the two divalent anions equal in the same solution). The coefficient is 1 for ions; the 1·07 comes from giving each salt its own factor i.
+
+### Item 2: CaCO3 + CO2 + water ⇌ Ca(HCO3)2 (p. 505, IMG)
+Printed: "da für Kohlensäure i = 1 ist, für Calciumhydrokarbonat i = 2·56: 0·39 l C(CO3H2) − l C((CO3H)2Ca) = K, während Schloesing folgende Beziehung fand: 0·37866 ..." (Schloesing, C. R. 74, 1552; 75, 70). Ba: i = 2·66, 0·376 against found 0·38045. Mg (pp. 507-508): i = 2·64, 0·379 against found 0·37 (Engel). No source of i = 2·56, 2·66, 2·64 is given on these pages.
+- 1/i: 0·3906, 0·3759, 0·3788 (agent). The printed weightings reproduce.
+- Full splitting Ca(HCO3)2 → Ca(2+) + 2 HCO3(−) with [HCO3−] = 2c: 4c³ = K[H2CO3], so (1/3) ln[H2CO3] − ln c = const. Coefficient 1/3 = 0·333. Confirmed. It is 12 % below the found 0·37866.
+- "With Arrhenius's α": the 1887 table has NO bicarbonate. Gap; no value of α exists in that paper. The found exponent needs i = 2·641, that is α = 0·82 (agent). (Ca(NO3)2, α = 0·67, would give 0·43; CaCl2, α = 0·75, 0·40; illustrations only.)
+- Trap: the number 0·379 is both the "found" Ca value (0·37866) and the Mg weighting. 
+- Later repair (one labelled sentence): activity coefficients of the ions fall with concentration, which raises the exponent above 1/3 (d ln c / d ln[H2CO3] = 1/(3(1 + d ln γ±/d ln c))); a Debye-Hückel (1923) estimate at c ≈ 0·005 mol/L gives about 0·38 (agent's estimate; Schloesing's concentrations were not opened).
+
+## Modern proof of the colligative count and the dilution law (agent's derivation; algebra checked by `modern.py`, PASS)
+
+Notation: n formula moles of electrolyte M(ν+)X(ν−) in n_w moles of water; k = ν+ + ν−; α the fraction split; c = n/V.
+
+Assumptions: A1 ideal dilute solution (solute particles act on one another only through the reaction); A2 no association (no double molecules) and no intermediate ion such as HSO4−; A3 ions of water neglected; A4 ice is pure water; A5 latent heat constant and ΔT ≪ T0.
+
+1. Particle count. M(ν+)X(ν−) ⇌ ν+ M^(z+) + ν− X^(z−). Charge neutrality: ν+ z+ = ν− z−; with one electrolyte it fixes [M]:[X] = ν+:ν−. Particles: undissociated n(1 − α), ions n α (ν+ + ν−). Total n[1 + (k − 1)α] = n i. (This step is exact counting; p. 633.)
+2. Chemical potentials. Solute particle j: μj = μj°(T,p) + RT ln(nj/n_w). Water: μw = μw*(T,p) + RT ln x_w, x_w = n_w/(n_w + Σ nj). The second follows from the first by the Gibbs-Duhem relation in the dilute limit (−ln x_w ≈ Σ nj/n_w).
+3. Freezing. Equilibrium with ice: μ_ice(T) = μw*(T) + RT ln x_w. d(μw* − μ_ice)/dT = −(S_liquid − S_ice) = −L/T0. Hence ΔT = (R T0²/L)(−ln x_w) ≈ K_f · i · m, K_f = R T0² M_w/L (m molality of formula units). Numbers (modern constants: R = 8.3145, T0 = 273.15 K, L = 6009.5 J/mol, M_w = 0.018015 kg/mol): K_f = 1.860 K·kg/mol = 18.60 per 100 g, against 18·5 (p. 633). van 't Hoff's own formula 100 W t/T = 2T (p. 503) with T = 273, W = 79 gives t = 18.87. So i = t/18.5 with t the MOLECULAR lowering per 100 g of water (confirmed by Raoult's footnote; p. 633 of Arrhenius says "in einem Liter").
+4. Osmotic pressure: the same ln x_w gives Π V̄_w = −RT ln x_w, so Π ≈ i c R T.
+5. Dilution law. At fixed T, p the Gibbs energy is stationary in α: μ(MX) = ν+ μ(M) + ν− μ(X). With step 2 and ions ν+αc, ν−αc:
+   (ν+αc)^ν+ (ν−αc)^ν− / ((1 − α)c) = K(T), that is K = ν+^ν+ ν−^ν− α^k c^(k−1)/(1 − α).
+   Binary electrolyte: α² c/(1 − α) = K, or with V = 1/c: α²/((1 − α)V) = K (Ostwald's form). Limits: α → 1 as c → 0; α ≈ √(K/c) for small α.
+6. Conductivity (model assumption A6, not thermodynamics): Λ = α F (ν+ z+ u+ + ν− z− u−) with mobilities u independent of c, so α = Λ/Λ0. Arrhenius takes this for "not too concentrated solutions" (p. 632-633).
+
+Why electrolytes break A1: ions interact by the Coulomb force, which falls as 1/r² (energy as 1/r). The Bjerrum length e²/(4πε0 εr kT) in water at 25 °C is 0.715 nm; the screening length is 9.6, 3.0 and 0.96 nm at 0.001, 0.01 and 0.1 mol/L (1:1), against ion spacings 9.4, 4.4 and 2.0 nm. The sum over many distant ions gives corrections proportional to √c, not to c, so no power series of the kind A1 assumes is valid. In strong electrolytes Λ also falls through the slowing of the ions, so Λ/Λ0 is not the split fraction. Later repair (one sentence): Debye and Hückel 1923 and Onsager.
+
+What the 1887 to 1889 authors knew: see the Ostwald section.
+
+The alpha column: at which concentration? p. 633 says all numbers are for 1 g in 1 litre of water. Modern dissociation constants (NOT a source of 1887; agent's check): acetic acid 1.75e-5 gives α = 0.032 at 1 g/L and 0.010 at 1 g per 100 cm³; printed 0·01. Formic acid 1.77e-4 gives 0.086 and 0.028; printed 0·03. The α column fits 1 g per 100 cm³ (or 100 g), not 1 g per litre.
+
+## Ostwald 1888 (inputs; not a result id). Scan https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2 . Scripts: `ostwald1888.py` (PASS)
+
+Page-to-leaf: p. 36 = leaf 47, p. 270 = leaf 283 (rule leaf = page + 11 near p. 36, + 13 near p. 270); p. 777 = leaf 808. All pages named below read on the image (IMG).
+
+### A. "Zur Theorie der Lösungen", Z. phys. Chem. 2, 36-37; end: "Leipzig, II. chem. Laboratorium. Jan. 1888." (two pages; first and last seen)
+Argument (p. 36): van 't Hoff, Planck and Arrhenius (footnote: Z. 1, 481, 577, 631) show an analogy with gases; so KCl, HCl, KOH must be largely dissociated; before one accepts this, test the consequences. If electrolytes dissociate and obey gas-like laws, the gas dissociation law applies (footnote: Ostwald, Allg. Chemie II, 723): R log p/(p1 p2) = ρ/T + konst.; at constant temperature, no excess of a product: p/p1² = c. p. 37: "pressure" proportional to amount/volume: (u/u1²) v = c; u, u1 from conductivity "wie Arrhenius (l. c.) gezeigt hat": u : u1 = μ∞ − μv : μv. "Daraus folgt als für alle binären Elektrolyte gültiges Verdünnungsgesetz" (μ∞ − μv)/μv² · v = konst. (the factor μ∞ of p. 277 is absorbed in the constant). No data; "vorläufige Mitteilung": over a hundred acids and bases; results for the theory "mit aller Entschiedenheit", with some deviations of the size found for gases.
+Quote p. 36: "Eines der merkwürdigsten Ergebnisse dieser Forschungen ist, dass die nach dem gewöhnlichen Sprachgebrauch durch die kräftigsten Verwandtschaften zusammengehaltenen Verbindungen, wie z. B. Chlorkalium, Chlorwasserstoff, Kaliumhydroxyd, thatsächlich in verdünnten Lösungen als in sehr weitgehendem Maasse dissociiert angesehen werden müssen."
+
+### B. "Über die Dissociationstheorie der Elektrolyte", pp. 270-283; end: "II. Chem. Laboratorium der Universität Leipzig. April 1888." (first and last seen)
+- p. 270: names "Plank" [sic] (Z. 1, 577) and Arrhenius (Z. 1, 631). Objection in print (colleagues): one cannot think that potassium atoms swim singly in water and do not react with it. Quote: "man kann sich nicht denken, dass Kaliumatome, welche einzeln in wässerigen Flüssigkeiten herumschwimmen, nicht auf das Wasser einwirken sollten, um Kaliumhydroxyd und Wasserstoff zu bilden."
+- p. 271-273: answer: ions carry large charges (as Arrhenius said); an induction experiment with two vessels of KCl solution joined by a siphon (woodcut) shows free ions must exist; p. 272: "es müssen jederzeit überall in der Lösung freie Jonen vorhanden sein, oder der Elektrolyt in der Lösung muss dissociiert sein."
+- p. 273-275: affinity coefficients = measures of the degree of dissociation of acids; approximate proportionality to conductivity, errors at most 16 %.
+- p. 275-278: six empirical laws of conductivity; derivation: R log p/(p1 p2) = ρ/T + konst.; p1 = p2, T constant: p/p1² = c; p ∝ u/v; uv/u1² = c; u1 = μv/μ∞, u = 1 − μv/μ∞; so μ∞(μ∞ − μv)/μv² · v = c; with m = μv/μ∞: m²/((1 − m) v) = C. Assumptions: gas-law analogy (van 't Hoff, p. 276), binary electrolyte, both ions in equal number, μ proportional to the number of ions (A6). Limits shown from it: μv → μ∞ as v → ∞; weak: μv² = v · konst.
+- p. 278-279 data (percent m; printed C is 10⁴ times the value with m as a fraction):
+
+| acid, μ∞ assumed | v (litres) | m % | C printed | agent |
+|---|---|---|---|---|
+| acetic, 360 | 4 … 1024 (nine) | 0.712 … 10.91 | 0.1277 … 0.1315 | mean 0.1297, max dev. 1.5 % |
+| angelic, 350 | 32 … 2048 (seven) | 3.995 … 27.78 | 0.511 … 0.522 | max dev. 1.1 % |
+| α-chloroisocrotonic, 360 | 16 … 1024 (seven) | 14.52 … 69.32 | 15.25 … 15.47 | max dev. 0.7 % |
+| o-oxysalicylic (1:2:3), 350 | 64 … 2048 (six) | 24.00 … 76.10 | 11.77 … 11.88 | max dev. 0.5 % |
+
+Full rows (v, μ, m, C): acetic: 4 2.566 0.712 0.1277; 8 3.663 1.018 0.1306; 16 5.184 1.440 0.1315; 32 7.271 2.020 0.1289; 64 10.24 2.840 0.1298; 128 14.36 3.983 0.1292; 256 20.13 5.588 0.1292; 512 28.13 7.810 0.1295; 1024 39.28 10.91 0.1305. angelic: 32 13.98 3.995 0.519; 64 19.48 5.564 0.511; 128 27.36 7.808 0.522; 256 37.95 10.84 0.514; 512 52.46 14.98 0.512; 1024 71.88 20.54 0.519; 2048 97.21 27.78 0.521. chloroisocrotonic: 16 52.33 14.52 15.42; 32 71.58 19.88 15.37; 64 96.48 26.78 15.31; 128 127.9 35.47 15.25; 256 166.1 46.06 15.37; 512 208.5 57.80 15.47; 1024 252.1 69.32 15.30. oxysalicylic: 64 84.06 24.00 11.85; 128 112.3 32.07 11.82; 256 146.7 41.86 11.78; 512 186.4 53.13 11.77; 1024 227.9 65.14 11.88; 2048 260.2 76.10 11.86.
+Misprint: oxysalicylic v = 2048: printed μ 260.2 gives m 74.34 and C 10.5; printed m 76.10 and C 11.86 require μ = 266.3. Smaller: m in the chloroisocrotonic rows differs from 100 μ/360 by up to 1 % (v = 1024: 70.03 against 69.32), so μ∞ there was not exactly 360.
+- p. 280: the tables are "ohne besondere Auswahl" from more measurements; the formula holds "für schwache wie für starke Säuren, innerhalb des Gebietes m = 0·7 bis 76"; near the limit measurement errors make C useless (1 % error at m = 90 gives more than 12 % in C; at 95 more than 25 %). Riga water (river water, traces of ammonia) had spoiled earlier series; Leipzig water has specific conductivity 1.8 to 2.0 × 10⁻⁷.
+- p. 280-281: deviation in concentrated solutions: C too small. Causes named: molecular volume b (v − b), inner friction, interaction of molecules; fatty acids form double molecules.
+- p. 282 butyric acid (μ∞ = 360): v, μ, C | v−b, μ·y, C: 2 1.726 0.1152 | 1.9 1.940 0.1538; 4 2.648 0.1359 | 3.9 2.794 0.1554; 8 3.870 0.1475 | 7.9 3.965 0.1549; 16 5.554 0.1509 | 15.9 5.628 0.1557; 32 7.874 0.1530 | 31.9 7.922 0.1551; 64 11.16 0.1545 | 63.9 11.20 0.1560; 128 15.67 0.1541 | 127.9 15.68 0.1550; 256 22.06 0.1560 | 255.9 12.06 [misprint for 22.06] 0.1560; 512 30.73 0.1558 | 511.9 30.73 0.1558; 1024 42.40 0.1535 | 1023.9 42.40 0.1535. b = 0.1 l; friction (water = 100 as printed): 2 l 1.124, 4 l 1.056, 8 l 1.026, 16 l 1.014, 32 l 1.007; measured at 25 °C with Ostwald's apparatus "von S. Arrhenius seinerzeit beschriebenen" (footnote Z. 1, 285). Raw C rises from 0.1152 to 0.156; corrected C stays in 0.1535-0.1560.
+- p. 283: others now test the law; more to follow.
+
+### Failure for strong acids
+NOT FOUND in the two 1888 papers: p. 280 claims the law for strong acids too, but no strong mineral acid and no salt is tabulated. Van 't Hoff and Reicher (next) test six organic acids only. The known failure for strong electrolytes is later; it was not opened and no 1887-1889 statement of it was found. The chapter must not say that Ostwald recorded it in 1888.
+
+### Van 't Hoff and Reicher, "Über die Dissociationstheorie der Elektrolyte", Z. phys. Chem. 2, 777-781; "Amsterdam, September 1888" (IMG; chapter 29 already recorded it, L29)
+Law as m²/(v(1 − m)) = K; μ∞ taken from the sodium salts; acids: acetic (14.1 and 19.1 °C), butyric (14.1, 19.1), benzoic, shikimic, formic, monochloroacetic; dilutions to 1/10000 normal; observed and computed 100 m agree (example acetic 14.1 °C, v = 15000: 40.8 against 40.1). p. 781: "kein einziger Fall von gewöhnlicher Dissociation ist innerhalb so weiter Grenzen geprüft worden." p. 778: published only because Ostwald held back his own publications until their study arrived.
+
+## Head of the other papers
+- Ostwald 1888: see the Ostwald section (pages, datelines, leaf rules).
+- van 't Hoff 1887: ZPC 1, dateline p. 508; see the van 't Hoff section.
+- Date of issue of Arrhenius 1887: 27 December 1887 is taken from chapter 29 (ledger L29), not re-checked.
+
+## Symbols of 1884 (part 2)
+| symbol | meaning | unit | first page | book |
+|---|---|---|---|---|
+| (activity coefficient; in formulas α, β, γ, δ for four electrolytes) | ions present / ions of complete conversion | 1 | part 2, p. 5 | not α of 1887 in value: never computed absolutely |
+| λ | molecular conductivity | 10⁻⁸, relative to mercury (from Kohlrausch) | p. 14 | |
+| n, p, q | equivalents of acid, water, salt at the start | equivalents | pp. 22-25 | |
+| x | equivalents transformed at equilibrium | equivalents | p. 22 | |
+| a (part 1) | exposant de dilution | 1 | part 1, § 9 | |
+
+## Chains of the result ids
+
+**E:Arrhenius:R1** (definition / model of the time). Data on conductivity and dilution (part 1) → ammonia and weak acids read as a chemical equilibrium of an active and an inactive part (part 2, pp. 3-5, props 14, 15) → definition of the activity coefficient by ions (pp. 5-6) → Williamson-Clausius motion (p. 6) → active = takes part in the circular currents (p. 13) → mass action with α × amount (props to 32) → comparison with Guldberg and Waage (pp. 87-89). Gaps: no absolute α (p. 16); the nature of the difference left open (p. 5). A modern proof needs: nothing to add as a proof; it is a model. The mass-action law follows from chemical potentials of an ideal dilute solution (part 50, step 5).
+
+**E:Arrhenius:R2** (measured finding). Measurement equation: at galvanometer zero the unknown resistance equals the substituted known one; the dilution exponent is R(c/2)/R(c). Data: tables of part 1 (resistance in ohms, temperature, ratios), 45 bodies; measured and reduced by Arrhenius at Edlund's laboratory; transcribed here only in part (p. 36). Inference: exponents near 2 for salts of strong acids and bases in high dilution; lower for weak ones; proportionality of conductivity and number of electrolytic molecules in dilute solution (p. 62 résumé, OCR). Uncertainty: the author discusses impurities of the water (p. 23 and after, OCR); no numeric uncertainty was found (the passages were not read whole).
+
+**E:Arrhenius:R3** (derivation from stated hypotheses; exact counting). p. 632 hypothesis (part of the molecules split into independent ions; each presses like a molecule) + p. 632-633 assumption α = λ/λ∞ → p. 633 counting: i = (m + kn)/(m + n), α = n/(m + n), so (1) i = 1 + (k − 1)α. Each step follows. Gaps: the pressure of a charged particle as of a neutral one (assumed; p. 638 defends it); α from conductivity (model: mobilities independent of concentration); no association. A modern proof adds the chemical potential and neutrality (part 50) and states that ideality fails for ions.
+
+**E:Arrhenius:R4** (measured finding, data of other persons).
+- Measurement equation: freezing i = M×A/18·5, with A the lowering per gram in 100 g of water; conductivity i = 1 + (k − 1)α.
+- Data: table pp. 634-636 (all 90 rows in `table1887.py`; the printed table is in the table section and the script). Raoult measured; Kohlrausch, Ostwald, Grotrian, Klein measured; Arrhenius computed α and both i.
+- Inference (p. 637): "ein besonders stark ausgeprägter Parallelismus"; the two assumptions "aller Wahrscheinlichkeit nach" right in the main.
+- Uncertainty: the author's, p. 636: 5 per cent (Ostwald; Raoult, possibly more), somewhat more for Kohlrausch, 10-15 per cent for Grotrian and Klein. Agent's measure: r = 0.926 (86 rows), mean absolute difference 0.140.
+
+## Inputs from other persons
+| datum or theorem | cited as | opened |
+|---|---|---|
+| van 't Hoff's law | Sv. Vet.-Ak. Handl. 21, Nr. 17 (1886) | not opened here (chapter 29) |
+| Clausius's hypothesis | Pogg. Ann. 101, 347 (1857) | not opened |
+| Freezing data | Raoult, Ann. (5) 28, 133; (6) 2, 66, 99, 115; (6) 4, 401 | (6) 2 and (6) 4, IMG; (5) 28 (organic bodies) not read |
+| Conductivities, salts | Kohlrausch, Wied. Ann. 6; 26, 161 | vol. 26 pp. 195-196, IMG; vol. 6 not opened |
+| Conductivities, acids and bases | Ostwald, J. prakt. Chem. 30-33; ZPC 1, 74 and 97 | only first pages of ZPC 1 papers |
+| Three cadmium values | Rüdorff, from Ostwald, Lehrbuch 1, 414 | not opened |
+
+## Ledger
+
+### L30-D01
+- claim: Arrhenius's memoir in two parts was presented to the Stockholm Academy on 6 June 1883 and printed in 1884.
+- class: date
+- source: Arrhenius, Recherches sur la conductibilité galvanique des électrolytes, Bihang 8, N:o 13 and 14, title pages; first printing.
+- type: D
+- quote: "Mémoire présenté à l'Acad. R. des Sciences de Suède le 6 juin 1883."
+- translation: "Memoir presented to the Royal Swedish Academy of Sciences on 6 June 1883." (translation by the agent)
+- edition opened: https://archive.org/details/recherchessurla00arrhgoog, leaves 6 and 72, IMG
+- limits: none
+
+### L30-D02
+- claim: Edlund gave Arrhenius access to the Academy's physics institute and procured instruments and materials.
+- class: tie
+- source: same, part 1, p. 4.
+- type: D
+- quote: "M. le Professeur Edlund, qui non seulement nous a accordé l'entrée à l'institution physique de l'Académie des Sciences à Stockholm, mais aussi procuré les instruments et les matériaux nécessaires."
+- translation: "Professor Edlund, who not only granted us entry to the physical institution of the Academy of Sciences in Stockholm but also procured the necessary instruments and materials." (translation by the agent)
+- edition opened: same, leaf 9, IMG
+- limits: none
+
+### L30-D03
+- claim: Arrhenius recast and enlarged part 2 largely on the urging of S. O. Pettersson.
+- class: tie
+- source: same, part 2, p. 3, footnote 1.
+- type: D
+- quote: "En grande partie à l'exhortation de M. S. O. Pettersson, professeur à l'université de Stockholm, des conseils éclairés et encourageants duquel nous rendons des grâces sincères et respectueuses."
+- translation: "In large part at the urging of Mr S. O. Pettersson, professor at the university of Stockholm, for whose enlightened and encouraging advice we give sincere and respectful thanks." (translation by the agent)
+- edition opened: same, leaf 74, IMG
+- limits: none
+
+### L30-D04
+- claim: The 1884 activity coefficient is defined as a ratio of numbers of ions.
+- class: content of a paper
+- source: same, part 2, pp. 5-6.
+- type: D
+- quote: "Le coëfficient d'activité d'un électrolyte est le nombre exprimant le rapport du nombre d'iones qu'il y a réellement dans l'électrolyte, au nombre d'iones qui y seraient renfermés, si l'électrolyte était totalement transformé en molécules électrolytiques simples."
+- translation: "The activity coefficient of an electrolyte is the number expressing the ratio of the number of ions really in the electrolyte to the number it would contain if wholly converted into simple electrolytic molecules." (translation by the agent)
+- edition opened: same, leaves 76-77, IMG
+- limits: none
+
+### L30-D05
+- claim: The 1884 theory rests on the Williamson-Clausius hypothesis of freely mobile ions.
+- class: quote
+- source: same, part 2, p. 6 (the quote ends on p. 6; the sentence runs to p. 7).
+- type: D
+- quote: "Cette hypothèse admet, comme on le sait bien, qu'une molécule électrolytique dans une solution soit divisée en ses deux iones librement mobiles"
+- translation: "This hypothesis admits, as is well known, that an electrolytic molecule in a solution is divided into its two freely mobile ions" (translation by the agent)
+- edition opened: same, leaf 77, IMG
+- limits: the ions exchange partners; no permanent splitting of a fixed share is claimed.
+
+### L30-D06
+- claim: In 1884 Arrhenius did not compute the absolute value of the activity coefficient.
+- class: content of a paper
+- source: same, part 2, p. 16.
+- type: D
+- quote: "En raison de ce que la valeur absolue du coëfficient d'activité n'a pu être calculée jusqu'ici, nous avons posé ce coëfficient égal à la conductibilité moléculaire (λ)"
+- translation: "Since the absolute value of the activity coefficient could not be computed so far, we have set this coefficient equal to the molecular conductivity" (translation by the agent)
+- edition opened: same, leaf 87, IMG
+- limits: none
+
+### L30-D07
+- claim: Arrhenius wrote in 1884 that he found his mass-action formulas without knowing those of Guldberg and Waage.
+- class: quote
+- source: same, part 2, p. 87, footnote 1.
+- type: D
+- quote: "nous ignorions complètement celles de MM. Guldberg et Waage"
+- translation: "we were wholly unaware of those of Messrs Guldberg and Waage" (translation by the agent)
+- edition opened: same, leaf 158, IMG
+- limits: the author's own statement
+
+### L30-D08
+- claim: In 1887 Arrhenius gave i = 1 + (k − 1)α.
+- class: content of a paper
+- source: Arrhenius, Über die Dissociation der in Wasser gelösten Stoffe, Z. phys. Chem. 1, 1887, p. 633, formula (1).
+- type: D
+- quote: "i = 1 + (k − 1) α"
+- translation: "the same"
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 638, IMG
+- limits: none
+
+### L30-D09
+- claim: The 1887 paper prints that its figures assume 1 g of substance in 1 litre of water; the data it uses are for 100 g of water.
+- class: content of a paper
+- source: same, p. 633; Raoult, Ann. chim. phys. (6) 4, 1885, pp. 402, 403, 407, footnote.
+- type: D
+- quote: "1 g des untersuchten Körpers in 1 l Wasser gelöst worden ist." Raoult: "Pour 1gr de sel dans 100gr d'eau."
+- translation: "1 g of the body examined was dissolved in 1 l of water." / "For 1 g of salt in 100 g of water." (translation by the agent)
+- edition opened: leaf 638 (Arrhenius), IMG; https://archive.org/details/s696id13665470, leaves 404-405 and 409, IMG
+- limits: the factor 10 is the agent's finding
+
+### L30-D10
+- claim: Arrhenius saw a marked parallelism between the two columns of i.
+- class: quote
+- source: same paper, p. 637.
+- type: D
+- quote: "ein besonders stark ausgeprägter Parallelismus"
+- translation: "an especially marked parallelism" (translation by the agent)
+- edition opened: leaf 642, IMG
+- limits: 43 of 86 rows differ by more than 5 per cent (agent)
+
+### L30-D11
+- claim: Arrhenius expected from chemists mainly the objections already made against Clausius.
+- class: quote
+- source: same paper, p. 637.
+- type: D
+- quote: "Die Einwendungen, die von chemischer Seite wahrscheinlich hervorgehoben werden können, sind hauptsächlich dieselben, die gegen Clausius' Hypothese erfunden worden sind"
+- translation: "The objections that chemists will probably raise are mainly those invented against Clausius's hypothesis" (translation by the agent)
+- edition opened: leaf 642, IMG
+- limits: none
+
+### L30-D12
+- claim: Ostwald answered in print in 1888 the objection that potassium atoms cannot swim free in water.
+- class: content of a paper
+- source: Ostwald, Über die Dissociationstheorie der Elektrolyte, Z. phys. Chem. 2, 1888, pp. 270-273.
+- type: D
+- quote: "es müssen jederzeit überall in der Lösung freie Jonen vorhanden sein, oder der Elektrolyt in der Lösung muss dissociiert sein."
+- translation: "free ions must at all times be present everywhere in the solution, or the electrolyte in the solution must be dissociated." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 285 (p. 272), IMG
+- limits: the objector is not named
+
+### L30-D13
+- claim: Arrhenius wrote in 1884 that in perfectly active electrolytes the ions are completely free in their movements around one another.
+- class: quote
+- source: Arrhenius, Recherches, part 2, p. 72.
+- type: D
+- quote: "Les iones sont complètement libres dans leurs mouvements les uns autour des autres"
+- translation: "The ions are completely free in their movements around one another" (translation by the agent)
+- edition opened: https://archive.org/details/recherchessurla00arrhgoog, leaf 143, IMG
+- limits: no statement found that a free ion counts as a separate particle
+
+### L30-D14
+- claim: Arrhenius asked Professor Hammarsten of Uppsala about an application of the theory to stomach acid, and Hammarsten answered.
+- class: tie
+- source: same, part 2, p. 31, footnote 1.
+- type: D
+- quote: "A notre demande sur la valeur de cette explication, M. Hammarsten, professeur à l'université d'Upsala, nous répondit"
+- translation: "On our asking about the value of this explanation, Mr Hammarsten, professor at the university of Uppsala, answered us" (translation by the agent)
+- edition opened: same, leaf 102, IMG
+- limits: form of the answer (letter or talk) not stated
+
+### L30-D15
+- claim: van 't Hoff wrote in a paper dated September 1887 that the deviation from Avogadro's law can be computed from conductivity on Arrhenius's assumption.
+- class: content of a paper
+- source: van 't Hoff, Die Rolle des osmotischen Druckes in der Analogie zwischen Lösungen und Gasen, Z. phys. Chem. 1, 1887, p. 501.
+- type: D
+- quote: "da bei Arrhenius' Annahme die Abweichung von Avogadros Satz aus der Leitungsfähigkeit berechenbar ist."
+- translation: "since on Arrhenius's assumption the deviation from Avogadro's law can be computed from the conductivity." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 506, IMG
+- limits: dateline of p. 508 "Amsterdam, September 1887"
+
+### L30-D16
+- claim: The German paper of 1887 states that it comes from the Stockholm Academy's Öfversigt of 8 June and 9 November 1887.
+- class: date
+- source: Arrhenius, Z. phys. Chem. 1, 1887, p. 631.
+- type: D
+- quote: "(Aus dem Öfversigt der Stockholmer Akademie der Wissenschaften vom 8. Juni und 9. November 1887.)"
+- translation: "(From the Öfversigt of the Stockholm Academy of Sciences of 8 June and 9 November 1887.)" (translation by the agent)
+- edition opened: same item, leaf 636, IMG
+- limits: the Swedish text was not opened
+
+### L30-D17
+- claim: Ostwald gave the dilution law for binary electrolytes in a paper dated January 1888.
+- class: content of a paper
+- source: Ostwald, Zur Theorie der Lösungen, Z. phys. Chem. 2, 1888, pp. 36-37.
+- type: D
+- quote: "Daraus folgt als für alle binären Elektrolyte gültiges Verdünnungsgesetz"
+- translation: "From this follows, as a dilution law valid for all binary electrolytes" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaves 47-48, IMG
+- limits: preliminary note without data; dateline "Leipzig, II. chem. Laboratorium. Jan. 1888."
+
+## Episode proposals
+1. Situation: 6 June 1883, the memoir is presented in Stockholm; printed 1884. Work: active and inactive parts, mass action (part 2, pp. 5-36). Consequence: the 1887 paper takes it up (p. 632).
+2. Situation: van 't Hoff's paper dated Amsterdam, September 1887, p. 501, credits a letter of Arrhenius and asks for the conductivity test. Work: the 90-row table (ZPC 1, 631-648). Consequence: issue of 27 December 1887 (chapter 29 date).
+3. Situation: January and April 1888, Ostwald in Leipzig writes two papers. Work: the dilution law and its data (pp. 36-37, 270-283). Consequence: van 't Hoff and Reicher, September 1888, pp. 777-781.
+
+## Not found, not legible, open
+- The Swedish Öfversigt text of 1887: not opened.
+- The 1884 text: not read line by line; OCR for most pages; tables of part 1 not transcribed (except p. 36 in part); the thermochemical sections of part 2 not read.
+- Weak-acid conductivities (J. prakt. Chem.), Rüdorff, Grotrian, Klein: not opened.
+- A statement of 1887-1889 that the dilution law fails for strong electrolytes: not found.
+- Added at integration (2026-12-22; all OCR of Z. phys. Chem. 2, no page compared with an image). Planck, Wied. Ann. 34, 139-154 (1888), is NOT opened. Van 't Hoff and Reicher (p. 777) give the law to Ostwald (2, 36 and 270) and "kurz nachher" ("shortly afterwards") to Planck (Wied. Ann. 34, 147). Ostwald's abstract no. 156 of Planck's paper says that Planck gives a law of equilibrium and an expression for i for a binary electrolyte split into two ions (the formulas are damaged in the machine text; none is copied here), and that Planck left the use on conductivity because of Ostwald's note (2, 36). So do not call the law Ostwald's alone.
+- Added at integration (OCR): E. Wiedemann, Erlangen, March 1888, objects to the dissociation (Z. phys. Chem. 2, 241-242); Ostwald answers (243-244); Planck answers from Kiel, April 1888 (343). Arrhenius, Leipzig, June 1888 (491-505), measures freezing points again: his mean deviation falls to less than a third of the old one; salts deviate more as the concentration grows, and for LiCl, CaCl2, SrCl2 and MgCl2 the molecular lowering rises where the theory asks for a fall (p. 503). This is a printed admission of a departure for strong electrolytes in 1888, for freezing points and not for the dilution law.
+- A printed attack by a named opponent before 1890: not searched beyond the two papers.
+- Printed acknowledgment that the thesis was sent to Clausius, Ostwald or van 't Hoff: none in the two texts.
+- No site refused a request.
+
+## REPORT 34.2 Arrhenius 1889 on rates and Planck 1887 (file ch30-rate.md)
+
+STATUS: COMPLETE
+
+# Chapter 30, task rate: E:Arrhenius:R5, E:Arrhenius:R6, E:Planck:R2
+
+## 1. Summary for the main agent
+
+**Hood 1885** (Phil. Mag. (5) 20, 323–328): 19 rates, 10°–32° C, fitted by ρ = (1·093)^{θ−10}.
+
+**Arrhenius 1889** (Z. phys. Chem. 4, 226–248; Leipzig, July; issued 20 August 1889): pp. 226–231 formula (1) on seven reactions in eight tables, then the objection to van 't Hoff's form; pp. 232–234 active cane sugar, A = q/2; pp. 234–248 non-conductors, neutral salts, rates of acids.
+
+**Planck 1887**: Zweite Abhandlung (Ann. 31, 189–203; February) gas dissociation only; Dritte (Ann. 32, 462–503; July) general equilibrium condition, dilute solutions, decomposition of dissolved molecules; Z. phys. Chem. 1, 577–582 (October; issued 27 December) i ≈ 2 in water from Raoult.
+
+### Flags
+
+- **F1. Planck names Arrhenius.** Ann. 32, p. 503, footnote 3 cites Arrhenius, Z. phys. Chem. 1, p. 297 (April 1887), where active molecules are said to be split into ions. "Independent of Arrhenius" holds for method and data, not for knowledge or citation. The October paper does not name Arrhenius.
+- **F2.** Planck's and Arrhenius's 1887 solution papers appeared in the same double number, 27 December 1887.
+- **F3.** Arrhenius uses q with two senses: heat set free (p. 231), heat used (p. 233). A = q/2 rests on an unstated assumption: the rate coefficient of the active sugar does not depend on T. The paper does not print "activation energy" or "Boltzmann".
+- **F4.** p. 230 says (1) beats the experimenters' formulas for Hood and Warder. Warder: not confirmed (rms 0.0246 against 0.0228). Hood: confirmed, but most of the margin comes from Hood's formula being pinned at 10°; a fitted exponential in t gives 0.0111 against 0.0091.
+- **F5.** Sets 4, 6, 7 are convex in 1/T (quadratic coefficient 4 to 14 standard errors from zero; set 7 without its "15 environ" row: 2.68 ± 0.48).
+- **F6.** Table errors: set 3a row 1° (both values ten times too large); set 7 row 15° (calculated 3·6, formula gives 1.65); set 7 row 80° (2060, formula 2009). Set 4 (Hecht and Conrad) was missing from the task list; 8 tables, 7 reactions.
+- **F7.** Arrhenius's table 1 takes 11 of Hood's 19 rows.
+- **F8.** Planck p. 201 (Ann. 31) has a misprint: a factor ϑ under the root at constant volume.
+- **F9.** Planck's i is stated for "Zersetzung", with no statement of what the parts are; no ions in the October paper.
+- **Chapter entry.** "NO: Planck 1887" is closed (all three texts read). Restate the cross-over line: Planck derives the laws of dilute solutions and infers the splitting from freezing data. "Independent of Arrhenius" must not stand without F1. Table in section 7b.
+- **For chapter 31.** Planck, Ann. 31, p. 189, footnote 1, corrects his Erste Abhandlung (last equations of p. 570 and p. 578: ϑ belongs in the denominator).
+
+### Arrhenius 1889 and Planck in one line for the writer
+The rate formula is a regularity plus a hypothesis, not a theorem; Planck's splitting is a thermodynamic derivation under stated dilute-solution assumptions plus Raoult's data.
+
+## 2 and 3. Heads and symbols
+
+### Paper A: Arrhenius 1889
+
+- Title (IMG, p. 226): "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren." "Von Svante Arrhenius."
+- Journal: *Zeitschrift für physikalische Chemie* 4 (1889). First page 226, last page 248, both seen on the images. The sheet signature on p. 241 reads "Zeitschrift f. physik. Chemie. IV."
+- Dateline (IMG, p. 248): "Leipzig, zweites (physikalisch-)chemisches Laboratorium. Juli 1889."
+- Date of reading: none. Receipt date: none printed. Issue date: "Ausgegeben am 20. August 1889" (Heft 2; contents page, IMG).
+- Scan: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4
+- Page-to-leaf rule: leaf = page + 13 (`_page_numbers.json`: p. 226 = leaf 239, p. 248 = leaf 261). Tested on p. 226 (title page seen) and on p. 248 (dateline seen). All 23 pages were read on the image.
+- Sections: introduction (p. 226); 1. "Einfluss der Temperatur auf die Reaktionsgeschwindigkeit" (pp. 226–234); 2. "Einwirkung von Nichtleitern auf die Inversionsgeschwindigkeit des Rohrzuckers" (pp. 234–237); 3. "Einwirkung von Neutralsalzen" (pp. 237–244); 4. "Inversionsgeschwindigkeit der Säuren" (pp. 244–248).
+
+### Symbols of Arrhenius 1889
+
+| Symbol | Meaning in the words of the paper | Unit | First page | Note for the book |
+|---|---|---|---|---|
+| ρ, ρ_t | "Reaktionsgeschwindigkeit" at temperature t | arbitrary in each table; for inversion, 10⁻⁴ per minute (pp. 236, 238) | 227 | a rate constant; ch. 29 writes k |
+| t | temperature | °C | 227 | |
+| T₀, T₁, T | "die absoluten Temperaturen" | t + 273 (inferred: the printed columns follow with 273; the paper does not print 273) | 227 | |
+| A | "eine Konstante" | kelvin | 227 | A = q/2 (p. 234). It is NOT the factor A of the modern k = A·exp(−E/RT) |
+| k, k′′ (printed with primes below the line: k͵ , k͵͵) | "Geschwindigkeitskonstante (die spezifische Reaktionsgeschwindigkeit)" | | 231 | ch. 29: k′, k″ |
+| C_A, C_B, C_E, C_D | concentrations | | 231 | |
+| q | p. 231: heat (cal) set free when 1 gram-molecule each of A and B changes "in C und D" (sic; the bodies are named E and D). p. 233: heat used when active sugar forms | cal per gram-molecule | 231 | two sign conventions; see flag F3 |
+| B | the second constant of van 't Hoff's (4) | 1/K | 231 | |
+| F(T) | an arbitrary function of temperature that could stand for B | | 231 | |
+| M_a, M_i | quantity of "aktiven" and "inaktiven Rohrzuckers" | | 233 | |
+| k (eq. 6, 7) | M_a/M_i, the equilibrium constant | none | 233 | not the rate constant of p. 231 |
+| r | heat term of the second non-conductor | cal | 234 | |
+| μ, M, μ′, M′, k′, α | active and inactive quantity without and with salt; α = μ′/μ | | 243 | |
+| x | "Menge (in Grammen) von dissociiertem Wasserstoff pro Liter" | g/L | 245 | |
+| f(x) | factor for the amount of active sugar as a function of x | none | 245 | |
+
+Equation numbers printed: (1) p. 227, (2) (3) (4) p. 231, (6) p. 233, (7) p. 234. No equation is numbered (5) on the pages.
+
+## Symbols of Planck 1887
+
+| Symbol | Meaning | Unit | First page | Note |
+|---|---|---|---|---|
+| ϑ, ϑ₀ | absolute temperature; freezing point of the solvent | K | Ann. 32, 465; 498 | book T |
+| S, s | entropy; per unit mass (Zweite) or molecular weight (Dritte) | mechanical units | 31, 191; 32, 468 | |
+| U, u; V, v | energy; volume | | 31, 191 | |
+| μ (Zweite) | degree of decomposition, mass fraction of products | none | 31, 191 | not a chemical potential |
+| w = ϑs−u−pv; Φ, φ = s−(u+pv)/ϑ | W = ϑΦ | | 31, 193; 32, 469, 474 | φ = −g/T |
+| n, nᵢ; m | molecule numbers; molecular weight | | 32, 466 | |
+| ν | molecules formed (+) or used (−) | none | 32, 470 | ν_i |
+| C | number fraction n_i/Σn ("Concentration") | none | 32, 481 | mole fraction |
+| K | product Π C^ν at equilibrium | none | 32, 489 | |
+| Q₀ | p. 494: heat taken in by a reaction; p. 499: heat of fusion of one molecule | | 32, 494 | two uses |
+| q₀ | heat of fusion of 1 g | cal/g | ZPC 579 | |
+| M, M₀ | molecular weight (H₂ = 2) | | ZPC 579 | |
+| T, T norm. | molecular freezing lowering (NOT a temperature) | K per (g per 100 g)/M | ZPC 579 | |
+| i | "Zersetzungskoeffizient" | none | ZPC 580 | van 't Hoff's i |
+| R | 828·10⁵, then set to 1 | | 32, 479 | |
+
+### Dates and issue dates (contents pages opened, IMG)
+
+| Text | Dateline | Printed in | Issued |
+|---|---|---|---|
+| Planck, Zweite Abhandlung (Ann. 31) | Kiel, Februar 1887 | No. 6 of 1887 (item metadata) | not found |
+| Arrhenius, innere Reibung, ZPC 1, 285 | Graz, 20 April 1887 | Heft 6 | "Ausgegeben am 4. Juli 1887" |
+| Planck, Dritte Abhandlung (Ann. 32) | Kiel, Juli 1887 | No. 11 of 1887 (first page of the number: "1887. No 11.") | no day or month found on the scan's first leaves |
+| van 't Hoff, ZPC 1, 481 | Amsterdam, September 1887 | Heft 9 | 21 October 1887 |
+| Planck, ZPC 1, 577 | Kiel, Oktober 1887 | Heft 11 u. 12 | "Ausgegeben am 27. Dezember 1887" |
+| Arrhenius, Dissociation, ZPC 1, 631 | (dissociation task) | Heft 11 u. 12 | 27 December 1887 |
+| Arrhenius, rate paper, ZPC 4, 226 | Leipzig, Juli 1889 | Heft 2 | "Ausgegeben am 20. August 1889" |
+
+The October paper calls the Dritte Abhandlung "kürzlich erschienen" (p. 578), so No. 11 was out before Planck finished the October paper. A closing date per number of Annalen vols. 31 and 32 was tried once (first leaves of vol. 32 No. 9): no contents page there; gap.
+
+Contents pages: ZPC 1 pp. IV–VI, ZPC 4 pp. III–IV. So Planck's paper of October 1887 and Arrhenius's dissociation paper appeared in the same double number. Arrhenius's rate paper appeared in the same number as Nernst's "Die elektromotorische Wirksamkeit der Jonen" (ZPC 4, 129).
+
+Against Arrhenius 1887: Planck's Dritte (July 1887) is after Arrhenius's presentation to the Swedish Academy of 8 June 1887 (lives report, from Arrhenius's 1892 statement) and before the print of 27 December 1887. No document shows that Planck had seen the 8 June paper or the May 1887 British Association circular; Planck wrote in 1892 that the circular was unknown to him when the Dritte was finished (`ch30-lives.md`, section "No tie found / not proved").
+
+## 4. Page maps
+
+## 4A. Page map, Arrhenius 1889 (all pages read on the image)
+
+### Introduction, p. 226
+
+The rate of reactions caused by electrolytes is closely connected with their conductivity. Proportionality was assumed (his own memoir of 1884, "Bihang der Stockholmer Akad. 8, Nr. 14, S. 60") and found approximately by Ostwald ("Journ. f. prakt. Ch. (2) 30, 95. 1884; Lehrbuch 2, 823. 1887"), but it does not hold strictly. The difficulty that he names: on addition of neutral salts the rate can rise "obgleich die Anzahl der wirksamen Jonen abnimmt" (although the number of active ions falls). The subject of the paper is this question for the inversion of cane sugar. The temperature law of section 1 is the first step, not the announced subject. Access: IMG, p. 226 (leaf 239).
+
+### p. 227: formula (1)
+
+Quote (IMG, leaf 240): "Die Geschwindigkeiten der bisher in dieser Beziehung untersuchten Reaktionen werden sehr stark durch steigende Temperatur befördert. Diejenigen, welche bei gewöhnlicher Temperatur untersucht sind, sind einer Relation unterworfen von der Form:"
+
+[p227-1] ρ_{t1} = ρ_{t0} · e^{A·(T1−T0) : T0·T1}   (his (1))
+
+"wo ρ_{t1} und ρ_{t0} die Reaktionsgeschwindigkeiten bei zwei Temperaturen t₁ und t₀, A eine Konstante, und T₀ resp. T₁ die absoluten Temperaturen sind. Ich will zuerst an Beispielen zeigen, wie genau sich diese Formel der Wirklichkeit anpasst, um nachher eine Auslegung der wahrscheinlichen physikalischen Bedeutung der Formel zu geben."
+
+Translation by the agent: "The speeds of the reactions examined in this respect up to now are very strongly promoted by rising temperature. Those that were examined at ordinary temperature obey a relation of the form (1), where ρ_{t1} and ρ_{t0} are the reaction speeds at two temperatures t₁ and t₀, A is a constant, and T₀ and T₁ are the absolute temperatures. I will first show by examples how closely this formula fits reality, and then give an interpretation of the probable physical meaning of the formula."
+
+Status: an empirical form at this point (label: regularity, tested on data of other persons). Equivalent: ln ρ = const − A/T, so d ln ρ/dT = A/T². This is van 't Hoff's form (29.181) with B = 0. "Four reactions" were examined at low temperature (p. 227); three more at higher temperature (p. 229). The four columns are t; ρ beob.; ρ ber.₁ from (1); ρ ber.₂ from "verschiedenen von den Experimentatoren versuchten empirischen Formeln". Bracketed values of ber.₁ "haben als Ausgangspunkte für die Berechnung gedient": A is fixed by two of the data points, not by a fit to all.
+
+The tables are in section 6 of this report.
+
+### pp. 229–230: judgement on the fit
+
+p. 229: for set 5 "van't Hoff schon gezeigt, dass er durch Formel (1) repräsentiert werden kann". Sets 6 and 7 "schliessen sich besser einer exponentiellen Formel an" (IMG).
+
+p. 230 (IMG, leaf 243): "Zwei (Nr. 6 und 7) von den bei höheren Temperaturen gemachten Untersuchungsreihen (von Schwab) stimmen nicht besonders gut mit den Forderungen der Formel (1) überein. Es ist aber hierbei in Betracht zu ziehen, dass die Versuche bei höherer Temperatur in Bezug auf Genauigkeit in keiner Weise mit denjenigen bei niederer Temperatur verglichen werden können." Reasons that he gives: poorer thermometers at high temperature ("ein Fehler von 1° des Thermometers ... bewirkt eine Ungenauigkeit in der Reaktionsgeschwindigkeit von zwischen 10% und 15%"), sealed tubes held in a bath ("vermutlich"), solubility of the glass, secondary reactions above 100° (van 't Hoff, p. 112).
+
+Quote (IMG, leaf 243): "Der hauptsächliche Beweis für die Anwendbarkeit dieser Formel wird von den beiden sehr ausgedehnten Reihen von Hood und Warder gegeben, in welchen beiden Fällen die Formel (1) besser die Versuchsdaten wiedergiebt, als die eigens dazu erfundenen empirischen Formeln. Auch die Versuche über Inversion des Rohrzuckers von Spohr (und Urech) stimmen damit gut überein. Die Versuche von Hecht und Conrad lassen sich wohl besser durch eine einfache Exponentialformel darstellen, sind aber nicht mit der Formel (1) unvereinbar."
+
+Translation by the agent: "The chief proof that this formula is applicable is given by the two very extensive series of Hood and Warder, in both of which formula (1) renders the experimental data better than the empirical formulas invented for them. The experiments of Spohr (and Urech) on the inversion of cane sugar also agree well with it. The experiments of Hecht and Conrad can probably be represented better by a simple exponential formula, but are not incompatible with formula (1)."
+
+Test by this agent (rms of ln(observed/calculated)): Hood 0.0092 for (1) against 0.0229 for Hood's formula: confirmed. Warder 0.0246 for (1) against 0.0228 for Warder's formula: NOT confirmed; Warder's own formula fits as well or a little better on his 15 rows. Note: Warder's formula has more free constants than (1).
+
+### pp. 230–231: van 't Hoff's form, and why it decides nothing
+
+p. 231 (IMG, leaf 244). Equilibrium of A, B, E, D: [p231-2] k͵·C_A·C_B = k͵͵·C_E·C_D (his (2)). Then "nach van't Hoff": [p231-3] d log_nat k͵/dT − d log_nat k͵͵/dT = q/2T² (his (3)), "eine Formel, welche aus der mechanischen Wärmetheorie und van't Hoffs Gesetz abgeleitet werden kann". Then the quoted sentence of van 't Hoff in German and [p231-4] d log_nat k/dT = A/T² + B (his (4)). The argument on B is proved in chapter 29 §29.4; do not repeat the proof. Its sentences (IMG): "Es ist aber leicht einzusehen, dass B eine beliebige Funktion von F(T), von der Temperatur, sein könnte, und man aus (4) (3) bekommen würde, wenn F(T) nur für die beiden zu reziproken Reaktionen gehörigen k (k͵ und k͵͵) gleich wäre. Ich bin daher der Ansicht, dass man in dieser Weise keine bestimmte Lösung des Problems bekommt, da ja F(T) ganz beliebig sein kann." And: "Man kann daher nicht weiter kommen, ohne eine neue Hypothese einzuführen, welche gewissermassen eine Umschreibung der gefundenen Thatsachen ist." (translation by the agent: "One cannot get further, therefore, without introducing a new hypothesis, which is to a certain extent a paraphrase of the facts found.")
+
+About B: he says nothing else. He does not say that B is zero in nature. He says that B could be any function and so (4) is not determined by (3).
+
+### pp. 231–232: collisions and viscosity excluded
+
+The rate rises "um etwa 10% bis 15%" per degree at ordinary temperature. Speeds of gas molecules change "nur um etwa 1/6 %" per degree, and the collision frequency in the same ratio. Check: v ∝ √T gives d ln v/dT = 1/(2T) = 0.17 % at 298 K. So 1/6 % is correct; the collision count does not explain 10–15 %. Viscosity: "die mit steigender Temperatur abnehmende innere Reibung ... denn die innere Reibung nimmt nur um etwa 2% pro Grad zu" (IMG, leaf 245): the two halves of the sentence disagree in sign (falls / "nimmt zu"). Record as printed; the sense is that the change is only about 2 % per degree.
+
+Second argument (p. 232): most physical quantities change by about the same absolute amount per degree at 0° and at 50°; the absolute increase of the rate per degree is at 6° about twice that at 0°, at 12° four times, at 30° "etwa dreissig (2⁵) mal". Check: doubling per 6° gives 2⁵ = 32 at 30°, and 2^{1/6} − 1 = 12 % per degree. Consistent.
+
+Third step (pp. 232–233): a similarly large change of rate is known from the addition of neutral salt to a weak base or acid (his paper, "diese Zeitschr. 2, 290. 1888"), where the cause is a fall of the number of free ions. So: could the rise come from a strong increase, with temperature, of "die wirklich reagierenden Körper"?
+
+### pp. 232–234: "active" cane sugar (the hypothesis, step by step)
+
+Access: IMG, leaves 245–247.
+
+1. One real reactant is the H ion of the acid. Its amount at fixed acid content changes very little with temperature; for strong acids "nimmt sie etwas (ungefähr um 0·05% pro Grad bei 25°) ab" (from his paper, this Zeitschrift 4, 99. 1889). So the H ion cannot be the cause (p. 233).
+2. So the other real reactant is not cane sugar (its amount does not change with temperature) but "ein anderer hypothetischer Körper ..., welcher aus Rohrzucker wieder entsteht, sobald er durch die Inversion beseitigt wird" (p. 233).
+3. Quote (p. 233, IMG): "Dieser hypothetische Körper, nennen wir ihn „aktiven Rohrzucker“, muss mit zunehmender Temperatur sehr schnell zunehmen (um etwa 12 Prozent pro Grad) auf Kosten des gewöhnlichen „inaktiven“ Rohrzuckers. Er muss also unter Wärmeverbrauch (von q Calorien) aus Rohrzucker sich bilden."
+4. Assumption "also nehmen wir an": the absolute amount is "verschwindend klein" against the inactive sugar at all temperatures used, so M_i does not depend on temperature. Reason that he gives: sugar solutions do not change their properties much on heating.
+5. At fixed temperature the rate is about proportional to the amount of sugar, so M_a is about proportional to M_i: [p233-6] M_a = k·M_i (his (6)). From the form of (6): one molecule of inactive gives one of active, "entweder durch Umlagerung der Atome oder durch Eintritt von Wasser" (water is in constant amount, so it does not appear).
+6. [p234-7] d log.nat k/dT = q/2T² (his (7)), with k = M_a/M_i. This is van 't Hoff's equilibrium law with 2 cal/(mol·K) for R. Integrated (q constant): k_{t1} = k_{t0} e^{q(T1−T0):2T0T1}.
+7. "Nehmen wir weiter an, dass die Reaktionsgeschwindigkeit nur proportional den Mengen von wirksamen Körpern ist, so wird für konstante Menge von wirksamer Säure auch die Reaktionsgeschwindigkeit (ρ) einer ähnlichen Gleichung unterworfen sein:" ρ_{t1} = ρ_{t0} e^{q(T1−T0):2T0T1}, "welche Gleichung wir oben als Gleichung (1) gegeben ... haben. (Die Konstante A in (1) ist gleich q/2)."
+8. Two non-conductors (Hecht and Conrad): q + r in the exponent. Small deviations: A, "die halbe Umsetzungswärme von der aktiven Modifikation in die inaktive", is in general a function of temperature, constant only to first approximation.
+
+**Why A = q/2.** The exponent of the integral of q/(RT²) is q/R · (1/T0 − 1/T1). With R = 2 cal/(mol·K), q/R = q/2 kelvin. With R = 1.987, q = 1.987·A cal/mol. Hence for inversion (A = 12820): q = 25,640 cal by the paper's R = 2 (25,474 cal with 1.987).
+
+**What the argument assumes** (list of the agent): (a) a species M_a exists; (b) it is in equilibrium with M_i during the reaction; (c) M_a ≪ M_i; (d) van 't Hoff's equilibrium law holds for this pair in solution, with q constant; (e) rate = c·M_a·[H], with c INDEPENDENT OF TEMPERATURE; (f) [H] independent of temperature; (g) water constant. Assumption (e) carries the result and is the one stated least: it is inside the words "nur proportional den Mengen von wirksamen Körpern". If c has a factor T^n or e^{−b/T}, then A ≠ q/2. No measurement in the paper determines M_a or q apart from the rate itself. So A = q/2 is not a test of the hypothesis (p. 231: he calls such a hypothesis "gewissermassen eine Umschreibung der gefundenen Thatsachen").
+
+Words not in the paper: "activation energy", "Aktivierungswärme", "Boltzmann", "E", the letter for a frequency factor. Read on all 23 pages. The words that are printed: "aktiven Rohrzucker" (p. 233), "aktiven Modifikation" (p. 234), "Aktivirung des Rohrzuckers durch das Jon Br" (p. 247, about the effect of ions on the amount of active sugar, not about temperature).
+
+### pp. 234–237: section 2, non-conductors
+
+Access IMG, leaves 247–250. His own experiments, made like those of Ostwald and Spohr, at about 52.5° and 39.5°; 10 cm³ drawn and cooled to 18° (rate falls to about 1/100 resp. 1/15); all liquids 10 g cane sugar in 100 cm³; amounts in gram-molecules per litre; each value is the mean of three rates from four determinations of inverted sugar; error of the mean "etwa ein Prozent" (p. 235). 0.1 degree changes the rate by 1.2 to 1.4 per cent (p. 235); parallel runs with and without the additive were made to cancel this.
+
+Table p. 236, temperature 53.8 (ρ in units of 10⁻⁴ per minute):
+
+| solution | ρ | rise in % | per equivalent |
+|---|---|---|---|
+| 1/200-mol. HCl | 17.7 | — | — |
+| + 0.6-mol. Methylalkohol | 17.8 | + 0.6 | 1.0 |
+| + 0.45-mol. Äthylalkohol | 17.7 | ± 0.0 | 0.0 |
+| + 0.35-mol. Aceton | 18.3 | + 3.4 | 10.0 |
+| + 0.18-mol. Quecksilberchlorid | 18.0 | + 1.7 | 5.0 |
+
+Recomputed: rises 0.56, 0.00, 3.39, 1.69 %. Per equivalent: 3.4/0.35 = 9.7 (printed 10.0); 1.7/(0.18·2) = 4.7 (printed 5.0). Rounding. HgCl2 counts 2 equivalents per molecule; per molecule it is 9.4 %, which the text calls the same value as acetone.
+
+Footnote p. 236 prints "1·67.10⁻⁴" for the seconds factor; footnote p. 238 prints "1·67.10⁻⁶". 10⁻⁴/60 = 1.67·10⁻⁶. The p. 236 exponent is a misprint.
+
+pp. 236–237, weak acids added to 0.05-n strong acid (their own dissociation is pushed back). Example (p. 236): 29.8 rises to 32.5 with 0.4-n formic acid; dissociated part gives 1.1; so 30.9 without the undissociated molecules; the difference 32.5 − 30.9 is ascribed to undissociated HCOOH. (The text of the example says HCl; the table row is HNO3. Record as printed.)
+
+Table p. 237 (columns Temp.; ρ; Korr.; Erhöhung in Proz.; pr. Äq.):
+
+| solution | Temp. | ρ | Korr. | % | per eq. |
+|---|---|---|---|---|---|
+| 0.05-n. HNO3 | 39.3 | 29.8 | — | — | — |
+| + 0.4-n. Ameisensäure | " | 32.5 | 1.1 | 5.3 | 13.2 |
+| + 0.77-n. Bernsteinsäure | " | 32.5 | 0.4 | 7.7 | 9.9 |
+| + 0.4-n. Essigsäure | " | 31.3 | 0.1 | 4.7 | 11.7 |
+| + 0.4-n. Propionsäure | " | 31.0 | 0.1 | 3.7 | 9.2 |
+| + 0.3-n. Buttersäure | " | 30.5 | 0.1 | 2.0 | 6.7 |
+| 0.05-n. HNO3 | 39.5 | 29.9 | — | — | — |
+| + 0.88-n. Essigsäure | " | 32.6 | 0.2 | 8.3 | 9.5 |
+| + 1.76-n. " | " | 36.4 | 0.4 | 20.3 | 11.4 |
+| 0.05-n. HCl | 39.6 | 31.6 | — | — | — |
+| + 1.2-n. Methylalkohol | " | 32.1 | — | 1.7 | 1.4 |
+| + 2.4-n. " | " | 31.6 | — | 0 | ±0 |
+
+Recomputed: the % column follows as (ρ − ρ₀ − Korr)/ρ₀ within 0.1 (formic 5.37, succinic 7.72, acetic 4.70, propionic 3.69, butyric 2.01, acetic 8.36 and 20.40, methanol 1.58). Assumption stated (p. 237): effect proportional to the amount of non-conductor. Result (p. 237): the effect of non-conductors rarely exceeds 10 % per equivalent in a litre; for alcohols nearly zero.
+
+### pp. 237–244: section 3, neutral salts
+
+Access IMG, leaves 250–257. The fall of the dissociation of the acid on addition of a salt is computed from his paper (ZPC 2, 286, 1888) and from conductivity. Prediction of simple proportionality with [H]: rate falls. Observation: rate RISES. Example (p. 238): 29.9 (0.05-n HNO3, 39.5°) rises to 33.9 with 0.4-n KNO3; dissociation falls by 8.9 %; expected 29.9 × 0.911 = 27.2; 33.9 = 1.25 × 27.2; so the rise is 25 %. Recomputed: 27.24; 1.246. Column "E. für 0.4-n." = rise × 0.4/x for an x-normal salt. Alkali from the glass spoiled the first three weeks of runs with dilute acid; he left them out (pp. 238–239).
+
+Table p. 239, HBr with KBr at 52.5°:
+
+| solution | ρ | Proz. Erhöh. | E. für 0.4-n. |
+|---|---|---|---|
+| 0.0005 HBr | 1.34 | — | — |
+| + 0.005 KBr | 1.37 | 3 | 240 |
+| + 0.01 KBr | 1.39 | 5 | 200 |
+| 0.002 HBr | 6.12 | — | — |
+| + 0.005 KBr | 6.10 | 0.2 | 16 |
+| + 0.05 KBr | 6.20 | 5 | 40 |
+| + 0.15 KBr | 6.41 | 13 | 35 |
+| 0.01 HBr | 31.9 | — | — |
+| + 0.025 KBr | 32.2 | 3 | 48 |
+| + 0.1 KBr | 33.9 | 11 | 44 |
+| + 0.4 KBr | 38.5 | 33 | 33 |
+
+Comparison (39.4° and 25°):
+
+| solution | ρ | Proz. | E. 0.4-n. |
+|---|---|---|---|
+| 0.05 HBr | 30.6 | — | — |
+| + 0.4 KBr | 38.2 | 36 | 36 |
+| 0.1 HBr (Spohr, J. pr. Ch. (2) 33, 270, 1886) | 3.73 | — | — |
+| + 0.5 KBr | 4.79 | 39 | 32 |
+
+The "Proz." column contains the correction for the lower dissociation (raw ratios are lower, e.g. 6.10/6.12 < 1 against printed +0.2). The corrections per row are not printed, so the column cannot be recomputed. The column E recomputes from the % column (31.2 against 32 in the last row; rounding of 39).
+
+Conclusions (p. 239): small amounts of salt act much more strongly at large dilution of the acid; at higher concentration the effect is nearly proportional to the salt, and 0.4-n KBr has the same effect on 0.01-, 0.05- and 0.1-n HBr within the errors.
+
+p. 240, NH4NO3 on 0.05 HNO3 at 39.5°: 30.1; +0.2: 31.8, 13.1 %, 26; +0.7: 36.8, 42.6 %, 24. Another series: 26 % for 0.4-n (checks: 26.2 and 24.3). The temperature has little effect on the salt action: 33, 36, 32 % at 52.5°, 39.4°, 25°. Spohr had concluded a small decrease with temperature; Arrhenius ascribes it to experimental error.
+
+Table p. 240 (t; ρ; Proz. Erh.), additive 0.4-normal (bivalent salts 0.2-molar):
+
+| acid | salt | t | ρ | % |
+|---|---|---|---|---|
+| 0.05 HCl | — | 39.5 | 31.9 | — |
+| | NaCl | " | 36.8 | 25.3 |
+| | LiCl | " | 36.9 | 26.4 |
+| | NH4Cl | " | 37.0 | 26.4 |
+| | KCl | " | 36.4 | 24.4 |
+| | 0.2 CaCl2 | " | 37.5 | 26.9 |
+| 0.05 HCl | — | 39.6 | 32.0 | — |
+| | 0.2 SrCl2 | " | 36.2 | 20.1 |
+| | 0.2 BaCl2 | " | 36.6 | 22.2 |
+| | 0.2 MgCl2 | " | 37.5 | 26.5 |
+| 0.05 HNO3 | — | 39.5 | 29.9 | — |
+| | KNO3 | " | 33.9 | 24.6 |
+| | NaNO3 | " | 34.0 | 25.0 |
+| | NH4NO3 | " | 34.3 | 26.1 |
+| p. 241: 0.05 HBr | — | 39.4 | 30.6 | — |
+| | 0.4 KBr | " | 38.2 | 35.5 |
+| 0.034 HJ | — | " | 20.6 | — |
+| | 0.4 KJ | " | 25.3 | 35 |
+
+The printed % implies a fall of dissociation of 5.8 to 9.0 % per salt (computed by the agent from ρ and %); the paper prints it only for KNO3 (8.9 %).
+
+p. 241: electrolytes act much more strongly than non-electrolytes (least 20 % for SrCl2 against at most 5 % for 0.4-n formic acid). "Dieser Umstand zeigt, dass die Jonen eine ausserordentlich viel kräftigere Einwirkung ausüben, als die nicht dissociierten Teile." Conjecture: the salt action is additive over the ions. SrCl2 is about 20 % less dissociated; ×1.2 gives 24 against 36 (check: 24.1).
+
+p. 242, Spohr's figures (ZPC 2, 198, 1888) reduced to constant volume, against his own values scaled to 0.25-n:
+
+| salt | Spohr | from the figures above |
+|---|---|---|
+| 0.25 LiCl | 13 | 16 |
+| 0.25 NaCl | 16 | 16 |
+| 0.25 KCl | 12 | 15 |
+| 0.125 CaCl2 | 14 | 17 |
+| 0.125 SrCl2 | 12 | 13 |
+| 0.125 BaCl2 | 10 | 14 |
+| 0.125 MgCl2 | 14 | 16 |
+
+Recomputed from p. 240 (× 0.25/0.4): 16.5, 15.8, 15.3, 16.8, 12.6, 13.9, 16.6. All within rounding (MgCl2 16.6 printed 16).
+
+pp. 242–244: reading of the salt effect. The ratio of active to inactive sugar depends on the solvent; a salt raises the active amount (about 25 % for 0.4-n NaCl). Argument (p. 243) that the salt leaves the heat of conversion unchanged: μ₂₅ = k₂₅M₂₅ and μ′₂₅ = k′₂₅M′₂₅ (the same at 50°); all M equal; μ′ = αμ at both temperatures (α = 1.36 for KBr); so k′₅₀/k₅₀ = k′₂₅/k₂₅ = α and d log k : dT = d log k′ : dT. The step is exact if α is the same at both temperatures; the data give 33, 36, 32 %, so it holds within the errors only. (In p. 243 the letters k, M are those of (6), not of p. 231.)
+
+### pp. 244–248: section 4, rates of the acids
+
+Access IMG, leaves 257–261. An acid acts twice: its H ions invert, and its ions raise the amount of active sugar. Ostwald's data (J. pr. Ch. (2) 31, 307, 1885), 25°: 0.5-n and 0.1-n HNO3 rates 6.07 : 1, amounts of dissociated H 4.64 : 1; ratio 6.07/4.64 = 1.308 (30.8 %). HCl 0.1: 3.34, 0.5: 20.5, 32.0 %; HBr 0.1: 3.36, 0.5: 22.34, 45 %. Recomputed with the same 4.64: 30.8, 32.3, 43.3 %; the ratio of dissociated H for HBr is not printed, so 45 cannot be checked. Differences acid minus K salt: 30.8 − 24.6 = 6.2; 32 − 24.4 = 7.6; 45 − 35.5 = 9.5; he calls these equal within the errors.
+
+p. 245: ρ = k·f(x)·x. Nitric acid at 25° (Ostwald; x after Kohlrausch):
+
+| concentration | 0.5 | (0.108) | 0.1 | 0.01 |
+|---|---|---|---|---|
+| x | 0.424 | (0.01) | 0.0917 | 0.00966 |
+| ρ | 20.09 | (3.64) | 3.31 | 0.317 |
+| f(x) = ρ/(x·36.4) | 1.298 | (1.00) | 0.992 | 0.902 |
+
+The entry "(0·01)" is a misprint of 0.1 (text: x = 0.1 is 0.108-normal HNO3; 3.64/(0.1·36.4) = 1.00). Recomputed first column 1.302 (printed 1.298). Footnote: Ostwald's figures × 2.30·10⁻⁴ (minutes) or 3.83·10⁻⁶ (seconds).
+
+p. 246: from HBr at 52.5°: concentration 0.01, 0.002, 0.0005; x (0.00966 ref), 0.00956, 0.00194, 0.000485; ρ (32.2), 31.9, 6.12, 1.34; f (0.902), 0.902, 0.853, 0.747 (recomputed 0.903, 0.854, 0.748). Interpolated table: x = 0.4, 0.2, 0.1, 0.05, 0.01, 0.005, 0.002, 0.001, 0.0005; f = 1.29, 1.10, 1.00, 0.95, 0.90, 0.88, 0.85, 0.80, 0.75. Formula at 25°, 10 g sugar in 100 cm³: ρ = 36.4·x·f(x).
+
+Table p. 246 (Konz.; ρ beob.; ρ ber.):
+HCl 0.5 20.5 20.1; 0.1 3.34 3.41; 0.01 0.317 0.318. HBr 0.5 22.3 22.2; 0.1 3.41 3.50; 0.01 0.318 0.324. H2SO4 0.25 10.7 11.1; 0.05 2.08 2.09; 0.005 0.265 0.256. HCOOH 0.5 0.332 0.345; 0.1 0.135 0.134; 0.01 0.0372 0.0360. CH3COOH 0.5 0.1005 0.1005; 0.1 0.0430 0.0409. C2H5COOH 0.5 0.0771 0.0750; 0.1 0.0341 0.0325; 0.01 0.0097 0.0095. C3H7COOH 0.5 0.0791 0.0749; 0.1 0.0362 0.0355; 0.01 0.0100 0.0095. C2H4(COOH)2 0.25 0.121 0.128; 0.05 0.0536 0.0531; 0.005 0.0202 0.0190.
+Check: 23 pairs; largest |calc − obs| 5.9 %; rms 3.3 %. x of each solution is not printed, so ρ ber. cannot be recomputed.
+
+p. 247: the six observations on HNO3 and dilute HBr agree "selbstverständlich" because f was built from them. For 0.5-n HBr a correction: (KBr − KNO3 at 0.4-n) = 10.9 %, so at 0.5-n 0.136; f = 1.298 + 0.136 = 1.434. Word printed: "Aktivirung des Rohrzuckers durch das Jon Br". Corrections for undissociated weak acid at 0.5-n: HCOOH 0.066, CH3COOH 0.059, C2H5COOH 0.046, C3H7COOH 0.034, C2H4(COOH)2 0.05 (= per-equivalent values of p. 237 × 0.5); at 0.1-n one fifth.
+
+pp. 247–248: conclusions: the hypothesis of an active cane sugar, reached from the temperature effect, also serves for the other facts; the deviation from proportionality between dissociated hydrogen and rate is explained. Signature p. 248.
+
+Persons named in the whole paper and their class (Arrhenius as A): Hood, Warder, Urech, Spohr, Hecht, Conrad, Schwab, Kohlrausch: use of work. Ostwald: use of work; method of experiment taken from Ostwald and Spohr. van 't Hoff: use of work and judgement in print (praise: "In seiner berühmten Arbeit", p. 230; limit of (4), p. 231). Spohr: a judgement in print on temperature dependence of the salt effect (p. 240).
+
+## Paper B1: Planck, Zeitschrift für physikalische Chemie 1 (1887)
+
+### Head (all IMG)
+- Title (p. 577, leaf 582): "Über die molekulare Konstitution verdünnter Lösungen. Von Max Planck."
+- *Z. phys. Chem.* 1, pp. 577–582; first and last page seen. Leaf = page + 5.
+- Dateline (p. 582, leaf 587): "Kiel, Oktober 1887."
+- Date of reading, receipt date: none printed.
+- Scan: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1
+
+### Page map (all six pages IMG)
+
+**p. 577.** Opening: "Es ist in neuerer Zeit mehrfach darauf hingewiesen worden, dass die Frage nach der Konstitution der Moleküle gelöster Stoffe in verdünnten Lösungen ihre Beantwortung finden könne durch die Beobachtung der Dampfspannung beziehungsweise des Gefrierpunkts solcher Lösungen, insbesondere dass die konstatierten Abweichungen von dem Gesetze der molekularen Dampfdruck- oder Gefrierpunktserniedrigung in gewissem Zusammenhang stehen mit einer chemischen Veränderung (Zersetzung) der Moleküle des gelösten Stoffes". No names at "mehrfach darauf hingewiesen". Footnote 1 is by the EDITOR, not by Planck: "Vgl. indessen J. H. van't Hoff, diese Zeitschr. S. 496 und die S. 481 angeführten älteren Schriften desselben Verfassers. Der Herausgeber W. O." Footnote 2: "Raoult, Compt. rend. 95, 1030. 1882." Raoult's definition: molecular lowering = molecular weight × lowering for 1 part by weight in 100 parts of solvent.
+
+**p. 578.** Raoult's values (two per solvent): acetic acid 39 or 19; formic 28 or 14; benzene 47 to 51 or 25; nitrobenzene 68 or 34; water "entweder 33 bis 43, meistens gegen 37 (ausnahmsweise 50) oder 17 bis 20, im Mittel 18·5". Raoult calls the larger number "normal" and explains the smaller by double molecules. Planck: Raoult gives no reason for this choice. A rational answer is in the theory of solutions from the two laws of the mechanical theory of heat, "die ich in einer kürzlich erschienenen Abhandlung entwickelt habe", footnote: "Planck, Wied. Ann. 32, p. 499, 1887. Ich beziehe mich um so ausdrücklicher auf jene Abhandlung, weil sonst die hier gezogenen Schlussfolgerungen wohl allzu gewagt erscheinen dürften. Übrigens ersehe ich aus dem 9. Heft dieser Zeitschr., das mir kurz nach der Absendung dieser Arbeit zuging, dass van't Hoff, von anderen Betrachtungen ausgehend, einen ganz ähnlichen Satz entwickelt hat (p. 497) und auch zu ähnlichen Schlussfolgerungen hinneigt (p. 501)."
+Translation by the agent: "I refer the more expressly to that memoir because otherwise the conclusions drawn here might well seem too daring. Moreover I see from the 9th number of this journal, which reached me shortly after this work had been sent off, that van't Hoff, starting from other considerations, has developed a quite similar proposition (p. 497) and also inclines to similar conclusions (p. 501)."
+
+**p. 579.** The proposition, taken from Wied. Ann. 32 (not derived here). n = "die Zahl der wirklich vorhandenen (gleichartigen oder ungleichartigen) Moleküle des gelösten Stoffes"; n₀ molecules of solvent; ϑ₀, ϑ absolute freezing temperatures of solvent and solution; Q₀ "die mechanisch gemessene Schmelzwärme eines Moleküls des Lösungsmittels":
+
+[p579-1] ϑ₀ − ϑ = (ϑ₀²/Q₀)·(n/n₀).
+
+Molecular weight here is the mass that as a perfect gas in volume 1 at temperature 1 exerts pressure 1 (so the gas constant is 1 in these units); H₂ = 242·10⁻¹⁰ in cm-g-s-°C. With M₀ the ordinary molecular weight (H₂ = 2) and q₀ the heat of fusion of 1 g in calories: Q₀ = q₀·42800·981·(M₀/2)·242·10⁻¹⁰ = q₀M₀/1·97. Recomputed 1.968. Raoult's molecular lowering:
+
+[p579-2] T = M(ϑ₀ − ϑ) = 1·97·(ϑ₀²/q₀)·(nM)/(n₀M₀).
+
+**p. 580.** nM is the mass of the dissolved substance only if each molecule has the normal weight M. In general the mass is nM/i, "wobei die Zahl i einen Massstab für den Grad der Zersetzung der gelösten Moleküle bildet": i = 1 normal; i = 2 if each molecule splits in two; i = ½ for double molecules. With nM/i : n₀M₀ = 1 : 100:
+
+T = 0·0197·(ϑ₀²/q₀)·i; (I) T norm. = 0·0197·ϑ₀²/q₀; (Ia) T/T norm. = i.
+
+Heats of fusion: Pettersson, "Journ. f. pr. Chem. 24, 129, 293. 1881" (not opened by this agent).
+
+**p. 581.** Table (column heads: Lösungsmittel | ϑ₀ | q₀ | T norm. | T):
+
+| solvent | ϑ₀ | q₀ | T norm. | T (Raoult) | recomputed T norm. |
+|---|---|---|---|---|---|
+| Essigsäure | 290·2 | 44·34 | 37·5 | 36—40; 19 | 37.42 |
+| Ameisensäure | 281·9 | 58·44 | 26·8 | 28; 14 | 26.79 |
+| Benzol | 278·4 | 29·09 | 52·5 | 47—51; 25 | 52.49 |
+| Nitrobenzol | 278·7 | 22·30 | 68·7 | 68; 34 | 68.62 |
+| Wasser | 273·4 | 79·58 | 18·5 | 33—43; 17—20 | 18.50 |
+
+Script `planck_zpc.py` (PASS). Acetic and nitrobenzene differ by 0.1 (arithmetic of the print); no effect on the argument. ϑ₀ of water is printed 273·4 (the modern value is 273.15; with it T norm. changes by 0.2 %).
+
+His conclusion (p. 581, IMG): "Während jedoch für die ersten 4 Lösungsmittel, in Übereinstimmung mit der Annahme von Raoult, der grössere der beiden Werte von T den normalen darstellt, ist beim Wasser gerade das Umgekehrte der Fall. Hier behalten die Stoffe, welche die molekulare Gefrierpunktserniedrigung 18·5 liefern, ihr Molekulargewicht in der Lösung bei, während für die übrigen i nahe = 2 wird; d. h. sie erleiden in der Lösung eine Zersetzung, indem sich jedes Molekül in 2 spaltet." And: "In wässerigen Lösungen dagegen erleiden im Gegensatz zu Raoults Annahme die meisten mineralischen Stoffe eine Zersetzung, deren Grad durch den Wert von i bestimmt wird. Für die gelösten Barium- und Strontiumchlorüre fand Raoult z. B. die molekulare Gefrierpunktserniedrigung T ungefähr = 50. Daraus folgt i nahezu = 3, d. h. die Molekülzahl ist in der Lösung nahezu verdreifacht." (50/18.5 = 2.70.)
+Translation by the agent: "In aqueous solutions, however, contrary to Raoult's assumption, most mineral substances undergo a decomposition whose degree is fixed by the value of i. For dissolved barium and strontium chloride Raoult found for example T about 50. From this follows i nearly 3, that is, the number of molecules in the solution is nearly tripled."
+Also: where i is not an integer or its reciprocal, "muss man eine unvollständige Zersetzung resp. Verbindung der Moleküle in der Lösung annehmen"; some deviations may come from solutions that were not dilute enough.
+
+**pp. 581–582.** The chief basis of the whole derivation is "dass sich beim Gefrieren das Lösungsmittel in reinem Zustand aus der Lösung abscheidet". i is identical with the i of van't Hoff ("Lois de l'équilibre chimique, Stockholm 1886"), "nur mit dem Unterschiede, dass ihre physikalische Bedeutung dort eine etwas andere ist". If the substance enters a reaction with i molecules instead of 1, "tritt daher die Zahl i von selber in den Exponenten der Guldberg-Waageschen Formel ein", and van't Hoff's special modification of that law is not needed. A purely physical process such as freezing gives "einen wesentlichen Einblick in die chemische Konstitution einer Lösung"; the vapour pressure can be used in the same way. The paper ends without a mention of conductivity.
+
+### The questions
+- **Split molecules: yes.** Words as above (p. 581), with Raoult's freezing data as the evidence.
+- **Ions, charge, electrolysis, conductivity:** none of the words "Ion", "Elektrolyt", "Leitfähigkeit", "elektrisch" occurs on pp. 577–582 (six pages read on the image).
+- **Arrhenius:** not named. **van 't Hoff:** named by Planck twice (p. 578 footnote, p. 582) and by the editor Ostwald (p. 577 footnote). **Raoult, Pettersson, Guldberg-Waage:** named.
+- **What he does not say:** into what the molecules split. For a 1:1 salt i = 2 and for BaCl₂ i ≈ 3 fit ions, but Planck prints no such statement here.
+
+OCR search of the djvu text from the title to the dateline: no "Jon", "Ion", "lektrol", "Leitf", "Arrhenius"; "Raoult" and "van't Hoff" occur.
+
+## Paper B2: Planck 1887, Zweite Abhandlung (dissociation of GASES)
+
+### Head (all 15 pages IMG)
+- Title (p. 189, leaf 44): "II. *Ueber das Princip der Vermehrung der Entropie; von Max Planck.* Zweite Abhandlung. Gesetze der Dissociation gasförmiger Verbindungen."
+- Annalen der Physik und Chemie (Wiedemann), vol. 31 = "N. F. XXXI" (signature line p. 193), pp. 189–203. Dateline p. 203: "Kiel, Februar 1887." Item: issue 6 of 1887.
+- Scan: https://archive.org/details/sim_annalen-der-physik_1887_31_6 ; leaf = page − 145.
+- The "Nachtrag" at the top of p. 189, dated "Phys. Inst. d. Univ. Strassburg. Februar 1887", belongs to the preceding article by another author, not to Planck.
+- **Flag: this memoir treats gas dissociation only.** No solution, salt, electrolyte or ion occurs on pp. 189–203. The general law for dilute solutions is in the Dritte Abhandlung.
+
+**Planck's own erratum (p. 189, footnote 1, IMG), for chapter 31:** "Leider ist dort p. 570 in der letzten Gleichung, und p. 578 in der letzten Gleichung ein Fehler stehen geblieben, indem das ϑ jedesmal in den Nenner gehört. Das Uebrige bleibt ungeändert." ("dort" = Wied. Ann. 30, the Erste Abhandlung: in the last equation of p. 570 and of p. 578 the ϑ belongs in the denominator; translation by the agent.)
+
+### Page map (IMG)
+
+**pp. 189–191.** A "naked" (nackte) reaction of the first memoir has components of fixed composition. A gas that dissociates into gases forms one body whose composition changes, so there is no fixed dissociation pressure. Principle used: every change that occurs in nature raises the total entropy. Entropy S = M·s, s a function of ϑ, p and the degree of decomposition μ (mass of products in unit mass of the whole).
+
+**pp. 191–193.** δS = M[(δu + pδv)/ϑ + (∂s/∂μ)_{u,v} δμ]. No energy from outside: δu + pδv = 0, so δS = M(∂s/∂μ)_{u,v}δμ. Assumption (p. 192): the products and the undecomposed gas form "ein rein mechanisches Gemenge", whose mixing does no work; then entropy, energy and pressure add, each part taken as if alone in the whole volume (cited: Planck, Wied. Ann. 19, p. 367, 1883). Index 1 = products, 2 = undecomposed gas:
+(1) s = μs₁ + (1−μ)s₂; (2) u = μu₁ + (1−μ)u₂; (3) p = p₁ + p₂; (4) v = μv₁ = (1−μ)v₂.
+With w = ϑs − u − pv: (∂s/∂μ)_{u,v} = (w₁ − w₂)/ϑ. Equilibrium:
+(5) w₁ = w₂.
+**pp. 194–195.** With ∂w/∂ϑ = s, ∂w/∂p = −v (cited: Clausius, Mechanische Wärmetheorie, 2nd ed. p. 215, Gl. (30), 1876):
+(6) (s₁ − s₂)dϑ = v₁dp₁ − v₂dp₂; (7) μ = v₂/(v₁+v₂).
+At constant ϑ: dp₁ : dp₂ = 1/v₁ : 1/v₂.
+
+**pp. 195–197, perfect gases.** v₂ = Rϑ/p₂; v₁ = nRϑ/p₁, where the decomposition multiplies the number of molecules by n (may be a fraction: 3/2 for 2H₂O into 2H₂ + O₂). (8) μ = p₁/(p₁ + np₂); (9) v = (Rϑ/p)[1 + (n−1)μ].
+Assumption (p. 196), which he calls "der sehr einfachen, aber vielleicht nicht genau richtigen Annahme": the atomic heat does not change, so both sides have the same c_v per unit mass (footnote: A. Naumann, Thermochemie p. 76, 1882, would modify it). Then u₁ − u₂ = u₀ (constant) and
+s₁ − s₂ = (n−1)R log ϑ − R(n log p₁ − log p₂) + s₀.
+(5) gives, with log a = n log n + (n−1) − s₀/R and log b = u₀/R:
+
+(10) (1−μ)[1+(n−1)μ]^{n−1}/μⁿ = a·(b^{1/ϑ}/ϑ^{n−1})·p^{n−1};
+(11) (1−μ)/μⁿ = a·b^{1/ϑ}·(R/v)^{n−1}.
+
+a and b "durch den Versuch bestimmt werden".
+
+**pp. 197–200, n = 1 (hydrogen iodide).** (1−μ)/μ = a·b^{1/ϑ}; μ = 1/(1 + a b^{1/ϑ}). μ does not depend on pressure; μ → 1/(1+a) at high ϑ. From Lemoine (Ann. chim. phys. (5) 12, 183, 1877): μ = 0,19 at 350°, 0,24 at 440° ("noch einigermassen unsicher"); with absolute zero −273°: ¹⁰log a = 0,6075 − 1, ¹⁰log b = 636,8; limit μ = 0,71. Recomputed: 0.190, 0.240, 0.712. Hautefeuille (C. R. 64, 608, 704, 1867) saw more decomposition at higher pressure; Planck follows Lemoine's criticism of that result.
+
+**p. 200, n = 2** (N₂O₄, I₂, C₅H₁₁Br, PCl₅; Naumann, Thermochemie p. 115 ff.): (12) μ = 1/√(1 + (a b^{1/ϑ}/ϑ)·p). Falls with pressure, μ → 1 as p → 0 (footnote: confirmed by L. Troost, C. R. 86, pp. 332 and 1395, 1878). No temperature is specially "the decomposition temperature".
+
+**p. 201.** For constant volume prints (1−μ)/μ² = a b^{1/ϑ}·R/v and μ = 2/(1 + √(1 + (4ab^{1/ϑ}/ϑ)·(R/v))). **Slip (misprint or author's error: the page does not decide):** the ϑ under 4ab^{1/ϑ} must not be there (the root of the equation just above is 2/(1+√(1+4ab^{1/ϑ}R/v))).
+
+**pp. 201–203, two tables.** Data: H. Sainte-Claire Deville and L. Troost, C. R. 64, p. 240, 1867 (747–764 mm; degrees of decomposition computed from vapour densities by Naumann, l. c. p. 117). Constants from two rows (26,7° and 100,1°): ¹⁰log a = 0,4210 − 9, ¹⁰log b = 2869; p = 755,5 mm; ϑ = 273,4 + t.
+
+| t | μ calc. | μ obs. | obs.−calc. |
+|---|---|---|---|
+| 26,7 | 0,1996 | 0,1996 | 0 |
+| 35,4 | 0,2711 | 0,2565 | −0,0146 |
+| 39,8 | 0,3131 | 0,2923 | −0,0208 |
+| 49,6 | 0,4187 | 0,4004 | −0,0183 |
+| 60,2 | 0,5441 | 0,5284 | −0,0157 |
+| 70,0 | 0,6575 | 0,6557 | −0,0018 |
+| 80,6 | 0,7633 | 0,7661 | +0,0028 |
+| 90,0 | 0,8361 | 0,8483 | +0,0122 |
+| 100,1 | 0,8922 | 0,8922 | 0 |
+| 111,3 | 0,9331 | 0,9267 | −0,0064 |
+| 121,5 | 0,9566 | 0,9623 | +0,0057 |
+| 135,0 | 0,9751 | 0,9869 | +0,0118 |
+
+(The text on p. 201 gives 0,8923 for 100,1°.) At 101 mm and 22,5°: formula 0,428, Naumann observed 0,390. Near condensation the formula fails.
+
+Iodine vapour (Fr. Meier and Crafts, Chem. Ber. 13, 851–873, 1880; Naumann p. 120); ¹⁰log a = 0,6306 − 4, ¹⁰log b = 6380, p = 727,7 mm, ϑ = 273 + t:
+
+| t | 855 | 940 | 1043 | 1275 | 1390 | 1468 | 1600 | 2000 |
+|---|---|---|---|---|---|---|---|---|
+| μ calc. | 0,089 | 0,145 | 0,238 | 0,523 | 0,662 | 0,740 | 0,838 | 0,959 |
+| μ obs. | 0,086 | 0,145 | 0,250 | 0,505 | 0,662 | 0,731 | — | — |
+
+Script `planck_gas.py` (PASS): every calculated μ reproduces within 0.0003; (10) and (12) follow from (5). Uncertainty: Planck gives none; the fit uses two of the observations as anchors.
+
+## Paper B3: Planck 1887, Dritte Abhandlung (general conditions; dilute solutions)
+
+### Head
+- Title (p. 462, leaf 125, IMG): "VII. *Ueber das Princip der Vermehrung der Entropie; von Max Planck.* Dritte Abhandlung. Gesetze des Eintritts beliebiger thermodynamischer und chemischer Reactionen."
+- Annalen der Physik und Chemie (Wiedemann), vol. 32 = "N. F. XXXII" (signature line p. 465), pp. 462–503. Item: issue 11 of 1887.
+- Scan: https://archive.org/details/sim_annalen-der-physik_1887_32_11 ; leaf = page − 337.
+
+### Page map, pp. 462–475 (IMG)
+
+**pp. 462–464, introduction.** The first section gives the fundamental equations: "ihr Inhalt deckt sich der Sache nach vollständig mit der schon vor Jahren von J. W. Gibbs gegebenen, leider noch viel zu wenig gekannten Theorie" (footnote: Trans. Conn. Acad. 3, p. 108, 343, 1874/78). The other two sections apply them to gas mixtures and dilute solutions and confirm on the whole the affinity theory of Guldberg and Waage; the many apparent deviations "die bekanntlich vor kurzem van't Hoff veranlasst haben, jener Theorie eine wesentlich modificirte Gestalt zu geben" are discussed. Persons on priority: Clausius (1865), A. Horstmann (Lieb. Ann. 170, p. 192, 1873) "das Verdienst, das Princip zum ersten mal für die Gesetze chemischer Erscheinungen ... verwerthet zu haben", Gibbs, P. Duhem (Le potentiel thermodynamique, 1886; Planck criticizes Duhem's restriction of the principle, p. 464).
+
+**pp. 465–468, the system.** Common (absolute) temperature ϑ and pressure p. Homogeneous bodies; a body of variable composition is described by molecular numbers: n m, n₁m₁, n₂m₂, … ; bodies separated by "+" (Ostwald's type notation for solid, liquid, gas: Lehrbuch 2, p. 28, 1886).
+Entropy principle with a surrounding medium: ΣδS + δσ > 0, δσ = −δQ/ϑ, and by the first law δQ = Σ(δU + pδV).
+
+**p. 469.** Hence Σ(δS − (δU + pδV)/ϑ) > 0. The δϑ and δp coefficients vanish because dS = (dU + pdV)/ϑ at fixed composition. Definition: Φ = S − (U + p·V)/ϑ (footnote: the first two memoirs used W = ϑ·Φ). Inequality: Σ (∂Φ/∂n)δn + (∂Φ/∂n₁)δn₁ + … > 0. (Modern reading: Φ = −G/T.)
+
+**p. 470.** Equilibrium: ΣΦ is a maximum for all virtual δn. With δn : δn₁ : … = ν : ν₁ : …, ν the smallest whole numbers, positive for substances formed.
+
+**p. 471.** Examples of ν for reactions, solution of a salt, melting, evaporation.
+
+**p. 472.** **(I) Σ ν·∂Φ/∂n + ν₁·∂Φ/∂n₁ + ν₂·∂Φ/∂n₂ + … = 0**, summed over all bodies; one equation for each independent reaction. He says (I) contains all that any reversible cycle could give, so it replaces the method of cycles. (This is the sentence at issue against van't Hoff's method.)
+
+**p. 473.** ∂Φ/∂ϑ = (U + pV)/ϑ², ∂Φ/∂p = −V/ϑ.
+
+**pp. 474–475, bodies of constant composition.** Φ = n·φ, φ = s − (u + pv)/ϑ per molecular weight; the body's term is ν·φ(ϑ, p), independent of its mass (Guldberg and Waage: constant active mass of a solid). **(II) νφ + ν′φ′ + ν″φ″ + … = 0.** A definite equilibrium pressure for each temperature (Debray, C. R. 64, p. 603, 1867, CaCO₃).
+
+### Page map, pp. 476–503 (IMG)
+
+**pp. 476–478, naked reactions.** Water and vapour: φ = φ′ (the laws of saturated vapour; footnote p. 476 says that Helmholtz, Wied. Ann. 30, p. 402, 1887, states a different law by "eine unrichtige Anwendung der Lehre von der freien Energie"). Differentiating (II) gives (p. 477) (νu + ν′u′ + …) + p(νv + ν′v′ + …) = ϑ·(dp/dϑ)·(νv + ν′v′ + …) (Clausius, Pogg. Ann. 79, p. 368, 1850; Horstmann, Berl. Ber. 2, p. 137, 1869). van't Hoff's transition temperature is the neutral temperature at atmospheric pressure.
+
+**pp. 478–484, perfect gas mixtures.** Mixing does no internal work; partial pressure π; (p. 479) π·v = R·ϑ, R = 828·10⁵ (cm-g-s-°C, H₂ = 2); he then chooses the unit of molecular weight so that R = 1 (H₂ = 2 : 828·10⁵ = 242·10⁻¹⁰). U = Σn(cϑ + h); s = (c+1) log ϑ − log p − log C + k with C = n/(n + n₁ + …) (p. 481). Φ = Σn[(c+1)(log ϑ − 1) − log p − log C + k − h/ϑ]. With constant atomic heat Σνc = 0 (p. 482). Result (p. 483):
+(III) Σν log C = log k₀ + (log h₀)/ϑ + ν₀ log(ϑ/p); (IIIa) C^ν·C₁^{ν₁}·… = k₀·h₀^{1/ϑ}·(ϑ/p)^{ν₀}, ν₀ = Σν, −log h₀ = Σνh, log k₀ = Σν(k−1).
+"Das Gesetz ist natürlich unabhängig von jeglicher atomistischen Hypothese". pp. 483–485: HI, N₂O₄ (same result as Gibbs, Boltzmann, van der Waals; experiments of E. and L. Natanson deviate; he follows Ostwald, Lehrb. 2, p. 734), two coupled reactions of HI, H₂, I₂, I.
+
+**pp. 485–489, dilute solutions (section IV).** Assumption (p. 485): "die Anzahl der Molecüle des Lösungsmittels sehr gross ist gegen die Zahl der Molecüle der gelösten Stoffe, und diese Annahme ist die nothwendige, aber auch hinreichende Bedingung". Step 1 (p. 486): U = nu + n₁u₁ + …, V = nv + n₁v₁ + …, linear in the molecule numbers; test: further dilution gives no heat and no contraction. Step 2 (p. 487): at fixed composition dS = (dU + pdV)/ϑ, so S = Σnᵢ(sᵢ + Nᵢ), Nᵢ depending only on the numbers. Step 3 (pp. 487–488): N does not depend on ϑ, p; raise ϑ and lower p with the numbers fixed until solvent and solutes are all perfect gases ("da durch gehörige Zunahme der Temperatur und Abnahme des Druckes der Verband der Molecüle untereinander beliebig gelockert werden kann"), whether or not that state can be reached in an experiment; comparison with the gas formula gives Nᵢ = −log Cᵢ. So S = n(s − log C) + n₁(s₁ − log C₁) + …. Step 4 (p. 489): with φ = s − (u+pv)/ϑ, Φ = Σnᵢ(φᵢ − log Cᵢ), ∂Φ/∂nᵢ = φᵢ − log Cᵢ.
+(IV) Σ(ν log C + ν₁ log C₁ + …) = Σ(νφ + ν₁φ₁ + …) = log K; (IVa) Π C^ν·C₁^{ν₁}·… = K.
+
+**pp. 489–493, comparison with Guldberg and Waage.** K₂CO₃/K₂SO₄ with solid BaCO₃, BaSO₄: n₁/n₂ = K. Differences (pp. 490–492): C is the number fraction, not the mass per volume; C is counted in molecules, not equivalents; the solvent's own C appears; K = Π e^{νφ}.
+
+**pp. 493–495, K(ϑ, p).** ∂ log K/∂ϑ = Q₀/ϑ², Q₀ the heat taken in at constant ϑ and p ("Dies ist die von van't Hoff für den Einfluss der Temperatur aufgestellte Gleichung", Lois de l'équilibre chimique, Stockholm 1886). ∂ log K/∂p = −V₀/ϑ ("In dieser Allgemeinheit dürfte sie noch nicht abgeleitet worden sein").
+
+**pp. 495–497, vapour pressure.** System nH₂O, n₁m₁ + n′H₂O(vapour); ν = −1, ν₁ = 0, ν′ = 1: −log C = −φ + φ′, so n₁/n = φ − φ′. Expand about p₀ (where φ₀ = φ₀′), ∂φ/∂p = −v/ϑ: n₁/n = (p₀ − p)(v₀′ − v₀)/ϑ. Neglect v₀, set v₀′ = ϑ/p₀:
+(p₀ − p)/p₀ = n₁/n.
+For 1 part salt in 100 of water, n₁/n = 1/(5,6·m₁): (p₀−p)/p₀·m₁·5,6 = 1. van't Hoff (l. c. p. 22) has the constant i in place of 1.
+
+**pp. 497–499, freezing point.** ν = −1, ν₁ = 0, ν′ = 1 (ice): −log C = n₁/n = φ′ − φ. Expand about ϑ₀, ∂φ/∂ϑ = (u + pv)/ϑ²: n₁/n = (ϑ−ϑ₀)[(u₀′−u₀) + p(v₀′−v)]/ϑ₀², and the bracket is minus the heat of fusion Q₀ of one molecule:
+n₁/n = (ϑ₀ − ϑ)·Q₀/ϑ₀².
+(This is [p579-1] of the Z. phys. Chem. paper.) Numbers (p. 499): ϑ₀ = 273, heat of fusion 80 cal/g, J = 42800, g = 981, M = 18: Q₀ = 80·42800·981·18 : (828·10⁵), n₁/n = (ϑ₀−ϑ) : 102, and (ϑ₀−ϑ)·m₁/18,2 = 1. Recomputed: Q₀ = 730.2; ϑ₀²/Q₀ = 102.1; 102/5,6 = 18.2 (with 100/18 = 5.556 instead of 5,6 it is 18.4).
+
+**pp. 499–501, the deviations.** Wüllner, Rüdorff, de Coppet, chiefly Raoult (no numbers printed here). Not explained by insufficient dilution for most salts. van't Hoff replaced Guldberg–Waage with a law containing i. Planck: his two assumptions (entropy principle; every substance can be brought into the perfect-gas state where Avogadro holds) are too basic to give up. Quote (p. 501): "Jede scheinbare Abweichung von der Theorie ist ein Anzeichen dafür, dass die Molecüle des Salzes in der Lösung nicht diejenigen sind, die man gemeiniglich als solche betrachtet, sondern dass das Salz in der Lösung eine chemische Veränderung erfahren hat."
+
+**p. 502.** With molecules of several kinds: (p₀−p)/p₀ = (ϑ₀−ϑ)/102 = (n₁+n₂+n₃+…)/n. "Diese Formel beansprucht genaue numerische Gültigkeit, sie ergibt für die meisten Stoffe eine grössere Molecülzahl als die gewöhnlich angenommene, d. h. eine theilweise oder vollkommene chemische Zersetzung der Stoffe in der Lösung."
+
+**pp. 502–503, the end (dateline "Kiel, Juli 1887.").** He knows no fact against it; some observations speak for it: "(die verhältnissmässig starken Affinitäten verdünnter Lösungen, die an die Eigenschaften des status nascendi erinnern, die leichte Zersetzbarkeit durch die schwächsten galvanischen Ströme, die Erscheinungen der inneren Reibung) gerade dafür zu sprechen, dass in allen verdünnten Lösungen eine mehr oder minder vollkommene Zersetzung der Molecüle der gelösten Stoffe statt hat. Diese Auffassung schliesst sich übrigens gut den von L. Meyer¹), W. Ostwald²), S. Arrhenius³) über die Beschaffenheit der Molecüle gelöster Stoffe entwickelten Ansichten an, indem sie nur noch um einen Schritt weitergeht und die Stufe des Zersetzungsgrades numerisch feststellt."
+Footnotes (p. 503): "1) L. Meyer, Moderne Theorien d. Chemie. p. 327. 2) W. Ostwald, l. c. 1. p. 817. 3) S. Arrhenius, Zeitschr. f. phys. Chemie. 1. p. 297. 1887. Mém. de l'Acad. de sc. de Suède. 6. Juni 1883. 4) van't Hoff, l. c. p. 14."
+Translation by the agent: "This conception agrees well, moreover, with the views developed by L. Meyer, W. Ostwald, S. Arrhenius on the nature of the molecules of dissolved substances, in that it only goes one step further and fixes the degree of the decomposition numerically."
+Last sentence: "Jedenfalls steht soviel fest, dass die Annahme des von uns hier abgeleiteten Gesetzes die einzige Möglichkeit bietet, um die bisher als die solidesten Grundlagen der Forschung erkannten und bewährten allgemeinen Principien der Thermodynamik mit den Ergebnissen der Erfahrung in Einklang zu bringen."
+
+OCR search of the djvu text of pp. 462–503 for Jon, Ion, lektrol, Leitf, Arrhenius, Raoult, van't Hoff: no Jon/Ion/lektrol/Leitf; Arrhenius twice (body and footnote, pp. 502–503); Raoult once (p. 500). The same search of pp. 189–203 (Ann. 31): no hit.
+
+**Flag F-P1.** The Dritte Abhandlung NAMES Arrhenius (p. 503, footnote 3, text "S. Arrhenius"). "Planck does not name Arrhenius" is true of the Z. phys. Chem. paper of October 1887 and false for the Annalen memoir of July 1887, on which that paper rests. Planck does not print "Ion", a charge or Raoult's numbers in the Dritte; he does name decomposition by galvanic currents.
+
+### What Planck's footnote 3 points to (opened on the image)
+
+S. Arrhenius, "Über die innere Reibung verdünnter wässeriger Lösungen", Z. phys. Chem. 1 (1887) 285–298; dated "Graz, den 20. April 1887." (p. 298). Scan sim_zeitschrift_physikalische_chemie_1887_1, leaf = page + 5. Pages 285, 297, 298 IMG; the other pages not read.
+
+p. 297 (IMG, leaf 302), the cited page: "Die aktiven Moleküle sind so konstituiert, dass ihre Jonen dem von der Clausius-Williamsonschen Hypothese geforderten freien Bewegungszustande genügen, oder mit anderen Worten, die aktiven Moleküle sind faktisch als dissociiert anzusehen." And: "aktive (d. h. in Jonen gespaltete) Moleküle"; and: "Da nach den in meiner zitierten Arbeit niedergelegten Anschauungen alle Salze in äusserster Verdünnung in lauter aktive Moleküle zerfallen".
+Translation by the agent: "The active molecules are so constituted that their ions satisfy the state of free motion required by the Clausius–Williamson hypothesis; in other words, the active molecules are in fact to be regarded as dissociated." / "active (that is, split into ions) molecules" / "Since, according to the views set down in my work cited, all salts in extreme dilution break up entirely into active molecules".
+The "zitierte Arbeit" is the memoir of the Swedish Academy, 6 June 1883, printed 1884 (footnote 1, p. 297), which Planck also cites.
+
+p. 298 adds a note on priority of Kreichgauer (Brit. Ass. Report 1886, p. 387).
+
+**Consequence (agent).** In July 1887 Planck cited, by name and page, a printed statement of April 1887 by Arrhenius that the active molecules are split into ions. Planck's derivation does not use it: the equations of pp. 468–502 take nothing from Arrhenius, and no conductivity datum enters. So "independent" holds for the method and the evidence (freezing and vapour pressure against conductivity) and does not hold for "Planck did not know or did not name Arrhenius". The document does not show when Planck first read the page, nor whether it moved Planck to the conclusion.
+
+## 5. Chains of the result ids
+
+Symbols of the modern text: T absolute temperature; R gas constant; k rate coefficient; E_a ≡ RT²·d ln k/dT (the modern definition of the activation energy; the word is not in Arrhenius 1889).
+
+### E:Arrhenius:R5: the rate formula
+
+Chain in the paper: (1) van 't Hoff's equilibrium law for k′/k″ (p. 231, his (3); proof in ch. 29 §29.4); (2) equilibrium fixes only the difference of the two temperature coefficients, a common function F(T) stays free (p. 231); (3) so the law of one rate needs a new input; the input of the paper is first empirical (p. 227, formula (1), seven reactions in eight tables) and then the hypothesis of R6 (pp. 232–234). Gap: (1) is not derived; it is a regularity plus a hypothesis. Label for the book: **measured finding** (tables, section 6) and **model of the time** (hypothesis), not theorem.
+
+What the data support: ln ρ against 1/T is linear within the errors for Hood, Warder, Urech (except two rows), Spohr, Schwab's set 5. It is NOT for sets 4, 6, 7: a quadratic fit of ln ρ in 1000/T gives coefficients 2.43 ± 0.55, 6.24 ± 0.68, 3.74 ± 0.27 (all convex; script `modern_chains.py`; set 7 without its uncertain "15 environ" row: without it the coefficient is 2.68 ± 0.48). Arrhenius ascribes the misfit of 6 and 7 to experimental error (p. 230); the data alone cannot decide between that and a real curvature.
+
+### E:Arrhenius:R6: "active" cane sugar
+
+Chain (pages in section 4): H ions change too little with T (p. 233) → the other reactant is a hypothetical body formed from sugar with uptake of heat q (p. 233) → assumption: it is vanishingly small in amount (p. 233) → M_a = k·M_i (6) → van 't Hoff: d ln k/dT = q/(2T²) (7) → assumption: rate ∝ amounts of active bodies only → formula (1) with A = q/2.
+
+Modern proof, each assumption named.
+1. **A1** Species I (ordinary) and A (active), I ⇌ A, fast against the later step. Then [A]/[I] = K = exp(ΔS/R − ΔH/(RT)).
+2. **A2** ΔH and ΔS independent of T.
+3. **A3** A + H⁺ → products with rate coefficient k₂: rate = k₂[A][H⁺].
+4. **A4** K ≪ 1, so [I] ≈ total sugar S. Then rate = k₂K·[S][H⁺]: k_obs = k₂K.
+5. d ln k_obs/dT = d ln k₂/dT + ΔH/(RT²). So E_a = ΔH + RT²·d ln k₂/dT.
+6. **A5** (the hidden one) k₂ independent of T. Then, and only then, E_a = ΔH, that is A = ΔH/R; with R = 2 cal/(mol·K), A = q/2.
+If k₂ = c·Tⁿ·exp(−E₂/(RT)), then E_a = ΔH + E₂ + nRT: the measured slope does not give the heat of the activation step. Without A4: k_obs = k₂K/(1+K) and d ln K-part = ΔH/(RT²(1+K)): ln k is not linear in 1/T. (Script checks 1 and 2.)
+
+For inversion: A = 12820 K (Spohr) gives q = 25,640 cal/mol with R = 2 and 25,474 cal/mol with R = 1.987.
+
+### What exp(−E/RT) does and does not follow from (modern, agent)
+
+- **Follows** (exact, canonical ensemble): the relative weight of one state of energy ε above another is exp(−ε/kT). Hence equilibrium constants carry exp(−ΔH/RT) (with constant ΔH, ΔS).
+- **Does not follow**: that a rate is c·exp(−E/RT) with c and E constant. Exact statement (usually named after Tolman; the name is from memory, not checked): let states of energy E_i, weight g_i, react with coefficient k_i that does not depend on T, and keep thermal populations. Then k(T) = Σ g_i k_i e^{−βE_i}/Q(β), β = 1/(k_B T), Q = Σ g_i e^{−βE_i}. Differentiate: −d ln k/dβ = [Σ g_i k_i E_i e^{−βE_i}/Σ g_i k_i e^{−βE_i}] − [Σ g_i E_i e^{−βE_i}/Q] = ⟨E⟩_reacting − ⟨E⟩_all. So the activation energy per molecule is a difference of two mean energies, each a function of T in general. (Script check 4.)
+- The fraction of molecules with translational energy above E₀ is NOT exp(−E₀/kT) in three dimensions: it is erfc(√x) + 2√(x/π)·e^{−x}, x = E₀/kT; ratio to e^{−x} is 1.56, 2.76, 5.17 at x = 1, 5, 20 (check 5).
+- **Example, ln k not linear in 1/T:** two parallel channels, k = a₁e^{−E₁x} + a₂e^{−E₂x} (x = 1/(RT)): d² ln k/dx² = w(1−w)(E₁−E₂)² ≥ 0, w the share of channel 1. The plot is convex (check 3).
+
+### E:Planck:R2: dissolved molecules are split (from freezing points)
+
+Chain in the Dritte and in the Z. phys. Chem. paper:
+1. Entropy principle with a reservoir: Σ δS − δQ/ϑ > 0, δQ = Σ(δU + pδV) (p. 468).
+2. Φ = S − (U+pV)/ϑ; equilibrium: Φ maximal at fixed ϑ, p: (I) Σν ∂Φ/∂n = 0 (pp. 469–472). Modern: Φ = −G/ϑ, (I) is Σν_i μ_i = 0.
+3. **P1** dilute: n_solvent ≫ all n_i; U and V linear in the n_i (pp. 485–486).
+4. S = Σ n_i(s_i(ϑ,p) + N_i); **P2** N_i found by taking the system, at fixed numbers, to high ϑ and low p until it is a perfect-gas mixture: N_i = −log C_i (pp. 487–488). **P3** perfect gases mix without work and Avogadro holds (p. 479).
+5. ∂Φ/∂n_i = φ_i − log C_i (p. 489; check 6).
+6. **P4** ice is pure solvent. (I) for one molecule freezing: n₁/n = φ′ − φ; expand about ϑ₀: n₁/n = (ϑ₀−ϑ)Q₀/ϑ₀² (p. 499), with **P5** ϑ₀−ϑ small.
+7. **P6** the only unknown is the number of molecules: replace n₁ by n₁+n₂+… = i·(nominal number) (pp. 501–502). Data: Raoult's molecular lowering for water, 37 against 18.5 → i ≈ 2 (Z. phys. Chem. p. 581).
+
+**Gaps.** (a) Step 4: that N_i keeps its value needs the linear forms of step 3 along the whole path from the liquid to the gas; a path that crosses a phase change or leaves the dilute form is not covered. Planck states that reachability by experiment does not matter (p. 488) but proves nothing about the path. (b) P6 excludes other causes of an abnormal lowering (solvent bound by the solute, non-ideality at the measured concentrations, mixed crystals); he names insufficient dilution and pure ice (Z. phys. Chem. pp. 581–582). (c) Nothing says what the parts are.
+
+**Modern proof (copyable).**
+(i) Assume a solution of N_w solvent molecules and N_s solute particles, N_s ≪ N_w, solute particles not interacting with each other. Each solute particle then has a partition function proportional to the volume, V ≈ N_w v: Z = Z_w(N_w)·(N_w v q(T))^{N_s}/N_s!.
+(ii) G = −k_BT ln Z + pV, with Stirling: G = N_w g_w(T,p) + N_s g_s(T,p) + k_BT (N_s ln(N_s/N_w) − N_s).
+(iii) μ_w = ∂G/∂N_w = g_w − k_BT·N_s/N_w.
+(iv) Equilibrium with pure ice: μ_ice(T) = μ_w(T). Put g_w(T) − μ_ice(T) = Δ(T), Δ(T₀) = 0, dΔ/dT = −(s_liq − s_ice) = −L/T₀ per molecule.
+(v) −(L/T₀)(T − T₀) = k_BT₀·N_s/N_w, so T₀ − T = (k_BT₀²/L)·(N_s/N_w).
+(vi) If each dissolved formula unit gives i particles, N_s = i·N_salt: T₀ − T is i times the value for unsplit molecules. In the exact ideal-solution form −ln x_w = (L/k_B)(1/T − 1/T₀), x_s = 1 − x_w; to first order x_s = L(T₀−T)/(k_B T₀²) (check 7).
+Uncertainty of i from one freezing point: i absorbs non-ideality; for salts at the concentrations of the time it is not an integer. (Later theory, 1923, is outside the book.)
+
+## 6. Measured findings, Arrhenius 1889: the eight tables
+
+Count: seven numbered reactions in eight tables (3a and 3b are one reaction by two observers). "8 data sets" of step 5 is the count of tables. Set 4 (Hecht and Conrad) is in the paper and was missing from the task list.
+
+Measurement equation: ρ is the rate coefficient as each author reduced it (units differ from table to table; Arrhenius rescales). Who measured: the last column of the head of each table. Who averaged: the experimenters; Études states that each value is the mean of six observations (pp. 112, 114) or three to six (p. 113). Who computed ber.1: Arrhenius. ber.2: the experimenter's or van 't Hoff's empirical formula. Inference: ln ρ is linear in 1/T within the errors. Uncertainty: the paper gives none for the tables. All residuals and least-squares values below are the agent's.
+
+Columns: t (°C) and ρ beob., ρ ber.1, ρ ber.2 as printed; "agent" = formula (1) with the printed t0, ρ0, A and T = t + 273; residual = 100·(beob − ber.1)/ber.1.
+
+### 1. Kaliumchlorat on ferrous sulphate with sulphuric acid (p. 227)
+
+Citation as printed: Hood, Phil. Mag. (5) 20, 1885. Measured by: Hood. Constants as printed: t0 = 14; ρ0 = 1.46; A = 7695. Empirical formula as printed: ρ_t = ρ_10 · (1·093)^{t−10}.
+
+| t | ρ beob. | ρ ber.1 | ρ ber.2 | agent (1) | resid. % |
+|---|---|---|---|---|---|
+| 10 | 1.0 | 1.0 | 1.0 | 0.9995 | +0.0 |
+| 12 | 1.21 | 1.21 | 1.19 | 1.21 | +0.0 |
+| 14 | 1.46 | (1.46) | 1.43 | 1.46 | +0.0 |
+| 16 | 1.73 | 1.76 | 1.7 | 1.758 | -1.7 |
+| 18 | 2.11 | 2.11 | 2.04 | 2.111 | +0.0 |
+| 20 | 2.51 | 2.54 | 2.43 | 2.528 | -1.2 |
+| 22 | 2.96 | 3.02 | 2.91 | 3.021 | -2.0 |
+| 24 | 3.59 | 3.62 | 3.47 | 3.601 | -0.8 |
+| 28 | 5.08 | (5.08) | 4.96 | 5.081 | +0.0 |
+| 30 | 6.04 | 6.04 | 5.92 | 6.015 | +0.0 |
+| 32 | 7.15 | 7.11 | 7.07 | 7.105 | +0.6 |
+
+A from the two bracketed points (14°, 28°): 7694 (printed 7695). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 7716 ± 31 (one standard error). rms of ln(beob/ber.1): 0.0092. rms of ln(beob/ber.2): 0.0229.
+
+### 2. Natronlauge on ethyl acetate (saponification) (p. 227–228)
+
+Citation as printed: Warder, Berl. Ber., 14, 1365 (1881). Measured by: Warder. Constants as printed: t0 = 7.2; ρ0 = 1.92; A = 5579. Empirical formula as printed: (7·5 + ρ)(62·5 − τ) = 521·4.
+
+| t | ρ beob. | ρ ber.1 | ρ ber.2 | agent (1) | resid. % |
+|---|---|---|---|---|---|
+| 3.6 | 1.42 | 1.48 | 1.35 | 1.482 | -4.1 |
+| 5.5 | 1.68 | 1.7 | 1.64 | 1.7 | -1.2 |
+| 7.2 | 1.92 | (1.92) | 1.93 | 1.92 | +0.0 |
+| 11.0 | 2.56 | 2.51 | 2.63 | 2.506 | +2.0 |
+| 12.7 | 2.87 | 2.82 | 2.97 | 2.817 | +1.8 |
+| 19.3 | 4.57 | 4.38 | 4.57 | 4.378 | +4.3 |
+| 20.9 | 4.99 | 4.86 | 5.03 | 4.857 | +2.7 |
+| 23.6 | 6.01 | 5.78 | 5.91 | 5.773 | +4.0 |
+| 27.0 | 7.24 | 7.16 | 7.19 | 7.145 | +1.1 |
+| 28.4 | 8.03 | 7.81 | 7.79 | 7.79 | +2.8 |
+| 30.4 | 8.88 | 8.82 | 8.74 | 8.801 | +0.7 |
+| 32.9 | 9.87 | 10.24 | 10.11 | 10.23 | -3.6 |
+| 34.0 | 10.92 | (10.92) | 10.79 | 10.92 | +0.0 |
+| 35.0 | 11.69 | 11.6 | 11.46 | 11.58 | +0.8 |
+| 37.7 | 13.41 | 13.59 | 13.52 | 13.56 | -1.3 |
+
+A from the two bracketed points (7.2°, 34.0°): 5579 (printed 5579). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 5602 ± 51 (one standard error). rms of ln(beob/ber.1): 0.0246. rms of ln(beob/ber.2): 0.0228.
+
+### 3a. Inversion of cane sugar (p. 228)
+
+Citation as printed: Urech, Berl. Ber. 16, 765; 17, 2175 (1884). Measured by: Urech. Constants as printed: t0 = 10; ρ0 = 0.217; A = 12800.
+
+| t | ρ beob. | ρ ber.1 | agent (1) | resid. % |
+|---|---|---|---|---|
+| 1 | 0.434 [sic] | 0.491 [sic] | 0.04912 | -11.6 |
+| 10 | 0.217 | (0.217) | 0.217 | +0.0 |
+| 20 | 1.0 | 1.01 | 1.016 | -1.0 |
+| 30 | 4.3 | (4.3) | 4.296 | +0.0 |
+| 40 | 14.6 | 16.5 | 16.56 | -11.5 |
+
+A from the two bracketed points (10°, 30°): 12804 (printed 12800). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 12804 ± 211 (one standard error). rms of ln(beob/ber.1): 0.0778.
+
+### 3b. Inversion of cane sugar (p. 228)
+
+Citation as printed: Spohr, diese Zeitschr., 2, 195 (1888). Measured by: Spohr. Constants as printed: t0 = 25; ρ0 = 9.67; A = 12820.
+
+| t | ρ beob. | ρ ber.1 | agent (1) | resid. % |
+|---|---|---|---|---|
+| 25 | 9.67 | (9.67) | 9.67 | +0.0 |
+| 40 | 73.4 | 75.7 | 76 | -3.0 |
+| 45 | 139 | 144 | 144.7 | -3.5 |
+| 50 | 268 | (268) | 270.1 | +0.0 |
+| 55 | 491 | 491 | 494.6 | +0.0 |
+
+A from the two bracketed points (25°, 50°): 12790 (printed 12820). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 12794 ± 87 (one standard error). rms of ln(beob/ber.1): 0.0210.
+
+### 4. Ethyl alcoholate on methyl iodide (p. 228–229)
+
+Citation as printed: Hecht und Conrad, diese Zeitschrift 3, 473 (1889). Measured by: Hecht and Conrad. Constants as printed: t0 = 6; ρ0 = 354; A = 9850. Empirical formula as printed: ρ_t = 0·001671 · 10^{0·0524 t}.
+
+| t | ρ beob. | ρ ber.1 | ρ ber.2 | agent (1) | resid. % |
+|---|---|---|---|---|---|
+| 0 | 168 | 163 | 167 | 162.9 | +3.1 |
+| 6 | 354 | (354) | 345 | 354 | +0.0 |
+| 12 | 735 | 745 | 711 | 744.4 | -1.3 |
+| 18 | 1463 | 1519 | 1466 | 1518 | -3.7 |
+| 24 | 3010 | (3010) | 3024 | 3008 | +0.0 |
+| 30 | 6250 | 5807 | 6237 | 5801 | +7.6 |
+
+A from the two bracketed points (6°, 24°): 9853 (printed 9850). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 9920 ± 138 (one standard error). rms of ln(beob/ber.1): 0.0363. rms of ln(beob/ber.2): 0.0175.
+
+### 5. Decomposition of monochloroacetic acid in water (p. 229)
+
+Citation as printed: van't Hoff, Etudes de dynamique chimique, p. 114. Measured by: Schwab (in van 't Hoff's laboratory). Constants as printed: t0 = 80; ρ0 = 2.22; A = 13280. Empirical formula as printed: log10 ρ = −5771/T + 11·695.
+
+| t | ρ beob. | ρ ber.1 | agent (1) | resid. % |
+|---|---|---|---|---|
+| 80 | 2.22 | (2.22) | 2.22 | +0.0 |
+| 90 | 6.03 | 6.27 | 6.258 | -3.8 |
+| 100 | 17.3 | 16.7 | 16.69 | +3.6 |
+| 110 | 43.6 | 42.4 | 42.28 | +2.8 |
+| 120 | 105 | 102 | 102.2 | +2.9 |
+| 130 | 237 | (237) | 236.3 | +0.0 |
+
+A from the two bracketed points (80°, 130°): 13289 (printed 13280). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 13366 ± 95 (one standard error). rms of ln(beob/ber.1): 0.0270.
+
+### 6. NaCH2ClCOO with NaOH (p. 229)
+
+Citation as printed: van't Hoff, Etudes, p. 113. Measured by: Schwab. Constants as printed: t0 = 80; ρ0 = 19.8; A = 13060. Empirical formula as printed: log10 ρ = 0·0404 t − 5·91554.
+
+| t | ρ beob. | ρ ber.1 | ρ ber.2 | agent (1) | resid. % |
+|---|---|---|---|---|---|
+| 70 | 8.22 | 6.73 | 8.18 | 6.733 | +22.1 |
+| 80 | 19.8 | (19.8) | 20.7 | 19.8 | +0.0 |
+| 90 | 49.9 | 54.9 | 52.5 | 54.87 | -9.1 |
+| 100 | 128 | 144 | 133 | 143.9 | -11.1 |
+| 110 | 305 | 359 | 338 | 359.1 | -15.0 |
+| 120 | 857 | (857) | 856 | 855.2 | +0.0 |
+| 130 | 2170 | 1950 | 2170 | 1951 | +11.3 |
+
+A from the two bracketed points (80°, 120°): 13067 (printed 13060). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 12854 ± 358 (one standard error). rms of ln(beob/ber.1): 0.1201. rms of ln(beob/ber.2): 0.0487.
+
+### 7. Decomposition of dibromosuccinic acid with water (p. 229–230)
+
+Citation as printed: van't Hoff, Etudes, p. 112. Measured by: Schwab (Arrhenius p. 229, IMG: "Die Messungen sind von Schwab in van't Hoffs Laboratorium ausgeführt"); Études p. 112 names no one. Constants as printed: t0 = 50; ρ0 = 108; A = 11110. Empirical formula as printed: log10 ρ = 0·0412 t − 6·02219.
+
+| t | ρ beob. | ρ ber.1 | ρ ber.2 | agent (1) | resid. % |
+|---|---|---|---|---|---|
+| 15·? | 4.2 | 3.6 | 3.9 | 1.652 | +16.7 |
+| 40 | 37.5 | 36 | 42.2 | 35.99 | +4.2 |
+| 50 | 108 | (108) | 109 | 108 | +0.0 |
+| 60 | 284 | 309 | 287 | 303.4 | -8.1 |
+| 70 | 734 | 809 | 734 | 802.5 | -9.3 |
+| 80 | 2000 | 2060 | 1880 | 2009 | -2.9 |
+| 89.4 | 4540 | (4540) | 4580 | 4545 | +0.0 |
+| 101 | 13800 | 11800 | 13800 | 1.176e+04 | +16.9 |
+
+A from the two bracketed points (50°, 89.4°): 11107 (printed 11110). Least-squares A of the agent (ln ρ on 1/T, all rows, equal weight): 10234 ± 391 (one standard error). rms of ln(beob/ber.1): 0.0918. rms of ln(beob/ber.2): 0.0542.
+
+### Classification of each difference
+
+- 3a, row t = 1: beob. 0·434 and ber.1 0·491 stand above the 10° value 0·217. Formula (1) gives 0.0491. Both entries are misprints by a factor of 10 (read on an enlarged crop). The table above uses 0.0434 and 0.0491.
+- 7, column t: Arrhenius prints 60 and 70. Études p. 112 prints 60,2 and 70,1. Formula (1) at 60.2 and 70.1 gives 309.5 and 810.1 (printed 309, 809); van 't Hoff's fit gives 287.1 and 734.4 (printed 287, 734). So he computed with the true temperatures and printed rounded ones. Not an error of arithmetic.
+- 7, row 80: ber.1 printed 2060; formula (1) gives 2009 (2.5 % lower). Études prints 80. An arithmetic error of the author or a misprint; the pages do not decide.
+- 7, first row: the temperature prints as "15·?". Études p. 112 prints "15 environ" (about 15). ber.2 = 3·9 fits 15.0 (3.94). ber.1 = 3·6 does not: formula (1) gives 1.65 at 15°, and 3.6 would need 20.9°. Author's error. The observed 4.2 is then 2.5 times the value of (1), not 1.17 times as the print suggests. This is the largest error that bears on the argument.
+- 7, row 101: ber.1 11800 against 11760: rounding. Études gives this row 101° although its text limits the series to below 100°.
+- 5: A = 13280 equals 5771 · ln 10 = 13288 (rounding). So (1) for set 5 is van 't Hoff's own fit, as Arrhenius says on p. 229.
+- 3b: the agent values differ from the print by 0.4 to 0.8 % (printed ber.1 from a less exact exponential): rounding.
+- All other ber.1 and ber.2 entries agree with the agent's values within 0.6 %.
+
+### Test of the statement of p. 230 (see also the flag on Hood's anchor point in the Hood section)
+
+Hood: formula (1) rms 0.0092 against Hood's formula 0.0229: (1) is better, as stated. Note that (1) here has two constants taken from data points (14°, 28°) and Hood's formula one constant and the 10° point. Warder: (1) 0.0246 against Warder's formula 0.0228: the statement that (1) is better is not confirmed; the two are about equal. Sets 4, 6, 7: the empirical exponential fits better (rms 0.0175, 0.0487, 0.0542 against 0.0363, 0.1201, 0.0918), as Arrhenius concedes for 4, 6 and 7.
+
+Spread of A: 5579 K (saponification) to 13280 K (monochloroacetic acid). For inversion: Urech 12800 and Spohr 12820 (p. 228: "Die vorzügliche Übereinstimmung der beiden aus 3a und 3b abgeleiteten Konstanten A zeigt, dass die Formel (1) für das ganze Gebiet zwischen 1° und 55° gültig ist."). Least squares gives 12804 ± 211 and 12794 ± 87: the agreement holds.
+
+Range of temperature and the limit of the test: over 273 to 328 K, ln ρ against 1/T and ln ρ against t differ little, so these data alone do not separate (1) from an exponential in t (sets 4, 6, 7 prefer the latter).
+
+### Planck, Z. phys. Chem. p. 581: the freezing table as a measured finding
+
+1. **Measurement equation:** T = M·(ϑ₀ − ϑ), lowering for 1 part in 100 parts of solvent times molecular weight; T/T norm. = i with T norm. = 0·0197·ϑ₀²/q₀.
+2. **Data:** the table in the page map (Paper B1). T measured by Raoult (Compt. rend. 95, 1030, 1882); q₀ from Pettersson (1881); neither opened. T norm. computed by Planck; Planck prints ranges, not single substances.
+3. **Inference:** in water the smaller Raoult value agrees with theory, so for most mineral substances i ≈ 2; for BaCl₂, SrCl₂ T ≈ 50, i ≈ 3 (2.70).
+4. **Uncertainty:** none given. Planck names insufficient dilution as a possible cause of non-integer i.
+
+### Hood 1885: the data and the formula behind table 1 (opened on the images)
+
+Head (IMG, p. 323, leaf 337): "XXXVI. *On the Influence of Heat on the Rate of Chemical Change.* By John J. Hood, D.Sc. (Lond.)*." Footnote: "Communicated by the Author." Phil. Mag. (5) 20, pp. 323–328; article XXXVII (Bidwell) starts on p. 328. Issue: the sheet signature line on p. 321 (first page of sheet 2 A, leaf 335, IMG) reads "Phil. Mag. S. 5. Vol. 20. No. 125. Oct. 1885." No dateline and no receipt date are printed. Scan: https://archive.org/details/londonedinburg5201885lond (p. 323 = leaf 337, p. 328 = leaf 342; `_page_numbers.json`, tested on p. 323).
+
+Access: all six pages 323–328 IMG (p. 321 for the signature).
+
+**What he did (IMG, p. 325).** Ferrous sulphate oxidized by potassic chlorate: "·5637 gram iron (Fe″) as sulphate, ·2057 gram KClO₃, and 3·099 grams free hydric sulphate, made up to a volume of 260 cubic centims." Water bath; samples of 10 cm³ titrated with permanganate; fit of y(a+t) = b (y = cm³ permanganate, t = minutes). "Two, and in many cases four, experimental solutions were employed at each temperature, and the values for a and b that are given are the means of these." Negretti and Zambra thermometers divided to tenths; a run that fluctuated by ±·1° C was rejected. Measured by Hood; averaged by Hood. Range 10° to 32° C; outside it he found the results liable to error (slow runs: atmospheric oxidation; fast runs: inaccurate timing).
+
+**Table I, p. 326 (IMG). Column heads: Temp. C°. | a. | b. | Ratio b_n/b_{n+1}.**
+
+| t | a | b | ratio | t | a | b | ratio |
+|---|---|---|---|---|---|---|---|
+| 10 | 330·8 | 3327·8 | …… | 20 | 134·4 | 1325·4 | 1·096 |
+| 11 | 301·6 | 3025 | 1·100 | 21 | 124 | 1216·8 | 1·089 |
+| 12 | 274·7 | 2752·9 | 1·098 | 22 | 114·9 | 1123 | 1·083 |
+| 13 | 250 | 2503 | 1·099 | 23 | 102·6 | 1002·3 | 1·120 |
+| 14 | 227·5 | 2282·7 | 1·096 | 24 | 94·8 | 924·5 | 1·084 |
+| 15 | 206·6 | 2055·7 | 1·110 | 25 | 89·9 | 869 | 1·064 |
+| 16 | 194·3 | 1920·8 | 1·070 | 28 | 68·5 | 654·8 | 1·099 |
+| 17 | 174·2 | 1733 | 1·109 | 30 | 58·7 | 551·2 | 1·090 |
+| 18 | 159 | 1577·4 | 1·098 | 32 | 50·3 | 465·3 | 1·088 |
+| 19 | 147·1 | 1452·6 | 1·086 | Mean | | | 1·093 |
+
+**Table II, p. 327 (IMG). Heads: Temp. C°. | Rate of oxidation. | Calculated rate of oxidation.**
+
+| t | rate | calc. | t | rate | calc. |
+|---|---|---|---|---|---|
+| 10 | 1·00 | …… | 20 | 2·51 | 2·43 |
+| 11 | 1·10 | 1·09 | 21 | 2·73 | 2·66 |
+| 12 | 1·21 | 1·19 | 22 | 2·96 | 2·91 |
+| 13 | 1·33 | 1·31 | 23 | 3·32 | 3·18 |
+| 14 | 1·46 | 1·43 | 24 | 3·59 | 3·47 |
+| 15 | 1·62 | 1·56 | 25 | 3·83 | 3·80 |
+| 16 | 1·73 | 1·70 | 28 | 5·08 | 4·96 |
+| 17 | 1·92 | 1·86 | 30 | 6·04 | 5·92 |
+| 18 | 2·11 | 2·04 | 32 | 7·15 | 7·07 |
+| 19 | 2·29 | 2·23 | | | |
+
+**His formula, word for word (IMG, p. 327).** "It would seem therefore that f(θ) may be written in an exponential form" and: "In this particular reaction, taking the mean value for α as given above, and the rate of oxidation at 10° C. as unity, the rate ρ at temperature θ° C. is represented by the equation ρ = (1·093)^{θ−10°}."
+
+**His conclusion (IMG, p. 328).** "So far as these experiments go, it would seem probable that, for this reaction at least, the temperature function is of an exponential form." He also reports (IMG, pp. 327–328, Table III) that he had before suspected ρ ∝ θ² and tests ρ = x(θ+n)²: n falls from 10·5 to about 3 as θ rises, so he drops it. He proposes no formula in 1/T and no physical cause. pp. 323–324 (IMG) name the earlier work: Warder and Mills and Mackey (p. 323), Urech (at + a′t² + a″t³, p. 324), Menschutkin, Lemoine (A = α′α^θ), and his own Phil. Mag. (5) 6.
+
+**Check (`code/ch30/step6-checks/rate/hood_tables.py`, PASS).**
+- Table II rate = b₁₀/b_θ for all 19 rows within 0.27 %. The ratio column and the calculated column recompute. The mean of the 18 ratios is 1.0933.
+- Arrhenius's table 1 takes 11 of the 19 rows (10, 12, 14, 16, 18, 20, 22, 24, 28, 30, 32) and omits the 8 rows 11, 13, 15, …, 25. All 11 rows and the "ber.2" column agree with Hood's Table II (1.0 … 7.15; 1.19 … 7.07).
+- On all 19 rows: Arrhenius's (1) with his constants has rms ln(obs/calc) = 0.0098; Hood's formula 0.0250. A least-squares fit of (1) gives A = 7685 ± 30 K, rms 0.0091.
+- **Flag (agent's analysis, not in any paper).** Hood's formula is pinned at the point θ = 10°. A least-squares exponential in t, with a free constant, gives a factor 1.0934 per degree (Hood's factor) and rms 0.0111, against 0.0091 for (1). So the advantage of (1) over "an exponential in t" on Hood's data is 0.0111 against 0.0091, not 0.0250 against 0.0098. Most of the gap on p. 230 comes from the anchor point of Hood's formula. These data alone do not decide between ln ρ linear in t and linear in 1/T with any large margin.
+
+**Person.** Printed forms: "John J. Hood, D.Sc. (Lond.)" (p. 323); "Dr. J. J. Hood". For his life see `ch30-lives.md` (Hood, supporting).
+
+Table III (p. 328, IMG) recomputes within 0.1 in n; it prints 1·33 at 13°, as Table II does.
+
+## 7. Inputs from other persons
+
+| Used by | Datum | Citation as printed | Opened? |
+|---|---|---|---|
+| Arrhenius, table 1 | Hood's rates | Phil. Mag. (5) 20, 1885 | yes, IMG; 11 rows agree |
+| table 2 | Warder | Berl. Ber. 14, 1365 (1881) | NO |
+| table 3a | Urech | Berl. Ber. 16, 765; 17, 2175 (1884) | NO |
+| table 3b | Spohr | diese Zeitschr. 2, 195 (1888) | NO |
+| table 4 | Hecht, Conrad | diese Zeitschrift 3, 473 (1889) | NO |
+| tables 5–7 | Schwab's series | van't Hoff, Etudes, pp. 112–114 | not reopened; read by the chapter 29 search (L29-D09) |
+| §§ 2–4 | Ostwald's rates; Kohlrausch's conductivities | J. pr. Ch. (2) 31, 307 (1885) and others | NO |
+| Planck, Z. phys. Chem. | Raoult's lowerings | Compt. rend. 95, 1030. 1882 | NO |
+| " | heats of fusion (Pettersson) | Journ. f. pr. Chem. 24, 129, 293. 1881 | NO |
+| Planck, Zweite | N₂O₄ (Deville, Troost); I₂ (Meier, Crafts); HI (Lemoine, Hautefeuille) | as in the page map | NO |
+
+The Erste Abhandlung (Ann. 30, 562–582; chapter 31, E:Planck:R1) supplies the "naked" reactions and the function w = ϑs − u − pv used by the Zweite; cited from `ch31/parts-planck/p-1887.md`, not reread.
+
+## 7b. Step 5 rows and the chapter entry, tested on the pages
+
+| Statement | Result |
+|---|---|
+| EVIDENCE R2 row and entry: Planck 1887 "independent of Arrhenius" | Wrong as to knowledge: Ann. 32 p. 503 cites Arrhenius. Holds for method and data only |
+| R2: "molecules of dissolved salts must be partly split" | Holds: "mehr oder minder vollkommene" decomposition (Ann. 32); i near 2 or 3 (ZPC). No ions in ZPC |
+| Entry, cross-over: "Planck ... derives the dissociation from the entropy principle in 1887" | Restate: he derives the laws of dilute solutions; the splitting is an inference from those laws and freezing data. His "Dissociation" laws (Ann. 31) are for gases |
+| R2: ZPC paper "54 pages before" Arrhenius | Holds (577, 631), same Heft 11–12, 27 December 1887 |
+| R5: "tested on 8 data sets" | 8 tables of 7 reactions |
+| R5: data of Hood, Warder, Urech, Spohr, van 't Hoff | Add Hecht and Conrad. The "van 't Hoff" series were measured by Schwab (p. 229) |
+| Evidence correction 5: "active molecule" hypothesis | The paper says "active cane sugar" (p. 233), "aktiven Modifikation" (p. 234) |
+| R6: A = half the heat of conversion; no theory of the factor | Holds; the needed assumption is a T-independent rate coefficient of the active sugar |
+| Entry, main result 2: "van 't Hoff printed the differential form in 1884" | Holds, with a term B that formula (1) lacks |
+| Entry, sources: "1889, p. 227" and "NO: Planck 1887" | Now all of pp. 226–248, and Planck 1887 (Ann. 31, Ann. 32, ZPC 1), read on images |
+| `ch30-lives.md`, ties: no Planck–Arrhenius relation before 1892 | Settled at integration (2026-12-22); the lives report now has it. Added: the July 1887 citation (judgement in print). Also Ostwald's editor footnote on Planck's paper (ZPC 1, p. 577), ledger L30-R11 |
+
+## 8. Ledger entries
+
+### L30-R01
+- claim: Hood published in 1885 rates of the oxidation of ferrous sulphate by potassic chlorate at 19 temperatures from 10° to 32° C and represented them by an exponential in the Celsius temperature.
+- class: content of a paper
+- source: John J. Hood, "On the Influence of Heat on the Rate of Chemical Change", Phil. Mag. (5) 20 (1885), pp. 323–328, p. 327.
+- type: D
+- quote: "ρ = (1·093)^{θ−10°}"
+- translation: "rho = (1.093) to the power (theta minus 10 degrees)" (translation by the agent)
+- edition opened: https://archive.org/details/londonedinburg5201885lond, leaf 341, IMG
+- limits: The formula is stated for this reaction only; no date of submission is printed.
+
+### L30-R02
+- claim: Arrhenius stated that the rates of the reactions then examined at ordinary temperature obey ρ₁ = ρ₀·exp[A(T₁−T₀)/(T₀T₁)].
+- class: content of a paper
+- source: S. Arrhenius, "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren", Z. phys. Chem. 4 (1889), p. 227.
+- type: D
+- quote: "Diejenigen, welche bei gewöhnlicher Temperatur untersucht sind, sind einer Relation unterworfen von der Form"
+- translation: "Those that were examined at ordinary temperature obey a relation of the form" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 240, IMG
+- limits: An empirical form at this place; data of other persons.
+
+### L30-R03
+- claim: Arrhenius's rate paper is dated Leipzig, July 1889, and was issued on 20 August 1889 in Heft 2 of volume 4, the number that also holds Nernst's paper on the electromotive activity of ions.
+- class: date
+- source: S. Arrhenius, "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren", Z. phys. Chem. 4 (1889), p. 248, and contents p. III.
+- type: D
+- quote: "Leipzig, zweites (physikalisch-)chemisches Laboratorium. Juli 1889."
+- translation: "Leipzig, second (physical) chemical laboratory. July 1889." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 261 (dateline) and n2, n3 (contents: "Ausgegeben am 20. August 1889"), IMG
+- limits: No date of receipt is printed.
+
+### L30-R04
+- claim: Arrhenius objected to van 't Hoff's form of the temperature law that the common term B could be any function of the temperature.
+- class: quote
+- source: S. Arrhenius, "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren", Z. phys. Chem. 4 (1889), p. 231.
+- type: D
+- quote: "Es ist aber leicht einzusehen, dass B eine beliebige Funktion von F(T), von der Temperatur, sein könnte"
+- translation: "But it is easy to see that B could be an arbitrary function F(T) of the temperature" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 244, IMG
+- limits: A judgement in print; no answer of van 't Hoff was searched by this agent. Chapter 29 already uses the passage.
+
+### L30-R05
+- claim: Arrhenius introduced a hypothetical "active cane sugar" formed from ordinary sugar with uptake of heat.
+- class: content of a paper
+- source: S. Arrhenius, "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren", Z. phys. Chem. 4 (1889), p. 233.
+- type: D
+- quote: "Dieser hypothetische Körper, nennen wir ihn „aktiven Rohrzucker“, muss mit zunehmender Temperatur sehr schnell zunehmen"
+- translation: "This hypothetical body, let us call it "active cane sugar", must increase very rapidly with rising temperature" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 246, IMG
+- limits: A hypothesis; no measurement in the paper determines its amount.
+
+### L30-R06
+- claim: Planck concluded from Raoult's freezing data that most mineral substances are decomposed in water, many of them into two molecules.
+- class: content of a paper
+- source: M. Planck, "Über die molekulare Konstitution verdünnter Lösungen", Z. phys. Chem. 1 (1887), p. 581.
+- type: D
+- quote: "d. h. sie erleiden in der Lösung eine Zersetzung, indem sich jedes Molekül in 2 spaltet."
+- translation: "that is, they undergo a decomposition in the solution, each molecule splitting into 2" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 586, IMG
+- limits: No ions, charge or conductivity are named in this paper.
+
+### L30-R07
+- claim: Planck's paper on the molecular constitution of dilute solutions is dated Kiel, October 1887, and was issued on 27 December 1887 in the same double number (Heft 11 u. 12) as Arrhenius's paper on dissociation.
+- class: date
+- source: M. Planck, "Über die molekulare Konstitution verdünnter Lösungen", Z. phys. Chem. 1 (1887), p. 582, and contents p. VI.
+- type: D
+- quote: "Kiel, Oktober 1887."
+- translation: "Kiel, October 1887." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 587 (dateline) and n5 (contents: "Ausgegeben am 27. Dezember 1887"), IMG
+- limits: Date of receipt not printed.
+
+### L30-R08
+- claim: In the memoir dated Kiel, July 1887, Planck wrote that his conclusion on decomposition agrees with the views of L. Meyer, W. Ostwald and S. Arrhenius and goes one step further, citing Arrhenius, Z. phys. Chem. 1, p. 297.
+- class: cross-over
+- source: M. Planck, "Ueber das Princip der Vermehrung der Entropie. Dritte Abhandlung", Ann. Phys. Chem. N. F. 32 (1887), pp. 502–503, footnote 3 on p. 503.
+- type: D
+- quote: "Diese Auffassung schliesst sich übrigens gut den von L. Meyer, W. Ostwald, S. Arrhenius über die Beschaffenheit der Molecüle gelöster Stoffe entwickelten Ansichten an, indem sie nur noch um einen Schritt weitergeht und die Stufe des Zersetzungsgrades numerisch feststellt."
+- translation: "This conception agrees well with the views developed by L. Meyer, W. Ostwald and S. Arrhenius on the nature of the molecules of dissolved substances, in that it only goes one step further and fixes the degree of decomposition numerically." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1887_32_11, leaves 165–166, IMG
+- limits: Class of relation: judgement in print. Planck's equations take nothing from Arrhenius. No document shows when he read the cited page.
+
+### L30-R09
+- claim: Arrhenius had written in April 1887 that the active molecules are in fact to be regarded as dissociated into ions, on the page that Planck cites.
+- class: content of a paper
+- source: S. Arrhenius, "Über die innere Reibung verdünnter wässeriger Lösungen", Z. phys. Chem. 1 (1887), p. 297; dated Graz, 20 April 1887; issued 4 July 1887 (Heft 6).
+- type: D
+- quote: "die aktiven Moleküle sind faktisch als dissociiert anzusehen."
+- translation: "the active molecules are in fact to be regarded as dissociated" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 302, IMG
+- limits: Only pp. 285, 297, 298 were read.
+
+### L30-R10
+- claim: Planck wrote that van 't Hoff's paper in the 9th number reached him shortly after he had sent off his own, and that van 't Hoff had developed a quite similar proposition from other considerations.
+- class: cross-over
+- source: M. Planck, "Über die molekulare Konstitution verdünnter Lösungen", Z. phys. Chem. 1 (1887), p. 578, footnote.
+- type: D
+- quote: "Übrigens ersehe ich aus dem 9. Heft dieser Zeitschr., das mir kurz nach der Absendung dieser Arbeit zuging, dass van't Hoff, von anderen Betrachtungen ausgehend, einen ganz ähnlichen Satz entwickelt hat"
+- translation: "Moreover I see from the 9th number of this journal, which reached me shortly after this work had been sent off, that van't Hoff, starting from other considerations, has developed a quite similar proposition" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 583, IMG
+- limits: Use of work and judgement in print; the 9th number was issued on 21 October 1887.
+
+### L30-R11
+- claim: Ostwald, as editor, added a footnote to Planck's paper that referred the reader to van 't Hoff.
+- class: act
+- source: M. Planck, "Über die molekulare Konstitution verdünnter Lösungen", Z. phys. Chem. 1 (1887), p. 577, footnote 1.
+- type: D
+- quote: "Vgl. indessen J. H. van't Hoff, diese Zeitschr. S. 496 und die S. 481 angeführten älteren Schriften desselben Verfassers. Der Herausgeber W. O."
+- translation: "Compare however J. H. van 't Hoff, this journal p. 496, and the older writings of the same author cited on p. 481. The editor W. O." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 582, IMG
+- limits: No letter between Ostwald and Planck on this note was seen.
+
+### L30-R12
+- claim: Planck wrote that the apparent deviations from the Guldberg–Waage theory had recently led van 't Hoff to give that theory a modified form, and he derived the unmodified form from the entropy principle.
+- class: cross-over
+- source: M. Planck, "Ueber das Princip der Vermehrung der Entropie. Dritte Abhandlung", Ann. Phys. Chem. N. F. 32 (1887), p. 463.
+- type: D
+- quote: "die bekanntlich vor kurzem van't Hoff veranlasst haben, jener Theorie eine wesentlich modificirte Gestalt zu geben"
+- translation: "which, as is known, recently led van 't Hoff to give that theory an essentially modified form" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1887_32_11, leaf 126, IMG
+- limits: Judgement in print; no answer searched.
+
+### L30-R13
+- claim: Planck's second memoir on the entropy principle (Kiel, February 1887) derives the dissociation law for perfect gases only.
+- class: content of a paper
+- source: M. Planck, Ann. Phys. Chem. N. F. 31 (1887), pp. 189–203.
+- type: D
+- quote: "Gesetze der Dissociation gasförmiger Verbindungen."
+- translation: "Laws of the dissociation of gaseous compounds." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1887_31_6, leaves 44–58, IMG
+- limits: Says nothing on solutions.
+
+### L30-R14
+- claim: Arrhenius attributes the three high-temperature series in his paper to Schwab, working in van 't Hoff's laboratory.
+- class: content of a paper
+- source: S. Arrhenius, "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren", Z. phys. Chem. 4 (1889), p. 229.
+- type: D
+- quote: "Die Messungen sind von Schwab in van't Hoffs Laboratorium ausgeführt"
+- translation: "The measurements were carried out by Schwab in van 't Hoff's laboratory" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 242, IMG
+- limits: Études (1884) names Schwab for two series (ledger L29-D09).
+
+## 9. Episode proposals
+
+1. **Planck in Kiel, 1887.** Situation: February 1887, the dissociation law for gases is dated (Ann. 31). Work: July 1887, the general memoir (Ann. 32, pp. 462–503) derives the laws of dilute solutions and concludes that molecules are decomposed, naming Arrhenius, Ostwald, L. Meyer; October 1887, the short paper (Z. phys. Chem. 1, pp. 577–582) gives i ≈ 2 for most mineral substances in water. Consequence: issued 27 December 1887 in the same double number as Arrhenius's paper; 1892, Arrhenius objects in print and Planck replies (ledger L30-V06, V07).
+2. **Hood to Arrhenius.** Situation: 1885, Hood's 19 temperatures (Phil. Mag. 20). Work: Arrhenius 1889 takes 11 of them and seven other tables and writes formula (1) (pp. 227–230). Consequence: the hypothesis of active sugar (pp. 232–234); no act of Hood on it was found.
+3. **Leipzig, July–August 1889.** Situation: Arrhenius dates the rate paper in Leipzig. Work: R5, R6. Consequence: issued 20 August 1889 in the number that also holds Nernst's paper (p. 129).
+
+## 10. Not found, not opened, open
+
+- Issue day of Annalen vol. 32 No. 11 and vol. 31 No. 6 (1887): not found on the first leaves of the No. 11 scan; the No. 6 leaves were not searched.
+- Date of receipt: none printed for any of the papers.
+- A letter between Planck and Arrhenius or Ostwald before 1892 on this subject: not found (only the print of 1892 and the late recollection, `ch30-lives.md`).
+- When Planck first read Arrhenius p. 297, or whether he had the 8 June 1887 paper: not found. No claim on influence is possible.
+- Original papers of Warder, Urech, Spohr, Hecht and Conrad, Ostwald, Raoult, Pettersson and the gas data: not opened; their numbers are as reprinted by Arrhenius or Planck.
+- Hood: all six pages 323–328 read on the images (pp. 324, 325 and 328 compared again at integration, 2026-12-22). No dateline on the paper.
+- Arrhenius 1887 viscosity paper: only pp. 285, 297, 298 read.
+- A printed answer of van 't Hoff to p. 231 (1889) or to Planck: not searched.
+- Sites: no refusal met.
+- Scripts (`code/ch30/step6-checks/rate/`): `arrhenius_tables.py`, `arrhenius_sec234.py`, `hood_tables.py`, `planck_zpc.py`, `planck_gas.py`, `modern_chains.py`.
+
+## Four numbers compared with the page image by this agent
+
+1. Hood, 14°: rate 1·46, calculated 1·43 (p. 327): agrees.
+2. Warder, 32·9°: 9·87, 10·24, 10·11 (Arrhenius p. 228): agrees.
+3. Dibromosuccinic acid, row "15·?": 4·2, 3·6, 3·9 (p. 230): agrees.
+4. Planck, water: ϑ₀ 273·4, q₀ 79·58, T norm. 18·5 (Z. phys. Chem. p. 581): agrees.
+
+## REPORT 34.3 Diffusion, liquid junctions and concentration cells (file ch30-nernst.md)
+
+STATUS: COMPLETE
+
+# Chapter 30. Ions: Nernst 1888 and 1889 (E:Nernst:R1, R2, R3)
+
+Source search, stage S6b. Access marks: IMG = page image read; OCR = machine text only; NO = not opened. Page numbers are printed pages. English marked as translation is by the agent. "Agent" marks a finding or computation that the source does not print.
+
+## 1. Summary for the main agent
+
+**1888, ZPC 2, 613–637 (dated July 1888).** Osmotic pressure drives each ion against its own friction; neutrality gives a potential; D follows. It is compared with 20 salts (pp.627–628). Section 8 (p.635) already gives the junction potential.
+
+**1889, ZPC 4, 129–181 (dated May 1889).** Junction by reversible work (pp.136–139), liquid chains (pp.140–147), reversible electrodes and "Lösungstension" (pp.147–153), concentration cell (pp.154–160), Helmholtz (pp.162–165), two electrolytes (pp.165–169), thermocells (pp.169–176), general cells and close (pp.176–181).
+
+**Extract, Sitzungsberichte 1889, 83–95** (presented by Helmholtz, 17 January). Earliest printing found of the cell theory and of "elektrolytische Lösungstension".
+
+Ids: R1 = diffusion (1888); R2 = electrode, solution tension, no E°; R3 = junction and concentration cell. All three have chains (part F) and a modern proof (part E).
+
+**Flags against the usual account, step 5 and the chapter entry**
+
+1. The junction formula is in the **1888** paper, not first in 1889.
+2. The earliest printing found of the cell theory is in the Sitzungsberichte (February 1889), before the ZPC memoir. Step 5 does not list this item.
+3. "D = 2uvRT/(u+v)" is **not printed**; no R occurs. Printed: p₀ and 1.121 × 10⁻⁴, in cm² per day.
+4. **No standard potential E° and no modern activity** occur. "Aktivitätskoeffizient" (1888) is Arrhenius's dissociated fraction.
+5. Step 5 row R3 prints ln(p1/p2) for the concentration cell; p.154 prints ln(p₂/p₁).
+6. The silver test "0.0608 V" recomputes to 0.0607 V.
+7. The dependence on transport number and on the log of the concentration ratio is Helmholtz's (1877/1878). Do not credit it to Nernst.
+8. **HCl data.** Tab. VI treats 0.086 normal HCl as equal in ion pressure to 0.1 normal salt. By 1890 HCl counted as only as dissociated as the salts; Nernst sent revised values to Planck (p.575). With that dissociation and an electrode term, the 1889 data fit within 0.002 V (agent). The combined cell (p.169) is then 8% above observation, against 3.6% as printed.
+9. Print errors and author slips: 1888 p.629 says the potassium salts have larger k; the table shows all five smaller. Two "Diff." entries and one LiCl k₁₈ wrong; 0.0367 for 0.00367. 1889: ClO₃ 43 for 42; "KCl" for "HCl" (p.167); combined cell 0.0613 for 0.0607; NaOH thermocell quotient 0.91 for 0.74; exponent of 0·02542 (p.163).
+10. 1888 multiplies Kohlrausch's mobilities by 1.16; 1889 does not. Kohlrausch's values are for m = 0.1, not limiting values.
+11. Fick 1855 p.66 prints ∂y/∂t with a minus sign; the sign must be plus.
+12. **Chapter entry.** "from Boltzmann's and Ostwald's laboratories": these papers show Ostwald as "Chef" (thanks, p.181). For Boltzmann they show only a citation (p.168); see the lives task. 1888 p.637 names Nernst with Hall and Ettingshausen on metals. The source line should add Sitzungsberichte 1889, 83–95.
+
+**Agreement measured.** Diffusion: mean deviation 5.6% over 20 salts, mostly theory above measurement (14 of 20). Cells (Tab. V, conductivity ratio): within 2% for HCl, HBr, KCl, NaCl; about 3–9% for LiCl, NH₄Cl, NaBr, NaAc and NaOH (2.7%); 17% and 28% for the bracketed KOH and NH₄OH. Liquid chains: ratio good to 1%; absolute values 0.80 of eq.(4).
+
+**Exact or approximate.** Exact as c → 0 with full dissociation and a constant mobility ratio. At 0.01–0.1 normal, approximate.
+
+**Files.** Parts in `parts-nernst/`; scripts in `code/ch30/step6-checks/nernst/` (`diffusion_1888.py`, `numbers_1889.py`, `cells.py`).
+
+## A. Paper N1 (1888): diffusion
+
+### A.1 Head
+
+| Item | Value | Where seen |
+|---|---|---|
+| Title | "Zur Kinetik der in Lösung befindlichen Körper." Von W. Nernst. "I. Theorie der Diffusion." | p. 613, IMG |
+| Journal | Zeitschrift für physikalische Chemie 2 (1888) 613–637 | p. 613 (no page number printed) and p. 637, IMG |
+| Dateline | "Leipzig, Physikalisch-chemisches Laboratorium. Juli 1888." | p. 637, IMG |
+| Date of issue | ZPC 2, Heft 9, "Ausgegeben am 11. September 1888." The contents list of that issue names Nernst's paper | OCR of the contents leaf of the volume scan |
+| Date read | none printed | |
+| Scan | https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2 | metadata: not access-restricted |
+| Page to leaf | leaf = printed page + 15; tested on p. 615 (leaf 630) and on every leaf 628–652 | IMG |
+
+The task file asks to confirm the title. The print has no words "Erste Abhandlung". The series title is followed by "I. Theorie der Diffusion."
+
+The paper has 9 sections: 1 Einleitung (613), 2 Nichtelektrolyte (615), 3 Elektrolyte (617), 4 temperature coefficient (622), 5 absolute diffusion speed (625), 6 mixtures of salts (630), 7 higher concentrations (634), 8 electrostatic charges (634), 9 general forces on ions (636).
+
+### A.2 Symbol table (words and units of the paper)
+
+| Symbol | Meaning | Unit as printed | First page | Note for the book |
+|---|---|---|---|---|
+| S | amount of salt that crosses the section | g-Molekel (p. 615) | 613 | flux × area × time |
+| k' | diffusion coefficient in Fick's law | cm² Sek.⁻¹ (p. 615) | 613 | modern D |
+| k | the same coefficient | cm² Tag⁻¹ (p. 615, 622) | 615 | D × 86400 s |
+| z | time | s or day | 613 | not a valence |
+| q | cross-section of the diffusion cylinder | cm² | 613 | |
+| c | concentration | "die im ccm enthaltene Anzahl g-Molekeln" | 615 | mol/cm³ |
+| m | concentration with the normal solution as unit | p. 627 prints "m = c⁻³" | 627 | means m = 10³ c; misprint or odd notation |
+| p | osmotic pressure | kg-Gew./cm² (p. 616) | 615 | |
+| p₀ | pressure of a solution of concentration 1 (1 g-molecule or 1 g-ion per ccm) | 23080(1 + 0.00367 t) kg-Gew./cm² | 615, 616 | RT per mole |
+| K | force that moves 1 g-molecule at 1 cm/s | kg weight | 615 | molar friction coefficient |
+| J_α, J_κ | the same force for 1 g-anion, 1 g-cation (α anion, κ cation) | kg weight | 618, 619 | |
+| u, v | Kohlrausch mobilities, cation and anion | relative to mercury; table gives u × 10⁷, v × 10⁷ | 618 (J), 620 | **u = cation, v = anion** |
+| n | Hittorf transport number of the anion | pure number | 618 | u = (1−n)λ, v = nλ |
+| λ | limiting specific molecular conductivity | relative to mercury | 618 | |
+| a | Aktivitätszahl, Aktivitätskoeffizient: fraction of dissociated molecules (Arrhenius) | pure number | 622 | **not** the modern activity |
+| P | potential of the electrostatic charge | force units per g-ion | 621 | **sign opposite to the modern φ** (see A.4) |
+| α, α_u, α_v, α_a | temperature coefficients | 1/°C | 622 | |
+| E | potential difference of two solutions | cgs, Volt | 635 | |
+
+### A.3 Page map
+
+**pp. 613–614.** Historical frame: Berthollet (1803), then Fick (Pogg. Ann. 94, 59, 1855). Eq. (1) is Fick's law, S = −k'qz dc/dx. Nernst: Fick's law "ist rein formaler Natur und sagt nichts über die Natur der bei der Hydrodiffusion in Wirksamkeit tretenden Kräfte aus" (p. 613) (it is purely formal and says nothing about the forces; translation by the agent). He takes van 't Hoff's osmotic pressure (ZPC 1, 481, 1887) as the force. Because gases equalize at once and solutions take days, "so müssen wir annehmen, dass der Bewegung der letzteren sich bedeutende Reibungswiderstände entgegen stellen" (p. 614). Earlier guesses of a link between diffusion and conduction: G. Wiedemann, Long, Lenz; "ohne jedoch zu überzeugenden Gesetzmässigkeiten zu gelangen" (p. 614). Model of the time.
+
+**p. 615, non-electrolytes.** Force on the matter in the slab q dx: −q dp. Moles in the slab: q dx c. Force per mole: −(1/c) dp/dx. Terminal speed: that force divided by K. Then S = −(qz/K) dp/dx. With p = p₀c (no polymerization): eq. (2), S = −(qzp₀/K) dc/dx. Result: **k' = p₀/K**. Assumptions stated: dilute solution, so K does not depend on c; p proportional to c. Nernst's words: Fick's law "beansprucht hiernach für verdünnte Lösungen strenge Gültigkeit" (p. 615). The step follows. This is D = RT/f per mole.
+
+**p. 616.** k = (p₀/K) 8.64 × 10⁴. p₀ from Regnault's gas densities as given in Ostwald, Allg. Chemie 1, 131 (1885): 22380 atm for 2 g H₂ per cm³ and 22320 atm for 32 g O₂; mean 22350; × 1.033 = 23080 kg/cm². **Misprint:** the page prints (1 + 0.0367 t) twice; p. 622 and p. 624 print 0.00367. Then K = (1/k)·1.99 × 10⁹ (1 + 0.0367 t) kg (23080 × 8.64 × 10⁴ = 1.994 × 10⁹: agrees).
+
+Tab. 1 (measurements of J. D. Scheffer, ZPC 2, 401, 1888; K computed by Nernst). Column heads: "t", "k", "K × 10⁹ kg-Gew."
+
+| | t | k | K×10⁹ printed | recomputed |
+|---|---|---|---|---|
+| Harnstoff | 7.5° | 0.81 | 2.5 | 2.52 |
+| Chloralhydrat | 9 | 0.55 | 3.8 | 3.74 |
+| Mannit | 10 | 0.38 | 5.5 | 5.43 |
+
+Tab. 2 (k computed by Stefan, Wiener Sitzungsber. 79, 161, 1879, from Graham's measurements). Column heads: "t", "k", "K × 10⁹".
+
+| | t | k | K×10⁹ printed | recomputed |
+|---|---|---|---|---|
+| Caramel | 10° | 0.047 | 44 | 43.9 |
+| Albumin | 13 | 0.063 | 33 | 33.1 |
+| Rohrzucker | 9 | 0.312 | 6.7 | 6.59 |
+| Gerbsäure | 10 | 0.101 | 20 | 20.4 |
+| Arabisch. Gummi | 10 | 0.130 | 16 | 15.9 |
+
+Recomputed with 0.00367. Differences are at most 2% (rounding of intermediate figures). Conclusion printed: friction grows with molecular weight, "aber langsamer als dieses".
+
+**pp. 617–618, electrolytes.** Basis: Hittorf and Kohlrausch on conduction; Clausius, Ostwald, Arrhenius on the constitution of electrolytes. Kohlrausch (Wied. Ann. 6, 160, 1879) computed absolute ion speeds with all salt conducting; 35.5 g Cl need 1.8 × 10⁹ kg for 1 cm/s at 18°. Nernst: that is about 0.85 times the value for urea "auf gleiche Temperatur umgerechnet" (the temperature reduction that he used is not printed; not recomputed). By Arrhenius's hypothesis only dissociated molecules take part, so Kohlrausch's law and the absolute speeds are strictly valid only at great dilution (p. 618).
+
+Scope, p. 618: only monobasic acids and their salts; extension to more than two ions "fällt es nicht schwer"; complete dissociation assumed, "d. h. ich berechne den Grenzwert, welchem sich die Diffusionsgeschwindigkeit mit zunehmender Verdünnung nähert."
+
+Eq. (3), p. 618, as printed:
+
+J = [1 / (u · 1.063 × 10⁻⁵ · 0.1037)] × [1 / (981000 × 1.037 × 10⁻⁴)] = (1/u) · 0.8917 × 10⁺⁴ kg Gew.
+
+Here 1.037 × 10⁻⁴ is the mass of hydrogen carried by 1 cgs unit of electricity; 981000 reduces dynes to kg weight; u · 1.063 × 10⁻⁵ × 0.1037 is the absolute molecular conductivity of the ion. u = nλ for the anion, (1−n)λ for the cation (**here u stands for either ion; from p. 620 on, u is the cation and v the anion**). Recomputed: 0.89174 × 10⁴. Agrees.
+
+**p. 619.** Both ions have the same osmotic pressure p. Eq. (4): S'_α = −(qz/J_α) dp/dx = −(qzp₀/J_α) dc/dx, and the same with κ. p₀: "ein g-Jon (z. B. 1 g H) im ccm". The forces J differ, so the two ions would separate. "Nun verlangt aber das Grundgesetz der Elektrostatik, dass im Innern eines Leiters freie Elektrizität nicht bestehen kann; auf Elektrolyte angewendet sagt dasselbe aus, dass die Jonen im Innern der Lösung stets in äquivalentem Verhältnis vorhanden sein müssen." Footnote: Ostwald, ZPC 2, 271 (1888). This is **local neutrality, an assumption**.
+
+**p. 620.** The added forces are electrostatic; they come from charges "auf der Oberfläche der diffundierenden Flüssigkeit". Example HCl: H moves about six times faster than Cl under the same force; the dilute side becomes positive, the concentrated side negative.
+
+**p. 621.** u and v are now the speeds of cation and anion under equal forces. Eq. (5), zero net current:
+
+u[(1/c) dp/dx − dP/dx] = v[(1/c) dp/dx + dP/dx].
+
+Eq. (6): dP/dx = (1/c) · (u−v)/(u+v) · dp/dx.
+
+Eq. (7): S''_α = −(qz/J_α)·(u−v)/(u+v)·dp/dx ; S''_κ = −(qz/J_κ)·(v−u)/(u+v)·dp/dx.
+
+Superposition S = S' + S''. Eq. (8): S_α = −(qzp₀/J_α)·2u/(u+v)·dc/dx ; S_κ = −(qzp₀/J_κ)·2v/(u+v)·dc/dx.
+
+Eq. (9): S_α = S_κ = −1.121 × 10⁻⁴ qzp₀ · 2uv/(u+v) · dc/dx. So Fick's law holds strictly for dilute salt solutions also. All steps follow (checked: from (5) by algebra; SymPy in `cells.py`). The sign of P: the cation force in (5) is −(1/c)dp/dx + dP/dx, so **P = −φ** in modern signs.
+
+**p. 622.** Eq. (10): k = 1.121 × 10⁻⁴ · 8.64 · 10⁴ p₀ · 2uv/(u+v) = uv/(u+v) · 0.04768 × 10⁷ [cm² Tag⁻¹], p₀ taken at 18° (with 0.00367). Recomputed: 0.04766 × 10⁷. Agrees. Footnote 1: diffusion plus conductivity data would give an "Ohmbestimmung" (a determination of the ohm).
+
+**The formula in the form "D = 2uvRT/(u+v)" is not printed.** No R occurs in the paper. The printed forms are (9) and (10) with p₀ and the factor 1.121 × 10⁻⁴.
+
+**pp. 622–625, temperature.** λ_t = (u₀(1+α_u t) + v₀(1+α_v t)) a(1+α_a t). α_a is small against α_u, α_v (dissociation can add at most 5% to 10% per the page; observed change is 2.2% to 2.4% per degree). Sign of α_a: the page argues from Kohlrausch's rule and Ostwald (ZPC 2, 36) that the combination of two ions is endothermic (p. 623). Nernst measured the temperature dependence of the transport number of very dilute AgNO₃ himself; he gives no numbers, because they are not yet accurate enough; n changes very little (pp. 623–624). So α_u = α_v = α = 0.022 (K, Na, Li, NH₄, Cl, I, NO₃, C₂H₃O₂), OH 0.018, H 0.015, at 18°. With p₀ (0.0034 at 18°) the factor is (1+α_v t')(1+α_u t')/(1+αt') · (1+0.0034 t'). Eq. (12) salts: k_t = k₁₈(1 + 0.026(t−18)). Eq. (13) acids and bases: k_t = k₁₈(1 + 0.024(t−18)). Recomputed linear terms: salts 0.0254 (with 0.022), HCl 0.0242, KOH 0.0243.
+
+Comparisons printed (p. 624–625), all recomputed and in agreement: de Heen KNO₃ 1.24(1+0.027(t−18)), NaCl 1.16(1+0.025(t−18)); Schumeister KCl 0.02, NaCl 0.027, KJ 0.03, mean 0.026; Long (NaCl, 25° about 1½ times 10°) 0.026; H. F. Weber (ZnSO₄, Wied. Ann. 7, 536) k₁₈(1+0.028(t−18)).
+
+**pp. 625–626, ion speeds.** Kohlrausch's mobilities (l.c. 214, 1885) refer to c = 10⁻⁴ (in his unit), where not all salt is dissociated. **Nernst multiplies all of them by 1216/1047 = 1.16**, the dissociation ratio of KCl (Kohlrausch l.c. 195). So the u, v below are Nernst's corrected numbers, not Kohlrausch's print. Br, COOH (formate) and C₆H₅SO₃ are computed by Nernst from Ostwald's measurements (ZPC 1, 97, 1887).
+
+| Cation | K | NH₄ | Na | Li | Ag | H |
+|---|---|---|---|---|---|---|
+| u × 10⁷ | 60 | 58 | 37 | 28 | 49 | 315 |
+
+| Anion | Cl | J | NO₃ | ClO₃ | C₂H₃O₂ | OH | Br | COOH | C₆H₅SO₃ |
+|---|---|---|---|---|---|---|---|---|---|
+| v × 10⁷ | 63 | 64 | 56 | 49 | 30 | 166 | 64 | 43 | 27 |
+
+(p. 625 also prints "c = 10⁻³" for λ, p. 626 "c = 10⁻⁴" for the ion speeds.)
+
+### A.4 Tab. 3 (pp. 627–628): computed against measured k at 18°, the central test
+
+Column heads, word for word: "m", "t", "k", "k₁₈", "Mittel", "k₁₈ theor.", "Diff." (first column: observer). Observers (p. 626): Sche. = Scheffer; Schu. = Schumeister; de Heen; Wroblewski; Gr. St. = Stefan's computation from Graham. k is in cm²/day. "Mittel": mean for each observer, then mean of the observers (p. 627). Measured = the observers; reduced to 18° and averaged = Nernst; theory = eq. (10).
+
+| Salt | Rows: observer, m, t, k, k₁₈ | Mittel | theor. | Diff. | Recomputation |
+|---|---|---|---|---|---|
+| Salzsäure | Sche 0.4, 0°, 1.39, 2.45; 0.4, 5°, 1.55, 2.25; 0.5, 11°, 1.84, 2.21 | 2.30 | 2.49 | −0.26 | theor 2.50; **Diff should be −0.19 (printed table values) or −0.20** |
+| Salpetersäure | Sche 0.9, 5.5°, 1.53, 2.19; 0.8, 8.5°, 1.74, 2.25; 0.01, 9°, 1.73, 2.21 | 2.22 | 2.27 | −0.03 | **Diff should be −0.05** |
+| Kali | Sche 0.03, 13.5°, 1.66, 1.85 | 1.85 | 2.10 | −0.25 | k₁₈ = 1.86 |
+| Natron | Sche 0.17, 8°, 1.06, 1.40 | 1.40 | 1.45 | −0.05 | theor 1.44 |
+| Chlornatrium | Sche 0.5, 6°, 0.76, 1.11; de Heen verd., 18°, 1.16, 1.16; Gr.St. 1, 9.5°, 0.93, 1.19; Wroblewski 1.2, 8.5°, 0.66, 0.88; Schu 2.5, 9.2°, 0.82, 1.07; 2.3, 14.6°, 0.92, 1.01; 2.3, 17.2°, 1.02, 1.04 | 1.08 | 1.12 | −0.04 | theor 1.11 |
+| Bromnatrium | Schu 3.7, 10°, 0.87, 1.10; 3.0, 13°, 0.96, 1.10 | 1.10 | 1.13 | −0.02 | theor 1.12; mean − theor = −0.03 |
+| Jodnatrium | Schu 1.0, 8.2°, 0.78, 1.05 | 1.05 | 1.12 | −0.07 | agrees |
+| Salpetersaures Natron | Sche 0.6, 12°, 0.86, 1.03 | 1.03 | 1.06 | −0.03 | k₁₈ = 1.02 |
+| Natriumformiat | Sche 0.6, 8.8°, 0.72, 0.95 | 0.95 | 0.95 | ±0.00 | agrees |
+| Natriumacetat | Sche 0.2, 4.5°, 0.52, 0.80; 0.4–0.8, 14.5°, 0.69, 0.76 | 0.78 | 0.79 | −0.01 | agrees |
+| Benzolsulfonsaures Natrium | Sche 0.3, 14.5°, 0.67, 0.74 | 0.74 | 0.74 | ±0.00 | agrees |
+| Chlorkalium | Schu 1.1, 18.8°, 1.32, 1.29 | 1.29 | 1.47 | −0.18 | agrees |
+| Bromkalium | Schu 1.4, 10.6°, 1.21, 1.50; 1.4, 20.5°, 1.39, 1.31 | 1.40 | 1.48 | −0.08 | agrees |
+| Jodkalium | Schu 1.0, 15.8°, 1.26, 1.34; 1.4, 13.3°, 1.18, 1.34 | 1.34 | 1.48 | −0.14 | agrees |
+| Salpetersaures Kalium | de Heen —, 18°, 1.24, 1.24; Sche 0.5, 7°, 0.92, 1.30; Schu 1.6, 8°, 0.79, 1.06; 1.7, 13.8°, 0.95, 1.07; 0.8, 21.7°, 1.38, 1.26 | 1.22 | 1.38 | −0.16 | Sche k₁₈ = 1.29 |
+| Chlorammonium | Sche 0.9, 17.5°, 1.31, 1.33; Schu 2.4, 20.5°, 1.34, 1.26 | 1.30 | 1.44 | −0.143 | agrees (−0.14) |
+| Chlorlithium | Schu 3.2, 5.4°, 0.65, 0.93; 3.3, 8.8°, 0.76, 1.00 | 0.97 | 0.92 | +0.05 | **first k₁₈ should be 0.97, not 0.93** (from k = 0.65, t = 5.4°) |
+| Bromlithium | Schu 2.2, 8.1°, 0.78, 1.05 | 1.05 | 0.93 | +0.12 | agrees |
+| Jodlithium | Schu 1.2, 9.9°, 0.80, 1.01; 0.9, 13.2°, 0.77, 0.88 | 0.94 | 0.93 | +0.01 | agrees |
+| Silbernitrat | Sche 0.13, 3.5°, 0.81, 1.31; 0.29, 7.5°, 0.90, 1.23 | 1.27 | 1.25 | +0.02 | agrees |
+
+Three separate cases. **Rounding** (≤ 0.01): KOH, NaOH, NaNO₃, KNO₃ row, NaBr, NaCl theor. **Error of subtraction by the author or the printer:** HCl Diff (−0.26 against −0.19) and HNO₃ Diff (−0.03 against −0.05); both read again on an enlarged crop. **Error of one reduced number:** LiCl 0.93 (the print of k or t can be the wrong item; the page does not decide). HCl theory: uv/(u+v)·0.04768 = 52.5 × 0.04768 = 2.503, printed 2.49.
+
+Over the 20 electrolytes (my count): mean signed deviation −3.5%, mean absolute deviation 5.6%, largest 12.9% (LiBr; KCl −12.2%). 14 negative, 4 positive, 2 zero.
+
+**p. 628–629, inference and uncertainty as the author states them.** "Die Übereinstimmung … lässt nichts zu wünschen übrig" (p. 628). Error of a measured k "auf mindestens 5%—8%" (p. 629). u and v good to 2%—3% "im allgemeinen"; a 6% error of u(H) enters k with about 1% or less. Effect of finite concentration: in a cylinder with m nowhere above 0.1 and a salt of large activity coefficient, probably less than 1% from the limit. NaCl: Scheffer, Schumeister, de Heen give 1.11, 1.04, 1.16, mean 1.10, theory 1.12; Wroblewski (0.88) and "Stephan" [sic] (1.19) could be left out.
+
+**Error in the prose, p. 629** (read on an enlarged crop): "Auffallend scheint mir hingegen, dass die Kalium-Verbindungen sämtlich grössere k aufweisen, als der theoretischen Formel entspricht." In the table all five potassium rows have measured k **smaller** than theory (−0.25 KOH, −0.18 KCl, −0.08 KBr, −0.14 KJ, −0.16 KNO₃). Translation of the sentence (by the agent): "It seems striking to me, however, that all the potassium compounds show larger k than corresponds to the theoretical formula."
+
+**pp. 630–633, mixtures (Marignac, Ann. chim. phys. (5) 2, 546, 1874).** Three ions, common ion 1, concentrations c₁, c₂ in g-equivalents per cm³; zero current gives dP/dx. Printed with slips: dP/dx denominator "v₁(c₁ + c)" for v₁(c₁ + c₂) (p. 630); S₁ numerator "c₁(v₁ + v₂'')" for c₁(v₂' + v₂''); in S₂' "vc₁" for v₁c₁; in S₂'' the second derivative is printed dc₂/dx for dc₁/dx (p. 631). Eq. (15), the ratio S₂'/S₂'', is printed correctly. Approximation (p. 632): S₂'/S₂'' = c₁v₂'/(c₂v₂''), so with equal weights g₁/g₂ = v₂'/v₂''.
+
+Tab. 4: "I" salts, "II" weight ratio found in the outer vessel (Marignac), "III" ratio of ion speeds (Nernst), "Diff."
+
+| I | II | III | Diff. | III recomputed |
+|---|---|---|---|---|
+| KCl/KNO₃ | 1.06 | 1.12 | −0.06 | 63/56 = 1.125 |
+| NaCl/NaNO₃ | 1.04 | 1.12 | −0.08 | 1.125 |
+| NH₄Cl/NH₄NO₃ | 1.05 | 1.12 | −0.07 | 1.125 |
+| KBr/KNO₃ | 1.08 | 1.14 | −0.06 | 64/56 = 1.143 |
+| KJ/KNO₃ | 1.10 | 1.14 | −0.04 | 1.143 |
+| KCl/NH₄Cl | 1.16 | 1.03 | +0.13 | 60/58 = 1.03 |
+| KNO₃/NH₄NO₃ | 1.02 | 1.03 | −0.01 | 1.03 |
+
+Tab. 5 (p. 632–633), the cases with very different speeds, where the approximation fails as expected:
+
+| I | II | III |
+|---|---|---|
+| AgNO₃/NaNO₃ | 1.17 | 1.32 |
+| KCl/NaCl | 1.43 | 1.62 |
+| KNO₃/NaNO₃ | 1.47 | 1.62 |
+| NH₄Cl/NaCl | 1.15 | 1.57 |
+| HCl/KCl | 3.0 | 5.3 |
+| HNO₃/KNO₃ | 3.0 | 5.3 |
+
+All III values recompute from the table of speeds. Marignac's rule (the difference of rates is larger in the mixture than apart) follows (p. 633). Measured finding (Marignac) with an approximate theory (Nernst).
+
+**p. 634, higher concentrations.** Undissociated salt diffuses as a non-electrolyte with force κ per g-molecule; fraction 1−a by (2), fraction a by (8). The printed formula has a bracket in the wrong place: −p₀qz must multiply both terms. Not carried out. Relation of a to c from conductivity or from Ostwald's relation (ZPC 2, 270).
+
+**pp. 634–636, section 8: the liquid-junction potential. THE EARLIEST PRINTING FOUND IS HERE, 1888, not 1889.** From (6), with c = p/p₀, integrate from p₂ to p₁ (p. 635):
+
+(16) P₁ − P₀ = p₀ (u−v)/(u+v) log. p₁/p₂ .
+
+(The index "P₀" does not match "p₂": a slip.) "log." is the natural logarithm. p₀ for unit electricity: 1.037·10⁻⁴ × 23100 × 981000 = 2.35 × 10⁶, so
+
+E = 2.35 × 10⁶ (u−v)/(u+v) log. p₁/p₂ (cgs) = **0.0235 (u−v)/(u+v) log. p₁/p₂ Volt**.
+
+Recomputed: 2.350 × 10⁶ erg-units; 0.0235 V = RT/F at 273 K (modern 0.02354 V). The value holds at 0° only; the text does not say so.
+
+The page continues (p. 635): these forces act in concentration currents, "sie sind aber deshalb nicht die einzig wirksamen", because of the two metal–liquid surfaces. v. Helmholtz treated concentration currents thermodynamically, from transport numbers and vapour pressures. Nernst: "Ich bin seit längerer Zeit damit beschäftigt, die Konzentrationsströme in Säuren und solchen Salzen … zu messen", with mercury electrodes covered by the insoluble mercury salt. He reports that the heat of dilution of sulphuric acid from the cell Hg, Hg₂SO₄, conc. H₂SO₄, dil. H₂SO₄, Hg₂SO₄, Hg came out "sehr weit" from the truth and that he will return to it (p. 635–636). p. 636: Helmholtz's formula and eq. (16) are both "a constant times the logarithm of the concentration ratio"; Helmholtz found an infinite e.m.f. against pure water thermodynamically, Nernst the same "durch rein mechanische Betrachtungen geleitet".
+
+**pp. 636–637, section 9.** Five kinds of force on ions: electrostatic, osmotic (potential p₀ log p), gravity and centrifugal, para- and diamagnetic, electromagnetic. Force 1 alone = conduction (Hittorf, Kohlrausch). Forces 1 and 2 = diffusion, this paper; "hierbei mussten … die van't Hoffsche Hypothese vom osmotischen Druck und die Arrheniussche Hypothese von der elektrolytischen Dissociation herangezogen werden; dieselben schienen in der That sich auch hier auf das Beste zu bewähren." (p. 637). Translation by the agent: "van 't Hoff's hypothesis of osmotic pressure and Arrhenius's hypothesis of electrolytic dissociation had to be drawn on; they indeed seemed to prove themselves here too in the best way." He announces further papers on the other forces and predicts analogues of the Hall and Ettingshausen effects in electrolytes.
+
+Persons on the pages of N1 (all "use of work" unless said): Berthollet, Fick, Wroblewski, van 't Hoff, G. Wiedemann, Long, Lenz, Regnault, Ostwald, Scheffer, Stefan, Graham, Hittorf, Kohlrausch, Clausius, Arrhenius, Planck (p. 618 footnote, "vgl. auch"), de Heen, Schumeister, Weber, Marignac, Coulomb, Moser, Helmholtz, Hall, v. Ettingshausen. **No thanks to any person occurs on pp. 613–637.**
+
+## B. Paper N2 (1889): the electromotive action of the ions
+
+### B.1 Head
+
+| Item | Value | Where seen |
+|---|---|---|
+| Title | "Die elektromotorische Wirksamkeit der Jonen." Von Walther Nernst. "(Mit 3 Holzschnitten.)" | p. 129, IMG |
+| Journal | Zeitschrift für physikalische Chemie 4 (1889) 129–181 | p. 129, IMG |
+| Earlier print | "[Kapitel 3, 5, 6, 7 im Auszuge bereits mitgeteilt: Berl. Sitzungsber. S. 83—95. 1889.]" | p. 129, IMG |
+| Dateline | "Leipzig, Zweites (physikalisch-)chemisches Laboratorium, Mai 1889." | p. 181, IMG |
+| Date of issue | ZPC 4, Heft 2, "Ausgegeben am 20. August 1889." | OCR of the contents leaf |
+| Scan | https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4 | |
+| Page to leaf | p. 129 = leaf 142, p. 130 = leaf 143, … p. 181 = leaf 194 (leaf = page + 13); tested on leaves 142–152 and 194 | IMG |
+
+The 12 sections (p. 129): 1 Fundamentalhypothesen; 2 general principle; 3 potential difference of two concentrations; 4 liquid chains; 5 e.m.f. at reversible electrodes; 6 dissolution of solids; 7 theory of concentration cells; 8 Messungen; 9 comparison with v. Helmholtz; 10 boundary of two electrolytes; 11 thermocells; 12 galvanic cells.
+
+### B.1a Symbol table of the 1889 memoir (that of 1888 is in part A.2)
+
+| Symbol | Meaning in the paper | Unit | First page | Note for the book |
+|---|---|---|---|---|
+| u, v | mobility of cation, of anion (Kohlrausch, at m = 0,1) | relative to mercury | 133 | not the factor 1.16 of 1888 |
+| p, p₁, p₂ | osmotic pressure of the ion | pressure | 136 | p = p₀c |
+| p₀ | pressure of a solution with unit ion charge in unit volume; "elektrolytische Gaskonstante" | 0.860 T × 10⁻⁴ volt | 137–138 | RT/F |
+| P (pp.133–137) | electric potential in the solution | | 135 | sign opposite to modern φ |
+| P, P′ (pp.147 ff.) | electrolytic solution tension of the cation electrode, of the anion electrode | pressure | 148, 149 | **same letter as the potential** |
+| ε′, ε″ | charge carried by cation and anion, u/(u+v), v/(u+v) | unit charge | 137 | transference numbers t+, t− |
+| n | transport number of the anion | | 145 | |
+| μ₁, μ₂ | concentration | g-equivalents per litre | 158 | |
+| k₁, k₂ (agent's letter) | measured conductivity of a solution | mercury units | 160 | ratio used for p₁/p₂ |
+| π₀, π, V₀ | vapour pressure of water, of solution, vapour volume | | 162 | |
+| T | temperature | absolute | 138 | |
+| E, E_I … E_VII | e.m.f. of the numbered chain | volt | 138 | |
+| w, w′ | valence of cation, anion | | 176 | |
+| A | contact term of the two metals | volt | 177 | |
+
+### B.2 Page map, pp. 129–139
+
+**pp. 129–130.** Helmholtz 1879 computed the e.m.f. of concentration currents from vapour pressures and Hittorf numbers, by mechanical theory of heat "mit teilweiser Hinzuziehung des zweiten Hauptsatzes". The mechanism and seat of the force stayed open. The year 1879 is Nernst's word ("Bedeutend später, im Jahre 1879", p.129, IMG, no footnote there); the paper that he cites on p.162 is of November 1877. Nernst: his diffusion paper (ZPC 2, 613) shows that van 't Hoff's theory, with free ions "nach dem Vorgange von Clausius", gives a simple picture of one class of e.m.f.
+
+**p. 131, assumptions (model of the time).** (a) van 't Hoff: dissolved molecules have the partial pressure of the same substance as a gas in the same volume; so the gas laws hold. (b) Equivalent: the reversible work of a change in solution equals that of the gas. (c) Real solutions deviate from "idealer Lösungen".
+
+**p. 132.** All calculations are for "ideale Lösungen" of binary electrolytes, fully dissociated (Arrhenius, ZPC 1, 631; also from thermodynamics: "Ostwald und Nernst: ib. 3, 120. 1889"). Real electrolytes would need a correction, mostly not applied. Mobilities: Kohlrausch; here only ratios enter.
+
+**p. 133, mobilities at 18°** (Kohlrausch, Wied. Ann. 26, 214, 1885, **without** the factor 1.16 of 1888):
+
+| | K | NH₄ | Na | Li | Ag | H |
+|---|---|---|---|---|---|---|
+| cation u | 52 | 50 | 32 | 24 | 42 | 272 |
+
+| | Cl | Br | J | NO₃ | ClO₃ | C₂H₃O₂ | OH |
+|---|---|---|---|---|---|---|---|
+| anion v | 54 | 55 | 55 | 48 | 43 | 26 | 143 |
+
+Error "meistens weniger als eine Einheit der letzten Stelle". Check named by Nernst: Loeb and Nernst (ZPC 2, 956, 1888) found the transport number of AgClO₃ = 0·505; "aus obigen Werten" 42/(42+42) = 0·50. The table above the sentence prints ClO₃ = 43; Kohlrausch p. 214 prints 42 (see part D.1). So 43 is a misprint.
+
+**pp. 133–136, superposition principle.** Two equal-shaped systems that differ only in that all ion partial pressures are n times larger have the same e.m.f. at corresponding points. Proof from zero net ion flux through closed surfaces, with p₀ ln p + P for cations and p₀ ln p − P for anions, giving eqs. (α)–(ε) (p. 135). The author states the gap: uniqueness of P₁ from (γ) and (ε) is not proved; he says that he has made the independence of n only "wahrscheinlich" (p. 136). Label: argument with a stated gap, tested by experiment.
+
+**pp. 136–137, eq. (1), a reversible-work derivation.** Work to move +ε′ from potential P₁ to P₂ and −ε″ back: (P₂ − P₁)(ε′ + ε″). With ε′ = u/(u+v), ε″ = v/(u+v), ε′+ε″ = 1; cations go from p₁ to p₂ and anions from p₂ to p₁; work = ε′∫V dp + ε″∫V dp with pV = p₀ (p₀: pressure with unit charge of the ion per unit volume):
+
+(1) P₁ − P₂ = (u−v)/(u+v) · p₀ ln (p₁/p₂).
+
+For u > v and p₁ > p₂, P₁ − P₂ > 0 and the current goes "von der konzentrierten zur verdünnten Lösung". The dilute side becomes positive (p. 139). Therefore P is not the modern φ of the solution at the point; the modern φ(dilute) − φ(conc.) = +(u−v)/(u+v)(RT/F) ln(c_conc/c_dil).
+
+**p. 138, eqs. (2) and (3).** 1.037 × 10⁻⁴ g H per unit charge (cgs); p of 1 g-molecule per ccm = 23080 × 981000 (cgs) at 0°; p₀ = 23080 × 981000 × 1.037 × 10⁻⁴; divide by 10⁸ for volts.
+
+(2) E₁ − E₂ = 0.02347 (u−v)/(u+v) ln (p₁/p₂) Volt (at 0°).
+(3) E₁ − E₂ = 0.860 T (u−v)/(u+v) ln (p₁/p₂) × 10⁻⁴ Volt.
+
+Recomputed: p₀ = 2.3480 × 10⁶, so 0.02348 V; /273 = 0.8601 × 10⁻⁴. Modern R/F = 0.8617 × 10⁻⁴ V/K (difference 0.2%). Name: "elektrolytische Gaskonstante". Nernst: these equations he had already obtained "durch wesentlich andere Betrachtungen" (footnote: l.c. 635. 1888). Against pure water the formula gives an infinite value (footnote: unless the water itself dissociates).
+
+**p. 139.** Largest observable junction value: with a normal solution against 1/1000 normal and (u−v)/(u+v) → 1 "höchstens 0.15 Volt" (recomputed limit at 0°: 0.162 V; at 18°: 0.173 V; for HCl with p. 133 values: 0.11–0.12 V). A direct electrostatic test is possible but not decisive (surface charges).
+
+### B.3 Page map, pp. 140–148 (leaves 153–161, IMG)
+
+**p. 140, liquid chains, eq. (4).** Scheme (I): p₁,u₁,v₁ | p₂,u₁,v₁ | p₂,u₂,v₂ | p₁,u₂,v₂ | p₁,u₁,v₁. Printed example: 0·1 KCl | 0·01 KCl | 0·01 HCl | 0·1 HCl | 0·1 KCl (g-equivalents per litre). Of four boundaries, the two between different electrolytes at the same p are equal by the superposition principle and act against each other. Only the two diffusion layers of one electrolyte stay:
+
+(4) E_I = 0.860 T ( (u₁−v₁)/(u₁+v₁) − (u₂−v₂)/(u₂+v₂) ) ln(p₁/p₂) × 10⁻⁴ Volt.
+
+E_I > 0: current flows through (I) from left to right.
+
+**p. 141, apparatus (Fig. 1).** Worm Müller did not study such chains; Nernst measured them himself. End electrodes: mercury under calomel (chlorides); 0·1-normal K₂SO₄ with mercury under Hg₂SO₄ (silver salts). The e.m.f. between the two end electrodes alone was also measured and removed. Lippmann electrometer, compensation method, 1/10000 V; standard: Clark element, also calibrated with a silver voltameter (Loeb and Nernst, l.c. 953, 1888).
+
+**p. 142, Tab. I** (measured by Nernst). Chain: AgClO₃ | AgClO₃ | AgO₃SC₆H₅ | AgO₃SC₆H₅ | AgClO₃.
+
+| concentrations | | | | | E.M.F. / Volt |
+|---|---|---|---|---|---|
+| 0·025 | 0·0025 | 0·0025 | 0·025 | 0·025 | 0·0146 |
+| 0·01 | 0·002 | 0·002 | 0·01 | 0·01 | 0·0101 |
+
+Printed test: ratio must be ln 10 : ln 5 = 1·43; observed 0·0146/0·0101 = 1·45. Recomputed: 1.4307 and 1.4455. Agreement 1%. Absolute values (agent, not printed by Nernst; (u−v)/(u+v) = −0.010 and +0.308, 18°): eq. (4) gives 0.0183 and 0.0128 V, so observed/predicted = 0.80 and 0.79.
+
+**pp. 142–143, Tab. II** (observed by Nernst at 18°; p₁ = 1/10 normal, p₂ = 1/100 normal; sign + = current left to right; column III from Kohlrausch's numbers; anion of pseudocumenesulfonic acid from the Loeb–Nernst transport number 0.287, (0.287/0.713)·42 = 16·9).
+
+| Elektrolyte | E. K. beob. in Volts | (u₁−v₁)/(u₁+v₁) − (u₂−v₂)/(u₂+v₂) | quotient |
+|---|---|---|---|
+| KCl, NaCl | +0·0111 | +0·237 | 0·0469 |
+| KCl, LiCl | +0·0183 | +0·366 | 0·0500 |
+| KCl, NH₄Cl | +0·0004 | +0·019 | 0·0211 |
+| NH₄Cl, NaCl | +0·0098 | +0·218 | 0·0450 |
+| KCl, HCl | −0·0357 | −0·688 | 0·0519 |
+| KCl, HNO₃ | −0·0378 | −0·719 | 0·0526 |
+| KCl, HO₃SC₉H₁₁ | −0·0469 | −0·902 | 0·0520 |
+
+Recomputed: column III agrees with the p. 133 mobilities within 0.001; column IV agrees except row 1 (0.0111/0.237 = 0.0468, printed 0·0469). All seven signs agree with theory. Nernst rejects the two rows with small mobility differences (KCl,NH₄Cl; NH₄Cl,NaCl) as not decisive (1% error in u, v is enough).
+
+**p. 144, the gas constant from measurement.** Quotient / [(273+18) ln 10 = 670]. Acids, mean 0·0522 → 0·78 × 10⁻⁴; other two rows, mean 0·0485 → 0·72 × 10⁻⁴; theory 0·860 × 10⁻⁴. Correction: use conductivity ratio instead of concentration ratio, because "inaktive Molekeln" grow with concentration. KCl (Kohlrausch, l.c. 195, 1885): ln(10·47/1·147) = 2·303 × 0·960. "about 4%" for the others too: 0·81 and 0·75. "Discrepanz von 6 bez. 13%" stays; cause "muss hier unerörtert bleiben" (ion mobilities, "was jedoch nicht wahrscheinlich", or superposition applied to non-ideal electrolytes). All recomputed values agree.
+
+**pp. 144–145, the author's priority claim (historical claim, D).** "Wenn man sich erinnert, dass wir hier zum ersten Male auf Grund eingehender Vorstellungen über die Wirkungsweise einer galvanischen Kette deren elektromotorische Kraft aus anderweitigen physikalischen Grössen mit ziemlicher Annäherung berechnet [...] haben ..." (translation by the agent: "... that here for the first time, from detailed ideas on how a galvanic chain acts, we have computed its e.m.f. with fair approximation from other physical quantities ...").
+
+**p. 145, eq. (5) and Tab. III, IV.** n = anion transport number; (u−v)/(u+v) = 1 − 2n.
+
+(5) E_I = 0.860 T · 2(n₂ − n₁) ln(p₁/p₂) × 10⁻⁴ Volt.
+
+Tab. III, n at 18° (Loeb and Nernst, l.c. 958, 1888): AgClO₃ 0·505; AgNO₃ 0·527; AgClO₄ 0·516; AgO₃SC₉H₁₁ 0·287; AgO₃SC₆H₅ 0·346.
+
+Tab. IV (observed by Nernst; 0·025 and 0·0025):
+
+| Elektrolyte | E. K. beob. | 2(n₂−n₁) | quotient |
+|---|---|---|---|
+| AgClO₃, AgNO₃ | +0·0026 | +0·044 | 0·0591 |
+| AgClO₃, AgClO₄ | +0·0016 | +0·022 | 0·0727 |
+| AgClO₃, AgO₃SC₉H₁₁ | −0·0214 | −0·436 | 0·0491 |
+| AgClO₃, AgO₃SC₆H₅ | −0·0146 | −0·318 | 0·0460 |
+
+Recomputed: column III exact; quotients 0.0591, 0.0727, 0.0491, 0.0459 (last digit of row 4 differs by 1). Nernst gives no weight to rows 1–2 (p. 146: small n₂−n₁). Rows 3–4 give 0.73 and 0.69 × 10⁻⁴ (agent, /670), that is 15% and 20% below 0.860.
+
+**p. 146.** Qualitative account: a liquid chain is like a compressed-gas reservoir with a leaking piston; "ein nicht umkehrbarer und von ihr untrennbarer Vorgang verbunden, nämlich die Diffusion". So the author says that the liquid chain is not reversible.
+
+**pp. 147–148, §5, eqs. (6) and (7).** Definition: an electrode is reversible if a charge sent out and back needs no work. Work to move charge ε from P₁ to P₂ is (P₂−P₁)ε; charge +1 (cgs) carries 0·01118 g Ag. E = potential difference metal–electrolyte, the work to take +1 from the solution into the metal; p = osmotic partial pressure of the metal's ions. Change p to p+dp: dE = −V dp (compress the ions that move with +1 from p+dp to p); with pV = p₀: E = A − p₀ ln p, that is
+
+(6) E = p₀ ln (P/p), "wo P dann eine andere Konstante ist";
+(7) E = 0.860 T ln (P/p) × 10⁻⁴ Volt.
+
+Assumptions: reversible electrode; ideal ion solution (pV = p₀); monovalent metal; P independent of p. No name for P on p. 148. Sign: E falls when p rises, so in modern terms E = φ(solution) − φ(metal), or φ_M − φ_S = (RT/F) ln(p/P). Electrodes reversible to the anion (silver coated with AgCl in a chloride) are introduced on p. 148.
+
+### B.4 Page map, pp. 149–154 (leaves 162–167, IMG)
+
+**pp. 148–149, electrodes reversible to the anion.** A metal coated with its insoluble salt, in a solution with the same anion (Ag with AgCl in KCl; Hg with calomel in ZnCl₂, "von Herrn v. Helmholtz [...] mehrfach angewendet"). It behaves "wie wenn sie etwa aus einer metallisch leitenden Modifikation des Chlors gefertigt wäre".
+
+(8) E′ = p₀ ln (p/P′) = 0.860 T ln (p/P′) × 10⁻⁴ Volt (p: anion pressure).
+
+p. 149–150: P and P′ belong to the electrode alone, not to the electrolyte; dimension of a pressure.
+
+**pp. 150–153, §6, what P is (model of the time).** Analogy with vapour tension: in van 't Hoff's theory a dissolving body drives molecules into solution until their osmotic partial pressure equals its "Lösungstension" (p. 150; "was übrigens schon mehrfach vermutet worden ist"). p. 151: metals can go into solution as ions; "Hiernach besässe jedes Metall in Wasser eine eigentümliche Lösungstension, deren Grösse mit P bezeichnet werden möge." For P > p cations leave the metal; the solution becomes positive; a double layer forms (Helmholtz, Wied. Ann. 7, 337, 1879) and its field stops the process. p. 152: for P < p ions deposit; for P = p no potential difference; the amounts that move are very small; eqs. (6), (7) follow "auf einem neuen Wege". For p = 0 (pure water) every metal would take an infinite negative charge; Nernst links this to Helmholtz's result for a concentration cell with pure water (Berl. Sitzungsber. 1882, S. 836) and concludes that metals and pure water cannot coexist. The anion electrodes get an "elektronegative Lösungstension" P′; they are named "Elektroden zweiter Gattung" (the metal electrodes "erster Gattung").
+
+p. 153, the author's own limit on P: the nature of the forces "kann bis zu einem gewissen Grade vorläufig unentschieden gelassen werden; viel wichtiger ist es zunächst, die mit ihm verbundene Arbeitsleistung zu berechnen." One may operate "mit dem Begriff der „elektrolytischen Lösungstension" [...] wenn man über seine physikalische Deutung auch noch im Unklaren ist" (translation by the agent: "... with the concept of electrolytic solution tension, even if its physical meaning is still unclear"). Other accounts named: Helmholtz (specific attraction of metals for electricity); G. Wiedemann, Elektrizität 1, 251 ff. (attraction between metals and ions); see also L. Sohncke, ZPC 3, 1, 1889.
+
+Label: P enters as an integration constant (p. 148); "solution tension" is its interpretation (model of the time). No value of P is measured or printed on pp. 147–154.
+
+**p. 154, §7, concentration cells, eqs. (9), (10).** Two kinds:
+(II) Ag, 0·1 AgNO₃, 0·01 AgNO₃, Ag
+(III) Hg, Hg₂Cl₂, 0·1 HCl, 0·01 HCl, Hg₂Cl₂, Hg
+Many measurements exist for kind II. For kind III Nernst pointed out its theoretical use (l.c. 635, 1888); he knows of no measurement. The e.m.f. is the sum of the liquid junction (eq. 3) and the two electrode terms (eq. 7 or 8):
+
+(9) E_II = p₀ ( ln (P/p₁) + (u−v)/(u+v) · ln (p₁/p₂) − ln (P/p₂) ) = p₀ · 2v/(u+v) · ln (p₂/p₁)
+(10) E_II = 0.860 T · 2v/(u+v) · ln (p₂/p₁) × 10⁻⁴ Volt
+
+p₁, p₂: osmotic pressure of the cation at the two electrodes. P cancels. The algebra is exact. Step 5 row R3 prints ln(p1/p2); the page prints ln(p₂/p₁).
+
+### B.5 Page map, pp. 155–160 (leaves 168–173, IMG)
+
+**p. 155, eq. (11).**
+
+E_III = p₀ ( ln (p₁/P′) + (u−v)/(u+v) · ln (p₁/p₂) − ln (p₂/P′) ) = p₀ · 2u/(u+v) · ln (p₁/p₂)
+(11) E_III = 0.860 T · 2u/(u+v) · ln (p₁/p₂) × 10⁻⁴ Volt
+
+So the e.m.f. of concentration cells follows "aus den Gasgesetzen und den Überführungszahlen im absoluten Mass". For p₁ > p₂: E_III > 0 (current from concentrated to dilute), E_II < 0 (from dilute to concentrated). Divalent metals "durchaus keine Schwierigkeit"; §§ 7–8 keep to binary univalent electrolytes (a form with the valences is printed later, eqs. (18), (19), p. 176 and p. 179).
+
+**pp. 155–156, the silver test.** Cell Ag | AgNO₃ 0·1 ‖ AgNO₃ 0·01 | Ag at 18°: observed (mean of many determinations, by Nernst) 0·055 V. v/(u+v) = 0·527 "nach übereinstimmenden Messungen von Hittorf, sowie von Loeb und mir". Printed:
+
+E_II = 0.860 × 291 × 2 × 0.527 × 2.302 × 10⁻⁴ = 0·0608 Volt
+
+Recomputed product: **0.06072**, which rounds to 0.0607, not 0.0608 (last-digit slip; 0.13%). Correction by conductivity: ln(8·86/1·017) = 2·302 × 0·940 (Kohlrausch, l.c. 195, 1885); printed E_II = 0·0572 V; recomputed 0.0571. Observed minus computed: −0.0021 V (4% of computed). Nernst: much less than the observational error, because of unequal silver electrodes in dilute solution.
+
+**pp. 156–158, method for chains of type III.** Mercury under its insoluble salt ("Depolarisator"); Fig. 2, two tube pairs, four combinations averaged, repeated over 1–2 days; mean reliable "bis auf 1% bis 2%" in most cases. Test on KCl 0·1/0·01 (resistance readings, proportional to e.m.f.): without depolarizer 308, 314, 328, 329, 322 (means 320 / 323·2); with Hg₂Cl₂ 319, 326, 338, 332, 325 (328 / 330·2); with HgO 362, 351, 334, 334, 315 (339 / 333·5). The second mean leaves out the first reading; the paper states this and why. All six means recompute.
+
+**pp. 158–160, definitive measurements** (by Nernst; μ₁, μ₂ in gram-equivalents per litre; E in volts). HCl: (0·105; 0·0180) 0·0710; (0·100; 0·0100) 0·0926; (1·00; 0·100) 0·0965; (1·00; 0·0010) 0·284, only the first two called fit for an exact test. AgCl–silver electrodes, 1·0/0·1: about 0·099. HBr (0·126; 0·0132) 0·0932. KCl (0·125; 0·0125) 0·0532. NaCl (same) 0·0402. LiCl (0·1; 0·01) 0·0354. NH₄Cl (0·1; 0·01) 0·0546 (uncertain). NaBr (0·125; 0·0125) 0·0417. Sodium acetate (same) about 0·066 (uncertain). NaOH (0·235; 0·0300) 0·0178. NH₃ (0·305; 0·0320) about 0·024 (uncertain). KOH (0·100; 0·010) about 0·034.
+
+**p. 160, the two computed columns of Tab. V.** Column 5: eq. (11), Kohlrausch u, v of p. 133, with p₁/p₂ = k₁/k₂ (ratio of measured conductivities, Kohlrausch; for HBr and NaBr the values of HCl and NaCl are used). Column 6: p₁/p₂ = μ₁/μ₂, "d. h. ideale Elektrolyte".
+
+### B.6 Page map, pp. 161–166 (leaves 174–179, IMG)
+
+**p. 161, Tab. V** (IV observed by Nernst; V and VI computed by Nernst; square brackets mark values that he calls unsafe).
+
+| I Elektrolyt | II μ₁ | III μ₂ | IV E beob. | V E ber. korr. | VI E ber. unkorr. |
+|---|---|---|---|---|---|
+| HCl | 0·105 | 0·0180 | 0·0710 | 0·0717 | 0·0736 |
+| „ | 0·1 | 0·01 | 0·0926 | 0·0939 | 0·0962 |
+| BrH | 0·126 | 0·0132 | 0·0932 | 0·0917 | 0·0940 |
+| KCl | 0·125 | 0·0125 | 0·0532 | 0·0542 | 0·0565 |
+| NaCl | 0·125 | 0·0125 | 0·0402 | 0·0408 | 0·0429 |
+| LiCl | 0·1 | 0·01 | 0·0354 | 0·0336 | 0·0355 |
+| NH₄Cl | 0·1 | 0·01 | 0·0546 | 0·0531 | 0·0554 |
+| NaBr | 0·125 | 0·0125 | 0·0417 | 0·0404 | 0·0425 |
+| [NaO₂C₂H₃ | 0·125 | 0·0125 | 0·066] | 0·0604 | 0·0636 |
+| NaOH | 0·235 | 0·030 | 0·0178 | 0·0183 | 0·0188 |
+| [NH₄OH | 0·305 | 0·032 | 0·024] | 0·0188 | 0·0293 |
+| [KOH | 0·1 | 0·01 | 0·0348] | 0·0298 | 0·0307 |
+
+Author's inference: apart from the bracketed rows the agreement of IV and V is "vortreffliche", "grossenteils bis auf weniger als 2 %", all differences inside the errors of observation and of u, v. Recomputed (IV − V)/V for the nine unbracketed rows: HCl −1.0% and −1.4%, HBr +1.6%, KCl −1.8%, NaCl −1.5%; LiCl +5.4%, NH₄Cl +2.8%, NaBr +3.2%, NaOH −2.7%. So 5 of 9 are within 2%. For LiCl the uncorrected value (0·0355) is nearer to observation than the corrected one.
+
+**pp. 161–162, parts of the e.m.f.** Junction part 0.860 T (u−v)/(u+v) ln(p₁/p₂); electrode difference 0.860 T ln(p₁/p₂). For HCl the junction is 0·67 of the electrode part; for u ≫ v both are equal and add; for v ≫ u they cancel and the e.m.f. goes to zero; of the measured electrolytes NaOH comes nearest; LiOH would come nearer, "0·72fache" (recomputed (143−24)/167 = 0.713, so 0·71: last digit).
+
+**pp. 162–164, §9, comparison with Helmholtz (cited: Berl. Sitzungsber. v. 26. November 1877; formula from J. Moser, Wied. Ann. 14, 61, 1881).** Helmholtz solved the problem "mittelst thermodynamischer Behandlungsweise", from vapour pressures; his formulas are not limited to dilute solutions but do not split the force into parts. Dilute form:
+
+(12) E_II = (π₀−π)/π₀ · MS/H₂O · 0.000933 · π₀V₀ · v/(u+v) · ln(c₂/c₁) × 10⁻⁸ Volt
+
+With M = 2m and Regnault's numbers at 20°, 2 × 0.000933 × π₀V₀ is printed as "0·02542 × 10⁻⁸ in absoluten cgs-Einheiten" (checked on an enlarged crop; the exponent must be +8, because eq. (12) multiplies by 10⁻⁸ to give volts). Then
+
+(13) E_II = (π₀−π)/π₀ · mS/18 · 0.867 T · v/(u+v) · ln(p₂/p₁) × 10⁻⁴ Volt
+
+(13) agrees with (10) only if (π₀−π)/π₀ · mS/18 = 2, that is
+
+(14) (π₀−π)/π₀ = 2 ν₁/ν₂ (ν₁ = 1/m solute molecules, ν₂ = S/18 solvent molecules).
+
+0.867 against 0.860 (0.8%): Nernst assigns this to non-ideal water vapour (Helmholtz) and H₂, O₂ (Nernst). The algebra of (14) is correct. The logic: consistency of two theories gives van 't Hoff's vapour-pressure law with the factor 2 of full dissociation.
+
+p. 164, persons (quote, D): "Nun haben zuerst Herr van't Hoff, später Herr Planck den Satz durch thermodynamische Betrachtungen abgeleitet ..."; "Bekanntlich hat daher Herr Arrhenius die van't Hoffsche Dampfdruckformel dahin interpretiert, dass bei Elektrolyten die Jonen als freie Moleküle zu behandeln sind [...] und der gleiche Anlass war es, welcher Herrn Planck eine Dissociation in verdünnten Lösungen vermuten liess." Footnotes: van 't Hoff, Sv. Vet. Ak. Handlingar 21, Nr. 17, 1886, and ZPC 1, 494, 1887; M. Planck, Wied. Ann. 32, 489, 1887; Arrhenius, ZPC 2, 1888. Nernst lists four results: full agreement with Helmholtz; agreement with experiment (Tab. V); a better test of van 't Hoff's formula if Helmholtz is right; "ein dritter, neuer Weg" to that formula after van 't Hoff and Planck.
+
+**pp. 164–165, judgement on Moser and Miesler.** Moser confirmed Helmholtz as far as vapour-pressure measurements allow (Wied. Ann. 14, 62, 1881); his later "elektromotorische Verdünnungskonstanten" (Wien. Sitzungsber. 92, 1885) Nernst calls "mindestens zwecklos". Miesler (Wien. Sitzungsber. 95 and 96, 1887; Monatshefte 8, 371, 1887): silver acetate 0·0107 V, silver nitrate 0·0162 V for a concentration ratio 1:2; eq. (10) at 18° gives 0·0129 and 0·0183 V; Miesler's numbers are good to 10–20% only. Recomputed: AgNO₃ (v/(u+v) = 0.527) 0.0183, exact. Silver acetate with the p. 133 mobilities (u = 42, v = 26) gives 0.0133, not 0.0129; 0.0129 needs v/(u+v) = 0.372; the number used is not stated (open).
+
+**pp. 165–166, §10, two electrolytes.** (IV) Hg, Hg₂Cl₂, p KCl, p NaCl, Hg₂Cl₂, Hg, with equal chloride pressure p. By eq. (8) the two electrode forces are equal and opposite; only the liquid boundary acts. By superposition (p. 140) it does not depend on the common concentration. Measured (Nernst): 0·098 HCl / 0·100 KCl: E = 0·0275; 0·0098 HCl / 0·010 KCl: E = 0·0276.
+
+Tab. VI (18°, gram-molecules per litre, calomel electrodes; the first electrolyte at the negative pole):
+
+| Kombination | E.M.K. / Volt |
+|---|---|
+| 0·086 HCl, 0·1 KCl | 0·0215 |
+| 0·086 HCl, 0·1 NaCl | 0·0265 |
+| 0·086 HCl, 0·1 LiCl | 0·0299 |
+| 0·1 KCl, 0·1 NaCl | 0·0040 |
+| 0·1 KCl, 0·1 LiCl | 0·0069 |
+| 0·1 NaCl, 0·1 LiCl | 0·0027 |
+
+### B.7 Page map, pp. 167–181 (leaves 180–194, IMG)
+
+**pp. 166–167, meaning of Tab. VI.** Each number is uncertain to 0·001 V. The HCl solution was chosen weaker (0·086 n) because strong acids are a little more dissociated than neutral salts. The page prints "In einer 0·086 normalen KCl-Lösung [...] wie derjenige in einer 0·1 normalen KCl-Lösung": the first "KCl" must be "HCl" (misprint). The left electrolyte always has the faster cation; the e.m.f. grows with the difference of cation mobilities. p. 167 footnote: a calculation of these junctions is not given here; "Implizite ist dies bereits in meinen Formeln der gemischten Diffusion geschehen." So the paper prints **no formula for the junction of two different electrolytes**. The later history of the HCl rows is in part D.2 (Planck 1890, p.575).
+
+**p. 168.** "Diffusionsketten": the work comes from mixing without pressure change; comparison with the reversible processes of Boltzmann for the diffusion of two gases (L. Boltzmann, Wien. Sitzungsber. 78, 1878). Class: use of work.
+
+**pp. 168–169, a combined cell (test of addition).** Hg, Hg₂Cl₂, 0·103 HCl, 0·0091 HCl, 0·0091 KCl, Hg₂Cl₂, Hg: observed E = 0·118 V at 18°. Printed parts: (1) electrodes, 0.860 T ln (0·103/0·0091) × 10⁻⁴ = 0·0613; (2) junction in HCl, with the conductivity ratio, 0·0394; (3) HCl|KCl from Tab. VI, 0·0215; sum 0·1222. Recomputed: part (1) is **0.0607**, not 0.0613; sum 0.1216. Also (1) uses the concentration ratio and (2) the conductivity ratio. With one ratio for both (from the printed 0·0394, ln(k₁/k₂) = 2.354), part (1) is 0.0589 and the sum 0.1198, against 0.118 observed (agent).
+
+**Part (3) depends on the dissociation of HCl.** Nernst takes 0·0215 from the pair 0·086 HCl / 0·1 KCl, which in his 1889 model has equal ion pressures (p.169: "gleich konzentrierten (sehr verdünnten und daher vom gleichen Partialdruck der Ionen)"), so the choice was consistent for him. If HCl is as dissociated as KCl (the view of 1890), equal concentrations are equal ion pressures; the value then is near the observation at 0·0098 HCl / 0·010 KCl, 0·0276 V (p.166), and the sum is 0.0607 + 0.0394 + 0.0276 = 0.1277 V, 8% above the observed 0·118 V (the printed sum 0·1222 is 3.6% above). p.168 also says that taking out the 0·0091 HCl solution lowered the e.m.f. "um etwa 6 %". See part D.2.
+
+**pp. 169–175, §11, thermocells** (outside the three ids). van 't Hoff: p = aμT. Chain V gives
+
+(15) E_V = 0.860 [ T₁ (u₁−v₁)/(u₁+v₁) − T₂ (u₂−v₂)/(u₂+v₂) ] ln (μ₁/μ₂) × 10⁻⁴
+
+(the line above (15) prints aT₁ for aT₂ in one logarithm). Chain VI: E_VI = ε + 0.860 (T₁ ln (aμT₁/P₁′) − T₂ ln (aμT₂/P₂′)) × 10⁻⁴; ε (thermal force in the solution), P₁′, P₂′ unknown (eq. 16). Two such chains against each other:
+
+(17) E_VII = 0.860 (T₁ − T₂) ln (μ₁/μ₂) × 10⁻⁴ Volt
+
+Tab. VII–IX test (17) through the quotient (E₂−E₁)/((t₂−t₁) ln(μ₁/μ₂)), units 10⁻⁴. Data by Nernst.
+
+| electrolyte | μ₁; μ₂ | t₂−t₁ | E₁; E₂ | printed | recomputed |
+|---|---|---|---|---|---|
+| HCl | 0·2; 0·1 | 30−0 | 0·0104; 0·0132 | 1·3 | 1.35 |
+| HCl | 0·2; 0·01 | 22−8 | 0·0050; 0·0085 | 0·83 | 0.83 |
+| HCl | 0·1; 0·01 | 30−0 | 0·0132; 0·0179 | 0·69 | 0.68 |
+| HCl | 0·1; 0·01 | 24−5 | 0·0082; 0·0115 | 0·76 | 0.75 |
+| NaOH | 0·24; 0·06 | 37−0 | 0·0154; 0·0192 | **0·91** | **0.74** |
+| NaOH | 0·24; 0·015 | 22−5 | 0·0072; 0·0099 | 0·58 | 0.57 |
+| NaOH | 0·06; 0·015 | 37−0 | 0·0192; 0·0223 | 0·60 | 0.60 |
+| LiCl | 0·1; 0·01 | 30−0 | 0·0195; 0·0254 | 0·86 | 0.85 |
+| LiCl | 0·1; 0·01 | 22−8 | 0·0094; 0·0126 | 0·99 | 0.99 |
+
+Printed means: 0·89, 0·70, 0·92; general mean 0·84, raised to 0·87 by the 3–4% dissociation correction, against 0·86. The first NaOH quotient is an arithmetic error on the page (checked on an enlarged crop). With recomputed rows the means are 0.90, 0.64, 0.92 and the general mean 0.82 (0.85 after the same correction).
+
+p. 172: the current in the solution always went from the colder to the warmer electrode. Tab. X (NaCl, KCl) gives e.m.f. values only; the quotients "schwankten in ganz regelloser Weise von 0·4 bis 1·4 × 10⁻⁴" (p. 174).
+
+**pp. 176–180, §12, galvanic elements; general valence is printed here.** Cell with one electrode reversible to the cation (valence w) and one to the anion (valence w′):
+
+(18) E = (p₀/w) ln (P/p) + (p₀/w′) ln (P′/p′) + A
+
+A: possible contact force of the two metals, "wahrscheinlich [...] Null oder wenigstens sehr klein" (G. Wiedemann). Consequences: at high dilution E can be made as large as we like (seen by A. Wright for the Clark cell and Helmholtz for the calomel cell). Calomel cell with ZnCl₂ (w = 2, chloride pressure 2p): E₁ − E₂ = (3/2) p₀ ln (μ₂/μ₁); comparison with Helmholtz (Berl. Sitzungsber. 2. Februar and 27. Juli 1882) gives (π₀−π)/π₀ = 3 ν₁/ν₂ (three ions). p. 178: Hg, Hg₂Cl₂, HCl, AgCl, Ag: E = p₀ ln (P₂′/P₁′) + A, independent of concentration; "fand ich bestätigt" (no numbers). Daniell cell (equal mobilities of Zn²⁺ and Cu²⁺, u; v of SO₄):
+
+(19) E = (p₀/2) ( ln (P₁p₂ / (P₂p₁)) + (u−v)/(u+v) · ln (p₁/p₂) ) + A
+
+concentration part p₀ · v/(u+v) · ln (p₂/p₁) (recomputed: exact). Tests by Wright and Thompson (data in Wiedemann, Elektrizität 4, II, 1255–1259, 1885).
+
+**pp. 180–181, the author's close.** "Ausgehend von den Anschauungen [...] nach den Arbeiten von Hittorf, Clausius, Kohlrausch und in neuerer Zeit vornehmlich von van't Hoff, Ostwald und Arrhenius [...]". He calls the discrepancy in the liquid chains the only one, "nur nach wenigen Prozenten zählend" (his own p. 144 gives 6% and 13%). He asks for the solution tensions "im absoluten Masse zu ermitteln": they are **not determined** in this paper.
+
+Thanks (p. 181, quote): "Zum Schlusse dieser Arbeit erfülle ich die angenehme Pflicht, meinem hochverehrten Chef, Herrn Professor W. Ostwald, für die vielfache Anregung bei Ausführung dieser Arbeit meinen herzlichsten Dank auszusprechen. Auch meinem verehrten Kollegen, Herrn Dr. J. Wagner, bin ich für die freundliche Überlassung titrierter Lösungen grossen Dank schuldig."
+
+Dateline: "Leipzig, Zweites (physikalisch-)chemisches Laboratorium, Mai 1889."
+
+## Part E. The modern proof that the chapter needs (agent; E.2 and E.3 checked in `cells.py`; E.4 by hand, its 1:1 case also in `cells.py`)
+
+### E.1 Assumptions
+
+| | Assumption | Kind | What Nernst has |
+|---|---|---|---|
+| A1 | Each ion is an ideal dilute solute: μ_i = μ_i° + RT ln c_i | approximation (limit c → 0) | p_i = p₀c_i (1888 p.615; 1889 p.131) |
+| A2 | Speed = (D_i/RT) × force per mole; the same D_i for the osmotic force and the electric force: J_i = −D_i(∇c_i + z_i c_i F∇φ/RT) | model; the equality of the two frictions was justified later (Einstein 1905, later knowledge) | one force constant J per ion (1888 pp.618–621) |
+| A3 | D_i does not depend on c; no ion acts on another except through φ; all salt is dissociated | approximation (limit c → 0) | stated, 1888 p.618 |
+| A4 | Local neutrality Σ z_i c_i = 0 | approximation: holds over lengths much larger than the screening length | 1888 p.619, from "das Grundgesetz der Elektrostatik" |
+| A5 | No net current: Σ z_i J_i = 0 | condition of the experiment | 1888 p.621, eq.(5) |
+| A6 | No flow of the solvent | approximation | not stated |
+
+A4 does not say that there is no field. The charges that make the field are too small to change the concentrations (Nernst puts them "auf der Oberfläche der diffundierenden Flüssigkeit", p.620; Planck 1890 criticises the assumption of no free charge in the interior).
+
+### E.2 Diffusion of one salt M(ν+) X(ν−), charges z and −w, with ν+z = ν−w
+
+c is the salt concentration, c+ = ν+c, c− = ν−c. D+, D− are the ion diffusivities.
+
+1. Zero current, z J+ = w J−, gives D+(∇c + z c ∇ψ) = D−(∇c − w c ∇ψ), with ψ = Fφ/RT.
+2. Therefore **∇φ = −(RT/F) · (D+ − D−)/(zD+ + wD−) · ∇ln c**.
+3. Put this into J = J+/ν+: **J = −D ∇c with D = D+D−(z + w)/(zD+ + wD−)**.
+4. For a 1:1 salt: D = 2D+D−/(D+ + D−). With D = RT × (mobility per mole) this is D = 2uvRT/(u + v). Nernst prints eq.(9), 1888 p.621, with p₀ and the factor 1.121 × 10⁻⁴; the letter R does not occur.
+
+Status: exact theorem under A1–A6. Fick's law with a constant D is a result, not an assumption.
+
+### E.3 The liquid junction
+
+With the transference numbers t+ = zD+/(zD+ + wD−), t− = 1 − t+, step 2 reads ∇φ = −(RT/F)(t+/z − t−/w)∇ln c. The right side is a total differential, so the integral depends only on the two end concentrations and not on the shape of the boundary layer:
+
+**φ(II) − φ(I) = (RT/F)(t+/z − t−/w) ln(c_I/c_II).**
+
+1:1 salt: φ(II) − φ(I) = (RT/F) (u − v)/(u + v) ln(c_I/c_II). With c_I > c_II and u > v the dilute side is positive (1889 p.139). Status: exact theorem under A1–A6 for ONE electrolyte at two concentrations. It was first printed, as the earliest printing that this search found, in 1888 eq.(16), p.635, with 0.0235 V (the value at 0°).
+
+The same junction for two different 1:1 electrolytes with a common anion, at equal total concentration c (Planck 1890 did the general case; 1889 prints no formula): the total c stays constant, so zero current gives ∇ψ = −(D1 − D2)∇c1/((D1 − D2)c1 + (D2 + D−)c). Integration from c1 = c (side I) to c1 = 0 (side II):
+
+**φ(II) − φ(I) = (RT/F) ln((u1 + v)/(u2 + v)).**
+
+### E.4 The concentration cell from reversible work (no P, no solution tension)
+
+Take electrodes reversible to the anion (calomel), solution I of concentration c_I, solution II of c_II, with a liquid junction. Pass one faraday reversibly.
+
+1. At the electrodes 1/w mole of anion goes into solution on one side and leaves solution on the other side.
+2. At the junction the current is carried in the fractions t+ (cations) and t− (anions).
+3. The net result is the transfer of t+/(ν+z) mole of salt from the concentrated solution to the dilute solution.
+4. One mole of salt carries ν = ν+ + ν− moles of ions, so ΔG = ν RT ln(c_II/c_I) per mole of salt.
+5. The electrical work F E is −ΔG (chapter 27: reversible electrical work at constant T and p). So
+
+**E = t+ · (ν/(ν+z)) · (RT/F) ln(c_I/c_II).**
+
+For a 1:1 salt: E = 2t+(RT/F) ln(c_I/c_II) = (2u/(u + v))(RT/F) ln(c_I/c_II). For electrodes reversible to the cation (silver): E = t− (ν/(ν−w))(RT/F) ln(c_I/c_II), for 1:1 = 2v/(u + v). These are Nernst's eqs. (9)–(10), (11) and, for general valence, (18)–(19).
+
+The electrode constant P (solution tension) does not enter this derivation. P is needed only to split E into two electrode terms and one junction term.
+
+### E.5 What is exact and what is approximate
+
+| Statement of 1889 | Status |
+|---|---|
+| E = (2v/(u+v)) (RT/F) ln of the ratio, two solutions of one 1:1 salt | limiting law: exact as c → 0 |
+| Factor 2 for full dissociation into two ions | exact in the limit |
+| Use of the conductivity ratio in place of the concentration ratio (p.144) | approximation of the model of the time: it counts "inaktive Molekeln" and takes the free ions as ideal |
+| Exact thermodynamic form at finite c | E = (ν/(ν+z)) (RT/F) ∫ t+ dln a±, with t+ inside the integral and a± the mean activity; it needs no separate junction potential (later knowledge) |
+| Separate junction potential (u−v)/(u+v) | exact only in the ideal limit; at finite c the split into single-ion terms is a convention (later knowledge) |
+| Values at 0.01–0.1 normal | approximate. Interionic forces lower the activity coefficient (Debye and Hückel 1923; later knowledge, not in the record of this chapter). |
+| 0.860 × 10⁻⁴ T volt | RT/F = 0.8617 × 10⁻⁴ T volt today (0.2% more) |
+
+Nernst's own route to eq.(1) is already a reversible-work argument (1889 pp.136–137): move ε′ = u/(u+v) of cation and ε″ = v/(u+v) of anion and integrate V dp. It is correct under the same assumptions.
+
+## Part F. Chains of the result ids
+
+### E:Nernst:R1. Diffusion of an electrolyte (1888)
+
+| Step | Content | Where | Label |
+|---|---|---|---|
+| 1 | Osmotic pressure p = p₀c drives each dissolved substance; force per mole −(1/c)dp/dx | ZPC 2, p.615 | model of the time (van 't Hoff) |
+| 2 | Terminal speed = force/K; so S = −(qz p₀/K) dc/dx, and Fick's law follows with k' = p₀/K | p.615, eq.(2) | exact under the assumptions |
+| 3 | Ionic friction from conductivity: J = 0.8917 × 10⁴/u kg | p.618, eq.(3) | measurement equation (Kohlrausch) |
+| 4 | Both ions have the same p (local neutrality) | p.619 | assumption |
+| 5 | A potential P acts on both ions; zero current fixes dP/dx = (1/c)(u−v)/(u+v) dp/dx | p.621, eqs.(5),(6) | exact under the assumptions |
+| 6 | Eq.(9): S = −1.121 × 10⁻⁴ qz p₀ · 2uv/(u+v) · dc/dx | p.621 | exact under the assumptions |
+| 7 | Eq.(10): k = uv/(u+v) · 0.04768 × 10⁷ cm²/day at 18° | p.622 | number (recomputed 0.04766) |
+| 8 | Comparison with 20 salts | pp.627–628, Tab.3 | measured finding against theory |
+
+Gaps in the print: the signs and the single-ion potential P are handled by force balance, not by a flux equation; the no-solvent-flow assumption is not stated. The modern proof adds: the flux equation J_i with one D_i for both forces, A1–A6 of part E, general valence (the 1888 paper says that this "fällt es nicht schwer" but does not print it).
+
+### E:Nernst:R2. The electrode, the "solution tension", and no E°
+
+| Step | Content | Where | Label |
+|---|---|---|---|
+| 1 | Definition of a reversible electrode | ZPC 4, p.147 | definition |
+| 2 | dE = −V dp with pV = p₀ gives E = A − p₀ ln p | pp.147–148 | exact for ideal ions |
+| 3 | E = p₀ ln (P/p), P "eine andere Konstante" | p.148, eqs.(6),(7) | integration constant |
+| 4 | P read as a pressure, the "elektrolytische Lösungstension" of the metal | pp.150–153; earliest printing found: Sitzungsber. 1889, pp.86–88 | model of the time |
+| 5 | Electrodes reversible to the anion: E′ = p₀ ln (p/P′) | pp.148–149, eq.(8) | same |
+| 6 | Eq.(18): E = (p₀/w) ln (P/p) + (p₀/w′) ln (P′/p′) + A | pp.176 ff. | A is the metal–metal contact term |
+
+No standard electrode potential and no activity occur. The memoir has P, P′ (dimension of a pressure) and leaves their absolute values open (pp.180–181). The word "Aktivitätskoeffizient" occurs in 1888 in the sense of Arrhenius (fraction of dissociated molecules), not in the modern sense. The 1889 memoir does not use it (OCR search of the memoir text; only "inaktiven Molekeln", p.144). A modern reader can write P as exp of a standard potential, E° = (RT/nF) ln(P/p_ref), but that is a later translation.
+
+### E:Nernst:R3. Junction and concentration cell (1888, 1889)
+
+| Step | Content | Where | Label |
+|---|---|---|---|
+| 1 | Junction by integration of (6): 0.0235 (u−v)/(u+v) ln p₁/p₂ volt | 1888 p.635, eq.(16) | earliest printing found |
+| 2 | Superposition principle: e.m.f. unchanged when all ion pressures are multiplied by n | 1889 pp.133–136 | argument with a gap that the author states (p.136), tested by experiment |
+| 3 | Junction again by reversible work, eqs.(1)–(3): 0.860 T (u−v)/(u+v) ln(p₁/p₂) × 10⁻⁴ V | pp.136–138 | exact under the assumptions |
+| 4 | Electrode forces (7), (8) | pp.147–149 | see R2 |
+| 5 | Sum: E_II = 0.860 T · 2v/(u+v) · ln(p₂/p₁) × 10⁻⁴ (cation-reversible); P cancels | p.154, eqs.(9),(10) | exact algebra |
+| 6 | E_III = 0.860 T · 2u/(u+v) · ln(p₁/p₂) × 10⁻⁴ (anion-reversible) | p.155, eq.(11) | same |
+| 7 | General valence: eqs.(18),(19) | pp.176–180 | printed for valences w, w′ |
+| 8 | Test of the silver cell: 0.0608 V computed (recomputed 0.0607), corrected 0.0572, observed 0.055 | pp.155–156 | measured finding |
+
+The modern proof adds: the reversible-work derivation with the transference number (part E.4), which needs no P; the statement of the limit c → 0; activities for finite c.
+
+## Part G. Measured findings
+
+For each finding: (a) measurement equation; (b) data and who measured or averaged; (c) inference; (d) uncertainty.
+
+**G1. Diffusion coefficients (1888, Tab.3).** (a) k from Fick's law. (b) Full table in part A.4. Measured: Scheffer, Schumeister, de Heen, Wroblewski; Graham computed by Stefan. Reduced to 18° and averaged: Nernst. Theory: eq.(10). (c) The authorʼs: agreement "lässt nichts zu wünschen übrig" (p.628). Agent's recomputation: mean signed deviation −3.5%, mean absolute 5.6%, largest 12.9%. (d) Author: k at least 5–8%, u and v 2–3%.
+
+**G2. Mixed diffusion (1888, Tab.4, 5).** (a) weight ratio in the outer vessel against the ratio of ion speeds. (b) Marignac measured; Nernst computed III (part A). (c) Approximate theory: agreement for similar speeds (differences −0.08 to +0.13), disagreement as expected for very different speeds (HCl/KCl 3.0 against 5.3). (d) none given.
+
+**G3. Liquid chain of one kind (1889, Tab. I).** (a) eq.(4). (b) Nernst: 0.0146 V and 0.0101 V. (c) Ratio 1.45 against ln10/ln5 = 1.43. Absolute values are 0.80 and 0.79 of eq.(4) (agent). (d) Electrometer and compensation to 1/10000 V (p.141); no error of the result printed.
+
+**G4. Gas constant from liquid chains (Tab. II–IV).** (a) eqs.(4),(5) solved for the constant. (b) Part B.3; e.m.f. by Nernst; transport numbers by Loeb and Nernst. (c) Nernst finds 0.78 and 0.72 × 10⁻⁴ against 0.860 ("Discrepanz von 6 bez. 13%" after a conductivity correction). (d) Author: 1% error in u, v is enough to spoil the rows with small differences.
+
+**G5. Silver concentration cell.** (a) eq.(10). (b) 0.055 V, mean of many determinations by Nernst; v/(u+v) = 0.527 from Hittorf and from Loeb and Nernst. (c) computed 0.0572 after correction. (d) none printed.
+
+**G6. Twelve electrolytes with calomel electrodes (Tab. V).** (a) eq.(11) with conductivity ratio (column V) and with concentration ratio (column VI). (b) Part B.6; e.m.f. by Nernst, conductivities by Kohlrausch. (c) (observed − column V)/column V: HCl −1.0, −1.4%, HBr +1.6, KCl −1.8, NaCl −1.5, LiCl +5.4, NH₄Cl +2.8, NaBr +3.2, NaAc +9.3, NaOH −2.7, KOH +16.8, NH₄OH +27.7%. (d) means reliable to 1–2% in most cases (pp.156–158). Column V recomputes within 0.0003 V in 11 of 12 rows from Kohlrausch's conductivities interpolated in log m; the exception is the bracketed NH₄OH row: 0.0161 V recomputed against 0·0188 V printed (part D.1).
+
+**G7. Junction of two electrolytes (§10, Tab. VI).** (a) By eq.(8) the electrode terms cancel. (b) Nernst, 18°. HCl|KCl 0.0275 V at 0.098/0.100 and 0.0276 V at 0.0098/0.010. (c) Independent of the common concentration. (d) each Tab. VI value uncertain to 0.001 V. The HCl rows are read at 0.086 normal; their meaning depends on the dissociation assigned to HCl (part D.2).
+
+**G8. Thermocells (Tab. VII–IX).** (a) quotient (E₂−E₁)/((t₂−t₁) ln(μ₁/μ₂)), theory 0.860 × 10⁻⁴. (b) Nernst. (c) printed means 0.895, 0.697, 0.925, total 0.839; recomputed 0.904, 0.639, 0.923, total 0.822. (d) none printed.
+
+**G9. Combined cell (pp.168–169).** (a) sum of three parts. (b) Nernst: 0.118 V at 18°. (c) printed sum 0.1222 V; part (1) recomputes 0.0607, not 0.0613; if HCl is as dissociated as KCl, part (3) is 0.0276 and the sum is 0.1277 V, 8% above observation (part B.7). (d) none printed.
+
+## Part H. What Nernst says of the persons named in the task
+
+| Person | 1888 | 1889 | Class |
+|---|---|---|---|
+| van 't Hoff | the osmotic-pressure "Hypothese" (pp.613, 637) | the basis (p.131); his vapour-pressure law (p.164) | use of work |
+| Arrhenius | dissociation and "Aktivitätskoeffizient" (pp.618, 622, 637) | full dissociation (p.132); interpretation of van 't Hoff's law (p.164) | use of work |
+| Ostwald | footnote on neutrality (p.619), temperature data (p.623) | "Ostwald und Nernst" (p.132); unpublished zinc data (Sitzungsber. p.89); thanks (p.181) | tie (D) and use of work |
+| Planck | "vgl. auch Planck, Wied. Ann. 32, 499" (p.618) | second to derive van 't Hoff's law; his suspicion of a dissociation (p.164) | use of work |
+| Boltzmann | not named | process for the work of gas diffusion (p.168) | use of work |
+
+**Thanks (tie, quote, ZPC 4, p.181, IMG):** "Zum Schlusse dieser Arbeit erfülle ich die angenehme Pflicht, meinem hochverehrten Chef, Herrn Professor W. Ostwald, für die vielfache Anregung bei Ausführung dieser Arbeit meinen herzlichsten Dank auszusprechen. Auch meinem verehrten Kollegen, Herrn Dr. J. Wagner, bin ich für die freundliche Überlassung titrierter Lösungen grossen Dank schuldig." The 1888 paper thanks nobody.
+
+## C. The earliest printing found of the cell theory: the Berlin Academy extract (January–February 1889)
+
+Step 5 does not have this item. It is the earlier print of the e.m.f. theory.
+
+- W. Nernst, "Zur Theorie umkehrbarer galvanischer Elemente", Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin 1889, pp. 83–95. "(Vorgelegt von Hrn. von Helmholtz am 17. Januar [s. oben S. 13].)" (p. 83, IMG, leaf 105). The issue with the Gesammtsitzung of 7 February ends on p. 95 "Ausgegeben am 14. Februar." (IMG, leaf 117).
+- The minute (p. 13, IMG, leaf 33): 17 January, Gesammtsitzung, item 2: "Hr. von Helmholtz legte vor eine Abhandlung von Hrn. Dr. Nernst in Leipzig zur Theorie umkehrbarer galvanischer Elemente."
+- Scan: https://archive.org/details/sitzungsberichte1889deut (leaf = page + 22 at pp. 83–95; p. 13 = leaf 33). Access: pp. 13, 83, 89, 95 IMG; other pages OCR.
+- Content (page numbers from the OCR running heads): junction potential by reversible work, eqs. (1)–(3), pp. 84–85; thermocell, eq. (4), pp. 85–86; "Lösungstension" and earliest printing found of "elektrolytische Lösungstension", pp. 86–88; electrode force eq. (5), p. 88; concentration cell eq. (6), p. 89; silver test against Miesler, p. 90; comparison with Helmholtz and the vapour-pressure law with factor 2, pp. 90–92; calomel chains, eq. (11), p. 93; first table of measured against computed (HCl, HBr, LiCl, KCl), p. 94; split into parts, p. 95.
+- p. 83 (quote, IMG): "Gelegentlich von Betrachtungen, welche ich kürzlich, anknüpfend an die in neuester Zeit vornehmlich von Hrn. van 't Hoff und Hrn. Arrhenius ausgearbeitete Theorie der Lösungen, angestellt habe, um einen Einblick in die Mechanik der Hydrodiffusion zu gewinnen, scheint sich in einfacher Weise eine Anschauung dafür ergeben zu haben, wie eine Gattung elektromotorischer Kräfte in Wirksamkeit tritt."
+- p. 89 (quote, IMG), on a value of P: "Wie ich mir von Hrn. Ostwald gütigst mitgetheilten, noch nicht publicirten Beobachtungen entnehme, ladet sich Zink in seinen Salzen (ZnSO₄, ZnCl₂, ZnBr₂) bei den Concentrationen 1/2, 1/20 und 1/200 normal negativ; daraus wäre zu schliessen, dass die elektrolytische Lösungstension des Zinks in Wasser noch erheblich grösser, als der osmotische Druck dieses Metalls in einer 1/2 normalen Zinksalzlösung, etwa 2—3 Atmosphaeren anzunehmen ist." Label: a lower bound only, from unpublished data of Ostwald. The ZPC memoir does not repeat this passage.
+- p. 90: the formula is derived for very high dilution and binary univalent electrolytes; for ZnSO₄ the factor is halved.
+- p. 95 (IMG): LiCl junction/electrode ratio "0.39fache" (recomputed 30/78 = 0.385).
+- The four cells of p. 94 are rows of Tab. V of May (HCl 0.0710/0.0717; HBr 0.0932/0.0917; LiCl 0.0354/0.0336; KCl 0.0532/0.0542).
+
+## D. Inputs from other persons
+
+### D.1 Kohlrausch 1885 (opened)
+
+F. Kohlrausch, "Ueber das Leitungsvermögen einiger Electrolyte in äusserst verdünnter wässeriger Lösung", Ann. Phys. Chem. (Wiedemann) 26 (1885) 161 ff. Scan https://archive.org/details/sim_annalen-der-physik_1885_26_10 (leaf = page − 161 on pp. 195–197 and 214).
+
+- p. 214 (IMG, leaf 53): "Ich setze die Beweglichkeiten der Ionen" K 52, NH₄ 50, Na 32, Li 24, Ag 42, H 272, ½Ba 30, ½Mg 26, ½Zn 24; Cl 54, J 55, NO₃ 48, **ClO₃ 42**, C₂H₃O₂ 26, OH 143. The page gives them for the concentration m = 0,1, the largest dilution with known transport numbers: they are **not** limiting mobilities.
+- Nernst p. 133 prints ClO₃ = **43** (checked on an enlarged crop) and then uses 42/(42+42) = 0.50. So 43 is a copying error of the 1889 print. Nernst's list adds Br 55, which p. 214 does not give.
+- pp. 195–197 (IMG, leaves 34–36), Tab. IV, 10⁸ k/m, mercury units, at m = 0,01 and 0,1: KCl 1147, 1047; NH₄Cl 1142, 1035; NaCl 962, 865; LiCl 875, 775; AgNO₃ 1017, 886; HCl 3416, 3244; KOH 2124, 1986; NaOH 1870, 1700; KC₂H₃O₂ 879, 784.
+
+Result (agent): with these values, linear interpolation in log m, and eq. (11), column V of Tab. V recomputes within 0.0003 V for 11 of 12 rows (script `numbers_1889.py`). The exception is NH₄OH (0.0161 against 0.0188; conductivity of ammonia changes steeply with m; bracketed row). The two conductivity ratios printed on pp. 144 and 156 (10·47/1·147; 8·86/1·017) are m·(k/m) from p. 195 exactly.
+
+### D.2. Planck 1890 (two papers) and Scheffer 1888
+
+#### Planck, first paper (named only; outside the result ids)
+
+M. Planck, "Ueber die Erregung von Electricität und Wärme in Electrolyten", Annalen der Physik und Chemie (Wiedemann), N. F. 39 (1890) 161 ff. Dateline "Berlin, December 1889" (OCR). Scan: https://archive.org/details/sim_annalen-der-physik_1890_39_2 (p.161 = leaf 0). Read: pp.162–163 (OCR only).
+
+What the pages say (historical claim, D, OCR): Planck credits Nernst with the diffusion coefficients and the voltages that follow from the combined action of the partial osmotic pressures and the electrostatic forces of the ionic charges ("Nernst hat nämlich lediglich aus dem Zusammenwirken der osmotischen Partialdrucke und der von den Ladungen der Ionen ausgehenden electrostatischen Kräfte..."). Planck judges Nernst's assumption (no free electricity in the interior) as very nearly correct and sufficient for Nernst's purpose, but exact only for infinitely large ionic charges. Planck then gives a stricter treatment with electrostatics and hydrodynamics. Class: Judgement in print. The paraphrase after the quoted words is by the agent; check the image before the chapter quotes more.
+
+#### Planck, second paper
+
+M. Planck, "Ueber die Potentialdifferenz zwischen zwei verdünnten Lösungen binärer Electrolyte", Wied. Ann. 40 (1890) 561–576. Dateline "Berlin, Mai 1890". Read in part to the Physikalische Gesellschaft zu Berlin on 18 April 1890. Scan: https://archive.org/details/sim_annalen-der-physik_1890_40_8 (p.561 = leaf 0; p.575 = leaf 14).
+
+p.561 (IMG), first words: "Die von Nernst aufgestellte und dann von mir strenger begründete Theorie der Electricitätserregung in verdünnten electrolytischen Lösungen..." Planck says that for two different solutions, Nernst's work and Planck's first paper covered only the same electrolyte at two concentrations. The new paper does the general case.
+
+What it adds (exact theorem within the model; not derived again here): the potential difference between two dilute solutions of different binary electrolytes. For equal total concentration it reduces to 0,0577 Volt times the logarithm of a ratio of mobility sums (IMG/OCR as read; p.574 prints a formula with "0,02507 .log").
+
+p.575 (IMG), table "beobachtet Volt / berechnet Volt":
+
+| pair | observed (V) | computed (V) |
+|---|---|---|
+| HCl, KCl | +0,0285 | +0,0282 |
+| HCl, NaCl | +0,035 | +0,0334 |
+| HCl, LiCl | +0,040 | +0,0358 |
+| KCl, NaCl | +0,0040 | +0,0052 |
+| KCl, LiCl | +0,0069 | +0,0077 |
+| NaCl, LiCl | +0,0027 | +0,0024 |
+
+Text on p.575, word for word: "die drei ersten verdanke ich einer gütigen brieflichen Mittheilung des Hrn. Nernst, welcher seine Beobachtungen, die mit einer HCl-Lösung vom Gehalte 0,086 normal angestellt wurden, auf den Gehalt 0,1 normal umgerechnet hat." A footnote says that solubility observations made it very probable that HCl is only as strongly dissociated as the salts. Another footnote cites Nernst, ZPC 4, 166.
+
+Footnote 2 on p.575 (IMG), word for word: "Erstere Verdünnung hatte Hr. Nernst deshalb gewählt, weil aus dem Leitungsvermögen folgen würde, dass eine HCl-Lösung dieser Concentration ebenso viel freie Cl-Ionen enthält, wie eine 0,1 normale Lösung von KCl, NaCl oder LiCl. Inzwischen hat sich aber aus Beobachtungen über die Beeinflussung der Löslichkeit von Salzen als höchst wahrscheinlich ergeben, dass HCl nur ebenso stark dissociirt ist, wie die genannten Salze, sodass äquivalente Lösungen auch gleichviel freie Ionen enthalten würden. Demgemäss ist in der Tabelle auch für HCl die Concentration 0,1 normal eingeführt. Die Zahl für HCl | KCl ist berechnet auf Grund der l. c. p. 166 mitgetheilten Beobachtungen für die Concentrationen 0,086 und 0,098 normal durch eine kleine Extrapolation; die beiden anderen Zahlen sind aus den Beobachtungen einfach durch Vergrösserung um denselben Bruchtheil erhalten und demgemäss unsicherer."
+
+What follows (checked in `cells.py`):
+1. Tie (D): by May 1890 Nernst had sent Planck recalculated values by letter. The date of the letter is not printed.
+2. The method reproduces from Nernst's p.166: 0,0215 V (0·086 n HCl) and 0,0275 V (0·098 n HCl, both against 0·1 KCl) extrapolate to 0,0285 V at 0·1 n. The factor 1,326 applied to 0·0265 and 0·0299 gives 0,0351 and 0,0396 V.
+3. **The two HCl data fit one theory if HCl is as dissociated as the salts** (Planck's footnote 2). Then the two calomel electrodes do not see equal chloride pressures, and eq.(8) gives an electrode term: E = junction − (RT/F) ln(0.1/c_HCl). With the Henderson mixture formula for the junction (later knowledge), the p.133 mobilities and 18°:
+
+| HCl (normal) against salt (0.1) | junction | full cell | observed | observed − calculated |
+|---|---|---|---|---|
+| 0.086 / KCl | 0.0265 | 0.0227 | 0.0215 | −0.0012 |
+| 0.098 / KCl | 0.0280 | 0.0275 | 0.0275 | 0.0000 |
+| 0.086 / NaCl | 0.0320 | 0.0282 | 0.0265 | −0.0017 |
+| 0.086 / LiCl | 0.0345 | 0.0307 | 0.0299 | −0.0008 |
+
+Nernst states 0.001 V for each value; the residuals are 0 to 0.0017 V.
+4. In Nernst's model of 1889, 0·086 n HCl has the same chloride-ion pressure as 0·1 n salt, so the electrode term is zero and each Tab. VI value is a pure junction. Under that model the values are low (for HCl|KCl, 0.0215 against 0.0282 of the equal-concentration formula of 1890). The difference comes from the dissociation assigned to HCl, which was revised by 1890. Planck's conversion uses one factor, 1.326, for all three rows; the formula above gives 1.240, 1.187 and 1.168, so his NaCl and LiCl values are the "unsicherer" ones, as he says.
+
+#### Scheffer 1888
+
+J. D. R. Scheffer, ZPC 2 (1888), p.401 (IMG, leaf 416 of the vol. 2 scan). Printed values: Harnstoff 7°5, k = 0·81; Chloralhydrat 9°, 0·55; Mannit 10°, 0·38. They agree with Nernst's Tab. 1 of 1888. The footnotes on p.401 cite Graham, Weber and Schuhmeister (Wien. Ber. 79, 603). Scheffer's electrolyte values that Nernst uses in Tab. 3 were not checked (not opened).
+
+### D.3. Inputs: Fick 1855, Helmholtz 1877, Hittorf 1853
+
+#### Fick 1855 (IMG, p.66)
+
+A. Fick, "Ueber Diffusion", Annalen der Physik und Chemie (Poggendorff) 94 (1855) 59 ff. Scan: https://archive.org/details/sim_annalen-der-physik_1855_94_1 (p.59 = leaf 98; p.66 = leaf 105, tested).
+
+p.66, the fundamental law, word for word: in time dt there passes from the layer at x to the next higher layer a quantity of salt "= −Q.k.(dy/dx) dt, wo Q die Oberfläche der Schicht und k eine von der Natur der Substanzen abhängige Constante bedeutet." (model of the time, built "Genau nach dem Muster der Fourier'schen Entwickelung für den Wärmestrom").
+
+Misprint or sign slip on the same page (agent's finding): equations (1) and (2) are printed ∂y/∂t = −k(∂²y/∂x² + (1/Q)(dQ/dx)(∂y/∂x)) and ∂y/∂t = −k ∂²y/∂x². Conservation of salt with the flux −Qk ∂y/∂x gives the sign PLUS: ∂y/∂t = +k ∂²y/∂x². With the printed sign the equation would un-mix a solution. The book must not copy the printed sign without a note. Nernst 1888 uses the flux law (p.614, eq.(1)), not Fick's eq.(2), so Nernst's argument does not depend on the sign.
+
+Not read: Fick's measurements (pp.67 ff.).
+
+#### Helmholtz 1877 (IMG, pp.840, 845, 848, 849 of the collected edition)
+
+H. v. Helmholtz, "Ueber galvanische Ströme, verursacht durch Concentrationsunterschiede; Folgerungen aus der mechanischen Wärmetheorie", Monatsberichte der Berliner Akademie, 26 November 1877; Wied. Ann. 3, 201–216; reprinted with a reworked ending as no. XLIV of Wissenschaftliche Abhandlungen, vol. 1, pp.840 ff. (a LATER printing; its footnote says the end was rewritten). Scan: https://archive.org/details/wissenschaftlic00helmgoog (p.840 = leaf 843; p.845 = leaf 848; p.848 = leaf 851; p.849 = leaf 852). The 1877 Monatsberichte and the Wied. Ann. 3 text were NOT opened.
+
+- p.840: n is the "Ueberführungszahl ... auf das Kation bezogen"; the anion moves the share 1 − n.
+- p.845: the work is the electrical work J(P_a − P_k) plus the work of the expanding water vapour, over a reversible process whose total mechanical work is zero.
+- p.848, eq.(5a), "angenähert richtige Formel" for constant n: P_k − P_a = b · V₀ · (1 − n) · log (q_a/q_k), where q is the quantity of water per equivalent of salt and b is Wüllner's constant of vapour-pressure lowering (p₀ − p = b/q). The formula before it, (5), keeps a term q₀ = b/p₀.
+- p.849: table for copper sulphate with copper electrodes, J. Moser's observations against the formula ("A beobachtet / A berechnet": 27/27,4; 25/23,8; 21/21,4; 16/15,8; 10/10,3, in thousandths of a Daniell cell).
+
+Comparison with 1889: Nernst's §9 (pp.162–164, eqs. (12)–(14); part B) puts van 't Hoff's vapour-pressure law with the factor 2 for two ions into Helmholtz's formula and obtains his own cell formula, with the numerical check 0.867 against 0.860 (recomputed). Helmholtz did not count free ions; he took the constant b from vapour-pressure measurements. So the factor that Nernst derives from the number of ions is inside Helmholtz's measured b.
+
+Nernst's footnote of 1888 (p.635, IMG) cites "Ges. Abh. 1, 840. 1882": Nernst read the reprint that is opened here.
+
+Note for the chapter: the dependence on the transport number and the logarithm of the concentration ratio are Helmholtz's results of 1877/1878 (read here in the reprint with a rewritten ending; eq.(5a) is not checked against the 1877 Monatsbericht or Wied. Ann. 3). Nernst p.129 cites Helmholtz 1879; p.162 cites "Berl. Sitzungsber. v. 26. November 1877". Do not credit them to Nernst. Nernst's additions are the free-ion mechanism, the constant from the gas law (no vapour-pressure datum needed) and the cells with a second, sparingly soluble salt or two electrolytes.
+
+#### Hittorf 1853 (IMG, p.203)
+
+W. Hittorf, "Ueber die Wanderungen der Ionen während der Elektrolyse", Pogg. Ann. 89 (1853) 177 ff. Scan: https://archive.org/details/sim_annalen-der-physik_1853_89_6 (p.203 = leaf 30, tested).
+
+Table for silver nitrate, column "Ueberführung des Silbers", nine solutions from 1 part salt in 2,48 parts water to 1 in 247,3: 53,2; 52,2; 50,5; 49; 47,5; 47,3; 47,4; 47,4; 47,6 percent. Hittorf's mean of the last five (dilute) solutions: "47,44 Proc. Mittel". Hittorf's words: "Bei der Lösung V. erreicht die Einwirkung des Wassers eine Gränze. Eine gröfsere Verdünnung ändert die Zahl nicht weiter."
+
+Recomputation: the mean of 47,5; 47,3; 47,4; 47,4; 47,6 is 47,44. The anion share is 100 − 47,44 = 52,56 %, against Nernst's v/(u+v) = 0·527 "nach übereinstimmenden Messungen von Hittorf, sowie von Loeb und mir" (p.156). The difference 0.0014 is within the spread of Hittorf's five dilute values (47,3 to 47,6). Loeb and Nernst's numbers were not opened.
+
+#### Inputs not opened (record)
+
+Kohlrausch 1879 (Wied. Ann. 6); Loeb and Nernst, ZPC 2, 948/956 (transport numbers); Ostwald and Nernst, ZPC 3, 120; J. Moser, Wied. Ann. 14, 61 (1881); Miesler, Wien. Sitzungsber. 95, 642; Boltzmann, Wien. Sitzungsber. 78 (1878); Helmholtz, Berl. Sitzungsber. 1882 and Wied. Ann. 7 text; the diffusion measurers other than Scheffer (Graham, Long, Schuhmeister, de Heen, H. F. Weber).
+
+## Part I. Ledger entries (prefix L30-N)
+
+### L30-N01
+- claim: Nernst dated the diffusion paper July 1888 at the physical-chemical laboratory in Leipzig; the issue with it was given out on 11 September 1888.
+- class: date
+- source: W. Nernst, "Zur Kinetik der in Lösung befindlichen Körper. I. Theorie der Diffusion", Zeitschrift für physikalische Chemie 2 (1888) 613–637, first printing, p. 637.
+- type: D
+- quote: "Leipzig, Physikalisch-chemisches Laboratorium. Juli 1888."
+- translation: "Leipzig, physical-chemical laboratory. July 1888." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 652, IMG
+- limits: The date of issue is read by OCR on the contents leaf of the volume, not on an image.
+
+### L30-N02
+- claim: The diffusion paper of 1888 already prints the potential difference between two solutions of one salt at two concentrations, 0.0235 (u−v)/(u+v) log. p1/p2 volt.
+- class: content of a paper
+- source: W. Nernst, "Zur Kinetik der in Lösung befindlichen Körper. I. Theorie der Diffusion", Zeitschrift für physikalische Chemie 2 (1888) 613–637, first printing, p. 635, section 8.
+- type: D
+- quote: "wir finden somit für den Potentialunterschied E zweier Lösungen desselben Salzes aber verschiedener Konzentration"
+- translation: "thus we find for the potential difference E of two solutions of the same salt but of different concentration" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 650, IMG
+- limits: Earliest printing that this search found; the constant holds at 0 degrees C.
+
+### L30-N03
+- claim: Nernst wrote that the diffusion theory drew on the hypotheses of van 't Hoff and Arrhenius and that they held up well.
+- class: content of a paper
+- source: W. Nernst, "Zur Kinetik der in Lösung befindlichen Körper. I. Theorie der Diffusion", Zeitschrift für physikalische Chemie 2 (1888) 613–637, first printing, p. 637.
+- type: D
+- quote: "hierbei mussten, um von anschaulichen Vorstellungen geleitet zu werden, die van't Hoffsche Hypothese vom osmotischen Druck und die Arrheniussche Hypothese von der elektrolytischen Dissociation herangezogen werden; dieselben schienen in der That sich auch hier auf das Beste zu bewähren."
+- translation: "here, to be guided by clear pictures, van 't Hoff's hypothesis of osmotic pressure and Arrhenius's hypothesis of electrolytic dissociation had to be drawn on; they indeed seemed to prove themselves here too in the best way." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 652, IMG
+- limits: A use of work, not a meeting.
+
+### L30-N04
+- claim: In 1888 Nernst named Hall, von Ettingshausen and the author as observers of effects in metals that have an analogue in electrolytes.
+- class: cross-over
+- source: W. Nernst, "Zur Kinetik der in Lösung befindlichen Körper. I. Theorie der Diffusion", Zeitschrift für physikalische Chemie 2 (1888) 613–637, first printing, p. 637.
+- type: D
+- quote: "mit den von Hall, von v. Ettingshausen und mir an Metallen, die von einem galvanischen oder Wärmestrome durchflossen und der Einwirkung eines Elektromagnets ausgesetzt sind, beobachteten Erscheinungen in einer überraschenden Analogie stehen."
+- translation: "stand in a surprising analogy to the phenomena observed by Hall, by von Ettingshausen and by me on metals that carry a galvanic or heat current and are exposed to an electromagnet." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 652, IMG
+- limits: The paper does not say where or when the work on metals was done.
+
+### L30-N05
+- claim: On 17 January 1889 Helmholtz presented an extract of Nernst's cell theory to the Berlin Academy.
+- class: act
+- source: Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, 1889, p. 13, minute of the Gesammtsitzung of 17 January.
+- type: D
+- quote: "Hr. von Helmholtz legte vor eine Abhandlung von Hrn. Dr. Nernst in Leipzig zur Theorie umkehrbarer galvanischer Elemente."
+- translation: "Mr von Helmholtz presented a paper by Dr Nernst of Leipzig on the theory of reversible galvanic elements." (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1889deut, leaf 33, IMG
+- limits: The act does not show that Nernst was in Berlin or that the two met.
+
+### L30-N06
+- claim: Ostwald communicated unpublished observations on zinc to Nernst, and Nernst inferred from them a lower bound of the solution tension of zinc.
+- class: tie
+- source: W. Nernst, "Zur Theorie umkehrbarer galvanischer Elemente", Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, 1889, 83–95, first printing, p. 89.
+- type: D
+- quote: "Wie ich mir von Hrn. Ostwald gütigst mitgetheilten, noch nicht publicirten Beobachtungen entnehme, ladet sich Zink in seinen Salzen"
+- translation: "As I take from observations, not yet published, that Mr Ostwald kindly communicated to me, zinc in its salts becomes charged" (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1889deut, leaf 111, IMG
+- limits: The sentence continues with the salts, the concentrations and the sign (negative).
+
+### L30-N07
+- claim: Nernst left the physical meaning of the solution tension open and used it as a quantity of work.
+- class: content of a paper
+- source: W. Nernst, "Die elektromotorische Wirksamkeit der Jonen", Zeitschrift für physikalische Chemie 4 (1889) 129–181, first printing, p. 153.
+- type: D
+- quote: "mit dem Begriff der „elektrolytischen Lösungstension" operieren darf, wenn man über seine physikalische Deutung auch noch im Unklaren ist."
+- translation: "one may operate with the concept of electrolytic solution tension, even if one is still unclear about its physical meaning." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 166, IMG
+- limits: The earliest printing found of the name "elektrolytische Lösungstension" is the extract of January 1889.
+
+### L30-N08
+- claim: Nernst thanked Ostwald as chief for much stimulation and J. Wagner for titrated solutions.
+- class: tie
+- source: W. Nernst, "Die elektromotorische Wirksamkeit der Jonen", Zeitschrift für physikalische Chemie 4 (1889) 129–181, first printing, p. 181.
+- type: D
+- quote: "Zum Schlusse dieser Arbeit erfülle ich die angenehme Pflicht, meinem hochverehrten Chef, Herrn Professor W. Ostwald, für die vielfache Anregung bei Ausführung dieser Arbeit meinen herzlichsten Dank auszusprechen. Auch meinem verehrten Kollegen, Herrn Dr. J. Wagner, bin ich für die freundliche Überlassung titrierter Lösungen grossen Dank schuldig."
+- translation: "To close this work I fulfil the pleasant duty of expressing to my much honoured chief, Professor W. Ostwald, my most cordial thanks for the manifold stimulation in carrying out this work. I also owe great thanks to my esteemed colleague Dr J. Wagner for kindly letting me have titrated solutions." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 194, IMG
+- limits: none
+
+### L30-N09
+- claim: The 1889 memoir does not determine the constants that characterise the electrodes and gives no standard potential.
+- class: content of a paper
+- source: W. Nernst, "Die elektromotorische Wirksamkeit der Jonen", Zeitschrift für physikalische Chemie 4 (1889) 129–181, first printing, p. 181.
+- type: D
+- quote: "welche die umkehrbaren Elektroden charakterisieren, im absoluten Masse zu ermitteln, einen wesentlichen Fortschritt in der Beantwortung der Fragen versprechen dürfen"
+- translation: "[methods] to determine in absolute measure [the quantities] that characterise the reversible electrodes may promise an essential advance in answering the questions" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 194, IMG
+- limits: The sentence begins on p. 180. The absence of a standard potential is a finding from a reading of the whole memoir and an OCR search.
+
+### L30-N10
+- claim: For concentration cells with mercury salt electrodes, Nernst wrote in 1888 that measurements had been in progress for some time.
+- class: act
+- source: W. Nernst, "Zur Kinetik der in Lösung befindlichen Körper. I. Theorie der Diffusion", Zeitschrift für physikalische Chemie 2 (1888) 613–637, first printing, p. 635.
+- type: D
+- quote: "Ich bin seit längerer Zeit damit beschäftigt, die Konzentrationsströme in Säuren und solchen Salzen, deren Metalle als Elektroden nicht verwendet werden können, in der Weise zu messen"
+- translation: "I have been occupied for some time with measuring the concentration currents in acids and in such salts whose metals cannot be used as electrodes, in the following way" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 650, IMG
+- limits: No numbers are printed in 1888.
+
+### L30-N11
+- claim: By May 1890 Nernst had sent Planck by letter the HCl observations recalculated from 0.086 to 0.1 normal.
+- class: tie
+- source: M. Planck, "Ueber die Potentialdifferenz zwischen zwei verdünnten Lösungen binärer Electrolyte", Annalen der Physik und Chemie 40 (1890) 561–576, first printing, p. 575.
+- type: D
+- quote: "die drei ersten verdanke ich einer gütigen brieflichen Mittheilung des Hrn. Nernst, welcher seine Beobachtungen, die mit einer HCl-Lösung vom Gehalte 0,086 normal angestellt wurden, auf den Gehalt 0,1 normal umgerechnet hat."
+- translation: "the first three I owe to a kind written communication from Mr Nernst, who has recalculated the observations, made with an HCl solution of 0.086 normal, to 0.1 normal." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1890_40_8, leaf 14, IMG
+- limits: The date of the letter is not printed; the letter was not found.
+
+### L30-N12
+- claim: Planck described the theory in 1890 as set up by Nernst and then founded more strictly by Planck.
+- class: content of a paper
+- source: M. Planck, "Ueber die Potentialdifferenz zwischen zwei verdünnten Lösungen binärer Electrolyte", Annalen der Physik und Chemie 40 (1890) 561–576, first printing, p. 561.
+- type: D
+- quote: "Die von Nernst aufgestellte und dann von mir strenger begründete Theorie der Electricitätserregung in verdünnten electrolytischen Lösungen"
+- translation: "The theory of the excitation of electricity in dilute electrolytic solutions, set up by Nernst and then founded more strictly by me" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1890_40_8, leaf 0, IMG
+- limits: This is Planck's own account of the relation; a judgement in print.
+
+### L30-N13
+- claim: Nernst compared the diffusion cell with a process that Boltzmann devised to get the maximum work from the diffusion of two gases.
+- class: content of a paper
+- source: W. Nernst, "Die elektromotorische Wirksamkeit der Jonen", Zeitschrift für physikalische Chemie 4 (1889) 129–181, first printing, p. 168.
+- type: D
+- quote: "so werden wir auf die von Herrn Boltzmann zu dem Zweck ersonnenen Prozesse hingewiesen, um die bei der Diffusion zweier Gase unter gleichem Druck in maximo zu gewinnende Arbeit zu erhalten."
+- translation: "so we are referred to the processes that Mr Boltzmann devised to obtain the maximum work that can be gained in the diffusion of two gases at equal pressure." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 181, IMG
+- limits: A use of work (Wien. Sitzungsber. 78, 1878); it does not show that Nernst worked in Boltzmann's laboratory.
+
+## Part K. Episode proposals
+
+**K1. Diffusion (July 1888).** Dated act: Nernst dates the paper in Leipzig, July 1888 (ZPC 2, 637; issued 11 September 1888). Work: D from osmotic pressure and ion mobilities, E:Nernst:R1 (pp.613–633), and the junction formula (pp.634–636). Next dated act: 17 January 1889, Helmholtz presents the extract.
+
+**K2. The cell (January to May 1889).** Dated act: Helmholtz lays the extract before the Berlin Academy on 17 January 1889 (Sitzungsber. p.13); the last part is issued on 14 February. Work: electrode and concentration cell, "elektrolytische Lösungstension", first table of measured against computed (pp.83–95), E:Nernst:R2, R3. Next dated act: the full memoir, dated Leipzig, May 1889, with the thanks to Ostwald and J. Wagner; issued 20 August 1889.
+
+**K3. Planck takes it up (December 1889 to May 1890).** Dated act: Planck dates the first paper Berlin, December 1889. Work: stricter theory, then the junction of two different electrolytes (Wied. Ann. 40, 561–576, dated May 1890; read in part 18 April 1890), with HCl values that Nernst sent by letter. Next dated act: none fixed by this search.
+
+No motive is given in any of these; do not add one.
+
+## Part L. Not found, not opened, open
+
+- **Habilitation.** EVIDENCE.md row P2 has, marked as recollection, that the 1889 text was also the Leipzig Habilitation thesis. The pages opened do not say this. Not checked.
+- **Dates of receipt** of the two ZPC papers: none printed.
+- **Nernst's letter to Planck:** not found; only Planck's report of it.
+- **Ostwald's zinc data:** not published at the time of the extract; not found.
+- **Silver acetate** (p.165): 0.0129 V needs v/(u+v) = 0.372; the p.133 mobilities give 0.0133 V. Which number Nernst used is open.
+- **Dissociation of HCl:** Planck (1890) names solubility observations as the reason for the revision; those observations were not looked up.
+- **Discrepancy of the liquid chains** (6% and 13%, p.144): Nernst leaves it open. The activity correction is later knowledge; this search did not compute it.
+- **Planck 1890, first paper:** end page not determined.
+- **Junction uniqueness** in the superposition argument: the author states the gap (p.136).
+- **Thermocell theory** (§11) and Tab. X: read for the page map only; not proved again (outside the three ids).
+- **Scans:** the printed text of the 1877 Monatsbericht and of Wied. Ann. 3 (Helmholtz) was not opened. Other unopened inputs are listed in part D.3.
+- **Planck 1890, first paper:** read pp.162–163 by OCR only.
+- **Sitzungsberichte:** pp.13, 83, 89, 95 on images; other pages by OCR.
+- **Sites:** no site refused a request. All scans are from archive.org.
+- **Lives** (where Nernst studied and worked, including Boltzmann's and Ettingshausen's laboratory): not searched here; see the lives task.
+
+## REPORT 34.4 People, ties, printed disputes and images (file ch30-lives.md)
+
+STATUS: COMPLETE
+# Chapter 30 "Ions": lives (S6b)
+
+## Principal results
+1. New documented quarrel: Arrhenius against Planck, Planck's reply, Z. phys. Chem. 9 (1892).
+2. Nernst's 1887 dissertation thanks Kohlrausch and names his work with Ettingshausen (page images).
+3. Ostwald's memoirs (R) support Uppsala 1884, Arrhenius at Graz 1887, and Arrhenius bringing Nernst to him.
+4. Group photographs show Arrhenius and Nernst at Würzburg (Feb 1887) and Graz (Oct 1887) by their captions; licence not cleared.
+5. Arrhenius printed his debt to Kohlrausch and dated a paper at Graz, 20 April 1887 (page images).
+6. The low thesis mark rests on Walker (historian) only.
+
+Reading key: D document of the time, R later recollection, H historian; IMG compared with page image, OCR, SEC. "LL" = Ostwald, Lebenslinien.
+## Arrhenius (1859-1927), life sheet
+
+Access labels as in BRIEF-common. Walker = Sir James Walker, "Arrhenius Memorial Lecture" (10 May 1928), J. Chem. Soc. 1928, reprinted Smithsonian Annual Report 1928, pp. 715-735, https://archive.org/details/b30626985 (H; Walker knew him, so partly R). Only pp. 723-724 compared with the image; the rest OCR. LL = Ostwald, "Lebenslinien", 1926-27, zeno.org transcription (R; transcription with page markers, not page images).
+
+| Date | Event | Source | Type, access |
+|---|---|---|---|
+| 19 Feb 1859 | born at Wijk on Lake Mälar; father Svante Gustav Arrhenius, land surveyor, university collector, estate manager; mother Caroline Thunberg | Walker | H, OCR |
+| 1860 | family moves to Uppsala; cathedral school, leaves at 17; university, chemistry under Cleve, then physics | Walker | H, OCR |
+| Sept 1881 | goes to Stockholm to Edlund (Academy of Sciences) | Walker; LL I p. 221 gives the cause as trouble with Thalén | H / R |
+| winter 1882-83 | experiments begin | thesis, Introduction, https://archive.org/details/recherchessurla00arrhgoog leaf 8 | D, IMG |
+| June 1883, printed 1884 | memoir to the Swedish Academy (Bihang 8, nos 13 and 14); thanks Edlund (next page) | Walker; thesis leaf 9 | H / D, OCR |
+| 1884 | defence; marks "non sine laude approbatur" (thesis) and "cum laude approbatur" (defence) | Walker p. 724 | H, IMG |
+| 1884 | copies to Clausius, L. Meyer, Ostwald, van 't Hoff | Walker | H |
+| 1884-1886 | reception: Ostwald states his own priority and uses the work (J. prakt. Chem. 30, 1884, 93); Lodge prints an abstract of 30 pages (British Association Report 1886) | Walker | H, OCR; neither print opened |
+| Aug 1884 | Ostwald visits Uppsala; then docentship in physical chemistry at Uppsala | Walker p. 725; LL I pp. 220-223 | H, OCR / R |
+| Dec 1885 | Academy travel scholarship | Walker | H, OCR |
+| early 1886 | in Riga with Ostwald | LL I p. 234 | R |
+| 1886, 30 March 1887 | Würzburg, with Kohlrausch; letter to van 't Hoff dated Würzburg 30 March 1887 (L29 rows A1-A8) | Walker pp. 725-727 (English translation) | D through H, OCR/SEC |
+| 20 April 1887; later 1887 | at Graz (dateline); at Boltzmann's institute | Z. phys. Chem. 1, p. 298; LL I p. 255 | D, IMG / R |
+| 28 Jan - April 1888 | Amsterdam with van 't Hoff | L29-V26 (chapter 29) | see ch. 29 |
+| 1888-1890 | Leipzig with Ostwald; Graz again | Walker; LL II pp. 36-38 | H / R |
+| 1891 | declines a chair at Giessen; lecturer at Stockholm Högskola | Walker pp. 728 ff. | H, OCR |
+| 1895 | professor at Stockholm, "once more against formidable opposition" overcome by German physicists' backing | Walker | H only; no document found |
+| 1896-1902 | rector; 1896 CO2 and ice ages | Walker | H, OCR |
+| 1901, 1902, 1903 | Davy medal 1902; Nobel Prize in chemistry 1903 | Walker | H, OCR |
+| 1894; 1905 | marries Sofia Rudbeck (one son, Olov); 1905 Maria Johansson (one son, two daughters) | Walker | H, OCR |
+| 1905 | Berlin offer; stays; director of the Nobel Institute for physical chemistry (laboratory 1909) | Walker | H, OCR |
+| Feb 1927; 2 Oct 1927 | retires; dies; buried at Uppsala 8 October | Walker | H, OCR |
+
+Four marks. Whole life: filled (H). Setback with outcome: the low marks of 1884, then Ostwald's visit and the Uppsala docentship (H and R). Change: from conductivity measurements to dissociation of electrolytes (letter of 30 March 1887). Stakes: the marks "could not normally" give a docentship (Walker p. 724).
+
+Quote, Walker p. 724 (IMG): "it must have been a bitter disappointment to Arrhenius when his dissertation was awarded a fourth class (non sine laude approbatur) and his defense a third (cum laude approbatur)".
+
+Usual story tested: "the low grade". Supported by Walker (H). No university protocol found. Do not call it a failed or nearly failed thesis. Walker dates the father 1813-1888 but also ties Arrhenius to Uppsala in 1884-85 by the father's "illness and subsequent death": the two do not fit; do not use the father's death.
+
+"Original letter on ions": the English text of the 30 March 1887 letter is in Walker (H, translation). The original (German or other) was not found.
+
+The Cleve anecdote (LL I p. 222, R): Cleve asked "Also Sie glauben, daß dort im Becherglas mit Chlornatriumlösung die Natriumatome so einzeln herumschwimmen?" Ostwald says on the same page that the dissociation theory was not yet stated then, so the wording is a late recollection and may not be the words of 1884. Correction at integration (2026-12-22): the statement that the theory was not yet stated needs a limit. The memoir of 1884 states the Williamson-Clausius hypothesis with "deux iones librement mobiles" (part 2, p. 6, IMG), and footnote 2 of the same page (IMG) raises the objection itself: "pourquoi ce potassium libre ne décompose-t-il pas l'eau entourante, comme le ferait le potassium métallique?" What 1884 lacks is the count of each ion as a separate particle and an absolute split fraction. Ostwald printed a like objection of "colleagues" in 1888 (Z. phys. Chem. 2, p. 270; `ch30-dissociation.md`). So the objection is documented for 1884, and Cleve's words are not.
+## Ties
+
+| Pair | Document | Type, access | Verdict |
+|---|---|---|---|
+| Ostwald - Arrhenius, Uppsala 1884 | LL I pp. 215-223 (visit, letters, lodging); p. 223 Arrhenius later: "Ohne deinen damaligen Besuch wäre es nicht gegangen." | R (both the event and Arrhenius's words, as Ostwald reports them) | tie proved by recollection; no 1884 letter opened |
+| Arrhenius - Boltzmann, Graz 1887 | LL I p. 255: "Von Wien ging ich nach Graz, wo ich Arrhenius vorfand, der dort im physikalischen Institut arbeitete. Physikprofessor war L. Boltzmann" | R; also D, IMG: Arrhenius dates a paper "Graz, den 20. April 1887" (Z. phys. Chem. 1, p. 298, leaf 303) | Arrhenius at Graz proved by document; in Boltzmann's institute by Ostwald; joint work with Boltzmann not shown |
+| Arrhenius - Nernst, Graz | LL I p. 256: "Eine andere folgenreiche Bekanntschaft vermittelte Arrhenius, der sich mit Dr. Walter Nernst als Alters- und Fachgenossen angefreundet" | R | tie (friendship, introduction to Ostwald) |
+| Ostwald - Nernst | LL I p. 256; LL II pp. 36-38 (assistant at Leipzig, on Arrhenius's judgement) | R | tie (employment) |
+| Kohlrausch - Nernst | Nernst, dissertation, Würzburg 1887, p. 4, https://archive.org/details/IA41549819_0210 : "wozu Hr. Prof. F. Kohlrausch mir gütigst Gelegenheit gab ... meinem hochverehrten Lehrer ... meinen tiefsten Dank" | D, IMG (leaf 4) | tie (teaching, printed thanks). "Lehrer" in the second sentence names no one by itself; p. 3 calls Ettingshausen his "hochverehrten Lehrer" too, so read the thanks as covering Kohlrausch's laboratory, and do not say which "Lehrer" is meant on p. 4 |
+| Ettingshausen - Nernst | same, p. 3 (leaf 3): "bei welcher ich die Ehre hatte, Mitarbeiter meines hochverehrten Lehrers sein zu dürfen"; joint note Wien. Anz. 16 May 1886 | D, IMG | tie (joint work) |
+| Cleve - Arrhenius | Walker: chemistry under Cleve; LL I p. 222 Cleve's doubt | H / R | tie (teaching; judgement by recollection) |
+| Thalén - Arrhenius | LL I p. 221: "Schon früher war er mit dem Physiker Thalén zusammengestoßen"; Walker: Thalén did not encourage independent work | R / H | tie by recollection; no document of 1884 |
+| Edlund - Arrhenius | thesis, part 1, printed thanks (leaf 9) | D, IMG (read on the image for `ch30-dissociation.md`) | tie |
+| Pettersson - Arrhenius | thesis, part 2, p. 3, footnote 1 (leaf 74): advice to enlarge part 2 | D, IMG (`ch30-dissociation.md`) | tie (advice) |
+| Hammarsten - Arrhenius | thesis, part 2, p. 31, footnote 1 (leaf 102): answered a question on stomach acid | D, IMG (`ch30-dissociation.md`) | tie (question and answer) |
+| Kohlrausch - Arrhenius, Würzburg 1886 | Walker; LL | H; photograph captioned Feb 1887 (images X1) | tie (work in his laboratory, H); no dateline or printed thanks found by this agent |
+| Kohlrausch - Arrhenius, printed | Arrhenius, "Über die innere Reibung verdünnter wässeriger Lösungen", Z. phys. Chem. 1 (1887), p. 295: "veranlasste mich Herr Prof. Kohlrausch dazu, einige Normallösungen ... zu prüfen, und stellte dieselben Lösungen ... zu meiner Verfügung" | D, IMG (leaf 300) | tie (work suggested, materials lent): proved |
+| Kohlrausch - Ostwald | LL I pp. 262-265 (Kohlrausch telegraphed for the Leipzig appointment) | R | tie |
+| Planck - Arrhenius, 1887 to 1892 | July 1887: Planck cites Arrhenius (Wied. Ann. 32, p. 503, n. 3; `ch30-rate.md`, L30-R08, R09). June 1888: Arrhenius rejects in print a conjecture of Planck on slow dissociation (Z. phys. Chem. 2, p. 503, OCR). 1892: printed quarrel, below | D, IMG (1887, 1892), OCR (1888) | judgements in print from 1887; quarrel in print 1892; no meeting or letter found |
+| Planck - Ostwald | Planck, Selbstbiographie, 2001 reprint p. 59: "ein ausgedehnter Briefwechsel mit Wilhelm Ostwald" (quote only, in copyright); dispute on energetics 1896 (EVIDENCE.md near line 2690); editor's footnote "Der Herausgeber W. O." on Planck's paper of October 1887 (Z. phys. Chem. 1, p. 577, IMG; L30-R11) | R / D | tie |
+| Planck - Nernst | same page: a formula "welche, wie mir Nernst brieflich mitteilte, durch seine Messungen bestätigt wurde" | R, IMG | tie (letter). The letter is undated; Planck was in Berlin and Nernst in Göttingen as told, so 1890 or later: inference. A second document is firmer: Planck, Ann. d. Phys. 40 (1890), p. 575, thanks Nernst for a letter with recalculated values for hydrochloric acid (D; `ch30-nernst.md`, L30-N11). That the two letters are one letter is not established |
+
+### The printed exchange of 1892
+1. S. Arrhenius, "Über die Gültigkeit des Beweises von Herrn Planck für das van't Hoffsche Gesetz", Z. phys. Chem. 9 (1892) 330 ff., dated "Stockholm, Februar 1892" (https://archive.org/details/sim_zeitschrift_physikalische_chemie_1892_9, p. 330 = leaf 341, p. 334 = leaf 345). p. 330: "Dabei hat Herr Planck jedoch, nach meiner Ansicht, die Mitwirkung der von ihm repräsentierten Arbeitsmethode nicht unbedeutend überschätzt" (IMG). p. 331 (OCR): Arrhenius's first calculation was printed in the May 1887 circular of the British Association electrolysis committee, before Planck's (July 1887); the Zeitschrift paper went to the Swedish Academy 8 June 1887. p. 334 (IMG): "Man ist wohl berechtigt zu hoffen, dass die noch etwas mangelhaften Prämissen des höchst interessanten Beweises von Herrn Planck in der Zukunft als exakt bewiesen werden."
+2. M. Planck, "Erwiderung auf einen von Herrn Arrhenius erhobenen Einwand", Z. phys. Chem. 9 (1892) 636-637, dated "Berlin, Mai 1892" (leaves 647, 648, IMG): "Dieser Einwand ist jedoch nicht stichhaltig." and p. 637: "Endlich bedaure ich sehr, dass eine andere Bemerkung von mir Herrn Arrhenius zu der Vermutung veranlasst hat, ich wolle eine Priorität in Anspruch nehmen, die mir nicht gebührt".
+3. The substance of the exchange (added at integration, 2026-12-22; p. 637 compared with the image, leaf 648; pp. 331-332 OCR). Arrhenius attacks one premise: that the energy of a dilute solution is linear in the numbers of molecules, U = nu + n1u1 + n2u2 + ..., with u independent of the composition. He says that the range where this holds could be too small to be observed (p. 332). He also says that Planck assumes an ordinary dissociation and not an electrolytic one, and that an ordinary one cannot be made to agree with the facts of diffusion (p. 331). Planck answers that the range can be settled only by experience, and that the dissociation follows "nicht aus den beiden Hauptsätzen der Wärmetheorie an und für sich, sondern aus der Annahme gewisser idealer Prozesse" ("not from the two laws of the theory of heat in themselves, but from the assumption of certain ideal processes"), that this way shows nothing about the nature of the molecules, chemical or electrical, and that the method has "keine beweisende Kraft, sondern nur eine heuristische Bedeutung" ("no power of proof, but only a heuristic meaning"; translations by the agent) (p. 637).
+Planck's own late account (Selbstbiographie p. 57, IMG, R): "Denn Arrhenius bestritt in ziemlich unfreundlicher Weise die Zulässigkeit meiner Beweisführung".
+
+## No tie found / not proved
+- Arrhenius - Boltzmann: no joint paper, letter or thanks seen (only Z. phys. Chem. 1 and 2 searched by text).
+- Planck - Arrhenius before 1892: no letter or meeting found. There ARE judgements in print (1887 and 1888; see the table of ties). Planck says in the reply that he did not know the British Association paper when he finished Wied. Ann. 32, 462 (1887).
+- "The ionists' war" and "Mendeleev against ions": no document taken from modern accounts; not used.
+## Planck (1858-1947), whole-life sheet (chapter 31 reuses it)
+
+N = Planck's own autobiography in Les Prix Nobel (1919/1920 volume), https://archive.org/details/lesprixnobelnob00clevgoog p. 118 = leaf 154 (R, IMG). S = Selbstbiographie in the 2001 reprint https://archive.org/details/max-planck.-vortrage-reden-erinnerungen (in copyright: quote only, no image; printed page = leaf - 1; R).
+
+| Date | Event | Source |
+|---|---|---|
+| 23 April 1858 | born at Kiel; father Wilhelm Planck, professor of law; mother Emma Patzig | N p. 118 |
+| 1867 on | Munich; Gymnasium leaving 1874 | N |
+| 1874-1879 | three years at Munich (Jolly, Seidel, Bauer), one at Berlin (Helmholtz, Kirchhoff, Weierstrass); Clausius's papers decisive | N |
+| 1879; 1880 | doctorate on the second law; Habilitation at Munich | N |
+| after 1879 | the dissertation made no impression; Helmholtz probably did not read it, Kirchhoff rejected it | S p. 55 |
+| spring 1885 | extraordinary professor at Kiel (call through Althoff; Karsten a friend of his father) | N; S p. 56 |
+| 1887 | marries Marie Merck in Munich (N tells it in one sentence with the Kiel call; do not date the marriage 1885) | NDB 20 (2001) 497 (H); MPG chronology (H) |
+| 1887 | dissociation from the entropy principle (Wied. Ann. 32) | S p. 57; reply of 1892 |
+| spring 1889 | called to Berlin after Kirchhoff's death; full professor 1892 | S p. 57; NDB (H) |
+| 1892 | quarrel with Arrhenius (see ties) | D |
+| 1888, 1889, 1893 | son Karl; twin daughters Emma and Grete; son Erwin | MPG chronology (H) |
+| 1894; 1912-1938 | member of the Berlin Academy; permanent secretary | NDB, MPG (H) |
+| 1909; 1911 | wife Marie dies; marries her niece Margarete (Marga) von Hoesslin; son Hermann | NDB, MPG (H) |
+| 1916, 1917, 1919 | son Karl killed; daughters Grete and Emma die | MPG (H) |
+| 1918 (received 1920) | Nobel Prize in physics | MPG (H) |
+| 1926-27 | emeritus (MPG says 1926, NDB 1927) | H |
+| 1930-1937 | president of the Kaiser Wilhelm Society | MPG (H) |
+| 1944; 23 Jan 1945 | house lost in an air raid; son Erwin executed (20 July plot) | NDB, MPG (H) |
+| 4 Oct 1947 | dies at Göttingen | NDB, MPG (H) |
+
+Sources: https://www.deutsche-biographie.de/gnd118594818.html (D. Hoffmann, NDB 20) and https://www.mpg.de/19247246/max-planck-biographische-daten .
+
+Four marks. Whole life: entrance filled; exit filled from reference works (H); no document of the exit opened. Setback: the unread dissertation and, in 1892, the dispute. Stakes: a post; he waited about five years as Privatdozent (N).
+## Nernst (1864-1941)
+
+| Date | Event | Source | Type, access |
+|---|---|---|---|
+| 25 June 1864 | born at Briesen (West Prussia); father Gustav (1827-88), judge at Graudenz; mother Ottilie Nerger (1833-76) | H.-G. Bartel, NDB 19, https://www.deutsche-biographie.de/gnd11858698X.html | H |
+| to 1883 | Gymnasium at Graudenz | NDB; dissertation title page "aus Graudenz" | H / D, IMG |
+| 1883- | studies at Zürich, Berlin, then Graz (around Boltzmann) | NDB | H |
+| May 1886 | joint note with v. Ettingshausen on the "thermomagnetic" effects | dissertation p. 3 footnote | D, IMG |
+| 1886-1887 | Würzburg, Kohlrausch's laboratory; doctorate May 1887 on the same effects | dissertation; NDB | D / H (start month not documented; dissertation dated May 1887, the day of the degree not seen) |
+| 1887 | Graz; meets Ostwald there | LL I p. 256; LL II pp. 36-38 | R |
+| 1887-1889 | Leipzig, assistant to Ostwald; Habilitation 1889 (electromotive action of ions) | NDB; LL II | H / R |
+| 1889-1891 | short post at Heidelberg; 1890 Göttingen lecturer, 1891 extraordinary professor | NDB | H (LL II p. 122: "Um 1890" to Göttingen) |
+| 1892 | marries Emma Lohmeyer; two sons, three daughters | NDB | H |
+| 1894 | chair of physical chemistry at Göttingen (declines Munich) | NDB | H |
+| 1905 | Berlin | NDB | H |
+| 1914-18 | both sons killed in the war | NobelPrize.org biography | H |
+| 1920 | Nobel Prize in chemistry (awarded for 1920) | NobelPrize.org | H |
+| 1933; 18 Nov 1941 | retires; dies at Ober-Zibelle | NDB | H |
+
+The Würzburg university archive page gives the birth year 1856: it is wrong against NDB, NobelPrize.org (1864). Four marks. Whole life: filled, entrance from H and D. Setback: none documented before 1889. Change: from the thermomagnetic effects (1886-87) to the theory of the cell (1888-89). Stakes: a post; no document.
+
+## Ostwald (1853-1932), supporting
+Born 2 Sept (21 Aug old style) 1853, Riga, son of a master cooper; Realgymnasium; Dorpat from 1872 (C. Schmidt, Lemberg, Oettingen); married Helene von Reyher 1880; professor at Riga Polytechnic 1882; Leipzig 1887; founds Z. phys. Chem.; exchange professor at Harvard 1905; retires 1906 to Grossbothen; dies Leipzig 4 April 1932. Source: NDB 19 (Bartel) and https://ostwald.bbaw.de/de/biographie-von-wilhelm-ostwald (H). Ties and first meetings: see ties table and chapter 29 (L29).
+
+## Kohlrausch (1840-1910), supporting
+Born 14 Oct 1840 Rinteln, son of the physicist Rudolf Kohlrausch; studies Erlangen and Göttingen; doctorate 1863 (W. Weber); Göttingen 1867; married Hermine Schilling 1867 (one son, four daughters); Zürich 1870, Darmstadt 1871, Würzburg 1875, Strassburg 1888; president of the Physikalisch-Technische Reichsanstalt 1895-1905; dies Marburg 17 Jan 1910. Law of independent migration of ions 1876. Source: W. Fritz, NDB 12, https://www.deutsche-biographie.de/gnd118777718.html (H).
+
+## Raoult (1830-1901), supporting
+Born 10 May 1830 Fournes (Nord), son of a tax clerk; short of money as a student in Paris; 1853 first note to the Académie (C.R. 36, 826) and school post at Rheims; St Dié 1855; Bar-le-Duc 1860; Sens 1862; Grenoble 1867, chair 1870; dean 1889; dies Grenoble 1 April 1901. Source: van 't Hoff, Raoult Memorial Lecture, in Memorial Lectures 1901-1913, https://archive.org/details/memoriallectures0002vari about p. 45 (OCR); death and deanship from Nature, 2 May 1901 (OCR). Never met van 't Hoff (chapter 29).
+
+## Cleve (1840-1905), brief
+Born Stockholm 10 Feb 1840, thirteenth child of a merchant; lecturer at Uppsala at 23; taught Arrhenius; dies at Uppsala 18 June 1905. Source: T. E. Thorpe, Cleve Memorial Lecture (21 June 1906), same volume, p. 93 ff. (p. 93 IMG, rest OCR); compiled with help of Cleve's daughter and Euler.
+
+## Hood, supporting: identified in part
+John J. Hood. Printed data only: "Glasgow, August 1878", studied chemistry under Prof. Mills (Phil. Mag. (5) 6, 371, 1878); Royal Exhibitioner, Government School of Mines, London (1879, Phil. Mag. 8, 121); B.Sc., Assoc. R.S.M. (1882, Phil. Mag. 13, 419); D.Sc. (Lond.) (1885, Phil. Mag. 20, 323 and 444). Access: publisher text as returned by a search service (SEC/OCR). NOT FOUND: full forenames, birth and death dates, later post. Do not expand "J." to a name. Do not call him the discoverer of the Arrhenius equation: S. R. Logan (J. Chem. Educ. 59, 1982, 279) argues against that claim.
+## Images (licence as the file page states it; nothing copied into ROOT)
+
+Cleared by maker's death year or dated anonymous print:
+
+| Id | File (https://commons.wikimedia.org/wiki/...) | Subject, date | Maker | Licence stated | Caveat |
+|---|---|---|---|---|---|
+| I1 | File:Portrait of Svante Arrhenius, 1895 - DPLA - 10be43304d3f80809f82ab68fd61ea2a (page 1).jpg | Arrhenius, 14 Aug 1895, 2900x4377 | Robert Dahllöf, Stockholm, 1842-1904 | PD (page tags PD-US) | cleared by the maker's death year, not by the US tag; a DPLA file (chapter 29 left DPLA files out: check before use) |
+| I2 | File:Friedrich Kohlrausch.jpg | Kohlrausch, c. 1875 | Otto Patzig, Würzburg, 1822-1885 | PD-old | source ETH e-pics |
+| I3 | File:ETH-BIB-Kohlrausch, Friedrich (1840-1910)-Portrait-Portr 16191-057-AL-FL.tif | Kohlrausch, "c. 1886" | Otto Patzig | PD | probably the same ETH photograph as I2; date cannot be 1886 if Patzig died 1885 |
+| I4 | File:Francois Marie Raoult 01.jpg | Raoult, heliogravure, Z. phys. Chem. 27 (1898) | unnamed; printer Meisenbach, Riffarth | PD-old | anonymous publication 1898 |
+| I5 | File:Per Teodor Cleve 1863.jpg | Cleve, 1863, small (242x329) | Heinrich Osti, 1826-1914 | PD-old-100 | |
+| I6 | File:Per Teodor Cleve c1885.jpg | Cleve, 1880s (311x404) | Heinrich Osti | PD-old-100 | |
+| I7 | File:Per Teodor Cleve.jpg | Cleve, c. 1905 | Carl Wilhelmson, died 24 Sept 1928 (Wikidata Q716732) | PD | medium not checked |
+| I8 | File:Max Planck c1910.jpg | Planck, c. 1910 | Rudolf Dührkoop , died 3 April 1918 (Wikidata Q86542) | PD | |
+| I9 | File:Max Planck (Nobel 1918).jpg | Planck, printed in Les Prix Nobel, Stockholm 1919 | firm AB Lagrelius & Westphal | PD-Sweden-photo | firm credited as maker (also by AIP); printed in Les Prix Nobel 1919 |
+| I10 | File:Letter from Svante Arrhenius to Georg Bredig, February 12, 1905 - DPLA - a9719b62df216d43577dda3972049850 (page 1).jpg | autograph letter, 1905 | Arrhenius, d. 1927 | PD | content not read |
+| I11 | title page: https://archive.org/details/IA41549819_0210 leaf 1; plate of apparatus in the same | Nernst's dissertation 1887 | Nernst, d. 1941 | PD by age | scan by Internet Archive, title page and text pages seen, plate not viewed |
+| I12 | title page and figures: https://archive.org/details/recherchessurla00arrhgoog | Arrhenius's memoir 1884 | Arrhenius, d. 1927 | PD by age | Google scan; introduction page seen, title page and figures not viewed |
+| I13 | title pages: Z. phys. Chem. 9 (1892), p. 330 and p. 636, IA sim_zeitschrift_physikalische_chemie_1892_9 | the Arrhenius-Planck exchange | d. 1927, d. 1947 | Planck's text PD in life+70 countries since 2018 | |
+| I14 | File:No-nb bldsa 1c076.jpg | Arrhenius portrait, c. 1895, 3790x5282 | Alfred von Dahllöf (same studio as I1, d. 1904 as on I1; confirm the person) | PD | picture not viewed |
+| I15 | File:Arrhenius, Svante (av Richard Bergh 1911).jpg | painting, 1911 | Richard Bergh (d. 1919, general knowledge) | PD | confirm death year |
+| I16 | File:Arrhenius2.jpg | photogravure 1909 | Meisenbach Riffarth, Leipzig | PD | probably the Z. phys. Chem. 69 plate of chapter 29 (I8) |
+| I17 | File:Walther Nernst by Nicola Perscheid 1906.jpeg | Nernst, 1906 | Nicola Perscheid (d. 1930) | PD | picture not viewed |
+| I18 | File:Liebermann Walther Nernst 1912.jpeg | painting, 1912 | Max Liebermann (d. 1935, general knowledge) | PD | confirm death year |
+
+Important pictures, licence NOT cleared (maker unknown, date of first publication unknown; do not use until a printed first publication is found):
+
+| Id | File | What it shows | Note |
+|---|---|---|---|
+| X1 | File:Kohlrausch et al WS1886-87 Würzburg.jpg (3248x2361) | Kohlrausch's circle, dated Feb 1887, with Arrhenius and Nernst (names from the file caption) | seen; identities rest on the file caption |
+| X2 | File:Boltzmann-grp.jpg (1024x685) | Boltzmann's circle, Graz, dated Oct 1887, with Nernst and Arrhenius (caption), source University of Graz | seen; same caveat |
+| X3 | File:Walther Nernst.jpg | Nernst 1889, Smithsonian SIL14-N001-07 | unknown author |
+| X4 | File:Max Planck 1878.GIF | Planck at 20 | unknown author |
+
+Not usable: Commons "Nernst-1.jpg" to "Nernst-17.jpg" (name Nernst as their own maker: unreliable); Gallica/BnF files; US-only tags without a maker.
+Portraits of Ostwald, van 't Hoff and the Leipzig laboratory: see chapter 29 (I6, I8, I14, I24, I25, I32).
+Looked for and not found on Commons: childhood or family pictures of Arrhenius, Nernst or Planck; Würzburg or Stockholm Högskola buildings of the period (searches with several words returned nothing; not exhaustive).
+## Chapter timeline
+1878-85 Hood's rate papers. 1883 Arrhenius's experiments; 1884 memoir, defence, Ostwald's visit. 1885 Planck to Kiel. 1886 Arrhenius in Riga and Würzburg. Feb 1887 Würzburg group photograph; 30 March 1887 letter to van 't Hoff; 20 April 1887 Arrhenius signs a paper at Graz; May 1887 Nernst's Würzburg dissertation dated; 8 June 1887 Arrhenius's paper to the Swedish Academy; July 1887 Planck's paper dated; 1887 Ostwald in Graz; Nernst goes to Leipzig. 1888 Amsterdam; 1888-89 Nernst's theory of the cell; 1889 Planck to Berlin. 1891 Arrhenius to Stockholm. 1892 Arrhenius against Planck, Planck's reply. 1895 professorship. 1901 Raoult dies. 1903 Nobel Prize. 1905 Nobel Institute offer; Cleve dies.
+
+## Usual stories tested
+- "Low grade for the thesis": supported by Walker (H); no protocol found.
+- "Arrhenius worked with Boltzmann in Graz": presence in the institute supported (Ostwald R; photograph caption); joint work not shown.
+- "Ostwald travelled to Uppsala to meet him": supported (Ostwald R).
+- "The ionists' war", "Mendeleev against ions": no document; not used.
+
+## Gaps (recorded)
+1. Uppsala faculty protocol of the 1884 marks. 2. Document of the Stockholm chair fight (Walker only). 3. Nobel 1903: committee record and Arrhenius's own autobiography not opened. 4. German or original text of the letter on ions: searched once; only Walker's English version and the van den Berg passage used in chapter 29 (A2). 5. Ostwald letters (Körber 1961, in copyright, not opened); no 1884 letter seen. 6. Lebenslinien page images: Tartu repository refused automated access (bot check) and an archive.org title search found no scan; zeno.org transcription used. 7. Kohlrausch: his own writings were not searched for a statement about Arrhenius. Wied. Ann. and Vienna reports of 1886-88 were not searched for further Arrhenius datelines. 8. Hood: forenames, dates, post. 9. Nernst: no curriculum vitae in the dissertation scan. 10. Planck to Nernst letter: undated. 11. Planck's life after 1889 from reference works only.
+
+## Corrections to earlier work and to the chapter entry
+- Planck's Nernst letter and Ostwald correspondence are on p. 59 of the 2001 reprint, not p. 61 (task text / step 5).
+- "Arrhenius works with Boltzmann": write "works at Boltzmann's institute in Graz".
+- "Ostwald goes to Uppsala" (1884): now rests on Ostwald's own recollection, not only nobelprize.org.
+- Nernst's dissertation names Ettingshausen and Kohlrausch for this work; it does not name Boltzmann as his teacher.
+- Planck's 1892 reply disclaims priority; Arrhenius dates his own calculation to May 1887 (British Association circular), before Planck's paper of July 1887.
+- The visitor tie may also name Würzburg 1886-87 (Kohlrausch; Nernst).
+## Ledger (for merge)
+
+### L30-V01
+- claim: Ostwald says that he resolved in 1884 to meet Arrhenius in person and visited him at Uppsala.
+- class: act
+- source: W. Ostwald, Lebenslinien, Part I, p. 220, 1926; first printing.
+- type: R
+- quote: "beschloß ich alsbald, der brieflichen Bekanntschaft mit dem merkwürdigen Schweden die persönliche folgen zu lassen"
+- translation: "I soon resolved to follow the acquaintance by letter with the remarkable Swede with a personal one" (translation by the agent)
+- edition opened: http://www.zeno.org/Naturwissenschaften/M/Ostwald,+Wilhelm/Lebenslinien, transcription with page markers, OCR
+- limits: written over 40 years later.
+
+### L30-V02
+- claim: Ostwald says that he found Arrhenius at Graz in 1887, working in the physics institute, where Boltzmann was professor.
+- class: act
+- source: Lebenslinien, Part I, p. 255.
+- type: R
+- quote: "Von Wien ging ich nach Graz, wo ich Arrhenius vorfand, der dort im physikalischen Institut arbeitete."
+- translation: "From Vienna I went to Graz, where I found Arrhenius, who was working there in the physics institute." (translation by the agent)
+- edition opened: zeno.org transcription, OCR
+- limits: shows no joint work with Boltzmann.
+
+### L30-V03
+- claim: Ostwald says that Arrhenius, a friend of Nernst, brought Nernst into their circle.
+- class: tie
+- source: Lebenslinien, Part I, p. 256.
+- type: R
+- quote: "Eine andere folgenreiche Bekanntschaft vermittelte Arrhenius, der sich mit Dr. Walter Nernst als Alters- und Fachgenossen angefreundet und ihn in unseren Gedankenkreis eingeführt hatte."
+- translation: "Arrhenius brought about another acquaintance with great consequences: he had made friends with Dr. Walter Nernst, of his own age and subject, and introduced him to our circle of ideas." (translation by the agent)
+- edition opened: zeno.org transcription, OCR
+- limits: recollection.
+
+### L30-V04
+- claim: Nernst's dissertation of 1887 thanks Kohlrausch for the use of the Würzburg laboratory.
+- class: tie
+- source: W. Nernst, Inaugural-Dissertation, Würzburg, 1887, p. 4.
+- type: D
+- quote: "wozu Hr. Prof. F. Kohlrausch mir gütigst Gelegenheit gab"
+- translation: "for which Professor F. Kohlrausch most kindly gave me the opportunity" (translation by the agent)
+- edition opened: https://archive.org/details/IA41549819_0210, leaf 4, IMG
+- limits: none.
+
+### L30-V05
+- claim: Nernst calls v. Ettingshausen his teacher and says that he was Ettingshausen's collaborator.
+- class: tie
+- source: the same, p. 3.
+- type: D
+- quote: "bei welcher ich die Ehre hatte, Mitarbeiter meines hochverehrten Lehrers sein zu dürfen"
+- translation: "in which I had the honour to be the collaborator of my much revered teacher" (translation by the agent)
+- edition opened: same, leaf 3, IMG
+- limits: none.
+
+### L30-V06
+- claim: Arrhenius wrote in print in 1892 that Planck had overrated the part played by his own method.
+- class: tie
+- source: S. Arrhenius, Z. phys. Chem. 9 (1892), p. 330, dated Stockholm, February 1892.
+- type: D
+- quote: "Dabei hat Herr Planck jedoch, nach meiner Ansicht, die Mitwirkung der von ihm repräsentierten Arbeitsmethode nicht unbedeutend überschätzt"
+- translation: "In doing so, however, Mr Planck has in my view considerably overrated the contribution of the method of work that he represents" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1892_9, leaf 341, IMG
+- limits: none.
+
+### L30-V07
+- claim: Planck answered in print that the objection did not hold.
+- class: tie
+- source: M. Planck, Z. phys. Chem. 9 (1892), p. 636, dated Berlin, May 1892.
+- type: D
+- quote: "Dieser Einwand ist jedoch nicht stichhaltig."
+- translation: "This objection, however, is not sound." (translation by the agent)
+- edition opened: same, leaf 647, IMG
+- limits: none.
+
+### L30-V08
+- claim: Planck wrote that Nernst had told him by letter that Nernst's measurements confirmed one of his formulae.
+- class: tie
+- source: M. Planck, Wissenschaftliche Selbstbiographie, 2001 reprint, p. 59.
+- type: R
+- quote: "welche, wie mir Nernst brieflich mitteilte, durch seine Messungen bestätigt wurde"
+- translation: "which, as Nernst told me by letter, was confirmed by his measurements" (translation by the agent)
+- edition opened: https://archive.org/details/max-planck.-vortrage-reden-erinnerungen, leaf 60, IMG
+- limits: letter undated and not seen; in copyright, quote only.
+
+### L30-V09
+- claim: Walker says that the thesis received the fourth class and the defence the third.
+- class: content of a paper
+- source: J. Walker, Arrhenius Memorial Lecture 1928, Smithsonian Report 1928, p. 724; reprint.
+- type: H
+- quote: "his dissertation was awarded a fourth class (non sine laude approbatur) and his defense a third (cum laude approbatur)"
+- translation: not needed
+- edition opened: https://archive.org/details/b30626985, leaf 14, IMG
+- limits: no university record found.
+
+### L30-V10
+- claim: Arrhenius printed that Kohlrausch prompted him to measure the viscosity of normal solutions and lent the solutions.
+- class: tie
+- source: S. Arrhenius, Z. phys. Chem. 1 (1887), p. 295.
+- type: D
+- quote: "veranlasste mich Herr Prof. Kohlrausch dazu"
+- translation: "Professor Kohlrausch prompted me to" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 300, IMG
+- limits: none.
+
+### L30-V11
+- claim: Arrhenius dated a paper at Graz on 20 April 1887.
+- class: act
+- source: S. Arrhenius, Z. phys. Chem. 1 (1887), p. 298.
+- type: D
+- quote: "Graz, den 20. April 1887."
+- translation: "Graz, 20 April 1887." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 303, IMG
+- limits: the date follows a later added remark.
+
+### L30-V12
+- claim: Ostwald reports Arrhenius saying that without the visit of 1884 it would not have worked out.
+- class: tie
+- source: Ostwald, Lebenslinien I, p. 223.
+- type: R
+- quote: "Ohne deinen damaligen Besuch wäre es nicht gegangen."
+- translation: "Without your visit then it would not have worked." (translation by the agent)
+- edition opened: zeno.org transcription, OCR
+- limits: words as remembered by Ostwald.
+
+### L30-V13
+- claim: Ostwald says Arrhenius had earlier clashed with Thalén.
+- class: tie
+- source: Ostwald, Lebenslinien I, p. 221.
+- type: R
+- quote: "Schon früher war er mit dem Physiker Thalén zusammengestoßen"
+- translation: "Earlier already he had clashed with the physicist Thalén" (translation by the agent)
+- edition opened: zeno.org transcription, OCR
+- limits: no document of 1884.
+
+### L30-V14
+- claim: Ostwald says Cleve doubted that sodium atoms swim separately in a salt solution.
+- class: tie
+- source: Ostwald, Lebenslinien I, p. 222.
+- type: R
+- quote: "Also Sie glauben, daß dort im Becherglas mit Chlornatriumlösung die Natriumatome so einzeln herumschwimmen?"
+- translation: "So you believe that in that beaker of sodium chloride solution the sodium atoms swim about singly like that?" (translation by the agent)
+- edition opened: zeno.org transcription, OCR
+- limits: wording doubtful: a late recollection. Ostwald says that the theory was not yet stated in 1884; the memoir of 1884 does state freely mobile ions and raises the like objection for potassium (part 2, p. 6 and footnote 2, IMG), but it does not count each ion as a particle.
+
+### L30-V15
+- claim: Arrhenius's memoir of 1884 thanks Edlund.
+- class: tie
+- source: S. Arrhenius, Recherches sur la conductibilité galvanique des électrolytes, 1884, introduction.
+- type: D
+- quote: "M. le Professeur Edlund, qui non seulement nous a accordé l'entrée à l'institution physique"
+- translation: "Professor Edlund, who not only admitted us to the physics institute" (translation by the agent)
+- edition opened: https://archive.org/details/recherchessurla00arrhgoog, leaf 9, OCR; read on the image for `ch30-dissociation.md`
+- limits: none.
+
+### L30-V16
+- claim: Planck wrote that he did not want to claim a priority not due to him.
+- class: tie
+- source: M. Planck, Z. phys. Chem. 9 (1892), p. 637.
+- type: D
+- quote: "ich wolle eine Priorität in Anspruch nehmen, die mir nicht gebührt"
+- translation: "that I wished to claim a priority that is not mine" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1892_9, leaf 648, IMG
+- limits: none.
+
+### L30-V17
+- claim: Planck later called the objection rather unfriendly.
+- class: tie
+- source: Planck, Selbstbiographie, 2001 reprint p. 57.
+- type: R
+- quote: "Arrhenius bestritt in ziemlich unfreundlicher Weise die Zulässigkeit meiner Beweisführung"
+- translation: "Arrhenius disputed in a rather unfriendly way the admissibility of my proof" (translation by the agent)
+- edition opened: https://archive.org/details/max-planck.-vortrage-reden-erinnerungen, leaf 58, IMG
+- limits: late recollection; in copyright.
+
+### L30-V18
+- claim: Planck wrote that an extensive correspondence with Ostwald developed from the dissociation problems.
+- class: tie
+- source: the same, p. 59.
+- type: R
+- quote: "entwickelte sich bald auch ein ausgedehnter Briefwechsel mit Wilhelm Ostwald in Leipzig"
+- translation: "there soon developed an extensive correspondence with Wilhelm Ostwald in Leipzig" (translation by the agent)
+- edition opened: same, leaf 60, IMG
+- limits: letters not opened.
+
+## Chapter 30 source briefs
+
+### BRIEF-common.md
+
+# Common brief for the step 6 agents: chapter 30, "Ions"
+
+You do source research (stage S6b of `PIPELINE.md`). You write no chapter text. ROOT = `~/Downloads/my_history_book`.
+Read this file first, then `BRIEF-paper.md` (paper tasks only), then your `TASK-<name>.md`, all in `ROOT/.ignore/step6/ch30/`. Read `ROOT/HANDOFF.md` lines 1 to 75 (the rules of the book) and the Chapter 30 entry in `ROOT/CHAPTER-LIST.md`.
+
+## The book
+
+One book on the history and the science of heat, steam and atoms, 1662 to 1911, with two threads in the same sections: a documented history of the persons (lives, joint work, letters, quarrels), and a post-graduate textbook that proves each result in full from the original publications. An experimental result is not a proof: it gets the measurement equation, the data, the inference and the uncertainty, with the label "measured finding". A relation between two persons is shown only when a document shows that the two persons acted on each other. A citation is never a relation.
+
+## The chapter
+
+Chapter 30, "Ions" (1884; 1887, 1888, 1889). Question: why do salts count for more molecules than they contain?
+- Core persons: Arrhenius, Nernst, Planck. Supporting: Ostwald, Kohlrausch, Raoult, Hood. Brief: Cleve.
+- Main results: (1) Arrhenius 1887: i = 1 + (k − 1)α, with the comparison of freezing-point and conductivity data. (2) Arrhenius 1889: the rate formula with the constant A (van 't Hoff printed the differential form in 1884). (3) Nernst 1888 to 1889: diffusion of an electrolyte and the electromotive force of a concentration cell (the paper has no E°).
+- Inputs: Arrhenius's thesis of 1884; Ostwald's dilution law (1888); Planck 1887 on dilute solutions.
+- From chapter 29 (`CH29-PLAN.md`, `ch29/ep298.md`, `ch29/ep294.md`): van 't Hoff's empirical factor i in PV = iRT, which needs a reason; the model i = 1 + (g − 1)α is only named there and its test belongs here; the equilibrium law weighted by i and its seven tests; the rate constant, whose temperature dependence equilibrium leaves open (Arrhenius 1889 p. 231: the common term can be any function of T). Chapter 27 gives the chemical potential and electrical work.
+- Gives: free energy from electrical measurement, to chapter 38.
+- To check before use (`HANDOFF.md`, from the writer of §29.8): full splitting predicts the coefficient 1 for BaSO4/K2CO3 (the printed weighting of van 't Hoff gives 1.07), and 1/3 for calcium bicarbonate (printed weighting 0.391, found 0.379).
+
+| Task | Result ids (each id is in one task only) | Report | Ledger |
+|---|---|---|---|
+| dissociation | E:Arrhenius:R1, E:Arrhenius:R2, E:Arrhenius:R3, E:Arrhenius:R4 | ch30-dissociation.md | L30-D |
+| rate | E:Arrhenius:R5, E:Arrhenius:R6, E:Planck:R2 | ch30-rate.md | L30-R |
+| nernst | E:Nernst:R1, E:Nernst:R2, E:Nernst:R3 | ch30-nernst.md | L30-N |
+| lives | none | ch30-lives.md | L30-V |
+
+The step 5 rows of these ids are in `EVIDENCE.md` `## REPORT 4.2` (lines 1915 to about 2368; grep the person's name).
+
+A later step writes the chapter from your report with no second look at the pages. Your report must hold each table, number, equation and quote that the chapter can need.
+
+## Lessons from chapters 28 and 29 (each one is a rule)
+
+1. Read the WHOLE of each main memoir of your task, not only the pages that the inventory names. A proof was missed in chapter 29 because only the known pages were read.
+2. Quote in the original language, word for word, with the printed page and the image (item and leaf). Give an English translation marked "translation by the agent".
+3. Mark the access of each item: `IMG` (compared with the page image, word for word or symbol for symbol), `OCR` (machine-read text only), `REC` (catalogue record), `SEC` (secondary page or search extract), `NO` (not opened). Never present OCR as read on the image. The OCR damages formulas and numbers (example: it gave "27/64" where the page has "√(27/64)").
+4. Recompute each printed table, row by row. Separate three cases: a misprint, a rounding, an error of the author. Say what decides the case.
+5. Give the primary data (who measured, when, in which print) apart from the averages and normalizations (who computed them).
+6. A citation is not a meeting. A printed use of a number is "use of work", not a tie.
+7. Save the report in parts, in `parts-<name>/`, as you go, so that a stop loses nothing. Then merge the parts into the report file.
+8. Ledger entries are headings `### L30-X01`, `### L30-X02`, ... (X = the letter of your task), two digits, no gaps, no repeats.
+9. The FIRST line of the report file is `STATUS: PARTIAL` (no heading above it). Change it to `STATUS: COMPLETE` only at the end.
+10. Each check script runs in less than one minute, needs no network, and ends by printing `PASS`.
+11. Web requests use a generic User-Agent (`research-client`). Put no name, e-mail address or project name of the user in a request. On HTTP 429 wait (20 s or more) and try again.
+
+## Labels for each claim in the report
+
+definition; model of the time; exact theorem (with its conditions); approximation (with its range); measured finding; historical claim; open / not found. For a historical claim add the type: D (document of the time), R (later recollection), H (historian's argument).
+
+## Rules
+
+1. Try to refute. Test each usual statement, each row of the step 5 inventory and each line of the chapter entry at the page. A wrong entry has a higher cost than an empty entry.
+2. Invent nothing. No page number, date, equation, number or quote from memory. Write "not found".
+3. Copy each table and equation from the page image. Define each symbol at its first use. A later edition or a translation is a distinct witness: name it.
+4. Do not edit any file other than your report, your parts folder and your script folder. Downloads and page images go to your scratch folder, never into ROOT.
+5. No git command that changes state. Do not start agents. Do not kill a process by name.
+6. Write UTF-8 with the Write or Edit tool, or with `python -X utf8`. Never with PowerShell Set-Content.
+7. Final message: 400 words or less: counts, flags, items not found, sites that failed, path and size of the report.
+
+## Traps of this period
+
+- **i and the number of ions.** Arrhenius writes i = 1 + (k − 1)α with k the number of ions; chapter 29 writes g for that number. α in 1887 is an "activity coefficient" = ratio of conductivities, not the modern activity coefficient. In 1884 the "activity coefficient" is defined without free ions. Do not put a modern meaning on a word of the time.
+- **Freezing data.** i = t/18.5 uses a mean molecular lowering. Record the concentration unit of each source (grams of substance per litre, per 100 g of water, gram-equivalents per litre) and who reduced the data. Raoult calls 18.5 abnormal and 37 normal (chapter 29).
+- **Conductivity.** Kohlrausch's units are relative to mercury; "molecular" and "equivalent" conductivity differ by the valence. Ostwald's and Arrhenius's units differ. Write each unit as printed; take each conversion from a source.
+- **Temperature.** Celsius against absolute temperature (273 as printed); calories small and large; R ≈ 2 cal/(mol·K) as printed; the volt and the factor 0.860 × 10⁻⁴ V/K of Nernst.
+- **Strong electrolytes.** The dilution law fails for them and α from conductivity is not the degree of dissociation there. Say what the 1887 to 1889 authors knew; a later repair (Debye and Hückel, 1923) is after the book and gets one labelled sentence at most.
+- **Two volume numbers.** Annalen der Physik und Chemie vol. 30 to 32 (1887) are the series "Neue Folge"; record both numberings where printed.
+- **Dates.** A volume year, an issue date, a dateline and a date of reading are four different things. Chapter 29 found the van 't Hoff paper issued 21 October 1887 and Arrhenius's paper (ZPC 1, p. 631) issued 27 December 1887.
+- **Already done in chapter 29** (EVIDENCE.md Part 33, ledger L29-V06 to V10 and V26; grep them): the sentence of van 't Hoff on a letter of Arrhenius (no date, no wording printed); Arrhenius in Amsterdam from late January to April 1888; his two printed thanks; van 't Hoff and Reicher's test of the dilution law (September 1888); a letter of Arrhenius of 30 March 1887 known only SEC. Do not redo these. Still open: the original letter.
+
+## Access route
+
+- archive.org: metadata `https://archive.org/metadata/ID` (`access-restricted-item` must not be true); text `https://archive.org/download/ID/ID_djvu.txt`; page image `https://archive.org/download/ID/page/leafN_w1000.jpg` (save it, then open it with the Read tool).
+- Page to leaf: `https://archive.org/download/ID/ID_page_numbers.json` gives `leafNum` for each printed page where the scan was indexed. The leaf numbers in your task come from this file, NOT from a page image. Test the rule on one known page of each item before you rely on it. `leafN` and `nN` in a URL can differ (skipped leaves).
+- **Leaf numbers.** The leaf numbers of `page_numbers.json` were checked on images for items `sim_zeitschrift_physikalische_chemie_1888_2` (p. 613 = leaf 628), `..._1889_4` (p. 148 = leaf 161), `..._1895_18` (p. 305 = leaf 314) and `..._1887_1` (p. 642 = leaf 647). The position of a page in `hocr_pageindex.json.gz` is NOT the image leaf in these items (it differs by 11 to 29): do not use it in an image URL.
+- Where no json exists (items `paper-doi-...` and `philtrans...`), the article is a file of its own: render the PDF of the item with PyMuPDF (`import fitz`) and read the images. These items are JSTOR scans: read them; never take a book image from them.
+- Find an item: `https://archive.org/advancedsearch.php?q=title:(...)&fl[]=identifier&fl[]=title&fl[]=volume&fl[]=date&rows=50&output=json`. Titles are often generic ("Annalen der Physik und Chemie 1896: Vol 57 Iss 1"): search by `identifier:sim_...*`.
+- Refused plain requests in step 5: Gallica pages, BHL, HathiTrust, royalsocietypublishing.org, Google Books. Gallica images open on `openapi.bnf.fr` IIIF. Exa search helps to find other copies (ToolSearch `select:mcp__claude_ai_Exa__web_fetch_exa,mcp__claude_ai_Exa__web_search_exa`); what it returns is SEC or OCR, not IMG.
+- When a site refuses a request, do not go around the refusal with another fetch tool: look for the item in another library, or record it as not opened.
+- Run Python as `python -X utf8 -I`. Keep your scripts in a folder that holds no downloaded file.
+
+## Ledger entry
+
+```
+### L30-X01
+- claim: one sentence.
+- class: act | date | tie | motive | quote | content of a paper | cross-over
+- source: author, title in the original language, journal or book, volume, year, page or date of the letter; first printing or reprint.
+- type: D | R | H
+- quote: "…" (original language, word for word)
+- translation: "…" (translation by the agent | name of the translator)
+- edition opened: URL, leaf, IMG | OCR | REC | SEC | NO
+- limits: competing account, inference, or "none".
+```
+
+A tie claim or a motive claim without a quote is not valid: write "quote not obtained".
+
+## The three classes that join two persons
+
+| Class | Definition |
+|---|---|
+| Tie | The two persons act on each other: teaching, employment, money, joint work, a visit, letters, a quarrel. A dispute in print is a tie only if A writes against B by name and B answers in a document. |
+| Judgement in print | A writes about the work of B by name; no answer was found. |
+| Use of work | A uses a paper, a table or a machine of B. |
+
+### BRIEF-paper.md
+
+# Brief for the paper agents, chapter 30 (read BRIEF-common.md first)
+
+Model of the report form: `EVIDENCE.md`, `## REPORT 8.1` (grep it). Open the papers of your task in full and read each page of each main memoir on the image.
+
+## Report, in this order (line 1 is the STATUS line)
+
+1. **Summary for the main agent** (600 words or less): the argument of each paper with page ranges; then the flags: each place where a paper differs from the usual statement, from the step 5 row, or from the chapter entry.
+2. **Head of each paper**: title in the original language; journal, volume, pages (first and last, seen on the images); date read, dateline, date of issue, each with the place that states it; scan URL; page-to-leaf rule with the page on which you tested it.
+3. **Symbol table** of each paper: symbol, meaning in the words of the paper, unit, page of first use, and the symbol of the book's earlier chapters if it differs.
+4. **Page map**: for each page or pair of pages: what the author does; each equation as printed (with the paper's number, or a label `[p123-a]`); whether the step follows (your own check) or what is missing; assumptions; printed numbers and your recomputed values; persons named and the class.
+5. **Chain of each result id**: the steps from the first assumption to the result, with page and equation; each gap; what a modern proof must add, with every assumption. Give the modern derivation in full enough that a writer can copy each step, and check the algebra with SymPy or exact arithmetic.
+6. **Measured findings**, four items each: measurement equation; data from the first print (each table in full, column heads word for word) with who measured and who averaged; inference; uncertainty (the author's, or "none given"; never from printed precision alone).
+7. **Inputs from other persons**: each datum or theorem taken from another author, the citation as printed; open the cited page where your task asks and confirm the datum.
+8. **Ledger entries** (form in BRIEF-common.md).
+9. **Episode proposals** (one to three): situation (a dated document act), work (result and page range), consequence (the next dated act). No motive or cause without a document.
+10. **Not found, not legible, open**; **sites and tools** that failed.
+
+### TASK-dissociation.md
+
+# Task dissociation (chapter 30): the thesis of 1884 and the paper of 1887
+
+Read `BRIEF-common.md` and `BRIEF-paper.md` in this folder first.
+
+Result ids: **E:Arrhenius:R1, E:Arrhenius:R2, E:Arrhenius:R3, E:Arrhenius:R4** (and no other id).
+
+## Outputs
+- Report: `~/Downloads/my_history_book/.ignore/step6/ch30/ch30-dissociation.md`
+- Parts: `~/Downloads/my_history_book/.ignore/step6/ch30/parts-dissociation/`
+- Scripts: `~/Downloads/my_history_book/code/ch30/step6-checks/dissociation/`
+- Scratch: `~/AppData/Local/Temp/claude/s/ch30/dissociation/`
+- Ledger prefix: `L30-D`
+
+## Primary sources
+1. S. Arrhenius, "Recherches sur la conductibilité galvanique des électrolytes. Première partie: La conductibilité des solutions aqueuses extrêmement diluées déterminée au moyen du dépolarisateur. Seconde partie: Théorie chimique des électrolytes", Bihang till K. Svenska Vet.-Akad. Handlingar, Band 8, N:o 13 (63 pp.) and N:o 14 (to p. 83 or later), Stockholm 1884; presented 6 June 1883. Scan (metadata opened; Google scan; the title pages were IMG in step 5): https://archive.org/details/recherchessurla00arrhgoog . Page-to-leaf rule not found yet. Read BOTH parts whole.
+2. S. Arrhenius, "Über die Dissociation der in Wasser gelösten Stoffe", Z. phys. Chem. 1 (1887) 631–648. Scan: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1 ; p. 631 = leafNum 636, p. 648 = leafNum 653 (from page_numbers.json; test). Read whole, every table row.
+3. Data sources that Arrhenius cites in his tables (take each citation from his footnotes, not from memory): Raoult's freezing points (Ann. chim. phys., series 6; claim); Kohlrausch's and Ostwald's conductivities. Scans not located. Open enough to confirm a sample of at least 10 rows of the comparison, including the worst ones.
+4. W. Ostwald, two papers in Z. phys. Chem. 2 (1888), https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2 : "Zur Theorie der Lösungen" (starts about p. 36; leaf 47 to 48; OCR) and "Über die Dissociationstheorie der Elektrolyte" (starts about p. 270; leaf 283 and on; OCR). Confirm first and last pages. The dilution law is an input, not a result id: record its derivation, its data and its failure for strong acids.
+
+## Questions the chapter must answer
+- What exactly does the 1884 text claim? Where are "active" and "inactive" defined; does any sentence speak of free ions? Test the step 5 statement that it does not. What did the thesis measure, with what apparatus (the depolariser), with what tables?
+- The 1887 argument step by step: van 't Hoff's i, the gas-law analogy, the hypothesis of dissociation, α from conductivity, k, formula (1) on p. 633. Which steps are assumptions?
+- The comparison table: how many substances, which classes; recompute EVERY row of i(freezing) = t/18.5 and i(conductivity) = 1 + (k − 1)α; list each disagreement, each misprint, and what Arrhenius says about them. Give a measure of agreement computed by you, labelled as yours.
+- The additive properties that the 1887 paper offers as further support: record the tables and check their arithmetic.
+- Modern proof: from the chemical potential of the ideal dilute solution, with the reaction of splitting and charge neutrality, derive the colligative count 1 + (k − 1)α and the dilution law; state each assumption (ideality, no association) and why electrolytes break ideality.
+- Test the van 't Hoff items of BRIEF-common (BaSO4/K2CO3: 1 against 1.07; calcium bicarbonate: 1/3 against weighting 0.391 and found 0.379) against van 't Hoff 1887 pp. 498–508 (same ZPC 1 scan) with full splitting and with Arrhenius's α.
+- What objections stand in print before 1890 that the paper itself names?
+
+## Ties to prove or refute
+- Arrhenius and his Uppsala teachers over the thesis (Cleve, Thalén): the lives task owns the life facts; you record only what the thesis itself prints.
+- "Arrhenius sent the thesis to Clausius, Ostwald, van 't Hoff, ..." : report to the lives task any printed acknowledgment in the 1884 or 1887 texts.
+
+### TASK-rate.md
+
+# Task rate (chapter 30): the rate formula of 1889, and Planck 1887 on dilute solutions
+
+Read `BRIEF-common.md` and `BRIEF-paper.md` in this folder first.
+
+Result ids: **E:Arrhenius:R5, E:Arrhenius:R6, E:Planck:R2** (and no other id).
+
+## Outputs
+- Report: `~/Downloads/my_history_book/.ignore/step6/ch30/ch30-rate.md`
+- Parts: `~/Downloads/my_history_book/.ignore/step6/ch30/parts-rate/`
+- Scripts: `~/Downloads/my_history_book/code/ch30/step6-checks/rate/`
+- Scratch: `~/AppData/Local/Temp/claude/s/ch30/rate/`
+- Ledger prefix: `L30-R`
+
+## Part A. Arrhenius 1889 (R5, R6)
+S. Arrhenius, "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren", Z. phys. Chem. 4 (1889) 226–248. Scan: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4 ; p. 226 = leafNum 239, p. 248 = leafNum 261 (page_numbers.json; test). Read all 23 pages.
+- Formula (1), p. 227: ρ(t1) = ρ(t0)·exp[A(T1 − T0)/(T0·T1)]. Recompute all data sets (step 5 counts 8; count them): observed, computed, residual, your own least-squares A for each. Name who measured each set, with the citation as printed: Hood (Phil. Mag. (5) 20, 1885, claim), Warder (Berl. Ber. 14, 1365, 1881, claim), Urech, Spohr, van 't Hoff (Études 1884 pp. 112–114, https://archive.org/details/etudesdedynamiqu00hoff , already in chapter 29: use `.ignore/step6/ch29/ch29-dynamics.md`).
+- Open Hood's paper and confirm his data (he is a supporting person of the chapter). Not located: the archive.org queries `identifier:sim_philosophical-magazine_1885*` and title "philosophical magazine" + year 1885 + volume 20 gave 0 hits; step 5 used ids of the form `londonedinburghd05lond` for series 4, so try `identifier:londonedinburgh*` and check the volume on the title leaf; else Exa. Record what Hood proposed (his own formula for the temperature dependence) word for word.
+- pp. 232–234: "active" cane sugar in equilibrium with inactive. Reproduce the argument, state the hypothesis, show why A = half the heat of conversion in units of R ≈ 2; what he says about B and about van 't Hoff (chapter 29 §29.4 already used p. 231: do not duplicate its proof).
+- Modern: what exp(−E/RT) does and does not follow from; a two-state pre-equilibrium derivation with each assumption; an example where ln k is not linear in 1/T. Do not attribute "activation energy" or "Boltzmann factor" to the paper unless it prints them.
+
+## Part B. Planck 1887 (E:Planck:R2)
+1. M. Planck, "Über die molekulare Konstitution verdünnter Lösungen", Z. phys. Chem. 1 (1887) 577–582; https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1 ; p. 577 = leafNum 582, p. 582 = leafNum 587. Confirm first and last page on the image. Read whole.
+2. M. Planck, "Ueber das Princip der Vermehrung der Entropie" (Annalen der Physik und Chemie, 1887). You own the **Zweite Abhandlung** (vol. 31, pp. 189–203, dissociation) and the **Dritte** (vol. 32, pp. 462–503) as far as they treat dilute solutions: read both whole. Scans (metadata and page_numbers.json opened): https://archive.org/details/sim_annalen-der-physik_1887_31_6 (p. 189 = leafNum 44, p. 203 = leafNum 58); https://archive.org/details/sim_annalen-der-physik_1887_32_11 (p. 462 = leafNum 125, p. 503 = leafNum 166). The **Erste Abhandlung** (vol. 30, pp. 562–582) belongs to chapter 31 (id E:Planck:R1); read in it only what parts 2 and 3 take from it, and cite it. The chapter entry says "NO: Planck 1887": you close that.
+- Questions: the dates (dateline, receipt, issue) against Arrhenius's paper; does Planck conclude that molecules of dissolved salts are split, in which words, with which data (Raoult)? Does he name ions, charge, Arrhenius, van 't Hoff? Is the step 5 statement "independent of Arrhenius" supported? Derive his conditions of equilibrium and freezing lowering from the entropy principle, each step, with his assumptions; check against the modern chemical-potential derivation.
+- Tie: any letter or reply between Planck, Arrhenius, Ostwald on this, in print (report to the lives task).
+
+### TASK-nernst.md
+
+# Task nernst (chapter 30): diffusion and the concentration cell
+
+Read `BRIEF-common.md` and `BRIEF-paper.md` in this folder first.
+
+Result ids: **E:Nernst:R1, E:Nernst:R2, E:Nernst:R3** (and no other id).
+
+## Outputs
+- Report: `~/Downloads/my_history_book/.ignore/step6/ch30/ch30-nernst.md`
+- Parts: `~/Downloads/my_history_book/.ignore/step6/ch30/parts-nernst/`
+- Scripts: `~/Downloads/my_history_book/code/ch30/step6-checks/nernst/`
+- Scratch: `~/AppData/Local/Temp/claude/s/ch30/nernst/`
+- Ledger prefix: `L30-N`
+
+## Primary sources (read both whole: 25 + 53 pages)
+1. W. Nernst, "Zur Kinetik der in Lösung befindlichen Körper. Erste Abhandlung: Theorie der Diffusion" (confirm the exact title), Z. phys. Chem. 2 (1888) 613–637, dated Leipzig, July 1888. https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2 ; p. 613 = leafNum 628, p. 637 = leafNum 652 (page_numbers.json; test).
+2. W. Nernst, "Die elektromotorische Wirksamkeit der Jonen", Z. phys. Chem. 4 (1889) 129–181, dated Leipzig, May 1889. https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4 ; p. 148 = leafNum 161, p. 181 = leafNum 194; p. 129 has no entry in the json (about leaf 142: find it).
+3. Inputs, open the pages that Nernst uses: Fick's law and the diffusion measurements that he compares (take the citations from his footnotes); Kohlrausch's ionic mobilities; Hittorf's transport numbers; Helmholtz's theory of the concentration cell (section 9 of the 1889 paper). Not located yet.
+
+## Questions the chapter must answer
+- Diffusion: the force from the osmotic pressure gradient, the friction of each ion, the electric field that keeps neutrality; the diffusion coefficient D = 2uvRT/(u+v) in his units; which factor and unit conventions he prints. Recompute every row of his comparison of computed and measured D, with temperatures, and name each measurer.
+- The cell: eq. (7) p. 148, E = 0.860·T·ln(P/p)×10⁻⁴ V; what "electrolytische Lösungstension" P is; the liquid junction and the concentration cell (eqs. (3)–(5), (9)–(10), pp. 138–155; step 5 did not check their exact forms). Recompute the numeric test (step 5: 0.0608 V) and every table of section 8 with observed against computed; say who measured.
+- Confirm on the pages that no standard potential E° and no activity occur.
+- Modern proof: Nernst–Planck flux, zero current, the junction potential for a 1:1 electrolyte with its assumption (constant mobility ratio, local neutrality), and the reversible-work derivation of the cell from the chemical potential (chapter 27 gives electrical work). Valence general case. State where the 1889 result is exact and where approximate.
+- What does Nernst say about Arrhenius, Ostwald, van 't Hoff, Planck (class of each)? What does the later Annalen paper of Planck on diffusion potential (1890) add? Only name it, with its bibliographic data if you find them; it is outside the ids.
+- Tie to record: thanks in either paper to Ostwald, Arrhenius, Kohlrausch or others (quote).
+
+### TASK-lives.md
+
+# Task lives (chapter 30)
+
+Read `BRIEF-common.md` in this folder first (BRIEF-paper.md is not for you). Result ids: none.
+
+## Persons
+- **Arrhenius (1859–1927).** Core. Whole life in this chapter: family, Uppsala, the Stockholm thesis work, the mark of the thesis (test the story of the low grade, with a document), the travels (Riga, Würzburg, Graz, Amsterdam, Leipzig), Stockholm Högskola and the fight over the chair (test), Nobel Prize 1903, later subjects, death.
+- **Nernst (1864–1941).** Core. Entrance and life to 1889 in depth (Graz, Würzburg, Leipzig, Habilitation 1889); later dates in short (his exit is in a later chapter).
+- **Planck (1858–1947).** Core. You own his whole-life sheet (chapter 31 reuses it and adds the disputes of 1894 to 1898 itself): family, Munich, Berlin, dissertation 1879, Kiel 1885, Berlin 1889, then the dated events to 1947 in short.
+- Supporting: **Ostwald** (1853–1932; whole life), **Kohlrausch** (1840–1910), **Raoult** (1830–1901), **Hood** (identify him: full name, dates, post; step 5 has nothing). Brief: **Cleve** (1840–1905).
+(Dates above are claims; confirm each.)
+
+## Ties: prove or refute, each with a document
+- Arrhenius with Boltzmann in Graz, 1887, and Ostwald's journey to Uppsala to meet Arrhenius (1884): both rest only on a nobelprize.org biography (H) so far. Find a letter, an autobiography (Ostwald, "Lebenslinien", 1926–1927: scan not located by the title query on archive.org) or a paper dateline.
+- Arrhenius with Cleve and Thalén (the thesis of 1884); Arrhenius with Kohlrausch (Würzburg 1886); Arrhenius and Nernst (Graz, Würzburg); Ostwald and Nernst (Leipzig assistant); Kohlrausch and Nernst.
+- Planck and Ostwald on dissociation: Planck, "Wissenschaftliche Selbstbiographie" (R), p. 61 of the 2001 reprint https://archive.org/details/max-planck.-vortrage-reden-erinnerungen (in copyright: quote only, no image; step 5 quoted it, EVIDENCE.md near line 2690). Planck and Nernst: the same page has Nernst's letter that confirmed a formula (R); date it if possible.
+- Letters: Körber (ed.), "Aus dem wissenschaftlichen Briefwechsel Wilhelm Ostwalds", 1961 (in copyright; not opened); van 't Hoff–Arrhenius items are already in chapter 29 (L29-V06 to V10, V26): do not redo; the original letter on ions stays open, search for it once and record.
+- Do not take "Arrhenius and the ionists' war" or "Mendeleev against ions" from a modern account without a document.
+
+## Outputs
+
+- Report: `~/Downloads/my_history_book/.ignore/step6/ch30/ch30-lives.md`
+- Parts: `~/Downloads/my_history_book/.ignore/step6/ch30/parts-lives/`
+- Scripts (date and age checks): `~/Downloads/my_history_book/code/ch30/step6-checks/lives/`
+- Scratch: `~/AppData/Local/Temp/claude/s/ch30/lives/`
+- Ledger prefix: `L30-V` (`### L30-V01`, ...)
+
+## Method
+
+Follow `BOOK-DESIGN.md` §3.5. A life sheet is a table of dated events, each with place, source, type (D, R, H) and access label. It shows four marks: whole life (entrance: family, money, training, route; exit: late years, death), setback with its outcome, change, stakes. An empty mark is a search task; if no document is found, say so. Read the earlier lives first and do not redo them: grep `LIVES.md` and `LEDGER.md` for each name.
+
+Then: chapter timeline; tie events (dated act, both directions, quote, type) and "no tie found" items with what was searched; usual stories that you tested and could not support; images.
+
+## Images (the user wants many: portraits, families, homes, institutions, title pages, apparatus)
+
+For each candidate give: identity and on what it rests, maker and the maker's death year, date, holder, URL, licence as the holder states it, caveat. Rules (PIPELINE.md W1b):
+- Public domain only (by age, or PD mark). No CC BY, CC BY-SA, CC BY-NC, CC0.
+- A death of the sitter does not make a portrait public domain: require the maker and death year, or a documented anonymous publication with its year.
+- Nothing that is public domain in the US only (`PD-US` by publication date). A US federal work (`PD-USGov`) is allowed.
+- No file from Gallica/BnF. No archive.org `jstor-*` (or other JSTOR) page scans. Google Books scans are allowed; prefer a non-Google scan.
+- Do not download large files into ROOT.

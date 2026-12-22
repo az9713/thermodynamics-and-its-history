@@ -486,6 +486,14 @@ This file is at chapter level. The episodes of a chapter are made in step 6, whe
 - inputs, parallels, tests: Arrhenius's thesis of 1884; Ostwald's dilution law (1888); Planck 1887 on dilute solutions.
 - results: E:Arrhenius:R1-R6, E:Nernst:R1-R3, E:Planck:R2
 - depends on: 27, 29
+- Corrected by step 6 (2026-12-22; `CH30-PLAN.md`): both parts of the thesis are read (Bihang 8, no. 13, pp. 3-63, and no. 14, pp. 3-89), most pages as machine-read text. Part 2 states the ions as freely mobile (pp. 6, 72); it does not count each ion as a particle.
+- Corrected by step 6 (2026-12-22; `CH30-PLAN.md`): the memoirs of Planck of 1887 are read (Wied. Ann. 31, 189-203; 32, 462-503; ZPC 1, 577-582). "NO: Planck 1887" is closed. Planck derives the laws of dilute solutions and infers the splitting from freezing data. The July memoir cites Arrhenius (p. 503, n. 3), so the two are independent in method and data only.
+- Corrected by step 6 (2026-12-22; `CH30-PLAN.md`): the rate formula is tested on 8 tables of 7 reactions. The data of Hecht and Conrad belong to them, and Schwab measured the series named after van 't Hoff.
+- Corrected by step 6 (2026-12-22; `CH30-PLAN.md`): the liquid-junction formula is in Nernst's paper of 1888 (p. 635). The earliest printing found of the cell theory is Berlin Sitzungsberichte 1889, 83-95 (presented 17 January 1889). Add it to the sources.
+- Corrected by step 6 (2026-12-22; `CH30-PLAN.md`): the dependence of the cell force on the transport number and on the logarithm of the concentration is in Helmholtz (1877). Nernst cites it.
+- Corrected by step 6 (2026-12-22; `CH30-PLAN.md`): work of Arrhenius with Boltzmann at Graz is not shown. Ostwald (type R) says that Arrhenius worked in the physics institute of Boltzmann. For "Boltzmann's laboratory" of Nernst the source is type H; Nernst's dissertation thanks Ettingshausen and Kohlrausch.
+- Corrected by step 6 (2026-12-22; `CH30-PLAN.md`): visitor ties to add: Kohlrausch's laboratory at Würzburg, 1886-1887 (Arrhenius, Nernst); the printed dispute of Arrhenius and Planck, 1892.
+- Corrected by step 6 (2026-12-22; `CH30-PLAN.md`): van 't Hoff and Reicher (1888) credit the dilution law to Ostwald and, shortly afterwards, Planck (Wied. Ann. 34, 147). That paper of Planck is not opened.
 - visitor tie: Arrhenius works with Boltzmann in Graz, 1887 (map, type H); Ostwald goes to Uppsala to meet Arrhenius (map, type H).
 - gives: free energy from electrical measurement, to chapter 38.
 - sources: IMG (Arrhenius 1887, pp. 632 and 633; 1889, p. 227; Nernst 1888, pp. 615 and 637; 1889, p. 148). The thesis of 1884: title pages only. NO: Planck 1887.
