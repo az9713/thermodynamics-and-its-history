@@ -109,13 +109,27 @@ for a in (1200, 3200):
     print("  A", a, "->", q * 273 / (q - a) - 273)
 T = 273 + 58.6
 S = 760 * exp(-85000 / (2 * T))
-print("bromine tension mm", S, " with A halved", 760 * exp(-42500 / (2 * T)))
+print("bromine tension mm", S)
 assert f"{S:.1e}" == "1.7e-53"
 F, cal = 96485.0, 4.184
 print("cal per volt per mole of electrons", F / cal)
-for name, h, printed in (("AgCl", 127.0, 117500), ("CuCl", 137.2, 131600), ("AgBr", 100.4, None)):
-    two = 2 * h * 1000 / cal
-    print(name, "modern heat for two mol, cal", two, printed and printed / two)
-print("AgBr 2x96.9 kJ in cal", 2 * 96900 / cal)
-print("modern AgCl/Cl2 emf", 1.358 - 0.222)
+# numbers quoted in the text
+assert round(W[40.2], 2) == 90.05 and round(W[60], 2) == -46.20
+assert (round(min(ratios), 3), round(max(ratios), 3)) == (1.009, 1.010)
+assert round(q40) == 2854 and 1540 < q60 < 1560 and round(zero, 1) == 53.3
+assert round(122.5 - S2) == 7 and round(S1 - 131.3) == 8
+assert round(b) == -131 and round(q0 + b * (313.2 - P), -2) == 3500 and round(q0 + b * (333 - P), -2) == 900
+assert (round(P / 313.2, 3), round(P / 333, 3)) == (1.033, 0.971)
+assert [round(second(d), 1) for d in (.03, .035, .045, .05)] == [89.2, 92.6, 97.2, 98.9]
+assert [round(first(d), 1) for d in (.03, .05)] == [90.9, 99.7]
+assert [round(q * 273 / (q - a) - 273) for a in (3200, 1200)] == [80, 25]
+assert round(Pt, 1) == 323.5 and round(F / cal, -1) == 23060
+# Reicher, p. 147: column rates in mm per minute, span at 95.6
+r1, r2, r51 = (368.75 - 364.75) / 15, (370.75 - 366) / 20, (343.5 - 333) / 60
+assert (round(r1, 2), round(r2, 2), round(r51, 2)) == (0.27, 0.24, 0.17)
+assert 370.75 - 364.75 == 6
+# neglected solid volume, 18 cm3 at 46.3 mm, against W = 90 cal and against RT
+pv = 18e-3 * 46.3 * 133.322 / (1000 * cal)  # kg-cal per kilogram-molecule
+print("volume term / W", pv / W[40.2], "/ RT", pv / (2 * 313.2))
+assert 2.5e-4 < pv / W[40.2] < 3.5e-4
 print("PASS")

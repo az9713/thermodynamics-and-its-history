@@ -198,6 +198,43 @@ def check_word_number():
     assert abs(exact - without) < 0.006 and abs(exact - (without - 1)) > 0.99
 
 
+def check_uneven_energies():
+    """Unequal energies: all words with mean within K*D/n of mu (full enumeration)."""
+    e, mu, delta = (0.5, 0.5, 4.5, 12.5), 3.0, 0.3
+    K, D = len(e), max(e) - min(e)
+    low, high = -5.0, 5.0
+    for _ in range(100):
+        beta = (low + high) / 2
+        w = [exp(-beta * x) for x in e]
+        low, high = (beta, high) if sum(a * x for a, x in zip(w, e)) / sum(w) > mu else (low, beta)
+    q = [a / sum(w) for a in w]
+    bound_const = (K - 1)**2 / q[0] + fsum(1 / x for x in q[1:])
+    shares = []
+    for n in (20, 60, 120):
+        row = [int(n * x) for x in q[1:]]
+        row = [n - sum(row)] + row
+        assert abs(sum(a * x for a, x in zip(row, e)) / n - mu) <= (K - 1) * D / n
+        assert sum((a / n - x)**2 / x for a, x in zip(row, q)) <= bound_const / n**2
+        total = far = 0
+        for i in range(n + 1):
+            for j in range(n + 1 - i):
+                for k in range(n + 1 - i - j):
+                    t = (i, j, k, n - i - j - k)
+                    if abs(sum(a * x for a, x in zip(t, e)) / n - mu) > K * D / n:
+                        continue
+                    weight = comb(n, i) * comb(n - i, j) * comb(n - i - j, k)
+                    total += weight
+                    if sum(abs(a / n - x) for a, x in zip(t, q)) >= delta:
+                        far += weight
+        share = far / total
+        exponent = ((K - 1) * log(n + 1) + K * (1 + 0.5 * log(n)) + 2 * abs(beta) * K * D
+                    + bound_const / n - n * delta**2 / 2)
+        assert log(share) <= exponent
+        shares.append(share)
+        print(f"  unequal energies n={n}: Pr(distance>={delta}) = {share:.4f}")
+    assert shares[0] > shares[1] > shares[2] and shares[2] < 0.01
+
+
 def check_concentration():
     cap, delta = 7, 0.1
     reference = finite_geometric(cap, ratio_for_mean(cap, 1.0))
@@ -211,6 +248,8 @@ def check_concentration():
         exponent = ((cells - 2) * log(n + 1) + cells * (1 + 0.5 * log(n))
                     + constant / n - n * delta**2 / 2)
         print(f"  n={n}: exponent {exponent:.2f}, log10 {exponent / log(10):.2f}")
+
+    check_uneven_energies()
 
     # exact distribution of the number of zeros, cap 7, total = n
     def words_without_zero(places, total):

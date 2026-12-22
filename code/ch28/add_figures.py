@@ -36,6 +36,7 @@ CAPTIONS = {
 # "### Heading": after that heading line. "<### Heading": before it. "@28.86": after that display equation.
 ANCHORS = {
     "strutt-1870-letter.jpg": "### Situation",
+    "thomson-annan-c1900.jpg": "<### Work",
     "thomson-1874-opening.jpg": "#### Which data have to change",
     "thomson-1874-signature.jpg": "#### How often would a jar look separated?",
     "maxwell-gravity-1873.jpg": "#### Maxwell's permanent state",
@@ -78,12 +79,15 @@ def manifest(folder=None):
         if not line.startswith("|") or not (match := NAME.match(cells[0])):
             continue
         name = match[1]
-        section = next((m for cell in cells[1:] if (m := re.search(rf"§\s*{NUMBER}\.([1-8])", cell))), None)
-        assert section, f"manifest names no section for {name}"  # form: §N.n
+        if not (path.parent / name).is_file():
+            continue  # a row without a file is reported by main()
+        section = re.search(rf"§\s*{NUMBER}\.([1-8])", cells[1])
+        opening = cells[1].startswith("Chapter opening")
+        assert section or opening, f"manifest names no section for {name}"  # form: §N.n
         links = tuple((label.replace("*", ""), url) for label, url in LINK.findall(line))
         assert links and name not in records, f"missing source link or duplicate: {name}"
-        text = re.sub(rf"^§\s*{NUMBER}\.\d\.\s*", "", cells[1])
-        records[name] = (CAPTIONS.get(name, text), links, int(section[1]))
+        text = re.sub(rf"^(§\s*{NUMBER}\.\d|Chapter opening(?: or §{NUMBER}\.\d)?)\.\s*", "", cells[1])
+        records[name] = (CAPTIONS.get(name, text), links, int(section[1]) if section else 0)
     return records
 
 
@@ -190,6 +194,10 @@ def main():
         assert new == text, "figures need placement"
     elif new != text:
         args.manuscript.write_text(new, encoding="utf-8", newline="\n")
+    for line in (folder / "img" / "MANIFEST.md").read_text(encoding="utf-8").splitlines():
+        cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+        if line.startswith("|") and (match := NAME.match(cells[0])) and match[1] not in on_disk:
+            print(f"note: manifest row {match[1]} has no file and is not placed")
     for name in manifest(folder):
         if name not in CAPTIONS:
             print(f"note: {name} uses the manifest text as caption")

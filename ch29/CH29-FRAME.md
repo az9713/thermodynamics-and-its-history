@@ -6,7 +6,7 @@ Chapter 28 asked what gives a direction to motions that can run either way, and 
 
 > **Question.** Do the laws of heat fix the rate and the equilibrium of a chemical reaction?
 
-His book of 1884 obtains from the balance of two rates an equation for the way their ratio changes with temperature, and from reversible paths the work that a change can give. Memoirs presented in Stockholm in October 1885, an article printed in the Netherlands, and a German paper of 1887 give a dissolved substance such a path: a wall that lets the solvent through and holds the rest. The pressure on that wall obeys, for dilute solutions, a law of the form known for gases. For many salts it is larger than the count of dissolved formula units predicts, and van 't Hoff writes the excess as a factor to be measured.[^290-2]
+His book of 1884 sets two opposite rates against each other, states from the laws of heat how their ratio changes with temperature, and obtains from reversible paths the work that a change can give. It leaves out the proof of the temperature law. Memoirs presented in Stockholm in October 1885 print that proof. With an article printed in the Netherlands and a German paper of 1887, they give a dissolved substance a reversible path of its own: a wall that lets the solvent through and holds the rest. The pressure on that wall obeys, for dilute solutions, a law of the form known for gases. For many salts it is larger than the count of dissolved formula units predicts, and van 't Hoff writes the excess as a factor to be measured.[^290-2]
 
 ### Starting quantities
 
@@ -50,7 +50,7 @@ In sections that count substances in a reaction, the running index is $j$, so th
 |---|---|---|
 | 29.1 | (29.1)–(29.60) | Rates and order from measurements. Picks up from the laboratory named at the end of §28.8. Ends with two changes proceeding together. |
 | 29.2 | (29.61)–(29.120) | Paired rates, detailed balance, the constant from chemical potentials. Ends with its temperature dependence. |
-| 29.3 | (29.121)–(29.180) | The derivative of $\ln K$, both standard states, N₂O₄ two ways. Ends with the individual rates. |
+| 29.3 | (29.121)–(29.180) | The derivative of $\ln K$: the 1885 proof, the modern proof in both standard states, N₂O₄ two ways. Ends with the individual rates. |
 | 29.4 | (29.181)–(29.240) | Rate fits and their freedom, mobile equilibrium, heat rules. Ends with the question of work. |
 | 29.5 | (29.241)–(29.300) | Work of affinity, hydrates, sulphur, electrical work. Ends with a reversible path for a dissolved substance. |
 | 29.6 | (29.301)–(29.360) | The wall, temperature law, two cylinders, solvent chemical potential. Ends with the value of the constant. |

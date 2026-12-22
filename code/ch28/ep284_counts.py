@@ -3,7 +3,7 @@
 from collections import Counter
 from fractions import Fraction
 from functools import cache
-from math import comb, factorial
+from math import comb, factorial, log
 
 
 @cache
@@ -52,6 +52,7 @@ def check_means_and_resampling():
         f = Fraction(heads, 100)
         chance = comb(100, heads) * f**heads * (1 - f)**(100 - heads)
         print("composition", heads, "chance", f"{float(chance):.4f}")
+        assert abs(float(chance) - {50: 0.0796, 90: 0.1319, 99: 0.3697, 100: 1.0}[heads]) < 5e-5
     # maximum of the product without powers on indices 0..p with mean index 1
     for p, printed in ((7, 0.6456), (100, 0.9483), (10**4, 0.9990)):
         low, high = 1e-9, 1e9
@@ -63,6 +64,9 @@ def check_means_and_resampling():
                 high = t
         first = 1 / sum(1 / (1 + t * i) for i in range(p + 1))
         assert abs(first - printed) < 5e-5
+        if p >= 8:
+            t0 = p - 2 * (1 + log(p))
+            assert t0 >= 1 and first >= (1 + t0) / (p + 1)
         print("p =", p, "share at zero energy", f"{first:.4f}")
 
 

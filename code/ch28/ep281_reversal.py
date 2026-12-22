@@ -125,6 +125,12 @@ def check_claims():
     for delta in (0.2, 0.4, 0.8):
         share = sum(abs(d) > delta * total for d in diffs) / len(diffs)
         assert share <= 2 * mp.exp(-(delta * total)**2 / (2 * square))
+        # lower bound: the k = floor(0.2 N) + 1 largest energies in one half
+        if delta == 0.2:
+            assert share >= 2.0**-(int(delta * len(energies)) + 1)
+    gap = 0.192 - float(0.2 * mp.log(2))
+    assert abs(0.2 * float(mp.log(2)) - 0.1386) < 5e-5 and abs(gap - 0.0534) < 5e-5
+    assert round(gap * 10**4) == 534
     for p in (Fraction(1, 10**6), Fraction(1, 10**9)):
         for k in (1, 2, 1000):
             q = 1 - (1 - p)**k

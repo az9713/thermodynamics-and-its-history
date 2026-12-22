@@ -241,6 +241,10 @@ def problem7():
 
     term = mean_square_energy()
     near(term, 0.5)
+    def terms(atoms, linear):  # quadratic terms: translation, rotation, two per vibration
+        turn = 2 if linear else 3
+        return 3 + turn + 2 * (3 * atoms - 3 - turn)
+    assert (terms(2, True), terms(3, True), terms(3, False)) == (7, 13, 12)
     for f, gamma in ((5, F(7, 5)), (7, F(9, 7)), (13, F(15, 13)), (12, F(7, 6))):
         near((f * term + 1) / (f * term), float(gamma))
     R = 8.314462618

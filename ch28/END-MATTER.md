@@ -10,9 +10,10 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $v,J,n,b$ | Velocity, specular reflection, unit normal of a wall or contact, and drag coefficient. |
 | $u,x,t,L,\kappa,a(t),T_h,T_c$ | Temperature deviation in the bar, position, time, length, thermal diffusivity, first cosine coefficient and the two initial temperatures. |
 | $n,i,r,a,b,P_i,N_O,N_N$ | In the jar: number of molecules of one kind, number in the first portion, its volume fraction, the two volumes, binomial probability, and the oxygen and nitrogen counts. |
-| $d_n,x,I_j,B_n,\epsilon_n$ | Auxiliary quantities of the factorial estimate, with $x=1/(2n+1)$ there. |
+| $d_n,c,x,I_j,B_n,\epsilon_n$ | Auxiliary quantities of the factorial estimate and the limit $c$ of $d_n$, with $x=1/(2n+1)$ there. |
 | $N_A,U_A,E_1,E_2,m,N_0,T_0$ | Molecules and energy in part $A$, energies exchanged, number of molecules entering in one exchange, and initial values. |
 | $e_a,\sigma_a,D,\delta,t,\chi$ | Energy of molecule $a$, sign of its half, energy difference of the halves, fraction of the total energy, a free parameter and a sum of three squared normal variables. |
+| $\mathsf H,h,\ell$ | Molecules of largest energy and their number in the lower bound, and number of exchanges with the demons. |
 | $\mathsf X,\mathsf A,\mathsf B,\mathcal T,\mu,p,k$ | States at the given energy, two subsets, the motion over a fixed time, its invariant measure, chance in one period and number of periods. |
 | $c,T_c,j$ | Subscript of the colder temperature; summation index in the factorial estimate. |
 
@@ -49,6 +50,7 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $m,(m)_w,s,r,d,C(s,r)$ | Slips of each numeral, falling product, places left, sum still required, next digit and number of completions. |
 | $\bar w_j,\rho$ | Mean occupation over all words and the limit of $\lambda/N$, the mean number of steps per molecule. |
 | $F_i,k,\mathsf p,a,t,F_0$ | Source fractions, sample size, chance of the sample, a multiplier, the ratio of two multipliers and the zero-energy fraction. |
+| $S,g,t_0$ | In the limit of the fine grid: the sum $1/F_0$, the function $(1+t)S$ and a lower bound for the root. |
 | $i,n$ | Summation and class index; argument of the factorial estimate. |
 
 ### §28.5
@@ -59,6 +61,7 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $a,b,\Gamma,\varphi,r_k,\epsilon_k,x$ | Multipliers, gamma function, Stirling remainders and common ratio. |
 | $K,e_i,g_i,q_i,W_g,H_g,\mu,\beta,Z,q_i^*,z_i$ | Number of cells, their energies and weights, fractions, weighted count, its rate, mean energy, multiplier, partition sum, maximizing fractions and $q_i/q_i^*$. |
 | $w^\circ,B,\delta,J,E,\varepsilon,u$ | Approximating row and its error constant, a distance, number of all words, energy, energy step and $\varepsilon/\mu$. |
+| $D,B_D,\bar e$ | For unequal energies: their spread, the error constant of the rounded row and the mean energy of a type. |
 | $\mathbf v,c,u,v,w,F,f,\Delta,\Delta_0,\Omega$ | Velocity, speed, components, normalized density, number density, cell volume, reference volume and measure of permutability. |
 | $a,s,F_*,p_E,\mathbf V,\zeta,\eta,w_{abc}$ | From the passage on the two limits onward: half-side and cell side of the velocity box, maximizing density, energy density, mean velocity, two further cell sides and the occupation of a cell. |
 | $\alpha,\beta,\gamma,\theta_j,h,i,j$ | Components of the mean velocity in Boltzmann's letters; rounding remainders; $h(z)$, the auxiliary function of the inequality (also his exponent coefficient); indices. |
@@ -98,7 +101,7 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $E,\eta,d\sigma,I_\varphi,\mu_E,\varphi$ | Energy, band width, surface element, surface integral, shell probability and a test function. |
 | $A,q',p',t,t',\rho,f,C$ | In Maxwell's calculation: the action, initial coordinates and momenta, times, density of systems, weight and its constant. |
 | $E_i,\omega_i,\phi_i,K_i,\Theta$ | Energy, frequency, phase and kinetic energy of oscillator $i$, and the averaging time. |
-| $K,A(q),V(q),z,G_n,\epsilon,r,x,y,a,\mu_n,\theta$ | Kinetic energy, mass matrix, potential, rescaled momenta, shell weight of a ball, available kinetic energy, block size, block energy and fraction, last momentum, its mass coefficient and a fixed energy per two degrees of freedom. |
+| $K,A(q),V(q),z,G_n,\epsilon,r,x,y,a,\mu_n,\theta$ | Kinetic energy, matrix of the kinetic energy in the momenta (the inverse of the mass matrix), potential, rescaled momenta, shell weight of a ball, available kinetic energy, block size, block energy and fraction, last momentum, its mass coefficient and a fixed energy per two degrees of freedom. |
 | $\beta,Z,T,k_B,x,x_\pm,I_i,\kappa,h,\vartheta,\chi,I$ | Canonical parameter, partition integral, temperature, a coordinate and its limits, moments of inertia, spring constant, pendulum energy scale, rotor angles and rotor inertia. |
 | $N,f,U,P,V,C_V,C_P,\gamma$ | Molecules, quadratic terms, energy, pressure, volume, heat capacities and their ratio. |
 | $A_\Theta,U_t,\bar\varphi,\mathcal I,\mathcal D,\chi,\psi,C(s),\delta$ | Time average, evolution of functions, projection onto invariant functions, the two sets of functions, functions, correlation and a tolerance. |
@@ -230,4 +233,4 @@ The error is at most $E_i/(2\omega_i\tau)$. The limits are $1.5$ J and $0.5$ J.
 
 (c) The chances are $(4-3)/4=1/4$ and $0.2/4=0.05$.
 
-(d) No. $H_1$ stays equal to 3 J for all times, whatever the frequencies. An irrational ratio lets the two phases fill the surface with $H_1=3$ and $H_2=1$ densely, but that surface is only one part of the energy shell. The motion gives kinetic means 1.5 and 0.5 J, the shell 1 and 1 J.
+(d) No. $H_1$ stays equal to 3 J for all times, whatever the frequencies. Even if the path filled the surface with $H_1=3$ and $H_2=1$ densely, that surface is only one part of the energy shell. The motion gives kinetic means 1.5 and 0.5 J, the shell 1 and 1 J.

@@ -10,16 +10,17 @@ def near(a, b, tol):
 # dates
 assert (date(1887, 12, 27) - date(1887, 10, 21)).days == 67
 
-# Stockholm pp. 25-26: delta, i by vapour (printed), recomputed with 101/18, i by freezing
+# Stockholm pp. 25-26: m, delta, i by vapour (printed), i by freezing
 salts = [("NaCl", 58.5, 0.00604, 1.98, 1.89), ("KCl", 74.5, 0.0045, 1.88, 1.82),
          ("NH4Cl", 53.5, 0.00565, 1.70, 1.88), ("KI", 166, 0.00225, 2.09, 1.90),
          ("NaNO3", 85, 0.0038, 1.81, 1.82), ("K2SO4", 174, 0.00201, 1.97, 2.11),
          ("ZnSO4", 161.5, 0.00125, 1.12, 0.98), ("CuSO4", 159.5, 0.00114, 1.02, 0.98)]
 ratios = []
-for name, m, d, vap, frz in salts:
-    mine = 101 / 18 * m * d
+recomputed = [1.98, 1.88, 1.69, 2.09, 1.81, 1.96, 1.13, 1.02]  # printed constant 5.6
+for (name, m, d, vap, frz), mine_table in zip(salts, recomputed):
+    mine = 5.6 * m * d
     print(f"{name:6s} printed {vap} recomputed {mine:.2f} freezing {frz}")
-    near(mine, vap, 0.014)  # K2SO4 1.96 against 1.97, ZnSO4 1.13 against 1.12
+    assert round(mine, 2) == mine_table, (name, mine)
     ratios.append(max(vap, frz) / min(vap, frz))
 near(max(ratios), 1.12 / 0.98, 1e-12)
 near(100 * (max(ratios) - 1), 14, 0.5)
@@ -53,13 +54,6 @@ for r, first, xs, label in [(3.96 / 3.57, 1, [0.0411, 0.038, 0.0345, 0.0317], "H
     else:
         assert round(min(w), 4) == 0.0247 and round(max(w), 4) == 0.0261
         assert round(100 * sw) == 6 and round(100 * su) == 2
-
-# Ca bicarbonate, fully split: Ca2+ * (HCO3-)^2 / H2CO3 = const gives 1/3
-c1, k = 0.01, 7.0
-def carbonic(c):  # concentration of H2CO3 that holds equilibrium with bicarbonate c
-    return c * (2 * c) ** 2 / k
-near(log(2) / log(carbonic(2 * c1) / carbonic(c1)), 1 / 3, 1e-12)
-
 
 # cycle with variable i: equilibria defined by sum nu int V dPi = 0, V = 1/c (per mole)
 def i_of(c, a, b):

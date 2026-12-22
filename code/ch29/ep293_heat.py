@@ -133,7 +133,7 @@ def derivatives_and_cycle():
 
 def memoir_proof():
     """Steps of the 1885 proof (pp. 19-20), checked on ideal N2O4 = 2 NO2.
-    SI units, so A = 1. P and S come from x(T, V); q is never read off the result."""
+    SI units, so J = 1. P and S come from x(T, V); q is never read off the result."""
     C1, C2 = 70.0, 40.0          # J/(mol K), constant volume, illustrative
     T0, u1, u2, s1, s2 = 300.0, 10000.0, 33000.0, 300.0, 240.0
     n1, n2 = 1, 2                # molecules in the two systems
