@@ -91,4 +91,6 @@ D_mod = 39.95 / 28.014
 print("later values: a = %.3f per cent, D = %.4f, a(D-1) = %.5f, ratio to 1894 %.3f"
       % (100 * a_mod, D_mod, a_mod * (D_mod - 1), a_mod * (D_mod - 1) / delta))
 near(a_mod, 0.01181, 5e-6); near(a_mod * (D_mod - 1), 0.00503, 5e-6)
+near(delta94, 0.0047, 5e-5); near(100 * share(1.2), 2.4, 0.05)
+near(d_N * 2.3108 / 2.2996, 14.07, 5e-3); near(100 * a_R, 0.76, 5e-3)
 print("PASS")
