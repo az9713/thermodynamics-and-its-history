@@ -1,7 +1,7 @@
 ## 6. Measured findings
 
 The two books report no measurement by Boltzmann in the pages read. Printed values taken from others:
-- **Rms speeds** (Part I, p. 14, § 2). Equation: √(c̄²) = √(3p/ρ). Data: 461, 492, 1844 m/s for O2, N2, H2 at 0 °C; no measurer named in my notes. Inference: size of molecular speeds. Uncertainty: none given.
+- **Rms speeds** (Part I, p. 14, § 2). Equation: √(c̄²) = √(3p/ρ). Data: 461, 492, 1844 m/s for O2, N2, H2 at 0 °C; page 14 names no measurer and prints no pressure or density data. Inference: size of molecular speeds. Uncertainty: none given.
 - **Ratio of specific heats** (Part I, p. 57; Part II, § 45, p. 130). Equation: κ = 1 + 2/(3(1 + β)). Data: mercury vapour (Kundt and Warburg), argon and helium (Ramsay) near 1⅔; no table. Inference: one-atom molecules. Uncertainty: none given. The measurement itself is in chapter 28, § 28.7 and chapter 32.
 
 ## 7. Inputs from other persons
@@ -14,7 +14,8 @@ The two books report no measurement by Boltzmann in the pages read. Printed valu
 | form of the H proof | H. A. Lorentz (p. 32; no place cited there) | NO |
 | reversal remark | Loschmidt (p. 42) | chapter 28 treats it |
 | reversal proof of Maxwell's law | Planck (pp. 44-45) | task planck |
-| κ of mercury, argon, helium | Kundt and Warburg, Pogg. Ann. 155, S. 341, 1875 (cited p. 3 ff.); Ramsay | chapter 28, § 28.7 |
+| κ of mercury, argon, helium | Kundt and Warburg; Ramsay (Part I, p. 57): no citation printed there | chapter 28, § 28.7 (Annalen 157, 1876) |
+| effects in rarefied gases (§ 1) | Kundt and Warburg, Pogg. Ann. 155, S. 341, 1875 (Part I, p. 3, footnote; not the κ measurement) | NO |
 | virial, b²/v² term | H. A. Lorentz, Wied. Ann. 12, 1881; Jäger, Wien. Sitzungsber. II 105, 16 January 1896; van der Waals, Amsterdam, 31 October 1896 | NO |
 | dissociation formulas | Gibbs, Conn. acad. trans. III, p. 108, 1875 and later | chapter 29 treats Gibbs |
 | Part II motto | Gibbs, Conn. acad. trans. 3, p. 229, 1875; Ostwald's German edition, S. 198 | NO |
@@ -55,7 +56,7 @@ Persons and classes: table in section 7a below (prefaces and Part I). Added from
 
 ### L31-G04
 - claim: Boltzmann credits Burbury with bringing out clearly that the collision formula holds a special assumption.
-- class: tie
+- class: content of a paper
 - source: Boltzmann, Gastheorie I, 1896, p. 20; first printing.
 - type: D
 - quote: "In dieser Formel liegt, wie namentlich Burbury¹) klar hervorhebt, eine besondere Annahme."
@@ -95,7 +96,7 @@ Persons and classes: table in section 7a below (prefaces and Part I). Added from
 
 ### L31-G08
 - claim: Boltzmann judges that Planck's reversal proof of the Maxwell law does not seem to apply where gravity acts, while the minimum theorem stays valid.
-- class: tie
+- class: content of a paper
 - source: Boltzmann, Gastheorie I, 1896, p. 45; first printing.
 - type: D
 - quote: "scheint der Planck'sche Beweis nicht anwendbar zu sein, wogegen das Minimumtheorem gültig bleibt."
@@ -195,7 +196,7 @@ Persons and classes: table in section 7a below (prefaces and Part I). Added from
 
 ### L31-G18
 - claim: Boltzmann states that Jäger's value of the b²/v² term agrees with his own and that van der Waals's value does not.
-- class: tie
+- class: content of a paper
 - source: Boltzmann, Gastheorie II, 1898, § 58, p. 165; first printing.
 - type: D
 - quote: "der von Jäger, nicht aber der von van der Waals gefundene Werth stimmt mit dem hier berechneten."
@@ -218,7 +219,7 @@ Persons and classes: table in section 7a below (prefaces and Part I). Added from
 - class: content of a paper
 - source: Boltzmann, Gastheorie I, 1896, p. 58; first printing.
 - type: D
-- quote: "quote not obtained" (a formula): dQ = R Σ (k/μ) [3(1+β)/2 T + ρ T d(1/ρ)]
+- quote: "dQ = R Σ (k/μ) [3(1+β)/2 T + ρ T d(1/ρ)]" (the printed formula; sum and fractions written on one line)
 - translation: none needed.
 - edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 72, IMG
 - limits: the correction is the agent's judgement.
@@ -236,6 +237,7 @@ Persons and classes: table in section 7a below (prefaces and Part I). Added from
 - Date of issue of each Part: not found.
 - Part II §§ 3-24, 26-31, 33-34, 36, 38-41, 47, 49-51, 55-57, 59-61, 63-70, 75-86: not read line by line.
 - The later English term "molecular chaos": no source for its first use was searched.
+- Part I, § 7 (pp. 47-53, eqs. 39-49): the equations are not copied into this report; `check_r19.py` holds those it checks.
 - Differences from 1872 and 1877: the older texts were taken from chapters 24 and 28, not reopened.
 - Sites: archive.org served page images and OCR. One batch of page downloads ran past the time limit and was run again. No site refused a request.
 - Page images compared by this agent for quotations or numbers: p. 21 definition (I, leaf 33); p. 38 sentence and eq. 33 (I, leaf 52); p. 58 formula (I, leaf 72); preface of Part II (II, leaves 9-10); p. 253 sentence (II, leaf 271); preface of Part I (I, leaves 9-10).

@@ -46,6 +46,8 @@ All IMG. Translations by the agent.
 | Ostwald | Part II, motto footnote | Use of work (his German edition of Gibbs) |
 | van der Waals, Ramsay, Smoluchowski, Newton | Part II | Use of work |
 | Hans Benndorf | Part II | Tie (help with literature) |
+| Burbury | not in a preface; Part I, p. 20, footnote | Judgement in print (the credit here). Tie by print exchange in Nature, 1894-1895 (`ch31-recurrence.md`, Ties) |
+| Bryan | not in a preface; Part I, p. 52; Part II, § 91 | Use of work (the device and the literature list here). Tie by conversations at Oxford, 1894 (`ch31-recurrence.md`, Ties) |
 
 Burbury and Bryan are not in either preface. Burbury is in the text (Part I, p. 20, footnote); Bryan in Part I, § 7, p. 52 (a mechanical device, "die von Bryan ersonnene mechanische Vorrichtung in § 19") and in Part II, § 91.
 

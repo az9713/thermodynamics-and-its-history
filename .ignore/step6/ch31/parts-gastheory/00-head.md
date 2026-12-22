@@ -40,7 +40,7 @@ Result ids: D:Boltzmann:R18, R19, R20, R21. Access marks: IMG, OCR, REC, SEC, NO
 | date of issue | not found | not found |
 | pages read | §§ 1-8, pp. 1-61, and the preface | preface, contents, §§ 87-93, and the pages named in R21 |
 | scan | https://archive.org/details/vorlesungenber01bolt | https://archive.org/details/vorlesungenber02bolt |
-| page to leaf | p + 12 (p ≤ 21), p + 14 (p ≥ 22); tested p. 20 = leaf 32, p. 42 = leaf 56 | p + 18; tested p. 3 = leaf 21, p. 256 = leaf 274 |
+| page to leaf | p + 12 (p ≤ 21), p + 14 (p ≥ 22); tested p. 20 = leaf 32, p. 42 = leaf 56 | p + 18 from p. 64 on (p. 64 = leaf 82, p. 256 = leaf 274); p + 16 at p. 3 = leaf 19; the change point was not located |
 
 The form of Part I is a book, so there is no date read and no dateline for a paper.
 
@@ -75,6 +75,6 @@ Part I, §§ 1-8 (map by section; the equations and the checks are in section 5)
 | 5 | 32-38 | H and the minimum theorem, eqs. 28-33 | checked on a discrete model |
 | 6 | 38-47 | probability meaning; Loschmidt; H-curve; Planck; finite n | urn 184756 and Stirling checked |
 | 7 | 47-53 | Maxwell law and means, eqs. 39-49; Bryan's device (p. 52) | isotropy assumed, proof deferred to § 18; eqs. 39, 44-46, 49 checked |
-| 8 | 54-61 | specific heats, entropy, H as probability | eqs. 54-57 and H = n(la − 3/2) checked; p. 58 slip |
+| 8 | 54-61 | specific heats, entropy, H as probability | eq. 54 γv = 3R(1+β)/(2μ); 55 γp = R[3(1+β)+2]/(2μ); 55a γp − γv = R/μ; 56 κ = 1 + 2/(3(1+β)); 57 β = 2/(3(κ−1)) − 1 (p. 57); eq. 58 entropy (p. 58); H = n(la − 3/2); checked; p. 58 slip |
 
 Part II: plan of the volume and pages in section 5, R21 and R20.

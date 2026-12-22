@@ -40,7 +40,7 @@ Result ids: D:Boltzmann:R18, R19, R20, R21. Access marks: IMG, OCR, REC, SEC, NO
 | date of issue | not found | not found |
 | pages read | §§ 1-8, pp. 1-61, and the preface | preface, contents, §§ 87-93, and the pages named in R21 |
 | scan | https://archive.org/details/vorlesungenber01bolt | https://archive.org/details/vorlesungenber02bolt |
-| page to leaf | p + 12 (p ≤ 21), p + 14 (p ≥ 22); tested p. 20 = leaf 32, p. 42 = leaf 56 | p + 18; tested p. 3 = leaf 21, p. 256 = leaf 274 |
+| page to leaf | p + 12 (p ≤ 21), p + 14 (p ≥ 22); tested p. 20 = leaf 32, p. 42 = leaf 56 | p + 18 from p. 64 on (p. 64 = leaf 82, p. 256 = leaf 274); p + 16 at p. 3 = leaf 19; the change point was not located |
 
 The form of Part I is a book, so there is no date read and no dateline for a paper.
 
@@ -75,7 +75,7 @@ Part I, §§ 1-8 (map by section; the equations and the checks are in section 5)
 | 5 | 32-38 | H and the minimum theorem, eqs. 28-33 | checked on a discrete model |
 | 6 | 38-47 | probability meaning; Loschmidt; H-curve; Planck; finite n | urn 184756 and Stirling checked |
 | 7 | 47-53 | Maxwell law and means, eqs. 39-49; Bryan's device (p. 52) | isotropy assumed, proof deferred to § 18; eqs. 39, 44-46, 49 checked |
-| 8 | 54-61 | specific heats, entropy, H as probability | eqs. 54-57 and H = n(la − 3/2) checked; p. 58 slip |
+| 8 | 54-61 | specific heats, entropy, H as probability | eq. 54 γv = 3R(1+β)/(2μ); 55 γp = R[3(1+β)+2]/(2μ); 55a γp − γv = R/μ; 56 κ = 1 + 2/(3(1+β)); 57 β = 2/(3(κ−1)) − 1 (p. 57); eq. 58 entropy (p. 58); H = n(la − 3/2); checked; p. 58 slip |
 
 Part II: plan of the volume and pages in section 5, R21 and R20.
 
@@ -266,9 +266,9 @@ Item `vorlesungenber02bolt`, all pages named below IMG; page p = leaf p+18 (test
 
 #### Results, with the assumption of each
 1. **Picture of a compound molecule** (§ 25, pp. 62-63). Spheres and centres of force are "kein exactes Bild der Wirklichkeit"; spectra and chemistry require composite molecules. The molecule is treated as a general mechanical system. **model of the time**.
-2. **Ergodic distribution** (§ 32, pp. 89-92). Many systems of one energy E. "Ich habe mir einmal erlaubt, die durch diese Formel ausgedrückte Zustandsvertheilung unter einer unendlichen Anzahl von Systemen eine ergodische zu nennen." (p. 92; "I once allowed myself to call the distribution of state given by this formula, among an infinite number of systems, an ergodic one.") **definition**: here "ergodic" names a distribution over many systems, not a property of one orbit. P. 105: other stationary distributions exist when the system has further invariants.
+2. **Ergodic distribution** (§ 32, pp. 89-92). Many systems of one energy E. "Ich habe mir einmal erlaubt, die durch diese Formel ausgedrückte Zustandsvertheilung unter einer unendlichen Anzahl von Systemen eine ergodische zu nennen." (p. 92; "I once allowed myself to call the distribution of state given by this formula, among an infinite number of systems, an ergodic one.") **definition**: here "ergodic" names a distribution over many systems, not a property of one orbit. End of § 35, p. 105: other stationary distributions exist when the system has further invariants.
 3. **Equal shares** (§ 35, pp. 104-105; § 42, p. 122). For ergodic systems each momentoid has the same mean kinetic energy; the translational energy is 3 times one momentoid share. **exact theorem under the ergodic (or the assumed stationary) distribution**, not a theorem about one gas's motion.
-4. **Assumed distribution for a gas** (§ 37, pp. 108-109, eqs 113-118). A e^(-2hE) with one h for all kinds of molecule; stationary by Liouville. Its **uniqueness** is not proved for compound molecules: "Die vollständige Durchführung des Beweises jedoch, dass es die einzige ist, die diesen Bedingungen genügt, ist bisher in vollkommener Allgemeinheit nicht gelungen." (§ 74, p. 218; "The complete proof that it is the only one that satisfies these conditions has so far not been achieved in full generality.") P. 218 continues: the general steps are proved where possible, the others for special cases. **open, by Boltzmann's own statement.** This limits the reach of the H-theorem of Part I.
+4. **Assumed distribution for a gas** (§ 37, pp. 108-109, eqs 113-118). A e^(-2hE) with one h for all kinds of molecule; stationary by Liouville. Its **uniqueness** is not proved for compound molecules: "Die vollständige Durchführung des Beweises jedoch, dass es die einzige ist, die diesen Bedingungen genügt, ist bisher in vollkommener Allgemeinheit nicht gelungen." (§ 74, p. 218; "The complete proof that it is the only one that satisfies these conditions has so far not been achieved in full generality.") P. 218 continues: the general steps are proved where possible, the others for special cases. **open, by Boltzmann's own statement.** This limits the reach of the H-theorem of Part I. Pp. 217-218 also restate the assumption of Part I, § 5, in the words of 1898: the molecules fly "so unregelmässig durch einander", "dass die Wahrscheinlichkeitsgesetze Anwendung finden".
 5. **Ratio of specific heats** (§§ 43-44, pp. 127-130). β = dQ3/dQ2 = μ/3 − 1 + ε, κ = 1 + 2/(μ + 3ε) (eq. 138). μ = number of momentoids, ε = share of heat into intramolecular potential. Printed cases: point or symmetric sphere μ = 3, κ = 1⅔; body of rotation or eccentric sphere μ = 5, κ = 1.4; general rigid body μ = 6, κ = 1⅓. Linear intramolecular forces with λ position variables: ε = λ/3, κ = 1 + 2/(μ + λ); two points joined by such a force: μ = 6, λ = 1, "κ = 1 2/7 = 1,2857" (p. 132). All recomputed (check_r21.py). Footnote p. 132: Staigmüller, Wied. Ann. 65, S. 655, 1898 (not opened).
 6. **Comparison with experiment** (§ 45, pp. 130-132). Mercury vapour (Kundt, Warburg) and Helion, Neon, Argon, Metargon, Krypton (Ramsay) near 1⅔; many simple compound gases near 1.4 and 1⅓ (use of others' measurements; no values printed there for single gases). Then:
    - p. 130: "Damit ist freilich die Frage noch lange nicht erledigt." ("With this the question is of course far from settled.") Many gases have smaller κ; Wüllner found strong change with temperature.
@@ -277,7 +277,7 @@ Item `vorlesungenber02bolt`, all pages named below IMG; page p = leaf p+18 (test
    **model of the time plus an untested hypothesis.** The doubt is about molecular models and time scales. Boltzmann does not doubt the equal-shares theorem in these pages. The page does not name the low-temperature or quantum difficulty; do not read it into the text.
 7. **Solids** (footnote, pp. 126). n points; if the forces are linear in the displacements, total heat capacity is twice the "true" specific heat (the kinetic part): "Die gesammte Wärmecapacität ist dann das Doppelte der wahren oder der im einatomigen Gaszustande." This gives the proportionality to the number of atoms (Dulong-Petit, Neumann). For capacities below half the Dulong-Petit value ("Diamant"), some motions must reach equilibrium too slowly to count in the experiment. **model of the time**.
 8. **Van der Waals** (§§ 1-2, pp. 1-6; § 48, pp. 138-139; §§ 52-54, pp. 149-154; § 58, pp. 164-165).
-   - § 48: the derivation of Part II § 1-3 (van der Waals's own method) is "vielleicht nicht vollkommen einwurfsfrei"; the virial derivation shows that it is justified for the cohesion term, but 1/(v − b) cannot be obtained exactly, only a series in b/v.
+   - § 48: the derivation of Part II § 1-3 (van der Waals's own method) is "vielleicht nicht vollkommen einwurfsfrei"; the virial derivation shows that van der Waals's way of reasoning is "vollkommen berechtigt" (p. 139), but 1/(v − b) cannot be obtained exactly, only a series in b/v.
    - eq. 156 (p. 152): p + a/v² = (rT/v)(1 + b/v + 5b²/8v²). p. 152-153: "Allein schon die Glieder von der Grössenordnung b²/v² stimmen nicht mehr überein." The 5/8 is the exact third virial coefficient of hard spheres (recomputed by integral, check_r21.py).
    - § 54, p. 153: the pressure must become infinite near v = b/3, not v = b; substitute equations (157) with free numbers x, y, z. (b/3 is 1.3 % below the close packing of spheres; recomputed.)
    - § 58, p. 165, judgement in print: the b/v term was first computed this way by H. A. Lorentz (Wied. Ann. 12, 1881); the b²/v² term by Jäger (Wien. Sitzungsber. II 105, 16 January 1896) and van der Waals (Amsterdam Academy, 31 October 1896): "der von Jäger, nicht aber der von van der Waals gefundene Werth stimmt mit dem hier berechneten." (Jäger's value agrees with the one computed here, van der Waals's does not.)
@@ -302,7 +302,7 @@ The 1896 side is read IMG in this run. The 1872 and 1877 sides are taken from th
 | collision count | product form; almost "es verstehe sich von selbst" (p. 283), not named as a hypothesis | January: the product is not discussed | a named condition, "molekular-ungeordnet", defined by the count (p. 21) and assumed for all later time (p. 23) |
 | form of the proof | four equal forms of dE/dt, p. 306 | no collision proof of E | symmetrised sum in H. A. Lorentz's form (p. 32), with inverse collisions, eqs 31-33 |
 | strength claimed | "Es ist somit strenge bewiesen" (p. 306) | January: the sign cannot follow from the forces, only from initial conditions; infinitely more initial states lead to uniform ones | "Die einzige hierbei gemachte Voraussetzung ist die, dass die Geschwindigkeitsvertheilung zu Anfang molekular ungeordnet war und es auch blieb." (p. 38); "Der zweite Hauptsatz erweist sich sonach als ein Wahrscheinlichkeitssatz." (p. 60) |
-| probability count | a finite-difference version of the proof (cited in 1896, p. 34, as Abschn. II) | October: counting, then the general proposition that the measure always grows or stays constant (pp. 428-430) | § 6: Z = n!/∏(n_i ω)!, − H = logarithm of the probability apart from a constant (p. 59), with the reference to the 1877 paper; § 8: growth in nature shows real gases behave like molecular-disordered ones (p. 60) |
+| probability count | a finite-difference version of the proof (cited in 1896, p. 34, as Abschn. II) | October: counting, then, on a stated assumption that the result extends to any body, the general proposition that the measure always grows or stays constant (pp. 428-430) | § 6: Z = n!/∏(n_i ω)!, − H = logarithm of the probability apart from a constant (p. 59), with the reference to the 1877 paper; § 8: growth in nature shows real gases behave like molecular-disordered ones (p. 60) |
 | compound molecules | pp. 338-351, assumption in words (pp. 338, 340-341) | October, pp. 431-434: the measure carried to mixtures and compound molecules | Part II §§ 74-81; uniqueness of the equilibrium distribution not proved in full generality (p. 218) |
 
 Reading of the change (judgement of the agent, not a statement of Boltzmann): the mathematics of the decrease of H is that of 1872 in a new form; what 1896 adds is that the condition on the collision count has a name, a definition and an explicit place in time, and that the result is called a probability theorem. The 1878 paper "Weitere Bemerkungen" (II 78), which Boltzmann cites for an earlier statement of the condition (p. 20 footnote), was not opened.
@@ -310,7 +310,7 @@ Reading of the change (judgement of the agent, not a statement of Boltzmann): th
 ## 6. Measured findings
 
 The two books report no measurement by Boltzmann in the pages read. Printed values taken from others:
-- **Rms speeds** (Part I, p. 14, § 2). Equation: √(c̄²) = √(3p/ρ). Data: 461, 492, 1844 m/s for O2, N2, H2 at 0 °C; no measurer named in my notes. Inference: size of molecular speeds. Uncertainty: none given.
+- **Rms speeds** (Part I, p. 14, § 2). Equation: √(c̄²) = √(3p/ρ). Data: 461, 492, 1844 m/s for O2, N2, H2 at 0 °C; page 14 names no measurer and prints no pressure or density data. Inference: size of molecular speeds. Uncertainty: none given.
 - **Ratio of specific heats** (Part I, p. 57; Part II, § 45, p. 130). Equation: κ = 1 + 2/(3(1 + β)). Data: mercury vapour (Kundt and Warburg), argon and helium (Ramsay) near 1⅔; no table. Inference: one-atom molecules. Uncertainty: none given. The measurement itself is in chapter 28, § 28.7 and chapter 32.
 
 ## 7. Inputs from other persons
@@ -323,7 +323,8 @@ The two books report no measurement by Boltzmann in the pages read. Printed valu
 | form of the H proof | H. A. Lorentz (p. 32; no place cited there) | NO |
 | reversal remark | Loschmidt (p. 42) | chapter 28 treats it |
 | reversal proof of Maxwell's law | Planck (pp. 44-45) | task planck |
-| κ of mercury, argon, helium | Kundt and Warburg, Pogg. Ann. 155, S. 341, 1875 (cited p. 3 ff.); Ramsay | chapter 28, § 28.7 |
+| κ of mercury, argon, helium | Kundt and Warburg; Ramsay (Part I, p. 57): no citation printed there | chapter 28, § 28.7 (Annalen 157, 1876) |
+| effects in rarefied gases (§ 1) | Kundt and Warburg, Pogg. Ann. 155, S. 341, 1875 (Part I, p. 3, footnote; not the κ measurement) | NO |
 | virial, b²/v² term | H. A. Lorentz, Wied. Ann. 12, 1881; Jäger, Wien. Sitzungsber. II 105, 16 January 1896; van der Waals, Amsterdam, 31 October 1896 | NO |
 | dissociation formulas | Gibbs, Conn. acad. trans. III, p. 108, 1875 and later | chapter 29 treats Gibbs |
 | Part II motto | Gibbs, Conn. acad. trans. 3, p. 229, 1875; Ostwald's German edition, S. 198 | NO |
@@ -378,6 +379,8 @@ All IMG. Translations by the agent.
 | Ostwald | Part II, motto footnote | Use of work (his German edition of Gibbs) |
 | van der Waals, Ramsay, Smoluchowski, Newton | Part II | Use of work |
 | Hans Benndorf | Part II | Tie (help with literature) |
+| Burbury | not in a preface; Part I, p. 20, footnote | Judgement in print (the credit here). Tie by print exchange in Nature, 1894-1895 (`ch31-recurrence.md`, Ties) |
+| Bryan | not in a preface; Part I, p. 52; Part II, § 91 | Use of work (the device and the literature list here). Tie by conversations at Oxford, 1894 (`ch31-recurrence.md`, Ties) |
 
 Burbury and Bryan are not in either preface. Burbury is in the text (Part I, p. 20, footnote); Bryan in Part I, § 7, p. 52 (a mechanical device, "die von Bryan ersonnene mechanische Vorrichtung in § 19") and in Part II, § 91.
 
@@ -430,7 +433,7 @@ Burbury and Bryan are not in either preface. Burbury is in the text (Part I, p. 
 
 ### L31-G04
 - claim: Boltzmann credits Burbury with bringing out clearly that the collision formula holds a special assumption.
-- class: tie
+- class: content of a paper
 - source: Boltzmann, Gastheorie I, 1896, p. 20; first printing.
 - type: D
 - quote: "In dieser Formel liegt, wie namentlich Burbury¹) klar hervorhebt, eine besondere Annahme."
@@ -470,7 +473,7 @@ Burbury and Bryan are not in either preface. Burbury is in the text (Part I, p. 
 
 ### L31-G08
 - claim: Boltzmann judges that Planck's reversal proof of the Maxwell law does not seem to apply where gravity acts, while the minimum theorem stays valid.
-- class: tie
+- class: content of a paper
 - source: Boltzmann, Gastheorie I, 1896, p. 45; first printing.
 - type: D
 - quote: "scheint der Planck'sche Beweis nicht anwendbar zu sein, wogegen das Minimumtheorem gültig bleibt."
@@ -570,7 +573,7 @@ Burbury and Bryan are not in either preface. Burbury is in the text (Part I, p. 
 
 ### L31-G18
 - claim: Boltzmann states that Jäger's value of the b²/v² term agrees with his own and that van der Waals's value does not.
-- class: tie
+- class: content of a paper
 - source: Boltzmann, Gastheorie II, 1898, § 58, p. 165; first printing.
 - type: D
 - quote: "der von Jäger, nicht aber der von van der Waals gefundene Werth stimmt mit dem hier berechneten."
@@ -593,7 +596,7 @@ Burbury and Bryan are not in either preface. Burbury is in the text (Part I, p. 
 - class: content of a paper
 - source: Boltzmann, Gastheorie I, 1896, p. 58; first printing.
 - type: D
-- quote: "quote not obtained" (a formula): dQ = R Σ (k/μ) [3(1+β)/2 T + ρ T d(1/ρ)]
+- quote: "dQ = R Σ (k/μ) [3(1+β)/2 T + ρ T d(1/ρ)]" (the printed formula; sum and fractions written on one line)
 - translation: none needed.
 - edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 72, IMG
 - limits: the correction is the agent's judgement.
@@ -611,6 +614,7 @@ Burbury and Bryan are not in either preface. Burbury is in the text (Part I, p. 
 - Date of issue of each Part: not found.
 - Part II §§ 3-24, 26-31, 33-34, 36, 38-41, 47, 49-51, 55-57, 59-61, 63-70, 75-86: not read line by line.
 - The later English term "molecular chaos": no source for its first use was searched.
+- Part I, § 7 (pp. 47-53, eqs. 39-49): the equations are not copied into this report; `check_r19.py` holds those it checks.
 - Differences from 1872 and 1877: the older texts were taken from chapters 24 and 28, not reopened.
 - Sites: archive.org served page images and OCR. One batch of page downloads ran past the time limit and was run again. No site refused a request.
 - Page images compared by this agent for quotations or numbers: p. 21 definition (I, leaf 33); p. 38 sentence and eq. 33 (I, leaf 52); p. 58 formula (I, leaf 72); preface of Part II (II, leaves 9-10); p. 253 sentence (II, leaf 271); preface of Part I (I, leaves 9-10).
