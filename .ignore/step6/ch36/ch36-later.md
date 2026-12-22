@@ -21,7 +21,7 @@ STATUS: COMPLETE
 6. Print faults in the January paper (table in section 4): one sign slip carried over two formulas, the mirror's direction, a missing 1/m², α and k on p. 192, "small ν/T" for large. The number 6,5·10^7 at Salzburg does not follow from its inputs (about 2,9·10^7).
 7. Tie in person, two directions: Planck, Stark, Einstein on 21 September 1909. Planck accepts quanta in the interaction with matter and rejects atomistic free radiation.
 8. § 2 of 1906 holds a prediction that no result id covers.
-9. Lorentz and Laub appear on no page read as correspondents or speakers. No letter was opened.
+9. Lorentz and Laub appear on no page read as correspondents or speakers. No letter was opened by this task; for the letters see the report of task `lives`.
 10. No page read of the three Einstein papers names Rayleigh, the chapter's core person (machine-text search agrees). January 1909 calls the law that of Jeans and Lorentz (p. 186). 1906 derives it from § 1 of the 1905 paper and names no person for it (p. 200). Salzburg names neither Jeans, Rayleigh nor Lorentz (machine text).
 
 ## 2. Heads of the papers
@@ -129,7 +129,7 @@ SIGN Sign slip at [188-c], carried to [189-a] (see B.5), (checked on an enlarged
 "nach einfacher Rechnung" from Planck's formula:
 [189-b] $\overline{\varepsilon^2}=\frac{R}{Nk}\left\{\nu h\eta_0+\frac{c^3}{8\pi\nu^2d\nu}\cdot\frac{\eta_0^2}{v}\right\}$
 The present theory (interference of the infinitely many rays) gives only the second term; Einstein does not do the interference calculation ("mathematisch etwas komplizierte Betrachtung") but uses dimensions: the mean fluctuation depends only on lambda, dlambda, the density per wavelength sigma, and v; it is proportional to dlambda and v; dimension energy squared; so it is $\sigma^2\lambda^4v\,d\lambda$ up to a factor of order 1, which is the second term. So the second term follows from Jeans's formula too. Footnote: with the interference calculation one would probably get R/(Nk) = 1. "Das erste Glied ... ist also mit der jetzigen Theorie nicht vereinbar."
-With R/(Nk) = 1: "so würde das erste Glied, wenn es allein vorhanden wäre, eine solche Schwankung der Strahlungsenergie liefern, wie wenn die Strahlung aus voneinander unabhängig beweglichen, punktförmigen Quanten von der Energie hν bestünde." The first term weighs the more, the smaller eta_0; its relative size does not depend on the volume. Footnote 1 of p. 190 writes it as $\overline{\varepsilon^2}=\{h\rho\nu+\frac{c^3\rho^2}{8\pi\nu^2}\}v\,d\nu$.
+With R/(Nk) = 1: "so würde das erste Glied, wenn es allein vorhanden wäre, eine solche Schwankung der Strahlungsenergie liefern, wie wenn die Strahlung aus voneinander unabhängig beweglichen, punktförmigen Quanten von der Energie hν bestünde." The first term weighs the more, the smaller eta_0; for a given energy eta_0 the percentage fluctuation that it gives does not depend on the volume. Footnote 1 of p. 190 writes it as $\overline{\varepsilon^2}=\{h\rho\nu+\frac{c^3\rho^2}{8\pi\nu^2}\}v\,d\nu$.
 § 7, momentum. A mirror in a cavity at temperature T, "ein in Richtung senkrecht zu seiner Normalen frei beweglicher Spiegel" (Print fault (see B.5), checked enlarged: a mirror that moves at right angles to its normal moves in its own plane and feels no retarding pressure; the motion meant is ALONG the normal). Footnote: the motion is wholly analogous to Brownian motion. A moving mirror reflects more on the front: a friction force.
 **p. 190.** Speed after tau: $v-\frac{P\tau}{m}v+\Delta$. Stationary: $\overline{(v-\frac{P\tau}{m}v+\Delta)^2}=\overline{v^2}$; dropping the small term and with mean v Delta = 0 ("offenbar"):
 [190-a] $\overline{\Delta^2}=\frac{2P\tau}{m}\overline{v^2}$
@@ -496,10 +496,10 @@ Lorentz, Jeans, Ritz (use of work; judgement in print; Ritz named with "im Gegen
 3. **The counterpart that was not one.** Situation: 1905 paper, then the manuscript received 13 March 1906 (p. 206). Work: the resonator postulate (pp. 200-203). Consequence: in January 1909 Einstein cites Ann. 20 (1906) for the change of foundations that gives Planck's formula (p. 188).
 
 ## 10. Not found, not opened, not legible
-- Not opened: Planck 1900 (Ann. 1, p. 99) and 1901 (Ann. 4, p. 561) as cited in 1906 (see chapter 33 and 34 reports); Planck's book in this task. Einstein 1906 cites no book: received 13 March 1906, preface of the book "München, Ostern 1906" (chapter 34 report, machine text).
+- Not opened: Planck 1900 (Ann. 1, p. 99) and 1901 (Ann. 4, p. 561) as cited in 1906 (see chapter 33 and 34 reports); Planck's book in this task (pp. 177-179, the answer to Jeans, are read on the image in REPORT 40.2 of EVIDENCE.md). Einstein 1906 cites no book: received 13 March 1906, preface of the book "München, Ostern 1906" (chapter 34 report, machine text).
 - Citations of Planck's book in January 1909, not opened here and taken only as quoted by Einstein: ch. III, p. 178 (chapter 34 read pp. 177-179 on the image), section 166, equation (230), the preface sentence.
-- Not opened: Lorentz (Phys. Z. 9, 562), Jeans (9, 853), Ritz (9, 903; Annales de chim. et de phys., Feb. 1908), Stark (9, 767), Einstein Ann. 22 (1907), Boltzmann 1877 pp. 404-405, the Verhandlungen DPG printing of the Salzburg talk.
-- Letters of Einstein with Stark, Laub, Lorentz, Planck: modern editions closed, not opened; quote not obtained. No page read mentions a letter.
+- Not opened by this task: Lorentz (Phys. Z. 9, 562; read on the image by task `modes`), Jeans (9, 853), Ritz (9, 903; Annales de chim. et de phys., Feb. 1908), Stark (9, 767), Einstein Ann. 22 (1907), Boltzmann 1877 pp. 404-405, the Verhandlungen DPG printing of the Salzburg talk.
+- Letters of Einstein with Stark, Laub, Lorentz, Planck: modern editions closed, not opened by this task; quotations from secondary pages are in the report of task `lives`, T3 to T8. No page read here mentions a letter.
 - Not found: the source of the number 6,5·10^7; a derivation of the friction coefficient P in the two 1909 texts; a printed date of issue for the 1906 paper.
 - Not legible: none. The left margin of pp. 818, 824 and 826 is faint; the quoted lines of pp. 824 and 826 and the programme line of p. 778 were checked at width 2400.
 

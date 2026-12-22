@@ -11,10 +11,10 @@ Access: Einstein, Ann. 17, pp. 132-148, all 17 pages read on the page image (IMG
 **Flags.**
 1. **At least five printed errors** (all seen on the image). p. 135, footnote 2: "Größen A bez. x" where α is meant. p. 136: α = 6,10·10^-56; the printed N = 6,17·10^23 needs 6,10·10^-57. p. 144: "Bezeichnung" where the sense is "Beziehung". p. 146: "Π . 10^7 = 4,3 Volt"; his own rule on the same page gives Π·10^-8 (4.34 V). p. 147: "PE" where "ΠE" is meant.
 2. **§ 1 counts no modes.** The law comes from the resonator relation (two polarisations inside it) and equipartition. No Rayleigh, no Jeans in the paper.
-3. **Dates and the infinity.** Einstein: signed 17 March, received 18 March, issued 9 June 1905. From the parts of task `modes` (in work; its images): Rayleigh, Nature 71, 559, issued 13 April 1905 ("an infinitude of new modes of vibration, each of which ... should have its full share"; the observed energy "is not infinite"); Jeans, Nature 71, 607, issued 27 April (final state "A : B = 5 : infinity"); Rayleigh, Nature 72, 54-55, signed 6 May, issued 18 May (the total energy "would be infinite"). Rayleigh (13 April) believes Maxwell expressed or hinted the view; Jeans points to Coll. Works ii, p. 433. All three letters are after Einstein's receipt and before his issue. Claim no priority for any of them; earlier Jeans papers were not opened.
+3. **Dates and the infinity.** Einstein: signed 17 March, received 18 March, issued 9 June 1905. From task `modes` (its images): Rayleigh, Nature 71, 559, issued 13 April 1905 ("an infinitude of new modes of vibration, each of which ... should have its full share"; the observed energy "is not infinite"); Jeans, Nature 71, 607, issued 27 April (final state "A : B = 5 : infinity"); Rayleigh, Nature 72, 54-55, signed 6 May, issued 18 May (the total energy "would be infinite"). Rayleigh (13 April) believes Maxwell expressed or hinted the view; Jeans points to Coll. Works ii, p. 433. All three letters are after Einstein's receipt and before his issue. The main text of Jeans's paper in Phil. Mag. (July 1905) was written in March 1905, by its own footnote, and quotes a paper of 1901 with the same conclusion for a gas that radiates. Claim no priority in either direction; Jeans's papers before 1905 were not opened.
 4. **Central sentence (p. 143)** carries "(innerhalb des Gültigkeitsbereiches der Wienschen Strahlungsformel)" and "so, wie wenn". The step 5 quote drops the range. The entropy result concerns heat behaviour only; the step to emission and absorption is a new assumption (pp. 143-144, "so liegt es nahe"). The introduction assumes more (localised points) than § 6 derives.
 5. **§ 2** is independent of Planck's theory only "bis zu einem gewissen Grade": it uses Planck's formula and constants.
-6. **Data.** Lenard measured no frequency; the test is one of order of magnitude. Lenard's own reading of the intensity independence was the opposite of Einstein's: light only triggers (pp. 150, 170).
+6. **Data.** No measured frequency stands on the pages read of Lenard's paper (149, 150, 162-170, 175, 176, 184, 198; the rest searched in machine text only); the test is one of order of magnitude. Lenard read the independence of the intensity in another way than Einstein: the light only triggers a motion that is already there (pp. 150, 170).
 7. **Word.** "Energiequanten" in the introduction and § 6; "Lichtquant" first on p. 144. "heuristisch" is in the title.
 8. In Lenard Table XVIII the Pt column adds to 1.015, printed 1,00.
 
@@ -356,7 +356,7 @@ All translations in the ledger are by the agent.
 - quote: "daß in unserem Bilde von einer bestimmten Energieverteilung zwischen Äther und Materie nicht die Rede sein kann."
 - translation: "that in our picture there can be no question of a definite distribution of energy between aether and matter."
 - edition opened: same, n147, IMG
-- limits: from the parts of task `modes` (in work): Rayleigh issued 13 April and 18 May 1905, Jeans 27 April 1905, state the difficulty; no priority claimed.
+- limits: Rayleigh (issues of 13 April and 18 May 1905) and Jeans (27 April 1905) state the difficulty too (task `modes`, IMG); no priority claimed in either direction.
 
 ### L36-Q06
 - claim: Einstein credited the resonator equilibrium relation to Planck.
@@ -458,6 +458,16 @@ All translations in the ledger are by the agent.
 - edition opened: same, n179, IMG
 - limits: Lenard calls it the view that "for the present" seems nearer.
 
+### L36-Q16
+- claim: Lenard's paper was signed at Kiel in mid-March 1902, received on 17 March 1902 and issued on 29 April 1902.
+- class: date
+- source: as L36-Q14, p. 198 and cover.
+- type: D
+- quote: "Kiel, Mitte März 1902." / "(Eingegangen 17. März 1902.)" / "(Ausgegeben am 29. April 1902.)"
+- translation: "Kiel, mid-March 1902." / "(Received 17 March 1902.)" / "(Issued 29 April 1902.)"
+- edition opened: same, n207 and n0, IMG
+- limits: none
+
 ### L36-Q17
 - claim: Einstein presented the argument of § 3 as taken from W. Wien.
 - class: use of work
@@ -508,19 +518,9 @@ All translations in the ledger are by the agent.
 - edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_1, n155, IMG
 - limits: a citation, not a meeting; no work of Stokes is cited.
 
-### L36-Q16
-- claim: Lenard's paper was signed at Kiel in mid-March 1902, received on 17 March 1902 and issued on 29 April 1902.
-- class: date
-- source: as L36-Q14, p. 198 and cover.
-- type: D
-- quote: "Kiel, Mitte März 1902." / "(Eingegangen 17. März 1902.)" / "(Ausgegeben am 29. April 1902.)"
-- translation: "Kiel, mid-March 1902." / "(Received 17 March 1902.)" / "(Issued 29 April 1902.)"
-- edition opened: same, n207 and n0, IMG
-- limits: none
-
 ## 9. Episode proposals
 
-1. **A paper in March, printed in June.** Situation: Einstein signs at Bern, 17 March 1905 (p. 148). Work: §§ 1-6, pp. 133-144. Consequence: issue of 9 June 1905 (cover). Between the two, Rayleigh (13 April, 18 May) and Jeans (27 April) write in Nature (parts of task `modes`, in work). No document shows that either side saw the other.
+1. **A paper in March, printed in June.** Situation: Einstein signs at Bern, 17 March 1905 (p. 148). Work: §§ 1-6, pp. 133-144. Consequence: issue of 9 June 1905 (cover). Between the two, Rayleigh (13 April, 18 May) and Jeans (27 April) write in Nature (task `modes`, IMG). No document shows that either side saw the other.
 2. **The same measurement, two readings.** Situation: Lenard, received 17 March 1902, finds no dependence of velocity on intensity (pp. 167-168) and proposes triggering (p. 170). Work: Einstein § 8, pp. 145-147. Consequence: a straight-line prediction, issued 9 June 1905. A later test is after 1911 (one labelled sentence; source not opened here).
 3. No third episode: no dated next act was found in the pages of this task.
 
@@ -528,9 +528,9 @@ All translations in the ledger are by the agent.
 
 - Source of Lenard's 1,9·10^-5 cm: not identified (none printed), not searched.
 - Not opened: Stark's book p. 57; Stokes 1852; Planck 1900 and 1901; Wien; Boltzmann; Drude; Lenard pp. 151-161, 171-174, 177-183, 185-197 (machine text searched only); Lenard's earlier Vienna paper; Jeans's papers before April 1905.
-- Rayleigh and Jeans, 1905: dates and statements taken from the parts of task `modes` (its images), not re-read here.
+- Rayleigh and Jeans, 1905: dates and statements taken from task `modes` (its images), not re-read here.
 - Not found: a signature of Rayleigh or Jeans in Einstein's paper (none on pp. 132-148); no statement of Einstein about an earlier view of his own.
-- Doubts: (1) "lg" as natural logarithm and the CGS units are own readings; (2) whether the three misprints are in an errata list of the Annalen was not tested; (3) the α error could be a typesetting or a copying error, the print does not decide; (4) Lenard's plate was read for shape only.
+- Doubts: (1) "lg" as natural logarithm and the CGS units are own readings; (2) whether the five printed errors of section 1, flag 1, are in an errata list of the Annalen was not tested; (3) the α error could be a typesetting or a copying error, the print does not decide; (4) Lenard's plate was read for shape only.
 
 ## 11. Sites and tools
 

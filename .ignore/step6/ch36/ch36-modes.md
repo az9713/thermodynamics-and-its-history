@@ -8,7 +8,7 @@ Access: IMG = compared with the page image; OCR = machine text; REC = record; SE
 
 Sequence of the argument.
 1. 13 April 1905, Rayleigh (Nature 71, 559): a reflecting enclosure brings back the equipartition difficulty.
-2. 27 April, Jeans (71, 607): the final state takes millions of years.
+2. 27 April, Jeans (71, 607): the equipartition state is the true final one, but millions of years would hardly suffice for a perceptible change.
 3. 18 May issue, signed 6 May, Rayleigh (72, 54-55): counts modes in a cube; result 8 times Planck's; the total is infinite; rejects the slowness escape; "we must admit the failure of the law of equipartition in these extreme cases".
 4. 1 June issue, signed 20 May, Jeans (72, 101-102): slow and quick vibrations; theta lambda^-4 with no coefficient.
 5. July, Jeans, Phil. Mag. 10, 91-98 (main text written in March; postscript dated 7 June): 8 pi R T lambda^-4 and the factor 8.
@@ -330,7 +330,7 @@ Script: code/ch36/step6-checks/modes/check_modes.py (runs in 2 s, ends PASS).
 - limits: none
 
 ### L36-M02
-- claim: Jeans answered that the passage to the final state takes millions of years.
+- claim: Jeans answered that millions of years would hardly suffice for a perceptible change towards the final state.
 - class: content of a paper
 - source: J. H. Jeans, The Dynamical Theory of Gases, Nature 71, 1905, p. 607; first printing.
 - type: D
@@ -507,7 +507,7 @@ Script: code/ch36/step6-checks/modes/check_modes.py (runs in 2 s, ends PASS).
 - quote: "Nachdem Herr W. Wien so freundlich gewesen war, mich brieflich auf meinen Fehler aufmerksam zu machen"
 - translation: after Mr W. Wien was so kind as to point out my error by letter (by the agent)
 - edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-09-01_17, n9, IMG
-- limits: the letter was not opened
+- limits: the letter was not opened; task `lives` (T7) has its date, 17 May 1908, and one sentence as quoted in Kox 2013
 
 ### L36-M20
 - claim: On 19 July 1908 Lorentz called the Planck theory the only tenable one.

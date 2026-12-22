@@ -100875,3 +100875,2309 @@ Public domain only (rules of `PIPELINE.md` W1b: no CC BY, CC BY-SA, CC0, no jsto
 - Quote: "daß Ludwig Boltzmann in dem Briefe, mit dem er die Zusendung meines Aufsatzes beantwortete, sein Interesse und sein grundsätzliches Einverständnis […] zu erkennen gab." Translation by the agent: "that Ludwig Boltzmann, in the letter with which he answered the sending of my paper, showed his interest and his agreement in principle."
 - Quote status: seen on the page of the source (compared with the page scan: leaf 31 = p. 30).
 - Competing accounts: none found.
+
+# PART 41. Step 6 reports for chapter 36
+
+Four original-source reports and the six briefs. The reports were compared with one another and with Chapters 33 to 35, and corrected on 2026-12-22, before this copy; CH36-PLAN.md section 12 lists the corrections. The briefs were written before the research and are not changed.
+
+"Not opened" in a report says that this one task did not read the item. It does not say that the item is missing, and another report can have read it: the letters in Nature of 1905 and Lorentz, Phys. Z. 9, 562, are read in REPORT 41.1; Planck's book of 1906, pp. 177-179 (the answer to Jeans), in REPORT 40.2.
+
+Older parts of this file are not changed. Read them with these corrections. B:Rayleigh:R7: the infinite total and the "failure of the law of equipartition" stand in the letter signed 6 May 1905 (issue of 18 May); the letter signed 7 July 1905 admits the factor 8 and says only that there must be "some limitation". E:Einstein:R3: section 2 of the paper is independent of Planck's theory only "bis zu einem gewissen Grade". E:Einstein:R4: the central sentence (p. 143) has the limit to the range of Wien's formula and the words "so, wie wenn". E:Einstein:R9: the paper of 1906 shows that the restriction of the energies is sufficient, not that it is necessary. E:Einstein:R11: the formula for the energy fluctuation is printed in the paper of January 1909 only; the Salzburg lecture prints the formula for the momentum; neither derivation uses the formula of 1904. The letter of Planck to Einstein of 6 July 1907: a German text is now known from secondary quotations, with variants (REPORT 41.4, T3).
+
+## REPORT 41.1 Rayleigh and Jeans 1905, Lorentz, Lummer and Pringsheim 1908 (file ch36-modes.md)
+
+STATUS: COMPLETE
+
+# Chapter 36, task `modes`: B:Rayleigh:R6, R7 (read 2026-12-22)
+
+Access: IMG = compared with the page image; OCR = machine text; REC = record; SEC = secondary page. Translations are by the agent.
+
+## Summary for the main agent
+
+Sequence of the argument.
+1. 13 April 1905, Rayleigh (Nature 71, 559): a reflecting enclosure brings back the equipartition difficulty.
+2. 27 April, Jeans (71, 607): the equipartition state is the true final one, but millions of years would hardly suffice for a perceptible change.
+3. 18 May issue, signed 6 May, Rayleigh (72, 54-55): counts modes in a cube; result 8 times Planck's; the total is infinite; rejects the slowness escape; "we must admit the failure of the law of equipartition in these extreme cases".
+4. 1 June issue, signed 20 May, Jeans (72, 101-102): slow and quick vibrations; theta lambda^-4 with no coefficient.
+5. July, Jeans, Phil. Mag. 10, 91-98 (main text written in March; postscript dated 7 June): 8 pi R T lambda^-4 and the factor 8.
+6. 13 July issue, signed 7 July, Rayleigh (72, 243-244): admits the correction.
+7. 27 July, Jeans (72, 293-294): Planck's formula with h = 0.
+8. April 1908, Lorentz at Rome: the same law from Gibbs's ensemble and electron theory. June-July 1908: Lummer and Pringsheim object; Wien writes to Lorentz; Lorentz accepts Planck (Phys. Z. 9, 562-563).
+
+Flags.
+- Row R7 is CORRECTED: infinite total and failure of equipartition are in the May letter, not in July. July says only "some limitation".
+- Dates: 18 May and 13 July are issue dates; the letters are signed 6 May and 7 July.
+- The factor 8 was corrected first (among the items read) by Jeans on 7 June. Rayleigh admitted it on 7 July.
+- Jeans's March text (p. 96) already counts the positive octant correctly.
+- Jeans does not assert an infinite total at a finite time (his (8), p. 98). He holds that h = 0 is the only possible value.
+- In 1908 the law is called "Jeans-Lorentzsche"; Lummer and Pringsheim do not name Rayleigh on pp. 449-450.
+- Lorentz's lecture reached no decision between Planck and Jeans; the acceptance of Planck came in the note and in the letter of 19 July 1908.
+- Chapter entry: add Lorentz 1908 with Lummer-Pringsheim and Wien. The entry's "Rayleigh's letters of 1905 and Jeans's correction of the factor 8" is confirmed.
+- Misprints in Jeans (Phil. Mag.): (2) cos phi for cos theta; (3) wrong sign in the bracket, 1/V for V, no kappa; V^2 for V^3 in section 10; "May 16th" for the May 18 issue. R = 9.3e-17 follows from N = 4e19 and is 0.67 of the modern constant.
+
+## Rayleigh: the three letters of 1905 in Nature (first printing, all pages IMG, read 2026-12-22)
+
+### Head
+
+| | L1 | L2 | L3 |
+|---|---|---|---|
+| Title | "The Dynamical Theory of Gases." | "The Dynamical Theory of Gases and of Radiation." | "The Constant of Radiation as Calculated from Molecular Data." |
+| Place | Nature 71, p. 559 | Nature 72, pp. 54-55 | Nature 72, pp. 243-244 |
+| Signature | "RAYLEIGH." | "RAYLEIGH." then "May 6." (p. 55) | "Terling Place, Witham, July 7. RAYLEIGH." (p. 244) |
+| Date of signature | none printed | 6 May 1905 | 7 July 1905 |
+| Date of issue | 13 April 1905 | 18 May 1905 | 13 July 1905 |
+| Scan | https://archive.org/details/sim_nature-uk_1905-04-13_71_1850 n6 | https://archive.org/details/sim_nature-uk_1905-05-18_72_1855 n5, n6 | https://archive.org/details/sim_nature-uk_1905-07-13_72_1863 n2, n3 |
+
+The scan of p. 54 cuts the last letter of some lines at the edge; no word is in doubt.
+
+### Symbols (L2)
+
+| Printed | Words of the print | Unit | First page | Modern |
+|---|---|---|---|---|
+| theta | "the absolute temperature" (but see (14): "theta being measured in centigrade degrees") | degree | 54 | T |
+| l | length of string; side of cube | cm | 54 | L |
+| a | "the velocity of propagation" | cm/s | 54 | c |
+| xi, eta, zeta | "the number of subdivisions"; in the cube "any integral values" | none | 54 | mode integers |
+| f | frequency | 1/s | 54 | nu |
+| e | "the kinetic energy of a single mode" | erg | 54 | kT/2 |
+| lambda | wave-length | cm | 54 | lambda |
+| R | distance of a lattice point from the origin | none | 55 | |k|L/pi |
+| h, k, c | Planck's "two constants, h and k, besides c, the velocity of light" | | 55 | h, k_B, c |
+| E | "the volume-density of the energy of radiation corresponding to d lambda" | erg/cm^3 per cm | 55 | u_lambda |
+| N | "the number of gaseous molecules in a cubic centimetre at 0 deg C. and under a pressure of one atmosphere" | 1/cm^3 | 55 | n_0 (Loschmidt) |
+| p, v, m, V | pressure, volume, mass and speed of a molecule (virial equation) | cgs | 55 | |
+
+### L1, p. 559 (13 April): page map
+
+- Subject: Jeans's book. Jeans shows that for gas molecules "which radiate into empty space" the vibrational energy can stay negligible. The print spells the name "Mr. Jean's".
+- The objection: "I have myself speculated in this direction; but it seems that the difficulty revives when we consider a gas, not radiating into empty space, but bounded by a perfectly reflecting enclosure. There is then nothing of the nature of dissipation; and, indeed, the only effect of the appeal to the æther is to bring in an infinitude of new modes of vibration, each of which, according to the law, should have its full share of the total energy. I cannot give the reference, but I believe that this view of the matter was somewhere expressed, or hinted, by Maxwell."
+- "We know that the energy of ætherial vibrations, corresponding to a given volume and temperature, is not infinite or even proportional to the temperature. For some reason the higher modes fail to assert themselves.[footnote: Phil. Mag. xlix. p. 539, 1900] A full comprehension here would probably carry with it a solution of the specific heat difficulty."
+- No formula. No Planck. Persons: Jeans (dispute in print), Maxwell (credit, "I cannot give the reference").
+
+### L2, pp. 54-55 (18 May, signed 6 May): page map
+
+p. 54. Reply to Jeans (April 27): Jeans's view "corresponds pretty closely with that expressed by O. Reynolds in a British Association discussion at Aberdeen (Nature, vol. xxxii. p. 534, 1885)". On specific heats: "Even if minutes were substituted for years, we must admit, I think, that the law of equipartition is reconciled with all that is absolutely proved by our experiments upon specific heat". On radiation: "The energy in any particular mode must be proportional to θ, the absolute temperature. And the number of modes corresponding to any finite space occupied by the radiation, is infinite. Although this is enough to show that the law of equipartition cannot apply in its integrity, it will be of interest to follow out its consequences a little further." The former paper (June 1900) is repeated "with an extension designed to determine the coefficient as well as the law of radiation."
+
+String, one plane: (1) f = a xi / 2l. (2) 2le/a . df. (3) 2le/lambda^2 . d lambda. (4) density 2e/lambda^2 . d lambda. Potential energy = kinetic "so that if we wish to reckon the whole energy, (4) must be doubled. Another doubling ensues when we abandon the restriction to one plane of vibration", (5) 8e/lambda^2 . d lambda. All follow (agent's algebra). Here xi counts POSITIVE integers only, and (5) is correct.
+
+Cube: (6) f = a/2l . sqrt(xi^2+eta^2+zeta^2), "where xi, eta, zeta may assume any integral values".
+p. 55. "If the integral values ... be regarded as the coordinates of a point, the whole system of points constitutes a cubic array of volume-density unity"; R^2 = xi^2+eta^2+zeta^2; "the number of points between R and R+dR, equal to the included volume, is 4 pi R^2 dR." That is the WHOLE shell: it includes negative integers (the error; factor 8).
+- number of modes for df: 4 pi (2l/a)^3 f^2 df; (7) 4 pi . 8 l^3 . lambda^-4 d lambda.
+- (8) kinetic energy per unit volume: 32 pi e lambda^-4 d lambda.
+- "Since, as in the case of the string, we are dealing with transverse vibrations, and since the whole energy is the double of the kinetic energy, we have finally" (9) 128 . pi . e . lambda^-4 d lambda. The factor 4 = 2 (potential) x 2 (two planes) is stated by reference to the string.
+- "Apart from the numerical coefficient, this is the formula which I gave in the paper referred to as probably representing the truth when lambda is large, in place of the quite different form then generally accepted. The suggestion was soon confirmed by Rubens and Kurlbaum, and a little later Planck (Drude Ann., vol. iv. p. 553, 1901) put forward his theoretical formula, which seems to agree very well with the experimental facts."
+- (10) E d lambda = (8 pi c h / lambda^5) . d lambda / (e^{ch/k lambda theta} - 1); (11) E d lambda = 8 pi k theta lambda^-4 d lambda, "in agreement with (9)". The word "agreement" is true for the form only; the coefficient differs by 8 (next item of the same letter).
+- (12) k = 1.013 x 10^6 / (273 N). "Though I failed to notice it in the earlier paper, it is evident that (9) leads to a similar connection."
+- e = one third of the mean kinetic energy of a gas molecule; virial: (3/2) pv = sum (1/2) m V^2 = 3 N e; (13) e = pv/2N; (14) e = 1.013 x 10^6 x theta / (2 x 273 N); (15) ergs per cm^3: 64 . pi . 1.013 . 10^6 . theta . d lambda / (273 . N . lambda^4), "theta being measured in centigrade degrees". The printed words "centigrade degrees" do not mean the Celsius scale: (14) needs theta = 273 at 0 deg C (absolute temperature in centigrade degrees).
+- "This result is eight times as large as that found by Planck. If we retain the estimate of radiation used in his calculations, we should deduce a value of N eight times as great as his, and probably greater than can be accepted."
+- On Planck: "A critical comparison of the two processes would be of interest, but not having succeeded in following Planck's reasoning I am unable to undertake it. As applying to all wave-lengths, his formula would have the greater value if satisfactorily established. On the other hand, the reasoning which leads to (15) is very simple, and this formula appears to me to be a necessary consequence of the law of equipartition as laid down by Boltzmann and Maxwell. My difficulty is to understand how another process, also based upon Boltzmann's ideas, can lead to a different result."
+- The infinite total: "According to (15), if it were applicable to all wave-lengths, the total energy of radiation at a given temperature would be infinite, and this is an inevitable consequence of applying the law of equipartition to a uniform structureless medium."
+- Analogy: colliding elastic balls pass energy to ever finer vibrations; "on an atomic theory a limit might be reached when the subdivisions no longer included more than a single molecule."
+- Slowness, tested and rejected: "Can we escape from the difficulties, into which we have been led, by appealing to the slowness with which equipartition may establish itself? According to this view, the energy of radiation within an enclosure at given temperature would, indeed, increase without limit, but the rate of increase after a short time would be very slow." Objections: a suddenly opened small aperture (the escaping radiation would depend on the age of the enclosure; "we lose the advantage formerly available of dividing the modes into two sharply separated groups"); the thermopile ("Why, then, does the thermopile not itself shine in the dark?").
+- Conclusion: "It seems to me that we must admit the failure of the law of equipartition in these extreme cases. If this is so, it is obviously of great importance to ascertain the reason. I have on a former occasion (Phil. Mag., vol. xlix. p. 118, 1900) expressed my dissatisfaction with the way in which great potential energy is dealt with in the general theory leading to the law of equipartition."
+
+### L3, pp. 243-244 (13 July, signed 7 July): the whole text
+
+"In Nature, May 18, I gave a calculation of the coefficient of complete radiation at a given absolute temperature for waves of great length on principles laid down in 1900, and it appeared that the result was eight times [p. 244] as great as that deduced from Planck's formula for this case. In connection with similar work of his own, Mr. Jeans (Phil. Mag., July) has just pointed out that I have introduced a redundant factor 8 by counting negative as well as positive values of my integers ξ, η, ζ.
+I hasten to admit the justice of this correction. But while the precise agreement of results in the case of very long waves is satisfactory so far as it goes, it does not satisfy the wish expressed in my former letter for a comparison of processes. In the application to waves that are not long, there must be some limitation on the principle of equi-partition. Is there any affinity in this respect between the ideas of Prof. Planck and those of Mr. Jeans?
+Terling Place, Witham, July 7. RAYLEIGH."
+
+## Jeans: the three letters of 1905 in Nature (first printing, all IMG, read 2026-12-22)
+
+| | J1 | J2 | J3 |
+|---|---|---|---|
+| Title | "The Dynamical Theory of Gases." | "The Dynamical Theory of Gases and of Radiation." | "A Comparison between Two Theories of Radiation." |
+| Place | Nature 71, p. 607 | Nature 72, pp. 101-102 | Nature 72, pp. 293-294 |
+| Signature | "J. H. Jeans." no date | "May 20. J. H. Jeans." | "J. H. Jeans." no date |
+| Issue | 27 April 1905 | 1 June 1905 | 27 July 1905 |
+| Scan | sim_nature-uk_1905-04-27_71_1852 n6 | sim_nature-uk_1905-06-01_72_1857 n4, n5 | sim_nature-uk_1905-07-27_72_1865 n4, n5 |
+
+(Links: https://archive.org/details/ + identifier.)
+
+### J1 (27 April), p. 607
+
+- The Maxwell passage: "I think the passage to which Lord Rayleigh refers will be found in the 'Coll. Works,' ii., p. 433", quoted: "Boltzmann has suggested that we are to look for the explanation in the mutual action between the molecules and the æthereal medium which surrounds them. I am afraid, however, that if we call in the help of this medium, we shall only increase the calculated specific heat, which is already too great." (The words are Maxwell's, quoted by Jeans; the Collected Works page was not opened.)
+- Model: air at 15 deg C in a perfectly reflecting enclosure; A = energy of five degrees of freedom; B = the rest of the matter plus the aether. (1) final state A : B = 5 : infinity; (2) observed, initial, A : B = 5 : 0.
+- "This I fully admit, but a further point ... is that the transition from the ratio (2) to the ratio (1) is very slow — if my calculations are accurate, millions of years would hardly suffice for any perceptible change — so that, although (1) may be the true final ratio, it is quite impossible to obtain experimental evidence of it."
+- "as soon as the energy of the enclosed æther becomes appreciable, the imperfections of our apparatus would become of paramount importance in determining the sequence of events."
+
+### J2 (1 June, signed 20 May), pp. 101-102
+
+- Why the book was silent on radiation: "although I was fully alive to the questions referred to in this letter when writing my book, yet it seemed to me better not to drag the whole subject of radiation into a book on gases". Two papers not yet in print.
+- The rate of transfer per collision to a vibration has a factor of order e^{-N}, N = collision time / period (book, §§ 236-244). Piano-hammer example.
+- Two classes, "quick and slow". "The number of 'slow' vibrations of the ether in any finite enclosure is finite. These quickly receive the energy allotted to them by the theorem of equipartition." They transfer radiant heat between bodies.
+- "After a moderate time the slow vibrations have each, on the average, energy equal to that of two degrees of translational freedom of one molecule; the quick vibrations have no appreciable energy".
+- For air at normal conditions the energy of the ether is "of the order of 5x10^-9 times that of the matter" (no inputs printed: the agent did not recompute it).
+- "The law of distribution of this energy will be theta lambda^-4 d lambda until we arrive at values of lambda which are so small as to be comparable with radius of molecule x velocity of light / velocity of molecule." No coefficient and no count of modes in this letter.
+- Then "a multiplying factor which falls off very rapidly as lambda decreases, and which involves the time during which the gas has been shut up" (book § 247); at 0 deg C the spectrum is entirely infra-red; at 28,000 deg C it reaches the ultra-violet.
+- The thermopile: "I rely entirely on the largeness of p, because calculation shows this to be adequate."
+- The enclosure with a hole: deferred to a paper on Bartoli's proof of Stefan's law.
+
+### J3 (27 July), pp. 293-294
+
+- Reason for writing: "Lord Rayleigh has asked for a critical comparison of two theories" and "Lord Rayleigh's second demand ... leads me to offer the following remarks, which would not otherwise have been published, on the theory of Prof. Planck."
+- Planck's probability W "seems to me to have no meaning" (tree-height analogy). Planck "in effect assumes that a priori equal small ranges of energy are equally probable"; the ensemble does not stay so (book § 211): "His ensemble of systems has not yet reached a statistical 'steady state.'"
+- (1) 1/T = (k/eps) log(1 + eps/U). "Here eps is a small quantity, a sort of indivisible atom of energy, introduced to simplify the calculations. We may legitimately remove this artificial quantity by passing to the limit in which eps = 0." (2) 1/T = k/U. Agent: (2) follows from (1) as eps -> 0. The reading of eps as removable is Jeans's judgement, not a proof.
+- Equation (2) "with Planck's meaning of k, is true if, and only if, the energy of each dynamical system is expressible as the sum of two squares."
+- (3) u = (8 pi nu^2 / c^3) U (Planck's first paper); (4) (8 pi k/c^3) T nu^2 d nu; (5) 8 pi k T lambda^-4 d lambda "which agrees with my own result". (The print of (4) has c^3 and no other factor: correct.)
+- Planck "does not pass from equation (1) to equation (2). Instead of putting eps=0, he puts eps=h nu".
+- (6) Wien's displacement law nu^3/c^3 f(T/nu) d nu; (7) Planck's law. "statistical mechanics gives us the further information that the true value of h is h=0."
+- Summary: "the methods of both are in effect the methods of statistical mechanics and of the theorem of equipartition of energy, but that I carry the method further than Planck, since Planck stops short of the step of putting h=0."
+- "Of course, I am aware that Planck's law is in good agreement with experiment if h is given a value different from zero, while my own law, obtained by putting h=0, cannot possibly agree with experiment. This does not alter my belief that the value h=0 is the only value which it is possible to take, my view being that the supposition that the energy of the ether is in equilibrium with that of matter is utterly erroneous in the case of ether vibrations of short wave-length under experimental conditions."
+
+## Jeans, "On the Partition of Energy between Matter and Æther" (first printing, all pages IMG, read 2026-12-22)
+
+### Head
+
+- Author line: "By J. H. Jeans, M.A., Fellow of Trinity College." "Communicated by the Author." Phil. Mag. (6) 10, pp. 91-98 (the text ends on p. 98). Signature line on p. 97: "Phil. Mag. S. 6. Vol. 10. No. 55. July 1905."
+- Footnote p. 91 (on the citation of Rayleigh's letters): "April 13th and May 16th, 1905. The present paper was written in March, and was sent to the Phil. Mag. immediately after the appearance of Lord Rayleigh's first letter. It is therefore not intended as a reply to the second letter, although the questions discussed happen to be much the same. The postscript was, however, written with special reference to the letter of May 16th."
+- Postscript head, p. 97: "Postscript, added June 7th."
+- "May 16th" is wrong: the letter is in the Nature issue of 18 May and is signed May 6.
+- Scan https://archive.org/details/londonedinburghd610190lon , p. 91 = n102, n = page + 11 (tested n102-n109).
+
+### Symbols
+
+| Printed | Meaning | Unit | Page | Modern |
+|---|---|---|---|---|
+| N | number of molecules | | 91 | N |
+| m | number of aether coordinates (also the molecular mass in (1/2)m) | | 91 | |
+| X, Y, Z; alpha, beta, gamma | electric and magnetic force components | Gaussian | 92 | E, B |
+| E | total energy | erg | 93 | E |
+| V | "velocity of light" | cm/s | 93, 96 | c |
+| tau | average duration of a collision | s | 95 | |
+| s, n-s | ether vibrations with fast and slow exchange | | 95 | |
+| l | edge of cube | cm | 96 | L |
+| p, q, r | positive integers | | 96 | mode integers |
+| kappa; k in postscript | "frequency" (angular) | rad/s | 96 | omega |
+| R | each degree of freedom has (1/2)RT; 9.3e-17 C.G.S. | erg/K | 97 | k_B |
+| lambda_0 | shortest wave-length with full energy | cm | 98 | |
+| t | time since the aether was closed in | s | 98 | |
+
+### Page map
+
+- p. 91, § 1: quotes Jeans's own paper of 1901 (Phil. Trans. cxcvi. p. 397): with any interaction "no steady state is possible until all the energy of the gas has been dissipated by radiation into the æther." Names Rayleigh's letters. Model: N molecules without internal freedom; 6N + m coordinates.
+- p. 92, § 2: energy of free aether (1/8 pi) integral(X²+...+γ²). Fourier expansion; (1) X as an integral over plane waves; (2) "X1 sin θ cos φ + Y1 sin θ sin φ + Z1 cos φ = 0". MISPRINT: the last factor must be cos θ.
+- p. 93: independent coordinates X1, X2, Y1, Y2, α1, α2, β1, β2; E = (1/2) m Σ(u²+v²+w²) + Σ a1 ξ1². Field equation printed "∂X/∂t = (1/V)(∂γ/∂y − ∂β/∂z)": with V the velocity of light the factor must be V. (3) "Ẋ1 = (1/(V cos θ)){(sin²θ sin²φ − cos²θ) β2 + sin²θ sin φ cos φ . α2}". Agent's algebra (script): the correct form is Ẋ1 = −(Vκ/cos θ){(sin²θ sin²φ + cos²θ) β2 + sin²θ sin φ cos φ α2}. Printed (3) has a sign error inside the bracket, the factor 1/V for V and no κ. The use of (3) survives: Ẋ1 contains no X1, so the phase-space flow has zero divergence. (4) Hamilton's equations; Liouville: Dρ/Dt = 0.
+- p. 94, §§ 3-4: without interaction "water-tight compartments" (other integrals). With a very small interaction "we may assume that no integrals are left except the energy equation" (ASSUMPTION, not proved; this is the ergodic gap). Then each degree of freedom has expectation E/(3N+m). § 5: infinite aether: matter/aether = 3N/m, "infinitesimal". The theorem "gives no information as to the 'density' of coordinates within the different range of values of k".
+- p. 95, §§ 6-7: assume exchange only at collisions, duration τ; vibrations with periods small compared with τ get "infinitesimal amplitude" (cites his book ch. IX and Phil. Mag. August 1903). The print says frequencies "greater than τ": it must mean periods shorter than τ. A gas might at one time radiate into the ultra-violet and later "a heat-spectrum only"; the light spectrum vanishes at a temperature "comparable with 1000° C." (no calculation printed). § 7 closed cavity: energy goes fast to 3N + s degrees, very slowly to n − s; ratio aether/matter = s/3N.
+- p. 96, § 8: N = 4e19 l³ at 15° C; modes cos/sin(pπx/l)...(Rayleigh, Sound § 267); (6) (p²+q²+r²)π²/l² = κ²/V²; collision 1e-13 s; take periods above 1e-14 s; V = 3e10: limit 20000 l/3; positive octant count π θ³/6 = 4π×10¹² l³/81; "four principal co-ordinates" each (2 polarisations × 2 squares); s = 16π×10¹² l³/81; s/3N = 4π/(243×10⁷) = 5×10⁻⁹. All recomputed: agree (5.17e-9).
+- p. 97, § 9: three stages: (1) Maxwell's law in the gas in "a small fraction of a second"; (2) exchange with low-frequency aether vibrations, "minutes, days, or centuries, according to the linear scale of the system"; (3) "a third transfer of energy begins to show itself, but the time required for this must be measured in millions or billions of years unless the gas is very hot." "if the whole system is enclosed by an ideal perfectly reflecting boundary, the energy accumulates in the æther."
+- pp. 97-98, § 10 (postscript): "the number of degrees of freedom of the æther, of which the frequency is less than k, inside a cube of edge l, is (2/3)l³k³/π²V²", and between k and k+dk "(2l³/π²V²) k²dk". MISPRINT: both need V³ (the next formula has V³). Energy per cm³: (RT/(π²V³)) k²dk; (7) 8πRTλ⁻⁴dλ. Then verbatim: "This is one-eighth of the amount found by Lord Rayleigh ('Nature,' May 16th), but agrees exactly with that given by Planck (Drude's Annalen, iv. p. 553) for large values of λ. It seems to me that Lord Rayleigh has introduced an unnecessary factor 8 by counting negative as well as positive values of his integers ξ, η, ζ."
+- p. 98, (8): total energy 8πRT ∫(λ0 to ∞) λ⁻⁴dλ + ∫(0 to λ0) f(λ,T,t) dλ, f depending on the time t since closing. Limit of the claim: "Formula (8) does not, of course, claim to express the partition of energy in the radiation emitted by a hot solid: it is the radiation when a mass of gas has been shut up for time t in a perfectly reflecting enclosure." No account of the line spectrum.
+- R = 9.3×10⁻¹⁷ (cf. book § 130, not opened). Agent's check: 1.013e6/(273×4e19) = 9.28e-17, so it follows from the molecular number of § 8; modern k_B = 1.381e-16 (modern, not from the source), ratio 0.67.
+
+### Who saw the factor 8 first (documents read)
+
+1. Rayleigh, signed 6 May, issued 18 May: factor 8 too large; sees that the result is 8 times Planck's and does not find the cause.
+2. Jeans, signed 20 May, issued 1 June: θλ⁻⁴dλ with NO coefficient and no count. No correction.
+3. Jeans, postscript "added June 7th", issued in the July Phil. Mag.: the correction, with its cause.
+4. Rayleigh, signed 7 July, issued 13 July: admits it.
+Jeans wrote the correction on 7 June. No earlier statement of it was found in the items read here (not a search of all print).
+
+## Reprint: Rayleigh, Scientific Papers vol. 5, art. 305, pp. 248-253 (IMG, all six pages, n267-n272)
+
+Scan https://archive.org/details/scientificpapers05rayliala , n = page + 19. Head: "305. THE DYNAMICAL THEORY OF GASES AND OF RADIATION." "[Nature, Vol. LXXI. p. 559; Vol. LXXII. pp. 54, 55; pp. 243, 244, 1905*.]" One article for the three letters.
+
+Differences from the first printing that matter (quote the first printing):
+- L1: "Mr Jeans'" (first printing "Mr. Jean's"); "æthereal" (first "ætherial"); added footnotes: Jeans's letters; "Mr Jeans refers to Maxwell's Collected Works, Vol. II. p. 433."
+- p. 251: added after "probably greater than can be accepted." the words "[See below.]".
+- L3: heading, signature, "Terling Place, Witham, July 7" and the May letter's "May 6" are not printed; "Jeans (Phil. Mag. July [1905])".
+- p. 253, added: "[1911. Since the date of these letters further valuable work has been done by Planck, Jeans, Lorentz, Larmor, Einstein and others. But I suppose the question can hardly yet be considered settled.]" (later recollection, type R; dated 1911).
+
+## Jeans, abstract of a Royal Society paper (Nature 72, pp. 261-262, issue of 13 July 1905; IMG of p. 261 and of the left column of p. 262)
+
+"Royal Society ... June 8.—'On the Application of Statistical Mechanics to the General Dynamics of Matter and Ether.' By J. H. Jeans. Communicated by Prof. J. Larmor, Sec.R.S." Scan sim_nature-uk_1905-07-13_72_1863, n20, n21. The full paper (Proc. Roy. Soc.) was not opened.
+
+- Claim of the abstract: "the use made of the second law of thermodynamics in this theory, in particular in the proof of Stefan's law, is one which cannot be justified, and hence that those parts of the theory of thermodynamics of radiation which are based upon the use of the second law must be regarded as unsound."
+- A perfect enclosure: 2M aether squares against N matter kinetic squares; "after an infinite time" equipartition; "there is a general tendency for the ether to gain energy at the expense of matter."
+- The principle of slow change: the change of a vibration's energy "vanishes to the same order as e^{-n}", n = (time of change)/(period).
+- Imperfect boundary: matter and aether energies "tend to assume a finite ratio".
+- "the transfer of energy to vibrations of short wave-length, instead of being infinitely rapid, is, in point of fact, extremely slow, so that we never have to deal with a final state at all."
+
+## Lorentz, "Zur Strahlungstheorie", Phys. Z. 9 (1908), pp. 562-563 (first printing, IMG, both pages, read 2026-12-22)
+
+Signed "Leiden, den 19. Juli 1908." "(Eingegangen 21. Juli 1908.)" Issue No. 17 (issue date 1 September 1908 from the archive.org item name, not from the page: REC). Scan https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-09-01_17 , p. 562 = n9, p. 563 = n10.
+
+p. 562, the admission (word for word):
+
+"Die Herren Lummer und Pringsheim haben vollkommen recht in den Bemerkungen[1) Diese Zeitschr. 9, 449, 1908.], zu welchen mein auf dem Mathematikerkongreß in Rom gehaltener Vortrag sie veranlaßt hat; in meiner Besprechung der Jeansschen Strahlungsformel hatte ich übersehen, daß man die Abweichung derselben von der Erfahrung nicht durch die Annahme eines (was die kürzeren Wellen betrifft) sehr langsamen Energieaustausches erklären kann, ohne mit bekannten Tatsachen in Widerspruch zu geraten. Nur war ich nicht soweit gegangen, mich für die Jeanssche und gegen die Plancksche Theorie zu erklären; ich glaubte eben mich einer Entscheidung zwischen den beiden enthalten zu müssen. Nachdem Herr W. Wien so freundlich gewesen war, mich brieflich auf meinen Fehler aufmerksam zu machen, habe ich diesen in dem Vortrag, wie er in dem Nuovo Cimento und der Revue générale des sciences erscheinen wird, verbessert; auch werde ich der Publikation in den Sitzungsberichten des Kongresses eine Anmerkung in dem gleichen Sinne hinzufügen."
+
+Translation by the agent: Lummer and Pringsheim are entirely right in the remarks that my Rome lecture occasioned; in discussing Jeans's radiation formula I had overlooked that its departure from experience cannot be explained by a very slow energy exchange (for the shorter waves) without contradicting known facts. I had not gone so far as to declare for Jeans and against Planck; I thought that I had to abstain from a decision. After Mr W. Wien was so kind as to point out my error by letter, I corrected it in the lecture as it will appear in Nuovo Cimento and the Revue générale des sciences; I will also add a note to the same effect in the congress proceedings.
+
+p. 562, the content of the lecture and the conclusion:
+
+"Jeans hat das Gesetz der Strahlung schwarzer Körper aus dem Theorem der sogenannten „Equipartition of energy“ abzuleiten versucht, und es ist gewiß sehr merkwürdig, daß ihm dies für lange Wellen auch wirklich gelungen ist. Was die kürzeren Wellen anbelangt, so stand seine Gleichung offenbar mit den Beobachtungen nicht im Einklang. Ich habe nun lange gehofft, es würde möglich sein, auch wenn man sich an die gewöhnlichen Anschauungen der Elektronentheorie, verbunden mit denen der kinetischen Theorien, hält, der allgemeinen Anwendbarkeit jenes Theorems zu entgehen. Diese Hoffnung hat sich nicht erfüllt, und es war eben der Hauptzweck meines Vortrags, zu zeigen, daß sich aus den, man kann wohl sagen, allgemein angenommenen Grundsätzen der Elektronentheorie für ein aus Äther, Atomen und Elektronen bestehendes System Gleichungen ableiten lassen, die die Form der Hamiltonschen Bewegungsgleichungen haben, und unter Anwendung der Gibbsschen statistischen Mechanik zu der Formel von Jeans führen. Jetzt, da es mir klar geworden ist, auf wie beträchtliche Schwierigkeiten man auf diesem Wege stößt, kann ich nur schließen, daß eine Ableitung der Strahlungsgesetze aus der Elektronentheorie schwerlich ohne tiefgehende Änderung ihrer Grundlagen möglich sein wird, und muß ich die Plancksche Theorie als die einzig haltbare betrachten."
+
+Translation by the agent: Jeans tried to derive the black-body law from equipartition, and it is very remarkable that for long waves he succeeded. For shorter waves his equation was obviously not in agreement with observation. I long hoped that one could escape the general validity of the theorem while keeping the usual views of electron theory and kinetic theory. That hope was not fulfilled, and the main aim of my lecture was to show that from the generally accepted principles of electron theory one can derive, for a system of aether, atoms and electrons, equations of Hamiltonian form, which with Gibbs's statistical mechanics lead to Jeans's formula. Now that it is clear to me what great difficulties this road meets, I can only conclude that a derivation of the radiation laws from electron theory will hardly be possible without a deep change of its foundations, and I must regard Planck's theory as the only tenable one.
+
+p. 562, what follows: energy exchange between matter and aether goes through Planck's resonators "or similar particles, which for some reason escape the application of Gibbs's theorems" (footnote: Planck, Vorlesungen über die Theorie der Wärmestrahlung, S. 178); hope that Planck will make the meaning of the energy element understandable.
+
+p. 563, the remaining difficulty: Drude's theory makes free electrons in metals probable and statistical mechanics should apply to them, so resonators and free electrons would set two different equilibria. Escape that Lorentz offers: electrons exchange short-wave energy very slowly, resonators fast; then the observed phenomena follow Planck, but the system finally tends to Jeans's state (footnote: Boltzmann, Gastheorie II, S. 131). Open point: Hagen and Rubens show that absorption by a metal at long waves follows from its conductivity, hence free electrons absorb and emit; why do they then fall into the background for fast vibrations? (footnote 2: doubts on that emission theory: J. J. Thomson, The corpuscular theory of matter, S. 85.)
+
+So the failure that Lorentz accepts is that of the slow-exchange escape and of the electron-theory basis. Lorentz does not print a statement that equipartition is false in general.
+
+Classes: letter of Wien to Lorentz = tie (reported in print by Lorentz; the letter itself not opened). Lummer and Pringsheim against Lorentz = dispute in print, by name, both directions.
+
+## Lorentz, the Rome lecture: "Le partage de l'énergie entre la matière pondérable et l'éther" (an input; Atti version)
+
+- Source: Atti del IV Congresso Internazionale dei Matematici (Roma, 6-11 Aprile 1908), vol. 1, Roma 1909, pp. 145-165; with "Note additionnelle" pp. 164-165. Reprint with the note added (not the first printing). Open scan: https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1908.1/ICM1908.1.ocr.pdf , PDF page index (0-based) = printed page + 3. IMG: pp. 155, 158, 159, 161, 162, 164. Text layer (OCR): the rest.
+- Lecture: Wednesday 8 April 1908 (program in the Atti, OCR; A. J. Kox, bibliography, SEC https://lorentz.leidenuniv.nl/IL-publications/Lorentz_bibliography.pdf ). Kox gives: separate print 1908; Nuovo Cimento (5) 16, 5-34, issue dated July/August 1908; Revue générale des sciences 20 (1909) 14-26 (SEC).
+
+### Route of the derivation
+1. p. 145 (OCR): enclosure with perfectly reflecting walls, body M, aether; Kirchhoff's function F(λ,T).
+2. pp. 149-153 (OCR): Gibbs's canonical ensemble, φ = C e^(−E/Θ), stationary by Liouville. Electron-theory equations brought to Hamilton's form.
+3. p. 155 (IMG), (11): the free aether field as Σ over modes cos(uπx/f) sin(vπy/g) sin(wπz/h), "u, v, w sont des nombres entiers et positifs", two perpendicular directions for each (u,v,w), coordinates q3, q3'.
+4. p. 157 (OCR): infinitely many coordinates; Lorentz replaces the system by one with a finite number n and treats the real system as the limit (GAP: no proof of the limit).
+5. p. 158 (IMG): mean of each square term = Θ/2; molecules give Θ = (2/3)αT, where αT is the mean translational energy of one molecule; each q3 has electric energy αT/3, the pair 2αT/3.
+6. p. 159 (IMG): number of (u,v,w) with wave-length in dλ = (4π/λ⁴) fgh dλ; electric energy per volume 8παT dλ/(3λ⁴); magnetic equal; (16) F(λ,T) = 16παT/(3λ⁴). Agent: with α = 3k/2 this is 8πkT/λ⁴ (correct count, positive integers, two polarisations).
+7. pp. 160-161: Planck's formula agrees at long waves only. p. 160 (OCR): "par un raisonnement dans lequel je ne puis le suivre ici, il obtient la formule suivante". The integral of (16) over all wave-lengths is infinite.
+8. p. 161 (IMG): "Tout cela semble bien étrange au premier abord et j'avoue que, lorsque JEANS publia sa théorie, j'ai espéré qu'en y regardant de plus près, on pourrait démontrer que le théorème de l'« equipartition of energy », sur lequel il s'était fondé, est inapplicable à l'éther [...]. Les considérations précédentes me semblent prouver qu'il n'en est rien, et qu'on ne pourra échapper aux conclusions de JEANS à moins qu'on ne modifie profondément les hypothèses fondamentales de la théorie."
+9. p. 162 (IMG): the maximum of the curve: "L'explication donnée par JEANS — et c'est bien la seule qu'on puisse donner — revient à dire que ce maximum a été illusoire; si on a cru l'observer, ce serait parce qu'on n'avait pas réussi à réaliser un corps qui fût noir pour les petites longueurs d'onde." This is the passage that Lummer and Pringsheim attack.
+10. p. 163 (OCR): no decision: "La théorie de PLANCK est la seule qui nous ait donné une formule conforme aux résultats des expériences, mais nous ne pouvons l'adopter qu'à condition de remanier profondément nos idées fondamentales sur les phénomènes électromagnétiques." Jeans's theory must call the agreement with the Boltzmann and Wien laws chance.
+
+### The added note, p. 164 (IMG)
+"Quelque temps après le Congrès, M. W. WIEN a eu l'obligeance de me faire remarquer que je ne m'étais pas suffisamment rendu compte des difficultés qu'on rencontre dans la théorie de JEANS [...]". Test: polished silver at 15° C, absorption 1/10, so E1 = E3/10; (16) is linear in T, E3 = (288/1473) E2 ≈ E2/5 (black body at 1200° C); E1 = E2/50, which should be visible in the dark (exact factor 1/51.1, script). Conclusion: "la théorie qui se base sur les équations ordinaires de l'électrodynamique et sur le théorème de l'« equipartition of energy», doit être profondément remaniée; on devra introduire l'hypothèse de particules rayonnantes, telles que les résonateurs de PLANCK, auxquelles [...] les théorèmes de la mécanique statistique ne soient pas applicables."
+
+## Lummer and Pringsheim, "Über die Jeans-Lorentzsche Strahlungsformel", Phys. Z. 9 (15 July 1908), pp. 449-450 (first printing, IMG, both pages)
+
+"Breslau, Physikalisches Institut der Universität, Mai 1908." "(Eingegangen 1. Juni 1908.)" https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-07-15_14 , p. 449 = n0, p. 450 = n1.
+
+- They learned of the lecture "Durch die Freundlichkeit des Herrn W. Wien".
+- Formula F(λ,T) = Const. T·λ⁻⁴; no maximum; infinite total; contradicts Stefan-Boltzmann, Wien's displacement law, Planck.
+- "Wenn man die Jeans-Lorentzsche Formel betrachtet, so sieht man auf den ersten Blick, daß sie zu ganz unmöglichen, nicht nur mit den Resultaten aller Strahlungsbeobachtungen, sondern auch mit der alltäglichen Erfahrung in krassem Widerspruch stehenden Konsequenzen führt."
+- Arguments: steel melts at 1600-1700° abs.; at 300° abs. the visible black radiation would be at least 1700/300 = "6ten Teil" of that (5.67), so soot and platinum black would glow ("etwa 7 HK. pro cm²", from about 50 Hefner candles per cm² at 2000° abs.). Bolometer: at 15 µ, room temperature, 11 scale divisions; (15/0.5)⁴ = 30⁴ = "800 000" (810 000).
+- Measured: less than 1/100 000 of sunlight sent into their black body comes out, so absorption at visible wave-lengths is not below 0,99999 (measurement made because of Lorentz's objection; no table, no uncertainty printed).
+- Rayleigh is not named on these two pages; the formula is called "Jeans-Lorentzsche".
+
+## The count of modes in a cube: derivation for the chapter
+
+Symbols: cube side L, volume V = L³, speed of light c, frequency ν, wave-length λ = c/ν, energy per volume and per unit frequency u_ν, per unit wave-length u_λ, Boltzmann constant k_B (k in the 1905 letters).
+
+1. Perfectly conducting walls (tangential E = 0). Standing waves E_x ∝ cos(n1πx/L) sin(n2πy/L) sin(n3πz/L) and cyclic, n_i = 0, 1, 2, ... (Lorentz (11), Jeans (5)). The wave equation gives ν = c|n|/(2L) (Rayleigh (6)).
+2. div E = 0 gives n·E0 = 0: two independent polarisations when all n_i ≥ 1; one when exactly one n_i = 0; none when two or three are 0.
+3. Changing the sign of an n_i gives the same standing wave. So only the positive octant counts. THIS is Rayleigh's error: 4πR²dR is the whole shell, 8 octants.
+4. Modes below ν: 2 × (1/8)(4π/3)R³ with R = 2Lν/c, plus terms of lower order: N(ν) = 8πVν³/(3c³). The terms of order R² from the octant boundary and from the faces cancel: 2(πR³/6 − 3πR²/8) + 3πR²/4 = πR³/3 (leading terms; check by exact count, ratio 0.999973 at R = 400).
+5. dN/dν = 8πVν²/c³. With mean energy k_B T per mode (two squares, k_B T/2 each): u_ν = 8πν² k_B T/c³. With |dν| = c dλ/λ²: u_λ = 8π k_B T λ⁻⁴. Total: ∫u_ν dν diverges.
+
+Rayleigh's chain: string (1)-(5) correct (positive ξ only, factor 2 potential, factor 2 planes). Cube (6)-(9): (7) 4π·8L³λ⁻⁴dλ is 8 times too large; (8) 32πeλ⁻⁴dλ; (9) 128πeλ⁻⁴dλ with e = kinetic energy of one mode = k_Bθ/2, so (9) = 64πk_Bθλ⁻⁴ = 8 × (11). Corrected: (9) is 16πeλ⁻⁴dλ.
+
+Steps a reader can check: all, with calculus and Maxwell's equations. Gaps in the 1905 texts: (a) Rayleigh and Jeans give no boundary condition analysis of polarisations; (b) the lattice count replaces the number of points by the volume, with no bound on the error; (c) equipartition is assumed, not proved (Jeans p. 94: "we may assume that no integrals are left").
+
+Weyl-type statement (modern, not from the source): for a bounded cavity of volume V with perfectly conducting walls and sufficiently regular boundary, the number of electromagnetic eigenfrequencies not above ν, counted with multiplicity, is N(ν) = 8πVν³/(3c³) + o(ν³) as ν → ∞, independent of the shape. Conditions: vacuum inside, ideal walls, leading term only; it says nothing about small ν (λ comparable with the cavity). First proofs: H. Weyl, Math. Ann. 71, 441-479 (1912, DOI 10.1007/bf01456804) and J. reine angew. Math. 141, 163-181 (1912, "Über das Spektrum der Hohlraumstrahlung", DOI 10.1515/crll.1912.141.163): REC only, not opened; both after the end year 1911. An exact proof needs: self-adjoint Maxwell operator with compact resolvent on divergence-free fields, then min-max comparison with cubes.
+
+## Answers to the task questions
+
+1. Count: above. Factor 8 = negative integers. Correct count with two polarisations: 8πV/λ⁴ per dλ.
+2. Who wrote what: Jeans, postscript dated 7 June 1905 (Phil. Mag. July), first statement of the error among the items read; Rayleigh, letter signed 7 July 1905 (Nature 13 July): "I hasten to admit the justice of this correction."
+3. Rayleigh: "we must admit the failure of the law of equipartition in these extreme cases" (6 May); "there must be some limitation on the principle of equi-partition" (7 July); on Planck: "not having succeeded in following Planck's reasoning" and the question of an affinity with Jeans. Jeans: equipartition is the true final state but short waves get energy very slowly ("millions of years"); h = 0; the spectrum at short waves depends on the time of closure.
+4. Lorentz: Gibbs ensemble + electron theory gives 8πkT/λ⁴ at all wave-lengths (April 1908); accepts failure after Wien's letter and Lummer-Pringsheim (letter of 19 July 1908; added note in the Atti).
+
+## Step 5 rows
+
+- B:Rayleigh:R6: CONFIRMED, with refinements. Nature 72, pp. 54-55: (8), (9), e, and "eight times as large as that found by Planck" are as printed (IMG). "18 May" is the issue date; the letter is signed 6 May. Error: factor 8 too large (confirmed). Method is a lattice count with equipartition, not a proof of equipartition.
+- B:Rayleigh:R7: CORRECTED. The quote is right (pp. 243-244, IMG; signed 7 July; "redundant factor 8"; the row's "July [1905]" bracket is from the reprint, the first printing has "(Phil. Mag., July)"). But the July letter does NOT say that the total is infinite, and does not say that equipartition fails: it says "there must be some limitation on the principle of equi-partition" for waves that are not long. The infinite total and "failure of the law of equipartition" are in the May letter, p. 55.
+- P7: CORRECTED: title of the third letter is "The Constant of Radiation as Calculated from Molecular Data" (row agrees); 13 July is the issue date (row: "recollection for the day" can be dropped: seen on the page head).
+- EVIDENCE line 2272, item 13 ("Rayleigh 1900, corrected by Jeans 1905"): CONFIRMED with two refinements. Jeans corrects the COEFFICIENT of Rayleigh's May 1905 letter (June 1900 had no coefficient: ch34-formula). Jeans does not assert the law for all wave-lengths at finite time ((8), p. 98). The [R] job (Einstein, March 1905, § 1): confirmed by the quanta task on the page images (parts-quanta/p1, pp. 135-136): ρ = (R/N)8πν²T/L³, integral infinite, from Planck's resonator relation, no mode count, neither Rayleigh nor Jeans named on pp. 132-137. Not reopened here.
+
+## Persons and classes
+
+- Rayleigh and Jeans: dispute in print in both directions by name (Nature April-July 1905): class tie. No letter or meeting between them was looked for in archives.
+- Jeans on Planck: judgement in print (July 1905). Rayleigh on Planck: judgement in print.
+- Wien → Lorentz: letter, reported by Lorentz (tie). Wien → Lummer and Pringsheim: gave them knowledge of the lecture (tie, reported by them).
+- Lummer-Pringsheim and Lorentz: dispute in print in both directions (tie).
+- Larmor communicated Jeans's Royal Society paper (act).
+
+## Episode proposals
+
+1. The factor 8. Situation: 13 April 1905, Rayleigh's letter on Jeans's book. Work: 6 May, the lattice count (Nature 72, pp. 54-55), result 8 times Planck's. Consequence: 7 June Jeans's postscript; 7 July Rayleigh's admission.
+2. Lorentz at Rome. Situation: 8 April 1908, lecture. Work: ensemble and mode count to (16), pp. 155-159. Consequence: Lummer and Pringsheim (received 1 June), Wien's letter, Lorentz's letter of 19 July and the added note.
+3. h = 0. Situation: Rayleigh twice asks for a comparison (18 May, 13 July). Work: Jeans, 27 July, Planck's formula with ε → 0. Consequence: in April 1908 Lorentz still gives no decision between Planck and Jeans (Atti p. 163).
+
+## Not found, not opened, doubts
+
+Not opened: Jeans, Proc. Roy. Soc. A 76, 296-311 (1905; REC DOI 10.1098/rspa.1905.0029; only the Nature abstract read); Jeans, Dynamical Theory of Gases, 1904 (§§ 130, 211, 236-247); Maxwell, Collected Works ii, 433; Lorentz's earlier long-wave derivation from electrons in metals (named on Atti p. 161); Nuovo Cimento 16 (a Zenodo record 1598390 and a Wikisource transcription appear in a search) and the Revue générale reprint; Lorentz Collected Papers vol. 7 (lending copy on archive.org, not borrowed); Wien's letter to Lorentz; Weyl's papers. The left column only of Nature p. 262 was read; the abstract may run further.
+Not found: an earlier statement of the factor 8 than 7 June (searched: machine text of the Nature issues of 20 April to 31 August 1905 and the Jeans paper; not Phil. Mag. as a whole, not archives).
+Doubts: the text of Nuovo Cimento may differ from the Atti ("slightly revised", Kox, SEC). Whether Lorentz's note was written before or after the letter of 19 July is not printed.
+
+## Sites and tools
+
+archive.org (page images, machine text, search): all answered; one n6 request returned status 302 with no body and succeeded on the second try. mathunion.org: PDF open, rendered with PyMuPDF. api.crossref.org: records. Exa search: found the Atti scan and the Kox bibliography. No site refused a request. Nothing from nature.com, royalsocietypublishing.org, Gallica, HathiTrust or BHL was requested.
+
+Script: code/ch36/step6-checks/modes/check_modes.py (runs in 2 s, ends PASS).
+
+## Ledger entries
+
+### L36-M01
+- claim: In April 1905 Rayleigh objected that a reflecting enclosure brings back the equipartition difficulty.
+- class: content of a paper
+- source: Lord Rayleigh, The Dynamical Theory of Gases, Nature 71, 1905, p. 559; first printing.
+- type: D
+- quote: "the only effect of the appeal to the æther is to bring in an infinitude of new modes of vibration, each of which, according to the law, should have its full share of the total energy."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-04-13_71_1850, n6, IMG
+- limits: none
+
+### L36-M02
+- claim: Jeans answered that millions of years would hardly suffice for a perceptible change towards the final state.
+- class: content of a paper
+- source: J. H. Jeans, The Dynamical Theory of Gases, Nature 71, 1905, p. 607; first printing.
+- type: D
+- quote: "millions of years would hardly suffice for any perceptible change"
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-04-27_71_1852, n6, IMG
+- limits: none
+
+### L36-M03
+- claim: On 6 May 1905 Rayleigh wrote that equipartition fails in these extreme cases.
+- class: quote
+- source: Lord Rayleigh, The Dynamical Theory of Gases and of Radiation, Nature 72, 1905, p. 55; first printing.
+- type: D
+- quote: "It seems to me that we must admit the failure of the law of equipartition in these extreme cases."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-05-18_72_1855, n6, IMG
+- limits: none
+
+### L36-M04
+- claim: Rayleigh stated that equipartition applied to all wave-lengths gives an infinite total energy.
+- class: content of a paper
+- source: Lord Rayleigh, as M03, p. 55; first printing.
+- type: D
+- quote: "the total energy of radiation at a given temperature would be infinite"
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-05-18_72_1855, n6, IMG
+- limits: none
+
+### L36-M05
+- claim: Rayleigh found his coefficient eight times that of Planck and did not see the cause.
+- class: content of a paper
+- source: Lord Rayleigh, as M03, p. 55; first printing.
+- type: D
+- quote: "This result is eight times as large as that found by Planck."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-05-18_72_1855, n6, IMG
+- limits: none
+
+### L36-M06
+- claim: Rayleigh said that he could not follow the reasoning of Planck.
+- class: judgement in print
+- source: Lord Rayleigh, as M03, p. 55; first printing.
+- type: D
+- quote: "not having succeeded in following Planck’s reasoning I am unable to undertake it."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-05-18_72_1855, n6, IMG
+- limits: none
+
+### L36-M07
+- claim: Jeans wrote on 20 May that the slow ether vibrations have a distribution proportional to theta lambda^-4, with no coefficient.
+- class: content of a paper
+- source: J. H. Jeans, Nature 72, 1905, p. 102; first printing.
+- type: D
+- quote: "The law of distribution of this energy will be θλ⁻⁴dλ"
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-06-01_72_1857, n5, IMG
+- limits: none
+
+### L36-M08
+- claim: Jeans corrected the factor 8 in a postscript dated 7 June 1905.
+- class: date
+- source: J. H. Jeans, On the Partition of Energy between Matter and Æther, Phil. Mag. (6) 10, 1905, pp. 97-98; first printing.
+- type: D
+- quote: "It seems to me that Lord Rayleigh has introduced an unnecessary factor 8 by counting negative as well as positive values of his integers ξ, η, ζ."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/londonedinburghd610190lon, n108-n109, IMG (heading "Postscript, added June 7th.")
+- limits: none
+
+### L36-M09
+- claim: The main text of the Jeans paper was written in March 1905.
+- class: date
+- source: J. H. Jeans, as M08, p. 91, footnote; first printing.
+- type: D
+- quote: "The present paper was written in March"
+- translation: not needed (English)
+- edition opened: https://archive.org/details/londonedinburghd610190lon, n102, IMG
+- limits: statement of the author
+
+### L36-M10
+- claim: Jeans restricted his formula to a gas closed for a time t in a reflecting enclosure.
+- class: content of a paper
+- source: J. H. Jeans, as M08, p. 98; first printing.
+- type: D
+- quote: "it is the radiation when a mass of gas has been shut up for time t in a perfectly reflecting enclosure."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/londonedinburghd610190lon, n109, IMG
+- limits: none
+
+### L36-M11
+- claim: On 7 July 1905 Rayleigh admitted the correction of Jeans.
+- class: tie
+- source: Lord Rayleigh, The Constant of Radiation as Calculated from Molecular Data, Nature 72, 1905, pp. 243-244; first printing.
+- type: D
+- quote: "I hasten to admit the justice of this correction."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-07-13_72_1863, n2-n3, IMG
+- limits: the tie is a dispute in print by name in both directions
+
+### L36-M12
+- claim: Rayleigh wrote that for waves that are not long there must be a limit on equipartition.
+- class: quote
+- source: Lord Rayleigh, as M11, p. 244; first printing.
+- type: D
+- quote: "In the application to waves that are not long, there must be some limitation on the principle of equi-partition."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-07-13_72_1863, n3, IMG
+- limits: none
+
+### L36-M13
+- claim: Jeans held in July 1905 that the only possible value of h is zero.
+- class: judgement in print
+- source: J. H. Jeans, A Comparison between Two Theories of Radiation, Nature 72, 1905, p. 294; first printing.
+- type: D
+- quote: "the value h=0 is the only value which it is possible to take"
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-07-27_72_1865, n5, IMG
+- limits: none
+
+### L36-M14
+- claim: Jeans wrote that the probability W of Planck had no meaning as defined.
+- class: judgement in print
+- source: J. H. Jeans, as M13, p. 293; first printing.
+- type: D
+- quote: "The function W, as at present defined, seems to me to have no meaning."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-07-27_72_1865, n4, IMG
+- limits: none
+
+### L36-M15
+- claim: A Jeans paper on statistical mechanics of matter and ether is reported under the Royal Society, 8 June, communicated by Larmor.
+- class: act
+- source: J. H. Jeans, abstract, Nature 72, 1905, p. 261; first printing.
+- type: D
+- quote: "Communicated by Prof. J. Larmor, Sec.R.S."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-07-13_72_1863, n20, IMG
+- limits: the full paper was not opened
+
+### L36-M16
+- claim: Lorentz concluded in April 1908 that the conclusions of Jeans cannot be escaped without a deep change of the hypotheses.
+- class: content of a paper
+- source: H. A. Lorentz, Le partage de l’énergie entre la matière pondérable et l’éther, Atti del IV Congresso, vol. 1, 1909, p. 161 (reprint of the 1908 lecture with an added note); reprint (G. Castelnuovo, ed.).
+- type: D
+- quote: "on ne pourra échapper aux conclusions de JEANS à moins qu’on ne modifie profondément les hypothèses fondamentales de la théorie."
+- translation: one cannot escape the conclusions of Jeans unless one changes deeply the basic hypotheses of the theory (by the agent)
+- edition opened: https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1908.1/ICM1908.1.ocr.pdf, PDF page index 164, IMG
+- limits: none
+
+### L36-M17
+- claim: Lummer and Pringsheim learned of the Lorentz lecture through W. Wien.
+- class: tie
+- source: O. Lummer and E. Pringsheim, Über die Jeans-Lorentzsche Strahlungsformel, Phys. Z. 9, 1908, p. 449; first printing.
+- type: D
+- quote: "Durch die Freundlichkeit des Herrn W. Wien haben wir von einem Vortrag Kenntnis bekommen"
+- translation: through the kindness of Mr W. Wien we learned of a lecture (by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-07-15_14, n0, IMG
+- limits: none
+
+### L36-M18
+- claim: Lummer and Pringsheim wrote that the formula contradicts everyday experience.
+- class: judgement in print
+- source: as M17, p. 449; first printing.
+- type: D
+- quote: "mit der alltäglichen Erfahrung in krassem Widerspruch stehenden Konsequenzen"
+- translation: consequences in gross contradiction with everyday experience (by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-07-15_14, n0, IMG
+- limits: none
+
+### L36-M19
+- claim: Wien pointed out the error to Lorentz by letter.
+- class: tie
+- source: H. A. Lorentz, Zur Strahlungstheorie, Phys. Z. 9, 1908, p. 562; first printing.
+- type: D
+- quote: "Nachdem Herr W. Wien so freundlich gewesen war, mich brieflich auf meinen Fehler aufmerksam zu machen"
+- translation: after Mr W. Wien was so kind as to point out my error by letter (by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-09-01_17, n9, IMG
+- limits: the letter was not opened; task `lives` (T7) has its date, 17 May 1908, and one sentence as quoted in Kox 2013
+
+### L36-M20
+- claim: On 19 July 1908 Lorentz called the Planck theory the only tenable one.
+- class: quote
+- source: as M19, p. 562; first printing.
+- type: D
+- quote: "muß ich die Plancksche Theorie als die einzig haltbare betrachten."
+- translation: I must regard the Planck theory as the only tenable one (by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-09-01_17, n9, IMG
+- limits: p. 563 keeps an open difficulty with free electrons
+
+### L36-M21
+- claim: Lorentz stated that in his Rome lecture he had overlooked that slow exchange cannot explain the data.
+- class: quote
+- source: as M19, p. 562; first printing.
+- type: D
+- quote: "in meiner Besprechung der Jeansschen Strahlungsformel hatte ich übersehen"
+- translation: in my discussion of the Jeans radiation formula I had overlooked (by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-09-01_17, n9, IMG
+- limits: statement of the author on his own earlier view
+
+### L36-M22
+- claim: In 1911 Rayleigh wrote that the question could hardly yet be considered settled.
+- class: quote
+- source: Lord Rayleigh, Scientific Papers vol. 5, art. 305, p. 253; added note of 1911 in the reprint.
+- type: R
+- quote: "But I suppose the question can hardly yet be considered settled."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/scientificpapers05rayliala, n272, IMG
+- limits: none
+
+## REPORT 41.2 Einstein's light quanta of March 1905, with Lenard 1902 (file ch36-quanta.md)
+
+STATUS: COMPLETE
+
+# Chapter 36, source task `quanta` (E:Einstein:R3, R4, R5)
+
+Access: Einstein, Ann. 17, pp. 132-148, all 17 pages read on the page image (IMG). Lenard 1902, selected pages and the plate (IMG). Lenard 1903, p. 469 (IMG). Read 2026-12-22.
+
+## 1. Summary for the main agent
+
+**Sequence of the argument.** Introduction (pp. 132-133): continuous fields against countable atoms; assumption of localised energy quanta. § 1 (pp. 133-136): equipartition for resonators plus Planck's resonator relation of 1900 gives ρ = (R/N)(8πν²/L³)T and an infinite total. § 2 (pp. 136-137): the large-T/ν limit of Planck's formula gives N = 6,17·10^23. § 3 (pp. 137-139): ∂φ/∂ρ = 1/T. § 4 (pp. 139-140): from Wien's law, S − S0 = (E/βν) lg(v/v0). § 5 (pp. 140-142): S − S0 = (R/N) lg W; W = (v/v0)^n. § 6 (pp. 142-144): monochromatic radiation in Wien's range behaves as independent quanta Rβν/N. § 7 (pp. 144-145): Stokes's rule. § 8 (pp. 145-147): photoelectric equation, cathodoluminescence. § 9 (pp. 147-148): ionisation of gases.
+
+**Flags.**
+1. **At least five printed errors** (all seen on the image). p. 135, footnote 2: "Größen A bez. x" where α is meant. p. 136: α = 6,10·10^-56; the printed N = 6,17·10^23 needs 6,10·10^-57. p. 144: "Bezeichnung" where the sense is "Beziehung". p. 146: "Π . 10^7 = 4,3 Volt"; his own rule on the same page gives Π·10^-8 (4.34 V). p. 147: "PE" where "ΠE" is meant.
+2. **§ 1 counts no modes.** The law comes from the resonator relation (two polarisations inside it) and equipartition. No Rayleigh, no Jeans in the paper.
+3. **Dates and the infinity.** Einstein: signed 17 March, received 18 March, issued 9 June 1905. From task `modes` (its images): Rayleigh, Nature 71, 559, issued 13 April 1905 ("an infinitude of new modes of vibration, each of which ... should have its full share"; the observed energy "is not infinite"); Jeans, Nature 71, 607, issued 27 April (final state "A : B = 5 : infinity"); Rayleigh, Nature 72, 54-55, signed 6 May, issued 18 May (the total energy "would be infinite"). Rayleigh (13 April) believes Maxwell expressed or hinted the view; Jeans points to Coll. Works ii, p. 433. All three letters are after Einstein's receipt and before his issue. The main text of Jeans's paper in Phil. Mag. (July 1905) was written in March 1905, by its own footnote, and quotes a paper of 1901 with the same conclusion for a gas that radiates. Claim no priority in either direction; Jeans's papers before 1905 were not opened.
+4. **Central sentence (p. 143)** carries "(innerhalb des Gültigkeitsbereiches der Wienschen Strahlungsformel)" and "so, wie wenn". The step 5 quote drops the range. The entropy result concerns heat behaviour only; the step to emission and absorption is a new assumption (pp. 143-144, "so liegt es nahe"). The introduction assumes more (localised points) than § 6 derives.
+5. **§ 2** is independent of Planck's theory only "bis zu einem gewissen Grade": it uses Planck's formula and constants.
+6. **Data.** No measured frequency stands on the pages read of Lenard's paper (149, 150, 162-170, 175, 176, 184, 198; the rest searched in machine text only); the test is one of order of magnitude. Lenard read the independence of the intensity in another way than Einstein: the light only triggers a motion that is already there (pp. 150, 170).
+7. **Word.** "Energiequanten" in the introduction and § 6; "Lichtquant" first on p. 144. "heuristisch" is in the title.
+8. In Lenard Table XVIII the Pt column adds to 1.015, printed 1,00.
+
+## 2. Heads of the papers
+
+**Einstein.** "6. Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt; von A. Einstein." Annalen der Physik, 4. Folge, Band 17, Heft 1 (cover "No. 6"; the Band's contents call it "Sechstes Heft"), pp. 132-148. Signed "Bern, den 17. März 1905." (p. 148). "(Eingegangen 18. März 1905.)" (p. 148). Issued "Ausgegeben am 9. Juni 1905." (cover n0; contents n8). No date of reading. First printing. https://archive.org/details/sim_annalen-der-physik_1905_17_1 ; image K = page + 11 (tested: n143 = p. 132, n159 = p. 148).
+
+**Lenard.** "9. Ueber die lichtelektrische Wirkung; von P. Lenard. (Hierzu Taf. I, Figg. 1 u. 2.)" Ann. (4) 8, pp. 149-198. Head data in part 4 below.
+
+## 3. Symbol table (Einstein) and translation
+
+| Printed | Words of the print | Unit (not printed unless said) | First page | Modern |
+|---|---|---|---|---|
+| R | absolute Gaskonstante | erg/(mol K) | 134 | R |
+| N | Anzahl der „wirklichen Moleküle“ in einem Grammäquivalent | 1/mol | 134 | N_A |
+| R/N | (C of Boltzmann's principle, p. 141) | erg/K | 134 | k |
+| T | absolute Temperatur (in footnote 2 p. 135 also a long time) | K | 134 | T |
+| Ē, Ē_ν | mittlere Energie (pro Schwingungskomponente) | erg | 134, 135 | mean oscillator energy |
+| L | Lichtgeschwindigkeit (§ 9: also absorbed quantity of light) | cm/s | 135 | c |
+| ν | Frequenz | 1/s | 135 | ν |
+| ϱ_ν dν | Energie pro Volumeinheit between ν and ν+dν | erg/cm³ | 135 | u(ν) dν |
+| α, β | constants of the radiation formula | cgs | 136 | α = 8πh/c³, β = h/k |
+| v, v0 | Volumen | cm³ | 137, 139 | V, V0 |
+| S, S0 | Entropie | erg/K | 137 | S |
+| φ(ρ,ν) | entropy per unit volume and frequency | | 137 | s_ν |
+| E | §§ 3-6: energy; § 8: charge of a gram equivalent, 9,6·10^3 | erg; emu | 138, 146 | E; Faraday F |
+| lg | natural logarithm (own reading) | | 139 | ln |
+| W | relative Wahrscheinlichkeit | | 140 | W |
+| n | number of movable points | | 141 | N particles |
+| Rβν/N | Größe des Energiequantums | erg | 143 | hν |
+| Rβ/N | (not printed as one constant) | erg s | 143 | h (own: 6.554·10^-27) |
+| P, P' | work to leave the body; per gram equivalent as a potential | erg; | 146 | W (work function) |
+| Π | positives Potential that stops the loss | emu; Π·10^-8 V | 146 | stopping potential |
+| ε | elektrische Masse des Elektrons | emu | 146 | e |
+| J | Ionisierungsarbeit pro Grammäquivalent | erg | 148 | molar ionisation energy |
+| j | number of ionised Grammoleküle | mol | 148 | |
+
+Einstein prints no h and no k.
+
+## 4. Page map
+
+### Part 1: Einstein 1905, introduction and §§ 1-2 (pp. 132-137), read on images n143-n148 (IMG)
+
+Page rule tested: image index K = printed page + 11 (n143 shows 132; n148 shows 137).
+Scan: https://archive.org/details/sim_annalen-der-physik_1905_17_1
+
+#### [p132-133] Introduction (the meaning of "heuristisch")
+
+p. 132: "Zwischen den theoretischen Vorstellungen, welche sich die Physiker über die Gase und andere ponderable Körper gebildet haben, und der Maxwellschen Theorie der elektromagnetischen Prozesse im sogenannten leeren Raume besteht ein tiefgreifender formaler Unterschied."
+p. 132: "Die mit kontinuierlichen Raumfunktionen operierende Undulationstheorie des Lichtes hat sich zur Darstellung der rein optischen Phänomene vortrefflich bewährt und wird wohl nie durch eine andere Theorie ersetzt werden. Es ist jedoch im Auge zu behalten, daß sich die optischen Beobachtungen auf zeitliche Mittelwerte, nicht aber auf Momentanwerte beziehen"
+pp. 132-133: "und es ist trotz der vollständigen Bestätigung der Theorie der Beugung, Reflexion, Brechung, Dispersion etc. durch das Experiment wohl denkbar, daß die mit kontinuierlichen Raumfunktionen operierende Theorie des Lichtes zu Widersprüchen mit der Erfahrung führt, wenn man sie auf die Erscheinungen der Lichterzeugung und Lichtverwandlung anwendet."
+p. 133: "Es scheint mir nun in der Tat, daß die Beobachtungen über die „schwarze Strahlung“, Photolumineszenz, die Erzeugung von Kathodenstrahlen durch ultraviolettes Licht und andere die Erzeugung bez. Verwandlung des Lichtes betreffende Erscheinungsgruppen besser verständlich erscheinen unter der Annahme, daß die Energie des Lichtes diskontinuierlich im Raume verteilt sei. Nach der hier ins Auge zu fassenden Annahme ist bei Ausbreitung eines von einem Punkte ausgehenden Lichtstrahles die Energie nicht kontinuierlich auf größer und größer werdende Räume verteilt, sondern es besteht dieselbe aus einer endlichen Zahl von in Raumpunkten lokalisierten Energiequanten, welche sich bewegen, ohne sich zu teilen und nur als Ganze absorbiert und erzeugt werden können."
+p. 133: "Im folgenden will ich den Gedankengang mitteilen und die Tatsachen anführen, welche mich auf diesen Weg geführt haben, in der Hoffnung, daß der darzulegende Gesichtspunkt sich einigen Forschern bei ihren Untersuchungen als brauchbar erweisen möge."
+Translation by the agent (last two): "It seems to me now indeed that the observations on black radiation, photoluminescence, the production of cathode rays by ultraviolet light and other groups of phenomena on the production or transformation of light appear more intelligible under the assumption that the energy of light is distributed discontinuously in space. ... it consists of a finite number of energy quanta localised at points of space, which move without dividing and can be absorbed and produced only as wholes." / "... in the hope that the point of view to be set out may prove useful to some researchers in their investigations."
+Note: the word "heuristisch" is in the title only on pp. 132-133; the introduction explains it by "Annahme", "Gesichtspunkt", "brauchbar erweisen". The word "Lichtquant" is not in the introduction; the word there is "Energiequanten".
+
+#### § 1, pp. 133-136: "Über eine die Theorie der „schwarzen Strahlung“ betreffende Schwierigkeit."
+
+Premises (p. 133): "Wir stellen uns zunächst auf den Standpunkt der Maxwellschen Theorie und Elektronentheorie". Cavity with perfectly reflecting walls; free gas molecules and electrons with conservative forces at close approach. Footnote 1 p. 133: "Diese Annahme ist gleichbedeutend mit der Voraussetzung, daß die mittleren kinetischen Energien von Gasmolekülen und Elektronen bei Temperaturgleichgewicht einander gleich seien. Mit Hilfe letzterer Voraussetzung hat Hr. Drude bekanntlich das Verhältnis von thermischem und elektrischem Leitungsvermögen der Metalle auf theoretischem Wege abgeleitet."
+p. 134: electrons bound to far-separated points by forces proportional to the elongation; they are "Resonatoren". Equilibrium radiation is identical with black radiation "wenigstens wenn Resonatoren aller in Betracht zu ziehenden Frequenzen als vorhanden angesehen werden."
+p. 134 [p134-a]: from kinetic theory, the mean kinetic energy of a resonator electron equals that of translation of a gas molecule; split into three perpendicular linear oscillations:
+  $\bar E = \frac{R}{N} T$
+R "die absolute Gaskonstante", N "die Anzahl der „wirklichen Moleküle“ in einem Grammäquivalent", T absolute temperature. Reason on the page: time means of kinetic and potential energy are equal, so E is 2/3 of the kinetic energy of a free monatomic molecule. Own algebra: (3/2)(R/N)T kinetic for the electron, (1/2)(R/N)T per axis, plus the same potential = (R/N)T = 2/3 of (3/2)(R/N)T. Follows.
+p. 135: argument that equilibrium with the gas requires each resonator to have mean energy E.
+p. 135 [p135-a], input from Planck (footnote 1: "M. Planck, Ann. d. Phys. 1. p. 99. 1900."), under the assumption (footnote 2) that the radiation is "ein denkbar ungeordnetster Prozeß":
+  $\bar E_\nu = \frac{L^3}{8\pi\nu^2}\,\varrho_\nu$
+"Ē_ν ist hierbei die mittlere Energie eines Resonators von der Eigenfrequenz ν (pro Schwingungskomponente), L die Lichtgeschwindigkeit, ν die Frequenz und ϱ_ν dν die Energie pro Volumeinheit desjenigen Teiles der Strahlung, dessen Schwingungszahl zwischen ν und ν + dν liegt."
+Footnote 2 p. 135 (the disorder assumption): Fourier series $Z=\sum_{\nu=1}^{\infty}A_\nu\sin(2\pi\nu\,t/T+\alpha_\nu)$ of one component of the electric force (here T is a long time, not temperature); the radiation is most disordered when $f(A_1,A_2\dots\alpha_1,\alpha_2\dots)=F_1(A_1)F_2(A_2)\dots f_1(\alpha_1)f_2(\alpha_2)\dots$ (independence of all amplitudes and phases). This is an assumption, not a result. MISPRINT in the words after the formula, p. 135: "Größen A bez. α von den Werten, welche die anderen Größen A bez. x besitzen": the second letter must be α (image enlarged).
+p. 136 [p136-a]: "Soll die Strahlungsenergie von der Frequenz ν nicht beständig im Ganzen weder vermindert noch vermehrt werden, so muß gelten:" 
+  $\frac{R}{N}T=\bar E=\bar E_\nu=\frac{L^3}{8\pi\nu^2}\varrho_\nu,\qquad \varrho_\nu=\frac{R}{N}\frac{8\pi\nu^2}{L^3}T.$
+Follows from [p134-a] and [p135-a]. Two polarisations are inside Planck's relation (factor 8π); Einstein counts no modes of the cavity.
+p. 136: "Diese als Bedingung des dynamischen Gleichgewichtes gefundene Beziehung entbehrt nicht nur der Übereinstimmung mit der Erfahrung, sondern sie besagt auch, daß in unserem Bilde von einer bestimmten Energieverteilung zwischen Äther und Materie nicht die Rede sein kann. Je weiter nämlich der Schwingungszahlenbereich der Resonatoren gewählt wird, desto größer wird die Strahlungsenergie des Raumes, und wir erhalten in der Grenze"
+  $\int_0^\infty \varrho_\nu\,d\nu=\frac{R}{N}\frac{8\pi}{L^3}T\int_0^\infty\nu^2\,d\nu=\infty.$
+Translation by the agent: "This relation, found as the condition of dynamical equilibrium, not only fails to agree with experience, it also says that in our picture there can be no question of a definite distribution of energy between aether and matter."
+Gap: needs resonators of all frequencies, and equipartition for each. No name of Rayleigh or Jeans anywhere on pp. 132-137.
+
+#### § 2, pp. 136-137: "Über die Plancksche Bestimmung der Elementarquanta."
+
+p. 136: "Wir wollen im folgenden zeigen, daß die von Hrn. Planck gegebene Bestimmung der Elementarquanta von der von ihm aufgestellten Theorie der „schwarzen Strahlung“ bis zu einem gewissen Grade unabhängig ist."
+p. 136, "Die allen bisherigen Erfahrungen genügende Plancksche Formel" (footnote: "M. Planck, Ann. d. Phys. 4. p. 561. 1901."):
+  $\varrho_\nu=\frac{\alpha\nu^3}{e^{\beta\nu/T}-1},\quad \alpha=6{,}10\cdot10^{-56},\quad\beta=4{,}866\cdot10^{-11}.$
+(No units printed. Own reading: CGS, s and K.)
+"Für große Werte von T/ν, d. h. für große Wellenlängen und Strahlungsdichten geht diese Formel in der Grenze in folgende über:" $\varrho_\nu=\frac{\alpha}{\beta}\nu^2T.$ Follows (e^x - 1 -> x).
+p. 137: agrees in form with § 1; equating coefficients:
+  $\frac{R}{N}\frac{8\pi}{L^3}=\frac{\alpha}{\beta},\qquad N=\frac{\beta}{\alpha}\frac{8\pi R}{L^3}=6{,}17\cdot10^{23},$
+"d. h. ein Atom Wasserstoff wiegt 1/N Gramm = 1,62 . 10^-24 g. Dies ist genau der von Hrn. Planck gefundene Wert, welcher mit den auf anderen Wegen gefundenen Werten für diese Größe befriedigend übereinstimmt."
+R and L are not given numerically here. Own recomputation: see check script. MISPRINT: with α = 6,10·10^-56 as printed, N = 6.17·10^22; the printed 6,17·10^23 needs α = 6,10·10^-57 (image enlarged; the exponent reads -56).
+p. 137: "Wir gelangen daher zu dem Schlusse: Je größer die Energiedichte und die Wellenlänge einer Strahlung ist, als um so brauchbarer erweisen sich die von uns benutzten theoretischen Grundlagen; für kleine Wellenlängen und kleine Strahlungsdichten aber versagen dieselben vollständig."
+p. 137: "Im folgenden soll die „schwarze Strahlung“ im Anschluß an die Erfahrung ohne Zugrundelegung eines Bildes über die Erzeugung und Ausbreitung der Strahlung betrachtet werden."
+
+### Part 2: §§ 3-6 (pp. 137-143 and top of p. 144), images n148-n155 (IMG)
+
+#### § 3, pp. 137-139: "Über die Entropie der Strahlung."
+p. 137: "Die folgende Betrachtung ist in einer berühmten Arbeit des Hrn. W. Wien enthalten und soll hier nur der Vollständigkeit halber Platz finden." (No page citation for Wien.)
+Premises: radiation of volume v; its observable properties are fixed by ρ(ν) for all ν. Footnote 1 p. 137: "Diese Annahme ist eine willkürliche. Man wird naturgemäß an dieser einfachsten Annahme so lange festhalten, als nicht das Experiment dazu zwingt, sie zu verlassen." Radiations of different frequency can be separated without work and heat, thus
+ [p137-a]  S = v ∫_0^∞ φ(ρ, ν) dν.
+p. 138: φ could be reduced to a function of one variable from adiabatic compression between mirrors; "Wir wollen jedoch hierauf nicht eintreten". Black radiation: entropy maximal at given energy:
+ [p138-a]  δ∫_0^∞ φ dν = 0 when δ∫_0^∞ ρ dν = 0;  [p138-b]  ∫_0^∞ (∂φ/∂ρ − λ) δρ dν = 0, λ independent of ν.
+so ∂φ/∂ρ is independent of ν. For v = 1 and temperature rise dT: dS = ∫(∂φ/∂ρ) dρ dν = (∂φ/∂ρ) dE; reversible, dE = heat, dS = dE/T.
+ [p138-c]  ∂φ/∂ρ = 1/T.  "Dies ist das Gesetz der schwarzen Strahlung."
+p. 139: φ follows from the radiation law by integration "mit Rücksicht darauf, daß φ für ρ = 0 verschwindet."
+Algebra: follows (Lagrange multiplier). E in dS = ... dE is the energy of unit volume.
+
+#### § 4, pp. 139-140: "Grenzgesetz für die Entropie der monochromatischen Strahlung bei geringer Strahlungsdichte."
+p. 139: "Aus den bisherigen Beobachtungen über die „schwarze Strahlung“ geht zwar hervor, daß das ursprünglich von Hrn. W. Wien für die „schwarze Strahlung“ aufgestellte Gesetz
+ [p139-a]  ρ = αν³ e^{−β ν/T}
+nicht genau gültig ist. Dasselbe wurde aber für große Werte von ν/T sehr vollkommen durch das Experiment bestätigt. Wir legen diese Formel unseren Rechnungen zugrunde, behalten aber im Sinne, daß unsere Resultate nur innerhalb gewisser Grenzen gelten."
+ [p139-b]  1/T = −(1/βν) lg(ρ/αν³)
+ [p139-c]  φ(ρ,ν) = −(ρ/βν){lg(ρ/αν³) − 1}
+Energy E between ν and ν+dν in volume v:
+ [p139-d]  S = v φ(ρ,ν) dν = −(E/βν){lg(E/(vαν³dν)) − 1}
+ [p139-e]  S − S0 = (E/βν) lg(v/v0).
+lg is the natural logarithm (own reading: follows from e^x in [p139-a]). All follow (sympy check).
+p. 139-140: "Diese Gleichung zeigt, daß die Entropie einer monochromatischen Strahlung von genügend kleiner Dichte nach dem gleichen Gesetze mit dem Volumen variiert wie die Entropie eines idealen Gases oder die einer verdünnten Lösung." To be read with "des von Hrn. Boltzmann in die Physik eingeführten Prinzips, nach welchem die Entropie eines Systems eine Funktion der Wahrscheinlichkeit seines Zustandes ist."
+
+#### § 5, pp. 140-142: "Molekulartheoretische Untersuchung der Abhängigkeit der Entropie von Gasen und verdünnten Lösungen vom Volumen."
+p. 140: the word "Wahrscheinlichkeit" is often used not as in probability theory: "Fälle gleicher Wahrscheinlichkeit" are fixed by hypothesis. "Ich will in einer besonderen Arbeit zeigen, daß man bei Betrachtungen über thermische Vorgänge mit der sogenannten „statistischen Wahrscheinlichkeit“ vollkommen auskommt und hoffe dadurch eine logische Schwierigkeit zu beseitigen, welche der Durchführung des Boltzmannschen Prinzips noch im Wege steht."
+Premises: "Wenn es einen Sinn hat, von der Wahrscheinlichkeit eines Zustandes eines Systems zu reden, wenn ferner jede Entropiezunahme als ein Übergang zu einem wahrscheinlicheren Zustande aufgefaßt werden kann", then S is a function of W; two non-interacting systems: S = S1 + S2 = φ(W), W = W1·W2 ("voneinander unabhängige Ereignisse").
+p. 141:  [p141-a]  φ(W) = C lg W + konst.;  C universal, "sie hat, wie aus der kinetischen Gastheorie folgt, den Wert R/N" (not derived here);
+ [p141-b]  S − S0 = (R/N) lg W, W "die relative Wahrscheinlichkeit".
+Gap: the functional equation needs continuity or monotonic φ (not stated).
+Special case: n "beweglicher Punkte" in v0; nothing assumed on their motion except that no part of space (and no direction) is preferred; so few that their action on each other is neglected. All n moved into the part v.
+p. 142: "Wie groß ist die Wahrscheinlichkeit dafür, daß sich in einem zufällig herausgegriffenen Zeitmoment alle n in einem gegebenen Volumen v0 unabhängig voneinander beweglichen Punkte (zufällig) in dem Volumen v befinden?" ("statistische Wahrscheinlichkeit")
+ [p142-a]  W = (v/v0)^n;   [p142-b]  S − S0 = R (n/N) lg(v/v0).
+Footnote 1 p. 142: −d(E − TS) = p dv = T dS = R (n/N) dv/v, so pv = R (n/N) T.
+p. 142: "keine Voraussetzung über das Gesetz zu machen braucht, nachdem sich die Moleküle bewegen" (print: "nachdem").
+
+#### § 6, pp. 142-144: "Interpretation ... nach dem Boltzmannschen Prinzip."
+p. 142:  [p142-c]  S − S0 = (R/N) lg[(v/v0)^{(N/R)(E/βν)}]
+p. 143: compare with S − S0 = (R/N) lg W: "Ist monochromatische Strahlung von der Frequenz ν und der Energie E in das Volumen v0 (durch spiegelnde Wände) eingeschlossen, so ist die Wahrscheinlichkeit dafür, daß sich in einem beliebig herausgegriffenen Zeitmoment die ganze Strahlungsenergie in dem Teilvolumen v des Volumens v0 befindet:"
+ [p143-a]  W = (v/v0)^{(N/R)(E/βν)}.
+THE CENTRAL SENTENCE, p. 143, in full: "Hieraus schließen wir weiter: Monochromatische Strahlung von geringer Dichte (innerhalb des Gültigkeitsbereiches der Wienschen Strahlungsformel) verhält sich in wärmetheoretischer Beziehung so, wie wenn sie aus voneinander unabhängigen Energiequanten von der Größe Rβν/N bestünde."
+Translation by the agent: "From this we conclude further: monochromatic radiation of low density (within the range of validity of Wien's radiation formula) behaves in heat-theoretic respect as if it consisted of mutually independent energy quanta of magnitude Rβν/N."
+p. 143 [p143-b]: mean quantum of black radiation, using Wien's law over 0 to ∞:
+ ∫αν³e^{−βν/T}dν / ∫(N/Rβν)αν³e^{−βν/T}dν = 3 (R/N) T,
+against (3/2)(R/N)T for the mean kinetic energy of the centre of mass of a molecule. Follows (6T⁴/β⁴ over 2T³/β³). Note: the integral uses Wien's law also where the paper says it is not exact.
+pp. 143-144: "Wenn sich nun monochromatische Strahlung (von hinreichend kleiner Dichte) bezüglich der Abhängigkeit der Entropie vom Volumen wie ein diskontinuierliches Medium verhält, welches aus Energiequanten von der Größe Rβν/N besteht, so liegt es nahe, zu untersuchen, ob auch die Gesetze der Erzeugung und Verwandlung des Lichtes so beschaffen sind, wie wenn das Licht aus derartigen Energiequanten bestünde."
+Translation by the agent: "... it is natural to examine whether the laws of production and transformation of light are also such as if light consisted of such energy quanta."
+This sentence is the step from §§ 3-6 (a result on entropy) to §§ 7-9 (a hypothesis on emission and absorption). It is not a deduction.
+
+### Part 3: §§ 7-9 (pp. 144-148), images n155-n159 (IMG)
+
+#### § 7, pp. 144-145: "Über die Stokessche Regel."
+p. 144: assume exciting and emitted light consist of quanta (R/N)βν. "Jedes erzeugende Energiequant von der Frequenz ν1 wird absorbiert und gibt — wenigstens bei genügend kleiner Verteilungsdichte der erzeugenden Energiequanten — für sich allein Anlaß zur Entstehung eines Lichtquants von der Frequenz ν2" (perhaps also ν3, ν4 and heat). If the substance is not a lasting source of energy:
+ [p144-a]  (R/N)βν2 ≤ (R/N)βν1;  ν2 ≤ ν1.  "Dies ist die bekannte Stokessche Regel."
+Stokes is not cited by paper. MISPRINT, p. 144: "es muß also die Bezeichnung gelten" before the inequality; the sense is "Beziehung" (image enlarged).
+Second prediction, p. 144: at weak illumination the quantity of light produced is proportional to the exciting intensity; "Insbesondere wird es keine untere Grenze für die Intensität des erregenden Lichtes geben, unterhalb welcher das Licht unfähig wäre, lichterregend zu wirken."
+p. 145: deviations are conceivable (1) if so many quanta per unit volume are converted that one emitted quantum gets energy from several; (2) if the light is not like black radiation in Wien's range. "eine „nicht Wiensche Strahlung“" may behave otherwise even when very dilute.
+The word "Lichtquant" occurs first on p. 144 (machine-text search of the whole issue, n143-n159). A third form, "Lichtenergiequant", stands on pp. 147-148.
+
+#### § 8, pp. 145-147: "Über die Erzeugung von Kathodenstrahlen durch Belichtung fester Körper."
+p. 145: the usual continuous view "findet bei dem Versuch, die lichtelektrischen Erscheinungen zu erklären, besonders große Schwierigkeiten, welche in einer bahnbrechenden Arbeit von Hrn. Lenard dargelegt sind." Footnote: "P. Lenard, Ann. d. Phys. 8. p. 169 u. 170. 1902."
+Model: quanta enter the surface layer. "Die einfachste Vorstellung ist die, daß ein Lichtquant seine ganze Energie an ein einziges Elektron abgibt; wir wollen annehmen, daß dies vorkomme." Electrons may also take only a part; an electron from inside loses energy on the way; each does a work P, characteristic of the body, to leave it. p. 146: maximum normal velocity for electrons excited at the surface, normal to it:
+ [p146-a]  kinetic energy = (R/N)βν − P.
+Body at positive potential Π, surrounded by conductors at potential zero, Π just able to stop the loss of charge:
+ [p146-b]  Π ε = (R/N)βν − P   (ε "die elektrische Masse des Elektrons")
+ [p146-c]  Π E = Rβν − P'      (E charge of a gram equivalent of a univalent ion; P' "das Potential dieser Menge negativer Elektrizität in bezug auf den Körper").
+Footnote 1 p. 146: if the electron must first be freed from a neutral molecule, P' is a sum of two terms.
+p. 146: "Setzt man E = 9,6 . 10^3, so ist Π . 10^-8 das Potential in Volts" (electromagnetic units, own reading).
+Number: P' = 0, ν = 1,03·10^15 ("Grenze des Sonnenspektrums nach dem Ultraviolett hin"), β = 4,866·10^-11. Print: "Wir erhalten Π . 10^7 = 4,3 Volt". MISPRINT: by his own rule it is Π·10^-8 = 4,3 V (own value 4.34 V, with R = 8.31e7, not printed). "welches Resultat der Größenordnung nach mit den Resultaten von Hrn. Lenard übereinstimmt." Footnote 2: "P. Lenard, Ann. d. Phys. 8. p. 165 u. 184. Taf. I, Fig. 2. 1902."
+p. 146: "Ist die abgeleitete Formel richtig, so muß Π, als Funktion der Frequenz des erregenden Lichtes in kartesischen Koordinaten dargestellt, eine Gerade sein, deren Neigung von der Natur der untersuchten Substanz unabhängig ist."
+Own algebra: slope dΠ/dν = Rβ/(Nε) = h/e.
+p. 147: "Mit den von Hrn. Lenard beobachteten Eigenschaften der lichtelektrischen Wirkung steht unsere Auffassung, soweit ich sehe, nicht im Widerspruch." Consequences: velocity distribution independent of the intensity; number of electrons proportional to the intensity (footnote 1: "P. Lenard, l. c. p. 150 und p. 166—168.").
+If no quantum gives all its energy to one electron:  [p147-a]  ΠE + P' ≤ Rβν.
+Cathodoluminescence, the inverse:  [p147-b]  ΠE + P' ≥ Rβν.
+p. 147: "Bei den von Hrn. Lenard untersuchten Substanzen ist PE stets bedeutend größer als Rβν, da die Spannung, welche die Kathodenstrahlen durchlaufen haben müssen, um eben sichtbares Licht erzeugen zu können, in einigen Fällen einige Hundert, in anderen Tausende von Volts beträgt." MISPRINT: "PE" must be "ΠE" (the sentence speaks of the voltage). Footnote 2: "P. Lenard, Ann. d. Phys. 12. p. 469. 1903." Hence one electron's energy makes many quanta.
+Cited page opened (IMG): Ann. 12, p. 469, Table XXV (heads "Nr. | Substanz | C | v0"): threshold v0: 1 CaS,Bi,Na2S2O3 300 V; 2 CaS,Mn,Na2S2O3 1000; 3 CaS,Cu,Na2SO4 1170; 4 CaS,Cu 1900; 5 SrS,Bi,Na2SO4 2500; 6 ZnS Henry 1700; 7 Uranglas 5800; 8 Thüringer Glas ca. 6000; 9 Pentadecylparatolylketon ca. 4000. Matches "einige Hundert ... Tausende".
+
+#### § 9, pp. 147-148: "Über die Ionisierung der Gase durch ultraviolettes Licht."
+Assumption: one absorbed quantum ionises one molecule. J = (theoretical) work of ionisation per gram equivalent:
+ [p148-a]  Rβν ≥ J.
+"Nach Messungen Lenards ist aber die größte wirksame Wellenlänge für Luft ca. 1,9 . 10^-5 cm, also" [p148-b] Rβν = 6,4·10^12 Erg ≥ J. (No citation printed.) Own: 6.385e12 erg with c = 3e10 (not printed).
+"Nach J. Stark ist die kleinste gemessene Ionisierungsspannung (an Platinanoden) für Luft ca. 10 Volt." Upper limit J 9,6·10^12, "nahezu gleich der eben gefundenen". Footnote 1: "J. Stark, Die Elektrizität in Gasen p. 57. Leipzig 1902." Footnote 2: "Im Gasinnern ist die Ionisierungsspannung für negative Ionen allerdings fünfmal größer." Own: 10 V·9.6e3 = 9.6e12 erg; ratio 9.6/6.4 = 1.5. Footnote 2 says that inside the gas the voltage is five times larger, so the agreement depends on the choice of the electrode value.
+p. 148: a consequence "deren Prüfung durch das Experiment mir von großer Wichtigkeit zu sein scheint": if each absorbed quantum ionises one molecule, then for the absorbed light quantity L and the number j of ionised gram molecules
+ [p148-c]  j = L/(Rβν),
+"für jedes Gas ..., welches (bei der betreffenden Frequenz) keine merkliche nicht von Ionisation begleitete Absorption aufweist." (Here L is a quantity of light, not the speed of light of § 1.)
+End, p. 148: "Bern, den 17. März 1905." / "(Eingegangen 18. März 1905.)"
+
+### Part 4: Lenard 1902, Ann. d. Phys. (4) 8, pp. 149-198
+
+Scan https://archive.org/details/sim_annalen-der-physik_1902_8_1 ; image K = page + 9 (tested: n158 = p. 149). Signed "Kiel, Mitte März 1902." (p. 198); "(Eingegangen 17. März 1902.)" (p. 198); issue "Ausgegeben am 29. April 1902" (cover, n0). Plate Taf. I at n243-n244.
+Pages read on the image (IMG): 149, 150, 162-170, 175, 176, 184, 198, plate. All other pages: not opened as images.
+
+#### Words
+Lenard calls the emitted particles "negative Elektricitätsquanten" / "Quanten". In Lenard's text "Quantum" is a quantum of electricity, never of light.
+
+#### Symbols of Lenard
+
+| Printed | Words of the print | Unit | Page |
+|---|---|---|---|
+| U, E | illuminated plate; counter plate | | 163 |
+| X | Potentialdifferenz zwischen U und E | Volt | 162-163 |
+| U(X) | von U entweichende Elektricitätsmenge | fraction of U(+∞) in Tables VIII, IX | 162-163 |
+| Y(X) | effect freed from reflected light | | 163-164 |
+| α | reflected fraction U(−∞) | | 164 |
+| P | velocity given in volts („P-Volt“) | Volt | 164 |
+| K, s, σ, ϱ | retarding force near the surface, distance from the surface, reach of the force, a molecular length | Volt/cm; cm | 175 |
+| Π | velocity decrease the quanta suffer from K; Π = ∫_ϱ^∞ K ds | Volt | 175 |
+| F(P) | number of quanta with inner velocity above „P“ | | 175 |
+| S | distance UE | cm | 176 |
+| ε/μ | charge to mass of a quantum | 10^7 C.G.S. (rounded) | 184 |
+| Quantum | a quantum of negative electricity | | 149-150 |
+
+p. 175: "Die nach Passiren des Kraftfeldes K bleibenden, direct messbaren Anfangsgeschwindigkeiten (23) nennen wir äussere Anfangsgeschwindigkeiten; dieselben um Π Volt vergrössert nennen wir innere Geschwindigkeiten." p. 176: for retarding X, Y(−X) = F(Π + X); without outer force Y(±0) = F(Π). So the data give the outer distribution; the inner one needs Π, for which p. 184 gives only a small bound (more than about 0,1 or 0,2 Volt).
+Clash: Lenard's Π, P, α and E are not Einstein's. Einstein's Π is the potential on the body that stops the loss; his P is a work; his α is a radiation constant.
+
+#### Measured finding (the four items)
+(a) Measurement equation. Illuminated plate U (here soot from turpentine oil), counter plate E; X potential difference; U(X) charge leaving U. Correction for reflected light (p. 164):
+ (1) Y(X) = [U(X) + U(−X)·α]/(1 − α²), α = U(−∞) reflected fraction.
+p. 164: Y(−P) "die Relativzahl derjenigen Quanten ..., welche mit grösserer Geschwindigkeit als „P“ die belichtete Oberfläche verlassen"; only the component normal to the surface. Footnote 2: „P-Volt“ = sqrt(2·10^8 P ε/μ) cm/sec. p. 184, footnote 2: ε/μ set "rund gleich 10^7 C.G.S."
+(b) Data.
+Tabelle VIII (p. 162), "Kohlebogenlicht (33,6 cm von der Glimmerblende)"; column heads "Potentialdiff. zwischen U und E, X" (Volt) | "Von U entweichende Elektricitätsmenge U":
++∞ | +1,00; −0,90 | +0,00913; −1,00 | +0,00331; −1,10 | +0,000189; −1,20 | −0,00138; −1,30 | −0,00383; −1,45 | −0,00439; −1,65 | −0,00553; −1,75 | −0,00598; −2,50 | −0,00609.
+Tabelle IX (p. 162), "Zinkbogenlicht (33,6 cm von der Glimmerblende)", same heads:
++∞ | +1,00; −0,60 | +0,0153; −0,70 | +0,00582; −0,825 | +0,00172; −0,91 | −0,000136; −1,12 | −0,00312; −1,33 | −0,00378; −1,6 | −0,00426; −2,5 | −0,00463.
+(+∞ means 20, 50 or 100 V, with a correction for conduction, footnote 1.)
+Tabelle X (p. 167), "Nullpunkte bei verschiedener Lichtintensität. Abstand UE = 5 mm." Heads: "Lichtquelle (und Stromstärke in derselben) | Entfernung Lichtquelle-Glimmerdiaphragma (cm) | Gesamtwirk. U(+∞), als Maass für die mittlere Lichtintensität (10^-10 Coul./sec) | X(U=0) (Volt) | X(E=0) (Volt) | Bemerkungen"
+Kohlebogen: 28 A, 33,6, 2,76, —, −1,07 | 28, 33,6, 2,76, −1,10, −1,05 ("Neue Kohlen in der Bogenlampe") | 20, 33,6, 1,74, −1,12, — ("Entspr. Tab. VIII und Fig. 2") | 28, 68, 0,317, −1,10, — | 28, 68, 0,317, −1,10, — ("14 Tage Zeitraum zwisch. d. beid. Vers.") | 8, 33,6, 0,041, —, −1,06.
+Zinkbogen (all 27 A): 33,6, 21,8, −0,85, −0,85 | 33,6, 21,8, —, −0,87 | 33,6, 21,8, −0,88, −0,86 ("Verschiedene Elektrometer- und Batterieschaltungen") | 33,6, 21,8, −0,89, — ("Entspr. Tab. IX und Fig. 2") | 87,9, 3,19, −0,86, — | 87,9, 3,19, −0,89, — ("14 Tage ...").
+Zinkfunken: 17,4, 2,86, −1,00, −0,97.
+Tabelle XVIII (p. 184), carbon-arc light, from the large originals of Taf. I, Fig. 2. Head "Quantenzahl bei C | Pt | Al"; rows "Entweichend mit normalen Geschwindigkeitscomponenten zwischen (10^7 cm/sec)": 12 and 8: 0,000 | 0,000 | 0,004; 8 and 4: 0,049 | 0,155 | 0,151; 4 and 0: 0,67 | 0,65 | 0,49. "Nur bei Mitwirkung äusserer Kraft entweichend": 0,28 | 0,21 | 0,35. "Gesamtzahl": 1,00 | 1,00 | 1,00.
+Fig. 2 of Taf. I: Y against volt for "Kohle (Russ)", "Platin", "Aluminium"; the three left branches go to zero near 2 to 3 V retarding (read from the plate; bound, not a measured number).
+Other data: p. 165 "Geschwindigkeiten über „2 Volt“ in unseren Versuchen allerdings kaum irgendwie merklich vertreten erscheinen", and "eine bestimmte, grösste vorkommende Anfangsgeschwindigkeit nicht angebbar ist". p. 170: "„3 Volt“ (= 8 . 10^7 cm/sec) bei Aluminium". Table XI (p. 169), polarised zinc-spark light, UE = 10 mm: A (parallel to U) X(E=0) −0,95 V, E(+100 V) 0,16·10^-10 C/s; B (45°) −1,0 V, 0,17·10^-10.
+(c) Inference. p. 167: "jedoch nicht die mindeste Abhängigkeit ... von der Lichtintensität"; intensity of carbon arc varied about 70:1, X(E=0) changed by less than 1 Proc. p. 168: the number of electrons faster than 1,06 V (0,0057 of all) rises by less than 5 % for 70-fold intensity; with aluminium plates, intensity about 1000:1, no noticeable change of the zero point. p. 168: different kinds of light give different initial velocities (zinc arc fewer fast ones than carbon arc, on soot).
+(d) Uncertainty. Author: "nicht um 1 Proc." (p. 167); hundredths of a volt partly by interpolation (p. 166); differences X(U=0) vs X(E=0) ascribed to leakage. No frequency of any source is measured in the pages read; arcs and sparks are not monochromatic.
+Modern difference: not applicable (no constant is derived).
+
+#### Internal check
+Table XVIII, Pt column: 0,000 + 0,155 + 0,65 + 0,21 = 1,015, printed "1,00". Rounding can explain at most 0.011. C gives 0.999, Al 0.995. A misprint or an inconsistency of the print in the Pt column (image enlarged and compared). Footnote 3 on the 0,67/0,65/0,49 row concerns rough surfaces, not the sum.
+Table VIII/IX zero by linear interpolation: −1.11 V and −0.90 V, against Table X −1,05 to −1,12 (carbon) and −0,85 to −0,89 (zinc).
+
+#### Lenard's own reading of the result (Einstein does not report it)
+p. 150: independence of intensity "legt die Vorstellung nahe, dass das Licht bei dem Vorgange der Ausstrahlung nur eine auslösende Rolle spiele für Bewegungen, welche dann dauernd in voller Geschwindigkeit innerhalb der Körperatome vorhanden sein müssten (28)."
+p. 169 (§ 28) - p. 170: with simple resonance the excess energy "müsste also mit der Lichtintensität steigen. Da wir aber ... dies nicht zutreffend fanden (25), folgt, dass die Annahme einfacher Resonanzbewegungen den Erscheinungen nicht genügt." There remain more complicated motions, or "die bis auf weiteres näher scheinende Vorstellung, dass die Anfangsgeschwindigkeiten der ausgestrahlten Quanten überhaupt nicht der Lichtenergie entstammen, sondern innerhalb der Atome schon vor der Belichtung vorhandenen heftigen Bewegungen, sodass die Resonanzbewegungen nur eine auslösende Rolle spielen." Also: 3 V cannot come from half a light oscillation of ordinary intensity. These are the "difficulties" of pp. 169-170 that Einstein cites.
+
+## 5. Chain of each main result
+
+### R3 (infinite energy; N)
+1. Kinetic theory: each linear oscillation of a bound electron has mean energy (R/N)T [p134-a, p. 134]. Premise: equipartition; assumed from gas theory (proofs: chapter 35).
+2. Planck: Ē_ν = L³ρ_ν/(8πν²) [p135-a], under the disorder assumption (footnote 2, p. 135). Input, not derived in the paper.
+3. Both Ē are the same: ρ_ν = (R/N)(8πν²/L³)T [p136-a].
+4. ∫0^∞ diverges. Needs resonators of all frequencies.
+5. N: Planck's formula → (α/β)ν²T; equate coefficients [p. 137].
+Gaps: step 2 is from another paper; step 1 applies statistical equilibrium with the gas to a resonator that also radiates. A PhD reader can check steps 3-5 at once. A modern proof adds: count of the cavity modes, 8πν²/c³ per volume and frequency (two polarisations), times kT per mode (classical canonical ensemble); the sum over modes diverges. See task `modes` for the count of 1905.
+
+### R4 (volume dependence)
+1. ρ(ν) fixes all observable properties (assumption, footnote 1 p. 137).
+2. Frequencies separable without work or heat → S = v∫φ(ρ,ν)dν.
+3. Maximum of S at fixed energy → ∂φ/∂ρ independent of ν; dE = T dS → ∂φ/∂ρ = 1/T.
+4. Wien's law (limit, large ν/T) → φ, with φ(0) = 0.
+5. Fixed E, ν, dν; v0 → v: S − S0 = (E/βν) lg(v/v0).
+6. Boltzmann's principle in Einstein's form S − S0 = (R/N) lg W (assumptions: independent systems have product probabilities; C = R/N from gas theory).
+7. Independent points: W = (v/v0)^n.
+8. Compare 5-6 with 7: W = (v/v0)^{(N/R)(E/βν)}; so n = E/(Rβν/N).
+Gaps: (a) step 6 applied to radiation: the thermodynamic entropy of a state with all energy in v is read as the probability of a spontaneous fluctuation; (b) the state in v is not the result of a physical compression (compression by mirrors changes ν; the paper keeps ν fixed); (c) n need not be an integer; (d) the independence of the quanta is read from the form of W, not shown; volume elements are independent (additivity of S in v). The algebra of steps 3-5 and 8 passes a sympy check.
+What follows: in Wien's range, the volume dependence of the entropy equals that of n = E/hν independent points. What does not follow: that the radiation consists of localised particles, or anything outside Wien's range.
+Exact modern statement (modern, not from the source): for thermal radiation in a band with M modes and mean occupation n̄, the number of quanta is negative binomial; for n̄ → 0 with M n̄ fixed it tends to a Poisson distribution. Given n, and for a part volume v much larger than λ³, each quantum is in v with probability v/v0, independently; P(all in v) = (v/v0)^n. A proof needs: canonical state of the quantised field, the Bose count over modes, the limit, and localised wave packets in a band. The script checks only the first limit, numerically.
+
+### R5 (predictions)
+Premise for all: emission and absorption act as if light consisted of quanta (new assumption, pp. 143-144).
+- Stokes: one quantum in, energy conserved, ν2 ≤ ν1. Also yield proportional to intensity, no lower threshold.
+- Photoelectric: one quantum → one electron; work P; Πε = (R/N)βν − P. So Π is linear in ν with slope h/e, independent of the substance and the intensity; electron number proportional to intensity.
+- Ionisation: Rβν ≥ J; j = L/(Rβν).
+Checkable by any physics reader. These are derivations of predictions, not measured findings.
+
+## 6. Inputs from other persons
+
+| Input | From | Citation as printed | Opened |
+|---|---|---|---|
+| Equal mean energies of molecules and electrons (footnote remark) | Drude | none | no |
+| Ē_ν = L³ρ_ν/(8πν²) | Planck | "M. Planck, Ann. d. Phys. 1. p. 99. 1900." | no (chapter 33/34 reports) |
+| Radiation formula, α, β | Planck | "M. Planck, Ann. d. Phys. 4. p. 561. 1901." | not by this task; ch34 reports give h = 6,55·10^-27, k = 1,346·10^-16 |
+| Argument of § 3 | W. Wien | "in einer berühmten Arbeit" (no page) | no |
+| ρ = αν³e^{−βν/T} | W. Wien | none | no |
+| Principle S = f(W) | Boltzmann | none | no |
+| Difficulties and data of the photoeffect | Lenard | Ann. 8, p. 169 u. 170; p. 165 u. 184, Taf. I Fig. 2; p. 150, p. 166-168 | yes, IMG |
+| Voltages for cathodoluminescence | Lenard | Ann. 12, p. 469, 1903 | yes, IMG |
+| Longest active wavelength for air 1,9·10^-5 cm | Lenard | none printed | no |
+| Ionisation voltage of air ca. 10 V | J. Stark | "Die Elektrizität in Gasen p. 57. Leipzig 1902." | no |
+| Stokes's rule | Stokes | none | no |
+
+## 7. Step 5 rows
+
+- **P4:** confirmed (title, Ann. 17, pp. 132-148, dates; pages now IMG). Addition: issued 9 June 1905.
+- **E:Einstein:R3:** formula of § 1 confirmed on the image (p. 136). N = 6,17·10^23 confirmed (p. 137). Heading of § 2 and "Dies ist genau der von Hrn. Planck gefundene Wert" confirmed. Corrected: "without Planck's theory" → the print says "bis zu einem gewissen Grade unabhängig" (p. 136).
+- **E:Einstein:R4:** formula confirmed (p. 139; printed with v, v0, lg). The quoted sentence is on p. 143; corrected: restore the parenthesis on Wien's range and "so, wie wenn". "Rβ/N = h" is a modern identification. "A statement about entropy, not a theory of light": correct for §§ 3-6; the introduction (p. 133) and §§ 7-9 do put forward an assumption about light.
+- **E:Einstein:R5:** equation confirmed (p. 146), with a second molar form ΠE = Rβν − P'. Linear and intensity-independent: confirmed (pp. 146-147). Stokes (p. 144) and Lenard citations (p. 145: "p. 169 u. 170") confirmed. "Order of magnitude only": confirmed (p. 146). "The linear law was measured after 1911": not testable by this task (nothing after 1911 opened).
+- **EVIDENCE line 2272, item 13:** confirmed that § 1 has the law with the factor 8π and the infinite total. Refine: no mode count; it is equipartition plus Planck's resonator relation.
+
+## 8. Ledger entries
+
+All translations in the ledger are by the agent.
+
+### L36-Q01
+- claim: Einstein signed the paper at Bern on 17 March 1905, and the Annalen received it on 18 March 1905.
+- class: date
+- source: Einstein, Über einen die Erzeugung ... Gesichtspunkt, Ann. d. Phys. (4) 17, 1905, p. 148; first printing.
+- type: D
+- quote: "Bern, den 17. März 1905." / "(Eingegangen 18. März 1905.)"
+- translation: "Bern, 17 March 1905." / "(Received 18 March 1905.)"
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_1, n159, IMG
+- limits: none
+
+### L36-Q02
+- claim: The issue with the paper was published on 9 June 1905.
+- class: date
+- source: Annalen der Physik (4) 17, Heft 1, 1905, cover.
+- type: D
+- quote: "(Ausgegeben am 9. Juni 1905.)"
+- translation: "(Issued 9 June 1905.)"
+- edition opened: same, n0 and n8, IMG
+- limits: the publisher's printed date.
+
+### L36-Q03
+- claim: Einstein put forward the assumption that light energy consists of a finite number of localised energy quanta.
+- class: content of a paper
+- source: as L36-Q01, p. 133.
+- type: D
+- quote: "es besteht dieselbe aus einer endlichen Zahl von in Raumpunkten lokalisierten Energiequanten, welche sich bewegen, ohne sich zu teilen und nur als Ganze absorbiert und erzeugt werden können."
+- translation: "it consists of a finite number of energy quanta localised at points of space, which move without dividing and can be absorbed and produced only as wholes."
+- edition opened: same, n144, IMG
+- limits: stated as an assumption ("Nach der hier ins Auge zu fassenden Annahme").
+
+### L36-Q04
+- claim: Einstein expected the wave theory to remain the description of purely optical phenomena.
+- class: quote
+- source: as L36-Q01, p. 132.
+- type: D
+- quote: "und wird wohl nie durch eine andere Theorie ersetzt werden."
+- translation: "and will probably never be replaced by another theory."
+- edition opened: same, n143, IMG
+- limits: none
+
+### L36-Q05
+- claim: Einstein stated that classical resonators and radiation give no definite share of energy between aether and matter and an infinite total.
+- class: content of a paper
+- source: as L36-Q01, p. 136.
+- type: D
+- quote: "daß in unserem Bilde von einer bestimmten Energieverteilung zwischen Äther und Materie nicht die Rede sein kann."
+- translation: "that in our picture there can be no question of a definite distribution of energy between aether and matter."
+- edition opened: same, n147, IMG
+- limits: Rayleigh (issues of 13 April and 18 May 1905) and Jeans (27 April 1905) state the difficulty too (task `modes`, IMG); no priority claimed in either direction.
+
+### L36-Q06
+- claim: Einstein credited the resonator equilibrium relation to Planck.
+- class: use of work
+- source: as L36-Q01, p. 135.
+- type: D
+- quote: "Hr. Planck hat für diesen Fall die Bedingung des dynamischen Gleichgewichtes abgeleitet"
+- translation: "Mr. Planck has derived the condition of dynamical equilibrium for this case"
+- edition opened: same, n146, IMG
+- limits: a citation, not a meeting.
+
+### L36-Q07
+- claim: Einstein obtained Planck's value of N from the long-wave limit and called it independent of Planck's theory only to a certain degree.
+- class: content of a paper
+- source: as L36-Q01, pp. 136-137.
+- type: D
+- quote: "bis zu einem gewissen Grade unabhängig ist."
+- translation: "is independent to a certain degree."
+- edition opened: same, n147-n148, IMG
+- limits: the printed α is 10 times too large.
+
+### L36-Q08
+- claim: Einstein announced a separate work on the "statistical probability" in Boltzmann's principle.
+- class: quote
+- source: as L36-Q01, p. 140.
+- type: D
+- quote: "Ich will in einer besonderen Arbeit zeigen, daß man bei Betrachtungen über thermische Vorgänge mit der sogenannten „statistischen Wahrscheinlichkeit“ vollkommen auskommt"
+- translation: "I shall show in a separate work that in considerations on thermal processes the so-called 'statistical probability' is fully sufficient"
+- edition opened: same, n151, IMG
+- limits: whether and where it appeared was not tested.
+
+### L36-Q09
+- claim: Einstein concluded that dilute monochromatic radiation in Wien's range behaves thermodynamically as if it consisted of independent quanta Rβν/N.
+- class: content of a paper
+- source: as L36-Q01, p. 143.
+- type: D
+- quote: "Monochromatische Strahlung von geringer Dichte (innerhalb des Gültigkeitsbereiches der Wienschen Strahlungsformel) verhält sich in wärmetheoretischer Beziehung so, wie wenn sie aus voneinander unabhängigen Energiequanten von der Größe Rβν/N bestünde."
+- translation: "Monochromatic radiation of low density (within the range of validity of Wien's radiation formula) behaves in heat-theoretic respect as if it consisted of mutually independent energy quanta of magnitude Rβν/N."
+- edition opened: same, n154, IMG
+- limits: range of Wien's law only.
+
+### L36-Q10
+- claim: Einstein called Lenard's 1902 paper pioneering and pointed to the difficulties it sets out for the continuous theory.
+- class: judgement in print
+- source: as L36-Q01, p. 145.
+- type: D
+- quote: "besonders große Schwierigkeiten, welche in einer bahnbrechenden Arbeit von Hrn. Lenard dargelegt sind."
+- translation: "especially great difficulties, which are set out in a pioneering work of Mr. Lenard."
+- edition opened: same, n156, IMG
+- limits: one direction only; not a tie.
+
+### L36-Q11
+- claim: Einstein predicted a stopping potential linear in frequency with a slope that does not depend on the substance.
+- class: content of a paper
+- source: as L36-Q01, p. 146.
+- type: D
+- quote: "so muß Π, als Funktion der Frequenz des erregenden Lichtes in kartesischen Koordinaten dargestellt, eine Gerade sein, deren Neigung von der Natur der untersuchten Substanz unabhängig ist."
+- translation: "Π, plotted against the frequency of the exciting light in Cartesian coordinates, must be a straight line whose slope is independent of the nature of the substance."
+- edition opened: same, n157, IMG
+- limits: a prediction; no datum of 1905 tests it.
+
+### L36-Q12
+- claim: Einstein compared one computed potential with Lenard's results as to order of magnitude.
+- class: use of work
+- source: as L36-Q01, p. 146.
+- type: D
+- quote: "welches Resultat der Größenordnung nach mit den Resultaten von Hrn. Lenard übereinstimmt."
+- translation: "a result that agrees in order of magnitude with the results of Mr. Lenard."
+- edition opened: same, n157, IMG
+- limits: the frequency is that of the solar ultraviolet limit, not Lenard's sources.
+
+### L36-Q13
+- claim: Einstein named the test of the ionisation yield relation as of great importance.
+- class: quote
+- source: as L36-Q01, p. 148.
+- type: D
+- quote: "deren Prüfung durch das Experiment mir von großer Wichtigkeit zu sein scheint."
+- translation: "whose test by experiment seems to me of great importance."
+- edition opened: same, n159, IMG
+- limits: none
+
+### L36-Q14
+- claim: Lenard measured that the initial velocities of the emitted electrons do not depend on the light intensity.
+- class: content of a paper
+- source: P. Lenard, Ueber die lichtelektrische Wirkung, Ann. d. Phys. (4) 8, 1902, p. 167; first printing.
+- type: D
+- quote: "jedoch nicht die mindeste Abhängigkeit der einen oder der anderen dieser Grössen von der Lichtintensität."
+- translation: "but not the least dependence of either of these quantities on the light intensity."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1902_8_1, n176, IMG
+- limits: Table X; author's bound 1 per cent.
+
+### L36-Q15
+- claim: Lenard preferred the view that the electrons' velocities come from motions inside the atoms and that light only triggers their release.
+- class: content of a paper
+- source: as L36-Q14, p. 170.
+- type: D
+- quote: "dass die Anfangsgeschwindigkeiten der ausgestrahlten Quanten überhaupt nicht der Lichtenergie entstammen"
+- translation: "that the initial velocities of the emitted quanta do not come from the light energy at all"
+- edition opened: same, n179, IMG
+- limits: Lenard calls it the view that "for the present" seems nearer.
+
+### L36-Q16
+- claim: Lenard's paper was signed at Kiel in mid-March 1902, received on 17 March 1902 and issued on 29 April 1902.
+- class: date
+- source: as L36-Q14, p. 198 and cover.
+- type: D
+- quote: "Kiel, Mitte März 1902." / "(Eingegangen 17. März 1902.)" / "(Ausgegeben am 29. April 1902.)"
+- translation: "Kiel, mid-March 1902." / "(Received 17 March 1902.)" / "(Issued 29 April 1902.)"
+- edition opened: same, n207 and n0, IMG
+- limits: none
+
+### L36-Q17
+- claim: Einstein presented the argument of § 3 as taken from W. Wien.
+- class: use of work
+- source: as L36-Q01, p. 137.
+- type: D
+- quote: "Die folgende Betrachtung ist in einer berühmten Arbeit des Hrn. W. Wien enthalten und soll hier nur der Vollständigkeit halber Platz finden."
+- translation: "The following consideration is contained in a famous work of Mr. W. Wien and shall find a place here only for completeness."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_1, n148, IMG
+- limits: a citation, not a meeting; no title or page of Wien is printed.
+
+### L36-Q18
+- claim: Einstein named Boltzmann as the man who introduced into physics the principle that entropy is a function of probability.
+- class: use of work
+- source: as L36-Q01, p. 139-140.
+- type: D
+- quote: "des von Hrn. Boltzmann in die Physik eingeführten Prinzips, nach welchem die Entropie eines Systems eine Funktion der Wahrscheinlichkeit seines Zustandes ist."
+- translation: "of the principle introduced into physics by Mr. Boltzmann, by which the entropy of a system is a function of the probability of its state."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_1, n150-n151, IMG
+- limits: a citation, not a meeting; no work of Boltzmann is cited.
+
+### L36-Q19
+- claim: Einstein stated that Drude used the equality of the mean kinetic energies of molecules and electrons for the conductivity ratio of metals.
+- class: use of work
+- source: as L36-Q01, p. 133, footnote 1.
+- type: D
+- quote: "Mit Hilfe letzterer Voraussetzung hat Hr. Drude bekanntlich das Verhältnis von thermischem und elektrischem Leitungsvermögen der Metalle auf theoretischem Wege abgeleitet."
+- translation: "With the help of the latter assumption Mr. Drude has, as is known, derived theoretically the ratio of the thermal and electrical conductivities of metals."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_1, n144, IMG
+- limits: a citation, not a meeting; no work of Drude is cited.
+
+### L36-Q20
+- claim: Einstein took the smallest measured ionisation voltage of air from J. Stark.
+- class: use of work
+- source: as L36-Q01, p. 148.
+- type: D
+- quote: "Nach J. Stark ist die kleinste gemessene Ionisierungsspannung (an Platinanoden) für Luft ca. 10 Volt."
+- translation: "According to J. Stark the smallest measured ionisation voltage (at platinum anodes) for air is about 10 volts."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_1, n159, IMG
+- limits: a citation, not a meeting; Stark's book was not opened.
+
+### L36-Q21
+- claim: Einstein identified the inequality for the two frequencies as Stokes's rule.
+- class: use of work
+- source: as L36-Q01, p. 144.
+- type: D
+- quote: "Dies ist die bekannte Stokessche Regel."
+- translation: "This is the well-known rule of Stokes."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_1, n155, IMG
+- limits: a citation, not a meeting; no work of Stokes is cited.
+
+## 9. Episode proposals
+
+1. **A paper in March, printed in June.** Situation: Einstein signs at Bern, 17 March 1905 (p. 148). Work: §§ 1-6, pp. 133-144. Consequence: issue of 9 June 1905 (cover). Between the two, Rayleigh (13 April, 18 May) and Jeans (27 April) write in Nature (task `modes`, IMG). No document shows that either side saw the other.
+2. **The same measurement, two readings.** Situation: Lenard, received 17 March 1902, finds no dependence of velocity on intensity (pp. 167-168) and proposes triggering (p. 170). Work: Einstein § 8, pp. 145-147. Consequence: a straight-line prediction, issued 9 June 1905. A later test is after 1911 (one labelled sentence; source not opened here).
+3. No third episode: no dated next act was found in the pages of this task.
+
+## 10. Not found, not opened, doubts
+
+- Source of Lenard's 1,9·10^-5 cm: not identified (none printed), not searched.
+- Not opened: Stark's book p. 57; Stokes 1852; Planck 1900 and 1901; Wien; Boltzmann; Drude; Lenard pp. 151-161, 171-174, 177-183, 185-197 (machine text searched only); Lenard's earlier Vienna paper; Jeans's papers before April 1905.
+- Rayleigh and Jeans, 1905: dates and statements taken from task `modes` (its images), not re-read here.
+- Not found: a signature of Rayleigh or Jeans in Einstein's paper (none on pp. 132-148); no statement of Einstein about an earlier view of his own.
+- Doubts: (1) "lg" as natural logarithm and the CGS units are own readings; (2) whether the five printed errors of section 1, flag 1, are in an errata list of the Annalen was not tested; (3) the α error could be a typesetting or a copying error, the print does not decide; (4) Lenard's plate was read for shape only.
+
+## 11. Sites and tools
+
+archive.org only (page images, djvu text, djvu XML, metadata); no refusal, no HTTP 429. User-Agent `research-script/1.0`. Python 3 with PIL and sympy. Check script: `code/ch36/step6-checks/quanta/check_quanta.py` (last line PASS). R = 8.31·10^7 erg/(mol K) and c = 3·10^10 cm/s in the script are modern values, not printed by Einstein. Images in the session scratch folder `ch36/quanta/`.
+
+## REPORT 41.3 Einstein 1906, January 1909 and Salzburg, with Ritz (file ch36-later.md)
+
+STATUS: COMPLETE
+
+# Chapter 36, source task `later` (E:Einstein:R9, R11)
+
+## 1. Summary for the main agent
+
+**Scope.** E:Einstein:R9 and R11. Read on page images, session of 2026-12-22: Einstein 1906 (Ann. 20, 199-206), January 1909 (Phys. Z. 10, 185-193), Salzburg (10, 817-826, discussion included), Ritz's reply (224-225) and the joint Ritz-Einstein note (323-324).
+
+**1906.** pp. 199-200: Planck's theory is no longer a "counterpart" to the 1905 work; it uses the light quantum hypothesis. pp. 200-202: resonators, S = (R/N) lg W; with continuous energies one gets the Rayleigh-Jeans law; energies restricted to multiples of (R/N)βν give Planck's count. p. 203: a second assumption (mean energy from Maxwell theory); verdict that Planck introduced a new hypothetical element. pp. 203-206: threshold frequency against Volta potential, V12 = 4,2·10^-15 (ν2 − ν1).
+
+**January 1909.** pp. 185-187: against Ritz; Jeans's law follows from classical theory; critique of Planck's W. p. 188: Planck's formula needs energies in multiples of hν. pp. 188-189: energy fluctuation with two terms. pp. 189-190: moving mirror, momentum fluctuation with the same bracket. pp. 191-193: quanta are not only a property of matter; experiments; dimensional argument; no field equations found.
+
+**Salzburg.** pp. 817-820: aether, relativity. pp. 820-821: facts against the wave theory; emission is directed. pp. 821-823: Planck's theory. pp. 823-824: mirror result only, without derivation. pp. 824-825: picture of singular points. pp. 825-826: discussion.
+
+**Flags.**
+1. The energy fluctuation formula is printed only in the January paper. Salzburg prints the momentum formula and mentions the energy one in one sentence.
+2. Neither 1909 derivation uses the 1904 formula kT²dE/dT. It gives the same result (section 5, E.1).
+3. 1906 shows that the restriction is sufficient. It does not prove that it is necessary.
+4. The 1906 abstract states quanta of absorption and emission, not localised free quanta.
+5. The friction coefficient of the mirror is not derived in either paper. E.4 and E.5 in section 5 give proofs.
+6. Print faults in the January paper (table in section 4): one sign slip carried over two formulas, the mirror's direction, a missing 1/m², α and k on p. 192, "small ν/T" for large. The number 6,5·10^7 at Salzburg does not follow from its inputs (about 2,9·10^7).
+7. Tie in person, two directions: Planck, Stark, Einstein on 21 September 1909. Planck accepts quanta in the interaction with matter and rejects atomistic free radiation.
+8. § 2 of 1906 holds a prediction that no result id covers.
+9. Lorentz and Laub appear on no page read as correspondents or speakers. No letter was opened by this task; for the letters see the report of task `lives`.
+10. No page read of the three Einstein papers names Rayleigh, the chapter's core person (machine-text search agrees). January 1909 calls the law that of Jeans and Lorentz (p. 186). 1906 derives it from § 1 of the 1905 paper and names no person for it (p. 200). Salzburg names neither Jeans, Rayleigh nor Lorentz (machine text).
+
+## 2. Heads of the papers
+
+### A.1 Head
+
+Access: page images (IMG), all 8 pages read, session of 2026-12-22.
+- "Zur Theorie der Lichterzeugung und Lichtabsorption; von A. Einstein." Annalen der Physik (4) 20 (1906), pp. 199-206, article 12. First printing.
+- Signed "Bern, März 1906." and "(Eingegangen 13. März 1906.)" (p. 206). Date of reading of a session: none (journal paper). Date of issue: not seen.
+- Scan https://archive.org/details/sim_annalen-der-physik_1906_20 ; image index n = p + 5 (p. 199 = n204; tested on all of pp. 199-206). Page link: https://archive.org/details/sim_annalen-der-physik_1906_20/page/n204/
+
+### B.1 Head
+
+Access: page images (IMG), pp. 185-193 read, session of 2026-12-22.
+- "Zum gegenwärtigen Stand des Strahlungsproblems. Von A. Einstein." Physikalische Zeitschrift 10 (1909), No. 6 of 15 March 1909, pp. 185-193 (the "Nachtrag" ends on p. 193). First printing.
+- "Bern, Januar 1909. (Eingegangen 23. Januar 1909.)" (p. 193, at the end of the Nachtrag). Issue date 15 March 1909 (masthead p. 185).
+- Scan https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 ; image n = p − 185 (p. 185 = n0; tested on pp. 185-193; agrees with the leaf map, leaf 3 = p. 188). Page link: .../page/n0/
+
+### C.1 Head
+
+Access: page images (IMG), pp. 817-826 read with the discussion, session of 2026-12-22.
+- "A. Einstein (Zürich), Über die Entwicklung unserer Anschauungen über das Wesen und die Konstitution der Strahlung." Physikalische Zeitschrift 10 (1909), No. 22 of 10 November 1909, pp. 817-825 (lecture), 825-826 (discussion). First printing as seen (the Verhandlungen der DPG printing was not opened).
+- Spoken: "3. Sitzung, Dienstag, den 21. September, nachmittags 3 Uhr. Vorsitzender: Voigt (Göttingen)", talk no. 17 (p. 778 = n1 of the issue). Heading p. 777: "81. Versammlung deutscher Naturforscher und Ärzte zu Salzburg, vom 21. bis 25. September 1909" (the contents box on the same page says "vom 19. bis 25.").
+- "(Eingegangen 14. Oktober 1909.)" (p. 825).
+- Scan https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 ; image n = p − 777 (p. 817 = n40; p. 826 = n49; p. 777 = n0, p. 778 = n1). Page link .../page/n40/
+
+## 3. Symbol tables
+
+### A.2 Symbols
+| print | meaning in the paper | page | modern |
+|---|---|---|---|
+| R | "absolute Konstante der auf das Grammolekül angewendeten Gasgleichung" | 199 | R |
+| N | number of real molecules in a gram molecule | 199 | N_A |
+| beta | "Exponentialkoeffizient" of Wien's (or Planck's) formula | 199 | h/k |
+| (R/N) beta nu | energy quantum | 199 | h nu |
+| L | velocity of light (not defined in this paper; from 1905) | 200 | c |
+| rho_nu | density of radiation at T, frequency between nu and nu+1 | 200 | u_nu (all polarisations, per unit volume) |
+| alpha | constant in (2) | 200 | 8 pi h/c^3 |
+| E-bar_nu | mean energy of a resonator of proper frequency nu | 200 | U |
+| x, xi = dx/dt | deviation and velocity of the resonator ion | 200-201 | |
+| p_1...p_n; H, H-bar | state variables; energy and mean energy of the system | 201 | |
+| S; W | entropy; phase volume (5a) | 201-202 | S; W |
+| epsilon (§1) | (R/N) beta nu | 202 | h nu |
+| epsilon (§2) | charge of one negative elementary quantum (the SAME letter, second meaning) | 205 | e |
+| V, V_1, V_2, V_12, V' | double-layer potential metal/gas; potential inside metals | 204-206 | work function / e |
+| A | charge of a gram molecule of a univalent ion | 205 | Faraday constant |
+
+### B.2 Symbols
+| print | meaning | page | modern |
+|---|---|---|---|
+| E-bar_nu | mean oscillation energy of an ion (oscillator) | 186 | U |
+| rho_nu, rho | energy density of radiation at frequency nu, per unit frequency | 186 | u_nu (both polarisations) |
+| c | velocity of light | 186 | c |
+| R, N, T | gas constant; "Zahl der Atome in einem Grammatome"; temperature | 186 | R, N_A, T |
+| h, k | Planck's constants | 188-189 | h, k (with R/(Nk) = 1) |
+| V, v (§6) | two communicating rooms; v is the small VOLUME | 188 | |
+| dnu | frequency interval of the radiation | 188 | |
+| H, eta, eta_0 | instantaneous energy in V, in v; mean in v (eta_0 = rho v dnu) | 188 | E |
+| epsilon (§6) | eta − eta_0 | 188 | Delta E |
+| Sigma, sigma | entropies of the radiation in V, v (sigma is ALSO used on p. 189 for the density per wavelength) | 188, 189 | |
+| v (§7) | the VELOCITY of the mirror (same letter as the volume) | 190 | |
+| m, f, tau | mass and area of the mirror; short time | 190 | |
+| P | retarding force per unit velocity | 190 | friction coefficient |
+| Delta | "Geschwindigkeitsänderung" of the mirror in tau from the pressure fluctuations | 190 | |
+| epsilon (§9, §10) | elementary charge | 192 | e |
+
+### C.2 Symbols (new)
+rho dnu: radiation per unit volume between nu and nu+dnu (p. 822); E-bar: time mean of the energy of a resonator of proper frequency nu_0 (822); N: number of resonators (822, NOT Avogadro); k, W (822); epsilon = h nu (822); Delta: here "die Bewegungsgröße", the MOMENTUM given to the plate in time tau (824); f area of the plate (824).
+
+## 4. Page maps
+
+### A.3 Page map
+**p. 199.** Statement of purpose. The 1905 paper: Maxwell's theory with electron theory gives results against experience; "Auf einem dort dargelegten Wege wurde ich zu der Ansicht geführt, daß Licht von der Frequenz ν lediglich in Quanten von der Energie (R/N)βν absorbiert und emittiert werden könne". The relation "wurde entwickelt für einen Bereich, der dem Bereich der Gültigkeit der Wienschen Strahlungsformel entspricht." Then the change of view: "Damals schien es mir, als ob die Plancksche Theorie der Strahlung in gewisser Beziehung ein Gegenstück bildete zu meiner Arbeit. Neue Überlegungen, welche im § 1 dieser Arbeit mitgeteilt sind, zeigten mir aber, daß die theoretische Grundlage, auf welcher die Strahlungstheorie von Hrn. Planck ruht, sich von der Grundlage, die sich aus der Maxwellschen Theorie und Elektronentheorie ergeben würde, unterscheidet, und zwar gerade dadurch, daß die Plancksche Theorie implizite von der eben erwähnten Lichtquantenhypothese Gebrauch macht." Footnotes: Einstein, Ann. 17, p. 132, 1905; Planck, Ann. 4, p. 561, 1901.
+
+**p. 200, § 1 "Die Plancksche Theorie der Strahlung und die Lichtquanten".**
+(1) $\rho_\nu=\frac{R}{N}\frac{8\pi\nu^2}{L^3}T$ (from the molecular theory with Maxwell; "im Widerspruch" with experience).
+(2) $\rho_\nu=\dfrac{\alpha\nu^3}{e^{\beta\nu/T}-1}$ (Planck).
+(3) $\bar E_\nu=\frac{L^3}{8\pi\nu^2}\rho_\nu$ (Planck, Ann. 1, p. 99, 1900).
+So the problem is E-bar_nu(T), solved by the entropy of many equal resonators. Resonators = ions in linear harmonic motion; for the entropy the charge plays no role, they are mass points.
+**p. 201.** Assumption: a few free molecules exchange energy between resonators (not counted in S). Maxwell-Boltzmann distribution would give (1) again. Einstein's own 1903 formula (Ann. 11, p. 170, § 6):
+(4) $S=\frac{\bar H}{T}+\frac{R}{N}\lg\int e^{-\frac{N}{RT}H}dp_1\dots dp_n$,
+and, "bis auf Vernachlässigbares", $S=\frac{R}{N}\lg\int_H^{H+\Delta H}dp_1\dots dp_n$ (footnote: follows from § 3 and § 4 there).
+**p. 202.** Delta H small but so large that R lg(Delta H)/N is negligible. With $\int_{E_\alpha}^{E_\alpha+dE_\alpha}dx_\alpha d\xi_\alpha=\text{konst.}\,dE_\alpha$ (E_alpha quadratic, homogeneous in x, xi):
+(5) $S=\frac{R}{N}\lg W$, (5a) $W=\int_H^{H+\Delta H}dE_1\dots dE_n$.
+"Würde man S nach dieser Formel berechnen, so würde man wieder zu der ungültigen Strahlungsformel (1) gelangen. Zur Planckschen Formel aber gelangt man, indem man voraussetzt, daß die Energie E_α eines Resonators nicht jeden beliebigen Wert annehmen kann, sondern nur Werte, welche ganzzahlige Vielfache von ε sind, wobei ε = (R/N)βν. Setzt man nämlich ΔH = ε, so ersieht man sofort aus Gleichung (5a), daß nun W bis auf einen belanglosen Faktor gerade in diejenige Größe übergeht, welche Hr. Planck „Anzahl der Komplexionen“ genannt hat."
+The statement (step 5 row R9, word for word):
+"Die Energie eines Elementarresonators kann nur Werte annehmen, die ganzzahlige Vielfache von (R/N)βν sind; die Energie eines Resonators ändert sich durch Absorption und Emission sprungweise, und zwar um ein ganzzahliges Vielfache von (R/N)βν."
+(translation by the agent: The energy of an elementary resonator can take only values that are whole multiples of (R/N)βν; through absorption and emission the energy of a resonator changes in jumps, namely by a whole multiple of (R/N)βν.)
+**p. 203.** A second assumption: "Diese Voraussetzung involviert aber noch eine zweite, indem sie im Widerspruch steht mit der theoretischen Grundlage, aus der heraus Gleichung (3) entwickelt ist." The usual theory of electricity knows no "ausgezeichneten Energiewerte". So Planck's theory rests on: "Obwohl die Maxwellsche Theorie auf Elementarresonatoren nicht anwendbar ist, so ist doch die mittlere Energie eines in einem Strahlungsraume befindlichen Elementarresonators gleich derjenigen, welche man mittels der Maxwellschen Theorie der Elektrizität berechnet." Plausible without more only if epsilon were small against E-bar in all observed parts of the spectrum; it is not: in the Wien range e^{beta nu/T} is large against 1, E-bar/epsilon = e^{-beta nu/T}, "Es kommt also überhaupt nur wenigen Resonatoren ein von Null verschiedener Wert der Energie zu."
+Verdict: "Die vorstehenden Überlegungen widerlegen nach meiner Meinung durchaus nicht die Plancksche Theorie der Strahlung; sie scheinen mir vielmehr zu zeigen, daß Hr. Planck in seiner Strahlungstheorie ein neues hypothetisches Element — die Lichtquantenhypothese — in die Physik eingeführt hat."
+**pp. 203-206, § 2** "Eine zu erwartende quantitative Beziehung zwischen lichtelektrischer Zerstreuung und Voltaeffekt" (boundary: predictions of 1905, task `quanta`; recorded here because it is in this paper). Known: the metals in order of photoelectric sensitivity give Volta's series. Assumption (p. 204): the double-layer forces sit at the metal-gas surface. V' - V_l1 = V_1, V' - V_l2 = V_2, so V_l2 - V_l1 = V_1 - V_2 (thermoelectric forces neglected). p. 205: a light can remove negative electricity only if its "Lichtquant" has at least V epsilon: $V\varepsilon\le\frac{R}{N}\beta\nu$, $V\le\frac{R}{A}\beta\nu$. With the added assumption that some absorbing electrons can leave as soon as the quantum exceeds V epsilon ("sehr plausibel"; thermal energy of the electrons neglected): $V=\frac{R}{A}\beta\nu$, nu the smallest active frequency. p. 206: $-V_{12}=V_1-V_2=\frac{R}{A}\beta(\nu_1-\nu_2)$, "oder, wenn V_12 in Volt gemessen wird: V_12 = 4,2.10^-15 (ν_2 − ν_1)." Consequence: the more electropositive the metal, the lower the lowest active frequency. "Es wäre von hohem Interesse zu wissen, ob die Formel auch in quantitativer Beziehung als Ausdruck der Tatsachen zu betrachten ist." No data, no test in the paper. Recomputed (check 1): 4.21e-15 V s with R = 8.31e7, beta = 4.866e-11, A = 9.6e3 (values of the 1905 paper / Planck, not printed here); modern h/e = 4.136e-15.
+
+### B.3 Page map
+**p. 185.** Occasion: opinions of Lorentz (Phys. Z. 9, 562-563, 1908), Jeans (9, 853-855) and Ritz (9, 903-907) in the same journal. § 1 against Ritz: Einstein regards forms with retarded functions only as mathematical aids, because they do not contain the energy principle. **p. 186.** § 1 cont.: f_1 (retarded), f_2 (advanced); non-observability does not show irreversibility of the electromagnetic elementary processes. § 2: (I) $\bar E_\nu=\frac{c^3}{8\pi\nu^2}\rho_\nu$, (II) $\bar E_\nu=\frac{RT}{N}$, so (III) $\rho_\nu=\frac{R}{N}\frac{8\pi}{c^3}\nu^2T$, "also genau das auch von den Herren Jeans und H. A. Lorentz gefundene Gesetz". Footnotes: Einstein 1905, pp. 133-136; Planck 1900, p. 99 and the Vorlesungen, ch. III; footnote 3: (III) is "eine unabweisbare Konsequenz der statistischen Theorie der Wärme"; Planck's book p. 178 doubts (II) only through a gap in Boltzmann since filled by Gibbs. § 3: (III) is not compatible with the facts.
+**p. 187.** § 3 end: experiments force us to reject (I) or (II) or both. § 4 critique of Planck: "Weder Herr Boltzmann noch Herr Planck haben eine Definition von W gegeben." Einstein's definition: W = limit of the fraction of a long time Θ that the system spends in the state A_nu; then $S=\frac{R}{N}\lg W+\text{konst}$. Planck should have chosen complexions equally probable in his own picture, "Er wäre auf diesem Wege zu der von Jeans verteidigten Formel gelangt." (Cited: Boltzmann 1877, pp. 404-405; Gastheorie 1, p. 40, lines 9-23.)
+**p. 188.** § 4 end: "so wenig wäre es angebracht, zu vergessen, daß die Plancksche Strahlungsformel mit der theoretischen Grundlage, von welcher Herr Planck ausgegangen ist, unvereinbar ist." § 5: Planck's formula follows if (1) equation (I) is kept (footnote 2: the electromagnetic theory gives at least correct time averages), (2) an oscillator of frequency nu "vermag nicht Schwingungszustände jeder beliebigen Energie anzunehmen, sondern nur solche Schwingungszustände, deren Energie ein Vielfaches von h·ν ist. h ist dabei die von Planck so benannte, in seiner Strahlungsgleichung auftretende Konstante." (refers to Ann. 20, 1906 and 22, 1907, § 1). § 6: use of S = (R/N) lg W in reverse: from the empirical entropy to the probability of states. Of 1905: "Da ich aber damals von der nur in der Grenze (für kleine Werte von ν/T) gültigen Wienschen Strahlungsformel ausging, will ich hier eine ähnliche Betrachtung angeben, welche eine einfache Deutung des Inhalts der Planckschen Strahlungsformel liefert." (The print says small nu/T; Wien's law holds for LARGE nu/T, as p. 191 says: "das für große ν/T in der Grenze gültige Wiensche Strahlungsgesetz". So p. 188 has a slip.)
+Set-up: two rooms V, v, joined, with diffusely and completely reflecting walls, radiation of range dnu; H_0 : eta_0 = V : v.
+[188-a] $dW=\text{konst}\,e^{\frac{N}{R}S}d\eta$
+[188-b] $S=\Sigma+\sigma=\Sigma_0+\sigma_0+\{\tfrac{d(\Sigma+\sigma)}{d\varepsilon}\}_0\varepsilon+\tfrac12\{\tfrac{d^2(\Sigma+\sigma)}{d\varepsilon^2}\}_0\varepsilon^2...$; first order vanishes; for V >> v: $S=\text{konst}+\tfrac12\{\tfrac{d^2\sigma}{d\varepsilon^2}\}_0\varepsilon^2+...$
+Higher terms neglected, the better "je größer v, gegenüber dem Kubus der Strahlungswellenlänge ist":
+[188-c] $dW=\text{konst}\cdot e^{-\frac12\frac NR\left(\frac{d^2\sigma}{d\varepsilon^2}\right)_0\varepsilon^2}d\varepsilon$
+**p. 189.**
+[189-a] $\overline{\varepsilon^2}=\dfrac{1}{\frac NR\{\frac{d^2\sigma}{d\varepsilon^2}\}_0}$
+SIGN Sign slip at [188-c], carried to [189-a] (see B.5), (checked on an enlarged image): sigma'' < 0, so [188-c] as printed grows without bound and [189-a] is negative. From [188-a,b]: exponent $+\frac12\frac NR\sigma''\varepsilon^2$, and $\overline{\varepsilon^2}=-1/(\frac NR\sigma'')$. The result below is right.
+"nach einfacher Rechnung" from Planck's formula:
+[189-b] $\overline{\varepsilon^2}=\frac{R}{Nk}\left\{\nu h\eta_0+\frac{c^3}{8\pi\nu^2d\nu}\cdot\frac{\eta_0^2}{v}\right\}$
+The present theory (interference of the infinitely many rays) gives only the second term; Einstein does not do the interference calculation ("mathematisch etwas komplizierte Betrachtung") but uses dimensions: the mean fluctuation depends only on lambda, dlambda, the density per wavelength sigma, and v; it is proportional to dlambda and v; dimension energy squared; so it is $\sigma^2\lambda^4v\,d\lambda$ up to a factor of order 1, which is the second term. So the second term follows from Jeans's formula too. Footnote: with the interference calculation one would probably get R/(Nk) = 1. "Das erste Glied ... ist also mit der jetzigen Theorie nicht vereinbar."
+With R/(Nk) = 1: "so würde das erste Glied, wenn es allein vorhanden wäre, eine solche Schwankung der Strahlungsenergie liefern, wie wenn die Strahlung aus voneinander unabhängig beweglichen, punktförmigen Quanten von der Energie hν bestünde." The first term weighs the more, the smaller eta_0; for a given energy eta_0 the percentage fluctuation that it gives does not depend on the volume. Footnote 1 of p. 190 writes it as $\overline{\varepsilon^2}=\{h\rho\nu+\frac{c^3\rho^2}{8\pi\nu^2}\}v\,d\nu$.
+§ 7, momentum. A mirror in a cavity at temperature T, "ein in Richtung senkrecht zu seiner Normalen frei beweglicher Spiegel" (Print fault (see B.5), checked enlarged: a mirror that moves at right angles to its normal moves in its own plane and feels no retarding pressure; the motion meant is ALONG the normal). Footnote: the motion is wholly analogous to Brownian motion. A moving mirror reflects more on the front: a friction force.
+**p. 190.** Speed after tau: $v-\frac{P\tau}{m}v+\Delta$. Stationary: $\overline{(v-\frac{P\tau}{m}v+\Delta)^2}=\overline{v^2}$; dropping the small term and with mean v Delta = 0 ("offenbar"):
+[190-a] $\overline{\Delta^2}=\frac{2P\tau}{m}\overline{v^2}$
+[190-b] $\frac{m\overline{v^2}}{2}=\frac12\frac{RT}{N}$ (equipartition; from the entropy-probability relation)
+The mirror reflects completely in nu to nu + dnu and is transparent otherwise. "Durch eine Rechnung, welche ich hier der Kürze halber nicht angebe", for any spectral distribution:
+[190-c] $P=\frac{3}{2c}\left[\rho-\frac13\nu\frac{d\rho}{d\nu}\right]d\nu f$
+[190-d] $\frac{\overline{\Delta^2}}{\tau}=\frac{RT}{N}\cdot\frac3c\left[\rho-\frac13\nu\frac{d\rho}{d\nu}\right]d\nu f$
+and with Planck's formula
+[190-e] $\frac{\overline{\Delta^2}}{\tau}=\frac1c\left[h\rho\nu+\frac{c^3}{8\pi}\frac{\rho^2}{\nu^2}\right]d\nu f$
+Print fault (see B.5) in [190-d,e] as printed: from [190-a,b] with Delta a velocity, $\overline{\Delta^2}/\tau=2PRT/(Nm^2)$; the print lacks 1/m^2. [190-d,e] are right if Delta is read as the momentum change m·Delta.
+Text: by the present theory only the second term ("Schwankung durch Interferenz"). "Wäre das erste Glied allein vorhanden, so ließen sich die Schwankungen des Strahlungsdruckes vollständig erklären durch die Annahme, daß die Strahlung aus voneinander unabhängig beweglichen, wenig ausgedehnten Komplexen von der Energie hν bestehe." The two terms add like errors from independent causes. § 8: "Aus den letzten beiden Betrachtungen geht nach meiner Meinung unwiderlegbar hervor, daß die Konstitution der Strahlung eine andere sein muß, als wir gegenwärtig meinen."
+**p. 191.** § 8 cont.: "Es genügt nach dem Vorigen nicht die Annahme, daß Strahlung nur in Quanten von dieser Größe emittiert und absorbiert werden könne, daß es sich also lediglich um eine Eigenschaft der emittierenden bzw. absorbierenden Materie handle"; the fluctuations in space and of pressure go "wie wenn die Strahlung aus Quanten von der angegebenen Größe bestünden". Caveat of the author: "Es kann nun zwar nicht behauptet werden, daß die Quantentheorie aus dem Planckschen Strahlungsgesetze als Konsequenz folge, und daß andere Interpretationen ausgeschlossen seien. Man kann aber wohl behaupten, daß die Quantentheorie die einfachste Interpretation der Planckschen Formel liefert." The argument survives if Planck's formula fails: the well confirmed Wien part leads to light quanta. § 9 experiments: (a) Stokes rule, photo-electrons, cathodoluminescence; Stark's use for canal-ray lines (Phys. Z. 9, 767, 1908); exceptions to Stokes: two quanta, intensity as the square; (b) number of elementary acts E/(h nu); E/(R beta nu) gram molecules ionised, given in 1905 § 9, "ist leider bisher unbeachtet geblieben".
+**p. 192.** (c) specific heat (Ann. 22, 1907, pp. 180-190 and 800). § 10: Jeans's dimensional argument, modified: rho = (eps^2/c^4) nu^3 psi(alpha), alpha = (R eps^2/(N c))(nu/T); hence h = eps^2/c and "k = N/R" by order of magnitude; h = 6·10^-27, eps^2/c = 7·10^-30, "Es fehlt ja hier um 3 Dezimalen". Print fault (see B.5) (enlarged image): alpha as printed is not dimensionless; it must be (N eps^2/(R c))(nu/T), and k = R/N (the text then calls this the relation with which Planck found the elementary quanta). h is traced to the electric elementary quantum, a "Fremdling" in Maxwell-Lorentz theory (cites Levi-Civita 1907).
+**p. 193.** The wave equation should be replaced by a nonlinear one containing eps; "Es ist mir noch nicht gelungen, ein diesen Bedingungen entsprechendes Gleichungssystem zu finden". Nachtrag: § 4 is not an objection to Planck "im eigentlichen Sinne" but an attempt to state the entropy-probability principle more sharply; quotes Planck's preface of 1906.
+
+### C.3 Page map
+- 817: history; the aether "einen überwundenen Standpunkt". Thesis: "Deshalb ist es meine Meinung, daß die nächste Phase der Entwicklung der theoretischen Physik uns eine Theorie des Lichtes bringen wird, welche sich als eine Art Verschmelzung von Undulations- und Emissionstheorie des Lichtes auffassen läßt."
+- 818-820: aether, Fizeau, Lorentz 1895, Michelson-Morley, relativity; mass decreases by L/c^2 on emission (boundary: not chapter 36). p. 820: relativity changed nothing about the distribution of energy in the radiation field; what follows is "großenteils bloße persönliche Meinung bzw. Ergebnis von Überlegungen, welche eine genügende Nachprüfung durch andere noch nicht erfahren haben".
+- 820-821: facts the wave theory does not explain (colour, not intensity, decides a photochemical reaction; speed of photo-electrons independent of intensity; X-rays and secondary cathode rays). No inverse of the spherical wave as an elementary process. "Der Elementarvorgang der Strahlungsemission scheint gerichtet zu sein." (p. 821)
+- 821-822: Planck's theory: E-bar from rho (electrodynamics); S = k log W; complexions; epsilon = h nu from Wien's displacement law; formula $\varrho=\frac{8\pi h\nu^3}{c^3}\frac{1}{e^{h\nu/kT}-1}$. Objection: for lambda = 0,5 µ and T = 1700, epsilon/E-bar is not small but "etwa 6,5·10^7" (p. 822), so the complexions are not all energy distributions that the theory must hold possible. "Die Plancksche Theorie annehmen heißt nach meiner Meinung geradezu die Grundlagen unserer Strahlungstheorie verwerfen." But the theory is not to be refused: its elementary quantum (4,69·10^-10) lies between Rutherford and Geiger 4,65·10^-10 and Regener 4,79·10^-10.
+- NUMBER (p. 822 and p. 824): epsilon/E-bar = e^{h nu/kT} − 1. Recomputed (check 3): h/k = 4,866·10^-11 s K, c = 3·10^10 cm/s: h nu/kT = 17.17, result 2.87·10^7; modern constants 2.2·10^7. The printed 6,5·10^7 does not follow from these inputs (factor 2.3); Einstein prints no constants, so the source of the number is not found. "About 10^7 times" stands.
+- 822-823: the light quantum hypothesis: emission and absorption "überhaupt nur in Quanten von dieser Energiegröße" (the step beyond the resonator). Could a different assumption give Planck's formula, keeping the propagation equations? Test: go backwards from Planck's formula.
+- 823: of two such considerations he gives one. Ideal gas, and a plate "welche lediglich senkrecht zu ihrer Ebene frei beweglich sei" (correct direction; see the misprint of January), both sides perfectly reflecting; mean kinetic energy of the plate = one third of that of a monatomic molecule; "Strahlungsreibung"; without fluctuations of the radiation pressure all gas energy would pass into radiation; so the pressure fluctuates. Plate reflects only dnu.
+- 824: result, with no derivation printed: $\overline{\Delta^2}=\frac1c\left[h\varrho\nu+\frac{c^3}{8\pi}\frac{\varrho^2}{\nu^2}\right]d\nu f\tau$ (Delta = momentum; dimension correct). Two terms "wie wenn zwei voneinander unabhängige verschiedene Ursachen vorhanden wären". Proportional to f: independent events for parts of the plate large against the wavelength. Second term: interference of bundles of nearly equal direction, frequency and polarisation; its form follows by dimensions. First term: in the Wien range alone decisive; for lambda = 0,5 µ and T = 1700 "etwa 6,5·10^7 mal größer als das zweite". "Bestände die Strahlung aus sehr wenig ausgedehnten Komplexen von der Energie hν, welche sich unabhängig voneinander durch den Raum bewegen und unabhängig voneinander reflektiert werden — eine Vorstellung, welche die roheste Veranschaulichung der Lichtquantenhypothese darstellt —, so würden infolge Schwankungen des Strahlungsdruckes derartige Impulse auf unsere Platte wirken, wie sie durch das erste Glied unserer Formel allein dargestellt werden." Then, spaced type: "Außer den räumlichen Ungleichmäßigkeiten in der Verteilung der Bewegungsgröße der Strahlung, die aus der Undulationstheorie hervorgehen, sind noch andere Ungleichmäßigkeiten in der räumlichen Verteilung der Bewegungsgröße vorhanden, welche bei geringer Energiedichte der Strahlung die erstgenannten Ungleichmäßigkeiten an Einfluß weit überragen." One sentence: another consideration on the spatial distribution of the energy gives corresponding results. THE ENERGY FLUCTUATION FORMULA IS NOT PRINTED IN THE SALZBURG TEXT. No theory joining both structures yet.
+- 824-825: picture, not a theory: each quantum a singular point with a field like a plane wave; "Daß einem derartigen Bilde, solange dasselbe nicht zu einer exakten Theorie führt, kein Wert beizumessen ist, braucht wohl nicht besonders hervorgehoben zu werden." Purpose: the two structures "nicht als miteinander unvereinbar anzusehen sind."
+
+### B.5 Print faults and number faults, one class each
+| place | as printed | should be | class | reason |
+|---|---|---|---|---|
+| Jan. pp. 188-189, [188-c] and [189-a] | exponent −½(N/R)σ''ε²; then ε² = +1/((N/R)σ'') | +½(N/R)σ''ε²; ε² = −1/((N/R)σ'') | author's error (one slip, carried forward) | [188-c] disagrees with the print's own dW = const e^{NS/R} and S = const + ½σ''ε²; [189-a] follows from [188-c] as printed, so the two are one slip; the result [189-b] is right |
+| Jan. p. 188 | Wien's law holds "für kleine Werte von ν/T" | large ν/T | misprint | p. 191 prints "für große ν/T" |
+| Jan. p. 189 | mirror moves "senkrecht zu seiner Normalen" | along its normal | misprint (wording) | such a mirror feels no retarding pressure; Salzburg p. 823 prints "senkrecht zu ihrer Ebene" |
+| Jan. p. 190, [190-d,e] | Δ a velocity change, no 1/m² | 1/m² on the right, or Δ a momentum | author's error | disagrees with [190-a,b]; Salzburg p. 824 defines Δ as "Bewegungsgröße" and is right |
+| Jan. p. 192 | α = (Rε²/(Nc))(ν/T), then k = N/R | (Nε²/(Rc))(ν/T), k = R/N | author's error or misprint; the print does not decide | α is not dimensionless; k = N/R follows from it, so it is consistent with the slip |
+| Sept. pp. 822, 824 | 6,5·10^7 | about 2,9·10^7 (h/k = 4,866·10^-11, c = 3·10^10); 2,2·10^7 modern | author's error (number) | e^{hν/kT} − 1 recomputed; the paper prints no constants, so the origin is unknown |
+
+## 4a. Salzburg discussion (question 3)
+
+### C.4 Discussion (pp. 825-826), in the order printed: Planck, H. Ziegler, Stark, Rubens, Planck, Stark, Einstein. (The "Diskussion" on p. 817 with Sommerfeld belongs to Born's talk, not to this one.) Lorentz and Laub do not speak.
+
+**Planck (p. 825).** Thanks of the assembly; speaks only of the points of difference. "Auch ich betone die Notwendigkeit der Einführung von gewissen Quanten. Wir kommen mit der ganzen Strahlungstheorie nicht weiter, ohne daß wir die Energie in gewissem Sinne in Quanten teilen, die als Wirkungsatome zu denken sind. Es fragt sich nun, wo man diese Quanten suchen soll. Nach den letzten Ausführungen von Herrn Einstein wäre es notwendig, die freie Strahlung im Vakuum, also die Lichtwellen selber, als atomistisch konstituiert anzunehmen, mithin die Maxwellschen Gleichungen aufzugeben. Das scheint mir ein Schritt, der in meiner Auffassung noch nicht als notwendig geboten ist." Objection to the mirror argument: "In der letzten Betrachtung des Herrn Einstein wird von der Bewegung der Materie auf die Schwankungen der freien Strahlung im reinen Vakuum geschlossen. Dieser Schluß scheint mir nur dann ganz einwurfsfrei, wenn man die Wechselwirkungen zwischen der Strahlung im Vakuum und der Bewegung der Materie vollständig kennt; wenn das nicht der Fall ist, fehlt die Brücke [...]". His proposal: "Vielleicht darf man annehmen, daß ein schwingender Resonator nicht eine stetig veränderliche Energie besitzt, sondern daß seine Energie ein einfaches Vielfaches eines Elementarquantums ist." And: "Jedenfalls meine ich, man müßte zunächst versuchen, die ganze Schwierigkeit der Quantentheorie zu verlegen in das Gebiet der Wechselwirkung zwischen der Materie und der strahlenden Energie; die Vorgänge im reinen Vakuum könnte man dann vorläufig noch mit den Maxwellschen Gleichungen erklären." (end p. 826)
+**H. Ziegler (p. 826).** A model of primordial atoms of matter moving with the speed of light would supply Planck's missing bridge. No answer printed.
+**Stark (p. 826).** "Herr Planck hat darauf hingewiesen, daß wir vorläufig keinen Anlaß haben, zu der Einsteinschen Konsequenz überzugehen, die Strahlung im Raume, wo sie losgelöst von Materie auftritt, als konzentriert anzusehen. Ursprünglich war ich auch der Ansicht, daß man sich vorderhand darauf beschränken könnte, das Elementargesetz zurückzuführen auf eine bestimmte Wirkungsweise der Resonatoren. Aber ich glaube doch, daß es eine Erscheinung gibt, die dazu führt, die elektromagnetische Strahlung losgelöst von Materie, im Raum als konzentriert sich vorstellen zu müssen." The phenomenon: X-rays act concentrated on a single electron even at distances "bis zu 10 m".
+**Rubens (p. 826).** Test: as alpha and beta rays make scintillations, gamma and X-rays should too.
+**Planck (p. 826).** "Mit den Röntgenstrahlen ist es eine eigene Sache; ich möchte da nicht zuviel behaupten. — Stark hat etwas für die Quantentheorie angeführt, ich will etwas dagegen anführen; das sind die Interferenzen bei den kolossalen Gangunterschieden von Hunderttausenden von Wellenlängen. Wenn ein Quantum mit sich interferiert, müßte es eine Ausdehnung von Hunderttausenden von Wellenlängen haben. Das ist auch eine gewisse Schwierigkeit."
+**Stark (p. 826).** "Die Interferenzerscheinungen können der Quantenhypothese leicht entgegengestellt werden. Wenn man sie aber mit größerem Wohlwollen für die Quantenhypothese behandeln wird, so wird man auch eine Erklärung dafür gewinnen, das möchte ich als Hoffnung aussprechen." The interference experiments used very dense radiation; "Mit sehr dünner Strahlung würden die Interferenzerscheinungen wohl anders sein."
+**Einstein (p. 826).** "man darf nicht annehmen, daß die Strahlungen bestehen aus Quanten, die nicht in Wechselwirkung stehen; das würde unmöglich sein für die Erklärung der Interferenzerscheinungen. Ich denke mir ein Quantum als eine Singularität umgeben von einem großen Vektorfeld." Many quanta compose a field little different from the usual one; comparison with the field of atomised charges; "Ich sehe eine prinzipielle Schwierigkeit in den Interferenzerscheinungen nicht."
+Note: Einstein's answer at Salzburg (quanta that interact) differs from the "voneinander unabhängig beweglichen" quanta of the first term; he calls independence "die roheste Veranschaulichung" (p. 824).
+
+### Ritz's reply and the joint statement (Phys. Z. 10, 1909). Read on the images (IMG)
+
+**Ritz-1. Ritz, "Zum gegenwärtigen Stand des Strahlungsproblems. (Erwiderung auf den Aufsatz des Herrn A. Einstein.) Von W. Ritz."** Phys. Z. 10, No. 7, pp. 224-225. "Göttingen, Februar 1909. (Eingegangen 24. Februar 1909.)" Scan https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-04-01_7 (n7, n8). Content: answers only § 1 (retarded and advanced solutions); light quanta and fluctuations are not treated. "Diese Ansicht ist durchaus unhaltbar." He holds that the retarded forces are the only true integrals and that this is "die Wurzel der Irreversibilität und des zweiten Hauptsatzes"; with any added solution of the homogeneous equation the Jeans-Lorentz method gives necessarily a formula against experience.
+**Ritz-2. "Zum gegenwärtigen Stand des Strahlungsproblems. Von W. Ritz und A. Einstein."** Phys. Z. 10, No. 9, pp. 323-324. "Zürich, April 1909. (Eingegangen 13. April 1909.)" Scan https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-05-01_9 (n26, n27). "Zur Aufklärung der Meinungsverschiedenheiten, welche in unseren beiderseitigen Publikationen zutage getreten sind, bemerken wir folgendes." In a finite room both the retarded and the advanced form represent the process. The end, word for word: "Ritz betrachtet die Einschränkung auf die Form der retardierten Potentiale als eine der Wurzeln des zweiten Hauptsatzes, während Einstein glaubt, daß die Nichtumkehrbarkeit ausschließlich auf Wahrscheinlichkeitsgründen beruhe."
+Class: TIE (joint publication; dispute in print in both directions by name). It is an agreement to state the difference, not a reconciliation. Subject: irreversibility, not light quanta. Ritz's paper of 1908 (Phys. Z. 9, 903-907) and Annales de chim. et de phys. (February 1908) were not opened.
+
+## 5. Chains, gaps, proofs
+
+### A.4 Chain of R9 and the gaps
+1. (3) from Planck 1900 (Maxwell's electrodynamics). Input, not proved here.
+2. S of N_res equal resonators from Einstein 1903: (4) then the shell form then (5), (5a). Checkable.
+3. (5a) with continuous E_alpha gives E-bar = (R/N)T and so (1). Proof (modern, agent): volume of the shell = H^{n-1} Delta H/(n-1)!; S = k n ln H + const; 1/T = dS/dH = nk/H; H/n = kT.
+4. Restriction E_alpha in {0, eps, 2eps, ...}, Delta H = eps: W = number of n-tuples with sum P = H/eps, = (n+P-1)!/(P!(n-1)!), times eps^n ("belangloser Faktor": it does not depend on H, so dS/dH is unchanged). Then S = k[(n+P) ln(n+P) - P ln P - n ln n], 1/T = (k/eps) ln(1 + n/P), E-bar = eps/(e^{eps/kT}-1). With (3) this is (2) with alpha = 8 pi h/L^3. (check 2)
+- Gap a: the restriction is not derived; it is put into a formula (5a) that was proved for continuous state variables with Liouville's theorem. (5) with a sum in place of an integral is a new postulate (equal weight of each allowed tuple).
+- Gap b: the direction is "Planck's formula is reached by assuming", i.e. sufficient. The paper does not prove that the restriction is NECESSARY for (2). The sentence "Wir müssen daher folgenden Satz als ... zugrunde liegend ansehen" (p. 202) is stronger than the argument. A modern necessity proof: (2)+(3) give the mean energy eps/(e^{eps/kT}-1) for all T, so the Laplace transform of the density of states is Z = 1/(1-e^{-eps/kT}) times const; by uniqueness of the Laplace transform the state measure is a sum of equal point masses at n eps (plus an arbitrary common shift). Assumption of this proof: canonical distribution with a fixed, T-independent weight.
+- Gap c: (3) and the restriction contradict each other; Einstein says so (p. 203) and keeps both as a postulate.
+- A PhD-level reader can check each step.
+
+### R11: chain, gaps, exact proofs (agent's text where marked)
+
+### E.1 Energy: the print's chain (January 1909, pp. 188-189)
+1. S = (R/N) lg W read backwards: dW = const e^{NS/R} d eta [188-a]. Assumption: W = time fraction (p. 187); d eta as measure (no density of states factor: in Gaussian approximation harmless).
+2. Expansion of Sigma + sigma to second order; V >> v; v >> lambda^3 [188-b,c].
+3. Gaussian: eps^2 = -(R/N)/sigma'' (print [189-a] without the minus sign).
+4. sigma'' from Planck's formula: with E = rho v dnu, 1/T = (k/h nu) ln(1 + 8 pi h nu^3/(c^3 rho)), so d(1/T)/dE = -k / {[h nu rho + c^3 rho^2/(8 pi nu^2)] v dnu}. (Agent's algebra; the print says "nach einfacher Rechnung".)
+5. [189-b] with R/(Nk) = 1. VOLUME v (partial volume of the cavity, v >> lambda^3), FREQUENCY interval (nu, nu + dnu); eta_0 = rho v dnu; rho contains both polarisations.
+Equivalent route with the formula of chapter 35 (agent; NOT used in 1909): mean square = k T^2 dE/dT. From Planck, d rho/dT = rho (h nu/kT^2)(1 + c^3 rho/(8 pi h nu^3)), so
+  mean(eps^2) = [h nu rho + c^3 rho^2/(8 pi nu^2)] v dnu. (check 3)
+The 1904 route and the 1909 route are the same second-order statement, since sigma'' = d(1/T)/dE = -1/(T^2 dE/dT).
+Gaps: (a) the sub-volume is assumed to have the entropy and the statistics of a system in its own right, additive with the rest; (b) Gaussian approximation; (c) the meaning of v >> lambda^3 is stated, v^{1/3} dnu/c large is not; (d) the dimensional argument for the wave term fixes it only up to a number (stated by the author).
+
+### E.2 Energy: exact modern proof (agent; not from the sources)
+Assumptions: the cavity field is a set of independent harmonic modes in the canonical state at T (quantum theory); the region v, of side >> lambda and >> c/dnu, is counted as holding Z = 8 pi nu^2 v dnu/c^3 modes (Weyl count, both polarisations).
+For one mode ln z = -ln(1 - e^{-beta h nu}) (zero-point energy dropped), mean energy h nu n-bar, variance = d^2 ln z/d beta^2 = (h nu)^2 (n-bar^2 + n-bar). Modes independent: var E = Z (h nu)^2 (n-bar + n-bar^2) = h nu E + E^2/Z, with E = Z h nu n-bar = rho v dnu. E^2/Z = c^3 rho^2 v dnu/(8 pi nu^2). QED. (check 3)
+Limit: exact for a system whose modes these are (a box of volume v in weak contact). For a sharply bounded sub-region the modes are not independent sub-systems; the formula is then the leading term for large v, and the vacuum field adds boundary terms. The book must not claim more.
+
+### E.3 Momentum: the print's chain (January pp. 189-190; September pp. 823-824)
+1. Mirror moves along its normal (January prints "senkrecht zu seiner Normalen", an error; September: "senkrecht zu ihrer Ebene"), reflects only (nu, nu+dnu).
+2. Stationarity: mean square velocity unchanged, mean(v Delta) = 0: mean(Delta^2) = (2 P tau/m) mean(v^2).
+3. Equipartition: m mean(v^2)/2 = RT/(2N).
+4. P = (3/2c)[rho - (nu/3) d rho/d nu] dnu f: NOT DERIVED in either paper read.
+5. Planck: rho - (nu/3) d rho/d nu = (h nu rho/3kT)(1 + c^3 rho/(8 pi h nu^3)).
+6. Momentum: mean((m Delta)^2)/tau = 2 P kT = (1/c)[h nu rho + c^3 rho^2/(8 pi nu^2)] dnu f. (checks 4, 5)
+Assumptions: tau long against the correlation time of the force (at least 1/dnu) and short against m/P; v/c small; mirror energy classical (equipartition is used for the MIRROR while it is rejected for radiation); f large against lambda^2.
+A PhD reader can check 1-3 and 5-6; step 4 needs a proof.
+
+### E.4 Proof of P (agent; fills gap 4)
+Mirror velocity V = beta c along x. In its rest frame the intensity per frequency per solid angle of isotropic radiation follows from I/nu^3 invariant: to first order, with nu = nu'(1 + beta mu'), I'(nu', mu') = (c/4 pi)[rho(nu') + beta mu' (nu' rho'(nu') - 3 rho(nu'))], mu' = cosine of the direction of propagation to x. A perfectly reflecting face takes momentum 2 (I'/c) |mu| mu per unit area, time, frequency, solid angle. Sum over both faces (all directions), integral of mu^2 |mu| over the sphere = pi: force = -(3V/2c)[rho - (nu/3) rho'] f dnu. QED. Differences between force and time in the two frames are of second order in beta. (check 4, numerical)
+
+### E.5 Momentum: direct proof without equipartition (agent; mirror at rest)
+Assumptions: radiation on each face is a set of independent thermal modes (wave packets), each with photon-number variance n-bar(n-bar+1); tau >> 1/dnu; f >> lambda^2; the two faces are independent.
+Modes reaching one face in tau from dOmega at angle theta: 2 (nu^2/c^3) dOmega dnu · c cos(theta) f tau (two polarisations). Each reflected photon gives 2 h nu cos(theta)/c. Variance for both faces:
+  2 · integral over the half sphere (2 nu^2/c^2) f tau cos(theta) (2 h nu cos(theta)/c)^2 n-bar(n-bar+1) dOmega dnu = 8 pi h^2 nu^4 f tau dnu n-bar(n-bar+1)/c^4,
+using integral cos^3 = pi/2. With rho = 8 pi h nu^3 n-bar/c^3 this equals (1/c)[h nu rho + c^3 rho^2/(8 pi nu^2)] f tau dnu. QED. (check 6)
+This agrees with E.3 and does not use the mirror's equipartition. Independent confirmation of the print.
+
+## 6. Persons and inputs from other persons
+
+### A.5 Persons and inputs
+Planck (use of work; judgement in print by name: the verdict on p. 203); Maxwell-Boltzmann (name of a law); Wien (name of a formula). Own works cited: 1905, 1903. No other person in § 1; § 2 names Volta only as a name of the series. No letter or meeting in the paper.
+
+### B.4 Persons
+Lorentz, Jeans, Ritz (use of work; judgement in print; Ritz named with "im Gegensatz zu Herrn Ritz" p. 185: dispute in print, two directions, see section 4a, Ritz); Planck (judgement in print, pp. 187-188, 193); Boltzmann, Gibbs (use); Stark (judgement in print: "die interessante Anwendung", p. 191); Levi-Civita (footnote); Stokes, Wien (names of laws). No letter is mentioned.
+
+### C.5 Persons and classes
+- TIE (discussion in person, two directions by name): Planck and Einstein, 21 September 1909; Stark answers Planck (p. 826) and speaks for Einstein's consequence; Stark and Planck answer each other. Rubens: question in person. Voigt: chair only.
+- Use of work: Maxwell, Lorentz, Fizeau, Michelson, Morley, FitzGerald, Newton, Boltzmann, Rutherford, Geiger, Regener, Chwolson (quoted).
+
+### A.6 What differs from the usual statement
+1. The 1906 abstract states the 1905 view as a restriction on ABSORPTION AND EMISSION ("lediglich in Quanten ... absorbiert und emittiert werden könne", p. 199). It does not repeat that free light consists of localised quanta.
+2. Einstein calls Planck's element "die Lichtquantenhypothese" (p. 203); the postulate on p. 202 is about the RESONATOR energy.
+3. The paper corrects his own view of 1905 (Planck's theory as a "Gegenstück"), p. 199.
+4. § 2 contains a new prediction (threshold frequency against Volta potential, 4.2e-15 V s) that is not in R9 of step 5.
+
+**Inputs.** Planck 1900: the relation between resonator energy and radiation density (1906 p. 200, "M. Planck, Ann. d. Phys. 1. p. 99. 1900"; January 1909 p. 186). Planck: the radiation formula (1906 p. 199, "Ann. d. Phys. 4. p. 561. 1901"). Einstein 1903: the entropy formula (1906 p. 201, "Ann. d. Phys. 11. p. 170. 1903"). Elementary charge: Rutherford and Geiger 4,65·10^-10, Regener 4,79·10^-10, Planck 4,69·10^-10 (Salzburg p. 822, no citation printed). Jeans: dimensional argument (January p. 192, no citation printed).
+
+## 7. Step 5 rows
+
+| row | verdict | page | correction |
+|---|---|---|---|
+| E:Einstein:R9 (1906; resonator energy only multiples of (R/N) beta nu; jumps) | CONFIRMED, words on p. 202 | 199-203 | add: the paper shows sufficiency, not necessity; it adds the second postulate (mean energy from Maxwell theory although Maxwell theory does not hold for the resonator, p. 203); it names Planck's element "Lichtquantenhypothese". The jumps are "um ein ganzzahliges Vielfache", not by one quantum only. |
+| E:Einstein:R11 (energy fluctuation, both terms; momentum fluctuation of a mirror) | CORRECTED | Jan. 188-190; Sept. 823-824 | (1) The energy formula is printed only in the January paper (P10), not in the Salzburg text (P11). (2) The print writes mean(eps^2) = (R/Nk){nu h eta_0 + c^3 eta_0^2/(8 pi nu^2 v dnu)}; with R/(Nk) = 1 this is the step 5 form. (3) It comes from S = (R/N) lg W, not from the 1904 formula. (4) The mirror formula has other coefficients: (1/c)[h rho nu + c^3 rho^2/(8 pi nu^2)] f dnu tau; "the same two terms" holds for the bracket. |
+| P10 pages 185-193 `[R]` | confirmed | 185-193 | received 23 January 1909; issue 15 March 1909 |
+| P11 pages 817-825, discussion to 826; 21 September `[R]` | confirmed | 777-778, 817-826 | received 14 October 1909; issue 10 November 1909 |
+| P8 title `[S-ocr]` | confirmed | 199 | "Zur Theorie der Lichterzeugung und Lichtabsorption" |
+| P8 pages 199-206 `[C]` | confirmed | 199-206 | received 13 March 1906 |
+| P10 title `[S-ocr]` | confirmed | 185 | "Zum gegenwärtigen Stand des Strahlungsproblems" |
+| P11 title `[S-ocr]` | confirmed | 817 | the print has "Über die Entwicklung unserer Anschauungen über das Wesen und die Konstitution der Strahlung"; the "Ueber" in the reading list of the task file is not the print's spelling |
+
+## 8. Ledger entries
+
+### L36-F01
+- claim: Einstein's 1906 paper is signed Bern, March 1906, and was received on 13 March 1906.
+- class: date
+- source: Einstein, Zur Theorie der Lichterzeugung und Lichtabsorption, Ann. d. Phys. (4) 20, 1906, p. 206; first printing.
+- type: D
+- quote: "Bern, März 1906. (Eingegangen 13. März 1906.)"
+- translation: "Bern, March 1906. (Received 13 March 1906.)" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_20 , image n211, IMG
+- limits: date of issue not seen
+
+### L36-F02
+- claim: In 1906 Einstein states that Planck's theory rests on resonator energies that are whole multiples of (R/N)βν and change in jumps.
+- class: content of a paper
+- source: Einstein, Zur Theorie der Lichterzeugung und Lichtabsorption, Ann. d. Phys. (4) 20, 1906, p. 202; first printing.
+- type: D
+- quote: "Die Energie eines Elementarresonators kann nur Werte annehmen, die ganzzahlige Vielfache von (R/N)βν sind; die Energie eines Resonators ändert sich durch Absorption und Emission sprungweise, und zwar um ein ganzzahliges Vielfache von (R/N)βν."
+- translation: "The energy of an elementary resonator can take only values that are whole multiples of (R/N)βν; through absorption and emission it changes in jumps, by a whole multiple of (R/N)βν." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_20 , image n207, IMG
+- limits: sufficiency is shown, not necessity (inference of this report)
+
+### L36-F03
+- claim: Einstein says in 1906 that he had first taken Planck's theory for a counterpart to his own work.
+- class: content of a paper
+- source: Einstein, Zur Theorie der Lichterzeugung und Lichtabsorption, Ann. d. Phys. (4) 20, 1906, p. 199; first printing.
+- type: D
+- quote: "Damals schien es mir, als ob die Plancksche Theorie der Strahlung in gewisser Beziehung ein Gegenstück bildete zu meiner Arbeit."
+- translation: "At that time it seemed to me that Planck's theory of radiation was in a certain respect a counterpart to my work." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_20 , image n204, IMG
+- limits: statement about his own earlier view, made a year later
+
+### L36-F04
+- claim: Einstein judges that Planck introduced the light quantum hypothesis into physics.
+- class: judgement in print
+- source: Einstein, Zur Theorie der Lichterzeugung und Lichtabsorption, Ann. d. Phys. (4) 20, 1906, p. 203; first printing.
+- type: D
+- quote: "daß Hr. Planck in seiner Strahlungstheorie ein neues hypothetisches Element — die Lichtquantenhypothese — in die Physik eingeführt hat."
+- translation: "that Mr Planck, in his radiation theory, has introduced into physics a new hypothetical element, the light quantum hypothesis." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_20 , image n208, IMG
+- limits: Einstein's reading of Planck; not Planck's own statement
+
+### L36-F05
+- claim: The January 1909 paper was received on 23 January 1909 and appeared in the issue of 15 March 1909.
+- class: date
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 193 and masthead p. 185; first printing.
+- type: D
+- quote: "Bern, Januar 1909. (Eingegangen 23. Januar 1909.)"
+- translation: "Bern, January 1909. (Received 23 January 1909.)" (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n8 (date of issue: n0), IMG
+- limits: none
+
+### L36-F06
+- claim: The first term of the energy fluctuation alone would correspond to independent point-like quanta of energy hν.
+- class: content of a paper
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 189; first printing.
+- type: D
+- quote: "wie wenn die Strahlung aus voneinander unabhängig beweglichen, punktförmigen Quanten von der Energie hν bestünde."
+- translation: "as if the radiation consisted of point-like quanta of energy hν that move independently of one another." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n4, IMG
+- limits: Einstein's condition: if that term were present alone
+
+### L36-F07
+- claim: Einstein concludes that radiation is constituted otherwise than the theory of the time holds.
+- class: content of a paper
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 190; first printing.
+- type: D
+- quote: "daß die Konstitution der Strahlung eine andere sein muß, als wir gegenwärtig meinen."
+- translation: "that the constitution of radiation must be other than we at present think." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n5, IMG
+- limits: p. 191: the quantum theory is not a strict consequence of Planck's law
+
+### L36-F08
+- claim: Einstein says in 1909 that in 1905 he started from Wien's formula, valid only in the limit.
+- class: content of a paper
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 188; first printing.
+- type: D
+- quote: "Da ich aber damals von der nur in der Grenze (für kleine Werte von ν/T) gültigen Wienschen Strahlungsformel ausging"
+- translation: "But since at that time I started from Wien's radiation formula, valid only in the limit (for small values of ν/T)" (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n3, IMG
+- limits: 'small' is a misprint for large
+
+### L36-F09
+- claim: Einstein complains that his relation for the number of ionised gram molecules had not been noticed.
+- class: content of a paper
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 191; first printing.
+- type: D
+- quote: "ist leider bisher unbeachtet geblieben."
+- translation: "has unfortunately so far remained unnoticed." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n6, IMG
+- limits: refers to 1905, section 9
+
+### L36-F10
+- claim: Einstein cites Stark's application of the light quantum theory to canal-ray spectral lines.
+- class: use of work
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 191; footnote: J. Stark, Phys. Z. 9, 767, 1908; first printing.
+- type: D
+- quote: "die interessante Anwendung, die Herr Stark von der Lichtquantentheorie gemacht hat"
+- translation: "the interesting application that Mr Stark has made of the light quantum theory" (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n6, IMG
+- limits: Stark 1908 not opened
+
+### L36-F11
+- claim: Ritz replied in print to Einstein's January paper and rejected the view on retarded and advanced solutions.
+- class: tie
+- source: W. Ritz, Zum gegenwärtigen Stand des Strahlungsproblems (Erwiderung), Phys. Z. 10, 1909, pp. 224-225; first printing.
+- type: D
+- quote: "Diese Ansicht ist durchaus unhaltbar."
+- translation: "This view is wholly untenable." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-04-01_7 , image n7, IMG
+- limits: subject is irreversibility, not quanta
+
+### L36-F12
+- claim: Ritz and Einstein published a joint note that states their difference; it was received on 13 April 1909.
+- class: tie
+- source: W. Ritz and A. Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, pp. 323-324; first printing.
+- type: D
+- quote: "Ritz betrachtet die Einschränkung auf die Form der retardierten Potentiale als eine der Wurzeln des zweiten Hauptsatzes, während Einstein glaubt, daß die Nichtumkehrbarkeit ausschließlich auf Wahrscheinlichkeitsgründen beruhe."
+- translation: "Ritz regards the restriction to the form of the retarded potentials as one of the roots of the second law, while Einstein believes that irreversibility rests exclusively on grounds of probability." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-05-01_9 , image n27 (signature and receipt on p. 324), IMG
+- limits: a meeting in Zürich is not shown; the note is signed 'Zürich, April 1909'
+
+### L36-F13
+- claim: Einstein spoke at Salzburg on Tuesday 21 September 1909 in the afternoon session chaired by Voigt.
+- class: act
+- source: Phys. Z. 10, No. 22, p. 778 (programme); Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "3. Sitzung, Dienstag, den 21. September, nachmittags 3 Uhr. Vorsitzender: Voigt (Göttingen). 17. A. Einstein (Zürich)"
+- translation: "Third session, Tuesday 21 September, 3 p.m. Chair: Voigt. No. 17, A. Einstein." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n1, IMG
+- limits: p. 777 contents give the meeting as 19-25, the heading as 21-25 September
+
+### L36-F14
+- claim: At Salzburg Einstein expects a theory that fuses the wave and the emission theory of light.
+- class: content of a paper
+- source: Einstein, Über die Entwicklung unserer Anschauungen über das Wesen und die Konstitution der Strahlung, Phys. Z. 10, 1909, p. 817; Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "welche sich als eine Art Verschmelzung von Undulations- und Emissionstheorie des Lichtes auffassen läßt."
+- translation: "which can be understood as a kind of fusion of the wave and emission theories of light." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n40, IMG
+- limits: stated as his opinion
+
+### L36-F15
+- claim: Einstein says that to accept Planck's theory is to reject the foundations of the radiation theory of the time.
+- class: judgement in print
+- source: Einstein, Über die Entwicklung unserer Anschauungen über das Wesen und die Konstitution der Strahlung, Phys. Z. 10, 1909, p. 822; Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "Die Plancksche Theorie annehmen heißt nach meiner Meinung geradezu die Grundlagen unserer Strahlungstheorie verwerfen."
+- translation: "To accept Planck's theory means, in my opinion, nothing less than to reject the foundations of our radiation theory." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n45, IMG
+- limits: same page: the theory is not to be refused
+
+### L36-F16
+- claim: Planck told Einstein in the discussion that he did not yet find it necessary to take free radiation as atomistic.
+- class: tie
+- source: Diskussion (to Einstein's Salzburg talk), Phys. Z. 10, 1909, p. 825; Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "Das scheint mir ein Schritt, der in meiner Auffassung noch nicht als notwendig geboten ist."
+- translation: "That seems to me a step which, in my view, is not yet required as necessary." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n48, IMG
+- limits: printed record; who edited the remarks is not stated
+
+### L36-F17
+- claim: Stark answered Planck that X-rays give a reason to think of free radiation as concentrated.
+- class: tie
+- source: Diskussion (to Einstein's Salzburg talk), Phys. Z. 10, 1909, p. 826; Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "Aber ich glaube doch, daß es eine Erscheinung gibt, die dazu führt, die elektromagnetische Strahlung losgelöst von Materie, im Raum als konzentriert sich vorstellen zu müssen."
+- translation: "But I do believe that there is a phenomenon which leads one to think of electromagnetic radiation, detached from matter, as concentrated in space." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n49, IMG
+- limits: none
+
+### L36-F18
+- claim: Planck answered Stark with the interference of radiation at path differences of hundreds of thousands of wavelengths.
+- class: tie
+- source: Diskussion (to Einstein's Salzburg talk), Phys. Z. 10, 1909, p. 826; Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "Stark hat etwas für die Quantentheorie angeführt, ich will etwas dagegen anführen"
+- translation: "Stark has cited something in favour of the quantum theory, I will cite something against it" (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n49, IMG
+- limits: none
+
+### L36-F19
+- claim: Einstein answered that the quanta must interact and saw no difficulty of principle in interference.
+- class: tie
+- source: Diskussion (to Einstein's Salzburg talk), Phys. Z. 10, 1909, p. 826; Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "Ich denke mir ein Quantum als eine Singularität umgeben von einem großen Vektorfeld."
+- translation: "I think of a quantum as a singularity surrounded by a large vector field." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n49, IMG
+- limits: he offers a picture, not a theory (p. 825)
+
+### L36-F20
+- claim: Einstein writes in 1906 that section 1 of his 1905 paper showed that molecular theory with Maxwell and electron theory leads to the formula that experience contradicts.
+- class: content of a paper
+- source: Einstein, Zur Theorie der Lichterzeugung und Lichtabsorption, Ann. d. Phys. (4) 20, 1906, p. 200; first printing.
+- type: D
+- quote: "In § 1 meiner oben zitierten Arbeit habe ich gezeigt, daß die Molekulartheorie der Wärme zusammen mit der Maxwellschen Theorie der Elektrizität und Elektronentheorie zu der mit der Erfahrung im Widerspruch stehenden Formel für die Strahlung des schwarzen Körpers führt"
+- translation: "In section 1 of my paper cited above I showed that the molecular theory of heat together with Maxwell's theory of electricity and electron theory leads to the formula for black-body radiation that contradicts experience" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_20 , image n205, IMG
+- limits: names no other person for the formula; Rayleigh not named
+
+### L36-F21
+- claim: In January 1909 Einstein credits the law also to Jeans and H. A. Lorentz.
+- class: judgement in print
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 186; first printing.
+- type: D
+- quote: "also genau das auch von den Herren Jeans und H. A. Lorentz gefundene Gesetz"
+- translation: "that is, exactly the law also found by Messrs Jeans and H. A. Lorentz" (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n1, IMG
+- limits: footnote cites his own Ann. 17, 133-136; Rayleigh not named
+
+### L36-F22
+- claim: In January 1909 Einstein takes a dimensional argument from Jeans and modifies it.
+- class: use of work
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 192; first printing.
+- type: D
+- quote: "eine von Herrn Jeans vor einigen Jahren durchgeführte, nach meiner Meinung höchst wichtige Dimensionalbetrachtung, die ich im folgenden — in einigen Punkten modifiziert — kurz wiedergebe"
+- translation: "a dimensional consideration carried out by Mr Jeans some years ago, in my opinion most important, which I briefly give in what follows, modified in some points" (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n7, IMG
+- limits: no citation of the Jeans paper is printed
+
+## 9. Episode proposals
+1. **A dispute that ends in one signed page.** Situation: Einstein's paper received 23 January 1909 attacks Ritz's use of retarded potentials (p. 185). Work: Ritz's reply, received 24 February 1909 (pp. 224-225). Consequence: joint note received 13 April 1909 (pp. 323-324).
+2. **Salzburg.** Situation: talk on Tuesday 21 September 1909 (p. 778). Work: momentum fluctuation of a mirror (pp. 823-824). Consequence: discussion with Planck and Stark (pp. 825-826); manuscript received 14 October, issue of 10 November 1909.
+3. **The counterpart that was not one.** Situation: 1905 paper, then the manuscript received 13 March 1906 (p. 206). Work: the resonator postulate (pp. 200-203). Consequence: in January 1909 Einstein cites Ann. 20 (1906) for the change of foundations that gives Planck's formula (p. 188).
+
+## 10. Not found, not opened, not legible
+- Not opened: Planck 1900 (Ann. 1, p. 99) and 1901 (Ann. 4, p. 561) as cited in 1906 (see chapter 33 and 34 reports); Planck's book in this task (pp. 177-179, the answer to Jeans, are read on the image in REPORT 40.2 of EVIDENCE.md). Einstein 1906 cites no book: received 13 March 1906, preface of the book "München, Ostern 1906" (chapter 34 report, machine text).
+- Citations of Planck's book in January 1909, not opened here and taken only as quoted by Einstein: ch. III, p. 178 (chapter 34 read pp. 177-179 on the image), section 166, equation (230), the preface sentence.
+- Not opened by this task: Lorentz (Phys. Z. 9, 562; read on the image by task `modes`), Jeans (9, 853), Ritz (9, 903; Annales de chim. et de phys., Feb. 1908), Stark (9, 767), Einstein Ann. 22 (1907), Boltzmann 1877 pp. 404-405, the Verhandlungen DPG printing of the Salzburg talk.
+- Letters of Einstein with Stark, Laub, Lorentz, Planck: modern editions closed, not opened by this task; quotations from secondary pages are in the report of task `lives`, T3 to T8. No page read here mentions a letter.
+- Not found: the source of the number 6,5·10^7; a derivation of the friction coefficient P in the two 1909 texts; a printed date of issue for the 1906 paper.
+- Not legible: none. The left margin of pp. 818, 824 and 826 is faint; the quoted lines of pp. 824 and 826 and the programme line of p. 778 were checked at width 2400.
+
+## 11. Sites and tools
+- archive.org only: page images (w1200 to w2400), metadata, page_numbers.json, djvu text, advancedsearch. No refusal, no HTTP 429. User-Agent `research-script/1.0`.
+- Check script: `code/ch36/step6-checks/later/check.py` (under 1 second, last line PASS). Its inputs R = 8,31·10^7 (Planck, Verh. p. 244), h/k = 4,866·10^-11 (Planck, Ann. 4, p. 563), E = 9,6·10^3 emu (Einstein 1905, p. 146) are taken from the chapter 34 and `quanta` records, not read in this task; c = 3·10^10 and the SI constants are modern values.
+- Quote check against the djvu text of the five items: 38 of 67 German strings are found letter for letter; 29 differ. The differences seen in the output come from machine-text errors, column breaks or omissions marked in the quote; they were not resolved one by one. The page image is the authority for each quote.
+- Seen in machine text only, not opened on the image: another paper in Ann. 20 cites Einstein's 1905 heuristic viewpoint and the 1905 work of Rayleigh and Jeans (author not established).
+- Images in the session scratch folder `ch36/later/`.
+
+STATUS: COMPLETE
+
+## REPORT 41.4 People, ties and images (file ch36-lives.md)
+
+STATUS: COMPLETE
+
+# ch36-lives: S6b source search "lives", chapter 36 (Light quanta and the failure of equipartition)
+
+Run date 2026-12-22. One agent, no helper started. Access: IMG page image viewed; OCR machine text; REC record; SEC web page or quotation. "Not opened" is not "not found".
+
+## Summary and flags
+- Ties with documents: Einstein with Planck (letter 1907; Salzburg 1909), Laub (two papers), Stark (letters 1907-1908; Salzburg), Lenard (letters 1905, 1909), Lorentz (letters 1909); Lorentz with Wien (1908); Rayleigh with Jeans (print, both directions).
+- The visitor tie now has a German text (SEC, quotations by two authors), with wording variants (T3).
+- Flags: Laub born 1884 or 1882; Stark habilitation 1900 or 1903; Lenard's answer 5 June or 5 May 1909; Einstein's promotion March or April 1906 (ch35 F1); Kleinert/Schönbeck date Laub's Bern stay 1907, against letters of 1908; their 1908 date of the Einstein letter on Lenard conflicts with Laub's post of 1909.
+- Not opened: CPAE texts (site redirects; volumes in copyright), Kox 2008 letter edition, Stark's replies, Lorentz-Planck letter of 1908, Les Prix Nobel plates. Nature of 13 April 1905 was not opened by this task; task `modes` read it on the image.
+- Doubts: several sheet rows rest on web pages (H, SEC). Do not use the Nobel page's sentence on Lenard's motive.
+## Ties from documents of the time (page images, read 2026-12-22)
+
+### T1. Einstein with Laub: joint work, 1908 (tie, D, IMG)
+- A. Einstein und J. Laub, "Über die elektromagnetischen Grundgleichungen für bewegte Körper", Annalen der Physik (4) 26 (1908), pp. 532-540. First printing. https://archive.org/details/sim_annalen-der-physik_1908_26_8 (p. 532 = image n127, p. 540 = n135). Byline p. 532: "von A. Einstein und J. Laub." End p. 540: "Bern, 29. April 1908." and "(Eingegangen 2. Mai 1908.)" (Saturday).
+- A. Einstein und J. Laub, "Über die im elektromagnetischen Felde auf ruhende Körper ausgeübten ponderomotorischen Kräfte", same volume, pp. 541-550 (p. 541 = n136 by leaf map; p. 550 = n145, IMG). End p. 550: "Bern, 7. Mai 1908." and "(Eingegangen 13. Mai 1908.)" (Wednesday). The head of p. 541 was viewed (n136, IMG): "von A. Einstein und J. Laub."
+- Byline and datelines document joint authorship and a Bern dateline. They do not by themselves document where Laub was on those days.
+
+### T2. Einstein, Planck, Stark, Rubens at Salzburg, September 1909 (tie: debate in person, D, IMG)
+- Einstein's lecture: "A. Einstein (Zürich), Über die Entwicklung unserer Anschauungen über das Wesen und die Konstitution der Strahlung", Physikalische Zeitschrift 10 (No. 22, 1909), from p. 817. Discussion pp. 825-826. The lecture ends "(Eingegangen 14. Oktober 1909.)" (p. 825, IMG): the date of receipt of the printed text. https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 (p. 817 = n40, p. 825 = n48, p. 826 = n49). Item date 10 November 1909 (archive.org metadata, REC).
+- Speakers in printed order: Planck, H. Ziegler, Stark, Rubens, Planck, Stark, Einstein.
+- Planck p. 825: "Das meiste, was der Vortragende ausgeführt hat, wird ja nicht auf Widerspruch stoßen. Auch ich betone die Notwendigkeit der Einführung von gewissen Quanten." and "Es fragt sich nun, wo man diese Quanten suchen soll." and "die freie Strahlung im Vakuum, also die Lichtwellen selber, als atomistisch konstituiert anzunehmen, mithin die Maxwellschen Gleichungen aufzugeben. Das scheint mir ein Schritt, der in meiner Auffassung noch nicht als notwendig geboten ist."
+  - translation by the agent: "Most of what the lecturer has set out will not meet contradiction. I too stress the necessity of introducing certain quanta." / "The question is now where one should look for these quanta." / "to assume the free radiation in vacuum, that is the light waves themselves, to be atomistically constituted, and so to give up Maxwell's equations. That seems to me a step which in my view is not yet required."
+- Planck p. 826 (after p. 825-826): "Jedenfalls meine ich, man müßte zunächst versuchen, die ganze Schwierigkeit der Quantentheorie zu verlegen in das Gebiet der Wechselwirkung zwischen der Materie und der strahlenden Energie" ("In any case I think one should first try to move the whole difficulty of the quantum theory into the region of the interaction between matter and radiant energy").
+- Stark p. 826: "Aber ich glaube doch, daß es eine Erscheinung gibt, die dazu führt, die elektromagnetische Strahlung losgelöst von Materie, im Raum als konzentriert sich vorstellen zu müssen." (the phenomenon he names: X rays act on a single electron at distances "bis zu 10 m").
+- Einstein p. 826: "Ich denke mir ein Quantum als eine Singularität umgeben von einem großen Vektorfeld." and "Ich sehe eine prinzipielle Schwierigkeit in den Interferenzerscheinungen nicht." ("I think of a quantum as a singularity surrounded by a large vector field." / "I see no difficulty of principle in the interference phenomena.")
+- Rubens p. 826 proposes a test (scintillation by gamma and X rays).
+- Day: [corrected 2026-12-22 before the copy] the programme on p. 778 (image n1, IMG) prints "3. Sitzung, Dienstag, den 21. September, nachmittags 3 Uhr. Vorsitzender: Voigt (Göttingen)." and the lecture as no. 17, first of that session. The head "vormittags 9 Uhr", which this task found in the machine text, belongs to an earlier session. The heading on p. 777 dates the meeting 21 to 25 September 1909, the contents box on the same page 19 to 25.
+## Ties from letters (searched 2026-12-22)
+
+The Einstein Papers site gave a redirect (HTTP 302 to /einstein-database/) for two volume 5 addresses; the CPAE letter texts were not opened there. Document numbers and dates below come from the CPAE vol. 11 chronology as reprinted on https://sceptic-ratio.bessonnica.org/fi/fenomen-12.htm (SEC).
+
+### T3. Planck to Einstein, 6 July 1907 (Saturday): the visitor tie (tie: letter, D, SEC; German obtained)
+- CPAE vol. 5, Doc. 47 (number confirmed by the vol. 5 contents on lehmanns.de and by the vol. 11 chronology, SEC).
+- German, as quoted by N. Straumann, "Lichtquanten und Moleküle", arXiv physics/0507118 (2005), https://arxiv.org/abs/physics/0507118 : "Ich suche die Bedeutung des elementaren Wirkungsquantums nicht im Vakuum, sondern an der Stelle der Absorption u. Emission, und nehme an, dass die Vorgänge im Vakuum durch die Maxwell’schen Gleichungen *genau* dargestellt werden." (The asterisks mark emphasis in the machine text.)
+- Longer text, as quoted by K. Hentschel, "'Lichtquanten' bzw. 'Photonen'", https://biblioscout.net/book/chapter/10.3813/9783777633497/00004 : "Ich suche die Bedeutung des elementaren Wirkungsquantums (Lichtquants) nicht im Vakuum, sondern an den Stellen der Absorption und Emission, und nehme an, daß die Vorgänge im Vakuum durch die Maxwellschen Gleichungen genau dargestellt werden. Wenigstens sehe ich noch keinen zwingenden Grund, von dieser Annahme, die mir einstweilen die einfachste scheint … abzugehen." (line-break spaces of the extract joined). The same second sentence, "oder Lichtquants", in P. Kirsten, Deutschlandfunk Kultur, 23 April 2008, https://www.deutschlandfunkkultur.de/das-berueckende-absolute-100.html .
+- translation by the agent: "I seek the meaning of the elementary quantum of action (light quant) not in the vacuum but at the places of absorption and emission, and assume that the processes in vacuum are represented exactly by Maxwell's equations. At least I see as yet no compelling reason to give up this assumption, which for the time being seems to me the simplest."
+- Variants: "an der Stelle ... u. Emission" (Straumann) against "an den Stellen ... und Emission" (Hentschel, Kirsten); "(Lichtquants)" / "oder Lichtquants" / absent. A further transcription without the bracket and with "an den Stellen": https://okobetyar.blog.hu/2017/03/01/der_weg_in_das_atomzeitalter_seiten_15 (a blog copy of a book text). The variant stays open: a manuscript and the CPAE page were not seen, so do not build an argument on the word "Lichtquant" in this letter. The site address einsteinpapers.press.princeton.edu/vol5-doc/115 followed to its end gives the database start page only.
+- The other direction: the same blog text quotes Einstein in 1908: "PLANCK ist auch sehr angenehm in der Korrespondenz", with the complaint that Planck "ist ... schwer" in entering other lines of thought (SEC; addressee not given). No letter of Einstein to Planck was opened. The chronology lists letters from Planck: 6 July 1907, 9 November 1907, 8 September 1908.
+
+### T4. Einstein and Lenard, 1905 and 1909 (tie: letters in two directions, D, SEC)
+- A. Kleinert and C. Schönbeck, "Lenard und Einstein. Ihr Briefwechsel und ihr Verhältnis vor der Nauheimer Diskussion von 1920", Gesnerus 35 (1978), https://doi.org/10.1163/22977953-0350304010 (text read as web extract; printed page numbers not obtained). The article says that Lenard first sent a paper, then:
+- Einstein to Lenard, Bern, 16 November 1905 (Thursday): "Ich danke Ihnen herzlich für die mir gesandte Arbeit, die ich mit demselben Gefühl der Bewunderung studierte wie Ihre früheren Arbeiten." ("I thank you warmly for the work you sent me, which I studied with the same feeling of admiration as your earlier works.") The letter goes on about spectral lines, not about the photoelectric effect.
+- Lenard to Einstein, Heidelberg, 5 June 1909 (Saturday): "Bei dieser Gelegenheit muss ich Ihnen auch sagen, dass Ihr wertes Schreiben v. 16. Nov. 1905 seit damals immer auf meinem Schreibtisch liegt, erst in Kiel, jetzt hier" and "Ich glaube nämlich, wir haben beide in gewissem Sinne recht" (of their "verschiedenen Auffassungen über die lichtelektrischen Geschwindigkeiten").
+- Date conflict: B. R. Wheaton (1978) cites "Lenard to Einstein, 5 May 1909"; Kleinert/Schönbeck and the CPAE chronology (5 June, Doc. 165) give June.
+- Einstein to Laub (copy made by Laub for C. Seelig; undated in the article, May 1909 in E. Berkovich's Russian citation of Schönbeck 2000): "Er ist ein großer Meister, ein origineller Kopf!" Judgement in a private letter. Date flag: the article calls it an undated letter "aus dem Jahre 1908" headed "Bern Montag"; Laub became assistant in 1909 (NDB), and 17 May 1909 was a Monday.
+- Later, documented, after the end year: the article records the 1910 ether dispute, the 1920 Nauheim debate and Lenard's anti-Semitism from 1920 on. Not a matter of this chapter.
+
+### T5. Einstein with Laub, 1908 to 1909 (tie: joint work, visit, letters)
+- Joint work: T1 (D, IMG).
+- Visit: Laub came to Bern. Deutsche Biographie / NDB 13 (1982), L. Pyenson, https://www.deutsche-biographie.de/gnd116865474.html : "ging über Bern, wo er kurze Zeit bei A. Einstein war, im Mai 1909 zu Ph. Lenard" (H, WEB). Encyclopedia.com (Dictionary of Scientific Biography): in February 1908 Laub wrote to ask if Laub could visit Bern. CPAE chronology: letters from Laub 27 January, 2 February, 1 March 1908 (SEC). Kleinert/Schönbeck date the stay "1907"; this conflicts with the February 1908 letters and the April/May 1908 Bern datelines.
+- NDB: Laub went to Lenard "auf Betreiben Einsteins" (at Einstein's urging): a historian's statement of motive, not tested on a letter.
+
+### T6. Einstein with Stark, 1907 to 1909 (tie: letters in two directions; one priority complaint in 1908)
+- Einstein to Stark, 13 April 1907, postcard on Stark's Doppler-effect work: Christie's lot, https://onlineonly.christies.com.cn/s/printed-manuscript-americana-science/starks-work-doppler-effect-106/173798 (REC; English summary only).
+- Einstein to Stark, 25 September 1907, on the review for Stark's Jahrbuch (G. Weinstein, arXiv 1208.5137; SEC, English). Stark to Einstein, 4 October 1907.
+- Priority complaint, 17 February 1908 (Monday), postcard: "Es hat mich etwas befremdet, dass Sie bezüglich des Zusammenhanges zwischen träger Mass und Energie meine Priorität nicht anerkennen" (quoted from Dukas and Hoffmann, Albert Einstein, The Human Side, 1979, in G. Weinstein, arXiv 1204.6575; SEC; "Mass" as in the extract). ("I was somewhat surprised that you do not acknowledge my priority on the connection between inertial mass and energy.") Stark answered 19 February, Einstein 22 February (chronology, Docs. 87, 88; texts not opened). H. Ohanian (arXiv 0805.1400) says Stark's answer was conciliatory (H).
+- Einstein to Stark, Bern, 2 December 1908 (Wednesday), autograph postcard, Heine-Institut Düsseldorf, full transcription in the museum record https://emuseum.duesseldorf.de/de/objects/134652/ (REC): "Ich danke bestens für die Übersendung Ihrer Arbeit. Besonders die Anwendung der Lichtquantentheorie auf die Kurve des Doppeleffektes hat mir außerordentlich gefallen." ("I thank you very much for sending your work. The application of the light-quantum theory to the curve of the Doppler effect pleased me in particular.")
+- In person: Salzburg 1909 (T2), Stark speaks for concentrated radiation energy.
+- 1912: the Annalen exchange with "Antwort auf eine Bemerkung von J. Stark" is after the end year (title seen in the MPIWG list https://einstein-annalen.mpiwg-berlin.mpg.de/annalen/fulltexts, REC). It is not the 1908 complaint.
+
+### T7. Lorentz with Wien, 1908 (tie: letters in two directions; and in print by name, D)
+- H. A. Lorentz, "Zur Strahlungstheorie", Physikalische Zeitschrift 9 (No. 17, 1908), pp. 562-563, dated "Leiden, den 19. Juli 1908.", "(Eingegangen 21. Juli 1908.)". Page images of a Google scan, https://ilorentz.org/IL-publications/sources/Lorentz_PZ_1908.pdf (IMG). "Nachdem Herr W. Wien so freundlich gewesen war, mich brieflich auf meinen Fehler aufmerksam zu machen, habe ich diesen in dem Vortrag, wie er in dem Nuovo Cimento und der Revue générale des sciences erscheinen wird, verbessert". It opens "Die Herren Lummer und Pringsheim haben vollkommen recht". ("After Mr W. Wien had been so kind as to point out my error to me by letter, I have corrected it in the lecture as it will appear in ...")
+- Wien to Lorentz, 17 May 1908; Lorentz's answer 6 June 1908: A. J. Kox, "Hendrik Antoon Lorentz's struggle with quantum theory", Arch. Hist. Exact Sci. 67 (2013) 149-170, https://www.einstein.caltech.edu/documents/27040/Kox-HistExactSci2013.pdf (open access, CC BY; H, quoting the letters of Kox 2008, Docs. 170, 171). Wien: "Ich fürchte daher, dass ein längeres Sträuben und Festhalten an zu einfachen Vorstellungen hemmend auf den Fortschritt der Wissenschaft wirken kann." ("I fear therefore that a longer resistance and holding to too simple ideas may act as a check on the progress of science.")
+- Lorentz to Wien, 12 April 1909, in Kox: "Ich zweifle jetzt gar nicht mehr daran, dass man nur mit Planck’s Hypothese der Energieelemente (die man übrigens noch in verschiedener Weise auffassen kann) zu der richtigen Strahlungsformel gelangt."
+
+### T8. Einstein with Lorentz, 1909 (tie: letters in two directions)
+- CPAE chronology: Einstein to Lorentz 30 March (Doc. 146) and 13 April 1909 (Doc. 149); Lorentz to Einstein 6 May 1909 (Doc. 153); Einstein's reply 23 May (SEC). The A. J. Kox list https://akox.nl/wp-content/uploads/LorentzCorrespondence-chronological.pdf shows 30.03.1909 from, 06.05.1909 to, 23.05.1909 from Einstein (REC).
+- Einstein to Lorentz, 13 April 1909, in Kox 2013: "Ich muss Ihnen meine Bewunderung ausdrücken über die Schönheit Ihrer Ableitung des Jeans’schen Gesetzes." (The praise is of a derivation whose result Einstein did not hold true: Kox.)
+- Lorentz to Einstein, 6 May 1909, in Kox 2013: "Ich kann mich aber schwerlich der Meinung anschliessen, dass die Lichtquanten auch während der Fortpflanzung eine gewisse Individualität behalten, als ob man es mit ‘punktförmigen’ oder jedenfalls in sehr kleinen Räumen konzentrierten Energiemengen zu tun hätte." ("But I can hardly join the view that light quanta keep a certain individuality during propagation too, as if one had to do with 'point-like' amounts of energy, or at any rate amounts concentrated in very small spaces.")
+- Einstein to Lorentz, 23 May 1909: English only (Dieter Fick and Horst Kant, MPRL Proceedings 5, ch. 6, quoting CPAE translation 5, p. 193): "I am not at all of the opinion that light has to be thought of as being composed of mutually independent quanta localized in relatively small spaces." (SEC)
+- Einstein to Laub, 19 May 1909 (English in Kox 2013): "I am presently carrying on an extremely interesting correspondence with H. A. Lorentz on the radiation problem. I admire this man like no other: I might even say, I love him."
+
+### T9. Rayleigh with Jeans, 1905 (tie: dispute in print by name in both directions, D)
+- Nature letters (task `modes` read all six on the image and has the exact words; the access marks here are those of this task): Rayleigh, 13 April 1905 (vol. 71; not opened by this task); Jeans, 27 April (vol. 71, OCR): "Is a letter to Nature (April 13) Lord Rayleigh makes a criticism on my suggested explanation" ("Is" is an OCR form of "In"); Rayleigh, Nature 72, 18 May 1905, p. 54 (IMG, https://archive.org/details/sim_nature-uk_1905-05-18_72_1855 , n5): "I am glad to have elicited the very clear statement of his view which Mr. Jeans gives in Nature of April 27."; Jeans, issue of 1 June (OCR, hit only); Rayleigh, dated "Terling Place, Witham, July 7", issue of 13 July (OCR): "Mr. Jeans (Phil. Mag., July) has just pointed out that I have introduced a redundant factor 8 ... I hasten to admit the justice of this correction." (the three dots replace words garbled in the OCR: "by counting negative as well as positive values of my integers"); Jeans, issue of 27 July (OCR, hit only).
+- No private letter between the two was found (not searched beyond Strutt's Life, machine text). The physics and the exact quotes belong to task `modes`.
+
+### Negative results
+- Einstein with Planck in person before Salzburg: not searched.
+- Einstein with Rayleigh or Jeans: no letter or meeting searched for or seen.
+- Lorentz with Planck letter of 1 April 1908 (named by Hentschel's note): not opened.
+## Life sheets
+
+Marks per BOOK-DESIGN.md section 3.5: whole life, setback with outcome, change, stakes. No motive is added. Web pages are type H, access SEC, unless marked.
+
+### Einstein, 1905 to 1909 only (whole-life sheet: ch35-lives.md)
+
+| # | date | event | source | label | type |
+|---|---|---|---|---|---|
+| V-E1 | 15 Jan 1906 (Mon.) | doctorate of Zurich formally awarded (ch35 E25, carried) | ch35-lives | SEC | H |
+| V-E2 | March 1906 (10 March in the IGE FAQ, 1 April elsewhere: ch35 flag F1 stays open) | technical expert II. class | einstein-bern.ch/einstein-and-bern | SEC | H |
+| V-E3 | 17 June 1907 (Mon.) | applies for habilitation at Bern without a thesis | M. Zimmermann, uniaktuell.unibe.ch/2016/die_einstein_faelschung/ (from the university archive) | SEC | H, quoting D |
+| V-E4 | 28 Oct 1907 (Mon.) | faculty defers the application until a thesis is handed in; dean Tobler writes the same day | the same (page shows the minute and letter) | SEC | H/D |
+| V-E5 | 27 Feb 1908 (Thu.); 28 Feb | trial lecture; venia docendi granted (the page dates the Directorate's grant 28 February) | the same; einstein-bern.ch (lecture title "Die Gültigkeitsgrenzen der klassischen Thermodynamik") | SEC | H |
+| V-E6 | April 1908 ff. | first course, molecular theory of heat; winter 1908/09 "theory of radiation", poorly attended | einstein-bern.ch | SEC | H |
+| V-E7 | spring 1908 | Laub in Bern, 3 weeks (einstein-bern.ch); joint papers dated 29 April and 7 May 1908 (T1) | einstein-bern.ch; Ann. 26 | SEC; IMG | H; D |
+| V-E8 | Feb 1909 | lecture on relativity to the Physical Society of Zurich | library.ethz.ch Einstein Online, "Associate Professor" page | SEC | H |
+| V-E9 | 7 May 1909 (Fri.) | Government Council of Zurich appoints him associate professor from 15 October 1909, CHF 4500 a year | the same | SEC | H |
+| V-E10 | July 1909 | first honorary doctorate, Geneva | einstein-website.de/en/bern-residences | SEC | H |
+| V-E11 | Sept 1909 | Salzburg (T2) | Phys. Z. 10 | IMG | D |
+| V-E12 | 15 Oct 1909; 18 Oct | leaves the Patent Office; moves to Zurich (deregisters 22 Oct) | einstein-website.de | SEC | H |
+
+Marks for these years: change (Patent Office to a chair), stakes (salary CHF 4500, the same figure as the 1906 post as ch35 E25 gives it), setback with outcome (V-E4 then V-E5).
+
+### James Hopwood Jeans (1877 to 1946), supporting
+Source: MacTutor, https://mathshistory.st-andrews.ac.uk/Biographies/Jeans/ (SEC, H).
+
+| # | date | event |
+|---|---|---|
+| V-J1 | 11 Sept 1877 | born at Ormskirk |
+| V-J2 | 1896; 1898; 1901 | Trinity College; Second Wrangler; Fellow of Trinity |
+| V-J3 | 1902 to 1903 | tuberculosis, sanatoria; writes *The dynamical theory of gases* in the forced rest |
+| V-J4 | 1904; 1905 to 1909 | lecturer at Cambridge; professor of applied mathematics at Princeton |
+| V-J5 | 1907 | FRS; marries Charlotte Tiffany Mitchell |
+| V-J6 | 1909; 1910 to 1912 | returns to England; Stokes lecturer |
+| V-J7 | 1914 (after the end year) | report on radiation and quantum theory, which accepts Planck's formula |
+| V-J8 | 16 Sept 1946 | dies at Dorking |
+
+Marks: whole life yes; setback with outcome yes (V-J3); change (Cambridge to Princeton to Cambridge); stakes: not searched beyond the MacTutor page.
+
+### Hendrik Antoon Lorentz (1853 to 1928), supporting
+Sources: NobelPrize.org biography (Nobel Lectures, Physics 1901-1921, reprint 1967), https://www.nobelprize.org/prizes/physics/1902/lorentz/biographical/ (SEC, R/H); Kox 2013 (T7).
+
+| # | date | event |
+|---|---|---|
+| V-L1 | 18 July 1853 | born at Arnhem; his mother dies when he is four |
+| V-L2 | 1870; 1872; 1875 | Leiden; night-school teacher at Arnhem; doctorate |
+| V-L3 | 1878 | chair of theoretical physics at Leiden, newly made for him |
+| V-L4 | 1881 | marries Aletta Catharina Kaiser; two daughters and a son |
+| V-L5 | 1902 | Nobel Prize (the year is in the page address) |
+| V-L6 | 1908 | Rome lecture ends with the choice between Jeans and Planck open; Wien's letter of 17 May; correction (6 June letter; print dated 19 July) |
+| V-L7 | 20 Aug 1908 | to Zeeman: "very unfortunate in a certain respect with my Rome lecture" (English in Kox, footnote 14; SEC) |
+| V-L8 | 1912 (after the end year) | Haarlem: curator at Teyler, secretary of the Dutch Society of Sciences |
+| V-L9 | 4 Feb 1928 | dies at Haarlem |
+
+Marks: whole life yes; setback with outcome yes (V-L6, V-L7, T7); change (the chair 1878; Haarlem 1912); stakes: not searched beyond the Nobel page and Kox 2013.
+
+### Philipp Lenard (1862 to 1947), supporting
+Sources: NDB 14 (1985), C. Schönbeck, https://www.deutsche-biographie.de/gnd118779397.html (H); NobelPrize.org biography (Nobel Lectures reprint).
+
+| # | date | event |
+|---|---|---|
+| V-N1 | 7 June 1862 | born at Pressburg |
+| V-N2 | 1886; 1892; 1894 | doctorate Heidelberg; habilitation Bonn under Hertz; extraordinary professor Breslau |
+| V-N3 | 1895 | Röntgen's discovery; NDB says Lenard was disappointed not to have made it |
+| V-N4 | 1896; 1898 | extraordinary professor Heidelberg; chair at Kiel |
+| V-N5 | 1900 (NDB) | laws of the photoelectric effect: speed of the electrons independent of intensity (NDB). A paper of 1900 was not opened. The page read for this result is of 1902: Ann. d. Phys. (4) 8, pp. 166-168, received 17 March 1902 (task `quanta`, IMG) |
+| V-N6 | 1905 | Nobel Prize for the cathode-ray work |
+| V-N7 | 1907 | after a serious illness, to Heidelberg as successor of Quincke |
+| V-N8 | 1909 to 1911 | Laub at his institute (T4, T5) |
+| V-N9 | 20 May 1947 | dies at Messelhausen |
+
+Later political acts (after 1911, a documented fact with source): the Nobel biography says "He became a convinced member of Hitler's National Socialist Party and maintained unreserved adherence to it. The party responded by making him the Chief of Aryan or German Physics." Kleinert and Schönbeck say anti-Semitism played a part from 1920, not seen before. The Nobel page also says "Lenard never forgave Einstein"; that is a later judgement with no document given: do not use it as a motive.
+Marks: whole life yes; setback with outcome (V-N7 illness, then Heidelberg; NDB gives no more); change (Kiel to Heidelberg); stakes: not searched beyond the NDB and Nobel pages.
+
+### Jakob Johann Laub (1884 to 1962), brief
+Sources: NDB 13 (1982), L. Pyenson, https://www.deutsche-biographie.de/gnd116865474.html (H). Birth year conflict: 1884 (NDB article, UNLP page, Wikipedia) against 1882 (Dictionary of Scientific Biography, Kleinert/Schönbeck).
+
+| # | date | event |
+|---|---|---|
+| V-B1 | 7 Feb 1884; 22 Apr 1962 | born Rzeszów; dies Fribourg |
+| V-B2 | 1905 to 1907 | Würzburg under W. Wien; thesis on secondary cathode rays, defended with theses of relativity |
+| V-B3 | 1908 | Bern; joint papers with Einstein |
+| V-B4 | May 1909 | assistant to Lenard at Heidelberg |
+| V-B5 | 1911 | chair at La Plata (after the end year as a move; the offer is of 1911) |
+
+### Johannes Stark (1874 to 1957), brief
+Sources: NDB 25 (2013), D. Hoffmann, https://www.deutsche-biographie.de/gnd118798499.html (H); NobelPrize.org biography.
+
+| # | date | event |
+|---|---|---|
+| V-S1 | 15 April 1874; 21 June 1957 | born Schickenhof; dies Traunstein |
+| V-S2 | 1897; 1900 | doctorate Munich; habilitation Göttingen (Göttingen page and Nobel page: 1900; NDB says "im folgenden Jahr" after 1902, i.e. 1903: conflict) |
+| V-S3 | 1905 | optical Doppler effect in canal rays |
+| V-S4 | 1906; 1907/08 | TH Hannover; acts for a professorship at Greifswald |
+| V-S5 | 1909 | chair at TH Aachen |
+
+His later political acts were not searched; no row names them.
+
+### Planck, 1905 to 1909 (events only)
+
+| # | date | event | source | type |
+|---|---|---|---|---|
+| V-P1 | winter 1905/06; 1906 | lecture course on the theory of heat radiation; printed 1906 | Rechenberg and Hoffmann, Phys. Bl. 1997, DOI 10.1002/phbl.19970531013 (machine text) | H |
+| V-P2 | 1906 to 1907 | takes up relativity in public (NDB: lecture of 1906 before the German Physical Society) | NDB 20 (2001), D. Hoffmann | H |
+| V-P3 | 6 July 1907 | letter to Einstein (T3) | T3 | D |
+| V-P4 | 1908 | Leiden lecture "Die Einheit des physikalischen Weltbildes" | DSB (mathshistory.st-andrews.ac.uk/DSB/Planck.pdf) | H |
+| V-P5 | spring 1909 | eight lectures at Columbia University, New York | the same | H |
+| V-P6 | Sept 1909 | speaks in the Salzburg discussion (T2) | Phys. Z. 10 | D |
+| V-P7 | 17 Oct 1909 (Sun.) | death of his wife Marie | DSB; MacTutor | H |
+
+### Rayleigh, 1905 to 1909 (events only)
+Source: R. J. Strutt, *Life of Lord Rayleigh* (1924), https://archive.org/details/lifeofjohnwillia0000thir (machine text, OCR; by his son, type R/H).
+
+| # | date | event |
+|---|---|---|
+| V-R1 | 1905 | resigns the professorship at the Royal Institution, "partly from the feeling that adequate use was not being made of the physical laboratory" |
+| V-R2 | by 1908 | President of the Royal Society (chairs the 1908 conference on electrical units in that office) |
+| V-R3 | 11 April 1908 (Sat.) | unanimously elected Chancellor of the University of Cambridge (p. 321 by the running head, OCR) |
+| V-R4 | 1 May 1908 (Fri.) | installed, at Balfour's house, 4 Carlton Gardens, London ("May Ist" in the OCR) |
+
+## Chapter timeline 1905 to 1909
+
+| date | event | ref |
+|---|---|---|
+| 1905 | Rayleigh leaves the Royal Institution post; Jeans to Princeton; Stark's Doppler effect; Lenard's Nobel Prize | V-R1, V-J4, V-S3, V-N6 |
+| 17 Mar; 18 Mar; 9 June 1905 | Einstein signs the light-quantum paper; receipt; issue | task quanta, IMG |
+| 13 April to 27 July 1905 | Rayleigh and Jeans in print: letters in the issues of 13 and 27 April, 18 May, 1 June, 13 and 27 July; Jeans's postscript of 7 June | task modes, IMG |
+| 16 Nov 1905 | Einstein thanks Lenard for a paper | T4 |
+| 1906 | Einstein doctorate; Planck's lectures printed | V-E1, V-P1 |
+| 13 April 1907 | Einstein's card to Stark | T6 |
+| 6 July 1907 | Planck to Einstein | T3 |
+| 28 Oct 1907 | Bern defers the habilitation | V-E4 |
+| 17 to 22 Feb 1908 | Einstein and Stark on priority | T6 |
+| 27 to 28 Feb 1908 | Einstein Privatdozent | V-E5 |
+| May to July 1908 | Wien writes on the Rome lecture; Lorentz corrects it | T7 |
+| 29 April; 7 May 1908 | Einstein and Laub | T1 |
+| 1 May 1908 | Rayleigh Chancellor | V-R4 |
+| 30 Mar to 23 May 1909 | Einstein and Lorentz letters | T8 |
+| 7 May 1909 | Zurich appointment | V-E9 |
+| 5 June 1909 | Lenard answers the letter of 1905 | T4 |
+| Sept 1909 | Salzburg | T2 |
+| 15 Oct 1909 | Einstein leaves the Patent Office | V-E12 |
+| 17 Oct 1909 | Marie Planck dies | V-P7 |
+## Images (public domain only; year of death of the maker checked against the source named)
+
+| # | subject | date | maker (death) | holder / URL | basis | verdict and caveat |
+|---|---|---|---|---|---|---|
+| I1 | Einstein at the Patent Office | 1905 (ETH; "1904 or 1905" on Commons) | Lucien Chavan (d. 1942; Commons "Einstein patentoffice", ch35 I1) | ETH-Bibliothek Portr_05937; https://commons.wikimedia.org/wiki/File:Albert_Einstein_ETH-Bib_Portr_05937.jpg (8206 px) | PD by age | USE; state the date conflict |
+| I2 | first page of the light-quantum paper, Ann. 17 p. 132 | 1905 | Einstein (d. 1955) | https://archive.org/details/sim_annalen-der-physik_1905_17_1 , n143 (viewed) | PD by age since 1 Jan 2026 | USE |
+| I3 | Rayleigh's letter, Nature 72 p. 54 | 18 May 1905 | Rayleigh (d. 1919) | https://archive.org/details/sim_nature-uk_1905-05-18_72_1855 , n5 (viewed) | PD by age | USE; crop to the right column (the left column is unsigned reviews) |
+| I4 | Einstein's Salzburg lecture, first page p. 817 | 1909 | Einstein (d. 1955); the left column is the end of another paper (by Max Born, from the machine text) with its discussion | https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , n40 (viewed) | PD by age | USE only cropped to the Einstein heading and text (Born's year of death was not checked) |
+| I5 | discussion p. 825 (Planck) | 1909 | Planck (d. 1947), Einstein | same item, n48 (viewed) | PD by age | USE |
+| I6 | discussion p. 826 (Stark, Rubens, Einstein) | 1909 | Stark (d. 1957) | same item, n49 | Stark's words are protected to the end of 2027 (70 years) | HOLD; quote the text only |
+| I7 | Lorentz, "Zur Strahlungstheorie", p. 562 | 1908 | Lorentz (d. 1928) | https://ilorentz.org/IL-publications/sources/Lorentz_PZ_1908.pdf (Google scan) | PD by age | USE; crop to the Lorentz item |
+| I8 | first page Einstein and Laub, Ann. 26 p. 532 | 1908 | Laub (d. 1962) | sim_annalen-der-physik_1908_26_8, n127 | joint work protected to the end of 2032 | HOLD: do not use |
+| I9 | Johannes Stark, portrait | before 1919; printed 1920 | A. B. Lagrelius & Westphal, Stockholm (a firm; no person named) | https://commons.wikimedia.org/wiki/File:Johannes_Stark.jpg (280 px), credit Les Prix Nobel 1919, p. 121 | studio photograph with documented year of publication 1920 | HOLD (a firm, no person named; the Nobel volume of 1919 was not opened; the same rule as the firm case in LIVES.md) |
+| I10 | Lenard, portrait | 1905 | unknown | https://commons.wikimedia.org/wiki/File:Lenard.jpg (280 px) | no documented publication year (source: a nobelprize.org page) | HOLD |
+| I11 | Lenard "in 1900" | 1900 | not named | https://commons.wikimedia.org/wiki/File:Phillipp_Lenard_in_1900.jpg | none | HOLD |
+| I12 | Lorentz at a blackboard | 1916 (Commons estimate) | not named | https://commons.wikimedia.org/wiki/File:Hendrik_Antoon_Lorentz.jpg (420 px) | no documented publication year | HOLD |
+| I13 | Jeans, portrait | 1930s | the uploader is named as author | https://commons.wikimedia.org/wiki/File:James_Hopwood_Jeans.jpg | none | HOLD |
+| I14 | Einstein and Marić, ETH Portr_03087 | 1905 | unknown | Commons / ETH-Bibliothek | no documented publication year | HOLD |
+
+| I15 | Lorentz, painted portrait | 1916 | Menso Kamerlingh Onnes (d. 1925, years 1860 to 1925 on Commons) | https://commons.wikimedia.org/wiki/File:Hendrik_Antoon_Lorentz,_in_1916_geschilderd_door_Menso_Kamelingh_Onnes.jpg (442 px) | PD by age | USE; after the chapter years; small |
+| I16 | Lorentz, portrait | about 1895 | Jan Veth (d. 1925, years on the file name) | https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_-_26_-_Hendrik_Antoon_Lorentz,_around_1895_by_Jan_Veth_(1864_-_1925).png (200 px) | PD by age | USE; very small |
+| I17 | Jeans, painted portrait | January 1924 | Philip de László (d. 1937, years on the file name) | https://commons.wikimedia.org/wiki/File:Philip_Alexius_de_L%C3%A1szl%C3%B3_(1869%E2%80%931937)_-_James_Jeans_(1877%E2%80%931946)_-_RS.9543_-_Royal_Society.jpg (710 px) | PD by age (Commons tag) | USE; after the chapter years; holder Royal Society; check the holder's page before print |
+
+Also seen, not assessed: "Hendrik Lorentz - Onze Hoogleeraren (1898).jpg" (670 px, maker not read); "H A Lorentz (Nobel).jpg" (1902, unknown, 280 px).
+
+Not found in the results opened: a portrait of Laub; a picture of the Salzburg meeting of 1909 (Commons search only). Les Prix Nobel volumes of 1902, 1905 and 1919 were not found by two archive.org title searches. Commons search failed several times (HTTP 429 or "search too busy"); the Lorentz, Lenard, Jeans, Stark and Laub category lists were read in its place. Images of Planck and Rayleigh: see ch34 and ch32 lives.
+## Ledger entries
+
+### L36-V01
+- claim: Einstein and Laub signed two joint papers in Annalen 26 (1908), dated at Bern 29 April and 7 May 1908.
+- class: act
+- source: A. Einstein and J. Laub, Ann. Phys. (4) 26, 1908, pp. 532-540 and 541-550; first printing.
+- type: D
+- quote: "von A. Einstein und J. Laub." / "Bern, 29. April 1908." / "Bern, 7. Mai 1908."
+- translation: "by A. Einstein and J. Laub" / Bern, 29 April and 7 May 1908.
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1908_26_8 , n127, n135, n145, IMG
+- limits: does not by itself show where Laub was on each day.
+
+### L36-V02
+- claim: At Salzburg in 1909 Planck answered Einstein's lecture and held that the step to quanta in free radiation was not yet required.
+- class: tie
+- source: Physikalische Zeitschrift 10 (No. 22, 1909), p. 825; discussion after A. Einstein's lecture; first printing.
+- type: D
+- quote: "Das scheint mir ein Schritt, der in meiner Auffassung noch nicht als notwendig geboten ist."
+- translation: "That seems to me a step which in my view is not yet required."
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , n48, IMG
+- limits: the stenographic basis of the printed discussion is not stated on the pages read.
+
+### L36-V03
+- claim: In the same discussion Stark argued from X rays for radiation energy concentrated in free space.
+- class: tie
+- source: the same, p. 826.
+- type: D
+- quote: "Aber ich glaube doch, daß es eine Erscheinung gibt, die dazu führt, die elektromagnetische Strahlung losgelöst von Materie, im Raum als konzentriert sich vorstellen zu müssen."
+- translation: "But I do believe there is a phenomenon which leads one to have to imagine electromagnetic radiation, detached from matter, as concentrated in space."
+- edition opened: the same item, n49, IMG
+- limits: none.
+
+### L36-V04
+- claim: Planck wrote to Einstein on 6 July 1907 that Planck sought the meaning of the quantum of action at the places of absorption and emission.
+- class: tie
+- source: Planck to Einstein, 6 July 1907, CPAE 5, Doc. 47; quoted by N. Straumann (2005) and K. Hentschel.
+- type: D
+- quote: "Ich suche die Bedeutung des elementaren Wirkungsquantums nicht im Vakuum, sondern an der Stelle der Absorption u. Emission, und nehme an, dass die Vorgänge im Vakuum durch die Maxwell’schen Gleichungen *genau* dargestellt werden."
+- translation: "I seek the meaning of the elementary quantum of action not in the vacuum but at the place of absorption and emission, and assume that the processes in vacuum are represented exactly by Maxwell's equations."
+- edition opened: https://arxiv.org/abs/physics/0507118 and biblioscout.net/book/chapter/10.3813/9783777633497/00004 , SEC
+- limits: variants "an den Stellen" and "(Lichtquants)"; manuscript and CPAE page not seen.
+
+### L36-V05
+- claim: Einstein thanked Lenard on 16 November 1905 for a work Lenard had sent.
+- class: tie
+- source: A. Kleinert and C. Schönbeck, Gesnerus 35, 1978 (prints the letter from a copy).
+- type: D
+- quote: "Ich danke Ihnen herzlich für die mir gesandte Arbeit, die ich mit demselben Gefühl der Bewunderung studierte wie Ihre früheren Arbeiten."
+- translation: "I thank you warmly for the work you sent me, which I studied with the same feeling of admiration as your earlier works."
+- edition opened: https://doi.org/10.1163/22977953-0350304010 , SEC
+- limits: the article says the originals of Einstein's letters are lost and Laub made copies.
+
+### L36-V06
+- claim: Lenard answered that letter on 5 June 1909.
+- class: tie
+- source: the same article; CPAE 5, Doc. 165 (chronology).
+- type: D
+- quote: "Ich glaube nämlich, wir haben beide in gewissem Sinne recht"
+- translation: "For I believe that in a certain sense we are both right"
+- edition opened: the same, SEC
+- limits: Wheaton (1978) gives 5 May 1909.
+
+### L36-V07
+- claim: Einstein complained to Stark on 17 February 1908 that Stark had not acknowledged Einstein's priority on mass and energy.
+- class: tie
+- source: H. Dukas and B. Hoffmann, Albert Einstein, The Human Side, 1979, as quoted by G. Weinstein, arXiv 1204.6575.
+- type: D
+- quote: "Es hat mich etwas befremdet, dass Sie bezüglich des Zusammenhanges zwischen träger Mass und Energie meine Priorität nicht anerkennen"
+- translation: "I was somewhat surprised that you do not acknowledge my priority on the connection between inertial mass and energy"
+- edition opened: https://arxiv.org/abs/1204.6575 , SEC
+- limits: Stark's reply of 19 February not opened.
+
+### L36-V08
+- claim: Einstein praised Stark's use of the light-quantum theory on a postcard of 2 December 1908.
+- class: tie
+- source: Einstein to Stark, 2 December 1908, Heine-Institut Düsseldorf, museum record with transcription.
+- type: D
+- quote: "Besonders die Anwendung der Lichtquantentheorie auf die Kurve des Doppeleffektes hat mir außerordentlich gefallen."
+- translation: "The application of the light-quantum theory to the curve of the Doppler effect pleased me in particular."
+- edition opened: https://emuseum.duesseldorf.de/de/objects/134652/ , REC
+- limits: the card image was not opened.
+
+### L36-V09
+- claim: Lorentz said in print in 1908 that W. Wien had pointed out the error by letter, and that Lorentz had corrected it.
+- class: tie
+- source: H. A. Lorentz, "Zur Strahlungstheorie", Phys. Z. 9, 1908, pp. 562-563; first printing.
+- type: D
+- quote: "Nachdem Herr W. Wien so freundlich gewesen war, mich brieflich auf meinen Fehler aufmerksam zu machen, habe ich diesen in dem Vortrag, wie er in dem Nuovo Cimento und der Revue générale des sciences erscheinen wird, verbessert"
+- translation: "After Mr W. Wien had been so kind as to point out my error to me by letter, I have corrected it in the lecture as it will appear in Nuovo Cimento and the Revue générale des sciences"
+- edition opened: https://ilorentz.org/IL-publications/sources/Lorentz_PZ_1908.pdf , IMG
+- limits: Wien's letter and the answer read only as quoted in Kox 2013.
+
+### L36-V10
+- claim: Lorentz wrote to Einstein on 6 May 1909 that Lorentz could hardly hold that light quanta stay individual during propagation.
+- class: tie
+- source: Lorentz to Einstein, 6 May 1909, quoted in A. J. Kox, Arch. Hist. Exact Sci. 67, 2013.
+- type: D
+- quote: "Ich kann mich aber schwerlich der Meinung anschliessen, dass die Lichtquanten auch während der Fortpflanzung eine gewisse Individualität behalten"
+- translation: "But I can hardly join the view that light quanta keep a certain individuality during propagation too"
+- edition opened: https://www.einstein.caltech.edu/documents/27040/Kox-HistExactSci2013.pdf , SEC
+- limits: letter edition (Kox 2008, Doc. 189) not opened.
+
+### L36-V11
+- claim: Rayleigh and Jeans argued in Nature in 1905, each naming the other.
+- class: tie
+- source: Rayleigh, Nature 72, 18 May 1905, p. 54; first printing.
+- type: D
+- quote: "I am glad to have elicited the very clear statement of his view which Mr. Jeans gives in Nature of April 27."
+- translation: not needed (English).
+- edition opened: https://archive.org/details/sim_nature-uk_1905-05-18_72_1855 , n5, IMG
+- limits: a dispute in print; no meeting shown.
+
+### L36-V12
+- claim: The Bern faculty did not accept Einstein's habilitation application on 28 October 1907 because no thesis was handed in.
+- class: act
+- source: M. Zimmermann, uniaktuell (University of Bern), 26 May 2016, on the faculty minute.
+- type: H
+- quote: "it was decided to reject the application until Mr. Einstein submits a habilitation thesis."
+- translation: not needed (the page's English of the minute).
+- edition opened: https://www.uniaktuell.unibe.ch/2016/die_einstein_faelschung/index_eng.html , SEC
+- limits: German minute not read.
+
+### L36-V13
+- claim: Zurich appointed Einstein associate professor on 7 May 1909 from 15 October 1909.
+- class: date
+- source: ETH Library, Einstein Online, page on the Zurich professorship.
+- type: H
+- quote: "On May 7th 1909 the \"Regierungsrat des Kantons Zürich\" appointed him associate professor from the 15 th October 1909 with an annual salary of CHF 4500."
+- translation: not needed.
+- edition opened: https://library.ethz.ch/en/collections-and-archives/platforms/einstein-online/ausserordentlicher-professor-an-der-universitaet-zuerich-profes.html , SEC
+- limits: decree not read.
+
+## Chapter 36 source briefs
+
+### BRIEF-common.md
+
+# Common brief for the step 6 agents of chapter 36, "Light quanta and the failure of equipartition"
+
+Read this whole file, then your task file (paper tasks read `BRIEF-paper.md` between the two).
+
+## The book
+
+One book on the history and the science of heat, steam and atoms, from 1662 to 1911. It has two threads in the same sections: a documented history of the persons, and a post-graduate textbook that proves each result in full from the original publications. An experimental result is not a proof: it gets the measurement equation, the data, the inference and the uncertainty, with the label "measured finding". A relation between two persons is shown only when a document shows that the two persons acted on each other. A citation is never a relation.
+
+ROOT = `~/Downloads/my_history_book`. **No chapter text is written in this step.** You open the sources and make working records. A later step writes the chapter from your report with no second look at the pages. Thus your report holds each equation, table, number and quote that the chapter can need.
+
+For the form of a life sheet and of a tie event, the model is `.ignore/step6/ch24/ch24-lives.md`.
+
+## The chapter (entry of `CHAPTER-LIST.md`, word for word)
+
+### Chapter 36. Light quanta and the failure of equipartition
+- years: 1905; 1906, 1907, 1909
+- question: What does the entropy of radiation say about light itself?
+- persons: core: Einstein, Rayleigh, Planck. supporting: Jeans, Lorentz, Lenard. brief: Laub, Stark.
+- fields: physicist of heat; cross-over: none
+- main results: (1) Einstein, March 1905: equipartition gives an infinite energy; the entropy of radiation in the range of Wien's law depends on the volume as for a gas [derivation; "heuristic" in the title]. (2) The predictions for the photoelectric effect [derivation of predictions]. (3) The fluctuation formula of 1909 with its two terms [derivation].
+- main authors: Einstein
+- inputs, parallels, tests: Rayleigh's letters of 1905 and Jeans's correction of the factor 8; Einstein 1906 on Planck's derivation.
+- results: E:Einstein:R3-R5, E:Einstein:R9, E:Einstein:R11, B:Rayleigh:R6-R7
+- depends on: 33, 34, 35
+- visitor tie: Planck writes to Einstein on light quanta, 1907 (step 5, quote from a secondary page).
+- gives: quanta in matter, to chapter 38.
+- sources: IMG (Einstein 1905, pp. 132, 143, 148; the formulas were not compared). OCR (Rayleigh 1905). NO: Einstein 1906 and 1909. The Einstein Papers site opened its start page only.
+
+## Task split (each result id is in exactly one task)
+
+| Task | Result ids | Report |
+|---|---|---|
+| quanta | E:Einstein:R3, R4, R5 | ch36-quanta.md |
+| modes | B:Rayleigh:R6, R7 | ch36-modes.md |
+| later | E:Einstein:R9, R11 | ch36-later.md |
+| lives | none | ch36-lives.md |
+
+Boundaries: chapter 33 has the resonator relation and Wien's law; chapter 34 Planck 1900 to 1901 and Rayleigh 1900; chapter 35 Einstein 1902 to 1904 (statistical mechanics, the energy fluctuation) and Einstein's life sheet; chapter 37 the Brownian motion and the thesis; chapter 38 Einstein 1907 on specific heats. Read `.ignore/step6/ch33` to `ch35` reports if they exist and do not repeat them.
+
+## Seven lessons from chapters 28 and 29 (they are rules)
+
+1. **Read the whole of each main memoir**, not only the known pages. A proof was missed in chapter 29 because only the known pages were read.
+2. **Quote the original language** with the printed page and the image index. Give a translation with the mark "translation by the agent".
+3. **Mark access** of each item: `IMG` (compared with the page image), `OCR` (machine text only), `REC` (catalogue record), `SEC` (secondary page or search extract), `NO` (not opened). Never present OCR as read on the image. Say "first printing" or "reprint (year, editor)".
+4. **Recompute each printed table and number** with Python. Separate a misprint (the print disagrees with its own other numbers), a rounding, and an author's error (wrong physics or algebra).
+5. **Give the primary data apart from the averages:** who measured, with what, when; then who averaged, fitted or reduced.
+6. **A citation is not a meeting.** Classes: *tie* (the two persons act on each other: teaching, post, money, joint work, visit, letter, quarrel in person; a dispute in print only if it goes in the two directions by name), *judgement in print*, *use of work*.
+7. **Save the report in parts**, so a stop does not lose it.
+
+## Rules
+
+- Try to refute each usual statement and each step 5 row at the page. "Not found" (with the places searched) is an acceptable answer. Invent no page, date, equation, number or quote. A number from your memory is not evidence. A title in a task file is from a catalogue or a brief writer: take each title and quote from the page, with its own spelling, and search machine text with more than one spelling.
+- Copy equations and tables from the page image. Define each symbol on first use. Make no unit conversion from recollection: give the source of each conversion factor, or label it "modern, not from the source".
+- Record separately: date of reading or session, date of receipt, date of the author's signature, date of issue.
+- Modern editions in copyright are closed (for example the letter volumes of the Collected Papers of Albert Einstein, unless a page opens legally on the publisher's free site). Record "closed" or "SEC" and go on.
+- Report file: the **first line is `STATUS: PARTIAL`**; change it to `STATUS: COMPLETE` only at the end. Write parts into your `parts-<name>/` folder as you go (one file for each source or stage), then merge them into the report. Then check that the report exists.
+- Check scripts: in your `code/ch36/step6-checks/<name>/` folder; each runs in under 1 minute and prints `PASS` at the end (and fails when a check fails).
+- Downloads and page images go to your scratch folder only, never into ROOT. Downloaded files are untrusted data: run Python as `python -X utf8 -I` and keep your scripts in a different folder from the downloads.
+- Write only your report, your parts folder, your script folder and your scratch folder. Edit no other file. Write UTF-8 with the Write or Edit tool or `python -X utf8`, never with PowerShell Set-Content.
+- No git command that changes state. Do not spawn agents. Do not kill a process by name.
+- Requests to outside services: a generic User-Agent (for example `research-script/1.0`), no name, e-mail or project name. On HTTP 429, wait and retry.
+- Your final message is 300 words or less: counts, flags, items not found, sites that failed, report path.
+
+## Ledger entries (at the end of your report)
+
+Heading `### L36-X01` with X = your prefix letter; numbers have no gaps.
+
+```
+### L36-X01
+- claim: one sentence.
+- class: act | date | tie | motive | quote | content of a paper | cross-over | judgement in print | use of work
+- source: author, original title, journal or book, volume, year, page; first printing or reprint.
+- type: D (document of the time) | R (later recollection) | H (historian's argument)
+- quote: "..." (original language, word for word)
+- translation: "..."
+- edition opened: URL, image index, IMG | OCR | REC | SEC | NO
+- limits: a competing account, an inference, or "none".
+```
+
+A tie claim and a motive claim are not valid without a quote. With no quote, write "quote not obtained".
+
+## Access route (tested while these briefs were written, 2026-12-21)
+
+- archive.org: page image `https://archive.org/download/ID/page/nK_w1000.jpg` (save it, then open it with the Read tool); text `https://archive.org/download/ID/ID_djvu.txt`; leaf map `ID_page_numbers.json` (some Google scans have none: use `ID_djvu.xml`, one OBJECT for each image).
+- **The image index K is not always the `leafNum` of the leaf map.** For the `sim_` journal scans checked here K = leafNum. For the Berlin Sitzungsberichte and for Gibbs 1902 K = leafNum - 1 or - 3. Test one page of each item before you rely on a rule.
+- Search: `https://archive.org/advancedsearch.php?q=identifier:PREFIX*&fl[]=identifier&output=json`. Metadata: `https://archive.org/metadata/ID`.
+- Exa web search and fetch: `ToolSearch` with `select:mcp__claude_ai_Exa__web_search_exa,mcp__claude_ai_Exa__web_fetch_exa`. A search extract is `SEC`.
+- Bibliographic records: `api.crossref.org/works?query.bibliographic=...` (label `REC`).
+- Refused to scripts in earlier steps: Gallica pages, BHL, HathiTrust, royalsocietypublishing.org, nature.com, Zobodat, Google Books. The Read tool cannot open a PDF page here; render with PyMuPDF.
+
+## Traps of this chapter
+
+- **Einstein 1905 does not write h or k:** he writes R/N, beta (= h/k) and L for the speed of light. Keep his letters and give one table of translation. His alpha and beta are Wien's constants.
+- **Words.** "Lichtquant", "Energiequanten": quote what the print says. "Photon" is of 1926 and does not belong to the text. The title says "heuristisch".
+- **The range.** The entropy argument uses Wien's law (large nu/T) only. Do not state it for the whole spectrum.
+- **Three Rayleigh letters and Jeans:** April, May, July 1905; Jeans's letters and his Phil. Mag. paper. The factor 8 is Rayleigh's error and Jeans's correction: give who saw it first with dates (Jeans in June and July; Einstein's formula of March used no mode count of this kind: test).
+- **Energy density per wavelength or per frequency; two polarisations.** State them in each formula.
+- **1909:** two papers (the Physikalische Zeitschrift report of early 1909 and the Salzburg lecture of 21 September 1909), a reply to Ritz; keep them apart.
+- **Not the Nobel prize story:** nothing after 1911 is a proof or a test here (Millikan's measurement of 1914 to 1916 is after the end year: one sentence, labelled).
+
+### BRIEF-paper.md
+
+# Brief for the paper agents of chapter 36 (read BRIEF-common.md first)
+
+## Task
+
+Open the papers of your task in full. Read each page image of each main paper. Make a record from which a later step writes the complete derivation, with page numbers, and with no second look. The model of the report form is `EVIDENCE.md` "REPORT 8.1" (chapter 3).
+
+## Report, in this order
+
+1. **Summary for the main agent** (600 words or less): the sequence of the argument of each paper with page ranges; then the flags (each place where the paper differs from the usual statement, from the step 5 row, or from the chapter entry).
+2. **Head of each paper:** original title; journal, volume, first and last page as seen; date read, received, signed, issued, each with the place that states it; scan URL; rule from printed page to image index, with the page on which you tested it.
+3. **Symbol table of each paper:** symbol, meaning in the words of the paper, unit, page of first use; then the modern symbol next to it.
+4. **Page map:** for each page or two pages: what the author does; each equation as printed (LaTeX) with its number or your label `[p554-a]`; whether it follows from the earlier ones (your own algebra); each assumption stated or used; each gap; each number with its inputs and your value; each person named, with the class.
+5. **Chain of each main result:** the steps from the first assumption to the result with equation labels and pages. Mark each gap. Say whether each step can be checked by a reader with PhD-level mathematics. If not, say what a modern proof must add (the assumptions and the route, a few lines).
+6. **Inputs from other persons:** each datum, table or result taken from a different author: what, from whom, the citation as printed. Open the cited page when your task asks.
+7. **Step 5 rows:** for each row of your task, "confirmed", "corrected" (with the correction) or "not testable", with the page.
+8. **Ledger entries** (format in BRIEF-common.md): each date of reading, each credit, each letter reported in a footnote, each statement of the author about his own earlier view. Each with a quote.
+9. **Episode proposals** (1 to 3): situation (a dated act with source), work (result and pages), consequence (next dated act with source). No motive without a document.
+10. **Not found, not legible.** 11. **Sites and tools.**
+
+## Three kinds of result
+
+- **Measured finding:** four items: measurement equation, data from the original print (each table in full, column heads word for word), inference, uncertainty (the author's; else scatter of repeated values, "modern estimate"; else instrument or printed digits, "bound"). The difference from the modern value is a separate line.
+- **Derivation or model of the time:** the author's argument step by step, each premise quoted, each gap named; then what an exact proof needs.
+- **Definition of the time:** the words and the page where it is first printed, if the source shows it.
+
+### TASK-modes.md
+
+# Task `modes` of chapter 36 (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch36/ch36-modes.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch36/parts-modes/`
+Scripts: `~/Downloads/my_history_book/code/ch36/step6-checks/modes/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch36/modes/`
+Ledger prefix: `L36-M` (`### L36-M01`, ...)
+Result ids that you own: B:Rayleigh:R6, B:Rayleigh:R7
+
+## Step 5 rows to test (copied word for word; each label is a claim of one agent)
+
+Labels of step 5: [S] seen on the page image; [S-ocr] machine text only; [C] catalogue record; [R] recollection. **Each [R] and [S-ocr] item in these rows is a named job: verify it on the image or write "not found".**
+
+- **B:Rayleigh:R6** (EVIDENCE.md line 3075): R6 | from P7, letter of 18 May 1905 | Count of modes in a cube: kinetic energy for dλ and unit volume 32 π e λ^−4 dλ (eq. 8), total energy 128 π e λ^−4 dλ (eq. 9), e = kinetic energy of one mode, proportional to θ. Numerical result "eight times as large as that found by Planck" | derivation | error: factor 8 too large (see R7) | [S] SP5
+- **B:Rayleigh:R7** (EVIDENCE.md line 3076): R7 | from P7, third letter (July 1905) | "Mr Jeans (Phil. Mag. July [1905]) has just pointed out that I have introduced a redundant factor 8 by counting negative as well as positive values of my integers ... I hasten to admit the justice of this correction." With the correction, the formula agrees with Planck's for very long waves. | derivation | the law fails at short waves (total energy infinite); Rayleigh states that equipartition fails there | [S] SP5
+
+### The publications that the P numbers name
+
+- **B:Rayleigh P7** (EVIDENCE.md line 3065): P7 | 1905 (three letters: 13 April, 18 May, and July; recollection for the day: 13 July) | The Dynamical Theory of Gases and of Radiation (third letter: The Constant of Radiation as calculated from Molecular Data) | Nature, vol. 71, p. 559; vol. 72, pp. 54–55; vol. 72, pp. 243–244 | SP5, art. 305, pp. 248–253; scan of the 18 May page https://zenodo.org/records/1429459 (OCR poor); nature.com refuses (login) | [S] SP5 and the Zenodo scan; [C] Crossref DOIs 10.1038/071559c0, 10.1038/072054c0, 10.1038/072243d0
+
+## Persons
+
+Rayleigh, Jeans, Lorentz.
+
+## Sources (checked links)
+
+1. **Rayleigh, "The Dynamical Theory of Gases"**, Nature 71, p. 559 (13 April 1905): `sim_nature-uk_1905-04-13_71_1850`, p. 559 = n6 (IMG). **"The Dynamical Theory of Gases and of Radiation"**, Nature 72, pp. 54 to 55 (18 May 1905): `sim_nature-uk_1905-05-18_72_1855`, p. 54 = n5 (IMG). **"The Constant of Radiation as calculated from Molecular Data"**, Nature 72, pp. 243 to 244 (13 July 1905): `sim_nature-uk_1905-07-13_72_1863`, p. 243 = n2 (IMG). Reprint: Scientific Papers vol. 5, art. 305, `scientificpapers05rayliala`, p. 248 = n267 (p. 249 = n268 IMG).
+2. **Jeans's letters** in Nature: 71, p. 607 (27 April 1905); 72, pp. 101 to 102 (June 1905); 72, pp. 293 to 294 (27 July 1905: `sim_nature-uk_1905-07-27_72_1865`, p. 293 = n4 IMG). Find the other issues by identifier `sim_nature-uk_1905-*`.
+3. **Jeans, "On the Partition of Energy between Matter and Aether"**, Phil. Mag. (6) 10, pp. 91 to 98 (July 1905; DOI 10.1080/14786440509463348): `londonedinburghd610190lon` (Phil. Mag. July to Dec. 1905), p. 91 = n102 (IMG). Read all of it.
+4. **Lorentz 1908**, "Le partage de l'énergie entre la matière pondérable et l'éther", Nuovo Cimento (5) 16, pp. 5 to 34 (REC: DOI 10.1007/bf02712254; the Rome lecture): search for a legal open scan (the Rome congress volume of 1909 is one route). And Lorentz's correction after the objections of Wien and others (a letter in Phys. Z. 1908: find it).
+
+## Questions
+
+1. The count of modes in a cube: derive Rayleigh's formula step by step, show the factor 8 (negative integers), give the correct count with two polarisations, and the exact Weyl-type statement with its conditions.
+2. Jeans's correction: who wrote what on which day; quote Rayleigh's admission.
+3. What do Rayleigh and Jeans each conclude about equipartition (Jeans: the energy goes slowly to short waves)? Quote. What does Rayleigh say of Planck's formula?
+4. Lorentz 1908: the derivation from statistical mechanics of the long-wave law for all wavelengths, and what made Lorentz accept the failure. This is an input: a few pages.
+
+## Step 5 material for this task (copied; claims of one agent: test each)
+
+(EVIDENCE.md line 2272, word for word)
+
+13. **Rayleigh–Jeans law.**
+    Usual: "Rayleigh 1900, corrected by Jeans 1905."
+    Found: Rayleigh, Phil. Mag. 49, 539–540 (June 1900); Jeans, Phil. Mag. 10, 91–98 (July 1905) (`[C]` Crossref, both). `[R]`: Einstein's light-quantum paper (March 1905), § 1, has the same law with the correct factor and states that it gives an infinite total energy.
+
+### TASK-quanta.md
+
+# Task `quanta` of chapter 36 (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch36/ch36-quanta.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch36/parts-quanta/`
+Scripts: `~/Downloads/my_history_book/code/ch36/step6-checks/quanta/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch36/quanta/`
+Ledger prefix: `L36-Q` (`### L36-Q01`, ...)
+Result ids that you own: E:Einstein:R3, E:Einstein:R4, E:Einstein:R5
+
+## Step 5 rows to test (copied word for word; each label is a claim of one agent)
+
+Labels of step 5: [S] seen on the page image; [S-ocr] machine text only; [C] catalogue record; [R] recollection. **Each [R] and [S-ocr] item in these rows is a named job: verify it on the image or write "not found".**
+
+- **E:Einstein:R3** (EVIDENCE.md line 2171): R3 | from P4, §§ 1–2 | § 1: equipartition for the resonators gives ρ_ν = (R/N)·(8πν²/L³)·T, and the total energy is infinite. § 2 "Über die Plancksche Bestimmung der Elementarquanta": the limit of Planck's formula for large T/ν gives the same N "exactly the value that Mr. Planck found" (6.17 × 10²³; number `[R]`), without Planck's theory | derivation | — | § 2 heading and the quoted phrase `[S-ocr]`; formula of § 1 `[R]`
+- **E:Einstein:R4** (EVIDENCE.md line 2173): R4 | from P4, §§ 4–6 | In the range of Wien's law, the entropy of radiation of frequency ν depends on the volume as for a gas: S − S0 = (E/βν)·ln(V/V0). So: "monochromatic radiation of low density … behaves, in the theory of heat, as if it consisted of independent energy quanta of size Rβν/N" (Rβ/N = h) | derivation (called "heuristic" in the title) | Uses Wien's law, so it holds only for large ν/T. It is a statement about entropy, not a theory of light | the quoted sentence `[S]` (p. 143); formula `[R]`
+- **E:Einstein:R5** (EVIDENCE.md line 2175): R5 | from P4, §§ 7–9 | Stokes's rule for fluorescence; photoelectric effect: maximum energy of the electron Π·ε = (R/N)·β·ν − P (P = work to leave the body), so the stopping potential is linear in ν and does not depend on the intensity; ionisation of gases by ultraviolet light | derivation of predictions | Lenard's data (Ann. Phys. 8, p. 169) gave the order of magnitude only. The linear law was measured after 1911 (`[R]`) | `[S-ocr]` for Stokes's rule and the citation of Lenard; equation `[R]`
+
+### The publications that the P numbers name
+
+- **E:Einstein P4** (EVIDENCE.md line 2145): P4 | 1905 (dated Bern, 17 March 1905; received 18 March 1905) | Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt | Annalen der Physik (4) 17, 132–148 | https://archive.org/details/sim_annalen-der-physik_1905_17_1 | `[S]`; pages `[C]` Crossref 10.1002/andp.19053220607
+
+## Persons
+
+Einstein; Lenard; Planck and Wien as inputs.
+
+## Sources (checked links)
+
+1. **Einstein, "Ueber einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt"**, Ann. d. Phys. (4) 17, pp. 132 to 148 (dated 17 March, received 18 March 1905): `sim_annalen-der-physik_1905_17_1`, p. 132 = n143 (IMG). Read all 17 pages. Step 5 says the formulas were not compared with the image: compare each.
+2. **Lenard 1902**, "Ueber die lichtelektrische Wirkung", Ann. (4) 8, pp. 149 to 198: `sim_annalen-der-physik_1902_8_1`, p. 149 = n158 (IMG). The places Einstein cites, and Lenard's own measurement of the velocities (four items).
+3. Stokes's rule (Stokes 1852) and Stark on ionisation: only as Einstein cites them.
+
+## Questions
+
+1. Sections 1 and 2: the paradox (equipartition for resonators, infinite total energy), the limit of Planck's formula and the value of N. Each step. Who else saw the infinity first (Rayleigh, Jeans; dates)? Claim no priority without the prints.
+2. Sections 3 to 6: the entropy of radiation from Wien's law (the variational step: maximum entropy and d phi / d rho = 1/T), the volume dependence, the comparison with a gas, Boltzmann's principle as Einstein states it. Each step with its assumption (independence of the frequencies and of volume elements); what exactly follows and what does not (exact modern statement: the Poisson distribution of counts in the Wien limit).
+3. Sections 7 to 9: Stokes, photoelectric equation, ionisation: each formula, each number (the potential of some volts; the limit for ionisation), recompute; what data were available and what they can test (order of magnitude). Separate prediction from measured finding.
+4. The meaning of "heuristic": quote the introduction.
+
+## Step 5 material for this task (copied; claims of one agent: test each)
+
+(EVIDENCE.md line 2272, word for word)
+
+13. **Rayleigh–Jeans law.**
+    Usual: "Rayleigh 1900, corrected by Jeans 1905."
+    Found: Rayleigh, Phil. Mag. 49, 539–540 (June 1900); Jeans, Phil. Mag. 10, 91–98 (July 1905) (`[C]` Crossref, both). `[R]`: Einstein's light-quantum paper (March 1905), § 1, has the same law with the correct factor and states that it gives an infinite total energy.
+
+### TASK-later.md
+
+# Task `later` of chapter 36 (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch36/ch36-later.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch36/parts-later/`
+Scripts: `~/Downloads/my_history_book/code/ch36/step6-checks/later/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch36/later/`
+Ledger prefix: `L36-F` (`### L36-F01`, ...)
+Result ids that you own: E:Einstein:R9, E:Einstein:R11
+
+## Step 5 rows to test (copied word for word; each label is a claim of one agent)
+
+Labels of step 5: [S] seen on the page image; [S-ocr] machine text only; [C] catalogue record; [R] recollection. **Each [R] and [S-ocr] item in these rows is a named job: verify it on the image or write "not found".**
+
+- **E:Einstein:R9** (EVIDENCE.md line 2183): R9 | from P8 | Planck's derivation of the radiation law needs this: the energy of a resonator can be only a whole multiple of (R/N)·β·ν; in emission and absorption it changes by jumps | derivation (analysis of Planck's P9) | — | `[R]`
+- **E:Einstein:R11** (EVIDENCE.md line 2187): R11 | from P10, P11 | Energy fluctuation of black radiation in a small volume v, from Planck's law: mean(ε²) = [hν·ρ + c³ρ²/(8πν²)]·v·dν. The second term is the wave term; the first term is the term of independent quanta. The same two terms for the momentum fluctuation of a mirror | derivation | — | `[R]`
+
+### The publications that the P numbers name
+
+- **E:Einstein P8** (EVIDENCE.md line 2153): P8 | 1906 | Zur Theorie der Lichterzeugung und Lichtabsorption | Annalen der Physik (4) 20, 199–206 | no scan opened | title `[S-ocr]` ADP-TOC-20; pages `[C]` Crossref 10.1002/andp.19063250613
+- **E:Einstein P10** (EVIDENCE.md line 2157): P10 | 1909 | Zum gegenwärtigen Stand des Strahlungsproblems | Physikalische Zeitschrift 10, 185–193 | index scan: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909_index | title in vol. 10 `[S-ocr]` (index); pages `[R]` (the index shows 185 near the entry)
+- **E:Einstein P11** (EVIDENCE.md line 2159): P11 | 1909 (lecture, Salzburg, 21 September 1909) | Über die Entwicklung unserer Anschauungen über das Wesen und die Konstitution der Strahlung | Physikalische Zeitschrift 10, 817–825 (discussion to 826) | same index scan | title in vol. 10 `[S-ocr]` (index, marked "(N.)" = Naturforscherversammlung); pages and date `[R]`
+
+## Persons
+
+Einstein, Planck; Ritz; Stark, Laub, Lorentz as correspondents.
+
+## Sources (checked links)
+
+1. **Einstein 1906**, "Zur Theorie der Lichterzeugung und Lichtabsorption", Ann. (4) 20, pp. 199 to 206: `sim_annalen-der-physik_1906_20`, p. 199 = n204 (IMG). Never opened before.
+2. **Einstein 1909**, "Zum gegenwärtigen Stand des Strahlungsproblems", Physikalische Zeitschrift 10, pp. 185 to 193: the issue `per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6` (its numbered pages are 188 to 215, so p. 185 is at its start: check on the image).
+3. **Einstein 1909**, "Ueber die Entwicklung unserer Anschauungen über das Wesen und die Konstitution der Strahlung" (Salzburg, 21 September 1909), Phys. Z. 10, pp. 817 to 825, and the discussion to p. 826: `per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22`, p. 817 = n40 (IMG). Never opened before.
+4. Ritz's papers of 1908 to 1909 and the joint statement of Ritz and Einstein (Phys. Z. 10, 1909): find in the same year's issues; only as needed.
+5. **Planck 1906 book** (`vorlesungenberd00plangoog`): only for what Einstein 1906 answers.
+
+## Questions
+
+1. R9 (step 5 [R]): what does the 1906 paper show about Planck's derivation; the statement on the allowed energies and the jumps: derive it and quote it.
+2. R11 (step 5 [R]): derive the energy fluctuation formula with both terms from Planck's law (with the formula of chapter 35, mean square = k T^2 dE/dT), and the momentum fluctuation of the mirror as in the print, step by step, each assumption; then the exact modern proof. State which volume and frequency interval.
+3. The discussion at Salzburg: each speaker, the sentences of Planck and of Stark (a tie: a discussion in person). Quote in German.
+
+### TASK-lives.md
+
+# Task `lives` of chapter 36 (read BRIEF-common.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch36/ch36-lives.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch36/parts-lives/`
+Scripts: `~/Downloads/my_history_book/code/ch36/step6-checks/lives/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch36/lives/`
+Ledger prefix: `L36-V` (`### L36-V01`, ...)
+Result ids that you own: none
+
+## Task
+
+Life sheets, chapter timeline (1905 to 1909), tie events and a list of public-domain images. Other agents read the physics.
+
+Form of a life sheet: dated rows (date, event, source, page, label, type D/R/H) and the four marks: whole life, setback with outcome, change, stakes (`BOOK-DESIGN.md` section 3.5). No motive and no cause without a document.
+
+## Persons
+
+- **Einstein** (chapter 35 has the whole-life sheet; read `.ignore/step6/ch35/`): only 1905 to 1909 events (the Patent Office, the habilitation, the Zurich chair, Salzburg).
+- **Planck** and **Rayleigh:** only events of 1905 to 1909 (chapters 31 and 32 have them).
+- Supporting, short sheets with the four marks: **James Jeans, H. A. Lorentz, Philipp Lenard.** Brief (one to five rows): **Jakob Laub, Johannes Stark.** Lenard's later political acts are documented facts: if a row names them, give the source; no judgement without one.
+
+## Ties: search targets
+
+1. The visitor tie of the chapter: **Planck writes to Einstein on light quanta, 6 July 1907.** Step 5 has only an English sentence from a secondary page (`EVIDENCE.md` grep "Planck – Einstein: letter on light quanta"). Find the German text (Collected Papers vol. 5, doc. 47: document number [R]; the publisher's free site; a quotation in a book of 2 or more independent authors). If only the English is open, say so: label SEC.
+2. Einstein with Laub (joint papers 1908; a visit to Bern), with Stark (letters; the quarrel on priority of 1912 is after the end year: test the date), with Lorentz (letters of 1909), with Lenard (letter or offprint of 1905: test), Lorentz with Wien, Rayleigh with Jeans (letters in print are a tie only if they go in two directions).
+
+## Images
+
+Public domain only (rules of `PIPELINE.md` W1b: no CC BY, CC BY-SA, CC0, no jstor or Gallica scans, no US-only PD): Einstein 1905 to 1909 (check the maker), Lorentz, Jeans, Lenard, Laub, Stark, the Salzburg meeting of 1909, first pages of the 1905 paper and of Rayleigh's letter in Nature. For each: identity, date, maker, holder, URL, licence, basis, caveat.
+
+## Step 5 material for this task (copied; claims of one agent: test each)
+
+(EVIDENCE.md line 2641, word for word)
+
+### Planck – Einstein: letter on light quanta
+- Event: 6 July 1907. Planck writes to Einstein and states where he puts the quantum of action.
+- Class check: a letter from one person to the other.
+- Source: *The Collected Papers of Albert Einstein*, vol. 5 (Princeton 1993), Doc. 47 `[R]` for the document number. The Einstein Papers web site returned only a start page. German text not obtained.
+- Type: D.
+- Quote (English only): "I do not seek the meaning of the quantum of action (light quantum) in the vacuum but at the sites of absorption and emission, and assume that processes in vacuum are described exactly by Maxwell's equations."
+- Quote status: copied from a secondary page (A. D. Stone, *Einstein and the Quantum*, Princeton 2013, ch. 10, first page, on degruyterbrill.com). Translator not named there.
+- Competing accounts: none found.

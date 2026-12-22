@@ -8,7 +8,7 @@ Run date 2026-12-22. One agent, no helper started. Access: IMG page image viewed
 - Ties with documents: Einstein with Planck (letter 1907; Salzburg 1909), Laub (two papers), Stark (letters 1907-1908; Salzburg), Lenard (letters 1905, 1909), Lorentz (letters 1909); Lorentz with Wien (1908); Rayleigh with Jeans (print, both directions).
 - The visitor tie now has a German text (SEC, quotations by two authors), with wording variants (T3).
 - Flags: Laub born 1884 or 1882; Stark habilitation 1900 or 1903; Lenard's answer 5 June or 5 May 1909; Einstein's promotion March or April 1906 (ch35 F1); Kleinert/Schönbeck date Laub's Bern stay 1907, against letters of 1908; their 1908 date of the Einstein letter on Lenard conflicts with Laub's post of 1909.
-- Not opened: CPAE texts (site redirects; volumes in copyright), Kox 2008 letter edition, Stark's replies, Lorentz-Planck letter of 1908, Nature 13 April 1905, Les Prix Nobel plates.
+- Not opened: CPAE texts (site redirects; volumes in copyright), Kox 2008 letter edition, Stark's replies, Lorentz-Planck letter of 1908, Les Prix Nobel plates. Nature of 13 April 1905 was not opened by this task; task `modes` read it on the image.
 - Doubts: several sheet rows rest on web pages (H, SEC). Do not use the Nobel page's sentence on Lenard's motive.
 ## Ties from documents of the time (page images, read 2026-12-22)
 
@@ -26,7 +26,7 @@ Run date 2026-12-22. One agent, no helper started. Access: IMG page image viewed
 - Stark p. 826: "Aber ich glaube doch, daß es eine Erscheinung gibt, die dazu führt, die elektromagnetische Strahlung losgelöst von Materie, im Raum als konzentriert sich vorstellen zu müssen." (the phenomenon he names: X rays act on a single electron at distances "bis zu 10 m").
 - Einstein p. 826: "Ich denke mir ein Quantum als eine Singularität umgeben von einem großen Vektorfeld." and "Ich sehe eine prinzipielle Schwierigkeit in den Interferenzerscheinungen nicht." ("I think of a quantum as a singularity surrounded by a large vector field." / "I see no difficulty of principle in the interference phenomena.")
 - Rubens p. 826 proposes a test (scintillation by gamma and X rays).
-- Day: the issue prints the session head "Dienstag, den 21. September, vormittags 9 Uhr." (machine text, OCR); no later session head was found in that text, and the lecture follows it. The meeting ran 19 to 25 September 1909 (contents page, OCR).
+- Day: [corrected 2026-12-22 before the copy] the programme on p. 778 (image n1, IMG) prints "3. Sitzung, Dienstag, den 21. September, nachmittags 3 Uhr. Vorsitzender: Voigt (Göttingen)." and the lecture as no. 17, first of that session. The head "vormittags 9 Uhr", which this task found in the machine text, belongs to an earlier session. The heading on p. 777 dates the meeting 21 to 25 September 1909, the contents box on the same page 19 to 25.
 ## Ties from letters (searched 2026-12-22)
 
 The Einstein Papers site gave a redirect (HTTP 302 to /einstein-database/) for two volume 5 addresses; the CPAE letter texts were not opened there. Document numbers and dates below come from the CPAE vol. 11 chronology as reprinted on https://sceptic-ratio.bessonnica.org/fi/fenomen-12.htm (SEC).
@@ -73,7 +73,7 @@ The Einstein Papers site gave a redirect (HTTP 302 to /einstein-database/) for t
 - Einstein to Laub, 19 May 1909 (English in Kox 2013): "I am presently carrying on an extremely interesting correspondence with H. A. Lorentz on the radiation problem. I admire this man like no other: I might even say, I love him."
 
 ### T9. Rayleigh with Jeans, 1905 (tie: dispute in print by name in both directions, D)
-- Nature letters: Rayleigh, 13 April 1905 (vol. 71; known from the next item, not opened); Jeans, 27 April (vol. 71, OCR): "Is a letter to Nature (April 13) Lord Rayleigh makes a criticism on my suggested explanation" ("Is" is an OCR form of "In"); Rayleigh, Nature 72, 18 May 1905, p. 54 (IMG, https://archive.org/details/sim_nature-uk_1905-05-18_72_1855 , n5): "I am glad to have elicited the very clear statement of his view which Mr. Jeans gives in Nature of April 27."; Jeans, issue of 1 June (OCR, hit only); Rayleigh, dated "Terling Place, Witham, July 7", issue of 13 July (OCR): "Mr. Jeans (Phil. Mag., July) has just pointed out that I have introduced a redundant factor 8 ... I hasten to admit the justice of this correction." (the three dots replace words garbled in the OCR: "by counting negative as well as positive values of my integers"); Jeans, issue of 27 July (OCR, hit only).
+- Nature letters (task `modes` read all six on the image and has the exact words; the access marks here are those of this task): Rayleigh, 13 April 1905 (vol. 71; not opened by this task); Jeans, 27 April (vol. 71, OCR): "Is a letter to Nature (April 13) Lord Rayleigh makes a criticism on my suggested explanation" ("Is" is an OCR form of "In"); Rayleigh, Nature 72, 18 May 1905, p. 54 (IMG, https://archive.org/details/sim_nature-uk_1905-05-18_72_1855 , n5): "I am glad to have elicited the very clear statement of his view which Mr. Jeans gives in Nature of April 27."; Jeans, issue of 1 June (OCR, hit only); Rayleigh, dated "Terling Place, Witham, July 7", issue of 13 July (OCR): "Mr. Jeans (Phil. Mag., July) has just pointed out that I have introduced a redundant factor 8 ... I hasten to admit the justice of this correction." (the three dots replace words garbled in the OCR: "by counting negative as well as positive values of my integers"); Jeans, issue of 27 July (OCR, hit only).
 - No private letter between the two was found (not searched beyond Strutt's Life, machine text). The physics and the exact quotes belong to task `modes`.
 
 ### Negative results
@@ -145,7 +145,7 @@ Sources: NDB 14 (1985), C. Schönbeck, https://www.deutsche-biographie.de/gnd118
 | V-N2 | 1886; 1892; 1894 | doctorate Heidelberg; habilitation Bonn under Hertz; extraordinary professor Breslau |
 | V-N3 | 1895 | Röntgen's discovery; NDB says Lenard was disappointed not to have made it |
 | V-N4 | 1896; 1898 | extraordinary professor Heidelberg; chair at Kiel |
-| V-N5 | 1900 | laws of the photoelectric effect: speed of the electrons independent of intensity (NDB) |
+| V-N5 | 1900 (NDB) | laws of the photoelectric effect: speed of the electrons independent of intensity (NDB). A paper of 1900 was not opened. The page read for this result is of 1902: Ann. d. Phys. (4) 8, pp. 166-168, received 17 March 1902 (task `quanta`, IMG) |
 | V-N6 | 1905 | Nobel Prize for the cathode-ray work |
 | V-N7 | 1907 | after a serious illness, to Heidelberg as successor of Quincke |
 | V-N8 | 1909 to 1911 | Laub at his institute (T4, T5) |
@@ -205,8 +205,8 @@ Source: R. J. Strutt, *Life of Lord Rayleigh* (1924), https://archive.org/detail
 | date | event | ref |
 |---|---|---|
 | 1905 | Rayleigh leaves the Royal Institution post; Jeans to Princeton; Stark's Doppler effect; Lenard's Nobel Prize | V-R1, V-J4, V-S3, V-N6 |
-| 17 Mar; 9 June 1905 | Einstein dates the light-quantum paper; issue (from Hentschel; task quanta reads the paper) | SEC |
-| May to July 1905 | Rayleigh and Jeans in print (task modes reads them) | task modes |
+| 17 Mar; 18 Mar; 9 June 1905 | Einstein signs the light-quantum paper; receipt; issue | task quanta, IMG |
+| 13 April to 27 July 1905 | Rayleigh and Jeans in print: letters in the issues of 13 and 27 April, 18 May, 1 June, 13 and 27 July; Jeans's postscript of 7 June | task modes, IMG |
 | 16 Nov 1905 | Einstein thanks Lenard for a paper | T4 |
 | 1906 | Einstein doctorate; Planck's lectures printed | V-E1, V-P1 |
 | 13 April 1907 | Einstein's card to Stark | T6 |

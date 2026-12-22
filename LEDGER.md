@@ -42937,3 +42937,795 @@ The reports with each claim's access level are in EVIDENCE.md Part 40.
 - translation: "and with one of them, Heinrich Rubens, a cordial friendship later joined me through many years until his early death."
 - edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR
 - limits: speaks of the years after 1889, not of 1900 in particular.
+
+# Chapter 36, "Light quanta and the failure of equipartition"
+
+The reports with each claim's access level are in EVIDENCE.md Part 41.
+
+## Rayleigh and Jeans 1905, Lorentz, Lummer and Pringsheim 1908
+
+### L36-M01
+- claim: In April 1905 Rayleigh objected that a reflecting enclosure brings back the equipartition difficulty.
+- class: content of a paper
+- source: Lord Rayleigh, The Dynamical Theory of Gases, Nature 71, 1905, p. 559; first printing.
+- type: D
+- quote: "the only effect of the appeal to the æther is to bring in an infinitude of new modes of vibration, each of which, according to the law, should have its full share of the total energy."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-04-13_71_1850, n6, IMG
+- limits: none
+
+### L36-M02
+- claim: Jeans answered that millions of years would hardly suffice for a perceptible change towards the final state.
+- class: content of a paper
+- source: J. H. Jeans, The Dynamical Theory of Gases, Nature 71, 1905, p. 607; first printing.
+- type: D
+- quote: "millions of years would hardly suffice for any perceptible change"
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-04-27_71_1852, n6, IMG
+- limits: none
+
+### L36-M03
+- claim: On 6 May 1905 Rayleigh wrote that equipartition fails in these extreme cases.
+- class: quote
+- source: Lord Rayleigh, The Dynamical Theory of Gases and of Radiation, Nature 72, 1905, p. 55; first printing.
+- type: D
+- quote: "It seems to me that we must admit the failure of the law of equipartition in these extreme cases."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-05-18_72_1855, n6, IMG
+- limits: none
+
+### L36-M04
+- claim: Rayleigh stated that equipartition applied to all wave-lengths gives an infinite total energy.
+- class: content of a paper
+- source: Lord Rayleigh, as M03, p. 55; first printing.
+- type: D
+- quote: "the total energy of radiation at a given temperature would be infinite"
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-05-18_72_1855, n6, IMG
+- limits: none
+
+### L36-M05
+- claim: Rayleigh found his coefficient eight times that of Planck and did not see the cause.
+- class: content of a paper
+- source: Lord Rayleigh, as M03, p. 55; first printing.
+- type: D
+- quote: "This result is eight times as large as that found by Planck."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-05-18_72_1855, n6, IMG
+- limits: none
+
+### L36-M06
+- claim: Rayleigh said that he could not follow the reasoning of Planck.
+- class: judgement in print
+- source: Lord Rayleigh, as M03, p. 55; first printing.
+- type: D
+- quote: "not having succeeded in following Planck’s reasoning I am unable to undertake it."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-05-18_72_1855, n6, IMG
+- limits: none
+
+### L36-M07
+- claim: Jeans wrote on 20 May that the slow ether vibrations have a distribution proportional to theta lambda^-4, with no coefficient.
+- class: content of a paper
+- source: J. H. Jeans, Nature 72, 1905, p. 102; first printing.
+- type: D
+- quote: "The law of distribution of this energy will be θλ⁻⁴dλ"
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-06-01_72_1857, n5, IMG
+- limits: none
+
+### L36-M08
+- claim: Jeans corrected the factor 8 in a postscript dated 7 June 1905.
+- class: date
+- source: J. H. Jeans, On the Partition of Energy between Matter and Æther, Phil. Mag. (6) 10, 1905, pp. 97-98; first printing.
+- type: D
+- quote: "It seems to me that Lord Rayleigh has introduced an unnecessary factor 8 by counting negative as well as positive values of his integers ξ, η, ζ."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/londonedinburghd610190lon, n108-n109, IMG (heading "Postscript, added June 7th.")
+- limits: none
+
+### L36-M09
+- claim: The main text of the Jeans paper was written in March 1905.
+- class: date
+- source: J. H. Jeans, as M08, p. 91, footnote; first printing.
+- type: D
+- quote: "The present paper was written in March"
+- translation: not needed (English)
+- edition opened: https://archive.org/details/londonedinburghd610190lon, n102, IMG
+- limits: statement of the author
+
+### L36-M10
+- claim: Jeans restricted his formula to a gas closed for a time t in a reflecting enclosure.
+- class: content of a paper
+- source: J. H. Jeans, as M08, p. 98; first printing.
+- type: D
+- quote: "it is the radiation when a mass of gas has been shut up for time t in a perfectly reflecting enclosure."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/londonedinburghd610190lon, n109, IMG
+- limits: none
+
+### L36-M11
+- claim: On 7 July 1905 Rayleigh admitted the correction of Jeans.
+- class: tie
+- source: Lord Rayleigh, The Constant of Radiation as Calculated from Molecular Data, Nature 72, 1905, pp. 243-244; first printing.
+- type: D
+- quote: "I hasten to admit the justice of this correction."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-07-13_72_1863, n2-n3, IMG
+- limits: the tie is a dispute in print by name in both directions
+
+### L36-M12
+- claim: Rayleigh wrote that for waves that are not long there must be a limit on equipartition.
+- class: quote
+- source: Lord Rayleigh, as M11, p. 244; first printing.
+- type: D
+- quote: "In the application to waves that are not long, there must be some limitation on the principle of equi-partition."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-07-13_72_1863, n3, IMG
+- limits: none
+
+### L36-M13
+- claim: Jeans held in July 1905 that the only possible value of h is zero.
+- class: judgement in print
+- source: J. H. Jeans, A Comparison between Two Theories of Radiation, Nature 72, 1905, p. 294; first printing.
+- type: D
+- quote: "the value h=0 is the only value which it is possible to take"
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-07-27_72_1865, n5, IMG
+- limits: none
+
+### L36-M14
+- claim: Jeans wrote that the probability W of Planck had no meaning as defined.
+- class: judgement in print
+- source: J. H. Jeans, as M13, p. 293; first printing.
+- type: D
+- quote: "The function W, as at present defined, seems to me to have no meaning."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-07-27_72_1865, n4, IMG
+- limits: none
+
+### L36-M15
+- claim: A Jeans paper on statistical mechanics of matter and ether is reported under the Royal Society, 8 June, communicated by Larmor.
+- class: act
+- source: J. H. Jeans, abstract, Nature 72, 1905, p. 261; first printing.
+- type: D
+- quote: "Communicated by Prof. J. Larmor, Sec.R.S."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/sim_nature-uk_1905-07-13_72_1863, n20, IMG
+- limits: the full paper was not opened
+
+### L36-M16
+- claim: Lorentz concluded in April 1908 that the conclusions of Jeans cannot be escaped without a deep change of the hypotheses.
+- class: content of a paper
+- source: H. A. Lorentz, Le partage de l’énergie entre la matière pondérable et l’éther, Atti del IV Congresso, vol. 1, 1909, p. 161 (reprint of the 1908 lecture with an added note); reprint (G. Castelnuovo, ed.).
+- type: D
+- quote: "on ne pourra échapper aux conclusions de JEANS à moins qu’on ne modifie profondément les hypothèses fondamentales de la théorie."
+- translation: one cannot escape the conclusions of Jeans unless one changes deeply the basic hypotheses of the theory (by the agent)
+- edition opened: https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1908.1/ICM1908.1.ocr.pdf, PDF page index 164, IMG
+- limits: none
+
+### L36-M17
+- claim: Lummer and Pringsheim learned of the Lorentz lecture through W. Wien.
+- class: tie
+- source: O. Lummer and E. Pringsheim, Über die Jeans-Lorentzsche Strahlungsformel, Phys. Z. 9, 1908, p. 449; first printing.
+- type: D
+- quote: "Durch die Freundlichkeit des Herrn W. Wien haben wir von einem Vortrag Kenntnis bekommen"
+- translation: through the kindness of Mr W. Wien we learned of a lecture (by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-07-15_14, n0, IMG
+- limits: none
+
+### L36-M18
+- claim: Lummer and Pringsheim wrote that the formula contradicts everyday experience.
+- class: judgement in print
+- source: as M17, p. 449; first printing.
+- type: D
+- quote: "mit der alltäglichen Erfahrung in krassem Widerspruch stehenden Konsequenzen"
+- translation: consequences in gross contradiction with everyday experience (by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-07-15_14, n0, IMG
+- limits: none
+
+### L36-M19
+- claim: Wien pointed out the error to Lorentz by letter.
+- class: tie
+- source: H. A. Lorentz, Zur Strahlungstheorie, Phys. Z. 9, 1908, p. 562; first printing.
+- type: D
+- quote: "Nachdem Herr W. Wien so freundlich gewesen war, mich brieflich auf meinen Fehler aufmerksam zu machen"
+- translation: after Mr W. Wien was so kind as to point out my error by letter (by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-09-01_17, n9, IMG
+- limits: the letter was not opened; task `lives` (T7) has its date, 17 May 1908, and one sentence as quoted in Kox 2013
+
+### L36-M20
+- claim: On 19 July 1908 Lorentz called the Planck theory the only tenable one.
+- class: quote
+- source: as M19, p. 562; first printing.
+- type: D
+- quote: "muß ich die Plancksche Theorie als die einzig haltbare betrachten."
+- translation: I must regard the Planck theory as the only tenable one (by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-09-01_17, n9, IMG
+- limits: p. 563 keeps an open difficulty with free electrons
+
+### L36-M21
+- claim: Lorentz stated that in his Rome lecture he had overlooked that slow exchange cannot explain the data.
+- class: quote
+- source: as M19, p. 562; first printing.
+- type: D
+- quote: "in meiner Besprechung der Jeansschen Strahlungsformel hatte ich übersehen"
+- translation: in my discussion of the Jeans radiation formula I had overlooked (by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1908-09-01_17, n9, IMG
+- limits: statement of the author on his own earlier view
+
+### L36-M22
+- claim: In 1911 Rayleigh wrote that the question could hardly yet be considered settled.
+- class: quote
+- source: Lord Rayleigh, Scientific Papers vol. 5, art. 305, p. 253; added note of 1911 in the reprint.
+- type: R
+- quote: "But I suppose the question can hardly yet be considered settled."
+- translation: not needed (English)
+- edition opened: https://archive.org/details/scientificpapers05rayliala, n272, IMG
+- limits: none
+
+## Einstein's light quanta of March 1905, with Lenard 1902
+
+### L36-Q01
+- claim: Einstein signed the paper at Bern on 17 March 1905, and the Annalen received it on 18 March 1905.
+- class: date
+- source: Einstein, Über einen die Erzeugung ... Gesichtspunkt, Ann. d. Phys. (4) 17, 1905, p. 148; first printing.
+- type: D
+- quote: "Bern, den 17. März 1905." / "(Eingegangen 18. März 1905.)"
+- translation: "Bern, 17 March 1905." / "(Received 18 March 1905.)"
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_1, n159, IMG
+- limits: none
+
+### L36-Q02
+- claim: The issue with the paper was published on 9 June 1905.
+- class: date
+- source: Annalen der Physik (4) 17, Heft 1, 1905, cover.
+- type: D
+- quote: "(Ausgegeben am 9. Juni 1905.)"
+- translation: "(Issued 9 June 1905.)"
+- edition opened: same, n0 and n8, IMG
+- limits: the publisher's printed date.
+
+### L36-Q03
+- claim: Einstein put forward the assumption that light energy consists of a finite number of localised energy quanta.
+- class: content of a paper
+- source: as L36-Q01, p. 133.
+- type: D
+- quote: "es besteht dieselbe aus einer endlichen Zahl von in Raumpunkten lokalisierten Energiequanten, welche sich bewegen, ohne sich zu teilen und nur als Ganze absorbiert und erzeugt werden können."
+- translation: "it consists of a finite number of energy quanta localised at points of space, which move without dividing and can be absorbed and produced only as wholes."
+- edition opened: same, n144, IMG
+- limits: stated as an assumption ("Nach der hier ins Auge zu fassenden Annahme").
+
+### L36-Q04
+- claim: Einstein expected the wave theory to remain the description of purely optical phenomena.
+- class: quote
+- source: as L36-Q01, p. 132.
+- type: D
+- quote: "und wird wohl nie durch eine andere Theorie ersetzt werden."
+- translation: "and will probably never be replaced by another theory."
+- edition opened: same, n143, IMG
+- limits: none
+
+### L36-Q05
+- claim: Einstein stated that classical resonators and radiation give no definite share of energy between aether and matter and an infinite total.
+- class: content of a paper
+- source: as L36-Q01, p. 136.
+- type: D
+- quote: "daß in unserem Bilde von einer bestimmten Energieverteilung zwischen Äther und Materie nicht die Rede sein kann."
+- translation: "that in our picture there can be no question of a definite distribution of energy between aether and matter."
+- edition opened: same, n147, IMG
+- limits: Rayleigh (issues of 13 April and 18 May 1905) and Jeans (27 April 1905) state the difficulty too (task `modes`, IMG); no priority claimed in either direction.
+
+### L36-Q06
+- claim: Einstein credited the resonator equilibrium relation to Planck.
+- class: use of work
+- source: as L36-Q01, p. 135.
+- type: D
+- quote: "Hr. Planck hat für diesen Fall die Bedingung des dynamischen Gleichgewichtes abgeleitet"
+- translation: "Mr. Planck has derived the condition of dynamical equilibrium for this case"
+- edition opened: same, n146, IMG
+- limits: a citation, not a meeting.
+
+### L36-Q07
+- claim: Einstein obtained Planck's value of N from the long-wave limit and called it independent of Planck's theory only to a certain degree.
+- class: content of a paper
+- source: as L36-Q01, pp. 136-137.
+- type: D
+- quote: "bis zu einem gewissen Grade unabhängig ist."
+- translation: "is independent to a certain degree."
+- edition opened: same, n147-n148, IMG
+- limits: the printed α is 10 times too large.
+
+### L36-Q08
+- claim: Einstein announced a separate work on the "statistical probability" in Boltzmann's principle.
+- class: quote
+- source: as L36-Q01, p. 140.
+- type: D
+- quote: "Ich will in einer besonderen Arbeit zeigen, daß man bei Betrachtungen über thermische Vorgänge mit der sogenannten „statistischen Wahrscheinlichkeit“ vollkommen auskommt"
+- translation: "I shall show in a separate work that in considerations on thermal processes the so-called 'statistical probability' is fully sufficient"
+- edition opened: same, n151, IMG
+- limits: whether and where it appeared was not tested.
+
+### L36-Q09
+- claim: Einstein concluded that dilute monochromatic radiation in Wien's range behaves thermodynamically as if it consisted of independent quanta Rβν/N.
+- class: content of a paper
+- source: as L36-Q01, p. 143.
+- type: D
+- quote: "Monochromatische Strahlung von geringer Dichte (innerhalb des Gültigkeitsbereiches der Wienschen Strahlungsformel) verhält sich in wärmetheoretischer Beziehung so, wie wenn sie aus voneinander unabhängigen Energiequanten von der Größe Rβν/N bestünde."
+- translation: "Monochromatic radiation of low density (within the range of validity of Wien's radiation formula) behaves in heat-theoretic respect as if it consisted of mutually independent energy quanta of magnitude Rβν/N."
+- edition opened: same, n154, IMG
+- limits: range of Wien's law only.
+
+### L36-Q10
+- claim: Einstein called Lenard's 1902 paper pioneering and pointed to the difficulties it sets out for the continuous theory.
+- class: judgement in print
+- source: as L36-Q01, p. 145.
+- type: D
+- quote: "besonders große Schwierigkeiten, welche in einer bahnbrechenden Arbeit von Hrn. Lenard dargelegt sind."
+- translation: "especially great difficulties, which are set out in a pioneering work of Mr. Lenard."
+- edition opened: same, n156, IMG
+- limits: one direction only; not a tie.
+
+### L36-Q11
+- claim: Einstein predicted a stopping potential linear in frequency with a slope that does not depend on the substance.
+- class: content of a paper
+- source: as L36-Q01, p. 146.
+- type: D
+- quote: "so muß Π, als Funktion der Frequenz des erregenden Lichtes in kartesischen Koordinaten dargestellt, eine Gerade sein, deren Neigung von der Natur der untersuchten Substanz unabhängig ist."
+- translation: "Π, plotted against the frequency of the exciting light in Cartesian coordinates, must be a straight line whose slope is independent of the nature of the substance."
+- edition opened: same, n157, IMG
+- limits: a prediction; no datum of 1905 tests it.
+
+### L36-Q12
+- claim: Einstein compared one computed potential with Lenard's results as to order of magnitude.
+- class: use of work
+- source: as L36-Q01, p. 146.
+- type: D
+- quote: "welches Resultat der Größenordnung nach mit den Resultaten von Hrn. Lenard übereinstimmt."
+- translation: "a result that agrees in order of magnitude with the results of Mr. Lenard."
+- edition opened: same, n157, IMG
+- limits: the frequency is that of the solar ultraviolet limit, not Lenard's sources.
+
+### L36-Q13
+- claim: Einstein named the test of the ionisation yield relation as of great importance.
+- class: quote
+- source: as L36-Q01, p. 148.
+- type: D
+- quote: "deren Prüfung durch das Experiment mir von großer Wichtigkeit zu sein scheint."
+- translation: "whose test by experiment seems to me of great importance."
+- edition opened: same, n159, IMG
+- limits: none
+
+### L36-Q14
+- claim: Lenard measured that the initial velocities of the emitted electrons do not depend on the light intensity.
+- class: content of a paper
+- source: P. Lenard, Ueber die lichtelektrische Wirkung, Ann. d. Phys. (4) 8, 1902, p. 167; first printing.
+- type: D
+- quote: "jedoch nicht die mindeste Abhängigkeit der einen oder der anderen dieser Grössen von der Lichtintensität."
+- translation: "but not the least dependence of either of these quantities on the light intensity."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1902_8_1, n176, IMG
+- limits: Table X; author's bound 1 per cent.
+
+### L36-Q15
+- claim: Lenard preferred the view that the electrons' velocities come from motions inside the atoms and that light only triggers their release.
+- class: content of a paper
+- source: as L36-Q14, p. 170.
+- type: D
+- quote: "dass die Anfangsgeschwindigkeiten der ausgestrahlten Quanten überhaupt nicht der Lichtenergie entstammen"
+- translation: "that the initial velocities of the emitted quanta do not come from the light energy at all"
+- edition opened: same, n179, IMG
+- limits: Lenard calls it the view that "for the present" seems nearer.
+
+### L36-Q16
+- claim: Lenard's paper was signed at Kiel in mid-March 1902, received on 17 March 1902 and issued on 29 April 1902.
+- class: date
+- source: as L36-Q14, p. 198 and cover.
+- type: D
+- quote: "Kiel, Mitte März 1902." / "(Eingegangen 17. März 1902.)" / "(Ausgegeben am 29. April 1902.)"
+- translation: "Kiel, mid-March 1902." / "(Received 17 March 1902.)" / "(Issued 29 April 1902.)"
+- edition opened: same, n207 and n0, IMG
+- limits: none
+
+### L36-Q17
+- claim: Einstein presented the argument of § 3 as taken from W. Wien.
+- class: use of work
+- source: as L36-Q01, p. 137.
+- type: D
+- quote: "Die folgende Betrachtung ist in einer berühmten Arbeit des Hrn. W. Wien enthalten und soll hier nur der Vollständigkeit halber Platz finden."
+- translation: "The following consideration is contained in a famous work of Mr. W. Wien and shall find a place here only for completeness."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_1, n148, IMG
+- limits: a citation, not a meeting; no title or page of Wien is printed.
+
+### L36-Q18
+- claim: Einstein named Boltzmann as the man who introduced into physics the principle that entropy is a function of probability.
+- class: use of work
+- source: as L36-Q01, p. 139-140.
+- type: D
+- quote: "des von Hrn. Boltzmann in die Physik eingeführten Prinzips, nach welchem die Entropie eines Systems eine Funktion der Wahrscheinlichkeit seines Zustandes ist."
+- translation: "of the principle introduced into physics by Mr. Boltzmann, by which the entropy of a system is a function of the probability of its state."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_1, n150-n151, IMG
+- limits: a citation, not a meeting; no work of Boltzmann is cited.
+
+### L36-Q19
+- claim: Einstein stated that Drude used the equality of the mean kinetic energies of molecules and electrons for the conductivity ratio of metals.
+- class: use of work
+- source: as L36-Q01, p. 133, footnote 1.
+- type: D
+- quote: "Mit Hilfe letzterer Voraussetzung hat Hr. Drude bekanntlich das Verhältnis von thermischem und elektrischem Leitungsvermögen der Metalle auf theoretischem Wege abgeleitet."
+- translation: "With the help of the latter assumption Mr. Drude has, as is known, derived theoretically the ratio of the thermal and electrical conductivities of metals."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_1, n144, IMG
+- limits: a citation, not a meeting; no work of Drude is cited.
+
+### L36-Q20
+- claim: Einstein took the smallest measured ionisation voltage of air from J. Stark.
+- class: use of work
+- source: as L36-Q01, p. 148.
+- type: D
+- quote: "Nach J. Stark ist die kleinste gemessene Ionisierungsspannung (an Platinanoden) für Luft ca. 10 Volt."
+- translation: "According to J. Stark the smallest measured ionisation voltage (at platinum anodes) for air is about 10 volts."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_1, n159, IMG
+- limits: a citation, not a meeting; Stark's book was not opened.
+
+### L36-Q21
+- claim: Einstein identified the inequality for the two frequencies as Stokes's rule.
+- class: use of work
+- source: as L36-Q01, p. 144.
+- type: D
+- quote: "Dies ist die bekannte Stokessche Regel."
+- translation: "This is the well-known rule of Stokes."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_1, n155, IMG
+- limits: a citation, not a meeting; no work of Stokes is cited.
+
+## Einstein 1906, January 1909 and Salzburg, with Ritz
+
+### L36-F01
+- claim: Einstein's 1906 paper is signed Bern, March 1906, and was received on 13 March 1906.
+- class: date
+- source: Einstein, Zur Theorie der Lichterzeugung und Lichtabsorption, Ann. d. Phys. (4) 20, 1906, p. 206; first printing.
+- type: D
+- quote: "Bern, März 1906. (Eingegangen 13. März 1906.)"
+- translation: "Bern, March 1906. (Received 13 March 1906.)" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_20 , image n211, IMG
+- limits: date of issue not seen
+
+### L36-F02
+- claim: In 1906 Einstein states that Planck's theory rests on resonator energies that are whole multiples of (R/N)βν and change in jumps.
+- class: content of a paper
+- source: Einstein, Zur Theorie der Lichterzeugung und Lichtabsorption, Ann. d. Phys. (4) 20, 1906, p. 202; first printing.
+- type: D
+- quote: "Die Energie eines Elementarresonators kann nur Werte annehmen, die ganzzahlige Vielfache von (R/N)βν sind; die Energie eines Resonators ändert sich durch Absorption und Emission sprungweise, und zwar um ein ganzzahliges Vielfache von (R/N)βν."
+- translation: "The energy of an elementary resonator can take only values that are whole multiples of (R/N)βν; through absorption and emission it changes in jumps, by a whole multiple of (R/N)βν." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_20 , image n207, IMG
+- limits: sufficiency is shown, not necessity (inference of this report)
+
+### L36-F03
+- claim: Einstein says in 1906 that he had first taken Planck's theory for a counterpart to his own work.
+- class: content of a paper
+- source: Einstein, Zur Theorie der Lichterzeugung und Lichtabsorption, Ann. d. Phys. (4) 20, 1906, p. 199; first printing.
+- type: D
+- quote: "Damals schien es mir, als ob die Plancksche Theorie der Strahlung in gewisser Beziehung ein Gegenstück bildete zu meiner Arbeit."
+- translation: "At that time it seemed to me that Planck's theory of radiation was in a certain respect a counterpart to my work." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_20 , image n204, IMG
+- limits: statement about his own earlier view, made a year later
+
+### L36-F04
+- claim: Einstein judges that Planck introduced the light quantum hypothesis into physics.
+- class: judgement in print
+- source: Einstein, Zur Theorie der Lichterzeugung und Lichtabsorption, Ann. d. Phys. (4) 20, 1906, p. 203; first printing.
+- type: D
+- quote: "daß Hr. Planck in seiner Strahlungstheorie ein neues hypothetisches Element — die Lichtquantenhypothese — in die Physik eingeführt hat."
+- translation: "that Mr Planck, in his radiation theory, has introduced into physics a new hypothetical element, the light quantum hypothesis." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_20 , image n208, IMG
+- limits: Einstein's reading of Planck; not Planck's own statement
+
+### L36-F05
+- claim: The January 1909 paper was received on 23 January 1909 and appeared in the issue of 15 March 1909.
+- class: date
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 193 and masthead p. 185; first printing.
+- type: D
+- quote: "Bern, Januar 1909. (Eingegangen 23. Januar 1909.)"
+- translation: "Bern, January 1909. (Received 23 January 1909.)" (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n8 (date of issue: n0), IMG
+- limits: none
+
+### L36-F06
+- claim: The first term of the energy fluctuation alone would correspond to independent point-like quanta of energy hν.
+- class: content of a paper
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 189; first printing.
+- type: D
+- quote: "wie wenn die Strahlung aus voneinander unabhängig beweglichen, punktförmigen Quanten von der Energie hν bestünde."
+- translation: "as if the radiation consisted of point-like quanta of energy hν that move independently of one another." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n4, IMG
+- limits: Einstein's condition: if that term were present alone
+
+### L36-F07
+- claim: Einstein concludes that radiation is constituted otherwise than the theory of the time holds.
+- class: content of a paper
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 190; first printing.
+- type: D
+- quote: "daß die Konstitution der Strahlung eine andere sein muß, als wir gegenwärtig meinen."
+- translation: "that the constitution of radiation must be other than we at present think." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n5, IMG
+- limits: p. 191: the quantum theory is not a strict consequence of Planck's law
+
+### L36-F08
+- claim: Einstein says in 1909 that in 1905 he started from Wien's formula, valid only in the limit.
+- class: content of a paper
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 188; first printing.
+- type: D
+- quote: "Da ich aber damals von der nur in der Grenze (für kleine Werte von ν/T) gültigen Wienschen Strahlungsformel ausging"
+- translation: "But since at that time I started from Wien's radiation formula, valid only in the limit (for small values of ν/T)" (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n3, IMG
+- limits: 'small' is a misprint for large
+
+### L36-F09
+- claim: Einstein complains that his relation for the number of ionised gram molecules had not been noticed.
+- class: content of a paper
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 191; first printing.
+- type: D
+- quote: "ist leider bisher unbeachtet geblieben."
+- translation: "has unfortunately so far remained unnoticed." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n6, IMG
+- limits: refers to 1905, section 9
+
+### L36-F10
+- claim: Einstein cites Stark's application of the light quantum theory to canal-ray spectral lines.
+- class: use of work
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 191; footnote: J. Stark, Phys. Z. 9, 767, 1908; first printing.
+- type: D
+- quote: "die interessante Anwendung, die Herr Stark von der Lichtquantentheorie gemacht hat"
+- translation: "the interesting application that Mr Stark has made of the light quantum theory" (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n6, IMG
+- limits: Stark 1908 not opened
+
+### L36-F11
+- claim: Ritz replied in print to Einstein's January paper and rejected the view on retarded and advanced solutions.
+- class: tie
+- source: W. Ritz, Zum gegenwärtigen Stand des Strahlungsproblems (Erwiderung), Phys. Z. 10, 1909, pp. 224-225; first printing.
+- type: D
+- quote: "Diese Ansicht ist durchaus unhaltbar."
+- translation: "This view is wholly untenable." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-04-01_7 , image n7, IMG
+- limits: subject is irreversibility, not quanta
+
+### L36-F12
+- claim: Ritz and Einstein published a joint note that states their difference; it was received on 13 April 1909.
+- class: tie
+- source: W. Ritz and A. Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, pp. 323-324; first printing.
+- type: D
+- quote: "Ritz betrachtet die Einschränkung auf die Form der retardierten Potentiale als eine der Wurzeln des zweiten Hauptsatzes, während Einstein glaubt, daß die Nichtumkehrbarkeit ausschließlich auf Wahrscheinlichkeitsgründen beruhe."
+- translation: "Ritz regards the restriction to the form of the retarded potentials as one of the roots of the second law, while Einstein believes that irreversibility rests exclusively on grounds of probability." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-05-01_9 , image n27 (signature and receipt on p. 324), IMG
+- limits: a meeting in Zürich is not shown; the note is signed 'Zürich, April 1909'
+
+### L36-F13
+- claim: Einstein spoke at Salzburg on Tuesday 21 September 1909 in the afternoon session chaired by Voigt.
+- class: act
+- source: Phys. Z. 10, No. 22, p. 778 (programme); Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "3. Sitzung, Dienstag, den 21. September, nachmittags 3 Uhr. Vorsitzender: Voigt (Göttingen). 17. A. Einstein (Zürich)"
+- translation: "Third session, Tuesday 21 September, 3 p.m. Chair: Voigt. No. 17, A. Einstein." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n1, IMG
+- limits: p. 777 contents give the meeting as 19-25, the heading as 21-25 September
+
+### L36-F14
+- claim: At Salzburg Einstein expects a theory that fuses the wave and the emission theory of light.
+- class: content of a paper
+- source: Einstein, Über die Entwicklung unserer Anschauungen über das Wesen und die Konstitution der Strahlung, Phys. Z. 10, 1909, p. 817; Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "welche sich als eine Art Verschmelzung von Undulations- und Emissionstheorie des Lichtes auffassen läßt."
+- translation: "which can be understood as a kind of fusion of the wave and emission theories of light." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n40, IMG
+- limits: stated as his opinion
+
+### L36-F15
+- claim: Einstein says that to accept Planck's theory is to reject the foundations of the radiation theory of the time.
+- class: judgement in print
+- source: Einstein, Über die Entwicklung unserer Anschauungen über das Wesen und die Konstitution der Strahlung, Phys. Z. 10, 1909, p. 822; Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "Die Plancksche Theorie annehmen heißt nach meiner Meinung geradezu die Grundlagen unserer Strahlungstheorie verwerfen."
+- translation: "To accept Planck's theory means, in my opinion, nothing less than to reject the foundations of our radiation theory." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n45, IMG
+- limits: same page: the theory is not to be refused
+
+### L36-F16
+- claim: Planck told Einstein in the discussion that he did not yet find it necessary to take free radiation as atomistic.
+- class: tie
+- source: Diskussion (to Einstein's Salzburg talk), Phys. Z. 10, 1909, p. 825; Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "Das scheint mir ein Schritt, der in meiner Auffassung noch nicht als notwendig geboten ist."
+- translation: "That seems to me a step which, in my view, is not yet required as necessary." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n48, IMG
+- limits: printed record; who edited the remarks is not stated
+
+### L36-F17
+- claim: Stark answered Planck that X-rays give a reason to think of free radiation as concentrated.
+- class: tie
+- source: Diskussion (to Einstein's Salzburg talk), Phys. Z. 10, 1909, p. 826; Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "Aber ich glaube doch, daß es eine Erscheinung gibt, die dazu führt, die elektromagnetische Strahlung losgelöst von Materie, im Raum als konzentriert sich vorstellen zu müssen."
+- translation: "But I do believe that there is a phenomenon which leads one to think of electromagnetic radiation, detached from matter, as concentrated in space." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n49, IMG
+- limits: none
+
+### L36-F18
+- claim: Planck answered Stark with the interference of radiation at path differences of hundreds of thousands of wavelengths.
+- class: tie
+- source: Diskussion (to Einstein's Salzburg talk), Phys. Z. 10, 1909, p. 826; Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "Stark hat etwas für die Quantentheorie angeführt, ich will etwas dagegen anführen"
+- translation: "Stark has cited something in favour of the quantum theory, I will cite something against it" (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n49, IMG
+- limits: none
+
+### L36-F19
+- claim: Einstein answered that the quanta must interact and saw no difficulty of principle in interference.
+- class: tie
+- source: Diskussion (to Einstein's Salzburg talk), Phys. Z. 10, 1909, p. 826; Phys. Z. printing; the Verhandlungen printing of the talk was not opened, so which printing is first is not known.
+- type: D
+- quote: "Ich denke mir ein Quantum als eine Singularität umgeben von einem großen Vektorfeld."
+- translation: "I think of a quantum as a singularity surrounded by a large vector field." (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , image n49, IMG
+- limits: he offers a picture, not a theory (p. 825)
+
+### L36-F20
+- claim: Einstein writes in 1906 that section 1 of his 1905 paper showed that molecular theory with Maxwell and electron theory leads to the formula that experience contradicts.
+- class: content of a paper
+- source: Einstein, Zur Theorie der Lichterzeugung und Lichtabsorption, Ann. d. Phys. (4) 20, 1906, p. 200; first printing.
+- type: D
+- quote: "In § 1 meiner oben zitierten Arbeit habe ich gezeigt, daß die Molekulartheorie der Wärme zusammen mit der Maxwellschen Theorie der Elektrizität und Elektronentheorie zu der mit der Erfahrung im Widerspruch stehenden Formel für die Strahlung des schwarzen Körpers führt"
+- translation: "In section 1 of my paper cited above I showed that the molecular theory of heat together with Maxwell's theory of electricity and electron theory leads to the formula for black-body radiation that contradicts experience" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_20 , image n205, IMG
+- limits: names no other person for the formula; Rayleigh not named
+
+### L36-F21
+- claim: In January 1909 Einstein credits the law also to Jeans and H. A. Lorentz.
+- class: judgement in print
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 186; first printing.
+- type: D
+- quote: "also genau das auch von den Herren Jeans und H. A. Lorentz gefundene Gesetz"
+- translation: "that is, exactly the law also found by Messrs Jeans and H. A. Lorentz" (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n1, IMG
+- limits: footnote cites his own Ann. 17, 133-136; Rayleigh not named
+
+### L36-F22
+- claim: In January 1909 Einstein takes a dimensional argument from Jeans and modifies it.
+- class: use of work
+- source: Einstein, Zum gegenwärtigen Stand des Strahlungsproblems, Phys. Z. 10, 1909, p. 192; first printing.
+- type: D
+- quote: "eine von Herrn Jeans vor einigen Jahren durchgeführte, nach meiner Meinung höchst wichtige Dimensionalbetrachtung, die ich im folgenden — in einigen Punkten modifiziert — kurz wiedergebe"
+- translation: "a dimensional consideration carried out by Mr Jeans some years ago, in my opinion most important, which I briefly give in what follows, modified in some points" (translation by the agent)
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-03-15_6 , image n7, IMG
+- limits: no citation of the Jeans paper is printed
+
+## People, ties and images
+
+### L36-V01
+- claim: Einstein and Laub signed two joint papers in Annalen 26 (1908), dated at Bern 29 April and 7 May 1908.
+- class: act
+- source: A. Einstein and J. Laub, Ann. Phys. (4) 26, 1908, pp. 532-540 and 541-550; first printing.
+- type: D
+- quote: "von A. Einstein und J. Laub." / "Bern, 29. April 1908." / "Bern, 7. Mai 1908."
+- translation: "by A. Einstein and J. Laub" / Bern, 29 April and 7 May 1908.
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1908_26_8 , n127, n135, n145, IMG
+- limits: does not by itself show where Laub was on each day.
+
+### L36-V02
+- claim: At Salzburg in 1909 Planck answered Einstein's lecture and held that the step to quanta in free radiation was not yet required.
+- class: tie
+- source: Physikalische Zeitschrift 10 (No. 22, 1909), p. 825; discussion after A. Einstein's lecture; first printing.
+- type: D
+- quote: "Das scheint mir ein Schritt, der in meiner Auffassung noch nicht als notwendig geboten ist."
+- translation: "That seems to me a step which in my view is not yet required."
+- edition opened: https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-11-10_22 , n48, IMG
+- limits: the stenographic basis of the printed discussion is not stated on the pages read.
+
+### L36-V03
+- claim: In the same discussion Stark argued from X rays for radiation energy concentrated in free space.
+- class: tie
+- source: the same, p. 826.
+- type: D
+- quote: "Aber ich glaube doch, daß es eine Erscheinung gibt, die dazu führt, die elektromagnetische Strahlung losgelöst von Materie, im Raum als konzentriert sich vorstellen zu müssen."
+- translation: "But I do believe there is a phenomenon which leads one to have to imagine electromagnetic radiation, detached from matter, as concentrated in space."
+- edition opened: the same item, n49, IMG
+- limits: none.
+
+### L36-V04
+- claim: Planck wrote to Einstein on 6 July 1907 that Planck sought the meaning of the quantum of action at the places of absorption and emission.
+- class: tie
+- source: Planck to Einstein, 6 July 1907, CPAE 5, Doc. 47; quoted by N. Straumann (2005) and K. Hentschel.
+- type: D
+- quote: "Ich suche die Bedeutung des elementaren Wirkungsquantums nicht im Vakuum, sondern an der Stelle der Absorption u. Emission, und nehme an, dass die Vorgänge im Vakuum durch die Maxwell’schen Gleichungen *genau* dargestellt werden."
+- translation: "I seek the meaning of the elementary quantum of action not in the vacuum but at the place of absorption and emission, and assume that the processes in vacuum are represented exactly by Maxwell's equations."
+- edition opened: https://arxiv.org/abs/physics/0507118 and biblioscout.net/book/chapter/10.3813/9783777633497/00004 , SEC
+- limits: variants "an den Stellen" and "(Lichtquants)"; manuscript and CPAE page not seen.
+
+### L36-V05
+- claim: Einstein thanked Lenard on 16 November 1905 for a work Lenard had sent.
+- class: tie
+- source: A. Kleinert and C. Schönbeck, Gesnerus 35, 1978 (prints the letter from a copy).
+- type: D
+- quote: "Ich danke Ihnen herzlich für die mir gesandte Arbeit, die ich mit demselben Gefühl der Bewunderung studierte wie Ihre früheren Arbeiten."
+- translation: "I thank you warmly for the work you sent me, which I studied with the same feeling of admiration as your earlier works."
+- edition opened: https://doi.org/10.1163/22977953-0350304010 , SEC
+- limits: the article says the originals of Einstein's letters are lost and Laub made copies.
+
+### L36-V06
+- claim: Lenard answered that letter on 5 June 1909.
+- class: tie
+- source: the same article; CPAE 5, Doc. 165 (chronology).
+- type: D
+- quote: "Ich glaube nämlich, wir haben beide in gewissem Sinne recht"
+- translation: "For I believe that in a certain sense we are both right"
+- edition opened: the same, SEC
+- limits: Wheaton (1978) gives 5 May 1909.
+
+### L36-V07
+- claim: Einstein complained to Stark on 17 February 1908 that Stark had not acknowledged Einstein's priority on mass and energy.
+- class: tie
+- source: H. Dukas and B. Hoffmann, Albert Einstein, The Human Side, 1979, as quoted by G. Weinstein, arXiv 1204.6575.
+- type: D
+- quote: "Es hat mich etwas befremdet, dass Sie bezüglich des Zusammenhanges zwischen träger Mass und Energie meine Priorität nicht anerkennen"
+- translation: "I was somewhat surprised that you do not acknowledge my priority on the connection between inertial mass and energy"
+- edition opened: https://arxiv.org/abs/1204.6575 , SEC
+- limits: Stark's reply of 19 February not opened.
+
+### L36-V08
+- claim: Einstein praised Stark's use of the light-quantum theory on a postcard of 2 December 1908.
+- class: tie
+- source: Einstein to Stark, 2 December 1908, Heine-Institut Düsseldorf, museum record with transcription.
+- type: D
+- quote: "Besonders die Anwendung der Lichtquantentheorie auf die Kurve des Doppeleffektes hat mir außerordentlich gefallen."
+- translation: "The application of the light-quantum theory to the curve of the Doppler effect pleased me in particular."
+- edition opened: https://emuseum.duesseldorf.de/de/objects/134652/ , REC
+- limits: the card image was not opened.
+
+### L36-V09
+- claim: Lorentz said in print in 1908 that W. Wien had pointed out the error by letter, and that Lorentz had corrected it.
+- class: tie
+- source: H. A. Lorentz, "Zur Strahlungstheorie", Phys. Z. 9, 1908, pp. 562-563; first printing.
+- type: D
+- quote: "Nachdem Herr W. Wien so freundlich gewesen war, mich brieflich auf meinen Fehler aufmerksam zu machen, habe ich diesen in dem Vortrag, wie er in dem Nuovo Cimento und der Revue générale des sciences erscheinen wird, verbessert"
+- translation: "After Mr W. Wien had been so kind as to point out my error to me by letter, I have corrected it in the lecture as it will appear in Nuovo Cimento and the Revue générale des sciences"
+- edition opened: https://ilorentz.org/IL-publications/sources/Lorentz_PZ_1908.pdf , IMG
+- limits: Wien's letter and the answer read only as quoted in Kox 2013.
+
+### L36-V10
+- claim: Lorentz wrote to Einstein on 6 May 1909 that Lorentz could hardly hold that light quanta stay individual during propagation.
+- class: tie
+- source: Lorentz to Einstein, 6 May 1909, quoted in A. J. Kox, Arch. Hist. Exact Sci. 67, 2013.
+- type: D
+- quote: "Ich kann mich aber schwerlich der Meinung anschliessen, dass die Lichtquanten auch während der Fortpflanzung eine gewisse Individualität behalten"
+- translation: "But I can hardly join the view that light quanta keep a certain individuality during propagation too"
+- edition opened: https://www.einstein.caltech.edu/documents/27040/Kox-HistExactSci2013.pdf , SEC
+- limits: letter edition (Kox 2008, Doc. 189) not opened.
+
+### L36-V11
+- claim: Rayleigh and Jeans argued in Nature in 1905, each naming the other.
+- class: tie
+- source: Rayleigh, Nature 72, 18 May 1905, p. 54; first printing.
+- type: D
+- quote: "I am glad to have elicited the very clear statement of his view which Mr. Jeans gives in Nature of April 27."
+- translation: not needed (English).
+- edition opened: https://archive.org/details/sim_nature-uk_1905-05-18_72_1855 , n5, IMG
+- limits: a dispute in print; no meeting shown.
+
+### L36-V12
+- claim: The Bern faculty did not accept Einstein's habilitation application on 28 October 1907 because no thesis was handed in.
+- class: act
+- source: M. Zimmermann, uniaktuell (University of Bern), 26 May 2016, on the faculty minute.
+- type: H
+- quote: "it was decided to reject the application until Mr. Einstein submits a habilitation thesis."
+- translation: not needed (the page's English of the minute).
+- edition opened: https://www.uniaktuell.unibe.ch/2016/die_einstein_faelschung/index_eng.html , SEC
+- limits: German minute not read.
+
+### L36-V13
+- claim: Zurich appointed Einstein associate professor on 7 May 1909 from 15 October 1909.
+- class: date
+- source: ETH Library, Einstein Online, page on the Zurich professorship.
+- type: H
+- quote: "On May 7th 1909 the \"Regierungsrat des Kantons Zürich\" appointed him associate professor from the 15 th October 1909 with an annual salary of CHF 4500."
+- translation: not needed.
+- edition opened: https://library.ethz.ch/en/collections-and-archives/platforms/einstein-online/ausserordentlicher-professor-an-der-universitaet-zuerich-profes.html , SEC
+- limits: decree not read.
