@@ -52,6 +52,15 @@ lo = gamma(34.57, 29.87, 22.47); hi = gamma(34.17, 30.13, 22.47)
 print(f"krypton {kr:.3f} (printed 1.666), from the extreme half waves {lo:.3f} to {hi:.3f}")
 met = gamma(34.18, 31.68, 19.87); print(f"metargon {met:.3f}"); near(met, 1.660, .001)
 
+print("== helium sound, J. Chem. Soc. 1895, p. 696")
+run1 = [98.6, 98.6, 97.6, 98.3, 100.0, 98.6, 97.9]; air = [36.00, 36.03, 36.11, 35.89, 36.16]
+run2 = [102.7, 100.7, 101.6, 100.7, 102.6, 101.6, 100.9, 101.1]
+m1, ma, m2 = sum(run1)/7, sum(air)/5, sum(run2)/8
+r1 = gamma(36.04, m1, 2.218, T(20.1), T(18.9)); r1p = gamma(36.04, 98.8, 2.218, T(20.1), T(18.9))
+r2 = gamma(36.04, m2, 2.133, T(20.1), T(18.9))
+r2b = gamma(36.04, m2, 2.218, T(20.1), T(18.9))
+print(f"means run1 {m1:.2f} air {ma:.2f} run2 {m2:.2f}; run1 {r1:.3f} (with 98.8: {r1p:.3f}, printed 1.632); run2 d=2.133: {r2:.3f}, d=2.218: {r2b:.3f}, printed 1.652")
+
 print("== composition by (32.121)")
 a_kr = (22.47 - 19.96) / (40.78 - 19.96)
 print(f"krypton share if only argon beside it: {a_kr:.4f}")

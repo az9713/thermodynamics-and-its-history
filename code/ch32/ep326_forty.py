@@ -25,6 +25,18 @@ def weight(d, x):               # atomic weight from density and share of pairs
 check("2 x 19.900", 2 * D_ALL, 39.8, 1e-9)
 check("2 x 19.941", 2 * D_SEL, 39.9, 0.05)
 
+# scatter of the six densities, p. 238
+import statistics as st
+six = [19.904, 19.823, 19.816, 19.959, 19.969, 19.932]
+check("mean of six", st.mean(six), 19.900, 0.001)
+check("mean without 2 and 3", st.mean([six[i] for i in (0, 3, 4, 5)]), 19.941, 0.0005)
+sd = st.stdev(six); se = sd / len(six) ** 0.5
+check("sample sd", sd, 0.067, 0.0005)
+check("standard error", se, 0.027, 0.0005)
+check("standard error in M", 2 * se, 0.054, 0.0005)
+check("margin over K", 2 * D_ALL - A_K, 0.70, 1e-9)
+check("margin in standard errors", (2 * D_ALL - A_K) / (2 * se), 13, 0.5)
+
 # pairs
 x38 = D_ALL / 19.0 - 1
 check("share for weight 38, per cent", 100 * x38, 4.74, 0.005)
