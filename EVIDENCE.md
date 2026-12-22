@@ -95864,7 +95864,7 @@ Differs from ch31-recurrence.md:505 (there "from memory, not checked"): now chec
 
 ## REPORT 38.3 Chapter 32, small source task (file ch32-late.md)
 
-In Part 36 (REPORT 36.1, A94 pp. 340-341) the check says that the printed 'one sixth of all the oxygen originally present' follows (1/5.7). That quotient is y/0.21 and leaves out that the nitrogen is concentrated when the oxygen is removed. With 0.21 and 0.79 by volume the share is 1/7.0 for y = 1/27 and 1/7.7 for y = 1/30 (see section 32.2). Rayleigh's conclusion does not change.
+In Part 36 (REPORT 36.1, A94 pp. 340-341) the check says that the printed 'one sixth of all the oxygen originally present' follows (1/5.7). That quotient is y/0.21 and leaves out that the nitrogen is concentrated when the oxygen is removed. With 0.21 and 0.79 by volume the share is 1/7.7 for y = 1/30 (see section 32.2). Rayleigh's conclusion does not change. (Corrected on 2026-12-22: an earlier form of this paragraph also gave 1/7.0 for y = 1/27. The value 1/27 compared oxygen with nitrogen from air. Compared with chemical nitrogen, y is 1/28.6 and the share 1/7.3.)
 
 STATUS: COMPLETE
 
