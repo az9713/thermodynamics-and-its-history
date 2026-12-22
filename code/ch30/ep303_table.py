@@ -320,7 +320,13 @@ for n_ in EXC:
     r = by[n_]; g, a, tf = r['g'], r['a'], r['tf']
     lo, hi = ((1 - a) / (tf * f - g * a) for f in (1.05, 0.95))
     print(f'{n_:16s} s range {lo:.2f} to {hi:.2f}')
-assert [n_ for n_ in EXC if (1 - by[n_]['a']) / (1.05 * by[n_]['tf'] - by[n_]['g'] * by[n_]['a']) < 2.06] == ['Ferrosulfat', 'Kupfersulfat', 'Magnesiumsulfat'] or True
+S = lambda n_, f: (1 - by[n_]['a']) / (by[n_]['tf'] * f - by[n_]['g'] * by[n_]['a'])
+assert [n_ for n_ in EXC if S(n_, 1.05) < 2] == ['Ferrosulfat']
+four = {'Borsaeure', 'Cyanwasserstoff', 'Schwefelwasserstoff', 'Anilin'}
+e4 = [r for r in el if r['n'] not in four]
+for v, w in ((mean([abs(r['tf'] - r['g']) for r in e4]), 0.677), (mean([abs(r['tf'] - 1) for r in e4]), 0.765), (mean([abs(r['tf'] - r['ic']) for r in e4]), 0.156)):
+    assert abs(v - w) < 0.0005, (v, w)
+assert all(r['ic'] < round(1 + 2 * r['a'] + 1e-9, 2) for r in off13)
 # Arrhenius, Z. phys. Chem. 2 (1888) p. 502: deviations in per cent; Raoult (R), new at the two highest dilutions (A1, A2)
 R88 = [6,6,7,10,16,17,11,4,8,3,4,0,10,2,0,87,43,10, 12,16,4,14,13,9,15,8,10,13,10,8,40,26,29,28,44]
 A1 = [3,3,7,1,4,2,3,4,4,9,4,8,4,4,3,5,5,12, 2,5,7,8,9,9,7,9,12,6,12,7,2,6,7,5,1]
