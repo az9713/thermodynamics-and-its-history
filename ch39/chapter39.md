@@ -6,21 +6,19 @@ The same speech says what the new theories lack. Whatever principles they use, �
 
 > **Question.** What do the chemists and the physicists of heat agree on, in one room, at the end of 1911?
 
-Chapter 38 ended with two failures of one rule. The rule gives each square in the energy the mean value $\tfrac12kT$. It is a theorem with stated premises (Chapter 35), and grains that can be seen obey it (Chapter 37). The radiation in a hollow body does not obey it, and neither do the atoms of a solid in the cold. In both cases Planck's constant $h$ gives formulas that come near to the measurements. In neither case does anybody derive $h$ from mechanics.
+Chapter 38 ended with two failures of one rule. The rule gives each square in the energy the mean value $\tfrac12kT$. It is a theorem with stated premises (Chapter 35), and grains that can be seen obey it (Chapter 37). The radiation in a hollow body does not obey it, and neither do the atoms of a solid in the cold. In both cases Planck's constant $h$ gives formulas that come near to the measurements. In neither case does anybody derive $h$ from mechanics. The chapter closed on a question about the second case. A formula for the heats that agrees with experiment may be read as news about quanta, or as the radiation law over again. What does its success tell about the quantum hypothesis itself? The reports of Nernst and Einstein at Brussels answer in two ways (§39.7).
 
-Chapter 38 ended with a question about the second case. A formula for the heats that agrees with experiment may be read as news about quanta, or as the radiation law over again. What does its success tell about the quantum hypothesis itself? The reports of Nernst and Einstein at Brussels answer in two ways (§39.7).
+The chapter goes through the meeting by its questions and not by its days, because the printed reports and discussions have no dates. First come the invitation, and the theory that Planck changed in the months before. Then the old mechanics is applied to matter and ether together. The next question is how well the measurements fix the constant of radiation, and then what “probable” means in Planck's proof. Perrin puts thirteen values of one number side by side. Nernst and Einstein read the same heats of solids in two ways. Where the chapter says that members agreed, it names who said what, on which page, and what others answered. The pages read do not divide the members into a camp of chemists and a camp of physicists.
 
-The chapter goes through the meeting by its questions and not by its days, because the printed reports and discussions have no dates. First come the invitation, and the theory that Planck changed in the months before. Then the old mechanics is applied to matter and ether together. The next question is how well the measurements fix the constant of radiation, and then what “probable” means in Planck's proof. Perrin puts thirteen values of one number side by side. Nernst and Einstein read the same heats of solids in two ways.
+One proof came after the meeting. At Brussels Walther Nernst gave Henri Poincaré a suggestion for escaping the quanta, and Poincaré later wrote that this suggestion had led to the work (§39.8). On 4 December 1911 the academy of sciences in Paris received a note with the answer: under stated premises, no other hypothesis gives Planck's law. The chapter shows what this proof assumes, and how much less follows if one asks only that the total radiation is finite.
 
-One proof came after the meeting. At Brussels Walther Nernst passed on a suggestion for escaping the quanta, and Henri Poincaré later wrote that it had decided the work (§39.8). On 4 December 1911 the academy of sciences in Paris received a note with the answer: under stated premises, no other hypothesis gives Planck's law. The chapter shows what this proof assumes, and how much less follows if one asks only that the total radiation is finite.
-
-The last section closes the chapter and the book. It returns to the questions of the thirty-eight chapters before this one, and says which are answered, by which result, and which are open at the end of 1911.
+The last section closes the chapter and the book. It returns to the main questions of the chapters before this one, and says which are answered, by which result, and which are open at the end of 1911.
 
 One warning belongs at the start. The volume of the meeting was printed in 1912. Its discussions are edited, and several notes were added after the meeting. A sentence in it shows what its speaker let stand in print.
 
 ### Starting quantities
 
-Chapter 34 gives Planck's law and its two constants (34.252), (34.361), and the count of energy elements (34.249), (34.255). Chapter 35 gives the canonical law (35.61). Section 36.6 gives the mean energy of an oscillator with whole multiples (36.301), and shows that this mean energy at all temperatures fixes the weights (36.309), (36.310). Section 36.8 has the fluctuation of an energy (36.427), and §36.9 the balance of pushes and friction (36.483). Section 37.10 has the values of $N$ and $e$ up to May 1911. Chapter 38 has the heat theorem (38.62) and the two formulas for the heat of a solid (38.181), (38.421).
+Chapter 34 gives Planck's law and its two constants (34.252), (34.361), and the count of energy elements (34.241), with two limits that follow from it, (34.249) and (34.255). Chapter 35 gives the canonical law (35.61). Section 36.6 gives the mean energy of an oscillator with whole multiples (36.301), and shows that, in a canonical law whose weights do not depend on the temperature, this mean energy at all temperatures fixes the weights (36.309), (36.310). Section 36.8 has the fluctuation of an energy (36.427), and §36.9 the balance of pushes and friction (36.483). Section 37.10 has the values of $N$ and $e$ up to May 1911. Chapter 38 has the heat theorem (38.62) and the two formulas for the heat of a solid (38.181), (38.421).
 
 A letter that a section uses in another sense is listed after the last section.
 
@@ -83,13 +81,13 @@ The documents of this story are of three kinds. Some were printed at the time, a
 <a href="fig/invitation-line.svg"><img src="fig/invitation-line.svg" alt="A vertical time line from June 1910 to November 1911. Open squares mark the letter of 11 June 1910, two acts of July 1910 and the invitation of 15 June 1911. Filled circles mark the opening of 30 October 1911 and the account of 16 November. A bar reaches sixteen months back from the end of October 1911 to the end of June 1910." width="600" height="875"></a>
 <figcaption><strong>Fig. 39.1.</strong> Modern reconstruction. The dated acts from the first letter to the first printed account. Filled circles are prints of the time; open squares are letters known through later writers, and later histories. </figcaption>
 </figure>
-#### 2. June 1910: the time is early
+#### 2. June 1910: Planck's doubt
 
 The letter of 11 June 1910 is known from a copy made by J. Pelseneer. It says that for ten years nothing in physics had excited Planck as these quanta of action had. One sentence is quoted in German:[^391-1]
 
 > “dass mich seit 10 Jahren im Grunde nichts in der Physik so ununterbrochen an-, er-, und aufregt wie diese Wirkungsquanten”
 
-In this book's translation: that for ten years basically nothing in physics has stirred, excited and agitated me so without interruption as these quanta of action. Planck agreed to take part.[^391-1] But the same letter holds that the time is early. A passage is known in French translation:[^391-2]
+In this book's translation: that for ten years basically nothing in physics has stirred, excited and agitated me so without interruption as these quanta of action. Planck agreed to take part.[^391-1] But the same letter holds that the importance of these questions is not yet recognized. A passage is known in French translation:[^391-2]
 
 > “l'urgence et l'importance de ces questions sont loin d'être suffisamment reconnues. [...] Il n'y a, je pense, sauf nous, qu'Einstein, Lorentz, W. Wien et Larmor qui s'intéressent sérieusement à la chose.”
 
@@ -139,7 +137,7 @@ The volume of 1912 opens with a page headed “Conseil de physique”. It names 
 
 In this book's translation: Lord Rayleigh, of London, and Professor J.-D. van der Waals, of Amsterdam, also took part officially in the council, but without attending it.
 
-Compare the two lists name by name. Each of the 18 members present stands on the list of the invitation. The invitation has five names more: Larmor, Rayleigh, Schuster, Thomson and van der Waals. So $23-18=5$. Later histories say that Larmor, Schuster and Thomson declined.[^391-9] Rayleigh sent a letter, which the volume prints (§39.3). It gives no reason for the absence.
+Compare the two lists name by name. Each of the 18 members present stands on the list of the invitation. The invitation has five names more: Larmor, Rayleigh, Schuster, Thomson and van der Waals. So $23-18=5$. Later histories count Larmor, Schuster and Thomson among those who declined or were absent.[^391-9] A later book by the same authors names Rayleigh, Thomson and van der Waals as declining under various pretexts,[^391-7] although the sentence of 1912 quoted above counts two of these three as taking part. Rayleigh sent a letter, which the volume prints (§39.3). It gives no reason for the absence.
 
 A second printed list agrees with the first. Ernest Rutherford, one of the members, wrote an account that *Nature* printed on 16 November 1911, thirteen days after the close. It names the same eighteen (with Knudsen printed “Knusden”) and the three secretaries. It says that the members were Solvay's guests at the Hotel Metropole, that with the exception of one meeting at the Physiological Institute the meetings took place in a reception room of the hotel, and that Goldschmidt had charge of the arrangements.[^391-10]
 
@@ -158,19 +156,19 @@ Who had the idea? Three persons printed a statement.
 
 > “Je vous remercie aussi au nom de M. Nernst, car c'est lui qui eut l'idée première de ce « Conseil » ; il a provoqué et dirigé le mouvement comme un vrai dynamiste qu'il est.”
 
-In this book's translation: I thank you also in the name of Mr. Nernst, for it is he who had the first idea of this council; he provoked and directed the movement like the true dynamist that he is. Solvay adds a page later that had Nernst not thought of it first, Solvay might perhaps have thought of calling a council, to lay Solvay's study before it.
+In this book's translation: I thank you also in the name of Mr. Nernst, for it is he who had the first idea of this council; he provoked and directed the movement like the true dynamist that he is. Solvay adds a page later that had Nernst not thought first of a council, Solvay might perhaps have thought of calling one, to lay Solvay's study before it, “si j'en avais eu l'audace” (if I had had the boldness).
 
 **Nernst**, in a speech at the council:[^391-12]
 
 > “Je voudrais rappeler que l'idée de ce Conseil est venue au cours d'une conversation que j'ai eu l'honneur et le plaisir d'avoir avec M. Solvay, il y a à peu près seize mois ; et certainement cette idée n'aurait pas pris naissance, si je n'avais remarqué l'intérêt profond de M. Solvay pour toutes les questions de Science pure”
 
-In this book's translation: I should like to recall that the idea of this council came in the course of a conversation that I had the honor and pleasure to have with Mr. Solvay, about sixteen months ago; and certainly this idea would not have been born if I had not noticed Mr. Solvay's deep interest in all questions of pure science. The speech has no printed date; it speaks of what Solvay said “yesterday and today”.
+In this book's translation: I should like to recall that the idea of this council came in the course of a conversation that I had the honor and pleasure to have with Mr. Solvay, about sixteen months ago; and certainly this idea would not have been born if I had not noticed Mr. Solvay's deep interest in all questions of pure science. The speech has no printed date. It opens by saying that Solvay had been kind enough to mention, “hier et aujourd'hui” (yesterday and today), Nernst's part in setting up the council.
 
 **Rutherford**, in *Nature*:[^391-13]
 
 > “The inception of this ‘conseil scientifique’ was due to Mr. Ernest Solvay, of Brussels, who very generously offered to defray the expenses of the conference and the cost of publication of the papers and discussions contributed at the meeting.”
 
-What each proves differs. Solvay's sentence shows that the host, in print, gave the first idea and the direction to Nernst. Nernst's shows where Nernst placed the origin, in a conversation between the two, and that Nernst made Solvay's interest a condition of it; it does not say who proposed what in that conversation. Rutherford's shows that a member, within two weeks of the close, gave the inception to Solvay; the account does not name Nernst as its author. Lorentz, in the opening speech, spoke of Solvay's “généreuse initiative” that had brought the meeting about.[^391-14] These statements are not one story, and this book does not make them one.
+What each proves differs. Solvay's sentence shows that the host, in print, gave the first idea and the direction to Nernst. Nernst's shows where Nernst placed the origin, in a conversation between the two, and that Nernst made Solvay's interest a condition of it; it does not say who proposed what in that conversation. Rutherford's shows that a member, within two weeks of the close, gave the inception to Solvay; the account does not name Nernst as its author. Lorentz, in the opening speech, spoke of Solvay's “généreuse initiative” that had brought the meeting about.[^391-14] A later history, by Bacciagaluppi and Valentini, says that the idea goes back to Nernst and Planck.[^391-1] These statements are not one story, and this book does not make them one.
 
 Nernst's “about sixteen months” can be put on the calendar. Sixteen months before the end of October 1911 is the end of June 1910. This agrees, within the slack of “about”, with a meeting in early July. It does not date the conversation. Planck's letter of 11 June shows that Nernst had written to Planck about a meeting before July. The passages quoted do not say whether a conversation with Solvay had taken place by then.
 
@@ -187,7 +185,7 @@ Nernst's speech also names a model for the meeting:[^391-15]
 
 In this book's translation: allow me to say a few words about a congress of chemists that took place at Karlsruhe almost exactly half a century ago. That congress too was convened to study a single fundamental question of the theory of atoms, and I believe it is the only one with some resemblance to ours.
 
-Chapter 21 told that congress (§21.8). Nernst, born in 1864, gave the account of an event after the fact: it met on 3 September 1860 on the initiative of Kekulé, with 140 of the chief chemists of Europe; Cannizzaro's work of 1858 had laid the exact bases of a notation on Avogadro's law; the congress did not arrive at a full understanding of it and was content to express the wish that barred symbols be used for atoms whose weights were doubled. Set beside §21.8, the account agrees in the date, in Kekulé's part and in the barred letters. The number 140 is one of several: the documents of §21.8 give counts from 120 to 150. The prints of 1860 also record a vote on one proposition about equivalents, which the speech leaves out.[^391-16]
+Chapter 21 told that congress (§21.8). Nernst, born in 1864, gave the account of an event after the fact: it met on 3 September 1860 mainly on the initiative of Kekulé, with 140 of the chief chemists of Europe; Cannizzaro's work of 1858 had laid the exact bases of a notation on Avogadro's law; the congress did not arrive at a full understanding of it and was content to express the wish that barred symbols be used for atoms whose weights were doubled. Yet the later influence of the congress was large, the speech says, because it drew general attention to these problems, so that complete clarity came soon after. Set beside §21.8, the account agrees in the date, in Kekulé's part and in the barred letters. The number 140 is one of several: the documents of §21.8 give counts from 120 to 150. The prints of 1860 also record a vote on one proposition about equivalents, which the speech leaves out.[^391-16]
 
 Nernst draws the parallel to a question. The barred symbols were a mark on the old letters:[^391-15]
 
@@ -222,7 +220,7 @@ The council was to take no vote. It had a host who paid, a chairman, printed rep
 
 In this book's translation: we shall first have to see quite clearly the imperfections of the old theories, stating as exactly as possible the nature and the causes of their faults; then we shall examine this idea of units of energy in the different forms that have been given to it. After that the members would try to separate the essential from the accessory and to judge how necessary and how probable the hypotheses are. And last, they would be very happy to come a little nearer to “cette Mécanique future”, that mechanics of the future.
 
-The first item of the program is the subject of §39.3. The second had a new form before the members met. Planck, who had answered in June 1910 that the time was early, was one of the reporters. In a paper of 3 February 1911 Planck gave up the quanta in absorption and kept them in emission. Can Planck's law stand if an oscillator absorbs as Maxwell's theory says and emits only in quanta? That is the question of §39.2.
+The first item of the program is the subject of §39.3. The second had a new form before the members met. Planck, who had answered in June 1910 with a doubt, was one of the reporters. In a paper of 3 February 1911 Planck gave up the quanta in absorption and kept them in emission. Can Planck's law stand if an oscillator absorbs as Maxwell's theory says and emits only in quanta? That is the question of §39.2.
 
 ## 39.2 Berlin, 3 February to 13 July 1911. Quanta of emission
 
@@ -375,8 +373,8 @@ In this book's translation: the consequences of the new hypothesis thus require 
 #### 5. The energy that remains
 
 <figure id="fig39-6" class="fig gallery">
-<a href="img/planck-1911-vdpg-p145.jpg"><img src="img/planck-1911-vdpg-p145.jpg" alt="Planck&#x27;s paper of February 1911: an oscillator keeps the energy hν/2 at absolute zero." width="984" height="1600"></a>
-<figcaption><strong>Fig. 39.6.</strong> Planck's paper of February 1911: an oscillator keeps the energy hν/2 at absolute zero. <a href="https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-13/page/n162">Internet Archive</a></figcaption>
+<a href="img/planck-1911-vdpg-p145.jpg"><img src="img/planck-1911-vdpg-p145.jpg" alt="Planck&#x27;s paper of February 1911: on the average an oscillator keeps the energy hν/2 at absolute zero." width="984" height="1600"></a>
+<figcaption><strong>Fig. 39.6.</strong> Planck's paper of February 1911: on the average an oscillator keeps the energy hν/2 at absolute zero. <a href="https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-13/page/n162">Internet Archive</a></figcaption>
 </figure>
 
 The paper goes on:[^392-9]
@@ -472,7 +470,7 @@ Now $e^x-1>x$ for every $x>0$, so $1/(e^x-1)<1/x=\bar n$. Therefore $\operatorna
 
 
 <figure id="fig39-7" class="fig drawn">
-<a href="fig/number-law.svg"><img src="fig/number-law.svg" alt="Bars for zero to four elements. The law of February gives 0.262, 0.504, 0.207, 0.026 and 0.001. The count with the same mean gives 0.500, 0.250, 0.125, 0.062 and 0.031." width="600" height="550"></a>
+<a href="fig/number-law.svg"><img src="fig/number-law.svg" alt="Bars for zero to four elements. The law of February gives 0.262, 0.504, 0.207, 0.026 and 0.001. The count with the same mean gives 0.500, 0.250, 0.125, 0.063 and 0.031." width="600" height="550"></a>
 <figcaption><strong>Fig. 39.7.</strong> Modern reconstruction. The probabilities under the law of February beside those of the count with the same mean of one element. The two laws are computed, not measured. </figcaption>
 </figure>
 #### 7. The law of July
@@ -728,8 +726,8 @@ The conclusion is that “une concentration des unités dans de très petits esp
 #### 5. A free electron as a test of the quanta
 
 <figure id="fig39-10" class="fig gallery">
-<a href="img/s12-p037-lorentz-eq39.jpg"><img src="img/s12-p037-lorentz-eq39.jpg" alt="Lorentz tests the quanta on a free electron (equations 37 to 39)." width="971" height="1600"></a>
-<figcaption><strong>Fig. 39.10.</strong> Lorentz tests the quanta on a free electron (equations 37 to 39). <a href="https://archive.org/details/lathoriedurayo00inst/page/n52">Internet Archive</a></figcaption>
+<a href="img/s12-p037-lorentz-eq39.jpg"><img src="img/s12-p037-lorentz-eq39.jpg" alt="Lorentz applies the old mechanics to a free electron in radiation (equations 37 to 39)." width="971" height="1600"></a>
+<figcaption><strong>Fig. 39.10.</strong> Lorentz applies the old mechanics to a free electron in radiation (equations 37 to 39). <a href="https://archive.org/details/lathoriedurayo00inst/page/n52">Internet Archive</a></figcaption>
 </figure>
 
 Fluctuations give a test that does not use statistical mechanics. A small body in black radiation is pushed irregularly and braked when it moves. Albert Einstein and Ludwig Hopf had followed this balance for a Planck resonator and, supposing no irregularity but that of interference, found the energy of the motion to be clearly less than $\frac12kT$ for each axis. But in the quantum theory, the report says, what happens inside a resonator escapes analysis. So Lorentz treated the simplest body imaginable, one free electron.[^393-14]
@@ -815,7 +813,7 @@ $$
 
 *Table 1. Mean kinetic energy of a free electron in the radiation. The print gives 0,315; the last column is this book's.*
 
-The first row needs a word. Lorentz wrote of (41): “J'avais espéré trouver, comme au paragraphe 12, $\frac32kT$. Le facteur $\frac54$, par lequel le résultat se distingue de cette valeur, provient probablement d'une erreur de calcul, mais il m'a été impossible de la trouver” (I had hoped to find, as in section 12, $\frac32kT$; the factor $\frac54$, by which the result differs from this value, comes probably from an error of calculation that I have not been able to find).[^393-18] As arithmetic, $\frac54=5\cdot\frac14$. The 5 is the coefficient. The $\frac14$ has another source, the sharp edge of the spectrum. The bracket of (39.129) contains a derivative, and a cut-off at $\lambda_0$ is a step at $\nu_0=c/\lambda_0$. For $u_\nu\propto\nu^2$ the friction from inside the band is $\frac13\int u_\nu d\nu$ and the friction from the whole, step included, is $\frac43\int u_\nu d\nu$, four times as much. Without the step the pushes and (36.483) give $\frac32kT$; with it the electron gets a quarter. A free electron that sees radiation cut off sharply is not in the equilibrium that the canonical law describes, where the constraints act on the whole system.
+The first row needs a word. Lorentz wrote of (41): “J'avais espéré trouver, comme au paragraphe 12, $\frac32kT$. Le facteur $\frac54$, par lequel le résultat se distingue de cette valeur, provient probablement d'une erreur de calcul, mais il m'a été impossible de la trouver” (I had hoped to find, as in section 12, $\frac32kT$; the factor $\frac54$, by which the result differs from this value, comes probably from an error of calculation that I have not been able to find).[^393-18] As arithmetic, $\frac54=5\cdot\frac14$. The 5 is the coefficient. The $\frac14$ has another source, the sharp edge of the spectrum. The bracket of (39.129) contains a derivative, and a cut-off at $\lambda_0$ is a step at $\nu_0=c/\lambda_0$. For $u_\nu\propto\nu^2$ the friction from inside the band is $\frac13\int u_\nu d\nu$ and the friction from the whole, step included, is $\frac43\int u_\nu d\nu$, four times as much. Without the step the pushes and (36.483) give $\frac32kT$; with it the electron gets a quarter. This book reads the quarter as follows, and does not prove the reading: the canonical law describes a system in which the constraints act on field and electron together, and a free electron in radiation that is cut off sharply, as in this calculation, is not that system.
 
 For Planck's spectrum, $\mathcal F=(8\pi ch/\lambda^5)/(e^{ch/k\lambda T}-1)$, the substitution $z=ch/k\lambda T$ gives
 
@@ -828,7 +826,7 @@ I_3=\int_0^\infty\frac{z^3\,dz}{e^z-1},
 \end{gathered}
 $$
 
-with $C=\frac{15}8$ for the print and $\frac38$ here, and $I_4/I_3=0.168$.[^393-19] The print says of its own value: “Mais le coefficient numérique est presque 5 fois trop petit” (but the numerical coefficient is almost 5 times too small); with $\frac12$ it is about 24 times too small. The direction of Lorentz's result does not change. An electron that absorbs and scatters Planck's radiation by the classical rule gets less than $\frac32kT$. The report drew the conclusion that the unevenness from interference alone cannot give $\frac32kT$.[^393-19] §36.9 found the other piece that a balance needs, the term in $h\nu u_\nu$, which a wave theory does not give; adding it to (39.133) restores the balance for Planck's spectrum at each frequency, a check of this book that uses the fluctuation formula for the mirror, (36.481), carried over to the electron.
+with $C=\frac{15}8$ for the print and $\frac38$ here, and $I_4/I_3=0.168$.[^393-19] The print says of its own value: “Mais le coefficient numérique est presque 5 fois trop petit” (but the numerical coefficient is almost 5 times too small); with $\frac12$ it is about 24 times too small. The direction of Lorentz's result does not change. An electron that absorbs and scatters Planck's radiation by the classical rule gets less than $\frac32kT$. The report drew its conclusion with caution: it seems, then, that the unevenness from interference alone cannot give $\frac32kT$, although what it gives is of the same order of magnitude.[^393-19] That second judgment rests on the print's coefficient. §36.9 found the other piece that a balance needs, the term in $h\nu u_\nu$, which a wave theory does not give; adding to (39.133) the part $(2\sigma\tau/3c)\int h\nu\,u_\nu\,d\nu$ restores the balance for Planck's spectrum at each frequency, with the friction of (39.129) taken before the integration by parts. This is a check of this book that uses the fluctuation formula for the mirror, (36.481), carried over to the electron.
 
 In the printed discussion Max Planck doubts the start of the method: there may be no time $\tau$ that is long against the periods and still so short that the velocity changes little. The route given here does not answer that doubt. Planck also wrote down an equation of motion with the back reaction of the electron's own radiation, which the force of step 1 leaves out; the premise of step 1 is that this reaction has little effect on the forced motion.[^393-20] The printed discussion also has Paul Langevin, who calculated an electron held to a line, ask whether (38) and (39) were published. The answer is that Lorentz had not published the calculations and hoped to return to the question.[^393-21]
 
@@ -853,16 +851,16 @@ As $\kappa\to\infty$ the displacement goes to zero and the energy does not chang
 
 The printed answer of Nernst rests on heats that do not grow with time. By the explosion method a measurement lasts some thousandths of a second, by Regnault's method several minutes at least, and both give the same value. One may also turn to melting points, which thermodynamics ties to the energy content: no difference has been noticed between natural minerals and synthetic compounds. One would have to suppose that the equilibrium asked for by equal shares has not been reached after 400 million years, while another part of the energy settles at once; “c'est bien peu probable” (that is very unlikely).[^393-25]
 
-What the two times exclude can be said with the simplest law of approach: a share that rises as $1-e^{-t/t_0}$ to its full value (a premise of this book). If the heats at $t_1$ and at $t_2$ agree within 1 percent, then either $t_0$ is below $t_1/\ln100$ or above $100\,t_2$. With $t_1=3$ ms and $t_2=3$ min, both this book's readings of Nernst's words, the excluded times run from $6.5\cdot10^{-4}$ s to $1.8\cdot10^4$ s. A slower exchange passes both experiments. The melting points push the limit toward 400 million years, about $1.3\cdot10^{16}$ s. Nernst's conclusion does not need the limit. If the slow part takes so long that it does not concern the experimenter, then for the part that does, equal shares are not enough, and one needs “une autre théorie comme, par exemple, celle des quanta” (another theory, for example that of quanta).[^393-25] In the same discussion Marie Curie asks whether a bond can be rigid absolutely, when gases would need rigid molecules that lose their rigidity in condensed states. Heike Kamerlingh Onnes discusses rigid bonds through the equation of state.[^393-26]
+What the two times exclude can be said with the simplest law of approach: a share that rises as $1-e^{-t/t_0}$ to its full value (a premise of this book). If the share at $t_1$ and the share at $t_2$ differ by at most 0.01 of the full value (the 1 percent is this book's premise), then $t_0$ is at most about $t_1/\ln100$ or at least about $100\,t_2$. With $t_1=3$ ms and $t_2=3$ min, both this book's readings of Nernst's words, the excluded times run from $6.5\cdot10^{-4}$ s to $1.8\cdot10^4$ s. A slower exchange passes both experiments. The melting points push the limit toward 400 million years, about $1.3\cdot10^{16}$ s. Nernst's conclusion does not need the limit. If the slow part takes so long that it does not concern the experimenter, then for the part that does, equal shares are not enough, and one needs “une autre théorie comme, par exemple, celle des quanta” (another theory, for example that of quanta).[^393-25] In the same discussion Marie Curie asks whether a bond can be rigid absolutely, when gases would need rigid molecules that lose their rigidity in condensed states. Heike Kamerlingh Onnes discusses rigid bonds through the equation of state.[^393-26]
 
 #### 7. The squares that fill fast and slowly
 
 <figure id="fig39-12" class="fig gallery">
-<a href="img/s12-p054-jeans-squares.jpg"><img src="img/s12-p054-jeans-squares.jpg" alt="Jeans counts the squared terms of the energy: 6 for a simple solid." width="960" height="1600"></a>
-<figcaption><strong>Fig. 39.12.</strong> Jeans counts the squared terms of the energy: 6 for a simple solid. <a href="https://archive.org/details/lathoriedurayo00inst/page/n69">Internet Archive</a></figcaption>
+<a href="img/s12-p054-jeans-squares.jpg"><img src="img/s12-p054-jeans-squares.jpg" alt="Jeans counts the squared terms of the energy: 6 for almost every element in the solid state." width="960" height="1600"></a>
+<figcaption><strong>Fig. 39.12.</strong> Jeans counts the squared terms of the energy: 6 for almost every element in the solid state. <a href="https://archive.org/details/lathoriedurayo00inst/page/n69">Internet Archive</a></figcaption>
 </figure>
 
-Lorentz's report had already refused the way out of slow exchange (§36.3, §36.7). The formula of equal shares might be true, a state of equilibrium that is reached only in infinite time, while experiment sees some other state, perhaps Planck's. “Je ne crois pas qu'on puisse venir à bout des difficultés au moyen de cette distinction” (I do not think that the difficulties can be overcome by this distinction). The disagreement is strong in the visible and infrared. A silver plate at 15 °C in a reflecting box would, with the known absorption, have to fill the space with yellow light of Rayleigh's strength “dans une fraction extrêmement petite d'une seconde” (in an extremely small fraction of a second), if its emission is the same whether the space around it is full or empty.[^393-27] This is the argument of (36.366) for yellow light.
+Lorentz's report had already refused the way out of slow exchange, which it states in an expression of Jeans (§36.3, §36.7). The formula of equal shares might be true, a state of equilibrium that is reached only in infinite time, while experiment sees some other state, perhaps Planck's. “Je ne crois pas qu'on puisse venir à bout des difficultés au moyen de cette distinction” (I do not think that the difficulties can be overcome by this distinction). The disagreement is strong in the visible and infrared. A silver plate at 15 °C in a reflecting box would, with the known absorption, have to fill the space with yellow light of Rayleigh's strength “dans une fraction extrêmement petite d'une seconde” (in an extremely small fraction of a second), if its emission is the same whether the space around it is full or empty.[^393-27] This is the argument of (36.366) for yellow light.
 
 Jeans's report, printed after the letter, begins from the theorem and its conditions. For a time $t_0$ of observation, each square in the energy must either change appreciably in a time small against $t_0$, and be *effective*, or in a time large against it, and be *non-effective*. “Il n'y a aucune raison pour que, dans un système réel, les termes se partagent ainsi en deux classes opposées; c'est le contraire qui paraît probable a priori” (there is no reason why in a real system the terms should divide into two opposed classes; the opposite seems probable beforehand).[^393-28] A square that is filled from a full reservoir with the time $t_0$ holds after $t\ll t_0$ the share
 
@@ -882,11 +880,13 @@ With $t_0\ll t_1$ it is full, with $t_0\gg t_1$ empty, and by the choice $t_0/t_
 
 The heats of solids make the need plain. For a solid at room temperature the number $s$ of effective squares for each atom is near 6, since $C\approx\frac{s}{2}R$, with $C$ the heat of a gram-atom and $R$ here the gas constant, and the print pairs $s=6$ with an atomic heat of 5,95. But translation and rotation of the atoms together would give 12. Jeans proposes that all 6 come from free electrons, two per atom, with the atoms' own squares non-effective; the number of free electrons would then fall to zero at the absolute zero, and the heat would fall with it, as measured. The report names its limits: the hypothesis would probably give nothing as close in numbers as the formula of Nernst and Lindemann, and the absence of free electrons at zero is hard to reconcile with the enormous conductivities found there by Kamerlingh Onnes, Dewar and others.[^393-30] The fall of $s$ in the cold is assumed to follow from the number of electrons; no premise of the report gives that number.
 
-For radiation the report goes further and builds the exchange from free electrons that collide with atoms. Instantaneous collisions give the law of equal shares. Collisions that take a time give $8\pi kT\lambda^{-4}f(c'/\lambda)$, where $c'$ is a length set by the duration of a collision and $f$ is a factor that goes to zero at short wavelengths. J. J. Thomson had found $f=e^{-c'/\lambda}$ for electrons that all have one speed (the print writes $R$ for $k$ and $c$ for $c'$). Then come four difficulties. To agree with Wien's law, $c'$ must go as $1/T$. A collision would have to last about $10^{-14}$ s at ordinary temperature, much too long for the sizes of molecules. The duration would have to be the same for all substances. And with the speeds of the electrons spread by Maxwell's law, the factor falls as $e^{-\sqrt{c'/\lambda}}$, against observation.[^393-31] “Il ne semble donc pas douteux qu'aucune extension de la théorie de Maxwell-Boltzmann dans le sens qui vient d'être indiqué ne pourra rendre compte des phénomènes de rayonnemeut” (so there seems no doubt that no extension of the theory of Maxwell and Boltzmann in the direction just shown will account for the phenomena of radiation). It goes on: it is unlikely that the classical theory, with any mechanism of radiation that keeps the canonical equations, can ever give formulas as close to the facts as those of Planck, Nernst and Einstein.[^393-32]
+For radiation the report goes further and builds the exchange from free electrons that collide with atoms. Instantaneous collisions give the law of equal shares. Collisions that take a time give $8\pi kT\lambda^{-4}f(c'/\lambda)$, where $c'$ is a length set by the duration of a collision and $f$ is a factor that goes to zero at short wavelengths. J. J. Thomson had found $f=e^{-c'/\lambda}$ for electrons that all have one speed (the print writes $R$ for $k$ and $c$ for $c'$). Then come four difficulties. To agree with Wien's law, $c'$ must go as $1/T$. A collision would have to last about $10^{-14}$ s at ordinary temperature, much too long for the sizes of molecules. The duration would have to be the same for all substances. And with the speeds of the electrons spread by Maxwell's law, the factor falls as $e^{-\sqrt{c'/\lambda}}$, against observation.[^393-31] “Il ne semble donc pas douteux qu'aucune extension de la théorie de Maxwell-Boltzmann dans le sens qui vient d'être indiqué ne pourra rendre compte des phénomènes de rayonnemeut” (so there seems no doubt that no extension of the theory of Maxwell and Boltzmann in the direction just shown will account for the phenomena of radiation). It goes on: the theory can be developed only when some other mechanism of radiation has been imagined; but it is unlikely that the classical theory, with any mechanism of radiation that keeps the canonical equations, can ever give formulas as close to the facts as those of Planck, Nernst and Einstein.[^393-32]
 
 In the printed discussion Lorentz returns to the silver plate, now in yellow light at 0 °C, and holds that a much weaker emission must mean that Jeans has not imagined the true mechanism. The answer of Jeans there is that it is not possible to suppose the emission to be independent of the distribution of energy in the ether.[^393-33] The two premises are now stated: Lorentz takes the emission of a body at a given temperature as fixed, as in (36.365), and Jeans does not. Langevin asks why the departure from equilibrium should be the same whatever matter is in the box. Jeans replies that this is one of the almost insurmountable difficulties and seems to be fatal to the particular hypothesis of radiation by electrons in collisions.[^393-34] F. A. Lindemann asks how radiation could heat matter if all the energy goes to the ether, and how free electrons could account for the heats of sulfur, iodine and salts such as KCl. Wilhelm Wien objects that Kirchhoff's law asks for a quick approach to equilibrium for visible rays.[^393-35]
 
-The last entry goes to the point of the tanks. Poincaré says there: “Il est clair qu'en donnant des dimensions convenables aux tuyaux de communication entre ses réservoirs et des valeurs convenables aux fuites, M. Jeans pourra rendre compte de n'importe quelle constatation expérimentale. Mais ce n'est pas là le rôle des théories physiques” (it is clear that by giving suitable sizes to the pipes between the reservoirs and suitable values to the leaks, Jeans will be able to account for any experimental finding; but that is not the part of physical theories). Theories must not bring in as many free constants as there are facts to explain; they must connect facts and allow prediction.[^393-36] (39.136) shows the first sentence in the smallest case. The printed discussion ends there, with no answer by Jeans.
+To Lindemann on the heats of solids, Jeans grants that the objection seems to make the suggested theory less probable, and adds that the author “ne tient à défendre ni cette théorie en particulier, ni aucune autre; il a simplement essayé d'examiner si l'on ne pourrait pas baser une théorie consistante sur les idées de Maxwell et de Boltzmann” (does not care to defend either this theory in particular or any other; the author has simply tried to examine whether one could not base a consistent theory on the ideas of Maxwell and Boltzmann).[^393-36]
+
+The last entry goes to the point of the tanks. Poincaré says there: “Il est clair qu'en donnant des dimensions convenables aux tuyaux de communication entre ses réservoirs et des valeurs convenables aux fuites, M. Jeans pourra rendre compte de n'importe quelle constatation expérimentale. Mais ce n'est pas là le rôle des théories physiques” (it is clear that by giving suitable sizes to the pipes between the reservoirs and suitable values to the leaks, Jeans will be able to account for any experimental finding; but that is not the part of physical theories). Theories must not bring in as many free constants as there are facts to explain; they must connect facts and allow prediction.[^393-37] (39.136) shows the first sentence in the smallest case. The printed discussion ends there, with no answer by Jeans.
 
 
 <figure id="fig39-13" class="fig drawn">
@@ -901,8 +901,6 @@ The last entry goes to the point of the tanks. Poincaré says there: “Il est c
 ### Consequence
 
 The calculation of equal shares for matter and ether holds for every mechanism of Hamilton's form, and the coupling does not change the mean of a field square: (39.124). It rests on premises that can be named: finitely many coordinates, a positive kinetic form, coefficients that do not depend on the field coordinates, and the canonical law. The limit to the real ether has no finite total. A way out by slow exchange must say why the rates are as they are; in the tanks of Jeans, as Poincaré objects, they are free. A free electron does not get its share from Planck's radiation under the classical rules of absorption and scattering.
-
-Jeans said of the report itself, as the printed discussion has it, that the author “ne tient à défendre ni cette théorie en particulier, ni aucune autre; il a simplement essayé d'examiner si l'on ne pourrait pas baser une théorie consistante sur les idées de Maxwell et de Boltzmann” (does not care to defend either this theory in particular or any other; the author has simply tried to examine whether one could not base a consistent theory on the ideas of Maxwell and Boltzmann).[^393-37]
 
 > **Question.** Is the law that the old mechanics cannot give really the law of nature?
 
@@ -1054,7 +1052,7 @@ Three further remarks of the report bear on the table. Baisch's photographs, mad
 
 > “En désaccord avec Lummer et Pringsheim, nous trouvons une température plus élevée par la loi de Stefan-Boltzmann que par la loi de Wien.”
 
-In this book's translation: in disagreement with Lummer and Pringsheim, we find a higher temperature by the law of Stefan and Boltzmann than by the law of Wien. The two temperatures start from the melting point of gold. The cause was not found, and no numbers are printed.
+In this book's translation: in disagreement with Lummer and Pringsheim, we find a higher temperature by the law of Stefan and Boltzmann than by the law of Wien. The law of Wien meant here is the displacement law, with the greatest intensity as the fifth power of the temperature. The two temperatures start from the melting point of gold. The report says that the work of finding the cause goes on and has given no certain result yet, and it prints no numbers.
 
 #### 4. The charge of the electron as a test
 
@@ -1091,7 +1089,7 @@ These are this book's numbers. So the comparison with $e$ does not choose betwee
 
 <figure id="fig39-16" class="fig drawn">
 <a href="fig/charge-against-c2.svg"><img src="fig/charge-against-c2.svg" alt="The unit of charge against the second radiation constant, a rising curve. Points at 14200 and 14600 give 4.32 and 4.69. Four horizontal lines of different styles mark 4.23, 4.65, 4.79 and 4.89." width="600" height="600"></a>
-<figcaption><strong>Fig. 39.16.</strong> Modern reconstruction. The charge that follows from the radiation constants, with the two values of the second constant in question, beside four other values of the charge drawn as level lines. </figcaption>
+<figcaption><strong>Fig. 39.16.</strong> Modern reconstruction. The charge that follows from the radiation constants, with the two values of the second constant in question, beside four other values of the charge from the table of §39.4, drawn as level lines. </figcaption>
 </figure>
 #### 5. The long waves
 
@@ -1140,6 +1138,10 @@ In three of the six testing cells the line of Rayleigh and Jeans lies closer to 
 > “On ne peut cependant pas tirer de là, comme l'a fait remarquer M. Warburg, dans son Rapport, des conclusions aussi favorables à la théorie des quanta que de l'accord entre la formule de Wien et l'expérience pour les petites valeurs de λT.”
 
 In this book's translation: one cannot, however, draw from this, as Mr. Warburg has remarked in that report, conclusions as favorable to the theory of quanta as from the agreement between Wien's formula and experiment for small values of $\lambda T$. The reason given is that at large $\lambda T$ Planck's formula passes into that of Rayleigh and Jeans, which does not rest on quanta; yet the latter cannot render the low temperatures. In the terms of §34.4, both formulas tend to straight lines in $T$ there, and the offsets of the two lines are what the cold row measures (34.189).
+
+The report also records that the agreement with Planck's formula is less good for the residual rays of quartz, at 8,85 µm. It explains this by the lack of homogeneity of these rays and, at least in part, by weak rays near 12,5 µm that are probably mixed with them.[^394-18]
+
+The printed discussion of Rubens's report is short. Brillouin says that what matters is the region in which theoretical formulas and experiment part. Rubens answers that there is no appreciable difference between these experiments and Planck's formula, that Wien's formula fails completely at high temperatures and Rayleigh's at low ones. Lindemann asks about a formula of Reinganum. Rubens answers that Reinganum has admitted that it does not agree completely with experiment, that for extremely short waves it passes into a formula that Rayleigh once proposed and that Lummer and Pringsheim showed to disagree with experiment, and that for long waves it represents the experiments fairly well.[^394-19]
 
 #### 6. Which numbers are independent
 
@@ -1239,7 +1241,7 @@ In this book's translation: the simplest thing one can assume is that the energy
 
 With this premise, $N$ oscillators of one frequency hold the energy $E_N$ as $P=E_N/h\nu$ whole elements. The report computes the mean in four ways.
 
-1. It counts the ways of dividing $P$ elements among $N$ oscillators, $W=(N+P)!/(N!\,P!)$, its (12). This is the count of 1900 (34.249). It gives its (13), $E_N=Nh\nu/(e^{h\nu/kT}-1)$, which is (34.252).
+1. It counts the ways of dividing $P$ elements among $N$ oscillators. This is the count of 1900, $(N+P-1)!/((N-1)!\,P!)$, (34.241). The report prints it as $W=(N+P)!/(N!\,P!)$, its (12), which is larger by the factor $(N+P)/N$. The factor adds $\ln(1+P/N)$ to $\ln W$, a part that does not grow with $N$ at fixed $P/N$. The report draws from the count its (13), $E_N=Nh\nu/(e^{h\nu/kT}-1)$, which is (34.252).
 2. It takes the canonical distribution of Gibbs (35.61), in which the integrals become sums, and finds (13) again.
 3. It takes Boltzmann's most probable distribution. The numbers $N_n$ of oscillators with $n$ elements are, its (14), $N_n=N^2P^n/(N+P)^{n+1}$.
 4. It reports a calculation of Nernst with collisions, which it calls less correct but of a more concrete meaning. The result is $N_n=N\left(e^{-n\varepsilon/kT}-e^{-(n+1)\varepsilon/kT}\right)$.[^395-4]
@@ -1268,7 +1270,7 @@ $$
 
 Suppose $U(t_1)=m\varepsilon$ and $U(t_2)=n\varepsilon$ with $m<n$. By the intermediate value theorem a continuous function takes on each value between these two, for example $(m+\tfrac12)\varepsilon$, which premise A excludes. ∎
 
-So the two premises together allow no oscillator that takes energy from the field, and the equilibrium of radiation with matter is an exchange of energy. Each premise by itself is harmless. A function that jumps from $0$ to $\varepsilon$ satisfies A and not B. The function $U=at$ satisfies B and not A. One way out keeps A and gives up B: the energy jumps. Another keeps B and gives up A. The report takes the second (part 5). The report adds that the models then proposed for an emitting oscillator suffer, it says, from the same inner contradiction.[^395-5]
+So the two premises together allow no oscillator that takes energy from the field, and the equilibrium of radiation with matter is an exchange of energy. Each premise by itself is harmless. A function that jumps from $0$ to $\varepsilon$ satisfies A and not B. The function $U=at$ satisfies B and not A. One way out keeps A and gives up B: the energy jumps. Another keeps B and gives up A. The report takes the second (part 5). The report adds that the models then proposed for an emitting oscillator suffer from the same inner contradiction.[^395-5]
 
 #### 4. The time to absorb one element
 
@@ -1290,9 +1292,9 @@ $$
 \sigma=\frac{4\pi^2e^2\nu}{3mc^3}=6.3\cdot10^{-8}.\tag{39.244}
 $$
 
-The values are present ones: $e=4.803\cdot10^{-10}$ electrostatic units, $m=9.109\cdot10^{-28}$ g, $c=2.998\cdot10^{10}$ cm per second, $h=6.626\cdot10^{-27}$ erg seconds, $k=1.381\cdot10^{-16}$ erg per degree. At 1500 K one has $h\nu/kT=16.29$, $e^{16.29}=1.18\cdot10^{7}$ and $2\sigma\nu=6.4\cdot10^{7}$ per second. So $t=0.18$ seconds. In that time the oscillator performs about $9\cdot10^{13}$ vibrations. A jump that had to wait until the whole element was collected would come after that delay, and a jump that came at once would take energy that the classical rate has not yet supplied.
+The values are present ones: $e=4.803\cdot10^{-10}$ electrostatic units, $m=9.109\cdot10^{-28}$ g, $c=2.998\cdot10^{10}$ cm per second, $h=6.626\cdot10^{-27}$ erg seconds, $k=1.381\cdot10^{-16}$ erg per degree. At 1500 K one has $h\nu/kT=16.28$, $e^{16.28}=1.18\cdot10^{7}$ and $2\sigma\nu=6.4\cdot10^{7}$ per second. So $t=0.18$ seconds. In that time the oscillator performs about $9\cdot10^{13}$ vibrations. A jump that had to wait until the whole element was collected would come after that delay, and a jump that came at once would take energy that the classical rate has not yet supplied.
 
-The argument uses the classical rate of absorption. It therefore does not refute a theory in which light is taken up by another law. The report says so in effect when it names the hypothesis of J. J. Thomson, Einstein and Stark, that free radiation itself has a discontinuous structure.[^395-7]
+The argument uses the classical rate of absorption. It therefore does not refute a theory in which light is taken up by another law. The report names that other way out, a discontinuous structure of free radiation, to which the same difficulty had led J. J. Thomson, Einstein and Stark, and says that the rest energy of the second theory seems to solve the difficulty.[^395-7]
 
 #### 5. The second theory in the report
 
@@ -1332,7 +1334,7 @@ In the print Einstein speaks first:[^395-10]
 
 In this book's translation: it seems a little shocking to apply Boltzmann's equation as Planck wants to, by introducing a probability $W$ without giving a physical definition of it. If one does so, Boltzmann's equation has no physical content.
 
-Einstein adds that it does not help to set $W$ equal to the number of configurations, since it is not explained how two configurations are known to be equally probable. Lorentz asks whether one should not begin with a definition, and offers one:[^395-10]
+Einstein adds that it does not help to set $W$ equal to the number of configurations, since it is not explained how two configurations are known to be equally probable. Einstein goes further. Even if one managed to define probability so that the entropy from Boltzmann's equation agreed with the one that experiment defines, it seems to Einstein that the way in which Planck introduces the principle would not allow one to conclude from this agreement that the theory is exact. Lorentz asks whether one should not begin with a definition, and offers one:[^395-10]
 
 > “On peut se figurer, par exemple, que le système parcourt tous les états qui sont compatibles avec une valeur donnée de l'énergie totale ; le temps pendant lequel un certain état existe serait alors la mesure de la probabilité de cet état.”
 
@@ -1384,7 +1386,7 @@ $$
 
 ∎ It depends on the total $P$ alone. So, in this model, two ways of dividing $P$ elements among the oscillators occupy equal fractions of the time. That is the premise of the count of 1900, and the answer to the form of Einstein's question, how two configurations are known to be equally probable: here it is proved from the law of motion. With $\eta=N/(N+P)$ the numbers $N\eta(1-\eta)^n$ are the report's (14).
 
-The result needs the law of July. Under the law of February (§39.2), at $\eta\tau=1$, one oscillator has $P_0=0.2618$, $P_1=0.5044$ and $P_2=0.2069$. For two oscillators with independent rests the states $(1,1)$ and $(2,0)$ then take the fractions $0.2544$ and $0.0542$ of the time, although both hold two elements. A hypothesis about emission decides whether the count of 1900 describes what the oscillators do.
+The result needs the law of July. Under the law of February (§39.2), at $\eta\tau=1$, one oscillator has $P_0=0.2618$, $P_1=0.5044$ and $P_2=0.2069$. For two oscillators, averaged over the difference of their rests, the states $(1,1)$ and $(2,0)$ then take the fractions $0.2544$ and $0.0542$ of the time, although both hold two elements. For each fixed difference the two fractions are unequal as well: the first runs from 0.253 to 0.256, and the second from 0.040 to 0.061. A hypothesis about emission decides whether the count of 1900 describes what the oscillators do.
 
 The result is also a statement about a model and not about atoms. It defines $W$ for the $n_i$ and for nothing else. The rests $\varrho_i$ are uniformly spread, and the reason for that, given in §39.2, is itself a time fraction: a point that moves round a circle at constant speed spends equal times on equal arcs. The radiation has no place in (39.247). Planck's position in the discussion, that no general definition of probability is at hand, is not touched by one model in which a definition works.[^395-11]
 
@@ -1400,7 +1402,7 @@ The wave theory cannot give this, and Einstein shows it without calculation. Mul
 
 Einstein does not offer parts of energy as a theory. They explain the law of probability of dilute radiation, and Einstein insists on the provisional character of this idea, which does not seem reconcilable with the consequences of the wave theory that experiment has verified.[^395-15]
 
-Planck agrees that $S=k\ln W+\text{const}$ applies in all cases, because the second law is at bottom a law of probability. So the entropy of a state gives its probability directly. But Planck does not believe that there is an absolutely general definition of probability, outside classical dynamics, that would give the probability of any state from its fluctuations in time and space, without elementary regions of equal probability. For black radiation in empty space, Planck holds, the entropy cannot be found from the fluctuations of the free radiation alone; one must bring in the matter that emits or absorbs it. Lorentz replies that one can still speak of the probability that the energy in one half of a volume lies between $\xi$ and $\xi+d\xi$, measured by the fraction of a very long time during which it does so, and sees no reason why Boltzmann's theorem should not then apply.[^395-16]
+Planck agrees that $S=k\ln W+\text{const}$ applies in all cases, because the second law is at bottom a law of probability. So the entropy of a state gives its probability directly. But Planck does not believe that there is an absolutely general definition of probability, outside classical dynamics, that would give the probability of any state from its fluctuations in time and space, without elementary regions of equal probability. For black radiation in empty space, Planck holds, the entropy cannot be found from the fluctuations of the free radiation alone; one must bring in the matter that emits or absorbs it. Lorentz replies that one can still speak of the probability that the energy in one half of a volume lies between $\xi$ and $\xi+d\xi$, measured by the fraction of a very long time during which it does so, and sees no reason why Boltzmann's theorem should not then apply. Langevin adds that if a probability and an entropy can be defined for radiation, it is hard not to admit Boltzmann's general relation between them, for ether as for matter. Poincaré answers that this is in fact the very definition of probability and of entropy.[^395-16]
 
 #### 10. Cells for several degrees of freedom
 
@@ -1447,7 +1449,7 @@ In this book's translation: would Planck's new hypothesis not make it necessary 
 
 A remark of this book, which is not Planck's reason. A constant energy does not enter the heat theorem (38.62). The work $A$ and the heat $U$ of a reaction satisfy $A-U=T\,dA/dT$. If $U$ is raised by a constant $c$, then $A+c$ solves the equation with $U+c$, and both slopes in (38.62) are unchanged. This does not show that the vapor pressure vanishes. For that it suffices, for an ideal vapor over a solid of negligible volume, that the latent heat per molecule $\lambda(T)$ tend to a positive limit $\lambda_0$: from $d\ln p/dT=\lambda/kT^2$ and $\lambda>\lambda_0/2$ near zero, the integral of $\lambda/kT^2$ grows without bound as $T$ falls, and $p\to0$. ∎ The rest energy changes the value of $\lambda_0$. As long as $\lambda_0$ stays positive the conclusion stands.
 
-Kamerlingh Onnes restates Planck's result: a vibrator cannot lower its inner temperature below a certain value, about $100$ K for the periods of silver with $\beta\nu=200$ K. The figure follows from $kT=h\nu/2$; the print does not show the calculation. Kamerlingh Onnes adds that the resistance of mercury had been predicted to become nearly zero a little below $4$ K and to stay so, and that the phenomenon would be hard to explain with the new formula.[^395-23]
+Kamerlingh Onnes restates Planck's result: a vibrator cannot, so to speak, lower its inner temperature below a certain value. The print defines this temperature as the one at which the kinetic energy of a gas molecule equals the mean energy of the vibrator. For periods like those of silver, where $h\nu/k$ is 200 K (the print writes $\beta\nu$), it gives about 100 K. That figure is what $kT=h\nu/2$ gives; the print does not show the step from its definition to this equation. Kamerlingh Onnes adds that the resistance of mercury had been predicted to become nearly zero a little below $4$ K and to stay so, and that the phenomenon would be hard to explain with the new formula.[^395-23]
 
 **The constant.** Lorentz remarks that one should not attach too much weight to the fact that $h$ has the dimensions of an action. It also has those of $e^2/V$, with $e$ the charge in electrostatic units and $V$ the speed of light, and had the formula been written with $e^2/V$, one would have looked for a universal charge. Lorentz admits that the success of the theory speaks for a constant that is an action. Planck agrees in principle, was led to take $h$ as independent by its part in the expression of the probability, and holds it quite possible that the laws of dynamics, better known, will connect $h$ with $e$ and $V$. The dimensions agree: $e^2$ is an energy times a length. The sizes, with present values (this book's numbers), are $e^2/V=7.7\cdot10^{-30}$ erg seconds and $h=861\,e^2/V$; §39.3 has 893, with the constants of 1900.[^395-24]
 
@@ -1465,7 +1467,7 @@ The questions of this section, with the speaker who raised each and the answer a
 | Vapor pressure at absolute zero? | Nernst, p. 129 | Planck: zero, since no whole quantum is present. |
 | Must $h$ be an action? | Lorentz, pp. 130–131 | Planck: it may be connected with $e$ and $V$. |
 
-The printed objections to the second theory in these pages include one from Sommerfeld, who says that it is to be taken, like the first hypothesis of energy quanta, as a form of explanation rather than a physical reality, and who believes to have found a contradiction with the data on Röntgen rays; one from Kamerlingh Onnes, about mercury; and one from Wien, that emission by quanta would mean giving up Maxwell's equations inside the atom. No remark in pages 115 to 132 and 436 to 444 says that a measurement confirms one of the two forms of the theory.[^395-25]
+Several objections to the second theory are printed in these pages. Einstein says that if an oscillator emits otherwise than in Planck's first theory, Maxwell's equations are given up near the oscillator, because these equations, applied to the quasi-static field of the oscillating dipole, give emission in spherical waves. Sommerfeld says that the new hypothesis, like the first hypothesis of energy quanta, is to be taken as a form of explanation rather than a physical reality. Sommerfeld goes on: “Je crois, en particulier, avoir pu trouver une contradiction (voir la fin de mon Rapport) entre la nouvelle hypothèse de M. Planck et les données expérimentales sur les rayons de Röntgen.” In this book's translation: I believe, in particular, that I have been able to find a contradiction (see the end of my report) between Planck's new hypothesis and the experimental data on Röntgen rays. Kamerlingh Onnes raises the case of mercury. Wien says that emission by quanta would mean giving up Maxwell's equations inside the atom. No remark in pages 115 to 132 and 436 to 444 says that a measurement confirms one of the two forms of the theory.[^395-25]
 
 What the pages do establish is where the quantum stands. It stands in the measure of probability, as a finite cell. With one degree of freedom and cells bounded by constant energy it gives $\varepsilon=h\nu$ and, with the premise of whole multiples, the law of radiation. With the premise of continuous absorption it gives the law again, at the price of a new law of emission. What a probability is, outside a model such as (39.247), the speakers leave open.
 
@@ -1609,7 +1611,7 @@ The sentence has two parts, agreement within a method and agreement between meth
 
 #### 4. The mean of thirteen numbers, and what its scatter cannot show
 
-*What a standard error assumes.* The thirteen values have the mean 65.7. Their sample standard deviation, computed with the divisor 12, is $s=4.5$. It is a habit of later practice to write $s/\sqrt{13}=1.25$ as the uncertainty of the mean. The rule has premises, and the table does not meet them.
+*What a standard error assumes.* The thirteen values have the mean 65.7. Their sample standard deviation, computed with the divisor 12, is $s=4.47$. It is a habit of later practice to write $s/\sqrt{13}=1.24$ as the uncertainty of the mean. The rule has premises, and the table does not meet them.
 
 Let $x_1,\dots,x_m$ be numbers whose errors are random with finite variances, and let $\bar x=\sum x_i/m$. The variance of a sum is the sum of all covariances, so that
 
@@ -1650,7 +1652,7 @@ $$
 
 For $\delta=0.034$ this is 1 percent, about 0.7 in the units of the table. It becomes smaller only if lines that do not use the count are added; more lines from the same count would make it larger.
 
-The mean 65.7 with $s/\sqrt{13}$ would therefore claim more than the pages give. Later knowledge, in one sentence: the modern value is $60.2\cdot10^{22}$, which lies 4.4 times 1.25 below that mean, and also outside the 3 percent that the report puts on 67.
+The mean 65.7 with $s/\sqrt{13}$ would therefore claim more than the pages give. Later knowledge, in one sentence: the modern value is $60.2\cdot10^{22}$, which lies below that mean by 4.4 times its computed standard error of 1.24, and also outside the 3 percent that the report puts on 67.
 
 What the table does show can be stated without any rule of statistics. Thirteen values from grains, gases, light, charged drops, radium and heat radiation lie between $6.0\cdot10^{23}$ and $7.5\cdot10^{23}$. They agree on the power of ten. They differ by a factor of 1.25, so that the second figure is open. The paths are different in part and not “entirely”: four meet in one count, two in one set of grains.[^396-3]
 
@@ -1675,7 +1677,7 @@ $$
 
 Page 213 prints the last line as $D=(\tau/2)(\mathfrak N^2/n^2)$, a misprint; p. 215 prints it correctly.[^396-24] A footnote admits the gap: “Il faudra perfectionner ce raisonnement, mais je pense que le résultat ne changera pas”, this reasoning will have to be perfected, but I think that the result will not change.[^396-24] It does change, and the exact result can be found.
 
-*Premises* (modern proof). The grains move independently of one another; their volume is less than one half of a thousandth of that of the liquid. The wall is the plane $x=0$, and the liquid fills $x>0$ without end. At $\tau=0$ there are $n$ grains in unit volume everywhere. The number $f(x,t)$ in unit volume obeys the diffusion equation (37.63), $\partial f/\partial t=D\,\partial^2f/\partial x^2$, with one constant $D$ up to the wall; nothing drives the grains toward the wall or away from it. A grain that touches the wall stays, so that $f(0,t)=0$ for $t>0$; the wall never becomes full. The function $f$ is bounded, and for each time $t_0>0$ its first two derivatives in $x$ are bounded from $t_0$ to any later time.
+*Premises* (modern proof). The grains move independently of one another; their volume is, by this book's computation from $n$ and the radius, $4.7\cdot10^{-4}$ of that of the whole (the report says less than $2/1000$). The wall is the plane $x=0$, and the liquid fills $x>0$ without end. At $\tau=0$ there are $n$ grains in unit volume everywhere. The number $f(x,t)$ in unit volume obeys the diffusion equation (37.63), $\partial f/\partial t=D\,\partial^2f/\partial x^2$, with one constant $D$ up to the wall; nothing drives the grains toward the wall or away from it. A grain that touches the wall stays, so that $f(0,t)=0$ for $t>0$; the wall never becomes full. The function $f$ is bounded, and for each time $t_0>0$ its first two derivatives in $x$ are bounded from $t_0$ to any later time.
 
 **Theorem.** With $\operatorname{erf}z=(2/\sqrt\pi)\int_0^ze^{-y^2}dy$, the only such function is
 
@@ -1771,7 +1773,7 @@ The printed discussion has nine remarks by seven speakers.[^396-26]
 - Einstein reports that Weiss, of Prague, has shown why Ehrenhaft found very small charges. Weiss combined the Brownian motion of silver particles in air with their mobility, obtained charges that agree with the other methods, and showed that the speed of fall of such particles is not simply related to their mobility, so that their shape must be very irregular. Einstein concludes: “Les résultats de M. Ehrenhaft sont donc illusoires, puisqu'on ne peut pas déduire la masse de telles particules de l'observation de leur vitesse de chute.” (Ehrenhaft's results are therefore illusory, since the mass of such particles cannot be deduced from the observation of their speed of fall.)[^396-27]
 - Langevin says that the method of Weiss is close to that of Townsend. Perrin answers: “C'est ce que j'ai dit à M. Einstein il y a un instant quand il m'a informé en particulier des mesures si intéressantes de M. Weiss.” (That is what I said to Einstein a moment ago, when he informed me privately of the very interesting measurements of Weiss.)
 - Hasenöhrl states that Przibram never joined Ehrenhaft's opinion.
-- Marie Curie suggests a reason why Regener and Rutherford can agree on the charge, and Perrin replies.
+- Marie Curie suggests that Regener and Rutherford can agree on the charge if the atom that recoils from polonium leaves without charge. Perrin answers that it probably does carry a positive charge, as has been found for radium A, but that not all recoiling atoms need reach the collector.
 
 The last exchange is about the atom that recoils when it sends out an alpha particle. Regener divided the charge received by the number of particles counted. *Premises:* each alpha particle carries $2e$; for each alpha particle that reaches the collector, $\beta$ recoiling atoms reach it too, each with the charge $e$; and only the alpha particles are counted. Then the charge for $q$ counted particles is $(2+\beta)qe$, and the value that is computed with two units is
 
@@ -1894,7 +1896,7 @@ K=\beta\cdot 2{,}8\cdot10^{12}.
 \end{gathered}\tag{39.364}
 $$
 
-One factor is fitted to all the substances, and it is a product of $\beta$ and the constant of (39.363). A different value of $\beta=h/k$ would be absorbed by the fitted constant, and the table would look the same. So the table tests that the bend of the heat curve follows the frequency that mechanics assigns to the atom near its melting point. It does not fix $h$. The test of potassium chloride in part 1 is of another kind: there $\beta$ comes from radiation, $\nu$ from light, and nothing is fitted to the heats.
+One factor is fitted to all the substances, and it is a product of $\beta$ and the constant of (39.363). Suppose that the factor is taken from the frequencies that the heats give. Then a different value of $\beta=h/k$ would be absorbed by the fitted constant, and the table would look the same. So the table tests that the bend of the heat curve follows the frequency that mechanics assigns to the atom near its melting point. In that case it does not fix $h$. The test of potassium chloride in part 1 is of another kind: there $\beta$ comes from radiation, $\nu$ from light, and nothing is fitted to the heats.
 
 The constant also depends on the heat formula. Einstein's report gives the same Lindemann formula with $2{,}12\cdot10^{12}$ and with a table after Nernst in which the frequencies from the heats are about three quarters of those above.[^397-10] The ratio $2{,}8/2{,}12$ is 1.32. For one and the same measured heat between a quarter and three quarters of $3R$, the two-term formula needs a $\theta$ that is 1.31 to 1.50 times the $\theta$ of one term (this book's numbers). So the two constants belong to the two heat formulas: §38.7 told that in April 1911 Nernst and Lindemann, with another formula for the heat, noted that the confirmation remains if the factor is $2.80\cdot10^{12}$ in place of $2.12\cdot10^{12}$. The pages of the two reports cited here do not say this. In Einstein's table the row of iodine has 1,4 from the melting formula, where $2{,}12$ gives 1.25.
 
@@ -1914,6 +1916,8 @@ C_p=F\!\left(\frac{\nu(p)}{T}\right).
 $$
 
 **Proposition.** Then $\partial V/\partial T=\alpha\,C_p$ with $\alpha=\nu'/\nu$, where $\nu'=d\nu/dp$.
+
+*Further premises of the proof:* $F$ and $\nu(p)$ are differentiable, $F(\nu/T)\to0$ as $T\to0$, and the integral may be differentiated under the sign.
 
 *Proof.* Differentiating $F$ gives
 
@@ -1977,7 +1981,7 @@ In this book's translation: it must be stressed that from the experimental confi
 
 In this book's translation: in general, the confirmation of (1) can lead to no other conclusions about mechanics than those that follow from the radiation law combined with equation (2). Equation (2) is the classical value $3RT/N$.
 
-The two sentences have a precise content. The heats are $N$ times the slope of $\bar E_\nu$, and $\bar E_\nu$ follows from the measured $u_\nu$ and (39.368). The heats therefore carry no information about the energies of one oscillator that the radiation law does not already carry. What carries from a mean energy to quanta is a further premise, and the report states it in its second part. By statistical mechanics the probability of an energy between $E$ and $E+dE$ of a linear oscillator goes as $e^{-E/kT}dE$. The hypothesis of quanta replaces this by[^397-18]
+The two sentences have a precise content. The heats are $N$ times the slope of $\bar E_\nu$, and $\bar E_\nu$ follows from the measured $u_\nu$ and (39.368). The heats therefore carry no information about the energies of one oscillator that the radiation law does not already carry. What carries from a mean energy to quanta is a further premise. With one premise the step from the mean energy to quanta is a theorem, and the premise is not the ladder of energies. The theorem is that of §36.6, with (36.309): let the law of a linear oscillator be canonical, with a weight that does not depend on $T$, on energies bounded below, with a finite sum at every temperature, and let its mean energy at all temperatures be a constant plus $h\nu/(e^{h\nu/kT}-1)$, one third of (39.369) for three independent and equal directions. Then the weights are equal weights at that constant and at whole steps of $h\nu$ above it, and nothing else. The canonical form is not part of (39.368). The ladder is what comes out. The report states it in its second part as a hypothesis, from which the mean energy then follows. By statistical mechanics the probability of an energy between $E$ and $E+dE$ of a linear oscillator goes as $e^{-E/kT}dE$. The hypothesis of quanta replaces this by[^397-18]
 
 $$
 \begin{gathered}
@@ -1986,11 +1990,11 @@ E=0,h\nu,2h\nu,\dots
 \end{gathered}\tag{39.371}
 $$
 
-and $W=0$ for all other energies. With that premise the reverse direction is a theorem: (36.309) showed that if the law is canonical, with a weight that does not depend on $T$, then the mean energy at all temperatures fixes the weights. The canonical form is not part of (39.368). §38.4 and §38.9 said what the heats leave open beyond this, a constant energy and the number of frequencies.
+and $W=0$ for all other energies. §38.4 and §38.9 said what the heats leave open beyond this, a constant energy and the number of frequencies.
 
 #### 5. Einstein and the second term
 
-Why, the report asks, does the measured heat fall more slowly at low temperature than the formula with one frequency? Einstein's answer is that the thermal vibrations of the atoms are very far from monochromatic.[^397-19] One case can be shown at once. Take two neighboring atoms that move along the line joining them, all others at rest. Each is held to the rest by a force $a$ per unit of displacement, and the two are coupled by a force $b$ per unit of relative displacement. With $x_1,x_2$ the displacements and $\omega=2\pi\nu$,[^397-19]
+Why, the report asks, does the measured heat fall more slowly at low temperature than the formula with one frequency? Einstein's answer is that the thermal vibrations of the atoms are very far from monochromatic.[^397-19] A footnote of the report adds that opinions differ widely here, and that Nernst, who has done much to give these questions a concrete form, does not share this view.[^397-19] One case can be shown at once. Take two neighboring atoms that move along the line joining them, all others at rest. Each is held to the rest by a force $a$ per unit of displacement, and the two are coupled by a force $b$ per unit of relative displacement. With $x_1,x_2$ the displacements and $\omega=2\pi\nu$,[^397-19]
 
 $$
 \begin{gathered}
@@ -2011,7 +2015,7 @@ Nernst's own report weighs two readings and keeps neither. The first is that hal
 
 > “Nous considérerons donc les formules (5) et (6), qui sont complètement justifiées au point de vue expérimental, uniquement comme empiriques.”
 
-In this book's translation: we shall therefore regard formulas (5) and (6), which are completely justified from the experimental point of view, only as empirical. The sentence stands in the same report as the one quoted in part 1 about a lucky empirical formula. Part 1 gave Nernst's judgment that the success is too great for chance; this sentence says that for the present the formulas are used without an interpretation.
+In this book's translation: we shall therefore regard formulas (5) and (6), which are completely justified from the experimental point of view, only as empirical. The sentence stands in the same report as the one quoted in part 1 about a lucky empirical formula. Part 1 gave Nernst's judgment that the success is too great for chance. The next sentences of the report say that at bottom the same holds for the quantum theory in its primitive form: the picture of Planck and Einstein, quanta in which kinetic and potential energy are always in equal amounts, is no clearer than the report's own picture of atoms that first leave their rest position and then circle it.[^397-22]
 
 In the discussion Rubens states that the formula cannot be explained, as Einstein proposes, by a single strongly damped band, since the damping would have to be much greater than observed.[^397-23] In a later exchange, on the formula for quartz with its fractional coefficients, Lorentz holds that the different terms of a formula for the heat belong each to a group of molecules with its own frequency. Marie Curie remarks that the curves have the look of at least two exponential terms, and Nernst answers for the formula:[^397-24]
 
@@ -2082,7 +2086,7 @@ L=-\frac{(e^x-1)\ln(1-e^{-x})}{x}.
 \end{gathered}\tag{39.376}
 $$
 
-As $x$ grows, $\ln(1-e^{-x})$ approaches $-e^{-x}$, and the ratio tends to $1+1/x$, hence to 1. For two such states the heat $T\,\Delta S$ is therefore at most of the order of the thermal energy present: this is the situation that Lorentz's accessory hypothesis assumes, and $\Delta S\to0$.
+As $x$ grows, $\ln(1-e^{-x})$ approaches $-e^{-x}$, and the ratio tends to $1+1/x$, hence to 1. For two such states the heat $T\,\Delta S$ is therefore at most of the order of the larger of the two thermal energies: this is the situation that Lorentz's accessory hypothesis assumes, and $\Delta S\to0$.
 
 Now take the example (38.74) of §38.2: lower the free energy of one side by $sT$, with a constant $s$. Every heat stays as before, and $\Delta S(0)=s$. Then
 
@@ -2090,13 +2094,13 @@ $$
 \frac{T\,\Delta S}{U-U_0}\approx\frac{sT\,(e^x-1)}{3R\theta}\to\infty.\tag{39.377}
 $$
 
-With $s=R\ln2$ per gram-atom, $\theta=240$ and $T=10$: the thermal energy is $5.4\cdot10^{-8}$ calories and the heat $T\,\Delta S$ is 13.8 calories, $2.55\cdot10^8$ times as much. In this book's reading this is the case that Einstein describes. It also shows where Nernst's step in the report needs more. The change $sT$ of the free energy is indeed small near zero, and $A$ tends to a limit; but the slope $dA/dT$ does not tend to 0. The theorem is a statement about the slope. Whether a quantum solid can have such an $s$ is a question about its states, which the heats do not answer; (38.504) answers it for oscillators under the premises of §38.9.
+With $s=R\ln2$ per gram-atom, $\theta=240$ and $T=10$: the thermal energy is $5.4\cdot10^{-8}$ calories and the heat $T\,\Delta S$ is 13.8 calories, $2.55\cdot10^8$ times as much. In this book's reading this is the case that Einstein describes. It also shows where Nernst's step in the report needs more. The change $sT$ of the free energy is indeed small near zero, and $A$ tends to a limit; but the slope $dA/dT$ does not tend to 0. The theorem is a statement about the slope. Whether a quantum solid can have such an $s$ is a question about its states, which the heats do not answer; §38.9 answers it, with (38.505), for oscillators under its premises.
 
 The print ends the discussion of Nernst's report with Einstein on the heat conduction of insulators, which §38.9 treated, and no answer is printed.[^397-32]
 
 #### 8. Mercury
 
-Kamerlingh Onnes reported at Brussels on electrical resistance. The explanation there supposes that the obstacles to the electrons come from the motion of Planck's oscillators, and takes the resistance $W$ in proportion to the amplitude, with the energy $E_T=\beta\nu/(e^{\beta\nu/T}-1)$. The print of 1912 has the ratio $W/W_{273}$ with $E_{273}$ above and $E_T$ below, which would make the resistance fall as the temperature rises; this book reads it as follows (the pages of the formula do not explain the factor $\sqrt T$)[^397-33]
+Kamerlingh Onnes reported at Brussels on electrical resistance. The explanation there supposes that the obstacles to the electrons come from the motion of Planck's oscillators, and takes the resistance $W$ in proportion to the amplitude, with the energy $E_T=\beta\nu/(e^{\beta\nu/T}-1)$. The print of 1912 has the whole fraction the other way up, $W_1/W_{273}$ with $\sqrt{273}\,\sqrt{E_{273}}$ above and $\sqrt{T}\,\sqrt{E_T}$ below, which would make the resistance fall as the temperature rises; this book inverts it (the pages of the formula do not explain the factor $\sqrt T$)[^397-33]
 
 $$
 \frac{W_T}{W_{273}}=\sqrt{\frac{T\,E_T}{273\,E_{273}}}.\tag{39.378}
@@ -2125,7 +2129,7 @@ $$
 \overline{\left(\frac{\sigma}{S}\right)^{\!2}}=\frac{h\nu}{S}+\frac{c^2}{2\pi\nu^2\,f\,t\,d\nu}.\tag{39.380}
 $$
 
-This is the form that (36.421) gives for the energy in a volume, here for energy that crosses an area. The same steps prove it once one number is changed (this book's check). The energy $S$ is $(c/4)u_\nu\,ft\,d\nu$, so that
+This is the form that (36.421) gives for the energy in a volume, here for energy that crosses an area. *Premise:* the energy that crosses fluctuates as the energy of a system in weak contact with a large bath, so that (36.427) holds for it. Then the steps of the proof of (39.379) give it, once one number is changed (this book's check). The energy $S$ is $(c/4)u_\nu\,ft\,d\nu$, so that
 
 $$
 \begin{gathered}
@@ -2146,7 +2150,7 @@ $$
 \overline{\alpha^2}=\left[r^2+(1-r)^2\right]\overline{\alpha_1^2},\tag{39.382}
 $$
 
-which is smaller than $\overline{\alpha_1^2}$ for $0<r<1$: the fluctuations of black radiation would shrink on passing the plate. Lorentz finds the cause in the tacit premise that the same fraction of the energy is always reflected.[^397-39] A remark of this book: if instead whole quanta, Poisson in number, are each reflected with probability $r$, the number reflected is again Poisson, and the term $h\nu/E$ survives the plate.
+which is smaller than $\overline{\alpha_1^2}$ for $0<r<1$: the fluctuations of black radiation would shrink on passing the plate. Lorentz finds the cause in the tacit premise that the same fraction of the energy is always reflected.[^397-39] A remark of this book: suppose instead that whole quanta arrive in two independent beams, Poisson in number with the same mean in both, and that each quantum is reflected with probability $r$ and otherwise transmitted, independently of the others. The outgoing beam then holds the quanta reflected from one beam and those transmitted from the other. These are two independent Poisson numbers, with the means $r$ and $1-r$ times the incoming mean. Their sum is again Poisson with the incoming mean, and the term $h\nu/E$ survives the plate.
 
 One way out that the report weighs is that the energy a body takes from radiation is not exactly the energy that falls on it, the difference being stored up. If one rejects that accumulation, the report says, one must give up the conservation of energy in its present form, for instance by giving it a statistical validity only, and it asks who would have the courage for such a decision. The difficulties arise from the radiation formula even if it is taken as a mere fact of experience.[^397-40] In the discussion Wien proposes an accumulation inside the atom, and Einstein answers that it cannot explain how radiation divides between two connected spaces, nor apply to a gas of single atoms.[^397-42]
 
@@ -2168,9 +2172,9 @@ In this book's translation: seem really to exist in nature.
 </figure>
 #### 10. Rotation, and a pendulum
 
-In the discussion of Einstein's report Kamerlingh Onnes turns to the heat of hydrogen gas, and Lorentz to a rotating sphere. If its energy $q\nu^2$, with $\nu$ the turns per second, were a whole number of elements $h\nu$, then $\nu=nh/q$, and the energies would go as $n^2$. Lorentz adds that the remark has little importance. As printed in 1912, Poincaré asks what the heat would be if, in place of a mean frequency, all values of $\nu$ were counted with their probabilities.[^397-42] Langevin holds that elements of energy belong to systems with a fixed period and that it is arbitrary to use them for molecular rotation. Lindemann rejects the rule of whole elements $h\nu$ for a rotating molecule, but holds that quanta in some form are needed to avoid a contradiction with the laws of radiation.[^397-43]
+In the discussion of Einstein's report Kamerlingh Onnes turns to the heat of hydrogen gas, and Lorentz to a rotating sphere. If its energy $q\nu^2$, with $\nu$ the turns per second, were a whole number of elements $h\nu$, then $\nu=nh/q$, and the energies would go as $n^2$. Lorentz adds that the remark has little importance. As printed in 1912, Poincaré asks what the heat would be if, in place of a mean frequency, all values of $\nu$ were counted with their probabilities.[^397-42] Hasenöhrl takes up Nernst's model of a light atom that circles a much heavier one at a fixed distance. It has no definite period of its own. Yet with elementary domains in the space of coordinates and momenta, Hasenöhrl finds a term of the form $c/(e^{c'/T}-1)$, in which $c$ and $c'$ (the print's letters, not the speed of light) depend on the moment of inertia and not on a frequency. The constant that sets the size of a domain is not Planck's: it has the dimensions of the square of an action. Whether the term can be brought into agreement with Planck's formula Hasenöhrl leaves open, and expects great mathematical difficulties.[^397-47] Langevin holds that elements of energy belong to systems with a fixed period and that it is arbitrary to use them for molecular rotation. Lindemann rejects the rule of whole elements $h\nu$ for a rotating molecule, but holds that quanta in some form are needed to avoid a contradiction with the laws of radiation.[^397-43]
 
-Then Lorentz recalls a conversation with Einstein. A pendulum holding one element $h\nu$ is shortened by two fingers that slide down the thread. It seems that at the end its energy is less than the element of the new frequency. Einstein answers that if the length is changed infinitely slowly, the energy stays equal to $h\nu$: it varies in proportion to the frequency.[^397-44] Here is a proof for small swings (this book's). The thread is fixed at the top, the fingers hold it loosely and slide down, and the part below them, of length $\ell$, swings. Let $\vartheta_0$ be the amplitude in angle and $T_t$ the tension. The swinging part pulls the fingers down with $T_t\cos\vartheta$, the part above pulls them up with $T_t$. So the fingers push down against $T_t(1-\cos\vartheta)$, whose mean over a swing is $mg\,\vartheta_0^2/4$ to second order in the angle. Moving down by $-d\ell$, slowly and without regard to the phase, puts into the swing the work
+Then Lorentz recalls a conversation with Einstein. A pendulum holding one element $h\nu$ is shortened by two fingers that slide down the thread. It seems that at the end its energy is less than the element of the new frequency. Einstein answers that if the length is changed infinitely slowly, the energy stays equal to $h\nu$: it varies in proportion to the frequency.[^397-44] Here is a proof for small swings (this book's). *Premises:* a point bob on a massless thread of fixed total length, no friction, small angles, and a change of $\ell$ in one swing that is small against $\ell$. The thread is fixed at the top, the fingers hold it loosely and slide down, and the part below them, of length $\ell$, swings. Let $\vartheta_0$ be the amplitude in angle and $T_t$ the tension. The swinging part pulls the fingers down with $T_t\cos\vartheta$, the part above pulls them up with $T_t$. So the fingers push down against $T_t(1-\cos\vartheta)$, whose mean over a swing is $mg\,\vartheta_0^2/4$ to second order in the angle. Moving down by $-d\ell$, slowly and without regard to the phase, puts into the swing the work
 
 $$
 dE=\frac{mg\,\vartheta_0^2}{4}\,(-d\ell).\tag{39.383}
@@ -2182,7 +2186,7 @@ $$
 \frac{E}{\nu}=\text{constant}.\tag{39.384}
 $$
 
-∎ Lorentz calls the result very curious and says that it removes the difficulty.[^397-44] Warburg then remarks that the frequency can be raised without any work, as Galileo did, by a peg that stops the thread as the pendulum passes its lowest point.[^397-44] Then $E$ is unchanged and $\nu$ is not, so $E/\nu$ changes: the peg acts suddenly, at one chosen phase, against the premise of the proof (this book's remark). The slow change keeps the number of elements; a sudden one need not.
+∎ This is the limit of infinitely slow sliding; at a finite speed $E/\nu$ changes by no more than about the relative change of $\ell$ in one swing (this book's numerical integration). Lorentz calls the result very curious and says that it removes the difficulty.[^397-44] Warburg then remarks that the frequency can be raised without any work, as Galileo did, by a peg that stops the thread as the pendulum passes its lowest point.[^397-44] Then $E$ is unchanged and $\nu$ is not, so $E/\nu$ changes: the peg acts suddenly, at one chosen phase, against the premise of the proof (this book's remark). The slow change keeps the number of elements; a sudden one need not.
 
 
 <figure id="fig39-33" class="fig drawn">
@@ -2191,27 +2195,33 @@ $$
 </figure>
 ### Consequence
 
-For Nernst the heats are a verification: of a formula with two terms that fits many substances, of frequencies that agree with those from light and from melting, and of the heat theorem as one case of a general law. For Einstein they are a test of formula (39.368), one for which no quantum is needed; the premise that carries from the mean energy to quanta is the canonical law on a ladder of energies, (39.371). Both reports call the two-term formula a success. In Nernst's own report and in Einstein's words it stands, at Brussels, as empirical. The heats do not prove the theorem: Einstein says why, Lorentz withdraws a proof, and Nernst cannot see why it is doubted.
+For Nernst the heats are a verification: of a formula with two terms that fits many substances, of frequencies that agree with those from light and from melting, and of the heat theorem as one case of a general law. For Einstein they are a test of formula (39.368), one for which no quantum is needed; the premise that carries from the mean energy to quanta is the canonical law with a weight that does not depend on $T$, by (36.309). Both reports call the two-term formula a success. In Nernst's own report and in Einstein's words it stands, at Brussels, as empirical. The heats do not prove the theorem: Einstein says why, Lorentz finds a premise that may not be true in an earlier proof of Lorentz's own, and Nernst replies that the usual theory of potential energy should still apply at very low temperatures.
 
 The discussion of Einstein's report opens with Einstein:[^397-45]
 
-> “Nous sommes tous d'accord que la théorie des quanta, sous sa forme actuelle, peut être d'un emploi utile, mais ne constitue pas véritablement une théorie au sens ordinaire du mot”
+> “Nous sommes tous d'accord que la théorie des quanta, sous sa forme actuelle, peut être d'un emploi utile, mais ne constitue pas véritablement une théorie au sens ordinaire du mot, en tout cas pas une théorie qui puisse être, dès maintenant, développée de manière cohérente.”
 
-In this book's translation: we all agree that the quantum theory, in its present form, can be usefully employed, but does not truly constitute a theory in the ordinary sense of the word. That is Einstein's statement about those present; Einstein goes on at once to Boltzmann's principle, which §39.5 treated.
+In this book's translation: we all agree that the quantum theory, in its present form, can be usefully employed, but does not truly constitute a theory in the ordinary sense of the word, in any case not a theory that can at present be developed in a coherent way. That is Einstein's statement about those present. Einstein adds that classical dynamics no longer suffices and that the principle of energy is to be kept, and then turns to Boltzmann's principle, which §39.5 treated.
 
-The two reports use the same numbers; one calls them a verification, the other a test of formula (1). The two roads of this section to discontinuity each assume something about weights: the canonical law on a ladder, or Boltzmann's principle for fluctuations. Is there another weight of the energies that gives Planck's law, or at least a finite total?
+The two reports use the same numbers; one calls them a verification, the other a test of formula (1). The two roads of this section to discontinuity each assume something beyond a mean energy: the canonical law with a fixed weight, or Boltzmann's principle for fluctuations. Is there another weight of the energies that gives Planck's law, or at least a finite total?
 
 ## 39.8 Paris, 4 December 1911, and Berlin, January 1912. Can the quanta be avoided?
 
 ### Situation
 
-The printed volume of 1912 closes with a section of general conclusions. Poincaré opens it. In the printed text Poincaré says that the new researches seem to put in question the principles of mechanics and also something that had seemed inseparable from the idea of a natural law, and asks: “Pourrons-nous encore exprimer ces lois sous la forme d'équations différentielles ?”[^398-1] In this book's translation: “Shall we still be able to express these laws in the form of differential equations?” On the next page Nernst proposes a way out: a mechanics with a mass that depends on the motion in a new manner. The print then has Poincaré say that before these discontinuities are admitted, which would force physics to give up differential equations, “il vaudra mieux essayer de la voie proposée par M. Nernst” (“it will be better to try the way proposed by Mr. Nernst”).[^398-2]
+On 4 December 1911 the Academy of Sciences in Paris received a note by Henri Poincaré that answers this question. The work had begun with a discussion at Brussels.
 
-That equal quanta are sufficient for Planck's law was known: Planck's counts of 1900 and after give it (§36.6). Whether they are necessary was open. This book's §36.6 has since proved, by later means, that they are, under one premise, (36.309): the energies of a resonator carry a weight that does not depend on the temperature, and the chance of an energy $E$ is this weight times $e^{-E/kT}$. Poincaré's question reaches behind that premise, for a system moving by differential equations might share its energy by some other rule. It also reaches behind the formula, for a measured law is known with an error and over a range, and a different law that fits inside the error might come from a continuous weight.
+The printed volume of 1912 closes with a section of general conclusions. Poincaré opens it. In the printed text Poincaré says that the new researches seem to put in question the principles of mechanics and also something that had seemed inseparable from the idea of a natural law, and asks: “Pourrons-nous encore exprimer ces lois sous la forme d'équations différentielles ?”[^398-1] In this book's translation: “Shall we still be able to express these laws in the form of differential equations?” On the next page Nernst proposes a way out: a mechanics with a mass that depends on the motion in a new manner. Nernst adds that one meets very great difficulties in trying to develop a new mechanics on such a basis. The print then has Poincaré say that before these discontinuities are admitted, which would force physics to give up differential equations, “il vaudra mieux essayer de la voie proposée par M. Nernst” (“it will be better to try the way proposed by Mr. Nernst”).[^398-2]
 
-The memoir that Poincaré published in January 1912 begins with what is at stake. If the theory of quanta held, “ce serait là, sans aucun doute, la plus grande révolution et la plus profonde que la philosophie naturelle ait subie depuis Newton.” In this book's translation: “this would be, without any doubt, the greatest and deepest revolution that natural philosophy has undergone since Newton.” The memoir then says how the work started. “Bien des personnes” had thought that the conclusion could be escaped; at the recent meeting in Brussels Nernst had passed on certain suggestions about masses that depend on the velocity and the acceleration together. “Ce sont ces suggestions de M. Nernst qui m'ont déterminé à entreprendre ce travail” (“It is these suggestions of Mr. Nernst that decided me to undertake this work”), and the answer had to be negative.[^398-3]
+That equal quanta are sufficient for Planck's law was known: Planck's counts of 1900 and after give it (§36.6). Whether they are necessary was only partly answered. This book's §36.6 has since proved, by later means, that they are, under one premise, (36.309): the energies of a resonator carry a weight that does not depend on the temperature, and the chance of an energy $E$ is this weight times $e^{-E/kT}$.
 
-> **Question.** Is there another weight of the energies that gives Planck's law, or at least a finite total radiation?
+Part of the ground had been covered in 1911. The *Annalen der Physik* received a paper by Paul Ehrenfest on 8 July and printed it in the issue of 3 October, 27 days before the council opened. It asked which features of the quantum hypothesis the radiation itself requires.[^398-21] Ehrenfest worked with the modes of vibration of the radiation in a box, not with resonators and atoms, took a weight for the energies of a mode that does not depend on the temperature, and used the premise that radiation keeps its entropy under a slow compression. Ehrenfest found that for the total energy to stay finite the energy zero must have a weight of its own, and the weight above zero must fall to zero faster than the square of the energy. For a curve that falls at high frequencies no more weakly than Wien's, the weight must vanish between 0 and $h\nu$. Ehrenfest also gave weights other than Planck's whose curves behave as Planck's law does at both ends of the spectrum.
+
+Poincaré's question starts further back, at the motion itself. There the canonical law is not laid down but has to be derived, for a system that moves by differential equations (part 4). The question also reaches behind the formula, for a measured law is known with an error and over a range, and a different law that fits inside the error might come from a continuous weight.
+
+The memoir that Poincaré published in January 1912 begins with what is at stake. If the theory of quanta held, “ce serait là, sans aucun doute, la plus grande révolution et la plus profonde que la philosophie naturelle ait subie depuis Newton.” In this book's translation: “this would be, without any doubt, the greatest and deepest revolution that natural philosophy has undergone since Newton.” The memoir then says how the work started. “Bien des personnes” had thought that the conclusion could be escaped; at the recent meeting in Brussels Nernst had given Poincaré certain suggestions about masses that depend on the velocity and the acceleration together. “Ce sont ces suggestions de M. Nernst qui m'ont déterminé à entreprendre ce travail” (“It is these suggestions of Mr. Nernst that decided me to undertake this work”), and Poincaré says at once that the work led to a negative answer to Nernst's question.[^398-3]
+
+> **Question.** Can a system whose motion obeys differential equations give Planck's law, or at least a finite total radiation?
 
 ### Work
 
@@ -2242,11 +2252,11 @@ Such a $W$ is called a last multiplier. The chance of finding the state in a vol
 
 **P2.** Resonators do not act on one another directly. They exchange energy through atoms that move between them and collide with them. The memoir explains why a direct action would not do: under the hypothesis of quanta one resonator could gain energy only in multiples of one quantum, while the other could lose it only in multiples of another, incommensurable with the first.[^398-6] §39.5 has the same remark from the discussion at Brussels. The memoir allows a second mode of exchange, by radiation from moving resonators, and treats chiefly the collisions.
 
-**P3.** An atom is treated as a resonator of very long period. The atoms keep ordinary mechanics, so that the weight of an atom's energy is constant. The departures from mechanics are sought in the resonator. Hence $W$ is a product $w(\eta_1)w(\eta_2)\cdots w(\eta_n)$ over the energies $\eta_i$ of the $n$ resonators, with no factor for the atoms; this product is formula (6) of the memoir. In the memoir's words, the atom must be admitted to follow ordinary mechanics, “ce qui signifie que $W$ ne dépend que de $\eta$” (“which means that $W$ depends only on $\eta$”).[^398-6] The laws of the collision itself are left open: they are modified “d'une façon qui déroute toutes les prévisions” (“in a way that upsets all expectations”).
+**P3.** An atom is treated as a resonator of very long period. The atoms keep ordinary mechanics, so that the weight of an atom's energy is constant. The departures from mechanics are sought in the resonator. The memoir takes $W$ to be a product $w(\eta_1)w(\eta_2)\cdots w(\eta_n)$ over the energies $\eta_i$ of the $n$ resonators, with no factor for the atoms; this is its formula (6). In the memoir's words, the atom must be admitted to follow ordinary mechanics, “ce qui signifie que $W$ ne dépend que de $\eta$” (“which means that $W$ depends only on $\eta$”).[^398-6] The laws of the collision itself are left open: they are modified “d'une façon qui déroute toutes les prévisions” (“in a way that upsets all expectations”).
 
 **P4.** Only the total energy of atoms and resonators is conserved, and the numbers $n$ of resonators and $p$ of atoms are large.[^398-6]
 
-**P5** (needed for the second theorem alone). Wien's displacement law holds, and the density of radiation is proportional to the mean energy $Y$ of a resonator of the same frequency: $u_\nu=K\nu^2Y$ with $K=8\pi/c^3$. It is formula (18) of the memoir.[^398-6]
+**P5** (needed for the second theorem, and to get $Y$ from a measured radiation law). Wien's displacement law holds, and the density of radiation is proportional to the mean energy $Y$ of a resonator of the same frequency: $u_\nu=K\nu^2Y$ with $K=8\pi/c^3$. It is formula (18) of the memoir.[^398-6]
 
 Two steps in this list are assumed and not proved. That a preserved density gives the fractions of time is an assumption beyond the equation above (§39.5). And the passage to large numbers is made in the original with no bound for the error.
 
@@ -2254,11 +2264,11 @@ Two steps in this list are assumed and not proved. That a preserved density give
 
 Write $H$ for the total energy (the note writes $h$), $\xi$ for the energy of an atom, and $X$ and $Y$ for the mean energies of an atom and of a resonator. By P1 and P3 the states with total energy between $H$ and $H+dH$ are weighed by the volume of the atoms' energies times the weight of the resonators' energies. The note remarks that the ratio of $Y$ to $X$ will depend on the integers $n$ and $p$ except in very exceptional cases, and that one must consider the case where they are very large; even then the independence of $n/p$ is not evident, and until it is shown, doubts might remain about Planck's reasoning.[^398-7] The note shows it by a maximum. It supposes that for large $n$ the weight of the resonators with total energy $x$ behaves like $F(x/n)^n$, apart from slowly varying factors, and then the integrals are dominated by the neighborhood of the maximum of $F(x/n)^n\,(H-x)^p$. The result is $X=F(Y)/F'(Y)$, in which $n/p$ does not appear.
 
-For two choices of weight the calculation is short. If $w=\eta^m$, then $Y=(m+1)X$, and this holds for every $n$ and $p$, not merely for large ones: the fractions $\xi_i/H$ and $\eta_i/H$ then have Dirichlet's distribution. With Planck's hypothesis, a weight 1 at each multiple of $\varepsilon$, the number of ways to give $\beta$ elements to $n$ resonators is $(\beta+n-1)!/\beta!\,(n-1)!$, the count (36.305), and the note reaches $\varepsilon/X=\ln(1+\varepsilon/Y)$, that is Planck's $Y=\varepsilon/(e^{\varepsilon/X}-1)$.
+For two choices of weight the calculation is short. If $w=\eta^m$ with $m>-1$, then $Y=(m+1)X$, and this holds for every $n$ and $p$, not merely for large ones: the fractions $\xi_i/H$ and $\eta_i/H$ then have Dirichlet's distribution. With Planck's hypothesis, a weight 1 at each multiple of $\varepsilon$, the number of ways to give $\beta$ elements to $n$ resonators is $(\beta+n-1)!/\beta!\,(n-1)!$, the count (36.305), and the note reaches $\varepsilon/X=\ln(1+\varepsilon/Y)$, that is Planck's $Y=\varepsilon/(e^{\varepsilon/X}-1)$.
 
 #### 4. The same law by a shorter road
 
-The following derivation is modern. It takes the atoms to be far more numerous than the resonators, which is enough for a resonator placed in a large bath. Single out one resonator and give the others' share to the atoms. The $p$ atoms have to hold the energy $H-\eta$, and the volume of their energies with sum in a shell of width $dH$ is $(H-\eta)^{p-1}dH/(p-1)!$. The density of the resonator's energy is therefore proportional to $w(\eta)(H-\eta)^{p-1}$. Now let $p$ grow with $H/p=1/\alpha$ held fixed. Then $(1-\eta/H)^{p-1}$ tends to $e^{-\alpha\eta}$. If $\int w\,e^{-\alpha\eta/2}d\eta$ is finite, the factor is bounded by $e^{-\alpha\eta/2}$ for large $p$, and the limit may be taken under the integral. The energy of the resonator has in the limit the weight $w(\eta)e^{-\alpha\eta}$, and the mean of an atom's energy tends to $1/\alpha$. The atom has ordinary mechanics, so this mean is $kT$, and
+The following derivation is modern. Keep the number $n$ of resonators fixed and let the number $p$ of atoms grow, with $H/p=1/\alpha$ held fixed. Single out one resonator, and let $t$ be the sum of the energies of the other $n-1$. The $p$ atoms hold $H-\eta-t$, and the volume of their energies with sum in a shell of width $dH$ is $(H-\eta-t)^{p-1}dH/(p-1)!$. The density of the single resonator's energy is therefore proportional to $w(\eta)$ times the integral of $(1-(\eta+t)/H)^{p-1}$ over the energies of the others, each with its weight $w$, where $\eta+t<H$. As $p$ grows, this factor tends to $e^{-\alpha\eta}e^{-\alpha t}$, and for $p\ge4$ it is at most $e^{-3\alpha(\eta+t)/4}$. Let $\int w\,e^{-\alpha\eta/2}d\eta$ be finite and not zero. Then the limit may be taken under the integrals, also with one factor $\eta$ more, since $\eta\,e^{-\alpha\eta/4}$ is bounded. The integral over the others tends to a number that does not depend on $\eta$. So the energy of the single resonator has in the limit the weight $w(\eta)e^{-\alpha\eta}$. The atoms hold on the average $H-nY$, so the mean of an atom's energy tends to $1/\alpha$. An atom has ordinary mechanics, so this mean is $kT$, and
 
 $$
 \begin{gathered}
@@ -2269,11 +2279,11 @@ $$
 
 The memoir reaches $Y=-\Phi'/\Phi$ without taking the atoms to outnumber the resonators, by looking for a maximum as in part 3, again with no bound for the error. Written with a measure $\mu$ in place of $w\,d\eta$, (39.421) also covers weights concentrated at points, and it is then the canonical law of §36.6.
 
-At finite numbers the law is approximate. With equal points at the multiples of $\varepsilon$ and $H/p=\varepsilon$, the mean energy of the single resonator differs from Planck's value $0.582\,\varepsilon$ by $0.056\,\varepsilon$ for $p=10$, by $0.0061\,\varepsilon$ for $p=100$, and by $0.000061\,\varepsilon$ for $p=10\,000$.
+At finite numbers the law is approximate. With one resonator, equal points at the multiples of $\varepsilon$ and $H/p=\varepsilon$, the mean energy of the single resonator differs from Planck's value $0.582\,\varepsilon$ by $0.056\,\varepsilon$ for $p=10$, by $0.0061\,\varepsilon$ for $p=100$, and by $0.000061\,\varepsilon$ for $p=10\,000$.
 
 #### 5. Theorem 1: Planck's law fixes the quanta
 
-**Theorem 1.** Assume P1 to P4, the weight $w$ independent of the temperature, and (39.421). If $Y=h\nu/(e^{h\nu/kT}-1)$ at every temperature, then the weight consists of equal points at $0, h\nu, 2h\nu$, and so on.
+**Theorem 1.** Assume P1 to P4 and (39.421) with a weight $w$ that does not depend on the temperature. If $Y=h\nu/(e^{h\nu/kT}-1)$ at every temperature, then the weight consists of equal points at $0, h\nu, 2h\nu$, and so on.
 
 *Proof* (modern). By (39.421), $-d\ln\Phi/d\alpha=h\nu/(e^{\alpha h\nu}-1)$. Integration gives $\Phi=C/(1-e^{-\alpha h\nu})$, with a constant $C>0$, and
 
@@ -2313,7 +2323,9 @@ $$
 
 If the integral is finite at one temperature, it is finite at all, and $u$ is proportional to $T^4$, the law of Stefan.
 
-**Theorem 2.** Assume P1 to P5, $\varphi(q)$ finite for every $q>0$, and energy in $u$ counted from zero. If the total density is finite, then $\mu$ has a positive weight at the single point $z=0$.
+**Theorem 2.** Assume P1 to P5 and (39.421) with a weight that does not depend on the temperature, $\varphi(q)$ finite for every $q>0$, and energy in $u$ counted from zero. If the total density is finite, then $\mu$ has a positive weight at the single point $z=0$.
+
+The need for a point at zero had been printed by Ehrenfest in October 1911, from other premises (Situation).
 
 *The argument of the memoir.* The weight is positive, so $\Phi(\alpha)$ decreases as $\alpha$ grows. Split its integral at any energy $\eta_0$ and take $\alpha>\alpha_0$:
 
@@ -2328,9 +2340,9 @@ As $\alpha$ grows, the last term disappears, so $\Phi(\infty)\le\int_0^{\eta_0}w
 
 *Proof* (modern), which covers any positive measure. The integral of $q^3y$ is finite and $y\ge0$, so $\int_1^\infty y\,dq\le\int_1^\infty q^3y\,dq<\infty$. But $\ln\varphi(q)=\ln\varphi(1)-\int_1^qy$. Hence $\ln\varphi$ has a finite limit and $\varphi(q)$ a positive one. On the other hand $e^{-qz}$ falls to 0 as $q$ grows for every $z>0$ and stays 1 at $z=0$, and it is bounded by $e^{-z}$ for $q\ge1$. By dominated convergence $\varphi(q)$ tends to $\mu(\{0\})$. So $\mu(\{0\})>0$. ∎
 
-A weight at one point is not a density. It means that at every temperature there is a positive chance, $\mu(\{0\})/\varphi(q)$, of finding the resonator with exactly zero energy. A density $W$ that is a function, as in P1, gives that chance the value zero. So P1 to P5, energy counted from zero and a finite total contradict one another as long as $W$ is a function. The note concludes that the integral of $W$ over a small interval at zero does not vanish with the interval, that $W$ has there the same kind of discontinuity as in Planck's formula, “ce qui exclut la possibilité de représenter les phénomènes par des équations différentielles” (“which excludes the possibility of representing the phenomena by differential equations”).[^398-10]
+A weight at one point is not a density. It means that at every temperature there is a positive chance, $\mu(\{0\})/\varphi(q)$, of finding the resonator with exactly zero energy. A density $W$ that is a function, as in P1, gives that chance the value zero. So P1 to P5 with (39.421), energy counted from zero and a finite total contradict one another as long as $W$ is a function. The note concludes that the integral of $W$ over a small interval at zero does not vanish with the interval, that $W$ has there the same kind of discontinuity as in Planck's formula, “ce qui exclut la possibilité de représenter les phénomènes par des équations différentielles” (“which excludes the possibility of representing the phenomena by differential equations”).[^398-10]
 
-The premise about the zero of energy is used in the proof. If every resonator had a lowest energy $e_0>0$ and the relation $u_\nu=K\nu^2Y$ counted it, then $y\ge e_0$ and the integral of $q^3y$ would be infinite.
+The premise about the zero of energy is used in the proof. If every resonator had a lowest energy $e_0>0$, then by Wien's law $z_0=e_0/h'\nu$ would be one positive number for all frequencies, $y$ would be at least $z_0$, and the integral of $q^3y$ would be infinite, if the relation $u_\nu=K\nu^2Y$ counted $e_0$.
 
 The memoir itself marks the weak premise:[^398-11]
 
@@ -2340,7 +2352,7 @@ In this book's translation: “This however supposes that formula (18) is exact,
 
 #### 7. What the finite total does not give
 
-Theorem 2 gives a point at zero. It does not give equal steps. Here are two weights with a point of size 1 at zero and, besides, a continuous density $\rho(z)$. Both are this book's examples.
+Theorem 2 gives a point at zero. It does not give equal steps. Here are two weights with a point of size 1 at zero and, besides, a density $\rho(z)$. Both are this book's examples. A third example of Ehrenfest's is close to the second one: a point at 0, a second point of the same size at $h\nu$, no weight between them, and above $h\nu$ any weight that tends to that size.[^398-21]
 
 *Without a gap,* $\rho=z^4/(1+z^4)$. Since $\rho\le z^4$ and $\varphi\ge1$, $y\le\int z^5e^{-qz}dz=120/q^6$, and $q^3y$ can be integrated to infinity.
 
@@ -2349,6 +2361,8 @@ Theorem 2 gives a point at zero. It does not give equal steps. Here are two weig
 In both cases $qy\to1$ as $q\to0$, so that at high temperature the resonator has the mean energy $kT$, as it should. The integrals $\int_0^\infty q^3y\,dq$ are 4.354 and 2.656, against $\pi^4/15=6.494$ for Planck's law. Neither weight has discrete levels above zero. A finite total by itself therefore allows many laws besides Planck's.
 
 The condition for such a weight can be stated exactly. Let the weight be a point of size $g>0$ at zero and a bounded density $\rho(z)$. Then the integral of $q^3y$ is finite if and only if $\int_0^1\rho(z)\,z^{-3}dz$ is finite. The proof is this book's. Near $q=0$ one has $-\varphi'\le C/q^2$ and $\varphi\ge g$, so $q^3y$ is bounded. For $q\ge1$, $\varphi$ lies between $g$ and $\varphi(1)$, so the question is whether $\int_1^\infty q^3(-\varphi')\,dq$ is finite. It equals $\int\rho(z)\,z\int_1^\infty q^3e^{-qz}\,dq\,dz$. Since $\int_0^\infty q^3e^{-qz}dq=6/z^4$, the inner integral is at most $6/z^4$, and for $z\le1$ at least a fixed fraction of it. The part $z>1$ is finite for a bounded $\rho$. ∎
+
+For a density that behaves near zero as a power $z^m$, the condition says $m>2$. This is Ehrenfest's fall faster than the square.
 
 
 <figure id="fig39-35" class="fig drawn">
@@ -2388,7 +2402,7 @@ $$
 
 The second line is the variance that any weight independent of $T$ must give. At $h\nu=kT$ the two are $1.004\,(h\nu)^2$ and $0.921\,(h\nu)^2$. Poincaré's points at the odd multiples of $h\nu/2$ have the mean of (39.61) and the variance of the second line.
 
-So there is no error of algebra on either side. Planck's oscillators of July absorb continuously from the radiation, and P1 to P4 describe resonators that trade energy through collisions. P5 fails as well. In the paper of February the radiation is tied to the energy above $h\nu/2$, $u_\nu=K\nu^2(\bar U-h\nu/2)$, by (39.66), and the paper of January ties it in the same way (part 9). That is why the total is finite without any point at zero. The comparison does not show which model is right.
+So there is no error of algebra on either side. Planck's oscillators of July absorb continuously from the radiation, and P1 to P4 describe resonators that trade energy through collisions. P5 fails as well. In the paper of February the radiation is tied to the energy above $h\nu/2$, $u_\nu=K\nu^2(\bar U-h\nu/2)$, by (39.66), and the paper of January ties it in the same way (part 9). The paper of July remarks that $u$ proportional to $\beta$ gives the known law (§39.2). That is why the total is finite without any point at zero. The comparison does not show which model is right.
 
 
 <figure id="fig39-37" class="fig drawn">
@@ -2397,7 +2411,7 @@ So there is no error of algebra on either side. Planck's oscillators of July abs
 </figure>
 #### 9. Berlin, January 1912
 
-Planck's paper “Über die Begründung des Gesetzes der schwarzen Strahlung” was signed “Berlin, Dezember 1911”, presented in extract to the German Physical Society on 12 January 1912, and received by the *Annalen der Physik* on 14 January.[^398-14] It opens on the state of Planck's own theory. In the electrodynamic half of the old derivation the energy of an oscillator varied continuously, in the statistical half by whole quanta: “Der Widerspruch der beiden Betrachtungsweisen ist evident” (“The contradiction of the two ways of regarding the matter is evident”). The paper does not claim that its derivation is the sole one or the most appropriate; it calls it a gain that any derivation free of inner contradiction can be given, “an der es bisher, streng genommen, fehlte” (“which up to now, strictly speaking, was lacking”).[^398-15]
+Planck's paper “Über die Begründung des Gesetzes der schwarzen Strahlung” was signed “Berlin, Dezember 1911”, presented in extract to the German Physical Society on 12 January 1912, and received by the *Annalen der Physik* on 14 January.[^398-14] It opens on the state of Planck's own theory. In the electrodynamic half of the old derivation the energy of an oscillator varied continuously, in the statistical half by whole quanta: “Der Widerspruch der beiden Betrachtungsweisen ist evident” (“The contradiction of the two ways of regarding the matter is evident”). Planck adds that the contradiction is somewhat softened, because the old equation of motion is used only for the mean energy, while the statistical count concerns the energy at given instants. The paper does not claim that its derivation is the sole one or the most appropriate; it calls it a gain that any derivation free of inner contradiction can be given, “an der es bisher, streng genommen, fehlte” (“which up to now, strictly speaking, was lacking”).[^398-15]
 
 The oscillators rest in a cavity with mirror walls, far enough apart not to act on one another, and exchange energy with radiation alone. Three assumptions replace the old ones.
 
@@ -2416,7 +2430,7 @@ $$
 u=\frac{8\pi h\nu^3}{c^3}\,\frac{1}{e^{h\nu/kT}-1}.
 $$
 
-This is (34.242). The premises are those listed: the proportionality in assumption 3 is assumed and not derived, and the constant in it is taken from the classical theory. At the absolute zero the paper finds $J=0$ and $u=0$, but $\bar U=h\nu/2$: “Dieser von der Temperatur unabhängige Energierest gehört also zur „latenten“ Energie” (“This remainder of energy, independent of the temperature, thus belongs to the ‘latent’ energy”), which in the paper's words contributes not to the heat capacity but to the inertial and ponderable mass.[^398-19]
+This is (34.242). The premises are those listed: the proportionality in assumption 3 is assumed and not derived, and the constant in it is taken from the classical theory. At the absolute zero the paper finds $J=0$ and $u=0$, but $\bar U=h\nu/2$: “Dieser von der Temperatur unabhängige Energierest gehört also zur „latenten“ Energie” (“This remainder of energy, independent of the temperature, thus belongs to the ‘latent’ energy”), which in the paper's words contributes not to the heat capacity but to the inertial and ponderable mass, and is also the source of the radioactive effects.[^398-19]
 
 ### Consequence
 
@@ -2424,10 +2438,10 @@ The two theorems and their reach can be set side by side.
 
 | Result | Needs | Does not give |
 |---|---|---|
-| Planck's law fixes equal quanta (theorem 1) | P1 to P4; the law exact at all temperatures | anything for a law known within errors |
-| A finite total needs a point at zero (theorem 2) | P1 to P5; energy counted from zero | equal steps |
+| Planck's law fixes equal quanta (theorem 1) | P1 to P4 and (39.421), weight independent of $T$; the law exact at all temperatures | anything for a law known within errors |
+| A finite total needs a point at zero (theorem 2) | P1 to P5 and (39.421), weight independent of $T$; energy counted from zero | equal steps |
 
-Both rest on exchange by collisions. Planck's second theory stands outside P2 and outside P5, and the argument of Paris does not decide against it. Nor does either theorem say by what mechanics a resonator jumps.
+Both rest on exchange by collisions. The note says that it would be easy to see that the special hypotheses made for simplicity play no part in the result; it does not show this. Planck's second theory stands outside P2 and outside P5, and the argument of Paris does not decide against it. Nor does either theorem say by what mechanics a resonator jumps.
 
 This section has drawn on four texts of Poincaré: the printed remarks in the discussion at Brussels, the note of 4 December 1911, the memoir of January 1912, and a footnote in the printed volume. The footnote stands on p. 453, under the remark that it would be better to try Nernst's way. It was written after the meeting and carries no date:[^398-20]
 
@@ -2435,17 +2449,17 @@ This section has drawn on four texts of Poincaré: the printed remarks in the di
 
 In this book's translation: “On my return to Paris I tried calculations in this direction: they led me to a negative result. The hypothesis of quanta seems to be the only one that leads to the experimental law of radiation, if one admits the formula usually adopted for the relation between the energy of the resonators and that of the ether, and if one supposes that exchanges of energy can take place between the resonators by the mechanical collision of atoms or electrons.” The note of 4 December says that the hypothesis is the only one; the footnote says that it seems to be, and names two conditions. They are P5 and P2.
 
-A reader of the volume of 1912 thus finds a question in the discussion and, under the same page, part of an answer that came later. What, then, had the meeting and the months after it settled, and what had they left open (§39.9)?
+A reader of the volume of 1912 thus finds the question on p. 451 and, at the foot of p. 453, part of an answer that came later. What, then, had the meeting and the months after it settled, and what had they left open (§39.9)?
 
 ## 39.9 Brussels, November 1911. What is settled
 
 ### Situation
 
-The volume of 1912 closes its scientific part with four pages, headed “Conclusions générales”. Seven remarks are printed there, by four persons: Henri Poincaré, Marcel Brillouin, Paul Langevin and Walther Nernst. Three of the four speak twice; Nernst speaks once. The pages carry no date.[^399-1] At the opening, Hendrik Antoon Lorentz had said that there would be no votes, and had promised every effort to summarize the agreements and the differences.[^399-2] In the seven remarks Lorentz does not speak, and the pages from 451 to the end of the volume print no such summary. They print no resolution and no list of experiments to be made. What follows is therefore a set of statements by named persons, edited for print, and not a finding of the council.
+The volume of 1912 closes its scientific part with four pages, headed “Conclusions générales”. Seven remarks are printed there, by four persons: Henri Poincaré, Marcel Brillouin, Paul Langevin and Walther Nernst. Three of the four speak twice; Nernst speaks once. The pages carry no date.[^399-1] At the opening, Hendrik Antoon Lorentz had said that there would be no votes, and had promised every effort to summarize the agreements and the differences.[^399-2] In the seven remarks Lorentz does not speak, and the pages from 451 to the end of the volume print no such summary. They print no resolution and no program of experiments agreed by the members. What follows is therefore a set of statements by named persons, edited for print, and not a finding of the council.
 
 §39.8 has told the question of Poincaré on differential equations, the proposal of Nernst for another inertia, Poincaré's answer to it, and the footnote written after the return to Paris. They are not told again here.
 
-This is the last section of the book. After the end of the meeting it sets out, question by question, what the thirty-nine chapters have shown and by which kind of proof. Then it follows some of the persons to the end of their lives, and returns to the question with which Chapter 1 began.
+This is the last section of the book. It sets out, question by question, what the book has shown for the main questions as they stood after the meeting, and by which kind of proof. Then it follows some of the persons to the end of their lives, and returns to the question with which Chapter 1 began.
 
 > **Question.** What do we know of heat and matter at the end of 1911, by which kind of proof, and what is open?
 
@@ -2454,11 +2468,11 @@ This is the last section of the book. After the end of the meeting it sets out, 
 #### 1. Two premises that contradict each other
 
 <figure id="fig39-38" class="fig gallery">
-<a href="img/s12-p451-conclusions.jpg"><img src="img/s12-p451-conclusions.jpg" alt="The closing discussion: Poincaré and Brillouin on what the new researches put in question." width="997" height="1600"></a>
-<figcaption><strong>Fig. 39.38.</strong> The closing discussion: Poincaré and Brillouin on what the new researches put in question. <a href="https://archive.org/details/lathoriedurayo00inst/page/n466">Internet Archive</a></figcaption>
+<a href="img/s12-p451-conclusions.jpg"><img src="img/s12-p451-conclusions.jpg" alt="The closing discussion opens: Poincaré on what the new researches put in question, and the start of Brillouin&#x27;s remarks." width="997" height="1600"></a>
+<figcaption><strong>Fig. 39.38.</strong> The closing discussion opens: Poincaré on what the new researches put in question, and the start of Brillouin's remarks. <a href="https://archive.org/details/lathoriedurayo00inst/page/n466">Internet Archive</a></figcaption>
 </figure>
 
-After the question on differential equations Poincaré made a second remark:[^399-3]
+In the same intervention, after the question on differential equations, Poincaré went on:[^399-3]
 
 > “D'autre part, ce qui m'a frappé dans les discussions que nous venons d'entendre, c'est de voir une même théorie s'appuyer tantôt sur les principes de l'ancienne mécanique et tantôt sur les nouvelles hypothèses qui en sont la négation ; on ne doit pas oublier qu'il n'est pas de proposition qu'on ne puisse aisément démontrer, pour peu que l'on fasse entrer dans la démonstration deux prémisses contradictoires.”
 
@@ -2491,7 +2505,7 @@ How it was to be introduced Brillouin saw less well, and named the forms that la
 
 > “Sera-ce sous la première forme proposée par M. Planck, malgré les difficultés qu'elle soulève, ou sous la seconde forme ? Sera-ce sous la forme de M. Sommerfeld, ou sous quelque autre à chercher ? Je n'en sais rien encore ; chacune de ces formes s'adapte bien à un groupe de phénomènes, moins bien à d'autres.”
 
-In this book's translation: will it be in the first form proposed by Planck, in spite of the difficulties that it raises, or in the second form? Will it be in the form of Sommerfeld, or in some other, still to be sought? I do not know yet; each of these forms suits one group of phenomena well, and others less well. The first form is that of §34.5 and §36.6, in which the energy of a resonator is a whole multiple of $h\nu$. The second, as this book reads the words, is that of §39.2, in which it absorbs continuously and emits by whole quanta.
+In this book's translation: will it be in the first form proposed by Planck, in spite of the difficulties that it raises, or in the second form? Will it be in the form of Sommerfeld, or in some other, still to be sought? I do not know yet; each of these forms suits one group of phenomena well, and others less well. The first form is that of §36.6, where Einstein reads Planck's theory as holding the energy of a resonator to whole multiples of $h\nu$; the count of §34.5 states this only for the energy of a group of resonators. The second, as this book reads the words, is that of §39.2, in which it absorbs continuously and emits by whole quanta.
 
 Would one have to go further and overturn the foundations of classical electromagnetism and mechanics? “J'en doute un peu” (I rather doubt it), Brillouin said, and gave the reason: the enormous mass of physical phenomena that the two order so well, a result that Brillouin did not wish to put at risk. The uncertainty about the form and the extent of the change to be made, “évolution ou refonte complète” (evolution or complete recasting), was in these words a powerful stimulus.[^399-6]
 
@@ -2504,8 +2518,8 @@ In this book's translation: it has already allowed the discovery of unforeseen r
 #### 3. An experiment wished for
 
 <figure id="fig39-39" class="fig gallery">
-<a href="img/s12-p453-nernst-poincare.jpg"><img src="img/s12-p453-nernst-poincare.jpg" alt="Poincaré agrees to try Nernst&#x27;s way first; the note at the foot of the page adds that the calculation failed." width="1000" height="1600"></a>
-<figcaption><strong>Fig. 39.39.</strong> Poincaré agrees to try Nernst's way first; the note at the foot of the page adds that the calculation failed. <a href="https://archive.org/details/lathoriedurayo00inst/page/n468">Internet Archive</a></figcaption>
+<a href="img/s12-p453-nernst-poincare.jpg"><img src="img/s12-p453-nernst-poincare.jpg" alt="Poincaré agrees to try Nernst&#x27;s way first; the note at the foot of the page adds that calculations made later led to a negative result." width="1000" height="1600"></a>
+<figcaption><strong>Fig. 39.39.</strong> Poincaré agrees to try Nernst's way first; the note at the foot of the page adds that calculations made later led to a negative result. <a href="https://archive.org/details/lathoriedurayo00inst/page/n468">Internet Archive</a></figcaption>
 </figure>
 
 Nernst's proposal came next. It would have kept the changes of energy continuous and altered the inertia instead (§39.8). After it, and after Poincaré's remark that this way should be tried before the discontinuities are admitted, the print has Brillouin once more:[^399-8]
@@ -2514,7 +2528,7 @@ Nernst's proposal came next. It would have kept the changes of energy continuous
 
 In this book's translation: I do believe that it is really a new discontinuity that forces itself on our reflections. Something that was treated until now as varying continuously now appears as varying, in certain circumstances, only by sudden increments. Which quantity is it? In which circumstances does the variation cease to be continuous? We have not yet made that clear.
 
-The two questions name what is missing, and the reports of the meeting give more than one answer to the first. In §34.5 the quantity is the energy of a resonator. In §39.2 it is the energy given out in one act. In Planck's report, followed in §39.5, it is an area in the plane of coordinate and momentum. In Sommerfeld's report it is an action, energy times time, that an atom takes up or gives off in each elementary process.[^399-9] In §36.4 it is the energy of light in space. The five do not say the same thing about the same body.
+The two questions name what is missing, and the reports of the meeting give more than one answer to the first. In §36.6 the quantity is the energy of a resonator. In §39.2 it is the energy given out in one act. In Planck's report, followed in §39.5, it is an area in the plane of coordinate and momentum. In Sommerfeld's report it is an action, energy times time, that an atom takes up or gives off in each elementary process.[^399-9] In §36.4 it is the energy of light in space. The five do not say the same thing about the same body.
 
 Brillouin added a complaint and a wish. It was not very satisfying to know a discontinuity only through phenomena that look continuous, to bring it in at the start of a theory and then to drown it by statistics:[^399-8]
 
@@ -2522,17 +2536,17 @@ Brillouin added a complaint and a wish. It was not very satisfying to know a dis
 
 In this book's translation: if one could imagine some experiment that would let us catch the discontinuity in the act, that would be far more decisive and instructive. Such a wish seems a chimera, but it cannot be more so than would have been, a few years ago, the wish, today so marvelously fulfilled, to count one by one the atoms of helium that radium sends out. The count is that of Rutherford and Geiger, read to the Royal Society in June 1908 and told in §37.8. Ernest Rutherford is on the list of members of the council.
 
-The last scientific words of the volume are Langevin's, on p. 454. The electromagnetic theory already has a mass that varies in the way that Nernst proposed. It depends on the speed alone only for motions that are nearly steady. In the general case the whole history of the electron enters, and with it “non seulement l'accélération, mais aussi les dérivées d'ordre plus élevé” (not only the acceleration, but also the derivatives of higher order).[^399-10]
+The last scientific words of the volume are Langevin's, on p. 454. The electromagnetic theory, Langevin said, already has a variation of mass analogous to the one that Nernst proposes. The mass depends on the speed alone only for motions that are nearly steady. In the general case the whole history of the electron enters, and with it “non seulement l'accélération, mais aussi les dérivées d'ordre plus élevé” (not only the acceleration, but also the derivatives of higher order).[^399-10]
 
 #### 4. Solvay, 3 November 1911
 
 The next page has a date. Ernest Solvay's “Allocution finale” is dated 3 November 1911. It thanks the members for the work that they had done without rest, says that they will have fixed the present state of physical science in one of its fundamental directions, and goes on:[^399-11]
 
-> “vous n'aurez pas tranché les difficultés générales de l'heure présente, ni surtout indiqué la voie franche et nette”
+> “Mais malgré cela, Messieurs, et malgré les beaux résultats obtenus par le « Conseil », vous n'aurez pas tranché les difficultés générales de l'heure présente, ni surtout indiqué la voie franche et nette qui conduit à la détermination exacte calculée des éléments primordiaux très simples, en fonctionnement simple, que le philosophe entrevoit comme constituant cet univers actif, également simple en son intégralité, vers lequel est dirigée mon étude personnelle”
 
-In this book's translation: you will not have settled the general difficulties of the present hour, nor, above all, shown the open and clear way. The host kept “intactes” the convictions of the opening address, which rest on Solvay's own theory of matter (§39.1), and proposed another meeting: “conformément à un vœu général qui existe, je pense, nous pourrons nous réunir à nouveau en 1913” (in accordance with a general wish that exists, I think, we shall be able to meet again in 1913). Lorentz then thanked Solvay in the name of the members, thanked the authors of the reports and the secretaries, and declared the sessions closed.[^399-11]
+In this book's translation: but in spite of that, gentlemen, and in spite of the fine results obtained by the council, you will not have settled the general difficulties of the present hour, nor, above all, shown the open and clear way that leads to the exact calculated determination of the very simple primordial elements, simple in their working, that the philosopher glimpses as making up this active universe, simple also as a whole, toward which my own study is directed. The host kept “intactes” the convictions of the opening address, which rest on Solvay's own theory of matter (§39.1), and proposed another meeting: “conformément à un vœu général qui existe, je pense, nous pourrons nous réunir à nouveau en 1913” (in accordance with a general wish that exists, I think, we shall be able to meet again in 1913). Solvay also expressed a wish, on p. 456, to see the experiments followed up that Solvay had in view on the origin of the energy of Brownian motion and of radioactivity, in the firm belief that this energy comes from the outer medium and not from the Brownian medium or from the radioactive bodies themselves. Lorentz then thanked Solvay in the name of the members, thanked the authors of the reports and the secretaries, and declared the sessions closed.[^399-11]
 
-The four pages and the address give five statements, one for each person. Brillouin: that a discontinuity will have to come in. Langevin: that the theory of quanta has joined facts that were apart. Poincaré: that contradictory premises prove anything, and that it is in question whether laws can still be written as differential equations. Nernst: that a continuous change might yet be saved. Solvay: that the general difficulties are not settled. The pages do not record that any of them spoke for the others.
+The four pages and the address give five statements, one for each person. Brillouin: that a discontinuity will have to come in. Langevin: that the theory of quanta has joined facts that were apart. Poincaré: that contradictory premises prove anything, and that it is in question whether laws can still be written as differential equations. Nernst: that a continuous change might yet be saved. Solvay: that the results are fine, that the general difficulties are not settled, and that Solvay's own convictions are unchanged. The pages do not record that any of them spoke for the others.
 
 #### 5. The account of the book
 
@@ -2540,20 +2554,20 @@ The table that follows takes fifteen questions, grouped by subject. The second c
 
 | Question | Answer | Kind; what is missing |
 |---|---|---|
-| What is heat? | A fixed ratio to work, §§15.4, 15.6, 15.8; an energy of the state, §17.2 | Law of measurement |
+| What is heat? | A quantity that work produces and consumes at a fixed ratio, §§15.4, 15.6, 15.8; unlike $U$, not a function of the state, §17.2 | Law of measurement |
 | What limits an engine? | Carnot's theorem, heat not conserved, §17.3 | Theorem from an axiom |
 | What is temperature? | A ratio of two heats, §18.6 | Definition, made possible by a theorem |
-| Why does heat go one way? | Entropy, §18.10; counting, §§28.4, 28.6; collisions, §§24.6, 31.4 | Theorems with premises; the start is open, §31.8 |
-| What is a gas? | Impacts, §20.6; law of speeds, §§22.1, 22.8; volume and attraction, §26.4 | Theorems on models; dense gases open |
+| Why does heat go one way? | Entropy, §18.10; counting, §§28.4, 28.6; collisions, §§24.6, 31.4 | Theorems with premises; the start is **open**, §31.8 |
+| What is a gas? | Impacts, §20.6; law of speeds, §§22.1, 22.8; volume and attraction, §26.4 | Theorems on models; dense gases **open** |
 | Why has sound its speed? | Compression without loss of heat, §§11.5, 11.8 | Theorem on a model; the ratio of the heats is taken from experiments |
 | What do atoms weigh? | Equal volumes, §10.4; law of atoms, §21.3 | Hypothesis; law of measurement |
 | Why has the table of the elements its order? | None, §§25.3, 32.6 | Regularity; **open** |
 | Which mixtures are in equilibrium? | Equal potentials, §§27.4–27.6; heat and equilibrium, §29.3; ions, §30.3 | Theorems, up to one constant; ions partly |
-| Which constant? | The hypothesis (38.62), §38.2 | Postulate; no proof |
-| How fast does a reaction run? | An exponential in $1/T$, §30.8 | Law of measurement, two fitted constants; these are **open** |
-| How many molecules? | 60 to 75, times $10^{22}$, §§37.6–37.10, 39.6 | Count; second figure **open** |
+| Which constant fixes an equilibrium? | The hypothesis (38.62), §38.2 | Postulate; no proof |
+| How fast does a reaction run? | A power of the amount, §29.1; an exponential in $1/T$, §30.8 | Law of measurement, two fitted constants; these are **open** |
+| How many molecules? | 60 to 75, times $10^{22}$, §§37.6–37.10, 39.6; earlier counts, Chapter 23 and §34.8 | Count; second figure **open** |
 | What does each hold? | Equal shares, §§28.8, 35.7, 36.7 | Theorem; fails, §§28.7, 36.2, Chapter 38 |
-| What is the law of heat radiation? | Two laws, §§33.3, 33.4; Planck's law, §§34.5–34.7 | Theorems; law of measurement with a disputed proof |
+| What is the law of heat radiation? | Two laws, §§33.3, 33.4; Planck's law, §§34.3–34.7 | Theorems; law of measurement with a disputed proof |
 | What is light? | Two terms, §§36.8, 36.9 | Theorem from Planck's law; what light is stays **open** |
 
 The four parts that follow give the limits that do not fit into a cell.
@@ -2565,23 +2579,23 @@ The four parts that follow give the limits that do not fit into a cell.
 </figure>
 #### 6. Heat, work and direction
 
-The ratio of work to heat is a number that was measured. In the unit of Joule's table, foot-pounds for the heat that warms one pound of water by one degree Fahrenheit, §15.6 has 772.692 and §15.8 has 772.55. The first law says that heat and work together are conserved, and heat by itself is not; Clausius's function $U$ is its form for a gas and for a vapor (§17.2). The law gives an amount. It does not name what carries the energy.
+The ratio of work to heat is a number that was measured. In the unit of Joule's table, foot-pounds for the heat that warms one pound of water by one degree Fahrenheit, §15.6 has 772.692 and §15.8 has 772.55. The first law says that heat and work together are conserved, and heat by itself is not; Clausius's function $U$ is its form for a gas (§17.2). The law gives an amount. It does not name what carries the energy.
 
-Carnot's theorem is a theorem. Its premise is an axiom, in the form of Clausius or in that of Thomson; the two are equivalent, by (17.105). No experiment proves an axiom that speaks of all engines, and one engine could refute it. On the theorem rests the scale of temperature. Thomson's definition of 1854, (18.303), makes the ratio of two temperatures the ratio of the heats that a reversible engine takes in and gives out; the theorem makes that ratio the same for every substance. The size of the degree is a convention, and the number for melting ice, 273.7 in that paper, is a measurement.
+Carnot's theorem is a theorem. Its premise is an axiom, in the form of Clausius or in that of Thomson; the two are equivalent, by (17.105), given the first law, if engines that do work exist, an engine can be built on any scale, and work can be turned wholly into heat by friction. No experiment proves an axiom that speaks of all engines, and one engine could refute it. On the theorem rests the scale of temperature. Thomson's definition of 1854, (18.303), makes the ratio of two temperatures the ratio of the heats that a reversible engine takes in and gives out; the theorem makes that ratio the same for every substance. The size of the degree is a convention, and the number for melting ice, 273.7 in that paper, is a measurement.
 
-The direction of heat has three answers of different standing. The first is entropy. From an axiom about cycles it follows that the entropy of a body that takes in no heat does not fall. The step is this book's inference in (18.550); the paper of 1865 does not print it as an equation. The second is a count. Of all the ways to share an energy among molecules, most belong to one distribution, and for an ideal gas the logarithm of the count changes in equilibrium as the entropy does (§§28.4, 28.6). The third is the theorem on collisions of §24.6. It needs the premise that molecules about to collide are not correlated, and §31.4 showed that mechanics does not give this premise.
+The direction of heat has three answers of different standing. The first is entropy. From an axiom about cycles it follows that the entropy of a body that takes in no heat does not fall. The step is this book's inference in (18.550); the paper of 1865 does not print it as an equation. The second is a count. Of all the ways to share a fixed energy among very many molecules, with fixed cells of energy, nearly all give a distribution close to one distribution, and for a monatomic ideal gas without outer forces the logarithm of the count changes in equilibrium as the entropy does (§§28.4 to 28.6). The third is the theorem on collisions of §24.6. It needs the premise that molecules about to collide are not correlated, and §31.4 showed that mechanics does not give this premise.
 
 The three do not say the same. By the first a fall of entropy does not occur. By the second it is rare. By the third it does not occur as long as the premise holds, and a gas with all its velocities reversed is a case in which it does not hold. §31.8 set the law without exception and the law of averages side by side. On Boltzmann's account the direction that we see comes from a very improbable state in which the world around us started. That start is an assumption, and the pages read for Chapter 31 do not prove it.
 
 #### 7. Gases, mixtures and elements
 
-For a gas the book has theorems about models. If the molecules are small bodies far apart that keep their energy in collisions, the pressure is (20.307). The law of speeds follows if the three components of a velocity are independent (§22.1), or if the encounters balance one by one (§22.8). The models hold where the gas is thin. Regnault pressed gases from a pressure of one meter of mercury to a sixteenth of their volume; the product of pressure and volume then differed from its first value by −1.22 percent for air, −12.96 percent for carbon dioxide and +1.01 percent for hydrogen (§14.7). Van der Waals's equation accounts for the direction of such departures by a volume and an attraction (§26.4). Its volume correction has been proved for hard spheres at low density, and not further.
+For a gas the book has theorems about models. If very many molecules do not meet, rebound elastically from the walls, and move equally often in every direction with one speed, the pressure is (20.307). The law of speeds follows if the density of the velocities depends on the speed only and the three components are independent (§22.1), or if it depends on the speed only and the encounters balance one by one (§22.8). The models hold where the gas is thin. Regnault halved the volume of gases at several starting pressures and joined the results by calculation. From a pressure of one meter of mercury to a sixteenth of the volume, the product of pressure and volume then differs from its first value by −1.22 percent for air, −12.96 percent for carbon dioxide and +1.01 percent for hydrogen (§14.7). Van der Waals's equation accounts for the direction of such departures by a volume and an attraction (§26.4). This book has proved its volume correction for hard spheres at low density, and not further.
 
-The speed of sound was the case in which a theorem closed most of a gap. Newton's formula gives 282.42 m/s where the observed speed was 337.18. Laplace stated the factor in 1816 without a proof (§11.5). In 1823 the proof was printed, inside a model of molecules that repel one another by their heat (§11.8). With the ratio 1,3748 of the two specific heats, which Laplace reports from experiments of Gay-Lussac and Welter, a gap of 3.174 m/s out of 340.889 remained, 0.93 percent. Why the ratio has its value for air belongs to the question of what a molecule holds.
+The speed of sound was the case in which a theorem closed most of a gap. Newton's formula gives 282.42 m/s where the observed speed was 337.18. Laplace stated the factor in 1816 without a proof (§11.5). In 1823 the proof was printed, inside a model of molecules that repel one another by their heat (§11.8). With the ratio 1,3748 of the two specific heats, which Laplace reports from experiments of Gay-Lussac and Welter, a gap of 3.174 m/s remained against the later measurement of 340.889 m/s, 0.93 percent. Why the ratio has its value for air belongs to the question of what a molecule holds.
 
-That equal volumes hold equal numbers of molecules entered as a hypothesis, in 1811 (§10.4). The law of atoms of 1858 is a law of measurement: 92 rows of a table in which the quantities of an element are whole multiples of one quantity, with one element that does not fit and, for metals without a vapor density, probabilities only (§21.3). What orders the elements is open in this book's documents. The weights put them in a row with exceptions: in the table of 1869 tellurium, at 128, stands before iodine, at 127 (§25.3), and in 1895 argon, near 40, had a weight above that of potassium (§32.6). In the pages read for Chapters 25 and 32 no premise is given from which the order follows.
+That equal volumes hold equal numbers of molecules entered as a hypothesis, in 1811 (§10.4). The law of atoms of 1858 is a law of measurement: 92 rows of the tables of one letter in which the quantities of an element are whole multiples of one quantity, with one element that does not fit and, for metals without a vapor density, probabilities only (§21.3). What orders the elements is open in this book's documents. The weights put them in a row with exceptions: in the table of 1869 tellurium, at 128 with Mendeleev's question mark, stands before iodine, at 127 (§25.3), and in 1895 argon, near 40, had a weight above that of potassium (§32.6). In the pages read for Chapters 25 and 32 no premise is given from which the order follows.
 
-For mixtures and reactions the answer is a theorem with few premises: at equal temperature and pressure each substance that can pass between two phases has equal potentials in them (§27.4). From it, or from a cycle, follows how an equilibrium moves with temperature (§29.3). For salts in water, the count of particles by freezing agrees with the count by conductivity in most of the substances of 1887. In 21 of 86 rows the two differ by more than 10 percent (§30.3). Two things are left outside. The two laws of heat fix the equilibrium only up to one constant for each reaction. Nernst's hypothesis (38.62) fixes it for pure solids and liquids; it is a postulate, and in the printed discussion at Brussels Lorentz named a proof once believed in, and gave it up (§39.7). And they say nothing of speed. The formula of §30.8 fits the change of a rate with temperature, over a limited range, by two constants for each reaction, and in §30.8 neither constant is computed from other data.
+For mixtures and reactions the answer is a theorem with few premises: at equal temperature and pressure each substance that can pass both ways between two phases has equal potentials in them (§27.4). From it, or from a cycle, follows for ideal gases how an equilibrium moves with temperature (§29.3). For substances dissolved in water, the count of particles by freezing agrees with the count by conductivity in most of the substances of 1887. In 21 of 86 rows the two differ by more than 10 percent (§30.3). Two things are left outside. The two laws of heat fix the equilibrium only up to one constant for each reaction. Nernst's hypothesis (38.62) fixes it for pure solids and liquids; it is a postulate, and in the printed discussion at Brussels Lorentz found a premise that may not be true in an earlier proof of Lorentz's own (§39.7). And they say nothing of speed. The formula of §30.8 fits the change of a rate with temperature, over a limited range, by two constants for each reaction, and in §30.8 neither constant is computed from other data.
 
 #### 8. Molecules, and what each one holds
 
@@ -2593,7 +2607,7 @@ A theorem whose conclusion is false has a false premise. The failures do not say
 
 #### 9. Radiation and light
 
-Two theorems on heat radiation came before any quantum. The total energy goes as the fourth power of the temperature (§33.3), and the whole spectrum at one temperature follows from that at another (§33.4). Their premises are the two laws of heat and the pressure of radiation. They leave one function of one variable unknown.
+Two theorems on heat radiation came before any quantum. The total energy goes as the fourth power of the temperature (§33.3), and the whole spectrum at one temperature follows from that at another (§33.4). Their premises are the two laws of heat and the pressure of radiation, and for the second also Doppler's principle at a moving mirror. They leave one function of one variable unknown.
 
 Planck's law (34.242) gives that function. As a formula it is a law of measurement, with two constants, $h$ and $k$, that were taken from two readings on black bodies (§34.7). As a theorem it was, in 1911, in the state that part 1 describes. §39.8 gives what can be said without the contradiction. Write $\eta$ for the energy of a resonator of frequency $\nu$, and $Y$ for its mean value at the temperature $T$. Then
 
@@ -2601,12 +2615,14 @@ $$
 \begin{gathered}
 \text{Planck's law for}\ Y,\\
 \text{exact at all}\ T,\\
-\text{and premises P1 to P4}\\
+\text{premises P1 to P4, and the}\\
+\text{canonical law with a weight}\\
+\text{that does not depend on}\ T\\
 \Longrightarrow\ \eta\in\{0,\ h\nu,\ 2h\nu,\ \dots\}.
 \end{gathered}\tag{39.482}
 $$
 
-What stands behind the arrow is proved. What stands before it is not all measured. The readings are of the radiation. That $Y$ follows the same law is the premise P5, the proportion of part 1. And a measurement gives the law within some error and over some range, and a law known in that way does not have equal steps as a consequence (§39.8).
+What stands behind the arrow is proved. The canonical law (39.421) is itself derived in §39.8 for atoms that far outnumber the resonators. What stands before it is not all measured. The readings are of the radiation. That $Y$ follows the same law is the premise P5, the proportion of part 1. And a measurement gives the law within some error and over some range, and a law known in that way does not have equal steps as a consequence (§39.8).
 
 From the same law Einstein drew the two terms in the fluctuations of radiation, one as if light were a gas of quanta and one as waves would give (§§36.8, 36.9). The two terms follow; what they are the terms of does not. Einstein and Planck put the quantum in different places, and the calculations of Chapter 36 do not decide between them.
 
@@ -2623,13 +2639,15 @@ The questions without an answer can be listed. Each stands in a section that say
 2. What light is, so that both terms of its fluctuations are accounted for (§36.9).
 3. From which mechanics the constant $h$ follows (§§36.7, 39.8).
 4. Whether the heat theorem can be proved, and from what (§§38.2, 39.7).
-5. Why some motions inside a molecule take no heat (§28.7).
+5. Why some motions inside a molecule take no heat. Quanta give a reason for fast vibrations (§38.4); for rotation the discussion of 1911 did not settle it (§§28.7, 39.7).
 6. What the law of the heat of a real solid is; one frequency fails in the cold, and two are a fit (§§38.8, 38.9).
 7. What orders the elements (§§25.3, 32.6).
 8. What the second figure of the number of molecules is (§§37.10, 39.6).
 9. Why the world began in a state that the counting calls improbable (§31.8).
+10. What fixes the two constants of the rate of a reaction (§30.8).
+11. How a dense gas behaves (§26.4).
 
-Marie Curie made a division in the discussion of Sommerfeld's report that cuts across this list. The links that the discussions had brought out between the thermal, optical, elastic and magnetic phenomena show clearly, in these words, that they all depend on the same constituents of the atom, “éléments qui apparaissent comme périphériques” (elements that appear as peripheral). And then: “Les phénomènes radioactifs forment un monde à part” (the radioactive phenomena form a world apart).[^399-12] The alpha particles of §37.8 come from the other world. The book has used them for a count, and has not asked why radium sends them out.
+Marie Curie made a division in the discussion of Sommerfeld's report that cuts across this list. The links that the discussions had brought out between the thermal, optical, elastic and magnetic phenomena show clearly, in these words, that they all depend on the same constituents of the atom, “éléments qui apparaissent comme périphériques” (elements that appear as peripheral). And then: “Les phénomènes radioactifs forment un monde à part” (the radioactive phenomena form a world apart).[^399-12] The alpha particles of §37.8 belong to what Curie there called a world apart. The book has used them for a count, and has not asked why radium sends them out.
 
 #### 11. Some lives after 1911
 
@@ -2647,13 +2665,13 @@ The dates that follow come from reference works. Where two works differ, the tex
 
 Henri Poincaré died in Paris on 17 July 1912, after an operation, 257 days after Solvay's address.[^399-13] Friedrich Hasenöhrl, who had come to Brussels from Vienna, was killed on 7 October 1915 at Folgaria, on the Italian front.[^399-14]
 
-Ernest Solvay died at Ixelles on 26 May 1922, and Heinrich Rubens in Berlin on 17 July of the same year.[^399-15] Heike Kamerlingh Onnes received the Nobel Prize in Physics for 1913 and died in Leiden on 21 February 1926.[^399-16] Wilhelm Wien died in Munich on 30 August 1928, and Emil Warburg on 28 July 1931 at Grunau, near Bayreuth.[^399-17] Marie Curie, who received the Nobel Prize in Chemistry for 1911, died on 4 July 1934.[^399-18] Ernest Rutherford died on 19 October 1937.[^399-18]
+Ernest Solvay died at Ixelles on 26 May 1922, and Heinrich Rubens in Berlin on 17 July of the same year.[^399-15] Heike Kamerlingh Onnes received the Nobel Prize in Physics for 1913 and died in Leiden on 21 February 1926.[^399-16] Wilhelm Wien, who received the Nobel Prize in Physics for 1911, died in Munich on 30 August 1928, and Emil Warburg on 28 July 1931 at Grunau, near Bayreuth.[^399-17] Marie Curie, who received the Nobel Prize in Chemistry for 1911, died on 4 July 1934.[^399-18] Ernest Rutherford died on 19 October 1937.[^399-18]
 
 Walther Nernst received the Nobel Prize in Chemistry for 1920, became professor emeritus in 1933, and died on 18 November 1941 on the estate of Ober-Zibelle, near Muskau.[^399-19]
 
 Jean Perrin became a member of the Académie des Sciences on 11 June 1923 and received the Nobel Prize in Physics for 1926. In 1936 Perrin was under-secretary of state for scientific research in Léon Blum's government. During the war Perrin went to the United States, and died in New York on 17 April 1942. In 1948 the remains were brought to the Panthéon in Paris.[^399-20]
 
-Paul Langevin was arrested by the German occupiers in October 1940 and died in Paris in 1946.[^399-21] James Jeans died at Dorking on 16 September 1946.[^399-22] Max Planck received the Nobel Prize in Physics for 1918 and died in Göttingen on 4 October 1947.[^399-23] Marcel Brillouin died in Paris on 16 June 1948, Martin Knudsen on 27 May 1949, and Arnold Sommerfeld in Munich on 26 April 1951.[^399-24] Albert Einstein died in Princeton on 18 April 1955.[^399-25]
+Paul Langevin was arrested by the German occupiers in October 1940 and died in Paris in 1946.[^399-21] James Jeans died at Dorking on 16 September 1946.[^399-22] Max Planck received the Nobel Prize in Physics for 1918 and died in Göttingen on 4 October 1947.[^399-23] Marcel Brillouin died in Paris on 16 June 1948, Martin Knudsen on 27 May 1949, and Arnold Sommerfeld in Munich on 26 April 1951.[^399-24] Albert Einstein, who received the Nobel Prize in Physics for 1921, died in Princeton on 18 April 1955.[^399-25]
 
 §39.3 has told the end of Lorentz's life, and Chapter 32 that of Rayleigh.
 
@@ -2681,7 +2699,7 @@ On 4 December, 31 days after the address, the Académie des Sciences received Po
 
 Later knowledge, in one sentence: in 1913 a model of the atom was printed that uses the constant $h$ for the motion of electrons around a nucleus, and it lies outside this book.
 
-The first chapter asked whether the pressure of air follows a law of number. Robert Boyle used a glass tube too tall for a chamber on a pair of stairs, and in the book of 1662 would “not venture to determine whether or no the intimated Theory will hold universally and precisely” (§1.4).[^399-28] Boyle called the cause the spring of the air. With the results of the chapters in between, the spring can be written as a number of impacts, each with its push.
+The first chapter asked whether the pressure of air follows a law of number. Robert Boyle had a glass tube so tall that it could not conveniently be used in a chamber, used it on a pair of stairs, and in the book of 1662 would “not venture to determine whether or no the intimated Theory will hold universally and precisely” (§1.4).[^399-28] Boyle called the cause the spring of the air. With the results of the chapters in between, the spring can be written as a number of impacts, each with its push.
 
 *Premises.* An ideal gas of $N$ molecules of mass $m$ in the volume $V$, all directions equally likely, and one speed $u$ for all (§20.6); the mean energy of motion $\mu=\tfrac12mu^2=\tfrac32RT/N$, from (34.423). By (20.304) the molecules strike one wall $Nu/4h$ times in unit time, where $h$ is the depth of the vessel, since $\int_0^{\pi/2}\cos\vartheta\sin\vartheta\,d\vartheta=\tfrac12$. By (20.306) they bring to it the momentum $Nmu^2/3h$ in unit time. Divide the first by the area of the wall and the second by the first. The number of impacts $Z$ on unit area in unit time, and the mean momentum $j$ of one impact ($mu$ is mass times speed), are
 
@@ -2717,7 +2735,7 @@ With mercury of density 13.6, a fall of 981 cm/s² and the modern inch of 2.54 c
 
 The agreement is no test of the theory. The volume 22 400 cm³ was itself measured under a pressure of 760 mm of mercury, which is 29.92 inches, so the calculation returns what was put in. It shows something else. The number $N$ has dropped out of (39.484). With 60 in place of 67 the impacts are $3.25\cdot10^{23}$, with 75 they are $4.06\cdot10^{23}$; each push is larger or smaller in the inverse ratio, and the column of mercury is the same. If the speeds are spread as in §22.1, $Z$ is 8 percent smaller, $j$ is larger in the inverse ratio, and $p$ again does not change.
 
-So the pressure of thin air follows a law of number, as a theorem on a model and as a law of measurement, and air pressed to a sixteenth of its volume departs from it by 1.22 percent (§14.7). The mercury in Boyle's tube measured the product of two numbers, the impacts and the push of each. It could not give either of them alone. That took the grains, the light and the alpha particles of the later chapters, and in 1911 their values for the number of molecules ran from 60 to 75, times $10^{22}$.
+So the pressure of thin air follows a law of number, as a theorem on a model and as a law of measurement, and for air, from one meter of mercury to a sixteenth of the volume, Regnault's halvings joined by calculation give a departure of 1.22 percent (§14.7). The mercury in Boyle's tube measured the product of two numbers, the impacts and the push of each. It could not give either of them alone. That took the grains, the light and the alpha particles of the later chapters, and in 1911 their values for the number of molecules ran from 60 to 75, times $10^{22}$.
 
 ## Symbols used in individual sections
 
@@ -2738,7 +2756,12 @@ A letter can change its meaning from one section to another, and within a sectio
 | $c'$ | A length set by the duration of a collision (§39.3); the print writes it $c$, the letter of the speed of light |
 | $\sigma$ | Decrement of damping (§§39.2, 39.5); constant of the total radiation (§39.4); area of scattering (§39.3); standard deviation (§39.6); departure of an energy from its mean (§39.7) |
 | $\varepsilon$ | $h\nu$ (§§39.2, 39.5, 39.8); twice the mean energy of a square (§39.3); departure of an energy from its mean (§39.7) |
-| $u$ | Density of radiation per frequency (§§39.2, 39.8 and others); in §39.9 the speed of a molecule |
+| $u$ | Density of radiation per frequency (§§39.2, 39.8 and others); in (39.422) the total density; in §39.9 the speed of a molecule |
+| $\xi$ | Energy in one half of a volume (§39.5); root of the mean square displacement (§39.6); energy of an atom (§39.8) |
+| $g$ | Edge of the box in the letters of the print (§39.3); slope of a concentration (§39.6); a function $g(u)$ of the heat and the acceleration of gravity (§39.7); size of a point weight (§39.8) |
+| $q$ | Coordinate of the field (§39.3); ratio of two intensities (§39.4); electric moment (§39.5); number of particles counted (§39.6); constant of a rotating sphere (§39.7); $\alpha h'\nu$ (§39.8) |
+| $\mu$ | Mass of one vibration (§39.3); the weight as a measure (§39.8); mean energy of motion of a molecule (§39.9) |
+| $\alpha$ | A direction cosine (§39.3); name of the particles from radium (§§39.4, 39.6); a factor on the fields (§39.5); a ratio of frequencies and a departure of an energy (§39.7); $1/kT$ (§39.8) |
 | $C$ | Heat of one gram-atom; a number (§39.3); a constant (§§39.4, 39.8); in §39.9 the sans-serif $\mathsf C$ is a statement |
 
 ### §39.1
@@ -2753,7 +2776,7 @@ A letter can change its meaning from one section to another, and within a sectio
 |---|---|
 | $\nu$, $T$, $c$, $h$, $k$ | Frequency (1/s); temperature; speed of light (cm/s); Planck's constants (erg s, erg/K) |
 | $\varepsilon$, $\lambda$ | $h\nu$, the element of energy (erg); wavelength (µm) |
-| $U$, $\bar U$, $U_1$ | Energy of one linear oscillator, and its mean (erg) |
+| $U$, $\bar U$ | Energy of one linear oscillator, and its mean (erg) |
 | $n$, $\varrho$, $\bar n$, $\bar\varrho$ | Whole number of elements; rest, from 0 up to $\varepsilon$ (erg); their means |
 | $a$, $\tau$ | Energy that one oscillator absorbs in unit time (erg/s); $\varepsilon/a$, the time to absorb one element (s) |
 | $t$, $dt$ | Time and element of time (s) |
@@ -2882,6 +2905,7 @@ The values of $e$, $m$, $c$, $h$ and $k$ in parts 4 and 11 are those of today, n
 | Symbols | Meaning in this section |
 |---|---|
 | $T$, $\nu$, $h$, $k$, $\beta$, $\theta$ | Temperature; frequency (1/s); Planck's constants; $h/k$; $h\nu/k=\beta\nu$ |
+| $c$, $c'$ | In part 10: the two constants of Hasenöhrl's term $c/(e^{c'/T}-1)$, the print's letters; this $c$ is not the speed of light |
 | $C$, $C_v$, $C_p$, $g(u)$, $u$ | Heat of one gram-atom (cal/K), at fixed volume and at fixed pressure; $u^2e^u/(e^u-1)^2$ and its argument |
 | $R$, $N$, $n$ | Gas constant (1.985 cal/K); atoms in one gram-atom; number of gram-atoms, and in a sum a whole number |
 | $A$ | In (39.361) a constant of one substance (1/cal); in parts 3 and 7 the greatest work of a reaction (cal) |
@@ -2915,7 +2939,11 @@ The values of $e$, $m$, $c$, $h$ and $k$ in parts 4 and 11 are those of today, n
 | $\alpha$, $\Phi$, $\Phi_\nu$, $\mu$, $C$ | $1/kT$ (1/erg); integral of the weight with $e^{-\alpha\eta}$; the same at the frequency $\nu$; the weight as a measure; a constant |
 | $u_\nu$, $u$, $K$, $c$, $f$ | Density of radiation per frequency (erg s/cm³), and total (erg/cm³); $8\pi/c^3$ (s³/cm³); speed of light; a function of $\nu/T$ |
 | $h'$, $z$, $q$, $\varphi(q)$, $y(q)$ | Any constant with the dimension of an action; $\eta/h'\nu$; $\alpha h'\nu$; the integral of the weight in $z$, and the mean of $z$ |
-| $\eta_0$, $\alpha_0$, $e_0$, $\lambda$ | A chosen energy; a chosen value of $\alpha$; a lowest energy; wavelength |
+| $\eta_0$, $\alpha_0$, $\lambda$ | A chosen energy; a chosen value of $\alpha$; wavelength |
+| $e_0$, $z_0$ | A lowest energy of a resonator (erg), and $e_0/h'\nu$ (number) |
+| $t$ | In part 4: the sum of the energies of the other $n-1$ resonators (erg) |
+| $x$ | In part 3: the total energy of the resonators (erg) |
+| $\varphi(x)\,dx$, $N$, $\theta$ | In note 398-7 only: the note's letters for the weight of the resonators and for its form at large $n$ |
 | $\rho(z)$, $g$, $\delta$ | Density of weight above zero; size of the point weight at zero; width of a box in units of $h\nu$ |
 | $U$, $\bar U$, $\varrho$ | Energy of an oscillator, its mean, and the rest |
 | $f$, $K$, $L$, $E_z$, $t$ | In assumption 1 of part 9: electric moment, Planck's two constants, field along the axis, time |
@@ -2926,6 +2954,7 @@ The values of $e$, $m$, $c$, $h$ and $k$ in parts 4 and 11 are those of today, n
 | Symbols | Meaning in this section |
 |---|---|
 | $\mathsf A$, $\mathsf C$ | Two statements; $\mathsf C$ is not the heat capacity |
+| $U$ | In parts 5 and 6: Clausius's function of the state for a gas (§17.2) |
 | $\eta$, $Y$ | Energy of a resonator of frequency $\nu$ (erg), and its mean at the temperature $T$ (erg) |
 | $h$, $\nu$, $k$ | Planck's constant (erg s), a frequency (1/s), Boltzmann's constant (erg/K). In (39.483) $h$ is the depth of the vessel (cm) |
 | $N$, $V$, $m$ | Molecules in one gram-molecule; volume of one gram-molecule (cm³); mass of one molecule (g) |
@@ -2949,7 +2978,7 @@ The values of $e$, $m$, $c$, $h$ and $k$ in parts 4 and 11 are those of today, n
 
 - **Dates.** The volume of 1912 dates Solvay's address of 30 October and the final address of 3 November, and gives the days of the sessions on its title page. No printed date was found for a report or a discussion.
 - **The record of the discussions.** No document was found that says who wrote down, translated or revised them. The same holds for the original language of the speeches and reports.
-- **Pages of the volume.** The report of Sommerfeld and its discussion, pp. 313–392, were read in part. Pages 313–320, 325, 327–329, 345, 362, 363, 367, 368, 372–377, 381–383, 385, 387 and 391 were read as page images, the rest in the machine text of the scan.
+- **Pages of the volume.** The report of Sommerfeld and its discussion, pp. 313–392, were read in part. Pages 313–320, 325, 327–329, 345, 362, 363, 367, 368, 372–377, 381–383, 385, 387 and 391 were read as page images, the rest in the text that the library's scan gives.
 - **The German edition of 1914.** It was not opened.
 - **Letters.** Nernst's letter to Solvay of 26 July 1910 was not opened. Planck's letter of 11 June 1910 and Einstein's answer to the invitation are known here through later writers (§39.1). Rayleigh's letter in the volume has no date and gives no reason for the absence; the volume does not state the language of its original (§39.3).
 - **The origin of the meeting.** No document read dates the conversation of Nernst and Solvay (§39.1).
@@ -2961,6 +2990,7 @@ The values of $e$, $m$, $c$, $h$ and $k$ in parts 4 and 11 are those of today, n
 - **A reference in the discussion.** Planck refers to p. 15 of a report on p. 443; the pagination of the volume does not fit it (§39.5).
 - **Papers cited in the prints and not opened for this chapter.** H. A. Lorentz, *Physikalische Zeitschrift* 11 (1910), p. 1248 (§39.2); A. Einstein and L. Hopf, *Annalen der Physik* 33 (1910), p. 1105, S. B. McLaren, *Philosophical Magazine* 21 (1911), p. 15, and Rayleigh's paper of 1900, *Philosophical Magazine* 49, p. 118 (§39.3); the works compared in Warburg's report (§39.4); the calculations of other authors that Planck's report cites (§39.5); E. v. Meyer, *Journal für praktische Chemie* 83 (1911), p. 182 (§39.1).
 - **Perrin's source.** The paper of Léon Brillouin on diffusion was not opened (§39.6).
+- **Ehrenfest and Poincaré.** Whether Poincaré knew Ehrenfest's paper of 1911 when writing is not known. A search of the text that the scan of the memoir of January 1912 gives found no mention of Ehrenfest (§39.8).
 
 - **The last pages of the volume.** The general conclusions carry no date, and the print does not say whose remark Marcel Brillouin answers on p. 453. No summary by the chairman was found on p. 451 or after it (§39.9).
 - **Lives.** The reference works differ on the place of Marie Curie's death, on the date of Perrin's journey to the United States and the day of the ceremony of 1948, on the day of Langevin's death and on the place of Knudsen's (§39.9).
@@ -3050,7 +3080,7 @@ Integrate by parts. The term $z\operatorname{erfc}z$ vanishes at both ends, and 
 $$
 q^3y\approx\frac{\Gamma(m+2)}{g\,q^{m-1}} .
 $$
-The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2$ the integrand is $6/(gq)$, and each factor 10 in $q$ adds $6\ln10/g=13.8/g$. This agrees with the condition of §39.8, that $\int_0^1\rho\,z^{-3}dz$ be finite. With $g=0$ one has $y\approx(m+1)/q$ at large $q$, and the integral is infinite for every $m$.
+The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2$ the integrand is $6/(gq)$, and each factor 10 in $q$ adds $6\ln10/g=13.8/g$. For $m\ge0$ this agrees with the condition of §39.8, that $\int_0^1\rho\,z^{-3}dz$ be finite. With $g=0$ one has $y\approx(m+1)/q$ at large $q$, and the integral is infinite for every $m$.
 
 **Solution 39.9.** (a) One cubic centimeter holds $N/V=2.99\cdot10^{19}$ molecules, each with $\mu=5.08\cdot10^{-14}$ erg. So $p=RT/V=1.013\cdot10^6$ dyn/cm², and $p$ divided by $13.6\cdot981\cdot2.54$ is 29.9 inches. The number $N$ drops out: it multiplies the number of molecules and divides the energy of each, because $R$ belongs to the gram-molecule and not to the molecule. So a pressure cannot give $N$.
 (b) Now $p=(N/V)\,kT=1.099\cdot10^6$ dyn/cm², or 32.4 inches. The ratio to (a) is $Nk/R=1.085$. Here $N$ does not drop out, since $k$ was found without a gas. The 8.5 percent are the distance between Perrin's $67\cdot10^{22}$ and the number that radiation gives, $R/k=61.7\cdot10^{22}$ (§34.8). They measure the disagreement of two counts, not a property of the air.
@@ -3058,13 +3088,13 @@ The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2
 [^390-1]: Type D. H.-A. Lorentz, “Discours d'ouverture”, in *La théorie du rayonnement et les quanta. Rapports et discussions de la réunion tenue à Bruxelles, du 30 octobre au 3 novembre 1911*, edited by P. Langevin and M. de Broglie, [Paris, Gauthier-Villars, 1912](https://archive.org/details/lathoriedurayo00inst), pp. 6–9; the quotations are on pp. 6–7. The list of members is on the page “Conseil de physique” before p. 1.
 [^390-2]: Type D. The same speech, pp. 7 and 8.
 
-[^391-1]: Type D, secondary (a copy of the letter). Planck to Nernst, 11 June 1910, as quoted by G. Bacciagaluppi and A. Valentini, [*Quantum Theory at the Crossroads*](https://arxiv.org/abs/quant-ph/0609184), chapter 1 (page 23 of the file), from J. Pelseneer's copy, p. 7. That Planck would take part is from the same book.
+[^391-1]: Type D, secondary (a copy of the letter). Planck to Nernst, 11 June 1910, as quoted by G. Bacciagaluppi and A. Valentini, [*Quantum Theory at the Crossroads*](https://arxiv.org/abs/quant-ph/0609184), chapter 1 (page 23 of the file), from J. Pelseneer's copy, p. 7. That Planck would take part is from the same book. The statement on the origin of the idea is on page 22 of the file.
 [^391-2]: Type D, secondary (French translation). The same letter, as quoted by P. Marage and G. Wallenborn, [on the history of the Solvay councils](https://pierre.marage.web.ulb.be/Conseils%20Solvay%20-%20Hist.%20Sc.%20Bq.pdf), note 10, from Pelseneer, pp. 2–3.
-[^391-3]: Type H, secondary. Reference article on Ernest Solvay of the Solvay Science Project of the Université libre de Bruxelles, after the *Nouvelle biographie nationale*; for the institute see also Rutherford, as in note 10.
-[^391-4]: Type H, secondary. F. A. Berends and F. Lambert, “Einstein's witches' sabbath”, [*Europhysics News* 42/5](https://www.europhysicsnews.org/articles/epn/pdf/2011/05/epn2011425p15.pdf), 2011, pp. 15–17; the exhibit on the origins of the councils in the digital library of the Université libre de Bruxelles, for the house of Goldschmidt. The letter of 26 July 1910 was not opened.
-[^391-5]: Type D, secondary. E. Solvay, invitation dated Brussels, 15 June 1911, read in a [transcription of the copy sent to Poincaré](https://www.numericana.com/fame/invitation.htm) and in an extract of a second transcription; the exhibit of note 4 gives 9 June.
+[^391-3]: Type H, secondary. “Ernest Solvay”, article of the Solvay Science Project of the Université libre de Bruxelles, at thesolvayscienceproject.be/esolvay, after A. Wirtz-Cordier in the *Nouvelle biographie nationale*, vol. 3, 1994, pp. 304–312; the address did not answer a direct request on 22 December 2026, and the text of the article was read through a search service. For the institute see also Rutherford, as in note 10.
+[^391-4]: Type H, secondary. F. A. Berends and F. Lambert, “Einstein's witches' sabbath”, [*Europhysics News* 42/5](https://www.europhysicsnews.org/articles/epn/pdf/2011/05/epn2011425p15.pdf), 2011, pp. 15–17; for the house of Goldschmidt, the exhibit “Un terrain neutre” of the digital library of the Université libre de Bruxelles, whose site did not answer at the last check. The letter of 26 July 1910 was not opened.
+[^391-5]: Type D, secondary. E. Solvay, invitation dated Brussels, 15 June 1911, read in a [transcription of the copy sent to Poincaré](https://www.numericana.com/fame/invitation.htm) and in an extract of a second transcription; an exhibit of the digital library of note 4 gives 9 June.
 [^391-6]: Type D, secondary. The invitation, as in note 5.
-[^391-7]: Type D, secondary (French translation). F. Lambert and F. Berends, [*Vous avez dit : sabbat de sorcières ?*](https://api.pageplace.de/preview/DT0400.9782759824045_A42783876/preview-9782759824045_A42783876.pdf), Paris, EDP, 2019, chapter 1, note 24. The German text was not obtained.
+[^391-7]: Type D, secondary (French translation). F. Lambert and F. Berends, [*Vous avez dit : sabbat de sorcières ?*](https://api.pageplace.de/preview/DT0400.9782759824045_A42783876/preview-9782759824045_A42783876.pdf), Paris, EDP, 2019, chapter 1, note 24; for those who declined, the same chapter. The German text was not obtained.
 [^391-8]: Type D. “Conseil de physique”, unnumbered page before p. 1 of [*La théorie du rayonnement et les quanta*](https://archive.org/details/lathoriedurayo00inst), Paris, Gauthier-Villars, 1912.
 [^391-9]: Type H, secondary. Berends and Lambert, as in note 4.
 [^391-10]: Type D. E. Rutherford, “Conference on the Theory of Radiation”, [*Nature* 88](https://archive.org/details/sim_nature-uk_1911-11-16_88_2194), 16 November 1911, pp. 82–83; the list, the hotel and Goldschmidt are on p. 82.
@@ -3139,8 +3169,8 @@ The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2
 [^393-33]: Type D. Discussion of Jeans's report, pp. 74–75.
 [^393-34]: Type D. P. 75.
 [^393-35]: Type D. Pp. 76–77.
-[^393-36]: Type D. P. 77.
-[^393-37]: Type D. P. 76.
+[^393-36]: Type D. P. 76.
+[^393-37]: Type D. P. 77.
 
 
 
@@ -3161,6 +3191,8 @@ The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2
 [^394-15]: Type D. Rubens, p. 91.
 [^394-16]: Type D. Discussion of Warburg's report, p. 86.
 [^394-17]: Type D. Warburg, p. 85.
+[^394-18]: Type D. Rubens, pp. 90–91.
+[^394-19]: Type D. Discussion of Rubens's report, p. 92.
 
 
 
@@ -3179,7 +3211,7 @@ The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2
 [^395-13]: Type D. Same, Einstein pp. 438–439 and Lorentz pp. 439–440.
 [^395-14]: Type D. Same, Einstein pp. 440–441 and Poincaré pp. 441 and 442.
 [^395-15]: Type D. Same, Einstein, [pp. 442–443](https://archive.org/details/lathoriedurayo00inst/page/n457). The passage follows Wien's remark on p. 442 that for radiation the relation between entropy and probability can be set up only by considering the emitting atoms.
-[^395-16]: Type D. Same, Planck pp. 443–444 and Lorentz p. 444. Planck refers to p. 15 of a report; the pagination of the volume does not fit, and the reference is left as printed.
+[^395-16]: Type D. Same, Planck pp. 443–444, Lorentz p. 444, Langevin pp. 444–445 and Poincaré p. 445. Planck refers to p. 15 of a report; the pagination of the volume does not fit, and the reference is left as printed.
 [^395-17]: Type D. Discussion of Planck's report, pp. 116–118: Poincaré and Planck pp. 116–117, Lorentz pp. 117–118, Planck p. 118. Poincaré's notes are the footnotes of pp. 117 and 118.
 [^395-18]: Type D. Same, Poincaré and Planck, [p. 120](https://archive.org/details/lathoriedurayo00inst/page/n135).
 [^395-19]: Type D. Same, Lorentz and Langevin, p. 121.
@@ -3188,7 +3220,7 @@ The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2
 [^395-22]: Type D. Same, Nernst and Planck, [p. 129](https://archive.org/details/lathoriedurayo00inst/page/n144).
 [^395-23]: Type D. Same, Kamerlingh Onnes, pp. 129–130.
 [^395-24]: Type D. Same, Lorentz pp. 130–131, Planck p. 131. Lorentz's question of p. 130, how the equations of the electron theory are to be changed, is answered by Planck on the same page and is not treated here.
-[^395-25]: Type D. Same, Sommerfeld p. 129, Kamerlingh Onnes p. 130, Wien p. 131. Sommerfeld's own report in the same volume, to which the remark refers, was not opened for this section.
+[^395-25]: Type D. Same, Einstein p. 129, Sommerfeld p. 129, Kamerlingh Onnes p. 130, Wien p. 131. Sommerfeld's own report in the same volume, to which the remark refers, was not opened for this section.
 
 
 
@@ -3200,19 +3232,19 @@ The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2
 [^396-6]: Type D. The report, pp. 245–246, §52.
 [^396-7]: Type D. The report, pp. 246–248, §53. The powers and the value 64 with 1,44 cm·K are this book's computation. The report writes the two values of the second constant without units. For Warburg's constants see §39.4.
 [^396-8]: Type D. The report, pp. 226–227, §42.
-[^396-9]: Type D. J. Perrin, “Mouvement brownien et réalité moléculaire”, [*Annales de chimie et de physique* (8) 18](https://gallica.bnf.fr/ark:/12148/bpt6k96034900), 1909, table on p. 111. Type R: §37.10, part 5.
+[^396-9]: Type D. J. Perrin, “Mouvement brownien et réalité moléculaire”, [*Annales de chimie et de physique* (8) 18](https://gallica.bnf.fr/ark:/12148/bpt6k96034900), 1909, table on p. 111. See §37.10, part 5.
 [^396-10]: Type D. The memoir of 1909, p. 111; the report, p. 162, footnote, and the discussion, p. 251.
-[^396-11]: Type D. The report, pp. 212 (sugar) and 248 (Planck). Type R: §37.10, part 5.
+[^396-11]: Type D. The report, pp. 212 (sugar) and 248 (Planck). See §37.10, part 5.
 [^396-12]: Type D. The report, pp. 221–223, §41. The formula is printed there with $RT/N$; the names of the experimenters are on pp. 221–222.
 [^396-13]: Type D. The report, pp. 224–227, §42.
 [^396-14]: Type D. The report, pp. 238–240. Millikan's method is in §37.10.
 [^396-15]: Type D. The report, p. 242 (count), pp. 243–245, §50. The three quotients are this book's, with $3.156\cdot10^7$ seconds in a year.
-[^396-16]: Type D. The report, p. 245, §51. Type R: §37.8 and §37.10.
+[^396-16]: Type D. The report, p. 245, §51. See §37.8 and §37.10.
 [^396-17]: Type D. The report, pp. 188, 207 and 248.
 [^396-18]: Type D. The report, p. 248, §54. The formulas inside the quotation are set in mathematical type.
 [^396-19]: Type D. The report, p. 249.
 [^396-20]: Type D. The report, p. 206, table of seven series; p. 207 on series VII. The ratio is this book's.
-[^396-21]: Type D. The report, pp. 242–246 (count), 188 and 206 (grains), 228 and 239–240 (drops). The list of shared inputs is this book's. Type R: §37.8 and §37.10.
+[^396-21]: Type D. The report, pp. 242–246 (count), 188 and 206 (grains), 228 and 239–240 (drops). The list of shared inputs is this book's. See §37.8 and §37.10.
 [^396-22]: Type D. The report, pp. 212 and 214. The members of the council are listed before p. 1 of the volume.
 [^396-23]: Type D. The report, pp. 212–215, §37.
 [^396-24]: Type D. The report, p. 213, with the footnote that runs on to p. 214.
@@ -3245,7 +3277,7 @@ The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2
 [^397-19]: Type D. Einstein, pp. 413–416; the two neighboring atoms are on pp. 415–416.
 [^397-20]: Type D. Einstein, p. 416.
 [^397-21]: Type D. Nernst, pp. 276–277.
-[^397-22]: Type D. Nernst, p. 278.
+[^397-22]: Type D. Nernst, pp. 278–279.
 [^397-23]: Type D. Discussion of Nernst's report, p. 294.
 [^397-24]: Type D. Discussion of Nernst's report, pp. 297–298.
 [^397-25]: Type D. Discussion of Nernst's report, p. 298 (Wien) and p. 299 (Einstein).
@@ -3266,10 +3298,11 @@ The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2
 [^397-40]: Type D. Einstein, pp. 428–429.
 [^397-41]: Type D. Einstein, pp. 429–431; the quoted words are on p. 431.
 [^397-42]: Type D. Discussion of Einstein's report, pp. 446–447.
-[^397-43]: Type D. Discussion of Einstein's report, p. 449.
+[^397-43]: Type D. Discussion of Einstein's report, pp. 449–450.
 [^397-44]: Type D. Discussion of Einstein's report, p. 450.
 [^397-45]: Type D. Discussion of Einstein's report, p. 436.
 [^397-46]: Type D. Nernst, p. 283; Einstein, pp. 412–413.
+[^397-47]: Type D. Discussion of Einstein's report, pp. 447–449; the derivation is in a footnote by Hasenöhrl on p. 448.
 
 
 
@@ -3312,6 +3345,8 @@ The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2
 [^398-19]: Type D. Same, [p. 653](https://archive.org/details/sim_annalen-der-physik_1912_37_4/page/n56).
 
 [^398-20]: Type D. Conclusions générales, footnote signed “Note de M. Poincaré”, [p. 453](https://archive.org/details/lathoriedurayo00inst/page/n468).
+
+[^398-21]: Type D. P. Ehrenfest, “Welche Züge der Lichtquantenhypothese spielen in der Theorie der Wärmestrahlung eine wesentliche Rolle?”, *Annalen der Physik* (4) 36, 1911, pp. 91–118, received 8 July (p. 118), in the [issue of 3 October](https://archive.org/details/sim_annalen-der-physik_1911_36_11/page/n0). The premises are on pp. 91–93, the point at zero and the fall of the second order in [§9, p. 103](https://archive.org/details/sim_annalen-der-physik_1911_36_11/page/n114), the third example on p. 109, and the summary of the results on [pp. 109–110](https://archive.org/details/sim_annalen-der-physik_1911_36_11/page/n120).
 
 
 
@@ -3365,9 +3400,9 @@ The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2
 
 [^399-25]: Type H. [Facts of the prize in physics for 1921](https://www.nobelprize.org/prizes/physics/1921/einstein/facts/), nobelprize.org.
 
-[^399-26]: Type D. H. Kamerlingh Onnes, “Further Experiments with Liquid Helium. G. On the Electrical Resistance of Pure Metals, etc. VI. On the Sudden Change in the Rate at which the Resistance of Mercury Disappears”, *Proceedings of the Section of Sciences*, Koninklijke Akademie van Wetenschappen te Amsterdam, vol. 14, part 2, pp. 818–821, “Communicated in the meeting of November 25, 1911”; the values on [p. 820](https://archive.org/details/p2proceedingsofs14akad/page/n271), the question of Langevin on [p. 821](https://archive.org/details/p2proceedingsofs14akad/page/n272). The ratio is this book's.
+[^399-26]: Type D. H. Kamerlingh Onnes, “Further Experiments with Liquid Helium. G. On the Electrical Resistance of Pure Metals, etc. VI. On the Sudden Change in the Rate at which the Resistance of Mercury Disappears”, *Proceedings of the Section of Sciences*, Koninklijke Akademie van Wetenschappen te Amsterdam, vol. 14, part 2, pp. 818–821, “Communicated in the meeting of November 25, 1911”; the figure on [p. 820](https://archive.org/details/p2proceedingsofs14akad/page/n271), the quoted sentence and the question of Langevin on [p. 821](https://archive.org/details/p2proceedingsofs14akad/page/n272). The ratio is this book's.
 
-[^399-27]: Type R. *Atomes et électrons*, the volume of the third council, Paris, Gauthier-Villars, 1923: “fondé par Ernest Solvay, le 1er mai 1912”; read in the machine-made text of the [copy of the institutes](https://solvayinstitutes.be/wp-content/uploads/2025/10/Proceedings-Physics-1921.pdf).
+[^399-27]: Type R. *Atomes et électrons*, the volume of the third council, Paris, Gauthier-Villars, 1923: “fondé par Ernest Solvay, le 1er mai 1912”; read in the text that the scan gives, in the [copy of the institutes](https://solvayinstitutes.be/wp-content/uploads/2025/10/Proceedings-Physics-1921.pdf).
 
 [^399-28]: Type D. R. Boyle, *A Defence of the Doctrine touching the Spring and Weight Of the Air*, London, 1662, [p. 62](https://archive.org/details/bim_early-english-books-1641-1700_a-defence-of-the-doctrin_boyle-robert_1662/page/n75) for the reserve, pp. 60–61 for the tube on the stairs and the height 29⅛ inches; see §1.4.
 

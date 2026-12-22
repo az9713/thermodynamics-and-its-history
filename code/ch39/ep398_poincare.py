@@ -1,6 +1,7 @@
 """Section 39.8: every number and every "only", "cannot" of the text, checked by example.
 Units: energies of one resonator in h'nu (e), q = alpha h' nu. Writes no file."""
-from math import exp, expm1, log, pi
+from datetime import date
+from math import comb, exp, expm1, log, pi
 import numpy as np
 from scipy.integrate import quad
 from scipy.special import gamma, gammainc
@@ -152,4 +153,33 @@ assert near(3 * J / (4 * pi), 8 * pi * h * nu**3 / c**3 / expm1(xx), 1e-12)
 S = lambda Ub: (Ub + 0.5) * log(Ub + 0.5) - (Ub - 0.5) * log(Ub - 0.5)   # per k, Ub in eps
 Ub = mean(x)
 assert near((S(Ub + 1e-6) - S(Ub - 1e-6)) / 2e-6, x, 1e-6)
+# 8. Part 4 with n resonators kept: points at 0, 1, 2, ... (energies in eps), p atoms, H/p = 1 fixed.
+#    Exact marginal of one resonator: sum over the others' total t (n-1 ways-count) of (1-(e+t)/H)^(p-1).
+
+
+def y_exact_n(n, p, X=1.0):
+    H = p * X
+    top = int(H - 1e-9) if H < 80 else 80          # terms above 80 are below exp(-78)
+    s = np.arange(top + 1)                          # s = e + t, total of the n resonators
+    ways = np.array([comb(int(v) + n - 1, n - 1) for v in s], dtype=float)
+    lw = (p - 1) * np.log1p(-s / H)
+    w = ways * np.exp(lw)
+    return float((s * w).sum() / w.sum()) / n       # by symmetry each holds 1/n of the total
+
+
+for n in (2, 3):
+    errs_n = [abs(y_exact_n(n, p) - planck(1.0)) for p in (10, 100, 10000)]
+    assert errs_n[0] > errs_n[1] > errs_n[2] and errs_n[2] < 1e-3
+    assert near(1 - n * y_exact_n(n, 10000) / 10000, 1.0, 1e-3)      # atoms' mean tends to 1/alpha
+    print("n=%d, p=10, 100, 10000: errors against Planck %.4f %.5f %.7f" % ((n,) + tuple(errs_n)))
+assert near(y_exact_n(1, 100), y_exact_points(100, 1.0), 1e-12)
+# The domination: (1 - a s/p)^(p-1) <= exp(-3 a s/4) for p >= 4 and 0 <= s < p/a.
+for p in (4, 5, 17, 1000):
+    s = np.linspace(0, p, 2000, endpoint=False)
+    assert np.all((1 - s / p) ** (p - 1) <= np.exp(-0.75 * s) * (1 + 1e-12))
+
+# 9. Ehrenfest, July 1911 (dates and the third example, p. 109).
+assert (date(1911, 10, 30) - date(1911, 10, 3)).days == 27           # issue out before the council
+yIII = lambda q: (exp(-q) + exp(-q) * (1 / q + 1 / q**2)) / (1 + exp(-q) + exp(-q) / q)
+assert near(1e-3 * yIII(1e-3), 1, 0.01) and near(yIII(400) / planck(400), 1, 0.01)   # like Planck at both ends
 print("PASS")

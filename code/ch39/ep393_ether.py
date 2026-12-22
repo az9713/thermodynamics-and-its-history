@@ -280,6 +280,24 @@ assert exp(-t1 / fast) <= delta * 1.0000001
 assert 1 - exp(-t2 / slow) <= delta
 assert abs(fast - 6.5e-4) < 1e-5 and slow == 18000.0
 assert abs(400e6 * 3.156e7 - 1.26e16) < 0.01e16
+# the two shares differ by at most delta at the two bounds; between them they differ by more
+diff = lambda t0_: exp(-t1 / t0_) - exp(-t2 / t0_)
+assert diff(fast) <= delta and diff(slow) <= delta
+assert diff(1.05 * fast) > delta and diff(0.99 * 99.5 * t2) > delta
+lo, hi = t2, 200 * t2                                  # exact upper bound
+for _ in range(100):
+    mid = (lo + hi) / 2
+    lo, hi = (mid, hi) if diff(mid) > delta else (lo, mid)
+assert abs(lo / t2 - 99.5) < 0.05
+# with the part (2 sigma tau / 3c) int h nu u dnu added to (39.132), the pushes equal 2 Gamma tau kT
+# frequency by frequency (units sigma = tau = c = h = kT = 1, so x = nu)
+u_P = lambda v: 8 * pi * v**3 / expm1(v)
+for v in (0.05, 0.5, 1.0, 3.0, 10.0):
+    du = (u_P(v * (1 + 1e-6)) - u_P(v * (1 - 1e-6))) / (2e-6 * v)
+    friction = u_P(v) - v / 3 * du                     # integrand of (39.129)
+    waves = 2 * pi**2 / 3 * (u_P(v) / (2 * pi))**2 / (2 * pi * v)**2 * 2 * pi  # integrand of (39.132)
+    quanta = 2 / 3 * v * u_P(v)
+    close(waves + quanta, 2 * friction, 1e-6)
 
 # ---- part 6: Jeans ----
 for r_ in (0.001, 0.01, 0.1):

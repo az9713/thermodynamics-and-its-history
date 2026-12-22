@@ -45,6 +45,8 @@ near(t(math.log1p(2e8), 1e8), 1.0)
 lam, T = 5.89e-5, 1500.0
 nuNa = c / lam
 x = h * nuNa / (k * T)
+xr = 6.626e-27 * 5.09e14 / (1.381e-16 * T)        # with the rounded values that the text lists
+assert f"{xr:.2f}" == "16.28" and f"{math.exp(16.28):.2e}" == "1.18e+07"
 sigma = 4 * math.pi**2 * e_el**2 * nuNa / (3 * m_el * c**3)
 rate = 2 * sigma * nuNa
 near(rate, 8 * math.pi**2 * e_el**2 * nuNa**2 / (3 * m_el * c**3))
@@ -100,6 +102,35 @@ near(dist[2], 0.2069, 1e-3)
 print(f"February: P0={dist[0]:.4f} P1={dist[1]:.4f} P2={dist[2]:.4f} "
       f"P(1,1)={dist[1]**2:.4f} P(2,0)={dist[2] * dist[0]:.4f}")
 assert abs(dist[1]**2 - dist[2] * dist[0]) > 0.1
+assert f"{dist[1]**2:.4f} {dist[2] * dist[0]:.4f}" == "0.2544 0.0542"
+
+
+def law(s):
+    """law of n = 0, 1, 2 at the phase s"""
+    d = [1.0]
+    for j in range(40):
+        p = math.exp(-X * (s + j))
+        d = [(d[n] if n < len(d) else 0) * (1 - p) + (d[n - 1] * p if n else 0)
+             for n in range(min(len(d) + 1, 4))]
+    return d[:3]
+
+
+# fixed difference k/S of the two rests, ordered states (1,1) and (2,0)
+phases = [law((i + 0.5) / S) for i in range(S)]
+pairs = [(sum(phases[i][1] * phases[(i + d) % S][1] for i in range(S)) / S,
+          sum(phases[i][2] * phases[(i + d) % S][0] for i in range(S)) / S)
+         for d in range(0, S, 2)]
+for i, lo, hi in ((0, "0.253", "0.256"), (1, "0.040", "0.061")):
+    values = [p[i] for p in pairs]
+    assert (f"{min(values):.3f}", f"{max(values):.3f}") == (lo, hi), (min(values), max(values))
+assert min(p[0] for p in pairs) > max(p[1] for p in pairs)
+
+# the count (34.241) and the form printed in the report
+count_1900 = lambda N_, P_: math.comb(N_ + P_ - 1, P_)
+printed_12 = lambda N_, P_: math.comb(N_ + P_, P_)
+assert (count_1900(2, 1), printed_12(2, 1)) == (2, 3)
+for N_, P_ in ((2, 1), (5, 7), (40, 12)):
+    near(printed_12(N_, P_) / count_1900(N_, P_), (N_ + P_) / N_)
 
 # 5. heats: (13) and (18) differ by a constant
 E13 = lambda T_: 1 / math.expm1(1 / T_)

@@ -22,7 +22,7 @@ Planck and Nernst portraits: ch30/img/planck-duhrkoop-1910.jpg, nernst-perscheid
 
 | File (pixels) | What it shows | Maker (death year), year | Source | Ground for public domain | Caption |
 |---|---|---|---|---|---|
-| planck-1911-vdpg-p145.jpg (984 × 1600) | Verh. D. Phys. Ges. 13, p. 145: eqs. 17-19 and “Restenergie”; last line continues on p. 146; Google watermark cut off | M. Planck (1947), 1911 | [verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-13, image n162](https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-13/page/n162) | PD by age | Planck’s paper of February 1911: an oscillator keeps the energy hν/2 at absolute zero. |
+| planck-1911-vdpg-p145.jpg (984 × 1600) | Verh. D. Phys. Ges. 13, p. 145: eqs. 17-19 and “Restenergie”; last line continues on p. 146; Google watermark cut off | M. Planck (1947), 1911 | [verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-13, image n162](https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-13/page/n162) | PD by age | Planck’s paper of February 1911: on the average an oscillator keeps the energy hν/2 at absolute zero. |
 | planck-1911-sitzber-p725.jpg (1060 × 1600) | Sitzungsberichte 1911, p. 725: figure of energy against time | M. Planck (1947), 1911 | [sitzungsberichte1911deutsch, image n20](https://archive.org/details/sitzungsberichte1911deutsch/page/n20) | PD by age | Planck’s figure of July 1911: an oscillator gains energy steadily and emits at random moments. |
 
 ## 39.3
@@ -31,9 +31,9 @@ Cite ch36/img/lorentz-1898.jpg, jeans-laszlo-1924.jpg; ch32/img/rayleigh-burne-j
 
 | File (pixels) | What it shows | Maker (death year), year | Source | Ground for public domain | Caption |
 |---|---|---|---|---|---|
-| s12-p037-lorentz-eq39.jpg (971 × 1600) | Proceedings, p. 37: Lorentz, eqs. 37-39, the free electron | H. A. Lorentz (1928), 1912 | [lathoriedurayo00inst, image n52](https://archive.org/details/lathoriedurayo00inst/page/n52) | PD by age | Lorentz tests the quanta on a free electron (equations 37 to 39). |
+| s12-p037-lorentz-eq39.jpg (971 × 1600) | Proceedings, p. 37: Lorentz, eqs. 37-39, the free electron | H. A. Lorentz (1928), 1912 | [lathoriedurayo00inst, image n52](https://archive.org/details/lathoriedurayo00inst/page/n52) | PD by age | Lorentz applies the old mechanics to a free electron in radiation (equations 37 to 39). |
 | s12-p049-rayleigh-letter.jpg (1201 × 1600) | Proceedings, p. 49: Rayleigh’s letter (crop ends at a paragraph end) | Lord Rayleigh (1919), 1912 | [lathoriedurayo00inst, image n64](https://archive.org/details/lathoriedurayo00inst/page/n64) | PD by age | Lord Rayleigh’s letter to Nernst on the sharing of energy. |
-| s12-p054-jeans-squares.jpg (960 × 1600) | Proceedings, p. 54: Jeans, the number s of squared terms per particle | J. H. Jeans (1946), 1912 | [lathoriedurayo00inst, image n69](https://archive.org/details/lathoriedurayo00inst/page/n69) | PD by age | Jeans counts the squared terms of the energy: 6 for a simple solid. |
+| s12-p054-jeans-squares.jpg (960 × 1600) | Proceedings, p. 54: Jeans, the number s of squared terms per particle | J. H. Jeans (1946), 1912 | [lathoriedurayo00inst, image n69](https://archive.org/details/lathoriedurayo00inst/page/n69) | PD by age | Jeans counts the squared terms of the energy: 6 for almost every element in the solid state. |
 | s12-p067-jeans-vessels.jpg (870 × 1600) | Proceedings, p. 67: Jeans, the vessels of water with leaks | J. H. Jeans (1946), 1912 | [lathoriedurayo00inst, image n82](https://archive.org/details/lathoriedurayo00inst/page/n82) | PD by age | Jeans’s picture of the exchange of energy: vessels of water joined by pipes, some of them leaking. |
 
 ## 39.4
@@ -43,7 +43,7 @@ Cite ch34/img/warburg-pape-study-c1903.jpg.
 | File (pixels) | What it shows | Maker (death year), year | Source | Ground for public domain | Caption |
 |---|---|---|---|---|---|
 | s12-p085-warburg.jpg (1087 × 1600) | Proceedings, p. 85: Warburg’s summary of the test of Planck’s formula | E. Warburg (1931), 1912 | [lathoriedurayo00inst, image n100](https://archive.org/details/lathoriedurayo00inst/page/n100) | PD by age | Warburg sums up: the measurements do not disagree with Planck’s formula, and do not yet verify it completely. |
-| s12-p090-rubens-table.jpg (1223 × 1600) | Proceedings, p. 90: two tables of Rubens’s residual rays (crop ends before a paragraph that continues) | E. Warburg (1931); measurements of H. Rubens (1922), 1912 | [lathoriedurayo00inst, image n105](https://archive.org/details/lathoriedurayo00inst/page/n105) | PD by age | Rubens’s residual rays: observed values against the formulas of Planck, Wien and Rayleigh-Jeans. |
+| s12-p090-rubens-table.jpg (1223 × 1600) | Proceedings, p. 90: two tables of Rubens’s residual rays (crop ends before a paragraph that continues) | H. Rubens (1922), 1912 | [lathoriedurayo00inst, image n105](https://archive.org/details/lathoriedurayo00inst/page/n105) | PD by age | Rubens’s residual rays: observed values against the formulas of Planck, Wien and Rayleigh-Jeans. |
 
 ## 39.5
 
@@ -86,8 +86,8 @@ For the repeat of Chapter 1 (Boyle’s tube), next to the p. 249 table: cite ch0
 
 | File (pixels) | What it shows | Maker (death year), year | Source | Ground for public domain | Caption |
 |---|---|---|---|---|---|
-| s12-p451-conclusions.jpg (997 × 1600) | Proceedings, p. 451: “Conclusions générales”: Poincaré, Brillouin | H. Poincaré (1912), M. Brillouin (1948), 1912 | [lathoriedurayo00inst, image n466](https://archive.org/details/lathoriedurayo00inst/page/n466) | PD by age | The closing discussion: Poincaré and Brillouin on what the new researches put in question. |
-| s12-p453-nernst-poincare.jpg (1000 × 1600) | Proceedings, p. 453: closing discussion, with Poincaré’s footnote; Brillouin’s last paragraph continues overleaf | W. Nernst (1941), H. Poincaré (1912), M. Brillouin (1948), 1912 | [lathoriedurayo00inst, image n468](https://archive.org/details/lathoriedurayo00inst/page/n468) | PD by age | Poincaré agrees to try Nernst’s way first; his note adds that the calculation failed. |
+| s12-p451-conclusions.jpg (997 × 1600) | Proceedings, p. 451: “Conclusions générales”: Poincaré, Brillouin | H. Poincaré (1912), M. Brillouin (1948), 1912 | [lathoriedurayo00inst, image n466](https://archive.org/details/lathoriedurayo00inst/page/n466) | PD by age | The closing discussion opens: Poincaré on what the new researches put in question, and the start of Brillouin’s remarks. |
+| s12-p453-nernst-poincare.jpg (1000 × 1600) | Proceedings, p. 453: closing discussion, with Poincaré’s footnote; Brillouin’s last paragraph continues overleaf | W. Nernst (1941), H. Poincaré (1912), M. Brillouin (1948), 1912 | [lathoriedurayo00inst, image n468](https://archive.org/details/lathoriedurayo00inst/page/n468) | PD by age | Poincaré agrees to try Nernst’s way first; his note adds that calculations made later led to a negative result. |
 | onnes-1911-mercury-curve-p820.jpg (1391 × 1600) | KNAW Proceedings 14, p. 820: the curve of the resistance of mercury (cut from the page) | H. Kamerlingh Onnes (1926), 1911-1912 | [p2proceedingsofs14akad, image n271](https://archive.org/details/p2proceedingsofs14akad/page/n271) | PD by age | Kamerlingh Onnes’s curve: the resistance of mercury falls suddenly near 4.2 K. |
 | onnes-1911-langevin-question-p821.jpg (942 × 1600) | p. 821: the value 4.19 K and Langevin’s question at Brussels | H. Kamerlingh Onnes (1926), 1911-1912 | [p2proceedingsofs14akad, image n272](https://archive.org/details/p2proceedingsofs14akad/page/n272) | PD by age | Onnes records Langevin’s question at the Brussels Council, 2 November 1911. |
 | onnes-nobel-portrait-1913.jpg (1160 × 1600) | Heike Kamerlingh Onnes, portrait with signature | not named; Les Prix Nobel 1913 (published 1914) | [Commons](https://commons.wikimedia.org/wiki/File:Kamerlingh_Onnes_signed.jpg) | PD: anonymous, publication year documented (1914) | Heike Kamerlingh Onnes in 1913, two years after the Council. |

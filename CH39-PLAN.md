@@ -32,7 +32,7 @@ Written 2026-12-22 after step 6 (S6c). Sources: `EVIDENCE.md` PART 44 (REPORT 44
 | Chapter | It owns (cite the tag) | Chapter 39 |
 |---|---|---|
 | 33 | the two laws of radiation, Wien's displacement law; Planck's relation (33.421) | cites |
-| 34 | long-wave test, (34.184)–(34.191); $U$ and $u$, (34.242), (34.252); the count, (34.249), (34.255); ellipses, (34.311); $h$ and $k$, (34.361); Kurlbaum's constant, (34.364)–(34.366); $c_2$ and $\lambda_mT$, (34.372)–(34.376); $N$ and $e$, (34.421)–(34.431) | 39.4 has the data that reached Brussels in 1911 and the use of $e$ as a test; no second derivation of the constants |
+| 34 | long-wave test, (34.184)–(34.191); $U$ and $u$, (34.242), (34.252); the count, (34.241), with its limits (34.249), (34.255); ellipses, (34.311); $h$ and $k$, (34.361); Kurlbaum's constant, (34.364)–(34.366); $c_2$ and $\lambda_mT$, (34.372)–(34.376); $N$ and $e$, (34.421)–(34.431) | 39.4 has the data that reached Brussels in 1911 and the use of $e$ as a test; no second derivation of the constants |
 | 35 | canonical law, (35.61); equal share | cites |
 | 36 | 36.3 Jeans's slow exchange, (36.121)–(36.129); 36.6 mean energy (36.301), weights (36.307), **uniqueness (36.309), (36.310)**; 36.7 Lorentz at Rome, cut-off and silver plate, (36.361)–(36.366); 36.8, 36.9 fluctuations, (36.421), (36.427), (36.434), (36.483) | 39.3 has only what the report of 1911 adds; 39.7 cites both fluctuation formulas; 39.8 reduces Poincaré's first theorem to (36.309) and proves the second theorem |
 | 37 | Perrin's experiments and the table of 37.10 | 39.6 compares the table of p. 249 with 37.10; no experiment is told again |

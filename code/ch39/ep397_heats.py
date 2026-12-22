@@ -1,6 +1,6 @@
 """Section 39.7: every computed number. Writes no file. Last line PASS."""
 from itertools import permutations, product
-from math import exp, expm1, log, log1p, pi, sqrt
+from math import comb, exp, expm1, log, log1p, pi, sin, sqrt
 
 R = 5.955 / 3          # cal/deg, the value behind Nernst's tables
 h, k = 6.55e-27, 1.346e-16
@@ -181,5 +181,46 @@ def energy_ratio(total):                        # l from 1 m to 0.5 m in `total`
 r = energy_ratio(600.0)
 print("E/nu at end over E/nu at start: %.4f" % r)
 assert abs(r - 1) < 0.003
+# at finite speed: the change of E/nu stays below the relative change of l in one swing
+for total in (20.0, 40.0, 80.0, 160.0, 600.0):
+    swing = 2 * pi * sqrt(0.5 / 9.81)                       # period at the end, l = 0.5 m
+    assert abs(energy_ratio(total) - 1) < 0.5 / total * swing / 0.5
+
+# part 9: crossing energy S = Z h nu/(e^x - 1) with kT^2 dS/dT gives h nu/S + 1/Z
+T, Z = 300.0, 7.0
+
+
+def crossing(t):
+    return Z * h * nu / expm1(h * nu / (k * t))
+
+
+var = k * T * T * (crossing(T + 1e-3) - crossing(T - 1e-3)) / 2e-3
+assert abs(var / crossing(T) ** 2 / (h * nu / crossing(T) + 1 / Z) - 1) < 1e-6
+
+
+# part 9: whole quanta, Poisson in both beams, reflected from one and transmitted from the other
+def poisson(mean, K=60):
+    p = [exp(-mean)]
+    for i in range(1, K):
+        p.append(p[-1] * mean / i)
+    return p
+
+
+lam, refl = 4.0, 0.3
+pa, pb = poisson(refl * lam), poisson((1 - refl) * lam)
+thin = [sum(poisson(lam)[n] * comb(n, m) * refl ** m * (1 - refl) ** (n - m)
+            for n in range(m, 60)) for m in range(20)]
+assert all(abs(thin[m] - pa[m]) < 1e-12 for m in range(20))      # thinning keeps Poisson
+out = [sum(pa[i] * pb[n - i] for i in range(n + 1)) for n in range(20)]
+assert all(abs(out[n] - poisson(lam)[n]) < 1e-12 for n in range(20))
+
+# part 10: Hasenohrl's footnote (p. 448): phase volume 4 pi^2 E/C, then a sum over domains h
+C, E_, K = 2.5, 3.0, 4000
+vol = 2 * pi * sum(pi * E_ * sin((i + 0.5) * pi / K) / C * pi / K for i in range(K))
+assert abs(vol / (4 * pi * pi * E_ / C) - 1) < 1e-6
+step, Th = 0.8, 1.7                              # step = C h / (4 pi^2)
+w = [exp(-n * step / Th) for n in range(400)]
+mean = sum(n * step * v for n, v in enumerate(w)) / sum(w)
+assert abs(mean / (step / expm1(step / Th)) - 1) < 1e-12        # the form c/(e^(c'/T) - 1)
 
 print("PASS")

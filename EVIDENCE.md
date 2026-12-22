@@ -110881,7 +110881,7 @@ Un tel désir semble chimérique, mais il ne peut l'être plus que ne l'eût ét
 ### 2.8 Solvay, "Allocution finale", "le 3 novembre 1911" (pp. 455-456, leaves 471-472). NOT in the chapter entry or the task table.
 - p. 455: "je ne l'ai fait lundi à la séance d'ouverture" [30 October 1911 was a Monday]; "la somme énorme de travail que vous avez fournie sans trève, ni repos, ni distraction."
 - p. 455: "Vous aurez fixé l'état actuel de la Science physique, dans une de ses directions fondamentales [...] Votre œuvre imprimée sera un monument que les siècles respecteront."
-- p. 455: "vous n'aurez pas tranché les difficultés générales de l'heure présente, ni surtout indiqué la voie franche et nette" ... "je garde intactes les convictions que j'exprimais dans mon allocution d'ouverture".
+- p. 455: "vous n'aurez pas tranché les difficultés générales de l'heure présente, ni surtout indiqué la voie franche et nette qui conduit à la détermination exacte calculée des éléments primordiaux très simples, en fonctionnement simple, que le philosophe entrevoit comme constituant cet univers actif, également simple en son intégralité, vers lequel est dirigée mon étude personnelle" ... "je garde intactes les convictions que j'exprimais dans mon allocution d'ouverture".
 - pp. 455-456: "conformément à un vœu général qui existe, je pense, nous pourrons nous réunir à nouveau en 1913 et [p. 456] je me ferai un plaisir de vous y inviter".
 - p. 456: he wishes that his two experiments (origin of Brownian energy and of radioactive energy) be followed up "sous mon contrôle".
 

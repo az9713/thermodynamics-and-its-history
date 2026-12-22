@@ -34,7 +34,9 @@ part5 = text.split("#### 5.")[1].split("#### 6.")[0]
 part10 = text.split("#### 10.")[1].split("#### 11.")[0]
 rows = [x for x in part5.splitlines() if x.startswith("| ")][1:]
 items = [x for x in part10.splitlines() if x[:1].isdigit()]
-assert len(rows) == 15 and len(items) == 9, (len(rows), len(items))
+assert len(rows) == 15 and len(items) == 11, (len(rows), len(items))
+marked = [x.split("|")[1].strip() for x in rows if "**open**" in x]
+assert len(marked) == 6, marked                          # the boxes with a broken outline in the map
 
 # --- numbers quoted from the finished chapters ------------------------------
 near((337.18 - 282.42), 54.76, 1e-3)                    # par. 11.5

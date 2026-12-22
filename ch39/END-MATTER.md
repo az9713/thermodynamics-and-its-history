@@ -17,7 +17,12 @@ A letter can change its meaning from one section to another, and within a sectio
 | $c'$ | A length set by the duration of a collision (§39.3); the print writes it $c$, the letter of the speed of light |
 | $\sigma$ | Decrement of damping (§§39.2, 39.5); constant of the total radiation (§39.4); area of scattering (§39.3); standard deviation (§39.6); departure of an energy from its mean (§39.7) |
 | $\varepsilon$ | $h\nu$ (§§39.2, 39.5, 39.8); twice the mean energy of a square (§39.3); departure of an energy from its mean (§39.7) |
-| $u$ | Density of radiation per frequency (§§39.2, 39.8 and others); in §39.9 the speed of a molecule |
+| $u$ | Density of radiation per frequency (§§39.2, 39.8 and others); in (39.422) the total density; in §39.9 the speed of a molecule |
+| $\xi$ | Energy in one half of a volume (§39.5); root of the mean square displacement (§39.6); energy of an atom (§39.8) |
+| $g$ | Edge of the box in the letters of the print (§39.3); slope of a concentration (§39.6); a function $g(u)$ of the heat and the acceleration of gravity (§39.7); size of a point weight (§39.8) |
+| $q$ | Coordinate of the field (§39.3); ratio of two intensities (§39.4); electric moment (§39.5); number of particles counted (§39.6); constant of a rotating sphere (§39.7); $\alpha h'\nu$ (§39.8) |
+| $\mu$ | Mass of one vibration (§39.3); the weight as a measure (§39.8); mean energy of motion of a molecule (§39.9) |
+| $\alpha$ | A direction cosine (§39.3); name of the particles from radium (§§39.4, 39.6); a factor on the fields (§39.5); a ratio of frequencies and a departure of an energy (§39.7); $1/kT$ (§39.8) |
 | $C$ | Heat of one gram-atom; a number (§39.3); a constant (§§39.4, 39.8); in §39.9 the sans-serif $\mathsf C$ is a statement |
 
 ### §39.1
@@ -32,7 +37,7 @@ A letter can change its meaning from one section to another, and within a sectio
 |---|---|
 | $\nu$, $T$, $c$, $h$, $k$ | Frequency (1/s); temperature; speed of light (cm/s); Planck's constants (erg s, erg/K) |
 | $\varepsilon$, $\lambda$ | $h\nu$, the element of energy (erg); wavelength (µm) |
-| $U$, $\bar U$, $U_1$ | Energy of one linear oscillator, and its mean (erg) |
+| $U$, $\bar U$ | Energy of one linear oscillator, and its mean (erg) |
 | $n$, $\varrho$, $\bar n$, $\bar\varrho$ | Whole number of elements; rest, from 0 up to $\varepsilon$ (erg); their means |
 | $a$, $\tau$ | Energy that one oscillator absorbs in unit time (erg/s); $\varepsilon/a$, the time to absorb one element (s) |
 | $t$, $dt$ | Time and element of time (s) |
@@ -161,6 +166,7 @@ The values of $e$, $m$, $c$, $h$ and $k$ in parts 4 and 11 are those of today, n
 | Symbols | Meaning in this section |
 |---|---|
 | $T$, $\nu$, $h$, $k$, $\beta$, $\theta$ | Temperature; frequency (1/s); Planck's constants; $h/k$; $h\nu/k=\beta\nu$ |
+| $c$, $c'$ | In part 10: the two constants of Hasenöhrl's term $c/(e^{c'/T}-1)$, the print's letters; this $c$ is not the speed of light |
 | $C$, $C_v$, $C_p$, $g(u)$, $u$ | Heat of one gram-atom (cal/K), at fixed volume and at fixed pressure; $u^2e^u/(e^u-1)^2$ and its argument |
 | $R$, $N$, $n$ | Gas constant (1.985 cal/K); atoms in one gram-atom; number of gram-atoms, and in a sum a whole number |
 | $A$ | In (39.361) a constant of one substance (1/cal); in parts 3 and 7 the greatest work of a reaction (cal) |
@@ -194,7 +200,11 @@ The values of $e$, $m$, $c$, $h$ and $k$ in parts 4 and 11 are those of today, n
 | $\alpha$, $\Phi$, $\Phi_\nu$, $\mu$, $C$ | $1/kT$ (1/erg); integral of the weight with $e^{-\alpha\eta}$; the same at the frequency $\nu$; the weight as a measure; a constant |
 | $u_\nu$, $u$, $K$, $c$, $f$ | Density of radiation per frequency (erg s/cm³), and total (erg/cm³); $8\pi/c^3$ (s³/cm³); speed of light; a function of $\nu/T$ |
 | $h'$, $z$, $q$, $\varphi(q)$, $y(q)$ | Any constant with the dimension of an action; $\eta/h'\nu$; $\alpha h'\nu$; the integral of the weight in $z$, and the mean of $z$ |
-| $\eta_0$, $\alpha_0$, $e_0$, $\lambda$ | A chosen energy; a chosen value of $\alpha$; a lowest energy; wavelength |
+| $\eta_0$, $\alpha_0$, $\lambda$ | A chosen energy; a chosen value of $\alpha$; wavelength |
+| $e_0$, $z_0$ | A lowest energy of a resonator (erg), and $e_0/h'\nu$ (number) |
+| $t$ | In part 4: the sum of the energies of the other $n-1$ resonators (erg) |
+| $x$ | In part 3: the total energy of the resonators (erg) |
+| $\varphi(x)\,dx$, $N$, $\theta$ | In note 398-7 only: the note's letters for the weight of the resonators and for its form at large $n$ |
 | $\rho(z)$, $g$, $\delta$ | Density of weight above zero; size of the point weight at zero; width of a box in units of $h\nu$ |
 | $U$, $\bar U$, $\varrho$ | Energy of an oscillator, its mean, and the rest |
 | $f$, $K$, $L$, $E_z$, $t$ | In assumption 1 of part 9: electric moment, Planck's two constants, field along the axis, time |
@@ -205,6 +215,7 @@ The values of $e$, $m$, $c$, $h$ and $k$ in parts 4 and 11 are those of today, n
 | Symbols | Meaning in this section |
 |---|---|
 | $\mathsf A$, $\mathsf C$ | Two statements; $\mathsf C$ is not the heat capacity |
+| $U$ | In parts 5 and 6: Clausius's function of the state for a gas (§17.2) |
 | $\eta$, $Y$ | Energy of a resonator of frequency $\nu$ (erg), and its mean at the temperature $T$ (erg) |
 | $h$, $\nu$, $k$ | Planck's constant (erg s), a frequency (1/s), Boltzmann's constant (erg/K). In (39.483) $h$ is the depth of the vessel (cm) |
 | $N$, $V$, $m$ | Molecules in one gram-molecule; volume of one gram-molecule (cm³); mass of one molecule (g) |
@@ -228,7 +239,7 @@ The values of $e$, $m$, $c$, $h$ and $k$ in parts 4 and 11 are those of today, n
 
 - **Dates.** The volume of 1912 dates Solvay's address of 30 October and the final address of 3 November, and gives the days of the sessions on its title page. No printed date was found for a report or a discussion.
 - **The record of the discussions.** No document was found that says who wrote down, translated or revised them. The same holds for the original language of the speeches and reports.
-- **Pages of the volume.** The report of Sommerfeld and its discussion, pp. 313–392, were read in part. Pages 313–320, 325, 327–329, 345, 362, 363, 367, 368, 372–377, 381–383, 385, 387 and 391 were read as page images, the rest in the machine text of the scan.
+- **Pages of the volume.** The report of Sommerfeld and its discussion, pp. 313–392, were read in part. Pages 313–320, 325, 327–329, 345, 362, 363, 367, 368, 372–377, 381–383, 385, 387 and 391 were read as page images, the rest in the text that the library's scan gives.
 - **The German edition of 1914.** It was not opened.
 - **Letters.** Nernst's letter to Solvay of 26 July 1910 was not opened. Planck's letter of 11 June 1910 and Einstein's answer to the invitation are known here through later writers (§39.1). Rayleigh's letter in the volume has no date and gives no reason for the absence; the volume does not state the language of its original (§39.3).
 - **The origin of the meeting.** No document read dates the conversation of Nernst and Solvay (§39.1).
@@ -240,6 +251,7 @@ The values of $e$, $m$, $c$, $h$ and $k$ in parts 4 and 11 are those of today, n
 - **A reference in the discussion.** Planck refers to p. 15 of a report on p. 443; the pagination of the volume does not fit it (§39.5).
 - **Papers cited in the prints and not opened for this chapter.** H. A. Lorentz, *Physikalische Zeitschrift* 11 (1910), p. 1248 (§39.2); A. Einstein and L. Hopf, *Annalen der Physik* 33 (1910), p. 1105, S. B. McLaren, *Philosophical Magazine* 21 (1911), p. 15, and Rayleigh's paper of 1900, *Philosophical Magazine* 49, p. 118 (§39.3); the works compared in Warburg's report (§39.4); the calculations of other authors that Planck's report cites (§39.5); E. v. Meyer, *Journal für praktische Chemie* 83 (1911), p. 182 (§39.1).
 - **Perrin's source.** The paper of Léon Brillouin on diffusion was not opened (§39.6).
+- **Ehrenfest and Poincaré.** Whether Poincaré knew Ehrenfest's paper of 1911 when writing is not known. A search of the text that the scan of the memoir of January 1912 gives found no mention of Ehrenfest (§39.8).
 
 - **The last pages of the volume.** The general conclusions carry no date, and the print does not say whose remark Marcel Brillouin answers on p. 453. No summary by the chairman was found on p. 451 or after it (§39.9).
 - **Lives.** The reference works differ on the place of Marie Curie's death, on the date of Perrin's journey to the United States and the day of the ceremony of 1948, on the day of Langevin's death and on the place of Knudsen's (§39.9).
@@ -329,7 +341,7 @@ Integrate by parts. The term $z\operatorname{erfc}z$ vanishes at both ends, and 
 $$
 q^3y\approx\frac{\Gamma(m+2)}{g\,q^{m-1}} .
 $$
-The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2$ the integrand is $6/(gq)$, and each factor 10 in $q$ adds $6\ln10/g=13.8/g$. This agrees with the condition of §39.8, that $\int_0^1\rho\,z^{-3}dz$ be finite. With $g=0$ one has $y\approx(m+1)/q$ at large $q$, and the integral is infinite for every $m$.
+The integral to infinity is finite exactly when $m-1>1$, that is, $m>2$. At $m=2$ the integrand is $6/(gq)$, and each factor 10 in $q$ adds $6\ln10/g=13.8/g$. For $m\ge0$ this agrees with the condition of §39.8, that $\int_0^1\rho\,z^{-3}dz$ be finite. With $g=0$ one has $y\approx(m+1)/q$ at large $q$, and the integral is infinite for every $m$.
 
 **Solution 39.9.** (a) One cubic centimeter holds $N/V=2.99\cdot10^{19}$ molecules, each with $\mu=5.08\cdot10^{-14}$ erg. So $p=RT/V=1.013\cdot10^6$ dyn/cm², and $p$ divided by $13.6\cdot981\cdot2.54$ is 29.9 inches. The number $N$ drops out: it multiplies the number of molecules and divides the energy of each, because $R$ belongs to the gram-molecule and not to the molecule. So a pressure cannot give $N$.
 (b) Now $p=(N/V)\,kT=1.099\cdot10^6$ dyn/cm², or 32.4 inches. The ratio to (a) is $Nk/R=1.085$. Here $N$ does not drop out, since $k$ was found without a gas. The 8.5 percent are the distance between Perrin's $67\cdot10^{22}$ and the number that radiation gives, $R/k=61.7\cdot10^{22}$ (§34.8). They measure the disagreement of two counts, not a property of the air.

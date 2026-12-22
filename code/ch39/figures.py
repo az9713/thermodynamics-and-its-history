@@ -559,7 +559,7 @@ def question_map():
             ax.add_patch(FancyBboxPatch((x + 0.1, y + 0.05), w - 0.2, h - 0.1, boxstyle="round,pad=0.05,rounding_size=0.25",
                                         fc="none", ec=white, lw=1.8, ls=ls))
         elif word == "Postulate":
-            for d in (0, 0.08):
+            for d in (-0.04, 0.04):              # half out, half in: the words stay clear
                 ax.add_patch(plt.Rectangle((x + d, y + d), w - 2 * d, h - 2 * d, fc="none", ec=ORANGE, lw=1.2, ls=ls))
         elif word == "Count":
             c = 0.25

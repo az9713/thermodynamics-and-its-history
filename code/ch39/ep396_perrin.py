@@ -61,8 +61,8 @@ near(max(series) / min(series), 1.45)
 # part 4: scatter and shared inputs
 m, mean, s = len(table), st.mean(table), st.stdev(table)
 near(s, 4.5, 0.01)
-near(s / sqrt(m), 1.25, 0.01)
-near((mean - 60.2) / (s / sqrt(m)), 4.4, 0.02)
+assert round(s, 2) == 4.47 and round(s / sqrt(m), 2) == 1.24
+assert round((mean - 60.2) / (s / sqrt(m)), 1) == 4.4
 assert 67 * 0.97 > 60.2
 near(sqrt((1 + (m - 1) * 0.2) / (1 - 0.2)), 2.06, 0.005)   # "2.1 times"
 
@@ -155,7 +155,8 @@ assert erfc(0.05 / (2 * sqrt(D * tau))) < 1e-20   # second glass at 0,5 mm
 near(206e-15 * 1.195, 246e-15, 0.005)
 
 # the grains fill little of the liquid
-assert n * 4 / 3 * pi * (0.52e-4) ** 3 < 5e-4
+filled = n * 4 / 3 * pi * (0.52e-4) ** 3
+assert round(filled * 1e4, 1) == 4.7 and filled < 2 / 1000      # p.214
 
 # part 6: the exponent of (39.311), with r = 6 pi a zeta D / theta
 h_, c, lam, T, theta = 6.55e-27, 3e10, 5e-5, 1500.0, 300.0

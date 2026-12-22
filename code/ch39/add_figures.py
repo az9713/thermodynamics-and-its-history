@@ -22,8 +22,8 @@ engine.CAPTIONS = {
     "planck-1911-sitzber-p725.jpg": "Planck's figure of July 1911: an oscillator gains energy steadily, and it can emit, by chance, "
                                     "only when it holds a whole number of elements.",
     "s12-p115-discussion-probability.jpg": "Einstein and Lorentz ask what probability means in Planck's proof.",
-    "s12-p453-nernst-poincare.jpg": "Poincaré agrees to try Nernst's way first; the note at the foot of the page adds that the "
-                                    "calculation failed.",
+    "s12-p453-nernst-poincare.jpg": "Poincaré agrees to try Nernst's way first; the note at the foot of the page adds that "
+                                    "calculations made later led to a negative result.",
 }
 
 # Where each source image goes, inside the section that names what it shows.
@@ -69,21 +69,21 @@ engine.manifest = lambda folder=None: {name: (caption.replace("’", "'").replac
 
 # name: (section, anchor, alternative text, caption)
 engine.DRAWN = {
-    "invitation-line.svg": (1, "<#### 2. June 1910: the time is early",
+    "invitation-line.svg": (1, "<#### 2. June 1910: Planck's doubt",
         "A vertical time line from June 1910 to November 1911. Open squares mark the letter of 11 June 1910, two acts of July 1910 and the invitation of 15 June 1911. Filled circles mark the opening of 30 October 1911 and the account of 16 November. A bar reaches sixteen months back from the end of October 1911 to the end of June 1910.",
         "Modern reconstruction. The dated acts from the first letter to the first printed account. Filled circles are prints of the time; open squares are letters known through later writers, and later histories."),
     "two-emission-laws.svg": (2, "<#### 8. Entropy and temperature in July",
         "Two panels of energy against time. Above, the energy rises steadily and drops by one element at random moments. Below, it rises steadily and drops to zero, only when it stands at a whole number of elements.",
         "Modern reconstruction. One random run of each law of 1911, with the same steady absorption. In February one element leaves at any moment; in July the whole energy leaves, and only at a level."),
     "number-law.svg": (2, "<#### 7. The law of July",
-        "Bars for zero to four elements. The law of February gives 0.262, 0.504, 0.207, 0.026 and 0.001. The count with the same mean gives 0.500, 0.250, 0.125, 0.062 and 0.031.",
+        "Bars for zero to four elements. The law of February gives 0.262, 0.504, 0.207, 0.026 and 0.001. The count with the same mean gives 0.500, 0.250, 0.125, 0.063 and 0.031.",
         "Modern reconstruction. The probabilities under the law of February beside those of the count with the same mean of one element. The two laws are computed, not measured."),
     "slow-filling.svg": (3, "<### Consequence",
         "A share of kT against time. The exact curve rises and levels off at one. A dashed straight line leaves zero with the same slope and passes above it.",
         "Modern reconstruction. The simplest law of approach to the full value, and its first order for short times, which is the line that rises without bound."),
     "charge-against-c2.svg": (4, "<#### 5. The long waves",
         "The unit of charge against the second radiation constant, a rising curve. Points at 14200 and 14600 give 4.32 and 4.69. Four horizontal lines of different styles mark 4.23, 4.65, 4.79 and 4.89.",
-        "Modern reconstruction. The charge that follows from the radiation constants, with the two values of the second constant in question, beside four other values of the charge drawn as level lines."),
+        "Modern reconstruction. The charge that follows from the radiation constants, with the two values of the second constant in question, beside four other values of the charge from the table of §39.4, drawn as level lines."),
     "slope-factor.svg": (4, "<#### 3. The constant from two temperatures",
         "A curve that starts at one and approaches the straight line of its argument. A narrow band below one is marked for Rubens, a wide band from 8 to 29 for Warburg.",
         "Modern reconstruction. The factor that says how strongly a change of the second constant shows, with the ranges of the long waves and of the short ones."),
