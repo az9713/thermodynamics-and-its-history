@@ -54,9 +54,18 @@ Item = review file, then item number.
 - B3 N17 (304 form only): done, ep304.md:53
 - B3 N18: done, ep302.md:39
 
-- B1 C1, C2 (captions, add_figures.py): not done here, sent to ch30-fix-2.
+- A1 A7 (END-MATTER.md): not done here, sent to ch30-fix-2.
+- A1 B1 (END-MATTER.md): not done here, sent to ch30-fix-2.
+- A1 B2 (END-MATTER.md): not done here, sent to ch30-fix-2.
+- A1 B15 (END-MATTER.md): not done here, sent to ch30-fix-2.
+- A1 B6, symbol rows (END-MATTER.md; row seen updated): not done here, sent to ch30-fix-2.
+- A1 point 5, symbol row (END-MATTER.md): not done here, sent to ch30-fix-2.
 - B1 D1 (ep306.md): not done here, sent to ch30-fix-2.
-- A1 A7, B1, B2, B15 and the symbol rows of B6 and point 5 (END-MATTER.md): not done here, sent to ch30-fix-2.
+- B1 C1 (add_figures.py): not done here, sent to ch30-fix-2.
+- B1 C2 (add_figures.py): not done here, sent to ch30-fix-2.
 - B1 point 1 and 2 (scholarship; Ostwald recollection stays in 30.2): no change needed.
 - A1 B4, addition: one more sentence limits the conclusion, because the paper allows 10 to 15 percent for Grotrian and Klein data.
 - Scripts: ep301, ep302, ep303, ep304 PASS. code/ch30/tag_check.py does not exist; the tag lists of the four sections equal those of HEAD.
+- A1 B4, addition: the last two sentences (larger errors for a few data) are a judgment of this book, with no assertion; the paper does not say which row used which author.
+- Departures from proposals: B1 N11, second sentence starts "It was"; the boric acid sentence of 30.3 is rewritten and follows the bounds; B2 B1, "his theory" written "the theory".
+- B3 other items (N18 and N13a done above; N17 only the 304 form) belong to 30.5 to 30.8 (ch30-fix-2 owns them).

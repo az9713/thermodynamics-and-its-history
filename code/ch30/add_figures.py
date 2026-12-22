@@ -44,7 +44,7 @@ engine.CAPTIONS = {
     "cleve-wilhelmson-1905.jpg": 'P. T. Cleve, painting by Carl Wilhelmson, 1905.',
     "kohlrausch-patzig-1875.jpg": 'Friedrich Kohlrausch, photograph by Otto Patzig, Würzburg, about 1875.',
     "zpc-1887-p633-i-formula.jpg": 'Page 633 of the paper of 1887, with the coefficient of activity and the formula that gives $i$ from it.',
-    "wurzburg-kohlrausch-group-1887.jpg": 'Seven men around an instrument, February 1887, Würzburg. Wikimedia Commons describes them as Friedrich Kohlrausch with doctoral students and co-workers, and names Arrhenius third and Nernst fourth among the four standing, counted from the left. The names rest on that description; the picture itself has none.',
+    "wurzburg-kohlrausch-group-1887.jpg": 'Seven men around an instrument, February 1887, Würzburg; the photographer is unknown. Wikimedia Commons describes them as Friedrich Kohlrausch with doctoral students and co-workers, and names Arrhenius third and Nernst fourth among the four standing, counted from the left. The names rest on that description; the picture itself has none.',
     "zpc-1887-p634-table.jpg": 'Page 634, the first page of the table: non-conductors, bases and acids, with the split fraction and both values of $i$.',
     "planck-duhrkoop-1910.jpg": 'Max Planck, photograph by Rudolf Dührkoop, about 1910.',
     "annalen-1887-p503-planck-footnote3.jpg": 'Page 503 of the *Annalen* of 1887: the end of Planck’s paper, dated Kiel, July 1887, with footnote 3, which cites Arrhenius.',

@@ -79,7 +79,7 @@ Files changed outside the assigned list: `ch30/img/MANIFEST.md` and `ch30/img/ne
 | N16 | done, with the late addition on Hood's year of death in "Not found" | AF 63; EM 119 |
 | N17 | done for 306 (two) and 307; the 304 form sent to ch30-fix-1 | ep306 125, 234; ep307 133 |
 | N18 | not mine (30.2): sent to ch30-fix-1 | |
-| N19 | not done: the review leaves the rights of Figs. 30.28 and 30.7 to the main session | |
+| N19 | done as the main session decided: both images stay; the Würzburg caption says that the photographer is unknown and that the names rest on the Commons description; the Hood caption needs no year of death | AF 47 |
 | "Outside Chapter 30" (ch31/ep311, N2O4 is in §30.4) | not done: not my file | |
 
 ## Items of REVIEW-A1 and REVIEW-B1 in these files
@@ -97,3 +97,8 @@ Files changed outside the assigned list: `ch30/img/MANIFEST.md` and `ch30/img/ne
 | B1 D1 | done | ep306 5 |
 | B1 D2 | not mine (30.3): sent to ch30-fix-1; §30.5 keeps the account of June 1888 | |
 | B1 N7 ("pages read", in these files) | done | ep305 205; EM 15, 113, 116 |
+
+## Joins of the sections
+
+A search for runs of eight words that occur in two places of `ep301.md` to `ep308.md` found no repeat that the repairs of this pass made.
+The 0.086 normal pair in the combined cell (ep307 201) now points back to subsection 8.
