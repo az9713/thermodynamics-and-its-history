@@ -51,7 +51,7 @@ The test of the earlier draft ("published a quantitative argument or a measureme
 5. The number of ties of a person is not used. No person goes in or out of the core list to change a score.
 6. Which results are main is a design decision of the chapter list. It can be checked: each entry names its main results and their authors, and puts each other result in a class. The script `check_chapters.py` compares the authors with the table of core persons. The 11 border cases are listed at the end of `CHAPTER-LIST.md`.
 
-Result: **37 core map points (38 persons).** The 32 of the earlier draft all stay. Five enter: Papin (chapter 2 has no other author of a main result), Helmholtz (chapter 15), van der Waals (chapter 26), Wien (chapter 33), Perrin (chapter 37: Einstein's formula gives no number without Perrin's measurement; his table is a main result of chapter 39). Each new core person adds one full life.
+Result: **37 core map points (38 persons).** The 32 of the earlier draft all stay. Five enter: Papin (chapter 2 has no other author of a main result), Helmholtz (chapter 15), van der Waals (chapter 26), Wien (chapter 33), Perrin (chapter 37: Einstein's formula gives no number without Perrin's measurement; his table is a main result of chapter 39; reason corrected by step 6 on 2026-12-22, `CH37-PLAN.md`: Einstein's thesis gives N without Perrin, and Perrin's value 70,5 comes from the law of heights; Perrin stays core for the counts of 1908 to 1909 and the table). Each new core person adds one full life.
 
 ## 6. Mathematical contract
 

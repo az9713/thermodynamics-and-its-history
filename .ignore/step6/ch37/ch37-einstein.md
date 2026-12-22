@@ -8,20 +8,20 @@ STATUS: COMPLETE
 **B. Thesis** (Bern print 1905; Ann. 19, pp. 289-306, printed 1906). One rigid sphere in a pure strain (289-295); dissipation (295-297); many spheres, k* = k(1+φ) (298-301); sugar (301-302); diffusion (302-304); N = 2.1·10^23, supplement 4.15·10^23 (305-306).
 **C. December 1905** (Ann. 19, pp. 371-381). Siedentopf's information (371); Boltzmann factor for any parameter (372-374); height law (376); general displacement law (377-378); rotation (379-380); limit near 10^-7 s (380-381).
 **D. Correction** (Ann. 34, pp. 591-592, 1911). Two wrong stress components; k* = k(1+2.5φ); N = 6.56·10^23.
-**E. Smoluchowski** (Ann. 21, pp. 756-780, 1906). Collision random walk; drag relaxation time; Einstein's law times sqrt(64/27).
+**E. Smoluchowski** (Ann. 21, pp. 756-780, 1906). Collision random walk; drag relaxation time; Smoluchowski over Einstein: 64/27 = 2.37 for D and for the mean square displacement, and √(64/27) = 8/(3√3) = 1.54 for the root-mean-square displacement.
 
 ### Flags
-1. **Sutherland is earlier than the chapter entry says.** The Dunedin report (listed for 12 January 1904, printed 1905, p. 119) prints D = RT/(6πηa), with no number of molecules per gram-molecule. The paper of June 1905 (signed March) prints that number C and a slip factor (4π to 6π). Neither solves for C.
+1. **Sutherland: printed dates only.** The Dunedin report (listed for 12 January 1904, printed 1905, p. 119) prints D = RT/(6πηa), with no number of molecules per gram-molecule. The paper of June 1905 (signed March) prints that number C and a slip factor (4π to 6π). Neither solves for C. The imprint of the report is Wellington 1905, month not known. No priority claim in either direction goes beyond these dates.
 2. **"Thesis of 1905" covers three numbers.** 2.1·10^23 (dated 30 April 1905), 4.15·10^23 (supplement, January 1906), 6.56·10^23 (January 1911). No error estimate is given.
 3. In May 1905 Einstein does not identify the motion with Brownian motion (p. 549). The December paper does, after Siedentopf's information; the print says "teilte mir ... mit", not "letter".
 4. Hopf: the 1911 note says "Hr. Hopf"; the letter to Perrin says "A friend of mine" (SEC). Neither says assistant.
-5. Smoluchowski: the factor sqrt(27/64) is confirmed. The approximation is the transfer of 64/27 from small to large particles. Smoluchowski claims results "several years" earlier; no document.
+5. Smoluchowski: the printed statement (p. 772) is that Einstein's displacement is smaller in the ratio √(27/64) = 0.650; this is the inverse of √(64/27) = 1.54, Smoluchowski's displacement over Einstein's. For D and for the mean square the ratio is 64/27 = 2.37. The approximation is the transfer of 64/27 from small to large particles. Smoluchowski claims results "several years" earlier; no document.
 6. The height distribution of particles is in Einstein, December 1905, p. 376, and Smoluchowski cites it. This bears on Perrin's result (3).
 7. The visitor tie "none found": letters exist (Einstein to Perrin, 11 November 1909; Einstein to Smoluchowski, 11 June 1908), SEC only. A letter is not a visit.
 
 ### Step 5 rows
 - R6: thesis now seen (Bern print, same error). The entry "Found in 1911 by L. Hopf": the note is of January 1911; Einstein put the question to Hopf on 27 December 1910 (SEC). Thovert's value on p. 372 is confirmed (second scan).
-- R7: formulas and example now IMG. The k = 1.35·10^-2 printed for 17° C is the value that the thesis gives for 9.5° C; with 0.0108 (my memory, not opened) 0.8 µm becomes 0.89 µm.
+- R7: formulas and example now IMG. The k = 1.35·10^-2 printed for 17° C is the value that the thesis gives for 9.5° C; with 0,011 (water at 17°, Perrin's memoir of 1909, p. 77, IMG) 0.8 µm becomes 0.88 µm.
 - R8: opened (IMG) and derived. The paper is signed December 1905, printed 1906.
 - Chapter "sources": Sutherland 1905 is no longer NO.
 
@@ -85,7 +85,7 @@ Names: Brown (only in the name of the motion).
 **pp. 557-558 (leaves 180-181) IMG.** ν = f(x,t). $f(x,t+\tau)\,dx=dx\int f(x+\Delta)\varphi(\Delta)d\Delta$. Expansions $f(x,t+\tau)=f+\tau\,\partial f/\partial t$ and $f(x+\Delta,t)=f+\Delta\,\partial f/\partial x+\dfrac{\Delta^2}{2!}\partial^2f/\partial x^2+..$. Odd terms vanish by symmetry; "während von dem ersten, dritten, fünften etc. Gliede jedes folgende gegen das vorhergehende sehr klein ist." With $D=\dfrac1\tau\int\dfrac{\Delta^2}{2}\varphi(\Delta)d\Delta$: eq (1) of §4, $\partial f/\partial t=D\,\partial^2 f/\partial x^2$ (numbers restart at (1)). "bekannte Differentialgleichung der Diffusion, und man erkennt, daß D der Diffusionskoeffizient ist." Each particle gets its own origin: f = 0 for x ≠ 0 at t = 0, ∫f dx = n. Solution $f=\dfrac{n}{\sqrt{4\pi D}}\dfrac{e^{-x^2/4Dt}}{\sqrt t}$. "Die Häufigkeitsverteilung der in einer beliebigen Zeit t erfolgten Lagenänderungen ist also dieselbe wie die der zufälligen Fehler, was zu vermuten war." Gaps: (i) no bound on the dropped higher terms; (ii) the existence of D = second moment / (2τ), independent of τ, is assumed.
 
 **p. 559 (leaf 182) IMG.** $\lambda_x=\sqrt{\overline{x^2}}=\sqrt{2Dt}$. "Man kann leicht zeigen" that the total displacement is λ_x√3 (not shown). §5 "Formel für die mittlere Verschiebung suspendierter Teilchen. Eine neue Methode zur Bestimmung der wahren Größe der Atome." $\lambda_x=\sqrt t\,\sqrt{\dfrac{RT}{N}\dfrac{1}{3\pi kP}}$. Example, inputs as printed: N = 6·10^23 ("gemäß den Resultaten der kinetischen Gastheorie"), water "17° C", k = 1,35·10^-2, diameter 0,001 mm. Result: "λ_x = 8·10^-5 cm = 0,8 Mikron", in 1 min "ca. 6 Mikron".
-Own recomputation (R = 8.31e7 from p. 303 of paper B, T = 290 K): 7.95e-5 cm at 1 s, 6.15e-4 cm at 60 s. Agrees. Input doubt: paper B, p. 305, gives 0,0135 for water at 9,5°. Modern water at 17° C is about 0.0108 (agent's memory, not opened). With 0.0108 the result is 0.89 µm.
+Own recomputation (R = 8.31e7 from p. 303 of paper B, T = 290 K): 7.95e-5 cm at 1 s, 6.15e-4 cm at 60 s. Agrees. Input doubt: paper B, p. 305, gives 0,0135 for water at 9,5°. Perrin's memoir of 1909, p. 77 (IMG), uses 0,011 for water at 17°. With 0.011 the result is 0.88 µm.
 
 **p. 560 (leaf 183) IMG.** $N=\dfrac{t}{\lambda_x^2}\cdot\dfrac{RT}{3\pi kP}$. "Möge es bald einem Forscher gelingen, die hier aufgeworfene, für die Theorie der Wärme wichtige Frage zu entscheiden!"
 
@@ -406,7 +406,7 @@ Step (13) uses the square of the MEAN deflection for the mean of the square: app
 ### Where the approximation is (task question 6)
 1. Small particle: |C| constant; every collision turns the path by the same mean angle; δ = (mean ε)²/2.
 2. Large particle: the liquid moves with the sphere, so collisions are not independent; the collision calculation does not apply. Smoluchowski uses Λ = C√(2τ) with τ from Stokes drag, then multiplies τ by (4/3)^3 = 64/27. He fixes that factor in the SMALL-particle case and carries it to the large-particle case. That transfer is an assumption.
-3. Einstein against Smoluchowski: Λ_E/Λ_S = 9/(8√3) = √(27/64) = 0.650; D_S/D_E = 64/27 = 2.37. With Einstein's starting formula (18), before the factor, Smoluchowski has Einstein's number up to the dimension count. Own algebra: (18) is c√(2m/S) = √(6kT/S), and Einstein's three-dimensional value at 1 s is √(6kT/S). They are the same.
+3. Displacement, Einstein over Smoluchowski: Λ_E/Λ_S = 9/(8√3) = √(27/64) = 0.650, so Λ_S/Λ_E = √(64/27) = 1.54; diffusion coefficient, D_S/D_E = 64/27 = 2.37. With Einstein's starting formula (18), before the factor, Smoluchowski has Einstein's number up to the dimension count. Own algebra: (18) is c√(2m/S) = √(6kT/S), and Einstein's three-dimensional value at 1 s is √(6kT/S). They are the same.
 
 # Part 10
 
@@ -688,7 +688,7 @@ See part 5 (paper C): chain with three conditions, and the Langevin form marked 
 
 ### L37-E22
 - claim: Smoluchowski states that Einstein's two papers led to the publication of results that Smoluchowski had obtained several years before.
-- class: tie
+- class: use of work and judgement in print, no tie
 - source: same, p. 756.
 - type: D (statement on own earlier work: R for the earlier date)
 - quote: "welche ich vor mehreren Jahren in Verfolgung eines ganz verschiedenen Gedankenganges erhalten hatte"
@@ -698,7 +698,7 @@ See part 5 (paper C): chain with three conditions, and the Langevin form marked 
 
 ### L37-E23
 - claim: Smoluchowski judged Einstein's methods ingenious, indirect and not always convincing.
-- class: tie
+- class: judgement in print, no tie
 - source: same, p. 772.
 - type: D
 - quote: "möchte ich doch bemerken, daß sie auf Überlegungen indirekter Art beruhen, welche nicht immer ganz überzeugend erscheinen"
@@ -707,7 +707,7 @@ See part 5 (paper C): chain with three conditions, and the Langevin form marked 
 - note: class Judgement in print.
 
 ### L37-E24
-- claim: Smoluchowski's result agrees with Einstein's up to the factor sqrt(27/64), which he ascribes to different simplifying assumptions.
+- claim: Smoluchowski's result agrees with Einstein's except for a number: Einstein's displacement is smaller in the ratio √(27/64). Smoluchowski ascribes this to different simplifying assumptions.
 - class: content of a paper
 - source: same, pp. 772-773.
 - type: D
@@ -810,17 +810,17 @@ See part 5 (paper C): chain with three conditions, and the Langevin form marked 
 - claim: Einstein wrote to Perrin on 11 November 1909 about Perrin's treatise and asked for a viscosity measurement on Perrin's suspension.
 - class: tie
 - source: Einstein to Perrin, 11 November 1909, CPAE 5, doc. 186 (in Škvarla 2024, article pages near the heading "Einstein's doubts").
-- type: H
+- type: D (document known from a secondary quotation, access SEC)
 - quote: "I thought it impossible to study Brownian motion so precisely. It is fortunate for this subject that you have taken care of it."
 - translation: CPAE's or Škvarla's (not marked)
 - edition opened: https://d-nb.info/1353387542/34 , PDF page 17, SEC
-- note: the same letter compares 61·10^22 (Planck) with 70.6·10^22 (Perrin). For the lives task and the perrin task.
+- note: the same letter, as quoted, compares 61·10^22 (Planck) with 70.6·10^22 (Perrin); the memoir prints 70,5. For the lives task and the perrin task.
 
 ### L37-E35
 - claim: On 27 December 1910 Einstein put the discrepancy between Bancelin's viscosity and the theory to Ludwig Hopf.
 - class: tie
 - source: Einstein to Hopf, 27 December 1910, CPAE 5, doc. 239.
-- type: H
+- type: D (document known from a secondary quotation, access SEC)
 - quote: "Either there is an error in the work, or the volume of Perrin's suspended substance in the suspended state is greater than Perrin believes."
 - translation: as quoted
 - edition opened: same, PDF page 20, SEC
@@ -830,7 +830,7 @@ See part 5 (paper C): chain with three conditions, and the Langevin form marked 
 - claim: On 12 January 1911 Einstein told Perrin that Hopf had found the error, in the components X_η and X_ζ.
 - class: act
 - source: Einstein to Perrin, 12 January 1911, CPAE 5, doc. 244.
-- type: H
+- type: D (document known from a secondary quotation, access SEC)
 - quote: "A friend of mine, Dr Hopf, has now repeated my calculations and he indeed found a mathematical error. In my calculation of the components of the pressure Xη& Xξ at the end of §1 of the paper, I differentiated the expressions for u, v, w incorrectly."
 - translation: as quoted ("Xξ" is so in the quoting paper; the components wrong on p. 296 are X_η and X_ζ)
 - edition opened: same, PDF page 21, SEC
@@ -840,21 +840,21 @@ See part 5 (paper C): chain with three conditions, and the Langevin form marked 
 - claim: Einstein wrote to Smoluchowski on 11 June 1908, sending papers and asking for Smoluchowski's.
 - class: tie
 - source: Einstein to Smoluchowski, 11 June 1908, CPAE 5, doc. 105.
-- type: H
+- type: D (document known from a secondary quotation, access SEC)
 - quote: "At the same time, I wish to ask you to send me your papers, for I would like to study them more thoroughly"
 - translation: as quoted
 - edition opened: same, PDF page 9, SEC
 - note: proves a direct contact by 1908. For the lives task.
 
 ### L37-E38
-- claim: Smoluchowski wrote to Perrin on 24 January 1909 that the priority for the displacement formula is Einstein's.
+- claim: Smoluchowski drafted a letter to Perrin, dated 24 January 1909, that gives the priority for the displacement formula to Einstein.
 - class: cross-over
 - source: Smoluchowski to Perrin, 24 January 1909, as quoted by Škvarla.
-- type: H
+- type: D
 - quote: "I indulge in recording that the priority is due Einstein (1905a, b)"
 - translation: as quoted
 - edition opened: same, PDF page 8, SEC
-- note: Škvarla's source for the letter is not followed up. The same letter states work on the subject "since 1900".
+- note: Škvarla's source for the letter is not followed up; the lives report (V07) has a draft, and its sending is not verified (corrected at step 6 integration, 2026-12-22). The same letter states work on the subject "since 1900".
 
 ### L37-E39
 - claim: The same edition, p. 372, gives Thovert's diffusion coefficient 0.33 cm²/day for sugar at 18.5° C and 0.005 mol/l, as Einstein quotes it.
@@ -870,7 +870,7 @@ See part 5 (paper C): chain with three conditions, and the Langevin form marked 
 
 **1. The wrong derivative.** Situation: the thesis text reached the Annalen on 19 August 1905 and got a supplement in January 1906 (p. 306). Work: viscosity plus diffusion gives the size and number of molecules (pp. 289-306). Consequence: Bancelin, measuring at Perrin's instigation, wrote that the viscosity was larger; Hopf found the error; the correction reached the Annalen on 21 January 1911 (pp. 591-592).
 **2. A prediction answered.** Situation: May 1905, Einstein writes that the data on Brownian motion do not permit a judgement (p. 549). Work: D from osmotic pressure and Stokes drag, then λ² = 2Dt (pp. 549-560). Consequence: Siedentopf informs Einstein; the paper of December 1905 takes up the name "Brownsche Bewegung" and leaves the comparison to experimenters (p. 371).
-**3. The second derivation.** Situation: Einstein's two papers are in print; Smoluchowski presents work to the Krakow Academy on 9 July 1906 (p. 756). Work: collision random walk and drag (pp. 756-780). Consequence: on 24 January 1909 Smoluchowski writes to Perrin that the priority is Einstein's (SEC).
+**3. The second derivation.** Situation: Einstein's two papers are in print; Smoluchowski presents work to the Krakow Academy on 9 July 1906 (p. 756). Work: collision random walk and drag (pp. 756-780). Consequence: a letter to Perrin drafted on 24 January 1909 says that the priority is Einstein's (SEC; sending not verified).
 No motive or cause beyond what these documents say.
 
 ## Note to the lives task

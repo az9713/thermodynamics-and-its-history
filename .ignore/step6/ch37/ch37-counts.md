@@ -32,9 +32,12 @@ Sections 2-5 of the brief (heads, symbols, page map, chain) are given paper by p
 | Planck 1900/1901 | radiation constants | 6,175 | 4,69 | none stated | +2,54 % |
 | Rutherford-Geiger 1908 | α count and charge | 6,2 per g H (6,24 our conversion) | 4,65 | none stated | +3,6 % |
 | Regener 1909 | scintillation count and charge | not printed per mole ($2{,}70\times10^{19}$/cm$^3$) | 4,79 | "schätzungsweise auf 3 Prozent" | |
-| Perrin 1909 | emulsion heights | 70,5 x $10^{22}$ = 7,05 (from part file of task P, in work; not verified here) | 4,11 (same) | task P, not opened here | +17 % |
+| Perrin 1909 | emulsion heights | 70,5 x $10^{22}$ = 7,05 (memoir pp. 62–64; one series) | 4,11 | none stated | +17 % |
+| Perrin 1911 | emulsion heights; displacements | 6,83; 6,88 | 4,2 | "probablement inférieure à 2 pour 100" for e, basis not given | +13,4 %; +14,2 % |
 | Millikan 1911 | oil drop | 5,922 | 4,891 | 0,04 % probable error; viscosity ≤ 0,5 % | -1,66 % |
-| Einstein 1911 | viscosity and diffusion of solutions | task E, not opened here | | | |
+| Einstein 1911 | viscosity and diffusion of solutions | 6,56 (Ann. 34 p. 592) | not printed | none stated | +8,9 % |
+
+Perrin disputes Millikan's 4,9 and Rutherford and Geiger's 4,65 in print on 1 May 1911 (C. R. 152, p. 1167; perrin report). Millikan does not name Perrin. This is a judgement in print in one direction.
 
 Modern values (comparison only, SI 2019): $N_A = 6{,}02214076\times10^{23}$; $e = 4{,}80320\times10^{-10}$ esu.
 $e$ against modern: Planck -2,36 %; Rutherford-Geiger -3,19 %; Regener -0,27 %; Millikan +1,83 %.
@@ -452,5 +455,3 @@ Only documented acts; no motive is stated here.
 
 ## 10. Sites and tools
 archive.org (page images, machine text, metadata, search): all requests answered; api.crossref.org (one record search). No refusals. curl with User-Agent `research-client/1.0`; Python checks in `code/ch37/step6-checks/counts/check.py`. Downloads in the scratch folder.
-
-STATUS: COMPLETE

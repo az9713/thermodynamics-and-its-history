@@ -43729,3 +43729,955 @@ The reports with each claim's access level are in EVIDENCE.md Part 41.
 - translation: not needed.
 - edition opened: https://library.ethz.ch/en/collections-and-archives/platforms/einstein-online/ausserordentlicher-professor-an-der-universitaet-zuerich-profes.html , SEC
 - limits: decree not read.
+
+# Chapter 37, "The atoms counted"
+
+The reports with each claim's access level are in EVIDENCE.md Part 42.
+
+## Einstein 1905, 1906 and 1911, Sutherland, Smoluchowski 1906
+
+### L37-E01
+- claim: Einstein signed the paper in Bern in May 1905 and the Annalen received it on 11 May 1905.
+- class: act
+- source: A. Einstein, "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung ...", Ann. Phys. (4) 17, p. 560, 1905, first printing.
+- type: D
+- quote: "Bern, Mai 1905. (Eingegangen 11. Mai 1905.)"
+- translation: "Bern, May 1905. (Received 11 May 1905.)" (agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1905_17_3, leaf 183, IMG
+- note: none
+
+### L37-E02
+- claim: In May 1905 Einstein wrote that the available data on Brownian motion were too imprecise for a judgement on identity with his motion.
+- class: quote
+- source: same, p. 549.
+- type: D
+- quote: "Es ist möglich, daß die hier zu behandelnden Bewegungen mit der sogenannten „Brownschen Molekularbewegung“ identisch sind; die mir erreichbaren Angaben über letztere sind jedoch so ungenau, daß ich mir hierüber kein Urteil bilden konnte."
+- translation: "It is possible that the motions treated here are identical with the so-called Brownian molecular motion; but the data on the latter that I can get are so imprecise that I could not form a judgement." (agent)
+- edition opened: leaf 172, IMG
+- note: none
+
+### L37-E03
+- claim: The paper gives the diffusion coefficient D = (RT/N)/(6πkP) from osmotic pressure and Stokes drag.
+- class: content of a paper
+- source: same, pp. 554-555.
+- type: D
+- quote: "D = RT/N · 1/(6πkP)"
+- translation: formula
+- edition opened: leaves 177-178, IMG
+- note: claim label "model of the time" (dilute, no slip, sphere large against the molecules of the liquid).
+
+### L37-E04
+- claim: The paper derives λ_x = sqrt(2Dt) from independent displacements in intervals τ.
+- class: content of a paper
+- source: same, pp. 556-559.
+- type: D
+- quote: "so groß, daß die in zwei aufeinanderfolgenden Zeitintervallen τ von einem Teilchen ausgeführten Bewegungen als voneinander unabhängige Ereignisse aufzufassen sind"
+- translation: "so large that the motions of a particle in two successive intervals τ can be taken as independent events" (agent)
+- edition opened: leaves 179-182, IMG
+- note: existence of τ is an assumption.
+
+### L37-E05
+- claim: The paper's example gives 0.8 µm in 1 s for a particle of 1 µm diameter, with N = 6·10^23 and k = 1.35·10^-2 for water called 17° C.
+- class: content of a paper
+- source: same, p. 559.
+- type: D
+- quote: "λ_x = 8·10^-5 cm = 0,8 Mikron"
+- translation: "0.8 micron" (agent)
+- edition opened: leaf 182, IMG
+- note: k = 0,0135 is the value that paper B (p. 305) gives for 9,5°.
+
+### L37-E06
+- claim: The paper ends with a wish that a researcher decides the question soon.
+- class: quote
+- source: same, p. 560.
+- type: D
+- quote: "Möge es bald einem Forscher gelingen, die hier aufgeworfene, für die Theorie der Wärme wichtige Frage zu entscheiden!"
+- translation: "May a researcher soon succeed in deciding the question raised here, which is important for the theory of heat!" (agent)
+- edition opened: leaf 183, IMG
+- note: none
+
+### L37-E07
+- claim: Einstein dated the main text in Bern on 30 April 1905; the Annalen received it on 19 August 1905; he added a supplement dated January 1906.
+- class: act
+- source: A. Einstein, "Eine neue Bestimmung der Moleküldimensionen", Ann. Phys. (4) 19, pp. 305-306, 1906.
+- type: D
+- quote: "Bern, den 30. April 1905. (Eingegangen 19. August 1905.)" ... "Bern, Januar 1906."
+- translation: "Bern, 30 April 1905. (Received 19 August 1905.)" ... "Bern, January 1906." (agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_19_2, leaves 98-99, IMG
+- note: the date of 30 April stands on the journal text; see part 7 for the separate thesis.
+
+### L37-E08
+- claim: The 1906 text states that a small volume fraction of rigid spheres raises the viscosity by the same fraction.
+- class: content of a paper
+- source: same, pp. 300-301.
+- type: D
+- quote: "so wächst dadurch der Koeffizient der inneren Reibung um einen Bruchteil, der gleich ist dem Gesamtvolumen der in der Volumeneinheit suspendierten Kugeln"
+- translation: "the viscosity grows by a fraction equal to the total volume of the spheres suspended in unit volume" (agent)
+- edition opened: leaves 93-94, IMG
+- note: wrong by the factor 5/2; corrected in 1911 (L37-E20).
+
+### L37-E09
+- claim: The 1905 main text gives P = 9.9·10^-8 cm and N = 2.1·10^23 from sugar data of Burkhard, Graham and Stefan.
+- class: content of a paper
+- source: same, p. 305.
+- type: D
+- quote: "P = 9,9 . 10^-8 cm, N = 2,1 . 10^23"
+- translation: numbers
+- edition opened: leaf 98, IMG
+- note: from NP^3 = 200 and NP = 2.08·10^16 the radius is 9.81·10^-8 cm; 9.9 comes out if N is rounded to 2.1·10^23 first.
+
+### L37-E10
+- claim: The January 1906 supplement gives N = 4.15·10^23 from data of Thovert and Hosking in the new Landolt-Börnstein tables.
+- class: content of a paper
+- source: same, p. 306.
+- type: D
+- quote: "Thovert fand (Tab. p. 372) für den Diffusionskoeffizienten von Zucker in Wasser bei 18,5° C. und der Konzentration 0,005 Mol./Liter den Wert 0,33 cm²/Tage."
+- translation: "Thovert found (table p. 372) for the diffusion coefficient of sugar in water at 18.5° C and concentration 0.005 mol/litre the value 0.33 cm²/day." (agent)
+- edition opened: leaves 98-99, IMG
+- note: the viscosity of water at 18.5° C is not printed.
+
+### L37-E11
+- claim: Einstein read the factor between the solution's effective volume and the solid sugar's volume as water bound to the molecule.
+- class: content of a paper
+- source: same, p. 302.
+- type: D
+- quote: "viermal größer" (with the reading of bound water on the same page)
+- translation: "four times larger" (agent)
+- edition opened: leaf 95, IMG
+- note: with the 1911 value 0.98 cm³ against 0.61 cm³ the bound water is about 0.6 of the sugar volume in place of 3; agent's inference, Einstein does not state it.
+
+### L37-E12
+- claim: Einstein signed the paper in December 1905 and the Annalen received it on 19 December 1905.
+- class: act
+- source: A. Einstein, "Zur Theorie der Brownschen Bewegung", Ann. Phys. (4) 19, p. 381, 1906.
+- type: D
+- quote: "Bern, Dezember 1905. (Eingegangen 19. Dezember 1905.)"
+- translation: "Bern, December 1905. (Received 19 December 1905.)" (agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_19_2, leaf 174, IMG
+- note: none
+
+### L37-E13
+- claim: Einstein states that Siedentopf told him, shortly after the May paper appeared, that Siedentopf and other physicists, probably first Gouy, had concluded from observation that Brownian motion is caused by the thermal motion of the liquid's molecules.
+- class: tie
+- source: same, p. 371.
+- type: D
+- quote: "Kurz nach dem Erscheinen meiner Arbeit ... teilte mir Hr. Siedentopf (Jena) mit, daß er und andere Physiker — zuerst wohl Hr. Prof. Gouy (Lyon) — durch direkte Beobachtung zu der Überzeugung gelangt seien, daß die sogenannte Brownsche Bewegung durch die ungeordnete Wärmebewegung der Flüssigkeitsmoleküle verursacht sei."
+- translation: "Shortly after my paper appeared ..., Mr Siedentopf (Jena) informed me that he and other physicists, first probably Prof. Gouy (Lyon), had become convinced by direct observation that the so-called Brownian motion is caused by the disordered thermal motion of the liquid's molecules." (agent)
+- edition opened: leaf 164, IMG
+- note: the print does not say that the communication was a letter.
+
+### L37-E14
+- claim: Einstein left the comparison with data to experimenters.
+- class: quote
+- source: same, p. 371.
+- type: D
+- quote: "sondern diese Vergleichung denjenigen überlassen, welche das Thema experimentell behandeln"
+- translation: "but leave this comparison to those who treat the subject by experiment" (agent)
+- edition opened: leaf 164, IMG
+- note: none
+
+### L37-E15
+- claim: The paper states the exponential distribution in height of suspended particles.
+- class: content of a paper
+- source: same, pp. 375-376.
+- type: D
+- quote: "dW = konst. e^{-(N/RT) v(ρ-ρ0) g x} dx"
+- translation: formula
+- edition opened: leaf 169, IMG
+- note: compare with Perrin's use of the law (task perrin).
+
+### L37-E16
+- claim: The paper gives the mean rotation of a sphere and the lower time limit of about 10^-7 s for 1 µm bodies in water.
+- class: content of a paper
+- source: same, pp. 379-381.
+- type: D
+- quote: "ca. 100 Winkelgrade" (rotation in 1 s for P = 0,5 µm)
+- translation: "about 100 degrees" (agent)
+- edition opened: leaves 172-174, IMG
+- note: claim label "model of the time"; numbers use N = 4·10^23.
+
+### L37-E17
+- claim: Weeks before January 1911 Bancelin, who measured viscosity of suspensions at Perrin's instigation, wrote to Einstein that the viscosity was much larger than the 1906 formula gives.
+- class: tie
+- source: A. Einstein, "Berichtigung zu meiner Arbeit: „Eine neue Bestimmung der Moleküldimensionen“", Ann. Phys. (4) 34, p. 591, 1911.
+- type: D
+- quote: "Vor einigen Wochen teilte mir Hr. Bacelin, der auf Veranlassung von Hrn. Perrin eine Experimentaluntersuchung über die Viskosität von Suspensionen ausführte, brieflich mit, daß der Viskositätskoeffizient von Suspensionen nach seinen Resultaten erheblich größer sei"
+- translation: "A few weeks ago Mr Bancelin, who at Mr Perrin's instigation carried out an experimental study of the viscosity of suspensions, informed me by letter that by his results the viscosity of suspensions is considerably larger" (agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1911_34_3, leaf 218, IMG
+- note: class Tie (Bancelin's letter caused the check). The letter itself is not opened.
+
+### L37-E18
+- claim: Einstein asked Hopf to check the calculation and Hopf found the error.
+- class: tie
+- source: same, p. 591.
+- type: D
+- quote: "Ich ersuchte deshalb Hrn. Hopf, meine Rechnungen nachzuprüfen, und er fand in der Tat einen Rechenfehler, der das Resultat erheblich fälscht."
+- translation: "I therefore asked Mr Hopf to check my calculations, and he did find an error that falsifies the result considerably." (agent)
+- edition opened: leaf 218, IMG
+- note: the note does not say that Hopf was an assistant.
+
+### L37-E19
+- claim: The error on p. 296 is a wrong differentiation in the stress components X_y and X_z.
+- class: content of a paper
+- source: same, p. 591.
+- type: D
+- quote: "die durch einen Fehler im Differenzieren der Geschwindigkeitskomponenten u, v, w gefälscht sind"
+- translation: "which are falsified by an error in differentiating the velocity components u, v, w" (agent)
+- edition opened: leaf 218, IMG
+- note: confirmed by own differentiation (check script).
+
+### L37-E20
+- claim: The corrected results are k* = k(1+2.5φ), 0.98 cm³ for 1 g of dissolved sugar, and N = 6.56·10^23.
+- class: content of a paper
+- source: same, p. 592.
+- type: D
+- quote: "2,5 mal stärker beeinflußt als nach der dort gefundenen Formel"
+- translation: "influenced 2.5 times more strongly than by the formula found there" (agent)
+- edition opened: leaf 219, IMG
+- note: claim label "exact theorem with conditions" only to first order in φ, for rigid spheres, no slip, no inertia.
+
+### L37-E21
+- claim: Smoluchowski's text was worked from a paper presented to the Krakow Academy on 9 July 1906 and was received by the Annalen on 7 September 1906.
+- class: act
+- source: M. von Smoluchowski, "Zur kinetischen Theorie der Brownschen Molekularbewegung und der Suspensionen", Ann. Phys. (4) 21, pp. 756, 780, 1906.
+- type: D
+- quote: "Bearbeitet nach einer am 9. Juli 1906 der Krakauer Akademie vorgelegten und demnächst in dem Bullet. Int. Crac. erscheinenden Abhandlung." ... "(Eingegangen 7. September 1906.)"
+- translation: "Worked from a paper presented to the Krakow Academy on 9 July 1906 and soon to appear in the Bulletin international." (agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_21_4, leaves 151, 175, IMG
+- note: the Bulletin printing is not opened.
+
+### L37-E22
+- claim: Smoluchowski states that Einstein's two papers led to the publication of results that Smoluchowski had obtained several years before.
+- class: use of work and judgement in print, no tie
+- source: same, p. 756.
+- type: D (statement on own earlier work: R for the earlier date)
+- quote: "welche ich vor mehreren Jahren in Verfolgung eines ganz verschiedenen Gedankenganges erhalten hatte"
+- translation: "which I had obtained several years ago by a quite different line of thought" (agent)
+- edition opened: leaf 151, IMG
+- note: class Use of work and Judgement in print. No document for the earlier date is in the paper. "led to" rests on "habe ich mich doch entschlossen, jene Überlegungen nunmehr zu veröffentlichen".
+
+### L37-E23
+- claim: Smoluchowski judged Einstein's methods ingenious, indirect and not always convincing.
+- class: judgement in print, no tie
+- source: same, p. 772.
+- type: D
+- quote: "möchte ich doch bemerken, daß sie auf Überlegungen indirekter Art beruhen, welche nicht immer ganz überzeugend erscheinen"
+- translation: "I must remark that they rest on considerations of an indirect kind, which do not always appear quite convincing" (agent)
+- edition opened: leaf 167, IMG
+- note: class Judgement in print.
+
+### L37-E24
+- claim: Smoluchowski's result agrees with Einstein's except for a number: Einstein's displacement is smaller in the ratio √(27/64). Smoluchowski ascribes this to different simplifying assumptions.
+- class: content of a paper
+- source: same, pp. 772-773.
+- type: D
+- quote: "der Unterschied besteht wieder nur in dem Zahlenfaktor, welcher bei Einstein im Verhältnis √27/64 kleiner ist"
+- translation: "the difference is again only in the numerical factor, which in Einstein is smaller in the ratio √(27/64)" (agent)
+- edition opened: leaf 167, IMG
+- note: the radical covers 27/64 (read on image).
+
+### L37-E25
+- claim: Smoluchowski regarded Brownian motion as visible proof of the molecular-kinetic hypotheses, as far as the knowledge of 1906 reached.
+- class: quote
+- source: same, p. 776.
+- type: D
+- quote: "soweit unsere gegenwärtigen Kenntnisse reichen, sind wir wohl berechtigt, das Brownsche Phänomen als einen augenscheinlichen Beweis unserer molekular-kinetischen Hypothesen anzusehen"
+- translation: "as far as our present knowledge reaches, we are justified in regarding the Brownian phenomenon as evident proof of our molecular-kinetic hypotheses" (agent)
+- edition opened: leaf 171, IMG
+- note: he asks for more exact measurements in the same sentence group.
+
+### L37-E26
+- claim: Sutherland signed the paper in Melbourne in March 1905 and it was printed in the June 1905 number.
+- class: act
+- source: William Sutherland, "A Dynamical Theory of Diffusion for Non-Electrolytes and the Molecular Mass of Albumin", Phil. Mag. (6) 9, pp. 781, 785, 1905.
+- type: D
+- quote: "Melbourne, March 1905."
+- translation: none needed
+- edition opened: https://zenodo.org/records/1430774/files/article.pdf?download=1, pp. 781, 785, IMG
+- note: none
+
+### L37-E27
+- claim: Sutherland states that a dynamical theory of diffusion with D inverse to radius and viscosity was outlined at Dunedin in 1904.
+- class: act
+- source: same, p. 781.
+- type: R (the author's statement on an earlier paper)
+- quote: "a purely dynamical theory of diffusion was outlined"
+- translation: none needed
+- edition opened: p. 781, IMG
+- note: the 1904 report is opened (part 8, L37-E32).
+
+### L37-E28
+- claim: Sutherland's relation is D = (RT/6πηaC) times a slip factor, with the limit 4π for complete slip.
+- class: content of a paper
+- source: same, p. 782.
+- type: D
+- quote: "If β=∞, that is, if there is no slipping of solution at surface of molecule, aD is the same for all molecules diffusing through a given solvent at a given temperature."
+- translation: none needed
+- edition opened: p. 782, IMG
+- note: no determination of C in the paper.
+
+### L37-E29
+- claim: Einstein's separate thesis was printed in Bern in 1905, submitted to the University of Zurich, with Kleiner and Burkhardt named as referees.
+- class: act
+- source: A. Einstein, "Eine neue Bestimmung der Moleküldimensionen", Inaugural-Dissertation, Bern, K. J. Wyss, 1905, title page.
+- type: D
+- quote: "Begutachtet von den Herren Prof. Dr. A. Kleiner und Prof. Dr. H. Burkhardt"
+- translation: "Reviewed by Professors A. Kleiner and H. Burkhardt" (agent)
+- edition opened: https://doi.org/10.3929/ethz-a-000565688, PDF page 2, IMG
+- note: H. Burkhardt (referee) is not "Burkhard", whose viscosity observations are used in §3. No referee report is opened.
+
+### L37-E30
+- claim: Einstein dedicated the thesis to Marcel Grossmann.
+- class: tie
+- source: same, dedication leaf.
+- type: D
+- quote: "Meinem Freunde Herrn Dr. Marcel Grossmann gewidmet"
+- translation: "Dedicated to my friend Dr Marcel Grossmann" (agent)
+- edition opened: PDF page 6, IMG
+- note: for the lives task. The Annalen text has no dedication.
+
+### L37-E31
+- claim: The thesis contains the same error in the stress components as the Annalen text.
+- class: content of a paper
+- source: same, p. 12.
+- type: D
+- quote: "X_η = +10kP³ Aξη/ρ^5 − 25kP³ η²(Aξ²+Bη²+Cζ²)/ρ^7"
+- translation: formula
+- edition opened: PDF page 15, IMG
+- note: none
+
+### L37-E32
+- claim: Sutherland's paper with D = RT/(6πηa) is listed for 12 January 1904 at the Dunedin meeting, and was printed in the report of 1905.
+- class: date
+- source: Report of the Tenth Meeting of the Australasian Association for the Advancement of Science, Dunedin 1904 (Wellington, 1905), pp. iv, 117, 119.
+- type: D
+- quote: "D = RT/6πηa" (p. 119, eq. 6); "Tuesday, 12th January, 1904." (p. iv)
+- translation: none needed
+- edition opened: https://archive.org/details/ReportTenthMeet00Thom, IMG
+- note: the month of printing is not found. The formula prints no number of molecules per gram-molecule.
+
+### L37-E33
+- claim: The 3rd edition of Landolt-Börnstein, p. 81, gives Hosking's viscosities of sugar solutions that Einstein used in January 1906.
+- class: act
+- source: Landolt-Börnstein, Physikalisch-chemische Tabellen, 3. Aufl., Berlin 1905, p. 81, Tab. 39.
+- type: D
+- quote: "Beobachter: Hosking. Zuckerlösungen."
+- translation: "Observer: Hosking. Sugar solutions." (agent)
+- edition opened: https://archive.org/details/landoltbrnstein00landgoog, leaf 101, IMG
+- note: the slope 0.00025 lies between the slopes from the table's intervals (0.00014 to 0.00028).
+
+### L37-E34
+- claim: Einstein wrote to Perrin on 11 November 1909 about Perrin's treatise and asked for a viscosity measurement on Perrin's suspension.
+- class: tie
+- source: Einstein to Perrin, 11 November 1909, CPAE 5, doc. 186 (in Škvarla 2024, article pages near the heading "Einstein's doubts").
+- type: D (document known from a secondary quotation, access SEC)
+- quote: "I thought it impossible to study Brownian motion so precisely. It is fortunate for this subject that you have taken care of it."
+- translation: CPAE's or Škvarla's (not marked)
+- edition opened: https://d-nb.info/1353387542/34 , PDF page 17, SEC
+- note: the same letter, as quoted, compares 61·10^22 (Planck) with 70.6·10^22 (Perrin); the memoir prints 70,5. For the lives task and the perrin task.
+
+### L37-E35
+- claim: On 27 December 1910 Einstein put the discrepancy between Bancelin's viscosity and the theory to Ludwig Hopf.
+- class: tie
+- source: Einstein to Hopf, 27 December 1910, CPAE 5, doc. 239.
+- type: D (document known from a secondary quotation, access SEC)
+- quote: "Either there is an error in the work, or the volume of Perrin's suspended substance in the suspended state is greater than Perrin believes."
+- translation: as quoted
+- edition opened: same, PDF page 20, SEC
+- note: Bancelin's factor 3.9 or 3.8 against the predicted 1.
+
+### L37-E36
+- claim: On 12 January 1911 Einstein told Perrin that Hopf had found the error, in the components X_η and X_ζ.
+- class: act
+- source: Einstein to Perrin, 12 January 1911, CPAE 5, doc. 244.
+- type: D (document known from a secondary quotation, access SEC)
+- quote: "A friend of mine, Dr Hopf, has now repeated my calculations and he indeed found a mathematical error. In my calculation of the components of the pressure Xη& Xξ at the end of §1 of the paper, I differentiated the expressions for u, v, w incorrectly."
+- translation: as quoted ("Xξ" is so in the quoting paper; the components wrong on p. 296 are X_η and X_ζ)
+- edition opened: same, PDF page 21, SEC
+- note: agrees with the page finding (L37-E17 to E20). Einstein calls Hopf a friend, not an assistant.
+
+### L37-E37
+- claim: Einstein wrote to Smoluchowski on 11 June 1908, sending papers and asking for Smoluchowski's.
+- class: tie
+- source: Einstein to Smoluchowski, 11 June 1908, CPAE 5, doc. 105.
+- type: D (document known from a secondary quotation, access SEC)
+- quote: "At the same time, I wish to ask you to send me your papers, for I would like to study them more thoroughly"
+- translation: as quoted
+- edition opened: same, PDF page 9, SEC
+- note: proves a direct contact by 1908. For the lives task.
+
+### L37-E38
+- claim: Smoluchowski drafted a letter to Perrin, dated 24 January 1909, that gives the priority for the displacement formula to Einstein.
+- class: cross-over
+- source: Smoluchowski to Perrin, 24 January 1909, as quoted by Škvarla.
+- type: D
+- quote: "I indulge in recording that the priority is due Einstein (1905a, b)"
+- translation: as quoted
+- edition opened: same, PDF page 8, SEC
+- note: Škvarla's source for the letter is not followed up; the lives report (V07) has a draft, and its sending is not verified (corrected at step 6 integration, 2026-12-22). The same letter states work on the subject "since 1900".
+
+### L37-E39
+- claim: The same edition, p. 372, gives Thovert's diffusion coefficient 0.33 cm²/day for sugar at 18.5° C and 0.005 mol/l, as Einstein quotes it.
+- class: act
+- source: Landolt-Börnstein, Physikalisch-chemische Tabellen, 3. Aufl., Berlin 1905, p. 372, Tab. 132c.
+- type: D
+- quote: "0,005 | 18,5 | 0,33" (row "Zucker", observer Thovert)
+- translation: numbers
+- edition opened: https://archive.org/details/physikalischche01landgoog, leaf 398, IMG
+- note: none
+
+## Perrin, Chaudesaigues and Dabrowski, 1908 to 1911
+
+### L37-P01
+- claim: On 11 May 1908 Perrin stated that he hoped to prove that molecular agitation is the only cause of Brownian motion.
+- class: act
+- source: J. Perrin, "L'agitation moléculaire et le mouvement brownien", CR 146, 1908, p.968; first printing.
+- type: D
+- quote: "J'espère prouver, par les expériences qui vont être résumées, que l'agitation moléculaire est bien réellement cause, et cause unique, du mouvement brownien."
+- translation: "I hope to prove, by the experiments summarized below, that molecular agitation is really the cause, and the only cause, of Brownian motion."
+- edition opened: https://archive.org/details/comptesrendusheb146acad, leaf 984, IMG.
+- note: presented by J. Violle.
+
+### L37-P02
+- claim: In the same note Perrin gave his first value, N = 6,7.10^23.
+- class: content of a paper
+- source: as L37-P01, p.970.
+- type: D
+- quote: "Leur nombre N par molécule-gramme, déduit de l'égalité précédente, supposée rigoureuse, est 6,7.10^23."
+- translation: "Their number N per gram-molecule, deduced from the preceding equality, assumed exact, is 6,7.10^23."
+- edition opened: leaf 986, IMG.
+- note: density 1,35 was wrong (L37-P07, L37-P08).
+
+### L37-P03
+- claim: Duclaux judged in print that Perrin's work seemed to decide the question, but raised objections on solubility, density and Stokes's law.
+- class: cross-over
+- source: J. Duclaux, "Pression osmotique et mouvement brownien", CR 147, 1908, p.132.
+- type: D
+- quote: "les recherches très originales et très intéressantes de M. Perrin ont conduit à une concordance presque absolue entre l'expérience et l'hypothèse cinétique, et semblent trancher le débat d'une manière définitive."
+- translation: "Mr Perrin's very original and interesting research has led to an almost absolute agreement between experiment and the kinetic hypothesis, and seems to settle the debate definitively."
+- edition opened: .../comptesrendusheb147acad, leaf 138, IMG.
+- note: dispute in print in both directions (L37-P04, L37-P07).
+
+### L37-P04
+- claim: Perrin accepted Duclaux's doubt on Stokes's law and tested the law directly (7 September 1908).
+- class: cross-over
+- source: CR 147, 1908, p.476.
+- type: D
+- quote: "comme l'a dit J. Duclaux dans une critique amicale et approfondie de mon travail, on est parfaitement fondé à trouver alors bien hasardeuses les applications de la loi de Stokes. J'ai donc tenté un contrôle expérimental direct."
+- translation: "as J. Duclaux said in a friendly and thorough criticism of my work, one is fully justified in finding the applications of Stokes's law very risky. I therefore attempted a direct experimental check."
+- edition opened: leaf 486, IMG.
+- note: none.
+
+### L37-P05
+- claim: Perrin reported that Stokes's law holds for radii near 0,1 um.
+- class: content of a paper
+- source: CR 147, 1908, p.476.
+- type: D
+- quote: "La loi de Stokes est donc certainement vérifiée pour des rayons de l'ordre du dixième de micron"
+- translation: "Stokes's law is therefore certainly verified for radii of the order of a tenth of a micron"
+- edition opened: leaf 486, IMG.
+- note: table in 5.4.
+
+### L37-P06
+- claim: On 21 September 1908 Perrin gave corrected and new values N = 5,7, 6,0 and 5,4 (10^23).
+- class: content of a paper
+- source: CR 147, 1908, pp.531-532.
+- type: D
+- quote: "Toutes rectifications faites, ma première émulsion donne pour k la valeur 42,5.10^-15 qui a bien l'ordre de grandeur prévu, et correspond à N = 5,7.10^23."
+- translation: "With all corrections made, my first emulsion gives for k the value 42,5.10^-15, which has the expected order of magnitude and corresponds to N = 5,7.10^23."
+- edition opened: leaves 541-542, IMG.
+- note: none.
+
+### L37-P07
+- claim: Perrin stated that his first value had errors, in particular in the grain density, as Duclaux had observed.
+- class: act
+- source: CR 147, 1908, p.531.
+- type: D
+- quote: "Mais j'avais fait quelques erreurs, en particulier sur la densité des granules (comme J. Duclaux l'a très justement fait observer, sans en donner je crois la raison exacte qui a son intérêt et que j'expliquerai)."
+- translation: "But I had made some errors, in particular on the density of the grains (as J. Duclaux very rightly observed, without giving, I think, the exact reason, which is of interest and which I shall explain)."
+- edition opened: leaf 541, IMG.
+- note: none.
+
+### L37-P08
+- claim: In 1909 Perrin wrote that badly washed grains had slightly falsified his first determinations.
+- class: act
+- source: memoir, p.40; first printing.
+- type: R
+- quote: "Cette cause d'erreur, bientôt reconnue, a légèrement faussé mes premières déterminations"
+- translation: "This cause of error, soon recognized, slightly falsified my first determinations"
+- edition opened: Gallica f46, IMG.
+- note: none.
+
+### L37-P09
+- claim: On 5 October 1908 Perrin gave N = 71.10^22 and e = 4,1.10^-10 from 13 000 grains.
+- class: content of a paper
+- source: CR 147, 1908, p.595.
+- type: D
+- quote: "En conséquence de ces mesures, je crois pouvoir donner N = 71.10^22"
+- translation: "As a consequence of these measurements, I believe I can give N = 71.10^22"
+- edition opened: leaf 605, IMG.
+- note: the same data give 70,5 in 1909.
+
+### L37-P10
+- claim: Chaudesaigues tested Einstein's formula in Perrin's laboratory with grains that Perrin prepared and measured.
+- class: tie
+- source: Chaudesaigues, CR 147, 1908, p.1045.
+- type: D
+- quote: "C'est ce que j'ai pu faire, dans le laboratoire de M. Jean Perrin, avec des grains sphériques de gomme gutte préparés par lui"
+- translation: "This I was able to do, in Mr Jean Perrin's laboratory, with spherical grains of gamboge prepared by him"
+- edition opened: leaf 1055, IMG.
+- note: memoir p.76 calls him "Un étudiant qui travaillait dans mon laboratoire"; p.114 thanks him.
+
+### L37-P11
+- claim: Chaudesaigues concluded that Einstein's formula is exact.
+- class: cross-over
+- source: CR 147, 1908, p.1045.
+- type: D
+- quote: "Bref, la formule d'Einstein doit être regardée comme exacte."
+- translation: "In short, Einstein's formula must be regarded as exact."
+- edition opened: leaf 1055, IMG.
+- note: his value 64 was an arithmetic error (L37-P18).
+
+### L37-P12
+- claim: Perrin learned after May 1908 that Einstein and Smoluchowski had each seen that equipartition gives the exponential distribution.
+- class: cross-over
+- source: memoir, pp.32-33, footnote.
+- type: R
+- quote: "J'ai su depuis que, séparément, Einstein et Smoluchowski [...] avaient déjà vu que la répartition exponentielle est une conséquence nécessaire de l'équipartition de l'énergie."
+- translation: "I have since learned that Einstein and Smoluchowski had separately already seen that the exponential distribution is a necessary consequence of the equipartition of energy."
+- edition opened: Gallica f38-f39, IMG.
+- note: he adds that they seem not to have thought of an experimentum crucis.
+
+### L37-P13
+- claim: Perrin credited Smoluchowski with a formula close to Einstein's, found almost at the same time by another way.
+- class: cross-over
+- source: memoir, p.70, footnote.
+- type: D
+- quote: "presque en même temps qu'Einstein et par une autre voie, Smoluchowski est arrivé à une formule peu différente"
+- translation: "almost at the same time as Einstein and by another way, Smoluchowski arrived at a formula that differs little"
+- edition opened: Gallica f76, IMG.
+- note: class "judgement in print". No meeting found. A draft of a letter from Smoluchowski to Perrin of 24 January 1909 is known from a secondary quotation (lives report, V07; sending not verified).
+
+### L37-P14
+- claim: Perrin judged that Svedberg's displacement measurements did not support Svedberg's conclusions.
+- class: cross-over
+- source: memoir, p.72.
+- type: D
+- quote: "ne me paraît pas justifier les conclusions optimistes qu'il en tire et laisse sans réponse la question posée"
+- translation: "does not seem to me to justify the optimistic conclusions he draws, and leaves the question unanswered"
+- edition opened: Gallica f78, IMG.
+- note: judgement in print.
+
+### L37-P15
+- claim: Perrin said that he owes the idea of the target construction to Langevin.
+- class: tie
+- source: memoir, p.83.
+- type: D
+- quote: "dont je dois l'idée à Langevin"
+- translation: "the idea of which I owe to Langevin"
+- edition opened: Gallica f89, IMG.
+- note: shows an idea received from Langevin; the date and form of the exchange are not stated.
+
+### L37-P16
+- claim: Dabrowski pressed Perrin to repeat the experiments on mastic and worked on them with Perrin.
+- class: tie
+- source: memoir, p.114.
+- type: D
+- quote: "je dois à l'insistance amicale de M. Dabrowski d'avoir recommencé sur une seconde substance, le mastic, les expériences d'abord faites sur la gomme-gutte"
+- translation: "I owe to Mr Dabrowski's friendly insistence that I repeated on a second substance, mastic, the experiments first done on gamboge"
+- edition opened: Gallica f120, IMG.
+- note: joint note CR 149, 477.
+
+### L37-P17
+- claim: Dastre lent Perrin the centrifuge for the fractionation.
+- class: tie
+- source: memoir, p.114.
+- type: D
+- quote: "M. Dastre, qui a bien voulu mettre à ma disposition une puissante machine à centrifuger, indispensable à mes fractionnements."
+- translation: "Mr Dastre, who kindly put at my disposal a powerful centrifuge, indispensable for my fractionations."
+- edition opened: Gallica f120, IMG.
+- note: none.
+
+### L37-P18
+- claim: On 6 September 1909 Perrin and Dabrowski corrected Chaudesaigues's 64 to 70.
+- class: act
+- source: Perrin and Dabrowski, CR 149, 1909, p.478.
+- type: D
+- quote: "Les pointés ont donné pour N la valeur 70.10^22 (et non 64.10^22, comme on l'a publié par suite d'une erreur de calcul)."
+- translation: "The pointings gave N = 70.10^22 (and not 64.10^22, as was published because of an error of calculation)."
+- edition opened: .../comptesrendusheb149acad, leaf 484, IMG.
+- note: memoir p.78 gives 68,7 for the weighted value.
+
+### L37-P19
+- claim: The joint note gave a mean N of 70,75 from all series and kept e = 4,1.10^-10.
+- class: content of a paper
+- source: CR 149, 1909, p.479.
+- type: D
+- quote: "soit en moyenne 70,75. La série la plus complète (gomme-gutte) et probablement la plus sûre avait donné 70,5. L'écart est insignifiant."
+- translation: "that is, 70,75 on average. The most complete series (gamboge), probably the most reliable, had given 70,5. The difference is insignificant."
+- edition opened: leaf 485, IMG.
+- note: no uncertainty stated.
+
+### L37-P20
+- claim: On 27 September 1909 Perrin reported the first experimental study of rotational Brownian motion.
+- class: content of a paper
+- source: Perrin, CR 149, 1909, p.549.
+- type: D
+- quote: "n'a encore fait l'objet d'aucune étude expérimentale"
+- translation: "has not yet been the object of any experimental study"
+- edition opened: leaf 555, IMG.
+- note: priority is Perrin's own statement.
+
+### L37-P21
+- claim: In September 1909 Perrin wrote that it becomes difficult to deny that molecules are real.
+- class: content of a paper
+- source: memoir, p.61.
+- type: D
+- quote: "il devient assez difficile de nier la réalité objective des molécules."
+- translation: "it becomes rather difficult to deny the objective reality of molecules."
+- edition opened: Gallica f67, IMG.
+- note: none.
+
+### L37-P22
+- claim: Violle's report for the Planté prize says that V. Henri denied Einstein's formula and that Perrin had it retested by a pupil, then himself with Dabrowski.
+- class: tie
+- source: J. Violle, report, CR 149, 1909, p.1210.
+- type: D
+- quote: "Grossièrement vérifiée par Svedberg, puis niée par V. Henri, elle a été reprise, à la demande de M. Perrin, par un de ses élèves, M. Chaudesaigues, puis par M. Perrin lui-même, aidé de M. Dabrowski."
+- translation: "Roughly verified by Svedberg, then denied by V. Henri, it was taken up again, at Mr Perrin's request, by one of his pupils, Mr Chaudesaigues, then by Mr Perrin himself, helped by Mr Dabrowski."
+- edition opened: leaf 1220, IMG.
+- note: the Académie awarded the prize (séance 20 December 1909).
+
+### L37-P23
+- claim: In December 1909 Perrin asked for molecular reality the same credence as for the conservation of energy or Carnot's principle.
+- class: content of a paper
+- source: Le Radium 6, 1909, p.360.
+- type: D
+- quote: "il pourra sembler raisonnable d'accorder à la Réalité objective des molécules, posée comme principe fondamental de l'Atomistique, le même degré de créance que par exemple au principe de la conservation de l'énergie ou au principe de Carnot."
+- translation: "it may seem reasonable to give the objective reality of molecules, set as a fundamental principle of atomism, the same degree of credence as, for example, the principle of the conservation of energy or Carnot's principle."
+- edition opened: HAL copy, p.360, IMG.
+- note: none.
+
+### L37-P24
+- claim: Einstein wrote to Perrin on 11 November 1909 that he had thought so precise a study of Brownian motion impossible.
+- class: tie
+- source: Einstein to Perrin, 11 November 1909, CPAE 5 Doc. 186, as quoted by J. Renn, Ann. Phys. (Leipzig) 14 Suppl. (2005) note 48.
+- type: D
+- quote: "Ich hätte es für unmöglich gehalten, die Brown'sche Bewegung so präzis zu untersuchen; es ist ein Glück für diese Materie, dass Sie sich ihrer angenommen haben."
+- translation: "I would have thought it impossible to study Brownian motion so precisely; it is fortunate for this subject that you have taken it up."
+- edition opened: https://www.physik.uni-augsburg.de/theo1/hanggi/History/Renn.pdf, SEC.
+- note: CPAE not opened.
+
+### L37-P25
+- claim: In the same letter Einstein doubted the difference between Planck's 61 and Perrin's value and proposed a viscosity check of the grain volume.
+- class: cross-over
+- source: as L37-P24, as translated by J. Skvarla, Arch. Hist. Exact Sci. 78 (2024), section 3.3.
+- type: D
+- quote: "It might be quite interesting to apply to your suspension the method for the determination of the volume of the suspended substance from the viscosity coefficient and compare it with the results of your method."
+- translation: English of Skvarla; the German was not seen.
+- edition opened: https://d-nb.info/1353387542/34, SEC.
+- note: the quote is a translation, not the original words.
+
+### L37-P26
+- claim: Bancelin wrote to Einstein that his viscosity measurements exceeded the formula; Einstein corrected the factor to 2,5.
+- class: tie
+- source: Bancelin, "La viscosité des émulsions", CR 152, 1911, p.1383.
+- type: D
+- quote: "J'écrivis à M. Einstein, qui voulut bien reprendre ses calculs et qui trouva que sa théorie devait en réalité conduire à l'équation k' = k(1 + 2,5 phi), ce dont il m'avertit aussitôt."
+- translation: "I wrote to Mr Einstein, who kindly took up his calculations again and found that his theory should in fact lead to the equation k' = k(1 + 2,5 phi), of which he informed me at once."
+- edition opened: .../comptesrendusheb152acad, leaf 1391, IMG.
+- note: Bancelin measured 2,9.
+
+### L37-P27
+- claim: Einstein wrote to Perrin on 12 January 1911 that Hopf had found the error and asked whether the grains were swollen.
+- class: tie
+- source: CPAE 5 Doc. 244, as translated by Skvarla (2024).
+- type: D
+- quote: "A friend of mine, Dr Hopf, has now repeated my calculations and he indeed found a mathematical error."
+- translation: English of Skvarla.
+- edition opened: https://d-nb.info/1353387542/34, SEC.
+- note: none.
+
+### L37-P28
+- claim: On 1 May 1911 Perrin rejected the agreement of other methods near e = 4,8.10^-10 as probably accidental.
+- class: content of a paper
+- source: Perrin, "Les déterminations des grandeurs moléculaires", CR 152, 1911, p.1168.
+- type: D
+- quote: "nettement inférieure à celle qu'on tendait à admettre dans ces derniers temps par suite des concordances, je crois accidentelles, qui se faisaient autour de la valeur de 4,8.10^-10."
+- translation: "clearly lower than the one that people tended to accept lately because of agreements, accidental in my view, around the value 4,8.10^-10."
+- edition opened: leaf 1176, IMG.
+- note: modern e = 4,803.10^-10.
+
+### L37-P29
+- claim: Jules Roux started work on Stokes's law for liquid drops because Perrin pointed out the doubt to him.
+- class: tie
+- source: J. Roux, "La charge de l'électron", CR 152, 1911, p.1168.
+- type: D
+- quote: "m'a été signalée par M. Jean Perrin et qui m'a déterminé à entreprendre le présent travail"
+- translation: "was pointed out to me by Mr Jean Perrin and decided me to undertake the present work"
+- edition opened: leaf 1176, IMG.
+- note: only the first page of Roux's note was read.
+
+### L37-P30
+- claim: On 22 May 1911 Perrin gave N = 68,3 (distribution) and 68,8 (displacements) and an error for e probably below 2 %.
+- class: content of a paper
+- source: Perrin, "Les grandeurs moléculaires (nouvelles mesures)", CR 152, 1911, pp.1381-1382.
+- type: D
+- quote: "Bref, avec une erreur probablement inférieure à 2 pour 100, le mouvement brownien donne pour l'électron la valeur 4,2.10^-10"
+- translation: "In short, with an error probably below 2 per 100, Brownian motion gives for the electron the value 4,2.10^-10"
+- edition opened: leaf 1390, IMG.
+- note: new emulsion: 4 months of centrifuging, a = 0,367 um, 17 000 grains on 70 photographs, 1500 displacement segments. The basis of the 2 % is not given.
+
+## Rutherford and Geiger 1908, Regener 1909, Millikan 1911
+
+### L37-C01
+- claim: Rutherford and Geiger counted α particles one by one by the electrometer throws that each made through ionisation by collision.
+- class: content of a paper
+- source: E. Rutherford, H. Geiger, "An Electrical Method of Counting the Number of α-Particles from Radio-active Substances", Proc. R. Soc. London A 81, 1908, pp. 141-161; first printing.
+- type: D
+- quote: "For a given intensity of radiation at a given distance, the average number of throws observed in the electrometer in a given interval is independent of the pressure or nature of the gas, and also of the magnification of the ionisation."
+- translation: none needed.
+- edition opened: https://archive.org/details/in.ernet.dli.2015.7543, leaf 165 (p. 155), IMG
+- note: measured finding.
+
+### L37-C02
+- claim: They found 3.4 x 10^10 α particles per second from the radium C of 1 gramme of radium, after a correction estimated at not more than 3 per cent on a mean of 3.28 x 10^10.
+- class: content of a paper
+- source: as L37-C01.
+- type: D
+- quote: "We consequently conclude that, on an average, 3·4 × 10^10 α-particles are expelled per second from the radium C present in 1 gramme of radium in equilibrium."
+- translation: none needed.
+- edition opened: same URL, leaf 166 (p. 156), IMG
+- note: no total uncertainty printed.
+
+### L37-C03
+- claim: Geiger was John Harling Fellow at the University of Manchester, and Rutherford was Professor of Physics there, when they wrote the two papers.
+- class: tie
+- source: as L37-C01, title head p. 141.
+- type: D
+- quote: "H. Geiger, Ph.D., John Harling Fellow, University of Manchester."
+- translation: none needed.
+- edition opened: same URL, leaf 151, IMG
+- note: joint work. The paper does not state who paid the fellowship or did which part.
+
+### L37-C04
+- claim: Rutherford and Geiger concluded that the α particle carries 2e and that e is near 4.65 x 10^-10 esu.
+- class: content of a paper
+- source: E. Rutherford, H. Geiger, "The Charge and Nature of the α-Particle", Proc. R. Soc. London A 81, 1908, pp. 162-173; first printing. Title as in the volume.
+- type: D
+- quote: "we may conclude with some certainty that the α-particle carries a charge 2e, and that the value of e is not very different from 4·65 × 10^-10 E.S. unit."
+- translation: none needed.
+- edition opened: same URL, p. 171 (leaf 181), IMG
+- note: E = 9.3 x 10^-10 is measured; the factor 2 is an inference.
+
+### L37-C05
+- claim: Rutherford and Geiger noted in print that Planck had deduced e = 4.69 x 10^-10 from radiation theory.
+- class: cross-over
+- source: as L37-C04, p. 171, footnote.
+- type: D
+- quote: "It is of interest to note that Planck deduced a value of e = 4·69 x 10^-10 E.S. unit from a general optical theory of the natural temperature-radiation."
+- translation: none needed.
+- edition opened: same URL, leaf 181, IMG
+- note: use of work, not a tie.
+
+### L37-C06
+- claim: Regener counted scintillations from polonium, measured the charge, and obtained e = 4.79 x 10^-10 with 2e assumed, which he estimated good to 3 per cent.
+- class: content of a paper
+- source: E. Regener, "Über Zählung der α-Teilchen durch die Szintillation und über die Größe des elektrischen Elementarquantums", Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften, 1909, pp. 948-965; first printing.
+- type: D
+- quote: "Es kann also der angegebene Wert des Elementarquantums schätzungsweise auf 3 Prozent genau sein."
+- translation: "The stated value of the elementary quantum may therefore be accurate to about 3 per cent, as an estimate." (agent)
+- edition opened: https://archive.org/details/sitzungsberichte1909deut, leaf 137 (p. 965), IMG
+- note: Millikan (p. 392) calls the 3 per cent a probable error.
+
+### L37-C07
+- claim: Millikan isolated single oil drops and saw their charge change only by whole multiples of one quantity.
+- class: content of a paper
+- source: R. A. Millikan, Phys. Rev. 32, no. 4, April 1911, pp. 349-397; first printing.
+- type: D
+- quote: "in not one single instance has there been any change which did not represent the advent upon the drop of one definite invariable quantity of electricity, or a very small multiple of that quantity."
+- translation: none needed.
+- edition opened: https://archive.org/details/sim_physical-review_1911-04_32_4, leaf 12 (p. 359), IMG
+- note: none.
+
+### L37-C08
+- claim: Millikan's printed result is e = 4.891 x 10^-10 esu.
+- class: content of a paper
+- source: as L37-C07, p. 384, footnote.
+- type: D
+- quote: "so that the most reliable value obtainable from the work thus far done is e = 4.891 X 10^-10."
+- translation: none needed.
+- edition opened: same URL, leaf 37, IMG
+- note: scatter probable error 0.04 per cent (p. 385).
+
+### L37-C09
+- claim: Millikan says that the accuracy of e is limited by the accuracy of the viscosity of air.
+- class: quote
+- source: as L37-C07, p. 385.
+- type: D
+- quote: "the accuracy with which e is known is limited by that which has been attained in the measurement of this constant."
+- translation: none needed.
+- edition opened: same URL, leaf 38, IMG
+- note: none.
+
+### L37-C10
+- claim: Millikan states that three drops of a 47-day series were left out of Table XIII as probably double.
+- class: content of a paper
+- source: as L37-C07, pp. 375-376.
+- type: D
+- quote: "The three drops which have been excluded all yielded values of e1 from two to four per cent. too low to fall upon a smooth e1v1 curve like that shown in Fig. 2"
+- translation: none needed.
+- edition opened: same URL, leaves 28-29, IMG
+- note: the paper does not print the three drops. Later discussions of his selection were not opened.
+
+### L37-C11
+- claim: Harvey Fletcher took observations with Millikan between December 1909 and May 1910 and was thanked for assisting throughout.
+- class: tie
+- source: as L37-C07, pp. 359 and 397.
+- type: D
+- quote: "I wish also to acknowledge my great indebtedness to Mr. Harvey Fletcher who has most ably assisted me throughout the whole of this investigation."
+- translation: none needed.
+- edition opened: same URL, leaf 50 (p. 397), IMG
+- note: joint work. No judgement on credit; no document on it was opened.
+
+### L37-C12
+- claim: With Ne = 9655 electromagnetic units, Millikan printed N = 5.922 x 10^23 molecules per gramme-molecule.
+- class: content of a paper
+- source: as L37-C07, p. 396.
+- type: D
+- quote: "The Faraday constant is taken as Ne = 9,655 absolute electromagnetic units."
+- translation: none needed.
+- edition opened: same URL, leaf 49, IMG
+- note: N = 5.922 x 10^23 is on the same page.
+
+## People, ties and images
+
+### L37-V01
+- claim: Einstein wrote to Perrin on 11 November 1909 that he had held so precise a study of Brownian motion to be impossible.
+- class: tie
+- source: A. Einstein to J. Perrin, 11 November 1909, Collected Papers 5, Doc. 186, quoted by J. Renn, Ann. Phys. (Leipzig) 14 Suppl. (2005), note 48; reprint of a letter.
+- type: D
+- quote: "Ich hätte es für unmöglich gehalten, die Brown'sche Bewegung so präzis zu untersuchen; es ist ein Glück für diese Materie, dass Sie sich ihrer angenommen haben."
+- translation: translation by the agent: I would have held it impossible to examine the Brownian motion so precisely; it is fortunate for this subject that you have taken it up.
+- edition opened: https://www.physik.uni-augsburg.de/theo1/hanggi/History/Renn.pdf , note 48, SEC
+- note: CPAE 5 not opened.
+
+### L37-V02
+- claim: On 12 January 1911 Einstein wrote to Perrin that Hopf had found a mathematical error in Einstein's viscosity calculation.
+- class: tie
+- source: A. Einstein to J. Perrin, 12 January 1911, Collected Papers 5, Doc. 244, in English in J. Škvarla, Arch. Hist. Exact Sci. 78 (2024) 833-881; reprint of a letter.
+- type: D
+- quote: "A friend of mine, Dr Hopf, has now repeated my calculations and he indeed found a mathematical error"
+- translation: the quote is a translation; German not obtained.
+- edition opened: https://d-nb.info/1353387542/34 , SEC
+- note: none
+
+### L37-V03
+- claim: Bancelin, working at Perrin's prompting, told Einstein by letter that the measured viscosity of suspensions was considerably larger than Einstein's formula gave.
+- class: tie
+- source: A. Einstein, Ann. Phys. (4) 34 (1911), p. 591; first printing.
+- type: D
+- quote: "Vor einigen Wochen teilte mir Hr. Bacelin, der auf Veranlassung von Hrn. Perrin eine Experimentaluntersuchung über die Viskosität von Suspensionen ausführte, brieflich mit, daß der Viskositätskoeffizient von Suspensionen nach seinen Resultaten erheblich größer sei"
+- translation: translation by the agent: Some weeks ago Mr Bancelin, who carried out an experimental study of the viscosity of suspensions at Mr Perrin's prompting, told me by letter that the viscosity coefficient of suspensions is, by their results, considerably larger.
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1911_34_3 , leaf 218, IMG
+- note: "Bacelin" is the print's spelling.
+
+### L37-V04
+- claim: Einstein asked Hopf to check the calculation, and Hopf found a calculating error.
+- class: tie
+- source: as L37-V03, p. 591.
+- type: D
+- quote: "Ich ersuchte deshalb Hrn. Hopf, meine Rechnungen nachzuprüfen, und er fand in der Tat einen Rechenfehler, der das Resultat erheblich fälscht."
+- translation: translation by the agent: I therefore asked Mr Hopf to check my calculations, and he did find a calculating error that considerably falsifies the result.
+- edition opened: same, leaf 218, IMG
+- note: none
+
+### L37-V05
+- claim: After the 1905 paper, Siedentopf told Einstein that physicists, probably Gouy first, had concluded from observation that Brownian motion is caused by molecular heat motion.
+- class: tie
+- source: A. Einstein, Ann. Phys. (4) 19 (1906), p. 371; first printing.
+- type: D
+- quote: "Kurz nach dem Erscheinen meiner Arbeit über die durch die Molekulartheorie der Wärme geforderte Bewegung von in Flüssigkeiten suspendierten Teilchen teilte mir Hr. Siedentopf (Jena) mit, daß er und andere Physiker — zuerst wohl Hr. Prof. Gouy (Lyon) — durch direkte Beobachtung zu der Überzeugung gelangt seien, daß die sogenannte Brownsche Bewegung durch die ungeordnete Wärmebewegung der Flüssigkeitsmoleküle verursacht sei."
+- translation: translation by the agent: in the tie section.
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1906_19_2 , leaf 164, IMG
+- note: none
+
+### L37-V06
+- claim: On 11 June 1908 Einstein sent Smoluchowski papers and asked for Smoluchowski's papers.
+- class: tie
+- source: Einstein to Smoluchowski, 11 June 1908, Collected Papers 5, Doc. 105, in English in Škvarla 2024.
+- type: D
+- quote: "I wish to ask you to send me your papers, for I would like to study them more thoroughly."
+- translation: the quote is a translation.
+- edition opened: https://d-nb.info/1353387542/34 , SEC
+- note: date and number confirmed in the chronology of CPAE 11 (SEC copy).
+
+### L37-V07
+- claim: On 24 January 1909 Smoluchowski drafted a letter to Perrin that gives priority for the displacement formula to Einstein.
+- class: tie
+- source: draft, Jagiellonian Library, Rkp. 9412 III, in English in Škvarla 2024.
+- type: D
+- quote: "Concerning what you want to know about my participation in the establishment of the formula"
+- translation: the quote is a translation from French.
+- edition opened: https://d-nb.info/1353387542/34 , SEC
+- note: draft; sending not verified.
+
+### L37-V08
+- claim: Perrin wrote that Langevin made Einstein's theory known to Perrin.
+- class: tie
+- source: J. Perrin, Notice sur les travaux scientifiques, Toulouse, Privat, 1923, p. 41; a retypeset copy, not the first printing.
+- type: R
+- quote: "grâce à M. Langevin, j'ai eu connaissance de cette théorie"
+- translation: translation by the agent: thanks to Mr Langevin, I learned of this theory.
+- edition opened: https://www.academie-sciences.fr/pdf/dossiers/Perrin/Perrin_pdf/Perrin_oeuvre.pdf , p. 41, OCR (PDF text layer)
+- note: none
+
+### L37-V09
+- claim: Perrin credits Chaudesaigues with most of the displacement readings for gamboge.
+- class: tie
+- source: J. Perrin, Ann. Chim. Phys. (8) 18 (1909), p. 114; first printing.
+- type: D
+- quote: "j'ai été aidé, pour cette dernière partie, par M. Chaudesaigues, qui a fait, avec beaucoup d'adresse, la plupart des pointés de déplacements pour la gomme-gutte"
+- translation: translation by the agent: for this last part I was helped by Mr Chaudesaigues, who made with much skill most of the displacement readings for gamboge.
+- edition opened: Gallica IIIF, ark bpt6k96034900, view 120, IMG
+- note: no Gallica picture for the book.
+
+### L37-V10
+- claim: Ostwald's 1908 preface names gas-ion counting and Brownian motion, with J. J. Thomson and Perrin, as experimental proof of the atomic nature of matter.
+- class: quote
+- source: W. Ostwald, Outlines of General Chemistry, transl. W. W. Taylor, London, Macmillan, 1912, pp. v-vi; translation of the 4th German edition.
+- type: D
+- quote: "I am now convinced that we have recently become possessed of experimental evidence of the discrete or grained nature of matter, which the atomic hypothesis sought in vain for hundreds and thousands of years."
+- translation: the quote is the printed translation.
+- edition opened: https://archive.org/details/outlinesgeneral00taylgoog , leaves 11-12, IMG
+- note: German print of 1909 not opened.
+
+### L37-V11
+- claim: Smoluchowski died of dysentery at Cracow on 5 September 1917, aged 45.
+- class: act
+- source: A. Einstein, Naturwissenschaften 5 (1917), pp. 737-738; first printing.
+- type: R
+- quote: "Am 5. September wurde uns einer der feinsinnigsten zeitgenössischen Theoretiker jäh durch den Tod entrissen"
+- translation: translation by the agent: On 5 September one of the finest theorists of our time was suddenly taken from us by death.
+- edition opened: https://link.springer.com/article/10.1007/BF02448010 , OCR
+- note: the next sentence gives dysentery, Cracow and age 45.
+
+### L37-V12
+- claim: Sutherland died at Kew, Melbourne, on 5 October 1911.
+- class: date
+- source: R. W. Home, "William Sutherland (1859-1911)", Australian Dictionary of Biography 12 (1990).
+- type: H
+- quote: "He died of a ruptured heart on 5 October 1911 at his family's Kew home"
+- translation: none needed.
+- edition opened: https://adb.anu.edu.au/biography/sutherland-william-8719 , SEC
+- note: none
+
+### L37-V13
+- claim: Perrin wrote that Bancelin, working in Perrin's laboratory, wished to verify Einstein's viscosity formula.
+- class: tie
+- source: J. Perrin, Les Atomes, Paris, Alcan, 1913, ch. IV.
+- type: R
+- quote: "M. Bancelin, qui travaillait dans mon laboratoire, désira vérifier la formule"
+- translation: translation by the agent: Mr Bancelin, who worked in my laboratory, wished to verify the formula.
+- edition opened: https://fr.wikisource.org/wiki/Les_Atomes/IV , SEC
+- note: after the end year; a later account.

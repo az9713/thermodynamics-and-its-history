@@ -41,7 +41,7 @@ Sources used:
 | V37-P18 | May 1908 | first note on emulsions (C. R. 146, p. 967) | AC p. 32 footnote; p. 75 footnote | D | IMG | change |
 | V37-P19 | 1908 to 1909 | helpers: Chaudesaigues (student), Dabrowski; Dastre lends a centrifuge | AC p. 114 | D | IMG | |
 | V37-P20 | September 1909 | the long memoir appears | AC signature line "(Septembre 1909.)" | D | IMG | |
-| V37-P21 | 1910 (DSB: 1909) | Prix Gaston Planté; 1910 Vallauri prize of the Turin Academy (NB: 1912) | NT sheet 2 | R | OCR | conflicts |
+| V37-P21 | 20 December 1909 | Prix Gaston Planté, public session of the Academy (C. R. 149, pp. 1207 to 1210, IMG, perrin report; the notice has 1910); Vallauri prize of the Turin Academy: 1910 (NB: 1912) | NT sheet 2 | R | OCR | conflicts |
 | V37-P22 | 1910 | professor of physical chemistry, Faculty of Sciences of Paris | FP; NT sheet 2; NB | H, R | IMG | change; stakes |
 | V37-P23 | 1911 | member of the Solvay Council | NT sheet 2 | R | OCR | belongs to chapter 39 |
 
@@ -62,7 +62,7 @@ The 1900 to 1909 sheets are in ch35-lives.md (V35-E1 to E29) and ch36-lives.md (
 |---|---|---|---|---|---|
 | V37-E1 | 30 April 1905; 19 August 1905 | thesis dated; received by the Annalen (the brief) | carried (V35-E24) | D | carried |
 | V37-E2 | 15 January 1906 | doctorate (ch35 E25, SEC) | carried | H | SEC |
-| V37-E3 | "Kurz nach dem Erscheinen" of the 1905 Brownian paper | Siedentopf (Jena) writes to Einstein | Ann. Phys. 19 (1906) p. 371 | D | IMG |
+| V37-E3 | "Kurz nach dem Erscheinen" of the 1905 Brownian paper | Siedentopf (Jena) informs Einstein ("teilte mir ... mit"; the print does not say how); between the appearance of the paper of 1905 and December 1905 | Ann. Phys. 19 (1906) p. 371 | D | IMG |
 | V37-E4 | 11 June 1908 | first letter found to Smoluchowski (postcard, papers sent, asks for Smoluchowski's) | CPAE 5 Doc. 105; chronology of vol. 11 | D | SEC |
 | V37-E5 | 11 November 1909 | letter to Perrin on the memoir | CPAE 5 Doc. 186; J. Renn 2005, note 48 | D | SEC |
 | V37-E6 | 28 July 1910 | son Eduard born (carried, V35-E28) | carried | H | SEC |
@@ -88,7 +88,7 @@ All rows are H or R from web pages (SEC) unless a label says otherwise.
 | 1899; 1900; 1903 | Lemberg: privatdozent, extraordinary, full professor | MacTutor |
 | 1 June 1901 | marries Zofia Baraniecka; daughter 1902, son 1910 | MacTutor |
 | winter 1905/06; 1906/07 | Cambridge; dean at Lemberg | MacTutor |
-| 9 July 1906 | paper on Brownian motion presented to the Cracow Academy (Ann. 21 p. 756) | print, seen as an OCR extract |
+| 9 July 1906 | paper on Brownian motion presented to the Cracow Academy (Ann. 21 p. 756) | print, read on images by the einstein task |
 | 1913 | chair of experimental physics, Cracow | MacTutor |
 | 5 September 1917 | dies at Cracow of dysentery, aged 45; elected rector 1917, did not take office | MacTutor; Einstein's obituary (D, OCR) |
 
@@ -102,7 +102,7 @@ Marks: whole life yes; setback: war service 1914 and the food shortage (after th
 | 1882 | returns to Melbourne; lives by coaching, examining, later newspaper writing | ADB |
 | 1884; 1885 | applies in vain for Adelaide chairs; 1888 chair application misfiled (reported) | ADB |
 | 1899 | acting professor | ADB |
-| January 1904 | Dunedin congress: the diffusion relation (chapter entry) | EVIDENCE.md:2250 |
+| 12 January 1904 | paper listed for the Dunedin meeting: the diffusion relation (report printed 1905; presence not verified) | EVIDENCE.md:2250 |
 | 1905 | Phil. Mag. 9, 781 | EVIDENCE.md:2311 |
 | 5 October 1911 | dies of a ruptured heart at Kew, Melbourne; never married | ADB |
 
@@ -125,10 +125,10 @@ born 22 March 1868, Morrison, Illinois; son of a pastor; Oberlin 1886, graduates
 - Change mark: 1908. No claim that Perrin alone converted Ostwald: the preface names Thomson first.
 
 ### Ludwig Hopf (brief)
-born 23 October 1884, Nuremberg; Berlin and Munich 1902 to 1909 (hdbg.eu adds Paris); doctorate with Sommerfeld 1909; meets Einstein at the 81st Naturforscher meeting 1909 (Goethe-Institut page; hdbg.eu says Innsbruck conference: conflict; the 81st meeting was at Salzburg per ch36, not Innsbruck); assistant in Zurich and Prague; two joint papers, Ann. 33 (1910); 1911 to Aachen; marries Alice Goldschmidt 1912; dies Dublin 23 (de.wikipedia: 21) December 1939 (NDB, A. W. Quick; SEC).
+born 23 October 1884, Nuremberg; Berlin and Munich 1902 to 1909 (hdbg.eu adds Paris); doctorate with Sommerfeld 1909; meets Einstein at the 81st Naturforscher meeting 1909 (Goethe-Institut page; hdbg.eu says Innsbruck conference: conflict; the 81st meeting was at Salzburg per ch36, not Innsbruck); assistant in Zurich and Prague (NDB; the printed note of 1911 says "Hrn. Hopf" and the letter of January 1911 "a friend of mine, Dr Hopf"); two joint papers, Ann. 33 (1910); 1911 to Aachen; marries Alice Goldschmidt 1912; dies Dublin 23 (de.wikipedia: 21) December 1939 (NDB, A. W. Quick; SEC).
 
 ### Jacques Bancelin (brief)
-In Perrin's laboratory; notes on viscosity 1911: C. R. 152, pp. 1382 to 1383, and Kolloid-Z. 9 (1911) 154 to 156, signed "M. Bancelin (Paris)", received 20 September 1911, with K' = K(1 + 2.9 phi) (OCR). Perrin, Les Atomes (1913), ch. IV (Wikisource; R, SEC): "Quelques annees apres, M. Bancelin, qui travaillait dans mon laboratoire, desira verifier la formule" (accents omitted here). Birth, death: not found. A Jacques Bancelin published in Chile in 1928 (namesake not tested).
+In Perrin's laboratory; notes on viscosity 1911: C. R. 152, pp. 1382 to 1383, and Kolloid-Z. 9 (1911) 154 to 156, signed "M. Bancelin (Paris)", received 20 September 1911, with K' = K(1 + 2.9 phi) (OCR). Perrin, Les Atomes (1913), ch. IV (Wikisource; R, SEC): "Quelques annees apres, M. Bancelin, qui travaillait dans mon laboratoire, desira verifier la formule" (accents omitted here). Birth, death: not found. A Jacques Bancelin published in Chile in 1928 (namesake not tested). Two accounts of the start: Einstein in 1911, "auf Veranlassung von Hrn. Perrin"; Perrin in 1913, "désira vérifier la formule". No document read joins Einstein's proposal of 11 November 1909 to Bancelin's work.
 
 ### The Svedberg (brief)
 born 30 August 1884, Flerang, Sweden; Uppsala 1904; Ph.D. 1908, thesis "Studien zur Lehre von den kolloiden Loesungen"; lecturer 1907; lecturer in physical chemistry 1909; professor 1912 (Nobel biography, H, SEC). The Nobel text says the thesis gave "convincing evidence" for the theory of Einstein and Smoluchowski; Perrin (1909, p. 74, IMG) and Einstein (letter of 1909; Skvarla, SEC) judged the method as wrong. Do not use the Nobel sentence.
@@ -137,16 +137,16 @@ born 30 August 1884, Flerang, Sweden; Uppsala 1904; Ph.D. 1908, thesis "Studien 
 
 | date | event | source, label |
 |---|---|---|
-| January 1904 | Sutherland at Dunedin | EVIDENCE (C) |
+| 12 January 1904 | Sutherland's paper listed at the Dunedin meeting (presence not verified; report printed 1905) | contents list, IMG (einstein report) |
 | 30 April 1905 | Einstein's thesis dated | carried |
 | 11 May 1905 | Brownian paper received (brief) | carried |
 | June 1905 | Sutherland, Phil. Mag. | EVIDENCE (C) |
-| 1906 | Einstein receives Siedentopf's information; prints Gouy | Ann. 19 p. 371, IMG |
+| between the paper of 1905 and December 1905 | Einstein receives Siedentopf's information; the paper that names Gouy is signed December, received 19 December 1905 | Ann. 19 p. 371, IMG |
 | 9 July, 7 September 1906 | Smoluchowski: presented; received | EVIDENCE, OCR |
 | 1907 | Rutherford to Manchester | Nobel, SEC |
+| 11 May 1908 | Perrin's first note | C. R. 146, p. 967, IMG |
 | 11 June 1908 | Einstein to Smoluchowski | SEC |
-| May 1908 | Perrin's first note | AC, IMG |
-| 1908 | Rutherford and Geiger count alpha particles | NDB, SEC |
+| 18 June 1908 (read); 17 July 1908 (manuscript received) | Rutherford and Geiger count alpha particles | Proc. R. Soc. A 81, IMG (counts report) |
 | November 1908 | Ostwald's preface | translation, IMG |
 | 24 January 1909 | Smoluchowski drafts a letter to Perrin | Skvarla, SEC |
 | September 1909 | Perrin's memoir | IMG |
@@ -180,7 +180,7 @@ born 30 August 1884, Flerang, Sweden; Uppsala 1904; Ph.D. 1908, thesis "Studien 
 ### Einstein - Hopf: joint work and the check (tie)
 - Same page: "Ich ersuchte deshalb Hrn. Hopf, meine Rechnungen nachzuprüfen, und er fand in der Tat einen Rechenfehler" (IMG). "I therefore asked Mr Hopf to check my calculations, and he did find a calculating error." Two joint papers in Ann. 33 (1910) (NDB, SEC; pages not opened).
 
-### Einstein - Siedentopf: letter (tie, one letter from Siedentopf)
+### Einstein - Siedentopf: information (tie; the print says "teilte mir ... mit" and names no letter)
 - Ann. Phys. (4) 19 (1906), p. 371, leaf 164 of sim_annalen-der-physik_1906_19_2, IMG: "Kurz nach dem Erscheinen meiner Arbeit ... teilte mir Hr. Siedentopf (Jena) mit, daß er und andere Physiker — zuerst wohl Hr. Prof. Gouy (Lyon) — durch direkte Beobachtung zu der Überzeugung gelangt seien, daß die sogenannte Brownsche Bewegung durch die ungeordnete Wärmebewegung der Flüssigkeitsmoleküle verursacht sei.". Translation by the agent: "Shortly after my paper appeared, Mr Siedentopf (Jena) told me that he and other physicists, probably Prof. Gouy (Lyon) first, had been led by direct observation to the conviction that the so-called Brownian motion is caused by the disordered heat motion of the liquid molecules." The print does not say "letter" ("teilte mir ... mit"). No answer seen.
 
 ### Einstein - Smoluchowski: letters (tie)
@@ -348,11 +348,11 @@ Rule applied: a photograph of 1905 to 1911 needs the maker and the maker's death
 |---|---|---|---|---|---|---|
 | I1 | Einstein at the Patent Office | 1905 (Commons) | Lucien Chavan (1942) | ETH-Bibliothek Portr_05937; Commons File:Albert Einstein ETH-Bib Portr 05937.jpg | Public domain | holder's caption; flag: ch35 found the holder field "Fotograf: Unbekannt" |
 | I2 | Telegraph building, Bern (Patent Office until 1907) | see ch35 | Völlger (1930) | e-rara doi 10.3931/e-rara-78482 | PD mark | ch35 |
-| I3 | Perrin's trajectory drawings (Fig. 6, p. 64) | 1910 print | Perrin (1942) | archive.org brownianmovement00perr, leaf 76 (IMG) | US public domain by date; authors died 1942 and, translator Soddy, 1956 | page |
-| I4 | Perrin's granule drawing (Fig. 3, p. 37) | 1910 print | Perrin (1942) | same, leaf 45 (IMG) | same | page |
+| I3 | Perrin's trajectory drawings (Fig. 6, p. 64) | 1910 print | Perrin (1942) | archive.org brownianmovement00perr, leaf 76 (IMG) | US public domain by date; authors died 1942 and, translator Soddy, 1956 | page; NOT CLEARED as a page: the translator Soddy died in 1956. Use a crop of Perrin's figure only |
+| I4 | Perrin's granule drawing (Fig. 3, p. 37) | 1910 print | Perrin (1942) | same, leaf 45 (IMG) | same | page; NOT CLEARED as a page: the translator Soddy died in 1956. Use a crop of Perrin's figure only |
 | I5 | Einstein, note on the correction, p. 591 | 1911 | Einstein (1955) | sim_annalen-der-physik_1911_34_3, leaf 218 (IMG) | old print; 70 years passed 2025 | page |
 | I6 | Einstein on Siedentopf and Gouy, p. 371 | 1906 | Einstein (1955) | sim_annalen-der-physik_1906_19_2, leaf 164 (IMG) | same | page |
-| I7 | Ostwald, Outlines: title page and preface | 1912 | Ostwald (1932) | outlinesgeneral00taylgoog, leaves 9, 11, 12 (IMG) | US public domain by date; translator Taylor's death year not checked | page |
+| I7 | Ostwald, Outlines: title page and preface | 1912 | Ostwald (1932) | outlinesgeneral00taylgoog, leaves 9, 11, 12 (IMG) | US public domain by date; translator Taylor's death year not checked | page; NOT CLEARED as a page: the translator Taylor's death year is not known. Use the title page only |
 
 ### Candidates, not cleared
 | identity | Commons file | problem |
@@ -375,14 +375,14 @@ Millikan apparatus (Phys. Rev. 32, 1911) and Rutherford-Geiger apparatus (Proc. 
 
 ## 9. Usual stories tested
 - "Perrin's work alone converted Ostwald": not supported. The preface gives two lines of evidence.
-- "Einstein did not know of Brownian motion": not fully tested. The 1906 print shows that Siedentopf informed Einstein after publication. The wording of the 1905 introduction was not opened by this task.
-- "Einstein dedicated the thesis to Grossmann": confirmed for the Bern 1905 dissertation print (ch35, page image). The 1906 Annalen version was not checked.
+- "Einstein did not know of Brownian motion": not fully tested. The 1906 print shows that Siedentopf informed Einstein after publication. The introduction of 1905 (p. 549, IMG, einstein report) says that the motions may be identical with the so-called Brownian motion, and that the information at hand is too inexact for a judgement.
+- "Einstein dedicated the thesis to Grossmann": confirmed for the Bern 1905 dissertation print (ch35, page image). The Annalen text of 1906 has no dedication (einstein report, part 7).
 - "Svedberg's work proved the theory" (Nobel biography): Perrin (1909, p. 74) judged Svedberg's result an illusion.
 - "Einstein and Perrin had no contact before Brussels": refuted by the letters of 1909 and 1911.
 - "Sutherland died in 1911": confirmed (ADB).
 
 ## 10. Not found or not opened
-- Not opened: CPAE vols. 2, 3, 5; German Grundriss 4th ed. (HathiTrust page image answered 403: refused); Sommerfeld's Smoluchowski obituary; Cracow correspondence collection (jbc.bj.uj.edu.pl); Rutherford-Geiger 1908 and Millikan 1911 papers; the williamsutherland.wordpress.com list; the 1905 Brownian introduction.
+- Not opened: CPAE vols. 2, 3, 5; German Grundriss 4th ed. (HathiTrust page image answered 403: refused); Sommerfeld's Smoluchowski obituary; Cracow correspondence collection (jbc.bj.uj.edu.pl); the williamsutherland.wordpress.com list. Rutherford-Geiger 1908, Millikan 1911 and the introduction of 1905 were read on images by the other tasks.
 - Not found: birth and death of Bancelin and Chaudesaigues; any Perrin-Rutherford letter before 1912; Einstein-Smoluchowski meeting before 1912; a cleared photograph of Perrin, Smoluchowski, Rutherford, Geiger or Millikan for 1905 to 1911.
 - Millikan's death year was not opened (1953 in the Commons title).
 

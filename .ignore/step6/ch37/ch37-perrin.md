@@ -9,14 +9,14 @@ Access: every Perrin, Chaudesaigues, Duclaux, Dabrowski, Violle, Bancelin and Ro
 **Memoir, Ann. de chimie et de physique, 8th series, 18 (1909) 5-114.**
 pp.5-15: Brownian motion, its history (Wiener, Delsaulx, Carbonnelle, Gouy), Carnot's principle as a statistical law. pp.15-25: N, energy constant, electron charge; earlier counts (van der Waals gives 62). pp.26-33: equipartition carried to grains; measurement equation (2/3) W ln(n0/n) = v (Delta - delta) g h. pp.33-52: gamboge and mastic grains, fractional centrifuging, two density methods, three radius methods, Stokes's law. pp.53-66: distribution counts; six series; adopted N = 70,5; e = 4,11.10^-10 esu. pp.67-93: Einstein's formulas; criticism of Svedberg and V. Henri; displacements (Chaudesaigues, Dabrowski) 71,5; rotation 65. pp.93-113: other determinations. p.114: thanks.
 
-**Notes.** 11 May 1908: exponential law, first N = 67. 7 September: Stokes test. 21 September: 57, 60, 54. 5 October: 71. 30 November (Chaudesaigues): Einstein's formula, 64 (wrong arithmetic; right value 70). 6 September 1909 (with Dabrowski): mastic 70; displacements 73. 27 September: rotation. 1 and 22 May 1911: new values 68,3 and 68,8; e = 4,2.10^-10.
+**Notes.** 11 May 1908: exponential law, first N = 67. 7 September: Stokes test. 21 September: 57, 60, 54. 5 October: 71. 30 November (Chaudesaigues): Einstein's formula, 64 (wrong arithmetic; the note of 6 September 1909 gives 70, and the memoir, p. 78, gives the weighted mean 68,7). 6 September 1909 (with Dabrowski): mastic 70; displacements 73. 27 September: rotation. 1 and 22 May 1911: new values 68,3 and 68,8; e = 4,2.10^-10.
 
 **Flags for the chapter entry**
 1. 70,5 is ONE series (13 000 grains, a = 0,212 um). It is not a mean. The 1909 texts state no uncertainty. My fit of its four printed counts: 71,2 +- 2,0 (method b).
 2. It is 17 % above the modern value. A 1 % radius error changes N by 3 %.
-3. "1908 to 1909" hides a sequence: 67, then 57 / 60 / 54 after corrections, then 71, then 70,5.
+3. "1908 to 1909" hides a sequence: 67, then 57 (the first emulsion, corrected), 60 and 54 (two further emulsions), then 71, then 70,5; in 1911 68,3 and 68,8. The 70,5 is one series, no mean, and has no stated uncertainty.
 4. In 1911 Perrin wrote "erreur probablement inférieure à 2 pour 100" for e = 4,2.10^-10, and called the agreement of other methods near 4,8.10^-10 "je crois accidentelles". The modern value is 4,803.10^-10.
-5. The first test of Einstein's formula was by Chaudesaigues (student), before the 1909 memoir.
+5. The first test of Einstein's formula in Perrin's laboratory was by Chaudesaigues (student), printed 30 November 1908. Svedberg (1906, 1907) and V. Henri (May and July 1908) had published measurements before. Svedberg took them as a confirmation, and Perrin rejected this (memoir pp. 72-74: displacements 4 to 6 times too large). Henri's displacements were about 3 times too large (p. 74).
 6. "Visitor tie: none" is wrong for letters: Einstein wrote to Perrin on 11 November 1909 and 12 January 1911 (SEC). Bancelin wrote to Einstein (IMG).
 7. In 1909 Einstein judged the gap between 70,5 and Planck's 61 "questionable" and proposed a viscosity check (SEC).
 
@@ -388,7 +388,7 @@ Item ids: comptesrendusheb{146,147,149,152}acad. Leaf = printed page + offset: t
 - p.1210: Einstein's formula "Grossièrement vérifiée par Svedberg, puis niée par V. Henri, elle a été reprise, à la demande de M. Perrin, par un de ses élèves, M. Chaudesaigues, puis par M. Perrin lui-même, aidé de M. Dabrowski." Award of the Planté prize.
 
 ### N11. Perrin, "Les grandeurs moléculaires (nouvelles mesures)", CR 152, 1380-1382, 22 May 1911, presented by J. Violle
-- p.1380: recalls 70,5 (distribution), 71,5 (displacements, with Chaudesaigues then Dabrowski), 65 (rotation), e = 4,1e-10. "Mais, presque en même temps, des méthodes absolument différentes, fondées les unes sur la radioactivité, les autres sur la charge que peuvent prendre des gouttelettes électrisées, donnaient pour l'électron des valeurs voisines de 4,8.10^-10, supérieures d'environ 15 pour 100 à celle que j'avais trouvée." (p.1381) "J'ai signalé dans l'application de ces méthodes (voir ce Volume, p. 1166) des causes d'erreur qui peuvent expliquer cet écart." [p.1166 not opened.] The modern e is 4,803e-10: the other methods were right (agent).
+- p.1380: recalls 70,5 (distribution), 71,5 (displacements, with Chaudesaigues then Dabrowski), 65 (rotation), e = 4,1e-10. "Mais, presque en même temps, des méthodes absolument différentes, fondées les unes sur la radioactivité, les autres sur la charge que peuvent prendre des gouttelettes électrisées, donnaient pour l'électron des valeurs voisines de 4,8.10^-10, supérieures d'environ 15 pour 100 à celle que j'avais trouvée." (p.1381) "J'ai signalé dans l'application de ces méthodes (voir ce Volume, p. 1166) des causes d'erreur qui peuvent expliquer cet écart." [p. 1166 was read on the image: see the note of 1 May 1911 below.] The modern e is 4,803e-10; 4,2e-10 is 12.6 % below it, Rutherford and Geiger's 4,65e-10 is 3.2 % below it (agent).
 - p.1381: new emulsion, 1 kg of the yellow resin of gamboge, 4 months of fractional centrifuging, a few decigrams; density 1,1942; radius by counting 10000 grains 0,3667 µm, by Stokes 0,368 [1 ± 0,01]; 0,367 adopted; rows give a bound < 0,373. 17000 grains on 70 photographs: N = 68,3 (printed "68,3.10^-22": misprint for 10^22), e = 4,25e-10.
 - p.1381-1382: about 1500 displacement segments, half-minute steps: N = 68,8e22, e = 4,21e-10. "avec une erreur probablement inférieure à 2 pour 100, le mouvement brownien donne pour l'électron la valeur 4,2.10^-10". This is the first uncertainty figure found; its method is not given.
 
@@ -401,7 +401,7 @@ Item ids: comptesrendusheb{146,147,149,152}acad. Leaf = printed page + offset: t
 - p.1165: "Des écarts qui vont jusqu'à 20 pour 100 subsistent pourtant."
 - p.1166: droplet values 3,1e-10 (Wilson 1903), 4,06e-10 (Millikan 1908), 4,7e-10 (Begeman 1911); doubts on Ehrenhaft: his dusts are probably sponges, not full spheres.
 - p.1167: "je crois devoir faire des réserves au sujet de la valeur 4,9.10^-10 qui, suivant Millikan, mesure à 1/200 près cette charge élémentaire": Stokes law is for a solid sphere; a liquid drop circulates inside. Doubt also on Rutherford-Geiger 4,65e-10 (recoil atoms may carry charge).
-- p.1168: his own value "4,24.10^-10, nettement inférieure à celle qu'on tendait à admettre dans ces derniers temps par suite des concordances, je crois accidentelles, qui se faisaient autour de la valeur de 4,8.10^-10"; communicated "au Congrès de Bruxelles (1910)" [as printed].
+- p.1168: his own value "4,24.10^-10, nettement inférieure à celle qu'on tendait à admettre dans ces derniers temps par suite des concordances, je crois accidentelles, qui se faisaient autour de la valeur de 4,8.10^-10"; communicated "au Congrès de Bruxelles (1910)" [as printed]. The note was printed in May 1911, before the council of 30 October to 3 November 1911 (Chapter 39): it is another congress. Which one was not searched.
 - p.1168: Jules Roux, "La charge de l'électron": the doubt on Stokes for drops "m'a été signalée par M. Jean Perrin et [...] m'a déterminé à entreprendre le présent travail". TIE Perrin - Roux. Only the first page of Roux's note was read.
 
 ### 4h. Perrin, "Mouvement brownien et grandeurs moléculaires", Le Radium 6, No 12, December 1909, 353-360
@@ -511,7 +511,7 @@ Einstein to Perrin, 11 Nov 1909 (SEC, English of Skvarla): a small correction of
 p.19: U = 435 m/s for O2 at 0 deg; the printed data give 461. p.27: sugar "35 atomes" (sucrose has 45). p.58 footnote: "p. 167" for 967. p.57: "deux millions" for 4^10 = 1 048 576. p.68: "xi" for xi^2. p.89: factor 60000 per um of height is not tied to a stated radius. p.94: "Na = 3.10^-16" for 3,2.10^+16. p.98: angle beta in the formula, alpha in the text. p.107: "1,09.10^-10" for 1,09.10^-11. CR 146 p.968: "49cm3,586" equals the sum of the two masses (49,299 + 0,287); density 1,35 cannot be recomputed. CR 147 p.475 footnote "CLXVI" for CXLVI. CR 147 p.530: "40 um". CR 147 p.1045 row "6,7; 9,3; 11,8; 13,95" for "the third series" does not match the 4,7 um of memoir p.78 (not resolved). CR 152 p.1381: "68,3.10^-22" for 10^22. Le Radium p.357: "46" for 48.
 
 ## 6. Inputs from other persons (cited pages not opened unless stated)
-- Einstein, Ann. d. Phys. 1905 p.549; 1906 p.371, 554, 557 (printed): displacement, diffusion, rotation (memoir pp.67-70; CR 149 p.549).
+- Einstein, Ann. d. Phys. 1905 p.549; 1906 p.371, 554, 557 (printed; pages 554 and 557 are in the paper of 1905, Ann. 17): displacement, diffusion, rotation (memoir pp.67-70; CR 149 p.549).
 - Smoluchowski, Bull. Acad. Cracovie, July 1906 (p.70).
 - Van 't Hoff (Pfeffer's data) (p.26). Van der Waals 1873 (p.24). Clausius, Pogg. Ann. 1858; Maxwell (p.21). Landolt: mercury (p.22).
 - Gouy, J. de Phys. 2e s. VII (1888) 561; CR CIX (1889) 102 (p.9).
@@ -646,11 +646,11 @@ Format: claim / class / source / type / quote / translation (by the agent) / edi
 - claim: Perrin credited Smoluchowski with a formula close to Einstein's, found almost at the same time by another way.
 - class: cross-over
 - source: memoir, p.70, footnote.
-- type: H
+- type: D
 - quote: "presque en même temps qu'Einstein et par une autre voie, Smoluchowski est arrivé à une formule peu différente"
 - translation: "almost at the same time as Einstein and by another way, Smoluchowski arrived at a formula that differs little"
 - edition opened: Gallica f76, IMG.
-- note: class "judgement in print". No personal tie found.
+- note: class "judgement in print". No meeting found. A draft of a letter from Smoluchowski to Perrin of 24 January 1909 is known from a secondary quotation (lives report, V07; sending not verified).
 
 ### L37-P14
 - claim: Perrin judged that Svedberg's displacement measurements did not support Svedberg's conclusions.
