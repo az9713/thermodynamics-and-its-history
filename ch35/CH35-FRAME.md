@@ -2,21 +2,23 @@
 
 ## Chapter 35. Statistical mechanics
 
+Chapter 34 closed with the question whether the laws of heat can be derived for any mechanical system. Two authors had taken it up in 1902.
+
 In June 1902 the *Annalen der Physik* in Leipzig received a paper from Bern. Its author, Albert Einstein, opened with a gap in the theory of heat: “So gross die Errungenschaften der kinetischen Theorie der Wärme auf dem Gebiete der Gastheorie gewesen sind, so ist doch bis jetzt die Mechanik nicht im stande gewesen, eine hinreichende Grundlage für die allgemeine Wärmetheorie zu liefern”. In this book's translation: “Great as the achievements of the kinetic theory of heat have been in the field of gas theory, mechanics has not yet been able to supply a sufficient foundation for the general theory of heat”. The purpose of the paper was “diese Lücke auszufüllen”, to fill this gap.[^350-1]
 
 Three months before, in March 1902, a book on the same subject had been published in New York. Its author was Josiah Willard Gibbs of New Haven, and its title was *Elementary Principles in Statistical Mechanics*. The preface says of the laws that the book sets out: “The laws of statistical mechanics apply to conservative systems of any number of degrees of freedom, and are exact.”[^350-2] A gas is one such system. A solid body is another, and so is a single pendulum.
 
 > **Question.** Can the laws of heat be derived for any mechanical system, not only for a gas?
 
-Both authors take a step that Boltzmann and Maxwell had taken before them (§§24.3, 28.8). They do not follow one body through time. They consider very many bodies of the same kind, each in its own state of motion, and ask how the states are distributed. Gibbs lets the energies of the bodies differ. Einstein gives them nearly one energy, and looks at a small part of each.
+Both authors take a step that Boltzmann and Maxwell had taken before them (§§24.3, 28.8). They do not follow one body through time. They consider very many bodies of the same kind, each in its own state of motion, and ask how the states are distributed. Gibbs begins with bodies whose energies differ and takes up bodies of one energy later. Einstein gives them nearly one energy, and looks at a small part of each.
 
-For a body at rest in its surroundings the answer is yes, if some premises are granted. The averages obey the equation that Clausius had found for heat and work. The same distribution says more than the equation: it gives the size of the deviations from the average. For a body that is not in equilibrium the chapter ends with less. The laws of motion keep one quantity constant that ought to change, and each author has to add something: Gibbs a “general case” of mixing, Einstein an assumption on what is probable.
+For a body at rest in its surroundings the answer is yes, if some premises are granted. The averages obey the equation that Clausius had found for heat and work. The same distribution says more than the equation: it gives the size of the deviations from the average. For a body that is not in equilibrium the chapter ends with less. The laws of motion keep constant the quantity that would have to change, and each author adds something: Gibbs a “general case”, in which systems that are near one another at one time are later spread apart, Einstein an assumption on what is probable.
 
 The chapter first follows the book of 1902. It then goes to Bern, to three papers of 1902, 1903 and 1904. Paragraphs marked as later comment bring in what P. Hertz, P. and T. Ehrenfest and Einstein wrote on these texts between 1909 and 1911.
 
 ### Starting quantities
 
-Chapter 18 gives the second law and the entropy (18.544). Chapter 24 gives Boltzmann's papers of 1871. Section 28.8 gives the uniform distribution on a surface of constant energy (28.422), equal means for the squares (28.423) and (28.424), and what must hold if one system is to visit its whole surface (28.427). Section 31.6 gives the return of a motion in a bounded space (31.308). Section 27.7 gives the entropy of mixing (27.361).
+Chapter 18 gives the second law and the entropy (18.544). Chapter 24 gives Boltzmann's papers of 1871. Section 28.8 gives the uniform distribution on a surface of constant energy (28.422), equal means for the squares (28.423) and (28.424), and what must hold if one system is to visit its whole surface (28.427). Section 31.6 gives the return of a motion in a bounded space (31.308). Section 27.7 gives the entropy of mixing (27.361). Section 28.1 gives the integrals of powers of the sine (28.10).
 
 A letter that a section uses in another sense is listed after the last section.
 
@@ -27,19 +29,19 @@ A letter that a section uses in another sense is listed after the last section.
 | $\varepsilon$, $\varepsilon_p$, $\varepsilon_q$ | Energy of a system; its kinetic and potential parts | Gibbs's letters. Einstein: $E$. Einstein's $\varepsilon$ is the entropy in 1902 (p. 432), a density in 1903 (p. 172) and the deviation of the energy in 1904 (p. 360). |
 | $E$ | Fixed total energy of an isolated system; in §§35.7 to 35.9 the energy, as in the prints | |
 | $a_i$, $A_i$ | External coordinates; force that the system exerts, $A_i=-\partial\varepsilon/\partial a_i$ | Gibbs's letters. |
-| $D$, $P$ | Density-in-phase; probability density, $P=D/N$ with $N$ the number of systems | In §35.9 $N$ is the number of molecules in a gram-molecule. |
+| $D$, $P$ | Density-in-phase; probability density, $P=D/N$ with $N$ the number of systems | In §§35.3 and 35.9, $N$ is also a number of atoms or molecules in a gram-molecule. |
 | $\eta$ | Index of probability, $\eta=\log P$ | A pure number. It is **not** the entropy. The entropy of Chapter 27, also $\eta$ in Gibbs's print, is $S$ here. |
 | $\bar u$, $\langle u\rangle$ | Mean over the ensemble | |
 | $\Theta$ | Modulus of a canonical ensemble | An energy. $\Theta=k_BT$ in later letters. Not an angle, not a time. |
 | $\psi$ | Constant of the canonical distribution | An energy; stands beside the free energy. |
 | $V(\varepsilon)$, $\phi$, $\omega$ | Extension-in-phase below the energy $\varepsilon$; $\phi=\log dV/d\varepsilon$; $\omega=dV/d\varepsilon=e^{\phi}$ | In Einstein's print of 1902 $\omega$ is the extension of a thin shell, which is $\omega\,\delta E$ here. $v$ is a volume in space. |
-| $\beta$ | Slope of $\log\omega$ of a large bath; $\beta=1/\Theta$ | Modern letter; in none of the prints read. |
+| $\beta$ | $1/\Theta$; for a large bath, the slope of $\log\omega$ | Modern letter; in none of the prints read. |
 | $h$ | Einstein's temperature function, $h=\omega'/2\omega=\beta/2$ | 1/energy. **Not** Planck's constant. |
 | $\kappa$ | Einstein's constant, $\Theta=2\kappa T$ | Energy per degree. $\kappa=k_B/2$. |
 | $K$ | Gibbs's factor from units of energy to degrees, $T=K\Theta$ | $1/K=2\kappa=k_B$. Gibbs gives no number. |
 | $T$, $S$, $R$ | Absolute temperature; entropy; gas constant for one gram-molecule | |
-| $W$ | Probability, in §§35.7 to 35.9 | In 1903 also a number of distributions; the text says which. |
-| $\nu$ | Number of like molecules, in §35.6 | Not a frequency. |
+| $W$ | Probability, in §35.3 and §§35.7 to 35.9 | In 1903 also a number of distributions; the text says which. |
+| $\nu$ | Number of like particles, in §§35.2 to 35.6 | Not a frequency. |
 | $\log$ | Natural logarithm | |
 
 Five words need care. An **ensemble** is a set of very many systems of one kind that do not act on each other. **Steady** (Gibbs: in statistical equilibrium) means that the density at each phase does not change. A **canonical** ensemble has $\log P$ linear in the energy. A **microcanonical** ensemble has one energy, as the limit of a thin shell. A **coarse** density is the mean over a cell of phases of fixed, finite size.
