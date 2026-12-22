@@ -87,6 +87,32 @@ A letter can change its meaning from one section to another.
 | $\Delta_{\rm f}$, $t_{\rm R}$, $\ell_{\rm f}$, $A_{\rm R}$, $T_f$, $T'$, $d$ | Freezing depression; molecular lowering; heat of fusion per mass; lowering per gram; freezing point of the solvent; integration variable; differential. |
 | $s$, $v_{\rm v}$, $v_{\rm c}$, $s_{\rm v}$, $s_{\rm c}$, $L$, $C_p$ | Molar entropy and volume of the two phases; molar heat of a transition; heat capacity. |
 
+### §29.8
+
+| Symbols | Meaning in this section |
+|---|---|
+| $i$, $i_j$, $i_1$, $i_2$ | Van 't Hoff's factor: $\Pi V/(n_2RT)$; subscript for a body of a reaction or a solution. Dimensionless. |
+| $\Pi$, $\Pi_j$, $V$, $V_j$, $R$, $T$ | Osmotic pressure; volume of solution or of cylinder; gas constant; absolute temperature. Unit: Pa, m³, J mol⁻¹ K⁻¹, K. |
+| $n_1$, $n_2$ | Amounts of solvent and of solute (computed from mass and formula weight). Unit: mol. |
+| $\delta$ | Relative lowering of vapour pressure, 1 part of solute to 100 of water (the memoir prints $\Delta$). Dimensionless. |
+| $M$ | Molecular weight (the memoir prints $m$). Unit: g mol⁻¹. |
+| $t_{\rm R}$ | Raoult's molecular lowering of the freezing point. Unit: K (1 g per 100 g, times $M$). |
+| $c$, $c_j$, $c_{jA}$, $c_{jB}$, $c_1$, $c_2$, $c^\circ$, $c_0$ | Concentrations; values in vessels $A$, $B$; standard and reference concentration. $c_2=n_2/V$ in subsection 4. Unit: mol m⁻³ (only ratios enter logarithms). |
+| $a$, $\nu_j$, $j$ | Molecular number; signed stoichiometric number; index of a body. Dimensionless. |
+| $C_{\rm I}$, $C_{\rm II}$, $C_1$ to $C_4$, $a_{\rm I}$, $a_{\rm II}$, $P_{\rm I}$, $P_{\rm II}$, $K$ | The memoir's concentrations, molecular numbers, pressures at unit concentration and equilibrium constant. Unit: his units (kg, m³); $K$ depends on the reaction. |
+| $A$, $B$ | Two vessels (also the two ends of an integral). |
+| ${\cal K}(T)$, $K(T)$ | Constant of the logarithmic law (29.429); equilibrium constant in activities. Dimensionless. |
+| $p_0$, $x$ (subsection 4), $\bar V_1$, $\mu_1$, $\mu_1^*$, $\mu_2$, $\mu_j$, $\mu_j^\circ$, $a^{\rm act}_j$ | Outer pressure; mole fraction of solute; molar volume of solvent; chemical potentials; activity. Unit: Pa, 1, m³ mol⁻¹, J mol⁻¹, 1. |
+| $\alpha$, $g$ | Split fraction and number of particles per split unit (model). Dimensionless. |
+| $\kappa$, $\Sigma\kappa\,lC={\rm K}$, $l$ | Fitted exponents of Guldberg and Waage; natural logarithm in the print. Dimensionless. |
+| $Q$, $Q_1$, $x$ (case 1) | Quantities of potassium carbonate and sulphate put in; part converted. Unit: molecular quantities per molecular quantity of barium sulphate. |
+| $x$, $V$ (case 4) | Fraction of acid converted; volume that holds a fixed amount of acid. $x$ therefore has two meanings in this section. Unit: 1; litre. |
+| $r$, $C$ (case 4) | Ratio of exponents; the memoir's number in $xV^{C}/(1-x)^{1+C}$. Dimensionless. |
+| $x$, $\gamma$, $k$ (cases 2, 5) | Pressure of carbonic acid; dissolved carbonate; constant. Unit: as printed. |
+| $P_{,}$, $P_{,,}$, $C_{,}$, $C_{,,}$, $a_{,}$, $a_{,,}$, $i_{,}$, $i_{,,}$ | The 1887 paper's pressures, concentrations, molecular numbers and factors of the two systems. Unit: his units; $a$, $i$: 1. |
+| $d$ | Differential. |
+| $W_1$ to $W_6$ | Works of the six strokes of the cycle of 1887. |
+
 ## Not found
 
 - **Heat of a hydrate.** The computed and the printed values of the work for the salt hydrate differ more at the high temperature than at the low one. The cause remains open.
@@ -119,7 +145,7 @@ Each problem states its data and assumptions. All numerical data are chosen for 
 
 **Problem 29.7. Freezing-point depression (§29.7).** A solvent of molar mass $M_1=100$ g/mol freezes at 300 K and takes up 150 J on melting each gram. The solute does not enter the solid. (a) Derive the depression $\Delta_{\rm f}$ per mole of solute in 1 kg of solvent for a dilute solution, and the molecular lowering $t_{\rm R}$, the depression for 1 g of solute in 100 g of solvent multiplied by the molar mass. (b) When 2.00 g of a substance in 100 g of solvent lowers the freezing point by 0.90 K, find its molar mass. (c) Assume an ideal mixture and a heat of melting independent of temperature. Find the exact depression for that molar mass and the error of the dilute formula. (d) Compare with the form that van 't Hoff printed in 1887, $t_{\rm R}=0.02\,T^2/W$, with $W$ in calories per gram and 4.184 J per calorie. (e) A salt of formula mass 111 g/mol lowers the freezing point by 0.80 K at 1.00 g in 100 g. Find the factor $i$.
 
-**Problem 29.8. A weighted law of equilibrium (§29.8).** In a dilute solution the reaction $\mathrm A+2\,\mathrm B\rightleftarrows\mathrm C$ is at equilibrium at fixed temperature. Assume that each dissolved substance $j$ has its own osmotic law $\Pi_j=i_jc_jRT$, with $i_j$ a constant, and that the substances act independently. (a) Use a reversible isothermal cycle with walls selective for each substance to derive $\sum_j\nu_ji_j\ln c_j=\text{constant}$. (b) With $i_{\rm A}=1$, $i_{\rm B}=1.5$ and $i_{\rm C}=2$, one equilibrium has $c=(0.010,\,0.020,\,0.005)$ mol/L. Find $c_{\rm C}$ in another with $c_{\rm A}=0.020$ and $c_{\rm B}=0.040$, and compare with the law in which every $i_j=1$. (c) A weak electrolyte $\mathrm{AB}\rightleftarrows\mathrm A^++\mathrm B^-$ obeys $K=\alpha^2c/(1-\alpha)=1.8\times10^{-5}$ mol/L. Find $i=1+\alpha$ at $c=0.100$ and 0.001 mol/L. What does this say about taking $i$ as constant?
+**Problem 29.8. A factor that varies (§29.8).** In a dilute solution the reaction $\mathrm A\rightleftarrows2\,\mathrm B$ is at equilibrium at fixed temperature. Concentrations are in mol/L, so $c_j$ in a logarithm means $c_j/c^\circ$. Each substance has the osmotic law $\Pi_j=i_j(c_j)\,c_jRT$ and acts independently. Take $i_{\rm A}=1$ and $i_{\rm B}=1.8-2c_{\rm B}$ for $c_{\rm B}$ up to 0.1 mol/L. One equilibrium has $c_{\rm A}=0.010$ and $c_{\rm B}=0.020$. (a) Use (29.433) to find $c_{\rm A}$ in the equilibrium with $c_{\rm B}=0.050$. (b) Compare with the result of putting the local values of $i$ into the form $\sum_j\nu_ji_j\ln c_j=\text{constant}$. (c) Compare with the constant value $i_{\rm B}=i_{\rm B}(0.020)$, and with every $i_j=1$. (d) Find the exponent $d\ln a^{\rm act}_{\rm B}/d\ln c_{\rm B}$ at the two concentrations.
 
 ## Solutions
 
@@ -189,10 +215,12 @@ One gram in 100 g of solvent is $10/M_2$ mol per kg, so $t_{\rm R}=M_2\Delta_{\r
 
 (e) The ideal value for formula mass 111 is $\Delta_{\rm f}=1.00\times t_{\rm R}/111=0.449$ K. The observed 0.80 K gives $i=0.80\times111/49.89=1.78$.
 
-**Solution 29.8.** (a) Take two boxes at the same temperature, one with equilibrium concentrations $c_j$ and one with $c_j'$. Each has a wall for each substance that passes that substance alone. The amounts moved are those of one reaction, $|\nu_j|$ moles of substance $j$, with $\nu_j$ negative for A and B and positive for C. First, push A and B into the first box from their cylinders, at $c_{\rm A}$ and $c_{\rm B}$, and draw C out at $c_{\rm C}$. The work of pressure times volume obtained is $\sum_j\nu_ji_jRT$. Second, take C from $c_{\rm C}$ to $c_{\rm C}'$; with $\Pi_{\rm C}=i_{\rm C}c_{\rm C}RT$, one mole gives $i_{\rm C}RT\ln(c_{\rm C}/c_{\rm C}')$. Third, push C into the second box and draw A and B out at $c_{\rm A}'$ and $c_{\rm B}'$. The work is $-\sum_j\nu_ji_jRT$. Fourth, bring A and B from $c_j'$ back to $c_j$, which closes the cycle. The work of the two boxes cancels. The changes of concentration give $\sum_j\nu_ji_jRT\ln(c_j/c_j')$. In a reversible isothermal cycle the total work is zero, so
-$$\sum_j\nu_ji_jRT\ln\frac{c_j}{c_j'}=0,$$
-that is, $\sum_j\nu_ji_j\ln c_j$ has the same value at all equilibria of one temperature.
+**Solution 29.8.** (a) Here $\nu_{\rm A}=-1$ and $\nu_{\rm B}=2$. The bracket of (29.433) is $i_j(c_j)+\int i_j\,d\ln c_j$. For A it is $1+\ln c_{\rm A}$. For B it is $(1.8-2c_{\rm B})+(1.8\ln c_{\rm B}-2c_{\rm B})$, which is $1.8\ln c_{\rm B}-4c_{\rm B}$ plus a constant. The equilibrium condition is therefore
+$$\ln c_{\rm A}-2\,(1.8\ln c_{\rm B}-4c_{\rm B})=\text{constant}.$$
+From the first state, $\ln(c_{\rm A}'/0.010)=2\,[1.8\ln2.5-4\times0.030]=3.059$, so $c_{\rm A}'=0.213$ mol/L.
 
-(b) Here $\nu=(-1,-2,+1)$, so $2\ln c_{\rm C}-\ln c_{\rm A}-3\ln c_{\rm B}$ is constant. Then $c_{\rm C}'=0.005\exp\{[\ln2+2\times1.5\ln2]/2\}=0.005\times4=0.020$ mol/L. With every $i_j=1$, $c_{\rm C}/(c_{\rm A}c_{\rm B}^2)$ is constant and $c_{\rm C}'=0.005\times2\times4=0.040$ mol/L. The two laws differ by a factor 2.
+(b) The local values are $i_{\rm B}=1.76$ and 1.70. The form $2i_{\rm B}\ln c_{\rm B}-\ln c_{\rm A}=\text{constant}$, with these values, gives $c_{\rm A}'=0.3605$ mol/L. This is 1.69 times the result of (a). The error is the term $\ln c\,di$ that the cycle does not contain. It depends on the unit of concentration, which a law of equilibrium cannot.
 
-(c) At $c=0.100$ mol/L, $\alpha=0.0133$ and $i=1.013$. At $c=0.001$ mol/L, $\alpha=0.1255$ and $i=1.1255$. The factor depends on the concentration, so it is not a constant to put into the exponent. For a weak electrolyte the ideal treatment writes a separate equilibrium for AB, $\mathrm A^+$ and $\mathrm B^-$, each with $i=1$. The average factor is then an outcome of that equilibrium and not an input to it.
+(c) With $i_{\rm B}=1.76$ fixed, $c_{\rm A}'=0.010\times2.5^{3.52}=0.2516$ mol/L, 1.18 times the result of (a). With every $i_j=1$, $c_{\rm A}'=0.010\times2.5^2=0.0625$ mol/L.
+
+(d) By (29.435), $d\ln a^{\rm act}_{\rm B}=i\,d\ln c_{\rm B}+di_{\rm B}$, so the exponent is $i_{\rm B}+c_{\rm B}\,di_{\rm B}/dc_{\rm B}=1.8-4c_{\rm B}$. It is 1.72 at 0.020 mol/L and 1.60 at 0.050 mol/L. In neither case is it the measured $i_{\rm B}$.

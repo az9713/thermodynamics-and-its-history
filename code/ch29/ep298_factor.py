@@ -23,6 +23,12 @@ for (name, m, d, vap, frz), mine_table in zip(salts, recomputed):
     assert round(mine, 2) == mine_table, (name, mine)
     ratios.append(max(vap, frz) / min(vap, frz))
 near(max(ratios), 1.12 / 0.98, 1e-12)
+# the other eleven of the nineteen rows, pp. 25-26: (vapour, freezing)
+rest = [(2.07, 1.9), (1.22, 1.11), (0.87, 0.95), (1.59, 1.66), (1.63, 1.73), (1.54, 1.6), (2.01, 2.19),
+        (2.05, 2.02), (1.65, 1.78), (1.88, 1.91), (2.33, 2.1)]
+assert len(rest) + len(salts) == 19
+assert max(max(p) / min(p) for p in rest) < 1.12 / 0.98
+assert round(100 * (2.73 / 2.11 - 1)) == 29
 near(100 * (max(ratios) - 1), 14, 0.5)
 near(100 * (1 - 1.6 / 1.89), 15.3, 0.1)  # below freezing value
 

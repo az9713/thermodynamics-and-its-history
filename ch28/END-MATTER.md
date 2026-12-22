@@ -109,13 +109,13 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 
 ## Not found
 
-- No correspondence between William Thomson and Josef Loschmidt was seen, and no evidence was found that Thomson's 1874 argument reached Loschmidt. A pencilled comment on reversal that is attributed to Thomson carries no date, and the original was not seen.
-- A published inventory lists Boltzmann's letter to Loschmidt of 25 November 1875. Neither the letter nor its text was available. Its subject is unknown, and no record of a conversation between the two men about reversal was found.
+- No correspondence between William Thomson and Josef Loschmidt was seen, and no evidence was found that Thomson's 1874 argument reached Loschmidt. A pencilled comment on reversal that is attributed to Thomson (printed by Knott, *Life and Scientific Work of Peter Guthrie Tait*, p. 214; Chapter 24, §24.1, quotes it) carries no date, and the original was not seen.
+- A published inventory lists Boltzmann's letter to Loschmidt of 25 November 1875. Neither the letter nor its text was available. Its subject is unknown. Boltzmann's memorial address of 1895 says that Loschmidt was much occupied with the idea of reversal and tells of a quarrel between the two over sorting beings. No dated record of an exchange between them about reversal before Loschmidt's paper of January 1876 was found.
 - How and when Watson received the manuscript notes of Maxwell, for which his preface gives thanks, is not established. No meeting of the two men about them was found.
 - The days on which the separate Vienna issues and offprints first circulated were not established. The dates of the Academy's meetings are the dates of presentation or record. No precise day of issue is established for Maxwell's 1879 paper.
-- Maxwell's 1868 paper was not compared at the pages that Loschmidt cites. S. H. Burbury's article in *Nature*, from which the second part of Loschmidt's series starts, was not opened.
+- The *Philosophical Magazine* printing of 1868 of Maxwell's paper of 1866–67 was not compared at the pages that Loschmidt cites. S. H. Burbury's article in *Nature*, from which the second part of Loschmidt's series starts, was not opened.
 - The preliminary mercury report of 1875 is known here from its bibliographical record and from the full paper's reference to it. Its text was not read.
-- No unrounded work sheets of Kundt and Warburg were found. The difference in trial 13 and the printed product 1.655 therefore cannot be traced to one input. The paper gives no information on how the errors of the trials are correlated, so no total uncertainty follows. It does not say which man took which readings.
+- No unrounded work sheets of Kundt and Warburg were found. The difference in trial 13 and the printed product 1.655 therefore cannot be traced to one input. The paper gives no information on how the errors of the trials are correlated, so no total uncertainty follows. It says that one observer read the thermometers of the sound tube and excited the tube while a second read the air thermometer, without naming them.
 - The paper prints none of the air-thermometer readings from which the mercury temperatures were computed. The sixteen temperatures cannot be computed again.
 - No letter between Maxwell and Boltzmann and no dated visit were found.
 

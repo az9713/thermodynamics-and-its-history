@@ -128,12 +128,17 @@ EXPECTED = {
         '0.02 rule diff %': '0.643938',
     },
     8: {
-        'weighted c_C': '0.0200',
-        'ordinary c_C': '0.0400',
-        'alpha(0.1)': '0.0133',
-        'i(0.1)': '1.0133',
-        'alpha(0.001)': '0.1255',
-        'i(0.001)': '1.1255',
+        'i1': '1.76',
+        'i2': '1.7',
+        'ln ratio': '3.059',
+        'c_A full': '0.213',
+        'c_A table': '0.3605',
+        'c_A constant': '0.2516',
+        'c_A ideal': '0.0625',
+        'table/full': '1.692',
+        'frozen/full': '1.181',
+        'exponent1': '1.72',
+        'exponent2': '1.6',
     },
 }
 CURRENT = 0
@@ -341,24 +346,26 @@ def problem7():
 
 
 def problem8():
-    a, b, c = 0.010, 0.020, 0.005
-    a2, b2 = 0.020, 0.040
+    ca1, cb1, cb2 = 0.010, 0.020, 0.050
 
-    def weighted(i):
-        ia, ib, ic = i
-        return c * math.exp((ia * math.log(a2 / a) + 2 * ib * math.log(b2 / b)) / ic)
+    def i(c):
+        return 1.8 - 2 * c
 
-    cw, co = weighted((1.0, 1.5, 2.0)), weighted((1.0, 1.0, 1.0))
-    near(cw, 0.020)
-    near(co, 0.040)
-    show("weighted c_C", cw, ".4f")
-    show("ordinary c_C", co, ".4f")
-    K = 1.8e-5
-    for conc in (0.100, 0.001):
-        alpha = (-K + math.sqrt(K * K + 4 * K * conc)) / (2 * conc)
-        near(alpha**2 * conc / (1 - alpha), K)
-        show(f"alpha({conc})", alpha, ".4f")
-        show(f"i({conc})", 1 + alpha, ".4f")
+    def ca_from(dlna):
+        return ca1 * math.exp(dlna)
+
+    full = ca_from(2 * (1.8 * math.log(cb2 / cb1) - 4 * (cb2 - cb1)))
+    # cycle relation: sum of nu_j times the integral of dPi_j / c_j is zero
+    near(math.log(full / ca1), 2 * midpoint(lambda c: (1.8 - 4 * c) / c, cb1, cb2))
+    naive = ca_from(2 * (i(cb2) * math.log(cb2) - i(cb1) * math.log(cb1)))
+    frozen = ca_from(2 * i(cb1) * math.log(cb2 / cb1))
+    ideal = ca_from(2 * math.log(cb2 / cb1))
+    for name, value in (("i1", i(cb1)), ("i2", i(cb2)), ("ln ratio", math.log(full / ca1)),
+                        ("c_A full", full), ("c_A table", naive), ("c_A constant", frozen),
+                        ("c_A ideal", ideal), ("table/full", naive / full),
+                        ("frozen/full", frozen / full), ("exponent1", 1.8 - 4 * cb1),
+                        ("exponent2", 1.8 - 4 * cb2)):
+        show(name, value, ".4g")
 
 
 if __name__ == "__main__":

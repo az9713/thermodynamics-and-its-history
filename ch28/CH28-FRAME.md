@@ -6,7 +6,7 @@ Chapter 27 asked which variation increases the entropy of an isolated system, an
 
 > **Question.** If the equations permit a gas to return from an almost uniform distribution to a concentrated one, what makes one direction the ordinary course of events?
 
-Maxwell's 1870 letter places the question in an exchange with John William Strutt. William Thomson made the reversal public. Loschmidt built it into the original conditions of a gravitational model. Boltzmann's answer in 1877 changes the question from what can occur to how many choices represent a given appearance of the gas. A later paper by Maxwell places that choice of statistical description beside the hypothesis about trajectories.[^280-2]
+Maxwell's 1870 letter places the question in an exchange with John William Strutt. William Thomson set out the reversal in print in 1874. Loschmidt built it into the original conditions of a gravitational model. Boltzmann's answer in 1877 changes the question from what can occur to how many choices represent a given appearance of the gas. A later paper by Maxwell places that choice of statistical description beside the hypothesis about trajectories.[^280-2]
 
 ### Starting quantities
 
@@ -28,7 +28,7 @@ Chapter 22 gives the molecular speed density and the ideal-gas relation between 
 
 [^280-1]: Not a claim about the past. Chapter 27 §§27.2 and 27.4 give the energy and entropy comparisons at fixed bulk constraints. Chapter 24 gives the collision balance and its assumption on the incident-pair distribution.
 
-[^280-2]: Type D for Maxwell to Strutt, William Thomson’s printed argument, Loschmidt’s fig. 9 and Boltzmann’s two 1877 papers. Each textual witness is identified in the section where the act or argument occurs. The order of the figures and equations follows that argument.
+[^280-2]: Type D for Maxwell to Strutt, William Thomson’s printed argument, Loschmidt’s fig. 9 and Boltzmann’s two 1877 papers. Each textual witness is identified in the section where the act or argument occurs.
 
 # Part 2. Writing and assembly instructions
 

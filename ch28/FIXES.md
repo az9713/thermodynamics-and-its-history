@@ -54,3 +54,37 @@ Both blocking items were confirmed and repaired.
 | 1720 m line in `ep288_shell.py` | Not changed. §28.8 attributes the height to Maxwell's page; the script only converts it into a time. |
 
 Checks after A2: the eight episode scripts, `solutions.py` and `chapter_checks.py` on a preview pass.
+
+## Review B1 (head, §§28.1 to 28.4, "Not found")
+
+All six blocking items were confirmed and repaired. The head of the review counts 17 non-blocking items; its body has 19. All 19 are listed and applied. Page images opened for this repair: memorial address pp. 230–231; Loschmidt 1870, pp. 367 and 373; Loschmidt 1876, pp. 137–140; minutes II 75, p. 59; II 75, pp. 73 and 100; II 76, p. 360; Nature 8, p. 528; Nature 9, p. 443; Strutt biography p. 47.
+
+| Item | Decision | Repair or remark |
+|---|---|---|
+| 2A | Done. The p. 231 image records the idea of reversal and the quarrel. | §28.2 tells both, as separate occasions. The friendship and the banknote sketch are now short, with a pointer to §23.8, which does not tell the reversal or the quarrel. The closing sentence is limited to the passage read; the rest of the address was not searched (the scan has no text layer). The claim that the idea was printed before Theory of Heat is not repeated. LIVES.md, section on Loschmidt, has no row for p. 231. |
+| 2B | Done. p. 373 is body text. | "Below the table of its trial runs". Title from p. 367. "appears to read" is now "reads". |
+| 2C | Done. | Note [^282-11] replaced. |
+| 2D | Done. Nature p. 528 gives "Phil. Trans." 1866 for this paper. | §28.2 and "Not found" (fifth entry) give 1866–67 and the 1868 printing. The 1868 printing rests on note [^282-8] (Loschmidt p. 136), which was not reopened. |
+| 3A | Done. p. 59 is headed "II. Sitzung". | §28.3 sentence replaced. |
+| 3B | Done. The paper ends on p. 100 and section III begins on p. 73. | Note [^283-1]. |
+| H1 | Done. | Frame head. |
+| H2 | Done. | Note [^280-2]. |
+| 1a | Done. | §28.1. |
+| 1b | Done. Checked on p. 47. | §28.1, with note marker [^281-1]. |
+| 1c | Done. Checked on Nature p. 443. | §28.1. |
+| 1d | Done. Checked on Nature pp. 442–443. | §28.1. |
+| 1e | Done, adapted. | "In his example just one of them starts at the top of a vessel." The first sentence of §28.2 agrees with it. |
+| 1f | Done. | Sentences on the pencil comment removed from note [^281-2]. |
+| 1g | Done. | Note [^281-1]. |
+| 2a | Done. Checked on p. 138. | §28.2. |
+| 2b | Done. | §28.2, last paragraph. |
+| 2c | Done. | §28.2. |
+| 2d | Done. Checked on p. 140. | §28.2. |
+| 3a | Done. | §28.3. |
+| 4a | Done. Checked on p. 360. | Note [^284-1]. |
+| 4b | Done. | §28.4. |
+| N1 | Done. | "Not found", second entry. |
+| N2 | Done. Checked in the text layer of Annalen 157 (machine text, not the image). | "Not found", seventh entry. |
+| N3 | Done. | "Not found", first entry, with Knott p. 214 and Chapter 24, §24.1. |
+
+Checks after B1: `ep281_reversal.py`, `ep282_gravity.py`, `ep283_paths.py`, `ep284_counts.py`, `solutions.py` and `chapter_checks.py` on a preview pass. All heading and equation anchors of `add_figures.py` are present in the preview.
