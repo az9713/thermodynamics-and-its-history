@@ -1,13 +1,15 @@
 <!-- OWNER (team lead, 00:38): this reviewer covers 29.5, 29.6, 29.8 and the captions. 29.7 is with another reviewer (REVIEW-B3.md). -->
-# Chapter 29, review B2. Sections covered: 29.5, 29.6, 29.8, image captions (in progress). 1 blocking, 20 non-blocking
+# Chapter 29, review B2. Sections covered: 29.5, 29.6, 29.7, 29.8, image captions. 1 blocking, 24 non-blocking
 
 Paths are relative to the book root. "Image" means I opened the page image in this review.
 
+## Blocking
+
+One item. No wrong quotation, date or tie was found.
+
+B1. ch29/ep296.md:151, "Its letters are reversed from the frame of this chapter, so declare them:". "Frame" is the working name of the chapter head, and "so declare them" is an instruction to the writer that is now in the reader's text. Replacement: "Its letters differ from those used elsewhere in this chapter: here $P$ is the pressure of the gas and $p$ the osmotic pressure of the solution," and continue with "each when one molecular quantity of oxygen ..." (delete the second "in this argument $P$ is the pressure of the gas and $p$ the osmotic pressure of the solution").
+
 ## 29.5 (ch29/ep295.md)
-
-### Blocking
-
-None.
 
 ### Non-blocking
 
@@ -30,11 +32,44 @@ None.
 - 1844 and 1½ lines (pp. 179–180); "several thousand times" (p. 180); table and Raoult note (p. 184); 604 and 1100 atm, Pareau (p. 185); the printed $q/(A-q)=P/T$ (p. 204); Thomsen, Berthelot, Braun and the three rows (pp. 205–206); footnotes "22, 825" (p. 207) and "823" (p. 203); 324 K, 51 °C (p. 208); $1.7\times10^{-53}$ mm (p. 209); 0.15 : 0.04, 96.3 and 95.6 (p. 160); 96.2 °C, 0.6 °C, 12 atm (p. 198); the sulphur readings (p. 147).
 - "Last section" of the *Études*: p. 209 ends "Fin".
 
+## 29.6 (ch29/ep296.md)
+
+### Non-blocking
+
+6a. ch29/ep296.md, "#### 5. The test against Pfeffer's temperatures", last sentences. The book's judgement replaces the memoir's own, which is not reported. p. 11 (image): "la loi de Gay-Lussac exigeant a = 273 on peut dire qu'il y a une coïncidence satisfaisante." Add before "The spread of $\theta_0$": "The memoir calls this “une coïncidence satisfaisante” (“a satisfactory coincidence”, this book's translation)."
+
+6b. ch29/ep296.md, note [^296-2]: the title-page link ends in page/n531, which is a blank leaf; the title page is page/n532 (PDF page 533, rendered). Replacement: https://archive.org/details/svenskavetenskap21kung2/page/n532/mode/1up
+
+6c. ch29/ep296.md:137, "The same paper adds Soret's observation". Soret is not new in the 1887 paper. Stockholm p. 11 (image) has "Expériences de M. Soret" with the same two references. Replacement: "The 1887 paper keeps Soret's observation, already in the Stockholm memoir (p. 11), that".
+
+6d. ch29/ep296.md:137. The comparison reports only the favorable runs and drops the limit that the source states. German p. 488 (image): "Zwar muss hinzugefügt werden, dass ältere Versuche Sorets weniger günstige Ergebnisse lieferten, dennoch dürften dieselben wegen der Schwierigkeit der betreffenden Beobachtungen nicht zu sehr ins Gewicht fallen." (Stockholm p. 11 also limits the agreement to "les dernières expériences".) Add after "against 23.871.": "The paper adds that Soret's older experiments gave less favorable results, which in its view should not count for much because the observations are difficult."
+
+### Checked and found correct
+
+- Images opened: Stockholm pp. 6-11, 21, 22, 45, 46; German pp. 481-483, 485-488, 490 (and p. 489 in the image file of the book); French article p. 246.
+- Word for word: the sum of works (p. 6); the three phrases on p. 7; "50,5 Mm." and the piston sentence (p. 8); the attraction of each particle (p. 8); the table (p. 9); internal work (p. 10); the table of $\theta_0$ and its means (p. 11); the exponent sentence and the reversed formula (p. 21); "halbdurchlässige Wände" (p. 482); the piston condition and "ideale Lösungen" (p. 483); internal work (p. 486); "was zu beweisen war" and "linken" (p. 490); "wenigstens bei derselben Temperatur und Konzentration" (p. 489).
+- Soret's figures 17.332, 14.3, 14.03, 29.867, 24.8, 23.871 and the references (German pp. 487-488); the four predictions 512, 529, 1443, 907 (p. 487).
+- The printed $P$ for $Q$ (French p. 246). Pfeffer's two added salts (pp. 25-26, machine-read text).
+
+## 29.7 (ch29/ep297.md)
+
+REVIEW-B3.md already reviews the history of 29.7. Its replacements are in ep297.md (tie paragraph, "Who averaged", spellings, type labels). I made a second, independent check and list only what remains.
+
+### Non-blocking
+
+7a. ch29/ep297.md:362, "The German paper repeats the result, saying that the expected figure was found, “im Mittel 12·94”". The German paper prints a different expected figure. p. 497 (image): "die damals unbekannte latente Schmelzwärme dieses Körpers auf 13 berechnet wurde". Add at the end of that sentence, before the period that follows the translation: "; there the predicted value is printed as 13, not 13.2".
+
+7b. ch29/ep297.md:27, "at the places read here" is a working phrase. Replacement: "in the passages cited here".
+
+### Checked and found correct
+
+- Images opened: German pp. 492, 493, 495, 497; Stockholm pp. 47, 48, 49; French pp. 273, 277; de Vries pp. 431, 479. Cohen pp. 29-30 and the Raoult Memorial Lecture in machine-read text.
+- Word for word: the verdict on p. 493 and the list of bodies; "etwa ein Tausendstel weniger"; "etwa ein Hundertstel davon" and Raoult's twelve values; the de Vries convention and error remark; the Pettersson request and German reply; the footnote on specific heats; the French sentences on $i$ for sugar and "exprimée par 2"; both freezing tables; the table of $i$ on p. 277.
+- Pfeffer's error bound (0.4 mm, about 3 mm, nearly 8 mm), machine-read text.
+- Ties: de Vries (Cohen), Raoult (lecture), Pettersson (Stockholm pp. 48-49) each rest on a document. Pfeffer is stated as not found.
+- Arithmetic of the isotonic ratios and the percentage statements in section 5.
+
 ## 29.8 (ch29/ep298.md)
-
-### Blocking
-
-None. The dates of the law with $i$ and of its comparisons are stated correctly: law, weighted equilibrium law and six of the seven comparisons in the memoir presented 14 October 1885; seventh set (case 6) only in the German paper; no order claimed between the Stockholm and Dutch printings; the Arrhenius letter is not dated.
 
 ### Non-blocking
 
@@ -64,10 +99,6 @@ None. The dates of the law with $i$ and of its comparisons are stated correctly:
 
 All 21 files in ch29/img were opened in reduced size. None other than the one already in repair shows something else than its caption says. add_figures.py now names pfeffer-1877-fig1-p5.jpg (p. 5, shows Fig. 1, correct). ch29/chapter29.md still carries the p. 6 file and caption: assemble the chapter again.
 
-### Blocking
-
-None.
-
 ### Non-blocking
 
 C1. devries-schwartze-portrait.jpg. The painting shows the inscription "16 Februari 1848 - 1918", which a reader takes for birth and death. The manifest says to take no date from it. Replacement caption: "Hugo de Vries, oil painting by Thérèse Schwartze. The second year in the painted inscription, 1918, is not a year of death."
@@ -84,20 +115,6 @@ C5. code/ch29/add_figures.py, CAPTIONS and ANCHORS: entries for amsterdam-groenb
 
 Identity, page number, maker and date of the other captions against the images and the manifest. The Pfeffer portrait caption gives the limit (identification by Wikimedia Commons). The portraits' identities rest on the manifest; only the signatures and printed imprints on the van 't Hoff, Ostwald, Raoult and Arrhenius plates were read on the images.
 
-## 29.6 (ch29/ep296.md)
+## Note for assembly
 
-### Blocking
-
-B1. ch29/ep296.md:151, "Its letters are reversed from the frame of this chapter, so declare them:". "Frame" is the working name of the chapter head, and "so declare them" is an instruction to the writer that is now in the reader's text. Replacement: "Its letters differ from those used elsewhere in this chapter: here $P$ is the pressure of the gas and $p$ the osmotic pressure of the solution," and continue with "each when one molecular quantity of oxygen ..." (delete the second "in this argument $P$ is the pressure of the gas and $p$ the osmotic pressure of the solution").
-
-### Non-blocking
-
-6a. ch29/ep296.md, "#### 5. The test against Pfeffer's temperatures", last sentences. The book's judgement replaces the memoir's own, which is not reported. p. 11 (image): "la loi de Gay-Lussac exigeant a = 273 on peut dire qu'il y a une coïncidence satisfaisante." Add before "The spread of $\theta_0$": "The memoir calls this “une coïncidence satisfaisante” (“a satisfactory coincidence”, this book's translation)."
-
-6b. ch29/ep296.md, note [^296-2]: the title-page link ends in page/n531, which is a blank leaf; the title page is page/n532 (PDF page 533, rendered). Replacement: https://archive.org/details/svenskavetenskap21kung2/page/n532/mode/1up
-
-### Checked and found correct
-
-- Images opened: Stockholm pp. 6-11, 21, 22, 45, 46; German pp. 481-483, 485, 486, 490 (and p. 489 in the image file of the book); French article p. 246.
-- Word for word: the sum of works (p. 6); the three phrases on p. 7; "50,5 Mm." and the piston sentence (p. 8); the attraction of each particle (p. 8); the table (p. 9); internal work (p. 10); the table of $\theta_0$ and its means (p. 11); the exponent sentence and the reversed formula (p. 21); "halbdurchlässige Wände" (p. 482); the piston condition and "ideale Lösungen" (p. 483); internal work (p. 486); "was zu beweisen war" and "linken" (p. 490); "wenigstens bei derselben Temperatur und Konzentration" (p. 489).
-- The printed $P$ for $Q$ (French p. 246). Pfeffer's two added salts (pp. 25-26, machine-read text).
+ch29/chapter29.md is older than the episode files. It still has "The roles are plain" (line 1818), "carbon disulphide" (line 1935), "The next question is already in the data" (line 2081) and the old Pfeffer figure file and caption. Reassemble it after the repairs.

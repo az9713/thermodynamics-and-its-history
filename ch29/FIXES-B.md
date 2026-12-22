@@ -71,6 +71,17 @@ All 2 blocking and 12 non-blocking items were confirmed and applied with US spel
 | N10 | Stockholm p. 47. | The quotation is completed. |
 | N11, N12 | Note [^296-12] form; evidence record for leaves n202 and n4. | Applied. |
 
-§29.6: no items yet in REVIEW-B2.md.
 
 Ties, cross-check: ep296.md and CH29-FRAME.md make no statement on ties with Raoult, de Vries or Pfeffer. The Chapter 29 block of LIVES.md (items 2.5, 2.6, 2.8) agrees with the new text of §29.7.
+
+## Review B2, §29.6
+
+The 1 blocking and 2 non-blocking items were confirmed and applied.
+
+| Item | Checked on | Repair |
+|---|---|---|
+| B1 | The sentence held a working name and an instruction to the writer; Stockholm pp. 44-45 (images) use $P$ for the gas and $p$ for the solution. | "Its letters differ from those used elsewhere in this chapter", one declaration of P and p. |
+| 6a | Stockholm p. 11 (image). | The memoir's judgment is added, with the mean 247 and 273 named so that the reference is clear. |
+| 6b | Page image of leaf n532 (title page). | The title-page link now ends in n532. |
+
+Last run: ep296_wall.py, solutions.py, add_figures.py and chapter_checks.py pass on a new preview.

@@ -22,10 +22,12 @@ This file gives the current state and the next step. It does not repeat the evid
 
 The user asked to complete chapters 28 and 29 ("continue until chapters 28 and 29 are complete"). Later: "you can spin up more than 5 agents. use approprate model,effort like sonnet or haiku." The pause below is ended for these two chapters only. The agent table and stop points below are history.
 
-State at 18:10:
+State at 01:30 on 2026-12-22:
 
-- **Chapter 28:** assembled in `ch28/chapter28.md` and `.html` (commit `6917a67`); all checks pass. Three reviewers read it: `ch28-rev-a1` (`ch28/REVIEW-A1.md`, 28.1 to 28.4), `ch28-rev-a2` (`REVIEW-A2.md`, 28.5 to 28.8), `ch28-rev-b` (`REVIEW-B.md`). Next: one repair pass in the chapter and the episode files, the 9 new portraits of `ch28/img/MANIFEST.md` placed, rebuild, all checks, `ch28/FIXES.md`. No second review.
-- **Chapter 29:** S6c is done (commit `fea6673`). 29.1, 29.2, 29.3, 29.6 and 29.7 are final; 29.4 and 29.8 are drafts; 29.5 is in work (`ch29-measure`). `ch29-w23` edits the chapter and writes `~/AppData/Local/Temp/claude/s/ch29/symbols-final.md`. Then: symbol tables (`ch28-end`), assembly (`ch28-build`), three new reviewers, one repair pass. The 1885 proof of d ln K/dT is in the Stockholm memoir, pp. 19 and 20; `CH29-PLAN.md` still says that the proofs are ours.
+- **Chapter 28 is DONE:** `ch28/chapter28.md` and `.html`, 8 sections, 124 equations, 118 notes, 25 images. Reviews A1, A2, B1, B2 repaired (`ch28/FIXES.md`). All checks pass; 113 of 114 source URLs answer, one refuses robots (doi.org, 403).
+- **Chapter 29 is DONE:** `ch29/chapter29.md` and `.html`, 8 sections, 231 equations, 162 notes, 28 images. Reviews A1, A2, B1, B2, B3 repaired (`ch29/FIXES-A.md`, `ch29/FIXES-B.md`). All checks pass.
+- To rebuild one of them: delete `chapterNN.md` and `.html` (they are in git), then run `assemble.py`, `figures.py`, `add_figures.py`, `build_html.py` in `code/chNN/`, then `chapter_checks.py`, `check_links.py`, `render_check.py`, the section scripts and `solutions.py`. Repairs go into the episode files, not into `chapterNN.md`.
+- US spelling in our own text (vapor, sulfur, meter), not in quotations or titles.
 - An agent does not survive the end of the session. In a new session, read the files, find what is missing, and start new agents (sonnet or haiku).
 
 **Chapters 30 to 39 (the user, 2026-12-21: "can you start on ch30 and beyond").** The pause is ended for them too.
@@ -33,12 +35,11 @@ State at 18:10:
 - S6a is complete for all ten chapters (2026-12-21, 19:50): briefs in `.ignore/step6/chNN/`.
 - S6b runs for 30, 31 and 32: twelve sonnet agents `ch30-*`, `ch31-*`, `ch32-*`. Not started: 33 to 39. A stopped agent leaves its parts in `parts-<name>/`.
 - Rule: when a site refuses a request, do not go around it with another fetch tool. The agents of 30 to 32 started with an older brief; check in their reports how each source was opened.
-- `ch28/REVIEW-B.md` comes from `ch28-rev-b` (restarted after an API error); then `ch28-ep6` repairs, then `ch28-build` rebuilds. Run `render_check.py` three times: one run printed "FAIL: desktop", five repeats passed, cause unknown.
-- Chapter 29: only 29.8 is open (`ch29-lives`), then edit, last symbol table, assembly, review.
-- State at 22:30: the Claude service answers slowly, and agents stop with "API Error: No response from API". A stopped agent keeps its parts on disk. After a second stop, end it and give the rest to a new agent.
-- Source reports complete: `ch30-lives`, `ch31-lives`. In work: `ch30-rate`, `ch30-nernst`, `ch31-recurrence`, `ch32-argon`, `ch32-lives`, `ch32-nitrogen2`. Stopped, start again when Chapter 28 is built and Chapter 29 is in review: `ch30-dissociation` (six parts, to be joined), `ch31-planck2` (done: 1887 and the Kirchhoff dispute), `ch31-gastheory`, `ch32-companions`. A new agent reads `parts-<name>/` first.
-- Chapter 28: Review B1 repaired. `ch28-fix-b` applies B2 (28.5 to 28.7). Open: `REVIEW-B3.md` (28.8, join, captions; `ch28-rev-b3`) and the Problems and Solutions (`ch28-rev-b2`). Then `ch28-build` makes the final `chapter28.md` and `.html` with the nine portraits.
-- Chapter 29: text, edit, end matter and symbol tables complete. `ch28-build` assembles it. Then new reviewers with two or three sections each, one repair pass, final build.
+- The Claude service was slow on 2026-12-21: agents stop with "API Error: No response from API". A stopped agent keeps its parts on disk. After a second stop, give the rest to a new agent that reads `parts-<name>/` first.
+- Source reports of 30: `dissociation`, `nernst`, `lives` COMPLETE; `rate` in work (`ch30-rate2`). For the writer of 30: Arrhenius 1884 does speak of freely mobile ions (part 2, pp. 6, 72); 1887 p. 633 "1 g in 1 l" is wrong by a factor of 10; the cell theory is first in the Berlin Sitzungsberichte 1889, 83 to 95; the logarithmic law with transport numbers is Helmholtz's.
+- Source reports of 31: `lives`, `recurrence` COMPLETE; `planck` (`ch31-planck3`) and `gastheory` (`ch31-gastheory2`) in work.
+- Source reports of 32: `lives` COMPLETE; `nitrogen` (seven parts, to be joined), `argon` and `companions` stopped, each needs a new agent.
+- Next after the source reports of a chapter: S6c (one chapter at a time), then plan and writing. Chapter 30 is the first.
 - Next: S6b in waves, about four sonnet agents for each chapter, chapters 30, 31 and 32 first. Source research does not depend on the text of earlier chapters. S6c runs for one chapter at a time, in the order of the numbers.
 - Writing follows the "depends on" lines of `CHAPTER-LIST.md`: 30, 31 and 32 can be written in parallel after 28 and 29; then 33; then 34 and 35; then 36, 37 and 38; then 39.
 
