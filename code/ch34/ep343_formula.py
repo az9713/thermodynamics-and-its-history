@@ -89,6 +89,9 @@ for z in (0.3, 2.0, 10.0):
     check("F1", isclose(F(1, z), log(1 + z), rel_tol=1e-7))
     check("F2", isclose(F(2, z), asinh(z), rel_tol=1e-7))
     check("F increases with p", F(1, z) < F(1.5, z) < F(2, z) < F(4, z))
+for p in (0.5, 1, 2, 5):                    # F_p passes any bound: F_p(z) >= ln((1+z)/2) * 2^(-1/p)
+    for z in (10.0, 1000.0):
+        check("F grows", integral(lambda w: (1 + w**p) ** (-1 / p), 1.0, z, 200000) >= 2 ** (-1 / p) * log(z) - 1e-6)
 for U in (0.2, 3.0):
     dS2 = lambda x: (kap / beta) * asinh(beta / x)
     check("S2'", isclose(d1(dS2, U), -kap / (U * sqrt(beta**2 + U**2)), rel_tol=1e-6))
