@@ -7,7 +7,7 @@ import sympy as sp
 assert dt.date(1891, 9, 24).strftime("%A") == "Thursday"
 born = dt.date(1858, 4, 23)
 assert (dt.date(1891, 9, 24) - born).days // 365 == 33
-assert 1945 - 1879 == 66
+assert 1945 - 1879 == 66 and 1891 - 1879 == 12 and 1886 - 1881 == 5
 halle, note94 = dt.date(1891, 9, 24), dt.date(1894, 5, 5)
 assert (note94 - halle).days < 3 * 365
 
@@ -30,6 +30,25 @@ for _ in range(500):
     lnT = (Sig - s1 - B2*math.log(V2))/C2
     lnV1 = (s1 - C1*lnT)/B1
     assert abs(C1*lnT + B1*lnV1 - s1) < 1e-9 and abs(C2*lnT + B2*math.log(V2) - (Sig - s1)) < 1e-9
+# (31.8): gases 2..N and T1 back at the start, sum smaller -> V1 smaller
+for _ in range(500):
+    C1, B1 = (random.uniform(5, 50) for _ in range(2))
+    T1, V1, deficit = random.uniform(1, 10), random.uniform(1, 10), random.uniform(1e-3, 30)
+    V1new = math.exp((C1*math.log(T1) + B1*math.log(V1) - deficit - C1*math.log(T1))/B1)
+    assert V1new < V1
+# (31.11): van der Waals gas (one phase), S(U,V) rises with U, so smaller S at equal V means smaller U
+def S_vdw(U, V):  # c_v = 3, R = a = b = 1, one mole
+    return 3*math.log((U + 1/V)/3) + math.log(V - 1)
+for _ in range(500):
+    UA, VA, UB, VB = random.uniform(5, 50), random.uniform(2, 20), random.uniform(5, 50), random.uniform(2, 20)
+    if S_vdw(UB, VB) > S_vdw(UA, VA):
+        Us = 3*math.exp((S_vdw(UA, VA) - math.log(VB - 1))/3) - 1/VB
+        assert abs(S_vdw(Us, VB) - S_vdw(UA, VA)) < 1e-9 and Us < UB
+# recurrence sentence of subsection 2: a rotation of the circle returns closer than any chosen distance
+x, k = math.sqrt(2) % 1, 1
+for eps in (1e-1, 1e-3, 1e-5):
+    while min((k*x) % 1, 1 - (k*x) % 1) >= eps:
+        k += 1
 # (31.9): ln(1-x) <= -x for x < 1, both signs
 assert all(math.log1p(-x) <= -x + 1e-15 for x in [k/1000 for k in range(-5000, 1000)])
 # (31.10): (dU + p dV)/T exact for a van der Waals gas as a non-ideal test

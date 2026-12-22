@@ -26,6 +26,7 @@ for name, w, p, t, printed in [("broggerite", .02320, 601.2, 17.00, 2.181),
     print(f"{name}: data give {density(w,162.843,p,T(t)):.3f}, printed {printed}")
 sam = [2.121, 2.122, 2.117, 2.114]; fer = [2.147, 2.139, 2.134]
 print("means", sum(sam)/4, sum(fer)/3, "| broggerite - samarskite mean", 2.181 - sum(sam)/4)
+print(f"broggerite from data - samarskite mean {density(.02320,162.843,601.2,T(17.0)) - sum(sam)/4:.4f}")
 dd = density(.0002, 162.843, 760, T(14.28))
 print(f"0.2 mg in the globe: {dd:.4f} in d"); near(dd, .014, .001)
 near(2.139 * .2 / 29.57, dd, .0002)
@@ -60,6 +61,7 @@ def g_mix(a, c_other=2.5): return 1 + 1 / ((1 - a) * 1.5 + a * c_other)
 g12 = g_mix(a_kr); print(f"ratio if that share were rigid pairs (f=5): {g12:.4f}"); assert g12 < lo
 a_co = 1 / (1.660 - 1) - 1.5
 print(f"rigid pair share allowed by 1.660: {a_co*100:.2f} %"); near(g_mix(a_co), 1.660, 1e-9)
+g3 = g_mix(.03); print(f"3 per cent rigid pairs: {g3:.4f}"); assert lo < g3 < hi
 for f in (3, 4, 5, 6, 7, 20):
     assert 1 + 2 / f <= 5/3 + 1e-12
 print("shift of 5/3 per unit share of rigid pairs", (5/3 - g_mix(.001)) / .001, "(4/9 =", 4/9, ")")
