@@ -1,4 +1,4 @@
-STATUS: PARTIAL
+STATUS: COMPLETE
 
 # Chapter 30, task rate: E:Arrhenius:R5, E:Arrhenius:R6, E:Planck:R2
 
@@ -16,12 +16,13 @@ STATUS: PARTIAL
 - **F2.** Planck's and Arrhenius's 1887 solution papers appeared in the same double number, 27 December 1887.
 - **F3.** Arrhenius uses q with two senses: heat set free (p. 231), heat used (p. 233). A = q/2 rests on an unstated assumption: the rate coefficient of the active sugar does not depend on T. The paper does not print "activation energy" or "Boltzmann".
 - **F4.** p. 230 says (1) beats the experimenters' formulas for Hood and Warder. Warder: not confirmed (rms 0.0246 against 0.0228). Hood: confirmed, but most of the margin comes from Hood's formula being pinned at 10°; a fitted exponential in t gives 0.0111 against 0.0091.
-- **F5.** Sets 4, 6, 7 are convex in 1/T (quadratic coefficient 4 to 14 standard errors from zero).
+- **F5.** Sets 4, 6, 7 are convex in 1/T (quadratic coefficient 4 to 14 standard errors from zero; set 7 without its "15 environ" row: 2.68 ± 0.48).
 - **F6.** Table errors: set 3a row 1° (both values ten times too large); set 7 row 15° (calculated 3·6, formula gives 1.65); set 7 row 80° (2060, formula 2009). Set 4 (Hecht and Conrad) was missing from the task list; 8 tables, 7 reactions.
 - **F7.** Arrhenius's table 1 takes 11 of Hood's 19 rows.
 - **F8.** Planck p. 201 (Ann. 31) has a misprint: a factor ϑ under the root at constant volume.
 - **F9.** Planck's i is stated for "Zersetzung", with no statement of what the parts are; no ions in the October paper.
-- **Chapter entry.** "NO: Planck 1887" is closed: opened and read in all three texts of this task.
+- **Chapter entry.** "NO: Planck 1887" is closed (all three texts read). Restate the cross-over line: Planck derives the laws of dilute solutions and infers the splitting from freezing data. "Independent of Arrhenius" must not stand without F1. Table in section 7b.
+- **For chapter 31.** Planck, Ann. 31, p. 189, footnote 1, corrects his Erste Abhandlung (last equations of p. 570 and p. 578: ϑ belongs in the denominator).
 
 ### Arrhenius 1889 and Planck in one line for the writer
 The rate formula is a regularity plus a hypothesis, not a theorem; Planck's splitting is a thermodynamic derivation under stated dilute-solution assumptions plus Raoult's data.
@@ -92,9 +93,11 @@ Equation numbers printed: (1) p. 227, (2) (3) (4) p. 231, (6) p. 233, (7) p. 234
 | Arrhenius, Dissociation, ZPC 1, 631 | (dissociation task) | Heft 11 u. 12 | 27 December 1887 |
 | Arrhenius, rate paper, ZPC 4, 226 | Leipzig, Juli 1889 | Heft 2 | "Ausgegeben am 20. August 1889" |
 
+The October paper calls the Dritte Abhandlung "kürzlich erschienen" (p. 578), so No. 11 was out before Planck finished the October paper. A closing date per number of Annalen vols. 31 and 32 was tried once (first leaves of vol. 32 No. 9): no contents page there; gap.
+
 Contents pages: ZPC 1 pp. IV–VI, ZPC 4 pp. III–IV. So Planck's paper of October 1887 and Arrhenius's dissociation paper appeared in the same double number. Arrhenius's rate paper appeared in the same number as Nernst's "Die elektromotorische Wirksamkeit der Jonen" (ZPC 4, 129).
 
-Against Arrhenius 1887: Planck's Dritte (July 1887) is after Arrhenius's presentation to the Swedish Academy of 8 June 1887 (lives report, from Arrhenius's 1892 statement) and before the print of 27 December 1887. No document shows that Planck had seen the 8 June paper or the May 1887 British Association circular; Planck wrote in 1892 that the circular was unknown to him when the Dritte was finished (ledger L30-V07 and `ch30-lives.md`).
+Against Arrhenius 1887: Planck's Dritte (July 1887) is after Arrhenius's presentation to the Swedish Academy of 8 June 1887 (lives report, from Arrhenius's 1892 statement) and before the print of 27 December 1887. No document shows that Planck had seen the 8 June paper or the May 1887 British Association circular; Planck wrote in 1892 that the circular was unknown to him when the Dritte was finished (`ch30-lives.md`, section "No tie found / not proved").
 
 ## 4. Page maps
 
@@ -360,6 +363,8 @@ Also: where i is not an integer or its reciprocal, "muss man eine unvollständig
 - **Arrhenius:** not named. **van 't Hoff:** named by Planck twice (p. 578 footnote, p. 582) and by the editor Ostwald (p. 577 footnote). **Raoult, Pettersson, Guldberg-Waage:** named.
 - **What he does not say:** into what the molecules split. For a 1:1 salt i = 2 and for BaCl₂ i ≈ 3 fit ions, but Planck prints no such statement here.
 
+OCR search of the djvu text from the title to the dateline: no "Jon", "Ion", "lektrol", "Leitf", "Arrhenius"; "Raoult" and "van't Hoff" occur.
+
 ## Paper B2: Planck 1887, Zweite Abhandlung (dissociation of GASES)
 
 ### Head (all 15 pages IMG)
@@ -368,6 +373,8 @@ Also: where i is not an integer or its reciprocal, "muss man eine unvollständig
 - Scan: https://archive.org/details/sim_annalen-der-physik_1887_31_6 ; leaf = page − 145.
 - The "Nachtrag" at the top of p. 189, dated "Phys. Inst. d. Univ. Strassburg. Februar 1887", belongs to the preceding article by another author, not to Planck.
 - **Flag: this memoir treats gas dissociation only.** No solution, salt, electrolyte or ion occurs on pp. 189–203. The general law for dilute solutions is in the Dritte Abhandlung.
+
+**Planck's own erratum (p. 189, footnote 1, IMG), for chapter 31:** "Leider ist dort p. 570 in der letzten Gleichung, und p. 578 in der letzten Gleichung ein Fehler stehen geblieben, indem das ϑ jedesmal in den Nenner gehört. Das Uebrige bleibt ungeändert." ("dort" = Wied. Ann. 30, the Erste Abhandlung: in the last equation of p. 570 and of p. 578 the ϑ belongs in the denominator; translation by the agent.)
 
 ### Page map (IMG)
 
@@ -395,7 +402,7 @@ a and b "durch den Versuch bestimmt werden".
 
 **p. 200, n = 2** (N₂O₄, I₂, C₅H₁₁Br, PCl₅; Naumann, Thermochemie p. 115 ff.): (12) μ = 1/√(1 + (a b^{1/ϑ}/ϑ)·p). Falls with pressure, μ → 1 as p → 0 (footnote: confirmed by L. Troost, C. R. 86, pp. 332 and 1395, 1878). No temperature is specially "the decomposition temperature".
 
-**p. 201.** For constant volume prints (1−μ)/μ² = a b^{1/ϑ}·R/v and μ = 2/(1 + √(1 + (4ab^{1/ϑ}/ϑ)·(R/v))). **Misprint:** the ϑ under 4ab^{1/ϑ} must not be there (the root of the equation just above is 2/(1+√(1+4ab^{1/ϑ}R/v))).
+**p. 201.** For constant volume prints (1−μ)/μ² = a b^{1/ϑ}·R/v and μ = 2/(1 + √(1 + (4ab^{1/ϑ}/ϑ)·(R/v))). **Slip (misprint or author's error: the page does not decide):** the ϑ under 4ab^{1/ϑ} must not be there (the root of the equation just above is 2/(1+√(1+4ab^{1/ϑ}R/v))).
 
 **pp. 201–203, two tables.** Data: H. Sainte-Claire Deville and L. Troost, C. R. 64, p. 240, 1867 (747–764 mm; degrees of decomposition computed from vapour densities by Naumann, l. c. p. 117). Constants from two rows (26,7° and 100,1°): ¹⁰log a = 0,4210 − 9, ¹⁰log b = 2869; p = 755,5 mm; ϑ = 273,4 + t.
 
@@ -478,10 +485,12 @@ n₁/n = (ϑ₀ − ϑ)·Q₀/ϑ₀².
 
 **p. 502.** With molecules of several kinds: (p₀−p)/p₀ = (ϑ₀−ϑ)/102 = (n₁+n₂+n₃+…)/n. "Diese Formel beansprucht genaue numerische Gültigkeit, sie ergibt für die meisten Stoffe eine grössere Molecülzahl als die gewöhnlich angenommene, d. h. eine theilweise oder vollkommene chemische Zersetzung der Stoffe in der Lösung."
 
-**pp. 502–503, the end (dateline "Kiel, Juli 1887.").** He knows no fact against it; some observations speak for it: "die verhältnissmässig starken Affinitäten verdünnter Lösungen, die an die Eigenschaften des status nascendi erinnern, die leichte Zersetzbarkeit durch die schwächsten galvanischen Ströme, die Erscheinungen der inneren Reibung) gerade dafür zu sprechen, dass in allen verdünnten Lösungen eine mehr oder minder vollkommene Zersetzung der Molecüle der gelösten Stoffe statt hat. Diese Auffassung schliesst sich übrigens gut den von L. Meyer¹), W. Ostwald²), S. Arrhenius³) über die Beschaffenheit der Molecüle gelöster Stoffe entwickelten Ansichten an, indem sie nur noch um einen Schritt weitergeht und die Stufe des Zersetzungsgrades numerisch feststellt."
+**pp. 502–503, the end (dateline "Kiel, Juli 1887.").** He knows no fact against it; some observations speak for it: "(die verhältnissmässig starken Affinitäten verdünnter Lösungen, die an die Eigenschaften des status nascendi erinnern, die leichte Zersetzbarkeit durch die schwächsten galvanischen Ströme, die Erscheinungen der inneren Reibung) gerade dafür zu sprechen, dass in allen verdünnten Lösungen eine mehr oder minder vollkommene Zersetzung der Molecüle der gelösten Stoffe statt hat. Diese Auffassung schliesst sich übrigens gut den von L. Meyer¹), W. Ostwald²), S. Arrhenius³) über die Beschaffenheit der Molecüle gelöster Stoffe entwickelten Ansichten an, indem sie nur noch um einen Schritt weitergeht und die Stufe des Zersetzungsgrades numerisch feststellt."
 Footnotes (p. 503): "1) L. Meyer, Moderne Theorien d. Chemie. p. 327. 2) W. Ostwald, l. c. 1. p. 817. 3) S. Arrhenius, Zeitschr. f. phys. Chemie. 1. p. 297. 1887. Mém. de l'Acad. de sc. de Suède. 6. Juni 1883. 4) van't Hoff, l. c. p. 14."
 Translation by the agent: "This conception agrees well, moreover, with the views developed by L. Meyer, W. Ostwald, S. Arrhenius on the nature of the molecules of dissolved substances, in that it only goes one step further and fixes the degree of the decomposition numerically."
 Last sentence: "Jedenfalls steht soviel fest, dass die Annahme des von uns hier abgeleiteten Gesetzes die einzige Möglichkeit bietet, um die bisher als die solidesten Grundlagen der Forschung erkannten und bewährten allgemeinen Principien der Thermodynamik mit den Ergebnissen der Erfahrung in Einklang zu bringen."
+
+OCR search of the djvu text of pp. 462–503 for Jon, Ion, lektrol, Leitf, Arrhenius, Raoult, van't Hoff: no Jon/Ion/lektrol/Leitf; Arrhenius twice (body and footnote, pp. 502–503); Raoult once (p. 500). The same search of pp. 189–203 (Ann. 31): no hit.
 
 **Flag F-P1.** The Dritte Abhandlung NAMES Arrhenius (p. 503, footnote 3, text "S. Arrhenius"). "Planck does not name Arrhenius" is true of the Z. phys. Chem. paper of October 1887 and false for the Annalen memoir of July 1887, on which that paper rests. Planck does not print "Ion", a charge or Raoult's numbers in the Dritte; he does name decomposition by galvanic currents.
 
@@ -505,7 +514,7 @@ Symbols of the modern text: T absolute temperature; R gas constant; k rate coeff
 
 Chain in the paper: (1) van 't Hoff's equilibrium law for k′/k″ (p. 231, his (3); proof in ch. 29 §29.4); (2) equilibrium fixes only the difference of the two temperature coefficients, a common function F(T) stays free (p. 231); (3) so the law of one rate needs a new input; the input of the paper is first empirical (p. 227, formula (1), seven reactions in eight tables) and then the hypothesis of R6 (pp. 232–234). Gap: (1) is not derived; it is a regularity plus a hypothesis. Label for the book: **measured finding** (tables, section 6) and **model of the time** (hypothesis), not theorem.
 
-What the data support: ln ρ against 1/T is linear within the errors for Hood, Warder, Urech (except two rows), Spohr, Schwab's set 5. It is NOT for sets 4, 6, 7: a quadratic fit of ln ρ in 1000/T gives coefficients 2.43 ± 0.55, 6.24 ± 0.68, 3.74 ± 0.27 (all convex; script `modern_chains.py`). Arrhenius ascribes the misfit of 6 and 7 to experimental error (p. 230); the data alone cannot decide between that and a real curvature.
+What the data support: ln ρ against 1/T is linear within the errors for Hood, Warder, Urech (except two rows), Spohr, Schwab's set 5. It is NOT for sets 4, 6, 7: a quadratic fit of ln ρ in 1000/T gives coefficients 2.43 ± 0.55, 6.24 ± 0.68, 3.74 ± 0.27 (all convex; script `modern_chains.py`; set 7 without its uncertain "15 environ" row: without it the coefficient is 2.68 ± 0.48). Arrhenius ascribes the misfit of 6 and 7 to experimental error (p. 230); the data alone cannot decide between that and a real curvature.
 
 ### E:Arrhenius:R6: "active" cane sugar
 
@@ -525,7 +534,7 @@ For inversion: A = 12820 K (Spohr) gives q = 25,640 cal/mol with R = 2 and 25,47
 ### What exp(−E/RT) does and does not follow from (modern, agent)
 
 - **Follows** (exact, canonical ensemble): the relative weight of one state of energy ε above another is exp(−ε/kT). Hence equilibrium constants carry exp(−ΔH/RT) (with constant ΔH, ΔS).
-- **Does not follow**: that a rate is c·exp(−E/RT) with c and E constant. Exact statement (Tolman's theorem): let states of energy E_i, weight g_i, react with coefficient k_i that does not depend on T, and keep thermal populations. Then k(T) = Σ g_i k_i e^{−βE_i}/Q(β), β = 1/(k_B T), Q = Σ g_i e^{−βE_i}. Differentiate: −d ln k/dβ = [Σ g_i k_i E_i e^{−βE_i}/Σ g_i k_i e^{−βE_i}] − [Σ g_i E_i e^{−βE_i}/Q] = ⟨E⟩_reacting − ⟨E⟩_all. So the activation energy per molecule is a difference of two mean energies, each a function of T in general. (Script check 4.)
+- **Does not follow**: that a rate is c·exp(−E/RT) with c and E constant. Exact statement (usually named after Tolman; the name is from memory, not checked): let states of energy E_i, weight g_i, react with coefficient k_i that does not depend on T, and keep thermal populations. Then k(T) = Σ g_i k_i e^{−βE_i}/Q(β), β = 1/(k_B T), Q = Σ g_i e^{−βE_i}. Differentiate: −d ln k/dβ = [Σ g_i k_i E_i e^{−βE_i}/Σ g_i k_i e^{−βE_i}] − [Σ g_i E_i e^{−βE_i}/Q] = ⟨E⟩_reacting − ⟨E⟩_all. So the activation energy per molecule is a difference of two mean energies, each a function of T in general. (Script check 4.)
 - The fraction of molecules with translational energy above E₀ is NOT exp(−E₀/kT) in three dimensions: it is erfc(√x) + 2√(x/π)·e^{−x}, x = E₀/kT; ratio to e^{−x} is 1.56, 2.76, 5.17 at x = 1, 5, 20 (check 5).
 - **Example, ln k not linear in 1/T:** two parallel channels, k = a₁e^{−E₁x} + a₂e^{−E₂x} (x = 1/(RT)): d² ln k/dx² = w(1−w)(E₁−E₂)² ≥ 0, w the share of channel 1. The plot is convex (check 3).
 
@@ -713,13 +722,20 @@ Spread of A: 5579 K (saponification) to 13280 K (monochloroacetic acid). For inv
 
 Range of temperature and the limit of the test: over 273 to 328 K, ln ρ against 1/T and ln ρ against t differ little, so these data alone do not separate (1) from an exponential in t (sets 4, 6, 7 prefer the latter).
 
+### Planck, Z. phys. Chem. p. 581: the freezing table as a measured finding
+
+1. **Measurement equation:** T = M·(ϑ₀ − ϑ), lowering for 1 part in 100 parts of solvent times molecular weight; T/T norm. = i with T norm. = 0·0197·ϑ₀²/q₀.
+2. **Data:** the table in the page map (Paper B1). T measured by Raoult (Compt. rend. 95, 1030, 1882); q₀ from Pettersson (1881); neither opened. T norm. computed by Planck; Planck prints ranges, not single substances.
+3. **Inference:** in water the smaller Raoult value agrees with theory, so for most mineral substances i ≈ 2; for BaCl₂, SrCl₂ T ≈ 50, i ≈ 3 (2.70).
+4. **Uncertainty:** none given. Planck names insufficient dilution as a possible cause of non-integer i.
+
 ### Hood 1885: the data and the formula behind table 1 (opened on the images)
 
-Head (IMG, p. 323, leaf 337): "XXXVI. *On the Influence of Heat on the Rate of Chemical Change.* By John J. Hood, D.Sc. (Lond.)*." Footnote: "Communicated by the Author." Phil. Mag. (5) 20, pp. 323–328; the article ends on p. 328, where Bidwell's article XXXVI/XXXVII starts. Issue: the August to November 1885 numbers are in vol. 20; a signature line "Phil. Mag. August 1885" stands at the foot of p. 328 (IMG/OCR of the page text). No dateline and no receipt date are printed. Scan: https://archive.org/details/londonedinburg5201885lond (p. 323 = leaf 337, p. 328 = leaf 342; `_page_numbers.json`, tested on p. 323).
+Head (IMG, p. 323, leaf 337): "XXXVI. *On the Influence of Heat on the Rate of Chemical Change.* By John J. Hood, D.Sc. (Lond.)*." Footnote: "Communicated by the Author." Phil. Mag. (5) 20, pp. 323–328; article XXXVII (Bidwell) starts on p. 328. Issue: the sheet signature line on p. 321 (first page of sheet 2 A, leaf 335, IMG) reads "Phil. Mag. S. 5. Vol. 20. No. 125. Oct. 1885." No dateline and no receipt date are printed. Scan: https://archive.org/details/londonedinburg5201885lond (p. 323 = leaf 337, p. 328 = leaf 342; `_page_numbers.json`, tested on p. 323).
 
-Access: pp. 323, 326 (Table I), 327 (formula and Table II) IMG; pp. 324, 325, 328 OCR of the same scan.
+Access: all six pages 323–328 IMG (p. 321 for the signature).
 
-**What he did (OCR, p. 325).** Ferrous sulphate oxidized by potassic chlorate: "·5637 gram iron (Fe″) as sulphate, ·2057 gram KClO₃, and 3·099 grams free hydric sulphate, made up to a volume of 260 cubic centims." Water bath; samples of 10 cm³ titrated with permanganate; fit of y(a+t) = b (y = cm³ permanganate, t = minutes). "Two, and in many cases four, experimental solutions were employed at each temperature, and the values for a and b that are given are the means of these." Negretti and Zambra thermometers divided to tenths; a run that fluctuated by ±·1° C was rejected. Measured by Hood; averaged by Hood. Range 10° to 32° C; outside it he found the results liable to error (slow runs: atmospheric oxidation; fast runs: inaccurate timing).
+**What he did (IMG, p. 325).** Ferrous sulphate oxidized by potassic chlorate: "·5637 gram iron (Fe″) as sulphate, ·2057 gram KClO₃, and 3·099 grams free hydric sulphate, made up to a volume of 260 cubic centims." Water bath; samples of 10 cm³ titrated with permanganate; fit of y(a+t) = b (y = cm³ permanganate, t = minutes). "Two, and in many cases four, experimental solutions were employed at each temperature, and the values for a and b that are given are the means of these." Negretti and Zambra thermometers divided to tenths; a run that fluctuated by ±·1° C was rejected. Measured by Hood; averaged by Hood. Range 10° to 32° C; outside it he found the results liable to error (slow runs: atmospheric oxidation; fast runs: inaccurate timing).
 
 **Table I, p. 326 (IMG). Column heads: Temp. C°. | a. | b. | Ratio b_n/b_{n+1}.**
 
@@ -753,7 +769,7 @@ Access: pp. 323, 326 (Table I), 327 (formula and Table II) IMG; pp. 324, 325, 32
 
 **His formula, word for word (IMG, p. 327).** "It would seem therefore that f(θ) may be written in an exponential form" and: "In this particular reaction, taking the mean value for α as given above, and the rate of oxidation at 10° C. as unity, the rate ρ at temperature θ° C. is represented by the equation ρ = (1·093)^{θ−10°}."
 
-**His conclusion (OCR, p. 328).** "So far as these experiments go, it would seem probable that, for this reaction at least, the temperature function is of an exponential form." He also reports (OCR, pp. 327–328) that he had before suspected ρ ∝ θ² and tests ρ = x(θ+n)²: n falls from 10·5 to about 3 as θ rises, so he drops it. He proposes no formula in 1/T and no physical cause. p. 324 (OCR) names the earlier forms: Warder (second power of the temperature), Mills and Mackey, Urech (at + a′t² + a″t³), Menschutkin, Lemoine (A = α′α^θ), and his own Phil. Mag. (5) 6.
+**His conclusion (IMG, p. 328).** "So far as these experiments go, it would seem probable that, for this reaction at least, the temperature function is of an exponential form." He also reports (IMG, pp. 327–328, Table III) that he had before suspected ρ ∝ θ² and tests ρ = x(θ+n)²: n falls from 10·5 to about 3 as θ rises, so he drops it. He proposes no formula in 1/T and no physical cause. pp. 323–324 (IMG) name the earlier work: Warder and Mills and Mackey (p. 323), Urech (at + a′t² + a″t³, p. 324), Menschutkin, Lemoine (A = α′α^θ), and his own Phil. Mag. (5) 6.
 
 **Check (`code/ch30/step6-checks/rate/hood_tables.py`, PASS).**
 - Table II rate = b₁₀/b_θ for all 19 rows within 0.27 %. The ratio column and the calculated column recompute. The mean of the 18 ratios is 1.0933.
@@ -762,6 +778,8 @@ Access: pp. 323, 326 (Table I), 327 (formula and Table II) IMG; pp. 324, 325, 32
 - **Flag (agent's analysis, not in any paper).** Hood's formula is pinned at the point θ = 10°. A least-squares exponential in t, with a free constant, gives a factor 1.0934 per degree (Hood's factor) and rms 0.0111, against 0.0091 for (1). So the advantage of (1) over "an exponential in t" on Hood's data is 0.0111 against 0.0091, not 0.0250 against 0.0098. Most of the gap on p. 230 comes from the anchor point of Hood's formula. These data alone do not decide between ln ρ linear in t and linear in 1/T with any large margin.
 
 **Person.** Printed forms: "John J. Hood, D.Sc. (Lond.)" (p. 323); "Dr. J. J. Hood". For his life see `ch30-lives.md` (Hood, supporting).
+
+Table III (p. 328, IMG) recomputes within 0.1 in n; it prints 1·33 at 13°, as Table II does.
 
 ## 7. Inputs from other persons
 
@@ -779,6 +797,22 @@ Access: pp. 323, 326 (Table I), 327 (formula and Table II) IMG; pp. 324, 325, 32
 | Planck, Zweite | N₂O₄ (Deville, Troost); I₂ (Meier, Crafts); HI (Lemoine, Hautefeuille) | as in the page map | NO |
 
 The Erste Abhandlung (Ann. 30, 562–582; chapter 31, E:Planck:R1) supplies the "naked" reactions and the function w = ϑs − u − pv used by the Zweite; cited from `ch31/parts-planck/p-1887.md`, not reread.
+
+## 7b. Step 5 rows and the chapter entry, tested on the pages
+
+| Statement | Result |
+|---|---|
+| EVIDENCE R2 row and entry: Planck 1887 "independent of Arrhenius" | Wrong as to knowledge: Ann. 32 p. 503 cites Arrhenius. Holds for method and data only |
+| R2: "molecules of dissolved salts must be partly split" | Holds: "mehr oder minder vollkommene" decomposition (Ann. 32); i near 2 or 3 (ZPC). No ions in ZPC |
+| Entry, cross-over: "Planck ... derives the dissociation from the entropy principle in 1887" | Restate: he derives the laws of dilute solutions; the splitting is an inference from those laws and freezing data. His "Dissociation" laws (Ann. 31) are for gases |
+| R2: ZPC paper "54 pages before" Arrhenius | Holds (577, 631), same Heft 11–12, 27 December 1887 |
+| R5: "tested on 8 data sets" | 8 tables of 7 reactions |
+| R5: data of Hood, Warder, Urech, Spohr, van 't Hoff | Add Hecht and Conrad. The "van 't Hoff" series were measured by Schwab (p. 229) |
+| Evidence correction 5: "active molecule" hypothesis | The paper says "active cane sugar" (p. 233), "aktiven Modifikation" (p. 234) |
+| R6: A = half the heat of conversion; no theory of the factor | Holds; the needed assumption is a T-independent rate coefficient of the active sugar |
+| Entry, main result 2: "van 't Hoff printed the differential form in 1884" | Holds, with a term B that formula (1) lacks |
+| Entry, sources: "1889, p. 227" and "NO: Planck 1887" | Now all of pp. 226–248, and Planck 1887 (Ann. 31, Ann. 32, ZPC 1), read on images |
+| `ch30-lives.md`, ties: no Planck–Arrhenius relation before 1892 | Add the July 1887 citation (judgement in print). Also Ostwald's editor footnote on Planck's paper (ZPC 1, p. 577), ledger L30-R11 |
 
 ## 8. Ledger entries
 
@@ -809,7 +843,7 @@ The Erste Abhandlung (Ann. 30, 562–582; chapter 31, E:Planck:R1) supplies the 
 - type: D
 - quote: "Leipzig, zweites (physikalisch-)chemisches Laboratorium. Juli 1889."
 - translation: "Leipzig, second (physical) chemical laboratory. July 1889." (translation by the agent)
-- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 261 (dateline) and n2, n4 (contents: "Ausgegeben am 20. August 1889"), IMG
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 261 (dateline) and n2, n3 (contents: "Ausgegeben am 20. August 1889"), IMG
 - limits: No date of receipt is printed.
 
 ### L30-R04

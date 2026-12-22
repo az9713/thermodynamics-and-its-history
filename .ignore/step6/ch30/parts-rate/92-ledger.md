@@ -27,7 +27,7 @@
 - type: D
 - quote: "Leipzig, zweites (physikalisch-)chemisches Laboratorium. Juli 1889."
 - translation: "Leipzig, second (physical) chemical laboratory. July 1889." (translation by the agent)
-- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 261 (dateline) and n2, n4 (contents: "Ausgegeben am 20. August 1889"), IMG
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 261 (dateline) and n2, n3 (contents: "Ausgegeben am 20. August 1889"), IMG
 - limits: No date of receipt is printed.
 
 ### L30-R04

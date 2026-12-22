@@ -12,3 +12,5 @@
 | Planck, Z. phys. Chem. | Raoult's lowerings | Compt. rend. 95, 1030. 1882 | NO |
 | " | heats of fusion (Pettersson) | Journ. f. pr. Chem. 24, 129, 293. 1881 | NO |
 | Planck, Zweite | N₂O₄ (Deville, Troost); I₂ (Meier, Crafts); HI (Lemoine, Hautefeuille) | as in the page map | NO |
+
+The Erste Abhandlung (Ann. 30, 562–582; chapter 31, E:Planck:R1) supplies the "naked" reactions and the function w = ϑs − u − pv used by the Zweite; cited from `ch31/parts-planck/p-1887.md`, not reread.

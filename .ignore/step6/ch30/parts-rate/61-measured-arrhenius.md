@@ -159,3 +159,10 @@ Hood: formula (1) rms 0.0092 against Hood's formula 0.0229: (1) is better, as st
 Spread of A: 5579 K (saponification) to 13280 K (monochloroacetic acid). For inversion: Urech 12800 and Spohr 12820 (p. 228: "Die vorzügliche Übereinstimmung der beiden aus 3a und 3b abgeleiteten Konstanten A zeigt, dass die Formel (1) für das ganze Gebiet zwischen 1° und 55° gültig ist."). Least squares gives 12804 ± 211 and 12794 ± 87: the agreement holds.
 
 Range of temperature and the limit of the test: over 273 to 328 K, ln ρ against 1/T and ln ρ against t differ little, so these data alone do not separate (1) from an exponential in t (sets 4, 6, 7 prefer the latter).
+
+### Planck, Z. phys. Chem. p. 581: the freezing table as a measured finding
+
+1. **Measurement equation:** T = M·(ϑ₀ − ϑ), lowering for 1 part in 100 parts of solvent times molecular weight; T/T norm. = i with T norm. = 0·0197·ϑ₀²/q₀.
+2. **Data:** the table in the page map (Paper B1). T measured by Raoult (Compt. rend. 95, 1030, 1882); q₀ from Pettersson (1881); neither opened. T norm. computed by Planck; Planck prints ranges, not single substances.
+3. **Inference:** in water the smaller Raoult value agrees with theory, so for most mineral substances i ≈ 2; for BaCl₂, SrCl₂ T ≈ 50, i ≈ 3 (2.70).
+4. **Uncertainty:** none given. Planck names insufficient dilution as a possible cause of non-integer i.

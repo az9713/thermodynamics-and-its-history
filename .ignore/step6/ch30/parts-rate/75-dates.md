@@ -10,6 +10,8 @@
 | Arrhenius, Dissociation, ZPC 1, 631 | (dissociation task) | Heft 11 u. 12 | 27 December 1887 |
 | Arrhenius, rate paper, ZPC 4, 226 | Leipzig, Juli 1889 | Heft 2 | "Ausgegeben am 20. August 1889" |
 
+The October paper calls the Dritte Abhandlung "kürzlich erschienen" (p. 578), so No. 11 was out before Planck finished the October paper. A closing date per number of Annalen vols. 31 and 32 was tried once (first leaves of vol. 32 No. 9): no contents page there; gap.
+
 Contents pages: ZPC 1 pp. IV–VI, ZPC 4 pp. III–IV. So Planck's paper of October 1887 and Arrhenius's dissociation paper appeared in the same double number. Arrhenius's rate paper appeared in the same number as Nernst's "Die elektromotorische Wirksamkeit der Jonen" (ZPC 4, 129).
 
-Against Arrhenius 1887: Planck's Dritte (July 1887) is after Arrhenius's presentation to the Swedish Academy of 8 June 1887 (lives report, from Arrhenius's 1892 statement) and before the print of 27 December 1887. No document shows that Planck had seen the 8 June paper or the May 1887 British Association circular; Planck wrote in 1892 that the circular was unknown to him when the Dritte was finished (ledger L30-V07 and `ch30-lives.md`).
+Against Arrhenius 1887: Planck's Dritte (July 1887) is after Arrhenius's presentation to the Swedish Academy of 8 June 1887 (lives report, from Arrhenius's 1892 statement) and before the print of 27 December 1887. No document shows that Planck had seen the 8 June paper or the May 1887 British Association circular; Planck wrote in 1892 that the circular was unknown to him when the Dritte was finished (`ch30-lives.md`, section "No tie found / not proved").

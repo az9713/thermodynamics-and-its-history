@@ -51,3 +51,5 @@ Also: where i is not an integer or its reciprocal, "muss man eine unvollständig
 - **Ions, charge, electrolysis, conductivity:** none of the words "Ion", "Elektrolyt", "Leitfähigkeit", "elektrisch" occurs on pp. 577–582 (six pages read on the image).
 - **Arrhenius:** not named. **van 't Hoff:** named by Planck twice (p. 578 footnote, p. 582) and by the editor Ostwald (p. 577 footnote). **Raoult, Pettersson, Guldberg-Waage:** named.
 - **What he does not say:** into what the molecules split. For a 1:1 salt i = 2 and for BaCl₂ i ≈ 3 fit ions, but Planck prints no such statement here.
+
+OCR search of the djvu text from the title to the dateline: no "Jon", "Ion", "lektrol", "Leitf", "Arrhenius"; "Raoult" and "van't Hoff" occur.

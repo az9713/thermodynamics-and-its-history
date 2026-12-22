@@ -7,6 +7,8 @@
 - The "Nachtrag" at the top of p. 189, dated "Phys. Inst. d. Univ. Strassburg. Februar 1887", belongs to the preceding article by another author, not to Planck.
 - **Flag: this memoir treats gas dissociation only.** No solution, salt, electrolyte or ion occurs on pp. 189–203. The general law for dilute solutions is in the Dritte Abhandlung.
 
+**Planck's own erratum (p. 189, footnote 1, IMG), for chapter 31:** "Leider ist dort p. 570 in der letzten Gleichung, und p. 578 in der letzten Gleichung ein Fehler stehen geblieben, indem das ϑ jedesmal in den Nenner gehört. Das Uebrige bleibt ungeändert." ("dort" = Wied. Ann. 30, the Erste Abhandlung: in the last equation of p. 570 and of p. 578 the ϑ belongs in the denominator; translation by the agent.)
+
 ### Page map (IMG)
 
 **pp. 189–191.** A "naked" (nackte) reaction of the first memoir has components of fixed composition. A gas that dissociates into gases forms one body whose composition changes, so there is no fixed dissociation pressure. Principle used: every change that occurs in nature raises the total entropy. Entropy S = M·s, s a function of ϑ, p and the degree of decomposition μ (mass of products in unit mass of the whole).
@@ -33,7 +35,7 @@ a and b "durch den Versuch bestimmt werden".
 
 **p. 200, n = 2** (N₂O₄, I₂, C₅H₁₁Br, PCl₅; Naumann, Thermochemie p. 115 ff.): (12) μ = 1/√(1 + (a b^{1/ϑ}/ϑ)·p). Falls with pressure, μ → 1 as p → 0 (footnote: confirmed by L. Troost, C. R. 86, pp. 332 and 1395, 1878). No temperature is specially "the decomposition temperature".
 
-**p. 201.** For constant volume prints (1−μ)/μ² = a b^{1/ϑ}·R/v and μ = 2/(1 + √(1 + (4ab^{1/ϑ}/ϑ)·(R/v))). **Misprint:** the ϑ under 4ab^{1/ϑ} must not be there (the root of the equation just above is 2/(1+√(1+4ab^{1/ϑ}R/v))).
+**p. 201.** For constant volume prints (1−μ)/μ² = a b^{1/ϑ}·R/v and μ = 2/(1 + √(1 + (4ab^{1/ϑ}/ϑ)·(R/v))). **Slip (misprint or author's error: the page does not decide):** the ϑ under 4ab^{1/ϑ} must not be there (the root of the equation just above is 2/(1+√(1+4ab^{1/ϑ}R/v))).
 
 **pp. 201–203, two tables.** Data: H. Sainte-Claire Deville and L. Troost, C. R. 64, p. 240, 1867 (747–764 mm; degrees of decomposition computed from vapour densities by Naumann, l. c. p. 117). Constants from two rows (26,7° and 100,1°): ¹⁰log a = 0,4210 − 9, ¹⁰log b = 2869; p = 755,5 mm; ϑ = 273,4 + t.
 
