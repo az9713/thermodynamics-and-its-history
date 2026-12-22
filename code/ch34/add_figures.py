@@ -113,6 +113,9 @@ engine.manifest = moved
 
 # name: (section, anchor, alternative text, caption)
 engine.DRAWN = {
+    "mode-points.svg": (1, "#### 5. June: the count of modes",
+        'A square grid of whole-number points. A unit square is attached to each point within the distance R of the origin. Three quarter circles have the radii R minus root 3, R and R plus h; the points between the last two form the shell.',
+        'Modern reconstruction of the count in (34.2), drawn with two of the three whole numbers; in space the quarter circles are eighths of spheres and the squares are cubes. The squares stay inside the radius R and cover the smaller radius (dashed). The points between R and R + h are the shell.'),
     "isochromate-12um.svg": (2, '#### 8. What an isochromate can show',
         "Intensity at 12.3 micrometers against absolute temperature. The observed points rise from 0.040 at 287 degrees to 1.96 at 1650. Wien's values rise only to 1.23, and a horizontal line marks the limit 2.5 that Wien's formula cannot pass.",
         "Modern reconstruction. Lummer and Pringsheim, 1900, Table III at 12.3 μm: observed values (circles) and the printed Wien column (squares). The dashed curve is Wien's formula with c = 14700, scaled to the printed value at 287 degrees. The limit, 64.3 times that value, is computed in this book."),
@@ -133,7 +136,7 @@ engine.DRAWN = {
         'Modern reconstruction. The entropy (34.304) with ε = hν, at the frequencies ν₀, 2ν₀ and 3ν₀, against U (above) and against U/ν (below).'),
     "rings-1906.svg": (6, '<### Consequence',
         'Four concentric circles around the origin in the plane of the moment and the impulse, bounding rings of equal area. The boundaries are labeled U equal to 1, 2, 3 and 4 times h nu.',
-        'Modern reconstruction of the picture of the book of 1906, not of 1900 or 1901. The curves U = nhν in the plane of the moment f and the impulse p, with the axes scaled so that the ellipses are circles. Each ring has the area h.'),
+        'Modern reconstruction of the construction of § 150 of the book of 1906, not of 1900 or 1901. The curves U = nhν in the plane of the moment f and the impulse p, with the axes scaled so that the ellipses are circles. Each ring has the area h.'),
     "h-k-two-lines.svg": (7, '#### 8. How well?',
         'On logarithmic scales for h and k, a line of slope three quarters and a line of slope one cross at a small angle, at h = 6.5485 and k = 1.3458. A second point, the present values, lies above both lines.',
         'Modern reconstruction. The emission fixes k⁴/h³ (solid line) and the maximum fixes h/k (dashed line). The scales give equal lengths to equal ratios, so the lines cross at 8.1 degrees and a small shift of one line moves the crossing far. The diamond marks the present values.'),

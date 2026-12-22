@@ -55,6 +55,42 @@ def section(name):
     return names
 
 
+def mode_points():
+    """34.1, the count of (34.2): a flat section, two of the three whole numbers. Computed here."""
+    R, h = 8.0, 2.0
+    points = [(a, b) for a in range(1, 11) for b in range(1, 11)]
+    inside = [(a, b) for a, b in points if a * a + b * b <= R * R]
+    shell = [(a, b) for a, b in points if R * R < a * a + b * b <= (R + h) ** 2]
+    inner = R - 3 ** 0.5  # the radius of the proof in space
+    for x in np.linspace(0.05, inner, 60):  # the squares cover the smaller quarter disc
+        for y in np.linspace(0.05, inner, 60):
+            if x * x + y * y <= inner * inner:
+                assert (int(np.ceil(x)), int(np.ceil(y))) in inside
+    fig = plt.figure(figsize=(style.WIDTH, 5.25))
+    ax = fig.add_axes((0.11, 0.1, 0.86, 0.84))
+    for a, b in inside:
+        ax.add_patch(plt.Rectangle((a - 1, b - 1), 1, 1, fc=GRID, ec=MUTED, lw=0.8))
+    for r, color, ls in ((inner, TEAL, "--"), (R, ORANGE, "-"), (R + h, ORANGE, "-")):
+        t = np.linspace(0, pi / 2, 200)
+        ax.plot(r * np.cos(t), r * np.sin(t), color=color, ls=ls, lw=2)
+    ax.plot(*zip(*inside), "o", color=TEXT, ms=4.5, label="points up to $R$")
+    ax.plot(*zip(*shell), "D", color=ORANGE, ms=5, mfc=BG, label="points in the shell")
+    ax.text(6.5, 0.4, "$R-\\sqrt{3}$", color=TEAL, ha="right", fontsize=11,
+            bbox=dict(fc=GRID, ec="none", pad=1))
+    ax.text(8.05, -0.55, "$R$", color=ORANGE, ha="center", va="top", fontsize=12)
+    ax.text(10, -0.55, "$R+h$", color=ORANGE, ha="center", va="top", fontsize=12)
+    ax.set_xlim(0, 10.6)
+    ax.set_ylim(0, 10.6)
+    ax.set_aspect("equal")
+    ax.set_xticks([0, 2, 4, 6])
+    ax.set_yticks([0, 2, 4, 6, 8, 10])
+    ax.set_xlabel("whole number $m_1$")
+    ax.set_ylabel("whole number $m_2$")
+    ax.set_title("The count with two whole numbers", fontsize=11)
+    ax.legend(loc="upper right", fontsize=9.5)
+    save(fig, "mode-points.svg")
+
+
 def isochromate():
     """34.2: intensity at 12.3 microns against temperature; observed and Wien columns of Table III."""
     d = section("ep342_longwaves")
@@ -117,7 +153,7 @@ def five_formulas():
     col, SALT, TT, obs = d["col"], d["SALT"], d["TT"], d["OBS_S"]
     assert SALT == [(51.2, 1.0)] and TT == (85, 193, 523, 773, 1023, 1523, 1773)
     assert [obs[t] for t in TT] == [-20.6, -11.8, 31.0, 64.5, 98.1, 164.5, 196.8]
-    look = {"Wien": (MUTED, ":", "x"), "Thiesen": (MUTED, "-.", "+"), "Rayleigh": (TEAL, "--", "s"),
+    look = {"Wien": (MUTED, ":", "x"), "Thiesen": (MUTED, (0, (6, 1.5, 1, 1.5, 1, 1.5)), "+"), "Rayleigh": (TEAL, "--", "s"),
             "LJ": (TEXT, "-.", "^"), "Planck": (ORANGE, "-", "D")}
     label = {"LJ": "Lummer and Jahnke"}
     T = np.linspace(85, 1800, 300)
@@ -185,10 +221,12 @@ def complexions():
 
 def staircase():
     """34.5, this book's step: Pr(n) of (34.254) for N = 10, P = 100 and of (34.255) for x = 10."""
-    p = section("ep345_count")["p"]
+    d = section("ep345_count")
+    p, x = d["p"], d["x"]
+    assert x == 10
     n = np.arange(0, 41)
     exact = [p(int(i), 10, 100) for i in n]
-    geo = [10 ** int(i) / 11 ** (int(i) + 1) for i in n]
+    geo = d["geo"][:41]
     assert abs(exact[0] - 9 / 109) < 1e-12 and abs(geo[0] - 1 / 11) < 1e-12
     fig, ax = figure(4.8)
     ax.step(n, geo, where="mid", color=ORANGE, lw=1.8, label="many resonators, $x = 10$ (34.255)")
@@ -233,10 +271,10 @@ def entropy_scaling():
 
 
 def rings():
-    """34.6, the book of 1906: ellipses U = n h nu in the plane (f, p), scaled to circles of radius sqrt(n)."""
+    """34.6, section 150 of the book of 1906: ellipses U = n h nu in the plane (f, p), scaled to circles of radius sqrt(n)."""
     d = section("ep346_element")
     assert abs(d["area"] / (d["U"] / d["nu"]) - 1) < 1e-12  # area of the ellipse is U/nu
-    fig, ax = figure(5.2)
+    fig, ax = figure(4.3)
     for n in (4, 3, 2, 1):
         ax.add_patch(plt.Circle((0, 0), n ** 0.5, fc=GRID if n % 2 == 0 else BG, ec=TEXT, lw=1.4))
     for n, angle, height in ((1, 55, 1.65), (2, 22, 0.75), (3, -10, -0.35), (4, -40, -1.45)):
@@ -329,7 +367,7 @@ def chain():
     save(fig, "chain-k-to-e.svg")
 
 
-FIGURES = (isochromate, reciprocal_curvature, five_formulas, complexions, staircase, entropy_scaling, rings,
+FIGURES = (mode_points, isochromate, reciprocal_curvature, five_formulas, complexions, staircase, entropy_scaling, rings,
            two_lines, chain)
 
 if __name__ == "__main__":

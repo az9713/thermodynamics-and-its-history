@@ -754,7 +754,7 @@ L 318.92209 76.686566
 L 333.653192 68.792079 
 L 334.573886 68.306527 
 L 334.573886 68.306527 
-" clip-path="url(#p6dbd5510bc)" style="fill: none; stroke-dasharray: 10.88,2.72,1.7,2.72; stroke-dashoffset: 0; stroke: #94a3b8; stroke-width: 1.7"/>
+" clip-path="url(#p6dbd5510bc)" style="fill: none; stroke-dasharray: 10.2,2.55,1.7,2.55,1.7,2.55; stroke-dashoffset: 0; stroke: #94a3b8; stroke-width: 1.7"/>
    </g>
    <g id="line2d_16">
     <path d="M 59.286413 279.176815 
@@ -1018,7 +1018,7 @@ z
      <path d="M 54.192427 43.746256 
 L 63.692427 43.746256 
 L 73.192427 43.746256 
-" style="fill: none; stroke-dasharray: 10.88,2.72,1.7,2.72; stroke-dashoffset: 0; stroke: #94a3b8; stroke-width: 1.7"/>
+" style="fill: none; stroke-dasharray: 10.2,2.55,1.7,2.55,1.7,2.55; stroke-dashoffset: 0; stroke: #94a3b8; stroke-width: 1.7"/>
     </g>
     <g id="text_9">
      <!-- Thiesen -->

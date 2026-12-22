@@ -1,6 +1,6 @@
 # Chapter 34 figures
 
-9 drawn figures are made. The figure of §34.1 is open: it waits for the final text of the section.
+10 drawn figures are made. The figure of §34.1 follows the final text of the section.
 
 The [plotting program](../code/ch34/figures.py) takes the data from the section scripts and checks each take; [add_figures.py](../code/ch34/add_figures.py) holds captions and places. Each output was rendered at 390 px width and looked at. Each figure carries the words "modern reconstruction" in the drawing.
 
@@ -8,7 +8,7 @@ The [plotting program](../code/ch34/figures.py) takes the data from the section 
 
 | Plan | State |
 |---|---|
-| 34.1 whole triples in one octant, shell, unit cubes | **open** |
+| 34.1 whole triples in one octant, shell, unit cubes | drawn with two whole numbers |
 | 34.2 isochromate at 12.3 μ | drawn |
 | 34.3 line, parabola and sum | drawn |
 | 34.4 five formulas at 51.2 μ | drawn |
@@ -16,6 +16,16 @@ The [plotting program](../code/ch34/figures.py) takes the data from the section 
 | 34.6 S(U) for three frequencies; rings of equal area | drawn, two figures |
 | 34.7 two lines for h and k | drawn |
 | 34.8 the chain from k to e | drawn |
+
+## [mode-points.svg](fig/mode-points.svg) (§34.1, '#### 5. June: the count of modes')
+
+**Text alternative.** A square grid of whole-number points. A unit square is attached to each point within the distance R of the origin. Three quarter circles have the radii R minus root 3, R and R plus h; the points between the last two form the shell.
+
+**Caption.** Modern reconstruction of the count in (34.2), drawn with two of the three whole numbers; in space the quarter circles are eighths of spheres and the squares are cubes. The squares stay inside the radius R and cover the smaller radius (dashed). The points between R and R + h are the shell.
+
+**Data.** Computed in `figures.py` (R = 8, h = 2). `ep341_modes.py` counts in three dimensions and gives no points to plot.
+
+**Spectrum.** No spectrum.
 
 ## [isochromate-12um.svg](fig/isochromate-12um.svg) (§34.2, '#### 8. What an isochromate can show')
 
@@ -81,7 +91,7 @@ The [plotting program](../code/ch34/figures.py) takes the data from the section 
 
 **Text alternative.** Four concentric circles around the origin in the plane of the moment and the impulse, bounding rings of equal area. The boundaries are labeled U equal to 1, 2, 3 and 4 times h nu.
 
-**Caption.** Modern reconstruction of the picture of the book of 1906, not of 1900 or 1901. The curves U = nhν in the plane of the moment f and the impulse p, with the axes scaled so that the ellipses are circles. Each ring has the area h.
+**Caption.** Modern reconstruction of the construction of § 150 of the book of 1906, not of 1900 or 1901. The curves U = nhν in the plane of the moment f and the impulse p, with the axes scaled so that the ellipses are circles. Each ring has the area h.
 
 **Data.** `ep346_element.py`: `area`, `U`, `nu` (area of the ellipse is U/ν).
 
@@ -109,4 +119,4 @@ The [plotting program](../code/ch34/figures.py) takes the data from the section 
 
 ## Open
 
-- The figure of §34.1.
+- The 34.1 figure shows the count with two whole numbers, not the solid octant of the plan: a solid drawing of the points cannot be read at 390 px.
