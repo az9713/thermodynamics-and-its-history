@@ -111,7 +111,9 @@ spread = lambda s: 100 * (max(s) - min(s)) / mean(s)
 check("spread I", spread(s1), 0.96, 0.005)
 check("spread III", spread(s3), 0.55, 0.005)
 check("two readings at 248.66", 100 * (2.6717 - 2.6580) / 2.6649, 0.51, 0.01)
-check("4.74 per cent against 0.96", 4.74 / spread(s1), 4.9, 0.1)
+check("5 per cent against 0.96", 5 / spread(s1), 5.2, 0.05)
+check("tube difference in errors", (g_n - g_w) / se, 4.6, 0.1)
+check("1.61 below 5/3 in errors", (5 / 3 - g_w) / se, 7.7, 0.1)
 
 # exercise 5
 check("exercise beta 1.408", beta(1.408), 0.612, 1e-9)

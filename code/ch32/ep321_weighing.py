@@ -87,10 +87,10 @@ near(762.248 * 1.0003454, 762.511, 0.0006, "rod length")
 # --- buoyancy
 rho_a_h92 = 1.22            # g/l, H92 p.461
 dV_h92 = 0.524 - 0.000047 * 1837
-near(dV_h92, 0.437, 0.0006, "H92 yield of globe, cm^3")
+near(dV_h92, 0.437, 0.001, "H92 yield of globe, cm^3 (print subtracts the rounded 0.087)")
 near(0.437 * 0.00122, 0.000533, 0.0000005, "H92 shrinkage term, g")
 near((c - 0.000533) * 1000, 0.027, 0.0005, "0.56-0.533 mg")
-near(2.31 / ((c - 0.000533) * 1000), 85500, 500, "0.027 mg is 1 part in")
+near(2310 / ((c - 0.000533) * 1000), 85500, 500, "0.027 mg is 1 part in")
 # without dummy: external volume at least V
 for pct in (1,):
     dm = V / 1000 * 1.2 * pct / 100          # g
