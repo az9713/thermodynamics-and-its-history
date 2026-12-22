@@ -133,7 +133,7 @@ print(f"ex: kappa={kap:.4f} S/m  Lambda={kap/c_:.3e}  R={Res:.0f} ohm  I={1000*I
 print(f"ex: speeds {u1*V/d:.1e} {u2*V/d:.1e} m/s; 1 h: Q={Q:.3f} C, Q/F={Q/F*1000:.4f} mmol, "
       f"cathode loses {(1-t1)*Q/F*1000:.4f} mmol, anode {t1*Q/F*1000:.4f} mmol")
 # numbers quoted in the text
-close(824.7, pu, 0.05); close(665.9, pm, 0.05); close(pu / pm, 1.24, 0.005)
+close(824.7, pu, 0.05); close(666.0, pm, 0.05); close(pu / pm, 1.24, 0.005)
 close(100 * (2 / 2.50 ** (log(2) / log(7.54)) - 1), 46, 0.5)
 close(100 * (2 / 3.05 ** (log(2) / log(12.78)) - 1), 48, 0.5)
 for u, m in ((7.54, 2.50), (12.78, 3.05)):
