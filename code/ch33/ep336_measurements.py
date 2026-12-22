@@ -140,6 +140,21 @@ for lam, (lg, printed) in ISO.items():
     check("Paschen c2 %s" % lam, abs(mine[lam] / printed - 1) < 0.005)
     print("Paschen %.3f: c2 fitted here %.0f, printed %d, n=%d, x=%.0f-%.0f"
           % (lam, mine[lam], printed, len(pts), lam / max(p[0] for p in pts), lam / min(p[0] for p in pts)))
+# standard error of each fitted constant; printed value within one standard error
+for lam, (lg, printed) in ISO.items():
+    pts = [(1 / t, y) for t, y in zip(TP, lg) if y is not None]
+    if len(pts) < 3:
+        continue
+    xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+    s, g = fit(xs, ys)
+    rss = sum((y - g - s * x) ** 2 for x, y in pts)
+    se = math.sqrt(rss / (len(pts) - 2) / sum((x - mean(xs)) ** 2 for x in xs)) * lam / LGE
+    print("Paschen %.3f: std err %.0f, fitted minus printed %.0f" % (lam, se, mine[lam] - printed))
+    check("printed within one std err %s" % lam, abs(mine[lam] - printed) <= se)
+A4 = [r[3] for r in S4]
+se4 = math.sqrt(sum((x - mean(A4)) ** 2 for x in A4) / 7 / 8)
+print("series IV std err of mean A %.1f" % se4)
+check("se IV", round(se4) == 19)
 five = [mine[l] for l in mine if l != 1.887]
 print("five lines: fitted %.0f-%.0f mean %.0f spread %.1f%%"
       % (min(five), max(five), mean(five), 100 * (max(five) / min(five) - 1)))

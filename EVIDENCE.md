@@ -96220,7 +96220,7 @@ STATUS: COMPLETE
 
 ## REPORT 38.4 Chapter 33, late source task (file ch33-late.md)
 
-Two corrections to Part 37. (1) The list of gaps in the Wien report says that with the factor ϑ^-3/2 the step to φ = C λ^-5 e^{-c/λϑ} "would fail". Exactly: the exponent 5 is then not reached. The displacement law and the fourth power still allow a solution, u = C λ^(-13/2) ϑ^(-3/2) e^{-c/λϑ} (see section 33.5). (2) The four corrections in section 2.1 of this report change statements of the Wien report and of the Planck report.
+Corrections to Part 37 and to this report. (1) The list of gaps in the Wien report says that with the factor ϑ^-3/2 the step to φ = C λ^-5 e^{-c/λϑ} "would fail". Exactly: the exponent 5 is then not reached. The displacement law and the fourth power still allow a solution, u = C λ^(-13/2) ϑ^(-3/2) e^{-c/λϑ} (see section 33.5). (2) The four corrections in section 2.1 of this report change statements of the Wien report and of the Planck report. (3) Added on 2026-12-22 after the page images were read again for section 33.6: series II of February 1899 was still measured in ordinary room air (REPORT 37.3 says otherwise), and Maxwell's Art. 792 prints "energy in unit of volume", not "energy in unit volume" as this report quotes it.
 
 STATUS: COMPLETE
 

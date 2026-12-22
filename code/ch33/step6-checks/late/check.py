@@ -48,4 +48,9 @@ print("E from printed factors:", round(E/1e5, 3), "e5 erg/s; printed 7.74e5")
 # Rubens p. 586: c2 from 14500 to 26000 micron*K at 1000 K; printed 1/12 and 36 per cent
 assert 1e-5 < exp(-11500/1000) < 1.1e-5
 assert round(100*(1-exp(-11500/32000))) == 30
+# Lebedew p. 456: row "Berechnet" = zero-thickness extrapolation, thickness ratio 5
+assert abs((5*1.3-1.8)/4 - 1.2) < 0.05 and abs((5*1.2-1.5)/4 - 1.1) < 0.05
+# Nichols and Hull p. 261: (observed - calculated)/calculated in per cent
+d = [round(100*(o-c_)/c_, 1) for o, c_ in ((7.01, 7.05), (6.94, 6.86), (6.52, 6.48))]
+assert d == [-0.6, 1.2, 0.6]      # printed -0.6, +1.1, -0.6
 print("PASS")
