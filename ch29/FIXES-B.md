@@ -56,3 +56,19 @@ Checks: the four section scripts and solutions.py pass; on a new preview add_fig
 Outside my files: ch29/img/MANIFEST.md (row pfeffer-1877-fig5-p22.jpg) says "constant-temperature water bath with three manometers"; code/ch29/figures.py has British spellings in figure text or code; ep291.md to ep294.md have British spellings.
 
 The heat sentence of §29.5 (the first law in the change at T) now states the neglect of p(V1 - V2), in agreement with §29.5.8. The script of §29.8 asserts the 1.88 divisor. Not done: §29.6 (not yet in REVIEW-B2.md) and §29.7 (REVIEW-B3.md).
+
+## Review B3 (history, §29.7)
+
+All 2 blocking and 12 non-blocking items were confirmed and applied with US spelling.
+
+| Item | Checked on | Repair |
+|---|---|---|
+| B1 | Raoult Memorial Lecture p. 57; Cohen pp. 29-30 (images). | The opening paragraph states the ties to de Vries and Raoult; note 297-1 rewritten. |
+| B2 | Stockholm p. 48; *Annales* pp. 88 and 91 (images); *Zeitschrift* p. 497. | "Who averaged" paragraph, note 297-28 and the sentence on the mean values rewritten. |
+| N1 | *Annales* p. 86. | Applied. |
+| N2, N3, N4 | Pfeffer p. 85; *Archives* p. 273; *Zeitschrift* p. 491. | Note markers and the Horstmann sentence added. |
+| N5-N9 | Text; *Zeitschrift* p. 497 and Stockholm p. 48 footnotes. | Applied. N5: "disulfide" was already changed. |
+| N10 | Stockholm p. 47. | The quotation is completed. |
+| N11, N12 | Note [^296-12] form; evidence record for leaves n202 and n4. | Applied. |
+
+§29.6: no items yet in REVIEW-B2.md.
