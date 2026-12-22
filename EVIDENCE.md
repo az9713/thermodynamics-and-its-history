@@ -96307,6 +96307,7 @@ All named pages were read as page images for this report (`IMG`). No report file
 > Hr. M. Planck bespricht darauf im Anschluss an die beiden vorangegangenen Vorträge ausführlich die Voraussetzungen, welche der von ihm entwickelten Strahlungstheorie zu Grunde liegen, und berichtet über eine neuerdings von ihm gefundene direkte Deduktion der Strahlungs-Entropie aus dem zweiten Hauptsatz der Thermodynamik, welche demnächst zur Veröffentlichung kommen wird.
 
 **Verh. DPG 1, pp. 223-226** (`verhandlungende63unkngoog` n234-n237; rule n = p + 11; session of 3 November 1899).
+- p. 222 (n233) states without a hedge that the deviations between theory and observation are systematic: "Dass die Abweichungen zwischen Theorie und Beobachtung systematischer Natur sind, tritt deutlich hervor, ...". The hedge of correction 2 belongs only to the p. 223 sentence about chance errors.
 - p. 223: see correction 2. The series II radiator was not black (its maximum energy goes as the 5,2nd power of $T$), and its $c$ was nearly the same as in the other series.
 - p. 224: "Der von uns benutzte elektrisch geglühte schwarze Körper giebt dieses Vertheilungsgesetz nicht exact wieder." The isochromates are "nach der $1/T$-Axe schwach convex gekrümmt". The authors say this curvature escaped them before. p. 224 also says Wien derived $E=C\lambda^{-5}e^{-c/\lambda T}$ "theoretisch einwandsfrei" under Stefan's law and the displacement law. That is the authors' 1899 judgement; plan section 7, point 4, forbids the book to state it.
 - p. 225: the quotation "Soviel uns scheint, wäre die Planck'sche Theorie erst zwingend, ... der dem Entropiegesetz widerspricht." agrees word for word. **Misprint on p. 225:** the formula is printed $E=C\lambda^{-5}e^{-\lambda/cT}$; p. 224 and the context require $e^{-c/\lambda T}$. Do not copy the formula from p. 225.
@@ -96342,31 +96343,53 @@ pp. 391-392 (`IMG`):
 
 Limits: the statement is for a plane wave in one direction. The factor 1/3 for cavity radiation is not in Art. 792; Boltzmann derives it (ch33-laws.md, p. 291). Script check: $83.4/0.0000000882=9.46\times10^8$ ft/s, a velocity of $2.88\times10^8$ m/s (conversion 1 ft = 0.3048 m, modern, not from the source).
 
-## 4. The first measurement of the radiation pressure (Lebedew)
+## 4. The first measurements of the radiation pressure
 
-P. Lebedew, "Untersuchungen über die Druckkräfte des Lichtes", *Annalen der Physik* (4) 6, 1901, begins p. 433; received 23 August 1901; Moscow. Scan https://archive.org/details/sim_annalen-der-physik_1901_6_3 ; rule on these pages n = p - 429. Pages 453-456 and 458 are `IMG` (n24-n27, n29). The first page and p. 457 are `OCR`.
+### 4.1 Lebedew 1901
 
-**The method** (p. 454): the energy on the vane was measured with a calorimeter. The pressure that Maxwell and Bartoli predict for a black body, $p=E/(3\cdot10^{10})$ with $E$ in erg/s, is Lebedew's unit, "MB-Einheit". Here $E=7{,}74\cdot10^{5}$ erg/s and $p=0{,}000\,025\,8$ dyn.
+P. Lebedew, "Untersuchungen über die Druckkräfte des Lichtes", *Annalen der Physik* (4) 6, 1901, begins p. 433; received 23 August 1901; Moscow. Scan https://archive.org/details/sim_annalen-der-physik_1901_6_3 ; rule on these pages n = p - 429. Pages 433 and 453-458 are `IMG` (n4, n24-n29); the text on the vanes and on Table I is `OCR`.
+
+**The unit** (p. 454): the energy on the vane was measured with a calorimeter. The pressure that Maxwell and Bartoli give for a black body, $p=E/(3\cdot10^{10})$, is Lebedew's "MB-Einheit": $p=0{,}000\,025\,8$ dyn. A black vane therefore has the expected value **1,0 MB**.
 
 **One absolute comparison** (p. 455), for the vane of his Table I:
 
 $$p=\frac{0{,}000\,030\,8\pm0{,}000\,001\,7}{0{,}000\,025\,8}=(1{,}19\pm0{,}07)\,MB.$$
 
-The script reproduces 1,19 and 0,07. The $\pm$ here is not the total uncertainty; see below.
+The machine text indicates that the Table I vane is the platinised (black) vane (2) of apparatus III; this identification is `OCR`. The script reproduces 1,19 and 0,07.
 
-**Observed against calculated, white light** (table "Resultate", p. 456, in MB units): the platinised vanes gave 1,8 (thickly platinised) and 1,3 (thinly) against a calculated 1,2 in apparatus I; the bright metal vanes gave values between 1,2 and 2,3. The expected values for reflecting metals, from his photometry (Table V, p. 455): platinum 1,5; aluminium 1,6; nickel 1,4.
+**Table "Resultate"** (p. 456, white light, MB units). Platinised vanes, thick and thin (the thick layer five times the thin one, `OCR`): apparatus I 1,8 and 1,3; apparatus III 1,5 and 1,2. The row "Berechnet" below them (1,2 and 1,1) is **not** the Maxwell value. The agent's inference: it is the value extrapolated to zero thickness of the platinum layer, $(5p_{thin}-p_{thick})/4$, which gives exactly these two numbers (script check). The pages read do not state the formula. The expected values for reflecting metals, from his photometry (Table V, p. 455): platinum 1,5; aluminium 1,6; nickel 1,4.
 
-**Stated uncertainty** (p. 457, `OCR`): the absolute pressure "mit einer Genauigkeit von $\pm$ 8 Proc."; the calorimetric unit about $\pm$7 %; the reflectivity about 10 %; and "Für weisses Licht würde der noch zulässige absolute Fehler der Messung auf ca. $\pm$ 20 Proc. zu schätzen sein."
+**Stated uncertainty** (p. 457, `IMG`): the absolute pressure "mit einer Genauigkeit von $\pm$ 8 Proc."; the calorimetric unit "wohl auf $\pm$ 7 Proc. genau"; the reflectivity about 10 %; "Für weisses Licht würde der noch zulässige absolute Fehler der Messung auf ca. $\pm$ 20 Proc. zu schätzen sein."
 
 **His conclusion** (p. 458, `IMG`):
 
 > Diese Druckkräfte des Lichtes stimmen innerhalb der Versuchsfehler quantitativ mit den von Maxwell und von Bartoli berechneten ponderomotorischen Kräften der Strahlung überein.
 
-**For the writers.** Do not write "confirmed exactly" or give one percentage for the agreement. A safe sentence: in 1901 Lebedew measured the pressure and found agreement with Maxwell's value within errors that he put at about 20 per cent for white light. The paper names Maxwell (1873, Art. 792, quoted in German from the 1888 translation) and Bartoli.
+p. 433 quotes Maxwell, Art. 792, in German from the Weinstein translation (Berlin 1883), and names Bartoli (1876).
 
-**Discrepancy found by the script.** p. 454 prints $E=1{,}55^\circ\cdot3{,}61\cdot4{,}18\cdot10^{7}/300=7{,}74\cdot10^{5}$. The printed factors give $7{,}80\cdot10^{5}$ (0,8 % more). 1,54° would give 7,75, so the source of 7,74 is not decidable from the page. It changes no conclusion.
+**Discrepancy** (p. 454, `IMG`, enlarged): $E=1{,}55^\circ\cdot3{,}61\cdot4{,}18\cdot10^{7}/300$ is printed as $7{,}74\cdot10^{5}$; the printed factors give $7{,}80\cdot10^{5}$ (0,8 % more). The source of the difference is not decidable from the page. It changes no conclusion.
 
-**Nichols and Hull (1901 and 1903): NOT OPENED.** The *Physical Review* papers were not searched for. A search in archive.org for a German version in *Annalen der Physik* 12 (1903) met HTTP 503. Name them only as record, with no number.
+### 4.2 Nichols and Hull 1903
+
+E. F. Nichols and G. F. Hull, "Über Strahlungsdruck", *Annalen der Physik* (4) 12, 1903, begins p. 225 (German translation of their English manuscript); dated Dartmouth College, December 1902; received 2 March 1903. Scan https://archive.org/details/sim_annalen-der-physik_1903_12_2 ; pp. 261 and 263 are `IMG` (n40, n42), the opening `OCR`. The 1901 paper and the *Physical Review* printing: **NOT OPENED**.
+
+**Method** (`OCR`): silvered glass vanes on a torsion balance in moderately rarefied gas.
+
+**Observed against calculated** (p. 261, unit $10^{-5}$ dyn):
+
+| Light | Observed | Calculated | Printed difference |
+|---|---|---|---|
+| through air | 7,01 ± 0,02 | 7,05 ± 0,03 | -0,6 % |
+| through red glass | 6,94 ± 0,02 | 6,86 ± 0,03 | +1,1 % |
+| through a water layer | 6,52 ± 0,03 | 6,48 ± 0,04 | -0,6 % |
+
+The ± are probable errors (p. 263). **Misprint:** in the third row observed exceeds calculated, so the difference is +0,6 %, not -0,6 %. The footnote on p. 261 says the three rows are independent experiments; do not compare the rows with each other.
+
+**Conclusion** (p. 263, `IMG`): "Die Maxwell-Bartolische Theorie ist somit innerhalb der wahrscheinlichen Beobachtungsfehler quantitativ bestätigt."
+
+The authors write (`OCR`) that neither Lebedew's paper nor their own earlier one gave, in their opinion, a sufficient quantitative confirmation; their earlier agreement was accidental (an error in the bolometer resistance).
+
+**For the writers.** 1901: Lebedew showed the pressure exists and agrees with Maxwell's value within errors that he put at about 20 % for white light. 1903: Nichols and Hull found agreement to about 1 % (rows: 0,6 %, 1,2 %, 0,6 %; the print says 1,1 for the second).
 
 ## 5. Balfour Stewart's paper of 1858
 
@@ -96384,7 +96407,7 @@ Art. 20 (pp. 13-14) gives "A more rigid demonstration": two equal plates inside 
 
 ## 6. Rubens 1899
 
-**Which paper.** H. Rubens, "Ueber die Reststrahlen des Flussspathes", *Wiedemann's Annalen* 69, 1899, pp. 576-588. Lummer and Pringsheim cite it in footnote 2 of Verh. DPG 1, p. 222 (`IMG`, `verhandlungende63unkngoog` n233): "H. Beckmann, Inaug.-Dissert. Tübingen 1898. Vgl. H. Rubens, Wied. Ann. 69. p. 576—588. 1899." Scan https://archive.org/details/sim_annalen-der-physik_1899_69_3 ; pp. 576 and 586 are `IMG` (n49, n59), the other pages `OCR`. No citation of it by Planck was found in the Chapter 33 reports (word search for "Rubens": only ch33-wien.md); Planck's own texts were not searched for it.
+**Which paper.** H. Rubens, "Ueber die Reststrahlen des Flussspathes", *Wiedemann's Annalen* 69, 1899, pp. 576-588. Lummer and Pringsheim cite it in footnote 2 of Verh. DPG 1, p. 222 (`IMG`, `verhandlungende63unkngoog` n233): "H. Beckmann, Inaug.-Dissert. Tübingen 1898. Vgl. H. Rubens, Wied. Ann. 69. p. 576—588. 1899." Scan https://archive.org/details/sim_annalen-der-physik_1899_69_3 ; pp. 576 and 586 are `IMG` (n49, n59), the other pages `OCR`. A machine-text search for "Rubens" and "Beckmann" in the saved Sitzungsberichte volumes of 1897 to 1899 found no citation of this paper by Planck (a search can miss spaced-out names).
 
 **What it measured.** Residual rays (Reststrahlen): radiation left after repeated reflection on fluorspar. p. 576: two earlier series (Rubens and E. F. Nichols, 1897) put the energy maximum at 24,4 μ and 23,7 μ. The new work, with a better spectrometer and a thermopile, studies the distribution in diffraction spectra after two to six reflections and resolves two maxima; pp. 583-585 (`OCR`) use bands at 24 and 31,6 μ.
 
@@ -96395,18 +96418,17 @@ Art. 20 (pp. 13-14) gives "A more rigid demonstration": two equal plates inside 
 
 **For the writers.** A safe sentence: "In 1899 Rubens, re-working Beckmann's measurements near 24 to 32 μ, showed that Wien's formula fitted them only if its constant was 26 000 instead of the 14 500 found at short waves." This is evidence against a single constant, a year before the measurements of 1900. Do not say that Rubens rejected Wien's law: the paper does not state that.
 
-**A number not to copy** (p. 586): "die Ordinate für 1 μ auf ca. 1/12" for $\vartheta=1000°$ and $c_2$ raised from 14500 to 26000. The printed formula gives $e^{-11{,}5}$, about $1/100000$. The same page gives a reduction of 36 per cent at 32 μ; the formula gives 30 per cent. The script checks both.
+**A number not to copy** (p. 586, `IMG`, enlarged): "die Ordinate für 1 μ auf ca. 1/12" for $\vartheta=1000°$ and $c_2$ raised from 14500 to 26000. The printed formula gives $e^{-11{,}5}$, about $1/100000$. The same page gives a reduction of 36 per cent at 32 μ; the formula gives 30 per cent. The script checks both.
 
 ## 7. Access, not opened, and the check
 
 **NOT OPENED (this does not mean missing):**
-- Nichols and Hull, the measurements of the radiation pressure of 1901 and 1903.
+- Nichols and Hull, the paper of 1901 and the *Physical Review* printing of 1903 (the German printing of 1903 was opened).
 - Stewart, Art. 12, as a page image (it is cited through Art. 19 only), and the title page of the Transactions volume.
 - H. Beckmann's dissertation (Tübingen 1898).
-- Planck's own texts for citations of Rubens.
 
-**Refusals.** archive.org returned HTTP 503 for several downloads (the 1903 volume of the Annalen, and at first volume 69 of 1899). Volume 69 came through on a later retry. No other route was used.
+**Refusals.** archive.org returned HTTP 503 for some downloads. Most of those item names were guesses that do not exist; the existing items (from a catalogue search) downloaded normally. No other route was used.
 
-**Check.** `code/ch33/step6-checks/late/check.py`, run with `python -X utf8 -I`; last line PASS. It tests the absorbed-energy forms and the misprinted constant of section 1, the relation of section 1.4, Boltzmann's equations (e) and (g), Maxwell's numbers, Lebedew's quotient and calorimeter value, and the two exponentials of section 6.
+**Check.** `code/ch33/step6-checks/late/check.py`, run with `python -X utf8 -I`; last line PASS. It tests the absorbed-energy forms and the misprinted constant of section 1, the relation of section 1.4, Boltzmann's equations (e) and (g), Maxwell's numbers, Lebedew's quotient, extrapolation and calorimeter value, the Nichols-Hull differences, and the two exponentials of section 6.
 
 STATUS: COMPLETE
