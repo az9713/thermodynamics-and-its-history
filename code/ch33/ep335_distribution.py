@@ -138,6 +138,9 @@ for sg in (-1, 1):
     assert abs(d2(1 + sg * math.sqrt(1 / 6))) < 1e-4
 l = np.linspace(0.5, 100, 10000)
 assert np.all(law(l, 1501.0, 0) > law(l, 1500.0, 0))
+# Wien's condition of 1894 (p. 159): lambda^5 times the density does not fall when lambda grows
+p = l ** 5 * law(l, 1500.0, 0)
+assert np.all(np.diff(p) > 0)
 # copper oxide, 1897, and the values of the constant
 assert round(2562 * 5.618) == 14393 and round(c2 / 5) == 2891
 print("PASS")

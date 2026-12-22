@@ -43,7 +43,7 @@ check("13 runs", len(R97) == 13)
 for T, C, obs, calc in R97:
     c_here = obs / (T ** 4 - 290.0 ** 4) * 1e10
     check("C row %s" % T, abs(c_here - C) < 1.0)
-    check("calc row %s" % T, abs(116 * (T ** 4 - 290.0 ** 4) * 1e-10 / calc - 1) < 0.012)
+    check("calc row %s" % T, abs(116 * (T ** 4 - 290.0 ** 4) * 1e-10 / calc - 1) < 0.005)
 Cs = [r[1] for r in R97]
 m = mean(Cs)
 sd = math.sqrt(sum((c - m) ** 2 for c in Cs) / 12)
@@ -60,6 +60,18 @@ def ssr(n):
 best = min((3.5 + i * 0.001 for i in range(1001)), key=ssr)
 print("best exponent %.3f" % best)
 check("best exponent", abs(best - 3.93) < 0.015)
+
+
+def ssr_d(n):  # least squares of the deflections themselves, the constant free
+    xs = [T ** n - 290.0 ** n for T, C, obs, calc in R97]
+    k = sum(x * r[2] for x, r in zip(xs, R97)) / sum(x * x for x in xs)
+    return sum((r[2] - k * x) ** 2 for x, r in zip(xs, R97))
+
+
+best_d = min((3.5 + i * 0.001 for i in range(1001)), key=ssr_d)
+print("best exponent, deflections %.3f" % best_d)
+check("best exponent deflections", abs(best_d - 4.02) < 0.006)
+check("furnace from 526 C, bath to 604 C", 799 - 273 == 526 and 877 - 273 == 604)
 rel = 4 * 10 * 799 ** 3 / (799 ** 4 - 290.0 ** 4)
 print("10 degrees at 799 abs changes C by %.1f%%" % (100 * rel))
 
@@ -80,6 +92,9 @@ for name, tab, al, Am, Bm in (("I", S1, 5.0, 2879, 5345), ("II", S2, 5.2, 2876, 
     s = math.sqrt(sum((x - mean(A)) ** 2 for x in A) / (len(A) - 1) / len(A))
     print("series %s: mean A %.2f, std err %.0f, c = %.1f*A = %.1f" % (name, a_mean, s, al, al * Am))
 check("5A", 5 * 2879 == 14395)
+b1087 = 795 * 1e7 / 1087 ** 5 * 1e9
+check("B at 1087 recomputed 5239", round(b1087) == 5239)
+check("mean of B with 5239 is 5348", round((5383 + b1087 + 5377 + 5393) / 4) == 5348)
 check("5.2A", round(5.2 * 2876) == 14955)
 C1 = 5345e-9 * 2879.0 ** 5 * math.e ** 5
 C2 = 1315e-9 * 2876.0 ** 5.2 * math.e ** 5.2
@@ -102,6 +117,10 @@ print("series IV mean A %.1f (print 2940), mean B %.1f; A spread %+.1f%% to %+.1
       % (a4, mean([r[4] for r in S4]), 100 * (2814 / 2940 - 1), 100 * (2980 / 2940 - 1)))
 check("mean A IV", abs(a4 - 2940) < 2)
 check("mean B IV", abs(mean([r[4] for r in S4]) - 2188) < 1)
+b1646 = 270.6 / 1646 ** 5 * 1e17
+check("B at 1646 recomputed 2240", round(b1646) == 2240)
+check("T_B 1653.5 fits 2240", abs((270.6 / (2188e-17)) ** 0.2 - 1653.5) < 0.6 and abs(1646 * (2240 / 2188) ** 0.2 - 1653.5) < 0.6)
+check("mean with 2240 is 2187", round((sum(r[4] for r in S4) - 2246 + 2240) / 8) == 2187)
 
 # Paschen, April 1899 (pp. 413-414): lambda_m*T and J_m/T^5 for bolometers II to V
 BOL = {"II": ((2894,), (1.877, 1.886, 1.869, 1.873)),
@@ -171,6 +190,10 @@ for T in (836.5, 1087, 1377, 1416):
           " ".join("%.2f@%.2f" % (C / 1569 * math.exp(-(c - 14395) / (lam * T)), lam) for lam, c, C in T2))
 for lam, c, C in T2:
     print("x range I at %.2f: %.0f-%.0f" % (lam, lam * 836.5, lam * 1416))
+
+r836 = {lam: C / 1569 * math.exp(-(c - 14395) / (lam * 836.5)) for lam, c, C in T2}
+check("ratios at 836.5", [round(r836[l], 2) for l in (1.21, 1.96, 4.96)] == [1.63, 1.11, 0.87])
+check("37 percent is 18500 over 13500", round(100 * (18500 / 13500 - 1)) == 37)
 
 # exercise
 r = [math.exp(c / 4.96 * (1 / 1000 - 1 / 1500)) for c in (13510, 16510)]
