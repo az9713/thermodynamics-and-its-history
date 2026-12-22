@@ -89,6 +89,6 @@ The [plotting program](../code/ch32/figures.py) takes the data from the section 
 
 **Data.** `ep328_limits.py`: `atm`, `lim`, `pr`, `aO`, `T`.
 
-## Provisional places
+## Places
 
-All image rows have a place. The places in sections 32.4, 32.6 and 32.8 (images and drawn figures) are provisional: these sections were written during this work. A heading of 32.4 changed once. Run add_figures.py on the assembled chapter; it names each heading that is not found.
+All 30 images and 9 drawings have a place. The places were checked against the finished sections. Run add_figures.py on the assembled chapter; it names each heading that is not found.

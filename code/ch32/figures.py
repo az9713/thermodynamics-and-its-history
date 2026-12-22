@@ -141,7 +141,7 @@ def pipe_enrichment():
     # the runs did not measure the fraction left: they stand at the margin, not on the curve
     for values, marker, color in ((twelve, "o", TEXT), (eight, "s", TEAL)):
         ax.plot([0.0135] * len(values), values, marker, color=color, mfc="none", ms=7, mew=1.4)
-    ax.text(0.015, 0.15, "six measured\nexcesses (their\nfraction left was\nnot measured)", fontsize=9.5, va="bottom")
+    ax.text(0.017, 0.15, "six measured\nexcesses (their\nfraction left was\nnot measured)", fontsize=9.5, va="bottom")
     ax.plot(0.019, pipe(0.019)[2], "D", color=ORANGE, ms=8)
     ax.text(0.022, pipe(0.019)[2], "ideal pores, 2 percent\nof the air collected: 9.9 mg", fontsize=9.5, va="center")
     ax.set_xlim(0.012, 1)

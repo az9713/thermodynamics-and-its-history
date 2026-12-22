@@ -42,6 +42,11 @@ Numbers quoted from the prints keep the raised point, 1·644. Numbers calculated
 
 ### Situation
 
+<figure id="fig32-1" class="fig gallery">
+<a href="img/rayleigh-self-portrait-1870.jpg"><img src="img/rayleigh-self-portrait-1870.jpg" alt="J. W. Strutt, later Lord Rayleigh, in 1870. The printed caption says that he took the photograph himself by the wet collodion process. From R. J. Strutt’s life of 1924." width="1119" height="1900"></a>
+<figcaption><strong>Fig. 32.1.</strong> J. W. Strutt, later Lord Rayleigh, in 1870. The printed caption says that he took the photograph himself by the wet collodion process. From R. J. Strutt’s life of 1924. <a href="https://archive.org/details/lifeofjohnwillia0000thir">Internet Archive, lifeofjohnwillia0000thir</a></figcaption>
+</figure>
+
 A letter to the weekly *Nature* dated “Terling Place, Witham, September 24” and printed on 29 September 1892 begins: “I am much puzzled by some recent results as to the density of *nitrogen*, and shall be obliged if any of your chemical readers can offer suggestions as to the cause.” It is signed Rayleigh. The writer has two ways of making the gas. They give two densities, and he cannot say which part of which procedure is at fault.[^321-1]
 
 The man who asks chemists for help had been born John William Strutt. In 1871, when the new chair of experimental physics at Cambridge was to be filled, he wrote to Maxwell, who ten weeks before had thanked him for two papers and described to him the doorkeeper that sorts molecules (§28.1). “I hope you may be induced to come ; if not I cannot imagine who it is to be,” Strutt wrote on 14 February. Maxwell answered on 15 March, thanked him for his good wishes, and added: “I hope you will be in Cambridge occasionally yourself for it will need a good deal of effort to make Exp. Physics bite into our university system which is so continuous and complete without it.” Strutt's father died on 14 June 1873. Strutt's own son, who wrote the biography, records that the family settled at Terling in the autumn of 1873, and that a private gasworks was installed there, for lighting the house and for Bunsen burners and blowpipe work in the laboratory.[^321-2]
@@ -50,9 +55,24 @@ The house was not at first meant to be a laboratory for one man. According to th
 
 At Terling he took up, among other things, the densities of gases. Papers of February 1888 and February 1892 gave the ratio of the densities of oxygen and hydrogen, 15·882. In a lecture of April 1895 Rayleigh says that he turned to nitrogen only after lecturing on those results. His son writes that he probably supposed it would be an easy problem, because no impurity in nitrogen is many times heavier than the gas itself, as it is in hydrogen.[^321-4] The density of a gas is worth measuring for two reasons. It is a constant of the substance, and through Avogadro's hypothesis (Chapter 10) a ratio of densities of two gases is a ratio of the weights of their molecules. The chemical atomic weight of nitrogen could be checked against a balance.
 
+
+<figure id="fig32-2" class="fig gallery">
+<a href="img/rayleigh-john-james-terling-conservatory-1865.jpg"><img src="img/rayleigh-john-james-terling-conservatory-1865.jpg" alt="The conservatory at Terling Place, about 1865. The printed caption names the second Lord Rayleigh and Charles Richardson." width="1150" height="1900"></a>
+<figcaption><strong>Fig. 32.2.</strong> The conservatory at Terling Place, about 1865. The printed caption names the second Lord Rayleigh and Charles Richardson. <a href="https://archive.org/details/lifeofjohnwillia0000thir">Internet Archive, lifeofjohnwillia0000thir</a></figcaption>
+</figure>
 ### Work
 
 #### 1. A globe and its dummy
+
+<figure id="fig32-3" class="fig drawn">
+<a href="fig/globe-dummy.svg"><img src="fig/globe-dummy.svg" alt="A balance with a working globe and a dummy globe of the same outside volume, drawn twice: exhausted with more added weights, and full of gas with fewer. Arrows show equal lift of the air on both globes." width="600" height="825"></a>
+<figcaption><strong>Fig. 32.3.</strong> Modern reconstruction, a schematic, not to scale. The lift of the outside air on the two globes is equal and cancels. The added weights hang on the side of the working globe; the full globe needs fewer. One term stays: the exhausted globe shrinks. </figcaption>
+</figure>
+
+<figure id="fig32-4" class="fig gallery">
+<a href="img/rayleigh-1893-globe-p139.jpg"><img src="img/rayleigh-1893-globe-p139.jpg" alt="Page 139 of the Proceedings of the Royal Society, 1893: the working globe in its cooling vessel, joined to the pump and the manometer. The dummy globe is not drawn." width="1230" height="1900"></a>
+<figcaption><strong>Fig. 32.4.</strong> Page 139 of the <em>Proceedings of the Royal Society</em>, 1893: the working globe in its cooling vessel, joined to the pump and the manometer. The dummy globe is not drawn. <a href="https://archive.org/details/philtrans05877836">Internet Archive, philtrans05877836</a></figcaption>
+</figure>
 
 The method is the one that the lecture of 1895 calls Regnault's and “substantially the same as is used by all investigators nowadays”. A glass globe with a tap is weighed empty, filled with gas, and weighed again. It holds about 1.8 l. The nitrogen in it weighs about 2.31 g. Two features make so small a difference measurable.[^321-5]
 
@@ -93,6 +113,16 @@ If the outside density differs by 3 percent between the two fillings, the last t
 The weights that are added are brass, and the air lifts them too. The paper argues that the object is a ratio, of the weight of a gas to the weight of the water that fills the globe, both taken with the same weights in air, so that “only the *variations* of buoyancy, due, for example, to changing barometer, could enter”. The common factor cancels in the ratio, and the paper neglects the variations. It also states that the absolute values of the weights are a matter of indifference, while their relative values must be known with great precision.[^321-8]
 
 #### 2. A fixed temperature and a fixed pressure
+
+<figure id="fig32-5" class="fig gallery">
+<a href="img/rayleigh-burne-jones-1921.jpg"><img src="img/rayleigh-burne-jones-1921.jpg" alt="Lord Rayleigh at a bench with flasks and test tubes. Painting by Philip Burne-Jones, 1921, made after Rayleigh’s death." width="672" height="944"></a>
+<figcaption><strong>Fig. 32.5.</strong> Lord Rayleigh at a bench with flasks and test tubes. Painting by Philip Burne-Jones, 1921, made after Rayleigh’s death. <a href="https://commons.wikimedia.org/wiki/File:Philip_Edward_Burne-Jones_(1861-1926)_-_John_William_Strutt_(1842%E2%80%931919),_3rd_Baron_Rayleigh,_Fellow,_Experimental_and_Mathematical_Physicist_-_TC_Oils_P_187_-_Trinity_College.jpg">Commons file page</a></figcaption>
+</figure>
+
+<figure id="fig32-6" class="fig gallery">
+<a href="img/rayleigh-1893-manometer-p136.jpg"><img src="img/rayleigh-1893-manometer-p136.jpg" alt="Page 136 of the same paper: the mercury manometer with the iron rod that fixes the pressure of the filling." width="1230" height="1900"></a>
+<figcaption><strong>Fig. 32.6.</strong> Page 136 of the same paper: the mercury manometer with the iron rod that fixes the pressure of the filling. <a href="https://archive.org/details/philtrans05877836">Internet Archive, philtrans05877836</a></figcaption>
+</figure>
 
 A mass of gas in a globe is a constant of the gas only if the temperature and the pressure of the filling are fixed. The globe is packed in ice, as in Regnault's first determinations, so that the gas is at 0 °C. The pressure is set with a gauge that the paper of 1893 describes at length. An iron rod stands upright with one pointed end at the bottom and, at the top, a fork that ends in a second point, also directed downward. Each point stands over a mercury surface. The gas presses on the lower surface, and the space above the upper one is exhausted. When both points meet their images in the mercury, the pressure is that of a column of mercury as long as the rod. “The manometer above described was constructed by my assistant, Mr. Gordon, at a nominal cost for materials.” The length of the rod was found against a standard bar, itself compared with the standard meter of the Board of Trade by Mr. Chaney: 762·511 mm at 15 °C.[^321-9]
 
@@ -167,6 +197,11 @@ $$\delta_{\rm mix}=f_{\rm am}\,\delta. \tag{32.10}$$
 A mixture lighter by 1/1000 then asks for an ammonia nitrogen lighter by $\delta=0.66$ percent. The arithmetic does not say which of the two kinds of nitrogen is the abnormal one. On either reading, the observed one part in a thousand is a diluted form of a larger difference between nitrogen from a compound and nitrogen from air. The premise is that the whole difference goes with the origin of the atoms. An impurity put in by the ammonia and independent of how much nitrogen it delivers would not obey (32.10). The way to test the premise is to take the diluting nitrogen away. The lecture says how: let pure oxygen take the place of air in the ammonia method, so that all the nitrogen comes from ammonia. §32.2 gives what the balance then found.
 
 #### 5. Three explanations in the letter
+
+<figure id="fig32-7" class="fig gallery">
+<a href="img/nature-1892-p512-rayleigh-letter.jpg"><img src="img/nature-1892-p512-rayleigh-letter.jpg" alt="The letter “Density of Nitrogen” in Nature, 29 September 1892, pp. 512–513, dated Terling Place, 24 September. Two columns are joined here." width="1900" height="1115"></a>
+<figcaption><strong>Fig. 32.7.</strong> The letter “Density of Nitrogen” in <em>Nature</em>, 29 September 1892, pp. 512–513, dated Terling Place, 24 September. Two columns are joined here. <a href="https://archive.org/details/paper-doi-10_1038_046512c0">Internet Archive, paper-doi-10_1038_046512c0</a></figcaption>
+</figure>
 
 The letter does not stop at the question. It takes up three explanations.
 
@@ -252,6 +287,11 @@ Other light impurities are treated in the same pages. Water vapor “may be dism
 
 #### 3. Chemical sources and atmospheric ways
 
+<figure id="fig32-8" class="fig gallery">
+<a href="img/rayleigh-1894-two-nitrogens-p343.jpg"><img src="img/rayleigh-1894-two-nitrogens-p343.jpg" alt="Page 343 of the Proceedings, 1894: the weights of nitrogen from compounds, near 2·299 g, above the weights of nitrogen from air, near 2·310 g." width="1230" height="1900"></a>
+<figcaption><strong>Fig. 32.8.</strong> Page 343 of the <em>Proceedings</em>, 1894: the weights of nitrogen from compounds, near 2·299 g, above the weights of nitrogen from air, near 2·310 g. <a href="https://archive.org/details/philtrans03245985">Internet Archive, philtrans03245985</a></figcaption>
+</figure>
+
 The stronger test was to change the chemistry. Ammonia and oxygen gave a gas that sometimes smelt of nitrous fumes, and the conditions were hard to control. Rayleigh therefore made nitrogen by the opposite route, by taking oxygen away from nitric oxide and from nitrous oxide with red-hot iron, and he added ammonium nitrite passed over the same iron. For nitrogen from air he replaced the copper by hot iron, and in a further series he removed the oxygen without any heat, by leaving air for several hours over a mixture of slaked lime and ferrous sulfate. The same apparatus served the hot-iron gases whatever their source. Each number in the tables is the weight in grams of the gas held by the globe at 0° and at the pressure set by the gauge at 15°, corrected for the errors of the balance weights and not for the shrinkage of the globe.[^322-7]
 
 The first three rows below are chemical nitrogen, the last three nitrogen from air. The three weights of August 1892 by hot copper and the two of September 1892 with hydrogen added are from the paper of 1893; the others are from the paper of 1894, in its order.[^322-6][^322-8]
@@ -324,6 +364,11 @@ $$\rho=\left(W+0.0006\ {\rm g}\right)\times\frac{1.2572\ {\rm g/l}}{2.3108\ {\rm
 the two means give 1·2511 g/l for chemical and 1·2572 g/l for atmospheric nitrogen.[^322-16]
 
 #### 6. What the scatter can say
+
+<figure id="fig32-9" class="fig drawn">
+<a href="fig/two-nitrogens.svg"><img src="fig/two-nitrogens.svg" alt="Dot plot of weights of one globe of nitrogen. All weights from air lie near 2.310 g; all weights from compounds lie between 2.298 and 2.302 g. The two means differ by 11.1 mg." width="600" height="775"></a>
+<figcaption><strong>Fig. 32.9.</strong> Modern plot of Rayleigh’s printed weights of 1892 to 1895, in grams for one globe without the correction of 0·0006 g. Circles: nitrogen from air. Squares: nitrogen from compounds. Dashed and dotted lines: the two means. Points that lie close together overlap. The runs with electrified gas are left out. </figcaption>
+</figure>
 
 Rayleigh's test of 1894 was a comparison of sizes. A difference of about 11 mg, or 1/200, stood against the agreement of the three means for air, with the added remark that the chemical fillings agree less closely. Neither paper computes a standard deviation or a standard error. What follows in this part is a modern treatment of the printed numbers, made by this book.
 
@@ -405,13 +450,18 @@ One premise hides in the first line of this part: that the chemical gas is the p
 
 #### 2. London: hot magnesium
 
+<figure id="fig32-10" class="fig gallery">
+<a href="img/ramsay-tilden-1918-frontispiece.jpg"><img src="img/ramsay-tilden-1918-frontispiece.jpg" alt="William Ramsay in a portrait later than 1894, the frontispiece of Tilden’s Sir William Ramsay, 1918. The book calls him “Sir William Ramsay when President of the Chemical Society” and names no photographer." width="1213" height="1900"></a>
+<figcaption><strong>Fig. 32.10.</strong> William Ramsay in a portrait later than 1894, the frontispiece of Tilden’s <em>Sir William Ramsay</em>, 1918. The book calls him “Sir William Ramsay when President of the Chemical Society” and names no photographer. <a href="https://archive.org/details/sirwilliamramsay00tilduoft">Internet Archive, sirwilliamramsay00tilduoft</a> <a href="https://commons.wikimedia.org/wiki/File:William_Ramsay.jpg">File:William Ramsay.jpg</a></figcaption>
+</figure>
+
 Red-hot magnesium takes up nitrogen and forms a solid nitride. What does not combine stays behind. The argon paper says of the first trial that “this first experiment was to a great extent carried out by Mr. Percy Williams”.[^323-6]
 
 By 24 May Ramsay had about 60 cm³ of gas that had resisted. His letter of that day uses the mixture law. He gives the gas a “sp. gr.” of 16, on a scale on which nitrogen is 14, and estimates that the 60 cm³ make up 3 percent of the nitrogen from which they came. He wrote “that such a mixture of N = 14 with X = 16 would give a gas of the density you find.”[^323-1] Here two measured numbers, a share and a density, predict the third, the excess of weight. The mixture has $0.97\times14+0.03\times16=14.06$; the nitrogen of the air, on the same scale, is 14.07. With $D=16/14$, (32.122) asks for $a=3.4$ percent. The agreement was rough, and Ramsay called it “so far encouraging”; the gas, he thought, still held nitrogen.
 
 The same letter, in the fuller text that Ramsay's biographer prints, asks whether Rayleigh had thought of “room for gaseous elements at the end of the first column of the periodic table”. Such elements should have a density of about 20, the letter goes on, and “0·8 p.c.” of them in the nitrogen of the air would raise its density in the ratio of 230 to 231. This book computes from 0.8 percent, 20 and 14 a ratio of 292 to 293; the ratio 230 to 231 needs 1.0 percent.[^323-7] Rayleigh's son writes that the letter was apparently not answered. The next one that he prints is of 4 August.[^323-1]
 
-It is headed “Private”, and it begins: “I have isolated the gas. Its density is 19·075 and it is not absorbed by magnesium.” The density is on the scale of the “sp. gr.” of May, with oxygen at 16. The argon paper prints 19·086 for the residue of the first magnesium trial; the sources used here do not say whether the two numbers belong to one sample. The letter adds that there is “some 1 p.c. in the nitrogen of the air”, and that 104 cm³ had come from 10 or 11 liters, which is 0.95 to 1.04 percent. Ramsay warned that leaks in the gas holders at the start left him unsure of the amount of nitrogen absorbed, and that the spectrum still showed lines of nitrogen.[^323-8]
+It is headed “Private”, and it begins: “I have isolated the gas. Its density is 19·075 and it is not absorbed by magnesium.” The density is on the scale of the “sp. gr.” of May, with oxygen at 16. The argon paper prints 19·086 for the residue of a later and larger magnesium trial; the sources used here do not say whether the two numbers belong to one sample. The letter adds that there is “some 1 p.c. in the nitrogen of the air”, and that 104 cm³ had come from 10 or 11 liters, which is 0.95 to 1.04 percent. Ramsay warned that leaks in the gas holders at the start left him unsure of the amount of nitrogen absorbed, and that the spectrum still showed lines of nitrogen.[^323-8]
 
 One remark in the letter is a measurement in itself: “I have been watching the density of X creep up as absorption proceeds”. It is what Crookes had predicted in April for repeated sparking. Suppose that magnesium removes nitrogen and nothing else, and let $b$ be the share of nitrogen still left in the residue. By (32.121), applied to the residue, its density is
 
@@ -424,6 +474,11 @@ $$a\le\frac{\delta}{d_s/d_N-1}. \tag{32.124}$$
 With $d_s=19.075$, $D$ is at least 1.362 and $a$ at most 1.34 percent. The premises are those of (32.123), and that the measured $d_s$ is not too high from some other impurity. The bound is this book's; the letter does not draw it.
 
 #### 3. Terling: the electric spark
+
+<figure id="fig32-11" class="fig gallery">
+<a href="img/cavendish-1785-plate.jpg"><img src="img/cavendish-1785-plate.jpg" alt="Cavendish’s plate of 1785: the bent tube between two glasses of mercury (Fig. 1) and the tubes for filling it (Figs. 2 and 3)." width="955" height="612"></a>
+<figcaption><strong>Fig. 32.11.</strong> Cavendish’s plate of 1785: the bent tube between two glasses of mercury (Fig. 1) and the tubes for filling it (Figs. 2 and 3). <a href="https://archive.org/details/philtrans03761202">Internet Archive, philtrans03761202</a></figcaption>
+</figure>
 
 Early in 1894, Rayleigh recalled a year later in a lecture, he put the question whether the nitrogen of the air was all of one kind to James Dewar, his colleague at the Royal Institution. Dewar answered that he doubted whether anything material had been done on the matter since Cavendish, “and that I had better refer to Cavendish's original paper.”[^323-9]
 
@@ -442,6 +497,11 @@ where $r_0$ is a part that does not depend on the quantity of air, such as gas r
 Taking the share 0·79 of nitrogen in air, 0.3 cm³ is 0.76 percent of the nitrogen of the 50 cm³, or 1 part in 132. Rayleigh wrote that he had estimated the gas as “1/150 or less of the nitrogen, and the density correspondingly higher than what you give.” The word “correspondingly” is (32.122): at $a=1/150$ the excess of weight needs $D=1.73$, a density of 24.2; at 1 part in 132 it needs 23.0. Rayleigh had also concentrated the gas by letting air leak through a tobacco pipe (§32.4). His attempts to collect more than 1 cm³ had “only partially succeeded”, he thought because the gas dissolves in water. He had seen no new line in its spectrum, though the lines of nitrogen were “absent or only very faint”.[^323-11]
 
 #### 4. What one part in 120 allows
+
+<figure id="fig32-12" class="fig drawn">
+<a href="fig/one-equation.svg"><img src="fig/one-equation.svg" alt="A falling curve of the share of the unknown gas against its density. Marked points: 24 May, the London bound of 4 August, the Terling residue of 6 August, Cavendish’s bound and the later density 19.9." width="600" height="675"></a>
+<figcaption><strong>Fig. 32.12.</strong> Modern reconstruction. The share of 3.4 percent on 24 May is this book’s number; Ramsay estimated 3 percent. One weighing fixes only the product a(D − 1) = 0.0049, where D is the density in units of that of chemical nitrogen. London’s density is a lower bound, so the share is bounded from above. The Terling point takes the whole residue for the unknown gas. Cavendish’s bound rests on the premise that the bubble held all of it. </figcaption>
+</figure>
 
 Cavendish's number can be read as a bound. Suppose that his bubble held the whole of the unknown gas of the nitrogen that he used, and that this nitrogen of the air had the same share of the gas, and the same excess $\delta$, as Rayleigh's. Then $a\le1/120$, and (32.122) turns this around:
 
@@ -475,6 +535,11 @@ In August 1894 the two had a gas in small and impure quantities, a density that 
 
 ### Situation
 
+<figure id="fig32-13" class="fig gallery">
+<a href="img/argon-1895-title-p187.jpg"><img src="img/argon-1895-title-p187.jpg" alt="First page of the argon paper in the Philosophical Transactions: received and read on 31 January 1895, with the two sets of weights of nitrogen." width="1474" height="1900"></a>
+<figcaption><strong>Fig. 32.13.</strong> First page of the argon paper in the <em>Philosophical Transactions</em>: received and read on 31 January 1895, with the two sets of weights of nitrogen. <a href="https://archive.org/details/philtrans03853788">Internet Archive, philtrans03853788</a></figcaption>
+</figure>
+
 On 4 December 1894 James Dewar, Rayleigh's colleague at the Royal Institution, wrote to him from Cambridge. He was to speak two days later at the Chemical Society on the examination of gases at low temperatures, and he wanted to know the facts before any discussion. “From my experiments it is clear that chemical nitrogen treated with magnesium produces a new gaseous product,” he wrote. “So that the magnesium method of separating chemical nitrogen from the new aerial constituent breaks down.” He then asked, in italics in the printed letter: “*Am I right in assuming that your substance is substantially identical with the Ramsay product ? ?*”[^324-1]
 
 The letter contains the objection that the argon paper had to meet. Chemical nitrogen is nitrogen made from a compound, and it holds no air. If hot magnesium could turn it into the new gas, then the new gas was made in the apparatus, and nothing had been found in the atmosphere. Dewar had said something of the kind in August. In two letters to *The Times* after the Oxford meeting, as Rayleigh's son summarizes them, Dewar asked how the new gas behaved when air was liquefied, and then suggested, since it had not appeared as a solid, that it was not in the air at all but was manufactured in the process of getting rid of nitrogen, of which it might be an allotropic form.[^324-2]
@@ -490,6 +555,11 @@ The answers are in the paper that Rayleigh and Ramsay sent to the Royal Society,
 ### Work
 
 #### 1. Tobacco pipes
+
+<figure id="fig32-14" class="fig drawn">
+<a href="fig/pipe-enrichment.svg"><img src="fig/pipe-enrichment.svg" alt="A falling curve of the excess weight against the fraction of nitrogen left in the pipe, from 9.9 mg at 0.019 to zero at 1. Six measured excesses between 1.4 and 4.9 mg stand at the margin, with means of 2.62 and 3.475 mg as lines." width="600" height="625"></a>
+<figcaption><strong>Fig. 32.14.</strong> Modern reconstruction. The curve is this book’s computation for ideal porous walls. The six points are the printed excesses of 1894 (circles: twelve pipes; squares: eight in series). The fraction left was not measured in the runs, so the points stand at the margin and not on the curve. </figcaption>
+</figure>
 
 A porous wall lets light molecules through faster than heavy ones. Graham had used this to separate, in part, the oxygen and the nitrogen of air, and the paper calls the method atmolysis. It states the test in advance. “If, for example, the parts least disposed to penetrate porous walls were retained, the ‘nitrogen’ derived from it by the usual processes should be heavier than that derived in like manner from unprepared air.”[^324-6] No chemical reagent touches the gas during the separation, so the objection that the reagent made the new gas does not apply to it.
 
@@ -551,6 +621,26 @@ The table of predictions shows that the apparatus worked far below its ideal. Ab
 
 #### 2. Hot magnesium, on a larger scale
 
+<figure id="fig32-15" class="fig gallery">
+<a href="img/argon-1895-fig2-magnesium-p200.jpg"><img src="img/argon-1895-fig2-magnesium-p200.jpg" alt="Fig. 2: the first magnesium apparatus, with furnaces, drying tubes, measuring vessel and gas holder." width="1474" height="1900"></a>
+<figcaption><strong>Fig. 32.15.</strong> Fig. 2: the first magnesium apparatus, with furnaces, drying tubes, measuring vessel and gas holder. <a href="https://archive.org/details/philtrans03853788">Internet Archive, philtrans03853788</a></figcaption>
+</figure>
+
+<figure id="fig32-16" class="fig gallery">
+<a href="img/argon-1895-fig3-p202.jpg"><img src="img/argon-1895-fig3-p202.jpg" alt="Fig. 3: a larger magnesium apparatus between two gas holders." width="1474" height="1900"></a>
+<figcaption><strong>Fig. 32.16.</strong> Fig. 3: a larger magnesium apparatus between two gas holders. <a href="https://archive.org/details/philtrans03853788">Internet Archive, philtrans03853788</a></figcaption>
+</figure>
+
+<figure id="fig32-17" class="fig gallery">
+<a href="img/argon-1895-fig4-p203.jpg"><img src="img/argon-1895-fig4-p203.jpg" alt="Fig. 4: the altered apparatus that draws all the gas out of holder A." width="1474" height="1900"></a>
+<figcaption><strong>Fig. 32.17.</strong> Fig. 4: the altered apparatus that draws all the gas out of holder A. <a href="https://archive.org/details/philtrans03853788">Internet Archive, philtrans03853788</a></figcaption>
+</figure>
+
+<figure id="fig32-18" class="fig gallery">
+<a href="img/argon-1895-fig5-circulator-p212.jpg"><img src="img/argon-1895-fig5-circulator-p212.jpg" alt="Fig. 5: the circulator, which drives the gas over hot magnesium again and again." width="1474" height="1900"></a>
+<figcaption><strong>Fig. 32.18.</strong> Fig. 5: the circulator, which drives the gas over hot magnesium again and again. <a href="https://archive.org/details/philtrans03853788">Internet Archive, philtrans03853788</a></figcaption>
+</figure>
+
 Red-hot magnesium takes nitrogen to form a solid nitride, $3\,\mathrm{Mg}+\mathrm{N_2}\rightarrow \mathrm{Mg_3N_2}$, and leaves what does not combine. The first trial, carried out to a great extent by Percy Williams, and the gas of density 19·086 that followed from a larger one, were used in §32.3.[^324-11] The gas of that density still contained nitrogen: its spectrum showed the nitrogen bands. A portion was mixed with oxygen and sparked for four hours over caustic potash, and the volume fell by 15·4 percent of the original. The paper then asks what the density of the rest must be if 15·4 percent was nitrogen, of density 14·014 (the figure that the paper uses at this place; for chemical nitrogen it gives 14·003 elsewhere), and 84·6 percent was the other gas. “Calculation leads to the number 20·0.”[^324-12] The calculation is the mixture law solved for one constituent. With $b$ the share of nitrogen by volume in the sample, $d_s$ the density of the sample, and $d_x$ and $d_N$ those of the pure gas and of nitrogen on the scale with oxygen 16,
 
 $$d_s=(1-b)\,d_x+b\,d_N\qquad\text{so}\qquad d_x=\frac{d_s-b\,d_N}{1-b}. \tag{32.186}$$
@@ -562,6 +652,21 @@ For large quantities the gas was driven round a closed path over hot magnesium, 
 This book can check the weight of magnesium. Taking the 93·4 liters as measured at 760 mm, which the paper does not state, and 1.16 percent of it as argon, the nitrogen is 3.9 mol and requires 3 mol of magnesium for each, about 288 g. The printed 285 g agrees to 1 percent.
 
 #### 3. Sparks and oxygen
+
+<figure id="fig32-19" class="fig gallery">
+<a href="img/argon-1895-fig1-sparks-p198.jpg"><img src="img/argon-1895-fig1-sparks-p198.jpg" alt="Fig. 1 of the argon paper: an inverted test tube of gas over alkali, with two wires for the sparks." width="1474" height="1900"></a>
+<figcaption><strong>Fig. 32.19.</strong> Fig. 1 of the argon paper: an inverted test tube of gas over alkali, with two wires for the sparks. <a href="https://archive.org/details/philtrans03853788">Internet Archive, philtrans03853788</a></figcaption>
+</figure>
+
+<figure id="fig32-20" class="fig gallery">
+<a href="img/argon-1895-fig6-flask-p216.jpg"><img src="img/argon-1895-fig6-flask-p216.jpg" alt="Fig. 6: a large flask with electrodes over a jar of alkali, for sparks in oxygen." width="1474" height="1900"></a>
+<figcaption><strong>Fig. 32.20.</strong> Fig. 6: a large flask with electrodes over a jar of alkali, for sparks in oxygen. <a href="https://archive.org/details/philtrans03853788">Internet Archive, philtrans03853788</a></figcaption>
+</figure>
+
+<figure id="fig32-21" class="fig gallery">
+<a href="img/argon-1895-fig7-large-globe-p218.jpg"><img src="img/argon-1895-fig7-large-globe-p218.jpg" alt="Fig. 7: the six-liter globe, inclined, with cooled electrodes and soda solution." width="1474" height="1900"></a>
+<figcaption><strong>Fig. 32.21.</strong> Fig. 7: the six-liter globe, inclined, with cooled electrodes and soda solution. <a href="https://archive.org/details/philtrans03853788">Internet Archive, philtrans03853788</a></figcaption>
+</figure>
 
 The third road is Cavendish's: electric sparks make oxygen and nitrogen combine, the oxides dissolve in alkali, and what does not combine accumulates. The small apparatus, with a battery and an induction coil, worked at about 30 c.c. of mixed gas an hour, which removes 12 c.c. of nitrogen; at that rate 8 hours were needed to isolate 1 c.c. of argon.[^324-16] William Crookes had lately drawn attention to the flame that a high-tension alternating discharge produces between platinum terminals in air. Crookes showed the authors, at home, that such a plant took up mixed gas at about 500 c.c. an hour, nearly 20 times as fast as the battery.[^324-17] The large plant used an alternator, “kindly lent by Professor J. J. THOMSON”, with a gas engine to drive it, and a transformer.[^324-18]
 
@@ -638,6 +743,16 @@ Argon is 1.16 percent of atmospheric nitrogen by volume. The paper gives 79·09 
 
 #### 5. Controls, water, reagents and the spectrum
 
+<figure id="fig32-22" class="fig gallery">
+<a href="img/argon-1895-fig8-boiler-p226.jpg"><img src="img/argon-1895-fig8-boiler-p226.jpg" alt="Fig. 8: a boiler made from an old oil can, to drive the gases out of water." width="1474" height="1900"></a>
+<figcaption><strong>Fig. 32.22.</strong> Fig. 8: a boiler made from an old oil can, to drive the gases out of water. <a href="https://archive.org/details/philtrans03853788">Internet Archive, philtrans03853788</a></figcaption>
+</figure>
+
+<figure id="fig32-23" class="fig gallery">
+<a href="img/crookes-1895-argon-spectra-plate3.jpg"><img src="img/crookes-1895-argon-spectra-plate3.jpg" alt="Crookes’s plate of 1895: the “blue” and “red” line spectra of argon side by side on a scale of wavelengths." width="1474" height="1900"></a>
+<figcaption><strong>Fig. 32.23.</strong> Crookes’s plate of 1895: the “blue” and “red” line spectra of argon side by side on a scale of wavelengths. <a href="https://archive.org/details/philtrans00143864">Internet Archive, philtrans00143864</a></figcaption>
+</figure>
+
 **Chemical nitrogen.** The three roads all start from air, so they answer Dewar's charge only if the same operations on pure nitrogen yield little or nothing. Three liters of nitrogen from ammonium nitrite were sparked with oxygen exactly as atmospheric nitrogen had been, and the work was finished on 13 November. The residue was 3·3 c.c. where atmospheric nitrogen would have left about 30, and an accident had let 100 to 200 c.c. of air into the vessel. The authors conclude that “the result of the experiment is to show that argon is not formed by sparking a mixture of oxygen and chemical nitrogen.” A second run with 5660 c.c. left 3·5 c.c., mainly argon.[^324-32]
 
 The residue had to be explained, and the authors traced it to water. The gases had been collected over ordinary water, which gives up dissolved air to them. Eleven liters of carbonic acid collected the same way left 110 c.c. that no alkali would absorb, and 18 liters led straight into the alkali left only 6½ c.c. “The quantities of dissolved gases thus extracted from water during the collection of oxygen and nitrogen suffice to explain the residual argon of the negative experiments.” With magnesium, three liters of chemical nitrogen left 3·0 c.c. and fifteen liters left 3·5 c.c.; the paper calls the second one fortieth of what atmospheric nitrogen would have given, and blames the water of the gas holder and a broken tube.[^324-33] (At 1.16 percent, 15 liters of atmospheric nitrogen holds 174 c.c. of argon, and 3·5 c.c. is one fiftieth of that.) These are not zeros. They are small residues explained after the fact, and the authors say that “Quantitative negative experiments of this nature are exceedingly difficult”.
@@ -674,6 +789,11 @@ How much to say had been a matter between the two authors. Rayleigh's son writes
 
 #### 1. From two lengths to a ratio
 
+<figure id="fig32-24" class="fig drawn">
+<a href="fig/sound-column.svg"><img src="fig/sound-column.svg" alt="Two standing waves in a tube, drawn to scale over 100 mm. In air the nodes are 19.60 mm apart, in argon 18.08 mm." width="600" height="575"></a>
+<figcaption><strong>Fig. 32.24.</strong> Modern reconstruction of the standing waves in the narrow tube. Dust gathers at intervals of half a wavelength. Air: 19·60 mm. Argon: 18·08 mm, the mean of five readings. The height of the loops is not data. </figcaption>
+</figure>
+
 A rubbed glass rod sets the gas in a closed tube into a standing wave, and a fine dust gathers into a pattern that repeats every half wavelength. Section 28.7 derives the relation between that length and the specific heats, ending in (28.365), and it is not derived again here. In the symbols of this chapter, with $l$ the half wavelength in air and $l'$ in the gas under test, $d$ and $d'$ the densities of air and of the gas on the scale with oxygen 16, and $T$ and $T'$ their absolute temperatures,
 
 $$\gamma'=\gamma_{\rm air}\left(\frac{l'}{l}\right)^2\frac{d'}{d}\,\frac{T}{T'},\qquad\gamma_{\rm air}=1.408. \tag{32.241}$$
@@ -689,6 +809,11 @@ which follows by taking the logarithm of (32.241) and differentiating. The two l
 A second use of the lengths is this book's. With air at 17.5° and $\gamma=1.408$, the speed of sound is about 343 m/s. The measured half wavelength in the narrow tube was 19·60 mm, so the rod drove the gas about 8,700 times a second. One compression and expansion lasted about a ten-thousandth of a second, and a motion of the molecules must take up its share of energy within that time to be counted.
 
 #### 2. The tubes and the controls
+
+<figure id="fig32-25" class="fig gallery">
+<a href="img/argon-1895-sound-p229.jpg"><img src="img/argon-1895-sound-p229.jpg" alt="Page 229 of the argon paper: the sound tube described in words, the formula, and the check on air, carbon dioxide and hydrogen." width="1474" height="1900"></a>
+<figcaption><strong>Fig. 32.25.</strong> Page 229 of the argon paper: the sound tube described in words, the formula, and the check on air, carbon dioxide and hydrogen. <a href="https://archive.org/details/philtrans03853788">Internet Archive, philtrans03853788</a></figcaption>
+</figure>
 
 The first tube had a bore of 2 mm, narrow for this method. A glass rod was sealed into one end, with about 15 cm of it outside the tube and 15 cm inside, and it was rubbed lengthwise with a rag wet with alcohol. Lycopodium powder marked the nodes. The room was near 17·5° and the pressure atmospheric. A piece of thick rubber tube with a clip on the open end set the length of the gas column so that the heaps of dust came out sharp.[^325-5]
 
@@ -758,6 +883,11 @@ A second condition is modern and is stated here for completeness. A motion insid
 
 #### 6. Pairs among single atoms
 
+<figure id="fig32-26" class="fig drawn">
+<a href="fig/gamma-share.svg"><img src="fig/gamma-share.svg" alt="Above, a straight line of the ratio of specific heats against the share of heat in translation, with air low and five argon values near the top. Below, the ratio against the share of rigid pairs, falling from 5/3, with the five argon values from 1.7 to 14 percent." width="600" height="925"></a>
+<figcaption><strong>Fig. 32.26.</strong> Modern reconstruction. Above: Clausius’s relation between the ratio and the share of heat in translation; the air value is assumed, not measured here. Below: the share of rigid pairs among single atoms that each argon ratio allows. The points lie on the curve by construction; only the ratios are measured. </figcaption>
+</figure>
+
 Suppose a share $x$ of the molecules of argon are rigid pairs of atoms, and the rest single atoms. This calculation is modern. Assume an ideal gas, no reaction during a compression, $f=3$ for the single atoms and $f=5$ for the pairs, with no vibration. Heat capacities add, because the energy of an ideal gas is the sum of the energies of its molecules. For one mole of molecules,
 
 $$\frac{C_V}{R}=(1-x)\frac32+x\,\frac52=\frac{3+2x}{2},\qquad C_p=C_V+R.$$
@@ -780,6 +910,11 @@ The sound data, taken by themselves, therefore allow between 1.7 and 13.9 percen
 
 #### 7. The discussion of 31 January
 
+<figure id="fig32-27" class="fig gallery">
+<a href="img/nature-1895-p356-discussion.jpg"><img src="img/nature-1895-p356-discussion.jpg" alt="Nature, 7 February 1895, p. 356: the report of the discussion of 31 January, with the remarks of Armstrong, Rücker, Roberts-Austen, Rayleigh and Kelvin." width="1385" height="1900"></a>
+<figcaption><strong>Fig. 32.27.</strong> <em>Nature</em>, 7 February 1895, p. 356: the report of the discussion of 31 January, with the remarks of Armstrong, Rücker, Roberts-Austen, Rayleigh and Kelvin. <a href="https://archive.org/details/sim_nature-uk_1895-02-07_51_1319">Internet Archive, sim_nature-uk_1895-02-07_51_1319</a></figcaption>
+</figure>
+
 Armstrong, Rücker, Rayleigh, reading a communication of FitzGerald, and Lord Kelvin spoke to this premise.[^325-14]
 
 Armstrong took up the alternative that the paper calls improbable and held it conceivable. “It was quite likely that the two atoms existed so firmly locked in each other's embrace, that there was no possibility for them to take notice of anything outside, and that they were perfectly content to roll on together without taking up any of the energy that is put into the molecule.” In the terms above, Armstrong denied premise P for argon: a pair whose rotation and internal motions take no energy. The classical theory can not refute this from $\gamma$; it can only ask why the collisions should leave such a pair alone.[^325-1]
@@ -793,6 +928,11 @@ Rayleigh said that at first sight the absence of rotation in the molecules seeme
 These four remarks locate the premise. Armstrong and FitzGerald denied it for a bound pair. Rücker and Kelvin asked what kind of body could satisfy it for a single atom. Rayleigh judged the denial improbable. The column reports no proposal from any of them for a measurement that would detect a pair without rotation.
 
 #### 8. February and March
+
+<figure id="fig32-28" class="fig gallery">
+<a href="img/argon-1895-sound-table-p239.jpg"><img src="img/argon-1895-sound-table-p239.jpg" alt="Page 239 of the argon paper: the table of the sound runs on argon, with the ratios 1·644, 1·641, 1·629 and 1·659." width="1474" height="1900"></a>
+<figcaption><strong>Fig. 32.28.</strong> Page 239 of the argon paper: the table of the sound runs on argon, with the ratios 1·644, 1·641, 1·629 and 1·659. <a href="https://archive.org/details/philtrans03853788">Internet Archive, philtrans03853788</a></figcaption>
+</figure>
 
 Ramsay went on measuring. A table added with the date of 20 March gives the earlier narrow-tube run and three further runs in the wider tube, each with argon purified as carefully as possible.[^325-17]
 
@@ -845,6 +985,11 @@ Rayleigh's answer appeared below the letter. It began by pointing out that the w
 
 Bevan's proposal is one of a splitting with temperature. Rayleigh's answer applies (32.247) to it. It does not reach a fixed share of pairs that neither forms nor breaks in the range measured, and no print that answers that case was found among the pages read for this section.
 
+
+<figure id="fig32-29" class="fig gallery">
+<a href="img/kelvin-rayleigh-terling-laboratory-1900.jpg"><img src="img/kelvin-rayleigh-terling-laboratory-1900.jpg" alt="Kelvin and Rayleigh in the laboratory at Terling, July 1900. Photograph by A. G. Webster." width="1136" height="1900"></a>
+<figcaption><strong>Fig. 32.29.</strong> Kelvin and Rayleigh in the laboratory at Terling, July 1900. Photograph by A. G. Webster. <a href="https://archive.org/details/lifeofjohnwillia0000thir">Internet Archive, lifeofjohnwillia0000thir</a></figcaption>
+</figure>
 ### Consequence
 
 Four statements came out of these weeks, and they rest on different premises.
@@ -862,6 +1007,11 @@ On 20 March Ramsay ended the addendum on the ratio and the pairs with one senten
 ## 32.6 London, February 1895 to October 1902. Forty, and no place in the table
 
 ### Situation
+
+<figure id="fig32-30" class="fig gallery">
+<a href="img/ramsay-gases-1896-title.jpg"><img src="img/ramsay-gases-1896-title.jpg" alt="Title page of Ramsay’s The Gases of the Atmosphere, London, 1896." width="1054" height="1900"></a>
+<figcaption><strong>Fig. 32.30.</strong> Title page of Ramsay’s <em>The Gases of the Atmosphere</em>, London, 1896. <a href="https://archive.org/details/gasesofatmospher00ramsrich">Internet Archive, gasesofatmospher00ramsrich</a></figcaption>
+</figure>
 
 On 8 February 1895, eight days after the meeting of §32.5, J. H. Gladstone signed a letter to *Nature* about the weight of the new gas. “Now, if 20 be the atomic weight,” Gladstone wrote, “it will fall in admirably with the periodic law ; if 40, it will be perfectly inconsistent with it.”[^326-1]
 
@@ -937,6 +1087,11 @@ The model gives up premise P of §32.5, which holds that a molecule of two atoms
 
 #### 5. Pairs among single atoms
 
+<figure id="fig32-31" class="fig drawn">
+<a href="fig/argon-window.svg"><img src="fig/argon-window.svg" alt="The atomic weight that follows from density 19.900 falls from 39.8 as the share of pairs grows. It lies between chlorine and potassium for shares from 1.8 to 12.1 percent." width="600" height="625"></a>
+<figcaption><strong>Fig. 32.31.</strong> Modern reconstruction. If the gas is single atoms with a share of pairs of the same element, the atomic weight is 2 × 19.900 / (1 + share). The weights of chlorine and potassium are those printed in the argon paper; that of calcium, 40·1, is from Ramsay’s table of 1898. </figcaption>
+</figure>
+
 A third reading keeps premise P and gives up only the word "all": some of the molecules are pairs. Section 32.5 described Bevan's letter from Melbourne, which took 5 percent of pairs. The weight that follows is this. Let a share $x$ of the molecules be pairs $\rm A_2$ and the rest single atoms A. The mean molecular weight is $(1-x)A+x\cdot2A=(1+x)A$. By (32.302),
 
 $$A=\frac{2d}{1+x}. \tag{32.303}$$
@@ -1001,6 +1156,11 @@ Each row meets an objection, from a measurement or from the table.
 
 #### 9. What Ramsay said in 1895
 
+<figure id="fig32-32" class="fig gallery">
+<a href="img/ramsay-1895-helium-group-p88.jpg"><img src="img/ramsay-1895-helium-group-p88.jpg" alt="Page 88 of the Proceedings, 1895: Ramsay places helium with argon in one group and tries the weight 20 for argon." width="1230" height="1900"></a>
+<figcaption><strong>Fig. 32.32.</strong> Page 88 of the <em>Proceedings</em>, 1895: Ramsay places helium with argon in one group and tries the weight 20 for argon. <a href="https://archive.org/details/philtrans00252097">Internet Archive, philtrans00252097</a></figcaption>
+</figure>
+
 Ramsay's statements of that year, taken on their dates, differ. The joint paper, read on 31 January, says in its printed form that there is reason to doubt whether the classification is complete. On 20 March, in the addendum, Ramsay computed what a few molecules of two atoms would do, and left that question open (§32.5).
 
 On 25 February Ramsay wrote to Mendeleev. The textbook note reports the letter: it informed Mendeleev that “the periodic classification entirely corresponds to its (argon's) atomic weight, and that it even gives a fresh proof of the periodic law,” and it did not say how. Mendeleev dates its arrival to “the 29th of that month”. February 1895 had 28 days in both the Russian and the western calendar, so the printed date is wrong. The summary of the March meeting reports from a letter of Ramsay that the investigation continued and that “the body finds its place in the periodic system”.[^326-16]
@@ -1052,6 +1212,16 @@ By 1901 four more gases had joined argon: helium, neon, krypton and xenon. A fif
 ### Work
 
 #### 1. A mineral and a yellow line
+
+<figure id="fig32-33" class="fig gallery">
+<a href="img/ramsay-1895-helium-p83-apparatus.jpg"><img src="img/ramsay-1895-helium-p83-apparatus.jpg" alt="Ramsay’s woodcut of 1895: the flask A with the mineral, the funnel B and the gas holder C." width="1230" height="1900"></a>
+<figcaption><strong>Fig. 32.33.</strong> Ramsay’s woodcut of 1895: the flask A with the mineral, the funnel B and the gas holder C. <a href="https://archive.org/details/philtrans00252097">Internet Archive, philtrans00252097</a></figcaption>
+</figure>
+
+<figure id="fig32-34" class="fig gallery">
+<a href="img/ramsay-1895-helium-argon-lines-p87.jpg"><img src="img/ramsay-1895-helium-argon-lines-p87.jpg" alt="Page 87 of the same paper: a table that compares the spectral lines of helium and argon." width="1230" height="1900"></a>
+<figcaption><strong>Fig. 32.34.</strong> Page 87 of the same paper: a table that compares the spectral lines of helium and argon. <a href="https://archive.org/details/philtrans00252097">Internet Archive, philtrans00252097</a></figcaption>
+</figure>
 
 The first companion came from a search for something else. Ramsay wanted a hint of which substance argon might combine with. Mr. Miers, of the British Museum, pointed out to Ramsay a bulletin of the United States Geological Survey in which W. F. Hillebrand described a gas given off by minerals of uranium. Hillebrand had boiled uraninite with weak sulfuric acid, collected the gas and concluded that it was nitrogen, with three kinds of evidence: ammonia formed on sparking with hydrogen, a platinum salt of that ammonia, and the spectrum in a vacuum tube. Ramsay's note of 1895 cites p. 55 of the bulletin for this proof and adds: “I was sceptical enough to doubt that any compound of nitrogen, when boiled with acid, would yield free nitrogen.”[^327-1]
 
@@ -1106,6 +1276,11 @@ The figure was not left there. A paper by Ramsay, Collie and Travers, printed la
 A wrong conclusion of the same paper shows how far a spectrum can be read. Ramsay wrote: “That there is no helium, or at least no gas giving the line D3 in atmospheric air is certain, for its brilliancy would lead at once to its detection in the spectrum of atmospheric argon if it were present.”[^327-16] The reason has a premise, that the share of helium in argon from air would be large enough to show the line. That premise failed, because the share is too small. Rayleigh looked for helium in air, did not detect it, and concluded in January 1896 that if present it was “probably much less than a ten-thousandth part”.[^327-17] By October 1898 helium had been found in a sample of neon taken from argon, and the memoir of 1901 states that helium is present in the air.[^327-18] Later knowledge: the share of helium used today for dry air is 5.2 parts in a million.[^327-19]
 
 #### 4. A place by differences
+
+<figure id="fig32-35" class="fig gallery">
+<a href="img/nature-1897-p380-ramsay-undiscovered-gas.jpg"><img src="img/nature-1897-p380-ramsay-undiscovered-gas.jpg" alt="Nature, 19 August 1897, p. 380: Ramsay’s address predicts an element of atomic weight 20 and names Travers as a helper." width="1360" height="1900"></a>
+<figcaption><strong>Fig. 32.35.</strong> <em>Nature</em>, 19 August 1897, p. 380: Ramsay’s address predicts an element of atomic weight 20 and names Travers as a helper. <a href="https://archive.org/details/sim_nature-uk_1897-08-19_56_1451">Internet Archive, sim_nature-uk_1897-08-19_56_1451</a></figcaption>
+</figure>
 
 Already in April 1895 Ramsay compared the two new gases through the differences of atomic weights in neighboring rows of the table. From lithium to fluorine and from sodium to chlorine, corresponding members differ on the average by 16. The atomic weight of argon was not then settled between 20 and 40. “If the atomic weight of argon be 20”, taking away 16 leaves 4, close to the density found for helium, if that density is not too high; “if the atomic weight of argon be 40”, taking away 32 leaves 8, close to twice that density. “Which of these views is correct time must decide.”[^327-20] By (32.301) the first view gives both gases two atoms in the molecule, so that each atomic weight equals the density, and the second gives each gas one atom. The arithmetic alone did not choose. The paper of the three later in 1895, as §32.6 reports, went on to say that, if argon had the weight 38, an element of atomic weight 82 might follow bromine; the memoir of 1901 gives krypton that weight.[^327-21]
 
@@ -1174,6 +1349,11 @@ The densities with which the memoir ends are these.[^327-34]
 The equation is (32.361); the data are weights of the fractionated gases in small bulbs; the inference is the density of each gas. The memoir's summary states no uncertainty. The paper of 1896 states a bound, 0·014 in the large globe and 0·031 or 0·032 in a small bulb, where the mass is smaller and a given weighing error counts for more.
 
 #### 9. A group, on a condition
+
+<figure id="fig32-36" class="fig drawn">
+<a href="fig/group-places.svg"><img src="fig/group-places.svg" alt="Three rows on a scale of atomic weight: halogens, the five new gases and the alkali metals. Each gas except helium, which has no halogen below it, stands between a halogen and an alkali metal; argon at 40 stands above potassium at 39, not below it." width="600" height="525"></a>
+<figcaption><strong>Fig. 32.36.</strong> Modern plot of the printed atomic weights. The five gases are taken as one atom in each molecule. Helium has no halogen below it. Argon, at 40, stands above potassium, at 39. </figcaption>
+</figure>
 
 What makes these five a group? The memoir gives two arguments for taking atomic weight as twice density, that is, for one atom in each molecule.
 
@@ -1246,6 +1426,11 @@ On 13 December Rayleigh wrote from Stockholm: “Last night Ramsay and I dined a
 
 #### 3. Densities at half an atmosphere
 
+<figure id="fig32-37" class="fig gallery">
+<a href="img/rayleigh-1905-apparatus-fig1-p354.jpg"><img src="img/rayleigh-1905-apparatus-fig1-p354.jpg" alt="Rayleigh’s apparatus of 1905: two mercury manometers and two large bulbs, to test Boyle’s law between one atmosphere and half an atmosphere." width="1474" height="1900"></a>
+<figcaption><strong>Fig. 32.37.</strong> Rayleigh’s apparatus of 1905: two mercury manometers and two large bulbs, to test Boyle’s law between one atmosphere and half an atmosphere. <a href="https://archive.org/details/philtrans07401029">Internet Archive, philtrans07401029</a></figcaption>
+</figure>
+
 Rayleigh's memoir, “On the Compressibility of Gases between One Atmosphere and Half an Atmosphere of Pressure”, was received on 17 January and read on 2 February 1905. It was the third of a series. The first had worked between 1·5 and 0·01 mm of mercury, the second between 75 and 150 mm.[^328-9] The aim of the third was a practical one: to find, for each gas he had weighed, how much its product $pv$ changes between the pressure of the weighing and a lower one.
 
 The quantity to be measured is
@@ -1287,6 +1472,11 @@ The results, means over sets of several days each, were these:[^328-12]
 Hydrogen alone lies below 1. No uncertainty is attached to the values. The spread of the sets gives a measure: the three sets for oxygen gave 1·00034, 1·00042 and 1·00038, the three for hydrogen ·99974, ·99974 and ·99975. Rayleigh was not satisfied. He wrote that “except in the case of hydrogen, it is not so good as I had expected in view of the design of the apparatus and of the care with which the observations were made”. He had supposed that an error of 3 parts in 100,000 at the outside was to be feared.[^328-13] The nitrogen from air in these runs held about 1 percent of argon, which he judged could hardly influence the numbers.[^328-14]
 
 #### 4. The limit
+
+<figure id="fig32-38" class="fig drawn">
+<a href="fig/pressure-limit.svg"><img src="fig/pressure-limit.svg" alt="Two panels of apparent molecular weight against pressure. Above, carbon dioxide and nitrous oxide fall from about 44.27 at one atmosphere to 44.01 and 44.00 at zero. Below, nitrogen rises from 28.005 to 28.016 and carbonic oxide from 28.000 to 28.003." width="600" height="900"></a>
+<figcaption><strong>Fig. 32.38.</strong> Modern reconstruction of Rayleigh’s reduction of 1905. Each curve is ρRT/p relative to oxygen as 32, taking pv as a straight line in p. Filled marks: the values at one atmosphere. Open marks: the limit at very small pressure, labeled with the values that Rayleigh printed. The coefficients come from measurements between half and one atmosphere; the part below is carried on by the assumption of the line. </figcaption>
+</figure>
 
 Rayleigh wrote the deviation as a coefficient. Measure $p$ in atmospheres and suppose, as Regnault and van der Waals had usually done, that at small pressures $pv = PV(1+\alpha p)$, where $PV$ is the value of the product in a state of infinite rarefaction and $\alpha$ is a constant of the gas at that temperature. He prints $\alpha$; this book writes it $\kappa_p$, the coefficient of pressure.[^328-15] Then $B$ is the ratio of $PV(1+\kappa_p/2)$ to $PV(1+\kappa_p)$, and in this notation he printed
 
@@ -1423,6 +1613,11 @@ To take its place with the argon gases, the authors wrote, the emanation “shou
 
 #### 8. Lithium, and the later lives
 
+<figure id="fig32-39" class="fig gallery">
+<a href="img/ramsay-ward-vanity-fair-1908.jpg"><img src="img/ramsay-ward-vanity-fair-1908.jpg" alt="“Chemistry”: Ramsay points at the column of the new gases in a periodic table. Caricature by Leslie Ward (“Spy”), Vanity Fair, 2 December 1908." width="600" height="1026"></a>
+<figcaption><strong>Fig. 32.39.</strong> “Chemistry”: Ramsay points at the column of the new gases in a periodic table. Caricature by Leslie Ward (“Spy”), <em>Vanity Fair</em>, 2 December 1908. <a href="https://commons.wikimedia.org/wiki/File:Ramsay_william_h1.jpg">Commons, File:Ramsay william h1.jpg</a></figcaption>
+</figure>
+
 One claim from these years was not confirmed. On 20 May 1907 Ramsay wrote to Morris Travers: “I have got lithium from copper for the third time ; and Cameron, one of our students, is repeating so as to give a final check.”[^328-36] The claim was that the emanation, acting on a copper salt in solution, broke copper down into lighter elements. In 1908 Madame Curie and Mademoiselle Gleditsch repeated the experiment in a platinum vessel and found no lithium in the residues. They checked that lithium sulfate corresponding to 1·7 × 10⁻⁴ mg of lithium chloride, added on purpose, could easily be seen at the end of the same treatment. Their conclusion reads: “In short, we may say that we have not succeeded in confirming the experiments of MM. Ramsay and Cameron. It is evidently impossible for us to affirm that no trace of sodium or lithium was formed in the experiment; we think, however, that the fact of the formation of these elements cannot be considered established.”[^328-37]
 
 Rayleigh died at Terling on 30 June 1919 and Ramsay on 23 July 1916.[^328-38] Soddy, born in 1877, received the Nobel prize for chemistry in 1921 and died in 1956.[^328-39]
@@ -1463,10 +1658,10 @@ A letter can change its meaning from one section to another. The symbols of the 
 
 | Symbols | Meaning in this section |
 |---|---|
-| $\delta$, $D$, $a$ | $W'/W_N-1$; density of the unknown gas in units of chemical nitrogen; its share by volume. |
-| $n$, $M_N$, $M_x$, $p$, $V$, $T$, $R$ | Moles in one filling; molecular weights of nitrogen and of the unknown gas; pressure, volume, temperature and gas constant. |
-| $b$, $d(b)$, $d_x$, $d_N$, $d_s$ | Share of nitrogen left in a residue; its density; densities of the pure gas, of chemical nitrogen and of an impure sample (oxygen = 16). |
-| $r$, $r_0$, $k$, $V_{\rm air}$ | Residue after sparking and its part independent of the air taken (cm³); residue for each unit of air; volume of air (cm³). |
+| $\delta$, $D$, $a$ | $W'/W_N-1$; density of the unknown gas in units of chemical nitrogen; its share by volume. All are pure numbers. |
+| $n$, $M_N$, $M_x$, $p$, $V$, $T$, $R$ | Moles in one filling (mol); molecular weights of nitrogen and of the unknown gas (oxygen $\mathrm{O_2}=32$); pressure, volume, absolute temperature and gas constant. |
+| $b$, $d(b)$, $d_x$, $d_N$, $d_s$ | Share of nitrogen left in a residue; its density; densities of the pure gas, of chemical nitrogen and of an impure sample (pure numbers, oxygen = 16). |
+| $r$, $r_0$, $k$, $V_{\rm air}$ | Residue after sparking and its part independent of the air taken (cm³); residue for each unit of air (pure number); volume of air (cm³). |
 
 ### §32.4
 
@@ -1484,50 +1679,58 @@ A letter can change its meaning from one section to another. The symbols of the 
 
 | Symbols | Meaning in this section |
 |---|---|
-| $\gamma$, $\gamma'$, $\gamma_{\rm air}$, $l$, $l'$, $d$, $d'$, $T$, $T'$ | Ratios of specific heats; half wavelengths (mm); densities (oxygen = 16); absolute temperatures, the prime for the gas under test. |
-| $\delta\gamma'$, $\delta\gamma_{\rm air}$, $\delta l$, $\delta l'$, $\delta d$, $\delta d'$, $\delta T$, $\delta T'$ | Small errors of those quantities. |
-| $\beta$, $K$, $H$, $f$, $x$, $x_i$, $\gamma_i$ | Share of heat that goes to translation; in the quoted relation, energy of translation and whole kinetic energy; squared terms of the energy; share of rigid pairs; share and ratio of kind $i$. |
-| $C_V$, $C_p$, $R$ | Molar heat capacities. $R$ is the gas constant, except in subsection 9, where it is $pv/T$ of the thermometer bulb, as in the paper. |
-| $s_l$, $s_{l'}$, $p$, $v$ | Standard deviations of the readings (mm); pressure and volume of the bulb. |
+| $\gamma$, $\gamma'$, $\gamma_{\rm air}$, $l$, $l'$, $d$, $d'$, $T$, $T'$ | Ratios of specific heats (pure numbers); half wavelengths (mm); densities (pure numbers, oxygen = 16); absolute temperatures (K). The prime marks the gas under test. |
+| $\delta\gamma'$, $\delta\gamma_{\rm air}$, $\delta l$, $\delta l'$, $\delta d$, $\delta d'$, $\delta T$, $\delta T'$ | Small errors of those quantities, in the same units. |
+| $\beta$, $K$, $H$, $f$, $x$, $x_i$, $\gamma_i$ | Share of heat that goes to translation; in the quoted relation, energy of translation and whole kinetic energy (J); number of squared terms of the energy; share of molecules that are rigid pairs; share and ratio of kind $i$. |
+| $C_V$, $C_p$, $R$ | Molar heat capacities and gas constant (J/(mol K)). In subsection 9, $R$ is $pv/T$ of the thermometer bulb, as in the paper, and its value depends on the filling. |
+| $s_l$, $s_{l'}$, $p$, $v$ | Standard deviations of the readings (mm); pressure of the bulb (mm of mercury) and its relative volume (pure number). |
 
 ### §32.6
 
 | Symbols | Meaning in this section |
 |---|---|
-| $\rho$, $\rho_{\rm O_2}$, $d$, $M$, $A$, $z$, $N$, $V$, $m$, $m_{\rm O_2}$ | Densities of the gas and of oxygen; density with oxygen 16; molecular and atomic weight; atoms in a molecule; number of molecules in the volume; masses of one molecule. |
+| $\rho$, $\rho_{\rm O_2}$, $d$ | Densities of the gas and of oxygen at one temperature and pressure (g/l); density on the scale with oxygen 16 (pure number). |
+| $M$, $A$, $z$ | Molecular and atomic weight (scale $\mathrm{O_2}=32$); atoms in a molecule. |
+| $N$, $V$, $m$, $m_{\rm O_2}$ | Number of molecules in the volume $V$; mass of one molecule of the gas and of oxygen (kg). |
 | $x_i$, $M_i$, $x$, $w$ | Share of kind $i$ and its molecular weight; share of molecules that are pairs; share of $\mathrm{N_2}$ molecules in a gas of $\mathrm{N_3}$. |
-| $\gamma$, $C_V$, $R$ | Ratio of specific heats; molar heat capacity; gas constant. |
+| $\gamma$, $C_V$, $R$ | Ratio of specific heats (pure number); molar heat capacity and gas constant (J/(mol K)). |
 
 ### §32.7
 
 | Symbols | Meaning in this section |
 |---|---|
-| $m$, $V$, $p$, $T$, $T'$, $\rho$, $\rho_{\rm O_2}$, $d$, $\delta m$, $\delta d$ | Data of a weighing and the densities that follow; errors. |
-| $l$, $l'$, $d'$, $d_{\rm air}$, $\gamma$, $\gamma'$, $\gamma_{\rm air}$ | Half wavelengths (mm), densities and ratios of specific heats. |
-| $c_v$, $c_{\rm int}$, $c_i$, $k_{\rm B}$, $R$, $n$ | Molar heat capacity and its internal part; capacity of constituent $i$; Boltzmann's and the gas constant; amount of gas. |
-| $a$, $a_i$, $a_{\rm Ne}$, $d_{\rm Ar}$, $d_{\rm Kr}$, $d_{\rm Ne}$, $A$, $A_{\rm He}$, $A_{\rm Ar}$, $A_{\rm new}$, $d_{\rm new}$, $z$ | Shares of constituents; densities; atomic weights, and density, of the element looked for; atoms in a molecule. |
-| $\delta$ | Shortfall of a measured ratio below $5/3$. |
+| $m$, $V$, $p$, $T$, $T'$ | Mass of gas in a globe or bulb (g); its volume (cm³); pressure (mm of mercury); absolute temperature (K), the prime for the gas under test. |
+| $\rho$, $\rho_{\rm O_2}$, $d$, $\delta m$, $\delta d$ | Mass of a liter of the gas and of oxygen at 0° and 760 mm (g/l); density with oxygen 16 (pure number); errors of $m$ (g) and of $d$. |
+| $l$, $l'$, $d'$, $d_{\rm air}$, $\gamma$, $\gamma'$, $\gamma_{\rm air}$ | Half wavelengths in air and in the gas (mm); densities and ratios of specific heats (pure numbers). |
+| $c_v$, $c_{\rm int}$, $c_i$, $R$, $k_{\rm B}$, $n$ | Molar heat capacity, its internal part and that of constituent $i$, and gas constant (J/(mol K)); Boltzmann's constant (J/K); amount of gas (mol). |
+| $a$, $a_i$, $a_{\rm Ne}$, $d_{\rm Ar}$, $d_{\rm Kr}$, $d_{\rm Ne}$ | Shares of constituents by volume; densities (pure numbers). |
+| $A$, $A_{\rm He}$, $A_{\rm Ar}$, $A_{\rm new}$, $d_{\rm new}$, $z$ | Atomic weights (scale $\mathrm{O_2}=32$); those of helium, argon and the element looked for, and its density; atoms in a molecule. |
+| $\delta$ | Shortfall of a measured ratio below $5/3$ (pure number). |
 
 ### §32.8
 
 | Symbols | Meaning in this section |
 |---|---|
-| $M$, $M_1$, $M_2$, $M_{\rm atm}$, $\rho$, $\rho_1$, $\rho_2$, $\rho_{\mathrm{O_2}}$ | Molecular weights (of two gases; from densities at one atmosphere) and densities. |
-| $B$, $B_2$, $C_3$, $PV$, $\alpha$, $\kappa_p$, $\kappa_{p,\mathrm O}$, $\kappa_{p,1}$, $\kappa_{p,2}$ | Ratio of $pv$ at half an atmosphere to $pv$ at one; virial coefficients; $pv$ at vanishing pressure; coefficient of pressure (printed $\alpha$), also for oxygen and for two gases. |
-| $p$, $v$, $V_m$, $T$, $R$ | Pressure, volume of a fixed mass, molar volume, temperature, gas constant. |
+| $M$, $M_1$, $M_2$, $M_{\rm atm}$ | Molecular or molar mass (g/mol, scale $\mathrm{O_2}=32$), of two gases, and from densities at one atmosphere. |
+| $\rho$, $\rho_1$, $\rho_2$, $\rho_{\mathrm{O_2}}$ | Densities (g/l). |
+| $B$, $PV$ | Ratio of $pv$ at half an atmosphere to $pv$ at one (pure number); value of $pv$ at vanishing pressure. |
+| $\alpha$, $\kappa_p$, $\kappa_{p,\mathrm O}$, $\kappa_{p,1}$, $\kappa_{p,2}$ | Coefficient of pressure (per atmosphere; printed $\alpha$), also for oxygen and for two gases. |
+| $B_2$, $C_3$ | Second and third virial coefficients (volume per mole; volume squared per mole squared). |
+| $p$, $v$, $V_m$, $T$, $R$ | Pressure (atm in the formulas with $\kappa_p$), volume of a fixed mass, molar volume, absolute temperature (K), gas constant. |
 | $P_1$, $P_2$, $V_1$, $V_3$, $V_4$, $V_5$, $V_4'$, $V_5'$ | Two defined pressures; volumes of the compression apparatus (cm³). |
-| $\pi$, $v$, $\theta$, $\theta_0$ | Pressure, volume and temperature divided by their critical values; that temperature at the ice point. |
-| $w$, $V$, $\Delta p$, $u_{\rm a}$, $u_{\rm g}$, $u_{\rm v}$, $u_{\rm He}$ | Weight of niton (ng) and its volume at 0° and 760 mm; change of pressure in the balance case (mm); four corrections (ng). |
+| $\pi$, $v$, $\theta$, $\theta_0$ | Pressure, volume and temperature divided by their critical values; that temperature at the ice point (pure numbers). |
+| $w$, $V$ | Weight of niton (ng) and its volume at 0° and 760 mm (mm³). |
+| $\Delta p$, $u_{\rm a}$, $u_{\rm g}$, $u_{\rm v}$, $u_{\rm He}$ | Change of pressure in the balance case (mm of mercury); four corrections (ng). |
 
 ## Not found
 
-- **The two nitrogens.** No weight of nitrogen obtained with ammonia was found in the prints read, and no printed reply in *Nature* to the letter of 1892. Which method Rayleigh used first is not decided, and the notebooks are gone. The prints of Harcourt and of Lupton on the method were not opened.
+- **The two nitrogens.** No weight of nitrogen obtained with ammonia was found in the prints read, and no printed reply to the letter of 1892 in a search of *Nature* to January 1893. Which method Rayleigh used first is not decided, and the notebooks are gone. The prints of Harcourt and of Lupton on the method were not opened.
 - **The weights of 1894.** The paper does not list its four chemical ways, and it computes no standard deviation. The fillings of the summer are printed without a year.
 - **The joint work.** It is not decided whether Rayleigh agreed to Ramsay's trial, or who first suggested Cavendish. Dewar's letters to *The Times* and the newspaper's report of December were not opened.
-- **The separations.** No uncertainty is stated for the runs through pipes or for the densities. One weight in Ramsay's table and one mean of the magnesium weighings do not agree with their data.
-- **The sound of argon.** The print does not show which density of air was used, which inputs belong to the run of December, or how the figure 1·648 for a mixture was found. The draft of the passage on the ratio that was toned down was not found.
+- **The separations.** No uncertainty is stated for the runs through pipes or for the densities of argon. One weight in Ramsay's table and one mean of the magnesium weighings do not agree with their data.
+- **The sound of argon.** The print does not show which density of air was used, which inputs belong to the run of December, or how the figure 1·648 for a mixture was found. The biography does not print the draft on the ratio that was toned down.
 - **Argon and the table.** Ramsay's letter to Mendeleev was not seen, and the date printed for it cannot be right. The source of Mendeleev's density of 18·8 is not stated. The Russian print of the address of March 1895 and the French summary of 1898 were not opened.
-- **The companions.** The printed ratios 1·863 and 1·632 for helium, two helium densities and two neon densities do not follow from their data. No ratio of specific heats for xenon was found. Palmieri's note and Schuster's letter were not opened.
+- **The companions.** The printed ratios 1·863 and 1·632 for helium, three helium densities and two neon densities do not follow from their data. No ratio of specific heats for xenon was found. Palmieri's note and Schuster's letter were not opened.
 - **The limit and the emanation.** Neither memoir of §32.8 states an uncertainty for its values. The paper on niton does not say which density of xenon gave its figure of 577.
 
 ## Problems
@@ -1666,7 +1869,7 @@ Each problem states its data and assumptions. Where a problem takes values from 
 
 [^324-3]: Type D. Rayleigh to Dewar, Terling, 5 December 1894, and Dewar to Rayleigh, Royal Institution, 6 December 1894, both in Strutt 1924, [p. 213](https://archive.org/details/lifeofjohnwillia0000thir/page/n232/mode/1up).
 
-[^324-4]: Type D for the text of the report as reprinted, type R for the account of the quarrel. The report of *The Times* of 7 December 1894 as reprinted, “here slightly abbreviated”, by Strutt, [pp. 213–215](https://archive.org/details/lifeofjohnwillia0000thir/page/n232/mode/1up) ; the account of the quarrel and its end is Strutt's, p. 215. The newspaper itself was not opened.
+[^324-4]: Type D for the text of the report as reprinted, type R for the account of the quarrel. The report of *The Times* of 7 December 1894 as reprinted, “here slightly abbreviated”, by Strutt, [pp. 213–215](https://archive.org/details/lifeofjohnwillia0000thir/page/n232/mode/1up); the account of the quarrel and its end is Strutt's, p. 215. The newspaper itself was not opened.
 
 [^324-5]: Type D. Lord Rayleigh and W. Ramsay, “Argon, a New Constituent of the Atmosphere”, [*Phil. Trans.* A 186](https://archive.org/details/philtrans03853788) (1895), pp. 187–241; addenda on pp. 237–241.
 

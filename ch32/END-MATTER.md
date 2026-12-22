@@ -28,10 +28,10 @@ A letter can change its meaning from one section to another. The symbols of the 
 
 | Symbols | Meaning in this section |
 |---|---|
-| $\delta$, $D$, $a$ | $W'/W_N-1$; density of the unknown gas in units of chemical nitrogen; its share by volume. |
-| $n$, $M_N$, $M_x$, $p$, $V$, $T$, $R$ | Moles in one filling; molecular weights of nitrogen and of the unknown gas; pressure, volume, temperature and gas constant. |
-| $b$, $d(b)$, $d_x$, $d_N$, $d_s$ | Share of nitrogen left in a residue; its density; densities of the pure gas, of chemical nitrogen and of an impure sample (oxygen = 16). |
-| $r$, $r_0$, $k$, $V_{\rm air}$ | Residue after sparking and its part independent of the air taken (cm³); residue for each unit of air; volume of air (cm³). |
+| $\delta$, $D$, $a$ | $W'/W_N-1$; density of the unknown gas in units of chemical nitrogen; its share by volume. All are pure numbers. |
+| $n$, $M_N$, $M_x$, $p$, $V$, $T$, $R$ | Moles in one filling (mol); molecular weights of nitrogen and of the unknown gas (oxygen $\mathrm{O_2}=32$); pressure, volume, absolute temperature and gas constant. |
+| $b$, $d(b)$, $d_x$, $d_N$, $d_s$ | Share of nitrogen left in a residue; its density; densities of the pure gas, of chemical nitrogen and of an impure sample (pure numbers, oxygen = 16). |
+| $r$, $r_0$, $k$, $V_{\rm air}$ | Residue after sparking and its part independent of the air taken (cm³); residue for each unit of air (pure number); volume of air (cm³). |
 
 ### §32.4
 
@@ -49,50 +49,58 @@ A letter can change its meaning from one section to another. The symbols of the 
 
 | Symbols | Meaning in this section |
 |---|---|
-| $\gamma$, $\gamma'$, $\gamma_{\rm air}$, $l$, $l'$, $d$, $d'$, $T$, $T'$ | Ratios of specific heats; half wavelengths (mm); densities (oxygen = 16); absolute temperatures, the prime for the gas under test. |
-| $\delta\gamma'$, $\delta\gamma_{\rm air}$, $\delta l$, $\delta l'$, $\delta d$, $\delta d'$, $\delta T$, $\delta T'$ | Small errors of those quantities. |
-| $\beta$, $K$, $H$, $f$, $x$, $x_i$, $\gamma_i$ | Share of heat that goes to translation; in the quoted relation, energy of translation and whole kinetic energy; squared terms of the energy; share of rigid pairs; share and ratio of kind $i$. |
-| $C_V$, $C_p$, $R$ | Molar heat capacities. $R$ is the gas constant, except in subsection 9, where it is $pv/T$ of the thermometer bulb, as in the paper. |
-| $s_l$, $s_{l'}$, $p$, $v$ | Standard deviations of the readings (mm); pressure and volume of the bulb. |
+| $\gamma$, $\gamma'$, $\gamma_{\rm air}$, $l$, $l'$, $d$, $d'$, $T$, $T'$ | Ratios of specific heats (pure numbers); half wavelengths (mm); densities (pure numbers, oxygen = 16); absolute temperatures (K). The prime marks the gas under test. |
+| $\delta\gamma'$, $\delta\gamma_{\rm air}$, $\delta l$, $\delta l'$, $\delta d$, $\delta d'$, $\delta T$, $\delta T'$ | Small errors of those quantities, in the same units. |
+| $\beta$, $K$, $H$, $f$, $x$, $x_i$, $\gamma_i$ | Share of heat that goes to translation; in the quoted relation, energy of translation and whole kinetic energy (J); number of squared terms of the energy; share of molecules that are rigid pairs; share and ratio of kind $i$. |
+| $C_V$, $C_p$, $R$ | Molar heat capacities and gas constant (J/(mol K)). In subsection 9, $R$ is $pv/T$ of the thermometer bulb, as in the paper, and its value depends on the filling. |
+| $s_l$, $s_{l'}$, $p$, $v$ | Standard deviations of the readings (mm); pressure of the bulb (mm of mercury) and its relative volume (pure number). |
 
 ### §32.6
 
 | Symbols | Meaning in this section |
 |---|---|
-| $\rho$, $\rho_{\rm O_2}$, $d$, $M$, $A$, $z$, $N$, $V$, $m$, $m_{\rm O_2}$ | Densities of the gas and of oxygen; density with oxygen 16; molecular and atomic weight; atoms in a molecule; number of molecules in the volume; masses of one molecule. |
+| $\rho$, $\rho_{\rm O_2}$, $d$ | Densities of the gas and of oxygen at one temperature and pressure (g/l); density on the scale with oxygen 16 (pure number). |
+| $M$, $A$, $z$ | Molecular and atomic weight (scale $\mathrm{O_2}=32$); atoms in a molecule. |
+| $N$, $V$, $m$, $m_{\rm O_2}$ | Number of molecules in the volume $V$; mass of one molecule of the gas and of oxygen (kg). |
 | $x_i$, $M_i$, $x$, $w$ | Share of kind $i$ and its molecular weight; share of molecules that are pairs; share of $\mathrm{N_2}$ molecules in a gas of $\mathrm{N_3}$. |
-| $\gamma$, $C_V$, $R$ | Ratio of specific heats; molar heat capacity; gas constant. |
+| $\gamma$, $C_V$, $R$ | Ratio of specific heats (pure number); molar heat capacity and gas constant (J/(mol K)). |
 
 ### §32.7
 
 | Symbols | Meaning in this section |
 |---|---|
-| $m$, $V$, $p$, $T$, $T'$, $\rho$, $\rho_{\rm O_2}$, $d$, $\delta m$, $\delta d$ | Data of a weighing and the densities that follow; errors. |
-| $l$, $l'$, $d'$, $d_{\rm air}$, $\gamma$, $\gamma'$, $\gamma_{\rm air}$ | Half wavelengths (mm), densities and ratios of specific heats. |
-| $c_v$, $c_{\rm int}$, $c_i$, $k_{\rm B}$, $R$, $n$ | Molar heat capacity and its internal part; capacity of constituent $i$; Boltzmann's and the gas constant; amount of gas. |
-| $a$, $a_i$, $a_{\rm Ne}$, $d_{\rm Ar}$, $d_{\rm Kr}$, $d_{\rm Ne}$, $A$, $A_{\rm He}$, $A_{\rm Ar}$, $A_{\rm new}$, $d_{\rm new}$, $z$ | Shares of constituents; densities; atomic weights, and density, of the element looked for; atoms in a molecule. |
-| $\delta$ | Shortfall of a measured ratio below $5/3$. |
+| $m$, $V$, $p$, $T$, $T'$ | Mass of gas in a globe or bulb (g); its volume (cm³); pressure (mm of mercury); absolute temperature (K), the prime for the gas under test. |
+| $\rho$, $\rho_{\rm O_2}$, $d$, $\delta m$, $\delta d$ | Mass of a liter of the gas and of oxygen at 0° and 760 mm (g/l); density with oxygen 16 (pure number); errors of $m$ (g) and of $d$. |
+| $l$, $l'$, $d'$, $d_{\rm air}$, $\gamma$, $\gamma'$, $\gamma_{\rm air}$ | Half wavelengths in air and in the gas (mm); densities and ratios of specific heats (pure numbers). |
+| $c_v$, $c_{\rm int}$, $c_i$, $R$, $k_{\rm B}$, $n$ | Molar heat capacity, its internal part and that of constituent $i$, and gas constant (J/(mol K)); Boltzmann's constant (J/K); amount of gas (mol). |
+| $a$, $a_i$, $a_{\rm Ne}$, $d_{\rm Ar}$, $d_{\rm Kr}$, $d_{\rm Ne}$ | Shares of constituents by volume; densities (pure numbers). |
+| $A$, $A_{\rm He}$, $A_{\rm Ar}$, $A_{\rm new}$, $d_{\rm new}$, $z$ | Atomic weights (scale $\mathrm{O_2}=32$); those of helium, argon and the element looked for, and its density; atoms in a molecule. |
+| $\delta$ | Shortfall of a measured ratio below $5/3$ (pure number). |
 
 ### §32.8
 
 | Symbols | Meaning in this section |
 |---|---|
-| $M$, $M_1$, $M_2$, $M_{\rm atm}$, $\rho$, $\rho_1$, $\rho_2$, $\rho_{\mathrm{O_2}}$ | Molecular weights (of two gases; from densities at one atmosphere) and densities. |
-| $B$, $B_2$, $C_3$, $PV$, $\alpha$, $\kappa_p$, $\kappa_{p,\mathrm O}$, $\kappa_{p,1}$, $\kappa_{p,2}$ | Ratio of $pv$ at half an atmosphere to $pv$ at one; virial coefficients; $pv$ at vanishing pressure; coefficient of pressure (printed $\alpha$), also for oxygen and for two gases. |
-| $p$, $v$, $V_m$, $T$, $R$ | Pressure, volume of a fixed mass, molar volume, temperature, gas constant. |
+| $M$, $M_1$, $M_2$, $M_{\rm atm}$ | Molecular or molar mass (g/mol, scale $\mathrm{O_2}=32$), of two gases, and from densities at one atmosphere. |
+| $\rho$, $\rho_1$, $\rho_2$, $\rho_{\mathrm{O_2}}$ | Densities (g/l). |
+| $B$, $PV$ | Ratio of $pv$ at half an atmosphere to $pv$ at one (pure number); value of $pv$ at vanishing pressure. |
+| $\alpha$, $\kappa_p$, $\kappa_{p,\mathrm O}$, $\kappa_{p,1}$, $\kappa_{p,2}$ | Coefficient of pressure (per atmosphere; printed $\alpha$), also for oxygen and for two gases. |
+| $B_2$, $C_3$ | Second and third virial coefficients (volume per mole; volume squared per mole squared). |
+| $p$, $v$, $V_m$, $T$, $R$ | Pressure (atm in the formulas with $\kappa_p$), volume of a fixed mass, molar volume, absolute temperature (K), gas constant. |
 | $P_1$, $P_2$, $V_1$, $V_3$, $V_4$, $V_5$, $V_4'$, $V_5'$ | Two defined pressures; volumes of the compression apparatus (cm³). |
-| $\pi$, $v$, $\theta$, $\theta_0$ | Pressure, volume and temperature divided by their critical values; that temperature at the ice point. |
-| $w$, $V$, $\Delta p$, $u_{\rm a}$, $u_{\rm g}$, $u_{\rm v}$, $u_{\rm He}$ | Weight of niton (ng) and its volume at 0° and 760 mm; change of pressure in the balance case (mm); four corrections (ng). |
+| $\pi$, $v$, $\theta$, $\theta_0$ | Pressure, volume and temperature divided by their critical values; that temperature at the ice point (pure numbers). |
+| $w$, $V$ | Weight of niton (ng) and its volume at 0° and 760 mm (mm³). |
+| $\Delta p$, $u_{\rm a}$, $u_{\rm g}$, $u_{\rm v}$, $u_{\rm He}$ | Change of pressure in the balance case (mm of mercury); four corrections (ng). |
 
 ## Not found
 
-- **The two nitrogens.** No weight of nitrogen obtained with ammonia was found in the prints read, and no printed reply in *Nature* to the letter of 1892. Which method Rayleigh used first is not decided, and the notebooks are gone. The prints of Harcourt and of Lupton on the method were not opened.
+- **The two nitrogens.** No weight of nitrogen obtained with ammonia was found in the prints read, and no printed reply to the letter of 1892 in a search of *Nature* to January 1893. Which method Rayleigh used first is not decided, and the notebooks are gone. The prints of Harcourt and of Lupton on the method were not opened.
 - **The weights of 1894.** The paper does not list its four chemical ways, and it computes no standard deviation. The fillings of the summer are printed without a year.
 - **The joint work.** It is not decided whether Rayleigh agreed to Ramsay's trial, or who first suggested Cavendish. Dewar's letters to *The Times* and the newspaper's report of December were not opened.
-- **The separations.** No uncertainty is stated for the runs through pipes or for the densities. One weight in Ramsay's table and one mean of the magnesium weighings do not agree with their data.
-- **The sound of argon.** The print does not show which density of air was used, which inputs belong to the run of December, or how the figure 1·648 for a mixture was found. The draft of the passage on the ratio that was toned down was not found.
+- **The separations.** No uncertainty is stated for the runs through pipes or for the densities of argon. One weight in Ramsay's table and one mean of the magnesium weighings do not agree with their data.
+- **The sound of argon.** The print does not show which density of air was used, which inputs belong to the run of December, or how the figure 1·648 for a mixture was found. The biography does not print the draft on the ratio that was toned down.
 - **Argon and the table.** Ramsay's letter to Mendeleev was not seen, and the date printed for it cannot be right. The source of Mendeleev's density of 18·8 is not stated. The Russian print of the address of March 1895 and the French summary of 1898 were not opened.
-- **The companions.** The printed ratios 1·863 and 1·632 for helium, two helium densities and two neon densities do not follow from their data. No ratio of specific heats for xenon was found. Palmieri's note and Schuster's letter were not opened.
+- **The companions.** The printed ratios 1·863 and 1·632 for helium, three helium densities and two neon densities do not follow from their data. No ratio of specific heats for xenon was found. Palmieri's note and Schuster's letter were not opened.
 - **The limit and the emanation.** Neither memoir of §32.8 states an uncertainty for its values. The paper on niton does not say which density of xenon gave its figure of 577.
 
 ## Problems
