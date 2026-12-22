@@ -20,6 +20,8 @@
 - "The maximum statement" (p. 398) is right for a step curve; see the urn computation.
 
 ### Chain of R17
+
+Label: model of the time (assumption A, stated by Boltzmann as unprovable).
 1. Assumption A (p. 392): improbable state at the start and still now. 2. Separated subsystem starts improbable and moves to probable (p. 392). 3. No direction without A (p. 393). 4. Probability applicability is an assumption, not a theorem (pp. 393-394). 5. Fluctuation picture as second choice (pp. 395-396). 6. Order of limits removes Poincaré (p. 398).
 - Gaps: no derivation of the collision assumption from A; no proof that time averages equal volume measure.
 

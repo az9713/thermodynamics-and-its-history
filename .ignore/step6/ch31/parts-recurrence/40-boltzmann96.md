@@ -23,7 +23,7 @@
 | input (as printed) | value | page | check |
 |---|---|---|---|
 | vessel | 1 ccm of air at ordinary density | 782 | |
-| molecules n | "eine Trillion" = 10^18 | 782 | German long scale; confirmed twice by b and by a. The later value near 2.7 x 10^19 per cm^3 is a later witness (REC), not his |
+| molecules n | "eine Trillion" = 10^18 | 782 | German long scale; confirmed twice by b and by a. The later value near 2.7 x 10^19 per cm^3 is later (from memory, not checked), not his |
 | initial speed, each | 500 m per second | 782 | |
 | mean distance of neighbours | about 10^-6 cm | 782 | (10^-18 cm^3)^(1/3) = 10^-6 cm: agrees |
 | position cell | cube of side 10^-7 cm around each centre | 782 | |
@@ -49,6 +49,8 @@ N = (4 pi)^(n-1) * int_0^a v_1^2 dv_1 int_0^sqrt(a^2 - v_1^2) v_2^2 dv_2 ... int
 - It counts cells, not their probabilities.
 
 ### Chain of R16
+
+Label: model of the time (probability theorem plus assumed present state); the recurrence time is an approximation (order of the digit count, velocity cells only).
 1. Recurrence is granted (p. 773, p. 775). 2. H-curve: finite n gives rare humps, so recurrence and "H nearly always near its minimum" agree (pp. 774-775). 3. Most equally possible states are Maxwellian (pp. 775-776): this is the probability model, taken from the 1877-78 counting, not proved here. 4. Recurrence period far beyond observation (pp. 777, 782-783). 5. Second law = probability theorem plus the assumption of a present improbable state (pp. 779-780).
 - Gaps: no proof that the fraction of time spent at a state equals its counting probability (ergodic question); no proof of the shape of the H-curve from the equations of motion.
 - Step 5 row R16: confirmed. Addition: the estimate covers velocity cells only.

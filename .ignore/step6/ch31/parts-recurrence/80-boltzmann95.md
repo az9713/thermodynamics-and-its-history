@@ -18,15 +18,19 @@
 - This is a proof of the hump behaviour for independent dice, not for a gas. The dice model has no dynamics: independence of the throws is its probability model.
 
 ### Chain of R14
+
+Label: model of the time (H-curve for a gas: asserted, not proved); the dice computation is exact for independent throws.
 1. Reversibility gives, from the equations alone: for each history with falling H there is one with rising H. So no proof of monotonic fall from dynamics (p. 414). 2. A probability rule on initial states (haphazard, later the collision condition A, Nature 52 p. 221) is needed. 3. H-curve shape: asserted; shown only on the dice model. 4. Conclusion: from a high value, H very probably falls in both time directions.
 - What follows from reversibility alone: time symmetry of the set of histories; nothing about which direction is probable.
 - What needs a probability model: that H is near its minimum for most of the time; that summits are rare and rarer with height; that a given high value is usually near a top.
 - Gap: no proof for the gas. Time averages and probability are identified without proof.
 
 ### Chain of R15
+
+Label: model of the time (hypothesis with no computation and no test).
 1. The whole universe is and stays in equilibrium (assumption). 2. In a large enough universe some small part is in any state with probability as near to certain as one likes. 3. Our world is such a part. 4. It returns toward equilibrium; other parts deviate later. 5. H-curve summits are "the worlds where visible motion and life exist". Status in his words: "an idea", "If this assumption were correct".
 - Gap: no computation; no argument why an observer's world is as large as ours.
 
 ### Step 5 rows
 - R14 MISQUOTE: the row gives "extremely improbable, but never absolutely impossible" as said of the higher summits of the H-curve. The image (p. 415) says it of the dice event A = 2n (points B of the P-curve). For H the words are "not mathematically impossible, but only very improbable" (p. 414).
-- R15: confirmed.
+- R15: content confirmed (Nature 51 p. 415). The words "Repeated in P11 § 1" are wrong: the fluctuation picture is in § 4 (pp. 395-396); § 1 states assumption A; Schuetz is not named in 1897. Gastheorie II § 90 not opened in this task.

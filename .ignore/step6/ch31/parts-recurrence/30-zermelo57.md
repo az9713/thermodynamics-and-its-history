@@ -35,8 +35,10 @@
 - p. 494: without restriction of the initial states, neither the second law nor the Maxwell-Boltzmann distribution as final state can be derived. Detailed examination of Boltzmann's and Lorentz's derivations is left aside for the present.
 
 ### Own check of the proof
+
+Label: exact theorem (forces from position only, bounded coordinates and velocities for the whole region), up to sets of measure 0; gaps as listed.
 - Sound: the volume argument. mu(G_tau) = mu(G_0) and G_tau is inside G_0, so mu(G_0 minus G_tau) = 0; hence the states of g_0 that are not in G_tau have measure 0.
-- Gap 1: "no region of finite extension" is not the same as measure 0. A set can contain no region and still have positive measure. Measure theory that closes this is later (Lebesgue 1902, REC).
+- Gap 1: "no region of finite extension" is not the same as measure 0. A set can contain no region and still have positive measure. Measure theory that closes this is Lebesgue's later theory (from memory, not checked).
 - Gap 2: the step "the returning states are everywhere dense and open, hence they fill g_0" does not follow from density alone: an open dense set need not have full measure. The volume statement above is what carries the result.
 - Gap 3: "return infinitely often" needs a countable union of the exceptional sets (one for each tau); the paper does not state countable additivity.
 - Hypothesis used: forces depend on position only; bounded coordinates and velocities for every state of the region; volume conservation. No assumption on collisions, no probability model, no time estimate.

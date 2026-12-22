@@ -1,6 +1,8 @@
 ## Modern derivations (not Boltzmann's, not Poincaré's)
 
 ### Recurrence theorem, modern form
+
+Label: exact theorem (finite measure, measure-preserving map); modern, not from the sources.
 Theorem. Let (X, mu) be a measure space with mu(X) finite. Let T: X -> X be measurable with mu(T^-1 A) = mu(A) for each measurable A. Then almost every point of A returns to A infinitely often.
 
 Proof.
@@ -19,10 +21,12 @@ Limits.
 - The theorem gives no time of return.
 - "Almost every" permits exceptions of measure 0. It does not permit a statement about one given state.
 - Hard walls and hard spheres give a motion that is not smooth. The measure-preservation of that motion needs its own proof. It is not given here.
-- The mean return time 1/mu(A) (ergodic case) is Kac's later result: REC, not opened.
+- The mean return time 1/mu(A) (ergodic case) is a later result, ascribed to Kac (from memory, not checked).
 
 ### A finite model for the H-curve: the Ehrenfest urn
-This model is P. and T. Ehrenfest's, 1907 (date REC, paper not opened). Boltzmann did not have it. The computation is the agent's (script urn.py).
+
+Label: later model (1907); exact results for the model only, no statement about a gas.
+This model is P. and T. Ehrenfest's, 1907 (year as given in the task file; paper not opened). Boltzmann did not have it. The computation is the agent's (script urn.py).
 
 Model. N balls are in two urns. At each step one ball, chosen with equal chance 1/N, moves to the other urn. The state k is the number of balls in urn 1. P(k -> k-1) = k/N, P(k -> k+1) = (N-k)/N. Take as analogue of H the quantity H(k) = -ln C(N,k).
 
@@ -96,7 +100,7 @@ None in these texts.
 3. Step 5 R6: "Objections: ... Culverwell and Burbury": Burbury defended the theorem and did not object to it.
 4. Step 5 Poincaré R1: Theorem I says that SOME trajectories cross a region infinitely often. "Almost all" comes from the corollary (probability zero, pp. 71-72). "Return near to themselves" for almost all states needs one more step (countable base). Access is now IMG, not C.
 5. Step 5 Zermelo R1: too strong. Zermelo's conclusion is that no function increases for ALL initial states of any region, with bounded coordinates and velocities and forces that depend on position only. He grants exceptional states with lasting change (1896a p. 492).
-6. Step 5 R16, R17: confirmed. R16 addition: the time estimate covers velocity cells only. R15: confirmed.
+6. Step 5 R16, R17: confirmed. R16 addition: the time estimate covers velocity cells only. R15: content confirmed, but "Repeated in P11 § 1" is wrong; the fluctuation picture is in § 4 (pp. 395-396), where Schuetz is not named.
 7. Burbury's letter on p. 78 of Nature 51, recorded as not found, is found (issue of 22 November 1894, IMG). It states "condition A". The letter at pp. 175-176, which step 5 assigns to Burbury, is Burbury's.
 8. Chapter entry: "NO: Poincaré 1890" is out of date (IMG). "OCR (Boltzmann 1895 to 1897; Zermelo 1896)" is now IMG.
 9. Chapter entry: the exchange in Nature begins in vol. 50 (Culverwell, 25 October 1894).

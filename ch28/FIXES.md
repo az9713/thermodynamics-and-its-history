@@ -88,3 +88,20 @@ All six blocking items were confirmed and repaired. The head of the review count
 | N3 | Done. | "Not found", first entry, with Knott p. 214 and Chapter 24, §24.1. |
 
 Checks after B1: `ep281_reversal.py`, `ep282_gravity.py`, `ep283_paths.py`, `ep284_counts.py`, `solutions.py` and `chapter_checks.py` on a preview pass. All heading and equation anchors of `add_figures.py` are present in the preview.
+
+## Review B2 (§§28.5 to 28.7)
+
+No blocking item. All eight non-blocking items were checked and applied.
+
+| Item | Decision | Repair or remark |
+|---|---|---|
+| 28.5, 1 | Done. p. 404 gives the product of six as the reason. | The slip rule is for equal velocity volumes. |
+| 28.5, 2 | Done. Title checked on p. 403. | "the thermal equilibrium of gases". |
+| 28.5, 3 | Done. | Opening sentence on the rows. |
+| 28.5, 4 | Done. p. 393 prints 3.4535, 0.0599, 0.0304. | Sentence added after the list of occupations. |
+| 28.6, 1 | Done. | §28.6 opens on the comparison with heat. The notice of 4 April 1878 stays in note [^286-1]. |
+| 28.7, 1 | Done. §28.8 cites no document that calls Maxwell's paper a reply. | Last sentence of §28.7. |
+| 28.7, 2 | Done. The nomination text rests on the review. | "for membership of the Berlin Academy"; "one agreement". |
+| 28.7, 3 | Done. p. 356 reads "nach der von einem von uns früher angegebenen Methode", with a note citing Kundt's two papers. | The method is named as Kundt's. |
+
+Checks after B2 (28.5 to 28.7): `ep285_optimizer.py`, `ep286_measure.py`, `ep287_mercury.py`, `solutions.py` and `chapter_checks.py` on a preview pass.

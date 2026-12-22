@@ -20,7 +20,7 @@ Page images: `sim_nature-uk_<date>_<vol>_<no>` on archive.org (full weekly issue
 | N12 | 28 Feb 1895, 51, 413-415 | L. Boltzmann | Imperial University of Vienna (no day) | On Certain Questions of the Theory of Gases | N1, N2 and others | 1895-02-28, p4-6 |
 | N13 | 18 Apr 1895, 51, 581 | Culverwell | Dublin, March 6 | Professor Boltzmann's Letter on the Kinetic Theory of Gases | N12 | 1895-04-18, p4 |
 | N14 | 18 Apr 1895, 51, 581 | Boltzmann | Paris, April 6 | (same) | N13 | same |
-| N15 | 9 May 1895, 52, 29-30 | Bryan | Cambridge (dateline not read) | The Assumptions in Boltzmann's Minimum Theorem | N13 | 1895-05-09, p4-5 |
+| N15 | 9 May 1895, 52, 29-30 | Bryan | no dateline | The Assumptions in Boltzmann's Minimum Theorem | N13 | 1895-05-09, p4-5 |
 | N16 | 30 May 1895, 52, 104-105 | Burbury | none | Boltzmann's Minimum Function | N13, N15 | 1895-05-30, p7-8 |
 | N17 | 13 Jun 1895, 52, 149 | Culverwell | Dublin, June 1 | Boltzmann's Minimum Theorem | N16 | 1895-06-13, p4 |
 | N18 | 4 Jul 1895, 52, 221 | Boltzmann | 9 Tuerkenstrasse, Vienna, June 20 | On the Minimum Theorem in the Theory of Gases | N16 | 1895-07-04, p4 |

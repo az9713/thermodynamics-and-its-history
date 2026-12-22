@@ -24,6 +24,7 @@
 7. The exchange starts in vol. 50. Bryan is missing from the chapter persons. The fluctuation universe is missing from main result 2.
 8. "Only probable" is not new in 1895-1897: Boltzmann cites his own papers of 1877-1878.
 9. Poincaré's proof needs closed balls in the nested step (agent's repair).
+10. R15: the 1897 repeat of the fluctuation picture is in § 4, not § 1.
 
 **Ties.** Proved: Boltzmann with Culverwell and Burbury (print), Bryan (conversations at Oxford 1894), Schuetz (assistant), Zermelo (print). Zermelo-Planck: secondary source only.
 

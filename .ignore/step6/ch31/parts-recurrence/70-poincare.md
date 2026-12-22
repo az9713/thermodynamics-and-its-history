@@ -18,6 +18,8 @@ Exact hypotheses: n = 3 (in this statement); autonomous equations; volume invari
 Exact conclusion: SOME trajectories from r_0 cross r_0 infinitely often. No time is given.
 
 ### Proof (pp. 69-70) and own check
+
+Label: Theorem I is an exact theorem (autonomous equations, invariant volume, bounded motion, region of positive volume); the conclusion is for some trajectories, with no time.
 1. Images r_0, r_1, ..., r_n of r_0 at times 0, tau, ..., n tau all have volume v and lie in R. If n > V/v, two overlap; pulling back, r_0 and r_(q-p) overlap. Sound.
 2. If no point lay in more than k - 1 of the images, their union would exceed nv/(k-1); so for n > (k-1)V/v some k images overlap. Sound.
 3. Nested parts s_0', s_0'', ... of r_0 whose later images return to r_0; "Il y aura alors des points qui appartiendront à la fois aux régions r_0, s_0', s_0'', ... ad. inf."

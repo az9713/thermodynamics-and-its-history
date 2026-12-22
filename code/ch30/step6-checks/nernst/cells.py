@@ -32,6 +32,26 @@ assert sp.simplify(eq19 - ((lP1 - lP2) / 2 + v / (u + v) * (lp2 - lp1))) == 0
 # reversible work, electrodes reversible to the anion: t+ mole of 1:1 salt moved per faraday
 assert sp.simplify((u / (u + v)) * 2 - 2 * u / (u + v)) == 0
 
+# general valence: field, salt diffusivity, two-electrolyte integral, salt moved per faraday
+Dp, Dm, z, w, c, gc, gpsi = sp.symbols("Dp Dm z w c gc gpsi", positive=True)
+np_, nm_ = w, z                                   # nu+ z = nu- w
+Jp = -Dp * np_ * (gc + z * c * gpsi)
+Jm = -Dm * nm_ * (gc - w * c * gpsi)
+sol = sp.solve(z * Jp - w * Jm, gpsi)[0]
+assert sp.simplify(sol + (Dp - Dm) / (z * Dp + w * Dm) * gc / c) == 0
+assert sp.simplify(Jp.subs(gpsi, sol) / np_ + Dp * Dm * (z + w) / (z * Dp + w * Dm) * gc) == 0
+D1, D2, v_, x, C = sp.symbols("D1 D2 v x C", positive=True)
+dpsi = -(D1 - D2) / ((D1 - D2) * x + (D2 + v_) * C)          # d psi / d c1, c1 from C to 0
+F1 = -sp.log((D1 - D2) * x + (D2 + v_) * C)                   # antiderivative
+assert sp.simplify(sp.diff(F1, x) - dpsi) == 0
+step = F1.subs(x, 0) - F1.subs(x, C)
+assert abs(float((step - sp.log((D1 + v_) / (D2 + v_))).subs({D1: 7, D2: 2, v_: 3, C: 0.4}))) < 1e-12
+nup, num = sp.symbols("nup num", positive=True)
+tp = sp.Symbol("tp", positive=True)
+# per faraday, anion-reversible cell: cations crossing the junction = tp/z mole, salt = tp/(nup z)
+E_over = (tp / (nup * z)) * (nup + num)
+assert sp.simplify(E_over.subs({tp: u / (u + v), nup: 1, num: 1, z: 1}) - 2 * u / (u + v)) == 0
+
 # Tab. VI against the equal-concentration common-anion junction E = (RT/F) ln((u1+v)/(u2+v))
 # (formula is NOT in Nernst 1889; it follows from Planck 1890 / Henderson)
 RTF = 8.314462618 * 291.15 / 96485.33212
@@ -49,13 +69,23 @@ frac = ext / 0.0215                      # HCl|NaCl, HCl|LiCl: raised by the sam
 print(f"Planck conversion: HCl|KCl {ext:.4f}, factor {frac:.3f}, HCl|NaCl {0.0265*frac:.4f}, HCl|LiCl {0.0299*frac:.4f}")
 assert abs(0.0265 * frac - 0.035) < 2e-4 and abs(0.0299 * frac - 0.040) < 5e-4
 
-# Henderson mixture formula (later knowledge) : does 0.086 -> 0.098 n explain 0.0215 -> 0.0275 V?
-def henderson(c1, c2=0.1):
-    U1, V1, U2, V2 = 272 * c1, 54 * c1, 52 * c2, 54 * c2
+# Full cell HCl(c) | MCl(0.1), calomel electrodes, if HCl is as dissociated as the salts (Planck 1890, footnote 2):
+# E = junction - (RT/F) ln(0.1/c). Junction by the Henderson mixture formula (later knowledge), p.133 mobilities.
+def henderson(c1, uM, c2=0.1):
+    U1, V1, U2, V2 = 272 * c1, 54 * c1, uM * c2, 54 * c2
     return RTF * ((U1 - V1) - (U2 - V2)) / ((U1 + V1) - (U2 + V2)) * log((U1 + V1) / (U2 + V2))
-h = [henderson(c) for c in (0.086, 0.098, 0.100)]
-print("Henderson HCl|KCl 0.1: c=0.086 %.5f, 0.098 %.5f, 0.100 %.5f; 0.098/0.086 = %.3f; observed 0.0275/0.0215 = %.3f"
-      % (*h, h[1] / h[0], 0.0275 / 0.0215))
+full = lambda c, uM: henderson(c, uM) - RTF * log(0.1 / c)
+for name, uM, c, obs in (("KCl", 52, .086, .0215), ("KCl", 52, .098, .0275),
+                         ("NaCl", 32, .086, .0265), ("LiCl", 24, .086, .0299)):
+    E = full(c, uM)
+    print(f"HCl {c} | {name} 0.1: junction {henderson(c, uM):.4f}, full cell {E:.4f}, obs {obs:.4f}, obs-calc {obs-E:+.4f}")
+    assert abs(obs - E) < 0.0025
+print("Planck equal-concentration values, factor from 0.086 to 0.1 n (formula): "
+      + ", ".join(f"{(henderson(.1, u)) / full(.086, u):.3f}" for u in (52, 32, 24)))
+
+# combined cell p.168: part (3) with the equal-concentration observation 0.0276 (p.166, row 2)
+alt = 0.860e-4 * 291 * log(0.103 / 0.0091) + 0.0394 + 0.0276
+print(f"combined cell with 0.0276: {alt:.4f} V, {alt/0.118-1:+.1%} against 0.118")
 
 # Tab. II absolute values (not printed by Nernst): 0.860e-4*291*ln10*column III
 for name, col, obs in (("KCl,HCl", .688, .0357), ("KCl,HNO3", .719, .0378), ("KCl,HC9", .902, .0469)):

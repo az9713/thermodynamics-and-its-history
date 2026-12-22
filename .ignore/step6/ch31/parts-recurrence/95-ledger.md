@@ -73,7 +73,7 @@
 ### L31-R08
 - claim: Poincaré stated in 1889 that the increase of entropy and Hamiltonian least action cannot be reconciled.
 - class: content of a paper
-- source: H. Poincaré, "Sur les tentatives d'explication mécanique des principes de la Thermodynamique", Comptes rendus, vol. 108, no. 11, 1889, pp. 550-553; issue of 18 March 1889; first printing.
+- source: H. Poincaré, "Sur les tentatives d'explication mécanique des principes de la Thermodynamique", Comptes rendus, vol. 108, no. 11, 1889, pp. 550-553; séance of 18 March 1889 (heading of the number, leaf 1); first printing.
 - type: D
 - quote: "Nous devons donc conclure que les deux principes de l'augmentation de l'entropie et de la moindre action (entendu au sens hamiltonien) sont inconciliables."
 - translation: "We must therefore conclude that the two principles, the increase of entropy and least action (in Hamilton's sense), are irreconcilable." (translation by the agent)
@@ -125,8 +125,8 @@
 - class: content of a paper
 - source: E. Zermelo, "Ueber mechanische Erklärungen irreversibler Vorgänge", Annalen der Physik und Chemie, vol. 59, 1896, p. 794; dated Berlin, 15 September 1896; first printing.
 - type: D
-- quote: quote not obtained (paraphrase from the image).
-- translation: none.
+- quote: "Nur seine numerische Abschätzung (p. 782—784), der er einen einzelnen exceptionellen Anfangszustand, eine ganz bestimmte Combination der Molecüle zu Grunde legt, kann ich hier nicht für maassgebend halten; handelt es sich doch in der Praxis immer nur um den „physikalischen Zustand“, der durch sehr viel verschiedene Combinationen verwirklicht werden und darum auch sehr viel früher wiederkehren kann."
+- translation: "Only his numerical estimate (pp. 782-784), which he bases on one single exceptional initial state, one quite definite combination of the molecules, I cannot regard here as decisive; in practice it is always only a matter of the physical state, which is realised by very many different combinations and can therefore also return very much sooner." (translation by the agent)
 - edition opened: https://archive.org/details/sim_annalen-der-physik_1896_59_4 , leaf 123, IMG
 - limits: none.
 
@@ -160,6 +160,36 @@
 - edition opened: https://mathshistory.st-andrews.ac.uk/Biographies/Zermelo/ , SEC
 - limits: No primary document opened. Not a proof of the tie.
 
+### L31-R17
+- claim: Boltzmann and Culverwell disputed by name in Nature in 1895.
+- class: tie
+- source: Boltzmann, Nature, vol. 51, p. 415 (issue of 28 February 1895); E. P. Culverwell, "Professor Boltzmann's Letter on the Kinetic Theory of Gases", vol. 51, p. 581 (dated Dublin, March 6; issue of 18 April 1895).
+- type: D
+- quote: Boltzmann: "Mr. Culverwell is also wrong". Culverwell: "it is a little hard that Dr. Boltzmann should represent me as endeavouring to disprove his theorem when I expressly stated that while I did not know his proof, I supposed that it was all right."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-28_51_1322 , PDF page index 6; https://archive.org/details/sim_nature-uk_1895-04-18_51_1329 , PDF page index 4, IMG
+- limits: Boltzmann answers on the same page 581 (dated Paris, April 6). No private letter found.
+
+### L31-R18
+- claim: Boltzmann and Burbury answered each other by name in Nature in 1895.
+- class: tie
+- source: Boltzmann, Nature, vol. 51, p. 415; S. H. Burbury, "Boltzmann's Minimum Function", vol. 52, p. 104 (issue of 30 May 1895); Boltzmann, vol. 52, p. 221 (dated Vienna, June 20).
+- type: D
+- quote: Boltzmann, p. 415: "Hence Mr. Burbury is wrong, if he concedes that H increases in as many cases as it decreases". Burbury, p. 104: "or, as Herr Boltzmann would have us say, is more likely to be negative than positive." Boltzmann, p. 221: "The last remark made by Mr. Burbury points out, indeed, the weakest point of the demonstration of the H-theorem."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-05-30_52_1335 , PDF page index 7; the other two items as in L31-R03 and L31-R05, IMG
+- limits: No meeting found.
+
+### L31-R19
+- claim: Zermelo and Boltzmann answered each other by name in four papers of 1896 and 1897.
+- class: tie
+- source: Annalen der Physik und Chemie, vol. 57, p. 773 (Boltzmann) and vol. 59, p. 793 (Zermelo), titles of the two replies.
+- type: D
+- quote: "Entgegnung auf die wärmetheoretischen Betrachtungen des Hrn. E. Zermelo" (Boltzmann); "Ueber mechanische Erklärungen irreversibler Vorgänge. Eine Antwort auf Hrn. Boltzmann's „Entgegnung“" (Zermelo).
+- translation: "Reply to the considerations on the theory of heat of Mr. E. Zermelo"; "On mechanical explanations of irreversible processes. An answer to Mr. Boltzmann's 'Reply'" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_4 , leaf 184; https://archive.org/details/sim_annalen-der-physik_1896_59_4 , leaf 122, IMG
+- limits: No private letter searched.
+
 ## Episode proposals
 
 1. Oxford and the letters. Situation: discussion of Bryan's report on thermodynamics at the British Association, Oxford, 1894, with Boltzmann present (Bryan, Nature 51 p. 31); on 25 October Culverwell asks what the H-theorem proves (vol. 50 p. 617). Work: Burbury's condition A (vol. 51 p. 78), Boltzmann's H-curve and dice model (pp. 413-415). Consequence: 4 July 1895, Boltzmann names condition A as the weakest point (vol. 52 p. 221). The documents do not say that the Oxford talk caused Culverwell's letter.
@@ -172,7 +202,7 @@ Prologue for 2: Poincaré's note of 18 March 1889 and the theorem in Acta 13 (pp
 - Wissenschaftliche Abhandlungen, vol. 3 (reprint of Boltzmann): not opened.
 - Boltzmann's papers of 1877, 1878 and the lecture of 1886: not opened (chapter 28 covers 1877).
 - Watson's book, Culverwell's Phil. Mag. 1890 paper, Lorentz 1887, Gibbs p. 229, Helmholtz Berl. Ber.: not opened.
-- Ehrenfest 1907 and Kac 1947: not opened (dates REC).
+- Ehrenfest 1907 (year from the task file) and Kac: not opened.
 - No private letter between any pair was searched or found.
 - Schuetz: given name, dates, post: not established here (task lives).
 - Zermelo - Planck: no primary document.

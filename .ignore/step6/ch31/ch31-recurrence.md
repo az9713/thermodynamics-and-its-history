@@ -30,6 +30,7 @@ Result ids: D:Boltzmann:R14, R15, R16, R17. Access marks: IMG, OCR, REC, SEC, NO
 7. The exchange starts in vol. 50. Bryan is missing from the chapter persons. The fluctuation universe is missing from main result 2.
 8. "Only probable" is not new in 1895-1897: Boltzmann cites his own papers of 1877-1878.
 9. Poincaré's proof needs closed balls in the nested step (agent's repair).
+10. R15: the 1897 repeat of the fluctuation picture is in § 4, not § 1.
 
 **Ties.** Proved: Boltzmann with Culverwell and Burbury (print), Bryan (conversations at Oxford 1894), Schuetz (assistant), Zermelo (print). Zermelo-Planck: secondary source only.
 
@@ -40,7 +41,7 @@ Result ids: D:Boltzmann:R14, R15, R16, R17. Access marks: IMG, OCR, REC, SEC, NO
 ### Poincaré 1889: Head
 
 - Title: "Sur les tentatives d'explication mécanique des principes de la Thermodynamique. Note de M. H. Poincaré."
-- Comptes rendus hebdomadaires des séances de l'Académie des sciences, vol. 108, no. 11 (issue of 18 March 1889), pp. 550-553. The note ends at the top of p. 553 (Zermelo cites "550-552").
+- Comptes rendus hebdomadaires des séances de l'Académie des sciences, vol. 108, no. 11, séance of Monday 18 March 1889 (heading on the first page of the number, leaf 1), pp. 550-553. The note ends at the top of p. 553 (Zermelo cites "550-552").
 - Scan: https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1889-03-18_108_11 ; p. 550 = leaf 8, p. 553 = leaf 11 (tested on the images).
 
 ### Poincaré 1890: Head
@@ -190,7 +191,7 @@ Page images: `sim_nature-uk_<date>_<vol>_<no>` on archive.org (full weekly issue
 | N12 | 28 Feb 1895, 51, 413-415 | L. Boltzmann | Imperial University of Vienna (no day) | On Certain Questions of the Theory of Gases | N1, N2 and others | 1895-02-28, p4-6 |
 | N13 | 18 Apr 1895, 51, 581 | Culverwell | Dublin, March 6 | Professor Boltzmann's Letter on the Kinetic Theory of Gases | N12 | 1895-04-18, p4 |
 | N14 | 18 Apr 1895, 51, 581 | Boltzmann | Paris, April 6 | (same) | N13 | same |
-| N15 | 9 May 1895, 52, 29-30 | Bryan | Cambridge (dateline not read) | The Assumptions in Boltzmann's Minimum Theorem | N13 | 1895-05-09, p4-5 |
+| N15 | 9 May 1895, 52, 29-30 | Bryan | no dateline | The Assumptions in Boltzmann's Minimum Theorem | N13 | 1895-05-09, p4-5 |
 | N16 | 30 May 1895, 52, 104-105 | Burbury | none | Boltzmann's Minimum Function | N13, N15 | 1895-05-30, p7-8 |
 | N17 | 13 Jun 1895, 52, 149 | Culverwell | Dublin, June 1 | Boltzmann's Minimum Theorem | N16 | 1895-06-13, p4 |
 | N18 | 4 Jul 1895, 52, 221 | Boltzmann | 9 Tuerkenstrasse, Vienna, June 20 | On the Minimum Theorem in the Theory of Gases | N16 | 1895-07-04, p4 |
@@ -321,7 +322,7 @@ Exact conclusion: SOME trajectories from r_0 cross r_0 infinitely often. No time
 | input (as printed) | value | page | check |
 |---|---|---|---|
 | vessel | 1 ccm of air at ordinary density | 782 | |
-| molecules n | "eine Trillion" = 10^18 | 782 | German long scale; confirmed twice by b and by a. The later value near 2.7 x 10^19 per cm^3 is a later witness (REC), not his |
+| molecules n | "eine Trillion" = 10^18 | 782 | German long scale; confirmed twice by b and by a. The later value near 2.7 x 10^19 per cm^3 is later (from memory, not checked), not his |
 | initial speed, each | 500 m per second | 782 | |
 | mean distance of neighbours | about 10^-6 cm | 782 | (10^-18 cm^3)^(1/3) = 10^-6 cm: agrees |
 | position cell | cube of side 10^-7 cm around each centre | 782 | |
@@ -371,6 +372,8 @@ N = (4 pi)^(n-1) * int_0^a v_1^2 dv_1 int_0^sqrt(a^2 - v_1^2) v_2^2 dv_2 ... int
 
 ### Poincaré 1889: Own check: the sentence that the note does not prove
 
+Label: exact theorem, linear case (quadratic S and E near an equilibrium; S or E definite). The proof is the agent's; the claim is in the note.
+
 Write z = (p - p0, s - s0), E = (1/2) z^T A z, S = (1/2) z^T B z (A, B symmetric), dz/dt = J A z (J the antisymmetric symplectic matrix). Then dS/dt = z^T B J A z. Suppose it is positive for all z not equal to 0.
 - S definite (negative): V = -S is positive and dV/dt is negative definite, so dV/dt <= -cV with c > 0. Then every z(t) goes to 0, and exp(tJA) goes to the zero matrix. But det exp(tJA) = exp(t tr(JA)) = 1, because tr(JA) = 0 (J antisymmetric, A symmetric). Contradiction.
 - E definite: exp(tJA) keeps a definite form, so these matrices lie in a compact group. Then there are times t_k going to infinity with exp(t_k J A) going to the identity. So S(z(t_k)) goes to S(z(0)). But S increases strictly, so S(z(t_k)) >= S(z(1)) > S(z(0)) for t_k >= 1. Contradiction.
@@ -381,6 +384,8 @@ The statement holds. The second half is already a recurrence argument, in the li
 Poincaré printed in March 1889, more than a year before the Acta memoir, that entropy increase and Hamiltonian mechanics cannot both hold. Zermelo cites this note (1896, p. 486, footnote).
 
 ### Poincaré 1890: Proof (pp. 69-70) and own check
+
+Label: Theorem I is an exact theorem (autonomous equations, invariant volume, bounded motion, region of positive volume); the conclusion is for some trajectories, with no time.
 
 1. Images r_0, r_1, ..., r_n of r_0 at times 0, tau, ..., n tau all have volume v and lie in R. If n > V/v, two overlap; pulling back, r_0 and r_(q-p) overlap. Sound.
 2. If no point lay in more than k - 1 of the images, their union would exceed nv/(k-1); so for n > (k-1)V/v some k images overlap. Sound.
@@ -395,6 +400,8 @@ Poincaré printed in March 1889, more than a year before the Acta memoir, that e
 
 ### Boltzmann 1895: Chain of R14
 
+Label: model of the time (H-curve for a gas: asserted, not proved); the dice computation is exact for independent throws.
+
 1. Reversibility gives, from the equations alone: for each history with falling H there is one with rising H. So no proof of monotonic fall from dynamics (p. 414). 2. A probability rule on initial states (haphazard, later the collision condition A, Nature 52 p. 221) is needed. 3. H-curve shape: asserted; shown only on the dice model. 4. Conclusion: from a high value, H very probably falls in both time directions.
 - What follows from reversibility alone: time symmetry of the set of histories; nothing about which direction is probable.
 - What needs a probability model: that H is near its minimum for most of the time; that summits are rare and rarer with height; that a given high value is usually near a top.
@@ -402,13 +409,17 @@ Poincaré printed in March 1889, more than a year before the Acta memoir, that e
 
 ### Boltzmann 1895: Chain of R15
 
+Label: model of the time (hypothesis with no computation and no test).
+
 1. The whole universe is and stays in equilibrium (assumption). 2. In a large enough universe some small part is in any state with probability as near to certain as one likes. 3. Our world is such a part. 4. It returns toward equilibrium; other parts deviate later. 5. H-curve summits are "the worlds where visible motion and life exist". Status in his words: "an idea", "If this assumption were correct".
 - Gap: no computation; no argument why an observer's world is as large as ours.
 
 ### Zermelo 1896a: Own check of the proof
 
+Label: exact theorem (forces from position only, bounded coordinates and velocities for the whole region), up to sets of measure 0; gaps as listed.
+
 - Sound: the volume argument. mu(G_tau) = mu(G_0) and G_tau is inside G_0, so mu(G_0 minus G_tau) = 0; hence the states of g_0 that are not in G_tau have measure 0.
-- Gap 1: "no region of finite extension" is not the same as measure 0. A set can contain no region and still have positive measure. Measure theory that closes this is later (Lebesgue 1902, REC).
+- Gap 1: "no region of finite extension" is not the same as measure 0. A set can contain no region and still have positive measure. Measure theory that closes this is Lebesgue's later theory (from memory, not checked).
 - Gap 2: the step "the returning states are everywhere dense and open, hence they fill g_0" does not follow from density alone: an open dense set need not have full measure. The volume statement above is what carries the result.
 - Gap 3: "return infinitely often" needs a countable union of the exceptional sets (one for each tau); the paper does not state countable additivity.
 - Hypothesis used: forces depend on position only; bounded coordinates and velocities for every state of the region; volume conservation. No assumption on collisions, no probability model, no time estimate.
@@ -419,6 +430,8 @@ Poincaré printed in March 1889, more than a year before the Acta memoir, that e
 - It counts cells, not their probabilities.
 
 ### Boltzmann 1896: Chain of R16
+
+Label: model of the time (probability theorem plus assumed present state); the recurrence time is an approximation (order of the digit count, velocity cells only).
 
 1. Recurrence is granted (p. 773, p. 775). 2. H-curve: finite n gives rare humps, so recurrence and "H nearly always near its minimum" agree (pp. 774-775). 3. Most equally possible states are Maxwellian (pp. 775-776): this is the probability model, taken from the 1877-78 counting, not proved here. 4. Recurrence period far beyond observation (pp. 777, 782-783). 5. Second law = probability theorem plus the assumption of a present improbable state (pp. 779-780).
 - Gaps: no proof that the fraction of time spent at a state equals its counting probability (ergodic question); no proof of the shape of the H-curve from the equations of motion.
@@ -436,6 +449,8 @@ Poincaré printed in March 1889, more than a year before the Acta memoir, that e
 
 ### Boltzmann 1897: Chain of R17
 
+Label: model of the time (assumption A, stated by Boltzmann as unprovable).
+
 1. Assumption A (p. 392): improbable state at the start and still now. 2. Separated subsystem starts improbable and moves to probable (p. 392). 3. No direction without A (p. 393). 4. Probability applicability is an assumption, not a theorem (pp. 393-394). 5. Fluctuation picture as second choice (pp. 395-396). 6. Order of limits removes Poincaré (p. 398).
 - Gaps: no derivation of the collision assumption from A; no proof that time averages equal volume measure.
 
@@ -447,7 +462,7 @@ Poincaré printed in March 1889, more than a year before the Acta memoir, that e
 ### Boltzmann 1895: Step 5 rows
 
 - R14 MISQUOTE: the row gives "extremely improbable, but never absolutely impossible" as said of the higher summits of the H-curve. The image (p. 415) says it of the dice event A = 2n (points B of the P-curve). For H the words are "not mathematically impossible, but only very improbable" (p. 414).
-- R15: confirmed.
+- R15: content confirmed (Nature 51 p. 415). The words "Repeated in P11 § 1" are wrong: the fluctuation picture is in § 4 (pp. 395-396); § 1 states assumption A; Schuetz is not named in 1897. Gastheorie II § 90 not opened in this task.
 
 ### Zermelo 1896b: What Zermelo used of Poincaré
 
@@ -463,6 +478,8 @@ Poincaré printed in March 1889, more than a year before the Acta memoir, that e
 ## 5b. Modern derivations (not from the sources)
 
 ### Recurrence theorem, modern form
+
+Label: exact theorem (finite measure, measure-preserving map); modern, not from the sources.
 Theorem. Let (X, mu) be a measure space with mu(X) finite. Let T: X -> X be measurable with mu(T^-1 A) = mu(A) for each measurable A. Then almost every point of A returns to A infinitely often.
 
 Proof.
@@ -481,10 +498,12 @@ Limits.
 - The theorem gives no time of return.
 - "Almost every" permits exceptions of measure 0. It does not permit a statement about one given state.
 - Hard walls and hard spheres give a motion that is not smooth. The measure-preservation of that motion needs its own proof. It is not given here.
-- The mean return time 1/mu(A) (ergodic case) is Kac's later result: REC, not opened.
+- The mean return time 1/mu(A) (ergodic case) is a later result, ascribed to Kac (from memory, not checked).
 
 ### A finite model for the H-curve: the Ehrenfest urn
-This model is P. and T. Ehrenfest's, 1907 (date REC, paper not opened). Boltzmann did not have it. The computation is the agent's (script urn.py).
+
+Label: later model (1907); exact results for the model only, no statement about a gas.
+This model is P. and T. Ehrenfest's, 1907 (year as given in the task file; paper not opened). Boltzmann did not have it. The computation is the agent's (script urn.py).
 
 Model. N balls are in two urns. At each step one ball, chosen with equal chance 1/N, moves to the other urn. The state k is the number of balls in urn 1. P(k -> k-1) = k/N, P(k -> k+1) = (N-k)/N. Take as analogue of H the quantity H(k) = -ln C(N,k).
 
@@ -561,7 +580,7 @@ None in these texts.
 3. Step 5 R6: "Objections: ... Culverwell and Burbury": Burbury defended the theorem and did not object to it.
 4. Step 5 Poincaré R1: Theorem I says that SOME trajectories cross a region infinitely often. "Almost all" comes from the corollary (probability zero, pp. 71-72). "Return near to themselves" for almost all states needs one more step (countable base). Access is now IMG, not C.
 5. Step 5 Zermelo R1: too strong. Zermelo's conclusion is that no function increases for ALL initial states of any region, with bounded coordinates and velocities and forces that depend on position only. He grants exceptional states with lasting change (1896a p. 492).
-6. Step 5 R16, R17: confirmed. R16 addition: the time estimate covers velocity cells only. R15: confirmed.
+6. Step 5 R16, R17: confirmed. R16 addition: the time estimate covers velocity cells only. R15: content confirmed, but "Repeated in P11 § 1" is wrong; the fluctuation picture is in § 4 (pp. 395-396), where Schuetz is not named.
 7. Burbury's letter on p. 78 of Nature 51, recorded as not found, is found (issue of 22 November 1894, IMG). It states "condition A". The letter at pp. 175-176, which step 5 assigns to Burbury, is Burbury's.
 8. Chapter entry: "NO: Poincaré 1890" is out of date (IMG). "OCR (Boltzmann 1895 to 1897; Zermelo 1896)" is now IMG.
 9. Chapter entry: the exchange in Nature begins in vol. 50 (Culverwell, 25 October 1894).
@@ -645,7 +664,7 @@ None in these texts.
 ### L31-R08
 - claim: Poincaré stated in 1889 that the increase of entropy and Hamiltonian least action cannot be reconciled.
 - class: content of a paper
-- source: H. Poincaré, "Sur les tentatives d'explication mécanique des principes de la Thermodynamique", Comptes rendus, vol. 108, no. 11, 1889, pp. 550-553; issue of 18 March 1889; first printing.
+- source: H. Poincaré, "Sur les tentatives d'explication mécanique des principes de la Thermodynamique", Comptes rendus, vol. 108, no. 11, 1889, pp. 550-553; séance of 18 March 1889 (heading of the number, leaf 1); first printing.
 - type: D
 - quote: "Nous devons donc conclure que les deux principes de l'augmentation de l'entropie et de la moindre action (entendu au sens hamiltonien) sont inconciliables."
 - translation: "We must therefore conclude that the two principles, the increase of entropy and least action (in Hamilton's sense), are irreconcilable." (translation by the agent)
@@ -697,8 +716,8 @@ None in these texts.
 - class: content of a paper
 - source: E. Zermelo, "Ueber mechanische Erklärungen irreversibler Vorgänge", Annalen der Physik und Chemie, vol. 59, 1896, p. 794; dated Berlin, 15 September 1896; first printing.
 - type: D
-- quote: quote not obtained (paraphrase from the image).
-- translation: none.
+- quote: "Nur seine numerische Abschätzung (p. 782—784), der er einen einzelnen exceptionellen Anfangszustand, eine ganz bestimmte Combination der Molecüle zu Grunde legt, kann ich hier nicht für maassgebend halten; handelt es sich doch in der Praxis immer nur um den „physikalischen Zustand“, der durch sehr viel verschiedene Combinationen verwirklicht werden und darum auch sehr viel früher wiederkehren kann."
+- translation: "Only his numerical estimate (pp. 782-784), which he bases on one single exceptional initial state, one quite definite combination of the molecules, I cannot regard here as decisive; in practice it is always only a matter of the physical state, which is realised by very many different combinations and can therefore also return very much sooner." (translation by the agent)
 - edition opened: https://archive.org/details/sim_annalen-der-physik_1896_59_4 , leaf 123, IMG
 - limits: none.
 
@@ -732,6 +751,36 @@ None in these texts.
 - edition opened: https://mathshistory.st-andrews.ac.uk/Biographies/Zermelo/ , SEC
 - limits: No primary document opened. Not a proof of the tie.
 
+### L31-R17
+- claim: Boltzmann and Culverwell disputed by name in Nature in 1895.
+- class: tie
+- source: Boltzmann, Nature, vol. 51, p. 415 (issue of 28 February 1895); E. P. Culverwell, "Professor Boltzmann's Letter on the Kinetic Theory of Gases", vol. 51, p. 581 (dated Dublin, March 6; issue of 18 April 1895).
+- type: D
+- quote: Boltzmann: "Mr. Culverwell is also wrong". Culverwell: "it is a little hard that Dr. Boltzmann should represent me as endeavouring to disprove his theorem when I expressly stated that while I did not know his proof, I supposed that it was all right."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-28_51_1322 , PDF page index 6; https://archive.org/details/sim_nature-uk_1895-04-18_51_1329 , PDF page index 4, IMG
+- limits: Boltzmann answers on the same page 581 (dated Paris, April 6). No private letter found.
+
+### L31-R18
+- claim: Boltzmann and Burbury answered each other by name in Nature in 1895.
+- class: tie
+- source: Boltzmann, Nature, vol. 51, p. 415; S. H. Burbury, "Boltzmann's Minimum Function", vol. 52, p. 104 (issue of 30 May 1895); Boltzmann, vol. 52, p. 221 (dated Vienna, June 20).
+- type: D
+- quote: Boltzmann, p. 415: "Hence Mr. Burbury is wrong, if he concedes that H increases in as many cases as it decreases". Burbury, p. 104: "or, as Herr Boltzmann would have us say, is more likely to be negative than positive." Boltzmann, p. 221: "The last remark made by Mr. Burbury points out, indeed, the weakest point of the demonstration of the H-theorem."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-05-30_52_1335 , PDF page index 7; the other two items as in L31-R03 and L31-R05, IMG
+- limits: No meeting found.
+
+### L31-R19
+- claim: Zermelo and Boltzmann answered each other by name in four papers of 1896 and 1897.
+- class: tie
+- source: Annalen der Physik und Chemie, vol. 57, p. 773 (Boltzmann) and vol. 59, p. 793 (Zermelo), titles of the two replies.
+- type: D
+- quote: "Entgegnung auf die wärmetheoretischen Betrachtungen des Hrn. E. Zermelo" (Boltzmann); "Ueber mechanische Erklärungen irreversibler Vorgänge. Eine Antwort auf Hrn. Boltzmann's „Entgegnung“" (Zermelo).
+- translation: "Reply to the considerations on the theory of heat of Mr. E. Zermelo"; "On mechanical explanations of irreversible processes. An answer to Mr. Boltzmann's 'Reply'" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_4 , leaf 184; https://archive.org/details/sim_annalen-der-physik_1896_59_4 , leaf 122, IMG
+- limits: No private letter searched.
+
 ## 9. Episode proposals
 
 1. Oxford and the letters. Situation: discussion of Bryan's report on thermodynamics at the British Association, Oxford, 1894, with Boltzmann present (Bryan, Nature 51 p. 31); on 25 October Culverwell asks what the H-theorem proves (vol. 50 p. 617). Work: Burbury's condition A (vol. 51 p. 78), Boltzmann's H-curve and dice model (pp. 413-415). Consequence: 4 July 1895, Boltzmann names condition A as the weakest point (vol. 52 p. 221). The documents do not say that the Oxford talk caused Culverwell's letter.
@@ -745,7 +794,7 @@ Prologue for 2: Poincaré's note of 18 March 1889 and the theorem in Acta 13 (pp
 - Wissenschaftliche Abhandlungen, vol. 3 (reprint of Boltzmann): not opened.
 - Boltzmann's papers of 1877, 1878 and the lecture of 1886: not opened (chapter 28 covers 1877).
 - Watson's book, Culverwell's Phil. Mag. 1890 paper, Lorentz 1887, Gibbs p. 229, Helmholtz Berl. Ber.: not opened.
-- Ehrenfest 1907 and Kac 1947: not opened (dates REC).
+- Ehrenfest 1907 (year from the task file) and Kac: not opened.
 - No private letter between any pair was searched or found.
 - Schuetz: given name, dates, post: not established here (task lives).
 - Zermelo - Planck: no primary document.
