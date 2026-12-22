@@ -13,6 +13,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $X$, $m$, $M$, $A$, $J$ | Subsection 6: right side of the equations; number of variables; matrix of derivatives of the motion; matrix of derivatives of $X$ (1/time); determinant of $M$. |
 | $Q_i$, $P_i$, $B$ | New coordinates and momenta; matrix of the derivatives $\partial Q_i/\partial q_j$. |
 | $\gamma$ | Constant of friction (1/time). |
+| $T$ | Subsection 6: end of the time interval; not a temperature. |
 | $L$, $\chi$, $\psi$, $h$ | In the abstract of 1884, $L$ is a density in coordinates and velocities. In Boltzmann's paper, $\chi$ is the potential energy, $\psi$ the kinetic energy and $h$ a constant (1/energy); they are not the $\psi$ and $h$ of the table at the head of the chapter. |
 | $t$, $s$, $i$, $k$, $f$, $v$, $r$, $x$, $y$ | Time and a time of integration; indices; a function of the energy in (35.11); velocity; radius of polar coordinates; in the abstract of 1884, $x$, $y$ and their rates are coordinates and velocities, and $y$ is also a variable of integration. |
 
@@ -29,7 +30,8 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $\omega$ | Angular frequency of the oscillator (1/time); here not the $\omega$ of the table at the head of the chapter. |
 | $\beta$, $Z$, $M(z)$, $\delta$, $C_\delta$ | $\beta=1/\Theta$; the integral of $e^{-\beta\varepsilon}$; a bounding function and constants of the proof. |
 | $s$, $a$, $v$, $\nu$, $m$, $\bar p$ | Exponent of the soft wall; half width of the box; volume; number of particles; mass; mean pressure. |
-| $L$, $h$, $K$, $S$, $T$, $k_{\rm B}$ | $L$ and $h$ are Boltzmann's letters; $K$ is Gibbs's factor, $T=K\Theta$; entropy; absolute temperature; $k_{\rm B}=1/K$ is a later letter. |
+| $\chi$, $h$, $K$, $S$, $T$, $k_{\rm B}$ | $\chi$ (potential energy) and $h$ are Boltzmann's letters; $K$ is Gibbs's factor, $T=K\Theta$; entropy; absolute temperature; $k_{\rm B}=1/K$ is a later letter. |
+| $C$, $C_1$, $C_2$ | The system of two parts; constants of the theorem (35.64). |
 | $B$, $G$, $I_1$, $I_2$, $x$, $y$ | The second part of a system; $\log F$; two intervals; arguments of $g_1$ and $g_2$ in the proof of the theorem. |
 
 ### §35.3
@@ -41,7 +43,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $D$ | The operator $\Theta^2\,d/d\Theta$; not the density of §35.1. |
 | $\delta$, $W$, $N$ | Distance from the mean; probability; number of atoms in one gram-molecule. |
 | $V$, $\phi$, $p(\varepsilon)$, $k$, $x$ | Extension of phase below an energy; $\log dV/d\varepsilon$; density of the energy; $n/2$; the scaled deviation in (35.129). |
-| $w_2$, $A$, $a$, $s$, $\nu$ | Probability of the second region; force; position of the wall; exponent of the soft wall; number of particles. |
+| $w_2$, $A$, $a$, $s$, $\nu$ | Probability of the second region; force on an external body, in the example the force that belongs to the half width $a$; half the width of the soft-walled box; exponent of the soft wall; number of particles. |
 | $f$, $\gamma$ | Number of squared terms in a molecule; ratio of the specific heats. |
 | $\kappa$, $T$, $\bar E$ | Einstein's letters of 1904, in the Consequence. |
 | $Z$, $j$ | Integral of $e^{-\beta\varepsilon}$; a whole number with $k=j+\tfrac12$. |
@@ -55,6 +57,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $\beta$, $Z_1$, $k$, $b(x)$ | Slope of $\log\omega_2$ of the bath; normalizing integral of part 1; label of a sequence of baths; bounding function. |
 | $m$, $n$, $u_i$, $t$, $\ell$ | Number of squares; number of degrees of freedom; variables whose squares are the energies; $t=x/\Theta$; an energy scale in the example of the oscillating bath. |
 | $a_i$, $A_i$, $S_\sigma$, $\sigma$ | External coordinates; forces; a smooth step of width $\sigma$. |
+| $A$, $g$ | In the proof of (35.181), $A$ is a set of phases of part 1; in $\langle g\rangle_x$, $g$ is a function of the phase. |
 | $g$, $d\sigma$, $\psi$, $c(q)$ | In the quotation of 1884, $g$ counts coordinates, $\psi$ is the kinetic energy and $d\sigma$ an element of the coordinate space; $c(q)$ is the factor of a ball of momenta. |
 | $K$, $\nu$, $c_v$ | Gibbs's factor to degrees; number of atoms; specific heat of the mass at constant volume. |
 | $H$, $M$, $s$, $y$ | Energy as a function of the phase, in the proof of (35.185) and in the thin shell; a fixed number of squares; a number between 0 and $x$; an energy at which a volume is taken. |
@@ -67,6 +70,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $s$, $r$, $\theta$, $\omega$ | $s=r^2$ on the disk; radius; angle; angular velocity. |
 | $g(u)$, $G(u)$, $a$, $b$ | Share of black among the angles of a cell; its integral less $u/4$; bounds of the angles. |
 | $H$, $E$, $k$, $\varphi$, $T(E)$, $J$ | Energy function of the pendulum and its value; $k^2=(1+E)/2$; a variable of integration; period; action. |
+| $u$, $h(u)$ | In the pendulum proof, $u=\omega$ and $h=dJ/du$; not the $h$ of the table at the head of the chapter. |
 | $\mu_E$, $F(E)$, $DV$ | Invariant measure on the surface of energy $E$; average of the initial density on it; Gibbs's element of volume. |
 | $E_1$, $E_2$, $\bar\eta_{12}$, $P_{12}$, $r$ | Two ensembles; mean index of the pair; density of pairs; in the proof of (35.247), a ratio of densities. |
 | $\Theta_i$, $\bar\varepsilon_i$, $\bar W$ | Moduli; mean energies; mean work. |
@@ -95,7 +99,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $L$, $V$, $V_a$, $V_i$, $M(q)$, $c_n$ | Kinetic and potential energy; its external and internal parts; matrix of the momenta; a constant of volume. |
 | $\psi$, $\varphi$, $A$, $A'$, $A''$ | A density; a second function that stays constant, and in subsection 6 a quadratic form; constants. |
 | $z(y)$, $\Delta$, $\alpha$, $y$ | Volume between two values of a quadratic form; width; factor of a substitution; value of the form. |
-| $a$, $u$, $\theta$, $a_1$, $a_2$ | $a=n/2-1$; $u=\varepsilon/E$; a number between 0 and 1; half the numbers of squares of two baths. |
+| $a$, $u$, $\theta$, $a_1$, $a_2$ | $a=n/2-1$, and in subsection 10 also the external parameters; $u=\varepsilon/E$; a number between 0 and 1; half the numbers of squares of two baths. |
 | $r_\nu$, $\alpha_\nu$, $n$ | Momentoids, their coefficients, their number. |
 | $Q$, $\Pi_\nu$, $T$, $S$, $\beta$, $Z$, $N$ | Heat; forces of the second kind; absolute temperature; entropy (the print writes $\varepsilon$); $2h$; integral of $e^{-\beta H}$; number of systems. |
 | $\Theta$, $K$, $k_B$ | Gibbs's modulus and factor, and the later constant, in the table of translation. |
@@ -105,7 +109,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 
 | Symbols | Meaning in this section |
 |---|---|
-| $p_i$, $\varphi_i$, $n$ | Any variables of state (not momenta); their rates of change; their number. |
+| $p_i$, $\varphi_i$, $n$, $s$ | Any variables of state (not momenta); their rates of change; their number; a variable of integration. In (35.431), $n$ is the number of pairs. |
 | $E$, $E^*$, $H$, $\eta$ | Energy; reference energy of the shell; energy of the bath and of the small part. |
 | $T$, $\tau$, $\Gamma$, $g$ | In subsection 1, $T$ is a time of observation and $\tau$ the time spent in the region $\Gamma$; $\tau$ is also the period of a closed orbit; $g$ is a small region. Elsewhere $T$ is the absolute temperature. |
 | $D$, $m$, $\psi(E)$, $\pi_i$, $\Pi$ | Density of systems (the print writes $\varepsilon$); integral of the divergence over time; constant of integration; variables with preserved volume. |
@@ -156,9 +160,9 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 **Problem 35.6. The valve (§35.6).** Two chambers of equal volume each hold $\nu=10$ like point molecules of an ideal gas, at the same modulus, and the numbers are fixed while the valve is closed. By (35.307) and (35.308), find the change of $-\bar\eta$ on opening the valve in specific and in generic phases, and compare the second with the bounds (35.310).
 
-**Problem 35.7. The temperature of a bath (§35.7).** The energy of a large system is a sum of $n$ squares of coordinates or momenta with positive weights, and $x$ is its total energy, with $n>2$. By (35.361), show that $\kappa T=x/(n-2)$. Compare this with the mean energy of one square.
+**Problem 35.7. The temperature of a bath (§35.7).** The energy of a large system is a sum of $n$ squares of coordinates or momenta with positive weights, and $x$ is its total energy, with $n>2$. By (35.361), show that $\kappa T=x/(n-2)$. Compare this with the mean energy of one square when the large system alone has the energy $x$ and its shell is weighted uniformly.
 
-**Problem 35.8. Preserved densities (§35.8).** A density is preserved if the number of systems in each region that moves with them stays the same, which gives (35.422) for a smooth density. (a) Find a preserved density for $dx/dt=y$, $dy/dt=-x$. (b) Show that $dx/dt=-x$ has no preserved density that is continuous, positive and finite at $x=0$.
+**Problem 35.8. Preserved densities (§35.8).** A density $D$ that does not depend on the time is preserved if the number of systems in each region that moves with them stays the same, which gives (35.422) for a smooth density. (a) Find a preserved density for $dx/dt=y$, $dy/dt=-x$. (b) Show that $dx/dt=-x$ has no preserved density that is continuous, positive and finite at $x=0$.
 
 **Problem 35.9. The size of the space (§35.9).** A space of volume $v$ has the mean energy $\bar E=cvT^4$, the fluctuation formula (35.493) holds, and the mean square fluctuation is $q\bar E^2$ with a fixed $q>0$. Show that the edge of the space is $2(\kappa/qc)^{1/3}/T$. Compute the constant for $q=1$ and $q=0.1$ with $\kappa=6.49\times10^{-17}$ erg per degree, the value recomputed from the printed data of 1904, and the printed $c=7.06\times10^{-15}$ erg per cm³ and degree⁴.
 

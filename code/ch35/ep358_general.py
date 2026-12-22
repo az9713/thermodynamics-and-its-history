@@ -47,6 +47,22 @@ e = 1e-4
 lhs = ((b*dUdb(b, l+e)) - (b*dUdb(b, l-e)))/(2*e) - (((b+e)*dUdl(b+e, l)) - ((b-e)*dUdl(b-e, l)))/(2*e)
 check("mixed derivative gap", lhs, n/(2*(b+l)**2), 1e-4)
 
+# (35.431): in pi1 = int_0^p1 exp(-l s^2/2) ds, pi2 = p2, Hamilton's equations with H = E
+def pi1(p1, l, m=2000):
+    w = p1/m
+    return sum(math.exp(-l*((i+0.5)*w)**2/2) for i in range(m))*w
+for l in (0.4, -0.3):
+    p1, p2 = 0.8, -1.3
+    dp1dpi = 2*h/(pi1(p1+h, l)-pi1(p1-h, l))                 # dp1/dpi1
+    v1, v2 = math.exp(l*p1*p1/2)*p2, -math.exp(l*p1*p1/2)*p1  # dp1/dt, dp2/dt
+    check("dpi1/dt = dE/dpi2", v1/dp1dpi, p2, 1e-5)
+    check("dpi2/dt = -dE/dpi1", v2, -p1*dp1dpi, 1e-5)
+# mean of p1^2 in exp(-(b+l) p1^2/2), with b+l > 0
+b, l = 1.3, -0.3
+xs = [-12 + 0.001*i for i in range(24001)]
+w = [math.exp(-(b+l)*x*x/2) for x in xs]
+check("mean p1^2 = 1/(b+l)", sum(x*x*a for x, a in zip(xs, w))/sum(w), 1/(b+l))
+
 # (35.434): uniform numbers minimize sum N ln N
 S = lambda c: sum(k*math.log(k) for k in c if k)
 ok &= all(S(c) >= 60*math.log(60/3) - 1e-9 for c in

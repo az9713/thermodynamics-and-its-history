@@ -18,31 +18,29 @@ assert '("loc.gov/", "Library of Congress"))' in _manifest_part
 _manifest_part = _manifest_part.replace('("loc.gov/", "Library of Congress"))',
                                         '("loc.gov/", "Library of Congress"), ("e-rara.ch/", "e-rara"))')
 
-_PHOTOCHROM = " The photographer is not named; the print carries no explicit mark of the public domain."
-
 # Reader captions that replace the proposed captions of the manifest.
 engine.CAPTIONS = {
-    "gibbs-1902-title.jpg": "The title page of Gibbs’s *Elementary Principles in Statistical Mechanics*, 1902.",
+    "gibbs-1902-title.jpg": "The title page of Gibbs’s *Elementary Principles in Statistical Mechanics*, 1902. Pencil marks are a reader’s.",
     "yale-old-library.jpg": "Yale College, the Old Library. Printed card of the Detroit Photographic Co., 1901.",
     "yale-phelps-hall-1901.jpg": "Yale College, Phelps Hall and the Lyceum. Detroit Photographic Co., 1901.",
     "yale-vanderbilt-hall-1901.jpg": "New Haven, Vanderbilt Hall, about 1901. The photograph is attributed to William Henry Jackson.",
     "yale-alumni-hall-1901.jpg": "Yale, Alumni Hall, about 1901. The photograph is attributed to William Henry Jackson.",
     "einstein-habicht-solovine-1903.jpg": "Einstein with Conrad Habicht and Maurice Solovine, about 1903. Studio photograph, Emil Vollenweider und Sohn, Bern.",
-    "bern-telegraph-building-1895.jpg": "The Federal Telegraph Building in Bern, print of 1895. The Patent Office was in this building until 1907.",
-    "bern-zytglogge-photochrom.jpg": "Bern, the Zytglogge. Photochrom of about 1890 to 1900." + _PHOTOCHROM,
+    "bern-telegraph-building-1895.jpg": "The Federal Telegraph Building in Bern, built 1891 to 1893, print of 1895. In June 1902 the Patent Office was on its upper floors, according to the website einstein-website.de.",
+    "bern-zytglogge-photochrom.jpg": "Bern, the Zytglogge. Photochrom of about 1890 to 1900.",
     "aarau-aerial-mittelholzer.jpg": "Aarau from the air. Photograph by Walter Mittelholzer, between 1918 and 1937, later than Einstein’s school year there.",
-    "zurich-limmatquai-polytechnic.jpg": "Zurich, the Limmatquai, with the Polytechnic on the hill. Photochrom of about 1890 to 1900." + _PHOTOCHROM,
-    "leipzig-university-mendebrunnen.jpg": "Leipzig, where the *Annalen* were published: the University and the Mende fountain. Photochrom of about 1890 to 1900." + _PHOTOCHROM,
+    "zurich-limmatquai-polytechnic.jpg": "Zurich, the Limmatquai, with the Polytechnic on the hill. Photochrom of about 1890 to 1900.",
+    "leipzig-university-mendebrunnen.jpg": "Leipzig, where the *Annalen* were published: the University and the Mende fountain. Photochrom of about 1890 to 1900.",
     "einstein-1911-p176.jpg": "Page 176 of the note of 1910: the sentences on Gibbs’s book.",
-    "gibbs-1902-p033-canonical.jpg": "Page 33: the canonical distribution, “the most simple case conceivable”.",
+    "gibbs-1902-p033-canonical.jpg": "Page 33: the canonical distribution, “the most simple case conceivable”. Pencil marks are a reader’s.",
     "gibbs-1902-p043.jpg": "Page 43: the differentiation that leads to the thermodynamic form, (105) to (107).",
     "gibbs-1902-p044.jpg": "Page 44: the equation of the thermodynamic form, (108) to (116).",
-    "gibbs-1902-p-x.jpg": "Page x of the preface: the degrees of freedom of a diatomic gas.",
+    "gibbs-1902-p-x.jpg": "Page x of the preface: the degrees of freedom of a diatomic gas. Pencil marks are a reader’s.",
     "gibbs-1902-p072.jpg": "Page 72: the average square of the anomaly of the energy, (205).",
-    "gibbs-1902-p115.jpg": "Page 115: the opening of Chapter X, on systems that all have the same energy.",
-    "gibbs-1902-p145.jpg": "Page 145: the stirred coloring matter and the order of the two limits.",
+    "gibbs-1902-p115.jpg": "Page 115: the opening of Chapter X, on systems that all have the same energy. Pencil marks are a reader’s.",
+    "gibbs-1902-p145.jpg": "Page 145: the stirred coloring matter and the order of the two limits. Pencil marks are a reader’s.",
     "gibbs-1902-p146.jpg": "Page 146: the cylinder with a black sector of 90°.",
-    "gibbs-1902-p188.jpg": "Page 188: generic and specific phases.",
+    "gibbs-1902-p188.jpg": "Page 188: generic and specific phases. Pencil marks are a reader’s.",
     "einstein-1902-p417.jpg": "*Annalen der Physik* (4) 9, page 417: the first page of the paper of 1902.",
     "einstein-1902-p433.jpg": "Page 433, the last page, dated Bern, June 1902.",
     "einstein-1898.jpg": "Einstein in 1898, as a student. Studio portrait, photographer unknown.",
@@ -78,7 +76,7 @@ engine.ANCHORS = {
     "bern-zytglogge-photochrom.jpg": "### Situation",
     "bern-telegraph-building-1895.jpg": "~The physics had a longer history",
     "einstein-1902-p417.jpg": "#### 1. The result",
-    "einstein-habicht-solovine-1903.jpg": "<### Consequence",
+    "einstein-habicht-solovine-1903.jpg": "~By the time the third paper was issued",
     "einstein-1902-p433.jpg": "### Consequence",
     "einstein-1903-p170.jpg": "#### 1. Any equations with one integral",
     "einstein-1903-p187.jpg": "#### 7. The inequality of the second law",
@@ -99,7 +97,7 @@ UNPLACED = set()
 exec(compile(_anchor_part + _manifest_part, str(_ch33), "exec"), globals())
 
 # Each of these goes where the text names it, not under its manifest heading: 0 is the chapter head.
-MOVED = {"leipzig-university-mendebrunnen.jpg": 0, "einstein-1905-p921.jpg": 8}
+MOVED = {"leipzig-university-mendebrunnen.jpg": 0, "einstein-1905-p921.jpg": 8, "einstein-habicht-solovine-1903.jpg": 9}
 _listed = engine.manifest
 engine.manifest = lambda folder=None: {name: (caption, links, MOVED.get(name, section))
                                        for name, (caption, links, section) in _listed(folder).items()}
@@ -126,7 +124,7 @@ engine.DRAWN = {
         "Modern reconstruction. Two like molecules on a line of length 2: specific phases with density 1/4 and generic phases with density 1/2."),
     "two-chains.svg": (8, "<#### 9. A modern argument for the inequality",
         "Two columns of boxes joined by arrows. The column of 1902 goes from mechanics to the uniform density on the shell; the column of 1903 goes from any equations through premises B1 to B4.",
-        "Modern reconstruction. The premises of the papers of 1902 and 1903. A dashed box is assumed; a solid box is derived."),
+        "Modern reconstruction. Premises of the papers of 1902 and 1903 up to the density on the shell, and premise B4; the premises on the contact of two parts and on the size of the bath are not drawn. A dashed box is assumed; a solid box is derived."),
     "size-of-space.svg": (9, "<#### 6. Later: the comment of 1910",
         "Three parallel falling lines on logarithmic scales: the edge of the radiation space for q of 0.1 and of 1, and the printed wavelength of the maximum.",
         "Modern reconstruction. The edge of the space, $\\sqrt[3]{v}$, and the printed $\\lambda_m=0.293/T$. Each line varies as $1/T$; the constant depends on $q$."),

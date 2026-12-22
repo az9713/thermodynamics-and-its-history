@@ -90,6 +90,17 @@ def period_rk(E, h=1e-3):
 
 Ts = [period_K(E) for E in (-0.5, 0.0, 0.5)]
 print("periods", ["%.4f" % v for v in Ts])
+
+
+def dT_dE(E, n=20000):
+    """4 * (1/2) sin^2 (1-k^2 sin^2)^(-3/2) * dk^2/dE, with dk^2/dE = 1/2."""
+    phi = (np.arange(n) + 0.5) * (PI / 2) / n
+    return float(np.sum(np.sin(phi) ** 2 * (1 - (1 + E) / 2 * np.sin(phi) ** 2) ** -1.5) * (PI / 2) / n)
+
+
+for E in (-0.95, -0.5, 0.0, 0.5, 0.95):
+    fd = (period_K(E + 1e-5, 20000) - period_K(E - 1e-5, 20000)) / 2e-5
+    assert dT_dE(E) > 0 and abs(dT_dE(E) / fd - 1) < 1e-5
 assert Ts[0] < Ts[1] < Ts[2]
 assert all(abs(period_rk(E) - period_K(E)) < 1e-3 for E in (-0.5, 0.0, 0.5))
 
@@ -125,5 +136,19 @@ tot = np.array(tot)
 print("contact: sum of indices initial %.4f least %.4f, rises between some times: %s"
       % (sum(e0), tot.min(), bool(np.any(np.diff(tot) > 1e-6))))
 assert tot.min() < sum(e0) - 1e-3 and np.any(np.diff(tot) > 1e-6)
+d = np.diff(tot)
+rise = int(np.argmax(d > 1e-6))
+assert d[0] <= 0 and rise > 0 and np.any(d[rise:] < -1e-6)          # falls, rises, falls again
+assert np.allclose(K, np.eye(2) + 0.6 * np.array([[1, -1], [-1, 1]]))  # added energy (3/10)(q1-q2)^2
+
+# 7. Frequency of one canonical oscillator halved at one instant: phases and indices unchanged
+for Th1, Th2 in ((1.0, 0.5), (2.0, 1.0)):
+    qq, pp = Th1 / 1.0 ** 2, Th1                       # <q^2>, <p^2> at frequency 1
+    before, after = 0.5 * (pp + qq), 0.5 * (pp + 0.5 ** 2 * qq)
+    change = after - before
+    assert abs(change + 3 * Th1 / 8) < 1e-12 and abs(change / Th1 + 3 / 8) < 1e-12
+    work = -change                                     # the other part is left alone
+    assert work > (Th1 - Th2) / Th1 * (before - after) > 0   # the bound on the work fails
+print("halved frequency: left side of (35.249) = -3/8")
 
 print("PASS")

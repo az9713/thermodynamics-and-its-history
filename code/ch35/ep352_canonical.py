@@ -73,6 +73,25 @@ for s in (2, 8, 40):
     near(th * (log(zp) - log(zm)) / 2e-4, th / a, 1e-4)  # -d psi / da
 near(walls(th, a, 400)[0], 2 * a, 0.01)
 
+
+# one wall moved alone: the wall at +a_r and the wall at -a_l, its own integral on each side
+def two_walls(theta, a_l, a_r, s):
+    z = 0.0
+    for half_width in (a_l, a_r):
+        q = np.linspace(0.0, 4 * half_width, 400001)
+        with np.errstate(over="ignore"):
+            f = np.exp(-((q / half_width) ** s) / theta)
+        z += integral(f, q)
+    return z
+
+
+for s in (2, 8, 40):
+    d = 1e-4
+    one = th * (log(two_walls(th, a, a + d, s)) - log(two_walls(th, a, a - d, s))) / (2 * d)
+    near(one, th / (2 * a), 1e-4)  # each wall takes theta/2a
+    both = th * (log(two_walls(th, a + d, a + d, s)) - log(two_walls(th, a - d, a - d, s))) / (2 * d)
+    near(both, th / a, 1e-4)  # both walls together, the force that belongs to a
+
 # 3. finite normalization in a bounded space, k = theta = 1, ball of radius 1
 def radial(r0, weight):
     """Integral of weight(r) r^2 dr from r0 to 1, on a grid even in log r."""

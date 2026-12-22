@@ -104,4 +104,13 @@ E0 = math.log(Z / N) / (2 * h)
 close(math.exp(-2 * h * E0) * Z, N)
 close(E0 / T, 2 * kappa * math.log(Z / N))
 
+# two oscillators: on the whole shell the kinetic energy of one of them has the mean E/4, not E/2
+import random
+rng = random.Random(4)
+tot, N = 0.0, 200000
+for _ in range(N):
+    z = [rng.gauss(0, 1) for _ in range(4)]          # uniform on the sphere sum z^2 = E = 1
+    tot += z[0] ** 2 / sum(v * v for v in z)
+close(tot / N, 0.25, 1e-2)
+
 print("PASS")

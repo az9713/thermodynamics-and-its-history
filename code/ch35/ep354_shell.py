@@ -49,20 +49,60 @@ far = [exp(logshape(m, m / 4)) for m in (10, 100, 1000)]
 print("shape ratio at x = E/2:", ["%.2e" % v for v in far])
 assert far[0] > far[1] > far[2] and far[2] < 1e-30
 
-# 2. Toy bath with an oscillating density of states: ratio does not converge,
-#    though the canonical mixture over total energies is exactly canonical.
-ell, beta = 0.05, 1.0
-w2 = lambda y: exp(beta * y) * (1 + 0.5 * sin(y / ell)) if y >= 0 else 0.0
-x = pi * ell
-big = 2 * pi * ell * 1000
-r_a = w2(big - x) / w2(big) / exp(-beta * x)
-r_b = w2(big + pi * ell / 2 - x) / w2(big + pi * ell / 2) / exp(-beta * x)
-print("toy bath, ratio/e^{-beta x} at two total energies:", round(r_a, 4), round(r_b, 4))
-near(r_a, 1.0, 1e-6); near(r_b, 1 / 3, 1e-6)
-# mixture: integral of w2(E-x) e^{-E/Theta} dE = e^{-x/Theta} * integral of w2(y) e^{-y/Theta} dy
-Th = 0.5
-mix = lambda x: quad(lambda E: w2(E - x) * exp(-E / Th), x, x + 30, 120000)
-near(mix(0.3) / mix(0.0), exp(-0.3 / Th), 1e-6)
+# 2. Toy bath of the test: w2(y) = y^(m/2-1) * (1 + sin(y/ell)/2). Small spread of the whole,
+#    but members with near energies disagree. Theta = 1; logs, since the power overflows.
+ell = 0.05
+
+
+def logw2(y, m):
+    return (m / 2 - 1) * log(y) + log(1 + 0.5 * sin(y / ell))
+
+
+def whole(m, Th=1.0):
+    """Mean and variance of the energy of the canonical bath."""
+    mean, sd = m * Th / 2, Th * sqrt(m / 2)
+    lo, hi = max(1e-9, mean - 12 * sd), mean + 14 * sd
+    n = 2 * int((hi - lo) / (2 * pi * ell / 40) / 2 + 1)
+    h = (hi - lo) / n
+    c = logw2(m / 2 - 1, m) - (m / 2 - 1) / Th
+    s0 = s1 = s2 = 0.0
+    for i in range(n + 1):
+        y = lo + i * h
+        w = (1 if i in (0, n) else (4 if i % 2 else 2)) * exp(logw2(y, m) - y / Th - c)
+        s0 += w; s1 += w * (y - mean); s2 += w * (y - mean) ** 2
+    return mean + s1 / s0, s2 / s0 - (s1 / s0) ** 2
+
+
+for m in (200, 2000):
+    mean, var = whole(m)
+    mean, var = mean + 0.5, var + 0.5          # the body: one square, mean Theta/2, variance Theta^2/2
+    near(sqrt(var) / mean / sqrt(2 / m), 1.0, 3e-3)
+    slope = (whole(m, 1.001)[0] - whole(m, 0.999)[0]) / 0.002 + 0.5
+    near(sqrt(var) / slope / sqrt(2 / m), 1.0, 5e-3)   # change of modulus, Delta Theta
+    print("toy bath m =", m, " spread/mean =", round(sqrt(var) / mean, 5), " sqrt(2/m) =", round(sqrt(2 / m), 5))
+
+m, x = 2000, pi * ell
+E0 = 2 * pi * ell * round(m / 2 / (2 * pi * ell))        # sin(E/ell) = 0, E near m*Theta/2
+E1 = E0 + pi * ell / 2                                  # sin(E/ell) = 1
+r_a, r_b = (exp(logw2(E - x, m) - logw2(E, m) + x) for E in (E0, E1))
+print("toy bath, ratio/e^{-x/Theta} at two near total energies:", round(r_a, 4), round(r_b, 4))
+near(r_a, 1.0, 1e-3); near(r_b, 1 / 3, 1e-3)
+
+
+# the canonical whole gives the part the factor e^{-x/Theta} exactly
+def mix(x, m=20):
+    return quad(lambda E: exp(logw2(E - x, m) - E) if E > x else 0.0, x, x + 80, 40000)
+
+
+near(mix(0.3) / mix(0.0), exp(-0.3), 1e-9)
+
+# 2b. d(mean potential energy)/d(Theta) = variance / Theta^2 >= 0, checked for U = q^4
+def pot(Th, k):
+    return (quad(lambda q: q ** (4 * k) * exp(-q ** 4 / Th), -6, 6)
+            / quad(lambda q: exp(-q ** 4 / Th), -6, 6))
+
+
+near((pot(1.001, 1) - pot(0.999, 1)) / 0.002, pot(1.0, 2) - pot(1.0, 1) ** 2, 1e-6)
 
 # 3. Harmonic oscillator H = p^2/2 + a^2 q^2/2: V = 2 pi e/a, mean force -e/a
 V = lambda e, a: 2 * pi * e / a
