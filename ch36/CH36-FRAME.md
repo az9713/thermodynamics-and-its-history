@@ -10,9 +10,9 @@ Seven weeks later, on 6 May 1905, Lord Rayleigh signed a letter to *Nature* on t
 
 Chapter 35 left one question open: is a space full of radiation a system to which the laws of statistical mechanics apply? This chapter follows the answers. Rayleigh holds that the law of equal shares fails here. James Hopwood Jeans holds that the law is true and that the radiation never reaches its share. Max Planck sets a finite element of action against both. Einstein takes the measured law as given and asks what its entropy means.
 
-The answers have different reach. Within the range of Wien's formula, Einstein finds that the entropy of radiation depends on the volume as if the energy consisted of independent parts of the size $h\nu$. The words “as if” belong to the result. In 1906 whole multiples of $h\nu$ are shown to be sufficient for Planck's law. In 1908 Hendrik Antoon Lorentz accepts Planck's theory. In 1909 Planck's law gives a fluctuation with two terms, one like that of particles and one like that of waves. At Salzburg, in September of that year, Planck and Einstein agree that quanta are needed. They do not agree on the place where they are needed.
+The answers have different reach. Within the range of Wien's formula, Einstein finds that the entropy of radiation depends on the volume as if the energy consisted of independent parts of the size $h\nu$. The words “as if” belong to the result. In 1906 energies in whole multiples of $h\nu$, with equal weights, are shown to be sufficient for Planck's law. In 1908 Hendrik Antoon Lorentz accepts Planck's theory. In 1909 Planck's law gives a fluctuation with two terms, one like that of particles and one like that of waves. At Salzburg, in September of that year, Planck and Einstein agree that quanta are needed. They do not agree on the place where they are needed.
 
-The chapter begins with the first two numbered sections of Einstein's paper, goes to England, and then returns to the same paper of March 1905. Its last section ends with a mirror that trembles in a box of light.
+The chapter begins with the first two numbered sections of Einstein's paper, follows the letters in *Nature* and Planck's answer to Jeans, and then returns to the same paper of March 1905. Its last section ends with a mirror that trembles in a box of light.
 
 ### Starting quantities
 

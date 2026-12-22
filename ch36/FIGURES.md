@@ -22,13 +22,10 @@ All nine drawings of plan section 8 are drawn, one for each section.
 
 ## Source images without a place
 
-- `cambridge-trinity-photochrom.jpg`: the manifest puts it in 36.3, which does not name Trinity College. 36.2 (part 8) does; move it there if wanted.
 - `annalen-1902-taf1-lenard.jpg`: 36.5 gives Lenard's numbers from the tables and does not name the plate, which the writer did not use.
 
 ## Open
 
-- The manifest marks the photochroms of Bern, London, Cambridge, Kiel, Rome, Leiden, Breslau and Salzburg as DOUBTFUL; the seven placed ones say so in the caption (no explicit public-domain mark).
+- The manifest marks the photochroms of Bern, London, Cambridge, Kiel, Rome, Leiden, Breslau and Salzburg as DOUBTFUL; all eight are placed. Reader captions do not discuss copyright.
 - `jeans-laszlo-1924.jpg`: the manifest asks for a check of the holder's page before print.
-- `assemble.py`, `add_figures.py`, `build_html.py`, `check_links.py`, `render_check.py`: passed on a scratch copy with a stub END-MATTER. No chapter file is in the real folder.
-- `END-MATTER.md` is not written. With the end matter of Chapter 35 as a scratch stub, `chapter_checks.py` fails on a reference of that stub, (36.493), and on undeclared symbols. The working-name check passes, and it reports injected ids.
-- 36.7 and 36.9 were still being written when their drawings were made. Run `figures.py` and `add_figures.py` again after their last edit.
+- The assembled chapter has 34 source images and 9 drawn figures; the render check passes.

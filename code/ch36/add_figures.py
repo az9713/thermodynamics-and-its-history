@@ -1,6 +1,7 @@
 """Place the source images and drawn figures in Chapter 36: code/ch33/add_figures.py with the data below."""
 
 from pathlib import Path
+import re
 from types import ModuleType
 
 _ch33 = Path(__file__).resolve().parents[1] / "ch33" / "add_figures.py"
@@ -19,15 +20,15 @@ _manifest_part = _manifest_part.replace('("loc.gov/", "Library of Congress"))',
                                         '("loc.gov/", "Library of Congress"), ("e-rara.ch/", "e-rara"))')
 
 # Reader captions that replace the proposed captions of the manifest.
-_PHOTOCHROM = " The photographer is not named; the print carries no explicit mark of the public domain."
 engine.CAPTIONS = {
-    "bern-general-view-photochrom.jpg": "Bern, photochrom of the 1890s." + _PHOTOCHROM,
-    "london-parliament-photochrom.jpg": "London, where *Nature* was published: the Houses of Parliament. Photochrom of the 1890s." + _PHOTOCHROM,
-    "kiel-university-photochrom.jpg": "The University of Kiel, where Lenard held a chair. Photochrom of about 1890 to 1906." + _PHOTOCHROM,
-    "rome-forum-photochrom.jpg": "Rome, where Lorentz spoke in April 1908: the Forum, not the hall of the congress. Photochrom of the 1890s." + _PHOTOCHROM,
-    "breslau-university-photochrom.jpg": "The University of Breslau, not its physics institute. Photochrom of the 1890s." + _PHOTOCHROM,
-    "leiden-townhall-photochrom.jpg": "Leiden, where Lorentz dated his note of July 1908: the town hall, not the university. Photochrom of the 1890s." + _PHOTOCHROM,
-    "salzburg-photochrom.jpg": "Salzburg, where Einstein spoke on 21 September 1909. Photochrom of the 1890s." + _PHOTOCHROM,
+    "bern-general-view-photochrom.jpg": "Bern, photochrom of the 1890s.",
+    "london-parliament-photochrom.jpg": "London, where *Nature* was published: the Houses of Parliament. Photochrom of the 1890s.",
+    "kiel-university-photochrom.jpg": "The University of Kiel, where Lenard held a chair. Photochrom of about 1890 to 1906.",
+    "rome-forum-photochrom.jpg": "Rome, where Lorentz spoke in April 1908: the Forum, not the hall of the congress. Photochrom of the 1890s.",
+    "breslau-university-photochrom.jpg": "The University of Breslau, not its physics institute. Photochrom of the 1890s.",
+    "leiden-townhall-photochrom.jpg": "Leiden, where Lorentz dated his note of July 1908: the town hall, not the university. Photochrom of the 1890s.",
+    "salzburg-photochrom.jpg": "Salzburg, where Einstein spoke on 21 September 1909. Photochrom of the 1890s.",
+    "cambridge-trinity-photochrom.jpg": "Great Court of Trinity College, Cambridge; Jeans is named as a Fellow of the college in 1905. Photochrom of about 1890 to 1900.",
     "jeans-laszlo-1924.jpg": "James Jeans, painted by Philip de László in 1924, after the chapter years.",
 }
 
@@ -42,8 +43,9 @@ engine.ANCHORS = {
     "nature-1905-p55-rayleigh.jpg": "#### 4. “The total energy would be infinite”",
     "nature-1905-p243-rayleigh.jpg": "~On 7 July Rayleigh wrote",
     "nature-1905-p607-jeans.jpg": "### Situation",
+    "cambridge-trinity-photochrom.jpg": "~Rayleigh had not seen why",
     "jeans-laszlo-1924.jpg": "<### Work",
-    "philmag-1905-p91-jeans.jpg": "#### 2. Jeans’s argument",
+    "philmag-1905-p91-jeans.jpg": "#### 2. Jeans's argument",
     "philmag-1905-p97-jeans.jpg": "~In the second stage",
     "nature-1905-p101-jeans.jpg": "~Jeans answered on 20 May",
     "nature-1905-p293-jeans.jpg": "#### 4. “The true value of h is h = 0”",
@@ -68,16 +70,28 @@ engine.ANCHORS = {
     "physz-1909-p825-planck.jpg": "#### 7. The discussion",
 }
 # In img/ and in the manifest, but without a section that names what it shows.
-# 36.3 does not name Trinity College; 36.5 does not name the plate of Lenard's curves.
-UNPLACED = {"cambridge-trinity-photochrom.jpg", "annalen-1902-taf1-lenard.jpg"}
+# 36.5 does not name the plate of Lenard's curves.
+UNPLACED = {"annalen-1902-taf1-lenard.jpg"}
 
 exec(compile(_anchor_part + _manifest_part, str(_ch33), "exec"), globals())
 
 # Each of these goes where the text names it, not under its manifest heading: 0 is the chapter head.
-MOVED = {"leipzig-university-mendebrunnen.jpg": 0, "einstein-1905-p921.jpg": 8}
+MOVED = {"cambridge-trinity-photochrom.jpg": 2}
 _listed = engine.manifest
-engine.manifest = lambda folder=None: {name: (caption, links, MOVED.get(name, section))
-                                       for name, (caption, links, section) in _listed(folder).items()}
+
+
+def _reader_form(caption):
+    """Curly quotation marks, italic journal names and Greek letters, as in the text."""
+    caption = re.sub(r'"([^"]*)"', "“\\1”", caption).replace("alpha and beta", r"$\alpha$ and $\beta$")
+    return re.sub(r"(?<!\*)\b(Nature(?! 7)|Annalen der Physik|Philosophical Magazine|Physikalische Zeitschrift)\b(?!\*)",
+                  r"*\1*", caption)
+
+
+# A letter printed on two pages has two links to one archive; the caption names the archive once.
+engine.manifest = lambda folder=None: {
+    name: (_reader_form(caption), links[:1] if name == "nature-1905-p243-rayleigh.jpg" else links,
+           MOVED.get(name, section))
+    for name, (caption, links, section) in _listed(folder).items()}
 
 # name: (section, anchor, alternative text, caption)
 engine.DRAWN = {
@@ -87,7 +101,7 @@ engine.DRAWN = {
     "eight-octants.svg": (2, "<#### 4. “The total energy would be infinite”",
         "A sphere in the space of three whole numbers with one eighth of its surface shaded. One point lies in the shaded part; seven squares are its mirror images in the other seven parts.",
         "Modern reconstruction. Changing the signs of the three numbers gives eight points and one standing vibration of the cube; only one octant of the lattice counts."),
-    "smooth-and-jump.svg": (3, "<#### 2. Jeans’s argument",
+    "smooth-and-jump.svg": (3, "<#### 2. Jeans's argument",
         "Final energy of an oscillator against omega tau on a logarithmic scale. The line for the smooth force falls straight and steeply; the curve for the force with a jump falls slowly. At 10 they stand at 2.0 times 10 to the minus 8 and 9.9 times 10 to the minus 3.",
         "Modern reconstruction. The energy given to an oscillator at rest by a smooth push and by a push that starts with a jump, both of duration about $\\tau$."),
     "volume-slope.svg": (4, "<#### 10. The size of a quantum, and of the mean quantum",
