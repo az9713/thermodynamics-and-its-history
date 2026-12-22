@@ -46,6 +46,10 @@ rows = {"a": (.2683, 757.7, 16.81, 1.7543, 19.63), "b": (.2735, 745.4, 17.25, 1.
 for k, (w, p, t, L, D) in rows.items():
     lc = litre(w, p, t)
     print(k, "litre %.4f (printed %s)  density %.3f (printed %s)" % (lc, L, lc * 16 / 1.42961, D))
+    if k == "4":
+        # p.238 row (4): the printed weight 0.2818 does not give the printed litre weight
+        assert abs(lc - 1.7896) < 2e-4 and abs(litre(.2808, p, t) - L) < 2e-4, k
+        continue
     assert abs(lc - L) < 0.0016 and abs(L * 16 / 1.42961 - D) < 0.012, k
 print("mean e,f,g %.4f (printed 19.88)" % mean([19.90, 19.82, 19.82]))
 assert round(mean([19.90, 19.82, 19.82]), 2) == 19.85
@@ -62,7 +66,7 @@ print("narrow air19.59 d19.92: %.4f" % gam(19.59, 18.08, 19.92))
 print("wide p230: %.4f" % gam(34.62, 31.64, 19.82, ta=18, tg=18))
 assert round(mean([18.16, 18.14, 18.02, 18.04, 18.03]), 2) == 18.08
 for name, a, b, dg, ta, tg, pr in [("Feb15", 33.73, 31.00, 19.96, 6.7, 6.5, 1.641),
-                                  ("Mar20", 34.10, 31.31, 19.97, 7.22, 8.64, 1.629),
+                                  ("Feb20", 34.10, 31.31, 19.97, 7.22, 8.64, 1.629),
                                   ("Mar19", 34.23, 31.68, 19.94, 11.20, 11.49, 1.659)]:
     for da in (14.47, 14.476):
         v = gam(a, b, dg, da, ta, tg)
@@ -70,6 +74,18 @@ for name, a, b, dg, ta, tg, pr in [("Feb15", 33.73, 31.00, 19.96, 6.7, 6.5, 1.64
     assert abs(gam(a, b, dg, 14.47, ta, tg) - pr) < .0016
 rr = [1.644, 1.641, 1.629, 1.659]
 print("mean %.4f, without (3) %.4f" % (mean(rr), mean([1.644, 1.641, 1.659])))
+# asserts against the printed ratios of section 14
+assert abs(gam(19.60, 18.08, 19.86) - 1.644) < .001
+assert abs(gam(34.62, 31.64, 19.82, ta=18, tg=18) - 1.61) < .001
+assert abs(gam(19.59, 18.08, 19.92) - 1.650) < .001  # addendum row prints 1.644
+assert abs(mean(rr_ := [1.644, 1.641, 1.629, 1.659]) - 1.643) < .001
+assert abs(mean([1.644, 1.641, 1.659]) - 1.648) < .001
+# controls: printed CO2 and H2 need an air density of 14.43, not 14.476
+assert abs(1.408 * (15.11 / 19.60) ** 2 * 22 / 14.43 - 1.276) < .0006
+assert abs(1.408 * (73.6 / 19.60) ** 2 / 14.43 - 1.376) < .0006
+assert abs(1.376 * 1.01 - 1.390) < .001  # print: 1.399
+# Abstract: the narrow-tube run with air 1.41 gives its printed 1.65
+assert abs(gam(19.60, 18.08, 19.86, g0=1.41) - 1.65) < .005
 # controls p229
 for nm, l, dg, pr in [("CO2", 15.11, 22, 1.276), ("H2", 73.6, 1, 1.376)]:
     v = 1.408 * (l / 19.60) ** 2 * dg / air_ratio
@@ -102,6 +118,7 @@ for t, p, v, R in H + A:
     c = p * v / (273 + t)
     if abs(c - R) > 0.0006:
         print("R differs", t, p, v, R, round(c, 4))
+    assert abs(c - R) / R < 0.004, (t, p, v, R)
 for nm, s in (("I", A[:6]), ("III", A[8:])):
     r = [x[3] for x in s]
     print("series", nm, "spread per cent %.2f" % (100 * (max(r) - min(r)) / mean(r)))

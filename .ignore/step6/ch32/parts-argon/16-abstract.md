@@ -18,4 +18,6 @@ Both listed items hold the same Abstract: https://archive.org/details/philtrans0
 
 p. 286-287, word for word (IMG): "The molecular weight of argon is therefore 39·8, and the same number expresses its atomic weight, unless it be a mixture of two elements, or of mono- and diatomic molecules of the same element. The ratio of specific heats might support the last supposition; but the thermal behaviour of the gas lends no support to this view."
 
+The Abstract's 1·65 is the p. 230 narrow-tube run with its air value: 1·41 x (18·08/19·60)² x (19·86/14·476) = 1·646 (computed).
+
 Note: 2 x 19·90 = 39·8 (Abstract); 2 x 19·941 = 39·88 (Phil. Trans., the four-value mean).

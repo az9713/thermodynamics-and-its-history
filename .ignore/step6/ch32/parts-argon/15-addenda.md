@@ -46,7 +46,9 @@ Gas law test (pp. 238-239). R = pv/T, "between −89° and +248°", argon thermo
 | III | 248·66 | 1376·9 | 1·0070 | 2·6580 |
 | III | −87·92 | 495·7 | 0·99756 | 2·6718 |
 
-Between series I and II: "By mischance, air leaked into the bulb; it was therefore refilled." Before III: "A bubble of argon leaked into the bulb, and the value of R increased." Series II and III are different fillings, so R is compared only inside one series. Conclusion (p. 239): "argon undergoes no molecular change between − 88° and + 250°." Label: measured finding; spread inside series I and III about 1 per cent (computed in `tables.py`); uncertainty: none given.
+- Recomputed (mine), p v/(273 + T): all rows agree to 0·0006 except series III at 12·61°, which gives 2·6664 against the printed 2·6728 (one of T, p or R is wrong; not decided).
+
+Between series I and II: "By mischance, air leaked into the bulb; it was therefore refilled." Before III: "A bubble of argon leaked into the bulb, and the value of R increased." Series II and III are different fillings, so R is compared only inside one series. Conclusion (p. 239): "argon undergoes no molecular change between − 88° and + 250°." Label: measured finding; spread of the printed R 0·96 per cent in series I and 0·55 per cent in series III (computed in `tables.py`; the Abstract says 0·3 per cent); uncertainty: none given.
 
 Sound, further determinations (p. 239; wide tube, except the first row):
 
