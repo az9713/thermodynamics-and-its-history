@@ -3,6 +3,15 @@
 - van 't Hoff 1887: ZPC 1, dateline p. 508; see the van 't Hoff section.
 - Date of issue of Arrhenius 1887: 27 December 1887 is taken from chapter 29 (ledger L29), not re-checked.
 
+## Symbols of 1884 (part 2)
+| symbol | meaning | unit | first page | book |
+|---|---|---|---|---|
+| (activity coefficient; in formulas α, β, γ, δ for four electrolytes) | ions present / ions of complete conversion | 1 | part 2, p. 5 | not α of 1887 in value: never computed absolutely |
+| λ | molecular conductivity | 10⁻⁸, relative to mercury (from Kohlrausch) | p. 14 | |
+| n, p, q | equivalents of acid, water, salt at the start | equivalents | pp. 22-25 | |
+| x | equivalents transformed at equilibrium | equivalents | p. 22 | |
+| a (part 1) | exposant de dilution | 1 | part 1, § 9 | |
+
 ## Chains of the result ids
 
 **E:Arrhenius:R1** (definition / model of the time). Data on conductivity and dilution (part 1) → ammonia and weak acids read as a chemical equilibrium of an active and an inactive part (part 2, pp. 3-5, props 14, 15) → definition of the activity coefficient by ions (pp. 5-6) → Williamson-Clausius motion (p. 6) → active = takes part in the circular currents (p. 13) → mass action with α × amount (props to 32) → comparison with Guldberg and Waage (pp. 87-89). Gaps: no absolute α (p. 16); the nature of the difference left open (p. 5). A modern proof needs: nothing to add as a proof; it is a model. The mass-action law follows from chemical potentials of an ideal dilute solution (part 50, step 5).
@@ -22,7 +31,7 @@
 |---|---|---|
 | van 't Hoff's law | Sv. Vet.-Ak. Handl. 21, Nr. 17 (1886) | not opened here (chapter 29) |
 | Clausius's hypothesis | Pogg. Ann. 101, 347 (1857) | not opened |
-| Freezing data | Raoult, Ann. (5) 28, 133; (6) 2, 66, 99, 115; (6) 4, 401 | (6) 2 and (6) 4, IMG; (5) 28 not read |
+| Freezing data | Raoult, Ann. (5) 28, 133; (6) 2, 66, 99, 115; (6) 4, 401 | (6) 2 and (6) 4, IMG; (5) 28 (organic bodies) not read |
 | Conductivities, salts | Kohlrausch, Wied. Ann. 6; 26, 161 | vol. 26 pp. 195-196, IMG; vol. 6 not opened |
 | Conductivities, acids and bases | Ostwald, J. prakt. Chem. 30-33; ZPC 1, 74 and 97 | only first pages of ZPC 1 papers |
 | Three cadmium values | Rüdorff, from Ostwald, Lehrbuch 1, 414 | not opened |
@@ -149,6 +158,56 @@
 - edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 285 (p. 272), IMG
 - limits: the objector is not named
 
+### L30-D13
+- claim: Arrhenius wrote in 1884 that in perfectly active electrolytes the ions are completely free in their movements around one another.
+- class: quote
+- source: Arrhenius, Recherches, part 2, p. 72.
+- type: D
+- quote: "Les iones sont complètement libres dans leurs mouvements les uns autour des autres"
+- translation: "The ions are completely free in their movements around one another" (translation by the agent)
+- edition opened: https://archive.org/details/recherchessurla00arrhgoog, leaf 143, IMG
+- limits: no statement found that a free ion counts as a separate particle
+
+### L30-D14
+- claim: Arrhenius asked Professor Hammarsten of Uppsala about an application of the theory to stomach acid, and Hammarsten answered.
+- class: tie
+- source: same, part 2, p. 31, footnote 1.
+- type: D
+- quote: "A notre demande sur la valeur de cette explication, M. Hammarsten, professeur à l'université d'Upsala, nous répondit"
+- translation: "On our asking about the value of this explanation, Mr Hammarsten, professor at the university of Uppsala, answered us" (translation by the agent)
+- edition opened: same, leaf 102, IMG
+- limits: form of the answer (letter or talk) not stated
+
+### L30-D15
+- claim: van 't Hoff wrote in a paper dated September 1887 that the deviation from Avogadro's law can be computed from conductivity on Arrhenius's assumption.
+- class: content of a paper
+- source: van 't Hoff, Die Rolle des osmotischen Druckes in der Analogie zwischen Lösungen und Gasen, Z. phys. Chem. 1, 1887, p. 501.
+- type: D
+- quote: "da bei Arrhenius' Annahme die Abweichung von Avogadros Satz aus der Leitungsfähigkeit berechenbar ist."
+- translation: "since on Arrhenius's assumption the deviation from Avogadro's law can be computed from the conductivity." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 506, IMG
+- limits: dateline of p. 508 "Amsterdam, September 1887"
+
+### L30-D16
+- claim: The German paper of 1887 states that it comes from the Stockholm Academy's Öfversigt of 8 June and 9 November 1887.
+- class: date
+- source: Arrhenius, Z. phys. Chem. 1, 1887, p. 631.
+- type: D
+- quote: "(Aus dem Öfversigt der Stockholmer Akademie der Wissenschaften vom 8. Juni und 9. November 1887.)"
+- translation: "(From the Öfversigt of the Stockholm Academy of Sciences of 8 June and 9 November 1887.)" (translation by the agent)
+- edition opened: same item, leaf 636, IMG
+- limits: the Swedish text was not opened
+
+### L30-D17
+- claim: Ostwald gave the dilution law for binary electrolytes in a paper dated January 1888.
+- class: content of a paper
+- source: Ostwald, Zur Theorie der Lösungen, Z. phys. Chem. 2, 1888, pp. 36-37.
+- type: D
+- quote: "Daraus folgt als für alle binären Elektrolyte gültiges Verdünnungsgesetz"
+- translation: "From this follows, as a dilution law valid for all binary electrolytes" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaves 47-48, IMG
+- limits: preliminary note without data; dateline "Leipzig, II. chem. Laboratorium. Jan. 1888."
+
 ## Episode proposals
 1. Situation: 6 June 1883, the memoir is presented in Stockholm; printed 1884. Work: active and inactive parts, mass action (part 2, pp. 5-36). Consequence: the 1887 paper takes it up (p. 632).
 2. Situation: van 't Hoff's paper dated Amsterdam, September 1887, p. 501, credits a letter of Arrhenius and asks for the conductivity test. Work: the 90-row table (ZPC 1, 631-648). Consequence: issue of 27 December 1887 (chapter 29 date).
@@ -157,7 +216,6 @@
 ## Not found, not legible, open
 - The Swedish Öfversigt text of 1887: not opened.
 - The 1884 text: not read line by line; OCR for most pages; tables of part 1 not transcribed (except p. 36 in part); the thermochemical sections of part 2 not read.
-- Values of CaCl2, SrCl2 (freezing) and the source of Ca(NO3)2: not found.
 - Weak-acid conductivities (J. prakt. Chem.), Rüdorff, Grotrian, Klein: not opened.
 - A statement of 1887-1889 that the dilution law fails for strong electrolytes: not found.
 - A printed attack by a named opponent before 1890: not searched beyond the two papers.

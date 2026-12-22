@@ -9,17 +9,17 @@ STATUS: COMPLETE
 **1887** (ZPC 1, 631-648; German version of two Öfversigt items of 8 June and 9 November 1887). Premises: van 't Hoff's law for all bodies; active molecules are split into ions that each count as a particle; α = conductivity / limiting conductivity; no association. Result: i = 1 + (k − 1)α, set against t/18·5 for 90 substances. Additive properties (pp. 640-648) as further support.
 
 **Flags (where the pages differ from the usual statement, the step 5 row or the chapter entry)**
-1. Step 5 and the usual statement "1884 does not speak of free ions": wrong as worded. Part 2 p. 6 states the hypothesis with "deux iones librement mobiles" and calls it the base of the whole theory; p. 13 defines the active molecules by that motion. What 1884 does not say: that the active share is permanently split and counts as separate particles.
+1. Step 5 and the usual statement "1884 does not speak of free ions": wrong as worded. Part 2 p. 6 states the hypothesis with "deux iones librement mobiles" and calls it the base of the whole theory; p. 13 defines the active molecules by that motion. P. 72 says that in perfectly active electrolytes the ions are completely free among one another. What was not found in 1884: that each free ion counts as a separate particle.
 2. Step 5 row R1: the printed definition counts ions, not molecules.
 3. 1884 does not put α = λ/λ∞ with numbers (p. 16).
 4. p. 633 says 1 g in 1 litre and one gramme-molecule in 1 litre. Both are wrong by a factor of 10: Raoult's footnote says 100 g of water, and the printed α reproduce from Kohlrausch at 1 g per 100 cm³ (mean difference 0.013 over 20 substances; 0.134 at 1 g per litre).
 5. The table: 86 rows with both values; 43 differ by more than 5 per cent, though each column is stated to be good to about 5 per cent. Largest: H3PO4 2·32 against 1·24, not discussed; the number is Raoult's (42,9).
-6. CaCl2 (2·70) and SrCl2 (2·76) do not follow from the Raoult values located (2·52, 2·74). Ca(NO3)2: source not found.
+6. All 55 freezing rows compared with Raoult agree (one rounding). Arrhenius drew on two Raoult lists: Tableau VI of 1884 (pp. 82-83) for CaCl2, SrCl2, CuCl2, Ca(NO3)2 and bases, the tables of pp. 100-101 and of 1885 for others; the two lists differ (CaCl2 49,9 against 46,6).
 7. The dilution law: the 1888 papers claim it for strong acids too; no strong acid is tabulated; no statement of 1887-1889 that it fails was found.
 8. Chapter 29 notes: coefficient 1 and 1/3 confirmed; the page prints 0·39, not 0·391.
 9. Chapter entry: the line "The thesis of 1884: title pages only" is now out of date; part 2 ends on p. 89.
 
-**Ties in the print:** Edlund (laboratory, instruments), Pettersson (advice to enlarge part 2). Cleve and Thalén: not named (OCR search). Van 't Hoff (ZPC 1, p. 501, September 1887) announces the conductivity test and credits a letter of Arrhenius.
+**Ties in the print:** Edlund (laboratory, instruments), Pettersson (advice to enlarge part 2), Hammarsten of Uppsala (answered a question on the stomach acid). Cleve and Thalén: not named (OCR search). Van 't Hoff (ZPC 1, p. 501, September 1887) announces the conductivity test and credits a letter of Arrhenius.
 
 ## The thesis of 1884 (P1)
 
@@ -33,7 +33,7 @@ STATUS: COMPLETE
 - p. 3: experiments undertaken in the winter 1882-83; the only published data on very dilute solutions were Lenz's; Kohlrausch had announced but not published work.
 - pp. 5-7: apparatus: a differential galvanometer (P. M. Sørensen, Stockholm; coils of 310 and 294 ohms) and a "dépolarisateur" (Sørensen; an instrument already described by Edlund, Pogg. Ann. 1875), a drum turned by hand in time with a metronome, which sends short currents of alternating direction through the liquid. The unknown resistance is replaced by a known one until the galvanometer deflection is zero.
 - p. 62 (résumé): the chapter II data are "des solutions très étendues de 45 corps différents". Tables give observed resistance (ohms), temperature (°C) and the ratio of resistances between successive dilutions.
-- p. 36 (IMG, leaf 41): the tables of the dilution exponent ("exposant de dilution": ratio of the resistances at two successive dilutions; a value near 2 means the resistance doubles when the concentration halves). Tab. B' (column heads 2048 1024 512 256 128 64 32) gives e.g. HCl 1,92 1,94 1,97 1,98 1,97 1,99; NaCl 1,87 1,90 1,92; Na2SO4 1,76 1,81 1,88. The other tables are NOT transcribed.
+- p. 34 (OCR, leaf 39): the quantity a, defined in § 9 (proposition 9), is called "exposant de dilution de la résistance ou tout simplement exposant de dilution". Tab. B (p. 35) holds Arrhenius's exponents, its columns headed by conductivities; Tab. B' (p. 36, IMG leaf 41) is NOT his measurement: it was "calculé après les nombres de M. Lenz" (p. 34). The tables are not transcribed.
 - p. 61, proposition 13 (IMG, leaf 66): "La limite, à laquelle tend à s'approcher la complexité d'un sel normal dissous à une atténuation extrême, est d'un même degré pour tous les sels normaux. Probablement cette limite ne sera pas atteinte, avant que les sels ne se soient divisés en molécules simples, représentées par la formule chimique moléculaire." (The limit that the complexity of a normal salt in extreme dilution tends to approach is of one degree for all normal salts. Probably it will not be reached before the salts have divided into simple molecules, represented by the chemical molecular formula. Translation by the agent.) NOTE: simple MOLECULES here, not ions.
 
 ### Part 2: the theory
@@ -52,13 +52,15 @@ STATUS: COMPLETE
 
 ### Does 1884 speak of free ions? (test of the step 5 statement)
 - Refuted in part. The 1884 text rests on the Williamson-Clausius hypothesis, which it states with "deux iones librement mobiles" (p. 6), and it defines the active part by that motion (p. 13).
-- Held in part. A keyword search of the OCR of both parts finds "dissoci-" three times: part 2 p. 76 (thermal dissociation of calcium carbonate), p. 88 ("les phénomènes de la dissociation") and part 1 p. 24 (a salt's decomposition product "dissocié par l'eau": hydrolysis, after Berthelot). No sentence found says that the active fraction is permanently split into independent ions, that ions count as separate particles, or that the split fraction is near 1 for salts. In 1884 the ions of an active molecule exchange partners. Proposition 15 leaves open that the active part is a compound with the solvent.
+- p. 72 (IMG, leaf 143), on perfectly active electrolytes: "Les iones sont complètement libres dans leurs mouvements les uns autour des autres, de sorte qu'ils ne s'unissent pas de préférence à l'un des iones (de signe contraire) plutôt qu'aux autres." And: "l'activité consiste en un mouvement des iones, mais avant que ce mouvement puisse avoir lieu, il faut désagréger la molécule électrolytique composée de ces deux iones. Cela pour les hydrates. Chez les sels, l'inactivité est fondée sur la complexité des molécules". So for a perfectly active electrolyte 1884 does call the ions completely free among one another.
+- What was not found: a statement that each free ion counts as a separate particle (no osmotic or freezing-point count in the sense of 1887), or a value of the split fraction. Searched: OCR of both parts for "dissoci-"; all OCR hits of "libre" and "indépendant" in part 2 that stand near "ione"; § 7 (pp. 28-32) read in the OCR. "dissoci-" occurs on part 2 p. 76 (calcium carbonate), p. 88 ("les phénomènes de la dissociation") and part 1 p. 24 (hydrolysis, after Berthelot). The "division" of salts in § 7 (props 29-31: "Un sel se divise totalement, si la quantité d'eau dissolvante devient infinie") is hydrolysis into acid and base, not splitting into ions.
 - The 1887 retrospective (p. 632: in the earlier work "molecules whose ions move independently" were called active) matches p. 13 of part 2; it leaves out the alternatives of p. 5. It also says he stressed the probability that at extreme dilution all inactive molecules become active; the 1887 footnote cites 2. Tl. p. 5 and 13 and 1. Tl. p. 61. Page 61 speaks of simple molecules.
-- Result id E:Arrhenius:R1, corrected wording: "1884: an electrolyte in water has an active part, which conducts, and an inactive part; the activity coefficient is the ratio of ions actually present to the ions of complete conversion to simple electrolytic molecules; the active molecules are those whose ions have the Clausius-Williamson motion; its absolute value is not computed."
+- Result id E:Arrhenius:R1, corrected wording: "1884: an electrolyte in water has an active part, which conducts, and an inactive part; the activity coefficient is the ratio of ions actually present to the ions of complete conversion to simple electrolytic molecules; the active molecules are those whose ions have the Clausius-Williamson motion (in perfectly active electrolytes the ions are completely free among one another, p. 72); its absolute value is not computed."
 
 ### Persons thanked or tied in the print
 - Edlund, part 1 p. 4 (IMG, leaf 9): "les grandes obligations que nous avons envers M. le Professeur Edlund, qui non seulement nous a accordé l'entrée à l'institution physique de l'Académie des Sciences à Stockholm, mais aussi procuré les instruments et les matériaux nécessaires." Class: tie (laboratory, instruments).
 - S. O. Pettersson, part 2 p. 3 (IMG, leaf 74): quoted above. Class: tie (advice).
+- Hammarsten, part 2 p. 31, footnote 1 (IMG, leaf 102): "A notre demande sur la valeur de cette explication, M. Hammarsten, professeur à l'université d'Upsala, nous répondit, qu'il serait avantageux pour la chimie physiologique qu'en ce point la théorie développée ici fût acceptée. Nous lui rendons des grâces sincères de ce rensiegnement important." [sic] Class: tie (question and answer; Uppsala).
 - Cleve and Thalén: no hit in a keyword search of the OCR of both parts. No thanks to them in the thesis was found.
 - No printed line in the thesis or the 1887 paper says to whom copies were sent (the lives task owns that).
 
@@ -184,12 +186,11 @@ The stated 5 per cent for each column does not cover the spread: 43 of 86 rows d
 ## Primary data behind the 1887 table (IMG; arithmetic `primary1887.py`, PASS)
 
 ### Raoult (freezing)
-- F.-M. Raoult, Ann. chim. phys. (6) 2 (1884), acids, table pp. 100-101 (https://archive.org/details/s696id13665450, leaf = page); (6) 4 (1885), salts, pp. 402-403 and 407 (https://archive.org/details/s696id13665470, leaf = page + 2). Table VI of (6) 2 p. 82 is an earlier summary with other values for some acids (HCl 39,1 against 36,7 on p. 100).
+- F.-M. Raoult, Ann. chim. phys. (6) 2 (1884), acids, table pp. 100-101 (https://archive.org/details/s696id13665450, leaf = page); (6) 4 (1885), salts, pp. 402-403 and 407 (https://archive.org/details/s696id13665470, leaf = page + 2). Tableau VI of (6) 2, pp. 82-83 (IMG, leaves 82-83) is a second list of M × A; Arrhenius used it for some rows (bases; CaCl2 49,9; SrCl2 51,1; CuCl2 47,8; Ca(NO3)2 37,4) and not for others (HCl: 39,1 there, printed 1·98 follows 36,7 of p. 100).
 - Column heads p. 100: "Poids moléculaires. M. | Abaissements du point de congélation par gramme d'acide, dans 100gr d'eau. A. | Abaissements moléculaires. M × A." Footnote of the salt tables, pp. 402, 403, 407: "Pour 1gr de sel dans 100gr d'eau."
 - So the t of Arrhenius is Raoult's M × A: per gramme-molecule in 100 g of water, computed from the lowering per gramme. Raoult measured and reduced; Arrhenius divided by 18·5.
-- Of 47 rows compared, 45 agree with M × A / 18·5 to the printed figure. They include the worst ones: H3PO4 42,9 (2·32), H2SiF6 45,6 (2·46), HIO3 24,0 (1·30), MgSO4 19,2 (1·04), ZnSO4 18,2 (0·98), CuSO4 18,0 (0·97), Na2SO4 35,4 (1·91), AgNO3 29,6 (1·60). So the large H3PO4 disagreement is Raoult's printed number, not a slip of Arrhenius.
-- Two disagree: SrCl2 50,7 gives 2·74, printed 2·76; CaCl2 46,6 gives 2·52, printed 2·70. Cause not found (no other Raoult value located). With 2·52 the CaCl2 row would differ from the conductivity value 2·50 by 0·02 instead of 0·20.
-- Ca(NO3)2: not in the salt tables read (pp. 402-403, 407). Printed 2·02 is also the value of Pb(NO3)2 (37,4). Source of the Ca value not found.
+- Of 55 rows compared, 54 agree with M × A / 18·5 to the printed figure and 1 is a rounding (KNO3: 30,8 gives 1·665; unrounded 101 × 0,305 = 30,805; printed 1·67). No row disagrees. They include the worst ones: H3PO4 42,9 (2·32), H2SiF6 45,6 (2·46), HIO3 24,0 (1·30), MgSO4 19,2 (1·04), ZnSO4 18,2 (0·98), CuSO4 18,0 (0·97), Na2SO4 35,4 (1·91), AgNO3 29,6 (1·60). So the large H3PO4 disagreement is Raoult's printed number, not a slip of Arrhenius.
+- The two Raoult lists differ for some salts (CaCl2 46,6 in 1885 against 49,9 in 1884; SrCl2 50,7 against 51,1). With the 1885 value the CaCl2 row would differ from the conductivity value 2·50 by 0·02 instead of 0·20 (agent).
 - CdI2, CdSO4, Cd(NO3)2 are Rüdorff's (paper p. 636); not opened.
 - p. 101 (Raoult): the acids fall into two groups, a normal one near 40 and one near 20 ("l'abaissement normal moitié du précédent"); H3PO4 (42,9) is in the normal group, HIO3 (24,0) in the anomalous one.
 
@@ -197,7 +198,7 @@ The stated 5 per cent for each column does not cover the spread: 43 of 86 rows d
 - F. Kohlrausch, Wied. Ann. 26 (1885), Tabelle IV "Abgerundete Tabellen für das specifische moleculare Leitungsvermögen k/m", pp. 195-196 (https://archive.org/details/sim_annalen-der-physik_1885_26_10, leaves 34-35): 10⁸ k/m for m = 0,00001 to 10 (gramme-equivalents per litre, relative to mercury).
 - Agent's test: α = k/m at the concentration / the largest value in the column (the agent's rule for the limit; Arrhenius's own rule is not printed). For 20 substances (HCl, HNO3, H2SO4, KOH and 16 salts), at 1 g per 100 cm³ the mean difference from the printed α is 0.013 (HCl 0.898 against 0·90; H2SO4 0.599 against 0·60; MgSO4 0.406 against 0·40). At 1 g per litre it is 0.134.
 - CONCLUSION: the printed α belong to about 1 g in 100 cm³ (or 100 g of water), the same concentration as Raoult's A. The sentence of p. 633, "1 g ... in 1 l Wasser", and the definition of t for one gramme-molecule "in einem Liter Wasser" are both wrong by a factor of 10 (errors of the author or of the print; the Swedish text was not opened). This replaces the "not proven" flag of the section on p. 633.
-- Not checked: Ostwald's values for the weak acids (J. prakt. Chem. 30-33 not opened; Ostwald's ZPC 1 papers, pp. 74 and 97, give measurements from v = 32 l upward, seen on the first pages only).
+- The limit rule is the agent's, so the fit for α is strong evidence and not a printed statement; the factor 10 for t rests on Raoult's own footnote. The paper names Ostwald, not Kohlrausch, as its source for acids and bases; Ostwald's values were not opened. Not checked: Ostwald's values for the weak acids (J. prakt. Chem. 30-33 not opened; Ostwald's ZPC 1 papers, pp. 74 and 97, give measurements from v = 32 l upward, seen on the first pages only).
 
 ## The failure of the dilution law for strong electrolytes: search record
 OCR keyword search ("Verdünnungsgesetz" with nicht / stark / Abweichung / Salz) of ZPC 2 (1888) and ZPC 3 and 4 (1889). No statement by Ostwald, Arrhenius or van 't Hoff that the law fails for strong acids or salts was found (OCR; a search, not a reading). ZPC 4 has a sentence on organic BASES that do not follow it (atropine and others): a different matter. Gap.
@@ -350,6 +351,15 @@ Law as m²/(v(1 − m)) = K; μ∞ taken from the sodium salts; acids: acetic (1
 - van 't Hoff 1887: ZPC 1, dateline p. 508; see the van 't Hoff section.
 - Date of issue of Arrhenius 1887: 27 December 1887 is taken from chapter 29 (ledger L29), not re-checked.
 
+## Symbols of 1884 (part 2)
+| symbol | meaning | unit | first page | book |
+|---|---|---|---|---|
+| (activity coefficient; in formulas α, β, γ, δ for four electrolytes) | ions present / ions of complete conversion | 1 | part 2, p. 5 | not α of 1887 in value: never computed absolutely |
+| λ | molecular conductivity | 10⁻⁸, relative to mercury (from Kohlrausch) | p. 14 | |
+| n, p, q | equivalents of acid, water, salt at the start | equivalents | pp. 22-25 | |
+| x | equivalents transformed at equilibrium | equivalents | p. 22 | |
+| a (part 1) | exposant de dilution | 1 | part 1, § 9 | |
+
 ## Chains of the result ids
 
 **E:Arrhenius:R1** (definition / model of the time). Data on conductivity and dilution (part 1) → ammonia and weak acids read as a chemical equilibrium of an active and an inactive part (part 2, pp. 3-5, props 14, 15) → definition of the activity coefficient by ions (pp. 5-6) → Williamson-Clausius motion (p. 6) → active = takes part in the circular currents (p. 13) → mass action with α × amount (props to 32) → comparison with Guldberg and Waage (pp. 87-89). Gaps: no absolute α (p. 16); the nature of the difference left open (p. 5). A modern proof needs: nothing to add as a proof; it is a model. The mass-action law follows from chemical potentials of an ideal dilute solution (part 50, step 5).
@@ -369,7 +379,7 @@ Law as m²/(v(1 − m)) = K; μ∞ taken from the sodium salts; acids: acetic (1
 |---|---|---|
 | van 't Hoff's law | Sv. Vet.-Ak. Handl. 21, Nr. 17 (1886) | not opened here (chapter 29) |
 | Clausius's hypothesis | Pogg. Ann. 101, 347 (1857) | not opened |
-| Freezing data | Raoult, Ann. (5) 28, 133; (6) 2, 66, 99, 115; (6) 4, 401 | (6) 2 and (6) 4, IMG; (5) 28 not read |
+| Freezing data | Raoult, Ann. (5) 28, 133; (6) 2, 66, 99, 115; (6) 4, 401 | (6) 2 and (6) 4, IMG; (5) 28 (organic bodies) not read |
 | Conductivities, salts | Kohlrausch, Wied. Ann. 6; 26, 161 | vol. 26 pp. 195-196, IMG; vol. 6 not opened |
 | Conductivities, acids and bases | Ostwald, J. prakt. Chem. 30-33; ZPC 1, 74 and 97 | only first pages of ZPC 1 papers |
 | Three cadmium values | Rüdorff, from Ostwald, Lehrbuch 1, 414 | not opened |
@@ -496,6 +506,56 @@ Law as m²/(v(1 − m)) = K; μ∞ taken from the sodium salts; acids: acetic (1
 - edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaf 285 (p. 272), IMG
 - limits: the objector is not named
 
+### L30-D13
+- claim: Arrhenius wrote in 1884 that in perfectly active electrolytes the ions are completely free in their movements around one another.
+- class: quote
+- source: Arrhenius, Recherches, part 2, p. 72.
+- type: D
+- quote: "Les iones sont complètement libres dans leurs mouvements les uns autour des autres"
+- translation: "The ions are completely free in their movements around one another" (translation by the agent)
+- edition opened: https://archive.org/details/recherchessurla00arrhgoog, leaf 143, IMG
+- limits: no statement found that a free ion counts as a separate particle
+
+### L30-D14
+- claim: Arrhenius asked Professor Hammarsten of Uppsala about an application of the theory to stomach acid, and Hammarsten answered.
+- class: tie
+- source: same, part 2, p. 31, footnote 1.
+- type: D
+- quote: "A notre demande sur la valeur de cette explication, M. Hammarsten, professeur à l'université d'Upsala, nous répondit"
+- translation: "On our asking about the value of this explanation, Mr Hammarsten, professor at the university of Uppsala, answered us" (translation by the agent)
+- edition opened: same, leaf 102, IMG
+- limits: form of the answer (letter or talk) not stated
+
+### L30-D15
+- claim: van 't Hoff wrote in a paper dated September 1887 that the deviation from Avogadro's law can be computed from conductivity on Arrhenius's assumption.
+- class: content of a paper
+- source: van 't Hoff, Die Rolle des osmotischen Druckes in der Analogie zwischen Lösungen und Gasen, Z. phys. Chem. 1, 1887, p. 501.
+- type: D
+- quote: "da bei Arrhenius' Annahme die Abweichung von Avogadros Satz aus der Leitungsfähigkeit berechenbar ist."
+- translation: "since on Arrhenius's assumption the deviation from Avogadro's law can be computed from the conductivity." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1, leaf 506, IMG
+- limits: dateline of p. 508 "Amsterdam, September 1887"
+
+### L30-D16
+- claim: The German paper of 1887 states that it comes from the Stockholm Academy's Öfversigt of 8 June and 9 November 1887.
+- class: date
+- source: Arrhenius, Z. phys. Chem. 1, 1887, p. 631.
+- type: D
+- quote: "(Aus dem Öfversigt der Stockholmer Akademie der Wissenschaften vom 8. Juni und 9. November 1887.)"
+- translation: "(From the Öfversigt of the Stockholm Academy of Sciences of 8 June and 9 November 1887.)" (translation by the agent)
+- edition opened: same item, leaf 636, IMG
+- limits: the Swedish text was not opened
+
+### L30-D17
+- claim: Ostwald gave the dilution law for binary electrolytes in a paper dated January 1888.
+- class: content of a paper
+- source: Ostwald, Zur Theorie der Lösungen, Z. phys. Chem. 2, 1888, pp. 36-37.
+- type: D
+- quote: "Daraus folgt als für alle binären Elektrolyte gültiges Verdünnungsgesetz"
+- translation: "From this follows, as a dilution law valid for all binary electrolytes" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2, leaves 47-48, IMG
+- limits: preliminary note without data; dateline "Leipzig, II. chem. Laboratorium. Jan. 1888."
+
 ## Episode proposals
 1. Situation: 6 June 1883, the memoir is presented in Stockholm; printed 1884. Work: active and inactive parts, mass action (part 2, pp. 5-36). Consequence: the 1887 paper takes it up (p. 632).
 2. Situation: van 't Hoff's paper dated Amsterdam, September 1887, p. 501, credits a letter of Arrhenius and asks for the conductivity test. Work: the 90-row table (ZPC 1, 631-648). Consequence: issue of 27 December 1887 (chapter 29 date).
@@ -504,7 +564,6 @@ Law as m²/(v(1 − m)) = K; μ∞ taken from the sodium salts; acids: acetic (1
 ## Not found, not legible, open
 - The Swedish Öfversigt text of 1887: not opened.
 - The 1884 text: not read line by line; OCR for most pages; tables of part 1 not transcribed (except p. 36 in part); the thermochemical sections of part 2 not read.
-- Values of CaCl2, SrCl2 (freezing) and the source of Ca(NO3)2: not found.
 - Weak-acid conductivities (J. prakt. Chem.), Rüdorff, Grotrian, Klein: not opened.
 - A statement of 1887-1889 that the dilution law fails for strong electrolytes: not found.
 - A printed attack by a named opponent before 1890: not searched beyond the two papers.

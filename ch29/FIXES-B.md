@@ -72,3 +72,5 @@ All 2 blocking and 12 non-blocking items were confirmed and applied with US spel
 | N11, N12 | Note [^296-12] form; evidence record for leaves n202 and n4. | Applied. |
 
 §29.6: no items yet in REVIEW-B2.md.
+
+Ties, cross-check: ep296.md and CH29-FRAME.md make no statement on ties with Raoult, de Vries or Pfeffer. The Chapter 29 block of LIVES.md (items 2.5, 2.6, 2.8) agrees with the new text of §29.7.

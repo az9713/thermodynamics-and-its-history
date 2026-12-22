@@ -1,5 +1,5 @@
 <!-- OWNER (team lead, 00:38): this reviewer covers 29.5, 29.6, 29.8 and the captions. 29.7 is with another reviewer (REVIEW-B3.md). -->
-# Chapter 29, review B2. Sections covered: 29.5, 29.8, image captions (in progress). 0 blocking, 18 non-blocking
+# Chapter 29, review B2. Sections covered: 29.5, 29.6, 29.8, image captions (in progress). 1 blocking, 20 non-blocking
 
 Paths are relative to the book root. "Image" means I opened the page image in this review.
 
@@ -83,3 +83,21 @@ C5. code/ch29/add_figures.py, CAPTIONS and ANCHORS: entries for amsterdam-groenb
 ### Checked and found correct
 
 Identity, page number, maker and date of the other captions against the images and the manifest. The Pfeffer portrait caption gives the limit (identification by Wikimedia Commons). The portraits' identities rest on the manifest; only the signatures and printed imprints on the van 't Hoff, Ostwald, Raoult and Arrhenius plates were read on the images.
+
+## 29.6 (ch29/ep296.md)
+
+### Blocking
+
+B1. ch29/ep296.md:151, "Its letters are reversed from the frame of this chapter, so declare them:". "Frame" is the working name of the chapter head, and "so declare them" is an instruction to the writer that is now in the reader's text. Replacement: "Its letters differ from those used elsewhere in this chapter: here $P$ is the pressure of the gas and $p$ the osmotic pressure of the solution," and continue with "each when one molecular quantity of oxygen ..." (delete the second "in this argument $P$ is the pressure of the gas and $p$ the osmotic pressure of the solution").
+
+### Non-blocking
+
+6a. ch29/ep296.md, "#### 5. The test against Pfeffer's temperatures", last sentences. The book's judgement replaces the memoir's own, which is not reported. p. 11 (image): "la loi de Gay-Lussac exigeant a = 273 on peut dire qu'il y a une coïncidence satisfaisante." Add before "The spread of $\theta_0$": "The memoir calls this “une coïncidence satisfaisante” (“a satisfactory coincidence”, this book's translation)."
+
+6b. ch29/ep296.md, note [^296-2]: the title-page link ends in page/n531, which is a blank leaf; the title page is page/n532 (PDF page 533, rendered). Replacement: https://archive.org/details/svenskavetenskap21kung2/page/n532/mode/1up
+
+### Checked and found correct
+
+- Images opened: Stockholm pp. 6-11, 21, 22, 45, 46; German pp. 481-483, 485, 486, 490 (and p. 489 in the image file of the book); French article p. 246.
+- Word for word: the sum of works (p. 6); the three phrases on p. 7; "50,5 Mm." and the piston sentence (p. 8); the attraction of each particle (p. 8); the table (p. 9); internal work (p. 10); the table of $\theta_0$ and its means (p. 11); the exponent sentence and the reversed formula (p. 21); "halbdurchlässige Wände" (p. 482); the piston condition and "ideale Lösungen" (p. 483); internal work (p. 486); "was zu beweisen war" and "linken" (p. 490); "wenigstens bei derselben Temperatur und Konzentration" (p. 489).
+- The printed $P$ for $Q$ (French p. 246). Pfeffer's two added salts (pp. 25-26, machine-read text).
