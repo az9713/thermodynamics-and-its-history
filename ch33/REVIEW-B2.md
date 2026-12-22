@@ -1,4 +1,5 @@
-STATUS: IN WORK
+STATUS: COMPLETE
+Verdict: not ready as it stands. 6 blocking, 16 non-blocking.
 
 # Chapter 33, review B2. History, sources, quotations, persons, captions in 33.4, 33.5 and 33.6
 
@@ -89,3 +90,79 @@ Replacement:
 > Paschen expects it to work at low temperatures, for which some measurements by F. Kurlbaum already seem to speak, and to be costly at high ones; for these the paper proposes another arrangement, a glowing body inside a reflecting cavity.[^335-22]
 
 ## 33.6
+
+Line numbers: ep336.md / chapter33.md. The figures are only in chapter33.md.
+
+### Blocking
+
+**6A. Caption of Fig. 33.27. chapter33.md:1110-1111.**
+Wrong: "the cavity as a vessel in a bath". Page 401, Figs. 2 and 3, shows the iron cavity C in a fireclay furnace with a gas flame (Fig. 2) and C alone (Fig. 3). The bath is Fig. 1. Evidence: the chapter image itself; p. 402, "das eiserne Hohlgefäss C (Fig. 2 u. 3), welches in dem Chamotteofen KK erhitzt werden konnte".
+Replacement (alt text and caption): "Page 401, Figs. 2 and 3: the iron cavity in its furnace, and the cavity alone."
+
+**6B. Range of the furnace. ep336.md:39; chapter33.md:1106.**
+Wrong: "Above 500 °C an iron vessel in a furnace took over". It took over above 600 °C (p. 402, heading "3. Temperaturen über 600° C."). 500 °C is the limit above which thermocouples measured (p. 401). The sentence before it gives the bath as 200 to 600 °C, so the text contradicts itself. Also, the gas thermometer is not "of Holborn and Wien": they connected the thermocouples to it.
+Replacement for the three sentences from "From 200 to 600 °C" to "within 1 or 2 degrees.":
+"From 200 to 600 °C the cavity was a hollow copper sphere in a bath of molten saltpeter inside an iron kettle; the bath could be held for half an hour or longer to within 1 or 2 degrees. Above 600 °C an iron vessel in a furnace took over. Thermometers served up to about 500 °C; above that the temperature was read with three thermocouples that Holborn and Wien had compared with a gas thermometer."
+
+**6C. Date of Wanner and Paschen. Consequence table, ep336.md:256; chapter33.md:1358. Note 336-38, ep336.md:305; chapter33.md:2527.**
+Wrong: "reported February and April 1899". Their paper was presented to the Berlin Academy on 12 January 1899. Paschen, p. 419, note 1: "Diese Berichte 12. Januar 1899". February and April are two later papers that quote it. The row also stands in a table of tests on cavities, but the radiator was platinum coated with iron oxide in a reflecting envelope (February paper, p. 37, note 3).
+Replacement row:
+"| 14440 | Wanner and Paschen | 12 January 1899 | isochromates between 0.48 and 0.67 μ, by photometry, from platinum coated with iron oxide in a reflecting envelope[^336-38] |"
+Add to note 336-38: "Paschen 1899, p. 419, gives the date, 12 January 1899, and calls the value considerably less accurate than that of April. Lummer and Pringsheim wrote in February that the conclusions of Paschen and Wanner cannot be judged until it is known how closely their radiator obeys the formula (p. 37, note 3, running on to p. 38)."
+
+**6D. Last sentence of 33.6. ep336.md:264; chapter33.md:1366.**
+Wrong: "had printed by 3 November 1899". 3 November is the day of the session (p. 215, "Vorgetragen in der Sitzung vom 3. November 1899"); the print is later. Also "went no further than this" leaves out p. 224: the cavity used does not reproduce the formula exactly.
+Replacement:
+"In the paper of 3 November 1899 Lummer and Pringsheim claimed this much: the deviations are of a systematic nature and probably not accidental, and the cavity that they had used does not reproduce the formula exactly. On the validity of the formula they reserved a final judgment."
+
+### Non-blocking
+
+**6e. Fig. 33.23, chapter33.md:1053-1054.** img/MANIFEST.md says the card prints "Technische Reichsanstalt" and that the identity is an inference. Replacement caption: "A postcard of 1913, later than the events, with the printed name “Technische Reichsanstalt”; it is taken here to show the Physikalisch-Technische Reichsanstalt in Charlottenburg."
+
+**6f. ep336.md:190; chapter33.md:1287.** "In the same year H. Rubens reworked" follows a sentence on Beckmann, whose work is of 1898 (note 336-31). Rubens is of 1899. Replacement: "In 1899 H. Rubens reworked".
+
+**6g. First report of the November results, ep336.md:175; chapter33.md:1272.** Left out: p. 215, note 1, says that the results had in the main been reported on 19 September 1899 at Munich. Add after "three new series.": "A footnote of the paper says that the results had in the main been reported on 19 September 1899 to the physics section of the Naturforscherversammlung (the assembly of German scientists) at Munich.[^336-28]"
+
+**6h. ep336.md:190; chapter33.md:1287.** Left out: p. 221 says that formula (3), with A = 2940 and B = 2188·10^-17, in general represents the experiments well ("im allgemeinen die Versuche gut wiedergiebt"). Without it the reader sees only the deviations. Add before "The isochromates bore on the question of chance.": "With these values of $A$ and $B$, they write, formula (3) of their paper, which is (33.241), in general represents the experiments well.[^336-30]" Then in note 336-30 use "pp. 219–221".
+
+**6i. The objection of February 1899 to Wien's derivation, ep336.md:73; chapter33.md:1155.** Left out: pp. 30-31 call the hypotheses of 1896 arbitrary and the reasoning not free from objection, and call the use of the gas result for a cavity "unerlaubt". Add at the end of that paragraph: "The same paper objects to the derivation of 1896: its hypotheses, the authors write, are arbitrary, and to apply the result for a gas to a cavity seems to them inadmissible.[^336-11]" In note 336-11 use "pp. 30–32".
+
+**6j. Kurlbaum's part, ep336.md:73 and :39; chapter33.md:1155 and 1106.** Kurlbaum has a portrait and a figure, but the text does not say what the instruments owe to him.
+- Replace "Its total radiation had been shown to follow the fourth power; the authors cite work of Lummer with F. Kurlbaum for this." with "For this electrically heated black body they cite a paper of 1898 by Lummer with F. Kurlbaum, and they say that its total radiation had been shown to follow the fourth power."
+- Add after "takes one narrow piece of it.": "The strip was made in the manner of the surface bolometer of Lummer and Kurlbaum (Fig. 33.29)." (February paper, p. 31.)
+- Replace "the absorbing receiver was covered with platinum black" with "the receiver was a surface bolometer of Lummer and Kurlbaum, its platinum strips covered with platinum black" (1897, p. 397).
+
+**6k. ep336.md, subsection 7 ("The converse holds too"); chapter33.md:1237.** Lummer and Pringsheim drew this converse themselves (November, pp. 223-224) and named Wien's step. Add after "gives (33.241).": "Lummer and Pringsheim argued in this way in November 1899: perfectly straight isochromates force the form $F(\lambda)e^{-f(\lambda)/T}$, and from that form Wien had derived the law.[^336-32]" In note 336-32 use "pp. 223–224".
+
+## Checked and found correct in 33.6
+
+- Quotations, word for word against page images: Wien and Lummer p. 453 (italics as the note says); Lummer and Pringsheim 1897 pp. 396 and 410; February 1899 pp. 34, 36-37; Paschen pp. 407, 415, 419; November pp. 222, 223, 225, 226.
+- Numbers against page images: 1897 table (13 rows, p. 408); February tables I-IV (pp. 33, 36, 39, 40); November table I (8 rows, p. 218); Paschen's bolometer tables II-V (pp. 413-414), soot strip (p. 412), lg J table and c2 (p. 416), value and limit (p. 419).
+- Apparatus: February pp. 31-33; November pp. 215, 216, 219-221; Paschen pp. 408-411; 1897 pp. 396, 400-402.
+- Sessions: 3 February, 27 April (presented by Planck, p. 405), 3 November 1899; 2 February 1900 (p. 37 image). 83 days from 3 February to 27 April.
+- 373 to 723 degrees absolute and 2 to 9 μ (November p. 226; Paschen p. 416).
+- Rubens: 24.4 μ and 24250, two bands and 26000, "one might be tempted" (OCR text of Annalen 69).
+- Figs. 33.25, 33.26, 33.29, 33.30, 33.32, 33.33 against page image or manifest.
+
+## Not checked
+
+- Beckmann's dissertation; Wanner and Paschen, Sitzungsberichte 1899 pp. 5-11; Lummer and Kurlbaum 1898. None was opened.
+- Rubens was read in OCR text only, so the page numbers 583 and 585-586 are not confirmed.
+- Print or issue dates of Annalen 63 and of Verhandlungen 1, nos. 1 and 12. Paschen 1897 p. 665.
+- Images of Figs. 33.23, 33.24, 33.28 (manifest rows only). Image rights beyond the manifest.
+- Neue Deutsche Biographie pages (compared with the saved report sheets only). The evidence report was read in part only.
+- The least-squares fits, standard errors and ratios of this book (physics reviewer). The sentence on Boltzmann 1884 (belongs to 33.3).
+
+## The team lead's points
+
+1. Wien's life: agrees with the transcription of the recollection, apart from 4a to 4c. The transcription is not a page image of 1927.
+2. Order of the 1896 papers: the text says that the printed dates do not settle it. Correct. The quotations of 1897 agree with the images; one translation drops "allein" (5d).
+3. Hypotheses of 1896 and their proof: quotations correct. Paschen's demand is misreported (5A, 5B). Wien's own statement on the uncertainty is left out (5c).
+4. Measurements of 1897, February, November and April: the numbers agree. Temperatures 373 to 723 are correct. Session dates are correct. One "printed by" is a session date (6D). The furnace range is wrong (6B).
+5. Rubens and Beckmann: values agree; one ambiguous year (6f). Beckmann was not opened, and note 336-31 says so.
+6. Kurlbaum: named once in the running text of 33.6; see 6j.
+7. Belief and rivalry: no statement of this kind without a document was found. The opposite gap exists: two documented objections are left out (6C note, 6i).
+
+## Verdict
+
+Not ready as it stands. **6 blocking** (5A, 5B, 6A, 6B, 6C, 6D) and **16 non-blocking** (4a-4e, 5c-5f, 6e-6k). One repair pass with the texts above is enough.

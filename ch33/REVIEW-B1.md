@@ -1,4 +1,6 @@
-STATUS: IN WORK
+STATUS: COMPLETE
+
+Verdict: repair before release. Blocking items: 4 (B1-B4). Non-blocking items: 11 (N1-N11).
 
 # Chapter 33, review B1. History and sources: chapter head, 33.1 to 33.3
 
@@ -106,3 +108,52 @@ Replace "for the direction of the institute from October 1866, type H." with:
 - The birth date and place: Boltzmann, *Populäre Schriften* p. 92, footnote 1 (image).
 - Lummer and Pringsheim 1897, p. 395 (the image in ch33/img): agrees.
 - Not opened: Dulong and Petit, Draper, Ericsson, Soret, Wüllner and Tyndall (the text says so where it matters).
+
+## 33.3 (ch33/ep333.md)
+
+### Blocking
+
+**B4. The year in which Boltzmann met Bartoli's mirrors is wrong.** Line: ep333.md:7; chapter33.md:464.
+
+The text says: "In 1884, at Graz, Boltzmann met Bartoli's mirrors". The first Boltzmann paper, p. 31 (image), says that E. Wiedemann drew Boltzmann's attention to Bartoli's memoir "on the occasion of my abstract" of Eddy's paper. The footnote of that page gives the abstract as *Beiblätter* 7, p. 251, 1883. Bartoli's reprint, p. 193 (image), also gives the abstract as 1883. The year 1884 is the year of the two papers, not of the first contact. Note 333-9 and section 3 already give the abstract with its year, so the Situation contradicts them.
+
+Replace the sentence "In 1884, at Graz, Boltzmann met Bartoli's mirrors and, within two papers of one volume of the *Annalen der Physik und Chemie*, turned the argument into a derivation of Stefan's law." with:
+
+"Boltzmann learned of Bartoli's mirrors when writing an abstract, printed in 1883, of a related paper. In 1884, in two papers of one volume of the *Annalen der Physik und Chemie*, the first signed at Graz, Boltzmann turned the argument into a derivation of Stefan's law."
+
+### Non-blocking
+
+**N8. Boltzmann's second way out is left out.** Line: ep333.md:73; chapter33.md:530. Pages 38–39 (images) say that the contradiction with the second law could also be removed by another hypothesis: a resistance of the medium, like friction, on bodies in it. Boltzmann does not reject it. Because heat passing through the walls can remove the contradiction at small speeds of the surface B, the resistance might count only at large speeds, and the process could then hardly be computed, since it would not be reversible. The sentence that the text quotes from p. 39 follows directly on this. A reader is not told that Boltzmann left this alternative open in March 1884. Insert before "The paper closes with a reason":
+
+"Boltzmann leaves one other way out open. The contradiction could also be removed if the medium resisted bodies that move in it, as friction does. Heat passing through the walls could remove the contradiction when the mirror moves slowly, so such a resistance might be large only at high speeds. The process could then hardly be computed, because it would not be reversible (pp. 38–39)."
+
+**N9. "Stated purpose" is stronger than the print.** Line: ep333.md:171; chapter33.md:643. Page 200 (image): "il mio scopo essendo principalmente quello di stabilire la mia priorità ( di otto anni ) sull' Eddy". The word "principalmente" is missing. Replace "Its stated purpose was to establish" with "Its stated chief purpose was to establish".
+
+**N10. Bartoli's later experiment is left out.** Line: ep333.md:33; chapter33.md:490. Page 201 (image) says that Bartoli took up the experiment again in a different form, and that the results, still incomplete, were placed in a sealed packet given to an academy in March 1882. Without this, the reader takes the test of 1874 as Bartoli's last. Add after "could not tell whether the radiation or a disturbance caused it.":
+
+"Bartoli adds that a later experiment of another form gave results, still incomplete, that went into a sealed packet given to an academy in March 1882."
+
+(Keep the note mark [^333-7] after the added sentence, and change "pp. 198–201" only if needed: p. 201 is already in the range.)
+
+**N11. Note 333-25 is marked type H, and it names no historian.** Line: ep333.md:209; chapter33.md:2430. It is a computation from modern constants. Replace "Type H. Computed from" with "Computed from".
+
+### Checked and found correct (33.3)
+
+- Bartoli's reprint, pp. 193–202, all ten pages as images: publication at Florence in July 1876 by Le Monnier; the reprint of pp. 22–27; the mirror cycle; the two quotations on pp. 195 and 197; the formula and the numbers of pp. 197–198 (0.293833; 428; 298 000 000; 0.84 mg/m²); the experiments of 1874; the conclusion and the reservation on p. 200; the lever test; the four ways out on pp. 200–202; the signature "Firenze 1. Maggio 1884"; the postscript quotation on p. 202, word for word.
+- Which text of Bartoli was read: the text and note 333-1 say that it is the reprint of 1884 and that the memoir of 1876 was not opened. This is stated correctly.
+- Boltzmann, first paper, pp. 31–39 (pp. 32–39 and 31 as images; p. 33 also as an image, which agrees with note 333-11): the quotations on pp. 32, 34, 35, 38 and 39, the four surfaces, the assumptions, the reversible cycle, the numbers on p. 38, the signature "Graz, im März 1884".
+- What Boltzmann took from Bartoli: the cycle with mirrors and the idea of a force on the mirror. Boltzmann says that Bartoli treats two special cases (p. 33, footnote) and that the printed result agrees with Bartoli's apart from the numerical factor (p. 38). The text says the same.
+- Second paper, pp. 291–294 (all four pages as images): the quotations on pp. 291, 293 and 293–294, the cube, the oblique rays, footnote 2 on p. 292, the cylinder. The caption of Fig. 33.14 agrees with p. 293.
+- Maxwell, Art. 792, p. 391 (image): the quotation is word for word, and the factor 1/3 is not in the article.
+- Lebedew 1901, pp. 433, 457 and 458 (images): title, the error of about 20 percent for white light, and the conclusion. Nichols and Hull 1903, pp. 225, 261 and 263 (images): the differences of −0.6, +1.1 and −0.6 percent and the "probable errors". Both are marked as later knowledge in the text.
+- Stefan's relation to Boltzmann and the quotation of note 333-2: Populäre Schriften, p. 102 (image).
+- Not opened or not checked: the memoir of 1876; Eddy's paper; the Beiblätter abstract; the biography by Gliozzi (born 1851, Pisa, Bologna 1874–1876 taken from the evidence report); Lecher; Wien 1893 (note 333-28, outside my part); the title page of Maxwell (the year 1873 is from Boltzmann's footnote and the file of the scan).
+
+## Chapter head (ch33/chapter33.md, lines 1–42)
+
+No item.
+
+- Planck 1897, p. 58 (image): the quotation of note 330-1 is word for word, with the date of the session.
+- Kirchhoff, p. 300: the quotation of note 330-2 agrees (same page as checked in 33.1).
+- Planck's preface is dated April 1897, as §31.8 and chapter31.md say.
+- Not checked: the statements on Planck of May 1899 and March 1900 and the Charlottenburg measurements (the later sections belong to other reviewers).
