@@ -23,6 +23,9 @@ def dissociation_numbers():
         K_c = (c2 / C0) ** 2 / (c1 / C0)
         K_p = (c2 * R * T / P0) ** 2 / (c1 * R * T / P0)
         assert isclose(K_c, 4 * K_his, rel_tol=1e-12)
+        want = {26.7: (0.001688, 0.006750, 0.1682), 111.3: (0.1927, 0.7709, 24.63)}[t]
+        for got, printed, tol in zip((K_his, K_c, K_p), want, (6e-7 if t < 50 else 6e-5, 6e-7 if t < 50 else 6e-5, 6e-5 if t < 50 else 6e-3)):
+            assert abs(got - printed) < tol
         assert isclose(K_p, K_c * C0 * R * T / P0, rel_tol=1e-12)
         assert isclose(K_p, 4 * x * x / (1 - x * x) * ATM / P0, rel_tol=1e-12)
         print(f"t={t}: x={x:.6f} c1={c1:.3f} c2={c2:.3f} mol/m3 K_his={K_his:.6f} "

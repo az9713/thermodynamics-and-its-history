@@ -32,6 +32,13 @@ def densities():
     T1, T2 = 299.7, 384.3
     ratio = quotient(1.65, 111.3) / quotient(2.65, 26.7)
     span = 1 / T1 - 1 / T2
+    # text: the ratio and both mean heats follow from the unrounded fractions
+    assert round(ratio, 1) == 114.2
+    kc = [4 * x * x / (1 - x * x) * 101325 / (R * T) / 1000 for x, T in ((x1, T1), (x2, T2))]
+    kp = [4 * x * x / (1 - x * x) * 101325 / 1e5 for x in (x1, x2)]
+    assert round(R * log(kc[1] / kc[0]) / span / 1000, 2) == 53.63
+    assert round(R * log(kp[1] / kp[0]) / span / 1000, 2) == 56.45
+    assert round(R * (log(kp[1] / kp[0]) - log(kc[1] / kc[0])) / span / 1000, 2) == 2.81
     print(f"x1={x1:.6f} x2={x2:.6f} Q1={quotient(2.65, 26.7):.6e} Q2={quotient(1.65, 111.3):.6e}")
     print(f"ratio={ratio:.4f} ln={log(ratio):.5f} span={span:.6e} q={q:.1f}")
     two_modern, two_his = 2 * R / CAL, 2 * R / (KGFM_PER_KCAL * G0 / 1000)

@@ -1,4 +1,4 @@
-# Chapter 29, review B1. Sections covered so far: chapter head, 29.1, 29.2 (in progress). 0 blocking, 7 non-blocking
+# Chapter 29, review B1. Sections covered so far: chapter head, 29.1 to 29.4 ("Not found" to follow). 0 blocking, 9 non-blocking
 
 Paths are relative to the book root. "Image" means I opened the page image in this review.
 
@@ -49,3 +49,44 @@ None.
 - "These ... record no meeting" is right: the pages give use of work only.
 - §28.2 of Chapter 28 does hold Maxwell's requirement that as many pairs pass into new velocities as pass back.
 - No working names in the four episodes or in the head, apart from the ordinary word "frame" in two places (a translation in 29.3, a physical sense in 29.4).
+
+## 29.3
+
+### Blocking
+
+None.
+
+### Non-blocking
+
+None.
+
+### Checked and found correct
+
+- Opened on the image: *Études* pp. 115, 127, 128, 129, 130, 133, 134; Stockholm memoir pp. 4, 19, 20.
+- The quotations from pp. 115, 127, 128, 130, 133 (the heat-capacity clause) and 134, and from the memoir pp. 4 and 19, are word for word, on the pages the notes give. "Twelve pages later" is right (115 to 127).
+- "The book leaves the proof out" and "Van 't Hoff printed a proof in 1886" agree with p. 128 and with the memoir pp. 19–20 (the law is derived there from relation (5), as the text says). Presentation date and imprint year are kept apart.
+- The footnote of p. 130 limits the deduction as the text says. The cases of pp. 128–130 (Berthelot 65.2 and 66.5, Ostwald 0.963 and 0.99, 1700 and 2250 degrees) agree with the pages.
+- The two remarks of p. 20 on limestone and on solutions agree.
+- Not opened on the image: *Études* pp. 131, 132; memoir pp. 3, 5–7, 14–17, 53 (stored source report). The proofs and the arithmetic belong to another reviewer.
+
+## 29.4
+
+### Blocking
+
+None.
+
+### Non-blocking
+
+4a. ch29/ep294.md, Situation, second quotation of the form: “rend probable”. The page prints “ce qui rend problable” (p. 127, note 1, image). Replacement: "the verb is weaker. The same substitution of $k'/k''$ for $K$ “rend problable” (so printed, for *probable*; “makes probable”, this book's translation) this form."
+
+4b. ch29/ep294.md, "this form" and "The fitted formulas of 1884 use the common logarithm, written $l$, and so does (29.181)". The footnote of p. 127 (image) prints the same form with $\log_n$, the natural logarithm, while pp. 115, 117 and 118 print $\log$. The text does not say so. Replacement for the two sentences "The number 4.6 fixes ... becomes $2\ln10=4.605$": "The number 4.6 fixes a point of notation. The book prints (29.181) with $\log$ on pp. 115, 117 and 118 and with $\log_n$, the natural logarithm, in the footnote of p. 127. The divisor 4.6 belongs to the common logarithm, which the fitted formulas of p. 116 use, written $l$. Since $\ln u=2.3026\log_{10}u$, the gas constant 2 becomes $2\ln10=4.605$." For the same reason, in the paragraph on Arrhenius replace "and the form (29.181), with $A$ and $B$ as constants" by "and the form (29.181), which he writes with the natural logarithm, with $A$ and $B$ as constants" (p. 231, image).
+
+### Checked and found correct
+
+- Opened on the image: *Études* pp. 113, 116, 117, 118, 161, 170, 171, 172, 173, 174 (and 115, 127); Arrhenius 1889, p. 231.
+- The quotations from pp. 115, 116, 117, 118, 161 (principle and footnote), 171 (Thomsen and Berthelot, with 1853 and 1867) and 173, and the Arrhenius sentence on p. 231, are word for word apart from 4a. The page numbers of the notes are right.
+- Schwab made the second and third series in van 't Hoff's laboratory (p. 113). The printed 0.0525 at 90 °C and the three fitted formulas with $\log A=3.76125$ agree with pp. 113 and 116.
+- p. 172: Thomsen 1883, Berthelot's "external energy" and the sentence on the defence agree with the report in the text. The literature of note [^294-8] is the literature of the page.
+- pp. 170 and 174: water near 1000 degrees, the limit at absolute zero and the remark for a variable $q$ agree.
+- Arrhenius's conclusion (no definite solution; a new hypothesis is needed) is on p. 231. No priority or "first" claim stands in 29.4.
+- Not opened on the image: *Études* pp. 112, 114, 162–164, 168; Arrhenius p. 229 (stored source report).

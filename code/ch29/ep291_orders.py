@@ -121,16 +121,44 @@ def check_tubes():
         for got, printed in rows:
             print(f"{name} k={got:.7f} printed {printed}")
             assert abs(got - printed) < 6e-6
-    slow, fast = sum(x for x, _ in di) / 2, sum(x for x, _ in iso[:2]) / 2
+    slow, fast = .0001133, .00081  # the rounded constants that the text states
+    assert abs(sum(x for x, _ in di) / 2 - slow) < 5e-7 and abs(sum(x for x, _ in iso[:2]) / 2 - fast) < 5e-6
     shares = []
     for t, y, _ in mix_rows:
         u, a, b = unreacted(9.87, y), 10 ** (-slow * t), 10 ** (-fast * t)
         shares.append((u - b) / (a - b))
     print("slow fraction needed by each mixture row:", [round(s, 3) for s in shares])
     x = shares[0]
+    assert abs(x - .185) < 5e-4 and round(shares[1], 2) == .33 and round(shares[2], 2) == .43
+    for (t, want_k), want_y in (((155, .00067), None), ((300, .00065), 11.66)):
+        u = x * 10 ** (-slow * t) + (1 - x) * 10 ** (-fast * t)
+        assert round(-log10(u) / t, 5) == want_k
+        assert want_y is None or round((3 - u) * 9.87 / 2, 2) == want_y
     for t, _, _ in mix_rows:
         u = x * 10 ** (-slow * t) + (1 - x) * 10 ** (-fast * t)
         print(f"t={t} share {x:.3f}: constant {-log10(u) / t:.6f}, titre {(3 - u) * 9.87 / 2:.2f}")
+
+
+def check_order_near_one():
+    # order 1.05: u**(1-n) = 1 + (n-1) b t with b = k C0**(n-1)
+    n, b = 1.05, .0318
+    q = {t: log10(1 + (n - 1) * b * t) / ((n - 1) * t) for t, _, _ in P16}
+    assert round(q[2], 4) == .0138 and round(q[90], 4) == .0129
+    assert all(.01237 < v < .01429 for v in q.values())
+    second = [(1 / unreacted(P16_T1, y) - 1) / t for t, y, _ in P16]
+    assert round(second[0], 3) == .033 and round(second[-1], 3) == .188
+    # error of 0.01 in a titre at 8 minutes against the distance from the mean
+    u8 = unreacted(P16_T1, 11.25)
+    mean = sum(log10(1 / unreacted(P16_T1, y)) / t for t, y, _ in P16) / len(P16)
+    need = (mean - log10(1 / u8) / 8) / (2 / (8 * u8 * P16_T1 * log(10)))
+    assert round(need, 2) == .08
+    print(f"order 1.05: quotient {q[2]:.5f} to {q[90]:.5f}; titre error for the 8 min row {need:.4f}")
+    # phosphine: the six printed readings reproduce both printed columns
+    p1, rows = PHOSPHINE
+    for t, p, k1, k4 in rows:
+        u = unreacted(p1, p)
+        assert abs(log10(1 / u) / t - k1) < 6e-6
+        assert round((u ** -3 - 1) / t, 3) == (.023 if t == 9 else k4)
 
 
 def check_identities():
@@ -168,5 +196,6 @@ if __name__ == "__main__":
     check_bromine()
     check_cyanic()
     check_tubes()
+    check_order_near_one()
     check_identities()
     print("Chapter 29.1 PASS")

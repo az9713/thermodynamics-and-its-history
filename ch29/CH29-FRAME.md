@@ -20,7 +20,7 @@ Chapter 10 gives Avogadro's hypothesis, and Chapter 13 (§13.6) the law of ideal
 | $n$ | Order of a rate law | Dimensionless. Amounts of substance are $n_i$, always with an index. |
 | $k_+$, $k_-$ | Rate constants of the two directions | Units set by the order. His $k'$, $k''$. |
 | $Q$ | Concentration quotient of any state | Product of $(c_i/c^\circ)^{\nu_i}$; dimensionless. |
-| $K$ | Equilibrium constant | Value of $Q$ at equilibrium; $K_c$ or $K_p$ when the standard state matters. |
+| $K$ | Equilibrium constant | Value of $Q$ at equilibrium; $K_c$ or $K_p$ when the standard state matters. In §§29.2 to 29.4, $K$ without an index is also his ratio in his units. |
 | $\mathcal K$ | His logarithmic constant of 1887 | $\sum_i \nu_i i_i\ln c_i$; the paper prints konst. |
 | $\kappa_i$ | Exponents fitted in the Guldberg–Waage form | Dimensionless; he prints $k$. |
 | $\mu_i$, $a_i$ | Chemical potential, activity | J/mol; dimensionless. |

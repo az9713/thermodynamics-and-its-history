@@ -124,9 +124,10 @@ assert [round(second(d), 1) for d in (.03, .035, .045, .05)] == [89.2, 92.6, 97.
 assert [round(first(d), 1) for d in (.03, .05)] == [90.9, 99.7]
 assert [round(q * 273 / (q - a) - 273) for a in (3200, 1200)] == [80, 25]
 assert round(Pt, 1) == 323.5 and round(F / cal, -1) == 23060
-# Reicher, p. 147: column rates in mm per minute, span at 95.6
-r1, r2, r51 = (368.75 - 364.75) / 15, (370.75 - 366) / 20, (343.5 - 333) / 60
-assert (round(r1, 2), round(r2, 2), round(r51, 2)) == (0.27, 0.24, 0.17)
+# Reicher, p. 147: falls and net rates (mm, mm per minute), span at 95.6
+assert (368.75 - 364.75, 370.75 - 364.75, 370.75 - 366, 368.75 - 366, 110 - 5) == (4, 6, 4.75, 2.75, 105)
+r56, r51, r61 = (368.75 - 366) / 105, (343.5 - 333) / 60, (361.5 - 342.75) / 55
+assert round(r56, 2) == 0.03 and round(r51 / r56) == 7 and round(r61 / r56) == 13
 assert 370.75 - 364.75 == 6
 # neglected solid volume, 18 cm3 at 46.3 mm, against W = 90 cal and against RT
 pv = 18e-3 * 46.3 * 133.322 / (1000 * cal)  # kg-cal per kilogram-molecule

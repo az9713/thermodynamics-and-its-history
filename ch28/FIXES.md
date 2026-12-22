@@ -105,3 +105,17 @@ No blocking item. All eight non-blocking items were checked and applied.
 | 28.7, 3 | Done. p. 356 reads "nach der von einem von uns früher angegebenen Methode", with a note citing Kundt's two papers. | The method is named as Kundt's. |
 
 Checks after B2 (28.5 to 28.7): `ep285_optimizer.py`, `ep286_measure.py`, `ep287_mercury.py`, `solutions.py` and `chapter_checks.py` on a preview pass.
+
+## Review B2 (§28.8)
+
+The blocking item was confirmed and repaired. All four non-blocking items were applied. Pages opened: Maxwell, first print, pp. 547 and 570; Watson p. 12; II 76, p. 405; Watson's preface in the text layer of the scan.
+
+| Item | Decision | Repair or remark |
+|---|---|---|
+| Blocking, Maxwell, Watson and Boltzmann | Confirmed: p. 547 takes up Boltzmann's theorem of 1868 on the distribution of energy, not the theorem on volumes. | Paragraph end replaced. |
+| 1 | Done, adapted. p. 570 gives times computed from Loschmidt's experiments, not a measured rate on the page. | "ends with a calculation of times that rests on Loschmidt's diffusion experiments". |
+| 2 | Done. 29.1 follows a reaction in time. | Join to Chapter 29. |
+| 3 | Done. The preface reads "I felt some difficulty in following Dr. Boltzmann's reasoning". | §28.8, first paragraph. |
+| 4 | Done. | "548 days after the reading" deleted. |
+
+Checks after B2 (28.8): `ep288_shell.py`, the scripts for 28.5 to 28.7, `solutions.py` and `chapter_checks.py` on a preview pass.

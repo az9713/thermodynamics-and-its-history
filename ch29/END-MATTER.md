@@ -11,6 +11,7 @@ A letter can change its meaning from one section to another.
 | $x$, $u$, $Y$, $Y_1$, $Y_2$, $\alpha$ | Fraction changed; unchanged fraction; titre; titres at chosen times; baryta per equivalent. |
 | $n$, $v$, $V$, $P$, $P_1$, $\delta$, $f$, $g$, $d$ | Order; speed; volume; pressure; initial pressure; error or difference; correction factor or rate function; time function; differential. |
 | $m$, $A$, $k_s$ | Order on a wall; wall area (also the substance $A$ of the two-step example); surface rate constant. |
+| $b$ | $kC_0^{\,n-1}$, a rate, in the trial of the order 1.05. |
 | $s$, $w_i$ | Share of the slow acid, also an integration variable; mass share of component $i$. |
 | $c_A$, $c_I$, $z$, $I$, $P$ | Concentrations of $A$ and of the intermediate $I$; a shifted concentration; the intermediate; the product. |
 
@@ -23,6 +24,7 @@ A letter can change its meaning from one section to another.
 | $y$, $y_{\rm e}$, $y_{\rm m}$, $s$, $w$ | Concentration converted and the two roots; a function of time; integration variable. |
 | $\theta_C$, $\alpha$, $\beta$, $X$, $Y$ | Celsius temperature; two positive numbers; two driving substances. |
 | $u_j$, $s_j^\circ$, $j$, $d$ | Molar energy and entropy of gas $j$; substance index; differential. |
+| $D$ | Vapour density relative to air. |
 
 ### §29.3
 
@@ -44,6 +46,7 @@ A letter can change its meaning from one section to another.
 | $l$, $u$, $d$, $\theta_C$ | His common logarithm; any positive number; differential; Celsius temperature. |
 | $C'$, $C''$, $n'$, $n''$ | His concentrations and numbers of molecules of the two systems. |
 | $N$, $\delta_{ij}$, $j$ | Number of all molecules; 1 if $i=j$ and 0 otherwise; substance index. |
+| $g_j$, $V_1$, $V_2$ | Molar Gibbs energy of the pure gas $j$ at $p^\circ$, as in §29.3; volumes of the unit quantity in the two forms at a transition. |
 | $a$, $b$, $M_{ab}$, $U_a$ | Reaction indices (not activities); matrix of second derivatives of $F$; $\partial U/\partial\xi_a$. |
 
 ### §29.5
@@ -131,9 +134,9 @@ A letter can change its meaning from one section to another.
 
 Each problem states its data and assumptions. All numerical data are chosen for the exercises. They are not measurements and are not claims about the past. Unless a problem says otherwise, $R=8.31446\,\mathrm{J/(mol\,K)}$, temperatures are absolute, and $c^\circ=1\,\mathrm{mol/L}$.
 
-**Problem 29.1. Reaction order (§29.1).** A substance disappears from a solution at constant temperature and volume. The concentrations are 0.1000, 0.0800, 0.066667 and 0.0500 mol/L at 0, 10, 20 and 40 min. A second vessel, at the same temperature, starts at 0.0500 mol/L and holds 0.033333 mol/L after 40 min. Assume one rate law $-dC/dt=kC^n$ for both vessels, with no other disturbance. (a) Form $(1/t)\ln(C_0/C)$ and $(1/C-1/C_0)/t$ for the first vessel. Which is constant? (b) Estimate $n$ from the two vessels, taking the speed as the difference quotient over 0 to 40 min and the concentration as the arithmetic mean of the end values. (c) Repeat with the geometric mean, and prove why it gives an exact result for a second-order change. (d) Find the time for half of the substance to disappear in each vessel.
+**Problem 29.1. Reaction order (§29.1).** A substance disappears from a solution at constant temperature and volume. The concentrations are 0.1000, 0.0800, 0.066667 and 0.0500 mol/L at 0, 10, 20 and 40 min. A second vessel, at the same temperature, starts at 0.0500 mol/L and holds 0.033333 mol/L after 40 min. Assume one rate law $-dC/dt=kC^n$ for both vessels, with no other disturbance. (a) Form $(1/t)\ln(C_0/C)$ and $(1/C-1/C_0)/t$ for the first vessel. Which is constant? (b) Estimate $n$ from the two vessels, taking the speed as the difference quotient over 0 to 40 min and the concentration as the arithmetic mean of the end values. (c) Repeat with the geometric mean, and explain the result with (29.12). (d) Find the time for half of the substance to disappear in each vessel.
 
-**Problem 29.2. Paired rates and equilibrium (§29.2).** A solution reacts as $\mathrm A\rightleftarrows2\,\mathrm B$. The forward rate per unit volume is $k_+c_{\rm A}$ with $k_+=0.200\,\mathrm{s^{-1}}$. The backward rate per unit volume, counted as A formed, is $k_-c_{\rm B}^2$ with $k_-=0.400\,\mathrm{L\,mol^{-1}\,s^{-1}}$. At $t=0$ there is 1.000 mol/L of A and no B. The volume is constant. (a) Find the equilibrium composition and $K_c=c_{\rm B}^2/(c_{\rm A}c^\circ)$. (b) Find the constant $K$ and the backward rate constant $k''$ for a count in which the second system is measured in pairs, $C''=c_{\rm B}/2$. (c) Solve for the concentration converted, $y(t)$, and evaluate the composition at 1 s. (d) Assume now that the same numbers of $K_c$ hold for an ideal gas at 300 K. Find $K_p$ with $p^\circ=10^5\,\mathrm{Pa}$.
+**Problem 29.2. Paired rates and equilibrium (§29.2).** A solution reacts as $\mathrm A\rightleftarrows2\,\mathrm B$. The forward rate per unit volume is $k_+c_{\rm A}$ with $k_+=0.200\,\mathrm{s^{-1}}$. The backward rate per unit volume, counted as A formed, is $k_-c_{\rm B}^2$ with $k_-=0.400\,\mathrm{L\,mol^{-1}\,s^{-1}}$. At $t=0$ there is 1.000 mol/L of A and no B. The volume is constant. (a) Find the equilibrium composition and $K_c=c_{\rm B}^2/(c_{\rm A}c^\circ)$. (b) Find the constant $K$ and the backward rate constant $k''$ for a count in which the second system is measured in pairs, $C''=c_{\rm B}/2$. (c) Solve for the concentration converted, $y(t)$, and evaluate the composition at 1 s. (d) Assume now that the same value of $K_c$ holds for an ideal gas at 300 K. Find $K_p$ with $p^\circ=10^5\,\mathrm{Pa}$.
 
 **Problem 29.3. The temperature derivative (§29.3).** For an ideal-gas reaction $\mathrm A\rightleftarrows2\,\mathrm B$, $K_c=4.00\times10^{-3}$ at 300 K and $7.00\times10^{-2}$ at 350 K. Assume that the energy of reaction $\Delta U$ does not depend on temperature between these values. (a) Find $\Delta U$ and state the sign of the heat given out, $q$, when 2B returns to A. (b) Find $K_p$ at both temperatures with $p^\circ=10^5\,\mathrm{Pa}$. (c) Apply $d\ln K_p/dT=\Delta H/(RT^2)$ to the two values as though $\Delta H$ were constant. Show what temperature the result belongs to, and find the error of using $\Delta H$ where $\Delta U$ is meant. (d) Predict $K_c$ at 325 K.
 
@@ -153,7 +156,7 @@ Each problem states its data and assumptions. All numerical data are chosen for 
 
 (b) The speeds are $v_1=(0.1000-0.0500)/40=0.00125$ and $v_2=(0.0500-0.033333)/40=0.00041667\,\mathrm{mol\,L^{-1}\,min^{-1}}$. The mean concentrations are 0.075 and 0.041667 mol/L. Then $n=\ln(v_1/v_2)/\ln(\bar C_1/\bar C_2)=\ln3/\ln1.8=1.869$.
 
-(c) Integrate $-dC/dt=kC^2$ from $C_a$ to $C_b$ over $\Delta t$: $1/C_b-1/C_a=k\,\Delta t$. Multiply by $C_aC_b$ to get $C_a-C_b=kC_aC_b\,\Delta t$. So the difference quotient equals $k$ times the square of the geometric mean $\sqrt{C_aC_b}$, with no approximation. The geometric means are 0.070711 and 0.040825, their ratio is $\sqrt3$, and $n=\ln3/\ln\sqrt3=2$. The estimate 1.869 in (b) comes from the large change within each interval.
+(c) The reason is (29.12). Integrate $-dC/dt=kC^2$ from $C_a$ to $C_b$ over $\Delta t$: $1/C_b-1/C_a=k\,\Delta t$. Multiply by $C_aC_b$ to get $C_a-C_b=kC_aC_b\,\Delta t$. So the difference quotient equals $k$ times the square of the geometric mean $\sqrt{C_aC_b}$, with no approximation. The geometric means are 0.070711 and 0.040825, their ratio is $\sqrt3$, and $n=\ln3/\ln\sqrt3=2$. The estimate 1.869 in (b) comes from the large change within each interval.
 
 (d) From $1/C-1/C_0=kt$ with $C=C_0/2$, $t=1/(kC_0)$: 40 min for $C_0=0.100$ and 80 min for $C_0=0.050$ mol/L.
 
@@ -179,11 +182,11 @@ The result is therefore $\Delta U+R\bar T$, with $\bar T=\ln(T_2/T_1)/(1/T_1-1/T
 
 **Solution 29.4.** (a) Integrate $d\ln K_c/dT=q/(RT^2)$: $K_c(350)=4.00\times10^{-3}\exp[(q/R)(1/300-1/350)]=0.07010$. Equilibrium requires $k_-=k_+/(K_cc^\circ)$. Then $\lambda=k_+\sqrt{1+16c_0/(K_cc^\circ)}$, so one measured time gives $k_+$. At 300 K the square root is 63.253, so $k_+=1/(1.581\times63.253)=0.0100\,\mathrm{s^{-1}}$ and $k_-=2.50\,\mathrm{L\,mol^{-1}\,s^{-1}}$. At 350 K the root is 15.141, so $k_+=0.3108\,\mathrm{s^{-1}}$ and $k_-=4.434\,\mathrm{L\,mol^{-1}\,s^{-1}}$. Equilibrium data alone would leave a common factor of the two constants free. The measured time fixes it.
 
-(b) $A=\log_{10}[k(350)/k(300)]/(1/300-1/350)$ gives $A'=3134$ K and $A''=523$ K. Their difference is 2612 K, and $q/(R\ln10)=2612$ K. The agreement must occur, because $k_-$ was computed from $k_+$ and $K_c$. It tests nothing.
+(b) $A=\log_{10}[k(350)/k(300)]/(1/300-1/350)$ gives $A'=3134$ K and $A''=523$ K. Their difference, taken before rounding, is 2612 K, and $q/(R\ln10)=2612$ K. The agreement must occur, because $k_-$ was computed from $k_+$ and $K_c$. It tests nothing.
 
-(c) $\log_{10}k_+(325)=\log_{10}k_+(300)+A'(1/300-1/325)$ gives $k_+=0.06363\,\mathrm{s^{-1}}$. With $K_c(325)=0.01870$ the time is $1/\lambda=0.537$ s.
+(c) $\log_{10}k_+(325)=\log_{10}k_+(300)+A'(1/300-1/325)$ gives $k_+=0.06363\,\mathrm{s^{-1}}$. With $K_c(325)=0.01869$ the time is $1/\lambda=0.537$ s.
 
-(d) With $\log_{10}k$ linear in $T$, the value at the midpoint is the geometric mean $k_+(325)=\sqrt{k_+(300)\,k_+(350)}=0.05575\,\mathrm{s^{-1}}$, and $1/\lambda=0.613$ s. The two predictions differ by a factor 1.14. The equilibrium data say nothing about the choice, because $K_c(325)$ is the same in both. A third rate measurement decides it. Under the second form $k_-=k_+/(K_cc^\circ)$ is no longer linear in $T$ in its logarithm, so the two directions cannot both have that form when $q\ne0$ is constant.
+(d) With $\log_{10}k$ linear in $T$, the value at the midpoint is the geometric mean $k_+(325)=\sqrt{k_+(300)\,k_+(350)}=0.05575\,\mathrm{s^{-1}}$, and $1/\lambda=0.613$ s. The two predictions differ by a factor 1.14. $K_c(325)$ is the same in both predictions, so the equilibrium data do not fix $k_+(325)$. They do decide one point. With constant $q\ne0$, $\ln K_c$ is linear in $1/T$ and not in $T$. So both directions can have the form with $B=0$, and they cannot both have $\log_{10}k$ linear in $T$. For the one constant $k_+$, a third rate measurement decides.
 
 **Solution 29.5.** (a) With constant $q$, $W=z\mathsf F\mathcal E=q\,(1-T/T_{\rm tr})$, a straight line in $T$. The two works are $W(300)=243.62$ J and $W(310)=123.42$ J. The slope is $-12.020$ J/K. The line vanishes at $T_{\rm tr}=310+123.42/12.020=320.27$ K, and $q=12.020\,T_{\rm tr}=3850$ J.
 
@@ -219,7 +222,7 @@ One gram in 100 g of solvent is $10/M_2$ mol per kg, so $t_{\rm R}=M_2\Delta_{\r
 $$\ln c_{\rm A}-2\,(1.8\ln c_{\rm B}-4c_{\rm B})=\text{constant}.$$
 From the first state, $\ln(c_{\rm A}'/0.010)=2\,[1.8\ln2.5-4\times0.030]=3.059$, so $c_{\rm A}'=0.213$ mol/L.
 
-(b) The local values are $i_{\rm B}=1.76$ and 1.70. The form $2i_{\rm B}\ln c_{\rm B}-\ln c_{\rm A}=\text{constant}$, with these values, gives $c_{\rm A}'=0.3605$ mol/L. This is 1.69 times the result of (a). The error is the term $\ln c\,di$ that the cycle does not contain. It depends on the unit of concentration, which a law of equilibrium cannot.
+(b) The local values are $i_{\rm B}=1.76$ and 1.70. The form $2i_{\rm B}\ln c_{\rm B}-\ln c_{\rm A}=\text{constant}$, with these values, gives $c_{\rm A}'=0.3605$ mol/L. This is 1.69 times the result of (a). The error comes from the term $(\ln c-1)\,di$ for B: the form has $\ln c\,di$ where the cycle has $di$. It depends on the unit of concentration, which a law of equilibrium cannot.
 
 (c) With $i_{\rm B}=1.76$ fixed, $c_{\rm A}'=0.010\times2.5^{3.52}=0.2516$ mol/L, 1.18 times the result of (a). With every $i_j=1$, $c_{\rm A}'=0.010\times2.5^2=0.0625$ mol/L.
 

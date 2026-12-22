@@ -66,6 +66,13 @@ def fits():
     print("salt constant from the 130 row: %.5f; dibromo from the 101 and 70.1 rows with B=0.0412: %.5f %.5f"
           % (log10(.217) - .0404 * 130, log10(.0138) - .0412 * 101, log10(.000734) - .0412 * 70.1))
     assert isclose(FITS[1][2](90), .005253636, rel_tol=1e-6)
+    # factors per 10 degrees stated in the text
+    assert round(10 ** (10 * .0412), 1) == 2.6 and round(10 ** (10 * .0404), 1) == 2.5
+    acid = FITS[2][2]
+    assert [round(acid(t + 10) / acid(t), 1) for t in (80, 120)] == [2.8, 2.3]
+    assert round(FITS[0][2](40), 7) == .0000422
+    low, high = (log10(k) - .0412 * t for t, k in ((70.1, .000734), (101, .0138)))
+    assert low < -6.02219 < high
     print("p. 113, 90 C: printed 0.0525, formula %.6f, observed 0.00499, ratio printed/formula %.3f"
           % (FITS[1][2](90), .0525 / FITS[1][2](90)))
     for name, slope in (("dibromo", .0412), ("salt", .0404), ("acid at 100 C", A3 / 373 ** 2)):
@@ -151,6 +158,12 @@ def zero_limit():
     # q = c*T^2: the integral converges and K stays finite
     c = 1e-2
     assert isclose(c / 2 * T1, 1.5)
+    # q = c*T vanishes at zero and still drives K to zero: integral (c/2) ln(T1/T)
+    for T in (100.0, 1.0):
+        n = 20000
+        h = log(T1 / T) / n
+        integral = fsum(c / 2 * h for _ in range(n))     # in ln(theta) the integrand is c/2
+        assert isclose(exp(-integral), (T / T1) ** (c / 2), rel_tol=1e-9)
     print("q = c T^2 with c=0.01: ln K(T1) - ln K(0) =", c / 2 * T1)
 
 
