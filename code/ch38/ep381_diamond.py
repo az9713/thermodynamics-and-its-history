@@ -126,6 +126,7 @@ y = [c for dt, t0, c in pt]
 mx, my = sum(x) / 8, sum(y) / 8
 b = sum((i - mx) * (j - my) for i, j in zip(x, y)) / sum((i - mx)**2 for i in x)
 near("platinum quadratic coefficient", b, .0000041, 0.05)
+near("platinum linear coefficient", my - b * mx, .03232, 0.01)
 
 # Verdict (pp. 573-575)
 near("seven times", .4408 / .0635, 6.9, 0.01)
