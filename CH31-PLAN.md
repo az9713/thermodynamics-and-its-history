@@ -290,7 +290,7 @@ Five writers can work at one time in wave 1 because the frame fixes the tags. If
 | Planck – Pulfrich | **Tie** (joint editors) | Clausius vol. 3, title page | 31.1 |
 | Planck – Kirchhoff, Planck – Clausius | editor of the lectures and of the volume: use of work here | title pages | 31.1, 31.2 |
 | Boltzmann – Poincaré | use of the theorem; judgement in print on *Thermodynamique* (preface of Gastheorie I); no answer found | | 31.6, 31.7 |
-| Boltzmann – Lorentz | use of work; no document of contact on this proof found | Gastheorie I, p. 32 | 31.4 |
+| Boltzmann – Lorentz | use of work; Boltzmann answered Lorentz in print in 1887 (record only, ch31-late.md section 4) | Gastheorie I, p. 32 | 31.4 |
 | Boltzmann – Loschmidt | the tie is in Chapter 28; here use of the objection | Gastheorie I, p. 42 | 31.4 |
 | Planck – Clausius on Maxwell's formula of 1860 | judgement of Clausius in print; answer not searched | vol. 3, p. 98 | 31.1, brief |
 

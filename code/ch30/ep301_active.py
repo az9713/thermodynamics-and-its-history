@@ -40,7 +40,7 @@ print("t_minus from the mean", round(100 - 47.44, 2))
 # ---- Arrhenius part 1, Tab. A, CaCl2 (p. 31) and Tab. B (p. 35)
 R = [276, 1423, 8240, 35800, 105200]
 u_ = [5.75, 6.40, 5.07, 4.42]        # ratios of dilutions
-m_ = [5.19, 5.97, 4.98, 4.36]        # ratios of resistances, as printed
+m_ = [5.19, 5.97, 4.93, 4.36]        # ratios of resistances, as printed
 tabB = [1.92, 1.95, 1.98, 1.99]
 for i, (u, m, b) in enumerate(zip(u_, m_, tabB)):
     x = m ** (log(2) / log(u))
@@ -49,7 +49,7 @@ for i, (u, m, b) in enumerate(zip(u_, m_, tabB)):
     y = (m / R[i + 1] - 1 / R[i]) / (m - 1)
     print(f"CaCl2 step {i+1}: x={x:.3f} (Tab. B {b}), raw ratio {raw:.2f}, "
           f"molar conductivity x{2/x:.3f}, water R ~ {1/y:,.0f} ohm")
-    close(x, b, 0.006)
+    close(x, b, 0.0043)
     close(log(log(x)), log(log(m)) - log(log(u)) + log(log(2)), 1e-9)  # formula (5)
 pu = pm = 1.0
 for u, m in zip(u_, m_):
@@ -132,4 +132,28 @@ Q = I * 3600
 print(f"ex: kappa={kap:.4f} S/m  Lambda={kap/c_:.3e}  R={Res:.0f} ohm  I={1000*I:.3f} mA  t+={t1:.2f}")
 print(f"ex: speeds {u1*V/d:.1e} {u2*V/d:.1e} m/s; 1 h: Q={Q:.3f} C, Q/F={Q/F*1000:.4f} mmol, "
       f"cathode loses {(1-t1)*Q/F*1000:.4f} mmol, anode {t1*Q/F*1000:.4f} mmol")
+# numbers quoted in the text
+close(824.7, pu, 0.05); close(665.9, pm, 0.05); close(pu / pm, 1.24, 0.005)
+close(100 * (2 / 2.50 ** (log(2) / log(7.54)) - 1), 46, 0.5)
+close(100 * (2 / 3.05 ** (log(2) / log(12.78)) - 1), 48, 0.5)
+for u, m in ((7.54, 2.50), (12.78, 3.05)):
+    below = 100 * (1 - m ** (log(2) / log(u)) / sqrt(2))
+    assert 3 <= below < 4.5, below
+    print("below sqrt2 by %.1f %%" % below)
+for (d_, l_), want in zip(((0.2470, 0.1300), (0.1888, 0.0992), (0.0863, 0.0452)), (47.37, 47.46, 47.62)):
+    close(100 * (d_ - l_) / d_, want, 0.005)
+print("Hittorf water correction %.2f %%" % (100 * 0.0005 / 0.6698))
+dev = 100 * (si(lam['KCl']) / Lam - 1)
+close(dev, 0.4, 0.05); print("lambda vs speed differ %.2f %%" % dev)
+# one Lambda does not fix alpha: two different pairs (alpha, mobility sum) give the same Lambda
+assert abs(0.5 * 14e-8 - 0.7 * 10e-8) < 1e-20
+# a 10 % spread of the sums cannot reverse a ratio of 10 or more in lambda
+assert 10 / 1.103 > 1
+# common ion lowers the split fraction: K = 1.8e-5, c = 0.1 (chosen), 0.1 of the common ion added
+K_, c0 = 1.8e-5, 0.1
+alone = (-K_ + sqrt(K_**2 + 4 * K_ * c0)) / (2 * c0)
+b_ = 0.1 + K_
+added = (-b_ + sqrt(b_**2 + 4 * K_ * c0)) / (2 * c0)
+print(f"split alone {alone:.4f}, with common ion {added:.2e}")
+assert added < alone
 print("PASS")
