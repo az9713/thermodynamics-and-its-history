@@ -63,27 +63,38 @@ print("all 16: chem %.5f diff %.2f mg" % (mean(CHEM95), 1000 * (mean(ATM) - mean
 near(mean(ATM), 2.31017, 5e-6); near(mean(CHEM95), 2.29908, 5e-6)
 near(mean(ATM) - mean(CHEM95), 0.01109, 5e-6)
 
+# the filling of 25 June 1894 (urea and hypochlorite), left out
+assert 2.3343 > max(ATM)
+near(1000 * (mean(ATM) - mean(CHEM95 + [2.3343])), 9.0, 0.05)
+
 # no overlap
 print("lowest atm %.5f, highest chem %.5f, gap %.2f mg"
       % (min(ATM), max(CHEM95), 1000 * (min(ATM) - max(CHEM95))))
 assert max(CHEM95) < min(ATM) and max(CHEM94) == 2.30182
 
 # ---------------------------------------------------------------- ammonia method
-f_am = (2 / 3) / (2 / 3 + 3.773)
-near(f_am, 0.150, 5e-4)
+f_am = (2 / 3) / (2 / 3 + 79 / 21)      # as (32.9)
+near(f_am, 0.1505, 5e-5)
 print("f_am %.4f; f_am x 1/200 = 1/%.0f; f_am x d95 = 1/%.0f" % (f_am, 200 / f_am, W_A / (f_am * d95)))
-near(200 / f_am, 1332, 1.5)
+near(200 / f_am, 1329, 0.5); near(1 / f_am, 6.6, 0.05)
 
 # ---------------------------------------------------------------- oxygen left in the heavy gas
 W_O = 2.62760 - 0.00056        # oxygen 1893 on the basis without shrinkage
 W_O_c, W_Nc = 2.62760, 2.31082  # with shrinkage, as printed in 1893
-excess = W_O_c / W_Nc - 1
+W_Nfree = W_Nc / 1.005          # chemical nitrogen, lighter by 1/200 than that of 1893
+near(W_Nfree, 2.29932, 5e-6)
+excess = W_O_c / W_Nfree - 1
+near(excess, 0.1428, 5e-5)
 y = (1 / 200) / excess
+near(1 / y, 28.6, 0.05)
+near(y / (1 - y) * 0.79 / 0.21, 1 / 7.3, 1e-3); near(y / 0.21, 1 / 6.0, 1e-3)
+y95 = (W_A / W_N - 1) / (2.6270 / W_N - 1)   # means of 1895
+near(1 / y95, 29.3, 0.05)
 print("oxygen: O/N - 1 = %.4f; y = %.4f = 1/%.1f" % (excess, y, 1 / y))
 for yy in (y, 1 / 30):
     print("   y=1/%.1f: share of the air's oxygen left %.3f = 1/%.1f ; y/0.21 = 1/%.1f"
           % (1 / yy, yy / (1 - yy) * 0.79 / 0.21, 1 / (yy / (1 - yy) * 0.79 / 0.21), 0.21 / yy))
-near(y, 0.0365, 2e-4)
+near(y, 0.0350, 1e-4)
 # 1892 letter: about 1 per cent of oxygen for 1/1000
 print("letter of 1892: oxygen for 1/1000 = %.2f per cent" % (100 * 0.001 / excess))
 
@@ -96,7 +107,7 @@ M_H2, M_N2 = 2.016, 28.01
 drop = vH / Vg * (1 - M_H2 / M_N2)
 print("H2 %.0f cm3 = %.2f per cent of the globe; weight loss if retained %.2f per cent"
       % (vH, 100 * vH / Vg, 100 * drop))
-near(vH, 69.7, 0.2); near(drop, 0.0352, 3e-4)
+near(vH, 69.7, 0.2); near(drop, 0.0352, 3e-4); near(70 / Vg, 0.038, 5e-4)
 # hydrogen needed in the chemical gas to make it light by d95
 yH = d95 / (W_A * (1 - M_H2 / M_N2))
 print("hydrogen share needed for 11.2 mg: %.2f per cent" % (100 * yH))

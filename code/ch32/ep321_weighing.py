@@ -122,10 +122,13 @@ near(delta_pure * 100, 0.66, 0.005, "pure-ammonia deficiency implied, per cent")
 near(0.001 * 7 * 100, 0.7, 1e-9, "with f=1/7, per cent")
 
 # --- oxygen and hydrogen tests
-y = 0.001 / (o2 / n2 - 1)
-near((o2 / n2 - 1), 0.1371, 0.00005, "oxygen excess over nitrogen")
-near(y * 100, 0.73, 0.005, "oxygen share needed, per cent")
-near(y * 0.79 / (1 - y) / 0.21 * 100, 2.8, 0.05, "residue as per cent of the oxygen that entered")
+n2_free = n2 / 1.001                       # a nitrogen without oxygen, lighter by 1/1000
+near(n2_free, 2.30851, 0.000005, "nitrogen without oxygen, g")
+y = 0.001 / (o2 / n2_free - 1)
+near((o2 / n2_free - 1), 0.1382, 0.00005, "oxygen excess over nitrogen without oxygen")
+near(y * 100, 0.72, 0.005, "oxygen share needed, per cent")
+near(y * 0.79 / (1 - y) / 0.21 * 100, 2.7, 0.05, "residue as per cent of the oxygen that entered")
+near(0.000533 * 1000 * 0.03, 0.016, 0.0005, "shrinkage term of 1892 times 3 per cent, mg")
 ratio_h = 0.090009 / 1.25718
 near(ratio_h, 0.0716, 0.00005, "H2 weight / N2 weight")
 for h, want in [(0.001, 2.1), (0.002, 4.3)]:

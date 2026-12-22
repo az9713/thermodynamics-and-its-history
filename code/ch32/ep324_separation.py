@@ -46,17 +46,24 @@ ex = [(w - 2.31016) * 1000 for w in runs12 + runs8]
 for got, want in zip(ex, [4.87, 1.38, 2.73, 1.50, 3.67, 3.28]): near(got, want, 1e-6, "excess mg")
 near(sum(ex[:4]) / 4, 2.62, 5e-3, "mean 12"); near(sum(ex[1:4]) / 3, 1.87, 5e-3, "mean without first")
 near(sum(ex[4:]) / 2, 3.475, 1e-3, "mean 8")
-near(1.38 / 0.083, 17, 0.5, "smallest / SD of 32.1")
+from statistics import mean, stdev
+atm12 = [2.31035, 2.31026, 2.31024, 2.31012, 2.31027, 2.31017, 2.30986, 2.31010, 2.31001,
+         2.31024, 2.31010, 2.31028]                     # ordinary air, section 32.2
+near(1000 * stdev(atm12), 0.14, 5e-3, "SD of twelve fillings, mg")
+near(1.38 / (1000 * stdev(atm12)), 10, 0.2, "smallest excess / SD")
+near(stdev(ex), 1.3, 0.05, "SD of six excesses, mg")
 near(4.87, 4.9, 0.05, "largest excess"); near(1.38, 1.4, 0.05, "smallest excess")
 near(3.5 / pipe(0.019)[2], 0.35, 0.02, "about a third")
 
 # 2. magnesium
 near((19.086 - 0.154 * 14.014) / (1 - 0.154), 20.009, 1e-3, "correction 19.086")
+near((100 - 4) * 285.15 / 293.15, 93.4, 0.05, "96 l at 20 deg, stated at 12 deg")
 near(921 / 93400 * 100, 0.986, 5e-4, "yield"); near(1040 / 93400 * 100, 1.11, 5e-3, "yield with water")
 n = 93.4 / (22.414 * 285.15 / 273.15) * (1 - a0)
 near(n, 3.9, 0.05, "mol N2"); near(3 * n * 24.305, 288, 0.5, "g Mg")
 
 # 3. sparks
+near(500 / 30, 17, 0.5, "arc / battery")
 near(30 * 12 / 30, 12, 1e-9, "N2 per hour"); near(1 / (12 * 0.01) , 8, 0.4, "hours per cc Ar")
 near((9137 + 500) / 7925, 1.216, 5e-4, "ratio"); near(96 / 79, 1.215, 5e-4, "96/79")
 near(9250 - 1942, 7308, 0, "N of Jan"); near(10820 + 1942, 12762, 0, "O of Jan")
@@ -89,6 +96,7 @@ r4, d4 = dens(0.2818, 771.1, 13.45)
 near(r4, 1.7896, 5e-5, "row4 printed weight rho"); near(d4, 20.03, 5e-3, "row4 printed weight d")
 vals = [row[3] for row in table]
 near(sum(vals) / 6, 19.900, 1e-3, "mean six"); near((vals[0] + sum(vals[3:])) / 4, 19.941, 1e-3, "mean four")
+near(min(vals[3:]), 19.93, 5e-3, "February lowest"); near(max(vals[3:]), 19.97, 5e-3, "February highest")
 near(max(vals) - min(vals), 0.15, 5e-3, "span"); near(100 * (max(vals) - min(vals)) / 19.9, 0.8, 0.05, "span pc")
 near(2 * 19.90, 39.8, 1e-6, "abstract 39.8"); near(2 * 19.941, 39.88, 5e-3, "39.9")
 
