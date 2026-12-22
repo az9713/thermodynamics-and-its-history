@@ -123,6 +123,22 @@ assert abs(corr(2.84) - 760) < 2 and abs(corr(2.80) - 660) < 3 and abs(corr(2.90
 # pp. 425-427, Sun
 for H0, T in [(0.4, 5586), (0.04, 10147)]:
     assert abs(273 * (84888 / H0) ** 0.25 - 273 - T) < 10
+# pp. 425-426: the old law with m = 0.87; Violle's sun, 1.44 times Pouillet's
+for eps, printed in [(1.0, 1497), (0.1, 1797)]:
+    assert int(log(84888 / (0.87 * eps)) / log(a)) == printed
+for T in (5586, 10147):
+    rise = ((T + 273) * 1.44 ** 0.25 - 273) / T - 1
+    assert 0.095 < rise < 0.105      # the paper: by 10 percent
+
+# pp. 407-410: units of the tables of quotients
+t0 = 75.1
+assert round(0.03640 / ((273 + t0) ** 4 - 287.7 ** 4) * 1e15) == 4648
+assert round(0.03640 / (a100 ** ((t0 - 14.7) / 100) - 1) * 1e5) == 6212
+assert round(2.19 / (393 ** 4 - 293 ** 4) * 1e13) == 1329
+
+# p. 425: conduction subtracted at 1600
+assert round(16 * 2.84, 1) == 45.4
+
 # ratio of the two laws over the range of the p. 392 table (shell 0 C)
 R = [(T4(ti) - T4(0)) / (a ** ti - 1) for ti in t]
 sp = 100 * (max(R) - min(R)) / (sum(R) / len(R))

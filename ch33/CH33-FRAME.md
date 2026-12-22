@@ -2,7 +2,7 @@
 
 ## Chapter 33. Radiation and the second law
 
-In 1897 Max Planck and Ludwig Boltzmann read the second law in two ways. Boltzmann's theory of gases made it a statement of probability. Planck's textbook, finished in April of that year, left it to experience and allowed no exception (§31.8). Two months before the date of the book, on 4 February 1897, Planck had told the Berlin Academy of a process in which nothing is lost to friction and which still, in Planck's belief, runs only one way: “Einen lediglich aus conservativen Wirkungen bestehenden und dennoch einseitig verlaufenden Vorgang glaube ich erblicken zu müssen in den Wirkungen, welche ein ohne inneren Reibungs- oder Leitungswiderstand schwingender Resonator auf die ihn erregende Welle ausübt.” In this book's translation: “I believe I must see a process that consists only of conservative actions and still runs one way in the actions that a resonator, vibrating without internal friction or resistance of conduction, exerts on the wave that excites it.”[^330-1]
+In 1897 Max Planck and Ludwig Boltzmann read the second law in two ways. Boltzmann's theory of gases made it a statement of probability. Planck's textbook, finished in April of that year, left it to experience and allowed no exception (§31.8). Two months before the date of the book, on 4 February 1897, Planck had told the Berlin Academy of a process in which nothing is lost to friction and which still, in Planck's belief, runs only one way: “Einen lediglich aus conservativen Wirkungen bestehenden und dennoch einseitig verlaufenden Vorgang glaube ich erblicken zu müssen in den Wirkungen, welche ein ohne inneren Reibungs- oder Leitungswiderstand schwingender Resonator auf die ihn erregende Welle ausübt.” In this book's translation: “A process consisting solely of conservative actions and nevertheless running one-sidedly I believe I must see in the actions which a resonator, oscillating without any internal resistance of friction or of conduction, exerts on the wave that excites it.”[^330-1]
 
 The process needs a place: a space closed by walls and filled with radiation. This place was already nearly forty years old in the theory of heat. In January 1860 Gustav Kirchhoff had written of a space enclosed by bodies of one temperature, through which no rays can pass. In it every pencil of rays is “seiner Qualität und Intensität nach gerade so beschaffen, als ob es von einem vollkommen schwarzen Körper derselben Temperatur herkäme”: in quality and intensity just as if it came from a perfectly black body of the same temperature.[^330-2] The material of the walls does not matter. Then the radiation must follow a law of its own, and the two laws of thermodynamics apply to it as they apply to steam.
 
@@ -10,7 +10,7 @@ The process needs a place: a space closed by walls and filled with radiation. Th
 
 The chapter goes back to 1859 and follows the answer for forty years. The laws say that the radiation depends on frequency and temperature only. With the pressure that light exerts in Maxwell's theory, they say how the total energy grows with the temperature. With a mirror that moves slowly, they say how the whole spectrum at one temperature turns into the spectrum at another. Then they stop. One curve stays unknown, and each formula for it has needed something more: a picture of molecules, a set of measurements, or an entropy for a small vibrating body.
 
-In the last sections Planck supplies such an entropy and in May 1899 calls it necessary. In March 1900 Planck writes that the increase of entropy alone does not fix it. By then, measurements in Charlottenburg have shown that the constant of the distribution formula of 1896, taken from single wavelengths, grows as the waves grow longer.
+In the last sections Planck supplies such an entropy and in May 1899 calls it necessary. In March 1900 Planck writes that the increase of entropy alone does not fix it. By then, measurements in Charlottenburg show a drift: the constant of the distribution formula of 1896, taken from single wavelengths, grows as the waves grow longer. Measurements in Hannover, at lower temperatures, show no such trend.
 
 ### Starting quantities
 
@@ -30,14 +30,14 @@ A letter that a section uses in another sense is listed after the last section.
 | $S$, $s$ | Entropy of the body named in the text; entropy density of radiation | In §§33.8 and 33.9, $S$ is the entropy of one resonator. |
 | $\bar a$ | Constant of the fourth power, $u=\bar aT^4$ | The usual letter is $a$. The bar keeps it apart from Planck's $a$. |
 | $g$, $\psi$ | The unknown functions of one variable | $u_\nu=\nu^3g(\nu/T)$, $u_\lambda=T^5\psi(\lambda T)$. In a quotation from Boltzmann or Wien $\psi$ is a density. |
-| $A$ | Displacement constant, $\lambda_mT$ | μ·°C. The letter of Lummer and Pringsheim. No print read here calls it $b$. |
-| $c_2$ | Constant of the exponent in Wien's distribution law | μ·°C or cm·°C. Wien and Lummer–Pringsheim print $c$; Paschen prints $c_2$. |
+| $A$ | Displacement constant, $\lambda_mT$ | μ·degree (absolute). The letter of Lummer and Pringsheim. No print read here calls it $b$. |
+| $c_2$ | Constant of the exponent in Wien's distribution law | μ·degree or cm·degree (absolute). Wien and Lummer–Pringsheim print $c$; Paschen prints $c_2$. |
 | $C$ | Constant factor of that law | |
 | $v$, $L$, $\theta$ | Speed of the mirror; edge of the cavity; angle of a ray with the normal of the mirror | |
 | $f(t)$, $\sigma$ | Dipole moment of a resonator; its logarithmic decrement | $\sigma$ is a small pure number, not the constant of emission. |
 | $\varphi(t)$, $R$, $\tau$ | Function of the incoming spherical wave; radius of the sphere; $\tau=2R/c$ | These meanings are those of §33.7. The print of 1897 has a German capital T for $\tau$. |
 | $U$ | Mean energy of one resonator | erg. In §§33.3 and 33.4, $U=uV$ is the energy of the whole cavity. |
-| $a$, $b$ | Planck's two constants of 1899 | s·°C; erg·s. $a=c_2/c$. Later letters: $a$ is $h/k$ and $b$ is $h$. |
+| $a$, $b$ | Planck's two constants of 1899 | s·degree (absolute); erg·s. $a=c_2/c$. |
 | $\Phi(U)$ | Positive function in the paper of March 1900 | The print has $f$. |
 
 Four words need care. A **black body** absorbs all rays that fall on it. **Cavity radiation** is the radiation in a closed space of one temperature; a small hole in the wall sends it out. The **displacement law** joins the spectra of two temperatures. The **distribution law** gives the spectrum itself.
@@ -69,7 +69,7 @@ The section that owns the range states the result and prints it as its **first n
 
 | Tag | Result | Premises |
 |---|---|---|
-| (33.1) | $E_\nu/A_\nu=B_\nu(T)$, $u_\nu=4\pi B_\nu/c$ | steady state at one temperature; second law; at each frequency some wall absorbs; ideal filter for frequency, direction and polarization; small hole; reversible ray paths. The second equation: isotropic field |
+| (33.1) | $E_\nu/A_\nu=B_\nu(T)$, $u_\nu=4\pi B_\nu/c$ | steady state at one temperature; second law; at each frequency some wall absorbs; ideal filter for frequency, direction and polarization, retarding plate and plane mirrors; small hole; reversible ray paths. The second equation: isotropic field |
 | (33.121) | $p=\tfrac13u$, $u=\bar aT^4$, $s=\tfrac43\bar aT^3$ | (33.1); momentum of radiation is energy over $c$; isotropic field; reversible changes; $u$ differentiable; $s\to0$ with $T$ |
 | (33.181) | $u_\nu=\nu^3g(\nu/T)$, the same as $u_\lambda=T^5\psi(\lambda T)$ | (33.121); mirror slow against $c$; directions mixed many times; the slow change leaves the radiation black |
 | (33.241) | $u_\lambda=C\lambda^{-5}e^{-c_2/\lambda T}$, the same as $u_\nu=(C/c^4)\,\nu^3e^{-c_2\nu/cT}$ | (33.181) and the exponential form, from two hypotheses on molecules and Maxwell's law of speeds. A model of the time, not a theorem |
