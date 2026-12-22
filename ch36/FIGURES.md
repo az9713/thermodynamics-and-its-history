@@ -1,0 +1,34 @@
+# Chapter 36 figures
+
+The [source manifest](img/MANIFEST.md) records source, maker and rights of each historical image; 33 of 35 have a place. 9 drawn figures are added. Captions of the eight views and portraits named in `add_figures.py` are this build's; all other source captions are the manifest's text. Each drawing is a modern reconstruction and carries that mark.
+
+The [plotting program](../code/ch36/figures.py) takes the data from the section scripts and checks each take; [add_figures.py](../code/ch36/add_figures.py) holds captions, text alternatives and places. Each output was rendered at 390 px width and looked at.
+
+| File in fig/ | Section, place | Caption | Text alternative | Data |
+|---|---|---|---|---|
+| [two-laws.svg](fig/two-laws.svg) | 36.1, `6. The gap, and this book's step` (before) | Modern reconstruction. The density per frequency at 300 degrees absolute: the classical law (36.1) and Planck's law. | Density of radiation per frequency against frequency at 300 degrees, both on logarithmic scales. The line of equal shares rises without end; the curve of Planck's law follows it at low frequencies, has a top near 2 times 10 to the 13 per second and falls steeply. | `ep361_resonators.py`: h, k, c, T; the 2.71 erg up to 0.5 µm checked; marks at 0.5 µm and hν/kT = 0.020 |
+| [eight-octants.svg](fig/eight-octants.svg) | 36.2, `4. “The total energy would be infinite”` (before) | Modern reconstruction. Changing the signs of the three numbers gives eight points and one standing vibration of the cube; only one octant of the lattice counts. | A sphere in the space of three whole numbers with one eighth of its surface shaded. One point lies in the shaded part; seven squares are its mirror images in the other seven parts. | `ep362_modes.py`: counts, checked against the factor 8; the point drawn is a schematic |
+| [smooth-and-jump.svg](fig/smooth-and-jump.svg) | 36.3, `2. Jeans’s argument` (before) | Modern reconstruction. The energy given to an oscillator at rest by a smooth push and by a push that starts with a jump, both of duration about $\tau$. | Final energy of an oscillator against omega tau on a logarithmic scale. The line for the smooth force falls straight and steeply; the curve for the force with a jump falls slowly. At 10 they stand at 2.0 times 10 to the minus 8 and 9.9 times 10 to the minus 3. | `ep363_slow.py`: the two values at ωτ = 10, checked against the curves |
+| [volume-slope.svg](fig/volume-slope.svg) | 36.4, `10. The size of a quantum, and of the mean quantum` (before) | Modern reconstruction. The slope of the entropy with the volume, as a share of the slope for independent points, from Planck's law. | A rising curve of ln(1 + n)/n against h nu/kT, with four marked points from 0.240 to 0.995. It approaches the line 1 of independent points at large h nu/kT. | computed here from Planck's law; checked against the four rows of the table of 36.4 |
+| [two-metals.svg](fig/two-metals.svg) | 36.5, `8. The one number` (before) | Modern reconstruction of the prediction of 1905, not of a measurement. Two metals with assumed works of 1 and 2 electron volts: one slope, two thresholds $\nu_1$ and $\nu_2$. | Two parallel straight lines of stopping potential against frequency. Each crosses zero at its own threshold; below it the line is dotted. | `ep365_electron.py`: volts, slope; works of 1 and 2 eV are assumed values |
+| [whole-multiples.svg](fig/whole-multiples.svg) | 36.6, `6. Sufficient, and in what sense necessary` (before) | Modern reconstruction. The weights of one resonator (36.307) at whole multiples of $\varepsilon=h\nu$, beside the continuous exponential of the classical law. Vertical lines mark the two means. | Two panels, for h nu equal to kT and to 5 kT. A dashed curve falls over all energies; bars stand at whole multiples of one element. The mean at the bars is 0.58 kT above and 0.034 kT below; the classical mean is kT in both. | `ep366_multiples.py`: the mean at hν = kT and 5 kT |
+| [two-temperatures.svg](fig/two-temperatures.svg) | 36.7, `8. Leiden, 19 July` (before) | Modern reconstruction with the constants of today. With equal shares a body at 300 degrees would give, at a visible wavelength, 0.18 of the density at 1700 degrees; Planck's law gives about $5\cdot10^{-35}$. | Density of radiation per wavelength against wavelength on logarithmic scales, at 300 and 1700 degrees. The dashed lines of equal shares fall straight and lie a fixed factor apart. The solid curves of Planck's law follow them at long waves and drop steeply at short waves, the colder one first, before the visible band. | `ep367_lorentz.py`: hP, kB, cl (today's), ratio at 0.5 µm checked |
+| [two-terms.svg](fig/two-terms.svg) | 36.8, `8. Both terms from the modes` (before) | Modern reconstruction. The two terms of (36.421) for one mode: they are equal where $\bar n=1$. | Two falling curves on a logarithmic scale against h nu/kT. The second term lies above the first at small values and below it at large values; they cross at ln 2. | `ep368_energy.py`: the bracket of (36.421) checked per mode |
+| [mirror-faces.svg](fig/mirror-faces.svg) | 36.9, `4. Putting in Planck's law` (before) | Modern reconstruction, a schematic of (36.484) for Planck's law: the moving plate takes more momentum on its front face than on its back face. The arrows are not to scale. | A plate seen edge on moves to the right. Thin arrows of radiation strike its back face from the left, thick arrows strike its front face from the right. An arrow below, to the left, is the net force. | `ep369_mirror.py`: sign of Γ for Planck's law at 1700 degrees; arrows are a schematic |
+
+## Figures of the plan
+
+All nine drawings of plan section 8 are drawn, one for each section.
+
+## Source images without a place
+
+- `cambridge-trinity-photochrom.jpg`: the manifest puts it in 36.3, which does not name Trinity College. 36.2 (part 8) does; move it there if wanted.
+- `annalen-1902-taf1-lenard.jpg`: 36.5 gives Lenard's numbers from the tables and does not name the plate, which the writer did not use.
+
+## Open
+
+- The manifest marks the photochroms of Bern, London, Cambridge, Kiel, Rome, Leiden, Breslau and Salzburg as DOUBTFUL; the seven placed ones say so in the caption (no explicit public-domain mark).
+- `jeans-laszlo-1924.jpg`: the manifest asks for a check of the holder's page before print.
+- `assemble.py`, `add_figures.py`, `build_html.py`, `check_links.py`, `render_check.py`: passed on a scratch copy with a stub END-MATTER. No chapter file is in the real folder.
+- `END-MATTER.md` is not written. With the end matter of Chapter 35 as a scratch stub, `chapter_checks.py` fails on a reference of that stub, (36.493), and on undeclared symbols. The working-name check passes, and it reports injected ids.
+- 36.7 and 36.9 were still being written when their drawings were made. Run `figures.py` and `add_figures.py` again after their last edit.
