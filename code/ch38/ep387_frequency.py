@@ -70,7 +70,9 @@ for T in (35.0, 100.0, 300.0):
     c1, c2 = 5.96 * g(162 / T), 5.96 * g(theta_el / T)
     print(f"    T={T}: C(162)={c1:.3f}  C({theta_el:.1f})={c2:.3f}  ratio {c1 / c2:.2f}")
 close(5.96 * g(162 / 35), 1.27, 0.005, "C at 35 K, theta 162")
-close(5.96 * g(theta_el / 35), 0.638, 0.002, "C at 35 K, theta from compressibility")
+close(5.96 * g(theta_el / 35), 0.638, 0.002, "C at 35 K, theta from compressibility, unrounded")
+close(5.96 * g(201 / 35), 0.634, 0.001, "C at 35 K with the rounded theta = 201 K of the text")
+close(C0 / (factor(7e23) * base) / 1e12, 4.13, 0.005, "nu from (38.376), 1e12 per s")
 
 # --- dimensions: m, d, kappa -> nu = C sqrt(d/(m kappa)) ---
 # exponents (g, cm, s): m=(1,0,0), d=(0,1,0), kappa=(-1,1,2), nu=(0,0,-1)

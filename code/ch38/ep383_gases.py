@@ -234,4 +234,18 @@ last = 5265 * 6580 * 4.21 / (R * 273 ** 2 * 113)
 near("p16 minus", (3.5 + 20.2 - last) / 2, 7.6, 2e-2)
 assert abs((3.5 + 20.2 + last) / 2 - 7.6) > 5
 
+# After review: the chemical potential in (38.126), and the sizes of the differences
+mu0 = [1000.0, -400.0, 2500.0]                   # any mu0 that obeys the gas equilibrium with ln c
+lnc = [-1.3, 0.4, 0.9]
+T = 800.0
+shift = (-R * T * S(lnc) - S(mu0)) / nu[0]
+mu0[0] += shift                                  # now sum nu (mu0 + RT ln c) = 0
+near("gas equilibrium", S([m + R * T * c for m, c in zip(mu0, lnc)]), 0.0, 1e-9)
+xi = [-6.0, -7.5, -9.0]
+near("38.126 from mu", S([m + R * T * x for m, x in zip(mu0, xi)]), R * T * (S(xi) - S(lnc)), 1e-12)
+near("NH3 printed gap", 1293 - 893, 400)
+near("NH3 gap, recomputed", 1293 - round(solve(nh3, 500, 1500)), 422)
+near("NO gap, recomputed 1", 1825 - round(solve(lambda t: no(t, 0.37))), 299)
+near("NO gap, recomputed 2", 2205 - round(solve(lambda t: no(t, 1.0))), 435)
+
 print("FAILED " + ", ".join(fails) if fails else "PASS")

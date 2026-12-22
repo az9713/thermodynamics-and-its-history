@@ -146,4 +146,31 @@ near("curvature term, share", abs(c2) * 80.4**2 / 24 / .2218, .00087, 0.02)
 near("gamma(140) by the lemma", (H[6] - H[5]) / 80.4 - c2 * 80.4**2 / 24, .22201, 3e-4)
 near("largest curvature that reaches 1 percent", .01 * .2218 * 24 / 80.4**2, .0000082, 0.02)
 near("ratio to the 1872 curvature", .0000082 / .00000072, 11.4, 0.01)
+# After review: Table 1 to 0.001 and 0.0001
+unit = [.001] * 6 + [.01] * 3                  # last printed decimal of W/G
+assert all(abs(round(W / G / u) - round(q / u)) <= 1 for i, ((t, N, W, q, C), u)
+           in enumerate(zip(GROUPS, unit)) if i != 7)
+assert max(abs(round(W / (G * abs(t)), 4) - C) for t, N, W, q, C in GROUPS) < .0001 + 1e-9
+near("W/G group IV", 19.83 / G, 5.567, 1e-4)
+near("W/G group V", 33.94 / G, 9.528, 1e-4)
+near("C group V", 33.94 / (G * 71.20), .1338, 4e-4)
+near("C group IX", 219.79 / (G * 282.0), .2188, 3e-4)
+
+# Curvature from the second differences of Table 2, last value placed at 257.0
+X = LAB[:8] + [257.0]
+curv = [2 * ((GAM[i + 2] - GAM[i + 1]) / (X[i + 2] - X[i + 1]) - (GAM[i + 1] - GAM[i]) / (X[i + 1] - X[i]))
+        / (X[i + 2] - X[i]) for i in range(7)]
+print("curvature from Table 2:", [f"{c:.2g}" for c in curv])
+assert max(range(7), key=lambda i: abs(curv[i])) == 6 and X[7] == 206.1
+near("largest curvature, near 206", abs(curv[6]), 3.5e-6, 0.02)
+near("ratio to the 1872 curvature (about five)", abs(curv[6] / c2), 4.8, 0.02)
+near("term on the 51.8 step, share", abs(curv[6]) * steps[7]**2 / 24 / GAM[7], .0014, 0.03)
+near("term on the first step with 1872, share", rel[0], .0016, 0.03)
+assert max(rel) < .002
+
+# Temperature ranges of the four pairs of high runs, rounded to the degree
+for pair, lo, hi in (("X", 510, 529), ("XI", 687, 702), ("XII", 915, 923), ("XIII", 1044, 1059)):
+    got = sorted(int(Tq[pair + x] + .5) for x in "ab")
+    assert got == [lo, hi], (pair, got)
+
 print("PASS")

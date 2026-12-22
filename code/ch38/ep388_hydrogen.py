@@ -40,7 +40,7 @@ lead = lambda T: 0.1626 / math.expm1(38 / T) + 0.00070
 near(lead(14.39), 0.01315, 0.00006, "lead w at 14.39")
 near(lead(56.48), 0.1703, 0.0003, "lead w at 56.48")
 slope = (math.log(0.538 / 0.223) / math.log(33.4 / 23.5)) * 0.223 / 23.5
-near(slope, 0.0238, 0.0002, "copper dC/dT near 23.5 K, cal/deg^2")
+near(slope, 0.0238, 0.0002, "power law: copper dC/dT at 23.5 K, cal/deg^2")
 near(slope * 0.2, 0.0048, 0.0001, "effect of 0.2 deg, cal")
 near(slope * 0.2 / 0.223 * 100, 2.1, 0.05, "percent of C")
 

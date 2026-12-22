@@ -6,7 +6,7 @@ On 17 February 1910 Nernst reported to the Berlin academy on such measurements, 
 
 > **Question.** What do the heats of solid bodies near the absolute zero tell about chemical forces, and about the energy of an atom?
 
-Chapter 37 ended with grains that obey the equal share of energy. Each square in the energy has the mean value $\tfrac12kT$, and a count of grains gives the number of molecules. The atoms of a solid should obey the same share. Then a gram-atom of every solid element has the heat capacity $3R$, about 6 calories per degree, at every temperature. The rule of Dulong and Petit says this for many elements near room temperature (§12.5). Diamond does not obey it there, and in the cold no solid measured in this chapter does.
+Chapter 37 ended with grains that obey the equal share of energy. Each square in the energy has the mean value $\tfrac12kT$, and a count of grains gives the number of molecules. The atoms of a solid should obey the same share. Suppose that the energy of a solid can be written as a sum of squares of momenta and displacements, six squares for each atom. Then a gram-atom of every solid element has the heat capacity $3R$, about 6 calories per degree, at every temperature. The rule of Dulong and Petit says this for many elements near room temperature (§12.5). Diamond does not obey it there, and in the cold no solid measured in this chapter does.
 
 The chapter follows two questions that began apart. The first is a question of chemistry. Two laws of heat connect the work of a reaction with its heat, and leave one constant free. Nernst fixed the constant by a hypothesis, and then needed the heats of solids at low temperature. The second is a question about radiation. Planck's formula needs an oscillator whose energy is a whole multiple of $h\nu$. In November 1906 Einstein, at Bern, gave the same energies to the atoms of a solid, and compared the result with twelve values that H. F. Weber had measured on diamonds more than thirty years before.
 
@@ -50,15 +50,15 @@ A letter that a section uses in another sense is listed after the last section.
 
 **Units.** One calorie warms 1 g of water by 1 degree. A heat capacity is per gram, per gram-atom or per gram-molecule, and the text says which. Wavelengths in micrometers, printed µ. The prints of the academy give ordinary temperatures, −212° for 61 K; from 1911 also absolute ones.
 
-Seven words need care. The **heat theorem** is Nernst's name for the hypothesis; the prints of these years do not call it a third law. A **mean** specific heat belongs to an interval of temperature, a **true** one to one temperature. A **chemical constant** is a number for one substance, found from its vapor pressure or estimated. The **slope** of $A$ is $dA/dT$. A **fit** chooses a number so that a formula comes near to the data. A **stated uncertainty** is one that the print gives.
+Seven words need care. The **heat theorem** is Nernst's name for the hypothesis; in 1910 Nernst also speaks of it as the new law of heat (“des neuen Wärmesatzes”), beside the two laws, but the prints read for this chapter do not call it a third law. A **mean** specific heat belongs to an interval of temperature, a **true** one to one temperature. A **chemical constant** is a number for one substance, found from its vapor pressure or estimated. The **slope** of $A$ is $dA/dT$. A **fit** chooses a number so that a formula comes near to the data. A **stated uncertainty** is one that the print gives.
 
 ## 38.1 Berlin and Hohenheim, 1872 to 1875. The heat of a diamond
 
 ### Situation
 
 <figure id="fig38-1" class="fig gallery">
-<a href="img/weber-zipfel-c1890.jpg"><img src="img/weber-zipfel-c1890.jpg" alt="Heinrich Friedrich Weber, photographed in or before 1887." width="1078" height="1600"></a>
-<figcaption><strong>Fig. 38.1.</strong> Heinrich Friedrich Weber, photographed in or before 1887. <a href="https://commons.wikimedia.org/wiki/File:ETH-BIB-Weber,_Heinrich_Friedrich_(1843-1912)-Portrait-Portr_00930.tif">Wikimedia Commons</a></figcaption>
+<a href="img/weber-zipfel-c1890.jpg"><img src="img/weber-zipfel-c1890.jpg" alt="Heinrich Friedrich Weber, in a portrait by the Zurich photographer Ludwig Zipfel." width="1078" height="1600"></a>
+<figcaption><strong>Fig. 38.1.</strong> Heinrich Friedrich Weber, in a portrait by the Zurich photographer Ludwig Zipfel. <a href="https://commons.wikimedia.org/wiki/File:ETH-BIB-Weber,_Heinrich_Friedrich_(1843-1912)-Portrait-Portr_00930.tif">Wikimedia Commons</a></figcaption>
 </figure>
 
 On 12 April 1819 the memoir of Dulong and Petit was presented to the Academy at Paris, with a table of 13 elements and the statement that the atoms of all simple bodies have the same capacity for heat (§12.5). In 1875 a paper on three of the elements that do not fit this statement opens with the same thirteen elements. Its author is H. F. Weber, professor of physics and mathematics at the agricultural and forestry academy of Hohenheim, near Stuttgart. The product of specific heat and atomic weight, with water as the unit of heat and 16 as the atomic weight of oxygen, had the mean value 6,0. Regnault then tested the law from 1840 to 1862. For 32 solid elements the atomic heat came out as 6,3 in the mean, with the extremes 6,7 for sodium and 5,5 for phosphorus and sulfur. Only silicon, boron and carbon, says the paper, gave much less: 4,8 for crystallized silicon, 2,7 for crystallized boron and 1,8 for diamond, with the atomic weights 28, 11 and 12 from vapor densities. Silicon, the paper says, lies considerably outside the range of the law, and[^381-1]
@@ -78,7 +78,7 @@ $$
 \end{gathered}
 $$
 
-where $\gamma_t$ is the heat that raises one gram by one degree at the temperature $t$. A quantity of this kind has no single value to put into the law. Boron behaved almost as diamond and graphite did, and silicon too varied considerably with temperature, at least at low temperatures. Two years of further work followed. The reason for it, in the words of the paper, was the expectation that a full determination of these heats as functions of temperature could lead[^381-3]
+where $\gamma_t$ is the heat that raises one gram by one degree at the temperature $t$. A quantity of this kind has no single value to put into the law. Boron behaved almost as diamond and graphite did, and silicon too varied considerably with temperature, at least at low temperatures. Two years of further work followed. The reason for it, in the words of the paper, was the expectation that a full determination of these heats as functions of temperature could lead, above all,[^381-3]
 
 > “zu einer Erklärung und Beseitigung der räthselhaften Ausnahmen, welche diese Elemente vom Dulong-Petit'schen Gesetz bilden”
 
@@ -130,11 +130,11 @@ In this book's translation: exact on the average to within fractions of one perc
 #### 2. The diamonds and the nine groups
 
 <figure id="fig38-5" class="fig gallery">
-<a href="img/diamond-meyers-plate-c1885.jpg"><img src="img/diamond-meyers-plate-c1885.jpg" alt="Precious stones in an encyclopedia plate of about 1885; number 7 is a diamond in its rock, from the Cape." width="1600" height="1275"></a>
-<figcaption><strong>Fig. 38.5.</strong> Precious stones in an encyclopedia plate of about 1885; number 7 is a diamond in its rock, from the Cape. <a href="https://commons.wikimedia.org/wiki/File:Meyers_b5_s0312a.jpg">Wikimedia Commons</a></figcaption>
+<a href="img/diamond-meyers-plate-c1885.jpg"><img src="img/diamond-meyers-plate-c1885.jpg" alt="Precious stones in an encyclopedia plate of about 1885; number 7 is a diamond in its rock." width="1600" height="1275"></a>
+<figcaption><strong>Fig. 38.5.</strong> Precious stones in an encyclopedia plate of about 1885; number 7 is a diamond in its rock. <a href="https://commons.wikimedia.org/wiki/File:Meyers_b5_s0312a.jpg">Wikimedia Commons</a></figcaption>
 </figure>
 
-The calorimeter needs heat enough to move the thread by a readable length. The values of 1872 near 0° to 30° had come from two clear crystals of the Berlin mineralogical museum, together 1,061 g, and the thread had moved by no more than 20 to 40 divisions. Weber then found that the thread stops a little short of its true end position, because of the resistance to its motion. With a small displacement this makes the specific heat appear considerably too small, and the earlier values near 0° were therefore too low. The remedy was a larger mass. Rose put the whole stock of diamonds of the university collection at Weber's disposal, and six were chosen: three clear ones of 446, 615 and 357 mg, a brownish one of 402 mg, a greenish yellow one of 345 mg and a rounded, translucent one of 1397 mg, in all 3,562 g.[^381-8]
+The calorimeter needs heat enough to move the thread by a readable length. The values of 1872 near 0° to 30° had come from two clear crystals of the Berlin mineralogical museum, together 1,061 g, and even with the narrowest tube used the thread had moved by no more than 20 to 40 divisions. Weber then found that the thread stops a little short of its true end position, because of the resistance to its motion. With a small displacement this makes the specific heat appear considerably too small, and the earlier values near 0° were therefore somewhat too low. The remedy was a larger mass. Rose put the whole stock of diamonds of the university collection at Weber's disposal, and six were chosen: three clear ones of 446, 615 and 357 mg, a brownish one of 402 mg, a greenish yellow one of 345 mg and a rounded, translucent one of 1397 mg, in all 3,562 g.[^381-8]
 
 The six did not behave alike. Their mean specific heats between 0° and 100° were 0,1438 for the three clear stones, 0,1451 for the two colored ones and 0,1458 for the large one. The paper calls the last three[^381-9]
 
@@ -158,7 +158,7 @@ The 27 runs fall into nine groups of three. Table 1 gives the mean of each group
 
 *Table 1.* Diamond, $G=3.562$ g. Print's values; decimal commas as printed.
 
-Group VI shows the use of (38.1). The thread moved by 748,6 divisions of the tube with $N_0=14{,}42$, so $W=51.91$ (printed 51,92), and $51{,}92/(3{,}562\times99{,}8)$ gives 0,1461. In one line of the table the print's last column does not recompute: $165{,}78/3{,}562$ is 46.54, and the print has 46,57, an arithmetic slip. The other eight lines agree to the third decimal.
+Group VI shows the use of (38.1). The thread moved by 748,6 divisions of the tube with $N_0=14{,}42$, so $W=51.91$ (printed 51,92), and $51{,}92/(3{,}562\times99{,}8)$ gives 0,1461. In one line of the table the print's last column does not recompute: $165{,}78/3{,}562$ is 46.54, and the print has 46,57, an arithmetic slip. The other eight lines agree to within one unit of the last printed decimal. In the column of $C_{0-t}$ the recomputed values differ from the printed ones by at most 0.0001.
 
 *The uncertainty.* The print gives no error for each group. The three runs of a group differ in $C_{0-t}$ by 0.27 percent to 2.4 percent, a range computed by this book. The largest spread is that of the coldest group, with 0,0728, 0,0720 and 0,0711. This scatter does not contain the errors that are common to the three runs, such as the error of $N_0$.
 
@@ -216,7 +216,7 @@ lies between the smallest and the largest value of $\gamma''$, each times $d^3/2
 
 Three remarks fix what the lemma says. First, the quotient equals $\gamma$ at **some** point of the interval already when $\gamma$ is merely continuous; this is the mean value theorem, and it does not say which point. Second, if $\gamma$ is linear, then $\gamma''=0$ and the midpoint is exact. Linearity is sufficient for this and not necessary: $\gamma=(t-m)^3$ is not linear, and its mean over the interval is zero, which is its value at $m$. Third, the error grows with the square of the width. Halving every step divides it by about four, as long as $\gamma''$ is nearly constant.
 
-*What the error is for diamond.* The formula of 1872 has $\gamma''=-0.00000072$. For the longest step, $d=80{,}4°$, the term $\gamma''d^2/24$ is $-0.00019$, less than 0.1 percent of the value 0,2218 there. On the other eight steps its size is below 0.2 percent of $\gamma$, if one takes the same curvature also below 0° and above 200°, where the formula of 1872 was not fitted. With a curvature of this size the midpoint rule is good to a few units of the fourth decimal.
+*What the error is for diamond.* The formula of 1872 has $\gamma''=-0.00000072$. For the longest step, $d=80{,}4°$, the term $\gamma''d^2/24$ is $-0.00019$, less than 0.1 percent of the value 0,2218 there. On the other eight steps its size is below 0.2 percent of $\gamma$, if one takes the same curvature also below 0° and above 200°, where the formula of 1872 was not fitted. With a curvature of this size the midpoint rule is good to a few units of the fourth decimal. This rests on the curvature of 1872. The second differences of Table 2, which follows, with its last value placed at 257.0° as explained below the table, give a curvature up to about five times larger near 206°, and the term there is then about 0.14 percent.
 
 The nine quotients follow from Table 1.[^381-12]
 
@@ -236,7 +236,7 @@ The nine quotients follow from Table 1.[^381-12]
 
 The last midpoint is wrong. The step runs from 232,0° to 282,0°, so its midpoint is 257.0°, and the print has 247,0°. The divisor 50,0 is the right one. The slip is not the typesetter's alone. Beside the quotients Weber prints the rate $\Delta\gamma/\Delta t$ between neighbors, and the last rate, 0,000716, is $(0{,}3026-0{,}2733)/(247{,}0-206{,}1)$. With 257.0 it would be 0.000576. So Weber computed with the wrong temperature. Each of the other eight midpoints agrees with its interval to 0.1°. With the corrected heat 46.54 in place of 46,57, the last two quotients would be 0.2728 and 0.3032.[^381-13]
 
-The slip is the larger error of this table. Near 250° the heat rises by about 0.0006 per degree, so a shift of 10° in the label is a shift of about 0.006 in $\gamma$, or 2 percent. The curvature term of the lemma is below 0.1 percent.
+The slip is the larger error of this table. Near 250° the heat rises by about 0.0006 per degree, so a shift of 10° in the label is a shift of about 0.006 in $\gamma$, or 2 percent. The curvature term of the lemma is below 0.2 percent.
 
 A difference quotient also magnifies the errors of the heats that enter it. Suppose that $H(t_2)$ is wrong by the small fraction $r$ and $H(t_1)$ is right. Then the quotient is wrong by the fraction
 
@@ -261,17 +261,17 @@ In this book's translation: near 60° there lies therefore a point of inflection
 
 The crystals of the low range could not be used again, since diamond begins to burn at a beginning red heat, and the burning would have damaged their substance and luster. Tschermak, director of the imperial court cabinet of minerals at Vienna, lent seven less valuable diamonds of together nearly five grams.[^381-15]
 
-At these temperatures a thermometer of glass is of no use, and the ice calorimeter gives way to a double water calorimeter. A piece of platinum and the diamonds are heated together to the same temperature $T$ and dropped, each into its own vessel of water. Let $Q$ be the water equivalent of a vessel, $\Delta\tau$ the rise of its temperature corrected for the losses, $G$ the mass dropped in, and $\tau$ the end temperature. Let the index p stand for platinum and k for carbon. Then
+At these temperatures a thermometer of glass is of no use, and the ice calorimeter gives way to a double water calorimeter. A piece of platinum and the diamonds are heated together to the same temperature $t$ and dropped, each into its own vessel of water. Let $Q$ be the water equivalent of a vessel, $\Delta\tau$ the rise of its temperature corrected for the losses, $G$ the mass dropped in, and $\tau$ the end temperature. Let the index p stand for platinum and k for carbon. Then
 
 $$
 \begin{gathered}
-\frac{Q_{\rm p}\,\Delta\tau_{\rm p}}{G_{\rm p}}=0{,}03232\,(T-\tau_{\rm p})\\
-+\,0{,}0000041\,(T^2-\tau_{\rm p}^2),\\
-\frac{Q_{\rm k}\,\Delta\tau_{\rm k}}{G_{\rm k}}=C_{\tau-T}\,(T-\tau_{\rm k}).
+\frac{Q_{\rm p}\,\Delta\tau_{\rm p}}{G_{\rm p}}=0{,}03232\,(t-\tau_{\rm p})\\
++\,0{,}0000041\,(t^2-\tau_{\rm p}^2),\\
+\frac{Q_{\rm k}\,\Delta\tau_{\rm k}}{G_{\rm k}}=C_{\tau-t}\,(t-\tau_{\rm k}).
 \end{gathered}\tag{38.4}
 $$
 
-The print writes $\Delta t$ and $t$ for $\Delta\tau$ and $\tau$. The first equation gives $T$ from the heat given up by the platinum, with a specific heat of platinum that is known from elsewhere; the second then gives the mean specific heat of the carbon between $\tau_{\rm k}$ and $T$. Here the premises are that both bodies are at the same temperature when they leave the furnace, and that the formula for platinum holds up to the highest temperature used. Weber takes the second from Pouillet's experiments of 1836, and says openly that a later and more exact series might change it; the results could then be recomputed. A printing fault stands on the same page: Pouillet's function is printed with the coefficient 0,000041 in its quadratic term, and Weber's own values of the platinum heat follow from a coefficient about ten times smaller, 0.0000041. In the platinum equation of (38.4), a blot of ink covers most of one digit of that coefficient on the scan, the one before the final 1.[^381-16]
+The print writes $\Delta t$, $t$ and $T$ for what are here $\Delta\tau$, $\tau$ and $t$. The first equation gives $t$ from the heat given up by the platinum, with a specific heat of platinum that is known from elsewhere; the second then gives the mean specific heat of the carbon between $\tau_{\rm k}$ and $t$. Here the premises are that both bodies are at the same temperature when they leave the furnace, and that the formula for platinum holds up to the highest temperature used. Weber takes the second from Pouillet's experiments of 1836, and says openly that a later and more exact series might change it; the results could then be recomputed. Two things differ on the same page: Pouillet's function is printed with the linear coefficient 0,03237, where the equation used has 0,03232, and with 0,000041 in its quadratic term, while Weber's own values of the platinum heat follow from a coefficient about ten times smaller, 0.0000041. In the platinum equation of (38.4), a blot of ink covers most of one digit of that coefficient on the scan, the one before the final 1.[^381-16]
 
 The paper does not claim for these runs the accuracy of the low range:[^381-17]
 
@@ -279,7 +279,7 @@ The paper does not claim for these runs the accuracy of the low range:[^381-17]
 
 In this book's translation: it would be asking the impossible, to claim for these determinations the same accuracy that the measurements made at low temperatures can reach.
 
-There are eight runs, in four pairs, at about 510° to 530°, 690° to 700°, 915° to 920° and 1045° to 1060°. From a run at a higher and a run at a lower temperature Weber forms difference quotients as before, and then takes the mean of the two quotients of a pair. Table 3 gives the three mean values for diamond with those for graphite.[^381-18]
+There are eight runs, in four pairs, at about 510° to 529°, 687° to 702°, 915° to 923° and 1044° to 1059°. From a run at a higher and a run at a lower temperature Weber forms difference quotients as before, and then takes the mean of the two quotients of a pair. Table 3 gives the three mean values for diamond with those for graphite.[^381-18]
 
 | $t$ (°C) | Diamond $\gamma$ | $12\gamma$ | Graphite $\gamma$ | $12\gamma$ |
 |---|---|---|---|---|
@@ -295,7 +295,7 @@ The rates of increase between the three diamond values are printed as 0,0000405 
 
 > “ein Versuchsfehler, welcher die direct beobachtete Gröſse … um 1 Proc. zu hoch oder zu niedrig ausfallen läſst”
 
-In this book's translation: an experimental error that makes the directly observed quantity too high or too low by 1 percent. Such an error can, the sentence goes on, falsify the quotient $\Delta\gamma/\Delta T$ by almost a full 100 percent of its true size; and the heat could not be found more closely than to half a percent. A check of this book shows the scale: 1 percent of the heat of about 230 units per gram near 700° is 2.3 units, which over a step of 173.5° changes one quotient $\gamma$ by 0.013. The whole rise of the three mean values from 606,7° to 985,0° is 0.0181. Weber therefore does not venture to decide whether the rates really grow between 600° and 1000°, or whether they differ between diamond and graphite. What the paper holds to be certain is that from red heat on carbon varies no more with temperature than the elements that obey the rule.
+In this book's translation: an experimental error that makes the directly observed quantity too high or too low by 1 percent. Such an error can, the sentence goes on, falsify the quotient $\Delta\gamma/\Delta t$ by almost a full 100 percent of its true size; and the heat could not be found more closely than to half a percent. A check of this book shows the scale: 1 percent of the heat of about 230 units per gram near 700° is 2.3 units, which over a step of 173.5° changes one quotient $\gamma$ by 0.013. The whole rise of the three mean values from 606,7° to 985,0° is 0.0181. Weber therefore does not venture to decide whether the rates really grow between 600° and 1000°, or whether they differ between diamond and graphite. What the paper holds to be certain is that from red heat on carbon varies no more with temperature than the elements that obey the rule.
 
 A second series compared the two forms directly, diamond and graphite in the two tubes of one platinum vessel, at about 550°, 750° and 1000°. It found the graphite heat higher by 0,0020 between the first two temperatures and by 0,0031 between the last two. The first of these numbers rests on a slip: the differences of the printed heats are 76,68 for graphite and 76,39 for diamond, which differ by 0.29, while the print has 0,39. With 0.29 the excess is 0.0015.[^381-20]
 
@@ -315,7 +315,7 @@ The end values, in round numbers, are 0,46 for carbon, 0,50 for boron and 0,205 
 
 In this book's translation: the three remarkable exceptions to the law of Dulong and Petit, before which one stood helpless until now, are removed by this; the law of Dulong and Petit on the specific heat of solid elements has now become a law without exception, that is, a strict law.
 
-The law then needs a new wording, and Weber proposes one: the specific heats of the solid elements vary with temperature, but for each element there is a point $T_0$ on the scale above which the variation becomes quite insignificant, and the product of atomic weight and specific heat above $T_0$ is nearly the same for all, between 5,5 and 6,5.[^381-24]
+The law then needs a new wording, and Weber proposes one: the specific heats of the solid elements vary with temperature, but for each element there is a point $t_0$ on the scale above which the variation becomes quite insignificant, and the product of atomic weight and specific heat above $t_0$ is nearly the same for all, between 5,5 and 6,5.[^381-24]
 
 The wording gives the rule a lower limit of validity and says nothing about the heat below it. For that range the paper has a formula. The law by which the specific heat depends on the absolute temperature $T$ seems to be the same for all three elements and to have the form[^381-25]
 
@@ -337,7 +337,7 @@ $$
 \end{gathered}\tag{38.6}
 $$
 
-Both terms in the bracket are positive for $T\ge0$, so $\gamma_T$ rises at every temperature. At $T=0$ it has the value $A-B$, which is positive since $A>B$; and as $T$ grows it tends to $A$. So the formula, taken down to the absolute zero, gives a specific heat that does not vanish there. Weber says this for boron in these words: if the form also holds below −80° and above 260°, then $A-B$ is[^381-26]
+For $T\ge0$ the first term in the bracket is positive and the second is not negative, so $\gamma_T$ rises at every temperature. At $T=0$ it has the value $A-B$, which is positive since $A>B$; and as $T$ grows it tends to $A$. So the formula, taken down to the absolute zero, gives a specific heat that does not vanish there. Weber says this for boron in these words: if the form also holds below −80° and above 260°, then $A-B$ is[^381-26]
 
 > “den Gränzwerth, welchem die specifische Wärme des Bors bei sinkender Temperatur zustrebt”
 
@@ -484,7 +484,7 @@ Calorimetry can give $U_0$, $a$ and $b$. No measurement of heat enters $B$. One 
 
 Chapter 29 has a case of (38.68). There van 't Hoff takes the heat $q$ of a change as constant and writes (29.241), $W=q\,(T_{\rm tr}-T)/T_{\rm tr}$. This is $U=q$, $a=b=0$, with $B=-q/T_{\rm tr}$. The constant came from one measured temperature, the transition point $T_{\rm tr}$.
 
-The memoir names two writers who had the problem before. After finishing the calculation, Nernst says, Nernst found it in a book of Le Chatelier of 1888. That book, as the memoir quotes it in German, called it very probable that the constant is a definite function of physical properties of the reacting substances. In Nernst's judgment Le Chatelier had there formulated the problem most sharply and had also probably sensed[^382-4]
+The memoir's historical remarks first note that Boltzmann had stressed that a kinetic treatment of gas equilibria could in principle go beyond the two laws of heat, although no new results of practical use had so far come that way. They then name two writers who had stated the problem before. After finishing the calculation, Nernst says, Nernst found it in a book of Le Chatelier of 1888. That book, as the memoir quotes it in German, called it very probable that the constant is a definite function of physical properties of the reacting substances. In Nernst's judgment Le Chatelier had there formulated the problem most sharply and had also probably sensed[^382-4]
 
 > “den Weg zur Lösung desselben”
 
@@ -502,13 +502,13 @@ In this book's translation: it had long struck me that in galvanic combinations 
 
 that is, so the assumption forced itself on me that in such cases, very near the absolute zero, the two quantities coincide completely. As the limiting law of this coincidence the page prints its equation (8), $\lim dA/dT=\lim dQ/dT$ for $T=0$, where the page writes $Q$ for the heat of the reaction; for the condensed reaction p. 6 writes $U$, and keeps $Q$ for the gas reaction. Then it narrows the domain to reactions between substances that are all solid or liquid and pure, and gives the formation of ice or supercooled water from solid or liquid hydrogen and oxygen as an illustration.[^382-6]
 
-A small difference of $A$ and $U$ near room temperature does not prove anything about limits at $T=0$. The step from the cells to (8) is a proposal. The memoir calls it a hypothesis, and on p. 7 its “Fundamentalhypothese”, fundamental hypothesis.[^382-7] The last page puts it in the language of curves: the curves of the free and of the total energy of reactions between solid or liquid bodies[^382-8]
+A small difference of $A$ and $U$ near room temperature does not prove anything about limits at $T=0$. The step from the cells to (8) is a proposal. The memoir calls it a hypothesis, and on p. 7 its “Fundamentalhypothese”, fundamental hypothesis; on p. 8 it also calls it a “Wärmetheorem”, a theorem of heat, and on p. 28 speaks of “unseres Fundamentaltheorems”, our fundamental theorem.[^382-7] The last page puts it in the language of curves: the curves of the free and of the total energy of reactions between solid or liquid bodies[^382-8]
 
 > “sich beim absoluten Nullpunkt der Temperatur tangieren.”
 
 that is, touch each other at the absolute zero of temperature. Two curves touch at a point if they pass through one point there and have one direction there. These are two statements, and part 6 shows that they have different sources.
 
-*Why gases are set aside.* This is the memoir's reason in modern form. Premises: ideal gases; $c_i$ is the concentration of substance $i$; $\nu_i$ is its number in the reaction, counted positive on the left. The free energy per gram-molecule of an ideal gas contains $RT\ln c_i$, and its energy does not contain $c_i$. So $A$ contains $RT\sum\nu_i\ln c_i$ and $U$ contains no concentration. Raise one concentration tenfold. Then $U'$ is unchanged, and
+*Why gases are set aside.* This is the memoir's reason in modern form. Premises: ideal gases; $c_i$ is the concentration of substance $i$; $\nu_i$ is its number in the reaction, counted positive on the left. The free energy per gram-molecule of an ideal gas contains $RT\ln c_i$, and its energy does not contain $c_i$. So $A$ contains $RT\sum\nu_i\ln c_i$ and $U$ contains no concentration. Raise the concentration of one gas with $\nu_i\ne0$ tenfold. Then $U'$ is unchanged, and
 
 $$
 A'\ \text{changes by}\ \ R\,\nu_i\ln10 .\tag{38.69}
@@ -574,11 +574,11 @@ $$
 
 ∎ This is the division of labor in the word “touch”. That the curves meet follows from the two laws and premise (ii). That they have one direction is the hypothesis. The common direction is the horizontal one, again by the two laws and premise (ii). The two steps of the memoir's page 6 are these two, with the series standing in for premise (ii) and the first step.
 
-*That the curves meet is not new content.* In the lectures that Nernst gave at Yale in the autumn of 1906, the meeting is credited to a paper of T. W. Richards of 1902, which, Nernst says,[^382-12]
+*The curves near the absolute zero had been discussed before.* In the lectures that Nernst gave at Yale in the autumn of 1906, a paper of T. W. Richards of 1902 is credited with a rule for which of $A$ and $U$ is the larger above the absolute zero, where they are equal. That paper, Nernst says,[^382-12]
 
 > “pointed out very clearly that the question whether $A>Q$ or $Q>A$ above absolute zero (where $A=Q$), depends upon whether the heat capacity is increased or decreased by the chemical process”.
 
-The letter $Q$ there stands where this section writes $U$. The paper of Richards was not opened for this book.
+The letter $Q$ there stands where this section writes $U$. Nernst adds that the new formulas agree qualitatively in many cases with the conclusions of Richards, and that the point of view which van 't Hoff took in 1904, in following up those conclusions, tends qualitatively in a somewhat similar direction and is quantitatively very different. Neither paper was opened for this book.
 
 #### 7. When a premise fails
 
@@ -590,7 +590,7 @@ In (38.73), is the condition $A'-U'\to0$, that the difference of the slopes goes
 
 Each premise can fail. Take $c$, $U_0$ and $B$ as constants that are not zero, and measure $T$ in any fixed unit. Each pair below satisfies (38.61).
 
-*The slopes have no finite limit.* Take (38.68) with $b=0$ and $a\ne0$: $U=U_0+aT$, $A=U_0-aT\ln T+BT$. Here $A$ is bounded and $A-U\to0$, but $A'$ grows like $-a\ln T$, and $U'$ stays at $a$. The difference of the two heat capacities does not go to zero.
+*One slope has no finite limit.* Take (38.68) with $b=0$ and $a\ne0$: $U=U_0+aT$, $A=U_0-aT\ln T+BT$. Here $A$ is bounded and $A-U\to0$, but $A'$ grows like $-a\ln T$, and $U'$ stays at $a$. The difference of the two heat capacities does not go to zero.
 
 *$A$ is not bounded.* Take $A=c\ln T$ and $U=c\ln T-c$. Then $A-U=c=TA'$, and $A'-U'=0$ at every temperature. Yet $A'=U'=c/T$ grows without bound. As physics the case is excluded, since $U$ itself has no limit; as logic it shows what the bound on $A$ does in the second form.
 
@@ -610,7 +610,7 @@ $$
 
 where $s$ is a constant with the unit of an entropy. The entropy of that body rises by $s$. Its energy $E=F+TS$ does not change, its heat capacity does not change at any temperature, and its pressure does not change, since $s$ does not depend on the volume. The two laws hold as before. So every calorimeter gives the readings it gave. But $A$ has gained $sT$ (with $\nu$ gram-molecules of that product, $\nu sT$), and $A'$ now tends to a value that is not zero. No measurement of heat can tell the two cases apart. This is Nernst's free constant $BT$ again, and no statement about heats alone removes it.
 
-*The hypothesis does not make single heats vanish.* The memoir itself shows this. To fix the constants of its gas formulas it needs the molar heat of a solid at $T=0$, and on p. 12 it states that the atomic heat of all substances in the solid state would there be $1{,}5$ (cal per degree and gram-atom), and that of a body with $n$ atoms in the molecule $n\cdot1{,}5$.[^382-13] On p. 22 it calls the assumption perhaps near the truth[^382-14]
+*The hypothesis does not make single heats vanish.* The memoir itself shows this. To fix the constants of its gas formulas it needs the molar heat of a solid at $T=0$, and on p. 12 it states that the atomic heat of all substances in the solid state would there be $1{,}5$ (cal per degree and gram-atom), and that of a body with $n$ atoms in the molecule $n\cdot1{,}5$. A footnote there says that this agrees well with the fact, established by Behn in 1900, that atomic heats fall strongly at low temperatures; Behn's paper was not opened for this book.[^382-13] On p. 22 it calls the assumption perhaps near the truth[^382-14]
 
 > “doch nur eine provisorische.”
 
@@ -687,7 +687,7 @@ The measured finding behind them has four parts. The *measurement equation* is $
 | 299 | 0.0082 | 0.0069 |
 | 329 | 0.0080 | 0.0076 |
 
-The observers named in the table are Nernst, Koref, Wigand and Regnault. The *inference* of the paper is that the difference falls strongly in the cold, as foreseen, and agrees well enough in size. The *uncertainty:* the table states none. The paper says that it is perhaps outside the errors of observation that the difference is somewhat smaller than the formula at low temperature and somewhat larger at high temperature. By this book's division the measured values are between 0.48 and 1.69 times the formula's. This book adds one reason for the scatter. At 83 K the difference, 0.0011, is 1.3 percent of either specific heat (0.0854 and 0.0843), so an error of 1 percent in one of them changes the difference by about 80 percent. The two ratios and the two percentages are this book's.[^382-17]
+The observers named in the table are Nernst, Koref, Wigand and Regnault. The *inference* of the paper is that the difference falls strongly in the cold, as foreseen, and agrees well enough in size. The *uncertainty:* the table states none. The paper says that it is perhaps outside the errors of observation that the difference is somewhat smaller than the formula at low temperature and somewhat larger at high temperature. By this book's division the measured values are between 0.47 and 1.70 times the formula's. This book adds one reason for the scatter. At 83 K the difference, 0.0011, is 1.3 percent of either specific heat (0.0854 and 0.0843), so an error of 1 percent in one of them changes the difference by about 80 percent. The two ratios and the two percentages are this book's.[^382-17]
 
 Put into (38.78), the printed numbers give $T_0=369.5$ K by this book's computation. The transition of sulfur in §29.5 is at 95.6 °C, which is 368.6 K with the print's $T=t+273$. The difference is 0.9 K. The paper names the agreement with the transition temperature, but the page does not say how 1.57 and 1.15 were chosen, and a footnote places the equations earlier, in the sixth edition of Nernst's textbook, which was not opened for this book. So the agreement is not shown to be an independent test.[^382-17]
 
@@ -715,13 +715,13 @@ For the forms of carbon the memoir withholds a number. Since heats of transition
 
 What the section has established can be put in three lines. The two laws give (38.61) and leave $BT$ free. With finite limits of both slopes they also make the curves of $A$ and $U$ meet at $T=0$ and make $\Delta C$ vanish there. The hypothesis (38.62) then fixes $B$, for reactions between pure condensed bodies, and it is an assumption.
 
-The memoir's last page says that an exact test of its formulas is not possible for the time, for lack of data on specific heats at low temperature, but that the approximate formulas developed in it could already be tested widely against experience. Above that summary, on the same page, the study of the specific heats is called “die dringlichste Aufgabe”, the most urgent task.[^382-20] Nernst gave the theorem in the lectures at Yale, printed in 1907. In 1908 the English edition of Haber's book discussed it. A test of the hypothesis needs further assumptions, the book argues, and then:[^382-21]
+The memoir's last page says that an exact test of its formulas is not possible for the time, for lack of data on specific heats at low temperature, but that the approximate formulas developed in it could already be tested widely against experience. Above that summary, on the same page, the study of the specific heats is called “die dringlichste Aufgabe”, the most urgent task.[^382-20] Nernst gave the theorem in the lectures at Yale, printed in 1907. In 1908 the English edition of Haber's book discussed it. A test of the hypothesis needs further assumptions, the book argues, so that a deviation may be the fault of those assumptions and not of the hypothesis. And then:[^382-21]
 
 > “Conversely, if experiment should seem to confirm the assumption, it still remains unproved, for inexactness of the assumption and of the auxiliary hypotheses may compensate one another.”
 
 The hypothesis being very simple, the passage goes on, it appears allowable to accept it as a working hypothesis.
 
-In February 1910, with measurements at low temperature in hand, Nernst printed the theorem as two equations, $\lim dU/dT=0$ and $\lim dA/dT=0$. The first, the paper says, follows from vanishing specific heats; for the second it offers an argument about atoms at rest, which §38.6 examines.[^382-22] In 1911 Nernst wrote of the value $1{,}5$ of the memoir that zero had seemed possible already then:[^382-23]
+In February 1910, with measurements at low temperature in hand, Nernst presented to the Berlin academy a paper that prints the theorem as two equations, $\lim dU/dT=0$ and $\lim dA/dT=0$. The first, the paper says, follows from vanishing specific heats; for the second it offers an argument about atoms at rest, which §38.6 examines.[^382-22] In 1911 Nernst wrote of the value $1{,}5$ of the memoir that zero had seemed possible already then:[^382-23]
 
 > “Selbstverständlich hielt auch ich den Wert Null schon damals für nicht unwahrscheinlich, aber ich wollte meine Rechnungen nicht unnötig mit einer Hypothese belasten, deren experimenteller Beweis damals noch gänzlich fehlte.”
 
@@ -764,7 +764,7 @@ K=\frac{p_1^{\nu_1}\,p_2^{\nu_2}\cdots}{p_1'^{\,\nu_1'}\cdots},
 \tag{38.122}
 $$
 
-with the partial pressures in atmospheres, left side over right side, the primed quantities belonging to the right side.
+with the partial pressures in atmospheres, left side over right side, the primed quantities belonging to the right side. In this quotient each $\nu_i'$ is the positive number that stands in the chemical equation; in the sums such as $\sum\nu_i$ the same gas enters with $\nu_i=-\nu_i'$. The quotient of concentrations in part 2 is read in the same way.
 
 **The direction.** The memoir's $K$ is the inverse of the modern one. A modern text puts the products on top; (38.122) puts the substances that the heat-giving direction uses up on top. A large $K$ in this section means that little product is formed.
 
@@ -814,7 +814,7 @@ $$
 
 This is the memoir's equation (9).[^383-5]
 
-*Proof, in modern terms.* A condensed body in equilibrium with its saturated vapor has the same free energy per gram-molecule as the vapor, apart from the neglected product of pressure and volume. For an ideal gas this is $\mu_i^\circ(T)+RT\ln\xi_i$, with $\mu_i^\circ$ the value at unit concentration. So
+*Proof, in modern terms.* A condensed body in equilibrium with its saturated vapor has the same chemical potential as the vapor. For an ideal gas this is $\mu_i^\circ(T)+RT\ln\xi_i$, with $\mu_i^\circ$ the value at unit concentration (Chapter 29, (29.80)). The free energy $F$ per gram-molecule of the condensed body differs from its chemical potential only by the product of pressure and volume, which is neglected. So
 
 $$
 A=\sum\nu_i\mu_i^\circ+RT\sum\nu_i\ln\xi_i .
@@ -1025,13 +1025,13 @@ No proof exists for 3,5, for 1,5 or for (38.141), and the memoir claims none. Th
 #### 8. Six tests
 
 <figure id="fig38-14" class="fig gallery">
-<a href="img/nernst-1906-p28.jpg"><img src="img/nernst-1906-p28.jpg" alt="Ammonia: 893 degrees absolute from the formula, 1293 from Haber (p. 28)." width="980" height="1600"></a>
-<figcaption><strong>Fig. 38.14.</strong> Ammonia: 893 degrees absolute from the formula, 1293 from Haber (p. 28). <a href="https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000034/full/1600,/0/default.jpg">Göttingen library, GDZ</a></figcaption>
+<a href="img/nernst-1906-p28.jpg"><img src="img/nernst-1906-p28.jpg" alt="Ammonia: 893 degrees absolute as the page computes from its formula (this book finds 871), 1293 from Haber (p. 28)." width="980" height="1600"></a>
+<figcaption><strong>Fig. 38.14.</strong> Ammonia: 893 degrees absolute as the page computes from its formula (this book finds 871), 1293 from Haber (p. 28). <a href="https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000034/full/1600,/0/default.jpg">Göttingen library, GDZ</a></figcaption>
 </figure>
 
 The memoir now computes, for reactions whose equilibrium was known, the temperature at which a given equilibrium stands. It says that it had to rely almost wholly on measurements made in recent years by Nernst or Nernst's students.[^383-21] The six formulas follow in the memoir's figures.
 
-*Water vapor* ($2{\rm H_2}+{\rm O_2}=2{\rm H_2O}$), with $x$ the fraction dissociated at 1 atmosphere, so that $K'=x^3/2$:[^383-22]
+*Water vapor* ($2{\rm H_2}+{\rm O_2}=2{\rm H_2O}$), with $x$ the fraction dissociated at 1 atmosphere, so that, for small $x$, $K'=x^3/2$:[^383-22]
 
 $$
 \begin{aligned}
@@ -1087,6 +1087,8 @@ $$
 \end{aligned}\tag{38.147}
 $$
 
+It returns in §38.5 as (38.247).
+
 *Limestone*, with $p$ the pressure of carbon dioxide in atmospheres. Only the gas brings a constant, 3,2, by (38.136):[^383-27]
 
 $$
@@ -1112,7 +1114,7 @@ The last three are of the short form (38.121); the hydrogen chloride formulas ha
 | NH₃, $x=0.00012$ | 893 | 871 | 1293 |
 | limestone, $p=1$ | 1091 | 1092 | 1100, 1098 |
 
-All entries except the cell are temperatures in kelvin. “This book” solves the memoir's printed formula again. The observed values for water and carbon dioxide are those of the memoir's tables; those for nitric oxide are Nernst's own earlier ones; 1293 K for ammonia is the temperature that Haber had determined, and the two for limestone are Le Chatelier's and Brill's.[^383-28]
+All entries except the cell are temperatures in kelvin. “This book” solves the memoir's printed formula again. The observed values for water and carbon dioxide are those of the memoir's tables; those for nitric oxide are Nernst's own earlier ones; 1293 K for ammonia is the temperature that p. 28 of the memoir gives as Haber's, from the study of Haber and van Oordt, and the two for limestone are Le Chatelier's and Brill's.[^383-28]
 
 For water and carbon dioxide the memoir shows the tables and adds, for room temperature, that its values and those obtained from the measurements by the second law agree very well. Of the hydrogen chloride cell the page says that the agreement is excellent (“vorzüglich”), and of nitric oxide that it is “nur annähernd”, only approximate. For nitric oxide it points to a cause: the vapor pressure curve of that substance is uncertain, and a revision of the measurements is desirable.[^383-29]
 
@@ -1130,7 +1132,7 @@ For water and carbon dioxide the memoir shows the tables and adds, for room temp
 
 #### 9. What the short form costs, and what the tests show
 
-The memoir holds that $Q'=Q_0$ may be set and the term in $T$ dropped without noticeable error at not too high temperatures. Apply (38.121) to water and carbon dioxide, with the heats as the page gives them, 116000 calories at 373 K and 136000 at 290 K. This book finds 1508 and 1809 K for water, against 1473 and 1760 from (38.142), and 1323 and 1483 K for carbon dioxide, against 1369 and 1552 from (38.143). The step moves the temperatures by 35 to 69 K. The differences between (38.142), (38.143) and observation are 7 to 74 K. So at these temperatures the step is not small beside the differences that it is used to judge. It does not even make them worse in most cases. The short form misses the four observed temperatures by 28, 7, 23 and 5 K, the full formulas by 7, 42, 69 and 74 K. In three of the four cases the cruder formula comes closer, so that the dropped terms and the errors of the constants offset each other in part.[^383-32]
+The memoir holds that $Q'=Q_0$ may be set and the term in $T$ dropped without noticeable error at not too high temperatures. Apply (38.121) to water and carbon dioxide, with the heats as the page gives them, 116000 calories at 373 K and 136000 at 290 K. This book finds 1508 and 1809 K for water, against 1473 and 1760 from (38.142), and 1323 and 1483 K for carbon dioxide, against 1369 and 1552 from (38.143). The step moves the temperatures by 35 to 69 K. The differences between (38.142), (38.143) and observation are 7 to 74 K. So at these temperatures the step is not small beside the differences that it is used to judge. The short form misses the four observed temperatures by 28, 7, 23 and 5 K, the full formulas by 7, 42, 69 and 74 K. In three of the four cases the cruder formula comes closer, so that the dropped terms and the errors of the constants offset each other in part.[^383-32]
 
 The constants matter more. With the values of (38.139) in place of Table 10, water comes out at 1525 and 1834 K, and ammonia at 1118 K instead of 871. To give ammonia at 1293 K, the sum $\sum\nu C$ in (38.147) would have to be 0.04 instead of 2,6. All of this is this book's computation from the memoir's formulas.
 
@@ -1144,7 +1146,7 @@ In this book's translation: a more exact numerical determination would, however,
 
 Three statements of different strength have come out. Equation (38.126) connects the gas reaction with the condensed one and is a theorem of the two laws for ideal gases. Equation (38.131), $J=\sum\nu i$, adds the hypothesis (38.62): the constant of any gas equilibrium is a sum with one term for each gas. Equation (38.121) adds rules of experience and estimates, and it is the formula that a chemist could use.
 
-The formula can be contradicted by a single equilibrium. The memoir's own cases show large differences: for nitric oxide 201 and 307 K with its printed figures. The largest is ammonia. For the same yield of ammonia, $1.2\cdot10^{-4}$ atmosphere, the formula gives 893 K by the memoir's figure and 871 K by this book's, and Haber had determined 1293 K. The page draws from the formula that ammonia is almost wholly decomposed already at fairly low temperature, although much heat is given out in forming it. The term $1{,}75\log T$ decides this, it says, since it outweighs $Q'/RT$.[^383-34] One of the two temperatures is wrong, or both, and §38.5 follows the measurements of ammonia. Below the formula lies a rule about solids, 1,5 calories per gram-atom at $T=0$, that no theory supplied. What is the heat of a solid near $T=0$, and what fixes it?
+The formula can be contradicted by a single equilibrium. The memoir's own cases show large differences. With its printed figures they are 201 and 307 K for nitric oxide and 400 K for ammonia. With this book's solutions of the printed formulas they are 299 and 435 K for nitric oxide and 422 K for ammonia. For the same yield of ammonia, $1.2\cdot10^{-4}$ atmosphere, the formula gives 893 K by the memoir's figure and 871 K by this book's, and p. 28 gives 1293 K as the temperature that Haber had determined. The page draws from the formula that ammonia is almost wholly decomposed already at fairly low temperature, although much heat is given out in forming it. The term $1{,}75\log T$ decides this, it says, since it outweighs $Q'/RT$.[^383-34] One of the two temperatures is wrong, or both, and §38.5 follows the measurements of ammonia. Below the formula lies a rule about solids, 1,5 calories per gram-atom at $T=0$, that no theory supplied. What is the heat of a solid near $T=0$, and what fixes it?
 
 ## 38.4 Bern, November 1906 to March 1907. The heat of an atom
 
@@ -1177,7 +1179,7 @@ The tool is a weight $\omega(E)$. In the canonical law the chance that a small s
 
 > “Statt daß wir indessen gemäß der molekular-kinetischen Theorie ω = konst. setzen, setzen wir ω = 0 für alle Werte von E, welche den Werten 0, ε, 2 ε, 3 ε etc. nicht außerordentlich nahe liegen.”
 
-In this book's translation: instead of setting $\omega$ constant, as the molecular-kinetic theory does, we set $\omega=0$ for all values of $E$ that do not lie extraordinarily close to the values $0,\varepsilon,2\varepsilon,3\varepsilon$ and so on. Each allowed band has a width $\alpha$, “wobei α unendlich klein sei gegen ε” (where $\alpha$ is infinitely small against $\varepsilon$), and each band has the same total weight $A$. The mean energy is then a ratio of two sums, in which $A$ cancels, and the sums are geometric series. With $\varepsilon=(R/N)\beta\nu$, taken “gemäß der Quantenhypothese” (in accord with the quantum hypothesis), the result is the print's equation (7). In the letters of this book it is (36.301), with $k=R/N$ and $h=R\beta/N$, and the weights are those of (36.307). §36.6 gives the proof and asks what else would give the same mean.[^384-5]
+In this book's translation: instead of setting $\omega$ constant, as the molecular-kinetic theory does, we set $\omega=0$ for all values of $E$ that do not lie extraordinarily close to the values $0,\varepsilon,2\varepsilon,3\varepsilon$ and so on. Each allowed band has a width $\alpha$, “wobei α unendlich klein sei gegen ε” (where $\alpha$ is infinitely small against $\varepsilon$), and each band has the same total weight $A$. The mean energy is then a ratio of two sums, in which $A$ cancels, and the sums are geometric series. With $\varepsilon=(R/N)\beta\nu$, taken “gemäß der Quantenhypothese” (in accord with the quantum hypothesis), the result is the print's equation (7). In the letters of this book it is (36.301), with $k=R/N$ and $h=R\beta/N$, and equal weights give the chances (36.307). §36.6 gives the proof and asks what else would give the same mean.[^384-5]
 
 #### 2. The step that is new
 
@@ -1193,7 +1195,7 @@ In this book's translation: the simplest idea that one can form of the heat moti
 
 > “Es gibt Elemente (Kohlenstoff, Bor und Silizium), welche im festen Zustande bei gewöhnlicher Temperatur eine bedeutend kleinere spezifische Atomwärme besitzen als 5,94.”
 
-In this book's translation: there are elements (carbon, boron and silicon) that in the solid state at ordinary temperature have a considerably smaller atomic heat than 5,94. The second difficulty runs the other way. Drude had explained the dispersion of light by several masses that can move in each atom of a compound, the atoms themselves for the infrared and electrons for the ultraviolet. Each mass should take its share of heat, so that the heat of a solid should be considerably larger than $5{,}94\,n$, with $n$ the number of atoms in the molecule. The paper cites Drude, *Annalen* 14, p. 677, of 1904; that paper was not opened for this book.[^384-9]
+In this book's translation: there are elements (carbon, boron and silicon) that in the solid state at ordinary temperature have a considerably smaller atomic heat than 5,94. The paper adds that all solid compounds that contain oxygen, hydrogen or at least one of these three elements have a heat per gram-molecule smaller than $5{,}94\,n$, with $n$ the number of atoms in the molecule. The second difficulty runs the other way. Drude had explained the dispersion of light by several masses that can move in each atom of a compound, the atoms themselves for the infrared and electrons for the ultraviolet. Each mass should take its share of heat, so that the heat of a solid should be considerably larger than $5{,}94\,n$. The paper cites Drude, *Annalen* 14, p. 677, of 1904; that paper was not opened for this book.[^384-9]
 
 One assumption answers both. A vibration with a large $h\nu$ takes almost no heat at the temperature of the room, whether it is that of a light atom in a hard crystal or that of an electron.
 
@@ -1270,21 +1272,21 @@ In this book's translation: if on the other hand $T/\beta\nu<0.1$, the element i
 
 A gram-atom whose heat at some temperature lies below $3R$ does not obey one of the premises of the older theory. The next theorem says which premises these can be. It is this book's, by a change of scale.
 
-Let the energy of a body be $E_0+Q(z)$, where $z$ stands for $n$ coordinates and momenta together, $E_0$ is a constant, and $Q$ is positive except at $z=0$ and homogeneous of degree 2: $Q(\lambda z)=\lambda^2Q(z)$. Let the chance of a state be proportional to $e^{-Q/kT}\,dz$, which is the canonical law with a constant weight, and let the integral over all $z$ be finite. Then the mean energy is
+Let the energy of a body be $E_0+Q(z)$, where $z$ stands for $n$ coordinates and momenta together, $E_0$ is a constant, and $Q$ is continuous, positive except at $z=0$ and homogeneous of degree 2: $Q(\lambda z)=\lambda^2Q(z)$. Let the chance of a state be proportional to $e^{-Q/kT}\,dz$, which is the canonical law with a constant weight, and let the integral over all $z$ be finite. Then the mean energy is
 
 $$
 \bar E=E_0+\frac n2\,kT.\tag{38.185}
 $$
 
-*Proof.* Let $J(\mu)=\int e^{-\mu Q(z)}\,dz$. The substitution $z=w/\sqrt\mu$ gives $J(\mu)=\mu^{-n/2}J(1)$. The mean of $Q$ at $\mu=1/kT$ is $-d\ln J/d\mu$. The derivative may be taken under the integral, because $Q$ is at least a constant times $|z|^2$, so the integrand with its derivative dies away fast. The result is $n/2\mu=nkT/2$. ∎
+*Proof.* Let $J(\mu)=\int e^{-\mu Q(z)}\,dz$. The substitution $z=w/\sqrt\mu$ gives $J(\mu)=\mu^{-n/2}J(1)$. The mean of $Q$ at $\mu=1/kT$ is $-d\ln J/d\mu$. The derivative may be taken under the integral, because $Q$, continuous and positive on the unit sphere, lies between two positive constants times $|z|^2$, so the integrand with its derivative dies away fast. The result is $n/2\mu=nkT/2$. ∎
 
-A gram-atom has $3N$ coordinates and $3N$ momenta, $n=6N$, so that $\bar E=E_0+3RT$ and the heat is $3R$ at every temperature. The function $Q$ may couple the atoms in any way. Atoms bound to their neighbors by springs are not independent, and their heat is still $3R$. So independence, which is a premise of (38.181), is not one that a low heat contradicts by itself.
+A gram-atom has $3N$ coordinates and $3N$ momenta. Let $Q$ be a function of all of them, so that $n=6N$. Then $\bar E=E_0+3RT$, and the heat is $3R$ at every temperature. The function $Q$ may couple the atoms in any way. Atoms bound to their neighbors by springs, in a body that is held in place, are not independent, and their heat is still $3R$. So independence, which is a premise of (38.181), is not one that a low heat contradicts by itself. The number $6N$ does matter: a solid of rigid pairs of atoms, held to one another by springs, would have five sixths as many coordinates and momenta, and under the same law and weight its heat would be $2.5\,R$.
 
 A low heat therefore contradicts at least one of these three:
 
 1. the canonical law;
 2. the constant weight in coordinates and momenta;
-3. an energy that is a quadratic function, with a fixed lowest value, of a fixed number of coordinates and momenta.
+3. an energy that is a quadratic function, with a fixed lowest value, of all $3N$ coordinates and $3N$ momenta of the atoms.
 
 The measurements on solids are made at constant pressure, not at constant volume. A standard result of thermodynamics, not proved here, says that for a stable body the heat at constant pressure is at least as large as the heat at constant volume. So the difference between the two cannot bring a measured heat below $3R$, if the three premises hold at every volume.
 
@@ -1321,7 +1323,7 @@ At low temperature the two part company. At 23 K the formula with bands gives 5.
 
 <figure id="fig38-17" class="fig drawn">
 <a href="fig/diamond-band.svg"><img src="fig/diamond-band.svg" alt="Atomic heat against temperature from 20 to 1300 K. The curves for one frequency and for bands of finite width run together above 300 K. Below 150 K the curve with bands turns upward, to 5.15 calories at 23 K, while the curve for one frequency falls to zero." width="600" height="650"></a>
-<figcaption><strong>Fig. 38.17.</strong> Modern reconstruction. Bands of allowed energy differ from Weber's twelve values by 0.115 calories (root mean square), the best single sharp frequency by 0.123; that one has θ = 1293 K, not the value plotted here. </figcaption>
+<figcaption><strong>Fig. 38.17.</strong> Modern reconstruction. Bands of allowed energy differ from Weber's twelve values by 0.115 calories (root mean square), the best single sharp frequency by 0.123; that one has θ = 1293 K, not the value plotted here. The rise of the dashed curve in the cold belongs to the formula with bands (see the text); none of the twelve values lies there. </figcaption>
 </figure>
 #### 7. The diamond
 
@@ -1342,7 +1344,7 @@ $$
 \gamma\approx\frac{C_{0-t_2}\,t_2-C_{0-t_1}\,t_1}{t_2-t_1}.\tag{38.188}
 $$
 
-For the atomic heat one multiplies by 12, and for the temperature one adds 273.
+For the atomic heat one multiplies by 12, and for the temperature one adds 273 (the paper's 222,4 and 479,2 differ from this by 0.1).
 
 *The data.* The paper prints twelve pairs. The last column but one is (38.181) with 5,94 and with the paper's frequency; the values in that column and the last are this book's.[^384-15]
 
@@ -1394,7 +1396,7 @@ In this book's translation: that it corresponds exactly to the facts is of cours
 
 In this book's translation: finally, the assumption that the elementary structures in question have a vibration frequency that does not depend on the energy (temperature) is without doubt not permissible. This is premise 2 of part 3.
 
-Then comes a test in two tables. The first takes the atomic heats of elements at 300 K from Roskoe's textbook of chemistry and computes a wavelength for each. The last row of the table below is this book's recomputation from the formula with 5,94.[^384-19]
+Then comes a test in two tables. For the first the paper supposes, by the rule of F. Neumann and Kopp, that an element gives the same share of heat to every solid compound that contains it. It takes such atomic heats from Roscoe's textbook of chemistry (the print spells the name Roskoe), one number for sulfur and phosphorus together and one for each of six other elements, and computes from them a wavelength for each, on the supposition that the numbers hold for 300 K. The last row of the table below is this book's recomputation from the formula with 5,94.[^384-19]
 
 | | S, P | Fl | O | Si | B | H | C |
 |---|---|---|---|---|---|---|---|
@@ -1402,7 +1404,7 @@ Then comes a test in two tables. The first takes the atomic heats of elements at
 | $\lambda$ printed (µm) | 42 | 33 | 21 | 20 | 15 | 13 | 12 |
 | recomputed | 45.2 | 33.5 | 21.9 | 20.5 | 15.2 | 13.8 | 12.1 |
 
-Only the first differs by 3 µm; the print does not say how the numbers were read off. The second table sets these beside wavelengths seen in the infrared (from Landolt and Börnstein): for calcium fluoride 24 and 31,6 µm against computed 33 and above 48; for quartz 8,5, 9,0 and 20,7 µm against 20 and 21; for calcite 6,7, 11,4 and 29,4 µm against 12, 21 and above 48; for rock salt 51,2 and potassium chloride 61,2 µm against above 48. The paper finds the computed values in general “erheblich größer” (considerably larger) than the observed ones, and suggests a frequency that changes strongly with the energy. It adds that the agreement in order and in size is “sehr bemerkenswert”, very remarkable.[^384-20]
+Only the first differs by 3 µm; the print does not say how the numbers were read off. The second table sets these beside wavelengths seen in the infrared (from Landolt and Börnstein): for calcium fluoride 24 and 31,6 µm against computed 33 and above 48; for quartz 8,5, 9,0 and 20,7 µm against 20 and 21; for calcite 6,7, 11,4 and 29,4 µm against 12, 21 and above 48; for rock salt 51,2 and potassium chloride 61,2 µm against above 48. The paper finds the computed values in general “erheblich größer” (considerably larger) than the observed ones, and suggests a frequency that changes strongly with the energy. It adds that the agreement in rank and in order of magnitude is “sehr bemerkenswert”, very remarkable.[^384-20]
 
 #### 9. The correction of March 1907
 
@@ -1418,7 +1420,7 @@ The formula answers the question of this section within its premises: atoms that
 
 Three things stay open. The premise of one frequency is one that the paper itself calls not permissible. The frequency has no source but the heat it is meant to explain, or an optical band that diamond may not have; §38.7 takes this up. And whether the heat falls as fast as (38.181) says can be decided by measurements far below 200 K; §38.6 and §38.8 make them.
 
-The paper does not name Nernst, on the pages read. In December 1905 Nernst had written that the specific heats of solids at low temperature were the most urgent thing to study, for a reason of chemistry (§38.2). The correction of 3 March 1907 closes the paper of 1906. By then Nernst had written to Fritz Haber about a disagreement between the hypothesis and a measurement of ammonia. §38.5 begins there, in the autumn of 1906.
+The paper does not name Nernst. In December 1905 Nernst had written that the specific heats of solids at low temperature were the most urgent thing to study, for a reason of chemistry (§38.2). The correction of 3 March 1907 closes the paper of 1906. By then Nernst, at work to test the hypothesis, had informed Fritz Haber privately that Nernst's own experiments at high pressure gave less ammonia than Haber had reported. §38.5 begins there, in the autumn of 1906.
 
 ## 38.5 Berlin, Karlsruhe and Hamburg, autumn 1906 to July 1908. Ammonia
 
@@ -1437,14 +1439,14 @@ $$
 {\rm N_2}+3\,{\rm H_2}\;\rightleftharpoons\;2\,{\rm NH_3},
 $$
 
-which gives out heat as it runs from left to right. Its practical side is nitrogen compounds from the air. Its theoretical side is that it offers a test of the kind that the memoir of 1905 proposed: a gas equilibrium computed from a heat of reaction and from one constant for each gas. The memoir itself had taken ammonia as an example. It used the measurement of Haber and van Oordt, who in 1905 had passed nitrogen and hydrogen over iron, and ammonia over iron, at atmospheric pressure near 1020°, and had given 1,2 hundredths of a volume percent for the ammonia present at equilibrium there. That is $x=1.2\times10^{-4}$ as a partial pressure in atmospheres. The memoir found that the hypothesis, with its auxiliary assumptions, puts this value of $x$ at an absolute temperature of 893, while Haber had put it at 1293.[^385-2] The lectures that Nernst gave at Yale in the autumn of 1906, printed in 1907, say that this difference had come as a surprise, and that since Haber had determined the equilibrium at one temperature only, Nernst and the assistant Jellinek had begun to investigate it.[^385-3]
+which gives out heat as it runs from left to right. Its practical side is nitrogen compounds from the air. Its theoretical side is that it offers a test of the kind that the memoir of 1905 proposed: a gas equilibrium computed from a heat of reaction and from one constant for each gas. The memoir itself had taken ammonia as an example. It used the measurement of Haber and Gabriel van Oordt, who in 1905 had passed nitrogen and hydrogen over iron, and ammonia over iron, at atmospheric pressure near 1020°, and had given 1,2 hundredths of a volume percent for the ammonia present at equilibrium there. That is $x=1.2\times10^{-4}$ as a partial pressure in atmospheres. The memoir found that the hypothesis, with its auxiliary assumptions, puts this value of $x$ at an absolute temperature of 893, while Haber had put it at 1293.[^385-2] The lectures that Nernst gave at Yale in the autumn of 1906, printed in 1907, say that this difference had come as a surprise, and that since Haber had determined the equilibrium at one temperature only, Nernst and the assistant Karl Jellinek had begun to investigate it.[^385-3]
 
 
 <figure id="fig38-21" class="fig gallery">
 <a href="img/haber-orlik-1922.jpg"><img src="img/haber-orlik-1922.jpg" alt="Fritz Haber, etching by Emil Orlik of 1922." width="1247" height="1600"></a>
 <figcaption><strong>Fig. 38.21.</strong> Fritz Haber, etching by Emil Orlik of 1922. <a href="https://commons.wikimedia.org/wiki/File:Autographed_etching_of_Fritz_Haber_-_DPLA_-_6e2889b98aad264ed25931f79c5dbad8.jpg">Wikimedia Commons</a></figcaption>
 </figure>
-The memoir had taken Haber's figure from Haber's book on the thermodynamics of gas reactions of 1905.[^385-4] Born at Breslau on 9 December 1868, assistant at the technical high school of Karlsruhe from 1894 and full professor of physical chemistry there from 1906, Haber was called in 1911 to Berlin to direct the new Kaiser Wilhelm Institute for physical chemistry, resigned in 1933 and died at Basel on 29 January 1934.[^385-5] The co-worker of the new measurements was Le Rossignol. On Nernst's side the runs at high pressure were made by Jost.
+The memoir had taken Haber's figure from Haber's book on the thermodynamics of gas reactions of 1905.[^385-4] Born at Breslau on 9 December 1868, assistant at the technical high school of Karlsruhe from 1894 and full professor of physical chemistry there from 1906, Haber was called in 1911 to Berlin to direct the new Kaiser Wilhelm Institute for physical chemistry, resigned in 1933 and died at Basel on 29 January 1934.[^385-5] The co-worker of the new measurements was Robert Le Rossignol. On Nernst's side the runs at high pressure were made by Friedrich Jost.
 
 > **Question.** How much ammonia stands in equilibrium with nitrogen and hydrogen at 1000 degrees, and what does the number say about the hypothesis?
 
@@ -1488,7 +1490,7 @@ The mixture 1 : 3 holds in both ways of running the experiment. It is what one s
 
 *Premises:* (i) a closed portion of ideal gas is held at fixed $T$ and $P$; (ii) it changes only by the one reaction, continuously; (iii) its free energy $G$ cannot increase (§29.2 used the same condition for $F$ at fixed volume); (iv) a catalyst adds nothing to $G$ of the gas.
 
-Start with 1 molecule of nitrogen and 3 of hydrogen (or a multiple) and let $\xi$ be the extent of reaction: the amounts are $n_{\rm N}=1-\xi$, $n_{\rm H}=3(1-\xi)$, $n_{\rm A}=2\xi$, the total is $n=4-2\xi$, and the numbers $\nu_j$ of the reaction are $-1$, $-3$, $+2$. The chemical potential of each gas is $\mu_j^\circ(T)+RT\ln(n_jP/n)$, with $P$ in atmospheres. Differentiating $G=\sum n_j\mu_j$ gives $dG/d\xi=\sum\nu_j\mu_j$, since the derivatives of the logarithms cancel, and again
+Start with 1 gram-molecule of nitrogen and 3 of hydrogen (or a multiple) and let $\xi$ be the extent of reaction: the amounts are $n_{\rm N}=1-\xi$, $n_{\rm H}=3(1-\xi)$, $n_{\rm A}=2\xi$, the total is $n=4-2\xi$, and the numbers $\nu_j$ of the reaction are $-1$, $-3$, $+2$. The chemical potential of each gas is $\mu_j^\circ(T)+RT\ln(n_jP/n)$, with $P$ in atmospheres. Differentiating $G=\sum n_j\mu_j$ gives $dG/d\xi=\sum\nu_j\mu_j$, since the derivatives of the logarithms cancel, and again
 
 $$
 \begin{aligned}
@@ -1512,7 +1514,7 @@ $$
 
 #### 2. The number that the hypothesis gave
 
-The memoir's formula for a gas reaction is (38.121), with a heat $Q'$ that is held constant, the factor 1.75 and a “chemical constant” $C$ for each gas. For the reaction above the heat given out is $Q'=24000$ calories for 2 molecules of ammonia, the sum of the numbers $\nu$ is $1+3-2=2$, and the constants are 2.6 for nitrogen, 2.2 for hydrogen and 3.3 for ammonia (the table of §38.3). The numbers $\nu$ are counted here as in (38.121), positive on the left; in the proof of (38.245) they had the opposite signs. The constant $K'$ of (38.121) puts the left side on top:
+The memoir's formula for a gas reaction is (38.121), with a constant $Q'$, taken from the heat of the reaction measured near room temperature (§38.3), the factor 1.75 and a “chemical constant” $C$ for each gas. For the reaction above $Q'=24000$ calories for 2 gram-molecules of ammonia, the sum of the numbers $\nu$ is $1+3-2=2$, and the constants are 2.6 for nitrogen, 2.2 for hydrogen and 3.3 for ammonia (the table of §38.3). The numbers $\nu$ are counted here as in (38.121), positive on the left; in the proof of (38.245) they had the opposite signs. The constant $K'$ of (38.121) puts the left side on top:
 
 $$
 K'=\frac{p_{\rm N_2}\,p_{\rm H_2}^{3}}{p_{\rm NH_3}^{2}}
@@ -1528,7 +1530,7 @@ $$
 \end{aligned}
 $$
 
-and the last bracket is 2.6. Halving and using (38.246) and (38.243) at one atmosphere with $x=p_{\rm NH_3}$ gives the line that the memoir prints:
+and the last bracket is 2.6. Halving and using (38.246) and (38.243) at one atmosphere with $x=p_{\rm NH_3}$ gives the line that the memoir prints, which is (38.147) of §38.3:
 
 $$
 \begin{aligned}
@@ -1550,7 +1552,7 @@ At 1000 degrees, that is $T=1273$, the formula gives $x=6.9\times10^{-6}$, or 0.
 <figcaption><strong>Fig. 38.22.</strong> Haber records a private message from Nernst about lower figures (p. 202, footnote). <a href="https://archive.org/details/thermodynamicsof00haberich/page/n223">Internet Archive</a></figcaption>
 </figure>
 
-According to the discussion of May 1907, Haber's runs of 1905 had given values between 0,52 and 1,3 hundredths of a volume percent, and Haber and van Oordt had chosen 1,2, near the upper limit.[^385-7] Haber and van Oordt then carried this single point near 1020° to other temperatures by a formula. In 1908 Haber and Le Rossignol noted that the formula of 1905 had a small numerical error that makes its computed values somewhat too large.[^385-8] The result of 1905 therefore rests on two things: a choice of one end of a range, and a formula with a slip.
+According to the discussion of May 1907, Haber's runs of 1905 had given values between 0,52 and 1,3 hundredths of a volume percent, and Haber and van Oordt had chosen 1,2, near the upper limit.[^385-7] Haber and van Oordt then carried this single point near 1020° to other temperatures by a formula. In 1908 Haber and Le Rossignol noted that the formula of 1905 had a small numerical error that makes its computed values somewhat too large.[^385-8] So the value of 1905 near 1020° was a choice near the upper end of a range, and the values that the article computed for other temperatures also carry the slip.
 
 The reason for going back to it is in Haber's own book of 1908:[^385-9]
 
@@ -1560,7 +1562,7 @@ The same book states the difficulty of the measurement. Even with manganese and 
 
 > “a quick adjustment of the equilibrium is not reached below a temperature of 750°, where the ammonia is almost completely split into its elements, at least under ordinary pressure.”
 
-Below 750° the gas does not come to equilibrium in the time it spends at the catalyst, and above 750° there is very little ammonia to weigh.
+Below 750° the gas does not come to equilibrium in the time it spends at the catalyst, and above 750° there is very little ammonia to determine.
 
 
 <figure id="fig38-23" class="fig gallery">
@@ -1574,13 +1576,13 @@ Below 750° the gas does not come to equilibrium in the time it spends at the ca
 <figcaption><strong>Fig. 38.24.</strong> The yield of ammonia at one atmosphere, as Haber printed it in 1908 (p. 204). <a href="https://archive.org/details/thermodynamicsof00haberich/page/n225">Internet Archive</a></figcaption>
 </figure>
 
-**Under pressure, in Nernst's laboratory.** Jost worked at 50 to 70 atmospheres with platinum as catalyst, in an electrically heated pressure furnace, and the lecture of 1907 reports runs from nitrogen and hydrogen. By (38.243) the yield under 60 atmospheres is 60 times the yield at one atmosphere. At 1000° the value reduced to one atmosphere was 0,0032 volume percent.[^385-10] A table that Jost printed in 1908 has 0,00308 at the same temperature, which rounds to 0,0031. Where this section writes 0,0032, the value is that of 1907; where this section or §38.9 writes 0,0031, the value is that of 1908. The observed values were summarized by[^385-11]
+**Under pressure, in Nernst's laboratory.** Jost worked at 50 to 70 atmospheres with platinum as catalyst, in an electrically heated pressure furnace, and the lecture of 1907 reports runs from nitrogen and hydrogen. By (38.243) the yield under 60 atmospheres is 60 times the yield at one atmosphere. At 1000° the value reduced to one atmosphere was 0,0032 volume percent.[^385-10] A table that Jost printed in 1908 has 0,00308 at the same temperature, which rounds to 0,0031. It is the value of a formula, not a measured value. Where this section writes 0,0032, the value is that of 1907; where this section or §38.9 writes 0,0031, the value is that of 1908. The observed values were summarized by[^385-11]
 
 $$
 \log x=\frac{3065}{T}-6.918 ,\tag{38.248}
 $$
 
-with $x$ the fraction of ammonia at one atmosphere. From the slope Nernst took a heat of 28020 calories for 2 molecules of ammonia, against Thomsen's 24000. The fit puts $x=1.2\times10^{-4}$ at $T=1023$, which Nernst described as in far better agreement with the theoretical 893 than Haber's 1293. The finding in four items: the measurement equation is (38.242) at the pressure of the run; the data are the amounts of ammonia and of gas, given by the print as means; the inference from them to $y$ at one atmosphere uses ideal gases and equilibrium; the print gives no uncertainty for each value in the parts read.
+with $x$ the fraction of ammonia at one atmosphere. From the slope Nernst took a heat of 28020 calories for 2 gram-molecules of ammonia, against Thomsen's 24000. It is a heat at the temperatures of the measurements; part 7 comes back to this. The fit puts $x=1.2\times10^{-4}$ at $T=1023$, which Nernst described as in far better agreement with the theoretical 893 than Haber's 1293. The finding in four items: the measurement equation is (38.242) at the pressure of the run; the data are the amounts of ammonia and of gas, given by the print as means; the inference from them to $y$ at one atmosphere uses ideal gases and equilibrium; this book found no uncertainty stated for the single values.
 
 **At atmospheric pressure, at Karlsruhe.** Haber and Le Rossignol worked with iron, manganese and other catalysts in porcelain and in quartz, and ran from both sides.[^385-12] The measured constants are printed again in Haber's book of 1908, beside a computed row:[^385-13]
 
@@ -1595,7 +1597,7 @@ with $x$ the fraction of ammonia at one atmosphere. From the slope Nernst took a
 
 *Table 1.* The first three columns as printed, with the raised point as decimal sign. The last column is this book's, from the found $K_p$ and (38.243). Haber's own table of yields has 0·0048 at 1000° and 0·0065 at 930°, which agree with the found values; its text says that the table is computed from the formula below, which at 930° gives 0.0062.
 
-The computed row comes from a formula that Haber builds for the free energy of the reaction from the specific heats of the gases, with one constant, 21·98, chosen to fit the found values:[^385-13]
+The computed row comes from a formula that Haber builds for the free energy of the reaction from the specific heats of the gases, with one constant chosen to fit the found values. In the free energy it is 21·98; in the form (38.249) it appears as 4.82, close to 21·98/4.571:[^385-13]
 
 $$
 \begin{gathered}
@@ -1620,11 +1622,11 @@ The two laboratories now stood, at 1000°, at 0,0032 and 0,0048 volume percent: 
 <figcaption><strong>Fig. 38.25.</strong> Hamburg, where the Bunsen Society met in May 1907 (photochrom of the 1890s). <a href="https://www.loc.gov/pictures/item/2002713674/">Library of Congress</a></figcaption>
 </figure>
 
-The Bunsen Society met at Hamburg from 9 to 12 May 1907.[^385-14] Nernst lectured on the ammonia equilibrium, Jost's measurements were reported, and Haber rose in the discussion. The exchange is printed. What follows gives the sense, since the page images of the journal could not be seen.[^385-7]
+The Bunsen Society met at Hamburg from 9 to 12 May 1907.[^385-14] Nernst lectured on the ammonia equilibrium, Jost's measurements were reported, and Haber rose in the discussion. The exchange is printed. According to Johnson, Haber could change and approve the printed excerpt. What follows gives the sense only.[^385-7]
 
 Haber reported the new value of 0,48 hundredths at 1000°, and said that it could have been got from the old experiments too, had they been weighed otherwise. Haber's equilibrium had been reached from both sides, Nernst's from one. Nernst replied that the difference that remained was very small beside the difference from Haber's earlier numbers, and proposed that Haber also use a method with a large yield. Haber answered that the apparatus of Nernst reached the equilibrium from one side only, and Nernst that ammonia could be decomposed in it as much as one liked. Nernst also remarked that the equilibrium lay far more on the side of low formation than the earlier figures of Haber, which Nernst called badly wrong, had suggested, and that the yields were about three times smaller than expected, so that a synthesis of ammonia from the elements now looked much less promising.[^385-7]
 
-Some historians have called the meeting a humiliation of Haber. The word is disputed: Johnson reads a two-sided exchange that is not unusually sharp for either of them.[^385-15] The print shows two disputants who answer each other more than once, and no one's feelings.
+Some historians have called the meeting a humiliation of Haber. The word is disputed: Johnson holds that Nernst's words were not an unusually bitter attack, and that Haber's angry reaction was not unusual for Haber.[^385-15] The print shows two disputants who answer each other more than once. It does not show their feelings. Johnson prints an undated letter in which Haber asks a friend to strike one sentence from the discussion, a sentence that begins with praise of Nernst's theory, because of the quarrel with Nernst. Johnson takes the friend to be Richard Abegg, an editor of the journal, and dates the letter to the summer of 1907, before the print appeared. Stoltzenberg and Zott, as Johnson reports, date it to December 1907 and connect it with the article of 1908.[^385-15]
 
 #### 6. Thirty atmospheres, and a reply
 
@@ -1632,21 +1634,23 @@ Haber and Le Rossignol then built an apparatus for 30 atmospheres, approached th
 
 The verdict of the article, again in paraphrase: the values of Nernst and Jost were all found from the side of nitrogen and hydrogen and all lie lower: the values from Karlsruhe exceed them by nearly one half at 1000° and by about a quarter at 700°. So, the authors conclude, in no case had Nernst's side reached equilibrium. The authors also traced low yields with commercial gas to carbon dioxide in the nitrogen, which forms water that takes up ammonia. By (38.245) a run from the elements gives a lower bound. A value from the elements that lies below a value found from both sides is what too short a time at the catalyst would produce, and so would a side reaction that takes up ammonia. The bound does not show which of these happened, if either did.
 
-The article also grants something. Nernst was right, the authors write, that their results deviate much less from Nernst's calculations than the value that Haber and van Oordt had estimated; and do not deny that the remaining difference of about 200 degrees might shrink when the heats are measured again.[^385-8] The two-term formula of the article puts $x=1.2\times10^{-4}$, in this book's computation, at about 1068, which is 175 degrees above 893 and 197 above the 871 that follows from (38.247).
+The article also grants something. Nernst was right, the authors write, that their results deviate much less from Nernst's calculations than the value that Haber and van Oordt had estimated. The authors also do not deny that the remaining difference of about 200 degrees might shrink when the heats are measured again.[^385-8] The two-term formula of the article, $\log K_p=12000/(4.57\,T)-5.89$, puts $x=1.2\times10^{-4}$, in this book's computation, at about 1068, which is 175 degrees above 893 and 197 above the 871 that follows from (38.247).
 
-Jost replied in an article issued on 10 July 1908. According to Jost, the difference was between Haber and Jost, not Haber and Nernst; Jost had reached the equilibrium from the decomposition side as well, in full agreement with the numbers already obtained; the nitrogen had been tested and showed no measurable carbon dioxide; and the position of Haber's thermocouple at 974° was doubtful. At 1000° Jost's table gives 0,00308, that is 0,0031, against 0,0048 or 0,0051 for Karlsruhe. Jost states a limit of about ±20 for the Berlin work; the unit of that number cannot be read in the machine text.[^385-16]
+Jost replied in an article issued on 10 July 1908. According to Jost, the difference was between Haber and Jost, not Haber and Nernst; Jost had reached the equilibrium from the decomposition side as well, in full agreement with the numbers already obtained; the nitrogen had been tested and showed no measurable carbon dioxide; and the position of Haber's thermocouple at 974° was doubtful. At 1000° Jost's table gives the formula value 0,00308, that is 0,0031, against the measured 0,00474 or 0,00507 for Karlsruhe, the two values that the same table gives.[^385-16]
 
 #### 7. Who was right about the gas, and what that says
 
-On the question which group had reached equilibrium the prints read do not decide. Each says of its own runs that they come from both sides, and the other side says of them that they do not or that something is wrong. This section leaves the question open.
+On the question which group had reached equilibrium the prints of 1907 and 1908 do not decide. Each says of its own runs that they come from both sides, and the other side says of them that they do not or that something is wrong. This section leaves the question open.
 
-What the dispute says about the hypothesis is a separate matter. At 1000° the three numbers are, in volume percent at one atmosphere: the formula from the hypothesis 0.00069; Jost 0,0032; Haber and Le Rossignol 0,0048. The formula lies below both measured values, by factors of 4.6 and 6.9. Against the value of 1905 the gap had been larger: the formula gives 0.00063 at 1020°, where Haber and van Oordt had 0,012, about 19 times as much. So the dispute moved the measurement much closer to the formula and left a gap.
+What the dispute says about the hypothesis is a separate matter. At 1000° the three numbers are, in volume percent at one atmosphere: the formula from the hypothesis 0.00069; Jost 0,0032 (the formula value in the table of July 1908 is 0,0031); Haber and Le Rossignol 0,0048. The formula lies below both measured values, by factors of 4.6 and 6.9. Against the value of 1905 the gap had been larger: the formula gives 0.00063 at 1020°, where Haber and van Oordt had 0,012, about 19 times as much. So the dispute moved the measurement much closer to the formula, on the constants of the memoir, and left a gap.
 
-**What was tested.** Formula (38.247) is (38.121) for one reaction. It does not follow from the hypothesis (38.62) alone. It needs ideal gases, a heat held at 24000 calories for all temperatures, the factor 1.75 and three estimated constants. A gap tests all of these together. Haber states the logic in the book of 1908, of the deductions from Nernst's assumption:[^385-17]
+**What was tested.** Formula (38.247), which is (38.147) again, is (38.121) for one reaction. It does not follow from the hypothesis (38.62) alone. It needs ideal gases, the constant $Q'=24000$ calories, so that the heat of the formula is $Q'+3.5RT$, the factor 1.75 and three estimated constants. A gap tests all of these together. Haber states the logic in the book of 1908, of the deductions from Nernst's assumption; §38.2 gave the second sentence of the passage, and here it stands with the first:[^385-17]
 
 > “no single deduction of this nature can be reached without the help of new hypotheses, so that if a deviation occurs the subsequent hypotheses may be incorrect, and not Nernst's assumption. Conversely, if experiment should seem to confirm the assumption, it still remains unproved, for inexactness of the assumption and of the auxiliary hypotheses may compensate one another.”
 
-This book puts numbers to the auxiliary part. First the heat: replace 24000 by the 28020 that Nernst took from Jost's slope, and (38.247) gives 0.0015 volume percent at 1000°, a factor of about 2 below Jost and 3 below Haber and Le Rossignol. Then the constants. A change $\delta$ in $\sum\nu C$ multiplies $x$ by $10^{-\delta/2}$, so the constant of ammonia, which enters twice with a minus sign, acts with its full value: one tenth more in that constant raises the computed yield by a factor of 1.26. The memoir gives these constants in more than one table, and §38.3 sets two of the tables side by side. The examples use the second, with 2.6, 2.2 and 3.3 and $\sum\nu C=2.6$. The first, computed from the vapor pressure formula of §38.3, gives 1.40, 1.23 and 2.10, so that
+The book goes on: since the hypothesis is a very simple one, “it appears allowable to accept it as a working hypothesis.”[^385-17]
+
+This book puts numbers to the auxiliary part. First the heat. Formula (38.247) has at the temperature $T$ the heat $24000+3.5RT$, which at 1136 K, the middle of Jost's range of 685 to 1040°, is about 31900 calories. The slope of Jost's values gives 28020 there. The two agree if the constant $Q'$ is about 20100 in place of 24000, and then (38.247) gives about 0.0003 volume percent at 1000°, 2.15 times less than on the printed constants. So the measured heat does not by itself close the gap; it widens it, to a factor of about 10 below Jost and 15 below Haber and Le Rossignol. Then the constants. A change $\delta$ in $\sum\nu C$ multiplies $x$ by $10^{-\delta/2}$, so the constant of ammonia, which enters twice with a minus sign, acts with its full value: one tenth more in that constant raises the computed yield by a factor of 1.26. The memoir gives these constants in more than one table, and §38.3 sets two of the tables side by side. The examples use the second, with 2.6, 2.2 and 3.3 and $\sum\nu C=2.6$. The first, computed from the vapor pressure formula of §38.3, gives 1.40, 1.23 and 2.10, so that
 
 $$
 \begin{gathered}
@@ -1655,9 +1659,9 @@ $$
 \end{gathered}
 $$
 
-With these constants and the heat of 24000 the formula gives, in this book's computation, 0.0050 volume percent at 1000°, which is next to the 0,0048 of Haber and Le Rossignol. The choice between two tables of one memoir is a factor of 7 in the yield.[^385-18]
+With these constants and $Q'=24000$ the formula gives, in this book's computation, 0.0050 volume percent at 1000°, which is next to the 0,0048 of Haber and Le Rossignol. With $Q'$ of 20100 in its place it gives about 0.0023, a factor of about 2 below that value. The choice between two tables of one memoir is a factor of 7 in the yield.[^385-18]
 
-This agreement is no confirmation, since that list was not the one the memoir chose, and one case cannot choose between lists. So ammonia neither refutes the hypothesis nor confirms it. The gap, a factor of 4.6 to 6.9 at this temperature, is of a size that the estimates allow. The heats that both sides used had been measured at room temperature and above.
+This agreement is no confirmation: that list was not the one the memoir chose, the agreement is lost with the measured heat, and one case cannot choose between lists. So ammonia neither refutes the hypothesis nor confirms it. The two lists and the two values of $Q'$ put the computed yield at 1000° anywhere from about 0.0003 to 0.0050 volume percent, and the measured values lie inside that range. The heats that both sides used had been measured at room temperature and above.
 
 
 <figure id="fig38-26" class="fig drawn">
@@ -1666,7 +1670,7 @@ This agreement is no confirmation, since that list was not the one the memoir ch
 </figure>
 ### Consequence
 
-The dispute ends, in the prints that this section follows, in July 1908 with Jost's 0,0031 against 0,0048 or 0,0051 volume percent at 1000°, and with the formula of the memoir, on the constants that the memoir used, below both. Haber's work went on in another direction. According to the biography and to Johnson's history, on 2 July 1909 Haber and Le Rossignol showed liquid ammonia drawn from a pressure apparatus to chemists of the Badische Anilin- und Sodafabrik.[^385-19] That is a history of pressure, catalysts and materials, and nothing in this section says that it followed from the hypothesis about heat.
+The dispute ends, in the prints that this section follows, in July 1908 with Jost's formula value of 0,0031 against about 0,0048 volume percent measured at Karlsruhe, both at 1000°, and with the formula of the memoir, on the constants that the memoir used, below both. Haber's work went on in another direction. According to the article in the *Neue Deutsche Biographie* and to Johnson's history, on 2 July 1909 Haber and Le Rossignol showed liquid ammonia drawn from a pressure apparatus to chemists of the Badische Anilin- und Sodafabrik.[^385-19] That is a history of pressure, catalysts and materials, and nothing in this section says that it followed from the hypothesis about heat.
 
 For the hypothesis, what the dispute left is a demand. Both sides had computed with heats taken at room temperature and above, and the hypothesis itself speaks of the limit at the absolute zero. A direct test of it needed heats measured far below room temperature, and measured at one temperature at a time. How does one measure the heat of a body at one temperature? The next section begins in Berlin in July 1909, when a way to do it was reported.
 
@@ -1682,7 +1686,7 @@ Why did Nernst want these numbers? Two documents answer, and they are of differe
 
 > “Doch war dies nicht der spezielle Anlaß zu der vorliegenden Untersuchung, zu der die Vorarbeiten schon mehr als 5 Jahre zurückliegen.”
 
-In this book's translation: yet this was not the particular occasion of the present investigation, whose preparations go back more than 5 years. The occasion that the sentences after it name is again the test of the heat theorem. The same paper looks back to 1906. At that time, according to the account of 1911, Nernst had assumed, expressly as provisional, that all atomic heats tend to 1,5 calories at low temperature; the value zero had seemed already then “nicht unwahrscheinlich” (in this book's translation, not improbable), but experimental proof of it had been wholly lacking.[^386-4]
+In this book's translation: yet this was not the particular occasion of the present investigation, whose preparations go back more than 5 years. The occasion that the sentences after it name is again the test of the heat theorem. The same paper looks back to 1906. Nernst wrote in 1911 of having been led, already before the quantum theory, while computing vapor pressure curves down to low temperatures with the heat theorem, to the guess that the atomic heats of crystallized solids and of supercooled liquids approach small values at the absolute zero. At that time, according to the same account, Nernst had assumed, expressly as provisional and in order to carry out the calculations at all, that all atomic heats tend to 1,5 calories at low temperature, and had stressed that any value between 0 and 2 would serve; the value zero had seemed already then “nicht unwahrscheinlich” (in this book's translation, not improbable), but experimental proof of it had been wholly lacking.[^386-4]
 
 The obstacle was the method. All the methods at hand in those years, the 1911 paper says, gave only means over intervals that were mostly very large, and so wholly unsuited to fix the form of the fall at very low temperatures.[^386-4] A substance that is cooled in liquid air and dropped into a warmer calorimeter gives only the whole heat that it takes up on the way.
 
@@ -1690,8 +1694,8 @@ The obstacle was the method. All the methods at hand in those years, the 1911 pa
 
 
 <figure id="fig38-27" class="fig gallery">
-<a href="img/eucken-1909-p586.jpg"><img src="img/eucken-1909-p586.jpg" alt="“The substance is itself the calorimeter”: Eucken&#x27;s vessel (1909)." width="1082" height="1500"></a>
-<figcaption><strong>Fig. 38.27.</strong> “The substance is itself the calorimeter”: Eucken's vessel (1909). <a href="https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-09-01_17/page/n17">Internet Archive</a></figcaption>
+<a href="img/eucken-1909-p586.jpg"><img src="img/eucken-1909-p586.jpg" alt="“The substance itself is the calorimeter” (this book&#x27;s translation): Eucken&#x27;s vessel (1909)." width="1082" height="1500"></a>
+<figcaption><strong>Fig. 38.27.</strong> “The substance itself is the calorimeter” (this book's translation): Eucken's vessel (1909). <a href="https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-09-01_17/page/n17">Internet Archive</a></figcaption>
 </figure>
 ### Work
 
@@ -1708,18 +1712,20 @@ $$
 
 for some $\xi$ inside the interval. The error of reading a mean as the true value at the midpoint grows with the square of the step and with the curvature of $C$.
 
-Both factors matter, as two cases from the paper of February 1910 show. It represents the atomic heat of lead below about −40 degrees by $6.31+0.2\,t/100-0.55\,t^2/10^5$, where $t$ is the temperature in degrees centigrade.[^386-5] This curve bends so little that the mean over a drop from 0 to −77 degrees lies only 0.0027 cal below the true value at the midpoint, which is 0.04 percent. For silver the paper prints a smoothed table in steps of 10 degrees.[^386-6] This book takes the mean of that table from −190 to −80 degrees by the trapezoidal rule and finds 5.30 cal. The table's value at the midpoint, −135 degrees, is 5.40 cal, 1.8 percent higher, and its value at the cold end, −190 degrees, is 4.40 cal. The mean exceeds the value at the cold end by 20 percent. A single measurement over the interval gives 5.30 and no sign of the 4.40.
+Both factors matter, as two cases from the paper of February 1910 show. It represents the atomic heat of lead below about −40 degrees by $6.31+0.2\,t/100-0.55\,t^2/10^5$, where $t$ is the temperature in degrees centigrade.[^386-5] This curve bends so little that the mean over a drop of 77 degrees, for example from −40 to −117 degrees, lies only 0.0027 cal below the true value at the midpoint, which is 0.04 percent. For silver the paper prints a smoothed table in steps of 10 degrees.[^386-6] This book takes the mean of that table from −190 to −80 degrees by the trapezoidal rule and finds 5.30 cal. The value at the midpoint, −135 degrees, taken halfway between the rows for −130 and −140, is 5.40 cal, 1.9 percent higher, and its value at the cold end, −190 degrees, is 4.40 cal. The mean exceeds the value at the cold end by 20 percent. A single measurement over the interval gives 5.30 and no sign of the 4.40.
 
-There was a second apparatus in the institute, and it gave means. On the same 17 February 1910 a joint paper of Nernst, Koref and Lindemann was presented: the substance, in a thin silver vessel, was warmed or cooled and then let down on a thread into a copper block that served as calorimeter. The temperature changes of the block were read with thermocouples. The block sat in a vacuum vessel inside a watertight envelope of thin copper sheet, and of this arrangement the authors write: “Diese sehr einfache und praktische Vorrichtung schlug uns Hr. Koref vor” (in this book's translation, Mr. Koref proposed this very simple and practical device to us). The temperature changes, and with them the specific heats, could be measured to a few parts in a thousand.[^386-7] The paper of Nernst alone, printed after it, begins with its limit: these measurements give only mean values over a rather large interval, and a method that gives the true specific heats is wanted.[^386-8]
+There was a second apparatus in the institute, and it gave means. On the same 17 February 1910 a joint paper of Nernst, Koref and Lindemann was presented. Its part on the apparatus is headed with the names of Nernst and Lindemann: the substance, in a thin silver vessel, was warmed or cooled and then let down on a thread into a copper block that served as calorimeter. The temperature changes of the block were read with thermocouples. The block sat in a vacuum vessel. That vessel stood in a bath and was hard to seal, so the whole apparatus was put inside a watertight envelope of thin copper sheet, and of this envelope the authors write: “Diese sehr einfache und praktische Vorrichtung schlug uns Hr. Koref vor” (in this book's translation, Mr. Koref proposed this very simple and practical device to us). The temperature changes, and with them the specific heats, could be measured to a few parts in a thousand.[^386-7] The paper of Nernst alone, printed after it, begins with its limit: these measurements give only mean values over a rather large interval, and a method that gives the true specific heats is wanted.[^386-8]
 
 #### 2. The body as its own calorimeter
 
 <figure id="fig38-28" class="fig gallery">
-<a href="img/nernst-1911-p398.jpg"><img src="img/nernst-1911-p398.jpg" alt="Three forms of the calorimeter (Annalen der Physik, 1911, p. 398)." width="964" height="1600"></a>
-<figcaption><strong>Fig. 38.28.</strong> Three forms of the calorimeter (Annalen der Physik, 1911, p. 398). <a href="https://archive.org/details/sim_annalen-der-physik_1911_36_12/page/n193">Internet Archive</a></figcaption>
+<a href="img/nernst-1911-p398.jpg"><img src="img/nernst-1911-p398.jpg" alt="The calorimeter in its evacuated vessel, and two of its forms: the metal block with its plug, and the silver vessel (Annalen der Physik, 1911, p. 398)." width="964" height="1600"></a>
+<figcaption><strong>Fig. 38.28.</strong> The calorimeter in its evacuated vessel, and two of its forms: the metal block with its plug, and the silver vessel (Annalen der Physik, 1911, p. 398). <a href="https://archive.org/details/sim_annalen-der-physik_1911_36_12/page/n193">Internet Archive</a></figcaption>
 </figure>
 
 Eucken's answer is in one sentence of the paper of 1909: “Die Substanz selbst ist das Kalorimeter”, the substance itself is the calorimeter. A platinum wire warms it, and the same wire serves as a resistance thermometer. The vessel with the substance hangs in an evacuated space, so that little heat is lost while the warmth spreads inside.[^386-1]
+
+The method had a forerunner. Nernst wrote in 1911 that W. Gaede had already worked by a similar method, published in 1902, but without a vacuum, and that the experiments described there could not have been made without one.[^386-29]
 
 Nernst took the method up, supported by a private assistant, Dr. Pollitzer. Nernst too tried several variants, the paper says, and in the end returned in essentials to Eucken's form. The paper states the principle:[^386-8]
 
@@ -1727,9 +1733,9 @@ Nernst took the method up, supported by a private assistant, Dr. Pollitzer. Nern
 
 In this book's translation: the principle of the method is simply that the substance to be examined itself serves as calorimeter and is warmed by a few degrees through a platinum wire to which a measured quantity of electrical energy is supplied; this warming is determined by the same platinum wire, which at the same time serves as resistance thermometer.
 
-The apparatus of 1910 was this.[^386-9] A metal was made into a block with a plug of the same metal, and the wire was wound on the plug; a poor conductor went into a silver vessel, a liquid into a glass vessel. The calorimeter hung on its two leads inside a pear-shaped glass vessel, which was evacuated by a Gaede pump and mostly also by charcoal cooled in liquid air. A bath around that vessel set the starting temperature. The resistance was read with a calibrated plug bridge, and the energy with a precision voltmeter and ammeter. The wire was platinum from Heraeus, as a rule of some hundred ohms at 0 degrees. It had been calibrated with an air thermometer down to −80 degrees and with an oxygen vapor thermometer below. From these calibrations tables of resistance against temperature were computed; the single measurements, the paper says, are to be communicated elsewhere. So a reader of 1910 had no formula with which to turn a resistance into a temperature.
+The apparatus of 1910 was this.[^386-9] A metal was made into a block with a plug of the same metal, and the wire was wound on the plug; a poor conductor went into a silver vessel, a liquid into a glass vessel. The calorimeter hung on its two leads inside a pear-shaped glass vessel, which was evacuated by a Gaede pump and mostly also by charcoal cooled in liquid air. A bath around that vessel set the starting temperature. The resistance was read with a calibrated plug bridge, and the energy with a precision voltmeter and ammeter. The wire was platinum from Heraeus, as a rule of some hundred ohms at 0 degrees. It had been calibrated with an air thermometer down to −80 degrees and with an oxygen vapor thermometer below. From these calibrations, and with the help of the detailed work of Kamerlingh Onnes at Leiden, tables of resistance against temperature were computed; the single measurements, the paper says, are to be communicated elsewhere. So the paper gives a reader of 1910 no formula of its own with which to turn a resistance into a temperature.
 
-The vacuum was the condition of success. If it is disturbed during a measurement, the paper warns, considerable errors can occur, and it must be checked with a Geissler tube. It adds that at low temperatures the radiation, and with it the heat exchange of the calorimeter, becomes smaller and smaller, so that the method can be made very exact there. The accuracy first aimed at was about 1 percent.[^386-9]
+The vacuum was the condition of success. If it is disturbed during a measurement, the paper warns, considerable errors can occur, and it must be checked with a Geissler tube. It adds that at low temperatures the radiation, and with it the heat exchange of the calorimeter, becomes smaller and smaller, so that the method can be made very exact there. The accuracy first aimed at was about 1 percent, but it soon appeared, the paper says, that one can get considerably further.[^386-9]
 
 #### 3. The measurement equation
 
@@ -1793,7 +1799,7 @@ $$
 
 The extrapolated rise is never larger than the leak-free rise, and it falls short of it by at most the fraction $(k\tau)^2(1+a/p)/12$. ∎
 
-In the salt run the drifts were about −0.012 ohms a minute before and −0.0147 after, and the effect 3.60 ohms, so that $k$ is about 0.0007 per minute and $k\tau$ about 0.0022. The bound is $4\cdot10^{-7}$. The leak correction of that run is far below the 1 percent aimed at. The bound assumes one temperature for the whole body, and this premise fails in the first minute after the current is cut, as the lead run shows.
+In the salt run the drifts were about −0.012 ohms a minute before and −0.0147 after, and the effect 3.60 ohms, so that $k$ is about 0.0007 per minute and $k\tau$ about 0.0022. The bound is $4\cdot10^{-7}$. The correction itself is not small against the aim: in the terms of the model, the two drifts, each over half of the 3 minutes of heating, make about 0.040 ohms, 1.1 percent of the effect of 3.60 ohms. What (38.303) limits is the error that the extrapolation leaves, and that is far below the 1 percent aimed at. The bound assumes one temperature for the whole body, and this premise fails in the first minute after the current is cut, as the lead run shows.
 
 #### 5. One run on lead
 
@@ -1817,7 +1823,7 @@ $$
 \end{gathered}
 $$
 
-The measured voltage includes two short constantan wires, soldered to the ends of the platinum wire to reduce the loss of heat into the copper leads. Half of the heat made in them is taken to go into the leads. The print reduces the energy by 0.14 cal, written as 0.15/11, and keeps 12.99 cal. The rise of resistance, 0.407 ohms, corresponds by the calibration to 1.195 degrees. So the whole block has $12.99/1.195=10.87$ cal per degree. The vessel value of 0.13 is subtracted, and the block holds $396.3/206.9=1.916$ gram-atoms of lead:
+The measured voltage includes two short constantan wires, soldered to the ends of the platinum wire to reduce the loss of heat into the copper leads. Half of the heat made in them is taken to go into the leads. The print reduces the energy by 0.14 cal, written as 0.15/11, and keeps 12.99 cal. The rise of resistance, 0.407 ohms, corresponds by the calibration to 1.195 degrees. So the whole block has $12.99/1.195=10.87$ cal per degree. The vessel value of 0.13 is subtracted, and the print takes the block to hold $396.3/206.9=1.916$ gram-atoms of lead. (The quotient is 1.915. The divisor is the print's atomic weight of lead. §38.8 takes 207.1 for the lead of 1911, which reproduces the atomic heats printed there; the two weights differ by 0.1 percent.)
 
 $$
 \begin{gathered}
@@ -1850,6 +1856,8 @@ At −210 degrees silver has 62 percent of its value at 0 degrees, and lead 90 p
 
 The print is not uniform at the level of 1 percent. Its table of means gives silver at −190 degrees 4.31 cal and its smoothed table 4.40 cal, 2.1 percent more; three single runs between −187 and −189 degrees gave 4.29, 4.40 and 4.43.[^386-14] In the third block of lead, the row at −191 degrees prints 5.66 although its own heat capacity of 10.71 cal per degree, divided by 1.916 gram-atoms, is 5.59; the page does not decide between a misprint and an error of calculation.[^386-15] A table of 1911 speaks for a wrong entry of 10.71 (§38.9, part 6).
 
+The fall itself was not new. The summary that closes the two papers says that the most general result, the strong fall of the specific heat at low temperatures, agrees with the earlier work of Behn, Dewar and others.[^386-2]
+
 The paper then states what it reads in the curves, and names Einstein:[^386-16]
 
 > “Trägt man die erhaltenen Zahlen graphisch auf, so erhält man in den meisten Fällen nahe geradlinige, bei tiefen Temperaturen häufig stark beschleunigt abfallende Kurven, so daß man den deutlichen Eindruck gewinnt, als ob die spezifischen Wärmen bei sehr tiefer Temperatur null werden oder wenigstens sehr kleine Werte annehmen. Dies ist qualitativ im Einklang mit der von Hrn. Einstein entwickelten Theorie; mit der quantitativen Bearbeitung des Beobachtungsmaterials nach dieser Richtung sind die HH. Lindemann und Magnus beschäftigt. Gerade für diese Frage erscheinen Versuche bei der Temperatur des siedenden Wasserstoffs erwünscht”.
@@ -1867,7 +1875,7 @@ The claim is bounded by its own words: an impression, in most cases, and a quali
 
 The same page goes on to the heat theorem. Since the specific heats become very small or even zero, it says, one part of the theorem, $\lim dU/dT=0$ for $T=0$, holds very exactly or completely. And since one must conclude that the atoms of solid bodies then make no motion, or only an imperceptibly small one, the force potential cannot change either, and “dies liefert dann sofort die zweite Seite des erwähnten Theorems” (in this book's translation, this then yields at once the second side of the theorem mentioned), $\lim dA/dT=0$.[^386-16]
 
-The two zeros are not new. The memoir of December 1905 had drawn both from its equation (8) and a power series for the heats (§38.2). New is the starting point: the paper argues from the vanishing of each heat, uses no series, and prints the theorem as the two equations. The page refers in a footnote to the sixth edition of Nernst's *Theoretische Chemie*, p. 700, which was not opened.
+The two zeros are not new. The memoir of December 1905 had drawn both from its equation (8) and a power series for the heats (§38.2). New is the starting point: the paper argues from the vanishing of each heat, uses no series, and prints the theorem as the two equations. The page refers in a footnote to the sixth edition of Nernst's *Theoretische Chemie*.
 
 The first half is a proof. *Premises:* the reaction involves finitely many pure bodies; $U=-\Delta E$ at constant volume; the heat capacity of each body tends to 0 with $T$. Then
 
@@ -1927,7 +1935,7 @@ Two further cases on these pages give less. For the step from the 7 to the 12 mo
 
 In February 1910 a single run on a block of metal gave a heat capacity across a step of 1.2 degrees, at a temperature near the bottom of what liquid air can reach. The quantity in Einstein's formula had become a measured quantity at a chosen temperature. The measurements did not yet reach far enough to try the formula at its steep end, and they gave no frequency with which to draw it.
 
-The work was done by several hands. **Eucken** was born at Jena on 3 July 1884, a son of the philosopher Rudolf Eucken. After studies at Kiel, Jena and Berlin came a doctorate with Nernst on 20 December 1906, work as Nernst's assistant, the qualification as a university lecturer on 21 January 1911 and later chairs at Breslau and Göttingen. Eucken died on 16 June 1950.[^386-21] The paper of 1909 ends with sincere thanks to Nernst for kind help.[^386-22] **Koref** was born at Hanau on 12 December 1884, studied at Berlin and Freiburg, and received the doctorate at Berlin on 9 March 1910 with a thesis on the equilibrium in the formation of carbon disulfide; Nernst was one of the two referees.[^386-23] The thesis thanks “meinem hochverehrten Lehrer, Herrn Prof. W. Nernst für die Anregung zu dieser Arbeit”, in this book's translation, my highly esteemed teacher, for suggesting this work.[^386-24] Koref later headed the wire works of Osram in Berlin, emigrated in 1938 to France, was interned there, reached Switzerland in 1943 and died at Aarau on 6 August 1969.[^386-25] Pollitzer supported the measurements as Nernst's private assistant.[^386-8] Lindemann and Magnus had the comparison with Einstein's theory in hand; §38.7 takes up Lindemann.
+The work was done by several hands. **Eucken** was born at Jena on 3 July 1884, a son of the philosopher Rudolf Eucken. After studies at Kiel, Jena and Berlin came a doctorate with Nernst on 20 December 1906, work as Nernst's assistant, the qualification as a university lecturer on 21 January 1911 and later chairs at Breslau and Göttingen. Eucken died on 16 June 1950.[^386-21] The paper of 1909 ends with sincere thanks to Nernst for kind help.[^386-22] **Koref** was born at Hanau on 12 December 1884, a son of the provincial rabbi Dr. Markus Koref, studied at Berlin and Freiburg, and received the doctorate at Berlin on 9 March 1910 with a thesis on the equilibrium in the formation of carbon disulfide; Nernst was one of the two referees.[^386-23] The thesis thanks “meinem hochverehrten Lehrer, Herrn Prof. W. Nernst für die Anregung zu dieser Arbeit”, in this book's translation, my highly esteemed teacher, for suggesting this work.[^386-24] Koref later headed the wire works of Osram in Berlin, emigrated in 1938 to France, was interned there, reached Switzerland in 1943 and died at Aarau on 6 August 1969.[^386-25] Pollitzer supported the measurements as Nernst's private assistant.[^386-8] Lindemann and Magnus had the comparison with Einstein's theory in hand; §38.7 takes up Lindemann.
 
 #### 10. March 1910
 
@@ -1936,13 +1944,13 @@ The work was done by several hands. **Eucken** was born at Jena on 3 July 1884, 
 <figcaption><strong>Fig. 38.30.</strong> Zurich from the lake (photochrom of 1893). <a href="https://commons.wikimedia.org/wiki/File:Zürich_-_Photochrom_-_ZB_Zürich_400001415.jpg">Wikimedia Commons</a></figcaption>
 </figure>
 
-The paper of 17 February was issued on 10 March. In the same month Nernst visited Einstein at Zurich. On 16 March Einstein wrote to Jakob Laub. The letter says that the quantum theory is settled for Einstein; that Einstein's predictions on the specific heats seem to be confirmed; and that Nernst and Rubens are busy with the experimental test. It speaks in passing of “Nernst, der eben bei mir war” (in this book's translation, Nernst, who has just been with me) and calls the confirmation “glänzend” (splendid).[^386-26]
+The paper of 17 February was issued on 10 March. In the same month Nernst visited Einstein at Zurich. On 16 March Einstein wrote to Jakob Laub, with whom Einstein had written two papers in 1908 (§36.8). The letter says that the quantum theory is settled for Einstein; that Einstein's predictions on the specific heats seem to be confirmed; and that Nernst and Rubens are busy with the experimental test. It speaks in passing of a visit that Nernst has just made, and it uses a strong word of praise for the way in which the predictions seem to be confirmed.[^386-26]
 
-Nernst wrote of the meeting to Arthur Schuster in the same month. In the English wording in which the letter has been printed, Nernst calls Einstein a “Boltzmann redivivus”, praises a “great boldness in theory, which however cannot harm, since the most intimate contact with experiment is preserved”, and says of the quantum hypothesis that if it is correct it shows completely new paths, and if it is false it will remain a “beautiful memory”.[^386-27]
+Nernst wrote of the meeting to the physicist Arthur Schuster in the same month. In the English wording in which the letter has been printed, Nernst calls Einstein a “Boltzmann redivivus”, praises a “great boldness in theory, which however cannot harm, since the most intimate contact with experiment is preserved”, and says of the quantum hypothesis that if it is correct it shows completely new paths, and if it is false it will remain a “beautiful memory”.[^386-27]
 
 No document read for this chapter states a purpose of the visit. The order of the dates is clear: the paper that found the fall qualitatively in accord with the theory was read on 17 February, before the visit, and the measurements that led to it had been prepared for the heat theorem.
 
-Einstein wrote *splendid*; Nernst had printed *qualitatively*. Both words concern the measured fall of the specific heats. Whether the heats follow the curve of 1907 in value could be tried only with colder baths and with a frequency for each substance. Can that frequency be found without measuring any heat?
+Einstein's letter praises the confirmation strongly; Nernst had printed *qualitatively*. Both judgments concern the measured fall of the specific heats. Whether the heats follow the curve of 1907 in value could be tried only with colder baths and with a frequency for each substance. Can that frequency be found without measuring any heat?
 
 ## 38.7 Berlin, Göttingen and Zurich, June 1910 to January 1911. A frequency without heat
 
@@ -1950,7 +1958,7 @@ Einstein wrote *splendid*; Nernst had printed *qualitatively*. Both words concer
 
 On 25 June 1910 the *Physikalische Zeitschrift* received a paper from the Physical-Chemical Institute of the University of Berlin, the institute of Walther Nernst. Its author was F. A. Lindemann, and its title was “Über die Berechnung molekularer Eigenfrequenzen”, on the calculation of the natural frequencies of molecules. It was printed in the number of 15 July.[^387-1]
 
-Lindemann, born on 5 April 1886 in Baden-Baden, had gone to school in Darmstadt and had entered Nernst's institute in 1908. Later sources say that Lindemann took the doctorate in Berlin, in 1910 by one account and with a thesis printed in 1911 by another; the thesis was not opened for this section. The paper itself announces a dissertation of Lindemann as soon to appear.[^387-2]
+Lindemann, born on 5 April 1886 in Baden-Baden, had gone to school in Darmstadt and had entered Nernst's institute in 1908. Later sources say that Lindemann took the doctorate in Berlin, in 1910 by one account and with a thesis printed in 1911 by another. The paper itself announces a dissertation of Lindemann as soon to appear.[^387-2] Lindemann left Germany in haste at the outbreak of war in 1914, was appointed professor of experimental philosophy at Oxford in 1919, became Lord Cherwell in 1941 and died at Oxford on 3 July 1957.[^387-24]
 
 Einstein's formula (38.181) gives the heat of a solid from one number, $\theta=h\nu/k$. For a few bodies an optical absorption suggested the frequency (§38.4). For a metal such as silver the number that Nernst used had been read from the measured heats themselves. A formula with a number fitted to some heats is not tested by those heats. The opening page of Lindemann's paper says that Einstein's function, with an added empirical term, had been shown to reproduce the atomic heats of various elements and compounds, and then states its aim:[^387-3]
 
@@ -1973,7 +1981,7 @@ $$
 \tag{38.361}
 $$
 
-Its premises are these. The body is a cubic lattice of single atoms. An atom is held by 26 neighbors, all taken to be at one distance. The forces act along the lines between neighbors, grow in proportion to the change of distance, and there are no other forces. In the computation of the frequency the neighbors stay at rest. $N=7\cdot10^{23}$.
+Its premises are these. The body is a cubic lattice of single atoms. An atom is held by 26 neighbors, all taken to be at one distance. The forces act along the lines between neighbors, grow in proportion to the change of distance, and there are no other forces. In the computation of the frequency the neighbors stay at rest. $N=7\cdot10^{23}$; the page prints no $N$, and this value is this book's inference (below).
 
 The second is Lindemann's, from the melting point $T_s$ (absolute):
 
@@ -2069,11 +2077,13 @@ $$
 
 The print's own coefficient, $3{,}114\cdot10^{11}$, agrees.[^387-6]
 
+The paper itself says that its formula is very like one found empirically before, in which the atomic volume stands to the first power under the root where the derived formula has $V^{2/3}$, and it cites a paper of 1910 by A. Magnus and Lindemann.[^387-23]
+
 #### 5. What the model gives and what is fitted
 
 The model gives the form: the square root, and the powers of $T_s$, $M$ and $V$. It does not give $\eta$. The paper tries two ways to fix it.
 
-The first way uses no frequency. The paper computes $\eta$ from the dielectric constant of the body, by the theory of Clausius and Mossotti. Its table has eleven computed values for six substances: the chlorides of potassium and sodium, fluorspar, quartz, sulfur and diamond. Against the observed frequencies the computed ones run from 72 percent too low to 83 percent too high. The print gives a mean of $+16{,}3$ percent. It prints plus signs for the two values of quartz, although both computed frequencies are below the observed one. With minus signs there the eleven entries average 16.3, as printed; with plus signs they would average 24.7. A mean with signs lets errors cancel. The mean size of the eleven errors is 45 percent (this book's computation).[^387-7]
+The first way uses no frequency. The paper computes $\eta$ from the dielectric constant of the body, by the theory of Clausius and Mossotti. Its table has eleven computed values for six substances: the chlorides of potassium and sodium, fluorspar, quartz, sulfur and diamond. Against the observed frequencies the computed ones run from 72 percent too low to 83 percent too high. The print gives a mean of $+16{,}3$ percent. It prints plus signs for the two values of quartz, although both computed frequencies are below the observed one. With minus signs there the eleven entries average 16.3, as printed; with plus signs they would average 24.7. A mean with signs lets errors cancel. The mean size of the eleven errors is 45 percent (this book's computation).[^387-7] The paper calls the agreement “befriedigend” (satisfactory). It gives these grounds: the theory of Clausius and Mossotti cannot be exact for atoms that are not round, the computed frequency is very sensitive to the value that the theory gives, and the atoms of a compound need not be packed tetrahedrally.[^387-7]
 
 The second way supposes that $\eta$ is the same for similar bodies and fixes the coefficient from known frequencies. For alkali halides the paper takes the coefficient from the frequency of potassium chloride, as $4{,}23\cdot10^{12}$. For the elements it prints[^387-8]
 
@@ -2100,7 +2110,7 @@ William Sutherland of Melbourne signed a paper there in June 1910; the *Philosop
 | computed | 425.3 | 505.6 | 656.9 | 754.9 |
 | measured | 51.7 | 63.4 | 82.3 | 96.4 |
 
-The print's comment is: “The mean value of the ratio is 8·00. It is rather by chance that this ratio comes so exactly to 8”. It reports that the computed period and wavelength are “nearly three octaves below the lowest experimental period and length yet measured in each case”. The computed waves are thus eight times as long as the measured ones. The last page also refers to earlier papers of Sutherland, where, it says, atoms of metals and molecules of their compounds “at their melting-points have characteristic oscillations”; those papers were not opened for this section.
+The print's comment is: “The mean value of the ratio is 8·00. It is rather by chance that this ratio comes so exactly to 8”. It reports that the computed period and wavelength are “nearly three octaves below the lowest experimental period and length yet measured in each case”. The computed waves are thus eight times as long as the measured ones. The last page also refers to earlier papers of Sutherland, where, it says, atoms of metals and molecules of their compounds “at their melting-points have characteristic oscillations”.
 
 E. Madelung's paper was presented to the Göttingen Society of Sciences on 29 January 1910 and reprinted in the *Physikalische Zeitschrift* in October. It builds a model of a cubic crystal of two kinds of atoms, with elastic rods between them, and states:[^387-11]
 
@@ -2136,8 +2146,8 @@ The same argument with $m$, a length and the thermal energy $kT_s$ gives $\nu$ p
 #### 8. Einstein: a spring to each of 26 neighbors
 
 <figure id="fig38-32" class="fig drawn">
-<a href="fig/twenty-six.svg"><img src="fig/twenty-six.svg" alt="A block of three by three by three points. Around the middle atom are 6 face neighbors, 12 edge neighbors and 8 corner neighbors, with a dashed sphere that lies between the faces and the corners." width="600" height="700"></a>
-<figcaption><strong>Fig. 38.32.</strong> Modern reconstruction. The 26 neighbors of one atom in a simple cubic block, and the sphere of radius $d$ on which the computation of Einstein places all of them. </figcaption>
+<a href="fig/twenty-six.svg"><img src="fig/twenty-six.svg" alt="A block of three by three by three points. Around the middle atom are 6 face neighbors, 12 edge neighbors and 8 corner neighbors, with a dashed sphere that passes outside the six face neighbors and inside the edge and corner neighbors." width="600" height="700"></a>
+<figcaption><strong>Fig. 38.32.</strong> Modern reconstruction. The 26 neighbors of one atom in a simple cubic block, and the sphere of radius $d$ on which the computation of Einstein places all of them. Einstein's $d$ is 1.24 times the spacing of the block, so the sphere passes outside the six neighbors at the faces. </figcaption>
 </figure>
 
 The *Annalen der Physik* received Einstein's paper on 30 November 1910. Its title announces a relation between the elastic behavior and the specific heat of solid bodies with monatomic molecules. It begins: “Mein Kollege, Hr. Prof. Zangger, machte mich auf eine wichtige Bemerkung aufmerksam, die Sutherland neulich publizierte” (my colleague, Professor Zangger, drew my attention to an important remark that Sutherland published recently). Einstein reports the remark as a match in order of magnitude: the infrared frequencies, Einstein writes, “sind von derselben Größenordnung wie diejenigen Frequenzen, welche man anwenden mußte, um elastische Transversalschwingungen durch den Körper zu senden, deren halbe Wellenlänge gleich ist dem Abstand benachbarter Moleküle des Körpers” (are of the same order of magnitude as those one would have to apply in order to send elastic transverse vibrations through the body whose half wavelength equals the distance of neighboring molecules).[^387-13]
@@ -2219,7 +2229,7 @@ No number in (38.361) is fitted to a frequency or a heat. It is derived from a m
 <figcaption><strong>Fig. 38.33.</strong> A frequency computed from compressibility (Einstein, 1911, p. 173). <a href="https://archive.org/details/sim_annalen-der-physik_1911_34_1/page/n184">Internet Archive</a></figcaption>
 </figure>
 
-The paper lists the wavelengths for twelve metals, with compressibilities from measurements of E. Grüneisen of 1908. For silver Grüneisen's table gives $\kappa=0{,}92\cdot10^{-12}$ cm² per dyne at 18 degrees. That value was not measured directly: it is computed from the stretch modulus and Poisson's ratio, and Grüneisen warns that a fairly large percentage error must be allowed. The same table gives from Richards 0,84, and in brackets 1,04. With $M=107.9$ and $\rho=10.5$, which are values of a handbook, since the paper prints none, (38.361) gives 72.7 µm; the print has 73. The two values of Richards would give 69.4 and 77.3 µm.[^387-16]
+The paper lists the wavelengths for twelve metals, with compressibilities from measurements of E. Grüneisen of 1908. For silver Grüneisen's table gives $\kappa=0{,}92\cdot10^{-12}$ cm² per dyne at 18 degrees. That value was not measured directly: it is computed from the stretch modulus and Poisson's ratio, and Grüneisen warns that a fairly large percentage error must be allowed. The same table gives from Richards 0,84, and in brackets 1,04. With $M=107.9$ and $\rho=10.5$, which are values of a handbook, since the paper prints none, (38.376), with $N=7\cdot10^{23}$, gives 72.7 µm; the print has 73. The two values of Richards would give 69.4 and 77.3 µm.[^387-16]
 
 Silver is the one substance of the list whose specific heat at low temperature Einstein counts as known accurately enough. Nernst had found $\theta=162$ K (the print writes $a=162$, a different $a$ from the spring constant). That is $\lambda=90$ µm. The paper concludes:[^387-17]
 
@@ -2227,7 +2237,7 @@ Silver is the one substance of the list whose specific heat at low temperature E
 
 In this book's translation: this close agreement is truly surprising. The next sentence says that a still more exact test of Sutherland's view will probably be obtained by making the molecular theory of solid bodies more complete.
 
-How close is close? The ratio of 90 to the recomputed 72.7 is 1.24: the elastic frequency is 24 percent higher than the thermal one (23 percent from the two printed numbers). In the heat, this difference depends on the temperature. From (38.181), with $\theta=162$ K and with the elastic value $\theta=201$ K, the atomic heats differ by 1 percent at 300 K and by 12 percent at 100 K. At 35 K they are 1.27 and 0.64 calories, a factor of 2 (this book's computation).
+How close is close? The ratio of 90 to the recomputed 72.7 is 1.24: the elastic frequency is 24 percent higher than the thermal one (23 percent from the two printed numbers). In the heat, this difference depends on the temperature. From (38.181), with $\theta=162$ K and with the elastic value $\theta=201$ K, the atomic heats differ by 1 percent at 300 K and by 12 percent at 100 K. At 35 K they are 1.27 and 0.63 calories, a factor of 2 (this book's computation).
 
 #### 11. What the chosen lengths are worth
 
@@ -2261,7 +2271,7 @@ The *Annalen* received a short note from Einstein, signed “Zürich, Januar 191
 
 In this book's translation: in that paper I named Sutherland as the discoverer of the connection between the elastic and the optical behavior of solid substances. It had escaped me that E. Madelung was the first to draw attention to this fundamentally important connection.
 
-The note continues that Madelung found a quantitative relation for compounds of two atoms which corresponds exactly to the one derived by Einstein for monatomic substances, and which agrees quite satisfactorily with experience. It draws one consequence: Madelung can reach the relation just on the condition that the forces between the atoms of one molecule are of the same order as those between like atoms of neighboring molecules. In the solids that Madelung studied, the molecules then seem not to persist.
+The note continues that Madelung found a quantitative relation for compounds of two atoms which corresponds exactly to the one derived by Einstein for monatomic substances, and which agrees quite satisfactorily with experience. It draws one consequence: Madelung can reach the relation only on the condition that the forces between the atoms of one molecule are of the same order as those between like atoms of neighboring molecules. In the solids that Madelung studied, the molecules then seem not to persist.
 
 ### Consequence
 
@@ -2271,11 +2281,11 @@ At the end of January 1911 there were two ways to a frequency that needed no mea
 |---|---|---|
 | the measured heats (Nernst) | 3.33 | 162 |
 | the melting point, $c_{\rm L}=2{,}06$ | 3.2 | 156 |
-| the compressibility, (38.361) | 4.13 | 201 |
+| the compressibility, (38.376) | 4.13 | 201 |
 
 The two mechanical lines are of different kinds. The line from the compressibility uses a chosen model and no fitted number. The line from the melting point uses a number fitted to frequencies that had themselves been taken from heats, so that its closeness for silver is not a second independent test.
 
-On 26 January, four days before Einstein's note arrived, Nernst spoke at a public session of the Berlin academy. Nernst said there that Lindemann, “einem meiner Mitarbeiter” (one of my co-workers), had lately succeeded “in sehr einfacher und origineller Weise” (in a very simple and original way) in computing the frequency from the melting point, the atomic weight and the atomic volume. The use that Nernst saw for it was large: with it the atomic heats of the elements could be computed “bis zum absoluten Nullpunkt herab” (down to the absolute zero), and a very extensive test of the quantum hypothesis became possible.[^387-19]
+On 26 January, four days before Einstein's note arrived, Nernst gave the address at a public session of the Berlin academy; §38.8 tells of it. Nernst said there that Lindemann, “einem meiner Mitarbeiter” (one of my co-workers), had lately succeeded “in sehr einfacher und origineller Weise” (in a very simple and original way) in computing the frequency from the melting point, the atomic weight and the atomic volume. The use that Nernst saw for it was large: with it the atomic heats of the elements could be computed “bis zum absoluten Nullpunkt herab” (down to the absolute zero), and a very extensive test of the quantum hypothesis became possible.[^387-19]
 
 Later prints changed the fitted number. In a paper communicated on 23 February 1911 Nernst wrote Lindemann's formula with $2.12\cdot10^{12}$, citing the paper of 1910, and set it beside values read from the measured heats:[^387-20]
 
@@ -2291,7 +2301,7 @@ Later prints changed the fitted number. In a paper communicated on 23 February 1
 
 The unit is $10^{12}$ per second. A recomputation from the printed $T_s$, $M$ and $V$ gives the printed values except for iodine, where it gives 1.25 and not 1.4. For the five metals the formula is within 9 percent of the curve. Nernst wrote that the formula stands the test of the new and more exact material much better than before, and that for metals one could now derive the course of the atomic heat at low temperature with fair certainty from melting point, density and atomic weight, “was besonders für die Verwendung meines Wärmetheorems von Bedeutung ist” (which is of importance especially for the use of my heat theorem). In April 1911 Nernst and Lindemann, using another formula for the heat, noted that the confirmation remains if the factor is $2.80\cdot10^{12}$ in place of $2.12\cdot10^{12}$. The fitted number thus depends on the formula by which the frequencies are read from the heats.[^387-21]
 
-A frequency from mechanics makes the test of (38.181) sharper, since nothing is left to adjust for the body tested, but only as far as the frequency itself can be trusted. In the same lecture of January, Nernst had named a difficulty of another kind: at very low temperatures, about that of boiling hydrogen, the fall of the heats seemed not quite as steep as Einstein's formula requires. Does the heat fall as the exponential formula says? That is the question of §38.8.[^387-22]
+A frequency from mechanics makes the test of (38.181) sharper, since nothing is left to adjust for the body tested, but only as far as the frequency itself can be trusted. In the address of January Nernst had also named a difficulty of another kind, met in the cold, and with it the question of §38.8: does the heat fall as the exponential formula says?[^387-22]
 
 ## 38.8 Berlin, February to April 1911. Liquid hydrogen and a second term
 
@@ -2302,7 +2312,7 @@ A frequency from mechanics makes the test of (38.181) sharper, since nothing is 
 <figcaption><strong>Fig. 38.35.</strong> Classical energy and Einstein's energy against temperature (Nernst, 1911, p. 82). <a href="https://archive.org/details/sitzungsberichte1911deut/page/n97">Internet Archive</a></figcaption>
 </figure>
 
-On 26 January 1911 the Prussian Academy of Sciences held its public session in Berlin, and Nernst gave the address. It was on newer problems of the theory of heat. The address has just presented Lindemann's way of computing the frequency from the melting point. The observations of Nernst and the co-workers, it says, show that the course of the specific heat can be represented by the quantum hypothesis, at least in first approximation. One reservation follows.[^388-1]
+On 26 January 1911 the Prussian Academy of Sciences held its public session in Berlin, and Nernst gave the address. It was on newer problems of the theory of heat. Before it comes to the cold, the address presents Lindemann's way of computing the frequency from the melting point (§38.7). The observations of Nernst and the co-workers, it says, show that the course of the specific heat can be represented by the quantum hypothesis, at least in first approximation. One reservation follows.[^388-1]
 
 > “allerdings scheint es, als ob bei sehr tiefen Temperaturen, etwa bei derjenigen des siedenden Wasserstoffs, die Abnahme nicht ganz so stark ist, als es die Formel Einsteins verlangen würde.”
 
@@ -2356,7 +2366,7 @@ $$
 
 The second one, as printed, does not reproduce its own table. At 20.45 degrees it gives 0.0048, while the column of computed values beside it has 0.0238 and the observed value is 0.0237. The text below the lead table says of this formula's limit that the resistance should tend to 0.0211. With 0.0211 in place of 0.0021 the formula gives every entry of the column to within 0.0001 (this book's recomputation). So the constant in the display is a misprint for 0.0211. With that constant the formula agrees with the five observed values between 20.45 and 56.9 degrees to within 2 percent.[^388-6]
 
-The paper states that from room temperature down to about −253 degrees every temperature can be measured to about 0.2 degrees, and mostly better.[^388-7] What does 0.2 degrees mean for a heat? Where the heat changes fast, a mistake of temperature moves the measured point sideways off the curve. The April tables give for copper 0.223 calories at 23.5 degrees and 0.538 at 33.4. Near 23.5 degrees the slope estimated from these two values is 0.024 calories per degree squared, so 0.2 degrees correspond to 0.005 calories, or 2 percent of the value (this book's estimate).
+The paper states that from room temperature down to about −253 degrees every temperature can be measured to about 0.2 degrees, and mostly better.[^388-7] What does 0.2 degrees mean for a heat? Where the heat changes fast, a mistake of temperature moves the measured point sideways off the curve. The April tables give for copper 0.223 calories at 23.5 degrees and 0.538 at 33.4. Near 23.5 degrees a power law through these two values has the slope 0.024 calories per degree squared, so 0.2 degrees correspond to 0.005 calories, or 2 percent of the value (this book's estimate).
 
 The paper thanks Dr. Pollitzer, Nernst's private assistant, for eager help with the work and for suggestions on the construction of the calorimeter vessels and of the hydrogen apparatus.[^388-7]
 
@@ -2412,16 +2422,16 @@ In this book's translation: that the natural frequencies correspond not to sharp
 
 At 88 degrees the two agree to 2 percent. At 33.4 degrees the observed heat is 2.3 times the computed one, and at 23.5 degrees almost ten times.
 
-**Is this only a poor choice of $\theta$?** The one constant can be set from a point in the middle of each curve and then tried at the coldest point. This book takes the values printed in 1911 and chooses $\theta$ so that the formula passes through the measured heat near 4.4 calories, or through the warmest value below 90 degrees where the curve lies lower. At the coldest point the observed heat is then the following multiple of the computed one:
+**Is this only a poor choice of $\theta$?** The one constant can be set from a point in the middle of each curve and then tried at the coldest point. This book takes the values printed in the *Annalen* of 1911 and chooses $\theta$ so that the formula passes through the measured heat near 4.4 calories, or through the warmest value below 90 degrees where the curve lies lower. At the coldest point the observed heat is then the following multiple of the computed one:
 
-| substance | coldest $T$ | observed / computed |
-|---|---|---|
-| copper | 23.5 | 8.5 |
-| aluminum | 32.4 | 3.9 |
-| KCl | 22.8 | 2.9 |
-| NaCl | 25.0 | 2.1 |
-| silver | 35.0 | 1.34 |
-| lead | 23.0 | 1.07 |
+| substance | row for $\theta$ | coldest $T$ | observed / computed |
+|---|---|---|---|
+| copper | 88; 3.38 | 23.5 | 8.5 |
+| aluminum | 88.3; 2.62 | 32.4 | 3.9 |
+| KCl | 86; 4.36 | 22.8 | 2.9 |
+| NaCl | 83.8; 3.82 | 25.0 | 2.1 |
+| silver | 86; 4.40 | 35.0 | 1.34 |
+| lead | 38.1; 4.45 | 23.0 | 1.07 |
 
 Lead is a weak witness. Its frequency is so low that 23 degrees is not yet far down its curve, and one term misses its coldest point by 7 percent, which is the size of the errors that single runs may carry. Copper is the strong witness. No error of a few percent closes a factor of 8.
 
@@ -2621,7 +2631,7 @@ The right side is an energy per degree in units of $V/\kappa$; divided by the me
 
 The paper of April left three things on the record. A formula with one constant for each substance fits the six copper values with a root-mean-square difference of 0.041 calories, where the best single term leaves 0.169. In the printed tables with one fitted constant the largest differences are 0.26 calories for diamond at the highest temperature, 0.20 for lead and 0.068 for copper. Two frequencies taken from reflected light give the course of the heats of KCl and NaCl without a fitted constant, with the differences shown in part 6. And an assumption about half quanta is attached to the formula, which its authors say cannot be derived from mechanics.
 
-It did not show what happens at the absolute zero. For the metals and salts used here the coldest value of each table lies between 22.8 and 35 degrees, and the dashed lines of February go on from there by extrapolation. It did not show that the two frequencies of (38.421) exist as frequencies. In the summer Nernst writes of compounds and complicated molecules that whether the frequencies used there have a real meaning must in general remain open.[^388-28]
+It did not show what happens at the absolute zero. For the metals and salts used here the coldest value of each table lies between 22.8 and 35 degrees, and the dashed lines of February go on from there by extrapolation. It did not show that the two frequencies of (38.421) exist as frequencies. A remark of the summer on this point concerns other frequencies: for substances that need several, which were chosen by trial, Nernst writes that whether they have a real meaning must in general remain open.[^388-28]
 
 The April paper was issued on 4 May 1911. On the same day the *Annalen der Physik* received a paper from Einstein in Prague, which §38.9 takes up.[^388-29]
 
@@ -2737,7 +2747,7 @@ In this book's translation: that the change of energy during the time of half a 
 
 In this book's translation: the trial forms for $x$, $\xi_1$ and so on that we have taken as a basis are therefore strictly not even approximately right for the time of half a vibration. But our result, that the energy of vibration changes considerably already during half a vibration, is not affected by this.
 
-So (38.487) is an estimate of order of magnitude, and it computes no specific heat. Nor does the coupling by itself make any heat fall. §38.4 showed that under the canonical law every system with a quadratic energy, coupled or not, has the classical heat $3R$ per gram-atom. A spread of frequencies can change the shape of a fall that comes from the quantum rule. It cannot produce the fall.
+So (38.487) is an estimate of order of magnitude, and it computes no specific heat. Nor does the coupling by itself make any heat fall. §38.4 showed that under the canonical law, with a constant weight, a body whose energy is a quadratic function, with a fixed lowest value, of all the coordinates and momenta of its atoms, coupled or not, has the classical heat $3R$ per gram-atom. A spread of frequencies can change the shape of a fall that comes from the quantum rule. It cannot produce the fall.
 
 #### 3. A proof sheet, and two frequencies in turn
 
@@ -2774,15 +2784,21 @@ In this book's translation: one arrives at it on the assumption that an atom swi
 
 It follows that $\nu$ is not to be taken as the frequency of the atom, and the paper says so: a mean frequency should lie between $\nu$ and $\nu/2$.[^389-15]
 
+The paper adds a caution. An exact agreement of the thermal and the optical frequency is not to be thought of, it says, even when the frequencies of the different atoms of a compound are nearly the same: in the thermal motion an atom swings against all its neighbors, in the optical vibration only against the neighbors of the opposite sign. Nernst and Lindemann had judged that for KCl and NaCl the energies measured optically and thermally agree so well that nothing is left to be wished (§38.8).[^389-15]
+
 *The frequency of copper.* This matters for the comparison with §38.7. The paper shows that the size of the natural frequency can be found from dimensions alone. If it depends on the mass $m$ of an atom, the distance $d$ of two neighbors and the compressibility $\kappa$, then $\nu=C\sqrt{d/(m\kappa)}$, with a number $C$ that the dimensions do not fix. Put $d=(v/N)^{1/3}$ and $m=M/N$, where $v$ is the volume of a gram-atom, $M$ the atomic weight and $N$ the number of atoms in a gram-atom:[^389-16]
 
 $$
 \nu=C\,N^{1/3}\,v^{1/6}M^{-1/2}\kappa^{-1/2}.\tag{38.488}
 $$
 
-The print continues $\nu=C\cdot1{,}9\cdot10^{7}M^{-1/3}\rho^{-1/6}\kappa^{-1/2}$, with $\rho$ the density. The number in the place of $N^{1/3}$ does not recompute. With $N=6{,}3\cdot10^{23}$, which a later page of the same paper uses, $N^{1/3}$ is $8{.}6\cdot10^{7}$, and with $N=7\cdot10^{23}$ it is $8{.}9\cdot10^{7}$. The constant $0{,}77\cdot10^{12}$ on the next page implies $8{.}45\cdot10^{7}$.[^389-17] So 1,9 is about 4.5 times too small, by this book's computation; the page does not decide between a misprint and a slip. The conclusion drawn from it survives. Einstein's formula of §38.7, written for the frequency, has the factor $2{,}8\cdot10^{7}$, so that $C$ (with $8{.}6\cdot10^{7}$) is 0.33 and not 1.47, and either is of the order of one.
+The print continues $\nu=C\cdot1{,}9\cdot10^{7}M^{-1/3}\rho^{-1/6}\kappa^{-1/2}$, with $\rho$ the density. The number in the place of $N^{1/3}$ does not recompute. With $N=6{,}3\cdot10^{23}$, which a later page of the same paper uses, $N^{1/3}$ is $8{.}6\cdot10^{7}$, and with $N=7\cdot10^{23}$ it is $8{.}9\cdot10^{7}$. On the next page the print writes $0{,}77\cdot10^{12}$ for $R^{1/2}N^{1/3}$, with $R$ the gas constant; with $R=8.31\cdot10^{7}$ this implies $N^{1/3}=8{.}45\cdot10^{7}$.[^389-17] So 1,9 is about 4.5 times too small, by this book's computation; the page does not decide between a misprint and a slip. The conclusion drawn from it survives. Einstein's formula of §38.7, written for the frequency, has the factor $2{,}8\cdot10^{7}$, so that $C$ (with $8{.}6\cdot10^{7}$) is 0.33 and not 1.47, and either is of the order of one.
 
 For copper the paper gives $\nu=5{,}7\cdot10^{12}$ per second from the compressibility, and $6{,}6\cdot10^{12}$ from the specific heat by the formula with two terms. “Es liegt am nächsten, in Ermangelung einer genauen Theorie”, the paper says, to take $(\nu+\nu/2)/2$ as the true natural frequency: the nearest thing to do, for want of an exact theory. That gives $5{,}0\cdot10^{12}$ (4.95), close to the value from the compressibility.[^389-18] The choice of the arithmetic mean is a premise. The geometric mean of $\nu$ and $\nu/2$ would give 4.67.
+
+The paper derives the melting formula of §38.7 from dimensions too, with the melting temperature $T_s$ in place of the compressibility and on the added premise of a law of corresponding states for solids. The number $C$ is again of the order of one. The paper says that Lindemann's formula, although it rests on a very daring assumption, agrees surprisingly well with the frequencies from the heats, and seems even to agree much better than Einstein's own, which rests on a less daring basis. If both formulas held, it goes on, $M/(\rho\,T_s\kappa)$ would be the same for all substances. With Grüneisen's compressibilities of the metals it finds values from about $6\cdot10^{-15}$ to $15\cdot10^{-15}$, and it asks whether the measured compressibilities may still carry systematic errors.[^389-43]
+
+The numbers 6 and 15 recompute; the power of ten does not. With Grüneisen's compressibilities and modern atomic weights, densities and melting points, $M/(\rho\,T_s\kappa)$ in c.g.s. units runs for twelve metals from about $6.3\cdot10^{9}$ for iron to $15\cdot10^{9}$ for lead and $17\cdot10^{9}$ for tin (this book's arithmetic). The page does not decide how $10^{-15}$ came to stand there. The conclusion, that the quantity differs from metal to metal, is not affected.
 
 #### 4. A distribution of frequencies
 
@@ -3007,7 +3023,7 @@ $$
 \Delta S(0)=0 .\tag{38.504}
 $$
 
-Under (II) and this premise the whole content of the theorem is one number for each reaction. Calorimetry gives $S(T)-S(0)$ for every body, as far down as it reaches. It gives nothing about $S(0)$.
+Under (II) and this premise the whole content of the theorem is one number for each reaction. Calorimetry gives the difference of the entropy of a body between two measured temperatures. To reach $S(T)-S(0)$ it needs an extrapolation below the lowest temperature measured. Neither step gives the value of $S(0)$.
 
 The premise is separate from (II). A heat that went to zero as $1/\ln(1/T)$ would satisfy (II), and $\int C\,dT/T$ would diverge. For a distribution of frequencies with a slow end as in (38.494), and for (38.181) and (38.421), the integral converges.
 
@@ -3042,7 +3058,7 @@ S_1=-k\ln(1-q)\\
 \end{gathered}\tag{38.505}
 $$
 
-As $T\to0$, $q$ goes to zero and both terms go to zero: the oscillator is left with one state. A body made of finitely many such oscillators therefore has $S(0)=0$, and (38.504) holds for every reaction among such bodies. Here the quantum rule does give (7). The premise is that the body as a whole, and not its vibrations alone, has one state of lowest energy. Suppose, as an example of this book's, that each of $N$ molecules in a crystal had besides its vibrations $w$ states of the same lowest energy, for instance $w$ ways of pointing. Every heat would be as before, and
+As $T\to0$, $q$ goes to zero and both terms go to zero: the oscillator is left with one state. A body made of finitely many such oscillators, independent of one another and with frequencies above zero that do not depend on $T$, therefore has $S(0)=0$, and (38.504) holds for every reaction among such bodies. Here the quantum rule does give (7). The premise is that the body as a whole, and not its vibrations alone, has one state of lowest energy. Suppose, as an example of this book's, that each of $N$ molecules in a crystal had besides its vibrations $w$ states of the same lowest energy, for instance $w$ ways of pointing. Every heat would be as before, and
 
 $$
 S(0)=Nk\ln w=R\ln w\tag{38.506}
@@ -3058,7 +3074,7 @@ $$
 
 against (38.494). So at least one of those derivatives does not tend to zero. A quantum theory with a continuum of slow vibrations is still a quantum theory, and it does not have the property. The first derivative of the energy, which is (6), does go to zero in all these cases.
 
-Later knowledge: in a lecture of 16 December 1911 Planck proposed that the entropy of a chemically uniform solid or liquid has the value zero at the absolute zero, which is a statement about each body and not only about differences (read in the machine text of the scan, and not tested here).[^389-40]
+Later knowledge: in a lecture of 16 December 1911 Planck proposed that the entropy of a chemically uniform solid or liquid has the value zero at the absolute zero, which is a statement about each body and not only about differences.[^389-40]
 
 ### Consequence
 
@@ -3073,15 +3089,15 @@ The chapter set out from a rule with exceptions and a free constant of chemical 
 
 *Where the second frequency comes from* is open. (38.421) fits copper and other solids far better than one term. Half quanta of potential energy do not belong to a harmonic oscillator (§38.8), and the reading as two frequencies in turn is an assumption of the same standing as the formula.
 
-*The frequency from mechanics* is open. For silver the estimates of §38.7 give wavelengths from 58.6 to 84.4 micrometers against 90 from the heats.
+*The frequency from mechanics* is open. For silver the estimates of §38.7 give wavelengths from 58.6 to 84.4 micrometers against 90 from the heats. Einstein's paper of May finds that Lindemann's formula seems to agree with the frequencies from the heats much better than Einstein's own; dimensions fix the number in neither. It also warns that a thermal and an optical frequency cannot be expected to agree exactly.
 
-*Ammonia.* The dispute of 1906 to 1908 ended with measured values of 0,0031 (the table of 1908) and 0,0048 volume percent at 1000 degrees, both above the 0.00069 that the formula of 1905 gives on the constants it used, while other constants of the same memoir give 0.0050 (§38.5). The constants of the gas formulas remain the weak part of that test.
+*Ammonia.* The dispute of 1906 to 1908 ended, at 1000 degrees, with 0,0031 volume percent on the side of Berlin and about 0,0048 measured at Karlsruhe. The 0,0031 is not a measured value: it is the value of a formula in Jost's table of 1908, and the fit (38.248) gives the same. Both lie above the 0.00069 that the formula of 1905 gives on the constants it used. Other constants of the same memoir give 0.0050, and with the constant $Q'$ moved to agree with the heat of Jost's slope the two lists give about 0.0003 and 0.0023 (§38.5). The constants and the heat in the gas formulas remain the weak part of that test.
 
-*The free constant* has the answer of §38.2: the two laws cannot fix it, and the hypothesis of 1905 fixes it for reactions between pure condensed bodies. The heats of 1910 and 1911 do not prove the hypothesis. They support the vanishing of the heats, by extrapolation below the temperatures reached, 22 K and in one case 16 K, and leave $\Delta S(0)$ to be tested by measured equilibria or fixed by a count of states.
+*The free constant* has the answer of §38.2: the two laws cannot fix it, and the hypothesis of 1905 fixes it for reactions between pure condensed bodies. The heats of 1910 and 1911 do not prove the hypothesis. They support the vanishing of the heats, by extrapolation below the temperatures reached, 22 K and in one case 16 K. They leave $\Delta S(0)$, which exists if $\int C\,dT/T$ converges for each body, to be tested by measured equilibria or fixed by a count of states.
 
 *Heat conduction* is not explained by mechanics or by quanta, on the showing of Einstein's paper.
 
-Two failures now stand side by side. The measured law of radiation could not be had from mechanics (Chapter 36), and neither can the heats of solids. What can the heats say in return about whole multiples? §38.4 showed that the heat (38.181), taken at every temperature together with the canonical law and independent oscillators, fixes the ladder of energies up to its starting point. The measured heats are not (38.181), so that argument does not apply to them, and with $\varphi$ in (38.489) left free it has no starting point. §38.4 also found that bands of energies, (38.187), fit twelve points above 220 K about as well as sharp values; the cold measurements limit the width of such bands, and the curve there is not (38.181) either. From the other side, in Einstein's paper of May, the radiation law and Planck's resonator give the heat of a body that vibrates in one color, independently of any quantum theory.[^389-10] So a formula for the heats that agrees with experiment may be read as news about quanta, or as the radiation law over again. What does its success tell about the quantum hypothesis itself?
+Two failures now stand side by side. Mechanics does not give the measured law of radiation (Chapter 36), and it does not give the measured heats of solids. What can the heats say in return about whole multiples? §38.4 showed that the heat (38.181), taken at every temperature together with the canonical law and independent oscillators, fixes the ladder of energies up to its starting point. The measured heats are not (38.181), so that argument does not apply to them, and with $\varphi$ in (38.489) left free it has no starting point. §38.4 also found that bands of energies, (38.187), fit twelve points above 220 K about as well as sharp values; the cold measurements limit the width of such bands, and the curve there is not (38.181) either. From the other side, in Einstein's paper of May, the radiation law and Planck's resonator give the heat of a body that vibrates in one color, independently of any quantum theory.[^389-10] So a formula for the heats that agrees with experiment may be read as news about quanta, or as the radiation law over again. What does its success tell about the quantum hypothesis itself?
 
 In July 1910, according to a later historical article, Nernst had proposed to Ernest Solvay a meeting on such questions.[^389-41] It met in Brussels from 30 October to 3 November 1911.[^389-42] There the question is taken up, in Chapter 39.
 
@@ -3094,15 +3110,16 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | Symbols | Meaning in this section |
 |---|---|
 | $t$ | Temperature in degrees Celsius; Weber's $T$ |
-| $T$ | Absolute temperature where stated, as in (38.5) and (38.6); Weber's temperature in degrees Celsius where the print is followed |
+| $T$ | Absolute temperature, as in (38.5) and (38.6) |
 | $G$; $W$ | Mass of the substance (g); heat (the heat that warms 1 g of water by 1 degree) |
 | $N$, $N_0$ | Displacement of the mercury thread (scale divisions); divisions for one unit of heat. $N$ is not a number of atoms here |
 | $C_{0-t}$; $\gamma(t)$ | Mean specific heat of one gram between 0 and $t$; true specific heat of one gram (cal/(g deg)). $12\gamma$ is the heat of one gram-atom of carbon |
 | $H(t)$, $s$ | Heat that one gram takes from 0 to $t$ (cal/g); variable of integration |
 | $t_1$, $t_2$, $m$, $d$, $\xi$ | Ends, midpoint and width of an interval of temperature, and a point inside it (degrees) |
-| $Q$; $\Delta\tau$, $\tau$ | Water equivalent of a water calorimeter (g); its corrected rise of temperature and its end temperature (degrees). $p$ and $k$ as indices mean platinum and carbon |
+| $Q$; $\Delta\tau$, $\tau$ | Water equivalent of a water calorimeter (g); its corrected rise of temperature and its end temperature (degrees). $p$ and $k$ as indices mean platinum and carbon; $C_{\tau-t}$ is the mean specific heat of carbon between $t$ and $\tau$ (cal/(g deg)) |
 | $r$ | Relative error of a heat (number) |
-| $A$, $B$, $q$, $h$ | Constants of Weber's formula: $A$ and $B$ in cal/(g deg), $h$ in 1/deg, $q$ a number. $h$ is not Planck's constant |
+| $A$, $B$, $q$, $h$ | Constants of Weber's formula: $A$ and $B$ in cal/(g deg), $q$ and $h$ in 1/deg. $h$ is not Planck's constant |
+| $t_0$ | Temperature above which the specific heat of an element is nearly constant (degrees Celsius), in Weber's proposed law |
 
 ### §38.2
 
@@ -3136,12 +3153,13 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $T$ | Absolute temperature (K); in the memoir $T=t+273$ |
 | $c_i$, $p_i$ | Concentration (per liter) and partial pressure (atm) of gas $i$ |
 | $\nu_i$ | Number of gas $i$ in the reaction, **positive on the left**. §38.5 counts with the opposite sign inside one proof |
+| $p_i'$, $\nu_i'$ | In (38.122), partial pressure and number of a gas on the right side; $\nu_i'$ is the positive number of the chemical equation |
 | $K$, $K'$, $K_c$ | Constants of the mass-action law. The memoir's $K$ (concentrations) and $K'$ (pressures) are left side over right side, the inverse of the modern direction |
 | $Q$, $Q'$, $Q_0$ | Heat given out by the gas reaction at constant volume, at constant pressure, at $T=0$ (cal). $\Delta U$ is the increase of internal energy, $-Q$ |
 | $\alpha$, $\beta_1$; $\alpha_0$, $\beta_{10}$ | Heat of one mole of a gas at constant volume, $\alpha+2\beta_1T$ (cal per degree); the same for the condensed body |
-| $a$, $b$ | $\sum\nu\alpha_0$, $\sum\nu\beta_0$; also constants of a vapor pressure curve where said |
+| $a$, $b$ | $\sum\nu\alpha_0$, $\sum\nu\beta_{10}$; also constants of a vapor pressure curve where said |
 | $A$, $U$ | Greatest work and heat given out by the condensed reaction (cal) |
-| $\mu_i$, $\mu_i^\circ$, $F$ | Chemical potential, its value in the standard state, free energy (cal) |
+| $\mu_i$, $\mu_i^\circ$, $F$ | Chemical potential, its value in the standard state, free energy (cal); $F$ is also the free energy per gram-molecule of a condensed body and, with a cell, the charge of one gram-equivalent |
 | $J$, $i$, $C_i$ | Constants of integration. $C_i$ is the chemical constant of gas $i$, not a heat capacity |
 | $\xi$; $\lambda$ | Concentration of saturated vapor; heat of evaporation (cal per gram-molecule) |
 | $R$, $R_g$ | 1.985 cal per degree; gas constant in liter-atmospheres |
@@ -3150,6 +3168,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $E$ | Voltage of a cell (volt). Not an energy here |
 | $n$, $y$ | A count in the sums; a fraction dissociated, where defined |
 | $\varepsilon$ | The memoir's letter for the voltage of a cell |
+| $C_p$, $T_0$, $\lambda'$ | Heat of a gas at constant pressure; boiling point, or in part 8 the temperature of the heats; heat of evaporation at the boiling point |
 
 ### §38.4
 
@@ -3158,13 +3177,14 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $\nu$; $\theta$; $u$; $x$ | Frequency (1/s); $h\nu/k$ (K); $\theta/T$; $T/\theta$, the print's $x=T/(\beta\nu)$ |
 | $C$, $c$, $3R$ | Heat of one gram-atom (cal/(K g-atom)); $3R=5.94$ with the paper's $R$ |
 | $\beta$, $h$, $k$, $c_0$, $\lambda$ | $h/k$ (s K); constants of Chapter 34; speed of light, which the print writes L; wavelength (µm) |
-| $\omega(E)$, $E$, $\varepsilon$ | Weight of the energy $E$; energy of one oscillator (erg); $\varepsilon=h\nu$ |
+| $\omega(E)$, $E$, $\varepsilon$ | Weight of the energy $E$; energy of one oscillator, in the proof of (38.181) of one gram-atom (erg); $\varepsilon=h\nu$ |
 | $a$, $\alpha$ | $a=\alpha/k$ (K), for the width $\alpha$ of a band of energies (erg) |
-| $N$, $E_0$, $U$ | Atoms in one gram-atom; a constant energy; the internal energy (erg) |
+| $N$, $E_0$, $U$ | Atoms in one gram-atom; a constant energy; mean energy of one oscillator, the letter of (36.301) (erg) |
 | $g(u)$, $\mu$, $J(\mu)$ | $u^2e^u/(e^u-1)^2$; $\mu=1/kT$; an integral over the weights |
-| $Q(z)$, $n$, $m$, $z$ | A quadratic energy of $n$ coordinates and momenta $z$; the degree of a potential. In another part $n$ is a whole number |
+| $Q(z)$, $n$, $m$, $z$ | A quadratic energy of $n$ coordinates and momenta $z$; the degree of a potential. In other parts $n$ is a whole number or the number of atoms in a molecule |
 | $s$, $t$, $w$ | $s=u/2$ in one proof; temperature in degrees Celsius; variable of an integral |
 | $C_{0-t}$, $\gamma$ | Weber's mean and true specific heats of one gram (cal/(g K)) |
+| $A$; $\lambda$ | Total weight of a band; in one theorem $\lambda$ is also a scale factor |
 
 ### §38.5
 
@@ -3176,9 +3196,9 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $K_p$, $K'$ | $p_{\rm NH_3}/(p_{\rm N_2}^{1/2}p_{\rm H_2}^{3/2})$ (1/atm), for one molecule of ammonia, products over reactants. $K'=1/K_p^2$ (atm²), the memoir's direction |
 | $\kappa$ | $3\sqrt3/16=0.3248$, a number. It is not a compressibility here |
 | $T$, $t$ | Absolute temperature; degrees Celsius, $T=t+273$ |
-| $\xi$, $n_j$, $n$, $\mu_j$, $G$ | Extent of reaction; amounts in molecules; chemical potential; free energy at fixed $T$ and $P$ |
+| $\xi$, $n_j$, $n$, $\mu_j$, $G$ | Extent of reaction; amounts in gram-molecules; chemical potential; free energy at fixed $T$ and $P$ |
 | $\nu_j$ | $(-1,-3,+2)$ in one proof, products positive; in (38.247) and the line before it, the numbers of (38.121), positive on the left |
-| $Q'$, $C_{\rm N_2}$, $C_{\rm H_2}$, $C_{\rm NH_3}$ | Heat given out by the reaction for two molecules of ammonia (cal); chemical constants of the memoir |
+| $Q'$, $C_{\rm N_2}$, $C_{\rm H_2}$, $C_{\rm NH_3}$ | Constant of (38.121) (cal for 2 gram-molecules of ammonia), so that the heat of the formula at $T$ is $Q'+3.5RT$; chemical constants of the memoir |
 | $\delta$ | A change of the sum of the constants |
 
 ### §38.6
@@ -3192,7 +3212,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $w_0$, $n$ | Heat capacity of vessel, wire and insulation (cal/deg); gram-atoms of the substance |
 | $\theta$ | In the part on the leak: temperature of the calorimeter counted from the start of heating (deg). It is not $h\nu/k$ here |
 | $K$, $P$, $p$ | Heat capacity of the whole calorimeter (cal/deg); electrical power (cal/s); $p=P/K$ |
-| $a$, $k$, $b$, $x$, $X$, $R$ | Constants of the leak (deg/s, 1/s); drift at the end; $x=k\tau$; extrapolated rise; $R=p\tau$, not the gas constant |
+| $a$, $k$, $b$, $x$, $X$, $R$ | Constants of the leak (deg/s, 1/s); drift at the end; $x=k\tau$; extrapolated rise; $R=p\tau$ in the part on the leak; elsewhere $R$ is the gas constant |
 | $s$, $\delta$, $S$, $F$ | A constant entropy in one remark; a coefficient of $T^4$; entropy and free energy |
 | $\beta$, $\gamma$ | Coefficients of a power series in $T$ |
 | $U$, $A$, $b_n$, $B$, $n$ | Heat given out at constant volume and greatest work (cal); coefficients of $dU/dT$; constant in $dA/dT$; in a series $n$ is an index |
@@ -3215,6 +3235,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $C$ | A pure number in (38.369); Madelung's $C$ in (38.368) is a fitted factor |
 | $\lambda$, $c_0$ | Wavelength (cm, printed in µm); speed of light |
 | $\delta$, $y$, $T$ | Error term in (38.364) (K); $y=\theta/(2T)$; absolute temperature |
+| $E$, $F$ | Energy of one swing (erg); force on the atom (dyn) |
 
 ### §38.8
 
@@ -3237,7 +3258,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $a$, $m$, $A$, $A_n$, $\alpha_n$ | Force constant (dyn/cm); mass of an atom; amplitudes (cm); phase |
 | $\Delta$, $\eta_n$, $\bar E$ | Energy handed over in half a period (erg); mean energy of the atom |
 | $\nu$, $\nu_0$, $\theta$, $\beta$, $g(u)$ | Frequencies (1/s); $h\nu/k$; $h/k$; $u^2e^u/(e^u-1)^2$ |
-| $C$, $R$ | Heat of one gram-atom (cal/(g-atom K)); 1.985. In (38.488) and (38.499) $C$ is a pure number, as in the print |
+| $C$, $R$ | Heat of one gram-atom (cal/(g-atom K)); 1.985, or $8.31\cdot10^7$ erg per degree where that number is written. In (38.488) and (38.499) $C$ is a pure number, as in the print |
 | $v$, $M$, $\rho$, $\kappa$, $N$ | Volume of one gram-atom, atomic weight, density, compressibility, atoms in one gram-atom |
 | $\varphi(x)$, $\mu$, $\tau$ | Share of time at the frequency $x\nu_0$, with total $\mu=1$; $\tau=T/(\beta\nu_0)$. In a quoted formula of the print $\tau$ is a specific heat |
 | $s$, $c$, $K_s$, $\delta$, $y$ | Exponent and factor of the slow end of $\varphi$; an integral; a small bound; variable of integration |
@@ -3245,6 +3266,10 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $T$, $A$, $U$, $\Delta C$, $\Delta S$, $S(0)$ | Absolute temperature; work and heat of a reaction as in §38.2; differences of heat capacities and entropies; limit of the entropy (cal/K) |
 | $n$, $t$, $z$ | A whole number (neighbor, or order of a derivative); time; variable of a function |
 | $q$, $w$, $U_b$, $E$ | $e^{-h\nu/kT}$; number of lowest states of a molecule; energy content of a body; energy |
+| $T_s$ | Melting temperature (K) |
+| $S$, $S_1$, $T_1$ | Entropy of a body, of one oscillator (erg/K or cal/K); upper temperature of one integral (K) |
+| $x_1$; $\Gamma$, $\zeta$ | Lowest frequency of a distribution, in units of $\nu_0$; gamma function and zeta function |
+| $Q'$ | Constant of the ammonia formula (38.247), §38.5 (cal for 2 gram-molecules of ammonia) |
 
 ### Problems and solutions
 
@@ -3258,13 +3283,13 @@ A letter can change its meaning from one section to another. Subscripts name a p
 
 ## Not found
 
-- **Einstein to Laub, 16 March 1910.** The letter was read only in the machine text of a printing of 1984. The two short expressions that §38.6 quotes were not compared with a page.
+- **Einstein to Laub, 16 March 1910.** The letter was read only in the machine text of a printing of 1984. Section 38.6 paraphrases it and quotes no words of it.
 - **Nernst to Schuster, March 1910.** Only an English wording, printed in a later article, was read. The letter was not opened.
 - **H. F. Weber's life.** The article of the *Historisches Lexikon der Schweiz* was seen only as an excerpt (§38.1).
 - **The first print of the two-term formula (38.421).** Which print came first is not settled. Nernst's article in volume 17 of the *Zeitschrift für Elektrochemie*, 1911, was not opened.
 - **The ammonia dispute.** Four journal papers were read only in machine text, in whole or in part: the lecture with Jost's report and the discussion (1907), the two articles of Haber and Le Rossignol (1907, 1908) and Jost's reply (1908). Their content is given in paraphrase. Haber and van Oordt's article of 1905 was also read in part in machine text. Nernst's letter of autumn 1906 was not seen.
 - **Later theory.** The papers of Debye (1912) and of Born and von Kármán (1912) were not opened.
-- **Other papers named and not opened.** Eucken's measurement of 1911 (§38.9), and the three derivations of Nernst (1910), Jüttner and Sackur (1911) that a note of a paper names (§38.9).
+- **Other works named in the chapter and not opened.** Regnault, Bunsen's text and Pouillet (§38.1); Roscoe's textbook (§38.4); Le Chatelier (1888), Richards (1902), van 't Hoff (1904), Behn (1900) and Nernst's textbook (§38.2, §38.6); the original publications of the observations in the memoir of 1905 and Haber's book of 1905 (§38.3); Drude (1904) and Planck's lectures of 1906 (§38.4); the older accounts of Haber that Johnson lists, the works of Stoltzenberg and Zott that Johnson reports, and Haber's letter, seen only through Johnson (§38.5); Gaede (1902) (§38.6); Lindemann's thesis, the paper of Magnus and Lindemann (1910), Sutherland's earlier papers and Madelung's notes in the *Göttinger Nachrichten* (§38.7); the observers' own papers on diamond (§38.8); Eucken's measurement of 1911 and the three derivations of Nernst (1910), Jüttner and Sackur (1911) that a note of a paper names (§38.9). Planck's lecture of 16 December 1911 was read only in machine text (§38.9).
 
 ## Problems
 
@@ -3276,7 +3301,7 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 **Problem 38.3. A printed temperature (§38.3).** The memoir's equation for ammonia is $\log(0.325/x)=-2625/T+1.75\log T+1.3$, (38.147), with logarithms to base 10 and $x$ the partial pressure of ammonia in atmospheres. Find the temperature at which $x=1.2\times10^{-4}$. Compare it with the printed 893 K, and find the value of $x$ that the equation gives at 893 K.
 
-**Problem 38.4. One point of Weber (§38.4).** The heat of one gram-atom is $C=3R\,g(\theta/T)$ with $g(u)=u^2e^u/(e^u-1)^2$ and $3R=5.94$. At 262.4 K the heat of diamond is 1.146 calories. (a) Show that $g$ falls with $u$. (b) Find the value of $\theta$ that this one point asks for, and compare it with 1325 K, which §38.4 computes from another point.
+**Problem 38.4. One point of Weber (§38.4).** The heat of one gram-atom is $C=3R\,g(\theta/T)$ with $g(u)=u^2e^u/(e^u-1)^2$ and $3R=5.94$. At 262.4 K the heat of diamond is 1.146 calories. (a) Show that $g$ falls with $u$. (b) Find the value of $\theta$ that this one point asks for, and compare it with 1325 K, which §38.4 computes from the paper's wavelength of 11,0 µm.
 
 **Problem 38.5. Ammonia under pressure (§38.5).** For a mixture of nitrogen and hydrogen in the ratio 1 to 3, taken as ideal gases, the fraction $y$ of ammonia at equilibrium satisfies $y/(1-y)^2=\kappa K_pP$, (38.242), with $\kappa=3\sqrt3/16$ and $P$ the total pressure. For small $y$ it becomes $y\approx\kappa K_pP$, (38.243). Take $K_p=1.48\times10^{-4}$ per atmosphere at 1000° and $6.8\times10^{-4}$ per atmosphere at 700°. Find $y$ at 1000° and 30 atmospheres and at 700° and 200 atmospheres, with each of the two formulas. How large is the error of the short formula at 1000°?
 
@@ -3292,7 +3317,7 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 **Solution 38.1.** (a) $d=80.4$ degrees, and $(32.41-14.576)/80.4=0.22182$ cal/(g deg). It belongs near the midpoint, 140.0 degrees. (b) The formula of 1872 has $\gamma''=-0.00000072$ everywhere. By (38.2) the quotient equals $\gamma(140)+\gamma''d^2/24=\gamma(140)-0.000194$. So $\gamma(140)=0.22201$, and the difference is 0.087 percent of the quotient. Since $\gamma''$ is constant for a quadratic, the term is exact under the assumption. (c) By (38.2) the difference is at most $Md^2/24$. A difference of 1 percent, 0.0022, needs $M\ge0.0022\cdot24/6464=0.0000082$ per degree squared, about 11 times the curvature of 1872. This is a condition that is necessary for such an error. It is not a measurement of the curvature.
 
-**Solution 38.2.** (a) The difference $w=A_1-A_2$ satisfies $w=T\,dw/dT$. So $d(w/T)/dT=(T\,dw/dT-w)/T^2=0$, and by the mean value theorem $w/T$ is constant on the interval. It is zero at $T_1$. Hence $w=0$ everywhere. (b) One: the value of $A$ at one temperature of the interval, with $U$ known from there to the temperature wanted. The hypothesis does without this measurement, for every reaction between pure solid or liquid bodies. (c) With $a=b=0$ and $U_0=q$, (38.68) gives $A=q+BT$. The condition $A(T_{\rm tr})=0$ gives $B=-q/T_{\rm tr}$, so $A=q\,(T_{\rm tr}-T)/T_{\rm tr}$, which is (29.241). The hypothesis would give $B=0$. Then $A=q$ never vanishes. So a constant $q$ cannot hold down to $T=0$ together with both a transition point and the hypothesis.
+**Solution 38.2.** (a) The difference $w=A_1-A_2$ satisfies $w=T\,dw/dT$. So $d(w/T)/dT=(T\,dw/dT-w)/T^2=0$, and by the mean value theorem $w/T$ is constant on the interval. It is zero at $T_1$. Hence $w=0$ everywhere. (b) One: the value of $A$ at one temperature of the interval, with $U$ known from there to the temperature wanted. The hypothesis does without this measurement, for every reaction between pure solid or liquid bodies. (c) With $a=b=0$ and $U_0=q$, (38.68) gives $A=q+BT$. The condition $A(T_{\rm tr})=0$ gives $B=-q/T_{\rm tr}$, so $A=q\,(T_{\rm tr}-T)/T_{\rm tr}$, which is (29.241). The hypothesis would give $B=0$. Then $A=q$, which for $q\ne0$ never vanishes. So a constant $q$ other than zero cannot hold down to $T=0$ together with both a transition point and the hypothesis.
 
 **Solution 38.3.** $\log(0.325/1.2\times10^{-4})=\log 2708=3.4327$. So one needs the root of $f(T)=1.75\log T+1.3-2625/T-3.4327$. The function rises with $T$, so there is one root. At 850 K, $f=-0.0945$; at 900 K, $f=+0.1206$; at 871 K, $f=-0.0014$; at 872 K, $f=+0.0029$. So $T=871.3$ K. The memoir prints 893 K, 22 K higher. At 893 K the equation gives $\log(0.325/x)=3.5245$, so $x=0.97\times10^{-4}$.
 
@@ -3347,15 +3372,15 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^382-1]: Type D. W. Nernst, “Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen”, *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-physikalische Klasse*, 1906, Heft 1, pp. 1–40 ([p. 1](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000007/full/1000,/0/default.jpg)). Type H, secondary: the date of the Berlin chair, from the chronology at nernst.de and the article on Nernst in the *Neue Deutsche Biographie* (Bartel 1999).
 [^382-2]: Type D. Nernst 1906, p. 1 (Berthelot, Thomson's rule, the quotation, Helmholtz) and [p. 2](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000008/full/1000,/0/default.jpg) (the relation of 1882; equation (1)).
 [^382-3]: Type D. Nernst 1906, p. 2.
-[^382-4]: Type D. Nernst 1906, [p. 7](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000013/full/1000,/0/default.jpg)–[8](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000014/full/1000,/0/default.jpg). Le Chatelier's *Les équilibres chimiques* (1888) was not opened; the words reported from it are Nernst's German rendering.
+[^382-4]: Type D. Nernst 1906, [p. 7](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000013/full/1000,/0/default.jpg)–[8](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000014/full/1000,/0/default.jpg). The remark on Boltzmann is on p. 7. Le Chatelier's *Les équilibres chimiques* (1888) was not opened; the words reported from it are Nernst's German rendering.
 [^382-5]: Type D. Nernst 1906, p. 8.
 [^382-6]: Type D. Nernst 1906, [p. 5](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000011/full/1000,/0/default.jpg).
-[^382-7]: Type D. Nernst 1906, p. 7.
+[^382-7]: Type D. Nernst 1906, p. 7, [p. 8](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000014/full/1000,/0/default.jpg) and [p. 28](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000034/full/1000,/0/default.jpg).
 [^382-8]: Type D. Nernst 1906, [p. 39](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000045/full/1000,/0/default.jpg).
 [^382-9]: Type D. Nernst 1906, [p. 4](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000010/full/1000,/0/default.jpg).
 [^382-10]: Type D. Nernst 1906, [p. 6](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000012/full/1000,/0/default.jpg), equations (11) to (14). The memoir writes $\alpha_0$ and $\beta_0$ for the coefficients of one condensed body and $\Sigma$ for a sum that runs left side less right side.
 [^382-11]: Type D. Nernst 1906, p. 6 (the quoted clause) and p. 7 (“Konvergenz [...] zum Werte Null”).
-[^382-12]: Type D. W. Nernst, *Experimental and Theoretical Applications of Thermodynamics to Chemistry*, New York 1907, [p. 56](https://archive.org/details/experimentaltheo00nernuoft/page/n71). Type H, secondary: the autumn of 1906 as the time of the lectures, from the chronology at nernst.de.
+[^382-12]: Type D. W. Nernst, *Experimental and Theoretical Applications of Thermodynamics to Chemistry*, New York 1907, [p. 56](https://archive.org/details/experimentaltheo00nernuoft/page/n71). The [preface](https://archive.org/details/experimentaltheo00nernuoft/page/n10) dates the lectures 22 October to 2 November 1906.
 [^382-13]: Type D. Nernst 1906, [p. 12](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000018/full/1000,/0/default.jpg).
 [^382-14]: Type D. Nernst 1906, [p. 22](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000028/full/1000,/0/default.jpg).
 [^382-15]: Type D. Nernst 1906, [p. 37](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000043/full/1000,/0/default.jpg). The page writes $Q$ and $Q_0$ for $U$ and $U_0$.
@@ -3366,7 +3391,7 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^382-20]: Type D. Nernst 1906, p. 39.
 [^382-21]: Type D. F. Haber, *Thermodynamics of Technical Gas-Reactions*, translated by Lamb, London 1908, [p. 84](https://archive.org/details/thermodynamicsof00haberich/page/n105).
 [^382-22]: Type D. Nernst 1910, p. 276.
-[^382-23]: Type D. W. Nernst, “Der Energieinhalt fester Stoffe”, [*Annalen der Physik* (4) 36](https://archive.org/details/sim_annalen-der-physik_1911_36_12), 1911, pp. 395–439; p. 396.
+[^382-23]: Type R. Nernst in 1911 on the choice made in 1905: W. Nernst, “Der Energieinhalt fester Stoffe”, [*Annalen der Physik* (4) 36](https://archive.org/details/sim_annalen-der-physik_1911_36_12), 1911, pp. 395–439; p. 396.
 [^382-24]: Type D. Nernst 1906, [p. 3](https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN252457811_1906:00000009/full/1000,/0/default.jpg).
 
 
@@ -3440,15 +3465,15 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^385-5]: Type H. *Neue Deutsche Biographie* 7 (article by Jaenicke, 1966), and B. Friedrich, “A brief biography of Fritz Haber”; secondary.
 [^385-6]: Type D. Haber 1908, p. 202, compared with the page image. The relations (38.242), (38.243) and the proof of (38.245) are this book's.
 [^385-7]: Type D. W. Nernst, “Über das Ammoniakgleichgewicht”, with Jost's report and the discussion, *Zeitschrift für Elektrochemie* 13, 1907, pp. 521–524 ([doi](https://doi.org/10.1002/bbpc.19070133205)), read in the machine text of the journal page; no page image could be seen, and nothing from it is quoted.
-[^385-8]: Type D. F. Haber and Le Rossignol, “Bestimmung des Ammoniakgleichgewichtes unter Druck”, *Zeitschrift für Elektrochemie* 14, 1908, pp. 181–196 ([doi](https://doi.org/10.1002/bbpc.19080141502)), read in part in the machine text of the journal page; nothing from it is quoted. The day of issue is from the publisher's record.
+[^385-8]: Type D. F. Haber and Le Rossignol, “Bestimmung des Ammoniakgleichgewichtes unter Druck”, *Zeitschrift für Elektrochemie* 14, 1908, pp. 181–196 ([doi](https://doi.org/10.1002/bbpc.19080141502)), read in part in the machine text of the journal page, from which the two-term formula of part 6 is taken; no words of it are quoted. The day of issue is from the publisher's record.
 [^385-9]: Type D. Haber 1908, p. 202, footnote, compared with the page image.
 [^385-10]: Type H. The values of Jost as tabulated by Johnson 2022, chapter 11; secondary. The fit (38.248) gives 0.0031 at 1273 (this book's computation).
 [^385-11]: Type D. Nernst, *Zeitschrift für Elektrochemie* 13, 1907, as in note 7. The comparison of 1023 with 893 is Nernst's; the value 1022.6 from the fit is this book's recomputation.
 [^385-12]: Type D. Haber and Le Rossignol 1907, as in note 1.
 [^385-13]: Type D. Haber 1908, p. 204, compared with the page image. The recomputation of the computed row and the last column of Table 1 are this book's.
 [^385-14]: Type H. B. Johnson, “The Scientific Publications on Ammonia Synthesis”, chapter 11 of [an open-access history](https://link.springer.com/chapter/10.1007/978-3-030-85532-1_11), 2022; secondary.
-[^385-15]: Type H. Johnson 2022, chapter 11; the historians named there are Coates, Goran, Stoltzenberg and Szöllösi-Janze, none of whose works was opened.
-[^385-16]: Type D. Jost, “Über die Lage des Ammoniakgleichgewichtes”, *Zeitschrift für Elektrochemie* 14, 1908, pp. 373–380, the reply ending on p. 375 ([doi](https://doi.org/10.1002/bbpc.19080142802)), read in machine text; nothing from it is quoted.
+[^385-15]: Type H. Johnson 2022, chapter 11. Among the authors that Johnson lists for the older account are Coates, Goran, Suhling, Stoltzenberg, Szöllösi-Janze, Charles, Bartel and Huebner, Erisman and others, Hager, and Sheppard; none of these works was opened. Haber's letter is in the Archive of the Max Planck Society and was not seen; it is taken from Johnson's note to the passage.
+[^385-16]: Type D. Jost, “Über die Lage des Ammoniakgleichgewichtes”, *Zeitschrift für Elektrochemie* 14, 1908, pp. 373–380, the reply ending on p. 375 ([doi](https://doi.org/10.1002/bbpc.19080142802)), read in machine text; nothing from it is quoted. The two values for Karlsruhe at 1000° are those of Jost's table. Jost also states a limit of about ±20 for the Berlin work; the unit of that number cannot be read in that text.
 [^385-17]: Type D. Haber 1908, p. 84, compared with the page image.
 [^385-18]: Type D. The two lists are from the memoir, as given in §38.3. The sums, the factors and the value 0.0050 are this book's.
 [^385-19]: Type H. *Neue Deutsche Biographie* 7 and Johnson 2022, chapter 12; secondary.
@@ -3456,9 +3481,9 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 
 [^386-1]: Type D. A. Eucken, “Über die Bestimmung spezifischer Wärmen bei tiefen Temperaturen”, [*Physikalische Zeitschrift* 10, No. 17](https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1909-09-01_17), 1909, pp. 586–589, here p. 586; received on 28 July 1909.
-[^386-2]: Type D. W. Nernst, “Untersuchungen über die spezifische Wärme bei tiefen Temperaturen. II”, [*Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften*](https://archive.org/details/sitzungsberichte1910deut), Berlin 1910, pp. 262–282, here p. 276; read on 17 February, issued on 10 March 1910.
+[^386-2]: Type D. W. Nernst, “Untersuchungen über die spezifische Wärme bei tiefen Temperaturen. II”, [*Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften*](https://archive.org/details/sitzungsberichte1910deut), Berlin 1910, pp. 262–282, here p. 276, and p. 282 for the summary; read on 17 February, issued on 10 March 1910.
 [^386-3]: Type D, a statement of 1911 about earlier work. W. Nernst, “Der Energieinhalt fester Stoffe”, [*Annalen der Physik* (4) 36](https://archive.org/details/sim_annalen-der-physik_1911_36_12), 1911, pp. 395–439, here p. 395; signed July 1911, received 17 August 1911.
-[^386-4]: Type R. Nernst 1911, p. 396.
+[^386-4]: Type R. Nernst 1911, pp. 395–396.
 [^386-5]: Type D. Nernst 1910, p. 275. The two formulas for lead and the sentence on the graphical interpolation are on this page. The values from −80 to −210 degrees belong to the formula with the square term.
 [^386-6]: Type D. Nernst 1910, pp. 273–274; the smoothed tables.
 [^386-7]: Type D. W. Nernst, F. Koref and F. A. Lindemann, “Untersuchungen über die spezifische Wärme bei tiefen Temperaturen. I”, in the same volume of 1910, pp. 247–261, here pp. 247–249.
@@ -3470,24 +3495,25 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^386-13]: Type D. Nernst 1910, p. 266, gives 0.3 ohm for the two constantan wires. The print of the same run in 1911 (p. 406) gives 0,24 ohm and writes the reduction as $0{,}12\cdot\tfrac{13}{11}=0{,}14$; with that resistance the term 0.14 cal follows. This is this book's comparison.
 [^386-14]: Type D. Nernst 1910, pp. 269, 273 and 274.
 [^386-15]: Type D. Nernst 1910, p. 269.
-[^386-16]: Type D. Nernst 1910, p. 276.
+[^386-16]: Type D. Nernst 1910, p. 276. The footnote there cites p. 700 of the *Theoretische Chemie*; that book was not opened.
 [^386-17]: Type D. Nernst 1910, pp. 276–277, equations (1) to (4).
 [^386-18]: Type D. Nernst 1910, pp. 277–280. Computed and observed values on pp. 278 (copper sulfate), 279 (ferrocyanide) and 280 (oxalic acid). The measured heats used are credited there to Nernst, Koref and Schottky.
 [^386-19]: Type D. Nernst 1910, p. 277.
 [^386-20]: Type D. Nernst 1910, pp. 279–281.
 [^386-21]: Type H. Entry on Eucken in *Neue Deutsche Biographie* 4, 1959, and the pages [nernst.de](https://nernst.de/eucken.htm) on the doctorate and the habilitation; read at second hand. The sources differ on the year in which the assistantship began.
 [^386-22]: Type D. Eucken 1909, p. 589.
-[^386-23]: Type D. F. Koref, [*Über das Gleichgewicht bei der Schwefelkohlenstoffbildung*](https://archive.org/details/IA41533914_0137), dissertation, Berlin 1910, title leaf and curriculum vitae; title leaf read in the machine text of the scan.
+[^386-23]: Type D. F. Koref, [*Über das Gleichgewicht bei der Schwefelkohlenstoffbildung*](https://archive.org/details/IA41533914_0137), dissertation, Berlin 1910, title leaf, referees and curriculum vitae, compared with the page images.
 [^386-24]: Type D. Koref 1910, p. 30.
 [^386-25]: Type H, secondary: the German Wikipedia entry on Fritz Koref and a list of members of the German Physical Society edited by Hentschel.
 [^386-26]: Type D, a copy of the letter. Einstein to J. Laub, Zurich, 16 March 1910, printed by M. Eckert and W. Pricha, [*Physikalische Blätter* 40](https://doi.org/10.1002/phbl.19840400202), 1984, note [27], from a transcription made by the recipient; read in the machine text of the scan. The day is that of the catalog of the ETH Library.
 [^386-27]: Type H, secondary. F. Berends and F. Lambert, [*Europhysics News* 42, No. 5](https://doi.org/10.1051/epn/2011502), 2011, quoting from D. K. Barkan, *Science in Context* 6, 1993, p. 62. The German or English original of the letter was not opened.
 [^386-28]: Type D, a statement of 1911 about the values of 1910. Nernst 1911, p. 411.
+[^386-29]: Type D, a statement of 1911. Nernst 1911, p. 396. The footnote there cites W. Gaede, *Physikalische Zeitschrift* 4, p. 105, 1902, which was not opened for this book.
 
 
 
 [^387-1]: Type D. F. A. Lindemann, “Über die Berechnung molekularer Eigenfrequenzen”, [*Physikalische Zeitschrift* 11, No. 14](https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1910-07-15_14), 1910, pp. 609–612; the institute is named in the footnote on p. 609, the date of receipt is on p. 612.
-[^387-2]: Type H (secondary). G. P. Thomson, [*Biographical Memoirs of Fellows of the Royal Society* 4](https://royalsocietypublishing.org/rsbm/article/doi/10.1098/rsbm.1958.0005/89125), 1958, pp. 45 onward, abstract: birth, school, entry into Nernst's institute, doctorate in 1910. The year 1908 of the entry is from the catalog of Lindemann's papers (CSAC 80/4/81). A library record gives 1911 for the printed thesis. For the announced dissertation, Type D: Lindemann 1910, p. 612, footnote 4.
+[^387-2]: Type H (secondary). G. P. Thomson, [*Biographical Memoirs of Fellows of the Royal Society* 4](https://royalsocietypublishing.org/rsbm/article/doi/10.1098/rsbm.1958.0005/89125), 1958, pp. 45 onward, abstract: birth, school, entry into Nernst's institute, doctorate in 1910. The year 1908 of the entry is from the catalog of Lindemann's papers (CSAC 80/4/81). A library record gives 1911 for the printed thesis, which was not opened for this section. For the announced dissertation, Type D: Lindemann 1910, p. 612, footnote 4.
 [^387-3]: Type D. Lindemann 1910, p. 609. That Nernst's value for silver came from the measured heats is stated by Einstein, *Annalen* 34, p. 174.
 [^387-4]: Type D. Lindemann 1910, p. 609 for the force and the frequency; the quotation is on p. 610.
 [^387-5]: Type D. Lindemann 1910, p. 610. The bound (38.364) and its proof are this book's.
@@ -3495,7 +3521,7 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^387-7]: Type D. Lindemann 1910, p. 611, the table. The signs of the quartz entries, the two other means and the count of values are this book's.
 [^387-8]: Type D. Lindemann 1910, p. 611 for the salts, p. 612 for the elements.
 [^387-9]: Type D. Lindemann 1910, p. 612. The ratios and the count are this book's.
-[^387-10]: Type D. W. Sutherland, “The Mechanical Vibration of Atoms”, [*Philosophical Magazine* (6) 20](https://archive.org/details/londonedinburg6201910lond), 1910, pp. 657–660; the table and the first two quotations are on p. 659, the third on p. 660.
+[^387-10]: Type D. W. Sutherland, “The Mechanical Vibration of Atoms”, [*Philosophical Magazine* (6) 20](https://archive.org/details/londonedinburg6201910lond), 1910, pp. 657–660; the table and the first two quotations are on p. 659, the third on p. 660. The earlier papers of Sutherland that the last page cites were not opened for this section.
 [^387-11]: Type D. E. Madelung, “Molekulare Eigenschwingungen”, [*Physikalische Zeitschrift* 11, No. 20](https://archive.org/details/per_physikalische-zeitschrift_physikalische-zeitschrift_1910-10-15_20), 1910, pp. 898–905; the quotation and the date of presentation are on p. 898.
 [^387-12]: Type D. Madelung 1910, pp. 903–904. The article was received on 7 September 1910 (p. 905).
 [^387-13]: Type D. A. Einstein, “Eine Beziehung zwischen dem elastischen Verhalten und der spezifischen Wärme bei festen Körpern mit einatomigem Molekül”, [*Annalen der Physik* (4) 34](https://archive.org/details/sim_annalen-der-physik_1911_34_1), 1911, pp. 170–174, here p. 170.
@@ -3508,6 +3534,8 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 [^387-20]: Type D. W. Nernst, “Untersuchungen über die spezifische Wärme bei tiefen Temperaturen. III”, in the same volume, here pp. 310–311; communicated on 23 February 1911 and printed with the session of 9 March.
 [^387-21]: Type D. Nernst 1911, III, p. 311; W. Nernst and F. A. Lindemann, the same series, V, p. 500, footnote 2, presented on 6 April 1911.
 [^387-22]: Type D. Nernst, lecture of 26 January 1911, p. 84.
+[^387-23]: Type D. Lindemann 1910, p. 610. The footnote there cites A. Magnus and F. A. Lindemann, *Zeitschrift für Elektrochemie* 16, 1910, p. 269 (the volume as Nernst 1911, p. 426, cites it), which was not opened for this book.
+[^387-24]: Type H (secondary). The English Wikipedia entry [“Frederick Lindemann, 1st Viscount Cherwell”](https://en.wikipedia.org/wiki/Frederick_Lindemann,_1st_Viscount_Cherwell), read on 22 December 2026.
 
 
 
@@ -3649,10 +3677,12 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 [^389-39]: Type D. Nernst, *Annalen* 36, p. 439, point 8 of the summary.
 
-[^389-40]: Type D. M. Planck, “Über neuere thermodynamische Theorien”, lecture of 16 December 1911, [*Berichte der Deutschen Chemischen Gesellschaft* 45](https://doi.org/10.1002/cber.19120450103), 1912, pp. 5–23.
+[^389-40]: Type D. M. Planck, “Über neuere thermodynamische Theorien”, lecture of 16 December 1911, [*Berichte der Deutschen Chemischen Gesellschaft* 45](https://doi.org/10.1002/cber.19120450103), 1912, pp. 5–23. Read in the machine text of the scan; the statement was not tested for this book.
 
 [^389-41]: Type H, secondary. F. Berends and F. Lambert, [*Europhysics News* 42, No. 5](https://doi.org/10.1051/epn/2011502), 2011.
 
 [^389-42]: Type D. [*La théorie du rayonnement et les quanta*](https://archive.org/details/lathoriedurayo00inst), the printed reports and discussions of the meeting of 30 October to 3 November 1911, Paris 1912.
+
+[^389-43]: Type D. Einstein, *Annalen* 35, pp. 689–690. The recomputation is this book's; the compressibilities are from E. Grüneisen, [*Annalen der Physik* (4) 25](https://archive.org/details/sim_annalen-der-physik_1908_25_5), 1908, p. 848, table 17.
 
 

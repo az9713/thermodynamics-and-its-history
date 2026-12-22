@@ -63,6 +63,7 @@ def problem3():
 
 
 def problem4():
+    near(4.86e-11 * 3e10 / 11.0e-4, "1325")  # the paper's wavelength of 11,0 micrometers
     near(1.146 / 5.94, "0.1929")
     for u, printed in ((4.7, "0.2046"), (4.8, "0.1928"), (4.799, "0.1929")):
         near(g(u), printed)

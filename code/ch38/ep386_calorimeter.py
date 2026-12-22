@@ -25,7 +25,10 @@ near(E * 0.15 / 11, 0.179, 0.001, "lead-wire term with 0.3 ohm, cal")
 near(E - E * 0.15 / 11, 12.95, 0.005, "corrected energy with that term, cal")
 near(E * 0.12 / 11, 0.143, 0.001, "lead-wire term with 0.24 ohm (print of 1911), cal")
 M_blocks = 396.3 / 206.9
-near(M_blocks, 1.916, 0.0006, "gram-atoms of the block")
+near(M_blocks, 1.916, 0.0007, "gram-atoms of the block")
+near((1.916 / M_blocks - 1) * 100, 0.03, 0.005, "printed 1,916 above 396.3/206.9, percent")
+near((207.1 / 206.9 - 1) * 100, 0.1, 0.005, "207.1 above 206.9, percent")
+near((12.99 / 1.195 - 0.13) / (396.3 / 207.1), 5.61, 0.008, "atomic heat with the weight 207.1")
 near((12.95 / 1.195 - 0.13) / M_blocks, 5.59, 0.006, "atomic heat with 12.95 cal")
 dR = 11.260 - 10.853
 near(dR, 0.407, 1e-9, "rise of resistance, ohm")
@@ -59,6 +62,9 @@ near((22.20 - 18.81) / 22.20 * 100, 15.3, 0.05, "vessel share in the salt run, p
 kt = (a - b) / 3.60 * 3
 near(kt, 0.0022, 0.0001, "k*tau of the salt run")
 near(kt ** 2 / 12, 4.1e-7, 0.3e-7, "relative error (k tau)^2/12")
+corr = (abs(a) + abs(b)) * 3 / 2
+near(corr, 0.040, 0.0005, "leak correction over the 3 minutes of heating, ohm")
+near(corr / 3.60 * 100, 1.1, 0.02, "the same, percent of the effect")
 
 
 # Check the extrapolation statement: dtheta/dt = p + a - k*theta
@@ -82,10 +88,10 @@ lead = lambda t: 6.31 + 0.2 * t / 100 - 0.55 * t * t / 1e5
 for t, p in [(-80, 6.11), (-190, 5.73), (-210, 5.65)]:
     near(lead(t), p, 0.006, f"lead formula at {t}")
 near(lead(-273), 5.35, 0.006, "lead formula carried to -273")
-mean = sum(lead(-77 + 77 * (i + 0.5) / 100000) for i in range(100000)) / 100000
-near(mean - lead(-38.5), -0.0027, 0.0001, "lead: mean 0..-77 minus midpoint")
+mean = sum(lead(-117 + 77 * (i + 0.5) / 100000) for i in range(100000)) / 100000
+near(mean - lead(-78.5), -0.0027, 0.0001, "lead: mean -40..-117 minus midpoint")
 near(-1.1e-5 * 77 ** 2 / 24, -0.0027, 0.0001, "lemma C'' dT^2/24")
-near(0.0027 / lead(-38.5) * 100, 0.044, 0.003, "percent")
+near(0.0027 / lead(-78.5) * 100, 0.044, 0.003, "percent")
 near(1.1e-5 * 1.195 ** 2 / 24, 6.5e-7, 0.2e-7, "lemma, lead run step")
 ag = {-80: 5.75, -90: 5.70, -100: 5.65, -110: 5.59, -120: 5.52, -130: 5.45, -140: 5.35,
       -150: 5.24, -160: 5.10, -170: 4.93, -180: 4.71, -190: 4.40, -200: 4.05, -210: 3.70}
@@ -94,7 +100,7 @@ mag = (sum(ag[k] for k in keys) - (ag[keys[0]] + ag[keys[-1]]) / 2) / (len(keys)
 mid = (ag[-130] + ag[-140]) / 2
 near(mag, 5.30, 0.005, "silver: mean -80..-190 (trapezoid)")
 near(mid, 5.40, 0.001, "silver: value at -135")
-near((mid - mag) / mid * 100, 1.8, 0.1, "silver: difference, percent")
+near((mid / mag - 1) * 100, 1.9, 0.05, "silver: value at -135 above the mean, percent")
 near((mag / ag[-190] - 1) * 100, 20.5, 0.3, "silver: mean above value at -190, percent")
 d2 = (ag[-180] - 2 * ag[-190] + ag[-200]) / 100
 near(abs(d2) * 1.2 ** 2 / 24, 2.4e-5, 0.1e-5, "silver: lemma for a 1.2 degree step at -190")

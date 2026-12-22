@@ -114,9 +114,24 @@ near("minus 893", 1068 - 893, 175, 1e-9)
 near("minus 871", 1068 - 871, 197, 1e-9)
 
 # What the test tests
-near("vol% with Q = 28020", 100 * x_th(1273, Q=28020), 0.0015, 0.03)
-near("factor below Jost", 0.0032 / (100 * x_th(1273, Q=28020)), 2, 0.1)
-near("factor below Haber", 0.0048 / (100 * x_th(1273, Q=28020)), 3, 0.1)
+R = 1.985
+# (38.247): ln K' = -Q'/(R T) + 3.5 ln T + const, so the heat at T is Q' + 3.5 R T
+qs, rs, ts = sp.symbols("q r t", positive=True)
+heat = sp.simplify(rs * ts**2 * sp.diff(-qs / (rs * ts) + sp.Rational(7, 2) * sp.log(ts), ts))
+assert sp.simplify(heat - qs - sp.Rational(7, 2) * rs * ts) == 0
+near("middle of 685..1040 C, K", (685 + 1040) / 2 + 273, 1136, 5e-4)
+near("heat of (38.247) at 1136 K", 24000 + 3.5 * R * 1136, 31900, 1e-3)
+Qm = 28020 - 3.5 * R * 1136
+near("Q' that gives 28020 at 1136 K", Qm, 20100, 2e-3)
+v = 100 * x_th(1273, Q=Qm)
+near("vol% with that Q'", v, 0.0003, 0.08)
+near("factor below the printed constants", x_th(1273) / x_th(1273, Q=Qm), 2.15, 2e-3)
+near("factor below Jost", 0.0032 / v, 10, 0.01)
+near("factor below Haber", 0.0048 / v, 15, 0.01)
+v1 = 100 * x_th(1273, Q=Qm, SC=0.89)
+near("vol% first list, that Q'", v1, 0.0023, 0.02)
+near("factor below Haber, first list", 0.0048 / v1, 2, 0.05)
+near("21.98 / 4.571", 21.98 / 4.571, 4.81, 1e-3)
 near("one tenth in C_NH3", x_th(1273, SC=S - 0.2) / x_th(1273), 1.26, 0.002)
 S1 = 1.40 + 3 * 1.23 - 2 * 2.10
 near("sum nu C, first list", S1, 0.89, 1e-9)

@@ -108,14 +108,17 @@ rows = [(83, .0854, .0843, .0011, .0019), (93, .0925, .0915, .0010, .0021), (138
 for T, c2, c1, diff, formula in rows:
     assert abs(c2 - c1 - diff) < 5e-5, T
     assert abs(2.30e-5 * T - formula) < 6e-5, T
-ratios = [r[3] / r[4] for r in rows]
-near("lowest ratio", min(ratios), 0.48, 1e-2)
-near("highest ratio", max(ratios), 1.69, 1e-2)
+# the ratios of the text are computed after review, at the end, from the unrounded formula
 near("83 K difference / heat", 0.0011 / 0.0854, 0.013, 2e-2)
 near("1 percent error / difference", 0.000854 / 0.0011, 0.78, 1e-2)
 
 # Drawing: zeros of A = U0 - b1 T^2 + B T
 for Bd, want in ((-0.002, 293), (0.0, 369.5), (0.002, 466)):
     near("zero of A", (Bd + sqrt(Bd**2 + 4 * b1 * U0s)) / (2 * b1), want, 2e-3)
+
+# After review: ratios from the formula before rounding
+full = [r[3] / (2.30e-5 * r[0]) for r in rows]
+near("lowest ratio, formula unrounded", min(full), 0.47, 1e-2)
+near("highest ratio, formula unrounded", max(full), 1.70, 1e-2)
 
 print("PASS")

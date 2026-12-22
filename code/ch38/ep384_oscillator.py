@@ -143,4 +143,12 @@ near("exercise u", solve(lambda w: A * g(w) - 1.146, 1, 20), 4.798, 0.001)
 near("exercise g at 4.7", g(4.7), 0.2046, 0.001)
 near("exercise g at 4.8", g(4.8), 0.1928, 0.001)
 near("exercise theta", 4.798 * 262.4, 1259, 0.001)
+# After review: rigid pairs, and the temperatures of the table of twelve points
+near("rigid pairs: 5 coordinates and 5 momenta per 2 atoms, heat in R", (10 / 2) / 2, 2.5, 1e-9)
+near("as a share of 6N", (10 / 2) / 6, 5 / 6, 1e-9)
+MID = [-50.5, -10.6, 10.7, 33.4, 58.3, 85.5, 140.0, 206.1, 247.0, 606.7, 806.7, 985.0]
+off = [round(t - (m + 273), 1) for (t, _, _), m in zip(D, MID)]
+print("table T minus midpoint+273:", off)
+assert [(D[i][0], abs(o)) for i, o in enumerate(off) if o] == [(222.4, 0.1), (479.2, 0.1)]
+
 print("PASS")

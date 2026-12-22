@@ -7,15 +7,16 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | Symbols | Meaning in this section |
 |---|---|
 | $t$ | Temperature in degrees Celsius; Weber's $T$ |
-| $T$ | Absolute temperature where stated, as in (38.5) and (38.6); Weber's temperature in degrees Celsius where the print is followed |
+| $T$ | Absolute temperature, as in (38.5) and (38.6) |
 | $G$; $W$ | Mass of the substance (g); heat (the heat that warms 1 g of water by 1 degree) |
 | $N$, $N_0$ | Displacement of the mercury thread (scale divisions); divisions for one unit of heat. $N$ is not a number of atoms here |
 | $C_{0-t}$; $\gamma(t)$ | Mean specific heat of one gram between 0 and $t$; true specific heat of one gram (cal/(g deg)). $12\gamma$ is the heat of one gram-atom of carbon |
 | $H(t)$, $s$ | Heat that one gram takes from 0 to $t$ (cal/g); variable of integration |
 | $t_1$, $t_2$, $m$, $d$, $\xi$ | Ends, midpoint and width of an interval of temperature, and a point inside it (degrees) |
-| $Q$; $\Delta\tau$, $\tau$ | Water equivalent of a water calorimeter (g); its corrected rise of temperature and its end temperature (degrees). $p$ and $k$ as indices mean platinum and carbon |
+| $Q$; $\Delta\tau$, $\tau$ | Water equivalent of a water calorimeter (g); its corrected rise of temperature and its end temperature (degrees). $p$ and $k$ as indices mean platinum and carbon; $C_{\tau-t}$ is the mean specific heat of carbon between $t$ and $\tau$ (cal/(g deg)) |
 | $r$ | Relative error of a heat (number) |
-| $A$, $B$, $q$, $h$ | Constants of Weber's formula: $A$ and $B$ in cal/(g deg), $h$ in 1/deg, $q$ a number. $h$ is not Planck's constant |
+| $A$, $B$, $q$, $h$ | Constants of Weber's formula: $A$ and $B$ in cal/(g deg), $q$ and $h$ in 1/deg. $h$ is not Planck's constant |
+| $t_0$ | Temperature above which the specific heat of an element is nearly constant (degrees Celsius), in Weber's proposed law |
 
 ### §38.2
 
@@ -49,12 +50,13 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $T$ | Absolute temperature (K); in the memoir $T=t+273$ |
 | $c_i$, $p_i$ | Concentration (per liter) and partial pressure (atm) of gas $i$ |
 | $\nu_i$ | Number of gas $i$ in the reaction, **positive on the left**. §38.5 counts with the opposite sign inside one proof |
+| $p_i'$, $\nu_i'$ | In (38.122), partial pressure and number of a gas on the right side; $\nu_i'$ is the positive number of the chemical equation |
 | $K$, $K'$, $K_c$ | Constants of the mass-action law. The memoir's $K$ (concentrations) and $K'$ (pressures) are left side over right side, the inverse of the modern direction |
 | $Q$, $Q'$, $Q_0$ | Heat given out by the gas reaction at constant volume, at constant pressure, at $T=0$ (cal). $\Delta U$ is the increase of internal energy, $-Q$ |
 | $\alpha$, $\beta_1$; $\alpha_0$, $\beta_{10}$ | Heat of one mole of a gas at constant volume, $\alpha+2\beta_1T$ (cal per degree); the same for the condensed body |
-| $a$, $b$ | $\sum\nu\alpha_0$, $\sum\nu\beta_0$; also constants of a vapor pressure curve where said |
+| $a$, $b$ | $\sum\nu\alpha_0$, $\sum\nu\beta_{10}$; also constants of a vapor pressure curve where said |
 | $A$, $U$ | Greatest work and heat given out by the condensed reaction (cal) |
-| $\mu_i$, $\mu_i^\circ$, $F$ | Chemical potential, its value in the standard state, free energy (cal) |
+| $\mu_i$, $\mu_i^\circ$, $F$ | Chemical potential, its value in the standard state, free energy (cal); $F$ is also the free energy per gram-molecule of a condensed body and, with a cell, the charge of one gram-equivalent |
 | $J$, $i$, $C_i$ | Constants of integration. $C_i$ is the chemical constant of gas $i$, not a heat capacity |
 | $\xi$; $\lambda$ | Concentration of saturated vapor; heat of evaporation (cal per gram-molecule) |
 | $R$, $R_g$ | 1.985 cal per degree; gas constant in liter-atmospheres |
@@ -63,6 +65,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $E$ | Voltage of a cell (volt). Not an energy here |
 | $n$, $y$ | A count in the sums; a fraction dissociated, where defined |
 | $\varepsilon$ | The memoir's letter for the voltage of a cell |
+| $C_p$, $T_0$, $\lambda'$ | Heat of a gas at constant pressure; boiling point, or in part 8 the temperature of the heats; heat of evaporation at the boiling point |
 
 ### §38.4
 
@@ -71,13 +74,14 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $\nu$; $\theta$; $u$; $x$ | Frequency (1/s); $h\nu/k$ (K); $\theta/T$; $T/\theta$, the print's $x=T/(\beta\nu)$ |
 | $C$, $c$, $3R$ | Heat of one gram-atom (cal/(K g-atom)); $3R=5.94$ with the paper's $R$ |
 | $\beta$, $h$, $k$, $c_0$, $\lambda$ | $h/k$ (s K); constants of Chapter 34; speed of light, which the print writes L; wavelength (µm) |
-| $\omega(E)$, $E$, $\varepsilon$ | Weight of the energy $E$; energy of one oscillator (erg); $\varepsilon=h\nu$ |
+| $\omega(E)$, $E$, $\varepsilon$ | Weight of the energy $E$; energy of one oscillator, in the proof of (38.181) of one gram-atom (erg); $\varepsilon=h\nu$ |
 | $a$, $\alpha$ | $a=\alpha/k$ (K), for the width $\alpha$ of a band of energies (erg) |
-| $N$, $E_0$, $U$ | Atoms in one gram-atom; a constant energy; the internal energy (erg) |
+| $N$, $E_0$, $U$ | Atoms in one gram-atom; a constant energy; mean energy of one oscillator, the letter of (36.301) (erg) |
 | $g(u)$, $\mu$, $J(\mu)$ | $u^2e^u/(e^u-1)^2$; $\mu=1/kT$; an integral over the weights |
-| $Q(z)$, $n$, $m$, $z$ | A quadratic energy of $n$ coordinates and momenta $z$; the degree of a potential. In another part $n$ is a whole number |
+| $Q(z)$, $n$, $m$, $z$ | A quadratic energy of $n$ coordinates and momenta $z$; the degree of a potential. In other parts $n$ is a whole number or the number of atoms in a molecule |
 | $s$, $t$, $w$ | $s=u/2$ in one proof; temperature in degrees Celsius; variable of an integral |
 | $C_{0-t}$, $\gamma$ | Weber's mean and true specific heats of one gram (cal/(g K)) |
+| $A$; $\lambda$ | Total weight of a band; in one theorem $\lambda$ is also a scale factor |
 
 ### §38.5
 
@@ -89,9 +93,9 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $K_p$, $K'$ | $p_{\rm NH_3}/(p_{\rm N_2}^{1/2}p_{\rm H_2}^{3/2})$ (1/atm), for one molecule of ammonia, products over reactants. $K'=1/K_p^2$ (atm²), the memoir's direction |
 | $\kappa$ | $3\sqrt3/16=0.3248$, a number. It is not a compressibility here |
 | $T$, $t$ | Absolute temperature; degrees Celsius, $T=t+273$ |
-| $\xi$, $n_j$, $n$, $\mu_j$, $G$ | Extent of reaction; amounts in molecules; chemical potential; free energy at fixed $T$ and $P$ |
+| $\xi$, $n_j$, $n$, $\mu_j$, $G$ | Extent of reaction; amounts in gram-molecules; chemical potential; free energy at fixed $T$ and $P$ |
 | $\nu_j$ | $(-1,-3,+2)$ in one proof, products positive; in (38.247) and the line before it, the numbers of (38.121), positive on the left |
-| $Q'$, $C_{\rm N_2}$, $C_{\rm H_2}$, $C_{\rm NH_3}$ | Heat given out by the reaction for two molecules of ammonia (cal); chemical constants of the memoir |
+| $Q'$, $C_{\rm N_2}$, $C_{\rm H_2}$, $C_{\rm NH_3}$ | Constant of (38.121) (cal for 2 gram-molecules of ammonia), so that the heat of the formula at $T$ is $Q'+3.5RT$; chemical constants of the memoir |
 | $\delta$ | A change of the sum of the constants |
 
 ### §38.6
@@ -105,7 +109,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $w_0$, $n$ | Heat capacity of vessel, wire and insulation (cal/deg); gram-atoms of the substance |
 | $\theta$ | In the part on the leak: temperature of the calorimeter counted from the start of heating (deg). It is not $h\nu/k$ here |
 | $K$, $P$, $p$ | Heat capacity of the whole calorimeter (cal/deg); electrical power (cal/s); $p=P/K$ |
-| $a$, $k$, $b$, $x$, $X$, $R$ | Constants of the leak (deg/s, 1/s); drift at the end; $x=k\tau$; extrapolated rise; $R=p\tau$, not the gas constant |
+| $a$, $k$, $b$, $x$, $X$, $R$ | Constants of the leak (deg/s, 1/s); drift at the end; $x=k\tau$; extrapolated rise; $R=p\tau$ in the part on the leak; elsewhere $R$ is the gas constant |
 | $s$, $\delta$, $S$, $F$ | A constant entropy in one remark; a coefficient of $T^4$; entropy and free energy |
 | $\beta$, $\gamma$ | Coefficients of a power series in $T$ |
 | $U$, $A$, $b_n$, $B$, $n$ | Heat given out at constant volume and greatest work (cal); coefficients of $dU/dT$; constant in $dA/dT$; in a series $n$ is an index |
@@ -128,6 +132,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $C$ | A pure number in (38.369); Madelung's $C$ in (38.368) is a fitted factor |
 | $\lambda$, $c_0$ | Wavelength (cm, printed in µm); speed of light |
 | $\delta$, $y$, $T$ | Error term in (38.364) (K); $y=\theta/(2T)$; absolute temperature |
+| $E$, $F$ | Energy of one swing (erg); force on the atom (dyn) |
 
 ### §38.8
 
@@ -150,7 +155,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $a$, $m$, $A$, $A_n$, $\alpha_n$ | Force constant (dyn/cm); mass of an atom; amplitudes (cm); phase |
 | $\Delta$, $\eta_n$, $\bar E$ | Energy handed over in half a period (erg); mean energy of the atom |
 | $\nu$, $\nu_0$, $\theta$, $\beta$, $g(u)$ | Frequencies (1/s); $h\nu/k$; $h/k$; $u^2e^u/(e^u-1)^2$ |
-| $C$, $R$ | Heat of one gram-atom (cal/(g-atom K)); 1.985. In (38.488) and (38.499) $C$ is a pure number, as in the print |
+| $C$, $R$ | Heat of one gram-atom (cal/(g-atom K)); 1.985, or $8.31\cdot10^7$ erg per degree where that number is written. In (38.488) and (38.499) $C$ is a pure number, as in the print |
 | $v$, $M$, $\rho$, $\kappa$, $N$ | Volume of one gram-atom, atomic weight, density, compressibility, atoms in one gram-atom |
 | $\varphi(x)$, $\mu$, $\tau$ | Share of time at the frequency $x\nu_0$, with total $\mu=1$; $\tau=T/(\beta\nu_0)$. In a quoted formula of the print $\tau$ is a specific heat |
 | $s$, $c$, $K_s$, $\delta$, $y$ | Exponent and factor of the slow end of $\varphi$; an integral; a small bound; variable of integration |
@@ -158,6 +163,10 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $T$, $A$, $U$, $\Delta C$, $\Delta S$, $S(0)$ | Absolute temperature; work and heat of a reaction as in §38.2; differences of heat capacities and entropies; limit of the entropy (cal/K) |
 | $n$, $t$, $z$ | A whole number (neighbor, or order of a derivative); time; variable of a function |
 | $q$, $w$, $U_b$, $E$ | $e^{-h\nu/kT}$; number of lowest states of a molecule; energy content of a body; energy |
+| $T_s$ | Melting temperature (K) |
+| $S$, $S_1$, $T_1$ | Entropy of a body, of one oscillator (erg/K or cal/K); upper temperature of one integral (K) |
+| $x_1$; $\Gamma$, $\zeta$ | Lowest frequency of a distribution, in units of $\nu_0$; gamma function and zeta function |
+| $Q'$ | Constant of the ammonia formula (38.247), §38.5 (cal for 2 gram-molecules of ammonia) |
 
 ### Problems and solutions
 
@@ -171,13 +180,13 @@ A letter can change its meaning from one section to another. Subscripts name a p
 
 ## Not found
 
-- **Einstein to Laub, 16 March 1910.** The letter was read only in the machine text of a printing of 1984. The two short expressions that §38.6 quotes were not compared with a page.
+- **Einstein to Laub, 16 March 1910.** The letter was read only in the machine text of a printing of 1984. Section 38.6 paraphrases it and quotes no words of it.
 - **Nernst to Schuster, March 1910.** Only an English wording, printed in a later article, was read. The letter was not opened.
 - **H. F. Weber's life.** The article of the *Historisches Lexikon der Schweiz* was seen only as an excerpt (§38.1).
 - **The first print of the two-term formula (38.421).** Which print came first is not settled. Nernst's article in volume 17 of the *Zeitschrift für Elektrochemie*, 1911, was not opened.
 - **The ammonia dispute.** Four journal papers were read only in machine text, in whole or in part: the lecture with Jost's report and the discussion (1907), the two articles of Haber and Le Rossignol (1907, 1908) and Jost's reply (1908). Their content is given in paraphrase. Haber and van Oordt's article of 1905 was also read in part in machine text. Nernst's letter of autumn 1906 was not seen.
 - **Later theory.** The papers of Debye (1912) and of Born and von Kármán (1912) were not opened.
-- **Other papers named and not opened.** Eucken's measurement of 1911 (§38.9), and the three derivations of Nernst (1910), Jüttner and Sackur (1911) that a note of a paper names (§38.9).
+- **Other works named in the chapter and not opened.** Regnault, Bunsen's text and Pouillet (§38.1); Roscoe's textbook (§38.4); Le Chatelier (1888), Richards (1902), van 't Hoff (1904), Behn (1900) and Nernst's textbook (§38.2, §38.6); the original publications of the observations in the memoir of 1905 and Haber's book of 1905 (§38.3); Drude (1904) and Planck's lectures of 1906 (§38.4); the older accounts of Haber that Johnson lists, the works of Stoltzenberg and Zott that Johnson reports, and Haber's letter, seen only through Johnson (§38.5); Gaede (1902) (§38.6); Lindemann's thesis, the paper of Magnus and Lindemann (1910), Sutherland's earlier papers and Madelung's notes in the *Göttinger Nachrichten* (§38.7); the observers' own papers on diamond (§38.8); Eucken's measurement of 1911 and the three derivations of Nernst (1910), Jüttner and Sackur (1911) that a note of a paper names (§38.9). Planck's lecture of 16 December 1911 was read only in machine text (§38.9).
 
 ## Problems
 
@@ -189,7 +198,7 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 **Problem 38.3. A printed temperature (§38.3).** The memoir's equation for ammonia is $\log(0.325/x)=-2625/T+1.75\log T+1.3$, (38.147), with logarithms to base 10 and $x$ the partial pressure of ammonia in atmospheres. Find the temperature at which $x=1.2\times10^{-4}$. Compare it with the printed 893 K, and find the value of $x$ that the equation gives at 893 K.
 
-**Problem 38.4. One point of Weber (§38.4).** The heat of one gram-atom is $C=3R\,g(\theta/T)$ with $g(u)=u^2e^u/(e^u-1)^2$ and $3R=5.94$. At 262.4 K the heat of diamond is 1.146 calories. (a) Show that $g$ falls with $u$. (b) Find the value of $\theta$ that this one point asks for, and compare it with 1325 K, which §38.4 computes from another point.
+**Problem 38.4. One point of Weber (§38.4).** The heat of one gram-atom is $C=3R\,g(\theta/T)$ with $g(u)=u^2e^u/(e^u-1)^2$ and $3R=5.94$. At 262.4 K the heat of diamond is 1.146 calories. (a) Show that $g$ falls with $u$. (b) Find the value of $\theta$ that this one point asks for, and compare it with 1325 K, which §38.4 computes from the paper's wavelength of 11,0 µm.
 
 **Problem 38.5. Ammonia under pressure (§38.5).** For a mixture of nitrogen and hydrogen in the ratio 1 to 3, taken as ideal gases, the fraction $y$ of ammonia at equilibrium satisfies $y/(1-y)^2=\kappa K_pP$, (38.242), with $\kappa=3\sqrt3/16$ and $P$ the total pressure. For small $y$ it becomes $y\approx\kappa K_pP$, (38.243). Take $K_p=1.48\times10^{-4}$ per atmosphere at 1000° and $6.8\times10^{-4}$ per atmosphere at 700°. Find $y$ at 1000° and 30 atmospheres and at 700° and 200 atmospheres, with each of the two formulas. How large is the error of the short formula at 1000°?
 
@@ -205,7 +214,7 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 **Solution 38.1.** (a) $d=80.4$ degrees, and $(32.41-14.576)/80.4=0.22182$ cal/(g deg). It belongs near the midpoint, 140.0 degrees. (b) The formula of 1872 has $\gamma''=-0.00000072$ everywhere. By (38.2) the quotient equals $\gamma(140)+\gamma''d^2/24=\gamma(140)-0.000194$. So $\gamma(140)=0.22201$, and the difference is 0.087 percent of the quotient. Since $\gamma''$ is constant for a quadratic, the term is exact under the assumption. (c) By (38.2) the difference is at most $Md^2/24$. A difference of 1 percent, 0.0022, needs $M\ge0.0022\cdot24/6464=0.0000082$ per degree squared, about 11 times the curvature of 1872. This is a condition that is necessary for such an error. It is not a measurement of the curvature.
 
-**Solution 38.2.** (a) The difference $w=A_1-A_2$ satisfies $w=T\,dw/dT$. So $d(w/T)/dT=(T\,dw/dT-w)/T^2=0$, and by the mean value theorem $w/T$ is constant on the interval. It is zero at $T_1$. Hence $w=0$ everywhere. (b) One: the value of $A$ at one temperature of the interval, with $U$ known from there to the temperature wanted. The hypothesis does without this measurement, for every reaction between pure solid or liquid bodies. (c) With $a=b=0$ and $U_0=q$, (38.68) gives $A=q+BT$. The condition $A(T_{\rm tr})=0$ gives $B=-q/T_{\rm tr}$, so $A=q\,(T_{\rm tr}-T)/T_{\rm tr}$, which is (29.241). The hypothesis would give $B=0$. Then $A=q$ never vanishes. So a constant $q$ cannot hold down to $T=0$ together with both a transition point and the hypothesis.
+**Solution 38.2.** (a) The difference $w=A_1-A_2$ satisfies $w=T\,dw/dT$. So $d(w/T)/dT=(T\,dw/dT-w)/T^2=0$, and by the mean value theorem $w/T$ is constant on the interval. It is zero at $T_1$. Hence $w=0$ everywhere. (b) One: the value of $A$ at one temperature of the interval, with $U$ known from there to the temperature wanted. The hypothesis does without this measurement, for every reaction between pure solid or liquid bodies. (c) With $a=b=0$ and $U_0=q$, (38.68) gives $A=q+BT$. The condition $A(T_{\rm tr})=0$ gives $B=-q/T_{\rm tr}$, so $A=q\,(T_{\rm tr}-T)/T_{\rm tr}$, which is (29.241). The hypothesis would give $B=0$. Then $A=q$, which for $q\ne0$ never vanishes. So a constant $q$ other than zero cannot hold down to $T=0$ together with both a transition point and the hypothesis.
 
 **Solution 38.3.** $\log(0.325/1.2\times10^{-4})=\log 2708=3.4327$. So one needs the root of $f(T)=1.75\log T+1.3-2625/T-3.4327$. The function rises with $T$, so there is one root. At 850 K, $f=-0.0945$; at 900 K, $f=+0.1206$; at 871 K, $f=-0.0014$; at 872 K, $f=+0.0029$. So $T=871.3$ K. The memoir prints 893 K, 22 K higher. At 893 K the equation gives $\log(0.325/x)=3.5245$, so $x=0.97\times10^{-4}$.
 
