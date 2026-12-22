@@ -4,6 +4,11 @@ Chapter 34 closed with the question whether the laws of heat can be derived for 
 
 In June 1902 the *Annalen der Physik* in Leipzig received a paper from Bern. Its author, Albert Einstein, opened with a gap in the theory of heat: “So gross die Errungenschaften der kinetischen Theorie der Wärme auf dem Gebiete der Gastheorie gewesen sind, so ist doch bis jetzt die Mechanik nicht im stande gewesen, eine hinreichende Grundlage für die allgemeine Wärmetheorie zu liefern”. In this book's translation: “Great as the achievements of the kinetic theory of heat have been in the field of gas theory, mechanics has not yet been able to supply a sufficient foundation for the general theory of heat”. The purpose of the paper was “diese Lücke auszufüllen”, to fill this gap.[^350-1]
 
+
+<figure id="fig35-1" class="fig gallery">
+<a href="img/leipzig-university-mendebrunnen.jpg"><img src="img/leipzig-university-mendebrunnen.jpg" alt="Leipzig, where the Annalen were published: the University and the Mende fountain. Photochrom of about 1890 to 1900. The photographer is not named; the print carries no explicit mark of the public domain." width="1500" height="1131"></a>
+<figcaption><strong>Fig. 35.1.</strong> Leipzig, where the <em>Annalen</em> were published: the University and the Mende fountain. Photochrom of about 1890 to 1900. The photographer is not named; the print carries no explicit mark of the public domain. <a href="https://www.loc.gov/pictures/item/2002720592/">Library of Congress</a></figcaption>
+</figure>
 Three months before, in March 1902, a book on the same subject had been published in New York. Its author was Josiah Willard Gibbs of New Haven, and its title was *Elementary Principles in Statistical Mechanics*. The preface says of the laws that the book sets out: “The laws of statistical mechanics apply to conservative systems of any number of degrees of freedom, and are exact.”[^350-2] A gas is one such system. A solid body is another, and so is a single pendulum.
 
 > **Question.** Can the laws of heat be derived for any mechanical system, not only for a gas?
@@ -48,9 +53,9 @@ Five words need care. An **ensemble** is a set of very many systems of one kind 
 
 ### Situation
 
-<figure id="fig35-1" class="fig gallery">
+<figure id="fig35-2" class="fig gallery">
 <a href="img/yale-phelps-hall-1901.jpg"><img src="img/yale-phelps-hall-1901.jpg" alt="Yale College, Phelps Hall and the Lyceum. Detroit Photographic Co., 1901." width="1500" height="1166"></a>
-<figcaption><strong>Fig. 35.1.</strong> Yale College, Phelps Hall and the Lyceum. Detroit Photographic Co., 1901. <a href="https://commons.wikimedia.org/wiki/File:Phelps_Hall_and_Lyceum,_Yale_College,_New_Haven,_Connecticut,_1901.jpg">Wikimedia Commons</a></figcaption>
+<figcaption><strong>Fig. 35.2.</strong> Yale College, Phelps Hall and the Lyceum. Detroit Photographic Co., 1901. <a href="https://commons.wikimedia.org/wiki/File:Phelps_Hall_and_Lyceum,_Yale_College,_New_Haven,_Connecticut,_1901.jpg">Wikimedia Commons</a></figcaption>
 </figure>
 
 In 1884 the *Proceedings* of the American Association for the Advancement of Science printed, in vol. 33, an abstract by J. Willard Gibbs of New Haven with the title “On the fundamental formula of statistical mechanics, with applications to astronomy and thermodynamics”. The abstract supposes “a great number of systems” of material points, identical in character but different in configuration and velocities, in which the forces are determined by the configuration alone. It writes $L\,dx_1\,dy_1\cdots d\dot x_1\,d\dot y_1\cdots$ for the number of systems whose coordinates and velocities lie in given small intervals, and it states how $L$ changes with the time at fixed $x$ and $\dot x$:[^351-1]
@@ -75,9 +80,9 @@ What the preface claims for the method is generality. The laws of statistical me
 
 #### 1. Systems, phases, ensemble
 
-<figure id="fig35-2" class="fig gallery">
+<figure id="fig35-3" class="fig gallery">
 <a href="img/yale-old-library.jpg"><img src="img/yale-old-library.jpg" alt="Yale College, the Old Library. Printed card of the Detroit Photographic Co., 1901." width="1500" height="1016"></a>
-<figcaption><strong>Fig. 35.2.</strong> Yale College, the Old Library. Printed card of the Detroit Photographic Co., 1901. <a href="https://commons.wikimedia.org/wiki/File:Old_Library,_Yale_Coll.,_New_Haven,_Conn_(NYPL_b12647398-62442).tiff">Wikimedia Commons</a></figcaption>
+<figcaption><strong>Fig. 35.3.</strong> Yale College, the Old Library. Printed card of the Detroit Photographic Co., 1901. <a href="https://commons.wikimedia.org/wiki/File:Old_Library,_Yale_Coll.,_New_Haven,_Conn_(NYPL_b12647398-62442).tiff">Wikimedia Commons</a></figcaption>
 </figure>
 
 A system has $n$ degrees of freedom. Its configuration is given by $n$ coordinates $q_1,\dots,q_n$, and its motion at one instant by the $n$ momenta $p_1,\dots,p_n$. The set of the $2n$ numbers is the *phase* of the system, written here $z=(q,p)$. Gibbs then changes the object of study: “Let us imagine a great number of independent systems, identical in nature, but differing in phase, that is, in their condition with respect to configuration and velocity.” Such a set of systems is an *ensemble*.[^351-7]
@@ -160,9 +165,9 @@ Boltzmann had stated the invariance of the density for zero divergence in 1871 (
 
 #### 7. The volume does not depend on the coordinates chosen
 
-<figure id="fig35-3" class="fig gallery">
+<figure id="fig35-4" class="fig gallery">
 <a href="img/yale-vanderbilt-hall-1901.jpg"><img src="img/yale-vanderbilt-hall-1901.jpg" alt="New Haven, Vanderbilt Hall, about 1901. The photograph is attributed to William Henry Jackson." width="1500" height="1169"></a>
-<figcaption><strong>Fig. 35.3.</strong> New Haven, Vanderbilt Hall, about 1901. The photograph is attributed to William Henry Jackson. <a href="https://commons.wikimedia.org/wiki/File:Vanderbilt_Hall,_Yale_College,_New_Haven,_Conn.jpg">Wikimedia Commons</a></figcaption>
+<figcaption><strong>Fig. 35.4.</strong> New Haven, Vanderbilt Hall, about 1901. The photograph is attributed to William Henry Jackson. <a href="https://commons.wikimedia.org/wiki/File:Vanderbilt_Hall,_Yale_College,_New_Haven,_Conn.jpg">Wikimedia Commons</a></figcaption>
 </figure>
 
 The coordinates of a system can be chosen in many ways: a point in a plane can be given by rectangular or by polar coordinates. A density that is defined with one choice should not change its meaning with another. Gibbs shows on pp. 11–13 that extension-in-phase is the same for every choice:[^351-15]
@@ -183,9 +188,9 @@ Then $\int P\,dz$ over a region is the probability that a system of the ensemble
 
 #### 9. When the density stays at each phase
 
-<figure id="fig35-4" class="fig gallery">
+<figure id="fig35-5" class="fig gallery">
 <a href="img/yale-alumni-hall-1901.jpg"><img src="img/yale-alumni-hall-1901.jpg" alt="Yale, Alumni Hall, about 1901. The photograph is attributed to William Henry Jackson." width="1024" height="792"></a>
-<figcaption><strong>Fig. 35.4.</strong> Yale, Alumni Hall, about 1901. The photograph is attributed to William Henry Jackson. <a href="https://commons.wikimedia.org/wiki/File:Alumni_Hall_(Yale_University,_New_Haven,_CT).jpg">Wikimedia Commons</a></figcaption>
+<figcaption><strong>Fig. 35.5.</strong> Yale, Alumni Hall, about 1901. The photograph is attributed to William Henry Jackson. <a href="https://commons.wikimedia.org/wiki/File:Alumni_Hall_(Yale_University,_New_Haven,_CT).jpg">Wikimedia Commons</a></figcaption>
 </figure>
 
 Equation (35.1) speaks of an observer who moves. An observer who stays at one phase sees $\partial D/\partial t$. A distribution for which $\partial D/\partial t=0$ at each phase is said by Gibbs to be in *statistical equilibrium*; this book calls it steady. By (35.5) a differentiable density is steady exactly if $D$ keeps its value along each motion through each phase.[^351-17]
@@ -226,15 +231,15 @@ Conservation of volume is not conservation of shape. Take the pendulum with unit
 Without friction the area stays and the boundary becomes 3.6 times as long by $t=20$. The motions of longer period fall behind those of shorter period, by 0.32 of a turn between the extremes at $t=20$, and the box is drawn out into a band. With a force $0.5\cos1.3t$ added, which changes with the time, the area at $t=5$ is again 0.2500, while the boundary has the length 5.41.
 
 
-<figure id="fig35-5" class="fig drawn">
+<figure id="fig35-6" class="fig drawn">
 <a href="fig/pendulum-cell.svg"><img src="fig/pendulum-cell.svg" alt="Four panels of the angle and momentum plane at times 0, 5, 10 and 20. A small square becomes a long curved band between two closed curves of constant energy." width="600" height="575"></a>
-<figcaption><strong>Fig. 35.5.</strong> Modern reconstruction. A box of phases of the pendulum: the area stays 0.25, and the boundary grows from 2.00 to 7.11. </figcaption>
+<figcaption><strong>Fig. 35.6.</strong> Modern reconstruction. A box of phases of the pendulum: the area stays 0.25, and the boundary grows from 2.00 to 7.11. </figcaption>
 </figure>
 ### Consequence
 
-<figure id="fig35-6" class="fig gallery">
+<figure id="fig35-7" class="fig gallery">
 <a href="img/gibbs-1902-title.jpg"><img src="img/gibbs-1902-title.jpg" alt="The title page of Gibbs’s Elementary Principles in Statistical Mechanics, 1902." width="861" height="1500"></a>
-<figcaption><strong>Fig. 35.6.</strong> The title page of Gibbs’s <em>Elementary Principles in Statistical Mechanics</em>, 1902. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n10">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.7.</strong> The title page of Gibbs’s <em>Elementary Principles in Statistical Mechanics</em>, 1902. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n10">Internet Archive</a></figcaption>
 </figure>
 
 The theorem is a statement about the equations of motion. It holds for one pendulum as for a gas, since no number of degrees of freedom is assumed large, and it needs no force-function. It was not new in its substance: Gibbs's own abstract of 1884 said so, and the preface of 1901 gave the first explicit treatment of many systems, “perhaps”, to Boltzmann.[^351-18] What the book does with it is to make the density of an ensemble the object of the whole theory. Probability can be carried from one time to another: a region of phases and the region that it becomes hold the same fraction of the systems.
@@ -271,9 +276,9 @@ Here $dz=dq_1\cdots dq_n\,dp_1\cdots dp_n$ is the element of what Gibbs calls ex
 
 #### 2. The choice
 
-<figure id="fig35-7" class="fig gallery">
+<figure id="fig35-8" class="fig gallery">
 <a href="img/gibbs-1902-p033-canonical.jpg"><img src="img/gibbs-1902-p033-canonical.jpg" alt="Page 33: the canonical distribution, “the most simple case conceivable”." width="861" height="1500"></a>
-<figcaption><strong>Fig. 35.7.</strong> Page 33: the canonical distribution, “the most simple case conceivable”. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n56">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.8.</strong> Page 33: the canonical distribution, “the most simple case conceivable”. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n56">Internet Archive</a></figcaption>
 </figure>
 
 The next sentences of p. 33 introduce the distribution. In the notation of this chapter it is the first of the three statements below; the second fixes its constant; the third is the equation of part 6. All three together, with their conditions, are
@@ -388,9 +393,9 @@ The average index with its sign reversed will turn out to stand for entropy, so 
 
 #### 6. The differential equation
 
-<figure id="fig35-8" class="fig gallery">
+<figure id="fig35-9" class="fig gallery">
 <a href="img/gibbs-1902-p043.jpg"><img src="img/gibbs-1902-p043.jpg" alt="Page 43: the differentiation that leads to the thermodynamic form, (105) to (107)." width="861" height="1500"></a>
-<figcaption><strong>Fig. 35.8.</strong> Page 43: the differentiation that leads to the thermodynamic form, (105) to (107). <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n66">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.9.</strong> Page 43: the differentiation that leads to the thermodynamic form, (105) to (107). <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n66">Internet Archive</a></figcaption>
 </figure>
 
 The averages of the canonical ensemble depend on $\Theta$ and on the external coordinates. Gibbs differentiates the equation for $\psi$,
@@ -434,9 +439,9 @@ $$
 No number of degrees of freedom was assumed to be large. The equation holds for $n=1$ as for $n=10^{24}$.
 
 
-<figure id="fig35-9" class="fig gallery">
+<figure id="fig35-10" class="fig gallery">
 <a href="img/gibbs-1902-p044.jpg"><img src="img/gibbs-1902-p044.jpg" alt="Page 44: the equation of the thermodynamic form, (108) to (116)." width="861" height="1500"></a>
-<figcaption><strong>Fig. 35.9.</strong> Page 44: the equation of the thermodynamic form, (108) to (116). <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n67">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.10.</strong> Page 44: the equation of the thermodynamic form, (108) to (116). <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n67">Internet Archive</a></figcaption>
 </figure>
 #### 7. Two systems worked by hand
 
@@ -486,9 +491,9 @@ The averaged equation by itself does not say this. A body on the table has one e
 
 #### 1. The mean square of the anomaly
 
-<figure id="fig35-10" class="fig gallery">
+<figure id="fig35-11" class="fig gallery">
 <a href="img/gibbs-1902-p072.jpg"><img src="img/gibbs-1902-p072.jpg" alt="Page 72: the average square of the anomaly of the energy, (205)." width="861" height="1500"></a>
-<figcaption><strong>Fig. 35.10.</strong> Page 72: the average square of the anomaly of the energy, (205). <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n95">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.11.</strong> Page 72: the average square of the anomaly of the energy, (205). <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n95">Internet Archive</a></figcaption>
 </figure>
 
 The statement, with its premises, is
@@ -576,9 +581,9 @@ $$\sqrt k\,\Theta\,p(\varepsilon)\;\longrightarrow\;\frac{e^{-x^2/2}}{\sqrt{2\pi
 The width in $x$ is fixed, so in the energy it is $\Theta\sqrt k$ while the mean is $\Theta k$. The share of systems within 10 percent of the mean is 0.093 for 3 squares, 0.30 for 30, 0.78 for 300 and 0.9999 for 3000 (computed here from (35.128)). The most common energy and the mean energy then differ by less than the width, and either may stand for the body.
 
 
-<figure id="fig35-11" class="fig drawn">
+<figure id="fig35-12" class="fig drawn">
 <a href="fig/energy-spread.svg"><img src="fig/energy-spread.svg" alt="Three curves of the density of energy divided by its mean, for 2, 20 and 200 squares. The curve for 2 falls from the left edge; the curve for 200 is a narrow peak at 1." width="600" height="525"></a>
-<figcaption><strong>Fig. 35.11.</strong> Modern reconstruction. The density in energy of the canonical ensemble for $n$ squares, the energy divided by its mean. </figcaption>
+<figcaption><strong>Fig. 35.12.</strong> Modern reconstruction. The density in energy of the canonical ensemble for $n$ squares, the energy divided by its mean. </figcaption>
 </figure>
 #### 6. The higher powers
 
@@ -621,9 +626,9 @@ The soft wall of §35.2 shows why. One particle has the potential energy $(q/a)^
 
 #### 9. Six degrees of freedom against five
 
-<figure id="fig35-12" class="fig gallery">
+<figure id="fig35-13" class="fig gallery">
 <a href="img/gibbs-1902-p-x.jpg"><img src="img/gibbs-1902-p-x.jpg" alt="Page x of the preface: the degrees of freedom of a diatomic gas." width="861" height="1500"></a>
-<figcaption><strong>Fig. 35.12.</strong> Page x of the preface: the degrees of freedom of a diatomic gas. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n015">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.13.</strong> Page x of the preface: the degrees of freedom of a diatomic gas. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n015">Internet Archive</a></figcaption>
 </figure>
 
 The formula (35.121) ties the spread to the heat capacity, and the heat capacity of a gas is measured. For a molecule treated as a set of squared terms the ensemble gives a definite value. If the energy of a molecule consists of $f$ squared terms, each has the mean $\Theta/2$, and the ratio of the specific heats at constant pressure and constant volume is $\gamma=1+2/f$, by (28.425).
@@ -664,9 +669,9 @@ The question of this section is whether the choice matters. A canonical ensemble
 
 #### 1. A part of a shell
 
-<figure id="fig35-13" class="fig gallery">
+<figure id="fig35-14" class="fig gallery">
 <a href="img/gibbs-1902-p115.jpg"><img src="img/gibbs-1902-p115.jpg" alt="Page 115: the opening of Chapter X, on systems that all have the same energy." width="861" height="1500"></a>
-<figcaption><strong>Fig. 35.13.</strong> Page 115: the opening of Chapter X, on systems that all have the same energy. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n138">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.14.</strong> Page 115: the opening of Chapter X, on systems that all have the same energy. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n138">Internet Archive</a></figcaption>
 </figure>
 
 Let a system consist of two parts. Its phase is $z=(z_1,z_2)$. The premises are these.
@@ -737,9 +742,9 @@ Compare it with the canonical density $e^{-u^2/\Theta}/\sqrt{\pi\Theta}$ at the 
 Boltzmann's second paper of 1871 had taken this road for atoms of a gas and a body among them, with many atoms and a small body, and had reached the factor $e^{-h\chi_1}$ in the potential energy $\chi_1$ of the body ((24.137) and (24.138)). That paper rested on the hypothesis that the atoms of warm bodies run through all states compatible with their energy, and said that the proof of this had not yet been given ((24.135) and (24.139)).
 
 
-<figure id="fig35-14" class="fig drawn">
+<figure id="fig35-15" class="fig drawn">
 <a href="fig/shell-and-bath.svg"><img src="fig/shell-and-bath.svg" alt="Density on a logarithmic scale against the square of the coordinate. The canonical law is a straight line; the exact curve for a bath of 10 squares falls away and ends; the curve for 100 squares stays near the line." width="600" height="875"></a>
-<figcaption><strong>Fig. 35.14.</strong> Modern reconstruction. One square with a bath of $m$ squares and one total energy $E=(m+1)\Theta/2$: the exact density and the canonical limit. </figcaption>
+<figcaption><strong>Fig. 35.15.</strong> Modern reconstruction. One square with a bath of $m$ squares and one total energy $E=(m+1)\Theta/2$: the exact density and the canonical limit. </figcaption>
 </figure>
 #### 3. Gibbs's argument for the bath
 
@@ -887,9 +892,9 @@ The statement is about systems one by one. Almost every system comes back to the
 
 #### 2. The stirred liquid
 
-<figure id="fig35-15" class="fig gallery">
+<figure id="fig35-16" class="fig gallery">
 <a href="img/gibbs-1902-p145.jpg"><img src="img/gibbs-1902-p145.jpg" alt="Page 145: the stirred coloring matter and the order of the two limits." width="861" height="1500"></a>
-<figcaption><strong>Fig. 35.15.</strong> Page 145: the stirred coloring matter and the order of the two limits. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n168">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.16.</strong> Page 145: the stirred coloring matter and the order of the two limits. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n168">Internet Archive</a></figcaption>
 </figure>
 
 Gibbs asks next “whether an ensemble of isolated systems has any tendency in the course of time toward a state of statistical equilibrium”.[^355-4] The first answer is negative. The index of probability $\eta=\log P$ is constant for each system. Gibbs draws the consequence: “The average index is therefore constant, and we find by this method no approach toward statistical equilibrium in the course of time.” A warning follows that the method may be at fault: “One function may approach indefinitely near to another function, while some quantity determined by the first does not approach the corresponding quantity determined by the second.” A crooked line may come as close to a straight one as one likes while its length stays what it was.[^355-5]
@@ -925,9 +930,9 @@ Equality holds only if $P$ is constant on each cell. The inequality is a relativ
 
 #### 4. The cylinder with a black sector
 
-<figure id="fig35-16" class="fig gallery">
+<figure id="fig35-17" class="fig gallery">
 <a href="img/gibbs-1902-p146.jpg"><img src="img/gibbs-1902-p146.jpg" alt="Page 146: the cylinder with a black sector of 90°." width="861" height="1500"></a>
-<figcaption><strong>Fig. 35.16.</strong> Page 146: the cylinder with a black sector of 90°. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n169">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.17.</strong> Page 146: the cylinder with a black sector of 90°. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n169">Internet Archive</a></figcaption>
 </figure>
 
 Gibbs makes the stirred liquid definite. A cylinder of liquid has one sector of 90° black and the rest white, and turns about its axis with an angular velocity that depends on the distance from the axis. The colored parts are drawn into thin spiral ribbons. In Gibbs's words, “in any given element of space, the proportion of the black and white would approach 1 : 3 as a limit. Yet after any finite time, the total volume would be divided into two parts, one of which would consist of the white liquid exclusively, and the other of the black exclusively.”[^355-9]
@@ -956,9 +961,9 @@ The same proof covers any initial density that is integrable. Rings and sectors 
 A computed run with 32 fixed cells, four rings of equal area and eight equal angles, shows the size of the thing (this book's computation). The coarse value is 1.386 at $t=0$ and 0.560 at $t=10$. At 101 sampled times from 100 to $100+8\pi$ the largest value found is 0.0039, and from 1000 to $1000+8\pi$ it is 0.000048. Run backward from $t=0$, it gives the same numbers, because the sector and the cells are mirror images of themselves in the line $\theta=\pi/4$; (35.243) by itself gives only the same bound.
 
 
-<figure id="fig35-17" class="fig drawn">
+<figure id="fig35-18" class="fig drawn">
 <a href="fig/stirred-cylinder.svg"><img src="fig/stirred-cylinder.svg" alt="Four disks at times 0, 10, 30 and 100 with 32 fixed cells. A black quarter is drawn out into thinner and thinner spiral bands." width="600" height="700"></a>
-<figcaption><strong>Fig. 35.17.</strong> Modern reconstruction of the cylinder with a black sector, angular velocity $r^2$. Each point keeps its color; the value from the 32 fixed cells falls from 1.386. </figcaption>
+<figcaption><strong>Fig. 35.18.</strong> Modern reconstruction of the cylinder with a black sector, angular velocity $r^2$. Each point keeps its color; the value from the 32 fixed cells falls from 1.386. </figcaption>
 </figure>
 #### 5. The two orders
 
@@ -980,9 +985,9 @@ A single plane through the cylinder, Gibbs says, is almost the diagram of an ens
 This is the harmonic oscillator, and it shows what (35.241) leaves open. Turn the whole disk rigidly, and keep the 32 cells. When the black sector has turned by $\pi/8$, it covers half of one cell, all of the next and half of a third in each ring, with $\bar P=2,4,2$ on cells of area $1/32$. The coarse value is $\tfrac32\log2=1.040$. When it has turned by $\pi/4$, it again fills whole cells, and the coarse value is $\log4=1.386$. So the coarse value *rises* between these two times, and after a full period it returns to its first value exactly (this book's example). No size of cell and no length of time changes that.
 
 
-<figure id="fig35-18" class="fig drawn">
+<figure id="fig35-19" class="fig drawn">
 <a href="fig/rigid-turn.svg"><img src="fig/rigid-turn.svg" alt="Three disks with a black quarter turned by zero, an eighth and a quarter of a half turn, with 32 fixed cells." width="600" height="288"></a>
-<figcaption><strong>Fig. 35.18.</strong> Modern reconstruction. Equal periods: the disk turns rigidly, and the value from the cells falls to 1.040 and returns to 1.386. </figcaption>
+<figcaption><strong>Fig. 35.19.</strong> Modern reconstruction. Equal periods: the disk turns rigidly, and the value from the cells falls to 1.040 and returns to 1.386. </figcaption>
 </figure>
 The pendulum is Gibbs's other case. Take $H=\tfrac12p^2-\cos q$, with units in which the mass, the length of the pendulum and the acceleration of gravity are 1, and energies $-1<E<1$, for which it swings to and fro. Put $k^2=(1+E)/2$ and $\sin(q/2)=k\sin\varphi$. Energy conservation gives $p=2k\cos\varphi$, and then $dt=dq/p=d\varphi/\sqrt{1-k^2\sin^2\varphi}$. A full swing takes the time
 
@@ -1103,9 +1108,9 @@ The question of this section is what one state of a gas is, when its molecules a
 
 #### 1. Two definitions of a phase
 
-<figure id="fig35-19" class="fig gallery">
+<figure id="fig35-20" class="fig gallery">
 <a href="img/gibbs-1902-p188.jpg"><img src="img/gibbs-1902-p188.jpg" alt="Page 188: generic and specific phases." width="861" height="1500"></a>
-<figcaption><strong>Fig. 35.19.</strong> Page 188: generic and specific phases. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n211">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.20.</strong> Page 188: generic and specific phases. <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n211">Internet Archive</a></figcaption>
 </figure>
 
 Gibbs first states the case for counting exchanged phases once. The particles of one system of an ensemble have no identity with those of another system beyond their qualities; so one might say that there is nothing by which to tell the two phases apart. The book does not accept that this settles the matter. It says that the argument would hold “if the ensemble of systems had a simultaneous objective existence. But it hardly applies to the creations of the imagination.” The copies of an ensemble may be read as possible cases of the motion of one system, and in one system a particle can be followed. The page concludes: “The question is one to be decided in accordance with the requirements of practical convenience in the discussion of the problems with which we are engaged.”[^356-3]
@@ -1127,9 +1132,9 @@ The premise that $P$ is symmetric matters. A density that favors the first molec
 For a system with fixed numbers, what can the choice change? A quantity $u$ that does not distinguish like particles has the same mean in both countings, since it is the same number on every specific phase that belongs to one generic phase. Energy and pressure are of this kind. The index is not: by (35.301) the two means $\bar\eta$ and $\bar\eta_{\rm gen}$ differ by $\sum\log\nu_i!$. Gibbs concludes that for fixed numbers “it is immaterial whether we use the average of $\eta_{\rm gen}$ or of $\eta$ for entropy, since this only affects the arbitrary constant of integration which is added to entropy.”[^356-6] The choice matters when the numbers change.
 
 
-<figure id="fig35-20" class="fig drawn">
+<figure id="fig35-21" class="fig drawn">
 <a href="fig/generic-phases.svg"><img src="fig/generic-phases.svg" alt="Left, a square of the two positions with its diagonal and two points that mirror each other. Right, the triangle above the diagonal with one of the two points." width="600" height="500"></a>
-<figcaption><strong>Fig. 35.20.</strong> Modern reconstruction. Two like molecules on a line of length 2: specific phases with density 1/4 and generic phases with density 1/2. </figcaption>
+<figcaption><strong>Fig. 35.21.</strong> Modern reconstruction. Two like molecules on a line of length 2: specific phases with density 1/4 and generic phases with density 1/2. </figcaption>
 </figure>
 #### 2. Numbers that vary
 
@@ -1250,38 +1255,38 @@ The book's text ends on p. 207 with the valve. Gibbs died in New Haven on 28 Apr
 
 ### Situation
 
-<figure id="fig35-21" class="fig gallery">
+<figure id="fig35-22" class="fig gallery">
 <a href="img/bern-zytglogge-photochrom.jpg"><img src="img/bern-zytglogge-photochrom.jpg" alt="Bern, the Zytglogge. Photochrom of about 1890 to 1900. The photographer is not named; the print carries no explicit mark of the public domain." width="1089" height="1500"></a>
-<figcaption><strong>Fig. 35.21.</strong> Bern, the Zytglogge. Photochrom of about 1890 to 1900. The photographer is not named; the print carries no explicit mark of the public domain. <a href="https://www.loc.gov/pictures/item/2001701089/">Library of Congress</a></figcaption>
+<figcaption><strong>Fig. 35.22.</strong> Bern, the Zytglogge. Photochrom of about 1890 to 1900. The photographer is not named; the print carries no explicit mark of the public domain. <a href="https://www.loc.gov/pictures/item/2001701089/">Library of Congress</a></figcaption>
 </figure>
 
 In June 1902 Albert Einstein, then 23 years old, signed in Bern a paper with the title *Kinetische Theorie des Wärmegleichgewichtes und des zweiten Hauptsatzes der Thermodynamik* (Kinetic theory of thermal equilibrium and of the second law of thermodynamics). The *Annalen der Physik* received it on 26 June and issued it on 18 September 1902.[^357-1] In the same month its author entered the Swiss patent office. The Federal Council made the appointment, a provisional one as technical expert of the third class at 3,500 francs a year, on 16 June, and the first day of work was 23 June.[^357-2]
 
 
-<figure id="fig35-22" class="fig gallery">
+<figure id="fig35-23" class="fig gallery">
 <a href="img/einstein-1898.jpg"><img src="img/einstein-1898.jpg" alt="Einstein in 1898, as a student. Studio portrait, photographer unknown." width="1019" height="1500"></a>
-<figcaption><strong>Fig. 35.22.</strong> Einstein in 1898, as a student. Studio portrait, photographer unknown. <a href="https://commons.wikimedia.org/wiki/File:ETH-BIB-Einstein,_Albert_(1879-1955)-Portrait-Portr_03142.tif">Wikimedia Commons</a></figcaption>
+<figcaption><strong>Fig. 35.23.</strong> Einstein in 1898, as a student. Studio portrait, photographer unknown. <a href="https://commons.wikimedia.org/wiki/File:ETH-BIB-Einstein,_Albert_(1879-1955)-Portrait-Portr_03142.tif">Wikimedia Commons</a></figcaption>
 </figure>
 The way to that desk had not been straight. Einstein was born in Ulm on 14 March 1879. The family moved to Munich in 1880, and in December 1894 Einstein left the Gymnasium there without a certificate and followed the family to Milan.[^357-3] In 1895, at sixteen, Einstein took the entrance examination of the engineering department of the Zurich Polytechnic and failed. More than half a century later Einstein wrote of the result: “Daß ich durchfiel empfand ich als voll berechtigt.” (“That I failed I felt to be fully justified”, this book's translation.) The physicist H. F. Weber let it be known that the applicant might hear the physics lectures, and a year at the cantonal school of Aarau ended with the certificate that opened the Polytechnic without an examination.[^357-4]
 
 
-<figure id="fig35-23" class="fig gallery">
+<figure id="fig35-24" class="fig gallery">
 <a href="img/aarau-aerial-mittelholzer.jpg"><img src="img/aarau-aerial-mittelholzer.jpg" alt="Aarau from the air. Photograph by Walter Mittelholzer, between 1918 and 1937, later than Einstein’s school year there." width="1500" height="1047"></a>
-<figcaption><strong>Fig. 35.23.</strong> Aarau from the air. Photograph by Walter Mittelholzer, between 1918 and 1937, later than Einstein’s school year there. <a href="https://commons.wikimedia.org/wiki/File:ETH-BIB-Aarau-Inlandflüge-LBS_MH03-1652.tif">Wikimedia Commons</a></figcaption>
+<figcaption><strong>Fig. 35.24.</strong> Aarau from the air. Photograph by Walter Mittelholzer, between 1918 and 1937, later than Einstein’s school year there. <a href="https://commons.wikimedia.org/wiki/File:ETH-BIB-Aarau-Inlandflüge-LBS_MH03-1652.tif">Wikimedia Commons</a></figcaption>
 </figure>
 The register of the Polytechnic gives October 1896 as the date of admission and August 1900 as the date of leaving, in the department that trained teachers of mathematics and physics. It also records, for March 1899, a reprimand by the director for lack of diligence in the elementary physics practical.[^357-5] On 27 July 1900 Adolf Hurwitz reported the results of the final examination to the president of the school board. Five candidates had sat it. Einstein's marks summed to 54, a mean of 4.91 on a scale on which 6 is best. Marcel Grossmann had 5.23. The examiners proposed the diploma for four of the five, and the president approved on 28 July. The fifth, Mileva Marić, with a mean of 4.00, did not receive it.[^357-6]
 
 
-<figure id="fig35-24" class="fig gallery">
+<figure id="fig35-25" class="fig gallery">
 <a href="img/zurich-limmatquai-polytechnic.jpg"><img src="img/zurich-limmatquai-polytechnic.jpg" alt="Zurich, the Limmatquai, with the Polytechnic on the hill. Photochrom of about 1890 to 1900. The photographer is not named; the print carries no explicit mark of the public domain." width="1500" height="1109"></a>
-<figcaption><strong>Fig. 35.24.</strong> Zurich, the Limmatquai, with the Polytechnic on the hill. Photochrom of about 1890 to 1900. The photographer is not named; the print carries no explicit mark of the public domain. <a href="https://www.loc.gov/pictures/item/2001703376/">Library of Congress</a></figcaption>
+<figcaption><strong>Fig. 35.25.</strong> Zurich, the Limmatquai, with the Polytechnic on the hill. Photochrom of about 1890 to 1900. The photographer is not named; the print carries no explicit mark of the public domain. <a href="https://www.loc.gov/pictures/item/2001703376/">Library of Congress</a></figcaption>
 </figure>
 No assistant's post followed. Einstein was a temporary teacher at the technical school of Winterthur from May to July 1901 and then at a private school in Schaffhausen. A doctoral thesis handed in at Zurich in November 1901 was withdrawn. In January 1902 Marić bore a daughter, whose later life is not established by any document read for this book. In February 1902 Einstein moved to Bern and advertised private lessons.[^357-7] The post at the patent office came through Grossmann. In a recollection written in 1955 Einstein said that about a year after the studies Grossmann, with the help of Grossmann's father, recommended the friend to the director of the office, Haller, and that the post freed Einstein “von Existenz-Sorgen” (from the worry of making a living) from 1902 to 1909.[^357-8]
 
 
-<figure id="fig35-25" class="fig gallery">
+<figure id="fig35-26" class="fig gallery">
 <a href="img/bern-telegraph-building-1895.jpg"><img src="img/bern-telegraph-building-1895.jpg" alt="The Federal Telegraph Building in Bern, print of 1895. The Patent Office was in this building until 1907." width="1500" height="1118"></a>
-<figcaption><strong>Fig. 35.25.</strong> The Federal Telegraph Building in Bern, print of 1895. The Patent Office was in this building until 1907. <a href="https://www.e-rara.ch/zuz/doi/10.3931/e-rara-78482">e-rara</a></figcaption>
+<figcaption><strong>Fig. 35.26.</strong> The Federal Telegraph Building in Bern, print of 1895. The Patent Office was in this building until 1907. <a href="https://www.e-rara.ch/zuz/doi/10.3931/e-rara-78482">e-rara</a></figcaption>
 </figure>
 The physics had a longer history than the post. On 30 April 1901 Einstein wrote to Mileva Marić: “Ich studiere gegenwärtig wieder Boltzmanns Gastheorie. Alles ist sehr schön, aber zu wenig Wert gelegt auf den Vergleich mit der Wirklichkeit.” (“At present I am again studying Boltzmann's theory of gases. Everything is very fine, but too little weight is put on the comparison with reality”, this book's translation.)[^357-9] Boltzmann had shown in 1871 that a small part of a large system, spread uniformly over one energy, has a distribution with an exponential factor (§24.3). Maxwell, in 1878 and 1879, had studied very many systems with one energy in place of one system followed through time (§28.8). Three months before Einstein's paper was received, Gibbs had published in New York a book whose central case is a distribution with an exponential factor (§35.2). In 1910 Einstein stated that the book had not been known to Einstein when the papers of 1902 and 1903 were written (§35.9).
 
@@ -1293,9 +1298,9 @@ This section follows the paper step by step and names each assumption where it e
 
 #### 1. The result
 
-<figure id="fig35-26" class="fig gallery">
+<figure id="fig35-27" class="fig gallery">
 <a href="img/einstein-1902-p417.jpg"><img src="img/einstein-1902-p417.jpg" alt="Annalen der Physik (4) 9, page 417: the first page of the paper of 1902." width="1019" height="1500"></a>
-<figcaption><strong>Fig. 35.26.</strong> <em>Annalen der Physik</em> (4) 9, page 417: the first page of the paper of 1902. <a href="https://archive.org/details/sim_annalen-der-physik_1902_9_2/page/n172">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.27.</strong> <em>Annalen der Physik</em> (4) 9, page 417: the first page of the paper of 1902. <a href="https://archive.org/details/sim_annalen-der-physik_1902_9_2/page/n172">Internet Archive</a></figcaption>
 </figure>
 
 The central result is the form of the distribution of a small system that is mechanically joined to a very large one, together with the meaning of the constant in its exponent. Let $E$ be the energy of the two together, $\varepsilon$ the energy of the small one, and $\omega(x)\,\delta x$ the volume of phase space of the large one with energy between $x$ and $x+\delta x$. Then
@@ -1482,15 +1487,15 @@ The print gives the condition as $\int e^{-2h(E-E_0)}dz=N$; with $E^*=E+E_0$ and
 A last short section, the tenth, widens the second law. Nothing was assumed about the forces that come from $V_a$, so Carnot's principle may be applied to ideal processes made with any choice of them, and the results mean something in reality only where those auxiliary forces no longer appear.[^357-27]
 
 
-<figure id="fig35-27" class="fig gallery">
+<figure id="fig35-28" class="fig gallery">
 <a href="img/einstein-habicht-solovine-1903.jpg"><img src="img/einstein-habicht-solovine-1903.jpg" alt="Einstein with Conrad Habicht and Maurice Solovine, about 1903. Studio photograph, Emil Vollenweider und Sohn, Bern." width="1500" height="984"></a>
-<figcaption><strong>Fig. 35.27.</strong> Einstein with Conrad Habicht and Maurice Solovine, about 1903. Studio photograph, Emil Vollenweider und Sohn, Bern. <a href="https://commons.wikimedia.org/wiki/File:Einstein-with-habicht-and-solovine.jpg">Wikimedia Commons</a></figcaption>
+<figcaption><strong>Fig. 35.28.</strong> Einstein with Conrad Habicht and Maurice Solovine, about 1903. Studio photograph, Emil Vollenweider und Sohn, Bern. <a href="https://commons.wikimedia.org/wiki/File:Einstein-with-habicht-and-solovine.jpg">Wikimedia Commons</a></figcaption>
 </figure>
 ### Consequence
 
-<figure id="fig35-28" class="fig gallery">
+<figure id="fig35-29" class="fig gallery">
 <a href="img/einstein-1902-p433.jpg"><img src="img/einstein-1902-p433.jpg" alt="Page 433, the last page, dated Bern, June 1902." width="938" height="1500"></a>
-<figcaption><strong>Fig. 35.28.</strong> Page 433, the last page, dated Bern, June 1902. <a href="https://archive.org/details/sim_annalen-der-physik_1902_9_2/page/n188">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.29.</strong> Page 433, the last page, dated Bern, June 1902. <a href="https://archive.org/details/sim_annalen-der-physik_1902_9_2/page/n188">Internet Archive</a></figcaption>
 </figure>
 
 The paper of June 1902 derives, for a small system joined to a very large one, the canonical distribution with $h=\omega'/2\omega$, the positivity of $h$, the equality of $h$ in equilibrium and its transitivity, equipartition over the momentoids, the statement that $dQ/T$ is a complete differential, and an expression for the entropy. It does not say that the entropy of an isolated system cannot decrease, and it gives no argument for a direction of any process.
@@ -1505,6 +1510,11 @@ The paper asks its own next question. After the fifth section it says that up to
 
 A second paper by Einstein was signed “Bern, Januar 1903” and received by the *Annalen der Physik* on 26 January 1903. The issue that holds it is dated 16 April. Its title is *Eine Theorie der Grundlagen der Thermodynamik* (A theory of the foundations of thermodynamics).[^358-1] A chronology of Einstein's life gives 6 January 1903 as the day of the marriage to Mileva Marić.[^358-2] A letter to Michele Besso that an auction house dates to January 1903 speaks of a piece of work just sent off. In the English of the sale catalogue: “I sent off my work on Monday in the end, after many modifications and corrections. But it is now all completely clear and straightforward, so that I am completely happy with it.”[^358-3] Besso, born in 1873, later worked beside Einstein at the patent office; in June 1905 Einstein thanked “mein Freund und Kollege M. Besso” for standing faithfully by while the problem of moving bodies was being worked on.[^358-4]
 
+
+<figure id="fig35-30" class="fig gallery">
+<a href="img/einstein-1905-p921.jpg"><img src="img/einstein-1905-p921.jpg" alt="Annalen der Physik (4) 17, page 921: the end of the paper of 1905 on moving bodies, with the thanks to M. Besso." width="998" height="1481"></a>
+<figcaption><strong>Fig. 35.30.</strong> <em>Annalen der Physik</em> (4) 17, page 921: the end of the paper of 1905 on moving bodies, with the thanks to M. Besso. <a href="https://archive.org/details/sim_annalen-der-physik_1905_17_5/page/n144">Internet Archive</a></figcaption>
+</figure>
 The new paper begins from the old one. In a recently published work, it says, the theorems on thermal equilibrium and the concept of entropy were derived with the help of the kinetic theory of heat, and a question now follows of itself:
 
 > “Es drängt sich nun naturgemäß die Frage auf, ob die kinetische Theorie auch wirklich notwendig ist, um jene Fundamente der Wärmetheorie herleiten zu können, oder ob vielleicht bereits Voraussetzungen allgemeinerer Art dazu genügen können.”
@@ -1517,9 +1527,9 @@ The paper of June 1902 had already said that the foundations of the theory of he
 
 #### 1. Any equations with one integral
 
-<figure id="fig35-29" class="fig gallery">
+<figure id="fig35-31" class="fig gallery">
 <a href="img/einstein-1903-p170.jpg"><img src="img/einstein-1903-p170.jpg" alt="Annalen der Physik (4) 11, page 170: the first page of the paper of 1903." width="974" height="1500"></a>
-<figcaption><strong>Fig. 35.29.</strong> <em>Annalen der Physik</em> (4) 11, page 170: the first page of the paper of 1903. <a href="https://archive.org/details/sim_annalen-der-physik_1903_11_1/page/n177">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.31.</strong> <em>Annalen der Physik</em> (4) 11, page 170: the first page of the paper of 1903. <a href="https://archive.org/details/sim_annalen-der-physik_1903_11_1/page/n177">Internet Archive</a></figcaption>
 </figure>
 
 The state of a system, the paper says, is fixed by very many scalar quantities $p_1,\dots,p_n$, the variables of state. In this section the letters $p_i$ are any such variables and not momenta. A system is isolated if it does not interact with others, and then its state at one instant fixes its change in the next:
@@ -1677,9 +1687,9 @@ If $\log D$ and $\log D'$ differ little among the $N$ systems, then, since both 
 
 #### 7. The inequality of the second law
 
-<figure id="fig35-30" class="fig gallery">
+<figure id="fig35-32" class="fig gallery">
 <a href="img/einstein-1903-p187.jpg"><img src="img/einstein-1903-p187.jpg" alt="Page 187: the second law, and the date, Bern, January 1903." width="901" height="1500"></a>
-<figcaption><strong>Fig. 35.30.</strong> Page 187: the second law, and the date, Bern, January 1903. <a href="https://archive.org/details/sim_annalen-der-physik_1903_11_1/page/n194">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.32.</strong> Page 187: the second law, and the date, Bern, January 1903. <a href="https://archive.org/details/sim_annalen-der-physik_1903_11_1/page/n194">Internet Archive</a></figcaption>
 </figure>
 
 The eighth section takes a finite number of parts $\sigma_1,\sigma_2,\dots$ of an isolated whole, thermally separate at first and each nearly stationary, at any temperatures. Each has $dw_\nu=e^{c_\nu-2h_\nu E_\nu}dp^{(\nu)}$, and the paper writes for the whole
@@ -1713,9 +1723,9 @@ $$
 The coarse quantity at $t'$ is not less than at $t$. This is a theorem, and it is weaker than B4 in two ways. It compares with one time at which the density is uniform within cells, not two later times with each other; and it holds for $t'$ before $t$ as much as after. The coarse quantity need not grow. Let four equal cells divide a circle and the density be spread uniformly over one cell, and turn the circle. After half a cell's turn the coarse value has risen by $\log2$ times $N$; after a full cell's turn it is back.
 
 
-<figure id="fig35-31" class="fig drawn">
+<figure id="fig35-33" class="fig drawn">
 <a href="fig/two-chains.svg"><img src="fig/two-chains.svg" alt="Two columns of boxes joined by arrows. The column of 1902 goes from mechanics to the uniform density on the shell; the column of 1903 goes from any equations through premises B1 to B4." width="600" height="862"></a>
-<figcaption><strong>Fig. 35.31.</strong> Modern reconstruction. The premises of the papers of 1902 and 1903. A dashed box is assumed; a solid box is derived. </figcaption>
+<figcaption><strong>Fig. 35.33.</strong> Modern reconstruction. The premises of the papers of 1902 and 1903. A dashed box is assumed; a solid box is derived. </figcaption>
 </figure>
 #### 9. A modern argument for the inequality
 
@@ -1754,11 +1764,6 @@ The second law in the paper rests on one sentence of assumption. What Paul Hertz
 
 ### Situation
 
-<figure id="fig35-32" class="fig gallery">
-<a href="img/leipzig-university-mendebrunnen.jpg"><img src="img/leipzig-university-mendebrunnen.jpg" alt="Leipzig, where the Annalen were published: the University and the Mende fountain. Photochrom of about 1890 to 1900. The photographer is not named; the print carries no explicit mark of the public domain." width="1500" height="1131"></a>
-<figcaption><strong>Fig. 35.32.</strong> Leipzig, where the <em>Annalen</em> were published: the University and the Mende fountain. Photochrom of about 1890 to 1900. The photographer is not named; the print carries no explicit mark of the public domain. <a href="https://www.loc.gov/pictures/item/2002720592/">Library of Congress</a></figcaption>
-</figure>
-
 The third paper on heat from Bern was signed “Bern, den 27. März 1904”, received by the *Annalen der Physik* two days later, and issued on 2 June. Its title is *Zur allgemeinen molekularen Theorie der Wärme* (On the general molecular theory of heat). It opens: “Im folgenden gebe ich einige Ergänzungen zu einer letztes Jahr von mir publizierten Abhandlung” (“In what follows I give some supplements to a paper published by me last year”), meaning the paper of January 1903.[^359-1] By a general molecular theory of heat it means a theory that rests essentially on the premises of §1 of that paper (§35.8).
 
 Between the two papers the author's circle and household had changed. A chronology dates to the spring of 1903 the founding, with Maurice Solovine and Conrad Habicht, of the reading circle that the friends called the Olympia Academy, and to 14 May 1904 the birth in Bern of a son, Hans Albert.[^359-2] On 6 April 1904, between the dispatch of the paper and its issue, Einstein wrote to Marcel Grossmann, the fellow student through whom and whose father the post at the patent office had come (§35.7). As a historian of physics quotes the letter:
@@ -1773,9 +1778,9 @@ The paper announces four things: an expression for the entropy that is wholly an
 
 #### 1. The entropy of one energy
 
-<figure id="fig35-33" class="fig gallery">
+<figure id="fig35-34" class="fig gallery">
 <a href="img/einstein-1904-p354.jpg"><img src="img/einstein-1904-p354.jpg" alt="Annalen der Physik (4) 14, page 354: the first page of the paper of 1904." width="932" height="1500"></a>
-<figcaption><strong>Fig. 35.33.</strong> <em>Annalen der Physik</em> (4) 14, page 354: the first page of the paper of 1904. <a href="https://archive.org/details/sim_annalen-der-physik_1904_14_2/page/n149">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.34.</strong> <em>Annalen der Physik</em> (4) 14, page 354: the first page of the paper of 1904. <a href="https://archive.org/details/sim_annalen-der-physik_1904_14_2/page/n149">Internet Archive</a></figcaption>
 </figure>
 
 For a system that can take up energy only as heat, the paper starts from the relation of January 1903 between temperature and energy,
@@ -1843,9 +1848,9 @@ The theorem uses only that volume is kept and that the start is spread evenly ov
 
 #### 3. What κ is
 
-<figure id="fig35-34" class="fig gallery">
+<figure id="fig35-35" class="fig gallery">
 <a href="img/einstein-1904-p359.jpg"><img src="img/einstein-1904-p359.jpg" alt="Page 359: the number for κ from Meyer’s count." width="919" height="1500"></a>
-<figcaption><strong>Fig. 35.34.</strong> Page 359: the number for κ from Meyer’s count. <a href="https://archive.org/details/sim_annalen-der-physik_1904_14_2/page/n154">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.35.</strong> Page 359: the number for κ from Meyer’s count. <a href="https://archive.org/details/sim_annalen-der-physik_1904_14_2/page/n154">Internet Archive</a></figcaption>
 </figure>
 
 The third part of the paper asks what $\kappa$ means in the kinetic theory of atoms, “auf folgendem, aus Boltzmanns Arbeiten über Gastheorie geläufigen Wege” (by the following way, familiar from Boltzmann's works on the theory of gases).[^359-7] A system touches one of far larger energy and temperature $T_0$, so its distribution is $dW=C\,e^{-E/2\kappa T_0}\,dp_1\cdots dp_n$. Let the variables be the rectangular coordinates and velocities of the atoms, taken as points, so that $E=\Phi(x_1,\dots,z_n)+\sum_\nu\frac{m_\nu}{2}(\xi_\nu^2+\eta_\nu^2+\zeta_\nu^2)$. In each region of the coordinates the factor with $\Phi$ cancels from the average, and each velocity component is Gaussian with variance $2\kappa T_0/m_\nu$. So the mean kinetic energy of an atom is
@@ -1864,9 +1869,9 @@ $$N\cdot2\kappa=R,\qquad\kappa=\frac{R}{2N}.\tag{35.490}$$
 
 #### 4. The spread of the energy
 
-<figure id="fig35-35" class="fig gallery">
+<figure id="fig35-36" class="fig gallery">
 <a href="img/einstein-1904-p360.jpg"><img src="img/einstein-1904-p360.jpg" alt="Page 360: the spread of the energy." width="939" height="1500"></a>
-<figcaption><strong>Fig. 35.35.</strong> Page 360: the spread of the energy. <a href="https://archive.org/details/sim_annalen-der-physik_1904_14_2/page/n155">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.36.</strong> Page 360: the spread of the energy. <a href="https://archive.org/details/sim_annalen-der-physik_1904_14_2/page/n155">Internet Archive</a></figcaption>
 </figure>
 
 The fourth part takes a system that touches one of far larger energy and temperature $T$. The probability that its energy lies between $E$ and $E+dE$ is $dW=C\,e^{-E/2\kappa T}\,\omega(E)\,dE$. The mean $\bar E$ then satisfies[^359-10]
@@ -1894,9 +1899,9 @@ In this book's translation: “The quantity $\overline{\varepsilon^2}$ is a meas
 
 #### 5. A space full of radiation
 
-<figure id="fig35-36" class="fig gallery">
+<figure id="fig35-37" class="fig gallery">
 <a href="img/einstein-1904-p361.jpg"><img src="img/einstein-1904-p361.jpg" alt="Page 361: the application to radiation." width="940" height="1500"></a>
-<figcaption><strong>Fig. 35.36.</strong> Page 361: the application to radiation. <a href="https://archive.org/details/sim_annalen-der-physik_1904_14_2/page/n156">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.37.</strong> Page 361: the application to radiation. <a href="https://archive.org/details/sim_annalen-der-physik_1904_14_2/page/n156">Internet Archive</a></figcaption>
 </figure>
 
 The relation (35.493) would fix $\kappa$ exactly if the mean square of the fluctuation of some system could be measured; this, the paper says, the knowledge of the time does not allow. It continues that experience lets one suppose a fluctuation “nur bei einer einzigen Art physikalischer Systeme” (in one single kind of physical system): empty space filled with thermal radiation.[^359-11] If such a space is very large compared with the wavelength at which the radiation has its maximum of energy, the fluctuation will evidently be small against the mean energy; if the space has the size of that wavelength, fluctuation and energy will be of one order of magnitude. The paper raises its own objection:
@@ -1918,9 +1923,9 @@ with $\sqrt[3]{v}$ in cm. With the printed $\kappa$ and $c$ the constant is 0.41
 $$\lambda_m=\frac{0{,}293}{T}.\tag{35.496}$$
 
 
-<figure id="fig35-37" class="fig gallery">
+<figure id="fig35-38" class="fig gallery">
 <a href="img/einstein-1904-p362.jpg"><img src="img/einstein-1904-p362.jpg" alt="Page 362: the wavelength of the maximum, and the date, 27 March 1904." width="943" height="1500"></a>
-<figcaption><strong>Fig. 35.37.</strong> Page 362: the wavelength of the maximum, and the date, 27 March 1904. <a href="https://archive.org/details/sim_annalen-der-physik_1904_14_2/page/n157">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.38.</strong> Page 362: the wavelength of the maximum, and the date, 27 March 1904. <a href="https://archive.org/details/sim_annalen-der-physik_1904_14_2/page/n157">Internet Archive</a></figcaption>
 </figure>
 The paper cites nothing for this number. This book has not found its source; a paper by M. Thiesen of 1900 on constants of nature prints 0,293 and names no measurement for it, and the search behind this remark covered only part of the literature.[^359-13] The ratio of the two constants is $0{,}42/0{,}293=1.43$. The paper concludes:
 
@@ -1939,15 +1944,15 @@ $$\sqrt[3]{v}=\frac{2\sqrt[3]{\kappa/(qc)}}{T}.\tag{35.497}$$
 The size of the space therefore varies as $1/T$ for $q=1$, for $q=0.1$ and for every other choice. The constant does depend on the choice: with $q=0.1$ it is 0.90 in place of the printed 0,42. So the agreement in magnitude is an agreement within a factor that the word “order” leaves open. The paper does not derive the displacement law $\lambda_mT=$ const of Chapter 33; it finds a length that varies as $1/T$ and identifies it in order of magnitude with $\lambda_m$. The fourth power is taken from the law of radiation, and the number for $\kappa$ from the kinetic theory of gases and Meyer's count. With the count of $1.29\cdot10^{24}$ the length would be $0.33/T$; with constants known later, $\kappa=6.90\cdot10^{-17}$ and $c=7.566\cdot10^{-15}$, it is $0.42/T$ (both computed for this book).
 
 
-<figure id="fig35-38" class="fig drawn">
+<figure id="fig35-39" class="fig drawn">
 <a href="fig/size-of-space.svg"><img src="fig/size-of-space.svg" alt="Three parallel falling lines on logarithmic scales: the edge of the radiation space for q of 0.1 and of 1, and the printed wavelength of the maximum." width="600" height="600"></a>
-<figcaption><strong>Fig. 35.38.</strong> Modern reconstruction. The edge of the space, $\sqrt[3]{v}$, and the printed $\lambda_m=0.293/T$. Each line varies as $1/T$; the constant depends on $q$. </figcaption>
+<figcaption><strong>Fig. 35.39.</strong> Modern reconstruction. The edge of the space, $\sqrt[3]{v}$, and the printed $\lambda_m=0.293/T$. Each line varies as $1/T$; the constant depends on $q$. </figcaption>
 </figure>
 #### 6. Later: the comment of 1910
 
-<figure id="fig35-39" class="fig gallery">
+<figure id="fig35-40" class="fig gallery">
 <a href="img/einstein-1911-p175.jpg"><img src="img/einstein-1911-p175.jpg" alt="Annalen der Physik (4) 34, page 175: the note of 1910, with the mention of P. Hertz." width="1008" height="1490"></a>
-<figcaption><strong>Fig. 35.39.</strong> <em>Annalen der Physik</em> (4) 34, page 175: the note of 1910, with the mention of P. Hertz. <a href="https://archive.org/details/sim_annalen-der-physik_1911_34_1/page/n186">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.40.</strong> <em>Annalen der Physik</em> (4) 34, page 175: the note of 1910, with the mention of P. Hertz. <a href="https://archive.org/details/sim_annalen-der-physik_1911_34_1/page/n186">Internet Archive</a></figcaption>
 </figure>
 
 In 1910 Paul Hertz, then in Heidelberg, published in the *Annalen* a long treatment of the mechanical foundations of thermodynamics that went through Einstein's papers. Einstein's answer takes up two objections from it. One concerns the rule that two bodies keep one temperature when they are separated, argued in 1902 and 1903 by a slow separation (§35.7). Hertz wrote that what is brought forward there cannot count even as an argument for plausibility, because each division creates a new mechanism: “Und doch bedeutet jede Teilung die Schaffung eines neuen Mechanismus”. In a footnote he added that the two separated systems cannot count as one mechanism, since they contradict the condition that closes §1 of the paper of 1903, that there is no second integral (B1 of §35.8); so at the moment of complete separation two new mechanisms appear in place of the one.[^359-14] The other objection concerns the assumption of 1903 on p. 184:
@@ -1969,9 +1974,9 @@ Einstein's answer was signed “Zürich, Oktober 1910”, was received on 30 Nov
 The second derivation that the answer speaks of is read here as that of §2 above, with the premise on p. 357. That premise is assumed, not derived. It differs from the one of 1903 in what it speaks of, the energies of a few reservoirs and not the distribution of very many systems. The answer does not discuss it.
 
 
-<figure id="fig35-40" class="fig gallery">
+<figure id="fig35-41" class="fig gallery">
 <a href="img/einstein-1911-p176.jpg"><img src="img/einstein-1911-p176.jpg" alt="Page 176 of the note of 1910: the sentences on Gibbs’s book." width="952" height="1493"></a>
-<figcaption><strong>Fig. 35.40.</strong> Page 176 of the note of 1910: the sentences on Gibbs’s book. <a href="https://archive.org/details/sim_annalen-der-physik_1911_34_1/page/n187">Internet Archive</a></figcaption>
+<figcaption><strong>Fig. 35.41.</strong> Page 176 of the note of 1910: the sentences on Gibbs’s book. <a href="https://archive.org/details/sim_annalen-der-physik_1911_34_1/page/n187">Internet Archive</a></figcaption>
 </figure>
 ### Consequence
 
@@ -2051,7 +2056,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $g(u)$, $G(u)$, $a$, $b$ | Share of black among the angles of a cell; its integral less $u/4$; bounds of the angles. |
 | $H$, $E$, $k$, $\varphi$, $T(E)$, $J$ | Energy function of the pendulum and its value; $k^2=(1+E)/2$; a variable of integration; period; action. |
 | $\mu_E$, $F(E)$, $DV$ | Invariant measure on the surface of energy $E$; average of the initial density on it; Gibbs's element of volume. |
-| $E_1$, $E_2$, $\bar\eta_{12}$, $P_{12}$, $r$ | Two ensembles; mean index of the pair; density of pairs; in (35.247), a ratio of densities. |
+| $E_1$, $E_2$, $\bar\eta_{12}$, $P_{12}$, $r$ | Two ensembles; mean index of the pair; density of pairs; in the proof of (35.247), a ratio of densities. |
 | $\Theta_i$, $\bar\varepsilon_i$, $\bar W$ | Moduli; mean energies; mean work. |
 | $t$, $x$, $y$, $f$, $v$, $\rho$ | Time; arguments of $x\log x$ and a point of an energy surface; a function in (35.245); variable of integration; the Ehrenfests' letter for the fine density. |
 

@@ -68,7 +68,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $g(u)$, $G(u)$, $a$, $b$ | Share of black among the angles of a cell; its integral less $u/4$; bounds of the angles. |
 | $H$, $E$, $k$, $\varphi$, $T(E)$, $J$ | Energy function of the pendulum and its value; $k^2=(1+E)/2$; a variable of integration; period; action. |
 | $\mu_E$, $F(E)$, $DV$ | Invariant measure on the surface of energy $E$; average of the initial density on it; Gibbs's element of volume. |
-| $E_1$, $E_2$, $\bar\eta_{12}$, $P_{12}$, $r$ | Two ensembles; mean index of the pair; density of pairs; in (35.247), a ratio of densities. |
+| $E_1$, $E_2$, $\bar\eta_{12}$, $P_{12}$, $r$ | Two ensembles; mean index of the pair; density of pairs; in the proof of (35.247), a ratio of densities. |
 | $\Theta_i$, $\bar\varepsilon_i$, $\bar W$ | Moduli; mean energies; mean work. |
 | $t$, $x$, $y$, $f$, $v$, $\rho$ | Time; arguments of $x\log x$ and a point of an energy surface; a function in (35.245); variable of integration; the Ehrenfests' letter for the fine density. |
 

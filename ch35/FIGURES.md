@@ -1,6 +1,6 @@
 # Chapter 35 figures
 
-The [source manifest](img/MANIFEST.md) records source, maker and rights of each historical image; 32 have a place. 8 drawn figures are added. Each drawing is a modern reconstruction and carries that mark.
+The [source manifest](img/MANIFEST.md) records source, maker and rights of each historical image; 33 have a place. 8 drawn figures are added. Each drawing is a modern reconstruction and carries that mark.
 
 The [plotting program](../code/ch35/figures.py) takes the data from the section scripts and checks each take; [add_figures.py](../code/ch35/add_figures.py) holds captions, text alternatives and places. Each output was rendered at 390 px width and looked at.
 
@@ -19,9 +19,11 @@ The [plotting program](../code/ch35/figures.py) takes the data from the section 
 
 All figures of plan section 8 are drawn. The closing comment of 35.7 assigns none ("possible" shell of the joint system): not drawn. 35.2 has none.
 
+## Placement of two images
+
+- `leipzig-university-mendebrunnen.jpg` stands in the chapter head, at the sentence that names Leipzig. The manifest lists it under 35.9, which does not name Leipzig.
+- `einstein-1905-p921.jpg` stands in 35.8, at the paragraph that names Besso and quotes this page. The manifest lists it under 35.9, which does not name Besso.
+
 ## Open
 
-- `assemble.py`, `chapter_checks.py`, `build_html.py`, `check_links.py`, `render_check.py`: written, not run (no chapter file).
-- `einstein-1905-p921.jpg` is not placed: 35.9 does not name Besso. The Leipzig view is placed, although 35.9 does not name Leipzig.
 - The shell panel of 35.4 is the m = 10 case seen in two directions; it is a schematic.
-- Tag check: 129 tags, no duplicate, none out of order, none without a tag.

@@ -82,7 +82,8 @@ engine.ANCHORS = {
     "einstein-1902-p433.jpg": "### Consequence",
     "einstein-1903-p170.jpg": "#### 1. Any equations with one integral",
     "einstein-1903-p187.jpg": "#### 7. The inequality of the second law",
-    "leipzig-university-mendebrunnen.jpg": "### Situation",
+    "leipzig-university-mendebrunnen.jpg": "~Three months before",
+    "einstein-1905-p921.jpg": "~The new paper begins from the old one",
     "einstein-1904-p354.jpg": "#### 1. The entropy of one energy",
     "einstein-1904-p359.jpg": "#### 3. What κ is",
     "einstein-1904-p360.jpg": "#### 4. The spread of the energy",
@@ -91,10 +92,17 @@ engine.ANCHORS = {
     "einstein-1911-p175.jpg": "#### 6. Later: the comment of 1910",
     "einstein-1911-p176.jpg": "<### Consequence",
 }
-# In img/ and in the manifest, but to be placed only if the text names the person (35.9 does not name Besso).
-UNPLACED = {"einstein-1905-p921.jpg"}
+engine.CAPTIONS["einstein-1905-p921.jpg"] = ("*Annalen der Physik* (4) 17, page 921: the end of the paper of 1905 on moving "
+                                             "bodies, with the thanks to M. Besso.")
+UNPLACED = set()
 
 exec(compile(_anchor_part + _manifest_part, str(_ch33), "exec"), globals())
+
+# Each of these goes where the text names it, not under its manifest heading: 0 is the chapter head.
+MOVED = {"leipzig-university-mendebrunnen.jpg": 0, "einstein-1905-p921.jpg": 8}
+_listed = engine.manifest
+engine.manifest = lambda folder=None: {name: (caption, links, MOVED.get(name, section))
+                                       for name, (caption, links, section) in _listed(folder).items()}
 
 # name: (section, anchor, alternative text, caption)
 engine.DRAWN = {
