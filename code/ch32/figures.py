@@ -52,7 +52,7 @@ def globe_dummy():
         for k in range(1 if full else 3):
             ax.add_patch(plt.Rectangle((1.55, 1.22 + 0.32 * k), 0.9, 0.26, fc=TEXT, ec=TEXT))
         ax.text(2.75, 1.45, "weights $w_f$" if full else "weights $w_e$\n(more)", va="center", fontsize=10)
-    axes[1].text(5, 2.55, "gas mass\n$m = w_e - w_f + \\rho_a\\,\\Delta V$", ha="center", fontsize=10.5)
+    axes[1].text(5, 2.55, "gas mass\n$m = w_e - w_f + \\rho_a^{\\prime}\\,\\Delta V$", ha="center", fontsize=10.5)
     axes[0].text(5, 2.45, f"last term: the empty globe\nshrinks, {c * 1000:.2f} mg of air", ha="center",
                  fontsize=10, color=MUTED)
     save(fig, "globe-dummy.svg")
@@ -108,7 +108,7 @@ def one_equation():
     ax.text(16.7, 3.2, "$a\\,(D-1) = %.4f$\nevery pair on the curve\ngives the same weighing" % delta,
             fontsize=10, va="top")
     May = 16 / 14
-    points = ((May * d_N, share(May), "o", "24 May: density 16,\n3.4 per cent", (20, -8)),
+    points = ((May * d_N, share(May), "o", "24 May: density 16 needs\n3.4 per cent (Ramsay\nestimated 3)", (20, -8)),
               (d_low, a_low, ">", "London, 4 August: density\nat least 19.075,\nso at most 1.34 per cent", (38, 46)),
               (d_R, a_R, "s", "Terling, 6 August: 0.76\nper cent, so density 23.0", (-16, -58)),
               (Dc * d_N, a_C, "v", "Cavendish’s 1/120 as a bound:\ndensity at least 22.2", (6, 34)),
@@ -136,8 +136,8 @@ def pipe_enrichment():
     for values, style_, color, text, va in ((eight, "--", TEAL, "eight pipes: mean", "bottom"),
                                             (twelve, ":", TEXT, "twelve pipes: mean", "top")):
         ax.axhline(mean(values), color=color, ls=style_, lw=1.3)
-        ax.text(0.95, mean(values) + (0.12 if va == "bottom" else -0.12), f"{text} {mean(values):.4g} mg",
-                ha="right", va=va, fontsize=9.5, color=color)
+        ax.text(0.02, mean(values) + (0.12 if va == "bottom" else -0.12), f"{text} {mean(values):.4g} mg",
+                ha="left", va=va, fontsize=9.5, color=color)
     # the runs did not measure the fraction left: they stand at the margin, not on the curve
     for values, marker, color in ((twelve, "o", TEXT), (eight, "s", TEAL)):
         ax.plot([0.0135] * len(values), values, marker, color=color, mfc="none", ms=7, mew=1.4)

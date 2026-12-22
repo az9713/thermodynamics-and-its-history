@@ -1,4 +1,8 @@
-"""Chapter 32 equation tags: code/ch31/renumber.py with every 31 read as 32. Same options; try --check first."""
+"""Chapter 32 equation tags: code/ch31/renumber.py with every 31 read as 32. Same options; try --check first.
+
+Limit: a section label such as "Exercise (32.2)" reads as an equation tag. If a tag of that number
+moves, the label moves too. Look at the labels after a run.
+"""
 
 from pathlib import Path
 

@@ -1251,7 +1251,7 @@ z
    </g>
    <g id="text_11">
     <!-- gas mass -->
-    <g style="fill: #e2e8f0" transform="translate(148.04543 366.592565) scale(0.105 -0.105)">
+    <g style="fill: #e2e8f0" transform="translate(148.04543 366.338597) scale(0.105 -0.105)">
      <use xlink:href="#DejaVuSans-67"/>
      <use xlink:href="#DejaVuSans-61" x="63.476562"/>
      <use xlink:href="#DejaVuSans-73" x="124.755859"/>
@@ -1261,7 +1261,7 @@ z
      <use xlink:href="#DejaVuSans-73" x="367.333984"/>
      <use xlink:href="#DejaVuSans-73" x="419.433594"/>
     </g>
-    <!-- $m = w_e - w_f + \rho_a\,\Delta V$ -->
+    <!-- $m = w_e - w_f + \rho_a^{\prime}\,\Delta V$ -->
     <g style="fill: #e2e8f0" transform="translate(122.1375 378.350269) scale(0.105 -0.105)">
      <defs>
       <path id="DejaVuSans-Oblique-6d" d="M 5747 2113 
@@ -1360,6 +1360,20 @@ Q 2450 391 2781 750
 Q 3113 1113 3238 1747 
 z
 " transform="scale(0.015625)"/>
+      <path id="Cmsy10-30" d="M 225 347 
+Q 184 359 184 409 
+L 966 3316 
+Q 1003 3434 1093 3506 
+Q 1184 3578 1300 3578 
+Q 1450 3578 1564 3479 
+Q 1678 3381 1678 3231 
+Q 1678 3166 1644 3084 
+L 488 319 
+Q 466 275 428 275 
+Q 394 275 320 306 
+Q 247 338 225 347 
+z
+" transform="scale(0.015625)"/>
       <path id="DejaVuSans-Oblique-61" d="M 3438 1997 
 L 3047 0 
 L 2472 0 
@@ -1420,18 +1434,19 @@ L 1319 0
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#DejaVuSans-Oblique-6d" transform="translate(0 0.09375)"/>
-     <use xlink:href="#DejaVuSans-3d" transform="translate(116.894531 0.09375)"/>
-     <use xlink:href="#DejaVuSans-Oblique-77" transform="translate(220.166016 0.09375)"/>
-     <use xlink:href="#DejaVuSans-Oblique-65" transform="translate(301.953125 -16.3125) scale(0.7)"/>
-     <use xlink:href="#DejaVuSans-2212" transform="translate(367.236328 0.09375)"/>
-     <use xlink:href="#DejaVuSans-Oblique-77" transform="translate(470.507812 0.09375)"/>
-     <use xlink:href="#DejaVuSans-Oblique-66" transform="translate(552.294922 -16.3125) scale(0.7)"/>
-     <use xlink:href="#DejaVuSans-2b" transform="translate(599.155273 0.09375)"/>
-     <use xlink:href="#DejaVuSans-Oblique-3c1" transform="translate(702.426758 0.09375)"/>
-     <use xlink:href="#DejaVuSans-Oblique-61" transform="translate(765.90332 -16.3125) scale(0.7)"/>
-     <use xlink:href="#DejaVuSans-394" transform="translate(827.768879 0.09375)"/>
-     <use xlink:href="#DejaVuSans-Oblique-56" transform="translate(896.177083 0.09375)"/>
+     <use xlink:href="#DejaVuSans-Oblique-6d" transform="translate(0 0.584375)"/>
+     <use xlink:href="#DejaVuSans-3d" transform="translate(116.894531 0.584375)"/>
+     <use xlink:href="#DejaVuSans-Oblique-77" transform="translate(220.166016 0.584375)"/>
+     <use xlink:href="#DejaVuSans-Oblique-65" transform="translate(301.953125 -15.821875) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-2212" transform="translate(367.236328 0.584375)"/>
+     <use xlink:href="#DejaVuSans-Oblique-77" transform="translate(470.507812 0.584375)"/>
+     <use xlink:href="#DejaVuSans-Oblique-66" transform="translate(552.294922 -15.821875) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-2b" transform="translate(599.155273 0.584375)"/>
+     <use xlink:href="#DejaVuSans-Oblique-3c1" transform="translate(702.426758 0.584375)"/>
+     <use xlink:href="#Cmsy10-30" transform="translate(770.553216 38.865625) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-Oblique-61" transform="translate(765.90332 -26.759375) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-394" transform="translate(827.768879 0.584375)"/>
+     <use xlink:href="#DejaVuSans-Oblique-56" transform="translate(896.177083 0.584375)"/>
     </g>
    </g>
    <g id="text_12">

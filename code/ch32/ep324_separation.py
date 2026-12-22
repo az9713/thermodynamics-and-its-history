@@ -47,13 +47,14 @@ for got, want in zip(ex, [4.87, 1.38, 2.73, 1.50, 3.67, 3.28]): near(got, want, 
 near(sum(ex[:4]) / 4, 2.62, 5e-3, "mean 12"); near(sum(ex[1:4]) / 3, 1.87, 5e-3, "mean without first")
 near(sum(ex[4:]) / 2, 3.475, 1e-3, "mean 8")
 near(1.38 / 0.083, 17, 0.5, "smallest / SD of 32.1")
+near(4.87, 4.9, 0.05, "largest excess"); near(1.38, 1.4, 0.05, "smallest excess")
 near(3.5 / pipe(0.019)[2], 0.35, 0.02, "about a third")
 
 # 2. magnesium
 near((19.086 - 0.154 * 14.014) / (1 - 0.154), 20.009, 1e-3, "correction 19.086")
 near(921 / 93400 * 100, 0.986, 5e-4, "yield"); near(1040 / 93400 * 100, 1.11, 5e-3, "yield with water")
 n = 93.4 / (22.414 * 285.15 / 273.15) * (1 - a0)
-near(n, 3.9, 0.06, "mol N2"); near(3 * n * 24.305, 287, 1.0, "g Mg")
+near(n, 3.9, 0.05, "mol N2"); near(3 * n * 24.305, 288, 0.5, "g Mg")
 
 # 3. sparks
 near(30 * 12 / 30, 12, 1e-9, "N2 per hour"); near(1 / (12 * 0.01) , 8, 0.4, "hours per cc Ar")
@@ -65,9 +66,9 @@ a_sep = 65 / (0.79 * 7925); a_jan = 75.0 / 7308
 near(a_sep, 0.0104, 5e-5, "a Sep"); near(a_jan, 0.0103, 5e-5, "a Jan")
 d = 2.2990 + (2.3102 - 2.2990) / a_sep
 near(d, 3.378, 1e-3, "d globe"); near(14 * d / 2.2990, 20.6, 0.05, "20.6 Sep")
-near(14 * (1 + delta / a_jan), 20.6, 0.06, "20.6 Jan")
+near(14 * (1 + delta / a_jan), 20.6, 0.05, "20.6 Jan")
 near(delta / (19.9 / 14.003 - 1) * 100, 1.16, 5e-3, "a for 19.9")
-near(14.003 * (1 + delta / 0.00986), 20.9, 0.05, "d at 0.986"); near(14.003 * (1 + delta / 0.0111), 20.15, 0.05, "d at 1.11")
+near(14.003 * (1 + delta / 0.00986), 20.9, 0.05, "d at 0.986"); near(14.003 * (1 + delta / 0.0111), 20.1, 0.05, "d at 1.11")
 # direct weighing of the mixture
 Wx = 2.6270 + (2.7315 - 2.6270) / 0.1845
 near(Wx, 3.193, 1e-3, "Wx"); near(16 * Wx / 2.6270, 19.45, 5e-3, "19.45")
@@ -103,5 +104,7 @@ for x, fwant in [(0.0026, 0.27), (0.0035, 0.18)]:
     a = a0 + x / (WN * (D - 1))
     R = (a / (1 - a)) / (a0 / (1 - a0))
     near(exp(log(R) / e), fwant, 5e-3, f"exercise {x}")
+    if x == 0.0026:
+        near(a, 0.01425, 5e-6, "exercise a"); near(R, 1.236, 1e-3, "exercise q ratio"); near(log(R) / e, -1.30, 5e-3, "exercise ln f")
 
 print("PASS" if not bad else f"FAIL {bad}")

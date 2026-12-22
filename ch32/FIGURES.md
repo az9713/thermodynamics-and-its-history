@@ -37,7 +37,7 @@ The [plotting program](../code/ch32/figures.py) takes the data from the section 
 
 **Text alternative.** A falling curve of the share of the unknown gas against its density. Marked points: 24 May, the London bound of 4 August, the Terling residue of 6 August, Cavendish’s bound and the later density 19.9.
 
-**Caption.** Modern reconstruction. One weighing fixes only the product a(D − 1) = 0.0049, where D is the density in units of that of chemical nitrogen. London’s density is a lower bound, so the share is bounded from above. The Terling point takes the whole residue for the unknown gas. Cavendish’s bound rests on the premise that the bubble held all of it.
+**Caption.** Modern reconstruction. The share of 3.4 per cent on 24 May is this book’s number; Ramsay estimated 3 per cent. One weighing fixes only the product a(D − 1) = 0.0049, where D is the density in units of that of chemical nitrogen. London’s density is a lower bound, so the share is bounded from above. The Terling point takes the whole residue for the unknown gas. Cavendish’s bound rests on the premise that the bubble held all of it.
 
 **Data.** `ep323_mixture.py`: `delta`, `share`, `d_N`, `D_low`, `a_R`, `Dc`, `D19`. The point of 24 May uses D = 16/14, as the section does.
 
@@ -53,7 +53,7 @@ The [plotting program](../code/ch32/figures.py) takes the data from the section 
 
 **Text alternative.** Two standing waves in a tube, drawn to scale over 100 mm. In air the nodes are 19.60 mm apart, in argon 18.08 mm.
 
-**Caption.** Modern reconstruction of the standing waves of 6 December 1894 (narrow tube). Dust gathers at intervals of half a wavelength. Air: 19·60 mm. Argon: 18·08 mm, the mean of five readings. The height of the loops is not data.
+**Caption.** Modern reconstruction of the standing waves in the narrow tube. Dust gathers at intervals of half a wavelength. Air: 19·60 mm. Argon: 18·08 mm, the mean of five readings. The height of the loops is not data.
 
 **Data.** `ep325_sound.py`: `readings`, `gamma`, `g_n`. The half wavelength of air, 19.60 mm, is the value that the script passes to `gamma`; it is repeated and checked through `g_n`.
 
@@ -69,18 +69,20 @@ The [plotting program](../code/ch32/figures.py) takes the data from the section 
 
 **Text alternative.** The atomic weight that follows from density 19.900 falls from 39.8 as the share of pairs grows. It lies between chlorine and potassium for shares from 1.8 to 12.1 per cent.
 
-**Caption.** Modern reconstruction. If the gas is single atoms with a share of pairs of the same element, the atomic weight is 2 × 19.900 / (1 + share). The weights of chlorine and potassium are those printed in the argon paper.
+**Caption.** Modern reconstruction. If the gas is single atoms with a share of pairs of the same element, the atomic weight is 2 × 19.900 / (1 + share). The weights of chlorine and potassium are those printed in the argon paper; that of calcium, 40·1, is from Ramsay’s table of 1898.
 
-**Data.** `ep326_forty.py`: `weight`, `D_ALL`, `lo`, `hi`, `A_CL`, `A_K`. Calcium 40.1 is repeated and checked against `series['Be-Ca']`.
+**Data.** `ep326_forty.py`: `weight`, `D_ALL`, `lo`, `hi`, `A_CL`, `A_K`. Calcium 40.1 is from Ramsay's table of 1898, not from the argon paper; it is repeated and checked against `series['Be-Ca']`.
 
 ## [group-places.svg](fig/group-places.svg) (§32.7, '#### 9. A group, on a condition')
 
-**Text alternative.** Three rows on a scale of atomic weight: halogens, the five new gases and the alkali metals. Each gas stands between a halogen and an alkali metal, except that argon at 40 stands above potassium at 39.
+**Text alternative.** Three rows on a scale of atomic weight: halogens, the five new gases and the alkali metals. Each gas except helium, which has no halogen below it, stands between a halogen and an alkali metal; argon at 40 stands above potassium at 39, not below it.
 
 **Caption.** Modern plot of the printed atomic weights. The five gases are taken as one atom in each molecule. Helium has no halogen below it. Argon, at 40, stands above potassium, at 39.
 
 **Data.** `ep327_companions.py`: `printed`; the halogen and alkali rows are read from the two `diffs([...])` lines of the source.
 
-## Places that wait
+## Places that wait or are provisional
 
 Section 32.8 had no text. These two images have standard headings only in `engine.ANCHORS`: `rayleigh-1905-apparatus-fig1-p354.jpg`, `ramsay-ward-vanity-fair-1908.jpg`.
+
+The places in sections 32.4 and 32.6 (images and drawn figures) are provisional: the two sections were still being written. A heading of 32.4 changed during this work.
