@@ -174,9 +174,14 @@ for g in (lambda x: np.exp(-x**2) * (1 + x), lambda x: 1 / (1 + x**6)):
     nu = np.linspace(0, 400, 1000001)
     tot = [np.trapezoid(u_nu(nu, T), nu) / T**4 for T in (0.5, 1.0, 2.0)]
     assert np.ptp(tot) / tot[0] < 1e-3
-# psi(s) = exp(-s): finite total, no interior maximum
+# Second law: u_nu does not fall when T rises, so y^5 psi(y) does not fall (g does not rise).
+# psi = exp(-y) breaks this; psi = (1+y)^-5 keeps it, has a finite total (1/4) and no maximum.
 s = np.linspace(1e-3, 30, 30000)
-assert np.all(np.diff(np.exp(-s)) < 0)
+assert np.any(np.diff(s**5 * np.exp(-s)) < 0)
+psi1 = (1 + s) ** -5
+assert np.all(np.diff(s**5 * psi1) > 0) and np.all(np.diff(psi1) < 0)
+yy = np.linspace(0, 2000, 2000001)
+assert abs(np.trapezoid((1 + yy) ** -5, yy) - 0.25) < 1e-5
 
 # 7. Standing waves: a slowly changed oscillator keeps E/omega.
 def osc(eps):
