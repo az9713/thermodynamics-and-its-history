@@ -71,8 +71,8 @@ Present in 1895-1897 and not in the chapter 28 sections that I read (§28.1 and 
 | Boltzmann - Burbury | Tie (exchange in print) | N12, N16, N18 | proved. No meeting found; Burbury's presence at Oxford not found |
 | Boltzmann - Bryan | Tie (conversations, visit) | Bryan, Nature 51 p. 31 | proved. This pair is not in the task or the chapter entry |
 | Boltzmann - Oxford BA meeting 1894 | act | Bryan p. 31; Culverwell pp. 78-79 | proved |
-| Boltzmann - Schuetz | Tie (assistant) | Nature 51 p. 415, "my old assistant" | proved. Given name, dates and post: not established here (task lives) |
-| Zermelo - Planck | Tie (assistant) | secondary only (MacTutor) | SEC; no primary document opened. Neither Zermelo paper read here names Planck |
+| Boltzmann - Schuetz | Tie (assistant) | Nature 51 p. 415, "my old assistant" | proved. Ignaz Robert Schütz, 1868 (GND: 1867) to 1927, assistant 1891-94: see ch31-lives (SEC) |
+| Zermelo - Planck | Tie (assistant) | NDB 28 (2024) pp. 659-660; Ebbinghaus 2007 quoting Zermelo to Klein, 19 July 1897; MacTutor | H; no primary document opened. Neither Zermelo paper read here names Planck |
 | Zermelo - Boltzmann | Tie (dispute in print, both directions) | 57, 485; 57, 773; 59, 793; 60, 392 | proved. No private letter searched |
 | Boltzmann - Zermelo | Judgement in print (Boltzmann on Zermelo's proof, by name) | Wien. Ber. 106; reprint pp. 587, 594-595 | proved from the reprint |
 | Zermelo - Poincaré | Use of work | 1896a p. 485 | proved |

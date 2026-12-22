@@ -106,7 +106,7 @@ All quotes in this section are IMG (compared with the page image, word for word)
 7. **Order passes into disorder, p. 21 (a claim of high probability, with no proof).** "Sobald in einem Gase die mittlere Weglänge gross im Vergleiche mit der mittleren Distanz zweier nächster Moleküle ist, werden in kurzer Zeit ganz andere Moleküle als früher einander nahe sein. Es wird daher eine molekular-geordnete, aber molar-ungeordnete Vertheilung höchst wahrscheinlich in kurzer Zeit auch in eine molekular-ungeordnete übergehen."
    (As soon as the mean free path in a gas is large compared with the mean distance of two nearest molecules, quite other molecules than before will in a short time be near one another. A molecular-ordered but molar-disordered distribution will therefore very probably also pass in a short time into a molecular-disordered one.)
    **Correction of step 5:** "höchst wahrscheinlich" is said of the passage from ordered to disordered. It is not said of the persistence of disorder. Persistence is an explicit assumption (item 9).
-8. **Deliberate preparation defeats it, p. 22.** "Wenn wir aber nach Vorausberechnung der Bahn jedes einzelnen Moleküls die Anfangsgruppirung passend wählen, also die Wahrscheinlichkeitsgesetze absichtlich stören, so können wir natürlich lang andauernde Regelmässigkeiten bewirken oder eine fast molekular-ungeordnete Vertheilung so construiren, dass sie nach einiger Zeit molekular-geordnet wird." (But if we compute each path in advance and choose the initial grouping to suit, that is, deliberately disturb the laws of probability, we can of course produce long-lasting regularities, or construct an almost molecular-disordered distribution that becomes molecular-ordered after some time.) Then: "Auch Kirchhoff¹) steckt die Annahme, dass der Zustand molekular-ungeordnet sei, schon in die Definition des Wahrscheinlichkeitsbegriffs." (Kirchhoff too puts the assumption that the state is molecular-disordered into the definition of the concept of probability.) Footnote: "Vorlesungen über Wärmetheorie, 14. Vorles. § 2. S. 145. Z. 5." Kirchhoff page: NO.
+8. **Deliberate preparation defeats it, p. 22.** "Wenn wir aber nach Vorausberechnung der Bahn jedes einzelnen Moleküls die Anfangsgruppirung passend wählen, also die Wahrscheinlichkeitsgesetze absichtlich stören, so können wir natürlich lang andauernde Regelmässigkeiten bewirken oder eine fast molekular-ungeordnete Vertheilung so construiren, dass sie nach einiger Zeit molekular-geordnet wird." (But if we compute each path in advance and choose the initial grouping to suit, that is, deliberately disturb the laws of probability, we can of course produce long-lasting regularities, or construct an almost molecular-disordered distribution that becomes molecular-ordered after some time.) Then: "Auch Kirchhoff¹) steckt die Annahme, dass der Zustand molekular-ungeordnet sei, schon in die Definition des Wahrscheinlichkeitsbegriffs." (Kirchhoff too puts the assumption that the state is molecular-disordered into the definition of the concept of probability.) Footnote: "Vorlesungen über Wärmetheorie, 14. Vorles. § 2. S. 145. Z. 5." The page was opened by the planck task (pp. 145-148, IMG; see ch31-planck).
 9. **Not provable, pp. 22-23.** "Denn man kann nicht beweisen, dass die Vertheilung auch immer molekular ungeordnet bleiben wird. In der That würde, wenn der Maxwell'sche Zustand aus irgend einem anderen entstanden ist, die exacte Umkehrung des ersteren nach genügend langer Zeit wieder den anderen liefern (vgl. 2. Hälfte des § 6). Es könnte also anfangs mit beliebiger Annäherung der Maxwell'sche Zustand bestehen und endlich in einen ganz anderen übergehen."
    (For one cannot prove that the distribution will also always remain molecular-disordered. In fact, if the Maxwell state has arisen from some other one, the exact reversal of the former would after a long enough time yield the other one again. The Maxwell state could therefore exist at first with any degree of approximation and finally pass into a quite different one.)
    p. 23: "Wir wollen nun ausdrücklich die Annahme machen, dass die Bewegung molar- und molekular-ungeordnet ist und auch in aller Folgezeit bleibt." (We now expressly make the assumption that the motion is molar- and molecular-disordered and also remains so for all following time.)
@@ -305,7 +305,7 @@ The 1896 side is read IMG in this run. The 1872 and 1877 sides are taken from th
 | probability count | a finite-difference version of the proof (cited in 1896, p. 34, as Abschn. II) | October: counting, then, on a stated assumption that the result extends to any body, the general proposition that the measure always grows or stays constant (pp. 428-430) | § 6: Z = n!/∏(n_i ω)!, − H = logarithm of the probability apart from a constant (p. 59), with the reference to the 1877 paper; § 8: growth in nature shows real gases behave like molecular-disordered ones (p. 60) |
 | compound molecules | pp. 338-351, assumption in words (pp. 338, 340-341) | October, pp. 431-434: the measure carried to mixtures and compound molecules | Part II §§ 74-81; uniqueness of the equilibrium distribution not proved in full generality (p. 218) |
 
-Reading of the change (judgement of the agent, not a statement of Boltzmann): the mathematics of the decrease of H is that of 1872 in a new form; what 1896 adds is that the condition on the collision count has a name, a definition and an explicit place in time, and that the result is called a probability theorem. The 1878 paper "Weitere Bemerkungen" (II 78), which Boltzmann cites for an earlier statement of the condition (p. 20 footnote), was not opened.
+Reading of the change (judgement of the agent, not a statement of Boltzmann): the mathematics of the decrease of H is that of 1872 in a new form; compared with 1872 and 1877, the book adds that the condition on the collision count has a name, a definition and an explicit place in time, and that the result is called a probability theorem. The name is earlier than the book: Boltzmann, Ann. 55 (1895), p. 223, "molecular ungeordnet ist und bleibt" (ch31-planck). [Corrected at integration, 2026-12-22.] The 1878 paper "Weitere Bemerkungen" (II 78), which Boltzmann cites for an earlier statement of the condition (p. 20 footnote), was not opened.
 
 ## 6. Measured findings
 
@@ -319,7 +319,7 @@ The two books report no measurement by Boltzmann in the pages read. Printed valu
 | --- | --- | --- |
 | collision formula is an assumption | Burbury, Nature, Bd. 51, S. 78, 22. November 1894 | task recurrence found the letter; see `ch31-recurrence.md` |
 | earlier statement of the same | Boltzmann, Weitere Bemerkungen über Wärmetheorie, Wien. Sitzungsber. Bd. 78, June 1878 | NO |
-| assumption inside the probability concept | Kirchhoff, Vorlesungen über Wärmetheorie, 14. Vorles. § 2, S. 145, Z. 5 | NO |
+| assumption inside the probability concept | Kirchhoff, Vorlesungen über Wärmetheorie, 14. Vorles. § 2, S. 145, Z. 5 | IMG (planck task) |
 | form of the H proof | H. A. Lorentz (p. 32; no place cited there) | NO |
 | reversal remark | Loschmidt (p. 42) | chapter 28 treats it |
 | reversal proof of Maxwell's law | Planck (pp. 44-45) | task planck |
@@ -387,7 +387,7 @@ Burbury and Bryan are not in either preface. Burbury is in the text (Part I, p. 
 #### Other persons named in Part I, §§ 1 to 8
 
 - § 1: Clausius, Robert Mayer, Wilhelm Weber, Maxwell (p. 3: "On stresses in rarefied gases"), Kundt and Warburg (Pogg. Ann. 155, S. 341, 1875), Hertz, Kirchhoff (p. 6: theories are to nature as letters to sounds).
-- § 5: H. A. Lorentz (p. 32, the form of the proof). Class: Tie (Lorentz gave Boltzmann the form of the proof; date and occasion not stated here).
+- § 5: H. A. Lorentz (p. 32, the form of the proof). Class: Use of work. No document of contact was found; date and occasion are not stated here.
 - § 6: Loschmidt (p. 42); Planck (pp. 44-45); Schlömilch (Stirling).
 - § 8: Kundt and Warburg (κ for mercury), Ramsay (argon, helium), p. 57.
 
@@ -443,7 +443,7 @@ Burbury and Bryan are not in either preface. Burbury is in the text (Part I, p. 
 
 ### L31-G05
 - claim: Boltzmann prints the proof of the minimum theorem in the form that H. A. Lorentz gave to it.
-- class: tie
+- class: content of a paper
 - source: Boltzmann, Gastheorie I, 1896, p. 32; first printing.
 - type: D
 - quote: "so will ich ihn hier in der Form, die ihm durch H. A. Lorentz gegeben wurde, wiedergeben."
@@ -609,7 +609,7 @@ Burbury and Bryan are not in either preface. Burbury is in the text (Part I, p. 
 
 ## 10. Not found, not legible, open; sites and tools
 
-- Not opened: Boltzmann, Weitere Bemerkungen (June 1878); Kirchhoff, p. 145; Lorentz's papers; Jäger 1896; van der Waals 1896; Staigmüller 1898; Gibbs; Mach; Ostwald 1895; Lanford 1975.
+- Not opened: Boltzmann, Weitere Bemerkungen (June 1878); Lorentz's papers; Jäger 1896; van der Waals 1896; Staigmüller 1898; Gibbs; Mach; Ostwald 1895; Lanford 1975.
 - No errata list for either Part was found or opened.
 - Date of issue of each Part: not found.
 - Part II §§ 3-24, 26-31, 33-34, 36, 38-41, 47, 49-51, 55-57, 59-61, 63-70, 75-86: not read line by line.

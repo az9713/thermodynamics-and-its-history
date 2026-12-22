@@ -151,4 +151,14 @@ B2 = {"1 Hood":[1.00,1.19,1.43,1.70,2.04,2.43,2.91,3.47,4.96,5.92,7.07],
 for name, *_, rows in S:
     r = lambda col: rms([math.log(k/c) for (t, k), c in zip(rows, col)])
     print(f"{name}: printed columns, rms(1) {r(B1[name]):.4f}" + (f" own {r(B2[name]):.4f}" if name in B2 else ""))
+# Hood, Table I, p. 326: b at 10..25, 28, 30, 32 C (ratios only between neighbouring degrees)
+_b=[3327.8,3025,2752.9,2503,2282.7,2055.7,1920.8,1733,1577.4,1452.6,1325.4,1216.8,1123,1002.3,924.5,869]
+_r=[_b[i]/_b[i+1] for i in range(len(_b)-1)]
+print('Table I ratios',round(min(_r),3),round(max(_r),3),'rise 10-32',round(3327.8/465.3,2))
+assert round(3327.8/465.3,2)==7.15
+# printed ratios for 28, 30, 32 C (1.099, 1.090, 1.088) are per degree
+for hi,lo,n,pr in ((869,654.8,3,1.099),(654.8,551.2,2,1.090),(551.2,465.3,2,1.088)):
+    assert abs((hi/lo)**(1/n)-pr)<0.0015
+assert round(4.2/1.65,1)==2.5 and round(4.2/3.6,2)==1.17 and (12820-12790)*2==60
+assert abs(0.1531/0.00168-91)<2
 print("PASS")

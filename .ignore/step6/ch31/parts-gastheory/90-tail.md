@@ -10,7 +10,7 @@ The two books report no measurement by Boltzmann in the pages read. Printed valu
 | --- | --- | --- |
 | collision formula is an assumption | Burbury, Nature, Bd. 51, S. 78, 22. November 1894 | task recurrence found the letter; see `ch31-recurrence.md` |
 | earlier statement of the same | Boltzmann, Weitere Bemerkungen über Wärmetheorie, Wien. Sitzungsber. Bd. 78, June 1878 | NO |
-| assumption inside the probability concept | Kirchhoff, Vorlesungen über Wärmetheorie, 14. Vorles. § 2, S. 145, Z. 5 | NO |
+| assumption inside the probability concept | Kirchhoff, Vorlesungen über Wärmetheorie, 14. Vorles. § 2, S. 145, Z. 5 | IMG (planck task) |
 | form of the H proof | H. A. Lorentz (p. 32; no place cited there) | NO |
 | reversal remark | Loschmidt (p. 42) | chapter 28 treats it |
 | reversal proof of Maxwell's law | Planck (pp. 44-45) | task planck |
@@ -66,7 +66,7 @@ Persons and classes: table in section 7a below (prefaces and Part I). Added from
 
 ### L31-G05
 - claim: Boltzmann prints the proof of the minimum theorem in the form that H. A. Lorentz gave to it.
-- class: tie
+- class: content of a paper
 - source: Boltzmann, Gastheorie I, 1896, p. 32; first printing.
 - type: D
 - quote: "so will ich ihn hier in der Form, die ihm durch H. A. Lorentz gegeben wurde, wiedergeben."
@@ -232,7 +232,7 @@ Persons and classes: table in section 7a below (prefaces and Part I). Added from
 
 ## 10. Not found, not legible, open; sites and tools
 
-- Not opened: Boltzmann, Weitere Bemerkungen (June 1878); Kirchhoff, p. 145; Lorentz's papers; Jäger 1896; van der Waals 1896; Staigmüller 1898; Gibbs; Mach; Ostwald 1895; Lanford 1975.
+- Not opened: Boltzmann, Weitere Bemerkungen (June 1878); Lorentz's papers; Jäger 1896; van der Waals 1896; Staigmüller 1898; Gibbs; Mach; Ostwald 1895; Lanford 1975.
 - No errata list for either Part was found or opened.
 - Date of issue of each Part: not found.
 - Part II §§ 3-24, 26-31, 33-34, 36, 38-41, 47, 49-51, 55-57, 59-61, 63-70, 75-86: not read line by line.

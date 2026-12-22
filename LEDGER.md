@@ -39699,3 +39699,815 @@ The reports with each claim's access level are in EVIDENCE.md Part 34.
 - translation: "there soon developed an extensive correspondence with Wilhelm Ostwald in Leipzig" (translation by the agent)
 - edition opened: same, leaf 60, IMG
 - limits: letters not opened.
+
+# Chapter 31, "The second law: a principle or a probability"
+
+The reports with each claim's access level are in EVIDENCE.md Part 35.
+
+## Planck on the second law, 1879 to 1897, and Clausius's last theory
+
+### L31-P01
+- claim: In the dissertation of 1879 Planck stated as the most general form of the second law that the entropy value of every process is positive or zero.
+- class: content of a paper
+- source: M. Planck, Über den zweiten Hauptsatz der mechanischen Wärmetheorie, München 1879, p. 37; first printing.
+- type: D
+- quote: "Der Entropiewerth eines jeden Prozesses ist positiv oder auch = 0."
+- translation: "The entropy value of every process is positive or else zero." (translation by the agent)
+- edition opened: https://edoc.hu-berlin.de/bitstream/handle/18452/734/planck.pdf, PDF page 20, IMG
+- limits: Shown for bodies fixed by temperature and volume; the rest is called hypothetical (p. 43).
+
+### L31-P02
+- claim: The starting principle of 1879 is that an ideal gas cannot reduce its volume at constant temperature without compensation.
+- class: content of a paper
+- source: the same, footnote pp. 10-11.
+- type: D
+- quote: "Ein vollkommenes Gas kann nicht ohne Compensation bei gleichbleibender Temperatur sein Volumen verkleinern."
+- translation: "An ideal gas cannot, without compensation, reduce its volume at constant temperature." (translation by the agent)
+- edition opened: the same URL, PDF page 7, IMG
+- limits: none
+
+### L31-P03
+- claim: Planck wrote in 1879 that the second law makes a return of the world to an earlier state impossible.
+- class: quote
+- source: the same, p. 1.
+- type: D
+- quote: "so dass eine Rückkehr der Welt in einen schon früher einmal innegehabten Zustand unmöglich ist"
+- translation: "so that a return of the world to a state once held before is impossible" (translation by the agent)
+- edition opened: the same URL, PDF page 2, IMG
+- limits: Written before the recurrence dispute; no document shows that Planck took it up again in 1896.
+
+### L31-P04
+- claim: In a paper dated München, December 1881, Planck wrote that the second law, carried through consistently, is incompatible with finite atoms.
+- class: quote
+- source: M. Planck, "Verdampfen, Schmelzen und Sublimiren", Ann. Phys. Chem. 15 (1882), pp. 474-475; first printing.
+- type: D
+- quote: "Der zweite Hauptsatz der mechanischen Wärmetheorie, consequent durchgeführt, ist unverträglich mit der Annahme endlicher Atome."
+- translation: "The second law of the mechanical theory of heat, carried through consistently, is incompatible with the assumption of finite atoms." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1882_15_3, leaves 137-138, IMG
+- limits: Planck calls the fact already known and the outcome of the fight premature to predict.
+
+### L31-P05
+- claim: In the same paper Planck expected that atomism would have to be given up in favour of continuous matter.
+- class: quote
+- source: the same, p. 475.
+- type: D
+- quote: "dass man trotz der grossen bisherigen Erfolge der atomistischen Theorie sich schliesslich doch noch einmal zu einer Aufgabe derselben und zur Annahme einer continuirlichen Materie wird entschliessen müssen"
+- translation: "that despite the great successes of the atomic theory so far, one will finally have to give it up and assume continuous matter" (translation by the agent)
+- edition opened: the same, leaf 138, IMG
+- limits: Stated as what "verschiedenartige Anzeichen" seem to indicate.
+
+### L31-P06
+- claim: In 1887 Planck stated that the entropy of a system at the end of a process is always greater than, or in the limit equal to, that at the start.
+- class: content of a paper
+- source: M. Planck, Ann. Phys. Chem. 30 (1887), p. 565.
+- type: D
+- quote: "Die Entropie eines materiellen Systems im Endzustand eines Prozesses ist stets grösser (im Grenzfall ebensogross) wie im Anfangszustand."
+- translation: "The entropy of a material system in the final state of a process is always greater (in the limit just as great) than in the initial state." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1887_30_4, leaf 20, IMG
+- limits: p. 566 adds that all changed bodies must be counted.
+
+### L31-P07
+- claim: Planck wrote in 1887 that all the memoir's results stand or fall with Clausius's principle.
+- class: quote
+- source: the same, p. 582.
+- type: D
+- quote: "dass sie also sämmtlich zugleich mit diesem Grundsatz stehen und fallen"
+- translation: "that they therefore all stand and fall together with this principle" (translation by the agent)
+- edition opened: the same, leaf 37, IMG
+- limits: none
+
+### L31-P08
+- claim: Planck and Pulfrich edited Clausius's unfinished third volume and added no sentence of theory to the text.
+- class: act
+- source: preface of the editors, R. Clausius, Die kinetische Theorie der Gase, 1889-1891, p. VI.
+- type: D
+- quote: "keinen einzigen Satz in den Text aufzunehmen brauchten, der nicht vom Verfasser selbst niedergeschrieben wäre"
+- translation: "did not need to take into the text a single sentence that had not been written by the author himself" (translation by the agent)
+- edition opened: https://archive.org/details/diemechanischew04claugoog, PDF index 12, IMG
+- limits: Joint statement; the split of work between the editors is not stated. The claim is about the text: the editors' note on p. 87 holds a derivation that is used on p. 96.
+
+### L31-P09
+- claim: The editors reported that the new third section has some inconsistencies, unnecessary repetitions and references to passages not yet treated.
+- class: content of a paper
+- source: the same, p. IX.
+- type: D
+- quote: "So finden sich in dem Entwurfe zu diesem Abschnitt einige Ungereimtheiten, unnöthige Wiederholungen und Verweisungen auf Stellen, die noch nicht abgehandelt sind."
+- translation: "Thus the draft of this section contains some inconsistencies, unnecessary repetitions and references to places not yet treated." (translation by the agent)
+- edition opened: the same, PDF index 15, IMG
+- limits: The same page calls the section complete in content.
+
+### L31-P10
+- claim: At Halle on 24 September 1891 Planck said that the difficulties of kinetic gas theory had piled up with each attempt to build it out.
+- class: quote
+- source: M. Planck, "Allgemeines zur neueren Entwicklung der Wärmetheorie", Z. phys. Chem. 8 (1891), p. 648; first printing.
+- type: D
+- quote: "bei jedem Versuch, diese Theorie sorgfältiger auszubauen, haben sich die Schwierigkeiten in bedenklicher Weise gehäuft"
+- translation: "with every attempt to build out this theory more carefully, the difficulties have piled up in a serious way" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1891_8, leaf 655, IMG
+- limits: The printed lecture; the spoken words are not recorded otherwise.
+
+### L31-P11
+- claim: In the same lecture Planck did not call it unthinkable that a limit of the validity of the second law would one day be found.
+- class: quote
+- source: the same, p. 656.
+- type: D
+- quote: "was ich durchaus nicht als undenkbar hinstellen möchte"
+- translation: "which I by no means wish to call unthinkable" (translation by the agent)
+- edition opened: the same, leaf 663, IMG
+- limits: The words refer to the method of ideal processes leading astray; the limit is named for those processes "und vielleicht auch des zweiten Hauptsatzes".
+
+### L31-P12
+- claim: Boltzmann ascribed to Planck in 1894 the opinion that gas theory is not worth the acuteness spent on it.
+- class: content of a paper
+- source: L. Boltzmann, Ann. Phys. Chem. 53 (1894), pp. 955-956; reprint of the Bavarian Academy note.
+- type: D
+- quote: "wie der Herausgeber des in Rede stehenden Theiles der Kirchhoff'schen Vorlesungen die Gastheorie des auf sie aufgewandten Scharfsinnes unwerth achten"
+- translation: "who, like the editor of the part of Kirchhoff's lectures in question, hold gas theory unworthy of the acuteness spent on it" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1894_53_12, leaves 366-367, IMG
+- limits: An ascription; Planck neither confirms nor denies it (Ann. 55, p. 220).
+
+### L31-P13
+- claim: Planck answered that he had made Boltzmann's objection to himself and acknowledged that it is justified.
+- class: tie
+- source: M. Planck, Ann. Phys. Chem. 55 (1895), p. 221; reprint of the Academy note of 1894.
+- type: D
+- quote: "Den Boltzmann'schen Einwand habe ich mir seinerzeit ebenfalls gemacht"
+- translation: "I too made Boltzmann's objection to myself at the time" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1895_55_5, leaf 220, IMG
+- limits: Planck then offers another argument based on reversing all velocities.
+
+### L31-P14
+- claim: Boltzmann replied that Planck had given the proof a promising change.
+- class: tie
+- source: L. Boltzmann, Ann. Phys. Chem. 55 (1895), p. 223.
+- type: D
+- quote: "Hr. Planck gab demselben nun durch Beiziehung eines oft verwendeten Princips eine vielversprechende Abänderung."
+- translation: "Mr. Planck now gave it, by bringing in an often used principle, a promising modification." (translation by the agent)
+- edition opened: the same, leaf 222, IMG
+- limits: The same page adds the assumption the argument needs.
+
+### L31-P15
+- claim: In 1896 Planck said he did not intend there to defend the mechanical view of nature and was testing only the mathematical warrant of energetics.
+- class: content of a paper
+- source: M. Planck, "Gegen die neuere Energetik", Ann. Phys. Chem. 57 (1896), p. 73.
+- type: D
+- quote: "Ich beabsichtige an dieser Stelle nicht, für die mechanische Naturanschauung in die Schranken zu treten"
+- translation: "I do not intend at this place to enter the lists for the mechanical view of nature" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_1, leaf 84, IMG
+- limits: none
+
+### L31-P16
+- claim: Planck's objection was that a volume energy of a gas has no meaning, because the integral of p dv depends on the path.
+- class: content of a paper
+- source: the same, p. 74.
+- type: D
+- quote: "Daher hat es überhaupt gar keinen Sinn, von einer Volumenenergie des Gases zu reden, als von einer physikalischen Grösse, mit der gerechnet werden kann."
+- translation: "Hence it has no sense at all to speak of a volume energy of the gas as of a physical quantity with which one can calculate." (translation by the agent)
+- edition opened: the same, leaf 85, IMG
+- limits: No living opponent is named on pp. 72-78.
+
+### L31-P17
+- claim: In the preface dated April 1897 Planck called the atomic method the most perfect one, if it could be carried out exactly.
+- class: quote
+- source: M. Planck, Vorlesungen über Thermodynamik, Leipzig 1897, p. IV; first edition.
+- type: D
+- quote: "sie wäre daher, wenn sie sich exakt durchführen liesse, jedenfalls als die vollkommenste zu bezeichnen"
+- translation: "it would therefore, if it could be carried out exactly, certainly have to be called the most perfect" (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenbert00plangoog, PDF index 9, IMG
+- limits: The same page reports obstacles insurmountable for the time being.
+
+### L31-P18
+- claim: The axiom of 1897 is that no periodic machine can do nothing but lift a load and cool a heat reservoir.
+- class: content of a paper
+- source: the same, § 116, p. 80.
+- type: D
+- quote: "Es ist unmöglich, eine periodisch funktionirende Maschine zu construiren, die weiter nichts bewirkt als Hebung einer Last und Abkühlung eines Wärmereservoirs."
+- translation: "It is impossible to construct a periodically working machine that does nothing further than lift a load and cool a heat reservoir." (translation by the agent)
+- edition opened: the same, PDF index 93, IMG
+- limits: none
+
+### L31-P19
+- claim: The statement of 1897 is that every process in nature increases the sum of the entropies of all bodies taking part, and in the reversible limit leaves it unchanged.
+- class: content of a paper
+- source: the same, § 133, p. 93.
+- type: D
+- quote: "Jeder in der Natur stattfindende physikalische und chemische Prozess verläuft in der Art, dass die Summe der Entropieen sämmtlicher an dem Prozess irgendwie betheiligten Körper vergrössert wird."
+- translation: "Every physical and chemical process in nature runs in such a way that the sum of the entropies of all bodies in any way taking part in it is increased." (translation by the agent)
+- edition opened: the same, PDF index 106, IMG
+- limits: The general case is asserted (§ 132), not written out.
+
+### L31-P20
+- claim: Planck wrote in 1897 that the law in its general form is either right or wrong.
+- class: quote
+- source: the same, § 136, p. 96.
+- type: D
+- quote: "Dieser Satz, in dieser Allgemeinheit ausgesprochen, ist entweder richtig oder falsch"
+- translation: "This sentence, stated in this generality, is either right or wrong" (translation by the agent)
+- edition opened: the same, PDF index 109, IMG
+- limits: No person and no probability argument is named on pp. 95-97.
+
+### L31-P21
+- claim: Zermelo was Planck's assistant at the Berlin Institute for Theoretical Physics from 1894 to 1897.
+- class: tie
+- source: V. Peckhaus, "Zermelo, Ernst Friedrich Ferdinand", Neue Deutsche Biographie 28 (2024), pp. 659-660.
+- type: H
+- quote: "1894–97 war er Assistent von Max Planck"
+- translation: "1894-97 he was assistant to Max Planck" (translation by the agent)
+- edition opened: https://www.deutsche-biographie.de/sfz143025.html, SEC
+- limits: Ebbinghaus 2007 gives December 1894 to September 1897 and quotes Zermelo to Klein, 19 July 1897.
+
+### L31-P22
+- claim: In the third volume Clausius wrote that the conclusions of the first volume rest on general propositions that need no assumption on the nature of heat.
+- class: content of a paper
+- source: R. Clausius, Die kinetische Theorie der Gase, 1889-1891, p. 1.
+- type: D
+- quote: "Alle dort gezogenen Schlüsse beruhen auf einigen allgemeinen Sätzen, die man als richtig anerkennen kann, ohne eine bestimmte Annahme über die Natur der Wärme zu machen."
+- translation: "All conclusions drawn there rest on some general propositions that can be accepted as right without a definite assumption on the nature of heat." (translation by the agent)
+- edition opened: https://archive.org/details/diemechanischew04claugoog, PDF index 23, IMG
+- limits: Says nothing on whether the second law is exact.
+
+### L31-P23
+- claim: Clausius judged that Maxwell's 1860 viscosity formula rested on an oversight in the averaging.
+- class: content of a paper
+- source: the same, p. 98.
+- type: D
+- quote: "Maxwell aber hat das Versehen gemacht, dass er diesen Bruch überhaupt nicht in solcher Weise bildet"
+- translation: "But Maxwell made the oversight of not forming this fraction in such a way at all" (translation by the agent)
+- edition opened: the same, PDF index 120, IMG
+- limits: Judgement in print; no answer searched.
+
+## Nature 1894 to 1895, Poincaré, Zermelo and Boltzmann
+
+### L31-R01
+- claim: Culverwell asked in Nature what the H-theorem proves.
+- class: quote
+- source: E. P. Culverwell, "Dr. Watson's Proof of Boltzmann's Theorem on Permanence of Distributions", Nature, vol. 50, 1894, p. 617; letter dated Trinity College, Dublin, October 12; issue of 25 October 1894; first printing.
+- type: D
+- quote: "Will some one say exactly what the H-theorem proves?"
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1894-10-25_50_1304 , PDF page index 4, IMG
+- limits: The letter is about Watson's book; Culverwell says that Boltzmann's own proof was not known to the writer.
+
+### L31-R02
+- claim: Burbury answered that the proof holds under condition A, which the reversed motion does not satisfy.
+- class: content of a paper
+- source: S. H. Burbury, "Boltzmann's Minimum Function", Nature, vol. 51, p. 78; dated November 12; issue of 22 November 1894; first printing.
+- type: D
+- quote: "The objection is wrong because in your reverse motion condition A is not fulfilled."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1894-11-22_51_1308 , PDF page index 5, IMG
+- limits: none.
+
+### L31-R03
+- claim: Boltzmann gave the idea of an equilibrium universe with fluctuations as the idea of his assistant Dr. Schuetz.
+- class: tie
+- source: Ludwig Boltzmann, "On Certain Questions of the Theory of Gases", Nature, vol. 51, p. 415; issue of 28 February 1895; first printing.
+- type: D
+- quote: "I will conclude this paper with an idea of my old assistant, Dr. Schuetz. We assume that the whole universe is, and rests for ever, in thermal equilibrium. [...] Assuming the universe great enough, the probability that such a small part of it as our world should be in its present state, is no longer small. If this assumption were correct, our world would return more and more to thermal equilibrium; but because the whole universe is so great, it might be probable that at some future time some other world might deviate as far from thermal equilibrium as our world does at present. Then the afore-mentioned H-curve would form a representation of what takes place in the universe. The summits of the curve would represent the worlds where visible motion and life exist."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-28_51_1322 , PDF page index 6, IMG
+- limits: "[...]" marks sentences left out. The letter gives no given name and no date for the assistant post.
+
+### L31-R04
+- claim: Boltzmann stated that the equations of motion alone cannot prove that H always decreases.
+- class: quote
+- source: the same letter, p. 414.
+- type: D
+- quote: "It can never be proved from the equations of motion alone, that the minimum function H must always decrease. It can only be deduced from the laws of probability, that if the initial state is not specially arranged for a certain purpose, but haphazard governs freely, the probability that H decreases is always greater than that it increases."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-28_51_1322 , PDF page index 5, IMG
+- limits: none.
+
+### L31-R05
+- claim: Boltzmann named condition A at later times as the weakest point of the demonstration.
+- class: quote
+- source: Ludwig Boltzmann, "On the Minimum Theorem in the Theory of Gases", Nature, vol. 52, p. 221; dated Vienna, June 20; issue of 4 July 1895; first printing.
+- type: D
+- quote: "The last remark made by Mr. Burbury points out, indeed, the weakest point of the demonstration of the H-theorem. If condition (A) is fulfilled at t=0, it is not a mechanical necessity that it should be fulfilled at all subsequent times."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-07-04_52_1340 , PDF page index 4, IMG
+- limits: In the same letter he argues that a large system with a long mean path keeps the condition; this is not a proof.
+
+### L31-R06
+- claim: Bryan reports that Boltzmann spoke at the British Association meeting at Oxford in 1894 and that Bryan had several conversations with him.
+- class: tie
+- source: G. H. Bryan, "Prof. Boltzmann and the Kinetic Theory of Gases", Nature, vol. 51, p. 31; dated Peterhouse, October 23; issue of 8 November 1894; first printing.
+- type: D
+- quote: "Having had several conversations with him, both during and after the British Association meeting, I gather that his views are not nearly so pessimistic as the opponents of the kinetic theory would wish to maintain."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1894-11-08_51_1306 , PDF page index 6, IMG
+- limits: The subject is the specific heats, not the H-theorem.
+
+### L31-R07
+- claim: Culverwell recalled Boltzmann's reply at Oxford: the theory was a piece of pure mathematics, and physicists must say how far it applies to gases.
+- class: act
+- source: E. P. Culverwell, "The Kinetic Theory of Gases", Nature, vol. 51, pp. 78-79; dated November 10; issue of 22 November 1894; first printing.
+- type: D
+- quote: "He said that the theory as it left his hands was a mathematical theorem, a piece of pure mathematics, and that it was for physicists to say how far it applied to gases"
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1894-11-22_51_1308 , PDF page indexes 5-6, IMG
+- limits: Written from memory ("As far as I recollect"); it corrects Bryan's account.
+
+### L31-R08
+- claim: Poincaré stated in 1889 that the increase of entropy and Hamiltonian least action cannot be reconciled.
+- class: content of a paper
+- source: H. Poincaré, "Sur les tentatives d'explication mécanique des principes de la Thermodynamique", Comptes rendus, vol. 108, no. 11, 1889, pp. 550-553; séance of 18 March 1889 (heading of the number, leaf 1); first printing.
+- type: D
+- quote: "Nous devons donc conclure que les deux principes de l'augmentation de l'entropie et de la moindre action (entendu au sens hamiltonien) sont inconciliables."
+- translation: "We must therefore conclude that the two principles, the increase of entropy and least action (in Hamilton's sense), are irreconcilable." (translation by the agent)
+- edition opened: https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1889-03-18_108_11 , leaf 10, IMG
+- limits: The note states one step ("il est aisé de s'assurer") without proof.
+
+### L31-R09
+- claim: Poincaré's Theorem I says that in a bounded region with invariant volume there are trajectories that cross any small region infinitely often.
+- class: content of a paper
+- source: H. Poincaré, "Sur le problème des trois corps et les équations de la dynamique", Acta Mathematica, vol. 13, 1890, p. 69; first printing.
+- type: D
+- quote: "Supposons que le point P reste à distance finie, et que le volume ∫dx₁ dx₂ dx₃ soit un invariant intégral; si l'on considère une région r₀ quelconque, quelque petite que soit cette région, il y aura des trajectoires qui la traverseront une infinité de fois."
+- translation: "Suppose that the point P stays at finite distance, and that the volume is an integral invariant; if one considers any region r0, however small, there will be trajectories that cross it an infinity of times." (translation by the agent)
+- edition opened: https://archive.org/details/actamathematica13upps , leaf 79, IMG
+- limits: The proof step with nested regions needs closed balls (agent's repair).
+
+### L31-R10
+- claim: Zermelo concluded that bounded systems of the mechanical theory have no irreversible processes for all initial states of any region.
+- class: content of a paper
+- source: E. Zermelo, "Ueber einen Satz der Dynamik und die mechanische Wärmetheorie", Annalen der Physik und Chemie, vol. 57, 1896, p. 490; dated Berlin, December 1895; first printing.
+- type: D
+- quote: "In einem System beliebig vieler materieller Punkte, deren Beschleunigungen nur von ihrer Lage im Raum abhängen, gibt es keine „irreversiblen" Vorgänge für alle Anfangszustände, die ein noch so kleines Gebiet von endlicher Ausdehnung erfüllen, falls sowohl die Coordinaten als die Geschwindigkeiten der Punkte endliche Grenzen niemals überschreiten."
+- translation: "In a system of any number of material points whose accelerations depend only on their position, there are no irreversible processes for all initial states that fill a region of finite extension, however small, if coordinates and velocities never pass finite limits." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_3 , leaf 93, IMG
+- limits: Exceptional initial states are not excluded (p. 492).
+
+### L31-R11
+- claim: Boltzmann accepted Poincaré's theorem and rejected its application to heat.
+- class: quote
+- source: Ludwig Boltzmann, "Entgegnung auf die wärmetheoretischen Betrachtungen des Hrn. E. Zermelo", Annalen der Physik und Chemie, vol. 57, 1896, p. 773; dated Wien, 20 March 1896; first printing.
+- type: D
+- quote: "Der von Hrn. Zermelo zu Anfang auseinander gesetzte Satz Poincaré's ist selbstverständlich richtig, aber dessen Anwendung auf die Wärmetheorie ist es nicht."
+- translation: "The theorem of Poincaré that Mr. Zermelo sets out at the start is of course correct, but its application to the theory of heat is not." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_4 , leaf 184, IMG
+- limits: In January 1897 he rejected Zermelo's proof of the theorem (L31-R21).
+
+### L31-R12
+- claim: Boltzmann stated in 1896 that he had already stressed that the second law is only a probability theorem.
+- class: quote
+- source: the same paper, p. 773.
+- type: D
+- quote: "An derselben Stelle habe ich auch betont, dass der zweite Hauptsatz vom moleculartheoretischen Standpunkte ein blosser Wahrscheinlichkeitssatz ist."
+- translation: "At the same place I also stressed that from the standpoint of molecular theory the second law is merely a theorem of probability." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_4 , leaf 184, IMG
+- limits: The papers of 1877 and 1878 in the footnote were not opened in this stage.
+
+### L31-R13
+- claim: Zermelo answered that the printed recurrence number concerns one exact state, and that a physical state can return much sooner.
+- class: content of a paper
+- source: E. Zermelo, "Ueber mechanische Erklärungen irreversibler Vorgänge", Annalen der Physik und Chemie, vol. 59, 1896, p. 794; dated Berlin, 15 September 1896; first printing.
+- type: D
+- quote: "Nur seine numerische Abschätzung (p. 782—784), der er einen einzelnen exceptionellen Anfangszustand, eine ganz bestimmte Combination der Molecüle zu Grunde legt, kann ich hier nicht für maassgebend halten; handelt es sich doch in der Praxis immer nur um den „physikalischen Zustand“, der durch sehr viel verschiedene Combinationen verwirklicht werden und darum auch sehr viel früher wiederkehren kann."
+- translation: "Only his numerical estimate (pp. 782-784), which he bases on one single exceptional initial state, one quite definite combination of the molecules, I cannot regard here as decisive; in practice it is always only a matter of the physical state, which is realised by very many different combinations and can therefore also return very much sooner." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_59_4 , leaf 123, IMG
+- limits: none.
+
+### L31-R14
+- claim: Boltzmann explained the second law by the unprovable assumption A of a very improbable state of the universe.
+- class: quote
+- source: Ludwig Boltzmann, "Zu Hrn. Zermelo's Abhandlung „Ueber die mechanische Erklärung irreversibler Vorgänge"", Annalen der Physik und Chemie, vol. 60, 1897, p. 392; dated Wien, 16 December 1896; first printing.
+- type: D
+- quote: "Der 2. Hauptsatz wird mechanisch durch die natürlich unbeweisbare Annahme A erklärt, dass das Universum, wenn man es als mechanisches System auffasst, oder wenigstens ein sehr ausgedehnter, uns umgebender Theil desselben von einem sehr unwahrscheinlichen Zustande ausging und sich noch in einem solchen befindet."
+- translation: "The second law is explained mechanically by the assumption A, which of course cannot be proved, that the universe, taken as a mechanical system, or at least a very extended part of it around us, started from a very improbable state and is still in one." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1897_60_2 , leaf 201, IMG
+- limits: none.
+
+### L31-R15
+- claim: Boltzmann called the fluctuation picture the only way to think the second law without a one-way change of the whole universe.
+- class: quote
+- source: the same paper, p. 396.
+- type: D
+- quote: "Diese Methode scheint mir die einzige, wonach man den 2. Hauptsatz, den Wärmetod jeder Einzelwelt ohne eine einseitige Aenderung des ganzen Universums von einem bestimmten Anfangs- gegen einen schliesslichen Endzustand denken kann."
+- translation: "This method seems to me the only one by which one can think the second law, the heat death of each single world, without a one-sided change of the whole universe from a definite first state toward a final state." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1897_60_2 , leaf 205, IMG
+- limits: Schuetz is not named in this paper.
+
+### L31-R16
+- claim: A secondary biography says that Zermelo was assistant to Planck in Berlin after the doctorate of 1894.
+- class: tie
+- source: J. J. O'Connor and E. F. Robertson, "Ernst Friedrich Ferdinand Zermelo", MacTutor History of Mathematics.
+- type: H
+- quote: "After the award of his doctorate, Zermelo remained at the University of Berlin where he was appointed assistant to Planck who held the chair of theoretical physics there."
+- translation: original in English.
+- edition opened: https://mathshistory.st-andrews.ac.uk/Biographies/Zermelo/ , SEC
+- limits: No primary document opened. The better source is Neue Deutsche Biographie 28 (2024), pp. 659-660 (L31-P21, L31-V12); use that one. [Corrected at integration, 2026-12-22.]
+
+### L31-R17
+- claim: Boltzmann and Culverwell disputed by name in Nature in 1895.
+- class: tie
+- source: Boltzmann, Nature, vol. 51, p. 415 (issue of 28 February 1895); E. P. Culverwell, "Professor Boltzmann's Letter on the Kinetic Theory of Gases", vol. 51, p. 581 (dated Dublin, March 6; issue of 18 April 1895).
+- type: D
+- quote: Boltzmann: "Mr. Culverwell is also wrong". Culverwell: "it is a little hard that Dr. Boltzmann should represent me as endeavouring to disprove his theorem when I expressly stated that while I did not know his proof, I supposed that it was all right."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-28_51_1322 , PDF page index 6; https://archive.org/details/sim_nature-uk_1895-04-18_51_1329 , PDF page index 4, IMG
+- limits: Boltzmann answers on the same page 581 (dated Paris, April 6). No private letter found.
+
+### L31-R18
+- claim: Boltzmann and Burbury answered each other by name in Nature in 1895.
+- class: tie
+- source: Boltzmann, Nature, vol. 51, p. 415; S. H. Burbury, "Boltzmann's Minimum Function", vol. 52, p. 104 (issue of 30 May 1895); Boltzmann, vol. 52, p. 221 (dated Vienna, June 20).
+- type: D
+- quote: Boltzmann, p. 415: "Hence Mr. Burbury is wrong, if he concedes that H increases in as many cases as it decreases". Burbury, p. 104: "or, as Herr Boltzmann would have us say, is more likely to be negative than positive." Boltzmann, p. 221: "The last remark made by Mr. Burbury points out, indeed, the weakest point of the demonstration of the H-theorem."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-05-30_52_1335 , PDF page index 7; the other two items as in L31-R03 and L31-R05, IMG
+- limits: No meeting found.
+
+### L31-R19
+- claim: Zermelo and Boltzmann answered each other by name in four papers of 1896 and 1897.
+- class: tie
+- source: Annalen der Physik und Chemie, vol. 57, p. 773 (Boltzmann) and vol. 59, p. 793 (Zermelo), titles of the two replies.
+- type: D
+- quote: "Entgegnung auf die wärmetheoretischen Betrachtungen des Hrn. E. Zermelo" (Boltzmann); "Ueber mechanische Erklärungen irreversibler Vorgänge. Eine Antwort auf Hrn. Boltzmann's „Entgegnung“" (Zermelo).
+- translation: "Reply to the considerations on the theory of heat of Mr. E. Zermelo"; "On mechanical explanations of irreversible processes. An answer to Mr. Boltzmann's 'Reply'" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_4 , leaf 184; https://archive.org/details/sim_annalen-der-physik_1896_59_4 , leaf 122, IMG
+- limits: No private letter searched.
+
+### L31-R20
+- claim: Boltzmann built the H-curve on draws from an urn and stated that it cannot have a property for increasing abscissae that it lacks for decreasing ones.
+- class: quote
+- source: Ludwig Boltzmann, "Ueber die sogenannte H-Curve", Mathematische Annalen, vol. 50, 1898, p. 329; dated Wien, Weihnachten 1897; first printing.
+- type: D
+- quote: "Es kann nicht möglich sein zu beweisen, dass sie eine Eigenschaft für wachsende Abscissen, nicht aber eben so gut für abnehmende besitze."
+- translation: "It cannot be possible to prove that it has a property for increasing abscissae but not just as well for decreasing ones." (translation by the agent)
+- edition opened: https://archive.org/details/sim_mathematische-annalen_1898_50 , leaf 332, IMG
+- limits: The model is a lottery with chance put in, not a gas.
+
+### L31-R21
+- claim: Boltzmann held that Poincaré's theorem is correct and that he had not agreed to Zermelo's proof of it.
+- class: quote
+- source: Ludwig Boltzmann, "Über einen mechanischen Satz Poincaré's", Wien. Ber. 106, 1897, pp. 12-20; read in Wissenschaftliche Abhandlungen, vol. III, p. 587.
+- type: D
+- quote: "Natürlich habe ich damit keineswegs dem von Hrn. Zermelo am zitierten Orte gegebenen Beweise des Poincaréschen Satzes zugestimmt."
+- translation: "Of course I have by no means thereby agreed to the proof of Poincaré's theorem that Mr. Zermelo gives at the place cited." (translation by the agent)
+- edition opened: https://archive.org/details/wissenschaftliche-abhandlungen , PDF page index 606, IMG
+- limits: Later witness (1909) with modernised spelling; first printing not opened.
+
+## Boltzmann's Lectures on Gas Theory, 1896 and 1898
+
+### L31-G01
+- claim: Boltzmann defines a molecular-disordered distribution as one for which the collision formula (17) and its two analogues are valid.
+- class: content of a paper
+- source: Boltzmann, Vorlesungen über Gastheorie, I. Theil, Leipzig: Barth, 1896, p. 21; first printing.
+- type: D
+- quote: "Die Gültigkeit der Formel 17 und der beiden analogen für die Zusammenstösse der Moleküle m untereinander, sowie der Moleküle m1 untereinander kann daher als Definition des Ausdruckes betrachtet werden: die Zustandsvertheilung ist molekular-ungeordnet."
+- translation: "The validity of formula 17 and of the two analogous ones for the collisions of the m molecules among themselves and of the m1 molecules among themselves can therefore be regarded as the definition of the expression: the distribution of states is molecular-disordered." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 33, IMG
+- limits: none.
+
+### L31-G02
+- claim: Boltzmann assumes expressly that the motion stays molar- and molecular-disordered for all later time.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 23; first printing.
+- type: D
+- quote: "Wir wollen nun ausdrücklich die Annahme machen, dass die Bewegung molar- und molekular-ungeordnet ist und auch in aller Folgezeit bleibt."
+- translation: "We now expressly make the assumption that the motion is molar- and molecular-disordered and also remains so for all following time." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 37, IMG
+- limits: p. 22 says that persistence cannot be proved.
+
+### L31-G03
+- claim: Boltzmann says that an ordered distribution very probably becomes a disordered one in a short time, if the mean free path is large.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 21; first printing.
+- type: D
+- quote: "Es wird daher eine molekular-geordnete, aber molar-ungeordnete Vertheilung höchst wahrscheinlich in kurzer Zeit auch in eine molekular-ungeordnete übergehen."
+- translation: "A molecular-ordered but molar-disordered distribution will therefore very probably also pass in a short time into a molecular-disordered one." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 33, IMG
+- limits: stated without proof.
+
+### L31-G04
+- claim: Boltzmann credits Burbury with bringing out clearly that the collision formula holds a special assumption.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 20; first printing.
+- type: D
+- quote: "In dieser Formel liegt, wie namentlich Burbury¹) klar hervorhebt, eine besondere Annahme."
+- translation: "In this formula there lies, as Burbury in particular clearly brings out, a special assumption." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 32, IMG
+- limits: the same footnote cites Boltzmann's own paper of June 1878 (not opened).
+
+### L31-G05
+- claim: Boltzmann prints the proof of the minimum theorem in the form that H. A. Lorentz gave to it.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 32; first printing.
+- type: D
+- quote: "so will ich ihn hier in der Form, die ihm durch H. A. Lorentz gegeben wurde, wiedergeben."
+- translation: "so I will give it here in the form that H. A. Lorentz gave to it." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 46, IMG
+- limits: no date or place of Lorentz's form is given there.
+
+### L31-G06
+- claim: Boltzmann states that the only assumption of the proof is molecular disorder at the start and later.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 38; first printing.
+- type: D
+- quote: "Die einzige hierbei gemachte Voraussetzung ist die, dass die Geschwindigkeitsvertheilung zu Anfang molekular ungeordnet war und es auch blieb."
+- translation: "The only assumption made here is that the velocity distribution was molecular-disordered at the start and also remained so." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 52, IMG
+- limits: hard spheres, no forces, mirror walls and uniformity are also assumed (pp. 15-17).
+
+### L31-G07
+- claim: Boltzmann answers Loschmidt that the state with reversed velocities is not molecular-disordered, so that the theorem does not apply to it.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, pp. 42-43; first printing.
+- type: D
+- quote: "denn die dort gemachte Annahme, dass die Zustandsvertheilung eine molekular ungeordnete sei, ist hier nicht erfüllt"
+- translation: "for the assumption made there, that the distribution of states is molecular-disordered, is not fulfilled here" (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaves 56-57, IMG
+- limits: none.
+
+### L31-G08
+- claim: Boltzmann judges that Planck's reversal proof of the Maxwell law does not seem to apply where gravity acts, while the minimum theorem stays valid.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 45; first printing.
+- type: D
+- quote: "scheint der Planck'sche Beweis nicht anwendbar zu sein, wogegen das Minimumtheorem gültig bleibt."
+- translation: "Planck's proof does not seem to be applicable, whereas the minimum theorem remains valid." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 59, IMG
+- limits: a judgement in print.
+
+### L31-G09
+- claim: Boltzmann calls the second law a probability theorem.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 60; first printing.
+- type: D
+- quote: "Der zweite Hauptsatz erweist sich sonach als ein Wahrscheinlichkeitssatz."
+- translation: "The second law thus proves to be a theorem of probability." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 74, IMG
+- limits: the text says that this is shown only in a special case so far.
+
+### L31-G10
+- claim: In September 1895 Boltzmann wrote that gas theory had gone out of fashion in Germany.
+- class: quote
+- source: Boltzmann, Gastheorie I, 1896, preface, p. v; first printing.
+- type: D
+- quote: "Denn erstens ist in Deutschland die Gastheorie, ich möchte sagen, aus der Mode gekommen"
+- translation: "For first, in Germany gas theory has gone, I might say, out of fashion" (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 9, IMG
+- limits: one person's judgement.
+
+### L31-G11
+- claim: Boltzmann states that the British Association meeting at Oxford and later letters from English researchers had great influence on the book.
+- class: tie
+- source: Boltzmann, Gastheorie I, 1896, preface, p. vi; first printing.
+- type: D
+- quote: "Von grossem Einflusse auf Inhalt und Darstellung war das, was ich auf der unvergesslichen Versammlung der British Association in Oxford und aus den darauf folgenden theils privaten, theils in der „Nature“ publicirten Briefen von zahlreichen englischen Forschern gelernt habe."
+- translation: "Of great influence on content and presentation was what I learned at the unforgettable meeting of the British Association in Oxford and from the following letters, partly private, partly published in Nature, of numerous English researchers." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 10, IMG
+- limits: no names in the preface.
+
+### L31-G12
+- claim: In August 1898 Boltzmann wrote that he had added the hardest parts so that less would have to be found again when gas theory was taken up later.
+- class: motive
+- source: Boltzmann, Gastheorie II, 1898, preface, p. vi; first printing.
+- type: D
+- quote: "Um aber doch, was in meinen Kräften steht, dazu beizutragen, dass, wenn man wieder zur Gastheorie zurückgreift, nicht allzuviel noch einmal entdeckt werden muss, nahm ich in das vorliegende Buch nun auch die schwierigsten, dem Missverständnisse am meisten ausgesetzten Theile der Gastheorie auf"
+- translation: "But to contribute what is in my power, so that when gas theory is taken up again not too much must be discovered once more, I have now included in this book also the hardest parts of gas theory, those most open to misunderstanding" (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 10, IMG
+- limits: a stated motive, in the author's own preface.
+
+### L31-G13
+- claim: Boltzmann states that general thermodynamics holds to the exceptionless irreversibility of all natural processes.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 89, p. 256; first printing.
+- type: D
+- quote: "So hält die allgemeine Thermodynamik an der unbedingten ausnahmslosen Irreversibilität aller Naturvorgänge fest."
+- translation: "Thus general thermodynamics holds to the unconditional, exceptionless irreversibility of all natural processes." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 274, IMG
+- limits: none.
+
+### L31-G14
+- claim: Boltzmann proposes single worlds in a universe in equilibrium, in which the probability of state rises as often as it falls, so that the two directions of time are alike for the universe.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 90, p. 257; first printing.
+- type: D
+- quote: "Für das Universum sind also beide Richtungen der Zeit ununterscheidbar, wie es im Raume kein Oben oder Unten giebt."
+- translation: "For the universe both directions of time are therefore indistinguishable, as in space there is no above or below." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 275, IMG
+- limits: Boltzmann calls such thoughts speculations on the same page.
+
+### L31-G15
+- claim: Boltzmann states that for compound molecules it is not yet proved in full generality that the given equilibrium distribution is the only one.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 74, p. 218; first printing.
+- type: D
+- quote: "Die vollständige Durchführung des Beweises jedoch, dass es die einzige ist, die diesen Bedingungen genügt, ist bisher in vollkommener Allgemeinheit nicht gelungen."
+- translation: "The complete proof that it is the only one that satisfies these conditions has so far not been achieved in full generality." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 236, IMG
+- limits: none.
+
+### L31-G16
+- claim: Boltzmann states that the comparison of the ratio of specific heats with experiment does not settle the question.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 45, p. 130; first printing.
+- type: D
+- quote: "Damit ist freilich die Frage noch lange nicht erledigt."
+- translation: "With this the question is of course far from settled." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 148, IMG
+- limits: none.
+
+### L31-G17
+- claim: Boltzmann writes that the picture of molecular dynamics will not become fully dispensable, even for one who doubts that molecules exist.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 72, p. 212; first printing.
+- type: D
+- quote: "ebenso wenig glaube ich, dass man die Veranschaulichung der für die Wirkung makroskopischer Massen geltenden Gesetze durch die Dynamik der Moleküle je wird ganz entbehren können, selbst wenn man an der Erkennbarkeit, ja an der Existenz der Moleküle zweifelt."
+- translation: "no more do I believe that one will ever be able to do wholly without the illustration, by the dynamics of molecules, of the laws that hold for the action of macroscopic masses, even if one doubts that molecules can be known, or even that they exist." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 230, IMG
+- limits: none.
+
+### L31-G18
+- claim: Boltzmann states that Jäger's value of the b²/v² term agrees with his own and that van der Waals's value does not.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 58, p. 165; first printing.
+- type: D
+- quote: "der von Jäger, nicht aber der von van der Waals gefundene Werth stimmt mit dem hier berechneten."
+- translation: "the value found by Jäger, but not that found by van der Waals, agrees with the one calculated here." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 183, IMG
+- limits: the two cited papers were not opened.
+
+### L31-G19
+- claim: Page 253 prints that the passage from ordered to disordered states is only extremely improbable, where the sense needs probable.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 88, p. 253; first printing.
+- type: D
+- quote: "Der Uebergang von einem geordneten zu ungeordneten Zuständen ist nur äusserst unwahrscheinlich."
+- translation: "The passage from an ordered to disordered states is only extremely improbable." (translation by the agent; as printed)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 271, IMG
+- limits: the correction is the agent's judgement; no errata list was opened.
+
+### L31-G20
+- claim: The mixture formula for dQ on page 58 of Part I prints T where dT is needed in the first term.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 58; first printing.
+- type: D
+- quote: "dQ = R Σ (k/μ) [3(1+β)/2 T + ρ T d(1/ρ)]" (the printed formula; sum and fractions written on one line)
+- translation: none needed.
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 72, IMG
+- limits: the correction is the agent's judgement.
+
+## People, ties, Lübeck 1895 and images
+
+### L31-V01
+- claim: The Lübeck discussion on Helm's report ran on 17 and 19 September 1895.
+- class: act
+- source: Tageblatt der 67. Versammlung, Lübeck 1895, pp.69, 105, 125, 143
+- type: D
+- quote: "Fortsetzung der Discussion zum Vortrage von Prof. Helm"
+- translation: "Continuation of the discussion on the talk of Prof. Helm" (translation by the agent)
+- edition opened: https://epub.ub.uni-muenchen.de/11458/1/4H.lit.2300_67.pdf, PDF 35, 53, 64, 72, IMG
+- limits: Discussion days Tue 17 and Thu 19 Sept; content not printed. Spelling of the line: Thursday 19 Sept entry, p.125.
+
+### L31-V02
+- claim: Ostwald lectured at Lübeck on 20 September 1895.
+- class: date
+- source: Zeitschr. physikal. Chemie 18 (1895) 305
+- type: D
+- quote: "Vortrag, gehalten in der dritten öffentlichen Sitzung der Naturforscher-Versammlung in Lübeck, am 20. September 1895. Von W. Ostwald."
+- translation: "Lecture given in the third public session of the meeting at Lübeck on 20 September 1895. By W. Ostwald." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1895_18, leaf 314, IMG
+- limits: Ostwald lecture came after the two discussion days.
+
+### L31-V03
+- claim: Boltzmann answered the energeticists in print.
+- class: content of a paper
+- source: Boltzmann, Ein Wort der Mathematik an die Energetik, Annalen 57 (1896) 39
+- type: D
+- quote: "Da sie schliesslich zur Consequenz gelangten, dass die Energie das eigentlich Existirende sei, nannten sie sich Energetiker."
+- translation: "Since they arrived at the consequence that energy is what really exists, they called themselves energeticists." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_1, leaf 50, IMG
+- limits: Dateline on p.71: Wien, 2 November 1895.
+
+### L31-V04
+- claim: Planck attacked energetics in a paper dated December 1895 and printed in Annalen 57 (1896).
+- class: content of a paper
+- source: Planck, Gegen die neuere Energetik, Annalen 57 (1896) 73
+- type: D
+- quote: "dass der neueren Energetik jede feste Grundlage mangelt"
+- translation: "that the newer energetics lacks any firm foundation" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_1, leaf 84, IMG
+- limits: Part of a longer sentence. Dateline p.78: Berlin, December 1895.
+
+### L31-V05
+- claim: Helm answered Boltzmann and refers to the Lübeck session.
+- class: act
+- source: Helm, Zur Energetik, Annalen 57 (1896) 656
+- type: D
+- quote: "aber ich habe bei Ueberreichung des Berichtes in Lübeck diesen Fehler ausdrücklich bezeichnet"
+- translation: "but when I handed in the report at Lübeck I expressly pointed out this error" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_4, leaf 67, IMG
+- limits: Which error: see p.656.
+
+### L31-V06
+- claim: Ostwald says Boltzmann's article ended the appearance of a Lübeck settlement.
+- class: tie
+- source: Ostwald, Zur Energetik, Annalen 58 (1896) 154
+- type: D
+- quote: "so ist durch eine in diesen Annalen erschienene Abhandlung von Hrn. Boltzmann ein solcher Anschein auf das Vollständigste zerstört"
+- translation: "an article by Mr Boltzmann in these Annalen has completely destroyed any such appearance" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_1, leaf 165, IMG
+- limits: Refers to the appearance of a settlement at Lübeck.
+
+### L31-V07
+- claim: Boltzmann invited Ostwald to write on energetics in 1892.
+- class: tie
+- source: Ostwald, Annalen 58 (1896) 159
+- type: D
+- quote: "Im folgenden Jahre (1892) erhielt ich von Hrn. Boltzmann die Einladung, eine Skizze der Energetik für die wissenschaftliche Beilage des Katalogs der Ausstellung mathematischer Instrumente in München zu schreiben."
+- translation: "In the next year (1892) Mr Boltzmann invited me to write a sketch of energetics for the scientific supplement of the catalogue of the Munich exhibition." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_1, leaf 170, IMG
+- limits: The Katalog LB 2006 says Boltzmann and Dyck declined the manuscript: conflict.
+
+### L31-V08
+- claim: Ostwald names Planck as an opponent.
+- class: content of a paper
+- source: Ostwald, Annalen 58 (1896) 165 and footnote
+- type: D
+- quote: "begnügt sich ein anderer Gegner mit allgemeinen Versicherungen, dass die ganze Energetik nichts werth sei"
+- translation: "another opponent is content with general assurances that all of energetics is worthless" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_1, leaf 176, IMG
+- limits: Footnote names M. Planck, Wied. Ann. 57 p.78. No Planck reply found.
+
+### L31-V09
+- claim: Boltzmann credits an idea to his former assistant Schütz.
+- class: act
+- source: Boltzmann, On Certain Questions of the Theory of Gases, Nature 51 (28 Feb 1895) 415
+- type: D
+- quote: "I will conclude this paper with an idea of my old assistant, Dr. Schuetz."
+- translation: (original in English)
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-28_51_1322, leaf 6, IMG
+- limits: The idea is stated as an assumption.
+
+### L31-V10
+- claim: Planck recalls that Boltzmann did not welcome Planck's support.
+- class: tie
+- source: Planck, Wissenschaftliche Selbstbiographie (1945), reprint Vorträge Reden Erinnerungen, p.63
+- type: R
+- quote: "Ich selber konnte dabei nach dem Gesagten nur die Rolle eines Sekundanten von Boltzmann spielen, dessen Dienste von diesem freilich gar nicht anerkannt, ja nicht einmal gern gesehen wurden."
+- translation: "I could only play the part of a second to Boltzmann, whose services he did not acknowledge and did not even welcome." (translation by the agent)
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, leaf 64, IMG
+- limits: Recollection 50 years later.
+
+### L31-V11
+- claim: Planck recalls approving Zermelo's paper.
+- class: tie
+- source: same, p.63
+- type: R
+- quote: "weil doch die Zermelosche Arbeit mit meiner Genehmigung erschienen war"
+- translation: "because Zermelo's work had appeared with my approval" (translation by the agent)
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, leaf 64, IMG
+- limits: Recollection.
+
+### L31-V12
+- claim: Zermelo was Planck's assistant.
+- class: act
+- source: Ebbinghaus, Ernst Zermelo (2007), sect. 1.2, quoting Zermelo to F. Klein, 19 July 1897
+- type: H (it quotes a document of 1897 in English)
+- quote: "Since my doctorate in October 1894 I have been an assistant to Herr Prof. Planck for almost three years"
+- translation: (English as printed by Ebbinghaus)
+- edition opened: http://download.e-bookshelf.de/download/0000/0114/21/L-G-0000011421-0002344702.pdf, SEC
+- limits: Letter not opened; dates of the post Dec 1894 - Sept 1897. Reference work: NDB 28 (2024), pp. 659-660 (L31-P21).
+
+### L31-V13
+- claim: Boltzmann had severe myopia in 1888.
+- class: date
+- source: Attest of I. Schnabel, Graz, 14 April 1888, in Höflechner, Katalog LB 2006, PDF p.39
+- type: D
+- quote: "Beide Augen sind durch Staphyloma posticum höchstgradig myopisch."
+- translation: "Both eyes are extremely myopic through posterior staphyloma." (translation by the agent)
+- edition opened: https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf, REC
+- limits: Quoted through the Katalog (H).
+
+### L31-V14
+- claim: Boltzmann doubted the H-curve in a depressed moment, February 1898.
+- class: act
+- source: Boltzmann to F. Klein, 12 February 1898, in Katalog LB 2006, PDF p.58
+- type: D
+- quote: "daß die ganze H-Kurve ein Unsinn sei"
+- translation: "that the whole H-curve is nonsense" (translation by the agent)
+- edition opened: https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf, REC
+- limits: The writer reports a fear during a neurasthenic attack; not a retraction.
+
+### L31-V15
+- claim: Ostwald had a breakdown at the end of 1895.
+- class: act
+- source: Ostwald, Lebenslinien II (1927) pp.213-214
+- type: R
+- quote: "traten Ende 1895 bei mir auf und machten mich sehr unglücklich"
+- translation: "appeared in me at the end of 1895 and made me very unhappy" (translation by the agent)
+- edition opened: http://www.zeno.org/Naturwissenschaften/M/Ostwald,+Wilhelm/Lebenslinien/Zweiter+Teil/Neuntes+Kapitel%3A+%C3%9Cberlastung,+Zusammenbruch+und+Wiederaufbau, SEC
+- limits: Subject: sleeplessness, low mood, inability to work.
+
+### L31-V16
+- claim: Sommerfeld compared the debate with a bullfight.
+- class: quote
+- source: Sommerfeld, Wiener Chemiker-Zeitung 47 (1944) 25, quoted in Katalog LB 2006 about PDF p.54
+- type: R
+- quote: "Aber der Stier besiegte diesmal den Torero trotz all seiner Fechtkunst."
+- translation: "But this time the bull beat the torero in spite of all the torero's fencing skill." (translation by the agent)
+- edition opened: https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf, SEC
+- limits: Original print not opened.

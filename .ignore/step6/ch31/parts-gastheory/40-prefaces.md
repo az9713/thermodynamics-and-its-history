@@ -54,7 +54,7 @@ Burbury and Bryan are not in either preface. Burbury is in the text (Part I, p. 
 ### Other persons named in Part I, §§ 1 to 8
 
 - § 1: Clausius, Robert Mayer, Wilhelm Weber, Maxwell (p. 3: "On stresses in rarefied gases"), Kundt and Warburg (Pogg. Ann. 155, S. 341, 1875), Hertz, Kirchhoff (p. 6: theories are to nature as letters to sounds).
-- § 5: H. A. Lorentz (p. 32, the form of the proof). Class: Tie (Lorentz gave Boltzmann the form of the proof; date and occasion not stated here).
+- § 5: H. A. Lorentz (p. 32, the form of the proof). Class: Use of work. No document of contact was found; date and occasion are not stated here.
 - § 6: Loschmidt (p. 42); Planck (pp. 44-45); Schlömilch (Stirling).
 - § 8: Kundt and Warburg (κ for mercury), Ramsay (argon, helium), p. 57.
 

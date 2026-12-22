@@ -78,7 +78,7 @@
 - quote: "keinen einzigen Satz in den Text aufzunehmen brauchten, der nicht vom Verfasser selbst niedergeschrieben wäre"
 - translation: "did not need to take into the text a single sentence that had not been written by the author himself" (translation by the agent)
 - edition opened: https://archive.org/details/diemechanischew04claugoog, PDF index 12, IMG
-- limits: Joint statement; the split of work between the editors is not stated.
+- limits: Joint statement; the split of work between the editors is not stated. The claim is about the text: the editors' note on p. 87 holds a derivation that is used on p. 96.
 
 ### L31-P09
 - claim: The editors reported that the new third section has some inconsistencies, unnecessary repetitions and references to passages not yet treated.
@@ -112,7 +112,7 @@
 
 ### L31-P12
 - claim: Boltzmann ascribed to Planck in 1894 the opinion that gas theory is not worth the acuteness spent on it.
-- class: cross-over
+- class: content of a paper
 - source: L. Boltzmann, Ann. Phys. Chem. 53 (1894), pp. 955-956; reprint of the Bavarian Academy note.
 - type: D
 - quote: "wie der Herausgeber des in Rede stehenden Theiles der Kirchhoff'schen Vorlesungen die Gastheorie des auf sie aufgewandten Scharfsinnes unwerth achten"
@@ -222,7 +222,7 @@
 
 ### L31-P23
 - claim: Clausius judged that Maxwell's 1860 viscosity formula rested on an oversight in the averaging.
-- class: cross-over
+- class: content of a paper
 - source: the same, p. 98.
 - type: D
 - quote: "Maxwell aber hat das Versehen gemacht, dass er diesen Bruch überhaupt nicht in solcher Weise bildet"

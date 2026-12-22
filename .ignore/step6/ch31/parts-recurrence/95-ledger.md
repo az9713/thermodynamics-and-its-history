@@ -158,7 +158,7 @@
 - quote: "After the award of his doctorate, Zermelo remained at the University of Berlin where he was appointed assistant to Planck who held the chair of theoretical physics there."
 - translation: original in English.
 - edition opened: https://mathshistory.st-andrews.ac.uk/Biographies/Zermelo/ , SEC
-- limits: No primary document opened. Not a proof of the tie.
+- limits: No primary document opened. The better source is Neue Deutsche Biographie 28 (2024), pp. 659-660 (L31-P21, L31-V12); use that one. [Corrected at integration, 2026-12-22.]
 
 ### L31-R17
 - claim: Boltzmann and Culverwell disputed by name in Nature in 1895.
@@ -205,8 +205,8 @@ Prologue for 2: Poincaré's note of 18 March 1889 and the theorem in Acta 13 (pp
 - Watson's book, Culverwell's Phil. Mag. 1890 paper, Lorentz 1887, Gibbs p. 229, Helmholtz Berl. Ber.: not opened.
 - Ehrenfest 1907 (year from the task file) and Kac: not opened.
 - No private letter between any pair was searched or found.
-- Schuetz: given name, dates, post: not established here (task lives).
-- Zermelo - Planck: no primary document.
+- Schuetz: Ignaz Robert Schütz; dates and post are in ch31-lives. [Corrected at integration, 2026-12-22.]
+- Zermelo - Planck: no primary document opened; reference work NDB 28 (2024), pp. 659-660 (L31-P21).
 - Nature: the later letters on the virial theorem (52, 568) and Basevi (52, 221) were not read; the Schuster letter (51, 293) is OCR only.
 - Sites: no site refused a request. One image of Acta (leaf 75) came back damaged at first and was loaded again.
 

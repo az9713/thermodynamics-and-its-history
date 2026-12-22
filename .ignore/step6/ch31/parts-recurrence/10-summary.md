@@ -28,6 +28,6 @@
 9. Poincaré's proof needs closed balls in the nested step (agent's repair).
 10. R15: the 1897 repeat of the fluctuation picture is in § 4, not § 1.
 
-**Ties.** Proved: Boltzmann with Culverwell and Burbury (print), Bryan (conversations at Oxford 1894), Schuetz (assistant), Zermelo (print). Zermelo-Planck: secondary source only.
+**Ties.** Proved: Boltzmann with Culverwell and Burbury (print), Bryan (conversations at Oxford 1894), Schuetz (assistant), Zermelo (print). Zermelo-Planck: reference work (NDB 28, 2024, pp. 659-660: "1894–97 war er Assistent von Max Planck"; ledger L31-P21), H. [Corrected at integration, 2026-12-22.]
 
-**Gaps.** No private letters; Schuetz's given name and dates; first printing of Wien. Ber. 106 and Boltzmann's 1877 papers not opened.
+**Gaps.** No private letters; first printing of Wien. Ber. 106 and Boltzmann's 1877 papers not opened.

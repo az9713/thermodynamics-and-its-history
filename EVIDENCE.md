@@ -87665,3 +87665,2909 @@ For each candidate give: identity and on what it rests, maker and the maker's de
 - Nothing that is public domain in the US only (`PD-US` by publication date). A US federal work (`PD-USGov`) is allowed.
 - No file from Gallica/BnF. No archive.org `jstor-*` (or other JSTOR) page scans. Google Books scans are allowed; prefer a non-Google scan.
 - Do not download large files into ROOT.
+
+# PART 35. Step 6 reports for chapter 31
+
+Four original-source reports and the six briefs. The reports were compared with one another and corrected on 2026-12-22, before this copy; CH31-PLAN.md section 10 lists the corrections. The briefs were written before the research and are not changed. Two lines of BRIEF-common.md are out of date: Burbury's letter is found (Nature 51, p. 78, 22 November 1894), and Poincaré's Theorem I speaks of some trajectories; the statement with probability zero is the corollary (REPORT 35.2).
+
+Older rows of this file are not changed. Read them with these corrections. D:Boltzmann:R14: the words "extremely improbable, but never absolutely impossible" (p. 415) are about dice. D:Boltzmann:R18: "höchst wahrscheinlich" (Gastheorie I, p. 21) is about the passage from order to disorder, and "circular" is too strong. D:Clausius:R11: the word virial is not in Sections I to IV of the third volume; the editors speak of inconsistencies and repetitions, with the content complete (p. IX). Row P6 of Boltzmann: the citation in Ann. 57, p. 773, reads "76. p. 373", not p. 378.
+
+## REPORT 35.1 Planck on the second law, 1879 to 1897, and Clausius's last theory (file ch31-planck.md)
+
+STATUS: COMPLETE
+
+# Chapter 31, task planck: Planck on the second law, and Clausius's last theory
+
+Result ids: E:Planck:R1, D:Clausius:R11. Access marks: IMG, OCR, REC, SEC, NO. Gaps are in section 10.
+
+## 1. Summary for the main agent
+
+**Papers.**
+- 1879, dissertation, 61 pp.: axiom "an ideal gas cannot reduce its volume at constant temperature without compensation" (pp. 10-11); entropy for gases, then for bodies fixed by T and v; general statement pp. 36-37.
+- 1882, Ann. 15, pp. 446-475: closing statement on atoms, pp. 474-475.
+- 1887, Ann. 30, pp. 562-582: the axiom is any one of three natural processes; principle pp. 565-566; existence proof left to the dissertation.
+- 1889-1891, Clausius vol. 3, edited by Planck and Pulfrich: mean path, viscosity (new), heat conduction.
+- 1891, Halle lecture, Z. phys. Chem. 8, pp. 647-656.
+- 1894-95: Planck and Boltzmann on Kirchhoff's proof.
+- 1896, Ann. 57, pp. 72-78, against energetics: "volume energy" ∫p dv is not a function of state.
+- 1897, book: axiom § 116 (p. 80), statement § 133 (p. 93), limits § 136 (pp. 95-97).
+
+**Exact or only probable.** No print read uses either word for the law.
+- 1881-82: "consistently carried through", the law is incompatible with finite atoms; Planck expects, with a caveat, that atomism will be given up.
+- 1891 (p. 656): a limit of the law's validity, found by experience, is "by no means unthinkable".
+- 1897 (p. 96): the sentence "is either right or wrong"; a limit would lie in nature. No probability or atom words in § 136.
+- Planck's recollection of 1945 (R, see ch31-lives.md) that Planck took the law as exact fits "no statistical exceptions". It must not be read as "beyond doubt": 1891 says otherwise.
+
+**Atoms.** "Planck was against atoms" has a document for 1881-82 (a forecast). The 1891 lecture stresses the difficulties of kinetic theory. The 1897 preface (p. IV) calls the atomic method in principle the most perfect, with obstacles insurmountable for the time being. Do not state it without the date.
+
+**Flags against the step 5 rows and the chapter entry.**
+1. Planck row "section and page not found": § 116 p. 80 and § 133 p. 93. The dissertation "not located" is open at the Humboldt University repository.
+2. The axiom differs between 1879, 1887 and 1897. 1897 does not write out the general case (§ 132).
+3. R11, "section III was left with errors in the drafts": the preface (p. IX) reports inconsistencies, repetitions and references to unwritten passages, and calls the content complete. The tested coefficients are correct.
+4. R11, "virial": not in Sections I-IV. An equation of Section III rests on a derivation in the editors' note (p. 87). No second-law statement in Sections I-IV. No preface by Clausius.
+5. Years: add 1882 and 1891.
+6. The 1896 paper names no Ostwald, Helm, Boltzmann or Mach.
+7. The Planck-Boltzmann dispute is a tie proved in both directions from May 1894; Planck conceded the objection.
+8. The Zermelo assistantship now has Neue Deutsche Biographie 28 (2024) and Ebbinghaus (SEC).
+
+**Errors in prints.** 1887 pp. 570 and 578: factor 1/ϑ printed as ϑ, corrected by Planck in Ann. 31, p. 189. 1897 p. 214: "u" for "du", as the scan reads. 1879 Section II accepts constant heat capacities: an error of the model of the time.
+
+## 2. Heads of the papers
+
+### Planck 1879: Head
+- Title page: "Über den zweiten Hauptsatz der mechanischen Wärmetheorie. Inauguraldissertation zur Erlangung der philosophischen Doctorwürde an der K. Universität München von Max Planck." München, Theodor Ackermann, 1879. Printer (p. 61): Kgl. Hof-Buchdruckerei von E. Mühlthaler in München.
+- Pages 1-61. No date of the examination, no dateline, no Vita and no dedication in this copy. Library stamp: "Ex Bibliotheca Universitatis Frider. Guil. Berolin."
+- Scan: https://edoc.hu-berlin.de/bitstream/handle/18452/734/planck.pdf (Humboldt University, 32 double pages). Rule: PDF page k (k = 2 to 32) holds printed pages 2k-4 and 2k-3 (tested on PDF pages 4 to 32).
+- The task file and the step 5 row "not located" are outdated: the print is open. Munich is on the title page (the Berlin doctorate of one university biography is wrong).
+
+### Planck 1882: Head
+- "VI. Verdampfen, Schmelzen und Sublimiren; von Max Planck." Annalen der Physik und Chemie (Wiedemann) 15 (1882), pp. 446-475. Dateline p. 475: "München, Dec. 1881."
+- Scan: https://archive.org/details/sim_annalen-der-physik_1882_15_3 ; leaf 109 = p. 446, leaves 137-138 = pp. 474-475 (IMG: pp. 446, 474, 475; the rest not read).
+
+### Planck 1887: Head
+- Title: "Ueber das Princip der Vermehrung der Entropie; von Max Planck. Erste Abhandlung. Gesetze des Verlaufs von Reactionen, die nach constanten Gewichtsverhältnissen vor sich gehen." (p. 562; printed as article II)
+- Journal: Annalen der Physik und Chemie (Wiedemann), N. F. 30 (signature line p. 577: "Ann. d. Phys. u. Chem. N. F. XXX."), 1887, pp. 562-582 (first and last page seen; the article ends in the upper half of p. 582).
+- Dateline: "Kiel, December 1886." (p. 582). Date read: none printed. Date of issue: not found on the pages (item metadata: vol. 30, issue 4, 1887).
+- Scan: https://archive.org/details/sim_annalen-der-physik_1887_30_4 . Page to leaf: leaf = page - 545 (page_numbers.json; tested on p. 562 = leaf 17 and every page to p. 582 = leaf 37).
+
+### Clausius 1889: Head
+- R. Clausius, "Die kinetische Theorie der Gase" = Die mechanische Wärmetheorie, 2nd ed., Dritter Band, "herausgegeben von Dr. Max Planck, Professor an der Universität zu Berlin, und Dr. Carl Pulfrich, Privatdocent an der Universität zu Bonn". Braunschweig: Vieweg, 1889-1891 (title pages on image in both scans). There is NO preface by Clausius: the volume opens with the editors' preface and goes to the contents; Clausius's own introduction is § 1 of Section I. Editors' preface pp. V-XI, "Berlin und Bonn, im November 1890" (IMG).
+- Scan: https://archive.org/details/diemechanischew04claugoog (second scan of the same volume: diemechanischew02claugoog). PDF index (0-based) = page + 22 (p. 1 = index 23; p. 96 = index 118).
+- Read: preface V-XI, contents XIII-XVI, pp. 1-4, 35-36, 62-63, 95-98, 102-103, 155-156 on the image; the rest by OCR search. Not read line by line.
+
+### Planck 1891: Head
+- "Vortrag, gehalten in der vereinigten Sitzung der Abteilungen für Physik und Chemie der 64. Versammlung der Gesellschaft deutscher Naturforscher und Ärzte in Halle am 24. September 1891. Von Max Planck." Zeitschrift für physikalische Chemie 8 (1891), pp. 647-656.
+- Scan: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1891_8 ; leaf = page + 7 (p. 647 = leaf 654). Read on image: pp. 647, 648, 649, 655, 656; pp. 650-654 by OCR only.
+
+### Kirchhoff dispute: Heads
+- B1: L. Boltzmann, "Ueber den Beweis des Maxwell'schen Geschwindigkeitsvertheilungsgesetzes unter Gasmolecülen", Ann. Phys. Chem. 53 (1894) 955-958 (article 13). Head: from the Sitzungsber. math.-physik. Klasse of the Bavarian Academy, 1894, Bd. 24, Heft 3, communicated by the author. Scan https://archive.org/details/sim_annalen-der-physik_1894_53_12 , leaf = page - 589 (p. 955 = leaf 366, p. 958 = leaf 369). No dateline on the pages. Date of the Academy note: 5 May 1894 (Planck, p. 220). CONFLICT of the print: B2 footnote 1 (p. 223) cites "Heft 2", the head of B1 says "Heft 3".
+- P1: M. Planck, article 12, same title, Ann. 55 (1895) 220-222. Head: from the same Sitzungsberichte, 1894, Bd. 24, Heft 4. Scan https://archive.org/details/sim_annalen-der-physik_1895_55_5 , leaf = page - 1 (p. 220 = leaf 219, p. 223 = leaf 222). B2 footnote 2 dates Heft 4 "November 1894".
+- B2: L. Boltzmann, "Nochmals das Maxwell'sche Vertheilungsgesetz der Geschwindigkeiten", Ann. 55 (1895) 223-224 (article 13). Same scan.
+- The Sitzungsberichte printings of 1894 were not opened; the Annalen reprints are the witnesses read.
+
+### Planck 1896: Head
+- "6. Gegen die neuere Energetik; von Max Planck." Annalen der Physik und Chemie 57 (1896), pp. 72-78. Dateline (p. 78): "Berlin, December 1895."
+- Scan: https://archive.org/details/sim_annalen-der-physik_1896_57_1 ; leaf = page + 11 (p. 72 = leaf 83, p. 78 = leaf 89, all seven read).
+
+### Planck 1897: Head
+- Title page: "Vorlesungen über Thermodynamik von Dr. Max Planck, Professor der theoretischen Physik an der Universität Berlin. Mit fünf Figuren im Text." Leipzig, Verlag von Veit & Comp., 1897. Preface dated "Berlin, im April 1897. Der Verfasser."
+- Scan: https://archive.org/details/vorlesungenbert00plangoog (Google scan). PDF page index (from 0): printed p = index - 13; preface p. III = index 8 (tested on the pages read).
+- Contents (from the Inhalt page, OCR): second law = Dritter Abschnitt, p. 71; I. Einleitung p. 71, II. Beweis p. 80, III. Allgemeine Folgerungen p. 97; Vierter Abschnitt p. 110; list of Planck's thermodynamic writings p. 248.
+
+## 3. Symbol tables
+
+### Planck 1879: Symbols (1879)
+| symbol | meaning | first page | note |
+|---|---|---|---|
+| S | "Funktion" that measures "der Vorliebe der Natur" for a state; for heat it is Clausius's entropy | 5 | — |
+| Σ(S'−S) | "Entropiewerth" of the passage from the first state to the second | 18, 36 | book: ΔS total |
+| c | "wahre Wärmecapacität ... auf seine Masse bezogen": capacity of the whole mass | 8 | C_V |
+| k | v·p/T, constant of the gas laws for the mass taken | 8 | nR |
+| v, p, T, U | volume, pressure, absolute temperature, energy | 8, 28 | — |
+| dQ | heat taken in by the body | 29 | đQ |
+| dJ, dW, H | inner work, outer work, heat present in the body (Section II) | 48 | — |
+
+### Planck 1887: Symbols (1887)
+| symbol | meaning in the words of the paper | unit | first page | earlier chapters |
+|---|---|---|---|---|
+| ϑ | (absolute) Temperatur | K | 567 | T |
+| p | Druck | pressure | 567 | p |
+| S | Entropie eines Körpers / Systems | heat per temperature (mechanical measure) | 567 | S |
+| U | Energie | energy | 567 | U |
+| V | Volumen | volume | 567 | V |
+| δQ | on p. 567: the heat the body GIVES OUT when brought back reversibly to the first state; on p. 568: the heat the reservoir gives TO the body | energy | 567 | sign differs: book's đQ is heat taken in |
+| M, M' | Massen der beiden Körper | mass | 569 | — |
+| v, u, s | Volumen, Energie, Entropie der Masseneinheit | per mass | 569 | v, u, s |
+| w | ϑ·s − u − p·v (eq. 2) | energy per mass | 570 | equals −g (minus the specific Gibbs energy) |
+| r | (mechanisch gemessene) Reactionswärme: heat GIVEN OUT per unit mass going from the unprimed to the primed state | energy per mass | 573 | equals h − h' (specific enthalpy) |
+| c, c' | Wärmecapacitäten bei constantem Druck | per mass per K | 574 | c_p |
+| h, h' | heat to warm unit mass by 1° with the pressure kept at the neutral pressure | per mass per K | 575 | specific heat along the coexistence curve (NOT enthalpy) |
+| ε, ε' | number of Aequivalente of each of the substances A, B, C..., resp. A', B', C'... | pure number | 576 | extent of reaction: δε = −dξ |
+| m_i, m_i' | Aequivalentgewichte | mass | 577 | — |
+
+### Symbol tables for 1882, 1891, 1896, 1897 and Clausius
+| paper | symbols used in this report |
+|---|---|
+| 1882 (pp. 474-475) and 1891 | none in the passages read |
+| 1896 | p pressure, v volume, ∫p dv the energeticists' "Volumenenergie" |
+| 1897 | ϑ absolute temperature; p, V, v; U, u energy; S, s entropy; Q heat taken in; A work done on the system (A' work done by it); F = U - ϑS; Φ = S - (U + pV)/ϑ; M mass; m molecular weight; R gas constant; c_v; n_i mole numbers; c_i concentrations; k_i entropy constants; φ_i (214); ν_i reaction numbers; K equilibrium constant |
+| Clausius vol. 3 | N molecules per unit volume (n in volume v); m molecular mass; u speed, u0 speed at 0 °C; r relative speed; σ radius of the sphere of action (centre distance at contact); l, ε mean path; η viscosity; δ density; p pressure; T, T0; ρ specific gravity (air = 1); f(u), F(u) speed distributions; C_p, C_v; K translational energy |
+
+## 4. Page maps
+
+### Planck 1879: Page map
+- **pp. 1-2, Einleitung.** The first law treats a quantity that never changes. The second law is different (quote, p. 1): "stellt im Gegensatz dazu der zweite Hauptsatz ein Gesetz dar, nach welchem die Natur bestrebt ist, ihre Prozesse immer nur in einem gewissen Sinne, nach einer bestimmten Richtung hin auszuführen, so dass eine Rückkehr der Welt in einen schon früher einmal innegehabten Zustand unmöglich ist." Translation by the agent: "in contrast, the second law is a law by which nature strives to carry out its processes always only in a certain sense, in a definite direction, so that a return of the world to a state once held before is impossible." Planck announces a way more general and direct than Clausius's, which makes the sorting into kinds of transformation unnecessary (p. 2).
+- **pp. 3-4, Section I.** Any process of nature, all changed bodies included. Either a second process can bring back exactly the first state, or it cannot. "1) in solche, für deren Endzustand die Natur die gleiche Vorliebe hat wie für den Anfangszustand, und die wir neutrale Prozesse nennen möchten, 2) in solche, für deren Endzustand die Natur mehr Vorliebe hat wie für den Anfangszustand — natürliche Prozesse." (definition). Reversible processes are one kind of neutral process; a frictionless free fall is neutral but not reversible on the same path (p. 4).
+- **p. 5.** "(einstweilen nur hypothetischen) Annahme": for each state of a system there is a function S of the state; S'−S = 0 for a neutral process (eq. 1), S'−S > 0 for a natural one (eq. 2).
+- **pp. 6-7.** States can be compared only with equal matter and equal total "lebendige Kräfte und Arbeitsvorräthe". For heat Planck will show that S exists and is Clausius's entropy (p. 7).
+- **pp. 8-12, one ideal gas.** A reversible adiabatic step from (T, v) to v+dv gives 0 = cΔT + (kT/v)dv (eq. 3); the neutral condition is c dT/T + k dv/v = 0, that is dS = 0 (eq. 4), with S = c log T + k log v + const. THE AXIOM enters on p. 10: free expansion (no outer pressure, constant T) is a natural process. Footnote pp. 10-11 (quote): "Mit anderen Worten: Ein vollkommenes Gas kann nicht ohne Compensation bei gleichbleibender Temperatur sein Volumen verkleinern. Dies Prinzip lautet, auf einen beliebigen Körper verallgemeinert: »Ein Körper kann nicht ohne Compensation bei gleichbleibender Energie sein Volumen verkleinern«, und ist ganz analog dem bekannten Clausius'schen Prinzip vom Wärmeübergang aus einem kälteren in einen wärmeren Körper, der nicht ohne Compensation erfolgen kann. Beide Prinzipien bedingen sich gegenseitig; doch habe ich die Benutzung des ersteren deshalb vorgezogen, weil dasselbe nur einen einzigen Körper behandelt." Translation by the agent: "In other words: an ideal gas cannot, without compensation, reduce its volume at constant temperature. ... Each principle entails the other; I preferred the former because it treats only a single body." Then dS = k dv/v > 0 (eq. 5); dS > 0 is sufficient (p. 11) and necessary (p. 12).
+- **pp. 12-19, two, three and n gases.** Two gases are brought to one temperature, joined thermally, one is expanded or compressed reversibly: dS1 + ΔS2 = 0 (eq. 7). Neutral: dS1 + dS2 = 0 (eq. 8); natural: > 0 (eq. 10). Induction to n gases (eqs. 11-19), then finite changes: Σ(S'−S) = 0 (eq. 20), > 0 (eq. 21). p. 19: a change with negative value needs a compensation in other bodies.
+- **pp. 20-28, three examples.** (1) Heat Q from gas 1 to gas 2 at constant volumes: Σ = c1 log(1 − Q/c1T1) + c2 log(1 + Q/c2T2) (eq. 24); one maximum at Q = c1c2(T1−T2)/(c1+c2) (eq. 27), where T1' = T2'; second zero of Σ for Q > 0; for c1 = c2 at Q = c1(T1−T2) (the temperatures are exchanged); for small Q, Σ = Q(1/T2 − 1/T1). (2) Two gases at one T with fixed total volume: maximum at equal pressures (eq. 31). (3) One gas: its temperature cannot fall at constant volume with no other change. All recomputed: correct.
+- **pp. 28-31, existence of entropy for any body whose state is fixed by T and v.** To show: (dU + p dv)/T is a complete differential (eq. 32). Any cycle of the body with reservoirs that are ideal gases at constant volume. The body returns; only the reservoirs (and a work store) have changed, so the theorem for gases applies to them: Σ(S'−S) = −∫dQ/T > 0 (eq. 34), ∫dQ/T < 0 (eq. 35; "= 0" for a neutral process, p. 30; written ≥ 0 on p. 59). Reversible cycle: ∫dQ/T = 0 (eq. 36), hence (dU + p dv)/T = dS (eq. 37).
+- **pp. 32-36, any bodies.** Same steps: neutral dS = 0 (eq. 39), natural dS > 0 (eq. 40), two bodies with an ideal gas as carrier (eqs. 41-46).
+- **pp. 36-37, THE STATEMENT OF 1879** (quote): "Je nachdem der Entropiewerth = 0, positiv oder negativ ist, lässt sich der Uebergang zwischen den beiden Zuständen in beiden Richtungen, oder nur in der Richtung vom ersten zum zweiten, oder nur in der Richtung vom zweiten zum ersten Zustand in der Natur bewerkstelligen. ... Umgekehrt: Der Entropiewerth eines jeden Prozesses ist positiv oder auch = 0. (Im ersten Fall ist der Prozess natürlich, im zweiten neutral.) Dieser Satz ist als die allgemeinste Form des zweiten Hauptsatzes der mechanischen Wärmetheorie anzusehen. Die Umkehrung wurde schon von Clausius ausgesprochen durch den Satz: »Die Entropie der Welt strebt einem Maximum zu«, während die erste Form, die eine noch etwas grössere Allgemeinheit in sich schliesst, meines Wissens noch nicht aufgestellt worden ist." (The quoted ellipsis covers the bracket on the neutral and natural cases.) p. 37: a positive value says only that the change CAN be made by a suitable arrangement; other equilibria may exist below the maximum.
+- **pp. 38-41, heat conduction.** dS1 + dS2 = dQ(1/T2 − 1/T1) (eq. 50); maximum needs T1 = T2 (eq. 53) and dQ(dT2 − dT1) > 0.
+- **pp. 41-42, friction and the world.** (quote, p. 42): "Da wohl alle wirklichen Naturvorgänge mit Wärmeleitung oder Reibung oder Stoss verbunden sind, so ist daraus zu schliessen, dass neutrale Processe nur ideal sind und in Wirklichkeit niemals vorkommen. Die Natur schreitet also in allen ihren Prozessen einem bestimmten Ziele zu, und dieses Ziel ist, die Summe der Entropieen aller existirenden Körper zu vergrössern."
+- **p. 43, limits stated by Planck.** The extension to all natural phenomena is "zunächst nur hypothetisch". Even for heat the proof covers only bodies fixed by temperature and volume with equal positive normal pressure on all sides.
+- **pp. 44-61, Section II, against Clausius's equivalence values.** p. 44: Clausius's principle (no transfer of heat from a colder to a warmer body "nicht ohne Compensation") is correct but needs a measure of the compensation. p. 45: the Clausius values Q(1/T2 − 1/T1), −Q/T, +Q/T (eqs. 56-58; Clausius, edition of 1876). If they are taken as that measure, then (p. 47) "1) Der Aequivalenzwerth eines jeden Prozesses ist = 0. 2) Die wahre Wärmecapacität eines jeden Körpers ist constant". pp. 47-49: reversible case, H = c·T (eqs. 59-61); pp. 49-53: irreversible case, total value 0 (eq. 65, algebra checked). pp. 56-58: Planck ACCEPTS both sentences, because constant true capacity "bereits durch anderweitige Untersuchungen als höchstwahrscheinlich hingestellt worden ist", and draws the law of additivity for compounds, Σmc = M·C (eq. 70). pp. 58-61: therefore these values are not the measure of compensation in Clausius's principle; −∫dQ/T of a cycle should be called "Entropiewerth", not a sum of equivalence values.
+  **Error of the model of the time:** true heat capacities are not constant and a body's "heat" is not c·T; the sum rule for compounds holds only approximately. This part must not be presented as proved physics. Section I does not depend on it.
+
+### Planck 1879: What the dissertation says about atoms and probability
+Nothing. No atom, molecule or probability argument on pp. 1-61 (all read). The only "höchstwahrscheinlich" concerns heat capacities (p. 56). The law is stated without restriction for real processes (pp. 1, 36, 42); the word "exact" is not used.
+
+### Planck 1882: The passage (pp. 474-475, IMG)
+"Zum Schlusse möchte ich hier noch auf eine allerdings schon bekannte Thatsache ausdrücklich hinweisen. Der zweite Hauptsatz der mechanischen Wärmetheorie, consequent durchgeführt, ist unverträglich mit der Annahme endlicher Atome.1) Es ist daher vorauszusehen, dass es im Laufe der weiteren Entwickelung der Theorie zu einem Kampfe zwischen diesen beiden Hypothesen kommen wird, der einer von ihnen das Leben kostet. Das Resultat dieses Kampfes jetzt schon mit Bestimmtheit voraussagen zu wollen, wäre allerdings verfrüht, indess scheinen mir augenblicklich verschiedenartige Anzeichen darauf hinzudeuten, dass man trotz der grossen bisherigen Erfolge der atomistischen Theorie sich schliesslich doch noch einmal zu einer Aufgabe derselben und zur Annahme einer continuirlichen Materie wird entschliessen müssen."
+- Footnote 1: "Vgl. J. Clerk-Maxwell, Theory of heat. Deutsche Uebersetzung von F. Auerbach, p. 321. 1877, oder die von F. Neesen, p. 373. 1878." (agent's inference: the pages on the limitation of the second law, the sorting being; NOT CHECKED in the German editions).
+- Translation (agent): "The second law of the mechanical theory of heat, carried through consistently, is incompatible with the assumption of finite atoms. [...] a fight between these two hypotheses that will cost one of them its life. [...] various signs seem to me at present to indicate that, despite the great successes of the atomic theory so far, one will finally have to give it up and assume continuous matter."
+
+### Planck 1882: What it supports
+- "Planck was against atoms" IS supported by a document of the time for 1881-1882: a public expectation that atomism will be given up, stated as a forecast, with "verfrüht" as caveat. It is tied to the exactness of the second law: he takes the law as strict and therefore puts atoms in doubt. This is the earliest located statement of Planck that treats the second law as exact where it meets atomism.
+- It does not carry forward unchanged: 1897 preface (p-1897.md) calls the kinetic-atomic theory the most perfect in principle, with difficulties that are for now insurmountable.
+- Issue date of the Annalen number: not found in the scan (OCR search for "Ausgegeben").
+- Wording: that the passage treats the second law as strictly valid is the agent's reading; the print does not use the word exact.
+
+### Planck 1887: Page map and equations
+**p. 562 (Einleitung).** Second law = "das Carnot-Clausius'sche Princip"; it reaches all physical and chemical phenomena (Gibbs, Helmholtz, Horstmann named: use of work). Programme (IMG, quote): "die Reihe der Schlussfolgerungen, welche aus dem Carnot-Clausius'schen Princip an und für sich, d. h. ohne Rücksicht auf bestimmte Vorstellungen von dem Wesen der molecularen Bewegungen, lediglich mit Zugrundelegung des Princips der Erhaltung der Energie, gezogen werden können, ... noch etwas zu erweitern." (The word "Bewegungen" is set with inverted type in this copy; the reading is certain from the context.) Translation by the agent: "to extend somewhat the series of conclusions that can be drawn from the Carnot-Clausius principle in itself, that is, without regard to definite pictures of the nature of the molecular motions, on the sole basis of the principle of conservation of energy." Same sentence, reason given: one should know the laws contained in a hypothesis "bewährten und durch keine einzige widerlegten", before one fixes "neuen, weitergehenden Hypothesen".
+
+**p. 563.** Energy principle gives an equation; the Carnot-Clausius principle rests on the "Grundsatz" that all processes in nature run in a definite direction, hence an inequality. "[Es] findet ... unmittelbar Anwendung auf jeden in der Natur vor sich gehenden Process." DEFINITION of two classes (quote): "1. in solche, welche sich vollständig rückgängig machen lassen — reversible, umkehrbare, neutrale Processe —, 2. in solche, bei denen dies nicht möglich ist — ich habe sie natürliche Processe genannt." "Completely undone": the system goes back exactly to the old initial state, by any route, with any auxiliary bodies, and no lasting change remains outside.
+
+**p. 564.** The distinction depends only on initial and end state. Figure of speech: for a natural process nature has "mehr Vorliebe" for the end state. Examples of natural processes: heat conduction from warmer to colder; heat from friction or impact; expansion without external work. THE AXIOM (quote): "Wenn man bei dieser Untersuchung von der einen Voraussetzung ausgeht, dass irgend einer der drei oben beispielsweise angeführten Processe wirklich ein natürlicher ist (Clausius hat bekanntlich den ersten derselben gewählt), so lässt sich der strenge Nachweis führen, dass eine Function [p. 565] mit den angegebenen Eigenschaften für jeden beliebigen Zustand eines materiellen Systems in der That existirt". Footnote 1, p. 565: the proof is "in meiner Dissertationsschrift: Ueber den 2. Hauptsatz der mechanischen Wärmetheorie". So the existence proof is NOT in the 1887 memoir.
+
+**p. 565.** DEFINITION of entropy (quote): "Die Entropie eines materiellen Systems in einem gegebenen Zustand ist die Summe aller unendlich kleiner Wärmemengen, jede dividirt durch ihre absolute Temperatur, welche das System nach aussen (durch Leitung oder Strahlung) abgibt, wenn es aus dem gegebenen Zustand durch einen beliebigen reversiblen Process in einen gewissen willkürlich fixirten Nullzustand übergeführt wird." Condition: such a reversible route by mechanical and thermal action must exist (in general not, e.g. electrical processes; assumed to hold in this memoir). Value fixed up to an additive constant; entropy of several bodies is the sum.
+THE PRINCIPLE (quote, p. 565): "Die Entropie eines materiellen Systems im Endzustand eines Prozesses ist stets grösser (im Grenzfall ebensogross) wie im Anfangszustand." The reversible limit "ist nur ein idealer". 
+**p. 566.** "Die Entropie eines materiellen Systems kann in der Natur immer nur vermehrt, niemals vermindert werden. Selbstverständlich müssen dabei immer alle Körper mit berücksichtigt werden, welche durch den Process irgendwelche Veränderungen erleiden." Footnote: Clausius, Pogg. Ann. 125, p. 353, 1865. Converse (quote): the transition "geht nämlich immer nur in der Richtung von der kleineren zur grösseren Entropie vor sich", but it need not happen by itself; it can be carried out "bei geeigneter Behandlung". Only states of equal energy may be compared.
+- Check: the principle of p. 565 is for a system that leaves no change outside (isolated in the net sense); p. 566 states that condition. The converse (every pair with S2 > S1 and equal energy can be joined) is NOT derived; it needs a further assumption (for a two-variable body: the states of given energy can be reached by free expansion or stirring; in general, enough accessible processes). Label: unproved in this memoir.
+
+**p. 567.** δQ = δU + p·δV [p567-a]; δS = (δU + pδV)/ϑ [p567-b]. Free expansion: δU = 0, δS = pδV/ϑ > 0. Conduction from a body at ϑ' > ϑ: δS_total = δQ(1/ϑ − 1/ϑ'). Friction with a body whose state does not change: δQ/ϑ. All three follow (checked).
+**p. 568.** Cycle with reservoirs: −∫δQ/ϑ ≥ 0, "oder: ∫δQ/ϑ ≤ 0, wie bekannt" (here δQ is heat into the working body; ϑ is the RESERVOIR temperature). Open process: the entropy difference of the body is added to the integral. Equilibrium: the state of greatest entropy under the given outer conditions is "absolut stabil"; other relative maxima are less stable and can be left by a small trigger (shock, spark: p. 569).
+
+**pp. 569-575, Abschnitt I: two homogeneous bodies of the same composition.**
+- p. 569: S = Ms + M's'.
+- p. 570: δM + δM' = 0; δs = (δu + pδv)/ϑ (1), valid if the composition of the body is constant; condition of no heat from outside: δU + pδV = 0. Then δS = {(s − s') − [(u − u') + p(v − v')]/ϑ}·δM. With w = ϑs − u − pv (2), the page prints δS = ϑ·(w − w')·δM.
+  **MISPRINT OR AUTHOR'S ERROR (checked on an enlarged crop of p. 570): the correct factor is 1/ϑ, not ϑ: δS = (w − w')δM/ϑ.** The same slip is on p. 578. Planck corrects it himself in Ann. 31, p. 189, footnote 1. No later step is changed, because ϑ > 0 and only the sign and the zero of the factor are used.
+  Footnote p. 570: the function w/ϑ-type "ist wohl zuerst von Massieu, Compt. rend. 69. p. 858 u. 1057. 1869, untersucht worden. Vgl. auch Gibbs, Sill. Amer. Journ. (3) 16. p. 445. 1878."; w + pv is minus Helmholtz's free energy (checked: w + pv = ϑs − u = −f).
+- p. 571: for arbitrary ϑ, p the sign of δM can be chosen to make δS > 0, so the two bodies are not in stable equilibrium unless M = 0 or M' = 0; if w = w' there is equilibrium at every mass ratio. The page cites "p. 658 f." for reactions that need not start by themselves; the memoir ends at p. 582, so this is probably a misprint for p. 568 f. (agent's inference).
+- p. 572: w = w' defines the "neutrale Druck" / "neutrale Temperatur" and the "neutrale Linie" (coexistence curve). Excluded: solutions, water of crystallisation, dissociating gas mixtures, because the composition of a phase changes and eq. (1) fails (p. 573).
+- p. 573: from ∂w/∂ϑ = s, ∂w/∂p = −v (checked: dw = s dϑ − v dp) follows s − s' = (dp/dϑ)(v − v'), and (u − u') + p(v − v') = ϑ·(dp/dϑ)·(v − v') (3). Left side = r. This is the Clapeyron-Clausius equation. Footnote: first chemical use probably Horstmann, Lieb. Ann. 8. Suppl. p. 125, 1870; cf. Moutier, Compt. rend. 72, p. 759, 1871 (p. 574).
+- p. 574: r = ϑ(s − s'); dr/dϑ = r/ϑ − [r/(v − v')]·(∂v/∂ϑ − ∂v'/∂ϑ) + c − c' (4) (checked by script). For v' ≪ v and a gas with ∂v/∂ϑ = v/ϑ: dr/dϑ = c − c' (Rankine 1850, Kirchhoff 1858, p. 575).
+- p. 575: h − h' = dr/dϑ − (dp/dϑ)(v − v') = dr/dϑ − r/ϑ (5); h = c' + dr/dϑ − r/ϑ (Clausius, Mech. Wärmeth. p. 136). Triple point condition w = w' = w''.
+- p. 576: "fundamental" temperature and pressure; water: "ϑ0 = 273 + 0,0078 °C und p0 = 4,5 mm" (Planck, Wied. Ann. 15, p. 449, 1882). Label: value of the time (modern triple point 0.01 °C, 611.657 Pa = 4.588 mm Hg; modern values from memory of the standard, not from a source opened here).
+
+**pp. 576-582, Abschnitt II: reactions in constant weight ratios.**
+- p. 576: A + B + C + ... = A' + B' + C' + ...; ε equivalents of each unprimed, ε' of each primed substance.
+- p. 577: only reactions with fixed weight ratios ("nackte chemische Reactionen"); no solutions, diffusion, absorption; not more than ONE of the substances may be gaseous. Examples: CaO + CO2 = CaCO3; Na2CO3 + BaSO4 = BaCO3 + Na2SO4. S = ε(m1s1 + m2s2 + ...) + ε'(m1's1' + ...).
+- p. 578: the same calculation gives, as printed, δS = ϑ·(m1w1 + m2w2 + ... − m1'w1' − m2'w2' − ...)·δε [same slip: must be 1/ϑ].
+- p. 579: THE RESULT (quote): "Wenn Temperatur und Druck beliebig gegeben sind, so verläuft jede nackte chemische Reaction (im Sinne der Definition p. 577) in einer bestimmten Richtung bis zur vollständigen Beendigung, ohne Rücksicht auf das Mengenverhältniss der reagirenden Substanzen." Planck: this contradicts Berthollet's view; where mass action is observed, solutions or diffusion are present.
+- p. 580: neutral line Σm w = Σm' w'; on it equilibrium at every ratio.
+- p. 581: a rise of entropy does not force a reaction to start (relative maxima, explosives). r = Σ(m u) − Σ(m' u') + p(Σ m v − Σ m' v'); at the neutral pressure r = ϑ (dp/dϑ)(Σ m v − Σ m' v').
+- p. 582: the status of all results (quote): "dass alle im Vorhergehenden vorgetragenen Sätze auf genau derselben Grundlage beruhen, wie der bekannte Clausius'sche Grundsatz von der Unmöglichkeit eines Ueberganges der Wärme aus tieferer in höhere Temperatur ohne bleibende Compensation, dass sie also sämmtlich zugleich mit diesem Grundsatz stehen und fallen." Against Berthelot's principle of maximum work. 
+- Persons on pp. 562-582: Gibbs, Helmholtz, Horstmann, Clausius, Massieu, Troost and Hautefeuille, Moutier, Rankine, Kirchhoff, Berthollet, Berthelot. All are use of work or judgement in print. Boltzmann, Ostwald and Maxwell are not named.
+
+### Planck 1887: What the 1887 memoir says about atoms and probability
+Nothing on probability or on atoms as such. It says (p. 562) that the conclusions are drawn without definite pictures of the molecular motions. It uses "Moleculargewichte" (p. 576). The statement of the law is unconditional ("stets", "niemals") and is tied to the Clausius axiom ("stehen und fallen", p. 582). The word "exact" is not used.
+
+### Planck 1887: Planck's own erratum and the later memoirs (from ch30-rate.md, read there on the image; not read again here)
+- Ann. 31 (1887), p. 189, footnote 1: "Leider ist dort p. 570 in der letzten Gleichung, und p. 578 in der letzten Gleichung ein Fehler stehen geblieben, indem das ϑ jedesmal in den Nenner gehört. Das Uebrige bleibt ungeändert." So the 1/ϑ slip found above was corrected by Planck in February 1887.
+- The second and third memoirs use the entropy principle (pp. 189-191: every change in nature raises the total entropy; p. 466: ΣδS + δσ > 0). No new form of the law is recorded there.
+- Ann. 32 (1887), p. 483, on the mass-action law for gases: "Das Gesetz ist natürlich unabhängig von jeglicher atomistischen Hypothese". A statement of method, not against atoms.
+
+### Clausius 1889: Planck's share (pp. V-XI, IMG)
+- Clausius promised a print-ready volume for autumn 1888 and died on 24 August 1888; about one quarter was print-ready, the rest a detailed draft (p. V-VI). The two editors worked "den Wünschen der Familie entsprechend"; Pulfrich had been Clausius's pupil and assistant (p. VI).
+- p. VI: "dass wir, was den Inhalt der vorgetragenen Theorien betrifft, keinen einzigen Satz in den Text aufzunehmen brauchten, der nicht vom Verfasser selbst niedergeschrieben wäre"; explanations only in footnotes.
+- p. VII: they unified the notation and hold themselves responsible "Für die Zuverlässigkeit sämmtlicher Formeln, Zahlenrechnungen und Citate".
+- p. VIII: "haben wir uns einer sachlichen Ergänzung oder gar Kritik der in dem Werke entwickelten Theorie vollständig enthalten"; polemical passages left without comment. The kinetic theory is "von so viel Hypothesen durchsetzt" and open to objections in a way the two laws of volume 1 are not.
+- p. XI: one of the two editors (not named) translated the paper against Hirn back into German.
+- The preface is signed by both. It does not say which editor did which section. Planck's personal opinion of gas theory cannot be taken from it beyond the joint sentence on p. VIII.
+
+### Clausius 1889: Results of Sections I-IV
+- **I, "Art der Bewegung, welche wir Wärme nennen"** (pp. 1-45; Pogg. Ann. 100, 353, 1857): translation, rotation and internal vibration of molecules; p = n m u² / 3v; u0 = 485 m / sqrt(specific gravity): O 461, N 492, H 1844 m/s (p. 35); dK/dU = (3/2)(Cp/Cv - 1) = 0.615 for diatomic gases with Cp/Cv = 1.410 (p. 36); Maxwell's velocity law (§§ 17-18).
+- **II, mean free path** (pp. 46-83; 1858): l = V ubar / (N pi sigma² rbar) (12), with the size correction factor 1 - (5/16) N (4 pi sigma³/3)/V (12a, p. 63); the first paper assumed equal speeds (rbar/u = 4/3).
+- **III, internal friction** (pp. 84-104; new): η = (1/3) δ l (rbar/ubar) ∫(u²/r_u) f du (9, p. 98); η = 0.395 sqrt(m) sqrt(p/N)/(pi sigma²) (19); η = 0.559 l sqrt(p δ) (20); η = 0.5588 ε sqrt(p0 δ0) sqrt(T/T0) (23); η = 20.23 ε sqrt(ρ) sqrt(T/273) (25). Independent of density (§ 7, with the limit: not for extreme dilution, where the mean path is not small). p. 98 judgement in print: Maxwell (Phil. Mag. 19, 31, 1860) "hat das Versehen gemacht", taking mean u and mean r_u before forming the fraction.
+- **IV, heat conduction** (pp. 105-156; Pogg. Ann. 115, 1, 1862): § 22 (p. 155-156): (1) air conducts about 1400 times less than lead (with Maxwell's mean path); (2) conduction grows with temperature as the speed of sound; (3) independent of pressure within limits; (4) larger in light gases. FOOTNOTE D. H. (p. 155): § 22 is from the first edition and was not in Clausius's draft; the editors added it. The 1400 was not recomputed.
+
+### Clausius 1889: The second law in Sections I-IV
+No statement and no limitation of the second law, and no "Entropie", in Sections I-IV (OCR search of the whole volume; the words "zweiten Hauptsatze" occur once, in the appendix paper VI on vapour pressure). § 1, p. 1 (IMG), on the conclusions of volume 1: "Alle dort gezogenen Schlüsse beruhen auf einigen allgemeinen Sätzen, die man als richtig anerkennen kann, ohne eine bestimmte Annahme über die Natur der Wärme zu machen." (translation by the agent: all conclusions drawn there rest on some general propositions that can be accepted as right without a definite assumption on the nature of heat). Clausius thus keeps the two laws independent of the kinetic picture; he does not discuss in this volume whether the second law is exact.
+
+"Virial": occurs once, in appendix VIII against Hirn (p. 264, OCR), not in Sections I-IV. The step 5 row R11 (mean path, conduction, virial) is wrong on the virial.
+
+### Clausius 1889: Test of the claim "Section III was left with errors in the drafts" (EVIDENCE.md, step 5 row R11)
+p. IX (IMG): "Völlig neu erscheint der dritte Abschnitt, über die innere Reibung der Gase. Leider zeigt sich gerade er am wenigsten ausgeführt, wenn er auch inhaltlich vollständig durchgearbeitet ist [...]. So finden sich in dem Entwurfe zu diesem Abschnitt einige Ungereimtheiten, unnöthige Wiederholungen und Verweisungen auf Stellen, die noch nicht abgehandelt sind."
+- The preface reports inconsistencies, repetitions and references to unwritten passages, not wrong results; the content is called complete. The entry "left with errors in the drafts" overstates.
+- Closing note p. 104: the draft ends with eq. (25); temperature and density discussion missing.
+- Recomputed (clausius_vol3.py, PASS): with Maxwell speeds η = 0.3502 δ l ubar (Clausius's mean-path method, a model of the time; the first Chapman-Enskog approximation for hard spheres is 5π/32 = 0.491, from standard theory, not from a source opened here), = 0.5588 l sqrt(pδ) = 0.3952 sqrt(m p/N)/(pi sigma²); 36.204, 20.23, 48500 cm/s, dK/dU = 0.615, u0 values (H differs by 1 m/s, density rounding), and factor (5/16) = modern first-order Enskog contact correction (5/12) pi n sigma³ (sigma = centre distance at contact: radius of the "Wirkungssphäre", p. 48, IMG). No error found in the equations tested (not all equations were tested).
+
+### Clausius 1889: The editors' own text in Sections I-IV
+- **p. 87 (IMG):** the footnote signed D. H. derives M F(u) = N P f(u); the main text of p. 96 (IMG) uses it as "(S. 86 und 87, Anm. d. H., abgeleitete) Gleichung". So one equation used in the chain of Section III rests on a derivation in the editors' note. This qualifies the p. VI sentence, which speaks of the text "den Inhalt der vorgetragenen Theorien" and allows explanations in notes.
+- **p. 104 (IMG), closing note on (25):** "Mit dieser fundamentalen Gleichung schliesst der Entwurf des Abschnittes über die Reibung der Gase." The editors state what the author would still have discussed (temperature and density, the first determination of the mean path).
+- **p. 103 (IMG):** note converting the units of p. 34 to C.G.S. **p. 155 (IMG):** § 22 added from the first edition.
+- **Other D. H. notes (OCR):** in Section II, soon after p. 48, the point where the author's own fair copy ends; near p. 56, the manuscript order kept; near p. 66, 68: cross-reference and a number; near p. 76, the introduction moved from the draft of Section I; near p. 78, a passage reconstructed "mit theilweiser Benutzung durchstrich" (struck-out) sentences; near p. 113, a note of the editors on a note.
+- **Preface decisions:** the later papers on the subject were added as an appendix (pp. IX-X); the loose definition of E, F, G (p. 124 f.) is flagged, not changed (p. VII).
+
+### Clausius 1889: Two quotations for R11
+- p. 98 (IMG), on Maxwell: "Maxwell aber hat das Versehen gemacht, dass er diesen Bruch überhaupt nicht in solcher Weise bildet"
+
+### Planck 1891: Page map
+- pp. 647-648: two ways of the theory of heat: from the two principal laws without any picture of heat (Carnot, Thomson), or the kinetic way (Joule, Krönig, Clausius). On the second: "bei jedem Versuch, diese Theorie sorgfältiger auszubauen, haben sich die Schwierigkeiten in bedenklicher Weise gehäuft." Of Maxwell and Boltzmann: the "bewunderungswürdige Aufwand" of insight and skill "nicht im wünschenswerten Verhältnis steht zu der Fruchtbarkeit der gewonnenen Resultate". The kinetic theory did not find the analogy of dilute solutions and gases and has "sehr erheblichen Schwierigkeiten" to account for it (IMG, p. 648).
+- p. 649: the general forms of the second law (Gibbs entropy, Helmholtz free energy, Duhem potential) are one thing. The strongest proof of the first law rests, "wenigstens nach meiner Auffassung, nicht etwa auf der mechanischen Naturanschauung", but on the fact that any contrary experience would give work from nothing.
+- pp. 649-650: for the second law the same does not hold for consequences derived with ideal reversible processes: a small deviation from experience would not let us turn heat into work without compensation (p. 650, OCR).
+- pp. 655: ideal processes are "einen besonderen Triumph des menschlichen Geistes", but have no proof force of themselves.
+- p. 656 (IMG): the ideal process "bis jetzt noch in keinem einzigen Falle auf Irrwege geführt hat". Logically, both (heat to work without compensation, and heat from colder to warmer without compensation) are possible or both impossible; in the second case "hat der zweite Hauptsatz in seinem ganzen Umfang Gültigkeit."
+
+### Planck 1891: THE PASSAGE ON THE LIMIT OF THE SECOND LAW (p. 656, IMG)
+"Sollte aber die Methode der idealen Prozesse wirklich einmal in die Irre führen, d. h. sollte man eines Tages auf dem eingeschlagenen Wege zu einem Satze gelangen, der der Erfahrung nachweisbar widerspricht, — was ich durchaus nicht als undenkbar hinstellen möchte, — so wäre das nicht als ein Nachteil, sondern erst recht als ein Gewinn von allerhöchster Bedeutung zu betrachten. Denn dadurch würde uns zum ersten Mal die Aussicht eröffnet, die so lange vergeblich gesuchte Grenze festzustellen, bis zu welcher die Gültigkeit der idealen Prozesse und vielleicht auch des zweiten Hauptsatzes überhaupt reicht."
+- Translation (agent): "But should the method of ideal processes some day lead astray, that is, should one one day reach by this road a proposition that demonstrably contradicts experience - which I by no means wish to call unthinkable - that would be a gain of the highest importance. For it would open for the first time the prospect of fixing the limit, so long sought in vain, up to which the validity of the ideal processes, and perhaps of the second law itself, extends."
+
+### Planck 1891: Consequence for the chapter question
+In 1891 Planck does not call the second law exact. He treats it as a law of experience, valid without exception so far, whose limit, if any, would be found by experiment. He does not mention probability or statistical fluctuation. Compare 1882 ("consistently carried through, incompatible with finite atoms"), 1897 § 136 ("entweder richtig oder falsch"; limits lie in nature). No print read here, up to and including 1897, uses the word "exact" or "only probable". [Corrected at integration, 2026-12-22.]
+
+### Planck 1891: Ostwald in this lecture and in 1897
+The lecture names Ostwald twice on p. 655 (IMG): the law of dilution derived by Ostwald, and Ostwald's own statement of having sought such a formula for years. 1897, p. 80 (IMG) names Ostwald for the term "perpetuum mobile zweiter Art". 1896 names no Ostwald. Issue date: Heft 6 of vol. 8 "Ausgegeben am 18. Dezember" 1891 (contents leaf, OCR; year garbled).
+
+### Kirchhoff dispute: The proof attacked (Kirchhoff, Vorlesungen über die Theorie der Wärme, ed. Planck, Leipzig 1894, lecture 14, pp. 145-148; IMG)
+Scan https://archive.org/details/rcin.org.pl.WA35_14012_5266_Vorlesungen_73731 (rights field: Public Domain); printed p. 145 = leaf 158, p. 148 = leaf 161.
+- p. 145: f(ξ²+η²+ζ²) is the velocity distribution (ξ, η, ζ velocity components), N the number of molecules per unit volume. For two molecules far apart compared with the range of the forces, the probability is the product N² f(1) f(2) times the 12-dimensional volume element. Product rule of probability (S. 136). The two points lie in a space so small that no third molecule interferes.
+- pp. 145-147: follow the pair for a time t in which they collide; the potential V of the force does not depend on the velocities; energy: ξ1²+η1²+ζ1² = (primed) + Q', the same for molecule 2 with − Q'; the Jacobian of the 12 variables is Δ' = 1 (the editor's footnote p. 147 completes the step). Result: the probability at time t of two molecules in the region G is N² f(u1+Q) f(u2−Q) ∫..., with u_i = ξ_i²+η_i²+ζ_i².
+- p. 147-148: the probability at time 0 of two such molecules is N² f(u1) f(u2) ∫.... "Sind diese beiden Ausdrücke einander gleich, so ist der Zustand des Gases ein stationärer". Then f(u1+Q) f(u2−Q) = f(u1) f(u2) for all u1, u2, Q; differentiation of the logarithm with respect to Q gives d² log f(v)/dv² = 0, so f(v) = A e^(−v/α²).
+- Logical direction on the page: equality is a SUFFICIENT condition for a stationary state ("Sind ... gleich, so ist"); the page then writes "so muss also sein". The necessity (only Maxwell) is not proved by it.
+- Gap (the point of B1): the post-collision region G contains only pairs that have just collided, yet its probability at time 0 is taken as the product of independent factors; that already assumes f(u1+Q)f(u2−Q) = f(u1)f(u2).
+- p. 210 is NOT this proof: it is the last page of lecture 18 (heat conduction, a contradiction in O. E. Meyer's method, with a footnote list of five Boltzmann memoirs of 1872-1881). The step 5 claim "Gastheorie I cites p. 210" does not locate the Maxwell law there. Planck (p. 220) gives the attacked proof as "p. 142 ff.", Boltzmann (B1, pp. 956-957) as pp. 145-147.
+
+### Kirchhoff dispute: B1, argument (Boltzmann 1894)
+- p. 955: praise of the gas theory section of Kirchhoff's lectures, then: the inaccuracies must be exposed so that errors do not enter gas theory under Kirchhoff's authority. Quote (pp. 955-956): "Denn selbst diejenigen, die wie der Herausgeber des in Rede stehenden Theiles der Kirchhoff'schen Vorlesungen die Gastheorie des auf sie aufgewandten Scharfsinnes unwerth achten, können und sollen nicht wünschen, dass, wer überhaupt über Gastheorie schreibt, es mit geringerem Scharfsinn thue." Translation by the agent: "For even those who, like the editor of the part of Kirchhoff's lectures in question, hold gas theory unworthy of the acuteness spent on it cannot and should not wish that whoever writes on gas theory at all should do so with less acuteness." This is Boltzmann's ascription of an opinion to Planck; Planck's words are not quoted.
+- p. 956: the objection. A region chosen for a definite Q holds only pairs that have collided before; the meeting of two molecules in these two regions "kann daher nie durch die zufällige progressive Bewegung, bei welcher beide Molecüle von einander unabhängig sind, veranlasst werden, sondern nur durch einen vorhergehenden Zusammenstoss". So the product may not be used; "Erst wenn man die Gültigkeit der Gleichung f(...+Q) f(...−Q) = f(...) f(...) bereits voraussetzt, folgt" the equality. Boltzmann's objection is therefore that the proof in Kirchhoff's lectures presupposes the equality that it is to show.
+- p. 957: the method shows that the Maxwell law is not changed by collisions; that no other law is left unchanged cannot be shown this way ("kann auf diesem Wege überhaupt nicht bewiesen werden"). Boltzmann refers to his Vienna memoirs of 1868, 1871, 1872 and says "Die letzte dieser Abhandlungen citirt auch Hr. Planck bei anderer Gelegenheit."
+- p. 958: Kirchhoff himself calls Maxwell's first proof "nicht ganz strenge"; Boltzmann: that proof does not use collisions, so it would prove the law also for molecules that only hit the walls, "was offenbar falsch ist".
+
+### Kirchhoff dispute: P1, argument (Planck 1894, reprint 1895)
+- p. 220: the attack is aimed largely at the editor, so he answers. Quote: "so liegt mir daran, mich gegen diesen Vorwurf zu vertheidigen." The manuscript gives more guarantee here than anywhere else that the lecture was given as printed. Quote: "der Einwand trifft gerade den Kern des ganzen Beweises; es ist nicht denkbar, demselben Rechnung zu tragen, ohne dass der Ideengang vollständig abgeschnitten wird."
+- p. 221: to demand a better proof is to demand a new book of the editor. Then on the content, THE ADMISSION: "Den Boltzmann'schen Einwand habe ich mir seinerzeit ebenfalls gemacht, wenn auch in etwas anderer, doch in so wenig abweichender Form, dass ich hier nicht mehr darauf zurückkomme und mich einfach auf die Anerkennung seiner sachlichen Berechtigung beschränke." Translation by the agent: "I too made Boltzmann's objection to myself at the time, though in a somewhat different, yet so little different form that I do not return to it and simply confine myself to acknowledging that it is justified."
+- p. 221: his own added reasoning. The states of the two molecules AFTER a collision are no longer independent events; only if the Maxwell law holds is the probability of flying apart with given velocities equal to that of meeting with the same velocities.
+- p. 222: reverse all velocities of a gas in complete equilibrium; pairs before collision become pairs after collision. A theorem of mechanics (from Hamilton's principle): in a system with conservative forces in dynamical equilibrium, a sudden reversal of all velocities gives again a dynamical equilibrium. Conclusion (quote, p. 222): "Das Maxwell'sche Gesetz ist das einzige Geschwindigkeitsvertheilungsgesetz, welches im Einklang steht mit dem Satze der Mechanik, dass der dynamische Gleichgewichtszustand eines Punktsystems durch ein plötzliches Umkehren aller Geschwindigkeiten nicht gestört wird." Planck: "so viel ich sehe", this avoids Boltzmann's objection; whether the reversal can be carried out physically does not matter.
+- Check (agent): the step "gilt aber ein anderes Vertheilungsgesetz, so kann dies offenbar nicht mehr zutreffen" is asserted. It needs that pairs BEFORE a collision are uncorrelated both in the original and in the reversed state. With that assumption: stationarity under reversal gives f(v1)f(v2) = f(v1')f(v2'); without it the argument does not close. B2 states the missing assumption.
+
+### Kirchhoff dispute: B2, argument (Boltzmann 1895)
+- p. 223: the inaccuracy he had named is not in Planck's editing: "so meinte ich damit nicht die Redaction derselben durch Hrn. Planck, sondern den Inhalt des Buches selbst". "Die Spitze meiner Notiz war überhaupt nicht gegen eine Person, sondern lediglich gegen einen Beweis gerichtet". Then: "Hr. Planck gab demselben nun durch Beiziehung eines oft verwendeten Princips eine vielversprechende Abänderung." The principle was used in his Vienna memoir of January 1877 (footnote 3) and recently in the Nature letters of 25 Oct 1894 to 18 April 1895 (footnote 4: Burbury 22 Nov 1894, Boltzmann 28 Feb 1895).
+- p. 223: "Zu diesem Beweise ist die Annahme erforderlich, dass der Zustand des Gases molecular ungeordnet ist und bleibt, d. h. dass nicht die Molecüle von bestimmter Beschaffenheit immer oder doch vorwiegend in bestimmter Weise zusammenstossen, sondern dass die Häufigkeit jeder Gattung von Zusammenstössen nach den Wahrscheinlichkeitsgesetzen gefunden werden kann." (This is the assumption for the decrease of "eine von mir in die Gastheorie eingeführte der Entropie verwandte Grösse"; no letter E or H is printed here.)
+- p. 224: with (a) no distribution stays molecular-ordered for an arbitrarily long time, and (b) in a stationary distribution every velocity is as probable as the opposite one, a reversal after infinitely long time maps the stationary distribution into itself; then direct and inverse collisions are equally probable, "woraus sofort das Maxwell'sche Geschwindigkeitsvertheilungsgesetz folgt".
+
+### Kirchhoff dispute: Class and result
+- TIE, proved in both directions, three documents: B1 attacks by naming the editor; P1 answers Boltzmann by name and concedes the objection; B2 answers Planck by name. The step 5 row and the chapter entry ("dispute in print on Kirchhoff's proof, 1894 to 1895") stand; add that it starts in May 1894 and that Planck conceded the point of substance at once.
+- "Boltzmann refuted Planck" is too strong: the proof is Kirchhoff's (from Kirchhoff's manuscript, P1 p. 220), and Boltzmann calls Planck's variant "vielversprechend".
+- Planck against gas theory: Planck's own statements are in the paper of 1882 (pp. 474-475) and in the Halle lecture of 1891 (p. 648). For the opinion of 1894, the only statement found is Boltzmann's ascription (B1 p. 955-956). P1 (p. 220) notes that Boltzmann "sogar die eigene Stellung des Herausgebers zur kinetischen Gastheorie damit in Verbindung gebracht" and does not deny the ascription, nor does it confirm it.
+
+### Planck 1896: Page map
+- **pp. 72-73.** Rankine (Phil. Mag. (4) 5, p. 106, 1853) first tried to widen Carnot's principle by splitting energy forms into two factors; no notable result; forgotten. Clausius's second law and entropy then bore fruit (Clausius, Kelvin, Gibbs, v. Helmholtz), confirmed "ausnahmslos". The newer energetics returns with the same ideas and attacks "die mechanische Naturanschauung".
+- **p. 73, scope** (quote): "Ich beabsichtige an dieser Stelle nicht, für die mechanische Naturanschauung in die Schranken zu treten; dazu würden tiefgehende und zum Theil sehr schwierige Untersuchungen gehören." The question is only the "mathematische Berechtigung" of energetics: its simple proofs, where most needed, are "Scheinbeweise".
+- **pp. 73-74, THE ARGUMENT.** "Volumenenergie" is "ein mathematisches Unding". An energy of a system must return to its value when the system returns to its state, else the energy principle loses its meaning. Energetics gives the volume energy of a gas as ∫p dv. Around a cycle, for example Carnot's, that integral is not zero: "Daher hat es überhaupt gar keinen Sinn, von einer Volumenenergie des Gases zu reden, als von einer physikalischen Grösse, mit der gerechnet werden kann." (p. 74). The reply "only differences matter" fails because a difference between two states must not depend on the path.
+- **pp. 74-75.** Clausius made the same point on inexact differentials in the preface and mathematical introduction of the collected papers (1864, naming Monge) and in § 3 of the introduction of the second edition (1876).
+- **p. 75.** A sample only; other points would give the same result; Planck will give a full account of thermodynamics "im nächsten Jahre" (that is the book of 1897).
+- **pp. 75-76, what is granted.** A "gesunder Kern": for reversible processes of mechanics, electrodynamics, optics (ideal abstractions) a corrected energetics can illustrate; there Hamilton's principle of least action already does more.
+- **pp. 76-77.** For thermodynamics, chemical affinity, electrochemistry: the proofs put the content of the theorem into the definitions; the worst fault is the veiling of "des principiellen Gegensatzes zwischen reversibeln und irreversibeln Processen", on which, "nach meiner Ueberzeugung", every advance hangs; level equalization in tubes and temperature equalization are basically different.
+- **p. 77.** No positive result since Rankine; it has met no contradiction with experience only because it can produce nothing testable. A theory that must evade the real problems stands "auf metaphysischem Boden". Planck holds it "für meine Pflicht" to protest.
+- **pp. 77-78, last sentence**: the further building of energetics is a "Rückschritt" that can only encourage "die Jünger der Wissenschaft ... zu dilettantenhaften Speculationen" and leave a field of theoretical physics fallow for years.
+
+### Planck 1896: Persons named
+Mayer, Joule, Rankine, Clausius, Kelvin, Gibbs, v. Helmholtz, Carnot, Monge, Hamilton. **No Ostwald, Helm, Boltzmann or Mach anywhere on pp. 72-78** (all seven pages on the image). "Manche Physiker und Chemiker" and "die Energetiker" are not named. Class for Planck toward Ostwald: judgement on a school in print, without the name; Ostwald then names Planck (Ann. 58 p. 165, see ch31-lives.md). A two-way dispute by name in print is not shown from Planck's side.
+
+### Planck 1896: Check of the argument (agent)
+For an ideal gas p = nRT/V. Around a Carnot cycle between T2 > T1 with isothermal volume ratio r, the adiabatic parts of ∫p dV cancel and the isotherms give ∮p dV = nR(T2 - T1) ln r ≠ 0. So ∫p dV is not a function of state: the argument is correct for a gas with two variables. It does not apply under a fixed restriction: at constant T, -∫p dV is the change of Helmholtz's free energy; at constant S it is the change of U. Planck's point stands against a volume energy defined for arbitrary changes.
+- Check script: planck_1896.py (PASS).
+- Issue: the first number of vol. 57 carries "Geschlossen am 15. December 1895." (djvu text, OCR).
+
+### Planck 1897: Preface: atoms, kinetic theory, the status of the laws (all IMG)
+- p. III: Planck found no cause to change anything essential in the line of thought of the earlier memoirs.
+- p. IV, three methods. The first, atoms and molecules (quote): "Die erste greift am tiefsten hinein in das Wesen der betrachteten Vorgänge, sie wäre daher, wenn sie sich exakt durchführen liesse, jedenfalls als die vollkommenste zu bezeichnen." Then: the kinetic theory of Joule, Waterston, Krönig, Clausius, extended by Maxwell and Boltzmann, "scheint aber in ihrer weiteren Entwicklung auf vorläufig unüberwindliche Hindernisse zu stossen, die nicht nur in der hochgradig complicirten mathematischen Durchführung der angenommenen Hypothesen, sondern vor allen Dingen in principiellen, hier nicht näher zu erörternden Schwierigkeiten bei der mechanischen Deutung der thermodynamischen Hauptsätze begründet sind." Translation by the agent: "but in its further development it seems to meet, for the time being, insurmountable obstacles, founded not only in the highly complicated mathematics of the assumed hypotheses but above all in difficulties of principle, not to be discussed here, in the mechanical interpretation of the laws of thermodynamics."
+- pp. IV-V: second method (Helmholtz: heat is motion, no special picture of the motion): safer, but its support is not yet broad enough. Third method, used in this book: no assumption on the nature of heat; its theorems "bis jetzt überall ausnahmslos bewährt" (p. V). It is "kaum als die abschliessende zu betrachten" and will probably give way to a mechanical or an electromagnetic view (p. V). p. VI: the results will then not be shaken; the two laws will only be derived from still more general laws.
+
+### Planck 1897: Introduction of the second law, pp. 71-79
+- § 106 (p. 71): the second law decides the direction of a natural process; the energy principle does not.
+- § 107 (pp. 72-73): only in the singular case of an extreme energy (mechanics of a system at rest) does energy fix a direction; for heat it is "aussichtslos" to reduce the laws of direction to that theorem of mechanics.
+- § 108 (pp. 73-75): against treating the law as part of the energy principle under the name "Energetik" (p. 73). The statement "work turns fully into heat, heat only partly into work" is not general: an ideal gas expanding at constant temperature turns the reservoir's heat fully into work (p. 74). Saving it needs energy forms invented "ad hoc"; a definition can never yield a new fact (pp. 74-75).
+- §§ 109-111 (pp. 75-76): three testable statements: friction heat cannot be fully undone; free expansion of a gas cannot; heat conduction cannot.
+- § 112 (p. 77), DEFINITION: "Ein Prozess, der auf keine einzige Weise vollständig rückgängig gemacht werden kann, heisst „irreversibel", alle anderen Prozesse „reversibel"."
+- § 113 (pp. 77-78): whether irreversible processes exist cannot be known or proved in advance (quote, p. 78): "denn rein logisch genommen ist es sehr wohl denkbar, dass eines Tages ein Mittel aufgefunden würde, durch dessen Anwendung es gelänge, einen bisher als irreversibel angenommenen Prozess ... vollständig rückgängig zu machen." The listed processes are all irreversible or none; in the second case the whole second law falls. In parentheses (p. 78): "Die sogenannten Beweise der „Energetik" gewähren keinen Ersatz; denn sie stellen sich bei näherer Prüfung sämmtlich nur als mehr oder minder mangelhafte Umschreibungen des zu Beweisenden heraus, was darzulegen hier nicht der Ort ist".
+- §§ 114-115 (pp. 78-79): only the two end states matter. All real processes are irreversible if the law holds; reversible ones are an ideal limit.
+
+### Planck 1897: Proof, pp. 80-93
+- § 116 (p. 80), THE AXIOM (quote): "Es ist unmöglich, eine periodisch funktionirende Maschine zu construiren, die weiter nichts bewirkt als Hebung einer Last und Abkühlung eines Wärmereservoirs." It is a "Erfahrungssatz". Name "perpetuum mobile zweiter Art" after a proposal of Ostwald (p. 80). Objections to the law must be directed at this statement unless an error is found in the proof (p. 81).
+- §§ 117-118 (p. 81): from the axiom, friction heating and free gas expansion are irreversible.
+- §§ 119-120 (pp. 82-83): ideal gas, per unit mass, q = c_v dϑ + (R/m)(ϑ/v) dv; DEFINITION s = c_v log ϑ + (R/m) log v + const (51), S = M s (52), dS = Q/ϑ (53). p. 83: dS = (dU + p dV)/ϑ holds for any change; Q = dU + p dV does not (example free expansion, Q = dU). The page rejects a "neuerdings" advanced view that Q = ϑ dS holds generally (no name printed).
+- §§ 121-123 (pp. 83-85): two gases in thermal contact with reversible volume changes: S1 + S2 constant (54); any two states with equal entropy sum can be joined reversibly with no change outside; induction to n gases (56).
+- §§ 124-126 (pp. 86-87): no means in nature lowers the entropy of a system of ideal gases without changes elsewhere, else § 118 is violated (argument with inequality (57) and value (58)). THEOREM § 126: the change is ≥ 0; > 0 irreversible, = 0 reversible.
+- § 127 (pp. 87-88): holds for any path; entropy of a gas in turbulent motion is the sum over small parts; "Die Geschwindigkeit der Gastheilchen hat, wie man sieht, gar keinen Einfluss auf den Werth der Entropie".
+- §§ 128-129 (pp. 88-90): any homogeneous body in any cycle with ideal-gas reservoirs: the reservoirs' entropy change -ΣQ/ϑ ≥ 0, so ΣQ/ϑ ≤ 0 (Q = heat given to the body, ϑ = reservoir temperature). "In dieser Form hat Clausius zuerst den zweiten Hauptsatz ausgesprochen" (p. 89).
+- §§ 130-131 (pp. 90-92): reversible cycle: ΣQ/ϑ = 0 with Q = dU + p dV, so the integral of (dU + p dV)/ϑ (59) depends only on the end states: dS = (dU + p dV)/ϑ (60). (60) holds for changes of temperature and volume, not of mass (p. 92).
+- § 132 (pp. 92-93): transfer to any system of bodies "nicht die geringste Schwierigkeit"; dS = Q/ϑ (62) if the volume change is reversible. The general case is stated, not written out.
+- § 133 (p. 93), THE STATEMENT OF 1897 (quote): "Jeder in der Natur stattfindende physikalische und chemische Prozess verläuft in der Art, dass die Summe der Entropieen sämmtlicher an dem Prozess irgendwie betheiligten Körper vergrössert wird. Im Grenzfall, für reversible Prozesse, bleibt jene Summe ungeändert. Dies ist der allgemeinste Ausdruck des zweiten Hauptsatzes der Wärmetheorie."
+- §§ 134-135 (pp. 93-95): name "Princip der Vermehrung der Entropie"; the only general measure of irreversibility is the entropy increase; neither "dissipation of energy" nor "lost work" is general (p. 94). Clausius's sentences on the world: a limit statement for larger and larger systems (pp. 94-95).
+
+### Planck 1897: § 136: the limits of the law (pp. 95-97, the key passage for the chapter question)
+- A limit can come only from a false axiom (granted as possible: experience) or a defect of the proof (p. 96). The objection that the impossibility is only practical is rejected: "Denn es wäre ganz ungereimt, anzunehmen, dass die Gültigkeit des zweiten Hauptsatzes irgendwie mit der grösseren oder geringeren Ausbildung der Beobachtungs- bez. Experimentirkunst des Physikers oder Chemikers zusammenhängt." (p. 96)
+- "er lautet in nuce: „Es existirt in der Natur eine Grösse, welche bei allen in der Natur stattfindenden Veränderungen sich immer nur in demselben Sinne ändert." Dieser Satz, in dieser Allgemeinheit ausgesprochen, ist entweder richtig oder falsch" (p. 96). Translation by the agent: "In a nutshell: 'There exists in nature a quantity which in all changes occurring in nature changes always only in the same sense.' Stated in this generality, the sentence is either right or wrong." The limits, if any, lie in observed nature, "und nicht im beobachtenden Menschen".
+- p. 97: until experience decides, friend and foe of the law must follow its consequences and test them.
+- No person is named against this view on pp. 95-97, and the words probability, atom and molecule do not occur there. A link to Maxwell's being or to Boltzmann is an inference, not in the print.
+
+### Planck 1897: General consequences, pp. 97-109
+§§ 137-139: Carnot cycle A' = (ϑ2 - ϑ1) Q1'/ϑ1 (66) for any system; irreversible: less work; one reservoir: A ≥ 0. § 140: dU - ϑ dS ≤ A (70). §§ 141-142: adiabatic dS ≥ 0; isothermal d(U - ϑS) ≤ A, F = U - ϑS (71), "freie Energie" after Helmholtz. §§ 143-145: F falls in a process without work; Berthelot's principle only approximate. § 146: F of an ideal gas (74). § 147: at constant ϑ and p, Φ = S - (U + pV)/ϑ (75) increases. §§ 148-151: equilibrium δS - (δU - A)/ϑ = 0 (76), sufficient but not always necessary (supercooled liquid, explosive); maximum of S, or F condition. All algebra of (63)-(76) recomputed: correct.
+
+### Planck 1897: Definition, axiom, derived (1897)
+| item | status |
+|---|---|
+| reversible, irreversible (§ 112) | definition |
+| no perpetuum mobile of the second kind (§ 116) | axiom (Erfahrungssatz) |
+| ideal gas: pv = Rϑ/m, u = c_v ϑ + const, c_v constant | model |
+| s of the ideal gas (51) | definition |
+| ΔS ≥ 0 for gases (§ 126) | derived from the axiom |
+| ΣQ/ϑ ≤ 0, existence of S for a homogeneous body (§§ 128-130) | derived |
+| the principle for any system (§§ 132-133) | asserted by analogy with §§ 119-126; not written out |
+
+### Planck 1897: The entropy principle for gas mixtures and dilute solutions (pp. 201-204, 210-217, IMG)
+- §§ 235-236 (read from p. 201): two semipermeable pistons separate a mixture reversibly, with zero net work and no heat; the temperature stays, so "Die Entropie einer Gasmischung ist gleich der Summe der Entropieen der Einzelgase, wenn ein jedes bei der nämlichen Temperatur das ganze Volumen der Mischung allein einnimmt." (p. 201); "Er wurde zuerst von Gibbs aufgestellt." Status: derived, under the assumption that semipermeable walls exist (§ 259 says no wall is absolutely semipermeable: OCR).
+- § 237 (p. 202): S = Σ n1 (c_v1 log ϑ + R log(ϑ/(p c1)) + k1) (197), with mole numbers n, concentrations c_i = n_i / Σn (196), c_v here per molecule number; integration constant C = Σ n1 (k1 - R log c1) (198).
+- § 238 (p. 203): diffusion at equal ϑ and p raises S by -n1 R log c1 - n2 R log c2 > 0; for identical gases there is no change, so chemical difference cannot be a continuous quantity (pp. 203-204).
+- § 240 (p. 204): equilibrium δΦ = 0.
+- §§ 249-251 (pp. 210-212): dilute solution (solvent number n0 much larger than each n_i). U/n0 is differentiable in the small ratios n_i/n0, so to first order U = n0 u0 + n1 u1 + ..., V likewise (209, p. 213). ASSUMPTION: differentiability, first order only. p. 212 rejects the objection that dilute solutions are treated as gases without regard to the solvent.
+- § 253 (pp. 213-214): consequence: further dilution without chemical change gives no volume change and no heat.
+- § 254 (pp. 214-216): at fixed n, dS = (dU + p dV)/ϑ, so S = n0 s0 + n1 s1 + ... + C (211). C depends only on the n. To fix it, heat the solution and lower the pressure until it is an ideal gas mixture, "nur in idealem Sinne ausführbar, da er durch labile Zustände hindurchführt" (p. 215); comparison with (198) gives C = Σ n_i (k_i - R log c_i). Result S = n0 (s0 + k0 - R log c0) + n1 (s1 + k1 - R log c1) + ... (213), Φ = Σ n_i (φ_i - R log c_i) (215). ASSUMPTION carried by the last step: the same C holds along a path from the solution to the gas with unchanged n.
+  **MISPRINT as this scan reads (3 times enlargement; not checked in a second copy; the same lines also drop a stroke in other places), p. 214:** the line before (210) and (210) itself print "u0 + p dv0", "u1 + p dv1", ...; the correct terms are du0 + p dv0, du1 + p dv1, ... (the line above has dU + p dV).
+- § 255-256 (pp. 216-217): equilibrium ν0 log c0 + ν1 log c1 + ... = log K (218). Algebra of (197)-(218) recomputed: correct.
+
+### Zermelo tie: Notes
+Better source found (5 requests used: two archive.org searches, one web search, one PDF address that returned HTTP 404 with a "Seite nicht gefunden" page, one page):
+- Volker Peckhaus, "Zermelo, Ernst Friedrich Ferdinand", Neue Deutsche Biographie 28 (2024), pp. 659-660, https://www.deutsche-biographie.de/sfz143025.html (SEC, read on the page): "1894–97 war er Assistent von Max Planck (1858–1947) am Institut für Theoretische Physik der Univ. Berlin." Also: "Als Assistent bei Planck löste Z. mit seinen Studien zur statistischen Mechanik eine Kontroverse mit Ludwig Boltzmann (1844–1906) aus".
+- Already in ch31-lives.md: H.-D. Ebbinghaus, Ernst Zermelo (Springer 2007), sect. 1.2 (Dec 1894 - Sept 1897), which quotes Zermelo to Felix Klein, 19 July 1897 ("for almost three years").
+- No university personnel list or Chronik of 1895-1897 opened. The primary document is the Klein letter, known here only through Ebbinghaus.
+- Result: the tie "Zermelo was Planck's assistant when he published the recurrence objection" rests on two scholarly secondary works with one quoted letter, not on one website. Access label SEC.
+
+## 5. Chains of the results and own checks
+
+Scripts in code/ch31/step6-checks/planck/, run with `python -X utf8 -I`, all end in PASS: planck_1879.py, planck_1887.py, planck_1896.py, planck_1897.py, modern_clausius.py, clausius_vol3.py.
+
+### E:Planck:R1, Planck's statement of the second law
+| year | steps (page or equation) | gaps |
+|---|---|---|
+| 1879 | axiom (footnote pp. 10-11); S = c log T + k log v (3)-(5); two and n gases (7)-(21); any body by a cycle with ideal-gas reservoirs (32)-(37); two bodies (39)-(46); statement pp. 36-37 | only bodies fixed by T and v; extension to all nature "hypothetical" (p. 43); the converse needs enough reversible routes |
+| 1887 | axiom p. 564; definition p. 565; principle pp. 565-566 | existence proof not in the memoir; converse not derived |
+| 1897 | axiom § 116; §§ 117-118; gas entropy (51)-(53); sums (54)-(56); § 126; §§ 128-129 gives ΣQ/ϑ <= 0; (60) | general system asserted by analogy (§ 132); mixtures and dilute solutions need ideal semipermeable walls, ideal gas law, first-order linearity and continuity to the gas state |
+
+### Modern derivation from the Clausius inequality, with each assumption
+Assumptions. M1: no cyclic device can have as its only effect the taking of heat from one reservoir and the doing of equal work. M2: the absolute temperature T is such that a reversible Carnot engine exchanges heats in the ratio of the temperatures. M3: any two equilibrium states of the system can be joined by a reversible path. M4: the system's entropy is defined by equilibrium states.
+1. Let the system run any cycle and take heat dQ_i at boundary temperature T_i. Let a reversible Carnot engine between one reservoir T0 and T_i supply each dQ_i. It takes T0 dQ_i / T_i from the reservoir (M2).
+2. After the cycle the system and the engines are unchanged. The total has taken Q0 = T0 ∮dQ/T from one reservoir and done work Q0. M1 gives Q0 <= 0, so ∮dQ/T <= 0.
+3. A reversible cycle can run backwards, so also -∮dQ/T <= 0. Then ∮dQ_rev/T = 0.
+4. So S(B) - S(A) = ∫_A^B dQ_rev/T does not depend on the reversible path (M3, M4).
+5. Run a real process from A to B and return reversibly. Step 2 gives ∫_A^B dQ/T - (S(B) - S(A)) <= 0. So S(B) - S(A) >= ∫_A^B dQ/T.
+6. With no heat exchange, S(B) >= S(A). For several bodies the entropies add.
+7. If S(B) = S(A) with no heat exchange, the cycle of step 5 has Q0 = 0: the process can be undone with no lasting change. So an irreversible process gives S(B) > S(A).
+What the script checks: (dU + p dV)/T is exact for the ideal gas; the two-reservoir bound 1 - T_C/T_H; positive entropy change in free expansion and in conduction. Steps 1-7 are the proof; the script does not prove them.
+Scope: this is a law of thermodynamics from M1. Statistical mechanics gives it only with overwhelming probability; no paper read here argues that for Planck.
+
+### D:Clausius:R11, the last version of the gas theory
+| step | page or equation | check |
+|---|---|---|
+| pressure and translational energy | I; p = n m u²/3v | dK/dU = 0.615 (p. 36) |
+| mean path with size correction | II (12), (12a) | factor 5/16 (4π/3) = 5π/12 |
+| viscosity | III (1)-(25) | 0.395, 0.559, 20.23 recomputed |
+| heat conduction | IV § 22 | not recomputed |
+Gaps: Sections I-IV were not read line by line. No derivation of this volume uses or states the second law in Sections I-IV.
+
+## 6. Measured findings
+None. No text read here reports a new measurement. Clausius uses measured inputs (Regnault's density of air, 0.0012932).
+
+## 7. Inputs from other persons
+| person | what is used | where |
+|---|---|---|
+| Clausius | second law, entropy, inequality | 1879, 1887, 1897 |
+| Gibbs | entropy of a gas mixture; dissociation theory | 1897 p. 201; 1891 p. 655 |
+| Helmholtz | free energy | 1897 §§ 141-142 |
+| Massieu, Horstmann, Rankine, Kirchhoff | functions and vapour equations | 1887 pp. 570-575 |
+| Ostwald | name "perpetuum mobile zweiter Art"; law of dilution | 1897 p. 80; 1891 p. 655 |
+| Maxwell | Theory of heat (German editions); viscosity formula of 1860 | 1882 p. 475; Clausius p. 98 |
+| Boltzmann | objection to Kirchhoff's proof; reversal argument | 1894-95 |
+| Kirchhoff | the proof of the Maxwell law | Lectures, 1894, pp. 145-148 |
+
+## 8. Ledger entries
+
+### L31-P01
+- claim: In the dissertation of 1879 Planck stated as the most general form of the second law that the entropy value of every process is positive or zero.
+- class: content of a paper
+- source: M. Planck, Über den zweiten Hauptsatz der mechanischen Wärmetheorie, München 1879, p. 37; first printing.
+- type: D
+- quote: "Der Entropiewerth eines jeden Prozesses ist positiv oder auch = 0."
+- translation: "The entropy value of every process is positive or else zero." (translation by the agent)
+- edition opened: https://edoc.hu-berlin.de/bitstream/handle/18452/734/planck.pdf, PDF page 20, IMG
+- limits: Shown for bodies fixed by temperature and volume; the rest is called hypothetical (p. 43).
+
+### L31-P02
+- claim: The starting principle of 1879 is that an ideal gas cannot reduce its volume at constant temperature without compensation.
+- class: content of a paper
+- source: the same, footnote pp. 10-11.
+- type: D
+- quote: "Ein vollkommenes Gas kann nicht ohne Compensation bei gleichbleibender Temperatur sein Volumen verkleinern."
+- translation: "An ideal gas cannot, without compensation, reduce its volume at constant temperature." (translation by the agent)
+- edition opened: the same URL, PDF page 7, IMG
+- limits: none
+
+### L31-P03
+- claim: Planck wrote in 1879 that the second law makes a return of the world to an earlier state impossible.
+- class: quote
+- source: the same, p. 1.
+- type: D
+- quote: "so dass eine Rückkehr der Welt in einen schon früher einmal innegehabten Zustand unmöglich ist"
+- translation: "so that a return of the world to a state once held before is impossible" (translation by the agent)
+- edition opened: the same URL, PDF page 2, IMG
+- limits: Written before the recurrence dispute; no document shows that Planck took it up again in 1896.
+
+### L31-P04
+- claim: In a paper dated München, December 1881, Planck wrote that the second law, carried through consistently, is incompatible with finite atoms.
+- class: quote
+- source: M. Planck, "Verdampfen, Schmelzen und Sublimiren", Ann. Phys. Chem. 15 (1882), pp. 474-475; first printing.
+- type: D
+- quote: "Der zweite Hauptsatz der mechanischen Wärmetheorie, consequent durchgeführt, ist unverträglich mit der Annahme endlicher Atome."
+- translation: "The second law of the mechanical theory of heat, carried through consistently, is incompatible with the assumption of finite atoms." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1882_15_3, leaves 137-138, IMG
+- limits: Planck calls the fact already known and the outcome of the fight premature to predict.
+
+### L31-P05
+- claim: In the same paper Planck expected that atomism would have to be given up in favour of continuous matter.
+- class: quote
+- source: the same, p. 475.
+- type: D
+- quote: "dass man trotz der grossen bisherigen Erfolge der atomistischen Theorie sich schliesslich doch noch einmal zu einer Aufgabe derselben und zur Annahme einer continuirlichen Materie wird entschliessen müssen"
+- translation: "that despite the great successes of the atomic theory so far, one will finally have to give it up and assume continuous matter" (translation by the agent)
+- edition opened: the same, leaf 138, IMG
+- limits: Stated as what "verschiedenartige Anzeichen" seem to indicate.
+
+### L31-P06
+- claim: In 1887 Planck stated that the entropy of a system at the end of a process is always greater than, or in the limit equal to, that at the start.
+- class: content of a paper
+- source: M. Planck, Ann. Phys. Chem. 30 (1887), p. 565.
+- type: D
+- quote: "Die Entropie eines materiellen Systems im Endzustand eines Prozesses ist stets grösser (im Grenzfall ebensogross) wie im Anfangszustand."
+- translation: "The entropy of a material system in the final state of a process is always greater (in the limit just as great) than in the initial state." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1887_30_4, leaf 20, IMG
+- limits: p. 566 adds that all changed bodies must be counted.
+
+### L31-P07
+- claim: Planck wrote in 1887 that all the memoir's results stand or fall with Clausius's principle.
+- class: quote
+- source: the same, p. 582.
+- type: D
+- quote: "dass sie also sämmtlich zugleich mit diesem Grundsatz stehen und fallen"
+- translation: "that they therefore all stand and fall together with this principle" (translation by the agent)
+- edition opened: the same, leaf 37, IMG
+- limits: none
+
+### L31-P08
+- claim: Planck and Pulfrich edited Clausius's unfinished third volume and added no sentence of theory to the text.
+- class: act
+- source: preface of the editors, R. Clausius, Die kinetische Theorie der Gase, 1889-1891, p. VI.
+- type: D
+- quote: "keinen einzigen Satz in den Text aufzunehmen brauchten, der nicht vom Verfasser selbst niedergeschrieben wäre"
+- translation: "did not need to take into the text a single sentence that had not been written by the author himself" (translation by the agent)
+- edition opened: https://archive.org/details/diemechanischew04claugoog, PDF index 12, IMG
+- limits: Joint statement; the split of work between the editors is not stated. The claim is about the text: the editors' note on p. 87 holds a derivation that is used on p. 96.
+
+### L31-P09
+- claim: The editors reported that the new third section has some inconsistencies, unnecessary repetitions and references to passages not yet treated.
+- class: content of a paper
+- source: the same, p. IX.
+- type: D
+- quote: "So finden sich in dem Entwurfe zu diesem Abschnitt einige Ungereimtheiten, unnöthige Wiederholungen und Verweisungen auf Stellen, die noch nicht abgehandelt sind."
+- translation: "Thus the draft of this section contains some inconsistencies, unnecessary repetitions and references to places not yet treated." (translation by the agent)
+- edition opened: the same, PDF index 15, IMG
+- limits: The same page calls the section complete in content.
+
+### L31-P10
+- claim: At Halle on 24 September 1891 Planck said that the difficulties of kinetic gas theory had piled up with each attempt to build it out.
+- class: quote
+- source: M. Planck, "Allgemeines zur neueren Entwicklung der Wärmetheorie", Z. phys. Chem. 8 (1891), p. 648; first printing.
+- type: D
+- quote: "bei jedem Versuch, diese Theorie sorgfältiger auszubauen, haben sich die Schwierigkeiten in bedenklicher Weise gehäuft"
+- translation: "with every attempt to build out this theory more carefully, the difficulties have piled up in a serious way" (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1891_8, leaf 655, IMG
+- limits: The printed lecture; the spoken words are not recorded otherwise.
+
+### L31-P11
+- claim: In the same lecture Planck did not call it unthinkable that a limit of the validity of the second law would one day be found.
+- class: quote
+- source: the same, p. 656.
+- type: D
+- quote: "was ich durchaus nicht als undenkbar hinstellen möchte"
+- translation: "which I by no means wish to call unthinkable" (translation by the agent)
+- edition opened: the same, leaf 663, IMG
+- limits: The words refer to the method of ideal processes leading astray; the limit is named for those processes "und vielleicht auch des zweiten Hauptsatzes".
+
+### L31-P12
+- claim: Boltzmann ascribed to Planck in 1894 the opinion that gas theory is not worth the acuteness spent on it.
+- class: content of a paper
+- source: L. Boltzmann, Ann. Phys. Chem. 53 (1894), pp. 955-956; reprint of the Bavarian Academy note.
+- type: D
+- quote: "wie der Herausgeber des in Rede stehenden Theiles der Kirchhoff'schen Vorlesungen die Gastheorie des auf sie aufgewandten Scharfsinnes unwerth achten"
+- translation: "who, like the editor of the part of Kirchhoff's lectures in question, hold gas theory unworthy of the acuteness spent on it" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1894_53_12, leaves 366-367, IMG
+- limits: An ascription; Planck neither confirms nor denies it (Ann. 55, p. 220).
+
+### L31-P13
+- claim: Planck answered that he had made Boltzmann's objection to himself and acknowledged that it is justified.
+- class: tie
+- source: M. Planck, Ann. Phys. Chem. 55 (1895), p. 221; reprint of the Academy note of 1894.
+- type: D
+- quote: "Den Boltzmann'schen Einwand habe ich mir seinerzeit ebenfalls gemacht"
+- translation: "I too made Boltzmann's objection to myself at the time" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1895_55_5, leaf 220, IMG
+- limits: Planck then offers another argument based on reversing all velocities.
+
+### L31-P14
+- claim: Boltzmann replied that Planck had given the proof a promising change.
+- class: tie
+- source: L. Boltzmann, Ann. Phys. Chem. 55 (1895), p. 223.
+- type: D
+- quote: "Hr. Planck gab demselben nun durch Beiziehung eines oft verwendeten Princips eine vielversprechende Abänderung."
+- translation: "Mr. Planck now gave it, by bringing in an often used principle, a promising modification." (translation by the agent)
+- edition opened: the same, leaf 222, IMG
+- limits: The same page adds the assumption the argument needs.
+
+### L31-P15
+- claim: In 1896 Planck said he did not intend there to defend the mechanical view of nature and was testing only the mathematical warrant of energetics.
+- class: content of a paper
+- source: M. Planck, "Gegen die neuere Energetik", Ann. Phys. Chem. 57 (1896), p. 73.
+- type: D
+- quote: "Ich beabsichtige an dieser Stelle nicht, für die mechanische Naturanschauung in die Schranken zu treten"
+- translation: "I do not intend at this place to enter the lists for the mechanical view of nature" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_1, leaf 84, IMG
+- limits: none
+
+### L31-P16
+- claim: Planck's objection was that a volume energy of a gas has no meaning, because the integral of p dv depends on the path.
+- class: content of a paper
+- source: the same, p. 74.
+- type: D
+- quote: "Daher hat es überhaupt gar keinen Sinn, von einer Volumenenergie des Gases zu reden, als von einer physikalischen Grösse, mit der gerechnet werden kann."
+- translation: "Hence it has no sense at all to speak of a volume energy of the gas as of a physical quantity with which one can calculate." (translation by the agent)
+- edition opened: the same, leaf 85, IMG
+- limits: No living opponent is named on pp. 72-78.
+
+### L31-P17
+- claim: In the preface dated April 1897 Planck called the atomic method the most perfect one, if it could be carried out exactly.
+- class: quote
+- source: M. Planck, Vorlesungen über Thermodynamik, Leipzig 1897, p. IV; first edition.
+- type: D
+- quote: "sie wäre daher, wenn sie sich exakt durchführen liesse, jedenfalls als die vollkommenste zu bezeichnen"
+- translation: "it would therefore, if it could be carried out exactly, certainly have to be called the most perfect" (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenbert00plangoog, PDF index 9, IMG
+- limits: The same page reports obstacles insurmountable for the time being.
+
+### L31-P18
+- claim: The axiom of 1897 is that no periodic machine can do nothing but lift a load and cool a heat reservoir.
+- class: content of a paper
+- source: the same, § 116, p. 80.
+- type: D
+- quote: "Es ist unmöglich, eine periodisch funktionirende Maschine zu construiren, die weiter nichts bewirkt als Hebung einer Last und Abkühlung eines Wärmereservoirs."
+- translation: "It is impossible to construct a periodically working machine that does nothing further than lift a load and cool a heat reservoir." (translation by the agent)
+- edition opened: the same, PDF index 93, IMG
+- limits: none
+
+### L31-P19
+- claim: The statement of 1897 is that every process in nature increases the sum of the entropies of all bodies taking part, and in the reversible limit leaves it unchanged.
+- class: content of a paper
+- source: the same, § 133, p. 93.
+- type: D
+- quote: "Jeder in der Natur stattfindende physikalische und chemische Prozess verläuft in der Art, dass die Summe der Entropieen sämmtlicher an dem Prozess irgendwie betheiligten Körper vergrössert wird."
+- translation: "Every physical and chemical process in nature runs in such a way that the sum of the entropies of all bodies in any way taking part in it is increased." (translation by the agent)
+- edition opened: the same, PDF index 106, IMG
+- limits: The general case is asserted (§ 132), not written out.
+
+### L31-P20
+- claim: Planck wrote in 1897 that the law in its general form is either right or wrong.
+- class: quote
+- source: the same, § 136, p. 96.
+- type: D
+- quote: "Dieser Satz, in dieser Allgemeinheit ausgesprochen, ist entweder richtig oder falsch"
+- translation: "This sentence, stated in this generality, is either right or wrong" (translation by the agent)
+- edition opened: the same, PDF index 109, IMG
+- limits: No person and no probability argument is named on pp. 95-97.
+
+### L31-P21
+- claim: Zermelo was Planck's assistant at the Berlin Institute for Theoretical Physics from 1894 to 1897.
+- class: tie
+- source: V. Peckhaus, "Zermelo, Ernst Friedrich Ferdinand", Neue Deutsche Biographie 28 (2024), pp. 659-660.
+- type: H
+- quote: "1894–97 war er Assistent von Max Planck"
+- translation: "1894-97 he was assistant to Max Planck" (translation by the agent)
+- edition opened: https://www.deutsche-biographie.de/sfz143025.html, SEC
+- limits: Ebbinghaus 2007 gives December 1894 to September 1897 and quotes Zermelo to Klein, 19 July 1897.
+
+### L31-P22
+- claim: In the third volume Clausius wrote that the conclusions of the first volume rest on general propositions that need no assumption on the nature of heat.
+- class: content of a paper
+- source: R. Clausius, Die kinetische Theorie der Gase, 1889-1891, p. 1.
+- type: D
+- quote: "Alle dort gezogenen Schlüsse beruhen auf einigen allgemeinen Sätzen, die man als richtig anerkennen kann, ohne eine bestimmte Annahme über die Natur der Wärme zu machen."
+- translation: "All conclusions drawn there rest on some general propositions that can be accepted as right without a definite assumption on the nature of heat." (translation by the agent)
+- edition opened: https://archive.org/details/diemechanischew04claugoog, PDF index 23, IMG
+- limits: Says nothing on whether the second law is exact.
+
+### L31-P23
+- claim: Clausius judged that Maxwell's 1860 viscosity formula rested on an oversight in the averaging.
+- class: content of a paper
+- source: the same, p. 98.
+- type: D
+- quote: "Maxwell aber hat das Versehen gemacht, dass er diesen Bruch überhaupt nicht in solcher Weise bildet"
+- translation: "But Maxwell made the oversight of not forming this fraction in such a way at all" (translation by the agent)
+- edition opened: the same, PDF index 120, IMG
+- limits: Judgement in print; no answer searched.
+
+## 9. Episode proposals
+1. **The forecast and the lecture.** Situation: a paper dated München, December 1881, ends with the forecast that the second law and finite atoms will fight. Work: 1887 memoirs without pictures of molecular motion. Consequence: Halle, 24 September 1891, difficulties of kinetic theory, and a limit of the second law called not unthinkable.
+2. **The editor answers.** Situation: Boltzmann's Academy note of 5 May 1894 attacks a proof in the Kirchhoff lectures that Planck edited. Work: Planck's note (Heft 4 of 1894) concedes the objection and argues from reversed velocities. Consequence: Boltzmann's reply (1895) calls the change promising and states the assumption of molecular disorder.
+3. **The protest.** Situation: "Gegen die neuere Energetik", Berlin, December 1895. Work: the cycle argument on volume energy. Consequence: Ostwald's "Zur Energetik" (Ann. 58, 1896) names Planck in a footnote (see ch31-lives.md); in April 1897 the announced book appears with § 116.
+No motive is asserted for any of these.
+
+## 10. Not found, open, and failures
+- Sitzungsberichte of the Bavarian Academy, 1894: not opened; the Annalen reprints are the witnesses.
+- Issue date of Ann. 15, number 3 (1882): not found in the scan.
+- Clausius vol. 3: Sections I-IV not read line by line; the factor 1400 of § 22 not recomputed; the Hirn translation is not assigned to an editor.
+- Halle lecture: pp. 650-654 read by OCR only. No answer by Boltzmann or others was searched.
+- 1887, second and third memoirs: taken from ch30-rate.md (see the 1887 block); not read again for this task.
+- 1882: only pp. 446, 474, 475 read. Maxwell's German editions cited in the footnote not checked.
+- Planck-Ostwald letters (Körber 1961, in copyright): not opened.
+- Berlin personnel lists and Chronik 1895-1897: not opened.
+- No print before 1897 located that uses "exact" or "only probable" for the second law.
+- Sites and tools: the Freiburg address of Ebbinghaus's book returned HTTP 404; two archive.org searches for the Berlin Chronik found no volume of 1894-1898.
+
+### For the lives task (its file is not edited here)
+- Planck's recollection (p. 63) of opposition to atomism agrees with the text of 1882. It needs the 1891 sentence beside it where it says the law was taken as exact.
+- The assistantship of Zermelo has a better source (L31-P21).
+- Planck names Ostwald in 1891 (p. 655) and 1897 (p. 80), not in 1896.
+
+## REPORT 35.2 Nature 1894 to 1895, Poincaré, Zermelo and Boltzmann (file ch31-recurrence.md)
+
+STATUS: COMPLETE
+
+# Chapter 31, task recurrence: Nature 1894-1895, Poincaré, Zermelo, Boltzmann
+
+Result ids: D:Boltzmann:R14, R15, R16, R17. Access marks: IMG, OCR, REC, SEC, NO.
+
+## 1. Summary for the main agent
+
+**Nature, 1894-1895 (vol. 50 p. 617 to vol. 52 p. 317).** Culverwell asks what the H-theorem proves. Burbury answers: it holds under "condition A" (after collision all directions are equally probable), which the reversed motion does not satisfy. Boltzmann (51, pp. 413-415): dynamics alone cannot prove that H always falls; the H-curve is near its minimum most of the time, with rare high summits; dice model; Schuetz's fluctuation universe. In July 1895 Boltzmann calls condition A "the weakest point of the demonstration" (52, p. 221).
+
+**Poincaré 1889 (Compt. rend. 108, pp. 550-553).** Entropy increase and Hamiltonian mechanics are irreconcilable (quadratic-form argument). No recurrence.
+
+**Poincaré 1890 (Acta 13, pp. 67-73).** Theorem I: in a bounded region with invariant volume, some trajectories cross any small region infinitely often. Corollary: the others have probability zero. No time is given.
+
+**Zermelo 1896 (57, pp. 485-494).** Proves recurrence; no function can increase for all initial states of a region. Keep the second law; change the theory.
+
+**Boltzmann 1896 (57, pp. 773-784).** The theorem is correct, its application is not. Second law = probability theorem plus a present improbable state. Recurrence time has "viele Trillionen Stellen" (recomputed: 9.2 x 10^18 digits).
+
+**Zermelo 1896 (59, pp. 793-801).** The number concerns one exact state. Volume probability is constant in time and gives no direction.
+
+**Boltzmann 1897 (60, pp. 392-398).** Unprovable assumption A: improbable state at the start and still now. Fluctuation universe; the past is the direction of less probable states.
+
+**Found in the reprint (section 5c).** Boltzmann, Wien. Ber. 106 (presented 7 January 1897): the theorem is right, Zermelo's proof is not enough; own proof with a return time below V tau / gamma (reprint only). Boltzmann, Math. Ann. 50 (1898): an H-curve built on urn draws; it cannot have a property forward that it lacks backward. There the gas H increases, the opposite sign to 1895-1897.
+
+**Flags**
+1. R14 MISQUOTE: "extremely improbable, but never absolutely impossible" is said of the dice event, not of H-curve summits (p. 415; for H see p. 414).
+2. Step 5 P6: the footnote reads "76. p. 373", not 378.
+3. R6: Burbury defended the theorem.
+4. Poincaré row: Theorem I says "some", not "almost all".
+5. Zermelo R1 is too strong: exceptional initial states are granted.
+6. Burbury's p. 78 letter is found.
+7. The exchange starts in vol. 50. Bryan is missing from the chapter persons. The fluctuation universe is missing from main result 2.
+8. "Only probable" is not new in 1895-1897: Boltzmann cites his own papers of 1877-1878.
+9. Poincaré's proof needs closed balls in the nested step (agent's repair).
+10. R15: the 1897 repeat of the fluctuation picture is in § 4, not § 1.
+
+**Ties.** Proved: Boltzmann with Culverwell and Burbury (print), Bryan (conversations at Oxford 1894), Schuetz (assistant), Zermelo (print). Zermelo-Planck: reference work (NDB 28, 2024, pp. 659-660: "1894–97 war er Assistent von Max Planck"; ledger L31-P21), H. [Corrected at integration, 2026-12-22.]
+
+**Gaps.** No private letters; first printing of Wien. Ber. 106 and Boltzmann's 1877 papers not opened.
+
+## 2. Heads of the papers
+
+### Poincaré 1889: Head
+
+- Title: "Sur les tentatives d'explication mécanique des principes de la Thermodynamique. Note de M. H. Poincaré."
+- Comptes rendus hebdomadaires des séances de l'Académie des sciences, vol. 108, no. 11, séance of Monday 18 March 1889 (heading on the first page of the number, leaf 1), pp. 550-553. The note ends at the top of p. 553 (Zermelo cites "550-552").
+- Scan: https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1889-03-18_108_11 ; p. 550 = leaf 8, p. 553 = leaf 11 (tested on the images).
+
+### Poincaré 1890: Head
+
+- H. Poincaré, "Sur le problème des trois corps et les équations de la dynamique", Acta Mathematica 13, pp. 1-270 (volume of 1890). The title and first page were not re-opened in this stage; Zermelo and the running heads give the title.
+- Scan: https://archive.org/details/actamathematica13upps ; printed p = leaf p + 10 for this memoir (p. 69 = leaf 79, p. 72 = leaf 82; tested).
+- Sheet signatures: p. 57 "Imprimé le 7 juillet 1890"; p. 73 "Imprimé le 2 août 1890".
+
+### Boltzmann 1895: Head
+
+- Nature 51 (issue of 28 February 1895), pp. 413-415. In English. Signed "Ludwig Boltzmann. Imperial University of Vienna." No dateline.
+- Later letters: 51, p. 581 (issue 18 April; "Paris, April 6"); 52, p. 221 (issue 4 July; "9 Tuerkenstrasse, Vienna, June 20").
+
+### Zermelo 1896a: Head
+
+- Title as printed: "13. Ueber einen Satz der Dynamik und die mechanische Wärmetheorie; von E. Zermelo."
+- Annalen der Physik und Chemie (Wiedemann's series), vol. 57 (1896), pp. 485-494. First and last page seen on the image.
+- Dateline, p. 494: "Berlin, im December 1895." Reading date: none printed. Date of issue: not read on a page.
+- Scan: https://archive.org/details/sim_annalen-der-physik_1896_57_3 ; printed page p = leaf p - 397 (p. 485 = leaf 88, tested on the image).
+
+### Boltzmann 1896: Head
+
+- Title: "13. Entgegnung auf die wärmetheoretischen Betrachtungen des Hrn. E. Zermelo; von Ludwig Boltzmann."
+- Annalen der Physik und Chemie (Wiedemann), vol. 57 (1896), pp. 773-784.
+- Dateline, p. 784: "Wien, den 20. März 1896." Date of issue: not read on a page.
+- Scan: https://archive.org/details/sim_annalen-der-physik_1896_57_4 ; printed p = leaf p - 589 (p. 773 = leaf 184, tested).
+
+### Zermelo 1896b: Head
+
+- Title: "15. Ueber mechanische Erklärungen irreversibler Vorgänge. Eine Antwort auf Hrn. Boltzmann's „Entgegnung“; von E. Zermelo."
+- Annalen der Physik und Chemie, vol. 59 (1896), pp. 793-801. Dateline p. 801: "Berlin, den 15. September 1896."
+- Scan: https://archive.org/details/sim_annalen-der-physik_1896_59_4 ; printed p = leaf p - 671 (p. 793 = leaf 122, tested).
+
+### Boltzmann 1897: Head
+
+- Title: "15. Zu Hrn. Zermelo's Abhandlung „Ueber die mechanische Erklärung irreversibler Vorgänge“; von Ludwig Boltzmann." (Zermelo's printed title has the plural "mechanische Erklärungen".)
+- Annalen der Physik und Chemie, vol. 60 (1897), pp. 392-398. Dateline p. 398: "Wien, den 16. December 1896." Volume year 1897, written 1896.
+- Scan: https://archive.org/details/sim_annalen-der-physik_1897_60_2 ; printed p = leaf p - 191 (p. 392 = leaf 201, tested).
+
+## 3. Symbol tables
+
+### Poincaré 1889: Symbols (Poincaré's)
+
+| symbol | meaning in the words of the paper | first page |
+|---|---|---|
+| p_a | parameters that define the state of the system | 550 |
+| H | "potentiel cinétique" (Helmholtz). Not Boltzmann's H | 550 |
+| q_a = dp_a/dt | velocities. The letters are exchanged against the modern habit | 550 |
+| s_a = -dH/dq_a | conjugate variables | 550 |
+| P_a | terms from external forces | 550 |
+| E = H + sum s_a q_a | energy | 551 |
+| S | a function of s_a and p_a that always increases, "entropie" | 551 |
+
+### Zermelo 1896a: Symbols (Zermelo's)
+
+| symbol | meaning in the words of the paper | first page |
+|---|---|---|
+| N | number of material points | 486 |
+| n = 6N | number of state variables | 486 |
+| x_1 ... x_n | 3N coordinates and 3N velocity components | 486 |
+| X_mu | right sides of the equations of motion; forces single-valued continuous functions of the coordinates | 486 |
+| xi | values of x at t = t_0 (initial state P_0) | 486 |
+| phi_mu | solution x = phi(t - t_0, xi), for positive and negative t | 486 |
+| g_0 | region of initial states F(xi) < 0 | 487 |
+| gamma | "Ausdehnung" (volume) of a region, the integral of dx_1...dx_n | 487 |
+| g_t, G_0, Gamma | phase of g_0 after time t; union of all later phases ("Zukunft"); its extension | 487 |
+| S | any single-valued continuous function of the state (the entropy candidate) | 489 |
+
+### Boltzmann 1895, Nature: Symbols (Boltzmann's)
+
+| symbol | meaning | first page |
+|---|---|---|
+| H | the "minimum function" of the Minimum Theorem | 414 |
+| H (min.) | its least value | 414 |
+| H_1 | a chosen ordinate of the H-curve, H_1 > H (min.) | 414 |
+| t, dt | time, time element | 415 |
+| A_k | number of throws of the number 1 among the 6n throws that start with throw k | 415 |
+| n | one sixth of the window length | 415 |
+| x | abscissa of the P-curve, in steps of 1/n | 415 |
+| y_k = (A_k/n - 1)^2 | ordinate of the P-curve | 415 |
+| B | points of the P-curve with y = 1 | 415 |
+| v | a number much smaller than n | 415 |
+
+The earlier chapters write E for this function in 1872 (chapter 24). The image of 1895 writes H.
+
+### Boltzmann 1896: Symbols (Boltzmann's)
+
+| symbol | meaning | unit | first page |
+|---|---|---|---|
+| H, H_min | the function and its least value; the H-curve has ordinate H - H_min | none | 773, 774 |
+| n | number of molecules | none | 782 |
+| b | number of collisions in the gas in one second | 1/s | 782 |
+| a | largest speed that one molecule can have | m/s | 783 |
+| v_1 ... v_(n-1) | speeds of the molecules | m/s | 783 |
+| N | number of velocity cells | none | 783 |
+| N/b | time to pass all cells | s | 783 |
+
+### Boltzmann 1897: Symbols (Boltzmann's)
+
+| symbol | meaning | first page |
+|---|---|---|
+| A | the unprovable assumption of an improbable state of the universe | 392 |
+| gamma | "Ausdehnung" (volume) of the region that belongs to a state | 397 |
+| H_0 | a chosen height on the H-curve | 398 |
+
+### Zermelo 1896 (reply): Symbols (Zermelo's)
+
+| symbol | meaning | first page |
+|---|---|---|
+| H, H_0 | Boltzmann's function and a chosen initial value | 797 |
+| u, t, x, a^2 | temperature or density, time, position, constant in du/dt = a^2 d2u/dx2 | 800 |
+
+### Poincaré 1890: Symbols (Poincaré's)
+
+| symbol | meaning | first page |
+|---|---|---|
+| x_i, X_i | state variables and the right sides of dx_i/dt = X_i | 52 |
+| M | density of a positive integral invariant | 57 |
+| F | an integral of the equations (energy) | 55, 73 |
+| R, V | bounded region that the point never leaves, and its volume | 69 |
+| r_0, v | any small region, and its volume | 69 |
+| tau, r_n | time step, and the image of r_0 after n tau | 69 |
+| k | number of overlaps or of crossings | 69, 71 |
+| sigma_0, w | points of r_0 that cross fewer than k + 1 times, and their volume | 71 |
+
+## 4. Page maps
+
+### The exchange in Nature, 1894 to 1895 (all items IMG unless marked)
+
+Page images: `sim_nature-uk_<date>_<vol>_<no>` on archive.org (full weekly issues, so no letter depends on a per-article record). PDF page index given as "leaf p<N>". The issue date comes from the page head. The volume indexes (`sim_nature-uk_1895_52_index`, `naturelo51londuoft`, OCR) gave the list.
+
+### Letters on the H-theorem and reversibility
+
+| # | Issue, vol., page | Writer | Dateline | Title | Answers | Leaf (issue, PDF index) |
+|---|---|---|---|---|---|---|
+| N1 | 25 Oct 1894, 50, 617 | E. P. Culverwell | Trinity College, Dublin, October 12 | Dr. Watson's Proof of Boltzmann's Theorem on Permanence of Distributions | Watson's book | 1894-10-25, p4 |
+| N2 | 22 Nov 1894, 51, 78 | S. H. Burbury | 1 New Square, Lincoln's Inn, November 12 | Boltzmann's Minimum Function | N1 | 1894-11-22, p5 |
+| N3 | 29 Nov 1894, 51, 105 | H. W. Watson | none | Boltzmann's Minimum Theorem | N1 | 1894-11-29, p8 |
+| N4 | 29 Nov 1894, 51, 105 | Culverwell | Dublin, November 24 | (same) | N2 | same |
+| N5 | 13 Dec 1894, 51, 152-153 | J. Larmor | Cambridge, December 4 | The Kinetic Theory of Gases | the reversal criticism | 1894-12-13, p7-8 |
+| N6 | 20 Dec 1894, 51, 175-176 | Burbury (with P.S. of December 15) | Lincoln's Inn, December 5 | The Kinetic Theory of Gases | N4 | 1894-12-20, p6-7 |
+| N7 | 20 Dec 1894, 51, 176 | G. H. Bryan | Cambridge, December 5 | (same) | N1, N4 | same, p7 |
+| N8 | 3 Jan 1895, 51, 221 | G. F. FitzGerald | Dublin, December 19, 1894 | (same) | N5, N6 and the equipartition letters | 1895-01-03, p4-5 |
+| N9 | 3 Jan 1895, 51, 222 | Watson | none | (same) | equipartition | p5 |
+| N10 | 10 Jan 1895, 51, 246 | Culverwell | Dublin, December 29, 1894 | Boltzmann's Minimum Theorem | N3, N5, N6, N7 | 1895-01-10, p5 |
+| N11 | 31 Jan 1895, 51, 320 | Burbury | 1 New-square | Boltzmann's Minimum Function | N10 | 1895-01-31, p7 |
+| N12 | 28 Feb 1895, 51, 413-415 | L. Boltzmann | Imperial University of Vienna (no day) | On Certain Questions of the Theory of Gases | N1, N2 and others | 1895-02-28, p4-6 |
+| N13 | 18 Apr 1895, 51, 581 | Culverwell | Dublin, March 6 | Professor Boltzmann's Letter on the Kinetic Theory of Gases | N12 | 1895-04-18, p4 |
+| N14 | 18 Apr 1895, 51, 581 | Boltzmann | Paris, April 6 | (same) | N13 | same |
+| N15 | 9 May 1895, 52, 29-30 | Bryan | no dateline | The Assumptions in Boltzmann's Minimum Theorem | N13 | 1895-05-09, p4-5 |
+| N16 | 30 May 1895, 52, 104-105 | Burbury | none | Boltzmann's Minimum Function | N13, N15 | 1895-05-30, p7-8 |
+| N17 | 13 Jun 1895, 52, 149 | Culverwell | Dublin, June 1 | Boltzmann's Minimum Theorem | N16 | 1895-06-13, p4 |
+| N18 | 4 Jul 1895, 52, 221 | Boltzmann | 9 Tuerkenstrasse, Vienna, June 20 | On the Minimum Theorem in the Theory of Gases | N16 | 1895-07-04, p4 |
+| N19 | 11 Jul 1895, 52, 244 | Bryan | none | The Kinetic Theory of Gases | N16, N18 | 1895-07-11, p3 |
+| N20 | 1 Aug 1895, 52, 316-317 | Burbury | none | The Kinetic Theory of Gases | N18, N19 | `paper-doi-10_1038_052316d0` (PDF) |
+
+N14 is signed "Paris, April 6": a dateline, not an issue date.
+
+### Letters of the same weeks on equipartition and spectra (not on the H question)
+
+Bryan 8 Nov 1894, 51, 31 (Oxford remarks; IMG); Culverwell 22 Nov, 78-79 (Oxford; IMG; this is the item of the archive.org record `paper-doi-10_1038_051078b0`); Burbury 6 Dec, 127 ("The Ratio of the Specific Heats of Gases"; IMG); Bryan 13 Dec, 152 (IMG); Bryan 31 Jan, 319-320 (IMG); Schuster, 24 Jan, 293 (OCR); Bryan's paper at the London Mathematical Society, 10 Jan, 262 (IMG; a report, not a letter). Later letters by Burbury and others on Clausius' virial theorem (52, 568) and Col. Basevi on argon (52, 221) were not read.
+
+### What was asked, what was answered
+
+**N1, Culverwell** (It is in vol. 50, outside the vols. 51-52 that the task names.). The question, p. 617: "Will some one say exactly what the H-theorem proves?" His argument: the only physical property that Watson's proof assumes would, "if true, apply to a system obtained by reversing the velocities when the permanent configuration had been very nearly reached. Such a system would retrace its path and go further and further from the permanent configuration." He also writes: "I do not know Boltzmann's proof, but while I suppose it is all right, I find it very hard to understand how any proof can exist." His guess at what a proof can show is an average of dH/dt over the configurations that approach and those that recede.
+
+**N2, Burbury**, p. 78. He proves dH/dt ≤ 0 for equal elastic spheres under "condition A": "For any given direction of R before collision, all directions after collision are equally probable." (R = half the relative velocity.) His H is the double integral of f(log f − 1) dS. On reversal: "The objection is wrong because in your reverse motion condition A is not fulfilled. The proof (is not wrong but) ceases to be applicable by failure of the condition on which it is based." Then: "Somebody may perhaps say that by this explanation I save the mathematics only by sacrificing the importance of the theorem, because I must (it will be said) admit that there are, after all, as many cases in which H increases as in which it diminishes. I think the answer to this would be that any actual material system receives disturbances from without, the effect of which, coming at haphazard, is to produce that very distribution of coordinates which is required to make H diminish."
+
+**N4, Culverwell**, p. 105: "I did not exactly, as Mr. Burbury suggests, question Boltzmann's minimum theorem, but only the pages thereon in Dr. Watson's ''Kinetic Theory of Gases.''"
+
+**N5, Larmor**, p. 153. A theorem of averages; reversed motions are "the exceptions which do not disprove the rule". He argues that after reversal the system returns to the first state and then "will presumably go on settling down towards the final state by another route". (No proof.)
+
+**N6, Burbury**, pp. 175-176. Condition A again, as an assumption on the collision coordinates θ'φ' taken "at haphazard without regard to the variables P'q'". "I do not say that that is the only assumption that will answer the purpose. But it is sufficient." And: "The proof in this form is not open to the objection that by reversing the velocities we can prove two mutually contradictory propositions."
+
+**N7, Bryan**, p. 176. The reversal turns Watson's assumption into its opposite; a reversed gas of that kind is possible, "But practically it would be impossible to project the molecules in their reversed motions with sufficient accuracy to enable them to retrace their steps for more than a very few collisions". He names Lorentz, Wiener Sitzungsberichte 1887, p. 115, as "the fullest account" of the assumptions.
+
+**N10, Culverwell**, p. 246 (the test he sets for any proof): "if that proof does not somewhere or other introduce some assumption about averages, probability, or irreversibility, it cannot be valid." He says that his Phil. Mag. 1890, p. 95, had urged an a priori improbability of a permanent state, and that Larmor's letter answers it.
+
+**N11, Burbury**, p. 320: if condition A held both in the direct and in the reversed motion, the distribution of R was uniform from the start, so H was at its minimum and dH/dt = 0 throughout.
+
+**N13, Culverwell**, p. 581. He says that Boltzmann's letter agrees with the view "for which I contended", and protests: "it is a little hard that Dr. Boltzmann should represent me as endeavouring to disprove his theorem when I expressly stated that while I did not know his proof, I supposed that it was all right." He reports the agreed result: the H-theorem as a dynamical theorem is "not proved for configurations in general, but for those possessing a certain amount of ''average'' already". He proposes an inverted tree of paths, "with an infinite number of branches passing through each point ... there being at every point more branches tending downward than upward", as better than Boltzmann's dice.
+
+**N15, Bryan**, pp. 29-30: the assumption that Watson's proof needs, stated as independence: "It is then necessary to assume that the probabilities for the two kinds of molecules are independent of each other. This assumption was pointed out to me by Mr. Burbury". The probabilities are not independent after a collision.
+
+**N16, Burbury**, pp. 104-105. Condition A = independence "even for two spheres on the point of collision". The open question, p. 104-105: "Assuming our system to be finite, and to be left to itself unaffected by external disturbances, does it necessarily follow that condition A, being now satisfied, will continue to be satisfied for all time?" "I am not aware, however, that this doctrine of (so to speak) final perseverance has ever been proved to be true. I do not think it can be regarded as axiomatic." His remedy: disturbances from outside, or an infinitely extended system.
+
+**N17, Culverwell**, p. 149: a second open point. The formula assumes that the actual distribution is at every instant "absolutely identical with the most probable distribution. This we know cannot be exactly true."
+
+**N18, Boltzmann**, p. 221. See below (the concession).
+
+**N20, Burbury**, pp. 316-317: agrees that for unlimited extent and long free paths condition A "will always be satisfied"; for dense media "we have ... to abandon condition A altogether", with a correlated Gaussian distribution of velocities.
+
+### What Boltzmann conceded, in his words
+
+1. N12, p. 414: "It can never be proved from the equations of motion alone, that the minimum function H must always decrease. It can only be deduced from the laws of probability, that if the initial state is not specially arranged for a certain purpose, but haphazard governs freely, the probability that H decreases is always greater than that it increases."
+2. N12, p. 415: for dH/dt "this result does not hold for every time-element dt, but is only an average value."
+3. N12, p. 415, reversal: "we get an exceptional case, where H increases for a certain time and then decreases again. But the existence of such cases does not disprove our theorem. On the contrary, the theory of probability itself shows that the probability of such cases is not mathematically zero, only extremely small."
+4. N14, p. 581: "It seems to me that my meaning has not been expressed quite clearly". He takes over Culverwell's tree: "The H-curve is composed of a succession of such trees." "The difficulty consists only in imagining all these branches infinitely short."
+5. N18, p. 221, the one place where he names a weak point: "The last remark made by Mr. Burbury points out, indeed, the weakest point of the demonstration of the H-theorem. If condition (A) is fulfilled at t=0, it is not a mechanical necessity that it should be fulfilled at all subsequent times." His answer: a mean path "very long in comparison with the average distance of two neighbouring molecules" makes each new collision partner independent; "Condition (A) is simply this, that the laws of probability are applicable for finding the number of collisions." "Therefore, I think that the assumption of external disturbances is not necessary, provided that the given system is a very large one, and that the mean path is great". This is an argument, not a proof.
+
+He did not concede that the theorem is false, and he did not withdraw a result. In N12 he denies two statements: "Hence Mr. Burbury is wrong, if he concedes that H increases in as many cases as it decreases, and Mr. Culverwell is also wrong, if he says that all that any proof can show is, that taking all values of dH/dt ... the average, dH/dt would be negative." Note that Boltzmann reads Burbury's sentence as a concession, but Burbury wrote it as a possible objection ("it will be said") and answered it.
+
+### Poincaré 1889: Page map
+
+- p. 550: Helmholtz's explanation (Crelle 97 and 100) seems satisfactory for reversible phenomena. For irreversible ones: can atoms with forces that depend on distance only explain why heat never passes from a cold body to a hot one? "Je ne le crois pas".
+- p. 551: irreversibility needs odd powers of q_a in H (hidden motions, Crelle 100 p. 147). That is not sufficient as an explanation: what must be explained is the continual increase of entropy. For an isolated system dp_a/dt = dE/ds_a, ds_a/dt = -dE/dp_a, and one needs dS/dt = sum (dS/dp_a dE/ds_a - dS/ds_a dE/dp_a) > 0 [eq. 4].
+- p. 552: take a system whose entropy has a maximum (stable equilibrium). Expand S and E to second order there. S is negative definite. The bracket is again a quadratic form. It would have to be positive definite; "il est aisé de s'assurer que cela est impossible si l'une des deux formes S et E est définie". The proof of this sentence is not given.
+- pp. 552-553: "Nous devons donc conclure que les deux principes de l'augmentation de l'entropie et de la moindre action (entendu au sens hamiltonien) sont inconciliables." The explanation of irreversible phenomena must probably be sought elsewhere.
+- No recurrence theorem and no probability in this note.
+
+### Poincaré 1890: What the theorem needs from earlier sections
+
+- p. 52, § 6: equations dx_i/dt = X_i(x_1, ..., x_n), X_i given functions of the x (time does not appear).
+- pp. 54-55: an "invariant intégral" is an integral over a moving set of points that keeps its value. If sum dX_i/dx_i = 0, the "volume" int dx_1 ... dx_n is one (fluid picture: incompressibility). This holds for the equations of dynamics dx_i/dt = dF/dy_i, dy_i/dt = -dF/dx_i.
+- p. 57 (and end of p. 56): a "positive" invariant is int M dx_1 ... dx_n with M positive, finite and single-valued in the domain. Proof of the volume invariant starts on p. 57.
+- pp. 67-68, § 8: two meanings of stability: the point P stays at finite distance; or P comes back, after a long enough time, as near as one wishes to its initial position (Poisson's meaning). He announces that exceptional solutions can be regarded as exceptional and says he will give the word a precise sense.
+
+### Poincaré 1890: Theorem I (p. 69), words
+
+"Supposons que le point P reste à distance finie, et que le volume int dx_1 dx_2 dx_3 soit un invariant intégral; si l'on considère une région r_0 quelconque, quelque petite que soit cette région, il y aura des trajectoires qui la traverseront une infinité de fois."
+
+Exact hypotheses: n = 3 (in this statement); autonomous equations; volume invariant; the motion never leaves a bounded region R of volume V; r_0 a region of positive volume v.
+Exact conclusion: SOME trajectories from r_0 cross r_0 infinitely often. No time is given.
+
+### Poincaré 1890: Corollary (pp. 71-72): the exceptional trajectories have probability zero
+
+- Definition (p. 71): the probabilities that the initial position lies in r_0 or in r_0' are in the ratio of the volumes. He says that "exceptionnelles" has "par elle-même aucun sens précis" and defines it.
+- Claim: "la probabilité pour qu'une trajectoire issue d'un point de r_0 ne traverse pas cette région plus de k fois est nulle, quelque grand que soit k et quelque petite que soit la région r_0."
+- Proof: let sigma_0 be the part of r_0 whose trajectories do not cross r_0 at least k + 1 times between 0 and n tau; w its volume. Step 2 applied to sigma_0 gives w < kV/n; probability < kV/(nv), which tends to 0 as n grows (p. 72).
+- Own check: sound (the bound is w <= kV/n). "Probability zero" here is a limit of volume ratios for each k. "Almost every trajectory returns infinitely often" for all k together, and "returns near its own start", need countable additivity and a countable base of small regions; the pages do not state these.
+
+### Poincaré 1890: Extension (pp. 72-73)
+
+- True if a positive invariant int M dx exists instead of the volume, for n > 3, with all x bounded.
+- True also without bounds on x if the positive invariant over the whole space is finite (p. 73). This is the form closest to the modern "finite invariant measure".
+- True on a shell C_1 < F < C_2 of an integral F if the invariant over the shell is finite, even if the surfaces F = const are not closed. Example (p. 74): Hill's lunar equations.
+
+### Boltzmann 1895: Page map
+
+- p. 413: two questions: is the theory of gases a true physical theory; what can we demand from a theory. Refers to Lord Salisbury's presidential address at Oxford.
+- p. 414: specific heats and the ether. § 2: "Mr. Culverwell's objections against my Minimum Theorem bear the closest connection to what I pointed out in the second part of my paper, 'Bemerkungen über einige Probleme der mechanischen Wärmetheorie,' Sitz. ber. der k. Wien. Acad. vol. lxxv. 1877. There I pointed out that my Minimum Theorem, as well as the so-called Second Law of Thermodynamics, are only theorems of probability. The Second Law can never be proved mathematically by means of the equations of dynamics alone." Reversal; if the objection held it would also prove "that oxygen and nitrogen do not diffuse". "It can never be proved from the equations of motion alone, that the minimum function H must always decrease. It can only be deduced from the laws of probability, that if the initial state is not specially arranged for a certain purpose, but haphazard governs freely, the probability that H decreases is always greater than that it increases." H-curve: gas in a rigid smooth elastic vessel for an indefinitely long time, regular motions excluded; H very nearly H(min.) most of the time; "because greater values of H are not mathematically impossible, but only very improbable, the curve has certain, though very few, summits or maximum ordinates which rise to a greater height than H (min.)."
+- pp. 414-415: at a chosen ordinate H1 > H(min.): either near the top of a summit (decrease both ways) or on the flank of a higher summit; "because higher summits are so extremely improbable, the first case will be the most probable".
+- p. 415: from a given state with H > H(min.) it is "not certain, but very probable" that H decreases, at all later instants. A velocity reversal gives an exceptional case; its probability "is not mathematically zero, only extremely small". "Hence Mr. Burbury is wrong, if he concedes that H increases in as many cases as it decreases, and Mr. Culverwell is also wrong" (in the step that averages dH/dt over approaching and receding configurations). "It is extremely probable that H is very near to its minimum value; if it is greater, it may increase or decrease, but the probability that it decreases is always greater." A value of dH/dt is only an average; "the greater the number of molecules, the smaller is the time-interval dt for which the result holds good".
+- p. 415, dice: A_k = number of ones in the 6n throws that start at throw k; points at abscissae 0, 1/n, 2/n, ...; ordinates y_k = (A_k/n - 1)^2: the "P-curve". Points B: y = 1, "therefore for the points B we have A = 2n"; "If n is at all large, that is extremely improbable, but never absolutely impossible." Going 6v/n forward or backward from a point B (v much smaller than n) the ordinate probably falls; A probably falls by v, y by 2v/n, "dy/dx = -1/3", which "is only the average ratio". The P-curve, and "the same applies to the H-curve", has no uniquely defined tangent (cites Dini 1892 § 126 and Weierstrass, Crelle 79).
+- p. 415, § 3: Culverwell's dissipation argument supports the theorem; why the state of equal vis viva is not yet reached is "a 'Salisburian mystery.'" Then the idea of "my old assistant, Dr. Schuetz" (quoted in the ledger, L31-R03).
+
+### Zermelo 1896a: Page map
+
+- p. 485: states the aim. Poincaré's theorem (chapter 2 of the prize essay) shows that the current ideas of heat motion need "einer wesentlichen Abänderung" to agree with the law of entropy increase. Theorem in Zermelo's words: "dass in einem System von materiellen Punkten unter Einwirkung von Kräften, die allein von der Lage im Raume abhängen, im allgemeinen ein einmal angenommener durch Configuration und Geschwindigkeiten charakterisirter Bewegungszustand im Laufe der Zeit, wenn auch nicht genau, so doch mit beliebiger Annäherung noch einmal, ja beliebig oft wiederkehren muss, vorausgesetzt, dass die Coordinaten, sowie die Geschwindigkeiten nicht ins Unendliche wachsen." Footnote cites Acta Mathematica 13, pp. 1-270, theorem pp. 67-72.
+- p. 486: equations (1) dx_mu/dt = X_mu; (2) sum of dX_mu/dx_mu = 0 (no X_mu contains x_mu); (3) x_mu = phi_mu(t - t_0, xi). Footnote 1 also cites Poincaré, Compt. rend. 108, pp. 550-552 (1889), and "Vorles. über Thermodynamik", pp. 294-296.
+- p. 487: region g_0; Liouville's theorem, eq. (4) d gamma = d gamma_0 (cites Jacobi, Dynamik p. 93; Kirchhoff, Theorie der Wärme pp. 142-144).
+- pp. 487-488: hypothesis: the x stay inside fixed finite limits for all initial states of g_0. Then G_0 has finite extension Gamma >= gamma.
+- p. 488: proof. G_t contains all later phases, so Gamma can only decrease; by (4) it is constant. The states that leave fill no region of finite extension. Therefore g_0 is, up to singular states, inside G_tau for any tau: states of g_0 return to g_0 after tau. They are in every small part of g_0, and with each returning state its neighbourhood returns, so they fill g_0 up to singular states of total extension 0.
+- p. 489: consequence: no single-valued continuous S(x) can increase for all initial states of any region. Two proofs: (a) through recurrence; (b) directly, the integral of S over G cannot change. Fluid picture for n = 3: stationary incompressible flow in a closed vessel.
+- p. 490: conclusion in italics: "In einem System beliebig vieler materieller Punkte, deren Beschleunigungen nur von ihrer Lage im Raum abhängen, gibt es keine „irreversiblen" Vorgänge für alle Anfangszustände, die ein noch so kleines Gebiet von endlicher Ausdehnung erfüllen, falls sowohl die Coordinaten als die Geschwindigkeiten der Punkte endliche Grenzen niemals überschreiten." Extends to Hamiltonian systems. The image prints dp/dt = +dH/dq and dq/dt = -dH/dp, the signs exchanged against the usual convention. The divergence is zero in both cases.
+- p. 491: the mechanical theory makes all nature such a system. Elastic walls that pass no heat and the energy principle exclude escape to infinity.
+- p. 492: initial states with permanent change exist, but far more initial states repeat periodically. To keep the second law one must assume that nature realises only the rarer ones. "So unwiderleglich eine solche Annahme auch wäre, so wenig entspräche sie unserem Causalitätsbedürfniss und jedenfalls dem Geiste der mechanischen Naturbetrachtung selbst"; such an assumption would be alone in physics.
+- pp. 492-493: the reversal objection is old; the Nature discussion of winter 1894-95 was "angeregt durch eine Aeusserung Culverwell's" and did not, in Zermelo's view, reach a satisfactory solution. Only Poincaré's theorem closes the two ways out.
+- p. 493: conclusion: give either the Carnot-Clausius principle or the mechanical view an essentially different form.
+- p. 494: without restriction of the initial states, neither the second law nor the Maxwell-Boltzmann distribution as final state can be derived. Detailed examination of Boltzmann's and Lorentz's derivations is left aside for the present.
+
+### Boltzmann 1896: Page map
+
+- p. 773: "Schon Clausius, Maxwell u. A. haben wiederholt darauf hingewiesen, dass die Lehrsätze der Gastheorie den Charakter statistischer Wahrheiten haben." At the same places he stressed "dass der zweite Hauptsatz vom moleculartheoretischen Standpunkte ein blosser Wahrscheinlichkeitssatz ist." Footnote cites Wien. Sitzungsber. II 75 p. 67 (1877); 76 p. 373 (1877); 78 p. 740 (1878); the lecture of 29 May 1886; Nature 51 p. 413; Gastheorie p. 42 (1895). Zermelo's paper shows these works "nicht verstanden worden sind"; it is "den ersten Beweis, dass diesen Arbeiten in Deutschland überhaupt Aufmerksamkeit geschenkt wird". And: "Der von Hrn. Zermelo zu Anfang auseinander gesetzte Satz Poincaré's ist selbstverständlich richtig, aber dessen Anwendung auf die Wärmetheorie ist es nicht."
+- p. 774: ordinate = H - H_min, "die sogenannte H-Curve". Order of limits: if (as in Gastheorie § 5) the number of molecules is first made infinite and only then the time large, the curve tends to the axis and Poincaré's theorem does not apply. If the time is infinite and the number large but finite, the curve runs nearly always close to the axis; rare humps ("Buckel"), "und zwar nimmt die Wahrscheinlichkeit eines Buckels mit wachsender Höhe desselben rapid ab". Zermelo's reading (approach to Maxwell only for singular states) "scheint mir nicht richtig"; example of a singular state that never becomes Maxwellian: all molecules on one line normal to the wall at both ends.
+- p. 775: from a very high hump the state approaches Maxwell with enormous probability and stays near for an enormous time; in a still longer time higher humps and the old state return. "Hr. Zermelo hat daher vollständig recht, wenn er behauptet, dass die Bewegung im mathematischen Sinne eine periodische ist, aber, weit entfernt meine Sätze zu widerlegen, ist diese Periodicität vielmehr in vollster Harmonie mit denselben." The Maxwell distribution is not a singular one: the great majority of equally possible states have it.
+- p. 776: footnote: for "equally possible" see the cited papers. First molecule: each place and each velocity component compatible with the energy equally probable. Comparisons: Gauss error law; 6000 dice throws. Return is "sogar zu erwarten".
+- p. 777: a change of mechanics would follow only if Zermelo proved that the period is observable. Appendix gives the number; it claims no accuracy ("So wenig nun die im Anhange gegebene Rechnung irgend einen Anspruch auf Genauigkeit machen kann").
+- p. 778: comparisons: water in detonating gas at room temperature; no molecule hitting a piston for one second; traces of reaction and the motion of very small bodies in gases are observed. Zermelo is like a dice player who concludes that the dice are false because 1000 ones in a row never came.
+- p. 779: "Auch er ist nach den molecular-theoretischen Anschauungen lediglich ein Wahrscheinlichkeitssatz." Three cases: visible motion only (both directions equal); very many molecules (improbable to probable); single molecules (no direction to expect). The third "wurde noch niemals realisirt". Cites Helmholtz (Berl. Ber. 17 p. 172, 1884; p. 34, 1882, printed so) and quotes Gibbs, Trans. Conn. Acad. 3 p. 229 (1875): "The impossibility of an incompensated decrease of entropy seems to be reduced to an improbability."
+- p. 780: result: with heat as molecular motion AND the assumption that the bodies we perceive are "jetzt gerade in einem sehr unwahrscheinlichen Zustande", one gets a theorem that agrees with the second law for all phenomena observed so far. Why they are in that state science cannot say, "ebenso wenig" as why there are phenomena at all. For very small bodies the theorem must fail.
+- p. 781: the gas theory is not the theory of force centres. Conclusions about recurrence of the whole universe have no warrant. "Alle gegen die mechanische Naturanschauung erhobenen Einwände sind daher gegenstandslos und beruhen auf Irrthümern."
+- pp. 782-783: appendix (below).
+- p. 784: propositions that are theoretically only probability theorems are "praktisch mit Naturgesetzen gleichbedeutend".
+
+### Boltzmann 1896: Appendix: the recurrence time, every input
+
+| input (as printed) | value | page | check |
+|---|---|---|---|
+| vessel | 1 ccm of air at ordinary density | 782 | |
+| molecules n | "eine Trillion" = 10^18 | 782 | German long scale; confirmed twice by b and by a. The later value near 2.7 x 10^19 per cm^3 is later (from memory, not checked), not his |
+| initial speed, each | 500 m per second | 782 | |
+| mean distance of neighbours | about 10^-6 cm | 782 | (10^-18 cm^3)^(1/3) = 10^-6 cm: agrees |
+| position cell | cube of side 10^-7 cm around each centre | 782 | |
+| velocity cell | cube of side 1 m (per second); a return means each component within 1 m | 782 | |
+| collisions per molecule | 4 x 10^9 per second | 782 | |
+| collisions in the gas, b | 2 x 10^27 per second | 782 | 10^18 x 4 x 10^9 / 2 = 2 x 10^27: agrees |
+| largest speed of one molecule, a | 500 x 10^9 m per second | 783 | all energy on one molecule: 500 x sqrt(10^18): agrees. It exceeds the speed of light about 1700 times; no limit was known |
+
+Printed count of velocity cells (p. 783):
+N = (4 pi)^(n-1) * int_0^a v_1^2 dv_1 int_0^sqrt(a^2 - v_1^2) v_2^2 dv_2 ... int_0^sqrt(a^2 - v_1^2 - ... - v_(n-2)^2) v_(n-1)^2 dv_(n-1)
+= pi^((3n-3)/2) a^(3(n-1)) / (2*3*4...[3(n-1)/2])  (n odd)
+= 2 (2 pi)^((3n-4)/2) a^(3(n-1)) / (3*5*7...3(n-1))  (n even).
+- Check: N is the volume of a ball of dimension 3(n-1) and radius a. Both printed forms are correct (script).
+- Each cell lasts 1/b s on average; all are passed in N/b s. Then n-1 molecules have their old velocity cell. The direction of the last molecule is free and no position is fixed; for the positions the number must be multiplied by a second one "von ähnlicher Grössenordnung".
+- Printed result: N/b has "viele Trillionen Stellen" (many times 10^18 decimal digits). No numeral is printed for the time.
+- Recomputed: log10 N = 9.23 x 10^18; division by b removes only 27.3. So N/b is near 10^(9.23 x 10^18) seconds: 9.2 trillion digits. Agrees. The unit of time (seconds or years) does not change the digit count at this accuracy.
+- Positions (own estimate of the second factor): 10^21 cells of side 10^-7 cm in 1 cm^3, per molecule, gives 2.1 x 10^19 more digits, 2.3 times the velocity exponent.
+- Comparison as printed: every fixed star visible in the best telescope with as many planets as the Sun, each planet with the population of the Earth, each person living a trillion years: the sum of seconds has "noch lange nicht funfzig Stellen". He prints no values for the stars, planets or population. With 10^9 stars, 10 planets, 1.5 x 10^9 people (own values): about 5 x 10^44, 45 digits.
+- Last comparison (p. 784): equal speeds, fairly uniform positions: nearly Maxwellian after 10^-8 s ("einhundertmilliontel Secunde"), 40 collisions per molecule (own arithmetic).
+
+### Zermelo 1896b: Page map
+
+- p. 793: Boltzmann's answer is rather a confirmation: he grants the theorem and that it applies to a closed gas, so no lasting increase of entropy. "Hrn. Boltzmann's gastheoretische Untersuchungen wurden mir erst später bekannt".
+- pp. 793-794: Zermelo prefers to keep the principle of experience and change the theory. Boltzmann turns the second law into a "blossen Wahrscheinlichkeitssatz" of validity limited in time.
+- p. 794: direct observation of the periods is not to be expected (granted). But Boltzmann's number is for one exceptional state, one exact combination; a physical state is realised by very many combinations and can return much sooner; so can any one function S.
+- p. 795: the real question is why in every isolated system only increase of entropy and equalisation occur, and why we may expect it for the near future. Probability cannot help: each increase has a later decrease. Following Poincaré (Acta Math. 13, p. 71) the probability of a property is the extension of the region of states that have it over the total extension; Liouville keeps it constant in time (p. 796), so no prevailing increase or decrease can be expected.
+- p. 796: Boltzmann has not shown that his function H has the hump curve, "da nach meiner Auffassung Wahrscheinlichkeit und Dauer eines Zustandes nicht identisch sind". The probability meaning of Maxwell's law Zermelo never disputed; it is not a final state in the strict sense.
+- p. 797: what is needed is a proof that changes go constantly the same way during observable time. An initial state with a given H_0 can lie on a rising branch as well as on a falling one. Zermelo reads Boltzmann (Gastheorie p. 44) as saying that initial states with large H are mostly maxima.
+- pp. 798-799: that cannot be: any state can be made an initial state, so the curve above some height would consist of maxima only, "was widersinnig ist". One would have to add the "neue Annahme" that at the start the curve has a maximum or has just passed one: that presupposes what is to be proved.
+- p. 799: probability contains nothing of time, so it says nothing about direction.
+- pp. 799-800: dice example against Boltzmann's: new dice that favour 1 at first and become regular with use; the reasonable view is that the dice are loaded.
+- p. 800: heat conduction and diffusion, du/dt = a^2 d2u/dx2, cannot follow from mechanics plus probability. A main fault: the "unbeweisbare, weil unrichtige Annahme" that the state is always "ungeordnet" (cites Gastheorie p. 21). Probability justifies such assumptions at most for the initial state.
+- p. 801: rigorous statistical treatment may be possible; the present "statistische Methode" has defects. Without entirely new assumptions gas theory cannot explain irreversible processes in time.
+
+### Boltzmann 1897: Page map
+
+- pp. 392-393, § 1: "Der 2. Hauptsatz wird mechanisch durch die natürlich unbeweisbare Annahme A erklärt, dass das Universum, wenn man es als mechanisches System auffasst, oder wenigstens ein sehr ausgedehnter, uns umgebender Theil desselben von einem sehr unwahrscheinlichen Zustande ausging und sich noch in einem solchen befindet." A small system cut off from that world often starts in an improbable state and then passes to more probable ones; it has "eine an Unmöglichkeit grenzende Unwahrscheinlichkeit" to start in equilibrium and leave it perceptibly. The system considered is one taken from the present world, not an arbitrary one; so Zermelo's conclusion that all points of the H-curve must be maxima falls. Assumption A is the physical explanation of the special initial states, or better a unifying point of view: nobody will ask that the last principle of explanation be explained.
+- p. 393: without an assumption about the present universe one would expect a separated system to be in equilibrium already; among the exceptions, most approach a more probable state at once, whether followed forward or backward; long departures are equally frequent in both directions.
+- pp. 393-394, § 2: applicability of probability can never be proved exactly. Insurance example: of 100 000 objects about 100 burn each year; in 10^(10^10) years all would often burn on one day, and often none in a whole year, yet every insurer trusts the calculus. For molecules: the assumption that each molecule meets molecules in the most varied states "die freilich für keinen einzigen speciellen Fall mathematisch beweisbare Annahme". Starting conditions with equal mean values give results that agree except for very rare cases. "Die Annahme, dass diese seltenen Fälle in der Natur nicht zur Beobachtung kommen, ist nicht strenge beweisbar (strenge beweisbar ist das ganze mechanische Bild nicht)".
+- pp. 394-395, § 3: a partition between two gases is removed. Poincaré's theorem speaks for probability, not against: in eons there are again short times of lower entropy; at those late times momentary increase and decrease are equally probable. The observed one-way course follows because one started from a very improbable state. The page prints "zweier anfangs vermischter Gase" (p. 395); the sense needs "unmixed" (misprint, own reading).
+- pp. 395-397, § 4: "Ich habe selbst wiederholt gewarnt, einer Ausdehnung unserer Gedankenbilder über die Erfahrung hinaus zu sehr zu vertrauen". For one who wishes to picture the universe there are two pictures: (a) the whole universe is now in a very improbable state; (b) the universe is in equilibrium, "also todt", with here and there small regions the size of our star space ("Einzelwelten") that depart from equilibrium for eons, as often with rising as with falling probability. Then time has no direction for the universe, as space has no up and down; a living being in such a world calls the direction toward the less probable states the past. "Diese Methode scheint mir die einzige", by which one can think the second law without a one-way change of the whole universe. The objection of waste (so many dead parts) he rejects, with the story of a person who would not believe the distance of the sun.
+- p. 397, § 5: whether one speculates so is a matter of taste; the choice between Carnot-Clausius and the mechanical picture is not. The mechanical picture agrees with everything observed and points to new observations: motion of small bodies in liquids and gases, friction and heat conduction in very dilute gases. The page cites "l. c. p. 791" for Zermelo's remark on taste; the remark is on p. 793 (misprint).
+- pp. 397-398, § 6 (appendix): he has always measured the probability of a state, independently of the time course, by the extension gamma of its region, using Liouville for 30 years (Sitz. Ber. 58, p. 517, 1868; 63, pp. 679, 712, 1871; 66, 1872; 76, p. 373, 1877). The Maxwell state is most probable because it can be realised in the most ways. The H-curve shows the "reciproken Werthe" of the probability so measured (as printed; H is minus a logarithm of it, not its reciprocal). Apart from vanishingly few special initial states the most probable state also occurs most often. Small ordinates are not preferentially maxima; very large ones are, more so the larger. Figure: ragged curve with a line at height H_0. "Eine richtige Figur hätte der Zinkograph nicht herstellen können"; the curve is better called an aggregate of many very close points or short horizontal strokes. Refers to Nature 1894 and 1895.
+- p. 398, figure of an H-curve with the ordinate H_0, printed beside the text: "Vgl. die nebenstehende Figur, die freilich sehr cum grano zu nehmen ist." A true figure could not be made: the curve is better called an aggregate of very close points or short horizontal strokes.
+- p. 398: Poincaré never applies to a body in our hands (never closed), nor to a closed gas of kinetic theory if first the number of molecules and then the ratio of observation time to time between collisions are made infinite.
+
+## 5. Chains of the results and own checks
+
+### Poincaré 1889: Own check: the sentence that the note does not prove
+
+Label: exact theorem, linear case (quadratic S and E near an equilibrium; S or E definite). The proof is the agent's; the claim is in the note.
+
+Write z = (p - p0, s - s0), E = (1/2) z^T A z, S = (1/2) z^T B z (A, B symmetric), dz/dt = J A z (J the antisymmetric symplectic matrix). Then dS/dt = z^T B J A z. Suppose it is positive for all z not equal to 0.
+- S definite (negative): V = -S is positive and dV/dt is negative definite, so dV/dt <= -cV with c > 0. Then every z(t) goes to 0, and exp(tJA) goes to the zero matrix. But det exp(tJA) = exp(t tr(JA)) = 1, because tr(JA) = 0 (J antisymmetric, A symmetric). Contradiction.
+- E definite: exp(tJA) keeps a definite form, so these matrices lie in a compact group. Then there are times t_k going to infinity with exp(t_k J A) going to the identity. So S(z(t_k)) goes to S(z(0)). But S increases strictly, so S(z(t_k)) >= S(z(1)) > S(z(0)) for t_k >= 1. Contradiction.
+The statement holds. The second half is already a recurrence argument, in the linear case. This observation is the agent's, not Poincaré's.
+
+### Poincaré 1889: Result for the chapter
+
+Poincaré printed in March 1889, more than a year before the Acta memoir, that entropy increase and Hamiltonian mechanics cannot both hold. Zermelo cites this note (1896, p. 486, footnote).
+
+### Poincaré 1890: Proof (pp. 69-70) and own check
+
+Label: Theorem I is an exact theorem (autonomous equations, invariant volume, bounded motion, region of positive volume); the conclusion is for some trajectories, with no time.
+
+1. Images r_0, r_1, ..., r_n of r_0 at times 0, tau, ..., n tau all have volume v and lie in R. If n > V/v, two overlap; pulling back, r_0 and r_(q-p) overlap. Sound.
+2. If no point lay in more than k - 1 of the images, their union would exceed nv/(k-1); so for n > (k-1)V/v some k images overlap. Sound.
+3. Nested parts s_0', s_0'', ... of r_0 whose later images return to r_0; "Il y aura alors des points qui appartiendront à la fois aux régions r_0, s_0', s_0'', ... ad. inf."
+- Gap in step 3 (own finding): a nested sequence of open regions can have an empty intersection. Choose at each step a closed ball inside the common part; bounded closed nested sets have a common point. With this repair the proof holds.
+
+### Boltzmann 1895: Own check of the dice argument (script dice_pcurve.py)
+
+- y = 1 holds also for A = 0; the letter omits it. P(A = 0) is about e^(-1.09 n), P(A = 2n) about e^(-0.49 n): negligible.
+- Expected value after a shift of 6v throws, given A = 2n: E[A] = 2n - (6v/6n) 2n + 6v/6 = 2n - v, exactly (all positions of the 2n ones in the window are equally likely). The same holds backward. Slope -1/3 is right for the expected A; y of the expected A differs from the expected y by variance/n^2.
+- This is a proof of the hump behaviour for independent dice, not for a gas. The dice model has no dynamics: independence of the throws is its probability model.
+
+### Boltzmann 1895: Chain of R14
+
+Label: model of the time (H-curve for a gas: asserted, not proved); the dice computation is exact for independent throws.
+
+1. Reversibility gives, from the equations alone: for each history with falling H there is one with rising H. So no proof of monotonic fall from dynamics (p. 414). 2. A probability rule on initial states (haphazard, later the collision condition A, Nature 52 p. 221) is needed. 3. H-curve shape: asserted; shown only on the dice model. 4. Conclusion: from a high value, H very probably falls in both time directions.
+- What follows from reversibility alone: time symmetry of the set of histories; nothing about which direction is probable.
+- What needs a probability model: that H is near its minimum for most of the time; that summits are rare and rarer with height; that a given high value is usually near a top.
+- Gap: no proof for the gas. Time averages and probability are identified without proof.
+
+### Boltzmann 1895: Chain of R15
+
+Label: model of the time (hypothesis with no computation and no test).
+
+1. The whole universe is and stays in equilibrium (assumption). 2. In a large enough universe some small part is in any state with probability as near to certain as one likes. 3. Our world is such a part. 4. It returns toward equilibrium; other parts deviate later. 5. H-curve summits are "the worlds where visible motion and life exist". Status in his words: "an idea", "If this assumption were correct".
+- Gap: no computation; no argument why an observer's world is as large as ours.
+
+### Zermelo 1896a: Own check of the proof
+
+Label: exact theorem (forces from position only, bounded coordinates and velocities for the whole region), up to sets of measure 0; gaps as listed.
+
+- Sound: the volume argument. mu(G_tau) = mu(G_0) and G_tau is inside G_0, so mu(G_0 minus G_tau) = 0; hence the states of g_0 that are not in G_tau have measure 0.
+- Gap 1: "no region of finite extension" is not the same as measure 0. A set can contain no region and still have positive measure. Measure theory that closes this is Lebesgue's later theory (from memory, not checked).
+- Gap 2: the step "the returning states are everywhere dense and open, hence they fill g_0" does not follow from density alone: an open dense set need not have full measure. The volume statement above is what carries the result.
+- Gap 3: "return infinitely often" needs a countable union of the exceptional sets (one for each tau); the paper does not state countable additivity.
+- Hypothesis used: forces depend on position only; bounded coordinates and velocities for every state of the region; volume conservation. No assumption on collisions, no probability model, no time estimate.
+
+### Boltzmann 1896: What the estimate does and does not show
+
+- It assumes that the gas passes every velocity cell once before it repeats one. Poincaré's theorem gives no such thing and gives no time. The printed words are that by the theorem the old state "braucht ... nicht früher wiederzukehren": the theorem does not force an earlier return. So the estimate is not a proof that the time is this long; it shows that the theorem alone cannot show a conflict with observation.
+- It counts cells, not their probabilities.
+- In January 1897 Boltzmann himself calls the number a "numerische obere Grenze" for the return time (Wien. Ber. 106; reprint p. 595; section 5c). By his theorem, such a bound holds for some states of a region, not for one given gas state.
+
+### Boltzmann 1896: Chain of R16
+
+Label: model of the time (probability theorem plus assumed present state); the recurrence time is an approximation (order of the digit count, velocity cells only).
+
+1. Recurrence is granted (p. 773, p. 775). 2. H-curve: finite n gives rare humps, so recurrence and "H nearly always near its minimum" agree (pp. 774-775). 3. Most equally possible states are Maxwellian (pp. 775-776): this is the probability model, taken from the 1877-78 counting, not proved here. 4. Recurrence period far beyond observation (pp. 777, 782-783). 5. Second law = probability theorem plus the assumption of a present improbable state (pp. 779-780).
+- Gaps: no proof that the fraction of time spent at a state equals its counting probability (ergodic question); no proof of the shape of the H-curve from the equations of motion.
+- Step 5 row R16: confirmed. Addition: the estimate covers velocity cells only.
+
+### Zermelo 1896b: Own check of the reply
+
+- p. 798-799, "the curve would consist of maxima only": the argument uses states, not times. Boltzmann's claim is about the fraction of the moments with a given high H at which H is near a local top. In the Ehrenfest urn (1907, later) a state with k > N/2 balls in one urn has chance (k/N)^2 to have the lower neighbour both before and after, chance 1 - (k/N)^2 - (1 - k/N)^2 = 2 (k/N)(1 - k/N) to be on a slope. So near the top value most visits are peaks, without any contradiction, because the curve is a chain of steps, not a smooth curve.
+- The time-symmetry argument (p. 797, p. 799) is correct: the equations and the volume measure do not select a direction. The direction needs an assumption on the state at one end.
+
+### Boltzmann 1897: Own check
+
+- Insurance numbers (my model: independent objects, rate 0.001 per object and year): all 100 000 on one day has probability near 10^(-556 000); no fire in one year near 10^(-43). Both are expected very many times in 10^(10^10) years. The printed statement holds.
+- "The maximum statement" (p. 398) is right for a step curve; see the urn computation.
+
+### Boltzmann 1897: Chain of R17
+
+Label: model of the time (assumption A, stated by Boltzmann as unprovable).
+
+1. Assumption A (p. 392): improbable state at the start and still now. 2. Separated subsystem starts improbable and moves to probable (p. 392). 3. No direction without A (p. 393). 4. Probability applicability is an assumption, not a theorem (pp. 393-394). 5. Fluctuation picture as second choice (pp. 395-396). 6. Order of limits removes Poincaré (p. 398).
+- Gaps: no derivation of the collision assumption from A; no proof that time averages equal volume measure.
+
+### Poincaré 1890: Use by Zermelo
+
+- Theorem with bounded coordinates AND velocities, forces from position only; reproved by Zermelo (his pp. 486-488). Zermelo states it for "im allgemeinen" all states (that is the corollary, not Theorem I alone).
+- 1896 reply: the volume definition of probability, Acta p. 71.
+
+### Boltzmann 1895: Step 5 rows
+
+- R14 MISQUOTE: the row gives "extremely improbable, but never absolutely impossible" as said of the higher summits of the H-curve. The image (p. 415) says it of the dice event A = 2n (points B of the P-curve). For H the words are "not mathematically impossible, but only very improbable" (p. 414).
+- R15: content confirmed (Nature 51 p. 415). The words "Repeated in P11 § 1" are wrong: the fluctuation picture is in § 4 (pp. 395-396); § 1 states assumption A; Schuetz is not named in 1897. Gastheorie II § 90 not opened in this task.
+
+### Zermelo 1896b: What Zermelo used of Poincaré
+
+- 1896 (first paper): the recurrence theorem, proved anew with volume conservation and bounded coordinates and velocities.
+- 1896 (reply): also Poincaré's definition of probability by volume (p. 71 of the memoir).
+
+### Boltzmann 1897: Corrections and facts for the chapter
+
+- Step 5 row R17: confirmed ("unbeweisbare Annahme", p. 392). Its wording is "unbeweisbare Annahme A"; it says the universe, or at least a large part around us, "ausging und sich noch in einem solchen befindet".
+- The two pictures of the universe are both on p. 396. Schuetz is NOT named in this 1897 paper; the name is only in Nature 51, p. 415 (1895). Observed on pp. 392-398.
+- The naming of the past by living beings in a fluctuation is in 1897 (p. 396), not in the 1895 letter.
+
+## 5b. Modern derivations (not from the sources)
+
+### Recurrence theorem, modern form
+
+Label: exact theorem (finite measure, measure-preserving map); modern, not from the sources.
+Theorem. Let (X, mu) be a measure space with mu(X) finite. Let T: X -> X be measurable with mu(T^-1 A) = mu(A) for each measurable A. Then almost every point of A returns to A infinitely often.
+
+Proof.
+1. Let B be the set of points of A that never return: B = A minus the union over n >= 1 of T^-n A. B is measurable.
+2. For 0 <= m < n, T^-m B and T^-n B have no common point: a point in both has y = T^m x in B and T^(n-m) y in B, a part of A. This contradicts y in B.
+3. The sets T^-n B all have measure mu(B). N of them are disjoint, so N mu(B) <= mu(X) for each N. Thus mu(B) = 0.
+4. A point of A with a last visit to A at time m >= 0 lies in T^-m B. So the points with finitely many visits lie in the union of all T^-m B. This union is countable, so its measure is 0. End.
+
+Return near the start. Let X also be a metric space with a countable base U_1, U_2, ... of open sets. Apply the theorem to each U_j and remove the union of the exceptional sets (measure 0). Each remaining x returns infinitely often to each U_j that holds x. Thus liminf d(T^n x, x) = 0.
+
+Flow. For a measure-preserving flow Phi_t, apply the theorem to T = Phi_tau with a fixed tau > 0.
+
+Mechanics. For dx/dt = X(x) with smooth X, let J(t) = det(d Phi_t / dx). Then dJ/dt = J (div X)(Phi_t x) and J(0) = 1. If div X = 0, then J = 1, so the volume of Phi_t A is the volume of A. For Hamilton's equations div X = 0. A finite measure needs an invariant set of finite volume, for example the states with E_1 < energy < E_2 when this set is bounded.
+
+Limits.
+- The theorem gives no time of return.
+- "Almost every" permits exceptions of measure 0. It does not permit a statement about one given state.
+- Hard walls and hard spheres give a motion that is not smooth. The measure-preservation of that motion needs its own proof. It is not given here.
+- The mean return time 1/mu(A) (ergodic case) is a later result, ascribed to Kac (from memory, not checked).
+
+### A finite model for the H-curve: the Ehrenfest urn
+
+Label: later model (1907); exact results for the model only, no statement about a gas.
+This model is P. and T. Ehrenfest's, 1907 (year as given in the task file; paper not opened). Boltzmann did not have it. His own lottery model of 1898 (section 5c) slides a window over independent draws; it is a different model. The computation is the agent's (script urn.py).
+
+Model. N balls are in two urns. At each step one ball, chosen with equal chance 1/N, moves to the other urn. The state k is the number of balls in urn 1. P(k -> k-1) = k/N, P(k -> k+1) = (N-k)/N. Take as analogue of H the quantity H(k) = -ln C(N,k).
+
+1. Stationary law. pi_k = C(N,k)/2^N satisfies pi_k k/N = pi_(k-1) (N-k+1)/N (detailed balance). So pi is stationary.
+2. Reversal. Detailed balance gives the same probability to a path and to its reverse. So the model has no direction of time: this is the analogue of reversibility.
+3. Fall in both directions. Take the stationary chain, X_n = k > N/2. By step 2, P(X_(n-1) = k-1) = P(X_(n+1) = k-1) = k/N. Past and future are independent when X_n is given (Markov property). Thus P(peak) = (k/N)^2, P(trough) = (1 - k/N)^2, P(on a slope) = 2 (k/N)(1 - k/N). For N = 100, k = 75: 9/16, 1/16, 6/16.
+4. Rare high humps. H(k) is large when k is far from N/2, and pi_k is then small. Variance of k is N/4, so P(|k - N/2| > eps N) <= 1/(4 eps^2 N) (Chebyshev).
+5. Recurrence with a time. The mean number of steps from k back to k is 1/pi_k = 2^N / C(N,k) (solved exactly in the script for N = 4, 10, 50). For N = 100 and k = 100 it is 2^100, about 1.27 x 10^30 steps.
+
+What needs the probability model: steps 3, 4 and 5. What follows from time symmetry alone: only that rise and fall have equal weight over all histories. The model proves nothing about a gas: its chance rule is put in, not derived from dynamics. That the time fraction in state k equals pi_k is the ergodic theorem for finite Markov chains: standard, not proved here.
+
+## 5c. Two further papers of Boltzmann, found in the reprint
+
+The task's "Reprints" item is https://archive.org/details/wissenschaftliche-abhandlungen. The PDF there is vol. III (1909, Google scan, later witness). Its contents (p. VII, image) give the task's Boltzmann items: no. 112 (Nature, p. 535), no. 114 (Minimum Theorem, p. 546), no. 119 (Entgegnung, p. 567), no. 120 (Zu Hrn. Zermelos, p. 579). These were not compared with the first printings. Two papers outside the task list bear on R14-R17: nos. 121 and 128. Seen in the contents and not opened: nos. 113 (Erwiderung an Culverwell, p. 545), 117 and 118 (letters to Bertrand, pp. 564, 566), 123 (lesser-known papers on gas theory, p. 598), 125 and 126 (irreversible radiation processes, pp. 615, 618).
+
+### Boltzmann 1897b: "Über einen mechanischen Satz Poincaré's"
+
+**Head.** Wien. Ber. 106, pp. 12-20, 1897. Presented at the session of 7 January 1897 (session record, Sitzungsberichte 106, Abtheilung 1, OCR, https://archive.org/details/sitzungsberichte106kais). Footnote 1 cites an advance notice, Wien. Anz. 34, p. 3. Opened: the 1909 reprint, pp. 587-595 (PDF page indices 606-614), IMG. **First printing not opened:** the copy of vol. 106 found online is Abtheilung 1 (minerals, botany, zoology, geology) and does not hold the paper. Quotes below have the reprint's modernised spelling.
+
+**Page map.**
+- p. 587: in the Entgegnung he granted Poincaré's theorem, not Zermelo's proof: "Natürlich habe ich damit keineswegs dem von Hrn. Zermelo am zitierten Orte gegebenen Beweise des Poincaréschen Satzes zugestimmt." Basis of the theorem: the solutions of the mechanical equations are unique and reversible, plus Liouville. Footnote 4: continuous forces do not suffice for uniqueness.
+- p. 588: "Satz A": two different initial states never lead to the same state after the same time. All systems stay in a finite region of extension V. The N initial states fill a smaller region g_0 of extension gamma.
+- p. 589: n = the first integer larger than V/gamma. Case 1: the later regions always have a finite part in common with g_0. Case 2: tau = the shortest time after which the region has no finite part in common with g_0.
+- p. 590: regions g_1, ..., g_n at times t_0 + tau, t_0 + 2 tau, ... Because n gamma > V, two of g_0, ..., g_n share a finite part s. "Satz C": the states of a connected region stay a connected region.
+- p. 591: "Satz B": one step back in time keeps a common part of the same extension (Satz A and Liouville). By steps, g_0 and g_(b-a) share a part s_0. So infinitely many of the N systems return to g_0 within a time less than n tau.
+- p. 592: statement: the return comes after a time shorter than V tau / gamma. The initial points P that never return fill no region of finite extension ("singuläre Fälle", Poincaré's word).
+- p. 593: the same for a second return and for any finite number of returns.
+- pp. 594-595: criticism of Zermelo's proof.
+
+**Symbols (Boltzmann's).** p_1..p_n coordinates and q_1..q_n momenta (n degrees of freedom); n again, on p. 589, the first integer above V/gamma (two meanings); V, gamma extensions of the whole region and of g_0; tau the first time of no finite overlap.
+
+**His criticism of Zermelo (pp. 594-595), and the agent's check.**
+Label: agent's verdict on two printed texts; the main agent must not state that Zermelo's proof is wrong on Boltzmann's word alone.
+Zermelo's next steps "were not understandable" to him, so he treats two readings of the region G (all states that come from g_0 by a later time T):
+- Case 1: each part of G is counted as often as the states sweep it in the time T - t. Then Gamma can grow with T. Zermelo's step "gamma constant and Gamma >= gamma, so Gamma constant" (l. c. p. 488) becomes false if T is constant and t grows; if T - t is constant, the step "Gamma can only decrease" fails.
+- Case 2: each part is counted once. Gamma then tends to a finite limit, and he grants that the conclusion "Gamma constant" is justified ("gerechtfertigt"). His objection: Zermelo does not use Satz B, so he gives no upper bound for the return time and no proof "daß nicht jedes der Systeme erst nach einer unendlichen Zeit" returns.
+- He adds: "Da der Poincarésche Satz selbst richtig ist, so kann natürlich kein Zweifel sein, daß sich der Beweis Hrn. Zermelos ergänzen läßt" (p. 595).
+- Agent's check: Zermelo's printed G is "ihre Gesammtheit", the whole of the later phases, the "Zukunft" (p. 488, image read again), with no time T and counted as one region. This is Case 2, where Boltzmann grants the step. No upper bound: correct. "Return only after an infinite time": this does not fit Zermelo's definition, because a state of the "Zukunft" is reached after a finite time. The limit on measure 0 (my check of Zermelo's proof above) remains.
+
+**Own check of Boltzmann's proof.**
+Label: exact theorem (unique reversible motion, all states in a bounded region, volume conserved); gaps as listed.
+- His extra hypothesis for "Satz C" (a connected region stays connected): the forces are single-valued functions of the coordinates that Taylor's theorem can expand, in the whole region (p. 590).
+- The volume count is sound. With the n regions g_0, ..., g_(n-1) already n gamma > V, so b - a <= n - 1 <= V/gamma. This gives the bound V tau / gamma of p. 592 (with "<="). The text of pp. 590-591 counts n + 1 regions and gets only "less than n tau".
+- "No region of finite extension" for the points P: the argument shows that P contains no subregion. That alone does not give measure 0. The same volume count applied to the set P itself would give it (if P had positive volume, a point of P would return into P).
+- The bound is for the first return of some states of g_0. It is not a bound for one given gas state.
+- p. 595 calls his number of 1896 a "numerische obere Grenze". That number is (count of velocity cells) x (time per cell), the same form as (V/gamma) x tau (agent's reading).
+
+### Boltzmann 1898: "Ueber die sogenannte H-Curve"
+
+**Head.** Mathematische Annalen, vol. 50, pp. 325-332, 1898; "Wien, Weihnachten 1897". First printing, IMG: https://archive.org/details/sim_mathematische-annalen_1898_50 , leaves 328-335. Reprint no. 128, p. 629 (spelled "Kurve").
+
+**Page map.**
+- p. 325: the curve is treated apart from its meaning for heat; footnote: Nature 51 p. 413 and Wied. Ann. 60 p. 392 (with a figure). An urn with equally many white and black balls; 2N + 1 draws with replacement; a_k = number of white balls in the n draws that start at draw k (n even). Point B_k: abscissa k/n, ordinate the absolute value of 1 - 2 a_k/n.
+- p. 326: formula (1); n large, N/n large, numbers large but finite. The name: "die H-Curve des Lottos". At most points y is near 0.
+- p. 327: humps ("Buckel"). N = 1000 x 2^n: about 2000 runs of n black and 2000 of n white, so the top height 1 occurs "etwa 4000 Mal". No tangent: each step is 0 or 2/n over 1/n. "Quasitangente": the chord over l steps, 1 much smaller than l, l smaller than n.
+- p. 328: at y = 1 the quasi-tangent is at 45 degrees. Geometers will mock the curve; curves of weather instruments look like it. The draws can be taken in reverse order.
+- p. 329: "Es kann nicht möglich sein zu beweisen, dass sie eine Eigenschaft für wachsende Abscissen, nicht aber eben so gut für abnehmende besitze." A smooth symmetric curve J would have mean slope zero at points of a given high ordinate. The H-curve does not: over l/n the ordinate falls in both directions. Three cases for such a point: top of a hump; near a top; near a higher hump.
+- p. 330: the third case is vanishingly rare, because humps become rare fast with height. A continuous version of the curve.
+- p. 331: gas: H, "das Mass der Wahrscheinlichkeit oder Ungeordnetheit", increases with extreme probability from an ordered state, stays at its maximum for an enormous time and, after a much longer time, departs from it again. Real bodies are never wholly isolated. That "critical" initial states do not occur is explained by the ordered initial state of the world.
+- p. 332: a world with the reversed order of time is as thinkable; its inhabitant "würde eben das, was wir Zukunft nennen, als Vergangenheit und „umgekehrt“ bezeichnen."
+
+**Symbols and a warning on sign.** y = lottery ordinate, 0 at the most probable composition, so humps point up. The gas H of p. 331 is called a measure of probability and **increases** to a maximum. This is the opposite sign to the H of 1895 to 1897, which falls to a minimum. Do not mix the two.
+
+**Own check** (script hcurve.py).
+Label: model of the time (a lottery; the chance rule is put in); expected values are exact.
+- The 4000 counts windows, that is points with y = 1: expected (2N - n + 2) 2^(-n) per colour = 2000. Separate humps of height 1 are fewer: a run of at least n equal draws starts with probability 2^(-(n+1)), so about 1000 per colour, 2000 in all (agent's recount).
+- Quasi-tangent from a window with a < n/2 white balls: the mean change of the ordinate over l <= n steps is -y l/n. So the slope is -y: 45 degrees only at y = 1. Boltzmann says that it can be computed in a similar way; the value -y is the agent's.
+- Printed slips: p. 326 counts 2N - n + 2 points and then 2N - n + 1; the sum y = Sum f_k of p. 330 counts white draws (n + 1 draws for nu = 1), not the y of formula (1).
+
+**For the chapter.**
+- Boltzmann himself printed a finite chance model of the H-curve. It slides a window over independent draws. It is not the Ehrenfest urn, which is a chain of single exchanges.
+- p. 329 states the time symmetry of the curve in one sentence.
+- pp. 329-330 answer the argument "the curve would be maxima only" (Zermelo 1896b, pp. 798-799) by the three cases. The paper does not name Zermelo.
+- pp. 331-332 repeat the ordered initial state and the reversed-world remark of 1897.
+
+## Where Zermelo and Boltzmann differ
+
+Both accept: Poincaré's theorem is correct; a closed bounded system of the mechanical theory returns; the motion is quasi-periodic (Boltzmann 1896, p. 775). They differ on the proof: in January 1897 Boltzmann rejected Zermelo's proof of the theorem as incomplete (section 5c).
+
+| point | Zermelo | Boltzmann |
+|---|---|---|
+| status of the second law | a principle of experience, to be kept exact; so change the mechanics or the principle (1896a p. 493; 1896b pp. 793-794) | a probability theorem (1896 p. 773) |
+| observable return | the printed number is for one exact state; a physical state has many microstates and can return much sooner (1896b p. 794) | periods are far beyond observation (1896 pp. 777, 782-784) |
+| meaning of probability | volume in phase (Poincaré p. 71), constant in time; so no prevailing direction (1896b pp. 795-796, 799) | volume gamma of a state's region (1897 pp. 397-398); direction comes from assumption A (p. 392) |
+| the H-curve | not shown; probability is not duration (p. 796) | hump curve; most time near the minimum (1896 pp. 774-775; 1897 p. 398); lottery model (1898, section 5c) |
+| special initial state | an extra assumption that presupposes the result (pp. 798-799) | unprovable assumption A, a unifying view (1897 p. 392) |
+| order of limits | not treated in the two papers | infinite number of molecules first removes Poincaré (1896 p. 774; 1897 p. 398) |
+
+Zermelo's objection of 1896b p. 794 applies to the estimate of 1896: the number counts velocity cells for one microstate, not the return of a macroscopic state. The urn gives the two times: the mean return to one microstate (which ball is in which urn) is 2^N steps; the mean return to the macrostate k = N/2 is about sqrt(pi N/2) steps (N = 100: 1.27 x 10^30 against 12.6).
+
+## Is "the second law is only probable" new in 1895 to 1897?
+
+No, by Boltzmann's own printed statements.
+- Nature 51, p. 414 (1895): his paper of 1877 (Sitz. ber. vol. 75) already said that the Minimum Theorem and the Second Law "are only theorems of probability".
+- Annalen 57, p. 773 (1896): footnote cites II 75 p. 67 (1877), 76 p. 373 (1877), 78 p. 740 (1878), the lecture of 29 May 1886, Nature 51 p. 413, Gastheorie p. 42 (1895). The text credits "Clausius, Maxwell u. A." with the statistical character of gas theory.
+- p. 779: quotes Gibbs 1875.
+For 1877 see §28.4 (ch28/ep284.md). For the reversal argument before 1877 see §28.1 (ch28/ep281.md). Maxwell 1871: by reference only; not opened in this stage.
+
+Present in 1895-1897 and not in the chapter 28 sections that I read (§28.1 and §28.4): the H-curve as a described figure; the fluctuation picture of the universe (from Schuetz); assumption A on the initial and present state; the naming of the direction of time by a living being in a fluctuation (1897, p. 396). This comparison covers those two sections only.
+
+## Ties (proved or refuted)
+
+| pair | class | evidence | verdict |
+|---|---|---|---|
+| Boltzmann - Culverwell | Tie (dispute in print, both directions) | N1, N12, N13, N14 | proved. Both were in the Oxford discussion (Culverwell's recollection, p. 78); no talk or private letter between them found |
+| Boltzmann - Burbury | Tie (exchange in print) | N12, N16, N18 | proved. No meeting found; Burbury's presence at Oxford not found |
+| Boltzmann - Bryan | Tie (conversations, visit) | Bryan, Nature 51 p. 31 | proved. This pair is not in the task or the chapter entry |
+| Boltzmann - Oxford BA meeting 1894 | act | Bryan p. 31; Culverwell pp. 78-79 | proved |
+| Boltzmann - Schuetz | Tie (assistant) | Nature 51 p. 415, "my old assistant" | proved. Ignaz Robert Schütz, 1868 (GND: 1867) to 1927, assistant 1891-94: see ch31-lives (SEC) |
+| Zermelo - Planck | Tie (assistant) | NDB 28 (2024) pp. 659-660; Ebbinghaus 2007 quoting Zermelo to Klein, 19 July 1897; MacTutor | H; no primary document opened. Neither Zermelo paper read here names Planck |
+| Zermelo - Boltzmann | Tie (dispute in print, both directions) | 57, 485; 57, 773; 59, 793; 60, 392 | proved. No private letter searched |
+| Boltzmann - Zermelo | Judgement in print (Boltzmann on Zermelo's proof, by name) | Wien. Ber. 106; reprint pp. 587, 594-595 | proved from the reprint |
+| Zermelo - Poincaré | Use of work | 1896a p. 485 | proved |
+| Poincaré - Helmholtz | Judgement in print (Poincaré on Helmholtz by name) | Compt. rend. 108 p. 550 | an answer was not searched |
+| Boltzmann - Gibbs | Use of work (a quotation) | 1896 p. 779 | proved |
+
+## 6. Measured findings
+
+None in these texts.
+
+## 7. Inputs from other persons
+
+| datum or theorem | user | citation as printed | opened |
+|---|---|---|---|
+| recurrence theorem | Zermelo 1896a | Acta Mathematica 13, pp. 1-270, theorem pp. 67-72 | yes, IMG |
+| note of 1889 | Zermelo 1896a p. 486 | Compt. rend. 108, pp. 550-552 | yes, IMG (pp. 550-553) |
+| lectures | Zermelo 1896a p. 486 | Poincaré, Vorles. über Thermodynamik, pp. 294-296 | no |
+| volume theorem (Liouville) | Zermelo 1896a p. 487 | Jacobi, Dynamik p. 93; Kirchhoff, Wärme pp. 142-144 | no |
+| probability by volume | Zermelo 1896b p. 795 | Poincaré, Acta p. 71 | yes, IMG |
+| entropy and probability | Boltzmann 1896 p. 779 | Gibbs, Trans. Conn. Acad. 3, p. 229 (1875) | no |
+| mechanical theory of irreversibility | Boltzmann 1896 p. 779 | Helmholtz, Berl. Ber. 17, p. 172 (1884); p. 34 (1882), as printed | no |
+| assumptions of the theorem | Bryan 1894 (N7) | Lorentz, Wiener Sitzungsberichte 1887, p. 115 | no |
+| curves without tangent | Boltzmann 1895 p. 415 | Dini 1892 § 126; Weierstrass, Crelle 79, p. 29 | no |
+
+## Flags and corrections
+
+1. Step 5 R14, MISQUOTE: "extremely improbable, but never absolutely impossible" is printed for the dice event A = 2n (Nature 51 p. 415), not for the summits of the H-curve. For H: "not mathematically impossible, but only very improbable" (p. 414).
+2. Step 5 row P6 (EVIDENCE.md, Boltzmann): the citation on p. 773 reads "76. p. 373. 1877", not "p. 378" (compared with the image).
+3. Step 5 R6: "Objections: ... Culverwell and Burbury": Burbury defended the theorem and did not object to it.
+4. Step 5 Poincaré R1: Theorem I says that SOME trajectories cross a region infinitely often. "Almost all" comes from the corollary (probability zero, pp. 71-72). "Return near to themselves" for almost all states needs one more step (countable base). Access is now IMG, not C.
+5. Step 5 Zermelo R1: too strong. Zermelo's conclusion is that no function increases for ALL initial states of any region, with bounded coordinates and velocities and forces that depend on position only. He grants exceptional states with lasting change (1896a p. 492).
+6. Step 5 R16, R17: confirmed. R16 addition: the time estimate covers velocity cells only. R15: content confirmed, but "Repeated in P11 § 1" is wrong; the fluctuation picture is in § 4 (pp. 395-396), where Schuetz is not named.
+7. Burbury's letter on p. 78 of Nature 51, recorded as not found, is found (issue of 22 November 1894, IMG). It states "condition A". The letter at pp. 175-176, which step 5 assigns to Burbury, is Burbury's.
+8. Chapter entry: "NO: Poincaré 1890" is out of date (IMG). "OCR (Boltzmann 1895 to 1897; Zermelo 1896)" is now IMG.
+9. Chapter entry: the exchange in Nature begins in vol. 50 (Culverwell, 25 October 1894).
+10. Chapter entry, main result 2: the texts of this task give the H-curve and the improbable start; they do not define "molecular-disordered" (Zermelo 1896b p. 800 cites Gastheorie p. 21; see task gastheory). The fluctuation universe (1895) is absent from the entry.
+11. Chapter entry, persons: add Bryan (brief). Larmor, FitzGerald and Watson also wrote in the exchange.
+12. New for the chapter: Poincaré's note of 1889 argued that entropy increase and Hamiltonian mechanics cannot both hold.
+13. Misprints: Boltzmann 1897 p. 395 "vermischter" (sense needs unmixed); p. 397 "l. c. p. 791" (is p. 793). Zermelo 1896a p. 490 prints Hamilton's equations with the signs exchanged.
+14. Boltzmann accepted Poincaré's theorem, not Zermelo's proof of it (Wien. Ber. 106, 1897; reprint p. 587). A sentence "Boltzmann accepted the theorem" must not imply that he accepted the proof.
+15. R16: in 1897 Boltzmann calls his number of 1896 a "numerische obere Grenze" (reprint p. 595). It is a count of cells times the time per cell, not a computed return time of a given gas state.
+
+## 8. Ledger entries
+
+### L31-R01
+- claim: Culverwell asked in Nature what the H-theorem proves.
+- class: quote
+- source: E. P. Culverwell, "Dr. Watson's Proof of Boltzmann's Theorem on Permanence of Distributions", Nature, vol. 50, 1894, p. 617; letter dated Trinity College, Dublin, October 12; issue of 25 October 1894; first printing.
+- type: D
+- quote: "Will some one say exactly what the H-theorem proves?"
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1894-10-25_50_1304 , PDF page index 4, IMG
+- limits: The letter is about Watson's book; Culverwell says that Boltzmann's own proof was not known to the writer.
+
+### L31-R02
+- claim: Burbury answered that the proof holds under condition A, which the reversed motion does not satisfy.
+- class: content of a paper
+- source: S. H. Burbury, "Boltzmann's Minimum Function", Nature, vol. 51, p. 78; dated November 12; issue of 22 November 1894; first printing.
+- type: D
+- quote: "The objection is wrong because in your reverse motion condition A is not fulfilled."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1894-11-22_51_1308 , PDF page index 5, IMG
+- limits: none.
+
+### L31-R03
+- claim: Boltzmann gave the idea of an equilibrium universe with fluctuations as the idea of his assistant Dr. Schuetz.
+- class: tie
+- source: Ludwig Boltzmann, "On Certain Questions of the Theory of Gases", Nature, vol. 51, p. 415; issue of 28 February 1895; first printing.
+- type: D
+- quote: "I will conclude this paper with an idea of my old assistant, Dr. Schuetz. We assume that the whole universe is, and rests for ever, in thermal equilibrium. [...] Assuming the universe great enough, the probability that such a small part of it as our world should be in its present state, is no longer small. If this assumption were correct, our world would return more and more to thermal equilibrium; but because the whole universe is so great, it might be probable that at some future time some other world might deviate as far from thermal equilibrium as our world does at present. Then the afore-mentioned H-curve would form a representation of what takes place in the universe. The summits of the curve would represent the worlds where visible motion and life exist."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-28_51_1322 , PDF page index 6, IMG
+- limits: "[...]" marks sentences left out. The letter gives no given name and no date for the assistant post.
+
+### L31-R04
+- claim: Boltzmann stated that the equations of motion alone cannot prove that H always decreases.
+- class: quote
+- source: the same letter, p. 414.
+- type: D
+- quote: "It can never be proved from the equations of motion alone, that the minimum function H must always decrease. It can only be deduced from the laws of probability, that if the initial state is not specially arranged for a certain purpose, but haphazard governs freely, the probability that H decreases is always greater than that it increases."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-28_51_1322 , PDF page index 5, IMG
+- limits: none.
+
+### L31-R05
+- claim: Boltzmann named condition A at later times as the weakest point of the demonstration.
+- class: quote
+- source: Ludwig Boltzmann, "On the Minimum Theorem in the Theory of Gases", Nature, vol. 52, p. 221; dated Vienna, June 20; issue of 4 July 1895; first printing.
+- type: D
+- quote: "The last remark made by Mr. Burbury points out, indeed, the weakest point of the demonstration of the H-theorem. If condition (A) is fulfilled at t=0, it is not a mechanical necessity that it should be fulfilled at all subsequent times."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-07-04_52_1340 , PDF page index 4, IMG
+- limits: In the same letter he argues that a large system with a long mean path keeps the condition; this is not a proof.
+
+### L31-R06
+- claim: Bryan reports that Boltzmann spoke at the British Association meeting at Oxford in 1894 and that Bryan had several conversations with him.
+- class: tie
+- source: G. H. Bryan, "Prof. Boltzmann and the Kinetic Theory of Gases", Nature, vol. 51, p. 31; dated Peterhouse, October 23; issue of 8 November 1894; first printing.
+- type: D
+- quote: "Having had several conversations with him, both during and after the British Association meeting, I gather that his views are not nearly so pessimistic as the opponents of the kinetic theory would wish to maintain."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1894-11-08_51_1306 , PDF page index 6, IMG
+- limits: The subject is the specific heats, not the H-theorem.
+
+### L31-R07
+- claim: Culverwell recalled Boltzmann's reply at Oxford: the theory was a piece of pure mathematics, and physicists must say how far it applies to gases.
+- class: act
+- source: E. P. Culverwell, "The Kinetic Theory of Gases", Nature, vol. 51, pp. 78-79; dated November 10; issue of 22 November 1894; first printing.
+- type: D
+- quote: "He said that the theory as it left his hands was a mathematical theorem, a piece of pure mathematics, and that it was for physicists to say how far it applied to gases"
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1894-11-22_51_1308 , PDF page indexes 5-6, IMG
+- limits: Written from memory ("As far as I recollect"); it corrects Bryan's account.
+
+### L31-R08
+- claim: Poincaré stated in 1889 that the increase of entropy and Hamiltonian least action cannot be reconciled.
+- class: content of a paper
+- source: H. Poincaré, "Sur les tentatives d'explication mécanique des principes de la Thermodynamique", Comptes rendus, vol. 108, no. 11, 1889, pp. 550-553; séance of 18 March 1889 (heading of the number, leaf 1); first printing.
+- type: D
+- quote: "Nous devons donc conclure que les deux principes de l'augmentation de l'entropie et de la moindre action (entendu au sens hamiltonien) sont inconciliables."
+- translation: "We must therefore conclude that the two principles, the increase of entropy and least action (in Hamilton's sense), are irreconcilable." (translation by the agent)
+- edition opened: https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1889-03-18_108_11 , leaf 10, IMG
+- limits: The note states one step ("il est aisé de s'assurer") without proof.
+
+### L31-R09
+- claim: Poincaré's Theorem I says that in a bounded region with invariant volume there are trajectories that cross any small region infinitely often.
+- class: content of a paper
+- source: H. Poincaré, "Sur le problème des trois corps et les équations de la dynamique", Acta Mathematica, vol. 13, 1890, p. 69; first printing.
+- type: D
+- quote: "Supposons que le point P reste à distance finie, et que le volume ∫dx₁ dx₂ dx₃ soit un invariant intégral; si l'on considère une région r₀ quelconque, quelque petite que soit cette région, il y aura des trajectoires qui la traverseront une infinité de fois."
+- translation: "Suppose that the point P stays at finite distance, and that the volume is an integral invariant; if one considers any region r0, however small, there will be trajectories that cross it an infinity of times." (translation by the agent)
+- edition opened: https://archive.org/details/actamathematica13upps , leaf 79, IMG
+- limits: The proof step with nested regions needs closed balls (agent's repair).
+
+### L31-R10
+- claim: Zermelo concluded that bounded systems of the mechanical theory have no irreversible processes for all initial states of any region.
+- class: content of a paper
+- source: E. Zermelo, "Ueber einen Satz der Dynamik und die mechanische Wärmetheorie", Annalen der Physik und Chemie, vol. 57, 1896, p. 490; dated Berlin, December 1895; first printing.
+- type: D
+- quote: "In einem System beliebig vieler materieller Punkte, deren Beschleunigungen nur von ihrer Lage im Raum abhängen, gibt es keine „irreversiblen" Vorgänge für alle Anfangszustände, die ein noch so kleines Gebiet von endlicher Ausdehnung erfüllen, falls sowohl die Coordinaten als die Geschwindigkeiten der Punkte endliche Grenzen niemals überschreiten."
+- translation: "In a system of any number of material points whose accelerations depend only on their position, there are no irreversible processes for all initial states that fill a region of finite extension, however small, if coordinates and velocities never pass finite limits." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_3 , leaf 93, IMG
+- limits: Exceptional initial states are not excluded (p. 492).
+
+### L31-R11
+- claim: Boltzmann accepted Poincaré's theorem and rejected its application to heat.
+- class: quote
+- source: Ludwig Boltzmann, "Entgegnung auf die wärmetheoretischen Betrachtungen des Hrn. E. Zermelo", Annalen der Physik und Chemie, vol. 57, 1896, p. 773; dated Wien, 20 March 1896; first printing.
+- type: D
+- quote: "Der von Hrn. Zermelo zu Anfang auseinander gesetzte Satz Poincaré's ist selbstverständlich richtig, aber dessen Anwendung auf die Wärmetheorie ist es nicht."
+- translation: "The theorem of Poincaré that Mr. Zermelo sets out at the start is of course correct, but its application to the theory of heat is not." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_4 , leaf 184, IMG
+- limits: In January 1897 he rejected Zermelo's proof of the theorem (L31-R21).
+
+### L31-R12
+- claim: Boltzmann stated in 1896 that he had already stressed that the second law is only a probability theorem.
+- class: quote
+- source: the same paper, p. 773.
+- type: D
+- quote: "An derselben Stelle habe ich auch betont, dass der zweite Hauptsatz vom moleculartheoretischen Standpunkte ein blosser Wahrscheinlichkeitssatz ist."
+- translation: "At the same place I also stressed that from the standpoint of molecular theory the second law is merely a theorem of probability." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_4 , leaf 184, IMG
+- limits: The papers of 1877 and 1878 in the footnote were not opened in this stage.
+
+### L31-R13
+- claim: Zermelo answered that the printed recurrence number concerns one exact state, and that a physical state can return much sooner.
+- class: content of a paper
+- source: E. Zermelo, "Ueber mechanische Erklärungen irreversibler Vorgänge", Annalen der Physik und Chemie, vol. 59, 1896, p. 794; dated Berlin, 15 September 1896; first printing.
+- type: D
+- quote: "Nur seine numerische Abschätzung (p. 782—784), der er einen einzelnen exceptionellen Anfangszustand, eine ganz bestimmte Combination der Molecüle zu Grunde legt, kann ich hier nicht für maassgebend halten; handelt es sich doch in der Praxis immer nur um den „physikalischen Zustand“, der durch sehr viel verschiedene Combinationen verwirklicht werden und darum auch sehr viel früher wiederkehren kann."
+- translation: "Only his numerical estimate (pp. 782-784), which he bases on one single exceptional initial state, one quite definite combination of the molecules, I cannot regard here as decisive; in practice it is always only a matter of the physical state, which is realised by very many different combinations and can therefore also return very much sooner." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_59_4 , leaf 123, IMG
+- limits: none.
+
+### L31-R14
+- claim: Boltzmann explained the second law by the unprovable assumption A of a very improbable state of the universe.
+- class: quote
+- source: Ludwig Boltzmann, "Zu Hrn. Zermelo's Abhandlung „Ueber die mechanische Erklärung irreversibler Vorgänge"", Annalen der Physik und Chemie, vol. 60, 1897, p. 392; dated Wien, 16 December 1896; first printing.
+- type: D
+- quote: "Der 2. Hauptsatz wird mechanisch durch die natürlich unbeweisbare Annahme A erklärt, dass das Universum, wenn man es als mechanisches System auffasst, oder wenigstens ein sehr ausgedehnter, uns umgebender Theil desselben von einem sehr unwahrscheinlichen Zustande ausging und sich noch in einem solchen befindet."
+- translation: "The second law is explained mechanically by the assumption A, which of course cannot be proved, that the universe, taken as a mechanical system, or at least a very extended part of it around us, started from a very improbable state and is still in one." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1897_60_2 , leaf 201, IMG
+- limits: none.
+
+### L31-R15
+- claim: Boltzmann called the fluctuation picture the only way to think the second law without a one-way change of the whole universe.
+- class: quote
+- source: the same paper, p. 396.
+- type: D
+- quote: "Diese Methode scheint mir die einzige, wonach man den 2. Hauptsatz, den Wärmetod jeder Einzelwelt ohne eine einseitige Aenderung des ganzen Universums von einem bestimmten Anfangs- gegen einen schliesslichen Endzustand denken kann."
+- translation: "This method seems to me the only one by which one can think the second law, the heat death of each single world, without a one-sided change of the whole universe from a definite first state toward a final state." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1897_60_2 , leaf 205, IMG
+- limits: Schuetz is not named in this paper.
+
+### L31-R16
+- claim: A secondary biography says that Zermelo was assistant to Planck in Berlin after the doctorate of 1894.
+- class: tie
+- source: J. J. O'Connor and E. F. Robertson, "Ernst Friedrich Ferdinand Zermelo", MacTutor History of Mathematics.
+- type: H
+- quote: "After the award of his doctorate, Zermelo remained at the University of Berlin where he was appointed assistant to Planck who held the chair of theoretical physics there."
+- translation: original in English.
+- edition opened: https://mathshistory.st-andrews.ac.uk/Biographies/Zermelo/ , SEC
+- limits: No primary document opened. The better source is Neue Deutsche Biographie 28 (2024), pp. 659-660 (L31-P21, L31-V12); use that one. [Corrected at integration, 2026-12-22.]
+
+### L31-R17
+- claim: Boltzmann and Culverwell disputed by name in Nature in 1895.
+- class: tie
+- source: Boltzmann, Nature, vol. 51, p. 415 (issue of 28 February 1895); E. P. Culverwell, "Professor Boltzmann's Letter on the Kinetic Theory of Gases", vol. 51, p. 581 (dated Dublin, March 6; issue of 18 April 1895).
+- type: D
+- quote: Boltzmann: "Mr. Culverwell is also wrong". Culverwell: "it is a little hard that Dr. Boltzmann should represent me as endeavouring to disprove his theorem when I expressly stated that while I did not know his proof, I supposed that it was all right."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-28_51_1322 , PDF page index 6; https://archive.org/details/sim_nature-uk_1895-04-18_51_1329 , PDF page index 4, IMG
+- limits: Boltzmann answers on the same page 581 (dated Paris, April 6). No private letter found.
+
+### L31-R18
+- claim: Boltzmann and Burbury answered each other by name in Nature in 1895.
+- class: tie
+- source: Boltzmann, Nature, vol. 51, p. 415; S. H. Burbury, "Boltzmann's Minimum Function", vol. 52, p. 104 (issue of 30 May 1895); Boltzmann, vol. 52, p. 221 (dated Vienna, June 20).
+- type: D
+- quote: Boltzmann, p. 415: "Hence Mr. Burbury is wrong, if he concedes that H increases in as many cases as it decreases". Burbury, p. 104: "or, as Herr Boltzmann would have us say, is more likely to be negative than positive." Boltzmann, p. 221: "The last remark made by Mr. Burbury points out, indeed, the weakest point of the demonstration of the H-theorem."
+- translation: original in English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-05-30_52_1335 , PDF page index 7; the other two items as in L31-R03 and L31-R05, IMG
+- limits: No meeting found.
+
+### L31-R19
+- claim: Zermelo and Boltzmann answered each other by name in four papers of 1896 and 1897.
+- class: tie
+- source: Annalen der Physik und Chemie, vol. 57, p. 773 (Boltzmann) and vol. 59, p. 793 (Zermelo), titles of the two replies.
+- type: D
+- quote: "Entgegnung auf die wärmetheoretischen Betrachtungen des Hrn. E. Zermelo" (Boltzmann); "Ueber mechanische Erklärungen irreversibler Vorgänge. Eine Antwort auf Hrn. Boltzmann's „Entgegnung“" (Zermelo).
+- translation: "Reply to the considerations on the theory of heat of Mr. E. Zermelo"; "On mechanical explanations of irreversible processes. An answer to Mr. Boltzmann's 'Reply'" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_4 , leaf 184; https://archive.org/details/sim_annalen-der-physik_1896_59_4 , leaf 122, IMG
+- limits: No private letter searched.
+
+### L31-R20
+- claim: Boltzmann built the H-curve on draws from an urn and stated that it cannot have a property for increasing abscissae that it lacks for decreasing ones.
+- class: quote
+- source: Ludwig Boltzmann, "Ueber die sogenannte H-Curve", Mathematische Annalen, vol. 50, 1898, p. 329; dated Wien, Weihnachten 1897; first printing.
+- type: D
+- quote: "Es kann nicht möglich sein zu beweisen, dass sie eine Eigenschaft für wachsende Abscissen, nicht aber eben so gut für abnehmende besitze."
+- translation: "It cannot be possible to prove that it has a property for increasing abscissae but not just as well for decreasing ones." (translation by the agent)
+- edition opened: https://archive.org/details/sim_mathematische-annalen_1898_50 , leaf 332, IMG
+- limits: The model is a lottery with chance put in, not a gas.
+
+### L31-R21
+- claim: Boltzmann held that Poincaré's theorem is correct and that he had not agreed to Zermelo's proof of it.
+- class: quote
+- source: Ludwig Boltzmann, "Über einen mechanischen Satz Poincaré's", Wien. Ber. 106, 1897, pp. 12-20; read in Wissenschaftliche Abhandlungen, vol. III, p. 587.
+- type: D
+- quote: "Natürlich habe ich damit keineswegs dem von Hrn. Zermelo am zitierten Orte gegebenen Beweise des Poincaréschen Satzes zugestimmt."
+- translation: "Of course I have by no means thereby agreed to the proof of Poincaré's theorem that Mr. Zermelo gives at the place cited." (translation by the agent)
+- edition opened: https://archive.org/details/wissenschaftliche-abhandlungen , PDF page index 606, IMG
+- limits: Later witness (1909) with modernised spelling; first printing not opened.
+
+## 9. Episode proposals
+
+1. Oxford and the letters. Situation: discussion of Bryan's report on thermodynamics at the British Association, Oxford, 1894, with Boltzmann present (Bryan, Nature 51 p. 31); on 25 October Culverwell asks what the H-theorem proves (vol. 50 p. 617). Work: Burbury's condition A (vol. 51 p. 78), Boltzmann's H-curve and dice model (pp. 413-415). Consequence: 4 July 1895, Boltzmann names condition A as the weakest point (vol. 52 p. 221). The documents do not say that the Oxford talk caused Culverwell's letter.
+2. Recurrence. Situation: Zermelo, Berlin, December 1895, writes the theorem for the Annalen. Work: recurrence proof (57, pp. 485-494), Boltzmann's answer and estimate (57, pp. 773-784). Consequence: Zermelo, 15 September 1896 (59, pp. 793-801).
+3. The past of the world. Situation: Zermelo's second paper. Work: assumption A, the two pictures of the universe (60, pp. 392-398, dated 16 December 1896). Consequence: not established here; a later paper of Zermelo was not searched.
+Prologue for 2: Poincaré's note of 18 March 1889 and the theorem in Acta 13 (pp. 67-72).
+
+## 10. Not found, not legible, open
+
+- Acta Mathematica 13: only pp. 52, 54, 55, 57 and 67-74 were read. The task asked for the theorem, its proof and what it needs.
+- Wissenschaftliche Abhandlungen, vol. III (reprint): opened for p. VII of the contents and no. 121; nos. 112, 114, 119, 120 located, not compared with the first printings; nos. 113, 117, 118, 123, 125, 126 not opened.
+- Wien. Ber. 106, pp. 12-20, first printing: not found. archive.org advancedsearch, queries "title:(Sitzungsberichte) AND volume:106" (10 items), "title:(Sitzungsberichte mathematisch-naturwissenschaftliche Classe)" and two queries with the dates 1897-1898. The two scans opened (sitzungsberichte106kais, sitzungsbericht395klasgoog) hold the session record, not the paper. The other items of the list were not opened.
+- Boltzmann's papers of 1877, 1878 and the lecture of 1886: not opened (chapter 28 covers 1877).
+- Watson's book, Culverwell's Phil. Mag. 1890 paper, Lorentz 1887, Gibbs p. 229, Helmholtz Berl. Ber.: not opened.
+- Ehrenfest 1907 (year from the task file) and Kac: not opened.
+- No private letter between any pair was searched or found.
+- Schuetz: Ignaz Robert Schütz; dates and post are in ch31-lives. [Corrected at integration, 2026-12-22.]
+- Zermelo - Planck: no primary document opened; reference work NDB 28 (2024), pp. 659-660 (L31-P21).
+- Nature: the later letters on the virial theorem (52, 568) and Basevi (52, 221) were not read; the Schuster letter (51, 293) is OCR only.
+- Sites: no site refused a request. One image of Acta (leaf 75) came back damaged at first and was loaded again.
+
+## Check scripts (code/ch31/step6-checks/recurrence/), each prints PASS
+
+- urn.py: Ehrenfest urn, exact fractions.
+- hcurve.py: Boltzmann's lottery H-curve: window and run counts, slope of the quasi-tangent.
+- recur_estimate.py: Boltzmann's recurrence estimate of 1896.
+- dice_pcurve.py: the dice model of 1895 and the insurance example of 1897.
+
+## REPORT 35.3 Boltzmann's Lectures on Gas Theory, 1896 and 1898 (file ch31-gastheory.md)
+
+STATUS: COMPLETE
+
+# Chapter 31, task gastheory: Boltzmann, Vorlesungen über Gastheorie (1896, 1898)
+
+Result ids: D:Boltzmann:R18, R19, R20, R21. Access marks: IMG, OCR, REC, SEC, NO. Translations are by the agent. Assembled from `parts-gastheory/`.
+
+## 1. Summary for the main agent
+
+**R18 (Part I, § 3, pp. 20-23, 45).** The count of collisions Z = Φ F1 dω1 is "eine besondere Annahme" (p. 20). "Molekular-ungeordnet" is defined by the validity of that formula and of two analogues (p. 21). Order passes into disorder "höchst wahrscheinlich" (p. 21). That disorder lasts cannot be proved (p. 22); it is assumed expressly (p. 23). It is a limiting case (p. 45).
+
+**R19 (§§ 3-8, pp. 15-61).** H = ∫ f lf dω + ∫ F lF dω. The proof (§ 5, pp. 32-38) is printed in H. A. Lorentz's form: the product form enters at eqs. 18, 19 (direct) and 22-24 (inverse collisions); symmetrising gives dH/dt ≤ 0 (eq. 33). Also assumed: hard spheres, no forces, mirror walls, spatial uniformity. § 6 answers Loschmidt: the reversed state is not molecular-disordered. § 8: "Der zweite Hauptsatz erweist sich sonach als ein Wahrscheinlichkeitssatz." (p. 60). Proved: the decrease of H for a solution under the hypothesis. Not proved: that the hypothesis holds for a mechanical system. Modern: Lanford (1975) proved the Boltzmann equation for hard spheres for a short time in a limit (labelled outside knowledge; not opened).
+
+**R20 (Part II, §§ 87-93, pp. 251-265).** General thermodynamics holds to exceptionless irreversibility (p. 256). Atomism allows two pictures: a universe in equilibrium with local "Einzelwelten", or a very improbable initial state (pp. 257-258). Boltzmann calls these speculations.
+
+**R21.** Van der Waals to order b²/v² (5/8), specific heats κ = 1 + 2/(μ + λ), dissociation, H for compound molecules. New for the chapter: uniqueness of equilibrium for compound molecules is not proved in full generality (p. 218); the specific-heat question is "noch lange nicht erledigt" (p. 130); a defence of the molecular picture even for a doubter of molecules (p. 212).
+
+**Prefaces.** September 1895: gas theory is "aus der Mode" in Germany. August 1898: attacks and a "feindselige Stimmung". This is Boltzmann's own judgement. It does not show that he was isolated.
+
+**Flags** (against the usual statement, the step 5 rows, the chapter entry)
+1. Step 5 R18: "höchst wahrscheinlich" is said of the passage from order to disorder, not of persistence.
+2. Step 5 R18: "circular" is too strong. It is the name of the hypothesis.
+3. Step 5 R18: the Burbury footnote also claims an earlier statement by Boltzmann (June 1878).
+4. The 1896 proof form is Lorentz's (p. 32).
+5. Part II is dated 1898 on its title page; archive.org says 1896.
+6. Printed slip, p. 253 (§ 88): "unwahrscheinlich" where the sense needs "wahrscheinlich".
+7. Printed slip, p. 58: "T" for "dT" in the mixture formula for dQ.
+8. Chapter entry "Gastheorie I pp. 20 to 43 (OCR)": now IMG through p. 61.
+9. Chapter entry: Lorentz, Loschmidt are not in its persons list; Planck is judged in § 6 (pp. 44-45).
+10. Schuetz is not named in §§ 87-90.
+11. Chapter 24 cites the p. 34 footnote on the letter H as OCR only; it is now IMG (leaf 48).
+
+## 2. Heads of the books
+
+| | Part I | Part II |
+| --- | --- | --- |
+| title | Vorlesungen über Gastheorie. I. Theil: Theorie der Gase mit einatomigen Molekülen, deren Dimensionen gegen die mittlere Weglänge verschwinden | II. Theil: Theorie van der Waals'; Gase mit zusammengesetzten Molekülen; Gasdissociation; Schlussbemerkungen |
+| publisher | Leipzig, J. A. Barth (Arthur Meiner); printer Metzger & Wittig | Leipzig, J. A. Barth |
+| year (title page) | 1896 | 1898 |
+| preface | pp. v-vi (leaves 9-10), "Wien, im September 1895" | pp. v-vi (leaves 9-10), "Volosca, Villa Irenea, im August 1898" |
+| date of issue | not found | not found |
+| pages read | §§ 1-8, pp. 1-61, and the preface | preface, contents, §§ 87-93, and the pages named in R21 |
+| scan | https://archive.org/details/vorlesungenber01bolt | https://archive.org/details/vorlesungenber02bolt |
+| page to leaf | p + 12 (p ≤ 21), p + 14 (p ≥ 22); tested p. 20 = leaf 32, p. 42 = leaf 56 | p + 18 from p. 64 on (p. 64 = leaf 82, p. 256 = leaf 274); p + 16 at p. 3 = leaf 19; the change point was not located |
+
+The form of Part I is a book, so there is no date read and no dateline for a paper.
+
+## 3. Symbol table (Part I unless said)
+
+| symbol | meaning | unit | first use | earlier chapters |
+| --- | --- | --- | --- | --- |
+| m, m1 | masses of the two kinds of molecule | mass | § 3, p. 15 ff. | one gas in ch. 24 (1872 text) |
+| f(ξ,η,ζ,t) dω; F(..) dω1 | molecules per unit volume with velocity in the element | dω f: 1/volume | eqs. 9, 12 (§ 3) | 1872: f(x,t) dx with x the vis viva |
+| σ; s, s1 | sum of radii; diameters | length | § 3 | |
+| g, ϑ, dλ | relative speed; angle to line of centres; solid-angle element | speed; -; - | § 3, p. 18 ff. | |
+| Φ, Z_Φ | swept volume; number of molecules in it | volume; - | eqs. 16, 17, p. 20 | |
+| dν, dn | numbers of collisions in dt | per volume | eqs. 18, 19, p. 23 | dn in 1872 |
+| l | natural logarithm | - | p. 32 | log |
+| H | ∫ f lf dω + ∫ F lF dω | 1/volume | eq. 28, p. 33 | E (1872); Ω with opposite sign (1877) |
+| n_i ω, Z | molecules in cell i; number of complexions | - | § 6, eq. 35, p. 40 ff. | |
+| h, R, M, T, ρ | constants of the Maxwell state, gas constant, mass ratio, temperature, density | as printed | §§ 7-8 | |
+| β, κ | ratio of heat to internal and to translational energy; c_p/c_v | - | § 8; Part II § 43 | κ: ch. 28 § 28.7 |
+| μ, ε, λ (Part II) | number of momentoids; potential-energy share; number of internal position variables | - | §§ 33-45 | |
+| b, a (Part II) | van der Waals volume and cohesion constants | as printed | Part II § 1 ff. | ch. 25 |
+
+## 4. Page map
+
+Part I, §§ 1-8 (map by section; the equations and the checks are in section 5).
+
+| § | pages | content | assumptions and checks |
+| --- | --- | --- | --- |
+| 1 | 1-8 | introduction: energetics, atomism as mechanical analogy, aim | none |
+| 2 | 9-14 | pressure from momentum, p = (1/3) n m c̄²; rms speeds at 0 °C | printed 461, 492, 1844 m/s; recomputed 461, 493, 1838 to 1845 |
+| 3 | 15-23 | two kinds of hard sphere; collision count; molecular disorder | uniformity (p. 17); disorder (p. 23) |
+| 4 | 24-31 | inverse collisions; dω'dω1' = dωdω1; kinetic equations 25, 26; eq. 27 | disorder used again (p. 29); checked |
+| 5 | 32-38 | H and the minimum theorem, eqs. 28-33 | checked on a discrete model |
+| 6 | 38-47 | probability meaning; Loschmidt; H-curve; Planck; finite n | urn 184756 and Stirling checked |
+| 7 | 47-53 | Maxwell law and means, eqs. 39-49; Bryan's device (p. 52) | isotropy assumed, proof deferred to § 18; eqs. 39, 44-46, 49 checked |
+| 8 | 54-61 | specific heats, entropy, H as probability | eq. 54 γv = 3R(1+β)/(2μ); 55 γp = R[3(1+β)+2]/(2μ); 55a γp − γv = R/μ; 56 κ = 1 + 2/(3(1+β)); 57 β = 2/(3(κ−1)) − 1 (p. 57); eq. 58 entropy (p. 58); H = n(la − 3/2); checked; p. 58 slip |
+
+Part II: plan of the volume and pages in section 5, R21 and R20.
+
+## 5. Chain of each result id
+
+### R18. "molekular-ungeordnet" (Gastheorie I, § 3, pp. 20-23, 45)
+
+All quotes in this section are IMG (compared with the page image, word for word). Item `vorlesungenber01bolt`. Translations are by the agent. Line-end hyphens are joined; the compound hyphen of "molekular-ungeordnet" is kept as printed inside lines (seen mid-line on p. 21 and p. 22).
+
+#### The steps to the definition
+
+1. **The formula that carries the assumption, p. 20.** The number of `m1` molecules with velocity in `dω1` in a moving volume `Φ` is set equal to the mean density times the volume:
+   - (16) `Φ = f dω σ² g cos ϑ dλ dt` (volume swept, summed over all `m` molecules of the chosen kind),
+   - (17) `Z_Φ = Φ F1 dω1`.
+2. **The statement that (17) is an assumption, p. 20.** "In dieser Formel liegt, wie namentlich Burbury¹) klar hervorhebt, eine besondere Annahme." (In this formula there lies, as Burbury in particular clearly brings out, a special assumption.)
+   - Footnote 1, whole: "¹) Nature, Bd. 51. S. 78. 22. November 1894. Vgl. übrigens schon Boltzmann, Weitere Bemerkungen über Wärmetheorie. Wiener Sitzungsberichte Bd. 78. Juni 1878, drittletzte und vorletzte Seite." (Cf. moreover already Boltzmann, ... June 1878, third-last and second-last page.)
+   - So the credit to Burbury is for bringing it out clearly. The same footnote claims an earlier statement by Boltzmann himself (1878). The step 5 row "credit to Burbury" is incomplete. The 1878 paper: NO (not opened).
+3. **Two levels of order, pp. 20-21.** "Vom Standpunkte der Mechanik ist natürlich jede Anordnung der Moleküle im Gefässe möglich" (From the standpoint of mechanics every arrangement of the molecules in the vessel is of course possible). A state in which some finite part of the gas behaves differently from another is **molar-geordnet** (p. 20). p. 20-21: "Die Formeln 14 und 14a sind also der Ausdruck dafür, dass eine Vertheilung molar-ungeordnet ist." (Formulas 14 and 14a are thus the expression of the fact that a distribution is molar-disordered.)
+4. **Molecular order, p. 21.** "Wenn die Anordnung der Moleküle auch keine Regelmässigkeiten aufweist, die von einem endlichen Raume zu einem anderen endlichen wechseln, wenn dieselbe also molar-ungeordnet ist, so können trotzdem bestimmte Gruppen von je zwei Nachbarmolekülen, (oder Gruppen, die, ohne endlich ausgedehnt zu sein, etwas mehr Moleküle umfassen), bestimmte Regelmässigkeiten zeigen. Eine Vertheilung, welche Regelmässigkeiten dieser Art zeigt, wollen wir eine molekular-geordnete nennen."
+   (Even if the arrangement shows no regularities that change from one finite space to another, that is, if it is molar-disordered, certain groups of two neighbouring molecules each, or groups that include a few more molecules without being of finite extent, can still show definite regularities. A distribution that shows regularities of this kind we shall call molecular-ordered.)
+5. **Two examples of molecular order, p. 21.** "wenn jedes Molekül auf das von ihm am wenigsten entfernte central zuflöge, oder wenn jedes Molekül, dessen Geschwindigkeit unter einer gewissen Grenze liegt, noch 10 auffallend langsame Moleküle zu unmittelbaren Nachbarn hätte." (if each molecule flew head-on towards its nearest neighbour, or if each molecule slower than a certain limit had 10 further conspicuously slow molecules as immediate neighbours.) If such groups are spread evenly over the vessel, "so wäre die Vertheilung trotzdem molar-ungeordnet. Es gälten dann die Formel 14 und 14a noch immer für einzelne Moleküle, nicht aber die Formel 17, da die Nachbarschaft des Moleküls m von Einfluss auf die Wahrscheinlichkeit wäre, dass das Molekül m1 im Raume Φ liegt." (the distribution would still be molar-disordered. Formulas 14 and 14a would then still hold for single molecules, but not formula 17, because the neighbourhood of molecule m would influence the probability that molecule m1 lies in the space Φ.)
+6. **The definition, p. 21, word for word.** "Die Anwesenheit des Moleküls m1 im Raume Φ kann dann bei der Wahrscheinlichkeitsberechnung nicht als ein von der Nachbarschaft des Moleküls m unabhängiges Ereigniss betrachtet werden. Die Gültigkeit der Formel 17 und der beiden analogen für die Zusammenstösse der Moleküle m untereinander, sowie der Moleküle m1 untereinander kann daher als Definition des Ausdruckes betrachtet werden: die Zustandsvertheilung ist molekular-ungeordnet."
+   (The presence of molecule m1 in the space Φ then cannot be regarded, in the calculation of probability, as an event independent of the neighbourhood of molecule m. The validity of formula 17 and of the two analogous ones for the collisions of the m molecules among themselves and of the m1 molecules among themselves can therefore be regarded as the definition of the expression: the distribution of states is molecular-disordered.)
+   Label: **definition**.
+
+#### What Boltzmann claims about persistence
+
+7. **Order passes into disorder, p. 21 (a claim of high probability, with no proof).** "Sobald in einem Gase die mittlere Weglänge gross im Vergleiche mit der mittleren Distanz zweier nächster Moleküle ist, werden in kurzer Zeit ganz andere Moleküle als früher einander nahe sein. Es wird daher eine molekular-geordnete, aber molar-ungeordnete Vertheilung höchst wahrscheinlich in kurzer Zeit auch in eine molekular-ungeordnete übergehen."
+   (As soon as the mean free path in a gas is large compared with the mean distance of two nearest molecules, quite other molecules than before will in a short time be near one another. A molecular-ordered but molar-disordered distribution will therefore very probably also pass in a short time into a molecular-disordered one.)
+   **Correction of step 5:** "höchst wahrscheinlich" is said of the passage from ordered to disordered. It is not said of the persistence of disorder. Persistence is an explicit assumption (item 9).
+8. **Deliberate preparation defeats it, p. 22.** "Wenn wir aber nach Vorausberechnung der Bahn jedes einzelnen Moleküls die Anfangsgruppirung passend wählen, also die Wahrscheinlichkeitsgesetze absichtlich stören, so können wir natürlich lang andauernde Regelmässigkeiten bewirken oder eine fast molekular-ungeordnete Vertheilung so construiren, dass sie nach einiger Zeit molekular-geordnet wird." (But if we compute each path in advance and choose the initial grouping to suit, that is, deliberately disturb the laws of probability, we can of course produce long-lasting regularities, or construct an almost molecular-disordered distribution that becomes molecular-ordered after some time.) Then: "Auch Kirchhoff¹) steckt die Annahme, dass der Zustand molekular-ungeordnet sei, schon in die Definition des Wahrscheinlichkeitsbegriffs." (Kirchhoff too puts the assumption that the state is molecular-disordered into the definition of the concept of probability.) Footnote: "Vorlesungen über Wärmetheorie, 14. Vorles. § 2. S. 145. Z. 5." The page was opened by the planck task (pp. 145-148, IMG; see ch31-planck).
+9. **Not provable, pp. 22-23.** "Denn man kann nicht beweisen, dass die Vertheilung auch immer molekular ungeordnet bleiben wird. In der That würde, wenn der Maxwell'sche Zustand aus irgend einem anderen entstanden ist, die exacte Umkehrung des ersteren nach genügend langer Zeit wieder den anderen liefern (vgl. 2. Hälfte des § 6). Es könnte also anfangs mit beliebiger Annäherung der Maxwell'sche Zustand bestehen und endlich in einen ganz anderen übergehen."
+   (For one cannot prove that the distribution will also always remain molecular-disordered. In fact, if the Maxwell state has arisen from some other one, the exact reversal of the former would after a long enough time yield the other one again. The Maxwell state could therefore exist at first with any degree of approximation and finally pass into a quite different one.)
+   p. 23: "Wir wollen nun ausdrücklich die Annahme machen, dass die Bewegung molar- und molekular-ungeordnet ist und auch in aller Folgezeit bleibt." (We now expressly make the assumption that the motion is molar- and molecular-disordered and also remains so for all following time.)
+10. **The scope of the assumption, p. 22.** "Dass es zur Exactheit des Beweises erforderlich ist, diese Annahme ausdrücklich vorauszuschicken, wurde zuerst bei Discussion des Beweises meines sogenannten H-Theorems oder Minimumtheorems bemerkt. Es wäre aber ein grosser Irrthum, zu glauben, dass diese Annahme nur zum Beweise dieses Theorems erforderlich ist." (That exactness of the proof requires stating this assumption expressly was first noticed in the discussion of the proof of my so-called H-theorem or minimum theorem. It would be a great error to believe that this assumption is required only for the proof of this theorem.) He names friction and heat conduction, and the proof that the Maxwell law persists. pp. 22-23: "Es ist nicht etwa als ein Gebrechen aufzufassen, dass gerade das Minimumtheorem an die Voraussetzung der molekularen Ungeordnetheit gebunden ist, sondern eher als ein Vorzug, dass gerade dieses Theorem die Ideen so geklärt hat, dass man die Nothwendigkeit dieser Voraussetzung erkannte."
+11. **A limiting concept, p. 45, footnote (belongs to the § 6 text).** "Die Unmöglichkeit des Falles 3 kann auch durch das Minimumtheorem nicht erwiesen werden und lässt sich wahrscheinlich ohne gewisse Einschränkungen überhaupt nicht beweisen. Selbstverständlich ist der Begriff „molekular-ungeordnet“ nur ein Grenzfall, dem sich eine ursprünglich molekular-geordnete Bewegung theoretisch erst nach unendlich langer Zeit, praktisch aber sehr rasch nähert."
+   (The impossibility of case 3 [stationary, molecular-ordered distributions] cannot be proved by the minimum theorem either, and probably cannot be proved at all without certain restrictions. Of course the concept "molecular-disordered" is only a limiting case, which an originally molecular-ordered motion approaches theoretically only after infinitely long time, but practically very quickly.)
+
+#### Is the definition circular? (judgement of the agent)
+
+- As printed, the defining criterion is the validity of (17) and its two analogues. A definition cannot be a proof of (17); Boltzmann does not offer it as one. He calls (17) "eine besondere Annahme" and assumes it for all time (p. 23).
+- The text also gives content that does not use (17): no regularities in groups of neighbouring molecules; independence of the two presences; two counter-examples (p. 21).
+- What is missing is a criterion on the initial mechanical state that guarantees (17) at later times. Boltzmann says that this cannot be proved (p. 22).
+- So the precise statement for the chapter is: "molecular disorder" is the name of the hypothesis under which the theorem holds. "Circular" (step 5 row) is too strong unless someone claims that disorder is shown independently and then yields (17).
+- Do not write "molecular chaos" without saying that it is a later English rendering. The German is "molekular-ungeordnet".
+
+### R19. The Minimum Theorem in the book (Gastheorie I, §§ 3 to 6, pp. 15-46)
+
+Item `vorlesungenber01bolt`. Page rule: leaf = p + 12 for p <= 21, leaf = p + 14 for p >= 22 (p. 20 = leaf 32; p. 42 = leaf 56; checked on images). All quotes and equations IMG. Translations by the agent. Script: `code/ch31/step6-checks/gastheory/check_r19.py` (PASS).
+
+#### Setting and notation (§ 3, pp. 15-18; § 4, pp. 24-30)
+
+- Section head, p. 15: "Die Moleküle sind elastische Kugeln. Aeussere Kräfte und sichtbare Massenbewegungen fehlen."
+- Two species, masses m and m1. `f(ξ,η,ζ,t) dω` (eq. 9) and `F(ξ1,η1,ζ1,t) dω1` (eq. 12) are numbers of molecules per unit volume with velocity in `dω = dξ dη dζ`.
+- p. 17: no external forces; walls "vollkommen glatt und elastisch". **Spatial uniformity is an assumption**: if the velocity distribution is on average the same at all places at the start, "so wird dies auch für alle folgenden Zeiten gelten. Wir nehmen dies an" (p. 17).
+- σ = sum of the two radii; g = relative speed; ϑ = angle between relative velocity and line of centres (acute); dλ = element of the unit sphere; s, s1 = diameters. Primes: values after the collision.
+- p. 27: `dω' dω1' = dω dω1` (from the symmetry of the collision figure; also by the functional determinant; cites Wien. Sitzungsber. 94, S. 625, 1886, and Stankevitsch, Wied. Ann. 29, S. 153, 1886).
+
+#### Where the assumption enters, line by line
+
+1. **p. 23, the sentence:** "Wir wollen nun ausdrücklich die Annahme machen, dass die Bewegung molar- und molekular-ungeordnet ist und auch in aller Folgezeit bleibt. Es gilt dann die Formel 17 und wir erhalten:"
+   `18) dν = Z_Φ = Φ F1 dω1 = f dω F1 dω1 σ² g cos ϑ dλ dt.` **Assumption used here (direct collisions).** The like-molecule analogue: `19) dn = f f1 dω dω1 s² g cos ϑ dλ dt`.
+2. **p. 29, inverse collisions** ("entgegengesetzte Art"): `22) dν' = f' F1' dω' dω1' σ² g cos ϑ dλ dt`, then with `dω'dω1' = dω dω1`: `23) dν' = f' F1' dω dω1 σ² g cos ϑ dλ dt`. **Assumption used here again**, for the molecules that enter the inverse collisions; the text says "ganz analog der Formel 18". `24) dn' = f' f1' dω dω1 s² g cos ϑ dλ dt`.
+
+#### The kinetic equations (pp. 30-31)
+
+`∂f/∂t · dt dω = ∫dν' − ∫dν + ∫dn' − ∫dn`, hence
+
+- `25) ∂f/∂t = ∫(f'F1' − fF1) σ² g cos ϑ dω1 dλ + ∫(f'f1' − ff1) s² g cos ϑ dω1 dλ`
+- `26) ∂F1/∂t = ∫(f'F1' − fF1) σ² g cos ϑ dω dλ + ∫(F'F1' − FF1) s1² g cos ϑ dω dλ`
+- p. 31, `27) ff1 = f'f1',  FF1 = F'F1',  fF1 = f'F1'` is **sufficient** for a stationary state. p. 32: necessity "ist noch nicht der Beweis geliefert"; the H-theorem supplies it.
+
+#### The proof (§ 5, pp. 32-38)
+
+- p. 32, origin and credit: the proof "eine, wie mir scheint, nicht uninteressante Beziehung zum Entropieprincipe hat, so will ich ihn hier in der Form, die ihm durch H. A. Lorentz gegeben wurde, wiedergeben." **The form of the proof printed in 1896 is Lorentz's.** `l` denotes the natural logarithm.
+- **Definition** (p. 33): `28) H = ∫ f·lf·dω + ∫ F1·lF1·dω1` (per unit volume; H is introduced on p. 32 as the sum of lf over all molecules).
+- **Step 1** (pp. 33-35), change of lf and lF at fixed numbers: gives `∫(∂f/∂t) dt dω + ∫(∂F1/∂t) dt dω1`, the change of the total number of molecules per unit volume, zero, "da weder die Grösse des Gefässes, noch die gleichmässige Vertheilung der Moleküle in demselben eine Veränderung erfahren soll" (p. 35). Uses uniformity and fixed volume.
+- **Step 2** (pp. 35-36): each direct m–m1 collision removes one molecule each from dω and dω1 and adds one to dω' and dω1'. So H changes by `(lf' + lF1' − lf − lF1) dν`, and over all of them
+  `31a) d1H = dt ∫(lf' + lF1' − lf − lF1) f·F1·dω·dω1 σ² g cos ϑ dλ`. **Product form (18) used.**
+- **Step 3** (pp. 36-37), the same quantity counted by the inverse collisions:
+  `d1H = dt ∫(lf + lF1 − lf' − lF1') f' F1' dω dω1 σ² g cos ϑ dλ`. **Product form (23) used.**
+- **Step 4** (p. 37), arithmetic mean:
+  `32) d1H = (dt/2) ∫[l(f'F1') − l(fF1)]·[fF1 − f'F1'] dω dω1 σ² g cos ϑ dλ`.
+- **Step 5** (p. 37), like molecules: the same with m1 → m, F → f, σ → s, and one further factor 1/2, because each collision is then counted twice:
+  `d2H = (dt/4) ∫[l(f'f1') − l(ff1)]·[ff1 − f'f1'] dω dω1 s² g cos ϑ dλ`.
+- **Result** (p. 38):
+  `33) dH/dt = −(1/2)∫[l(f'F1') − l(fF1)][f'F1' − fF1] σ² g cos ϑ dω dω1 dλ − (1/4)∫[l(f'f1') − l(ff1)][f'f1' − ff1] s² g cos ϑ dω dω1 dλ − (1/4)∫[l(F'F1') − l(FF1)][F'F1' − FF1] s1² g cos ϑ dω dω1 dλ.`
+  Each bracket pair has one sign, because the logarithm increases; g cos ϑ >= 0. So H "kann nur abnehmen; höchstens kann sie constant sein, letzteres aber nur, wenn alle Glieder aller drei Integrale verschwinden", that is, when eqs. 27 hold.
+- **The sentence on the assumption** (p. 38): "Die einzige hierbei gemachte Voraussetzung ist die, dass die Geschwindigkeitsvertheilung zu Anfang molekular ungeordnet war und es auch blieb. Unter dieser Voraussetzung ist also der Beweis geliefert, dass die von uns mit H bezeichnete Grösse nur abnehmen kann, sowie dass sich die Geschwindigkeitsvertheilung nothwendig immer mehr der Maxwell'schen nähern muss."
+  Agent's note: "die einzige" means the only statistical assumption. Uniformity in space, absence of forces, mirror walls and hard spheres are also assumed (pp. 15-17).
+- Footnote pp. 33-34: a second, "mehr analytischer" proof (eqs. 29-31) by differentiation under the integral sign. Boltzmann says that this one seems to depend on conditions ("der Erlaubtheit der Differentiation unter dem Integralzeichen u. s. w."), "welche thatsächlich nur auf seine Beweiskraft, nicht auf die Richtigkeit des Satzes, in dem es sich ja eigentlich nur um sehr grosse, nicht unendliche Zahlen handelt, von Einfluss sind", and that the theorem was proved without definite integrals in "Wiener Sitzungsber. Bd. 66. October 1872. Abschn. II".
+
+#### Check of the steps (agent)
+
+- Eqs. 31a, 32, 33 follow from 25, 26 and 28: confirmed exactly on a two-species discrete velocity model (check_r19.py, part 2), including the factors 1/2 and 1/4.
+- Gaps. (a) Convergence of all integrals and positivity of f are not stated. (b) "Must approach the Maxwell distribution" does not follow from "H can only decrease" alone: a lower bound for H and a compactness argument are needed. Boltzmann gives neither here. (c) That eqs. 27 force the Maxwell form is deferred: § 7, p. 47, assumes without proof that f and F do not depend on direction and refers to § 18.
+
+#### § 6, pp. 38-46: meaning of H, and the answer to Loschmidt
+
+- **Mathematical meaning** (pp. 39-42), one gas, unit volume. Velocity space in ζ equal cells of size ω with `n_i ω` molecules. `35) Z = n! / [(n1ω)! (n2ω)! (n3ω)! ...]`. With Stirling `p! = √(2pπ) (p/e)^p` and the neglect of 1/2 beside n1ω: `lZ = −ω(n1 ln1 + n2 ln2 + ...) + C`, `C = l(n!) − n(lω − 1) − (ζ/2)(lω + l2π)`. The sum becomes `∫ f lf dξ dη dζ` = H. So the theorem of § 5 says only that the distribution approaches the most probable one, "sobald der Zustand molekular ungeordnet ist, also die Wahrscheinlichkeitsrechnung Platz greift" (p. 42), with a reference to Wiener Sitzungsber. Bd. 76, 11. October 1877. (The urn: 20!/(10!10!) = 184756 on p. 39. Recomputed.)
+- **Loschmidt** (pp. 42-43). "Damit im Zusammenhange steht folgende, schon längst einmal von Loschmidt gemachte Bemerkung." Gas in absolutely smooth elastic walls; start improbable but molecular-disordered, all speeds equal to c; after time t nearly Maxwell; reverse every velocity; then H increases. "Es widerspricht dies keineswegs dem im § 5 bewiesenen; denn die dort gemachte Annahme, dass die Zustandsvertheilung eine molekular ungeordnete sei, ist hier nicht erfüllt, da nach genauer Umkehrung aller Geschwindigkeiten jedes Molekül nicht den Wahrscheinlichkeitsgesetzen gemäss mit anderen zusammenstossen wird, sondern gerade so aufgestellt ist, dass es in vorher berechneter Weise zusammenstossen muss." The mark of the order: a molecule with speed γ now collides only with a partner of speed √(2c² − γ²) (energy; recomputed).
+- p. 43: the increase of H does not contradict probability either: from it follows "nur die Unwahrscheinlichkeit, nicht die Unmöglichkeit einer Zunahme von H".
+- p. 43, against the symmetry argument: reversing at time t0 (the start) a motion on which H fell from t0 to t1 would not give a motion on which H must rise; "es würde H wahrscheinlich wieder abnehmen". Only reversal at t1 gives a rise during t1 − t0, "dann aber wahrscheinlich wieder abnimmt". p. 44: motions with H always near its minimum are by far the most probable; "weiss man aber, dass H zu einer bestimmten Zeit einen viel grösseren Werth hat, so wird es höchst wahrscheinlich abnehmen." Footnote: "Vgl. Nature. 28. Februar 1895. Vol. 51. p. 413."
+- **Planck** (pp. 44-45): "Auf dieses Umkehrungsprincip sucht Herr Planck einen Beweis zu gründen, dass die Maxwell'sche Geschwindigkeitsvertheilung die einzig mögliche stationäre ist." Boltzmann says that the proof from Hamilton's principle that reversal turns every stationary distribution into such a one is, to his knowledge, not yet given; he states two assumptions under which the conclusion follows; "Auf die Fälle, wo man die gleiche Wahrscheinlichkeit jeder Geschwindigkeit mit der genau entgegengesetzt gerichteten nicht a priori behaupten kann, z. B. auf den Fall, wo die Schwerkraft wirkt, scheint der Planck'sche Beweis nicht anwendbar zu sein, wogegen das Minimumtheorem gültig bleibt." (p. 45). Class: judgement in print on Planck (part of the Kirchhoff-proof dispute, task planck).
+- **Finiteness** (pp. 45-47): n is large but finite ("einige Trillionen" per cubic centimetre of air); the velocity law is "nicht mathematisch exact giltig, solange die Anzahl der Moleküle nicht mathematisch unendlich gross gedacht wird" (p. 47).
+
+#### § 8, pp. 58-61: H and entropy
+
+- For one gas of smooth spheres in the Maxwell state `f = a e^{−hmc²}`: `H = n(la − 3/2)`, `h = 1/(2RMT)`, `a = ρ T^{−3/2} √(m / 8π³R³M³)`, so `H = n l(ρ T^{−3/2})` up to a constant (p. 59; recomputed).
+- "Wir sahen, dass − H, abgesehen von einer Constanten, den Logarithmus der Wahrscheinlichkeit des betreffenden Zustandes des Gases darstellt." (p. 59)
+- p. 60: **"Der zweite Hauptsatz erweist sich sonach als ein Wahrscheinlichkeitssatz."** Then: shown so far "nur in einem ganz speciellen Falle", and the proof that Σ Ω H can only decrease "nur angedeutet" (full form at the end of § 19).
+- p. 60: the growth of entropy in nature proves that real gases interact by the laws of probability "oder wenigstens, dass sich die wirklichen Gase stets wie die von uns fingirten molekular ungeordneten Gase verhalten."
+- p. 61: "Wenn man auch die Gastheorie nur als mechanisches Bild gelten lässt, so glaube ich doch, dass gerade diese Auffassung des Entropieprincips, zu welcher sie geführt hat, allein den Kern der Sache in richtiger Weise trifft. In einer Hinsicht haben wir hier sogar das Entropieprincip verallgemeinert, indem wir auch die Entropie eines nicht im stationären Zustande befindlichen Gases zu definiren vermögen."
+
+#### The modern proof (not from the source; one species, uniform, no force)
+
+Equation: `∂f/∂t = Q(f,f) = ∫∫ (f' f1' − f f1) B(|v − v1|, θ) dσ dv1`, with `B >= 0`; `v' , v1'` the velocities after an elastic collision.
+Conditions: (i) f(t,v) > 0; (ii) finite ∫f, ∫f|v|², ∫f|ln f|; (iii) f smooth enough in t and small enough at large |v| that every integral below converges absolutely and d/dt may pass under the integral (sufficient: f and ∂f/∂t between Gaussian bounds, B of at most polynomial growth); (iv) B is unchanged by the exchange v ↔ v1 and by (v, v1) ↔ (v', v1'), and `dv' dv1' dσ' = dv dv1 dσ`.
+1. `dH/dt = ∫ (ln f + 1) Q dv`, with `H = ∫ f ln f dv`.
+2. For any φ, the exchange v ↔ v1 and the exchange of the states before and after the collision give
+   `∫ Q φ dv = (1/4) ∫∫∫ (f'f1' − f f1)(φ + φ1 − φ' − φ1') B dσ dv dv1`.
+3. φ = 1: ∫Q = 0 (number is kept). φ = ln f:
+   `dH/dt = −(1/4) ∫∫∫ (f'f1' − ff1) [ln(f'f1') − ln(ff1)] B dσ dv dv1 <= 0`,
+   because `(x − y)(ln x − ln y) >= 0` for x, y > 0, with equality only for x = y (with t = x/y: (t − 1) ln t is convex with its only zero and minimum at t = 1; check_r19.py part 1).
+4. Equality: `f'f1' = f f1` wherever B > 0, so ln f is a collision invariant. **Theorem used, not proved here:** a sufficiently regular collision invariant is `a + b·v + c|v|²`. So f is a Maxwell distribution (c < 0).
+5. Lower bound: let M be the Maxwell distribution with the same number, momentum and energy as f. ln M is a combination of 1, v, |v|², so `∫ f ln M = ∫ M ln M`, and `H(f) − H(M) = ∫ f ln(f/M) dv >= 0`. So H is bounded below. Convergence f → M needs further compactness estimates.
+6. In a box, with f depending on x: `∂H_x/∂t + ∇·∫ v f ln f dv = −D(x)`, D >= 0; with mirror walls the flux through the wall is zero, so the total H decreases.
+
+**Proved for the equation, not for the mechanical system.** Steps 1 to 6 assume that f obeys the Boltzmann equation. Nothing in them shows that the positions and velocities of N spheres obey it. **Modern theorem, one sentence (not opened by the agent, access NO):** Lanford (1975) derived the Boltzmann equation for hard spheres from N-particle mechanics in the limit N → ∞ with N × (diameter)² fixed, for a short time only and under conditions on the initial distributions.
+
+### R20. § 90 "Anwendung auf das Universum" and its setting (Gastheorie II, §§ 87-93, pp. 251-265)
+
+All quotes IMG, item `vorlesungenber02bolt`; page p = leaf p+18 (tested: p. 256 = leaf 274). Section VII. Label of the content of §§ 87-90: **model of the time** with an assumption that is stated and not proved. Translations by the agent.
+
+#### § 87, pp. 251-253: where the one direction comes from
+- p. 251: "Die Einseitigkeit des Vorganges, welche hierin liegt, ist offenbar nicht in den für die Moleküle geltenden Bewegungsgleichungen begründet. Denn diese ändern sich nicht, wenn die Zeit ihr Vorzeichen wechselt. Diese Einseitigkeit liegt vielmehr einzig und allein in den Anfangsbedingungen." (The one-sidedness of the process that lies in this is evidently not founded in the equations of motion of the molecules. These do not change when time changes sign. This one-sidedness lies solely in the initial conditions.)
+- p. 252: the ordered initial states are not to the disordered as a state is to its reverse: "der einem geordneten Zustande entgegengesetzte ist immer wieder ein geordneter Zustand." The most probable state is the Maxwell distribution. "Das Kriterium der gleichen Möglichkeit oder gleichen Wahrscheinlichkeit verschiedener Zustandsvertheilungen liefert dabei immer der Liouville'sche Satz." (The criterion of equal possibility is always given by Liouville's theorem.)
+- pp. 252-253: "muss man annehmen, dass ein enorm complicirtes mechanisches System unter der Voraussetzung ein gutes Weltbild darstellt, dass es sich als Ganzes, oder wenigstens ein enorm grosser uns umgebender Theil davon, anfangs in einem sehr geordneten, also sehr unwahrscheinlichen Zustande befand." (one must assume that an enormously complicated mechanical system is a good picture of the world on the condition that it as a whole, or at least an enormously large part of it around us, was initially in a very ordered, that is, very improbable state.)
+
+#### § 88, pp. 253-254: return
+- p. 253, point 1: the sign of time does not make the difference. Reversing all velocities in the chosen initial state and following the system backwards also gives an improbable state first and more probable ones later.
+- p. 253, point 2: "Der Uebergang von einem geordneten zu ungeordneten Zuständen ist nur äusserst unwahrscheinlich. Auch der umgekehrte Uebergang hat eine gewisse berechenbare, wenn auch unvorstellbar geringe Wahrscheinlichkeit, welche nur im Grenzfalle, wo die Anzahl der Moleküle unendlich wird, sich in der That der Null nähert."
+  **The first sentence as printed says that the passage from an ordered to disordered states is only "äusserst unwahrscheinlich" (extremely improbable). This contradicts the word "nur" and the next sentence. The word "unwahrscheinlich" is a slip: the sense requires "wahrscheinlich" (the passage from ordered to disordered is "only extremely probable", not certain). The second sentence then says that the reverse passage also has a small probability.** Compared with the page image by this agent (leaf 271): the page does print "unwahrscheinlich". Do not quote the first sentence without this note. The second sentence: the reverse passage has a calculable, unimaginably small probability, which tends to zero only in the limit of infinitely many molecules. (Judgement of the agent; no errata list was found or opened.)
+- pp. 253-254: a closed system of finitely many molecules that left an ordered state returns to ordered states after an unimaginably long time: "nicht nur keine Widerlegung, sondern sogar eine Bestätigung unserer Theorie."
+- p. 254: two gases in a vessel of 1/10 litre with smooth walls: "dass erst nach einer Zeit, die noch enorm gross gegenüber 10^10^10 Jahren ist, sich nach der ersten Mischung wieder eine irgendwie bemerkbare Entmischung einstellen würde. Dass dies praktisch gleichbedeutend ist mit niemals, erkennt man, wenn man bedenkt, dass in diesem Zeitraume gemäss den Wahrscheinlichkeitsgesetzen viele Jahre enthalten sein müssten, in welchen durch blossen Zufall an demselben Tage alle Einwohner einer grossen Stadt einen Selbstmord begingen, oder in allen Gebäuden derselben ein Brand entstünde". The exponent tower 10^(10^10) was checked on a double-size image. The estimate refers back to Wied. Ann. 57, p. 783 (1896): it belongs to the recurrence task.
+
+#### § 89, pp. 254-256: exact against probable
+- p. 255: general thermodynamics "formulirt daher ... den zweiten Hauptsatz zunächst so, dass die unbedingte Irreversibilität aller Naturvorgänge als sogenanntes Axiom aufgestellt wird". "Nie fiel es Jemandem bei, der Molekulartheorie zu Liebe zu fordern, dass sie ganz aufgegeben werden sollen. Aber auch das entgegengesetzte Extrem, das Dogma von der allein seligmachenden Phänomenologie, ist zu vermeiden."
+- p. 256: "So hält die allgemeine Thermodynamik an der unbedingten ausnahmslosen Irreversibilität aller Naturvorgänge fest." (General thermodynamics holds to the unconditional, exceptionless irreversibility of all natural processes.) This is the sharpest printed form of the chapter question in the book. No opponent is named at this sentence.
+- Footnote p. 255: Boltzmann, "Die Unentbehrlichkeit der Atomistik i. d. Naturwissenschaft", Wien. Sitzungsber. II, Bd. 105, S. 907, 1896; Wied. Ann. 60, S. 231, 1897; "Ueber die Frage nach der Existenz der Vorgänge in der unbelebten Natur", Wien. Sitzungsber. II, Bd. 106, S. 83, Januar 1897.
+
+#### § 90, pp. 256-259: the key sentences, word for word
+1. p. 256-257, question: "Ist nun die erfahrungsmässig gegebene Irreversibilität des Verlaufes aller uns bekannter Naturvorgänge mit dem Gedanken einer Unbeschränktheit des Naturgeschehens, die uns gegebene Einseitigkeit der Zeitfolge mit der Unendlichkeit oder ringförmigen Geschlossenheit derselben vereinbar?"
+2. p. 257, condition: one needs a world picture whose equations treat both time directions alike "und mittelst dessen doch durch eine besondere specielle Annahme der Schein der Irreversibilität in langen Zeiträumen erklärbar ist. Dies trifft aber gerade bei der atomistischen Weltanschauung zu."
+3. p. 257, the worlds: "Es müssen dann im Universum, das sonst überall im Wärmegleichgewichte, also todt ist, hier und da solche verhältnissmässig kleine Bezirke von der Ausdehnung unseres Sternenraumes (nennen wir sie Einzelwelten) vorkommen, die während der verhältnissmässig kurzen Zeit von Aeonen erheblich vom Wärmegleichgewichte abweichen, und zwar ebenso häufig solche, in denen die Zustandswahrscheinlichkeit gerade zu- als abnimmt. Für das Universum sind also beide Richtungen der Zeit ununterscheidbar, wie es im Raume kein Oben oder Unten giebt."
+4. p. 257, the observer: "so wird ein Lebewesen, das sich in einer bestimmten Zeitphase einer solchen Einzelwelt befindet, die Zeitrichtung gegen die unwahrscheinlicheren Zustände anders als die entgegengesetzte (erstere als die Vergangenheit, den Anfang, letztere als die Zukunft, das Ende) bezeichnen".
+5. p. 257, the claim of uniqueness: "Diese Methode scheint mir die einzige, wonach man den 2. Hauptsatz, den Wärmetod jeder Einzelwelt, ohne eine einseitige Aenderung des ganzen Universums von einem bestimmten Anfangs- gegen einen schliesslichen Endzustand denken kann."
+6. p. 257, status: "Gewiss wird Niemand derartige Speculationen für wichtige Entdeckungen oder gar, wie es wohl die alten Philosophen thaten, für das höchste Ziel der Wissenschaft halten. Ob es aber gerechtfertigt ist, sie als etwas völlig müssiges zu bespötteln, könnte noch fraglich sein."
+7. p. 258, the second route (initial assumption): "Dass sich in der Natur der Uebergang von einem wahrscheinlichen zu einem unwahrscheinlichen Zustande nicht ebenso oft vollzieht als der umgekehrte, dürfte durch die Annahme eines sehr unwahrscheinlichen Anfangszustandes des ganzen uns umgebenden Universums genügend erklärt sein".
+8. p. 258: in the whole universe reversed processes do occur; an observer there again counts time from the improbable to the probable, and it can never be found out, since such worlds are separated from us "in der Zeit durch Aeonen, im Raume durch 10^10^10 Siriusfernen".
+9. p. 258: "Man belächelt dies, gut; aber man muss zugeben, dass das hier entwickelte Weltbild ein mögliches, von inneren Widersprüchen freies und auch ein nützliches ist".
+
+Notes for the writer:
+- § 90 gives **two** things: the assumption of an improbable initial state of the universe around us (§ 87, § 90 p. 258) and the picture of an equilibrium universe with fluctuating single worlds (§ 90 p. 257). They are not the same hypothesis. The first can be made without the second.
+- **Schuetz is not named** in §§ 87-90, and the OCR of both volumes has no "Schuetz" or "Schütz" (the one hit, "Geschütz", is in an advertisement). The credit of 1895 (Nature 51, "my old assistant, Dr. Schuetz", task recurrence) is not repeated in the book. The step 5 row "Repeated in ... Gastheorie II § 90" holds for the idea only.
+- The word "unbeweisbar" of the 1897 reply was not met in § 90.
+
+#### §§ 91-93, pp. 259-265: the last section
+- § 91, p. 259: "Die Anwendbarkeit der Wahrscheinlichkeitsrechnung auf die Molekularbewegung in Gasen kann natürlich nicht streng aus den Differentialgleichungen für die Bewegung ihrer Moleküle hergeleitet werden." (The applicability of probability theory to the molecular motion in gases can of course not be rigorously derived from the differential equations of motion.) It follows from the great number and the long free paths. For finitely many molecules in a fixed vessel with smooth walls "wird nie unbedingt genau und durch alle Zeiten die Maxwell'sche Geschwindigkeitsvertheilung gelten können"; in practice wall disturbances remove the periodicity.
+- § 91, footnote pp. 259-260 lists the literature of the dispute: Loschmidt, Wiener Sitzungsber. II, Bd. 73, S. 139, 1876; Boltzmann (Bd. 75, 76, 78; Almanach 1886; Nat. 51, S. 413; Gastheorie I S. 42; Wied. Ann. 57 and 60; Math. Ann. 50, S. 325, 1898); Burbury, Nat. 22. Nov. 1894; Bryan, Amer. journ. Bd. 19, S. 283; Zermelo, Wied. Ann. Bd. 57, S. 485, 1896 and Bd. 59, S. 793, 1896. **Culverwell is not in the list.**
+- § 92, pp. 260-264: derivation of equation (266) by reversal of time, "welche zuerst von Maxwell angedeutet und dann von Planck etwas weiter entwickelt wurde" (Maxwell, Phil. Mag. IV, 35, p. 187, 1868; Planck, Sitzungsber. d. bair. Acad. Bd. 24, Nov. 1894; Wied. Ann. Bd. 55, S. 221, 1895). It needs "Annahme A" (p. 263): states that differ only in the sense of all velocities are equally probable.
+- § 93, pp. 264-265, the last section (there is no section headed "Schlussbemerkungen" in the text read): the same result without Annahme A, "die in der That keineswegs in allen Fällen evident ist", by closed cycles of collisions. The book ends with a quotation from Maxwell 1868: "This is therefore a possible form of the final distribution of velocities; it is also the only form."
+
+### R21. Gastheorie II outside §§ 87-93: van der Waals, compound molecules, dissociation
+
+Item `vorlesungenber02bolt`, all pages named below IMG; page p = leaf p+18 (tested at pp. 126, 138, 152, 217). Translations by the agent. Chapters 25 and 29 do not name Boltzmann (searched), so only Boltzmann's own statements are given here, not the theories of van der Waals or Gibbs again. Chapter 28 § 28.7 has the Kundt-Warburg measurement: not repeated.
+
+#### Plan of the volume (contents, leaves 11-14)
+| Abschnitt | §§ | pages | subject |
+| --- | --- | --- | --- |
+| I | 1-13 | 1-31 | van der Waals: foundations, isotherms |
+| II | 14-24 | 33-61 | physical discussion |
+| III | 25-35 | 62-104 | general mechanics: Liouville, last multiplier, ergodic systems, temperature equilibrium |
+| IV | 36-47 | 105-137 | compound molecules, specific heats |
+| V | 48-61 | 138-176 | van der Waals by the virial |
+| VI | 62-73 | 177-216 | dissociation |
+| VII | 74-93 | 217-265 | H-theorem for compound molecules; §§ 87-93 closing remarks |
+
+#### Results, with the assumption of each
+1. **Picture of a compound molecule** (§ 25, pp. 62-63). Spheres and centres of force are "kein exactes Bild der Wirklichkeit"; spectra and chemistry require composite molecules. The molecule is treated as a general mechanical system. **model of the time**.
+2. **Ergodic distribution** (§ 32, pp. 89-92). Many systems of one energy E. "Ich habe mir einmal erlaubt, die durch diese Formel ausgedrückte Zustandsvertheilung unter einer unendlichen Anzahl von Systemen eine ergodische zu nennen." (p. 92; "I once allowed myself to call the distribution of state given by this formula, among an infinite number of systems, an ergodic one.") **definition**: here "ergodic" names a distribution over many systems, not a property of one orbit. End of § 35, p. 105: other stationary distributions exist when the system has further invariants.
+3. **Equal shares** (§ 35, pp. 104-105; § 42, p. 122). For ergodic systems each momentoid has the same mean kinetic energy; the translational energy is 3 times one momentoid share. **exact theorem under the ergodic (or the assumed stationary) distribution**, not a theorem about one gas's motion.
+4. **Assumed distribution for a gas** (§ 37, pp. 108-109, eqs 113-118). A e^(-2hE) with one h for all kinds of molecule; stationary by Liouville. Its **uniqueness** is not proved for compound molecules: "Die vollständige Durchführung des Beweises jedoch, dass es die einzige ist, die diesen Bedingungen genügt, ist bisher in vollkommener Allgemeinheit nicht gelungen." (§ 74, p. 218; "The complete proof that it is the only one that satisfies these conditions has so far not been achieved in full generality.") P. 218 continues: the general steps are proved where possible, the others for special cases. **open, by Boltzmann's own statement.** This limits the reach of the H-theorem of Part I. Pp. 217-218 also restate the assumption of Part I, § 5, in the words of 1898: the molecules fly "so unregelmässig durch einander", "dass die Wahrscheinlichkeitsgesetze Anwendung finden".
+5. **Ratio of specific heats** (§§ 43-44, pp. 127-130). β = dQ3/dQ2 = μ/3 − 1 + ε, κ = 1 + 2/(μ + 3ε) (eq. 138). μ = number of momentoids, ε = share of heat into intramolecular potential. Printed cases: point or symmetric sphere μ = 3, κ = 1⅔; body of rotation or eccentric sphere μ = 5, κ = 1.4; general rigid body μ = 6, κ = 1⅓. Linear intramolecular forces with λ position variables: ε = λ/3, κ = 1 + 2/(μ + λ); two points joined by such a force: μ = 6, λ = 1, "κ = 1 2/7 = 1,2857" (p. 132). All recomputed (check_r21.py). Footnote p. 132: Staigmüller, Wied. Ann. 65, S. 655, 1898 (not opened).
+6. **Comparison with experiment** (§ 45, pp. 130-132). Mercury vapour (Kundt, Warburg) and Helion, Neon, Argon, Metargon, Krypton (Ramsay) near 1⅔; many simple compound gases near 1.4 and 1⅓ (use of others' measurements; no values printed there for single gases). Then:
+   - p. 130: "Damit ist freilich die Frage noch lange nicht erledigt." ("With this the question is of course far from settled.") Many gases have smaller κ; Wüllner found strong change with temperature.
+   - pp. 130-131: a symmetric sphere cannot gain or lose rotation by collisions, yet it is improbable that it stays so "durch alle Ewigkeit". Proposal: rotation or vibration reaches equilibrium with translation so slowly that the exchange escapes the measurement.
+   - p. 131: "Natürlich sind bei der Verborgenheit der Natur der molekularen Vorgänge alle Hypothesen über die Natur derselben mit der grössten Reserve auszusprechen." Proposed test: for gases with temperature-dependent κ, longer observations should give a smaller κ than shorter ones.
+   **model of the time plus an untested hypothesis.** The doubt is about molecular models and time scales. Boltzmann does not doubt the equal-shares theorem in these pages. The page does not name the low-temperature or quantum difficulty; do not read it into the text.
+7. **Solids** (footnote, pp. 126). n points; if the forces are linear in the displacements, total heat capacity is twice the "true" specific heat (the kinetic part): "Die gesammte Wärmecapacität ist dann das Doppelte der wahren oder der im einatomigen Gaszustande." This gives the proportionality to the number of atoms (Dulong-Petit, Neumann). For capacities below half the Dulong-Petit value ("Diamant"), some motions must reach equilibrium too slowly to count in the experiment. **model of the time**.
+8. **Van der Waals** (§§ 1-2, pp. 1-6; § 48, pp. 138-139; §§ 52-54, pp. 149-154; § 58, pp. 164-165).
+   - § 48: the derivation of Part II § 1-3 (van der Waals's own method) is "vielleicht nicht vollkommen einwurfsfrei"; the virial derivation shows that van der Waals's way of reasoning is "vollkommen berechtigt" (p. 139), but 1/(v − b) cannot be obtained exactly, only a series in b/v.
+   - eq. 156 (p. 152): p + a/v² = (rT/v)(1 + b/v + 5b²/8v²). p. 152-153: "Allein schon die Glieder von der Grössenordnung b²/v² stimmen nicht mehr überein." The 5/8 is the exact third virial coefficient of hard spheres (recomputed by integral, check_r21.py).
+   - § 54, p. 153: the pressure must become infinite near v = b/3, not v = b; substitute equations (157) with free numbers x, y, z. (b/3 is 1.3 % below the close packing of spheres; recomputed.)
+   - § 58, p. 165, judgement in print: the b/v term was first computed this way by H. A. Lorentz (Wied. Ann. 12, 1881); the b²/v² term by Jäger (Wien. Sitzungsber. II 105, 16 January 1896) and van der Waals (Amsterdam Academy, 31 October 1896): "der von Jäger, nicht aber der von van der Waals gefundene Werth stimmt mit dem hier berechneten." (Jäger's value agrees with the one computed here, van der Waals's does not.)
+9. **Dissociation** (§ 62, p. 177; § 71, pp. 209-211; § 72, pp. 211-212).
+   - Model: each atom has a small sensitive region ("empfindlicher Bezirk") on its surface; two atoms bind when the regions overlap; the region excludes a third partner. Boltzmann says it is not the true law of chemical force. **model of the time**.
+   - General equilibrium law, eqs 231-232 (pp. 209-210), with constants γ and Π/R taken from experiment. P. 211: "Alle diese Formeln stimmen, soweit die bisherigen Beobachtungen reichen, mit der Erfahrung." No data table was checked here.
+   - § 72, p. 211: "Wesentlich gleiche Formeln wurden von Gibbs¹) aus den allgemeinen Principien der Wärmelehre ohne Zuziehung der Dynamik der Moleküle abgeleitet." Boltzmann adds that Gibbs also assumes that all constituents exist side by side and add their energies and entropies, which is clear only in molecular terms.
+   - §§ 72, pp. 211-212: against the "modern standpoint" of Mach and Ostwald (a compound is something wholly new) the equations of dissociation then cannot be derived from the two laws or from energetics and must be taken as empirical. P. 212: "ebenso wenig glaube ich, dass man die Veranschaulichung der für die Wirkung makroskopischer Massen geltenden Gesetze durch die Dynamik der Moleküle je wird ganz entbehren können, selbst wenn man an der Erkennbarkeit, ja an der Existenz der Moleküle zweifelt." ("no more do I believe that one will ever be able to do wholly without the illustration, by the dynamics of molecules, of the laws that hold for the action of macroscopic masses, even if one doubts that molecules can be known, or even that they exist.") This is a defence of atomism as a picture, the most direct statement for the chapter. Cited there: Mach, Populärwissenschaftliche Vorlesungen, 1896, Vorl. XI, S. 219; Ostwald, Die Ueberwindung des wissenschaftlichen Materialismus, 1895, S. 5-6 (neither opened).
+10. **Attraction alone** (end of § 73, p. 217): a purely attractive mechanical picture of the gas and liquid states that agrees with all facts "ist also noch nicht gefunden".
+
+#### Gaps of R21
+Not read line by line: §§ 3-24, 26-31, 33-34, 36, 38-41, 47, 49-51, 55-57, 59-61, 63-70, 75-86. They were seen only as contents titles or single pages. No statement above rests on them.
+
+### Differences between the 1896 text and the papers of 1872 and 1877
+
+The 1896 side is read IMG in this run. The 1872 and 1877 sides are taken from the book's own chapters (`ch24/chapter24.md` § 24.5-24.6, `ch28/chapter28.md` §§ 28.3-28.6), which state their image pages; they were not reopened here. 1872 = Wiener Sitzungsber. II 66, pp. 275-370; January 1877 = II 75, "Bemerkungen", section II, pp. 67-73; October 1877 = II 76, pp. 373-435.
+
+| point | 1872 | 1877 | 1896 |
+| --- | --- | --- | --- |
+| letter and quantity | E = ∫ f [log(f/√x) − 1] dx, eq. (17), p. 295 | October: permutability measure Ω (opposite sign; p. 434 compares it with the 1872 expression, differing by N lN) | H = ∫ f lf dω + ∫ F lF dω, eq. 28, p. 33; the footnote p. 34 says the 1872 paper called it E |
+| variable | vis viva x, velocity directions already averaged | October: energy steps, then velocity cells | the three velocity components (dω), two gases |
+| collision count | product form; almost "es verstehe sich von selbst" (p. 283), not named as a hypothesis | January: the product is not discussed | a named condition, "molekular-ungeordnet", defined by the count (p. 21) and assumed for all later time (p. 23) |
+| form of the proof | four equal forms of dE/dt, p. 306 | no collision proof of E | symmetrised sum in H. A. Lorentz's form (p. 32), with inverse collisions, eqs 31-33 |
+| strength claimed | "Es ist somit strenge bewiesen" (p. 306) | January: the sign cannot follow from the forces, only from initial conditions; infinitely more initial states lead to uniform ones | "Die einzige hierbei gemachte Voraussetzung ist die, dass die Geschwindigkeitsvertheilung zu Anfang molekular ungeordnet war und es auch blieb." (p. 38); "Der zweite Hauptsatz erweist sich sonach als ein Wahrscheinlichkeitssatz." (p. 60) |
+| probability count | a finite-difference version of the proof (cited in 1896, p. 34, as Abschn. II) | October: counting, then, on a stated assumption that the result extends to any body, the general proposition that the measure always grows or stays constant (pp. 428-430) | § 6: Z = n!/∏(n_i ω)!, − H = logarithm of the probability apart from a constant (p. 59), with the reference to the 1877 paper; § 8: growth in nature shows real gases behave like molecular-disordered ones (p. 60) |
+| compound molecules | pp. 338-351, assumption in words (pp. 338, 340-341) | October, pp. 431-434: the measure carried to mixtures and compound molecules | Part II §§ 74-81; uniqueness of the equilibrium distribution not proved in full generality (p. 218) |
+
+Reading of the change (judgement of the agent, not a statement of Boltzmann): the mathematics of the decrease of H is that of 1872 in a new form; compared with 1872 and 1877, the book adds that the condition on the collision count has a name, a definition and an explicit place in time, and that the result is called a probability theorem. The name is earlier than the book: Boltzmann, Ann. 55 (1895), p. 223, "molecular ungeordnet ist und bleibt" (ch31-planck). [Corrected at integration, 2026-12-22.] The 1878 paper "Weitere Bemerkungen" (II 78), which Boltzmann cites for an earlier statement of the condition (p. 20 footnote), was not opened.
+
+## 6. Measured findings
+
+The two books report no measurement by Boltzmann in the pages read. Printed values taken from others:
+- **Rms speeds** (Part I, p. 14, § 2). Equation: √(c̄²) = √(3p/ρ). Data: 461, 492, 1844 m/s for O2, N2, H2 at 0 °C; page 14 names no measurer and prints no pressure or density data. Inference: size of molecular speeds. Uncertainty: none given.
+- **Ratio of specific heats** (Part I, p. 57; Part II, § 45, p. 130). Equation: κ = 1 + 2/(3(1 + β)). Data: mercury vapour (Kundt and Warburg), argon and helium (Ramsay) near 1⅔; no table. Inference: one-atom molecules. Uncertainty: none given. The measurement itself is in chapter 28, § 28.7 and chapter 32.
+
+## 7. Inputs from other persons
+
+| input | cited as printed | opened |
+| --- | --- | --- |
+| collision formula is an assumption | Burbury, Nature, Bd. 51, S. 78, 22. November 1894 | task recurrence found the letter; see `ch31-recurrence.md` |
+| earlier statement of the same | Boltzmann, Weitere Bemerkungen über Wärmetheorie, Wien. Sitzungsber. Bd. 78, June 1878 | NO |
+| assumption inside the probability concept | Kirchhoff, Vorlesungen über Wärmetheorie, 14. Vorles. § 2, S. 145, Z. 5 | IMG (planck task) |
+| form of the H proof | H. A. Lorentz (p. 32; no place cited there) | NO |
+| reversal remark | Loschmidt (p. 42) | chapter 28 treats it |
+| reversal proof of Maxwell's law | Planck (pp. 44-45) | task planck |
+| κ of mercury, argon, helium | Kundt and Warburg; Ramsay (Part I, p. 57): no citation printed there | chapter 28, § 28.7 (Annalen 157, 1876) |
+| effects in rarefied gases (§ 1) | Kundt and Warburg, Pogg. Ann. 155, S. 341, 1875 (Part I, p. 3, footnote; not the κ measurement) | NO |
+| virial, b²/v² term | H. A. Lorentz, Wied. Ann. 12, 1881; Jäger, Wien. Sitzungsber. II 105, 16 January 1896; van der Waals, Amsterdam, 31 October 1896 | NO |
+| dissociation formulas | Gibbs, Conn. acad. trans. III, p. 108, 1875 and later | chapter 29 treats Gibbs |
+| Part II motto | Gibbs, Conn. acad. trans. 3, p. 229, 1875; Ostwald's German edition, S. 198 | NO |
+
+Persons and classes: table in section 7a below (prefaces and Part I). Added from Part II § 72 (p. 211): Mach and Ostwald, judgement in print on the molecular view; Gibbs, use of work. From § 58 (p. 165): Jäger and van der Waals, judgement in print on their values; Lorentz and Clausius, use of work.
+
+### 7a. Heads, title pages, prefaces, persons, and the reception story
+
+All IMG. Translations by the agent.
+
+#### Heads
+
+- **Part I:** "Vorlesungen über Gastheorie von Dr. Ludwig Boltzmann, Professor der theoretischen Physik an der Universität Wien. I. Theil: Theorie der Gase mit einatomigen Molekülen, deren Dimensionen gegen die mittlere Weglänge verschwinden." Leipzig, Verlag von Johann Ambrosius Barth (Arthur Meiner), **1896**. Printer: Metzger & Wittig, Leipzig. Preface dated "Wien, im September 1895". Scan: https://archive.org/details/vorlesungenber01bolt
+- **Part II:** "... II. Theil: Theorie van der Waals'; Gase mit zusammengesetzten Molekülen; Gasdissociation; Schlussbemerkungen." Leipzig, Barth, **1898** (title page). Preface dated "Volosca, Villa Irenea, im August 1898". The archive.org record and a handwritten shelf mark say 1896: **that is wrong for Part II**. Scan: https://archive.org/details/vorlesungenber02bolt
+
+#### Preface of Part I, pp. v-vi (the passages that matter)
+
+- Motto: "Alles Vergängliche ist nur ein Gleichniss!"
+- Wroblewski urged a textbook at the Vienna World Exhibition of 1873 and answered Boltzmann's reluctance: "Ein Grund mehr, sich zu beeilen!" (later recollection, type R, 22 years after).
+- "Denn erstens ist in Deutschland die Gastheorie, ich möchte sagen, aus der Mode gekommen; zweitens erschien soeben O. E Meyer's bekanntes Lehrbuch in zweiter Auflage und widmet Kirchhoff in seinen Vorlesungen über Wärmelehre einen längeren Abschnitt der Gastheorie." (For first, in Germany gas theory has gone, I might say, out of fashion; second, O. E. Meyer's well-known textbook has just appeared in a second edition, and Kirchhoff in his lectures on heat gives gas theory a long section.)
+- Kirchhoff's book is "nur ein posthum gedrucktes Vorlesungsheft"; its interest in gas theory and its many gaps encouraged this book, which grew from lectures at Munich and Vienna.
+- His own papers are "in Kirchhoff's Vorlesungen über Wärmetheorie und Poincaré's Thermodynamique am Schlusse achtungsvoll citirt, aber selbst, wo es sehr nahe gelegen wäre, nicht verwerthet." (respectfully cited at the end, but not used even where that would have been natural)
+- "Von grossem Einflusse auf Inhalt und Darstellung war das, was ich auf der unvergesslichen Versammlung der British Association in Oxford und aus den darauf folgenden theils privaten, theils in der „Nature“ publicirten Briefen von zahlreichen englischen Forschern gelernt habe." (Great influence on content and presentation had what I learned at the unforgettable meeting of the British Association in Oxford and from the letters of numerous English researchers that followed, partly private, partly published in Nature.)
+- Closes with Maxwell's electromagnetic formulas, long held unfruitful before Hertz: "Möge auch bezüglich der Gastheorie diese Ansicht nicht die allgemeine sein!"
+
+#### Preface of Part II, pp. v-vi
+
+- Motto, in English: "The impossibility of an incompensated decrease of entropy seems to be reduced to an improbability." Footnote: "Gibbs, Conn. acad. trans. 3. p. 229. 1875; Ostwald's deutsche Ausg. S. 198." (Gibbs's original: NO, not opened here; chapter 26 of the book has Gibbs.)
+- "Als der erste Theil der Gastheorie gedruckt wurde, hatte ich bereits ein Manuscript für den vorliegenden zweiten und letzten Theil fast vollständig fertig, in welchem die schwierigeren Partien derselben nicht behandelt wurden. Gerade in dieser Zeit aber mehrten sich die Angriffe gegen die Gastheorie. Ich habe nun die Ueberzeugung, dass diese Angriffe lediglich auf Missverständnissen beruhen, und dass die Rolle der Gastheorie in der Wissenschaft noch lange nicht ausgespielt ist." (When Part I was printed, I had a manuscript for this second and last part almost complete, in which the harder parts were not treated. But just at this time the attacks on gas theory increased. I am convinced that they rest only on misunderstandings and that the role of gas theory in science is far from played out.)
+- Three results given as the fruit of the theory: van der Waals's deductions; Ramsay's atomic weight of argon from the ratio of specific heats, confirmed later "durch Entdeckung des Neons"; Smoluchowski's existence and size of the temperature jump in very dilute gases.
+- "Es wäre daher meines Erachtens ein Schaden für die Wissenschaft, wenn die Gastheorie durch die augenblicklich herrschende ihr feindselige Stimmung zeitweilig in Vergessenheit geriethe, wie z. B. einst die Undulationstheorie durch die Autorität Newton's." (... if gas theory fell for a time into oblivion through the hostile mood now prevailing, as once the wave theory through Newton's authority.)
+- "Wie ohnmächtig der Einzelne gegen Zeitströmungen bleibt, ist mir bewusst. Um aber doch, was in meinen Kräften steht, dazu beizutragen, dass, wenn man wieder zur Gastheorie zurückgreift, nicht allzuviel noch einmal entdeckt werden muss, nahm ich in das vorliegende Buch nun auch die schwierigsten, dem Missverständnisse am meisten ausgesetzten Theile der Gastheorie auf" (I know how powerless the individual remains against the currents of the time. But to contribute what I can, so that when gas theory is taken up again not too much must be discovered a second time, I have now included the hardest and most misunderstood parts.)
+- Thanks "Hrn. Dr. Hans Benndorf" for collecting literature during Boltzmann's absence from Vienna.
+
+#### The reception story, tested
+
+- **What the text of the time shows (type D, Boltzmann's own judgement):** gas theory "aus der Mode" in Germany (September 1895); more attacks and a "feindselige Stimmung" (August 1898); Boltzmann calls himself "der Einzelne" against currents of the time.
+- **What it does not show:** that Boltzmann was without allies. The same two prefaces name English researchers at Oxford and in Nature as a great influence, and Ramsay, Smoluchowski and van der Waals as results of the theory. § 1 of Part I (p. 2) says that English views of the atomistic nature of heat were little touched by the Continental doubt. A preface is one person's judgement: it is not a measurement of the reception. The sentence "Boltzmann was isolated" is not supported by these pages; "Boltzmann said in print that the mood in Germany was against the theory" is.
+
+#### Persons in the two prefaces, with class (class rules of BRIEF-common.md)
+
+| Person | Place | Class |
+|---|---|---|
+| Wroblewski | Part I | Tie (a spoken exchange of 1873, recollected: type R) |
+| O. E. Meyer | Part I | Judgement in print (on the textbook) |
+| Kirchhoff | Part I | Judgement in print (posthumous lectures) |
+| Clausius, Maxwell | Part I | Use of work |
+| Poincaré | Part I | Judgement in print (cites Boltzmann, does not use him) |
+| "zahlreiche englische Forscher" | Part I | Tie (meeting at Oxford, private and printed letters); names not given in the preface |
+| Hertz | Part I | Use of work |
+| Gibbs | Part II, motto | Use of work |
+| Ostwald | Part II, motto footnote | Use of work (his German edition of Gibbs) |
+| van der Waals, Ramsay, Smoluchowski, Newton | Part II | Use of work |
+| Hans Benndorf | Part II | Tie (help with literature) |
+| Burbury | not in a preface; Part I, p. 20, footnote | Judgement in print (the credit here). Tie by print exchange in Nature, 1894-1895 (`ch31-recurrence.md`, Ties) |
+| Bryan | not in a preface; Part I, p. 52; Part II, § 91 | Use of work (the device and the literature list here). Tie by conversations at Oxford, 1894 (`ch31-recurrence.md`, Ties) |
+
+Burbury and Bryan are not in either preface. Burbury is in the text (Part I, p. 20, footnote); Bryan in Part I, § 7, p. 52 (a mechanical device, "die von Bryan ersonnene mechanische Vorrichtung in § 19") and in Part II, § 91.
+
+#### Other persons named in Part I, §§ 1 to 8
+
+- § 1: Clausius, Robert Mayer, Wilhelm Weber, Maxwell (p. 3: "On stresses in rarefied gases"), Kundt and Warburg (Pogg. Ann. 155, S. 341, 1875), Hertz, Kirchhoff (p. 6: theories are to nature as letters to sounds).
+- § 5: H. A. Lorentz (p. 32, the form of the proof). Class: Use of work. No document of contact was found; date and occasion are not stated here.
+- § 6: Loschmidt (p. 42); Planck (pp. 44-45); Schlömilch (Stirling).
+- § 8: Kundt and Warburg (κ for mercury), Ramsay (argon, helium), p. 57.
+
+#### The Introduction (§§ 1-2, pp. 1-14), for the writer
+
+- p. 2: energetics: "Sicher ist die weitere Ausbildung der Energetik für die Wissenschaft hochbedeutend; allein bisher sind die Begriffe derselben noch viel zu unklar und ihre Lehrsätze noch viel zu wenig eindeutig ausgesprochen" (the further development of energetics is surely very important; but so far its concepts are much too unclear and its theorems much too ambiguous).
+- p. 4: "Darum freie Bahn für jede Richtung, weg mit jeder Dogmatik in atomistischem und antiatomistischem Sinne!" (So free way for every direction, away with all dogmatism, atomistic and antiatomistic!) Gas theory is called a "mechanische Analogie", not the true nature of the smallest parts.
+- p. 5: "es ist bisher keine andere mechanische Erklärung der Naturerscheinungen gefunden worden als die Atomistik." A true continuum would need infinitely many parts, and an actually infinite number "ist undefinirbar".
+- p. 6: aim of the book: to prove that the mechanical analogy between the facts of the second law and the laws of probability in molecular motion "weit über eine blosse äussere Aehnlichkeit hinausgeht".
+- § 2, pp. 9-14: pressure by momentum of molecules on a piston: `p = (1/3) n m c̄² = (1/3) ρ c̄²` (eqs. 6, 7). Printed values at 0 °C for √(c̄²): oxygen 461, nitrogen 492, hydrogen 1844 m/s. Recomputed from √(3RT/M): 461, 493, 1838 (M = 2.016); 1845 for M = 2.000. The differences are rounding of the data used; which data Boltzmann used is not stated.
+
+## 8. Ledger entries
+
+### L31-G01
+- claim: Boltzmann defines a molecular-disordered distribution as one for which the collision formula (17) and its two analogues are valid.
+- class: content of a paper
+- source: Boltzmann, Vorlesungen über Gastheorie, I. Theil, Leipzig: Barth, 1896, p. 21; first printing.
+- type: D
+- quote: "Die Gültigkeit der Formel 17 und der beiden analogen für die Zusammenstösse der Moleküle m untereinander, sowie der Moleküle m1 untereinander kann daher als Definition des Ausdruckes betrachtet werden: die Zustandsvertheilung ist molekular-ungeordnet."
+- translation: "The validity of formula 17 and of the two analogous ones for the collisions of the m molecules among themselves and of the m1 molecules among themselves can therefore be regarded as the definition of the expression: the distribution of states is molecular-disordered." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 33, IMG
+- limits: none.
+
+### L31-G02
+- claim: Boltzmann assumes expressly that the motion stays molar- and molecular-disordered for all later time.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 23; first printing.
+- type: D
+- quote: "Wir wollen nun ausdrücklich die Annahme machen, dass die Bewegung molar- und molekular-ungeordnet ist und auch in aller Folgezeit bleibt."
+- translation: "We now expressly make the assumption that the motion is molar- and molecular-disordered and also remains so for all following time." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 37, IMG
+- limits: p. 22 says that persistence cannot be proved.
+
+### L31-G03
+- claim: Boltzmann says that an ordered distribution very probably becomes a disordered one in a short time, if the mean free path is large.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 21; first printing.
+- type: D
+- quote: "Es wird daher eine molekular-geordnete, aber molar-ungeordnete Vertheilung höchst wahrscheinlich in kurzer Zeit auch in eine molekular-ungeordnete übergehen."
+- translation: "A molecular-ordered but molar-disordered distribution will therefore very probably also pass in a short time into a molecular-disordered one." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 33, IMG
+- limits: stated without proof.
+
+### L31-G04
+- claim: Boltzmann credits Burbury with bringing out clearly that the collision formula holds a special assumption.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 20; first printing.
+- type: D
+- quote: "In dieser Formel liegt, wie namentlich Burbury¹) klar hervorhebt, eine besondere Annahme."
+- translation: "In this formula there lies, as Burbury in particular clearly brings out, a special assumption." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 32, IMG
+- limits: the same footnote cites Boltzmann's own paper of June 1878 (not opened).
+
+### L31-G05
+- claim: Boltzmann prints the proof of the minimum theorem in the form that H. A. Lorentz gave to it.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 32; first printing.
+- type: D
+- quote: "so will ich ihn hier in der Form, die ihm durch H. A. Lorentz gegeben wurde, wiedergeben."
+- translation: "so I will give it here in the form that H. A. Lorentz gave to it." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 46, IMG
+- limits: no date or place of Lorentz's form is given there.
+
+### L31-G06
+- claim: Boltzmann states that the only assumption of the proof is molecular disorder at the start and later.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 38; first printing.
+- type: D
+- quote: "Die einzige hierbei gemachte Voraussetzung ist die, dass die Geschwindigkeitsvertheilung zu Anfang molekular ungeordnet war und es auch blieb."
+- translation: "The only assumption made here is that the velocity distribution was molecular-disordered at the start and also remained so." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 52, IMG
+- limits: hard spheres, no forces, mirror walls and uniformity are also assumed (pp. 15-17).
+
+### L31-G07
+- claim: Boltzmann answers Loschmidt that the state with reversed velocities is not molecular-disordered, so that the theorem does not apply to it.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, pp. 42-43; first printing.
+- type: D
+- quote: "denn die dort gemachte Annahme, dass die Zustandsvertheilung eine molekular ungeordnete sei, ist hier nicht erfüllt"
+- translation: "for the assumption made there, that the distribution of states is molecular-disordered, is not fulfilled here" (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaves 56-57, IMG
+- limits: none.
+
+### L31-G08
+- claim: Boltzmann judges that Planck's reversal proof of the Maxwell law does not seem to apply where gravity acts, while the minimum theorem stays valid.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 45; first printing.
+- type: D
+- quote: "scheint der Planck'sche Beweis nicht anwendbar zu sein, wogegen das Minimumtheorem gültig bleibt."
+- translation: "Planck's proof does not seem to be applicable, whereas the minimum theorem remains valid." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 59, IMG
+- limits: a judgement in print.
+
+### L31-G09
+- claim: Boltzmann calls the second law a probability theorem.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 60; first printing.
+- type: D
+- quote: "Der zweite Hauptsatz erweist sich sonach als ein Wahrscheinlichkeitssatz."
+- translation: "The second law thus proves to be a theorem of probability." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 74, IMG
+- limits: the text says that this is shown only in a special case so far.
+
+### L31-G10
+- claim: In September 1895 Boltzmann wrote that gas theory had gone out of fashion in Germany.
+- class: quote
+- source: Boltzmann, Gastheorie I, 1896, preface, p. v; first printing.
+- type: D
+- quote: "Denn erstens ist in Deutschland die Gastheorie, ich möchte sagen, aus der Mode gekommen"
+- translation: "For first, in Germany gas theory has gone, I might say, out of fashion" (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 9, IMG
+- limits: one person's judgement.
+
+### L31-G11
+- claim: Boltzmann states that the British Association meeting at Oxford and later letters from English researchers had great influence on the book.
+- class: tie
+- source: Boltzmann, Gastheorie I, 1896, preface, p. vi; first printing.
+- type: D
+- quote: "Von grossem Einflusse auf Inhalt und Darstellung war das, was ich auf der unvergesslichen Versammlung der British Association in Oxford und aus den darauf folgenden theils privaten, theils in der „Nature“ publicirten Briefen von zahlreichen englischen Forschern gelernt habe."
+- translation: "Of great influence on content and presentation was what I learned at the unforgettable meeting of the British Association in Oxford and from the following letters, partly private, partly published in Nature, of numerous English researchers." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 10, IMG
+- limits: no names in the preface.
+
+### L31-G12
+- claim: In August 1898 Boltzmann wrote that he had added the hardest parts so that less would have to be found again when gas theory was taken up later.
+- class: motive
+- source: Boltzmann, Gastheorie II, 1898, preface, p. vi; first printing.
+- type: D
+- quote: "Um aber doch, was in meinen Kräften steht, dazu beizutragen, dass, wenn man wieder zur Gastheorie zurückgreift, nicht allzuviel noch einmal entdeckt werden muss, nahm ich in das vorliegende Buch nun auch die schwierigsten, dem Missverständnisse am meisten ausgesetzten Theile der Gastheorie auf"
+- translation: "But to contribute what is in my power, so that when gas theory is taken up again not too much must be discovered once more, I have now included in this book also the hardest parts of gas theory, those most open to misunderstanding" (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 10, IMG
+- limits: a stated motive, in the author's own preface.
+
+### L31-G13
+- claim: Boltzmann states that general thermodynamics holds to the exceptionless irreversibility of all natural processes.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 89, p. 256; first printing.
+- type: D
+- quote: "So hält die allgemeine Thermodynamik an der unbedingten ausnahmslosen Irreversibilität aller Naturvorgänge fest."
+- translation: "Thus general thermodynamics holds to the unconditional, exceptionless irreversibility of all natural processes." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 274, IMG
+- limits: none.
+
+### L31-G14
+- claim: Boltzmann proposes single worlds in a universe in equilibrium, in which the probability of state rises as often as it falls, so that the two directions of time are alike for the universe.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 90, p. 257; first printing.
+- type: D
+- quote: "Für das Universum sind also beide Richtungen der Zeit ununterscheidbar, wie es im Raume kein Oben oder Unten giebt."
+- translation: "For the universe both directions of time are therefore indistinguishable, as in space there is no above or below." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 275, IMG
+- limits: Boltzmann calls such thoughts speculations on the same page.
+
+### L31-G15
+- claim: Boltzmann states that for compound molecules it is not yet proved in full generality that the given equilibrium distribution is the only one.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 74, p. 218; first printing.
+- type: D
+- quote: "Die vollständige Durchführung des Beweises jedoch, dass es die einzige ist, die diesen Bedingungen genügt, ist bisher in vollkommener Allgemeinheit nicht gelungen."
+- translation: "The complete proof that it is the only one that satisfies these conditions has so far not been achieved in full generality." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 236, IMG
+- limits: none.
+
+### L31-G16
+- claim: Boltzmann states that the comparison of the ratio of specific heats with experiment does not settle the question.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 45, p. 130; first printing.
+- type: D
+- quote: "Damit ist freilich die Frage noch lange nicht erledigt."
+- translation: "With this the question is of course far from settled." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 148, IMG
+- limits: none.
+
+### L31-G17
+- claim: Boltzmann writes that the picture of molecular dynamics will not become fully dispensable, even for one who doubts that molecules exist.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 72, p. 212; first printing.
+- type: D
+- quote: "ebenso wenig glaube ich, dass man die Veranschaulichung der für die Wirkung makroskopischer Massen geltenden Gesetze durch die Dynamik der Moleküle je wird ganz entbehren können, selbst wenn man an der Erkennbarkeit, ja an der Existenz der Moleküle zweifelt."
+- translation: "no more do I believe that one will ever be able to do wholly without the illustration, by the dynamics of molecules, of the laws that hold for the action of macroscopic masses, even if one doubts that molecules can be known, or even that they exist." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 230, IMG
+- limits: none.
+
+### L31-G18
+- claim: Boltzmann states that Jäger's value of the b²/v² term agrees with his own and that van der Waals's value does not.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 58, p. 165; first printing.
+- type: D
+- quote: "der von Jäger, nicht aber der von van der Waals gefundene Werth stimmt mit dem hier berechneten."
+- translation: "the value found by Jäger, but not that found by van der Waals, agrees with the one calculated here." (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 183, IMG
+- limits: the two cited papers were not opened.
+
+### L31-G19
+- claim: Page 253 prints that the passage from ordered to disordered states is only extremely improbable, where the sense needs probable.
+- class: content of a paper
+- source: Boltzmann, Gastheorie II, 1898, § 88, p. 253; first printing.
+- type: D
+- quote: "Der Uebergang von einem geordneten zu ungeordneten Zuständen ist nur äusserst unwahrscheinlich."
+- translation: "The passage from an ordered to disordered states is only extremely improbable." (translation by the agent; as printed)
+- edition opened: https://archive.org/details/vorlesungenber02bolt, leaf 271, IMG
+- limits: the correction is the agent's judgement; no errata list was opened.
+
+### L31-G20
+- claim: The mixture formula for dQ on page 58 of Part I prints T where dT is needed in the first term.
+- class: content of a paper
+- source: Boltzmann, Gastheorie I, 1896, p. 58; first printing.
+- type: D
+- quote: "dQ = R Σ (k/μ) [3(1+β)/2 T + ρ T d(1/ρ)]" (the printed formula; sum and fractions written on one line)
+- translation: none needed.
+- edition opened: https://archive.org/details/vorlesungenber01bolt, leaf 72, IMG
+- limits: the correction is the agent's judgement.
+
+## 9. Episode proposals
+
+1. **Vienna, September 1895.** Act: Boltzmann dates the preface of Part I. Work: § 3 states the hypothesis of molecular disorder and § 5 the minimum theorem (pp. 20-38). Next dated act: the preface of Part II, August 1898.
+2. **Nature, 22 November 1894.** Act: Burbury's letter (vol. 51, p. 78). Work: Gastheorie I names it where the collision formula is called an assumption (p. 20). Next dated act: Zermelo, 1896, p. 800, attacks the assumption and cites Gastheorie p. 21 (from `ch31-recurrence.md`; not reopened).
+3. **Volosca, August 1898.** Act: Boltzmann dates the preface of Part II and reports attacks. Work: the closing §§ 87-93 (pp. 251-265), with the two pictures of the direction of time. Next dated act: none found in this task.
+
+## 10. Not found, not legible, open; sites and tools
+
+- Not opened: Boltzmann, Weitere Bemerkungen (June 1878); Lorentz's papers; Jäger 1896; van der Waals 1896; Staigmüller 1898; Gibbs; Mach; Ostwald 1895; Lanford 1975.
+- No errata list for either Part was found or opened.
+- Date of issue of each Part: not found.
+- Part II §§ 3-24, 26-31, 33-34, 36, 38-41, 47, 49-51, 55-57, 59-61, 63-70, 75-86: not read line by line.
+- The later English term "molecular chaos": no source for its first use was searched.
+- Part I, § 7 (pp. 47-53, eqs. 39-49): the equations are not copied into this report; `check_r19.py` holds those it checks.
+- Differences from 1872 and 1877: the older texts were taken from chapters 24 and 28, not reopened.
+- Sites: archive.org served page images and OCR. One batch of page downloads ran past the time limit and was run again. No site refused a request.
+- Page images compared by this agent for quotations or numbers: p. 21 definition (I, leaf 33); p. 38 sentence and eq. 33 (I, leaf 52); p. 58 formula (I, leaf 72); preface of Part II (II, leaves 9-10); p. 253 sentence (II, leaf 271); preface of Part I (I, leaves 9-10).
+- Scripts (all PASS): `code/ch31/step6-checks/gastheory/check_r19.py`, `check_r21.py`, `check_report.py`. `fetch.py` in the same folder is a downloader, not a check.
+
+## REPORT 35.4 People, ties, Lübeck 1895 and images (file ch31-lives.md)
+
+STATUS: COMPLETE
+
+# Chapter 31, lives (stage S6b)
+
+## Main findings
+1. Lübeck 1895: discussion on Tuesday 17 and Thursday 19 September (Tageblatt, IMG); Ostwald's general lecture on Friday 20 September, after the discussion. The content of the discussion is not printed there.
+2. Ties with a document: Boltzmann-Helm, Boltzmann-Ostwald, Boltzmann-Schütz (Nature 51, 1895), Planck-Zermelo (assistant Dec 1894 - Sep 1897), Planck-Ostwald (letters R; the 1896 print evidence is one-way).
+3. "Boltzmann and Planck together demolished energetics" is not supported: Planck recalls that Boltzmann did not welcome Planck as a second (R).
+4. Ostwald's breakdown at the end of 1895 and leave in summer 1896 (R).
+5. Boltzmann: documented eye disease 1888; illness and the Duino death 5 September 1906 (act and date only; no motive).
+
+## Flags for the team lead
+- LIVES.md Boltzmann sheet says it covers 1844 to 1873 only; 1873-1889 is not there except through chapter 28 material.
+- Conflicts: Schütz birth year 1868 / 1867; Boltzmann death 5 / 6 September; Ostwald's 1892 catalogue manuscript (accepted / declined); Planck 1889 rank; HU biography puts the doctorate in Berlin.
+
+Method marks: D document, R recollection, H historian; IMG page image seen, OCR machine text, REC record or web text, SEC secondary.
+
+## Ties: Luebeck 1895 and energetics (all IMG unless marked)
+
+Items: Ann. 57 = `sim_annalen-der-physik_1896_57_1` (p. 39 = leaf 50, p. 71 = leaf 82, p. 72 = leaf 83, p. 73 = leaf 84, p. 78 = leaf 89); `..._57_4` (p. 646 = leaf 57, p. 656 = leaf 67); `..._58_1` (p. 154 = leaf 165, p. 159 = leaf 170, p. 165 = leaf 176); `..._58_3` (p. 595 = leaf 184).
+
+- Boltzmann, "Ein Wort der Mathematik an die Energetik", Ann. 57, 39-71. Dateline p. 71: "Wien, den 2. November 1895."
+- Planck, "Gegen die neuere Energetik", Ann. 57, 72-78. Dateline p. 78: "Berlin, December 1895." Names no living opponent: the planck task read all seven pages, 72-78, on the image. A search of the OCR of the whole article (pp.72-78) finds no "Ostwald", "Helm", "Boltzmann" or "Mach".
+- Helm, "Zur Energetik", Ann. 57, 646 ff. p. 646: answers Boltzmann by name. p. 656: "aber ich habe bei Ueberreichung des Berichtes in Luebeck diesen Fehler ausdruecklich bezeichnet" (D, IMG). p. 647 (OCR): "Ich habe sogleich, als ich in Luebeck seine Einwaende hoerte, die Verbesserung der Form zugegeben".
+- Ostwald, "Zur Energetik", Ann. 58, 154 ff. No dateline of the reply found ("Berlin, den 29. Februar 1896" in the OCR ends a different article, on absorption of waves in rocks). p. 154: "Wenn die Verhandlungen auf der Luebecker Naturforscherversammlung zwar kein Einverstaendniss, aber doch einen Ausgleich ... ergeben zu haben schienen, so ist durch eine in diesen Annalen erschienene Abhandlung von Hrn. Boltzmann ein solcher Anschein auf das Vollstaendigste zerstoert". p. 159: "Im folgenden Jahre (1892) erhielt ich von Hrn. Boltzmann die Einladung, eine Skizze der Energetik fuer die wissenschaftliche Beilage des Katalogs der Ausstellung mathematischer Instrumente in Muenchen zu schreiben." He sent the sketch to Boltzmann "mit der Bitte um ruecksichtslose Kritik"; Boltzmann agreed to take it. p. 165: thanks Boltzmann for the care; names "ein anderer Gegner", footnote "M. Planck, Wied. Ann. 57. p. 78. 1896".
+- Boltzmann, "Zur Energetik", Ann. 58, 595-598 (OCR): names Planck and Helm; "Waehrend der Correctur kommt mir H. Ostwalds Replik (p. 154) zu Gesichte."
+- Boltzmann on Helm at Luebeck, Ann. 57 (OCR, section II par. 14): "da ich dieselben beim muendlichen Vortrage nicht verstand und dieser noch nicht gedruckt vorliegt."
+- Boltzmann section III par. 17 (OCR): "Hr. Ostwald in der letzten allgemeinen Sitzung zu Luebeck".
+
+## Luebeck programme, from the daily sheet (IMG)
+Item: `Tageblatt der 67. Versammlung ... in Luebeck vom 16. bis 21. September 1895`, LMU scan https://epub.ub.uni-muenchen.de/11458/1/4H.lit.2300_67.pdf (76 PDF pages; page numbers below are printed page / PDF page).
+- p. 20-21 / PDF 11: announced talks. Math section: "14. Professor Dr. Helm in Dresden: Ueber Energie (mit Abtheilung 2 ... sowie 3, Chemie)"; "Dr. Schuetz in Goettingen: a) Ueber eine verwandte Gruppe thermodynamischer, electrodynamischer und astrophysikalischer Thatsachen. b) Ueber die analytischen Bilder der Naturerscheinungen".
+- p. 69 / PDF 35: order for Tuesday 17 Sept, 9 Uhr, Turnhalle: Helm, Boltzmann ("Ueber eine stetige, nicht differentiirbare Function ..."), Rydberg, Schuetz, Sommerfeld. p. 69 also: chemistry and physics agree joint sessions Tuesday 9-12 and Thursday 3-5.
+- p. 105 / PDF 53: held on Tuesday 17 Sept in physics: Helm "Ueber Energie", Schuetz (Goettingen), Sommerfeld, ...; resolution "Fortsetzung der Discussion ueber Energie".
+- p. 125 / PDF 64: programme for Thursday 19 Sept, 9 Uhr, Haupt-Turnhalle: "Fortsetzung der Discussion zum Vortrage von Prof. Helm"; morning chair Prof. von Oettingen; afternoon chair Boltzmann.
+- p. 143 / PDF 72: held Thursday 19 Sept 9 Uhr: "Fortsetzung der Discussion zum Vortrage von Prof. Helm (Dresden)". Boltzmann's function talk is not in the list of talks held.
+- Ostwald lecture: Z. phys. Chem. 18, 305 (leaf 314 = p. 305 by page_numbers.json, checked on the image; leaf 318 = p. 309): "gehalten in der dritten oeffentlichen Sitzung ... am 20. September 1895" (IMG). Friday, after the two discussion days.
+
+
+# Supporting persons and ties (part 20)
+
+## Ignaz Robert Schütz
+- Dates: born 14 June 1868, Brüsau (Březová); died 12 Aug 1927, Brno. SEC: German Wikipedia (https://de.wikipedia.org/wiki/Ignaz_Robert_Sch%C3%BCtz) and Brno city encyclopedia (https://encyklopedie.brna.cz/home-mmb/?acc=profil-osobnosti&load=4865, birth given as 14.6.1868). CONFLICT: the GND record (https://lobid.org/gnd/1126069310) gives 1867.
+- Posts: doctorate Munich 1894 under Boltzmann (REC, Mathematics Genealogy Project id 66578: "Allgemeine Lösung der Magnetisirungs-Gleichungen für den Ring"); first assistant to Boltzmann 1891–1894 (SEC, German Wikipedia); assistant for theoretical physics in Göttingen from 1894 until Wiechert in 1897 (REC: finding aid of Göttingen University Archive, UAG Kur.Alt.4.V.h.35, https://d-nb.info/1156951461/34). Later journalist in Brno (SEC).
+- D, tie, IMG: Boltzmann, "On Certain Questions of the Theory of Gases", Nature 51, 28 Feb 1895, p.415 (https://archive.org/details/sim_nature-uk_1895-02-28_51_1322, leaf 6): "I will conclude this paper with an idea of my old assistant, Dr. Schuetz. We assume that the whole universe is, and rests for ever, in thermal equilibrium." The idea ends: "The summits of the curve would represent the worlds where visible motion and life exist." Signed "Ludwig Boltzmann. Imperial University of Vienna." Original language English.
+- Class: Tie through the post (assistant 1891-94, SEC; "my old assistant", D). The idea itself: acknowledgement in print; no answer by Schütz found. [Corrected at integration, 2026-12-22.]
+- Schütz also announced two talks at Lübeck 1895 (Tageblatt pp.20-21) and was in the held list for 17 Sept (p.105).
+
+## Ernst Zermelo (born 27 July 1871 Berlin, died 21 May 1953 Freiburg)
+- H, main source of the post (L31-P21; opened by the planck task): NDB 28 (2024) 659-660, V. Peckhaus, "1894–97 war er Assistent von Max Planck", https://www.deutsche-biographie.de/sfz143025.html.
+- Assistant to Planck at the Berlin Institute for Theoretical Physics, Dec 1894 to Sept 1897 (SEC: Ebbinghaus, Ernst Zermelo, Springer 2007, sect. 1.2, publisher sample http://download.e-bookshelf.de/download/0000/0114/21/L-G-0000011421-0002344702.pdf).
+- D quoted in SEC (documents not opened): Zermelo to Felix Klein, 19 July 1897: since the doctorate of October 1894 assistant to Planck "for almost three years" (English from Ebbinghaus). Planck, 7 July 1896: "extraordinarily satisfied" with Zermelo, who used a special mathematical talent "in an utmost conscientious manner" (Ebbinghaus's English). Planck assessment of 3 Nov 1897.
+- Doctoral thesis defence 6 Oct 1894, thesis II: "Mit Unrecht wird der Physik die Aufgabe gestellt, alle Naturerscheinungen auf Mechanik der Atome zurückzuführen." (SEC quoting the printed dissertation).
+- Ebbinghaus says Zermelo published against Boltzmann "backed by Planck": SEC judgement, not a document. Heard Planck's heat theory course in winter 1893/94 (SEC).
+- Tie Planck–Zermelo: PROVED (employment), through SEC and REC.
+
+## Samuel Hawksley Burbury (18 May 1831 – 18 Aug 1911)
+- REC: DNB 1912 supplement, https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1912_supplement/Burbury,_Samuel_Hawksley. Born Kenilworth; 15th wrangler 1854; bar 1858; parliamentary bar from 1860, "increasing deafness compelled him to take chamber practice only", retired 1908; FRS 1890; died London.
+- Obituaries: Bryan, Nature 87 (1911) 281-282; Proc. Roy. Soc. A 88 (not opened).
+
+## Edward Parnall Culverwell (1855 – 15 April 1931)
+- REC: Nature 127 (6 June 1931) 862 obituary abstract (https://www.nature.com/articles/127862b0.pdf): born 1855; fellow of Trinity College Dublin 1883; died 15 April 1931. Professor of Education 1905-15 (Who Was Who record). CONFLICT: Who Was Who gives the death date as 17 April 1931.
+
+## Kirchhoff (lectures that Planck edited)
+- IMG/OCR: Kirchhoff, Vorlesungen über die Theorie der Wärme (vol. 4 of the lectures), ed. Planck, "Vorwort des Herausgebers", dated "Berlin, im December 1893." Signed "Max Planck." (OCR; https://archive.org/details/rcin.org.pl.WA35_14012_5266_Vorlesungen_73731). Planck states that the book gives the Berlin lectures of summer 1876, 1878, 1880, 1882, 1884 from Kirchhoff's own notebook; thanks Dr. Eugen Röber.
+
+## Clausius edition
+- OCR: Clausius, Die mechanische Wärmetheorie, vol. 3 (kinetic theory of gases), 2nd ed., edited by "Dr. Max Planck und Dr. Carl Pulfrich", 1889–1891; preface "Berlin und Bonn, im November 1890." (https://archive.org/details/diemechanischew04claugoog). Preface says Clausius worked on the volume until shortly before the death of Clausius (OCR).
+
+## Dates of the other supporting and brief persons
+- Georg Ferdinand Helm, born 15 March 1851 Dresden, died 13 September 1923 Dresden (REC: NDB 8 (1969) 490 f., https://www.deutsche-biographie.de/gnd116690593.html). One Wikipedia infobox gives 12 September: conflict, NDB preferred. Professor at the Dresden Polytechnic/TH from 1888, full professor 1892; married 1881 Elise Zeuner (1858-1928), the recipient of the Lübeck letters.
+- Henri Poincaré, born 29 April 1854 Nancy, died 17 July 1912 Paris (REC: MacTutor, https://mathshistory.st-andrews.ac.uk/Biographies/Poincare/).
+- Helmholtz, 1887-1894: use the existing LIVES.md sheet (HL17, HL21 president of the PTR 1888, HL22 died 8 September 1894). Not searched again. New for this chapter: proposal of Planck for the Academy 1894 (REC, HU Berlin biography).
+- Kirchhoff (1824-1887): died before the chapter window; only the lectures that Planck edited and the objection to the dissertation (R).
+- Boltzmann radiation notes: Berl. Ber. 1897 S.660-662 and 1016-1018, 1898 S.182-187 (EVIDENCE.md step 5; belongs to chapter 33).
+
+
+# Planck 1879-1898 and Ostwald 1891-1898 (part 30)
+
+Planck recollections below come from: Planck, Vorträge Reden Erinnerungen (Springer reprint; https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen), two chapters with parallel but not identical wording: "Persönliche Erinnerungen aus alten Zeiten" (about pp.41-53) and "Wissenschaftliche Selbstbiographie" (written 1945; from p.54). Type R. The quotes on Lübeck below are from the Selbstbiographie, pp.62-63; p.63 = leaf 64, IMG. The volume is in copyright: quote short.
+
+## Planck, life table
+| Date | Event | Source, type, access |
+|---|---|---|
+| 23 Apr 1858 | born Kiel, family of jurists; to Munich 1867 (father called there) | BBAW member page; MPG; REC |
+| 28 Jun 1879 | oral doctoral examination Munich; chair of commission Ludwig Seidel; examiners Jolly (physics), Bauer (mathematics), A. von Baeyer (chemistry); opponents at the promotion Carl Runge and Adolf Hurwitz; dissertation "Über den zweiten Hauptsatz der Wärmetheorie", Munich 1879 (so Planck's recollection; the title page has "der mechanischen Wärmetheorie", see ch31-planck) | Planck, R, OCR |
+| 1879 | reception: none; "Der Eindruck dieser Schrift in der damaligen physikalischen Öffentlichkeit war gleich Null" (Physikalische Blätter 14 (1958) 146 reprint of the Selbstbiographie). Teachers passed it because they knew Planck from the practical work | R, SEC reprint |
+| 1880 | habilitation Munich; Privatdozent 1880-85 | MPG, HU Berlin; REC |
+| spring 1885 | call to Kiel (ao. Professor), arranged with Althoff; Planck says Gustav Karsten, Kiel physics professor, was a friend of the father | Planck R, OCR |
+| 1887 | marries Marie Merck; Göttingen prize essay on energy, second prize (completed in Kiel) | MPG REC; Planck R |
+| 1888-1893 | children Karl (1888), twins Emma and Grete (1889), Erwin (1893) | MPG REC |
+| 1889 | Berlin, successor of Kirchhoff, ao. Professor first; full professor 1892 | Planck R; MPG; BBAW says 1889 "Ordinarius" (CONFLICT; MPG and HU Berlin say ao. 1889, o. 1892) |
+| 1889-1891 | edits with Pulfrich vol. 3 of Clausius, Mechanische Wärmetheorie (preface Nov 1890) | OCR |
+| Dec 1893 | preface to Kirchhoff's heat lectures | OCR |
+| 10 May 1894 (confirmed 11 Jun 1894) | ordinary member of the Prussian Academy; proposal by Helmholtz (HU Berlin biography, REC); Antrittsrede 28 Jun 1894, Sitzungsber. 1894 II 641-644 (bibliography planck.bbaw.de/schriften.pdf; speech NOT opened) | REC |
+| Dec 1894 - Sep 1897 | Zermelo is assistant | see part 20 |
+| Dec 1895 | "Gegen die neuere Energetik" (dated Berlin, December 1895) | IMG |
+| 1895-1898 | radiation work: Berl. Ber. 1895 I 289-301; 1896 I 151-170; 1897 I 57-68; 1897 II 715-717, 1122-1145; 1898 II 449-476 | bibliography planck.bbaw.de; REC (papers not opened; chapter 33) |
+| 1898 | edits Kirchhoff, Abhandlungen über mechanische Wärmetheorie (Ostwald's Klassiker 101) | bibliography; REC |
+
+Conflict for the reader: the HU Berlin biography says the 1879 doctorate was at Berlin with the title "Über den 2. Hauptsatz der mechanischen Wärmetheorie"; Planck, BBAW and the title footnote say Munich. Use Munich.
+
+Four marks, Planck: whole life: entrance: jurist family, Munich Gymnasium, Munich and Berlin study, doctorate 1879 (documented above). Exit of the whole life (1947) is outside this chapter: give only as date (4 Oct 1947, Göttingen; BBAW REC). Setback with outcome: dissertation ignored, years waiting for a chair; outcome Kiel 1885 (R). Change: move to Berlin 1889 as Kirchhoff's successor, contact with Helmholtz (R). Stakes (what could be lost): career as a theoretical physicist when the subject did not count as a separate one (R: "die theoretische Physik damals noch nicht als besonderes Fach galt").
+
+## Planck on the Lübeck period (all R, 1945, OCR)
+- On energetics: "Gegen die Autorität von Männern wie W. Ostwald, Ch. Helm, E. Mach war eben nicht aufzukommen." (Selbstbiographie p.62, OCR; the parallel chapter reads "Ch. Helm" in OCR.)
+- "Ich selber konnte dabei nach dem Gesagten nur die Rolle eines Sekundanten von Boltzmann spielen, dessen Dienste von diesem freilich gar nicht anerkannt, ja nicht einmal gern gesehen wurden." (p.63, IMG) Reason given: Planck was then not only indifferent but somewhat opposed to atomism, and took the entropy law as exact without exception. This is a recollection. Print of the time: in 1891 Planck speaks of finding by experiment the limit "vielleicht auch des zweiten Hauptsatzes überhaupt" (ZPC 8, p. 656; ch31-planck). [Corrected at integration, 2026-12-22.]
+- On Zermelo: "ein talentvoller Schüler von mir, E. Zermelo" (p.63, IMG) pointed out the gap; Boltzmann answered "dem jungen Zermelo mit beißender Schärfe, von der auch ein Teil mich selber traf, weil doch die Zermelosche Arbeit mit meiner Genehmigung erschienen war." Boltzmann kept an irritated tone, in print and in private correspondence, until late in life, when Planck reported the atomistic foundation of the radiation law and got friendly agreement.
+- On Ostwald: "ein ausgedehnter Briefwechsel mit Wilhelm Ostwald", critical but "immer im freundschaftlichen Ton"; subject: Ostwald's three "energies"; Planck replied that there is no "Volumenenergie" in Ostwald's sense.
+- Consequence for the chapter: "Boltzmann and Planck together demolished energetics" is NOT supported as an alliance: Planck calls the help unrecognised and unwelcome (R), and Boltzmann in Dec 1895 / Jan 1896 is printed beside Planck, not with Planck.
+
+## Ostwald 1891-1898
+Source: Ostwald, Lebenslinien, Teil 2 (1927), type R. Scan: https://hdl.handle.net/10062/38219 (Tartu, not opened page by page). Transcription with page marks: http://www.zeno.org/Naturwissenschaften/M/Ostwald,+Wilhelm/Lebenslinien/Zweiter+Teil/ (chapters 8 and 9). Ostwald died 1932, so the text is out of copyright in the EU.
+- Spring 1895: at Locarno, exhausted; drafted half of the Lübeck lecture in Munich on the way home (Teil 2, pp.211-213).
+- Lübeck, pp.180-184 (quoted in Mitteilungen der Wilhelm-Ostwald-Gesellschaft 3 (1998) 1, https://www.wilhelm-ostwald.de/joomla/attachments/article/139/Mitt.%20WOG%203(1998)1.pdf; SEC quoting R): "Bei der Aussprache fand ich mich vor einer geschlossenen Gegnerschaft." Helm the only comrade; Ostwald says the chairman Wislicenus put the general lecture on one of the last days, which spoiled the debate; "gingen wir auseinander ohne daß einer den anderen überzeugt hätte"; Helm protested at the end that they had come to a discussion, not to an "Abschlachtung".
+  - CHECK against documents: Tageblatt confirms the order (discussions Tue 17 and Thu 19 Sept, Ostwald's lecture Fri 20 Sept). Helm's letter (in Katalog H) confirms Helm's protest and Boltzmann's apology.
+- End of 1895: breakdown: "Schlaflose Nächte, niedergedrückte Stimmung ... Unfähigkeit zur Arbeit" "traten Ende 1895 bei mir auf" (pp.213-214). Flechsig (psychiatrist) advised complete rest; leave for summer semester 1896 granted; March 1896 Bordighera, May Isle of Wight (Freshwater Bay), about three months without scientific work (pp.214-219); back in office autumn 1896 (p.220). Ostwald names Lübeck as able to knock over a strong man.
+  - Matches the Annalen 58 reply (p.154): Ostwald cites the "necessity of a restriction of my work". 
+Four marks, Ostwald (chapter scope 1891-1898 only; whole life belongs to chapter 30): setback: breakdown, outcome recovery 1896; change: turn from special science to general philosophy (R, p.213); stakes: thought the scientific work was at an end (R, p.214). Entrance and exit: see chapter 30 (ch30-lives).
+
+
+# Boltzmann 1889-1906 (part 40)
+
+FLAG for the team lead: the Boltzmann sheet in LIVES.md states that it covers "1844 to 1873; nothing after 1873" (about lines 5167-5190). The years 1873-1889 are in LIVES.md only through the chapter 28 material. 
+
+Main source: W. Höflechner (ed.), Katalog "Ludwig Boltzmann 2006", Graz (https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf; 121 PDF pages; "p." below = PDF page). Type H (it quotes documents D). In copyright: quote short. Access: REC (PDF text layer).
+
+## Life table
+| Date | Event | Source |
+|---|---|---|
+| 26 Mar / 14 Apr 1888 | eye-clinic attest (Prof. Isidor Schnabel, Graz): extreme myopia in both eyes by Staphyloma posticum, still progressing; absolute scotoma in the left eye; advice to spare the eyes (document quoted, D via H), p.39-40. Krafft-Ebing report Jun 1888. Context: the Berlin call, which Boltzmann gave up (appointment revoked 9 July 1888 per Katalog p.42) | H quoting D |
+| 23 Oct 1889 / 3 Nov 1889 | Lommel's motion in Munich; Boltzmann's letter to Lommel | p.43 |
+| 6 Jul 1890 | appointed professor of theoretical physics Munich; resigns Graz 9 Jul; released 13 Aug 1890 | p.43 |
+| 16 Jul 1890 | farewell speech Graz | Populäre Schriften footnote, OCR |
+| 1890-1894 | Munich: outside Lommel's institute; co-director of the mathematical-physical seminar; "Hofbräuhausgesellschaft"; daughter Elsa born 1891; summer 1892 Seehausen; Oct 1892 to Loschmidt: living there not better than in Austria; assistant Schütz 1891-94 | p.43-49 |
+| 7 Jan 1893 | Stefan dies; 24 Feb 1893 Boltzmann declines Vienna; 2 Apr 1894 willing; 20 Jun 1894 appointed Vienna | p.50 |
+| 15 Aug 1894 | honorary doctorate (of laws) at Oxford; took part in person in the gas-theory discussion of the British Association, answered FitzGerald (Katalog p.46). So the story "Boltzmann attended Oxford 1894" is SUPPORTED (H; also Katalog exhibit 70 diploma; type D for the talks: Bryan, Nature 51 p. 31, and Culverwell, pp. 78-79, see ch31-recurrence) | p.46 |
+| Sep 1894 | 66th Naturforscher meeting in Vienna (talk on airships) | p.54 |
+| 1894-1900 | Vienna, Türkenstraße 3 flat in the institute building (H; conflict: his letter in Nature 52 p. 221 is dated "9 Tuerkenstrasse, Vienna, June 20", D); lectures a burden; assistant Gustav Jäger 1894-97 | p.50, p.62 |
+| 17-19 Sep 1895 | Lübeck (part 10) | D |
+| 12 Feb 1898 | to Felix Klein: in a neurasthenic attack, fear "daß die ganze H-Kurve ein Unsinn sei" (quoted D via H) | p.58 |
+| 1899-1900 | Leipzig call; 10 Apr 1900 request for release; summer 1900 left Vienna "in völliger Verwirrung" (H's words); 17 Aug 1900 appointment Leipzig | p.65-66 |
+| spring 1899 | Henriette Boltzmann writes to Ostwald, secretly, to press for the Leipzig call: in Vienna her husband "fühlt ... sich so maßlos unglücklich" (D quoted in H, p.66) | H quoting D |
+| Nov 1900 | Leipzig inaugural lecture | Pop. Schriften, OCR |
+| Jul-Oct 1901 | Mediterranean journey with son Arthur Ludwig | H p.70 |
+| 1 Jun 1902 | appointed Vienna again; Oct 1902 inaugural lecture: third time in Vienna; first lecture 33 years before in Graz (OCR) | H p.74; Pop. Schriften |
+| 1903 on | lectures on natural philosophy (successor to Mach's chair duties) | H |
+| 1904 | answers Ostwald's lecture on happiness in the Vienna Philosophical Society; thanks Ostwald for "den hohen Genuß und die mannigfaltigen geistigen Anregungen" (Pop. Schriften no.20, p.364ff, OCR) | OCR |
+| 26 Dec 1904, 16 Jan 1906 | letters to Brentano on neurasthenia (Katalog p.78 and p.83: philosophy "often to blame", Boltzmann's words) | H quoting D |
+| last years | eyes worse: colleagues wrote large for Boltzmann; a reader engaged; wife wrote lecture manuscripts; asthma, bronchial catarrh | p.78 |
+| 5 May 1906 | dean reports severe neurasthenia to the ministry; lectures on natural philosophy drop | H p.83-84 |
+| 5 Sep 1906 | dies at Duino; secondary sources report suicide (newspapers of 7 Sep not opened; manner not stated here). No motive. CONFLICT: Saxon Academy archive gives 6 Sep | SEC; ÖBL https://www.biographien.ac.at/oebl_1/100.pdf |
+| 8 Sep 1906 | funeral, Döbling cemetery | SEC |
+
+Four marks (1889-1906 addition): exit: Duino (above); setbacks: Berlin reversal 1888 (outcome: Munich 1890), Leipzig crisis 1900 (outcome: back to Vienna 1902), illness 1904-06; change: experimental and Graz professor to theoretical professor and then philosophy lecturer; stakes: eyesight (the 1888 attest), ability to work. Entrance: see earlier parts of LIVES.md and ch28.
+
+
+# Image register (part 50)
+
+Licence data = extmetadata and the wikitext of each usable file page, read through the Commons API. Nothing was downloaded into ROOT. File URL form: https://commons.wikimedia.org/wiki/File:<name with underscores>.
+
+## Usable under W1b (basis stated; maker with death year, or PD by age)
+| # | Subject | File | Maker, date | Basis / licence | Caveat |
+|---|---|---|---|---|---|
+| I1 | Boltzmann, lithograph 1898 | Ludwig Boltzmann 1898.jpg (448x647); larger copy Boltzmann 10566.jpg (805 px) | Rudolf Fenzl (1867-1908), 1898 | PD-old-70; University of Vienna image | small |
+| I2 | Boltzmann carte de visite | Ludwig Boltzmann by Leopold Bude (Kunstbibliothek Berlin).jpg (946x1500) | Leopold Bude, 1870-1885 | PD-old-100; SMB object 1817303 | Bude 1840-1907 (Wikidata Q34457051) |
+| I4 | Boltzmann, Gastheorie 1896, title page | Boltzmann, Ludwig – Theorie der Gase ... 1896 – BEIC 10990650.jpg | 1896 book | PD-old-70 expired; BEIC | |
+| I7 | Ostwald portrait | Ostwald-Klamroth.jpg (311x458) | Anton Eduard Klamroth (d. 1929, file page), before 1905 | PD-old-auto-expired (PD-Art) | small |
+| I8 | Ostwald, photogravure | Wilhelm Ostwald 01.jpg (ZPC 46, 1903) | unknown; published 1903 | PD Old | anonymous, publication year documented (1903): meets W1b |
+| I9 | van 't Hoff and Ostwald | Van 't Hoff und Ostwald 01.jpg (ZPC 50, 1905) | Photogravure Bruckmann, 1905 | PD Old | publication year documented |
+| I10 | Helmholtz, painting 1891 | Hermann von Helmholtz by Hans Schadow.jpg | Hans Schadow (d. 1924), 1891 | PD-old-100 tag; BBAW archive | death year 1924 stated in the file page licence tag |
+| I11 | Poincaré 1887 | Poincare.jpg (283x388) | Eugène Pirou (1841-1909) | PD-old-100 | small |
+| I13 | Lübeck map 1890 | Lübeck MKL Bd. 10 1890 (128444154).jpg | Meyers Konversations-Lexikon 1890 | PD Meyers; publication year documented | a map, not the meeting |
+
+## Doubtful: anonymous maker and no documented publication year (W1b not met)
+| # | Subject | File | Maker, date | Basis / licence | Caveat |
+|---|---|---|---|---|---|
+| I3 | Group: Boltzmann, Nernst, Arrhenius, Kohlrausch, Streintz, Klemenčič, Graz | Boltzmann-grp.jpg (1024x685) | unknown, Oct 1887 | "author died more than 100 years ago" tag; University of Graz | anonymous: publication year not documented on the page |
+| I5 | Physikalisch-chemisches Institut Leipzig, pen drawing | Federzeichnung des Physikalisch-chemischen Instituts, Leipzig.jpg | unknown, 1898 | PD-old-70; Wilhelm-Ostwald-Institut archive | anonymous; publication of 1898 inferred from date |
+| I6 | Same institute, floor plans | Grundriss PCI Erdgeschoss / 1. Obergeschoss, Universität Leipzig.jpg | unknown, 1898 | as I5 | |
+| I12 | Kirchhoff | Gustav Robert Kirchhoff.jpg (2425x3417) | unknown, 19th c. | PD-old-100; Smithsonian Libraries SIL14-k002-03 | anonymous: check publication year |
+| I14 | Planck 1878 | Max Planck 1878.GIF (332x441) | unknown, 1878 | PD Old tag | anonymous, source a university web page; publication not documented: weak |
+
+## Public-domain title and text pages from scans (by age; not on Commons)
+| # | Page | Source |
+|---|---|---|
+| S1 | Ostwald's lecture, first page, ZPC 18 (1895) p.305 | archive.org sim_zeitschrift_physikalische_chemie_1895_18, leaf 314 |
+| S2 | Planck, "Gegen die neuere Energetik", p.72 | archive.org sim_annalen-der-physik_1896_57_1, leaf 83 |
+| S3 | Boltzmann, "Ein Wort der Mathematik an die Energetik", p.39 | same, leaf 50 |
+| S4 | Boltzmann with the Schütz idea, Nature 51 p.415 | archive.org sim_nature-uk_1895-02-28_51_1322, leaf 6 |
+| S5 | Lübeck Tageblatt, programme pages (discussion 17 and 19 Sept) | https://epub.ub.uni-muenchen.de/11458/1/4H.lit.2300_67.pdf, PDF pages 35, 53, 64, 72 |
+| S6 | Kirchhoff heat lectures, Planck's preface | rcin.org.pl scan on archive.org (check the holder's reuse terms) |
+| S7 | Clausius vol. 3 edited by Planck and Pulfrich, title | archive.org diemechanischew04claugoog (Google scan, allowed) |
+
+Caveat for the "sim_" scans: the page images are microfilm scans of 1895-1896 prints; the works are public domain.
+
+## Rejected or doubtful
+- HL Damals – Haupt-Turnhalle.jpg (hall of the 1895 meeting, 1901 view): unknown maker, source a modern calendar leaf ("Kalenderblatt"); PD-anon-70-EU tag only. Publication year of 1901 not documented: do not use without the original postcard. This is the only image of the Lübeck hall found.
+- Holstentor 03.jpg and Boltzmann2.jpg: "PD US" categories; PD-US-only rule: reject unless another basis is shown.
+- Henri Poincaré in 1880s.jpg: PD-US expired only.
+- Ernst Zermelo 1900s.jpg: Italian 20-year rule, Getty credit: reject. (UAZ) AB.1.1165 Zermelo.tif (Schmelhaus, Zurich 1914): later than the chapter; maker death year not checked.
+- Boltzmann-Ludwig.jpg (1902, University of Vienna): anonymous, no publication year: doubtful.
+
+## Not found: scope of the search
+Commons API only. Category member lists (first 50 files): Ludwig Boltzmann (46 files, complete), Max Planck, Wilhelm Ostwald, Hermann von Helmholtz (these three have more than 50: not complete), Gustav Robert Kirchhoff, Arnold Sommerfeld, Henri Poincaré, Ernst Zermelo. File-title search "intitle:Boltzmann" (153 hits, all titles filtered for family and house words: none). Empty or no suitable result: categories Georg Helm, Samuel Hawksley Burbury, Duino Castle; text searches (limit 14) for the Munich and Vienna institutes, Leipzig institute 1900, Duino. Culverwell and Schütz: not searched as categories. The Royal Society has a Burbury portrait (RS.7820), marked copyright by the holder. This is not proof that no image exists.
+
+
+# Ties, timeline, stories, gaps (part 60)
+
+## Ties (class: Tie / Judgement in print / Use of work)
+| Pair | Dated act, both directions | Type, access | Class and verdict |
+|---|---|---|---|
+| Boltzmann - Helm | Lübeck discussion 17 and 19 Sept 1895; Boltzmann Ann. 57 p.39; Helm Ann. 57 p.646 answers Boltzmann by name; Helm's letters to Elise (quoted in H) | D, IMG | Tie: PROVED |
+| Boltzmann - Ostwald | 1891-92 Halle remark, invitation to the Munich exhibition catalogue (Ostwald Ann.58 p.159), Boltzmann's letter to Ostwald June 1892 (Katalog, D via H); Lübeck 1895 (Tageblatt, Ostwald R); Ann. 57 and 58 (1896); Leipzig call 1898-1900 (Ostwald inquires Dec 1898; Henriette Boltzmann writes to Ostwald spring 1899); Boltzmann's reply to Ostwald's happiness lecture 1904 | D/H/R | Tie: PROVED (friendship and dispute). CONFLICT on the 1892 catalogue manuscript: Ostwald says Boltzmann agreed to take it; the Katalog says Boltzmann and Dyck declined it |
+| Planck - Ostwald | correspondence from about 1889 (Planck R; Körber 1961 in copyright, not opened); Planck Ann.57 p.72-78 names no living opponent (all pages read on the image); he does name Ostwald in 1891 (ZPC 8 p. 655) and in the book of 1897 (p. 80); Ostwald Ann.58 p.165 names "M. Planck, Wied. Ann. 57 p.78" in a footnote | R for the letters; D (IMG) one way | Letters: tie (R). Energetics 1896: Judgement in print, then Ostwald's answer; no Planck reply found; scope of that search: the contents OCR of Annalen vols. 58 and 59 only |
+| Planck - Boltzmann | Munich Academy 1894, Ann. 55 (1895) 220-224 (EVIDENCE.md step 5); Ann. 57 (1896) Planck beside Boltzmann; Planck R on the Zermelo sharpness and on the friendly agreement late in life; radiation notes 1897-98 (chapter 33) | D, R | Tie: PROVED. "Allies" in 1895-96: NOT supported (Planck R: help not recognised, not welcome) |
+| Planck - Zermelo | assistant Dec 1894 - Sept 1897; Planck's assessment 7 Jul 1896; Planck R: paper appeared "mit meiner Genehmigung" | SEC quoting D; R | Tie: PROVED |
+| Boltzmann - Zermelo | Ann. 57 (pp. 485, 773), 59 (p. 793), 60 (p. 392), and Wien. Ber. 106 (recurrence report) | D | print dispute, answered: Tie (details: recurrence agent) |
+| Boltzmann - Schütz | Schütz assistant 1891-94; Nature 51 p.415 | D, IMG | Tie: PROVED |
+| Planck - Kirchhoff | Planck edits the heat lectures (preface Dec 1893); Planck R: Kirchhoff rejected the content of the dissertation | R, OCR | objection: R only; edition: documented; Kirchhoff died 1887, so no act in return |
+| Planck - Helmholtz | Helmholtz proposed Planck for the Academy 1894 (HU biography, REC); Planck R: Helmholtz probably never read the dissertation | REC, R | Tie at REC level; the proposal document not opened |
+| Planck - Clausius | edition 1889-91 after Clausius died; letters unanswered (R, step 5) | OCR, R | no tie in life |
+| Boltzmann - Culverwell, Burbury | Nature 1894-95 (recurrence report); Oxford, Aug 1894, Boltzmann present (Bryan, Nature 51 p. 31, D; Katalog p.46, H) | D, H | Tie: print dispute with answer. Burbury's presence at Oxford is not found |
+| Boltzmann - Poincaré | no contact found. Boltzmann accepts the recurrence theorem and answers its use by Zermelo (Ann. 57; Wien. Ber. 106); he judges Poincaré's "Thermodynamique" in the preface of Gastheorie I | D | Use of work, and Judgement in print; no answer found |
+
+## Key documents quoted in the Katalog (H; PDF pages; access REC)
+- p.48, Boltzmann to Ostwald, June 1892: "Dem Dogma, daß die Natur nur mechanisch (aus Atombewegungen) erklärt werden könne, möchte ich nicht das andere, daß sie nicht daraus erklärt werden könne und dürfe, entgegenstellen."
+- p.53, Katalog: Boltzmann was set on provoking "eine Debatte a la british association".
+- p.53-54, Sommerfeld (R, 1944): "Der Opponent war Boltzmann, sekundiert von Felix Klein." and the bull and fencer sentences.
+- p.54 (H): "Anwesend war auch Max Planck". Planck's presence at Lübeck rests on H here; I saw no document that puts Planck there.
+- p.55, Helm to his wife Elise after Tuesday (D quoted in H; archive source not located): Boltzmann began with friendly words and then attacked Helm's and Ostwald's work; then Klein, Nernst, Oettingen; "Ostwald und Boltzmann gerieten tüchtig aneinander"; 9 to after 12 o'clock in the large gymnasium, "ein paar hundert" present; Helm had already introduced himself and argued with Boltzmann in the street.
+- p.55, second letter two days later: no continuation on Tuesday afternoon; continued "heute früh" 9 to 11; Helm protested; Boltzmann "bäte um Verzeihung", said Helm's work was excellent; applause; about 150 people; v. Oettingen chaired.
+- p.56, Katalog: Boltzmann edited Maxwell, "Über physikalische Kraftlinien", for Ostwald's Klassiker (1898): contact resumed. Arrhenius's comment after the discussion (H).
+
+## Chapter timeline
+| Date | Event | Access |
+|---|---|---|
+| 1879 (oral exam 28 Jun) | Planck's dissertation, Munich | R OCR |
+| 1885 / 1889 | Planck to Kiel / Berlin | R, REC |
+| 1890 (6 Jul) | Boltzmann to Munich | H |
+| 1892 | Planck full professor; Boltzmann-Ostwald catalogue essay | REC, D |
+| 1893 (Dec) | Planck's preface to Kirchhoff's heat lectures | OCR |
+| 1894 (10 May; 20 Jun; 15 Aug) | Planck Academy; Boltzmann appointed Vienna; Boltzmann at Oxford | REC, H |
+| 1894 (Dec) | Zermelo becomes Planck's assistant | SEC |
+| 1895 (28 Feb) | Boltzmann, Nature, with Schütz's idea | IMG |
+| 1895 (17, 19, 20 Sept) | Lübeck: two discussion days (Tue, Thu), then Ostwald's lecture (Fri) | IMG |
+| 1895 (2 Nov; Dec) | Boltzmann "Ein Wort..." dated; Planck "Gegen die neuere Energetik" dated | IMG |
+| 1895 end - autumn 1896 | Ostwald's breakdown and leave | R |
+| 1896 | Ann. 57, 58 exchange; Zermelo's paper | IMG |
+| 1897 (Sept) | Zermelo leaves for Göttingen | SEC |
+| 1898 (12 Feb) | Boltzmann to Klein on the H-curve | H |
+
+## Usual stories
+1. "Boltzmann and Planck together demolished energetics at Lübeck." NOT supported. Planck's role at Lübeck: Planck is not named in the Tageblatt items that I read; Planck's paper is dated December 1895, after the meeting; Planck calls the support unrecognised (R). Boltzmann did "win" in the judgement of Sommerfeld (R, 1944) and by Helm's own report that the opposition was strong. Ostwald says nobody convinced anybody (R).
+2. The bull and the fencer. Sommerfeld, Wiener Chemiker-Zeitung 47 (1944) 25, quoted in the Katalog and in other secondary works. The original print was NOT opened. Label: recollection, 49 years later. Sommerfeld is on the Lübeck programme (Tageblatt), so presence is consistent. The same text calls the energy report Helm's.
+3. "Ostwald's lecture opened the debate." FALSE: the lecture was on 20 Sept, after the discussions of 17 and 19 Sept (Tageblatt; Ostwald R complains of the order).
+4. "Boltzmann attended the Oxford meeting 1894." SUPPORTED (D: Bryan, Nature 51 p. 31; H: Katalog p.46: took part in person; honorary doctorate 15 Aug 1894).
+5. Planck's dissertation was ignored: Planck's own recollection only (R). No review of 1879-80 searched exhaustively.
+6. Death of Boltzmann because of the opposition to atoms: no document supports a motive. State the act and date only.
+7. "Zermelo was Planck's assistant": SUPPORTED (SEC quoting Zermelo and Planck; NDB).
+
+## Not in the record (searched, not found)
+- Printed Verhandlungen of the Lübeck meeting (Helm's report II,1 pp.28-33; discussion): not found on archive.org; the ignt.de page lists scans that I did not check.
+- Any stenographic record of the discussion.
+- A Planck reply to Ostwald's footnote of 1896 (searched: contents OCR of vols. 58 and 59 only).
+- ignt.de (https://ignt.de/Energetik_Atomistik/Energetik_Atomistik.htm), fetched: it has scans of Verhandlungen Teil 1 (general sessions: title page and Ostwald's lecture) and of the Boltzmann and Planck articles; it has no Teil 2 (Helm's report) and no discussion.
+- The Planck - Ostwald letters themselves (Körber 1961, in copyright); Boltzmann - Ostwald letters except as quoted in the Katalog.
+- Planck's Antrittsrede 1894 (not opened).
+- Sommerfeld's 1944 text in the original.
+- A portrait of Helm, Burbury (PD), Culverwell, Schütz; Boltzmann family photographs; period photograph of the Lübeck hall with a safe licence.
+- Planck's family, money and training before 1879 beyond the BBAW and MPG records: not searched further (outside the chapter window).
+
+## Corrections and additions for the chapter entry
+- "Boltzmann and Ostwald at Lübeck (map, type H)": can be upgraded to D: Tageblatt programme, Boltzmann Ann.57, Ostwald Ann.58, Helm Ann.57.
+- "Planck and Ostwald on energetics, 1896 [quote]": the print evidence is one-way (Planck names no living opponent on pp. 72-78; Ostwald names Planck by footnote). Quote Ostwald p.165 with Planck p.78, and do not call it an exchange.
+- Planck's paper dateline is December 1895; it is printed in volume 57 (1896).
+- "Zermelo's objection (1896)": Zermelo was then Planck's assistant; worth one sentence in the chapter.
+
+
+# Ledger entries (lives, chapter 31)
+
+### L31-V01
+- claim: The Lübeck discussion on Helm's report ran on 17 and 19 September 1895.
+- class: act
+- source: Tageblatt der 67. Versammlung, Lübeck 1895, pp.69, 105, 125, 143
+- type: D
+- quote: "Fortsetzung der Discussion zum Vortrage von Prof. Helm"
+- translation: "Continuation of the discussion on the talk of Prof. Helm" (translation by the agent)
+- edition opened: https://epub.ub.uni-muenchen.de/11458/1/4H.lit.2300_67.pdf, PDF 35, 53, 64, 72, IMG
+- limits: Discussion days Tue 17 and Thu 19 Sept; content not printed. Spelling of the line: Thursday 19 Sept entry, p.125.
+
+### L31-V02
+- claim: Ostwald lectured at Lübeck on 20 September 1895.
+- class: date
+- source: Zeitschr. physikal. Chemie 18 (1895) 305
+- type: D
+- quote: "Vortrag, gehalten in der dritten öffentlichen Sitzung der Naturforscher-Versammlung in Lübeck, am 20. September 1895. Von W. Ostwald."
+- translation: "Lecture given in the third public session of the meeting at Lübeck on 20 September 1895. By W. Ostwald." (translation by the agent)
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1895_18, leaf 314, IMG
+- limits: Ostwald lecture came after the two discussion days.
+
+### L31-V03
+- claim: Boltzmann answered the energeticists in print.
+- class: content of a paper
+- source: Boltzmann, Ein Wort der Mathematik an die Energetik, Annalen 57 (1896) 39
+- type: D
+- quote: "Da sie schliesslich zur Consequenz gelangten, dass die Energie das eigentlich Existirende sei, nannten sie sich Energetiker."
+- translation: "Since they arrived at the consequence that energy is what really exists, they called themselves energeticists." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_1, leaf 50, IMG
+- limits: Dateline on p.71: Wien, 2 November 1895.
+
+### L31-V04
+- claim: Planck attacked energetics in a paper dated December 1895 and printed in Annalen 57 (1896).
+- class: content of a paper
+- source: Planck, Gegen die neuere Energetik, Annalen 57 (1896) 73
+- type: D
+- quote: "dass der neueren Energetik jede feste Grundlage mangelt"
+- translation: "that the newer energetics lacks any firm foundation" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_1, leaf 84, IMG
+- limits: Part of a longer sentence. Dateline p.78: Berlin, December 1895.
+
+### L31-V05
+- claim: Helm answered Boltzmann and refers to the Lübeck session.
+- class: act
+- source: Helm, Zur Energetik, Annalen 57 (1896) 656
+- type: D
+- quote: "aber ich habe bei Ueberreichung des Berichtes in Lübeck diesen Fehler ausdrücklich bezeichnet"
+- translation: "but when I handed in the report at Lübeck I expressly pointed out this error" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_4, leaf 67, IMG
+- limits: Which error: see p.656.
+
+### L31-V06
+- claim: Ostwald says Boltzmann's article ended the appearance of a Lübeck settlement.
+- class: tie
+- source: Ostwald, Zur Energetik, Annalen 58 (1896) 154
+- type: D
+- quote: "so ist durch eine in diesen Annalen erschienene Abhandlung von Hrn. Boltzmann ein solcher Anschein auf das Vollständigste zerstört"
+- translation: "an article by Mr Boltzmann in these Annalen has completely destroyed any such appearance" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_1, leaf 165, IMG
+- limits: Refers to the appearance of a settlement at Lübeck.
+
+### L31-V07
+- claim: Boltzmann invited Ostwald to write on energetics in 1892.
+- class: tie
+- source: Ostwald, Annalen 58 (1896) 159
+- type: D
+- quote: "Im folgenden Jahre (1892) erhielt ich von Hrn. Boltzmann die Einladung, eine Skizze der Energetik für die wissenschaftliche Beilage des Katalogs der Ausstellung mathematischer Instrumente in München zu schreiben."
+- translation: "In the next year (1892) Mr Boltzmann invited me to write a sketch of energetics for the scientific supplement of the catalogue of the Munich exhibition." (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_1, leaf 170, IMG
+- limits: The Katalog LB 2006 says Boltzmann and Dyck declined the manuscript: conflict.
+
+### L31-V08
+- claim: Ostwald names Planck as an opponent.
+- class: content of a paper
+- source: Ostwald, Annalen 58 (1896) 165 and footnote
+- type: D
+- quote: "begnügt sich ein anderer Gegner mit allgemeinen Versicherungen, dass die ganze Energetik nichts werth sei"
+- translation: "another opponent is content with general assurances that all of energetics is worthless" (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_1, leaf 176, IMG
+- limits: Footnote names M. Planck, Wied. Ann. 57 p.78. No Planck reply found.
+
+### L31-V09
+- claim: Boltzmann credits an idea to his former assistant Schütz.
+- class: act
+- source: Boltzmann, On Certain Questions of the Theory of Gases, Nature 51 (28 Feb 1895) 415
+- type: D
+- quote: "I will conclude this paper with an idea of my old assistant, Dr. Schuetz."
+- translation: (original in English)
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-28_51_1322, leaf 6, IMG
+- limits: The idea is stated as an assumption.
+
+### L31-V10
+- claim: Planck recalls that Boltzmann did not welcome Planck's support.
+- class: tie
+- source: Planck, Wissenschaftliche Selbstbiographie (1945), reprint Vorträge Reden Erinnerungen, p.63
+- type: R
+- quote: "Ich selber konnte dabei nach dem Gesagten nur die Rolle eines Sekundanten von Boltzmann spielen, dessen Dienste von diesem freilich gar nicht anerkannt, ja nicht einmal gern gesehen wurden."
+- translation: "I could only play the part of a second to Boltzmann, whose services he did not acknowledge and did not even welcome." (translation by the agent)
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, leaf 64, IMG
+- limits: Recollection 50 years later.
+
+### L31-V11
+- claim: Planck recalls approving Zermelo's paper.
+- class: tie
+- source: same, p.63
+- type: R
+- quote: "weil doch die Zermelosche Arbeit mit meiner Genehmigung erschienen war"
+- translation: "because Zermelo's work had appeared with my approval" (translation by the agent)
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, leaf 64, IMG
+- limits: Recollection.
+
+### L31-V12
+- claim: Zermelo was Planck's assistant.
+- class: act
+- source: Ebbinghaus, Ernst Zermelo (2007), sect. 1.2, quoting Zermelo to F. Klein, 19 July 1897
+- type: H (it quotes a document of 1897 in English)
+- quote: "Since my doctorate in October 1894 I have been an assistant to Herr Prof. Planck for almost three years"
+- translation: (English as printed by Ebbinghaus)
+- edition opened: http://download.e-bookshelf.de/download/0000/0114/21/L-G-0000011421-0002344702.pdf, SEC
+- limits: Letter not opened; dates of the post Dec 1894 - Sept 1897. Reference work: NDB 28 (2024), pp. 659-660 (L31-P21).
+
+### L31-V13
+- claim: Boltzmann had severe myopia in 1888.
+- class: date
+- source: Attest of I. Schnabel, Graz, 14 April 1888, in Höflechner, Katalog LB 2006, PDF p.39
+- type: D
+- quote: "Beide Augen sind durch Staphyloma posticum höchstgradig myopisch."
+- translation: "Both eyes are extremely myopic through posterior staphyloma." (translation by the agent)
+- edition opened: https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf, REC
+- limits: Quoted through the Katalog (H).
+
+### L31-V14
+- claim: Boltzmann doubted the H-curve in a depressed moment, February 1898.
+- class: act
+- source: Boltzmann to F. Klein, 12 February 1898, in Katalog LB 2006, PDF p.58
+- type: D
+- quote: "daß die ganze H-Kurve ein Unsinn sei"
+- translation: "that the whole H-curve is nonsense" (translation by the agent)
+- edition opened: https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf, REC
+- limits: The writer reports a fear during a neurasthenic attack; not a retraction.
+
+### L31-V15
+- claim: Ostwald had a breakdown at the end of 1895.
+- class: act
+- source: Ostwald, Lebenslinien II (1927) pp.213-214
+- type: R
+- quote: "traten Ende 1895 bei mir auf und machten mich sehr unglücklich"
+- translation: "appeared in me at the end of 1895 and made me very unhappy" (translation by the agent)
+- edition opened: http://www.zeno.org/Naturwissenschaften/M/Ostwald,+Wilhelm/Lebenslinien/Zweiter+Teil/Neuntes+Kapitel%3A+%C3%9Cberlastung,+Zusammenbruch+und+Wiederaufbau, SEC
+- limits: Subject: sleeplessness, low mood, inability to work.
+
+### L31-V16
+- claim: Sommerfeld compared the debate with a bullfight.
+- class: quote
+- source: Sommerfeld, Wiener Chemiker-Zeitung 47 (1944) 25, quoted in Katalog LB 2006 about PDF p.54
+- type: R
+- quote: "Aber der Stier besiegte diesmal den Torero trotz all seiner Fechtkunst."
+- translation: "But this time the bull beat the torero in spite of all the torero's fencing skill." (translation by the agent)
+- edition opened: https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf, SEC
+- limits: Original print not opened.
+
+## Chapter 31 source briefs
+
+### BRIEF-common.md
+
+# Common brief for the step 6 agents: chapter 31, "The second law: a principle or a probability"
+
+You do source research (stage S6b of `PIPELINE.md`). You write no chapter text. ROOT = `~/Downloads/my_history_book`.
+Read this file first, then `BRIEF-paper.md` (paper tasks only), then your `TASK-<name>.md`, all in `ROOT/.ignore/step6/ch31/`. Read `ROOT/HANDOFF.md` lines 1 to 75 (the rules of the book) and the Chapter 31 entry in `ROOT/CHAPTER-LIST.md`.
+
+## The book
+
+One book on the history and the science of heat, steam and atoms, 1662 to 1911, with two threads in the same sections: a documented history of the persons (lives, joint work, letters, quarrels), and a post-graduate textbook that proves each result in full from the original publications. An experimental result is not a proof: it gets the measurement equation, the data, the inference and the uncertainty, with the label "measured finding". A relation between two persons is shown only when a document shows that the two persons acted on each other. A citation is never a relation.
+
+## The chapter
+
+Chapter 31, "The second law: a principle or a probability" (1887; 1879, 1889, 1890, 1894, 1895, 1896, 1897, 1898). Question: is the increase of entropy exact, or only very probable?
+- Core persons: Planck, Boltzmann. Supporting: Ostwald, Zermelo, Poincaré, Culverwell, Burbury, Helmholtz, Kirchhoff. Brief: Helm, Schütz.
+- Main results: (1) Planck's statement of the second law and his entropy principle, 1879 to 1897. (2) Boltzmann's answers of 1895 to 1897: the H-curve, the "molecular-disordered" state, the improbable start of the world. (3) The H-theorem of the Lectures on Gas Theory, 1896 and 1898, under a stated assumption.
+- Inputs: Poincaré's recurrence theorem (1890) and Zermelo's objection (1896); the letters in Nature of 1894 and 1895; Clausius's last gas theory, edited by Planck.
+- Depends on chapters 18 (entropy), 24 (H-theorem of 1872), 26, 28 (Loschmidt's reversal, Thomson 1874, complexions of 1877). Do not redo them: grep `ch24/` and `ch28/` and `EVIDENCE.md` Parts for these chapters and take only the reference.
+- Gives: Planck's wish for an exact second law, to chapter 33.
+
+| Task | Result ids (each id is in one task only) | Report | Ledger |
+|---|---|---|---|
+| planck | E:Planck:R1, D:Clausius:R11 | ch31-planck.md | L31-P |
+| recurrence | D:Boltzmann:R14, D:Boltzmann:R15, D:Boltzmann:R16, D:Boltzmann:R17 | ch31-recurrence.md | L31-R |
+| gastheory | D:Boltzmann:R18, D:Boltzmann:R19, D:Boltzmann:R20, D:Boltzmann:R21 | ch31-gastheory.md | L31-G |
+| lives | none | ch31-lives.md | L31-V |
+
+The step 5 rows are in `EVIDENCE.md` `## REPORT 4.2` (Planck, from line 1915) and `## REPORT 4.7` (Boltzmann, Clausius, from line 3992); grep the ids' person and `R14 |` to `R21 |`.
+
+A later step writes the chapter from your report with no second look at the pages. Your report must hold each table, number, equation and quote that the chapter can need.
+
+## Lessons from chapters 28 and 29 (each one is a rule)
+
+1. Read the WHOLE of each main memoir of your task, not only the pages that the inventory names. A proof was missed in chapter 29 because only the known pages were read.
+2. Quote in the original language, word for word, with the printed page and the image (item and leaf). Give an English translation marked "translation by the agent".
+3. Mark the access of each item: `IMG` (compared with the page image, word for word or symbol for symbol), `OCR` (machine-read text only), `REC` (catalogue record), `SEC` (secondary page or search extract), `NO` (not opened). Never present OCR as read on the image. The OCR damages formulas and numbers (example: it gave "27/64" where the page has "√(27/64)").
+4. Recompute each printed table, row by row. Separate three cases: a misprint, a rounding, an error of the author. Say what decides the case.
+5. Give the primary data (who measured, when, in which print) apart from the averages and normalizations (who computed them).
+6. A citation is not a meeting. A printed use of a number is "use of work", not a tie.
+7. Save the report in parts, in `parts-<name>/`, as you go, so that a stop loses nothing. Then merge the parts into the report file.
+8. Ledger entries are headings `### L31-X01`, `### L31-X02`, ... (X = the letter of your task), two digits, no gaps, no repeats.
+9. The FIRST line of the report file is `STATUS: PARTIAL` (no heading above it). Change it to `STATUS: COMPLETE` only at the end.
+10. Each check script runs in less than one minute, needs no network, and ends by printing `PASS`.
+11. Web requests use a generic User-Agent (`research-client`). Put no name, e-mail address or project name of the user in a request. On HTTP 429 wait (20 s or more) and try again.
+
+## Labels for each claim in the report
+
+definition; model of the time; exact theorem (with its conditions); approximation (with its range); measured finding; historical claim; open / not found. For a historical claim add the type: D (document of the time), R (later recollection), H (historian's argument).
+
+## Rules
+
+1. Try to refute. Test each usual statement, each row of the step 5 inventory and each line of the chapter entry at the page. A wrong entry has a higher cost than an empty entry.
+2. Invent nothing. No page number, date, equation, number or quote from memory. Write "not found".
+3. Copy each table and equation from the page image. Define each symbol at its first use. A later edition or a translation is a distinct witness: name it.
+4. Do not edit any file other than your report, your parts folder and your script folder. Downloads and page images go to your scratch folder, never into ROOT.
+5. No git command that changes state. Do not start agents. Do not kill a process by name.
+6. Write UTF-8 with the Write or Edit tool, or with `python -X utf8`. Never with PowerShell Set-Content.
+7. Final message: 400 words or less: counts, flags, items not found, sites that failed, path and size of the report.
+
+## Traps of this period
+
+- **"Probability" and "disorder" are words of the time.** "molekular-ungeordnet" is defined by Boltzmann through the validity of the collision formula (Gastheorie I, pp. 20–22): quote, and do not replace it with "molecular chaos" without saying so.
+- **The name H.** Boltzmann wrote E in 1872; the letter H and the "H-curve" come later. Date each name from a page.
+- **Entropy.** Planck's entropy principle of 1887 to 1897 is phenomenological; do not put Planck's counting of 1900 into these texts.
+- **Recurrence.** Poincaré's theorem needs a bounded phase space and a measure-preserving flow; it says "almost every" initial state and gives no time. A time estimate is a separate calculation with its own assumptions.
+- **English letters.** Nature letters are short and answer each other: record each letter's date of writing, date of issue, and the letter that it answers.
+- **Reprints.** Boltzmann, Wissenschaftliche Abhandlungen vol. 3 (1909), Planck, Physikalische Abhandlungen und Vorträge (1958, in copyright) are later witnesses: name them.
+- **Step 5 traps.** The archive.org record for Nature 51 p. 78 (`paper-doi-10_1038_051078b0`) is Culverwell's letter; Burbury's letter on p. 78 was not found. In the OCR of Planck's "Gegen die neuere Energetik" (1896) no living opponent is named: a two-way dispute with Ostwald is not yet shown.
+- **Dates.** A volume year, an issue date, a dateline and a date of reading are four different things.
+
+## Access route
+
+- archive.org: metadata `https://archive.org/metadata/ID` (`access-restricted-item` must not be true); text `https://archive.org/download/ID/ID_djvu.txt`; page image `https://archive.org/download/ID/page/leafN_w1000.jpg` (save it, then open it with the Read tool).
+- Page to leaf: `https://archive.org/download/ID/ID_page_numbers.json` gives `leafNum` for each printed page where the scan was indexed. The leaf numbers in your task come from this file, NOT from a page image. Test the rule on one known page of each item before you rely on it. `leafN` and `nN` in a URL can differ (skipped leaves).
+- **Leaf numbers.** The leaf numbers of `page_numbers.json` were checked on images for items `sim_zeitschrift_physikalische_chemie_1888_2` (p. 613 = leaf 628), `..._1889_4` (p. 148 = leaf 161), `..._1895_18` (p. 305 = leaf 314) and `..._1887_1` (p. 642 = leaf 647). The position of a page in `hocr_pageindex.json.gz` is NOT the image leaf in these items (it differs by 11 to 29): do not use it in an image URL.
+- Where no json exists (items `paper-doi-...` and `philtrans...`), the article is a file of its own: render the PDF of the item with PyMuPDF (`import fitz`) and read the images. These items are JSTOR scans: read them; never take a book image from them.
+- Find an item: `https://archive.org/advancedsearch.php?q=title:(...)&fl[]=identifier&fl[]=title&fl[]=volume&fl[]=date&rows=50&output=json`. Titles are often generic ("Annalen der Physik und Chemie 1896: Vol 57 Iss 1"): search by `identifier:sim_...*`.
+- Refused plain requests in step 5: Gallica pages, BHL, HathiTrust, royalsocietypublishing.org, Google Books. Gallica images open on `openapi.bnf.fr` IIIF. Exa search helps to find other copies (ToolSearch `select:mcp__claude_ai_Exa__web_fetch_exa,mcp__claude_ai_Exa__web_search_exa`); what it returns is SEC or OCR, not IMG.
+- When a site refuses a request, do not go around the refusal with another fetch tool: look for the item in another library, or record it as not opened.
+- Run Python as `python -X utf8 -I`. Keep your scripts in a folder that holds no downloaded file.
+
+## Ledger entry
+
+```
+### L31-X01
+- claim: one sentence.
+- class: act | date | tie | motive | quote | content of a paper | cross-over
+- source: author, title in the original language, journal or book, volume, year, page or date of the letter; first printing or reprint.
+- type: D | R | H
+- quote: "…" (original language, word for word)
+- translation: "…" (translation by the agent | name of the translator)
+- edition opened: URL, leaf, IMG | OCR | REC | SEC | NO
+- limits: competing account, inference, or "none".
+```
+
+A tie claim or a motive claim without a quote is not valid: write "quote not obtained".
+
+## The three classes that join two persons
+
+| Class | Definition |
+|---|---|
+| Tie | The two persons act on each other: teaching, employment, money, joint work, a visit, letters, a quarrel. A dispute in print is a tie only if A writes against B by name and B answers in a document. |
+| Judgement in print | A writes about the work of B by name; no answer was found. |
+| Use of work | A uses a paper, a table or a machine of B. |
+
+### BRIEF-paper.md
+
+# Brief for the paper agents, chapter 31 (read BRIEF-common.md first)
+
+Model of the report form: `EVIDENCE.md`, `## REPORT 8.1` (grep it). Open the papers of your task in full and read each page of each main memoir on the image.
+
+## Report, in this order (line 1 is the STATUS line)
+
+1. **Summary for the main agent** (600 words or less): the argument of each paper with page ranges; then the flags: each place where a paper differs from the usual statement, from the step 5 row, or from the chapter entry.
+2. **Head of each paper**: title in the original language; journal, volume, pages (first and last, seen on the images); date read, dateline, date of issue, each with the place that states it; scan URL; page-to-leaf rule with the page on which you tested it.
+3. **Symbol table** of each paper: symbol, meaning in the words of the paper, unit, page of first use, and the symbol of the book's earlier chapters if it differs.
+4. **Page map**: for each page or pair of pages: what the author does; each equation as printed (with the paper's number, or a label `[p123-a]`); whether the step follows (your own check) or what is missing; assumptions; printed numbers and your recomputed values; persons named and the class.
+5. **Chain of each result id**: the steps from the first assumption to the result, with page and equation; each gap; what a modern proof must add, with every assumption. Give the modern derivation in full enough that a writer can copy each step, and check the algebra with SymPy or exact arithmetic.
+6. **Measured findings**, four items each: measurement equation; data from the first print (each table in full, column heads word for word) with who measured and who averaged; inference; uncertainty (the author's, or "none given"; never from printed precision alone).
+7. **Inputs from other persons**: each datum or theorem taken from another author, the citation as printed; open the cited page where your task asks and confirm the datum.
+8. **Ledger entries** (form in BRIEF-common.md).
+9. **Episode proposals** (one to three): situation (a dated document act), work (result and page range), consequence (the next dated act). No motive or cause without a document.
+10. **Not found, not legible, open**; **sites and tools** that failed.
+
+### TASK-planck.md
+
+# Task planck (chapter 31): Planck's second law, 1879 to 1897, and his Clausius edition
+
+Read `BRIEF-common.md` and `BRIEF-paper.md` in this folder first.
+
+Result ids: **E:Planck:R1, D:Clausius:R11** (and no other id).
+
+## Outputs
+- Report: `~/Downloads/my_history_book/.ignore/step6/ch31/ch31-planck.md`
+- Parts: `~/Downloads/my_history_book/.ignore/step6/ch31/parts-planck/`
+- Scripts: `~/Downloads/my_history_book/code/ch31/step6-checks/planck/`
+- Scratch: `~/AppData/Local/Temp/claude/s/ch31/planck/`
+- Ledger prefix: `L31-P`
+
+## Sources
+1. M. Planck, "Über den zweiten Hauptsatz der mechanischen Wärmetheorie", dissertation München (Th. Ackermann, 1879). NOT located (archive.org query on the title with date 1879: 0 hits). Search the Bavarian State Library (digitale-sammlungen.de), Exa, and de.wikisource. If it stays closed, write NO and report what Planck himself says about it (Selbstbiographie, R).
+2. M. Planck, "Ueber das Princip der Vermehrung der Entropie. Erste Abhandlung", Ann. Phys. Chem. 30 (1887) 562–582: https://archive.org/details/sim_annalen-der-physik_1887_30_4 ; p. 562 = leafNum 17, p. 582 = leafNum 37 (page_numbers.json; test). Read whole. (The second and third memoirs belong to chapter 30 task rate: read their reports if they exist, and use them only for statements of the second law.)
+3. M. Planck, "Vorlesungen über Thermodynamik" (Leipzig: Veit, 1897): https://archive.org/details/vorlesungenbert00plangoog (metadata opened; no page_numbers file: use `_djvu.txt` to find the pages, then the PDF of the item; step 5 did not find the section of the second law). Read the whole preface and the whole part on the second law.
+4. M. Planck, "Gegen die neuere Energetik", Ann. Phys. Chem. 57 (1896) 72–78: https://archive.org/details/sim_annalen-der-physik_1896_57_1 ; p. 72 = leafNum 83, p. 78 = leafNum 89. Also Planck 1895, Ann. Phys. Chem. 55, 220–222, "Ueber den Beweis des Maxwell'schen Geschwindigkeitsvertheilungsgesetzes unter Gasmolecülen": https://archive.org/details/sim_annalen-der-physik_1895_55_5 ; p. 220 = leafNum 219 (checked on the image in step 5); Boltzmann's answer pp. 223–224 (leafNum 222).
+Not located, search for both: Boltzmann's note of 5 May 1894 to the Munich Academy against the proof in Kirchhoff's lectures, and Planck's first answer to the Academy in 1894 (Sitzungsberichte of the Bavarian Academy). Open also the proof itself in G. Kirchhoff, "Vorlesungen über die Theorie der Wärme", ed. Planck (Leipzig: Teubner, 1894); the text to find is the Maxwell velocity law (step 5: Gastheorie I cites p. 210; claim).
+5. R. Clausius, "Die kinetische Theorie der Gase" (= Die mechanische Wärmetheorie, Band 3), ed. M. Planck and C. Pulfrich, Braunschweig 1889–1891: https://archive.org/details/diemechanischew02claugoog and https://archive.org/details/diemechanischew04claugoog (metadata opened, both dated 1891; no page_numbers file: use the PDF). Read the editors' prefaces whole, the preface of Clausius, and the sections I to IV: record the list of results and what Planck says he changed, and where Clausius states or limits the second law. Section III (internal friction) is said to be left with errors in the drafts: test.
+
+## Questions
+- Planck's statement of the second law, word for word, in each of 1879 (or NO), 1887 and 1897; what is definition, what is axiom, what is derived (the entropy principle for mixtures and dilute solutions). Give the full derivation and a modern proof from the Clausius inequality with each assumption.
+- Does Planck say before 1897 that the second law is exact? Where does he state his attitude to atoms and probability? Quote; do not take it from the Selbstbiographie alone.
+- Is "Planck was against atoms" supported by a document of the time? Test it.
+- Planck's objection to the energeticists: the actual argument, checked.
+- What is Planck's own share in the Clausius edition?
+
+## Ties to prove or refute
+- Planck and Boltzmann on Kirchhoff's proof, 1894 to 1895 (two directions seen in step 5: confirm on the images, quote both). Planck and Ostwald on energetics, 1896 (see the trap: does Planck name Ostwald?). Report to the lives task.
+
+### TASK-recurrence.md
+
+# Task recurrence (chapter 31): Nature 1894 to 1895, Poincaré, Zermelo, Boltzmann's answers
+
+Read `BRIEF-common.md` and `BRIEF-paper.md` in this folder first.
+
+Result ids: **D:Boltzmann:R14, D:Boltzmann:R15, D:Boltzmann:R16, D:Boltzmann:R17** (and no other id).
+
+## Outputs
+- Report: `~/Downloads/my_history_book/.ignore/step6/ch31/ch31-recurrence.md`
+- Parts: `~/Downloads/my_history_book/.ignore/step6/ch31/parts-recurrence/`
+- Scripts: `~/Downloads/my_history_book/code/ch31/step6-checks/recurrence/`
+- Scratch: `~/AppData/Local/Temp/claude/s/ch31/recurrence/`
+- Ledger prefix: `L31-R`
+
+## Sources (read each paper and letter whole)
+1. The letters in Nature vols. 51 and 52 (1894 to 1895) on the kinetic theory of gases: E. P. Culverwell, vol. 51, p. 78 (22 Nov 1894), https://archive.org/details/paper-doi-10_1038_051078b0 ; a letter at vol. 51, p. 175, https://archive.org/details/paper-doi-10_1038_051175c0 (step 5 assigns it to Burbury; confirm the author); Burbury at p. 78 (Boltzmann cites it; no record found); S. H. Burbury and others on the later pages: list every letter of the exchange from the volume index and find each (try ids `paper-doi-10_1038_051<page><letter>0`).
+2. L. Boltzmann, "On Certain Questions of the Theory of Gases", Nature 51 (28 Feb 1895) 413–415: https://archive.org/details/paper-doi-10_1038_051413b0 (PDF file; render it). Ids R14, R15.
+3. H. Poincaré, "Sur le problème des trois corps et les équations de la dynamique", Acta Math. 13 (1890) 1–270; the theorem pp. 67–72: https://archive.org/details/actamathematica13upps ; p. 72 = leafNum 82 (json; the file indexes some printed numbers twice: test on the image). Read the theorem, its proof and what precedes it that it needs; record the exact hypotheses. Zermelo also cites Compt. rend. 108 (1889) 550–552.
+4. E. Zermelo, "Ueber einen Satz der Dynamik und die mechanische Wärmetheorie", Ann. Phys. Chem. 57 (1896) 485–494 (confirm the end page): https://archive.org/details/sim_annalen-der-physik_1896_57_3 ; p. 485 = leafNum 88. Zermelo's reply, "Ueber mechanische Erklärungen irreversibler Vorgänge. Eine Antwort auf Hrn. Boltzmann's 'Entgegnung'", vol. 59 (1896) 793–801: https://archive.org/details/sim_annalen-der-physik_1896_59_4 ; p. 793 = leafNum 122.
+5. L. Boltzmann, "Entgegnung auf die wärmetheoretischen Betrachtungen des Hrn. E. Zermelo", Ann. Phys. Chem. 57 (1896) 773–784: https://archive.org/details/sim_annalen-der-physik_1896_57_4 ; p. 773 = leafNum 184 (R16). "Zu Hrn. Zermelo's Abhandlung 'Ueber die mechanische Erklärung irreversibler Vorgänge'", vol. 60 (1897) 392–398: https://archive.org/details/sim_annalen-der-physik_1897_60_2 ; p. 392 = leafNum 201 (R17). Reprints: https://archive.org/details/wissenschaftliche-abhandlungen (vol. 3).
+
+## Questions
+- What did Culverwell ask, what did Burbury answer, what did Boltzmann concede, in which words?
+- The H-curve: what Boltzmann claims, what follows from reversibility alone, what needs a probability model. Give a modern proof on a finite model (for example the Ehrenfest urn, marked as later, 1907) and recompute it; do not attribute it to Boltzmann.
+- Poincaré: full modern statement and proof (finite measure, measure-preserving map), and what Zermelo used. Where exactly do Zermelo and Boltzmann differ? Recompute Boltzmann's estimate of the recurrence time (1896, the appendix or example with a "Trillion" molecules): each input, each step, the number as printed.
+- Boltzmann's two assumptions about the past of the world (Schütz's idea, "unbeweisbare Annahme"): quote; who is Schütz (report to lives).
+- Is the answer "the second law is only probable" new in 1895 to 1897? Compare with chapter 28 (1877) and Maxwell 1871 (only by reference).
+
+## Ties to prove or refute
+- Boltzmann and Culverwell, Burbury (letters, the British Association meeting at Oxford 1894, which Boltzmann is said to have attended: test); Boltzmann and Schütz (assistant: test); Zermelo and Planck (assistant in Berlin: test).
+
+### TASK-gastheory.md
+
+# Task gastheory (chapter 31): Boltzmann's Vorlesungen über Gastheorie, 1896 and 1898
+
+Read `BRIEF-common.md` and `BRIEF-paper.md` in this folder first.
+
+Result ids: **D:Boltzmann:R18, D:Boltzmann:R19, D:Boltzmann:R20, D:Boltzmann:R21** (and no other id).
+
+## Outputs
+- Report: `~/Downloads/my_history_book/.ignore/step6/ch31/ch31-gastheory.md`
+- Parts: `~/Downloads/my_history_book/.ignore/step6/ch31/parts-gastheory/`
+- Scripts: `~/Downloads/my_history_book/code/ch31/step6-checks/gastheory/`
+- Scratch: `~/AppData/Local/Temp/claude/s/ch31/gastheory/`
+- Ledger prefix: `L31-G`
+
+## Sources
+1. L. Boltzmann, "Vorlesungen über Gastheorie", I. Theil (Leipzig: Barth, 1896): https://archive.org/details/vorlesungenber01bolt ; p. 20 = leafNum 32, page-image index 31; p. 42 = leafNum 56, index 53 (json: the two differ, so test which of `leafN`/`nN` fits). Read the preface and §§ 1 to 8 whole.
+2. II. Theil (1898; archive.org dates the item 1896, step 5 gives 1898 as recollection: record the title page): https://archive.org/details/vorlesungenber02bolt ; p. 256 = leafNum 274, index 271. Read the preface, § 90 and the last section whole; the chapters on van der Waals and on compound molecules and dissociation far enough to state their results and their assumptions (R21). Chapters 25, 28 and 29 of the book already treat van der Waals and dissociation: give only what is new here.
+
+## Questions
+- R18: the definition of "molekular-ungeordnet", word for word; is it circular; what does Boltzmann claim about its persistence; the credit to Burbury with its citation.
+- R19: the whole proof of the Minimum Theorem in the book's text (§ 5), each step, with the assumption marked at the line where it is used; the modern proof (Boltzmann equation, log inequality), with the conditions on f; § 6, the answer to Loschmidt's reversal, pp. 42–43. State what is proved for the equation and what is not proved for the mechanical system (a modern theorem such as Lanford 1975 gets one labelled sentence only).
+- R20: § 90, word for word the key sentences.
+- R21: list of results with pages; what Boltzmann says about specific heats and the doubt on equipartition; what he says about the reception of atomism in the preface of Part II (test the usual story of isolation).
+- Differences from the 1872 and 1877 texts (chapter 24 and 28): name them.
+
+## Ties
+- Persons named in the prefaces (Gibbs, Burbury, Bryan, others): class of each.
+
+### TASK-lives.md
+
+# Task lives (chapter 31)
+
+Read `BRIEF-common.md` in this folder first (BRIEF-paper.md is not for you). Result ids: none.
+
+## Persons
+- **Boltzmann (1844–1906).** Core. Chapters 24 and 28 already made the life to the 1880s (grep `LIVES.md`, `.ignore/step6/ch28/ch28-lives.md`). Add 1889 to 1906: Munich 1890, Vienna 1894, Leipzig 1900, Vienna 1902, health, eyes, the lectures on philosophy, death at Duino (state only what a document shows; no motive).
+- **Planck (1858–1947).** Core. His whole-life sheet is made by the chapter 30 lives task (`.ignore/step6/ch30/ch30-lives.md`, if it exists). Add only the events of 1879 to 1898 that this chapter needs: dissertation and its reception, Kiel, the Berlin chair, the Clausius edition, the Academy 1894, the start of the radiation work 1895 to 1897.
+- **Ostwald** (whole-life sheet by chapter 30 lives): add only energetics 1891 to 1898 and Lübeck 1895.
+- Supporting: **Zermelo** (1871–1953), **Poincaré** (1854–1912), **Culverwell** (1855–1931), **Burbury** (1831–1911), **Helmholtz** (1821–1894; earlier chapters: add only 1887 to 1894), **Kirchhoff** (1824–1887; add only the lectures that Planck edited and the objection to the dissertation). Brief: **Helm** (1851–1923), **Schütz** (identify: Ignaz Schütz; dates and post).
+(Dates are claims; confirm each.)
+
+## Events and ties: prove or refute, each with a document
+- **Lübeck, September 1895** (Naturforscher meeting): the programme and the printed reports of Helm and Ostwald and the discussion. Ostwald, "Die Überwindung des wissenschaftlichen Materialismus", Z. phys. Chem. 18 (1895) 305: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1895_18 ; p. 305 = leafNum 314 (start of the lecture checked on the image; it prints: delivered 20 September 1895). Boltzmann, "Ein Wort der Mathematik an die Energetik", Ann. Phys. Chem. 57 (1896) 39–71: https://archive.org/details/sim_annalen-der-physik_1896_57_1 ; p. 39 = leafNum 50. Ostwald, "Zur Energetik", vol. 58 (1896) 154 ff., p. 165: https://archive.org/details/sim_annalen-der-physik_1896_58_1 ; p. 154 = leafNum 165, p. 165 = leafNum 176. Sommerfeld's later account of Lübeck as a bull and a fencer is R (1944): test its print.
+- Boltzmann and Planck, Kirchhoff proof 1894 to 1895, and the radiation notes of 1897 (the latter belong to chapter 33: date only). Planck and Ostwald 1896. Boltzmann and Ostwald friendship and letters (Körber 1961, in copyright: not opened; step 5 has an H statement only). Planck and Zermelo. Boltzmann, Schütz. Boltzmann, Populäre Schriften (1905): https://archive.org/details/populreschrifte00boltgoog (for quotes).
+
+## Outputs
+
+- Report: `~/Downloads/my_history_book/.ignore/step6/ch31/ch31-lives.md`
+- Parts: `~/Downloads/my_history_book/.ignore/step6/ch31/parts-lives/`
+- Scripts (date and age checks): `~/Downloads/my_history_book/code/ch31/step6-checks/lives/`
+- Scratch: `~/AppData/Local/Temp/claude/s/ch31/lives/`
+- Ledger prefix: `L31-V` (`### L31-V01`, ...)
+
+## Method
+
+Follow `BOOK-DESIGN.md` §3.5. A life sheet is a table of dated events, each with place, source, type (D, R, H) and access label. It shows four marks: whole life (entrance: family, money, training, route; exit: late years, death), setback with its outcome, change, stakes. An empty mark is a search task; if no document is found, say so. Read the earlier lives first and do not redo them: grep `LIVES.md` and `LEDGER.md` for each name.
+
+Then: chapter timeline; tie events (dated act, both directions, quote, type) and "no tie found" items with what was searched; usual stories that you tested and could not support; images.
+
+## Images (the user wants many: portraits, families, homes, institutions, title pages, apparatus)
+
+For each candidate give: identity and on what it rests, maker and the maker's death year, date, holder, URL, licence as the holder states it, caveat. Rules (PIPELINE.md W1b):
+- Public domain only (by age, or PD mark). No CC BY, CC BY-SA, CC BY-NC, CC0.
+- A death of the sitter does not make a portrait public domain: require the maker and death year, or a documented anonymous publication with its year.
+- Nothing that is public domain in the US only (`PD-US` by publication date). A US federal work (`PD-USGov`) is allowed.
+- No file from Gallica/BnF. No archive.org `jstor-*` (or other JSTOR) page scans. Google Books scans are allowed; prefer a non-Google scan.
+- Do not download large files into ROOT.

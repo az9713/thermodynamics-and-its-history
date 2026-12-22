@@ -31,7 +31,7 @@
 - limits: Dateline on p.71: Wien, 2 November 1895.
 
 ### L31-V04
-- claim: Planck attacked energetics in print, December 1895.
+- claim: Planck attacked energetics in a paper dated December 1895 and printed in Annalen 57 (1896).
 - class: content of a paper
 - source: Planck, Gegen die neuere Energetik, Annalen 57 (1896) 73
 - type: D
@@ -72,7 +72,7 @@
 
 ### L31-V08
 - claim: Ostwald names Planck as an opponent.
-- class: tie
+- class: content of a paper
 - source: Ostwald, Annalen 58 (1896) 165 and footnote
 - type: D
 - quote: "begnügt sich ein anderer Gegner mit allgemeinen Versicherungen, dass die ganze Energetik nichts werth sei"
@@ -114,11 +114,11 @@
 - claim: Zermelo was Planck's assistant.
 - class: act
 - source: Ebbinghaus, Ernst Zermelo (2007), sect. 1.2, quoting Zermelo to F. Klein, 19 July 1897
-- type: D
+- type: H (it quotes a document of 1897 in English)
 - quote: "Since my doctorate in October 1894 I have been an assistant to Herr Prof. Planck for almost three years"
 - translation: (English as printed by Ebbinghaus)
 - edition opened: http://download.e-bookshelf.de/download/0000/0114/21/L-G-0000011421-0002344702.pdf, SEC
-- limits: Letter not opened; dates of the post Dec 1894 - Sept 1897.
+- limits: Letter not opened; dates of the post Dec 1894 - Sept 1897. Reference work: NDB 28 (2024), pp. 659-660 (L31-P21).
 
 ### L31-V13
 - claim: Boltzmann had severe myopia in 1888.

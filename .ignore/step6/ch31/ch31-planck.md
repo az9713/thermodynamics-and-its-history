@@ -168,7 +168,7 @@ THE PRINCIPLE (quote, p. 565): "Die Entropie eines materiellen Systems im Endzus
 **pp. 569-575, Abschnitt I: two homogeneous bodies of the same composition.**
 - p. 569: S = Ms + M's'.
 - p. 570: δM + δM' = 0; δs = (δu + pδv)/ϑ (1), valid if the composition of the body is constant; condition of no heat from outside: δU + pδV = 0. Then δS = {(s − s') − [(u − u') + p(v − v')]/ϑ}·δM. With w = ϑs − u − pv (2), the page prints δS = ϑ·(w − w')·δM.
-  **MISPRINT OR AUTHOR'S ERROR (checked on an enlarged crop of p. 570): the correct factor is 1/ϑ, not ϑ: δS = (w − w')δM/ϑ.** The same slip is on p. 578. No later step is changed, because ϑ > 0 and only the sign and the zero of the factor are used.
+  **MISPRINT OR AUTHOR'S ERROR (checked on an enlarged crop of p. 570): the correct factor is 1/ϑ, not ϑ: δS = (w − w')δM/ϑ.** The same slip is on p. 578. Planck corrects it himself in Ann. 31, p. 189, footnote 1. No later step is changed, because ϑ > 0 and only the sign and the zero of the factor are used.
   Footnote p. 570: the function w/ϑ-type "ist wohl zuerst von Massieu, Compt. rend. 69. p. 858 u. 1057. 1869, untersucht worden. Vgl. auch Gibbs, Sill. Amer. Journ. (3) 16. p. 445. 1878."; w + pv is minus Helmholtz's free energy (checked: w + pv = ϑs − u = −f).
 - p. 571: for arbitrary ϑ, p the sign of δM can be chosen to make δS > 0, so the two bodies are not in stable equilibrium unless M = 0 or M' = 0; if w = w' there is equilibrium at every mass ratio. The page cites "p. 658 f." for reactions that need not start by themselves; the memoir ends at p. 582, so this is probably a misprint for p. 568 f. (agent's inference).
 - p. 572: w = w' defines the "neutrale Druck" / "neutrale Temperatur" and the "neutrale Linie" (coexistence curve). Excluded: solutions, water of crystallisation, dissociating gas mixtures, because the composition of a phase changes and eq. (1) fails (p. 573).
@@ -242,7 +242,7 @@ p. IX (IMG): "Völlig neu erscheint der dritte Abschnitt, über die innere Reibu
 - Translation (agent): "But should the method of ideal processes some day lead astray, that is, should one one day reach by this road a proposition that demonstrably contradicts experience - which I by no means wish to call unthinkable - that would be a gain of the highest importance. For it would open for the first time the prospect of fixing the limit, so long sought in vain, up to which the validity of the ideal processes, and perhaps of the second law itself, extends."
 
 ### Planck 1891: Consequence for the chapter question
-In 1891 Planck does not call the second law exact. He treats it as a law of experience, valid without exception so far, whose limit, if any, would be found by experiment. He does not mention probability or statistical fluctuation. Compare 1882 ("consistently carried through, incompatible with finite atoms"), 1897 § 136 ("entweder richtig oder falsch"; limits lie in nature). No located statement before 1897 says "exact" or "only probable".
+In 1891 Planck does not call the second law exact. He treats it as a law of experience, valid without exception so far, whose limit, if any, would be found by experiment. He does not mention probability or statistical fluctuation. Compare 1882 ("consistently carried through, incompatible with finite atoms"), 1897 § 136 ("entweder richtig oder falsch"; limits lie in nature). No print read here, up to and including 1897, uses the word "exact" or "only probable". [Corrected at integration, 2026-12-22.]
 
 ### Planck 1891: Ostwald in this lecture and in 1897
 The lecture names Ostwald twice on p. 655 (IMG): the law of dilution derived by Ostwald, and Ostwald's own statement of having sought such a formula for years. 1897, p. 80 (IMG) names Ostwald for the term "perpetuum mobile zweiter Art". 1896 names no Ostwald. Issue date: Heft 6 of vol. 8 "Ausgegeben am 18. Dezember" 1891 (contents leaf, OCR; year garbled).
@@ -258,7 +258,7 @@ Scan https://archive.org/details/rcin.org.pl.WA35_14012_5266_Vorlesungen_73731 (
 
 ### Kirchhoff dispute: B1, argument (Boltzmann 1894)
 - p. 955: praise of the gas theory section of Kirchhoff's lectures, then: the inaccuracies must be exposed so that errors do not enter gas theory under Kirchhoff's authority. Quote (pp. 955-956): "Denn selbst diejenigen, die wie der Herausgeber des in Rede stehenden Theiles der Kirchhoff'schen Vorlesungen die Gastheorie des auf sie aufgewandten Scharfsinnes unwerth achten, können und sollen nicht wünschen, dass, wer überhaupt über Gastheorie schreibt, es mit geringerem Scharfsinn thue." Translation by the agent: "For even those who, like the editor of the part of Kirchhoff's lectures in question, hold gas theory unworthy of the acuteness spent on it cannot and should not wish that whoever writes on gas theory at all should do so with less acuteness." This is Boltzmann's ascription of an opinion to Planck; Planck's words are not quoted.
-- p. 956: the objection. A region chosen for a definite Q holds only pairs that have collided before; the meeting of two molecules in these two regions "kann daher nie durch die zufällige progressive Bewegung, bei welcher beide Molecüle von einander unabhängig sind, veranlasst werden, sondern nur durch einen vorhergehenden Zusammenstoss". So the product may not be used; "Erst wenn man die Gültigkeit der Gleichung f(...+Q) f(...−Q) = f(...) f(...) bereits voraussetzt, folgt" the equality: the proof is circular.
+- p. 956: the objection. A region chosen for a definite Q holds only pairs that have collided before; the meeting of two molecules in these two regions "kann daher nie durch die zufällige progressive Bewegung, bei welcher beide Molecüle von einander unabhängig sind, veranlasst werden, sondern nur durch einen vorhergehenden Zusammenstoss". So the product may not be used; "Erst wenn man die Gültigkeit der Gleichung f(...+Q) f(...−Q) = f(...) f(...) bereits voraussetzt, folgt" the equality. Boltzmann's objection is therefore that the proof in Kirchhoff's lectures presupposes the equality that it is to show.
 - p. 957: the method shows that the Maxwell law is not changed by collisions; that no other law is left unchanged cannot be shown this way ("kann auf diesem Wege überhaupt nicht bewiesen werden"). Boltzmann refers to his Vienna memoirs of 1868, 1871, 1872 and says "Die letzte dieser Abhandlungen citirt auch Hr. Planck bei anderer Gelegenheit."
 - p. 958: Kirchhoff himself calls Maxwell's first proof "nicht ganz strenge"; Boltzmann: that proof does not use collisions, so it would prove the law also for molecules that only hit the walls, "was offenbar falsch ist".
 
@@ -277,7 +277,7 @@ Scan https://archive.org/details/rcin.org.pl.WA35_14012_5266_Vorlesungen_73731 (
 ### Kirchhoff dispute: Class and result
 - TIE, proved in both directions, three documents: B1 attacks by naming the editor; P1 answers Boltzmann by name and concedes the objection; B2 answers Planck by name. The step 5 row and the chapter entry ("dispute in print on Kirchhoff's proof, 1894 to 1895") stand; add that it starts in May 1894 and that Planck conceded the point of substance at once.
 - "Boltzmann refuted Planck" is too strong: the proof is Kirchhoff's (from Kirchhoff's manuscript, P1 p. 220), and Boltzmann calls Planck's variant "vielversprechend".
-- Planck against gas theory: the only statement of the time found so far is Boltzmann's ascription (B1 p. 955-956). P1 (p. 220) notes that Boltzmann "sogar die eigene Stellung des Herausgebers zur kinetischen Gastheorie damit in Verbindung gebracht" and does not deny the ascription, nor does it confirm it.
+- Planck against gas theory: Planck's own statements are in the paper of 1882 (pp. 474-475) and in the Halle lecture of 1891 (p. 648). For the opinion of 1894, the only statement found is Boltzmann's ascription (B1 p. 955-956). P1 (p. 220) notes that Boltzmann "sogar die eigene Stellung des Herausgebers zur kinetischen Gastheorie damit in Verbindung gebracht" and does not deny the ascription, nor does it confirm it.
 
 ### Planck 1896: Page map
 - **pp. 72-73.** Rankine (Phil. Mag. (4) 5, p. 106, 1853) first tried to widen Carnot's principle by splitting energy forms into two factors; no notable result; forgotten. Clausius's second law and entropy then bore fruit (Clausius, Kelvin, Gibbs, v. Helmholtz), confirmed "ausnahmslos". The newer energetics returns with the same ideas and attacks "die mechanische Naturanschauung".
@@ -490,7 +490,7 @@ None. No text read here reports a new measurement. Clausius uses measured inputs
 - quote: "keinen einzigen Satz in den Text aufzunehmen brauchten, der nicht vom Verfasser selbst niedergeschrieben wäre"
 - translation: "did not need to take into the text a single sentence that had not been written by the author himself" (translation by the agent)
 - edition opened: https://archive.org/details/diemechanischew04claugoog, PDF index 12, IMG
-- limits: Joint statement; the split of work between the editors is not stated.
+- limits: Joint statement; the split of work between the editors is not stated. The claim is about the text: the editors' note on p. 87 holds a derivation that is used on p. 96.
 
 ### L31-P09
 - claim: The editors reported that the new third section has some inconsistencies, unnecessary repetitions and references to passages not yet treated.
@@ -524,7 +524,7 @@ None. No text read here reports a new measurement. Clausius uses measured inputs
 
 ### L31-P12
 - claim: Boltzmann ascribed to Planck in 1894 the opinion that gas theory is not worth the acuteness spent on it.
-- class: cross-over
+- class: content of a paper
 - source: L. Boltzmann, Ann. Phys. Chem. 53 (1894), pp. 955-956; reprint of the Bavarian Academy note.
 - type: D
 - quote: "wie der Herausgeber des in Rede stehenden Theiles der Kirchhoff'schen Vorlesungen die Gastheorie des auf sie aufgewandten Scharfsinnes unwerth achten"
@@ -634,7 +634,7 @@ None. No text read here reports a new measurement. Clausius uses measured inputs
 
 ### L31-P23
 - claim: Clausius judged that Maxwell's 1860 viscosity formula rested on an oversight in the averaging.
-- class: cross-over
+- class: content of a paper
 - source: the same, p. 98.
 - type: D
 - quote: "Maxwell aber hat das Versehen gemacht, dass er diesen Bruch überhaupt nicht in solcher Weise bildet"

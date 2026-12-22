@@ -66,10 +66,10 @@ d = [abs(float(a)/float(r)-1)*100 for r,a in zip(RA[::2],RA[1::2])]
 print('R vs A: n', len(d), 'mean abs %', round(sum(d)/len(d),2), 'max', round(max(d),1))
 # Planck, Wied. Ann. 34: root of n2^2/(n0 n1)=K gives i = 1 + (sqrt(1+2kP)-1)/(kP), K = a(sqrt(1+bP)-1)
 for k in (.01,.3,5.,200.):
-    for P in (.01,1.,20.):
-        a = ((1+2*k*P)**.5-1)/(k*P)          # alpha = i-1
-        assert abs(k*P*a*a/2 - (1-a)) < 1e-9 and 0 < a < 1
-        assert abs(a*P - ((1+2*k*P)**.5-1)/k) < 1e-9
+    for PP in (.01,1.,20.):
+        a = ((1+2*k*PP)**.5-1)/(k*PP)          # alpha = i-1
+        assert abs(k*PP*a*a/2 - (1-a)) < 1e-9 and 0 < a < 1
+        assert abs(a*PP - ((1+2*k*PP)**.5-1)/k) < 1e-9
 print('q/theta^2: 103*18/100 =', 103*18/100, ' 100/18 =', round(100/18,3), ' 0.00556 =', round(100/18/1000,6))
 print('R T^2/L with R=1.985, T=273, L=18*79.7:', round(1.985*273**2/(18*79.7),1))
 # p. 501: rows with g, c, t and R's molecular lowering; test c = 10 g / M and R = t / c

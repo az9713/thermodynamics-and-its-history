@@ -13,9 +13,9 @@ Main source: W. Höflechner (ed.), Katalog "Ludwig Boltzmann 2006", Graz (https:
 | 16 Jul 1890 | farewell speech Graz | Populäre Schriften footnote, OCR |
 | 1890-1894 | Munich: outside Lommel's institute; co-director of the mathematical-physical seminar; "Hofbräuhausgesellschaft"; daughter Elsa born 1891; summer 1892 Seehausen; Oct 1892 to Loschmidt: living there not better than in Austria; assistant Schütz 1891-94 | p.43-49 |
 | 7 Jan 1893 | Stefan dies; 24 Feb 1893 Boltzmann declines Vienna; 2 Apr 1894 willing; 20 Jun 1894 appointed Vienna | p.50 |
-| 15 Aug 1894 | honorary doctorate (of laws) at Oxford; took part in person in the gas-theory discussion of the British Association, answered FitzGerald (Katalog p.46). So the story "Boltzmann attended Oxford 1894" is SUPPORTED (H; also Katalog exhibit 70 diploma) | p.46 |
+| 15 Aug 1894 | honorary doctorate (of laws) at Oxford; took part in person in the gas-theory discussion of the British Association, answered FitzGerald (Katalog p.46). So the story "Boltzmann attended Oxford 1894" is SUPPORTED (H; also Katalog exhibit 70 diploma; type D for the talks: Bryan, Nature 51 p. 31, and Culverwell, pp. 78-79, see ch31-recurrence) | p.46 |
 | Sep 1894 | 66th Naturforscher meeting in Vienna (talk on airships) | p.54 |
-| 1894-1900 | Vienna, Türkenstraße 3 flat in the institute building; lectures a burden; assistant Gustav Jäger 1894-97 | p.50, p.62 |
+| 1894-1900 | Vienna, Türkenstraße 3 flat in the institute building (H; conflict: his letter in Nature 52 p. 221 is dated "9 Tuerkenstrasse, Vienna, June 20", D); lectures a burden; assistant Gustav Jäger 1894-97 | p.50, p.62 |
 | 17-19 Sep 1895 | Lübeck (part 10) | D |
 | 12 Feb 1898 | to Felix Klein: in a neurasthenic attack, fear "daß die ganze H-Kurve ein Unsinn sei" (quoted D via H) | p.58 |
 | 1899-1900 | Leipzig call; 10 Apr 1900 request for release; summer 1900 left Vienna "in völliger Verwirrung" (H's words); 17 Aug 1900 appointment Leipzig | p.65-66 |

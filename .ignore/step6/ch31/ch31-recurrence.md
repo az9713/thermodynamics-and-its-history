@@ -34,9 +34,9 @@ Result ids: D:Boltzmann:R14, R15, R16, R17. Access marks: IMG, OCR, REC, SEC, NO
 9. Poincaré's proof needs closed balls in the nested step (agent's repair).
 10. R15: the 1897 repeat of the fluctuation picture is in § 4, not § 1.
 
-**Ties.** Proved: Boltzmann with Culverwell and Burbury (print), Bryan (conversations at Oxford 1894), Schuetz (assistant), Zermelo (print). Zermelo-Planck: secondary source only.
+**Ties.** Proved: Boltzmann with Culverwell and Burbury (print), Bryan (conversations at Oxford 1894), Schuetz (assistant), Zermelo (print). Zermelo-Planck: reference work (NDB 28, 2024, pp. 659-660: "1894–97 war er Assistent von Max Planck"; ledger L31-P21), H. [Corrected at integration, 2026-12-22.]
 
-**Gaps.** No private letters; Schuetz's given name and dates; first printing of Wien. Ber. 106 and Boltzmann's 1877 papers not opened.
+**Gaps.** No private letters; first printing of Wien. Ber. 106 and Boltzmann's 1877 papers not opened.
 
 ## 2. Heads of the papers
 
@@ -616,8 +616,8 @@ Present in 1895-1897 and not in the chapter 28 sections that I read (§28.1 and 
 | Boltzmann - Burbury | Tie (exchange in print) | N12, N16, N18 | proved. No meeting found; Burbury's presence at Oxford not found |
 | Boltzmann - Bryan | Tie (conversations, visit) | Bryan, Nature 51 p. 31 | proved. This pair is not in the task or the chapter entry |
 | Boltzmann - Oxford BA meeting 1894 | act | Bryan p. 31; Culverwell pp. 78-79 | proved |
-| Boltzmann - Schuetz | Tie (assistant) | Nature 51 p. 415, "my old assistant" | proved. Given name, dates and post: not established here (task lives) |
-| Zermelo - Planck | Tie (assistant) | secondary only (MacTutor) | SEC; no primary document opened. Neither Zermelo paper read here names Planck |
+| Boltzmann - Schuetz | Tie (assistant) | Nature 51 p. 415, "my old assistant" | proved. Ignaz Robert Schütz, 1868 (GND: 1867) to 1927, assistant 1891-94: see ch31-lives (SEC) |
+| Zermelo - Planck | Tie (assistant) | NDB 28 (2024) pp. 659-660; Ebbinghaus 2007 quoting Zermelo to Klein, 19 July 1897; MacTutor | H; no primary document opened. Neither Zermelo paper read here names Planck |
 | Zermelo - Boltzmann | Tie (dispute in print, both directions) | 57, 485; 57, 773; 59, 793; 60, 392 | proved. No private letter searched |
 | Boltzmann - Zermelo | Judgement in print (Boltzmann on Zermelo's proof, by name) | Wien. Ber. 106; reprint pp. 587, 594-595 | proved from the reprint |
 | Zermelo - Poincaré | Use of work | 1896a p. 485 | proved |
@@ -820,7 +820,7 @@ None in these texts.
 - quote: "After the award of his doctorate, Zermelo remained at the University of Berlin where he was appointed assistant to Planck who held the chair of theoretical physics there."
 - translation: original in English.
 - edition opened: https://mathshistory.st-andrews.ac.uk/Biographies/Zermelo/ , SEC
-- limits: No primary document opened. Not a proof of the tie.
+- limits: No primary document opened. The better source is Neue Deutsche Biographie 28 (2024), pp. 659-660 (L31-P21, L31-V12); use that one. [Corrected at integration, 2026-12-22.]
 
 ### L31-R17
 - claim: Boltzmann and Culverwell disputed by name in Nature in 1895.
@@ -888,8 +888,8 @@ Prologue for 2: Poincaré's note of 18 March 1889 and the theorem in Acta 13 (pp
 - Watson's book, Culverwell's Phil. Mag. 1890 paper, Lorentz 1887, Gibbs p. 229, Helmholtz Berl. Ber.: not opened.
 - Ehrenfest 1907 (year from the task file) and Kac: not opened.
 - No private letter between any pair was searched or found.
-- Schuetz: given name, dates, post: not established here (task lives).
-- Zermelo - Planck: no primary document.
+- Schuetz: Ignaz Robert Schütz; dates and post are in ch31-lives. [Corrected at integration, 2026-12-22.]
+- Zermelo - Planck: no primary document opened; reference work NDB 28 (2024), pp. 659-660 (L31-P21).
 - Nature: the later letters on the virial theorem (52, 568) and Basevi (52, 221) were not read; the Schuster letter (51, 293) is OCR only.
 - Sites: no site refused a request. One image of Acta (leaf 75) came back damaged at first and was loaded again.
 

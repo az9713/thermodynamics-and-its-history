@@ -20,7 +20,7 @@ Method marks: D document, R recollection, H historian; IMG page image seen, OCR 
 Items: Ann. 57 = `sim_annalen-der-physik_1896_57_1` (p. 39 = leaf 50, p. 71 = leaf 82, p. 72 = leaf 83, p. 73 = leaf 84, p. 78 = leaf 89); `..._57_4` (p. 646 = leaf 57, p. 656 = leaf 67); `..._58_1` (p. 154 = leaf 165, p. 159 = leaf 170, p. 165 = leaf 176); `..._58_3` (p. 595 = leaf 184).
 
 - Boltzmann, "Ein Wort der Mathematik an die Energetik", Ann. 57, 39-71. Dateline p. 71: "Wien, den 2. November 1895."
-- Planck, "Gegen die neuere Energetik", Ann. 57, 72-78. Dateline p. 78: "Berlin, December 1895." Names no living opponent on pp. 72, 73, 78 (images); A search of the OCR of the whole article (pp.72-78) finds no "Ostwald", "Helm", "Boltzmann" or "Mach".
+- Planck, "Gegen die neuere Energetik", Ann. 57, 72-78. Dateline p. 78: "Berlin, December 1895." Names no living opponent: the planck task read all seven pages, 72-78, on the image. A search of the OCR of the whole article (pp.72-78) finds no "Ostwald", "Helm", "Boltzmann" or "Mach".
 - Helm, "Zur Energetik", Ann. 57, 646 ff. p. 646: answers Boltzmann by name. p. 656: "aber ich habe bei Ueberreichung des Berichtes in Luebeck diesen Fehler ausdruecklich bezeichnet" (D, IMG). p. 647 (OCR): "Ich habe sogleich, als ich in Luebeck seine Einwaende hoerte, die Verbesserung der Form zugegeben".
 - Ostwald, "Zur Energetik", Ann. 58, 154 ff. No dateline of the reply found ("Berlin, den 29. Februar 1896" in the OCR ends a different article, on absorption of waves in rocks). p. 154: "Wenn die Verhandlungen auf der Luebecker Naturforscherversammlung zwar kein Einverstaendniss, aber doch einen Ausgleich ... ergeben zu haben schienen, so ist durch eine in diesen Annalen erschienene Abhandlung von Hrn. Boltzmann ein solcher Anschein auf das Vollstaendigste zerstoert". p. 159: "Im folgenden Jahre (1892) erhielt ich von Hrn. Boltzmann die Einladung, eine Skizze der Energetik fuer die wissenschaftliche Beilage des Katalogs der Ausstellung mathematischer Instrumente in Muenchen zu schreiben." He sent the sketch to Boltzmann "mit der Bitte um ruecksichtslose Kritik"; Boltzmann agreed to take it. p. 165: thanks Boltzmann for the care; names "ein anderer Gegner", footnote "M. Planck, Wied. Ann. 57. p. 78. 1896".
 - Boltzmann, "Zur Energetik", Ann. 58, 595-598 (OCR): names Planck and Helm; "Waehrend der Correctur kommt mir H. Ostwalds Replik (p. 154) zu Gesichte."
@@ -43,11 +43,11 @@ Item: `Tageblatt der 67. Versammlung ... in Luebeck vom 16. bis 21. September 18
 - Dates: born 14 June 1868, Brüsau (Březová); died 12 Aug 1927, Brno. SEC: German Wikipedia (https://de.wikipedia.org/wiki/Ignaz_Robert_Sch%C3%BCtz) and Brno city encyclopedia (https://encyklopedie.brna.cz/home-mmb/?acc=profil-osobnosti&load=4865, birth given as 14.6.1868). CONFLICT: the GND record (https://lobid.org/gnd/1126069310) gives 1867.
 - Posts: doctorate Munich 1894 under Boltzmann (REC, Mathematics Genealogy Project id 66578: "Allgemeine Lösung der Magnetisirungs-Gleichungen für den Ring"); first assistant to Boltzmann 1891–1894 (SEC, German Wikipedia); assistant for theoretical physics in Göttingen from 1894 until Wiechert in 1897 (REC: finding aid of Göttingen University Archive, UAG Kur.Alt.4.V.h.35, https://d-nb.info/1156951461/34). Later journalist in Brno (SEC).
 - D, tie, IMG: Boltzmann, "On Certain Questions of the Theory of Gases", Nature 51, 28 Feb 1895, p.415 (https://archive.org/details/sim_nature-uk_1895-02-28_51_1322, leaf 6): "I will conclude this paper with an idea of my old assistant, Dr. Schuetz. We assume that the whole universe is, and rests for ever, in thermal equilibrium." The idea ends: "The summits of the curve would represent the worlds where visible motion and life exist." Signed "Ludwig Boltzmann. Imperial University of Vienna." Original language English.
-- Class: Use of work / acknowledgement in print (no answer by Schütz found).
+- Class: Tie through the post (assistant 1891-94, SEC; "my old assistant", D). The idea itself: acknowledgement in print; no answer by Schütz found. [Corrected at integration, 2026-12-22.]
 - Schütz also announced two talks at Lübeck 1895 (Tageblatt pp.20-21) and was in the held list for 17 Sept (p.105).
 
 ## Ernst Zermelo (born 27 July 1871 Berlin, died 21 May 1953 Freiburg)
-- REC: NDB 28 (2024) 659-660, V. Peckhaus, https://www.deutsche-biographie.de/sfz143025.html.
+- H, main source of the post (L31-P21; opened by the planck task): NDB 28 (2024) 659-660, V. Peckhaus, "1894–97 war er Assistent von Max Planck", https://www.deutsche-biographie.de/sfz143025.html.
 - Assistant to Planck at the Berlin Institute for Theoretical Physics, Dec 1894 to Sept 1897 (SEC: Ebbinghaus, Ernst Zermelo, Springer 2007, sect. 1.2, publisher sample http://download.e-bookshelf.de/download/0000/0114/21/L-G-0000011421-0002344702.pdf).
 - D quoted in SEC (documents not opened): Zermelo to Felix Klein, 19 July 1897: since the doctorate of October 1894 assistant to Planck "for almost three years" (English from Ebbinghaus). Planck, 7 July 1896: "extraordinarily satisfied" with Zermelo, who used a special mathematical talent "in an utmost conscientious manner" (Ebbinghaus's English). Planck assessment of 3 Nov 1897.
 - Doctoral thesis defence 6 Oct 1894, thesis II: "Mit Unrecht wird der Physik die Aufgabe gestellt, alle Naturerscheinungen auf Mechanik der Atome zurückzuführen." (SEC quoting the printed dissertation).
@@ -83,7 +83,7 @@ Planck recollections below come from: Planck, Vorträge Reden Erinnerungen (Spri
 | Date | Event | Source, type, access |
 |---|---|---|
 | 23 Apr 1858 | born Kiel, family of jurists; to Munich 1867 (father called there) | BBAW member page; MPG; REC |
-| 28 Jun 1879 | oral doctoral examination Munich; chair of commission Ludwig Seidel; examiners Jolly (physics), Bauer (mathematics), A. von Baeyer (chemistry); opponents at the promotion Carl Runge and Adolf Hurwitz; dissertation "Über den zweiten Hauptsatz der Wärmetheorie", Munich 1879 | Planck, R, OCR |
+| 28 Jun 1879 | oral doctoral examination Munich; chair of commission Ludwig Seidel; examiners Jolly (physics), Bauer (mathematics), A. von Baeyer (chemistry); opponents at the promotion Carl Runge and Adolf Hurwitz; dissertation "Über den zweiten Hauptsatz der Wärmetheorie", Munich 1879 (so Planck's recollection; the title page has "der mechanischen Wärmetheorie", see ch31-planck) | Planck, R, OCR |
 | 1879 | reception: none; "Der Eindruck dieser Schrift in der damaligen physikalischen Öffentlichkeit war gleich Null" (Physikalische Blätter 14 (1958) 146 reprint of the Selbstbiographie). Teachers passed it because they knew Planck from the practical work | R, SEC reprint |
 | 1880 | habilitation Munich; Privatdozent 1880-85 | MPG, HU Berlin; REC |
 | spring 1885 | call to Kiel (ao. Professor), arranged with Althoff; Planck says Gustav Karsten, Kiel physics professor, was a friend of the father | Planck R, OCR |
@@ -104,7 +104,7 @@ Four marks, Planck: whole life: entrance: jurist family, Munich Gymnasium, Munic
 
 ## Planck on the Lübeck period (all R, 1945, OCR)
 - On energetics: "Gegen die Autorität von Männern wie W. Ostwald, Ch. Helm, E. Mach war eben nicht aufzukommen." (Selbstbiographie p.62, OCR; the parallel chapter reads "Ch. Helm" in OCR.)
-- "Ich selber konnte dabei nach dem Gesagten nur die Rolle eines Sekundanten von Boltzmann spielen, dessen Dienste von diesem freilich gar nicht anerkannt, ja nicht einmal gern gesehen wurden." (p.63, IMG) Reason given: Planck was then not only indifferent but somewhat opposed to atomism, and took the entropy law as exact without exception.
+- "Ich selber konnte dabei nach dem Gesagten nur die Rolle eines Sekundanten von Boltzmann spielen, dessen Dienste von diesem freilich gar nicht anerkannt, ja nicht einmal gern gesehen wurden." (p.63, IMG) Reason given: Planck was then not only indifferent but somewhat opposed to atomism, and took the entropy law as exact without exception. This is a recollection. Print of the time: in 1891 Planck speaks of finding by experiment the limit "vielleicht auch des zweiten Hauptsatzes überhaupt" (ZPC 8, p. 656; ch31-planck). [Corrected at integration, 2026-12-22.]
 - On Zermelo: "ein talentvoller Schüler von mir, E. Zermelo" (p.63, IMG) pointed out the gap; Boltzmann answered "dem jungen Zermelo mit beißender Schärfe, von der auch ein Teil mich selber traf, weil doch die Zermelosche Arbeit mit meiner Genehmigung erschienen war." Boltzmann kept an irritated tone, in print and in private correspondence, until late in life, when Planck reported the atomistic foundation of the radiation law and got friendly agreement.
 - On Ostwald: "ein ausgedehnter Briefwechsel mit Wilhelm Ostwald", critical but "immer im freundschaftlichen Ton"; subject: Ostwald's three "energies"; Planck replied that there is no "Volumenenergie" in Ostwald's sense.
 - Consequence for the chapter: "Boltzmann and Planck together demolished energetics" is NOT supported as an alliance: Planck calls the help unrecognised and unwelcome (R), and Boltzmann in Dec 1895 / Jan 1896 is printed beside Planck, not with Planck.
@@ -134,9 +134,9 @@ Main source: W. Höflechner (ed.), Katalog "Ludwig Boltzmann 2006", Graz (https:
 | 16 Jul 1890 | farewell speech Graz | Populäre Schriften footnote, OCR |
 | 1890-1894 | Munich: outside Lommel's institute; co-director of the mathematical-physical seminar; "Hofbräuhausgesellschaft"; daughter Elsa born 1891; summer 1892 Seehausen; Oct 1892 to Loschmidt: living there not better than in Austria; assistant Schütz 1891-94 | p.43-49 |
 | 7 Jan 1893 | Stefan dies; 24 Feb 1893 Boltzmann declines Vienna; 2 Apr 1894 willing; 20 Jun 1894 appointed Vienna | p.50 |
-| 15 Aug 1894 | honorary doctorate (of laws) at Oxford; took part in person in the gas-theory discussion of the British Association, answered FitzGerald (Katalog p.46). So the story "Boltzmann attended Oxford 1894" is SUPPORTED (H; also Katalog exhibit 70 diploma) | p.46 |
+| 15 Aug 1894 | honorary doctorate (of laws) at Oxford; took part in person in the gas-theory discussion of the British Association, answered FitzGerald (Katalog p.46). So the story "Boltzmann attended Oxford 1894" is SUPPORTED (H; also Katalog exhibit 70 diploma; type D for the talks: Bryan, Nature 51 p. 31, and Culverwell, pp. 78-79, see ch31-recurrence) | p.46 |
 | Sep 1894 | 66th Naturforscher meeting in Vienna (talk on airships) | p.54 |
-| 1894-1900 | Vienna, Türkenstraße 3 flat in the institute building; lectures a burden; assistant Gustav Jäger 1894-97 | p.50, p.62 |
+| 1894-1900 | Vienna, Türkenstraße 3 flat in the institute building (H; conflict: his letter in Nature 52 p. 221 is dated "9 Tuerkenstrasse, Vienna, June 20", D); lectures a burden; assistant Gustav Jäger 1894-97 | p.50, p.62 |
 | 17-19 Sep 1895 | Lübeck (part 10) | D |
 | 12 Feb 1898 | to Felix Klein: in a neurasthenic attack, fear "daß die ganze H-Kurve ein Unsinn sei" (quoted D via H) | p.58 |
 | 1899-1900 | Leipzig call; 10 Apr 1900 request for release; summer 1900 left Vienna "in völliger Verwirrung" (H's words); 17 Aug 1900 appointment Leipzig | p.65-66 |
@@ -212,16 +212,16 @@ Commons API only. Category member lists (first 50 files): Ludwig Boltzmann (46 f
 |---|---|---|---|
 | Boltzmann - Helm | Lübeck discussion 17 and 19 Sept 1895; Boltzmann Ann. 57 p.39; Helm Ann. 57 p.646 answers Boltzmann by name; Helm's letters to Elise (quoted in H) | D, IMG | Tie: PROVED |
 | Boltzmann - Ostwald | 1891-92 Halle remark, invitation to the Munich exhibition catalogue (Ostwald Ann.58 p.159), Boltzmann's letter to Ostwald June 1892 (Katalog, D via H); Lübeck 1895 (Tageblatt, Ostwald R); Ann. 57 and 58 (1896); Leipzig call 1898-1900 (Ostwald inquires Dec 1898; Henriette Boltzmann writes to Ostwald spring 1899); Boltzmann's reply to Ostwald's happiness lecture 1904 | D/H/R | Tie: PROVED (friendship and dispute). CONFLICT on the 1892 catalogue manuscript: Ostwald says Boltzmann agreed to take it; the Katalog says Boltzmann and Dyck declined it |
-| Planck - Ostwald | correspondence from about 1889 (Planck R; Körber 1961 in copyright, not opened); Planck Ann.57 p.72-78 names no living opponent on pp.72, 73, 78 (checked pages only); Ostwald Ann.58 p.165 names "M. Planck, Wied. Ann. 57 p.78" in a footnote | R for the letters; D (IMG) one way | Letters: tie (R). Energetics 1896: Judgement in print, then Ostwald's answer; no Planck reply found; scope of that search: the contents OCR of Annalen vols. 58 and 59 only |
+| Planck - Ostwald | correspondence from about 1889 (Planck R; Körber 1961 in copyright, not opened); Planck Ann.57 p.72-78 names no living opponent (all pages read on the image); he does name Ostwald in 1891 (ZPC 8 p. 655) and in the book of 1897 (p. 80); Ostwald Ann.58 p.165 names "M. Planck, Wied. Ann. 57 p.78" in a footnote | R for the letters; D (IMG) one way | Letters: tie (R). Energetics 1896: Judgement in print, then Ostwald's answer; no Planck reply found; scope of that search: the contents OCR of Annalen vols. 58 and 59 only |
 | Planck - Boltzmann | Munich Academy 1894, Ann. 55 (1895) 220-224 (EVIDENCE.md step 5); Ann. 57 (1896) Planck beside Boltzmann; Planck R on the Zermelo sharpness and on the friendly agreement late in life; radiation notes 1897-98 (chapter 33) | D, R | Tie: PROVED. "Allies" in 1895-96: NOT supported (Planck R: help not recognised, not welcome) |
 | Planck - Zermelo | assistant Dec 1894 - Sept 1897; Planck's assessment 7 Jul 1896; Planck R: paper appeared "mit meiner Genehmigung" | SEC quoting D; R | Tie: PROVED |
-| Boltzmann - Zermelo | Ann. 57 and 59 exchange (recurrence report) | D | print dispute, answered: Tie (details: recurrence agent) |
+| Boltzmann - Zermelo | Ann. 57 (pp. 485, 773), 59 (p. 793), 60 (p. 392), and Wien. Ber. 106 (recurrence report) | D | print dispute, answered: Tie (details: recurrence agent) |
 | Boltzmann - Schütz | Schütz assistant 1891-94; Nature 51 p.415 | D, IMG | Tie: PROVED |
 | Planck - Kirchhoff | Planck edits the heat lectures (preface Dec 1893); Planck R: Kirchhoff rejected the content of the dissertation | R, OCR | objection: R only; edition: documented; Kirchhoff died 1887, so no act in return |
 | Planck - Helmholtz | Helmholtz proposed Planck for the Academy 1894 (HU biography, REC); Planck R: Helmholtz probably never read the dissertation | REC, R | Tie at REC level; the proposal document not opened |
 | Planck - Clausius | edition 1889-91 after Clausius died; letters unanswered (R, step 5) | OCR, R | no tie in life |
-| Boltzmann - Culverwell, Burbury | Nature 1894-95 (recurrence report); Oxford, Aug 1894, Boltzmann present (Katalog p.46, H) | D, H | Tie: print dispute with answer; presence at Oxford supported |
-| Boltzmann - Poincaré | none found by me (recurrence agent) | - | Use of work only, unless recurrence agent finds otherwise |
+| Boltzmann - Culverwell, Burbury | Nature 1894-95 (recurrence report); Oxford, Aug 1894, Boltzmann present (Bryan, Nature 51 p. 31, D; Katalog p.46, H) | D, H | Tie: print dispute with answer. Burbury's presence at Oxford is not found |
+| Boltzmann - Poincaré | no contact found. Boltzmann accepts the recurrence theorem and answers its use by Zermelo (Ann. 57; Wien. Ber. 106); he judges Poincaré's "Thermodynamique" in the preface of Gastheorie I | D | Use of work, and Judgement in print; no answer found |
 
 ## Key documents quoted in the Katalog (H; PDF pages; access REC)
 - p.48, Boltzmann to Ostwald, June 1892: "Dem Dogma, daß die Natur nur mechanisch (aus Atombewegungen) erklärt werden könne, möchte ich nicht das andere, daß sie nicht daraus erklärt werden könne und dürfe, entgegenstellen."
@@ -254,7 +254,7 @@ Commons API only. Category member lists (first 50 files): Ludwig Boltzmann (46 f
 1. "Boltzmann and Planck together demolished energetics at Lübeck." NOT supported. Planck's role at Lübeck: Planck is not named in the Tageblatt items that I read; Planck's paper is dated December 1895, after the meeting; Planck calls the support unrecognised (R). Boltzmann did "win" in the judgement of Sommerfeld (R, 1944) and by Helm's own report that the opposition was strong. Ostwald says nobody convinced anybody (R).
 2. The bull and the fencer. Sommerfeld, Wiener Chemiker-Zeitung 47 (1944) 25, quoted in the Katalog and in other secondary works. The original print was NOT opened. Label: recollection, 49 years later. Sommerfeld is on the Lübeck programme (Tageblatt), so presence is consistent. The same text calls the energy report Helm's.
 3. "Ostwald's lecture opened the debate." FALSE: the lecture was on 20 Sept, after the discussions of 17 and 19 Sept (Tageblatt; Ostwald R complains of the order).
-4. "Boltzmann attended the Oxford meeting 1894." SUPPORTED (H, Katalog p.46: took part in person; honorary doctorate 15 Aug 1894).
+4. "Boltzmann attended the Oxford meeting 1894." SUPPORTED (D: Bryan, Nature 51 p. 31; H: Katalog p.46: took part in person; honorary doctorate 15 Aug 1894).
 5. Planck's dissertation was ignored: Planck's own recollection only (R). No review of 1879-80 searched exhaustively.
 6. Death of Boltzmann because of the opposition to atoms: no document supports a motive. State the act and date only.
 7. "Zermelo was Planck's assistant": SUPPORTED (SEC quoting Zermelo and Planck; NDB).
@@ -272,7 +272,7 @@ Commons API only. Category member lists (first 50 files): Ludwig Boltzmann (46 f
 
 ## Corrections and additions for the chapter entry
 - "Boltzmann and Ostwald at Lübeck (map, type H)": can be upgraded to D: Tageblatt programme, Boltzmann Ann.57, Ostwald Ann.58, Helm Ann.57.
-- "Planck and Ostwald on energetics, 1896 [quote]": the print evidence is one-way (Planck names no living opponent on the pages checked; Ostwald names Planck by footnote). Quote Ostwald p.165 with Planck p.78, and do not call it an exchange.
+- "Planck and Ostwald on energetics, 1896 [quote]": the print evidence is one-way (Planck names no living opponent on pp. 72-78; Ostwald names Planck by footnote). Quote Ostwald p.165 with Planck p.78, and do not call it an exchange.
 - Planck's paper dateline is December 1895; it is printed in volume 57 (1896).
 - "Zermelo's objection (1896)": Zermelo was then Planck's assistant; worth one sentence in the chapter.
 
@@ -310,7 +310,7 @@ Commons API only. Category member lists (first 50 files): Ludwig Boltzmann (46 f
 - limits: Dateline on p.71: Wien, 2 November 1895.
 
 ### L31-V04
-- claim: Planck attacked energetics in print, December 1895.
+- claim: Planck attacked energetics in a paper dated December 1895 and printed in Annalen 57 (1896).
 - class: content of a paper
 - source: Planck, Gegen die neuere Energetik, Annalen 57 (1896) 73
 - type: D
@@ -351,7 +351,7 @@ Commons API only. Category member lists (first 50 files): Ludwig Boltzmann (46 f
 
 ### L31-V08
 - claim: Ostwald names Planck as an opponent.
-- class: tie
+- class: content of a paper
 - source: Ostwald, Annalen 58 (1896) 165 and footnote
 - type: D
 - quote: "begnügt sich ein anderer Gegner mit allgemeinen Versicherungen, dass die ganze Energetik nichts werth sei"
@@ -393,11 +393,11 @@ Commons API only. Category member lists (first 50 files): Ludwig Boltzmann (46 f
 - claim: Zermelo was Planck's assistant.
 - class: act
 - source: Ebbinghaus, Ernst Zermelo (2007), sect. 1.2, quoting Zermelo to F. Klein, 19 July 1897
-- type: D
+- type: H (it quotes a document of 1897 in English)
 - quote: "Since my doctorate in October 1894 I have been an assistant to Herr Prof. Planck for almost three years"
 - translation: (English as printed by Ebbinghaus)
 - edition opened: http://download.e-bookshelf.de/download/0000/0114/21/L-G-0000011421-0002344702.pdf, SEC
-- limits: Letter not opened; dates of the post Dec 1894 - Sept 1897.
+- limits: Letter not opened; dates of the post Dec 1894 - Sept 1897. Reference work: NDB 28 (2024), pp. 659-660 (L31-P21).
 
 ### L31-V13
 - claim: Boltzmann had severe myopia in 1888.
