@@ -44,7 +44,7 @@ Do not edit the reports in `.ignore/step6/ch38/`; the copy script then refuses t
 - **$\beta$.** In the prints of 1907 to 1911 it is $h/k$. Use $\theta=\beta\nu$. $1/(kT)$ is never written $\beta$ in this chapter. In the memoir of 1905 $\beta$ is a coefficient of a heat; write $\beta_1$.
 - **$C$.** Heat capacity here; Nernst's chemical constant is $C_i$; Einstein's pure number of 1911 (p. 687) needs its own words.
 - **The postulate.** (8), p. 5, sets two limits equal. It does not say "= 0". Both zeros follow with the two laws; the proof without a power series is this book's step, with its premise. $A=U$ at zero is not the postulate.
-- **"= 0" by year.** 1905: not in print. II, p. 276 (February 1910): both limits "= 0". *Annalen* 36, p. 435 (1911): (6) = 0 as a fact, (7) as an equality with a high probability.
+- **"= 0" by year.** 1905: not in (8); pp. 6-7 of the memoir draw both zeros from (8) and the power series, in words (corrected 2026-12-22 from the page images). II, p. 276 (February 1910): both limits "= 0". *Annalen* 36, p. 435 (1911): (6) = 0 as a fact, (7) as an equality with a high probability.
 - **1,5 cal.** The memoir gives every solid 1,5 cal at the absolute zero, as provisional. In 1911 Nernst writes that zero seemed "nicht unwahrscheinlich" at that time. Report the second as a statement of 1911.
 - **Two directions.** Vanishing heats do not give the theorem ($F-kT$). The theorem does not give vanishing single heats (1,5 cal and additivity). It gives $\Delta C\to0$.
 - **Tests of 1905.** They test the postulate together with estimated constants. Printed values that do not follow: ammonia 893 (871), nitric oxide 1624 and 1898 (1526 and 1770).

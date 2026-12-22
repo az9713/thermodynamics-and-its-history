@@ -85,7 +85,7 @@ The section that owns the range prints these results as its **first numbered dis
 | Tag | Result | Premises |
 |---|---|---|
 | (38.61) | $A-U=T\,\dfrac{dA}{dT},\qquad A=-T\displaystyle\int\dfrac{U}{T^2}\,dT+BT$ | both laws; a reversible path at each $T$; constant volume; $B$ arbitrary |
-| (38.62) | $\displaystyle\lim_{T\to0}\dfrac{dA}{dT}=\lim_{T\to0}\dfrac{dU}{dT}$ | postulate; reactions between pure solid or liquid bodies; both limits exist and are finite. The print does not say “= 0” |
+| (38.62) | $\displaystyle\lim_{T\to0}\dfrac{dA}{dT}=\lim_{T\to0}\dfrac{dU}{dT}$ | postulate; reactions between pure solid or liquid bodies; both limits exist and are finite. Equation (8) of the print does not say “= 0”; its pp. 6–7 draw both zeros from it with a power series |
 | (38.121) | $\log K=-\dfrac{Q'}{4.571\,T}+1.75\,\log T\displaystyle\sum_i\nu_i+\sum_i\nu_iC_i$ | (38.62); ideal gases; $Q'$ = heat given out at constant pressure, taken as constant; $K$ in atmospheres, left side over right side, $\nu_i$ positive on the left; the 1.75 and most $C_i$ are estimates |
 | (38.181) | $C=3R\,g(\theta/T),\qquad g(u)=\dfrac{u^2e^u}{(e^u-1)^2},\qquad\theta=\dfrac{h\nu}{k}$ | (36.301); each atom is three independent oscillators; one frequency that does not depend on energy or temperature; constant volume |
 | (38.301) | $C=\dfrac1n\left[\dfrac{0.2388\,I\,\mathcal V\,\tau-q}{\Delta T}-w_0\right]$ | $I$ current through the wire in amperes, $\mathcal V$ voltage, $\tau$ time in seconds, $q$ heat that goes to the lead wires, $w_0$ heat capacity of vessel and wire, $n$ gram-atoms; steady leak, extrapolated to the middle of the heating; wire and sample have one temperature |

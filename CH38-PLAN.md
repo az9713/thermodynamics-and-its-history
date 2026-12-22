@@ -128,7 +128,7 @@ Short names: W75 = Weber, Ann. d. Phys. 154, 367–423 and 553–582. N06 = Nern
 - *The free constant.* $d(A/T)/dT=-U/T^2$. Two solutions differ by $BT$. With $U=U_0+aT+bT^2$: $A=U_0-aT\ln T-bT^2+BT$.
 - Fixed tag (38.62), the postulate: $\lim dA/dT=\lim dU/dT$ for $T\to0$, for reactions between pure solid or liquid bodies.
 - *What it gives, first with the series (the memoir).* $a\neq0$ makes $dA/dT$ diverge. So $a=0$, then $B=0$.
-- *The same without the series (this book's step).* Let $D=A-U=TA'$. Then $D'=A'-U'$. Premises: $D\to0$ and $D'\to0$. The mean value theorem gives $A'=D/T\to0$. So $U'\to0$. The premise $D\to0$ holds if $A$ stays bounded near zero. So the equality of the two limits already makes both zero. The words "= 0" are not in the memoir; they are in the paper of February 1910 (38.6).
+- *The same without the series (this book's step).* Let $D=A-U=TA'$. Then $D'=A'-U'$. Premises: $D\to0$ and $D'\to0$. The mean value theorem gives $A'=D/T\to0$. So $U'\to0$. The premise $D\to0$ holds if $A$ stays bounded near zero. So the equality of the two limits already makes both zero. Equation (8) does not print "= 0"; pp. 6-7 of the memoir draw both zeros from (8) and the series, in words ("Konvergenz ... zum Werte Null", p. 7; page images read 2026-12-22). The paper of February 1910 prints both as equations (38.6).
 - *Counterexample 1.* Replace the free energy $F$ of one body by $F-kT$. Its energy and its heat do not change at any temperature. So no measurement of heat gives $B$.
 - *Counterexample 2.* The atomic heat 1,5 cal for every solid at zero (N06, pp. 12, 22) obeys $a=0$ by Kopp's additivity. So the postulate does not force the single heats to vanish. The entropy of each single body then has no finite limit; only differences have one.
 - *$A=U$ at zero is not the postulate.* It follows if $TA'\to0$, also with the term $aT\ln T$.
@@ -363,7 +363,7 @@ Rules: `PIPELINE.md` W1b. Public domain by the death of the maker; no Gallica fi
 
 ## 9. What must not be claimed
 
-1. That the memoir of 1906 says "= 0", or that heats vanish. By year: 1906, equality of two limits and 1,5 cal; February 1910, both limits "= 0" (II, p. 276); 1911, (6) = 0 as a fact and (7) as an equality (A11, p. 435).
+1. That the memoir of 1906 says "= 0", or that heats vanish. By year: 1906, equality of two limits in (8), both zeros in words on pp. 6-7 by the series, and 1,5 cal; February 1910, both limits "= 0" (II, p. 276); 1911, (6) = 0 as a fact and (7) as an equality (A11, p. 435).
 2. That vanishing heats prove the theorem, or that the theorem makes single heats vanish.
 3. That $A=U$ at zero is the theorem.
 4. That Nernst measured in order to test Einstein, or went to Zurich for this purpose.
